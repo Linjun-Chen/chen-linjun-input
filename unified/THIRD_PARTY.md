@@ -11,6 +11,8 @@
 
 构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本，语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。公开构建选用雾凇原版词库，增加默认方案和英文用户词库的设置，保持雾凇词库中的来源声明。
 
+私人测试 APK 使用 `prepare.py --profile` 构建，沿用已有雾凇方案、中文扩展表和万象简体 LTS 组句模型。扩展表中筛选了万象、THUOCL 和 CC-CEDICT 的词条，保留 `assets/rime/cn_dicts/expansion-sources.txt`、对应许可和编码说明。构建用词库底包的 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。 [万象数据](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [LTS 模型](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/LTS) · [THUOCL](https://github.com/thunlp/THUOCL/tree/a30ce79d895d01ab5132a5c74c29703ff7efb4cc) · [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
+
 ## 同文依赖的对应版本
 
 构建从上游同版 APK 取 ARM64 本地库，原生代码及其依赖可从固定版本的同文源码和子模块取得。获取完整工程时，可检出 `v3.3.13` 后运行 `git submodule update --init --recursive`。发布二进制时应连同对应源码、构建脚本和第三方版权声明提供。 [Trime 子模块清单](https://github.com/osfans/trime/blob/v3.3.13/.gitmodules)

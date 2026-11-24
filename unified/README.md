@@ -5,14 +5,14 @@
 ## 安装
 
 1. 在 Android 8.0 或更新版本的 ARM64 手机上点开 APK 并安装。用 USB 复制 APK 时，手机选择文件传输模式，再用系统文件管理器打开 APK。
-2. 打开「随身输入」，点「启用随身输入」。按安卓提示打开开关，返回后点「选择随身输入」，在系统键盘列表选择它。
+2. 打开「随身输入」，点「启用随身输入」。按安卓提示打开开关，返回后在系统键盘列表选择随身输入。如果列表没有弹出，点「选择随身输入」。
 3. 等待内置词库准备好，然后在首页试打。需要听写时给麦克风权限。点键盘工具栏的麦克风，说完停顿或点停止，核对后点「插入并返回」。
 
 首次安装请为安装包解压、词库部署和系统临时文件预留约 3 GB 可用空间。试打框在词库部署后会自动解锁，旧机首次部署可能需要一两分钟。测试版使用独立应用身份 `local.rime.unified` 和调试签名，可在安卓的键盘选择器切回原来的输入法。后续覆盖安装需使用同一应用签名。
 
 ## 离线听写
 
-- 「语音」页可设为点麦克风直接录音，或先打开语音面板。关闭「停顿后自动识别」可在一段里停顿和继续说话，每段最多 60 秒。可打开「听写后自动插入」，有术语建议时仍会显示预览，供你核对。
+- 在「语音 → 录音」选择结束方式。快速适合短句，停顿 0.9 秒识别。标准保留 1.7 秒停顿。长段允许 3 秒停顿，也可手动停止。每段最多 60 秒。「听写后自动插入」可以省一次点击，遇到术语建议时会先打开预览供你核对。
 - 整理稿支持句首语气词、部分重复起头、明确更正的时间和数值、按序口述的列表。依次说「首先、其次、最后」的完整段落会换行，保留原来的段落内容。结果页可查看原文。用「使用术语建议」预览专业词更正，再确认插入。
 - 在「语音 → 文字整理」打开「记住我采用的术语建议」。采用单条建议并成功插入后，同一规则有足够上下文时会直接使用。可以在原地清除这项记录。自定义术语和已采用的规则都保存在本机。
 - 自定义语音术语支持在本机保存最多 50 条，格式为一行一组 `识别写法=正确写法`。例如系统总把某个姓名转写为同音字，可以填入自己的正确写法。引用或代码里的字样优先保留。
@@ -46,13 +46,13 @@ ADB 是可选的传输方式。使用 Windows、macOS 或 Linux 时，将 Platfo
 ```sh
 python unified/fetch_inputs.py
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.3
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.4
 ```
 
 Windows 在 PowerShell 中运行下列命令。为整个 `-P` 参数加引号，避免 PowerShell 拆开带点的版本号。
 
 ```powershell
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.3'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.4'
 ```
 
 APK 在 `app/build/outputs/apk/debug/`。可以用 `apksigner verify --print-certs APK_PATH` 检查签名。若 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可加 `--offline`。后续版本如需覆盖安装，应使用首装时的签名。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)

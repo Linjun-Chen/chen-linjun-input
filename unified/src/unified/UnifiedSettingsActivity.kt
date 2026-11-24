@@ -9,7 +9,10 @@ import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.SharedPreferences
 import android.content.res.ColorStateList
+import android.database.ContentObserver
 import android.os.Bundle
+import android.os.Handler
+import android.os.Looper
 import android.provider.Settings
 import android.text.InputFilter
 import android.text.InputType
@@ -27,6 +30,7 @@ import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.lifecycle.lifecycleScope
+import com.osfans.trime.BuildConfig
 import com.osfans.trime.daemon.RimeDaemon
 import com.osfans.trime.data.prefs.AppPrefs
 import com.osfans.trime.ime.core.TrimeInputMethodService
@@ -41,6 +45,7 @@ import local.rime.ui.UiStyle
 class UnifiedSettingsActivity : ComponentActivity() {
     private enum class Page(val label: String) { KEYBOARD("键盘"), VOICE("语音"), SYNC("词频") }
     private enum class Preparation { LOADING, READY, FAILED }
+    private enum class KeyboardSetup { DISABLED, SELECT, ACTIVE }
 
     private lateinit var style: UiStyle
     private lateinit var body: LinearLayout
@@ -51,6 +56,17 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private var setupButton: Button? = null
     private var testDraft = ""
     private var preparation = Preparation.LOADING
+    private var pickerPending = false
+
+    private val keyboardObserver = object : ContentObserver(Handler(Looper.getMainLooper())) {
+        override fun onChange(selfChange: Boolean) { refreshKeyboardStatus() }
+    }
+
+    private val keyboardSettings = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) {
+        refreshKeyboardStatus()
+        pickerPending = page == Page.KEYBOARD && keyboardSetup() == KeyboardSetup.SELECT
+        window.decorView.post { showPendingPicker() }
+    }
 
     private val micPermission = registerForActivityResult(ActivityResultContracts.RequestPermission()) { allowed ->
         feedback = if (allowed) "麦克风已允许。打开键盘即可使用离线语音。" else "麦克风未授权，可在系统应用设置中开启。"
@@ -91,15 +107,30 @@ class UnifiedSettingsActivity : ComponentActivity() {
         if (intent.getBooleanExtra("voice", false)) open(Page.VOICE)
     }
 
+    override fun onStart() {
+        super.onStart()
+        for (setting in listOf(Settings.Secure.ENABLED_INPUT_METHODS, Settings.Secure.DEFAULT_INPUT_METHOD)) {
+            contentResolver.registerContentObserver(Settings.Secure.getUriFor(setting), false, keyboardObserver)
+        }
+    }
+
+    override fun onStop() {
+        contentResolver.unregisterContentObserver(keyboardObserver)
+        super.onStop()
+    }
+
     override fun onResume() {
         super.onResume()
-        keyboardState?.let { keyboardStatus(it) }
+        refreshKeyboardStatus()
         if (page != Page.KEYBOARD && ::body.isInitialized) render()
     }
 
     override fun onWindowFocusChanged(hasFocus: Boolean) {
         super.onWindowFocusChanged(hasFocus)
-        if (hasFocus) keyboardState?.let { keyboardStatus(it) }
+        if (hasFocus) {
+            refreshKeyboardStatus()
+            showPendingPicker()
+        }
     }
 
     override fun onSaveInstanceState(outState: Bundle) {
@@ -115,7 +146,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
 
     private fun prepareKeyboard() {
         preparation = Preparation.LOADING
-        keyboardState?.let { keyboardStatus(it) }
+        refreshKeyboardStatus()
         lifecycleScope.launch {
             val name = "unified-settings-${System.identityHashCode(this@UnifiedSettingsActivity)}"
             try {
@@ -125,7 +156,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
                         val ready = session.awaitKeyboardProfile()
                         withContext(Dispatchers.Main) {
                             preparation = if (ready) Preparation.READY else Preparation.FAILED
-                            keyboardState?.let { keyboardStatus(it) }
+                            refreshKeyboardStatus()
                         }
                         if (ready) awaitCancellation()
                     } finally {
@@ -136,7 +167,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
                 throw cancel
             } catch (_: Exception) {
                 preparation = Preparation.FAILED
-                keyboardState?.let { keyboardStatus(it) }
+                refreshKeyboardStatus()
             }
         }
     }
@@ -144,6 +175,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private fun open(target: Page) {
         if (target == page) return
         rememberDraft()
+        pickerPending = false
         getSystemService(InputMethodManager::class.java).hideSoftInputFromWindow(window.decorView.windowToken, 0)
         page = target
         feedback = ""
@@ -198,36 +230,50 @@ class UnifiedSettingsActivity : ComponentActivity() {
         }
         style.add(card, test, 10)
         action(card, "重试准备词库") { prepareKeyboard() }.id = RETRY_BUTTON
-        keyboardStatus(checkNotNull(keyboardState))
         val settings = section("外观与反馈")
-        description(settings, "键盘跟随系统明暗，底排已抬高。")
+        description(settings, "键盘配色跟随系统。")
         val prefs = AppPrefs.defaultInstance()
         val vibrate = prefs.keyboard.vibrateOnKeyPress
         toggle(settings, "按键振动", vibrate.getValue()) { vibrate.setValue(it) }
         action(settings, "布局、方案与高级设置") { startActivity(Intent(this, MainActivity::class.java)) }
+        action(settings, "切换键盘") { enableKeyboard() }.id = SWITCH_BUTTON
+        refreshKeyboardStatus()
+        val version = section("版本与更新")
+        description(version, "当前版本 ${BuildConfig.VERSION_NAME}")
+        description(version, "下载同一签名的新版安装包，打开后点「更新」，可保留现有设置和学习词频。")
     }
 
-    private fun keyboardStatus(label: TextView) {
-        val manager = getSystemService(InputMethodManager::class.java)
+    private fun keyboardSetup(): KeyboardSetup {
         val own = ComponentName(this, TrimeInputMethodService::class.java)
-        val enabled = manager.enabledInputMethodList.any { ComponentName.unflattenFromString(it.id) == own }
         val current = Settings.Secure.getString(contentResolver, Settings.Secure.DEFAULT_INPUT_METHOD)
             ?.let(ComponentName::unflattenFromString) == own
-        label.text = when {
-            current -> "正在使用随身输入。键盘工具栏的麦克风可打开语音。"
-            enabled -> "已启用。请在系统键盘列表里选中随身输入。"
-            else -> "首次使用需要在安卓设置中启用，再选为当前键盘。"
+        if (current) return KeyboardSetup.ACTIVE
+        val manager = getSystemService(InputMethodManager::class.java)
+        return if (manager.enabledInputMethodList.any { ComponentName.unflattenFromString(it.id) == own }) {
+            KeyboardSetup.SELECT
+        } else KeyboardSetup.DISABLED
+    }
+
+    private fun refreshKeyboardStatus() {
+        val label = keyboardState ?: return
+        val setup = keyboardSetup()
+        label.text = when (setup) {
+            KeyboardSetup.ACTIVE -> "正在使用随身输入。"
+            KeyboardSetup.SELECT -> "在系统键盘列表里选中随身输入。"
+            KeyboardSetup.DISABLED -> "在安卓设置中启用随身输入，然后返回。"
         }
-        setupButton?.text = when {
-            current -> "切换键盘"
-            enabled -> "选择随身输入"
-            else -> "启用随身输入"
+        setupButton?.visibility = if (setup == KeyboardSetup.ACTIVE) View.GONE else View.VISIBLE
+        setupButton?.text = when (setup) {
+            KeyboardSetup.ACTIVE -> ""
+            KeyboardSetup.SELECT -> "选择随身输入"
+            KeyboardSetup.DISABLED -> "启用随身输入"
         }
+        findViewById<Button>(SWITCH_BUTTON)?.visibility = if (setup == KeyboardSetup.ACTIVE) View.VISIBLE else View.GONE
         val test = findViewById<EditText>(TEST_FIELD) ?: return
-        test.isEnabled = preparation == Preparation.READY
+        test.isEnabled = setup == KeyboardSetup.ACTIVE && preparation == Preparation.READY
         test.hint = when (preparation) {
             Preparation.LOADING -> "正在准备离线词库…"
-            Preparation.READY -> "点这里试打中文或英文"
+            Preparation.READY -> if (test.isEnabled) "点这里试打中文或英文" else "选择随身输入后，可在这里试打"
             Preparation.FAILED -> "词库准备中断，请重试"
         }
         val retry = findViewById<Button>(RETRY_BUTTON) ?: return
@@ -235,9 +281,17 @@ class UnifiedSettingsActivity : ComponentActivity() {
     }
 
     private fun enableKeyboard() {
-        val manager = getSystemService(InputMethodManager::class.java)
-        if (manager.enabledInputMethodList.any { it.packageName == packageName }) manager.showInputMethodPicker()
-        else startActivity(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
+        if (keyboardSetup() == KeyboardSetup.DISABLED) {
+            keyboardSettings.launch(Intent(Settings.ACTION_INPUT_METHOD_SETTINGS))
+        } else {
+            getSystemService(InputMethodManager::class.java).showInputMethodPicker()
+        }
+    }
+
+    private fun showPendingPicker() {
+        if (!pickerPending || !hasWindowFocus()) return
+        pickerPending = false
+        if (page == Page.KEYBOARD && keyboardSetup() == KeyboardSetup.SELECT) enableKeyboard()
     }
 
     private fun voicePage() {
@@ -257,8 +311,10 @@ class UnifiedSettingsActivity : ComponentActivity() {
             action(card, "打开试打框", true) {
                 open(Page.KEYBOARD)
                 findViewById<EditText>(TEST_FIELD).let { edit ->
-                    edit.requestFocus()
-                    edit.post { getSystemService(InputMethodManager::class.java).showSoftInput(edit, InputMethodManager.SHOW_IMPLICIT) }
+                    if (edit.isEnabled) {
+                        edit.requestFocus()
+                        edit.post { getSystemService(InputMethodManager::class.java).showSoftInput(edit, InputMethodManager.SHOW_IMPLICIT) }
+                    }
                 }
             }
         }
@@ -266,19 +322,20 @@ class UnifiedSettingsActivity : ComponentActivity() {
 
         val prefs = getSharedPreferences("unified_voice", MODE_PRIVATE)
         val controls = section("录音")
+        pauseSetting(controls, prefs)
         toggle(controls, "点麦克风直接录音", prefs.getBoolean("start_on_tap", true)) {
             prefs.edit().putBoolean("start_on_tap", it).apply()
         }
-        toggle(controls, "停顿后自动识别", prefs.getBoolean("auto_stop", true)) {
-            prefs.edit().putBoolean("auto_stop", it).apply()
-        }
-        description(controls, "关掉自动识别可连续听写，点停止出结果。每段最多 60 秒。")
         toggle(controls, "听写后自动插入", prefs.getBoolean("insert_on_stop", false)) {
             prefs.edit().putBoolean("insert_on_stop", it).apply()
         }
         description(controls, "遇到术语建议时仍会打开预览，等你确认。")
 
         val context = section("文字整理")
+        val terms = DictationEditor.parseTerms(prefs.getString("terms", "") ?: "")
+        action(context, if (terms.isEmpty()) "编辑自定义术语" else "编辑自定义术语（${terms.size} 条）") {
+            editVoiceTerms(prefs)
+        }
         toggle(context, "整理口头禅、改口和列表", prefs.getBoolean("polish", true)) {
             prefs.edit().putBoolean("polish", it).apply()
         }
@@ -303,10 +360,23 @@ class UnifiedSettingsActivity : ComponentActivity() {
                     .show()
             }
         }
-        val terms = DictationEditor.parseTerms(prefs.getString("terms", "") ?: "")
-        action(context, if (terms.isEmpty()) "编辑自定义术语" else "编辑自定义术语（" + terms.size + " 条）") {
-            editVoiceTerms(prefs)
+    }
+
+    private fun pauseSetting(parent: LinearLayout, prefs: SharedPreferences) {
+        val choices = arrayOf("快速 · 0.9 秒", "标准 · 1.7 秒", "长段 · 3 秒", "手动停止")
+        val modes = InlineVoice.EndMode.values()
+        action(parent, "结束录音 · ${choices[InlineVoice.EndMode.read(prefs).ordinal]}") {
+            AlertDialog.Builder(this)
+                .setTitle("说完多久开始识别？")
+                .setSingleChoiceItems(choices, InlineVoice.EndMode.read(prefs).ordinal) { dialog, index ->
+                    modes[index].save(prefs)
+                    dialog.dismiss()
+                    render()
+                }
+                .setNegativeButton("取消", null)
+                .show()
         }
+        description(parent, "快速适合短句，长段给思考留出时间。每段最多 60 秒，也可以随时点停止。")
     }
 
     private fun editVoiceTerms(prefs: SharedPreferences) {
@@ -354,6 +424,12 @@ class UnifiedSettingsActivity : ComponentActivity() {
         description(card, "把电脑词频复制到手机的「下载/RimeExchange」，再选该文件夹。手机会合并并导出中英文词频。")
         action(card, "选择交换文件夹", true) { usbFolder.launch(Intent(Intent.ACTION_OPEN_DOCUMENT_TREE)) }.isEnabled = !busy
 
+        val report = if (busy) "正在检查并合并词频…" else feedback.ifEmpty { LearningSync.lastResult(this) }
+        if (report.isNotBlank()) {
+            val status = description(section("最近操作"), report)
+            status.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+        }
+
         val cloud = section("Google Drive")
         val bound = LearningSync.connected(this)
         val hasDrive = runCatching { packageManager.getApplicationInfo("com.google.android.apps.docs", 0) }.isSuccess
@@ -362,7 +438,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
             hasDrive -> "登录 Drive 后，选择同一交换目录的四份快照，即可开启自动同步。"
             else -> "这台手机未安装 Google Drive，可直接使用上面的 USB 交换。"
         })
-        action(cloud, if (bound) "立即同步" else "连接四份 Drive 快照", true) {
+        if (bound || hasDrive) action(cloud, if (bound) "立即同步" else "连接四份 Drive 快照", true) {
             if (bound) transfer { LearningSync.drive(this) }
             else drivePicker.launch(Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
                 addCategory(Intent.CATEGORY_OPENABLE)
@@ -370,14 +446,8 @@ class UnifiedSettingsActivity : ComponentActivity() {
                 putExtra(Intent.EXTRA_ALLOW_MULTIPLE, true)
                 addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION or Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION)
             })
-        }.isEnabled = !busy && (bound || hasDrive)
+        }.isEnabled = !busy
         if (bound) action(cloud, "断开 Drive") { transfer { LearningSync.disconnectDrive(this) } }.isEnabled = !busy
-
-        val report = if (busy) "正在检查并合并词频…" else feedback.ifEmpty { LearningSync.lastResult(this) }
-        if (report.isNotBlank()) {
-            val status = description(section("最近操作"), report)
-            status.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
-        }
     }
 
     private fun transfer(block: suspend () -> String) {
@@ -439,5 +509,6 @@ class UnifiedSettingsActivity : ComponentActivity() {
     companion object {
         private val TEST_FIELD = View.generateViewId()
         private val RETRY_BUTTON = View.generateViewId()
+        private val SWITCH_BUTTON = View.generateViewId()
     }
 }

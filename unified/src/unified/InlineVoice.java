@@ -30,6 +30,29 @@ import java.util.concurrent.Executors;
 public final class InlineVoice {
     static final String REMEMBER_CORRECTIONS = "remember_corrections";
     static final String CORRECTIONS = "accepted_term_corrections";
+
+    enum EndMode {
+        SHORT(900), BALANCED(VoiceCapture.DEFAULT_PAUSE_MILLIS), LONG(3000), MANUAL(0);
+
+        final int pauseMillis;
+
+        EndMode(int pauseMillis) { this.pauseMillis = pauseMillis; }
+
+        static EndMode read(SharedPreferences preferences) {
+            if (!preferences.getBoolean("auto_stop", true)) return MANUAL;
+            int pauseMillis = preferences.getInt("end_pause_millis", VoiceCapture.DEFAULT_PAUSE_MILLIS);
+            for (EndMode mode : values()) {
+                if (mode != MANUAL && mode.pauseMillis == pauseMillis) return mode;
+            }
+            return BALANCED;
+        }
+
+        void save(SharedPreferences preferences) {
+            preferences.edit().putInt("end_pause_millis", pauseMillis)
+                .putBoolean("auto_stop", this != MANUAL).apply();
+        }
+    }
+
     private enum State { READY, STARTING, RECORDING, DECODING, REVIEW, RETRY, UNAVAILABLE }
     private enum Revision { FORMATTED, RAW, SUGGESTED }
 
@@ -163,25 +186,25 @@ public final class InlineVoice {
         String fallback = initial == null ? "" : initial.toString();
         InputConnection connection = editorConnection;
         clearDraft();
-        autoStop = preferences.getBoolean("auto_stop", true);
-        boolean finishOnPause = autoStop;
+        int pauseMillis = EndMode.read(preferences).pauseMillis;
+        autoStop = pauseMillis > 0;
         VoiceCapture take = new VoiceCapture();
         capture = take;
         long requested = SystemClock.elapsedRealtime();
         show(State.STARTING, "");
         recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy,
-            finishOnPause, requested));
+            pauseMillis, requested));
     }
 
     private void record(VoiceCapture take, InputConnection connection, boolean useContext, String fallback,
-            boolean prose, String terms, Set<String> remembered, boolean tidy, boolean finishOnPause, long requested) {
+            boolean prose, String terms, Set<String> remembered, boolean tidy, int pauseMillis, long requested) {
         try {
             float[] samples = take.record(() -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
                 main.post(() -> { if (capture == take && state == State.STARTING) show(State.RECORDING, ""); });
             }, level -> main.post(() -> {
                 if (capture == take && state == State.RECORDING && panel != null) panel.level(level);
-            }), 60, finishOnPause);
+            }), 60, pauseMillis);
             if (take.cancel) return;
             if (samples.length == 0) {
                 finish(take, null, "", "没有听清");

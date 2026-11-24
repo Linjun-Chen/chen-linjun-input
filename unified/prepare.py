@@ -88,15 +88,14 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10003"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.3"'),
+        ("versionCode = 20261101", "versionCode = 10004"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.4"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('            applicationIdSuffix = ".debug"\n',
          '            if (providers.gradleProperty("isolatedPreview").orNull == "true") applicationIdSuffix = ".qa"\n'),
-        ("    compileOptions {", '    androidResources { noCompress += "onnx" }\n\n    compileOptions {'),
         ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar"))\n    ksp(project(":codegen"))'),
     ])
     patch(source, output, "app/src/main/AndroidManifest.xml", [

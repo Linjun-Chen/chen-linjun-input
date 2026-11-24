@@ -9,10 +9,10 @@ import java.util.Arrays;
 
 /** Records an utterance into memory and ends it after a pause or an explicit stop. */
 final class VoiceCapture {
+    static final int DEFAULT_PAUSE_MILLIS = 1700;
     private static final int RATE = VoiceEngine.RATE;
     private static final int BLOCK = RATE / 50;
     private static final int WAIT_FOR_SPEECH = 8 * RATE;
-    private static final int END_PAUSE = RATE * 17 / 10;
     private static final int MIN_SPEECH = RATE / 6;
     volatile boolean stop;
     volatile boolean cancel;
@@ -20,10 +20,11 @@ final class VoiceCapture {
     interface Level { void sample(float amount); }
 
     float[] record(Runnable started, Level level) throws IOException {
-        return record(started, level, 24, true);
+        return record(started, level, 24, DEFAULT_PAUSE_MILLIS);
     }
 
-    float[] record(Runnable started, Level level, int maxSeconds, boolean autoStop) throws IOException {
+    float[] record(Runnable started, Level level, int maxSeconds, int pauseMillis) throws IOException {
+        int endPause = RATE * pauseMillis / 1000;
         int minimum = AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);
         if (minimum <= 0) throw new IOException("麦克风无法以 16 kHz 录音");
         AudioRecord microphone = new AudioRecord(MediaRecorder.AudioSource.VOICE_RECOGNITION, RATE,
@@ -66,7 +67,7 @@ final class VoiceCapture {
                     level.sample((float) Math.min(1.0, rms * 12.0));
                     untilUpdate = RATE / 8;
                 }
-                if (autoStop && speechSamples >= MIN_SPEECH && seen - lastLoud >= END_PAUSE) break;
+                if (endPause > 0 && speechSamples >= MIN_SPEECH && seen - lastLoud >= endPause) break;
                 if (speechSamples < MIN_SPEECH && seen >= WAIT_FOR_SPEECH) break;
             }
             if (cancel || speechSamples < MIN_SPEECH) return new float[0];
