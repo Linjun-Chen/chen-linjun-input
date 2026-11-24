@@ -1,0 +1,435 @@
+#!/usr/bin/env python3
+"""Assemble the pinned Trime source and standalone Android app overlay."""
+
+import argparse
+import hashlib
+import json
+from pathlib import Path, PurePosixPath
+import shutil
+from zipfile import ZipFile
+
+
+HERE = Path(__file__).resolve().parent
+BRIDGE = HERE.parent
+TRIME_ROOT = "trime-3.3.13/"
+ICE_REVISION = "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6"
+ICE_ROOT = "iDvel-rime-ice-927e1cf/"
+UPSTREAM = {
+    "source": "607e1096225afc2c6b0bc1a8850956428a6cf0a3b4880ddda6a96553abfabd3a",
+    "apk": "e7535ea421a25962eb2ea37c46ff867838e69d33ba6d935876ab84d108de5020",
+    "profile": "c5bd49bcbe05d5970d259d9bdcae7a53a5b4105509792577ddcde8fc4ebb7a90",
+    "rime-ice": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
+    "aar": "d835c20bd17823a36a60ecb7ccca0d6c98b9e3a4d3e55e9ae6a1f36657e9ccd0",
+    "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+    "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+}
+
+APP_ACTIVITY = "com.osfans.trime.unified.UnifiedSettingsActivity"
+KOTLIN = "app/src/main/java/com/osfans/trime/"
+RES = "app/src/main/res/"
+
+
+def digest(path):
+    with path.open("rb") as stream:
+        return hashlib.file_digest(stream, "sha256").hexdigest()
+
+
+def verify(path, expected):
+    if digest(path) != expected:
+        raise ValueError(f"SHA-256 不匹配　{path.name}")
+
+
+def save(path, text):
+    path.parent.mkdir(parents=True, exist_ok=True)
+    path.write_text(text, encoding="utf-8", newline="\n")
+
+
+def extract(archive, name, destination):
+    path = PurePosixPath(name)
+    if path.is_absolute() or ".." in path.parts or "\\" in name or ":" in name:
+        raise ValueError(f"Unsafe archive entry: {name}")
+    destination.parent.mkdir(parents=True, exist_ok=True)
+    with archive.open(name) as source, destination.open("wb") as output:
+        shutil.copyfileobj(source, output, 1024 * 1024)
+
+
+def seed_source(source, output):
+    for item in source.infolist():
+        if item.is_dir():
+            continue
+        if not item.filename.startswith(TRIME_ROOT):
+            raise ValueError("Unexpected Trime source layout")
+        extract(source, item.filename, output / item.filename[len(TRIME_ROOT):])
+
+
+def patch(source, output, relative, replacements):
+    content = source.read(TRIME_ROOT + relative).decode("utf-8").replace("\r\n", "\n")
+    for old, new in replacements:
+        if content.count(old) != 1:
+            raise ValueError(f"Pinned source changed: {relative}, {old!r}")
+        content = content.replace(old, new)
+    save(output / relative, content)
+
+
+def apply_overlay(source, output):
+    patch(source, output, "build-logic/convention/src/main/kotlin/NativeBaseConventionPlugin.kt", [
+        ("            ndkVersion = target.ndkVersion\n", ""),
+        ('                sourceSets.getByName("main").jniLibs.directories.add("prebuilt")',
+         '                sourceSets.getByName("main").jniLibs.directories.add("prebuilt")\n'
+         '                packaging.jniLibs.keepDebugSymbols.add("**/*.so")'),
+        ("            } else {\n                externalNativeBuild.apply {",
+         "            } else {\n                ndkVersion = target.ndkVersion\n                externalNativeBuild.apply {"),
+    ])
+    patch(source, output, "app/build.gradle.kts", [
+        (f'    id("com.osfans.trime.{plugin}")\n', "")
+        for plugin in ("data-checksums", "native-cache-hash", "opencc-data")
+    ] + [
+        ("targetSdk = 37", "targetSdk = 36"),
+        ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
+        ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
+        ("minSdk = 21", "minSdk = 26"),
+        ("versionCode = 20261101", "versionCode = 10003"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.3"'),
+        ('resValue("string", "trime_app_name", "@string/app_name_release")',
+         'resValue("string", "trime_app_name", "@string/unified_app_name")'),
+        ('resValue("string", "trime_app_name", "@string/app_name_debug")',
+         'resValue("string", "trime_app_name", "@string/unified_app_name")'),
+        ('            applicationIdSuffix = ".debug"\n',
+         '            if (providers.gradleProperty("isolatedPreview").orNull == "true") applicationIdSuffix = ".qa"\n'),
+        ("    compileOptions {", '    androidResources { noCompress += "onnx" }\n\n    compileOptions {'),
+        ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar"))\n    ksp(project(":codegen"))'),
+    ])
+    patch(source, output, "app/src/main/AndroidManifest.xml", [
+        ('    <uses-permission android:name="android.permission.VIBRATE" />',
+         '    <uses-permission android:name="android.permission.VIBRATE" />\n'
+         '    <uses-permission android:name="android.permission.RECORD_AUDIO" />'),
+        ("    <queries>", '    <queries>\n        <package android:name="com.google.android.apps.docs" />'),
+        ('        android:allowBackup="true"', '        android:allowBackup="false"'),
+        ('        android:icon="@mipmap/ic_app_icon"', '        android:icon="@drawable/unified_app_icon"'),
+        ('        android:roundIcon="@mipmap/ic_app_icon_round"', '        android:roundIcon="@drawable/unified_app_icon"'),
+        ('        android:label="@string/trime_app_name"\n        android:roundIcon',
+         '        android:label="@string/unified_app_name"\n        android:roundIcon'),
+        ('            android:label="@string/trime_app_name"\n            android:permission',
+         '            android:label="@string/unified_app_name"\n            android:permission'),
+        ('        <!-- Settings activity -->',
+         f'        <activity android:name="{APP_ACTIVITY}"\n'
+         '            android:exported="true" android:launchMode="singleTop"\n'
+         '            android:windowSoftInputMode="adjustResize" />\n\n        <!-- Advanced settings -->'),
+        ('            android:label="@string/trime_app_name"\n            android:targetActivity=".ui.main.MainActivity"',
+         f'            android:label="@string/unified_app_name"\n            android:targetActivity="{APP_ACTIVITY}"'),
+    ])
+    for folder in ("xml", "xml-v30"):
+        patch(source, output, RES + folder + "/method.xml", [
+            ("com.osfans.trime.ui.main.MainActivity", APP_ACTIVITY),
+            ("@string/trime_app_slogan", "@string/unified_app_name"),
+            ("@string/trime_app_name", "@string/unified_app_name"),
+            ("@mipmap/ic_app_icon", "@drawable/unified_app_icon"),
+        ])
+    patch(source, output, RES + "values/colors.xml", [
+        ("#37393C", "#315B96"), ("#2D2F30", "#274777"), ("#009BD1", "#315B96"),
+        ("#317086", "#274777"),
+    ])
+    patch(source, output, RES + "values-night/colors.xml", [
+        ('    <color name="colorAccent">#0A7CB2</color>',
+         '    <color name="colorPrimary">#1B2432</color>\n'
+         '    <color name="colorPrimaryDark">#111721</color>\n'
+         '    <color name="colorAccent">#B4CCFB</color>'),
+        ("#28566d", "#93B3EC"),
+    ])
+    for folder, background in (("values", "#E5ECF6"), ("values-night", "#111721")):
+        patch(source, output, RES + folder + "/themes.xml", [
+            ('        <item name="colorPrimary">@color/colorPrimary</item>',
+             f'        <item name="android:windowBackground">{background}</item>\n'
+             '        <item name="colorPrimary">@color/colorPrimary</item>'),
+        ])
+    patch(source, output, KOTLIN + "util/AppUtils.kt", [
+        ("    fun launchMainActivity(context: Context) {\n        context.startActivity<MainActivity> {",
+         f"    fun launchMainActivity(context: Context) {{\n        context.startActivity<{APP_ACTIVITY}> {{"),
+    ])
+    patch(source, output, KOTLIN + "data/prefs/AppPrefs.kt", [
+        ("DATA_STORAGE_MODE, DataStorageMode.EXTERNAL_SYNC)", "DATA_STORAGE_MODE, DataStorageMode.APP_STORAGE)"),
+    ])
+    patch(source, output, KOTLIN + "data/theme/ThemePrefs.kt", [
+        ('SELECTED_THEME,\n            "trime",', 'SELECTED_THEME,\n            "bridge.trime",'),
+        ('FOLLOW_SYSTEM_DAY_NIGHT,\n            false,', 'FOLLOW_SYSTEM_DAY_NIGHT,\n            true,'),
+    ])
+    patch(source, output, KOTLIN + "ui/main/MainActivity.kt", [
+        (f"import {dependency}\n", "") for dependency in (
+            "androidx.appcompat.app.AlertDialog",
+            "androidx.navigation.NavDestination.Companion.hasRoute",
+            "com.hjq.permissions.Permission",
+            "com.hjq.permissions.XXPermissions",
+        )
+    ] + [
+        ('''            binding.mainToolbar.toolbar.subtitle =
+                if (dest.hasRoute<NavigationRoute.Main>()) {
+                    getString(R.string.trime_app_slogan)
+                } else {
+                    ""
+                }
+''', ""),
+        ("        checkNotificationPermission()\n", ""),
+        ('''    private fun checkNotificationPermission() {
+        if (XXPermissions.isGranted(this, Permission.POST_NOTIFICATIONS)) {
+            return
+        } else {
+            AlertDialog
+                .Builder(this)
+                .setIconAttribute(android.R.attr.alertDialogIcon)
+                .setTitle(R.string.notification_permission_title)
+                .setMessage(R.string.notification_permission_message)
+                .setPositiveButton(R.string.grant_permission) { _, _ ->
+                    XXPermissions
+                        .with(this)
+                        .permission(Permission.POST_NOTIFICATIONS)
+                        .request(null)
+                }.setNegativeButton(android.R.string.cancel, null)
+                .show()
+        }
+    }
+
+''', ""),
+    ])
+    patch(source, output, KOTLIN + "ime/bar/ui/AlwaysUi.kt", [
+        ("import splitties.views.dsl.core.Ui\n", "import splitties.dimensions.dp\nimport splitties.views.dsl.core.Ui\n"),
+        ("    private val animator =", '''    private val voiceButton =
+        ToolButton(ctx, R.drawable.unified_voice_mic, scope).apply {
+            contentDescription = ctx.getString(R.string.unified_voice_button)
+            setOnClickListener { onButtonClick?.invoke("VOICE_ASSIST") }
+        }
+
+    private val animator ='''),
+        ('''        add(
+            animator,
+            lParams(matchConstraints, matchParent) {
+                after(leftMostButton)
+                before(rightMostButton)
+                endOfParent()
+''', '''        add(
+            voiceButton,
+            lParams(ctx.dp(48), rightHeight) {
+                before(rightMostButton)
+                centerVertically()
+            },
+        )
+        add(
+            animator,
+            lParams(matchConstraints, matchParent) {
+                after(leftMostButton)
+                before(voiceButton)
+'''),
+        ("        hideKeyboardButton.refreshColors()\n",
+         "        hideKeyboardButton.refreshColors()\n        voiceButton.refreshColors()\n"),
+    ])
+    patch(source, output, KOTLIN + "ime/core/TrimeInputMethodService.kt", [
+        ("    private fun replaceInputView(scope: ThemeScope): InputView {",
+         "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
+         "    private var consumedVoiceBack = false\n\n"
+         "    fun openUnifiedVoice() {\n"
+         "        val keyboard = inputView ?: return\n"
+         "        if (inlineVoice.open(keyboard, keyboard.keyboardView.height)) postRimeJob { commitComposition() }\n"
+         "    }\n\n"
+         "    private fun replaceInputView(scope: ThemeScope): InputView {\n"
+         "        inlineVoice.close()"),
+        ("    override fun onDestroy() {", "    override fun onDestroy() {\n        inlineVoice.dispose()"),
+        ("    override fun onConfigurationChanged(newConfig: Configuration) {",
+         "    override fun onConfigurationChanged(newConfig: Configuration) {\n        inlineVoice.close()"),
+        ("    override fun onComputeInsets(outInsets: Insets) {",
+         "    override fun onComputeInsets(outInsets: Insets) {\n"
+         "        val panel = inlineVoice.currentPanel()\n"
+         "        if (panel != null && panel.height > 0) {\n"
+         "            panel.getLocationInWindow(inputViewLocation)\n"
+         "            outInsets.contentTopInsets = inputViewLocation[1]\n"
+         "            outInsets.visibleTopInsets = inputViewLocation[1]\n"
+         "            outInsets.touchableInsets = Insets.TOUCHABLE_INSETS_VISIBLE\n"
+         "            return\n"
+         "        }"),
+        ('    ) {\n        composingText = ""\n        Timber.d("onStartInput:',
+         '    ) {\n        inlineVoice.close()\n        composingText = ""\n        Timber.d("onStartInput:'),
+        ("    override fun onFinishInputView(finishingInput: Boolean) {",
+         "    override fun onFinishInputView(finishingInput: Boolean) {\n        inlineVoice.close()"),
+        ("    ): Boolean {\n        if (inputDeviceManager.evaluateOnKeyDown",
+         "    ): Boolean {\n"
+         "        if (keyCode == KeyEvent.KEYCODE_BACK && inlineVoice.currentPanel() != null) {\n"
+         "            consumedVoiceBack = true\n"
+         "            inlineVoice.close()\n"
+         "            return true\n"
+         "        }\n"
+         "        if (inputDeviceManager.evaluateOnKeyDown"),
+        ("    ): Boolean = forwardKeyEvent(event) || super.onKeyUp(keyCode, event)",
+         "    ): Boolean {\n"
+         "        if (keyCode == KeyEvent.KEYCODE_BACK && consumedVoiceBack) {\n"
+         "            consumedVoiceBack = false\n"
+         "            return true\n"
+         "        }\n"
+         "        return forwardKeyEvent(event) || super.onKeyUp(keyCode, event)\n"
+         "    }"),
+    ])
+    patch(source, output, KOTLIN + "ime/keyboard/CommonKeyboardActionListener.kt", [
+        ("KeyEvent.KEYCODE_VOICE_ASSIST -> switchToVoiceInputMethod()", "KeyEvent.KEYCODE_VOICE_ASSIST -> service.openUnifiedVoice()"),
+    ])
+
+    app = output / "app/src/main"
+    unified = output / KOTLIN / "unified"
+    shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
+    shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
+    save(app / "res/values/unified.xml", '''<resources>
+    <string name="unified_app_name">随身输入</string>
+    <string name="unified_voice_button">离线语音</string>
+</resources>
+''')
+    voice = BRIDGE / "voice"
+    for filename in ("VoicePanel.java", "VoiceCapture.java", "VoiceEngine.java", "VoiceRuntime.java", "VoicePhraseHints.java"):
+        java = (voice / filename).read_text(encoding="utf-8")
+        java = java.replace("package local.rime.voice;", "package com.osfans.trime.unified;")
+        if filename == "VoicePanel.java":
+            java = java.replace("import local.rime.ui.UiStyle;", "import local.rime.ui.UiStyle;\nimport com.osfans.trime.R;")
+            java = java.replace("返回同文键盘", "返回键盘").replace("style.dp(compact ? 18 : 36)", "style.dp(compact ? 22 : 33)")
+            for icon in ("mic", "stop", "arrow_back"):
+                java = java.replace(f"R.drawable.{icon}", f"R.drawable.unified_voice_{icon}")
+                shutil.copy2(voice / f"res/drawable/{icon}.xml", app / f"res/drawable/unified_voice_{icon}.xml")
+        save(unified / filename, java)
+    ui = app / "java/local/rime/ui"
+    ui.mkdir(parents=True, exist_ok=True)
+    shutil.copy2(BRIDGE / "ui/UiStyle.java", ui)
+
+
+def write_keyboard_theme(assets):
+    theme = BRIDGE / "android/assets/theme"
+    main = (theme / "bridge.trime.yaml").read_text(encoding="utf-8")
+    main = main.replace('config_version: "3.3"', 'config_version: "3.0"')
+    main = main.replace("author: Rime Drive Bridge", "author: 随身输入")
+    main = main.replace("    dark_scheme: dark\n", "    light_scheme: default\n    dark_scheme: dark\n")
+    main = main.replace("    name: 深色\n", "    name: 深色\n    dark_scheme: dark\n")
+    for color in ("0xe5ecf6", "0x111721"):
+        main = main.replace(f"    root_background: {color}\n",
+                            f"    root_background: {color}\n    keyboard_background: {color}\n")
+    save(assets / "rime/bridge.trime.yaml", main)
+    toolbar = (theme / "bridge.custom.yaml").read_text(encoding="utf-8")
+    toolbar = toolbar.replace("      - action: VOICE_ASSIST\n        foreground: {font_size: 14, padding: 5}\n", "")
+    save(assets / "rime/bridge.custom.yaml", toolbar)
+
+
+def write_checksums(assets):
+    checksums = {}
+    for name in ("shared", "rime"):
+        for path in (assets / name).rglob("*"):
+            if path.name.startswith("."):
+                continue
+            checksums[path.relative_to(assets).as_posix()] = digest(path) if path.is_file() else ""
+        checksums[name] = ""
+    summary = hashlib.sha256(json.dumps(checksums, sort_keys=True).encode()).hexdigest()
+    save(assets / "checksums.json", json.dumps({"sha256": summary, "files": checksums}, sort_keys=True))
+
+
+def install_upstream_ice(path, assets):
+    profile = assets / "rime"
+    license_dir = assets / "licenses/rime-ice"
+    with ZipFile(path) as archive:
+        for item in archive.infolist():
+            name = item.filename
+            if item.is_dir():
+                continue
+            if not name.startswith(ICE_ROOT):
+                raise ValueError("Unexpected Rime Ice archive layout")
+            relative = name.removeprefix(ICE_ROOT)
+            if relative.startswith(("cn_dicts/", "en_dicts/", "lua/", "opencc/")) or (
+                "/" not in relative and relative.endswith(".yaml") and relative not in {"weasel.yaml", "squirrel.yaml", "recipe.yaml"}
+            ):
+                extract(archive, name, profile / relative)
+        extract(archive, ICE_ROOT + "LICENSE", license_dir / "LICENSE")
+    save(license_dir / "SOURCE.txt",
+         f"Rime Ice, revision {ICE_REVISION}\nhttps://github.com/iDvel/rime-ice/tree/{ICE_REVISION}\n"
+         "随身输入 selects the two default schemas and configures the English learning database.\n")
+    save(profile / "melt_eng.custom.yaml",
+         'patch:\n  "schema/name": "英文"\n  "translator/enable_completion": true\n'
+         '  "translator/enable_user_dict": true\n  "translator/user_dict": personal_english\n')
+    return "melt_eng"
+
+
+def install_expanded_profile(path, profile):
+    excluded = {"custom_phrase.txt", "dicts/personal_english_phrases.dict.yaml", "weasel.yaml", "weasel.custom.yaml"}
+    with ZipFile(path) as archive:
+        for name in archive.namelist():
+            if name.startswith("profile/") and not name.endswith("/"):
+                relative = name.removeprefix("profile/")
+                if relative not in excluded:
+                    extract(archive, name, profile / relative)
+    english = profile / "predictive_english.dict.yaml"
+    save(english, english.read_text(encoding="utf-8").replace("  - dicts/personal_english_phrases\n", ""))
+    return "wanxiang_english"
+
+
+def package_assets(args, output):
+    assets = output / "app/src/main/assets"
+    native = output / "app/prebuilt"
+    with ZipFile(args.trime_apk) as archive:
+        for name in archive.namelist():
+            if name.startswith("assets/shared/") and not name.endswith("/"):
+                extract(archive, name, assets / name.removeprefix("assets/"))
+            if name.startswith("lib/arm64-v8a/") and name.endswith(".so"):
+                extract(archive, name, native / name.removeprefix("lib/"))
+    profile = assets / "rime"
+    english = install_upstream_ice(args.rime_ice, assets) if args.rime_ice else install_expanded_profile(args.profile, profile)
+    save(profile / "default.custom.yaml", f"patch:\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n  menu/page_size: 7\n")
+    save(profile / "custom_phrase.txt", "# Rime table\n# coding: utf-8\n#@/db_name\tcustom_phrase.txt\n#@/db_type\ttabledb\n")
+    write_keyboard_theme(assets)
+    write_checksums(assets)
+
+    libs = output / "app/libs"
+    libs.mkdir(exist_ok=True)
+    shutil.copy2(args.voice_aar, libs / "sherpa-onnx.aar")
+    speech = assets / "speech"
+    speech.mkdir(exist_ok=True)
+    for name in ("model.int8.onnx", "tokens.txt"):
+        shutil.copy2(args.model_dir / name, speech)
+    save(speech / "engine.txt", "sensevoice\n")
+    shutil.copy2(BRIDGE / "voice/NOTICE.md", assets / "SPEECH-NOTICE.md")
+    shutil.copytree(BRIDGE / "voice/licenses", assets / "licenses/speech", dirs_exist_ok=True)
+    shutil.copy2(output / "LICENSE", assets / "licenses/Trime-GPL-3.0.txt")
+    bridge_license = BRIDGE / "LICENSE.MIT"
+    if not bridge_license.is_file():
+        bridge_license = BRIDGE / "LICENSE"
+    shutil.copy2(bridge_license, assets / "licenses/Rime-Drive-Bridge-MIT.txt")
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("trime-source", "trime-apk", "voice-aar", "model-dir", "build-dir"):
+        parser.add_argument(f"--{name}", required=True, type=Path)
+    profile = parser.add_mutually_exclusive_group(required=True)
+    profile.add_argument("--rime-ice", type=Path, help="pinned upstream Rime Ice archive")
+    profile.add_argument("--profile", type=Path, help="pinned expanded profile archive")
+    args = parser.parse_args()
+    inputs = {
+        "source": args.trime_source,
+        "apk": args.trime_apk,
+        "aar": args.voice_aar,
+    }
+    profile_name = "rime-ice" if args.rime_ice else "profile"
+    inputs[profile_name] = args.rime_ice or args.profile
+    for key, path in inputs.items():
+        verify(path, UPSTREAM[key])
+    for name in ("model.int8.onnx", "tokens.txt"):
+        verify(args.model_dir / name, UPSTREAM[name])
+
+    args.build_dir.mkdir(parents=True, exist_ok=True)
+    output = args.build_dir / "trime-3.3.13"
+    marker = output / ".unified-build"
+    build_inputs = UPSTREAM["source"] + "\n" + UPSTREAM[profile_name] + "\n"
+    if output.exists():
+        prior = marker.read_text(encoding="utf-8") if marker.is_file() else ""
+        compatible = prior == build_inputs or (args.profile and prior == UPSTREAM["source"] + "\n")
+        if not compatible:
+            parser.error("Use a new build directory for these inputs")
+    with ZipFile(args.trime_source) as source:
+        if not marker.is_file():
+            seed_source(source, output)
+        apply_overlay(source, output)
+    package_assets(args, output)
+    save(marker, build_inputs)
+    print(output.resolve())
+
+
+if __name__ == "__main__":
+    main()

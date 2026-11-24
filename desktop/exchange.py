@@ -1,0 +1,168 @@
+#!/usr/bin/env python3
+"""Transfer validated Rime snapshots between a local sync folder and Drive."""
+
+import argparse
+from dataclasses import dataclass
+from hashlib import sha256
+import os
+from pathlib import Path
+import re
+import tempfile
+
+
+FILES = {"rime_ice": "电脑-中文.rimesnap", "personal_english": "电脑-英文.rimesnap"}
+SEED = "android-setup-empty"
+LIMIT = 24 * 1024 * 1024
+IDENTITY = r"[A-Za-z0-9_-]{1,80}"
+
+
+@dataclass(frozen=True)
+class Snapshot:
+    data: bytes
+    owner: str
+    tick: int
+
+
+def snapshot(path, db):
+    with path.open("rb") as stream:
+        data = stream.read(LIMIT + 1)
+    if len(data) > LIMIT:
+        raise ValueError(f"词频超过传输大小限制　{db}")
+    return parse_snapshot(data, db)
+
+
+def parse_snapshot(data, db):
+    content = data.decode("utf-8-sig")
+    if not content.startswith("# Rime user dictionary") or not content.endswith("\n"):
+        raise ValueError(f"词频数据还未写完　{db}")
+    meta = {}
+    rows = 0
+    for line in content.splitlines():
+        if line.startswith("#@/"):
+            key, tab, value = line[3:].partition("\t")
+            if not tab or key in meta:
+                raise ValueError(f"词频头信息不完整　{db}")
+            meta[key] = value
+        elif line and not line.startswith("#"):
+            if len(line.split("\t")) != 3:
+                raise ValueError(f"词频记录不完整　{db}")
+            rows += 1
+    owner = meta.get("user_id", "")
+    tick_value = meta.get("tick", "")
+    if (meta.get("db_name") != db or meta.get("db_type") != "userdb"
+            or not re.fullmatch(IDENTITY, owner) or not re.fullmatch(r"[0-9]{1,19}", tick_value)):
+        raise ValueError(f"词频字典、设备或计数无效　{db}")
+    tick = int(tick_value)
+    if tick > 2**63 - 1 or (owner == SEED and (tick or rows)):
+        raise ValueError(f"词频占位文件或计数无效　{db}")
+    return Snapshot(data, owner, tick)
+
+
+def filename(db):
+    return db + ".userdb.txt"
+
+
+def publish(exchange, local, desktop_id):
+    payloads = {}
+    for db, recipient in FILES.items():
+        source = snapshot(local / desktop_id / filename(db), db)
+        if source.owner != desktop_id:
+            raise ValueError(f"桌面快照与指定设备不一致　{db}")
+        target = exchange / recipient
+        data = source.data
+        header = f"RIME-SNAPSHOT-SHA256 {sha256(data).hexdigest()}\n".encode("ascii")
+        payloads[target] = header + data
+    changed = 0
+    for target, payload in payloads.items():
+        try:
+            stream = target.open("r+b")
+        except FileNotFoundError:
+            stream = target.open("x+b")
+        # Existing cloud document IDs retain Android's persistable URI grants.
+        with stream:
+            if stream.read(LIMIT + 100) == payload:
+                continue
+            stream.seek(0)
+            stream.write(payload)
+            stream.truncate()
+            stream.flush()
+        with target.open("rb") as check:
+            if check.read(LIMIT + 100) != payload:
+                raise OSError("桌面词频写入后的回读不一致")
+        changed += 1
+    return changed
+
+
+def initialize(exchange, local, desktop_id):
+    exchange.mkdir(parents=True, exist_ok=True)
+    changed = publish(exchange, local, desktop_id)
+    for db in FILES:
+        dest = exchange / filename(db)
+        text = (f"# Rime user dictionary\n#@/db_name\t{db}\n#@/db_type\tuserdb\n"
+                f"#@/tick\t0\n#@/user_id\t{SEED}\n")
+        try:
+            with dest.open("xb") as stream:
+                stream.write(text.encode("utf-8"))
+        except FileExistsError:
+            snapshot(dest, db)
+    return changed
+
+
+def replace_local(dest, data):
+    dest.parent.mkdir(parents=True, exist_ok=True)
+    fd, staged = tempfile.mkstemp(prefix=".rime-next-", dir=dest.parent)
+    try:
+        with os.fdopen(fd, "wb") as stream:
+            stream.write(data)
+            stream.flush()
+            os.fsync(stream.fileno())
+        os.replace(staged, dest)
+    finally:
+        Path(staged).unlink(missing_ok=True)
+
+
+def receive(exchange, local, desktop_id):
+    exports = {db: snapshot(exchange / filename(db), db) for db in FILES}
+    owners = {snap.owner for snap in exports.values()} - {SEED}
+    if desktop_id in owners or len(owners) > 1:
+        raise ValueError("交换目录选错，或两个手机快照的设备身份不同")
+    updates = {}
+    for db, incoming in exports.items():
+        if incoming.owner == SEED:
+            continue
+        target = local / incoming.owner / filename(db)
+        if target.exists():
+            previous = snapshot(target, db)
+            if previous.owner != incoming.owner or previous.tick > incoming.tick:
+                raise ValueError(f"手机快照身份不一致或版本落后　{db}")
+            if previous.data == incoming.data:
+                continue
+        updates[target] = incoming.data
+    for dest, data in updates.items():
+        replace_local(dest, data)
+    return len(updates)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("operation", choices=("init", "receive", "publish"))
+    parser.add_argument("--exchange", type=Path, required=True, help="Drive 的安卓手机词频目录")
+    parser.add_argument("--local-sync", type=Path, required=True, help="桌面 Rime 的 sync_dir")
+    parser.add_argument("--desktop-id", required=True)
+    args = parser.parse_args()
+    if not re.fullmatch(IDENTITY, args.desktop_id) or args.desktop_id == SEED:
+        parser.error("请指定桌面 Rime 的 installation_id")
+    try:
+        if not args.local_sync.is_dir():
+            raise ValueError("桌面 Rime 的同步目录不存在")
+        if args.exchange.resolve() == args.local_sync.resolve():
+            raise ValueError("词频交换目录和 Rime 本机同步目录需要分别指定")
+        operation = {"init": initialize, "receive": receive, "publish": publish}[args.operation]
+        count = operation(args.exchange, args.local_sync, args.desktop_id)
+        print(f"已核对，写入更新 {count} 份")
+    except (OSError, ValueError) as error:
+        parser.exit(1, f"同步失败　{error}\n")
+
+
+if __name__ == "__main__":
+    main()

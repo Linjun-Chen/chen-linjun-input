@@ -1,0 +1,14 @@
+/build/
+/unified-inputs/
+/text-tests/
+/.gradle/
+/.idea/
+__pycache__/
+local.properties
+*.apk
+*.aab
+*.idsig
+*.keystore
+*.jks
+*.rimesnap
+*.userdb.txt
