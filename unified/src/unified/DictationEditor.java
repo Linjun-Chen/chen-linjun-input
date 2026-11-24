@@ -27,10 +27,15 @@ final class DictationEditor {
     private static final String CLOCK = PERIOD + "?" + NUMBER + "点(?:半|" + NUMBER + "分)?";
     private static final String UNIT = "(?:块钱|元|块|％|%|个人|人|个|份|张|分钟|小时|天|公里|米|秒)";
     private static final String VALUE = "(?:" + DAY + "|" + DATE + "|" + CLOCK + "|" + NUMBER + UNIT + ")";
+    private static final String LEAD = "约在|改到|定在|需要|安排|还要|准备";
+    private static final String EXPLICIT_REVISION = "不对|(?:我)?说错了|更正一下";
+    private static final String REVISION_GAP = "[ \\t]*(?:[，,][ \\t]*(?:" + EXPLICIT_REVISION
+        + "|我是说|应该是|改成)|。[ \\t]*(?:" + EXPLICIT_REVISION + "))[，, \\t]*(?:是[ \\t]*)?";
+    private static final String VALUE_END = "(?![0-9零〇一二两三四五六七八九十百千万年月日号点分小时])";
     private static final Pattern CORRECTION = Pattern.compile(
-        "(?:(约在|改到|定在|需要|安排|还要|准备))?(" + VALUE + ")[ \\t]*[，,][ \\t]*"
-            + "(?:不对|说错了|我是说|应该是|改成)[，, \\t]*(?:是[ \\t]*)?(?:\\1)?(" + VALUE + ")"
-            + "(?![0-9零〇一二两三四五六七八九十百千万年月日号点分小时])");
+        "(" + LEAD + ")?(" + VALUE + ")" + REVISION_GAP + "(" + LEAD + ")?(" + VALUE + ")" + VALUE_END);
+    private static final Pattern REVISION = Pattern.compile(REVISION_GAP);
+    private static final Pattern FOLLOW_UP = Pattern.compile(REVISION_GAP + "(" + LEAD + ")?(" + VALUE + ")" + VALUE_END);
     private static final Pattern ASSERTION = Pattern.compile("(?:约在|定在|定到|改在|改到|需要|安排|还要|准备|"
         + "截止|共计|是|为|在|到|要|[：:])[ \\t]*$");
     private static final Pattern QUALIFIED = Pattern.compile("不|没|未|别|勿|无须|无法|除非|如果|假如|"
@@ -57,12 +62,14 @@ final class DictationEditor {
         Map<String, String> aliases = parseTerms(terms);
         String formatted = format(raw, aliases, tidy);
         if (hint == null || quoted(raw)) return new Draft(raw, formatted, null, null);
+        if (tidy && hint.safeText != null) formatted = format(hint.safeText, aliases, true);
         String suggested = format(hint.text, aliases, tidy);
-        if (hint.spellingOnly || (hint.key != null && remembered.contains(hint.key))) {
+        String rule = tidy ? hint.remainingRule : hint.key;
+        if (hint.spellingOnly || (rule != null && remembered.contains(rule))) {
             return new Draft(raw, suggested, null, null);
         }
         return suggested.equals(formatted) ? new Draft(raw, formatted, null, null)
-            : new Draft(raw, formatted, suggested, hint.key);
+            : new Draft(raw, formatted, suggested, rule);
     }
 
     private static String format(String text, Map<String, String> terms, boolean tidy) {
@@ -122,19 +129,39 @@ final class DictationEditor {
 
     private static String applyCorrections(String text) {
         Matcher matches = CORRECTION.matcher(text);
-        StringBuffer corrected = new StringBuffer();
-        while (matches.find()) {
+        Matcher revision = REVISION.matcher(text);
+        Matcher followUp = FOLLOW_UP.matcher(text);
+        Matcher tail = VALUE_TAIL.matcher(text);
+        StringBuilder corrected = new StringBuilder(text.length());
+        int written = 0;
+        int next = 0;
+        while (matches.find(next)) {
+            next = matches.end();
             String before = previousClause(text, matches.start(2));
-            String oldValue = matches.group(2);
-            String newValue = matches.group(3);
-            if ((!before.trim().isEmpty() && !ASSERTION.matcher(before).find())
-                || QUALIFIED.matcher(before).find()
-                || !valueKind(oldValue).equals(valueKind(newValue))
-                || VALUE_TAIL.matcher(text.substring(matches.end())).find()) continue;
-            String lead = matches.group(1) == null ? "" : matches.group(1);
-            matches.appendReplacement(corrected, Matcher.quoteReplacement(lead + newValue));
+            String lead = matches.group(1);
+            String kind = valueKind(matches.group(2));
+            String repeatedLead = matches.group(3);
+            String value = matches.group(4);
+            boolean certain = (before.trim().isEmpty() || ASSERTION.matcher(before).find())
+                && !QUALIFIED.matcher(before).find() && kind.equals(valueKind(value))
+                && (repeatedLead == null || repeatedLead.equals(lead));
+            while (revision.region(next, text.length()).lookingAt()) {
+                if (!followUp.region(next, text.length()).lookingAt()) {
+                    certain = false;
+                    break;
+                }
+                repeatedLead = followUp.group(1);
+                value = followUp.group(2);
+                next = followUp.end();
+                certain &= (repeatedLead == null || repeatedLead.equals(lead)) && kind.equals(valueKind(value));
+            }
+            if (!certain || tail.region(next, text.length()).lookingAt()) continue;
+            corrected.append(text, written, matches.start());
+            if (lead != null) corrected.append(lead);
+            corrected.append(value);
+            written = next;
         }
-        return matches.appendTail(corrected).toString();
+        return corrected.append(text, written, text.length()).toString();
     }
 
     private static String previousClause(String text, int end) {

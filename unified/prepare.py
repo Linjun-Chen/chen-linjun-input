@@ -62,13 +62,17 @@ def seed_source(source, output):
         extract(source, item.filename, output / item.filename[len(TRIME_ROOT):])
 
 
-def patch(source, output, relative, replacements):
-    content = source.read(TRIME_ROOT + relative).decode("utf-8").replace("\r\n", "\n")
+def replace_pinned(content, relative, replacements):
     for old, new in replacements:
         if content.count(old) != 1:
             raise ValueError(f"Pinned source changed: {relative}, {old!r}")
         content = content.replace(old, new)
-    save(output / relative, content)
+    return content
+
+
+def patch(source, output, relative, replacements):
+    content = source.read(TRIME_ROOT + relative).decode("utf-8").replace("\r\n", "\n")
+    save(output / relative, replace_pinned(content, relative, replacements))
 
 
 def apply_overlay(source, output):
@@ -88,8 +92,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10004"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.4"'),
+        ("versionCode = 20261101", "versionCode = 10005"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.5"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -220,6 +224,42 @@ def apply_overlay(source, output):
         ("        hideKeyboardButton.refreshColors()\n",
          "        hideKeyboardButton.refreshColors()\n        voiceButton.refreshColors()\n"),
     ])
+    patch(source, output, KOTLIN + "ime/bar/ui/ToolButton.kt", [
+        ("            applyIconTint()\n", "            applyIconTint()\n            label.setTextColor(scope.colors.candidateTextColor)\n"),
+        ("    fun setIcon(@DrawableRes src: Int) {", '''    fun setText(text: String) {
+        label.text = text
+        label.textSize = 14f
+        label.setTextColor(scope.colors.candidateTextColor)
+        label.isVisible = true
+        image.isVisible = false
+        isFocusable = true
+    }
+
+    fun setIcon(@DrawableRes src: Int) {'''),
+    ])
+    patch(source, output, KOTLIN + "ime/bar/ui/TabUi.kt", [
+        ("    fun setTitle(title: String) {", '''    fun setTitle(title: String) {
+        backButton.isVisible = true
+        backButton.contentDescription = "返回键盘"
+        titleText.isVisible = true'''),
+    ])
+    patch(source, output, KOTLIN + "ime/bar/ui/CandidateUi.kt", [
+        ("lParams(dp(40)) {", "lParams(dp(44)) {"),
+    ])
+    patch(source, output, KOTLIN + "ime/bar/InputBarDelegate.kt", [
+        ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_more_24)",
+         '''        candidateUi.unrollButton.setText("更多")
+        candidateUi.unrollButton.contentDescription = "更多候选"'''),
+        ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_less_24)",
+         '''        candidateUi.unrollButton.setText("收起")
+        candidateUi.unrollButton.contentDescription = "收起候选，返回键盘"'''),
+    ])
+    patch(source, output, KOTLIN + "ime/candidates/unrolled/UnrolledCandidateLayout.kt", [
+        ("isVerticalScrollBarEnabled = false", "isVerticalScrollBarEnabled = true"),
+    ])
+    patch(source, output, KOTLIN + "ime/symbol/LiquidWindow.kt", [
+        ("    override val showTitle = false\n\n", ""),
+    ])
     patch(source, output, KOTLIN + "ime/core/TrimeInputMethodService.kt", [
         ("    private fun replaceInputView(scope: ThemeScope): InputView {",
          "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
@@ -266,6 +306,28 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "ime/keyboard/CommonKeyboardActionListener.kt", [
         ("KeyEvent.KEYCODE_VOICE_ASSIST -> switchToVoiceInputMethod()", "KeyEvent.KEYCODE_VOICE_ASSIST -> service.openUnifiedVoice()"),
+        ("                    \"menu_keyboard\" -> windowManager.attachWindow(SwitchOptionWindow(di))",
+         '''                    "unified_tools" -> windowManager.attachWindow(com.osfans.trime.unified.KeyboardToolsWindow(di))
+                    "unified_language" -> toggleUnifiedLanguage()
+                    "menu_keyboard" -> windowManager.attachWindow(SwitchOptionWindow(di))'''),
+        ("            private fun handleLiquidKeyboard(arg: String) {", '''            private fun toggleUnifiedLanguage() {
+                service.postRimeJob {
+                    if (selectedSchemaId() != "rime_ice") {
+                        if (selectSchema("rime_ice")) setRuntimeOption("ascii_mode", false)
+                    } else {
+                        val ascii = getRuntimeOption("ascii_mode")
+                        if (!ascii) {
+                            getRawInput().takeIf { it.isNotEmpty() }?.let {
+                                service.commitText(it)
+                                clearComposition()
+                            }
+                        }
+                        setRuntimeOption("ascii_mode", !ascii)
+                    }
+                }
+            }
+
+            private fun handleLiquidKeyboard(arg: String) {'''),
     ])
 
     app = output / "app/src/main"
@@ -304,9 +366,19 @@ def write_keyboard_theme(assets):
         main = main.replace(f"    root_background: {color}\n",
                             f"    root_background: {color}\n    keyboard_background: {color}\n")
     save(assets / "rime/bridge.trime.yaml", main)
-    toolbar = (theme / "bridge.custom.yaml").read_text(encoding="utf-8")
-    toolbar = toolbar.replace("      - action: VOICE_ASSIST\n        foreground: {font_size: 14, padding: 5}\n", "")
-    save(assets / "rime/bridge.custom.yaml", toolbar)
+    shutil.copy2(HERE / "keyboard/bridge.custom.yaml", assets / "rime/bridge.custom.yaml")
+    base = assets / "shared/tongwenfeng.trime.yaml"
+    text = base.read_text(encoding="utf-8")
+    language_key = '{click: unified_language, width: 12.5, key_text_size: "16", key_back_color: bgn, key_text_color: tgn}'
+    save(base, replace_pinned(text, base.name, [
+        ('{click: Keyboard_bqrw, label_symbol: "简洁", long_click: "{hide_key_symbol}{hide_key_hint}", swipe_down: Color_switch, swipe_up: Color_switch, width: 12.5, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}',
+         language_key),
+        ('{click: Keyboard_bqrw, long_click: Theme_settings, width: 12.5, key_text_size: "18", key_back_color: bgn, key_text_color: tgn}',
+         language_key),
+        ("{click: '/', long_click: liquid_keyboard_switch ,", "{click: '/', long_click: unified_symbols,"),
+        ('{click: Return, label_symbol: "wiki", popup: ["TrimeWiki", "Settings"], composing: Return1,',
+         '{click: Return, composing: Return1,'),
+    ]))
 
 
 def write_checksums(assets):

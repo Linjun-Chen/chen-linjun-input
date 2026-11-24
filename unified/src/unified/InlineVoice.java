@@ -218,7 +218,8 @@ public final class InlineVoice {
                     if (!prose) hint = null;
                     DictationEditor.Draft result = text.isEmpty() ? null
                         : DictationEditor.draft(text, hint, terms, tidy, remembered);
-                    finish(take, result, hint == null ? "" : hint.example, "没有听清");
+                    String example = hint != null && result != null && result.suggested != null ? hint.example : "";
+                    finish(take, result, example, "没有听清");
                 }
 
                 @Override public void failed() { finish(take, null, "", "识别中断，请重试"); }

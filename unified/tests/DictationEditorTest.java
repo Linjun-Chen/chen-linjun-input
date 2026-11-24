@@ -45,6 +45,38 @@ public final class DictationEditorTest {
         same("editor context", "我已经处理词频。", VoicePhraseHints.suggest("我已经处理磁屏。", earlier).text);
         same("no editor context", null, VoicePhraseHints.suggest("我已经处理磁屏。", ""));
         same("a driver is not Drive", null, VoicePhraseHints.suggest("我刚更新了gogle driver。", "云盘备份。"));
+        String snapshot = "手机每天同步磁屏快照。";
+        VoicePhraseHints.Suggestion snapshotHint = VoicePhraseHints.suggest(snapshot, "");
+        DictationEditor.Draft snapshotDraft = DictationEditor.draft(snapshot, snapshotHint, "", true);
+        same("snapshot can use the term directly", "手机每天同步词频快照。", snapshotDraft.formatted);
+        same("no extra review for an unambiguous term", null, snapshotDraft.suggested);
+        same("keep what the recognizer heard", snapshot, snapshotDraft.raw);
+        same("automatic correction follows the polish preference", snapshot,
+            DictationEditor.draft(snapshot, snapshotHint, "", false).formatted);
+        same("optional suggestion when automatic polishing is off", "手机每天同步词频快照。",
+            DictationEditor.draft(snapshot, snapshotHint, "", false).suggested);
+        String driveSync = "键盘用Google Drive同步频。";
+        same("cloud sync in a keyboard context", "键盘用 Google Drive 同步词频。",
+            DictationEditor.draft(driveSync, VoicePhraseHints.suggest(driveSync, ""), "", true).formatted);
+        for (String held : new String[] {
+            "手机每天同步磁屏快照，查看磁场。",
+            "磁屏快照在手机里。",
+            "手机拍摄磁屏快照。",
+            "记录电路的同步频。",
+            "手机每天同步磁屏幕后面的视频。",
+            "他照读了「手机每天同步磁屏快照」。",
+        }) {
+            same("avoid over-correcting context", held,
+                DictationEditor.draft(held, VoicePhraseHints.suggest(held, "词频"), "", true).formatted);
+        }
+        same("keep signal context from the editor", snapshot,
+            DictationEditor.draft(snapshot, VoicePhraseHints.suggest(snapshot, "目前在测量磁场。"), "", true).formatted);
+        String mixedConfidence = snapshot + "安装说明放到gitthub。";
+        DictationEditor.Draft mixed = DictationEditor.draft(mixedConfidence,
+            VoicePhraseHints.suggest(mixedConfidence, ""), "", true);
+        same("keep confident change alongside optional term", "手机每天同步词频快照。安装说明放到gitthub。", mixed.formatted);
+        same("other spellings await review", "手机每天同步词频快照。安装说明放到 GitHub。", mixed.suggested);
+        same("only the remaining term can be remembered", "repo.recognition", mixed.rememberableRule);
         same("unknown terms preserved", "请和袁梓淇确认。", DictationEditor.draft("请和袁梓淇确认。", null, "", true).formatted);
         same("personal term", "请让魏子琪和顾工来一下。",
             DictationEditor.draft("请让卫子琪和顾工来一下。", null, "卫子琪=魏子琪\n卫子=另一位", true).formatted);

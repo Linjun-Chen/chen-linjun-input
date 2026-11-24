@@ -113,16 +113,18 @@ public final class UiStyle {
     }
 
     public LinearLayout activityPage(Activity activity) {
+        FrameLayout viewport = new FrameLayout(activity);
+        viewport.setBackgroundColor(page);
         ScrollView scroll = new ScrollView(activity);
-        scroll.setBackgroundColor(page);
         scroll.setFillViewport(true);
+        viewport.addView(scroll, new FrameLayout.LayoutParams(-1, -1));
         int layout = View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
             | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION;
         int appearance = dark ? 0 : View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
         activity.getWindow().getDecorView().setSystemUiVisibility(layout | appearance);
         activity.getWindow().setStatusBarColor(Color.TRANSPARENT);
         activity.getWindow().setNavigationBarColor(Color.TRANSPARENT);
-        scroll.setOnApplyWindowInsetsListener((view, insets) -> {
+        viewport.setOnApplyWindowInsetsListener((view, insets) -> {
             if (Build.VERSION.SDK_INT >= 30) {
                 android.graphics.Insets bars = insets.getInsets(WindowInsets.Type.systemBars()
                     | WindowInsets.Type.displayCutout());
@@ -144,7 +146,7 @@ public final class UiStyle {
         content.setPadding(dp(20), dp(18), dp(20), dp(30));
         centered.addView(content, new FrameLayout.LayoutParams(-1, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
         scroll.addView(centered);
-        activity.setContentView(scroll);
+        activity.setContentView(viewport);
         return content;
     }
 

@@ -104,7 +104,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         setIntent(intent)
-        if (intent.getBooleanExtra("voice", false)) open(Page.VOICE)
+        open(if (intent.getBooleanExtra("voice", false)) Page.VOICE else Page.KEYBOARD)
     }
 
     override fun onStart() {
@@ -229,15 +229,19 @@ class UnifiedSettingsActivity : ComponentActivity() {
             background = style.fill(style.control, 13)
         }
         style.add(card, test, 10)
+        description(card, "「123」打数字和符号。「中/英」切换中文和英文直输。")
         action(card, "重试准备词库") { prepareKeyboard() }.id = RETRY_BUTTON
         val settings = section("外观与反馈")
         description(settings, "键盘配色跟随系统。")
         val prefs = AppPrefs.defaultInstance()
         val vibrate = prefs.keyboard.vibrateOnKeyPress
+        val sound = prefs.keyboard.soundOnKeyPress
         toggle(settings, "按键振动", vibrate.getValue()) { vibrate.setValue(it) }
-        action(settings, "布局、方案与高级设置") { startActivity(Intent(this, MainActivity::class.java)) }
+        toggle(settings, "按键音", sound.getValue()) { sound.setValue(it) }
         action(settings, "切换键盘") { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
+        val advanced = section("高级")
+        action(advanced, "键盘布局与方案") { startActivity(Intent(this, MainActivity::class.java)) }
         val version = section("版本与更新")
         description(version, "当前版本 ${BuildConfig.VERSION_NAME}")
         description(version, "下载同一签名的新版安装包，打开后点「更新」，可保留现有设置和学习词频。")
@@ -336,9 +340,10 @@ class UnifiedSettingsActivity : ComponentActivity() {
         action(context, if (terms.isEmpty()) "编辑自定义术语" else "编辑自定义术语（${terms.size} 条）") {
             editVoiceTerms(prefs)
         }
-        toggle(context, "整理口头禅、改口和列表", prefs.getBoolean("polish", true)) {
+        toggle(context, "自动整理听写结果", prefs.getBoolean("polish", true)) {
             prefs.edit().putBoolean("polish", it).apply()
         }
+        description(context, "去掉部分语气词，整理明确的改口和列表，并修正有明确上下文的术语。预览时可查看原文。")
         toggle(context, "参考输入框里的前文", prefs.getBoolean("context", true)) {
             prefs.edit().putBoolean("context", it).apply()
         }

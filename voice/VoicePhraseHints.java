@@ -15,19 +15,26 @@ final class VoicePhraseHints {
     private static final String DRIVE_ERRORS = "gogle[ -]?drive|googl[ -]?drive|gle drive";
     private static final String REPO = "源码|代码|仓库|开源|提交|发布|构建|代码库|repo|repository";
     private static final String SENTENCE_END = "。！？!?；;\r\n";
+    private static final Pattern KEYBOARD_WORKFLOW = Pattern.compile(INPUT + "|雾凇|Rime", Pattern.CASE_INSENSITIVE);
+    private static final Pattern SNAPSHOT_ACTION = Pattern.compile("(?:同步|备份|导入|导出|交换)$");
+    private static final Pattern DRIVE_SYNC = Pattern.compile("用[ \\t]*(?:" + DRIVE
+        + "|谷歌(?:云盘|云端硬盘))[ \\t]*(?:来|自动)?[ \\t]*同步$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern SIGNAL_CONTEXT = Pattern.compile(
+        "磁场|电磁|屏蔽|屏幕|仪器|传感器|显示器|信号|采样|相位|频谱|时钟|频率|赫兹|射频|电路|视频|图像");
     private static final Term[] TERMS = {
         new Term("Google Drive", latin(DRIVE) + "|谷歌[ ]?(?i:drive)(?![A-Za-z0-9_])",
             "云端|云盘|云硬盘|文件|备份|同步|上传|分享|cloud|upload|backup|sync"),
         new Term("drive.recognition", "Google Drive", latin(DRIVE_ERRORS),
             "云端|云盘|云硬盘|文件|备份|同步|上传|分享"),
         new Term("GitHub", latin("git[ -]?hub"), REPO),
-        new Term("repo.recognition", "GitHub", latin("gi[ -]?hub"), null),
+        new Term("repo.recognition", "GitHub", latin("gi[ -]?hub|gitthub|g[ -]?hub"), REPO + "|安装说明"),
         new Term("rime.recognition", "Rime", latin("rime|rme"), INPUT + "|方案|雾凇|部署"),
         new Term("SenseVoice", latin("sense[ -]?voice"), SPEECH),
+        new Term("sensevoice.recognition", "SenseVoice", latin("sense[ -]?voiceice|sensense[ -]?voice"), SPEECH),
         new Term("ONNX", latin("onnx"), SPEECH + "|推理|运行时"),
         new Term("vosk.recognition", "Vosk", latin("vosk|fost"), null),
         new Term("context.window", "上下文窗口", "上下闻窗口|上下文窗囗", "大模型|窗口大小|长度|截断|token"),
-        new Term("weasel.name", "小狼毫", "小狼嚎|小郎毫", INPUT + "|快照|输入长句"),
+        new Term("weasel.name", "小狼毫", "小狼嚎|小郎毫|小狼豪", INPUT + "|快照|输入长句"),
         new Term("frequency.homophones", "词频", "磁屏(?!蔽|幕)|词屏|词品", INPUT + "|同步[^。！？\n]{0,16}快照"),
         new Term("frequency.after-sync", "词频", "(?<=同步)(?:持屏|磁频)", INPUT + "|" + DRIVE + "|云端硬盘|快照"),
         new Term("frequency.missing-word", "词频", "(?<=同步)频(?=$|[。！？；，,.!?])",
@@ -45,36 +52,59 @@ final class VoicePhraseHints {
             boolean alreadyUsed = term.canonical.matcher(context).find();
             while (match.find()) {
                 if (match.group().equals(term.spelling)) continue;
+                String local = sentenceNear(recognized, match.start(), match.end());
+                boolean certain = term.spelling.equals("词频") && isKeyboardFrequency(recognized, context, local, match);
                 boolean supported = term.cues != null && (term.cues.matcher(context).find()
-                    || term.cues.matcher(sentenceNear(recognized, match.start(), match.end())).find());
-                if (alreadyUsed || supported) {
-                    changes.add(new Change(match.start(), match.end(), match.group(), term));
+                    || term.cues.matcher(local).find());
+                if (alreadyUsed || supported || certain) {
+                    changes.add(new Change(match.start(), match.end(), match.group(), term, certain));
                 }
             }
         }
         if (changes.isEmpty()) return null;
         changes.sort(Comparator.comparingInt(change -> change.start));
         StringBuilder alternative = new StringBuilder(recognized.length());
+        StringBuilder safe = new StringBuilder(recognized.length());
         Change first = null;
         Change firstCorrection = null;
+        Change firstUncertain = null;
         int corrections = 0;
+        int uncertain = 0;
         int edits = 0;
         int at = 0;
+        int safeAt = 0;
         for (Change change : changes) {
             if (change.start < at) continue;
             if (first == null) first = change;
-            if (!change.spellingOnly()) {
+            boolean spelling = change.spellingOnly();
+            if (!spelling) {
                 if (firstCorrection == null) firstCorrection = change;
                 corrections++;
+            }
+            if (change.certain || spelling) {
+                safe.append(recognized, safeAt, change.start).append(change.spelling);
+                safeAt = change.end;
+            } else {
+                if (firstUncertain == null) firstUncertain = change;
+                uncertain++;
             }
             alternative.append(recognized, at, change.start).append(change.spelling);
             at = change.end;
             edits++;
         }
-        Change example = firstCorrection == null ? first : firstCorrection;
+        Change example = firstUncertain != null ? firstUncertain : firstCorrection != null ? firstCorrection : first;
+        String safeText = corrections > uncertain ? safe.append(recognized, safeAt, recognized.length()).toString() : null;
         return new Suggestion(alternative.append(recognized, at, recognized.length()).toString(), edits,
             corrections == 0, example.before + " → " + example.spelling,
-            corrections == 1 ? firstCorrection.key : null);
+            corrections == 1 ? firstCorrection.key : null, safeText, uncertain == 1 ? firstUncertain.key : null);
+    }
+
+    private static boolean isKeyboardFrequency(String text, String context, String local, Matcher match) {
+        if (SIGNAL_CONTEXT.matcher(local).find() || SIGNAL_CONTEXT.matcher(context).find()) return false;
+        String left = text.substring(Math.max(0, match.start() - 32), match.start());
+        boolean isSnapshot = text.startsWith("快照", match.end()) && SNAPSHOT_ACTION.matcher(left).find();
+        if (isSnapshot && (KEYBOARD_WORKFLOW.matcher(local).find() || local.contains("手机"))) return true;
+        return match.group().equals("频") && DRIVE_SYNC.matcher(left).find() && KEYBOARD_WORKFLOW.matcher(local).find();
     }
 
     private static String lastSentence(String prefix) {
@@ -125,13 +155,18 @@ final class VoicePhraseHints {
         final boolean spellingOnly;
         final String example;
         final String key;
+        final String safeText;
+        final String remainingRule;
 
-        Suggestion(String text, int edits, boolean spellingOnly, String example, String key) {
+        Suggestion(String text, int edits, boolean spellingOnly, String example, String key,
+                String safeText, String remainingRule) {
             this.text = text;
             this.edits = edits;
             this.spellingOnly = spellingOnly;
             this.example = example;
             this.key = key;
+            this.safeText = safeText;
+            this.remainingRule = remainingRule;
         }
     }
 
@@ -141,13 +176,15 @@ final class VoicePhraseHints {
         final String before;
         final String spelling;
         final String key;
+        final boolean certain;
 
-        Change(int start, int end, String before, Term term) {
+        Change(int start, int end, String before, Term term, boolean certain) {
             this.start = start;
             this.end = end;
             this.before = before;
             this.spelling = term.spelling;
             this.key = term.key;
+            this.certain = certain;
         }
 
         boolean spellingOnly() {
