@@ -14,10 +14,8 @@ import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
 import android.provider.Settings
-import android.text.InputFilter
 import android.text.InputType
 import android.view.View
-import android.view.WindowManager
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.view.inputmethod.EditorInfo
@@ -189,8 +187,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
         body.requestFocus()
         keyboardState = null
         setupButton = null
-        heading(body, "随身输入", 31)
-        style.add(body, style.label("拼音、离线语音和词频同步", 14, style.muted, false), 3)
+        heading(body, "随身输入", 27)
 
         val tabs = LinearLayout(this)
         tabs.setPadding(style.dp(4), style.dp(4), style.dp(4), style.dp(4))
@@ -312,7 +309,8 @@ class UnifiedSettingsActivity : ComponentActivity() {
                 }
             }
         } else {
-            action(card, "打开试打框", true) {
+            val ready = keyboardSetup() == KeyboardSetup.ACTIVE
+            action(card, if (ready) "在试打框试用语音" else "设置键盘后试用", true) {
                 open(Page.KEYBOARD)
                 findViewById<EditText>(TEST_FIELD).let { edit ->
                     if (edit.isEnabled) {
@@ -325,6 +323,13 @@ class UnifiedSettingsActivity : ComponentActivity() {
         if (feedback.isNotBlank()) description(card, feedback)
 
         val prefs = getSharedPreferences("unified_voice", MODE_PRIVATE)
+        val terms = VoiceTermsDialog(this, style, prefs, ::render)
+        val common = section("常用术语")
+        description(common, "人名或术语反复听错时，填入识别结果和正确写法。")
+        action(common, "添加术语") { terms.showEditor() }
+        val count = terms.count
+        if (count > 0) action(common, "管理术语（$count 条）") { terms.showList() }
+
         val controls = section("录音")
         pauseSetting(controls, prefs)
         toggle(controls, "点麦克风直接录音", prefs.getBoolean("start_on_tap", true)) {
@@ -336,10 +341,6 @@ class UnifiedSettingsActivity : ComponentActivity() {
         description(controls, "遇到术语建议时仍会打开预览，等你确认。")
 
         val context = section("文字整理")
-        val terms = DictationEditor.parseTerms(prefs.getString("terms", "") ?: "")
-        action(context, if (terms.isEmpty()) "编辑自定义术语" else "编辑自定义术语（${terms.size} 条）") {
-            editVoiceTerms(prefs)
-        }
         toggle(context, "自动整理听写结果", prefs.getBoolean("polish", true)) {
             prefs.edit().putBoolean("polish", it).apply()
         }
@@ -384,50 +385,23 @@ class UnifiedSettingsActivity : ComponentActivity() {
         description(parent, "快速适合短句，长段给思考留出时间。每段最多 60 秒，也可以随时点停止。")
     }
 
-    private fun editVoiceTerms(prefs: SharedPreferences) {
-        val editor = EditText(this).apply {
-            setText(prefs.getString("terms", ""))
-            hint = "小狼嚎=小狼毫\ngogle drive=Google Drive"
-            inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_MULTI_LINE or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
-            imeOptions = EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING or EditorInfo.IME_FLAG_NO_EXTRACT_UI
-            minLines = 3
-            maxLines = 7
-            filters = arrayOf(InputFilter.LengthFilter(5000))
-        }
-        val content = style.column().apply {
-            setPadding(style.dp(24), style.dp(8), style.dp(24), 0)
-            val help = style.label("每行输入「识别写法=正确写法」。整理稿会采用你保存的写法。", 14, style.muted, false)
-            style.add(this, help, 0)
-            style.add(this, editor, 6)
-        }
-        val dialog = AlertDialog.Builder(this)
-            .setTitle("自定义语音术语")
-            .setView(content)
-            .setNegativeButton("取消", null)
-            .setPositiveButton("保存", null)
-            .create()
-        dialog.setOnShowListener {
-            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
-                val rules = editor.text.toString()
-                try {
-                    DictationEditor.parseTerms(rules)
-                } catch (badRule: IllegalArgumentException) {
-                    editor.error = badRule.message
-                    return@setOnClickListener
-                }
-                prefs.edit().putString("terms", rules).apply()
-                dialog.dismiss()
-                render()
-            }
-        }
-        dialog.window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_HIDDEN)
-        dialog.show()
+    private fun chooseUsbFolder() {
+        usbFolder.launch(Intent(Intent.ACTION_OPEN_DOCUMENT_TREE).apply {
+            addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION or Intent.FLAG_GRANT_WRITE_URI_PERMISSION or Intent.FLAG_GRANT_PERSISTABLE_URI_PERMISSION)
+        })
     }
 
     private fun syncPage() {
         val card = section("USB 词频交换")
-        description(card, "把电脑词频复制到手机的「下载/RimeExchange」，再选该文件夹。手机会合并并导出中英文词频。")
-        action(card, "选择交换文件夹", true) { usbFolder.launch(Intent(Intent.ACTION_OPEN_DOCUMENT_TREE)) }.isEnabled = !busy
+        val folder = LearningSync.usbFolderName(this)
+        if (folder == null) {
+            description(card, "把两份电脑词频快照复制到「下载」里的一个子文件夹，再选择它。")
+            action(card, "选择交换文件夹", true, ::chooseUsbFolder).isEnabled = !busy
+        } else {
+            description(card, "正在使用「$folder」。复制新的电脑快照后，点「再次交换」。")
+            action(card, "再次交换", true) { transfer { LearningSync.usb(this) } }.isEnabled = !busy
+            action(card, "更换文件夹", block = ::chooseUsbFolder).isEnabled = !busy
+        }
 
         val report = if (busy) "正在检查并合并词频…" else feedback.ifEmpty { LearningSync.lastResult(this) }
         if (report.isNotBlank()) {
@@ -435,15 +409,13 @@ class UnifiedSettingsActivity : ComponentActivity() {
             status.accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
         }
 
-        val cloud = section("Google Drive")
         val bound = LearningSync.connected(this)
         val hasDrive = runCatching { packageManager.getApplicationInfo("com.google.android.apps.docs", 0) }.isSuccess
-        description(cloud, when {
-            bound -> "已连接。安卓会在有网络时每小时安排一次同步。"
-            hasDrive -> "登录 Drive 后，选择同一交换目录的四份快照，即可开启自动同步。"
-            else -> "这台手机未安装 Google Drive，可直接使用上面的 USB 交换。"
-        })
-        if (bound || hasDrive) action(cloud, if (bound) "立即同步" else "连接四份 Drive 快照", true) {
+        if (!bound && !hasDrive) return
+        val cloud = section("Google Drive")
+        description(cloud, if (bound) "已连接。安卓会在有网络时约每小时安排同步。"
+            else "登录 Drive 后，选择同一交换目录的四份快照，即可开启自动同步。")
+        action(cloud, if (bound) "立即同步" else "连接四份 Drive 快照", true) {
             if (bound) transfer { LearningSync.drive(this) }
             else drivePicker.launch(Intent(Intent.ACTION_OPEN_DOCUMENT).apply {
                 addCategory(Intent.CATEGORY_OPENABLE)

@@ -42,6 +42,8 @@ internal suspend fun RimeSession.awaitKeyboardProfile() = withTimeoutOrNull(300_
 
 object LearningSync {
     private const val WORK = "unified-drive-learning"
+    private const val USB_TREE = "usb_tree"
+    private const val USB_NAME = "usb_name"
     private const val SEED = "android-setup-empty"
     private const val LIMIT = 24 * 1024 * 1024
     private const val HEADER = "RIME-SNAPSHOT-SHA256 "
@@ -160,13 +162,53 @@ object LearningSync {
         exchange(context, files, owner, null)
     }
 
-    suspend fun usb(context: Context, tree: Uri): String = serialized {
+    private fun savedUsbTree(context: Context) = prefs(context).getString(USB_TREE, null)?.let(Uri::parse)
+
+    private fun hasUsbGrant(resolver: ContentResolver, tree: Uri) = resolver.persistedUriPermissions.any {
+        it.uri == tree && it.isReadPermission && it.isWritePermission
+    }
+
+    fun usbFolderName(context: Context): String? {
+        val tree = savedUsbTree(context) ?: return null
+        if (!hasUsbGrant(context.contentResolver, tree)) return null
+        return prefs(context).getString(USB_NAME, "已选文件夹")
+    }
+
+    suspend fun usb(context: Context, chosenTree: Uri? = null): String = serialized {
+        val resolver = context.contentResolver
+        val tree = chosenTree ?: savedUsbTree(context) ?: throw IOException("请先选择交换文件夹。")
+        ensure(chosenTree != null || hasUsbGrant(resolver, tree), "交换文件夹授权已失效，请重新选择。")
         val root = DocumentsContract.buildDocumentUriUsingTree(tree, DocumentsContract.getTreeDocumentId(tree))
-        val children = children(context.contentResolver, root)
+        val children = children(resolver, root)
         val files = Dictionary.entries.associateWith {
             PairOfFiles(children[it.inbound] ?: throw IOException("目录缺少 ${it.inbound}。"), children[it.outbound])
         }
-        exchange(context, files, null, root)
+        val result = exchange(context, files, null, root)
+        if (chosenTree == null || rememberUsbFolder(context, tree, root)) result
+        else record(context, "$result 如需再次使用这个目录，请重新选择文件夹。")
+    }
+
+    private fun rememberUsbFolder(context: Context, tree: Uri, root: Uri): Boolean {
+        val resolver = context.contentResolver
+        val previous = savedUsbTree(context)
+        val hadGrant = hasUsbGrant(resolver, tree)
+        try {
+            resolver.takePersistableUriPermission(tree, READ or WRITE)
+        } catch (_: SecurityException) {
+            return false
+        }
+        val label = runCatching { displayName(resolver, root) }.getOrDefault("已选文件夹")
+        val preferences = prefs(context)
+        val previousName = preferences.getString(USB_NAME, null)
+        if (!preferences.edit().putString(USB_TREE, tree.toString()).putString(USB_NAME, label).commit()) {
+            preferences.edit().putString(USB_TREE, previous?.toString()).putString(USB_NAME, previousName).apply()
+            if (!hadGrant) runCatching { resolver.releasePersistableUriPermission(tree, READ or WRITE) }
+            return false
+        }
+        if (previous != null && previous != tree) {
+            runCatching { resolver.releasePersistableUriPermission(previous, READ or WRITE) }
+        }
+        return true
     }
 
     private suspend fun <T> serialized(block: suspend () -> T): T = withContext(Dispatchers.IO) { lock.withLock { block() } }
