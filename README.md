@@ -2,7 +2,7 @@
 
 面向 Android 的 Rime 键盘，提供雾凇拼音、小鹤双拼、英文联想、离线听写和电脑词频交换。同一个 APK 包含键盘、设置、词库和离线语音。
 
-从私人测试 PR 取得 **随身输入-arm64.apk**。旧版记录见 [GitHub 发布页](https://github.com/example.invalid/archived-input/releases)。
+从当前测试记录的「安装」段落下载 **随身输入-arm64.apk**。 [测试记录与下载入口](https://github.com/example.invalid/archived-input/pull/1)
 
 适用于 Android 8 或更新版本的 ARM64 手机。离线翻译需要 Android 9 或更新版本。首次安装建议预留约 3 GB 空间。
 
@@ -26,6 +26,6 @@
 
 键盘配色跟随手机系统。[完整使用说明](unified/README.md)包含 HyperOS 安装路径、USB 词频交换和 Drive 设置。
 
-在「高级 → 诊断与自检」可跑 50 条样本，比较首选、前七候选和引擎耗时。DeepSeek 清单的逐项结果见 [Beta.11 测试记录](unified/BETA-11.md) 和 [Beta.12 复测](unified/BETA-12.md)。
+在「高级 → 诊断与自检」可跑 50 条样本，比较首选、前七候选和引擎耗时。 [最新真机复测](unified/BETA-13.md) · [DeepSeek 逐项验收](unified/BETA-11.md#9-测试清单)
 
 [从源码构建与测试](unified/BUILD.md) · [第三方组件与许可](unified/THIRD_PARTY.md)

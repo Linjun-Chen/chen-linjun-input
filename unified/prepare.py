@@ -96,8 +96,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10012"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.12"'),
+        ("versionCode = 20261101", "versionCode = 10013"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.13"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -656,7 +656,12 @@ def apply_settings_shortcuts(source, output):
         ("        ) { context.dp(it) }\n\n    private val expandKeypressArea",
          "        ) { context.dp(it) }.let { height ->\n"
          "            val scale = AppPrefs.defaultInstance().keyboard.heightScale.getValue().coerceIn(85, 130)\n"
-         "            (height * scale + 50) / 100\n"
+         "            val scaled = (height * scale + 50) / 100\n"
+         "            val availableDp = context.resources.configuration.screenHeightDp\n"
+         "            if (context.isLandscapeMode() && availableDp in 1..479) {\n"
+         "                // Leave space above the keyboard for the current editor on short screens.\n"
+         "                scaled.coerceAtMost(context.dp(availableDp * 48 / 100))\n"
+         "            } else scaled\n"
          "        }\n\n    private val expandKeypressArea"),
         ("            val isSplit = context.isLandscapeMode() && landscapePercent > 0",
          '''            val isSplit = context.resources.configuration.smallestScreenWidthDp >= 600 &&

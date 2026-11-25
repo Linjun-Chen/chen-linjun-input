@@ -6,6 +6,7 @@ import android.content.Context;
 import android.content.res.ColorStateList;
 import android.content.res.Configuration;
 import android.graphics.Color;
+import android.graphics.Rect;
 import android.graphics.Typeface;
 import android.graphics.drawable.GradientDrawable;
 import android.graphics.drawable.RippleDrawable;
@@ -14,6 +15,7 @@ import android.view.Gravity;
 import android.view.View;
 import android.view.WindowInsets;
 import android.widget.Button;
+import android.widget.EditText;
 import android.widget.FrameLayout;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
@@ -121,11 +123,15 @@ public final class UiStyle {
         viewport.setBackgroundColor(page);
         ScrollView scroll = new ScrollView(activity);
         scroll.setFillViewport(true);
+        FrameLayout header = fixedHeader == null ? null : centerPage(activity, fixedHeader);
         if (fixedHeader != null) {
             fixedHeader.setPadding(dp(20), dp(12), dp(20), dp(8));
-            viewport.addView(centerPage(activity, fixedHeader), new LinearLayout.LayoutParams(-1, -2));
+            viewport.addView(header, new LinearLayout.LayoutParams(-1, -2));
         }
         viewport.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1f));
+        if (Build.VERSION.SDK_INT >= 30) {
+            activity.getWindow().setDecorFitsSystemWindows(false);
+        }
         int layout = View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
             | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION;
         int appearance = dark ? 0 : View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
@@ -136,12 +142,25 @@ public final class UiStyle {
             if (Build.VERSION.SDK_INT >= 30) {
                 android.graphics.Insets bars = insets.getInsets(WindowInsets.Type.systemBars()
                     | WindowInsets.Type.displayCutout());
-                view.setPadding(bars.left, bars.top, bars.right, bars.bottom);
+                int imeBottom = insets.getInsets(WindowInsets.Type.ime()).bottom;
+                view.setPadding(bars.left, bars.top, bars.right, Math.max(bars.bottom, imeBottom));
+                if (header != null) {
+                    boolean shortLandscape = activity.getResources().getConfiguration().orientation
+                        == Configuration.ORIENTATION_LANDSCAPE && imeBottom > bars.bottom;
+                    header.setVisibility(shortLandscape ? View.GONE : View.VISIBLE);
+                }
             } else {
                 view.setPadding(insets.getSystemWindowInsetLeft(), insets.getSystemWindowInsetTop(),
                     insets.getSystemWindowInsetRight(), insets.getSystemWindowInsetBottom());
             }
             return insets;
+        });
+        scroll.addOnLayoutChangeListener((view, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom) -> {
+            if (bottom - top == oldBottom - oldTop) return;
+            View focused = scroll.findFocus();
+            if (focused instanceof EditText) {
+                focused.requestRectangleOnScreen(new Rect(0, 0, focused.getWidth(), focused.getHeight()), true);
+            }
         });
         LinearLayout content = column();
         content.setPadding(dp(20), fixedHeader == null ? dp(18) : 0, dp(20), dp(30));
