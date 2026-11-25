@@ -8,11 +8,16 @@ import android.graphics.drawable.InsetDrawable
 import android.graphics.drawable.StateListDrawable
 import android.text.InputFilter
 import android.text.InputType
+import android.text.TextWatcher
+import android.text.Editable
 import android.view.View
 import android.view.WindowManager
 import android.view.inputmethod.EditorInfo
 import android.widget.EditText
 import android.widget.ScrollView
+import android.widget.LinearLayout
+import java.text.DateFormat
+import java.util.Date
 import local.rime.ui.UiStyle
 
 internal class VoiceTermsDialog(
@@ -20,23 +25,89 @@ internal class VoiceTermsDialog(
     private val style: UiStyle,
     private val prefs: SharedPreferences,
     private val changed: () -> Unit,
+    private val toPhrase: (String) -> Unit = {},
 ) {
     private fun terms() = DictationEditor.parseTerms(prefs.getString("terms", "").orEmpty())
 
     val count get() = terms().size
 
     fun showList() {
-        val entries = terms().entries.toList()
-        show(AlertDialog.Builder(context)
-            .setTitle("已添加的术语")
-            .setItems(entries.map { "${it.key} → ${it.value}" }.toTypedArray()) { _, index ->
-                showEditor(entries[index].key)
+        val usage = VoiceTermHistory.usage(prefs)
+        val entries = terms().entries.sortedWith(compareByDescending<Map.Entry<String, String>> {
+            usage.optJSONObject(it.key)?.optLong("hits") ?: 0L
+        }.thenBy { it.value })
+        val search = EditText(context).apply {
+            hint = "搜索识别写法或正确写法"
+            textSize = 16f
+            setSingleLine(true)
+            imeOptions = EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING
+        }
+        val rows = style.column()
+        val content = style.column().apply {
+            val edge = style.dp(18)
+            setPadding(edge, 0, edge, style.dp(8))
+            style.add(this, search, 0)
+            addView(ScrollView(context).apply { addView(rows) }, LinearLayout.LayoutParams(-1, style.dp(236)))
+        }
+        val dialog = AlertDialog.Builder(context).setTitle("语音术语").setView(content)
+            .setNegativeButton("完成", null).create()
+        fun refresh() {
+            rows.removeAllViews()
+            val query = search.text.toString().trim()
+            val matches = entries.filter { it.key.contains(query, true) || it.value.contains(query, true) }
+            if (matches.isEmpty()) style.add(rows, style.label("没有匹配的术语", 15, style.muted, false), 10)
+            for ((source, target) in matches) {
+                style.add(rows, style.button("$source → $target", false) { dialog.dismiss(); showEditor(source) }, 6)
+                val stats = usage.optJSONObject(source) ?: continue
+                val date = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT).format(Date(stats.optLong("last")))
+                style.add(rows, style.label("命中 ${stats.optLong("hits")} 次 · $date", 13, style.muted, false), 2)
             }
-            .setNegativeButton("关闭", null)
-            .create())
+        }
+        search.addTextChangedListener(object : TextWatcher {
+            override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
+            override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = refresh()
+            override fun afterTextChanged(s: Editable?) = Unit
+        })
+        refresh()
+        dialog.window?.setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_STATE_ALWAYS_HIDDEN or
+            WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE)
+        show(dialog)
     }
 
-    fun showEditor(original: String? = null) {
+    fun showSuggestions() {
+        val recent = VoiceTermHistory.recent(prefs)
+        val entries = terms()
+        val pending = (0 until recent.length()).map { recent.optString(it).split(" → ", limit = 2) }
+            .filter { it.size == 2 && it[0] !in entries && !invalid(it[0]) && !invalid(it[1]) }
+        if (pending.isEmpty()) {
+            show(AlertDialog.Builder(context).setTitle("最近术语建议")
+                .setMessage("听写预览出现可修正的术语后，会在这里显示。").setPositiveButton("完成", null).create())
+            return
+        }
+        val selected = BooleanArray(pending.size)
+        val dialog = AlertDialog.Builder(context).setTitle("选择要记住的术语")
+            .setMultiChoiceItems(pending.map { it.joinToString(" → ") }.toTypedArray(), selected) { _, index, value ->
+                selected[index] = value
+            }
+            .setNegativeButton("取消", null)
+            .setPositiveButton("添加", null)
+            .create()
+        dialog.setOnShowListener {
+            dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
+                val rules = pending.filterIndexed { index, _ -> selected[index] }
+                    .joinToString("\n") { (source, target) -> "$source=$target" }
+                val count = runCatching { mergeTerms(prefs, rules) }.getOrElse {
+                    android.widget.Toast.makeText(context, it.message, android.widget.Toast.LENGTH_SHORT).show()
+                    return@setOnClickListener
+                }
+                if (count > 0) changed()
+                dialog.dismiss()
+            }
+        }
+        show(dialog)
+    }
+
+    fun showEditor(original: String? = null, suggested: String = "") {
         val entries = terms()
         val content = style.column().apply {
             val edge = style.dp(24)
@@ -69,7 +140,7 @@ internal class VoiceTermsDialog(
             return edit
         }
         val heard = field("识别成了", "例如 小狼嚎", original.orEmpty(), EditorInfo.IME_ACTION_NEXT)
-        val correct = field("应该写成", "例如 小狼毫", original?.let { entries[it] }.orEmpty(), EditorInfo.IME_ACTION_DONE)
+        val correct = field("应该写成", "例如 小狼毫", original?.let { entries[it] } ?: suggested.take(48), EditorInfo.IME_ACTION_DONE)
         heard.nextFocusForwardId = correct.id
         val builder = AlertDialog.Builder(context)
             .setTitle(if (original == null) "添加语音术语" else "编辑语音术语")
@@ -77,6 +148,7 @@ internal class VoiceTermsDialog(
             .setNegativeButton("取消", null)
             .setPositiveButton("保存", null)
         if (original != null) {
+            style.add(content, style.button("同时加到拼音短语", false) { toPhrase(entries.getValue(original)) }, 8)
             builder.setNeutralButton("删除") { _, _ ->
                 show(AlertDialog.Builder(context)
                     .setTitle("删除这条术语？")
@@ -139,5 +211,18 @@ internal class VoiceTermsDialog(
     private fun save(entries: Map<String, String>) {
         prefs.edit().putString("terms", entries.entries.joinToString("\n") { "${it.key}=${it.value}" }).apply()
         changed()
+    }
+
+    companion object {
+        fun mergeTerms(prefs: SharedPreferences, rules: String): Int {
+            val incoming = DictationEditor.parseTerms(rules.removePrefix("\uFEFF"))
+            val entries = DictationEditor.parseTerms(prefs.getString("terms", "").orEmpty())
+            val additions = incoming.filterKeys { it !in entries }
+            require(entries.size + additions.size <= 50) { "最多可保存 50 条语音术语。" }
+            require(prefs.edit().putString("terms", (entries + additions).entries.joinToString("\n") { "${it.key}=${it.value}" }).commit()) {
+                "术语未保存，请重试。"
+            }
+            return additions.size
+        }
     }
 }

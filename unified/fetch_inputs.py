@@ -10,11 +10,12 @@ import sys
 import tempfile
 from urllib.request import Request, urlopen
 
-from prepare import ICE_REVISION, UPSTREAM, verify
+from prepare import ICE_REVISION, TRANSLATION_MODELS, UPSTREAM, verify
 
 
 TRIME = "https://github.com/osfans/trime"
 SHERPA = "https://github.com/k2-fsa/sherpa-onnx/releases/download/v1.12.26"
+FOXLET = "https://github.com/yinvoke/foxlet-translate/releases/download/v0.5.0"
 SENSEVOICE = (
     "https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/"
     "resolve/2365baeacb507f821a0c8120fcee3d484dba7a07"
@@ -27,6 +28,9 @@ INPUTS = {
     "aar": ("sherpa-static.aar", f"{SHERPA}/sherpa-onnx-static-link-onnxruntime-1.12.26.aar"),
     "model.int8.onnx": ("sensevoice/model.int8.onnx", f"{SENSEVOICE}/model.int8.onnx"),
     "tokens.txt": ("sensevoice/tokens.txt", f"{SENSEVOICE}/tokens.txt"),
+    "foxlet": ("foxlet/foxlet-v0.5.0.aar", f"{FOXLET}/foxlet-v0.5.0.aar"),
+    "foxlet-license": ("foxlet/LICENSE", "https://raw.githubusercontent.com/yinvoke/foxlet-translate/v0.5.0/LICENSE"),
+    "mozilla-license": ("foxlet/MPL-2.0.txt", "https://raw.githubusercontent.com/mozilla/firefox-translations-models/main/LICENSE"),
 }
 
 
@@ -63,12 +67,20 @@ def main():
             download(cache / relative, url, UPSTREAM[key])
         except (OSError, ValueError) as error:
             parser.exit(1, f"{relative}: {error}\n")
+    for pair in TRANSLATION_MODELS:
+        folder = cache / "foxlet" / f"{pair['from']}-{pair['to']}"
+        for model in pair["files"]:
+            try:
+                download(folder / model["name"], model["url"], model["sha256"])
+            except (OSError, ValueError) as error:
+                parser.exit(1, f"{model['name']}: {error}\n")
     subprocess.run([sys.executable, str(Path(__file__).with_name("prepare.py")),
                     "--trime-source", str(cache / INPUTS["source"][0]),
                     "--trime-apk", str(cache / INPUTS["apk"][0]),
                     "--rime-ice", str(cache / INPUTS["rime-ice"][0]),
                     "--voice-aar", str(cache / INPUTS["aar"][0]),
                     "--model-dir", str(cache / "sensevoice"),
+                    "--foxlet-dir", str(cache / "foxlet"),
                     "--build-dir", str(args.build_dir.resolve())], check=True)
 
 

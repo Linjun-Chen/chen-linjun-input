@@ -5,6 +5,7 @@ import android.content.res.AssetManager;
 import android.os.SystemClock;
 import android.util.Log;
 import java.io.IOException;
+import java.util.Arrays;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
@@ -19,6 +20,7 @@ final class VoiceRuntime {
     private final VoiceEngine engine = new VoiceEngine();
     private ScheduledFuture<?> unload;
     private int panels;
+    private volatile String status = "";
 
     private VoiceRuntime() { worker.setRemoveOnCancelPolicy(true); }
 
@@ -26,6 +28,10 @@ final class VoiceRuntime {
         if (++panels != 1) return;
         if (unload != null) unload.cancel(false);
         unload = null;
+        warmModel(assets);
+    }
+
+    private void warmModel(AssetManager assets) {
         worker.execute(() -> {
             try {
                 if (engine.isLoaded()) Log.i(TAG, "Model reused");
@@ -38,24 +44,50 @@ final class VoiceRuntime {
 
     synchronized void detach() {
         if (--panels != 0) return;
-        unload = worker.schedule(engine::close, IDLE_SECONDS, TimeUnit.SECONDS);
+        unload = worker.schedule(() -> {
+            engine.close();
+            status = "";
+        }, IDLE_SECONDS, TimeUnit.SECONDS);
     }
 
     interface Result {
-        void decoded(String text, VoicePhraseHints.Suggestion suggestion);
+        void decoded(String text, VoicePhraseHints.Suggestion suggestion, long firstMs);
         void failed();
     }
 
-    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, Result result) {
+    String state(AssetManager assets) {
+        if (!status.isEmpty()) return status;
+        try {
+            return Arrays.asList(assets.list("speech")).contains("model.int8.onnx") ? "已内置 · 按需加载" : "缺失";
+        } catch (IOException error) {
+            return "缺失";
+        }
+    }
+
+    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous, Result result) {
         worker.execute(() -> {
             if (take.cancel) return;
             try {
                 ensureLoaded(assets);
                 if (take.cancel) return;
                 long started = SystemClock.elapsedRealtime();
-                String text = engine.decode(samples);
+                StringBuilder text = new StringBuilder();
+                long firstMs = -1;
+                int from = 0;
+                do {
+                    if (take.cancel) return;
+                    int to = continuous ? VoiceCapture.segmentEnd(samples, from) : samples.length;
+                    String part = engine.decode(from == 0 && to == samples.length ? samples : Arrays.copyOfRange(samples, from, to));
+                    if (!part.isEmpty()) {
+                        if (firstMs < 0) firstMs = SystemClock.elapsedRealtime() - take.endedAt;
+                        if (text.length() != 0 && "。！？.!?，,：:\n".indexOf(text.charAt(text.length() - 1)) < 0) text.append('。');
+                        text.append(part);
+                    }
+                    from = to;
+                } while (from < samples.length);
+                String utterance = text.toString();
                 Log.i(TAG, "Utterance decoded in " + (SystemClock.elapsedRealtime() - started) + " ms");
-                if (!take.cancel) result.decoded(text, VoicePhraseHints.suggest(text, prefix));
+                if (!take.cancel) result.decoded(utterance, VoicePhraseHints.suggest(utterance, prefix), firstMs);
             } catch (IOException | RuntimeException | LinkageError error) {
                 Log.e(TAG, "Decoding failed: " + error.getClass().getSimpleName());
                 if (!take.cancel) result.failed();
@@ -66,7 +98,14 @@ final class VoiceRuntime {
     private void ensureLoaded(AssetManager assets) throws IOException {
         if (engine.isLoaded()) return;
         long started = SystemClock.elapsedRealtime();
-        engine.prepare(assets);
+        status = "加载中";
+        try {
+            engine.prepare(assets);
+            status = "已就绪";
+        } catch (IOException | RuntimeException | LinkageError error) {
+            status = "加载失败";
+            throw error;
+        }
         Log.i(TAG, "Model loaded in " + (SystemClock.elapsedRealtime() - started) + " ms");
     }
 }

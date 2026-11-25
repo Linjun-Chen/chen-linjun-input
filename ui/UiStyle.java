@@ -113,11 +113,19 @@ public final class UiStyle {
     }
 
     public LinearLayout activityPage(Activity activity) {
-        FrameLayout viewport = new FrameLayout(activity);
+        return activityPage(activity, null);
+    }
+
+    public LinearLayout activityPage(Activity activity, LinearLayout fixedHeader) {
+        LinearLayout viewport = column();
         viewport.setBackgroundColor(page);
         ScrollView scroll = new ScrollView(activity);
         scroll.setFillViewport(true);
-        viewport.addView(scroll, new FrameLayout.LayoutParams(-1, -1));
+        if (fixedHeader != null) {
+            fixedHeader.setPadding(dp(20), dp(12), dp(20), dp(8));
+            viewport.addView(centerPage(activity, fixedHeader), new LinearLayout.LayoutParams(-1, -2));
+        }
+        viewport.addView(scroll, new LinearLayout.LayoutParams(-1, 0, 1f));
         int layout = View.SYSTEM_UI_FLAG_LAYOUT_STABLE | View.SYSTEM_UI_FLAG_LAYOUT_FULLSCREEN
             | View.SYSTEM_UI_FLAG_LAYOUT_HIDE_NAVIGATION;
         int appearance = dark ? 0 : View.SYSTEM_UI_FLAG_LIGHT_STATUS_BAR | View.SYSTEM_UI_FLAG_LIGHT_NAVIGATION_BAR;
@@ -136,6 +144,13 @@ public final class UiStyle {
             return insets;
         });
         LinearLayout content = column();
+        content.setPadding(dp(20), fixedHeader == null ? dp(18) : 0, dp(20), dp(30));
+        scroll.addView(centerPage(activity, content));
+        activity.setContentView(viewport);
+        return content;
+    }
+
+    private FrameLayout centerPage(Activity activity, LinearLayout content) {
         FrameLayout centered = new FrameLayout(activity) {
             @Override protected void onMeasure(int width, int height) {
                 FrameLayout.LayoutParams placement = (FrameLayout.LayoutParams) content.getLayoutParams();
@@ -143,11 +158,8 @@ public final class UiStyle {
                 super.onMeasure(width, height);
             }
         };
-        content.setPadding(dp(20), dp(18), dp(20), dp(30));
         centered.addView(content, new FrameLayout.LayoutParams(-1, -2, Gravity.TOP | Gravity.CENTER_HORIZONTAL));
-        scroll.addView(centered);
-        activity.setContentView(viewport);
-        return content;
+        return centered;
     }
 
     public void add(LinearLayout target, View child, int topDp) {

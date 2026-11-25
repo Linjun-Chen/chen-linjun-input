@@ -127,23 +127,45 @@ internal object ImeSelfTest {
                 throw ReplayFailure("自检找不到雾凇方案。请检查安装包版本。")
             }
             Rime.setRimeOption("ascii_mode", false)
-            val corpus = assets.open("ime-selftest.tsv").use { it.readBytes() }
+            show(Progress(Phase.REPLAY, 0, 50))
+            val baseline = measureCorpus(assets, "ime-selftest.tsv", 30, "zh-v1") { completed ->
+                show(Progress(Phase.REPLAY, completed, 50))
+            }
+            val holdout = measureCorpus(assets, "ime-holdout.tsv", 20, "zh-holdout-v1") { completed ->
+                show(Progress(Phase.REPLAY, 30 + completed, 50))
+            }
+            return baseline.put("v", 2).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA)
+                .put("profile_sha256", bundle).put("rank_limit", LIMIT).put("holdout", holdout)
+        } finally {
+            Rime.unregisterRimeMessageHandler(handler)
+            Rime.exitRime()
+        }
+    }
+
+    private suspend fun measureCorpus(
+        assets: AssetManager,
+        filename: String,
+        size: Int,
+        suite: String,
+        show: (Long) -> Unit,
+    ): JSONObject {
+            val corpus = assets.open(filename).use { it.readBytes() }
             val corpusDigest = MessageDigest.getInstance("SHA-256").digest(corpus).joinToString("") {
                 "%02x".format(it.toInt() and 0xff)
             }
             val cases = corpus.toString(Charsets.UTF_8).lineSequence()
                 .filter { it.isNotBlank() && !it.startsWith('#') }.map { it.split('\t') }.toList()
-            if (cases.size != 30 || cases.any { fields ->
+            if (cases.size != size || cases.any { fields ->
                     fields.size != 3 || fields[1].isEmpty() || fields[2].isEmpty() ||
                         !fields[1].all { it in 'a'..'z' || it == '\'' }
-                } || cases.map { it[1] }.distinct().size != 30
+                } || cases.map { it[1] }.distinct().size != size
             ) throw ReplayFailure("自检语料格式有误。请检查安装包版本。")
 
             val failures = JSONArray()
             val samples = JSONArray()
             val durations = ArrayList<Double>(cases.size - 1)
             var hits = 0
-            show(Progress(Phase.REPLAY, 0, cases.size.toLong()))
+            var topSeven = 0
             for ((caseIndex, fields) in cases.withIndex()) {
                 val (category, input, expected) = fields
                 val warm = replay(input)
@@ -166,7 +188,8 @@ internal object ImeSelfTest {
                     .put("ranking_consistent", consistent)
                 samples.put(sample)
                 if (index == 0) hits++ else failures.put(sample)
-                show(Progress(Phase.REPLAY, caseIndex + 1L, cases.size.toLong()))
+                if (index in 0..6) topSeven++
+                show(caseIndex + 1L)
             }
             val ranked = durations.sorted()
             val mean = durations.average()
@@ -176,19 +199,13 @@ internal object ImeSelfTest {
                 .put("warmups_per_case", 1).put("timed_runs_per_case", TIMED_RUNS)
                 .put("per_case", "median").put("excluded_case_indices", JSONArray(listOf(1)))
                 .put("sample_count", durations.size)
-            return JSONObject().put("v", 2).put("build", BuildConfig.VERSION_NAME)
-                .put("schema", SCHEMA).put("cases", cases.size)
-                .put("corpus", "zh-v1").put("corpus_sha256", corpusDigest)
-                .put("profile_sha256", bundle).put("rank_limit", LIMIT)
+            return JSONObject().put("cases", cases.size).put("corpus", suite).put("corpus_sha256", corpusDigest)
                 .put("first_candidate_count", hits).put("first_candidate_hit", hits.toDouble() / cases.size)
+                .put("top_seven_count", topSeven)
                 .put("timing", timing)
                 .put("avg_latency_ms", mean).put("p50_ms", ranked[ranked.size / 2])
                 .put("p90_ms", ranked[ceil(ranked.size * 0.9).toInt() - 1]).put("stddev_ms", stddev)
                 .put("failures", failures).put("samples", samples)
-        } finally {
-            Rime.unregisterRimeMessageHandler(handler)
-            Rime.exitRime()
-        }
     }
 
     private data class Replay(val candidates: List<String>, val elapsedMs: Double)

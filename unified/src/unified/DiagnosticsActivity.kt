@@ -263,7 +263,7 @@ class ImeSelfTestActivity : ComponentActivity() {
         val style = UiStyle(this)
         val body = style.activityPage(this)
         body.keepScreenOn = true
-        style.add(body, style.label("30 句自检", 26, style.ink, true), 0)
+        style.add(body, style.label("50 句自检", 26, style.ink, true), 0)
         val card = style.card(body, "")
         val result = style.label("准备词库", 16, style.ink, false).apply {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
@@ -315,12 +315,17 @@ class ImeSelfTestActivity : ComponentActivity() {
                     }
                 }
                 result.text = "${replaySummary(output.report)}\n已保存 ${output.name}"
-                val misses = output.report.getJSONArray("failures")
-                for (i in 0 until misses.length()) {
-                    val item = misses.getJSONObject(i)
-                    val rank = if (item.isNull("rank")) "前 50 个候选未出现" else "排第 ${item.getInt("rank")} 位"
-                    style.add(card, style.label("${item.getString("expect")} · $rank", 15, style.ink, true), 12)
-                    style.add(card, style.label("首选 ${item.getString("got").ifEmpty { "空" }}", 14, style.muted, false), 3)
+                val suites = listOf("固定样本" to output.report, "独立样本" to output.report.getJSONObject("holdout"))
+                for ((name, suite) in suites) {
+                    val misses = suite.getJSONArray("failures")
+                    if (misses.length() == 0) continue
+                    style.add(card, style.label(name, 16, style.ink, true), 14)
+                    for (i in 0 until misses.length()) {
+                        val item = misses.getJSONObject(i)
+                        val rank = if (item.isNull("rank")) "前 50 个候选未出现" else "排第 ${item.getInt("rank")} 位"
+                        style.add(card, style.label("${item.getString("expect")} · $rank", 15, style.ink, true), 12)
+                        style.add(card, style.label("首选 ${item.getString("got").ifEmpty { "空" }}", 14, style.muted, false), 3)
+                    }
                 }
             } catch (cancel: CancellationException) {
                 if (cancelled) result.text = "已取消，未保存报告。"
@@ -373,8 +378,14 @@ private fun replaySummary(report: JSONObject): String {
     } else {
         "旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms"
     }
-    return "${report.getInt("first_candidate_count")}/${report.getInt("cases")} 句首选命中 · $percent%\n" +
-        "$latency\n${report.getString("build")}"
+    return buildString {
+        append("固定样本 ${report.getInt("first_candidate_count")}/${report.getInt("cases")} 首选 · $percent%\n")
+        report.optJSONObject("holdout")?.let {
+            append("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选")
+            append(" · ${it.getInt("top_seven_count")}/${it.getInt("cases")} 进前七\n")
+        }
+        append(latency).append('\n').append(report.getString("build"))
+    }
 }
 
 private fun eventSummary(events: List<JSONObject>): String? {

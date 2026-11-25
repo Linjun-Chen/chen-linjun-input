@@ -17,6 +17,7 @@ import androidx.work.WorkerParameters
 import com.osfans.trime.core.data.UserDataManager
 import com.osfans.trime.daemon.RimeDaemon
 import com.osfans.trime.daemon.RimeSession
+import com.osfans.trime.data.userdict.UserDictManager
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.delay
@@ -33,6 +34,8 @@ import java.security.MessageDigest
 import java.text.DateFormat
 import java.util.Date
 import java.util.concurrent.TimeUnit
+import org.json.JSONArray
+import org.json.JSONObject
 
 internal suspend fun RimeSession.awaitKeyboardProfile() = withTimeoutOrNull(300_000) {
     // Trime's dispatcher can accept jobs while librime is still deploying the initial schemas.
@@ -42,6 +45,7 @@ internal suspend fun RimeSession.awaitKeyboardProfile() = withTimeoutOrNull(300_
 
 object LearningSync {
     private const val WORK = "unified-drive-learning"
+    private const val USB_WORK = "unified-usb-learning"
     private const val USB_TREE = "usb_tree"
     private const val USB_NAME = "usb_name"
     private const val SEED = "android-setup-empty"
@@ -54,21 +58,73 @@ object LearningSync {
     private val installedId = Regex("""(?m)^installation_id:\s*["']?([A-Za-z0-9_-]{1,80})["']?\s*$""")
     private val lock = Mutex()
 
-    private enum class Dictionary(val database: String, val inbound: String) {
+    internal enum class Dictionary(val database: String, val inbound: String) {
         CHINESE("rime_ice", "电脑-中文.rimesnap"), ENGLISH("personal_english", "电脑-英文.rimesnap");
 
         val outbound get() = "$database.userdb.txt"
+        val title get() = if (this == CHINESE) "中文" else "英文"
 
-        fun empty() = ("# Rime user dictionary\n#@/db_name\t$database\n#@/db_type\tuserdb\n" +
-            "#@/tick\t0\n#@/user_id\t$SEED\n").encodeToByteArray()
+        fun empty(owner: String = SEED) = ("# Rime user dictionary\n#@/db_name\t$database\n#@/db_type\tuserdb\n" +
+            "#@/tick\t0\n#@/user_id\t$owner\n").encodeToByteArray()
     }
 
-    private data class Snapshot(val bytes: ByteArray, val owner: String, val tick: Long)
+    private data class Snapshot(val bytes: ByteArray, val owner: String, val tick: Long) {
+        val records by lazy { readRows(this) }
+    }
     private data class PairOfFiles(val inbound: Uri, val outbound: Uri?)
+    internal enum class Strategy(val title: String) {
+        MAXIMUM("取大"), COUNT("按输入次数"), RECENT("按快照时间"),
+    }
+    private data class Row(val line: String, val count: Int)
+    private data class Counts(val added: Int, val conflicts: Int, val skipped: Int, val retained: Int) {
+        operator fun plus(other: Counts) = Counts(
+            added + other.added, conflicts + other.conflicts, skipped + other.skipped, retained + other.retained,
+        )
+        fun json() = JSONObject().put("added", added).put("conflicts", conflicts).put("skipped", skipped).put("native_retained", retained)
+    }
 
     fun connected(context: Context) = prefs(context).contains("drive_owner")
 
     fun lastResult(context: Context) = prefs(context).getString("last_result", "").orEmpty()
+
+    internal fun strategy(context: Context): Strategy =
+        Strategy.entries.firstOrNull { it.name == prefs(context).getString("strategy", "") } ?: Strategy.MAXIMUM
+
+    internal fun setStrategy(context: Context, strategy: Strategy) {
+        prefs(context).edit().putString("strategy", strategy.name).apply()
+    }
+
+    internal fun recentResults(context: Context): JSONArray = runCatching {
+        JSONArray(prefs(context).getString("records", "[]"))
+    }.getOrElse { JSONArray() }
+
+    private fun recordExchange(context: Context, value: JSONObject) {
+        val previous = recentResults(context)
+        val next = JSONArray().put(value.put("recorded_at", System.currentTimeMillis()))
+        for (index in 0 until minOf(previous.length(), 9)) next.put(previous.getJSONObject(index))
+        prefs(context).edit().putString("records", next.toString()).apply()
+    }
+
+    fun usbAutomatic(context: Context) = prefs(context).getBoolean("usb_automatic", true)
+
+    fun setUsbAutomatic(context: Context, active: Boolean) {
+        prefs(context).edit().putBoolean("usb_automatic", active).apply()
+        scheduleUsb(context)
+    }
+
+    private fun scheduleUsb(context: Context) {
+        val work = WorkManager.getInstance(context)
+        if (usbAutomatic(context) && usbFolderName(context) != null) {
+            work.enqueueUniquePeriodicWork(USB_WORK, ExistingPeriodicWorkPolicy.KEEP,
+                PeriodicWorkRequestBuilder<LearningWorker>(15, TimeUnit.MINUTES)
+                    .setInputData(androidx.work.workDataOf("usb" to true))
+                    .setInitialDelay(15, TimeUnit.MINUTES).build())
+        } else {
+            work.cancelUniqueWork(USB_WORK)
+        }
+    }
+
+    fun refreshUsbSchedule(context: Context) { scheduleUsb(context) }
 
     private fun prefs(context: Context) = context.getSharedPreferences("unified_sync", Context.MODE_PRIVATE)
 
@@ -87,6 +143,7 @@ object LearningSync {
     private fun ensure(ok: Boolean, message: String) { if (!ok) throw IOException(message) }
 
     suspend fun connectDrive(context: Context, selected: List<Uri>) = serialized {
+        ensure(!PrivacyControls.enabled, "隐私模式已暂停词频同步。")
         ensure(!connected(context), "请先断开原有 Drive 连接。")
         val resolver = context.contentResolver
         ensure(selected.size == 4 && selected.toSet().size == 4, "请同时选择同一交换目录中的四份文件。")
@@ -153,6 +210,7 @@ object LearningSync {
     }
 
     suspend fun drive(context: Context): String = serialized {
+        ensure(!PrivacyControls.enabled, "隐私模式已暂停词频同步。")
         val saved = prefs(context)
         val owner = saved.getString("drive_owner", null) ?: throw IOException("请先连接 Drive。")
         val files = Dictionary.entries.associateWith {
@@ -175,6 +233,7 @@ object LearningSync {
     }
 
     suspend fun usb(context: Context, chosenTree: Uri? = null): String = serialized {
+        ensure(!PrivacyControls.enabled, "隐私模式已暂停词频同步。")
         val resolver = context.contentResolver
         val tree = chosenTree ?: savedUsbTree(context) ?: throw IOException("请先选择交换文件夹。")
         ensure(chosenTree != null || hasUsbGrant(resolver, tree), "交换文件夹授权已失效，请重新选择。")
@@ -184,8 +243,10 @@ object LearningSync {
             PairOfFiles(children[it.inbound] ?: throw IOException("目录缺少 ${it.inbound}。"), children[it.outbound])
         }
         val result = exchange(context, files, null, root)
-        if (chosenTree == null || rememberUsbFolder(context, tree, root)) result
-        else record(context, "$result 如需再次使用这个目录，请重新选择文件夹。")
+        if (chosenTree == null || rememberUsbFolder(context, tree, root)) {
+            if (chosenTree != null) scheduleUsb(context)
+            result
+        } else record(context, "$result 如需再次使用这个目录，请重新选择文件夹。")
     }
 
     private fun rememberUsbFolder(context: Context, tree: Uri, root: Uri): Boolean {
@@ -213,6 +274,119 @@ object LearningSync {
 
     private suspend fun <T> serialized(block: suspend () -> T): T = withContext(Dispatchers.IO) { lock.withLock { block() } }
 
+    private suspend fun <T> withSession(name: String, block: suspend (RimeSession) -> T): T {
+        val session = RimeDaemon.createSession(name)
+        try {
+            ensure(session.awaitKeyboardProfile(), "键盘词库尚未准备好。请稍后重试。")
+            return block(session)
+        } finally {
+            RimeDaemon.destroySession(name)
+        }
+    }
+
+    private suspend fun takeNativeSnapshots(session: RimeSession, own: String): Map<Dictionary, Snapshot> {
+        val sync = UserDataManager.userDataDir.resolve("sync").resolve(own)
+        val present = session.runOnReady {
+            withIdleUserDictionaries {
+                val existing = UserDictManager.getUserDictList().toSet()
+                Dictionary.entries.filter { it.database in existing }.onEach { dict ->
+                    ensure(UserDictManager.backupUserDict(dict.database), "无法获取${dict.title}词频快照。请先收起键盘。")
+                }
+            }
+        }.toSet()
+        return Dictionary.entries.associateWith { dict ->
+            if (dict in present) {
+                parse(read(sync.resolve(dict.outbound).inputStream()), dict).also {
+                    ensure(it.owner == own, "本地词频设备身份异常。")
+                }
+            } else parse(dict.empty(own), dict)
+        }
+    }
+
+    private fun observeLearning(context: Context, snapshots: Map<Dictionary, Snapshot>, recordNew: Boolean) {
+        if (PrivacyControls.enabled) return
+        val now = System.currentTimeMillis()
+        val active = snapshots.flatMap { (dictionary, snapshot) ->
+            snapshot.records.mapNotNull { (key, row) ->
+                if (row.count <= 0) null
+                else LearnedWords.Word(dictionary, key.substringBefore('\t'), key.substringAfter('\t'), now)
+            }
+        }
+        LearnedWords.observe(context, active, recordNew)
+    }
+
+    internal suspend fun refreshLearned(context: Context) = serialized {
+        ensure(!PrivacyControls.enabled, "请退出隐私模式后查看学习记录。")
+        withSession("unified-learning-review") { session ->
+            val owner = localOwner() ?: throw IOException("请先完成键盘初始化。")
+            observeLearning(context, takeNativeSnapshots(session, owner), recordNew = true)
+        }
+    }
+
+    internal suspend fun forgetLearned(context: Context, word: LearnedWords.Word) = serialized {
+        ensure(!PrivacyControls.enabled, "请退出隐私模式后编辑学习记录。")
+        withSession("unified-learning-remove") { session ->
+            val owner = localOwner() ?: throw IOException("请先完成键盘初始化。")
+            val key = "${word.code}\t${word.text}"
+            val before = takeNativeSnapshots(session, owner)
+            ensure((before.getValue(word.dictionary).records[key]?.count ?: 0) > 0, "此条词频已变更。请刷新后重试。")
+            val entry = "${word.text}\t${word.code}\t-1\n".byteInputStream()
+            session.runOnReady {
+                withIdleUserDictionaries {
+                    ensure(!PrivacyControls.enabled, "隐私模式已暂停词频操作。")
+                    val imported = UserDictManager.importUserDict(entry, word.dictionary.database, "forget.tsv").getOrThrow()
+                    ensure(imported == 1, "删除未完成。")
+                }
+            }
+            val after = takeNativeSnapshots(session, owner)
+            ensure((after.getValue(word.dictionary).records[key]?.count ?: 0) < 0, "删除未通过词频回读。")
+            observeLearning(context, after, recordNew = false)
+        }
+    }
+
+    internal suspend fun backupSnapshots(): Map<Dictionary, ByteArray> = serialized {
+        withSession("unified-backup-export") { session ->
+            val owner = localOwner() ?: throw IOException("请先完成键盘初始化。")
+            takeNativeSnapshots(session, owner).mapValues { it.value.bytes }
+        }
+    }
+
+    internal fun validateBackupSnapshots(snapshots: Map<Dictionary, ByteArray>) {
+        ensure(snapshots.keys == Dictionary.entries.toSet(), "备份须包含中英文词频。")
+        val parsed = snapshots.mapValues { (dict, bytes) -> parse(bytes, dict) }
+        desktopOwner(parsed)
+    }
+
+    internal suspend fun restoreSnapshots(context: Context, snapshots: Map<Dictionary, ByteArray>) = serialized {
+        ensure(!PrivacyControls.enabled, "请退出隐私模式后恢复词频。")
+        validateBackupSnapshots(snapshots)
+        withSession("unified-backup-import") { session ->
+            val owner = localOwner() ?: throw IOException("请先完成键盘初始化。")
+            val before = takeNativeSnapshots(session, owner)
+            observeLearning(context, before, recordNew = true)
+            val recovery = context.filesDir.resolve("word-frequency-before-restore")
+            ensure(recovery.isDirectory || recovery.mkdir(), "无法保存恢复前的词频。")
+            for ((dict, snap) in before) writeAtomic(recovery.resolve(dict.outbound), snap.bytes)
+            val scratch = java.nio.file.Files.createTempDirectory(context.cacheDir.toPath(), "rime-restore-").toFile()
+            try {
+                val stages = snapshots.mapValues { (dict, data) -> scratch.resolve(dict.outbound).also { writeAtomic(it, data) } }
+                session.runOnReady {
+                    withIdleUserDictionaries {
+                        for ((dict, file) in stages) {
+                            ensure(UserDictManager.restoreUserDict(file.path), "${dict.title}词频恢复中断。已保留恢复前的两份快照。")
+                        }
+                    }
+                }
+                ensure(session.awaitKeyboardProfile(), "恢复后键盘未就绪，请重新打开。")
+                val after = takeNativeSnapshots(session, owner)
+                for ((dict, data) in snapshots) verifyCounts(parse(data, dict), before.getValue(dict), after.getValue(dict))
+                observeLearning(context, after, recordNew = false)
+            } finally {
+                scratch.deleteRecursively()
+            }
+        }
+    }
+
     private suspend fun exchange(
         context: Context,
         files: Map<Dictionary, PairOfFiles>,
@@ -235,18 +409,44 @@ object LearningSync {
             val sync = UserDataManager.userDataDir.resolve("sync")
             val desktop = sync.resolve(owner)
             ensure(desktop.mkdirs() || desktop.isDirectory, "未能准备本地词频目录。")
-            val updates = incoming.mapValues { (dict, next) ->
+            val oldOutputs = files.mapValues { (dict, urls) ->
+                urls.outbound?.let { readDestination(context, it, dict, own) }
+            }
+            for ((dict, next) in incoming) {
                 val path = desktop.resolve(dict.outbound)
                 val previous = if (path.isFile) parse(read(path.inputStream()), dict) else null
                 ensure(previous == null || previous.owner == owner && previous.tick <= next.tick,
                     "电脑快照早于手机已收到的版本，请先更新电脑快照。")
-                previous?.bytes?.contentEquals(next.bytes) != true
             }
-            val oldOutputs = files.mapValues { (dict, urls) ->
-                urls.outbound?.let { readDestination(context, it, dict, own) }
+            val chosen = strategy(context)
+            val before = takeNativeSnapshots(session, own)
+            observeLearning(context, before, recordNew = true)
+            val selected = incoming.mapValues { (dict, next) ->
+                val urls = files.getValue(dict)
+                val desktopTime = lastModified(resolver, urls.inbound)
+                val phoneTime = urls.outbound?.let { lastModified(resolver, it) } ?: 0
+                val local = before.getValue(dict)
+                // Since userdb ticks are device counters, use file modification time only
+                // when the current phone snapshot exactly matches its previous output.
+                val remoteIsNewer = oldOutputs[dict]?.bytes?.contentEquals(local.bytes) == true &&
+                    phoneTime > 0 && desktopTime > phoneTime
+                planned(next, local, chosen, remoteIsNewer)
             }
-            for ((dictionary, changed) in updates) {
-                if (changed) writeAtomic(desktop.resolve(dictionary.outbound), incoming.getValue(dictionary).bytes)
+            ensure(!PrivacyControls.enabled, "隐私模式已暂停词频同步。")
+            for ((dictionary, next) in selected) {
+                val path = desktop.resolve(dictionary.outbound)
+                if (!path.isFile || !read(path.inputStream()).contentEquals(next.bytes)) writeAtomic(path, next.bytes)
+            }
+            session.runOnReady {
+                withIdleUserDictionaries {
+                    val existing = UserDictManager.getUserDictList().toSet()
+                    for (dict in Dictionary.entries) {
+                        if (dict.database !in existing) {
+                            ensure(UserDictManager.restoreUserDict(desktop.resolve(dict.outbound).path),
+                                "无法准备${dict.title}词频。")
+                        }
+                    }
+                }
             }
             ensure(session.runOnReady { syncUserData() }, "Rime 未能完成词频合并，请稍后重试。")
 
@@ -259,6 +459,13 @@ object LearningSync {
                     "交换目录中的手机词频更新，请先恢复该设备的记录。")
                 local
             }
+            val counts = Dictionary.entries.associateWith { dict ->
+                val local = before.getValue(dict)
+                val output = exports[dict] ?: local
+                verifyCounts(selected.getValue(dict), local, output)
+                summarize(incoming.getValue(dict), local, selected.getValue(dict), output)
+            }
+            observeLearning(context, before.mapValues { (dict, local) -> exports[dict] ?: local }, recordNew = false)
             for ((dict, urls) in files) {
                 val bytes = exports[dict]?.bytes ?: dict.empty()
                 if (oldOutputs[dict]?.bytes?.contentEquals(bytes) == true) continue
@@ -270,10 +477,86 @@ object LearningSync {
             val count = exports.values.count { it != null }
             val coverage = if (count == 2) "手机中英文词频均已导出并回读。"
                 else "已导出 $count 种手机词频。首次选词后，其余语言会自动加入。"
-            return record(context, "电脑中英文词频已合并。$coverage" + if (usbRoot == null) "Drive 会继续上传。" else "")
+            val total = counts.values.reduce(Counts::plus)
+            recordExchange(context, JSONObject().put("channel", if (usbRoot == null) "Drive" else "USB")
+                .put("strategy", chosen.title).put("total", total.json())
+                .put("zh", counts.getValue(Dictionary.CHINESE).json())
+                .put("en", counts.getValue(Dictionary.ENGLISH).json()))
+            val result = "新增 ${total.added} · 冲突 ${total.conflicts}（${chosen.title}） · 跳过 ${total.skipped}"
+            val retained = if (total.retained > 0) " · Rime 保留 ${total.retained} 条本机较强记录" else ""
+            return record(context, "$result$retained\n$coverage" + if (usbRoot == null) "Drive 会继续上传。" else "")
         } finally {
             RimeDaemon.destroySession(sessionName)
         }
+    }
+
+    private fun lastModified(resolver: ContentResolver, uri: Uri): Long = runCatching {
+        resolver.query(uri, arrayOf(DocumentsContract.Document.COLUMN_LAST_MODIFIED), null, null, null)?.use {
+            if (it.moveToFirst()) it.getLong(0) else 0
+        } ?: 0
+    }.getOrDefault(0)
+
+    private fun readRows(snapshot: Snapshot): Map<String, Row> = buildMap {
+        val format = Regex("""c=(-?\d+) d=([0-9.+eE-]+) t=(\d+)""")
+        for (line in snapshot.bytes.decodeToString().removePrefix("\uFEFF").lineSequence()) {
+            if (line.isEmpty() || line.startsWith('#')) continue
+            val fields = line.split('\t', limit = 3)
+            val value = fields.getOrNull(2)?.let(format::matchEntire)
+            val count = value?.groupValues?.get(1)?.toIntOrNull()
+            val weight = value?.groupValues?.get(2)?.toDoubleOrNull()
+            val tick = value?.groupValues?.get(3)?.toLongOrNull()
+            ensure(!fields[0].isBlank() && !fields[1].isBlank() && count != null && count != Int.MIN_VALUE &&
+                weight != null && weight.isFinite() && weight >= 0 && tick != null && tick <= snapshot.tick,
+                "词频记录的编码、计数或权重无效。")
+            val key = fields[0].trimEnd(' ') + '\t' + fields[1]
+            ensure(put(key, Row(line, checkNotNull(count))) == null, "词频快照中存在重复记录。")
+        }
+    }
+
+    private fun planned(incoming: Snapshot, local: Snapshot, strategy: Strategy, remoteIsNewer: Boolean): Snapshot {
+        if (strategy == Strategy.MAXIMUM) return incoming
+        val known = local.records
+        val allowed = incoming.records.filter { (key, remote) ->
+            val phone = known[key]
+            phone == null || phone.count == remote.count || when (strategy) {
+                Strategy.MAXIMUM -> true
+                Strategy.COUNT -> remote.count >= 0 && (phone.count >= 0 || remote.count > kotlin.math.abs(phone.count))
+                Strategy.RECENT -> remoteIsNewer
+            }
+        }
+        val header = incoming.bytes.decodeToString().removePrefix("\uFEFF").lineSequence().takeWhile { it.startsWith('#') }
+        val payload = (header + allowed.values.asSequence().map { it.line }).joinToString("\n", postfix = "\n")
+        return incoming.copy(bytes = payload.encodeToByteArray())
+    }
+
+    private fun verifyCounts(incoming: Snapshot, before: Snapshot, after: Snapshot) {
+        val local = before.records
+        val actual = after.records
+        for ((key, remote) in incoming.records) {
+            val old = local[key]?.count ?: 0
+            if (kotlin.math.abs(remote.count) > kotlin.math.abs(old)) {
+                ensure(actual[key]?.count == remote.count, "Rime 上报合并成功，但词频回读不一致。")
+            }
+        }
+    }
+
+    private fun summarize(incoming: Snapshot, before: Snapshot, attempted: Snapshot, after: Snapshot): Counts {
+        val old = before.records
+        val sent = attempted.records
+        val actual = after.records
+        var added = 0
+        var conflicts = 0
+        var skipped = 0
+        var retained = 0
+        for ((key, remote) in incoming.records) {
+            val phone = old[key]
+            if (phone != null && phone.count != remote.count && phone.count != 0) {
+                conflicts++
+                if (key in sent && actual[key]?.count != remote.count) retained++
+            } else if (remote.count > 0 && phone?.count != remote.count && actual[key]?.count == remote.count) added++
+            else skipped++
+        }
+        return Counts(added, conflicts, skipped, retained)
     }
 
     private fun desktopOwner(incoming: Map<Dictionary, Snapshot>): String {
@@ -344,7 +627,7 @@ object LearningSync {
         val owner = metadata["user_id"].orEmpty()
         ensure(metadata["db_name"] == dict.database && metadata["db_type"] == "userdb" &&
             identity.matches(owner) && tick >= 0 && (owner != SEED || tick == 0L && rows == 0), "词频快照的语言、设备或版本无效。")
-        return Snapshot(bytes, owner, tick)
+        return Snapshot(bytes, owner, tick).also { it.records }
     }
 
     private fun hash(bytes: ByteArray) = MessageDigest.getInstance("SHA-256").digest(bytes)
@@ -397,15 +680,19 @@ object LearningSync {
 
 class LearningWorker(context: Context, parameters: WorkerParameters) : CoroutineWorker(context, parameters) {
     override suspend fun doWork(): Result {
-        if (!LearningSync.connected(applicationContext)) return Result.success()
+        val usb = inputData.getBoolean("usb", false)
+        if (PrivacyControls.enabled || if (usb) !LearningSync.usbAutomatic(applicationContext) ||
+            LearningSync.usbFolderName(applicationContext) == null else !LearningSync.connected(applicationContext)
+        ) return Result.success()
+        if (PrivacyControls.keyboardActive) return Result.retry()
         return try {
-            LearningSync.drive(applicationContext)
+            if (usb) LearningSync.usb(applicationContext) else LearningSync.drive(applicationContext)
             Result.success()
         } catch (cancel: CancellationException) {
             throw cancel
         } catch (error: Exception) {
             LearningSync.recordFailure(applicationContext, error)
-            Result.retry()
+            if (usb && error is SecurityException) Result.success() else Result.retry()
         }
     }
 }

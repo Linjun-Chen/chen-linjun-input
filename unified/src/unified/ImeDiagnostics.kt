@@ -20,6 +20,9 @@ import com.osfans.trime.core.RimeResponse
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.flow.asStateFlow
+import kotlinx.coroutines.flow.update
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.OutputStream
@@ -33,6 +36,7 @@ object ImeDiagnostics {
     private const val MAX_BYTES = 2 * 1024 * 1024
     private const val HEALTH_TAG = "ImeDeployHealth"
     private const val PRACTICE = "suishen-diagnostic-practice"
+    internal const val MAIN_PRACTICE = "suishen-home-practice"
     private const val CAPTURE = "capture"
     private const val TEXT = "text"
     private const val DEPLOY = "deploy"
@@ -42,6 +46,7 @@ object ImeDiagnostics {
     internal class Editor(
         val options: Any,
         val practice: Boolean,
+        val countPractice: Boolean,
         val kind: String,
         val text: Boolean,
         val inputStart: Long?,
@@ -66,6 +71,10 @@ object ImeDiagnostics {
 
     @Volatile private var options = Options()
     @Volatile private var editor: Editor? = null
+    internal data class Trial(val first: Int = 0, val backspaces: Int = 0)
+    private val trial = MutableStateFlow(Trial())
+    internal val trialStats = trial.asStateFlow()
+    internal fun clearTrial() { trial.value = Trial() }
     @Volatile internal var storageError = false
         private set
     private val dropped = AtomicInteger()
@@ -87,14 +96,14 @@ object ImeDiagnostics {
     internal fun install(context: Context) {
         files = DiagnosticFiles(context)
         prefs = context.getSharedPreferences("ime-diagnostics", Context.MODE_PRIVATE)
-        val enabled = prefs.getBoolean(CAPTURE, false)
+        val enabled = prefs.getBoolean(CAPTURE, false) && !PrivacyControls.enabled
         val text = prefs.getBoolean(TEXT, false)
         options = Options(enabled, enabled && text)
         if (!enabled && text) prefs.edit().putBoolean(TEXT, false).apply()
         val previous = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { thread, error ->
             try {
-                if (enabled) {
+                if (options.enabled) {
                     // Keep a timestamp only. Throwable messages can contain entered text.
                     prefs.edit().putLong(CRASH, System.currentTimeMillis()).commit()
                 }
@@ -105,21 +114,28 @@ object ImeDiagnostics {
         }
     }
 
-    internal fun isReplayProcess(context: Context): Boolean {
-        val process = if (Build.VERSION.SDK_INT >= 28) Application.getProcessName() else {
+    private fun processName(): String? =
+        if (Build.VERSION.SDK_INT >= 28) Application.getProcessName() else {
             // The first NUL-terminated entry is the process name on Android 8 and 8.1.
             runCatching { java.io.File("/proc/self/cmdline").readText().substringBefore('\u0000') }.getOrNull()
         }
-        return process == context.packageName + ":ime_selftest"
+
+    internal fun isReplayProcess(context: Context): Boolean =
+        processName() == context.packageName + ":ime_selftest"
+
+    internal fun isIsolatedProcess(context: Context): Boolean {
+        val process = processName()
+        return process == context.packageName + ":ime_selftest" || process == context.packageName + ":offline_translation"
     }
 
     internal fun configure(enabled: Boolean, text: Boolean = recordsText) {
-        val recordText = enabled && text
-        options = Options(enabled, recordText)
+        val active = enabled && !PrivacyControls.enabled
+        val recordText = active && text
+        options = Options(active, recordText)
         editor = null
         storageError = false
         writer.execute(::closeJournal)
-        prefs.edit().putBoolean(CAPTURE, enabled).putBoolean(TEXT, recordText).apply()
+        prefs.edit().putBoolean(CAPTURE, active).putBoolean(TEXT, recordText).apply()
     }
 
     internal fun markPractice(info: EditorInfo) {
@@ -133,12 +149,15 @@ object ImeDiagnostics {
     }
 
     private fun editorFor(info: EditorInfo, inputStart: Long?): Editor? {
+        if (PrivacyControls.enabled) return null
         val current = options
-        if (!current.enabled) return null
+        val own = info.packageName == BuildConfig.APPLICATION_ID
+        val countPractice = own && info.privateImeOptions == MAIN_PRACTICE
+        if (!current.enabled && !countPractice) return null
         val type = info.inputType
         val klass = type and InputType.TYPE_MASK_CLASS
         val variant = type and InputType.TYPE_MASK_VARIATION
-        val ownPractice = info.packageName == BuildConfig.APPLICATION_ID && info.privateImeOptions == PRACTICE
+        val ownPractice = own && (info.privateImeOptions == PRACTICE || countPractice)
         if (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0 && !ownPractice) return null
         val kind = when (klass) {
             InputType.TYPE_CLASS_TEXT -> {
@@ -155,7 +174,7 @@ object ImeDiagnostics {
             InputType.TYPE_CLASS_DATETIME -> "datetime"
             else -> return null
         }
-        return Editor(current, ownPractice, kind, ownPractice && current.text, inputStart)
+        return Editor(current, ownPractice, countPractice, kind, ownPractice && current.text, inputStart)
     }
 
     private val privateTextVariations = setOf(
@@ -168,7 +187,10 @@ object ImeDiagnostics {
     )
 
     fun startView(info: EditorInfo, restarting: Boolean, preinflated: Boolean) {
-        if (!options.enabled) return
+        if (!options.enabled) {
+            editor = editorFor(info, null)
+            return
+        }
         val start = SystemClock.elapsedRealtimeNanos()
         val inputStart = editor?.takeIf { it.timing == null }?.inputStart
         hide("window_hidden")
@@ -223,7 +245,6 @@ object ImeDiagnostics {
 
     @JvmStatic
     fun action(): Action? {
-        if (!options.enabled) return null
         val current = editor ?: return null
         return if (current.options === options) Action(current) else null
     }
@@ -232,6 +253,8 @@ object ImeDiagnostics {
         if (!valid(action)) return
         val mods = KeyModifiers.of(modifiers)
         if (mods.release) return
+        if (value == 0xff08 && action.editor.countPractice) trial.update { it.copy(backspaces = it.backspaces + 1) }
+        if (!options.enabled) return
         val duration = elapsed(action.start)
         enqueue(action.editor.options, "key") {
             val kind = when (value) {
@@ -270,6 +293,7 @@ object ImeDiagnostics {
         }
         val changedPage = page != current.page && pageDelta != 0
         current.page = page
+        if (!options.enabled) return
         if (changedPage) enqueue(current.options, "page") { put("page", page) }
         if (composition.length == 0 && candidates.candidates.isEmpty()) return
         enqueue(current.options, "compose") {
@@ -290,6 +314,8 @@ object ImeDiagnostics {
     @JvmStatic
     fun commit(action: Action?, text: String, via: String? = null) {
         if (action == null || !valid(action)) return
+        if (action.editor.countPractice && action.index == 0) trial.update { it.copy(first = it.first + 1) }
+        if (!options.enabled) return
         val duration = elapsed(action.start)
         val index = action.index
         val source = via ?: action.via

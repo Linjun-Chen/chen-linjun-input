@@ -7,6 +7,9 @@ import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
 import android.inputmethodservice.InputMethodService;
+import android.media.AudioAttributes;
+import android.media.AudioFormat;
+import android.media.AudioTrack;
 import android.os.Build;
 import android.os.Handler;
 import android.os.Looper;
@@ -20,8 +23,10 @@ import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.widget.FrameLayout;
 import java.io.IOException;
+import java.util.ArrayList;
 import java.util.Collections;
 import java.util.HashSet;
+import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
@@ -30,6 +35,9 @@ import java.util.concurrent.Executors;
 public final class InlineVoice {
     static final String REMEMBER_CORRECTIONS = "remember_corrections";
     static final String CORRECTIONS = "accepted_term_corrections";
+    static final String CONTINUOUS = "continuous";
+    static final int SEGMENT_SECONDS = 60;
+    static final int CONTINUOUS_SECONDS = 120;
 
     enum EndMode {
         SHORT(900), BALANCED(VoiceCapture.DEFAULT_PAUSE_MILLIS), LONG(3000), MANUAL(0);
@@ -54,7 +62,7 @@ public final class InlineVoice {
     }
 
     private enum State { READY, STARTING, RECORDING, DECODING, REVIEW, RETRY, UNAVAILABLE }
-    private enum Revision { FORMATTED, RAW, SUGGESTED }
+    private enum Revision { FORMATTED, RAW, SUGGESTED, POLISHED }
 
     private final InputMethodService service;
     private final SharedPreferences preferences;
@@ -67,12 +75,24 @@ public final class InlineVoice {
     private VoiceCapture capture;
     private boolean attached;
     private boolean autoStop;
+    private boolean continuous;
+    private boolean considerUsage;
+    private String termRules = "";
     private ImeDiagnostics.Action diagnosticTake;
     private State state = State.READY;
     private DictationEditor.Draft draft;
     private Revision revision = Revision.FORMATTED;
     private String suggestionExample;
     private InputConnection editorConnection;
+    private long finishAt;
+    private long responseMs;
+    private long firstMs;
+    private String polished;
+    private float[] recording;
+    private AudioTrack playback;
+    private int playbackToken;
+    private long deadline;
+    private final Runnable countdown = this::updateCountdown;
 
     public InlineVoice(InputMethodService service) {
         this.service = service;
@@ -143,7 +163,8 @@ public final class InlineVoice {
     }
 
     private boolean personalEditor(EditorInfo editor) {
-        return proseEditor(editor) && (editor.imeOptions & EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) == 0;
+        return !PrivacyControls.INSTANCE.getEnabled() && proseEditor(editor)
+            && (editor.imeOptions & EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) == 0;
     }
 
     private boolean proseEditor(EditorInfo editor) {
@@ -168,7 +189,7 @@ public final class InlineVoice {
         if (capture == null) {
             startCapture();
         } else if (state == State.STARTING || state == State.RECORDING) {
-            capture.stop = true;
+            capture.requestStop();
             show(State.DECODING, "");
         }
     }
@@ -178,88 +199,139 @@ public final class InlineVoice {
         EditorInfo editor = service.getCurrentInputEditorInfo();
         boolean prose = proseEditor(editor);
         boolean personal = personalEditor(editor);
-        boolean useContext = personal && preferences.getBoolean("context", true);
-        boolean tidy = prose && preferences.getBoolean("polish", true);
-        String terms = personal ? preferences.getString("terms", "") : "";
+        boolean practice = service.getPackageName().equals(editor.packageName);
+        boolean useContext = (personal || practice && !PrivacyControls.INSTANCE.getEnabled())
+            && preferences.getBoolean("context", true);
+        boolean tidy = prose && preferences.getBoolean("polish", false);
+        String terms = prose && (personal || practice) ? preferences.getString("terms", "") : "";
         Set<String> remembered = personal && preferences.getBoolean(REMEMBER_CORRECTIONS, false)
             ? new HashSet<>(preferences.getStringSet(CORRECTIONS, Collections.emptySet())) : Collections.emptySet();
         CharSequence initial = useContext && Build.VERSION.SDK_INT >= 30 ? editor.getInitialTextBeforeCursor(96, 0) : null;
         String fallback = initial == null ? "" : initial.toString();
         InputConnection connection = editorConnection;
         clearDraft();
-        int pauseMillis = EndMode.read(preferences).pauseMillis;
+        continuous = preferences.getBoolean(CONTINUOUS, false);
+        int maxSeconds = continuous ? CONTINUOUS_SECONDS : SEGMENT_SECONDS;
+        int pauseMillis = continuous ? 0 : EndMode.read(preferences).pauseMillis;
         autoStop = pauseMillis > 0;
+        considerUsage = personal;
+        termRules = terms;
         VoiceCapture take = new VoiceCapture();
         capture = take;
         diagnosticTake = ImeDiagnostics.action();
         ImeDiagnostics.voiceStart(diagnosticTake);
         long requested = SystemClock.elapsedRealtime();
         show(State.STARTING, "");
+        boolean keepListening = continuous;
         recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy,
-            pauseMillis, requested));
+            pauseMillis, requested, maxSeconds, keepListening));
     }
 
     private void record(VoiceCapture take, InputConnection connection, boolean useContext, String fallback,
-            boolean prose, String terms, Set<String> remembered, boolean tidy, int pauseMillis, long requested) {
+            boolean prose, String terms, Set<String> remembered, boolean tidy, int pauseMillis, long requested,
+            int maxSeconds, boolean keepListening) {
         try {
             float[] samples = take.record(() -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
-                main.post(() -> { if (capture == take && state == State.STARTING) show(State.RECORDING, ""); });
+                main.post(() -> {
+                    if (capture == take && state == State.STARTING) {
+                        deadline = SystemClock.elapsedRealtime() + maxSeconds * 1000L;
+                        show(State.RECORDING, "");
+                        updateCountdown();
+                    }
+                });
             }, level -> main.post(() -> {
                 if (capture == take && state == State.RECORDING && panel != null) panel.level(level);
-            }), 60, pauseMillis);
+            }), maxSeconds, pauseMillis);
             if (take.cancel) return;
             if (samples.length == 0) {
-                finish(take, null, "", "没有听清");
+                finish(take, null, "", null, -1, null, "没有听清");
                 return;
             }
             main.post(() -> { if (capture == take) show(State.DECODING, ""); });
             String prefix = useContext ? nearbyText(connection, fallback) : "";
             if (take.cancel) return;
-            runtime.decode(service.getAssets(), take, samples, prefix, new VoiceRuntime.Result() {
-                @Override public void decoded(String text, VoicePhraseHints.Suggestion hint) {
+            runtime.decode(service.getAssets(), take, samples, prefix, keepListening, new VoiceRuntime.Result() {
+                @Override public void decoded(String text, VoicePhraseHints.Suggestion hint, long firstMs) {
                     if (!prose) hint = null;
                     DictationEditor.Draft result = text.isEmpty() ? null
                         : DictationEditor.draft(text, hint, terms, tidy, remembered);
                     String example = hint != null && result != null && result.suggested != null ? hint.example : "";
-                    finish(take, result, example, "没有听清");
+                    String alternate = !tidy && prose && result != null
+                        ? DictationEditor.draft(text, hint, terms, true, remembered).formatted : null;
+                    finish(take, result, example, alternate, firstMs, samples, "没有听清");
                 }
 
-                @Override public void failed() { finish(take, null, "", "识别中断，请重试"); }
+                @Override public void failed() { finish(take, null, "", null, -1, null, "识别中断，请重试"); }
             });
         } catch (IOException | RuntimeException | LinkageError error) {
             Log.e(VoiceRuntime.TAG, "Recording failed: " + error.getClass().getSimpleName());
-            finish(take, null, "", "录音中断，请重试");
+            finish(take, null, "", null, -1, null, "录音中断，请重试");
         }
     }
 
-    private void finish(VoiceCapture take, DictationEditor.Draft result, String example, String error) {
+    private void updateCountdown() {
+        if (state != State.RECORDING || panel == null) return;
+        long remaining = Math.max(0, deadline - SystemClock.elapsedRealtime());
+        panel.secondsLeft((int) ((remaining + 999) / 1000));
+        main.postDelayed(countdown, 1000);
+    }
+
+    private void finish(VoiceCapture take, DictationEditor.Draft result, String example, String alternate,
+            long first, float[] samples, String error) {
         main.post(() -> {
             if (capture != take || panel == null) return;
             capture = null;
             draft = result;
+            polished = alternate;
             suggestionExample = example;
-            if (result != null) ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
-            show(result == null ? State.RETRY : State.REVIEW, result == null ? error : "");
+            firstMs = first;
+            finishAt = take.endedAt;
+            responseMs = SystemClock.elapsedRealtime() - finishAt;
+            if (result == null) {
+                show(State.RETRY, error);
+                return;
+            }
             EditorInfo editor = service.getCurrentInputEditorInfo();
-            if (result != null && result.suggested == null && editor != null && proseEditor(editor)
-                && preferences.getBoolean("insert_on_stop", false)) insert();
+            ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
+            if (considerUsage && !PrivacyControls.INSTANCE.getEnabled()) VoiceTermHistory.suggestion(preferences, example);
+            recording = !PrivacyControls.INSTANCE.getEnabled() ? samples : null;
+            if (result.suggested == null && editor != null && proseEditor(editor)
+                && preferences.getBoolean("insert_on_stop", true)) {
+                state = State.REVIEW;
+                insert();
+            } else {
+                show(State.REVIEW, "");
+                if (!PrivacyControls.INSTANCE.getEnabled()) {
+                    preferences.edit().putLong("last_response_ms", responseMs).putLong("last_first_ms", firstMs)
+                        .remove("last_insert_ms").apply();
+                }
+            }
         });
     }
 
     private void clearDraft() {
+        main.removeCallbacks(countdown);
         if (capture != null) capture.cancel = true;
         capture = null;
         draft = null;
+        polished = null;
+        recording = null;
+        stopPlayback();
         diagnosticTake = null;
         revision = Revision.FORMATTED;
         suggestionExample = "";
     }
 
     private String selectedDraft() {
-        switch (revision) {
+        return textFor(revision);
+    }
+
+    private String textFor(Revision version) {
+        switch (version) {
             case RAW: return draft.raw;
             case SUGGESTED: return draft.suggested;
+            case POLISHED: return polished;
             default: return draft.formatted;
         }
     }
@@ -272,7 +344,16 @@ public final class InlineVoice {
             show(State.REVIEW, "写入失败，可以再试一次");
             return;
         }
+        if (!PrivacyControls.INSTANCE.getEnabled()) {
+            long inserted = SystemClock.elapsedRealtime() - finishAt;
+            preferences.edit().putLong("last_response_ms", responseMs).putLong("last_first_ms", firstMs)
+                .putLong("last_insert_ms", inserted).apply();
+            Log.i(VoiceRuntime.TAG, "Stop to result " + responseMs + " ms; stop to insert " + inserted + " ms");
+        }
         ImeDiagnostics.commit(diagnosticTake, selected, "voice");
+        if (considerUsage && revision != Revision.RAW && !PrivacyControls.INSTANCE.getEnabled()) {
+            VoiceTermHistory.applied(preferences, draft.raw, termRules);
+        }
         if (willRememberCorrection()) {
             Set<String> accepted = new HashSet<>(preferences.getStringSet(CORRECTIONS, Collections.emptySet()));
             if (accepted.add(draft.rememberableRule)) preferences.edit().putStringSet(CORRECTIONS, accepted).apply();
@@ -287,26 +368,98 @@ public final class InlineVoice {
     }
 
     private void review(String problem) {
-        boolean raw = revision == Revision.RAW;
-        boolean suggested = revision == Revision.SUGGESTED;
-        String heading = raw ? "原始转写" : suggested ? "术语建议" : "听写结果";
-        String comparison = !raw && selectedDraft().equals(draft.raw) ? null : raw ? "查看整理稿" : "查看原文";
-        String suggestion = draft.suggested == null ? null : suggested ? "还原整理稿" : "使用术语建议";
-        String detail = suggested ? (willRememberCorrection() ? "插入后记住这条更正" : "") : suggestionExample;
-        panel.review(heading, selectedDraft(), problem, detail, comparison,
-            () -> { revision = raw ? Revision.FORMATTED : Revision.RAW; show(State.REVIEW, ""); },
-            suggestion, () -> { revision = suggested ? Revision.FORMATTED : Revision.SUGGESTED; show(State.REVIEW, ""); },
-            this::startCapture, this::insert);
+        List<Revision> options = new ArrayList<>(3);
+        List<String> labels = new ArrayList<>(3);
+        addRevision(options, labels, Revision.RAW, "原文");
+        addRevision(options, labels, Revision.SUGGESTED, "术语建议");
+        if (revision == Revision.FORMATTED) {
+            addRevision(options, labels, Revision.FORMATTED, "已用术语");
+        }
+        addRevision(options, labels, Revision.POLISHED, "整理稿");
+        addRevision(options, labels, Revision.FORMATTED, "已用术语");
+        int selected = options.indexOf(revision);
+        if (selected < 0) {
+            String draftText = selectedDraft();
+            for (int index = 0; index < options.size(); index++) {
+                if (textFor(options.get(index)).equals(draftText)) { selected = index; break; }
+            }
+            if (selected < 0) selected = 0;
+            revision = options.get(selected);
+        }
+        String term = revision == Revision.SUGGESTED && willRememberCorrection() ? " · 插入后记住更正" :
+            suggestionExample.isEmpty() ? "" : " · " + suggestionExample;
+        String duration = String.format(java.util.Locale.ROOT, "本次 %.2f 秒", responseMs / 1000.0);
+        panel.review(selectedDraft(), duration + term, problem, labels.toArray(new String[0]), selected,
+            index -> { revision = options.get(index); show(State.REVIEW, ""); },
+            recording == null ? null : this::playRecording, this::startCapture, this::insert);
+    }
+
+    private void addRevision(List<Revision> options, List<String> labels, Revision option, String label) {
+        String value = textFor(option);
+        if (options.size() == 3 || value == null || options.stream().anyMatch(existing -> value.equals(textFor(existing)))) return;
+        options.add(option);
+        labels.add(label);
+    }
+
+    private void playRecording() {
+        if (recording == null || PrivacyControls.INSTANCE.getEnabled()) return;
+        stopPlayback();
+        int token = playbackToken;
+        float[] samples = recording;
+        recorder.execute(() -> {
+            short[] pcm = new short[samples.length];
+            for (int index = 0; index < samples.length; index++) pcm[index] = (short) (samples[index] * 32767);
+            AudioTrack track = null;
+            try {
+                track = new AudioTrack.Builder()
+                    .setAudioAttributes(new AudioAttributes.Builder().setUsage(AudioAttributes.USAGE_MEDIA)
+                        .setContentType(AudioAttributes.CONTENT_TYPE_SPEECH).build())
+                    .setAudioFormat(new AudioFormat.Builder().setSampleRate(VoiceEngine.RATE)
+                        .setEncoding(AudioFormat.ENCODING_PCM_16BIT).setChannelMask(AudioFormat.CHANNEL_OUT_MONO).build())
+                    .setTransferMode(AudioTrack.MODE_STATIC).setBufferSizeInBytes(pcm.length * 2).build();
+                if (track.write(pcm, 0, pcm.length) != pcm.length) throw new IllegalStateException("Playback buffer");
+                AudioTrack ready = track;
+                main.post(() -> {
+                    if (playbackToken != token || !service.isInputViewShown()) {
+                        ready.release();
+                        return;
+                    }
+                    try {
+                        ready.play();
+                        playback = ready;
+                        main.postDelayed(() -> { if (playback == ready) stopPlayback(); }, 100L + 1000L * pcm.length / VoiceEngine.RATE);
+                    } catch (RuntimeException error) {
+                        ready.release();
+                        if (panel != null && state == State.REVIEW) review("试听失败，可以直接插入文字");
+                    }
+                });
+            } catch (RuntimeException error) {
+                if (track != null) track.release();
+                main.post(() -> {
+                    if (playbackToken == token && panel != null && state == State.REVIEW) review("试听失败，可以直接插入文字");
+                });
+            }
+        });
+    }
+
+    private void stopPlayback() {
+        playbackToken++;
+        if (playback != null) {
+            playback.release();
+            playback = null;
+        }
     }
 
     private void show(State next, String problem) {
         state = next;
+        if (next != State.RECORDING) main.removeCallbacks(countdown);
         if (panel == null) return;
         switch (next) {
-            case READY: panel.microphone("点麦克风开始", "", false, false); break;
-            case STARTING: panel.microphone("正在打开麦克风…", "", true, false); break;
-            case RECORDING: panel.microphone("正在听", autoStop ? "说完停一下，或点停止" : "说完点停止", true, true); break;
-            case DECODING: panel.waiting("在手机上识别"); break;
+            case READY: panel.microphone("点麦克风开始", "", false, false, null); break;
+            case STARTING: panel.microphone("正在打开麦克风…", "", true, false, this::close); break;
+            case RECORDING: panel.microphone("正在听", continuous ? "连续录音 · 点停止识别" :
+                autoStop ? "说完停一下，或点停止" : "说完点停止", true, true, this::close); break;
+            case DECODING: panel.waiting("在手机上识别", this::close); break;
             case REVIEW: review(problem); break;
             case RETRY: panel.error(problem, "重说", this::startCapture); break;
             case UNAVAILABLE:

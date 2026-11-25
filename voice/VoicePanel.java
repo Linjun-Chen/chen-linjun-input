@@ -85,10 +85,11 @@ final class VoicePanel extends FrameLayout {
         note = centered("", 13, style.muted, false);
     }
 
-    void microphone(String text, String hint, boolean active, boolean listening) {
+    void microphone(String text, String hint, boolean active, boolean listening, Runnable cancel) {
         boolean visible = controls.getParent() == body;
         useBody(controls);
         title.setText("离线语音");
+        status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         status.setText(text);
         mic.setImageResource(active ? R.drawable.stop : R.drawable.mic);
         mic.setContentDescription(active ? "结束录音" : "开始录音");
@@ -96,14 +97,19 @@ final class VoicePanel extends FrameLayout {
         mic.setBackground(style.ripple(active ? style.record : style.accent, 28));
         if (!visible || !listening) level.setProgress(0);
         level.setVisibility(listening ? VISIBLE : INVISIBLE);
-        showNote(hint);
+        showNote(hint, cancel);
+    }
+
+    void secondsLeft(int seconds) {
+        status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_NONE);
+        status.setText("正在听 · 剩余 " + seconds + " 秒");
     }
 
     void level(float value) {
         level.setProgress(Math.round(100 * (float) Math.sqrt(value)));
     }
 
-    void waiting(String hint) {
+    void waiting(String hint, Runnable cancel) {
         LinearLayout content = style.column();
         content.setGravity(Gravity.CENTER);
         TextView text = centered("正在识别…", 16, style.ink, true);
@@ -117,7 +123,7 @@ final class VoicePanel extends FrameLayout {
         indicator.topMargin = style.dp(12);
         content.addView(activity, indicator);
         useBody(content);
-        showNote(hint);
+        showNote(hint, cancel);
     }
 
     void error(String text, String action, Runnable onAction) {
@@ -130,20 +136,25 @@ final class VoicePanel extends FrameLayout {
         if (onAction != null) actions.addView(style.button(action, true, onAction), actionWidth(1));
     }
 
-    void review(String draft, VoicePhraseHints.Suggestion suggestion, boolean usingSuggestion, String error,
-            Runnable toggleSuggestion, Runnable retry, Runnable insert) {
-        String example = suggestion == null ? "" : suggestion.example;
-        if (suggestion != null && suggestion.edits > 1) example += " 等 " + suggestion.edits + " 处";
-        String label = suggestion == null ? null : usingSuggestion ? "查看原识别" : "采用建议";
-        review("识别结果", draft, error, example, label, toggleSuggestion, null, null, retry, insert);
-    }
-
-    void review(String heading, String draft, String error, String example, String comparisonLabel,
-            Runnable comparison, String suggestionLabel, Runnable suggestion, Runnable retry, Runnable insert) {
-        title.setText(heading);
+    void review(String draft, String detail, String error, String[] labels, int selected,
+            java.util.function.IntConsumer choose, Runnable play, Runnable retry, Runnable insert) {
+        title.setText("听写结果");
         LinearLayout content = style.column();
         content.setPadding(style.dp(10), style.dp(4), style.dp(10), style.dp(4));
 
+        if (labels.length > 1) {
+            LinearLayout versions = new LinearLayout(getContext());
+            for (int index = 0; index < labels.length; index++) {
+                int version = index;
+                Button option = style.button(labels[index], index == selected, () -> choose.accept(version));
+                option.setSelected(index == selected);
+                option.setTextSize(13);
+                LinearLayout.LayoutParams layout = actionWidth(1);
+                if (index < labels.length - 1) layout.rightMargin = style.dp(4);
+                versions.addView(option, layout);
+            }
+            style.add(content, versions, 0);
+        }
         TextView result = style.label(draft, 18, style.ink, false);
         result.setLineSpacing(style.dp(3), 1.0f);
         result.setPadding(style.dp(5), style.dp(6), style.dp(5), style.dp(4));
@@ -151,38 +162,23 @@ final class VoicePanel extends FrameLayout {
         transcript.setFillViewport(true);
         transcript.addView(result);
         content.addView(transcript, new LinearLayout.LayoutParams(-1, 0, 1));
-        if (comparisonLabel != null || suggestionLabel != null) {
-            LinearLayout options = new LinearLayout(getContext());
-            options.setGravity(Gravity.CENTER_VERTICAL);
-            if (!example.isEmpty() && error.isEmpty()) {
-                TextView changes = style.label(example, 13, style.muted, false);
-                changes.setMaxLines(2);
-                changes.setEllipsize(TextUtils.TruncateAt.END);
-                LinearLayout.LayoutParams detail = new LinearLayout.LayoutParams(0, -2, 1);
-                detail.rightMargin = style.dp(6);
-                options.addView(changes, detail);
-            }
-            if (comparisonLabel != null) addReviewButton(options, comparisonLabel, comparison, suggestionLabel != null);
-            if (suggestionLabel != null) addReviewButton(options, suggestionLabel, suggestion, false);
-            style.add(content, options, 1);
-        }
-        if (!error.isEmpty()) content.addView(centered(error, 13, style.record, false));
+        TextView changes = style.label(error.isEmpty() ? detail : error, 12, error.isEmpty() ? style.muted : style.record, false);
+        changes.setMaxLines(2);
+        changes.setEllipsize(TextUtils.TruncateAt.END);
+        style.add(content, changes, 1);
         useBody(content);
 
         actions.setVisibility(VISIBLE);
         actions.removeAllViews();
-        LinearLayout.LayoutParams secondary = actionWidth(1);
-        secondary.rightMargin = style.dp(8);
-        actions.addView(style.button("重说", false, retry), secondary);
-        actions.addView(style.button("插入并返回", true, insert), actionWidth(2));
+        if (play != null) addAction("试听", false, 1, play, true);
+        addAction("重说", false, 1, retry, true);
+        addAction("插入并返回", true, 2, insert, false);
     }
 
-    private void addReviewButton(LinearLayout parent, String label, Runnable action, boolean spaced) {
-        Button option = style.button(label, false, action);
-        option.setTextSize(13);
-        LinearLayout.LayoutParams layout = new LinearLayout.LayoutParams(-2, style.dp(48));
-        if (spaced) layout.rightMargin = style.dp(6);
-        parent.addView(option, layout);
+    private void addAction(String label, boolean primary, int weight, Runnable run, boolean gap) {
+        LinearLayout.LayoutParams layout = actionWidth(weight);
+        if (gap) layout.rightMargin = style.dp(6);
+        actions.addView(style.button(label, primary, run), layout);
     }
 
     private TextView centered(String text, int sp, int color, boolean medium) {
@@ -197,13 +193,12 @@ final class VoicePanel extends FrameLayout {
         body.addView(content, new LayoutParams(-1, -1));
     }
 
-    private void showNote(String words) {
+    private void showNote(String words, Runnable cancel) {
         actions.setVisibility(VISIBLE);
-        if (note.getParent() != actions) {
-            actions.removeAllViews();
-            actions.addView(note, new LinearLayout.LayoutParams(-1, -2));
-        }
+        actions.removeAllViews();
+        actions.addView(note, actionWidth(3));
         note.setText(words);
+        if (cancel != null) addAction("取消", false, 1, cancel, false);
     }
 
     private LinearLayout.LayoutParams actionWidth(int weight) {

@@ -16,6 +16,7 @@ from exchange import FILES, LIMIT, SEED, filename, parse_snapshot, snapshot
 
 SETUP = "/sdcard/Download/RimeSetup"
 EXCHANGE = "/sdcard/Download/RimeExchange"
+UNIFIED_EXCHANGE = "/sdcard/Download/SuishenInputExchange"
 ASSISTANT = "同文安装助手.apk"
 INSTALL_FILES = (
     ASSISTANT,
@@ -147,18 +148,28 @@ def desktop_snapshot(path, db):
     return parse_snapshot(data, db)
 
 
-def send(adb, directory):
+def exchange_directory(adb, folder):
+    if folder is not None:
+        if not folder.strip() or folder in (".", "..") or any(c in '/\\' or ord(c) < 32 for c in folder):
+            raise ValueError("请指定手机「下载」下的一个文件夹名")
+        return f"/sdcard/Download/{folder}"
+    return remote(adb, "sh", "-c",
+                  f'if [ -d "{UNIFIED_EXCHANGE}" ] || [ ! -d "{EXCHANGE}" ]; then '
+                  f'echo "{UNIFIED_EXCHANGE}"; else echo "{EXCHANGE}"; fi')
+
+
+def send(adb, directory, phone_directory=EXCHANGE):
     sources = {db: directory / name for db, name in FILES.items()}
     owners = {desktop_snapshot(path, db).owner for db, path in sources.items()}
     if len(owners) != 1 or SEED in owners:
         raise ValueError("请使用同一台电脑生成的两份词频")
-    remote(adb, "mkdir", "-p", EXCHANGE)
+    remote(adb, "mkdir", "-p", phone_directory)
     for path in sources.values():
-        copy_to_phone(adb, path, EXCHANGE, local_hash(path))
-    print("两份电脑词频已写入手机「下载/RimeExchange」。")
+        copy_to_phone(adb, path, phone_directory, local_hash(path))
+    print(f"两份电脑词频已写入手机「下载/{phone_directory.rsplit('/', 1)[1]}」。")
 
 
-def receive(adb, directory):
+def receive(adb, directory, phone_directory=EXCHANGE):
     if directory.exists():
         raise ValueError("请为接收手机词频指定一个新目录")
     directory.parent.mkdir(parents=True, exist_ok=True)
@@ -167,7 +178,7 @@ def receive(adb, directory):
         owners = set()
         for db in FILES:
             dest = staged / filename(db)
-            source = f"{EXCHANGE}/{dest.name}"
+            source = f"{phone_directory}/{dest.name}"
             adb("pull", source, str(dest))
             if local_hash(dest) != remote_hash(adb, source):
                 raise OSError(f"手机文件在读取时改动或传输失败　{dest.name}")
@@ -186,6 +197,7 @@ def main():
     parser.add_argument("directory", type=Path, help="安装资源目录、电脑快照目录或新建接收目录")
     parser.add_argument("--adb", default="adb", help="可指定 Android Platform-Tools 的 adb 路径")
     parser.add_argument("--serial", help="adb devices 中这台手机的序列号")
+    parser.add_argument("--folder", help="手机「下载」下的交换文件夹名，仅用于 send 或 receive")
     args = parser.parse_args()
     try:
         serial = choose_device(args.adb, args.serial)
@@ -194,7 +206,12 @@ def main():
             return system(args.adb, "-s", serial, *command)
 
         operation = {"setup": setup, "stage": stage, "send": send, "receive": receive}[args.operation]
-        operation(adb, args.directory.resolve())
+        if args.operation in ("send", "receive"):
+            operation(adb, args.directory.resolve(), exchange_directory(adb, args.folder))
+        else:
+            if args.folder is not None:
+                raise ValueError("--folder 只适用于词频的 send 或 receive")
+            operation(adb, args.directory.resolve())
     except subprocess.CalledProcessError as error:
         parser.exit(1, f"USB 操作失败　{(error.stderr or error.stdout or '').strip()}\n")
     except (ValueError, OSError) as error:

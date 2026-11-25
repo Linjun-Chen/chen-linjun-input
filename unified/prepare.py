@@ -22,7 +22,11 @@ UPSTREAM = {
     "aar": "d835c20bd17823a36a60ecb7ccca0d6c98b9e3a4d3e55e9ae6a1f36657e9ccd0",
     "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
     "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
+    "foxlet": "5dbb384907d69c2aba129fd15dba30dda94ede0fa556dc6a167d041ee479ec0e",
+    "foxlet-license": "4e644ae6e353b88300ae0a39fa30fcca755d6352147a1160f3ccb3c8aca1fceb",
+    "mozilla-license": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
 }
+TRANSLATION_MODELS = json.loads((HERE / "translation-models.json").read_text(encoding="utf-8"))["models"]
 
 APP_ACTIVITY = "com.osfans.trime.unified.UnifiedSettingsActivity"
 KOTLIN = "app/src/main/java/com/osfans/trime/"
@@ -92,21 +96,22 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10010"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.10"'),
+        ("versionCode = 20261101", "versionCode = 10011"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.11"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('            applicationIdSuffix = ".debug"\n',
          '            if (providers.gradleProperty("isolatedPreview").orNull == "true") applicationIdSuffix = ".qa"\n'),
-        ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar"))\n    ksp(project(":codegen"))'),
+        ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar", "libs/foxlet.aar"))\n    ksp(project(":codegen"))'),
     ])
     patch(source, output, "app/src/main/AndroidManifest.xml", [
         ('    <uses-permission android:name="android.permission.VIBRATE" />',
          '    <uses-permission android:name="android.permission.VIBRATE" />\n'
          '    <uses-permission android:name="android.permission.RECORD_AUDIO" />'),
-        ("    <queries>", '    <queries>\n        <package android:name="com.google.android.apps.docs" />'),
+        ("    <queries>", '    <uses-sdk tools:overrideLibrary="io.github.yinvoker.foxlet" />\n\n'
+         '    <queries>\n        <package android:name="com.google.android.apps.docs" />'),
         ('        android:allowBackup="true"', '        android:allowBackup="false"'),
         ('        android:icon="@mipmap/ic_app_icon"', '        android:icon="@drawable/unified_app_icon"'),
         ('        android:roundIcon="@mipmap/ic_app_icon_round"', '        android:roundIcon="@drawable/unified_app_icon"'),
@@ -115,17 +120,25 @@ def apply_overlay(source, output):
         ('            android:label="@string/trime_app_name"\n            android:permission',
          '            android:label="@string/unified_app_name"\n            android:permission'),
         ('        <!-- Settings activity -->',
+         '        <provider android:name=".unified.GifFileProvider" android:authorities="${applicationId}.gifs"\n'
+         '            android:exported="false" android:grantUriPermissions="true">\n'
+         '            <meta-data android:name="android.support.FILE_PROVIDER_PATHS"\n'
+         '                android:resource="@xml/unified_gif_paths" />\n'
+         '        </provider>\n\n'
          f'        <activity android:name="{APP_ACTIVITY}"\n'
          '            android:exported="true" android:launchMode="singleTop"\n'
          '            android:windowSoftInputMode="adjustResize" />\n'
          '        <activity android:name=".unified.DiagnosticsActivity" android:exported="false"\n'
          '            android:windowSoftInputMode="adjustResize" />\n'
+         '        <activity android:name=".unified.TranslationActivity" android:exported="false"\n'
+         '            android:windowSoftInputMode="adjustResize" android:process=":offline_translation" />\n'
          '        <activity android:name=".unified.ImeSelfTestActivity" android:exported="false"\n'
          '            android:configChanges="orientation|screenSize|keyboardHidden"\n'
          '            android:process=":ime_selftest" />\n\n        <!-- Advanced settings -->'),
         ('            android:label="@string/trime_app_name"\n            android:targetActivity=".ui.main.MainActivity"',
          f'            android:label="@string/unified_app_name"\n            android:targetActivity="{APP_ACTIVITY}"'),
     ])
+    save(output / (RES + "xml/unified_gif_paths.xml"), '<paths><files-path name="gifs" path="keyboard-gifs/" /></paths>\n')
     for folder in ("xml", "xml-v30"):
         patch(source, output, RES + folder + "/method.xml", [
             ("com.osfans.trime.ui.main.MainActivity", APP_ACTIVITY),
@@ -156,9 +169,15 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "data/prefs/AppPrefs.kt", [
         ("DATA_STORAGE_MODE, DataStorageMode.EXTERNAL_SYNC)", "DATA_STORAGE_MODE, DataStorageMode.APP_STORAGE)"),
+        ("VIBRATE_ON_KEY_PRESS, false)", "VIBRATE_ON_KEY_PRESS, true)"),
+        ("            VIBRATION_DURATION,\n            0,", "            VIBRATION_DURATION,\n            12,"),
+        ("LANDSCAPE_MODE, LandscapeMode.NEVER)", "LANDSCAPE_MODE, LandscapeMode.WIDE)"),
+        ("            SPLIT_SPACE_PERCENT,\n            100,", "            SPLIT_SPACE_PERCENT,\n            25,"),
+        ("POPUP_ON_KEY_PRESS, false)", "POPUP_ON_KEY_PRESS, true)"),
+        ("USE_SOFT_CURSOR, true)", "USE_SOFT_CURSOR, false)"),
         ("        val hideInputBar =",
-         '''        val heightScale = int(R.string.unified_keyboard_height, "unified_keyboard_height", 100, 85, 115, "%", 5)
-        val candidateFontScale = int(R.string.unified_candidate_font, "unified_candidate_font", 100, 85, 120, "%", 5)
+         '''        val heightScale = int(R.string.unified_keyboard_height, "unified_keyboard_height", 100, 85, 130, "%", 15)
+        val candidateFontScale = int(R.string.unified_candidate_font, "unified_candidate_font", 100, 85, 140, "%", 5)
 
         val hideInputBar ='''),
     ])
@@ -285,6 +304,23 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "ime/symbol/LiquidWindow.kt", [
         ("    override val showTitle = false\n\n", ""),
+        ("    fun setDataByIndex(i: Int) {",
+         '''    fun openRecentSymbols() {
+        val tags = scope.theme.liquidKeyboard.getTagList()
+        val store = context.getSharedPreferences("unified_layout", android.content.Context.MODE_PRIVATE)
+        val last = store.getString("last_symbol_page", null)
+        val index = tags.indexOfFirst { it.label == last }.takeIf { it >= 0 }
+            ?: tags.indexOfFirst { it.label == "中文" }.coerceAtLeast(0)
+        if (tags.isNotEmpty()) setDataByIndex(index)
+    }
+
+    fun setDataByIndex(i: Int) {'''),
+        ("        currentDataType = tag.type",
+         '''        if (tag.label != "表情") {
+            context.getSharedPreferences("unified_layout", android.content.Context.MODE_PRIVATE)
+                .edit().putString("last_symbol_page", tag.label).apply()
+        }
+        currentDataType = tag.type'''),
     ])
     patch(source, output, KOTLIN + "ime/core/TrimeInputMethodService.kt", [
         ("import android.annotation.SuppressLint\n",
@@ -435,6 +471,10 @@ def apply_overlay(source, output):
         ("                    \"menu_keyboard\" -> windowManager.attachWindow(SwitchOptionWindow(di))",
          '''                    "unified_tools" -> windowManager.attachWindow(com.osfans.trime.unified.KeyboardToolsWindow(di))
                     "unified_language" -> toggleUnifiedLanguage()
+                    "unified_symbols" -> {
+                        windowManager.attachWindow(LiquidWindow)
+                        liquidWindow.openRecentSymbols()
+                    }
                     "menu_keyboard" -> windowManager.attachWindow(SwitchOptionWindow(di))'''),
         ("            private fun handleLiquidKeyboard(arg: String) {", '''            private fun toggleUnifiedLanguage() {
                 service.postRimeJob {
@@ -457,13 +497,18 @@ def apply_overlay(source, output):
     ])
     apply_diagnostics(source, output)
     apply_settings_shortcuts(source, output)
+    apply_privacy(source, output)
+    apply_keyboard_access(source, output)
+    apply_candidate_origin(source, output)
+    apply_floating_keyboard(source, output)
 
     app = output / "app/src/main"
     unified = output / KOTLIN / "unified"
     shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
     shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
     (app / "assets").mkdir(exist_ok=True)
-    shutil.copy2(HERE / "res-selftest/ime-selftest.tsv", app / "assets/ime-selftest.tsv")
+    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv"):
+        shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
     save(app / "res/values/unified.xml", '''<resources>
     <string name="unified_app_name">随身输入</string>
     <string name="unified_voice_button">离线语音</string>
@@ -488,6 +533,69 @@ def apply_overlay(source, output):
     shutil.copy2(BRIDGE / "ui/UiStyle.java", ui)
 
 
+def apply_privacy(source, output):
+    service = KOTLIN + "ime/core/TrimeInputMethodService.kt"
+    current = (output / service).read_text(encoding="utf-8")
+    save(output / service, replace_pinned(current, service, [
+        ("        ImeDiagnostics.focus(attribute)\n",
+         "        com.osfans.trime.unified.PrivacyControls.enter(attribute)\n"
+         "        ImeDiagnostics.focus(attribute)\n"),
+        ("            setNullInputType(isNullType)\n",
+         "            setNullInputType(isNullType)\n"
+         '            setRuntimeOption("_suishen_private", com.osfans.trime.unified.PrivacyControls.enabled ||\n'
+         "                attribute.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0)\n"
+         '            setRuntimeOption("_suishen_hide_origin", !com.osfans.trime.unified.InputOptions.explain(this@TrimeInputMethodService))\n'),
+        ("        ImeDiagnostics.hide(\"focus_lost\")\n        super.onFinishInput()",
+         "        ImeDiagnostics.hide(\"focus_lost\")\n"
+         "        com.osfans.trime.unified.PrivacyControls.enter(null)\n        super.onFinishInput()"),
+        ("        ImeDiagnostics.startView(attribute, restarting, keyboardPreinflated)\n",
+         "        com.osfans.trime.unified.PrivacyControls.keyboardActive = true\n"
+         "        ImeDiagnostics.startView(attribute, restarting, keyboardPreinflated)\n"),
+        ("    override fun onFinishInputView(finishingInput: Boolean) {\n",
+         "    override fun onFinishInputView(finishingInput: Boolean) {\n"
+         "        com.osfans.trime.unified.PrivacyControls.keyboardActive = false\n"),
+        ("        InputFeedbackManager.textCommitSpeak(text)",
+         "        if (!com.osfans.trime.unified.PrivacyControls.blocksHistory) InputFeedbackManager.textCommitSpeak(text)"),
+    ]))
+    patch(source, output, KOTLIN + "data/db/ClipboardHelper.kt", [
+        ("import com.osfans.trime.util.WeakHashSet",
+         "import com.osfans.trime.unified.PrivacyControls\nimport com.osfans.trime.util.WeakHashSet"),
+        ("        val clip = clipboardManager.primaryClip ?: return",
+         "        if (PrivacyControls.blocksHistory || !enabledPref.getValue()) return\n"
+         "        val clip = clipboardManager.primaryClip ?: return"),
+        ("                if (bean.text.isNullOrBlank()) return@withLock",
+         "                if (bean.text.isNullOrBlank() || !enabledPref.getValue() ||\n"
+         "                    !PrivacyControls.mayRemember(clip.description, bean.text)\n"
+         "                ) return@withLock"),
+        ("                        updateLastBean(it.copy(time = bean.time))",
+         "                        if (bean.time - it.time in 0 until 86_400_000L) return@withLock\n"
+         "                        updateLastBean(it.copy(time = bean.time))"),
+        ("    suspend fun deleteAll(skipUnpinned: Boolean = true) {\n"
+         "        if (skipUnpinned) {\n            clbDao.deleteAllUnpinned()\n"
+         "        } else {\n            clbDao.deleteAll()\n        }\n        updateItemCount()\n    }",
+         "    suspend fun deleteAll(skipUnpinned: Boolean = true) = mutex.withLock {\n"
+         "        if (skipUnpinned) clbDao.deleteAllUnpinned() else clbDao.deleteAll()\n"
+         "        lastBean = null\n        updateItemCount()\n    }"),
+        ("                    .sortedBy { it.id }\n                    .getOrNull(unpinned.size - limit)\n"
+         "            clbDao.deletedUnpinnedEarlierThan(outdated?.time ?: System.currentTimeMillis())",
+         "                    .sortedWith(compareBy<DatabaseBean> { it.time }.thenBy { it.id })\n"
+         "                    .take(unpinned.size - limit)\n            clbDao.delete(outdated)"),
+    ])
+    patch(source, output, KOTLIN + "ime/bar/InputBarDelegate.kt", [
+        ("if (!clipboardSuggestion) return@OnClipboardUpdateListener", "if (!clipboardSuggestion || com.osfans.trime.unified.PrivacyControls.blocksHistory) return@OnClipboardUpdateListener"),
+        ("        evalAlwaysUiState()\n    }\n\n    override fun onWindowAttached",
+         "        if (com.osfans.trime.unified.PrivacyControls.blocksHistory) dismissClipboardSuggestion()\n"
+         "        evalAlwaysUiState()\n    }\n\n    override fun onWindowAttached"),
+    ])
+    listener = KOTLIN + "ime/keyboard/CommonKeyboardActionListener.kt"
+    save(output / listener, replace_pinned((output / listener).read_text(encoding="utf-8"), listener, [
+        ('"clipboard_window" -> handleClipboardWindow(arg)',
+         '"clipboard_window" -> if (!com.osfans.trime.unified.PrivacyControls.blocksHistory) handleClipboardWindow(arg)'),
+        ("                    windowManager.attachWindow(ClipboardWindow(di))",
+         "                    if (!com.osfans.trime.unified.PrivacyControls.blocksHistory) windowManager.attachWindow(ClipboardWindow(di))"),
+    ]))
+
+
 def apply_settings_shortcuts(source, output):
     pref_ui = KOTLIN + "data/prefs/PreferenceDelegateUi.kt"
     expected_titles = source.read(TRIME_ROOT + pref_ui).decode("utf-8").count("        val title: Int,")
@@ -500,7 +608,26 @@ def apply_settings_shortcuts(source, output):
          .replace("        val title: Int,", "        override val title: Int,"))
     patch(source, output, KOTLIN + "data/prefs/PreferenceDelegateFragment.kt", [
         ("import android.os.Bundle\n",
-         "import android.os.Bundle\nimport android.view.View\nimport com.osfans.trime.ui.main.MainActivity\n"),
+         "import android.os.Bundle\nimport android.view.View\nimport com.osfans.trime.data.theme.ThemeManager\n"
+         "import com.osfans.trime.ui.main.MainActivity\n"),
+        ("                preferenceProvider.createUi(screen)\n",
+         '''                val prefs = AppPrefs.defaultInstance()
+                val effect = when (preferenceProvider) {
+                    prefs.keyboard -> "调整键位、高度、候选字号及按键反馈。"
+                    prefs.candidates -> "调整选词列表和预编辑窗口的显示方式。"
+                    prefs.clipboard -> "调整本机剪贴板历史及粘贴行为。"
+                    prefs.general -> "调整应用行为、界面语言及默认操作。"
+                    prefs.advanced -> "调整 Rime 路径、部署和输入引擎选项。"
+                    ThemeManager.prefs -> "调整键盘主题和浅色、深色配色。"
+                    else -> null
+                }
+                if (effect != null) screen.addPreference(Preference(requireContext()).apply {
+                    order = Int.MIN_VALUE
+                    summary = effect
+                    isSelectable = false
+                })
+                preferenceProvider.createUi(screen)
+'''),
         ("    fun evaluateVisibility() {", '''    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
         super.onViewCreated(view, savedInstanceState)
         val field = requireActivity().intent.getStringExtra(MainActivity.EXTRA_SETTINGS_FIELD)
@@ -528,17 +655,211 @@ def apply_settings_shortcuts(source, output):
     patch(source, output, KOTLIN + "ime/keyboard/Keyboard.kt", [
         ("        ) { context.dp(it) }\n\n    private val expandKeypressArea",
          "        ) { context.dp(it) }.let { height ->\n"
-         "            val scale = AppPrefs.defaultInstance().keyboard.heightScale.getValue().coerceIn(85, 115)\n"
+         "            val scale = AppPrefs.defaultInstance().keyboard.heightScale.getValue().coerceIn(85, 130)\n"
          "            (height * scale + 50) / 100\n"
          "        }\n\n    private val expandKeypressArea"),
+        ("            val isSplit = context.isLandscapeMode() && landscapePercent > 0",
+         '''            val isSplit = context.resources.configuration.smallestScreenWidthDp >= 600 &&
+                context.resources.configuration.screenWidthDp >= 600 &&
+                com.osfans.trime.unified.InputOptions.split(context) &&
+                !com.osfans.trime.unified.InputOptions.floating(context) && landscapePercent > 0'''),
+        ("                        if (expandKeypressArea) spacers.add(Triple(xPos, gap, row))\n", ""),
     ])
     patch(source, output, KOTLIN + "ime/candidates/CandidateItemUi.kt", [
         ("import com.osfans.trime.core.CandidateProto\n",
          "import com.osfans.trime.core.CandidateProto\nimport com.osfans.trime.data.prefs.AppPrefs\n"),
         ("    private val textSize = theme.style.candidateTextSize",
          "    private val textSize = theme.style.candidateTextSize *\n"
-         "        (AppPrefs.defaultInstance().keyboard.candidateFontScale.getValue().coerceIn(85, 120) / 100f)"),
+         "        (AppPrefs.defaultInstance().keyboard.candidateFontScale.getValue().coerceIn(85, 140) / 100f)"),
     ])
+
+
+def apply_keyboard_access(source, output):
+    patch(source, output, KOTLIN + "ime/keyboard/KeyboardWindow.kt", [
+        ("import android.view.View\n", "import android.view.Gravity\nimport android.view.View\n"
+         "import com.osfans.trime.unified.InputOptions\n"),
+        ("    private var allowedWidth: Int = 0",
+         '''    private var allowedWidth: Int = 0
+    private var hand: InputOptions.Hand = effectiveHand()
+    private var split = InputOptions.split(context)
+
+    private fun effectiveHand() = if (context.resources.configuration.isLandscape() || InputOptions.floating(context)) InputOptions.Hand.FULL
+        else InputOptions.hand(context)
+
+    private fun fitWidth(width: Int) = if (hand == InputOptions.Hand.FULL) width else width * 78 / 100'''),
+        ("            return containerWidth", "            return fitWidth(containerWidth)"),
+        ("        allowedWidth = width\n        return width", "        allowedWidth = width\n        return fitWidth(width)"),
+        ("                add(it, lParams(matchParent, matchParent))",
+         '''                val params = when (hand) {
+                    InputOptions.Hand.FULL -> lParams(matchParent, matchParent)
+                    InputOptions.Hand.LEFT -> FrameLayout.LayoutParams(computeAllowedWidth(), matchParent, Gravity.LEFT)
+                    InputOptions.Hand.RIGHT -> FrameLayout.LayoutParams(computeAllowedWidth(), matchParent, Gravity.RIGHT)
+                }
+                add(it, params)'''),
+        ("    override fun onStartInput(info: EditorInfo) {",
+         '''    override fun onStartInput(info: EditorInfo) {
+        val requested = effectiveHand()
+        val splitRequested = InputOptions.split(context)
+        if (hand != requested || split != splitRequested) {
+            hand = requested
+            split = splitRequested
+            refreshKeyboards(isAll = true)
+        }'''),
+    ])
+    patch(source, output, KOTLIN + "ime/keyboard/KeyView.kt", [
+        ("import android.view.KeyEvent\n",
+         "import android.view.KeyEvent\nimport android.view.View\n"
+         "import android.view.accessibility.AccessibilityNodeInfo\nimport android.os.Bundle\n"),
+        ("        hasPopup = key.popup.isNotEmpty()\n",
+         "        hasPopup = key.popup.isNotEmpty()\n"
+         "        importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_YES\n"),
+        ("    fun setPressedState(pressed: Boolean) {", '''    private fun accessibleLabel(): String {
+        val action = key.getAction(KeyBehavior.CLICK)
+        return when {
+            action?.command == "unified_voice" -> context.getString(com.osfans.trime.R.string.unified_voice_button)
+            action?.command == "unified_language" -> "中英文切换"
+            action?.code == KeyEvent.KEYCODE_DEL -> "退格"
+            action?.code == KeyEvent.KEYCODE_SPACE -> "空格"
+            action?.code == KeyEvent.KEYCODE_ENTER -> keyboardView.labelEnter
+            action?.isModifierKey == true -> "大写切换"
+            else -> key.getLabel()
+        }
+    }
+
+    override fun onInitializeAccessibilityNodeInfo(info: AccessibilityNodeInfo) {
+        super.onInitializeAccessibilityNodeInfo(info)
+        info.className = "android.widget.Button"
+        info.text = accessibleLabel()
+        info.isClickable = key.getAction(KeyBehavior.CLICK) != null
+        info.isLongClickable = hasLongPress || hasPopup
+        if (info.isClickable) info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_CLICK)
+        if (info.isLongClickable) info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK)
+    }
+
+    override fun performAccessibilityAction(action: Int, arguments: Bundle?): Boolean {
+        if (isEnabled && action == AccessibilityNodeInfo.ACTION_CLICK) {
+            val keyAction = key.getAction(KeyBehavior.CLICK) ?: return false
+            keyboardActionListener.onPress(keyAction.code)
+            processKeyAction(keyAction, KeyBehavior.CLICK)
+            sendAccessibilityEvent(android.view.accessibility.AccessibilityEvent.TYPE_VIEW_CLICKED)
+            return true
+        }
+        if (isEnabled && action == AccessibilityNodeInfo.ACTION_LONG_CLICK && (hasLongPress || hasPopup)) {
+            return performLongClick()
+        }
+        return super.performAccessibilityAction(action, arguments)
+    }
+
+    fun setPressedState(pressed: Boolean) {'''),
+    ])
+
+
+def apply_candidate_origin(source, output):
+    patch(source, output, KOTLIN + "core/RimeProto.kt", [
+        ("    val label: String,\n)\n\ndata class CompositionProto",
+         '''    val label: String,
+) {
+    val displayComment: String get() = comment.substringBefore('\\u001f')
+
+    val sourceLabel: String?
+        get() {
+            return when (val source = comment.substringAfter('\\u001f', "")) {
+                "sentence" -> "组句模型"
+                "dictionary" -> "基础词库"
+                "phrase" -> "自定义短语"
+                else -> source.removePrefix("user:").toIntOrNull()?.takeIf { source.startsWith("user:") }?.let {
+                    if (it > 0) "用户词 · 选过 ${it} 次" else "用户词"
+                }
+            }
+        }
+}
+
+data class CompositionProto'''),
+    ])
+    for relative, prop in (
+        ("candidates/CandidateItemUi.kt", "item"),
+        ("candidates/compact/CompactCandidateViewAdapter.kt", "item"),
+        ("candidates/unrolled/PagingCandidateViewAdapter.kt", "item"),
+        ("candidates/popup/LabeledCandidateItemUi.kt", "candidate"),
+    ):
+        path = KOTLIN + "ime/" + relative
+        content = (output / path).read_text(encoding="utf-8")
+        old = prop + ".comment"
+        new = prop + ".displayComment"
+        expected = 2 if prop == "candidate" else 1
+        if content.count(new) == expected and old not in content:
+            continue
+        if content.count(old) != expected:
+            raise ValueError(f"Unexpected candidate comment fields: {path}")
+        save(output / path, content.replace(old, new))
+    patch(source, output, KOTLIN + "ime/core/BaseInputView.kt", [
+        ("            InputFeedbackManager.keyPressVibrate(view, longPress = true)\n",
+         '''            InputFeedbackManager.keyPressVibrate(view, longPress = true)
+            val origin = if (com.osfans.trime.unified.PrivacyControls.blocksHistory ||
+                !com.osfans.trime.unified.InputOptions.explain(context)
+            ) null else candidateSource(idx, text, global)
+            if (!view.isAttachedToWindow || !view.isShown) return@launch
+'''),
+        ("                    menu.add(R.string.forget_this_word)",
+         '''                    if (origin != null) menu.add(origin).isEnabled = false
+                    menu.add(R.string.forget_this_word)'''),
+        ("    private val navBarBackground", '''    protected open suspend fun candidateSource(idx: Int, text: String, global: Boolean): String? {
+        if (!global) return null
+        return kotlinx.coroutines.withTimeoutOrNull(750) {
+            rime.runOnReady { getCandidates(idx, 1).firstOrNull()?.takeIf { it.text == text }?.sourceLabel }
+        }
+    }
+
+    private val navBarBackground'''),
+    ])
+    relative = KOTLIN + "ime/composition/CandidatesView.kt"
+    save(output / relative, replace_pinned((output / relative).read_text(encoding="utf-8"), relative, [
+        ("    private var bottomInsets = 0\n", '''    private var bottomInsets = 0
+
+    override suspend fun candidateSource(idx: Int, text: String, global: Boolean): String? {
+        if (global) return super.candidateSource(idx, text, true)
+        return candidates.candidates.getOrNull(idx)?.takeIf { it.text == text }?.sourceLabel
+    }
+'''),
+    ]))
+
+
+def apply_floating_keyboard(source, output):
+    patch(source, output, KOTLIN + "ime/core/InputView.kt", [
+        ("    val keyboardView: View\n",
+         '''    val keyboardView: View
+    private lateinit var floatingKeyboard: com.osfans.trime.unified.FloatingKeyboard
+
+    fun floatingTouches(): android.graphics.Region? =
+        if (::floatingKeyboard.isInitialized) floatingKeyboard.touches() else null
+
+    fun updateFloatingKeyboard() {
+        if (::floatingKeyboard.isInitialized) floatingKeyboard.refresh()
+    }
+'''),
+        ("        add(\n            popup.root,",
+         '''        floatingKeyboard = com.osfans.trime.unified.FloatingKeyboard(this, preedit.ui.root)
+
+        add(
+            popup.root,'''),
+        ("        updateEnterKeyLabel(info)\n        broadcaster.onStartInput(info)",
+         "        updateEnterKeyLabel(info)\n        updateFloatingKeyboard()\n        broadcaster.onStartInput(info)"),
+    ])
+    relative = KOTLIN + "ime/core/TrimeInputMethodService.kt"
+    save(output / relative, replace_pinned((output / relative).read_text(encoding="utf-8"), relative, [
+        ("        if (inputDeviceManager.useVirtualKeyboard) {\n            inputView?.keyboardView?.getLocationInWindow",
+         '''        if (inputDeviceManager.useVirtualKeyboard) {
+            val floating = inputView?.floatingTouches()
+            if (floating != null) {
+                val navigation = decorView.findViewById<View>(android.R.id.navigationBarBackground)?.height ?: 0
+                outInsets.contentTopInsets = decorView.height - navigation
+                outInsets.visibleTopInsets = outInsets.contentTopInsets
+                outInsets.touchableInsets = Insets.TOUCHABLE_INSETS_REGION
+                outInsets.touchableRegion.set(floating)
+                return
+            }
+            inputView?.keyboardView?.getLocationInWindow'''),
+    ]))
 
 
 def apply_diagnostics(source, output):
@@ -547,7 +868,7 @@ def apply_diagnostics(source, output):
     patch(source, output, KOTLIN + "TrimeApplication.kt", [
         ("    override fun onCreate() {\n        super.onCreate()\n",
          "    override fun onCreate() {\n        super.onCreate()\n"
-         "        if (com.osfans.trime.unified.ImeDiagnostics.isReplayProcess(this)) return\n"),
+         "        if (com.osfans.trime.unified.ImeDiagnostics.isIsolatedProcess(this)) return\n"),
         ("        instance = this\n", "        instance = this\n        com.osfans.trime.unified.ImeDiagnostics.install(ctx)\n"),
     ])
     patch(source, output, KOTLIN + "core/RimeApi.kt", [
@@ -560,6 +881,7 @@ def apply_diagnostics(source, output):
          "suspend fun selectCandidate(idx: Int, global: Boolean, trace: ImeDiagnostics.Action? = null): Boolean"),
         ("suspend fun changeCandidatePage(backward: Boolean): Boolean",
          "suspend fun changeCandidatePage(backward: Boolean, trace: ImeDiagnostics.Action? = null): Boolean"),
+        ("    suspend fun updateConfig()", "    suspend fun <T> withIdleUserDictionaries(block: () -> T): T\n\n    suspend fun updateConfig()"),
     ])
     patch(source, output, KOTLIN + "core/RimeMessage.kt", [
         ("package com.osfans.trime.core\n", "package com.osfans.trime.core\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
@@ -599,6 +921,19 @@ def apply_diagnostics(source, output):
         processKeyInner(value.value, modifiers.toInt(), isVirtual, trace)
 '''),
         ('        Timber.d("simulateKeySequence: $sequence")\n', ""),
+        ("    override suspend fun updateConfig() = withRimeContext {",
+         '''    override suspend fun <T> withIdleUserDictionaries(block: () -> T): T = lock.withLock {
+        withRimeContext {
+            check(!com.osfans.trime.unified.PrivacyControls.keyboardActive) { "请先收起键盘，再操作词频。" }
+            // The native session holds LevelDB open after the window is hidden.
+            // Rime creates its next session lazily, after the dictionary operation.
+            exitRime()
+            startRime(false)
+            block()
+        }
+    }
+
+    override suspend fun updateConfig() = withRimeContext {'''),
         ('''    override suspend fun selectCandidate(idx: Int, global: Boolean): Boolean = withRimeContext {
         selectRimeCandidate(idx, global).also { emitResponse() }
 ''', '''    override suspend fun selectCandidate(idx: Int, global: Boolean, trace: ImeDiagnostics.Action?): Boolean = withRimeContext {
@@ -651,6 +986,13 @@ def apply_diagnostics(source, output):
         ("private fun unregisterRimeMessageHandler(", "internal fun unregisterRimeMessageHandler("),
     ])
     patch(source, output, KOTLIN + "daemon/RimeDaemon.kt", [
+        ("    private val rimeImpl by lazy { object : RimeApi by realRime {} }",
+         '''    private val rimeImpl by lazy {
+        object : RimeApi by realRime {
+            override suspend fun <T> withIdleUserDictionaries(block: () -> T): T =
+                realRime.withIdleUserDictionaries(block)
+        }
+    }'''),
         ('                    withContext(Dispatchers.IO) { subprocess("logcat", "--clear") }\n', ""),
     ])
     for file, namespace, position in (
@@ -757,8 +1099,92 @@ def install_expanded_profile(path, profile):
                     extract(archive, name, profile / relative)
     english = profile / "predictive_english.dict.yaml"
     save(english, english.read_text(encoding="utf-8").replace("  - dicts/personal_english_phrases\n", ""))
-    shutil.copy2(HERE / "keyboard/short_word_filter.lua", profile / "lua/short_word_filter.lua")
     return "wanxiang_english"
+
+
+def install_flypy(ice, profile):
+    with ZipFile(ice) as archive:
+        for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
+            extract(archive, ICE_ROOT + name, profile / name)
+    grammar = '''  grammar:
+    language: wanxiang-lts-zh-hans
+    collocation_max_length: 7
+    collocation_min_length: 3
+''' if (profile / "wanxiang-lts-zh-hans.gram").is_file() else ""
+    save(profile / "double_pinyin_flypy.custom.yaml", '''patch:
+  "engine/filters/+":
+    - lua_filter@*suishen_candidate_origin
+    - lua_filter@*suishen_privacy
+''' + grammar)
+
+
+def install_translation(cache, assets, libs):
+    aar = cache / "foxlet-v0.5.0.aar"
+    verify(aar, UPSTREAM["foxlet"])
+    shutil.copy2(aar, libs / "foxlet.aar")
+    with ZipFile(aar) as archive:
+        with ZipFile(archive.open("classes.jar")) as jar:
+            prefix = "io/github/yinvoker/foxlet/licenses/"
+            for entry in jar.namelist():
+                if entry.startswith(prefix) and not entry.endswith("/"):
+                    extract(jar, entry, assets / "licenses/foxlet" / entry.removeprefix(prefix))
+    for filename, key, destination in (
+        ("LICENSE", "foxlet-license", "foxlet/LICENSE-MIT.txt"),
+        ("MPL-2.0.txt", "mozilla-license", "mozilla-translations/MPL-2.0.txt"),
+    ):
+        verify(cache / filename, UPSTREAM[key])
+        target = assets / "licenses" / destination
+        target.parent.mkdir(parents=True, exist_ok=True)
+        shutil.copy2(cache / filename, target)
+    shutil.copy2(HERE / "translation-models.json", assets / "licenses/mozilla-translations/models.json")
+    for pair in TRANSLATION_MODELS:
+        name = f"{pair['from']}-{pair['to']}"
+        directory = assets / "translate" / name
+        directory.mkdir(parents=True, exist_ok=True)
+        for model in pair["files"]:
+            source = cache / name / model["name"]
+            verify(source, model["sha256"])
+            shutil.copy2(source, directory / source.name)
+        save(directory / "index.json", json.dumps(pair["files"], ensure_ascii=True))
+
+
+def write_input_overlays(profile, english):
+    keyboard = HERE / "keyboard"
+    for filename in ("suishen_collocations.dict.yaml", "suishen_mixed.txt", "suishen_input.custom.yaml"):
+        shutil.copy2(keyboard / filename, profile / filename)
+    for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua"):
+        shutil.copy2(keyboard / filename, profile / "lua" / filename)
+
+    chinese_patch = profile / "rime_ice.custom.yaml"
+    existing = chinese_patch.read_text(encoding="utf-8") if chinese_patch.is_file() else "patch:\n"
+    save(chinese_patch, replace_pinned(existing, chinese_patch.name, [
+        ("patch:\n", 'patch:\n  __include: suishen_input.custom:/patch\n'),
+    ]) + '''  "translator/packs":
+    - suishen_collocations
+  "engine/translators/@before 0": table_translator@suishen_mixed
+  "engine/translators/@next": table_translator@suishen_phrases
+  "engine/filters/+":
+    - lua_filter@*suishen_candidate_origin
+    - lua_filter@*suishen_privacy
+  suishen_mixed:
+    dictionary: ""
+    user_dict: suishen_mixed
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 5
+  suishen_phrases:
+    dictionary: ""
+    user_dict: suishen_phrases
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 100
+''')
+    english_patch = profile / f"{english}.custom.yaml"
+    existing = english_patch.read_text(encoding="utf-8") if english_patch.is_file() else "patch:\n"
+    save(english_patch, existing.rstrip() + '\n  "engine/filters/+":\n'
+         '    - lua_filter@*suishen_candidate_origin\n    - lua_filter@*suishen_privacy\n')
 
 
 def package_assets(args, output):
@@ -771,8 +1197,15 @@ def package_assets(args, output):
             if name.startswith("lib/arm64-v8a/") and name.endswith(".so"):
                 extract(archive, name, native / name.removeprefix("lib/"))
     profile = assets / "rime"
-    english = install_upstream_ice(args.rime_ice, assets) if args.rime_ice else install_expanded_profile(args.profile, profile)
-    save(profile / "default.custom.yaml", f"patch:\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n  menu/page_size: 7\n")
+    english = install_expanded_profile(args.profile, profile) if args.profile else install_upstream_ice(args.rime_ice, assets)
+    if not args.profile:
+        # Reset our generated overlay before assembling a subsequent build in this directory.
+        save(profile / "rime_ice.custom.yaml", "patch:\n")
+    install_flypy(args.rime_ice, profile)
+    write_input_overlays(profile, english)
+    save(profile / "default.custom.yaml", f"patch:\n  __include: suishen_menu.custom:/patch\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n")
+    save(profile / "suishen_menu.custom.yaml", "patch:\n  menu/page_size: 7\n")
+    save(profile / "suishen_phrases.txt", "# Rime table\n# coding: utf-8\n#@/db_name\tsuishen_phrases.txt\n#@/db_type\ttabledb\n")
     save(profile / "custom_phrase.txt", "# Rime table\n# coding: utf-8\n#@/db_name\tcustom_phrase.txt\n#@/db_type\ttabledb\n")
     write_keyboard_theme(assets)
     write_checksums(assets)
@@ -780,6 +1213,7 @@ def package_assets(args, output):
     libs = output / "app/libs"
     libs.mkdir(exist_ok=True)
     shutil.copy2(args.voice_aar, libs / "sherpa-onnx.aar")
+    install_translation(args.foxlet_dir, assets, libs)
     speech = assets / "speech"
     speech.mkdir(exist_ok=True)
     for name in ("model.int8.onnx", "tokens.txt"):
@@ -796,19 +1230,20 @@ def package_assets(args, output):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for name in ("trime-source", "trime-apk", "voice-aar", "model-dir", "build-dir"):
+    for name in ("trime-source", "trime-apk", "voice-aar", "model-dir", "foxlet-dir", "build-dir"):
         parser.add_argument(f"--{name}", required=True, type=Path)
-    profile = parser.add_mutually_exclusive_group(required=True)
-    profile.add_argument("--rime-ice", type=Path, help="pinned upstream Rime Ice archive")
-    profile.add_argument("--profile", type=Path, help="pinned expanded profile archive")
+    parser.add_argument("--rime-ice", required=True, type=Path, help="pinned upstream Rime Ice archive")
+    parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
     args = parser.parse_args()
     inputs = {
         "source": args.trime_source,
         "apk": args.trime_apk,
         "aar": args.voice_aar,
+        "rime-ice": args.rime_ice,
     }
-    profile_name = "rime-ice" if args.rime_ice else "profile"
-    inputs[profile_name] = args.rime_ice or args.profile
+    profile_name = "profile" if args.profile else "rime-ice"
+    if args.profile:
+        inputs[profile_name] = args.profile
     for key, path in inputs.items():
         verify(path, UPSTREAM[key])
     for name in ("model.int8.onnx", "tokens.txt"):

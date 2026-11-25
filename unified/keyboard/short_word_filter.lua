@@ -71,8 +71,10 @@ function M.func(input, env)
         if word and rank ~= 1 then
             preferred = rank and page[rank] or expand(env, word, reading, #code)
         end
-        -- Keep the main translator's first choice ahead of the expanded abbreviation.
-        local keep = math.min(preferred and 1 or 4, #page)
+        -- Exact unambiguous initials outrank speculative sentences. An explicitly
+        -- learned first choice still takes precedence over the shipped short code.
+        local learned = page[1] and page[1].type == "user_phrase"
+        local keep = math.min(preferred and (learned and 1 or 0) or 4, #page)
         for i = 1, keep do yield(page[i]) end
         if preferred then
             yield(preferred)

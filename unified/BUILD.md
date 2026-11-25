@@ -6,7 +6,7 @@
 
 需要 Python 3.11 或更新版本、JDK 21、Android SDK Platform 37.0、Build Tools 36.1.0 和 Platform-Tools。设置 `ANDROID_HOME` 指向 SDK，`JAVA_HOME` 指向 JDK。构建使用 Trime v3.3.13 的 ARM64 原生库。 [Android 17 SDK 设置](https://developer.android.com/about/versions/17/setup-sdk)
 
-在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从公开上游拉取固定版本的 Trime 源码和 APK、雾凇、sherpa-onnx 静态 AAR 与 SenseVoice INT8，校验六个输入文件后生成 `build/trime-3.3.13`。
+在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。
 
 有下载缓存时可用 `--cache` 指定目录。如果中断或更换词库后看到 `Use a new build directory`，用 `--build-dir` 指向新目录，继续复用下载缓存。
 
@@ -16,21 +16,21 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.10
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.11
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.10'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.11'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `apksigner verify --print-certs APK_PATH` 核对签名。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
 
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
-默认词库来自雾凇的固定提交，包括雾凇拼音和独立英文。持有扩展词库 ZIP 时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。个人词频和账号配置由各设备持有。
+默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私人 Beta.11 的构建还使用含万象语法模型的扩展底包。持有该底包时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。个人词频和账号配置由各设备持有。
 
 ## 验证改动
 
@@ -54,7 +54,7 @@ java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/d
 5. 点「高级 → 部署词库」，有警告时打开详情，核对实际报告的文件名和行号。
 6. 覆盖安装后，首次打开设置时保持键盘收起。再打开试打框，测量首次显示以及收起后再次打开的首帧，记录 `keyboard_preinflated` 和 `frame_source`。
 
-`ime-selftest.tsv` 覆盖日常表达、人名地名、术语、简拼、中英混输和长句。每句先预热一次，再取三次耗时的中位数。计时从首个引擎按键到读出前 50 名候选。首句计入命中率，其余 29 句计算 P50、P90 和总体标准差。候选排名从 1 开始，`null` 表示前 50 名中未找到。
+`ime-selftest.tsv` 和 `ime-holdout.tsv` 覆盖日常表达、人名地名、术语、简拼、中英混输和长句。每句先预热一次，再取三次耗时的中位数。计时从首个引擎按键到读出前 50 名候选。每组的首句计入命中率，其余样本计算 P50、P90 和总体标准差。候选排名从 1 开始，`null` 表示前 50 名中未找到。
 
 实打上屏延迟从触发选词计到输入连接返回。新版首帧事件记录 `onStartInput` 到 `onStartInputView`、以及 `onStartInputView` 到首帧提交。已有输入连接的重新显示可能只有第二段。API 29 起在硬件渲染时记录帧提交，其余设备记录绘制前回调。提交回调记录画面进入渲染队列的时刻。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))
 
@@ -66,3 +66,7 @@ java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/d
 4. 分别搜索「模糊」「语法」「字典」，确认可以打开对应说明、应用数据目录设置和用户词典。
 
 每轮候选调整使用相同手机、同一版语料和相同回放设置。把前后首选命中、变化的样本和耗时写入 PR。APK 内含的词库及补丁由报告的配置哈希标识。用户学习词频的变化用单独的实际选词测试验证。
+
+### 打包核对
+
+用 `apksigner verify --print-certs APK_PATH` 核对证书，用 `aapt dump badging APK_PATH` 核对生产包名 `local.rime.unified`、版本及 `arm64-v8a`，用 `aapt dump permissions APK_PATH` 核对权限中没有 `android.permission.INTERNET`。发布记录需附 APK 的 SHA-256。隔离测试包可同时安装，带个人词频的测试记录应留在设备或私人目录。

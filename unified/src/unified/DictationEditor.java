@@ -103,6 +103,16 @@ final class DictationEditor {
     }
 
     private static String applyTerms(String text, Map<String, String> terms) {
+        return applyTerms(text, terms, null);
+    }
+
+    static Map<String, Integer> termMatches(String text, String rules) {
+        Map<String, Integer> counts = new LinkedHashMap<>();
+        applyTerms(text, parseTerms(rules), counts);
+        return counts;
+    }
+
+    private static String applyTerms(String text, Map<String, String> terms, Map<String, Integer> counts) {
         if (terms.isEmpty() || quoted(text)) return text;
         List<String> sources = new ArrayList<>(terms.keySet());
         sources.sort(Comparator.comparingInt(String::length).reversed());
@@ -115,7 +125,11 @@ final class DictationEditor {
         }
         Matcher matches = Pattern.compile(pattern.toString()).matcher(text);
         StringBuffer edited = new StringBuffer();
-        while (matches.find()) matches.appendReplacement(edited, Matcher.quoteReplacement(terms.get(matches.group())));
+        while (matches.find()) {
+            String source = matches.group();
+            if (counts != null) counts.merge(source, 1, Integer::sum);
+            matches.appendReplacement(edited, Matcher.quoteReplacement(terms.get(source)));
+        }
         return matches.appendTail(edited).toString();
     }
 

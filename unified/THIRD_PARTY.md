@@ -8,8 +8,11 @@
 | 雾凇拼音和 Easy English | [固定版本的雾凇源码与 GPL](https://github.com/iDvel/rime-ice/tree/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6) |
 | 语音运行时 | [sherpa-onnx 1.12.26](https://github.com/k2-fsa/sherpa-onnx/tree/v1.12.26) · [同版静态链接 AAR](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v1.12.26) |
 | SenseVoice Small INT8 模型 | [模型作者与上游模型](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [固定版本的 ONNX 转换](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tree/2365baeacb507f821a0c8120fcee3d484dba7a07) · [模型条款](../voice/licenses/FunASR-Model.txt) |
+| 小鹤双拼编码 | [Rime 双拼方案](https://github.com/rime/rime-double-pinyin) |
+| 离线翻译运行时 | [Foxlet Translate v0.5.0 源码及预编译 AAR](https://github.com/yinvoke/foxlet-translate/releases/tag/v0.5.0) · [组件清单](https://github.com/yinvoke/foxlet-translate/tree/v0.5.0) |
+| 简体中文与英文翻译模型 | [Mozilla 模型与 MPL-2.0](https://github.com/mozilla/firefox-translations-models) · [构建用模型清单与 SHA-256](translation-models.json) |
 
-构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本，语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。公开构建选用雾凇原版词库，增加默认方案和英文用户词库的设置，保持雾凇词库中的来源声明。
+构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本、Foxlet 随 AAR 提供的声明及两条翻译模型的来源。语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。公开构建选用雾凇原版词库和本项目补丁，保持雾凇词库中的来源声明。
 
 私人测试 APK 使用 `prepare.py --profile` 构建，沿用已有雾凇方案、中文扩展表和万象简体 LTS 组句模型。扩展表中筛选了万象、THUOCL 和 CC-CEDICT 的词条，保留 `assets/rime/cn_dicts/expansion-sources.txt`、对应许可和编码说明。构建用词库底包的 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。 [万象数据](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [LTS 模型](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/LTS) · [THUOCL](https://github.com/thunlp/THUOCL/tree/a30ce79d895d01ab5132a5c74c29703ff7efb4cc) · [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
 

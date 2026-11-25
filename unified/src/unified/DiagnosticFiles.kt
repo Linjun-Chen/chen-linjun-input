@@ -20,6 +20,7 @@ import java.util.ArrayDeque
 internal class DiagnosticFiles(private val context: Context) {
     private val resolver = context.contentResolver
     private val privateDirectory = File(context.filesDir, "ime-selftest")
+    private val relativePath = downloadsPath(context)
     private val stampFormat = DateTimeFormatter.ofPattern("uuuuMMdd-HHmmss")
     private val namePattern = Regex("(?:[0-9]{8}-[0-9]{6}\\.jsonl|(?:report|diagnostics)-[0-9]{8}-[0-9]{6}\\.json)")
 
@@ -72,7 +73,7 @@ internal class DiagnosticFiles(private val context: Context) {
         val uri = resolver.insert(MediaStore.Downloads.EXTERNAL_CONTENT_URI, ContentValues().apply {
             put(MediaStore.Downloads.DISPLAY_NAME, name)
             put(MediaStore.Downloads.MIME_TYPE, mime)
-            put(MediaStore.Downloads.RELATIVE_PATH, RELATIVE_PATH)
+            put(MediaStore.Downloads.RELATIVE_PATH, relativePath)
             if (pending) put(MediaStore.Downloads.IS_PENDING, 1)
         }) ?: throw IOException("Downloads unavailable")
         val entry = Entry(name, uri)
@@ -100,7 +101,7 @@ internal class DiagnosticFiles(private val context: Context) {
             collection,
             arrayOf(MediaStore.Downloads._ID, MediaStore.Downloads.DISPLAY_NAME),
             "${MediaStore.Downloads.RELATIVE_PATH}=? AND ${MediaStore.Downloads.OWNER_PACKAGE_NAME}=?",
-            arrayOf(RELATIVE_PATH, context.packageName),
+            arrayOf(relativePath, context.packageName),
             null,
         )?.use { rows ->
             buildList {
@@ -162,7 +163,8 @@ internal class DiagnosticFiles(private val context: Context) {
     }
 
     companion object {
-        const val RELATIVE_PATH = "Download/DSH-Go/ime-selftest/"
+        fun downloadsPath(context: Context) =
+            if (context.packageName.endsWith(".qa")) "Download/DSH-Go/ime-selftest-qa/" else "Download/DSH-Go/ime-selftest/"
         private val SHARE_FIELDS = arrayOf(
             "v", "ts", "ev", "schema", "latency_ms", "key_kind", "candidate_count", "page", "more",
             "index", "via", "chars", "engine", "model", "elapsed_ms", "edited", "ok", "warnings", "reason", "frame_source",
