@@ -92,8 +92,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10009"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.9"'),
+        ("versionCode = 20261101", "versionCode = 10010"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.10"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -291,14 +291,53 @@ def apply_overlay(source, output):
          "import android.annotation.SuppressLint\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
         ("        prefs.keyboard.expandKeypressArea,",
          "        prefs.keyboard.expandKeypressArea,\n        prefs.keyboard.heightScale,\n        prefs.keyboard.candidateFontScale,"),
+        ('''        // ensure theme and color managers are initialized after rime is ready
+        lifecycleScope.launch {
+            rime.runOnReady {
+                ThemeManager.init(resources.configuration)
+                ThemeManager.addOnChangedListener(onThemeChangeListener)
+                ColorManager.addOnChangedListener(onColorChangeListener)
+            }
+        }
+''', ""),
+        ("        lastKnownConfig = Configuration(resources.configuration)\n",
+         '''        lastKnownConfig = Configuration(resources.configuration)
+        lifecycleScope.launch {
+            rime.runOnReady {
+                ThemeManager.init(resources.configuration)
+                ThemeManager.addOnChangedListener(onThemeChangeListener)
+                ColorManager.addOnChangedListener(onColorChangeListener)
+                // Reuse the service's Rime session and install the actual input views once.
+                val scope = themeScope
+                if (scope != null && inputView == null &&
+                    contentView.findViewById<FrameLayout>(android.R.id.inputArea) != null
+                ) {
+                    replaceInputViews(scope)
+                    keyboardPreinflated = !isInputViewShown
+                    if (isInputViewShown && inputDeviceManager.useVirtualKeyboard) {
+                        currentInputEditorInfo?.let { inputView?.startInput(it) }
+                    }
+                }
+            }
+        }
+'''),
+        ('        Timber.d("onCreateInputView")\n',
+         '''        Timber.d("onCreateInputView")
+        val inputArea = contentView.findViewById<FrameLayout>(android.R.id.inputArea)
+        if (inputView != null && inputView?.parent === inputArea) return null
+'''),
+        ("        inputView?.updateEnterKeyLabel(currentInputEditorInfo)",
+         "        currentInputEditorInfo?.let { inputView?.updateEnterKeyLabel(it) }"),
         ("    private fun replaceInputView(scope: ThemeScope): InputView {",
          "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
+         "    private var keyboardPreinflated = false\n"
          "    private var consumedVoiceBack = false\n\n"
          "    fun openUnifiedVoice() {\n"
          "        val keyboard = inputView ?: return\n"
          "        if (inlineVoice.open(keyboard, keyboard.keyboardView.height)) postRimeJob { commitComposition() }\n"
          "    }\n\n"
          "    private fun replaceInputView(scope: ThemeScope): InputView {\n"
+         "        keyboardPreinflated = false\n"
          "        inlineVoice.close()"),
         ("    override fun onDestroy() {",
          '    override fun onDestroy() {\n        ImeDiagnostics.hide("focus_lost")\n        inlineVoice.dispose()'),
@@ -317,13 +356,16 @@ def apply_overlay(source, output):
         ('    ) {\n        composingText = ""\n        Timber.d("onStartInput:',
          '    ) {\n        ImeDiagnostics.focus(attribute)\n        inlineVoice.close()\n        composingText = ""\n        Timber.d("onStartInput:'),
         ("        inputView = newInputView\n        return newInputView",
-         "        inputView = newInputView\n        if (isInputViewShown) watchDiagnosticFrame(currentInputEditorInfo)\n        return newInputView"),
+         "        inputView = newInputView\n        if (isInputViewShown) watchDiagnosticFrame()\n        return newInputView"),
+        ('        Timber.d("onStartInputView: restarting=$restarting")',
+         '        ImeDiagnostics.startView(attribute, restarting, keyboardPreinflated)\n'
+         '        Timber.d("onStartInputView: restarting=$restarting")'),
         ("            inputView?.startInput(attribute, restarting)\n",
-         "            inputView?.startInput(attribute, restarting)\n            watchDiagnosticFrame(attribute)\n"),
+         "            inputView?.startInput(attribute, restarting)\n            watchDiagnosticFrame()\n"),
         ("    override fun onFinishInputView(finishingInput: Boolean) {",
-         '''    private fun watchDiagnosticFrame(editor: EditorInfo?) {
+         '''    private fun watchDiagnosticFrame() {
         if (ImeDiagnostics.enabled) {
-            ImeDiagnostics.watchFrame(inputView?.keyboardView, editor) { rime.run { statusCached.schemaId } }
+            ImeDiagnostics.watchFrame(inputView?.keyboardView) { rime.run { statusCached.schemaId } }
         }
     }
 
@@ -666,14 +708,18 @@ def write_keyboard_theme(assets):
 
 def write_checksums(assets):
     checksums = {}
+    profile_bytes = 0
     for name in ("shared", "rime"):
         for path in (assets / name).rglob("*"):
             if path.name.startswith("."):
                 continue
             checksums[path.relative_to(assets).as_posix()] = digest(path) if path.is_file() else ""
+            if path.is_file():
+                profile_bytes += path.stat().st_size
         checksums[name] = ""
     summary = hashlib.sha256(json.dumps(checksums, sort_keys=True).encode()).hexdigest()
     save(assets / "checksums.json", json.dumps({"sha256": summary, "files": checksums}, sort_keys=True))
+    save(assets / "ime-selftest-profile-size.txt", f"{profile_bytes}\n")
 
 
 def install_upstream_ice(path, assets):

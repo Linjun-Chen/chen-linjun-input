@@ -8,16 +8,18 @@ import android.os.Process
 import android.os.SystemClock
 import android.text.InputType
 import android.util.Log
+import android.view.KeyEvent
 import android.view.View
 import android.view.inputmethod.EditorInfo
 import androidx.core.view.doOnPreDraw
 import com.osfans.trime.BuildConfig
 import com.osfans.trime.core.Candidates
 import com.osfans.trime.core.KeyModifiers
+import com.osfans.trime.core.KeyValue
 import com.osfans.trime.core.RimeResponse
-import kotlinx.coroutines.CoroutineScope
 import kotlinx.coroutines.Dispatchers
-import kotlinx.coroutines.launch
+import kotlinx.coroutines.NonCancellable
+import kotlinx.coroutines.withContext
 import org.json.JSONArray
 import org.json.JSONObject
 import java.io.OutputStream
@@ -37,12 +39,21 @@ object ImeDiagnostics {
     private const val CRASH = "crash"
 
     private data class Options(val enabled: Boolean = false, val text: Boolean = false)
-    internal class Editor(val options: Any, val app: String?, val kind: String, val text: Boolean) {
-        val start = SystemClock.elapsedRealtimeNanos()
-        var frameScheduled = false
+    internal class Editor(
+        val options: Any,
+        val practice: Boolean,
+        val kind: String,
+        val text: Boolean,
+        val inputStart: Long?,
+    ) {
+        var timing: ViewTiming? = null
         var shown = false
         var page = 0
         var highlighted: Int? = null
+    }
+
+    internal class ViewTiming(val start: Long, val restarting: Boolean, val preinflated: Boolean) {
+        var frameView: View? = null
     }
 
     class Action internal constructor(internal val editor: Editor) {
@@ -76,7 +87,10 @@ object ImeDiagnostics {
     internal fun install(context: Context) {
         files = DiagnosticFiles(context)
         prefs = context.getSharedPreferences("ime-diagnostics", Context.MODE_PRIVATE)
-        options = Options(prefs.getBoolean(CAPTURE, false), prefs.getBoolean(TEXT, false))
+        val enabled = prefs.getBoolean(CAPTURE, false)
+        val text = prefs.getBoolean(TEXT, false)
+        options = Options(enabled, enabled && text)
+        if (!enabled && text) prefs.edit().putBoolean(TEXT, false).apply()
         val previous = Thread.getDefaultUncaughtExceptionHandler()
         Thread.setDefaultUncaughtExceptionHandler { thread, error ->
             try {
@@ -100,11 +114,12 @@ object ImeDiagnostics {
     }
 
     internal fun configure(enabled: Boolean, text: Boolean = recordsText) {
-        options = Options(enabled, text)
+        val recordText = enabled && text
+        options = Options(enabled, recordText)
         editor = null
         storageError = false
         writer.execute(::closeJournal)
-        prefs.edit().putBoolean(CAPTURE, enabled).putBoolean(TEXT, text).apply()
+        prefs.edit().putBoolean(CAPTURE, enabled).putBoolean(TEXT, recordText).apply()
     }
 
     internal fun markPractice(info: EditorInfo) {
@@ -112,30 +127,35 @@ object ImeDiagnostics {
     }
 
     fun focus(info: EditorInfo) {
+        val started = SystemClock.elapsedRealtimeNanos()
         hide("focus_lost")
+        editor = editorFor(info, started)
+    }
+
+    private fun editorFor(info: EditorInfo, inputStart: Long?): Editor? {
         val current = options
-        if (!current.enabled) return
+        if (!current.enabled) return null
         val type = info.inputType
         val klass = type and InputType.TYPE_MASK_CLASS
         val variant = type and InputType.TYPE_MASK_VARIATION
         val ownPractice = info.packageName == BuildConfig.APPLICATION_ID && info.privateImeOptions == PRACTICE
-        if (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0 && !ownPractice) return
+        if (info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0 && !ownPractice) return null
         val kind = when (klass) {
             InputType.TYPE_CLASS_TEXT -> {
                 if (type and InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS != 0 ||
                     variant in privateTextVariations
-                ) return
+                ) return null
                 "text"
             }
             InputType.TYPE_CLASS_NUMBER -> {
-                if (variant == InputType.TYPE_NUMBER_VARIATION_PASSWORD) return
+                if (variant == InputType.TYPE_NUMBER_VARIATION_PASSWORD) return null
                 "number"
             }
             InputType.TYPE_CLASS_PHONE -> "phone"
             InputType.TYPE_CLASS_DATETIME -> "datetime"
-            else -> return
+            else -> return null
         }
-        editor = Editor(current, if (ownPractice) info.packageName else null, kind, ownPractice && current.text)
+        return Editor(current, ownPractice, kind, ownPractice && current.text, inputStart)
     }
 
     private val privateTextVariations = setOf(
@@ -147,34 +167,51 @@ object ImeDiagnostics {
         InputType.TYPE_TEXT_VARIATION_URI,
     )
 
-    fun watchFrame(view: View?, info: EditorInfo?, schema: () -> String) {
-        if (!options.enabled || view == null || info == null) return
-        if (editor == null) focus(info)
+    fun startView(info: EditorInfo, restarting: Boolean, preinflated: Boolean) {
+        if (!options.enabled) return
+        val start = SystemClock.elapsedRealtimeNanos()
+        val inputStart = editor?.takeIf { it.timing == null }?.inputStart
+        hide("window_hidden")
+        editor = editorFor(info, inputStart)?.also { it.timing = ViewTiming(start, restarting, preinflated) }
+    }
+
+    fun watchFrame(view: View?, schema: () -> String) {
+        if (view == null) return
         val current = editor ?: return
-        if (current.frameScheduled) return
-        current.frameScheduled = true
+        val timing = current.timing ?: return
+        if (current.shown || timing.frameView === view) return
+        timing.frameView = view
+        fun isCurrent() = editor === current && current.timing === timing &&
+            timing.frameView === view && !current.shown
+        fun isVisible() = view.isAttachedToWindow && view.isShown && view.windowVisibility == View.VISIBLE && view.height > 0
+        fun frame(source: String, schemaId: String) {
+            val now = SystemClock.elapsedRealtimeNanos()
+            if (!isCurrent() || !isVisible()) return
+            current.shown = true
+            enqueue(current.options, "ime_show") {
+                put("schema", schemaId).put("app", BuildConfig.APPLICATION_ID.takeIf { current.practice })
+                    .put("input_type", current.kind).put("timing_version", 2).put("frame_source", source)
+                    .put("restarting", timing.restarting).put("keyboard_preinflated", timing.preinflated)
+                    .put("view_to_frame_ms", (now - timing.start) / 1_000_000)
+                current.inputStart?.let { start ->
+                    put("latency_ms", (now - start) / 1_000_000)
+                    put("start_to_view_ms", (timing.start - start) / 1_000_000)
+                }
+            }
+        }
+
         view.doOnPreDraw {
-            if (editor !== current) return@doOnPreDraw
-            if (!view.isShown || view.height == 0) {
-                current.frameScheduled = false
+            if (!isCurrent()) return@doOnPreDraw
+            if (!isVisible()) {
+                timing.frameView = null
                 return@doOnPreDraw
             }
             val schemaId = schema()
             if (Build.VERSION.SDK_INT >= 29 && view.isHardwareAccelerated) {
-                view.viewTreeObserver.registerFrameCommitCallback { frame(current, schemaId, "frame_commit") }
+                view.viewTreeObserver.registerFrameCommitCallback { frame("frame_commit", schemaId) }
             } else {
-                frame(current, schemaId, "pre_draw")
+                frame("pre_draw", schemaId)
             }
-        }
-    }
-
-    private fun frame(current: Editor, schemaId: String, source: String) {
-        if (editor !== current) return
-        val frameMs = elapsed(current.start)
-        current.shown = true
-        enqueue(current.options, "ime_show") {
-            put("schema", schemaId).put("app", current.app).put("input_type", current.kind)
-                .put("latency_ms", frameMs).put("frame_source", source)
         }
     }
 
@@ -210,7 +247,14 @@ object ImeDiagnostics {
             if (mods.alt) flags.put("alt")
             if (mods.meta) flags.put("meta")
             put("key_kind", kind).put("mods", flags).put("latency_ms", duration)
-            if (action.editor.text) put("key", if (value in 33..126) value.toChar().toString() else kind)
+            if (action.editor.practice) {
+                val name = if (value in 33..126) value.toChar().toString() else {
+                    val key = KeyValue(value)
+                    if (key.keyCode == KeyEvent.KEYCODE_UNKNOWN) key.toString()
+                    else KeyEvent.keyCodeToString(key.keyCode).removePrefix("KEYCODE_")
+                }
+                put("key", name)
+            }
         }
     }
 
@@ -342,25 +386,27 @@ object ImeDiagnostics {
 
     fun beginDeployment(): Deployment = Deployment().also { Log.i(HEALTH_TAG, "${it.marker} start") }
 
-    fun endDeployment(deploy: Deployment, success: Boolean) {
+    suspend fun endDeployment(deploy: Deployment, success: Boolean) {
         val duration = elapsed(deploy.start)
         val end = System.currentTimeMillis()
         Log.i(HEALTH_TAG, "${deploy.marker} end")
-        CoroutineScope(Dispatchers.IO).launch {
-            val warningCount = runCatching { ownWarningCount(deploy.marker) }.getOrNull()
+        withContext(NonCancellable + Dispatchers.IO) {
+            val warnings = runCatching { ownWarnings(deploy.marker) }.getOrNull()
             val result = JSONObject().put("ts", end).put("ok", success).put("elapsed_ms", duration)
-            if (warningCount != null) result.put("warnings", warningCount)
+            if (warnings != null) result.put("warnings", warnings.count).put("warning_details", warnings.details)
             synchronized(this@ImeDiagnostics) {
                 if ((latestDeploy()?.optLong("ts") ?: 0) <= end) prefs.edit().putString(DEPLOY, result.toString()).apply()
             }
             enqueue(deploy.token, "deploy") {
                 put("ok", success).put("elapsed_ms", duration)
-                if (warningCount != null) put("warnings", warningCount)
+                if (warnings != null) put("warnings", warnings.count)
             }
         }
     }
 
-    private fun ownWarningCount(marker: String): Int? {
+    private data class Warnings(val count: Int, val details: JSONArray)
+
+    private fun ownWarnings(marker: String): Warnings? {
         val log = ProcessBuilder(
             "/system/bin/logcat", "-d", "-v", "brief", "--pid", Process.myPid().toString(),
             "$HEALTH_TAG:I", "rime.trime:W", "*:S",
@@ -369,18 +415,48 @@ object ImeDiagnostics {
             var started = false
             var ended = false
             var warnings = 0
+            val details = JSONArray()
             log.inputStream.bufferedReader().useLines { lines ->
                 lines.forEach { line ->
                     when {
                         line.startsWith("I/$HEALTH_TAG") && line.endsWith("$marker start") -> started = true
                         line.startsWith("I/$HEALTH_TAG") && line.endsWith("$marker end") -> ended = true
-                        started && !ended && line.startsWith("W/rime.trime(") -> warnings++
+                        started && !ended && line.startsWith("W/rime.trime(") -> {
+                            warnings++
+                            if (details.length() < 50) details.put(warningDetail(line.substringAfter("): ")))
+                        }
                     }
                 }
             }
-            return if (log.waitFor() == 0 && started && ended) warnings else null
+            return if (log.waitFor() == 0 && started && ended) Warnings(warnings, details) else null
         } finally {
             log.destroy()
+        }
+    }
+
+    private val warningSource = Regex("""\b([\w.-]+\.(?:cc|cpp|h)):(\d+)\]""")
+    private val warningFile =
+        Regex("""(?:^|[\s/="'(<])([\p{L}\p{N}_.-]+\.(?:yaml|lua|txt|gram))(?::(\d+))?(?=[:\s)"',>]|$)""")
+
+    private fun warningDetail(message: String): JSONObject {
+        val source = warningSource.find(message)
+        val file = warningFile.find(message)
+        val lower = message.lowercase()
+        val summary = when {
+            lower.trim() == "glog is already initialized." -> "引擎日志组件已初始化"
+            "lua" in lower && ("not found" in lower || "no such" in lower) -> "找不到 Lua 模块"
+            "could not find" in lower -> "找不到文件或资源"
+            "not found" in lower || "no such" in lower || "does not exist" in lower -> "找不到文件或资源"
+            "failed to open" in lower || "cannot open" in lower -> "无法打开文件"
+            "parse" in lower || "syntax" in lower -> "配置解析警告"
+            else -> "引擎发出警告"
+        }
+        return JSONObject().put("summary", summary).apply {
+            if (file != null) {
+                put("file", file.groupValues[1])
+                file.groupValues[2].toIntOrNull()?.let { put("line", it) }
+            }
+            if (source != null) put("source", source.groupValues[1]).put("source_line", source.groupValues[2].toInt())
         }
     }
 }

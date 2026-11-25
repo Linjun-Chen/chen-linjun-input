@@ -70,6 +70,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private var deploymentBusy = false
     private var deploymentStatus: TextView? = null
     private var deploymentButton: Button? = null
+    private var deploymentWarnings: Button? = null
 
     private data class Setting(
         val title: String,
@@ -218,6 +219,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
         setupButton = null
         deploymentStatus = null
         deploymentButton = null
+        deploymentWarnings = null
         if (searching) {
             searchPage()
             return
@@ -338,13 +340,12 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private fun advancedPage() {
         val card = section("词库与工具")
         action(card, "输入方案") { openNative(NavigationRoute.SchemaList) }
-        action(card, "用户词典") { openNative(NavigationRoute.UserDict) }
         action(card, "剪贴板") { openNative(NavigationRoute.Clipboard) }
         action(card, "诊断与自检") { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
         val catalog = section("引擎设置")
+        for (setting in engineSettings()) action(catalog, setting.title) { setting.open() }
         action(catalog, "常规") { openNative(NavigationRoute.General) }
         action(catalog, "悬浮候选窗口") { openNative(NavigationRoute.CandidatesWindow) }
-        action(catalog, "词库与文件") { openNative(NavigationRoute.Profile) }
         action(catalog, "键盘布局与方案") { openNative() }
         action(catalog, "进阶选项") { openNative(NavigationRoute.Advanced) }
         deploymentCard()
@@ -356,6 +357,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private fun deploymentCard() {
         val card = section("词库部署")
         deploymentStatus = description(card, "")
+        deploymentWarnings = action(card, "查看部署警告") { showDeploymentWarnings(this) }
         deploymentButton = action(card, "部署词库") { deploy() }
         refreshDeployment()
     }
@@ -367,6 +369,9 @@ class UnifiedSettingsActivity : ComponentActivity() {
             previous == null -> "手动编辑方案后，可在这里部署。"
             previous.optBoolean("ok") -> "上次部署成功 · ${previous.optLong("elapsed_ms")} ms"
             else -> "上次部署未完成，可检查词库后重试。"
+        }
+        deploymentWarnings?.let { button ->
+            updateDeploymentWarnings(button, previous.takeUnless { deploymentBusy })
         }
         deploymentButton?.isEnabled = !deploymentBusy && preparation == Preparation.READY
     }
@@ -410,6 +415,34 @@ class UnifiedSettingsActivity : ComponentActivity() {
         })
     }
 
+    private fun engineSettings(): List<Setting> = listOf(
+        Setting("用户词典", "引擎", "字典 词库 学习 自造词") { openNative(NavigationRoute.UserDict) },
+        Setting("模糊音", "引擎", "模糊 拼音 口音 前后鼻音 平翘舌") {
+            showEngineHelp(
+                "模糊音",
+                "在「词库与文件」打开应用数据目录，用编辑器修改 rime_ice.custom.yaml 的 speller/algebra 规则。保存后回到「高级」点「部署词库」。",
+            )
+        },
+        Setting("语法模型", "引擎", "组句 长句 八股文 万象 RIME-LMDG") {
+            val model = if (assets.list("rime").orEmpty().contains("wanxiang-lts-zh-hans.gram")) {
+                "此安装包包含万象简体 LTS。"
+            } else {
+                "此安装包需要另外准备语法模型文件。"
+            }
+            showEngineHelp(
+                "语法模型",
+                "${model}组句模型由 rime_ice.custom.yaml 的 grammar/language 指定。修改配置后回到「高级」点「部署词库」。",
+            )
+        },
+        Setting("词库与文件", "引擎", "目录 配置 存储路径") { openNative(NavigationRoute.Profile) },
+    )
+
+    private fun showEngineHelp(title: String, message: String) {
+        AlertDialog.Builder(this).setTitle(title).setMessage(message)
+            .setNegativeButton("关闭", null)
+            .setPositiveButton("词库与文件") { _, _ -> openNative(NavigationRoute.Profile) }.show()
+    }
+
     private fun settingsIndex(): List<Setting> {
         val prefs = AppPrefs.defaultInstance()
         val pages: List<Triple<String, NavigationRoute, PreferenceDelegateProvider>> = listOf(
@@ -427,11 +460,9 @@ class UnifiedSettingsActivity : ComponentActivity() {
             Setting("诊断与自检", "高级", "性能 日志 测试 导出") {
                 startActivity(Intent(this, DiagnosticsActivity::class.java))
             },
-            Setting("用户词典", "高级", "词库 学习") { openNative(NavigationRoute.UserDict) },
-            Setting("词库与文件", "高级", "目录 配置 存储路径") { openNative(NavigationRoute.Profile) },
             Setting("部署词库", "高级", "更新版本") { open(Page.ADVANCED) },
             Setting("剪贴板", "高级", "复制 粘贴 历史") { openNative(NavigationRoute.Clipboard) },
-        ) + pages.flatMap { (name, route, provider) ->
+        ) + engineSettings() + pages.flatMap { (name, route, provider) ->
             val managed = setOf(prefs.keyboard.vibrateOnKeyPress.key, prefs.keyboard.soundOnKeyPress.key)
             provider.preferenceDelegatesUi.filterNot { it.key in managed }.map { pref ->
                 Setting(getString(pref.title), name) { openNative(route, pref.key) }

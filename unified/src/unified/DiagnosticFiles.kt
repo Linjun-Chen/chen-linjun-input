@@ -166,6 +166,7 @@ internal class DiagnosticFiles(private val context: Context) {
         private val SHARE_FIELDS = arrayOf(
             "v", "ts", "ev", "schema", "latency_ms", "key_kind", "candidate_count", "page", "more",
             "index", "via", "chars", "engine", "model", "elapsed_ms", "edited", "ok", "warnings", "reason", "frame_source",
+            "timing_version", "view_to_frame_ms", "start_to_view_ms", "restarting", "keyboard_preinflated",
         )
     }
 }

@@ -4,18 +4,26 @@ import android.app.AlertDialog
 import android.content.Intent
 import android.os.Build
 import android.os.Bundle
+import android.os.SystemClock
 import android.text.InputType
+import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputConnection
+import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
+import android.widget.ProgressBar
 import android.widget.Switch
 import android.widget.TextView
 import androidx.activity.ComponentActivity
+import androidx.activity.addCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.lifecycle.lifecycleScope
 import com.osfans.trime.BuildConfig
+import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import local.rime.ui.UiStyle
@@ -31,6 +39,7 @@ class DiagnosticsActivity : ComponentActivity() {
     private lateinit var style: UiStyle
     private lateinit var status: TextView
     private lateinit var health: TextView
+    private lateinit var warnings: Button
     private lateinit var exportStatus: TextView
     private lateinit var metrics: TextView
     private lateinit var captureSwitch: Switch
@@ -67,7 +76,7 @@ class DiagnosticsActivity : ComponentActivity() {
         val live = style.card(body, "键盘记录")
         captureSwitch = toggle(live, "记录本机输入指标") { checked ->
             ImeDiagnostics.configure(enabled = checked)
-            textSwitch.isEnabled = checked
+            updateSwitches()
             refresh()
         }
         textSwitch = toggle(live, "记录试打文本") { checked ->
@@ -75,7 +84,7 @@ class DiagnosticsActivity : ComponentActivity() {
             refresh()
         }
         val directory = if (Build.VERSION.SDK_INT >= 29) "下载 / DSH-Go / ime-selftest" else "应用存储"
-        note(live, "记录保存到$directory，保留最近 7 天。密码框会自动跳过。开启文本记录后，下方试打的拼音、候选和上屏内容也会写入。")
+        note(live, "记录保存到$directory，保留最近 7 天。密码框会自动跳过。下方试打会记录按键名称。开启文本记录后，还会写入拼音、候选和上屏内容。")
         style.add(live, practiceField(secret = false), 9)
         style.add(live, practiceField(secret = true), 8)
         status = note(live, "")
@@ -83,6 +92,8 @@ class DiagnosticsActivity : ComponentActivity() {
 
         val details = style.card(body, "部署与导出")
         health = note(details, "")
+        warnings = style.button("查看部署警告", false) { showDeploymentWarnings(this) }
+        style.add(details, warnings, 7)
         note(details, "诊断文件包含设备型号、自检报告和最近 200 条脱敏事件。")
         button(details, "导出诊断文件") { export() }
         button(details, "清空自检数据") { confirmClear() }
@@ -128,6 +139,7 @@ class DiagnosticsActivity : ComponentActivity() {
             }
             if (crash > 0) append("\n上次记录的异常退出 · ").append(time.format(Date(crash)))
         }
+        updateDeploymentWarnings(warnings, deploy)
         status.text = when {
             ImeDiagnostics.storageError -> "写入失败。检查存储后，重新打开记录开关。"
             ImeDiagnostics.droppedEvents > 0 -> "待写队列已满，跳过了 ${ImeDiagnostics.droppedEvents} 条事件。"
@@ -187,7 +199,7 @@ class DiagnosticsActivity : ComponentActivity() {
             .put("android_sdk", Build.VERSION.SDK_INT).put("abi", Build.SUPPORTED_ABIS.firstOrNull())
         return JSONObject().put("v", 1).put("device", device).put("build", BuildConfig.VERSION_NAME)
             .put("replay", files.latestReport() ?: JSONObject.NULL)
-            .put("deploy", ImeDiagnostics.latestDeploy() ?: JSONObject.NULL)
+            .put("deploy", ImeDiagnostics.latestDeploy()?.apply { remove("warning_details") } ?: JSONObject.NULL)
             .put("events", JSONArray(files.recentRedactedEvents(200)))
     }
 
@@ -214,20 +226,94 @@ class DiagnosticsActivity : ComponentActivity() {
         style.add(parent, style.button(label, primary, onClick), 7)
 }
 
+internal fun updateDeploymentWarnings(button: Button, deploy: JSONObject?) {
+    val count = deploy?.optInt("warnings", 0) ?: 0
+    button.visibility = if (count > 0) View.VISIBLE else View.GONE
+    if (count > 0) button.text = "查看 $count 条警告"
+}
+
+internal fun showDeploymentWarnings(context: android.content.Context) {
+    val deploy = ImeDiagnostics.latestDeploy() ?: return
+    val count = deploy.optInt("warnings")
+    val details = deploy.optJSONArray("warning_details")
+    val message = if (details == null) "这次部署只记录了警告数。重新部署可查看详情。" else buildString {
+        for (index in 0 until details.length()) {
+            val warning = details.getJSONObject(index)
+            if (index > 0) append("\n\n")
+            append(warning.getString("summary"))
+            if (warning.has("file")) {
+                append("\n文件 ").append(warning.getString("file"))
+                if (warning.has("line")) append(" · 第 ").append(warning.getInt("line")).append(" 行")
+            }
+            if (warning.has("source")) {
+                append("\n引擎 ").append(warning.getString("source")).append(" · 第 ")
+                    .append(warning.getInt("source_line")).append(" 行")
+            }
+            if (!warning.has("file") && !warning.has("source")) append("\n引擎未提供文件和行号")
+        }
+        if (count > details.length()) append("\n\n另有 ").append(count - details.length()).append(" 条警告")
+    }
+    AlertDialog.Builder(context).setTitle("部署警告 · $count 条")
+        .setMessage(message).setPositiveButton("知道了", null).show()
+}
+
 class ImeSelfTestActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val style = UiStyle(this)
         val body = style.activityPage(this)
+        body.keepScreenOn = true
         style.add(body, style.label("30 句自检", 26, style.ink, true), 0)
         val card = style.card(body, "")
-        val result = style.label("正在准备独立词库并回放拼音…", 16, style.ink, false)
+        val result = style.label("准备词库", 16, style.ink, false).apply {
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+        }
         style.add(card, result, 0)
-        val done = style.button("返回诊断", false) { finish() }
+        val bar = ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
+            max = 100
+            isIndeterminate = true
+        }
+        style.add(card, bar, 8)
+        val started = SystemClock.elapsedRealtime()
+        var current = ImeSelfTest.Progress(ImeSelfTest.Phase.COPY)
+        var cancelled = false
+        var doneRunning = false
+
+        fun progress(update: ImeSelfTest.Progress) {
+            current = update
+            val seconds = (SystemClock.elapsedRealtime() - started) / 1000
+            val takingTime = if (seconds >= 10) "\n已用时 ${seconds} 秒" else ""
+            val determinate = update.total > 0
+            bar.isIndeterminate = !determinate && update.phase != ImeSelfTest.Phase.REPORT
+            if (determinate) bar.progress = (100 * update.completed / update.total).toInt().coerceIn(0, 100)
+            result.text = when (update.phase) {
+                ImeSelfTest.Phase.COPY -> {
+                    val copied = if (determinate) " · 复制 ${bar.progress}%" else ""
+                    "准备词库$copied$takingTime"
+                }
+                ImeSelfTest.Phase.DEPLOY -> "准备词库 · 编译自检方案$takingTime"
+                ImeSelfTest.Phase.REPLAY -> "回放 ${update.completed}/${update.total}"
+                ImeSelfTest.Phase.REPORT -> "生成报告"
+            }
+        }
+
+        val done = style.button("取消自检", false) {}
         style.add(body, done, 12)
-        lifecycleScope.launch {
+        val timer = lifecycleScope.launch {
+            while (isActive) {
+                delay(1_000)
+                if (current.phase in setOf(ImeSelfTest.Phase.COPY, ImeSelfTest.Phase.DEPLOY)) progress(current)
+            }
+        }
+        val job = lifecycleScope.launch {
             try {
-                val output = ImeSelfTest.run(this@ImeSelfTestActivity)
+                val output = ImeSelfTest.run(this@ImeSelfTestActivity) { update ->
+                    progress(update)
+                    if (update.phase == ImeSelfTest.Phase.REPORT) {
+                        bar.progress = bar.max
+                        done.isEnabled = false
+                    }
+                }
                 result.text = "${replaySummary(output.report)}\n已保存 ${output.name}"
                 val misses = output.report.getJSONArray("failures")
                 for (i in 0 until misses.length()) {
@@ -236,7 +322,8 @@ class ImeSelfTestActivity : ComponentActivity() {
                     style.add(card, style.label("${item.getString("expect")} · $rank", 15, style.ink, true), 12)
                     style.add(card, style.label("首选 ${item.getString("got").ifEmpty { "空" }}", 14, style.muted, false), 3)
                 }
-            } catch (cancel: kotlinx.coroutines.CancellationException) {
+            } catch (cancel: CancellationException) {
+                if (cancelled) result.text = "已取消，未保存报告。"
                 throw cancel
             } catch (failure: ImeSelfTest.ReplayFailure) {
                 result.text = failure.description
@@ -246,15 +333,48 @@ class ImeSelfTestActivity : ComponentActivity() {
                 result.text = "自检意外中断。请返回后重试。"
             } catch (_: LinkageError) {
                 result.text = "无法加载自检引擎，请更新同一签名的安装包。"
+            } finally {
+                doneRunning = true
+                timer.cancel()
+                bar.visibility = View.GONE
+                body.keepScreenOn = false
+                done.text = "返回诊断"
+                done.isEnabled = true
             }
         }
+
+        fun leave() {
+            when {
+                doneRunning || cancelled -> finish()
+                current.phase == ImeSelfTest.Phase.REPORT -> Unit
+                else -> {
+                    cancelled = true
+                    timer.cancel()
+                    job.cancel()
+                    result.text = "已取消。临时词库正在清理。"
+                    bar.visibility = View.GONE
+                    body.keepScreenOn = false
+                    done.text = "返回诊断"
+                }
+            }
+        }
+        done.setOnClickListener { leave() }
+        onBackPressedDispatcher.addCallback(this) { leave() }
     }
 }
 
 private fun replaySummary(report: JSONObject): String {
     val percent = (report.getDouble("first_candidate_hit") * 100).roundToInt()
+    val latency = if (report.has("p50_ms")) {
+        val p50 = report.getDouble("p50_ms").roundToInt()
+        val p90 = report.getDouble("p90_ms").roundToInt()
+        val deviation = report.getDouble("stddev_ms").roundToInt()
+        "引擎回放 P50 $p50 ms · P90 $p90 ms · 标准差 $deviation ms"
+    } else {
+        "旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms"
+    }
     return "${report.getInt("first_candidate_count")}/${report.getInt("cases")} 句首选命中 · $percent%\n" +
-        "引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms · ${report.getString("build")}"
+        "$latency\n${report.getString("build")}"
 }
 
 private fun eventSummary(events: List<JSONObject>): String? {
@@ -265,14 +385,21 @@ private fun eventSummary(events: List<JSONObject>): String? {
     val pages = events.count { it.optString("ev") == "page" }
     val latency = commits.filter { it.optString("via") in setOf("candidate", "space") }
     val shows = events.filter { it.optString("ev") == "ime_show" }
-    fun p90(samples: List<JSONObject>): String {
-        val times = samples.filter { it.has("latency_ms") }.map { it.getLong("latency_ms") }.sorted()
-        return if (times.isEmpty()) "待测" else "${times[ceil(times.size * 0.9).toInt() - 1]} ms"
+    fun p90(samples: List<JSONObject>, key: String = "latency_ms"): String {
+        val times = samples.filter { it.has(key) }.map { it.getLong(key) }.sorted()
+        return if (times.isEmpty()) "待测" else "${times[ceil(times.size * 0.9).toInt() - 1]} ms（${times.size} 次）"
     }
     return buildString {
         append("最近 ${events.size} 条事件\n")
         if (commits.isNotEmpty()) append("首选 ${commits.count { it.optInt("index", -1) == 0 }}/${commits.size} 次 · 翻页 $pages 次\n")
         if (chars > 0) append("退格 $backspaces 次 / 上屏 $chars 字\n")
-        append("上屏 P90 ${p90(latency)} · 首帧 P90 ${p90(shows)}")
+        append("上屏 P90 ${p90(latency)}")
+        val modern = shows.filter { it.optInt("timing_version") == 2 }
+        val committed = modern.filter { it.optString("frame_source") == "frame_commit" }
+        val preDraw = modern.filter { it.optString("frame_source") == "pre_draw" }
+        append("\n输入开始到首帧提交 P90 ${p90(committed)}")
+        append("\n开始显示到首帧提交 P90 ${p90(committed, "view_to_frame_ms")}")
+        if (preDraw.isNotEmpty()) append("\n开始显示到绘制前 P90 ${p90(preDraw, "view_to_frame_ms")}")
+        if (modern.isEmpty() && shows.isNotEmpty()) append("\n旧版首帧数据 ${shows.size} 次")
     }
 }
