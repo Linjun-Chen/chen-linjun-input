@@ -2,7 +2,7 @@
 
 面向 Android 的拼音键盘，带英文联想、离线听写和电脑词频交换。中文、英文和语音都装在同一个 APK 里。
 
-**[下载随身输入 1.0.0-beta.6](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.6)** · 在发布页展开 **Assets**，下载 `suishen-input-arm64.apk`。
+**[下载随身输入 1.0.0-beta.7](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.7)** · 在发布页展开 **Assets**，下载 `suishen-input-arm64.apk`。
 
 适用于 Android 8 或更新版本的 64 位 ARM 手机。首次安装建议预留约 3 GB 空间。
 

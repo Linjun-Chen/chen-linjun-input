@@ -92,8 +92,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10006"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.6"'),
+        ("versionCode = 20261101", "versionCode = 10007"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.7"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -428,6 +428,7 @@ def install_expanded_profile(path, profile):
                     extract(archive, name, profile / relative)
     english = profile / "predictive_english.dict.yaml"
     save(english, english.read_text(encoding="utf-8").replace("  - dicts/personal_english_phrases\n", ""))
+    shutil.copy2(HERE / "keyboard/short_word_filter.lua", profile / "lua/short_word_filter.lua")
     return "wanxiang_english"
 
 
