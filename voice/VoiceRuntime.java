@@ -73,11 +73,13 @@ final class VoiceRuntime {
                 long started = SystemClock.elapsedRealtime();
                 StringBuilder text = new StringBuilder();
                 long firstMs = -1;
+                int segments = 0;
                 int from = 0;
                 do {
                     if (take.cancel) return;
-                    int to = continuous ? VoiceCapture.segmentEnd(samples, from) : samples.length;
+                    int to = continuous ? SpeechSegments.end(samples, from, VoiceEngine.RATE) : samples.length;
                     String part = engine.decode(from == 0 && to == samples.length ? samples : Arrays.copyOfRange(samples, from, to));
+                    segments++;
                     if (!part.isEmpty()) {
                         if (firstMs < 0) firstMs = SystemClock.elapsedRealtime() - take.endedAt;
                         if (text.length() != 0 && "。！？.!?，,：:\n".indexOf(text.charAt(text.length() - 1)) < 0) text.append('。');
@@ -86,7 +88,8 @@ final class VoiceRuntime {
                     from = to;
                 } while (from < samples.length);
                 String utterance = text.toString();
-                Log.i(TAG, "Utterance decoded in " + (SystemClock.elapsedRealtime() - started) + " ms");
+                Log.i(TAG, "Utterance decoded in " + (SystemClock.elapsedRealtime() - started) + " ms"
+                    + " from " + (1000L * samples.length / VoiceEngine.RATE) + " ms of audio, " + segments + " segment(s)");
                 if (!take.cancel) result.decoded(utterance, VoicePhraseHints.suggest(utterance, prefix), firstMs);
             } catch (IOException | RuntimeException | LinkageError error) {
                 Log.e(TAG, "Decoding failed: " + error.getClass().getSimpleName());

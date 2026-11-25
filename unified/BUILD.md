@@ -16,21 +16,21 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.11
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.12
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.11'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.12'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `apksigner verify --print-certs APK_PATH` 核对签名。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
 
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
-默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私人 Beta.11 的构建还使用含万象语法模型的扩展底包。持有该底包时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。个人词频和账号配置由各设备持有。
+默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私人测试版的构建还使用含万象语法模型的扩展底包。持有该底包时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。个人词频和账号配置由各设备持有。
 
 ## 验证改动
 
@@ -43,6 +43,8 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `apksigner verify --print-certs 
 ```sh
 javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/tests/DictationEditorTest.java
 java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/dictation.tsv
+javac -encoding UTF-8 -d text-tests voice/SpeechSegments.java unified/tests/SpeechSegmentsTest.java
+java -cp text-tests local.rime.voice.SpeechSegmentsTest
 ```
 
 ### 诊断回归

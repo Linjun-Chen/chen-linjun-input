@@ -6,6 +6,7 @@ function M.func(input, env)
     local ctx = env.engine.context
     local private = ctx:get_option("_suishen_private")
     local explain = not ctx:get_option("_suishen_hide_origin")
+    local input_code = ctx.input
     for cand in input:iter() do
         local origin
         if explain then
@@ -23,8 +24,13 @@ function M.func(input, env)
                 origin = "dictionary"
             end
         end
-        if origin then
-            yield(ShadowCandidate(cand, cand.type, cand.text, cand.comment .. "\31" .. origin))
+        local comment = cand.comment
+        local reading = comment:match("^［([a-z' ]+)］$") or comment:match("^%[([a-z' ]+)%]$")
+        if reading and reading:gsub("[' ]", "") == input_code:sub(cand.start + 1, cand._end):gsub("[' ]", "") then
+            comment = ""
+        end
+        if origin or comment ~= cand.comment then
+            yield(ShadowCandidate(cand, cand.type, cand.text, comment .. "\31" .. (origin or "")))
         else
             yield(cand)
         end

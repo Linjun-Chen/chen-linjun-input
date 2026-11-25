@@ -86,20 +86,4 @@ final class VoiceCapture {
         stoppedAt = SystemClock.elapsedRealtime();
         stop = true;
     }
-
-    static int segmentEnd(float[] samples, int from) {
-        int limit = from + 30 * RATE;
-        if (samples.length <= limit) return samples.length;
-        int best = limit;
-        double quietest = Double.POSITIVE_INFINITY;
-        for (int boundary = limit - 3 * RATE; boundary <= limit; boundary += BLOCK) {
-            double energy = 0;
-            for (int index = boundary - BLOCK; index < boundary; index++) energy += samples[index] * samples[index];
-            if (energy <= quietest) {
-                quietest = energy;
-                best = boundary;
-            }
-        }
-        return best;
-    }
 }
