@@ -67,6 +67,7 @@ public final class InlineVoice {
     private VoiceCapture capture;
     private boolean attached;
     private boolean autoStop;
+    private ImeDiagnostics.Action diagnosticTake;
     private State state = State.READY;
     private DictationEditor.Draft draft;
     private Revision revision = Revision.FORMATTED;
@@ -190,6 +191,8 @@ public final class InlineVoice {
         autoStop = pauseMillis > 0;
         VoiceCapture take = new VoiceCapture();
         capture = take;
+        diagnosticTake = ImeDiagnostics.action();
+        ImeDiagnostics.voiceStart(diagnosticTake);
         long requested = SystemClock.elapsedRealtime();
         show(State.STARTING, "");
         recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy,
@@ -236,6 +239,7 @@ public final class InlineVoice {
             capture = null;
             draft = result;
             suggestionExample = example;
+            if (result != null) ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
             show(result == null ? State.RETRY : State.REVIEW, result == null ? error : "");
             EditorInfo editor = service.getCurrentInputEditorInfo();
             if (result != null && result.suggested == null && editor != null && proseEditor(editor)
@@ -247,6 +251,7 @@ public final class InlineVoice {
         if (capture != null) capture.cancel = true;
         capture = null;
         draft = null;
+        diagnosticTake = null;
         revision = Revision.FORMATTED;
         suggestionExample = "";
     }
@@ -262,10 +267,12 @@ public final class InlineVoice {
     private void insert() {
         InputConnection connection = service.getCurrentInputConnection();
         if (panel == null || state != State.REVIEW || draft == null || connection != editorConnection || privateEditor()) return;
-        if (!connection.commitText(selectedDraft(), 1)) {
+        String selected = selectedDraft();
+        if (!connection.commitText(selected, 1)) {
             show(State.REVIEW, "写入失败，可以再试一次");
             return;
         }
+        ImeDiagnostics.commit(diagnosticTake, selected, "voice");
         if (willRememberCorrection()) {
             Set<String> accepted = new HashSet<>(preferences.getStringSet(CORRECTIONS, Collections.emptySet()));
             if (accepted.add(draft.rememberableRule)) preferences.edit().putStringSet(CORRECTIONS, accepted).apply();

@@ -92,8 +92,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10007"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.7"'),
+        ("versionCode = 20261101", "versionCode = 10008"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.8"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -117,7 +117,12 @@ def apply_overlay(source, output):
         ('        <!-- Settings activity -->',
          f'        <activity android:name="{APP_ACTIVITY}"\n'
          '            android:exported="true" android:launchMode="singleTop"\n'
-         '            android:windowSoftInputMode="adjustResize" />\n\n        <!-- Advanced settings -->'),
+         '            android:windowSoftInputMode="adjustResize" />\n'
+         '        <activity android:name=".unified.DiagnosticsActivity" android:exported="false"\n'
+         '            android:windowSoftInputMode="adjustResize" />\n'
+         '        <activity android:name=".unified.ImeSelfTestActivity" android:exported="false"\n'
+         '            android:configChanges="orientation|screenSize|keyboardHidden"\n'
+         '            android:process=":ime_selftest" />\n\n        <!-- Advanced settings -->'),
         ('            android:label="@string/trime_app_name"\n            android:targetActivity=".ui.main.MainActivity"',
          f'            android:label="@string/unified_app_name"\n            android:targetActivity="{APP_ACTIVITY}"'),
     ])
@@ -261,6 +266,8 @@ def apply_overlay(source, output):
         ("    override val showTitle = false\n\n", ""),
     ])
     patch(source, output, KOTLIN + "ime/core/TrimeInputMethodService.kt", [
+        ("import android.annotation.SuppressLint\n",
+         "import android.annotation.SuppressLint\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
         ("    private fun replaceInputView(scope: ThemeScope): InputView {",
          "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
          "    private var consumedVoiceBack = false\n\n"
@@ -270,7 +277,8 @@ def apply_overlay(source, output):
          "    }\n\n"
          "    private fun replaceInputView(scope: ThemeScope): InputView {\n"
          "        inlineVoice.close()"),
-        ("    override fun onDestroy() {", "    override fun onDestroy() {\n        inlineVoice.dispose()"),
+        ("    override fun onDestroy() {",
+         '    override fun onDestroy() {\n        ImeDiagnostics.hide("focus_lost")\n        inlineVoice.dispose()'),
         ("    override fun onConfigurationChanged(newConfig: Configuration) {",
          "    override fun onConfigurationChanged(newConfig: Configuration) {\n        inlineVoice.close()"),
         ("    override fun onComputeInsets(outInsets: Insets) {",
@@ -284,9 +292,53 @@ def apply_overlay(source, output):
          "            return\n"
          "        }"),
         ('    ) {\n        composingText = ""\n        Timber.d("onStartInput:',
-         '    ) {\n        inlineVoice.close()\n        composingText = ""\n        Timber.d("onStartInput:'),
+         '    ) {\n        ImeDiagnostics.focus(attribute)\n        inlineVoice.close()\n        composingText = ""\n        Timber.d("onStartInput:'),
+        ("        inputView = newInputView\n        return newInputView",
+         "        inputView = newInputView\n        if (isInputViewShown) watchDiagnosticFrame(currentInputEditorInfo)\n        return newInputView"),
+        ("            inputView?.startInput(attribute, restarting)\n",
+         "            inputView?.startInput(attribute, restarting)\n            watchDiagnosticFrame(attribute)\n"),
         ("    override fun onFinishInputView(finishingInput: Boolean) {",
-         "    override fun onFinishInputView(finishingInput: Boolean) {\n        inlineVoice.close()"),
+         '''    private fun watchDiagnosticFrame(editor: EditorInfo?) {
+        if (ImeDiagnostics.enabled) {
+            ImeDiagnostics.watchFrame(inputView?.keyboardView, editor) { rime.run { statusCached.schemaId } }
+        }
+    }
+
+    override fun onFinishInput() {
+        ImeDiagnostics.hide("focus_lost")
+        super.onFinishInput()
+    }
+
+    override fun onFinishInputView(finishingInput: Boolean) {
+        ImeDiagnostics.hide(if (finishingInput) "focus_lost" else "window_hidden")
+        inlineVoice.close()'''),
+        ("                    commitText(it.data.text)\n", "                    commitText(it.data.text, it.trace)\n"),
+        ('''    fun commitText(text: String) {
+        val ic = currentInputConnection ?: return
+
+        // when composing text equals commit content, finish composing text as-is
+        if (composingText.isNotEmpty() && composingText == text) {
+            ic.finishComposingText()
+        } else {
+            ic.commitText(text, 1)
+        }
+''', '''    fun commitText(text: String, trace: ImeDiagnostics.Action? = null) {
+        val ic = currentInputConnection ?: return
+
+        // when composing text equals commit content, finish composing text as-is
+        val committed = if (composingText.isNotEmpty() && composingText == text) {
+            ic.finishComposingText()
+        } else {
+            ic.commitText(text, 1)
+        }
+        if (committed && trace != null) ImeDiagnostics.commit(trace, text)
+'''),
+        ('''            postRimeJob {
+                processKey(keyVal, modifiers, isVirtual = false)
+''', '''            val trace = if (modifiers.release) null else ImeDiagnostics.action()
+            postRimeJob {
+                processKey(keyVal, modifiers, isVirtual = false, trace = trace)
+'''),
         ("    ): Boolean {\n        if (inputDeviceManager.evaluateOnKeyDown",
          "    ): Boolean {\n"
          "        if (keyCode == KeyEvent.KEYCODE_BACK && inlineVoice.currentPanel() != null) {\n"
@@ -305,6 +357,15 @@ def apply_overlay(source, output):
          "    }"),
     ])
     patch(source, output, KOTLIN + "ime/keyboard/CommonKeyboardActionListener.kt", [
+        ("import android.view.KeyEvent\n",
+         "import android.view.KeyEvent\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+        ("                val modifiers = KeyModifiers.fromMetaState(m).modifiers\n",
+         "                val modifiers = KeyModifiers.fromMetaState(m).modifiers\n                val trace = ImeDiagnostics.action()\n"),
+        ("                    if (processKey(value, modifiers)) {",
+         "                    if (processKey(value, modifiers, trace = trace)) {"),
+        ("                val index = arg.toIntOrNull() ?: return\n",
+         "                val index = arg.toIntOrNull() ?: return\n                val trace = ImeDiagnostics.action()\n"),
+        ("                        api.selectCandidate(index, false)\n", "                        api.selectCandidate(index, false, trace)\n"),
         ("KeyEvent.KEYCODE_VOICE_ASSIST -> switchToVoiceInputMethod()", "KeyEvent.KEYCODE_VOICE_ASSIST -> service.openUnifiedVoice()"),
         ("                    \"menu_keyboard\" -> windowManager.attachWindow(SwitchOptionWindow(di))",
          '''                    "unified_tools" -> windowManager.attachWindow(com.osfans.trime.unified.KeyboardToolsWindow(di))
@@ -329,11 +390,14 @@ def apply_overlay(source, output):
 
             private fun handleLiquidKeyboard(arg: String) {'''),
     ])
+    apply_diagnostics(source, output)
 
     app = output / "app/src/main"
     unified = output / KOTLIN / "unified"
     shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
     shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
+    (app / "assets").mkdir(exist_ok=True)
+    shutil.copy2(HERE / "res-selftest/ime-selftest.tsv", app / "assets/ime-selftest.tsv")
     save(app / "res/values/unified.xml", '''<resources>
     <string name="unified_app_name">随身输入</string>
     <string name="unified_voice_button">离线语音</string>
@@ -353,6 +417,145 @@ def apply_overlay(source, output):
     ui = app / "java/local/rime/ui"
     ui.mkdir(parents=True, exist_ok=True)
     shutil.copy2(BRIDGE / "ui/UiStyle.java", ui)
+
+
+def apply_diagnostics(source, output):
+    import_diagnostics = ("import kotlinx.coroutines.flow.SharedFlow\n",
+                          "import com.osfans.trime.unified.ImeDiagnostics\nimport kotlinx.coroutines.flow.SharedFlow\n")
+    patch(source, output, KOTLIN + "TrimeApplication.kt", [
+        ("    override fun onCreate() {\n        super.onCreate()\n",
+         "    override fun onCreate() {\n        super.onCreate()\n"
+         "        if (com.osfans.trime.unified.ImeDiagnostics.isReplayProcess(this)) return\n"),
+        ("        instance = this\n", "        instance = this\n        com.osfans.trime.unified.ImeDiagnostics.install(ctx)\n"),
+    ])
+    patch(source, output, KOTLIN + "core/RimeApi.kt", [
+        import_diagnostics,
+        ("        modifiers: UInt = 0u,\n        isVirtual: Boolean = true,\n",
+         "        modifiers: UInt = 0u,\n        isVirtual: Boolean = true,\n        trace: ImeDiagnostics.Action? = null,\n"),
+        ("        modifiers: KeyModifiers,\n        isVirtual: Boolean = true,\n",
+         "        modifiers: KeyModifiers,\n        isVirtual: Boolean = true,\n        trace: ImeDiagnostics.Action? = null,\n"),
+        ("suspend fun selectCandidate(idx: Int, global: Boolean): Boolean",
+         "suspend fun selectCandidate(idx: Int, global: Boolean, trace: ImeDiagnostics.Action? = null): Boolean"),
+        ("suspend fun changeCandidatePage(backward: Boolean): Boolean",
+         "suspend fun changeCandidatePage(backward: Boolean, trace: ImeDiagnostics.Action? = null): Boolean"),
+    ])
+    patch(source, output, KOTLIN + "core/RimeMessage.kt", [
+        ("package com.osfans.trime.core\n", "package com.osfans.trime.core\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+        ("        override val data: CommitProto,\n",
+         "        override val data: CommitProto,\n        val trace: ImeDiagnostics.Action? = null,\n"),
+        ("CommitTextMessage(params[0] as CommitProto)",
+         "CommitTextMessage(params[0] as CommitProto, params.getOrNull(1) as? ImeDiagnostics.Action)"),
+    ])
+    rime_path = KOTLIN + "core/Rime.kt"
+    rime = source.read(TRIME_ROOT + rime_path).decode("utf-8").replace("\r\n", "\n")
+    deploy_body = rime.split("    override suspend fun deploy() = lock.withLock {\n", 1)[1].split("\n    }\n", 1)[0]
+    patch(source, output, rime_path, [
+        ("package com.osfans.trime.core\n", "package com.osfans.trime.core\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+        (deploy_body, '        val diagnostic = ImeDiagnostics.beginDeployment()\n'
+         '        var success = false\n'
+         '        try {\n'
+         + "\n".join(f"    {line}" if line else "" for line in deploy_body.splitlines())
+         + "\n            success = true\n        } finally {\n            ImeDiagnostics.endDeployment(diagnostic, success)\n        }"),
+        ('''        modifiers: UInt,
+        isVirtual: Boolean,
+    ): Boolean = withRimeContext {
+        processKeyInner(value, modifiers.toInt(), isVirtual)
+''', '''        modifiers: UInt,
+        isVirtual: Boolean,
+        trace: ImeDiagnostics.Action?,
+    ): Boolean = withRimeContext {
+        processKeyInner(value, modifiers.toInt(), isVirtual, trace)
+'''),
+        ('''        modifiers: KeyModifiers,
+        isVirtual: Boolean,
+    ): Boolean = withRimeContext {
+        processKeyInner(value.value, modifiers.toInt(), isVirtual)
+''', '''        modifiers: KeyModifiers,
+        isVirtual: Boolean,
+        trace: ImeDiagnostics.Action?,
+    ): Boolean = withRimeContext {
+        processKeyInner(value.value, modifiers.toInt(), isVirtual, trace)
+'''),
+        ('        Timber.d("simulateKeySequence: $sequence")\n', ""),
+        ('''    override suspend fun selectCandidate(idx: Int, global: Boolean): Boolean = withRimeContext {
+        selectRimeCandidate(idx, global).also { emitResponse() }
+''', '''    override suspend fun selectCandidate(idx: Int, global: Boolean, trace: ImeDiagnostics.Action?): Boolean = withRimeContext {
+        selectRimeCandidate(idx, global).also { selected ->
+            if (selected && trace != null) {
+                trace.via = "candidate"
+                trace.index = idx.takeIf { global || trace.editor.page == 0 }
+            }
+            emitResponse(trace = trace)
+        }
+'''),
+        ('''    override suspend fun changeCandidatePage(backward: Boolean): Boolean = withRimeContext {
+        changeRimeCandidatePage(backward).also { emitResponse() }
+''', '''    override suspend fun changeCandidatePage(backward: Boolean, trace: ImeDiagnostics.Action?): Boolean = withRimeContext {
+        changeRimeCandidatePage(backward).also { changed ->
+            val delta = if (!changed || trace == null) 0 else if (backward) -1 else 1
+            emitResponse(trace = trace, pageDelta = delta)
+        }
+'''),
+        ('''    private fun processKeyInner(value: Int, modifiers: Int, isVirtual: Boolean): Boolean {
+        lastAsciiTipsText = asciiTipsText(getRimeStatus())
+        val handled = processRimeKey(value, modifiers)
+        emitResponse()
+''', '''    private fun processKeyInner(value: Int, modifiers: Int, isVirtual: Boolean, trace: ImeDiagnostics.Action?): Boolean {
+        lastAsciiTipsText = asciiTipsText(getRimeStatus())
+        if (trace != null && value == 0x20) {
+            trace.via = "space"
+            trace.index = trace.editor.highlighted.takeIf { trace.editor.page == 0 }
+        }
+        val handled = processRimeKey(value, modifiers)
+        if (trace != null) ImeDiagnostics.key(trace, value, modifiers)
+        val pageDelta = if (trace == null || !handled) 0 else when (value) {
+            0xff55 -> -1
+            0xff56 -> 1
+            else -> 0
+        }
+        emitResponse(trace = trace, pageDelta = pageDelta)
+'''),
+        ('''    private fun emitResponse(commit: CommitProto? = null) {
+        val response = getRimeResponse(pagingMode)
+        handleRimeMessage(4, arrayOf(commit ?: response.commit))
+''', '''    private fun emitResponse(commit: CommitProto? = null, trace: ImeDiagnostics.Action? = null, pageDelta: Int = 0) {
+        val response = getRimeResponse(pagingMode)
+        if (trace != null) ImeDiagnostics.compose(trace, response, pageDelta)
+        val result = commit ?: response.commit
+        handleRimeMessage(4, if (trace == null || result.text.isNullOrEmpty()) arrayOf(result) else arrayOf(result, trace))
+'''),
+        ('            Timber.d("Handling $message")', '            Timber.d("Handling ${message.messageType}")'),
+        ("private fun registerRimeMessageHandler(", "internal fun registerRimeMessageHandler("),
+        ("private fun unregisterRimeMessageHandler(", "internal fun unregisterRimeMessageHandler("),
+    ])
+    patch(source, output, KOTLIN + "daemon/RimeDaemon.kt", [
+        ('                    withContext(Dispatchers.IO) { subprocess("logcat", "--clear") }\n', ""),
+    ])
+    for file, namespace, position in (
+        ("candidates/compact/CompactCandidateDelegate.kt", "candidates.compact", "position"),
+        ("candidates/unrolled/window/BaseUnrolledCandidateWindow.kt", "candidates.unrolled.window", "holder.idx"),
+    ):
+        statement = f"                rime.launchOnReady {{ it.selectCandidate({position}, global = true) }}"
+        patch(source, output, KOTLIN + "ime/" + file, [
+            (f"package com.osfans.trime.ime.{namespace}\n",
+             f"package com.osfans.trime.ime.{namespace}\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+            (statement, "                val trace = ImeDiagnostics.action()\n"
+             + statement.replace("global = true", "global = true, trace = trace")),
+        ])
+    patch(source, output, KOTLIN + "ime/composition/CandidatesView.kt", [
+        ("package com.osfans.trime.ime.composition\n",
+         "package com.osfans.trime.ime.composition\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+    ] + [
+        (f"            {name} = {{ {parameter}rime.launchOnReady {{ it.{call}) }} }},",
+         f"            {name} = {{ {parameter}\n"
+         "                val trace = ImeDiagnostics.action()\n"
+         f"                rime.launchOnReady {{ it.{call}, trace = trace) }}\n            }},")
+        for name, parameter, call in (
+            ("onCandidateClick", "index -> ", "selectCandidate(index, global = false"),
+            ("onPrevPage", "", "changeCandidatePage(true"),
+            ("onNextPage", "", "changeCandidatePage(false"),
+        )
+    ])
 
 
 def write_keyboard_theme(assets):

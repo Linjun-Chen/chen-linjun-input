@@ -238,6 +238,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
         action(settings, "切换键盘") { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
         val advanced = section("高级")
+        action(advanced, "诊断与自检") { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
         action(advanced, "键盘布局与方案") { startActivity(Intent(this, MainActivity::class.java)) }
         val version = section("版本与更新")
         description(version, "当前版本 ${BuildConfig.VERSION_NAME}")
