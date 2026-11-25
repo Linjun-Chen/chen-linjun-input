@@ -75,6 +75,7 @@ internal object InputOptions {
 
     fun restoreFiles(originals: Map<File, String?>) {
         for ((file, text) in originals) {
+            if (file.takeIf(File::isFile)?.readText() == text && (!file.exists() || file.isFile)) continue
             if (text == null) check(!file.exists() || file.delete()) { "无法还原配置文件。" }
             else atomicText(file, text)
         }
@@ -101,6 +102,7 @@ internal fun atomicText(file: File, value: String) {
         atomic.failWrite(stream)
         throw error
     }
+    check(file.readText() == value) { "配置文件写入后校验失败。" }
 }
 
 internal fun readBounded(stream: InputStream, limit: Int): ByteArray {

@@ -80,6 +80,10 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private var deploymentStatus: TextView? = null
     private var deploymentButton: Button? = null
     private var deploymentWarnings: Button? = null
+    private val userDictionary = UserDictionaryPanel(this) {
+        open(Page.ADVANCED)
+        deploy()
+    }
 
     private data class Setting(
         val title: String,
@@ -505,7 +509,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
         }
         action(version, "选择更新清单") { selectVersionFile() }
         action(version, "本版更新日志") {
-            showNote("1.0.0-beta.14", "展开候选后可用上一页和下一页浏览，当前页码始终可见。点候选即可上屏并返回键盘。")
+            showNote(BuildConfig.VERSION_NAME, "用户词典可搜索、按词频排序、批量移除、调节词频和导入导出。")
         }
         description(version, "安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。")
     }
@@ -655,7 +659,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
     }
 
     private fun engineSettings(): List<Setting> = listOf(
-        Setting("用户词典", "引擎", "字典 词库 学习 自造词") { openNative(NavigationRoute.UserDict) },
+        Setting("用户词典", "引擎", "字典 词库 学习 自造词 调权 重建") { userDictionary.open() },
         Setting("自定义短语", "引擎", "地址 工号 邮箱 自造词 导入 导出") { phraseSettings() },
         Setting("模糊音", "引擎", "模糊 拼音 口音 前后鼻音 平翘舌") { fuzzySettings() },
         Setting("语法模型", "引擎", "组句 长句 八股文 万象 RIME-LMDG") {

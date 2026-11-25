@@ -20,6 +20,7 @@ import com.osfans.trime.daemon.RimeSession
 import com.osfans.trime.data.userdict.UserDictManager
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
+import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.sync.Mutex
 import kotlinx.coroutines.sync.withLock
@@ -66,6 +67,10 @@ object LearningSync {
 
         fun empty(owner: String = SEED) = ("# Rime user dictionary\n#@/db_name\t$database\n#@/db_type\tuserdb\n" +
             "#@/tick\t0\n#@/user_id\t$owner\n").encodeToByteArray()
+    }
+
+    internal data class UserWord(val text: String, val code: String, val count: Int) {
+        val key get() = "$code\t$text"
     }
 
     private data class Snapshot(val bytes: ByteArray, val owner: String, val tick: Long) {
@@ -285,7 +290,6 @@ object LearningSync {
     }
 
     private suspend fun takeNativeSnapshots(session: RimeSession, own: String): Map<Dictionary, Snapshot> {
-        val sync = UserDataManager.userDataDir.resolve("sync").resolve(own)
         val present = session.runOnReady {
             withIdleUserDictionaries {
                 val existing = UserDictManager.getUserDictList().toSet()
@@ -295,12 +299,161 @@ object LearningSync {
             }
         }.toSet()
         return Dictionary.entries.associateWith { dict ->
-            if (dict in present) {
-                parse(read(sync.resolve(dict.outbound).inputStream()), dict).also {
-                    ensure(it.owner == own, "本地词频设备身份异常。")
-                }
-            } else parse(dict.empty(own), dict)
+            if (dict in present) readNativeSnapshot(dict, own) else parse(dict.empty(own), dict)
         }
+    }
+
+    private fun readNativeSnapshot(dictionary: Dictionary, owner: String): Snapshot {
+        val file = UserDataManager.userDataDir.resolve("sync").resolve(owner).resolve(dictionary.outbound)
+        return parse(read(file.inputStream()), dictionary, native = true).also {
+            ensure(it.owner == owner, "本地词频设备身份异常。")
+        }
+    }
+
+    private fun captureDictionary(dictionary: Dictionary, owner: String): Snapshot {
+        if (dictionary.database !in UserDictManager.getUserDictList()) return parse(dictionary.empty(owner), dictionary)
+        ensure(UserDictManager.backupUserDict(dictionary.database), "无法读取${dictionary.title}用户词典。")
+        return readNativeSnapshot(dictionary, owner)
+    }
+
+    internal suspend fun userWords(dictionary: Dictionary): List<UserWord> = withDictionary(dictionary) { before ->
+        before.records.mapNotNull { (key, row) ->
+            if (row.count > 0) UserWord(key.substringAfter('\t'), key.substringBefore('\t'), row.count) else null
+        }
+    }
+
+    internal suspend fun editUserWords(
+        context: Context,
+        dictionary: Dictionary,
+        words: List<UserWord>,
+        edit: (UserWord) -> Int,
+    ): Int = modifyDictionary(context, dictionary) { current ->
+        for (word in words) ensure(current.records[word.key]?.count == word.count,
+            "有词条已变化。请刷新词典后重试。")
+        words.associateWith(edit)
+    }
+
+    internal suspend fun importUserWords(context: Context, dictionary: Dictionary, uri: Uri): Int {
+        val incoming = withContext(Dispatchers.IO) {
+            val bytes = read(context.contentResolver, uri)
+            val content = Charsets.UTF_8.newDecoder().decode(ByteBuffer.wrap(bytes)).toString()
+            val words = linkedMapOf<String, UserWord>()
+            for ((index, line) in content.removePrefix("\uFEFF").lineSequence().withIndex()) {
+                if (line.isBlank() || line.startsWith('#') && '\t' !in line || line.startsWith("#@/")) continue
+                val fields = line.split('\t')
+                val text = fields[0]
+                val code = fields.getOrNull(1)?.trim().orEmpty()
+                val count = if (fields.size == 2) 1 else fields.getOrNull(2)?.trim()?.toIntOrNull()
+                ensure(fields.size in 2..3 && text.isNotBlank() && code.isNotEmpty() &&
+                    text.none(Char::isISOControl) && code.none(Char::isISOControl) &&
+                    count != null && count in 0 until Int.MAX_VALUE, "第 ${index + 1} 行格式有误，请核对词语、编码和次数。")
+                if (checkNotNull(count) == 0) continue
+                val word = UserWord(text, code, count)
+                if (word.count > (words[word.key]?.count ?: 0)) words[word.key] = word
+            }
+            words.values
+        }
+        return modifyDictionary(context, dictionary) { current ->
+            incoming.filter { it.count > (current.records[it.key]?.count ?: 0) }.associateWith { it.count }
+        }
+    }
+
+    internal suspend fun exportUserWords(context: Context, dictionary: Dictionary, uri: Uri) {
+        val words = userWords(dictionary)
+        withContext(Dispatchers.IO) {
+            val bytes = buildString {
+                appendLine("# Rime user dictionary export")
+                appendLine("# no comment")
+                for (word in words) appendLine("${word.text}\t${word.code}\t${word.count}")
+            }.encodeToByteArray()
+            ensure(bytes.size <= LIMIT, "词典导出超过 24 MB，请改用词频备份。")
+            val output = context.contentResolver.openOutputStream(uri, "wt") ?: throw IOException("无法写入词典文件。")
+            output.use { it.write(bytes) }
+            ensure(read(context.contentResolver, uri).contentEquals(bytes), "词典导出回读失败。")
+        }
+    }
+
+    private suspend fun <T> withDictionary(dictionary: Dictionary, action: (Snapshot) -> T): T =
+        withOpenDictionary(dictionary) { owner -> action(captureDictionary(dictionary, owner)) }
+
+    private suspend fun <T> withOpenDictionary(dictionary: Dictionary, action: (String) -> T): T = serialized {
+        ensure(!PrivacyControls.enabled, "请退出隐私模式后使用用户词典。")
+        withSession("unified-user-dictionary") { session ->
+            val owner = localOwner() ?: throw IOException("请先完成键盘初始化。")
+            // Complete the mutation and its readback even if the settings activity is closed.
+            withContext(NonCancellable) {
+                session.runOnReady {
+                    withIdleUserDictionaries {
+                        ensure(!PrivacyControls.enabled, "隐私模式已暂停${dictionary.title}用户词典。")
+                        action(owner)
+                    }
+                }
+            }
+        }
+    }
+
+    private suspend fun modifyDictionary(
+        context: Context,
+        dictionary: Dictionary,
+        plan: (Snapshot) -> Map<UserWord, Int>,
+    ): Int = withOpenDictionary(dictionary) { owner ->
+        val before = captureDictionary(dictionary, owner)
+        val changes = plan(before)
+        if (changes.isEmpty()) return@withOpenDictionary 0
+        ensure(changes.values.all { it == -1 || it in 1 until Int.MAX_VALUE }, "词频已达到可调整的上限。")
+        val recovery = context.filesDir.resolve("word-frequency-before-edit")
+        ensure(recovery.isDirectory || recovery.mkdir(), "无法保存编辑前的词频。")
+        writeAtomic(recovery.resolve(dictionary.outbound), before.bytes)
+        val expected = changes.mapValues { (word, value) ->
+            if (value < 0) -kotlin.math.abs(checkNotNull(before.records[word.key]).count) else value
+        }
+        try {
+            writeUserWords(dictionary, changes, before)
+            val actual = captureDictionary(dictionary, owner)
+            ensure(expected.all { (word, count) -> actual.records[word.key]?.count == count },
+                "词频回读与预期不一致。")
+        } catch (error: Exception) {
+            try {
+                val actual = captureDictionary(dictionary, owner)
+                val undo = changes.keys.mapNotNull { word ->
+                    val old = before.records[word.key]?.count ?: 0
+                    val found = actual.records[word.key]?.count ?: 0
+                    if (old == found) null else word to (if (old > 0) old else -1)
+                }.toMap()
+                if (undo.isNotEmpty()) writeUserWords(dictionary, undo, actual)
+                val restored = captureDictionary(dictionary, owner)
+                ensure(changes.keys.all { word ->
+                    val old = before.records[word.key]?.count ?: 0
+                    val value = restored.records[word.key]?.count ?: 0
+                    if (old > 0) old == value else value <= 0
+                }, "部分词频未还原。")
+            } catch (rollback: Exception) {
+                error.addSuppressed(rollback)
+                throw IOException("词频编辑中断。编辑前快照已保存在本机应用目录。", error)
+            }
+            throw IOException("词频编辑失败，已回读恢复原有选词记录。", error)
+        }
+        changes.size
+    }
+
+    private fun writeUserWords(dictionary: Dictionary, changes: Map<UserWord, Int>, before: Snapshot) {
+        var expected = 0
+        val tsv = buildString {
+            appendLine("# no comment")
+            for ((word, next) in changes) {
+                // Native positive import uses max(old, new). Reset a lower count in the same
+                // import stream before applying it, while librime's sessions are idle.
+                if (next in 1 until (before.records[word.key]?.count ?: 0)) {
+                    appendLine("${word.text}\t${word.code}\t-1")
+                    expected++
+                }
+                appendLine("${word.text}\t${word.code}\t$next")
+                expected++
+            }
+        }
+        val imported = UserDictManager.importUserDict(tsv.byteInputStream(), dictionary.database, "unified-words.tsv")
+            .getOrThrow()
+        ensure(imported == expected, "词典写入条数不一致。")
     }
 
     private fun observeLearning(context: Context, snapshots: Map<Dictionary, Snapshot>, recordNew: Boolean) {
@@ -452,8 +605,7 @@ object LearningSync {
 
             val exports = Dictionary.entries.associateWith { dict ->
                 val path = sync.resolve(own).resolve(dict.outbound)
-                val local = if (path.isFile) parse(read(path.inputStream()), dict) else null
-                ensure(local == null || local.owner == own, "本地导出的词频设备身份异常。")
+            val local = if (path.isFile) readNativeSnapshot(dict, own) else null
                 val old = oldOutputs[dict]
                 ensure(old == null || old.owner == SEED || local != null && local.tick >= old.tick,
                     "交换目录中的手机词频更新，请先恢复该设备的记录。")
@@ -601,7 +753,7 @@ object LearningSync {
         buffer.toByteArray()
     }
 
-    private fun parse(raw: ByteArray, dict: Dictionary, envelope: Boolean = false): Snapshot {
+    private fun parse(raw: ByteArray, dict: Dictionary, envelope: Boolean = false, native: Boolean = false): Snapshot {
         val bytes = if (envelope) {
             val end = HEADER.length + 64
             ensure(raw.size > end && raw[end] == '\n'.code.toByte() &&
@@ -623,11 +775,14 @@ object LearningSync {
                 rows++
             }
         }
-        val tick = metadata["tick"]?.toLongOrNull() ?: -1
+        // Native TSV import can create a userdb before the first selection advances its clock.
+        val initialTick = native && "tick" !in metadata
+        val tick = if (initialTick) 0 else metadata["tick"]?.toLongOrNull() ?: -1
         val owner = metadata["user_id"].orEmpty()
         ensure(metadata["db_name"] == dict.database && metadata["db_type"] == "userdb" &&
             identity.matches(owner) && tick >= 0 && (owner != SEED || tick == 0L && rows == 0), "词频快照的语言、设备或版本无效。")
-        return Snapshot(bytes, owner, tick).also { it.records }
+        val canonical = if (initialTick) text.replaceFirst("\n", "\n#@/tick\t0\n").encodeToByteArray() else bytes
+        return Snapshot(canonical, owner, tick).also { it.records }
     }
 
     private fun hash(bytes: ByteArray) = MessageDigest.getInstance("SHA-256").digest(bytes)
