@@ -10,6 +10,7 @@ import android.content.pm.PackageManager
 import android.content.SharedPreferences
 import android.content.res.ColorStateList
 import android.database.ContentObserver
+import android.graphics.Rect
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
@@ -18,6 +19,7 @@ import android.text.InputType
 import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+import android.view.inputmethod.BaseInputConnection
 import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
@@ -26,13 +28,19 @@ import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.ComponentActivity
+import androidx.activity.OnBackPressedCallback
+import androidx.activity.addCallback
 import androidx.activity.result.contract.ActivityResultContracts
+import androidx.core.widget.doAfterTextChanged
 import androidx.lifecycle.lifecycleScope
 import com.osfans.trime.BuildConfig
 import com.osfans.trime.daemon.RimeDaemon
 import com.osfans.trime.data.prefs.AppPrefs
+import com.osfans.trime.data.prefs.PreferenceDelegateProvider
+import com.osfans.trime.data.theme.ThemeManager
 import com.osfans.trime.ime.core.TrimeInputMethodService
 import com.osfans.trime.ui.main.MainActivity
+import com.osfans.trime.ui.main.NavigationRoute
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.awaitCancellation
@@ -41,7 +49,9 @@ import kotlinx.coroutines.withContext
 import local.rime.ui.UiStyle
 
 class UnifiedSettingsActivity : ComponentActivity() {
-    private enum class Page(val label: String) { KEYBOARD("键盘"), VOICE("语音"), SYNC("词频") }
+    private enum class Page(val label: String) {
+        KEYBOARD("键盘"), VOICE("语音"), SYNC("词频"), APPEARANCE("外观"), ADVANCED("高级")
+    }
     private enum class Preparation { LOADING, READY, FAILED }
     private enum class KeyboardSetup { DISABLED, SELECT, ACTIVE }
 
@@ -55,6 +65,18 @@ class UnifiedSettingsActivity : ComponentActivity() {
     private var testDraft = ""
     private var preparation = Preparation.LOADING
     private var pickerPending = false
+    private var searching = false
+    private lateinit var leaveSearch: OnBackPressedCallback
+    private var deploymentBusy = false
+    private var deploymentStatus: TextView? = null
+    private var deploymentButton: Button? = null
+
+    private data class Setting(
+        val title: String,
+        val group: String,
+        val keywords: String = "",
+        val open: () -> Unit,
+    )
 
     private val keyboardObserver = object : ContentObserver(Handler(Looper.getMainLooper())) {
         override fun onChange(selfChange: Boolean) { refreshKeyboardStatus() }
@@ -95,6 +117,10 @@ class UnifiedSettingsActivity : ComponentActivity() {
         testDraft = savedInstanceState?.getString("draft").orEmpty()
         page = savedInstanceState?.getString("page")?.let { Page.valueOf(it) }
             ?: if (intent.getBooleanExtra("voice", false)) Page.VOICE else Page.KEYBOARD
+        onBackPressedDispatcher.addCallback(this, enabled = false) {
+            searching = false
+            render()
+        }.also { leaveSearch = it }
         render()
         prepareKeyboard()
     }
@@ -120,7 +146,8 @@ class UnifiedSettingsActivity : ComponentActivity() {
     override fun onResume() {
         super.onResume()
         refreshKeyboardStatus()
-        if (page != Page.KEYBOARD && ::body.isInitialized) render()
+        refreshDeployment()
+        if (!searching && page != Page.KEYBOARD && ::body.isInitialized) render()
     }
 
     override fun onWindowFocusChanged(hasFocus: Boolean) {
@@ -171,23 +198,39 @@ class UnifiedSettingsActivity : ComponentActivity() {
     }
 
     private fun open(target: Page) {
-        if (target == page) return
+        if (target == page && !searching) return
         rememberDraft()
         pickerPending = false
         getSystemService(InputMethodManager::class.java).hideSoftInputFromWindow(window.decorView.windowToken, 0)
+        searching = false
         page = target
         feedback = ""
         render()
     }
 
     private fun render() {
+        leaveSearch.isEnabled = searching
         style = UiStyle(this)
         body = style.activityPage(this)
         body.isFocusableInTouchMode = true
         body.requestFocus()
         keyboardState = null
         setupButton = null
-        heading(body, "随身输入", 27)
+        deploymentStatus = null
+        deploymentButton = null
+        if (searching) {
+            searchPage()
+            return
+        }
+        val header = LinearLayout(this).apply { gravity = android.view.Gravity.CENTER_VERTICAL }
+        header.addView(style.label("随身输入", 27, style.ink, true),
+            LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        header.addView(style.button("搜索设置", false) {
+            rememberDraft()
+            searching = true
+            render()
+        }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT))
+        style.add(body, header, 0)
 
         val tabs = LinearLayout(this)
         tabs.setPadding(style.dp(4), style.dp(4), style.dp(4), style.dp(4))
@@ -195,6 +238,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
         Page.entries.forEachIndexed { index, item ->
             val button = style.button(item.label, item == page) { open(item) }
             button.isSelected = item == page
+            button.setPadding(0, style.dp(7), 0, style.dp(7))
             tabs.addView(button, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply {
                 if (index > 0) marginStart = style.dp(4)
             })
@@ -204,6 +248,8 @@ class UnifiedSettingsActivity : ComponentActivity() {
             Page.KEYBOARD -> keyboardPage()
             Page.VOICE -> voicePage()
             Page.SYNC -> syncPage()
+            Page.APPEARANCE -> appearancePage()
+            Page.ADVANCED -> advancedPage()
         }
     }
 
@@ -226,23 +272,214 @@ class UnifiedSettingsActivity : ComponentActivity() {
             background = style.fill(style.control, 13)
         }
         style.add(card, test, 10)
-        description(card, "「123」打数字和符号。「中/英」切换中文和英文直输。")
+        test.setOnFocusChangeListener { view, focused ->
+            if (focused) view.post {
+                view.requestRectangleOnScreen(Rect(0, 0, view.width, view.height), false)
+            }
+        }
+        val practiceActions = LinearLayout(this)
+        gridButton(practiceActions, "清空") { test.text.clear() }
+        gridButton(practiceActions, "复制") {
+            if (!test.text.isNullOrEmpty()) getSystemService(android.content.ClipboardManager::class.java)
+                .setPrimaryClip(android.content.ClipData.newPlainText("试打结果", test.text.toString()))
+        }
+        style.add(card, practiceActions, 6)
         action(card, "重试准备词库") { prepareKeyboard() }.id = RETRY_BUTTON
-        val settings = section("外观与反馈")
-        description(settings, "键盘配色跟随系统。")
-        val prefs = AppPrefs.defaultInstance()
-        val vibrate = prefs.keyboard.vibrateOnKeyPress
-        val sound = prefs.keyboard.soundOnKeyPress
-        toggle(settings, "按键振动", vibrate.getValue()) { vibrate.setValue(it) }
-        toggle(settings, "按键音", sound.getValue()) { sound.setValue(it) }
-        action(settings, "切换键盘") { enableKeyboard() }.id = SWITCH_BUTTON
+        val quick = section("常用设置")
+        for (pair in shortcuts().chunked(2)) {
+            val row = LinearLayout(this)
+            pair.forEach { item -> gridButton(row, item.title, item.open) }
+            style.add(quick, row, 6)
+        }
+        action(card, "切换键盘") { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
-        val advanced = section("高级")
-        action(advanced, "诊断与自检") { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
-        action(advanced, "键盘布局与方案") { startActivity(Intent(this, MainActivity::class.java)) }
+        deploymentCard()
+    }
+
+    private fun shortcuts(): List<Setting> {
+        val keyboard = AppPrefs.defaultInstance().keyboard
+        return listOf(
+            Setting("键盘布局", "键盘", "布局 九宫格 横屏 全键盘") { openNative(NavigationRoute.VirtualKeyboard) },
+            Setting("候选栏", "键盘", "候选数量 候选数 排列") {
+                openNative(NavigationRoute.VirtualKeyboard, keyboard.horizontalCandidateMode.key)
+            },
+            Setting("候选字号", "外观", "字体 大小 字号") { openNative(NavigationRoute.VirtualKeyboard, keyboard.candidateFontScale.key) },
+            Setting("键盘高度", "外观", "按键大小 高矮") { openNative(NavigationRoute.VirtualKeyboard, keyboard.heightScale.key) },
+            Setting("按键振动", "外观", "震动 触感") { open(Page.APPEARANCE) },
+            Setting("按键音", "外观", "声音 音效") { open(Page.APPEARANCE) },
+            Setting("主题配色", "外观", "深色 夜间 暗黑 亮色") { openNative(NavigationRoute.Theme) },
+            Setting("输入方案", "高级", "雾凇 拼音 英文") { openNative(NavigationRoute.SchemaList) },
+        )
+    }
+
+    private fun gridButton(parent: LinearLayout, label: String, block: () -> Unit) {
+        parent.addView(style.button(label, false, block).apply {
+            setPadding(style.dp(3), style.dp(7), style.dp(3), style.dp(7))
+        }, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply {
+            if (parent.childCount > 0) marginStart = style.dp(6)
+        })
+    }
+
+    private fun appearancePage() {
+        val feedback = section("按键反馈")
+        val keyboard = AppPrefs.defaultInstance().keyboard
+        toggle(feedback, "按键振动", keyboard.vibrateOnKeyPress.getValue()) {
+            keyboard.vibrateOnKeyPress.setValue(it)
+        }
+        toggle(feedback, "按键音", keyboard.soundOnKeyPress.getValue()) {
+            keyboard.soundOnKeyPress.setValue(it)
+        }
+        val card = section("尺寸与配色")
+        for (item in shortcuts().filter { it.title in setOf("候选字号", "键盘高度", "主题配色") }) {
+            action(card, item.title, block = item.open)
+        }
+    }
+
+    private fun advancedPage() {
+        val card = section("词库与工具")
+        action(card, "输入方案") { openNative(NavigationRoute.SchemaList) }
+        action(card, "用户词典") { openNative(NavigationRoute.UserDict) }
+        action(card, "剪贴板") { openNative(NavigationRoute.Clipboard) }
+        action(card, "诊断与自检") { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
+        val catalog = section("引擎设置")
+        action(catalog, "常规") { openNative(NavigationRoute.General) }
+        action(catalog, "悬浮候选窗口") { openNative(NavigationRoute.CandidatesWindow) }
+        action(catalog, "词库与文件") { openNative(NavigationRoute.Profile) }
+        action(catalog, "键盘布局与方案") { openNative() }
+        action(catalog, "进阶选项") { openNative(NavigationRoute.Advanced) }
+        deploymentCard()
         val version = section("版本与更新")
         description(version, "当前版本 ${BuildConfig.VERSION_NAME}")
         description(version, "下载同一签名的新版安装包，打开后点「更新」，可保留现有设置和学习词频。")
+    }
+
+    private fun deploymentCard() {
+        val card = section("词库部署")
+        deploymentStatus = description(card, "")
+        deploymentButton = action(card, "部署词库") { deploy() }
+        refreshDeployment()
+    }
+
+    private fun refreshDeployment() {
+        val previous = ImeDiagnostics.latestDeploy()
+        deploymentStatus?.text = when {
+            deploymentBusy -> "正在部署词库…"
+            previous == null -> "手动编辑方案后，可在这里部署。"
+            previous.optBoolean("ok") -> "上次部署成功 · ${previous.optLong("elapsed_ms")} ms"
+            else -> "上次部署未完成，可检查词库后重试。"
+        }
+        deploymentButton?.isEnabled = !deploymentBusy && preparation == Preparation.READY
+    }
+
+    private fun deploy() {
+        if (deploymentBusy || preparation != Preparation.READY) return
+        deploymentBusy = true
+        refreshDeployment()
+        lifecycleScope.launch {
+            val sessionKey = "unified-manual-deploy"
+            val result = try {
+                withContext(Dispatchers.IO) {
+                    val session = RimeDaemon.createSession(sessionKey)
+                    try {
+                        session.runOnReady { deploy() }
+                    } finally {
+                        RimeDaemon.destroySession(sessionKey)
+                    }
+                }
+                "词库部署已完成"
+            } catch (cancel: CancellationException) {
+                throw cancel
+            } catch (_: Exception) {
+                "词库部署失败，可到诊断页核对"
+            } finally {
+                deploymentBusy = false
+                refreshDeployment()
+            }
+            deploymentStatus?.text = result
+        }
+    }
+
+    private fun openNative(route: NavigationRoute? = null, field: String? = null) {
+        startActivity(Intent(this, MainActivity::class.java).apply {
+            if (route != null) {
+                action = Intent.ACTION_RUN
+                putExtra(MainActivity.EXTRA_SETTINGS_ROUTE, route)
+                putExtra(MainActivity.EXTRA_SETTINGS_FIELD, field)
+                putExtra(MainActivity.EXTRA_RETURN_TO_SETTINGS, true)
+            }
+        })
+    }
+
+    private fun settingsIndex(): List<Setting> {
+        val prefs = AppPrefs.defaultInstance()
+        val pages: List<Triple<String, NavigationRoute, PreferenceDelegateProvider>> = listOf(
+            Triple("键盘布局", NavigationRoute.VirtualKeyboard, prefs.keyboard),
+            Triple("候选栏", NavigationRoute.CandidatesWindow, prefs.candidates),
+            Triple("剪贴板", NavigationRoute.Clipboard, prefs.clipboard),
+            Triple("常规", NavigationRoute.General, prefs.general),
+            Triple("主题配色", NavigationRoute.Theme, ThemeManager.prefs),
+            Triple("进阶选项", NavigationRoute.Advanced, prefs.advanced),
+        )
+        return shortcuts() + listOf(
+            Setting("离线语音", "语音", "麦克风 听写 识别 自动插入 语音整理") { open(Page.VOICE) },
+            Setting("术语表", "语音", "名词 热词 纠错") { open(Page.VOICE) },
+            Setting("词频与同步", "词频", "USB Drive 云盘 自动同步") { open(Page.SYNC) },
+            Setting("诊断与自检", "高级", "性能 日志 测试 导出") {
+                startActivity(Intent(this, DiagnosticsActivity::class.java))
+            },
+            Setting("用户词典", "高级", "词库 学习") { openNative(NavigationRoute.UserDict) },
+            Setting("词库与文件", "高级", "目录 配置 存储路径") { openNative(NavigationRoute.Profile) },
+            Setting("部署词库", "高级", "更新版本") { open(Page.ADVANCED) },
+            Setting("剪贴板", "高级", "复制 粘贴 历史") { openNative(NavigationRoute.Clipboard) },
+        ) + pages.flatMap { (name, route, provider) ->
+            val managed = setOf(prefs.keyboard.vibrateOnKeyPress.key, prefs.keyboard.soundOnKeyPress.key)
+            provider.preferenceDelegatesUi.filterNot { it.key in managed }.map { pref ->
+                Setting(getString(pref.title), name) { openNative(route, pref.key) }
+            }
+        }
+    }
+
+    private fun searchPage() {
+        heading(body, "搜索设置", 24)
+        val input = EditText(this).apply {
+            hint = "输入设置名称"
+            isSingleLine = true
+            textSize = 16f
+            setTextColor(style.ink)
+            setHintTextColor(style.muted)
+            setPadding(style.dp(12), 0, style.dp(12), 0)
+            minHeight = style.dp(50)
+            background = style.fill(style.surface, 13)
+            imeOptions = EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING or EditorInfo.IME_FLAG_NO_EXTRACT_UI
+        }
+        style.add(body, input, 10)
+        action(body, "返回设置") {
+            searching = false
+            render()
+        }
+        val results = style.column()
+        style.add(body, results, 6)
+        val index = settingsIndex()
+        fun showMatches(query: String) {
+            val words = query.trim().lowercase().split(Regex("\\s+")).filter(String::isNotEmpty)
+            val matches = index.filter { item ->
+                val haystack = "${item.title} ${item.group} ${item.keywords}".lowercase()
+                words.all(haystack::contains)
+            }.sortedBy { item -> if (item.title.startsWith(query.trim(), ignoreCase = true)) 0 else 1 }
+                .distinctBy { it.title }
+                .take(16)
+            results.removeAllViews()
+            if (matches.isEmpty()) description(results, "没有找到设置，试试简短名称。")
+            for (item in matches) action(results, "${item.title} · ${item.group}") { item.open() }
+        }
+        input.doAfterTextChanged { query ->
+            if (query != null && BaseInputConnection.getComposingSpanStart(query) < 0) {
+                showMatches(query.toString())
+            }
+        }
+        showMatches("")
+        input.requestFocus()
+        input.post { getSystemService(InputMethodManager::class.java).showSoftInput(input, 0) }
     }
 
     private fun keyboardSetup(): KeyboardSetup {
@@ -257,6 +494,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
     }
 
     private fun refreshKeyboardStatus() {
+        refreshDeployment()
         val label = keyboardState ?: return
         val setup = keyboardSetup()
         label.text = when (setup) {

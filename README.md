@@ -27,4 +27,6 @@
 
 键盘配色跟随手机系统。[完整使用说明](unified/README.md)包含 HyperOS 安装路径、USB 词频交换和 Drive 设置。
 
+测试分支加入了首页常用设置、设置搜索和 30 句候选自检。[设置和自检说明](unified/README.md#自检候选和键盘)
+
 [从源码构建与测试](unified/BUILD.md) · [第三方组件与许可](unified/THIRD_PARTY.md)

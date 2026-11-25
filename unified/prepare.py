@@ -92,8 +92,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10008"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.8"'),
+        ("versionCode = 20261101", "versionCode = 10009"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.9"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -156,6 +156,11 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "data/prefs/AppPrefs.kt", [
         ("DATA_STORAGE_MODE, DataStorageMode.EXTERNAL_SYNC)", "DATA_STORAGE_MODE, DataStorageMode.APP_STORAGE)"),
+        ("        val hideInputBar =",
+         '''        val heightScale = int(R.string.unified_keyboard_height, "unified_keyboard_height", 100, 85, 115, "%", 5)
+        val candidateFontScale = int(R.string.unified_candidate_font, "unified_candidate_font", 100, 85, 120, "%", 5)
+
+        val hideInputBar ='''),
     ])
     patch(source, output, KOTLIN + "data/theme/ThemePrefs.kt", [
         ('SELECTED_THEME,\n            "trime",', 'SELECTED_THEME,\n            "bridge.trime",'),
@@ -164,11 +169,27 @@ def apply_overlay(source, output):
     patch(source, output, KOTLIN + "ui/main/MainActivity.kt", [
         (f"import {dependency}\n", "") for dependency in (
             "androidx.appcompat.app.AlertDialog",
-            "androidx.navigation.NavDestination.Companion.hasRoute",
             "com.hjq.permissions.Permission",
             "com.hjq.permissions.XXPermissions",
         )
     ] + [
+        ("    private var testInputPanel: TestInputPanel? = null\n",
+         "    private var testInputPanel: TestInputPanel? = null\n    private var returnFromShortcut = false\n"),
+        ("        val action = intent?.action ?: return\n        when (action) {",
+         "        val action = intent?.action ?: return\n        returnFromShortcut = false\n        when (action) {"),
+        ("                navController.navigate(route)\n",
+         "                navController.navigate(route)\n"
+         "                returnFromShortcut = intent.getBooleanExtra(EXTRA_RETURN_TO_SETTINGS, false)\n"),
+        ("        navController.addOnDestinationChangedListener { _, dest, _ ->\n",
+         "        navController.addOnDestinationChangedListener { _, dest, _ ->\n"
+         "            if (returnFromShortcut && dest.hasRoute<NavigationRoute.Main>()) {\n"
+         "                finish()\n                return@addOnDestinationChangedListener\n            }\n"),
+        ("        processIntent(intent)\n    }\n\n    private fun processIntent",
+         "        setIntent(intent)\n        processIntent(intent)\n    }\n\n    private fun processIntent"),
+        ('        const val EXTRA_SETTINGS_ROUTE =',
+         '        const val EXTRA_SETTINGS_FIELD = "${BuildConfig.APPLICATION_ID}.EXTRA_SETTINGS_FIELD"\n'
+         '        const val EXTRA_RETURN_TO_SETTINGS = "${BuildConfig.APPLICATION_ID}.EXTRA_RETURN_TO_SETTINGS"\n'
+         '        const val EXTRA_SETTINGS_ROUTE ='),
         ('''            binding.mainToolbar.toolbar.subtitle =
                 if (dest.hasRoute<NavigationRoute.Main>()) {
                     getString(R.string.trime_app_slogan)
@@ -268,6 +289,8 @@ def apply_overlay(source, output):
     patch(source, output, KOTLIN + "ime/core/TrimeInputMethodService.kt", [
         ("import android.annotation.SuppressLint\n",
          "import android.annotation.SuppressLint\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+        ("        prefs.keyboard.expandKeypressArea,",
+         "        prefs.keyboard.expandKeypressArea,\n        prefs.keyboard.heightScale,\n        prefs.keyboard.candidateFontScale,"),
         ("    private fun replaceInputView(scope: ThemeScope): InputView {",
          "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
          "    private var consumedVoiceBack = false\n\n"
@@ -391,6 +414,7 @@ def apply_overlay(source, output):
             private fun handleLiquidKeyboard(arg: String) {'''),
     ])
     apply_diagnostics(source, output)
+    apply_settings_shortcuts(source, output)
 
     app = output / "app/src/main"
     unified = output / KOTLIN / "unified"
@@ -401,6 +425,9 @@ def apply_overlay(source, output):
     save(app / "res/values/unified.xml", '''<resources>
     <string name="unified_app_name">随身输入</string>
     <string name="unified_voice_button">离线语音</string>
+    <string name="unified_keyboard_height">键盘高度</string>
+    <string name="unified_candidate_font">候选字号</string>
+    <string name="unified_feedback_managed">在随身输入的外观页修改</string>
 </resources>
 ''')
     voice = BRIDGE / "voice"
@@ -417,6 +444,59 @@ def apply_overlay(source, output):
     ui = app / "java/local/rime/ui"
     ui.mkdir(parents=True, exist_ok=True)
     shutil.copy2(BRIDGE / "ui/UiStyle.java", ui)
+
+
+def apply_settings_shortcuts(source, output):
+    pref_ui = KOTLIN + "data/prefs/PreferenceDelegateUi.kt"
+    expected_titles = source.read(TRIME_ROOT + pref_ui).decode("utf-8").count("        val title: Int,")
+    if expected_titles != 7:
+        raise ValueError("Unexpected Trime preference title definitions")
+    patch(source, output, pref_ui, [
+        ("    abstract fun createUi(context: Context): T", "    abstract val title: Int\n    abstract fun createUi(context: Context): T"),
+    ])
+    save(output / pref_ui, (output / pref_ui).read_text(encoding="utf-8")
+         .replace("        val title: Int,", "        override val title: Int,"))
+    patch(source, output, KOTLIN + "data/prefs/PreferenceDelegateFragment.kt", [
+        ("import android.os.Bundle\n",
+         "import android.os.Bundle\nimport android.view.View\nimport com.osfans.trime.ui.main.MainActivity\n"),
+        ("    fun evaluateVisibility() {", '''    override fun onViewCreated(view: View, savedInstanceState: Bundle?) {
+        super.onViewCreated(view, savedInstanceState)
+        val field = requireActivity().intent.getStringExtra(MainActivity.EXTRA_SETTINGS_FIELD)
+        if (field != null && findPreference<Preference>(field) != null) {
+            requireActivity().intent.removeExtra(MainActivity.EXTRA_SETTINGS_FIELD)
+            listView.post { if (this.view != null) scrollToPreference(field) }
+        }
+    }
+
+    fun evaluateVisibility() {'''),
+    ])
+    patch(source, output, KOTLIN + "ui/main/settings/KeyboardSettingsFragment.kt", [
+        ("import com.osfans.trime.data.prefs.AppPrefs\n",
+         "import com.osfans.trime.R\nimport com.osfans.trime.data.prefs.AppPrefs\n"),
+        ("    override fun onPreferenceUiCreated(screen: PreferenceScreen) {",
+         '''    override fun onPreferenceUiCreated(screen: PreferenceScreen) {
+        val keyboard = AppPrefs.defaultInstance().keyboard
+        for (setting in listOf(keyboard.vibrateOnKeyPress, keyboard.soundOnKeyPress)) {
+            screen.findPreference<Preference>(setting.key)?.apply {
+                isEnabled = false
+                setSummary(R.string.unified_feedback_managed)
+            }
+        }'''),
+    ])
+    patch(source, output, KOTLIN + "ime/keyboard/Keyboard.kt", [
+        ("        ) { context.dp(it) }\n\n    private val expandKeypressArea",
+         "        ) { context.dp(it) }.let { height ->\n"
+         "            val scale = AppPrefs.defaultInstance().keyboard.heightScale.getValue().coerceIn(85, 115)\n"
+         "            (height * scale + 50) / 100\n"
+         "        }\n\n    private val expandKeypressArea"),
+    ])
+    patch(source, output, KOTLIN + "ime/candidates/CandidateItemUi.kt", [
+        ("import com.osfans.trime.core.CandidateProto\n",
+         "import com.osfans.trime.core.CandidateProto\nimport com.osfans.trime.data.prefs.AppPrefs\n"),
+        ("    private val textSize = theme.style.candidateTextSize",
+         "    private val textSize = theme.style.candidateTextSize *\n"
+         "        (AppPrefs.defaultInstance().keyboard.candidateFontScale.getValue().coerceIn(85, 120) / 100f)"),
+    ])
 
 
 def apply_diagnostics(source, output):

@@ -16,14 +16,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.8
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.9
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.8'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.9'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `apksigner verify --print-certs APK_PATH` 核对签名。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -47,11 +47,17 @@ java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/d
 
 ### 诊断回归
 
-1. 打开「键盘 → 高级 → 诊断与自检」。点「跑一次自检」，检查 30 条样本和失败项的拼音、期望结果及候选排名。对照报告中的 `corpus_sha256`、`build` 和 `profile_sha256`，确认用了同一批样本，并记录两次所用的词库和方案。
+1. 打开「高级 → 诊断与自检」。点「跑一次自检」，检查 30 条样本和失败项的拼音、期望结果及候选排名。对照报告中的 `corpus_sha256`、`build` 和 `profile_sha256`，确认用了同一批样本，并记录两次所用的词库和方案。
 2. 开启两个记录开关，在诊断页试打框用虚拟键盘打「今天天气好」，点空格或点候选。检查事件文件里的 `ime_show`、`key`、`compose`、`commit`、`ime_hide`。
 3. 收起键盘，记下当前 JSONL 的字节数或 SHA-256。打开密码测试框，键入虚构测试值并再次收起。对比目录中的文件名和哈希。关闭记录后，在普通试打框输入 30 秒并重复哈希校验。对比版本时，可用 `adb shell dumpsys gfxinfo local.rime.unified reset` 清除帧计数，再读取 `adb shell dumpsys gfxinfo local.rime.unified framestats` 中的 `InputMethod` 窗口。
 4. 点「导出诊断文件」，核对字段。原始键值、候选、上屏文字、语音转写和应用标识只能出现在按设置生成的本机记录中。导出文件里的语言样本取自随包的合成语料。
 
 `ime-selftest.tsv` 覆盖日常表达、人名地名、术语、简拼、中英混输和长句。回放直接调用 Rime，计时从首个引擎按键到读取前 50 名候选。候选排名从 1 开始，`null` 表示前 50 名中未找到。实打上屏延迟从触发选词到输入连接返回，首帧从输入法收到编辑器信息开始计时，报告区分渲染提交回调和旧设备的绘制前回调。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))
+
+### 设置回归
+
+1. 在首页打开「候选字号」，确认可以调整，返回后应回到首页。在「搜索设置」输入 `USB`，点「词频与同步」进入 USB 交换设置。
+2. 记下当前键盘高度。分别调整为 85% 和 115%，每次回到首页试打框，检查编辑器和键盘是否完整显示。测试后恢复原来的高度。
+3. 在「外观」确认振动和按键音的状态。再打开「键盘布局」，确认两项的说明指向「外观」。修改过开关时，测试后恢复原值。
 
 每轮候选调整使用相同手机、同一版语料和相同回放设置。把前后首选命中、变化的样本和耗时写入 PR。APK 内含的词库及补丁由报告的配置哈希标识。用户学习词频的变化用单独的实际选词测试验证。
