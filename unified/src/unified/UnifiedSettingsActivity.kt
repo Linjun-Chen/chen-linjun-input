@@ -505,7 +505,7 @@ class UnifiedSettingsActivity : ComponentActivity() {
         }
         action(version, "选择更新清单") { selectVersionFile() }
         action(version, "本版更新日志") {
-            showNote("1.0.0-beta.13", "横屏试打时自动收起顶部导航，让输入框留在键盘上方。首屏候选省去与已输入拼音相同的标注，连续听写优先在停顿处分段。")
+            showNote("1.0.0-beta.14", "展开候选后可用上一页和下一页浏览，当前页码始终可见。点候选即可上屏并返回键盘。")
         }
         description(version, "安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。")
     }

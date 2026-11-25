@@ -311,6 +311,11 @@ object ImeDiagnostics {
         }
     }
 
+    fun candidatePage(page: Int) {
+        val current = editor ?: return
+        enqueue(current.options, "page") { put("page", page - 1).put("view", "expanded") }
+    }
+
     @JvmStatic
     fun commit(action: Action?, text: String, via: String? = null) {
         if (action == null || !valid(action)) return

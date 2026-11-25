@@ -96,8 +96,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10013"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.13"'),
+        ("versionCode = 20261101", "versionCode = 10014"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.14"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -499,6 +499,7 @@ def apply_overlay(source, output):
     apply_settings_shortcuts(source, output)
     apply_privacy(source, output)
     apply_keyboard_access(source, output)
+    apply_candidate_pages(source, output)
     apply_candidate_origin(source, output)
     apply_floating_keyboard(source, output)
 
@@ -515,6 +516,9 @@ def apply_overlay(source, output):
     <string name="unified_keyboard_height">键盘高度</string>
     <string name="unified_candidate_font">候选字号</string>
     <string name="unified_feedback_managed">在随身输入的外观页修改</string>
+    <string name="unified_candidate_previous_page">‹ 上一页</string>
+    <string name="unified_candidate_next_page">下一页 ›</string>
+    <string name="unified_candidate_page_number">第 %1$d 页</string>
 </resources>
 ''')
     voice = BRIDGE / "voice"
@@ -826,6 +830,181 @@ data class CompositionProto'''),
         return candidates.candidates.getOrNull(idx)?.takeIf { it.text == text }?.sourceLabel
     }
 '''),
+    ]))
+
+
+def apply_candidate_pages(source, output):
+    root = KOTLIN + "ime/candidates/unrolled/"
+    patch(source, output, root + "UnrolledCandidateLayout.kt", [
+        ("import androidx.constraintlayout.widget.ConstraintLayout", "import android.widget.LinearLayout"),
+        ("import splitties.views.dsl.constraintlayout.centerInParent\n"
+         "import splitties.views.dsl.constraintlayout.lParams\n"
+         "import splitties.views.dsl.core.add\n", "import com.osfans.trime.unified.CandidatePageControls\n"),
+        (") : ConstraintLayout(context) {", ") : LinearLayout(context) {\n"
+         "    internal val pages = CandidatePageControls(context, scope)\n"),
+        ("        id = R.id.unrolled_candidate_view", "        orientation = VERTICAL\n        id = R.id.unrolled_candidate_view"),
+        ('''        add(
+            recyclerView,
+            lParams {
+                centerInParent()
+            },
+        )''', '''        addView(pages, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT))
+        addView(recyclerView, LayoutParams(LayoutParams.MATCH_PARENT, 0, 1f))'''),
+        ("    fun refreshColors() {\n", "    fun refreshColors() {\n        pages.refreshColors()\n"),
+    ])
+    patch(source, output, root + "PagingCandidateViewAdapter.kt", [
+        ("import androidx.paging.PagingDataAdapter\nimport androidx.recyclerview.widget.DiffUtil", "import androidx.recyclerview.widget.RecyclerView"),
+        (''') : PagingDataAdapter<CandidateProto, CandidateViewHolder>(diffCallback) {
+    companion object {
+        private val diffCallback =
+            object : DiffUtil.ItemCallback<CandidateProto>() {
+                override fun areItemsTheSame(
+                    oldItem: CandidateProto,
+                    newItem: CandidateProto,
+                ): Boolean = oldItem === newItem
+
+                override fun areContentsTheSame(
+                    oldItem: CandidateProto,
+                    newItem: CandidateProto,
+                ): Boolean = oldItem == newItem
+            }
+    }''', ''') : RecyclerView.Adapter<CandidateViewHolder>() {
+    private var items: List<CandidateProto> = emptyList()
+
+    override fun getItemCount() = items.size'''),
+        ('''    fun refreshWith(offset: Int, highlightedIndex: Int) {
+        this.offset = offset
+        this.highlightedIndex = highlightedIndex
+        refresh()
+    }''', '''    @android.annotation.SuppressLint("NotifyDataSetChanged")
+    fun replacePage(items: List<CandidateProto>, offset: Int = 0, highlightedIndex: Int = -1) {
+        if (this.items.isEmpty() && items.isEmpty()) return
+        this.items = items
+        this.offset = offset
+        this.highlightedIndex = highlightedIndex
+        notifyDataSetChanged()
+    }'''),
+        ("        val item = getItem(position) ?: return", "        val item = items[position]"),
+    ])
+    relative = root + "window/BaseUnrolledCandidateWindow.kt"
+    current = (output / relative).read_text(encoding="utf-8")
+    save(output / relative, replace_pinned(current, relative, [
+        ("import androidx.paging.Pager\nimport androidx.paging.PagingConfig\n", ""),
+        ("import com.osfans.trime.ime.candidates.unrolled.CandidatesPagingSource\n", "import com.osfans.trime.core.Candidates\n"),
+        ("import kotlinx.coroutines.flow.collectLatest\n", ""),
+        ("import kotlinx.coroutines.launch\n", "import kotlinx.coroutines.launch\nimport kotlinx.coroutines.yield\n"),
+        ('''    private var offsetJob: Job? = null
+
+    private val candidatesPager by lazy {
+        Pager(
+            config = PagingConfig(
+                pageSize = 48,
+                enablePlaceholders = false,
+            ),
+            pagingSourceFactory = {
+                CandidatesPagingSource(
+                    rime,
+                    total = compactCandidate.adapter.total,
+                    offset = adapter.offset,
+                )
+            },
+        )
+    }
+
+    private var candidatesSubmitJob: Job? = null''', '''    private val pageSize = if (context.resources.configuration.screenHeightDp < 480) 12 else 24
+    private var offsetJob: Job? = null
+    private var pageJob: Job? = null
+    private var stripOffset = -1
+    private var page = 0
+    private var generation = 0
+
+    private fun showPage(index: Int, navigated: Boolean = false) {
+        if (stripOffset < 0 || index < 0) return
+        pageJob?.cancel()
+        val request = ++generation
+        val start = stripOffset + index * pageSize
+        val highlighted = compactCandidate.adapter.highlightedIdx
+        candidateLayout.pages.update(index + 1, false, false)
+        adapter.replacePage(emptyList())
+        pageJob = lifecycleCoroutineScope.launch {
+            val items = rime.runOnReady { getCandidates(start, pageSize + 1) }
+            if (request != generation || !windowManager.isAttached(this@BaseUnrolledCandidateWindow)) return@launch
+            if (items.isEmpty()) {
+                windowManager.attachWindow(KeyboardWindow)
+                return@launch
+            }
+            page = index
+            adapter.replacePage(items.take(pageSize), start, highlighted)
+            candidateLayout.resetPosition()
+            candidateLayout.pages.update(page + 1, page > 0, items.size > pageSize)
+            if (navigated) ImeDiagnostics.candidatePage(page + 1)
+        }
+    }
+
+    override fun onCandidateListUpdate(data: Candidates.Bulk) {
+        stripOffset = -1
+        generation++
+        pageJob?.cancel()
+        adapter.replacePage(emptyList())
+        candidateLayout.pages.update(1, false, false)
+    }'''),
+        ('''        offsetJob =
+            lifecycleCoroutineScope.launch {
+                compactCandidate.unrolledCandidateOffset.collect {
+                    if (it <= 0) {
+                        windowManager.attachWindow(KeyboardWindow)
+                    } else {
+                        candidateLayout.resetPosition()
+                        adapter.refreshWith(
+                            offset = it,
+                            highlightedIndex = compactCandidate.adapter.highlightedIdx,
+                        )
+                    }
+                }
+            }
+        candidatesSubmitJob =
+            lifecycleCoroutineScope.launch {
+                candidatesPager.flow.collectLatest {
+                    adapter.submitData(it)
+                }
+            }''', '''        candidateLayout.pages.previous.setOnClickListener { showPage(page - 1, navigated = true) }
+        candidateLayout.pages.next.setOnClickListener { showPage(page + 1, navigated = true) }
+        offsetJob = lifecycleCoroutineScope.launch {
+            // The manager finishes attaching this window after onAttached returns.
+            yield()
+            compactCandidate.unrolledCandidateOffset.collect { reported ->
+                if (!windowManager.isAttached(this@BaseUnrolledCandidateWindow)) return@collect
+                val total = compactCandidate.adapter.total
+                if (total == 0) {
+                    windowManager.attachWindow(KeyboardWindow)
+                    return@collect
+                }
+                // Rime returns -1 when it has more candidates but no exact count.
+                val offset = if (total > 0 && reported >= total) 0 else reported
+                if (stripOffset != offset) {
+                    stripOffset = offset
+                    showPage(0)
+                }
+            }
+        }'''),
+        ('''                val trace = ImeDiagnostics.action()
+                rime.launchOnReady { it.selectCandidate(holder.idx, global = true, trace = trace) }''', '''                if (holder.bindingAdapterPosition == RecyclerView.NO_POSITION) return@setOnClickListener
+                val trace = ImeDiagnostics.action()
+                val index = holder.idx
+                val displayed = generation
+                lifecycleCoroutineScope.launch {
+                    rime.runOnReady {
+                        if (displayed == generation) selectCandidate(index, global = true, trace = trace)
+                    }
+                }'''),
+        ('''                inputView.showCandidateActionMenu(holder.idx, holder.text, view, global = true)
+                true''', '''                val available = holder.bindingAdapterPosition != RecyclerView.NO_POSITION
+                if (available) inputView.showCandidateActionMenu(holder.idx, holder.text, view, global = true)
+                available'''),
+        ("import com.osfans.trime.daemon.launchOnReady\n", ""),
+        ("(compactCandidate.adapter.total == adapter.offset)",
+         "(compactCandidate.adapter.total in 0..compactCandidate.layoutManager.childCount)"),
+        ("        candidatesSubmitJob?.cancel()", "        stripOffset = -1\n        generation++\n        pageJob?.cancel()"),
     ]))
 
 
