@@ -34,13 +34,16 @@ final class DictationEditor {
     private static final String DATE = "(?:" + NUMBER + "年)?" + NUMBER + "月" + NUMBER + "[日号]";
     private static final String PERIOD = "(?:凌晨|早上|上午|中午|下午|傍晚|晚上)";
     private static final String CLOCK = PERIOD + "?" + NUMBER + "点(?:半|" + NUMBER + "分)?";
+    private static final String DIGITAL_CLOCK = "(?:[01]?[0-9]|2[0-3])[:：][0-5][0-9]";
     private static final String UNIT = "(?:块钱|元|块|％|%|个人|人|个|份|张|分钟|小时|天|公里|米|秒)";
-    private static final String VALUE = "(?:" + DAY + "|" + DATE + "|" + CLOCK + "|" + NUMBER + UNIT + ")";
+    private static final String VALUE = "(?:" + DAY + "|" + DATE + "|" + CLOCK + "|(?<![0-9.:：])"
+        + DIGITAL_CLOCK + "|" + NUMBER + "[ \\t]*" + UNIT + ")";
     private static final String LEAD = "约在|改到|定在|需要|安排|还要|准备";
     private static final String EXPLICIT_REVISION = "(?:啊|呃)?不对|啊不是|(?:我)?说错了|更正一下";
     private static final String REVISION_GAP = "[ \\t]*(?:[，,][ \\t]*(?:" + EXPLICIT_REVISION
-        + "|我是说|应该是|改成)|。[ \\t]*(?:" + EXPLICIT_REVISION + "))[，, \\t]*(?:是[ \\t]*)?";
-    private static final String VALUE_END = "(?![0-9零〇一二两三四五六七八九十百千万年月日号点分小时])";
+        + "|我是说|应该是|改成)|。[ \\t]*(?:" + EXPLICIT_REVISION + ")|[ \\t]+(?:" + EXPLICIT_REVISION
+        + ")(?=[，, \\t]))[，, \\t]*(?:是[ \\t]*)?";
+    private static final String VALUE_END = "(?![0-9零〇一二两三四五六七八九十百千万年月日号点分小时]|[:：.．][0-9])";
     private static final Pattern CORRECTION = Pattern.compile(
         "(" + LEAD + ")?(" + VALUE + ")" + REVISION_GAP + "(" + LEAD + ")?(" + VALUE + ")" + VALUE_END);
     private static final Pattern REVISION = Pattern.compile(REVISION_GAP);
@@ -49,9 +52,10 @@ final class DictationEditor {
         + "截止|共计|是|为|在|到|要|[：:])[ \\t]*$");
     private static final Pattern QUALIFIED = Pattern.compile("不|没|未|别|勿|无须|无法|除非|如果|假如|"
         + "至少|至多|最多|最少|最晚|最早|大约|或者|之间|取决于|是否");
+    private static final Pattern RANGE_PREFIX = Pattern.compile(VALUE + "[ \\t]*(?:[-–—~～]|到|至)[ \\t]*$");
     private static final Pattern VALUE_TAIL = Pattern.compile("^[ \\t]*(?:左右|之间|以上|以下|以内|以外|以前|以后|"
-        + "之前|之后|起|为止|或|到|至|来|多|出发|开始|结束)");
-    private static final Pattern VALUE_UNIT = Pattern.compile(NUMBER + "(" + UNIT + ")");
+        + "之前|之后|起|为止|或|到|至|来|多|出发|开始|结束|[-–—~～][ \\t]*[0-9零〇一二两三四五六七八九十])");
+    private static final Pattern VALUE_UNIT = Pattern.compile(NUMBER + "[ \\t]*(" + UNIT + ")");
     private static final Pattern VALUE_PERIOD = Pattern.compile("^(" + PERIOD + ")?");
     private static final Pattern INLINE_ORDINAL = Pattern.compile(
         "(?:^|(?<=[，,。；;：:\\n]))[ \\t]*第([一二三四五六七八九1-9])点(?![0-9零〇一二两三四五六七八九十])"
@@ -76,6 +80,7 @@ final class DictationEditor {
         + "(?![A-Za-z0-9_@/\\\\-]|\\.[A-Za-z0-9])");
     private static final Pattern ASCII_TOKEN = Pattern.compile("[A-Za-z0-9_@./:\\\\+'%&=#?~!$*-]+");
     private static final Pattern ENGLISH_WORD = Pattern.compile("[A-Za-z]+(?:'[A-Za-z]+)*[.!?]?");
+    private static final Pattern ENGLISH_ALIAS = Pattern.compile("[A-Za-z][A-Za-z0-9]*(?:[ \\t]+[A-Za-z0-9]+)*");
 
     private DictationEditor() {}
 
@@ -166,23 +171,45 @@ final class DictationEditor {
 
     private static String applyTerms(String text, Map<String, String> terms, Map<String, Integer> counts) {
         if (terms.isEmpty() || quoted(text)) return text;
+        Map<String, String> flexible = new LinkedHashMap<>();
+        for (String source : terms.keySet()) {
+            if (!ENGLISH_ALIAS.matcher(source).matches()) continue;
+            String key = englishAliasKey(source);
+            if (!flexible.containsKey(key)) flexible.put(key, source);
+            else if (!terms.get(source).equals(terms.get(flexible.get(key)))) flexible.put(key, null);
+        }
         List<String> sources = new ArrayList<>(terms.keySet());
-        sources.sort(Comparator.comparingInt(String::length).reversed());
+        sources.sort(Comparator.comparingInt((String source) -> englishAliasKey(source).length()).reversed());
         StringBuilder pattern = new StringBuilder();
         for (String source : sources) {
+            String key = englishAliasKey(source);
+            String flexibleSource = flexible.get(key);
+            if (flexibleSource != null && !source.equals(flexibleSource)) continue;
             if (pattern.length() != 0) pattern.append('|');
-            if (asciiWord(source.charAt(0))) pattern.append("(?<![A-Za-z0-9_@./\\\\-])");
-            pattern.append(Pattern.quote(source));
-            if (asciiWord(source.charAt(source.length() - 1))) pattern.append("(?![A-Za-z0-9_@/\\\\-]|\\.[A-Za-z0-9])");
+            if (asciiWord(source.charAt(0))) pattern.append("(?<![A-Za-z0-9_@./\\\\+'’=&-])");
+            if (flexibleSource == null) {
+                pattern.append(Pattern.quote(source));
+            } else {
+                // The key contains only ASCII letters, digits and single spaces.
+                pattern.append("(?i:").append(key.replace(" ", "[ \\t]+")).append(')');
+            }
+            if (asciiWord(source.charAt(source.length() - 1))) {
+                pattern.append("(?![A-Za-z0-9_@/\\\\+'’=&-]|\\.[A-Za-z0-9])");
+            }
         }
         Matcher matches = Pattern.compile(pattern.toString()).matcher(text);
         StringBuffer edited = new StringBuffer();
         while (matches.find()) {
             String source = matches.group();
+            if (!terms.containsKey(source)) source = flexible.get(englishAliasKey(source));
             if (counts != null) counts.merge(source, 1, Integer::sum);
             matches.appendReplacement(edited, Matcher.quoteReplacement(terms.get(source)));
         }
         return matches.appendTail(edited).toString();
+    }
+
+    private static String englishAliasKey(String source) {
+        return source.toLowerCase(Locale.ROOT).replaceAll("[ \\t]+", " ");
     }
 
     private static boolean asciiWord(char letter) {
@@ -208,14 +235,15 @@ final class DictationEditor {
             String kind = valueKind(matches.group(2));
             String repeatedLead = matches.group(3);
             String value = matches.group(4);
-            boolean clearTimeOrDay = kind.startsWith("hour ") || kind.equals("weekday");
+            boolean clearTimeOrDay = kind.startsWith("hour ") || kind.equals("weekday") || kind.equals("digital-clock");
             boolean clearSubject = before.matches("[ \\t]*(?:我|我们|咱们|你|你们|他|她|他们)?(?:今天|明天|后天|到时)?[ \\t]*");
             String correctedKind = valueKind(value);
             boolean changedPeriod = clearSubject && lead == null && kind.startsWith("hour ")
                 && correctedKind.startsWith("hour ") && !kind.equals(correctedKind)
                 && !revision.region(next, text.length()).lookingAt();
             boolean certain = (before.trim().isEmpty() || ASSERTION.matcher(before).find() || clearTimeOrDay && clearSubject)
-                && !QUALIFIED.matcher(before).find() && (kind.equals(correctedKind) || changedPeriod)
+                && !QUALIFIED.matcher(before).find() && !RANGE_PREFIX.matcher(before).find()
+                && (kind.equals(correctedKind) || changedPeriod)
                 && (repeatedLead == null || repeatedLead.equals(lead));
             while (revision.region(next, text.length()).lookingAt()) {
                 if (!followUp.region(next, text.length()).lookingAt()) {
@@ -249,8 +277,9 @@ final class DictationEditor {
             Matcher period = VALUE_PERIOD.matcher(text);
             return period.find() && period.group(1) != null ? "hour " + period.group(1) : "hour";
         }
+        if (text.matches(DIGITAL_CLOCK)) return "digital-clock";
         Matcher unit = VALUE_UNIT.matcher(text);
-        return unit.matches() ? unit.group(1) : "";
+        return unit.matches() ? unit.group(1).replace('％', '%') : "";
     }
 
     private static String formatList(String text) {

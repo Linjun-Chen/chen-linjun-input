@@ -64,7 +64,7 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
             Page.COMMON -> {
                 row(t("数字与符号", "Numbers & symbols") to { runTool("unified_symbols") },
                     t("剪贴板", "Clipboard") to { runTool("clipboard_window") },
-                    t("编辑文字", "Edit text") to { runTool("Keyboard_editor") })
+                    t("编辑文字", "Edit text") to { runTool("unified_edit") })
                 row(t("表情", "Emoji") to { runTool("liquid_keyboard_emoji") },
                     t("输入模式", "Input mode") to { showTools(Page.MODES) },
                     t("设置", "Settings") to {

@@ -27,6 +27,7 @@ import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
+import android.widget.ScrollView
 import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.OnBackPressedCallback
@@ -60,12 +61,30 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         KEYBOARD("键盘", "Keyboard"), VOICE("语音", "Voice"), SYNC("词频", "Sync"),
         APPEARANCE("外观", "Theme"), ADVANCED("高级", "Advanced")
     }
+    private enum class Group(val page: Page, val chinese: String, val english: String) {
+        TYPING(Page.KEYBOARD, "输入与候选", "Typing and candidates"),
+        EDITING(Page.KEYBOARD, "编辑与剪贴板", "Editing and clipboard"),
+        SIZE(Page.APPEARANCE, "尺寸与配色", "Size and colors"),
+        POSITION(Page.APPEARANCE, "键盘位置", "Keyboard position"),
+        FEEDBACK(Page.APPEARANCE, "按键反馈与朗读", "Key feedback and speech"),
+        SHORT(Page.VOICE, "长按空格", "Hold the spacebar"),
+        RECORDING(Page.VOICE, "录音", "Recording"),
+        RECOGNITION(Page.VOICE, "识别", "Recognition"),
+        TERMS(Page.VOICE, "术语与上下文", "Terms and context"),
+        OUTPUT(Page.VOICE, "输出与校对", "Output and review"),
+        USB(Page.SYNC, "USB 词频交换", "Sync learned words over USB"),
+        DICTIONARY(Page.SYNC, "词典与短语", "Dictionary and phrases"),
+        LANGUAGE(Page.ADVANCED, "界面语言与隐私", "App language and privacy"),
+        MAINTENANCE(Page.ADVANCED, "维护与诊断", "Maintenance and diagnostics"),
+        VERSION(Page.ADVANCED, "版本与更新", "Version and updates"),
+    }
     private enum class Preparation { LOADING, READY, FAILED }
     private enum class KeyboardSetup { DISABLED, SELECT, ACTIVE }
     private fun t(zh: String, en: String) = UiLanguage.text(this, zh, en)
 
     private lateinit var style: UiStyle
     private lateinit var body: LinearLayout
+    private val groups = mutableMapOf<Group, LinearLayout>()
     private var page = Page.KEYBOARD
     private var busy = false
     private var feedback = ""
@@ -182,8 +201,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         page = savedInstanceState?.getString("page")?.let { Page.valueOf(it) }
             ?: if (intent.getBooleanExtra("voice", false)) Page.VOICE else Page.KEYBOARD
         onBackPressedDispatcher.addCallback(this, enabled = false) {
-            searching = false
-            render()
+            closeSearch()
         }.also { leaveSearch = it }
         render()
         openRequestedSettings()
@@ -282,19 +300,44 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
     }
 
-    private fun open(target: Page) {
-        if (target == page && !searching) return
+    private fun open(target: Page, group: Group? = null) {
+        if (target == page && !searching) {
+            if (group != null) scrollTo(group)
+            return
+        }
         rememberDraft()
         pickerPending = false
-        getSystemService(InputMethodManager::class.java).hideSoftInputFromWindow(window.decorView.windowToken, 0)
+        hideKeyboard()
         searching = false
         page = target
         feedback = ""
-        render()
+        render(keepPosition = false)
+        if (group != null) scrollTo(group)
     }
 
-    private fun render() {
+    private fun settingsScroll() = (body.parent as? View)?.parent as? ScrollView
+
+    private fun scrollTo(group: Group) {
+        val card = groups[group] ?: return
+        settingsScroll()?.let { scroll -> scroll.post { scroll.scrollTo(0, card.top) } }
+    }
+
+    private fun groupName(group: Group) = t(group.chinese, group.english)
+
+    private fun hideKeyboard() {
+        getSystemService(InputMethodManager::class.java).hideSoftInputFromWindow(window.decorView.windowToken, 0)
+    }
+
+    private fun closeSearch() {
+        hideKeyboard()
+        searching = false
+        render(keepPosition = false)
+    }
+
+    private fun render(keepPosition: Boolean = true) {
+        val position = if (keepPosition && ::body.isInitialized) settingsScroll()?.scrollY ?: 0 else 0
         leaveSearch.isEnabled = searching
+        groups.clear()
         style = UiStyle(this)
         val navigation = if (searching) null else style.column()
         body = style.activityPage(this, navigation)
@@ -316,7 +359,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         header.addView(style.button(t("搜索设置", "Search settings"), false) {
             rememberDraft()
             searching = true
-            render()
+            render(keepPosition = false)
         }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT))
         style.add(navigation, header, 0)
 
@@ -342,6 +385,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             Page.APPEARANCE -> appearancePage()
             Page.ADVANCED -> advancedPage()
         }
+        if (position > 0) settingsScroll()?.let { scroll -> scroll.post { scroll.scrollTo(0, position) } }
     }
 
     private fun keyboardPage() {
@@ -412,18 +456,16 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         keyboardState = description(card, "")
         setupButton = action(card, t("启用随身输入", "Enable Suishen Input"), true) { enableKeyboard() }
         action(card, t("重试准备词库", "Retry dictionary setup")) { prepareKeyboard() }.id = RETRY_BUTTON
-        if (LearningSync.usbFolderName(this) != null) {
-            action(card, t("合并 USB 词频", "Merge learning over USB")) { transfer { LearningSync.usb(this) } }.isEnabled = !busy
-        }
-        val quick = section(t("常用设置", "Common settings"))
-        for (pair in shortcuts().chunked(2)) {
-            val row = LinearLayout(this)
-            pair.forEach { item -> gridButton(row, item.title, item.open) }
-            style.add(quick, row, 6)
-        }
         action(card, t("切换键盘", "Switch keyboard")) { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
-        deploymentCard()
+        val typing = section(Group.TYPING)
+        settingGrid(typing, typingSettings())
+        toggle(typing, t("长按候选显示来源", "Hold candidates to show their source"), InputOptions.explain(this)) {
+            InputOptions.setExplain(this, it)
+        }
+        val editing = section(Group.EDITING)
+        settingGrid(editing, editingSettings())
+        description(editing, t("键盘顶栏的「编辑」可移动光标、选字和撤销。", "Tap Edit on the keyboard toolbar to move the cursor, select text or undo."))
     }
 
     private fun updatePracticeHint() {
@@ -434,20 +476,33 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             else t("本次 ${text.codePointCount(0, text.length)} 字 · 首选上屏 ${stats.first} 次 · 退格 ${stats.backspaces} 次", "${text.codePointCount(0, text.length)} characters · ${stats.first} top picks · ${stats.backspaces} backspaces")
     }
 
-    private fun shortcuts(): List<Setting> {
-        val keyboard = AppPrefs.defaultInstance().keyboard
-        return listOf(
-            Setting(t("键盘布局", "Keyboard layout"), t("键盘", "Keyboard"), "布局 九宫格 横屏 全键盘") { openNative(NavigationRoute.VirtualKeyboard) },
-            Setting(t("候选栏", "Candidate bar"), t("键盘", "Keyboard"), "候选数量 候选数 排列") { candidateCount() },
-            Setting(t("数字与符号", "Numbers & symbols"), t("键盘", "Keyboard"), "标点 数字 符号 punctuation 123") { punctuationSettings() },
-            Setting(t("剪贴板", "Clipboard"), t("键盘", "Keyboard"), "复制 粘贴 历史 paste copy") { clipboardSettings() },
-            Setting(t("候选字号", "Candidate text size"), t("外观", "Appearance"), "字体 大小 字号") { openNative(NavigationRoute.VirtualKeyboard, keyboard.candidateFontScale.key) },
-            Setting(t("键盘高度", "Keyboard height"), t("外观", "Appearance"), "按键大小 高矮") { openNative(NavigationRoute.VirtualKeyboard, keyboard.heightScale.key) },
-            Setting(t("按键振动", "Key vibration"), t("外观", "Appearance"), "震动 触感") { open(Page.APPEARANCE) },
-            Setting(t("按键音", "Key sound"), t("外观", "Appearance"), "声音 音效") { open(Page.APPEARANCE) },
-            Setting(t("主题配色", "Theme colors"), t("外观", "Appearance"), "深色 夜间 暗黑 亮色") { openNative(NavigationRoute.Theme) },
-            Setting(t("输入方案", "Input schemes"), t("高级", "Advanced"), "雾凇 小鹤 双拼 万象 拼音 英文") { schemeCatalog() },
+    private fun typingSettings(): List<Setting> = listOf(
+        Setting(t("键盘布局", "Keyboard layout"), groupName(Group.TYPING), "布局 九宫格 横屏 全键盘") { openNative(NavigationRoute.VirtualKeyboard) },
+        Setting(t("输入方案", "Input schemes"), groupName(Group.TYPING), "雾凇 小鹤 双拼 万象 拼音 英文") { schemeCatalog() },
+        Setting(t("候选栏", "Candidate bar"), groupName(Group.TYPING), "候选数量 候选数 排列") { candidateCount() },
+        Setting(t("模糊音", "Fuzzy Pinyin"), groupName(Group.TYPING), "模糊 拼音 口音 前后鼻音 平翘舌") { fuzzySettings() },
+        Setting(t("语法模型", "Sentence model"), groupName(Group.TYPING), "组句 长句 八股文 万象 RIME-LMDG") { grammarSettings() },
+    )
+
+    private fun editingSettings(): List<Setting> = listOf(
+        Setting(t("数字与符号", "Numbers & symbols"), groupName(Group.EDITING), "标点 数字 符号 punctuation 123") { punctuationSettings() },
+        Setting(t("剪贴板", "Clipboard"), groupName(Group.EDITING), "复制 粘贴 历史 paste copy clipboard") { clipboardSettings() },
+    )
+
+    private fun sizeSettings(): List<Setting> = AppPrefs.defaultInstance().keyboard.let { keyboard ->
+        listOf(
+            Setting(t("键盘高度", "Keyboard height"), groupName(Group.SIZE), "按键大小 高矮") { openNative(NavigationRoute.VirtualKeyboard, keyboard.heightScale.key) },
+            Setting(t("候选字号", "Candidate text size"), groupName(Group.SIZE), "字体 大小 字号") { openNative(NavigationRoute.VirtualKeyboard, keyboard.candidateFontScale.key) },
+            Setting(t("主题配色", "Theme colors"), groupName(Group.SIZE), "深色 夜间 暗黑 亮色 dark light") { openNative(NavigationRoute.Theme) },
         )
+    }
+
+    private fun settingGrid(parent: LinearLayout, items: List<Setting>) {
+        for (pair in items.chunked(2)) {
+            val row = LinearLayout(this)
+            pair.forEach { item -> gridButton(row, item.title, item.open) }
+            style.add(parent, row, 6)
+        }
     }
 
     private fun gridButton(parent: LinearLayout, label: String, block: () -> Unit) {
@@ -459,31 +514,22 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun appearancePage() {
-        val feedback = section(t("按键反馈", "Key feedback"))
         val keyboard = AppPrefs.defaultInstance().keyboard
-        toggle(feedback, t("按键振动", "Key vibration"), keyboard.vibrateOnKeyPress.getValue()) {
-            keyboard.vibrateOnKeyPress.setValue(it)
-        }
-        toggle(feedback, t("按键音", "Key sound"), keyboard.soundOnKeyPress.getValue()) {
-            keyboard.soundOnKeyPress.setValue(it)
-        }
-        description(feedback, t("按键音初次使用时默认关闭，可随时开启。", "Turn key sounds on or off at any time."))
-        toggle(feedback, t("朗读按键", "Speak key presses"), keyboard.speakOnKeyPress.getValue()) { keyboard.speakOnKeyPress.setValue(it) }
-        toggle(feedback, t("朗读上屏内容", "Speak inserted text"), keyboard.speakOnCommit.getValue()) { keyboard.speakOnCommit.setValue(it) }
-        val card = section(t("尺寸与配色", "Size and colors"))
-        for (item in shortcuts().filter { it.title in setOf(t("候选字号", "Candidate text size"), t("键盘高度", "Keyboard height"), t("主题配色", "Theme colors")) }) {
-            action(card, item.title, block = item.open)
-        }
-        toggle(card, t("大字号模式", "Large text"), keyboard.heightScale.getValue() == 130 && keyboard.candidateFontScale.getValue() == 140) {
+        val size = section(Group.SIZE)
+        for (item in sizeSettings()) action(size, item.title, block = item.open)
+        toggle(size, t("大字号模式", "Large text"), keyboard.heightScale.getValue() == 130 && keyboard.candidateFontScale.getValue() == 140) {
             keyboard.heightScale.setValue(if (it) 130 else 100)
             keyboard.candidateFontScale.setValue(if (it) 140 else 100)
         }
-        action(card, t("单手模式", "One-handed mode") + " · " + InputOptions.hand(this).label(this)) { oneHandSettings() }
-        toggle(card, t("悬浮键盘", "Floating keyboard"), InputOptions.floating(this)) { InputOptions.setFloating(this, it) }
-        toggle(card, t("大屏自动分体", "Auto-split on large screens"), InputOptions.split(this)) { InputOptions.setSplit(this, it) }
-        toggle(card, t("长按候选显示来源", "Hold candidates to show their source"), InputOptions.explain(this)) { InputOptions.setExplain(this, it) }
-        description(card, t("读屏支持按键焦点。可在上方选择是否朗读按键和上屏内容。", "Screen readers can focus individual keys. Use the switches above to read keys and inserted text aloud."))
-        action(card, t("查看键盘诊断", "Keyboard diagnostics")) { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
+        val position = section(Group.POSITION)
+        action(position, t("单手模式", "One-handed mode") + " · " + InputOptions.hand(this).label(this)) { oneHandSettings() }
+        toggle(position, t("悬浮键盘", "Floating keyboard"), InputOptions.floating(this)) { InputOptions.setFloating(this, it) }
+        toggle(position, t("大屏自动分体", "Auto-split on large screens"), InputOptions.split(this)) { InputOptions.setSplit(this, it) }
+        val feedback = section(Group.FEEDBACK)
+        toggle(feedback, t("按键振动", "Key vibration"), keyboard.vibrateOnKeyPress.getValue()) { keyboard.vibrateOnKeyPress.setValue(it) }
+        toggle(feedback, t("按键音", "Key sound"), keyboard.soundOnKeyPress.getValue()) { keyboard.soundOnKeyPress.setValue(it) }
+        toggle(feedback, t("朗读按键", "Speak key presses"), keyboard.speakOnKeyPress.getValue()) { keyboard.speakOnKeyPress.setValue(it) }
+        toggle(feedback, t("朗读上屏内容", "Speak inserted text"), keyboard.speakOnCommit.getValue()) { keyboard.speakOnCommit.setValue(it) }
     }
 
     private fun oneHandSettings() {
@@ -497,26 +543,21 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun advancedPage() {
-        val general = section(t("语言与输入", "Language and input"))
+        val general = section(Group.LANGUAGE)
         languageSetting(general)
-        val card = section(t("词库与工具", "Dictionaries and tools"))
-        action(card, t("输入方案", "Input schemes")) { schemeCatalog() }
+        action(general, t("隐私", "Privacy")) { privacySettings() }
+        val maintenance = section(Group.MAINTENANCE)
+        action(maintenance, t("诊断与自检", "Diagnostics and self-test")) { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
+        deploymentCard(maintenance)
+        action(maintenance, t("恢复默认输入设置", "Reset input settings")) { resetInputSettings() }
+        val card = section(t("扩展工具", "Extra tools"))
         if (Build.VERSION.SDK_INT >= 28) {
             action(card, t("离线翻译", "Offline translation")) { startActivity(Intent(this, TranslationActivity::class.java)) }
         }
-        action(card, t("剪贴板", "Clipboard")) { clipboardSettings() }
         action(card, t("本地 GIF", "Saved GIFs")) { gifSettings() }
-        action(card, t("隐私", "Privacy")) { privacySettings() }
-        action(card, t("诊断与自检", "Diagnostics and self-test")) { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
         val catalog = section(t("引擎设置", "Input engine"))
-        for (setting in engineSettings()) action(catalog, setting.title) { setting.open() }
-        action(catalog, t("常规", "General")) { openNative(NavigationRoute.General) }
-        action(catalog, t("悬浮候选窗口", "Floating candidate window")) { openNative(NavigationRoute.CandidatesWindow) }
-        action(catalog, t("键盘布局与方案", "Keyboard layouts and schemes")) { openNative() }
-        action(catalog, t("进阶选项", "Engine advanced options")) { openNative(NavigationRoute.Advanced) }
-        action(catalog, t("恢复默认输入设置", "Reset input settings")) { resetInputSettings() }
-        deploymentCard()
-        val version = section(t("版本与更新", "Version and updates"))
+        for (setting in engineSettings()) action(catalog, setting.title, block = setting.open)
+        val version = section(Group.VERSION)
         description(version, t("当前版本 ${BuildConfig.VERSION_NAME} · ${BuildConfig.VERSION_CODE}", "Installed version ${BuildConfig.VERSION_NAME} · ${BuildConfig.VERSION_CODE}"))
         description(version, t("下载同一签名的新版安装包，打开后点「更新」，可保留现有设置和学习词频。", "Open the newer APK signed with the same key and tap Update to keep settings and learned words."))
         action(version, t("在浏览器打开更新页", "Open the updates page")) { openUpdates() }
@@ -526,8 +567,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         action(version, t("选择更新清单", "Choose an update manifest")) { selectVersionFile() }
         action(version, t("本版更新日志", "Release notes")) {
-            showNote(BuildConfig.VERSION_NAME, t("点「123」可在一页输入数字和常用标点。剪贴板首页可粘贴、置顶和查看最近复制。听写可在同一句里说普通话和英文，整理时可选择在两种语言之间留空格。",
-                "Tap 123 for digits and common punctuation on one page. Paste, pin and view recent clips on the clipboard's first screen. Dictate Mandarin and English in one sentence and choose whether formatting adds spaces between them."))
+            showNote(BuildConfig.VERSION_NAME, t("键盘顶栏可直接编辑文字。设置按用途归组，搜索可跳到对应分组。听写整理支持更多明确的改口。",
+                "Edit text from the keyboard toolbar. Settings are grouped by task. Search takes you to the relevant section. Dictation formatting handles more explicit corrections."))
         }
         description(version, t("安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。", "To roll back and keep your data, use a rollback APK with the same signing key and a higher version code."))
     }
@@ -608,8 +649,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
     }
 
-    private fun deploymentCard() {
-        val card = section(t("词库部署", "Dictionary deployment"))
+    private fun deploymentCard(card: LinearLayout) {
         deploymentStatus = description(card, "")
         deploymentWarnings = action(card, t("查看部署警告", "View deployment warnings")) { showDeploymentWarnings(this) }
         deploymentButton = action(card, t("部署词库", "Deploy dictionary")) { deploy() }
@@ -688,11 +728,16 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun engineSettings(): List<Setting> = listOf(
-        Setting(t("用户词典", "User dictionary"), t("引擎", "Engine"), "字典 词库 学习 自造词 调权 重建") { userDictionary.open() },
-        Setting(t("自定义短语", "Custom phrases"), t("引擎", "Engine"), "地址 工号 邮箱 自造词 导入 导出") { phraseSettings() },
-        Setting(t("模糊音", "Fuzzy Pinyin"), t("引擎", "Engine"), "模糊 拼音 口音 前后鼻音 平翘舌") { fuzzySettings() },
-        Setting(t("语法模型", "Sentence model"), t("引擎", "Engine"), "组句 长句 八股文 万象 RIME-LMDG") { grammarSettings() },
-        Setting(t("词库与文件", "Dictionary files"), t("引擎", "Engine"), "目录 配置 存储路径") { openNative(NavigationRoute.Profile) },
+        Setting(t("词库与文件", "Dictionary files"), t("引擎设置", "Input engine"), "目录 配置 存储路径") { openNative(NavigationRoute.Profile) },
+        Setting(t("常规", "General"), t("引擎设置", "Input engine")) { openNative(NavigationRoute.General) },
+        Setting(t("悬浮候选窗口", "Floating candidate window"), t("引擎设置", "Input engine")) { openNative(NavigationRoute.CandidatesWindow) },
+        Setting(t("键盘布局与方案", "Keyboard layouts and schemes"), t("引擎设置", "Input engine")) { openNative() },
+        Setting(t("进阶选项", "Engine advanced options"), t("引擎设置", "Input engine")) { openNative(NavigationRoute.Advanced) },
+    )
+
+    private fun dictionarySettings(): List<Setting> = listOf(
+        Setting(t("用户词典", "User dictionary"), groupName(Group.DICTIONARY), "字典 词库 学习 自造词 调权 重建") { userDictionary.open() },
+        Setting(t("自定义短语", "Custom phrases"), groupName(Group.DICTIONARY), "地址 工号 邮箱 自造词 导入 导出") { phraseSettings() },
     )
 
     private fun grammarSettings() {
@@ -946,31 +991,35 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             Triple(t("主题配色", "Theme colors"), NavigationRoute.Theme, ThemeManager.prefs),
             Triple(t("进阶选项", "Engine advanced options"), NavigationRoute.Advanced, prefs.advanced),
         )
-        return shortcuts() + listOf(
-            Setting(t("长按空格", "Hold the spacebar"), t("语音", "Voice"), "短句 麦克风 语音 short dictation push to talk") { open(Page.VOICE) },
-            Setting(t("识别语言", "Speech language"), t("语音", "Voice"), "英文 中文 language offline model") { open(Page.VOICE) },
-            Setting(t("界面语言", "App language"), t("高级", "Advanced"), "中文 English locale") { open(Page.ADVANCED) },
-            Setting(t("离线语音", "Offline dictation"), t("语音", "Voice"), "麦克风 听写 识别 自动插入 语音整理") { open(Page.VOICE) },
-            Setting(t("术语表", "Voice terms"), t("语音", "Voice"), "名词 热词 纠错") { open(Page.VOICE) },
-            Setting(t("词频与同步", "Learned words and sync"), t("词频", "Sync"), "USB Drive 云盘 自动同步") { open(Page.SYNC) },
-            Setting(t("单手模式", "One-handed mode"), t("外观", "Appearance"), "左手 右手 键盘位置") { oneHandSettings() },
-            Setting(t("悬浮键盘", "Floating keyboard"), t("外观", "Appearance"), "浮动 移动 拖动 停靠") { open(Page.APPEARANCE) },
-            Setting(t("大屏自动分体", "Auto-split on large screens"), t("外观", "Appearance"), "平板 分屏 两边") { open(Page.APPEARANCE) },
-            Setting(t("长按候选显示来源", "Hold candidates to show their source"), t("外观", "Appearance"), "候选 词频 解释") { open(Page.APPEARANCE) },
+        fun jump(group: Group, zh: String, en: String, keywords: String) =
+            Setting(t(zh, en), groupName(group), keywords) { open(group.page, group) }
+        return typingSettings() + editingSettings() + sizeSettings() + dictionarySettings() + listOf(
+            jump(Group.EDITING, "编辑文字", "Edit text", "光标 选字 选中 移动 撤销 重做 undo redo cursor"),
+            jump(Group.TYPING, "长按候选显示来源", "Hold candidates to show their source", "词频 解释"),
+            jump(Group.SHORT, "长按空格", "Hold the spacebar", "短句 麦克风 语音 short dictation push to talk"),
+            jump(Group.RECORDING, "录音时长与停顿", "Recording length and pause", "长听写 连续 时长 结束 microphone continuous"),
+            jump(Group.RECOGNITION, "识别语言", "Speech language", "英文 中文 中英混说 language offline model"),
+            jump(Group.TERMS, "术语表", "Voice terms", "名词 热词 纠错 上下文 前文 context corrections"),
+            jump(Group.OUTPUT, "文字整理与预览", "Formatting and preview", "自动插入 数字 空格 改口 校对 原文 preview"),
+            jump(Group.LANGUAGE, "界面语言", "App language", "中文 English locale"),
+            jump(Group.USB, "词频与同步", "Learned words and sync", "USB Drive 云盘 自动同步"),
+            jump(Group.POSITION, "单手与悬浮键盘", "One-handed and floating keyboard", "左手 右手 浮动 移动 拖动 停靠 大屏 分体 平板 split"),
+            jump(Group.FEEDBACK, "按键音与振动", "Key sound and vibration", "声音 音效 震动 触感 朗读 feedback speak"),
             Setting(t("最近学习", "Recently learned"), t("词频", "Sync"), "学习 词频 清除") { showLearned() },
             Setting(t("恢复默认输入设置", "Reset input settings"), t("高级", "Advanced"), "重置 默认设置") { resetInputSettings() },
             Setting(t("诊断与自检", "Diagnostics and self-test"), t("高级", "Advanced"), "性能 日志 测试 导出") {
                 startActivity(Intent(this, DiagnosticsActivity::class.java))
             },
-            Setting(t("部署词库", "Deploy dictionary"), t("高级", "Advanced"), "更新版本") { open(Page.ADVANCED) },
+            jump(Group.MAINTENANCE, "部署词库", "Deploy dictionary", "警告 更新版本"),
             Setting(t("本地 GIF", "Saved GIFs"), t("高级", "Advanced"), "表情 动图 图片") { gifSettings() },
-            Setting(t("版本与更新", "Version and updates"), t("高级", "Advanced"), "检查更新 日志 回滚 APK 安装") { open(Page.ADVANCED) },
+            jump(Group.VERSION, "版本与更新", "Version and updates", "检查更新 日志 回滚 APK 安装"),
             Setting(t("隐私", "Privacy"), t("高级", "Advanced"), "权限 无网 学习 无痕") { privacySettings() },
         ) + listOfNotNull(
             Setting(t("离线翻译", "Offline translation"), t("高级", "Advanced"), "英译中 中译英") { startActivity(Intent(this, TranslationActivity::class.java)) }
                 .takeIf { Build.VERSION.SDK_INT >= 28 },
         ) + engineSettings() + pages.flatMap { (name, route, provider) ->
-            val managed = setOf(prefs.keyboard.vibrateOnKeyPress.key, prefs.keyboard.soundOnKeyPress.key)
+            val managed = setOf(prefs.keyboard.vibrateOnKeyPress.key, prefs.keyboard.soundOnKeyPress.key,
+                prefs.keyboard.speakOnKeyPress.key, prefs.keyboard.speakOnCommit.key)
             provider.preferenceDelegatesUi.filterNot { it.key in managed }.map { pref ->
                 Setting(getString(pref.title), name) { openNative(route, pref.key) }
             }
@@ -991,10 +1040,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             imeOptions = EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING or EditorInfo.IME_FLAG_NO_EXTRACT_UI
         }
         style.add(body, input, 10)
-        action(body, t("返回设置", "Back to settings")) {
-            searching = false
-            render()
-        }
+        action(body, t("返回设置", "Back to settings"), block = ::closeSearch)
         val results = style.column()
         style.add(body, results, 6)
         val index = settingsIndex()
@@ -1114,7 +1160,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         if (feedback.isNotBlank()) description(card, feedback)
 
-        val short = section(t("长按空格", "Hold the spacebar"))
+        val short = section(Group.SHORT)
         val spaceActions = VoiceOptions.SpaceAction.values()
         val space = VoiceOptions.spaceAction(this)
         option(short, t("长按动作", "Long-press action"), listOf(
@@ -1147,7 +1193,17 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             }
         }
 
-        val recognition = section(t("识别", "Recognition"))
+        val controls = section(Group.RECORDING)
+        pauseSetting(controls, prefs)
+        toggle(controls, t("连续听写", "Continuous dictation"), prefs.getBoolean(InlineVoice.CONTINUOUS, false)) {
+            prefs.edit().putBoolean(InlineVoice.CONTINUOUS, it).apply()
+        }
+        description(controls, t("停顿时继续录音，最多两分钟。点停止后分段识别。", "Keeps recording through pauses for up to two minutes. Tap Stop to transcribe in segments."))
+        toggle(controls, t("点麦克风直接录音", "Record when microphone is tapped"), prefs.getBoolean("start_on_tap", true)) {
+            prefs.edit().putBoolean("start_on_tap", it).apply()
+        }
+
+        val recognition = section(Group.RECOGNITION)
         val codes = listOf("auto", "zh", "en")
         option(recognition, t("识别语言", "Speech language"),
             listOf(t("中英混说（推荐）", "Mixed Chinese and English (recommended)"), t("普通话", "Mandarin"), "English"),
@@ -1165,7 +1221,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
 
         val terms = VoiceTermsDialog(this, style, prefs, ::render) { phrases().edit(suggestedText = it) }
-        val common = section(t("常用术语", "Voice terms"))
+        val common = section(Group.TERMS)
         description(common, t("人名或术语反复听错时，填入识别结果和正确写法。", "For names or terms often misheard, add the recognized text and its correct spelling."))
         action(common, t("添加术语", "Add a term")) { terms.showEditor() }
         val count = terms.count
@@ -1176,43 +1232,17 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         description(common, t("TXT 每行填写「识别写法=正确写法」。", "Use one correction per line in the form recognized=correct."))
 
-        val controls = section(t("录音", "Recording"))
-        pauseSetting(controls, prefs)
-        toggle(controls, t("连续听写", "Continuous dictation"), prefs.getBoolean(InlineVoice.CONTINUOUS, false)) {
-            prefs.edit().putBoolean(InlineVoice.CONTINUOUS, it).apply()
-        }
-        description(controls, t("停顿时继续录音，最多两分钟。点停止后分段识别。", "Keeps recording through pauses for up to two minutes. Tap Stop to transcribe in segments."))
-        toggle(controls, t("点麦克风直接录音", "Record when microphone is tapped"), prefs.getBoolean("start_on_tap", true)) {
-            prefs.edit().putBoolean("start_on_tap", it).apply()
-        }
-        toggle(controls, t("听写后自动插入", "Insert dictation automatically"), prefs.getBoolean("insert_on_stop", true)) {
-            prefs.edit().putBoolean("insert_on_stop", it).apply()
-        }
-        description(controls, t("收到术语建议或编辑框无法撤回整理时，会先预览。自动插入整理稿后可点「换回原文」。", "You can preview term suggestions and edits that cannot be undone in the current field. After automatic insertion, tap Use original text to undo formatting."))
-
-        val context = section(t("文字整理", "Text formatting"))
-        toggle(context, t("自动整理听写结果", "Automatically format dictation"), prefs.getBoolean("polish", true)) {
-            prefs.edit().putBoolean("polish", it).apply()
-        }
-        description(context, t("会清理重复口癖和明确的改口，并排齐清单。预览里可以切回原文。", "Removes repeated fillers, applies clear self-corrections and formats lists. You can switch back to the original in the preview."))
-        toggle(context, t("中英文之间留空格", "Space Chinese and English words"), prefs.getBoolean(InlineVoice.MIXED_SPACING, true)) {
-            prefs.edit().putBoolean(InlineVoice.MIXED_SPACING, it).apply()
-        }
-        toggle(context, t("数字与时间用数字显示", "Use digits for numbers and times"), prefs.getBoolean(InlineVoice.NORMALIZE_NUMBERS, false)) {
-            prefs.edit().putBoolean(InlineVoice.NORMALIZE_NUMBERS, it).apply()
-        }
-        description(context, t("开启整理后，明确的时间和金额可以写成「15:30」和「2300 元」。", "With formatting enabled, clear times and amounts can appear as 15:30 and 2,300 yuan."))
-        toggle(context, t("参考输入框里的前文", "Use nearby text for context"), prefs.getBoolean("context", true)) {
+        toggle(common, t("参考输入框里的前文", "Use nearby text for context"), prefs.getBoolean("context", true)) {
             prefs.edit().putBoolean("context", it).apply()
         }
-        description(context, t("参考光标前最多 96 个字符生成术语建议。识别和整理都在手机上完成。", "Uses up to 96 characters before the cursor for term suggestions. Recognition and formatting happen on your phone."))
-        toggle(context, t("记住我采用的术语建议", "Remember accepted term suggestions"), prefs.getBoolean(InlineVoice.REMEMBER_CORRECTIONS, true)) {
+        description(common, t("参考光标前最多 96 个字符生成术语建议。识别和整理都在手机上完成。", "Uses up to 96 characters before the cursor for term suggestions. Recognition and formatting happen on your phone."))
+        toggle(common, t("记住我采用的术语建议", "Remember accepted term suggestions"), prefs.getBoolean(InlineVoice.REMEMBER_CORRECTIONS, true)) {
             prefs.edit().putBoolean(InlineVoice.REMEMBER_CORRECTIONS, it).apply()
         }
-        description(context, t("选用一条术语建议并插入后，相同场景下会尝试直接使用。仅保存术语规则。", "Stores the correction rules you accept and tries them again in similar contexts."))
+        description(common, t("选用一条术语建议并插入后，相同场景下会尝试直接使用。仅保存术语规则。", "Stores the correction rules you accept and tries them again in similar contexts."))
         val remembered = prefs.getStringSet(InlineVoice.CORRECTIONS, emptySet()).orEmpty()
         if (remembered.isNotEmpty()) {
-            action(context, t("清除已记住的术语建议（${remembered.size} 条）", "Clear remembered suggestions (${remembered.size})")) {
+            action(common, t("清除已记住的术语建议（${remembered.size} 条）", "Clear remembered suggestions (${remembered.size})")) {
                 AlertDialog.Builder(this)
                     .setTitle(t("清除术语建议记录？", "Clear remembered term suggestions?"))
                     .setNegativeButton(t("取消", "Cancel"), null)
@@ -1223,6 +1253,21 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                     .show()
             }
         }
+        val output = section(Group.OUTPUT)
+        toggle(output, t("听写后自动插入", "Insert dictation automatically"), prefs.getBoolean("insert_on_stop", true)) {
+            prefs.edit().putBoolean("insert_on_stop", it).apply()
+        }
+        description(output, t("遇到待确认内容时先预览。自动插入整理稿后可点「换回原文」。", "Preview text that needs review. After automatic insertion, tap Use original text to undo formatting."))
+        toggle(output, t("自动整理听写结果", "Automatically format dictation"), prefs.getBoolean("polish", true)) {
+            prefs.edit().putBoolean("polish", it).apply()
+        }
+        toggle(output, t("中英文之间留空格", "Space Chinese and English words"), prefs.getBoolean(InlineVoice.MIXED_SPACING, true)) {
+            prefs.edit().putBoolean(InlineVoice.MIXED_SPACING, it).apply()
+        }
+        toggle(output, t("数字与时间用数字显示", "Use digits for numbers and times"), prefs.getBoolean(InlineVoice.NORMALIZE_NUMBERS, false)) {
+            prefs.edit().putBoolean(InlineVoice.NORMALIZE_NUMBERS, it).apply()
+        }
+        description(output, t("开启整理后，明确的时间和金额可以写成「15:30」和「2300 元」。", "With formatting enabled, clear times and amounts can appear as 15:30 and 2,300 yuan."))
     }
 
     private fun option(parent: LinearLayout, title: String, choices: List<String>, current: Int, select: (Int) -> Unit) {
@@ -1265,7 +1310,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun syncPage() {
-        val card = section(t("USB 词频交换", "Sync learned words over USB"))
+        val card = section(Group.USB)
         val folder = LearningSync.usbFolderName(this)
         if (folder == null) {
             val folderName = if (packageName.endsWith(".qa")) "SuishenInputExchangeQA" else "SuishenInputExchange"
@@ -1279,6 +1324,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         toggle(card, t("自动检查 USB 交换目录", "Check USB folder automatically"), LearningSync.usbAutomatic(this)) { LearningSync.setUsbAutomatic(this, it) }
         description(card, t("授权后，安卓大约每 15 分钟安排一次检查，输入期间会推迟。也可以随时手动交换。", "Android schedules checks about every 15 minutes and defers them while you type. You can also sync manually."))
 
+        settingGrid(section(Group.DICTIONARY), dictionarySettings())
         val files = section(t("词频管理", "Manage learned words"))
         action(files, t("合并规则", "Merge rule") + " · " + LearningSync.strategy(this).label(this)) { mergeRule() }.isEnabled = !busy
         action(files, t("最近 7 天新学词", "Words learned in the past 7 days")) { showLearned() }.isEnabled = !busy && !PrivacyControls.enabled
@@ -1405,6 +1451,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         style.add(body, card, 12)
         heading(card, title, 18)
     }
+
+    private fun section(group: Group) = section(groupName(group)).also { groups[group] = it }
 
     private fun description(parent: LinearLayout, text: String): TextView =
         style.label(text, 15, style.muted, false).also { style.add(parent, it, 5) }

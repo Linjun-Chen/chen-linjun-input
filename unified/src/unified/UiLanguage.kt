@@ -7,6 +7,7 @@ import android.content.res.Configuration
 import android.os.Build
 import android.os.LocaleList
 import androidx.activity.ComponentActivity
+import java.util.Locale
 
 internal object UiLanguage {
     private const val PREFERENCES = "unified_ui"
@@ -31,18 +32,23 @@ internal object UiLanguage {
 
     @JvmStatic
     fun contextFor(context: Context): Context {
-        if (Build.VERSION.SDK_INT >= 33) return context
         val selected = selection(context)
         if (selected.isEmpty()) return context
         val locales = LocaleList.forLanguageTags(selected)
         val current = context.resources.configuration
-        if (locales == current.locales) return context
+        if (locales[0] == current.locales[0]) return context
         return context.createConfigurationContext(Configuration(current).apply { setLocales(locales) })
+    }
+
+    fun usesChinese(context: Context): Boolean {
+        val tag = selection(context).substringBefore(',')
+        val locale = if (tag.isEmpty()) context.resources.configuration.locales[0] else Locale.forLanguageTag(tag)
+        return locale?.language == "zh"
     }
 
     @JvmStatic
     fun text(context: Context, chinese: String, english: String): String =
-        if (contextFor(context).resources.configuration.locales[0]?.language == "zh") chinese else english
+        if (usesChinese(context)) chinese else english
 }
 
 abstract class LocalizedActivity : ComponentActivity() {

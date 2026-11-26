@@ -96,8 +96,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10018"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.18"'),
+        ("versionCode = 20261101", "versionCode = 10019"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.19"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -275,8 +275,10 @@ def apply_overlay(source, output):
         ("            label.text = if (useLocalImage || style.isEmpty()) actionLabel else style\n", '''            val caption = if (useLocalImage || style.isEmpty()) actionLabel else style
             label.text = when (caption) {
                 "工具" -> UiLanguage.text(context, caption, "Tools")
+                "编辑" -> UiLanguage.text(context, caption, "Edit")
                 "剪贴板" -> UiLanguage.text(context, caption, "Clipboard")
                 "表情" -> UiLanguage.text(context, caption, "Emoji")
+                "返回" -> UiLanguage.text(context, caption, "Back")
                 else -> caption
             }
 '''),
@@ -335,7 +337,8 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "ime/core/TrimeInputMethodService.kt", [
         ("import android.annotation.SuppressLint\n",
-         "import android.annotation.SuppressLint\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+         "import android.annotation.SuppressLint\nimport com.osfans.trime.unified.ImeDiagnostics\n"
+         "import com.osfans.trime.unified.UiLanguage\n"),
         ("        prefs.keyboard.expandKeypressArea,",
          "        prefs.keyboard.expandKeypressArea,\n        prefs.keyboard.heightScale,\n        prefs.keyboard.candidateFontScale,"),
         ('''        // ensure theme and color managers are initialized after rime is ready
@@ -379,6 +382,8 @@ def apply_overlay(source, output):
          "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
          "    private var keyboardPreinflated = false\n"
          "    private var consumedVoiceBack = false\n\n"
+         "    internal var chineseInterface = false\n"
+         "        private set\n\n"
          "    fun openUnifiedVoice() {\n"
          "        val keyboard = inputView ?: return\n"
          "        if (inlineVoice.open(keyboard, keyboard.keyboardView.height)) postRimeJob { commitComposition() }\n"
@@ -392,7 +397,8 @@ def apply_overlay(source, output):
          "    fun releaseSpaceVoice(canceled: Boolean) = inlineVoice.releaseSpace(canceled)\n\n"
          "    private fun replaceInputView(scope: ThemeScope): InputView {\n"
          "        keyboardPreinflated = false\n"
-         "        inlineVoice.close()"),
+         "        inlineVoice.close()\n"
+         "        chineseInterface = UiLanguage.usesChinese(this)"),
         ("    override fun onDestroy() {",
          '    override fun onDestroy() {\n        ImeDiagnostics.hide("focus_lost")\n        inlineVoice.dispose()'),
         ("    override fun onUpdateSelection(\n", '''    override fun onTrimMemory(level: Int) {
@@ -423,7 +429,12 @@ def apply_overlay(source, output):
          '        ImeDiagnostics.startView(attribute, restarting, keyboardPreinflated)\n'
          '        Timber.d("onStartInputView: restarting=$restarting")'),
         ("            inputView?.startInput(attribute, restarting)\n",
-         "            inputView?.startInput(attribute, restarting)\n            watchDiagnosticFrame()\n"),
+         '''            if (inputView != null && chineseInterface != UiLanguage.usesChinese(this)) {
+                themeScope?.let { replaceInputViews(it) }
+            }
+            inputView?.startInput(attribute, restarting)
+            watchDiagnosticFrame()
+'''),
         ("    override fun onFinishInputView(finishingInput: Boolean) {",
          '''    private fun watchDiagnosticFrame() {
         if (ImeDiagnostics.enabled) {
@@ -505,6 +516,7 @@ def apply_overlay(source, output):
          '''                    "unified_tools" -> windowManager.attachWindow(com.osfans.trime.unified.KeyboardToolsWindow(di))
                     "unified_language" -> toggleUnifiedLanguage()
                     "unified_symbols" -> showQuickSymbols()
+                    "unified_edit" -> windowManager.attachWindow(com.osfans.trime.unified.QuickEditWindow(di))
                     "menu_keyboard" -> windowManager.attachWindow(SwitchOptionWindow(di))'''),
         ("            private fun handleLiquidKeyboard(arg: String) {", '''            private fun showQuickSymbols() {
                 windowManager.attachWindow(com.osfans.trime.unified.QuickSymbolsWindow(di) {
@@ -860,20 +872,21 @@ def apply_keyboard_access(source, output):
         ('''            if (it == "enter_labels") keyboardView.labelEnter else it
 ''', '''            when (it) {
                 "enter_labels" -> keyboardView.labelEnter
-                "中/英" -> UiLanguage.text(context, it, "ZH/EN")
-                "退格" -> UiLanguage.text(context, it, "⌫")
+                "中/英" -> if (service.chineseInterface) it else "ZH/EN"
+                "退格" -> if (service.chineseInterface) it else "⌫"
                 else -> it
             }
 '''),
-        ("        val symbol = key.symbolLabel\n", '''        val symbol = when (val caption = key.symbolLabel) {
-            "中文" -> UiLanguage.text(context, caption, "ZH")
-            "英文" -> UiLanguage.text(context, caption, "EN")
-            "符号" -> UiLanguage.text(context, caption, "Sym")
-            "剪切" -> UiLanguage.text(context, caption, "Cut")
-            "复制" -> UiLanguage.text(context, caption, "Copy")
-            "粘贴" -> UiLanguage.text(context, caption, "Paste")
-            "全选" -> UiLanguage.text(context, caption, "All")
-            "菜单" -> UiLanguage.text(context, caption, "Menu")
+        ("        val symbol = key.symbolLabel\n", '''        val symbol = if (service.chineseInterface) key.symbolLabel else when (val caption = key.symbolLabel) {
+            "中文" -> "ZH"
+            "英文" -> "EN"
+            "符号" -> "Sym"
+            "剪切" -> "Cut"
+            "复制" -> "Copy"
+            "粘贴" -> "Paste"
+            "剪贴" -> "Clips"
+            "全选" -> "All"
+            "菜单" -> "Menu"
             else -> caption
         }
 '''),

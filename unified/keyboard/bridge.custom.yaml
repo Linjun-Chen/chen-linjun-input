@@ -12,6 +12,9 @@ patch:
       - action: clipboard_window
         size: [65, -1]
         foreground: {style: 剪贴板, font_size: 14, padding: 5}
+      - action: unified_edit
+        size: [52, -1]
+        foreground: {style: 编辑, font_size: 14, padding: 5}
       - action: liquid_keyboard_emoji
         size: [52, -1]
         foreground: {style: 表情, font_size: 14, padding: 5}
@@ -19,6 +22,7 @@ patch:
   preset_keys/unified_tools: {label: 工具, send: FUNCTION, command: unified_tools}
   preset_keys/unified_language: {label: 中/英, send: FUNCTION, command: unified_language}
   preset_keys/unified_symbols: {label: 符号, send: FUNCTION, command: unified_symbols}
+  preset_keys/unified_edit: {label: 编辑, send: FUNCTION, command: unified_edit}
   preset_keys/liquid_keyboard_emoji: {label: 表情, send: FUNCTION, command: liquid_keyboard, option: 表情}
   preset_keys/liquid_keyboard_tabs: {label: 分类, send: FUNCTION, command: liquid_keyboard, option: 分类}
   liquid_keyboard/emoji/name: 表情

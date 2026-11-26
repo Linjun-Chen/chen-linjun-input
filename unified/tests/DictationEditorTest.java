@@ -114,6 +114,21 @@ public final class DictationEditorTest {
             DictationEditor.draft("请带 alpha 过来。", null, "alpha=$PD", true).formatted);
         same("personal alias does not match a domain", "到alpha.dev查看。",
             DictationEditor.draft("到alpha.dev查看。", null, "alpha=Alpha", true).formatted);
+        String alias = "power point=PowerPoint";
+        same("personal alias tolerates case and word spacing", "请把 PowerPoint 发给我。",
+            DictationEditor.draft("请把 Power   POINT 发给我。", null, alias, true).formatted);
+        same("personal alias counts credit the saved spelling", "{power point=2}",
+            DictationEditor.termMatches("Power   POINT and power point", alias).toString());
+        same("longest matching personal alias wins", "找 RepoIssue。",
+            DictationEditor.draft("找 REPO   ISSUE。", null, "repo=仓库\nrepo issue=RepoIssue", true).formatted);
+        String ambiguous = "pilot=甲\nPILOT=乙";
+        same("conflicting aliases keep their exact matches", "甲、乙和Pilot。",
+            DictationEditor.draft("pilot、PILOT和Pilot。", null, ambiguous, true).formatted);
+        String protectedTerms = "账号ALPHA+alerts@example.com，代码alpha_name，留着alpha's字样。";
+        same("personal aliases preserve email addresses, identifiers and contractions", protectedTerms,
+            DictationEditor.draft(protectedTerms, null, "alpha=Alpha", true).formatted);
+        same("personal aliases preserve URL paths and query values", "到https://beta.test/ALPHA?tag=ALPHA&next=x查看。",
+            DictationEditor.draft("到https://beta.test/ALPHA?tag=ALPHA&next=x查看。", null, "alpha=Alpha", true).formatted);
         same("original after local edits", "嗯，找一下卫子琪。",
             DictationEditor.draft("嗯，找一下卫子琪。", null, "卫子琪=魏子琪", true).raw);
         same("polish disabled", "呃，预算是3000元，不对，是3500元。",
