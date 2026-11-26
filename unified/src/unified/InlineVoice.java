@@ -21,6 +21,7 @@ import android.view.View;
 import android.view.ViewGroup;
 import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
+import android.view.inputmethod.SurroundingText;
 import android.widget.FrameLayout;
 import java.io.IOException;
 import java.util.ArrayList;
@@ -30,12 +31,14 @@ import java.util.List;
 import java.util.Set;
 import java.util.concurrent.ExecutorService;
 import java.util.concurrent.Executors;
+import local.rime.ui.UiStyle;
 
 /** Owns voice UI and an utterance within the current Trime input window. */
 public final class InlineVoice {
     static final String REMEMBER_CORRECTIONS = "remember_corrections";
     static final String CORRECTIONS = "accepted_term_corrections";
     static final String CONTINUOUS = "continuous";
+    static final String NORMALIZE_NUMBERS = "normalize_numbers";
     static final int SEGMENT_SECONDS = 60;
     static final int CONTINUOUS_SECONDS = 120;
 
@@ -77,6 +80,7 @@ public final class InlineVoice {
     private boolean autoStop;
     private boolean continuous;
     private boolean considerUsage;
+    private boolean tidyOnStop;
     private String termRules = "";
     private ImeDiagnostics.Action diagnosticTake;
     private State state = State.READY;
@@ -93,6 +97,10 @@ public final class InlineVoice {
     private int playbackToken;
     private long deadline;
     private final Runnable countdown = this::updateCountdown;
+    private View undoButton;
+    private int undoCursor = -1;
+    private volatile long editorSelectionVersion;
+    private final Runnable dismissUndo = this::clearUndo;
 
     public InlineVoice(InputMethodService service) {
         this.service = service;
@@ -101,6 +109,7 @@ public final class InlineVoice {
 
     public boolean open(View keyboardView, int visibleKeyboardHeight) {
         if (panel != null) return false;
+        clearUndo();
         if (!(keyboardView.getParent() instanceof FrameLayout)) return false;
         FrameLayout inputArea = (FrameLayout) keyboardView.getParent();
         keyboard = keyboardView;
@@ -127,7 +136,10 @@ public final class InlineVoice {
 
     public View currentPanel() { return panel; }
 
+    public void trimIdleModel() { runtime.trimIdle(); }
+
     public void close() {
+        clearUndo();
         if (panel == null) return;
         clearDraft();
         if (attached) {
@@ -202,14 +214,17 @@ public final class InlineVoice {
         boolean practice = service.getPackageName().equals(editor.packageName);
         boolean useContext = (personal || practice && !PrivacyControls.INSTANCE.getEnabled())
             && preferences.getBoolean("context", true);
-        boolean tidy = prose && preferences.getBoolean("polish", false);
+        boolean tidy = prose && preferences.getBoolean("polish", true);
+        boolean normalize = prose && preferences.getBoolean(NORMALIZE_NUMBERS, false);
+        boolean autoInsert = prose && preferences.getBoolean("insert_on_stop", true);
         String terms = prose && (personal || practice) ? preferences.getString("terms", "") : "";
-        Set<String> remembered = personal && preferences.getBoolean(REMEMBER_CORRECTIONS, false)
+        Set<String> remembered = personal && preferences.getBoolean(REMEMBER_CORRECTIONS, true)
             ? new HashSet<>(preferences.getStringSet(CORRECTIONS, Collections.emptySet())) : Collections.emptySet();
         CharSequence initial = useContext && Build.VERSION.SDK_INT >= 30 ? editor.getInitialTextBeforeCursor(96, 0) : null;
         String fallback = initial == null ? "" : initial.toString();
         InputConnection connection = editorConnection;
         clearDraft();
+        tidyOnStop = tidy;
         continuous = preferences.getBoolean(CONTINUOUS, false);
         int maxSeconds = continuous ? CONTINUOUS_SECONDS : SEGMENT_SECONDS;
         int pauseMillis = continuous ? 0 : EndMode.read(preferences).pauseMillis;
@@ -223,13 +238,13 @@ public final class InlineVoice {
         long requested = SystemClock.elapsedRealtime();
         show(State.STARTING, "");
         boolean keepListening = continuous;
-        recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy,
-            pauseMillis, requested, maxSeconds, keepListening));
+        recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy, normalize,
+            autoInsert, pauseMillis, requested, maxSeconds, keepListening));
     }
 
     private void record(VoiceCapture take, InputConnection connection, boolean useContext, String fallback,
-            boolean prose, String terms, Set<String> remembered, boolean tidy, int pauseMillis, long requested,
-            int maxSeconds, boolean keepListening) {
+            boolean prose, String terms, Set<String> remembered, boolean tidy, boolean normalize, boolean autoInsert,
+            int pauseMillis, long requested, int maxSeconds, boolean keepListening) {
         try {
             float[] samples = take.record(() -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
@@ -245,7 +260,7 @@ public final class InlineVoice {
             }), maxSeconds, pauseMillis);
             if (take.cancel) return;
             if (samples.length == 0) {
-                finish(take, null, "", null, -1, null, "没有听清");
+                finish(take, null, "", null, -1, null, "没有听清", -1, -1);
                 return;
             }
             main.post(() -> { if (capture == take) show(State.DECODING, ""); });
@@ -255,18 +270,22 @@ public final class InlineVoice {
                 @Override public void decoded(String text, VoicePhraseHints.Suggestion hint, long firstMs) {
                     if (!prose) hint = null;
                     DictationEditor.Draft result = text.isEmpty() ? null
-                        : DictationEditor.draft(text, hint, terms, tidy, remembered);
+                        : DictationEditor.draft(text, hint, terms, tidy, normalize, remembered);
                     String example = hint != null && result != null && result.suggested != null ? hint.example : "";
                     String alternate = !tidy && prose && result != null
-                        ? DictationEditor.draft(text, hint, terms, true, remembered).formatted : null;
-                    finish(take, result, example, alternate, firstMs, samples, "没有听清");
+                        ? DictationEditor.draft(text, hint, terms, true, normalize, remembered).formatted : null;
+                    long version = editorSelectionVersion;
+                    int cursor = !take.cancel && autoInsert && result != null && result.suggested == null
+                        && result.formatted.length() <= 4096 && !result.raw.equals(result.formatted)
+                        ? restorableCursor(connection, "") : -1;
+                    finish(take, result, example, alternate, firstMs, samples, "没有听清", cursor, version);
                 }
 
-                @Override public void failed() { finish(take, null, "", null, -1, null, "识别中断，请重试"); }
+                @Override public void failed() { finish(take, null, "", null, -1, null, "识别中断，请重试", -1, -1); }
             });
         } catch (IOException | RuntimeException | LinkageError error) {
             Log.e(VoiceRuntime.TAG, "Recording failed: " + error.getClass().getSimpleName());
-            finish(take, null, "", null, -1, null, "录音中断，请重试");
+            finish(take, null, "", null, -1, null, "录音中断，请重试", -1, -1);
         }
     }
 
@@ -278,7 +297,7 @@ public final class InlineVoice {
     }
 
     private void finish(VoiceCapture take, DictationEditor.Draft result, String example, String alternate,
-            long first, float[] samples, String error) {
+            long first, float[] samples, String error, int confirmedCursor, long selectionVersion) {
         main.post(() -> {
             if (capture != take || panel == null) return;
             capture = null;
@@ -288,18 +307,21 @@ public final class InlineVoice {
             firstMs = first;
             finishAt = take.endedAt;
             responseMs = SystemClock.elapsedRealtime() - finishAt;
-            if (result == null) {
-                show(State.RETRY, error);
+            if (result == null || result.formatted.isEmpty()) {
+                show(State.RETRY, result == null ? error : "没有可插入的内容");
                 return;
             }
             EditorInfo editor = service.getCurrentInputEditorInfo();
             ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
             if (considerUsage && !PrivacyControls.INSTANCE.getEnabled()) VoiceTermHistory.suggestion(preferences, example);
             recording = !PrivacyControls.INSTANCE.getEnabled() ? samples : null;
-            if (result.suggested == null && editor != null && proseEditor(editor)
-                && preferences.getBoolean("insert_on_stop", true)) {
+            boolean wantsAutoInsert = result.suggested == null && editor != null && proseEditor(editor)
+                && preferences.getBoolean("insert_on_stop", true);
+            boolean unchanged = result.raw.equals(result.formatted);
+            int cursor = selectionVersion == editorSelectionVersion ? confirmedCursor : -1;
+            if (wantsAutoInsert && (unchanged || cursor >= 0)) {
                 state = State.REVIEW;
-                insert();
+                insert(cursor);
             } else {
                 show(State.REVIEW, "");
                 if (!PrivacyControls.INSTANCE.getEnabled()) {
@@ -336,7 +358,9 @@ public final class InlineVoice {
         }
     }
 
-    private void insert() {
+    private void insert() { insert(-1); }
+
+    private void insert(int reversesFrom) {
         InputConnection connection = service.getCurrentInputConnection();
         if (panel == null || state != State.REVIEW || draft == null || connection != editorConnection || privateEditor()) return;
         String selected = selectedDraft();
@@ -358,13 +382,64 @@ public final class InlineVoice {
             Set<String> accepted = new HashSet<>(preferences.getStringSet(CORRECTIONS, Collections.emptySet()));
             if (accepted.add(draft.rememberableRule)) preferences.edit().putStringSet(CORRECTIONS, accepted).apply();
         }
+        FrameLayout host = panel.getParent() instanceof FrameLayout ? (FrameLayout) panel.getParent() : null;
+        String source = draft.raw;
         close();
+        if (reversesFrom >= 0 && host != null) showUndo(host, connection, reversesFrom, selected, source);
+    }
+
+    private int restorableCursor(InputConnection connection, String suffix) {
+        // Android 14 can replace the confirmed range in a single editor operation.
+        if (Build.VERSION.SDK_INT < 34 || connection == null || suffix.length() > 4096) return -1;
+        try {
+            SurroundingText around = connection.getSurroundingText(suffix.length(), 0, 0);
+            if (around == null || around.getOffset() < 0 || around.getSelectionStart() != around.getSelectionEnd()
+                || around.getSelectionStart() < suffix.length()) return -1;
+            int cursor = around.getSelectionStart();
+            if (!suffix.contentEquals(around.getText().subSequence(cursor - suffix.length(), cursor))) return -1;
+            return around.getOffset() + cursor;
+        } catch (RuntimeException unavailable) {
+            return -1;
+        }
+    }
+
+    private void showUndo(FrameLayout host, InputConnection connection, int from, String inserted, String raw) {
+        undoCursor = from + inserted.length();
+        UiStyle style = new UiStyle(service);
+        undoButton = style.button("换回原文", true, () -> {
+            int expected = undoCursor;
+            clearUndo();
+            if (service.getCurrentInputConnection() != connection || restorableCursor(connection, inserted) != expected) return;
+            if (Build.VERSION.SDK_INT >= 34 && connection.replaceText(from, expected, raw, 1, null)) {
+                ImeDiagnostics.voiceRawRestored();
+            }
+        });
+        FrameLayout.LayoutParams layout = new FrameLayout.LayoutParams(FrameLayout.LayoutParams.WRAP_CONTENT,
+            FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.CENTER_HORIZONTAL);
+        host.addView(undoButton, layout);
+        undoButton.setElevation(style.dp(8));
+        undoButton.announceForAccessibility("已插入整理稿，可换回原文");
+        main.postDelayed(dismissUndo, 8000);
+    }
+
+    public void selectionChanged(int start, int end, int composingStart) {
+        editorSelectionVersion++;
+        if (undoButton != null && (undoCursor != start || undoCursor != end || composingStart >= 0)) clearUndo();
+    }
+
+    private void clearUndo() {
+        main.removeCallbacks(dismissUndo);
+        if (undoButton != null && undoButton.getParent() instanceof ViewGroup) {
+            ((ViewGroup) undoButton.getParent()).removeView(undoButton);
+        }
+        undoButton = null;
+        undoCursor = -1;
     }
 
     private boolean willRememberCorrection() {
         EditorInfo editor = service.getCurrentInputEditorInfo();
         return revision == Revision.SUGGESTED && draft != null && draft.rememberableRule != null
-            && editor != null && personalEditor(editor) && preferences.getBoolean(REMEMBER_CORRECTIONS, false);
+            && editor != null && personalEditor(editor) && preferences.getBoolean(REMEMBER_CORRECTIONS, true);
     }
 
     private void review(String problem) {
@@ -373,10 +448,10 @@ public final class InlineVoice {
         addRevision(options, labels, Revision.RAW, "原文");
         addRevision(options, labels, Revision.SUGGESTED, "术语建议");
         if (revision == Revision.FORMATTED) {
-            addRevision(options, labels, Revision.FORMATTED, "已用术语");
+            addRevision(options, labels, Revision.FORMATTED, tidyOnStop ? "整理" : "已用术语");
         }
-        addRevision(options, labels, Revision.POLISHED, "整理稿");
-        addRevision(options, labels, Revision.FORMATTED, "已用术语");
+        addRevision(options, labels, Revision.POLISHED, "整理");
+        addRevision(options, labels, Revision.FORMATTED, tidyOnStop ? "整理" : "已用术语");
         int selected = options.indexOf(revision);
         if (selected < 0) {
             String draftText = selectedDraft();
@@ -396,7 +471,8 @@ public final class InlineVoice {
 
     private void addRevision(List<Revision> options, List<String> labels, Revision option, String label) {
         String value = textFor(option);
-        if (options.size() == 3 || value == null || options.stream().anyMatch(existing -> value.equals(textFor(existing)))) return;
+        if (options.size() == 3 || value == null || value.isEmpty()
+            || options.stream().anyMatch(existing -> value.equals(textFor(existing)))) return;
         options.add(option);
         labels.add(label);
     }

@@ -1,5 +1,7 @@
 package com.osfans.trime.unified
 
+import java.util.Locale
+
 import android.app.AlertDialog
 import android.content.Intent
 import android.os.Build
@@ -71,7 +73,12 @@ class DiagnosticsActivity : ComponentActivity() {
 
         val replay = style.card(body, "回放 30 句")
         metrics = note(replay, "正在读取结果…")
-        button(replay, "跑一次自检", primary = true) { startActivity(Intent(this, ImeSelfTestActivity::class.java)) }
+        button(replay, "跑一次自检", primary = true) {
+            startActivity(Intent(this, ImeSelfTestActivity::class.java).apply {
+                putExtra("config_stale", InputOptions.dirty(this@DiagnosticsActivity))
+                InputOptions.grammarDeployed()?.let { putExtra("grammar_enabled", it) }
+            })
+        }
 
         val live = style.card(body, "键盘记录")
         captureSwitch = toggle(live, "记录本机输入指标") { checked ->
@@ -307,7 +314,11 @@ class ImeSelfTestActivity : ComponentActivity() {
         }
         val job = lifecycleScope.launch {
             try {
-                val output = ImeSelfTest.run(this@ImeSelfTestActivity) { update ->
+                val profile = ImeSelfTest.Profile(
+                    intent.takeIf { it.hasExtra("grammar_enabled") }?.getBooleanExtra("grammar_enabled", false),
+                    intent.getBooleanExtra("config_stale", false),
+                )
+                val output = ImeSelfTest.run(this@ImeSelfTestActivity, profile) { update ->
                     progress(update)
                     if (update.phase == ImeSelfTest.Phase.REPORT) {
                         bar.progress = bar.max
@@ -383,6 +394,21 @@ private fun replaySummary(report: JSONObject): String {
         report.optJSONObject("holdout")?.let {
             append("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选")
             append(" · ${it.getInt("top_seven_count")}/${it.getInt("cases")} 进前七\n")
+        }
+        if (report.has("p95_ms")) {
+            val p95 = report.getDouble("p95_ms").roundToInt()
+            val firstKey = String.format(Locale.ROOT, "%.2f", report.getDouble("first_key_p95_ms"))
+            append("整段 P95 $p95 ms · 首键引擎 P95 $firstKey ms\n")
+            append(if (report.optBoolean("grammar_enabled")) "自检万象组句已启用\n" else "自检万象组句未启用\n")
+            if (report.optBoolean("config_stale")) append("有待部署的配置，本次沿用已部署的语法设置。\n")
+        }
+        report.optJSONObject("voice")?.let {
+            val pass = it.getInt("text_pass")
+            val total = it.getInt("text_total")
+            val facts = it.getInt("facts_pass")
+            val factsTotal = it.getInt("facts_total")
+            val audio = it.getInt("requires_audio")
+            append("听写整理 $pass/$total · 事实校验 $facts/$factsTotal · $audio 条需录音验证\n")
         }
         append(latency).append('\n').append(report.getString("build"))
     }

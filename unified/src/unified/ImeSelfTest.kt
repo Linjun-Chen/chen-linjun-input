@@ -31,6 +31,7 @@ internal object ImeSelfTest {
     private val mutex = Mutex()
 
     data class Result(val name: String, val report: JSONObject)
+    data class Profile(val grammar: Boolean?, val stale: Boolean)
 
     enum class Phase { COPY, DEPLOY, REPLAY, REPORT }
 
@@ -38,7 +39,7 @@ internal object ImeSelfTest {
 
     class ReplayFailure(val description: String) : IllegalStateException(description)
 
-    suspend fun run(context: Context, onProgress: (Progress) -> Unit): Result = withContext(Dispatchers.IO) {
+    suspend fun run(context: Context, profile: Profile, onProgress: (Progress) -> Unit): Result = withContext(Dispatchers.IO) {
         require(ImeDiagnostics.isReplayProcess(context)) { "Incorrect replay process" }
         fun show(progress: Progress) {
             launch(Dispatchers.Main.immediate) { onProgress(progress) }
@@ -51,7 +52,17 @@ internal object ImeSelfTest {
             val root = Files.createTempDirectory(cache.toPath(), WORK_PREFIX).toFile()
             try {
                 val bundle = copyProfile(context.assets, root, ::show)
-                val report = measure(context.assets, root, bundle, ::show)
+                val override = root.resolve("rime").resolve(InputOptions.GRAMMAR_FILE)
+                val usesGrammar = override.isFile && profile.grammar != false
+                val profileDigest = if (override.isFile && !usesGrammar) {
+                    val text = InputOptions.grammarText(false)
+                    override.writeText(text)
+                    digest(("$bundle\n" + text).toByteArray(Charsets.UTF_8))
+                } else bundle
+                val report = measure(context.assets, root, profileDigest, ::show)
+                    .put("bundled_profile_sha256", bundle).put("config_stale", profile.stale)
+                    .put("grammar_enabled", usesGrammar)
+                    .put("voice", measureVoice(context.assets))
                 // The activity closes its cancellation action before publishing the report.
                 withContext(Dispatchers.Main.immediate) { onProgress(Progress(Phase.REPORT)) }
                 val files = DiagnosticFiles(context)
@@ -62,6 +73,30 @@ internal object ImeSelfTest {
                 root.deleteRecursively()
             }
         }
+    }
+
+    private fun digest(data: ByteArray) = MessageDigest.getInstance("SHA-256").digest(data).joinToString("") {
+        "%02x".format(it.toInt() and 0xff)
+    }
+
+    private fun measureVoice(assets: AssetManager): JSONObject {
+        val raw = assets.open("voice-v1.tsv").use { it.readBytes() }
+        val results = raw.inputStream().bufferedReader().use { VoiceRegression.run(it) }
+        val text = results.filterNot { it.audio }
+        val facts = text.filter { it.category == "facts" }
+        val samples = results.map {
+            val status = if (it.audio) "requires_audio" else if (it.passed()) "pass" else "fail"
+            JSONObject().put("id", it.id).put("category", it.category).put("status", status)
+                .put("expected", it.expected).apply {
+                    if (!it.audio) put("got", it.result).put("latency_ms", it.milliseconds)
+                }
+        }
+        return JSONObject().put("corpus", "voice-v1").put("corpus_sha256", digest(raw))
+            .put("cases", results.size).put("text_pass", text.count { it.passed() }).put("text_total", text.size)
+            .put("facts_pass", facts.count { it.passed() }).put("facts_total", facts.size)
+            .put("requires_audio", results.size - text.size)
+            .put("text_p95_ms", percentile(text.map { it.milliseconds }.sorted(), .95))
+            .put("samples", JSONArray(samples))
     }
 
     private suspend fun copyProfile(
@@ -134,7 +169,7 @@ internal object ImeSelfTest {
             val holdout = measureCorpus(assets, "ime-holdout.tsv", 20, "zh-holdout-v1") { completed ->
                 show(Progress(Phase.REPLAY, 30 + completed, 50))
             }
-            return baseline.put("v", 2).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA)
+            return baseline.put("v", 3).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA)
                 .put("profile_sha256", bundle).put("rank_limit", LIMIT).put("holdout", holdout)
         } finally {
             Rime.unregisterRimeMessageHandler(handler)
@@ -150,9 +185,7 @@ internal object ImeSelfTest {
         show: (Long) -> Unit,
     ): JSONObject {
             val corpus = assets.open(filename).use { it.readBytes() }
-            val corpusDigest = MessageDigest.getInstance("SHA-256").digest(corpus).joinToString("") {
-                "%02x".format(it.toInt() and 0xff)
-            }
+            val corpusDigest = digest(corpus)
             val cases = corpus.toString(Charsets.UTF_8).lineSequence()
                 .filter { it.isNotBlank() && !it.startsWith('#') }.map { it.split('\t') }.toList()
             if (cases.size != size || cases.any { fields ->
@@ -164,6 +197,7 @@ internal object ImeSelfTest {
             val failures = JSONArray()
             val samples = JSONArray()
             val durations = ArrayList<Double>(cases.size - 1)
+            val firstKeys = ArrayList<Double>(cases.size - 1)
             var hits = 0
             var topSeven = 0
             for ((caseIndex, fields) in cases.withIndex()) {
@@ -171,19 +205,26 @@ internal object ImeSelfTest {
                 val warm = replay(input)
                 val index = warm.candidates.indexOf(expected)
                 val measured = DoubleArray(TIMED_RUNS)
+                val measuredFirst = DoubleArray(TIMED_RUNS)
                 var consistent = true
                 repeat(TIMED_RUNS) { run ->
                     coroutineContext.ensureActive()
                     val sample = replay(input)
                     measured[run] = sample.elapsedMs
+                    measuredFirst[run] = sample.firstKeyMs
                     consistent = consistent && warm.candidates == sample.candidates
                 }
                 val ms = measured.sorted()[TIMED_RUNS / 2]
-                if (caseIndex > 0) durations.add(ms)
+                val first = measuredFirst.sorted()[TIMED_RUNS / 2]
+                if (caseIndex > 0) {
+                    durations.add(ms)
+                    firstKeys.add(first)
+                }
                 val sample = JSONObject().put("category", category).put("input", input).put("expect", expected)
                     .put("got", warm.candidates.firstOrNull().orEmpty())
                     .put("rank", if (index < 0) JSONObject.NULL else index + 1)
                     .put("latency_ms", ms)
+                    .put("first_key_ms", first)
                     .put("timed_runs_ms", JSONArray(measured.toList()))
                     .put("ranking_consistent", consistent)
                 samples.put(sample)
@@ -204,19 +245,24 @@ internal object ImeSelfTest {
                 .put("top_seven_count", topSeven)
                 .put("timing", timing)
                 .put("avg_latency_ms", mean).put("p50_ms", ranked[ranked.size / 2])
-                .put("p90_ms", ranked[ceil(ranked.size * 0.9).toInt() - 1]).put("stddev_ms", stddev)
+                .put("p90_ms", percentile(ranked, .9)).put("p95_ms", percentile(ranked, .95))
+                .put("first_key_p95_ms", percentile(firstKeys.sorted(), .95)).put("stddev_ms", stddev)
                 .put("failures", failures).put("samples", samples)
     }
 
-    private data class Replay(val candidates: List<String>, val elapsedMs: Double)
+    private fun percentile(sorted: List<Double>, p: Double) = sorted[ceil(sorted.size * p).toInt() - 1]
+
+    private data class Replay(val candidates: List<String>, val elapsedMs: Double, val firstKeyMs: Double)
 
     private fun replay(input: String): Replay {
         Rime.clearRimeComposition()
         Rime.getRimeCommit()
         val start = SystemClock.elapsedRealtimeNanos()
-        for (key in input) Rime.processRimeKey(key.code, 0)
+        Rime.processRimeKey(input[0].code, 0)
+        val first = (SystemClock.elapsedRealtimeNanos() - start) / 1_000_000.0
+        for (index in 1 until input.length) Rime.processRimeKey(input[index].code, 0)
         val candidates = Rime.getRimeCandidates(0, LIMIT)
         val ms = (SystemClock.elapsedRealtimeNanos() - start) / 1_000_000.0
-        return Replay(candidates.map { it.text }, ms)
+        return Replay(candidates.map { it.text }, ms, first)
     }
 }

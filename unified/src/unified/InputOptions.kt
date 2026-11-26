@@ -19,6 +19,8 @@ internal object InputOptions {
     }
 
     private const val FILE = "unified_input_options"
+    const val GRAMMAR_MODEL = "wanxiang-lts-zh-hans"
+    const val GRAMMAR_FILE = "suishen_grammar.custom.yaml"
     private fun prefs(context: Context) = context.getSharedPreferences(FILE, Context.MODE_PRIVATE)
     fun hand(context: Context) = Hand.entries.firstOrNull { it.name == prefs(context).getString("hand", null) } ?: Hand.FULL
     fun setHand(context: Context, hand: Hand) { prefs(context).edit().putString("hand", hand.name).apply() }
@@ -48,6 +50,20 @@ internal object InputOptions {
     fun count(context: Context) = prefs(context).getInt("candidate_count", 7).takeIf { it in 5..9 && it % 2 == 1 } ?: 7
     fun dirty(context: Context) = revision(context) != prefs(context).getLong("applied", 0)
     fun revision(context: Context) = prefs(context).getLong("revision", 0)
+    fun grammarRequested(context: Context) = prefs(context).getBoolean("grammar", true)
+    fun grammarAvailable(context: Context) = context.assets.list("rime").orEmpty().contains("$GRAMMAR_MODEL.gram")
+    fun grammarText(enabled: Boolean) = if (enabled) "language: $GRAMMAR_MODEL\n" else "language: \"\"\n"
+
+    fun grammarDeployed(): Boolean? {
+        val compiled = UserDataManager.userDataDir.resolve("build/rime_ice.schema.yaml")
+        if (!compiled.isFile) return null
+        return compiled.useLines { lines ->
+            lines.dropWhile { it.trimEnd() != "grammar:" }.drop(1)
+                .takeWhile { it.firstOrNull()?.isWhitespace() == true }
+                .map(String::trim).firstOrNull { it.startsWith("language:") }
+                ?.substringAfter(':')?.trim()?.trim('\'', '"') == GRAMMAR_MODEL
+        }
+    }
 
     fun changed(context: Context, values: android.content.SharedPreferences.Editor.() -> Unit = {}) {
         val shared = prefs(context)
@@ -61,6 +77,7 @@ internal object InputOptions {
     fun reset(context: Context) = changed(context) {
         Fuzzy.entries.forEach { remove(it.name) }
         remove("candidate_count")
+        remove("grammar")
         remove("hand")
         remove("split_wide")
         remove("floating")
@@ -69,7 +86,7 @@ internal object InputOptions {
 
     fun savedFiles(): Map<File, String?> {
         val profile = UserDataManager.userDataDir
-        return listOf("suishen_input.custom.yaml", "suishen_menu.custom.yaml", "suishen_phrases.txt")
+        return listOf("suishen_input.custom.yaml", "suishen_menu.custom.yaml", "suishen_phrases.txt", GRAMMAR_FILE)
             .map(profile::resolve).associateWith { file -> file.takeIf(File::isFile)?.readText() }
     }
 
@@ -88,6 +105,7 @@ internal object InputOptions {
             "patch:\n  \"speller/algebra/+\":\n" + rules.joinToString("") { "    - $it\n" }
         atomicText(profile.resolve("suishen_input.custom.yaml"), patch)
         atomicText(profile.resolve("suishen_menu.custom.yaml"), "patch:\n  menu/page_size: ${count(context)}\n")
+        if (grammarAvailable(context)) atomicText(profile.resolve(GRAMMAR_FILE), grammarText(grammarRequested(context)))
         atomicText(profile.resolve("suishen_phrases.txt"), PersonalPhrases.asRimeTable(context))
     }
 }

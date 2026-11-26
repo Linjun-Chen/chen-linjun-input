@@ -349,6 +349,12 @@ object ImeDiagnostics {
         }
     }
 
+    @JvmStatic
+    fun voiceRawRestored() {
+        val action = action() ?: return
+        if (valid(action)) enqueue(action.editor.options, "voice_raw_restored") {}
+    }
+
     private fun valid(action: Action) = action.editor === editor && action.editor.options === options
     private fun elapsed(start: Long) = (SystemClock.elapsedRealtimeNanos() - start) / 1_000_000
 
@@ -452,9 +458,12 @@ object ImeDiagnostics {
                     when {
                         line.startsWith("I/$HEALTH_TAG") && line.endsWith("$marker start") -> started = true
                         line.startsWith("I/$HEALTH_TAG") && line.endsWith("$marker end") -> ended = true
-                        started && !ended && line.startsWith("W/rime.trime(") -> {
-                            warnings++
-                            if (details.length() < 50) details.put(warningDetail(line.substringAfter("): ")))
+                        started && !ended && (line.startsWith("W/rime.trime(") || line.startsWith("E/rime.trime(")) -> {
+                            val message = line.substringAfter("): ")
+                            if (line.startsWith("E/") || message.trim() != "glog is already initialized.") {
+                                warnings++
+                                if (details.length() < 50) details.put(warningDetail(message).put("level", line[0].toString()))
+                            }
                         }
                     }
                 }
@@ -474,7 +483,6 @@ object ImeDiagnostics {
         val file = warningFile.find(message)
         val lower = message.lowercase()
         val summary = when {
-            lower.trim() == "glog is already initialized." -> "引擎日志组件已初始化"
             "lua" in lower && ("not found" in lower || "no such" in lower) -> "找不到 Lua 模块"
             "could not find" in lower -> "找不到文件或资源"
             "not found" in lower || "no such" in lower || "does not exist" in lower -> "找不到文件或资源"

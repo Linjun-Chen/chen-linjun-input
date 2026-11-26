@@ -52,6 +52,15 @@ final class VoiceEngine {
     }
 
     String decode(float[] samples) {
+        // A silent segment can otherwise produce a word in SenseVoice.
+        boolean hasSignal = false;
+        for (float sample : samples) {
+            if (Math.abs(sample) > 1f / 32768f) {
+                hasSignal = true;
+                break;
+            }
+        }
+        if (!hasSignal) return "";
         OfflineStream stream = recognizer.createStream();
         try {
             stream.acceptWaveform(samples, RATE);

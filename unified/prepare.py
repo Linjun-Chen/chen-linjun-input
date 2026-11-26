@@ -96,8 +96,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10015"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.15"'),
+        ("versionCode = 20261101", "versionCode = 10016"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.16"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -377,6 +377,14 @@ def apply_overlay(source, output):
          "        inlineVoice.close()"),
         ("    override fun onDestroy() {",
          '    override fun onDestroy() {\n        ImeDiagnostics.hide("focus_lost")\n        inlineVoice.dispose()'),
+        ("    override fun onUpdateSelection(\n", '''    override fun onTrimMemory(level: Int) {
+        super.onTrimMemory(level)
+        if (level >= android.content.ComponentCallbacks2.TRIM_MEMORY_UI_HIDDEN) inlineVoice.trimIdleModel()
+    }
+
+    override fun onUpdateSelection(
+'''),
+        ("        cursorUpdateIndex += 1", "        inlineVoice.selectionChanged(newSelStart, newSelEnd, candidatesStart)\n        cursorUpdateIndex += 1"),
         ("    override fun onConfigurationChanged(newConfig: Configuration) {",
          "    override fun onConfigurationChanged(newConfig: Configuration) {\n        inlineVoice.close()"),
         ("    override fun onComputeInsets(outInsets: Insets) {",
@@ -508,7 +516,7 @@ def apply_overlay(source, output):
     shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
     shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
     (app / "assets").mkdir(exist_ok=True)
-    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv"):
+    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
     save(app / "res/values/unified.xml", '''<resources>
     <string name="unified_app_name">随身输入</string>
@@ -1291,7 +1299,8 @@ def install_flypy(ice, profile):
         for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
             extract(archive, ICE_ROOT + name, profile / name)
     grammar = '''  grammar:
-    language: wanxiang-lts-zh-hans
+    language:
+      __include: suishen_grammar.custom:/language
     collocation_max_length: 7
     collocation_min_length: 3
 ''' if (profile / "wanxiang-lts-zh-hans.gram").is_file() else ""
@@ -1341,6 +1350,11 @@ def write_input_overlays(profile, english):
 
     chinese_patch = profile / "rime_ice.custom.yaml"
     existing = chinese_patch.read_text(encoding="utf-8") if chinese_patch.is_file() else "patch:\n"
+    if (profile / "wanxiang-lts-zh-hans.gram").is_file():
+        existing = replace_pinned(existing, chinese_patch.name, [
+            ("    language: wanxiang-lts-zh-hans\n", "    language:\n      __include: suishen_grammar.custom:/language\n"),
+        ])
+        save(profile / "suishen_grammar.custom.yaml", "language: wanxiang-lts-zh-hans\n")
     save(chinese_patch, replace_pinned(existing, chinese_patch.name, [
         ("patch:\n", 'patch:\n  __include: suishen_input.custom:/patch\n'),
     ]) + '''  "translator/packs":

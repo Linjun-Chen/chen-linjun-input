@@ -44,10 +44,23 @@ final class VoiceRuntime {
 
     synchronized void detach() {
         if (--panels != 0) return;
-        unload = worker.schedule(() -> {
+        unload = worker.schedule(this::unloadWhenUnused, IDLE_SECONDS, TimeUnit.SECONDS);
+    }
+
+    synchronized void trimIdle() {
+        if (panels != 0) return;
+        if (unload != null) unload.cancel(false);
+        unload = worker.schedule(this::unloadWhenUnused, 0, TimeUnit.SECONDS);
+    }
+
+    private synchronized void unloadWhenUnused() {
+        if (panels != 0) return;
+        unload = null;
+        if (engine.isLoaded()) {
             engine.close();
             status = "";
-        }, IDLE_SECONDS, TimeUnit.SECONDS);
+            Log.i(TAG, "Idle model released");
+        }
     }
 
     interface Result {

@@ -123,6 +123,16 @@ public final class DictationEditorTest {
         invalid("同样的=同样的");
         invalid("旧写法=新写法\n旧写法=别的写法");
         invalid("a=乙");
+        if (args.length > 1) {
+            try (var reader = Files.newBufferedReader(Path.of(args[1]), StandardCharsets.UTF_8)) {
+                int audio = 0;
+                for (VoiceRegression.Sample item : VoiceRegression.run(reader)) {
+                    if (item.audio) audio++;
+                    else same("voice-v1 case " + item.id, item.expected, item.result);
+                }
+                same("audio-only cases are never counted as text", "4", Integer.toString(audio));
+            }
+        }
         System.out.println("Passed " + checks + " dictation checks");
     }
 

@@ -30,8 +30,10 @@ VOICE_MANIFEST = "SHA256-voice.txt"
 
 
 def system(adb, *args):
-    return subprocess.run([adb, *args], check=True, capture_output=True, text=True,
-                          encoding="utf-8", errors="replace").stdout.strip()
+    return subprocess.run([adb, *args], check=True, stdin=subprocess.DEVNULL,
+                          capture_output=True, text=True,
+                          creationflags=getattr(subprocess, "CREATE_NO_WINDOW", 0),
+                          encoding="utf-8", errors="replace", timeout=60).stdout.strip()
 
 
 def choose_device(adb, specified):
@@ -71,8 +73,13 @@ def copy_to_phone(adb, source, directory, expected):
         if remote_hash(adb, staged) != expected:
             raise OSError(f"USB 传输校验不一致　{source.name}")
         remote(adb, "mv", "-f", staged, target)
+        if remote_hash(adb, target) != expected:
+            raise OSError(f"手机词频写入后的回读不一致　{source.name}")
     finally:
-        remote(adb, "rm", "-f", staged)
+        try:
+            remote(adb, "rm", "-f", staged)
+        except (OSError, subprocess.SubprocessError):
+            pass  # If USB disconnects, the incomplete hidden file is never imported.
 
 
 def manifest(path):
@@ -164,9 +171,37 @@ def send(adb, directory, phone_directory=EXCHANGE):
     if len(owners) != 1 or SEED in owners:
         raise ValueError("请使用同一台电脑生成的两份词频")
     remote(adb, "mkdir", "-p", phone_directory)
+    changed = 0
     for path in sources.values():
-        copy_to_phone(adb, path, phone_directory, local_hash(path))
+        expected = local_hash(path)
+        try:
+            existing = remote_hash(adb, f"{phone_directory}/{path.name}")
+        except subprocess.CalledProcessError:
+            existing = None
+        if existing != expected:
+            copy_to_phone(adb, path, phone_directory, expected)
+            changed += 1
     print(f"两份电脑词频已写入手机「下载/{phone_directory.rsplit('/', 1)[1]}」。")
+    return changed
+
+
+def read_phone_pair(adb, staging, phone_directory, *, allow_empty=False):
+    sources = {db: f"{phone_directory}/{filename(db)}" for db in FILES}
+    if allow_empty and remote(adb, "sh", "-c", "[ -e \"$1\" ] || [ -e \"$2\" ] || echo empty",
+                              "sh", *sources.values()) == "empty":
+        return None
+    digests = {}
+    exports = {}
+    for db, source in sources.items():
+        dest = staging / filename(db)
+        adb("pull", source, str(dest))
+        exports[db] = snapshot(dest, db)
+        digests[db] = local_hash(dest)
+    if len({item.owner for item in exports.values()} - {SEED}) > 1:
+        raise ValueError("两份手机词频来自不同设备")
+    if any(remote_hash(adb, source) != digests[db] for db, source in sources.items()):
+        raise OSError("手机正在更新词频，将等待下次同步。")
+    return exports
 
 
 def receive(adb, directory, phone_directory=EXCHANGE):
@@ -175,16 +210,7 @@ def receive(adb, directory, phone_directory=EXCHANGE):
     directory.parent.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(prefix=".rime-usb-", dir=directory.parent) as tmp:
         staged = Path(tmp)
-        owners = set()
-        for db in FILES:
-            dest = staged / filename(db)
-            source = f"{phone_directory}/{dest.name}"
-            adb("pull", source, str(dest))
-            if local_hash(dest) != remote_hash(adb, source):
-                raise OSError(f"手机文件在读取时改动或传输失败　{dest.name}")
-            owners.add(snapshot(dest, db).owner)
-        if len(owners - {SEED}) > 1:
-            raise ValueError("两份手机词频来自不同设备")
+        read_phone_pair(adb, staged, phone_directory)
         directory.mkdir()
         for path in staged.iterdir():
             shutil.move(str(path), directory / path.name)
@@ -212,6 +238,8 @@ def main():
             if args.folder is not None:
                 raise ValueError("--folder 只适用于词频的 send 或 receive")
             operation(adb, args.directory.resolve())
+    except subprocess.TimeoutExpired:
+        parser.exit(1, "USB 操作超时，请检查 USB 数据连接。\n")
     except subprocess.CalledProcessError as error:
         parser.exit(1, f"USB 操作失败　{(error.stderr or error.stdout or '').strip()}\n")
     except (ValueError, OSError) as error:

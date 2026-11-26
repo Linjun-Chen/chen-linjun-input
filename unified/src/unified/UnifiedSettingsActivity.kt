@@ -662,19 +662,41 @@ class UnifiedSettingsActivity : ComponentActivity() {
         Setting("用户词典", "引擎", "字典 词库 学习 自造词 调权 重建") { userDictionary.open() },
         Setting("自定义短语", "引擎", "地址 工号 邮箱 自造词 导入 导出") { phraseSettings() },
         Setting("模糊音", "引擎", "模糊 拼音 口音 前后鼻音 平翘舌") { fuzzySettings() },
-        Setting("语法模型", "引擎", "组句 长句 八股文 万象 RIME-LMDG") {
-            val model = if (assets.list("rime").orEmpty().contains("wanxiang-lts-zh-hans.gram")) {
-                "此安装包包含万象简体 LTS。"
-            } else {
-                "此安装包需要另外准备语法模型文件。"
-            }
-            showEngineHelp(
-                "语法模型",
-                "${model}组句模型由 rime_ice.custom.yaml 的 grammar/language 指定。修改配置后回到「高级」点「部署词库」。",
-            )
-        },
+        Setting("语法模型", "引擎", "组句 长句 八股文 万象 RIME-LMDG") { grammarSettings() },
         Setting("词库与文件", "引擎", "目录 配置 存储路径") { openNative(NavigationRoute.Profile) },
     )
+
+    private fun grammarSettings() {
+        if (!InputOptions.grammarAvailable(this)) {
+            showEngineHelp("语法模型", "此安装包未包含万象组句模型。雾凇仍可提供拼音候选。")
+            return
+        }
+        val enabled = InputOptions.grammarRequested(this)
+        val deployed = InputOptions.grammarDeployed()
+        val panel = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            setPadding(style.dp(24), style.dp(8), style.dp(24), 0)
+        }
+        val current = when (deployed) {
+            true -> "已启用"
+            false -> "已关闭"
+            null -> "等待部署"
+        }
+        val pending = if (deployed != null && enabled != deployed) " · 有待部署的修改" else ""
+        description(panel, "当前状态 · $current$pending")
+        description(panel, "万象简体 LTS 用于全拼和小鹤的长句排序。部署期间先完成正在输入的拼音。")
+        var selected = enabled
+        toggle(panel, "启用万象组句", enabled) { selected = it }
+        AlertDialog.Builder(this).setTitle("语法模型").setView(panel)
+            .setNegativeButton("取消", null)
+            .setPositiveButton("保存并部署") { _, _ ->
+                if (selected != enabled || selected != deployed) {
+                    InputOptions.changed(this) { putBoolean("grammar", selected) }
+                    open(Page.ADVANCED)
+                    deploy()
+                }
+            }.show()
+    }
 
     private fun showEngineHelp(title: String, message: String) {
         AlertDialog.Builder(this).setTitle(title).setMessage(message)
@@ -1066,18 +1088,22 @@ class UnifiedSettingsActivity : ComponentActivity() {
         toggle(controls, "听写后自动插入", prefs.getBoolean("insert_on_stop", true)) {
             prefs.edit().putBoolean("insert_on_stop", it).apply()
         }
-        description(controls, "遇到术语建议时仍会打开预览，等你确认。")
+        description(controls, "收到术语建议或编辑框无法撤回整理时，会先预览。自动插入整理稿后可点「换回原文」。")
 
         val context = section("文字整理")
-        toggle(context, "自动整理听写结果", prefs.getBoolean("polish", false)) {
+        toggle(context, "自动整理听写结果", prefs.getBoolean("polish", true)) {
             prefs.edit().putBoolean("polish", it).apply()
         }
-        description(context, "会改写语气词、明确改口和列表，可能丢字。预览里可以切回原文。")
+        description(context, "会清理重复口癖和明确的改口，并排齐清单。预览里可以切回原文。")
+        toggle(context, "数字与时间用数字显示", prefs.getBoolean(InlineVoice.NORMALIZE_NUMBERS, false)) {
+            prefs.edit().putBoolean(InlineVoice.NORMALIZE_NUMBERS, it).apply()
+        }
+        description(context, "开启整理后，明确的时间和金额可以写成「15:30」和「2300 元」。")
         toggle(context, "参考输入框里的前文", prefs.getBoolean("context", true)) {
             prefs.edit().putBoolean("context", it).apply()
         }
         description(context, "参考光标前最多 96 个字符生成术语建议。识别和整理都在手机上完成。")
-        toggle(context, "记住我采用的术语建议", prefs.getBoolean(InlineVoice.REMEMBER_CORRECTIONS, false)) {
+        toggle(context, "记住我采用的术语建议", prefs.getBoolean(InlineVoice.REMEMBER_CORRECTIONS, true)) {
             prefs.edit().putBoolean(InlineVoice.REMEMBER_CORRECTIONS, it).apply()
         }
         description(context, "选用一条术语建议并插入后，相同场景下会尝试直接使用。仅保存术语规则。")
@@ -1127,10 +1153,10 @@ class UnifiedSettingsActivity : ComponentActivity() {
         val folder = LearningSync.usbFolderName(this)
         if (folder == null) {
             val folderName = if (packageName.endsWith(".qa")) "SuishenInputExchangeQA" else "SuishenInputExchange"
-            description(card, "把电脑的两份词频快照复制到「下载/$folderName」。首次使用需授权这个文件夹。")
+            description(card, "在 Windows 启用随身输入同步，或手动把两份电脑快照复制到「下载/$folderName」。首次使用需授权这个文件夹。")
             action(card, "选择交换文件夹", true, ::chooseUsbFolder).isEnabled = !busy
         } else {
-            description(card, "正在使用「$folder」。复制新的电脑快照后，点「再次交换」。")
+            description(card, "正在使用「$folder」。自动检查开启时，无需每次点「再次交换」。")
             action(card, "再次交换", true) { transfer { LearningSync.usb(this) } }.isEnabled = !busy
             action(card, "更换文件夹", block = ::chooseUsbFolder).isEnabled = !busy
         }
