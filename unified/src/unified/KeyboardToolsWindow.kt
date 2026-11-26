@@ -23,10 +23,11 @@ import org.kodein.di.instance
 
 class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
     private val service: TrimeInputMethodService by instance()
+    private fun t(zh: String, en: String) = UiLanguage.text(service, zh, en)
     private val windows: BoardWindowManager by instance()
     private val scope: ThemeScope by instance()
     private val actions: CommonKeyboardActionListener by instance()
-    override val title = "键盘工具"
+    override val title = t("键盘工具", "Keyboard tools")
 
     private var body: LinearLayout? = null
 
@@ -52,16 +53,16 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
             }
             style.add(content, line, 6)
         }
-        style.add(content, style.label("输入模式", 13, style.muted, true), 0)
-        row("中文拼音" to { selectMode(false) }, "英文联想" to { selectMode(true) })
-        style.add(content, style.label("常用工具", 13, style.muted, true), 10)
-        row("符号" to { runTool("unified_symbols") }, "表情" to { runTool("liquid_keyboard_emoji") },
-            "剪贴板" to { runTool("clipboard_window") })
-        row("编辑文字" to { runTool("Keyboard_editor") }, "本地 GIF" to { showGifs() }, "键盘设置" to {
+        style.add(content, style.label(t("输入模式", "Input mode"), 13, style.muted, true), 0)
+        row(t("中文拼音", "Chinese Pinyin") to { selectMode(false) }, t("英文联想", "English suggestions") to { selectMode(true) })
+        style.add(content, style.label(t("常用工具", "Common tools"), 13, style.muted, true), 10)
+        row(t("符号", "Symbols") to { runTool("unified_symbols") }, t("表情", "Emoji") to { runTool("liquid_keyboard_emoji") },
+            t("剪贴板", "Clipboard") to { runTool("clipboard_window") })
+        row(t("编辑文字", "Edit text") to { runTool("Keyboard_editor") }, t("本地 GIF", "Saved GIFs") to { showGifs() }, t("键盘设置", "Keyboard settings") to {
             service.requestHideSelf(0)
             runTool("Settings")
         })
-        if (Build.VERSION.SDK_INT >= 28) row("离线翻译" to {
+        if (Build.VERSION.SDK_INT >= 28) row(t("离线翻译", "Offline translation") to {
             windows.attachWindow(KeyboardWindow)
             service.requestHideSelf(0)
             context.startActivity(Intent(context, TranslationActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
@@ -73,11 +74,11 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
         val style = UiStyle(context)
         val files = GifShelf.entries(context)
         content.removeAllViews()
-        style.add(content, style.button("返回工具", false, ::showTools), 0)
+        style.add(content, style.button(t("返回工具", "Back to tools"), false, ::showTools), 0)
         val editor = service.currentInputEditorInfo
         if (!GifShelf.accepts(editor) || files.isEmpty()) {
-            val message = if (files.isEmpty()) "在随身输入的高级设置添加本地 GIF。"
-                else "当前输入框无法接收 GIF。"
+            val message = if (files.isEmpty()) t("在随身输入的高级设置添加本地 GIF。", "Add GIFs under Advanced in Suishen Input.")
+                else t("当前输入框无法接收 GIF。", "This field cannot receive GIFs.")
             style.add(content, style.label(message, 14, style.muted, false), 8)
             return
         }
@@ -85,7 +86,7 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
             val row = LinearLayout(context)
             group.forEachIndexed { index, file ->
                 val preview = ImageButton(context).apply {
-                    contentDescription = "发送 GIF ${rowNumber * 4 + index + 1}"
+                    contentDescription = t("发送 GIF ${rowNumber * 4 + index + 1}", "Insert GIF ${rowNumber * 4 + index + 1}")
                     scaleType = android.widget.ImageView.ScaleType.FIT_CENTER
                     setImageBitmap(GifShelf.thumbnail(file))
                     background = style.fill(style.surface, 10)
@@ -95,7 +96,7 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
                         val inserted = info != null && connection != null &&
                             runCatching { GifShelf.insert(context, info, connection, file) }.getOrDefault(false)
                         if (inserted) windows.attachWindow(KeyboardWindow)
-                        else Toast.makeText(context, "当前输入框未接收 GIF。", Toast.LENGTH_SHORT).show()
+                        else Toast.makeText(context, t("当前输入框未接收 GIF。", "The current field rejected this GIF."), Toast.LENGTH_SHORT).show()
                     }
                 }
                 row.addView(preview, LayoutParams(style.dp(66), style.dp(52)).apply {
@@ -122,7 +123,7 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
                 setRuntimeOption("ascii_mode", false)
             } else {
                 withContext(Dispatchers.Main) {
-                    Toast.makeText(context, "此方案未启用，请到键盘设置启用", Toast.LENGTH_SHORT).show()
+                    Toast.makeText(context, t("此方案未启用，请到键盘设置启用", "Enable this input scheme in Keyboard settings"), Toast.LENGTH_SHORT).show()
                 }
             }
         }

@@ -20,13 +20,19 @@
 | 打数字和标点 | 点「123」。键盘工具也能直接打开「符号」 |
 | 查更多候选 | 输入拼音后点候选栏右侧「更多」，用「上一页」和「下一页」切换 |
 | 切换中英文、打开英文联想 | 键盘上的「中/英」或「工具 → 英文联想」 |
-| 离线语音输入 | 点麦克风。普通文本可直接插入；整理后可点「换回原文」或从预览选「原文」 |
+| 说一句短语 | 按住空格，说完松手。「语音 → 长按空格」可改手势、触发时间和录音时长 |
+| 离线听写和整理 | 点麦克风。可选自动识别、普通话或英语，并设置是否自动插入和整理 |
+| 设置界面用中文或英文 | 「高级 → 界面语言」默认跟随手机，也可手动切换 |
 | 修正常听错的人名或术语 | 打开随身输入，点「语音 → 常用术语 → 添加术语」 |
 | 搜索或调整已经学会的词 | 点「高级 → 用户词典」，选中文或英文 |
 | 和电脑交换选词记录 | [Windows 双向自动同步](desktop/WINDOWS.md)，手机在「词频」授权一次 USB 文件夹 |
 
 键盘配色跟随手机系统。[完整使用说明](unified/README.md)包含 HyperOS 安装路径、USB 词频交换和 Drive 设置。
 
-在「高级 → 诊断与自检」可跑 50 条拼音样本、26 条听写整理文本和事实校验，查看首选、前七候选和首键耗时。 [最新真机复测](unified/BETA-16.md) · [早期逐项验收](unified/BETA-11.md#9-测试清单)
+在「高级 → 诊断与自检」可跑 50 条拼音样本、26 条听写整理文本和事实校验，查看首选、前七候选和首键耗时。 [最新真机复测](unified/BETA-17.md) · [万象模型和同步验收](unified/BETA-16.md)
+
+## Quick start in English
+
+Install the ARM64 APK, open Suishen Input, and use the in-app setup button to enable and select the keyboard. On the keyboard, use **ZH/EN** to switch typing languages and hold the spacebar to dictate a short phrase. Set **Advanced → App language** to **English**, or select **Device language** to follow Android. Use **Voice → Recognition** to select the speech language independently. [Installation and test results](unified/BETA-17.md)
 
 [从源码构建与测试](unified/BUILD.md) · [第三方组件与许可](unified/THIRD_PARTY.md)

@@ -17,7 +17,6 @@ import android.widget.LinearLayout
 import android.widget.ProgressBar
 import android.widget.Switch
 import android.widget.TextView
-import androidx.activity.ComponentActivity
 import androidx.activity.addCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.lifecycle.lifecycleScope
@@ -37,7 +36,8 @@ import java.util.Date
 import kotlin.math.ceil
 import kotlin.math.roundToInt
 
-class DiagnosticsActivity : ComponentActivity() {
+class DiagnosticsActivity : LocalizedActivity() {
+    private fun t(zh: String, en: String) = UiLanguage.text(this, zh, en)
     private lateinit var style: UiStyle
     private lateinit var status: TextView
     private lateinit var health: TextView
@@ -51,7 +51,7 @@ class DiagnosticsActivity : ComponentActivity() {
     private val exportDocument = registerForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
         if (uri == null) return@registerForActivityResult
         lifecycleScope.launch {
-            exportStatus.text = "正在准备诊断文件…"
+            exportStatus.text = t("正在准备诊断文件…", "Preparing diagnostics…")
             val ok = withContext(Dispatchers.IO) {
                 runCatching {
                     val report = diagnosticExport(DiagnosticFiles(this@DiagnosticsActivity))
@@ -59,7 +59,7 @@ class DiagnosticsActivity : ComponentActivity() {
                     output.use { it.write(report.toString(2).toByteArray(Charsets.UTF_8)) }
                 }.isSuccess
             }
-            exportStatus.text = if (ok) "已保存诊断文件" else "保存失败，请重新选择存储位置"
+            exportStatus.text = if (ok) t("已保存诊断文件", "Diagnostics saved") else t("保存失败，请重新选择存储位置", "Could not save. Choose another location.")
         }
     }
 
@@ -69,45 +69,45 @@ class DiagnosticsActivity : ComponentActivity() {
         val body = style.activityPage(this)
         body.isFocusableInTouchMode = true
         body.requestFocus()
-        style.add(body, style.label("诊断与自检", 26, style.ink, true), 0)
+        style.add(body, style.label(t("诊断与自检", "Diagnostics and self-test"), 26, style.ink, true), 0)
 
-        val replay = style.card(body, "回放 30 句")
-        metrics = note(replay, "正在读取结果…")
-        button(replay, "跑一次自检", primary = true) {
+        val replay = style.card(body, t("回放 30 句", "Replay 30 fixed sentences"))
+        metrics = note(replay, t("正在读取结果…", "Loading results…"))
+        button(replay, t("跑一次自检", "Run self-test"), primary = true) {
             startActivity(Intent(this, ImeSelfTestActivity::class.java).apply {
                 putExtra("config_stale", InputOptions.dirty(this@DiagnosticsActivity))
                 InputOptions.grammarDeployed()?.let { putExtra("grammar_enabled", it) }
             })
         }
 
-        val live = style.card(body, "键盘记录")
-        captureSwitch = toggle(live, "记录本机输入指标") { checked ->
+        val live = style.card(body, t("键盘记录", "Keyboard logs"))
+        captureSwitch = toggle(live, t("记录本机输入指标", "Log input metrics on this device")) { checked ->
             ImeDiagnostics.configure(enabled = checked)
             updateSwitches()
             refresh()
         }
-        textSwitch = toggle(live, "记录试打文本") { checked ->
+        textSwitch = toggle(live, t("记录试打文本", "Log practice text")) { checked ->
             ImeDiagnostics.configure(enabled = ImeDiagnostics.enabled, text = checked)
             refresh()
         }
-        val directory = if (Build.VERSION.SDK_INT >= 29) "下载 / DSH-Go / ime-selftest" else "应用存储"
-        note(live, "记录保存到$directory，保留最近 7 天。密码框会自动跳过。下方试打会记录按键名称。开启文本记录后，还会写入拼音、候选和上屏内容。")
+        val directory = if (Build.VERSION.SDK_INT >= 29) t("下载 / DSH-Go / ime-selftest", "Download / DSH-Go / ime-selftest") else t("应用存储", "app storage")
+        note(live, t("记录保存到$directory，保留最近 7 天。密码框会自动跳过。下方试打会记录按键名称。开启文本记录后，还会写入拼音、候选和上屏内容。", "Logs are saved to $directory for 7 days. Password fields are skipped. The practice field logs key names, and text logging adds Pinyin, candidates and inserted text."))
         style.add(live, practiceField(secret = false), 9)
         style.add(live, practiceField(secret = true), 8)
         status = note(live, "")
         updateSwitches()
 
-        val details = style.card(body, "部署与导出")
+        val details = style.card(body, t("部署与导出", "Deployment and export"))
         health = note(details, "")
-        warnings = style.button("查看部署警告", false) { showDeploymentWarnings(this) }
+        warnings = style.button(t("查看部署警告", "View deployment warnings"), false) { showDeploymentWarnings(this) }
         style.add(details, warnings, 7)
-        note(details, "诊断文件包含设备型号、自检报告和最近 200 条脱敏事件。")
-        button(details, "导出诊断文件") { export() }
-        button(details, "清空自检数据") { confirmClear() }
+        note(details, t("诊断文件包含设备型号、自检报告和最近 200 条脱敏事件。", "The export includes the device model, self-test report and up to 200 redacted events."))
+        button(details, t("导出诊断文件", "Export diagnostics")) { export() }
+        button(details, t("清空自检数据", "Clear self-test data")) { confirmClear() }
         exportStatus = note(details, "").apply {
             accessibilityLiveRegion = android.view.View.ACCESSIBILITY_LIVE_REGION_POLITE
         }
-        button(body, "返回设置") { finish() }
+        button(body, t("返回设置", "Back to settings")) { finish() }
     }
 
     override fun onResume() {
@@ -121,7 +121,7 @@ class DiagnosticsActivity : ComponentActivity() {
     }.apply {
         id = if (secret) 0x20000012 else 0x20000011
         isSaveEnabled = false
-        hint = if (secret) "密码框（仅填测试值）" else "点这里试打"
+        hint = if (secret) t("密码框（仅填测试值）", "Password field (test values only)") else t("点这里试打", "Tap here to practice")
         textSize = 16f
         setTextColor(style.ink)
         setHintTextColor(style.muted)
@@ -138,20 +138,20 @@ class DiagnosticsActivity : ComponentActivity() {
         val time = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.MEDIUM)
         val crash = ImeDiagnostics.lastCrashTime()
         health.text = buildString {
-            if (deploy == null) append("等待一次手动部署") else {
-                append(if (deploy.optBoolean("ok")) "上次部署成功" else "上次部署失败")
+            if (deploy == null) append(t("等待一次手动部署", "Awaiting a manual deployment")) else {
+                append(if (deploy.optBoolean("ok")) t("上次部署成功", "Last deployment succeeded") else t("上次部署失败", "Last deployment failed"))
                 append(" · ").append(time.format(Date(deploy.optLong("ts")))).append('\n')
                 append(deploy.optLong("elapsed_ms")).append(" ms · ")
-                append(if (deploy.has("warnings")) "${deploy.getInt("warnings")} 条警告" else "警告数不可读取")
+                append(if (deploy.has("warnings")) t("${deploy.getInt("warnings")} 条警告", "${deploy.getInt("warnings")} warnings") else t("警告数不可读取", "Warning count unavailable"))
             }
-            if (crash > 0) append("\n上次记录的异常退出 · ").append(time.format(Date(crash)))
+            if (crash > 0) append(t("\n上次记录的异常退出 · ", "\nLast recorded crash · ")).append(time.format(Date(crash)))
         }
         updateDeploymentWarnings(warnings, deploy)
         status.text = when {
-            ImeDiagnostics.storageError -> "写入失败。检查存储后，重新打开记录开关。"
-            ImeDiagnostics.droppedEvents > 0 -> "待写队列已满，跳过了 ${ImeDiagnostics.droppedEvents} 条事件。"
-            ImeDiagnostics.enabled -> "记录已开启"
-            else -> "记录已关闭"
+            ImeDiagnostics.storageError -> t("写入失败。检查存储后，重新打开记录开关。", "Could not write logs. Check storage and turn logging back on.")
+            ImeDiagnostics.droppedEvents > 0 -> t("待写队列已满，跳过了 ${ImeDiagnostics.droppedEvents} 条事件。", "The log queue was full. Skipped ${ImeDiagnostics.droppedEvents} events.")
+            ImeDiagnostics.enabled -> t("记录已开启", "Logging is on")
+            else -> t("记录已关闭", "Logging is off")
         }
         lifecycleScope.launch {
             val summary = withContext(Dispatchers.IO) {
@@ -160,24 +160,25 @@ class DiagnosticsActivity : ComponentActivity() {
                     files.prune(System.currentTimeMillis())
                     val replay = files.latestReport()
                     val events = files.recentRedactedEvents(200)
-                    if (replay == null && events.isEmpty()) "首次运行会准备独立词库。"
-                    else listOfNotNull(replay?.let(::replaySummary), eventSummary(events)).joinToString("\n\n")
-                }.getOrDefault("无法读取上次结果")
+                    if (replay == null && events.isEmpty()) t("首次运行会准备独立词库。", "The first run prepares a separate dictionary.")
+                    else listOfNotNull(replay?.let { replaySummary(this@DiagnosticsActivity, it) },
+                        eventSummary(this@DiagnosticsActivity, events)).joinToString("\n\n")
+                }.getOrDefault(t("无法读取上次结果", "Could not read previous results"))
             }
             metrics.text = summary
         }
     }
 
     private fun confirmClear() {
-        AlertDialog.Builder(this).setTitle("清空自检数据？")
-            .setMessage("会删除本应用保存的事件、报告和异常标记，并关闭记录。")
-            .setNegativeButton("取消", null)
-            .setPositiveButton("清空") { _, _ ->
+        AlertDialog.Builder(this).setTitle(t("清空自检数据？", "Clear self-test data?"))
+            .setMessage(t("会删除本应用保存的事件、报告和异常标记，并关闭记录。", "Deletes this app’s saved events, reports and crash markers and turns logging off."))
+            .setNegativeButton(t("取消", "Cancel"), null)
+            .setPositiveButton(t("清空", "Clear")) { _, _ ->
                 ImeDiagnostics.clear { ok ->
                     runOnUiThread {
                         updateSwitches()
                         refresh()
-                        exportStatus.text = if (ok) "自检数据已清空" else "部分文件未能清空，请重试"
+                        exportStatus.text = if (ok) t("自检数据已清空", "Self-test data cleared") else t("部分文件未能清空，请重试", "Some files could not be cleared. Try again.")
                     }
                 }
             }.show()
@@ -189,14 +190,14 @@ class DiagnosticsActivity : ComponentActivity() {
             return
         }
         lifecycleScope.launch {
-            exportStatus.text = "正在准备诊断文件…"
+            exportStatus.text = t("正在准备诊断文件…", "Preparing diagnostics…")
             val name = withContext(Dispatchers.IO) {
                 runCatching {
                     val files = DiagnosticFiles(this@DiagnosticsActivity)
                     files.saveExport(System.currentTimeMillis(), diagnosticExport(files))
                 }.getOrNull()
             }
-            exportStatus.text = if (name == null) "保存失败，请检查可用存储空间" else "已保存 $name"
+            exportStatus.text = if (name == null) t("保存失败，请检查可用存储空间", "Could not save. Check available storage.") else t("已保存 $name", "Saved $name")
         }
     }
 
@@ -236,43 +237,45 @@ class DiagnosticsActivity : ComponentActivity() {
 internal fun updateDeploymentWarnings(button: Button, deploy: JSONObject?) {
     val count = deploy?.optInt("warnings", 0) ?: 0
     button.visibility = if (count > 0) View.VISIBLE else View.GONE
-    if (count > 0) button.text = "查看 $count 条警告"
+    if (count > 0) button.text = UiLanguage.text(button.context, "查看 $count 条警告", "View warnings ($count)")
 }
 
 internal fun showDeploymentWarnings(context: android.content.Context) {
+    fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     val deploy = ImeDiagnostics.latestDeploy() ?: return
     val count = deploy.optInt("warnings")
     val details = deploy.optJSONArray("warning_details")
-    val message = if (details == null) "这次部署只记录了警告数。重新部署可查看详情。" else buildString {
+    val message = if (details == null) t("这次部署只记录了警告数。重新部署可查看详情。", "This deployment saved the warning count. Redeploy to collect details.") else buildString {
         for (index in 0 until details.length()) {
             val warning = details.getJSONObject(index)
             if (index > 0) append("\n\n")
             append(warning.getString("summary"))
             if (warning.has("file")) {
-                append("\n文件 ").append(warning.getString("file"))
-                if (warning.has("line")) append(" · 第 ").append(warning.getInt("line")).append(" 行")
+                append(t("\n文件 ", "\nFile ")).append(warning.getString("file"))
+                if (warning.has("line")) append(t(" · 第 ", " · Line ")).append(warning.getInt("line")).append(t(" 行", " "))
             }
             if (warning.has("source")) {
-                append("\n引擎 ").append(warning.getString("source")).append(" · 第 ")
-                    .append(warning.getInt("source_line")).append(" 行")
+                append(t("\n引擎 ", "\nEngine ")).append(warning.getString("source")).append(t(" · 第 ", " · Line "))
+                    .append(warning.getInt("source_line")).append(t(" 行", " "))
             }
-            if (!warning.has("file") && !warning.has("source")) append("\n引擎未提供文件和行号")
+            if (!warning.has("file") && !warning.has("source")) append(t("\n引擎未提供文件和行号", "\nFile and line unavailable"))
         }
-        if (count > details.length()) append("\n\n另有 ").append(count - details.length()).append(" 条警告")
+        if (count > details.length()) append(t("\n\n另有 ", "\n\nPlus ")).append(count - details.length()).append(t(" 条警告", " warnings"))
     }
-    AlertDialog.Builder(context).setTitle("部署警告 · $count 条")
-        .setMessage(message).setPositiveButton("知道了", null).show()
+    AlertDialog.Builder(context).setTitle(t("部署警告 · $count 条", "Deployment warnings · $count"))
+        .setMessage(message).setPositiveButton(t("知道了", "OK"), null).show()
 }
 
-class ImeSelfTestActivity : ComponentActivity() {
+class ImeSelfTestActivity : LocalizedActivity() {
+    private fun t(zh: String, en: String) = UiLanguage.text(this, zh, en)
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         val style = UiStyle(this)
         val body = style.activityPage(this)
         body.keepScreenOn = true
-        style.add(body, style.label("50 句自检", 26, style.ink, true), 0)
+        style.add(body, style.label(t("50 句自检", "50-sentence self-test"), 26, style.ink, true), 0)
         val card = style.card(body, "")
-        val result = style.label("准备词库", 16, style.ink, false).apply {
+        val result = style.label(t("准备词库", "Preparing dictionary"), 16, style.ink, false).apply {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
         }
         style.add(card, result, 0)
@@ -289,22 +292,22 @@ class ImeSelfTestActivity : ComponentActivity() {
         fun progress(update: ImeSelfTest.Progress) {
             current = update
             val seconds = (SystemClock.elapsedRealtime() - started) / 1000
-            val takingTime = if (seconds >= 10) "\n已用时 ${seconds} 秒" else ""
+            val takingTime = if (seconds >= 10) t("\n已用时 ${seconds} 秒", "\nElapsed: ${seconds} s") else ""
             val determinate = update.total > 0
             bar.isIndeterminate = !determinate && update.phase != ImeSelfTest.Phase.REPORT
             if (determinate) bar.progress = (100 * update.completed / update.total).toInt().coerceIn(0, 100)
             result.text = when (update.phase) {
                 ImeSelfTest.Phase.COPY -> {
-                    val copied = if (determinate) " · 复制 ${bar.progress}%" else ""
-                    "准备词库$copied$takingTime"
+                    val copied = if (determinate) t(" · 复制 ${bar.progress}%", " · Copying ${bar.progress}%") else ""
+                    t("准备词库$copied$takingTime", "Preparing the dictionary$copied$takingTime")
                 }
-                ImeSelfTest.Phase.DEPLOY -> "准备词库 · 编译自检方案$takingTime"
-                ImeSelfTest.Phase.REPLAY -> "回放 ${update.completed}/${update.total}"
-                ImeSelfTest.Phase.REPORT -> "生成报告"
+                ImeSelfTest.Phase.DEPLOY -> t("准备词库 · 编译自检方案$takingTime", "Compiling self-test schemes$takingTime")
+                ImeSelfTest.Phase.REPLAY -> t("回放 ${update.completed}/${update.total}", "Replaying ${update.completed}/${update.total}")
+                ImeSelfTest.Phase.REPORT -> t("生成报告", "Generating report")
             }
         }
 
-        val done = style.button("取消自检", false) {}
+        val done = style.button(t("取消自检", "Cancel self-test"), false) {}
         style.add(body, done, 12)
         val timer = lifecycleScope.launch {
             while (isActive) {
@@ -325,36 +328,37 @@ class ImeSelfTestActivity : ComponentActivity() {
                         done.isEnabled = false
                     }
                 }
-                result.text = "${replaySummary(output.report)}\n已保存 ${output.name}"
-                val suites = listOf("固定样本" to output.report, "独立样本" to output.report.getJSONObject("holdout"))
+                result.text = replaySummary(this@ImeSelfTestActivity, output.report) + "\n" +
+                    t("已保存 ${output.name}", "Saved ${output.name}")
+                val suites = listOf(t("固定样本", "Fixed samples") to output.report, t("独立样本", "Holdout samples") to output.report.getJSONObject("holdout"))
                 for ((name, suite) in suites) {
                     val misses = suite.getJSONArray("failures")
                     if (misses.length() == 0) continue
                     style.add(card, style.label(name, 16, style.ink, true), 14)
                     for (i in 0 until misses.length()) {
                         val item = misses.getJSONObject(i)
-                        val rank = if (item.isNull("rank")) "前 50 个候选未出现" else "排第 ${item.getInt("rank")} 位"
+                        val rank = if (item.isNull("rank")) t("前 50 个候选未出现", "Outside the top 50 candidates") else t("排第 ${item.getInt("rank")} 位", "Ranked ${item.getInt("rank")}")
                         style.add(card, style.label("${item.getString("expect")} · $rank", 15, style.ink, true), 12)
-                        style.add(card, style.label("首选 ${item.getString("got").ifEmpty { "空" }}", 14, style.muted, false), 3)
+                        style.add(card, style.label(t("首选 ${item.getString("got").ifEmpty { "空" }}", "First candidate: ${item.getString("got").ifEmpty { "empty" }}"), 14, style.muted, false), 3)
                     }
                 }
             } catch (cancel: CancellationException) {
-                if (cancelled) result.text = "已取消，未保存报告。"
+                if (cancelled) result.text = t("已取消，未保存报告。", "Canceled before saving the report.")
                 throw cancel
             } catch (failure: ImeSelfTest.ReplayFailure) {
                 result.text = failure.description
             } catch (_: IOException) {
-                result.text = "自检文件读写失败。请检查剩余存储空间。"
+                result.text = t("自检文件读写失败。请检查剩余存储空间。", "Could not access self-test files. Check available storage.")
             } catch (_: Exception) {
-                result.text = "自检意外中断。请返回后重试。"
+                result.text = t("自检意外中断。请返回后重试。", "The self-test stopped unexpectedly. Go back and try again.")
             } catch (_: LinkageError) {
-                result.text = "无法加载自检引擎，请更新同一签名的安装包。"
+                result.text = t("无法加载自检引擎，请更新同一签名的安装包。", "Could not load the self-test engine. Update with an APK signed with the same key.")
             } finally {
                 doneRunning = true
                 timer.cancel()
                 bar.visibility = View.GONE
                 body.keepScreenOn = false
-                done.text = "返回诊断"
+                done.text = t("返回诊断", "Back to diagnostics")
                 done.isEnabled = true
             }
         }
@@ -367,10 +371,10 @@ class ImeSelfTestActivity : ComponentActivity() {
                     cancelled = true
                     timer.cancel()
                     job.cancel()
-                    result.text = "已取消。临时词库正在清理。"
+                    result.text = t("已取消。临时词库正在清理。", "Canceled. Cleaning up temporary dictionaries.")
                     bar.visibility = View.GONE
                     body.keepScreenOn = false
-                    done.text = "返回诊断"
+                    done.text = t("返回诊断", "Back to diagnostics")
                 }
             }
         }
@@ -379,28 +383,29 @@ class ImeSelfTestActivity : ComponentActivity() {
     }
 }
 
-private fun replaySummary(report: JSONObject): String {
+private fun replaySummary(context: android.content.Context, report: JSONObject): String {
+    fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     val percent = (report.getDouble("first_candidate_hit") * 100).roundToInt()
     val latency = if (report.has("p50_ms")) {
         val p50 = report.getDouble("p50_ms").roundToInt()
         val p90 = report.getDouble("p90_ms").roundToInt()
         val deviation = report.getDouble("stddev_ms").roundToInt()
-        "引擎回放 P50 $p50 ms · P90 $p90 ms · 标准差 $deviation ms"
+        t("引擎回放 P50 $p50 ms · P90 $p90 ms · 标准差 $deviation ms", "Engine replay P50 $p50 ms · P90 $p90 ms · Std dev $deviation ms")
     } else {
-        "旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms"
+        t("旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms", "Previous engine replay P90 ${report.getDouble("p90_ms").roundToInt()} ms")
     }
     return buildString {
-        append("固定样本 ${report.getInt("first_candidate_count")}/${report.getInt("cases")} 首选 · $percent%\n")
+        append(t("固定样本 ${report.getInt("first_candidate_count")}/${report.getInt("cases")} 首选 · $percent%\n", "Fixed samples ${report.getInt("first_candidate_count")}/${report.getInt("cases")} top picks · $percent%\n"))
         report.optJSONObject("holdout")?.let {
-            append("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选")
-            append(" · ${it.getInt("top_seven_count")}/${it.getInt("cases")} 进前七\n")
+            append(t("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选", "Holdout ${it.getInt("first_candidate_count")}/${it.getInt("cases")} top picks"))
+            append(t(" · ${it.getInt("top_seven_count")}/${it.getInt("cases")} 进前七\n", " · ${it.getInt("top_seven_count")}/${it.getInt("cases")} in top 7\n"))
         }
         if (report.has("p95_ms")) {
             val p95 = report.getDouble("p95_ms").roundToInt()
             val firstKey = String.format(Locale.ROOT, "%.2f", report.getDouble("first_key_p95_ms"))
-            append("整段 P95 $p95 ms · 首键引擎 P95 $firstKey ms\n")
-            append(if (report.optBoolean("grammar_enabled")) "自检万象组句已启用\n" else "自检万象组句未启用\n")
-            if (report.optBoolean("config_stale")) append("有待部署的配置，本次沿用已部署的语法设置。\n")
+            append(t("整段 P95 $p95 ms · 首键引擎 P95 $firstKey ms\n", "Full replay P95 $p95 ms · First key P95 $firstKey ms\n"))
+            append(if (report.optBoolean("grammar_enabled")) t("自检万象组句已启用\n", "Wanxiang sentence model on\n") else t("自检万象组句未启用\n", "Wanxiang sentence model off\n"))
+            if (report.optBoolean("config_stale")) append(t("有待部署的配置，本次沿用已部署的语法设置。\n", "The test used the currently deployed grammar settings.\n"))
         }
         report.optJSONObject("voice")?.let {
             val pass = it.getInt("text_pass")
@@ -408,13 +413,14 @@ private fun replaySummary(report: JSONObject): String {
             val facts = it.getInt("facts_pass")
             val factsTotal = it.getInt("facts_total")
             val audio = it.getInt("requires_audio")
-            append("听写整理 $pass/$total · 事实校验 $facts/$factsTotal · $audio 条需录音验证\n")
+            append(t("听写整理 $pass/$total · 事实校验 $facts/$factsTotal · $audio 条需录音验证\n", "Dictation formatting $pass/$total · Fact checks $facts/$factsTotal · $audio require audio testing\n"))
         }
         append(latency).append('\n').append(report.getString("build"))
     }
 }
 
-private fun eventSummary(events: List<JSONObject>): String? {
+private fun eventSummary(context: android.content.Context, events: List<JSONObject>): String? {
+    fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     if (events.isEmpty()) return null
     val commits = events.filter { it.optString("ev") == "commit" }
     val chars = commits.sumOf { it.optInt("chars") }
@@ -424,19 +430,19 @@ private fun eventSummary(events: List<JSONObject>): String? {
     val shows = events.filter { it.optString("ev") == "ime_show" }
     fun p90(samples: List<JSONObject>, key: String = "latency_ms"): String {
         val times = samples.filter { it.has(key) }.map { it.getLong(key) }.sorted()
-        return if (times.isEmpty()) "待测" else "${times[ceil(times.size * 0.9).toInt() - 1]} ms（${times.size} 次）"
+        return if (times.isEmpty()) t("待测", "Awaiting measurements") else t("${times[ceil(times.size * 0.9).toInt() - 1]} ms（${times.size} 次）", "${times[ceil(times.size * 0.9).toInt() - 1]} ms (${times.size} samples)")
     }
     return buildString {
-        append("最近 ${events.size} 条事件\n")
-        if (commits.isNotEmpty()) append("首选 ${commits.count { it.optInt("index", -1) == 0 }}/${commits.size} 次 · 翻页 $pages 次\n")
-        if (chars > 0) append("退格 $backspaces 次 / 上屏 $chars 字\n")
-        append("上屏 P90 ${p90(latency)}")
+        append(t("最近 ${events.size} 条事件\n", "Last ${events.size} events\n"))
+        if (commits.isNotEmpty()) append(t("首选 ${commits.count { it.optInt("index", -1) == 0 }}/${commits.size} 次 · 翻页 $pages 次\n", "${commits.count { it.optInt("index", -1) == 0 }}/${commits.size} top picks · $pages page turns\n"))
+        if (chars > 0) append(t("退格 $backspaces 次 / 上屏 $chars 字\n", "$backspaces backspaces / $chars characters inserted\n"))
+        append(t("上屏 P90 ${p90(latency)}", "Insert latency P90 ${p90(latency)}"))
         val modern = shows.filter { it.optInt("timing_version") == 2 }
         val committed = modern.filter { it.optString("frame_source") == "frame_commit" }
         val preDraw = modern.filter { it.optString("frame_source") == "pre_draw" }
-        append("\n输入开始到首帧提交 P90 ${p90(committed)}")
-        append("\n开始显示到首帧提交 P90 ${p90(committed, "view_to_frame_ms")}")
-        if (preDraw.isNotEmpty()) append("\n开始显示到绘制前 P90 ${p90(preDraw, "view_to_frame_ms")}")
-        if (modern.isEmpty() && shows.isNotEmpty()) append("\n旧版首帧数据 ${shows.size} 次")
+        append(t("\n输入开始到首帧提交 P90 ${p90(committed)}", "\nInput start to first frame P90 ${p90(committed)}"))
+        append(t("\n开始显示到首帧提交 P90 ${p90(committed, "view_to_frame_ms")}", "\nShow request to first frame P90 ${p90(committed, "view_to_frame_ms")}"))
+        if (preDraw.isNotEmpty()) append(t("\n开始显示到绘制前 P90 ${p90(preDraw, "view_to_frame_ms")}", "\nShow request to pre-draw P90 ${p90(preDraw, "view_to_frame_ms")}"))
+        if (modern.isEmpty() && shows.isNotEmpty()) append(t("\n旧版首帧数据 ${shows.size} 次", "\n${shows.size} previous first-frame samples"))
     }
 }

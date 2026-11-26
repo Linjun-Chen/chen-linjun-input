@@ -12,7 +12,6 @@ import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.EditText
 import android.widget.Toast
-import androidx.activity.ComponentActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
@@ -31,12 +30,13 @@ import kotlinx.coroutines.withContext
 import local.rime.ui.UiStyle
 import org.json.JSONArray
 
-class TranslationActivity : ComponentActivity() {
+class TranslationActivity : LocalizedActivity() {
+    private fun t(zh: String, en: String) = UiLanguage.text(this, zh, en)
     override fun onCreate(savedInstanceState: Bundle?) {
         UiStyle.applySystemTheme(this)
         super.onCreate(savedInstanceState)
         if (Build.VERSION.SDK_INT < 28) {
-            Toast.makeText(this, "离线翻译需要 Android 9 或更新系统。", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, t("离线翻译需要 Android 9 或更新系统。", "Offline translation requires Android 9 or newer."), Toast.LENGTH_LONG).show()
             finish()
             return
         }
@@ -53,18 +53,18 @@ class TranslationActivity : ComponentActivity() {
             view.setPadding(edge + bars.left, edge + bars.top, edge + bars.right, edge + maxOf(bars.bottom, ime.bottom))
             insets
         }
-        ui.add(content, ui.button("返回", false) { finish() }, 0)
-        ui.add(content, ui.label("离线翻译", 25, ui.ink, true), 14)
-        ui.add(content, ui.label("简体中文和英文互译。译文可复制到当前应用。", 14, ui.muted, false), 6)
+        ui.add(content, ui.button(t("返回", "Back"), false) { finish() }, 0)
+        ui.add(content, ui.label(t("离线翻译", "Offline translation"), 25, ui.ink, true), 14)
+        ui.add(content, ui.label(t("简体中文和英文互译。译文可复制到当前应用。", "Translate Simplified Chinese and English. Copy the result to use it in any app."), 14, ui.muted, false), 6)
         var chinese = true
-        val mode = ui.button("中文 → 英文", false) {}
+        val mode = ui.button(t("中文 → 英文", "Chinese → English"), false) {}
         mode.setOnClickListener {
             chinese = !chinese
-            mode.text = if (chinese) "中文 → 英文" else "英文 → 中文"
+            mode.text = if (chinese) t("中文 → 英文", "Chinese → English") else t("英文 → 中文", "English → Chinese")
         }
         ui.add(content, mode, 10)
         val input = EditText(this).apply {
-            hint = "输入原文"
+            hint = t("输入原文", "Enter source text")
             textSize = 17f
             setTextColor(ui.ink)
             setHintTextColor(ui.muted)
@@ -81,19 +81,19 @@ class TranslationActivity : ComponentActivity() {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
             isSaveEnabled = false
         }
-        val copy = ui.button("复制译文", false) {
+        val copy = ui.button(t("复制译文", "Copy translation"), false) {
             val clip = ClipData.newPlainText("离线译文", result.text)
             clip.description.extras = PersistableBundle().apply {
                 putBoolean(ClipDescription.EXTRA_IS_SENSITIVE, true)
             }
             getSystemService(ClipboardManager::class.java).setPrimaryClip(clip)
-            Toast.makeText(this, "已复制译文。", Toast.LENGTH_SHORT).show()
+            Toast.makeText(this, t("已复制译文。", "Translation copied."), Toast.LENGTH_SHORT).show()
         }.apply { visibility = View.GONE }
-        val translate = ui.button("翻译", true) {}
+        val translate = ui.button(t("翻译", "Translate"), true) {}
         translate.setOnClickListener {
             val text = input.text.toString().trim()
             if (text.isEmpty()) {
-                input.error = "请先输入原文"
+                input.error = t("请先输入原文", "Enter text to translate")
                 return@setOnClickListener
             }
             input.clearFocus()
@@ -102,7 +102,7 @@ class TranslationActivity : ComponentActivity() {
             translate.isEnabled = false
             mode.isEnabled = false
             copy.visibility = View.GONE
-            result.text = "正在进行离线翻译…"
+            result.text = t("正在进行离线翻译…", "Translating on this device…")
             lifecycleScope.launch {
                 try {
                     result.text = translateText(direction, text)
@@ -110,9 +110,9 @@ class TranslationActivity : ComponentActivity() {
                 } catch (error: CancellationException) {
                     throw error
                 } catch (error: Exception) {
-                    result.text = "翻译失败（${error.javaClass.simpleName}）。可检查手机空间后重试。"
+                    result.text = t("翻译失败（${error.javaClass.simpleName}）。可检查手机空间后重试。", "Translation failed (${error.javaClass.simpleName}). Check available storage and try again.")
                 } catch (error: LinkageError) {
-                    result.text = "手机无法加载此离线翻译引擎。"
+                    result.text = t("手机无法加载此离线翻译引擎。", "The phone could not load the offline translation engine.")
                 } finally {
                     translate.isEnabled = true
                     mode.isEnabled = true

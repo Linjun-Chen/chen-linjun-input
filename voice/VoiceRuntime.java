@@ -20,22 +20,27 @@ final class VoiceRuntime {
     private final VoiceEngine engine = new VoiceEngine();
     private ScheduledFuture<?> unload;
     private int panels;
-    private volatile String status = "";
+    private enum State { IDLE, LOADING, READY, FAILED }
+    private volatile State status = State.IDLE;
 
     private VoiceRuntime() { worker.setRemoveOnCancelPolicy(true); }
 
     synchronized void attach(AssetManager assets) {
+        attach(assets, "auto");
+    }
+
+    synchronized void attach(AssetManager assets, String language) {
         if (++panels != 1) return;
         if (unload != null) unload.cancel(false);
         unload = null;
-        warmModel(assets);
+        warmModel(assets, language);
     }
 
-    private void warmModel(AssetManager assets) {
+    private void warmModel(AssetManager assets, String language) {
         worker.execute(() -> {
             try {
-                if (engine.isLoaded()) Log.i(TAG, "Model reused");
-                else ensureLoaded(assets);
+                if (engine.isLoaded(language)) Log.i(TAG, "Model reused");
+                else ensureLoaded(assets, language);
             } catch (IOException | RuntimeException | LinkageError error) {
                 Log.e(TAG, "Model load failed: " + error.getClass().getSimpleName());
             }
@@ -58,7 +63,7 @@ final class VoiceRuntime {
         unload = null;
         if (engine.isLoaded()) {
             engine.close();
-            status = "";
+            status = State.IDLE;
             Log.i(TAG, "Idle model released");
         }
     }
@@ -69,19 +74,35 @@ final class VoiceRuntime {
     }
 
     String state(AssetManager assets) {
-        if (!status.isEmpty()) return status;
-        try {
-            return Arrays.asList(assets.list("speech")).contains("model.int8.onnx") ? "已内置 · 按需加载" : "缺失";
-        } catch (IOException error) {
-            return "缺失";
+        return state(assets, false);
+    }
+
+    String state(AssetManager assets, boolean english) {
+        switch (status) {
+            case LOADING: return english ? "Loading" : "加载中";
+            case READY: return english ? "Ready" : "已就绪";
+            case FAILED: return english ? "Could not load" : "加载失败";
+            default: break;
         }
+        try {
+            if (Arrays.asList(assets.list("speech")).contains("model.int8.onnx")) {
+                return english ? "Installed · loads on demand" : "已内置 · 按需加载";
+            }
+        } catch (IOException error) {
+            // An unreadable asset listing is reported as missing.
+        }
+        return english ? "Missing" : "缺失";
     }
 
     void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous, Result result) {
+        decode(assets, take, samples, prefix, continuous, "auto", result);
+    }
+
+    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous, String language, Result result) {
         worker.execute(() -> {
             if (take.cancel) return;
             try {
-                ensureLoaded(assets);
+                ensureLoaded(assets, language);
                 if (take.cancel) return;
                 long started = SystemClock.elapsedRealtime();
                 StringBuilder text = new StringBuilder();
@@ -95,8 +116,7 @@ final class VoiceRuntime {
                     segments++;
                     if (!part.isEmpty()) {
                         if (firstMs < 0) firstMs = SystemClock.elapsedRealtime() - take.endedAt;
-                        if (text.length() != 0 && "。！？.!?，,：:\n".indexOf(text.charAt(text.length() - 1)) < 0) text.append('。');
-                        text.append(part);
+                        appendSegment(text, part, language);
                     }
                     from = to;
                 } while (from < samples.length);
@@ -111,15 +131,31 @@ final class VoiceRuntime {
         });
     }
 
-    private void ensureLoaded(AssetManager assets) throws IOException {
-        if (engine.isLoaded()) return;
+    private static void appendSegment(StringBuilder text, String part, String language) {
+        if (text.length() != 0) {
+            int last = text.codePointBefore(text.length());
+            boolean english = "en".equals(language)
+                || (!"zh".equals(language) && Character.UnicodeScript.of(last) == Character.UnicodeScript.LATIN
+                    && Character.UnicodeScript.of(part.codePointAt(0)) == Character.UnicodeScript.LATIN);
+            if ("。！？.!?，,：:\n".indexOf(last) < 0) {
+                text.append(english ? ". " : "。");
+            } else if (english || (".!?,:".indexOf(last) >= 0
+                && Character.UnicodeScript.of(part.codePointAt(0)) == Character.UnicodeScript.LATIN)) {
+                if (last != '\n') text.append(' ');
+            }
+        }
+        text.append(part);
+    }
+
+    private void ensureLoaded(AssetManager assets, String language) throws IOException {
+        if (engine.isLoaded(language)) return;
         long started = SystemClock.elapsedRealtime();
-        status = "加载中";
+        status = State.LOADING;
         try {
-            engine.prepare(assets);
-            status = "已就绪";
+            engine.prepare(assets, language);
+            status = State.READY;
         } catch (IOException | RuntimeException | LinkageError error) {
-            status = "加载失败";
+            status = State.FAILED;
             throw error;
         }
         Log.i(TAG, "Model loaded in " + (SystemClock.elapsedRealtime() - started) + " ms");

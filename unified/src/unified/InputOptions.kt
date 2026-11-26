@@ -8,7 +8,11 @@ import java.io.File
 import java.io.InputStream
 
 internal object InputOptions {
-    enum class Hand(val label: String) { FULL("双手键盘"), LEFT("靠左"), RIGHT("靠右") }
+    enum class Hand(private val chinese: String, private val english: String) {
+        FULL("双手键盘", "Full width"), LEFT("靠左", "Left"), RIGHT("靠右", "Right");
+
+        fun label(context: Context) = UiLanguage.text(context, chinese, english)
+    }
 
     enum class Fuzzy(val label: String, val initial: Boolean, vararg val rules: String) {
         Z("z / zh", true, "fuzz/^zh/z/", "fuzz/^z([^h])/zh\$1/"),

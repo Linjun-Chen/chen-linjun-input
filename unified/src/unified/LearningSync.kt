@@ -64,6 +64,8 @@ object LearningSync {
 
         val outbound get() = "$database.userdb.txt"
         val title get() = if (this == CHINESE) "中文" else "英文"
+        fun label(context: Context) = if (this == CHINESE) UiLanguage.text(context, "中文", "Chinese")
+            else UiLanguage.text(context, "英文", "English")
 
         fun empty(owner: String = SEED) = ("# Rime user dictionary\n#@/db_name\t$database\n#@/db_type\tuserdb\n" +
             "#@/tick\t0\n#@/user_id\t$owner\n").encodeToByteArray()
@@ -77,8 +79,10 @@ object LearningSync {
         val records by lazy { readRows(this) }
     }
     private data class PairOfFiles(val inbound: Uri, val outbound: Uri?)
-    internal enum class Strategy(val title: String) {
-        MAXIMUM("取大"), COUNT("按输入次数"), RECENT("按快照时间"),
+    internal enum class Strategy(val title: String, private val english: String) {
+        MAXIMUM("取大", "Rime maximum"), COUNT("按输入次数", "Selection count"), RECENT("按快照时间", "Snapshot time");
+
+        fun label(context: Context) = UiLanguage.text(context, title, english)
     }
     private data class Row(val line: String, val count: Int)
     private data class Counts(val added: Int, val conflicts: Int, val skipped: Int, val retained: Int) {

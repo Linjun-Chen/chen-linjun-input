@@ -16,14 +16,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.16
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.17
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.16'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.17'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。APK 文件名里的版本参数不代替清单版本。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -67,6 +67,9 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 2. 记下当前键盘高度。逐一调整为 85%、100%、115%、130%，每次回到首页试打框，检查编辑器和键盘是否完整显示。再横屏试打 `nihao`，确认「你好」在键盘上方可见，收起后恢复顶部导航。测试后恢复原来的高度和旋转设置。
 3. 在「外观」确认振动和按键音的状态。再打开「键盘布局」，确认两项的说明指向「外观」。修改过开关时，测试后恢复原值。
 4. 分别搜索「模糊」「语法」「字典」，确认可以打开对应说明、应用数据目录设置和用户词典。
+5. 在「高级 → 界面语言」选择 English，逐页检查 Keyboard、Voice、Sync、Theme 和 Advanced。改回跟随系统，再确认页面跟随手机语言。切换时保留打字方案和识别语言。
+6. 在「语音 → 长按空格」分别选按住说、停顿结束和关闭。用试打框确认短按空格、长按后录音、松手结束、松手后等待停顿，以及关闭后无录音。用虚构语句跑普通话和英语，再用空录音确认无文字插入。
+7. 在已设好 USB 交换的隔离包上，覆盖更新后用 `adb -s SERIAL shell am start -W -S -n local.rime.unified.qa/com.osfans.trime.unified.UnifiedSettingsActivity` 连续冷启动五次。检查设置仍能打开，USB 选项可用，且该进程的 `AndroidRuntime` 没有 WorkManager 初始化异常。首次打开设置会接触后台词频任务，统一由应用提供 WorkManager 配置。 [Android 后台任务初始化](https://developer.android.com/develop/background-work/background-tasks/persistent/configuration/custom-configuration)
 
 每轮候选调整使用相同手机、同一版语料和相同回放设置。把前后首选命中、变化的样本和耗时写入 PR。APK 内含的词库及补丁由报告的配置哈希标识。用户学习词频的变化用单独的实际选词测试验证。
 

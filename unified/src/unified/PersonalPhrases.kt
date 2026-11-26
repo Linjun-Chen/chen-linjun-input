@@ -56,25 +56,26 @@ internal object PersonalPhrases {
 }
 
 internal class PhrasesDialog(private val context: Context, private val style: UiStyle, private val changed: () -> Unit) {
+    private fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     fun open() {
         val arrange = style.column().apply {
             val edge = style.dp(16)
             setPadding(edge, style.dp(8), edge, edge)
         }
-        val search = field("搜索短语或编码")
+        val search = field(t("搜索短语或编码", "Search phrases or codes"))
         val rows = style.column()
         style.add(arrange, search, 3)
-        val dialog = AlertDialog.Builder(context).setTitle("自定义短语")
+        val dialog = AlertDialog.Builder(context).setTitle(t("自定义短语", "Custom phrases"))
             .setView(ScrollView(context).apply { addView(arrange) })
-            .setNegativeButton("关闭", null)
-            .setPositiveButton("添加") { _, _ -> edit() }.create()
-        style.add(arrange, style.button("批量删除", false) {
+            .setNegativeButton(t("关闭", "Close"), null)
+            .setPositiveButton(t("添加", "Add")) { _, _ -> edit() }.create()
+        style.add(arrange, style.button(t("批量删除", "Delete matching phrases"), false) {
             val query = search.text.toString().trim()
             val matched = matching(query)
             if (matched.isEmpty()) return@button
-            AlertDialog.Builder(context).setTitle("删除筛出的 ${matched.size} 条短语？")
-                .setMessage("部署后，这些自定义短语将从候选中移除。")
-                .setNegativeButton("取消", null).setPositiveButton("删除") { _, _ ->
+            AlertDialog.Builder(context).setTitle(t("删除筛出的 ${matched.size} 条短语？", "Delete ${matched.size} matching phrases?"))
+                .setMessage(t("部署后，这些自定义短语将从候选中移除。", "Deploy the dictionary to remove these custom phrases from candidates."))
+                .setNegativeButton(t("取消", "Cancel"), null).setPositiveButton(t("删除", "Delete")) { _, _ ->
                     save(PersonalPhrases.read(context) - matched.toSet())
                     dialog.dismiss()
                     open()
@@ -84,8 +85,8 @@ internal class PhrasesDialog(private val context: Context, private val style: Ui
         fun refresh() {
             rows.removeAllViews()
             val matched = matching(search.text.toString().trim())
-            style.add(rows, style.label(if (matched.size > 80) "共 ${matched.size} 条，先显示前 80 条。"
-                else "共 ${matched.size} 条 · 按权重排序", 14, style.muted, false), 3)
+            style.add(rows, style.label(if (matched.size > 80) t("共 ${matched.size} 条，先显示前 80 条。", "Showing the first 80 of ${matched.size} entries.")
+                else t("共 ${matched.size} 条 · 按权重排序", "${matched.size} entries · Sorted by weight"), 14, style.muted, false), 3)
             for (entry in matched.take(80)) {
                 style.add(rows, style.button("${entry.text}  ·  ${entry.code}  ·  ${entry.weight}", false) {
                     dialog.dismiss()
@@ -103,17 +104,17 @@ internal class PhrasesDialog(private val context: Context, private val style: Ui
             val edge = style.dp(16)
             setPadding(edge, style.dp(4), edge, edge)
         }
-        val text = field("短语", entry?.text ?: suggestedText.take(128))
-        val code = field("编码，如 dz", entry?.code.orEmpty())
-        val weight = field("权重 1–100", (entry?.weight ?: 10).toString()).apply {
+        val text = field(t("短语", "Phrase"), entry?.text ?: suggestedText.take(128))
+        val code = field(t("编码，如 dz", "Code, e.g. dz"), entry?.code.orEmpty())
+        val weight = field(t("权重 1–100", "Weight (1–100)"), (entry?.weight ?: 10).toString()).apply {
             inputType = android.text.InputType.TYPE_CLASS_NUMBER
         }
         listOf(text, code, weight).forEach { style.add(form, it, 6) }
-        val builder = AlertDialog.Builder(context).setTitle(if (entry == null) "添加自定义短语" else "编辑自定义短语")
-            .setView(form).setNegativeButton("取消", null).setPositiveButton("保存", null)
-        if (entry != null) builder.setNeutralButton("删除") { _, _ ->
-            AlertDialog.Builder(context).setTitle("删除「${entry.text}」？").setNegativeButton("取消", null)
-                .setPositiveButton("删除") { _, _ -> save(PersonalPhrases.read(context) - entry) }.show()
+        val builder = AlertDialog.Builder(context).setTitle(if (entry == null) t("添加自定义短语", "Add custom phrase") else t("编辑自定义短语", "Edit custom phrase"))
+            .setView(form).setNegativeButton(t("取消", "Cancel"), null).setPositiveButton(t("保存", "Save"), null)
+        if (entry != null) builder.setNeutralButton(t("删除", "Delete")) { _, _ ->
+            AlertDialog.Builder(context).setTitle(t("删除「${entry.text}」？", "Delete “${entry.text}”?")).setNegativeButton(t("取消", "Cancel"), null)
+                .setPositiveButton(t("删除", "Delete")) { _, _ -> save(PersonalPhrases.read(context) - entry) }.show()
         }
         val dialog = builder.show()
         dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
@@ -135,7 +136,7 @@ internal class PhrasesDialog(private val context: Context, private val style: Ui
     private fun save(entries: List<PersonalPhrases.Entry>) {
         PersonalPhrases.save(context, entries)
         changed()
-        Toast.makeText(context, "已保存，部署后生效", Toast.LENGTH_SHORT).show()
+        Toast.makeText(context, t("已保存，部署后生效", "Saved. Deploy the dictionary to apply."), Toast.LENGTH_SHORT).show()
     }
 
     private fun field(label: String, value: String = "") = EditText(context).apply {

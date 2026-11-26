@@ -15,8 +15,10 @@ final class VoiceEngine {
     static final int RATE = 16000;
     private static final String MODEL = "speech/model.int8.onnx";
     private OfflineRecognizer recognizer;
+    private String language = "";
 
     boolean isLoaded() { return recognizer != null; }
+    boolean isLoaded(String requested) { return isLoaded() && language.equals(requested); }
 
     static String name(AssetManager assets) throws IOException {
         try (InputStream stream = assets.open("speech/engine.txt")) {
@@ -28,7 +30,12 @@ final class VoiceEngine {
     }
 
     void prepare(AssetManager assets) throws IOException {
-        if (recognizer != null) return;
+        prepare(assets, "auto");
+    }
+
+    void prepare(AssetManager assets, String requestedLanguage) throws IOException {
+        if (isLoaded(requestedLanguage)) return;
+        close();
         OfflineRecognizerConfig config = new OfflineRecognizerConfig();
         OfflineModelConfig model = config.getModelConfig();
         model.setTokens("speech/tokens.txt");
@@ -39,7 +46,7 @@ final class VoiceEngine {
         switch (backend) {
             case "sensevoice":
                 model.getSenseVoice().setModel(MODEL);
-                model.getSenseVoice().setLanguage("auto");
+                model.getSenseVoice().setLanguage(requestedLanguage);
                 model.getSenseVoice().setUseInverseTextNormalization(true);
                 break;
             case "paraformer":
@@ -49,6 +56,7 @@ final class VoiceEngine {
                 throw new IOException("未知的语音模型");
         }
         recognizer = new OfflineRecognizer(assets, config);
+        language = requestedLanguage;
     }
 
     String decode(float[] samples) {

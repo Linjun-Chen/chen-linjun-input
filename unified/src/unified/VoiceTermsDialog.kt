@@ -27,6 +27,7 @@ internal class VoiceTermsDialog(
     private val changed: () -> Unit,
     private val toPhrase: (String) -> Unit = {},
 ) {
+    private fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     private fun terms() = DictationEditor.parseTerms(prefs.getString("terms", "").orEmpty())
 
     val count get() = terms().size
@@ -37,7 +38,7 @@ internal class VoiceTermsDialog(
             usage.optJSONObject(it.key)?.optLong("hits") ?: 0L
         }.thenBy { it.value })
         val search = EditText(context).apply {
-            hint = "搜索识别写法或正确写法"
+            hint = t("搜索识别写法或正确写法", "Search original or corrected terms")
             textSize = 16f
             setSingleLine(true)
             imeOptions = EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING
@@ -49,18 +50,18 @@ internal class VoiceTermsDialog(
             style.add(this, search, 0)
             addView(ScrollView(context).apply { addView(rows) }, LinearLayout.LayoutParams(-1, style.dp(236)))
         }
-        val dialog = AlertDialog.Builder(context).setTitle("语音术语").setView(content)
-            .setNegativeButton("完成", null).create()
+        val dialog = AlertDialog.Builder(context).setTitle(t("语音术语", "Voice terms")).setView(content)
+            .setNegativeButton(t("完成", "Done"), null).create()
         fun refresh() {
             rows.removeAllViews()
             val query = search.text.toString().trim()
             val matches = entries.filter { it.key.contains(query, true) || it.value.contains(query, true) }
-            if (matches.isEmpty()) style.add(rows, style.label("没有匹配的术语", 15, style.muted, false), 10)
+            if (matches.isEmpty()) style.add(rows, style.label(t("没有匹配的术语", "No matching terms"), 15, style.muted, false), 10)
             for ((source, target) in matches) {
                 style.add(rows, style.button("$source → $target", false) { dialog.dismiss(); showEditor(source) }, 6)
                 val stats = usage.optJSONObject(source) ?: continue
                 val date = DateFormat.getDateTimeInstance(DateFormat.SHORT, DateFormat.SHORT).format(Date(stats.optLong("last")))
-                style.add(rows, style.label("命中 ${stats.optLong("hits")} 次 · $date", 13, style.muted, false), 2)
+                style.add(rows, style.label(t("命中 ${stats.optLong("hits")} 次 · $date", "${stats.optLong("hits")} matches · $date"), 13, style.muted, false), 2)
             }
         }
         search.addTextChangedListener(object : TextWatcher {
@@ -80,17 +81,17 @@ internal class VoiceTermsDialog(
         val pending = (0 until recent.length()).map { recent.optString(it).split(" → ", limit = 2) }
             .filter { it.size == 2 && it[0] !in entries && !invalid(it[0]) && !invalid(it[1]) }
         if (pending.isEmpty()) {
-            show(AlertDialog.Builder(context).setTitle("最近术语建议")
-                .setMessage("听写预览出现可修正的术语后，会在这里显示。").setPositiveButton("完成", null).create())
+            show(AlertDialog.Builder(context).setTitle(t("最近术语建议", "Recent term suggestions"))
+                .setMessage(t("听写预览出现可修正的术语后，会在这里显示。", "Term corrections suggested during dictation appear here.")).setPositiveButton(t("完成", "Done"), null).create())
             return
         }
         val selected = BooleanArray(pending.size)
-        val dialog = AlertDialog.Builder(context).setTitle("选择要记住的术语")
+        val dialog = AlertDialog.Builder(context).setTitle(t("选择要记住的术语", "Choose a term to remember"))
             .setMultiChoiceItems(pending.map { it.joinToString(" → ") }.toTypedArray(), selected) { _, index, value ->
                 selected[index] = value
             }
-            .setNegativeButton("取消", null)
-            .setPositiveButton("添加", null)
+            .setNegativeButton(t("取消", "Cancel"), null)
+            .setPositiveButton(t("添加", "Add"), null)
             .create()
         dialog.setOnShowListener {
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).setOnClickListener {
@@ -139,22 +140,22 @@ internal class VoiceTermsDialog(
             style.add(content, edit, 2)
             return edit
         }
-        val heard = field("识别成了", "例如 小狼嚎", original.orEmpty(), EditorInfo.IME_ACTION_NEXT)
-        val correct = field("应该写成", "例如 小狼毫", original?.let { entries[it] } ?: suggested.take(48), EditorInfo.IME_ACTION_DONE)
+        val heard = field(t("识别成了", "Recognized as"), t("例如 小狼嚎", "e.g. rim"), original.orEmpty(), EditorInfo.IME_ACTION_NEXT)
+        val correct = field(t("应该写成", "Correct spelling"), t("例如 小狼毫", "e.g. Rime"), original?.let { entries[it] } ?: suggested.take(48), EditorInfo.IME_ACTION_DONE)
         heard.nextFocusForwardId = correct.id
         val builder = AlertDialog.Builder(context)
-            .setTitle(if (original == null) "添加语音术语" else "编辑语音术语")
+            .setTitle(if (original == null) t("添加语音术语", "Add a voice term") else t("编辑语音术语", "Edit voice term"))
             .setView(ScrollView(context).apply { addView(content) })
-            .setNegativeButton("取消", null)
-            .setPositiveButton("保存", null)
+            .setNegativeButton(t("取消", "Cancel"), null)
+            .setPositiveButton(t("保存", "Save"), null)
         if (original != null) {
-            style.add(content, style.button("同时加到拼音短语", false) { toPhrase(entries.getValue(original)) }, 8)
-            builder.setNeutralButton("删除") { _, _ ->
+            style.add(content, style.button(t("同时加到拼音短语", "Also add to Pinyin phrases"), false) { toPhrase(entries.getValue(original)) }, 8)
+            builder.setNeutralButton(t("删除", "Delete")) { _, _ ->
                 show(AlertDialog.Builder(context)
-                    .setTitle("删除这条术语？")
+                    .setTitle(t("删除这条术语？", "Delete this term?"))
                     .setMessage("$original → ${entries[original]}")
-                    .setNegativeButton("取消") { _, _ -> showEditor(original) }
-                    .setPositiveButton("删除") { _, _ ->
+                    .setNegativeButton(t("取消", "Cancel")) { _, _ -> showEditor(original) }
+                    .setPositiveButton(t("删除", "Delete")) { _, _ ->
                         entries.remove(original)
                         save(entries)
                     }
@@ -167,22 +168,22 @@ internal class VoiceTermsDialog(
                 val source = heard.text.toString().trim()
                 val target = correct.text.toString().trim()
                 if (source.length < 2 || invalid(source)) {
-                    heard.error = "填写 2 到 48 个字符，避开等号"
+                    heard.error = t("填写 2 到 48 个字符，避开等号", "Enter 2 to 48 characters with no equals sign")
                     heard.requestFocus()
                     return@setOnClickListener
                 }
                 if (target.isEmpty() || source == target || invalid(target)) {
-                    correct.error = "填写不同的写法，避开等号"
+                    correct.error = t("填写不同的写法，避开等号", "Enter a different spelling with no equals sign")
                     correct.requestFocus()
                     return@setOnClickListener
                 }
                 if (source != original && source in entries) {
-                    heard.error = "这个识别写法已存在"
+                    heard.error = t("这个识别写法已存在", "This recognized spelling already exists")
                     heard.requestFocus()
                     return@setOnClickListener
                 }
                 if (original == null && entries.size >= 50) {
-                    heard.error = "最多保存 50 条术语"
+                    heard.error = t("最多保存 50 条术语", "Up to 50 terms can be saved")
                     heard.requestFocus()
                     return@setOnClickListener
                 }

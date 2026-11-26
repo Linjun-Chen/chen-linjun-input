@@ -2,7 +2,6 @@
 package com.osfans.trime.unified;
 
 import android.Manifest;
-import android.content.Context;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
@@ -75,6 +74,10 @@ public final class InlineVoice {
     private VoicePanel panel;
     private View keyboard;
     private int priorVisibility;
+    private float priorAlpha;
+    private int priorAccessibility;
+    private boolean releaseToStop;
+    private boolean shortUtterance;
     private VoiceCapture capture;
     private boolean attached;
     private boolean autoStop;
@@ -104,34 +107,77 @@ public final class InlineVoice {
 
     public InlineVoice(InputMethodService service) {
         this.service = service;
-        preferences = service.getSharedPreferences("unified_voice", Context.MODE_PRIVATE);
+        preferences = VoiceOptions.preferences(service);
     }
 
+    private String t(String chinese, String english) { return UiLanguage.text(service, chinese, english); }
+
     public boolean open(View keyboardView, int visibleKeyboardHeight) {
+        return open(keyboardView, visibleKeyboardHeight, false, false);
+    }
+
+    public boolean openShort(View keyboardView, int visibleKeyboardHeight, boolean hold) {
+        return open(keyboardView, visibleKeyboardHeight, true, hold);
+    }
+
+    private boolean open(View keyboardView, int visibleKeyboardHeight, boolean shortMode, boolean hold) {
         if (panel != null) return false;
         clearUndo();
         if (!(keyboardView.getParent() instanceof FrameLayout)) return false;
         FrameLayout inputArea = (FrameLayout) keyboardView.getParent();
         keyboard = keyboardView;
         priorVisibility = keyboard.getVisibility();
+        priorAlpha = keyboard.getAlpha();
+        priorAccessibility = keyboard.getImportantForAccessibility();
         editorConnection = service.getCurrentInputConnection();
-        panel = new VoicePanel(service, visibleKeyboardHeight, this::close, this::recordOrStop);
+        shortUtterance = shortMode;
+        boolean sensitive = privateEditor();
+        boolean allowed = hasMic();
+        if (shortMode && sensitive) {
+            keyboard = null;
+            editorConnection = null;
+            return false;
+        }
+        releaseToStop = hold && !sensitive && allowed;
+        panel = new VoicePanel(UiLanguage.contextFor(service), visibleKeyboardHeight, this::close, this::recordOrStop);
+        String language = VoiceOptions.language(preferences);
+        panel.language("en".equals(language) ? t("英语", "EN")
+            : "zh".equals(language) ? t("普通话", "ZH") : t("中英", "ZH/EN"));
         inputArea.addView(panel, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT,
             FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
-        keyboard.setVisibility(View.INVISIBLE);
+        if (releaseToStop) {
+            // Preserve the existing touch target through ACTION_UP.
+            keyboard.setAlpha(0f);
+            keyboard.setImportantForAccessibility(View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS);
+        } else {
+            keyboard.setVisibility(View.INVISIBLE);
+        }
         panel.bringToFront();
         panel.addOnLayoutChangeListener((view, left, top, right, bottom, oldLeft, oldTop, oldRight, oldBottom) -> {
             if (panel == view && top != oldTop) inputArea.requestLayout();
         });
-        if (privateEditor() || !hasMic()) {
-            show(State.UNAVAILABLE, privateEditor() ? "此输入框不支持语音" : "请先允许麦克风访问");
+        if (sensitive || !allowed) {
+            show(State.UNAVAILABLE, sensitive ? t("此输入框不支持语音", "Dictation is unavailable in this field") : t("请先允许麦克风访问", "Allow microphone access to use dictation"));
             return false;
         }
         attached = true;
-        runtime.attach(service.getAssets());
-        if (preferences.getBoolean("start_on_tap", true)) startCapture();
+        runtime.attach(service.getAssets(), language);
+        if (shortMode || preferences.getBoolean("start_on_tap", true)) startCapture();
         else show(State.READY, "");
         return true;
+    }
+
+    public void releaseSpace(boolean canceled) {
+        if (!releaseToStop || panel == null) return;
+        releaseToStop = false;
+        if (canceled) {
+            close();
+            return;
+        }
+        keyboard.setAlpha(priorAlpha);
+        keyboard.setImportantForAccessibility(priorAccessibility);
+        keyboard.setVisibility(View.INVISIBLE);
+        if (capture != null && (state == State.STARTING || state == State.RECORDING)) recordOrStop();
     }
 
     public View currentPanel() { return panel; }
@@ -141,6 +187,7 @@ public final class InlineVoice {
     public void close() {
         clearUndo();
         if (panel == null) return;
+        releaseToStop = false;
         clearDraft();
         if (attached) {
             attached = false;
@@ -148,7 +195,11 @@ public final class InlineVoice {
         }
         ViewGroup parent = (ViewGroup) panel.getParent();
         if (parent != null) parent.removeView(panel);
-        if (keyboard != null) keyboard.setVisibility(priorVisibility);
+        if (keyboard != null) {
+            keyboard.setAlpha(priorAlpha);
+            keyboard.setImportantForAccessibility(priorAccessibility);
+            keyboard.setVisibility(priorVisibility);
+        }
         panel = null;
         keyboard = null;
         editorConnection = null;
@@ -225,9 +276,12 @@ public final class InlineVoice {
         InputConnection connection = editorConnection;
         clearDraft();
         tidyOnStop = tidy;
-        continuous = preferences.getBoolean(CONTINUOUS, false);
-        int maxSeconds = continuous ? CONTINUOUS_SECONDS : SEGMENT_SECONDS;
-        int pauseMillis = continuous ? 0 : EndMode.read(preferences).pauseMillis;
+        continuous = !shortUtterance && preferences.getBoolean(CONTINUOUS, false);
+        int maxSeconds = shortUtterance ? VoiceOptions.shortSeconds(preferences)
+            : continuous ? CONTINUOUS_SECONDS : SEGMENT_SECONDS;
+        int pauseMillis = continuous || releaseToStop ? 0
+            : shortUtterance ? VoiceOptions.shortPause(preferences) : EndMode.read(preferences).pauseMillis;
+        String language = VoiceOptions.language(preferences);
         autoStop = pauseMillis > 0;
         considerUsage = personal;
         termRules = terms;
@@ -239,12 +293,12 @@ public final class InlineVoice {
         show(State.STARTING, "");
         boolean keepListening = continuous;
         recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy, normalize,
-            autoInsert, pauseMillis, requested, maxSeconds, keepListening));
+            autoInsert, pauseMillis, requested, maxSeconds, keepListening, language));
     }
 
     private void record(VoiceCapture take, InputConnection connection, boolean useContext, String fallback,
             boolean prose, String terms, Set<String> remembered, boolean tidy, boolean normalize, boolean autoInsert,
-            int pauseMillis, long requested, int maxSeconds, boolean keepListening) {
+            int pauseMillis, long requested, int maxSeconds, boolean keepListening, String language) {
         try {
             float[] samples = take.record(() -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
@@ -260,13 +314,13 @@ public final class InlineVoice {
             }), maxSeconds, pauseMillis);
             if (take.cancel) return;
             if (samples.length == 0) {
-                finish(take, null, "", null, -1, null, "没有听清", -1, -1);
+                finish(take, null, "", null, -1, null, t("没有听清", "No speech detected"), -1, -1);
                 return;
             }
             main.post(() -> { if (capture == take) show(State.DECODING, ""); });
             String prefix = useContext ? nearbyText(connection, fallback) : "";
             if (take.cancel) return;
-            runtime.decode(service.getAssets(), take, samples, prefix, keepListening, new VoiceRuntime.Result() {
+            runtime.decode(service.getAssets(), take, samples, prefix, keepListening, language, new VoiceRuntime.Result() {
                 @Override public void decoded(String text, VoicePhraseHints.Suggestion hint, long firstMs) {
                     if (!prose) hint = null;
                     DictationEditor.Draft result = text.isEmpty() ? null
@@ -278,14 +332,14 @@ public final class InlineVoice {
                     int cursor = !take.cancel && autoInsert && result != null && result.suggested == null
                         && result.formatted.length() <= 4096 && !result.raw.equals(result.formatted)
                         ? restorableCursor(connection, "") : -1;
-                    finish(take, result, example, alternate, firstMs, samples, "没有听清", cursor, version);
+                    finish(take, result, example, alternate, firstMs, samples, t("没有听清", "No speech detected"), cursor, version);
                 }
 
-                @Override public void failed() { finish(take, null, "", null, -1, null, "识别中断，请重试", -1, -1); }
+                @Override public void failed() { finish(take, null, "", null, -1, null, t("识别中断，请重试", "Transcription stopped. Try again."), -1, -1); }
             });
         } catch (IOException | RuntimeException | LinkageError error) {
             Log.e(VoiceRuntime.TAG, "Recording failed: " + error.getClass().getSimpleName());
-            finish(take, null, "", null, -1, null, "录音中断，请重试", -1, -1);
+            finish(take, null, "", null, -1, null, t("录音中断，请重试", "Recording stopped. Try again."), -1, -1);
         }
     }
 
@@ -308,7 +362,7 @@ public final class InlineVoice {
             finishAt = take.endedAt;
             responseMs = SystemClock.elapsedRealtime() - finishAt;
             if (result == null || result.formatted.isEmpty()) {
-                show(State.RETRY, result == null ? error : "没有可插入的内容");
+                show(State.RETRY, result == null ? error : t("没有可插入的内容", "There is no text to insert"));
                 return;
             }
             EditorInfo editor = service.getCurrentInputEditorInfo();
@@ -365,7 +419,7 @@ public final class InlineVoice {
         if (panel == null || state != State.REVIEW || draft == null || connection != editorConnection || privateEditor()) return;
         String selected = selectedDraft();
         if (!connection.commitText(selected, 1)) {
-            show(State.REVIEW, "写入失败，可以再试一次");
+            show(State.REVIEW, t("写入失败，可以再试一次", "Could not insert the text. Try again."));
             return;
         }
         if (!PrivacyControls.INSTANCE.getEnabled()) {
@@ -406,7 +460,7 @@ public final class InlineVoice {
     private void showUndo(FrameLayout host, InputConnection connection, int from, String inserted, String raw) {
         undoCursor = from + inserted.length();
         UiStyle style = new UiStyle(service);
-        undoButton = style.button("换回原文", true, () -> {
+        undoButton = style.button(t("换回原文", "Use original text"), true, () -> {
             int expected = undoCursor;
             clearUndo();
             if (service.getCurrentInputConnection() != connection || restorableCursor(connection, inserted) != expected) return;
@@ -418,7 +472,7 @@ public final class InlineVoice {
             FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.TOP | Gravity.CENTER_HORIZONTAL);
         host.addView(undoButton, layout);
         undoButton.setElevation(style.dp(8));
-        undoButton.announceForAccessibility("已插入整理稿，可换回原文");
+        undoButton.announceForAccessibility(t("已插入整理稿，可换回原文", "Formatted text inserted. You can restore the original."));
         main.postDelayed(dismissUndo, 8000);
     }
 
@@ -445,13 +499,13 @@ public final class InlineVoice {
     private void review(String problem) {
         List<Revision> options = new ArrayList<>(3);
         List<String> labels = new ArrayList<>(3);
-        addRevision(options, labels, Revision.RAW, "原文");
-        addRevision(options, labels, Revision.SUGGESTED, "术语建议");
+        addRevision(options, labels, Revision.RAW, t("原文", "Original"));
+        addRevision(options, labels, Revision.SUGGESTED, t("术语建议", "Terms"));
         if (revision == Revision.FORMATTED) {
-            addRevision(options, labels, Revision.FORMATTED, tidyOnStop ? "整理" : "已用术语");
+            addRevision(options, labels, Revision.FORMATTED, tidyOnStop ? t("整理", "Formatted") : t("已用术语", "Terms applied"));
         }
-        addRevision(options, labels, Revision.POLISHED, "整理");
-        addRevision(options, labels, Revision.FORMATTED, tidyOnStop ? "整理" : "已用术语");
+        addRevision(options, labels, Revision.POLISHED, t("整理", "Formatted"));
+        addRevision(options, labels, Revision.FORMATTED, tidyOnStop ? t("整理", "Formatted") : t("已用术语", "Terms applied"));
         int selected = options.indexOf(revision);
         if (selected < 0) {
             String draftText = selectedDraft();
@@ -461,9 +515,9 @@ public final class InlineVoice {
             if (selected < 0) selected = 0;
             revision = options.get(selected);
         }
-        String term = revision == Revision.SUGGESTED && willRememberCorrection() ? " · 插入后记住更正" :
+        String term = revision == Revision.SUGGESTED && willRememberCorrection() ? t(" · 插入后记住更正", " · Remember correction on insert") :
             suggestionExample.isEmpty() ? "" : " · " + suggestionExample;
-        String duration = String.format(java.util.Locale.ROOT, "本次 %.2f 秒", responseMs / 1000.0);
+        String duration = String.format(java.util.Locale.ROOT, t("本次 %.2f 秒", "Ready in %.2f s"), responseMs / 1000.0);
         panel.review(selectedDraft(), duration + term, problem, labels.toArray(new String[0]), selected,
             index -> { revision = options.get(index); show(State.REVIEW, ""); },
             recording == null ? null : this::playRecording, this::startCapture, this::insert);
@@ -506,13 +560,13 @@ public final class InlineVoice {
                         main.postDelayed(() -> { if (playback == ready) stopPlayback(); }, 100L + 1000L * pcm.length / VoiceEngine.RATE);
                     } catch (RuntimeException error) {
                         ready.release();
-                        if (panel != null && state == State.REVIEW) review("试听失败，可以直接插入文字");
+                        if (panel != null && state == State.REVIEW) review(t("试听失败，可以直接插入文字", "Could not play this take. You can still insert the text."));
                     }
                 });
             } catch (RuntimeException error) {
                 if (track != null) track.release();
                 main.post(() -> {
-                    if (playbackToken == token && panel != null && state == State.REVIEW) review("试听失败，可以直接插入文字");
+                    if (playbackToken == token && panel != null && state == State.REVIEW) review(t("试听失败，可以直接插入文字", "Could not play this take. You can still insert the text."));
                 });
             }
         });
@@ -531,15 +585,15 @@ public final class InlineVoice {
         if (next != State.RECORDING) main.removeCallbacks(countdown);
         if (panel == null) return;
         switch (next) {
-            case READY: panel.microphone("点麦克风开始", "", false, false, null); break;
-            case STARTING: panel.microphone("正在打开麦克风…", "", true, false, this::close); break;
-            case RECORDING: panel.microphone("正在听", continuous ? "连续录音 · 点停止识别" :
-                autoStop ? "说完停一下，或点停止" : "说完点停止", true, true, this::close); break;
-            case DECODING: panel.waiting("在手机上识别", this::close); break;
+            case READY: panel.microphone(t("点麦克风开始", "Tap the microphone to start"), "", false, false, null); break;
+            case STARTING: panel.microphone(t("正在打开麦克风…", "Starting the microphone…"), "", true, false, this::close); break;
+            case RECORDING: panel.microphone(t("正在听", "Listening"), releaseToStop ? t("松开空格开始识别", "Release the spacebar to transcribe") : continuous ? t("连续录音 · 点停止识别", "Continuous recording · Tap Stop to transcribe") :
+                autoStop ? t("说完停一下，或点停止", "Pause or tap Stop when finished") : t("说完点停止", "Tap Stop when finished"), true, true, this::close); break;
+            case DECODING: panel.waiting(t("在手机上识别", "Transcribing on your phone"), this::close); break;
             case REVIEW: review(problem); break;
-            case RETRY: panel.error(problem, "重说", this::startCapture); break;
+            case RETRY: panel.error(problem, t("重说", "Retry"), this::startCapture); break;
             case UNAVAILABLE:
-                panel.error(problem, "打开语音设置", !privateEditor() && !hasMic() ? () -> {
+                panel.error(problem, t("打开语音设置", "Open voice settings"), !privateEditor() && !hasMic() ? () -> {
                     close();
                     service.startActivity(new Intent(service, UnifiedSettingsActivity.class)
                         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK).putExtra("voice", true));

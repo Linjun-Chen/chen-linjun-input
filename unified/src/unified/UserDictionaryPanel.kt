@@ -35,11 +35,12 @@ internal class UserDictionaryPanel(
     private val activity: ComponentActivity,
     private val rebuild: () -> Unit,
 ) {
+    private fun t(zh: String, en: String) = UiLanguage.text(activity, zh, en)
     private val importers = Dictionary.entries.associateWith { dictionary ->
         activity.registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
-            if (uri != null) withPage(dictionary) { page -> page.load("正在导入…") {
+            if (uri != null) withPage(dictionary) { page -> page.load(t("正在导入…", "Importing…")) {
                 val count = LearningSync.importUserWords(activity, dictionary, uri)
-                "已导入或更新 $count 条。"
+                t("已导入或更新 $count 条。", "Imported or updated $count entries.")
             } }
         }
     }
@@ -60,8 +61,8 @@ internal class UserDictionaryPanel(
 
     fun open() {
         if (PrivacyControls.enabled) {
-            AlertDialog.Builder(activity).setMessage("请退出隐私模式后使用用户词典。")
-                .setPositiveButton("关闭", null).show()
+            AlertDialog.Builder(activity).setMessage(t("请退出隐私模式后使用用户词典。", "Exit private mode to use the user dictionary."))
+                .setPositiveButton(t("关闭", "Close"), null).show()
             return
         }
         show(Dictionary.CHINESE)
@@ -71,14 +72,14 @@ internal class UserDictionaryPanel(
         page?.dismiss()
         return WordsPage(dictionary).also {
             page = it
-            if (load) it.load("正在读取词频…")
+            if (load) it.load(t("正在读取词频…", "Loading learned words…"))
         }
     }
 
     private fun export(dictionary: Dictionary, uri: Uri) = withPage(dictionary) { page ->
-        page.load("正在导出…") {
+        page.load(t("正在导出…", "Exporting…")) {
             LearningSync.exportUserWords(activity, dictionary, uri)
-            "已导出并回读校验。"
+            t("已导出并回读校验。", "Exported and verified.")
         }
     }
 
@@ -90,7 +91,7 @@ internal class UserDictionaryPanel(
             isFocusableInTouchMode = true
         }
         private val search = EditText(activity).apply {
-            hint = "搜索词语或编码"
+            hint = t("搜索词语或编码", "Search words or codes")
             inputType = InputType.TYPE_CLASS_TEXT or InputType.TYPE_TEXT_FLAG_NO_SUGGESTIONS
             importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
             setSingleLine()
@@ -109,12 +110,12 @@ internal class UserDictionaryPanel(
         private var byCount = true
         private var loading = false
         private val adapter = WordsAdapter()
-        private val delete = style.button("移除所选", false) { confirmRemoval() }
-        private val tools = style.button("词典工具", false) { showTools() }
+        private val delete = style.button(t("移除所选", "Remove selected"), false) { confirmRemoval() }
+        private val tools = style.button(t("词典工具", "Dictionary tools"), false) { showTools() }
         private val languages = Dictionary.entries.map { item ->
-            style.button(item.title, item == dictionary) { show(item) }
+            style.button(item.label(activity), item == dictionary) { show(item) }
         }
-        private val order = style.button("按词频", false) {
+        private val order = style.button(t("按词频", "By frequency"), false) {
             byCount = !byCount
             update()
         }
@@ -133,8 +134,8 @@ internal class UserDictionaryPanel(
                 selected.clear()
                 update()
             }
-            dialog = AlertDialog.Builder(activity).setTitle("用户词典").setView(root)
-                .setPositiveButton("关闭", null).show()
+            dialog = AlertDialog.Builder(activity).setTitle(t("用户词典", "User dictionary")).setView(root)
+                .setPositiveButton(t("关闭", "Close"), null).show()
             dialog.setOnDismissListener { if (page === this) page = null }
             dialog.window?.apply {
                 setSoftInputMode(WindowManager.LayoutParams.SOFT_INPUT_ADJUST_RESIZE or
@@ -176,7 +177,7 @@ internal class UserDictionaryPanel(
                         while (PrivacyControls.keyboardActive) delay(30)
                         true
                     }
-                    if (hidden != true) throw IOException("请收起键盘后重试。")
+                    if (hidden != true) throw IOException(t("请收起键盘后重试。", "Close the keyboard and try again."))
                     val feedback = operation?.invoke()
                     selected.clear()
                     val entries = LearningSync.userWords(dictionary)
@@ -206,14 +207,14 @@ internal class UserDictionaryPanel(
                 it.text.contains(query, ignoreCase = true) || it.code.contains(query, ignoreCase = true)
             }
             summary.text = when {
-                loading -> "${dictionary.title}词典"
-                words.isEmpty() -> "${dictionary.title}暂无学习词。选词后可刷新，或导入 TSV。"
-                matches.isEmpty() -> "没有匹配的词语"
-                else -> "${dictionary.title} · ${matches.size}/${words.size} 条 · 已选 ${selected.size} 条"
+                loading -> t("${dictionary.label(activity)}词典", "${dictionary.label(activity)} dictionary")
+                words.isEmpty() -> t("${dictionary.label(activity)}暂无学习词。选词后可刷新，或导入 TSV。", "No learned ${dictionary.label(activity)} words. Select candidates and refresh, or import a TSV.")
+                matches.isEmpty() -> t("没有匹配的词语", "No matching words")
+                else -> t("${dictionary.label(activity)} · ${matches.size}/${words.size} 条 · 已选 ${selected.size} 条", "${dictionary.label(activity)} · ${matches.size} of ${words.size} entries · ${selected.size} selected")
             }
             result.visibility = if (result.text.isNullOrEmpty()) View.GONE else View.VISIBLE
             search.isEnabled = !loading
-            order.text = if (byCount) "按词频" else "按词语"
+            order.text = if (byCount) t("按词频", "By frequency") else t("按词语", "By word")
             order.isEnabled = !loading
             for ((index, button) in languages.withIndex()) {
                 button.isEnabled = !loading && Dictionary.entries[index] != dictionary
@@ -226,12 +227,12 @@ internal class UserDictionaryPanel(
         private fun confirmRemoval() {
             hideSearch()
             val pending = selected.toList()
-            AlertDialog.Builder(activity).setTitle("移除选中的 ${pending.size} 条学习记录？")
-                .setMessage("此操作只影响当前语言的学习记录。基础词库仍可使用。")
-                .setNegativeButton("取消", null)
-                .setPositiveButton("移除") { _, _ -> load("正在移除…") {
+            AlertDialog.Builder(activity).setTitle(t("移除选中的 ${pending.size} 条学习记录？", "Remove ${pending.size} selected learning records?"))
+                .setMessage(t("此操作只影响当前语言的学习记录。基础词库仍可使用。", "Removes learned entries in this language. The base dictionary remains available."))
+                .setNegativeButton(t("取消", "Cancel"), null)
+                .setPositiveButton(t("移除", "Remove")) { _, _ -> load(t("正在移除…", "Removing…")) {
                     val count = LearningSync.editUserWords(activity, dictionary, pending) { -1 }
-                    "已移除并回读 $count 条。"
+                    t("已移除并回读 $count 条。", "Removed and verified $count entries.")
                 } }.show()
         }
 
@@ -239,35 +240,35 @@ internal class UserDictionaryPanel(
             if (loading) return
             hideSearch()
             val dialog = AlertDialog.Builder(activity).setTitle(word.text)
-                .setMessage("${word.code} · 当前词频 ${word.count}\n调整本机词频。同步时仍按所选合并规则交换。")
-                .setNegativeButton("关闭", null)
-                .setNeutralButton("降低词频") { _, _ -> adjust(word, -1) }
-                .setPositiveButton("提升词频") { _, _ -> adjust(word, 1) }.show()
+                .setMessage(t("${word.code} · 当前词频 ${word.count}\n调整本机词频。同步时仍按所选合并规则交换。", "${word.code} · Count ${word.count}\nChange this device’s count. Sync still follows your selected merge rule."))
+                .setNegativeButton(t("关闭", "Close"), null)
+                .setNeutralButton(t("降低词频", "Lower frequency")) { _, _ -> adjust(word, -1) }
+                .setPositiveButton(t("提升词频", "Raise frequency")) { _, _ -> adjust(word, 1) }.show()
             dialog.getButton(AlertDialog.BUTTON_NEUTRAL).isEnabled = word.count > 1
             dialog.getButton(AlertDialog.BUTTON_POSITIVE).isEnabled = word.count < Int.MAX_VALUE - 1
         }
 
-        private fun adjust(word: UserWord, increment: Int) = load("正在调整词频…") {
+        private fun adjust(word: UserWord, increment: Int) = load(t("正在调整词频…", "Updating frequency…")) {
             LearningSync.editUserWords(activity, dictionary, listOf(word)) { it.count + increment }
-            "已回读新词频 ${word.count + increment}。"
+            t("已回读新词频 ${word.count + increment}。", "Verified new count ${word.count + increment}.")
         }
 
         private fun showTools() {
             hideSearch()
-            AlertDialog.Builder(activity).setTitle("词典工具")
-                .setItems(arrayOf("刷新词典", "导入 TSV", "导出 TSV", "重建索引")) { _, index ->
+            AlertDialog.Builder(activity).setTitle(t("词典工具", "Dictionary tools"))
+                .setItems(arrayOf(t("刷新词典", "Refresh dictionary"), t("导入 TSV", "Import TSV"), t("导出 TSV", "Export TSV"), t("重建索引", "Rebuild index"))) { _, index ->
                     when (index) {
-                        0 -> load("正在刷新…")
-                        1 -> AlertDialog.Builder(activity).setTitle("导入${dictionary.title}词频")
-                            .setMessage("选择 UTF-8 TSV。每行是词语、编码和可选次数，以 Tab 分隔。同编码保留较高次数。")
-                            .setNegativeButton("取消", null)
-                            .setPositiveButton("选择文件") { _, _ -> importers.getValue(dictionary).launch(arrayOf("*/*")) }
+                        0 -> load(t("正在刷新…", "Refreshing…"))
+                        1 -> AlertDialog.Builder(activity).setTitle(t("导入${dictionary.label(activity)}词频", "Import learned ${dictionary.label(activity)} words"))
+                            .setMessage(t("选择 UTF-8 TSV。每行是词语、编码和可选次数，以 Tab 分隔。同编码保留较高次数。", "Choose a UTF-8 TSV with a word, a code and an optional count per line. Duplicate entries keep the higher count."))
+                            .setNegativeButton(t("取消", "Cancel"), null)
+                            .setPositiveButton(t("选择文件", "Choose file")) { _, _ -> importers.getValue(dictionary).launch(arrayOf("*/*")) }
                             .show()
                         2 -> exporters.getValue(dictionary).launch("${dictionary.database}-learning.tsv")
-                        3 -> AlertDialog.Builder(activity).setTitle("重建输入索引？")
-                            .setMessage("重新部署方案、编码和短语。完成后会显示耗时和警告。")
-                            .setNegativeButton("取消", null)
-                            .setPositiveButton("重建") { _, _ -> dismiss(); rebuild() }.show()
+                        3 -> AlertDialog.Builder(activity).setTitle(t("重建输入索引？", "Rebuild input index?"))
+                            .setMessage(t("重新部署方案、编码和短语。完成后会显示耗时和警告。", "Redeploy schemes, codes and phrases, then show the time taken and any warnings."))
+                            .setNegativeButton(t("取消", "Cancel"), null)
+                            .setPositiveButton(t("重建", "Rebuild")) { _, _ -> dismiss(); rebuild() }.show()
                     }
                 }.show()
         }
@@ -290,10 +291,10 @@ internal class UserDictionaryPanel(
                     setOnCheckedChangeListener(null)
                     isChecked = item in selected
                     isEnabled = !loading
-                    contentDescription = "选择 ${item.text} ${item.code}"
+                    contentDescription = t("选择 ${item.text} ${item.code}", "Select ${item.text} ${item.code}")
                     setOnCheckedChangeListener { _, checked ->
                         if (checked) selected.add(item) else selected.remove(item)
-                        summary.text = "${dictionary.title} · ${matches.size}/${words.size} 条 · 已选 ${selected.size} 条"
+                        summary.text = t("${dictionary.label(activity)} · ${matches.size}/${words.size} 条 · 已选 ${selected.size} 条", "${dictionary.label(activity)} · ${matches.size} of ${words.size} entries · ${selected.size} selected")
                         delete.isEnabled = selected.isNotEmpty()
                     }
                 }

@@ -21,6 +21,7 @@ final class VoicePanel extends FrameLayout {
     private final LinearLayout actions;
     private final FrameLayout body;
     private final TextView title;
+    private final TextView language;
     private final TextView status;
     private final TextView note;
     private final ImageButton mic;
@@ -46,12 +47,12 @@ final class VoicePanel extends FrameLayout {
 
         LinearLayout header = new LinearLayout(context);
         header.setGravity(Gravity.CENTER_VERTICAL);
-        ImageButton backButton = style.icon(R.drawable.arrow_back, "返回键盘", style.control,
+        ImageButton backButton = style.icon(R.drawable.arrow_back, t("返回键盘", "Return to keyboard"), style.control,
             style.ink, 13, back);
         header.addView(backButton, new LinearLayout.LayoutParams(style.dp(48), style.dp(48)));
-        title = centered("离线语音", 17, style.ink, true);
+        title = centered(t("离线语音", "Offline dictation"), 17, style.ink, true);
         header.addView(title, new LinearLayout.LayoutParams(0, -2, 1));
-        TextView language = centered("中英", 13, style.muted, false);
+        language = centered(t("中英", "ZH/EN"), 13, style.muted, false);
         header.addView(language, new LinearLayout.LayoutParams(style.dp(48), -2));
         header.setMinimumHeight(style.dp(48));
         stack.addView(header, new LinearLayout.LayoutParams(-1, -2));
@@ -68,7 +69,7 @@ final class VoicePanel extends FrameLayout {
         status = centered("", 16, style.ink, true);
         status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         controls.addView(status, new LinearLayout.LayoutParams(-1, -2));
-        mic = style.icon(R.drawable.mic, "开始录音", style.accent, style.onAccent, 28, recordOrStop);
+        mic = style.icon(R.drawable.mic, t("开始录音", "Start recording"), style.accent, style.onAccent, 28, recordOrStop);
         int diameter = style.dp(compact ? 48 : 62);
         LinearLayout.LayoutParams microphone = new LinearLayout.LayoutParams(diameter, diameter);
         microphone.setMargins(0, style.dp(6), 0, style.dp(3));
@@ -88,11 +89,11 @@ final class VoicePanel extends FrameLayout {
     void microphone(String text, String hint, boolean active, boolean listening, Runnable cancel) {
         boolean visible = controls.getParent() == body;
         useBody(controls);
-        title.setText("离线语音");
+        title.setText(t("离线语音", "Offline dictation"));
         status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         status.setText(text);
         mic.setImageResource(active ? R.drawable.stop : R.drawable.mic);
-        mic.setContentDescription(active ? "结束录音" : "开始录音");
+        mic.setContentDescription(active ? t("结束录音", "Stop recording") : t("开始录音", "Start recording"));
         mic.setColorFilter(active ? style.onRecord : style.onAccent);
         mic.setBackground(style.ripple(active ? style.record : style.accent, 28));
         if (!visible || !listening) level.setProgress(0);
@@ -102,7 +103,13 @@ final class VoicePanel extends FrameLayout {
 
     void secondsLeft(int seconds) {
         status.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_NONE);
-        status.setText("正在听 · 剩余 " + seconds + " 秒");
+        status.setText(t("正在听 · 剩余 " + seconds + " 秒", "Listening · " + seconds + " s left"));
+    }
+
+    void language(String label) { language.setText(label); }
+
+    private String t(String chinese, String english) {
+        return "zh".equals(getResources().getConfiguration().getLocales().get(0).getLanguage()) ? chinese : english;
     }
 
     void level(float value) {
@@ -112,7 +119,7 @@ final class VoicePanel extends FrameLayout {
     void waiting(String hint, Runnable cancel) {
         LinearLayout content = style.column();
         content.setGravity(Gravity.CENTER);
-        TextView text = centered("正在识别…", 16, style.ink, true);
+        TextView text = centered(t("正在识别…", "Transcribing…"), 16, style.ink, true);
         text.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         content.addView(text, new LinearLayout.LayoutParams(-1, -2));
         ProgressBar activity = new ProgressBar(getContext(), null, android.R.attr.progressBarStyleHorizontal);
@@ -127,7 +134,7 @@ final class VoicePanel extends FrameLayout {
     }
 
     void error(String text, String action, Runnable onAction) {
-        title.setText("离线语音");
+        title.setText(t("离线语音", "Offline dictation"));
         TextView problem = centered(text, 16, style.ink, true);
         problem.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         useBody(problem);
@@ -138,7 +145,7 @@ final class VoicePanel extends FrameLayout {
 
     void review(String draft, String detail, String error, String[] labels, int selected,
             java.util.function.IntConsumer choose, Runnable play, Runnable retry, Runnable insert) {
-        title.setText("听写结果");
+        title.setText(t("听写结果", "Dictation result"));
         LinearLayout content = style.column();
         content.setPadding(style.dp(10), style.dp(4), style.dp(10), style.dp(4));
 
@@ -170,9 +177,9 @@ final class VoicePanel extends FrameLayout {
 
         actions.setVisibility(VISIBLE);
         actions.removeAllViews();
-        if (play != null) addAction("试听", false, 1, play, true);
-        addAction("重说", false, 1, retry, true);
-        addAction("插入并返回", true, 2, insert, false);
+        if (play != null) addAction(t("试听", "Play"), false, 1, play, true);
+        addAction(t("重说", "Retry"), false, 1, retry, true);
+        addAction(t("插入并返回", "Insert and return"), true, 2, insert, false);
     }
 
     private void addAction(String label, boolean primary, int weight, Runnable run, boolean gap) {
@@ -198,7 +205,7 @@ final class VoicePanel extends FrameLayout {
         actions.removeAllViews();
         actions.addView(note, actionWidth(3));
         note.setText(words);
-        if (cancel != null) addAction("取消", false, 1, cancel, false);
+        if (cancel != null) addAction(t("取消", "Cancel"), false, 1, cancel, false);
     }
 
     private LinearLayout.LayoutParams actionWidth(int weight) {

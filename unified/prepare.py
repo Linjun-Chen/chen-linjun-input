@@ -96,12 +96,13 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10016"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.16"'),
+        ("versionCode = 20261101", "versionCode = 10017"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.17"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
-         'resValue("string", "trime_app_name", "@string/unified_app_name")'),
+         'resValue("string", "trime_app_name", if (providers.gradleProperty("isolatedPreview").orNull == "true") '
+         '"@string/unified_qa_name" else "@string/unified_app_name")'),
         ('            applicationIdSuffix = ".debug"\n',
          '            if (providers.gradleProperty("isolatedPreview").orNull == "true") applicationIdSuffix = ".qa"\n'),
         ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar", "libs/foxlet.aar"))\n    ksp(project(":codegen"))'),
@@ -116,9 +117,7 @@ def apply_overlay(source, output):
         ('        android:icon="@mipmap/ic_app_icon"', '        android:icon="@drawable/unified_app_icon"'),
         ('        android:roundIcon="@mipmap/ic_app_icon_round"', '        android:roundIcon="@drawable/unified_app_icon"'),
         ('        android:label="@string/trime_app_name"\n        android:roundIcon',
-         '        android:label="@string/unified_app_name"\n        android:roundIcon'),
-        ('            android:label="@string/trime_app_name"\n            android:permission',
-         '            android:label="@string/unified_app_name"\n            android:permission'),
+         '        android:label="@string/trime_app_name"\n        android:localeConfig="@xml/unified_locales"\n        android:roundIcon'),
         ('        <!-- Settings activity -->',
          '        <provider android:name=".unified.GifFileProvider" android:authorities="${applicationId}.gifs"\n'
          '            android:exported="false" android:grantUriPermissions="true">\n'
@@ -270,7 +269,17 @@ def apply_overlay(source, output):
          "        hideKeyboardButton.refreshColors()\n        voiceButton.refreshColors()\n"),
     ])
     patch(source, output, KOTLIN + "ime/bar/ui/ToolButton.kt", [
+        ("import com.osfans.trime.ime.keyboard.KeyboardWindow\n",
+         "import com.osfans.trime.ime.keyboard.KeyboardWindow\nimport com.osfans.trime.unified.UiLanguage\n"),
         ("            applyIconTint()\n", "            applyIconTint()\n            label.setTextColor(scope.colors.candidateTextColor)\n"),
+        ("            label.text = if (useLocalImage || style.isEmpty()) actionLabel else style\n", '''            val caption = if (useLocalImage || style.isEmpty()) actionLabel else style
+            label.text = when (caption) {
+                "工具" -> UiLanguage.text(context, caption, "Tools")
+                "剪贴板" -> UiLanguage.text(context, caption, "Clipboard")
+                "表情" -> UiLanguage.text(context, caption, "Emoji")
+                else -> caption
+            }
+'''),
         ("    fun setIcon(@DrawableRes src: Int) {", '''    fun setText(text: String) {
         label.text = text
         label.textSize = 14f
@@ -283,21 +292,23 @@ def apply_overlay(source, output):
     fun setIcon(@DrawableRes src: Int) {'''),
     ])
     patch(source, output, KOTLIN + "ime/bar/ui/TabUi.kt", [
+        ("import com.osfans.trime.R\n", "import com.osfans.trime.R\nimport com.osfans.trime.unified.UiLanguage\n"),
         ("    fun setTitle(title: String) {", '''    fun setTitle(title: String) {
         backButton.isVisible = true
-        backButton.contentDescription = "返回键盘"
+        backButton.contentDescription = UiLanguage.text(ctx, "返回键盘", "Back to keyboard")
         titleText.isVisible = true'''),
     ])
     patch(source, output, KOTLIN + "ime/bar/ui/CandidateUi.kt", [
         ("lParams(dp(40)) {", "lParams(dp(44)) {"),
     ])
     patch(source, output, KOTLIN + "ime/bar/InputBarDelegate.kt", [
+        ("import com.osfans.trime.R\n", "import com.osfans.trime.R\nimport com.osfans.trime.unified.UiLanguage\n"),
         ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_more_24)",
-         '''        candidateUi.unrollButton.setText("更多")
-        candidateUi.unrollButton.contentDescription = "更多候选"'''),
+         '''        candidateUi.unrollButton.setText(UiLanguage.text(context, "更多", "More"))
+        candidateUi.unrollButton.contentDescription = UiLanguage.text(context, "更多候选", "More candidates")'''),
         ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_less_24)",
-         '''        candidateUi.unrollButton.setText("收起")
-        candidateUi.unrollButton.contentDescription = "收起候选，返回键盘"'''),
+         '''        candidateUi.unrollButton.setText(UiLanguage.text(context, "收起", "Close"))
+        candidateUi.unrollButton.contentDescription = UiLanguage.text(context, "收起候选，返回键盘", "Close candidates and return to the keyboard")'''),
     ])
     patch(source, output, KOTLIN + "ime/candidates/unrolled/UnrolledCandidateLayout.kt", [
         ("isVerticalScrollBarEnabled = false", "isVerticalScrollBarEnabled = true"),
@@ -372,6 +383,13 @@ def apply_overlay(source, output):
          "        val keyboard = inputView ?: return\n"
          "        if (inlineVoice.open(keyboard, keyboard.keyboardView.height)) postRimeJob { commitComposition() }\n"
          "    }\n\n"
+         "    fun openSpaceVoice(hold: Boolean): Boolean {\n"
+         "        val keyboard = inputView ?: return false\n"
+         "        if (!inlineVoice.openShort(keyboard, keyboard.keyboardView.height, hold)) return false\n"
+         "        postRimeJob { commitComposition() }\n"
+         "        return true\n"
+         "    }\n\n"
+         "    fun releaseSpaceVoice(canceled: Boolean) = inlineVoice.releaseSpace(canceled)\n\n"
          "    private fun replaceInputView(scope: ThemeScope): InputView {\n"
          "        keyboardPreinflated = false\n"
          "        inlineVoice.close()"),
@@ -503,6 +521,22 @@ def apply_overlay(source, output):
 
             private fun handleLiquidKeyboard(arg: String) {'''),
     ])
+    patch(source, output, KOTLIN + "TrimeApplication.kt", [
+        ("import androidx.preference.PreferenceManager\n",
+         "import androidx.preference.PreferenceManager\nimport androidx.work.Configuration as WorkConfiguration\n"),
+        ("class TrimeApplication : Application() {\n",
+         "class TrimeApplication : Application(), WorkConfiguration.Provider {\n"
+         "    override val workManagerConfiguration: WorkConfiguration\n"
+         "        get() = WorkConfiguration.Builder().build()\n\n"),
+        ("    override fun onCreate() {\n        super.onCreate()\n",
+         "    override fun onCreate() {\n        super.onCreate()\n"
+         "        if (com.osfans.trime.unified.ImeDiagnostics.isIsolatedProcess(this)) return\n"),
+        ("        instance = this\n", "        instance = this\n        com.osfans.trime.unified.ImeDiagnostics.install(ctx)\n"),
+    ])
+    patch(source, output, KOTLIN + "worker/BackgroundSyncWork.kt", [
+        ("import androidx.work.Configuration\n", ""),
+        ("            WorkManager.initialize(context, Configuration.Builder().build())\n", ""),
+    ])
     apply_diagnostics(source, output)
     apply_settings_shortcuts(source, output)
     apply_privacy(source, output)
@@ -518,17 +552,6 @@ def apply_overlay(source, output):
     (app / "assets").mkdir(exist_ok=True)
     for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
-    save(app / "res/values/unified.xml", '''<resources>
-    <string name="unified_app_name">随身输入</string>
-    <string name="unified_voice_button">离线语音</string>
-    <string name="unified_keyboard_height">键盘高度</string>
-    <string name="unified_candidate_font">候选字号</string>
-    <string name="unified_feedback_managed">在随身输入的外观页修改</string>
-    <string name="unified_candidate_previous_page">‹ 上一页</string>
-    <string name="unified_candidate_next_page">下一页 ›</string>
-    <string name="unified_candidate_page_number">第 %1$d 页</string>
-</resources>
-''')
     voice = BRIDGE / "voice"
     for filename in ("VoicePanel.java", "VoiceCapture.java", "VoiceEngine.java", "VoiceRuntime.java", "VoicePhraseHints.java", "SpeechSegments.java"):
         java = (voice / filename).read_text(encoding="utf-8")
@@ -726,19 +749,80 @@ def apply_keyboard_access(source, output):
     patch(source, output, KOTLIN + "ime/keyboard/KeyView.kt", [
         ("import android.view.KeyEvent\n",
          "import android.view.KeyEvent\nimport android.view.View\n"
-         "import android.view.accessibility.AccessibilityNodeInfo\nimport android.os.Bundle\n"),
+         "import android.view.accessibility.AccessibilityNodeInfo\nimport android.os.Bundle\n"
+         "import com.osfans.trime.R\nimport com.osfans.trime.unified.UiLanguage\n"
+         "import com.osfans.trime.unified.VoiceOptions\nimport com.osfans.trime.unified.VoiceOptions.SpaceAction\n"),
+        ("    private val deletedTextBuffer", '''    private val isSpace get() = key.getCode(KeyBehavior.CLICK) == KeyEvent.KEYCODE_SPACE
+    private var holdingSpaceVoice = false
+
+    override fun longPressDelayMs(default: Int): Int =
+        if (isSpace && VoiceOptions.spaceAction(context) != SpaceAction.OFF) VoiceOptions.holdDelay(context) else default
+
+    private val deletedTextBuffer'''),
         ("        hasPopup = key.popup.isNotEmpty()\n",
          "        hasPopup = key.popup.isNotEmpty()\n"
          "        importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_YES\n"),
+        ('''            if (it == "enter_labels") keyboardView.labelEnter else it
+''', '''            when (it) {
+                "enter_labels" -> keyboardView.labelEnter
+                "中/英" -> UiLanguage.text(context, it, "ZH/EN")
+                "退格" -> UiLanguage.text(context, it, "⌫")
+                else -> it
+            }
+'''),
+        ("        val symbol = key.symbolLabel\n", '''        val symbol = when (val caption = key.symbolLabel) {
+            "中文" -> UiLanguage.text(context, caption, "ZH")
+            "英文" -> UiLanguage.text(context, caption, "EN")
+            "符号" -> UiLanguage.text(context, caption, "Sym")
+            "剪切" -> UiLanguage.text(context, caption, "Cut")
+            "复制" -> UiLanguage.text(context, caption, "Copy")
+            "粘贴" -> UiLanguage.text(context, caption, "Paste")
+            "全选" -> UiLanguage.text(context, caption, "All")
+            "菜单" -> UiLanguage.text(context, caption, "Menu")
+            else -> caption
+        }
+'''),
+        ("        onPress = {\n", '''        onPress = {
+            if (isSpace) hasLongPress = VoiceOptions.spaceAction(context) != SpaceAction.OFF ||
+                key.hasAction(KeyBehavior.LONG_CLICK)
+'''),
+        ("        onRelease = { behavior, isFromLongPress ->\n", '''        onRelease = release@{ behavior, isFromLongPress ->
+            if (holdingSpaceVoice) {
+                holdingSpaceVoice = false
+                if (keyboard.firstPressedKeyIndex == id) keyboard.firstPressedKeyIndex = -1
+                service.releaseSpaceVoice(canceled = false)
+                return@release
+            }
+'''),
+        ("        onLongClick = {\n            if (key.popup.isNotEmpty())", '''        onLongClick = longPress@{
+            val spaceAction = if (isSpace) VoiceOptions.spaceAction(context) else SpaceAction.OFF
+            if (spaceAction != SpaceAction.OFF) {
+                setPressedState(false)
+                dismissPopupPreview()
+                if (keyboard.firstPressedKeyIndex == id) keyboard.firstPressedKeyIndex = -1
+                val hold = spaceAction == SpaceAction.HOLD
+                val opened = service.openSpaceVoice(hold)
+                holdingSpaceVoice = hold && opened
+                return@longPress
+            }
+            if (key.popup.isNotEmpty())'''),
+        ("        onCancel = {\n", '''        onCancel = {
+            if (holdingSpaceVoice) {
+                holdingSpaceVoice = false
+                if (keyboard.firstPressedKeyIndex == id) keyboard.firstPressedKeyIndex = -1
+                service.releaseSpaceVoice(canceled = true)
+            }
+'''),
         ("    fun setPressedState(pressed: Boolean) {", '''    private fun accessibleLabel(): String {
         val action = key.getAction(KeyBehavior.CLICK)
+        val localized = UiLanguage.contextFor(context)
         return when {
-            action?.command == "unified_voice" -> context.getString(com.osfans.trime.R.string.unified_voice_button)
-            action?.command == "unified_language" -> "中英文切换"
-            action?.code == KeyEvent.KEYCODE_DEL -> "退格"
-            action?.code == KeyEvent.KEYCODE_SPACE -> "空格"
+            action?.command == "unified_voice" -> localized.getString(R.string.unified_voice_button)
+            action?.command == "unified_language" -> localized.getString(R.string.unified_key_switch)
+            action?.code == KeyEvent.KEYCODE_DEL -> localized.getString(R.string.unified_key_backspace)
+            action?.code == KeyEvent.KEYCODE_SPACE -> localized.getString(R.string.unified_key_space)
             action?.code == KeyEvent.KEYCODE_ENTER -> keyboardView.labelEnter
-            action?.isModifierKey == true -> "大写切换"
+            action?.isModifierKey == true -> localized.getString(R.string.unified_key_caps)
             else -> key.getLabel()
         }
     }
@@ -748,9 +832,15 @@ def apply_keyboard_access(source, output):
         info.className = "android.widget.Button"
         info.text = accessibleLabel()
         info.isClickable = key.getAction(KeyBehavior.CLICK) != null
-        info.isLongClickable = hasLongPress || hasPopup
+        val voiceSpace = isSpace && VoiceOptions.spaceAction(context) != SpaceAction.OFF
+        info.isLongClickable = voiceSpace || key.hasAction(KeyBehavior.LONG_CLICK) || hasPopup
         if (info.isClickable) info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_CLICK)
-        if (info.isLongClickable) info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK)
+        if (voiceSpace) {
+            info.addAction(AccessibilityNodeInfo.AccessibilityAction(
+                AccessibilityNodeInfo.ACTION_LONG_CLICK,
+                UiLanguage.contextFor(context).getString(R.string.unified_short_dictation),
+            ))
+        } else if (info.isLongClickable) info.addAction(AccessibilityNodeInfo.AccessibilityAction.ACTION_LONG_CLICK)
     }
 
     override fun performAccessibilityAction(action: Int, arguments: Bundle?): Boolean {
@@ -761,13 +851,20 @@ def apply_keyboard_access(source, output):
             sendAccessibilityEvent(android.view.accessibility.AccessibilityEvent.TYPE_VIEW_CLICKED)
             return true
         }
-        if (isEnabled && action == AccessibilityNodeInfo.ACTION_LONG_CLICK && (hasLongPress || hasPopup)) {
-            return performLongClick()
+        if (isEnabled && action == AccessibilityNodeInfo.ACTION_LONG_CLICK) {
+            if (isSpace && VoiceOptions.spaceAction(context) != SpaceAction.OFF) {
+                return service.openSpaceVoice(hold = false)
+            }
+            if (key.hasAction(KeyBehavior.LONG_CLICK) || hasPopup) return performLongClick()
         }
         return super.performAccessibilityAction(action, arguments)
     }
 
     fun setPressedState(pressed: Boolean) {'''),
+    ])
+    patch(source, output, KOTLIN + "ime/keyboard/GestureFrame.kt", [
+        ("    private fun startLongPressJob(", "    protected open fun longPressDelayMs(default: Int): Int = default\n\n    private fun startLongPressJob("),
+        ("            delay(longPressTimeout.toLong())", "            delay(longPressDelayMs(longPressTimeout).toLong())"),
     ])
 
 
@@ -1057,12 +1154,6 @@ def apply_floating_keyboard(source, output):
 def apply_diagnostics(source, output):
     import_diagnostics = ("import kotlinx.coroutines.flow.SharedFlow\n",
                           "import com.osfans.trime.unified.ImeDiagnostics\nimport kotlinx.coroutines.flow.SharedFlow\n")
-    patch(source, output, KOTLIN + "TrimeApplication.kt", [
-        ("    override fun onCreate() {\n        super.onCreate()\n",
-         "    override fun onCreate() {\n        super.onCreate()\n"
-         "        if (com.osfans.trime.unified.ImeDiagnostics.isIsolatedProcess(this)) return\n"),
-        ("        instance = this\n", "        instance = this\n        com.osfans.trime.unified.ImeDiagnostics.install(ctx)\n"),
-    ])
     patch(source, output, KOTLIN + "core/RimeApi.kt", [
         import_diagnostics,
         ("        modifiers: UInt = 0u,\n        isVirtual: Boolean = true,\n",
