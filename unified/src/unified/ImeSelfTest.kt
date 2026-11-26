@@ -33,7 +33,7 @@ internal object ImeSelfTest {
     data class Result(val name: String, val report: JSONObject)
     data class Profile(val grammar: Boolean?, val stale: Boolean)
 
-    enum class Phase { COPY, DEPLOY, REPLAY, REPORT }
+    enum class Phase { COPY, DEPLOY, REPLAY, AUDIO, REPORT }
 
     data class Progress(val phase: Phase, val completed: Long = 0, val total: Long = 0)
 
@@ -51,18 +51,17 @@ internal object ImeSelfTest {
                 ?.forEach { check(it.deleteRecursively()) { "Cannot remove previous replay" } }
             val root = Files.createTempDirectory(cache.toPath(), WORK_PREFIX).toFile()
             try {
-                val bundle = copyProfile(context.assets, root, ::show)
-                val override = root.resolve("rime").resolve(InputOptions.GRAMMAR_FILE)
-                val usesGrammar = override.isFile && profile.grammar != false
-                val profileDigest = if (override.isFile && !usesGrammar) {
-                    val text = InputOptions.grammarText(false)
-                    override.writeText(text)
-                    digest(("$bundle\n" + text).toByteArray(Charsets.UTF_8))
-                } else bundle
+                val grammar = if (profile.grammar == true) Enhancements.grammarFile(context) else null
+                val modelHash = if (grammar == null) null else Enhancements.grammarDigest(context)
+                val bundle = copyProfile(context.assets, root, grammar, modelHash, ::show)
+                val usesGrammar = grammar != null
+                val profileDigest = if (usesGrammar) digest("$bundle\n$modelHash\n${InputOptions.grammarText(true)}".toByteArray()) else bundle
                 val report = measure(context.assets, root, profileDigest, ::show)
+                val audio = VoiceAudioSelfTest.run(context) { done, total -> show(Progress(Phase.AUDIO, done, total)) }
+                report
                     .put("bundled_profile_sha256", bundle).put("config_stale", profile.stale)
                     .put("grammar_enabled", usesGrammar)
-                    .put("voice", measureVoice(context.assets))
+                    .put("voice", measureVoice(context.assets).put("audio", audio))
                 // The activity closes its cancellation action before publishing the report.
                 withContext(Dispatchers.Main.immediate) { onProgress(Progress(Phase.REPORT)) }
                 val files = DiagnosticFiles(context)
@@ -102,6 +101,8 @@ internal object ImeSelfTest {
     private suspend fun copyProfile(
         assets: AssetManager,
         target: File,
+        grammar: File?,
+        modelHash: String?,
         show: (Progress) -> Unit,
     ): String {
         val manifest = assets.open("checksums.json").bufferedReader().use { JSONObject(it.readText()) }
@@ -109,23 +110,24 @@ internal object ImeSelfTest {
         val paths = entries.keys().asSequence().filter { path ->
             entries.getString(path).isNotEmpty() && (path.startsWith("rime/") || path.startsWith("shared/"))
         }.toList()
-        val total = assets.open("ime-selftest-profile-size.txt").bufferedReader().use { it.readLine().toLong() }
+        val total = assets.open("ime-selftest-profile-size.txt").bufferedReader().use { it.readLine().toLong() } + (grammar?.length() ?: 0)
         var copied = 0L
         var lastUpdate = SystemClock.elapsedRealtime()
         show(Progress(Phase.COPY, copied, total))
         val buffer = ByteArray(256 * 1024)
         val rootPath = target.canonicalPath + File.separator
-        for (path in paths) {
+        suspend fun copy(path: String, source: java.io.InputStream, hash: MessageDigest? = null) {
             val destination = target.resolve(path)
             check(destination.canonicalPath.startsWith(rootPath)) { "Invalid resource path" }
             destination.parentFile?.mkdirs()
-            assets.open(path, AssetManager.ACCESS_STREAMING).use { source ->
+            source.use {
                 destination.outputStream().use { output ->
                     while (true) {
                         coroutineContext.ensureActive()
                         val read = source.read(buffer)
                         if (read < 0) break
                         output.write(buffer, 0, read)
+                        hash?.update(buffer, 0, read)
                         copied += read
                         val now = SystemClock.elapsedRealtime()
                         if (now - lastUpdate >= 250) {
@@ -135,6 +137,14 @@ internal object ImeSelfTest {
                     }
                 }
             }
+        }
+        for (path in paths) copy(path, assets.open(path, AssetManager.ACCESS_STREAMING))
+        if (grammar != null) {
+            val hash = MessageDigest.getInstance("SHA-256")
+            val path = "rime/${InputOptions.GRAMMAR_MODEL}.gram"
+            copy(path, grammar.inputStream(), hash)
+            check(hash.digest().joinToString("") { "%02x".format(it) } == modelHash) { "Invalid sentence model" }
+            target.resolve("rime/${InputOptions.GRAMMAR_FILE}").writeText(InputOptions.grammarText(true))
         }
         return manifest.getString("sha256")
     }
@@ -169,7 +179,7 @@ internal object ImeSelfTest {
             val holdout = measureCorpus(assets, "ime-holdout.tsv", 20, "zh-holdout-v1") { completed ->
                 show(Progress(Phase.REPLAY, 30 + completed, 50))
             }
-            return baseline.put("v", 3).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA)
+            return baseline.put("v", 4).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA).put("primary_suite", "holdout")
                 .put("profile_sha256", bundle).put("rank_limit", LIMIT).put("holdout", holdout)
         } finally {
             Rime.unregisterRimeMessageHandler(handler)

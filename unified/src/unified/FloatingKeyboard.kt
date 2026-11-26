@@ -32,7 +32,7 @@ internal class FloatingKeyboard(private val root: InputView, private val preedit
     private var saved = InputOptions.placement(context)
     private val handle: TextView = TextView(context).apply {
         id = View.generateViewId()
-        text = "拖动 · 点按停靠"
+        text = UiLanguage.text(context, "拖动 · 点按停靠", "Drag · Tap to dock")
         gravity = Gravity.CENTER
         textSize = 13f
         setTextColor(style.ink)

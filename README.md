@@ -1,10 +1,10 @@
 # 随身输入
 
-面向 Android 的 Rime 键盘，提供雾凇拼音、小鹤双拼、英文联想、离线听写和电脑词频交换。同一个 APK 包含键盘、设置、词库和离线语音。
+面向 Android 的 Rime 键盘。一个 APK 即可使用雾凇拼音、小鹤双拼、英文联想、编辑工具和电脑词频交换。离线听写、万象长句排序、中文英文互译按需导入。
 
-从当前测试记录的「安装」段落下载 **随身输入-arm64.apk**。 [安装和更新](unified/BETA-19.md)
+从当前测试记录的「安装」段落下载 **随身输入-arm64.apk**。 [安装和更新](unified/BETA-20.md)
 
-当前 ARM64 测试版以 12 GB 物理内存作为最低验证规格。安装需要 Android 8 或更新版本，离线翻译需要 Android 9，「换回原文」需要 Android 14 和输入框支持。首次安装预留约 3 GB 空间。
+当前 ARM64 测试版以 12 GB 物理内存作为最低验证规格。安装需要 Android 8 或更新版本，离线翻译需要 Android 9，「换回原文」需要 Android 14 和输入框支持。导入全部增强包建议预留约 3 GB 空间。
 
 ## 第一次使用
 
@@ -12,6 +12,8 @@
 2. 打开「随身输入」，点「启用随身输入」，按系统提示开启并选中它。词库准备好后，点首页试打框，输入 `nihao`。
 
 已经装过本项目同签名版本时，打开新 APK 点「更新」即可保留学习词频和设置。
+
+要用离线听写，在「语音」点「导入增强 ZIP」，选择 `suishen-speech-v1.zip`。万象长句排序和翻译在「高级 → 离线增强包」导入。没有 Google 账号时，可以把 APK 和需要的 ZIP 通过 USB 复制到手机的「下载」。 [增强包和各项大小](unified/BETA-20.md#安装)
 
 ## 常用操作
 
@@ -31,10 +33,10 @@
 
 键盘配色跟随手机系统。「搜索设置」支持直接跳到对应分组。 [完整使用说明](unified/README.md)
 
-在「高级 → 维护与诊断 → 诊断与自检」可跑 50 条拼音样本、26 条听写整理文本和事实校验，查看首选、前七候选和首键耗时。 [最新真机复测](unified/BETA-19.md) · [数字、剪贴板与语音模型对照](unified/BETA-18.md)
+在「高级 → 维护与诊断 → 诊断与自检」可看 20 条独立拼音样本的首选、前七候选和首键耗时，以及 30 条固定回归。装上语音包后，自检还会无声回放普通话、英语和中英混说录音。 [最新真机复测](unified/BETA-20.md) · [数字、剪贴板与语音模型对照](unified/BETA-18.md)
 
 ## Quick start in English
 
-Install the ARM64 APK, open Suishen Input, and tap the setup button to enable and select the keyboard. Tap **Edit** to move the cursor, select text, or undo. Tap **123** for digits and punctuation or **Clipboard** to paste and pin clips. Hold the spacebar for short dictation. Choose **Voice → Recognition → Speech language → Mixed Chinese and English** if you use both in the same sentence. Set **Advanced → App language** to **English** or **Device language**. [Installation and test results](unified/BETA-19.md)
+Install the ARM64 APK, open Suishen Input, and follow the setup button to enable and select the keyboard. Tap **Edit** to move the cursor or select text. Tap **123** for digits and punctuation or **Clipboard** to paste and pin clips. For short dictation, import the speech ZIP from **Voice** and then hold the spacebar. In **Voice → Recognition → Speech language**, choose Mandarin, English or Mixed Chinese and English. Set **Advanced → App language** to **English** or **Device language**. [Installation and test results](unified/BETA-20.md)
 
 [从源码构建与测试](unified/BUILD.md) · [第三方组件与许可](unified/THIRD_PARTY.md)

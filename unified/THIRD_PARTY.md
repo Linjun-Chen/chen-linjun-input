@@ -14,7 +14,9 @@
 
 构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本、Foxlet 随 AAR 提供的声明及两条翻译模型的来源。语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。公开构建选用雾凇原版词库和本项目补丁，保持雾凇词库中的来源声明。
 
-私人测试 APK 使用 `prepare.py --profile` 构建，沿用已有雾凇方案、中文扩展表和万象简体 LTS 组句模型。扩展表中筛选了万象、THUOCL 和 CC-CEDICT 的词条，保留 `assets/rime/cn_dicts/expansion-sources.txt`、对应许可和编码说明。构建用词库底包的 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。 [万象数据](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [LTS 模型](https://github.com/amzxyz/rime-wanxiang-data/releases/tag/LTS) · [THUOCL](https://github.com/thunlp/THUOCL/tree/a30ce79d895d01ab5132a5c74c29703ff7efb4cc) · [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
+私人测试 APK 使用 `prepare.py --profile` 构建，沿用已有雾凇方案和中文扩展表，并在可选 ZIP 提供万象简体 LTS 组句模型。扩展表中筛选了万象、THUOCL 和 CC-CEDICT 的词条，保留 `assets/rime/cn_dicts/expansion-sources.txt`、对应许可和编码说明。构建用词库底包的 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。 [万象数据](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [LTS 模型](ENHANCEMENT-NOTICE.md) · [THUOCL](https://github.com/thunlp/THUOCL/tree/a30ce79d895d01ab5132a5c74c29703ff7efb4cc) · [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
+
+诊断使用 ASCEND、FLEURS 和 LibriSpeech 的公开录音，附有原始标识、转换方式及使用条款。 [录音声明](res-selftest/voice-audio-v1/NOTICE.md)
 
 ## 同文依赖的对应版本
 

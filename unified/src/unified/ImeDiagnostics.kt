@@ -415,29 +415,55 @@ object ImeDiagnostics {
 
     internal fun latestDeploy(): JSONObject? = prefs.getString(DEPLOY, null)?.let(::JSONObject)
 
+    internal enum class DeployStage { SYNC, CONFIG, COMPILE, REPORT }
+    private val activeDeployment = MutableStateFlow<DeployStage?>(null)
+    internal val deploymentStage = activeDeployment.asStateFlow()
+
     class Deployment internal constructor() {
         internal val start = SystemClock.elapsedRealtimeNanos()
         internal val token: Any = options
         internal val marker = "deploy-${Process.myPid()}-$start"
+        internal val timings = linkedMapOf<String, Long>()
+        private var phase = DeployStage.SYNC
+        private var phaseStart = start
+
+        internal fun advance(next: DeployStage) {
+            closePhase()
+            phase = next
+            phaseStart = SystemClock.elapsedRealtimeNanos()
+            activeDeployment.value = next
+        }
+
+        internal fun closePhase() { timings[phase.name.lowercase()] = elapsed(phaseStart) }
     }
 
-    fun beginDeployment(): Deployment = Deployment().also { Log.i(HEALTH_TAG, "${it.marker} start") }
+    fun beginDeployment(): Deployment = Deployment().also {
+        activeDeployment.value = DeployStage.SYNC
+        Log.i(HEALTH_TAG, "${it.marker} start")
+    }
 
     suspend fun endDeployment(deploy: Deployment, success: Boolean) {
-        val duration = elapsed(deploy.start)
-        val end = System.currentTimeMillis()
         Log.i(HEALTH_TAG, "${deploy.marker} end")
-        withContext(NonCancellable + Dispatchers.IO) {
-            val warnings = runCatching { ownWarnings(deploy.marker) }.getOrNull()
-            val result = JSONObject().put("ts", end).put("ok", success).put("elapsed_ms", duration)
-            if (warnings != null) result.put("warnings", warnings.count).put("warning_details", warnings.details)
-            synchronized(this@ImeDiagnostics) {
-                if ((latestDeploy()?.optLong("ts") ?: 0) <= end) prefs.edit().putString(DEPLOY, result.toString()).apply()
+        deploy.advance(DeployStage.REPORT)
+        try {
+            withContext(NonCancellable + Dispatchers.IO) {
+                val warnings = runCatching { ownWarnings(deploy.marker) }.getOrNull()
+                deploy.closePhase()
+                val end = System.currentTimeMillis()
+                val duration = elapsed(deploy.start)
+                val result = JSONObject().put("ts", end).put("ok", success).put("elapsed_ms", duration)
+                    .put("phase_ms", JSONObject(deploy.timings))
+                if (warnings != null) result.put("warnings", warnings.count).put("warning_details", warnings.details)
+                synchronized(this@ImeDiagnostics) {
+                    if ((latestDeploy()?.optLong("ts") ?: 0) <= end) prefs.edit().putString(DEPLOY, result.toString()).apply()
+                }
+                enqueue(deploy.token, "deploy") {
+                    put("ok", success).put("elapsed_ms", duration)
+                    if (warnings != null) put("warnings", warnings.count)
+                }
             }
-            enqueue(deploy.token, "deploy") {
-                put("ok", success).put("elapsed_ms", duration)
-                if (warnings != null) put("warnings", warnings.count)
-            }
+        } finally {
+            activeDeployment.value = null
         }
     }
 
@@ -452,7 +478,7 @@ object ImeDiagnostics {
             var started = false
             var ended = false
             var warnings = 0
-            val details = JSONArray()
+            val groups = linkedMapOf<String, JSONObject>()
             log.inputStream.bufferedReader().useLines { lines ->
                 lines.forEach { line ->
                     when {
@@ -462,13 +488,17 @@ object ImeDiagnostics {
                             val message = line.substringAfter("): ")
                             if (line.startsWith("E/") || message.trim() != "glog is already initialized.") {
                                 warnings++
-                                if (details.length() < 50) details.put(warningDetail(message).put("level", line[0].toString()))
+                                val info = warningDetail(message).put("level", line[0].toString())
+                                val key = info.toString()
+                                val previous = groups[key]
+                                if (previous != null) previous.put("count", previous.getInt("count") + 1)
+                                else if (groups.size < 50) groups[key] = info.put("count", 1)
                             }
                         }
                     }
                 }
             }
-            return if (log.waitFor() == 0 && started && ended) Warnings(warnings, details) else null
+            return if (log.waitFor() == 0 && started && ended) Warnings(warnings, JSONArray(groups.values)) else null
         } finally {
             log.destroy()
         }
@@ -482,15 +512,15 @@ object ImeDiagnostics {
         val source = warningSource.find(message)
         val file = warningFile.find(message)
         val lower = message.lowercase()
-        val summary = when {
-            "lua" in lower && ("not found" in lower || "no such" in lower) -> "找不到 Lua 模块"
-            "could not find" in lower -> "找不到文件或资源"
-            "not found" in lower || "no such" in lower || "does not exist" in lower -> "找不到文件或资源"
-            "failed to open" in lower || "cannot open" in lower -> "无法打开文件"
-            "parse" in lower || "syntax" in lower -> "配置解析警告"
-            else -> "引擎发出警告"
+        val kind = when {
+            "duplicate" in lower -> "duplicate"
+            "lua" in lower && ("not found" in lower || "no such" in lower) -> "missing_lua"
+            listOf("could not find", "not found", "no such", "does not exist").any { it in lower } -> "missing"
+            "failed to open" in lower || "cannot open" in lower -> "open"
+            "parse" in lower || "syntax" in lower -> "syntax"
+            else -> "unspecified"
         }
-        return JSONObject().put("summary", summary).apply {
+        return JSONObject().put("kind", kind).apply {
             if (file != null) {
                 put("file", file.groupValues[1])
                 file.groupValues[2].toIntOrNull()?.let { put("line", it) }

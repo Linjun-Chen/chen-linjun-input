@@ -6,7 +6,7 @@
 
 需要 Python 3.11 或更新版本、JDK 21、Android SDK Platform 37.0、Build Tools 36.1.0 和 Platform-Tools。设置 `ANDROID_HOME` 指向 SDK，`JAVA_HOME` 指向 JDK。构建使用 Trime v3.3.13 的 ARM64 原生库。 [Android 17 SDK 设置](https://developer.android.com/about/versions/17/setup-sdk)
 
-在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。
+在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。加 `--enhancement-dir build/packs` 会同时生成可供安卓导入的增强 ZIP。APK 内留存增强包成员的文件名、字节数和 SHA-256，模型文件放在对应 ZIP 中。
 
 有下载缓存时可用 `--cache` 指定目录。如果中断或更换词库后看到 `Use a new build directory`，用 `--build-dir` 指向新目录，继续复用下载缓存。
 
@@ -16,21 +16,21 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.19
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.20
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.19'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.20'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。APK 文件名里的版本参数不代替清单版本。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
 
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
-默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私人测试版的构建还使用含万象语法模型的扩展底包。持有该底包时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。个人词频和账号配置由各设备持有。
+默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私人测试版还使用带扩展词库的底包。持有该底包时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。带该底包生成的增强 ZIP 也包括万象语法模型。个人词频和账号配置由各设备持有。
 
 ## 验证改动
 
@@ -54,8 +54,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 1. 打开「高级 → 诊断与自检」。开始一次自检，在准备词库时取消，确认返回诊断后没有新报告。再用同一手机和安装包连续跑三次，核对 `corpus_sha256`、`profile_sha256`、30 条样本的首选及排名。用三次 P50 的极差除以中位数，记录是否在 10% 以内。
 2. 只开启「记录本机输入指标」，在诊断页输入拼音，确认事件里有按键名。再开启「记录试打文本」，用虚拟键盘打「今天天气好」并上屏，检查 `ime_show`、`key`、`compose`、`commit`、`ime_hide`。关闭主开关，确认子开关关掉。重新打开诊断并启用主开关，确认子开关仍处于关闭。
 3. 收起键盘，记下当前 JSONL 的字节数或 SHA-256。打开密码测试框，键入虚构测试值并再次收起。对比目录中的文件名和哈希。关闭记录后，在普通试打框输入 30 秒并重复哈希校验。对比版本时，可用 `adb shell dumpsys gfxinfo local.rime.unified reset` 清除帧计数，再读取 `adb shell dumpsys gfxinfo local.rime.unified framestats` 中的 `InputMethod` 窗口。
-4. 点「导出诊断文件」，核对字段。导出文件里的语言样本取自随包的合成语料。事件仅保留脱敏指标，部署信息包含耗时、状态和警告数。
-5. 点「高级 → 部署词库」，有警告时打开详情，核对实际报告的文件名和行号。
+4. 点「导出诊断文件」，核对字段。样本来自随包的拼音、听写文字和公开录音。事件仅保留脱敏指标。部署信息包含耗时、状态和警告数。
+5. 点「高级 → 部署词库」，检查界面显示当前阶段、已用时间，结束后保留耗时。有警告时打开详情，检查同一警告合并后的次数，以及引擎实际给出的文件名和行号。用相同配置部署两次时，可以比较本机部署记录中的阶段耗时。
 6. 覆盖安装后，首次打开设置时保持键盘收起。再打开试打框，测量首次显示以及收起后再次打开的首帧，记录 `keyboard_preinflated` 和 `frame_source`。
 7. 在全拼输入 `shi`，记下紧凑栏的第七项。展开更多候选，依次检查第 1、2、3、2、1、2 页。点选第二页第一项，核对上屏文字与引擎记录的全局序号。再展开、翻页、收起并重新打开，确认返回第 1 页。
 
@@ -74,6 +74,13 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 7. 在已设好 USB 交换的隔离包上，覆盖更新后用 `adb -s SERIAL shell am start -W -S -n local.rime.unified.qa/com.osfans.trime.unified.UnifiedSettingsActivity` 连续冷启动五次。检查设置仍能打开，USB 选项可用，且该进程的 `AndroidRuntime` 没有 WorkManager 初始化异常。首次打开设置会接触后台词频任务，统一由应用提供 WorkManager 配置。 [Android 后台任务初始化](https://developer.android.com/develop/background-work/background-tasks/persistent/configuration/custom-configuration)
 
 每轮候选调整使用相同手机、同一版语料和相同回放设置。把前后首选命中、变化的样本和耗时写入 PR。APK 内含的词库及补丁由报告的配置哈希标识。用户学习词频的变化用单独的实际选词测试验证。
+
+### 增强包与录音
+
+1. 在独立测试包上首次启用键盘，确认全拼、小鹤双拼和英文联想可用。跑自检，检查 `primary_suite=holdout`，以及 `voice.audio.status=pack_missing`。
+2. 在系统选择器导入一个缺失成员的测试 ZIP。确认显示错误，没有把增强包标为已安装。依次导入语音、翻译、语法 ZIP。翻译验证两个方向。语法模型导入后，用「保存并部署」启用。
+3. 再跑自检，找到 `voice.audio.status=complete`、15 条真人录音及两条对照。留存普通话、英语和中英混说的错误数、模型加载耗时，以及静音是否生成了文字。自检直接送入 16 kHz 单声道音频，无需打开麦克风或外放。 [录音来源与评分口径](res-selftest/voice-audio-v1/NOTICE.md)
+4. 用旧版的同签名 APK 建立独立测试配置，更新到新版。对比升级前后中英文学习库的文件校验值和部署状态。语音模型可在新版重新导入。
 
 ### 编辑、数字、剪贴板与混说
 

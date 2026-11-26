@@ -16,6 +16,7 @@ import android.os.Build
 import android.os.Bundle
 import android.os.Handler
 import android.os.Looper
+import android.os.SystemClock
 import android.provider.Settings
 import android.text.InputType
 import android.view.View
@@ -51,6 +52,8 @@ import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.NonCancellable
 import kotlinx.coroutines.awaitCancellation
+import kotlinx.coroutines.delay
+import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import local.rime.ui.UiStyle
@@ -75,6 +78,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         USB(Page.SYNC, "USB 词频交换", "Sync learned words over USB"),
         DICTIONARY(Page.SYNC, "词典与短语", "Dictionary and phrases"),
         LANGUAGE(Page.ADVANCED, "界面语言与隐私", "App language and privacy"),
+        ENHANCEMENTS(Page.ADVANCED, "离线增强包", "Offline enhancement packs"),
         MAINTENANCE(Page.ADVANCED, "维护与诊断", "Maintenance and diagnostics"),
         VERSION(Page.ADVANCED, "版本与更新", "Version and updates"),
     }
@@ -98,7 +102,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     private var searching = false
     private lateinit var leaveSearch: OnBackPressedCallback
     private var deploymentBusy = false
+    private var deploymentStarted = 0L
     private var deploymentStatus: TextView? = null
+    private var deploymentProgress: android.widget.ProgressBar? = null
     private var deploymentButton: Button? = null
     private var deploymentWarnings: Button? = null
     private val userDictionary = UserDictionaryPanel(this) {
@@ -139,6 +145,10 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             val count = PersonalPhrases.merge(this, PersonalPhrases.parse(readTextFile(uri, PersonalPhrases.MAX_BYTES)))
             t("已导入 $count 条新短语，部署后生效。", "Imported $count phrases. Deploy the dictionary to use them.")
         }
+    }
+
+    private val enhancementImport = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
+        if (uri != null) installEnhancement(uri)
     }
 
     private val termsImport = registerForActivityResult(ActivityResultContracts.OpenDocument()) { uri ->
@@ -207,6 +217,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         openRequestedSettings()
         prepareKeyboard()
         lifecycleScope.launch { ImeDiagnostics.trialStats.collect { updatePracticeHint() } }
+        lifecycleScope.launch { ImeDiagnostics.deploymentStage.collect { refreshDeployment() } }
     }
 
     override fun onNewIntent(intent: Intent) {
@@ -217,9 +228,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun openRequestedSettings() {
-        if (!intent.getBooleanExtra(CLIPBOARD_SETTINGS, false)) return
-        intent.removeExtra(CLIPBOARD_SETTINGS)
-        clipboardSettings()
+        if (intent.getBooleanExtra(CLIPBOARD_SETTINGS, false)) {
+            intent.removeExtra(CLIPBOARD_SETTINGS)
+            clipboardSettings()
+        } else if (intent.getBooleanExtra(ENHANCEMENT_SETTINGS, false)) {
+            intent.removeExtra(ENHANCEMENT_SETTINGS)
+            open(Page.ADVANCED, Group.ENHANCEMENTS)
+        }
     }
 
     override fun onStart() {
@@ -347,6 +362,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         setupButton = null
         practiceHint = null
         deploymentStatus = null
+        deploymentProgress = null
         deploymentButton = null
         deploymentWarnings = null
         if (navigation == null) {
@@ -458,6 +474,11 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         action(card, t("重试准备词库", "Retry dictionary setup")) { prepareKeyboard() }.id = RETRY_BUTTON
         action(card, t("切换键盘", "Switch keyboard")) { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
+        if (!Enhancements.installed(this, Enhancements.Kind.SPEECH)) {
+            action(card, t("添加离线语音或长句增强", "Add dictation or sentence ranking")) {
+                open(Page.ADVANCED, Group.ENHANCEMENTS)
+            }
+        }
         val typing = section(Group.TYPING)
         settingGrid(typing, typingSettings())
         toggle(typing, t("长按候选显示来源", "Hold candidates to show their source"), InputOptions.explain(this)) {
@@ -546,6 +567,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val general = section(Group.LANGUAGE)
         languageSetting(general)
         action(general, t("隐私", "Privacy")) { privacySettings() }
+        enhancementCard(section(Group.ENHANCEMENTS))
         val maintenance = section(Group.MAINTENANCE)
         action(maintenance, t("诊断与自检", "Diagnostics and self-test")) { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
         deploymentCard(maintenance)
@@ -567,10 +589,77 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         action(version, t("选择更新清单", "Choose an update manifest")) { selectVersionFile() }
         action(version, t("本版更新日志", "Release notes")) {
-            showNote(BuildConfig.VERSION_NAME, t("键盘顶栏可直接编辑文字。设置按用途归组，搜索可跳到对应分组。听写整理支持更多明确的改口。",
-                "Edit text from the keyboard toolbar. Settings are grouped by task. Search takes you to the relevant section. Dictation formatting handles more explicit corrections."))
+            showNote(BuildConfig.VERSION_NAME, t("轻装即可打字。离线听写、万象长句排序和翻译按需安装。诊断自检会回放真实录音，部署词库时可查看当前阶段和耗时。",
+                "The core app is ready for typing. Add offline dictation, Wanxiang sentence ranking, or translation as needed. Diagnostics replay real recordings and show each deployment stage and its elapsed time."))
         }
         description(version, t("安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。", "To roll back and keep your data, use a rollback APK with the same signing key and a higher version code."))
+    }
+
+    private fun enhancementCard(card: LinearLayout) {
+        description(card, t("词库准备好后即可打字。需要语音、长句排序或翻译时，选取对应 ZIP 导入。",
+            "You can type once the dictionary is ready. Choose the corresponding ZIP to add dictation, sentence ranking, or translation."))
+        for (kind in Enhancements.Kind.entries) {
+            if (!Enhancements.offered(this, kind) || kind == Enhancements.Kind.TRANSLATE && Build.VERSION.SDK_INT < 28) continue
+            val label = kind.label(this)
+            style.add(card, style.label(label, 15, style.ink, true), 10)
+            val installed = Enhancements.installed(this, kind)
+            val status = when {
+                installed && kind == Enhancements.Kind.GRAMMAR -> t("已安装 · 在语法模型里查看启用状态", "Installed · See Sentence model for active status")
+                installed -> t("已安装", "Installed")
+                else -> kind.filename + " · " + android.text.format.Formatter.formatShortFileSize(this, Enhancements.bytes(this, kind)) +
+                    t(" 安装空间", " installed")
+            }
+            description(card, status)
+            if (installed && kind == Enhancements.Kind.GRAMMAR) {
+                action(card, t("语法模型", "Sentence model")) { grammarSettings() }
+            }
+        }
+        action(card, t("导入增强 ZIP", "Import enhancement ZIP"), true, ::chooseEnhancement)
+        if (feedback.isNotBlank()) description(card, feedback)
+    }
+
+    private fun chooseEnhancement() {
+        hideKeyboard()
+        enhancementImport.launch(arrayOf("application/zip", "application/x-zip-compressed", "application/octet-stream"))
+    }
+
+    private fun installEnhancement(uri: Uri) {
+        val progress = android.widget.ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply { max = 100 }
+        val panel = settingsDialogBody()
+        description(panel, t("正在核对增强包…", "Checking the enhancement pack…"))
+        style.add(panel, progress, 8)
+        val dialog = AlertDialog.Builder(this).setTitle(t("安装离线增强", "Install offline enhancement"))
+            .setView(panel).setNegativeButton(t("取消", "Cancel"), null).create()
+        val job = lifecycleScope.launch {
+            val result = try {
+                val hadGrammar = InputOptions.grammarAvailable(this@UnifiedSettingsActivity)
+                val kind = withContext(Dispatchers.IO) {
+                    Enhancements.import(this@UnifiedSettingsActivity, uri) { progress.post { progress.progress = it } }
+                }
+                when {
+                    kind == Enhancements.Kind.GRAMMAR && !hadGrammar && InputOptions.grammarRequested(this@UnifiedSettingsActivity) -> {
+                        InputOptions.changed(this@UnifiedSettingsActivity)
+                        t("万象已安装。点「部署词库」启用长句排序。", "Wanxiang installed. Tap Deploy dictionary to turn on sentence ranking.")
+                    }
+                    else -> t("${kind.label(this@UnifiedSettingsActivity)}已安装。", "${kind.label(this@UnifiedSettingsActivity)} installed.")
+                }
+            } catch (error: CancellationException) {
+                throw error
+            } catch (_: Enhancements.InvalidPack) {
+                t("文件缺失、损坏或版本不匹配。请重新下载对应的增强 ZIP。", "The pack is incomplete, damaged, or incompatible. Download the matching ZIP again.")
+            } catch (_: java.util.zip.ZipException) {
+                t("ZIP 已损坏。请重新下载。", "The ZIP is damaged. Download it again.")
+            } catch (_: Exception) {
+                t("无法读取或安装增强包。请检查文件和剩余空间。", "Could not read or install the pack. Check the file and available storage.")
+            }
+            dialog.setOnDismissListener(null)
+            dialog.dismiss()
+            feedback = result
+            render()
+            Toast.makeText(this@UnifiedSettingsActivity, result, Toast.LENGTH_LONG).show()
+        }
+        dialog.setOnDismissListener { job.cancel() }
+        dialog.show()
     }
 
     private fun languageSetting(panel: LinearLayout) {
@@ -651,6 +740,10 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     private fun deploymentCard(card: LinearLayout) {
         deploymentStatus = description(card, "")
+        deploymentProgress = android.widget.ProgressBar(this, null, android.R.attr.progressBarStyleHorizontal).apply {
+            isIndeterminate = true
+            style.add(card, this, 6)
+        }
         deploymentWarnings = action(card, t("查看部署警告", "View deployment warnings")) { showDeploymentWarnings(this) }
         deploymentButton = action(card, t("部署词库", "Deploy dictionary")) { deploy() }
         refreshDeployment()
@@ -659,26 +752,47 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     private fun refreshDeployment() {
         val previous = ImeDiagnostics.latestDeploy()
         deploymentStatus?.text = when {
-            deploymentBusy -> t("正在部署词库…", "Deploying dictionary…")
+            deploymentBusy -> {
+                val phase = when (ImeDiagnostics.deploymentStage.value) {
+                    ImeDiagnostics.DeployStage.SYNC -> t("1/4 同步词库文件", "1/4 Syncing dictionary files")
+                    ImeDiagnostics.DeployStage.CONFIG -> t("2/4 检查方案配置", "2/4 Checking scheme configuration")
+                    ImeDiagnostics.DeployStage.COMPILE -> t("3/4 检查并编译词表", "3/4 Checking and compiling tables")
+                    ImeDiagnostics.DeployStage.REPORT -> t("4/4 保存部署结果", "4/4 Saving deployment results")
+                    null -> t("准备部署配置…", "Preparing deployment…")
+                }
+                val seconds = (SystemClock.elapsedRealtime() - deploymentStarted) / 1000
+                if (deploymentStarted > 0 && seconds > 0) "$phase · " + t("已用 $seconds 秒", "${seconds}s elapsed") else phase
+            }
             InputOptions.dirty(this) -> t("有未部署的改动，部署后生效。", "Deploy the dictionary to apply pending changes.")
             previous == null -> t("手动编辑方案后，可在这里部署。", "Deploy here after editing your schemes.")
-            previous.optBoolean("ok") -> t("上次部署成功 · ${previous.optLong("elapsed_ms")} ms", "Last deployment succeeded · ${previous.optLong("elapsed_ms")} ms")
+            previous.optBoolean("ok") -> {
+                val seconds = formatDeploySeconds(previous.optLong("elapsed_ms"))
+                t("上次部署成功 · $seconds 秒", "Last deployment succeeded · $seconds s")
+            }
             else -> t("上次部署未完成，可检查词库后重试。", "The last deployment stopped. Check the dictionary before trying again.")
         }
         deploymentWarnings?.let { button ->
             updateDeploymentWarnings(button, previous.takeUnless { deploymentBusy })
         }
         deploymentButton?.isEnabled = !deploymentBusy && preparation == Preparation.READY
+        deploymentProgress?.visibility = if (deploymentBusy) View.VISIBLE else View.GONE
     }
 
     private fun deploy() {
         if (deploymentBusy || preparation != Preparation.READY) return
         deploymentBusy = true
+        deploymentStarted = SystemClock.elapsedRealtime()
         refreshDeployment()
+        val timer = lifecycleScope.launch {
+            while (isActive) {
+                delay(1_000)
+                refreshDeployment()
+            }
+        }
         lifecycleScope.launch {
             val sessionKey = "unified-manual-deploy"
             val revision = InputOptions.revision(this@UnifiedSettingsActivity)
-            val result = try {
+            try {
                 withContext(Dispatchers.IO) {
                     val session = RimeDaemon.createSession(sessionKey)
                     try {
@@ -703,16 +817,17 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                     }
                 }
                 InputOptions.markDeployed(this@UnifiedSettingsActivity, revision)
-                t("词库部署已完成", "Dictionary deployed")
             } catch (cancel: CancellationException) {
                 throw cancel
-            } catch (error: Exception) {
-                t("词库部署失败 · ${error.javaClass.simpleName}。可在诊断页核对。", "Dictionary deployment failed (${error.javaClass.simpleName}). See Diagnostics for details.")
+            } catch (_: Exception) {
+                Toast.makeText(this@UnifiedSettingsActivity,
+                    t("词库部署失败。可以在诊断页查看结果。", "Dictionary deployment failed. See Diagnostics for details."), Toast.LENGTH_LONG).show()
             } finally {
+                timer.cancel()
                 deploymentBusy = false
+                deploymentStarted = 0L
                 refreshDeployment()
             }
-            deploymentStatus?.text = result
         }
     }
 
@@ -742,7 +857,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     private fun grammarSettings() {
         if (!InputOptions.grammarAvailable(this)) {
-            showEngineHelp(t("语法模型", "Sentence model"), t("此安装包未包含万象组句模型。雾凇仍可提供拼音候选。", "Rime Ice candidates are available. This build omits the Wanxiang sentence model."))
+            open(Page.ADVANCED, Group.ENHANCEMENTS)
             return
         }
         val enabled = InputOptions.grammarRequested(this)
@@ -1005,6 +1120,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             jump(Group.USB, "词频与同步", "Learned words and sync", "USB Drive 云盘 自动同步"),
             jump(Group.POSITION, "单手与悬浮键盘", "One-handed and floating keyboard", "左手 右手 浮动 移动 拖动 停靠 大屏 分体 平板 split"),
             jump(Group.FEEDBACK, "按键音与振动", "Key sound and vibration", "声音 音效 震动 触感 朗读 feedback speak"),
+            jump(Group.ENHANCEMENTS, "离线增强包", "Offline enhancement packs", "语音 模型 万象 ZIP 导入 翻译"),
             Setting(t("最近学习", "Recently learned"), t("词频", "Sync"), "学习 词频 清除") { showLearned() },
             Setting(t("恢复默认输入设置", "Reset input settings"), t("高级", "Advanced"), "重置 默认设置") { resetInputSettings() },
             Setting(t("诊断与自检", "Diagnostics and self-test"), t("高级", "Advanced"), "性能 日志 测试 导出") {
@@ -1123,9 +1239,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val prefs = getSharedPreferences("unified_voice", MODE_PRIVATE)
         description(card, t("长按空格说短句，也可以点键盘上的麦克风开始听写。",
             "Hold the spacebar for short dictation, or tap the keyboard microphone."))
-        val model = runCatching { VoiceEngine.name(assets) }.getOrDefault("")
-        val modelName = if (model == "sensevoice") "SenseVoice INT8" else t("离线模型", "Offline model")
-        description(card, "$modelName · ${VoiceRuntime.INSTANCE.state(assets, resources.configuration.locales[0].language != "zh")}")
+        val voiceAvailable = Enhancements.installed(this, Enhancements.Kind.SPEECH)
+        if (voiceAvailable) {
+            description(card, "SenseVoice INT8 · ${VoiceRuntime.INSTANCE.state(resources.configuration.locales[0].language != "zh")}")
+        } else {
+            description(card, t("下载语音增强 ZIP 后，可在这里直接导入。", "Download the dictation ZIP and import it here."))
+            action(card, t("导入离线语音包", "Import offline dictation pack"), true, ::chooseEnhancement)
+        }
         if (!PrivacyControls.enabled && prefs.contains("last_response_ms")) {
             val timing = buildList {
                 add(t("停止到结果 ${prefs.getLong("last_response_ms", 0)} ms", "Result after ${prefs.getLong("last_response_ms", 0)} ms"))
@@ -1136,7 +1256,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             }
             description(card, timing.joinToString(" · "))
         }
-        if (checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
+        if (voiceAvailable && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
             action(card, t("允许麦克风", "Allow microphone access"), true) {
                 if (getPreferences(0).getBoolean("asked_mic", false) &&
                     !shouldShowRequestPermissionRationale(Manifest.permission.RECORD_AUDIO)) {
@@ -1146,7 +1266,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                     micPermission.launch(Manifest.permission.RECORD_AUDIO)
                 }
             }
-        } else {
+        } else if (voiceAvailable) {
             val ready = keyboardSetup() == KeyboardSetup.ACTIVE
             action(card, if (ready) t("在试打框试用语音", "Try dictation") else t("设置键盘后试用", "Set up the keyboard to try dictation"), true) {
                 open(Page.KEYBOARD)
@@ -1478,6 +1598,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     companion object {
         const val CLIPBOARD_SETTINGS = "open_clipboard_settings"
+        const val ENHANCEMENT_SETTINGS = "open_enhancement_settings"
         private val TEST_FIELD = View.generateViewId()
         private val RETRY_BUTTON = View.generateViewId()
         private val SWITCH_BUTTON = View.generateViewId()

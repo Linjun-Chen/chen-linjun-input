@@ -59,7 +59,7 @@ internal object InputOptions {
     fun dirty(context: Context) = revision(context) != prefs(context).getLong("applied", 0)
     fun revision(context: Context) = prefs(context).getLong("revision", 0)
     fun grammarRequested(context: Context) = prefs(context).getBoolean("grammar", true)
-    fun grammarAvailable(context: Context) = context.assets.list("rime").orEmpty().contains("$GRAMMAR_MODEL.gram")
+    fun grammarAvailable(context: Context) = Enhancements.grammarFile(context) != null
     fun grammarText(enabled: Boolean) = if (enabled) "language: $GRAMMAR_MODEL\n" else "language: \"\"\n"
 
     fun grammarDeployed(): Boolean? {
@@ -112,10 +112,18 @@ internal object InputOptions {
         val rules = Fuzzy.entries.filter { fuzzy(context, it) }.flatMap { it.rules.asList() }
         val patch = if (rules.isEmpty()) "patch: {}\n" else
             "patch:\n  \"speller/algebra/+\":\n" + rules.joinToString("") { "    - $it\n" }
-        atomicText(profile.resolve("suishen_input.custom.yaml"), patch)
-        atomicText(profile.resolve("suishen_menu.custom.yaml"), "patch:\n  menu/page_size: ${count(context)}\n")
-        if (grammarAvailable(context)) atomicText(profile.resolve(GRAMMAR_FILE), grammarText(grammarRequested(context)))
-        atomicText(profile.resolve("suishen_phrases.txt"), PersonalPhrases.asRimeTable(context))
+        val files = linkedMapOf(
+            "suishen_input.custom.yaml" to patch,
+            "suishen_menu.custom.yaml" to "patch:\n  menu/page_size: ${count(context)}\n",
+            "suishen_phrases.txt" to PersonalPhrases.asRimeTable(context),
+        )
+        if (Enhancements.offered(context, Enhancements.Kind.GRAMMAR)) {
+            files[GRAMMAR_FILE] = grammarText(grammarRequested(context) && grammarAvailable(context))
+        }
+        for ((name, value) in files) {
+            val file = profile.resolve(name)
+            if (!file.isFile || file.readText() != value) atomicText(file, value)
+        }
     }
 }
 

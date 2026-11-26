@@ -6,7 +6,8 @@ import hashlib
 import json
 from pathlib import Path, PurePosixPath
 import shutil
-from zipfile import ZipFile
+from tempfile import TemporaryDirectory
+from zipfile import ZIP_DEFLATED, ZipFile
 
 
 HERE = Path(__file__).resolve().parent
@@ -27,6 +28,7 @@ UPSTREAM = {
     "mozilla-license": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
 }
 TRANSLATION_MODELS = json.loads((HERE / "translation-models.json").read_text(encoding="utf-8"))["models"]
+GRAMMAR_NAME = "wanxiang-lts-zh-hans.gram"
 
 APP_ACTIVITY = "com.osfans.trime.unified.UnifiedSettingsActivity"
 KOTLIN = "app/src/main/java/com/osfans/trime/"
@@ -96,8 +98,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10019"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.19"'),
+        ("versionCode = 20261101", "versionCode = 10020"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.20"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -560,6 +562,17 @@ def apply_overlay(source, output):
         ("import androidx.work.Configuration\n", ""),
         ("            WorkManager.initialize(context, Configuration.Builder().build())\n", ""),
     ])
+    patch(source, output, KOTLIN + "core/data/DataManager.kt", [
+        ("                -> appContext.assets.copyFile(it.path)\n",
+         "                -> if (it.path != \"rime/suishen_grammar.custom.yaml\" || !externalFilesDir.resolve(it.path).isFile) {\n"
+         "                    appContext.assets.copyFile(it.path)\n"
+         "                }\n"),
+        ("                -> removePath(it.path).getOrThrow()\n",
+         "                -> {\n"
+         "                    // Keep the previously bundled model available when upgrading.\n"
+         f"                    if (it.path != \"rime/{GRAMMAR_NAME}\") removePath(it.path).getOrThrow()\n"
+         "                }\n"),
+    ])
     apply_diagnostics(source, output)
     apply_settings_shortcuts(source, output)
     apply_privacy(source, output)
@@ -575,6 +588,7 @@ def apply_overlay(source, output):
     (app / "assets").mkdir(exist_ok=True)
     for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
+    shutil.copytree(HERE / "res-selftest/voice-audio-v1", app / "assets/voice-audio-v1", dirs_exist_ok=True)
     voice = BRIDGE / "voice"
     for filename in ("VoicePanel.java", "VoiceCapture.java", "VoiceEngine.java", "VoiceRuntime.java", "VoicePhraseHints.java", "SpeechSegments.java"):
         java = (voice / filename).read_text(encoding="utf-8")
@@ -1289,8 +1303,13 @@ def apply_diagnostics(source, output):
         (deploy_body, '        val diagnostic = ImeDiagnostics.beginDeployment()\n'
          '        var success = false\n'
          '        try {\n'
-         + "\n".join(f"    {line}" if line else "" for line in deploy_body.splitlines())
+         + "\n".join(f"    {line}" if line else "" for line in deploy_body.replace("startRime(true)", "startRime(true, diagnostic)").splitlines())
          + "\n            success = true\n        } finally {\n            ImeDiagnostics.endDeployment(diagnostic, success)\n        }"),
+        ("    private fun startRime(fullCheck: Boolean) {\n        DataManager.sync()",
+         "    private fun startRime(fullCheck: Boolean, diagnostic: ImeDiagnostics.Deployment? = null) {\n"
+         "        diagnostic?.advance(ImeDiagnostics.DeployStage.CONFIG)\n        DataManager.sync()"),
+        ("        startupRime(\n            sharedDataDir,",
+         "        diagnostic?.advance(ImeDiagnostics.DeployStage.COMPILE)\n        startupRime(\n            sharedDataDir,"),
         ('''        modifiers: UInt,
         isVirtual: Boolean,
     ): Boolean = withRimeContext {
@@ -1481,7 +1500,7 @@ def install_upstream_ice(path, assets):
 
 
 def install_expanded_profile(path, profile):
-    excluded = {"custom_phrase.txt", "dicts/personal_english_phrases.dict.yaml", "weasel.yaml", "weasel.custom.yaml"}
+    excluded = {GRAMMAR_NAME, "custom_phrase.txt", "dicts/personal_english_phrases.dict.yaml", "weasel.yaml", "weasel.custom.yaml"}
     with ZipFile(path) as archive:
         for name in archive.namelist():
             if name.startswith("profile/") and not name.endswith("/"):
@@ -1493,7 +1512,7 @@ def install_expanded_profile(path, profile):
     return "wanxiang_english"
 
 
-def install_flypy(ice, profile):
+def install_flypy(ice, profile, optional_grammar):
     with ZipFile(ice) as archive:
         for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
             extract(archive, ICE_ROOT + name, profile / name)
@@ -1502,7 +1521,7 @@ def install_flypy(ice, profile):
       __include: suishen_grammar.custom:/language
     collocation_max_length: 7
     collocation_min_length: 3
-''' if (profile / "wanxiang-lts-zh-hans.gram").is_file() else ""
+''' if optional_grammar else ""
     save(profile / "double_pinyin_flypy.custom.yaml", '''patch:
   "engine/filters/+":
     - lua_filter@*suishen_candidate_origin
@@ -1529,6 +1548,7 @@ def install_translation(cache, assets, libs):
         target.parent.mkdir(parents=True, exist_ok=True)
         shutil.copy2(cache / filename, target)
     shutil.copy2(HERE / "translation-models.json", assets / "licenses/mozilla-translations/models.json")
+    sources = {}
     for pair in TRANSLATION_MODELS:
         name = f"{pair['from']}-{pair['to']}"
         directory = assets / "translate" / name
@@ -1536,11 +1556,14 @@ def install_translation(cache, assets, libs):
         for model in pair["files"]:
             source = cache / name / model["name"]
             verify(source, model["sha256"])
-            shutil.copy2(source, directory / source.name)
+            sources[f"{name}/{source.name}"] = source
+            # An older generated project may still have the formerly bundled model.
+            (directory / source.name).unlink(missing_ok=True)
         save(directory / "index.json", json.dumps(pair["files"], ensure_ascii=True))
+    return sources
 
 
-def write_input_overlays(profile, english):
+def write_input_overlays(profile, english, optional_grammar):
     keyboard = HERE / "keyboard"
     for filename in ("suishen_collocations.dict.yaml", "suishen_mixed.txt", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
@@ -1549,11 +1572,11 @@ def write_input_overlays(profile, english):
 
     chinese_patch = profile / "rime_ice.custom.yaml"
     existing = chinese_patch.read_text(encoding="utf-8") if chinese_patch.is_file() else "patch:\n"
-    if (profile / "wanxiang-lts-zh-hans.gram").is_file():
+    if optional_grammar:
         existing = replace_pinned(existing, chinese_patch.name, [
             ("    language: wanxiang-lts-zh-hans\n", "    language:\n      __include: suishen_grammar.custom:/language\n"),
         ])
-        save(profile / "suishen_grammar.custom.yaml", "language: wanxiang-lts-zh-hans\n")
+        save(profile / "suishen_grammar.custom.yaml", 'language: ""\n')
     save(chinese_patch, replace_pinned(existing, chinese_patch.name, [
         ("patch:\n", 'patch:\n  __include: suishen_input.custom:/patch\n'),
     ]) + '''  "translator/packs":
@@ -1584,6 +1607,39 @@ def write_input_overlays(profile, english):
          '    - lua_filter@*suishen_candidate_origin\n    - lua_filter@*suishen_privacy\n')
 
 
+def package_enhancements(args, assets, translation):
+    speech = {name: args.model_dir / name for name in ("model.int8.onnx", "tokens.txt")}
+    packs = {"speech": speech, "translate": translation}
+    with TemporaryDirectory(dir=assets.parent) as scratch:
+        if args.profile:
+            grammar = Path(scratch) / GRAMMAR_NAME
+            with ZipFile(args.profile) as archive:
+                extract(archive, f"profile/{GRAMMAR_NAME}", grammar)
+            packs["grammar"] = {GRAMMAR_NAME: grammar}
+        manifest = {
+            kind: {name: {"size": path.stat().st_size, "sha256": digest(path)} for name, path in files.items()}
+            for kind, files in packs.items()
+        }
+        save(assets / "enhancements-v1.json", json.dumps(manifest, sort_keys=True))
+        if not args.enhancement_dir:
+            return
+        args.enhancement_dir.mkdir(parents=True, exist_ok=True)
+        notices = {
+            "speech": [assets / "SPEECH-NOTICE.md", assets / "licenses/speech/FunASR-Model.txt"],
+            "translate": [assets / "licenses/mozilla-translations/MPL-2.0.txt", assets / "licenses/mozilla-translations/models.json"],
+            "grammar": [HERE / "ENHANCEMENT-NOTICE.md"],
+        }
+        for kind, files in packs.items():
+            target = args.enhancement_dir / f"suishen-{kind}-v1.zip"
+            staged = target.with_suffix(".zip.tmp")
+            with ZipFile(staged, "w", compression=ZIP_DEFLATED, compresslevel=5) as archive:
+                for name, path in files.items():
+                    archive.write(path, f"{kind}/{name}")
+                for path in notices[kind]:
+                    archive.write(path, f"notices/{path.name}")
+            staged.replace(target)
+
+
 def package_assets(args, output):
     assets = output / "app/src/main/assets"
     native = output / "app/prebuilt"
@@ -1598,8 +1654,9 @@ def package_assets(args, output):
     if not args.profile:
         # Reset our generated overlay before assembling a subsequent build in this directory.
         save(profile / "rime_ice.custom.yaml", "patch:\n")
-    install_flypy(args.rime_ice, profile)
-    write_input_overlays(profile, english)
+    (profile / GRAMMAR_NAME).unlink(missing_ok=True)
+    install_flypy(args.rime_ice, profile, bool(args.profile))
+    write_input_overlays(profile, english, bool(args.profile))
     save(profile / "default.custom.yaml", f"patch:\n  __include: suishen_menu.custom:/patch\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n")
     save(profile / "suishen_menu.custom.yaml", "patch:\n  menu/page_size: 7\n")
     save(profile / "suishen_phrases.txt", "# Rime table\n# coding: utf-8\n#@/db_name\tsuishen_phrases.txt\n#@/db_type\ttabledb\n")
@@ -1610,12 +1667,10 @@ def package_assets(args, output):
     libs = output / "app/libs"
     libs.mkdir(exist_ok=True)
     shutil.copy2(args.voice_aar, libs / "sherpa-onnx.aar")
-    install_translation(args.foxlet_dir, assets, libs)
+    translation = install_translation(args.foxlet_dir, assets, libs)
     speech = assets / "speech"
-    speech.mkdir(exist_ok=True)
-    for name in ("model.int8.onnx", "tokens.txt"):
-        shutil.copy2(args.model_dir / name, speech)
-    save(speech / "engine.txt", "sensevoice\n")
+    for name in ("model.int8.onnx", "tokens.txt", "engine.txt"):
+        (speech / name).unlink(missing_ok=True)
     shutil.copy2(BRIDGE / "voice/NOTICE.md", assets / "SPEECH-NOTICE.md")
     shutil.copytree(BRIDGE / "voice/licenses", assets / "licenses/speech", dirs_exist_ok=True)
     shutil.copy2(output / "LICENSE", assets / "licenses/Trime-GPL-3.0.txt")
@@ -1623,6 +1678,7 @@ def package_assets(args, output):
     if not bridge_license.is_file():
         bridge_license = BRIDGE / "LICENSE"
     shutil.copy2(bridge_license, assets / "licenses/Rime-Drive-Bridge-MIT.txt")
+    package_enhancements(args, assets, translation)
 
 
 def main():
@@ -1631,6 +1687,7 @@ def main():
         parser.add_argument(f"--{name}", required=True, type=Path)
     parser.add_argument("--rime-ice", required=True, type=Path, help="pinned upstream Rime Ice archive")
     parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
+    parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
     args = parser.parse_args()
     inputs = {
         "source": args.trime_source,

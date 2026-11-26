@@ -1,9 +1,9 @@
 // SPDX-License-Identifier: MIT
 package local.rime.voice;
 
-import android.content.res.AssetManager;
 import android.os.SystemClock;
 import android.util.Log;
+import java.io.File;
 import java.io.IOException;
 import java.util.Arrays;
 import java.util.concurrent.ScheduledFuture;
@@ -25,22 +25,18 @@ final class VoiceRuntime {
 
     private VoiceRuntime() { worker.setRemoveOnCancelPolicy(true); }
 
-    synchronized void attach(AssetManager assets) {
-        attach(assets, "auto");
-    }
-
-    synchronized void attach(AssetManager assets, String language) {
+    synchronized void attach(File directory, String language) {
         if (++panels != 1) return;
         if (unload != null) unload.cancel(false);
         unload = null;
-        warmModel(assets, language);
+        warmModel(directory, language);
     }
 
-    private void warmModel(AssetManager assets, String language) {
+    private void warmModel(File directory, String language) {
         worker.execute(() -> {
             try {
                 if (engine.isLoaded(language)) Log.i(TAG, "Model reused");
-                else ensureLoaded(assets, language);
+                else ensureLoaded(directory, language);
             } catch (IOException | RuntimeException | LinkageError error) {
                 Log.e(TAG, "Model load failed: " + error.getClass().getSimpleName());
             }
@@ -73,37 +69,22 @@ final class VoiceRuntime {
         void failed();
     }
 
-    String state(AssetManager assets) {
-        return state(assets, false);
-    }
-
-    String state(AssetManager assets, boolean english) {
+    String state(boolean english) {
         switch (status) {
             case LOADING: return english ? "Loading" : "加载中";
             case READY: return english ? "Ready" : "已就绪";
             case FAILED: return english ? "Could not load" : "加载失败";
             default: break;
         }
-        try {
-            if (Arrays.asList(assets.list("speech")).contains("model.int8.onnx")) {
-                return english ? "Installed · loads on demand" : "已内置 · 按需加载";
-            }
-        } catch (IOException error) {
-            // An unreadable asset listing is reported as missing.
-        }
-        return english ? "Missing" : "缺失";
+        return english ? "Installed · loads on demand" : "已安装 · 按需加载";
     }
 
-    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous, Result result) {
-        decode(assets, take, samples, prefix, continuous, "auto", false, result);
-    }
-
-    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous,
+    void decode(File directory, VoiceCapture take, float[] samples, String prefix, boolean continuous,
             String language, boolean mixedRecovery, Result result) {
         worker.execute(() -> {
             if (take.cancel) return;
             try {
-                ensureLoaded(assets, language);
+                ensureLoaded(directory, language);
                 if (take.cancel) return;
                 long started = SystemClock.elapsedRealtime();
                 StringBuilder text = new StringBuilder();
@@ -115,7 +96,7 @@ final class VoiceRuntime {
                     int to = continuous ? SpeechSegments.end(samples, from, VoiceEngine.RATE) : samples.length;
                     float[] segment = from == 0 && to == samples.length ? samples : Arrays.copyOfRange(samples, from, to);
                     String part = mixedRecovery && !continuous
-                        ? engine.decodeWithLanguageRecovery(assets, segment) : engine.decode(segment);
+                        ? engine.decodeWithLanguageRecovery(directory, segment) : engine.decode(segment);
                     segments++;
                     if (!part.isEmpty()) {
                         if (firstMs < 0) firstMs = SystemClock.elapsedRealtime() - take.endedAt;
@@ -150,12 +131,12 @@ final class VoiceRuntime {
         text.append(part);
     }
 
-    private void ensureLoaded(AssetManager assets, String language) throws IOException {
+    private void ensureLoaded(File directory, String language) throws IOException {
         if (engine.isLoaded(language)) return;
         long started = SystemClock.elapsedRealtime();
         status = State.LOADING;
         try {
-            engine.prepare(assets, language);
+            engine.prepare(directory, language);
             status = State.READY;
         } catch (IOException | RuntimeException | LinkageError error) {
             status = State.FAILED;

@@ -143,6 +143,12 @@ class DiagnosticsActivity : LocalizedActivity() {
                 append(" · ").append(time.format(Date(deploy.optLong("ts")))).append('\n')
                 append(deploy.optLong("elapsed_ms")).append(" ms · ")
                 append(if (deploy.has("warnings")) t("${deploy.getInt("warnings")} 条警告", "${deploy.getInt("warnings")} warnings") else t("警告数不可读取", "Warning count unavailable"))
+                deploy.optJSONObject("phase_ms")?.let { timing ->
+                    for ((name, label) in listOf(
+                        "sync" to t("同步文件", "File sync"), "config" to t("检查配置", "Configuration"),
+                        "compile" to t("引擎编译", "Engine compilation"), "report" to t("保存结果", "Saving results"),
+                    )) if (timing.has(name)) append('\n').append(label).append(" · ").append(timing.getLong(name)).append(" ms")
+                }
             }
             if (crash > 0) append(t("\n上次记录的异常退出 · ", "\nLast recorded crash · ")).append(time.format(Date(crash)))
         }
@@ -240,27 +246,47 @@ internal fun updateDeploymentWarnings(button: Button, deploy: JSONObject?) {
     if (count > 0) button.text = UiLanguage.text(button.context, "查看 $count 条警告", "View warnings ($count)")
 }
 
+internal fun formatDeploySeconds(milliseconds: Long): String = String.format(Locale.getDefault(), "%.1f", milliseconds / 1000.0)
+
 internal fun showDeploymentWarnings(context: android.content.Context) {
     fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     val deploy = ImeDiagnostics.latestDeploy() ?: return
     val count = deploy.optInt("warnings")
     val details = deploy.optJSONArray("warning_details")
     val message = if (details == null) t("这次部署只记录了警告数。重新部署可查看详情。", "This deployment saved the warning count. Redeploy to collect details.") else buildString {
+        var displayed = 0
+        val grouped = linkedMapOf<Pair<String, String>, Int>()
         for (index in 0 until details.length()) {
             val warning = details.getJSONObject(index)
-            if (index > 0) append("\n\n")
-            append(warning.getString("summary"))
-            if (warning.has("file")) {
-                append(t("\n文件 ", "\nFile ")).append(warning.getString("file"))
-                if (warning.has("line")) append(t(" · 第 ", " · Line ")).append(warning.getInt("line")).append(t(" 行", " "))
+            val occurrences = warning.optInt("count", 1)
+            displayed += occurrences
+            val category = when (warning.optString("kind")) {
+                "duplicate" -> t("引擎报告重复定义", "Duplicate definitions")
+                "missing_lua" -> t("找不到 Lua 模块", "Lua module missing")
+                "missing" -> t("找不到文件或资源", "File or resource missing")
+                "open" -> t("无法打开文件", "Could not open a file")
+                "syntax" -> t("配置解析警告", "Configuration parsing warning")
+                else -> t("引擎警告 · 无可读详情", "Engine warning · No readable details")
             }
-            if (warning.has("source")) {
-                append(t("\n引擎 ", "\nEngine ")).append(warning.getString("source")).append(t(" · 第 ", " · Line "))
-                    .append(warning.getInt("source_line")).append(t(" 行", " "))
+            val location = buildString {
+                if (warning.has("file")) {
+                    append(t("\n文件 ", "\nFile ")).append(warning.getString("file"))
+                    if (warning.has("line")) append(t(" · 第 ", " · Line ")).append(warning.getInt("line")).append(t(" 行", " "))
+                }
+                if (warning.has("source")) {
+                    append(t("\n引擎 ", "\nEngine ")).append(warning.getString("source")).append(t(" · 第 ", " · Line "))
+                        .append(warning.getInt("source_line")).append(t(" 行", " "))
+                }
             }
-            if (!warning.has("file") && !warning.has("source")) append(t("\n引擎未提供文件和行号", "\nFile and line unavailable"))
+            val key = category to location
+            grouped[key] = grouped.getOrDefault(key, 0) + occurrences
         }
-        if (count > details.length()) append(t("\n\n另有 ", "\n\nPlus ")).append(count - details.length()).append(t(" 条警告", " warnings"))
+        append(grouped.entries.joinToString("\n\n") { (key, repeats) ->
+            val (category, location) = key
+            val countLabel = if (repeats > 1) " × $repeats" else ""
+            "$category$countLabel$location"
+        })
+        if (count > displayed) append(t("\n\n另有 ", "\n\nPlus ")).append(count - displayed).append(t(" 条警告", " warnings"))
     }
     AlertDialog.Builder(context).setTitle(t("部署警告 · $count 条", "Deployment warnings · $count"))
         .setMessage(message).setPositiveButton(t("知道了", "OK"), null).show()
@@ -303,6 +329,7 @@ class ImeSelfTestActivity : LocalizedActivity() {
                 }
                 ImeSelfTest.Phase.DEPLOY -> t("准备词库 · 编译自检方案$takingTime", "Compiling self-test schemes$takingTime")
                 ImeSelfTest.Phase.REPLAY -> t("回放 ${update.completed}/${update.total}", "Replaying ${update.completed}/${update.total}")
+                ImeSelfTest.Phase.AUDIO -> t("离线语音回放 ${update.completed}/${update.total}", "Offline audio replay ${update.completed}/${update.total}")
                 ImeSelfTest.Phase.REPORT -> t("生成报告", "Generating report")
             }
         }
@@ -330,7 +357,7 @@ class ImeSelfTestActivity : LocalizedActivity() {
                 }
                 result.text = replaySummary(this@ImeSelfTestActivity, output.report) + "\n" +
                     t("已保存 ${output.name}", "Saved ${output.name}")
-                val suites = listOf(t("固定样本", "Fixed samples") to output.report, t("独立样本", "Holdout samples") to output.report.getJSONObject("holdout"))
+                val suites = listOf(t("独立样本", "Holdout samples") to output.report.getJSONObject("holdout"), t("固定回归样本", "Fixed regression samples") to output.report)
                 for ((name, suite) in suites) {
                     val misses = suite.getJSONArray("failures")
                     if (misses.length() == 0) continue
@@ -395,11 +422,12 @@ private fun replaySummary(context: android.content.Context, report: JSONObject):
         t("旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms", "Previous engine replay P90 ${report.getDouble("p90_ms").roundToInt()} ms")
     }
     return buildString {
-        append(t("固定样本 ${report.getInt("first_candidate_count")}/${report.getInt("cases")} 首选 · $percent%\n", "Fixed samples ${report.getInt("first_candidate_count")}/${report.getInt("cases")} top picks · $percent%\n"))
         report.optJSONObject("holdout")?.let {
-            append(t("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选", "Holdout ${it.getInt("first_candidate_count")}/${it.getInt("cases")} top picks"))
+            val accuracy = (it.getDouble("first_candidate_hit") * 100).roundToInt()
+            append(t("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选 · $accuracy%", "Holdout ${it.getInt("first_candidate_count")}/${it.getInt("cases")} top picks · $accuracy%"))
             append(t(" · ${it.getInt("top_seven_count")}/${it.getInt("cases")} 进前七\n", " · ${it.getInt("top_seven_count")}/${it.getInt("cases")} in top 7\n"))
         }
+        append(t("固定回归 ${report.getInt("first_candidate_count")}/${report.getInt("cases")} 首选 · $percent%\n", "Fixed regression ${report.getInt("first_candidate_count")}/${report.getInt("cases")} top picks · $percent%\n"))
         if (report.has("p95_ms")) {
             val p95 = report.getDouble("p95_ms").roundToInt()
             val firstKey = String.format(Locale.ROOT, "%.2f", report.getDouble("first_key_p95_ms"))
@@ -412,8 +440,19 @@ private fun replaySummary(context: android.content.Context, report: JSONObject):
             val total = it.getInt("text_total")
             val facts = it.getInt("facts_pass")
             val factsTotal = it.getInt("facts_total")
-            val audio = it.getInt("requires_audio")
-            append(t("听写整理 $pass/$total · 事实校验 $facts/$factsTotal · $audio 条需录音验证\n", "Dictation formatting $pass/$total · Fact checks $facts/$factsTotal · $audio require audio testing\n"))
+            append(t("听写整理 $pass/$total · 文本事实校验 $facts/$factsTotal\n", "Dictation formatting $pass/$total · Text fact checks $facts/$factsTotal\n"))
+            val audio = it.optJSONObject("audio")
+            when (audio?.optString("status")) {
+                "complete" -> {
+                    val count = audio.getInt("human_recordings")
+                    val score = audio.getJSONObject("scores").getJSONObject("all")
+                    val units = score.getInt("reference_tokens")
+                    val error = String.format(Locale.getDefault(), "%.1f", score.getInt("asr_edits") * 100.0 / units)
+                    append(t("真人录音 $count 条 · 识别错误率 $error%\n", "$count human recordings · $error% recognition error\n"))
+                }
+                "pack_missing" -> append(t("安装语音增强包后可回放真人录音。\n", "Install the dictation pack to replay human recordings.\n"))
+                "error" -> append(t("录音回放中断。可检查语音包后重试。\n", "Audio replay stopped. Check the dictation pack and try again.\n"))
+            }
         }
         append(latency).append('\n').append(report.getString("build"))
     }

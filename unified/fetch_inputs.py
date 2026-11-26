@@ -60,6 +60,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--cache", type=Path, default=Path("unified-inputs"))
     parser.add_argument("--build-dir", type=Path, default=Path("build"))
+    parser.add_argument("--enhancement-dir", type=Path, help="write optional offline enhancement ZIPs")
     args = parser.parse_args()
     cache = args.cache.resolve()
     for key, (relative, url) in INPUTS.items():
@@ -74,6 +75,7 @@ def main():
                 download(folder / model["name"], model["url"], model["sha256"])
             except (OSError, ValueError) as error:
                 parser.exit(1, f"{model['name']}: {error}\n")
+    enhancements = ["--enhancement-dir", str(args.enhancement_dir.resolve())] if args.enhancement_dir else []
     subprocess.run([sys.executable, str(Path(__file__).with_name("prepare.py")),
                     "--trime-source", str(cache / INPUTS["source"][0]),
                     "--trime-apk", str(cache / INPUTS["apk"][0]),
@@ -81,7 +83,7 @@ def main():
                     "--voice-aar", str(cache / INPUTS["aar"][0]),
                     "--model-dir", str(cache / "sensevoice"),
                     "--foxlet-dir", str(cache / "foxlet"),
-                    "--build-dir", str(args.build_dir.resolve())], check=True)
+                    "--build-dir", str(args.build_dir.resolve()), *enhancements], check=True)
 
 
 if __name__ == "__main__":

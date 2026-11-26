@@ -1,11 +1,9 @@
 // SPDX-License-Identifier: MIT
 package local.rime.voice;
 
-import android.content.res.AssetManager;
 import android.util.Log;
+import java.io.File;
 import java.io.IOException;
-import java.io.InputStream;
-import java.nio.charset.StandardCharsets;
 import com.k2fsa.sherpa.onnx.OfflineModelConfig;
 import com.k2fsa.sherpa.onnx.OfflineRecognizer;
 import com.k2fsa.sherpa.onnx.OfflineRecognizerConfig;
@@ -14,62 +12,39 @@ import com.k2fsa.sherpa.onnx.OfflineStream;
 /** Native objects are owned by the voice worker thread. */
 final class VoiceEngine {
     static final int RATE = 16000;
-    private static final String MODEL = "speech/model.int8.onnx";
     private OfflineRecognizer recognizer;
     private String language = "";
-    private String backend = "";
 
     boolean isLoaded() { return recognizer != null; }
     boolean isLoaded(String requested) { return isLoaded() && language.equals(requested); }
 
-    static String name(AssetManager assets) throws IOException {
-        try (InputStream stream = assets.open("speech/engine.txt")) {
-            byte[] buffer = new byte[52];
-            int count = stream.read(buffer);
-            if (count <= 0) throw new IOException("语音包缺少模型信息");
-            return new String(buffer, 0, count, StandardCharsets.UTF_8).trim();
-        }
-    }
-
-    void prepare(AssetManager assets) throws IOException {
-        prepare(assets, "auto");
-    }
-
-    void prepare(AssetManager assets, String requestedLanguage) throws IOException {
+    void prepare(File directory, String requestedLanguage) throws IOException {
         if (isLoaded(requestedLanguage)) return;
         close();
+        File tokens = new File(directory, "tokens.txt");
+        File modelFile = new File(directory, "model.int8.onnx");
+        if (!tokens.isFile() || !modelFile.isFile()) throw new IOException("Missing SenseVoice model files");
         OfflineRecognizerConfig config = new OfflineRecognizerConfig();
         OfflineModelConfig model = config.getModelConfig();
-        model.setTokens("speech/tokens.txt");
+        model.setTokens(tokens.getAbsolutePath());
         model.setNumThreads(Math.min(4, Runtime.getRuntime().availableProcessors()));
         model.setProvider("cpu");
         config.getFeatConfig().setSampleRate(RATE);
-        String modelName = name(assets);
-        switch (modelName) {
-            case "sensevoice":
-                model.getSenseVoice().setModel(MODEL);
-                model.getSenseVoice().setLanguage(requestedLanguage);
-                model.getSenseVoice().setUseInverseTextNormalization(true);
-                break;
-            case "paraformer":
-                model.getParaformer().setModel(MODEL);
-                break;
-            default:
-                throw new IOException("未知的语音模型");
-        }
-        recognizer = new OfflineRecognizer(assets, config);
+        model.getSenseVoice().setModel(modelFile.getAbsolutePath());
+        model.getSenseVoice().setLanguage(requestedLanguage);
+        model.getSenseVoice().setUseInverseTextNormalization(true);
+        recognizer = new OfflineRecognizer(null, config);
         language = requestedLanguage;
-        backend = modelName;
     }
 
-    String decodeWithLanguageRecovery(AssetManager assets, float[] samples) {
+    String decodeWithLanguageRecovery(File directory, float[] samples) {
         String original = decode(samples);
-        if (!"auto".equals(language) || !"sensevoice".equals(backend) || !mixedWithOtherScript(original)) {
+        if (!"auto".equals(language) || !mixedWithOtherScript(original)) {
             return original;
         }
         VoiceEngine retry = new VoiceEngine();
         try {
-            retry.prepare(assets, "zh");
+            retry.prepare(directory, "zh");
             String mandarin = retry.decode(samples);
             if (containsScript(mandarin, Character.UnicodeScript.HAN) && !containsOtherScript(mandarin)
                 && (!containsScript(original, Character.UnicodeScript.LATIN)

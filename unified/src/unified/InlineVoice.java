@@ -134,6 +134,17 @@ public final class InlineVoice {
         shortUtterance = shortMode;
         boolean sensitive = privateEditor();
         boolean allowed = hasMic();
+        java.io.File model = Enhancements.speechDirectory(service);
+        if (!sensitive && model == null) {
+            keyboard = null;
+            editorConnection = null;
+            if (shortMode) {
+                android.widget.Toast.makeText(service, t("请在语音设置中安装离线语音包", "Install the dictation pack in Voice settings"), android.widget.Toast.LENGTH_SHORT).show();
+            } else {
+                service.startActivity(Enhancements.settings(service, true).addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK));
+            }
+            return false;
+        }
         if (shortMode && sensitive) {
             keyboard = null;
             editorConnection = null;
@@ -162,7 +173,7 @@ public final class InlineVoice {
             return false;
         }
         attached = true;
-        runtime.attach(service.getAssets(), language);
+        runtime.attach(model, language);
         if (shortMode || preferences.getBoolean("start_on_tap", true)) startCapture();
         else show(State.READY, "");
         return true;
@@ -324,7 +335,9 @@ public final class InlineVoice {
             main.post(() -> { if (capture == take) show(State.DECODING, ""); });
             String prefix = useContext ? nearbyText(connection, fallback) : "";
             if (take.cancel) return;
-            runtime.decode(service.getAssets(), take, samples, prefix, keepListening, language, mixedRecovery, new VoiceRuntime.Result() {
+            java.io.File model = Enhancements.speechDirectory(service);
+            if (model == null) throw new java.io.IOException("Dictation pack unavailable");
+            runtime.decode(model, take, samples, prefix, keepListening, language, mixedRecovery, new VoiceRuntime.Result() {
                 @Override public void decoded(String text, VoicePhraseHints.Suggestion hint, long firstMs) {
                     if (!prose) hint = null;
                     DictationEditor.Draft result = text.isEmpty() ? null

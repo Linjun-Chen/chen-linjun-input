@@ -21,7 +21,6 @@ import io.github.yinvoker.foxlet.LanguagePair
 import io.github.yinvoker.foxlet.ModelFiles
 import io.github.yinvoker.foxlet.ModelRetention
 import io.github.yinvoker.foxlet.Threading
-import java.io.File
 import kotlinx.coroutines.CancellationException
 import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.NonCancellable
@@ -56,6 +55,15 @@ class TranslationActivity : LocalizedActivity() {
         ui.add(content, ui.button(t("返回", "Back"), false) { finish() }, 0)
         ui.add(content, ui.label(t("离线翻译", "Offline translation"), 25, ui.ink, true), 14)
         ui.add(content, ui.label(t("简体中文和英文互译。译文可复制到当前应用。", "Translate Simplified Chinese and English. Copy the result to use it in any app."), 14, ui.muted, false), 6)
+        if (Enhancements.translationDirectory(this) == null) {
+            ui.add(content, ui.label(t("请先安装离线翻译增强包。", "Install the offline translation pack to get started."), 14, ui.muted, false), 8)
+            ui.add(content, ui.button(t("安装增强包", "Install enhancement pack"), true) {
+                startActivity(Enhancements.settings(this))
+                finish()
+            }, 10)
+            setContentView(scroll)
+            return
+        }
         var chinese = true
         val mode = ui.button(t("中文 → 英文", "Chinese → English"), false) {}
         mode.setOnClickListener {
@@ -129,26 +137,13 @@ class TranslationActivity : LocalizedActivity() {
 
     private suspend fun translateText(pair: LanguagePair, text: String): String = withContext(Dispatchers.IO) {
         val name = "${pair.source}-${pair.target}"
-        val directory = noBackupFilesDir.resolve("bundled-translation-v1/$name")
+        val directory = checkNotNull(Enhancements.translationDirectory(this@TranslationActivity)).resolve(name)
         val index = assets.open("translate/$name/index.json").bufferedReader().use { JSONArray(it.readText()) }
         val hashes = LinkedHashMap<String, String>()
         for (i in 0 until index.length()) {
             val entry = index.getJSONObject(i)
             val file = entry.getString("name")
-            val size = entry.getLong("size")
-            val target = directory.resolve(file)
             hashes[file] = entry.getString("sha256")
-            if (target.isFile && target.length() == size) continue
-            if (!directory.isDirectory) check(directory.mkdirs())
-            val staged = File.createTempFile("model-", ".tmp", directory)
-            try {
-                val written = assets.open("translate/$name/$file").use { source ->
-                    staged.outputStream().use { output -> source.copyTo(output) }
-                }
-                check(written == size && staged.renameTo(target)) { "Invalid translation asset" }
-            } finally {
-                staged.delete()
-            }
         }
         val foxlet = Foxlet.create(applicationContext) {
             translation {
