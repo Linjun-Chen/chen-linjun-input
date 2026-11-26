@@ -118,6 +118,16 @@ public final class DictationEditorTest {
             DictationEditor.draft("嗯，找一下卫子琪。", null, "卫子琪=魏子琪", true).raw);
         same("polish disabled", "呃，预算是3000元，不对，是3500元。",
             DictationEditor.draft("呃，预算是3000元，不对，是3500元。", null, "", false).formatted);
+        String codeSwitch = "请用Python和Visual Studio检查don't的问题。";
+        same("mixed speech spacing", "请用 Python 和 Visual Studio 检查 don't 的问题。",
+            DictationEditor.draft(codeSwitch, null, "", true, false, true, Set.of()).formatted);
+        same("mixed speech spacing disabled", codeSwitch,
+            DictationEditor.draft(codeSwitch, null, "", true, false, false, Set.of()).formatted);
+        same("original mixed speech remains available", codeSwitch,
+            DictationEditor.draft(codeSwitch, null, "", true, false, true, Set.of()).raw);
+        String technical = "用C++访问https://example.com/a?x=1，账号dev@example.com，接口USB-C和路径C:\\src\\App。";
+        same("mixed spacing preserves technical tokens", technical,
+            DictationEditor.draft(technical, null, "", true, false, true, Set.of()).formatted);
         invalid("无等号");
         invalid("旧写法=");
         invalid("同样的=同样的");

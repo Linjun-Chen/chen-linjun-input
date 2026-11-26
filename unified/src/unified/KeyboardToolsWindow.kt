@@ -30,6 +30,8 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
     override val title = t("键盘工具", "Keyboard tools")
 
     private var body: LinearLayout? = null
+    private var page = Page.COMMON
+    private enum class Page { COMMON, MORE, MODES, GIFS }
 
     override fun onCreateView(): View = ScrollView(context).apply {
         clipToPadding = false
@@ -39,42 +41,63 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
         }.also { addView(it) }
     }
 
-    private fun showTools() {
+    private fun showTools(target: Page = Page.COMMON) {
         val content = body ?: return
+        page = target
         val style = UiStyle(context)
         content.removeAllViews()
+        content.setBackgroundColor(style.page)
         fun row(vararg items: Pair<String, () -> Unit>) {
             val line = LinearLayout(context)
             items.forEachIndexed { index, (label, action) ->
-                val button = style.button(label, false) { action() }
+                val button = style.button(label, false) { action() }.apply {
+                    setPadding(style.dp(4), style.dp(6), style.dp(4), style.dp(6))
+                    background = style.ripple(style.surface, 12)
+                }
                 line.addView(button, LayoutParams(0, LayoutParams.WRAP_CONTENT, 1f).apply {
                     if (index > 0) marginStart = style.dp(8)
                 })
             }
             style.add(content, line, 6)
         }
-        style.add(content, style.label(t("输入模式", "Input mode"), 13, style.muted, true), 0)
-        row(t("中文拼音", "Chinese Pinyin") to { selectMode(false) }, t("英文联想", "English suggestions") to { selectMode(true) })
-        style.add(content, style.label(t("常用工具", "Common tools"), 13, style.muted, true), 10)
-        row(t("符号", "Symbols") to { runTool("unified_symbols") }, t("表情", "Emoji") to { runTool("liquid_keyboard_emoji") },
-            t("剪贴板", "Clipboard") to { runTool("clipboard_window") })
-        row(t("编辑文字", "Edit text") to { runTool("Keyboard_editor") }, t("本地 GIF", "Saved GIFs") to { showGifs() }, t("键盘设置", "Keyboard settings") to {
-            service.requestHideSelf(0)
-            runTool("Settings")
-        })
-        if (Build.VERSION.SDK_INT >= 28) row(t("离线翻译", "Offline translation") to {
-            windows.attachWindow(KeyboardWindow)
-            service.requestHideSelf(0)
-            context.startActivity(Intent(context, TranslationActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
-        })
+        when (target) {
+            Page.COMMON -> {
+                row(t("数字与符号", "Numbers & symbols") to { runTool("unified_symbols") },
+                    t("剪贴板", "Clipboard") to { runTool("clipboard_window") },
+                    t("编辑文字", "Edit text") to { runTool("Keyboard_editor") })
+                row(t("表情", "Emoji") to { runTool("liquid_keyboard_emoji") },
+                    t("输入模式", "Input mode") to { showTools(Page.MODES) },
+                    t("设置", "Settings") to {
+                        service.requestHideSelf(0)
+                        runTool("Settings")
+                    })
+                row(t("更多工具", "More tools") to { showTools(Page.MORE) })
+            }
+            Page.MODES -> {
+                row(t("返回工具", "Back to tools") to { showTools() })
+                row(t("中文拼音", "Chinese Pinyin") to { selectMode(false) },
+                    t("英文联想", "English suggestions") to { selectMode(true) })
+            }
+            Page.MORE -> {
+                row(t("返回工具", "Back to tools") to { showTools() })
+                val gifs = t("本地 GIF", "Saved GIFs") to { showGifs() }
+                if (Build.VERSION.SDK_INT >= 28) row(gifs, t("离线翻译", "Offline translation") to {
+                    windows.attachWindow(KeyboardWindow)
+                    service.requestHideSelf(0)
+                    context.startActivity(Intent(context, TranslationActivity::class.java).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
+                }) else row(gifs)
+            }
+            Page.GIFS -> showGifs()
+        }
     }
 
     private fun showGifs() {
         val content = body ?: return
+        page = Page.GIFS
         val style = UiStyle(context)
         val files = GifShelf.entries(context)
         content.removeAllViews()
-        style.add(content, style.button(t("返回工具", "Back to tools"), false, ::showTools), 0)
+        style.add(content, style.button(t("返回更多工具", "Back to more tools"), false) { showTools(Page.MORE) }, 0)
         val editor = service.currentInputEditorInfo
         if (!GifShelf.accepts(editor) || files.isEmpty()) {
             val message = if (files.isEmpty()) t("在随身输入的高级设置添加本地 GIF。", "Add GIFs under Advanced in Suishen Input.")
@@ -131,6 +154,7 @@ class KeyboardToolsWindow(di: DI) : BoardWindow.BarBoardWindow(di) {
 
     override fun onAttached() = showTools()
     override fun onDetached() = Unit
+    override fun refreshColors() = showTools(page)
 
     private companion object {
         val ENGLISH_SCHEMATA = setOf("wanxiang_english", "melt_eng")

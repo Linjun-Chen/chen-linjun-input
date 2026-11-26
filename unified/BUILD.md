@@ -16,14 +16,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.17
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.18
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.17'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.18'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。APK 文件名里的版本参数不代替清单版本。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -37,6 +37,8 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 在已有随身输入的手机上回归时，构建命令加 `-PisolatedPreview=true`，以独立的包名安装测试版。给该版本单独准备 USB 交换文件夹和合成快照。检查首次授权、再次打开应用后的一键交换、更换成缺文件的目录时的提示，再核对中英文两份输出。
 
 通过 USB 调试安装时，用 `adb -s SERIAL install -r "APK_PATH"` 指定设备和 APK。有些 HyperOS 版本会弹出带倒计时的确认框。如果出现 `INSTALL_FAILED_USER_RESTRICTED`，可把已核对签名的 APK 传到手机「下载」，从该目录直接点对应文件名并确认安装。
+
+USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` 核对手机上的副本。若与电脑端的 SHA-256 不一致，可用 `adb -s SERIAL push -Z LOCAL_PATH DEVICE_PATH` 关闭传输压缩重试，再核对校验值。
 
 准备生成工程后，从源码根目录运行文字整理测试。以下命令适用于 Windows、macOS 和 Linux 的 JDK 21。
 
@@ -72,6 +74,12 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 7. 在已设好 USB 交换的隔离包上，覆盖更新后用 `adb -s SERIAL shell am start -W -S -n local.rime.unified.qa/com.osfans.trime.unified.UnifiedSettingsActivity` 连续冷启动五次。检查设置仍能打开，USB 选项可用，且该进程的 `AndroidRuntime` 没有 WorkManager 初始化异常。首次打开设置会接触后台词频任务，统一由应用提供 WorkManager 配置。 [Android 后台任务初始化](https://developer.android.com/develop/background-work/background-tasks/persistent/configuration/custom-configuration)
 
 每轮候选调整使用相同手机、同一版语料和相同回放设置。把前后首选命中、变化的样本和耗时写入 PR。APK 内含的词库及补丁由报告的配置哈希标识。用户学习词频的变化用单独的实际选词测试验证。
+
+### 数字、剪贴板与混说
+
+1. 在试打框键入 `nihao`，保持组字，点「123」，确认「你好」上屏。实打 `-123.45%`，用退格删除一个字符，再从「更多」进完整符号面板。返回字母键盘，切换上排英文标点，用英文逗号重试。再打开一个系统小数输入框，验证数字键盘仍适配输入类型。
+2. 在独立测试应用复制合成文本。打开「剪贴板」，用「粘贴当前内容」粘贴一次，再直接选历史条目。用 `⋯` 置顶其中一项，打开「设置」清空未置顶历史，再验证置顶条目仍可粘贴。从一个限制个性化学习的测试输入框打开剪贴板，检查历史区域是否隐藏。
+3. 设置「语音 → 识别语言 → 中英混说」。短句按住空格，录入一句包含人名、英文术语或数字的混合句，松手核对识别内容。关闭「中英文之间留空格」复测。确认「混说二次识别」默认关闭，开启后检查一次短句，再恢复关闭。模型对照可将同一批 16 kHz 单声道 PCM 直接送入识别器，用中英混说、纯普通话、纯英语和静音分别计分。区分识别错误、文字整理和启动耗时。
 
 ### 打包核对
 

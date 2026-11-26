@@ -95,10 +95,11 @@ final class VoiceRuntime {
     }
 
     void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous, Result result) {
-        decode(assets, take, samples, prefix, continuous, "auto", result);
+        decode(assets, take, samples, prefix, continuous, "auto", false, result);
     }
 
-    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous, String language, Result result) {
+    void decode(AssetManager assets, VoiceCapture take, float[] samples, String prefix, boolean continuous,
+            String language, boolean mixedRecovery, Result result) {
         worker.execute(() -> {
             if (take.cancel) return;
             try {
@@ -112,7 +113,9 @@ final class VoiceRuntime {
                 do {
                     if (take.cancel) return;
                     int to = continuous ? SpeechSegments.end(samples, from, VoiceEngine.RATE) : samples.length;
-                    String part = engine.decode(from == 0 && to == samples.length ? samples : Arrays.copyOfRange(samples, from, to));
+                    float[] segment = from == 0 && to == samples.length ? samples : Arrays.copyOfRange(samples, from, to);
+                    String part = mixedRecovery && !continuous
+                        ? engine.decodeWithLanguageRecovery(assets, segment) : engine.decode(segment);
                     segments++;
                     if (!part.isEmpty()) {
                         if (firstMs < 0) firstMs = SystemClock.elapsedRealtime() - take.endedAt;

@@ -5,6 +5,8 @@ import android.content.Context;
 import android.content.SharedPreferences;
 
 public final class VoiceOptions {
+    static final String MIXED_RECOVERY = "mixed_recovery";
+
     public enum SpaceAction { HOLD, PAUSE, OFF }
 
     private VoiceOptions() {}

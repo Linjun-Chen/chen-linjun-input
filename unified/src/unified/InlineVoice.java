@@ -38,6 +38,7 @@ public final class InlineVoice {
     static final String CORRECTIONS = "accepted_term_corrections";
     static final String CONTINUOUS = "continuous";
     static final String NORMALIZE_NUMBERS = "normalize_numbers";
+    static final String MIXED_SPACING = "mixed_spacing";
     static final int SEGMENT_SECONDS = 60;
     static final int CONTINUOUS_SECONDS = 120;
 
@@ -267,6 +268,8 @@ public final class InlineVoice {
             && preferences.getBoolean("context", true);
         boolean tidy = prose && preferences.getBoolean("polish", true);
         boolean normalize = prose && preferences.getBoolean(NORMALIZE_NUMBERS, false);
+        boolean mixedSpacing = prose && preferences.getBoolean(MIXED_SPACING, true);
+        boolean mixedRecovery = preferences.getBoolean(VoiceOptions.MIXED_RECOVERY, false);
         boolean autoInsert = prose && preferences.getBoolean("insert_on_stop", true);
         String terms = prose && (personal || practice) ? preferences.getString("terms", "") : "";
         Set<String> remembered = personal && preferences.getBoolean(REMEMBER_CORRECTIONS, true)
@@ -292,13 +295,14 @@ public final class InlineVoice {
         long requested = SystemClock.elapsedRealtime();
         show(State.STARTING, "");
         boolean keepListening = continuous;
-        recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy, normalize,
-            autoInsert, pauseMillis, requested, maxSeconds, keepListening, language));
+        recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy,
+            normalize, mixedSpacing, mixedRecovery, autoInsert, pauseMillis, requested, maxSeconds, keepListening, language));
     }
 
     private void record(VoiceCapture take, InputConnection connection, boolean useContext, String fallback,
-            boolean prose, String terms, Set<String> remembered, boolean tidy, boolean normalize, boolean autoInsert,
-            int pauseMillis, long requested, int maxSeconds, boolean keepListening, String language) {
+            boolean prose, String terms, Set<String> remembered, boolean tidy, boolean normalize, boolean mixedSpacing,
+            boolean mixedRecovery, boolean autoInsert, int pauseMillis, long requested, int maxSeconds, boolean keepListening,
+            String language) {
         try {
             float[] samples = take.record(() -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
@@ -320,14 +324,14 @@ public final class InlineVoice {
             main.post(() -> { if (capture == take) show(State.DECODING, ""); });
             String prefix = useContext ? nearbyText(connection, fallback) : "";
             if (take.cancel) return;
-            runtime.decode(service.getAssets(), take, samples, prefix, keepListening, language, new VoiceRuntime.Result() {
+            runtime.decode(service.getAssets(), take, samples, prefix, keepListening, language, mixedRecovery, new VoiceRuntime.Result() {
                 @Override public void decoded(String text, VoicePhraseHints.Suggestion hint, long firstMs) {
                     if (!prose) hint = null;
                     DictationEditor.Draft result = text.isEmpty() ? null
-                        : DictationEditor.draft(text, hint, terms, tidy, normalize, remembered);
+                        : DictationEditor.draft(text, hint, terms, tidy, normalize, mixedSpacing, remembered);
                     String example = hint != null && result != null && result.suggested != null ? hint.example : "";
                     String alternate = !tidy && prose && result != null
-                        ? DictationEditor.draft(text, hint, terms, true, normalize, remembered).formatted : null;
+                        ? DictationEditor.draft(text, hint, terms, true, normalize, mixedSpacing, remembered).formatted : null;
                     long version = editorSelectionVersion;
                     int cursor = !take.cancel && autoInsert && result != null && result.suggested == null
                         && result.formatted.length() <= 4096 && !result.raw.equals(result.formatted)

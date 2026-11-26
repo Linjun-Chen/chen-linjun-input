@@ -2,6 +2,7 @@
 package local.rime.voice;
 
 import android.content.res.AssetManager;
+import android.util.Log;
 import java.io.IOException;
 import java.io.InputStream;
 import java.nio.charset.StandardCharsets;
@@ -16,6 +17,7 @@ final class VoiceEngine {
     private static final String MODEL = "speech/model.int8.onnx";
     private OfflineRecognizer recognizer;
     private String language = "";
+    private String backend = "";
 
     boolean isLoaded() { return recognizer != null; }
     boolean isLoaded(String requested) { return isLoaded() && language.equals(requested); }
@@ -42,8 +44,8 @@ final class VoiceEngine {
         model.setNumThreads(Math.min(4, Runtime.getRuntime().availableProcessors()));
         model.setProvider("cpu");
         config.getFeatConfig().setSampleRate(RATE);
-        String backend = name(assets);
-        switch (backend) {
+        String modelName = name(assets);
+        switch (modelName) {
             case "sensevoice":
                 model.getSenseVoice().setModel(MODEL);
                 model.getSenseVoice().setLanguage(requestedLanguage);
@@ -57,6 +59,46 @@ final class VoiceEngine {
         }
         recognizer = new OfflineRecognizer(assets, config);
         language = requestedLanguage;
+        backend = modelName;
+    }
+
+    String decodeWithLanguageRecovery(AssetManager assets, float[] samples) {
+        String original = decode(samples);
+        if (!"auto".equals(language) || !"sensevoice".equals(backend) || !mixedWithOtherScript(original)) {
+            return original;
+        }
+        VoiceEngine retry = new VoiceEngine();
+        try {
+            retry.prepare(assets, "zh");
+            String mandarin = retry.decode(samples);
+            if (containsScript(mandarin, Character.UnicodeScript.HAN) && !containsOtherScript(mandarin)
+                && (!containsScript(original, Character.UnicodeScript.LATIN)
+                    || containsScript(mandarin, Character.UnicodeScript.LATIN))) {
+                return mandarin;
+            }
+        } catch (IOException | RuntimeException | LinkageError unavailable) {
+            Log.w(VoiceRuntime.TAG, "Mixed speech recovery unavailable: " + unavailable.getClass().getSimpleName());
+        } finally {
+            retry.close();
+        }
+        return original;
+    }
+
+    private static boolean mixedWithOtherScript(String text) {
+        return containsScript(text, Character.UnicodeScript.HAN) && containsOtherScript(text);
+    }
+
+    private static boolean containsScript(String text, Character.UnicodeScript script) {
+        return text.codePoints().anyMatch(cp -> Character.isLetter(cp) && Character.UnicodeScript.of(cp) == script);
+    }
+
+    private static boolean containsOtherScript(String text) {
+        return text.codePoints().anyMatch(cp -> {
+            if (!Character.isLetter(cp)) return false;
+            Character.UnicodeScript script = Character.UnicodeScript.of(cp);
+            return script != Character.UnicodeScript.HAN && script != Character.UnicodeScript.LATIN
+                && script != Character.UnicodeScript.COMMON && script != Character.UnicodeScript.INHERITED;
+        });
     }
 
     String decode(float[] samples) {

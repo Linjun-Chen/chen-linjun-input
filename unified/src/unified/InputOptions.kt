@@ -50,6 +50,10 @@ internal object InputOptions {
     fun setExplain(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("explain_candidates", enabled).apply()
     }
+    fun englishPunctuation(context: Context) = prefs(context).getBoolean("english_punctuation", false)
+    fun setEnglishPunctuation(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean("english_punctuation", enabled).apply()
+    }
     fun fuzzy(context: Context, group: Fuzzy) = prefs(context).getBoolean(group.name, group.initial)
     fun count(context: Context) = prefs(context).getInt("candidate_count", 7).takeIf { it in 5..9 && it % 2 == 1 } ?: 7
     fun dirty(context: Context) = revision(context) != prefs(context).getLong("applied", 0)
@@ -86,6 +90,7 @@ internal object InputOptions {
         remove("split_wide")
         remove("floating")
         remove("explain_candidates")
+        remove("english_punctuation")
     }
 
     fun savedFiles(): Map<File, String?> {

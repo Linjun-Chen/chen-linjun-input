@@ -96,8 +96,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10017"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.17"'),
+        ("versionCode = 20261101", "versionCode = 10018"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.18"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -494,15 +494,26 @@ def apply_overlay(source, output):
          "                val index = arg.toIntOrNull() ?: return\n                val trace = ImeDiagnostics.action()\n"),
         ("                        api.selectCandidate(index, false)\n", "                        api.selectCandidate(index, false, trace)\n"),
         ("KeyEvent.KEYCODE_VOICE_ASSIST -> switchToVoiceInputMethod()", "KeyEvent.KEYCODE_VOICE_ASSIST -> service.openUnifiedVoice()"),
+        ("KeyEvent.KEYCODE_EISU -> keyboardWindow.switchKeyboard(action.select)",
+         '''KeyEvent.KEYCODE_EISU -> {
+                            val type = service.currentInputEditorInfo?.inputType ?: android.text.InputType.TYPE_NULL
+                            if (action.select == "number" && type and android.text.InputType.TYPE_MASK_CLASS ==
+                                android.text.InputType.TYPE_CLASS_TEXT) showQuickSymbols()
+                            else keyboardWindow.switchKeyboard(action.select)
+                        }'''),
         ("                    \"menu_keyboard\" -> windowManager.attachWindow(SwitchOptionWindow(di))",
          '''                    "unified_tools" -> windowManager.attachWindow(com.osfans.trime.unified.KeyboardToolsWindow(di))
                     "unified_language" -> toggleUnifiedLanguage()
-                    "unified_symbols" -> {
-                        windowManager.attachWindow(LiquidWindow)
-                        liquidWindow.openRecentSymbols()
-                    }
+                    "unified_symbols" -> showQuickSymbols()
                     "menu_keyboard" -> windowManager.attachWindow(SwitchOptionWindow(di))'''),
-        ("            private fun handleLiquidKeyboard(arg: String) {", '''            private fun toggleUnifiedLanguage() {
+        ("            private fun handleLiquidKeyboard(arg: String) {", '''            private fun showQuickSymbols() {
+                windowManager.attachWindow(com.osfans.trime.unified.QuickSymbolsWindow(di) {
+                    windowManager.attachWindow(LiquidWindow)
+                    liquidWindow.openRecentSymbols()
+                })
+            }
+
+            private fun toggleUnifiedLanguage() {
                 service.postRimeJob {
                     if (selectedSchemaId() != "rime_ice") {
                         if (selectSchema("rime_ice")) setRuntimeOption("ascii_mode", false)
@@ -602,32 +613,116 @@ def apply_privacy(source, output):
          "                if (bean.text.isNullOrBlank() || !enabledPref.getValue() ||\n"
          "                    !PrivacyControls.mayRemember(clip.description, bean.text)\n"
          "                ) return@withLock"),
-        ("                        updateLastBean(it.copy(time = bean.time))",
-         "                        if (bean.time - it.time in 0 until 86_400_000L) return@withLock\n"
+        ("    fun allBeans() = clbDao.allBeans()",
+         "    fun allBeans() = clbDao.allBeans()\n\n    fun quickEntries() = clbDao.quickClipboardEntries()"),
+        ("        launch { removeOutdated() }",
+         "        launch {\n            mutex.withLock {\n                removeOutdated()\n"
+         "                updateItemCount()\n            }\n        }"),
+        ("    suspend fun pin(id: Int) = clbDao.updatePinned(id, true)\n\n"
+         "    suspend fun unpin(id: Int) = clbDao.updatePinned(id, false)",
+         "    suspend fun pin(id: Int) = mutex.withLock { clbDao.updatePinned(id, true) }\n\n"
+         "    suspend fun unpin(id: Int) = mutex.withLock { clbDao.updatePinned(id, false) }"),
+        ("                        updateLastBean(it.copy(time = bean.time))\n"
+         "                        clbDao.updateTime(it.id, bean.time)",
+         "                        clbDao.updateTime(it.id, bean.time)\n"
          "                        updateLastBean(it.copy(time = bean.time))"),
+        ("    suspend fun delete(id: Int) {\n        clbDao.delete(id)\n        updateItemCount()\n    }",
+         "    suspend fun delete(id: Int) = mutex.withLock {\n"
+         "        clbDao.delete(id)\n"
+         "        if (lastBean?.id == id) invalidatePreview()\n"
+         "        updateItemCount()\n    }"),
         ("    suspend fun deleteAll(skipUnpinned: Boolean = true) {\n"
          "        if (skipUnpinned) {\n            clbDao.deleteAllUnpinned()\n"
          "        } else {\n            clbDao.deleteAll()\n        }\n        updateItemCount()\n    }",
          "    suspend fun deleteAll(skipUnpinned: Boolean = true) = mutex.withLock {\n"
          "        if (skipUnpinned) clbDao.deleteAllUnpinned() else clbDao.deleteAll()\n"
-         "        lastBean = null\n        updateItemCount()\n    }"),
+         "        if (!skipUnpinned || lastBean?.let { clbDao.get(it.id) } == null) invalidatePreview()\n"
+         "        updateItemCount()\n    }\n\n"
+         "    private fun invalidatePreview() {\n"
+         "        lastBean = null\n"
+         "        onUpdateListeners.forEach { it.onUpdate(DatabaseBean()) }\n    }"),
         ("                    .sortedBy { it.id }\n                    .getOrNull(unpinned.size - limit)\n"
          "            clbDao.deletedUnpinnedEarlierThan(outdated?.time ?: System.currentTimeMillis())",
          "                    .sortedWith(compareBy<DatabaseBean> { it.time }.thenBy { it.id })\n"
          "                    .take(unpinned.size - limit)\n            clbDao.delete(outdated)"),
     ])
+    patch(source, output, KOTLIN + "data/db/DatabaseDao.kt", [
+        ("import androidx.room.Update", "import androidx.room.Update\nimport kotlinx.coroutines.flow.Flow"),
+        ("    fun allBeans(): PagingSource<Int, DatabaseBean>",
+         '''    fun allBeans(): PagingSource<Int, DatabaseBean>
+
+    @Query("""
+        SELECT * FROM (
+            SELECT * FROM ${DatabaseBean.TABLE_NAME} WHERE pinned=1 ORDER BY time DESC, id DESC LIMIT 6
+        ) UNION ALL SELECT * FROM (
+            SELECT * FROM ${DatabaseBean.TABLE_NAME} WHERE pinned=0 ORDER BY time DESC, id DESC LIMIT 12
+        ) ORDER BY pinned DESC, time DESC, id DESC
+    """)
+    fun quickClipboardEntries(): Flow<List<DatabaseBean>>'''),
+    ])
+    patch(source, output, KOTLIN + "ime/clipboard/ClipboardWindow.kt", [
+        ("import android.view.View\n", """import android.view.View
+import android.view.inputmethod.EditorInfo
+import com.osfans.trime.ime.broadcast.InputBroadcastReceiver
+import com.osfans.trime.unified.PrivacyControls
+import com.osfans.trime.unified.afterComposition
+"""),
+        ('class ClipboardWindow(di: DI, private val initialTab: Int = 0) : BoardWindow.BarBoardWindow(di) {',
+         'class ClipboardWindow(di: DI, private val initialTab: Int = 0) : BoardWindow.BarBoardWindow(di), InputBroadcastReceiver {'),
+        ("    override fun onCreateView() = ClipboardLayout", """    override fun onStartInput(info: EditorInfo) {
+        windowManager.attachWindow(KeyboardWindow)
+    }
+
+    override fun onCreateView() = ClipboardLayout"""),
+        ("    override fun onCreateBarView(): View = clipboardLayout.titleUi.root", """    private fun paste(text: String) = service.afterComposition {
+        if (!PrivacyControls.blocksHistory) {
+            service.commitText(text)
+            if (clipboardReturnAfterPaste && windowManager.isAttached(this)) {
+                windowManager.attachWindow(KeyboardWindow)
+            }
+        }
+    }
+
+    override fun onCreateBarView(): View = clipboardLayout.titleUi.root"""),
+        *[
+            ("                service.commitText(text)\n                if (clipboardReturnAfterPaste) {\n"
+             "                    windowManager.attachWindow(KeyboardWindow)\n                }\n"
+             "            }\n\n            override fun " + next_action,
+             "                paste(text)\n            }\n\n            override fun " + next_action)
+            for next_action in ("onPin", "onEdit")
+        ],
+    ])
     patch(source, output, KOTLIN + "ime/bar/InputBarDelegate.kt", [
-        ("if (!clipboardSuggestion) return@OnClipboardUpdateListener", "if (!clipboardSuggestion || com.osfans.trime.unified.PrivacyControls.blocksHistory) return@OnClipboardUpdateListener"),
-        ("        evalAlwaysUiState()\n    }\n\n    override fun onWindowAttached",
-         "        if (com.osfans.trime.unified.PrivacyControls.blocksHistory) dismissClipboardSuggestion()\n"
-         "        evalAlwaysUiState()\n    }\n\n    override fun onWindowAttached"),
+        ("import com.osfans.trime.data.db.ClipboardHelper",
+         "import com.osfans.trime.unified.PrivacyControls\nimport com.osfans.trime.unified.afterComposition\n"
+         "import com.osfans.trime.data.db.ClipboardHelper"),
+        ("        if (!clipboardSuggestion) return@OnClipboardUpdateListener\n        service.lifecycleScope.launch {\n            if (it.text.isNullOrEmpty()) {",
+         "        service.lifecycleScope.launch {\n"
+         "            if (!clipboardSuggestion || PrivacyControls.blocksHistory || it.text.isNullOrEmpty()) {"),
+        ("                isClipboardFresh -> AlwaysUi.State.Clipboard",
+         "                isClipboardFresh && clipboardSuggestion && !PrivacyControls.blocksHistory -> AlwaysUi.State.Clipboard"),
+        ("                    content?.let { service.commitText(it) }",
+         "                    if (content != null && !PrivacyControls.blocksHistory) service.afterComposition {\n"
+         "                        if (!PrivacyControls.blocksHistory) service.commitText(content)\n"
+         "                    }"),
+        ("                    ClipboardHelper.lastBean?.let {",
+         "                    ClipboardHelper.lastBean?.takeUnless { PrivacyControls.blocksHistory }?.let {"),
+        ("    override fun onStartInput(info: EditorInfo) {\n        evalAlwaysUiState()",
+         "    override fun onStartInput(info: EditorInfo) {\n"
+         "        if (PrivacyControls.blocksHistory) dismissClipboardSuggestion()\n        evalAlwaysUiState()"),
     ])
     listener = KOTLIN + "ime/keyboard/CommonKeyboardActionListener.kt"
     save(output / listener, replace_pinned((output / listener).read_text(encoding="utf-8"), listener, [
-        ('"clipboard_window" -> handleClipboardWindow(arg)',
-         '"clipboard_window" -> if (!com.osfans.trime.unified.PrivacyControls.blocksHistory) handleClipboardWindow(arg)'),
         ("                    windowManager.attachWindow(ClipboardWindow(di))",
-         "                    if (!com.osfans.trime.unified.PrivacyControls.blocksHistory) windowManager.attachWindow(ClipboardWindow(di))"),
+         '                    handleClipboardWindow("0")'),
+        ("                windowManager.attachWindow(ClipboardWindow(di, tabIndex))",
+         '''                if (tabIndex == 1) {
+                    if (!com.osfans.trime.unified.PrivacyControls.blocksHistory) windowManager.attachWindow(ClipboardWindow(di, 1))
+                } else {
+                    windowManager.attachWindow(com.osfans.trime.unified.QuickClipboardWindow(di) {
+                        windowManager.attachWindow(ClipboardWindow(di))
+                    })
+                }'''),
     ]))
 
 

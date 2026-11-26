@@ -186,6 +186,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             render()
         }.also { leaveSearch = it }
         render()
+        openRequestedSettings()
         prepareKeyboard()
         lifecycleScope.launch { ImeDiagnostics.trialStats.collect { updatePracticeHint() } }
     }
@@ -194,6 +195,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         super.onNewIntent(intent)
         setIntent(intent)
         open(if (intent.getBooleanExtra("voice", false)) Page.VOICE else Page.KEYBOARD)
+        openRequestedSettings()
+    }
+
+    private fun openRequestedSettings() {
+        if (!intent.getBooleanExtra(CLIPBOARD_SETTINGS, false)) return
+        intent.removeExtra(CLIPBOARD_SETTINGS)
+        clipboardSettings()
     }
 
     override fun onStart() {
@@ -431,6 +439,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         return listOf(
             Setting(t("键盘布局", "Keyboard layout"), t("键盘", "Keyboard"), "布局 九宫格 横屏 全键盘") { openNative(NavigationRoute.VirtualKeyboard) },
             Setting(t("候选栏", "Candidate bar"), t("键盘", "Keyboard"), "候选数量 候选数 排列") { candidateCount() },
+            Setting(t("数字与符号", "Numbers & symbols"), t("键盘", "Keyboard"), "标点 数字 符号 punctuation 123") { punctuationSettings() },
+            Setting(t("剪贴板", "Clipboard"), t("键盘", "Keyboard"), "复制 粘贴 历史 paste copy") { clipboardSettings() },
             Setting(t("候选字号", "Candidate text size"), t("外观", "Appearance"), "字体 大小 字号") { openNative(NavigationRoute.VirtualKeyboard, keyboard.candidateFontScale.key) },
             Setting(t("键盘高度", "Keyboard height"), t("外观", "Appearance"), "按键大小 高矮") { openNative(NavigationRoute.VirtualKeyboard, keyboard.heightScale.key) },
             Setting(t("按键振动", "Key vibration"), t("外观", "Appearance"), "震动 触感") { open(Page.APPEARANCE) },
@@ -516,8 +526,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         action(version, t("选择更新清单", "Choose an update manifest")) { selectVersionFile() }
         action(version, t("本版更新日志", "Release notes")) {
-            showNote(BuildConfig.VERSION_NAME, t("长按空格说短句。可设置触发时间、录音时长和识别语言。设置界面可跟随系统，也可手动选择中文或英文。",
-                "Hold the spacebar for short dictation. Set the hold time, recording limit and speech language. Settings can follow the device language or use Chinese or English."))
+            showNote(BuildConfig.VERSION_NAME, t("点「123」可在一页输入数字和常用标点。剪贴板首页可粘贴、置顶和查看最近复制。听写可在同一句里说普通话和英文，整理时可选择在两种语言之间留空格。",
+                "Tap 123 for digits and common punctuation on one page. Paste, pin and view recent clips on the clipboard's first screen. Dictate Mandarin and English in one sentence and choose whether formatting adds spaces between them."))
         }
         description(version, t("安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。", "To roll back and keep your data, use a rollback APK with the same signing key and a higher version code."))
     }
@@ -791,11 +801,27 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             .setPositiveButton(t("关闭", "Close"), null).show()
     }
 
+    private fun punctuationSettings() {
+        val panel = settingsDialogBody()
+        description(panel, t("点键盘左下角的「123」，可直接输入数字和常用标点。", "Tap 123 on the keyboard for digits and common punctuation."))
+        toggle(panel, t("上排使用英文标点", "Use English punctuation on top"), InputOptions.englishPunctuation(this)) {
+            InputOptions.setEnglishPunctuation(this, it)
+        }
+        AlertDialog.Builder(this).setTitle(t("数字与符号", "Numbers & symbols")).setView(panel)
+            .setPositiveButton(t("关闭", "Close"), null).show()
+    }
+
     private fun clipboardSettings() {
         val prefs = AppPrefs.defaultInstance().clipboard
         val panel = settingsDialogBody()
         description(panel, t("剪贴板历史只保存在本机。敏感标记、常见验证码、卡号与带标签的密码会跳过。", "Clipboard history stays on this device. Sensitive items, common verification codes, card numbers and labeled passwords are skipped."))
         toggle(panel, t("记录剪贴板历史", "Save clipboard history"), prefs.clipboardListening.getValue()) { prefs.clipboardListening.setValue(it) }
+        toggle(panel, t("在键盘上提示刚复制的文字", "Suggest recently copied text on the keyboard"), prefs.clipboardSuggestion.getValue()) {
+            prefs.clipboardSuggestion.setValue(it)
+        }
+        toggle(panel, t("粘贴后返回字母键盘", "Return to letters after pasting"), prefs.clipboardReturnAfterPaste.getValue()) {
+            prefs.clipboardReturnAfterPaste.setValue(it)
+        }
         action(panel, t("历史容量　${prefs.clipboardLimit.getValue()} 条", "History limit · ${prefs.clipboardLimit.getValue()} items")) {
             AlertDialog.Builder(this).setTitle(t("普通历史条数", "Clipboard history limit"))
                 .setItems(arrayOf("10", "30", "50")) { _, index ->
@@ -804,15 +830,16 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 }.show()
         }.tag = "history_limit"
         action(panel, t("查看历史", "View history")) { openNative(NavigationRoute.Clipboard) }.isEnabled = !PrivacyControls.enabled
-        action(panel, t("清空历史", "Clear history")) {
-            AlertDialog.Builder(this).setTitle(t("清空普通历史和置顶内容？", "Clear clipboard history and pinned items?"))
-                .setMessage(t("清空后无法恢复。", "This will permanently delete these items."))
+        action(panel, t("清空未置顶历史", "Clear unpinned history")) {
+            AlertDialog.Builder(this).setTitle(t("清空未置顶历史？", "Clear unpinned history?"))
+                .setMessage(t("仅删除最近复制的普通记录。", "This deletes recent unpinned items."))
                 .setNegativeButton(t("取消", "Cancel"), null)
                 .setPositiveButton(t("清空", "Clear")) { _, _ ->
-                    fileAction { ClipboardHelper.deleteAll(false); t("已清空剪贴板历史。", "Clipboard history cleared.") }
+                    fileAction { ClipboardHelper.deleteAll(); t("已清空未置顶历史。", "Unpinned history cleared.") }
                 }.show()
         }
-        AlertDialog.Builder(this).setTitle(t("剪贴板", "Clipboard")).setView(panel).setPositiveButton(t("关闭", "Close"), null).show()
+        AlertDialog.Builder(this).setTitle(t("剪贴板", "Clipboard"))
+            .setView(android.widget.ScrollView(this).apply { addView(panel) }).setPositiveButton(t("关闭", "Close"), null).show()
     }
 
     private fun settingsDialogBody() = style.column().apply {
@@ -936,7 +963,6 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 startActivity(Intent(this, DiagnosticsActivity::class.java))
             },
             Setting(t("部署词库", "Deploy dictionary"), t("高级", "Advanced"), "更新版本") { open(Page.ADVANCED) },
-            Setting(t("剪贴板", "Clipboard"), t("高级", "Advanced"), "复制 粘贴 历史") { clipboardSettings() },
             Setting(t("本地 GIF", "Saved GIFs"), t("高级", "Advanced"), "表情 动图 图片") { gifSettings() },
             Setting(t("版本与更新", "Version and updates"), t("高级", "Advanced"), "检查更新 日志 回滚 APK 安装") { open(Page.ADVANCED) },
             Setting(t("隐私", "Privacy"), t("高级", "Advanced"), "权限 无网 学习 无痕") { privacySettings() },
@@ -1124,10 +1150,18 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val recognition = section(t("识别", "Recognition"))
         val codes = listOf("auto", "zh", "en")
         option(recognition, t("识别语言", "Speech language"),
-            listOf(t("自动（支持中英混说）", "Auto (Chinese and English)"), t("普通话", "Mandarin"), "English"),
+            listOf(t("中英混说（推荐）", "Mixed Chinese and English (recommended)"), t("普通话", "Mandarin"), "English"),
             codes.indexOf(VoiceOptions.language(prefs))) { index ->
             prefs.edit().putString("recognition_language", codes[index]).apply()
             render()
+        }
+        description(recognition, t("一句里可以同时说普通话和英文。", "Speak Mandarin and English in the same sentence."))
+        if (VoiceOptions.language(prefs) == "auto") {
+            toggle(recognition, t("混说二次识别", "Retry mixed speech"), prefs.getBoolean(VoiceOptions.MIXED_RECOVERY, false)) {
+                prefs.edit().putBoolean(VoiceOptions.MIXED_RECOVERY, it).apply()
+            }
+            description(recognition, t("非连续听写混入其他文字时尝试再识别一次。偶尔会多等几秒。",
+                "Retries once when another script appears in a single recording. Some clips may take a few extra seconds."))
         }
 
         val terms = VoiceTermsDialog(this, style, prefs, ::render) { phrases().edit(suggestedText = it) }
@@ -1161,6 +1195,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             prefs.edit().putBoolean("polish", it).apply()
         }
         description(context, t("会清理重复口癖和明确的改口，并排齐清单。预览里可以切回原文。", "Removes repeated fillers, applies clear self-corrections and formats lists. You can switch back to the original in the preview."))
+        toggle(context, t("中英文之间留空格", "Space Chinese and English words"), prefs.getBoolean(InlineVoice.MIXED_SPACING, true)) {
+            prefs.edit().putBoolean(InlineVoice.MIXED_SPACING, it).apply()
+        }
         toggle(context, t("数字与时间用数字显示", "Use digits for numbers and times"), prefs.getBoolean(InlineVoice.NORMALIZE_NUMBERS, false)) {
             prefs.edit().putBoolean(InlineVoice.NORMALIZE_NUMBERS, it).apply()
         }
@@ -1392,6 +1429,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     companion object {
+        const val CLIPBOARD_SETTINGS = "open_clipboard_settings"
         private val TEST_FIELD = View.generateViewId()
         private val RETRY_BUTTON = View.generateViewId()
         private val SWITCH_BUTTON = View.generateViewId()

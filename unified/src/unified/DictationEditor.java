@@ -74,6 +74,8 @@ final class DictationEditor {
     private static final Pattern BRAND = Pattern.compile("(?i)(?<![A-Za-z0-9_@./\\\\-])"
         + "(?:google ?drive|git ?hub|sense ?voice|typeless|rime|onnx|k80 +pro)"
         + "(?![A-Za-z0-9_@/\\\\-]|\\.[A-Za-z0-9])");
+    private static final Pattern ASCII_TOKEN = Pattern.compile("[A-Za-z0-9_@./:\\\\+'%&=#?~!$*-]+");
+    private static final Pattern ENGLISH_WORD = Pattern.compile("[A-Za-z]+(?:'[A-Za-z]+)*[.!?]?");
 
     private DictationEditor() {}
 
@@ -87,11 +89,16 @@ final class DictationEditor {
 
     static Draft draft(String raw, VoicePhraseHints.Suggestion hint, String terms, boolean tidy,
             boolean normalizeNumbers, Set<String> remembered) {
+        return draft(raw, hint, terms, tidy, normalizeNumbers, false, remembered);
+    }
+
+    static Draft draft(String raw, VoicePhraseHints.Suggestion hint, String terms, boolean tidy,
+            boolean normalizeNumbers, boolean mixedSpacing, Set<String> remembered) {
         Map<String, String> aliases = parseTerms(terms);
-        String formatted = format(raw, aliases, tidy, normalizeNumbers);
+        String formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
         if (hint == null || formatted.isEmpty() || quoted(raw)) return new Draft(raw, formatted, null, null);
-        if (tidy && hint.safeText != null) formatted = format(hint.safeText, aliases, true, normalizeNumbers);
-        String suggested = format(hint.text, aliases, tidy, normalizeNumbers);
+        if (tidy && hint.safeText != null) formatted = format(hint.safeText, aliases, true, normalizeNumbers, mixedSpacing);
+        String suggested = format(hint.text, aliases, tidy, normalizeNumbers, mixedSpacing);
         String rule = tidy ? hint.remainingRule : hint.key;
         if (hint.spellingOnly || (rule != null && remembered.contains(rule))) {
             return new Draft(raw, suggested, null, null);
@@ -100,7 +107,7 @@ final class DictationEditor {
             : new Draft(raw, formatted, suggested, rule);
     }
 
-    private static String format(String text, Map<String, String> terms, boolean tidy, boolean normalizeNumbers) {
+    private static String format(String text, Map<String, String> terms, boolean tidy, boolean normalizeNumbers, boolean mixedSpacing) {
         String edited = applyTerms(text, terms);
         if (!tidy || quoted(edited)) return edited;
         if (FILLER_ONLY.matcher(edited.trim()).matches()) return "";
@@ -118,6 +125,7 @@ final class DictationEditor {
         cleaned = BUDGET_REVISION.matcher(cleaned).replaceFirst("$1$4$3$5");
         cleaned = formatBrands(formatList(cleaned));
         if (normalizeNumbers) cleaned = normalizeNumbers(cleaned);
+        if (mixedSpacing) cleaned = spaceMixedWords(cleaned);
         // The recognizer usually supplies punctuation. Complete only Han prose, leaving URLs and codes intact.
         return !cleaned.isEmpty() && han(cleaned.codePointBefore(cleaned.length())) ? cleaned + "。" : cleaned;
     }
@@ -409,6 +417,22 @@ final class DictationEditor {
 
     private static boolean han(int codepoint) {
         return Character.UnicodeScript.of(codepoint) == Character.UnicodeScript.HAN;
+    }
+
+    private static String spaceMixedWords(String text) {
+        Matcher tokens = ASCII_TOKEN.matcher(text);
+        StringBuilder spaced = new StringBuilder();
+        while (tokens.find()) {
+            String token = tokens.group();
+            if (!ENGLISH_WORD.matcher(token).matches()) continue;
+            boolean before = tokens.start() > 0 && han(text.codePointBefore(tokens.start()));
+            boolean after = tokens.end() < text.length() && han(text.codePointAt(tokens.end()));
+            if (before || after) {
+                tokens.appendReplacement(spaced, Matcher.quoteReplacement(
+                    (before ? " " : "") + token + (after ? " " : "")));
+            }
+        }
+        return tokens.appendTail(spaced).toString();
     }
 
     static final class Draft {
