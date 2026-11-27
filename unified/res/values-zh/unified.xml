@@ -1,0 +1,16 @@
+<resources>
+    <string name="unified_app_name">随身输入</string>
+    <string name="unified_qa_name">随身输入（测试版）</string>
+    <string name="unified_voice_button">离线语音</string>
+    <string name="unified_short_dictation">开始短句听写</string>
+    <string name="unified_key_switch">中英文切换</string>
+    <string name="unified_key_backspace">退格</string>
+    <string name="unified_key_space">空格</string>
+    <string name="unified_key_caps">大写切换</string>
+    <string name="unified_keyboard_height">键盘高度</string>
+    <string name="unified_candidate_font">候选字号</string>
+    <string name="unified_feedback_managed">在随身输入的外观页修改</string>
+    <string name="unified_candidate_previous_page">‹ 上一页</string>
+    <string name="unified_candidate_next_page">下一页 ›</string>
+    <string name="unified_candidate_page_number">第 %1$d 页</string>
+</resources>

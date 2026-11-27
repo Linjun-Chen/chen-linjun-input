@@ -1,0 +1,8 @@
+# Rime table
+# coding: utf-8
+#@/db_name	suishen_mixed.txt
+#@/db_type	tabledb
+AI工具	aigongju	1
+C语言	cyuyan	1
+5G套餐	wgtaocan	1
+5G套餐	wugtaocan	1

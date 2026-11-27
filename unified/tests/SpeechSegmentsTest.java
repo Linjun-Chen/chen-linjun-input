@@ -1,0 +1,44 @@
+// SPDX-License-Identifier: MIT
+package local.rime.voice;
+
+import java.util.Arrays;
+
+public final class SpeechSegmentsTest {
+    private static final int RATE = 16_000;
+
+    public static void main(String[] args) {
+        float[] shortUtterance = tone(3);
+        require(SpeechSegments.end(shortUtterance, 0, RATE) == shortUtterance.length, "short speech stays intact");
+
+        float[] speechWithPauses = tone(30);
+        Arrays.fill(speechWithPauses, 10 * RATE, 10 * RATE + RATE / 2, .002f);
+        Arrays.fill(speechWithPauses, 16 * RATE, 16 * RATE + RATE / 2, .006f);
+        int cut = SpeechSegments.end(speechWithPauses, 0, RATE);
+        require(cut > 16 * RATE && cut < 16 * RATE + RATE / 2, "prefer the sustained pause closest to the middle");
+        require(SpeechSegments.end(speechWithPauses, cut, RATE) == speechWithPauses.length, "preserve the remaining speech");
+
+        float[] speechWithHesitation = tone(21);
+        Arrays.fill(speechWithHesitation, 15 * RATE, 15 * RATE + RATE / 10, .001f);
+        require(SpeechSegments.end(speechWithHesitation, 0, RATE) == speechWithHesitation.length, "keep a brief hesitation within its phrase");
+
+        float[] uninterrupted = tone(60);
+        int segments = 0;
+        for (int from = 0; from < uninterrupted.length; segments++) {
+            int next = SpeechSegments.end(uninterrupted, from, RATE);
+            require(next > from && next - from <= 24 * RATE, "bound long decoding windows and always advance");
+            from = next;
+        }
+        require(segments == 3, "split uninterrupted speech into bounded windows");
+        System.out.println("Long dictation window checks passed.");
+    }
+
+    private static float[] tone(int seconds) {
+        float[] samples = new float[seconds * RATE];
+        Arrays.fill(samples, .055f);
+        return samples;
+    }
+
+    private static void require(boolean condition, String description) {
+        if (!condition) throw new AssertionError(description);
+    }
+}

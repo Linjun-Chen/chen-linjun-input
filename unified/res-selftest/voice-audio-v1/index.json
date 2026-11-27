@@ -1,0 +1,176 @@
+{
+  "name": "voice-audio-v1",
+  "encoding": "mono pcm s16le 16000 Hz",
+  "samples": [
+    {
+      "id": "ascend-00207",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "ok所以我come from福建",
+      "samples": 43840,
+      "sha256": "ca921141b36ec31be427aaed0227d419dc1bab29bfab43e2aaa53f49bc054862",
+      "source_id": "00207"
+    },
+    {
+      "id": "ascend-00295",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "tell一些你现在做什么research方向",
+      "samples": 64000,
+      "sha256": "530d8e043750b34c3d4470f2d459f0a62c3ae8978987b09886c81da6c3721ac7",
+      "source_id": "00295"
+    },
+    {
+      "id": "ascend-00335",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "就是他的任务就是说嗯给你一个article",
+      "samples": 62400,
+      "sha256": "cf74f6f53aea3938e9940e8d13ae5891bc8bbd509b08ccbf57a81510d5872e5a",
+      "source_id": "00335"
+    },
+    {
+      "id": "ascend-00404",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "对那我当初其实是我本科是e background",
+      "samples": 62400,
+      "sha256": "8efa55f3f298aa1c7bdb61000baa934d39cee9566f67ed6d17d7688f059fb2a6",
+      "source_id": "00404"
+    },
+    {
+      "id": "ascend-00667",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "不喜欢那些极限运动就是too risky",
+      "samples": 72960,
+      "sha256": "fa4a5d877d5d08bf4f726aa879d3fc11e288e0d94ce38e681aafc0df5f75225c",
+      "source_id": "00667"
+    },
+    {
+      "id": "ascend-00980",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "我们还是不能够trust AI",
+      "samples": 42560,
+      "sha256": "8987b9a84ea7d9dcc0664040a336c82bdcb27ad8e4fb44974692ce9050933505",
+      "source_id": "00980"
+    },
+    {
+      "id": "ascend-00009",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "no我专业是那个i s m information systems management",
+      "samples": 64480,
+      "sha256": "437d74ada660e3812d05d83be40720ace521bdf35e093334127315a71b32696e",
+      "source_id": "00009"
+    },
+    {
+      "id": "ascend-00955",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "对因为就是很经常就是我们早上上面有个lecture刚上完然后中午去听一个lunch talk",
+      "samples": 103360,
+      "sha256": "44fb6b390dfff791885a39573ebefd90ea57cb2e3b1a0ebce82506a332877038",
+      "source_id": "00955"
+    },
+    {
+      "id": "ascend-01131",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "然后再建一个model去optimization这样",
+      "samples": 55840,
+      "sha256": "4208803f029ec52a684ff26b3ca9708d0af684f5a7d02fbde413d5379024081b",
+      "source_id": "01131"
+    },
+    {
+      "id": "ascend-01259",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "original",
+      "reference": "credit card或者是octopus card这种东西",
+      "samples": 49920,
+      "sha256": "080c1c0c15bdc7148333ad9ffafb1024cfd592921c676ec0610f1605e316bc6e",
+      "source_id": "01259"
+    },
+    {
+      "id": "fleurs-zh-00",
+      "dataset": "FLEURS",
+      "language": "zh",
+      "condition": "original",
+      "reference": "“这并不是告别。这是一个篇章的结束，也是新篇章的开始。”",
+      "samples": 166080,
+      "sha256": "f9889e70a671612d4da013d67b5cec6faab2e995db9e936f050e97d3a2dce464",
+      "source_id": "cmn_hans_cn/test/10026684690566417990.wav"
+    },
+    {
+      "id": "fleurs-zh-08",
+      "dataset": "FLEURS",
+      "language": "zh",
+      "condition": "original",
+      "reference": "他随后被转送到剑桥的阿登布鲁克医院。",
+      "samples": 80640,
+      "sha256": "4b0ec14b4679843e6be35ac885c0d800e5153421ebef68443b63b36e978af596",
+      "source_id": "cmn_hans_cn/test/10144930991730701959.wav"
+    },
+    {
+      "id": "fleurs-zh-20",
+      "dataset": "FLEURS",
+      "language": "zh",
+      "condition": "original",
+      "reference": "在中东温暖的气候中，房子并不是多重要。",
+      "samples": 111360,
+      "sha256": "c39e15786ead8abb6300f3b8fc8d4ab811c614fe54ff6e7ab4c1f40d5fcaddf5",
+      "source_id": "cmn_hans_cn/test/10481669967989866997.wav"
+    },
+    {
+      "id": "ls-1272-128104-0001",
+      "dataset": "LibriSpeech",
+      "language": "en",
+      "condition": "original",
+      "reference": "NOR IS MISTER QUILTER'S MANNER LESS INTERESTING THAN HIS MATTER",
+      "samples": 77040,
+      "sha256": "bca0b38f0be340f804ab1d522f4d2a1b339f3cb237913347d1af0847ae48160e",
+      "source_id": "1272-128104-0001"
+    },
+    {
+      "id": "ls-1272-128104-0005",
+      "dataset": "LibriSpeech",
+      "language": "en",
+      "condition": "original",
+      "reference": "IT IS OBVIOUSLY UNNECESSARY FOR US TO POINT OUT HOW LUMINOUS THESE CRITICISMS ARE HOW DELICATE IN EXPRESSION",
+      "samples": 144160,
+      "sha256": "0b04bfab58601e3acb9bf6d06575a4470f651e23557efcb5e578b66b1ee3eaa4",
+      "source_id": "1272-128104-0005"
+    },
+    {
+      "id": "ascend-01259-noise",
+      "dataset": "ASCEND",
+      "language": "auto",
+      "condition": "added-noise",
+      "reference": "credit card或者是octopus card这种东西",
+      "samples": 49920,
+      "sha256": "a41a5437e2315b64d1f9405ccba828493f6e87a0076b19be027cbe0c3af470be",
+      "source_id": "01259"
+    },
+    {
+      "id": "silence",
+      "dataset": "generated",
+      "language": "auto",
+      "condition": "silence",
+      "reference": "",
+      "samples": 16000,
+      "sha256": "0c92bddb4e96f3ea9ec9f0f64a668255a6c15527ac09f6f119cafde60c7c4a39",
+      "source_id": "silence"
+    }
+  ]
+}

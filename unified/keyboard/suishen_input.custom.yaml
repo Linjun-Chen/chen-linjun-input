@@ -1,0 +1,10 @@
+patch:
+  "speller/algebra/+":
+    - fuzz/^zh/z/
+    - fuzz/^z([^h])/zh$1/
+    - fuzz/^ch/c/
+    - fuzz/^c([^h])/ch$1/
+    - fuzz/^sh/s/
+    - fuzz/^s([^h])/sh$1/
+    - fuzz/in$/ing/
+    - fuzz/ing$/in/

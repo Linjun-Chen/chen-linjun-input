@@ -6,9 +6,11 @@
 
 需要 Python 3.11 或更新版本、JDK 21、Android SDK Platform 37.0、Build Tools 36.1.0 和 Platform-Tools。设置 `ANDROID_HOME` 指向 SDK，`JAVA_HOME` 指向 JDK。构建使用 Trime v3.3.13 的 ARM64 原生库。 [Android 17 SDK 设置](https://developer.android.com/about/versions/17/setup-sdk)
 
-在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从公开上游拉取固定版本的 Trime 源码和 APK、雾凇、sherpa-onnx 静态 AAR 与 SenseVoice INT8，校验六个输入文件后生成 `build/trime-3.3.13`。
+在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。加 `--enhancement-dir build/packs` 会同时生成可供安卓导入的增强 ZIP。再加 `--mixed-speech` 可下载并打包 X-ASR。APK 内留存增强包成员的文件名、字节数和 SHA-256，模型文件放在对应 ZIP 中。
 
 有下载缓存时可用 `--cache` 指定目录。如果中断或更换词库后看到 `Use a new build directory`，用 `--build-dir` 指向新目录，继续复用下载缓存。
+
+如果 Android 构建提示 AAR 在解压时意外结束，先检查源下载的 SHA-256。sherpa-onnx 2.0.3 的静态链接 AAR 应为 39,999,115 字节。下载中断时按发布方校验值核对完整文件，再重跑准备步骤。[运行库发行页](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3)
 
 ## 生成 APK
 
@@ -16,31 +18,80 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.7
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.21
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.7'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.21'
 ```
 
-APK 位于 `app/build/outputs/apk/debug/`。用 `apksigner verify --print-certs APK_PATH` 核对签名。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
+APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。APK 文件名里的版本参数不代替清单版本。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
 
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
-默认词库来自雾凇的固定提交，包括雾凇拼音和独立英文。持有扩展词库 ZIP 时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。个人词频和账号配置由各设备持有。
+默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私人测试版还使用带扩展词库的底包。持有该底包时，可用 `python unified/prepare.py --help` 查看 `--profile` 所需的参数。带该底包生成的增强 ZIP 也包括万象语法模型。个人词频和账号配置由各设备持有。
 
 ## 验证改动
 
 在已有随身输入的手机上回归时，构建命令加 `-PisolatedPreview=true`，以独立的包名安装测试版。给该版本单独准备 USB 交换文件夹和合成快照。检查首次授权、再次打开应用后的一键交换、更换成缺文件的目录时的提示，再核对中英文两份输出。
 
-通过 USB 调试安装时，用 `adb -s SERIAL install -r "APK_PATH"` 指定设备和 APK。有些 HyperOS 版本会弹出带倒计时的确认框。如果出现 `INSTALL_FAILED_USER_RESTRICTED`，可把已核对签名的 APK 传到手机「下载」，从该目录直接点对应文件名并确认安装。
+通过 USB 调试安装时，用 `adb -s SERIAL install -r "APK_PATH"` 指定设备和 APK。有些 HyperOS 版本会弹出带倒计时的确认框。如果返回 `INSTALL_FAILED_USER_RESTRICTED`，把已核对签名的 APK 传到手机「下载」，从系统「文件」打开并确认安装。编写自动化时应点名称对应的可点击文件卡片或按钮。安装界面需显示预期的应用名和版本，安装后回读包名、版本和 APK 校验值。
+
+USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` 核对手机上的副本。若与电脑端的 SHA-256 不一致，可用 `adb -s SERIAL push -Z LOCAL_PATH DEVICE_PATH` 关闭传输压缩重试，再核对校验值。
 
 准备生成工程后，从源码根目录运行文字整理测试。以下命令适用于 Windows、macOS 和 Linux 的 JDK 21。
 
 ```sh
-javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/tests/DictationEditorTest.java
-java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/dictation.tsv
+javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/src/unified/VoiceRegression.java unified/tests/DictationEditorTest.java
+java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/dictation.tsv unified/res-selftest/voice-v1.tsv
+javac -encoding UTF-8 -d text-tests voice/SpeechSegments.java unified/tests/SpeechSegmentsTest.java
+java -cp text-tests local.rime.voice.SpeechSegmentsTest
 ```
+
+### 诊断回归
+
+1. 打开「高级 → 诊断与自检」。开始一次自检，在准备词库时取消，确认返回诊断后没有新报告。再用同一手机和安装包连续跑三次，核对 `corpus_sha256`、`profile_sha256`、30 条样本的首选及排名。用三次 P50 的极差除以中位数，记录是否在 10% 以内。
+2. 只开启「记录本机输入指标」，在诊断页输入拼音，确认事件里有按键名。再开启「记录试打文本」，用虚拟键盘打「今天天气好」并上屏，检查 `ime_show`、`key`、`compose`、`commit`、`ime_hide`。关闭主开关，确认子开关关掉。重新打开诊断并启用主开关，确认子开关仍处于关闭。
+3. 收起键盘，记下当前 JSONL 的字节数或 SHA-256。打开密码测试框，键入虚构测试值并再次收起。对比目录中的文件名和哈希。关闭记录后，在普通试打框输入 30 秒并重复哈希校验。对比版本时，可用 `adb shell dumpsys gfxinfo local.rime.unified reset` 清除帧计数，再读取 `adb shell dumpsys gfxinfo local.rime.unified framestats` 中的 `InputMethod` 窗口。
+4. 点「导出诊断文件」，核对字段。样本来自随包的拼音、听写文字和公开录音。事件仅保留脱敏指标。部署信息包含耗时、状态和警告数。
+5. 点「高级 → 部署词库」，检查界面显示当前阶段、已用时间，结束后保留耗时。有警告时打开详情，检查同一警告合并后的次数，以及引擎实际给出的文件名和行号。用相同配置部署两次时，可以比较本机部署记录中的阶段耗时。
+6. 覆盖安装后，首次打开设置时保持键盘收起。再打开试打框，测量首次显示以及收起后再次打开的首帧，记录 `keyboard_preinflated` 和 `frame_source`。
+7. 在全拼输入 `shi`，记下紧凑栏的第七项。展开更多候选，依次检查第 1、2、3、2、1、2 页。点选第二页第一项，核对上屏文字与引擎记录的全局序号。再展开、翻页、收起并重新打开，确认返回第 1 页。
+
+`ime-selftest.tsv` 和 `ime-holdout.tsv` 覆盖日常表达、人名地名、术语、简拼、中英混输和长句。每句先预热一次，再取三次耗时的中位数。计时从首个引擎按键到读出前 50 名候选。每组的首句计入命中率，其余样本计算 P50、P90 和总体标准差。候选排名从 1 开始，`null` 表示前 50 名中未找到。
+
+实打上屏延迟从触发选词计到输入连接返回。新版首帧事件记录 `onStartInput` 到 `onStartInputView`、以及 `onStartInputView` 到首帧提交。已有输入连接的重新显示可能只有第二段。API 29 起在硬件渲染时记录帧提交，其余设备记录绘制前回调。提交回调记录画面进入渲染队列的时刻。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))
+
+### 设置回归
+
+1. 在「外观 → 尺寸与配色」打开「候选字号」，确认可以调整，返回后应回到设置。在「搜索设置」分别输入 `USB`、`cursor` 和 `preview`，确认搜索结果能直接定位到 USB 词频交换、编辑与剪贴板、输出与校对。
+2. 记下当前键盘高度。逐一调整为 85%、100%、115%、130%，每次回到首页试打框，检查编辑器和键盘是否完整显示。再横屏试打 `nihao`，确认「你好」在键盘上方可见，收起后恢复顶部导航。测试后恢复原来的高度和旋转设置。
+3. 在「外观」确认振动和按键音的状态。再打开「键盘布局」，确认两项的说明指向「外观」。修改过开关时，测试后恢复原值。
+4. 分别搜索「模糊」「语法」「字典」，确认可以打开对应说明、应用数据目录设置和用户词典。
+5. 在「高级 → 界面语言」选择 English，逐页检查 Keyboard、Voice、Sync、Theme 和 Advanced。改回跟随系统，再确认页面跟随手机语言。切换时保留打字方案和识别语言。
+6. 在「语音 → 长按空格」分别选按住说、停顿结束和关闭。用试打框确认短按空格、长按后录音、松手结束、松手后等待停顿，以及关闭后无录音。用虚构语句跑普通话和英语，再用空录音确认无文字插入。
+7. 在已设好 USB 交换的隔离包上，覆盖更新后用 `adb -s SERIAL shell am start -W -S -n local.rime.unified.qa/com.osfans.trime.unified.UnifiedSettingsActivity` 连续冷启动五次。检查设置仍能打开，USB 选项可用，且该进程的 `AndroidRuntime` 没有 WorkManager 初始化异常。首次打开设置会接触后台词频任务，统一由应用提供 WorkManager 配置。 [Android 后台任务初始化](https://developer.android.com/develop/background-work/background-tasks/persistent/configuration/custom-configuration)
+
+每轮候选调整使用相同手机、同一版语料和相同回放设置。把前后首选命中、变化的样本和耗时写入 PR。APK 内含的词库及补丁由报告的配置哈希标识。用户学习词频的变化用单独的实际选词测试验证。
+
+### 增强包与录音
+
+1. 在独立测试包上首次启用键盘，确认全拼、小鹤双拼和英文联想可用。跑自检，检查 `primary_suite=holdout`，以及 `voice.audio.status=pack_missing`。
+2. 在系统选择器导入一个缺失成员的测试 ZIP。确认显示错误，没有把增强包标为已安装。依次导入语音、翻译、语法 ZIP。翻译验证两个方向。语法模型导入后，用「保存并部署」启用。
+3. 再跑自检，找到 `voice.audio.status=complete`、15 条真人录音及两条对照。加装混说增强包时，用 `voice.audio.mixed_comparison` 对照同一批录音。留存错误数、加载耗时及静音结果。自检直接用 16 kHz 单声道音频回放。 [录音来源与评分口径](res-selftest/voice-audio-v1/NOTICE.md)
+4. 用旧版的同签名 APK 建立独立测试配置，更新到新版。对比升级前后中英文学习库的文件校验值和部署状态。语音模型可在新版重新导入。
+
+### 编辑、数字、剪贴板与混说
+
+在独立的测试输入框输入两行合成文本，点键盘上方「编辑」。检查行首行尾、逐字和逐词移动、向上向下移动。开启「选字」，用左右箭头选中片段，测试复制、剪切和粘贴。在支持撤销的原生输入框删除一个字符后，验证撤销及重做。切换输入框时应返回字母键盘，可继续打拼音并选词。
+
+1. 在试打框键入 `nihao`，保持组字，点「123」，确认「你好」上屏。实打 `-123.45%`，用退格删除一个字符，再从「更多」进完整符号面板。返回字母键盘，切换上排英文标点，用英文逗号重试。再打开一个系统小数输入框，验证数字键盘仍适配输入类型。
+2. 在独立测试应用复制合成文本。打开「剪贴板」，用「粘贴当前内容」粘贴一次，再直接选历史条目。用 `⋯` 置顶其中一项，打开「设置」清空未置顶历史，再验证置顶条目仍可粘贴。从一个限制个性化学习的测试输入框打开剪贴板，检查历史区域是否隐藏。
+3. 在「语音 → 识别」选择「中英自动」或「中英混说增强」。短句按住空格，录入一句包含人名、英文术语或数字的混合句，松手核对识别内容。关闭「输出与校对 → 中英文之间留空格」复测。「混说二次识别」位于中英自动模式，默认关闭。提前准备测试需先完成并插入一次听写，再重新启动键盘进程。在普通输入框等待时检查模型加载，在密码框和关闭开关时检查是否跳过。
+
+### 打包核对
+
+用 `apksigner verify --print-certs APK_PATH` 核对证书，用 `aapt dump badging APK_PATH` 核对生产包名 `local.rime.unified`、版本及 `arm64-v8a`，用 `aapt dump permissions APK_PATH` 核对权限中没有 `android.permission.INTERNET`。发布记录需附 APK 的 SHA-256。隔离测试包可同时安装，带个人词频的测试记录应留在设备或私人目录。

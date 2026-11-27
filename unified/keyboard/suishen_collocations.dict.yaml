@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Editorial entries for everyday homophones. Use complete syllables so the
+# same entries work inside sentences and as stand-alone words.
+---
+name: suishen_collocations
+version: "2026-11-25"
+columns:
+  - text
+  - code
+  - weight
+...
+下午见	xia wu jian	18000
+午饭后见	wu fan hou jian	2500
+取一下	qu yi xia	28000
+去一下	qu yi xia	5400
+帮忙取	bang mang qu	3200
+先取	xian qu	1200
+取件码	qu jian ma	5700
+保存后	bao cun hou	5200
+保存再	bao cun zai	22000
+再发给	zai fa gei	24000
+再转发	zai zhuan fa	7400

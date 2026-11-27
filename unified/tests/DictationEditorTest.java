@@ -114,15 +114,50 @@ public final class DictationEditorTest {
             DictationEditor.draft("请带 alpha 过来。", null, "alpha=$PD", true).formatted);
         same("personal alias does not match a domain", "到alpha.dev查看。",
             DictationEditor.draft("到alpha.dev查看。", null, "alpha=Alpha", true).formatted);
+        String alias = "power point=PowerPoint";
+        same("personal alias tolerates case and word spacing", "请把 PowerPoint 发给我。",
+            DictationEditor.draft("请把 Power   POINT 发给我。", null, alias, true).formatted);
+        same("personal alias counts credit the saved spelling", "{power point=2}",
+            DictationEditor.termMatches("Power   POINT and power point", alias).toString());
+        same("longest matching personal alias wins", "找 RepoIssue。",
+            DictationEditor.draft("找 REPO   ISSUE。", null, "repo=仓库\nrepo issue=RepoIssue", true).formatted);
+        String ambiguous = "pilot=甲\nPILOT=乙";
+        same("conflicting aliases keep their exact matches", "甲、乙和Pilot。",
+            DictationEditor.draft("pilot、PILOT和Pilot。", null, ambiguous, true).formatted);
+        String protectedTerms = "账号ALPHA+alerts@example.com，代码alpha_name，留着alpha's字样。";
+        same("personal aliases preserve email addresses, identifiers and contractions", protectedTerms,
+            DictationEditor.draft(protectedTerms, null, "alpha=Alpha", true).formatted);
+        same("personal aliases preserve URL paths and query values", "到https://beta.test/ALPHA?tag=ALPHA&next=x查看。",
+            DictationEditor.draft("到https://beta.test/ALPHA?tag=ALPHA&next=x查看。", null, "alpha=Alpha", true).formatted);
         same("original after local edits", "嗯，找一下卫子琪。",
             DictationEditor.draft("嗯，找一下卫子琪。", null, "卫子琪=魏子琪", true).raw);
         same("polish disabled", "呃，预算是3000元，不对，是3500元。",
             DictationEditor.draft("呃，预算是3000元，不对，是3500元。", null, "", false).formatted);
+        String codeSwitch = "请用Python和Visual Studio检查don't的问题。";
+        same("mixed speech spacing", "请用 Python 和 Visual Studio 检查 don't 的问题。",
+            DictationEditor.draft(codeSwitch, null, "", true, false, true, Set.of()).formatted);
+        same("mixed speech spacing disabled", codeSwitch,
+            DictationEditor.draft(codeSwitch, null, "", true, false, false, Set.of()).formatted);
+        same("original mixed speech remains available", codeSwitch,
+            DictationEditor.draft(codeSwitch, null, "", true, false, true, Set.of()).raw);
+        String technical = "用C++访问https://example.com/a?x=1，账号dev@example.com，接口USB-C和路径C:\\src\\App。";
+        same("mixed spacing preserves technical tokens", technical,
+            DictationEditor.draft(technical, null, "", true, false, true, Set.of()).formatted);
         invalid("无等号");
         invalid("旧写法=");
         invalid("同样的=同样的");
         invalid("旧写法=新写法\n旧写法=别的写法");
         invalid("a=乙");
+        if (args.length > 1) {
+            try (var reader = Files.newBufferedReader(Path.of(args[1]), StandardCharsets.UTF_8)) {
+                int audio = 0;
+                for (VoiceRegression.Sample item : VoiceRegression.run(reader)) {
+                    if (item.audio) audio++;
+                    else same("voice-v1 case " + item.id, item.expected, item.result);
+                }
+                same("audio-only cases are never counted as text", "4", Integer.toString(audio));
+            }
+        }
         System.out.println("Passed " + checks + " dictation checks");
     }
 

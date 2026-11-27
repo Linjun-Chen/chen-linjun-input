@@ -4,6 +4,7 @@
 import argparse
 from dataclasses import dataclass
 from hashlib import sha256
+import math
 import os
 from pathlib import Path
 import re
@@ -14,6 +15,7 @@ FILES = {"rime_ice": "电脑-中文.rimesnap", "personal_english": "电脑-英�
 SEED = "android-setup-empty"
 LIMIT = 24 * 1024 * 1024
 IDENTITY = r"[A-Za-z0-9_-]{1,80}"
+RECORD = re.compile(r"c=(-?[0-9]+) d=([0-9.+eE-]+) t=([0-9]+)")
 
 
 @dataclass(frozen=True)
@@ -21,22 +23,23 @@ class Snapshot:
     data: bytes
     owner: str
     tick: int
+    counts: dict[tuple[str, str], int]
 
 
-def snapshot(path, db):
+def snapshot(path, db, *, native=False):
     with path.open("rb") as stream:
         data = stream.read(LIMIT + 1)
     if len(data) > LIMIT:
         raise ValueError(f"词频超过传输大小限制　{db}")
-    return parse_snapshot(data, db)
+    return parse_snapshot(data, db, native=native)
 
 
-def parse_snapshot(data, db):
+def parse_snapshot(data, db, *, native=False):
     content = data.decode("utf-8-sig")
     if not content.startswith("# Rime user dictionary") or not content.endswith("\n"):
         raise ValueError(f"词频数据还未写完　{db}")
     meta = {}
-    rows = 0
+    rows = []
     for line in content.splitlines():
         if line.startswith("#@/"):
             key, tab, value = line[3:].partition("\t")
@@ -44,18 +47,32 @@ def parse_snapshot(data, db):
                 raise ValueError(f"词频头信息不完整　{db}")
             meta[key] = value
         elif line and not line.startswith("#"):
-            if len(line.split("\t")) != 3:
-                raise ValueError(f"词频记录不完整　{db}")
-            rows += 1
+            rows.append(line.split("\t"))
     owner = meta.get("user_id", "")
-    tick_value = meta.get("tick", "")
+    initial = native and "tick" not in meta
+    tick_value = "0" if initial else meta.get("tick", "")
     if (meta.get("db_name") != db or meta.get("db_type") != "userdb"
             or not re.fullmatch(IDENTITY, owner) or not re.fullmatch(r"[0-9]{1,19}", tick_value)):
         raise ValueError(f"词频字典、设备或计数无效　{db}")
     tick = int(tick_value)
     if tick > 2**63 - 1 or (owner == SEED and (tick or rows)):
         raise ValueError(f"词频占位文件或计数无效　{db}")
-    return Snapshot(data, owner, tick)
+    counts = {}
+    for fields in rows:
+        if len(fields) != 3 or not fields[0].strip() or not fields[1].strip():
+            raise ValueError(f"词频记录不完整　{db}")
+        key = (fields[0].rstrip(" "), fields[1])
+        record = RECORD.fullmatch(fields[2])
+        if not record or key in counts:
+            raise ValueError(f"词频记录格式无效或重复　{db}")
+        count, weight, updated = int(record[1]), float(record[2]), int(record[3])
+        if not -2**31 < count < 2**31 or not math.isfinite(weight) or weight < 0 or updated > tick:
+            raise ValueError(f"词频记录的次数、权重或版本无效　{db}")
+        counts[key] = count
+    if initial:
+        header, newline, rest = data.partition(b"\n")
+        data = header + newline + b"#@/tick\t0\n" + rest
+    return Snapshot(data, owner, tick, counts)
 
 
 def filename(db):
@@ -65,7 +82,7 @@ def filename(db):
 def publish(exchange, local, desktop_id):
     payloads = {}
     for db, recipient in FILES.items():
-        source = snapshot(local / desktop_id / filename(db), db)
+        source = snapshot(local / desktop_id / filename(db), db, native=True)
         if source.owner != desktop_id:
             raise ValueError(f"桌面快照与指定设备不一致　{db}")
         target = exchange / recipient

@@ -1,10 +1,9 @@
 // SPDX-License-Identifier: MIT
 package local.rime.voice;
 
-import android.content.res.AssetManager;
+import android.util.Log;
+import java.io.File;
 import java.io.IOException;
-import java.io.InputStream;
-import java.nio.charset.StandardCharsets;
 import com.k2fsa.sherpa.onnx.OfflineModelConfig;
 import com.k2fsa.sherpa.onnx.OfflineRecognizer;
 import com.k2fsa.sherpa.onnx.OfflineRecognizerConfig;
@@ -13,45 +12,96 @@ import com.k2fsa.sherpa.onnx.OfflineStream;
 /** Native objects are owned by the voice worker thread. */
 final class VoiceEngine {
     static final int RATE = 16000;
-    private static final String MODEL = "speech/model.int8.onnx";
+    static final String X_ASR = "x-asr";
     private OfflineRecognizer recognizer;
+    private String language = "";
+    private File loadedDirectory;
 
     boolean isLoaded() { return recognizer != null; }
-
-    static String name(AssetManager assets) throws IOException {
-        try (InputStream stream = assets.open("speech/engine.txt")) {
-            byte[] buffer = new byte[52];
-            int count = stream.read(buffer);
-            if (count <= 0) throw new IOException("语音包缺少模型信息");
-            return new String(buffer, 0, count, StandardCharsets.UTF_8).trim();
-        }
+    boolean isLoaded(File directory, String requested) {
+        return isLoaded() && loadedDirectory.equals(directory) && language.equals(requested);
     }
 
-    void prepare(AssetManager assets) throws IOException {
-        if (recognizer != null) return;
+    void prepare(File directory, String requestedLanguage) throws IOException {
+        if (isLoaded(directory, requestedLanguage)) return;
+        close();
         OfflineRecognizerConfig config = new OfflineRecognizerConfig();
         OfflineModelConfig model = config.getModelConfig();
-        model.setTokens("speech/tokens.txt");
+        model.setTokens(modelPath(directory, "tokens.txt"));
         model.setNumThreads(Math.min(4, Runtime.getRuntime().availableProcessors()));
         model.setProvider("cpu");
         config.getFeatConfig().setSampleRate(RATE);
-        String backend = name(assets);
-        switch (backend) {
-            case "sensevoice":
-                model.getSenseVoice().setModel(MODEL);
-                model.getSenseVoice().setLanguage("auto");
-                model.getSenseVoice().setUseInverseTextNormalization(true);
-                break;
-            case "paraformer":
-                model.getParaformer().setModel(MODEL);
-                break;
-            default:
-                throw new IOException("未知的语音模型");
+        if (X_ASR.equals(requestedLanguage)) {
+            model.setModelType("transducer");
+            model.getTransducer().setEncoder(modelPath(directory, "encoder-epoch-99-avg-1.int8.onnx"));
+            model.getTransducer().setDecoder(modelPath(directory, "decoder-epoch-99-avg-1.onnx"));
+            model.getTransducer().setJoiner(modelPath(directory, "joiner-epoch-99-avg-1.int8.onnx"));
+            config.setDecodingMethod("modified_beam_search");
+        } else {
+            model.getSenseVoice().setModel(modelPath(directory, "model.int8.onnx"));
+            model.getSenseVoice().setLanguage(requestedLanguage);
+            model.getSenseVoice().setUseInverseTextNormalization(true);
         }
-        recognizer = new OfflineRecognizer(assets, config);
+        recognizer = new OfflineRecognizer(null, config);
+        loadedDirectory = directory;
+        language = requestedLanguage;
+    }
+
+    private static String modelPath(File directory, String name) throws IOException {
+        File path = new File(directory, name);
+        if (!path.isFile()) throw new IOException("Missing model file: " + name);
+        return path.getAbsolutePath();
+    }
+
+    String decodeWithLanguageRecovery(File directory, float[] samples) {
+        String original = decode(samples);
+        if (!"auto".equals(language) || !mixedWithOtherScript(original)) {
+            return original;
+        }
+        VoiceEngine retry = new VoiceEngine();
+        try {
+            retry.prepare(directory, "zh");
+            String mandarin = retry.decode(samples);
+            if (containsScript(mandarin, Character.UnicodeScript.HAN) && !containsOtherScript(mandarin)
+                && (!containsScript(original, Character.UnicodeScript.LATIN)
+                    || containsScript(mandarin, Character.UnicodeScript.LATIN))) {
+                return mandarin;
+            }
+        } catch (IOException | RuntimeException | LinkageError unavailable) {
+            Log.w(VoiceRuntime.TAG, "Mixed speech recovery unavailable: " + unavailable.getClass().getSimpleName());
+        } finally {
+            retry.close();
+        }
+        return original;
+    }
+
+    private static boolean mixedWithOtherScript(String text) {
+        return containsScript(text, Character.UnicodeScript.HAN) && containsOtherScript(text);
+    }
+
+    private static boolean containsScript(String text, Character.UnicodeScript script) {
+        return text.codePoints().anyMatch(cp -> Character.isLetter(cp) && Character.UnicodeScript.of(cp) == script);
+    }
+
+    private static boolean containsOtherScript(String text) {
+        return text.codePoints().anyMatch(cp -> {
+            if (!Character.isLetter(cp)) return false;
+            Character.UnicodeScript script = Character.UnicodeScript.of(cp);
+            return script != Character.UnicodeScript.HAN && script != Character.UnicodeScript.LATIN
+                && script != Character.UnicodeScript.COMMON && script != Character.UnicodeScript.INHERITED;
+        });
     }
 
     String decode(float[] samples) {
+        // A silent segment can otherwise produce a word in SenseVoice.
+        boolean hasSignal = false;
+        for (float sample : samples) {
+            if (Math.abs(sample) > 1f / 32768f) {
+                hasSignal = true;
+                break;
+            }
+        }
+        if (!hasSignal) return "";
         OfflineStream stream = recognizer.createStream();
         try {
             stream.acceptWaveform(samples, RATE);
@@ -67,6 +117,7 @@ final class VoiceEngine {
         if (recognizer != null) {
             recognizer.release();
             recognizer = null;
+            loadedDirectory = null;
         }
     }
 }

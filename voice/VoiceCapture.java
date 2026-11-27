@@ -6,6 +6,7 @@ import android.media.AudioRecord;
 import android.media.MediaRecorder;
 import java.io.IOException;
 import java.util.Arrays;
+import android.os.SystemClock;
 
 /** Records an utterance into memory and ends it after a pause or an explicit stop. */
 final class VoiceCapture {
@@ -16,6 +17,8 @@ final class VoiceCapture {
     private static final int MIN_SPEECH = RATE / 6;
     volatile boolean stop;
     volatile boolean cancel;
+    volatile long stoppedAt;
+    long endedAt;
 
     interface Level { void sample(float amount); }
 
@@ -68,13 +71,19 @@ final class VoiceCapture {
                     untilUpdate = RATE / 8;
                 }
                 if (endPause > 0 && speechSamples >= MIN_SPEECH && seen - lastLoud >= endPause) break;
-                if (speechSamples < MIN_SPEECH && seen >= WAIT_FOR_SPEECH) break;
+                if (endPause > 0 && speechSamples < MIN_SPEECH && seen >= WAIT_FOR_SPEECH) break;
             }
             if (cancel || speechSamples < MIN_SPEECH) return new float[0];
             return Arrays.copyOf(audio, Math.min(seen, lastLoud + RATE / 3));
         } finally {
+            endedAt = stoppedAt > 0 ? stoppedAt : SystemClock.elapsedRealtime();
             if (microphone.getRecordingState() == AudioRecord.RECORDSTATE_RECORDING) microphone.stop();
             microphone.release();
         }
+    }
+
+    void requestStop() {
+        stoppedAt = SystemClock.elapsedRealtime();
+        stop = true;
     }
 }
