@@ -32,10 +32,18 @@ final class VoiceRuntime {
         warmModel(directory, language);
     }
 
+    synchronized boolean preload(File directory, String language) {
+        if (panels != 0 || unload != null || status == State.LOADING || status == State.READY) return false;
+        Log.i(TAG, "Preparing idle model");
+        warmModel(directory, language);
+        unload = worker.schedule(this::unloadWhenUnused, IDLE_SECONDS, TimeUnit.SECONDS);
+        return true;
+    }
+
     private void warmModel(File directory, String language) {
         worker.execute(() -> {
             try {
-                if (engine.isLoaded(language)) Log.i(TAG, "Model reused");
+                if (engine.isLoaded(directory, language)) Log.i(TAG, "Model reused");
                 else ensureLoaded(directory, language);
             } catch (IOException | RuntimeException | LinkageError error) {
                 Log.e(TAG, "Model load failed: " + error.getClass().getSimpleName());
@@ -67,16 +75,6 @@ final class VoiceRuntime {
     interface Result {
         void decoded(String text, VoicePhraseHints.Suggestion suggestion, long firstMs);
         void failed();
-    }
-
-    String state(boolean english) {
-        switch (status) {
-            case LOADING: return english ? "Loading" : "加载中";
-            case READY: return english ? "Ready" : "已就绪";
-            case FAILED: return english ? "Could not load" : "加载失败";
-            default: break;
-        }
-        return english ? "Installed · loads on demand" : "已安装 · 按需加载";
     }
 
     void decode(File directory, VoiceCapture take, float[] samples, String prefix, boolean continuous,
@@ -132,7 +130,7 @@ final class VoiceRuntime {
     }
 
     private void ensureLoaded(File directory, String language) throws IOException {
-        if (engine.isLoaded(language)) return;
+        if (engine.isLoaded(directory, language)) return;
         long started = SystemClock.elapsedRealtime();
         status = State.LOADING;
         try {

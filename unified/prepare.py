@@ -20,7 +20,7 @@ UPSTREAM = {
     "apk": "e7535ea421a25962eb2ea37c46ff867838e69d33ba6d935876ab84d108de5020",
     "profile": "c5bd49bcbe05d5970d259d9bdcae7a53a5b4105509792577ddcde8fc4ebb7a90",
     "rime-ice": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
-    "aar": "d835c20bd17823a36a60ecb7ccca0d6c98b9e3a4d3e55e9ae6a1f36657e9ccd0",
+    "aar": "7744a3a8f08f017d59c2d8ed8d9b700345561f5abe9f4e06dc6eaef3a0b977b4",
     "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
     "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
     "foxlet": "5dbb384907d69c2aba129fd15dba30dda94ede0fa556dc6a167d041ee479ec0e",
@@ -28,6 +28,24 @@ UPSTREAM = {
     "mozilla-license": "1f256ecad192880510e84ad60474eab7589218784b9a50bc7ceee34c2b91f1d5",
 }
 TRANSLATION_MODELS = json.loads((HERE / "translation-models.json").read_text(encoding="utf-8"))["models"]
+MIXED_SPEECH_FILES = {
+    "encoder-epoch-99-avg-1.int8.onnx": {
+        "size": 161015713,
+        "sha256": "7f6aa62056efd8af9da13e0faa81cd3f284d2fb2e3b63de56fd2dfd3450910dc",
+    },
+    "decoder-epoch-99-avg-1.onnx": {
+        "size": 11309084,
+        "sha256": "72f47405d3c1033bebccbef82f90071e7b4ba3e71b9c986f2b74244b25723aed",
+    },
+    "joiner-epoch-99-avg-1.int8.onnx": {
+        "size": 2581422,
+        "sha256": "aedb7fa697b2ab43f20499826fff7c997eea7d67db77be97769aeeeb726e63b3",
+    },
+    "tokens.txt": {
+        "size": 58806,
+        "sha256": "b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c",
+    },
+}
 GRAMMAR_NAME = "wanxiang-lts-zh-hans.gram"
 
 APP_ACTIVITY = "com.osfans.trime.unified.UnifiedSettingsActivity"
@@ -98,8 +116,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10020"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.20"'),
+        ("versionCode = 20261101", "versionCode = 10021"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.21"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -436,6 +454,7 @@ def apply_overlay(source, output):
             }
             inputView?.startInput(attribute, restarting)
             watchDiagnosticFrame()
+            inlineVoice.scheduleWarmup()
 '''),
         ("    override fun onFinishInputView(finishingInput: Boolean) {",
          '''    private fun watchDiagnosticFrame() {
@@ -619,6 +638,7 @@ def apply_privacy(source, output):
          '            setRuntimeOption("_suishen_hide_origin", !com.osfans.trime.unified.InputOptions.explain(this@TrimeInputMethodService))\n'),
         ("        ImeDiagnostics.hide(\"focus_lost\")\n        super.onFinishInput()",
          "        ImeDiagnostics.hide(\"focus_lost\")\n"
+         "        inlineVoice.close()\n"
          "        com.osfans.trime.unified.PrivacyControls.enter(null)\n        super.onFinishInput()"),
         ("        ImeDiagnostics.startView(attribute, restarting, keyboardPreinflated)\n",
          "        com.osfans.trime.unified.PrivacyControls.keyboardActive = true\n"
@@ -1620,14 +1640,18 @@ def package_enhancements(args, assets, translation):
             kind: {name: {"size": path.stat().st_size, "sha256": digest(path)} for name, path in files.items()}
             for kind, files in packs.items()
         }
+        manifest["mixed-speech"] = MIXED_SPEECH_FILES
         save(assets / "enhancements-v1.json", json.dumps(manifest, sort_keys=True))
         if not args.enhancement_dir:
             return
+        if args.mixed_model_dir:
+            packs["mixed-speech"] = {name: args.mixed_model_dir / name for name in MIXED_SPEECH_FILES}
         args.enhancement_dir.mkdir(parents=True, exist_ok=True)
         notices = {
             "speech": [assets / "SPEECH-NOTICE.md", assets / "licenses/speech/FunASR-Model.txt"],
             "translate": [assets / "licenses/mozilla-translations/MPL-2.0.txt", assets / "licenses/mozilla-translations/models.json"],
             "grammar": [HERE / "ENHANCEMENT-NOTICE.md"],
+            "mixed-speech": [HERE / "MIXED-SPEECH-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
         }
         for kind, files in packs.items():
             target = args.enhancement_dir / f"suishen-{kind}-v1.zip"
@@ -1688,7 +1712,10 @@ def main():
     parser.add_argument("--rime-ice", required=True, type=Path, help="pinned upstream Rime Ice archive")
     parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
     parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
+    parser.add_argument("--mixed-model-dir", type=Path, help="include verified X-ASR weights in the optional dictation ZIP")
     args = parser.parse_args()
+    if args.mixed_model_dir and not args.enhancement_dir:
+        parser.error("--mixed-model-dir requires --enhancement-dir")
     inputs = {
         "source": args.trime_source,
         "apk": args.trime_apk,
@@ -1702,6 +1729,12 @@ def main():
         verify(path, UPSTREAM[key])
     for name in ("model.int8.onnx", "tokens.txt"):
         verify(args.model_dir / name, UPSTREAM[name])
+    if args.mixed_model_dir:
+        for name, entry in MIXED_SPEECH_FILES.items():
+            path = args.mixed_model_dir / name
+            if path.stat().st_size != entry["size"]:
+                raise ValueError(f"Size mismatch: {name}")
+            verify(path, entry["sha256"])
 
     args.build_dir.mkdir(parents=True, exist_ok=True)
     output = args.build_dir / "trime-3.3.13"

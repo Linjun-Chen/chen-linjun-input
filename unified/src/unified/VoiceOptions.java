@@ -3,9 +3,11 @@ package com.osfans.trime.unified;
 
 import android.content.Context;
 import android.content.SharedPreferences;
+import java.io.File;
 
 public final class VoiceOptions {
     static final String MIXED_RECOVERY = "mixed_recovery";
+    static final String PREPARE_IN_ADVANCE = "prepare_in_advance";
 
     public enum SpaceAction { HOLD, PAUSE, OFF }
 
@@ -40,8 +42,16 @@ public final class VoiceOptions {
         return preferences.getInt("short_pause_ms", 900) == 1700 ? 1700 : 900;
     }
 
-    static String language(SharedPreferences preferences) {
-        String value = preferences.getString("recognition_language", "auto");
-        return "zh".equals(value) || "en".equals(value) ? value : "auto";
+    static String language(Context context) {
+        String value = preferences(context).getString("recognition_language", "auto");
+        if ((VoiceEngine.X_ASR.equals(value) || Enhancements.speechDirectory(context) == null)
+                && Enhancements.mixedSpeechDirectory(context) != null) return VoiceEngine.X_ASR;
+        if ("zh".equals(value) || "en".equals(value)) return value;
+        return "auto";
+    }
+
+    static File modelDirectory(Context context, String language) {
+        return VoiceEngine.X_ASR.equals(language)
+            ? Enhancements.mixedSpeechDirectory(context) : Enhancements.speechDirectory(context);
     }
 }

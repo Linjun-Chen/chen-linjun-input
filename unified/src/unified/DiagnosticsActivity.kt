@@ -448,10 +448,27 @@ private fun replaySummary(context: android.content.Context, report: JSONObject):
                     val score = audio.getJSONObject("scores").getJSONObject("all")
                     val units = score.getInt("reference_tokens")
                     val error = String.format(Locale.getDefault(), "%.1f", score.getInt("asr_edits") * 100.0 / units)
-                    append(t("真人录音 $count 条 · 识别错误率 $error%\n", "$count human recordings · $error% recognition error\n"))
+                    val name = if (audio.optString("recognizer") == VoiceEngine.X_ASR) "X-ASR" else "SenseVoice"
+                    append(t("$name · 真人录音 $count 条 · 识别错误率 $error%\n", "$name · $count human recordings · $error% recognition error\n"))
                 }
                 "pack_missing" -> append(t("安装语音增强包后可回放真人录音。\n", "Install the dictation pack to replay human recordings.\n"))
                 "error" -> append(t("录音回放中断。可检查语音包后重试。\n", "Audio replay stopped. Check the dictation pack and try again.\n"))
+            }
+            val comparison = audio?.optJSONObject("mixed_comparison")
+            if (comparison?.optString("status") == "complete") {
+                val baseline = audio.optJSONObject("scores")?.optJSONObject("auto")
+                val enhanced = comparison.getJSONObject("scores").getJSONObject("auto")
+                val heard = enhanced.getInt("asr_edits")
+                val units = enhanced.getInt("reference_tokens")
+                if (baseline != null) {
+                    val original = baseline.getInt("asr_edits")
+                    append(t("中英混说编辑错误 · 标准 $original/$units · 增强 $heard/$units\n",
+                        "Mixed dictation edits · Standard $original/$units · Enhanced $heard/$units\n"))
+                } else {
+                    append(t("中英混说增强编辑错误 $heard/$units\n", "Enhanced mixed dictation edits $heard/$units\n"))
+                }
+            } else if (comparison != null) {
+                append(t("中英混说增强回放中断。\n", "Enhanced dictation replay stopped.\n"))
             }
         }
         append(latency).append('\n').append(report.getString("build"))

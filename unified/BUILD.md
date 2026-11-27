@@ -6,9 +6,11 @@
 
 需要 Python 3.11 或更新版本、JDK 21、Android SDK Platform 37.0、Build Tools 36.1.0 和 Platform-Tools。设置 `ANDROID_HOME` 指向 SDK，`JAVA_HOME` 指向 JDK。构建使用 Trime v3.3.13 的 ARM64 原生库。 [Android 17 SDK 设置](https://developer.android.com/about/versions/17/setup-sdk)
 
-在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。加 `--enhancement-dir build/packs` 会同时生成可供安卓导入的增强 ZIP。APK 内留存增强包成员的文件名、字节数和 SHA-256，模型文件放在对应 ZIP 中。
+在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。加 `--enhancement-dir build/packs` 会同时生成可供安卓导入的增强 ZIP。再加 `--mixed-speech` 可下载并打包 X-ASR。APK 内留存增强包成员的文件名、字节数和 SHA-256，模型文件放在对应 ZIP 中。
 
 有下载缓存时可用 `--cache` 指定目录。如果中断或更换词库后看到 `Use a new build directory`，用 `--build-dir` 指向新目录，继续复用下载缓存。
+
+如果 Android 构建提示 AAR 在解压时意外结束，先检查源下载的 SHA-256。sherpa-onnx 2.0.3 的静态链接 AAR 应为 39,999,115 字节。下载中断时按发布方校验值核对完整文件，再重跑准备步骤。[运行库发行页](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3)
 
 ## 生成 APK
 
@@ -16,14 +18,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.20
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.21
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.20'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.21'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。APK 文件名里的版本参数不代替清单版本。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -36,7 +38,7 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 
 在已有随身输入的手机上回归时，构建命令加 `-PisolatedPreview=true`，以独立的包名安装测试版。给该版本单独准备 USB 交换文件夹和合成快照。检查首次授权、再次打开应用后的一键交换、更换成缺文件的目录时的提示，再核对中英文两份输出。
 
-通过 USB 调试安装时，用 `adb -s SERIAL install -r "APK_PATH"` 指定设备和 APK。有些 HyperOS 版本会弹出带倒计时的确认框。如果出现 `INSTALL_FAILED_USER_RESTRICTED`，可把已核对签名的 APK 传到手机「下载」，从该目录直接点对应文件名并确认安装。
+通过 USB 调试安装时，用 `adb -s SERIAL install -r "APK_PATH"` 指定设备和 APK。有些 HyperOS 版本会弹出带倒计时的确认框。如果返回 `INSTALL_FAILED_USER_RESTRICTED`，把已核对签名的 APK 传到手机「下载」，从系统「文件」打开并确认安装。编写自动化时应点名称对应的可点击文件卡片或按钮。安装界面需显示预期的应用名和版本，安装后回读包名、版本和 APK 校验值。
 
 USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` 核对手机上的副本。若与电脑端的 SHA-256 不一致，可用 `adb -s SERIAL push -Z LOCAL_PATH DEVICE_PATH` 关闭传输压缩重试，再核对校验值。
 
@@ -79,7 +81,7 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 1. 在独立测试包上首次启用键盘，确认全拼、小鹤双拼和英文联想可用。跑自检，检查 `primary_suite=holdout`，以及 `voice.audio.status=pack_missing`。
 2. 在系统选择器导入一个缺失成员的测试 ZIP。确认显示错误，没有把增强包标为已安装。依次导入语音、翻译、语法 ZIP。翻译验证两个方向。语法模型导入后，用「保存并部署」启用。
-3. 再跑自检，找到 `voice.audio.status=complete`、15 条真人录音及两条对照。留存普通话、英语和中英混说的错误数、模型加载耗时，以及静音是否生成了文字。自检直接送入 16 kHz 单声道音频，无需打开麦克风或外放。 [录音来源与评分口径](res-selftest/voice-audio-v1/NOTICE.md)
+3. 再跑自检，找到 `voice.audio.status=complete`、15 条真人录音及两条对照。加装混说增强包时，用 `voice.audio.mixed_comparison` 对照同一批录音。留存错误数、加载耗时及静音结果。自检直接用 16 kHz 单声道音频回放。 [录音来源与评分口径](res-selftest/voice-audio-v1/NOTICE.md)
 4. 用旧版的同签名 APK 建立独立测试配置，更新到新版。对比升级前后中英文学习库的文件校验值和部署状态。语音模型可在新版重新导入。
 
 ### 编辑、数字、剪贴板与混说
@@ -88,7 +90,7 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 1. 在试打框键入 `nihao`，保持组字，点「123」，确认「你好」上屏。实打 `-123.45%`，用退格删除一个字符，再从「更多」进完整符号面板。返回字母键盘，切换上排英文标点，用英文逗号重试。再打开一个系统小数输入框，验证数字键盘仍适配输入类型。
 2. 在独立测试应用复制合成文本。打开「剪贴板」，用「粘贴当前内容」粘贴一次，再直接选历史条目。用 `⋯` 置顶其中一项，打开「设置」清空未置顶历史，再验证置顶条目仍可粘贴。从一个限制个性化学习的测试输入框打开剪贴板，检查历史区域是否隐藏。
-3. 在「语音 → 识别」选择中英混说。短句按住空格，录入一句包含人名、英文术语或数字的混合句，松手核对识别内容。关闭「输出与校对 → 中英文之间留空格」复测。确认「混说二次识别」默认关闭，开启后检查一次短句，再恢复关闭。模型对照可将同一批 16 kHz 单声道 PCM 直接送入识别器，用中英混说、纯普通话、纯英语和静音分别计分。区分识别错误、文字整理和启动耗时。
+3. 在「语音 → 识别」选择「中英自动」或「中英混说增强」。短句按住空格，录入一句包含人名、英文术语或数字的混合句，松手核对识别内容。关闭「输出与校对 → 中英文之间留空格」复测。「混说二次识别」位于中英自动模式，默认关闭。提前准备测试需先完成并插入一次听写，再重新启动键盘进程。在普通输入框等待时检查模型加载，在密码框和关闭开关时检查是否跳过。
 
 ### 打包核对
 

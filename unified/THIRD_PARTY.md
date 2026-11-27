@@ -6,8 +6,9 @@
 | --- | --- |
 | 同文源码与 ARM64 运行库 | [Trime v3.3.13](https://github.com/osfans/trime/tree/v3.3.13) · [同版 APK](https://github.com/osfans/trime/releases/tag/v3.3.13) |
 | 雾凇拼音和 Easy English | [固定版本的雾凇源码与 GPL](https://github.com/iDvel/rime-ice/tree/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6) |
-| 语音运行时 | [sherpa-onnx 1.12.26](https://github.com/k2-fsa/sherpa-onnx/tree/v1.12.26) · [同版静态链接 AAR](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v1.12.26) |
+| 语音运行时 | [sherpa-onnx 2.0.3](https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.3) · [同版静态链接 AAR](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3) |
 | SenseVoice Small INT8 模型 | [模型作者与上游模型](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [固定版本的 ONNX 转换](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tree/2365baeacb507f821a0c8120fcee3d484dba7a07) · [模型条款](../voice/licenses/FunASR-Model.txt) |
+| X-ASR INT8 模型 | [模型与 Apache 2.0 许可说明](MIXED-SPEECH-NOTICE.md) |
 | 小鹤双拼编码 | [Rime 双拼方案](https://github.com/rime/rime-double-pinyin) |
 | 离线翻译运行时 | [Foxlet Translate v0.5.0 源码及预编译 AAR](https://github.com/yinvoke/foxlet-translate/releases/tag/v0.5.0) · [组件清单](https://github.com/yinvoke/foxlet-translate/tree/v0.5.0) |
 | 简体中文与英文翻译模型 | [Mozilla 模型与 MPL-2.0](https://github.com/mozilla/firefox-translations-models) · [构建用模型清单与 SHA-256](translation-models.json) |

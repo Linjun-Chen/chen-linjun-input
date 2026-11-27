@@ -2,6 +2,8 @@
 package com.osfans.trime.unified;
 
 import android.Manifest;
+import android.app.ActivityManager;
+import android.app.KeyguardManager;
 import android.content.Intent;
 import android.content.SharedPreferences;
 import android.content.pm.PackageManager;
@@ -22,6 +24,7 @@ import android.view.inputmethod.EditorInfo;
 import android.view.inputmethod.InputConnection;
 import android.view.inputmethod.SurroundingText;
 import android.widget.FrameLayout;
+import java.io.File;
 import java.io.IOException;
 import java.util.ArrayList;
 import java.util.Collections;
@@ -81,6 +84,8 @@ public final class InlineVoice {
     private boolean shortUtterance;
     private VoiceCapture capture;
     private boolean attached;
+    private File modelDirectory;
+    private String language;
     private boolean autoStop;
     private boolean continuous;
     private boolean considerUsage;
@@ -105,6 +110,8 @@ public final class InlineVoice {
     private int undoCursor = -1;
     private volatile long editorSelectionVersion;
     private final Runnable dismissUndo = this::clearUndo;
+    private final Runnable warmup = this::warmInBackground;
+    private boolean warmupStarted;
 
     public InlineVoice(InputMethodService service) {
         this.service = service;
@@ -123,6 +130,7 @@ public final class InlineVoice {
 
     private boolean open(View keyboardView, int visibleKeyboardHeight, boolean shortMode, boolean hold) {
         if (panel != null) return false;
+        main.removeCallbacks(warmup);
         clearUndo();
         if (!(keyboardView.getParent() instanceof FrameLayout)) return false;
         FrameLayout inputArea = (FrameLayout) keyboardView.getParent();
@@ -134,7 +142,8 @@ public final class InlineVoice {
         shortUtterance = shortMode;
         boolean sensitive = privateEditor();
         boolean allowed = hasMic();
-        java.io.File model = Enhancements.speechDirectory(service);
+        String selectedLanguage = VoiceOptions.language(service);
+        File model = VoiceOptions.modelDirectory(service, selectedLanguage);
         if (!sensitive && model == null) {
             keyboard = null;
             editorConnection = null;
@@ -152,9 +161,10 @@ public final class InlineVoice {
         }
         releaseToStop = hold && !sensitive && allowed;
         panel = new VoicePanel(UiLanguage.contextFor(service), visibleKeyboardHeight, this::close, this::recordOrStop);
-        String language = VoiceOptions.language(preferences);
-        panel.language("en".equals(language) ? t("英语", "EN")
-            : "zh".equals(language) ? t("普通话", "ZH") : t("中英", "ZH/EN"));
+        panel.language("en".equals(selectedLanguage) ? t("英语", "EN")
+            : "zh".equals(selectedLanguage) ? t("普通话", "ZH")
+            : VoiceEngine.X_ASR.equals(selectedLanguage) ? t("中英增强", "Mixed+")
+            : t("中英", "ZH/EN"));
         inputArea.addView(panel, new FrameLayout.LayoutParams(FrameLayout.LayoutParams.MATCH_PARENT,
             FrameLayout.LayoutParams.WRAP_CONTENT, Gravity.BOTTOM));
         if (releaseToStop) {
@@ -173,7 +183,9 @@ public final class InlineVoice {
             return false;
         }
         attached = true;
-        runtime.attach(model, language);
+        modelDirectory = model;
+        language = selectedLanguage;
+        runtime.attach(modelDirectory, language);
         if (shortMode || preferences.getBoolean("start_on_tap", true)) startCapture();
         else show(State.READY, "");
         return true;
@@ -194,9 +206,37 @@ public final class InlineVoice {
 
     public View currentPanel() { return panel; }
 
-    public void trimIdleModel() { runtime.trimIdle(); }
+    public void scheduleWarmup() {
+        if (warmupStarted || !preferences.contains("last_response_ms")
+                || !preferences.getBoolean(VoiceOptions.PREPARE_IN_ADVANCE, true)) return;
+        main.removeCallbacks(warmup);
+        main.postDelayed(warmup, 1500);
+    }
+
+    private void warmInBackground() {
+        if (panel != null || !service.isInputViewShown() || !hasMic()
+                || !preferences.getBoolean(VoiceOptions.PREPARE_IN_ADVANCE, true)) return;
+        EditorInfo editor = service.getCurrentInputEditorInfo();
+        if (editor == null || passwordField(editor) || !personalEditor(editor)) return;
+        KeyguardManager keyguard = service.getSystemService(KeyguardManager.class);
+        if (keyguard != null && keyguard.isKeyguardLocked()) return;
+        ActivityManager activity = service.getSystemService(ActivityManager.class);
+        if (activity == null || activity.isLowRamDevice()) return;
+        ActivityManager.MemoryInfo memory = new ActivityManager.MemoryInfo();
+        activity.getMemoryInfo(memory);
+        if (memory.lowMemory) return;
+        String selected = VoiceOptions.language(service);
+        File directory = VoiceOptions.modelDirectory(service, selected);
+        if (directory != null) warmupStarted = runtime.preload(directory, selected);
+    }
+
+    public void trimIdleModel() {
+        main.removeCallbacks(warmup);
+        runtime.trimIdle();
+    }
 
     public void close() {
+        main.removeCallbacks(warmup);
         clearUndo();
         if (panel == null) return;
         releaseToStop = false;
@@ -215,6 +255,8 @@ public final class InlineVoice {
         panel = null;
         keyboard = null;
         editorConnection = null;
+        modelDirectory = null;
+        language = null;
     }
 
     public void dispose() {
@@ -225,6 +267,10 @@ public final class InlineVoice {
     private boolean privateEditor() {
         EditorInfo editor = service.getCurrentInputEditorInfo();
         if (editor == null || editor.inputType == InputType.TYPE_NULL || editorConnection == null) return true;
+        return passwordField(editor);
+    }
+
+    private static boolean passwordField(EditorInfo editor) {
         int kind = editor.inputType & InputType.TYPE_MASK_CLASS;
         int variant = editor.inputType & InputType.TYPE_MASK_VARIATION;
         return (kind == InputType.TYPE_CLASS_NUMBER && variant == InputType.TYPE_NUMBER_VARIATION_PASSWORD)
@@ -295,7 +341,8 @@ public final class InlineVoice {
             : continuous ? CONTINUOUS_SECONDS : SEGMENT_SECONDS;
         int pauseMillis = continuous || releaseToStop ? 0
             : shortUtterance ? VoiceOptions.shortPause(preferences) : EndMode.read(preferences).pauseMillis;
-        String language = VoiceOptions.language(preferences);
+        File model = modelDirectory;
+        String selected = language;
         autoStop = pauseMillis > 0;
         considerUsage = personal;
         termRules = terms;
@@ -307,13 +354,13 @@ public final class InlineVoice {
         show(State.STARTING, "");
         boolean keepListening = continuous;
         recorder.execute(() -> record(take, connection, useContext, fallback, prose, terms, remembered, tidy,
-            normalize, mixedSpacing, mixedRecovery, autoInsert, pauseMillis, requested, maxSeconds, keepListening, language));
+            normalize, mixedSpacing, mixedRecovery, autoInsert, pauseMillis, requested, maxSeconds, keepListening, model, selected));
     }
 
     private void record(VoiceCapture take, InputConnection connection, boolean useContext, String fallback,
             boolean prose, String terms, Set<String> remembered, boolean tidy, boolean normalize, boolean mixedSpacing,
             boolean mixedRecovery, boolean autoInsert, int pauseMillis, long requested, int maxSeconds, boolean keepListening,
-            String language) {
+            File model, String language) {
         try {
             float[] samples = take.record(() -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
@@ -335,7 +382,6 @@ public final class InlineVoice {
             main.post(() -> { if (capture == take) show(State.DECODING, ""); });
             String prefix = useContext ? nearbyText(connection, fallback) : "";
             if (take.cancel) return;
-            java.io.File model = Enhancements.speechDirectory(service);
             if (model == null) throw new java.io.IOException("Dictation pack unavailable");
             runtime.decode(model, take, samples, prefix, keepListening, language, mixedRecovery, new VoiceRuntime.Result() {
                 @Override public void decoded(String text, VoicePhraseHints.Suggestion hint, long firstMs) {

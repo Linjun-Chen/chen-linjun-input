@@ -474,7 +474,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         action(card, t("重试准备词库", "Retry dictionary setup")) { prepareKeyboard() }.id = RETRY_BUTTON
         action(card, t("切换键盘", "Switch keyboard")) { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
-        if (!Enhancements.installed(this, Enhancements.Kind.SPEECH)) {
+        if (VoiceOptions.modelDirectory(this, VoiceOptions.language(this)) == null) {
             action(card, t("添加离线语音或长句增强", "Add dictation or sentence ranking")) {
                 open(Page.ADVANCED, Group.ENHANCEMENTS)
             }
@@ -589,8 +589,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         action(version, t("选择更新清单", "Choose an update manifest")) { selectVersionFile() }
         action(version, t("本版更新日志", "Release notes")) {
-            showNote(BuildConfig.VERSION_NAME, t("轻装即可打字。离线听写、万象长句排序和翻译按需安装。诊断自检会回放真实录音，部署词库时可查看当前阶段和耗时。",
-                "The core app is ready for typing. Add offline dictation, Wanxiang sentence ranking, or translation as needed. Diagnostics replay real recordings and show each deployment stage and its elapsed time."))
+            showNote(BuildConfig.VERSION_NAME, t("经常一句话里说中文和英文，可以导入中英混说增强包。用过语音后，键盘可提前加载模型，减少第一次听写的等待。诊断自检可以比较两套模型。",
+                "Import the enhanced dictation pack if you often mix Mandarin and English. After your first dictation, the keyboard can prepare the model ahead of time. Diagnostics can compare both models."))
         }
         description(version, t("安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。", "To roll back and keep your data, use a rollback APK with the same signing key and a higher version code."))
     }
@@ -641,6 +641,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                         InputOptions.changed(this@UnifiedSettingsActivity)
                         t("万象已安装。点「部署词库」启用长句排序。", "Wanxiang installed. Tap Deploy dictionary to turn on sentence ranking.")
                     }
+                    kind == Enhancements.Kind.MIXED_SPEECH ->
+                        t("已安装。可在「语音 → 识别语言」选择中英混说增强。", "Installed. Choose Enhanced Chinese and English under Voice → Speech language.")
                     else -> t("${kind.label(this@UnifiedSettingsActivity)}已安装。", "${kind.label(this@UnifiedSettingsActivity)} installed.")
                 }
             } catch (error: CancellationException) {
@@ -1236,12 +1238,16 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     private fun voicePage() {
         val card = section(t("离线语音", "Offline dictation"))
-        val prefs = getSharedPreferences("unified_voice", MODE_PRIVATE)
+        val prefs = VoiceOptions.preferences(this)
+        val language = VoiceOptions.language(this)
+        val mixedAvailable = Enhancements.installed(this, Enhancements.Kind.MIXED_SPEECH)
+        val standardAvailable = Enhancements.installed(this, Enhancements.Kind.SPEECH)
         description(card, t("长按空格说短句，也可以点键盘上的麦克风开始听写。",
             "Hold the spacebar for short dictation, or tap the keyboard microphone."))
-        val voiceAvailable = Enhancements.installed(this, Enhancements.Kind.SPEECH)
+        val voiceAvailable = standardAvailable || mixedAvailable
         if (voiceAvailable) {
-            description(card, "SenseVoice INT8 · ${VoiceRuntime.INSTANCE.state(resources.configuration.locales[0].language != "zh")}")
+            val name = if (language == VoiceEngine.X_ASR) "X-ASR" else "SenseVoice"
+            description(card, t("$name · 可离线使用", "$name · Available offline"))
         } else {
             description(card, t("下载语音增强 ZIP 后，可在这里直接导入。", "Download the dictation ZIP and import it here."))
             action(card, t("导入离线语音包", "Import offline dictation pack"), true, ::chooseEnhancement)
@@ -1324,15 +1330,34 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
 
         val recognition = section(Group.RECOGNITION)
-        val codes = listOf("auto", "zh", "en")
+        val languages = buildList {
+            if (standardAvailable || !mixedAvailable) {
+                add("auto" to t("中英自动", "Chinese and English (auto)"))
+                add("zh" to t("普通话", "Mandarin"))
+                add("en" to "English")
+            }
+            if (mixedAvailable) add(VoiceEngine.X_ASR to t("中英混说增强", "Enhanced Chinese and English"))
+        }
         option(recognition, t("识别语言", "Speech language"),
-            listOf(t("中英混说（推荐）", "Mixed Chinese and English (recommended)"), t("普通话", "Mandarin"), "English"),
-            codes.indexOf(VoiceOptions.language(prefs))) { index ->
-            prefs.edit().putString("recognition_language", codes[index]).apply()
+            languages.map { it.second }, languages.indexOfFirst { it.first == language }) { index ->
+            prefs.edit().putString("recognition_language", languages[index].first).apply()
             render()
         }
-        description(recognition, t("一句里可以同时说普通话和英文。", "Speak Mandarin and English in the same sentence."))
-        if (VoiceOptions.language(prefs) == "auto") {
+        if (standardAvailable && !mixedAvailable) {
+            action(recognition, t("导入中英混说增强包", "Import enhanced dictation pack"), block = ::chooseEnhancement)
+        } else if (mixedAvailable && !standardAvailable) {
+            action(recognition, t("导入标准语音包", "Import standard dictation pack"), block = ::chooseEnhancement)
+        }
+        if (language == VoiceEngine.X_ASR) {
+            description(recognition, t("适合一句话里混说普通话和英文。", "For sentences that mix Mandarin and English."))
+        }
+        toggle(recognition, t("提前准备语音模型", "Prepare the dictation model in advance"),
+            prefs.getBoolean(VoiceOptions.PREPARE_IN_ADVANCE, true)) {
+            prefs.edit().putBoolean(VoiceOptions.PREPARE_IN_ADVANCE, it).apply()
+        }
+        description(recognition, t("用过听写后，键盘首次打开时可在后台加载模型。点麦克风或长按空格才开始录音。",
+            "After you’ve used dictation, the keyboard can load the model when first opened. Recording starts when you tap the microphone or hold the spacebar."))
+        if (language == "auto" && standardAvailable) {
             toggle(recognition, t("混说二次识别", "Retry mixed speech"), prefs.getBoolean(VoiceOptions.MIXED_RECOVERY, false)) {
                 prefs.edit().putBoolean(VoiceOptions.MIXED_RECOVERY, it).apply()
             }

@@ -20,6 +20,7 @@ import org.json.JSONObject
 internal object Enhancements {
     enum class Kind(val prefix: String, private val zh: String, private val en: String) {
         SPEECH("speech", "离线语音", "Offline dictation"),
+        MIXED_SPEECH("mixed-speech", "中英混说增强", "Enhanced Chinese and English"),
         GRAMMAR("grammar", "万象长句排序", "Wanxiang sentence ranking"),
         TRANSLATE("translate", "离线翻译", "Offline translation");
 
@@ -67,6 +68,9 @@ internal object Enhancements {
     @JvmStatic fun speechDirectory(context: Context): File? = directory(context, Kind.SPEECH)
         .takeIf { matches(context, Kind.SPEECH, it) }
 
+    @JvmStatic fun mixedSpeechDirectory(context: Context): File? = directory(context, Kind.MIXED_SPEECH)
+        .takeIf { matches(context, Kind.MIXED_SPEECH, it) }
+
     fun grammarFile(context: Context): File? = directory(context, Kind.GRAMMAR)
         .takeIf { matches(context, Kind.GRAMMAR, it) }?.resolve("${InputOptions.GRAMMAR_MODEL}.gram")
 
@@ -76,6 +80,7 @@ internal object Enhancements {
 
     fun installed(context: Context, kind: Kind) = when (kind) {
         Kind.SPEECH -> speechDirectory(context) != null
+        Kind.MIXED_SPEECH -> mixedSpeechDirectory(context) != null
         Kind.GRAMMAR -> grammarFile(context) != null
         Kind.TRANSLATE -> translationDirectory(context) != null
     }

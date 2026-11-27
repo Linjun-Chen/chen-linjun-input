@@ -12,29 +12,45 @@ import com.k2fsa.sherpa.onnx.OfflineStream;
 /** Native objects are owned by the voice worker thread. */
 final class VoiceEngine {
     static final int RATE = 16000;
+    static final String X_ASR = "x-asr";
     private OfflineRecognizer recognizer;
     private String language = "";
+    private File loadedDirectory;
 
     boolean isLoaded() { return recognizer != null; }
-    boolean isLoaded(String requested) { return isLoaded() && language.equals(requested); }
+    boolean isLoaded(File directory, String requested) {
+        return isLoaded() && loadedDirectory.equals(directory) && language.equals(requested);
+    }
 
     void prepare(File directory, String requestedLanguage) throws IOException {
-        if (isLoaded(requestedLanguage)) return;
+        if (isLoaded(directory, requestedLanguage)) return;
         close();
-        File tokens = new File(directory, "tokens.txt");
-        File modelFile = new File(directory, "model.int8.onnx");
-        if (!tokens.isFile() || !modelFile.isFile()) throw new IOException("Missing SenseVoice model files");
         OfflineRecognizerConfig config = new OfflineRecognizerConfig();
         OfflineModelConfig model = config.getModelConfig();
-        model.setTokens(tokens.getAbsolutePath());
+        model.setTokens(modelPath(directory, "tokens.txt"));
         model.setNumThreads(Math.min(4, Runtime.getRuntime().availableProcessors()));
         model.setProvider("cpu");
         config.getFeatConfig().setSampleRate(RATE);
-        model.getSenseVoice().setModel(modelFile.getAbsolutePath());
-        model.getSenseVoice().setLanguage(requestedLanguage);
-        model.getSenseVoice().setUseInverseTextNormalization(true);
+        if (X_ASR.equals(requestedLanguage)) {
+            model.setModelType("transducer");
+            model.getTransducer().setEncoder(modelPath(directory, "encoder-epoch-99-avg-1.int8.onnx"));
+            model.getTransducer().setDecoder(modelPath(directory, "decoder-epoch-99-avg-1.onnx"));
+            model.getTransducer().setJoiner(modelPath(directory, "joiner-epoch-99-avg-1.int8.onnx"));
+            config.setDecodingMethod("modified_beam_search");
+        } else {
+            model.getSenseVoice().setModel(modelPath(directory, "model.int8.onnx"));
+            model.getSenseVoice().setLanguage(requestedLanguage);
+            model.getSenseVoice().setUseInverseTextNormalization(true);
+        }
         recognizer = new OfflineRecognizer(null, config);
+        loadedDirectory = directory;
         language = requestedLanguage;
+    }
+
+    private static String modelPath(File directory, String name) throws IOException {
+        File path = new File(directory, name);
+        if (!path.isFile()) throw new IOException("Missing model file: " + name);
+        return path.getAbsolutePath();
     }
 
     String decodeWithLanguageRecovery(File directory, float[] samples) {
@@ -101,6 +117,7 @@ final class VoiceEngine {
         if (recognizer != null) {
             recognizer.release();
             recognizer = null;
+            loadedDirectory = null;
         }
     }
 }
