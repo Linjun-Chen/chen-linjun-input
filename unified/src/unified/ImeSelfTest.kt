@@ -28,6 +28,10 @@ internal object ImeSelfTest {
     private const val LIMIT = 50
     private const val WORK_PREFIX = "ime-replay-"
     private const val TIMED_RUNS = 3
+    private const val FIXED_CASES = 30
+    private const val HOLDOUT_CASES = 20
+    private const val HOLDOUT_V2_CASES = 40
+    const val TOTAL_CASES = FIXED_CASES + HOLDOUT_CASES + HOLDOUT_V2_CASES
     private val mutex = Mutex()
 
     data class Result(val name: String, val report: JSONObject)
@@ -172,15 +176,18 @@ internal object ImeSelfTest {
                 throw ReplayFailure("自检找不到雾凇方案。请检查安装包版本。")
             }
             Rime.setRimeOption("ascii_mode", false)
-            show(Progress(Phase.REPLAY, 0, 50))
-            val baseline = measureCorpus(assets, "ime-selftest.tsv", 30, "zh-v1") { completed ->
-                show(Progress(Phase.REPLAY, completed, 50))
+            show(Progress(Phase.REPLAY, 0, TOTAL_CASES.toLong()))
+            val baseline = measureCorpus(assets, "ime-selftest.tsv", FIXED_CASES, "zh-v1") { completed ->
+                show(Progress(Phase.REPLAY, completed, TOTAL_CASES.toLong()))
             }
-            val holdout = measureCorpus(assets, "ime-holdout.tsv", 20, "zh-holdout-v1") { completed ->
-                show(Progress(Phase.REPLAY, 30 + completed, 50))
+            val holdout = measureCorpus(assets, "ime-holdout.tsv", HOLDOUT_CASES, "zh-holdout-v1") { completed ->
+                show(Progress(Phase.REPLAY, FIXED_CASES + completed, TOTAL_CASES.toLong()))
             }
-            return baseline.put("v", 4).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA).put("primary_suite", "holdout")
-                .put("profile_sha256", bundle).put("rank_limit", LIMIT).put("holdout", holdout)
+            val holdoutV2 = measureCorpus(assets, "ime-holdout-v2.tsv", HOLDOUT_V2_CASES, "zh-holdout-v2") { completed ->
+                show(Progress(Phase.REPLAY, FIXED_CASES + HOLDOUT_CASES + completed, TOTAL_CASES.toLong()))
+            }
+            return baseline.put("v", 5).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA).put("primary_suite", "holdout_v2")
+                .put("profile_sha256", bundle).put("rank_limit", LIMIT).put("holdout", holdout).put("holdout_v2", holdoutV2)
         } finally {
             Rime.unregisterRimeMessageHandler(handler)
             Rime.exitRime()

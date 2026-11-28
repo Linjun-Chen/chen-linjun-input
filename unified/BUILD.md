@@ -20,21 +20,21 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.27
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.28
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.27'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.28'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。APK 文件名里的版本参数不代替清单版本。测试包使用包名 `local.rime.unified` 和调试签名。后续版本必须用首次安装的签名才能覆盖更新。
 
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
-默认词库来自雾凇的固定提交，包括雾凇拼音、小鹤双拼、独立英文以及本项目的补丁。私用构建可通过 `prepare.py --profile` 指定另行持有的已校验扩展底包。发布到 GitHub 的 beta.27 使用公开词库构建，支持导入发布页的四个增强包。个人词频和账号配置由各设备持有。
+默认构建包括雾凇拼音、小鹤双拼、独立英文，以及已经生成并校验的公共扩展词库。自定义构建可通过 `prepare.py --profile` 指定另行持有的已校验底包，使用底包提供的扩展词。个人词频和账号配置由各设备保存。 [扩词规则、来源及复现说明](dictionaries/SOURCES.md)
 
 发布前核对实际 APK 的 `enhancements-v1.json` 和四份 ZIP 的成员大小与 SHA-256。将签名后的 APK、ZIP、`version.json` 和 `SHA256SUMS.txt` 放在同一版本的 Release。版本清单用 `versionName`、`versionCode` 和 `sha256` 记录 APK 清单版本与文件散列。
 
@@ -57,7 +57,7 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 ### 诊断回归
 
-1. 打开「高级 → 诊断与自检」。开始一次自检，在准备词库时取消，确认返回诊断后没有新报告。再用同一手机和安装包连续跑三次，核对 `corpus_sha256`、`profile_sha256`、30 条样本的首选及排名。用三次 P50 的极差除以中位数，记录是否在 10% 以内。
+1. 打开「高级 → 诊断与自检」。开始一次自检，在准备词库时取消，确认返回诊断后没有新报告。再用同一手机和安装包连续跑三次，核对 `corpus_sha256`、`profile_sha256`，以及三组样本的首选及排名。用三次 P50 的极差除以中位数，记录是否在 10% 以内。
 2. 只开启「记录本机输入指标」，在诊断页输入拼音，确认事件里有按键名。再开启「记录试打文本」，用虚拟键盘打「今天天气好」并上屏，检查 `ime_show`、`key`、`compose`、`commit`、`ime_hide`。关闭主开关，确认子开关关掉。重新打开诊断并启用主开关，确认子开关仍处于关闭。
 3. 收起键盘，记下当前 JSONL 的字节数或 SHA-256。打开密码测试框，键入虚构测试值并再次收起。对比目录中的文件名和哈希。关闭记录后，在普通试打框输入 30 秒并重复哈希校验。对比版本时，可用 `adb shell dumpsys gfxinfo local.rime.unified reset` 清除帧计数，再读取 `adb shell dumpsys gfxinfo local.rime.unified framestats` 中的 `InputMethod` 窗口。
 4. 点「导出诊断文件」，核对字段。样本来自随包的拼音、听写文字和公开录音。事件仅保留脱敏指标。部署信息包含耗时、状态和警告数。
@@ -65,7 +65,9 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 6. 覆盖安装后，首次打开设置时保持键盘收起。再打开试打框，测量首次显示以及收起后再次打开的首帧，记录 `keyboard_preinflated` 和 `frame_source`。
 7. 在全拼输入 `shi`，记下紧凑栏的第七项。展开更多候选，依次检查第 1、2、3、2、1、2 页。点选第二页第一项，核对上屏文字与引擎记录的全局序号。再展开、翻页、收起并重新打开，确认返回第 1 页。
 
-`ime-selftest.tsv` 和 `ime-holdout.tsv` 覆盖日常表达、人名地名、术语、简拼、中英混输和长句。每句先预热一次，再取三次耗时的中位数。计时从首个引擎按键到读出前 50 名候选。每组的首句计入命中率，其余样本计算 P50、P90 和总体标准差。候选排名从 1 开始，`null` 表示前 50 名中未找到。
+`ime-selftest.tsv`、`ime-holdout.tsv` 和 `ime-holdout-v2.tsv` 分别包含 30、20 和 40 条样本，覆盖日常表达、人名地名、术语、简拼、中英混输和长句。旧独立集的「重复校验」使用 `chongfujiaoyan`。每句先预热一次，再取三次耗时的中位数。计时从首个引擎按键到读出前 50 名候选。每组的首句计入命中率，其余样本计算 P50、P90 和总体标准差。候选排名从 1 开始，`null` 表示前 50 名中未找到。
+
+在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 
 实打上屏延迟从触发选词计到输入连接返回。新版首帧事件记录 `onStartInput` 到 `onStartInputView`、以及 `onStartInputView` 到首帧提交。已有输入连接的重新显示可能只有第二段。API 29 起在硬件渲染时记录帧提交，其余设备记录绘制前回调。提交回调记录画面进入渲染队列的时刻。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))
 
@@ -83,7 +85,7 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 ### 增强包与录音
 
-1. 在独立测试包上首次启用键盘，确认全拼、小鹤双拼和英文联想可用。跑自检，检查 `primary_suite=holdout`，以及 `voice.audio.status=pack_missing`。
+1. 在独立测试包上首次启用键盘，确认全拼、小鹤双拼和英文联想可用。跑自检，检查 `primary_suite=holdout_v2`，以及 `voice.audio.status=pack_missing`。
 2. 在系统选择器导入一个缺失成员的测试 ZIP。确认显示错误，没有把增强包标为已安装。依次导入语音、翻译、语法 ZIP。翻译验证两个方向。语法模型导入后，用「保存并部署」启用。
 3. 再跑自检，找到 `voice.audio.status=complete`、15 条真人录音及两条对照。加装混说增强包时，用 `voice.audio.mixed_comparison` 对照同一批录音。留存错误数、加载耗时及静音结果。自检直接用 16 kHz 单声道音频回放。 [录音来源与评分口径](res-selftest/voice-audio-v1/NOTICE.md)
 4. 用旧版的同签名 APK 建立独立测试配置，更新到新版。对比升级前后中英文学习库的文件校验值和部署状态。语音模型可在新版重新导入。

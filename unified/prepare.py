@@ -5,6 +5,7 @@ import argparse
 import hashlib
 import json
 from pathlib import Path, PurePosixPath
+import re
 import shutil
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
@@ -120,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10027"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.27"'),
+        ("versionCode = 20261101", "versionCode = 10028"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.28"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -609,7 +610,7 @@ def apply_overlay(source, output):
     shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
     shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
     (app / "assets").mkdir(exist_ok=True)
-    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "voice-v1.tsv"):
+    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "ime-holdout-v2.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
     shutil.copytree(HERE / "res-selftest/voice-audio-v1", app / "assets/voice-audio-v1", dirs_exist_ok=True)
     voice = BRIDGE / "voice"
@@ -1536,6 +1537,29 @@ def install_expanded_profile(path, profile):
     return "wanxiang_english"
 
 
+def install_public_dictionary(assets):
+    source = HERE / "dictionaries"
+    manifest = json.loads((source / "index.json").read_text(encoding="utf-8"))
+    profile = assets / "rime"
+    imports = []
+    for table in manifest["tables"]:
+        name = table["name"]
+        if not re.fullmatch(r"suishen_public_[a-z]+", name):
+            raise ValueError(f"Invalid bundled dictionary name: {name}")
+        filename = f"{name}.dict.yaml"
+        verify(source / filename, table["sha256"])
+        shutil.copyfile(source / filename, profile / "cn_dicts" / filename)
+        imports.append(f"  - cn_dicts/{name}\n")
+    dictionary = profile / "rime_ice.dict.yaml"
+    anchor = "  - cn_dicts/others   # 一些杂项\n"
+    save(dictionary, replace_pinned(dictionary.read_text(encoding="utf-8"), dictionary.name,
+                                    [(anchor, anchor + "".join(imports))]))
+    notices = assets / "licenses/suishen-dictionary"
+    notices.mkdir(parents=True, exist_ok=True)
+    for name in ("SOURCES.md", "index.json", "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt"):
+        shutil.copyfile(source / name, notices / name)
+
+
 def install_flypy(ice, profile):
     with ZipFile(ice) as archive:
         for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
@@ -1586,10 +1610,39 @@ def install_translation(cache, assets, libs):
     return sources
 
 
+def install_mixed_table(source, destination):
+    header = []
+    rows = {}
+    for line in source.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            if rows:
+                raise ValueError("Put mixed-table comments before the entries")
+            header.append(line)
+            continue
+        text, code, weight = line.split("\t")
+        if not text or not re.fullmatch(r"[a-z]+", code) or not re.fullmatch(r"[1-9][0-9]*", weight):
+            raise ValueError(f"Invalid mixed-table entry: {line}")
+        aliases = {code}
+        prefix = re.match(r"[A-Za-z]+(?:[- ][A-Za-z]+)*", text)
+        suffix = re.search(r"[A-Za-z]+$", text)
+        if prefix:
+            letters = re.sub(r"[- ]", "", prefix[0])
+            if code.startswith(letters.lower()):
+                aliases.update(form + code[len(letters):] for form in (letters, letters.upper()))
+        elif suffix and code.endswith(suffix[0].lower()):
+            aliases.add(code[:-len(suffix[0])] + suffix[0].upper())
+        for alias in sorted(aliases):
+            if alias in rows:
+                raise ValueError(f"Duplicate mixed-table code: {alias}")
+            rows[alias] = f"{text}\t{alias}\t{weight}"
+    save(destination, "\n".join([*header, *rows.values()]) + "\n")
+
+
 def write_input_overlays(profile, english, expanded_profile):
     keyboard = HERE / "keyboard"
-    for filename in ("suishen_collocations.dict.yaml", "suishen_mixed.txt", "suishen_input.custom.yaml"):
+    for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
+    install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
 
@@ -1620,6 +1673,7 @@ def write_input_overlays(profile, english, expanded_profile):
   "engine/filters/+":
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
+    - uniquifier
   suishen_mixed:
     dictionary: ""
     user_dict: suishen_mixed
@@ -1695,6 +1749,7 @@ def package_assets(args, output):
     if not args.profile:
         # Reset our generated overlay before assembling a subsequent build in this directory.
         save(profile / "rime_ice.custom.yaml", "patch:\n")
+        install_public_dictionary(assets)
     (profile / GRAMMAR_NAME).unlink(missing_ok=True)
     install_flypy(args.rime_ice, profile)
     write_input_overlays(profile, english, bool(args.profile))

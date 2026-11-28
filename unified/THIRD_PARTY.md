@@ -14,9 +14,9 @@
 | 离线翻译运行时 | [Foxlet Translate v0.5.0 源码及预编译 AAR](https://github.com/yinvoke/foxlet-translate/releases/tag/v0.5.0) · [组件清单](https://github.com/yinvoke/foxlet-translate/tree/v0.5.0) |
 | 简体中文与英文翻译模型 | [Mozilla 模型与 MPL-2.0](https://github.com/mozilla/firefox-translations-models) · [构建用模型清单与 SHA-256](translation-models.json) |
 
-构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本、Foxlet 随 AAR 提供的声明及两条翻译模型的来源。语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。公开构建选用雾凇原版词库和本项目补丁，保持雾凇词库中的来源声明。
+构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本、Foxlet 随 AAR 提供的声明及两条翻译模型的来源。语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。默认构建使用固定版本的雾凇词库，保留其来源声明，并加入清华 THUOCL、万象和 CC-CEDICT 的独立扩展表。扩展表分别按各自条款分发，随包的 `assets/licenses/suishen-dictionary/` 提供来源、处理说明、校验值和许可信息。 [扩展词库声明](dictionaries/SOURCES.md)
 
-用 `prepare.py --profile` 构建的私用扩展表筛选了万象、THUOCL 和 CC-CEDICT 的词条，保留 `assets/rime/cn_dicts/expansion-sources.txt`、对应许可和编码说明。构建用词库底包的 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。 [万象数据](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [THUOCL](https://github.com/thunlp/THUOCL/tree/a30ce79d895d01ab5132a5c74c29703ff7efb4cc) · [CC-CEDICT](https://www.mdbg.net/chinese/dictionary?page=cc-cedict)
+`prepare.py --profile` 支持另行提供经校验的底包，保留包内词表来源和编码说明。底包所用 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。
 
 诊断使用 ASCEND、FLEURS 和 LibriSpeech 的公开录音，附有原始标识、转换方式及使用条款。 [录音声明](res-selftest/voice-audio-v1/NOTICE.md)
 

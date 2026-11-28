@@ -53,6 +53,12 @@ internal object PersonalPhrases {
         if (merged != current) save(context, merged)
         return merged.size - current.size
     }
+
+    @Synchronized fun put(context: Context, previous: Entry?, entry: Entry) {
+        save(context, read(context).filterNot {
+            it == previous || (it.text == entry.text && it.code == entry.code)
+        } + entry)
+    }
 }
 
 internal class PhrasesDialog(private val context: Context, private val style: UiStyle, private val changed: () -> Unit) {
@@ -99,13 +105,13 @@ internal class PhrasesDialog(private val context: Context, private val style: Ui
         dialog.show()
     }
 
-    fun edit(entry: PersonalPhrases.Entry? = null, suggestedText: String = "") {
+    fun edit(entry: PersonalPhrases.Entry? = null, suggestedText: String = "", suggestedCode: String = "") {
         val form = style.column().apply {
             val edge = style.dp(16)
             setPadding(edge, style.dp(4), edge, edge)
         }
         val text = field(t("短语", "Phrase"), entry?.text ?: suggestedText.take(128))
-        val code = field(t("编码，如 dz", "Code, e.g. dz"), entry?.code.orEmpty())
+        val code = field(t("编码，如 qukuaidi", "Code, e.g. qukuaidi"), entry?.code ?: suggestedCode)
         val weight = field(t("权重 1–100", "Weight (1–100)"), (entry?.weight ?: 10).toString()).apply {
             inputType = android.text.InputType.TYPE_CLASS_NUMBER
         }
@@ -121,7 +127,8 @@ internal class PhrasesDialog(private val context: Context, private val style: Ui
             try {
                 val input = "${text.text.toString().trim()}\t${code.text.toString().trim()}\t${weight.text}"
                 val new = PersonalPhrases.parse(input).single()
-                save(PersonalPhrases.read(context).filter { it != entry } + new)
+                PersonalPhrases.put(context, entry, new)
+                saved()
                 dialog.dismiss()
             } catch (error: IllegalArgumentException) {
                 code.error = error.message
@@ -135,6 +142,10 @@ internal class PhrasesDialog(private val context: Context, private val style: Ui
 
     private fun save(entries: List<PersonalPhrases.Entry>) {
         PersonalPhrases.save(context, entries)
+        saved()
+    }
+
+    private fun saved() {
         changed()
         Toast.makeText(context, t("已保存，部署后生效", "Saved. Deploy the dictionary to apply."), Toast.LENGTH_SHORT).show()
     }

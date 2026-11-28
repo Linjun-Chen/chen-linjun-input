@@ -1,0 +1,124 @@
+{
+  "base_distinct_words": 1870655,
+  "inputs": {
+    "cedict.gz": {
+      "sha256": "9cd65ffb82cad0ce6fa014b873ca379d833d24f751c81d5e08b5ececd8716bb5",
+      "source": "https://www.mdbg.net/chinese/dictionary?page=cc-cedict"
+    },
+    "licenses/THUOCL-MIT.txt": {
+      "sha256": "db4b8cca414db4cf487b933d07a0514f77caf44f9f3d392f2bc9d7ba0d511c58",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/LICENSE"
+    },
+    "licenses/Wanxiang-CC-BY-4.0.txt": {
+      "sha256": "9e5f1b3c610b9c2da5c313bf81d577a7d1acec686bdb0384edefa6df0f90cd94",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/LICENSE"
+    },
+    "rime-ice.zip": {
+      "sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
+      "source": "https://github.com/iDvel/rime-ice/tree/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6"
+    },
+    "thuocl/IT.txt": {
+      "sha256": "e8cd42c9f5559735fa3bfb91515cbe051f991efd4a803038a1d5c0da85af3526",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_IT.txt"
+    },
+    "thuocl/caijing.txt": {
+      "sha256": "68e63d2009e59c6f388eeaa789d19b6a681657de3e8e56cc3479b21cd8548542",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_caijing.txt"
+    },
+    "thuocl/car.txt": {
+      "sha256": "58ffd756b89e8574852bc72c254276a1d7fa8821342eb3cbf3be73ca33ab921c",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_car.txt"
+    },
+    "thuocl/chengyu.txt": {
+      "sha256": "c339d5d6e37d4f8ecdcb82f2a02b7fdfc66796f0a5215155f2aff8a77e89a7eb",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_chengyu.txt"
+    },
+    "thuocl/food.txt": {
+      "sha256": "084caa96ad4f976720003e9420097ba7cb5ddbb17f9f8c8f76bc4b8e0cc777fd",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_food.txt"
+    },
+    "thuocl/law.txt": {
+      "sha256": "8ef1a5f41052ac95dedde88b167c5031a43b3e0211bf128b6125736cc76ef7b2",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_law.txt"
+    },
+    "thuocl/lishimingren.txt": {
+      "sha256": "d0e5094016e6db8c55d363dc022f48f7b1753cf6d07e216f63cf522ce8e53605",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_lishimingren.txt"
+    },
+    "thuocl/medical.txt": {
+      "sha256": "a01f39f1677af0b6a620bbc68bf293e8e436f06248b74adb625cd61d9ad7bbcd",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_medical.txt"
+    },
+    "wanxiang-base/jichu.dict.yaml": {
+      "sha256": "03a5b20f5c573471f46076d4a98d518f06e3b21303748c91a70b000e685d5b39",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang/6ab77371f1ba72154e74645965e53a287ce3cb39/dicts/jichu.dict.yaml"
+    },
+    "wanxiang/diming.dict.yaml": {
+      "sha256": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/diming.dict.yaml"
+    },
+    "wanxiang/huaxue.dict.yaml": {
+      "sha256": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/huaxue.dict.yaml"
+    },
+    "wanxiang/mingren.dict.yaml": {
+      "sha256": "e5bc0651d2f16e5d5d675366f074cfc09069985180970764f1411f09dacd9b5f",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/mingren.dict.yaml"
+    },
+    "wanxiang/wuzhong.dict.yaml": {
+      "sha256": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/wuzhong.dict.yaml"
+    },
+    "wanxiang/yaopin.dict.yaml": {
+      "sha256": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yaopin.dict.yaml"
+    },
+    "wanxiang/yiren.dict.yaml": {
+      "sha256": "877d5c7c143de34c3c09cbd044eb9fa90303bb5ede43cb5ddabdbafda2653e75",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yiren.dict.yaml"
+    },
+    "wanxiang/yixue.dict.yaml": {
+      "sha256": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yixue.dict.yaml"
+    }
+  },
+  "new_distinct_words": 80750,
+  "tables": [
+    {
+      "categories": {
+        "automotive": 29,
+        "finance": 142,
+        "food": 226,
+        "historical_names": 1800,
+        "idioms": 46,
+        "law": 157,
+        "medicine": 167,
+        "technology": 64
+      },
+      "name": "suishen_public_thuocl",
+      "sha256": "1caa82077b4497d60787eb619c522b3b66af4ca4898a00746feed2db37fb8e6b"
+    },
+    {
+      "categories": {
+        "idioms": 120,
+        "words_and_phrases": 10569
+      },
+      "name": "suishen_public_cedict",
+      "sha256": "55f8fad5119162cc1703ea2195f6f582cf263ee5cc3cb4626fd431ba43b796eb"
+    },
+    {
+      "categories": {
+        "chemistry": 7500,
+        "medicine": 8000,
+        "medicines": 6000,
+        "performers": 6498,
+        "places": 22000,
+        "public_figures": 8932,
+        "species": 8500
+      },
+      "name": "suishen_public_wanxiang",
+      "sha256": "39fd1c4b8153683a3f2379fc892fdd7d74da1ea853f5f0b2019755eb79d66c74"
+    }
+  ],
+  "version": "2026-11-28"
+}

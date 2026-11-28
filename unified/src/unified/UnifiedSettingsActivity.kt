@@ -1000,11 +1000,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     private fun phraseSettings() {
         AlertDialog.Builder(this).setTitle(t("自定义短语", "Custom phrases"))
-            .setItems(arrayOf(t("搜索、编辑与权重排序", "Search, edit and sort by weight"), t("导入 TSV", "Import TSV"), t("导出 TSV", "Export TSV"))) { _, index ->
+            .setItems(arrayOf(t("添加短语", "Add a phrase"), t("搜索和编辑", "Search and edit"),
+                t("导入 TSV", "Import TSV"), t("导出 TSV", "Export TSV"))) { _, index ->
                 when (index) {
-                    0 -> phrases().open()
-                    1 -> phraseImport.launch(arrayOf("text/*", "application/octet-stream"))
-                    2 -> phraseExport.launch("随身输入-自定义短语.tsv")
+                    0 -> phrases().edit()
+                    1 -> phrases().open()
+                    2 -> phraseImport.launch(arrayOf("text/*", "application/octet-stream"))
+                    3 -> phraseExport.launch("随身输入-自定义短语.tsv")
                 }
             }.setNegativeButton(t("关闭", "Close"), null).show()
     }

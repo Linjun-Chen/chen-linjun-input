@@ -48,6 +48,10 @@ class DiagnosticsActivity : LocalizedActivity() {
     private lateinit var textSwitch: Switch
     private var refreshingSwitches = false
 
+    private val selfTest = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+        if (result.resultCode == RESULT_OK) showMissedPhrases()
+    }
+
     private val exportDocument = registerForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
         if (uri == null) return@registerForActivityResult
         lifecycleScope.launch {
@@ -71,14 +75,15 @@ class DiagnosticsActivity : LocalizedActivity() {
         body.requestFocus()
         style.add(body, style.label(t("诊断与自检", "Diagnostics and self-test"), 26, style.ink, true), 0)
 
-        val replay = style.card(body, t("回放 30 句", "Replay 30 fixed sentences"))
+        val replay = style.card(body, t("拼音与语音自检", "Pinyin and dictation self-test"))
         metrics = note(replay, t("正在读取结果…", "Loading results…"))
         button(replay, t("跑一次自检", "Run self-test"), primary = true) {
-            startActivity(Intent(this, ImeSelfTestActivity::class.java).apply {
+            selfTest.launch(Intent(this, ImeSelfTestActivity::class.java).apply {
                 putExtra("config_stale", InputOptions.dirty(this@DiagnosticsActivity))
                 InputOptions.grammarDeployed()?.let { putExtra("grammar_enabled", it) }
             })
         }
+        button(replay, t("从上次自检失败项添加短语", "Add a phrase from the last self-test")) { showMissedPhrases() }
 
         val live = style.card(body, t("键盘记录", "Keyboard logs"))
         captureSwitch = toggle(live, t("记录本机输入指标", "Log input metrics on this device")) { checked ->
@@ -113,6 +118,44 @@ class DiagnosticsActivity : LocalizedActivity() {
     override fun onResume() {
         super.onResume()
         refresh()
+    }
+
+    private fun showMissedPhrases() {
+        lifecycleScope.launch {
+            val previous = withContext(Dispatchers.IO) {
+                runCatching { DiagnosticFiles(this@DiagnosticsActivity).latestReport() }
+            }
+            if (previous.isFailure) {
+                android.widget.Toast.makeText(this@DiagnosticsActivity,
+                    t("无法读取上次结果", "Could not read previous results"), android.widget.Toast.LENGTH_SHORT).show()
+                return@launch
+            }
+            val report = previous.getOrNull()
+            val misses = report?.let {
+                listOfNotNull(it.optJSONObject("holdout_v2"), it.optJSONObject("holdout"), it)
+                    .flatMap { suite ->
+                        val rows = suite.optJSONArray("failures") ?: JSONArray()
+                        (0 until rows.length()).mapNotNull { index ->
+                            rows.optJSONObject(index)?.let { row ->
+                                row.optString("expect") to row.optString("input")
+                            }?.takeIf { (phrase, code) -> phrase.isNotBlank() && code.isNotBlank() }
+                        }
+                    }.distinct()
+            }.orEmpty()
+            val dialog = AlertDialog.Builder(this@DiagnosticsActivity)
+                .setTitle(t("从自检添加短语", "Add a phrase from the self-test"))
+                .setNegativeButton(t("关闭", "Close"), null)
+            if (misses.isEmpty()) {
+                dialog.setMessage(if (report == null) t("先跑一次自检。", "Run a self-test first.")
+                    else t("上次自检的所有词句均为首选。", "All phrases ranked first in the last self-test."))
+            } else {
+                dialog.setItems(misses.map { (phrase, code) -> "$phrase · $code" }.toTypedArray()) { _, index ->
+                    val (phrase, code) = misses[index]
+                    PhrasesDialog(this@DiagnosticsActivity, style, ::refresh).edit(suggestedText = phrase, suggestedCode = code)
+                }
+            }
+            dialog.show()
+        }
     }
 
     private fun practiceField(secret: Boolean): EditText = object : EditText(this) {
@@ -299,7 +342,7 @@ class ImeSelfTestActivity : LocalizedActivity() {
         val style = UiStyle(this)
         val body = style.activityPage(this)
         body.keepScreenOn = true
-        style.add(body, style.label(t("50 句自检", "50-sentence self-test"), 26, style.ink, true), 0)
+        style.add(body, style.label(t("${ImeSelfTest.TOTAL_CASES} 条拼音自检", "${ImeSelfTest.TOTAL_CASES} Pinyin test cases"), 26, style.ink, true), 0)
         val card = style.card(body, "")
         val result = style.label(t("准备词库", "Preparing dictionary"), 16, style.ink, false).apply {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
@@ -357,16 +400,27 @@ class ImeSelfTestActivity : LocalizedActivity() {
                 }
                 result.text = replaySummary(this@ImeSelfTestActivity, output.report) + "\n" +
                     t("已保存 ${output.name}", "Saved ${output.name}")
-                val suites = listOf(t("独立样本", "Holdout samples") to output.report.getJSONObject("holdout"), t("固定回归样本", "Fixed regression samples") to output.report)
-                for ((name, suite) in suites) {
-                    val misses = suite.getJSONArray("failures")
-                    if (misses.length() == 0) continue
-                    style.add(card, style.label(name, 16, style.ink, true), 14)
-                    for (i in 0 until misses.length()) {
-                        val item = misses.getJSONObject(i)
-                        val rank = if (item.isNull("rank")) t("前 50 个候选未出现", "Outside the top 50 candidates") else t("排第 ${item.getInt("rank")} 位", "Ranked ${item.getInt("rank")}")
-                        style.add(card, style.label("${item.getString("expect")} · $rank", 15, style.ink, true), 12)
-                        style.add(card, style.label(t("首选 ${item.getString("got").ifEmpty { "空" }}", "First candidate: ${item.getString("got").ifEmpty { "empty" }}"), 14, style.muted, false), 3)
+                val suites = listOf(
+                    t("新版独立样本", "New holdout samples") to output.report.getJSONObject("holdout_v2"),
+                    t("原版独立样本", "Original holdout samples") to output.report.getJSONObject("holdout"),
+                    t("固定回归样本", "Fixed regression samples") to output.report,
+                )
+                val missedSuites = suites.filter { (_, suite) -> suite.getJSONArray("failures").length() > 0 }
+                if (missedSuites.isNotEmpty()) {
+                    style.add(body, style.button(t("从失败项添加短语", "Add a phrase from missed cases"), false) {
+                        setResult(RESULT_OK)
+                        finish()
+                    }, 8)
+                    val details = style.card(body, t("候选详情", "Candidate details"))
+                    for ((name, suite) in missedSuites) {
+                        val misses = suite.getJSONArray("failures")
+                        style.add(details, style.label(name, 16, style.ink, true), 14)
+                        for (i in 0 until misses.length()) {
+                            val item = misses.getJSONObject(i)
+                            val rank = if (item.isNull("rank")) t("前 50 个候选未出现", "Outside the top 50 candidates") else t("排第 ${item.getInt("rank")} 位", "Ranked ${item.getInt("rank")}")
+                            style.add(details, style.label("${item.getString("expect")} · $rank", 15, style.ink, true), 12)
+                            style.add(details, style.label(t("首选 ${item.getString("got").ifEmpty { "空" }}", "First candidate: ${item.getString("got").ifEmpty { "empty" }}"), 14, style.muted, false), 3)
+                        }
                     }
                 }
             } catch (cancel: CancellationException) {
@@ -422,10 +476,13 @@ private fun replaySummary(context: android.content.Context, report: JSONObject):
         t("旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms", "Previous engine replay P90 ${report.getDouble("p90_ms").roundToInt()} ms")
     }
     return buildString {
-        report.optJSONObject("holdout")?.let {
-            val accuracy = (it.getDouble("first_candidate_hit") * 100).roundToInt()
-            append(t("独立样本 ${it.getInt("first_candidate_count")}/${it.getInt("cases")} 首选 · $accuracy%", "Holdout ${it.getInt("first_candidate_count")}/${it.getInt("cases")} top picks · $accuracy%"))
-            append(t(" · ${it.getInt("top_seven_count")}/${it.getInt("cases")} 进前七\n", " · ${it.getInt("top_seven_count")}/${it.getInt("cases")} in top 7\n"))
+        for ((key, title) in listOf("holdout_v2" to t("新版独立样本", "New holdout"), "holdout" to t("原版独立样本", "Original holdout"))) {
+            val suite = report.optJSONObject(key) ?: continue
+            val accuracy = (suite.getDouble("first_candidate_hit") * 100).roundToInt()
+            val cases = suite.getInt("cases")
+            val hits = suite.getInt("first_candidate_count")
+            val page = suite.getInt("top_seven_count")
+            append(t("$title $hits/$cases 首选 · $accuracy% · $page/$cases 进前七\n", "$title $hits/$cases top picks · $accuracy% · $page/$cases in top 7\n"))
         }
         append(t("固定回归 ${report.getInt("first_candidate_count")}/${report.getInt("cases")} 首选 · $percent%\n", "Fixed regression ${report.getInt("first_candidate_count")}/${report.getInt("cases")} top picks · $percent%\n"))
         if (report.has("p95_ms")) {

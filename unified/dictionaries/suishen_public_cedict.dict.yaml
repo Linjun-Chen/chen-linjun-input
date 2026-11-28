@@ -1,0 +1,10700 @@
+# Rime dictionary
+# CC-CEDICT contributors and MDBG, CC BY-SA 4.0. Adapted from CC-CEDICT.
+# Details: licenses/suishen-dictionary/SOURCES.md
+---
+name: suishen_public_cedict
+version: "2026-11-28"
+sort: by_weight
+columns: [text, code, weight]
+...
+# category: idioms
+一夕数惊	yi xi shu jing	1
+一粒老鼠屎坏了一锅粥	yi li lao shu shi huai le yi guo zhou	1
+一颗老鼠屎坏了一锅汤	yi ke lao shu shi huai le yi guo tang	1
+一马勺坏一锅	yi ma shao huai yi guo	1
+不为左右袒	bu wei zuo you tan	1
+不到火候不揭锅	bu dao huo hou bu jie guo	1
+不怕贼偷就怕贼惦记	bu pa zei tou jiu pa zei dian ji	1
+不是一家人不进一家门	bu shi yi jia ren bu jin yi jia men	1
+不是鱼死就是网破	bu shi yu si jiu shi wang po	1
+不要在一棵树上吊死	bu yao zai yi ke shu shang diao si	1
+丑妻近地家中宝	chou qi jin di jia zhong bao	1
+丑媳妇早晚要见公婆	chou xi fu zao wan yao jian gong po	1
+丢轮扯炮	diu lun che pao	1
+什么风把你吹来的	shen me feng ba ni chui lai de	1
+以示警戒	yi shi jing jie	1
+伤筋断骨	shang jin duan gu	1
+光脚的不怕穿鞋的	guang jiao de bu pa chuan xie de	1
+别人牵驴你拔橛子	bie ren qian lv ni ba jue zi	1
+包在我身上	bao zai wo shen shang	1
+包子有肉不在褶上	bao zi you rou bu zai zhe shang	1
+医之好治不病以为功	yi zhi hao zhi bu bing yi wei gong	1
+半瓶水响叮当	ban ping shui xiang ding dang	1
+厥功至伟	jue gong zhi wei	1
+又想当婊子又想立牌坊	you xiang dang biao zi you xiang li pai fang	1
+反脸无情	fan lian wu qing	1
+发奋图强	fa fen tu qiang	1
+吃别人嚼过的馍不香	chi bie ren jiao guo de mo bu xiang	1
+吃屎都赶不上热乎的	chi shi dou gan bu shang re hu de	1
+吃水不忘掘井人	chi shui bu wang jue jing ren	1
+吃熊心豹子胆	chi xiong xin bao zi dan	1
+吃饭皇帝大	chi fan huang di da	1
+命归黄泉	ming gui huang quan	1
+咬人的狗不露齿	yao ren de gou bu lou chi	1
+天上下刀子	tian shang xia dao zi	1
+天下没有不散的筵席	tian xia mei you bu san de yan xi	1
+天机不可泄漏	tian ji bu ke xie lou	1
+女生外向	nv sheng wai xiang	1
+好酒沉瓮底	hao jiu chen weng di	1
+如蛆附骨	ru qu fu gu	1
+妇姑勃溪	fu gu bo xi	1
+孤独于世	gu du yu shi	1
+小洞不补大洞吃苦	xiao dong bu bu da dong chi ku	1
+屋漏更遭连夜雨	wu lou geng zao lian ye yu	1
+山陬海澨	shan zou hai shi	1
+崽卖爷田不心疼	zai mai ye tian bu xin teng	1
+当家作主	dang jia zuo zhu	1
+惊心胆颤	jing xin dan chan	1
+扒屋牵牛	ba wu qian niu	1
+扳龙附凤	ban long fu feng	1
+承上起下	cheng shang qi xia	1
+拉不出屎来怨茅房	la bu chu shi lai yuan mao fang	1
+拔根汗毛比腰粗	ba gen han mao bi yao cu	1
+拙于言词	zhuo yu yan ci	1
+拾遗补缺	shi yi bu que	1
+指着和尚骂秃子	zhi zhe he shang ma tu zi	1
+捡到篮里就是菜	jian dao lan li jiu shi cai	1
+授之以鱼不如授之以渔	shou zhi yi yu bu ru shou zhi yi yu	1
+搬口	ban kou	1
+搬楦头	ban xuan tou	1
+放着明白装糊涂	fang zhe ming bai zhuang hu tu	1
+救场如救火	jiu chang ru jiu huo	1
+新愁旧恨	xin chou jiu hen	1
+新瓶旧酒	xin ping jiu jiu	1
+无精打彩	wu jing da cai	1
+有所得必有所失	you suo de bi you suo shi	1
+杀君马者道旁儿	sha jun ma zhe dao pang er	1
+柿子挑软的捏	shi zi tiao ruan de nie	1
+残年短景	can nian duan jing	1
+民变峰起	min bian feng qi	1
+水浅养不住大鱼	shui qian yang bu zhu da yu	1
+泄漏天机	xie lou tian ji	1
+活人让尿憋死	huo ren rang niao bie si	1
+济危扶困	ji wei fu kun	1
+涤砚	di yan	1
+漏脯充饥	lou fu chong ji	1
+燕子衔泥垒大窝	yan zi xian ni lei da wo	1
+玉珉	yu min	1
+疏谋少略	shu mou shao lve	1
+矬子里拔将军	cuo zi li ba jiang jun	1
+砍头不过风吹帽	kan tou bu guo feng chui mao	1
+秋后算帐	qiu hou suan zhang	1
+积阴德必有阳报	ji yin de bi you yang bao	1
+穷家薄业	qiong jia bo ye	1
+穷思苦想	qiong si ku xiang	1
+粗鲁不文	cu lu bu wen	1
+羹藜含糗	geng li han qiu	1
+翘居群首	qiao ju qun shou	1
+翻手为云覆手变雨	fan shou wei yun fu shou bian yu	1
+翻老皇历	fan lao huang li	1
+老天爷饿不死瞎家雀	lao tian ye e bu si xia jia que	1
+肉烂在锅里	rou lan zai guo li	1
+背着抱着一般重	bei zhe bao zhe yi ban zhong	1
+舍不得孩子套不住狼	she bu de hai zi tao bu zhu lang	1
+良心喂狗	liang xin wei gou	1
+花钱受气	hua qian shou qi	1
+药石无灵	yao shi wu ling	1
+蓬门筚户	peng men bi hu	1
+虎踞龙蟠	hu ju long pan	1
+蚂蚱也是肉	ma zha ye shi rou	1
+蚊子再小也是肉	wen zi zai xiao ye shi rou	1
+蜡烛两头烧	la zhu liang tou shao	1
+说你胖你就喘	shuo ni pang ni jiu chuan	1
+过了这个村就没这个店	guo le zhe ge cun jiu mei zhe ge dian	1
+远来的和尚会念经	yuan lai de he shang hui nian jing	1
+连拖带拉	lian tuo dai la	1
+金窝银窝不如自己的狗窝	jin wo yin wo bu ru zi ji de gou wo	1
+问客杀鸡	wen ke sha ji	1
+闻风先遁	wen feng xian dun	1
+随风倒柳	sui feng dao liu	1
+隔三差五	ge san cha wu	1
+青天霹雳	qing tian pi li	1
+颜厚有忸怩	yan hou you niu ni	1
+风雨晦冥	feng yu hui ming	1
+饱餐战饭	bao can zhan fan	1
+饿莩载道	e piao zai dao	1
+饿莩遍野	e piao bian ye	1
+骑脖子拉屎	qi bo zi la shi	1
+鬼由心生	gui you xin sheng	1
+麟角凤觜	lin jiao feng zui	1
+龟笑鳖无尾	gui xiao bie wu wei	1
+# category: words_and_phrases
+㐖毒	xie du	1
+㤽㤽	chou chou	1
+㧑挹	hui yi	1
+䲠鱼	chun yu	1
+一二九运动	yi er jiu yun dong	1
+一二八事变	yi er ba shi bian	1
+一价	yi jia	1
+一击入洞	yi ji ru dong	1
+一分熟	yi fen shu	1
+一分钱两分货	yi fen qian liang fen huo	1
+一反往常	yi fan wang chang	1
+一团乱糟	yi tuan luan zao	1
+一大通	yi da tong	1
+一字巾	yi zi jin	1
+一字纵队	yi zi zong dui	1
+一抿子	yi min zi	1
+一斑	yi ban	1
+一无所动	yi wu suo dong	1
+一次总付	yi ci zong fu	1
+一窥端倪	yi kui duan ni	1
+一递一个	yi di yi ge	1
+一递一声	yi di yi sheng	1
+一黑早	yi hei zao	1
+丁冬	ding dong	1
+丁卯战争	ding mao zhan zheng	1
+丁卯胡乱	ding mao hu luan	1
+丁夫	ding fu	1
+丁格犬	ding ge quan	1
+丁糖	ding tang	1
+丁艰	ding jian	1
+丁鲷	ding diao	1
+七声	qi sheng	1
+七方	qi fang	1
+七日热	qi ri re	1
+七旬	qi xun	1
+七魄	qi po	1
+万人冢	wan ren zhong	1
+万头钻动	wan tou zuan dong	1
+万福玛丽亚	wan fu ma li ya	1
+万豪	wan hao	1
+三七开定论	san qi kai ding lun	1
+三仇	san chou	1
+三元音	san yuan yin	1
+三反运动	san fan yun dong	1
+三斑	san ban	1
+三无企业	san wu qi ye	1
+三曹	san cao	1
+三权鼎立	san quan ding li	1
+三柱门	san zhu men	1
+三洋	san yang	1
+三用电表	san yong dian biao	1
+三田	san tian	1
+三相点	san xiang dian	1
+三秒胶	san miao jiao	1
+三联式发票	san lian shi fa piao	1
+三趾啄木鸟	san zhi zhuo mu niao	1
+三趾鸦雀	san zhi ya que	1
+三退	san tui	1
+三音	san yin	1
+三音度	san yin du	1
+三魂	san hun	1
+上佳	shang jia	1
+上农	shang nong	1
+上夜	shang ye	1
+上方宝剑	shang fang bao jian	1
+上杆	shang gan	1
+上档键	shang dang jian	1
+上海白菜	shang hai bai cai	1
+上海证券交易所综合股价指数	shang hai zheng quan jiao yi suo zong he gu jia zhi shu	1
+上田	shang tian	1
+上第	shang di	1
+上菜秀	shang cai xiu	1
+上贡	shang gong	1
+上门客	shang men ke	1
+上颚正门齿	shang e zheng men chi	1
+下三滥	xia san lan	1
+下乳	xia ru	1
+下修	xia xiu	1
+下工夫	xia gong fu	1
+下槛	xia kan	1
+下浣	xia huan	1
+下画线	xia hua xian	1
+下视	xia shi	1
+下蹲翻	xia dun fan	1
+下锚	xia mao	1
+下颏	xia ke	1
+下颔	xia han	1
+下驮	xia tuo	1
+下齿	xia chi	1
+不为酒困	bu wei jiu kun	1
+不亚	bu ya	1
+不伦	bu lun	1
+不便险	bu bian xian	1
+不做声	bu zuo sheng	1
+不分系	bu fen xi	1
+不列颠战役	bu lie dian zhan yi	1
+不匮	bu kui	1
+不咋地	bu za de	1
+不惟	bu wei	1
+不拉叽	bu la ji	1
+不月	bu yue	1
+不材	bu cai	1
+不来梅港	bu lai mei gang	1
+不沾锅	bu zhan guo	1
+不绝于途	bu jue yu tu	1
+不莱梅	bu lai mei	1
+不谙世故	bu an shi gu	1
+不谙水性	bu an shui xing	1
+不象话	bu xiang hua	1
+不速	bu su	1
+不题	bu ti	1
+与世永别	yu shi yong bie	1
+丑国	chou guo	1
+丑怪	chou guai	1
+专案经理	zhuan an jing li	1
+专题报导	zhuan ti bao dao	1
+且休	qie xiu	1
+世务	shi wu	1
+世卫	shi wei	1
+世母	shi mu	1
+世涛	shi tao	1
+世职	shi zhi	1
+世胄	shi zhou	1
+世袭之争	shi xi zhi zheng	1
+世足	shi zu	1
+世银	shi yin	1
+丘县	qiu xian	1
+丙子战争	bing zi zhan zheng	1
+丙子胡乱	bing zi hu luan	1
+丙糖	bing tang	1
+丙醚	bing mi	1
+业满	ye man	1
+业配	ye pei	1
+业配文	ye pei wen	1
+业龙	ye long	1
+东丽	dong li	1
+东亚石䳭	dong ya shi ji	1
+东仓鸮	dong cang xiao	1
+东加	dong jia	1
+东协	dong xie	1
+东南亚国协	dong nan ya guo xie	1
+东太平洋海隆	dong tai ping yang hai long	1
+东密	dong mi	1
+东归	dong gui	1
+东方叽咋柳莺	dong fang ji za liu ying	1
+东方大苇莺	dong fang da wei ying	1
+东方寿带	dong fang shou dai	1
+东方斑䳭	dong fang ban ji	1
+东方狍	dong fang pao	1
+东方鸻	dong fang heng	1
+东洋界	dong yang jie	1
+东洋话	dong yang hua	1
+东躲西闪	dong duo xi shan	1
+丝丝小雨	si si xiao yu	1
+丝囊	si nang	1
+丝状病毒	si zhuang bing du	1
+丝绦	si tao	1
+丢份子	diu fen zi	1
+丢命	diu ming	1
+丢魂	diu hun	1
+两宋	liang song	1
+两手策略	liang shou ce lve	1
+两眼一摸黑	liang yan yi mo hei	1
+两面刃	liang mian ren	1
+两颊生津	liang jia sheng jin	1
+两𩠌饭	liang song fan	1
+严岛	yan dao	1
+严辞	yan ci	1
+严重急性呼吸系统综合症	yan zhong ji xing hu xi xi tong zong he zheng	1
+丧亲	sang qin	1
+丧尽	sang jin	1
+丧梆	sang bang	1
+丧棒	sang bang	1
+丧荒	sang huang	1
+个体经济学	ge ti jing ji xue	1
+个护	ge hu	1
+个贷	ge dai	1
+个资	ge zi	1
+丫鬟	ya huan	1
+中乐透	zhong le tou	1
+中亚鸽	zhong ya ge	1
+中介资料	zhong jie zi liao	1
+中元普渡	zhong yuan pu du	1
+中华仙鹟	zhong hua xian weng	1
+中华短翅莺	zhong hua duan chi ying	1
+中卷	zhong juan	1
+中向性格	zhong xiang xing ge	1
+中国保险监督管理委员会	zhong guo bao xian jian du guan li wei yuan hui	1
+中国共产党中央委员会宣传部	zhong guo gong chan dang zhong yang wei yuan hui xuan chuan bu	1
+中国商用飞机	zhong guo shang yong fei ji	1
+中国国家原子能机构	zhong guo guo jia yuan zi neng ji gou	1
+中国国家航天局	zhong guo guo jia hang tian ju	1
+中国国际贸易促进委员会	zhong guo guo ji mao yi cu jin wei yuan hui	1
+中国地球物理学会	zhong guo di qiu wu li xue hui	1
+中国教育和科研计算机网	zhong guo jiao yu he ke yan ji suan ji wang	1
+中国白眉朱雀	zhong guo bai mei zhu que	1
+中国石油和化学工业协会	zhong guo shi you he hua xue gong ye xie hui	1
+中国石油天然气集团公司	zhong guo shi you tian ran qi ji tuan gong si	1
+中国精密机械进出口公司	zhong guo jing mi ji xie jin chu kou gong si	1
+中国钹	zhong guo bo	1
+中国银行业监督管理委员会	zhong guo yin hang ye jian du guan li wei yuan hui	1
+中国鸟类学会	zhong guo niao lei xue hui	1
+中声	zhong sheng	1
+中央分车带	zhong yang fen che dai	1
+中女	zhong nv	1
+中子射线摄影	zhong zi she xian she ying	1
+中尼	zhong ni	1
+中岛	zhong dao	1
+中川	zhong chuan	1
+中帮	zhong bang	1
+中径	zhong jing	1
+中时	zhong shi	1
+中港	zhong gang	1
+中焙	zhong bei	1
+中继资料	zhong ji zi liao	1
+中脊	zhong ji	1
+中航技进出口有限责任公司	zhong hang ji jin chu kou you xian ze ren gong si	1
+中菲	zhong fei	1
+中西合并	zhong xi he bing	1
+中贼鸥	zhong zei ou	1
+中辣	zhong la	1
+中途之家	zhong tu zhi jia	1
+中野	zhong ye	1
+中间音	zhong jian yin	1
+中青	zhong qing	1
+丰林县	feng lin xian	1
+丰水	feng shui	1
+串串猫	chuan chuan mao	1
+串乡	chuan xiang	1
+临写	lin xie	1
+临演	lin yan	1
+临蓐	lin ru	1
+临魁	lin kui	1
+丸山	wan shan	1
+丹彩	dan cai	1
+丹沙	dan sha	1
+丹衷	dan zhong	1
+丹魄	dan po	1
+为毛	wei mao	1
+主委	zhu wei	1
+主嫌	zhu xian	1
+主序带	zhu xu dai	1
+主族	zhu zu	1
+主材	zhu cai	1
+主环	zhu huan	1
+主计	zhu ji	1
+丽䴓	li shi	1
+丽实	li shi	1
+丽星噪鹛	li xing zao mei	1
+丽致	li zhi	1
+丽色奇鹛	li se qi mei	1
+丽词	li ci	1
+丽语	li yu	1
+丽辞	li ci	1
+丽魄	li po	1
+举用	ju yong	1
+举铁	ju tie	1
+举隅法	ju yu fa	1
+乃们	nai men	1
+久保	jiu bao	1
+久慕	jiu mu	1
+久阔	jiu kuo	1
+义交	yi jiao	1
+义人	yi ren	1
+义大利	yi da li	1
+义大利语	yi da li yu	1
+义大利面	yi da li mian	1
+义式	yi shi	1
+义怒	yi nu	1
+义警	yi jing	1
+义译	yi yi	1
+乌兹别克族	wu zi bie ke zu	1
+乌加利	wu jia li	1
+乌审	wu shen	1
+乌尔根奇	wu er gen qi	1
+乌气	wu qi	1
+乌涂	wu tu	1
+乌漆墨黑	wu qi mo hei	1
+乌灰银鸥	wu hui yin ou	1
+乌灰鹞	wu hui yao	1
+乌翠区	wu cui qu	1
+乌蓝	wu lan	1
+乌讷楚	wu ne chu	1
+乌语	wu yu	1
+乌雕鸮	wu diao xiao	1
+乌鲳	wu chang	1
+乌鹟	wu weng	1
+乍青乍白	zha qing zha bai	1
+乏人照顾	fa ren zhao gu	1
+乐东	le dong	1
+乐之	le zhi	1
+乐歪	le wai	1
+乐经	yue jing	1
+乐色	le se	1
+乐蒂	le di	1
+乐蜀	le shu	1
+乐颠了馅	le dian le xian	1
+乐龄	le ling	1
+乔希	qiao xi	1
+乖忤	guai wu	1
+乖迕	guai wu	1
+乖顺	guai shun	1
+乘搭	cheng da	1
+乘法逆	cheng fa ni	1
+乘组	cheng zu	1
+乙太网路	yi tai wang lu	1
+乙流	yi liu	1
+乙游	yi you	1
+乙种	yi zhong	1
+九价	jiu jia	1
+九巴	jiu ba	1
+九渊	jiu yuan	1
+九窍	jiu qiao	1
+九野	jiu ye	1
+乞伏	qi fu	1
+乞休	qi xiu	1
+乞恕	qi shu	1
+也好不了多少	ye hao bu liao duo shao	1
+也好不到哪里去	ye hao bu dao na li qu	1
+乡医	xiang yi	1
+乡戚	xiang qi	1
+乡贯	xiang guan	1
+乡郊	xiang jiao	1
+书写不能症	shu xie bu neng zheng	1
+书挡	shu dang	1
+书板	shu ban	1
+书立	shu li	1
+书箧	shu qie	1
+书约	shu yue	1
+书肺	shu fei	1
+书腰	shu yao	1
+书角	shu jiao	1
+书迹	shu ji	1
+书题	shu ti	1
+书风	shu feng	1
+乩童	ji tong	1
+买帐	mai zhang	1
+乱抓	luan zhua	1
+乱视	luan shi	1
+乳哺	ru bu	1
+乳房摄影	ru fang she ying	1
+乳浆	ru jiang	1
+乳草	ru cao	1
+乳部	ru bu	1
+乳酪饼	ru lao bing	1
+乶下	fu xia	1
+了债	liao zhai	1
+了去了	le qu le	1
+了知	liao zhi	1
+争取时效	zheng qu shi xiao	1
+事体	shi ti	1
+事到今日	shi dao jin ri	1
+事势	shi shi	1
+事奉	shi feng	1
+事工	shi gong	1
+事机	shi ji	1
+事界	shi jie	1
+事证	shi zheng	1
+二侧	er ce	1
+二便	er bian	1
+二屄	er bi	1
+二斑百灵	er ban bai ling	1
+二毛子	er mao zi	1
+二汤	er tang	1
+二甲基砷酸	er jia ji shen suan	1
+二硫基丙磺酸钠	er liu ji bing huang suan na	1
+二硫基琥珀酸钠	er liu ji hu po suan na	1
+二简	er jian	1
+二糖	er tang	1
+二级头呼吸器	er ji tou hu xi qi	1
+二联式发票	er lian shi fa piao	1
+二轮片	er lun pian	1
+二重下标	er chong xia biao	1
+于归	yu gui	1
+于归之喜	yu gui zhi xi	1
+于焉	yu yan	1
+亏格	kui ge	1
+云华	yun hua	1
+云南柳莺	yun nan liu ying	1
+云南白斑尾柳莺	yun nan bai ban wei liu ying	1
+云沙	yun sha	1
+云液	yun ye	1
+云珠	yun zhu	1
+云石斑鸭	yun shi ban ya	1
+云雾径迹	yun wu jing ji	1
+云霭	yun ai	1
+互关	hu guan	1
+互异	hu yi	1
+互扔	hu reng	1
+互连	hu lian	1
+五凉	wu liang	1
+五台市	wu tai shi	1
+五叶松	wu ye song	1
+五形	wu xing	1
+五打一	wu da yi	1
+五浊	wu zhuo	1
+五瘟	wu wen	1
+五胡	wu hu	1
+五辛素	wu xin su	1
+五通	wu tong	1
+五鬼	wu gui	1
+井井	jing jing	1
+亚们	ya men	1
+亚伯氏症	ya bo shi zheng	1
+亚兰	ya lan	1
+亚历山大鹦鹉	ya li shan da ying wu	1
+亚哈	ya ha	1
+亚圣	ya sheng	1
+亚塞拜然	ya sai bai ran	1
+亚庇	ya bi	1
+亚当斯敦	ya dang si dun	1
+亚所	ya suo	1
+亚拉伯	ya la bo	1
+亚撒	ya sa	1
+亚洲梨	ya zhou li	1
+亚洲漠地林莺	ya zhou mo di lin ying	1
+亚洲短趾百灵	ya zhou duan zhi bai ling	1
+亚答子	ya da zi	1
+亚纯	ya chun	1
+亚超	ya chao	1
+亚金	ya jin	1
+亡国虏	wang guo lu	1
+亢直	kang zhi	1
+交安	jiao an	1
+交帐	jiao zhang	1
+交睫	jiao jie	1
+交通立体化	jiao tong li ti hua	1
+交通警卫	jiao tong jing wei	1
+交驰	jiao chi	1
+交骨	jiao gu	1
+产制	chan zhi	1
+产线	chan xian	1
+产露	chan lu	1
+亨丁顿舞蹈症	heng ding dun wu dao zheng	1
+亨廷顿舞蹈症	heng ting dun wu dao zheng	1
+亨祚	heng zuo	1
+享名	xiang ming	1
+亭阁	ting ge	1
+亮彩	liang cai	1
+亮星	liang xing	1
+亮菌	liang jun	1
+亮蓝	liang lan	1
+亮饰	liang shi	1
+亲旧	qin jiu	1
+亲睦邻邦	qin mu lin bang	1
+亵昵	xie ni	1
+亵服	xie fu	1
+亹亹	wei wei	1
+人为土	ren wei tu	1
+人从众𠈌	ren cong zhong yu	1
+人力接龙	ren li jie long	1
+人势	ren shi	1
+人头熟	ren tou shu	1
+人孔	ren kong	1
+人字洞	ren zi dong	1
+人工吹气	ren gong chui qi	1
+人师	ren shi	1
+人憎狗厌	ren zeng gou yan	1
+人效	ren xiao	1
+人智学	ren zhi xue	1
+人父	ren fu	1
+人球	ren qiu	1
+人畜共患症	ren chu gong huan zheng	1
+人盾	ren dun	1
+人群管理特别用途车	ren qun guan li te bie yong tu che	1
+人资	ren zi	1
+人造牛油	ren zao niu you	1
+人链	ren lian	1
+人龙	ren long	1
+什么好说	shen me hao shuo	1
+什器	shi qi	1
+什菜	shi cai	1
+仁丹	ren dan	1
+仄径	ze jing	1
+仆欧	pu ou	1
+仇富	chou fu	1
+今井	jin jing	1
+今体诗	jin ti shi	1
+今村	jin cun	1
+今次	jin ci	1
+介导	jie dao	1
+从吏	cong li	1
+仓庚	cang geng	1
+仓敷	cang fu	1
+仔姜	zi jiang	1
+他性	ta xing	1
+他者化	ta zhe hua	1
+他者性	ta zhe xing	1
+他迁	ta qian	1
+仗火	zhang huo	1
+仙人掌杆菌	xian ren zhang gan jun	1
+仙股	xian gu	1
+仙贝	xian bei	1
+代书	dai shu	1
+代填	dai tian	1
+代字	dai zi	1
+代字号	dai zi hao	1
+代宗	dai zong	1
+代志	dai zhi	1
+代班	dai ban	1
+代祷	dai dao	1
+代罪	dai zui	1
+代顿	dai dun	1
+令吉	ling ji	1
+令和	ling he	1
+以叙	yi xu	1
+以埃	yi ai	1
+以巴	yi ba	1
+以律	yi lv	1
+以致于	yi zhi yu	1
+仪典	yi dian	1
+仪卫	yi wei	1
+仪节	yi jie	1
+仪队	yi dui	1
+仫佬	mu lao	1
+仰卧式	yang wo shi	1
+仰屋	yang wu	1
+仰韶	yang shao	1
+仲介	zhong jie	1
+价层	jia ceng	1
+价键	jia jian	1
+任事	ren shi	1
+任令	ren ling	1
+任听	ren ting	1
+任安	ren an	1
+任直	ren zhi	1
+仿似	fang si	1
+仿如	fang ru	1
+仿射	fang she	1
+仿讽	fang feng	1
+仿赛	fang sai	1
+企投	qi tou	1
+伄儅	diao dang	1
+伊伦	yi lun	1
+伊党	yi dang	1
+伊凡	yi fan	1
+伊利格瑞	yi li ge rui	1
+伊尼伊德	yi ni yi de	1
+伊州	yi zhou	1
+伊斯兰马巴德	yi si lan ma ba de	1
+伊水	yi shui	1
+伊莉莎白	yi li sha bai	1
+伊面	yi mian	1
+伍奢	wu she	1
+休氏旋木雀	xiu shi xuan mu que	1
+休氏树莺	xiu shi shu ying	1
+休沐	xiu mu	1
+众口皆碑	zhong kou jie bei	1
+众智	zhong zhi	1
+优兔	you tu	1
+优孟	you meng	1
+优格	you ge	1
+会士	hui shi	1
+会安	hui an	1
+会幕	hui mu	1
+伟丽	wei li	1
+伟器	wei qi	1
+传产	chuan chan	1
+传发	chuan fa	1
+传寄	chuan ji	1
+传流	chuan liu	1
+传讲	chuan jiang	1
+传质	chuan zhi	1
+传载	chuan zai	1
+伤俘	shang fu	1
+伤别	shang bie	1
+伤恸	shang tong	1
+伤道	shang dao	1
+伦敦国际金融期货交易所	lun dun guo ji jin rong qi huo jiao yi suo	1
+伪基百科	wei ji bai ke	1
+伪迹	wei ji	1
+伪阳性	wei yang xing	1
+伪阴性	wei yin xing	1
+伪顶	wei ding	1
+伯叔	bo shu	1
+伯娘	bo niang	1
+伯杰	bo jie	1
+伯莎	bo sha	1
+伯赛大	bo sai da	1
+估定	gu ding	1
+伴热	ban re	1
+伶鼬	ling you	1
+伸冤	shen yuan	1
+伸卡球	shen ka qiu	1
+伸手牌	shen shou pai	1
+似地	shi de	1
+伽倻	jia ye	1
+但尼生	dan ni sheng	1
+位元	wei yuan	1
+位元币	wei yuan bi	1
+位形	wei xing	1
+低丘	di qiu	1
+低低切切	di di qie qie	1
+低体温症	di ti wen zheng	1
+低压带	di ya dai	1
+低地绣眼鸟	di di xiu yan niao	1
+低平火山口	di ping huo shan kou	1
+低昂	di ang	1
+低消	di xiao	1
+低粉	di fen	1
+低速区	di su qu	1
+低龄犯罪	di ling fan zui	1
+住区	zhu qu	1
+住商	zhu shang	1
+住棚节	zhu peng jie	1
+住舍	zhu she	1
+佐贰	zuo er	1
+佐野	zuo ye	1
+体刑	ti xing	1
+体势	ti shi	1
+体团	ti tuan	1
+体恤衫	ti xu shan	1
+体模	ti mo	1
+体育渣	ti yu zha	1
+体育达标测验	ti yu da biao ce yan	1
+余弧	yu hu	1
+余月	yu yue	1
+余绪	yu xu	1
+余者	yu zhe	1
+余车	yu che	1
+佛卡夏	fo ka xia	1
+佛朗明哥	fo lang ming ge	1
+佛洛伊德	fo luo yi de	1
+佛爱	fo ai	1
+作下	zuo xia	1
+作东	zuo dong	1
+作主	zuo zhu	1
+作人	zuo ren	1
+作伴	zuo ban	1
+作出	zuo chu	1
+作合	zuo he	1
+作好准备	zuo hao zhun bei	1
+作爱	zuo ai	1
+作笔记	zuo bi ji	1
+作茧	zuo jian	1
+作贼	zuo zei	1
+作辍	zuo chuo	1
+作马	zuo ma	1
+佣兵	yong bing	1
+佣妇	yong fu	1
+佣婢	yong bi	1
+佩林	pei lin	1
+佳利酿	jia li niang	1
+佳县	jia xian	1
+佳里	jia li	1
+使尽	shi jin	1
+使性	shi xing	1
+使成	shi cheng	1
+侃价	kan jia	1
+侃星	kan xing	1
+例汤	li tang	1
+例示	li shi	1
+例语	li yu	1
+侗人	dong ren	1
+供物	gong wu	1
+供献	gong xian	1
+供石	gong shi	1
+供花	gong hua	1
+依属	yi shu	1
+侧录	ce lu	1
+侧生动物	ce sheng dong wu	1
+侧锋	ce feng	1
+侵夜	qin ye	1
+侵彻	qin che	1
+侵限	qin xian	1
+便急	bian ji	1
+便服店	bian fu dian	1
+便溺	bian niao	1
+便难	bian nan	1
+促声	cu sheng	1
+促求	cu qiu	1
+俄备得	e bei de	1
+俄期	e qi	1
+俄狄浦斯期	e di pu si qi	1
+俊拔	jun ba	1
+俏美	qiao mei	1
+俑坑	yong keng	1
+俗辣	su la	1
+俚谚	li yan	1
+保亭	bao ting	1
+保全员	bao quan yuan	1
+保利科技	bao li ke ji	1
+保力龙	bao li long	1
+保呈	bao cheng	1
+保户	bao hu	1
+保祐	bao you	1
+保育箱	bao yu xiang	1
+保角	bao jiao	1
+保语	bao yu	1
+俟候	si hou	1
+信实	xin shi	1
+信宿	xin su	1
+信息图形	xin xi tu xing	1
+信意	xin yi	1
+信经	xin jing	1
+信贷违约掉期	xin dai wei yue diao qi	1
+信赖区间	xin lai qu jian	1
+信靠	xin kao	1
+俭用	jian yong	1
+俭素	jian su	1
+俭腹	jian fu	1
+俭薄	jian bo	1
+修会	xiu hui	1
+修例	xiu li	1
+修手	xiu shou	1
+修禊	xiu xi	1
+修练	xiu lian	1
+修规	xiu gui	1
+修课	xiu ke	1
+修阻	xiu zu	1
+修院	xiu yuan	1
+俯看	fu kan	1
+俱舍宗	ju she zong	1
+俸恤	feng xu	1
+俸银	feng yin	1
+俾使	bi shi	1
+俾利	bi li	1
+倒写	dao xie	1
+倒反天纲	dao fan tian gang	1
+倒噍	dao jiao	1
+倒彩声	dao cai sheng	1
+倒扁	dao bian	1
+倒槽	dao cao	1
+倒片	dao pian	1
+倒相	dao xiang	1
+倒蛋	dao dan	1
+倒阳	dao yang	1
+倘如	tang ru	1
+候乘	hou cheng	1
+候驾	hou jia	1
+倚托	yi tuo	1
+借单	jie dan	1
+借命	jie ming	1
+借箸	jie zhu	1
+借词推搪	jie ci tui tang	1
+借译	jie yi	1
+借译词	jie yi ci	1
+借镜	jie jing	1
+倡始	chang shi	1
+倩装	qian zhuang	1
+倭人	wo ren	1
+倭军	wo jun	1
+值星	zhi xing	1
+值遇	zhi yu	1
+倾危	qing wei	1
+倾卸	qing xie	1
+倾泄	qing xie	1
+倾盖	qing gai	1
+倾翻	qing fan	1
+偃息	yan xi	1
+假仙	jia xian	1
+假别	jia bie	1
+假吏	jia li	1
+假嗓	jia sang	1
+假子	jia zi	1
+假拱	jia gong	1
+假水	jia shui	1
+假秤	jia cheng	1
+假称	jia cheng	1
+假而	jia er	1
+假肯定句	jia ken ding ju	1
+偏三轮	pian san lun	1
+偏三轮摩托车	pian san lun mo tuo che	1
+偏态	pian tai	1
+偏极	pian ji	1
+偏极镜	pian ji jing	1
+偏航轴	pian hang zhou	1
+偏蚀	pian shi	1
+做为	zuo wei	1
+做厅长	zuo ting zhang	1
+做声	zuo sheng	1
+做旧	zuo jiu	1
+做球	zuo qiu	1
+做脸	zuo lian	1
+做鸡	zuo ji	1
+停俸	ting feng	1
+停盘	ting pan	1
+健保	jian bao	1
+健友	jian you	1
+健检	jian jian	1
+健行	jian xing	1
+健诊	jian zhen	1
+偶买嘎	ou mai ga	1
+偶人	ou ren	1
+偶极	ou ji	1
+偶而	ou er	1
+偷加	tou jia	1
+偷子	tou zi	1
+偷惰	tou duo	1
+傅柯	fu ke	1
+傅立叶	fu li ye	1
+傅立叶变换	fu li ye bian huan	1
+傅说	fu shuo	1
+傍亮	bang liang	1
+傍边	bang bian	1
+傍近	bang jin	1
+储币	chu bi	1
+储气	chu qi	1
+催生者	cui sheng zhe	1
+催膘	cui biao	1
+催证	cui zheng	1
+催谷	cui gu	1
+催账	cui zhang	1
+傲睨	ao ni	1
+傻帽	sha mao	1
+傻爆眼	sha bao yan	1
+傻瓜干面	sha gua gan mian	1
+像元	xiang yuan	1
+僧加罗语	seng jia luo yu	1
+僭称	jian cheng	1
+僮仆	tong pu	1
+僮族	zhuang zu	1
+僵住症	jiang zhu zheng	1
+僻地	pi di	1
+僻处	pi chu	1
+儋县	dan xian	1
+儒略日	ru lve ri	1
+兀凳	wu deng	1
+允宜	yun yi	1
+元山	yuan shan	1
+元江哈尼族彝族傣族自治县	yuan jiang ha ni zu yi zu dai zu zi zhi xian	1
+元肉	yuan rou	1
+元诗四大家	yuan shi si da jia	1
+元资料	yuan zi liao	1
+元配	yuan pei	1
+元青	yuan qing	1
+先兵后礼	xian bing hou li	1
+先有后婚	xian you hou hun	1
+光替	guang ti	1
+光漆	guang qi	1
+光照治疗	guang zhao zhi liao	1
+光爆	guang bao	1
+光纤分布式数据接口	guang xian fen bu shi shu ju jie kou	1
+光背地鸫	guang bei di dong	1
+光腚肿菊	guang ding zhong ju	1
+克他命	ke ta ming	1
+克勒	ke le	1
+克国	ke guo	1
+克林姆酱	ke lin mu jiang	1
+克氏黑鳍鳈	ke shi hei qi quan	1
+克漏字	ke lou zi	1
+克维拉	ke wei la	1
+克莱尔蒙特	ke lai er meng te	1
+克里斯蒂娃	ke li si di wa	1
+克雅氏病	ke ya shi bing	1
+免洗杯	mian xi bei	1
+免黜	mian chu	1
+兔径	tu jing	1
+兔爸	tu ba	1
+兕觥	si gong	1
+兜帽	dou mao	1
+入仕	ru shi	1
+入口就化	ru kou jiu hua	1
+入口网	ru kou wang	1
+入圣	ru sheng	1
+入息	ru xi	1
+入月	ru yue	1
+入樽	ru zun	1
+入涅	ru nie	1
+入罪	ru zui	1
+入罪化	ru zui hua	1
+入联	ru lian	1
+全同	quan tong	1
+全国人民代表大会常务委员会	quan guo ren min dai biao da hui chang wu wei yuan hui	1
+全国重点文物保护单位	quan guo zhong dian wen wu bao hu dan wei	1
+全复	quan fu	1
+全尸	quan shi	1
+全度音	quan du yin	1
+全桥	quan qiao	1
+全民健康保险	quan min jian kang bao xian	1
+全民英检	quan min ying jian	1
+全烧祭	quan shao ji	1
+全熟蛋	quan shu dan	1
+全球南方	quan qiu nan fang	1
+全球而言	quan qiu er yan	1
+全端工程师	quan duan gong cheng shi	1
+全纯	quan chun	1
+全编	quan bian	1
+全联	quan lian	1
+全蚀	quan shi	1
+全距	quan ju	1
+全身性红斑狼疮	quan shen xing hong ban lang chuang	1
+八二丹	ba er dan	1
+八佰伴	ba bai ban	1
+八冲	ba chong	1
+八加一	ba jia yi	1
+八大元老	ba da yuan lao	1
+八家将	ba jia jiang	1
+八廓	ba kuo	1
+八法	ba fa	1
+八疸	ba dan	1
+八疸身面黄	ba dan shen mian huang	1
+八相成道	ba xiang cheng dao	1
+八纲	ba gang	1
+八美	ba mei	1
+八老	ba lao	1
+八般头风	ba ban tou feng	1
+公丈	gong zhang	1
+公两	gong liang	1
+公主车	gong zhu che	1
+公克	gong ke	1
+公共交换电话网	gong gong jiao huan dian hua wang	1
+公勺	gong shao	1
+公卫	gong wei	1
+公司三明治	gong si san ming zhi	1
+公司行号	gong si hang hao	1
+公合	gong ge	1
+公哈	gong ha	1
+公地	gong di	1
+公室	gong shi	1
+公宴	gong yan	1
+公寸	gong cun	1
+公引	gong yin	1
+公撮	gong cuo	1
+公斗	gong dou	1
+公模	gong mu	1
+公毫	gong hao	1
+公民权利和政治权利国际公约	gong min quan li he zheng zhi quan li guo ji gong yue	1
+公燕	gong yan	1
+公猪异味	gong zhu yi wei	1
+公石	gong dan	1
+公秉	gong bing	1
+公设比	gong she bi	1
+公钱	gong qian	1
+六二五战争	liu er wu zhan zheng	1
+六价	liu jia	1
+六宫	liu gong	1
+六方	liu fang	1
+六邪	liu xie	1
+六陈	liu chen	1
+兰姆	lan mu	1
+兰姆打	lan mu da	1
+兰学	lan xue	1
+兰新	lan xin	1
+兰玉	lan yu	1
+兰言	lan yan	1
+兰辛	lan xin	1
+兰闺	lan gui	1
+共业	gong ye	1
+共刺激	gong ci ji	1
+共同主持人	gong tong zhu chi ren	1
+共建房	gong jian fang	1
+共形	gong xing	1
+共焦	gong jiao	1
+共行车道	gong xing che dao	1
+兲朝	tian chao	1
+关城	guan cheng	1
+关塔纳摩	guan ta na mo	1
+关征	guan zheng	1
+关文	guan wen	1
+关断	guan duan	1
+关栈	guan zhan	1
+关格	guan ge	1
+关金券	guan jin quan	1
+关门兔	guan men tu	1
+兴尽	xing jin	1
+兴荣	xing rong	1
+兴都库什	xing du ku shi	1
+兵库	bing ku	1
+兵推	bing tui	1
+兵队	bing dui	1
+其它	qi ta	1
+具体到	ju ti dao	1
+具格	ju ge	1
+典座	dian zuo	1
+兹卡病毒	zi ka bing du	1
+兹因	zi yin	1
+养老金双轨制	yang lao jin shuang gui zhi	1
+兼蓄	jian xu	1
+兽父	shou fu	1
+兽病理学	shou bing li xue	1
+兽装	shou zhuang	1
+兽迷	shou mi	1
+冀县	ji xian	1
+内唇	nei chun	1
+内啡素	nei fei su	1
+内搭裤	nei da ku	1
+内熵	nei shang	1
+内爆	nei bao	1
+内用	nei yong	1
+内田	nei tian	1
+内眦	nei zi	1
+内野	nei ye	1
+内飞地	nei fei di	1
+内馅	nei xian	1
+冈田	gang tian	1
+册历	ce li	1
+再制	zai zhi	1
+再制纸	zai zhi zhi	1
+再四	zai si	1
+再见全垒打	zai jian quan lei da	1
+再赛	zai sai	1
+冏卿	jiong qing	1
+冏彻	jiong che	1
+冏牧	jiong mu	1
+冒暑	mao shu	1
+冒题	mao ti	1
+冕柳莺	mian liu ying	1
+冗位	rong wei	1
+冗兵	rong bing	1
+冗冗	rong rong	1
+冗散	rong san	1
+冗数	rong shu	1
+冗职	rong zhi	1
+冗言	rong yan	1
+冗词	rong ci	1
+冗语	rong yu	1
+冗费	rong fei	1
+冗赘词	rong zhui ci	1
+冗长辩论	rong chang bian lun	1
+冗食	rong shi	1
+军势	jun shi	1
+军绿	jun lv	1
+农区	nong qu	1
+农园	nong yuan	1
+农房	nong fang	1
+农旅	nong lv	1
+农村家庭联产承包责任制	nong cun jia ting lian chan cheng bao ze ren zhi	1
+农残	nong can	1
+冠海雀	guan hai que	1
+冤抑	yuan yi	1
+冤诬	yuan wu	1
+冥合	ming he	1
+冥道	ming dao	1
+冬荫	dong yin	1
+冬荫功	dong yin gong	1
+冯内果	feng nei guo	1
+冯武	feng wu	1
+冯窦伯	feng dou bo	1
+冰塔	bing ta	1
+冰塞	bing sai	1
+冰壑	bing he	1
+冰屋	bing wu	1
+冰帽	bing mao	1
+冰桥	bing qiao	1
+冰棺	bing guan	1
+冰沟	bing gou	1
+冰湖	bing hu	1
+冰钻	bing zuan	1
+冰隙	bing xi	1
+冰饮	bing yin	1
+冲打	chong da	1
+冲挹	chong yi	1
+冲龄	chong ling	1
+决选名单	jue xuan ming dan	1
+况复	kuang fu	1
+冶游	ye you	1
+冶荡	ye dang	1
+冷奴	leng nu	1
+冷房	leng fang	1
+冷敷布	leng fu bu	1
+冷气衫	leng qi shan	1
+冷盆	leng pen	1
+冻容	dong rong	1
+冻柜	dong gui	1
+冻涨	dong zhang	1
+冻穿	dong chuan	1
+冻胶	dong jiao	1
+净零	jing ling	1
+凄惋	qi wan	1
+凄暗	qi an	1
+凄黯	qi an	1
+准稳旋涡结构	zhun wen xuan wo jie gou	1
+准线	zhun xian	1
+凌兢	ling jing	1
+凌夷	ling yi	1
+凌波舞	ling bo wu	1
+减俸	jian feng	1
+减压时间表	jian ya shi jian biao	1
+减噪	jian zao	1
+减妆	jian zhuang	1
+减振	jian zhen	1
+减摇鳍	jian yao qi	1
+减核	jian he	1
+减益	jian yi	1
+减计	jian ji	1
+减贫	jian pin	1
+减除	jian chu	1
+减震鞋	jian zhen xie	1
+凑付	cou fu	1
+凝冰	ning bing	1
+凝液	ning ye	1
+凝睇	ning di	1
+凝肩	ning jian	1
+几丁	ji ding	1
+几内亚比索	ji nei ya bi suo	1
+几希	ji xi	1
+几微	ji wei	1
+几谏	ji jian	1
+几进宫	ji jin gong	1
+凡士通	fan shi tong	1
+凡得瓦力	fan de wa li	1
+凡高	fan gao	1
+凤体	feng ti	1
+凤县	feng xian	1
+凤头百灵	feng tou bai ling	1
+凤头雀嘴鹎	feng tou que zui bei	1
+凤头鹀	feng tou wu	1
+凤头鹰雕	feng tou ying diao	1
+凤尾船	feng wei chuan	1
+凤梨可乐达	feng li ke le da	1
+凤梨释迦	feng li shi jia	1
+凤眼兰	feng yan lan	1
+凫水	fu shui	1
+凫翁	fu weng	1
+凭准	ping zhun	1
+凭藉	ping jie	1
+凶丧	xiong sang	1
+凶党	xiong dang	1
+凶刀	xiong dao	1
+凶服	xiong fu	1
+凶荒	xiong huang	1
+凸凸	tu tu	1
+凸度	tu du	1
+凸性	tu xing	1
+凸槌	tu chui	1
+凸线	tu xian	1
+凸耳	tu er	1
+凹凸性	ao tu xing	1
+凹岸	ao an	1
+凹朴皮	ao po pi	1
+凹纹	ao wen	1
+凹线	ao xian	1
+凹造型	ao zao xing	1
+凹雕	ao diao	1
+出包	chu bao	1
+出尖	chu jian	1
+出溜屁	chu liu pi	1
+出神音乐	chu shen yin yue	1
+出罪	chu zui	1
+出草	chu cao	1
+出菇	chu gu	1
+出菜秀	chu cai xiu	1
+出辑	chu ji	1
+出钟	chu zhong	1
+出露	chu lu	1
+击刺	ji ci	1
+击坠	ji zhui	1
+击弦类乐器	ji xian lei yue qi	1
+击打式打印机	ji da shi da yin ji	1
+凼子	dang zi	1
+函人	han ren	1
+函办	han ban	1
+函子	han zi	1
+函送	han song	1
+函送法办	han song fa ban	1
+刀乐	dao le	1
+刀叶	dao ye	1
+刀工	dao gong	1
+刀库	dao ku	1
+刀片铁丝网	dao pian tie si wang	1
+刀类	dao lei	1
+刁妇	diao fu	1
+分之	fen zhi	1
+分争	fen zheng	1
+分产主义	fen chan zhu yi	1
+分付	fen fu	1
+分克	fen ke	1
+分割区	fen ge qu	1
+分升	fen sheng	1
+分头路	fen tou lu	1
+分异	fen yi	1
+分散和弦	fen san he xian	1
+分桃	fen tao	1
+分流电路	fen liu dian lu	1
+分灶吃饭	fen zao chi fan	1
+分瓦	fen wa	1
+分类帐	fen lei zhang	1
+分缝	fen feng	1
+分裂情感性障碍	fen lie qing gan xing zhang ai	1
+分诉	fen su	1
+分锅	fen guo	1
+分镜表	fen jing biao	1
+切刀	qie dao	1
+切嘱	qie zhu	1
+切杆	qie gan	1
+切痛	qie tong	1
+切碎	qie sui	1
+切触	qie chu	1
+切达	qie da	1
+切迫	qie po	1
+刊正	kan zheng	1
+刊误	kan wu	1
+刍粮	chu liang	1
+刑人	xing ren	1
+刑戮	xing lu	1
+刑杖	xing zhang	1
+刑求	xing qiu	1
+刑网	xing wang	1
+刑舂	xing chong	1
+划位	hua wei	1
+划切	hua qie	1
+划线	hua xian	1
+划花	hua hua	1
+列克	lie ke	1
+列别捷夫	lie bie jie fu	1
+列印	lie yin	1
+列弗	lie fu	1
+列星	lie xing	1
+刘昫	liu xu	1
+刘松龄	liu song ling	1
+刚架	gang jia	1
+创伤后压力症候群	chuang shang hou ya li zheng hou qun	1
+创练	chuang lian	1
+创记录	chuang ji lu	1
+创译	chuang yi	1
+初估	chu gu	1
+初声	chu sheng	1
+初文	chu wen	1
+初经	chu jing	1
+删剪	shan jian	1
+判断语	pan duan yu	1
+判袂	pan mei	1
+判赔	pan pei	1
+刨程	bao cheng	1
+刨笔刀	bao bi dao	1
+刨齿	bao chi	1
+利他灵	li ta ling	1
+利他能	li ta neng	1
+利兹	li zi	1
+利贴	li tie	1
+利雅德	li ya de	1
+别庄	bie zhuang	1
+别筵	bie yan	1
+别脸	bie lian	1
+刮勺	gua shao	1
+刮蹭	gua ceng	1
+到不行	dao bu xing	1
+到府服务	dao fu fu wu	1
+到手软	dao shou ruan	1
+制服店	zhi fu dian	1
+制模	zhi mu	1
+制油	zhi you	1
+刷入	shua ru	1
+刷扣	shua kou	1
+刹时	cha shi	1
+刺戳	ci chuo	1
+刺胞	ci bao	1
+刺花纹	ci hua wen	1
+刺苋	ci xian	1
+刺钢丝	ci gang si	1
+刻剥	ke bo	1
+刻奇	ke qi	1
+剂次	ji ci	1
+削波	xue bo	1
+削籍	xue ji	1
+剋架	kei jia	1
+前一向	qian yi xiang	1
+前冠	qian guan	1
+前凉	qian liang	1
+前司	qian si	1
+前咽	qian yan	1
+前揭	qian jie	1
+前摄	qian she	1
+前燕	qian yan	1
+前置修饰语	qian zhi xiu shi yu	1
+前胃	qian wei	1
+前药	qian yao	1
+剑嘴鹛	jian zui mei	1
+剑标	jian biao	1
+剖解图	pou jie tu	1
+剖辩	pou bian	1
+剥皮钳	bao pi qian	1
+剧坛	ju tan	1
+剩钱	sheng qian	1
+剪䌽	jian cai	1
+剪力	jian li	1
+副室	fu shi	1
+副甲状腺素	fu jia zhuang xian su	1
+副睾	fu gao	1
+副菜	fu cai	1
+割损	ge sun	1
+劈啪	pi pa	1
+劈离	pi li	1
+力保健	li bao jian	1
+力宝	li bao	1
+力帆	li fan	1
+力征	li zheng	1
+力心	li xin	1
+力拓	li tuo	1
+力拚	li pan	1
+力波	li bo	1
+力臂	li bi	1
+力钱	li qian	1
+力阻	li zu	1
+劝动	quan dong	1
+办桌	ban zhuo	1
+功夫流感	gong fu liu gan	1
+功夫病毒	gong fu bing du	1
+功夫茶	gong fu cha	1
+功烈	gong lie	1
+功能性磁共振成像	gong neng xing ci gong zhen cheng xiang	1
+加俸	jia feng	1
+加俾额尔	jia bi e er	1
+加值型网路	jia zhi xing wang lu	1
+加农	jia nong	1
+加利福尼亚大学洛杉矶分校	jia li fu ni ya da xue luo shan ji fen xiao	1
+加和	jia he	1
+加哩	jia li	1
+加国	jia guo	1
+加央	jia yang	1
+加委	jia wei	1
+加彭	jia peng	1
+加征	jia zheng	1
+加总	jia zong	1
+加意	jia yi	1
+加拿大雁	jia na da yan	1
+加料钢琴	jia liao gang qin	1
+加氟	jia fu	1
+加沃特	jia wo te	1
+加甜	jia tian	1
+加航	jia hang	1
+加购	jia gou	1
+加重语气	jia zhong yu qi	1
+加麻大	jia ma da	1
+劣汰	lie tai	1
+动保	dong bao	1
+动卧	dong wo	1
+动态雕塑	dong tai diao su	1
+动毫毛	dong hao mao	1
+动魄	dong po	1
+努克	nu ke	1
+努出	nu chu	1
+努瓜娄发	nu gua lou fa	1
+劫余	jie yu	1
+劫洗	jie xi	1
+劲力	jin li	1
+劳务交换	lao wu jiao huan	1
+劳雇	lao gu	1
+势子	shi zi	1
+势要	shi yao	1
+势阱	shi jing	1
+勃海	bo hai	1
+勇略	yong lve	1
+勒庞	le pang	1
+勒杀	lei sha	1
+勒毙	lei bi	1
+勒维夫	le wei fu	1
+募缘	mu yuan	1
+勤密	qin mi	1
+勾八	gou ba	1
+勾划	gou hua	1
+勾号	gou hao	1
+勾手	gou shou	1
+勾拳	gou quan	1
+勾破	gou po	1
+包价	bao jia	1
+包剪锤	bao jian chui	1
+包剿	bao jiao	1
+包商	bao shang	1
+包囊	bao nang	1
+包埋	bao mai	1
+包尔	bao er	1
+包层	bao ceng	1
+包巾	bao jin	1
+包承组	bao cheng zu	1
+包氏螺旋体	bao shi luo xuan ti	1
+包活	bao huo	1
+包茅	bao mao	1
+包荒	bao huang	1
+包被	bao bei	1
+包里斯	bao li si	1
+包长	bao chang	1
+匆猝	cong cu	1
+匈语	xiong yu	1
+化子	hua zi	1
+化学品安全技术说明书	hua xue pin an quan ji shu shuo ming shu	1
+化日	hua ri	1
+化武	hua wu	1
+化约	hua yue	1
+北京咳	bei jing ke	1
+北史	bei shi	1
+北圻	bei qi	1
+北布拉班特	bei bu la ban te	1
+北方中杜鹃	bei fang zhong du juan	1
+北朱雀	bei zhu que	1
+北极鸥	bei ji ou	1
+北椋鸟	bei liang niao	1
+北短翅莺	bei duan chi ying	1
+北竿	bei gan	1
+北蝗莺	bei huang ying	1
+北角	bei jiao	1
+北车	bei che	1
+北领角鸮	bei ling jiao xiao	1
+北鹨	bei liu	1
+北鹰鹃	bei ying juan	1
+北鼻	bei bi	1
+匹偶	pi ou	1
+匹克球	pi ke qiu	1
+区域码	qu yu ma	1
+区处	qu chu	1
+区画	qu hua	1
+医卜	yi bu	1
+医密	yi mi	1
+医托	yi tuo	1
+十字丝	shi zi si	1
+十字转门	shi zi zhuan men	1
+十数	shi shu	1
+十瓦	shi wa	1
+十进	shi jin	1
+千焦	qian jiao	1
+千里达及托巴哥	qian li da ji tuo ba ge	1
+升压剂	sheng ya ji	1
+升市	sheng shi	1
+升平	sheng ping	1
+升糖	sheng tang	1
+升遐	sheng xia	1
+半响	ban xiang	1
+半履带车	ban lv dai che	1
+半托	ban tuo	1
+半拱	ban gong	1
+半桥	ban qiao	1
+半白	ban bai	1
+半神	ban shen	1
+半职	ban zhi	1
+半麻醉	ban ma zui	1
+华南冠纹柳莺	hua nan guan wen liu ying	1
+华南斑胸钩嘴鹛	hua nan ban xiong gou zui mei	1
+华尔滋	hua er zi	1
+华拳	hua quan	1
+华教	hua jiao	1
+华林	hua lin	1
+华氏	hua shi	1
+华视	hua shi	1
+华语文能力测验	hua yu wen neng li ce yan	1
+华靡	hua mi	1
+协同主持人	xie tong zhu chi ren	1
+协和式客机	xie he shi ke ji	1
+协韵	xie yun	1
+卑诗	bei shi	1
+卑陋	bei lou	1
+单一登入	dan yi deng ru	1
+单丛	dan cong	1
+单团	dan tuan	1
+单套	dan tao	1
+单射	dan she	1
+单意	dan yi	1
+单盲	dan mang	1
+单稳	dan wen	1
+单脚滑行车	dan jiao hua xing che	1
+单语	dan yu	1
+单趟	dan tang	1
+单车族	dan che zu	1
+单速车	dan su che	1
+单铬	dan ge	1
+单院制	dan yuan zhi	1
+单非	dan fei	1
+卖傻	mai sha	1
+卖卜	mai bu	1
+卖本事	mai ben shi	1
+南亚大草莺	nan ya da cao ying	1
+南定	nan ding	1
+南投	nan tou	1
+南极界	nan ji jie	1
+南枣	nan zao	1
+南波万	nan bo wan	1
+南盟	nan meng	1
+南竿	nan gan	1
+南非茶	nan fei cha	1
+博世	bo shi	1
+博后	bo hou	1
+博士山	bo shi shan	1
+博士茶	bo shi cha	1
+博徒	bo tu	1
+博德	bo de	1
+博德利图书馆	bo de li tu shu guan	1
+博拉博拉岛	bo la bo la dao	1
+博斗	bo dou	1
+博斯沃思	bo si wo si	1
+博蒂	bo di	1
+卜占	bu zhan	1
+卜宅	bu zhai	1
+卜征	bu zheng	1
+卜甲	bu jia	1
+卜课	bu ke	1
+卜骨	bu gu	1
+占中	zhan zhong	1
+占压	zhan ya	1
+占婆	zhan po	1
+占族	zhan zu	1
+卡侬头	ka nong tou	1
+卡债	ka zhai	1
+卡典西德	ka dian xi de	1
+卡利多尼亚	ka li duo ni ya	1
+卡到阴	ka dao yin	1
+卡垫	ka dian	1
+卡士达	ka shi da	1
+卡夫	ka fu	1
+卡奴	ka nu	1
+卡尼丁	ka ni ding	1
+卡布其诺	ka bu qi nuo	1
+卡布其诺咖啡	ka bu qi nuo ka fei	1
+卡弹	ka dan	1
+卡斯蒂利亚语	ka si di li ya yu	1
+卡方	ka fang	1
+卡昂	ka ang	1
+卡森城	ka sen cheng	1
+卡榫	ka sun	1
+卡洛驰	ka luo chi	1
+卡痰	ka tan	1
+卡秋莎	ka qiu sha	1
+卡纳蕾	ka na lei	1
+卡纳达语	ka na da yu	1
+卡达	ka da	1
+卢因	lu yin	1
+卢恩字母	lu en zi mu	1
+卢比安纳	lu bi an na	1
+卤壶	lu hu	1
+卤质	lu zhi	1
+卦义	gua yi	1
+卧位	wo wei	1
+卧舱	wo cang	1
+卧草	wo cao	1
+卫尉	wei wei	1
+卫生下水道	wei sheng xia shui dao	1
+卫生套	wei sheng tao	1
+卫舰	wei jian	1
+卫霍	wei huo	1
+印太	yin tai	1
+印头鱼	yin tou yu	1
+印度寿带	yin du shou dai	1
+印度金黄鹂	yin du jin huang li	1
+印戒	yin jie	1
+印戒细胞	yin jie xi bao	1
+印支	yin zhi	1
+印支绿鹊	yin zhi lv que	1
+印欧文	yin ou wen	1
+印缅斑嘴鸭	yin mian ban zui ya	1
+印缅褐头雀鹛	yin mian he tou que mei	1
+印航	yin hang	1
+印钮	yin niu	1
+印鱼	yin yu	1
+印鼻	yin bi	1
+危困	wei kun	1
+危径	wei jing	1
+危性	wei xing	1
+即付	ji fu	1
+即期品	ji qi pin	1
+却倒	que dao	1
+却才	que cai	1
+卵圆	luan yuan	1
+卵模	luan mo	1
+卵蛋	luan dan	1
+卷带	juan dai	1
+卷扬	juan yang	1
+卷裹	juan guo	1
+卸头	xie tou	1
+卸套	xie tao	1
+卸装	xie zhuang	1
+卺饮	jin yin	1
+厂丝	chang si	1
+厂史	chang shi	1
+厂工	chang gong	1
+厂弟	chang di	1
+厂狗	chang gou	1
+厄什塔	e shen ta	1
+厄利垂亚	e li chui ya	1
+厄娃	e wa	1
+厄瓜多	e gua duo	1
+压克力	ya ke li	1
+压埋	ya mai	1
+压马路	ya ma lu	1
+厌气	yan qi	1
+厕具	ce ju	1
+厗奚	ti xi	1
+厘克	li ke	1
+厘析	li xi	1
+厘瓦	li wa	1
+厘金	li jin	1
+厚嘴啄花鸟	hou zui zhuo hua niao	1
+厚报	hou bao	1
+原典版	yuan dian ban	1
+原拟	yuan ni	1
+原牛	yuan niu	1
+原生橄榄油	yuan sheng gan lan you	1
+原肾管	yuan shen guan	1
+厨余	chu yu	1
+厮搏	si bo	1
+厮锣	si luo	1
+去冰	qu bing	1
+去台	qu tai	1
+去回票	qu hui piao	1
+去根	qu gen	1
+去氧麻黄碱	qu yang ma huang jian	1
+去污名化	qu wu ming hua	1
+去爪	qu zhua	1
+去皮重	qu pi zhong	1
+去耦	qu ou	1
+去背	qu bei	1
+去逝	qu shi	1
+去颤	qu chan	1
+去魅	qu mei	1
+县地	xian di	1
+参卡尔	can ka er	1
+参孙	can sun	1
+参考椭球体	can kao tuo qiu ti	1
+参选率	can xuan lv	1
+叉勺	cha shao	1
+叉圈	cha quan	1
+叉头	cha tou	1
+叉尾鸥	cha wei ou	1
+叉架	cha jia	1
+叉簧	cha huang	1
+友悌	you ti	1
+双北	shuang bei	1
+双套	shuang tao	1
+双射	shuang she	1
+双峰镇	shuang feng zhen	1
+双抽	shuang chou	1
+双摆	shuang bai	1
+双斑绿柳莺	shuang ban lv liu ying	1
+双旦	shuang dan	1
+双曲几何	shuang qu ji he	1
+双江拉祜族佤族布朗族傣族自治县	shuang jiang la hu zu wa zu bu lang zu dai zu zi zhi xian	1
+双独	shuang du	1
+双碳	shuang tan	1
+双稳	shuang wen	1
+双脚架	shuang jiao jia	1
+双臂抱胸	shuang bi bao xiong	1
+双误	shuang wu	1
+双辫八色鸫	shuang bian ba se dong	1
+反习	fan xi	1
+反嘴	fan zui	1
+反圣婴	fan sheng ying	1
+反坫	fan dian	1
+反安慰剂	fan an wei ji	1
+反射望远镜	fan she wang yuan jing	1
+反撞	fan zhuang	1
+反时势	fan shi shi	1
+反污	fan wu	1
+反美是工作赴美是生活	fan mei shi gong zuo fu mei shi sheng huo	1
+反英	fan ying	1
+反袁	fan yuan	1
+反诘问	fan jie wen	1
+反铲	fan chan	1
+发交	fa jiao	1
+发作性嗜睡病	fa zuo xing shi shui bing	1
+发喉急	fa hou ji	1
+发尾	fa wei	1
+发工资日	fa gong zi ri	1
+发想	fa xiang	1
+发旋	fa xuan	1
+发梦	fa meng	1
+发气	fa qi	1
+发绺	fa liu	1
+发脆	fa cui	1
+发脚	fa jiao	1
+发财车	fa cai che	1
+发贴	fa tie	1
+发足	fa zu	1
+叔岳	shu yue	1
+取银	qu yin	1
+受事	shou shi	1
+受享	shou xiang	1
+受任	shou ren	1
+受俸	shou feng	1
+受取	shou qu	1
+受性	shou xing	1
+受暑	shou shu	1
+受格	shou ge	1
+受洗命名	shou xi ming ming	1
+受浸	shou jin	1
+受瘪	shou bie	1
+受知	shou zhi	1
+受词	shou ci	1
+变修	bian xiu	1
+变做	bian zuo	1
+变元	bian yuan	1
+变兵	bian bing	1
+变化音	bian hua yin	1
+变性土	bian xing tu	1
+变装者	bian zhuang zhe	1
+叙事线	xu shi xian	1
+叙明	xu ming	1
+叠纸	die zhi	1
+叠音钹	die yin bo	1
+口射	kou she	1
+口弦	kou xian	1
+口沫	kou mo	1
+口球	kou qiu	1
+口甜	kou tian	1
+口白	kou bai	1
+口皮	kou pi	1
+口簧	kou huang	1
+口簧琴	kou huang qin	1
+口糊	kou hu	1
+口红胶	kou hong jiao	1
+口络	kou luo	1
+口讷	kou ne	1
+口足目	kou zu mu	1
+古丽	gu li	1
+古今韵会举要	gu jin yun hui ju yao	1
+古奇	gu qi	1
+古波	gu bo	1
+古砚	gu yan	1
+古纤道	gu qian dao	1
+古脊椎动物学	gu ji zhui dong wu xue	1
+古诺	gu nuo	1
+古铜色卷尾	gu tong se juan wei	1
+古鲁	gu lu	1
+古鲁鲁	gu lu lu	1
+句数	ju shu	1
+句逗	ju dou	1
+另寄	ling ji	1
+叩应	kou ying	1
+叩球	kou qiu	1
+叩谒	kou ye	1
+叫做	jiao zuo	1
+召募	zhao mu	1
+叮铃	ding ling	1
+可丽露	ke li lu	1
+可决	ke jue	1
+可决率	ke jue lv	1
+可可波罗	ke ke bo luo	1
+可念	ke nian	1
+可怪	ke guai	1
+可恃	ke shi	1
+可擦除可编程只读存储器	ke ca chu ke bian cheng zhi du cun chu qi	1
+可望有成	ke wang you cheng	1
+可爱岛	ke ai dao	1
+可蠢	ke chun	1
+可裂变同位素	ke lie bian tong wei su	1
+可采性	ke cai xing	1
+可颂	ke song	1
+台倭	tai wo	1
+台克球	tai ke qiu	1
+台客	tai ke	1
+台山话	tai shan hua	1
+台斤	tai jin	1
+台湾山鹧鸪	tai wan shan zhe gu	1
+台湾戴菊	tai wan dai ju	1
+台湾拟啄木鸟	tai wan ni zhuo mu niao	1
+台湾斑翅鹛	tai wan ban chi mei	1
+台湾斑胸钩嘴鹛	tai wan ban xiong gou zui mei	1
+台湾林鸲	tai wan lin qu	1
+台湾棕噪鹛	tai wan zong zao mei	1
+台湾棕颈钩嘴鹛	tai wan zong jing gou zui mei	1
+台湾画眉	tai wan hua mei	1
+台湾白喉噪鹛	tai wan bai hou zao mei	1
+台湾短翅莺	tai wan duan chi ying	1
+台湾酒红朱雀	tai wan jiu hong zhu que	1
+台湾雀鹛	tai wan que mei	1
+台湾鹎	tai wan bei	1
+台湾鹪鹛	tai wan jiao mei	1
+台湾黄山雀	tai wan huang shan que	1
+台磅	tai bang	1
+台罗字	tai luo zi	1
+台菜	tai cai	1
+台蛙	tai wa	1
+台视	tai shi	1
+台谍	tai die	1
+叱呵	chi he	1
+史卓	shi zhuo	1
+史塔西	shi ta xi	1
+史奴比	shi nu bi	1
+史威士	shi wei shi	1
+史家	shi jia	1
+史普尼克	shi pu ni ke	1
+史瓦帝尼	shi wa di ni	1
+史臣	shi chen	1
+史高比耶	shi gao bi ye	1
+叶插	ye cha	1
+叶枕	ye zhen	1
+叶瑟	ye se	1
+叶里温	ye li wen	1
+叶门	ye men	1
+号曰	hao yue	1
+司兼导	si jian dao	1
+司导	si dao	1
+司康	si kang	1
+司祭	si ji	1
+司陶特	si tao te	1
+叻沙	le sha	1
+叽咋柳莺	ji za liu ying	1
+叽哩咕噜	ji li gu lu	1
+吃伤	chi shang	1
+吃公粮	chi gong liang	1
+吃布	chi bu	1
+吃案	chi an	1
+吃瓦片	chi wa pian	1
+吃藕	chi ou	1
+吃螺丝	chi luo si	1
+吆喊	yao han	1
+合义复词	he yi fu ci	1
+合四乙尺工	he si yi che gong	1
+合聘	he pin	1
+合院	he yuan	1
+合音	he yin	1
+吉事	ji shi	1
+吉他带	ji ta dai	1
+吉伯特氏症候群	ji bo te shi zheng hou qun	1
+吉佳利	ji jia li	1
+吉勒	ji le	1
+吉县	ji xian	1
+吉士	ji shi	1
+吉它	ji ta	1
+吉尼系数	ji ni xi shu	1
+吉布地	ji bu di	1
+吉庆	ji qing	1
+吉打	ji da	1
+吉罗米突	ji luo mi tu	1
+吉莫	ji mo	1
+吉达	ji da	1
+吉里巴斯	ji li ba si	1
+吉鲁巴	ji lu ba	1
+吊伐	diao fa	1
+吊坠缚	diao zhui fu	1
+吊文	diao wen	1
+吊点滴	diao dian di	1
+同一挂	tong yi gua	1
+同传耳麦	tong chuan er mai	1
+同侪咨商	tong chai zi shang	1
+同功	tong gong	1
+同卵	tong luan	1
+同妻	tong qi	1
+同婚	tong hun	1
+同担	tong dan	1
+同砚	tong yan	1
+同花大顺	tong hua da shun	1
+同蒙其利	tong meng qi li	1
+同途殊归	tong tu shu gui	1
+名源	ming yuan	1
+名源动词	ming yuan dong ci	1
+名籍	ming ji	1
+名记	ming ji	1
+后付	hou fu	1
+后凉	hou liang	1
+后制	hou zhi	1
+后感	hou gan	1
+后梢	hou shao	1
+后母脸	hou mu lian	1
+后燕	hou yan	1
+后爸	hou ba	1
+后置修饰语	hou zhi xiu shi yu	1
+后藤	hou teng	1
+后见之明	hou jian zhi ming	1
+后设认知	hou she ren zhi	1
+后设资料	hou she zi liao	1
+后诊	hou zhen	1
+后跟提带	hou gen ti dai	1
+后车架	hou che jia	1
+后送	hou song	1
+后钩	hou gou	1
+后附	hou fu	1
+吐便当	tu bian dang	1
+吐瓦鲁	tu wa lu	1
+向盘	xiang pan	1
+吓吓叫	xia xia jiao	1
+吓疯	xia feng	1
+吕嘉民	lv jia min	1
+吕宋海峡	lv song hai xia	1
+吕岩	lv yan	1
+吕览	lv lan	1
+吗哪	ma na	1
+吗啉	ma lin	1
+吗喽	ma lou	1
+君位	jun wei	1
+君长	jun zhang	1
+吞米桑布札	tun mi sang bu zha	1
+吡叻	bi le	1
+吧啦吧啦	ba la ba la	1
+吧托	ba tuo	1
+吨数	dun shu	1
+吩坦尼	fen tan ni	1
+含忍	han ren	1
+含气	han qi	1
+听友	ting you	1
+听头	ting tou	1
+听岔	ting cha	1
+吭吭	keng keng	1
+启应祈祷	qi ying qi dao	1
+启海话	qi hai hua	1
+启蛰	qi zhe	1
+吲唑	yin zuo	1
+吴仪	wu yi	1
+吴县	wu xian	1
+吴嘉经	wu jia jing	1
+吴淞	wu song	1
+吸地	xi di	1
+吸猫	xi mao	1
+吸留	xi liu	1
+吸盘鱼	xi pan yu	1
+吸碳	xi tan	1
+吸积	xi ji	1
+吸血乌贼	xi xue wu zei	1
+吸门	xi men	1
+吹孔	chui kong	1
+吹球机	chui qiu ji	1
+吹逼	chui bi	1
+呆根	dai gen	1
+告求	gao qiu	1
+告解	gao jie	1
+告诵	gao song	1
+员警	yuan jing	1
+呢呢	ni ni	1
+周书	zhou shu	1
+周备	zhou bei	1
+周径	zhou jing	1
+周日圈	zhou ri quan	1
+周日运动	zhou ri yun dong	1
+周晬	zhou zui	1
+周狗	zhou gou	1
+周租	zhou zu	1
+周速	zhou su	1
+呫吨	zhan dun	1
+呫呫	tie tie	1
+呫哔	tie bi	1
+呫嗫	tie nie	1
+呫嚅	che ru	1
+味觉迟钝	wei jue chi dun	1
+味醂	wei lin	1
+呵禁	he jin	1
+呵谴	he qian	1
+呼召	hu zhao	1
+呼咻	hu xiu	1
+呼嚎	hu hao	1
+呼弄	hu nong	1
+命令列	ming ling lie	1
+命危	ming wei	1
+命名日	ming ming ri	1
+和县	he xian	1
+和平鸟	he ping niao	1
+和歌	he ge	1
+和离	he li	1
+和衣	he yi	1
+和阗	he tian	1
+和食	he shi	1
+咔啦	ka la	1
+咕咾肉	gu lao rou	1
+咕唧	gu ji	1
+咖哩	ka li	1
+咖逼	ka bi	1
+咨商	zi shang	1
+咨嗟	zi jie	1
+咨请	zi qing	1
+咪嘴	mi zui	1
+咬啮	yao nie	1
+咬嚼	yao jiao	1
+咬甲癖	yao jia pi	1
+咭咭呱呱	ji ji gua gua	1
+咯嚓	ge cha	1
+咸兴	xian xing	1
+咸镜	xian jing	1
+咽下困难	yan xia kun nan	1
+咽住	yan zhu	1
+咽头	yan tou	1
+咽峡	yan xia	1
+哀失	ai shi	1
+哀子	ai zi	1
+哀平	ai ping	1
+哀悯	ai min	1
+品保	pin bao	1
+品客	pin ke	1
+品川	pin chuan	1
+品等	pin deng	1
+品趣志	pin qu zhi	1
+品达	pin da	1
+哄瞒	hong man	1
+哄诱	hong you	1
+哆啰美远族	duo luo mei yuan zu	1
+哇塞	wa sai	1
+哇沙比	wa sha bi	1
+哇沙米	wa sha mi	1
+哈伯太空望远镜	ha bo tai kong wang yuan jing	1
+哈啾	ha jiu	1
+哈恩	ha en	1
+哈扣	ha kou	1
+哈拉子	ha la zi	1
+哈拿	ha na	1
+哈棒	ha bang	1
+哈迷	ha mi	1
+哈里发塔	ha li fa ta	1
+哈马黑拉岛	ha ma hei la dao	1
+哌啶	pai ding	1
+响音	xiang yin	1
+哎呦	ai you	1
+哎唷	ai yo	1
+哑点	ya dian	1
+哑鼓	ya gu	1
+哥大	ge da	1
+哥德	ge de	1
+哥斯大黎加	ge si da li jia	1
+哩哩罗罗	li li luo luo	1
+哮鸣	xiao ming	1
+哽死	geng si	1
+唁信	yan xin	1
+唁劳	yan lao	1
+唇典	chun dian	1
+唇蜜	chun mi	1
+唇读	chun du	1
+唇釉	chun you	1
+唇颚裂	chun e lie	1
+唉唉	ai ai	1
+唐吉诃德	tang ji he de	1
+唐手道	tang shou dao	1
+唐扬	tang yang	1
+唐楼	tang lou	1
+唐氏综合症	tang shi zong he zheng	1
+唐狗	tang gou	1
+唛头	mai tou	1
+唤做	huan zuo	1
+唧咕	ji gu	1
+唧唧喳喳	ji ji zha zha	1
+唧唧嘎嘎	ji ji ga ga	1
+唧啾	ji jiu	1
+唬弄	hu nong	1
+唬烂	hu lan	1
+唯粉	wei fen	1
+唯读	wei du	1
+唯饭	wei fan	1
+唱商	chang shang	1
+唱臂	chang bi	1
+唿哨	hu shao	1
+唿喇	hu la	1
+唿喇喇	hu la la	1
+商栈	shang zhan	1
+商民	shang min	1
+啪哒	pa da	1
+啮咬	nie yao	1
+啰里啰嗦	luo li luo suo	1
+啴缓	chan huan	1
+啼啭	ti zhuan	1
+喀哒	ka da	1
+喀喇沁左翼蒙古族自治县	ka la qin zuo yi meng gu zu zi zhi xian	1
+喀嚓	ka cha	1
+喀奴特	ka nu te	1
+喀山	ka shan	1
+喀拉喀托	ka la ka tuo	1
+喀拉昆仑山	ka la kun lun shan	1
+喀拉汗国	ka la han guo	1
+喀拉汗王朝	ka la han wang chao	1
+喁喁	yu yu	1
+善策	shan ce	1
+善能	shan neng	1
+善财	shan cai	1
+善风	shan feng	1
+喇合	la he	1
+喇沙	la sha	1
+喇赛	la sai	1
+喉痧	hou sha	1
+喉轮	hou lun	1
+喉韵	hou yun	1
+喘振	chuan zhen	1
+喜力	xi li	1
+喜寿	xi shou	1
+喜山点翅朱雀	xi shan dian chi zhu que	1
+喜山白眉朱雀	xi shan bai mei zhu que	1
+喜山红眉朱雀	xi shan hong mei zhu que	1
+喜山𫛭	xi shan kuang	1
+喜帕	xi pa	1
+喜笑	xi xiao	1
+喜群游	xi qun you	1
+喜跃	xi yue	1
+喜马拉雅中杜鹃	xi ma la ya zhong du juan	1
+喝挂	he gua	1
+喝茫	he mang	1
+喝采	he cai	1
+喷桶	pen tong	1
+喷池	pen chi	1
+嗅球	xiu qiu	1
+嗅盐	xiu yan	1
+嗓眼	sang yan	1
+嗓门眼	sang men yan	1
+嗔喝	chen he	1
+嗔斥	chen chi	1
+嗔狂	chen kuang	1
+嗔目	chen mu	1
+嗔睨	chen ni	1
+嗔色	chen se	1
+嗔视	chen shi	1
+嗔诟	chen gou	1
+嗜欲	shi yu	1
+嗞啦	zi la	1
+嗡嗡祖拉	weng weng zu la	1
+嗣响	si xiang	1
+嗣国	si guo	1
+嗣岁	si sui	1
+嗣徽	si hui	1
+嗦粉	suo fen	1
+嗨药	hai yao	1
+嗫呫	nie tie	1
+嗫嗫	nie nie	1
+嗳气吞酸	ai qi tun suan	1
+嗳气呕逆	ai qi ou ni	1
+嗳气腐臭	ai qi fu chou	1
+嗳气酸腐	ai qi suan fu	1
+嗳腐	ai fu	1
+嗳腐吞酸	ai fu tun suan	1
+嗵嗵鼓	tong tong gu	1
+嘉义	jia yi	1
+嘉仁	jia ren	1
+嘉会	jia hui	1
+嘉豪	jia hao	1
+嘎啦	ga la	1
+嘎然	ga ran	1
+嘲哳	zhao zha	1
+嘴敞	zui chang	1
+嘴牢	zui lao	1
+嘴琴	zui qin	1
+嘴秋	zui qiu	1
+嘻皮	xi pi	1
+噗浪	pu lang	1
+噢买嘎	o mai ga	1
+器宇	qi yu	1
+噪大苇莺	zao da wei ying	1
+噬咬	shi yao	1
+噶喇	ga la	1
+噶嗒	ga da	1
+噶嘣	ga beng	1
+噶噶	ga ga	1
+噶拉	ga la	1
+噶隆	ga long	1
+噶霏	ga fei	1
+噻嗪	sai qin	1
+嚎哭	hao ku	1
+嚎啕	hao tao	1
+嚷劈	rang pi	1
+嚼子	jiao zi	1
+嚼酒	jiao jiu	1
+囊袋	nang dai	1
+囚锢锋	qiu gu feng	1
+四出文钱	si chu wen qian	1
+四化	si hua	1
+四县腔	si xian qiang	1
+四壁萧然	si bi xiao ran	1
+四川山鹧鸪	si chuan shan zhe gu	1
+四川柳莺	si chuan liu ying	1
+四川雉鹑	si chuan zhi chun	1
+四民	si min	1
+四肢支撑式	si zhi zhi cheng shi	1
+囝仔	jian zi	1
+回堵	hui du	1
+回奉	hui feng	1
+回数	hui shu	1
+回旋处	hui xuan chu	1
+回覆	hui fu	1
+回视	hui shi	1
+因努伊特	yin nu yi te	1
+因变数	yin bian shu	1
+围产	wei chan	1
+围兜	wei dou	1
+围篱	wei li	1
+固形量	gu xing liang	1
+固穷	gu qiong	1
+国关	guo guan	1
+国内安全保卫局	guo nei an quan bao wei ju	1
+国内生产毛额	guo nei sheng chan mao e	1
+国务院国有资产监督管理委员会	guo wu yuan guo you zi chan jian du guan li wei yuan hui	1
+国威	guo wei	1
+国家军品贸易管理委员会	guo jia jun pin mao yi guan li wei yuan hui	1
+国家电力监管委员会	guo jia dian li jian guan wei yuan hui	1
+国家留学基金管理委员会	guo jia liu xue ji jin guan li wei yuan hui	1
+国家质量监督检验检疫总局	guo jia zhi liang jian du jian yan jian yi zong ju	1
+国族	guo zu	1
+国有资产监督管理委员会	guo you zi chan jian du guan li wei yuan hui	1
+国民年金保险	guo min nian jin bao xian	1
+国菜	guo cai	1
+国蠹	guo du	1
+国队	guo dui	1
+国防色	guo fang se	1
+国际田径联合会	guo ji tian jing lian he hui	1
+国际电报电话咨询委员会	guo ji dian bao dian hua zi xun wei yuan hui	1
+国际肿瘤研究机构	guo ji zhong liu yan jiu ji gou	1
+图尔	tu er	1
+图恩	tu en	1
+图瓦	tu wa	1
+图皮	tu pi	1
+图轴	tu zhou	1
+图辑	tu ji	1
+图雷特氏综合症	tu lei te shi zong he zheng	1
+圃鹀	pu wu	1
+圆叶葡萄	yuan ye pu tao	1
+圆形木材	yuan xing mu cai	1
+圆晕	yuan yun	1
+圆滑线	yuan hua xian	1
+圆秃	yuan tu	1
+圈票处	quan piao chu	1
+圉人	yu ren	1
+圉限	yu xian	1
+土到不行	tu dao bu xing	1
+土力工程	tu li gong cheng	1
+土卫	tu wei	1
+土器	tu qi	1
+土城区	tu cheng qu	1
+土墼	tu ji	1
+土拍	tu pai	1
+土桑	tu sang	1
+土洋	tu yang	1
+土澳	tu ao	1
+土耳其玉	tu er qi yu	1
+土耳其石	tu er qi shi	1
+土耳其软糖	tu er qi ruan tang	1
+土𱇏鱼	tu tuo yu	1
+圣事	sheng shi	1
+圣佛明节	sheng fo ming jie	1
+圣化	sheng hua	1
+圣善	sheng shan	1
+圣地牙哥	sheng di ya ge	1
+圣文森及格瑞那丁	sheng wen sen ji ge rui na ding	1
+圣文森和格林纳丁	sheng wen sen he ge lin na ding	1
+圣油	sheng you	1
+圣洗	sheng xi	1
+圣涡	sheng wo	1
+圣潘克勒斯站	sheng pan ke lei si zhan	1
+圣灰瞻礼日	sheng hui zhan li ri	1
+圣盘	sheng pan	1
+圣礼	sheng li	1
+圣神	sheng shen	1
+圣筊	sheng jiao	1
+圣索非亚	sheng suo fei ya	1
+圣索非亚大教堂	sheng suo fei ya da jiao tang	1
+圣胎	sheng tai	1
+圣膏油	sheng gao you	1
+圣贤孔子鸟	sheng xian kong zi niao	1
+圣露西亚	sheng lu xi ya	1
+在千钧一发之际	zai qian jun yi fa zhi ji	1
+在售	zai shou	1
+在枪口	zai qiang kou	1
+圪垯	ge da	1
+地函	di han	1
+地史	di shi	1
+地岬	di jia	1
+地牛翻身	di niu fan shen	1
+地球静止卫星	di qiu jing zhi wei xing	1
+地瓜鸟	di gua niao	1
+地祇	di qi	1
+地窨	di yin	1
+地藏	di zang	1
+地调	di diao	1
+地返	di fan	1
+坂井	ban jing	1
+均等论	jun deng lun	1
+均腐土	jun fu tu	1
+坎昆	kan kun	1
+坎炁	kan qi	1
+坎𡒄	kan lan	1
+坏肠子	huai chang zi	1
+坏运	huai yun	1
+坐关	zuo guan	1
+坐厕	zuo ce	1
+坐厕垫	zuo ce dian	1
+坐墩	zuo dun	1
+坐椅	zuo yi	1
+坐浴桶	zuo yu tong	1
+坐蜡	zuo la	1
+坐降落伞	zuo jiang luo san	1
+坐龙庭	zuo long ting	1
+坑坎	keng kan	1
+坚尼系数	jian ni xi shu	1
+坚戈	jian ge	1
+坚执	jian zhi	1
+坚振	jian zhen	1
+坚牢	jian lao	1
+坚致	jian zhi	1
+坞壁	wu bi	1
+坞站	wu zhan	1
+坟穴	fen xue	1
+坠胎	zhui tai	1
+坡国	po guo	1
+坤甸	kun dian	1
+坦尚尼亚	tan shang ni ya	1
+坯件	pi jian	1
+坯模	pi mu	1
+坳陷	ao xian	1
+垂幕	chui mu	1
+垂悬结构	chui xuan jie gou	1
+垂感	chui gan	1
+垃圾筒	la ji tong	1
+型别	xing bie	1
+型式	xing shi	1
+型录	xing lu	1
+型态	xing tai	1
+垒包	lei bao	1
+垒固	lei gu	1
+垝垣	gui yuan	1
+垣衣	yuan yi	1
+垦丁	ken ding	1
+垦耕	ken geng	1
+垫底费	dian di fei	1
+垫档	dian dang	1
+垫褥	dian ru	1
+垮脸	kua lian	1
+埃加迪群岛	ai jia di qun dao	1
+埃及夜鹰	ai ji ye ying	1
+埃及学	ai ji xue	1
+埃及豆	ai ji dou	1
+埃叙	ai xu	1
+埃塞俄比亚界	ai sai e bi ya jie	1
+埃居	ai ju	1
+埃德	ai de	1
+埃文	ai wen	1
+埃斯特哈齐	ai si te ha qi	1
+埃曼塔	ai man ta	1
+埃蕾	ai lei	1
+埋孔	mai kong	1
+城巴佬	cheng ba lao	1
+城市管理行政执法局	cheng shi guan li xing zheng zhi fa ju	1
+域名编码	yu ming bian ma	1
+培亚	pei ya	1
+培修	pei xiu	1
+培林	pei lin	1
+基台	ji tai	1
+基因体	ji yin ti	1
+基奈	ji nai	1
+基尔特	ji er te	1
+基改	ji gai	1
+基普	ji pu	1
+基模	ji mo	1
+基测	ji ce	1
+基牙	ji ya	1
+基甸	ji dian	1
+基盘	ji pan	1
+基网	ji wang	1
+基罗米突	ji luo mi tu	1
+基脚	ji jiao	1
+基西纽	ji xi niu	1
+堂区	tang qu	1
+堂妹夫	tang mei fu	1
+堂庑	tang wu	1
+堂弟妹	tang di mei	1
+堂弟媳	tang di xi	1
+堪察加柳莺	kan cha jia liu ying	1
+堪虞	kan yu	1
+堰蜓座	yan ting zuo	1
+堵床上	du chuang shang	1
+塑胶炸药	su jiao zha yao	1
+塑胶爆炸物	su jiao bao zha wu	1
+塑胶车	su jiao che	1
+塑膜	su mo	1
+塔勒	ta le	1
+塔口	ta kou	1
+塔可	ta ke	1
+塔可饼	ta ke bing	1
+塔国	ta guo	1
+塔塔酱	ta ta jiang	1
+塔州	ta zhou	1
+塔帕斯	ta pa si	1
+塔扇	ta shan	1
+塔扎	ta za	1
+塔拉斯河	ta la si he	1
+塔香	ta xiang	1
+塕埲	weng beng	1
+塘虱	tang shi	1
+塘鹅	tang e	1
+塞尺	sai chi	1
+塞席尔	sai xi er	1
+塞拉耶佛	sai la ye fo	1
+塞渊	sai yuan	1
+塞特犬	sai te quan	1
+塞耳	sai er	1
+塞语	sai yu	1
+填地	tian di	1
+填密	tian mi	1
+塬地	yuan di	1
+墉垣	yong yuan	1
+墒土	shang tu	1
+墓场	mu chang	1
+墓坑	mu keng	1
+墓塔	mu ta	1
+墙板锯	qiang ban ju	1
+增岗	zeng gang	1
+增年	zeng nian	1
+增田	zeng tian	1
+增重粉	zeng zhong fen	1
+增防	zeng fang	1
+墨匣	mo xia	1
+墨巴本	mo ba ben	1
+墨条	mo tiao	1
+墨湾	mo wan	1
+墨累	mo lei	1
+墨累达令流域	mo lei da ling liu yu	1
+墨纸	mo zhi	1
+墨者	mo zhe	1
+壁助	bi zhu	1
+壁塞	bi sai	1
+壁癌	bi ai	1
+壁网球	bi wang qiu	1
+壑沟	he gou	1
+壑谷	he gu	1
+士子	shi zi	1
+声名大震	sheng ming da zhen	1
+声子	sheng zi	1
+声类	sheng lei	1
+声索国	sheng suo guo	1
+声纳	sheng na	1
+声说	sheng shuo	1
+声请	sheng qing	1
+声鹀	sheng wu	1
+壳幔	ke man	1
+壳质	qiao zhi	1
+壶铃	hu ling	1
+处格	chu ge	1
+备妥	bei tuo	1
+备抵	bei di	1
+备援	bei yuan	1
+备用二级头呼吸器	bei yong er ji tou hu xi qi	1
+备细	bei xi	1
+复修	fu xiu	1
+复变	fu bian	1
+复叠	fu die	1
+复听	fu ting	1
+复理石	fu li shi	1
+复社	fu she	1
+复称	fu cheng	1
+复词	fu ci	1
+复音形	fu yin xing	1
+复驶	fu shi	1
+夏克提	xia ke ti	1
+夏威夷火山国家公园	xia wei yi huo shan guo jia gong yuan	1
+夏州	xia zhou	1
+夏延	xia yan	1
+夏洛特阿马利亚	xia luo te a ma li ya	1
+夔夔	kui kui	1
+外丹	wai dan	1
+外劳	wai lao	1
+外协	wai xie	1
+外在超越	wai zai chao yue	1
+外场人	wai chang ren	1
+外展训练	wai zhan xun lian	1
+外挂程式	wai gua cheng shi	1
+外插	wai cha	1
+外搭程式	wai da cheng shi	1
+外显性	wai xian xing	1
+外来娃	wai lai wa	1
+外源	wai yuan	1
+外满洲	wai man zhou	1
+外烩	wai hui	1
+外眦	wai zi	1
+外袍	wai pao	1
+外貌主义	wai mao zhu yi	1
+外部连结	wai bu lian jie	1
+外飞地	wai fei di	1
+外食	wai shi	1
+外食族	wai shi zu	1
+夙世	su shi	1
+夙嫌	su xian	1
+夙敌	su di	1
+夙日	su ri	1
+夙诺	su nuo	1
+多囊卵巢综合症	duo nang luan chao zong he zheng	1
+多型	duo xing	1
+多士	duo shi	1
+多孔动物门	duo kong dong wu men	1
+多少有些	duo shao you xie	1
+多工	duo gong	1
+多工运作	duo gong yun zuo	1
+多得是	duo de shi	1
+多拿滋	duo na zi	1
+多星	duo xing	1
+多晶片模组	duo jing pian mo zu	1
+多束	duo shu	1
+多益	duo yi	1
+多线染色体	duo xian ran se ti	1
+多育	duo yu	1
+多菲什	duo fei shi	1
+夜床服务	ye chuang fu wu	1
+夜惊	ye jing	1
+夜枭	ye xiao	1
+夜鸟	ye niao	1
+夥颐	huo yi	1
+大五趾跳鼠	da wu zhi tiao shu	1
+大众部	da zhong bu	1
+大体解剖学	da ti jie pou xue	1
+大冢	da zhong	1
+大冰期	da bing qi	1
+大分	da fen	1
+大加	da jia	1
+大只	da zhi	1
+大啖一番	da dan yi fan	1
+大嗓	da sang	1
+大坂	da ban	1
+大型空爆炸弹	da xing kong bao zha dan	1
+大夜	da ye	1
+大学入学指定科目考试	da xue ru xue zhi ding ke mu kao shi	1
+大学学科能力测验	da xue xue ke neng li ce yan	1
+大尽	da jin	1
+大屯火山群	da tun huo shan qun	1
+大心	da xin	1
+大憝	da dui	1
+大批特批	da pi te pi	1
+大拐	da guai	1
+大政翼赞会	da zheng yi zan hui	1
+大斋	da zhai	1
+大斑鹡鸰	da ban ji ling	1
+大朱雀	da zhu que	1
+大杀风景	da sha feng jing	1
+大李杜	da li du	1
+大油菜	da you cai	1
+大浅盘	da qian pan	1
+大灰啄木鸟	da hui zhuo mu niao	1
+大牌档	da pai dang	1
+大理花	da li hua	1
+大短趾百灵	da duan zhi bai ling	1
+大石鸡	da shi ji	1
+大秘	da mi	1
+大系	da xi	1
+大绿雀鹎	da lv que bei	1
+大苇莺	da wei ying	1
+大草莺	da cao ying	1
+大虎头蜂	da hu tou feng	1
+大融炉	da rong lu	1
+大补帖	da bu tie	1
+大西	da xi	1
+大谣	da yao	1
+大距	da ju	1
+大轴戏	da zhou xi	1
+大逃港	da tao gang	1
+大道具	da dao ju	1
+大金背啄木鸟	da jin bei zhuo mu niao	1
+大釜	da fu	1
+大长嘴地鸫	da chang zui di dong	1
+大阮	da ruan	1
+大雷	da lei	1
+大韵	da yun	1
+大题小作	da ti xiao zuo	1
+大鳞大麻哈鱼	da lin da ma ha yu	1
+大鹿	da lu	1
+大麦町	da mai ting	1
+大麻鳽	da ma yan	1
+大黄冠啄木鸟	da huang guan zhuo mu niao	1
+天体光谱学	tian ti guang pu xue	1
+天体演化学	tian ti yan hua xue	1
+天安门开了	tian an men kai le	1
+天底	tian di	1
+天次	tian ci	1
+天水碧	tian shui bi	1
+天穿日	tian chuan ri	1
+天篷	tian peng	1
+天蝼	tian lou	1
+天蟹座	tian xie zuo	1
+天诛	tian zhu	1
+天课	tian ke	1
+天贝	tian bei	1
+天龙国	tian long guo	1
+太乙金华宗旨	tai yi jin hua zong zhi	1
+太妹	tai mei	1
+太平洋潜鸟	tai ping yang qian niao	1
+太田	tai tian	1
+夫余	fu yu	1
+央及	yang ji	1
+央财	yang cai	1
+夯砣	hang tuo	1
+失去后劲	shi qu hou jin	1
+失坠	shi zhui	1
+失恃	shi shi	1
+失明症	shi ming zheng	1
+失智	shi zhi	1
+失期	shi qi	1
+失独	shi du	1
+失瞻	shi zhan	1
+失调电压	shi tiao dian ya	1
+失身分	shi shen fen	1
+失错	shi cuo	1
+头信息	tou xin xi	1
+头回	tou hui	1
+头挡	tou dang	1
+头显	tou xian	1
+头梳	tou shu	1
+头款	tou kuan	1
+头汤	tou tang	1
+夷旷	yi kuang	1
+夷犹	yi you	1
+夷门	yi men	1
+夸休可尔症	kua xiu ke er zheng	1
+夸称	kua cheng	1
+夹尾巴	jia wei ba	1
+夹当	jia dang	1
+夹心族	jia xin zu	1
+夹盘	jia pan	1
+夺偶	duo ou	1
+奄列	yan lie	1
+奇卡诺人	qi ka nuo ren	1
+奇士	qi shi	1
+奇彩	qi cai	1
+奇羡	ji xian	1
+奇能	qi neng	1
+奈培	nai pei	1
+奈洛比	nai luo bi	1
+奈秒	nai miao	1
+奈米	nai mi	1
+奉现	feng xian	1
+奉系	feng xi	1
+奉职	feng zhi	1
+奉贤	feng xian	1
+奎星	kui xing	1
+奏帖	zou tie	1
+契丹国志	qi dan guo zhi	1
+契妈	qi ma	1
+契子	qi zi	1
+契箭	qi jian	1
+契约桥牌	qi yue qiao pai	1
+奖挹	jiang yi	1
+奖酬	jiang chou	1
+套钟	tao zhong	1
+奢泰	she tai	1
+奥什	ao shi	1
+奥会	ao hui	1
+奥卢	ao lu	1
+奥国	ao guo	1
+奥客	ao ke	1
+奥林匹克运动会组织委员会	ao lin pi ke yun dong hui zu zhi wei yuan hui	1
+奥波莱	ao bo lai	1
+奥派	ao pai	1
+奥腊涅斯塔德	ao la nie si ta de	1
+奥迹	ao ji	1
+奥里里亚	ao li li ya	1
+奥陌陌	ao mo mo	1
+奥黛	ao dai	1
+女卫	nv wei	1
+女子参政权	nv zi can zheng quan	1
+奶农	nai nong	1
+奶帅	nai shuai	1
+奶拽	nai zhuai	1
+奶母	nai mu	1
+奶汁烤	nai zhi kao	1
+奶油果	nai you guo	1
+奶站	nai zhan	1
+奶精	nai jing	1
+奶素	nai su	1
+奶蛋素	nai dan su	1
+奶酥	nai su	1
+奶音	nai yin	1
+奸宿	jian su	1
+奸民	jian min	1
+奸狡	jian jiao	1
+她玛	ta ma	1
+好康	hao kang	1
+好报	hao bao	1
+好氧	hao yang	1
+好活当赏	hao huo dang shang	1
+好象	hao xiang	1
+好道	hao dao	1
+如来佛的掌心	ru lai fo de zhang xin	1
+如草	ru cao	1
+妇检	fu jian	1
+妈拉个巴子	ma la ge ba zi	1
+妈的法克	ma de fa ke	1
+妍丽	yan li	1
+妒嫉	du ji	1
+妓寨	ji zhai	1
+妓馆	ji guan	1
+妥投	tuo tou	1
+妥瑞症	tuo rui zheng	1
+妾侍	qie shi	1
+姆佬	mu lao	1
+姆佬族	mu lao zu	1
+姆巴巴内	mu ba ba nei	1
+姊丈	zi zhang	1
+姐俩	jie lia	1
+姓蒋还是姓汪	xing jiang hai shi xing wang	1
+委任统治	wei ren tong zhi	1
+委外	wei wai	1
+姥娘	lao niang	1
+姨姐	yi jie	1
+姬佬	ji lao	1
+姬滨鹬	ji bin yu	1
+姬田鸡	ji tian ji	1
+姹女	cha nv	1
+威利	wei li	1
+威卜	wei bu	1
+威厉	wei li	1
+威士	wei shi	1
+威斯康辛	wei si kang xin	1
+威显	wei xian	1
+威末酒	wei mo jiu	1
+威玛	wei ma	1
+威玛共和国	wei ma gong he guo	1
+威翟	wei zhai	1
+娇惰	jiao duo	1
+娇翠	jiao cui	1
+娈童恋	luan tong lian	1
+娘妈	niang ma	1
+娘惹	niang re	1
+娣姒	di si	1
+娭姐	ai jie	1
+娱遣	yu qian	1
+娼女	chang nv	1
+娼家	chang jia	1
+婉称	wan cheng	1
+婉词	wan ci	1
+婚友	hun you	1
+婚筵	hun yan	1
+婚驴	hun lv	1
+婴儿猝死综合症	ying er cu si zong he zheng	1
+婺女	wu nv	1
+媒合	mei he	1
+媒材	mei cai	1
+媒界	mei jie	1
+媕婀	an e	1
+媚娃	mei wa	1
+媚男	mei nan	1
+媚词	mei ci	1
+媵侍	ying shi	1
+嫁资	jia zi	1
+嫌厌	xian yan	1
+嫌恨	xian hen	1
+嫘萦	lei ying	1
+嫠节	li jie	1
+嫩主	nen zhu	1
+孀闺	shuang gui	1
+子丑	zi chou	1
+子产	zi chan	1
+子句	zi ju	1
+子宫托	zi gong tuo	1
+子粒	zi li	1
+子级	zi ji	1
+孑孑	jie jie	1
+孑立无依	jie li wu yi	1
+孔林	kong lin	1
+孔武	kong wu	1
+孔殷	kong yin	1
+孔院	kong yuan	1
+孕宝宝	yun bao bao	1
+孕童	yun tong	1
+字图	zi tu	1
+字型	zi xing	1
+字林	zi lin	1
+字源	zi yuan	1
+字素	zi su	1
+字组	zi zu	1
+字脚	zi jiao	1
+存簿	cun bu	1
+孙诛	sun zhu	1
+孛星	bei xing	1
+孝圣宪	xiao sheng xian	1
+孝经	xiao jing	1
+孝肃	xiao su	1
+孟津区	meng jin qu	1
+孟连傣族拉祜族佤族自治县	meng lian dai zu la hu zu wa zu zi zhi xian	1
+季世	ji shi	1
+季会	ji hui	1
+季冬	ji dong	1
+季春	ji chun	1
+季父	ji fu	1
+季经	ji jing	1
+季肋	ji lei	1
+季肋区	ji lei qu	1
+季诺	ji nuo	1
+季路	ji lu	1
+季黎诺	ji li nuo	1
+孤例	gu li	1
+孤孑	gu jie	1
+孤征	gu zheng	1
+孤沙锥	gu sha zhui	1
+孤绝	gu jue	1
+孤鸾年	gu luan nian	1
+学测	xue ce	1
+学级	xue ji	1
+孩奴	hai nu	1
+孳生	zi sheng	1
+宁宗	ning zong	1
+宁边	ning bian	1
+宅经	zhai jing	1
+宅配	zhai pei	1
+宇普西龙	yu pu xi long	1
+守一而终	shou yi er zhong	1
+守序	shou xu	1
+守斋	shou zhai	1
+守更	shou geng	1
+守望台	shou wang tai	1
+安匝	an za	1
+安地斯	an di si	1
+安士	an shi	1
+安多芬	an duo fen	1
+安定时间	an ding shi jian	1
+安抵	an di	1
+安捷伦科技	an jie lun ke ji	1
+安时	an shi	1
+安瓶	an ping	1
+安祥	an xiang	1
+安舒	an shu	1
+安藤	an teng	1
+安道尔城	an dao er cheng	1
+安难	an nan	1
+完封	wan feng	1
+完熟	wan shu	1
+完赛	wan sai	1
+宏儒	hong ru	1
+宏都拉斯	hong du la si	1
+宗筋	zong jin	1
+官俸	guan feng	1
+官子	guan zi	1
+官学	guan xue	1
+官客	guan ke	1
+官样	guan yang	1
+官桂	guan gui	1
+官盐	guan yan	1
+官非	guan fei	1
+宙斯盾战斗系统	zhou si dun zhan dou xi tong	1
+定作	ding zuo	1
+定出	ding chu	1
+定分	ding fen	1
+定命	ding ming	1
+定时摄影	ding shi she ying	1
+定殖	ding zhi	1
+定洋	ding yang	1
+定点茶	ding dian cha	1
+定票	ding piao	1
+定约	ding yue	1
+定舱	ding cang	1
+定银	ding yin	1
+宛转	wan zhuan	1
+宜兰	yi lan	1
+宝兴歌鸫	bao xing ge dong	1
+宝兴鹛雀	bao xing mei que	1
+宝志	bao zhi	1
+宝盖草	bao gai cao	1
+宝血	bao xue	1
+宝贴	bao tie	1
+实利	shi li	1
+实力主义	shi li zhu yi	1
+实变	shi bian	1
+实女	shi nv	1
+实岁	shi sui	1
+实洋	shi yang	1
+实相	shi xiang	1
+实穿	shi chuan	1
+实肘	shi zhou	1
+实践是检验真理的唯一标准	shi jian shi jian yan zhen li de wei yi biao zhun	1
+宠妾	chong qie	1
+宠物门	chong wu men	1
+审断	shen duan	1
+审级	shen ji	1
+审酌	shen zhuo	1
+客群	ke qun	1
+客蚤	ke zao	1
+客蚤属	ke zao shu	1
+客诉	ke su	1
+客语	ke yu	1
+宣介	xuan jie	1
+宣誓供词证明	xuan shi gong ci zheng ming	1
+宣认	xuan ren	1
+宣道	xuan dao	1
+室町	shi ting	1
+宦骑	huan qi	1
+宪制	xian zhi	1
+宪政主义	xian zheng zhu yi	1
+宫崎	gong qi	1
+宰予	zai yu	1
+害肚子	hai du zi	1
+宴乐	yan le	1
+宴飨	yan xiang	1
+宵征	xiao zheng	1
+家乐氏	jia le shi	1
+家亲	jia qin	1
+家佣	jia yong	1
+家僮	jia tong	1
+家儿	jia er	1
+家八哥	jia ba ge	1
+家叔	jia shu	1
+家妇	jia fu	1
+家姑	jia gu	1
+家姬	jia ji	1
+家居卖场	jia ju mai chang	1
+家弟	jia di	1
+家数	jia shu	1
+家灶	jia zao	1
+家爷	jia ye	1
+家老	jia lao	1
+家舅	jia jiu	1
+家语	jia yu	1
+家赀万贯	jia zi wan guan	1
+家轿	jia jiao	1
+家长家短	jia chang jia duan	1
+家鸦	jia ya	1
+家鸭绿头鸭	jia ya lv tou ya	1
+容克	rong ke	1
+宽减	kuan jian	1
+宽口	kuan kou	1
+宽嘴鹟莺	kuan zui weng ying	1
+宽弘	kuan hong	1
+宽斧	kuan fu	1
+宽洪大度	kuan hong da du	1
+宽洪大量	kuan hong da liang	1
+宽爽	kuan shuang	1
+宾士	bin shi	1
+宾天	bin tian	1
+宾果	bin guo	1
+宾治	bin zhi	1
+宿世	su shi	1
+宿务语	su wu yu	1
+宿愿	su yuan	1
+宿昔	su xi	1
+宿缘	su yuan	1
+宿酒	su jiu	1
+宿雾	su wu	1
+宿雾语	su wu yu	1
+寂寂	ji ji	1
+寄名	ji ming	1
+寄女	ji nv	1
+寄子	ji zi	1
+寄母	ji mu	1
+寄父	ji fu	1
+寄物	ji wu	1
+寄物柜	ji wu gui	1
+寄迹	ji ji	1
+寄销	ji xiao	1
+寄顿	ji dun	1
+密县	mi xian	1
+密帐	mi zhang	1
+密恐	mi kong	1
+密斯脱	mi si tuo	1
+密道	mi dao	1
+寇攘	kou rang	1
+富孀	fu shuang	1
+富时	fu shi	1
+富铁土	fu tie tu	1
+寒荆	han jing	1
+察察	cha cha	1
+寸口	cun kou	1
+对世权	dui shi quan	1
+对亲	dui qin	1
+对刺	dui ci	1
+对号座	dui hao zuo	1
+对合	dui he	1
+对工	dui gong	1
+对幺	dui yao	1
+对应词	dui ying ci	1
+对映异构体	dui ying yi gou ti	1
+对案	dui an	1
+对版	dui ban	1
+对美	dui mei	1
+对课	dui ke	1
+对谈	dui tan	1
+对马	dui ma	1
+寻水术	xun shui shu	1
+导乐	dao le	1
+导出范畴	dao chu fan chou	1
+导戏	dao xi	1
+导护	dao hu	1
+导正	dao zheng	1
+导盲砖	dao mang zhuan	1
+导盲道	dao mang dao	1
+寿糕	shou gao	1
+封尘	feng chen	1
+封底里	feng di li	1
+封裹	feng guo	1
+封里	feng li	1
+将牌	jiang pai	1
+尉缭	wei liao	1
+尊亲属	zun qin shu	1
+尊公	zun gong	1
+尊命	zun ming	1
+尊鱼	zun yu	1
+小儿经	xiao er jing	1
+小嗓	xiao sang	1
+小夜	xiao ye	1
+小太太	xiao tai tai	1
+小孩堤防	xiao hai di fang	1
+小尽	xiao jin	1
+小己	xiao ji	1
+小建	xiao jian	1
+小弹	xiao dan	1
+小技	xiao ji	1
+小折刀	xiao zhe dao	1
+小拐	xiao guai	1
+小支气管	xiao zhi qi guan	1
+小攻	xiao gong	1
+小斑啄木鸟	xiao ban zhuo mu niao	1
+小昊	xiao hao	1
+小杓鹬	xiao shao yu	1
+小松菜	xiao song cai	1
+小渊	xiao yuan	1
+小游	xiao you	1
+小滨鹬	xiao bin yu	1
+小灰山椒鸟	xiao hui shan jiao niao	1
+小田鸡	xiao tian ji	1
+小登	xiao deng	1
+小白腰雨燕	xiao bai yao yu yan	1
+小白额雁	xiao bai e yan	1
+小盘尾	xiao pan wei	1
+小绒鸭	xiao rong ya	1
+小美洲鸵	xiao mei zhou tuo	1
+小胖爪	xiao pang zhua	1
+小薰	xiao xun	1
+小蜜	xiao mi	1
+小蝗莺	xiao huang ying	1
+小转	xiao zhuan	1
+小辈子	xiao bei zi	1
+小韵	xiao yun	1
+小颚	xiao e	1
+小鬟	xiao huan	1
+小鸦鹃	xiao ya juan	1
+小鸨	xiao bao	1
+小鹃鸠	xiao juan jiu	1
+小黄脚鹬	xiao huang jiao yu	1
+小黑领噪鹛	xiao hei ling zao mei	1
+小𥻗子	xiao cha zi	1
+少东	shao dong	1
+少块肉	shao kuai rou	1
+少放	shao fang	1
+少民	shao min	1
+尔德	er de	1
+尖头鱥	jian tou gui	1
+尖尾滨鹬	jian wei bin yu	1
+尖新	jian xin	1
+尖窄	jian zhai	1
+尖管面	jian guan mian	1
+尘云	chen yun	1
+尚比亚	shang bi ya	1
+尚飨	shang xiang	1
+尝粪	chang fen	1
+尤坎	you kan	1
+尤尔钦科	you er qin ke	1
+尤德	you de	1
+尤指	you zhi	1
+尤诟	you gou	1
+尬意	ga yi	1
+尬电	ga dian	1
+尬笑	ga xiao	1
+就业安定费	jiu ye an ding fei	1
+就便	jiu bian	1
+就口	jiu kou	1
+就口杯盖	jiu kou bei gai	1
+就服	jiu fu	1
+就正	jiu zheng	1
+尸禄	shi lu	1
+尸罗	shi luo	1
+尻骨	kao gu	1
+尼人	ni ren	1
+尼古西亚	ni gu xi ya	1
+尼哥	ni ge	1
+尼散月	ni san yue	1
+尼日	ni ri	1
+尼泊尔王国	ni bo er wang guo	1
+尼泊尔鹪鹛	ni bo er jiao mei	1
+尼苏	ni su	1
+尼雅	ni ya	1
+尽性	jin xing	1
+尽致	jin zhi	1
+尽调	jin diao	1
+尽饱	jin bao	1
+尾击	wei ji	1
+尾注	wei zhu	1
+尾班	wei ban	1
+尾缀	wei zhui	1
+局部作用域	ju bu zuo yong yu	1
+局麻	ju ma	1
+屁精	pi jing	1
+屁轻	pi qing	1
+层压式推销	ceng ya shi tui xiao	1
+层子	ceng zi	1
+层岩	ceng yan	1
+屄屄	bi bi	1
+居位	ju wei	1
+居宅	ju zhai	1
+居经	ju jing	1
+屈伦博赫	qu lun bo he	1
+屈体	qu ti	1
+屈尊俯就	qu zun fu jiu	1
+屈挠	qu nao	1
+屎意	shi yi	1
+屎蚵螂	shi ke lang	1
+展列	zhan lie	1
+展帆	zhan fan	1
+展限	zhan xian	1
+属世	shu shi	1
+属文	zhu wen	1
+属音	shu yin	1
+屠场	tu chang	1
+屠毒	tu du	1
+屡加	lv jia	1
+屯区	tun qu	1
+屯昌	tun chang	1
+屯特	tun te	1
+山埃	shan ai	1
+山奈	shan nai	1
+山斗	shan dou	1
+山本头	shan ben tou	1
+山狮	shan shi	1
+山瑞	shan rui	1
+山皇鸠	shan huang jiu	1
+山精	shan jing	1
+山莓	shan mei	1
+山蓝仙鹟	shan lan xian weng	1
+山谷市	shan gu shi	1
+山达基	shan da ji	1
+山阿	shan e	1
+山青水灵	shan qing shui ling	1
+山鹨	shan liu	1
+岁俸	sui feng	1
+岁计	sui ji	1
+岁计余绌	sui ji yu chu	1
+岁阑	sui lan	1
+岌嶪	ji ye	1
+岐阜	qi fu	1
+岑彭	cen peng	1
+岔调	cha diao	1
+岛鸫	dao dong	1
+岩仓	yan cang	1
+岩壑	yan he	1
+岩崎	yan qi	1
+岩床	yan chuang	1
+岩径	yan jing	1
+岩手	yan shou	1
+岩滨鹬	yan bin yu	1
+岩燕	yan yan	1
+岩降	yan jiang	1
+岩鹭	yan lu	1
+岭𫶕	ling ying	1
+岱宗	dai zong	1
+峇厘	ba li	1
+峇拉煎	ba la jian	1
+峇里	ba li	1
+峒室	dong shi	1
+峚山	mi shan	1
+峨嵋拳	e mei quan	1
+峨嵋鹟莺	e mei weng ying	1
+峰火台	feng huo tai	1
+峰线	feng xian	1
+峻厉	jun li	1
+崔萤	cui ying	1
+崖州	ya zhou	1
+崩决	beng jue	1
+崩大碗	beng da wan	1
+崩症	beng zheng	1
+崩老头	beng lao tou	1
+崩陷	beng xian	1
+崭晴	zhan qing	1
+嵞山	tu shan	1
+川党	chuan dang	1
+川外	chuan wai	1
+川崎	chuan qi	1
+川泽	chuan ze	1
+川褐头山雀	chuan he tou shan que	1
+川谷	chuan gu	1
+川震	chuan zhen	1
+川鲁粤苏浙闽湘徽	chuan lu yue su zhe min xiang hui	1
+州伯	zhou bo	1
+工作管理员	gong zuo guan li yuan	1
+工寮	gong liao	1
+工质	gong zhi	1
+左右共利	zuo you gong li	1
+左右勾拳	zuo you gou quan	1
+左字头	zuo zi tou	1
+左弯右拐	zuo wan you guai	1
+巧人	qiao ren	1
+巨䴓	ju shi	1
+巨亨	ju heng	1
+巨嘴沙雀	ju zui sha que	1
+巨嘴短翅莺	ju zui duan chi ying	1
+巨无霸指数	ju wu ba zhi shu	1
+巨无霸汉堡包指数	ju wu ba han bao bao zhi shu	1
+巨海扇蛤	ju hai shan ge	1
+巨蠹	ju du	1
+巨防	ju fang	1
+巩县	gong xian	1
+巫毒	wu du	1
+巫统	wu tong	1
+巫裔	wu yi	1
+巫觋	wu xi	1
+差商	cha shang	1
+差讹	cha e	1
+差谬	cha miu	1
+己糖	ji tang	1
+巴仙	ba xian	1
+巴先	ba xian	1
+巴克拉瓦	ba ke la wa	1
+巴克科斯	ba ke ke si	1
+巴利	ba li	1
+巴刹	ba sha	1
+巴力	ba li	1
+巴力门	ba li men	1
+巴卡拉瓦	ba ka la wa	1
+巴县	ba xian	1
+巴哥	ba ge	1
+巴婆果	ba po guo	1
+巴录	ba lu	1
+巴戟	ba ji	1
+巴扎	ba zha	1
+巴拉马利波	ba la ma li bo	1
+巴新	ba xin	1
+巴氏涂片	ba shi tu pian	1
+巴生	ba sheng	1
+巴纽	ba niu	1
+巴莫	ba mo	1
+巴贝氏虫病	ba bei shi chong bing	1
+巴达木	ba da mu	1
+巴里	ba li	1
+巴闭	ba bi	1
+巴阿	ba a	1
+巴音布克草原	ba yin bu ke cao yuan	1
+巷弄	xiang long	1
+巽他语	xun ta yu	1
+市丈	shi zhang	1
+市分	shi fen	1
+市厘	shi li	1
+市引	shi yin	1
+市撮	shi cuo	1
+市曹	shi cao	1
+布伍	bu wu	1
+布伦轻机枪	bu lun qing ji qiang	1
+布偶装	bu ou zhuang	1
+布吉纳法索	bu ji na fa suo	1
+布城	bu cheng	1
+布局投手	bu ju tou shou	1
+布巾	bu jin	1
+布希	bu xi	1
+布希威克	bu xi wei ke	1
+布希鞋	bu xi xie	1
+布建	bu jian	1
+布拉提斯拉瓦	bu la ti si la wa	1
+布斐	bu fei	1
+布朗克士	bu lang ke shi	1
+布松布拉	bu song bu la	1
+布格麦	bu ge mai	1
+布氏非鲫	bu shi fei ji	1
+布氏鹨	bu shi liu	1
+布莱叶	bu lai ye	1
+布莱氏鹨	bu lai shi liu	1
+布袋弹	bu dai dan	1
+布鲁克海文实验室	bu lu ke hai wen shi yan shi	1
+布鲁姆斯伯里	bu lu mu si bo li	1
+布鲁特斯	bu lu te si	1
+帆伞	fan san	1
+师丈	shi zhang	1
+师古	shi gu	1
+师座	shi zuo	1
+希仁	xi ren	1
+希洪	xi hong	1
+希神	xi shen	1
+帏幕	wei mu	1
+帐帘	zhang lian	1
+帑藏	tang zang	1
+帕利基尔	pa li ji er	1
+帕夏	pa xia	1
+帕德嫩神庙	pa de nen shen miao	1
+帕果帕果	pa guo pa guo	1
+帕玛森	pa ma sen	1
+帕能	pa neng	1
+帕马森	pa ma sen	1
+帖服	tie fu	1
+帛琉	bo liu	1
+帛金	bo jin	1
+帝乙	di yi	1
+帝俊	di jun	1
+带扣	dai kou	1
+带气	dai qi	1
+带状电缆	dai zhuang dian lan	1
+带种	dai zhong	1
+带调	dai diao	1
+带赛	dai sai	1
+带霉	dai mei	1
+带露	dai lu	1
+帮同	bang tong	1
+帮浦	bang pu	1
+常俸	chang feng	1
+常时	chang shi	1
+常春藤学府	chang chun teng xue fu	1
+常模	chang mo	1
+常法	chang fa	1
+常道	chang dao	1
+常项	chang xiang	1
+帹暆	sha yi	1
+帽匠	mao jiang	1
+幕间	mu jian	1
+干俸	gan feng	1
+干叶	gan ye	1
+干旱土	gan han tu	1
+干材	gan cai	1
+干案	gan an	1
+干潮	gan chao	1
+干癣	gan xuan	1
+干话	gan hua	1
+平人	ping ren	1
+平减	ping jian	1
+平印	ping yin	1
+平原鹨	ping yuan liu	1
+平均成本法	ping jun cheng ben fa	1
+平坟	ping fen	1
+平成	ping cheng	1
+平抚	ping fu	1
+平摆	ping bai	1
+平方平均数	ping fang ping jun shu	1
+平权措施	ping quan cuo shi	1
+平芜	ping wu	1
+平行计算	ping xing ji suan	1
+平锅	ping guo	1
+年上	nian shang	1
+年较差	nian jiao cha	1
+年过	nian guo	1
+年青	nian qing	1
+并发计算	bing fa ji suan	1
+并坐	bing zuo	1
+并条	bing tiao	1
+并激	bing ji	1
+并系群	bing xi qun	1
+并纱	bing sha	1
+并臻	bing zhen	1
+幸运信	xing yun xin	1
+幸运曲奇	xing yun qu qi	1
+幺二	yao er	1
+幺女	yao nv	1
+幺点	yao dian	1
+幻数	huan shu	1
+幻肢	huan zhi	1
+幼仔	you zai	1
+幼妹	you mei	1
+幼弟	you di	1
+幼马	you ma	1
+幽囹	you ling	1
+幽浮迷	you fu mi	1
+幽绿	you lv	1
+广九	guang jiu	1
+广传	guang chuan	1
+广告宣传画	guang gao xuan chuan hua	1
+广子	guang zi	1
+广普	guang pu	1
+广游	guang you	1
+广砚	guang yan	1
+庄荷	zhuang he	1
+庆州	qing zhou	1
+庇古	bi gu	1
+庇祐	bi you	1
+床友	chuang you	1
+床技	chuang ji	1
+床笫之事	chuang zi zhi shi	1
+床虱	chuang shi	1
+床铃	chuang ling	1
+库德	ku de	1
+库德斯坦	ku de si tan	1
+库纳	ku na	1
+库页岛柳莺	ku ye dao liu ying	1
+应变管理	ying bian guan li	1
+应召站	ying zhao zhan	1
+应名	ying ming	1
+应计	ying ji	1
+应计基础	ying ji ji chu	1
+底汁	di zhi	1
+底界	di jie	1
+底阀	di fa	1
+底限	di xian	1
+店伙	dian huo	1
+庚糖	geng tang	1
+府幕	fu mu	1
+府试	fu shi	1
+庞克	pang ke	1
+庞兹	pang zi	1
+庞培	pang pei	1
+庞德街	pang de jie	1
+废时	fei shi	1
+废统	fei tong	1
+度估	du gu	1
+度姑	du gu	1
+座垫	zuo dian	1
+座堂	zuo tang	1
+座生水母	zuo sheng shui mu	1
+座车	zuo che	1
+庶妻	shu qi	1
+庶室	shu shi	1
+康乃狄克	kang nai di ke	1
+康乾宗迦峰	kang qian zong jia feng	1
+康健	kang jian	1
+康养	kang yang	1
+康区	kang qu	1
+康强	kang qiang	1
+康泰	kang tai	1
+康白度	kang bai du	1
+廊庑	lang wu	1
+廊酒	lang jiu	1
+廥仓	kuai cang	1
+延发	yan fa	1
+延坪岛	yan ping dao	1
+延接	yan jie	1
+延脑	yan nao	1
+延音线	yan yin xian	1
+建商	jian shang	1
+建基	jian ji	1
+建物	jian wu	1
+廿八躔	nian ba chan	1
+开先	kai xian	1
+开口成脏	kai kou cheng zang	1
+开味	kai wei	1
+开地	kai di	1
+开敞	kai chang	1
+开旷	kai kuang	1
+开晴	kai qing	1
+开杆	kai gan	1
+开皌	kai mo	1
+开站	kai zhan	1
+开筵	kai yan	1
+开红盘	kai hong pan	1
+开许	kai xu	1
+开酒费	kai jiu fei	1
+开集	kai ji	1
+开首	kai shou	1
+开高叉	kai gao cha	1
+异义	yi yi	1
+异事	yi shi	1
+异像	yi xiang	1
+异卵	yi luan	1
+异女	yi nv	1
+异教	yi jiao	1
+异父	yi fu	1
+异男	yi nan	1
+异龙	yi long	1
+弃取	qi qu	1
+弃市	qi shi	1
+弃核	qi he	1
+弄臣	nong chen	1
+弓状	gong zhuang	1
+弓臂	gong bi	1
+弓虫	gong chong	1
+弓足	gong zu	1
+引叙	yin xu	1
+引号完	yin hao wan	1
+引号完毕	yin hao wan bi	1
+引嫌	yin xian	1
+引征	yin zheng	1
+引着	yin zhao	1
+弗兰西斯	fu lan xi si	1
+弗州	fu zhou	1
+弗氏鸥	fu shi ou	1
+弗莱威厄斯	fu lai wei e si	1
+弗里得里希	fu li de li xi	1
+弗雷	fu lei	1
+张僧繇	zhang seng you	1
+张心	zhang xin	1
+张怡	zhang yi	1
+张戎	zhang rong	1
+张揖	zhang yi	1
+张敞	zhang chang	1
+张秋	zhang qiu	1
+张自烈	zhang zi lie	1
+弥满	mi man	1
+弦数	xian shu	1
+弦论	xian lun	1
+弩兵	nu bing	1
+弪度	jing du	1
+弯月形透镜	wan yue xing tou jing	1
+弯液面	wan ye mian	1
+弯男	wan nan	1
+弱听	ruo ting	1
+弱脉	ruo mai	1
+弹斥	tan chi	1
+弹牙	tan ya	1
+弹纠	tan jiu	1
+弹花	tan hua	1
+强兵	qiang bing	1
+强嘴	jiang zui	1
+强流	qiang liu	1
+强辩到底	qiang bian dao di	1
+归仁	gui ren	1
+归因理论	gui yin li lun	1
+归正	gui zheng	1
+归牧	gui mu	1
+归零地	gui ling di	1
+当做	dang zuo	1
+当官不为民做主不如回家卖红薯	dang guan bu wei min zuo zhu bu ru hui jia mai hong shu	1
+当当车	dang dang che	1
+当断即断	dang duan ji duan	1
+当牛作马	dang niu zuo ma	1
+当责	dang ze	1
+当驾	dang jia	1
+彝器	yi qi	1
+形上	xing shang	1
+形婚	xing hun	1
+形容词短语	xing rong ci duan yu	1
+形容辞	xing rong ci	1
+形核	xing he	1
+形符	xing fu	1
+形译	xing yi	1
+形质	xing zhi	1
+彩声	cai sheng	1
+彩弹	cai dan	1
+彩泥	cai ni	1
+彩虹吸蜜鹦鹉	cai hong xi mi ying wu	1
+彩虹族群	cai hong zu qun	1
+彩虹行动	cai hong xing dong	1
+彩蚌	cai bang	1
+彩鹳	cai guan	1
+彪休	biao xiu	1
+彪壮	biao zhuang	1
+彪焕	biao huan	1
+彪蒙	biao meng	1
+彬蔚	bin wei	1
+彭亨	peng heng	1
+彭勃	peng bo	1
+彭博	peng bo	1
+彭斯	peng si	1
+彭湖岛	peng hu dao	1
+彰彰	zhang zhang	1
+影响层面	ying xiang ceng mian	1
+影射小说	ying she xiao shuo	1
+彷徉	pang yang	1
+役男	yi nan	1
+往初	wang chu	1
+往古	wang gu	1
+往复锯	wang fu ju	1
+往来帐户	wang lai zhang hu	1
+往程	wang cheng	1
+往迹	wang ji	1
+征传	zheng zhuan	1
+征士	zheng shi	1
+征实	zheng shi	1
+征彸	zheng zhong	1
+征才	zheng cai	1
+征旆	zheng pei	1
+征状	zheng zhuang	1
+征衣	zheng yi	1
+征衫	zheng shan	1
+征马	zheng ma	1
+征驾	zheng jia	1
+径庭	jing ting	1
+径迹	jing ji	1
+待乙妥	dai yi tuo	1
+待复	dai fu	1
+待用餐	dai yong can	1
+待要	dai yao	1
+待解	dai jie	1
+徐俊	xu jun	1
+徐星	xu xing	1
+徐铉	xu xuan	1
+徒步区	tu bu qu	1
+得中	de zhong	1
+得便宜卖乖	de pian yi mai guai	1
+得可以	de ke yi	1
+得所应得	de suo ying de	1
+得文	de wen	1
+得无	de wu	1
+得气	de qi	1
+得瑟	de se	1
+得直	de zhi	1
+得着	de zhao	1
+得色	de se	1
+得证	de zheng	1
+御便当	yu bian dang	1
+御戎	yu rong	1
+御手	yu shou	1
+御批	yu pi	1
+御用大律师	yu yong da lv shi	1
+御酒	yu jiu	1
+御饭团	yu fan tuan	1
+循分	xun fen	1
+循道宗	xun dao zong	1
+微劈恩	wei pi en	1
+微囊	wei nang	1
+微径	wei jing	1
+微整	wei zheng	1
+微溶	wei rong	1
+微菌	wei jun	1
+微速摄影	wei su she ying	1
+徯径	xi jing	1
+德三	de san	1
+德仁	de ren	1
+德克萨斯	de ke sa si	1
+德勒斯登	de le si deng	1
+德古西加巴	de gu xi jia ba	1
+德国标准化学会	de guo biao zhun hua xue hui	1
+德国结	de guo jie	1
+德士	de shi	1
+德川	de chuan	1
+德布罗意波	de bu luo yi bo	1
+德干	de gan	1
+德性	de xing	1
+德拉克罗瓦	de la ke luo wa	1
+德梅因	de mei yin	1
+德航	de hang	1
+德里	de li	1
+徽语	hui yu	1
+心动女	xin dong nv	1
+心劲	xin jin	1
+心叶椴	xin ye duan	1
+心学	xin xue	1
+心智图	xin zhi tu	1
+心根	xin gen	1
+心秀	xin xiu	1
+心绪不佳	xin xu bu jia	1
+心跳过缓	xin tiao guo huan	1
+心轮	xin lun	1
+心道	xin dao	1
+心锚	xin mao	1
+忌羡	ji xian	1
+忍耻	ren chi	1
+志怪	zhi guai	1
+志贺氏菌病	zhi he shi jun bing	1
+忘八旦	wang ba dan	1
+忘八蛋	wang ba dan	1
+忘机	wang ji	1
+忘餐	wang can	1
+忠清	zhong qing	1
+快测	kuai ce	1
+快消	kuai xiao	1
+快炒店	kuai chao dian	1
+快煮壶	kuai zhu hu	1
+快熟面	kuai shu mian	1
+快碳	kuai tan	1
+快筛	kuai shai	1
+快速筛检	kuai su shai jian	1
+快速诊断测试	kuai su zhen duan ce shi	1
+快锅	kuai guo	1
+快闪党	kuai shan dang	1
+快闪存储器	kuai shan cun chu qi	1
+快闪记忆体盘	kuai shan ji yi ti pan	1
+念日	nian ri	1
+念珠菌症	nian zhu jun zheng	1
+忽哨	hu shao	1
+忽布	hu bu	1
+忿懑	fen men	1
+怀妊	huai ren	1
+怀氏虎鸫	huai shi hu dong	1
+怀禄	huai lu	1
+态子	tai zi	1
+态射	tai she	1
+态样	tai yang	1
+怅怅然	chang chang ran	1
+怐愗	kou mao	1
+怒恨	nu hen	1
+怙恃	hu shi	1
+思维地图	si wei di tu	1
+怡保	yi bao	1
+急板	ji ban	1
+急欲	ji yu	1
+急驰	ji chi	1
+性乐	xing le	1
+性伴	xing ban	1
+性同一性障碍	xing tong yi xing zhang ai	1
+性同意	xing tong yi	1
+性器期	xing qi qi	1
+性地	xing di	1
+性媾	xing gou	1
+性物恋	xing wu lian	1
+性玩物	xing wan wu	1
+性蕾期	xing lei qi	1
+性行	xing xing	1
+怨命	yuan ming	1
+怨忿	yuan fen	1
+怪咖	guai ka	1
+怪手	guai shou	1
+怪秘	guai mi	1
+怯子	qie zi	1
+怵惧	chu ju	1
+总体经济学	zong ti jing ji xue	1
+总汇三明治	zong hui san ming zhi	1
+总述	zong shu	1
+恋旧情结	lian jiu qing jie	1
+恋童犯	lian tong fan	1
+恋童者	lian tong zhe	1
+恋综	lian zong	1
+恍神	huang shen	1
+恐共	kong gong	1
+恐慌发作	kong huang fa zuo	1
+恐攻	kong gong	1
+恐艾	kong ai	1
+恐血症	kong xue zheng	1
+恒力	heng li	1
+恒压二极管	heng ya er ji guan	1
+恣欲	zi yu	1
+恤匮	xu kui	1
+恤嫠	xu li	1
+恨嫁	hen jia	1
+恨恶	hen wu	1
+恩俸	en feng	1
+恩客	en ke	1
+恩慈	en ci	1
+恩眄	en mian	1
+恩膏	en gao	1
+恪慎	ke shen	1
+恬和	tian he	1
+恬愉	tian yu	1
+恬波	tian bo	1
+恬漠	tian mo	1
+恬畅	tian chang	1
+恬退	tian tui	1
+恬逸	tian yi	1
+恬雅	tian ya	1
+息争	xi zheng	1
+息屏	xi ping	1
+恰亚诺夫	qia ya nuo fu	1
+恰合	qia he	1
+恰吉	qia ji	1
+恶创	e chuang	1
+恶口	e kou	1
+恶岁	e sui	1
+恶性转移	e xing zhuan yi	1
+恶恨	wu hen	1
+恶损	e sun	1
+恶整	e zheng	1
+恶水	e shui	1
+恶狠	e hen	1
+恶相	e xiang	1
+恶誓	e shi	1
+恶辣	e la	1
+恶迹	e ji	1
+恺悌	kai ti	1
+恺撒	kai sa	1
+悌友	ti you	1
+悌睦	ti mu	1
+悖时	bei shi	1
+悟入	wu ru	1
+悦纳	yue na	1
+悦色	yue se	1
+悬岩	xuan yan	1
+悬带	xuan dai	1
+悬荡	xuan dang	1
+悭俭	qian jian	1
+悲哽	bei geng	1
+悲恻	bei ce	1
+悸栗	ji li	1
+情人果	qing ren guo	1
+情勒	qing le	1
+情定	qing ding	1
+情志	qing zhi	1
+情搜	qing sou	1
+情绪智商	qing xu zhi shang	1
+情资	qing zi	1
+惊急	jing ji	1
+惊惕	jing ti	1
+惊槑	jing dai	1
+惊痫	jing xian	1
+惊赏	jing shang	1
+惊车	jing che	1
+惊逃	jing tao	1
+惕然	ti ran	1
+惛耄	hun mao	1
+惜寸阴	xi cun yin	1
+惜才	xi cai	1
+惠书	hui shu	1
+惠施	hui shi	1
+惠誉	hui yu	1
+惨戮	can lu	1
+惨红	can hong	1
+惨酷	can ku	1
+惫倦	bei juan	1
+惫懒	bei lan	1
+惫赖	bei lai	1
+想像	xiang xiang	1
+想像力	xiang xiang li	1
+想当然尔	xiang dang ran er	1
+惹起	re qi	1
+愈复	yu fu	1
+意乐	yi le	1
+意即	yi ji	1
+意大利青酱	yi da li qing jiang	1
+意式	yi shi	1
+意式奶冻	yi shi nai dong	1
+意念移物	yi nian yi wu	1
+意旨	yi zhi	1
+意符	yi fu	1
+意谓	yi wei	1
+愚孝	yu xiao	1
+愚弱	yu ruo	1
+愚意	yu yi	1
+愚騃	yu ai	1
+感性工学	gan xing gong xue	1
+感质	gan zhi	1
+愣干	leng gan	1
+愣说	leng shuo	1
+慈济	ci ji	1
+慈蔼	ci ai	1
+慑人	she ren	1
+慕丝	mu si	1
+慕洋犬	mu yang quan	1
+慢性疲劳症候群	man xing pi lao zheng hou qun	1
+慢碳	man tan	1
+慢速摄影	man su she ying	1
+慢长	man chang	1
+憷场	chu chang	1
+憷头	chu tou	1
+憾恨	han hen	1
+懂局	dong ju	1
+懊𢙐	ao nao	1
+懑然	men ran	1
+懒癌	lan ai	1
+懮虑	you lv	1
+懿亲	yi qin	1
+戆督	gang du	1
+戈氏金丝燕	ge shi jin si yan	1
+戈船	ge chuan	1
+戈雷	ge lei	1
+戎事	rong shi	1
+戎羯	rong jie	1
+戏偶	xi ou	1
+戏剧化人格违常	xi ju hua ren ge wei chang	1
+成人向	cheng ren xiang	1
+成份股	cheng fen gu	1
+成化	cheng hua	1
+成县	cheng xian	1
+成圈	cheng quan	1
+成圣	cheng sheng	1
+成实宗	cheng shi zong	1
+成层	cheng ceng	1
+成样	cheng yang	1
+成渝	cheng yu	1
+成田	cheng tian	1
+成蛹	cheng yong	1
+成话	cheng hua	1
+成都体育大学	cheng du ti yu da xue	1
+我勒个去	wo le ge qu	1
+我曹	wo cao	1
+戒命	jie ming	1
+戒子	jie zi	1
+戒忌	jie ji	1
+戒治所	jie zhi suo	1
+戒绝	jie jue	1
+戒行	jie xing	1
+或体	huo ti	1
+或称	huo cheng	1
+战兢	zhan jing	1
+战团	zhan tuan	1
+战抖	zhan dou	1
+战酣	zhan han	1
+戚族	qi zu	1
+截塔	jie ta	1
+截夺	jie duo	1
+戮力	lu li	1
+戳刺感	chuo ci gan	1
+戳咕	chuo gu	1
+戳搭	chuo da	1
+戳痛点	chuo tong dian	1
+戳祸	chuo huo	1
+戴表	dai biao	1
+户限	hu xian	1
+戽水	hu shui	1
+戾龙	li long	1
+房下	fang xia	1
+房仲	fang zhong	1
+房劳	fang lao	1
+房牙	fang ya	1
+所多	suo duo	1
+所用非人	suo yong fei ren	1
+扁嘴海雀	bian zui hai que	1
+扁坯	bian pi	1
+扁穴	bian xue	1
+扁虱	bian shi	1
+扇风耳朵	shan feng er duo	1
+手交	shou jiao	1
+手制	shou zhi	1
+手帐	shou zhang	1
+手式	shou shi	1
+手影	shou ying	1
+手排	shou pai	1
+手掣	shou che	1
+手摇柄	shou yao bing	1
+手摇饮料	shou yao yin liao	1
+手术镊	shou shu nie	1
+手机条码	shou ji tiao ma	1
+手活	shou huo	1
+手用	shou yong	1
+手章	shou zhang	1
+手缝	shou feng	1
+手钻	shou zuan	1
+手锤	shou chui	1
+才媛	cai yuan	1
+才德	cai de	1
+才然	cai ran	1
+扎住	zha zhu	1
+扎扎	zha zha	1
+扎款	zha kuan	1
+扎穿	zha chuan	1
+扎马剌丁	za ma la ding	1
+扑袭	pu xi	1
+扑责	pu ze	1
+扒搂	pa lou	1
+扒灰	pa hui	1
+扒粪	pa fen	1
+扒饭	pa fan	1
+打兑	da dui	1
+打兰	da lan	1
+打勾	da gou	1
+打口	da kou	1
+打哄	da hong	1
+打响名号	da xiang ming hao	1
+打哑语	da ya yu	1
+打坐坡	da zuo po	1
+打女	da nv	1
+打奶	da nai	1
+打层次	da ceng ci	1
+打席	da xi	1
+打手语	da shou yu	1
+打把势	da ba shi	1
+打抛	da pao	1
+打抛猪	da pao zhu	1
+打拍	da pai	1
+打拱作揖	da gong zuo yi	1
+打档	da dang	1
+打档车	da dang che	1
+打混	da hun	1
+打碟师	da die shi	1
+打箍	da gu	1
+打胶枪	da jiao qiang	1
+打薄剪刀	da bao jian dao	1
+打赖	da lai	1
+打趔趄	da lie qie	1
+打顿	da dun	1
+打麻雀运动	da ma que yun dong	1
+托业	tuo ye	1
+托勒玫	tuo le mei	1
+托卡塔	tuo ka ta	1
+托尔斯港	tuo er si gang	1
+托拉尔	tuo la er	1
+托班	tuo ban	1
+托皮卡	tuo pi ka	1
+托育	tuo yu	1
+扣带回	kou dai hui	1
+扣应	kou ying	1
+扣查	kou cha	1
+扣问	kou wen	1
+扦脚	qian jiao	1
+执绋	zhi fu	1
+执飞	zhi fei	1
+扩列	kuo lie	1
+扩及	kuo ji	1
+扩表	kuo biao	1
+扬召	yang zhao	1
+扬基	yang ji	1
+扬菜	yang cai	1
+扯直	che zhi	1
+扯鸡巴蛋	che ji ba dan	1
+扳价	ban jia	1
+扳罾	ban zeng	1
+扳钳	ban qian	1
+扶余	fu yu	1
+扶南	fu nan	1
+扶揄	fu yu	1
+扶犁	fu li	1
+扶箕	fu ji	1
+批价	pi jia	1
+批卷	pi juan	1
+批命	pi ming	1
+批荡	pi dang	1
+批萨	pi sa	1
+批踢踢	pi ti ti	1
+批踢踢实业坊	pi ti ti shi ye fang	1
+找见	zhao jian	1
+承乏	cheng fa	1
+承头	cheng tou	1
+承籍	cheng ji	1
+承让人	cheng rang ren	1
+承销利差	cheng xiao li cha	1
+承销店	cheng xiao dian	1
+承销货物	cheng xiao huo wu	1
+承顺	cheng shun	1
+技佐	ji zuo	1
+技士	ji shi	1
+技职	ji zhi	1
+抃悦	bian yue	1
+抄经士	chao jing shi	1
+抄近	chao jin	1
+抄靶子	chao ba zi	1
+把屎	ba shi	1
+把心放在肚子里	ba xin fang zai du zi li	1
+把拔	ba ba	1
+把方便当随便	ba fang bian dang sui bian	1
+把立	ba li	1
+把袂	ba mei	1
+抑且	yi qie	1
+抑塞	yi se	1
+抓力	zhua li	1
+抓嫖	zhua piao	1
+抓搔	zhua sao	1
+抓猴	zhua hou	1
+抓耳	zhua er	1
+抓饼	zhua bing	1
+投保方	tou bao fang	1
+投开票所	tou kai piao suo	1
+投杀	tou sha	1
+投票匦	tou piao gui	1
+投票间	tou piao jian	1
+抖瑟	dou se	1
+抖缩	dou suo	1
+抗母	kang mu	1
+抗直	kang zhi	1
+抗耐甲氧西林金葡菌	kang nai jia yang xi lin jin pu jun	1
+折反射望远镜	zhe fan she wang yuan jing	1
+折奏	zhe zou	1
+折射望远镜	zhe she wang yuan jing	1
+折挫	zhe cuo	1
+折笔	zhe bi	1
+折裙	zhe qun	1
+抚抱	fu bao	1
+抚绥	fu sui	1
+抛体	pao ti	1
+抛散	pao san	1
+抛脸	pao lian	1
+抛补	pao bu	1
+抛费	pao fei	1
+抟沙	tuan sha	1
+抟风	tuan feng	1
+抟饭	tuan fan	1
+抡元	lun yuan	1
+护孔环	hu kong huan	1
+护生	hu sheng	1
+护翼	hu yi	1
+护胫	hu jing	1
+护贝	hu bei	1
+护贝胶膜	hu bei jiao mo	1
+护轨	hu gui	1
+护颈套	hu jing tao	1
+报分	bao fen	1
+报导	bao dao	1
+报帖	bao tie	1
+报录	bao lu	1
+报摘	bao zhai	1
+报条	bao tiao	1
+报检	bao jian	1
+报盘	bao pan	1
+报禁	bao jin	1
+报窝	bao wo	1
+报系	bao xi	1
+报纸报导	bao zhi bao dao	1
+报道摄影师	bao dao she ying shi	1
+披索	pi suo	1
+抬显	tai xian	1
+抱睡	bao shui	1
+抱石	bao shi	1
+抱臂	bao bi	1
+抵华	di hua	1
+抵岸	di an	1
+抹消	mo xiao	1
+抹片	mo pian	1
+抽号	chou hao	1
+抽条	chou tiao	1
+抽痛	chou tong	1
+抽认卡	chou ren ka	1
+抽贷	chou dai	1
+拂扫	fu sao	1
+担懮	dan you	1
+担荷	dan he	1
+拆鱼羹	chai yu geng	1
+拇外翻	mu wai fan	1
+拇趾	mu zhi	1
+拈指	nian zhi	1
+拈酸	nian suan	1
+拉冈	la gang	1
+拉呱	la gua	1
+拉德	la de	1
+拉抬	la tai	1
+拉白布条	la bai bu tiao	1
+拉碴	la cha	1
+拉茶	la cha	1
+拉辛	la xin	1
+拉里	la li	1
+拉顿	la dun	1
+拉鲁	la lu	1
+拉鲁湿地国家自然保护区	la lu shi di guo jia zi ran bao hu qu	1
+拊髀	fu bi	1
+拌炒	ban chao	1
+拍婆子	pai po zi	1
+拍客	pai ke	1
+拍电	pai dian	1
+拍谢	pai xie	1
+拎包党	lin bao dang	1
+拒守	ju shou	1
+拒斥	ju chi	1
+拓拔	tuo ba	1
+拔染	ba ran	1
+拔根	ba gen	1
+拔海	ba hai	1
+拔示巴	ba shi ba	1
+拔秧	ba yang	1
+拔萃	ba cui	1
+拔顶	ba ding	1
+拖欧	tuo ou	1
+拖磨	tuo mo	1
+拖移	tuo yi	1
+拖累症	tuo lei zheng	1
+拖链	tuo lian	1
+拖鞋面包	tuo xie mian bao	1
+拘票	ju piao	1
+拚去	pan qu	1
+拚弃	pan qi	1
+拚死	pan si	1
+拚财	pan cai	1
+拚除	pan chu	1
+招唤	zhao huan	1
+招妓	zhao ji	1
+招怨	zhao yuan	1
+招打	zhao da	1
+招接	zhao jie	1
+招牌纸	zhao pai zhi	1
+招魂旛	zhao hun fan	1
+拜魔	bai mo	1
+拟具	ni ju	1
+拟声	ni sheng	1
+拟大朱雀	ni da zhu que	1
+拟游隼	ni you sun	1
+拟球	ni qiu	1
+拢攥	long zuan	1
+拢火	long huo	1
+拣信室	jian xin shi	1
+拣饮择食	jian yin ze shi	1
+拦检	lan jian	1
+拦精灵	lan jing ling	1
+拨奏	bo zou	1
+拨接	bo jie	1
+拨空	bo kong	1
+择刺	zhai ci	1
+择定	ze ding	1
+括线	kuo xian	1
+拭子	shi zi	1
+拭抹	shi mo	1
+拱墩	gong dun	1
+拱柱	gong zhu	1
+拱点	gong dian	1
+拳交	quan jiao	1
+拶刑	zan xing	1
+拶榨	za zha	1
+拷掠	kao lve	1
+拷花	kao hua	1
+拼卡	pin ka	1
+拼婚	pin hun	1
+拼房	pin fang	1
+拼攒	pin cuan	1
+拼餐	pin can	1
+拽姐	zhuai jie	1
+拽步	zhuai bu	1
+拾零	shi ling	1
+拿捕	na bu	1
+拿索	na suo	1
+拿顺	na shun	1
+持方	chi fang	1
+挂兰	gua lan	1
+挂褡	gua da	1
+指交	zhi jiao	1
+指到	zhi dao	1
+指奸	zhi jian	1
+指居	zhi ju	1
+指征	zhi zheng	1
+指授	zhi shou	1
+指摹	zhi mo	1
+指检	zhi jian	1
+指模	zhi mo	1
+指界	zhi jie	1
+指疔	zhi ding	1
+指考	zhi kao	1
+指谪	zhi zhe	1
+按天	an tian	1
+按察	an cha	1
+按扣	an kou	1
+按立	an li	1
+按诊	an zhen	1
+按赞	an zan	1
+按跷	an qiao	1
+挎兜	kua dou	1
+挑三窝四	tiao san wo si	1
+挑檐	tiao yan	1
+挑高	tiao gao	1
+挖机	wa ji	1
+挖浚	wa jun	1
+挖穴	wa xue	1
+挚切	zhi qie	1
+挠率	nao lv	1
+挠裂	nao lie	1
+挠败	nao bai	1
+挡琅	dang lang	1
+挡郎	dang lang	1
+挡锒	dang lang	1
+挤提	ji ti	1
+挤紧	ji jin	1
+挤落	ji luo	1
+挤踏	ji ta	1
+挥翰	hui han	1
+挨延	ai yan	1
+挨擦	ai ca	1
+挨说	ai shuo	1
+挨踢	ai ti	1
+挫疮	cuo chuang	1
+振频	zhen pin	1
+挹掬	yi ju	1
+挹酌	yi zhuo	1
+挽辞	wan ci	1
+挽额	wan e	1
+捉取	zhuo qu	1
+捉捕	zhuo bu	1
+捉获	zhuo huo	1
+捋臂揎拳	luo bi xuan quan	1
+捏估	nie gu	1
+捐募	juan mu	1
+捐命	juan ming	1
+捐班	juan ban	1
+捐生	juan sheng	1
+捐益表	juan yi biao	1
+捐背	juan bei	1
+捞什子	lao shi zi	1
+损赠	sun zeng	1
+捡骨	jian gu	1
+换刀	huan dao	1
+换单	huan dan	1
+换档键	huan dang jian	1
+换置	huan zhi	1
+捣卖	dao mai	1
+捣腾	dao teng	1
+据报	ju bao	1
+据报导	ju bao dao	1
+据料	ju liao	1
+捶子	chui zi	1
+捷兔	jie tu	1
+捷泳	jie yong	1
+捷语	jie yu	1
+授任	shou ren	1
+授计	shou ji	1
+授证	shou zheng	1
+掉举	diao ju	1
+掉换	diao huan	1
+掌上压	zhang shang ya	1
+掌相	zhang xiang	1
+掌眼	zhang yan	1
+掌镜	zhang jing	1
+排客	pai ke	1
+排屋	pai wu	1
+排插	pai cha	1
+排母	pai mu	1
+排泻	pai xie	1
+排海	pai hai	1
+排犹	pai you	1
+排笙	pai sheng	1
+排翅	pai chi	1
+排舞	pai wu	1
+排走	pai zou	1
+排针	pai zhen	1
+排闷	pai men	1
+掖垣	ye yuan	1
+掖庭	ye ting	1
+掖掖盖盖	ye ye gai gai	1
+掖门	ye men	1
+掘客	jue ke	1
+掠卖	lve mai	1
+探尺	tan chi	1
+探幽发微	tan you fa wei	1
+探雷人员	tan lei ren yuan	1
+接尾词	jie wei ci	1
+接泊车	jie bo che	1
+控规	kong gui	1
+推助	tui zhu	1
+推搪	tui tang	1
+推斥	tui chi	1
+推溯	tui su	1
+推甄	tui zhen	1
+推计	tui ji	1
+推车发动	tui che fa dong	1
+掩样法	yan yang fa	1
+措举	cuo ju	1
+措词	cuo ci	1
+掰直	bai zhi	1
+掳获	lu huo	1
+掷筊	zhi jiao	1
+掷色	zhi shai	1
+掼奶油	guan nai you	1
+揄袂	yu mei	1
+揉制	rou zhi	1
+揉和	rou he	1
+揉磨	rou mo	1
+提列	ti lie	1
+提告	ti gao	1
+提喻法	ti yu fa	1
+提壶芦	ti hu lu	1
+提字器	ti zi qi	1
+提布卢斯	ti bu lu si	1
+提称语	ti cheng yu	1
+提赔	ti pei	1
+提踵	ti zhong	1
+提述	ti shu	1
+插喉	cha hou	1
+插锁	cha suo	1
+揘毕	heng bi	1
+揩擦	kai ca	1
+揪心揪肺	jiu xin jiu fei	1
+揪送	jiu song	1
+揭举	jie ju	1
+揭橥	jie zhu	1
+揭谛	jie di	1
+揭载	jie zai	1
+揭黑	jie hei	1
+揽炒	lan chao	1
+揾食	wen shi	1
+搀假	chan jia	1
+搀兑	chan dui	1
+搀合	chan he	1
+搀和	chan huo	1
+搀杂	chan za	1
+搅打	jiao da	1
+搅珠机	jiao zhu ji	1
+搏感情	bo gan qing	1
+搏髀	bo bi	1
+搔扰	sao rao	1
+搜证	sou zheng	1
+搬唆	ban suo	1
+搬请	ban qing	1
+搬铺	ban pu	1
+搭咕	da gu	1
+搭桌	da zhuo	1
+搭白	da bai	1
+搭缝	da feng	1
+搭连	da lian	1
+搭钩	da gou	1
+搭铁	da tie	1
+搴旗	qian qi	1
+摆晃	bai huang	1
+摆饰	bai shi	1
+摇战	yao zhan	1
+摇电话	yao dian hua	1
+摊商	tan shang	1
+摊头	tan tou	1
+摊提	tan ti	1
+摊钱	tan qian	1
+摔角	shuai jiao	1
+摔跌	shuai die	1
+摘借	zhai jie	1
+摞管	luo guan	1
+摩加迪休	mo jia di xiu	1
+摩城	mo cheng	1
+摩尔斯电码	mo er si dian ma	1
+摩尔门	mo er men	1
+摩尔门经	mo er men jing	1
+摩旅	mo lv	1
+摩梭族	mo suo zu	1
+摩门	mo men	1
+摩鹿加群岛	mo lu jia qun dao	1
+摸八圈	mo ba quan	1
+摸脉	mo mai	1
+摸象	mo xiang	1
+摹声词	mo sheng ci	1
+摹画	mo hua	1
+摺线	zhe xian	1
+撅嘴	jue zui	1
+撇大条	pie da tiao	1
+撇条	pie tiao	1
+撇步	pie bu	1
+撑拒	cheng ju	1
+撑杆	cheng gan	1
+撒哈拉人	sa ha la ren	1
+撒哈拉威	sa ha la wei	1
+撒娇卖乖	sa jiao mai guai	1
+撒然	sa ran	1
+撒督	sa du	1
+撒脚	sa jiao	1
+撒西米	sa xi mi	1
+撒门	sa men	1
+撒马利亚	sa ma li ya	1
+撞烂	zhuang lan	1
+撤款	che kuan	1
+撩骚	liao sao	1
+撬窃	qiao qie	1
+播弄	bo nong	1
+撰录	zhuan lu	1
+撰拟	zhuan ni	1
+撸铁	lu tie	1
+擅美	shan mei	1
+操坪	cao ping	1
+操法	cao fa	1
+操航	cao hang	1
+操觚	cao gu	1
+操课	cao ke	1
+擒人节	qin ren jie	1
+擘划	bo hua	1
+擘开	bo kai	1
+擦掠	ca lve	1
+擦撞	ca zhuang	1
+擦擦笔	ca ca bi	1
+擦腚纸	ca ding zhi	1
+攀害	pan hai	1
+攀山家	pan shan jia	1
+攀援	pan yuan	1
+攘善	rang shan	1
+攘场	rang chang	1
+攘灾	rang zai	1
+攘窃	rang qie	1
+攘羊	rang yang	1
+攘袖	rang xiu	1
+攘诟	rang gou	1
+攘辟	rang bi	1
+支光	zhi guang	1
+支恐	zhi kong	1
+支族	zhi zu	1
+支根	zhi gen	1
+收件匣	shou jian xia	1
+收列	shou lie	1
+收地	shou di	1
+收容人	shou rong ren	1
+收山	shou shan	1
+收益帐户	shou yi zhang hu	1
+收讯	shou xun	1
+收词	shou ci	1
+攸县	you xian	1
+改朝	gai chao	1
+改译	gai yi	1
+改运	gai yun	1
+改隶	gai li	1
+攻灭	gong mie	1
+攻砭	gong bian	1
+放克	fang ke	1
+放告	fang gao	1
+放大片	fang da pian	1
+放山鸡	fang shan ji	1
+放水屁	fang shui pi	1
+放空挡	fang kong dang	1
+放闪	fang shan	1
+放鸟	fang niao	1
+政圈	zheng quan	1
+故业	gu ye	1
+故云	gu yun	1
+故吏	gu li	1
+故墓	gu mu	1
+故家	gu jia	1
+故第	gu di	1
+故训	gu xun	1
+效价能	xiao jia neng	1
+敌地	di di	1
+敌将	di jiang	1
+敌档	di dang	1
+救砖	jiu zhuan	1
+敖广	ao guang	1
+敖闰	ao run	1
+敖顺	ao shun	1
+教友派	jiao you pai	1
+教学软体	jiao xue ruan ti	1
+教安	jiao an	1
+教宗座驾	jiao zong zuo jia	1
+教权	jiao quan	1
+敢达	gan da	1
+散景	san jing	1
+散束	san shu	1
+散白	san bai	1
+散粉	san fen	1
+散腿裤	san tui ku	1
+散话	san hua	1
+散逸	san yi	1
+散逸层	san yi ceng	1
+散饵	san er	1
+敦豪	dun hao	1
+敬备	jing bei	1
+敬烟	jing yan	1
+敬虔	jing qian	1
+数位货币	shu wei huo bi	1
+数字用户线路	shu zi yong hu xian lu	1
+数据链路连接标识	shu ju lian lu lian jie biao zhi	1
+数法	shu fa	1
+数码货币	shu ma huo bi	1
+敲中背	qiao zhong bei	1
+敲榨	qiao zha	1
+敲背	qiao bei	1
+整体数位服务网路	zheng ti shu wei fu wu wang lu	1
+整域	zheng yu	1
+整妆	zheng zhuang	1
+整密	zheng mi	1
+整环	zheng huan	1
+整脊学	zheng ji xue	1
+敷布	fu bu	1
+敷汤药	fu tang yao	1
+敷演	fu yan	1
+敷裹	fu guo	1
+文化荒漠	wen hua huang mo	1
+文县	wen xian	1
+文山线	wen shan xian	1
+文氏图	wen shi tu	1
+文物径	wen wu jing	1
+文约	wen yue	1
+文诌诌	wen zhou zhou	1
+文读	wen du	1
+斋戒节	zhai jie jie	1
+斋教	zhai jiao	1
+斋祭	zhai ji	1
+斋藤	zhai teng	1
+斑剥	ban bo	1
+斑头大翠鸟	ban tou da cui niao	1
+斑头绿拟啄木鸟	ban tou lv ni zhuo mu niao	1
+斑姬鹟	ban ji weng	1
+斑尾榛鸡	ban wei zhen ji	1
+斑尾鹃鸠	ban wei juan jiu	1
+斑文鸟	ban wen niao	1
+斑椋鸟	ban liang niao	1
+斑翅凤头鹃	ban chi feng tou juan	1
+斑翅拟蜡嘴雀	ban chi ni la zui que	1
+斑翅朱雀	ban chi zhu que	1
+斑翅椋鸟	ban chi liang niao	1
+斑背噪鹛	ban bei zao mei	1
+斑背大尾莺	ban bei da wei ying	1
+斑胸噪鹛	ban xiong zao mei	1
+斑胸滨鹬	ban xiong bin yu	1
+斑胸田鸡	ban xiong tian ji	1
+斑胸短翅莺	ban xiong duan chi ying	1
+斑脸海番鸭	ban lian hai fan ya	1
+斑腰燕	ban yao yan	1
+斑鱾	ban ji	1
+斑鹟	ban weng	1
+斑鹭	ban lu	1
+斗六	dou liu	1
+斗内	dou nei	1
+料件子活	liao jian zi huo	1
+料号	liao hao	1
+斜切锯	xie qie ju	1
+斜对	xie dui	1
+斜径	xie jing	1
+斜方型	xie fang xing	1
+斜肌	xie ji	1
+斜钩	xie gou	1
+斩眼	zhan yan	1
+斫畬	zhuo she	1
+斫白	zhuo bai	1
+斫营	zhuo ying	1
+断尾	duan wei	1
+断层摄影	duan ceng she ying	1
+断瘾	duan yin	1
+斯佩耳特小麦	si pei er te xiao mai	1
+斯堪地纳维亚	si kan di na wei ya	1
+斯多葛主义	si duo ge zhu yi	1
+斯彻达尔	si che da er	1
+斯普特尼克	si pu te ni ke	1
+斯福尔瓦尔	si fu er wa er	1
+斯科费尔峰	si ke fei er feng	1
+斯芬克司	si fen ke si	1
+新产品推介会	xin chan pin tui jie hui	1
+新力	xin li	1
+新北界	xin bei jie	1
+新土	xin tu	1
+新娘秘书	xin niang mi shu	1
+新山	xin shan	1
+新庄	xin zhuang	1
+新成土	xin cheng tu	1
+新拉	xin la	1
+新朝	xin chao	1
+新畿内亚	xin ji nei ya	1
+新疆手抓饭	xin jiang shou zhua fan	1
+新秘	xin mi	1
+新竹	xin zhu	1
+新艺拉玛	xin yi la ma	1
+新郎倌	xin lang guan	1
+方便贴	fang bian tie	1
+方命	fang ming	1
+方城	fang cheng	1
+方头巾	fang tou jin	1
+方头螺帽	fang tou luo mao	1
+方妮	fang ni	1
+方孔钱	fang kong qian	1
+方帽	fang mao	1
+方毅	fang yi	1
+方腿	fang tui	1
+方顶	fang ding	1
+方𨰿	fang xi	1
+施主能级	shi zhu neng ji	1
+施事	shi shi	1
+施打	shi da	1
+施泰尔马克	shi tai er ma ke	1
+施食	shi shi	1
+旄车	mao che	1
+旅大租地条约	lv da zu di tiao yue	1
+旅平险	lv ping xian	1
+旋光	xuan guang	1
+旋工	xuan gong	1
+旋木	xuan mu	1
+旋渊	xuan yuan	1
+旋筒风帆	xuan tong feng fan	1
+旋舞	xuan wu	1
+旋转对称	xuan zhuan dui chen	1
+旋量	xuan liang	1
+族灭	zu mie	1
+族诛	zu zhu	1
+旗丁	qi ding	1
+旗兵	qi bing	1
+旗官	qi guan	1
+旗幅	qi fu	1
+旗标	qi biao	1
+旗校	qi xiao	1
+旗津	qi jin	1
+旗牌	qi pai	1
+旗瓣	qi ban	1
+旗籍	qi ji	1
+无两	wu liang	1
+无任感激	wu ren gan ji	1
+无伦	wu lun	1
+无似	wu si	1
+无品	wu pin	1
+无国界料理	wu guo jie liao li	1
+无局	wu ju	1
+无已	wu yi	1
+无心插柳柳成阴	wu xin cha liu liu cheng yin	1
+无牙	wu ya	1
+无用之树	wu yong zhi shu	1
+无禄	wu lu	1
+无籽	wu zi	1
+无结网	wu jie wang	1
+无翅	wu chi	1
+无脚蟹	wu jiao xie	1
+无颌	wu he	1
+既得期间	ji de qi jian	1
+日人	ri ren	1
+日冕仪	ri mian yi	1
+日惹	ri re	1
+日惹特区	ri re te qu	1
+日据	ri ju	1
+日朝	ri chao	1
+日本柳莺	ri ben liu ying	1
+日本树莺	ri ben shu ying	1
+日本歌鸲	ri ben ge qu	1
+日本绣眼鸟	ri ben xiu yan niao	1
+日本鹌鹑	ri ben an chun	1
+日没	ri mo	1
+日流	ri liu	1
+日灼	ri zhuo	1
+日盛	ri sheng	1
+日航	ri hang	1
+日规	ri gui	1
+日较差	ri jiao cha	1
+日里	ri li	1
+旧家	jiu jia	1
+旧热带界	jiu re dai jie	1
+旧贯	jiu guan	1
+旨趣	zhi qu	1
+早勃	zao bo	1
+早夭	zao yao	1
+早播	zao bo	1
+早早班	zao zao ban	1
+旬始	xun shi	1
+旬岁	xun sui	1
+旬年	xun nian	1
+旬时	xun shi	1
+旬朔	xun shuo	1
+旬期	xun qi	1
+旬课	xun ke	1
+旬首	xun shou	1
+时代曲	shi dai qu	1
+时式	shi shi	1
+时戳	shi chuo	1
+时效法	shi xiao fa	1
+时租	shi zu	1
+时程	shi cheng	1
+时空错置	shi kong cuo zhi	1
+时空错置感	shi kong cuo zhi gan	1
+时绥	shi sui	1
+时菜	shi cai	1
+时间囊	shi jian nang	1
+时间差攻击	shi jian cha gong ji	1
+时间测定学	shi jian ce ding xue	1
+时雍	shi yong	1
+旷时摄影	kuang shi she ying	1
+旺月	wang yue	1
+旺来	wang lai	1
+旺炽型	wang chi xing	1
+旺炽性	wang chi xing	1
+昂利	ang li	1
+昂山	ang shan	1
+昂撒	ang sa	1
+昆廷	kun ting	1
+昆玉	kun yu	1
+昌原	chang yuan	1
+昌江	chang jiang	1
+明光度	ming guang du	1
+明和	ming he	1
+明恋	ming lian	1
+明慧	ming hui	1
+明手	ming shou	1
+明皎	ming jiao	1
+明邃	ming sui	1
+明锁	ming suo	1
+易事	yi shi	1
+易传	yi zhuan	1
+易孕	yi yun	1
+易科罚金	yi ke fa jin	1
+易腐败	yi fu bai	1
+易趣	yi qu	1
+易逝	yi shi	1
+易饥症	yi ji zheng	1
+星历	xing li	1
+星家	xing jia	1
+星曜	xing yao	1
+星海争霸	xing hai zheng ba	1
+星相十足	xing xiang shi zu	1
+星相家	xing xiang jia	1
+星系盘	xing xi pan	1
+星马泰	xing ma tai	1
+星驰	xing chi	1
+映入脑海	ying ru nao hai	1
+映演	ying yan	1
+映象文件	ying xiang wen jian	1
+春兴	chun xing	1
+春妇	chun fu	1
+春岑	chun cen	1
+春风深醉的晚上	chun feng shen zui de wan shang	1
+昧旦	mei dan	1
+昧没	mei mo	1
+是德科技	shi de ke ji	1
+是拉差	shi la cha	1
+是日	shi ri	1
+是荷	shi he	1
+昱日	yu ri	1
+昵比	ni bi	1
+昵爱	ni ai	1
+昼行性	zhou xing xing	1
+显化	xian hua	1
+显弄	xian nong	1
+显微解剖学	xian wei jie pou xue	1
+显晶	xian jing	1
+显生代	xian sheng dai	1
+显职	xian zhi	1
+显镜	xian jing	1
+晋州	jin zhou	1
+晋见	jin jian	1
+晋铎	jin duo	1
+晒娃族	shai wa zu	1
+晒油	shai you	1
+晓喻	xiao yu	1
+晕糊	yun hu	1
+晚晌	wan shang	1
+晨祷	chen dao	1
+普丁	pu ding	1
+普信男	pu xin nan	1
+普列谢茨克卫星发射场	pu lie xie ci ke wei xing fa she chang	1
+普利托里亚	pu li tuo li ya	1
+普吉	pu ji	1
+普布斯	pu bu si	1
+普林	pu lin	1
+普桑	pu sang	1
+普氏	pu shi	1
+普渡	pu du	1
+普立兹奖	pu li zi jiang	1
+普级	pu ji	1
+普莱费尔	pu lai fei er	1
+普赛	pu sai	1
+普适	pu shi	1
+普通朱雀	pu tong zhu que	1
+普通海鸥	pu tong hai ou	1
+普通燕鸥	pu tong yan ou	1
+普通燕鸻	pu tong yan heng	1
+普通秋沙鸭	pu tong qiu sha ya	1
+普通秧鸡	pu tong yang ji	1
+普通赤杨	pu tong chi yang	1
+普通高等学校招生全国统一考试	pu tong gao deng xue xiao zhao sheng quan guo tong yi kao shi	1
+普食	pu shi	1
+景县	jing xian	1
+景教	jing jiao	1
+晶明	jing ming	1
+晶状	jing zhuang	1
+智熄	zhi xi	1
+智识	zhi shi	1
+智𫖮	zhi yi	1
+暂态	zan tai	1
+暂搁	zan ge	1
+暂短	zan duan	1
+暑促	shu cu	1
+暑温	shu wen	1
+暑瘟	shu wen	1
+暖化	nuan hua	1
+暖轿	nuan jiao	1
+暗亏	an kui	1
+暗桩	an zhuang	1
+暗渡陈仓	an du chen cang	1
+暗滞	an zhi	1
+暗煅	an duan	1
+暗爽	an shuang	1
+暗疔	an ding	1
+暗绿背鸬鹚	an lv bei lu ci	1
+暗背雨燕	an bei yu yan	1
+暗胸朱雀	an xiong zhu que	1
+暗色鸦雀	an se ya que	1
+暗鹭	an lu	1
+暡曚	weng meng	1
+暨今	ji jin	1
+暴光	bao guang	1
+暴恐	bao kong	1
+暴洪	bao hong	1
+暴漫	bao man	1
+暴热	bao re	1
+暴胖	bao pang	1
+暴雪鹱	bao xue hu	1
+暴雷	bao lei	1
+曙红朱雀	shu hong zhu que	1
+曲射	qu she	1
+曳引车	ye yin che	1
+更代	geng dai	1
+更博	geng bo	1
+更递	geng di	1
+曼城	man cheng	1
+曼岛	man dao	1
+曼波	man bo	1
+曼荷莲学院	man he lian xue yuan	1
+曼陀铃	man tuo ling	1
+曾参	zeng shen	1
+曾朴	zeng pu	1
+替罪	ti zui	1
+替餐	ti can	1
+月亮女神号	yue liang nv shen hao	1
+月信	yue xin	1
+月台幕门	yue tai mu men	1
+月坑	yue keng	1
+月径	yue jing	1
+月支	yue zhi	1
+月朔	yue shuo	1
+月盲症	yue mang zheng	1
+月经棉栓	yue jing mian shuan	1
+月蓝	yue lan	1
+月阑	yue lan	1
+月鳢	yue li	1
+有不少名堂	you bu shao ming tang	1
+有卖相	you mai xiang	1
+有夏	you xia	1
+有局	you ju	1
+有得一比	you de yi bi	1
+有怪莫怪	you guai mo guai	1
+有息	you xi	1
+有朝	you zhao	1
+有本钱	you ben qian	1
+有机土	you ji tu	1
+有源区	you yuan qu	1
+有界	you jie	1
+有百利而无一害	you bai li er wu yi hai	1
+有百利而无一弊	you bai li er wu yi bi	1
+有罪不罚	you zui bu fa	1
+有肩膀	you jian bang	1
+有色无胆	you se wu dan	1
+有颌	you he	1
+服仪	fu yi	1
+服服	fu fu	1
+服硬	fu ying	1
+服贸	fu mao	1
+朗吟	lang yin	1
+朗文	lang wen	1
+望远瞄准镜	wang yuan miao zhun jing	1
+朝战	chao zhan	1
+朝族	chao zu	1
+朝雨	zhao yu	1
+期指	qi zhi	1
+木卫	mu wei	1
+木夯	mu hang	1
+木村	mu cun	1
+木槌	mu chui	1
+木瓦	mu wa	1
+木目金	mu mu jin	1
+木箱鼓	mu xiang gu	1
+木糠	mu kang	1
+木节	mu jie	1
+木醇	mu chun	1
+木锯	mu ju	1
+未冠	wei guan	1
+未必见得	wei bi jian de	1
+未报	wei bao	1
+未艾	wei ai	1
+末任	mo ren	1
+末屑	mo xie	1
+末愿	mo yuan	1
+末茶	mo cha	1
+末药	mo yao	1
+末造	mo zao	1
+本义	ben yi	1
+本位号	ben wei hao	1
+本位音	ben wei yin	1
+本俸	ben feng	1
+本士	ben shi	1
+本笃会	ben du hui	1
+本经	ben jing	1
+本罪	ben zui	1
+本茨	ben ci	1
+札格雷布	zha ge lei bu	1
+朱丽亚	zhu li ya	1
+朱利娅	zhu li ya	1
+朱粉	zhu fen	1
+朱绂	zhu fu	1
+朱鹂	zhu li	1
+朴子	pu zi	1
+朴次茅斯	pu ci mao si	1
+朴门	pu men	1
+机加酒	ji jia jiu	1
+机哩瓜拉	ji li gua la	1
+机宜	ji yi	1
+机建费	ji jian fei	1
+机时	ji shi	1
+机率	ji lv	1
+机踏车	ji ta che	1
+机轴	ji zhou	1
+朽蠹	xiu du	1
+杀器	sha qi	1
+杀球	sha qiu	1
+杂件	za jian	1
+杂和面	za huo mian	1
+杂噪	za zao	1
+杂婚	za hun	1
+杂店	za dian	1
+杂戏	za xi	1
+杂流	za liu	1
+杂盐	za yan	1
+杂色山雀	za se shan que	1
+杂讯	za xun	1
+杂配	za pei	1
+权变理论	quan bian li lun	1
+权界	quan jie	1
+权舆	quan yu	1
+权钥	quan yao	1
+杆弟	gan di	1
+杉山	shan shan	1
+杉本	shan ben	1
+杌陧	wu nie	1
+李俊	li jun	1
+李冰	li bing	1
+李娃传	li wa zhuan	1
+李德	li de	1
+李昉	li fang	1
+李木	li mu	1
+李瀍	li chan	1
+李祝	li zhu	1
+李缨	li ying	1
+李翱	li ao	1
+李鸿章杂碎	li hong zhang za sui	1
+杏仁果	xing ren guo	1
+杓子	shao zi	1
+杖刑	zhang xing	1
+杜兴氏肌肉营养不良症	du xing shi ji rou ying yang bu liang zheng	1
+杜口	du kou	1
+杜哈	du ha	1
+杜塞	du se	1
+杜拜	du bai	1
+杜笃玛	du du ma	1
+杜蘅	du heng	1
+杞国	qi guo	1
+杞妇	qi fu	1
+束狭	shu xia	1
+束胸	shu xiong	1
+束衣	shu yi	1
+束身内衣	shu shen nei yi	1
+杠上	gang shang	1
+杠掉	gang diao	1
+杠荡	gang dang	1
+杠龟	gang gui	1
+来朝	lai zhao	1
+来电答铃	lai dian da ling	1
+来示	lai shi	1
+来神	lai shen	1
+杨亿	yang yi	1
+杨树菇	yang shu gu	1
+杯套	bei tao	1
+杰利蝾螈	jie li rong yuan	1
+杰拉	jie la	1
+杰斐逊城	jie fei xun cheng	1
+杳杳	yao yao	1
+杳茫	yao mang	1
+杳霭	yao ai	1
+松尾	song wei	1
+松岛	song dao	1
+松瓤	song rang	1
+松石	song shi	1
+松科	song ke	1
+松菌	song jun	1
+松蘑	song mo	1
+松阪猪	song ban zhu	1
+板寸	ban cun	1
+板岩	ban yan	1
+板扎	ban zha	1
+板板	ban ban	1
+板板六十四	ban ban liu shi si	1
+板桩	ban zhuang	1
+板沟	ban gou	1
+板皮	ban pi	1
+板纸	ban zhi	1
+板规	ban gui	1
+极东	ji dong	1
+极北	ji bei	1
+极北朱顶雀	ji bei zhu ding que	1
+极南	ji nan	1
+极径	ji jing	1
+极核	ji he	1
+极短篇小说	ji duan pian xiao shuo	1
+极端之恶	ji duan zhi e	1
+极角	ji jiao	1
+极超	ji chao	1
+极辣	ji la	1
+极道	ji dao	1
+极限主义	ji xian zhu yi	1
+枉劳	wang lao	1
+枉径	wang jing	1
+枉攘	wang rang	1
+析疑	xi yi	1
+枕块	zhen kuai	1
+枕头蛋糕	zhen tou dan gao	1
+枕心	zhen xin	1
+枕状熔岩	zhen zhuang rong yan	1
+枕边故事	zhen bian gu shi	1
+林三趾鹑	lin san zhi chun	1
+林八哥	lin ba ge	1
+林卡	lin ka	1
+林堡	lin bao	1
+林夜鹰	lin ye ying	1
+林岭雀	lin ling que	1
+林柳莺	lin liu ying	1
+林沙锥	lin sha zhui	1
+林火	lin huo	1
+林琴南	lin qin nan	1
+林茨	lin ci	1
+林郑	lin zheng	1
+林阴大道	lin yin da dao	1
+林鹨	lin liu	1
+枚卜	mei bu	1
+果仁密饼	guo ren mi bing	1
+果倍爽	guo bei shuang	1
+果啤	guo pi	1
+果实散播	guo shi san bo	1
+果播	guo bo	1
+果昔	guo xi	1
+枝桠	zhi ya	1
+枢垣	shu yuan	1
+枢轴	shu zhou	1
+枣疯病	zao feng bing	1
+枪匪	qiang fei	1
+枪枝	qiang zhi	1
+枪版	qiang ban	1
+枪闩	qiang shuan	1
+枫叶鼠	feng ye shu	1
+枯叶剂	ku ye ji	1
+枯茗	ku ming	1
+架二郎腿	jia er lang tui	1
+架拐	jia guai	1
+架走	jia zou	1
+枷板	jia ban	1
+枷销	jia xiao	1
+柄国	bing guo	1
+柄政	bing zheng	1
+柄权	bing quan	1
+柄臣	bing chen	1
+柏崎	bai qi	1
+柏悦	bo yue	1
+柏节松操	bai jie song cao	1
+柏蒂切利	bo di qie li	1
+柏青哥	bo qing ge	1
+染厂	ran chang	1
+柔身术	rou shen shu	1
+柔软精	rou ruan jing	1
+柘丝	zhe si	1
+柘弓	zhe gong	1
+柘弹	zhe dan	1
+柘浆	zhe jiang	1
+柘砚	zhe yan	1
+柘袍	zhe pao	1
+柜哥	gui ge	1
+柜姐	gui jie	1
+柞栎	zuo li	1
+柠烯	ning xi	1
+查帐	cha zhang	1
+查德	cha de	1
+查拳	cha quan	1
+查调	cha diao	1
+柬吴哥王朝	jian wu ge wang chao	1
+柯夫塔	ke fu ta	1
+柯密	ke mi	1
+柯式印刷	ke shi yin shua	1
+柯林	ke lin	1
+柯沙奇病毒	ke sha qi bing du	1
+柯西	ke xi	1
+柯那克里	ke na ke li	1
+柱梁	zhu liang	1
+柳丁	liu ding	1
+柳杞	liu qi	1
+柳条湖事件	liu tiao hu shi jian	1
+柳松菇	liu song gu	1
+柳营	liu ying	1
+柳雷鸟	liu lei niao	1
+柴田	chai tian	1
+柴禾	chai he	1
+柴科夫斯基	chai ke fu si ji	1
+柴车	chai che	1
+标会	biao hui	1
+标售	biao shou	1
+标地	biao di	1
+标帜	biao zhi	1
+标度	biao du	1
+标得	biao de	1
+标架	biao jia	1
+标章	biao zhang	1
+标竿	biao gan	1
+栈主	zhan zhu	1
+栈单	zhan dan	1
+栈径	zhan jing	1
+栈恋	zhan lian	1
+栈架	zhan jia	1
+栈租	zhan zu	1
+栈豆	zhan dou	1
+栈车	zhan che	1
+栈阁	zhan ge	1
+栉瓜	zhi gua	1
+栏圈	lan quan	1
+栏架	lan jia	1
+栏栅	lan zha	1
+树枝状晶	shu zhi zhuang jing	1
+树栖	shu qi	1
+树熟	shu shu	1
+树獭	shu ta	1
+树菠萝	shu bo luo	1
+树阴	shu yin	1
+栖住	qi zhu	1
+栗啄木鸟	li zhuo mu niao	1
+栗喉鵙鹛	li hou ju mei	1
+栗头八色鸫	li tou ba se dong	1
+栗头鹟莺	li tou weng ying	1
+栗斑腹鹀	li ban fu wu	1
+栗树鸭	li shu ya	1
+栗耳短脚鹎	li er duan jiao bei	1
+栗耳鹀	li er wu	1
+栗背奇鹛	li bei qi mei	1
+栗背岩鹨	li bei yan liu	1
+栗背短翅鸫	li bei duan chi dong	1
+栗腹䴓	li fu shi	1
+栗腹文鸟	li fu wen niao	1
+栗臀䴓	li tun shi	1
+栗苇鳽	li wei yan	1
+栗颊噪鹛	li jia zao mei	1
+栗额鵙鹛	li e ju mei	1
+栗鳽	li yan	1
+栗鸢	li yuan	1
+校地	xiao di	1
+校释	jiao shi	1
+校闹	xiao nao	1
+校飞	jiao fei	1
+栩栩生辉	xu xu sheng hui	1
+株治	zhu zhi	1
+栲属	kao shu	1
+栴檀	zhan tan	1
+样单	yang dan	1
+样章	yang zhang	1
+核势	he shi	1
+核可	he ke	1
+核四	he si	1
+核平	he ping	1
+核柱	he zhu	1
+核热	he re	1
+核球	he qiu	1
+核碱基	he jian ji	1
+核种	he zhong	1
+核载	he zai	1
+核驳	he bo	1
+根性	gen xing	1
+根柢	gen di	1
+根汁汽水	gen zhi qi shui	1
+根特	gen te	1
+根瘤菌属	gen liu jun shu	1
+根茬	gen cha	1
+格兰氏阴性	ge lan shi yin xing	1
+格格笑	ge ge xiao	1
+格瑞那达	ge rui na da	1
+格筛	ge shai	1
+格网	ge wang	1
+栽筋斗	zai jin dou	1
+桀王	jie wang	1
+桂木属	gui mu shu	1
+桂格	gui ge	1
+桂鱼	gui yu	1
+桃汛	tao xun	1
+桃莉羊	tao li yang	1
+案文	an wen	1
+案称	an cheng	1
+案验	an yan	1
+桌机	zhuo ji	1
+桐人	tong ren	1
+桐木偶	tong mu ou	1
+桑搏	sang bo	1
+桑果	sang guo	1
+桑科	sang ke	1
+桑耶	sang ye	1
+桑那	sang na	1
+桓桓	huan huan	1
+档案总管	dang an zong guan	1
+桤树	qi shu	1
+桥脑	qiao nao	1
+桥镇	qiao zhen	1
+桨手	jiang shou	1
+桩构栈道	zhuang gou zhan dao	1
+桶孔	tong kong	1
+梁朝	liang chao	1
+梁架	liang jia	1
+梁赞	liang zan	1
+梅氏	mei shi	1
+梅派	mei pai	1
+梅瑟	mei se	1
+梅西耶星表	mei xi ye xing biao	1
+梓童	zi tong	1
+梗王	geng wang	1
+梣树	chen shu	1
+梨属	li shu	1
+梯式配股	ti shi pei gu	1
+梯板	ti ban	1
+梯氏鸫	ti shi dong	1
+械系	xie xi	1
+梳化	shu hua	1
+梳弄	shu nong	1
+梳芙厘	shu fu li	1
+梵书	fan shu	1
+梵谷	fan gu	1
+检孕棒	jian yun bang	1
+检尸	jian shi	1
+检毒盒	jian du he	1
+检证	jian zheng	1
+棉豆	mian dou	1
+棍杖	gun zhang	1
+棍网球	gun wang qiu	1
+棒国	bang guo	1
+棒坛	bang tan	1
+棒子国	bang zi guo	1
+棒杀	bang sha	1
+棒棒机	bang bang ji	1
+棒棒腿	bang bang tui	1
+棒赛	bang sai	1
+棕喉雀鹛	zong hou que mei	1
+棕垫	zong dian	1
+棕头钩嘴鹛	zong tou gou zui mei	1
+棕头雀鹛	zong tou que mei	1
+棕尾褐鹟	zong wei he weng	1
+棕朱雀	zong zhu que	1
+棕枕山雀	zong zhen shan que	1
+棕榈襞	zong lv bi	1
+棕眉山岩鹨	zong mei shan yan liu	1
+棕眉柳莺	zong mei liu ying	1
+棕背田鸡	zong bei tian ji	1
+棕背雪雀	zong bei xue que	1
+棕胸佛法僧	zong xiong fo fa seng	1
+棕胸岩鹨	zong xiong yan liu	1
+棕胸蓝姬鹟	zong xiong lan ji weng	1
+棕胸雅鹛	zong xiong ya mei	1
+棕腹林鸲	zong fu lin qu	1
+棕腹柳莺	zong fu liu ying	1
+棕腹树鹊	zong fu shu que	1
+棕臀噪鹛	zong tun zao mei	1
+棕草鹛	zong cao mei	1
+棕薮鸲	zong sou qu	1
+棕顶树莺	zong ding shu ying	1
+棕颈钩嘴鹛	zong jing gou zui mei	1
+棕颈雪雀	zong jing xue que	1
+棕颈鸭	zong jing ya	1
+棕颏噪鹛	zong ke zao mei	1
+棘楚	ji chu	1
+棚顶	peng ding	1
+森田	sen tian	1
+椅凳	yi deng	1
+植民	zhi min	1
+植物化学成分	zhi wu hua xue cheng fen	1
+植物牛油	zhi wu niu you	1
+植田	zhi tian	1
+椪饼	peng bing	1
+椰壳纤维	ye ke xian wei	1
+椰林飘香	ye lin piao xiang	1
+椰浆	ye jiang	1
+椰皇	ye huang	1
+椰青	ye qing	1
+楔嘴鹩鹛	xie zui liao mei	1
+楞严	leng yan	1
+楞迦	leng jia	1
+楠梓	nan zi	1
+楮纸	chu zhi	1
+楼厢	lou xiang	1
+概型	gai xing	1
+概形	gai xing	1
+概念地图	gai nian di tu	1
+榆罔	yu wang	1
+榔槺	lang kang	1
+榛实	zhen shi	1
+榛栗	zhen li	1
+榛色	zhen se	1
+榛芜	zhen wu	1
+榛薮	zhen sou	1
+榠楂	ming zha	1
+榫销	sun xiao	1
+榴莲族	liu lian zu	1
+榻床	ta chuang	1
+槌球	chui qiu	1
+槟州	bing zhou	1
+槟椥	bin zhi	1
+槟知	bin zhi	1
+槭木	qi mu	1
+槲树	hu shu	1
+槲鸫	hu dong	1
+槵子	huan zi	1
+槽孔	cao kong	1
+槽齿类	cao chi lei	1
+樗蒱	chu pu	1
+樟宜	zhang yi	1
+模形	mo xing	1
+横摇	heng yao	1
+横摺	heng zhe	1
+横斑林莺	heng ban lin ying	1
+横斜	heng xie	1
+横笔	heng bi	1
+横筋斗	heng jin dou	1
+横纲	heng gang	1
+横翻筋斗	heng fan jin dou	1
+横钩	heng gou	1
+樵子	qiao zi	1
+樽罍	zun lei	1
+橐囊	tuo nang	1
+橐笔	tuo bi	1
+橐龠	tuo yue	1
+橘味	ju wei	1
+橘录	ju lu	1
+橙剂	cheng ji	1
+橙斑翅柳莺	cheng ban chi liu ying	1
+橙胸姬鹟	cheng xiong ji weng	1
+橱子	chu zi	1
+檀君	tan jun	1
+檄书	xi shu	1
+檐廊	yan lang	1
+檐篷	yan peng	1
+檵花	ji hua	1
+欠项	qian xiang	1
+次后	ci hou	1
+次正装	ci zheng zhuang	1
+次经	ci jing	1
+次贫	ci pin	1
+次贷	ci dai	1
+欢势	huan shi	1
+欢容	huan rong	1
+欣弗	xin fu	1
+欧买嘎	ou mai ga	1
+欧了	ou le	1
+欧亚喜鹊	ou ya xi que	1
+欧亚𫛭	ou ya kuang	1
+欧分	ou fen	1
+欧包	ou bao	1
+欧咪呀给	ou mi ya gei	1
+欧姆蛋	ou mu dan	1
+欧尼	ou ni	1
+欧当归	ou dang gui	1
+欧斑鸠	ou ban jiu	1
+欧柳莺	ou liu ying	1
+欧楂	ou zha	1
+欧榛	ou zhen	1
+欧猪	ou zhu	1
+欧米伽	ou mi ga	1
+欧米茄表公司	ou mi jia biao gong si	1
+欧蕾	ou lei	1
+欧金斑鸻	ou jin ban heng	1
+欧金翅雀	ou jin chi que	1
+欧鸽	ou ge	1
+欲经	yu jing	1
+欷歔	xi xu	1
+款伏	kuan fu	1
+款宴	kuan yan	1
+款服	kuan fu	1
+款段	kuan duan	1
+欿然	kan ran	1
+歇了吧	xie le ba	1
+歇艎	xie huang	1
+歌台	ge tai	1
+歌碟	ge die	1
+歌筵	ge yan	1
+止歇	zhi xie	1
+止滑	zhi hua	1
+止闹按钮	zhi nao an niu	1
+正义魔人	zheng yi mo ren	1
+正儿八板	zheng er ba ban	1
+正兰旗	zheng lan qi	1
+正副驾驶	zheng fu jia shi	1
+正化	zheng hua	1
+正向力	zheng xiang li	1
+正型标本	zheng xing biao ben	1
+正多胞形	zheng duo bao xing	1
+正子	zheng zi	1
+正字通	zheng zi tong	1
+正意	zheng yi	1
+正模标本	zheng mo biao ben	1
+正港	zheng gang	1
+正然	zheng ran	1
+正生	zheng sheng	1
+正电子照射断层摄影	zheng dian zi zhao she duan ceng she ying	1
+正祖	zheng zu	1
+正脚鞋	zheng jiao xie	1
+正象	zheng xiang	1
+正锋	zheng feng	1
+步操	bu cao	1
+步月	bu yue	1
+步武	bu wu	1
+步登公寓	bu deng gong yu	1
+步辇	bu nian	1
+武勇	wu yong	1
+武水	wu shui	1
+武溪	wu xi	1
+武直	wu zhi	1
+歹势	dai shi	1
+歹命	dai ming	1
+死人不管	si ren bu guan	1
+死仗	si zhang	1
+殊乡	shu xiang	1
+殊姿	shu zi	1
+残株	can zhu	1
+残膜	can mo	1
+残茎	can jing	1
+残香	can xiang	1
+殓尸房	lian shi fang	1
+殓房	lian fang	1
+殖利	zhi li	1
+殗殜	ye die	1
+殚力	dan li	1
+殚心	dan xin	1
+殚残	dan can	1
+殚闷	dan men	1
+殜殜	die die	1
+段数	duan shu	1
+段氏	duan shi	1
+殿卫	dian wei	1
+毁除	hui chu	1
+毂盖	gu gai	1
+母上	mu shang	1
+母丧	mu sang	1
+母乳化奶粉	mu ru hua nai fen	1
+母党	mu dang	1
+母单	mu dan	1
+母哈	mu ha	1
+母弹	mu dan	1
+母板	mu ban	1
+母汤	mu tang	1
+母球	mu qiu	1
+母群体	mu qun ti	1
+母蜂	mu feng	1
+毒参	du shen	1
+毒唯	du wei	1
+毒肽	du tai	1
+毒颚	du e	1
+比做	bi zuo	1
+比冲	bi chong	1
+比划	bi hua	1
+比利	bi li	1
+比安	bi an	1
+比拚	bi pan	1
+比捕	bi bu	1
+比氏鹟莺	bi shi weng ying	1
+比湿	bi shi	1
+比特纳	bi te na	1
+比腕力	bi wan li	1
+比赞	bi zan	1
+毕典	bi dian	1
+毕兹	bi zi	1
+毕婚	bi hun	1
+毕尼奥夫	bi ni ao fu	1
+毕尼奥夫带	bi ni ao fu dai	1
+毕摩	bi mo	1
+毛子国	mao zi guo	1
+毛毛的	mao mao de	1
+毛派	mao pai	1
+毛绒绒	mao rong rong	1
+毛脚渔鸮	mao jiao yu xiao	1
+毛腿𫛭	mao tui kuang	1
+毛诞节	mao dan jie	1
+毛锥	mao zhui	1
+毛鸭蛋	mao ya dan	1
+民爆	min bao	1
+民答那峨海	min da na e hai	1
+民资	min zi	1
+民进	min jin	1
+气切	qi qie	1
+气宇	qi yu	1
+气室	qi shi	1
+气泡布	qi pao bu	1
+气潭	qi tan	1
+气笑	qi xiao	1
+气胶	qi jiao	1
+气逆	qi ni	1
+气钻	qi zuan	1
+气闸	qi zha	1
+气阱	qi jing	1
+气陷	qi xian	1
+气隙	qi xi	1
+氛围编程	fen wei bian cheng	1
+氟石	fu shi	1
+氢酶	qing mei	1
+氢键	qing jian	1
+氧基	yang ji	1
+氪气石	ke qi shi	1
+氪肝	ke gan	1
+氮烯	dan xi	1
+氯安酮	lv an tong	1
+氰基细菌	qing ji xi jun	1
+氰苷	qing gan	1
+水上飞板	shui shang fei ban	1
+水丝	shui si	1
+水亮	shui liang	1
+水俣	shui yu	1
+水冰	shui bing	1
+水单	shui dan	1
+水原	shui yuan	1
+水城区	shui cheng qu	1
+水培法	shui pei fa	1
+水基	shui ji	1
+水律蛇	shui lv she	1
+水户	shui hu	1
+水栖	shui qi	1
+水梨	shui li	1
+水气	shui qi	1
+水汀	shui ting	1
+水波炉	shui bo lu	1
+水烟管	shui yan guan	1
+水玉	shui yu	1
+水盂	shui yu	1
+水着	shui zhuo	1
+水钹	shui bo	1
+水饱	shui bao	1
+水鹁鸪	shui bo gu	1
+永不生锈的螺丝钉	yong bu sheng xiu de luo si ding	1
+永珍	yong zhen	1
+永矢	yong shi	1
+永续城市	yong xu cheng shi	1
+氽汤	tun tang	1
+氽烫	tun tang	1
+汀曲	ting qu	1
+汀渚	ting zhu	1
+求存	qiu cun	1
+汇回	hui hui	1
+汇整	hui zheng	1
+汉拼	han pin	1
+汉腔	han qiang	1
+汐止	xi zhi	1
+汗漫	han man	1
+汗粒	han li	1
+江湖一点诀	jiang hu yi dian jue	1
+池汤	chi tang	1
+池田	chi tian	1
+污糟	wu zao	1
+汤博乐	tang bo le	1
+汤块	tang kuai	1
+汤姆索亚历险记	tang mu suo ya li xian ji	1
+汤川	tang chuan	1
+汤旺县	tang wang xian	1
+汤浴	tang yu	1
+汤种	tang zhong	1
+汨水	mi shui	1
+汫𣸨	jing ying	1
+汲引	ji yin	1
+汶上	wen shang	1
+汶莱	wen lai	1
+汽提	qi ti	1
+汽碾	qi nian	1
+沃州	wo zhou	1
+沃水	wo shui	1
+沉邃	chen sui	1
+沐浴花	mu yu hua	1
+沙䳭	sha ji	1
+沙丽	sha li	1
+沙县区	sha xian qu	1
+沙司	sha si	1
+沙囊	sha nang	1
+沙国	sha guo	1
+沙堡	sha bao	1
+沙展	sha zhan	1
+沙拉甩干器	sha la shuai gan qi	1
+沙朗	sha lang	1
+沙林	sha lin	1
+沙梨	sha li	1
+沙池	sha chi	1
+沙瓦	sha wa	1
+沙畹	sha wan	1
+沙色朱雀	sha se zhu que	1
+沙蝗	sha huang	1
+沙袋鼠	sha dai shu	1
+沙那	sha na	1
+沙锤	sha chui	1
+沟涧	gou jian	1
+没口	mei kou	1
+没得挑剔	mei de tiao ti	1
+没得说	mei de shuo	1
+没有止尽	mei you zhi jin	1
+没起子	mei qi zi	1
+沣水	feng shui	1
+沤凼	ou dang	1
+沤步	ou bu	1
+沦浃	lun jia	1
+沧龙科	cang long ke	1
+沪江	hu jiang	1
+河叉	he cha	1
+河村	he cun	1
+河殇	he shang	1
+河盲症	he mang zheng	1
+河童	he tong	1
+油枯	you ku	1
+油汗	you han	1
+油泡	you pao	1
+油泼扯面	you po che mian	1
+油猾	you hua	1
+油症	you zheng	1
+油花	you hua	1
+油荤	you hun	1
+油饭	you fan	1
+油麦	you mai	1
+治愚	zhi yu	1
+治死	zhi si	1
+治气	zhi qi	1
+沼泽大尾莺	zhao ze da wei ying	1
+沼狸	zhao li	1
+沾唇	zhan chun	1
+沾濡	zhan ru	1
+沾酱	zhan jiang	1
+沾黏	zhan nian	1
+沿洄	yan hui	1
+泄怒	xie nu	1
+泅游	qiu you	1
+泇河	jia he	1
+泉路	quan lu	1
+泊松	bo song	1
+法向力	fa xiang li	1
+法国百合	fa guo bai he	1
+法式沙拉酱	fa shi sha la jiang	1
+法式酸奶油	fa shi suan nai you	1
+法援	fa yuan	1
+法源	fa yuan	1
+法特瓦	fa te wa	1
+法益	fa yi	1
+法筵	fa yan	1
+法航	fa hang	1
+泛定方程	fan ding fang cheng	1
+泛得林	fan de lin	1
+泡泡果	pao pao guo	1
+泡漩	pao xuan	1
+泡芙人	pao fu ren	1
+泡菜球	pao cai qiu	1
+波丽士	bo li shi	1
+波士尼亚与赫塞哥维纳	bo shi ni ya yu he se ge wei na	1
+波季	bo ji	1
+波德	bo de	1
+波德里查	bo de li cha	1
+波提乏	bo ti fa	1
+波数	bo shu	1
+波斯尼亚和黑塞哥维那共和国	bo si ni ya he hei sai ge wei na gong he guo	1
+波斯普鲁斯	bo si pu lu si	1
+波斯普鲁斯海峡	bo si pu lu si hai xia	1
+波旁	bo pang	1
+波札那	bo zha na	1
+波来古	bo lai gu	1
+波比运动	bo bi yun dong	1
+波河	bo he	1
+波特菇	bo te gu	1
+波特贝勒菇	bo te bei le gu	1
+波状消光	bo zhuang xiao guang	1
+波罗	bo luo	1
+波西米亚	bo xi mi ya	1
+波语	bo yu	1
+波赫	bo he	1
+波霎	bo sha	1
+波面	bo mian	1
+波鸿	bo hong	1
+泣谏	qi jian	1
+泥刀	ni dao	1
+泥孩	ni hai	1
+泥守	ni shou	1
+泥敷剂	ni fu ji	1
+泥灰	ni hui	1
+泥犁	ni li	1
+泥质	ni zhi	1
+泥醉	ni zui	1
+泥铲	ni chan	1
+注念	zhu nian	1
+注意力不足过动症	zhu yi li bu zu guo dong zheng	1
+注意力缺失症	zhu yi li que shi zheng	1
+注意力缺陷多动症	zhu yi li que xian duo dong zheng	1
+泰东	tai dong	1
+泰华	tai hua	1
+泰坦巨龙	tai tan ju long	1
+泰姬玛哈陵	tai ji ma ha ling	1
+泰瑟	tai se	1
+泰米尔伊拉姆猛虎解放组织	tai mi er yi la mu meng hu jie fang zu zhi	1
+泰达	tai da	1
+泰阿	tai e	1
+泳姿	yong zi	1
+泳将	yong jiang	1
+泵柄	beng bing	1
+泵浦	beng pu	1
+泵灯	beng deng	1
+泷泽	long ze	1
+泷船	long chuan	1
+泸县	lu xian	1
+泼物	po wu	1
+泼贱	po jian	1
+泽布吕赫	ze bu lv he	1
+泽鹬	ze yu	1
+泾县	jing xian	1
+洁操	jie cao	1
+洁本	jie ben	1
+洁食	jie shi	1
+洋员	yang yuan	1
+洋基	yang ji	1
+洋壳	yang qiao	1
+洋学	yang xue	1
+洋学堂	yang xue tang	1
+洋将	yang jiang	1
+洋底	yang di	1
+洋教	yang jiao	1
+洋燕	yang yan	1
+洋碱	yang jian	1
+洋苏	yang su	1
+洋菇	yang gu	1
+洋薏仁	yang yi ren	1
+洋薏米	yang yi mi	1
+洋话	yang hua	1
+洒布	sa bu	1
+洗沟	xi gou	1
+洗消场	xi xiao chang	1
+洗石子	xi shi zi	1
+洗绿	xi lv	1
+洗衣网	xi yi wang	1
+洛基山	luo ji shan	1
+洛皮塔	luo pi ta	1
+洛皮塔瀑布	luo pi ta pu bu	1
+洛矶山	luo ji shan	1
+洛矶山脉	luo ji shan mai	1
+洞泄	dong xie	1
+洞鉴	dong jian	1
+津塔	jin ta	1
+津岛	jin dao	1
+津沽	jin gu	1
+洧水	wei shui	1
+洪佛	hong fo	1
+洪家	hong jia	1
+洪江管理区	hong jiang guan li qu	1
+洪渊	hong yuan	1
+洭河	kuang he	1
+洲府	zhou fu	1
+活下	huo xia	1
+活体组织检查	huo ti zu zhi jian cha	1
+活便	huo bian	1
+活动挂图	huo dong gua tu	1
+活存	huo cun	1
+活尸	huo shi	1
+活性氧类	huo xing yang lei	1
+活摘	huo zhai	1
+活期帐户	huo qi zhang hu	1
+活板	huo ban	1
+活气	huo qi	1
+活火	huo huo	1
+派势	pai shi	1
+派斯托	pai si tuo	1
+派遗	pai yi	1
+流丽	liu li	1
+流媒	liu mei	1
+流居	liu ju	1
+流岚	liu lan	1
+流泆	liu yi	1
+流目	liu mu	1
+流眄	liu mian	1
+流苏鹬	liu su yu	1
+流览	liu lan	1
+流辈	liu bei	1
+流韵	liu yun	1
+浅焙	qian bei	1
+浅黑	qian hei	1
+浆硬	jiang ying	1
+浆糊	jiang hu	1
+浆纸	jiang zhi	1
+浉河	shi he	1
+浊化	zhuo hua	1
+浊塞音	zhuo se yin	1
+浊臭熏天	zhuo chou xun tian	1
+测天	ce tian	1
+测心术	ce xin shu	1
+测深	ce shen	1
+测知	ce zhi	1
+测锤	ce chui	1
+济事	ji shi	1
+济危	ji wei	1
+济急	ji ji	1
+济济	ji ji	1
+浑号	hun hao	1
+浑脱	hun tuo	1
+浑茫	hun mang	1
+浓集	nong ji	1
+浚渫	jun xie	1
+浣女	huan nv	1
+浣涤	huan di	1
+浣濯	huan zhuo	1
+浣雪	huan xue	1
+浦那	pu na	1
+浦项	pu xiang	1
+浩博	hao bo	1
+浩室	hao shi	1
+浩淼	hao miao	1
+浩阔	hao kuo	1
+浪莽	lang mang	1
+浪蚀	lang shi	1
+浮利	fu li	1
+浮图	fu tu	1
+浮气	fu qi	1
+浮滥	fu lan	1
+浮盈	fu ying	1
+浮窗	fu chuang	1
+浮薄	fu bo	1
+浮质	fu zhi	1
+浮贴	fu tie	1
+海刺芹	hai ci qin	1
+海南孔雀雉	hai nan kong que zhi	1
+海南山鹧鸪	hai nan shan zhe gu	1
+海南柳莺	hai nan liu ying	1
+海南蓝仙鹟	hai nan lan xian weng	1
+海南鳈	hai nan quan	1
+海南鳽	hai nan yan	1
+海宝	hai bao	1
+海岱	hai dai	1
+海底热泉	hai di re quan	1
+海待	hai dai	1
+海德保	hai de bao	1
+海扁	hai bian	1
+海日	hai ri	1
+海星机场	hai xing ji chang	1
+海棠形	hai tang xing	1
+海榴	hai liu	1
+海洋雪	hai yang xue	1
+海皇羹	hai huang geng	1
+海相	hai xiang	1
+海试	hai shi	1
+海贼版	hai zei ban	1
+海迪	hai di	1
+海错	hai cuo	1
+海隅	hai yu	1
+海鲤	hai li	1
+海鹫	hai jiu	1
+浽溦	sui wei	1
+涂家	tu jia	1
+涂山	tu shan	1
+涂径	tu jing	1
+涂抹酱	tu mo jiang	1
+涂污	tu wu	1
+涂浆台	tu jiang tai	1
+涂盖	tu gai	1
+涂鸭	tu ya	1
+涅瓦	nie wa	1
+涅石	nie shi	1
+消灾避邪	xiao zai bi xie	1
+消蚀	xiao shi	1
+消金	xiao jin	1
+消除对妇女一切形式歧视公约	xiao chu dui fu nv yi qie xing shi qi shi gong yue	1
+消魂	xiao hun	1
+涉众	she zhong	1
+涉县	she xian	1
+涉想	she xiang	1
+涉诈	she zha	1
+涉贿	she hui	1
+涉过	she guo	1
+涓吉	juan ji	1
+涕唾	ti tuo	1
+涡核	wo he	1
+涤净	di jing	1
+涤去	di qu	1
+涤尘	di chen	1
+涤汰	di tai	1
+涤瑕	di xia	1
+涤虑	di lv	1
+润发液	run fa ye	1
+润发露	run fa lu	1
+润饼	run bing	1
+涧壑	jian he	1
+涧峡	jian xia	1
+涧流	jian liu	1
+涨奶	zhang nai	1
+涨姿势	zhang zi shi	1
+涨风	zhang feng	1
+涩脉	se mai	1
+液胞	ye bao	1
+涵义	han yi	1
+涵意	han yi	1
+涵摄	han she	1
+涵淡	han dan	1
+淄蠹	zi du	1
+淇淋	qi lin	1
+淋溶土	lin rong tu	1
+淑世	shu shi	1
+淘析	tao xi	1
+淘选	tao xuan	1
+淡光	dan guang	1
+淡啤	dan pi	1
+淡喉鹩鹛	dan hou liao mei	1
+淡尾鹟莺	dan wei weng ying	1
+淡巴菰	dan ba gu	1
+淡灰眉岩鹀	dan hui mei yan wu	1
+淡眉柳莺	dan mei liu ying	1
+淡紫䴓	dan zi shi	1
+淡绿鵙鹛	dan lv ju mei	1
+淡腹点翅朱雀	dan fu dian chi zhu que	1
+淡色崖沙燕	dan se ya sha yan	1
+淡颏仙鹟	dan ke xian weng	1
+淡黄腰柳莺	dan huang yao liu ying	1
+淤浅	yu qian	1
+淫媒罪	yin mei zui	1
+淫径	yin jing	1
+淫穴	yin xue	1
+淫行	yin xing	1
+淯水	yu shui	1
+深伪	shen wei	1
+深县	shen xian	1
+深密	shen mi	1
+深柜	shen gui	1
+深棕	shen zong	1
+深海围网	shen hai wei wang	1
+深焙	shen bei	1
+深锁	shen suo	1
+混元	hun yuan	1
+混号	hun hao	1
+混合型汽车	hun he xing qi che	1
+混名	hun ming	1
+混吣	hun qin	1
+混和	hun huo	1
+混成词	hun cheng ci	1
+混水墙	hun shui qiang	1
+混球	hun qiu	1
+混茫	hun mang	1
+混蒙	hun meng	1
+混酱	hun jiang	1
+淹灭	yan mie	1
+淹盖	yan gai	1
+添福添寿	tian fu tian shou	1
+清嗓	qing sang	1
+清州	qing zhou	1
+清恬	qing tian	1
+清拆户	qing chai hu	1
+清浆	qing jiang	1
+清涤	qing di	1
+清绮	qing qi	1
+清酌	qing zhuo	1
+清队	qing dui	1
+渊冲	yuan chong	1
+渊壑	yuan he	1
+渊富	yuan fu	1
+渊广	yuan guang	1
+渊泓	yuan hong	1
+渊渊	yuan yuan	1
+渊玄	yuan xuan	1
+渊虑	yuan lv	1
+渊识	yuan shi	1
+渊诣	yuan yi	1
+渊谋	yuan mou	1
+渊谷	yuan gu	1
+渊远	yuan yuan	1
+渐快	jian kuai	1
+渔汛	yu xun	1
+渔汛期	yu xun qi	1
+渔笼	yu long	1
+渔线	yu xian	1
+渗人	shen ren	1
+渗凉	shen liang	1
+渗色	shen se	1
+渡假	du jia	1
+温压	wen ya	1
+温县	wen xian	1
+温布尔登网球公开赛	wen bu er deng wang qiu gong kai sai	1
+温布尔顿	wen bu er dun	1
+温文	wen wen	1
+温玉	wen yu	1
+温理	wen li	1
+温盐环流	wen yan huan liu	1
+温蔼	wen ai	1
+温血	wen xue	1
+温跃层	wen yue ceng	1
+温静	wen jing	1
+港深	gang shen	1
+港灿	gang can	1
+游商	you shang	1
+游导	you dao	1
+游惰	you duo	1
+游戏手把	you xi shou ba	1
+游星	you xing	1
+渺子	miao zi	1
+渺视	miao shi	1
+渺远	miao yuan	1
+湉湉	tian tian	1
+湔涤	jian di	1
+湘勇	xiang yong	1
+湘黔	xiang qian	1
+湟鱼	huang yu	1
+湾环	wan huan	1
+湿温	shi wen	1
+湿衣	shi yi	1
+湿黏	shi nian	1
+溃敌	kui di	1
+溇水	lou shui	1
+溉涤	gai di	1
+源点	yuan dian	1
+源起	yuan qi	1
+溜舐	liu shi	1
+溟岛	ming dao	1
+溟池	ming chi	1
+溟海	ming hai	1
+溟溟	ming ming	1
+溟漭	ming mang	1
+溥俊	pu jun	1
+溪径	xi jing	1
+溶小体储积症	rong xiao ti chu ji zheng	1
+溶没	rong mo	1
+滇东	dian dong	1
+滇藏	dian zang	1
+滇藏川	dian zang chuan	1
+滋贺	zi he	1
+滑步机	hua bu ji	1
+滑蛋	hua dan	1
+滑门	hua men	1
+滑鼠	hua shu	1
+滑鼠手	hua shu shou	1
+滚边	gun bian	1
+满公	man gong	1
+满嘴跑舌头	man zui pao she tou	1
+满地可	man di ke	1
+满垒	man lei	1
+满潮	man chao	1
+满福堡	man fu bao	1
+滤压壶	lv ya hu	1
+滤盆	lv pen	1
+滥刑	lan xing	1
+滥漫	lan man	1
+滥竽	lan yu	1
+滥骂	lan ma	1
+滨松	bin song	1
+滨田	bin tian	1
+滴水嘴兽	di shui zui shou	1
+滴流	di liu	1
+滴石	di shi	1
+滴里耷拉	di li da la	1
+漂摇	piao yao	1
+漂绿	piao lv	1
+漂雷	piao lei	1
+漂鹬	piao yu	1
+漆弹	qi dan	1
+漏斗云	lou dou yun	1
+漏锅	lou guo	1
+演歌	yan ge	1
+漠䳭	mo ji	1
+漫应	man ying	1
+漱流	shu liu	1
+漳县	zhang xian	1
+潘斯	pan si	1
+潘朵拉	pan duo la	1
+潜水夫症	qian shui fu zheng	1
+潜没	qian mo	1
+潜育土	qian yu tu	1
+潜舰	qian jian	1
+潜艇堡	qian ting bao	1
+潜近	qian jin	1
+潭奥	tan ao	1
+潭子	tan zi	1
+潭府	tan fu	1
+潭腿	tan tui	1
+潮语	chao yu	1
+澄渊	cheng yuan	1
+澡塘	zao tang	1
+澡巾	zao jin	1
+澡罐	zao guan	1
+澳南沙锥	ao nan sha zhui	1
+澳大利亚洲	ao da li ya zhou	1
+澳宝	ao bao	1
+澳式	ao shi	1
+澳新界	ao xin jie	1
+澳洲鳗鲡	ao zhou man li	1
+澳纽	ao niu	1
+澳际	ao ji	1
+澳龙	ao long	1
+激子	ji zi	1
+激赞	ji zan	1
+濊貊	hui mo	1
+濒危野生动植物种国际贸易公约	bin wei ye sheng dong zhi wu zhong guo ji mao yi gong yue	1
+濒灭	bin mie	1
+濒近	bin jin	1
+濡忍	ru ren	1
+濡毫	ru hao	1
+濯盥	zhuo guan	1
+濯足	zhuo zu	1
+瀍水	chan shui	1
+灌濯	guan zhuo	1
+灌站	guan zhan	1
+火冠雀	huo guan que	1
+火卫	huo wei	1
+火地群岛	huo di qun dao	1
+火尾太阳鸟	huo wei tai yang niao	1
+火山学	huo shan xue	1
+火山毛	huo shan mao	1
+火山灰土	huo shan hui tu	1
+火山豆	huo shan dou	1
+火成	huo cheng	1
+火湖	huo hu	1
+火犁	huo li	1
+火箭推进榴弹	huo jian tui jin liu dan	1
+灭团	mie tuan	1
+灭度	mie du	1
+灯塔守	deng ta shou	1
+灯心	deng xin	1
+灯条	deng tiao	1
+灯蕊	deng rui	1
+灰冠鸦雀	hui guan ya que	1
+灰冠鹟莺	hui guan weng ying	1
+灰喉山椒鸟	hui hou shan jiao niao	1
+灰喉鸦雀	hui hou ya que	1
+灰头啄木鸟	hui tou zhuo mu niao	1
+灰头斑翅鹛	hui tou ban chi mei	1
+灰头柳莺	hui tou liu ying	1
+灰头灰雀	hui tou hui que	1
+灰头薮鹛	hui tou sou mei	1
+灰头雀鹛	hui tou que mei	1
+灰头鸦雀	hui tou ya que	1
+灰头鸫	hui tou dong	1
+灰奇鹛	hui qi mei	1
+灰孔雀雉	hui kong que zhi	1
+灰岩柳莺	hui yan liu ying	1
+灰林䳭	hui lin ji	1
+灰林鸽	hui lin ge	1
+灰柳莺	hui liu ying	1
+灰燕鵙	hui yan ju	1
+灰燕鸻	hui yan heng	1
+灰瓣蹼鹬	hui ban pu yu	1
+灰白喉林莺	hui bai hou lin ying	1
+灰眼短脚鹎	hui yan duan jiao bei	1
+灰翅鸫	hui chi dong	1
+灰脸鹟莺	hui lian weng ying	1
+灰脸𫛭鹰	hui lian kuang ying	1
+灰腹地莺	hui fu di ying	1
+灰蓝姬鹟	hui lan ji weng	1
+灰蓝山雀	hui lan shan que	1
+灰蓝鹊	hui lan que	1
+灰赤杨	hui chi yang	1
+灰鹀	hui wu	1
+灰鹱	hui hu	1
+灵利	ling li	1
+灵恩	ling en	1
+灵感触发图	ling gan chu fa tu	1
+灵气疗法	ling qi liao fa	1
+灵语	ling yu	1
+灶王	zao wang	1
+灶眼	zao yan	1
+灼急	zhuo ji	1
+灿笑	can xiao	1
+炉顶	lu ding	1
+炊器	chui qi	1
+炊爨	chui cuan	1
+炎性	yan xing	1
+炒信	chao xin	1
+炒气氛	chao qi fen	1
+炖饭	dun fan	1
+炭焙	tan bei	1
+炮耳	pao er	1
+炮钎	pao qian	1
+炮铜	pao tong	1
+炮铜色	pao tong se	1
+炳文	bing wen	1
+炳烛	bing zhu	1
+炳焕	bing huan	1
+炳然	bing ran	1
+炳耀	bing yao	1
+炳著	bing zhu	1
+炳蔚	bing wei	1
+炸垮	zha kua	1
+炸弹之父	zha dan zhi fu	1
+炸药奖	zha yao jiang	1
+炸薯球	zha shu qiu	1
+点名羞辱	dian ming xiu ru	1
+点大	dian da	1
+点子背	dian zi bei	1
+点断式	dian duan shi	1
+点查	dian cha	1
+点津	dian jin	1
+点胸鸦雀	dian xiong ya que	1
+点脉	dian mai	1
+点视	dian shi	1
+炼奶	lian nai	1
+炼珍	lian zhen	1
+烂俗	lan su	1
+烂好人	lan hao ren	1
+烃蜡	ting la	1
+烘焙鸡	hong bei ji	1
+烘豆	hong dou	1
+烝民	zheng min	1
+烝黎	zheng li	1
+烟径	yan jing	1
+烟柳莺	yan liu ying	1
+烟熏眼	yan xun yan	1
+烟碱醯胺	yan jian xi an	1
+烟豆	yan dou	1
+烟醯胺	yan xi an	1
+烟黑叉尾海燕	yan hei cha wei hai yan	1
+烤布蕾	kao bu lei	1
+烤房	kao fang	1
+烦冤	fan yuan	1
+烦杂	fan za	1
+烧利市	shao li shi	1
+烧味	shao wei	1
+烧屏	shao ping	1
+烧焊	shao han	1
+烧硬	shao ying	1
+烧茶	shao cha	1
+烫斗	tang dou	1
+热函	re han	1
+热寂	re ji	1
+热情果	re qing guo	1
+热敷布	re fu bu	1
+热烫	re tang	1
+热蓬蓬	re peng peng	1
+焌油	qu you	1
+焌黑	jun hei	1
+焗烤	ju kao	1
+焙火	bei huo	1
+焙煎	bei jian	1
+焚砚	fen yan	1
+焢肉	kong rou	1
+焦外	jiao wai	1
+然顷	ran qing	1
+煅炉	duan lu	1
+煌熠	huang yi	1
+煜煜	yu yu	1
+煜熠	yu yi	1
+煞到	sha dao	1
+煞账	sha zhang	1
+煞车	sha che	1
+煤箱	mei xiang	1
+煦仁孑义	xu ren jie yi	1
+照买不误	zhao mai bu wu	1
+照像机	zhao xiang ji	1
+照映	zhao ying	1
+照眼	zhao yan	1
+照进度	zhao jin du	1
+熊亲戚	xiong qin qi	1
+熊胆草	xiong dan cao	1
+熏心	xun xin	1
+熔核	rong he	1
+熔毁	rong hui	1
+熔浆	rong jiang	1
+熙提	xi ti	1
+熟啤酒	shu pi jiu	1
+熟炒	shu chao	1
+熟词僻义	shu ci pi yi	1
+熟龄	shu ling	1
+熠烁	yi shuo	1
+熠煜	yi yu	1
+熠熠	yi yi	1
+熠耀	yi yao	1
+熨法	yun fa	1
+熬稃	ao fu	1
+熬膏	ao gao	1
+燃烧匙	ran shao chi	1
+燕科	yan ke	1
+燕菜精	yan cai jing	1
+燥子	zao zi	1
+燧人	sui ren	1
+爆乳	bao ru	1
+爆光	bao guang	1
+爆声	bao sheng	1
+爆弹	bao dan	1
+爆管	bao guan	1
+爆舱	bao cang	1
+爌肉	kong rou	1
+爪哇八哥	zhao wa ba ge	1
+爪哇禾雀	zhao wa he que	1
+爪机	zhua ji	1
+爬虾	pa xia	1
+爱国卫生运动委员会	ai guo wei sheng yun dong wei yuan hui	1
+爱德	ai de	1
+爱昵	ai ni	1
+爱死病	ai si bing	1
+爱滋	ai zi	1
+爱滋病毒	ai zi bing du	1
+爱疯	ai feng	1
+爱知	ai zhi	1
+爱经	ai jing	1
+爱维养	ai wei yang	1
+爱罗先珂	ai luo xian ke	1
+爱莉丝	ai li si	1
+父上	fu shang	1
+父丧	fu sang	1
+父执	fu zhi	1
+爸比	ba bi	1
+爽当	shuang dang	1
+爽歪了	shuang wai le	1
+爽畅	shuang chang	1
+牌戏	pai xi	1
+牒谱	die pu	1
+牙人	ya ren	1
+牙关紧闭症	ya guan jin bi zheng	1
+牙帐	ya zhang	1
+牙斑	ya ban	1
+牙桥	ya qiao	1
+牙盘	ya pan	1
+牙音	ya yin	1
+牛只	niu zhi	1
+牛樟	niu zhang	1
+牛轭礁	niu e jiao	1
+牡牛	mu niu	1
+牢友	lao you	1
+牢子	lao zi	1
+牧圉	mu yu	1
+牧地	mu di	1
+牲体	sheng ti	1
+牲礼	sheng li	1
+牵扶	qian fu	1
+牵绳	qian sheng	1
+牸牛	zi niu	1
+牸马	zi ma	1
+特利	te li	1
+特指问句	te zhi wen ju	1
+特里普拉	te li pu la	1
+犁靬	li jian	1
+犎牛	feng niu	1
+犪牛	kui niu	1
+犬伤	quan shang	1
+犯劲	fan jin	1
+犯意	fan yi	1
+犯贫	fan pin	1
+状师	zhuang shi	1
+状态动词	zhuang tai dong ci	1
+犹地亚	you di ya	1
+犹女	you nv	1
+犹子	you zi	1
+犹达	you da	1
+狂甩	kuang shuai	1
+狐女	hu nv	1
+狗展	gou zhan	1
+狗扯羊皮	gou che yang pi	1
+狗拳	gou quan	1
+狗狗秀	gou gou xiu	1
+狗门	gou men	1
+狗鹫	gou jiu	1
+狙刺	ju ci	1
+狠绝	hen jue	1
+独子蒜	du zi suan	1
+独属	du shu	1
+独脚跳	du jiao tiao	1
+独词句	du ci ju	1
+独语	du yu	1
+狭径	xia jing	1
+狭谷	xia gu	1
+狮头石竹	shi tou shi zhu	1
+狼井	lang jing	1
+狼仆	lang pu	1
+狼嗥	lang hao	1
+狼顾	lang gu	1
+猎潜	lie qian	1
+猖乱	chang luan	1
+猖厉	chang li	1
+猖披	chang pi	1
+猛乍	meng zha	1
+猛省	meng xing	1
+猝睡症	cu shui zheng	1
+猝逝	cu shi	1
+猥獕	wei cui	1
+猩化	xing hua	1
+猪拱菌	zhu gong jun	1
+猪柳	zhu liu	1
+猪湾	zhu wan	1
+猪瘾	zhu yin	1
+猪窠	zhu ke	1
+猪精	zhu jing	1
+猪膻味	zhu shan wei	1
+猫只	mao zhi	1
+猫本	mao ben	1
+猫舌头	mao she tou	1
+猫舍	mao she	1
+猫门	mao men	1
+猫饭	mao fan	1
+献处	xian chu	1
+猳国	jia guo	1
+猴猴族	hou hou zu	1
+猴米	hou mi	1
+猴车	hou che	1
+猵狙	pian ju	1
+猿玃	yuan jue	1
+獙獙	bi bi	1
+玃猿	jue yuan	1
+玄圃	xuan pu	1
+玉头姬鹟	yu tou ji weng	1
+玉山雀鹛	yu shan que mei	1
+玉川	yu chuan	1
+玉普西隆	yu pu xi long	1
+玉玦	yu jue	1
+玉篇	yu pian	1
+玉红省	yu hong sheng	1
+王伾	wang pi	1
+王著	wang zhu	1
+玓𬍛	di li	1
+玛丽亚	ma li ya	1
+玛丽娅	ma li ya	1
+玛俐欧	ma li ou	1
+玛克辛	ma ke xin	1
+玛卡	ma ka	1
+玛尼	ma ni	1
+玛律	ma lv	1
+玛窦	ma dou	1
+玛芬	ma fen	1
+玛那	ma na	1
+玩弄词藻	wan nong ci zao	1
+玩话	wan hua	1
+玫瑰念珠	mei gui nian zhu	1
+环保筷	huan bao kuai	1
+环创	huan chuang	1
+环围	huan wei	1
+环幕	huan mu	1
+环箍	huan gu	1
+环颈山鹧鸪	huan jing shan zhe gu	1
+环香	huan xiang	1
+现剥	xian bao	1
+现场投注	xian chang tou zhu	1
+现打	xian da	1
+现抓	xian zhua	1
+现榨	xian zha	1
+现金基础	xian jin ji chu	1
+现金流转	xian jin liu zhuan	1
+现金流转表	xian jin liu zhuan biao	1
+现金牛	xian jin niu	1
+玺印	xi yin	1
+玻利尼西亚	bo li ni xi ya	1
+玻里尼西亚	bo li ni xi ya	1
+珊卓	shan zhuo	1
+珍多冰	zhen duo bing	1
+珍奶	zhen nai	1
+珙县	gong xian	1
+珠崖	zhu ya	1
+珠流	zhu liu	1
+珠澳	zhu ao	1
+珠灰	zhu hui	1
+珠箔	zhu bo	1
+班什	ban shi	1
+班代	ban dai	1
+班伯利	ban bo li	1
+班伯里	ban bo li	1
+班台	ban tai	1
+班基	ban ji	1
+班导	ban dao	1
+班竹	ban zhu	1
+班草	ban cao	1
+球会	qiu hui	1
+球僮	qiu tong	1
+球团	qiu tuan	1
+球弹	qiu dan	1
+球栅阵列封装	qiu shan zhen lie feng zhuang	1
+球瓶	qiu ping	1
+球竿	qiu gan	1
+球芽甘蓝	qiu ya gan lan	1
+理则	li ze	1
+琉特琴	liu te qin	1
+琉球歌鸲	liu qiu ge qu	1
+琉球角鸮	liu qiu jiao xiao	1
+琐记	suo ji	1
+琴通宁	qin tong ning	1
+琴通尼	qin tong ni	1
+琼瑛	qiong ying	1
+琼筵	qiong yan	1
+瑙蒙短尾鹛	nao meng duan wei mei	1
+瑞亚	rui ya	1
+瑞利准则	rui li zhun ze	1
+瑞朗	rui lang	1
+瑞狮	rui shi	1
+瑞色	rui se	1
+瑞萨	rui sa	1
+瑰伟	gui wei	1
+璀璀	cui cui	1
+璀错	cui cuo	1
+璧玉	bi yu	1
+璧谢	bi xie	1
+璨玉	can yu	1
+璨璨	can can	1
+璨美	can mei	1
+瓜脐	gua qi	1
+瓜达尔卡纳尔岛战役	gua da er ka na er dao zhan yi	1
+瓢泼而下	piao po er xia	1
+瓦利	wa li	1
+瓦勒他	wa le ta	1
+瓦器	wa qi	1
+瓦城	wa cheng	1
+瓦砚	wa yan	1
+瓦良格人	wa liang ge ren	1
+瓦萨比	wa sa bi	1
+瓦都兹	wa du zi	1
+瓮棺	weng guan	1
+瓶盂	ping yu	1
+瓶胚	ping pei	1
+瓶领	ping ling	1
+甄汰	zhen tai	1
+甄用	zhen yong	1
+甄综	zhen zong	1
+甄藻	zhen zao	1
+甄训	zhen xun	1
+甄陶	zhen tao	1
+甘榜	gan bang	1
+甘纳豆	gan na dou	1
+甚且	shen qie	1
+甚巨	shen ju	1
+甜稚	tian zhi	1
+生冷字	sheng leng zi	1
+生奶油	sheng nai you	1
+生愿	sheng yuan	1
+生技	sheng ji	1
+生教	sheng jiao	1
+生理假	sheng li jia	1
+生畏	sheng wei	1
+生苔	sheng tai	1
+用得其所	yong de qi suo	1
+用间	yong jian	1
+甩上	shuai shang	1
+甩远	shuai yuan	1
+甪端	lu duan	1
+甫一	fu yi	1
+甬江	yong jiang	1
+田役	tian yi	1
+田文	tian wen	1
+田村	tian cun	1
+田格本	tian ge ben	1
+田湾	tian wan	1
+田鸫	tian dong	1
+田鹀	tian wu	1
+由径	you jing	1
+甲型球蛋白	jia xing qiu dan bai	1
+甲基安非他命	jia ji an fei ta ming	1
+甲铠	jia kai	1
+申根	shen gen	1
+申申	shen shen	1
+申雪	shen xue	1
+电唱	dian chang	1
+电塔	dian ta	1
+电子手帐	dian zi shou zhang	1
+电机及电子学工程师联合会	dian ji ji dian zi xue gong cheng shi lian he hui	1
+电洞	dian dong	1
+电爱	dian ai	1
+电脑断层扫描	dian nao duan ceng sao miao	1
+电访	dian fang	1
+电铲	dian chan	1
+电震	dian zhen	1
+电驿	dian yi	1
+电鸡	dian ji	1
+男凝	nan ning	1
+男卫	nan wei	1
+男护	nan hu	1
+男虫	nan chong	1
+画毡	hua zhan	1
+甾酮	zai tong	1
+畅然	chang ran	1
+畅货中心	chang huo zhong xin	1
+界画	jie hua	1
+畔援	pan yuan	1
+留园	liu yuan	1
+留堂	liu tang	1
+留子	liu zi	1
+留样	liu yang	1
+留遗	liu yi	1
+留针	liu zhen	1
+留饮	liu yin	1
+略举	lve ju	1
+略字	lve zi	1
+略码	lve ma	1
+略释	lve shi	1
+番刀	fan dao	1
+番客	fan ke	1
+番界	fan jie	1
+番番	fan fan	1
+番菜	fan cai	1
+番麦	fan mai	1
+畸型	ji xing	1
+畸形秀	ji xing xiu	1
+畸态	ji tai	1
+畸零	ji ling	1
+疏开	shu kai	1
+疏挖	shu wa	1
+疏率	shu shuai	1
+疏通费	shu tong fei	1
+疑义	yi yi	1
+疑冰	yi bing	1
+疑忌	yi ji	1
+疑涉	yi she	1
+疑狱	yi yu	1
+疯犬	feng quan	1
+疯犹精	feng you jing	1
+疲匮	pi kui	1
+疾首	ji shou	1
+痂皮	jia pi	1
+病室	bing shi	1
+病脉	bing mai	1
+病邪	bing xie	1
+症象	zheng xiang	1
+痊可	quan ke	1
+痎疟	jie nve	1
+痘疱	dou pao	1
+痘瘢	dou ban	1
+痛砭	tong bian	1
+痨瘵	lao zhai	1
+痴騃	chi ai	1
+瘀伤	yu shang	1
+瘀滞	yu zhi	1
+瘀青	yu qing	1
+瘦伶仃	shou ling ding	1
+瘸帮	que bang	1
+癌前期	ai qian qi	1
+癯瘦	qu shou	1
+癸水	gui shui	1
+登仙	deng xian	1
+登大宝	deng da bao	1
+登山车	deng shan che	1
+登愣	deng leng	1
+登轮	deng lun	1
+登遐	deng xia	1
+白兀鹫	bai wu jiu	1
+白冠噪鹛	bai guan zao mei	1
+白冠攀雀	bai guan pan que	1
+白喉冠鹎	bai hou guan bei	1
+白喉噪鹛	bai hou zao mei	1
+白喉姬鹟	bai hou ji weng	1
+白喉斑秧鸡	bai hou ban yang ji	1
+白喉林莺	bai hou lin ying	1
+白喉林鹟	bai hou lin weng	1
+白喉犀鸟	bai hou xi niao	1
+白喉短翅鸫	bai hou duan chi dong	1
+白喉石䳭	bai hou shi ji	1
+白喉矶鸫	bai hou ji dong	1
+白喉红尾鸲	bai hou hong wei qu	1
+白喉针尾雨燕	bai hou zhen wei yu yan	1
+白垩世	bai e shi	1
+白大衣高血压	bai da yi gao xue ya	1
+白头硬尾鸭	bai tou ying wei ya	1
+白头鵙鹛	bai tou ju mei	1
+白头鹀	bai tou wu	1
+白头鹞	bai tou yao	1
+白奴	bai nu	1
+白尾地鸦	bai wei di ya	1
+白尾梢虹雉	bai wei shao hong zhi	1
+白尾蓝地鸲	bai wei lan di qu	1
+白尾鹞	bai wei yao	1
+白巧	bai qiao	1
+白托	bai tuo	1
+白拣	bai jian	1
+白斑军舰鸟	bai ban jun jian niao	1
+白斑尾柳莺	bai ban wei liu ying	1
+白斑翅雪雀	bai ban chi xue que	1
+白斑黑石䳭	bai ban hei shi ji	1
+白棉纸	bai mian zhi	1
+白泽	bai ze	1
+白点噪鹛	bai dian zao mei	1
+白烂	bai lan	1
+白玄鸥	bai xuan ou	1
+白电	bai dian	1
+白皮杉醇	bai pi shan chun	1
+白目	bai mu	1
+白相人	bai xiang ren	1
+白眉地鸫	bai mei di dong	1
+白眉山雀	bai mei shan que	1
+白眉山鹧鸪	bai mei shan zhe gu	1
+白眉林鸲	bai mei lin qu	1
+白眉棕啄木鸟	bai mei zong zhuo mu niao	1
+白眉歌鸫	bai mei ge dong	1
+白眉秧鸡	bai mei yang ji	1
+白眉雀鹛	bai mei que mei	1
+白眉鸫	bai mei dong	1
+白眶斑翅鹛	bai kuang ban chi mei	1
+白眶雀鹛	bai kuang que mei	1
+白眶鸦雀	bai kuang ya que	1
+白眶鹟莺	bai kuang weng ying	1
+白砒	bai pi	1
+白碑	bai bei	1
+白线斑蚊	bai xian ban wen	1
+白羊朝	bai yang chao	1
+白翅交嘴雀	bai chi jiao zui que	1
+白翅啄木鸟	bai chi zhuo mu niao	1
+白翅拟蜡嘴雀	bai chi ni la zui que	1
+白翅百灵	bai chi bai ling	1
+白翅蓝鹊	bai chi lan que	1
+白翎岛	bai ling dao	1
+白耳奇鹛	bai er qi mei	1
+白肩黑鹮	bai jian hei huan	1
+白背啄木鸟	bai bei zhuo mu niao	1
+白背矶鸫	bai bei ji dong	1
+白胸鸦雀	bai xiong ya que	1
+白脱牛奶	bai tuo niu nai	1
+白脸䴓	bai lian shi	1
+白脸鹭	bai lian lu	1
+白腰叉尾海燕	bai yao cha wei hai yan	1
+白腰朱顶雀	bai yao zhu ding que	1
+白腰滨鹬	bai yao bin yu	1
+白腰燕鸥	bai yao yan ou	1
+白腰雪雀	bai yao xue que	1
+白腰鹊鸲	bai yao que qu	1
+白腹军舰鸟	bai fu jun jian niao	1
+白腹凤鹛	bai fu feng mei	1
+白腹姬鹟	bai fu ji weng	1
+白腹幽鹛	bai fu you mei	1
+白腹短翅鸲	bai fu duan chi qu	1
+白腹鹞	bai fu yao	1
+白腹鹭	bai fu lu	1
+白腹黑啄木鸟	bai fu hei zhuo mu niao	1
+白腿小隼	bai tui xiao sun	1
+白色战剂	bai se zhan ji	1
+白苋	bai xian	1
+白菜型油菜	bai cai xing you cai	1
+白虎观	bai hu guan	1
+白蚀症	bai shi zheng	1
+白镴	bai la	1
+白附	bai fu	1
+白顶䳭	bai ding ji	1
+白顶玄鸥	bai ding xuan ou	1
+白顶鹀	bai ding wu	1
+白项凤鹛	bai xiang feng mei	1
+白领八哥	bai ling ba ge	1
+白领翡翠	bai ling fei cui	1
+白颈噪鹛	bai jing zao mei	1
+白颈鸫	bai jing dong	1
+白颈鹳	bai jing guan	1
+白颊山鹧鸪	bai jia shan zhe gu	1
+白颊鹎	bai jia bei	1
+白颊黑雁	bai jia hei yan	1
+白额圆尾鹱	bai e yuan wei hu	1
+白额燕鸥	bai e yan ou	1
+白马鸡	bai ma ji	1
+白鹄	bai hu	1
+白鹈鹕	bai ti hu	1
+白鹭湾湿地公园	bai lu wan shi di gong yuan	1
+百几	bai ji	1
+百帕	bai pa	1
+百慕达	bai mu da	1
+百汇	bai hui	1
+百济	bai ji	1
+百瓦	bai wa	1
+百粤	bai yue	1
+百脚	bai jiao	1
+百花运动	bai hua yun dong	1
+百谷	bai gu	1
+百足	bai zu	1
+皂碱	zao jian	1
+的款	di kuan	1
+皇堡	huang bao	1
+皇太极清太宗	huang tai ji qing tai zong	1
+皇汉	huang han	1
+皇法	huang fa	1
+皎厉	jiao li	1
+皒皒	e e	1
+皮壳	pi qiao	1
+皮层性视损伤	pi ceng xing shi sun shang	1
+皮星	pi xing	1
+皮脸	pi lian	1
+皮萨饼	pi sa bing	1
+皱折	zhou zhe	1
+盆钵	pen bo	1
+益加	yi jia	1
+益母	yi mu	1
+益趋	yi qu	1
+盎格鲁撒克逊	ang ge lu sa ke xun	1
+盎格鲁萨克逊	ang ge lu sa ke xun	1
+盐埕	yan cheng	1
+盐成土	yan cheng tu	1
+盐皮质类固醇	yan pi zhi lei gu chun	1
+监学	jian xue	1
+监查	jian cha	1
+监查员	jian cha yuan	1
+监牧	jian mu	1
+监誓	jian shi	1
+监誓人	jian shi ren	1
+监门	jian men	1
+盖兹	gai zi	1
+盖台广告	gai tai guang gao	1
+盖层	gai ceng	1
+盖度	gai du	1
+盖斑斗鱼	gai ban dou yu	1
+盖火锅	gai huo guo	1
+盖牌	gai pai	1
+盖瓦	gai wa	1
+盖门	gai men	1
+盗录	dao lu	1
+盗薮	dao sou	1
+盘倒	pan dao	1
+盘审	pan shen	1
+盘察	pan cha	1
+盘球	pan qiu	1
+盘碗	pan wan	1
+盘管	pan guan	1
+盘飧	pan sun	1
+盘餐	pan can	1
+盘驳	pan bo	1
+盛妆	sheng zhuang	1
+盛称	sheng cheng	1
+目成	mu cheng	1
+目数	mu shu	1
+目珠	mu zhu	1
+目盲	mu mang	1
+目眦	mu zi	1
+目𥆧	mu run	1
+盯市	ding shi	1
+盯牢	ding lao	1
+盲人门球	mang ren men qiu	1
+盲友	mang you	1
+盲品	mang pin	1
+盲囊	mang nang	1
+盲法	mang fa	1
+盲测	mang ce	1
+盲端	mang duan	1
+盲胞	mang bao	1
+盲蜘蛛	mang zhi zhu	1
+直僵	zhi jiang	1
+直幅	zhi fu	1
+直截	zhi jie	1
+直捷	zhi jie	1
+直积	zhi ji	1
+直笛	zhi di	1
+直脚鞋	zhi jiao xie	1
+直顺	zhi shun	1
+相保	xiang bao	1
+相对象	xiang dui xiang	1
+相恶	xiang e	1
+相手蟹	xiang shou xie	1
+相觑	xiang qu	1
+相骂	xiang ma	1
+盼睐	pan lai	1
+省悟	xing wu	1
+省港澳	sheng gang ao	1
+眄眄	mian mian	1
+眄睐	mian lai	1
+眄睨	mian ni	1
+眇眇	miao miao	1
+眈眈	dan dan	1
+眉县	mei xian	1
+看做	kan zuo	1
+看贬	kan bian	1
+真否定句	zhen fou ding ju	1
+真版	zhen ban	1
+真纳	zhen na	1
+真肯定句	zhen ken ding ju	1
+真蚬	zhen xian	1
+真诠	zhen quan	1
+真象	zhen xiang	1
+真释	zhen shi	1
+真际	zhen ji	1
+眩丽	xuan li	1
+眩耀	xuan yao	1
+眳睛	ming jing	1
+眷区	juan qu	1
+眼动	yan dong	1
+眼底镜	yan di jing	1
+眼房	yan fang	1
+眼睛吃冰淇淋	yan jing chi bing qi lin	1
+眼瞓	yan fen	1
+眼纹黄山雀	yan wen huang shan que	1
+眼虫藻	yan chong zao	1
+眼证	yan zheng	1
+着劲	zhuo jin	1
+着处	zhuo chu	1
+着法	zhao fa	1
+着然	zhuo ran	1
+着着失败	zhao zhao shi bai	1
+着色书	zhuo se shu	1
+着花	zhuo hua	1
+睃巡	suo xun	1
+睡饱	shui bao	1
+睢鸠	sui jiu	1
+督建	du jian	1
+督责	du ze	1
+督进去	du jin qu	1
+督龟	du gui	1
+睦亲	mu qin	1
+睦谊	mu yi	1
+瞅睬	chou cai	1
+瞈蒙	weng meng	1
+瞎扯蛋	xia che dan	1
+瞎拼	xia pin	1
+瞑想	ming xiang	1
+瞓觉	fen jiao	1
+瞠目以对	cheng mu yi dui	1
+瞪鞋摇滚	deng xie yao gun	1
+瞬霎	shun sha	1
+瞰临	kan lin	1
+瞰望	kan wang	1
+瞳人	tong ren	1
+瞳眸	tong mou	1
+瞻礼日	zhan li ri	1
+瞽者	gu zhe	1
+瞽阇	gu she	1
+瞿昙	qu tan	1
+矛柄	mao bing	1
+矜贵	jin gui	1
+知之甚微	zhi zhi shen wei	1
+知礼	zhi li	1
+矫直	jiao zhi	1
+矫矫	jiao jiao	1
+短债	duan zhai	1
+短嘴山椒鸟	duan zui shan jiao niao	1
+短嘴豆雁	duan zui dou yan	1
+短嘴金丝燕	duan zui jin si yan	1
+短尾信天翁	duan wei xin tian weng	1
+短尾莺	duan wei ying	1
+短尾鸦雀	duan wei ya que	1
+短尾鹩鹛	duan wei liao mei	1
+短尾鹪鹛	duan wei jiao mei	1
+短至	duan zhi	1
+短视近利	duan shi jin li	1
+短趾雕	duan zhi diao	1
+矮呆病	ai dai bing	1
+矮杆品种	ai gan pin zhong	1
+矮杨梅	ai yang mei	1
+矮脚罗伞	ai jiao luo san	1
+矮茎朱砂根	ai jing zhu sha gen	1
+矮鹿	ai lu	1
+石井	shi jing	1
+石刑	shi xing	1
+石南属	shi nan shu	1
+石南树	shi nan shu	1
+石南花	shi nan hua	1
+石头奶	shi tou nai	1
+石岗	shi gang	1
+石川	shi chuan	1
+石庭	shi ting	1
+石弩	shi nu	1
+石渣	shi zha	1
+石田	shi tian	1
+石盐	shi yan	1
+石硪	shi wo	1
+石质	shi zhi	1
+矽橡胶	xi xiang jiao	1
+矽片	xi pian	1
+矽藻	xi zao	1
+矽铝层	xi lv ceng	1
+矽镁层	xi mei ceng	1
+矿企	kuang qi	1
+矿油精	kuang you jing	1
+码线	ma xian	1
+砂梨	sha li	1
+砂砾	sha li	1
+砂礓	sha jiang	1
+砌合	qi he	1
+砌层	qi ceng	1
+砌路	qi lu	1
+砌长城	qi chang cheng	1
+研所	yan suo	1
+研议	yan yi	1
+砚兄	yan xiong	1
+砚友	yan you	1
+砚室	yan shi	1
+砚席	yan xi	1
+砚弟	yan di	1
+砚瓦	yan wa	1
+砚盒	yan he	1
+砚耕	yan geng	1
+砭针	bian zhen	1
+破坏无遗	po huai wu yi	1
+破壳日	po ke ri	1
+破壳齿	po ke chi	1
+破片杀伤	po pian sha shang	1
+砸醒	za xing	1
+硅棒	gui bang	1
+硅沙	gui sha	1
+硅酸氟铝	gui suan fu lv	1
+硕丽	shuo li	1
+硙硙	wei wei	1
+硚头	qiao tou	1
+硫棒	liu bang	1
+硫球	liu qiu	1
+硫茚	liu yin	1
+硫黄鹀	liu huang wu	1
+硬币坯饼	ying bi pi bing	1
+硬底子	ying di zi	1
+硬扎	ying zha	1
+硬正	ying zheng	1
+硬灌	ying guan	1
+硬蕊	ying rui	1
+硬陆	ying lu	1
+硬领	ying ling	1
+碇泊	ding bo	1
+碍胃口	ai wei kou	1
+碎催	sui cui	1
+碎形	sui xing	1
+碎音钹	sui yin bo	1
+碗公	wan gong	1
+碟仙	die xian	1
+碰损	peng sun	1
+碱斑	jian ban	1
+碱水面包	jian shui mian bao	1
+碱腺	jian xian	1
+磁动势	ci dong shi	1
+磁通门	ci tong men	1
+磁重联	ci chong lian	1
+磁钉	ci ding	1
+磅刷	bang shua	1
+磕磕	ke ke	1
+磕糖	ke tang	1
+磨石砂砾	mo shi sha li	1
+磨石粗砂岩	mo shi cu sha yan	1
+磨练	mo lian	1
+磬竭	qing jie	1
+磷石	lin shi	1
+礁岛	jiao dao	1
+礁湖	jiao hu	1
+礜石	yu shi	1
+示复	shi fu	1
+示寂	shi ji	1
+示性	shi xing	1
+示教	shi jiao	1
+示现	shi xian	1
+礼教吃人	li jiao chi ren	1
+礼经	li jing	1
+社媒	she mei	1
+社维法	she wei fa	1
+社融	she rong	1
+社运	she yun	1
+祀物	si wu	1
+祀神	si shen	1
+祁奚	qi xi	1
+祉禄	zhi lu	1
+祓濯	fu zhuo	1
+祓饰	fu shi	1
+祖系	zu xi	1
+祖语	zu yu	1
+祖鸟	zu niao	1
+祖鸟类	zu niao lei	1
+祛寒	qu han	1
+祛疑	qu yi	1
+祝发	zhu fa	1
+祝融号	zhu rong hao	1
+祝谢	zhu xie	1
+神专	shen zhuan	1
+神体	shen ti	1
+神入	shen ru	1
+神厨	shen chu	1
+神奥	shen ao	1
+神慰	shen wei	1
+神枯	shen ku	1
+神治	shen zhi	1
+神祖	shen zu	1
+神祠	shen ci	1
+神舆	shen yu	1
+神造论	shen zao lun	1
+神风突击队	shen feng tu ji dui	1
+神髓	shen sui	1
+票仓	piao cang	1
+票卡	piao ka	1
+票活	piao huo	1
+票站	piao zhan	1
+祭仪	ji yi	1
+祭司权术	ji si quan shu	1
+祭牲	ji sheng	1
+祭赛	ji sai	1
+禀复	bing fu	1
+禁夜	jin ye	1
+禁戒	jin jie	1
+禁见	jin jian	1
+禁语	jin yu	1
+禄俸	lu feng	1
+禄养	lu yang	1
+禄命	lu ming	1
+禄星	lu xing	1
+禄秩	lu zhi	1
+禄籍	lu ji	1
+禄食	lu shi	1
+禄饵	lu er	1
+福克	fu ke	1
+福煦	fu xu	1
+福科	fu ke	1
+离乳	li ru	1
+离合词	li he ci	1
+离峰	li feng	1
+离独	li du	1
+离离光光	li li guang guang	1
+离贰	li er	1
+禽龙	qin long	1
+禾木科	he mu ke	1
+秀色孙鲽	xiu se sun die	1
+私偏	si pian	1
+私办	si ban	1
+私卖	si mai	1
+私掠	si lve	1
+私模	si mu	1
+私第	si di	1
+私行	si xing	1
+私讯	si xun	1
+私隐	si yin	1
+秃鼻乌鸦	tu bi wu ya	1
+秋榜	qiu bang	1
+种加词	zhong jia ci	1
+种块	zhong kuai	1
+种小名	zhong xiao ming	1
+种本名	zhong ben ming	1
+科仪	ke yi	1
+科企	ke qi	1
+科克	ke ke	1
+科卿	ke qing	1
+科奈	ke nai	1
+科技脸	ke ji lian	1
+科摩洛	ke mo luo	1
+科朗	ke lang	1
+科林	ke lin	1
+科浦	ke pu	1
+科罗恩病	ke luo en bing	1
+科隆	ke long	1
+科隆水	ke long shui	1
+科隆群岛	ke long qun dao	1
+秒看	miao kan	1
+秘笈	mi ji	1
+秘结	mi jie	1
+租让	zu rang	1
+秦岭蜀栈道	qin ling shu zhan dao	1
+秦末	qin mo	1
+秦火	qin huo	1
+秩序美	zhi xu mei	1
+秩禄	zhi lu	1
+积代会	ji dai hui	1
+积叠	ji die	1
+积恶	ji e	1
+积渐	ji jian	1
+积物	ji wu	1
+积石山保安族东乡族撒拉族自治县	ji shi shan bao an zu dong xiang zu sa la zu zi zhi xian	1
+积祖	ji zu	1
+积贼	ji zei	1
+积食	ji shi	1
+称做	cheng zuo	1
+称钱	chen qian	1
+移住	yi zhu	1
+移借	yi jie	1
+移工	yi gong	1
+移师	yi shi	1
+移时	yi shi	1
+移转	yi zhuan	1
+秽水	hui shui	1
+稀里光当	xi li guang dang	1
+程序码	cheng xu ma	1
+程式员	cheng shi yuan	1
+程式师	cheng shi shi	1
+程邈	cheng miao	1
+稍异	shao yi	1
+稍快板	shao kuai ban	1
+稍食	shao shi	1
+税关	shui guan	1
+税官	shui guan	1
+稠浊	chou zhuo	1
+稳恒	wen heng	1
+稳控	wen kong	1
+稳胜	wen sheng	1
+稳贴	wen tie	1
+稳静	wen jing	1
+稻作	dao zuo	1
+稻田鹨	dao tian liu	1
+稻荷寿司	dao he shou si	1
+稽古	ji gu	1
+稽颡	qi sang	1
+穆夫提	mu fu ti	1
+穆通	mu tong	1
+穆黑	mu hei	1
+穗䳭	sui ji	1
+穗饰	sui shi	1
+穴脉	xue mai	1
+穴鸟	xue niao	1
+穷抖	qiong dou	1
+穷蹙	qiong cu	1
+穷饿	qiong e	1
+穹丘	qiong qiu	1
+空中分列	kong zhong fen lie	1
+空匮	kong kui	1
+空少	kong shao	1
+空心大老官	kong xin da lao guan	1
+空怒	kong nu	1
+空性	kong xing	1
+空想性错视	kong xiang xing cuo shi	1
+空拍	kong pai	1
+空日	kong ri	1
+空钟	kong zhong	1
+穿裆	chuan dang	1
+窃声	qie sheng	1
+窃嫌	qie xian	1
+窃权	qie quan	1
+窅然	yao ran	1
+窈窈	yao yao	1
+窑场	yao chang	1
+窒碍	zhi ai	1
+窕邃	tiao sui	1
+窘匮	jiong kui	1
+窜升	cuan sheng	1
+窜稀	cuan xi	1
+窜红	cuan hong	1
+窝咑	wo da	1
+窝囊费	wo nang fei	1
+窝夫	wo fu	1
+窝料	wo liao	1
+窝脓包	wo nong bao	1
+窥豹	kui bao	1
+窦窖	dou jiao	1
+窳败	yu bai	1
+立体异构体	li ti yi gou ti	1
+立军功	li jun gong	1
+立卧撑跳	li wo cheng tiao	1
+立百病毒	li bai bing du	1
+立筊	li jiao	1
+立绒	li rong	1
+立蛋	li dan	1
+立院	li yuan	1
+立鱼	li yu	1
+竖式	shu shi	1
+竖折	shu zhe	1
+竖提	shu ti	1
+竖笔	shu bi	1
+竖钩	shu gou	1
+站员	zhan yuan	1
+站地	zhan di	1
+竞业条款	jing ye tiao kuan	1
+竞技动物	jing ji dong wu	1
+竞租	jing zu	1
+竞艳	jing yan	1
+竞速滑冰	jing su hua bing	1
+童儿	tong er	1
+童婚	tong hun	1
+童玩	tong wan	1
+童花头	tong hua tou	1
+竭心	jie xin	1
+端尿	duan niao	1
+端屎	duan shi	1
+端然	duan ran	1
+端看	duan kan	1
+端站	duan zhan	1
+端赖	duan lai	1
+端饭	duan fan	1
+竹内	zhu nei	1
+竹北	zhu bei	1
+竹啄木鸟	zhu zhuo mu niao	1
+竹园	zhu yuan	1
+竹岛	zhu dao	1
+竹篁	zhu huang	1
+竹篙	zhu gao	1
+竹篦	zhu bi	1
+竺书	zhu shu	1
+竺乾	zhu qian	1
+竺学	zhu xue	1
+竺法	zhu fa	1
+笃病	du bing	1
+笄冠	ji guan	1
+笄年	ji nian	1
+笋尖	sun jian	1
+笑不可抑	xiao bu ke yi	1
+笑筊	xiao jiao	1
+笔仙	bi xian	1
+笔替	bi ti	1
+笙管	sheng guan	1
+笙簧	sheng huang	1
+笛卡儿坐标系	di ka er zuo biao xi	1
+笞击	chi ji	1
+笞刑	chi xing	1
+笞挞	chi ta	1
+笞掠	chi lve	1
+笞杖	chi zhang	1
+笞棰	chi chui	1
+笞背	chi bei	1
+笞臀	chi tun	1
+笞责	chi ze	1
+笞辱	chi ru	1
+笞骂	chi ma	1
+符串	fu chuan	1
+符印	fu yin	1
+符板	fu ban	1
+符牌	fu pai	1
+符记	fu ji	1
+符记环	fu ji huan	1
+笨到家了	ben dao jia le	1
+笨鸡	ben ji	1
+第三地	di san di	1
+第三纪	di san ji	1
+第二次汉字简化方案	di er ci han zi jian hua fang an	1
+第四堵墙	di si du qiang	1
+第四权	di si quan	1
+第蒙	di meng	1
+笼槛	long jian	1
+等化器	deng hua qi	1
+等同语	deng tong yu	1
+等周	deng zhou	1
+等效百万吨当量	deng xiao bai wan dun dang liang	1
+筊杯	jiao bei	1
+筐箧	kuang qie	1
+筑波	zhu bo	1
+筒子米糕	tong zi mi gao	1
+筒灯	tong deng	1
+筒阀	tong fa	1
+筒鼓	tong gu	1
+答理	da li	1
+答白	da bai	1
+答腔	da qiang	1
+答访	da fang	1
+筕篖	hang tang	1
+策试	ce shi	1
+策谋	ce mou	1
+策进	ce jin	1
+筲箍	shao gu	1
+筵上	yan shang	1
+筹出	chou chu	1
+筹子	chou zi	1
+筹略	chou lve	1
+签入	qian ru	1
+签呈	qian cheng	1
+签定	qian ding	1
+签赌	qian du	1
+简谐	jian xie	1
+箍嘴	gu zui	1
+箍带	gu dai	1
+箍煲	gu bao	1
+箍麻	gu ma	1
+箕子	ji zi	1
+算准	suan zhun	1
+箜簧	kong huang	1
+管取	guan qu	1
+管座	guan zuo	1
+管情	guan qing	1
+管治	guan zhi	1
+管灯	guan deng	1
+管胞	guan bao	1
+管龠	guan yue	1
+箧笥	qie si	1
+箧箧	qie qie	1
+箧衍	qie yan	1
+箪笥	dan si	1
+箭猪	jian zhu	1
+箱型车	xiang xing che	1
+箱庭	xiang ting	1
+箱箧	xiang qie	1
+箱鼓	xiang gu	1
+篇韵	pian yun	1
+篡军	cuan jun	1
+篡弑	cuan shi	1
+篡政	cuan zheng	1
+篡窃	cuan qie	1
+篡立	cuan li	1
+篡贼	cuan zei	1
+篡逆	cuan ni	1
+篦头	bi tou	1
+篮网球	lan wang qiu	1
+篱垣	li yuan	1
+篷顶	peng ding	1
+簉室	zao shi	1
+簸谷	bo gu	1
+籀书	zhou shu	1
+籍籍	ji ji	1
+籍籍无名	ji ji wu ming	1
+米兔	mi tu	1
+米利班德	mi li ban de	1
+米底亚	mi di ya	1
+米开兰基罗	mi kai lan ji luo	1
+米欧	mi ou	1
+米突	mi tu	1
+米粒组织	mi li zu zhi	1
+米精	mi jing	1
+米高	mi gao	1
+米麴菌	mi qu jun	1
+类篇	lei pian	1
+类精神分裂型人格违常	lei jing shen fen lie xing ren ge wei chang	1
+粉䎃	fen ran	1
+粉土	fen tu	1
+粉红山椒鸟	fen hong shan jiao niao	1
+粉红胸鹨	fen hong xiong liu	1
+粉红腹岭雀	fen hong fu ling que	1
+粉艳	fen yan	1
+粉车	fen che	1
+粗分	cu fen	1
+粗剪	cu jian	1
+粗厉	cu li	1
+粗饭	cu fan	1
+粘乎乎	nian hu hu	1
+粘扣	zhan kou	1
+粘稠	nian chou	1
+粘稠度	nian chou du	1
+粘糯	nian nuo	1
+粘缠	nian chan	1
+粘聚	nian ju	1
+粘船鱼	zhan chuan yu	1
+粥厂	zhou chang	1
+粥棚	zhou peng	1
+粪化石	fen hua shi	1
+粪草	fen cao	1
+粪蛆	fen qu	1
+粪道	fen dao	1
+粪除	fen chu	1
+粪青	fen qing	1
+精利主义	jing li zhu yi	1
+精神日本人	jing shen ri ben ren	1
+精神训话	jing shen xun hua	1
+精致露营	jing zhi lu ying	1
+精苏	jing su	1
+精障	jing zhang	1
+精魂	jing hun	1
+糖寮	tang liao	1
+糖汁	tang zhi	1
+糖爹	tang die	1
+糖甙	tang dai	1
+糖萼	tang e	1
+糖高粱	tang gao liang	1
+糟溜黄鱼	zao liu huang yu	1
+糟溜黄鱼片	zao liu huang yu pian	1
+糠疹	kang zhen	1
+糯麦	nuo mai	1
+系放	xi fang	1
+系统角色	xi tong jue se	1
+系综	xi zong	1
+紊流	wen liu	1
+素手	su shou	1
+素皮	su pi	1
+素筵	su yan	1
+素鸡	su ji	1
+索国	suo guo	1
+索带	suo dai	1
+索普	suo pu	1
+索谢	suo xie	1
+索马甜	suo ma tian	1
+紧挤	jin ji	1
+紧绌	jin chu	1
+紧集	jin ji	1
+紫林鸽	zi lin ge	1
+紫胀	zi zhang	1
+紫色花蜜鸟	zi se hua mi niao	1
+紫质症	zi zhi zheng	1
+紫金鹃	zi jin juan	1
+紫锥花	zi zhui hua	1
+累心	lei xin	1
+累趴	lei pa	1
+絘布	ci bu	1
+絮嘴	xu zui	1
+絮球	xu qiu	1
+綷縩	cui cai	1
+纠弹	jiu tan	1
+红交嘴雀	hong jiao zui que	1
+红利股	hong li gu	1
+红加仑	hong jia lun	1
+红喉山鹧鸪	hong hou shan zhe gu	1
+红喉鹨	hong hou liu	1
+红嘴椋鸟	hong zui liang niao	1
+红嘴钩嘴鹛	hong zui gou zui mei	1
+红嘴鸦雀	hong zui ya que	1
+红头灰雀	hong tou hui que	1
+红头鸦雀	hong tou ya que	1
+红机	hong ji	1
+红桤树	hong qi shu	1
+红桧	hong gui	1
+红梅花雀	hong mei hua que	1
+红樱枪	hong ying qiang	1
+红灌木茶	hong guan mu cha	1
+红牙	hong ya	1
+红环	hong huan	1
+红眉朱雀	hong mei zhu que	1
+红眉松雀	hong mei song que	1
+红羊劫	hong yang jie	1
+红翅凤头鹃	hong chi feng tou juan	1
+红翅旋壁雀	hong chi xuan bi que	1
+红翅鵙鹛	hong chi ju mei	1
+红背红尾鸲	hong bei hong wei qu	1
+红胸姬鹟	hong xiong ji weng	1
+红胸山鹧鸪	hong xiong shan zhe gu	1
+红胸朱雀	hong xiong zhu que	1
+红胸秋沙鸭	hong xiong qiu sha ya	1
+红胸鸻	hong xiong heng	1
+红腰朱雀	hong yao zhu que	1
+红腹山雀	hong fu shan que	1
+红腹红尾鸲	hong fu hong wei qu	1
+红腿斑秧鸡	hong tui ban yang ji	1
+红豆杉醇	hong dou shan chun	1
+红轮	hong lun	1
+红通	hong tong	1
+红顶鹛	hong ding mei	1
+红领	hong ling	1
+红颈绿啄木鸟	hong jing lv zhuo mu niao	1
+红额穗鹛	hong e sui mei	1
+红额金翅雀	hong e jin chi que	1
+红鲣	hong jian	1
+纣辛	zhou xin	1
+纤微	xian wei	1
+纤悉	xian xi	1
+纤维囊泡症	xian wei nang pao zheng	1
+纤芯	xian xin	1
+纤道	qian dao	1
+约出	yue chu	1
+约制	yue zhi	1
+约坦	yue tan	1
+约定资讯速率	yue ding zi xun su lv	1
+约柜	yue gui	1
+约根	yue gen	1
+约章	yue zhang	1
+约纳	yue na	1
+约翰保罗	yue han bao luo	1
+约翰壹书	yue han yi shu	1
+约翰贰书	yue han er shu	1
+级距	ji ju	1
+级长	ji zhang	1
+纫针	ren zhen	1
+纬圈	wei quan	1
+纬锦	wei jin	1
+纯真天然	chun zhen tian ran	1
+纯素	chun su	1
+纯色啄花鸟	chun se zhuo hua niao	1
+纯色岩燕	chun se yan yan	1
+纯褐鹱	chun he hu	1
+纱支	sha zhi	1
+纱绽	sha zhan	1
+纳宠	na chong	1
+纳星	na xing	1
+纳闽	na min	1
+纳骨塔	na gu ta	1
+纳鸿	na hong	1
+纴织	ren zhi	1
+纵摇	zong yao	1
+纵放	zong fang	1
+纵横字谜	zong heng zi mi	1
+纵肌	zong ji	1
+纸书	zhi shu	1
+纸包饮品	zhi bao yin pin	1
+纸堆	zhi dui	1
+纸火锅	zhi huo guo	1
+纸箔	zhi bo	1
+纸锭	zhi ding	1
+纸鱼	zhi yu	1
+纹刺	wen ci	1
+纹喉鹎	wen hou bei	1
+纹头斑翅鹛	wen tou ban chi mei	1
+纹层	wen ceng	1
+纹背捕蛛鸟	wen bei bu zhu niao	1
+纹胸啄木鸟	wen xiong zhuo mu niao	1
+纹胸斑翅鹛	wen xiong ban chi mei	1
+纹胸织雀	wen xiong zhi que	1
+纹胸鹛	wen xiong mei	1
+纺轮	fang lun	1
+纽时	niu shi	1
+纽甜	niu tian	1
+纾压	shu ya	1
+线尾燕	xian wei yan	1
+线形图	xian xing tu	1
+线性图	xian xing tu	1
+线杆	xian gan	1
+组屋	zu wu	1
+细嘴短趾百灵	xi zui duan zhi bai ling	1
+细嘴鸥	xi zui ou	1
+细姨	xi yi	1
+细小病毒科	xi xiao bing du ke	1
+细胞广播	xi bao guang bo	1
+织纴	zhi ren	1
+终傅	zhong fu	1
+终声	zhong sheng	1
+终战	zhong zhan	1
+终身俸	zhong shen feng	1
+绊跤	ban jiao	1
+经圈	jing quan	1
+经撞	jing zhuang	1
+经济社会及文化权利国际公约	jing ji she hui ji wen hua quan li guo ji gong yue	1
+经筵	jing yan	1
+经锦	jing jin	1
+绑标	bang biao	1
+绑桩	bang zhuang	1
+绒球	rong qiu	1
+绒额䴓	rong e shi	1
+结壳	jie ke	1
+结幕	jie mu	1
+结恭	jie gong	1
+结末	jie mo	1
+结棍	jie gun	1
+结纳	jie na	1
+结缨	jie ying	1
+结脉	jie mai	1
+结褵	jie li	1
+结训	jie xun	1
+结记	jie ji	1
+结连	jie lian	1
+绕地	rao di	1
+绕手	rao shou	1
+绕流	rao liu	1
+绕腾	rao teng	1
+给事	ji shi	1
+绛县	jiang xian	1
+绝气	jue qi	1
+绝诣	jue yi	1
+绝赞	jue zan	1
+绞刀	jiao dao	1
+绞扭	jiao niu	1
+绞缢	jiao yi	1
+统一超商	tong yi chao shang	1
+统感	tong gan	1
+统通	tong tong	1
+统驭	tong yu	1
+绣帷	xiu wei	1
+绦带	tao dai	1
+继兄	ji xiong	1
+继兄弟姐妹	ji xiong di jie mei	1
+继后	ji hou	1
+继妹	ji mei	1
+继姐	ji jie	1
+继室	ji shi	1
+继弟	ji di	1
+继统	ji tong	1
+继轨	ji gui	1
+继述	ji shu	1
+续书	xu shu	1
+续增	xu zeng	1
+续跌	xu die	1
+绮井	qi jing	1
+绮室	qi shi	1
+绮岁	qi sui	1
+绮想	qi xiang	1
+绮灿	qi can	1
+绮窗	qi chuang	1
+绮筵	qi yan	1
+绮衣	qi yi	1
+绮语	qi yu	1
+绮貌	qi mao	1
+绮陌	qi mo	1
+绰名	chuo ming	1
+绳文	sheng wen	1
+维奇	wei qi	1
+维妙维肖	wei miao wei xiao	1
+维密	wei mi	1
+维尔斯特拉斯	wei er si te la si	1
+维扬	wei yang	1
+维拉	wei la	1
+维根	wei gen	1
+维氏	wei shi	1
+维生	wei sheng	1
+维管	wei guan	1
+绵惙	mian chuo	1
+绵邈	mian miao	1
+综合报导	zong he bao dao	1
+综效	zong xiao	1
+综析	zong xi	1
+综理	zong li	1
+绽破	zhan po	1
+绽线	zhan xian	1
+绿区	lv qu	1
+绿喉太阳鸟	lv hou tai yang niao	1
+绿嘴地鹃	lv zui di juan	1
+绿教	lv jiao	1
+绿皇鸠	lv huang jiu	1
+绿翅短脚鹎	lv chi duan jiao bei	1
+绿背姬鹟	lv bei ji weng	1
+绿背林鹟	lv bei lin weng	1
+绿脚山鹧鸪	lv jiao shan zhe gu	1
+绿豆椪	lv dou peng	1
+绿赤杨	lv chi yang	1
+绿阴	lv yin	1
+绿雀	lv que	1
+缀字	zhui zi	1
+缀饰	zhui shi	1
+缅元	mian yuan	1
+缅邈	mian miao	1
+缎布	duan bu	1
+缎织	duan zhi	1
+缓聘	huan pin	1
+编务	bian wu	1
+编注	bian zhu	1
+缘饰	yuan shi	1
+缜匝	zhen za	1
+缜润	zhen run	1
+缝絍	feng ren	1
+缠夹	chan jia	1
+缠绵不已	chan mian bu yi	1
+缢颈	yi jing	1
+缥囊	piao nang	1
+缩微平片	suo wei ping pian	1
+缩排	suo pai	1
+缩时摄影	suo shi she ying	1
+缩格	suo ge	1
+缩称	suo cheng	1
+缩约	suo yue	1
+缩表	suo biao	1
+缩语	suo yu	1
+缪子	miu zi	1
+缪巧	miu qiao	1
+缮清	shan qing	1
+缳首	huan shou	1
+缴交	jiao jiao	1
+罄匮	qing kui	1
+罄然	qing ran	1
+罄身	qing shen	1
+网售	wang shou	1
+网室	wang shi	1
+网志	wang zhi	1
+网杓	wang shao	1
+网模	wang mo	1
+网状泡沫	wang zhuang pao mo	1
+网禁	wang jin	1
+网站导览	wang zhan dao lan	1
+网语	wang yu	1
+网路特务	wang lu te wu	1
+网路节点介面	wang lu jie dian jie mian	1
+网路链接层	wang lu lian jie ceng	1
+罗一秀	luo yi xiu	1
+罗利	luo li	1
+罗圈架	luo quan jia	1
+罗姗	luo shan	1
+罗必达法则	luo bi da fa ze	1
+罗斯涅夫	luo si nie fu	1
+罗氏	luo shi	1
+罗氏线圈	luo shi xian quan	1
+罗水	luo shui	1
+罗洁爱尔之	luo jie ai er zhi	1
+罗纹	luo wen	1
+罗纹鸭	luo wen ya	1
+罗缎	luo duan	1
+罗语	luo yu	1
+罗贾瓦	luo jia wa	1
+罗锅桥	luo guo qiao	1
+罗预	luo yu	1
+罚俸	fa feng	1
+罚半蹲	fa ban dun	1
+罚锾	fa huan	1
+罪性	zui xing	1
+罪疚	zui jiu	1
+置中对齐	zhi zhong dui qi	1
+置景	zhi jing	1
+置气	zhi qi	1
+署方	shu fang	1
+罴虎	pi hu	1
+羁宦	ji huan	1
+羊怪	yang guai	1
+羊拐	yang guai	1
+羊油	yang you	1
+羊男	yang nan	1
+羊痒疫	yang yang yi	1
+羊癫疯	yang dian feng	1
+羊穿	yang chuan	1
+羌鹫	qiang jiu	1
+美中台	mei zhong tai	1
+美丽岛事件	mei li dao shi jian	1
+美乐	mei le	1
+美人胚子	mei ren pei zi	1
+美人腿	mei ren tui	1
+美利坚治世	mei li jian zhi shi	1
+美劳	mei lao	1
+美味牛肝菌	mei wei niu gan jun	1
+美善	mei shan	1
+美国交会	mei guo jiao hui	1
+美国联合通讯社	mei guo lian he tong xun she	1
+美国资讯交换标准码	mei guo zi xun jiao huan biao zhun ma	1
+美尼尔氏综合症	mei ni er shi zong he zheng	1
+美巴	mei ba	1
+美心	mei xin	1
+美朝	mei chao	1
+美洲绿翅鸭	mei zhou lv chi ya	1
+美洲金鸻	mei zhou jin heng	1
+美浓瓜	mei nong gua	1
+美眄	mei mian	1
+美短	mei duan	1
+美石	mei shi	1
+美粒果	mei li guo	1
+美蓝	mei lan	1
+美食沙漠	mei shi sha mo	1
+美馔	mei zhuan	1
+羞脸	xiu lian	1
+群发性地震	qun fa xing di zhen	1
+群发性头痛	qun fa xing tou tong	1
+群花	qun hua	1
+群震	qun zhen	1
+羯磨	jie mo	1
+羼杂	chan za	1
+羼水	chan shui	1
+羽客	yu ke	1
+羽尾袋鼯	yu wei dai wu	1
+羽族	yu zu	1
+羽流	yu liu	1
+羽涅	yu nie	1
+羽球	yu qiu	1
+羽田	yu tian	1
+羽茎	yu jing	1
+翅展	chi zhan	1
+翅汤	chi tang	1
+翅膀硬	chi bang ying	1
+翔凤	xiang feng	1
+翔回	xiang hui	1
+翘二郎腿	qiao er lang tui	1
+翘嘴鹬	qiao zui yu	1
+翘板	qiao ban	1
+翘翘板	qiao qiao ban	1
+翠金鹃	cui jin juan	1
+翳眼	yi yan	1
+翻嘴	fan zui	1
+翻拣	fan jian	1
+翻摄	fan she	1
+翻斗卡车	fan dou ka che	1
+翻桌	fan zhuo	1
+翻桌率	fan zhuo lv	1
+翻然悔悟	fan ran hui wu	1
+翻糖	fan tang	1
+翼瓣	yi ban	1
+翼翼	yi yi	1
+翼膜	yi mo	1
+翼装	yi zhuang	1
+耀德	yao de	1
+耀西	yao xi	1
+老丈母	lao zhang mu	1
+老三色	lao san se	1
+老中	lao zhong	1
+老墨	lao mo	1
+老姥	lao mu	1
+老小老小	lao xiao lao xiao	1
+老己	lao ji	1
+老抠	lao kou	1
+老梗	lao geng	1
+老等	lao deng	1
+老耄	lao mao	1
+老谱	lao pu	1
+老趼	lao jian	1
+老雕	lao diao	1
+老骥	lao ji	1
+考本	kao ben	1
+考砸	kao za	1
+考霸	kao ba	1
+耄倪	mao ni	1
+耄思	mao si	1
+耄期	mao qi	1
+耄龄	mao ling	1
+者流	zhe liu	1
+耍废	shua fei	1
+耐心烦	nai xin fan	1
+耕奴	geng nu	1
+耕犁	geng li	1
+耗失	hao shi	1
+耦园	ou yuan	1
+耦居	ou ju	1
+耦语	ou yu	1
+耳发	er fa	1
+耳壳	er ke	1
+耳片	er pian	1
+耳蜡	er la	1
+耶户	ye hu	1
+耶稣基督后期圣徒教会	ye su ji du hou qi sheng tu jiao hui	1
+耶西	ye xi	1
+耶酥会	ye su hui	1
+耶酥会士	ye su hui shi	1
+耷着	da zhe	1
+耿饼	geng bing	1
+聂姆曹娃	nie mu cao wa	1
+聊备	liao bei	1
+聋聩	long kui	1
+聋胞	long bao	1
+职军	zhi jun	1
+职志	zhi zhi	1
+职涯	zhi ya	1
+职缺	zhi que	1
+职能治疗	zhi neng zhi liao	1
+职能治疗师	zhi neng zhi liao shi	1
+联俄	lian e	1
+联合国气候变化框架公约	lian he guo qi hou bian hua kuang jia gong yue	1
+联合国难民事务高级专员办事处	lian he guo nan min shi wu gao ji zhuan yuan ban shi chu	1
+联星	lian xing	1
+联结车	lian jie che	1
+联翩	lian pian	1
+联聘	lian pin	1
+联航	lian hang	1
+联诵	lian song	1
+联集	lian ji	1
+聚众淫乱罪	ju zhong yin luan zui	1
+聚伙	ju huo	1
+聚点	ju dian	1
+肃慎	su shen	1
+肃敬	su jing	1
+肇建	zhao jian	1
+肉偿	rou chang	1
+肉商	rou shang	1
+肉喇叭	rou la ba	1
+肉垫	rou dian	1
+肉搜	rou sou	1
+肉沫	rou mo	1
+肉燥	rou zao	1
+肉羹	rou geng	1
+肉豆蔻科	rou dou kou ke	1
+肉足鹱	rou zu hu	1
+肋眼	lei yan	1
+肌胃	ji wei	1
+肏蛋	cao dan	1
+肖似	xiao si	1
+肖想	xiao xiang	1
+肚孤	du gu	1
+肛毛	gang mao	1
+肠仔	chang zi	1
+肠支	chang zhi	1
+股掌	gu zhang	1
+股栗	gu li	1
+肥滋滋	fei zi zi	1
+肩膊	jian bo	1
+肩袖	jian xiu	1
+肯亚	ken ya	1
+育乐	yu le	1
+育水	yu shui	1
+肸肸	xi xi	1
+肸蚃	xi xiang	1
+肺刺激性毒剂	fei ci ji xing du ji	1
+肽基	tai ji	1
+胁持	xie chi	1
+胃囊	wei nang	1
+胃绕道	wei rao dao	1
+胄子	zhou zi	1
+胄甲	zhou jia	1
+胆破	dan po	1
+胆肥	dan fei	1
+胆颤心惊	dan chan xin jing	1
+背倚	bei yi	1
+背光屏	bei guang ping	1
+背字	bei zi	1
+背山	bei shan	1
+背杀	bei sha	1
+背泳	bei yong	1
+背转	bei zhuan	1
+背逆	bei ni	1
+背骨	bei gu	1
+胎便	tai bian	1
+胎龄	tai ling	1
+胖揍	pang zou	1
+胚囊泡	pei nang pao	1
+胞宫	bao gong	1
+胞波	bao bo	1
+胞藻	bao zao	1
+胠箧	qu qie	1
+胡乐	hu yue	1
+胡姆斯	hu mu si	1
+胡弄	hu nong	1
+胡想	hu xiang	1
+胡扯八溜	hu che ba liu	1
+胡抡	hu lun	1
+胡碴	hu cha	1
+胡铨	hu quan	1
+胡雁	hu yan	1
+胡青	hu qing	1
+胯下物	kua xia wu	1
+胶接	jiao jie	1
+胸乳	xiong ru	1
+胸噎	xiong ye	1
+胸槽	xiong cao	1
+胸胁	xiong xie	1
+胸靶	xiong ba	1
+胺基酸	an ji suan	1
+脆片	cui pian	1
+脆谷乐	cui gu le	1
+脉序	mai xu	1
+脉诊	mai zhen	1
+脉轮	mai lun	1
+脊灰	ji hui	1
+脊骨神经医学	ji gu shen jing yi xue	1
+脏标	zang biao	1
+脐屎	qi shi	1
+脐梗	qi geng	1
+脐装	qi zhuang	1
+脐轮	qi lun	1
+脑叶	nao ye	1
+脑抽	nao chou	1
+脑杓	nao shao	1
+脑液	nao ye	1
+脓水	nong shui	1
+脓泡	nong pao	1
+脓痂疹	nong jia zhen	1
+脖领	bo ling	1
+脚程	jiao cheng	1
+脚误	jiao wu	1
+脚趾头	jiao zhi tou	1
+脚踏钹	jiao ta bo	1
+脱换	tuo huan	1
+脱支	tuo zhi	1
+脱氧麻黄碱	tuo yang ma huang jian	1
+脱泥	tuo ni	1
+脱浅	tuo qian	1
+脱溶	tuo rong	1
+脱窗	tuo chuang	1
+脱肠	tuo chang	1
+脱跨	tuo kua	1
+脸巴子	lian ba zi	1
+脸皮嫩	lian pi nen	1
+脸罩	lian zhao	1
+腊克	la ke	1
+腋生	ye sheng	1
+腌汁	yan zhi	1
+腔壁	qiang bi	1
+腕管综合症	wan guan zong he zheng	1
+腕级	wan ji	1
+腘肌	guo ji	1
+腩炙	nan zhi	1
+腮托	sai tuo	1
+腮胡	sai hu	1
+腰封	yao feng	1
+腰肉	yao rou	1
+腰间肉	yao jian rou	1
+腱外膜	jian wai mo	1
+腱弓	jian gong	1
+腱炎	jian yan	1
+腹哀	fu ai	1
+腹语	fu yu	1
+腺嘌呤核苷三磷酸	xian piao ling he gan san lin suan	1
+腺样	xian yang	1
+腺毛	xian mao	1
+腺病	xian bing	1
+腾骧	teng xiang	1
+腿了	tui le	1
+腿号	tui hao	1
+腿腕	tui wan	1
+膀爷	bang ye	1
+膏方	gao fang	1
+膏立	gao li	1
+膑刑	bin xing	1
+膛径	tang jing	1
+膜孔	mo kong	1
+膝上舞	xi shang wu	1
+膝袒	xi tan	1
+膨压	peng ya	1
+臀产式分娩	tun chan shi fen mian	1
+臀位取胎术	tun wei qu tai shu	1
+臀推	tun tui	1
+臂纱	bi sha	1
+臆想狂	yi xiang kuang	1
+臆见	yi jian	1
+臊腥	sao xing	1
+自启	zi qi	1
+自失	zi shi	1
+自始	zi shi	1
+自律神经系统	zi lv shen jing xi tong	1
+自悔	zi hui	1
+自懂事以来	zi dong shi yi lai	1
+自指	zi zhi	1
+自比	zi bi	1
+自洁	zi jie	1
+自洽性	zi qia xing	1
+自淫	zi yin	1
+自溺	zi ni	1
+自然发音	zi ran fa yin	1
+自然层	zi ran ceng	1
+自由爵士乐	zi you jue shi yue	1
+自相似性	zi xiang si xing	1
+自要	zi yao	1
+臬台	nie tai	1
+臭盖	chou gai	1
+臭粉	chou fen	1
+臭臭	chou chou	1
+臭臭锅	chou chou guo	1
+臭货	chou huo	1
+臭迹	chou ji	1
+至人	zhi ren	1
+至友	zhi you	1
+至德	zhi de	1
+臻化境	zhen hua jing	1
+臻至	zhen zhi	1
+臾须	yu xu	1
+舀勺	yao shao	1
+舅哥	jiu ge	1
+舆地	yu di	1
+舌音	she yin	1
+舒眠	shu mian	1
+舒眠键	shu mian jian	1
+舒肥法	shu fei fa	1
+舔吮	tian shun	1
+舔肛	tian gang	1
+航厦	hang sha	1
+航徽	hang hui	1
+航权	hang quan	1
+航海年表	hang hai nian biao	1
+航空邮简	hang kong you jian	1
+航舰	hang jian	1
+舵把	duo ba	1
+舵旁	duo pang	1
+船难	chuan nan	1
+良桐	liang tong	1
+良港	liang gang	1
+色丁	se ding	1
+色友	se you	1
+色盅	shai zhong	1
+色目	se mu	1
+色胚	se pei	1
+色色迷迷	se se mi mi	1
+色荒	se huang	1
+色迷	se mi	1
+色长	se zhang	1
+艺圃	yi pu	1
+艺术造街	yi shu zao jie	1
+艾冬花	ai dong hua	1
+艾卷	ai juan	1
+艾叶炭	ai ye tan	1
+艾塔	ai ta	1
+艾实	ai shi	1
+艾曼塔	ai man ta	1
+艾条	ai tiao	1
+艾条温和灸	ai tiao wen he jiu	1
+艾条雀啄灸	ai tiao que zhuo jiu	1
+艾炭	ai tan	1
+艾炷	ai zhu	1
+艾片	ai pian	1
+艾玛纽埃尔	ai ma niu ai er	1
+艾老	ai lao	1
+艾菲尔铁塔	ai fei er tie ta	1
+艾酒	ai jiu	1
+节奏口技	jie zou kou ji	1
+节期	jie qi	1
+节瘤	jie liu	1
+芊萰	qian lian	1
+芋圆	yu yuan	1
+芋头色	yu tou se	1
+芒市	mang shi	1
+芜俚	wu li	1
+芜劣	wu lie	1
+芜累	wu lei	1
+芜繁	wu fan	1
+芜词	wu ci	1
+芜驳	wu bo	1
+芝宇	zhi yu	1
+芝心	zhi xin	1
+芦席	lu xi	1
+芦柴棒	lu chai bang	1
+芦洞	lu dong	1
+芦洲	lu zhou	1
+芦管	lu guan	1
+芭乐歌	ba le ge	1
+芭拉	ba la	1
+芭拉芭拉	ba la ba la	1
+芭菲	ba fei	1
+芮氏	rui shi	1
+花冠皱盔犀鸟	hua guan zhou kui xi niao	1
+花商	hua shang	1
+花园鞋	hua yuan xie	1
+花坞	hua wu	1
+花式游泳	hua shi you yong	1
+花彩雀莺	hua cai que ying	1
+花户	hua hu	1
+花把势	hua ba shi	1
+花用	hua yong	1
+花田鸡	hua tian ji	1
+花石	hua shi	1
+花腹绿啄木鸟	hua fu lv zhuo mu niao	1
+花蟒	hua mang	1
+花饺	hua jiao	1
+花鸡	hua ji	1
+芳札	fang zha	1
+芳疗	fang liao	1
+芸帙	yun zhi	1
+芸窗	yun chuang	1
+芸签	yun qian	1
+芸编	yun bian	1
+芸草	yun cao	1
+芸阁	yun ge	1
+芽孢	ya bao	1
+苄胺	bian an	1
+苍狗	cang gou	1
+苍眉蝗莺	cang mei huang ying	1
+苍蝇老虎	cang ying lao hu	1
+苏修	su xiu	1
+苏利南	su li nan	1
+苏枋	su fang	1
+苏禄	su lu	1
+苏维埃社会主义共和国联盟	su wei ai she hui zhu yi gong he guo lian meng	1
+苏胺酸	su an suan	1
+苏超	su chao	1
+苓雅	ling ya	1
+苛性	ke xing	1
+苛捐	ke juan	1
+苟取	gou qu	1
+苡米	yi mi	1
+若望	ruo wang	1
+若瑟	ruo se	1
+若翰	ruo han	1
+苦况	ku kuang	1
+苦待	ku dai	1
+苦甘	ku gan	1
+苦窑	ku yao	1
+苦苓	ku ling	1
+苦菊	ku ju	1
+苦谏	ku jian	1
+苦趣	ku qu	1
+苦迭塔	ku die ta	1
+苧烯	ning xi	1
+英伦腔	ying lun qiang	1
+英国工程技术学会	ying guo gong cheng ji shu xue hui	1
+英广	ying guang	1
+茀星	fu xing	1
+茂亲	mao qin	1
+茂物	mao wu	1
+范县	fan xian	1
+范氏起电机	fan shi qi dian ji	1
+茄克衫	jia ke shan	1
+茅利塔尼亚	mao li ta ni ya	1
+茅坑里点灯	mao keng li dian deng	1
+茜素	qian su	1
+茨冈	ci gang	1
+茨城	ci cheng	1
+茬地	cha di	1
+茭白笋	jiao bai sun	1
+茱丽叶	zhu li ye	1
+茱莉娅	zhu li ya	1
+茱莉雅	zhu li ya	1
+茶聚	cha ju	1
+茶胸斑啄木鸟	cha xiong ban zhuo mu niao	1
+茶胺酸	cha an suan	1
+茶袋	cha dai	1
+茶隼	cha sun	1
+茹痛	ru tong	1
+茹荤	ru hun	1
+茹鱼	ru yu	1
+草原灰伯劳	cao yuan hui bo lao	1
+草原百灵	cao yuan bai ling	1
+草原鹞	cao yuan yao	1
+草地鹨	cao di liu	1
+草山	cao shan	1
+草海	cao hai	1
+草秆	cao gan	1
+草裙	cao qun	1
+草鹭	cao lu	1
+荐言	jian yan	1
+荒井	huang jing	1
+荒旱	huang han	1
+荒漠伯劳	huang mo bo lao	1
+荒遐	huang xia	1
+荠苧	ji ning	1
+荣市	rong shi	1
+荣景	rong jing	1
+荣美	rong mei	1
+荣誉国民	rong yu guo min	1
+荤辛	hun xin	1
+药签	yao qian	1
+药苗	yao miao	1
+荷尼阿拉	he ni a la	1
+莅止	li zhi	1
+莎丽	sha li	1
+莎翁	sha weng	1
+莒光	ju guang	1
+莒国	ju guo	1
+莓子	mei zi	1
+莓果	mei guo	1
+莫力达瓦达斡尔族自治旗	mo li da wa da wo er zu zi zhi qi	1
+莫洛尼	mo luo ni	1
+莫耳	mo er	1
+莫蕾	mo lei	1
+莫迪	mo di	1
+莰烯	kan xi	1
+莰烷	kan wan	1
+莰酮	kan tong	1
+莱切	lai qie	1
+莱卡	lai ka	1
+莱旺厄尔	lai wang e er	1
+莱猪	lai zhu	1
+莱顿	lai dun	1
+莱麦丹	lai mai dan	1
+获报	huo bao	1
+莺鸟	ying niao	1
+菁华	jing hua	1
+菅原	jian yuan	1
+菇蕈	gu xun	1
+菊池	ju chi	1
+菊糖	ju tang	1
+菌伞	jun san	1
+菌界	jun jie	1
+菌褶	jun zhe	1
+菌陈蒿	jun chen hao	1
+菜市仔名	cai shi zi ming	1
+菜市场名	cai shi chang ming	1
+菜燕	cai yan	1
+菜腿	cai tui	1
+菜茹	cai ru	1
+菠烷	bo wan	1
+菱形六面体	ling xing liu mian ti	1
+菲力	fei li	1
+菲姬	fei ji	1
+菲律宾鹃鸠	fei lv bin juan jiu	1
+菲达	fei da	1
+萎叶	wei ye	1
+萎蕤	wei rui	1
+萘丸	nai wan	1
+萘醌	nai kun	1
+萜烯	tie xi	1
+萤光棒	ying guang bang	1
+萤幕	ying mu	1
+萤幕保护程式	ying mu bao hu cheng shi	1
+萤幕保护装置	ying mu bao hu zhuang zhi	1
+萤焰	ying yan	1
+营妓	ying ji	1
+营求	ying qiu	1
+营谋	ying mou	1
+营运长	ying yun zhang	1
+萧梁	xiao liang	1
+萨克逊	sa ke xun	1
+萨哈诺夫人权奖	sa ha nuo fu ren quan jiang	1
+萨莉	sa li	1
+萨菲	sa fei	1
+萨蒂	sa di	1
+萨赫蛋糕	sa he dan gao	1
+萨里	sa li	1
+落土	luo tu	1
+落地鼓	luo di gu	1
+落坐	luo zuo	1
+落托	luo tuo	1
+落栈	luo zhan	1
+落水狗上岸	luo shui gou shang an	1
+落跑	luo pao	1
+葇荑花序	rou ti hua xu	1
+葛摩	ge mo	1
+葡文	pu wen	1
+葡糖	pu tang	1
+葡萄胸鸭	pu tao xiong ya	1
+葡萄语	pu tao yu	1
+董座	dong zuo	1
+葫芦里卖的是什么药	hu lu li mai de shi shen me yao	1
+葬式	zang shi	1
+葱属	cong shu	1
+葱抓饼	cong zhua bing	1
+葵涌	kui chong	1
+葵花子	kui hua zi	1
+葵青	kui qing	1
+葵鼠	kui shu	1
+蒙兀国	meng wu guo	1
+蒙古沙雀	meng gu sha que	1
+蒙古沙鸻	meng gu sha heng	1
+蒙召	meng zhao	1
+蒙圈	meng quan	1
+蒙日	meng ri	1
+蒙特内哥罗	meng te nei ge luo	1
+蒙茏	meng long	1
+蒙茸	meng rong	1
+蒙覆	meng fu	1
+蒜味	suan wei	1
+蒜茸钳	suan rong qian	1
+蒭藁增二	chu gao zeng er	1
+蒲甘	pu gan	1
+蒲隆地	pu long di	1
+蒲鞋	pu xie	1
+蒲𫓴	pu mou	1
+蒸汽压路机	zheng qi ya lu ji	1
+蓑草	suo cao	1
+蓝侬	lan nong	1
+蓝喉仙鹟	lan hou xian weng	1
+蓝喉拟啄木鸟	lan hou ni zhuo mu niao	1
+蓝头红尾鸲	lan tou hong wei qu	1
+蓝晶	lan jing	1
+蓝枕八色鸫	lan zhen ba se dong	1
+蓝枕花蜜鸟	lan zhen hua mi niao	1
+蓝眉林鸲	lan mei lin qu	1
+蓝绿鹊	lan lv que	1
+蓝翅八色鸟	lan chi ba se niao	1
+蓝耳拟啄木鸟	lan er ni zhuo mu niao	1
+蓝肤木	lan fu mu	1
+蓝背八色鸫	lan bei ba se dong	1
+蓝脸鲣鸟	lan lian jian niao	1
+蓝腰短尾鹦鹉	lan yao duan wei ying wu	1
+蓝菌	lan jun	1
+蓝金黄	lan jin huang	1
+蓝额红尾鸲	lan e hong wei qu	1
+蓟城	ji cheng	1
+蓬居	peng ju	1
+蓬户	peng hu	1
+蔚成	wei cheng	1
+蔚起	wei qi	1
+蔫呼呼	nian hu hu	1
+蔫屁	nian pi	1
+蔫耷耷	nian da da	1
+蔬食	shu shi	1
+蕴结	yun jie	1
+薄明	bo ming	1
+薄晓	bo xiao	1
+薄暗	bo an	1
+薄绸	bao chou	1
+薄酬	bo chou	1
+薪传	xin chuan	1
+薮泽	sou ze	1
+薯泥	shu ni	1
+薯蓉	shu rong	1
+薹草	tai cao	1
+薹草属	tai cao shu	1
+藁草	gao cao	1
+藉口	jie kou	1
+藉由	jie you	1
+藏毛性疾病	cang mao xing ji bing	1
+藏象	zang xiang	1
+藏雀	zang que	1
+藏雪雀	zang xue que	1
+藏鹀	zang wu	1
+藏黄雀	zang huang que	1
+藐孤	miao gu	1
+藐忽	miao hu	1
+藐法	miao fa	1
+藐藐	miao miao	1
+藒车	qie che	1
+藤井	teng jing	1
+藤泽	teng ze	1
+藤田	teng tian	1
+藤箧	teng qie	1
+藤野	teng ye	1
+藻华	zao hua	1
+藿麻	huo ma	1
+蘖枝	nie zhi	1
+蘸破	zhan po	1
+虎烈拉	hu lie la	1
+虎牌	hu pai	1
+虑病症	lv bing zheng	1
+虚头	xu tou	1
+虚拟私人网络	xu ni si ren wang luo	1
+虚无假设	xu wu jia she	1
+虚星	xu xing	1
+虚腕	xu wan	1
+虚誉	xu yu	1
+虚警	xu jing	1
+虚谎	xu huang	1
+虞喜	yu xi	1
+虞翻	yu fan	1
+虫蛹	chong yong	1
+虰蛵	ding xing	1
+虺虺	hui hui	1
+虺蜥	hui xi	1
+虾夷	xia yi	1
+虾油	xia you	1
+虾滑	xia hua	1
+虾男	xia nan	1
+蚁窝	yi wo	1
+蚁醛	yi quan	1
+蚂蚁包	ma yi bao	1
+蚊子馆	wen zi guan	1
+蚕丛	can cong	1
+蚕菜	can cai	1
+蚖虫	yuan chong	1
+蚝菇	hao gu	1
+蚝豉	hao chi	1
+蚱虫	zha chong	1
+蚵仔	e zi	1
+蛇信	she xin	1
+蛇果	she guo	1
+蛇矛	she mao	1
+蛇管	she guan	1
+蛇蒿	she hao	1
+蛊祝	gu zhu	1
+蛋包	dan bao	1
+蛋塔	dan ta	1
+蛋奶冻	dan nai dong	1
+蛋白光	dan bai guang	1
+蛋逼	dan bi	1
+蛋酒	dan jiu	1
+蛎黄	li huang	1
+蛐蟮	qu shan	1
+蛜蝛	yi wei	1
+蛤蚌	ge bang	1
+蛤蛎	ge li	1
+蛤蟹	ge xie	1
+蛮皮	man pi	1
+蛮邸	man di	1
+蛰眠	zhe mian	1
+蛰藏	zhe cang	1
+蛰虫	zhe chong	1
+蜀相	shu xiang	1
+蜂农	feng nong	1
+蜂子	feng zi	1
+蜂涌	feng yong	1
+蜂蜜棒	feng mi bang	1
+蜑家	dan jia	1
+蜗杆副	wo gan fu	1
+蜗窗	wo chuang	1
+蜗蜒	wo yan	1
+蜚语	fei yu	1
+蜜胺	mi an	1
+蜱咬病	pi yao bing	1
+蜷局	quan ju	1
+蝃蝥	zhuo mao	1
+蝉猴	chan hou	1
+蝉科	chan ke	1
+蝗科	huang ke	1
+蝳蝐	dai mao	1
+蝴蝶铰	hu die jiao	1
+蝶古巴特	die gu ba te	1
+蝶形领结	die xing ling jie	1
+螉䗥	weng zong	1
+融炉	rong lu	1
+螟蛉子	ming ling zi	1
+螭首	chi shou	1
+螯肢	ao zhi	1
+螺丝粉	luo si fen	1
+螺刀	luo dao	1
+螺旋测微器	luo xuan ce wei qi	1
+螺旋粉	luo xuan fen	1
+蟠龙	pan long	1
+蟭蟟	jiao liao	1
+蟹化	xie hua	1
+蟹酱	xie jiang	1
+蠕滑	ru hua	1
+蠢汉	chun han	1
+蠹吏	du li	1
+蠹政	du zheng	1
+蠹简	du jian	1
+蠹蛀	du zhu	1
+蠹鱼子	du yu zi	1
+血凝	xue ning	1
+血史	xue shi	1
+血塞	xue se	1
+血师	xue shi	1
+血帮	xue bang	1
+血族	xue zu	1
+血橙	xue cheng	1
+血牛	xue niu	1
+血瘤	xue liu	1
+血管摄影	xue guan she ying	1
+血透	xue tou	1
+血郁	xue yu	1
+血饼	xue bing	1
+行动值	xing dong zhi	1
+行动艺术	xing dong yi shu	1
+行动艺术家	xing dong yi shu jia	1
+行员	hang yuan	1
+行政区画	xing zheng qu hua	1
+行星际	xing xing ji	1
+行权	xing quan	1
+行淫	xing yin	1
+行语	hang yu	1
+行销长	xing xiao zhang	1
+衍伸	yan shen	1
+衍声复词	yan sheng fu ci	1
+街旁	jie pang	1
+街段	jie duan	1
+街访	jie fang	1
+衡平	heng ping	1
+衡酌	heng zhuo	1
+衣子	yi zi	1
+衣甲	yi jia	1
+衣索比亚界	yi suo bi ya jie	1
+补回	bu hui	1
+补数	bu shu	1
+补法	bu fa	1
+补泻	bu xie	1
+补满	bu man	1
+补电	bu dian	1
+补登	bu deng	1
+补眠	bu mian	1
+补裰	bu duo	1
+补足音程	bu zu yin cheng	1
+表冠	biao guan	1
+表弟妹	biao di mei	1
+表弟媳	biao di xi	1
+表温	biao wen	1
+表示式	biao shi shi	1
+表章	biao zhang	1
+衬页	chen ye	1
+袁头	yuan tou	1
+袁桷	yuan jue	1
+袁静	yuan jing	1
+袒免	tan mian	1
+袒庇	tan bi	1
+袒缚	tan fu	1
+袒膊	tan bo	1
+袒裼	tan xi	1
+袜裤	wa ku	1
+被毛	bei mao	1
+被胎	bei tai	1
+被译	bei yi	1
+裁答	cai da	1
+裁革	cai ge	1
+装屄	zhuang bi	1
+装萌	zhuang meng	1
+裔胄	yi zhou	1
+裕度	yu du	1
+裙带亲	qun dai qin	1
+裤口	ku kou	1
+裸像	luo xiang	1
+裸分	luo fen	1
+裸地	luo di	1
+裸地化	luo di hua	1
+裸替	luo ti	1
+裸根	luo gen	1
+裸脚	luo jiao	1
+裸贷	luo dai	1
+裸露狂	luo lu kuang	1
+裸骑	luo qi	1
+裹包	guo bao	1
+褐冠山雀	he guan shan que	1
+褐喉旋木雀	he hou xuan mu que	1
+褐喉食蜜鸟	he hou shi mi niao	1
+褐头岭雀	he tou ling que	1
+褐头雀鹛	he tou que mei	1
+褐岩鹨	he yan liu	1
+褐灰雀	he hui que	1
+褐翅雪雀	he chi xue que	1
+褐翅鸦雀	he chi ya que	1
+褐胁雀鹛	he xie que mei	1
+褐背地山雀	he bei di shan que	1
+褐胸山鹧鸪	he xiong shan zhe gu	1
+褐胸鹟	he xiong weng	1
+褐脸雀鹛	he lian que mei	1
+褐顶雀鹛	he ding que mei	1
+褐鸦雀	he ya que	1
+褟绦子	ta tao zi	1
+褪光	tui guang	1
+襄理	xiang li	1
+襟度	jin du	1
+襟弟	jin di	1
+襟素	jin su	1
+西万尼	xi wan ni	1
+西乃	xi nai	1
+西伯利亚银鸥	xi bo li ya yin ou	1
+西兰苔	xi lan tai	1
+西北雨	xi bei yu	1
+西南冠纹柳莺	xi nan guan wen liu ying	1
+西南栗耳凤鹛	xi nan li er feng mei	1
+西坡拉	xi po la	1
+西墙	xi qiang	1
+西外	xi wai	1
+西奇	xi qi	1
+西属撒哈拉	xi shu sa ha la	1
+西打	xi da	1
+西拉	xi la	1
+西敏	xi min	1
+西方松鸡	xi fang song ji	1
+西方滨鹬	xi fang bin yu	1
+西方狍	xi fang pao	1
+西方秧鸡	xi fang yang ji	1
+西格玛	xi ge ma	1
+西梅	xi mei	1
+西棕胸佛法僧	xi zong xiong fo fa seng	1
+西红脚隼	xi hong jiao sun	1
+西红角鸮	xi hong jiao xiao	1
+西绪福斯	xi xu fu si	1
+西艺	xi yi	1
+西藏獒犬	xi zang ao quan	1
+西藏百万农奴解放纪念日	xi zang bai wan nong nu jie fang ji nian ri	1
+西西	xi xi	1
+西鹌鹑	xi an chun	1
+西黄鹡鸰	xi huang ji ling	1
+要之	yao zhi	1
+要击	yao ji	1
+要径	yao jing	1
+要政	yao zheng	1
+要枢	yao shu	1
+要着	yao zhuo	1
+要西了	yao xi le	1
+要角	yao jiao	1
+要谎	yao huang	1
+覃第	tan di	1
+覆叠	fu die	1
+覆核	fu he	1
+见亮	jian liang	1
+见爱	jian ai	1
+见说	jian shuo	1
+见驾	jian jia	1
+观后镜	guan hou jing	1
+观塘	guan tang	1
+观落阴	guan luo yin	1
+觃口	yan kou	1
+规勉	gui mian	1
+规复	gui fu	1
+规条	gui tiao	1
+规诲	gui hui	1
+觅句	mi ju	1
+视亮度	shi liang du	1
+视效	shi xiao	1
+视艺	shi yi	1
+视觉方言	shi jue fang yan	1
+视讯	shi xun	1
+觑合	qu he	1
+觑步	qu bu	1
+觑窥	qu kui	1
+觑糊	qu hu	1
+觑视	qu shi	1
+角䴙䴘	jiao pi ti	1
+角分符号	jiao fen fu hao	1
+角口	jue kou	1
+角嘴海雀	jiao zui hai que	1
+角妓	jue ji	1
+角子	jiao zi	1
+角朊	jiao ruan	1
+角椅	jiao yi	1
+角百灵	jiao bai ling	1
+角秒符号	jiao miao fu hao	1
+角钉	jiao ding	1
+角阀	jiao fa	1
+解厄	jie e	1
+解和	jie he	1
+解大手	jie da shou	1
+解小手	jie xiao shou	1
+解理	jie li	1
+解痉剂	xie jing ji	1
+解离性人格疾患	jie li xing ren ge ji huan	1
+解纷	jie fen	1
+解辣	jie la	1
+触控式萤幕	chu kong shi ying mu	1
+触控萤幕	chu kong ying mu	1
+触法	chu fa	1
+触线	chu xian	1
+触肢	chu zhi	1
+触腕	chu wan	1
+触酶	chu mei	1
+觱栗	bi li	1
+言不可传	yan bu ke chuan	1
+詈词	li ci	1
+誓绝	shi jue	1
+警辟	jing pi	1
+计分卡	ji fen ka	1
+计划性报废	ji hua xing bao fei	1
+计划报废	ji hua bao fei	1
+计算机可读	ji suan ji ke du	1
+订做	ding zuo	1
+订制	ding zhi	1
+订定	ding ding	1
+订明	ding ming	1
+讣文	fu wen	1
+认知战	ren zhi zhan	1
+认罪协商	ren zui xie shang	1
+认脚鞋	ren jiao xie	1
+讨小	tao xiao	1
+讨底	tao di	1
+讨扰	tao rao	1
+讨拍	tao pai	1
+讨海	tao hai	1
+讨究	tao jiu	1
+让烟	rang yan	1
+让畔	rang pan	1
+训导员	xun dao yuan	1
+训释	xun shi	1
+讯框中继	xun kuang zhong ji	1
+记传	ji zhuan	1
+记帐员	ji zhang yuan	1
+记念	ji nian	1
+讲筵	jiang yan	1
+讲辞	jiang ci	1
+讳名	hui ming	1
+讳称	hui cheng	1
+讷涩	ne se	1
+许和	xu he	1
+许嫁	xu jia	1
+访朝	fang chao	1
+证供	zheng gong	1
+证券柜台买卖中心	zheng quan gui tai mai mai zhong xin	1
+证奴	zheng nu	1
+证实礼	zheng shi li	1
+证明完毕	zheng ming wan bi	1
+评价量规	ping jia liang gui	1
+评章	ping zhang	1
+识力	shi li	1
+识度	shi du	1
+识荆	shi jing	1
+识见	shi jian	1
+诈冒	zha mao	1
+诈晴	zha qing	1
+诈欺	zha qi	1
+诈领	zha ling	1
+诊间	zhen jian	1
+词位	ci wei	1
+词意	ci yi	1
+词翰	ci han	1
+词藻	ci zao	1
+词项	ci xiang	1
+译入语	yi ru yu	1
+译写	yi xie	1
+译出语	yi chu yu	1
+译词	yi ci	1
+译语	yi yu	1
+试吃品	shi chi pin	1
+试客	shi ke	1
+试爆	shi bao	1
+试金	shi jin	1
+试饮	shi yin	1
+试验间	shi yan jian	1
+诚心所愿	cheng xin suo yuan	1
+诛流	zhu liu	1
+诛锄	zhu chu	1
+话卡	hua ka	1
+诞育	dan yu	1
+诠解	quan jie	1
+诠释资料	quan shi zi liao	1
+询问台	xun wen tai	1
+诣谒	yi ye	1
+诣门	yi men	1
+诣阙	yi que	1
+诤人	zheng ren	1
+诤臣	zheng chen	1
+诤讼	zheng song	1
+该亚	gai ya	1
+该博	gai bo	1
+该应	gai ying	1
+详和	xiang he	1
+详梦	xiang meng	1
+诫命	jie ming	1
+语云	yu yun	1
+语域	yu yu	1
+语失	yu shi	1
+语尾	yu wei	1
+语支	yu zhi	1
+语画	yu hua	1
+语篇	yu pian	1
+语者	yu zhe	1
+误作	wu zuo	1
+误机	wu ji	1
+误植	wu zhi	1
+误缮	wu shan	1
+诱陷	you xian	1
+说哭	shuo ku	1
+说帖	shuo tie	1
+说溜嘴	shuo liu zui	1
+诵读困难症	song du kun nan zheng	1
+请领	qing ling	1
+诸柘	zhu zhe	1
+诸色	zhu se	1
+诺克少	nuo ke shao	1
+诺曼第	nuo man di	1
+诺格	nuo ge	1
+诺罗病毒	nuo luo bing du	1
+诺鲁	nuo lu	1
+读书机	du shu ji	1
+诽闻	fei wen	1
+调升	diao sheng	1
+调发	diao fa	1
+调变	tiao bian	1
+调嘴	tiao zui	1
+调头	diao tou	1
+调干生	diao gan sheng	1
+调酒器	tiao jiu qi	1
+调驯	tiao xun	1
+谈判地	tan pan di	1
+谈星	tan xing	1
+谈经	tan jing	1
+谋智	mou zhi	1
+谋计	mou ji	1
+谏征	jian zheng	1
+谐称	xie cheng	1
+谐谈	xie tan	1
+谑剧	xue ju	1
+谑戏	xue xi	1
+谒访	ye fang	1
+谕示	yu shi	1
+谘询	zi xun	1
+谙事	an shi	1
+谢候	xie hou	1
+谢媒	xie mei	1
+谢拉	xie la	1
+谢辛	xie xin	1
+谣言惑众	yao yan huo zhong	1
+谦语	qian yu	1
+谨启	jin qi	1
+谨订	jin ding	1
+谬耄	miu mao	1
+谬见	miu jian	1
+谰调	lan diao	1
+谱学	pu xue	1
+谱带	pu dai	1
+谱架	pu jia	1
+谱氏	pu shi	1
+谴诃	qian he	1
+谷梁	gu liang	1
+豁楞	huo leng	1
+豆佉	dou qu	1
+豆柴	dou chai	1
+豆菊	dou ju	1
+豆袋弹	dou dai dan	1
+豆豆帽	dou dou mao	1
+豕豞	shi hou	1
+豢圉	huan yu	1
+豪奢	hao she	1
+豪达	hao da	1
+豫告	yu gao	1
+豱公	wen gong	1
+豹拳	bao quan	1
+贝九	bei jiu	1
+贝南	bei nan	1
+贝叶	bei ye	1
+贝司	bei si	1
+贝嫂	bei sao	1
+贝宝	bei bao	1
+贝尔墨邦	bei er mo bang	1
+贝尔格勒	bei er ge le	1
+贝柱	bei zhu	1
+负手	fu shou	1
+负笈	fu ji	1
+负翁	fu weng	1
+贡国	gong guo	1
+贡布	gong bu	1
+贡物	gong wu	1
+财利	cai li	1
+财相	cai xiang	1
+财礼	cai li	1
+财税厅	cai shui ting	1
+财赋	cai fu	1
+贤慧	xian hui	1
+贤王	xian wang	1
+败德	bai de	1
+账期	zhang qi	1
+账载	zhang zai	1
+货值	huo zhi	1
+货棚	huo peng	1
+货盘	huo pan	1
+货载	huo zai	1
+质库	zhi ku	1
+质明	zhi ming	1
+质直	zhi zhi	1
+质量块	zhi liang kuai	1
+质难	zhi nan	1
+贩夫俗子	fan fu su zi	1
+贩婴	fan ying	1
+贪馋	tan chan	1
+贫尼	pin ni	1
+贫腔	pin qiang	1
+贫限想	pin xian xiang	1
+贬多于褒	bian duo yu bao	1
+贬居	bian ju	1
+贬降	bian jiang	1
+贮热	zhu re	1
+贯时	guan shi	1
+贱格	jian ge	1
+贴合面	tie he mian	1
+贴心贴肺	tie xin tie fei	1
+贴文	tie wen	1
+贴旦	tie dan	1
+贴生	tie sheng	1
+贵司	gui si	1
+贵妃床	gui fei chuang	1
+贵珊瑚	gui shan hu	1
+费边社	fei bian she	1
+费马	fei ma	1
+贺兰山岩鹨	he lan shan yan liu	1
+贺兰山红尾鸲	he lan shan hong wei qu	1
+贺县	he xian	1
+贺尔蒙	he er meng	1
+贺朝	he chao	1
+贺正	he zheng	1
+贻燕	yi yan	1
+贾客	gu ke	1
+赀郎	zi lang	1
+资俸	zi feng	1
+资安	zi an	1
+资工	zi gong	1
+资浅	zi qian	1
+资禀	zi bing	1
+资讯工程	zi xun gong cheng	1
+资遣	zi qian	1
+赌上一局	du shang yi ju	1
+赌斗	du dou	1
+赌烂	du lan	1
+赐鉴	ci jian	1
+赐顾	ci gu	1
+赒人	zhou ren	1
+赒急	zhou ji	1
+赒急扶困	zhou ji fu kun	1
+赒恤	zhou xu	1
+赓即	geng ji	1
+赖安	lai an	1
+赖索托	lai suo tuo	1
+赖脸	lai lian	1
+赘语	zhui yu	1
+赙仪	fu yi	1
+赚哄	zhuan hong	1
+赛德克族	sai de ke zu	1
+赛德娜	sai de na	1
+赛普勒斯	sai pu le si	1
+赛轮思	sai lun si	1
+赞丹	zan dan	1
+赞普	zan pu	1
+赞飨	zan xiang	1
+赠芍	zeng shao	1
+赤匪	chi fei	1
+赤朱雀	chi zhu que	1
+赤红山椒鸟	chi hong shan jiao niao	1
+赤翅沙雀	chi chi sha que	1
+赤翡翠	chi fei cui	1
+赤胸啄木鸟	chi xiong zhuo mu niao	1
+赤胸拟啄木鸟	chi xiong ni zhuo mu niao	1
+赤胸朱顶雀	chi xiong zhu ding que	1
+赤胸鸫	chi xiong dong	1
+赤膀鸭	chi bang ya	1
+赤陶	chi tao	1
+赫卡忒	he ka te	1
+赫罗图	he luo tu	1
+赭衣	zhe yi	1
+走地盘	zou di pan	1
+走字	zou zi	1
+走山	zou shan	1
+走扁带	zou bian dai	1
+走查	zou cha	1
+走肾	zou shen	1
+走跌	zou die	1
+赵宋	zhao song	1
+赵客	zhao ke	1
+起云剂	qi yun ji	1
+起动	qi dong	1
+起动钮	qi dong niu	1
+起士	qi shi	1
+起小	qi xiao	1
+起居间	qi ju jian	1
+起扑	qi pu	1
+起磁	qi ci	1
+起种	qi zhong	1
+起程	qi cheng	1
+起粟	qi su	1
+起诉员	qi su yuan	1
+起迄	qi qi	1
+起造员	qi zao yuan	1
+起钉锤	qi ding chui	1
+超博士	chao bo shi	1
+超弦	chao xian	1
+超界	chao jie	1
+超联	chao lian	1
+超译	chao yi	1
+超越主义	chao yue zhu yi	1
+超连结	chao lian jie	1
+超链结	chao lian jie	1
+超雄	chao xiong	1
+超马	chao ma	1
+超验主义	chao yan zhu yi	1
+越侨	yue qiao	1
+越式	yue shi	1
+越文	yue wen	1
+越瓜	yue gua	1
+越飞	yue fei	1
+趋冷	qu leng	1
+趋力	qu li	1
+趋同进化	qu tong jin hua	1
+趟浑水	tang hun shui	1
+趣剧	qu ju	1
+趦趄嗫嚅	zi ju nie ru	1
+足利	zu li	1
+足踝	zu huai	1
+趴体	pa ti	1
+趴踢	pa ti	1
+趸柱	dun zhu	1
+趼子	jian zi	1
+趼足	jian zu	1
+趾尖	zhi jian	1
+趾疔	zhi ding	1
+跂坐	qi zuo	1
+跂想	qi xiang	1
+跂望	qi wang	1
+跂訾	qi zi	1
+跂跂	qi qi	1
+跋杯	ba bei	1
+跌市	die shi	1
+跌扑	die pu	1
+跌断	die duan	1
+跑咖	pao ka	1
+跑法	pao fa	1
+跑票	pao piao	1
+跑腿子	pao tui zi	1
+跗猴	fu hou	1
+距翅麦鸡	ju chi mai ji	1
+距角	ju jiao	1
+跟监	gen jian	1
+跟踪骚扰	gen zong sao rao	1
+跨刀	kua dao	1
+跨洲	kua zhou	1
+跨灶	kua zao	1
+跨足	kua zu	1
+跨鹤	kua he	1
+跪乳	gui ru	1
+跪毯	gui tan	1
+路亚	lu ya	1
+路冲	lu chong	1
+路加	lu jia	1
+路得	lu de	1
+路桩	lu zhuang	1
+路氹	lu dang	1
+路环	lu huan	1
+路税	lu shui	1
+路缘	lu yuan	1
+路锥	lu zhui	1
+路队	lu dui	1
+路队长	lu dui zhang	1
+路面电车	lu mian dian che	1
+跳一只脚	tiao yi zhi jiao	1
+跳价	tiao jia	1
+跳挡	tiao dang	1
+跳电	tiao dian	1
+跳视	tiao shi	1
+跳轨	tiao gui	1
+跷家	qiao jia	1
+跷课	qiao ke	1
+踏垫	ta dian	1
+踏袭	ta xi	1
+踏车	ta che	1
+踏雪板	ta xue ban	1
+踢拳	ti quan	1
+踥踥	qie qie	1
+踥蹀	qie die	1
+踩失脚	cai shi jiao	1
+踩空	cai kong	1
+踹共	chuai gong	1
+蹀足	die zu	1
+蹀蹀	die die	1
+蹇修	jian xiu	1
+蹇拙	jian zhuo	1
+蹇涩	jian se	1
+蹑履	nie lv	1
+蹑机	nie ji	1
+蹑登	nie deng	1
+蹑脚	nie jiao	1
+蹑跟	nie gen	1
+蹑蹀	nie die	1
+蹑迹	nie ji	1
+蹒跚不前	pan shan bu qian	1
+蹬子	deng zi	1
+蹭吃	ceng chi	1
+蹭课	ceng ke	1
+蹲苦窑	dun ku yao	1
+蹿货	cuan huo	1
+蹿蹦	cuan beng	1
+躁热	zao re	1
+身分证号码	shen fen zheng hao ma	1
+身型	shen xing	1
+身家调查	shen jia diao cha	1
+身心科	shen xin ke	1
+身才	shen cai	1
+身无长技	shen wu chang ji	1
+躬履	gong lv	1
+躬诣	gong yi	1
+躲年	duo nian	1
+躲穷	duo qiong	1
+躺尸	tang shi	1
+輂辇	ju nian	1
+车奴	che nu	1
+车籍	che ji	1
+轨域	gui yu	1
+轩冕	xuan mian	1
+轩掖	xuan ye	1
+轩槛	xuan jian	1
+转介	zhuan jie	1
+转作	zhuan zuo	1
+转剧	zhuan ju	1
+转差	zhuan cha	1
+转性	zhuan xing	1
+转接班机	zhuan jie ban ji	1
+转步	zhuan bu	1
+转蛋	zhuan dan	1
+转钟	zhuan zhong	1
+转铃	zhuan ling	1
+轮任	lun ren	1
+轮暴	lun bao	1
+软呢	ruan ni	1
+软木砖	ruan mu zhuan	1
+软泥	ruan ni	1
+软焊	ruan han	1
+软碟	ruan die	1
+软腭音	ruan e yin	1
+软足类	ruan zu lei	1
+软饮	ruan yin	1
+软龈音	ruan yin yin	1
+轴率	zhou lv	1
+轴索	zhou suo	1
+轸方	zhen fang	1
+轻型轨道交通	qing xing gui dao jiao tong	1
+轻窕	qing tiao	1
+轻脆	qing cui	1
+轻铁	qing tie	1
+载携	zai xie	1
+载漪	zai yi	1
+载籍	zai ji	1
+载车	zai che	1
+载途	zai tu	1
+载道	zai dao	1
+较场	jiao chang	1
+较然	jiao ran	1
+较略	jiao lve	1
+辅具	fu ju	1
+辅导金	fu dao jin	1
+辅系	fu xi	1
+辅课	fu ke	1
+辇下	nian xia	1
+辇路	nian lu	1
+辇运	nian yun	1
+辍业	chuo ye	1
+辍工	chuo gong	1
+辍朝	chuo chao	1
+辍耕	chuo geng	1
+辑睦	ji mu	1
+辑集	ji ji	1
+辒车	wen che	1
+输注	shu zhu	1
+输移	shu yi	1
+输运	shu yun	1
+辛奇	xin qi	1
+辛布	xin bu	1
+辟室	pi shi	1
+辟室密谈	pi shi mi tan	1
+辟雍	bi yong	1
+辟雍砚	pi yong yan	1
+辣彼	la bi	1
+辣汁	la zhi	1
+辣豆酱	la dou jiang	1
+辩争	bian zheng	1
+辩方	bian fang	1
+辩机	bian ji	1
+辩答	bian da	1
+辩说	bian shuo	1
+辩辞	bian ci	1
+辰光	chen guang	1
+边厢	bian xiang	1
+边头	bian tou	1
+边庭	bian ting	1
+边控	bian kong	1
+边窗	bian chuang	1
+边衅	bian xin	1
+边裔	bian yi	1
+边角案例	bian jiao an li	1
+达克瓦兹	da ke wa zi	1
+达味	da wei	1
+达味王	da wei wang	1
+达致	da zhi	1
+达阵	da zhen	1
+迂拘	yu ju	1
+迂滞	yu zhi	1
+迂磨	yu mo	1
+过刊	guo kan	1
+过失致死罪	guo shi zhi si zui	1
+过帐	guo zhang	1
+过犯	guo fan	1
+过猫	guo mao	1
+过生	guo sheng	1
+迈凯轮	mai kai lun	1
+迎佛骨	ying fo gu	1
+迎火	ying huo	1
+运交	yun jiao	1
+运使	yun shi	1
+运十	yun shi	1
+运将	yun jiang	1
+运庆	yun qing	1
+运科	yun ke	1
+运移	yun yi	1
+运算数	yun suan shu	1
+运脚	yun jiao	1
+近场通讯	jin chang tong xun	1
+近打	jin da	1
+近拱点	jin gong dian	1
+近端胞浆	jin duan bao jiang	1
+近距离无线通讯	jin ju li wu xian tong xun	1
+近零	jin ling	1
+近顷	jin qing	1
+还乡女	huan xiang nv	1
+还原乳	huan yuan ru	1
+还给老师	huan gei lao shi	1
+这咱	zhe zan	1
+这嘎达	zhei ga da	1
+进关	jin guan	1
+进接	jin jie	1
+进袭	jin xi	1
+远劳	yuan lao	1
+远拱点	yuan gong dian	1
+远略	yuan lve	1
+远端工作	yuan duan gong zuo	1
+远端转移	yuan duan zhuan yi	1
+远胄	yuan zhou	1
+远藤	yuan teng	1
+远识	yuan shi	1
+远逝	yuan shi	1
+违傲	wei ao	1
+违别	wei bie	1
+违命	wei ming	1
+违失	wei shi	1
+违悖	wei bei	1
+违戾	wei li	1
+违标	wei biao	1
+连书	lian shu	1
+连动	lian dong	1
+连动债	lian dong zhai	1
+连卺	lian jin	1
+连县	lian xian	1
+连宵	lian xiao	1
+连手	lian shou	1
+连系	lian xi	1
+连结	lian jie	1
+连结主义	lian jie zhu yi	1
+连结线	lian jie xian	1
+迟顿	chi dun	1
+迦持	jia chi	1
+迦纳	jia na	1
+迪吉里杜管	di ji li du guan	1
+迫供	po gong	1
+迫促	po cu	1
+迫视	po shi	1
+迮径	ze jing	1
+迳向	jing xiang	1
+迳庭	jing ting	1
+迳直	jing zhi	1
+迳自	jing zi	1
+迳赛	jing sai	1
+迳迹	jing ji	1
+迸流	beng liu	1
+迹证	ji zheng	1
+追加剂	zhui jia ji	1
+追客	zhui ke	1
+追尊	zhui zun	1
+追悼文	zhui dao wen	1
+追比	zhui bi	1
+追荐	zhui jian	1
+追谥	zhui shi	1
+追踪报导	zhui zong bao dao	1
+退任	tui ren	1
+退关	tui guan	1
+退冰	tui bing	1
+退片	tui pian	1
+退缴	tui jiao	1
+退色	tui se	1
+退落	tui luo	1
+退院	tui yuan	1
+送中	song zhong	1
+送养	song yang	1
+送诊	song zhen	1
+送返	song fan	1
+适人	shi ren	1
+适存度	shi cun du	1
+适格	shi ge	1
+适温	shi wen	1
+适间	shi jian	1
+逃港	tao gang	1
+逃漏	tao lou	1
+逆伦	ni lun	1
+逆商	ni shang	1
+逆喻	ni yu	1
+逆心	ni xin	1
+逆斜	ni xie	1
+逆火	ni huo	1
+逆龄	ni ling	1
+选单列	xuan dan lie	1
+选召	xuan zhao	1
+选听	xuan ting	1
+选士	xuan shi	1
+选情	xuan qing	1
+透信	tou xin	1
+透抽	tou chou	1
+透明硬纱	tou ming ying sha	1
+逐走	zhu zou	1
+逐退	zhu tui	1
+途人	tu ren	1
+逗嘴	dou zui	1
+逗情	dou qing	1
+逗比	dou bi	1
+通关密语	tong guan mi yu	1
+通泰	tong tai	1
+通灵板	tong ling ban	1
+通约	tong yue	1
+通膨	tong peng	1
+通证	tong zheng	1
+通问	tong wen	1
+速赐康	su ci kang	1
+造型气球	zao xing qi qiu	1
+造型跳伞	zao xing tiao san	1
+造富	zao fu	1
+逢俉	feng wu	1
+逸事	yi shi	1
+逸宕	yi dang	1
+逸尘	yi chen	1
+逸致	yi zhi	1
+逸荡	yi dang	1
+逸话	yi hua	1
+逸豫	yi yu	1
+逼兜	bi dou	1
+逼奸	bi jian	1
+逼将	bi jiang	1
+逼尖	bi jian	1
+逾垣	yu yuan	1
+遇溺	yu ni	1
+遇火	yu huo	1
+遐举	xia ju	1
+遐布	xia bu	1
+遐年	xia nian	1
+遐弃	xia qi	1
+遐心	xia xin	1
+遐志	xia zhi	1
+遐方	xia fang	1
+遐眺	xia tiao	1
+遐祉	xia zhi	1
+遐福	xia fu	1
+遐终	xia zhong	1
+遐胄	xia zhou	1
+遐荒	xia huang	1
+遐轨	xia gui	1
+遐迹	xia ji	1
+道琼	dao qiong	1
+道碴	dao cha	1
+道系	dao xi	1
+遗妻	yi qi	1
+遗害无穷	yi hai wu qiong	1
+遗教	yi jiao	1
+遗男	yi nan	1
+遗蜕	yi tui	1
+遗鸥	yi ou	1
+避恶	bi e	1
+避署	bi shu	1
+避而不	bi er bu	1
+避障	bi zhang	1
+避震鞋	bi zhen xie	1
+邀买人心	yao mai ren xin	1
+邀宴	yao yan	1
+邃古	sui gu	1
+邃宇	sui yu	1
+邃户	sui hu	1
+邈然	miao ran	1
+邓析	deng xi	1
+那世	na shi	1
+那提	na ti	1
+那斯达克	na si da ke	1
+邦硬	bang ying	1
+邪僻	xie pi	1
+邪招	xie zhao	1
+邪荡	xie dang	1
+邮务士	you wu shi	1
+邮政式拼音	you zheng shi pin yin	1
+邮简	you jian	1
+邱比特	qiu bi te	1
+邵族	shao zu	1
+邹族	zou zu	1
+邻左	lin zuo	1
+邻睦	lin mu	1
+郁卒	yu zu	1
+郁塞	yu se	1
+郅隆	zhi long	1
+郇山隐修会	xun shan yin xiu hui	1
+郊狼	jiao lang	1
+郊祀	jiao si	1
+郎猫	lang mao	1
+郏县	jia xian	1
+郑声	zheng sheng	1
+郡会	jun hui	1
+郡治	jun zhi	1
+部分工时	bu fen gong shi	1
+郭城	guo cheng	1
+郭居静	guo ju jing	1
+郭泉	guo quan	1
+都会传奇	du hui chuan qi	1
+都更案	du geng an	1
+鄂图曼帝国	e tu man di guo	1
+鄋瞒	sou man	1
+鄙亵	bi xie	1
+鄙劣	bi lie	1
+鄙斥	bi chi	1
+鄙贱	bi jian	1
+酉阳	you yang	1
+酌予	zhuo yu	1
+酌处	zhuo chu	1
+酌核	zhuo he	1
+酌满	zhuo man	1
+酌献	zhuo xian	1
+酌裁	zhuo cai	1
+酌议	zhuo yi	1
+配件挂勾	pei jian gua gou	1
+配价	pei jia	1
+配型	pei xing	1
+配接卡	pei jie ka	1
+配用	pei yong	1
+配称	pei chen	1
+配筋	pei jin	1
+配补	pei bu	1
+配销	pei xiao	1
+配镜人员	pei jing ren yuan	1
+酒单	jiu dan	1
+酒枣	jiu zao	1
+酒测	jiu ce	1
+酒红朱雀	jiu hong zhu que	1
+酕醄	mao tao	1
+酗讼	xu song	1
+酚甲烷	fen jia wan	1
+酥酪	su lao	1
+酪乳	lao ru	1
+酪农	lao nong	1
+酪梨莎莎酱	lao li sha sha jiang	1
+酪梨酱	lao li jiang	1
+酪饼	lao bing	1
+酬偿	chou chang	1
+酬赏	chou shang	1
+酬载	chou zai	1
+酮基	tong ji	1
+酮糖	tong tang	1
+酷碰	ku peng	1
+酷碰券	ku peng quan	1
+酸民	suan min	1
+酸种	suan zhong	1
+酿酶	niang mei	1
+醉圣	zui sheng	1
+醉枣	zui zao	1
+醋磺内酯钾	cu huang nei zhi jia	1
+醒转	xing zhuan	1
+醒面	xing mian	1
+醛糖	quan tang	1
+采出	cai chu	1
+采场	cai chang	1
+采声	cai sheng	1
+采果	cai guo	1
+采脂	cai zhi	1
+采行	cai xing	1
+采证	cai zheng	1
+采食	cai shi	1
+释俗	shi su	1
+释名	shi ming	1
+释回	shi hui	1
+释家	shi jia	1
+释念	shi nian	1
+释经	shi jing	1
+释除	shi chu	1
+里人	li ren	1
+里朗威	li lang wei	1
+里氏	li shi	1
+里海地鸦	li hai di ya	1
+里社	li she	1
+里维耶拉	li wei ye la	1
+里肌	li ji	1
+里肌肉	li ji rou	1
+里谚	li yan	1
+重五	chong wu	1
+重光	chong guang	1
+重刊	chong kan	1
+重历旧游	chong li jiu you	1
+重又	chong you	1
+重屋	chong wu	1
+重披战袍	chong pi zhan pao	1
+重插	chong cha	1
+重整奥思定会	zhong zheng ao si ding hui	1
+重查	chong cha	1
+重核	zhong he	1
+重正化	chong zheng hua	1
+重油蛋糕	zhong you dan gao	1
+重混	chong hun	1
+重联	chong lian	1
+重臂	zhong bi	1
+重训	zhong xun	1
+重评	chong ping	1
+重趼	chong jian	1
+重辣	zhong la	1
+重量轻质	zhong liang qing zhi	1
+重黎	chong li	1
+野口	ye kou	1
+野径	ye jing	1
+野格利口酒	ye ge li kou jiu	1
+野火春风	ye huo chun feng	1
+野豕	ye shi	1
+野鼬瓣花	ye you ban hua	1
+量子沫	liang zi mo	1
+量计	liang ji	1
+金冠地莺	jin guan di ying	1
+金冠树八哥	jin guan shu ba ge	1
+金喉拟啄木鸟	jin hou ni zhuo mu niao	1
+金头扇尾莺	jin tou shan wei ying	1
+金头缝叶莺	jin tou feng ye ying	1
+金头黑雀	jin tou hei que	1
+金威	jin wei	1
+金宝	jin bao	1
+金改	jin gai	1
+金斑鸻	jin ban heng	1
+金柑	jin gan	1
+金柜石室	jin gui shi shi	1
+金正银	jin zheng yin	1
+金氏	jin shi	1
+金汇兑本位制	jin hui dui ben wei zhi	1
+金泉	jin quan	1
+金漆	jin qi	1
+金眼鹛雀	jin yan mei que	1
+金纸	jin zhi	1
+金翅噪鹛	jin chi zao mei	1
+金背三趾啄木鸟	jin bei san zhi zhuo mu niao	1
+金胸雀鹛	jin xiong que mei	1
+金色林鸲	jin se lin qu	1
+金色鸦雀	jin se ya que	1
+金菇	jin gu	1
+金葱胶	jin cong jiao	1
+金钵	jin bo	1
+金阙	jin que	1
+金顶戴菊鸟	jin ding dai ju niao	1
+金额丝雀	jin e si que	1
+金额叶鹎	jin e ye bei	1
+金额雀鹛	jin e que mei	1
+鉴价	jian jia	1
+针剂瓶	zhen ji ping	1
+针毡	zhen zhan	1
+针鱼	zhen yu	1
+钉头	ding tou	1
+钉钯	ding ba	1
+钓针	diao zhen	1
+钜子	ju zi	1
+钟万学	zhong wan xue	1
+钟乐	zhong yue	1
+钢弹	gang dan	1
+钢片琴	gang pian qin	1
+钢箭	gang jian	1
+钦奈	qin nai	1
+钦挹	qin yi	1
+钧谕	jun yu	1
+钩体病	gou ti bing	1
+钩嘴圆尾鹱	gou zui yuan wei hu	1
+钩嘴林鵙	gou zui lin ju	1
+钩扣	gou kou	1
+钩破	gou po	1
+钮带	niu dai	1
+钱串	qian chuan	1
+钻卡	zuan qia	1
+钻压	zuan ya	1
+钻眼	zuan yan	1
+铁三	tie san	1
+铁兰属	tie lan shu	1
+铁嘴沙鸻	tie zui sha heng	1
+铁撬	tie qiao	1
+铁琴	tie qin	1
+铁票区	tie piao qu	1
+铁窗生活	tie chuang sheng huo	1
+铁菱	tie ling	1
+铁铝土	tie lv tu	1
+铁齿	tie chi	1
+铅带	qian dai	1
+铅箔	qian bo	1
+铆上	mao shang	1
+铗子	jia zi	1
+铛铛	dang dang	1
+铜水	tong shui	1
+铜绿层	tong lv ceng	1
+铜翅水雉	tong chi shui zhi	1
+铜锈层	tong xiu ceng	1
+铨衡	quan heng	1
+铭瑄	ming xuan	1
+铭言	ming yan	1
+铭谢	ming xie	1
+铲蹚	chan tang	1
+银丹	yin dan	1
+银保	yin bao	1
+银叶	yin ye	1
+银枞	yin cong	1
+银耳噪鹛	yin er zao mei	1
+银耳相思鸟	yin er xiang si niao	1
+银胸阔嘴鸟	yin xiong kuo zui niao	1
+银脸长尾山雀	yin lian chang wei shan que	1
+铸工车间	zhu gong che jian	1
+铺家	pu jia	1
+铺捐	pu juan	1
+铺梗	pu geng	1
+铺衍	pu yan	1
+链结	lian jie	1
+销帐	xiao zhang	1
+销货帐	xiao huo zhang	1
+锁掉	suo diao	1
+锁掣	suo che	1
+锄犁	chu li	1
+锅垫	guo dian	1
+锅烧意面	guo shao yi mian	1
+锈红腹旋木雀	xiu hong fu xuan mu que	1
+锈胸蓝姬鹟	xiu xiong lan ji weng	1
+锈脸钩嘴鹛	xiu lian gou zui mei	1
+锈腹短翅鸫	xiu fu duan chi dong	1
+锈额斑翅鹛	xiu e ban chi mei	1
+锉冰	cuo bing	1
+锉尸	cuo shi	1
+锋钢	feng gang	1
+错票	cuo piao	1
+错视	cuo shi	1
+错语	cuo yu	1
+锡瓦	xi wa	1
+锡石	xi shi	1
+锡蜡	xi la	1
+锡铅	xi qian	1
+锡镴	xi la	1
+锢囚锋	gu qiu feng	1
+锢漏锅	gu lou guo	1
+锣鼓点	luo gu dian	1
+锥台	zhui tai	1
+锥套	zhui tao	1
+锥尖	zhui jian	1
+锥筒	zhui tong	1
+键词	jian ci	1
+镁棒	mei bang	1
+镁盐	mei yan	1
+镁砂	mei sha	1
+镁砖	mei zhuan	1
+镆铘	mo ye	1
+镇住	zhen zhu	1
+镇反运动	zhen fan yun dong	1
+镇台	zhen tai	1
+镇暴	zhen bao	1
+镇痉剂	zhen jing ji	1
+镇筸	zhen gan	1
+镌黜	juan chu	1
+镍箔	nie bo	1
+镏银器	liu yin qi	1
+镐把	gao ba	1
+镕炉	rong lu	1
+镜花	jing hua	1
+镜鸾	jing luan	1
+镣锁	liao suo	1
+镰状红血球贫血症	lian zhuang hong xue qiu pin xue zheng	1
+镴箔	la bo	1
+长三	chang san	1
+长乐	chang le	1
+长仓	chang cang	1
+长嘴剑鸻	chang zui jian heng	1
+长嘴地鸫	chang zui di dong	1
+长嘴捕蛛鸟	chang zui bu zhu niao	1
+长嘴斑海雀	chang zui ban hai que	1
+长嘴百灵	chang zui bai ling	1
+长嘴钩嘴鹛	chang zui gou zui mei	1
+长嘴鹩鹛	chang zui liao mei	1
+长嘴鹬	chang zui yu	1
+长尾夜鹰	chang wei ye ying	1
+长尾奇鹛	chang wei qi mei	1
+长尾山椒鸟	chang wei shan jiao niao	1
+长尾朱雀	chang wei zhu que	1
+长尾贼鸥	chang wei zei ou	1
+长尾阔嘴鸟	chang wei kuo zui niao	1
+长尾鹩鹛	chang wei liao mei	1
+长技	chang ji	1
+长掌义县龙	chang zhang yi xian long	1
+长揖	chang yi	1
+长机	zhang ji	1
+长柄镰刀	chang bing lian dao	1
+长棍	chang gun	1
+长漂	chang piao	1
+长照	chang zhao	1
+长籼	chang xian	1
+长统袜	chang tong wa	1
+长至	chang zhi	1
+长赘疣	zhang zhui you	1
+长辈图	zhang bei tu	1
+门冬	men dong	1
+门吸	men xi	1
+门垫	men dian	1
+门挡	men dang	1
+门望	men wang	1
+门碰	men peng	1
+门萨	men sa	1
+门铰	men jiao	1
+闪光胶	shan guang jiao	1
+闪映	shan ying	1
+闪熠	shan yi	1
+闪燃	shan ran	1
+闪爆	shan bao	1
+闪痛	shan tong	1
+闪语	shan yu	1
+闭会祈祷	bi hui qi dao	1
+闭域	bi yu	1
+闭集	bi ji	1
+问市	wen shi	1
+问荆	wen jing	1
+闲余	xian yu	1
+闲侃	xian kan	1
+闲冗	xian rong	1
+闲口	xian kou	1
+闲在	xian zai	1
+闲晃	xian huang	1
+闲混	xian hun	1
+闲花	xian hua	1
+间充	jian chong	1
+间隔摄影	jian ge she ying	1
+间隔重复	jian ge chong fu	1
+闵凶	min xiong	1
+闷屁	men pi	1
+闸道	zha dao	1
+闹区	nao qu	1
+闹忙	nao mang	1
+闹糊糊	nao hu hu	1
+闺情	gui qing	1
+闻诊	wen zhen	1
+阀芯	fa xin	1
+阁揆	ge kui	1
+阁议	ge yi	1
+阃奥	kun ao	1
+阃寄	kun ji	1
+阃范	kun fan	1
+阅听人	yue ting ren	1
+阆风	lang feng	1
+阇黎	she li	1
+阉然	yan ran	1
+阉竖	yan shu	1
+阎君	yan jun	1
+阎老	yan lao	1
+阐示	chan shi	1
+阑出	lan chu	1
+阑头	lan tou	1
+阑殚	lan dan	1
+阑遗	lan yi	1
+阑风	lan feng	1
+阒寂	qu ji	1
+阔嘴鹬	kuo zui yu	1
+阔度	kuo du	1
+阔蹑	kuo nie	1
+阖庐	he lu	1
+阮元	ruan yuan	1
+阮安	ruan an	1
+防制	fang zhi	1
+防喷罩	fang pen zhao	1
+防堵	fang du	1
+防弊	fang bi	1
+防暴盾	fang bao dun	1
+防杜	fang du	1
+防核	fang he	1
+防毒围裙	fang du wei qun	1
+防焊油墨	fang han you mo	1
+防空避难	fang kong bi nan	1
+防空避难所	fang kong bi nan suo	1
+防艾	fang ai	1
+防长	fang zhang	1
+防闲	fang xian	1
+防骇	fang hai	1
+阳炎	yang yan	1
+阳道	yang dao	1
+阴世	yin shi	1
+阴兵	yin bing	1
+阴婚	yin hun	1
+阴屁	yin pi	1
+阴桫	yin suo	1
+阴筊	yin jiao	1
+阵型	zhen xing	1
+阶位	jie wei	1
+阻差办公	zu chai ban gong	1
+阻攻	zu gong	1
+阻断服务攻击	zu duan fu wu gong ji	1
+阻留	zu liu	1
+阿乡	a xiang	1
+阿亨	a heng	1
+阿什哈巴特	a shi ha ba te	1
+阿们	a men	1
+阿佤	a wa	1
+阿利藤	a li teng	1
+阿卡	a ka	1
+阿土	a tu	1
+阿奶	a nai	1
+阿尔法男	a er fa nan	1
+阿尔泰紫菀	a er tai zi wan	1
+阿尔泰雪鸡	a er tai xue ji	1
+阿尼林	a ni lin	1
+阿彼雅	a bi ya	1
+阿得拉	a de la	1
+阿得拉尔	a de la er	1
+阿得莱德	a de lai de	1
+阿德雷德	a de lei de	1
+阿拉摩	a la mo	1
+阿拖品化	a tuo pin hua	1
+阿摩尼亚水	a mo ni ya shui	1
+阿斯佩尔格尔	a si pei er ge er	1
+阿斯匹灵	a si pi ling	1
+阿旺曲沛	a wang qu pei	1
+阿格尼迪	a ge ni di	1
+阿梵达	a fan da	1
+阿森	a sen	1
+阿比	a bi	1
+阿洛菲	a luo fei	1
+阿混	a hun	1
+阿育魏实	a yu wei shi	1
+阿芒拿	a mang na	1
+阿芝特克人	a zhi te ke ren	1
+阿芝特克语	a zhi te ke yu	1
+阿莎力	a sha li	1
+阿谁	a shui	1
+阿迪斯阿贝巴	a di si a bei ba	1
+阿阇黎	a she li	1
+阿难	e nan	1
+阿飘	a piao	1
+阿魏	a wei	1
+阿黑颜	a hei yan	1
+陀思妥也夫斯基	tuo si tuo ye fu si ji	1
+附加元件	fu jia yuan jian	1
+附栏	fu lan	1
+附签	fu qian	1
+陆劳	lu lao	1
+陆坡	lu po	1
+陆域风电	lu yu feng dian	1
+陆基	lu ji	1
+陆客	lu ke	1
+陆架	lu jia	1
+陆港矛盾	lu gang mao dun	1
+陆贝	lu bei	1
+陆配	lu pei	1
+陈书	chen shu	1
+陈化	chen hua	1
+陈忱	chen chen	1
+陈放	chen fang	1
+陈露	chen lu	1
+陋居	lou ju	1
+降祉	jiang zhi	1
+陡削	dou xiao	1
+院感	yuan gan	1
+院牧	yuan mu	1
+院试	yuan shi	1
+除子	chu zi	1
+除毛	chu mao	1
+除祟	chu sui	1
+除罪	chu zui	1
+除罪化	chu zui hua	1
+除颤	chu chan	1
+陨命	yun ming	1
+陨首	yun shou	1
+险球	xian qiu	1
+陪产	pei chan	1
+陪域	pei yu	1
+陪奁	pei lian	1
+陪罪	pei zui	1
+陶甄	tao zhen	1
+陶盅	tao zhong	1
+陶砚	tao yan	1
+隆河	long he	1
+隋末	sui mo	1
+随伴	sui ban	1
+随信	sui xin	1
+随大流	sui da liu	1
+随机变数	sui ji bian shu	1
+随波	sui bo	1
+随身道具	sui shen dao ju	1
+隐事	yin shi	1
+隐修	yin xiu	1
+隐写术	yin xie shu	1
+隐密	yin mi	1
+隐意	yin yi	1
+隐显	yin xian	1
+隐燃	yin ran	1
+隐病不报	yin bing bu bao	1
+隐秘难言	yin mi nan yan	1
+隐约其辞	yin yue qi ci	1
+隐色	yin se	1
+隐袭	yin xi	1
+隐讳号	yin hui hao	1
+隐饰	yin shi	1
+隐龟	yin gui	1
+隔都	ge dou	1
+隶圉	li yu	1
+隽品	juan pin	1
+隽妙	juan miao	1
+隽拔	juan ba	1
+隽敏	juan min	1
+隽材	juan cai	1
+隽楚	juan chu	1
+隽茂	juan mao	1
+隽誉	jun yu	1
+难弹	nan tan	1
+难捱	nan ai	1
+雀儿喜	que er xi	1
+雀盲	que mang	1
+雀类	que lei	1
+雁荡	yan dang	1
+雄体	xiong ti	1
+雄脱	xiong tuo	1
+雄长	xiong zhang	1
+雅事	ya shi	1
+雅什	ya shi	1
+雅司	ya si	1
+雅房	ya fang	1
+雅望	ya wang	1
+雅歌	ya ge	1
+雅法	ya fa	1
+雅爱	ya ai	1
+雅皮	ya pi	1
+雅礼协会	ya li xie hui	1
+雅穆索戈	ya mu suo ge	1
+集管	ji guan	1
+集韵	ji yun	1
+集餐	ji can	1
+雌体	ci ti	1
+雌雄同体性	ci xiong tong ti xing	1
+雍重	yong zhong	1
+雍雍	yong yong	1
+雏型	chu xing	1
+雏形产品	chu xing chan pin	1
+雏形土	chu xing tu	1
+雕阑	diao lan	1
+雚菌	huan jun	1
+雨人	yu ren	1
+雨搭	yu da	1
+雨漏	yu lou	1
+雨蚀	yu shi	1
+雪克	xue ke	1
+雪岳山	xue yue shan	1
+雪巴人	xue ba ren	1
+雪板	xue ban	1
+雪犁	xue li	1
+雪犁运动	xue li yun dong	1
+雪白菇	xue bai gu	1
+雪种	xue zhong	1
+雪茄头	xue jia tou	1
+雪葩	xue pa	1
+雪酪	xue lao	1
+雪鸽	xue ge	1
+零族	ling zu	1
+零日	ling ri	1
+零杂	ling za	1
+零码	ling ma	1
+雷射	lei she	1
+雷射笔	lei she bi	1
+雷日纳	lei ri na	1
+雷朗	lei lang	1
+雷根	lei gen	1
+雷盖	lei gai	1
+雷雕	lei diao	1
+雷鬼	lei gui	1
+雹块	bao kuai	1
+雹暴	bao bao	1
+雾件	wu jian	1
+雾幔	wu man	1
+雾罩	wu zhao	1
+雾锁	wu suo	1
+震动棒	zhen dong bang	1
+震央	zhen yang	1
+震惶	zhen huang	1
+震昏	zhen hun	1
+震栗	zhen li	1
+震蛋	zhen dan	1
+震觉	zhen jue	1
+霍丘	huo qiu	1
+霍德	huo de	1
+霍氏旋木雀	huo shi xuan mu que	1
+霍氏鹰鹃	huo shi ying juan	1
+霍赛	huo sai	1
+霎霎	sha sha	1
+霜条	shuang tiao	1
+霞径	xia jing	1
+霢霂	mai mu	1
+霭滴	ai di	1
+露袒	lu tan	1
+霸县	ba xian	1
+霸妻	ba qi	1
+霸座	ba zuo	1
+霸机	ba ji	1
+青县	qing xian	1
+青春豆	qing chun dou	1
+青枣	qing zao	1
+青猺	qing yao	1
+青荇	qing xing	1
+青靛	qing dian	1
+青鲛	qing jiao	1
+靖乱	jing luan	1
+静冈	jing gang	1
+静区	jing qu	1
+静山	jing shan	1
+静恬	jing tian	1
+静点	jing dian	1
+靛冠噪鹛	dian guan zao mei	1
+靛油	dian you	1
+靛白	dian bai	1
+靛花	dian hua	1
+非党	fei dang	1
+非写实	fei xie shi	1
+非利士地	fei li shi di	1
+非国家行为体	fei guo jia xing wei ti	1
+非处	fei chu	1
+非层岩	fei ceng yan	1
+非峰值	fei feng zhi	1
+非斯	fei si	1
+非核	fei he	1
+非洲单源说	fei zhou dan yuan shuo	1
+非洲界	fei zhou jie	1
+非盟	fei meng	1
+非裔	fei yi	1
+非音	fei yin	1
+非高峰	fei gao feng	1
+靠腰	kao yao	1
+靡烂	mi lan	1
+面体	mian ti	1
+面包瓤	mian bao rang	1
+面形	mian xing	1
+面影	mian ying	1
+面心立方最密堆积	mian xin li fang zui mi dui ji	1
+面态	mian tai	1
+面档	mian dang	1
+面瓜	mian gua	1
+面疱	mian pao	1
+面种	mian zhong	1
+面簿	mian bu	1
+面类	mian lei	1
+面罄	mian qing	1
+面镜	mian jing	1
+面露倦意	mian lu juan yi	1
+革兰阳	ge lan yang	1
+革兰阳性	ge lan yang xing	1
+革出山门	ge chu shan men	1
+革退	ge tui	1
+靴篱莺	xue li ying	1
+靴裤	xue ku	1
+靴隼雕	xue sun diao	1
+靶纸	ba zhi	1
+靿子	yao zi	1
+鞅牛	yang niu	1
+鞅鞅	yang yang	1
+鞍点	an dian	1
+鞘脂	qiao zhi	1
+鞭节	bian jie	1
+韦利	wei li	1
+韦尔弗雷兹	wei er fu lei zi	1
+韦恩图	wei en tu	1
+韦氏鹟莺	wei shi weng ying	1
+韦科	wei ke	1
+韧体	ren ti	1
+韧皮	ren pi	1
+韩昇洙	han sheng zhu	1
+韩朝	han chao	1
+韩棒子	han bang zi	1
+韩澳	han ao	1
+音响组合	yin xiang zu he	1
+音意合译	yin yi he yi	1
+音栓	yin shuan	1
+音步	yin bu	1
+音痴	yin chi	1
+音管	yin guan	1
+音系学	yin xi xue	1
+音视	yin shi	1
+页底	ye di	1
+页蒿	ye hao	1
+顶冒	ding mao	1
+顶手	ding shou	1
+顶手费	ding shou fei	1
+顶挡	ding dang	1
+顶港	ding gang	1
+顶目	ding mu	1
+顶补	ding bu	1
+顶谢	ding xie	1
+顶轮	ding lun	1
+顶面	ding mian	1
+顷久	qing jiu	1
+顷者	qing zhe	1
+项颈	xiang jing	1
+顺山倒	shun shan dao	1
+顺性别	shun xing bie	1
+顺斜	shun xie	1
+顺磁	shun ci	1
+顺稿	shun gao	1
+顺适	shun shi	1
+须丸	xu wan	1
+须毛	xu mao	1
+顼顼	xu xu	1
+顾主	gu zhu	1
+颁示	ban shi	1
+颁赏	ban shang	1
+预试	yu shi	1
+预配	yu pei	1
+颅底	lu di	1
+领导统御	ling dao tong yu	1
+领岩鹨	ling yan liu	1
+领收	ling shou	1
+领燕鸻	ling yan heng	1
+领鵙鹛	ling ju mei	1
+颐指	yi zhi	1
+频宽	pin kuan	1
+颓老	tui lao	1
+题序	ti xu	1
+题献	ti xian	1
+颚裂	e lie	1
+颚部	e bu	1
+颚龈音	e yin yin	1
+颜厚	yan hou	1
+颜渊	yan yuan	1
+额吉	e ji	1
+额比河	e bi he	1
+颠狂	dian kuang	1
+风传	feng chuan	1
+风成	feng cheng	1
+风档玻璃	feng dang bo li	1
+风泼	feng po	1
+风穴	feng xue	1
+风调	feng diao	1
+飐飐	zhan zhan	1
+飘海	piao hai	1
+飘渺	piao miao	1
+飘蓬	piao peng	1
+飘风	piao feng	1
+飞安	fei an	1
+飞手	fei shou	1
+飞挝	fei zhua	1
+飞机云	fei ji yun	1
+飞检	fei jian	1
+飞符	fei fu	1
+飞索	fei suo	1
+飞腿	fei tui	1
+飞膜	fei mo	1
+飞航模式	fei hang mo shi	1
+飞饼	fei bing	1
+食人俗	shi ren su	1
+食俸	shi feng	1
+食季	shi ji	1
+食安	shi an	1
+食槽	shi cao	1
+食水	shi shui	1
+食法	shi fa	1
+食玩	shi wan	1
+食菌	shi jun	1
+飨客	xiang ke	1
+飨饮	xiang yin	1
+餐后酒	can hou jiu	1
+餐宴	can yan	1
+餐桌转盘	can zhuo zhuan pan	1
+餐酒馆	can jiu guan	1
+饔飧	yong sun	1
+饔饩	yong xi	1
+饭匙	fan chi	1
+饭岛柳莺	fan dao liu ying	1
+饭托	fan tuo	1
+饭撒	fan sa	1
+饭替	fan ti	1
+饭气攻心	fan qi gong xin	1
+饭类	fan lei	1
+饭补	fan bu	1
+饰巾	shi jin	1
+饰胸鹬	shi xiong yu	1
+饰钉	shi ding	1
+饱足	bao zu	1
+饲槽	si cao	1
+饵诱	er you	1
+饶富	rao fu	1
+饶沃	rao wo	1
+饶过	rao guo	1
+饺饵	jiao er	1
+饿扁	e bian	1
+馆地	guan di	1
+馆宾	guan bin	1
+馋痨	chan lao	1
+馕嗓	nang sang	1
+馕饼	nang bing	1
+首办	shou ban	1
+首县	shou xian	1
+首邑	shou yi	1
+首重	shou zhong	1
+首音	shou yin	1
+馘首	guo shou	1
+香泡	xiang pao	1
+香熏	xiang xun	1
+香熏疗法	xiang xun liao fa	1
+香腺	xiang xian	1
+香荽	xiang sui	1
+香蕈	xiang xun	1
+馥列白	fu lie bai	1
+馥芮白	fu rui bai	1
+马但	ma dan	1
+马克宏	ma ke hong	1
+马公	ma gong	1
+马利	ma li	1
+马利亚纳群岛	ma li ya na qun dao	1
+马加骆	ma jia luo	1
+马噶尔尼	ma ga er ni	1
+马噶尔尼使团	ma ga er ni shi tuan	1
+马国	ma guo	1
+马大	ma da	1
+马尔他	ma er ta	1
+马尔他人	ma er ta ren	1
+马尔他语	ma er ta yu	1
+马尔卡河	ma er ka he	1
+马尔可夫过程	ma er ke fu guo cheng	1
+马尔地夫	ma er di fu	1
+马布多	ma bu duo	1
+马库色	ma ku se	1
+马拉	ma la	1
+马拉斯奇诺樱桃	ma la si ji nuo ying tao	1
+马拉盏	ma la zhan	1
+马拿瓜	ma na gua	1
+马来鸻	ma lai heng	1
+马桶拔子	ma tong ba zi	1
+马润	ma run	1
+马熊	ma xiong	1
+马穆楚	ma mu chu	1
+马约卡	ma yue ka	1
+马经	ma jing	1
+马芬	ma fen	1
+马荣	ma rong	1
+马莎	ma sha	1
+马蛔虫	ma hui chong	1
+马衔	ma xian	1
+马雅	ma ya	1
+马麻	ma ma	1
+马龙派	ma long pai	1
+驭气	yu qi	1
+驮兽	tuo shou	1
+驮重	tuo zhong	1
+驯养繁殖场	xun yang fan zhi chang	1
+驯驼	xun tuo	1
+驰道	chi dao	1
+驱力	qu li	1
+驱役	qu yi	1
+驱病	qu bing	1
+驱瘟	qu wen	1
+驳子	bo zi	1
+驳落	bo luo	1
+驳词	bo ci	1
+驳辞	bo ci	1
+驶流	shi liu	1
+驺虞	zou yu	1
+驻锡	zhu xi	1
+驼鸡	tuo ji	1
+驿传	yi chuan	1
+骂到臭头	ma dao chou tou	1
+骇怕	hai pa	1
+骈胁	pian xie	1
+验定	yan ding	1
+骐𬴊	qi lin	1
+骑师	qi shi	1
+骑鹤	qi he	1
+骑鹤化	qi he hua	1
+骒骡	ke luo	1
+骗供	pian gong	1
+骗案	pian an	1
+骚情	sao qing	1
+骚扰客蚤	sao rao ke zao	1
+骚搅	sao jiao	1
+骚驴	sao lv	1
+骤死	zhou si	1
+骥骜	ji ao	1
+骨法	gu fa	1
+骨炭	gu tan	1
+骨烬	gu jin	1
+骨立	gu li	1
+骨都都	gu dou dou	1
+骰塔	tou ta	1
+骰盅	tou zhong	1
+髓脑	sui nao	1
+高䠷	gao tiao	1
+高丽八万大藏经	gao li ba wan da zang jing	1
+高原岩鹨	gao yuan yan liu	1
+高县	gao xian	1
+高叉泳装	gao cha yong zhuang	1
+高名	gao ming	1
+高层执行员	gao ceng zhi xing yuan	1
+高山岭雀	gao shan ling que	1
+高山旋木雀	gao shan xuan mu que	1
+高山短翅莺	gao shan duan chi ying	1
+高山金翅雀	gao shan jin chi que	1
+高山雀鹛	gao shan que mei	1
+高峻	gao jun	1
+高年	gao nian	1
+高才	gao cai	1
+高挑子	gao tiao zi	1
+高接梨	gao jie li	1
+高敞	gao chang	1
+高木	gao mu	1
+高材	gao cai	1
+高果糖浆	gao guo tang jiang	1
+高梁	gao liang	1
+高次	gao ci	1
+高牌	gao pai	1
+高田	gao tian	1
+高空俱乐部	gao kong ju le bu	1
+高翻	gao fan	1
+高街	gao jie	1
+高贵鸡	gao gui ji	1
+高赀	gao zi	1
+高起	gao qi	1
+高跷鹬	gao qiao yu	1
+高迪	gao di	1
+高邻	gao lin	1
+髯须	ran xu	1
+鬒发	zhen fa	1
+鬣毛	lie mao	1
+鬼楼	gui lou	1
+鬼蝠𫚉	gui fu hong	1
+鬼魔	gui mo	1
+魁蚶	kui han	1
+魆魆	xu xu	1
+魇寐	yan mei	1
+魏书	wei shu	1
+魏玛	wei ma	1
+魔像	mo xiang	1
+魔羯座	mo jie zuo	1
+魔鬼毡	mo gui zhan	1
+魔鬼粘	mo gui zhan	1
+魣鱼	yu yu	1
+鮨科	qi ke	1
+鱼丽	yu li	1
+鱼塭	yu wen	1
+鱼津	yu jin	1
+鱼竿	yu gan	1
+鱼薯	yu shu	1
+鱼鼓	yu gu	1
+鱿钓	you diao	1
+鲁史	lu shi	1
+鲁君	lu jun	1
+鲁汶	lu wen	1
+鲁特啤酒	lu te pi jiu	1
+鲁蛇	lu she	1
+鲃鱼	ba yu	1
+鲈鳗	lu man	1
+鲍耶	bao ye	1
+鲜剥	xian bao	1
+鲜烈	xian lie	1
+鲠喉	geng hou	1
+鲭鱼	qing yu	1
+鲸目	jing mu	1
+鲸豚	jing tun	1
+鲽片	die pian	1
+鲽鱼	die yu	1
+鲽鲛	die jiao	1
+鳀鱼	ti yu	1
+鳄梨酱	e li jiang	1
+鳄龙	e long	1
+鳌抃	ao bian	1
+鳌背负山	ao bei fu shan	1
+鳞伤	lin shang	1
+鳞喉绿啄木鸟	lin hou lv zhuo mu niao	1
+鶗鴂	ti jue	1
+鶗鴃	ti jue	1
+鸟事	niao shi	1
+鸟击	niao ji	1
+鸟尾蛤	niao wei ge	1
+鸟屋	niao wu	1
+鸟机	niao ji	1
+鸟疫	niao yi	1
+鸟禽	niao qin	1
+鸟篆	niao zhuan	1
+鸟胺酸	niao an suan	1
+鸟道	niao dao	1
+鸠山	jiu shan	1
+鸡冻	ji dong	1
+鸡尾锯	ji wei ju	1
+鸡掰	ji bai	1
+鸡柳条	ji liu tiao	1
+鸡母虫	ji mu chong	1
+鸡珍	ji zhen	1
+鸡鹜	ji wu	1
+鸣哨	ming shao	1
+鸣鸠	ming jiu	1
+鸦片枪	ya pian qiang	1
+鸩羽	zhen yu	1
+鸭仔蛋	ya zi dan	1
+鸭霸	ya ba	1
+鸮叫	xiao jiao	1
+鸱甍	chi meng	1
+鸲岩鹨	qu yan liu	1
+鸲蝗莺	qu huang ying	1
+鸳绮	yuan qi	1
+鸽房	ge fang	1
+鸿喜菇	hong xi gu	1
+鸿图大计	hong tu da ji	1
+鹁鸠	bo jiu	1
+鹅膏蕈素	e gao xun su	1
+鹊色鹂	que se li	1
+鹊鹞	que yao	1
+鹍弦	kun xian	1
+鹏抟	peng tuan	1
+鹏鸟	peng niao	1
+鹙鹭	qiu lu	1
+鹣鹣	jian jian	1
+鹤俸	he feng	1
+鹫科	jiu ke	1
+鹫鸟	jiu niao	1
+麝猫	she mao	1
+麟经	lin jing	1
+麦克笔	mai ke bi	1
+麦凯斯菱	mai kai si ling	1
+麦可	mai ke	1
+麦唐纳	mai tang na	1
+麦块	mai kuai	1
+麦德蒙	mai de meng	1
+麦提莎	mai ti sha	1
+麦氏贼鸥	mai shi zei ou	1
+麦淇淋	mai qi lin	1
+麦稃	mai fu	1
+麦纳玛	mai na ma	1
+麦胚	mai pei	1
+麦迪逊花园广场	mai di xun hua yuan guang chang	1
+麦霸	mai ba	1
+麻嗖嗖	ma sou sou	1
+麻生	ma sheng	1
+麻疯	ma feng	1
+麻瘢	ma ban	1
+麻絮	ma xu	1
+麻缠	ma chan	1
+麻腮风	ma sai feng	1
+麻苎	ma zhu	1
+麻茎	ma jing	1
+黄不溜秋	huang bu liu qiu	1
+黄信	huang xin	1
+黄冠啄木鸟	huang guan zhuo mu niao	1
+黄华	huang hua	1
+黄喉	huang hou	1
+黄喉雀鹛	huang hou que mei	1
+黄喉鹀	huang hou wu	1
+黄嘴朱顶雀	huang zui zhu ding que	1
+黄嘴栗啄木鸟	huang zui li zhuo mu niao	1
+黄嘴河燕鸥	huang zui he yan ou	1
+黄嘴潜鸟	huang zui qian niao	1
+黄头鹡鸰	huang tou ji ling	1
+黄晶果	huang jing guo	1
+黄滔	huang tao	1
+黄漂	huang piao	1
+黄眉姬鹟	huang mei ji weng	1
+黄眉林雀	huang mei lin que	1
+黄纹拟啄木鸟	huang wen ni zhuo mu niao	1
+黄肛啄花鸟	huang gang zhuo hua niao	1
+黄胶	huang jiao	1
+黄胸织雀	huang xiong zhi que	1
+黄脚三趾鹑	huang jiao san zhi chun	1
+黄腰太阳鸟	huang yao tai yang niao	1
+黄腹啄花鸟	huang fu zhuo hua niao	1
+黄腹扇尾鹟	huang fu shan wei weng	1
+黄腹树莺	huang fu shu ying	1
+黄腹花蜜鸟	huang fu hua mi niao	1
+黄腹鹟莺	huang fu weng ying	1
+黄腹鹨	huang fu liu	1
+黄腿渔鸮	huang tui yu xiao	1
+黄苇鳽	huang wei yan	1
+黄谣	huang yao	1
+黄酶	huang mei	1
+黄陵	huang ling	1
+黄颈啄木鸟	huang jing zhuo mu niao	1
+黄颈拟蜡嘴雀	huang jing ni la zui que	1
+黄颊山雀	huang jia shan que	1
+黄颊麦鸡	huang jia mai ji	1
+黄额鸦雀	huang e ya que	1
+黄饼	huang bing	1
+黄鸭	huang ya	1
+黄鹀	huang wu	1
+黉舍	hong she	1
+黍鹀	shu wu	1
+黏扣带	nian kou dai	1
+黏木	nian mu	1
+黏果酸浆	nian guo suan jiang	1
+黏痰	nian tan	1
+黏贴	nian tie	1
+黐线	chi xian	1
+黐胶	chi jiao	1
+黑兀鹫	hei wu jiu	1
+黑冠山雀	hei guan shan que	1
+黑冠椋鸟	hei guan liang niao	1
+黑冠鳽	hei guan yan	1
+黑冠鹃隼	hei guan juan sun	1
+黑冠麻鹭	hei guan ma lu	1
+黑冠黄鹎	hei guan huang bei	1
+黑函	hei han	1
+黑叉尾海燕	hei cha wei hai yan	1
+黑喉噪鹛	hei hou zao mei	1
+黑喉山雀	hei hou shan que	1
+黑喉山鹪莺	hei hou shan jiao ying	1
+黑喉岩鹨	hei hou yan liu	1
+黑喉歌鸲	hei hou ge qu	1
+黑喉毛角燕	hei hou mao jiao yan	1
+黑喉石䳭	hei hou shi ji	1
+黑喉红尾鸲	hei hou hong wei qu	1
+黑喉红臀鹎	hei hou hong tun bei	1
+黑喉雪雀	hei hou xue que	1
+黑嘴	hei zui	1
+黑嘴端凤头燕鸥	hei zui duan feng tou yan ou	1
+黑头䴓	hei tou shi	1
+黑头噪鸦	hei tou zao ya	1
+黑头奇鹛	hei tou qi mei	1
+黑头文鸟	hei tou wen niao	1
+黑头白鹮	hei tou bai huan	1
+黑头蜡嘴雀	hei tou la zui que	1
+黑头金翅雀	hei tou jin chi que	1
+黑头鹀	hei tou wu	1
+黑头鹎	hei tou bei	1
+黑头黄鹂	hei tou huang li	1
+黑尾地鸦	hei wei di ya	1
+黑屁	hei pi	1
+黑巧	hei qiao	1
+黑心食品	hei xin shi pin	1
+黑斑蝗莺	hei ban huang ying	1
+黑暴	hei bao	1
+黑枕燕鸥	hei zhen yan ou	1
+黑枕王鹟	hei zhen wang weng	1
+黑林鸽	hei lin ge	1
+黑枯茗	hei ku ming	1
+黑桦	hei hua	1
+黑海番鸭	hei hai fan ya	1
+黑漆麻花	hei qi ma hua	1
+黑灯下火	hei deng xia huo	1
+黑特	hei te	1
+黑白切	hei bai qie	1
+黑白林䳭	hei bai lin ji	1
+黑百灵	hei bai ling	1
+黑眉柳莺	hei mei liu ying	1
+黑眉雀鹛	hei mei que mei	1
+黑眉鸦雀	hei mei ya que	1
+黑碳	hei tan	1
+黑素	hei su	1
+黑翅燕鸻	hei chi yan heng	1
+黑翅雀鹎	hei chi que bei	1
+黑背信天翁	hei bei xin tian weng	1
+黑胸太阳鸟	hei xiong tai yang niao	1
+黑胸山鹪莺	hei xiong shan jiao ying	1
+黑胸鸫	hei xiong dong	1
+黑胸麻雀	hei xiong ma que	1
+黑脚信天翁	hei jiao xin tian weng	1
+黑脸鹟莺	hei lian weng ying	1
+黑腹沙鸡	hei fu sha ji	1
+黑腹燕鸥	hei fu yan ou	1
+黑轮	hei lun	1
+黑长尾雉	hei chang wei zhi	1
+黑顶奇鹛	hei ding qi mei	1
+黑顶蛙口鸱	hei ding wa kou chi	1
+黑顶麻雀	hei ding ma que	1
+黑领噪鹛	hei ling zao mei	1
+黑颈䴙䴘	hei jing pi ti	1
+黑颈长尾雉	hei jing chang wei zhi	1
+黑颈鸫	hei jing dong	1
+黑颈鸬鹚	hei jing lu ci	1
+黑颏穗鹛	hei ke sui mei	1
+黑额山噪鹛	hei e shan zao mei	1
+黑魖魖	hei xu xu	1
+黑鳗	hei man	1
+黑鳽	hei yan	1
+黑龌	hei wo	1
+黔西南布依族苗族自治州	qian xi nan bu yi zu miao zu zi zhi zhou	1
+默字	mo zi	1
+黛绮莉	dai qi li	1
+黝暗	you an	1
+黥面	qing mian	1
+鼓打贝斯	gu da bei si	1
+鼓盆	gu pen	1
+鼓箧	gu qie	1
+鼠蚤型斑疹伤寒	shu zao xing ban zhen shang han	1
+鼬属	you shu	1
+鼬科	you ke	1
+鼻垢	bi gou	1
+鼻箫	bi xiao	1
+鼾鼾	han han	1
+齐一	qi yi	1
+齐书	qi shu	1
+齐性	qi xing	1
+齐根	qi gen	1
+齐格菲防线	qi ge fei fang xian	1
+齐武成	qi wu cheng	1
+齿列矫正	chi lie jiao zheng	1
+齿龋	chi qu	1
+龈病	yin bing	1
+龈音	yin yin	1
+龈颚音	yin e yin	1
+龋洞	qu dong	1
+龌浊	wo zhuo	1
+龙利	long li	1
+龙利叶	long li ye	1
+龙妹	long mei	1
+龙崎	long qi	1
+龙巾	long jin	1
+龙蒿	long hao	1
+龙豆	long dou	1
+龙趸	long dun	1
+龙韬	long tao	1
+龙骨瓣	long gu ban	1
+龟友	gui you	1
+龟甲宝螺	gui jia bao luo	1
+龟船	gui chuan	1
+𥆧息	shun xi	1
+𥻗粥	cha zhou	1
+𪢌哰	lan lao	1
+𪢠吨	lan dun	1
+𪻐瑢	cong rong	1
+𫐖𮝺	jiao ge	1
+𫐘轲	kan ke	1
+𫗦子	bu zi	1
+𫫇嗪	e qin	1
+𬂩提	jia ti	1
+𱉵𬸩	lai ao	1
