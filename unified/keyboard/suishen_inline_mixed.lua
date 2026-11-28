@@ -1,0 +1,174 @@
+-- SPDX-License-Identifier: GPL-3.0-or-later
+local M = {}
+
+-- Closed vocabulary: treating every English dictionary match as a boundary would
+-- break ordinary Pinyin syllables. Short acronyms need capitals or delimiters.
+local acronyms = {
+    ai = "AI", api = "API", apk = "APK", app = "App", asr = "ASR", ci = "CI",
+    cpu = "CPU", csv = "CSV", dns = "DNS", gps = "GPS", gpu = "GPU",
+    html = "HTML", http = "HTTP", https = "HTTPS", id = "ID", ip = "IP",
+    json = "JSON", llm = "LLM", ocr = "OCR", pdf = "PDF", pr = "PR",
+    rag = "RAG", ram = "RAM", sdk = "SDK", sql = "SQL", ssh = "SSH", ssl = "SSL",
+    tts = "TTS", ui = "UI", url = "URL", usb = "USB", utf = "UTF", vpn = "VPN",
+    yaml = "YAML",
+}
+local words = {
+    "android", "backup", "bash", "bug", "build", "cache", "chrome", "commit",
+    "debug", "docker", "drive", "excel", "fastboot", "git", "github", "gitlab",
+    "gradle", "kotlin", "linux", "log", "markdown", "npm", "python", "redis",
+    "release", "server", "token", "windows", "word",
+}
+local by_initial = {}
+
+local function register(word, casing)
+    local key = word:sub(1, 1)
+    by_initial[key] = by_initial[key] or {}
+    local group = by_initial[key]
+    group[#group + 1] = { code = word, casing = casing }
+end
+
+for word, casing in pairs(acronyms) do register(word, casing) end
+for _, word in ipairs(words) do register(word) end
+for _, group in pairs(by_initial) do
+    table.sort(group, function(a, b)
+        return #a.code > #b.code or (#a.code == #b.code and a.code < b.code)
+    end)
+end
+
+function M.init(env)
+    env.translator = Component.ScriptTranslator(env.engine, "suishen_mixed_span", "script_translator")
+end
+
+local function find_terms(raw)
+    local terms, lower = {}, raw:lower()
+    for first = 1, #raw do
+        local group = by_initial[lower:sub(first, first)]
+        if group then
+            for _, term in ipairs(group) do
+                local last = first + #term.code - 1
+                if lower:sub(first, last) == term.code then
+                    local typed = raw:sub(first, last)
+                    -- A Pinyin syllable can start with an apostrophe before a vowel.
+                    -- Only a pair of explicit apostrophes marks a Latin boundary.
+                    local delimited = first > 1 and last < #raw
+                        and raw:sub(first - 1, first - 1) == "'" and raw:sub(last + 1, last + 1) == "'"
+                    if #typed >= 3 or typed == term.casing or delimited then
+                        terms[#terms + 1] = {
+                            first = first, last = last, text = term.casing or typed, delimited = delimited,
+                        }
+                    end
+                end
+            end
+        end
+    end
+    return terms
+end
+
+local function read_chinese(translator, code)
+    local segment = Segment(0, #code)
+    segment.tags = Set({"abc"})
+    local translation = translator:query(code, segment)
+    if not translation then return end
+    local spelling = code:gsub("'", "")
+    for cand in translation:iter() do
+        if cand._end < #code then break end
+        -- A complete span must account for the literal syllables. Do not grab a
+        -- prefix, a corrected spelling, or a sentence guessed from initials.
+        if cand._end == #code and cand.comment:gsub("[' ]", "") == spelling
+            and cand.text ~= "" and not cand.text:find("[%z\1-\127]") then
+            return cand.text
+        end
+    end
+end
+
+local function build_candidate(raw, translator)
+    local terms = find_terms(raw)
+    if #terms == 0 or #terms > 12 then return end
+    local readings = {}
+    local function span(first, last)
+        local code = raw:sub(first, last):gsub("^'+", ""):gsub("'+$", "")
+        if code == "" then return "" end
+        if readings[code] == nil then
+            readings[code] = not code:find("[A-Z]") and read_chinese(translator, code) or false
+        end
+        return readings[code] or nil
+    end
+
+    local function match(first, index, remaining, has_chinese)
+        for i = index, #terms do
+            local term = terms[i]
+            if term.first >= first then
+                local left = span(first, term.first - 1)
+                if left then
+                    local chinese = has_chinese or left ~= ""
+                    local right, right_delimited
+                    if remaining > 1 then
+                        right, right_delimited = match(term.last + 1, i + 1, remaining - 1, chinese)
+                    end
+                    if not right then
+                        right = span(term.last + 1, #raw)
+                        if right == "" and not chinese then right = nil end
+                    end
+                    if right then
+                        return (left ~= "" and left .. " " or "") .. term.text ..
+                            (right ~= "" and " " .. right or ""), term.delimited or right_delimited
+                    end
+                end
+            end
+        end
+    end
+
+    local text, delimited = match(1, 1, 3, false)
+    if text then
+        -- A fully spelled Chinese reading has priority over an ambiguous
+        -- lowercase match, for example a-pi inside a longer Chinese sentence.
+        local chinese_first = not delimited and span(1, #raw) ~= nil
+        if chinese_first then
+            local prefix, suffix = text:match("^([^ ]+) .+ ([^ ]+)$")
+            -- Avoid suggesting a term made out of a common syllable and the
+            -- first letter of its neighbour, such as bu-gao → bug-ao.
+            if not prefix or utf8.len(prefix) < 2 or utf8.len(suffix) < 2 or
+                prefix:match("[a-zA-Z]") or suffix:match("[a-zA-Z]") then return end
+        end
+        return text, chinese_first
+    end
+end
+
+function M.func(input, env)
+    local ctx = env.engine.context
+    local raw = ctx.input
+    local segment = ctx.composition:back()
+    local candidate, preserve_first
+    if env.translator and segment and segment.start == 0 and segment._end == #raw
+        and segment:has_tag("abc") and ctx.caret_pos == #raw
+        and #raw >= 5 and #raw <= 64 and raw:match("^[A-Za-z][A-Za-z']+$") then
+        local text, chinese_first = build_candidate(raw, env.translator)
+        if text then
+            preserve_first = chinese_first
+            candidate = Candidate("suishen_inline_mixed", 0, #raw, text, "")
+            candidate.preedit = raw
+        end
+    end
+    local first = true
+    for cand in input:iter() do
+        if first and candidate then
+            local kind = cand:get_genuine().type
+            local keep = cand._end == #raw and (
+                preserve_first or kind == "table" or kind == "user_table" or
+                kind == "user_phrase" or kind == "user_entry")
+            if not keep then
+                yield(candidate)
+                candidate = nil
+            end
+        end
+        yield(cand)
+        if first and candidate then
+            yield(candidate)
+            candidate = nil
+        end
+        first = false
+    end
+    if candidate then yield(candidate) end
+end
+
+return M

@@ -121,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10028"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.28"'),
+        ("versionCode = 20261101", "versionCode = 10029"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.29"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -610,7 +610,8 @@ def apply_overlay(source, output):
     shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
     shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
     (app / "assets").mkdir(exist_ok=True)
-    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "ime-holdout-v2.tsv", "voice-v1.tsv"):
+    for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "ime-holdout-v2.tsv",
+                   "ime-inline-mixed.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
     shutil.copytree(HERE / "res-selftest/voice-audio-v1", app / "assets/voice-audio-v1", dirs_exist_ok=True)
     voice = BRIDGE / "voice"
@@ -1643,7 +1644,8 @@ def write_input_overlays(profile, english, expanded_profile):
     for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
-    for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua"):
+    for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua",
+                     "suishen_inline_mixed.lua"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
 
     chinese_patch = profile / "rime_ice.custom.yaml"
@@ -1671,6 +1673,7 @@ def write_input_overlays(profile, english, expanded_profile):
   "engine/translators/@before 0": table_translator@suishen_mixed
   "engine/translators/@next": table_translator@suishen_phrases
   "engine/filters/+":
+    - lua_filter@*suishen_inline_mixed
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
     - uniquifier
@@ -1681,6 +1684,17 @@ def write_input_overlays(profile, english, expanded_profile):
     enable_completion: false
     enable_sentence: false
     initial_quality: 5
+  suishen_mixed_span:
+    dictionary: rime_ice
+    packs:
+      - suishen_collocations
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    strict_spelling: true
+    contextual_suggestions: false
+    spelling_hints: 64
+    always_show_comments: true
   suishen_phrases:
     dictionary: ""
     user_dict: suishen_phrases

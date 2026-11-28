@@ -132,7 +132,8 @@ class DiagnosticsActivity : LocalizedActivity() {
             }
             val report = previous.getOrNull()
             val misses = report?.let {
-                listOfNotNull(it.optJSONObject("holdout_v2"), it.optJSONObject("holdout"), it)
+                listOfNotNull(it.optJSONObject("holdout_v2"), it.optJSONObject("holdout"),
+                    it.optJSONObject("inline_mixed"), it)
                     .flatMap { suite ->
                         val rows = suite.optJSONArray("failures") ?: JSONArray()
                         (0 until rows.length()).mapNotNull { index ->
@@ -403,6 +404,7 @@ class ImeSelfTestActivity : LocalizedActivity() {
                 val suites = listOf(
                     t("新版独立样本", "New holdout samples") to output.report.getJSONObject("holdout_v2"),
                     t("原版独立样本", "Original holdout samples") to output.report.getJSONObject("holdout"),
+                    t("整句中英混输", "Mixed-language sentences") to output.report.getJSONObject("inline_mixed"),
                     t("固定回归样本", "Fixed regression samples") to output.report,
                 )
                 val missedSuites = suites.filter { (_, suite) -> suite.getJSONArray("failures").length() > 0 }
@@ -476,7 +478,11 @@ private fun replaySummary(context: android.content.Context, report: JSONObject):
         t("旧版引擎回放 P90 ${report.getDouble("p90_ms").roundToInt()} ms", "Previous engine replay P90 ${report.getDouble("p90_ms").roundToInt()} ms")
     }
     return buildString {
-        for ((key, title) in listOf("holdout_v2" to t("新版独立样本", "New holdout"), "holdout" to t("原版独立样本", "Original holdout"))) {
+        for ((key, title) in listOf(
+            "holdout_v2" to t("新版独立样本", "New holdout"),
+            "holdout" to t("原版独立样本", "Original holdout"),
+            "inline_mixed" to t("整句中英混输", "Mixed-language sentences"),
+        )) {
             val suite = report.optJSONObject(key) ?: continue
             val accuracy = (suite.getDouble("first_candidate_hit") * 100).roundToInt()
             val cases = suite.getInt("cases")

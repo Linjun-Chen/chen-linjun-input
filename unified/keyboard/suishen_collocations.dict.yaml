@@ -51,3 +51,39 @@ columns:
 分区校验	fen qu jiao yan	5500
 数据校验	shu ju jiao yan	9500
 校验失败	jiao yan shi bai	7500
+
+# Technical terms with full transcriptions for standalone lookup and sentences.
+限流策略	xian liu ce lve	2600
+令牌桶	ling pai tong	1800
+滑动窗口限流	hua dong chuang kou xian liu	1100
+请求限速	qing qiu xian su	1600
+接口签名	jie kou qian ming	2200
+接口限流	jie kou xian liu	2800
+向量检索	xiang liang jian suo	3200
+语义检索	yu yi jian suo	2700
+混合检索	hun he jian suo	2200
+稀疏检索	xi shu jian suo	1800
+文档切片	wen dang qie pian	2000
+向量索引	xiang liang suo yin	2600
+向量召回	xiang liang zhao hui	2200
+查询改写	cha xun gai xie	1900
+检索重排	jian suo chong pai	2200
+内容重排	nei rong chong pai	1800
+索引预热	suo yin yu re	1800
+缓存击穿	huan cun ji chuan	2400
+
+# Preserve the sequential reading of zai in common action phrases.
+再连	zai lian	1800
+再试一次	zai shi yi ci	3100
+再试一遍	zai shi yi bian	2800
+再讨论	zai tao lun	1400
+再上线	zai shang xian	1700
+再测	zai ce	2200
+再测一轮	zai ce yi lun	2200
+确认再	que ren zai	1800
+再发布	zai fa bu	2400
+后再发	hou zai fa	3700
+后再发布	hou zai fa bu	5500
+存成	cun cheng	2300
+另存成	ling cun cheng	2200
+转成	zhuan cheng	2900

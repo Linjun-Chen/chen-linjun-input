@@ -8,6 +8,8 @@
 
 beta.28 源码已加入公共扩词和单条补词入口。成语、俗语、通用短语、人名地名和专业术语随 APK 部署。 [扩展词库来源](unified/dictionaries/SOURCES.md) · [添加短语与自检](unified/README.md#管理已经学会的词)
 
+beta.29 隔离测试版支持用全拼输入整句中英混输。在「试打」输入 `jidelianjieusbtiaoshi`，可以直接选「记得连接 USB 调试」。两字母缩写建议直接输入大写，例如 `woxuyaotijiaoPR`。 [测试结果](unified/BETA-29.md)
+
 适用于 ARM64 手机和 Android 8 或更新版本。这版以 12 GB 内存设备为测试基准。下载时请登录有仓库访问权限的 GitHub 账号。手机也可以接 USB，从电脑复制 APK 和所需 ZIP 到「下载」。
 
 ## 两步开始打字

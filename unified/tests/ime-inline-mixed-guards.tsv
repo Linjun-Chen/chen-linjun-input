@@ -1,0 +1,30 @@
+# category	input	expected
+# A dash tells the host comparison to check the previous version's first candidate.
+chinese	dapigu	-
+chinese	yidaoxibao'ai	-
+chinese	woqunapijiu	-
+chinese	woqunapingjiu	-
+chinese	wozailianxi	-
+chinese	tazhengzaitaolunzhegewenti	-
+chinese	tamenzhengzaiceshixinbanben	-
+chinese	wozaishangxianlianxiren	-
+chinese	woshangzhoupiliangxiadan	-
+chinese	bupeng	-
+chinese	zuotianwozaixingqiliudada	-
+chinese	wanwangxiangbudao	-
+chinese	dingwanzaiqu	-
+chinese	huigui	-
+chinese	songhuiwenjian	-
+chinese	woyaoqidongshurufa	-
+chinese	jiepingtuxiang	-
+chinese	fabudingyueshuju	-
+chinese	huancunjizhonglv	-
+chinese	gegenfen	-
+chinese	buguan	-
+chinese	bugao	-
+chinese	wanle	-
+chinese	dakaipingban	-
+english	github	-
+english	markdown	-
+english	windows	-
+english	Docker	-

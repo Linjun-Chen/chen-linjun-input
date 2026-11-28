@@ -8,6 +8,8 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 The beta.28 source bundles additional idioms, proverbs, phrases, names, places and technical terms. Add your own phrases under **Sync → Dictionary and phrases → Custom phrases**. To prefill a phrase from a missed result, use **Advanced → Diagnostics and self-test**, run a test and tap **Add a phrase from missed cases**. Deploy the dictionary after saving. [Dictionary sources](unified/dictionaries/SOURCES.md)
 
+The isolated beta.29 preview supports mixed Chinese and English sentences in Full Pinyin. In **Practice**, type `jidelianjieusbtiaoshi` to select 记得连接 USB 调试. For two-letter acronyms, use capitals as in `woxuyaotijiaoPR`. [Test results in Chinese](unified/BETA-29.md)
+
 Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with 12 GB of RAM. Sign in to GitHub with repository access to download. You can also download on a computer and copy the APK and ZIP files you need to your phone’s Downloads folder over USB.
 
 ## Start typing in two steps

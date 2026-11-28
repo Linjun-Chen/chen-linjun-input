@@ -16,7 +16,7 @@ function M.func(input, env)
                 local phrase = genuine:to_phrase()
                 local count = phrase and phrase.entry.commit_count or 0
                 if not private then origin = "user:" .. math.max(0, count) end
-            elseif kind == "sentence" then
+            elseif kind == "sentence" or kind == "suishen_inline_mixed" then
                 origin = "sentence"
             elseif kind == "user_entry" then
                 origin = "phrase"

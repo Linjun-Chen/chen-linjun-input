@@ -31,7 +31,9 @@ internal object ImeSelfTest {
     private const val FIXED_CASES = 30
     private const val HOLDOUT_CASES = 20
     private const val HOLDOUT_V2_CASES = 40
-    const val TOTAL_CASES = FIXED_CASES + HOLDOUT_CASES + HOLDOUT_V2_CASES
+    private const val INLINE_MIXED_CASES = 13
+    private const val ORIGINAL_CASES = FIXED_CASES + HOLDOUT_CASES + HOLDOUT_V2_CASES
+    const val TOTAL_CASES = ORIGINAL_CASES + INLINE_MIXED_CASES
     private val mutex = Mutex()
 
     data class Result(val name: String, val report: JSONObject)
@@ -186,8 +188,12 @@ internal object ImeSelfTest {
             val holdoutV2 = measureCorpus(assets, "ime-holdout-v2.tsv", HOLDOUT_V2_CASES, "zh-holdout-v2") { completed ->
                 show(Progress(Phase.REPLAY, FIXED_CASES + HOLDOUT_CASES + completed, TOTAL_CASES.toLong()))
             }
-            return baseline.put("v", 5).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA).put("primary_suite", "holdout_v2")
+            val mixed = measureCorpus(assets, "ime-inline-mixed.tsv", INLINE_MIXED_CASES, "inline-mixed") { completed ->
+                show(Progress(Phase.REPLAY, ORIGINAL_CASES + completed, TOTAL_CASES.toLong()))
+            }
+            return baseline.put("v", 6).put("build", BuildConfig.VERSION_NAME).put("schema", SCHEMA).put("primary_suite", "holdout_v2")
                 .put("profile_sha256", bundle).put("rank_limit", LIMIT).put("holdout", holdout).put("holdout_v2", holdoutV2)
+                .put("inline_mixed", mixed)
         } finally {
             Rime.unregisterRimeMessageHandler(handler)
             Rime.exitRime()
@@ -207,7 +213,7 @@ internal object ImeSelfTest {
                 .filter { it.isNotBlank() && !it.startsWith('#') }.map { it.split('\t') }.toList()
             if (cases.size != size || cases.any { fields ->
                     fields.size != 3 || fields[1].isEmpty() || fields[2].isEmpty() ||
-                        !fields[1].all { it in 'a'..'z' || it == '\'' }
+                        !fields[1].all { it in 'a'..'z' || it in 'A'..'Z' || it == '\'' }
                 } || cases.map { it[1] }.distinct().size != size
             ) throw ReplayFailure("自检语料格式有误。请检查安装包版本。")
 
