@@ -1,30 +1,37 @@
 # 随身输入
 
-面向 Android 的拼音键盘，带英文联想、离线听写和电脑词频交换。中文、英文和语音都装在同一个 APK 里。
+简体中文 · [English](README.en.md)
 
-**[下载随身输入 1.0.0-beta.7](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.7)** · 在发布页展开 **Assets**，下载 `suishen-input-arm64.apk`。
+随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-适用于 Android 8 或更新版本的 64 位 ARM 手机。首次安装建议预留约 3 GB 空间。
+**[下载 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 发布页与全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-## 第一次使用
+适用于 ARM64 手机和 Android 8 或更新版本。这版以 12 GB 内存设备为测试基准。下载时请登录有仓库访问权限的 GitHub 账号。手机也可以接 USB，从电脑复制 APK 和所需 ZIP 到「下载」。
 
-1. 把 APK 下载到手机，或用 USB 复制到手机的「下载」。点开并按系统提示安装。
-2. 打开「随身输入」，点「启用随身输入」。在系统设置开启后返回，再从键盘列表选择「随身输入」。
-3. 等词库准备好，点首页试打框。打 `nihao`，点候选「你好」。
+## 两步开始打字
 
-已经装过本项目同签名版本时，打开新 APK 点「更新」即可保留学习词频和设置。
+1. 用手机文件管理打开 `suishen-input-arm64.apk`，按系统提示安装。
+2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
 
-## 常用操作
+## 按需下载增强包
 
-| 想做什么 | 在哪里点 |
-| --- | --- |
-| 打数字和标点 | 点「123」。要找更多标点、数学符号和单位，再点「符号」 |
-| 查更多候选 | 输入拼音后，点候选栏右侧「更多」 |
-| 切换中英文、打开英文联想 | 键盘上的「中/英」或「工具 → 英文联想」 |
-| 离线语音输入 | 点键盘上的麦克风。说完核对文字，点「插入并返回」 |
-| 修正常听错的人名或术语 | 打开随身输入，点「语音 → 常用术语 → 添加术语」 |
-| 和电脑交换选词记录 | 打开随身输入，点「词频」。首次选好 USB 文件夹，以后点「再次交换」 |
+在 App 的**键盘 → 离线增强包 → 下载与管理**打开增强包页。点**导入 ZIP**，选中下载的文件。直接导入 ZIP 即可，每次选一个。
 
-键盘配色跟随手机系统。[完整使用说明](unified/README.md)包含 HyperOS 安装路径、USB 词频交换和 Drive 设置。
+| 想加什么 | 下载 | 导入后的操作 |
+| --- | --- | --- |
+| 普通话与英语离线听写 | [语音包 · 156 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-speech-v1.zip) | 在「语音」允许麦克风，按住键盘空格说话 |
+| 一句话里混说中文和英文 | [混说增强 · 131 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-mixed-speech-v1.zip) | 在「语音 → 识别 → 识别语言」选「中英混说增强」。这个包可以单独使用 |
+| 全拼和小鹤的长句排序 | [万象组句 · 360 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-grammar-v1.zip) | 点包下的「语法模型」，启用万象组句并点「保存并部署」 |
+| 简体中文和英文互译 | [离线翻译 · 75 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-translate-v1.zip) | 点包下的「打开离线翻译」。需要 Android 9 或更新版本 |
 
-[从源码构建与测试](unified/BUILD.md) · [第三方组件与许可](unified/THIRD_PARTY.md)
+导入全部增强包建议预留约 3 GB 空间。小米或 Redmi 文件选择器里找不到 USB 复制的 ZIP 时，打开侧边栏，点手机名称，再进 `Download`。
+
+## 常用设置和升级
+
+- **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。打字语言用键盘上的「中/英」切换。
+- **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
+- **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
+- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-arm64.apk`，Linux 用 `sha256sum suishen-input-arm64.apk`。核对 ZIP 时换成相应文件名。 [SHA-256 清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **和电脑同步学习词频**　Windows 可通过 USB 自动交换。其他桌面平台可用 Rime 快照手动交换。 [Windows 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/desktop/WINDOWS.md) · [手动交换与 Drive 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md#用-usb-和电脑交换词频)
+
+[完整使用说明](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md) · [源码构建](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [组件与许可](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
