@@ -1,5 +1,7 @@
 # Windows USB 词频同步
 
+[English](WINDOWS.en.md) · [手机安装指引](../README.md)
+
 随身输入可以独立在手机上使用。接上这台 Windows 电脑时，手机和小狼毫会交换雾凇中文、独立英文的选词记录。手机无需登录 Google。电脑端沿用小狼毫的同步目录。如果目录在 Google Drive 上，电脑需要先挂载该目录。
 
 ## 首次连接

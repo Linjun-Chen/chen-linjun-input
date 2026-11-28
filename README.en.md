@@ -1,0 +1,37 @@
+# Suishen Input
+
+[简体中文](README.md) · English
+
+Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
+
+**[Download the Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 release and all downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+
+Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with 12 GB of RAM. Sign in to GitHub with repository access to download. You can also download on a computer and copy the APK and ZIP files you need to your phone’s Downloads folder over USB.
+
+## Start typing in two steps
+
+1. Open `suishen-input-arm64.apk` from your phone’s file manager and follow Android’s installation prompts.
+2. Open Suishen Input and tap **Enable Suishen Input**. Switch it on in Android settings, return to the app, and select Suishen Input from the keyboard list. Once the dictionary is ready, type `nihao` in **Practice** and select 你好.
+
+## Add offline packs
+
+In the app, open **Keyboard → Offline packs → Downloads and installed packs**. Tap **Import ZIP** and select the downloaded file. Keep the file zipped and import one pack at a time.
+
+| Add | Download | After importing |
+| --- | --- | --- |
+| Offline Mandarin and English dictation | [Dictation · 156 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-speech-v1.zip) | Allow microphone access in Voice, then hold the keyboard’s spacebar to speak |
+| Dictation that mixes Mandarin and English in a sentence | [Enhanced dictation · 131 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-mixed-speech-v1.zip) | Choose **Enhanced Chinese and English** under **Voice → Recognition → Speech language**. This pack can be used on its own |
+| Ranking for longer Full Pinyin and Xiaohe sentences | [Wanxiang sentence model · 360 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-grammar-v1.zip) | Open **Sentence model** beneath the pack, turn on Wanxiang, then tap **Save and deploy** |
+| Simplified Chinese–English translation | [Offline translation · 75 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-translate-v1.zip) | Tap **Open offline translation** beneath the pack. Requires Android 9 or newer |
+
+Allow about 3 GB of storage to import all packs. If a ZIP copied by USB is missing from the Xiaomi or Redmi file picker’s Downloads list, open its sidebar, select the phone’s name, and open `Download`.
+
+## Settings and updates
+
+- **Language and dark mode**　Under **Advanced → App language and privacy → App language**, choose English, 简体中文, or Device language. The app follows the phone’s light or dark mode. Use the keyboard’s **中/英** key to switch typing language.
+- **Switch back to your usual keyboard**　Tap **Switch keyboard** in the app or open Android’s keyboard picker.
+- **Update an existing installation**　Open the new APK and tap **Update** if its package name and signature match. Back up learned words, phrases and terms under **Sync** before updating. If Android reports a signature conflict, verify the source and signature before migrating. beta.27 is a debug-signed beta built from public dictionary sources.
+- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-arm64.apk`. On Linux, use `sha256sum suishen-input-arm64.apk`. Replace the filename to verify a ZIP. [SHA-256 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **Sync learned words with a computer**　Windows supports automatic USB exchange. Rime snapshots can also be exchanged manually on other desktop systems. [Windows setup](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/desktop/WINDOWS.en.md) · [Manual exchange and Drive setup in Chinese](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md#用-usb-和电脑交换词频)
+
+[Build from source](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [Components and licenses](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)

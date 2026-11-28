@@ -27,6 +27,7 @@ import android.view.inputmethod.EditorInfo
 import android.view.inputmethod.InputMethodManager
 import android.widget.Button
 import android.widget.EditText
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ScrollView
 import android.widget.TextView
@@ -62,7 +63,8 @@ import org.json.JSONObject
 class UnifiedSettingsActivity : LocalizedActivity() {
     private enum class Page(val chinese: String, val english: String) {
         KEYBOARD("键盘", "Keyboard"), VOICE("语音", "Voice"), SYNC("词频", "Sync"),
-        APPEARANCE("外观", "Theme"), ADVANCED("高级", "Advanced")
+        APPEARANCE("外观", "Theme"), ADVANCED("高级", "Advanced"),
+        PACKS("离线增强包", "Offline packs")
     }
     private enum class Group(val page: Page, val chinese: String, val english: String) {
         TYPING(Page.KEYBOARD, "输入与候选", "Typing and candidates"),
@@ -78,7 +80,6 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         USB(Page.SYNC, "USB 词频交换", "Sync learned words over USB"),
         DICTIONARY(Page.SYNC, "词典与短语", "Dictionary and phrases"),
         LANGUAGE(Page.ADVANCED, "界面语言与隐私", "App language and privacy"),
-        ENHANCEMENTS(Page.ADVANCED, "离线增强包", "Offline enhancement packs"),
         MAINTENANCE(Page.ADVANCED, "维护与诊断", "Maintenance and diagnostics"),
         VERSION(Page.ADVANCED, "版本与更新", "Version and updates"),
     }
@@ -90,17 +91,20 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     private lateinit var body: LinearLayout
     private val groups = mutableMapOf<Group, LinearLayout>()
     private var page = Page.KEYBOARD
+    private var packsBackPage = Page.KEYBOARD
     private var busy = false
     private var feedback = ""
     private var keyboardState: TextView? = null
+    private var keyboardDetails: TextView? = null
     private var setupButton: Button? = null
+    private var practiceCard: LinearLayout? = null
     private var testDraft = ""
     private var practiceHint: TextView? = null
     private var practicePrompt = ""
     private var preparation = Preparation.LOADING
     private var pickerPending = false
     private var searching = false
-    private lateinit var leaveSearch: OnBackPressedCallback
+    private lateinit var backInSettings: OnBackPressedCallback
     private var deploymentBusy = false
     private var deploymentStarted = 0L
     private var deploymentStatus: TextView? = null
@@ -210,9 +214,10 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         testDraft = savedInstanceState?.getString("draft").orEmpty()
         page = savedInstanceState?.getString("page")?.let { Page.valueOf(it) }
             ?: if (intent.getBooleanExtra("voice", false)) Page.VOICE else Page.KEYBOARD
+        packsBackPage = savedInstanceState?.getString("packs_back")?.let { Page.valueOf(it) } ?: Page.KEYBOARD
         onBackPressedDispatcher.addCallback(this, enabled = false) {
-            closeSearch()
-        }.also { leaveSearch = it }
+            if (searching) closeSearch() else open(packsBackPage)
+        }.also { backInSettings = it }
         render()
         openRequestedSettings()
         prepareKeyboard()
@@ -233,7 +238,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             clipboardSettings()
         } else if (intent.getBooleanExtra(ENHANCEMENT_SETTINGS, false)) {
             intent.removeExtra(ENHANCEMENT_SETTINGS)
-            open(Page.ADVANCED, Group.ENHANCEMENTS)
+            open(Page.PACKS)
         }
     }
 
@@ -268,6 +273,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     override fun onSaveInstanceState(outState: Bundle) {
         rememberDraft()
         outState.putString("page", page.name)
+        outState.putString("packs_back", packsBackPage.name)
         outState.putString("draft", testDraft)
         super.onSaveInstanceState(outState)
     }
@@ -324,6 +330,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         pickerPending = false
         hideKeyboard()
         searching = false
+        if (target == Page.PACKS && page != Page.PACKS) packsBackPage = page
         page = target
         feedback = ""
         render(keepPosition = false)
@@ -351,7 +358,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     private fun render(keepPosition: Boolean = true) {
         val position = if (keepPosition && ::body.isInitialized) settingsScroll()?.scrollY ?: 0 else 0
-        leaveSearch.isEnabled = searching
+        backInSettings.isEnabled = searching || page == Page.PACKS
         groups.clear()
         style = UiStyle(this)
         val navigation = if (searching) null else style.column()
@@ -359,7 +366,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         body.isFocusableInTouchMode = true
         body.requestFocus()
         keyboardState = null
+        keyboardDetails = null
         setupButton = null
+        practiceCard = null
         practiceHint = null
         deploymentStatus = null
         deploymentProgress = null
@@ -370,19 +379,38 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             return
         }
         val header = LinearLayout(this).apply { gravity = android.view.Gravity.CENTER_VERTICAL }
-        header.addView(style.label(getString(R.string.trime_app_name), 27, style.ink, true),
-            LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
-        header.addView(style.button(t("搜索设置", "Search settings"), false) {
+        if (page == Page.PACKS) {
+            header.addView(style.button(t("‹ 返回", "‹ Back"), false) { open(packsBackPage) })
+            header.addView(style.label(t(page.chinese, page.english), 23, style.ink, true).apply {
+                ViewCompat.setAccessibilityHeading(this, true)
+            }, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply { marginStart = style.dp(12) })
+            style.add(navigation, header, 0)
+            packsPage()
+            if (position > 0) settingsScroll()?.let { scroll -> scroll.post { scroll.scrollTo(0, position) } }
+            return
+        }
+        header.addView(ImageView(this).apply {
+            setImageResource(R.drawable.unified_app_icon)
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+        }, LinearLayout.LayoutParams(style.dp(34), style.dp(34)).apply { marginEnd = style.dp(8) })
+        val appTitle = style.column()
+        appTitle.addView(style.label(getString(R.string.unified_app_name), 27, style.ink, true))
+        if (packageName.endsWith(".qa")) {
+            appTitle.addView(style.label(t("测试版", "Test build"), 12, style.muted, true))
+        }
+        header.addView(appTitle, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        header.addView(style.button(t("搜索", "Search"), false) {
             rememberDraft()
             searching = true
             render(keepPosition = false)
-        }, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT))
+        }.apply { contentDescription = t("搜索设置", "Search settings") },
+            LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT))
         style.add(navigation, header, 0)
 
         val tabs = LinearLayout(this)
         tabs.setPadding(style.dp(4), style.dp(4), style.dp(4), style.dp(4))
         tabs.background = style.fill(style.surface, 18)
-        Page.entries.forEachIndexed { index, item ->
+        Page.entries.filterNot { it == Page.PACKS }.forEachIndexed { index, item ->
             val button = style.button(t(item.chinese, item.english), item == page) { open(item) }
             button.isSelected = item == page
             button.maxLines = 1
@@ -400,13 +428,25 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             Page.SYNC -> syncPage()
             Page.APPEARANCE -> appearancePage()
             Page.ADVANCED -> advancedPage()
+            Page.PACKS -> Unit
         }
         if (position > 0) settingsScroll()?.let { scroll -> scroll.post { scroll.scrollTo(0, position) } }
     }
 
     private fun keyboardPage() {
-        val card = section(t("启用与试打", "Setup and practice"))
+        val setup = style.card(body, "")
+        keyboardState = style.label("", 24, style.ink, true).apply {
+            ViewCompat.setAccessibilityHeading(this, true)
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+            style.add(setup, this, 0)
+        }
+        keyboardDetails = description(setup, "")
+        setupButton = action(setup, "", true, ::enableKeyboard)
+        action(setup, t("重试准备词库", "Retry dictionary setup"), true) { prepareKeyboard() }.id = RETRY_BUTTON
+        action(setup, t("切换键盘", "Switch keyboard")) { enableKeyboard() }.id = SWITCH_BUTTON
 
+        val card = section(t("试打", "Practice"))
+        practiceCard = card
         val test = EditText(this).apply {
             id = TEST_FIELD
             setText(testDraft)
@@ -418,7 +458,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             privateImeOptions = ImeDiagnostics.MAIN_PRACTICE
             minHeight = style.dp(66)
             maxLines = 3
-            hint = t("在这里试打", "Type here to practice")
+            hint = t("在这里试打中文或英文", "Try typing in Chinese or English")
             val edge = style.dp(13)
             setPadding(edge, edge, edge, edge)
             background = style.fill(style.control, 13)
@@ -469,16 +509,11 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             test.requestFocus()
         }
         style.add(card, practiceActions, 6)
-        keyboardState = description(card, "")
-        setupButton = action(card, t("启用随身输入", "Enable Suishen Input"), true) { enableKeyboard() }
-        action(card, t("重试准备词库", "Retry dictionary setup")) { prepareKeyboard() }.id = RETRY_BUTTON
-        action(card, t("切换键盘", "Switch keyboard")) { enableKeyboard() }.id = SWITCH_BUTTON
         refreshKeyboardStatus()
-        if (VoiceOptions.modelDirectory(this, VoiceOptions.language(this)) == null) {
-            action(card, t("添加离线语音或长句增强", "Add dictation or sentence ranking")) {
-                open(Page.ADVANCED, Group.ENHANCEMENTS)
-            }
-        }
+
+        val packs = section(t("离线增强包", "Offline packs"))
+        description(packs, t("按需添加听写、长句排序或中英互译。", "Add dictation, sentence ranking or Chinese–English translation."))
+        action(packs, t("下载与管理", "Downloads and installed packs")) { open(Page.PACKS) }
         val typing = section(Group.TYPING)
         settingGrid(typing, typingSettings())
         toggle(typing, t("长按候选显示来源", "Hold candidates to show their source"), InputOptions.explain(this)) {
@@ -567,12 +602,12 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val general = section(Group.LANGUAGE)
         languageSetting(general)
         action(general, t("隐私", "Privacy")) { privacySettings() }
-        enhancementCard(section(Group.ENHANCEMENTS))
         val maintenance = section(Group.MAINTENANCE)
         action(maintenance, t("诊断与自检", "Diagnostics and self-test")) { startActivity(Intent(this, DiagnosticsActivity::class.java)) }
         deploymentCard(maintenance)
         action(maintenance, t("恢复默认输入设置", "Reset input settings")) { resetInputSettings() }
         val card = section(t("扩展工具", "Extra tools"))
+        action(card, t("离线增强包", "Offline packs")) { open(Page.PACKS) }
         if (Build.VERSION.SDK_INT >= 28) {
             action(card, t("离线翻译", "Offline translation")) { startActivity(Intent(this, TranslationActivity::class.java)) }
         }
@@ -589,33 +624,57 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         action(version, t("选择更新清单", "Choose an update manifest")) { selectVersionFile() }
         action(version, t("本版更新日志", "Release notes")) {
-            showNote(BuildConfig.VERSION_NAME, t("经常一句话里说中文和英文，可以导入中英混说增强包。用过语音后，键盘可提前加载模型，减少第一次听写的等待。诊断自检可以比较两套模型。",
-                "Import the enhanced dictation pack if you often mix Mandarin and English. After your first dictation, the keyboard can prepare the model ahead of time. Diagnostics can compare both models."))
+            showNote(BuildConfig.VERSION_NAME, t("启用键盘后可直接试打。离线增强包页可下载、导入和查看模型状态。GitHub 提供中英文安装指引。",
+                "Practice after enabling the keyboard. Open Offline packs to download, import and check models. GitHub has installation guides in Chinese and English."))
         }
         description(version, t("安卓会拦截直接覆盖旧版。保留备份，回退时使用同一签名、版本编号更高的回退包。", "To roll back and keep your data, use a rollback APK with the same signing key and a higher version code."))
     }
 
-    private fun enhancementCard(card: LinearLayout) {
-        description(card, t("词库准备好后即可打字。需要语音、长句排序或翻译时，选取对应 ZIP 导入。",
-            "You can type once the dictionary is ready. Choose the corresponding ZIP to add dictation, sentence ranking, or translation."))
+    private fun packsPage() {
+        val card = section(t("安装增强包", "Install an offline pack"))
+        description(card, t("在 GitHub 下载所需的 ZIP，再从「下载」导入。保留 ZIP 格式。", "Download the ZIP you need from GitHub, then import it from Downloads. Keep it zipped."))
+        action(card, t("导入 ZIP", "Import ZIP"), true, ::chooseEnhancement)
+        action(card, t("在 GitHub 下载", "Download from GitHub")) {
+            val version = BuildConfig.VERSION_NAME.removeSuffix("-qa")
+            openExternal("https://github.com/example.invalid/archived-input/releases/tag/v$version")
+        }
+        if (feedback.isNotBlank()) description(card, feedback).apply {
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+        }
         for (kind in Enhancements.Kind.entries) {
             if (!Enhancements.offered(this, kind) || kind == Enhancements.Kind.TRANSLATE && Build.VERSION.SDK_INT < 28) continue
-            val label = kind.label(this)
-            style.add(card, style.label(label, 15, style.ink, true), 10)
+            val pack = section(kind.label(this))
             val installed = Enhancements.installed(this, kind)
-            val status = when {
-                installed && kind == Enhancements.Kind.GRAMMAR -> t("已安装 · 在语法模型里查看启用状态", "Installed · See Sentence model for active status")
-                installed -> t("已安装", "Installed")
-                else -> kind.filename + " · " + android.text.format.Formatter.formatShortFileSize(this, Enhancements.bytes(this, kind)) +
-                    t(" 安装空间", " installed")
+            val purpose = when (kind) {
+                Enhancements.Kind.SPEECH -> t("听写普通话、英语和简单中英混说。", "Dictate in Mandarin, English or a simple mix of both.")
+                Enhancements.Kind.MIXED_SPEECH -> t("在一句话里交替说普通话和英语。", "Switch between Mandarin and English within a sentence.")
+                Enhancements.Kind.GRAMMAR -> t("调整全拼和小鹤双拼的长句候选顺序。", "Rank longer sentences in Full Pinyin and Xiaohe.")
+                Enhancements.Kind.TRANSLATE -> t("在本机翻译简体中文和英语。", "Translate between Simplified Chinese and English on your phone.")
             }
-            description(card, status)
-            if (installed && kind == Enhancements.Kind.GRAMMAR) {
-                action(card, t("语法模型", "Sentence model")) { grammarSettings() }
+            description(pack, purpose)
+            val status = when {
+                installed && kind == Enhancements.Kind.GRAMMAR && InputOptions.grammarDeployed() == true -> t("已安装 · 已启用", "Installed · On")
+                installed && kind == Enhancements.Kind.GRAMMAR -> t("已安装 · 未启用", "Installed · Off")
+                installed -> t("已安装", "Installed")
+                else -> {
+                    val size = android.text.format.Formatter.formatShortFileSize(this, Enhancements.bytes(this, kind))
+                    t("未安装 · 导入后占用 $size", "Available · $size after import")
+                }
+            }
+            style.add(pack, style.label(status, 14, if (installed) style.accent else style.muted, true), 8)
+            if (!installed) {
+                style.add(pack, style.label(kind.filename, 13, style.muted, false), 2)
+                continue
+            }
+            when (kind) {
+                Enhancements.Kind.SPEECH -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
+                Enhancements.Kind.MIXED_SPEECH -> action(pack, t("选择识别语言", "Choose speech language")) { open(Page.VOICE, Group.RECOGNITION) }
+                Enhancements.Kind.GRAMMAR -> action(pack, t("语法模型", "Sentence model")) { grammarSettings() }
+                Enhancements.Kind.TRANSLATE -> action(pack, t("打开离线翻译", "Open offline translation")) {
+                    startActivity(Intent(this, TranslationActivity::class.java))
+                }
             }
         }
-        action(card, t("导入增强 ZIP", "Import enhancement ZIP"), true, ::chooseEnhancement)
-        if (feedback.isNotBlank()) description(card, feedback)
     }
 
     private fun chooseEnhancement() {
@@ -636,13 +695,15 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 val kind = withContext(Dispatchers.IO) {
                     Enhancements.import(this@UnifiedSettingsActivity, uri) { progress.post { progress.progress = it } }
                 }
-                when {
-                    kind == Enhancements.Kind.GRAMMAR && !hadGrammar && InputOptions.grammarRequested(this@UnifiedSettingsActivity) -> {
-                        InputOptions.changed(this@UnifiedSettingsActivity)
-                        t("万象已安装。点「部署词库」启用长句排序。", "Wanxiang installed. Tap Deploy dictionary to turn on sentence ranking.")
+                when (kind) {
+                    Enhancements.Kind.GRAMMAR -> {
+                        if (!hadGrammar && InputOptions.grammarRequested(this@UnifiedSettingsActivity)) {
+                            InputOptions.changed(this@UnifiedSettingsActivity)
+                        }
+                        t("万象已安装。可在「语法模型」启用并部署长句排序。", "Wanxiang installed. Use Sentence model to enable and deploy sentence ranking.")
                     }
-                    kind == Enhancements.Kind.MIXED_SPEECH ->
-                        t("已安装。可在「语音 → 识别语言」选择中英混说增强。", "Installed. Choose Enhanced Chinese and English under Voice → Speech language.")
+                    Enhancements.Kind.MIXED_SPEECH ->
+                        t("已安装。可在「语音 → 识别 → 识别语言」选择中英混说增强。", "Installed. Choose Enhanced Chinese and English under Voice → Recognition → Speech language.")
                     else -> t("${kind.label(this@UnifiedSettingsActivity)}已安装。", "${kind.label(this@UnifiedSettingsActivity)} installed.")
                 }
             } catch (error: CancellationException) {
@@ -859,7 +920,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
     private fun grammarSettings() {
         if (!InputOptions.grammarAvailable(this)) {
-            open(Page.ADVANCED, Group.ENHANCEMENTS)
+            open(Page.PACKS)
             return
         }
         val enabled = InputOptions.grammarRequested(this)
@@ -1122,7 +1183,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             jump(Group.USB, "词频与同步", "Learned words and sync", "USB Drive 云盘 自动同步"),
             jump(Group.POSITION, "单手与悬浮键盘", "One-handed and floating keyboard", "左手 右手 浮动 移动 拖动 停靠 大屏 分体 平板 split"),
             jump(Group.FEEDBACK, "按键音与振动", "Key sound and vibration", "声音 音效 震动 触感 朗读 feedback speak"),
-            jump(Group.ENHANCEMENTS, "离线增强包", "Offline enhancement packs", "语音 模型 万象 ZIP 导入 翻译"),
+            Setting(t("离线增强包", "Offline packs"), t("高级", "Advanced"), "语音 模型 万象 ZIP 导入 翻译") { open(Page.PACKS) },
             Setting(t("最近学习", "Recently learned"), t("词频", "Sync"), "学习 词频 清除") { showLearned() },
             Setting(t("恢复默认输入设置", "Reset input settings"), t("高级", "Advanced"), "重置 默认设置") { resetInputSettings() },
             Setting(t("诊断与自检", "Diagnostics and self-test"), t("高级", "Advanced"), "性能 日志 测试 导出") {
@@ -1199,10 +1260,20 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         refreshDeployment()
         val label = keyboardState ?: return
         val setup = keyboardSetup()
-        label.text = when (setup) {
-            KeyboardSetup.ACTIVE -> t("正在使用随身输入。", "Suishen Input is active.")
-            KeyboardSetup.SELECT -> t("在系统键盘列表里选中随身输入。", "Choose Suishen Input from the keyboard list.")
-            KeyboardSetup.DISABLED -> t("在安卓设置中启用随身输入，然后返回。", "Enable Suishen Input in Android settings, then return here.")
+        val ready = setup == KeyboardSetup.ACTIVE && preparation == Preparation.READY
+        label.text = when {
+            setup == KeyboardSetup.DISABLED -> t("启用你的键盘", "Set up your keyboard")
+            setup == KeyboardSetup.SELECT -> t("选择默认键盘", "Choose your keyboard")
+            preparation == Preparation.LOADING -> t("正在准备词库", "Preparing the dictionary")
+            preparation == Preparation.FAILED -> t("词库准备中断", "Dictionary setup stopped")
+            else -> t("键盘已就绪", "Your keyboard is ready")
+        }
+        keyboardDetails?.text = when {
+            setup == KeyboardSetup.DISABLED -> t("在系统设置打开随身输入，返回后选中它。", "Enable Suishen Input in Android settings, then return to choose it.")
+            setup == KeyboardSetup.SELECT -> t("从安卓的键盘列表选中随身输入。", "Select Suishen Input from Android’s keyboard list.")
+            preparation == Preparation.LOADING -> t("首次打开需要准备离线词库。", "First launch prepares your offline dictionary.")
+            preparation == Preparation.FAILED -> t("请重试准备离线词库。", "Try preparing the offline dictionary again.")
+            else -> t("可在任意应用中输入中文和英文。", "You can type in Chinese or English in any app.")
         }
         setupButton?.visibility = if (setup == KeyboardSetup.ACTIVE) View.GONE else View.VISIBLE
         setupButton?.text = when (setup) {
@@ -1211,15 +1282,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             KeyboardSetup.DISABLED -> t("启用随身输入", "Enable Suishen Input")
         }
         findViewById<Button>(SWITCH_BUTTON)?.visibility = if (setup == KeyboardSetup.ACTIVE) View.VISIBLE else View.GONE
-        val test = findViewById<EditText>(TEST_FIELD) ?: return
-        test.isEnabled = setup == KeyboardSetup.ACTIVE && preparation == Preparation.READY
-        test.hint = when (preparation) {
-            Preparation.LOADING -> t("正在准备离线词库…", "Preparing the offline dictionary…")
-            Preparation.READY -> if (test.isEnabled) t("点这里试打中文或英文", "Try typing in Chinese or English") else t("选择随身输入后，可在这里试打", "Select Suishen Input to practice here")
-            Preparation.FAILED -> t("词库准备中断，请重试", "Dictionary setup stopped. Try again.")
+        practiceCard?.visibility = if (ready) View.VISIBLE else View.GONE
+        findViewById<EditText>(TEST_FIELD)?.isEnabled = ready
+        findViewById<Button>(RETRY_BUTTON)?.visibility = if (setup == KeyboardSetup.ACTIVE && preparation == Preparation.FAILED) {
+            View.VISIBLE
+        } else {
+            View.GONE
         }
-        val retry = findViewById<Button>(RETRY_BUTTON) ?: return
-        retry.visibility = if (preparation == Preparation.FAILED) View.VISIBLE else View.GONE
     }
 
     private fun enableKeyboard() {
@@ -1249,8 +1318,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             val name = if (language == VoiceEngine.X_ASR) "X-ASR" else "SenseVoice"
             description(card, t("$name · 可离线使用", "$name · Available offline"))
         } else {
-            description(card, t("下载语音增强 ZIP 后，可在这里直接导入。", "Download the dictation ZIP and import it here."))
-            action(card, t("导入离线语音包", "Import offline dictation pack"), true, ::chooseEnhancement)
+            action(card, t("获取离线语音包", "Get an offline dictation pack"), true) { open(Page.PACKS) }
         }
         if (!PrivacyControls.enabled && prefs.contains("last_response_ms")) {
             val timing = buildList {

@@ -1,42 +1,37 @@
 # 随身输入
 
-面向 Android 的 Rime 键盘。一个 APK 即可使用雾凇拼音、小鹤双拼、英文联想、编辑工具和电脑词频交换。离线听写、万象长句排序、中文英文互译按需导入。
+简体中文 · [English](README.en.md)
 
-从当前测试记录的「安装」段落下载 **随身输入-arm64.apk**。 [安装和更新](unified/BETA-21.md)
+随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-当前 ARM64 测试版以 12 GB 物理内存作为最低验证规格。安装需要 Android 8 或更新版本，离线翻译需要 Android 9，「换回原文」需要 Android 14 和输入框支持。导入全部增强包建议预留约 3 GB 空间。
+**[下载 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 发布页与全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-## 第一次使用
+适用于 ARM64 手机和 Android 8 或更新版本。这版以 12 GB 内存设备为测试基准。下载时请登录有仓库访问权限的 GitHub 账号。手机也可以接 USB，从电脑复制 APK 和所需 ZIP 到「下载」。
 
-1. 用手机文件管理打开下载的 APK，按系统提示安装。也可以用 USB 把这个 APK 复制到手机「下载」。
-2. 打开「随身输入」，点「启用随身输入」，按系统提示开启并选中它。词库准备好后，点首页试打框，输入 `nihao`。
+## 两步开始打字
 
-已经装过本项目同签名版本时，打开新 APK 点「更新」即可保留学习词频和设置。
+1. 用手机文件管理打开 `suishen-input-arm64.apk`，按系统提示安装。
+2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
 
-要用离线听写，在「语音」点「导入离线语音包」，选择 `suishen-speech-v1.zip`。经常在一句话里说中文和英文，可以加装 `suishen-mixed-speech-v1.zip`。万象长句排序和翻译在「高级 → 离线增强包」导入。没有 Google 账号时，可以把 APK 和需要的 ZIP 通过 USB 复制到手机的「下载」。 [各增强包和校验值](unified/BETA-21.md#安装)
+## 按需下载增强包
 
-## 常用操作
+在 App 的**键盘 → 离线增强包 → 下载与管理**打开增强包页。点**导入 ZIP**，选中下载的文件。直接导入 ZIP 即可，每次选一个。
 
-| 想做什么 | 在哪里点 |
-| --- | --- |
-| 打数字和标点 | 点「123」，一页就能找到数字、小数点、百分号和常用标点。低频符号在「更多」 |
-| 改已经输入的字 | 点键盘上方「编辑」。箭头移动光标，长按左右箭头按词移动。点「选字」后用箭头选一段，也可全选、剪切、粘贴和撤销 |
-| 粘贴或置顶常用文字 | 点键盘上方「剪贴板」。点「粘贴当前内容」，或从置顶和最近复制里选一条 |
-| 查更多候选 | 输入拼音后点候选栏右侧「更多」，用「上一页」和「下一页」切换 |
-| 切换中英文、打开英文联想 | 键盘上的「中/英」或「工具 → 输入模式 → 英文联想」 |
-| 说一句短语 | 按住空格，说完松手。「语音 → 长按空格」可改手势、触发时间和录音时长 |
-| 同一句里说普通话和英文 | 在「语音 → 识别 → 识别语言」选「中英自动」，或导入对应 ZIP 后选「中英混说增强」 |
-| 设置界面用中文或英文 | 「高级 → 界面语言与隐私」可选择跟随手机、简体中文或英语 |
-| 修正常听错的人名或术语 | 打开随身输入，点「语音 → 术语与上下文 → 添加术语」 |
-| 搜索或调整已经学会的词 | 点「词频 → 词典与短语 → 用户词典」，选中文或英文 |
-| 和电脑交换选词记录 | [Windows 双向自动同步](desktop/WINDOWS.md)，手机在「词频」授权一次 USB 文件夹 |
+| 想加什么 | 下载 | 导入后的操作 |
+| --- | --- | --- |
+| 普通话与英语离线听写 | [语音包 · 156 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-speech-v1.zip) | 在「语音」允许麦克风，按住键盘空格说话 |
+| 一句话里混说中文和英文 | [混说增强 · 131 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-mixed-speech-v1.zip) | 在「语音 → 识别 → 识别语言」选「中英混说增强」。这个包可以单独使用 |
+| 全拼和小鹤的长句排序 | [万象组句 · 360 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-grammar-v1.zip) | 点包下的「语法模型」，启用万象组句并点「保存并部署」 |
+| 简体中文和英文互译 | [离线翻译 · 75 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-translate-v1.zip) | 点包下的「打开离线翻译」。需要 Android 9 或更新版本 |
 
-键盘配色跟随手机系统。「搜索设置」支持直接跳到对应分组。 [完整使用说明](unified/README.md)
+导入全部增强包建议预留约 3 GB 空间。小米或 Redmi 文件选择器里找不到 USB 复制的 ZIP 时，打开侧边栏，点手机名称，再进 `Download`。
 
-在「高级 → 维护与诊断 → 诊断与自检」可看 20 条独立拼音样本的首选、前七候选和首键耗时，以及 30 条固定回归。装上语音包后，自检还会无声回放普通话、英语和中英混说录音。 [最新真机复测](unified/BETA-21.md) · [数字、剪贴板与语音模型对照](unified/BETA-18.md)
+## 常用设置和升级
 
-## Quick start in English
+- **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。打字语言用键盘上的「中/英」切换。
+- **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
+- **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
+- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-arm64.apk`，Linux 用 `sha256sum suishen-input-arm64.apk`。核对 ZIP 时换成相应文件名。 [SHA-256 清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **和电脑同步学习词频**　Windows 可通过 USB 自动交换。其他桌面平台可用 Rime 快照手动交换。 [Windows 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/desktop/WINDOWS.md) · [手动交换与 Drive 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md#用-usb-和电脑交换词频)
 
-Install the ARM64 APK, open Suishen Input, and follow the setup button to enable and select the keyboard. Tap **Edit** to move the cursor or select text. Tap **123** for digits and punctuation or **Clipboard** to paste and pin clips. For short dictation, import the speech ZIP from **Voice** and then hold the spacebar. In **Voice → Recognition → Speech language**, choose Mandarin, English, or Chinese and English (auto). Import the enhanced dictation ZIP to add **Enhanced Chinese and English**. Set **Advanced → App language** to **English** or **Device language**. [Installation and test results](unified/BETA-21.md)
-
-[从源码构建与测试](unified/BUILD.md) · [第三方组件与许可](unified/THIRD_PARTY.md)
+[完整使用说明](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md) · [源码构建](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [组件与许可](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)

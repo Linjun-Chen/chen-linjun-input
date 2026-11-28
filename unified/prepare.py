@@ -47,6 +47,10 @@ MIXED_SPEECH_FILES = {
     },
 }
 GRAMMAR_NAME = "wanxiang-lts-zh-hans.gram"
+GRAMMAR_MODEL = {
+    "size": 407160876,
+    "sha256": "d4f64356231764ff27b79c9b0db79cd9d665013464cf5544e2fbd9a71e0f1c5a",
+}
 
 APP_ACTIVITY = "com.osfans.trime.unified.UnifiedSettingsActivity"
 KOTLIN = "app/src/main/java/com/osfans/trime/"
@@ -116,8 +120,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10021"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.21"'),
+        ("versionCode = 20261101", "versionCode = 10027"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.27"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1532,21 +1536,20 @@ def install_expanded_profile(path, profile):
     return "wanxiang_english"
 
 
-def install_flypy(ice, profile, optional_grammar):
+def install_flypy(ice, profile):
     with ZipFile(ice) as archive:
         for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
             extract(archive, ICE_ROOT + name, profile / name)
-    grammar = '''  grammar:
-    language:
-      __include: suishen_grammar.custom:/language
-    collocation_max_length: 7
-    collocation_min_length: 3
-''' if optional_grammar else ""
     save(profile / "double_pinyin_flypy.custom.yaml", '''patch:
   "engine/filters/+":
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
-''' + grammar)
+  grammar:
+    language:
+      __include: suishen_grammar.custom:/language
+    collocation_max_length: 7
+    collocation_min_length: 3
+''')
 
 
 def install_translation(cache, assets, libs):
@@ -1583,7 +1586,7 @@ def install_translation(cache, assets, libs):
     return sources
 
 
-def write_input_overlays(profile, english, optional_grammar):
+def write_input_overlays(profile, english, expanded_profile):
     keyboard = HERE / "keyboard"
     for filename in ("suishen_collocations.dict.yaml", "suishen_mixed.txt", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
@@ -1592,11 +1595,22 @@ def write_input_overlays(profile, english, optional_grammar):
 
     chinese_patch = profile / "rime_ice.custom.yaml"
     existing = chinese_patch.read_text(encoding="utf-8") if chinese_patch.is_file() else "patch:\n"
-    if optional_grammar:
+    if expanded_profile:
         existing = replace_pinned(existing, chinese_patch.name, [
             ("    language: wanxiang-lts-zh-hans\n", "    language:\n      __include: suishen_grammar.custom:/language\n"),
         ])
-        save(profile / "suishen_grammar.custom.yaml", 'language: ""\n')
+    else:
+        existing += '''  grammar:
+    language:
+      __include: suishen_grammar.custom:/language
+    collocation_max_length: 6
+    collocation_min_length: 3
+    collocation_penalty: -14
+    non_collocation_penalty: -6
+    weak_collocation_penalty: -100
+    rear_penalty: -20
+'''
+    save(profile / "suishen_grammar.custom.yaml", 'language: ""\n')
     save(chinese_patch, replace_pinned(existing, chinese_patch.name, [
         ("patch:\n", 'patch:\n  __include: suishen_input.custom:/patch\n'),
     ]) + '''  "translator/packs":
@@ -1636,11 +1650,14 @@ def package_enhancements(args, assets, translation):
             with ZipFile(args.profile) as archive:
                 extract(archive, f"profile/{GRAMMAR_NAME}", grammar)
             packs["grammar"] = {GRAMMAR_NAME: grammar}
+        elif args.grammar_model:
+            packs["grammar"] = {GRAMMAR_NAME: args.grammar_model}
         manifest = {
             kind: {name: {"size": path.stat().st_size, "sha256": digest(path)} for name, path in files.items()}
             for kind, files in packs.items()
         }
         manifest["mixed-speech"] = MIXED_SPEECH_FILES
+        manifest.setdefault("grammar", {GRAMMAR_NAME: GRAMMAR_MODEL})
         save(assets / "enhancements-v1.json", json.dumps(manifest, sort_keys=True))
         if not args.enhancement_dir:
             return
@@ -1679,7 +1696,7 @@ def package_assets(args, output):
         # Reset our generated overlay before assembling a subsequent build in this directory.
         save(profile / "rime_ice.custom.yaml", "patch:\n")
     (profile / GRAMMAR_NAME).unlink(missing_ok=True)
-    install_flypy(args.rime_ice, profile, bool(args.profile))
+    install_flypy(args.rime_ice, profile)
     write_input_overlays(profile, english, bool(args.profile))
     save(profile / "default.custom.yaml", f"patch:\n  __include: suishen_menu.custom:/patch\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n")
     save(profile / "suishen_menu.custom.yaml", "patch:\n  menu/page_size: 7\n")
@@ -1713,9 +1730,16 @@ def main():
     parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
     parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
     parser.add_argument("--mixed-model-dir", type=Path, help="include verified X-ASR weights in the optional dictation ZIP")
+    parser.add_argument("--grammar-model", type=Path, help="verified Wanxiang .gram file to package with a public profile build")
     args = parser.parse_args()
     if args.mixed_model_dir and not args.enhancement_dir:
         parser.error("--mixed-model-dir requires --enhancement-dir")
+    if args.grammar_model:
+        if not args.enhancement_dir or args.profile:
+            parser.error("--grammar-model requires --enhancement-dir and the public profile")
+        if args.grammar_model.stat().st_size != GRAMMAR_MODEL["size"]:
+            parser.error(f"Size mismatch: {args.grammar_model}")
+        verify(args.grammar_model, GRAMMAR_MODEL["sha256"])
     inputs = {
         "source": args.trime_source,
         "apk": args.trime_apk,

@@ -66,9 +66,12 @@ def main():
     parser.add_argument("--build-dir", type=Path, default=Path("build"))
     parser.add_argument("--enhancement-dir", type=Path, help="write optional offline enhancement ZIPs")
     parser.add_argument("--mixed-speech", action="store_true", help="also download and package X-ASR")
+    parser.add_argument("--grammar-model", type=Path, help="also package a verified Wanxiang .gram file")
     args = parser.parse_args()
     if args.mixed_speech and not args.enhancement_dir:
         parser.error("--mixed-speech requires --enhancement-dir")
+    if args.grammar_model and not args.enhancement_dir:
+        parser.error("--grammar-model requires --enhancement-dir")
     cache = args.cache.resolve()
     for key, (relative, url) in INPUTS.items():
         try:
@@ -83,6 +86,8 @@ def main():
             except (OSError, ValueError) as error:
                 parser.exit(1, f"{model['name']}: {error}\n")
     enhancements = ["--enhancement-dir", str(args.enhancement_dir.resolve())] if args.enhancement_dir else []
+    if args.grammar_model:
+        enhancements += ["--grammar-model", str(args.grammar_model.resolve())]
     if args.mixed_speech:
         mixed = cache / "x-asr"
         for name, entry in MIXED_SPEECH_FILES.items():
