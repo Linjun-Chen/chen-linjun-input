@@ -13,7 +13,7 @@ import unicodedata
 from zipfile import ZipFile
 
 from build_dictionary import (
-    HAN, THUOCL, THUOCL_TABLES, WANXIANG, WANXIANG_TABLES, dictionary_rows,
+    HAN, THUOCL, THUOCL_TABLES, WANXIANG, WANXIANG_TABLES, cedict_rows, dictionary_rows,
     read_stock, reading_validator, select, thuocl_rows, wanxiang_rows,
 )
 from prepare import HERE, ICE_ROOT, digest, save, verify
@@ -21,6 +21,9 @@ from prepare import HERE, ICE_ROOT, digest, save, verify
 
 VERSION = "2026-11-30"
 DAILY_REVIEW = HERE / "dictionaries/reviewed_daily_phrases.txt"
+CEDICT_REVIEW = HERE / "dictionaries/reviewed_cedict_words.txt"
+CEDICT_URL = "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
+CEDICT_SHA256 = "aba81874375dfbb580537dc1e1f19604e90781e26baed33efd9dc5e331b1fe5a"
 CASSOTIS = "94532d843ab8621b2ecc4d6e511fd297f34c416b"
 CASSOTIS_ROOT = f"https://raw.githubusercontent.com/shenmin/cassotis-lexicon/{CASSOTIS}"
 WANXIANG_ROOT = f"https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/{WANXIANG}"
@@ -54,6 +57,11 @@ def rows(path, skip_imports=False):
 
 def word_key(word):
     return "".join(unicodedata.normalize("NFKC", word).casefold().split())
+
+
+def reviewed_words(path):
+    return {word for line in path.read_text(encoding="utf-8").splitlines()
+            if not line.startswith("#") for word in line.split()}
 
 
 def baseline(ice):
@@ -180,6 +188,7 @@ def build(args):
         },
         "rime-ice.zip": {"sha256": digest(args.rime_ice)},
         DAILY_REVIEW.name: {"sha256": digest(DAILY_REVIEW)},
+        CEDICT_REVIEW.name: {"sha256": digest(CEDICT_REVIEW)},
     }
     tables = []
 
@@ -205,8 +214,7 @@ def build(args):
                        "source": origin, "category": category, "weight": weight})
         stock.update(word_key(word) for word, _ in selected)
 
-    daily_phrases = {word for line in DAILY_REVIEW.read_text(encoding="utf-8").splitlines()
-                     if not line.startswith("#") for word in line.split()}
+    daily_phrases = reviewed_words(DAILY_REVIEW)
     curated = {}
     for name, (source, sha256) in CASSOTIS_TABLES.items():
         path = pin(args.inputs / f"cassotis-{name}.tsv", sha256, f"{CASSOTIS_ROOT}/{source}")
@@ -267,6 +275,18 @@ def build(args):
                           for word, code, weight in candidates)
         emit(f"wanxiang_{name}", "Wanxiang Pinyin", category, select(candidates, set(), cap))
 
+    recent = pin(args.cedict, CEDICT_SHA256, CEDICT_URL)
+    reviewed = reviewed_words(CEDICT_REVIEW)
+    verified = unambiguous(
+        (word, code, int(idiom))
+        for word, code, idiom in cedict_rows(recent, reviewed.__contains__, validate)
+        if include(word)
+    )
+    if reviewed != verified.keys():
+        raise ValueError(f"Reviewed CC-CEDICT words do not match the pinned source: {sorted(reviewed - verified.keys())}")
+    emit("cedict_recent", "CC-CEDICT contributors and MDBG (CC BY-SA 4.0)", "words_and_phrases",
+         [(word, code) for word, (code, _) in sorted(verified.items())])
+
     mix = pin(args.inputs / "wanxiang-mixed.pinned.yaml",
               "7985fcbb897da478c0a5836be464a0ec411bc5181ef6858df0876016de6e69cd",
               f"{WANXIANG_ROOT}/dicts/mixed.dict.yaml")
@@ -301,6 +321,7 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     for flag in ("rime-ice", "inputs", "wanxiang", "thuocl"):
         parser.add_argument(f"--{flag}", type=Path, required=True)
+    parser.add_argument("--cedict", type=Path, required=True, help="CC-CEDICT snapshot from 2026-11-30")
     parser.add_argument("--output", type=Path, default=HERE / "dictionaries")
     args = parser.parse_args()
     args.output.mkdir(parents=True, exist_ok=True)

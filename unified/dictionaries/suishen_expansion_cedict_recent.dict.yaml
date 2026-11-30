@@ -1,0 +1,16 @@
+# Rime dictionary
+# Source: CC-CEDICT contributors and MDBG (CC BY-SA 4.0). See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_cedict_recent
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+乐呵	le he	1
+人家偷驴他拔橛子	ren jia tou lv ta ba jue zi	1
+停伙	ting huo	1
+判监	pan jian	1
+恐音症	kong yin zheng	1
+携同	xie tong	1
+煲剧	bao ju	1
+羊痒病	yang yang bing	1

@@ -24,6 +24,10 @@
       "sha256": "c2e5fbef588fd6d9dd719311b6a54a9c2f35a8d146430ec78a0621ccfa88bc6b",
       "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/manifests/vertical/proper_nouns.tsv"
     },
+    "cedict-b43.gz": {
+      "sha256": "aba81874375dfbb580537dc1e1f19604e90781e26baed33efd9dc5e331b1fe5a",
+      "source": "https://www.mdbg.net/chinese/export/cedict/cedict_1_0_ts_utf-8_mdbg.txt.gz"
+    },
     "diming.dict.yaml": {
       "sha256": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
       "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/diming.dict.yaml"
@@ -48,8 +52,11 @@
       "sha256": "1e5f2eb58b55f12b47a20005332d839b5d06f6a96804aeeedd2c9169512b35ae",
       "version": "2026-11-28"
     },
+    "reviewed_cedict_words.txt": {
+      "sha256": "deefe6e4a73ac5f8825d724a32fb2f0becd71151536633bb7a08cf4d0dc8d3f1"
+    },
     "reviewed_daily_phrases.txt": {
-      "sha256": "323d8d156e6566c00701a8539b15939ca5c8fe655157f57f793eeffac7f969b5"
+      "sha256": "6a7597b7cb54a398a6169d190e053f8c1c2c3c55deb3e4b9df4cc0e933c192cb"
     },
     "rime-ice.zip": {
       "sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab"
@@ -87,7 +94,7 @@
       "words": 264
     }
   },
-  "net_new_forms": 32384,
+  "net_new_forms": 32659,
   "previous_distinct_forms": 1975494,
   "tables": [
     {
@@ -125,10 +132,10 @@
     {
       "category": "daily",
       "name": "suishen_expansion_cassotis_daily",
-      "sha256": "688511200d86455127b324f425cd714af5949850d3699f19b1eea76951924055",
+      "sha256": "78f22f7562fd4e9868ee7fe062e8f612000de1e68c719961319884571f7659ed",
       "source": "Cassotis Lexicon",
       "weight": 1,
-      "words": 377
+      "words": 644
     },
     {
       "category": "historical_names",
@@ -185,6 +192,14 @@
       "source": "Wanxiang Pinyin",
       "weight": 1,
       "words": 6000
+    },
+    {
+      "category": "words_and_phrases",
+      "name": "suishen_expansion_cedict_recent",
+      "sha256": "2f68ea98684c2d3d2ca0696616b1ad04e1bb7ec8be226840a6b62d631e482624",
+      "source": "CC-CEDICT contributors and MDBG (CC BY-SA 4.0)",
+      "weight": 1,
+      "words": 8
     }
   ],
   "version": "2026-11-30"

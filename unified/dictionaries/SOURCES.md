@@ -2,13 +2,13 @@
 
 扩展表收录随包雾凇词库和编辑词表中尚无的词面。中文词项保留经过核验的读音，中英混输支持全拼和小鹤双拼。来源频次用于筛选。小批核验过的人名、计算机术语和成语采用类别权重，便于在简拼和同音候选中找到。大批专业词采用最低权重。各批权重见 `expansion.json`，个人词频在选词时积累。
 
-These tables add word forms absent from the bundled Rime Ice and editorial tables. Chinese entries have a checked reading, and mixed-language entries support full Pinyin and Xiaohe. Source frequencies guide selection. The imported entries have a low, uniform weight, and each device keeps its own learned frequencies.
+These tables add word forms absent from the bundled Rime Ice and editorial tables. Chinese entries have a checked reading, and mixed-language entries support full Pinyin and Xiaohe. Source frequencies guide selection. Reviewed batches use the category weights in `expansion.json`. Bulk topic entries have the lowest weight. Each device keeps its own learned frequencies.
 
 | 数据 / Dataset | 处理与许可 / Changes and license |
 | --- | --- |
 | [THUOCL, 清华大学自然语言处理与社会人文计算实验室](https://github.com/thunlp/THUOCL/tree/a30ce79d895d01ab5132a5c74c29703ff7efb4cc) | 按类别与文档频次选词。用万象基础表中的唯一词读音，或用雾凇 8105 中无歧义的单字拼音标注。THUOCL 原数据使用 [MIT](THUOCL-MIT.txt)。 Selected by category and document frequency. Annotated with an unambiguous Wanxiang word reading or unambiguous Rime Ice character readings. |
 | [万象拼音 / Wanxiang Pinyin contributors](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [基础词表 / Base word list](https://github.com/amzxyz/rime-wanxiang/tree/6ab77371f1ba72154e74645965e53a287ce3cb39) | 筛选分类词表并移除声调。项目数据及本表按 [CC BY 4.0](Wanxiang-CC-BY-4.0.txt) 提供。 Selected entries from the topic dictionaries and removed tone marks. Source data and this adaptation are available under CC BY 4.0. |
-| [CC-CEDICT contributors and MDBG](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · 2026-11-16T07:16:40Z | 提取简体词目，规范拼音，筛除单纯异体或方言指引，并标记成语、俗语。本改编表与原作同用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。 Extracted Simplified Chinese headwords, normalized Pinyin, and grouped idioms and proverbs. This adaptation is shared under CC BY-SA 4.0. The source acknowledges CEDICT, copyright © 1997, 1998 Paul Andrew Denisowski. |
+| [CC-CEDICT contributors and MDBG](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · 2026-11-16T07:16:40Z、2026-11-30T03:03:10Z | 提取简体词目，规范拼音，筛除单纯异体或方言指引，并标记成语、俗语。第二份快照按 `reviewed_cedict_words.txt` 筛选，保留唯一且可核验的词读音。本改编表与原作同用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。 Extracted Simplified Chinese headwords, normalized Pinyin, and grouped idioms and proverbs. The second snapshot uses the reviewed list and retains only verified, unambiguous readings. This adaptation is shared under CC BY-SA 4.0. The source acknowledges CEDICT, copyright © 1997, 1998 Paul Andrew Denisowski. |
 | [雾凇拼音 / Rime Ice](https://github.com/iDvel/rime-ice/tree/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6) | 以已启用的词表去重，用 8105 字表校验音节和已知字音。上游数据使用 [GPL-3.0](https://github.com/iDvel/rime-ice/blob/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6/LICENSE)。 Deduplicated against the enabled dictionaries and checked syllables and known readings against its 8105 character table. |
 | [言泉词库 / Cassotis Lexicon, shenmin and contributors](https://github.com/shenmin/cassotis-lexicon/tree/94532d843ab8621b2ecc4d6e511fd297f34c416b) | 从项目维护的词表筛选短语、人名、成语和术语，保留项目给出的简体词面，核对紧凑拼音的音节，补注可验证的读音。日常短语经过人工筛选。 Filtered the project's own lists for phrases, names, idioms and terms. Kept simplified forms, checked the compact Pinyin, and annotated entries with a verified reading. Daily phrases were reviewed individually. [CC BY-SA 4.0](Cassotis-CC-BY-SA-4.0.txt) |
 | [妙笔词典 / Miaob Dictionary, cobola and contributors](https://github.com/cobola/miaob-dictionary/tree/2c7725a0e89d44648b115d424a959f521b25f8c1) | 提取简体成语词目，保留万象基础表中有唯一可验证读音的词项。该项目注明词典数据源自 [Chinese-Xinhua](https://github.com/pwxcoo/chinese-xinhua)。 Extracted Simplified Chinese idiom headwords with a single verifiable reading in the Wanxiang base table. Miaob credits Chinese-Xinhua for its dictionary data. [CC BY-SA 4.0](Cassotis-CC-BY-SA-4.0.txt) |
@@ -22,8 +22,12 @@ The index records SHA-256 values for the inputs and output tables, along with th
 [expansion.json](expansion.json) records the inputs, checksums and net additions for the extra batches. A mixed-language word counts once across both input schemes. Rebuild from the pinned snapshots with the command below. To remove a Chinese batch, set `"enabled": false` on its manifest entry. To remove mixed entries, set `"include_mixed": false` at the top level. Rebuild, install and deploy the profile.
 
 ```sh
-python unified/expand_dictionary.py --rime-ice PATH_TO_ZIP --inputs PATH_TO_INPUTS --wanxiang PATH_TO_WANXIANG --thuocl PATH_TO_THUOCL
+python unified/expand_dictionary.py --rime-ice PATH_TO_ZIP --inputs PATH_TO_INPUTS --wanxiang PATH_TO_WANXIANG --thuocl PATH_TO_THUOCL --cedict PATH_TO_SNAPSHOT/cedict-b43.gz
 ```
+
+`--cedict` 使用 2026-11-30T03:03:10Z 的 CC-CEDICT 1.0 gzip 快照，SHA-256 为 `aba81874375dfbb580537dc1e1f19604e90781e26baed33efd9dc5e331b1fe5a`。生成命令同时检查这些词在已有扩展表中是否已经收录。
+
+`--cedict` takes the CC-CEDICT 1.0 gzip snapshot dated 2026-11-30T03:03:10Z, with SHA-256 `aba81874375dfbb580537dc1e1f19604e90781e26baed33efd9dc5e331b1fe5a`. The generator checks the reviewed words against the existing expansion tables.
 
 [topics.json](topics.json) 记录第二批万象分类词表的来源、校验值和净增量，覆盖地名、医学、药名、化学和物种。与随包词库去重，规范拼音，跳过分类表中读音互相冲突的词。保留上游类目，以来源频次和词条形式筛选，写入最低权重。各表可单独在清单中设为 `"enabled": false`，重新打包后部署。
 

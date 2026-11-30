@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10042"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.42"'),
+        ("versionCode = 20261101", "versionCode = 10043"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.43"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1785,6 +1785,13 @@ def sentence_variants_patch(scheme):
     enable_word_completion: true
     max_sentences: 3
     max_homophones: 4
+''' + dictionary + '''  suishen_homophone_variants:
+    dictionary: rime_ice
+    enable_user_dict: false
+    enable_word_completion: true
+    max_sentences: 12
+    max_homophones: 20
+    sentence_cutoff_threshold: 1.0
 ''' + dictionary
 
 

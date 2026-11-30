@@ -16,21 +16,21 @@
 
 ## 生成 APK
 
-在源码根目录运行以下命令，构建 beta.42 隔离测试包。
+准备完成后，构建 beta.43 隔离测试包。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.42 -PisolatedPreview=true
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PisolatedPreview=true
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.42' '-PisolatedPreview=true'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PisolatedPreview=true'
 ```
 
-APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
+APK 位于 `app/build/outputs/apk/debug/`。版本名和编号由 `unified/prepare.py` 写入生成的 Gradle 项目。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
 
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
@@ -94,6 +94,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 两种写法都常用时，可以在共用词表 `keyboard/suishen_reviewed_homophones.dict.yaml` 给旧写法补完整拼音。测试包含裸拼、带上下文的整句和手机候选点击。两个写法都要能在前两位找到，并检查扩充前可找到的长句。 [60 条同音及上下文回归题](tests/keyboard-b42-shared-homophones.json)
 
 手动复验时，按题里的 `scheme` 选择全拼或小鹤，逐键输入 `keys`，找 `target` 的位置。`expected_ranks` 依次是旧版和新版的预期名次，`null` 表示前 50 项里未找到。带 `preserve_rank` 的整句对照两版，只要求原来能找到的候选保持名次或前移。
+
+beta.43 额外回放 64 条整句和 48 条扩词碰撞保护题。用同一套万象模型，逐题从空白词频开始，勾选「更多整句候选」，比较首选、前七和实际上屏。把原词和拟新增词的完整读音都测一遍，例如「他累了」和「她累了」。另用关闭该设置和限制个性化学习的输入框检查。 [beta.43 自测步骤](BETA-43.md)
 
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 

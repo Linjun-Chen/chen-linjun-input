@@ -10,50 +10,89 @@ columns: [text, code, weight]
 一下架	yi xia jia	1
 一下班	yi xia ban	1
 一下课	yi xia ke	1
+一举起	yi ju qi	1
 一停下	yi ting xia	1
 一关门	yi guan men	1
+一关闭	yi guan bi	1
+一扔下	yi reng xia	1
+一拿起	yi na qi	1
 一整句	yi zheng ju	1
+一整根	yi zheng gen	1
 一整篇	yi zheng pian	1
 一整行	yi zheng hang	1
 一条推文	yi tiao tui wen	1
+一点一刻	yi dian yi ke	1
+一点三刻	yi dian san ke	1
 一直到尾	yi zhi dao wei	1
 一站起	yi zhan qi	1
 一落座	yi luo zuo	1
 一走出	yi zou chu	1
 一面世	yi mian shi	1
+七点一刻	qi dian yi ke	1
+七点三刻	qi dian san ke	1
+三点一刻	san dian yi ke	1
+三点三刻	san dian san ke	1
 上一批次	shang yi pi ci	1
 上一排	shang yi pai	1
 上一版本	shang yi ban ben	1
 上边距	shang bian ju	1
+上述这些	shang shu zhe xie	1
 下一排	xia yi pai	1
 下一版本	xia yi ban ben	1
 下午有雨	xia wu you yu	1
+下载一些	xia zai yi xie	1
 下边距	xia bian ju	1
 下述这些	xia shu zhe xie	1
 下面这些	xia mian zhe xie	1
 不劳您	bu lao nin	1
+不呢	bu ne	1
 不屑理会	bu xie li hui	1
+不抄	bu chao	1
+不敲	bu qiao	1
+不炒	bu chao	1
+不然咧	bu ran lie	1
+不爬	bu pa	1
 不都是这样	bu dou shi zhe yang	1
+东半	dong ban	1
+两点一刻	liang dian yi ke	1
+两点三刻	liang dian san ke	1
+九点一刻	jiu dian yi ke	1
 也可用	ye ke yong	1
 也可能是	ye ke neng shi	1
+也开	ye kai	1
+也查	ye cha	1
+也点	ye dian	1
+也留	ye liu	1
 云端保存	yun duan bao cun	1
 云端恢复	yun duan hui fu	1
 云端文件	yun duan wen jian	1
 五室一厅	wu shi yi ting	1
 五房两厅	wu fang liang ting	1
+五点一刻	wu dian yi ke	1
+五点三刻	wu dian san ke	1
 从云端恢复	cong yun duan hui fu	1
 从最开始	cong zui kai shi	1
+他一定	ta yi ding	1
+他不行	ta bu xing	1
+他做的	ta zuo de	1
 他好像	ta hao xiang	1
+他必须	ta bi xu	1
 他忘了	ta wang le	1
+他看到	ta kan dao	1
 以上内容	yi shang nei rong	1
 以上这些	yi shang zhe xie	1
 任何情形	ren he qing xing	1
+会忘	hui wang	1
 会有的	hui you de	1
+但好在	dan hao zai	1
 低频库	di pin ku	1
 体感上	ti gan shang	1
 体验上	ti yan shang	1
 你们一定	ni men yi ding	1
+你们会	ni men hui	1
 你们必须	ni men bi xu	1
+你们想	ni men xiang	1
+你们能	ni men neng	1
 你似乎	ni si hu	1
 你做吧	ni zuo ba	1
 你得有	ni dei you	1
@@ -62,6 +101,7 @@ columns: [text, code, weight]
 保存到云端	bao cun dao yun duan	1
 修稿	xiu gao	1
 做几个	zuo ji ge	1
+做很多	zuo hen duo	1
 做成了	zuo cheng le	1
 停了吗	ting le ma	1
 停了吧	ting le ba	1
@@ -71,26 +111,42 @@ columns: [text, code, weight]
 全加上	quan jia shang	1
 全屋收纳	quan wu shou na	1
 全屋清洁	quan wu qing jie	1
+全改	quan gai	1
 全量同步	quan liang tong bu	1
+八点三刻	ba dian san ke	1
 六室两厅	liu shi liang ting	1
 六房两厅	liu fang liang ting	1
+六点三刻	liu dian san ke	1
 关闭同步	guan bi tong bu	1
 其他页	qi ta ye	1
+再尝尝	zai chang chang	1
 写到尾	xie dao wei	1
+冲着他	chong zhe ta	1
+冲着你	chong zhe ni	1
+冲着她	chong zhe ta	1
 冻结列	dong jie lie	1
 冻结行	dong jie hang	1
 列头	lie tou	1
 刚下架	gang xia jia	1
+刚举起	gang ju qi	1
+刚关	gang guan	1
 刚关闭	gang guan bi	1
 刚拿起	gang na qi	1
 刚放下	gang fang xia	1
+刚落下	gang luo xia	1
+刚装	gang zhuang	1
 刚起飞	gang qi fei	1
 刚面世	gang mian shi	1
 创造出了	chuang zao chu le	1
 初现曙光	chu xian shu guang	1
 初见曙光	chu jian shu guang	1
+删我	shan wo	1
 判断出来	pan duan chu lai	1
 判重	pan chong	1
+别对他	bie dui ta	1
+别对你	bie dui ni	1
+别对她	bie dui ta	1
+别对我	bie dui wo	1
 别改	bie gai	1
 别点	bie dian	1
 别选	bie xuan	1
@@ -109,26 +165,51 @@ columns: [text, code, weight]
 剩一种	sheng yi zhong	1
 加一种	jia yi zhong	1
 加以指导	jia yi zhi dao	1
+加单	jia dan	1
+加完	jia wan	1
 加词	jia ci	1
+化作灰	hua zuo hui	1
 化解疑虑	hua jie yi lv	1
 医学库	yi xue ku	1
+十一点一刻	shi yi dian yi ke	1
+十一点三刻	shi yi dian san ke	1
+十二点一刻	shi er dian yi ke	1
+十二点三刻	shi er dian san ke	1
+十点一刻	shi dian yi ke	1
+十点三刻	shi dian san ke	1
 十点十五	shi dian shi wu	1
+南半	nan ban	1
 却成了	que cheng le	1
 原账号	yuan zhang hao	1
+去了趟	qu le tang	1
 去做啥	qu zuo sha	1
+去刷	qu shua	1
 去掉重复	qu diao chong fu	1
+去糖	qu tang	1
 去重前	qu chong qian	1
 去重后	qu chong hou	1
 参数权重	can shu quan zhong	1
 又加上	you jia shang	1
+又查	you cha	1
 又死机了	you si ji le	1
 又没了	you mei le	1
+又饿	you e	1
 取件柜	qu jian gui	1
 取件点	qu jian dian	1
 取件通知	qu jian tong zhi	1
+变嫩	bian nen	1
 变成乱码	bian cheng luan ma	1
 变成了乱码	bian cheng le luan ma	1
+变早	bian zao	1
+变晚	bian wan	1
+变滑	bian hua	1
+变满	bian man	1
+变稳	bian wen	1
+变辣	bian la	1
+只跑	zhi pao	1
+右半	you ban	1
 右边距	you bian ju	1
+吃慢	chi man	1
 各种输入	ge zhong shu ru	1
 合规达标	he gui da biao	1
 同步中	tong bu zhong	1
@@ -141,45 +222,92 @@ columns: [text, code, weight]
 后一条	hou yi tiao	1
 后一章	hou yi zhang	1
 后一项	hou yi xiang	1
+后买	hou mai	1
+后卖	hou mai	1
 后台同步	hou tai tong bu	1
+后面这些	hou mian zhe xie	1
 听到的	ting dao de	1
+听啥	ting sha	1
 听说的	ting shuo de	1
+咋能	za neng	1
 品出来	pin chu lai	1
 品得出	pin de chu	1
 哪一回	na yi hui	1
 哪几首	na ji shou	1
 啥样的	sha yang de	1
+喝啥	he sha	1
+四点一刻	si dian yi ke	1
+四点三刻	si dian san ke	1
 固定列	gu ding lie	1
 固定行	gu ding hang	1
 固定表头	gu ding biao tou	1
 在做了	zai zuo le	1
+在吃了	zai chi le	1
 在词库里	zai ci ku li	1
 地址框	di zhi kuang	1
 基础词库	ji chu ci ku	1
+堵掉	du diao	1
 备份到云端	bei fen dao yun duan	1
 备食材	bei shi cai	1
 多胞体	duo bao ti	1
+够低	gou di	1
+够冷	gou leng	1
+够热	gou re	1
+够短	gou duan	1
 大书桌	da shu zhuo	1
 大批次	da pi ci	1
+她做的	ta zuo de	1
+她忘了	ta wang le	1
 她醒了	ta xing le	1
 好了哈	hao le ha	1
 好像不	hao xiang bu	1
 好咯	hao lo	1
 好啰	hao luo	1
 如你所讲	ru ni suo jiang	1
+学啥	xue sha	1
 安装好的	an zhuang hao de	1
 完整词库	wan zheng ci ku	1
 对得上号	dui de shang hao	1
 小批次	xiao pi ci	1
+少写	shao xie	1
 少几个	shao ji ge	1
+少电	shao dian	1
+少走	shao zou	1
+就一样	jiu yi yang	1
 就不卡	jiu bu ka	1
+就两样	jiu liang yang	1
+就交	jiu jiao	1
+就付	jiu fu	1
+就发	jiu fa	1
 就完美了	jiu wan mei le	1
+就换	jiu huan	1
+就改	jiu gai	1
+就签	jiu qian	1
 就这样咯	jiu zhe yang lo	1
+就退	jiu tui	1
+工作桌前	gong zuo zhuo qian	1
 工作间里	gong zuo jian li	1
+左半	zuo ban	1
 左边距	zuo bian ju	1
+已亏	yi kui	1
+已修	yi xiu	1
+已写	yi xie	1
+已填	yi tian	1
+已审	yi shen	1
+已录	yi lu	1
+已批	yi pi	1
+已拆	yi chai	1
+已拿	yi na	1
+已排	yi pai	1
 已收款	yi shou kuan	1
+已查	yi cha	1
+已看	yi kan	1
+已签	yi qian	1
+已订	yi ding	1
+已让	yi rang	1
 已转账	yi zhuan zhang	1
 帮你搞	bang ni gao	1
+帮我把	bang wo ba	1
 帮我问	bang wo wen	1
 干不成了	gan bu cheng le	1
 干好了	gan hao le	1
@@ -197,6 +325,11 @@ columns: [text, code, weight]
 忘没忘	wang mei wang	1
 恢复同步	hui fu tong bu	1
 想一遍	xiang yi bian	1
+想删	xiang shan	1
+想啥	xiang sha	1
+想拆	xiang chai	1
+想拿	xiang na	1
+想放	xiang fang	1
 我一定能	wo yi ding neng	1
 我们一定	wo men yi ding	1
 我偏不	wo pian bu	1
@@ -223,8 +356,16 @@ columns: [text, code, weight]
 技术比对	ji shu bi dui	1
 拆分出	chai fen chu	1
 拆分出来	chai fen chu lai	1
+拉黑你	la hei ni	1
+拉黑我	la hei wo	1
+拧好	ning hao	1
+拧得	ning de	1
 拼得出	pin de chu	1
 拼词	pin ci	1
+拿吧	na ba	1
+拿水	na shui	1
+拿菜	na cai	1
+拿饭	na fan	1
 按几下	an ji xia	1
 挺大气	ting da qi	1
 挺安静	ting an jing	1
@@ -234,19 +375,32 @@ columns: [text, code, weight]
 换地板	huan di ban	1
 换墙布	huan qiang bu	1
 换墙纸	huan qiang zhi	1
+换窗	huan chuang	1
 换窗户	huan chuang hu	1
 换纱窗	huan sha chuang	1
+换门	huan men	1
 换门锁	huan men suo	1
 换首歌	huan shou ge	1
+排前	pai qian	1
 排前面	pai qian mian	1
+排后	pai hou	1
 排重	pai chong	1
 搜看看	sou kan kan	1
 搜索看看	sou suo kan kan	1
 搞两个	gao liang ge	1
+搞个鬼	gao ge gui	1
 搞搞看	gao gao kan	1
+搬货	ban huo	1
+撤吧	che ba	1
+擦手	ca shou	1
+改吧	gai ba	1
+改啥	gai sha	1
 敲几下	qiao ji xia	1
+新灯	xin deng	1
 新窗户	xin chuang hu	1
 无约束优化	wu yue shu you hua	1
+无论遇到	wu lun yu dao	1
+既高效又	ji gao xiao you	1
 日常库	ri chang ku	1
 日常词	ri chang ci	1
 日常词库	ri chang ci ku	1
@@ -254,15 +408,23 @@ columns: [text, code, weight]
 明白咯	ming bai lo	1
 是否记得	shi fou ji de	1
 是的哈	shi de ha	1
+更困	geng kun	1
+更嫩	geng nen	1
 更强一些	geng qiang yi xie	1
+更酸	geng suan	1
 最不想要	zui bu xiang yao	1
 最末尾	zui mo wei	1
 有关联的	you guan lian de	1
 有点时间	you dian shi jian	1
 有点饿	you dian e	1
 权重数据	quan zhong shu ju	1
+来催	lai cui	1
+来填	lai tian	1
+来的时候	lai de shi hou	1
 来的路上	lai de lu shang	1
+来陪	lai pei	1
 某一批	mou yi pi	1
+某一样	mou yi yang	1
 某几样	mou ji yang	1
 标注图	biao zhu tu	1
 核查过	he cha guo	1
@@ -274,41 +436,77 @@ columns: [text, code, weight]
 残差网络	can cha wang luo	1
 残差连接	can cha lian jie	1
 残差项	can cha xiang	1
+每一副	mei yi fu	1
+每一双	mei yi shuang	1
+每一对	mei yi dui	1
 每一批	mei yi pi	1
 每一根	mei yi gen	1
+每一桶	mei yi tong	1
+每一盘	mei yi pan	1
 每批次	mei pi ci	1
+比较厌恶	bi jiao yan wu	1
+比较拉胯	bi jiao la kua	1
 比较疼	bi jiao teng	1
 比较痛	bi jiao tong	1
+比较讨厌	bi jiao tao yan	1
+没亏	mei kui	1
 没余额	mei yu e	1
+没修	mei xiu	1
+没哦	mei o	1
+没得比	mei de bi	1
+没拆	mei chai	1
 没改好	mei gai hao	1
+没敲	mei qiao	1
+没退	mei tui	1
 洗烘	xi hong	1
 消费级显卡	xiao fei ji xian ka	1
+清掉	qing diao	1
 漏一个	lou yi ge	1
 漏几个	lou ji ge	1
 爱一行干一行	ai yi hang gan yi hang	1
 父项	fu xiang	1
+爽翻	shuang fan	1
+特会	te hui	1
 特别抱歉	te bie bao qian	1
+特怕	te pa	1
+特烦	te fan	1
+特远	te yuan	1
 理想状态下	li xiang zhuang tai xia	1
+用不掉	yong bu diao	1
 用得了	yong de liao	1
+由于工作	you yu gong zuo	1
 画上去	hua shang qu	1
+留吧	liu ba	1
+略窥	lve kui	1
 痛死了	tong si le	1
 看几下	kan ji xia	1
+真弱	zhen ruo	1
 真拉胯	zhen la kua	1
+真暗	zhen an	1
+真矮	zhen ai	1
 砍掉了	kan diao le	1
+稍亮	shao liang	1
+稍暗	shao an	1
 第一性思维	di yi xing si wei	1
 等下哈	deng xia ha	1
 等我哈	deng wo ha	1
 算得出	suan de chu	1
 粘贴为	zhan tie wei	1
+糊掉	hu diao	1
 糖量	tang liang	1
 线上款	xian shang kuan	1
 线下款	xian xia kuan	1
 线下版	xian xia ban	1
+线下购	xian xia gou	1
+绑了	bang le	1
+给这个	gei zhe ge	1
+给那个	gei na ge	1
 综评	zong ping	1
 综评成绩	zong ping cheng ji	1
 缺一项	que yi xiang	1
 缺几个	que ji ge	1
 缺几项	que ji xiang	1
+缺着	que zhe	1
 置顶了	zhi ding le	1
 翻一篇	fan yi pian	1
 联系上了	lian xi shang le	1
@@ -320,35 +518,71 @@ columns: [text, code, weight]
 自维护	zi wei hu	1
 花得完	hua de wan	1
 被封了号	bei feng le hao	1
+被封掉	bei feng diao	1
 裁下来	cai xia lai	1
 装修清运	zhuang xiu qing yun	1
 装几个	zhuang ji ge	1
+西半	xi ban	1
 要不然呢	yao bu ran ne	1
 要安排	yao an pai	1
 要引导	yao yin dao	1
+要指挥	yao zhi hui	1
 要授权	yao shou quan	1
 要推动	yao tui dong	1
+要摸	yao mo	1
 要改成	yao gai cheng	1
 要改掉	yao gai diao	1
+要整	yao zheng	1
 要求过	yao qiu guo	1
+要派	yao pai	1
 要派人	yao pai ren	1
+要激励	yao ji li	1
+要爽	yao shuang	1
+要甜	yao tian	1
+要疼	yao teng	1
 要督促	yao du cu	1
 要纠正	yao jiu zheng	1
+要趴	yao pa	1
+要躺	yao tang	1
+要轻	yao qing	1
+要迫使	yao po shi	1
 观感上	guan gan shang	1
 解封账号	jie feng zhang hao	1
 解封账户	jie feng zhang hu	1
+让他做	rang ta zuo	1
+让他干	rang ta gan	1
+让她做	rang ta zuo	1
+让她干	rang ta gan	1
 评估版	ping gu ban	1
 词库里	ci ku li	1
 试几下	shi ji xia	1
 说的事	shuo de shi	1
+谁允许你	shui yun xu ni	1
+调慢	diao man	1
 账户被封	zhang hu bei feng	1
 起个标题	qi ge biao ti	1
+越弱	yue ruo	1
+越难	yue nan	1
+跑吗	pao ma	1
 跑得起来	pao de qi lai	1
+跟你计较	gen ni ji jiao	1
+跨层	kua ceng	1
 跨层调用	kua ceng diao yong	1
 跨层连接	kua ceng lian jie	1
+踩泥	cai ni	1
+踩鞋	cai xie	1
+身后是	shen hou shi	1
+软得	ruan de	1
+较乖	jiao guai	1
+边说	bian shuo	1
 过滤重复	guo lv chong fu	1
+还一样啊	hai yi yang a	1
 还得有	hai dei you	1
+还旧	hai jiu	1
 还有几个	hai you ji ge	1
+还查	hai cha	1
+还那样	hai na yang	1
+还饿	hai e	1
 这一宿	zhe yi xiu	1
 这一摊子	zhe yi tan zi	1
 这一版本	zhe yi ban ben	1
@@ -364,19 +598,52 @@ columns: [text, code, weight]
 连着用	lian zhe yong	1
 连着看	lian zhe kan	1
 连着说	lian zhe shuo	1
+选啥	xuan sha	1
+选过	xuan guo	1
+透露给	tou lu gei	1
+那一台	na yi tai	1
+那一对	na yi dui	1
+那一手	na yi shou	1
+那两只	na liang zhi	1
+那两种	na liang zhong	1
+那几根	na ji gen	1
 那就好咯	na jiu hao lo	1
+那条推文	na tiao tui wen	1
+都快了	dou kuai le	1
+都快成	dou kuai cheng	1
+都快要	dou kuai yao	1
+都改	dou gai	1
+里面是	li mian shi	1
 重复候选	chong fu hou xuan	1
 重复词	chong fu ci	1
 重复词条	chong fu ci tiao	1
 问个人	wen ge ren	1
 问个路	wen ge lu	1
+问个题	wen ge ti	1
+问你们	wen ni men	1
 闻到的	wen dao de	1
 阻碍和限制	zu ai he xian zhi	1
+陪我们	pei wo men	1
+难修	nan xiu	1
+难拆	nan chai	1
+难挑	nan tiao	1
+难换	nan huan	1
+难插	nan cha	1
+难查	nan cha	1
+难装	nan zhuang	1
+难调	nan tiao	1
+难选	nan xuan	1
+难问	nan wen	1
 零气泡	ling qi pao	1
 非常不想	fei chang bu xiang	1
+非常久	fei chang jiu	1
 非常可以	fei chang ke yi	1
+非常宽	fei chang kuan	1
+非常怕	fei chang pa	1
 非常想要	fei chang xiang yao	1
 非常烦	fei chang fan	1
+非常矮	fei chang ai	1
+靠下	kao xia	1
 页头	ye tou	1
 页末	ye mo	1
 页面边距	ye mian bian ju	1
