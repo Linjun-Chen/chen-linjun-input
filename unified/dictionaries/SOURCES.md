@@ -1,8 +1,8 @@
 # 公共扩展词库 / Public dictionary additions
 
-这三张表只收录随包雾凇词库和编辑词表中尚无的词面。同一个词保留一条经过拼音核验的编码。来源的频次用于筛选，入库时统一使用低权重。常用词的学习频次由各设备保存。
+扩展表收录随包雾凇词库和编辑词表中尚无的词面。中文词项保留经过核验的读音，中英混输支持全拼和小鹤双拼。来源频次用于筛选。小批核验过的人名、计算机术语和成语采用类别权重，便于在简拼和同音候选中找到。大批专业词采用最低权重。各批权重见 `expansion.json`，个人词频在选词时积累。
 
-These tables add word forms absent from the bundled Rime Ice and editorial tables. Each form has one checked reading. Source frequencies guide selection. The imported entries have a low, uniform weight, and each device keeps its own learned frequencies.
+These tables add word forms absent from the bundled Rime Ice and editorial tables. Chinese entries have a checked reading, and mixed-language entries support full Pinyin and Xiaohe. Source frequencies guide selection. The imported entries have a low, uniform weight, and each device keeps its own learned frequencies.
 
 | 数据 / Dataset | 处理与许可 / Changes and license |
 | --- | --- |
@@ -10,7 +10,17 @@ These tables add word forms absent from the bundled Rime Ice and editorial table
 | [万象拼音 / Wanxiang Pinyin contributors](https://github.com/amzxyz/rime-wanxiang-data/tree/264df876c77ebafd59949bc5aa9b516f4a66543b) · [基础词表 / Base word list](https://github.com/amzxyz/rime-wanxiang/tree/6ab77371f1ba72154e74645965e53a287ce3cb39) | 筛选分类词表并移除声调。项目数据及本表按 [CC BY 4.0](Wanxiang-CC-BY-4.0.txt) 提供。 Selected entries from the topic dictionaries and removed tone marks. Source data and this adaptation are available under CC BY 4.0. |
 | [CC-CEDICT contributors and MDBG](https://www.mdbg.net/chinese/dictionary?page=cc-cedict) · 2026-11-16T07:16:40Z | 提取简体词目，规范拼音，筛除单纯异体或方言指引，并标记成语、俗语。本改编表与原作同用 [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)。 Extracted Simplified Chinese headwords, normalized Pinyin, and grouped idioms and proverbs. This adaptation is shared under CC BY-SA 4.0. The source acknowledges CEDICT, copyright © 1997, 1998 Paul Andrew Denisowski. |
 | [雾凇拼音 / Rime Ice](https://github.com/iDvel/rime-ice/tree/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6) | 以已启用的词表去重，用 8105 字表校验音节和已知字音。上游数据使用 [GPL-3.0](https://github.com/iDvel/rime-ice/blob/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6/LICENSE)。 Deduplicated against the enabled dictionaries and checked syllables and known readings against its 8105 character table. |
+| [言泉词库 / Cassotis Lexicon, shenmin and contributors](https://github.com/shenmin/cassotis-lexicon/tree/94532d843ab8621b2ecc4d6e511fd297f34c416b) | 从项目维护的词表筛选短语、人名、成语和术语，保留项目给出的简体词面，核对紧凑拼音的音节，补注可验证的读音。日常短语经过人工筛选。 Filtered the project's own lists for phrases, names, idioms and terms. Kept simplified forms, checked the compact Pinyin, and annotated entries with a verified reading. Daily phrases were reviewed individually. [CC BY-SA 4.0](Cassotis-CC-BY-SA-4.0.txt) |
+| [妙笔词典 / Miaob Dictionary, cobola and contributors](https://github.com/cobola/miaob-dictionary/tree/2c7725a0e89d44648b115d424a959f521b25f8c1) | 提取简体成语词目，保留万象基础表中有唯一可验证读音的词项。该项目注明词典数据源自 [Chinese-Xinhua](https://github.com/pwxcoo/chinese-xinhua)。 Extracted Simplified Chinese idiom headwords with a single verifiable reading in the Wanxiang base table. Miaob credits Chinese-Xinhua for its dictionary data. [CC BY-SA 4.0](Cassotis-CC-BY-SA-4.0.txt) |
 
 [index.json](index.json) 记录输入文件的 SHA-256、输出词表的 SHA-256 和各类别新增数。普通 APK 构建使用仓库中已生成的词表。维护者可用 `../build_dictionary.py --help` 从校验过的输入重新生成。清华文件本地保存为 `IT.txt`、`chengyu.txt` 等短文件名，两份来源许可保存为各自目录下的 `LICENSE`。CC-CEDICT 下载随上游更新，复现相同字节需要清单所列的快照。
 
 The index records SHA-256 values for the inputs and output tables, along with the counts by category. APK builds use the checked-in tables. Maintainers can use `../build_dictionary.py --help` to regenerate them from verified snapshots. Save the THUOCL inputs as short filenames such as `IT.txt` and `chengyu.txt`, with a `LICENSE` in each source folder. Reproducing the same bytes requires the dated CC-CEDICT snapshot identified in the index.
+
+新增批次的来源、校验值和净增量记录在 [expansion.json](expansion.json)。同一混输词在两种拼音里的编码只算一次。用固定快照和以下命令复算。停用某个中文批次时，在其清单条目加 `"enabled": false`，混输单独用顶层 `"include_mixed": false`。重新打包、安装并部署配置即可使用对应词表组合。
+
+[expansion.json](expansion.json) records the inputs, checksums and net additions for the extra batches. A mixed-language word counts once across both input schemes. Rebuild from the pinned snapshots with the command below. To remove a Chinese batch, set `"enabled": false` on its manifest entry. To remove mixed entries, set `"include_mixed": false` at the top level. Rebuild, install and deploy the profile.
+
+```sh
+python unified/expand_dictionary.py --rime-ice PATH_TO_ZIP --inputs PATH_TO_INPUTS --wanxiang PATH_TO_WANXIANG --thuocl PATH_TO_THUOCL
+```

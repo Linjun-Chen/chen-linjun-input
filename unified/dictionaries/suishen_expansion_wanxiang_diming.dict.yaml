@@ -1,0 +1,7008 @@
+# Rime dictionary
+# Source: Wanxiang Pinyin. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_wanxiang_diming
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+一二七团生活区	yi er qi tuan sheng huo qu	1
+一二三团生活区	yi er san tuan sheng huo qu	1
+一二六团生活区	yi er liu tuan sheng huo qu	1
+一二四团生活区	yi er si tuan sheng huo qu	1
+一休公园	yi xiu gong yuan	1
+一号桥站	yi hao qiao zhan	1
+一德路站	yi de lu zhan	1
+一街庄	yi jie zhuang	1
+丁家咀	ding jia ju	1
+丁家岗	ding jia gang	1
+丁家峪	ding jia yu	1
+丁家巷	ding jia xiang	1
+丁家房	ding jia fang	1
+丁家沟	ding jia gou	1
+丁家洲	ding jia zhou	1
+丁家湾	ding jia wan	1
+丁家营	ding jia ying	1
+丁尼亚	ding ni ya	1
+丁屋	ding wu	1
+丁山桥	ding shan qiao	1
+丁庄	ding zhuang	1
+丁村	ding cun	1
+丁目站	ding mu zhan	1
+丁蜀	ding shu	1
+丁香公园	ding xiang gong yuan	1
+七台河勃利县	qi tai he bo li xian	1
+七台河市勃利县	qi tai he shi bo li xian	1
+七台河市新兴区	qi tai he shi xin xing qu	1
+七台河市桃山区	qi tai he shi tao shan qu	1
+七台河市茄子河区	qi tai he shi qie zi he qu	1
+七台河站	qi tai he zhan	1
+七号公园	qi hao gong yuan	1
+七塔禅寺	qi ta chan si	1
+七宝教寺	qi bao jiao si	1
+七彩凤县	qi cai feng xian	1
+七里河站	qi li he zhan	1
+万向公园	wan xiang gong yuan	1
+万善寺	wan shan si	1
+万固寺	wan gu si	1
+万国公园	wan guo gong yuan	1
+万州站	wan zhou zhan	1
+万年场站	wan nian chang zhan	1
+万年社区	wan nian she qu	1
+万德站	wan de zhan	1
+万松寺	wan song si	1
+万柳公园	wan liu gong yuan	1
+万柳地区	wan liu di qu	1
+万泉公园	wan quan gong yuan	1
+万源站	wan yuan zhan	1
+万盛站	wan sheng zhan	1
+万福经济技术开发区	wan fu jing ji ji shu kai fa qu	1
+三元里站	san yuan li zhan	1
+三区九县	san qu jiu xian	1
+三区四县	san qu si xian	1
+三娘湾旅游管理区	san niang wan lv you guan li qu	1
+三家店站	san jia dian zhan	1
+三峡区	san xia qu	1
+三明大田县	san ming da tian xian	1
+三明宁化县	san ming ning hua xian	1
+三明将乐县	san ming jiang le xian	1
+三明尤溪县	san ming you xi xian	1
+三明市大田县	san ming shi da tian xian	1
+三明市宁化县	san ming shi ning hua xian	1
+三明市将乐县	san ming shi jiang le xian	1
+三明市尤溪县	san ming shi you xi xian	1
+三明市建宁县	san ming shi jian ning xian	1
+三明市明溪县	san ming shi ming xi xian	1
+三明市永安市	san ming shi yong an shi	1
+三明市沙县区	san ming shi sha xian qu	1
+三明市泰宁县	san ming shi tai ning xian	1
+三明市清流县	san ming shi qing liu xian	1
+三明建宁县	san ming jian ning xian	1
+三明明溪县	san ming ming xi xian	1
+三明沙县区	san ming sha xian qu	1
+三明泰宁县	san ming tai ning xian	1
+三明清流县	san ming qing liu xian	1
+三明高新技术产业开发区	san ming gao xin ji shu chan ye kai fa qu	1
+三星堆站	san xing dui zhan	1
+三星站	san xing zhan	1
+三林站	san lin zhan	1
+三桥站	san qiao zhan	1
+三江站	san jiang zhan	1
+三江镇站	san jiang zhen zhan	1
+三沙市南沙区	san sha shi nan sha qu	1
+三沙市西沙区	san sha shi xi sha qu	1
+三泉公园	san quan gong yuan	1
+三清山风景区	san qing shan feng jing qu	1
+三湖管理区	san hu guan li qu	1
+三潭风景区	san tan feng jing qu	1
+三石站	san shi zhan	1
+三芝区	san zhi qu	1
+三街站	san jie zhan	1
+三角山旅游度假区	san jiao shan lv you du jia qu	1
+三路站	san lu zhan	1
+三道河子	san dao he zi	1
+三门峡卢氏县	san men xia lu shi xian	1
+三门峡市义马市	san men xia shi yi ma shi	1
+三门峡市卢氏县	san men xia shi lu shi xian	1
+三门峡市渑池县	san men xia shi mian chi xian	1
+三门峡市灵宝市	san men xia shi ling bao shi	1
+三门峡渑池县	san men xia mian chi xian	1
+三门峡陕州	san men xia shan zhou	1
+三间房地区	san jian fang di qu	1
+三间房站	san jian fang zhan	1
+三阁公园	san ge gong yuan	1
+三阳路站	san yang lu zhan	1
+上下九	shang xia jiu	1
+上党经济技术开发区	shang dang jing ji ji shu kai fa qu	1
+上定林寺	shang ding lin si	1
+上封寺	shang feng si	1
+上庄地区	shang zhuang di qu	1
+上方寺	shang fang si	1
+上海崇明县	shang hai chong ming xian	1
+上海市崇明县	shang hai shi chong ming xian	1
+上海开发区	shang hai kai fa qu	1
+上海松江出口加工区	shang hai song jiang chu kou jia gong qu	1
+上海湾区高新技术产业开发区	shang hai wan qu gao xin ji shu chan ye kai fa qu	1
+上海街站	shang hai jie zhan	1
+上海路站	shang hai lu zhan	1
+上莲开发区	shang lian kai fa qu	1
+上饶万年县	shang rao wan nian xian	1
+上饶余干县	shang rao yu gan xian	1
+上饶信州	shang rao xin zhou	1
+上饶婺源县	shang rao wu yuan xian	1
+上饶市万年县	shang rao shi wan nian xian	1
+上饶市余干县	shang rao shi yu gan xian	1
+上饶市弋阳县	shang rao shi yi yang xian	1
+上饶市德兴市	shang rao shi de xing shi	1
+上饶市横峰县	shang rao shi heng feng xian	1
+上饶市玉山县	shang rao shi yu shan xian	1
+上饶市鄱阳县	shang rao shi po yang xian	1
+上饶市铅山县	shang rao shi yan shan xian	1
+上饶弋阳县	shang rao yi yang xian	1
+上饶横峰县	shang rao heng feng xian	1
+上饶玉山县	shang rao yu shan xian	1
+上饶鄱阳县	shang rao po yang xian	1
+上饶铅山县	shang rao yan shan xian	1
+下关站	xia guan zhan	1
+下客站	xia ke zhan	1
+下府经济开发区	xia fu jing ji kai fa qu	1
+下沙开发区	xia sha kai fa qu	1
+下石站	xia shi zhan	1
+下马坊站	xia ma fang zhan	1
+不是正庄	bu shi zheng zhuang	1
+与瑙冈县	yu nao gang xian	1
+东七里站	dong qi li zhan	1
+东三街站	dong san jie zhan	1
+东下堡	dong xia bao	1
+东丽公园	dong li gong yuan	1
+东丽区经济技术开发区	dong li qu jing ji ji shu kai fa qu	1
+东乡站	dong xiang zhan	1
+东云站	dong yun zhan	1
+东亭站	dong ting zhan	1
+东侨开发区	dong qiao kai fa qu	1
+东光站	dong guang zhan	1
+东八森站	dong ba sen zhan	1
+东关站	dong guan zhan	1
+东兴寺	dong xing si	1
+东兴路站	dong xing lu zhan	1
+东凤社区	dong feng she qu	1
+东北站	dong bei zhan	1
+东十里堡	dong shi li pu	1
+东升地区	dong sheng di qu	1
+东升站	dong sheng zhan	1
+东南站	dong nan zhan	1
+东团堡	dong tuan bao	1
+东圃站	dong pu zhan	1
+东坝地区	dong ba di qu	1
+东坝站	dong ba zhan	1
+东城城乡统筹发展试验区	dong cheng cheng xiang tong chou fa zhan shi yan qu	1
+东塔公园	dong ta gong yuan	1
+东太湖生态旅游度假区	dong tai hu sheng tai lv you du jia qu	1
+东孝站	dong xiao zhan	1
+东安公园	dong an gong yuan	1
+东客运站	dong ke yun zhan	1
+东山口站	dong shan kou zhan	1
+东山站	dong shan zhan	1
+东山风景区	dong shan feng jing qu	1
+东岗社区	dong gang she qu	1
+东岗站	dong gang zhan	1
+东岭农场	dong ling nong chang	1
+东岸公园	dong an gong yuan	1
+东川路站	dong chuan lu zhan	1
+东庆寺	dong qing si	1
+东所泽站	dong suo ze zhan	1
+东方红水库地区	dong fang hong shui ku di qu	1
+东方红站	dong fang hong zhan	1
+东明寺	dong ming si	1
+东村站	dong cun zhan	1
+东杜尔基	dong du er ji	1
+东段社区	dong duan she qu	1
+东河公园	dong he gong yuan	1
+东海寺	dong hai si	1
+东海站	dong hai zhan	1
+东海路站	dong hai lu zhan	1
+东涌站	dong yong zhan	1
+东渡站	dong du zhan	1
+东湖站	dong hu zhan	1
+东湖路站	dong hu lu zhan	1
+东滩站	dong tan zhan	1
+东环路站	dong huan lu zhan	1
+东禅寺	dong chan si	1
+东竹林寺	dong zhu lin si	1
+东胜西站	dong sheng xi zhan	1
+东至经济开发区	dong zhi jing ji kai fa qu	1
+东花园站	dong hua yuan zhan	1
+东营农业高新技术产业示范区	dong ying nong ye gao xin ji shu chan ye shi fan qu	1
+东营利津县	dong ying li jin xian	1
+东营市利津县	dong ying shi li jin xian	1
+东营广饶县	dong ying guang rao xian	1
+东营社区	dong ying she qu	1
+东营经济技术开发区	dong ying jing ji ji shu kai fa qu	1
+东蛇山子	dong she shan zi	1
+东郊公园	dong jiao gong yuan	1
+东郊开发区	dong jiao kai fa qu	1
+东部产业园地区	dong bu chan ye yuan di qu	1
+东郭庄站	dong guo zhuang zhan	1
+东阳站	dong yang zhan	1
+东靖路站	dong jing lu zhan	1
+东顶堡	dong ding bao	1
+东风公园	dong feng gong yuan	1
+东风农场生活区	dong feng nong chang sheng huo qu	1
+东风农场管理区	dong feng nong chang guan li qu	1
+东风地区	dong feng di qu	1
+东风路站	dong feng lu zhan	1
+东马社区	dong ma she qu	1
+东鲁社区	dong lu she qu	1
+丝路街道片区	si lu jie dao pian qu	1
+丝路驿站	si lu yi zhan	1
+两人都站	liang ren dou zhan	1
+两国站	liang guo zhan	1
+两面寺	liang mian si	1
+严家坝	yan jia ba	1
+严家桥	yan jia qiao	1
+严家湖	yan jia hu	1
+严西湖	yan xi hu	1
+中井站	zhong jing zhan	1
+中会寺	zhong hui si	1
+中兴寺	zhong xing si	1
+中兴站	zhong xing zhan	1
+中华寺	zhong hua si	1
+中华街站	zhong hua jie zhan	1
+中南站	zhong nan zhan	1
+中卫中宁县	zhong wei zhong ning xian	1
+中卫市中宁县	zhong wei shi zhong ning xian	1
+中卫市海原县	zhong wei shi hai yuan xian	1
+中卫海原县	zhong wei hai yuan xian	1
+中原路站	zhong yuan lu zhan	1
+中国佛寺	zhong guo fo si	1
+中国公园	zhong guo gong yuan	1
+中坜市	zhong li shi	1
+中埔	zhong bu	1
+中大站	zhong da zhan	1
+中学站	zhong xue zhan	1
+中宫寺	zhong gong si	1
+中寮	zhong liao	1
+中尊寺	zhong zun si	1
+中小站	zhong xiao zhan	1
+中山八站	zhong shan ba zhan	1
+中山路站	zhong shan lu zhan	1
+中岩寺	zhong yan si	1
+中延站	zhong yan zhan	1
+中建农场	zhong jian nong chang	1
+中心寺	zhong xin si	1
+中捷农场	zhong jie nong chang	1
+中正公园	zhong zheng gong yuan	1
+中津站	zhong jin zhan	1
+中濑古站	zhong lai gu zhan	1
+中石家庄	zhong shi jia zhuang	1
+中街站	zhong jie zhan	1
+丰二社区	feng er she qu	1
+丰冈站	feng gang zhan	1
+丰县经济开发区	feng xian jing ji kai fa qu	1
+丰城站	feng cheng zhan	1
+丰山站	feng shan zhan	1
+丰川站	feng chuan zhan	1
+丰庆公园	feng qing gong yuan	1
+丰景园站	feng jing yuan zhan	1
+丰滨	feng bin	1
+丰镇站	feng zhen zhan	1
+临夏回族自治州东乡族自治县	lin xia hui zu zi zhi zhou dong xiang zu zi zhi xian	1
+临夏回族自治州临夏县	lin xia hui zu zi zhi zhou lin xia xian	1
+临夏回族自治州临夏市	lin xia hui zu zi zhi zhou lin xia shi	1
+临夏回族自治州和政县	lin xia hui zu zi zhi zhou he zheng xian	1
+临夏回族自治州广河县	lin xia hui zu zi zhi zhou guang he xian	1
+临夏回族自治州康乐县	lin xia hui zu zi zhi zhou kang le xian	1
+临夏回族自治州永靖县	lin xia hui zu zi zhi zhou yong jing xian	1
+临江公园	lin jiang gong yuan	1
+临汾乡宁县	lin fen xiang ning xian	1
+临汾古县	lin fen gu xian	1
+临汾吉县	lin fen ji xian	1
+临汾大宁县	lin fen da ning xian	1
+临汾安泽县	lin fen an ze xian	1
+临汾市乡宁县	lin fen shi xiang ning xian	1
+临汾市侯马市	lin fen shi hou ma shi	1
+临汾市古县	lin fen shi gu xian	1
+临汾市吉县	lin fen shi ji xian	1
+临汾市大宁县	lin fen shi da ning xian	1
+临汾市安泽县	lin fen shi an ze xian	1
+临汾市曲沃县	lin fen shi qu wo xian	1
+临汾市永和县	lin fen shi yong he xian	1
+临汾市汾西县	lin fen shi fen xi xian	1
+临汾市洪洞县	lin fen shi hong tong xian	1
+临汾市浮山县	lin fen shi fu shan xian	1
+临汾市翼城县	lin fen shi yi cheng xian	1
+临汾市蒲县	lin fen shi pu xian	1
+临汾市襄汾县	lin fen shi xiang fen xian	1
+临汾市隰县	lin fen shi xi xian	1
+临汾市霍州市	lin fen shi huo zhou shi	1
+临汾曲沃县	lin fen qu wo xian	1
+临汾永和县	lin fen yong he xian	1
+临汾汾西县	lin fen fen xi xian	1
+临汾洪洞县	lin fen hong tong xian	1
+临汾浮山县	lin fen fu shan xian	1
+临汾站	lin fen zhan	1
+临汾经济开发区	lin fen jing ji kai fa qu	1
+临汾翼城县	lin fen yi cheng xian	1
+临汾蒲县	lin fen pu xian	1
+临汾襄汾县	lin fen xiang fen xian	1
+临汾隰县	lin fen xi xian	1
+临汾霍州	lin fen huo zhou	1
+临沂临沭县	lin yi lin shu xian	1
+临沂兰陵县	lin yi lan ling xian	1
+临沂市蒙阴县	lin yi shi meng yin xian	1
+临沂平邑县	lin yi ping yi xian	1
+临沂沂南县	lin yi yi nan xian	1
+临沂沂水县	lin yi yi shui xian	1
+临沂莒南县	lin yi ju nan xian	1
+临沂蒙阴县	lin yi meng yin xian	1
+临沂郯城县	lin yi tan cheng xian	1
+临沂高新技术产业开发区	lin yi gao xin ji shu chan ye kai fa qu	1
+临沧云县	lin cang yun xian	1
+临沧凤庆县	lin cang feng qing xian	1
+临沧市云县	lin cang shi yun xian	1
+临沧市凤庆县	lin cang shi feng qing xian	1
+临沧市永德县	lin cang shi yong de xian	1
+临沧市沧源佤族自治县	lin cang shi cang yuan wa zu zi zhi xian	1
+临沧市耿马傣族佤族自治县	lin cang shi geng ma dai zu wa zu zi zhi xian	1
+临沧市镇康县	lin cang shi zhen kang xian	1
+临沧永德县	lin cang yong de xian	1
+临沧镇康县	lin cang zhen kang xian	1
+临河里站	lin he li zhan	1
+临济寺	lin ji si	1
+临港化工园区	lin gang hua gong yuan qu	1
+临港物流园区	lin gang wu liu yuan qu	1
+临湖社区	lin hu she qu	1
+临镇	lin zhen	1
+临顿路站	lin dun lu zhan	1
+丹东市东港市	dan dong shi dong gang shi	1
+丹东市元宝区	dan dong shi yuan bao qu	1
+丹东市凤城市	dan dong shi feng cheng shi	1
+丹东市宽甸满族自治县	dan dong shi kuan dian man zu zi zhi xian	1
+丹东市振兴区	dan dong shi zhen xing qu	1
+丹东市振安区	dan dong shi zhen an qu	1
+丹凤站	dan feng zhan	1
+丹杰林寺	dan jie lin si	1
+丹萨替寺	dan sa ti si	1
+丹阳站	dan yang zhan	1
+为宗城县	wei zong cheng xian	1
+为敏政县	wei min zheng xian	1
+为汉津县	wei han jin xian	1
+为溢乐县	wei yi le xian	1
+丽华社区	li hua she qu	1
+丽园公园	li yuan gong yuan	1
+丽水云和县	li shui yun he xian	1
+丽水市云和县	li shui shi yun he xian	1
+丽水市庆元县	li shui shi qing yuan xian	1
+丽水市景宁畲族自治县	li shui shi jing ning she zu zi zhi xian	1
+丽水市松阳县	li shui shi song yang xian	1
+丽水市缙云县	li shui shi jin yun xian	1
+丽水市遂昌县	li shui shi sui chang xian	1
+丽水市青田县	li shui shi qing tian xian	1
+丽水市龙泉市	li shui shi long quan shi	1
+丽水庆元县	li shui qing yuan xian	1
+丽水松阳县	li shui song yang xian	1
+丽水缙云县	li shui jin yun xian	1
+丽水遂昌县	li shui sui chang xian	1
+丽水青田县	li shui qing tian xian	1
+丽江华坪县	li jiang hua ping xian	1
+丽江市华坪县	li jiang shi hua ping xian	1
+丽江市宁蒗彝族自治县	li jiang shi ning lang yi zu zi zhi xian	1
+丽江市永胜县	li jiang shi yong sheng xian	1
+丽江市玉龙纳西族自治县	li jiang shi yu long na xi zu zi zhi xian	1
+丽江永胜县	li jiang yong sheng xian	1
+丽江玉龙县	li jiang yu long xian	1
+丽池公园	li chi gong yuan	1
+丽港公园	li gang gong yuan	1
+乃琼寺	nai qiong si	1
+久宝寺	jiu bao si	1
+久米寺	jiu mi si	1
+久远寺	jiu yuan si	1
+义勒力特	yi le li te	1
+义县站	yi xian zhan	1
+义合社区	yi he she qu	1
+义安经济开发区	yi an jing ji kai fa qu	1
+义溜胡同	yi liu hu tong	1
+义竹	yi zhu	1
+之濑站	zhi lai zhan	1
+乌兰察布兴和县	wu lan cha bu xing he xian	1
+乌兰察布凉城县	wu lan cha bu liang cheng xian	1
+乌兰察布化德县	wu lan cha bu hua de xian	1
+乌兰察布卓资县	wu lan cha bu zhuo zi xian	1
+乌兰察布商都县	wu lan cha bu shang du xian	1
+乌兰察布察右中旗	wu lan cha bu cha you zhong qi	1
+乌兰察布察右前旗	wu lan cha bu cha you qian qi	1
+乌兰察布察右后旗	wu lan cha bu cha you hou qi	1
+乌兰察布市丰镇市	wu lan cha bu shi feng zhen shi	1
+乌兰察布市兴和县	wu lan cha bu shi xing he xian	1
+乌兰察布市凉城县	wu lan cha bu shi liang cheng xian	1
+乌兰察布市化德县	wu lan cha bu shi hua de xian	1
+乌兰察布市卓资县	wu lan cha bu shi zhuo zi xian	1
+乌兰察布市商都县	wu lan cha bu shi shang du xian	1
+乌兰察布市四子王旗	wu lan cha bu shi si zi wang qi	1
+乌兰察布市察哈尔右翼中旗	wu lan cha bu shi cha ha er you yi zhong qi	1
+乌兰察布市察哈尔右翼前旗	wu lan cha bu shi cha ha er you yi qian qi	1
+乌兰察布市察哈尔右翼后旗	wu lan cha bu shi cha ha er you yi hou qi	1
+乌北站	wu bei zhan	1
+乌山站	wu shan zhan	1
+乌岩岭自然保护区	wu yan ling zi ran bao hu qu	1
+乌拉斯台	wu la si tai	1
+乌敦套海	wu dun tao hai	1
+乌柳姆县	wu liu mu xian	1
+乌沙堡	wu sha bao	1
+乌海站	wu hai zhan	1
+乌海西站	wu hai xi zhan	1
+乌溪沙站	wu xi sha zhan	1
+乌苏站	wu su zhan	1
+乌达经济开发区	wu da jing ji kai fa qu	1
+乌鲁布铁	wu lu bu tie	1
+乌鲁木齐市乌鲁木齐县	wu lu mu qi shi wu lu mu qi xian	1
+乌鲁木齐市头屯河区	wu lu mu qi shi tou tun he qu	1
+乌鲁木齐市水磨沟区	wu lu mu qi shi shui mo gou qu	1
+乌鲁木齐市沙依巴克区	wu lu mu qi shi sha yi ba ke qu	1
+乌鲁木齐市达坂城区	wu lu mu qi shi da ban cheng qu	1
+乌鲁木齐新市	wu lu mu qi xin shi	1
+乐化站	le hua zhan	1
+乐园站	le yuan zhan	1
+乐富总站	le fu zong zhan	1
+乐山井研县	le shan jing yan xian	1
+乐山夹江县	le shan jia jiang xian	1
+乐山市井研县	le shan shi jing yan xian	1
+乐山市夹江县	le shan shi jia jiang xian	1
+乐山市峨眉山市	le shan shi e mei shan shi	1
+乐山市峨边彝族自治县	le shan shi e bian yi zu zi zhi xian	1
+乐山市沐川县	le shan shi mu chuan xian	1
+乐山市犍为县	le shan shi qian wei xian	1
+乐山市马边彝族自治县	le shan shi ma bian yi zu zi zhi xian	1
+乐山沐川县	le shan mu chuan xian	1
+乐山犍为县	le shan qian wei xian	1
+乐山站	le shan zhan	1
+乐桥站	le qiao zhan	1
+乐清站	yue qing zhan	1
+乔克托	qiao ke tuo	1
+乔司站	qiao si zhan	1
+乔家堡	qiao jia bao	1
+乔巴姆	qiao ba mu	1
+乔庄	qiao zhuang	1
+乔拉克	qiao la ke	1
+乔治堡	qiao zhi bao	1
+乔治岛	qiao zhi dao	1
+乔治湖	qiao zhi hu	1
+乔鲁姆	qiao lu mu	1
+九乡风景区	jiu xiang feng jing qu	1
+九仙山风景区	jiu xian shan feng jing qu	1
+九公里站	jiu gong li zhan	1
+九如山风景区	jiu ru shan feng jing qu	1
+九山公园	jiu shan gong yuan	1
+九峰山生态管理区	jiu feng shan sheng tai guan li qu	1
+九棵树站	jiu ke shu zhan	1
+九江修水县	jiu jiang xiu shui xian	1
+九江市修水县	jiu jiang shi xiu shui xian	1
+九江市共青城市	jiu jiang shi gong qing cheng shi	1
+九江市庐山市	jiu jiang shi lu shan shi	1
+九江市彭泽县	jiu jiang shi peng ze xian	1
+九江市德安县	jiu jiang shi de an xian	1
+九江市旅游局	jiu jiang shi lv you ju	1
+九江市武宁县	jiu jiang shi wu ning xian	1
+九江市永修县	jiu jiang shi yong xiu xian	1
+九江市湖口县	jiu jiang shi hu kou xian	1
+九江市瑞昌市	jiu jiang shi rui chang shi	1
+九江市都昌县	jiu jiang shi du chang xian	1
+九江彭泽县	jiu jiang peng ze xian	1
+九江德安县	jiu jiang de an xian	1
+九江武宁县	jiu jiang wu ning xian	1
+九江永修县	jiu jiang yong xiu xian	1
+九江湖口县	jiu jiang hu kou xian	1
+九江都昌县	jiu jiang du chang xian	1
+九洲江开发区	jiu zhou jiang kai fa qu	1
+九站公园	jiu zhan gong yuan	1
+九莲寺	jiu lian si	1
+九里山站	jiu li shan zhan	1
+九龙塘站	jiu long tang zhan	1
+九龙山风景区	jiu long shan feng jing qu	1
+九龙湾站	jiu long wan zhan	1
+乡林业站	xiang lin ye zhan	1
+乡林场	xiang lin chang	1
+乡阳乐县	xiang yang le xian	1
+二化社区	er hua she qu	1
+二十七站	er shi qi zhan	1
+二十二站	er shi er zhan	1
+二十八站	er shi ba zhan	1
+二号桥站	er hao qiao zhan	1
+二林	er lin	1
+二江寺	er jiang si	1
+二滩电站	er tan dian zhan	1
+二连边境经济技术合作区	er lian bian jing jing ji ji shu he zuo qu	1
+二道桥片区	er dao qiao pian qu	1
+于义兴县	yu yi xing xian	1
+于山风景区	yu shan feng jing qu	1
+云南省大理白族自治州	yun nan sheng da li bai zu zi zhi zhou	1
+云南省德宏傣族景颇族自治州	yun nan sheng de hong dai zu jing po zu zi zhi zhou	1
+云南省怒江傈僳族自治州	yun nan sheng nu jiang li su zu zi zhi zhou	1
+云南省文山壮族苗族自治州	yun nan sheng wen shan zhuang zu miao zu zi zhi zhou	1
+云南省楚雄彝族自治州	yun nan sheng chu xiong yi zu zi zhi zhou	1
+云南省红河哈尼族彝族自治州	yun nan sheng hong he ha ni zu yi zu zi zhi zhou	1
+云南省花卉示范园区	yun nan sheng hua hui shi fan yuan qu	1
+云南省西双版纳傣族自治州	yun nan sheng xi shuang ban na dai zu zi zhi zhou	1
+云南省迪庆藏族自治州	yun nan sheng di qing zang zu zi zhi zhou	1
+云台寺	yun tai si	1
+云塔社区	yun ta she qu	1
+云栖寺	yun qi si	1
+云泉寺	yun quan si	1
+云泉站	yun quan zhan	1
+云浮市罗定市	yun fu shi luo ding shi	1
+云浮新兴县	yun fu xin xing xian	1
+云浮郁南县	yun fu yu nan xian	1
+云湖公园	yun hu gong yuan	1
+云溪公园	yun xi gong yuan	1
+云石寺	yun shi si	1
+云陵工业开发区	yun ling gong ye kai fa qu	1
+云隐寺	yun yin si	1
+云龙寺	yun long si	1
+五一公园	wu yi gong yuan	1
+五七农场	wu qi nong chang	1
+五区三县	wu qu san xian	1
+五区八县	wu qu ba xian	1
+五区十县	wu qu shi xian	1
+五区四县	wu qu si xian	1
+五台山站	wu tai shan zhan	1
+五家站	wu jia zhan	1
+五泄风景区	wu xie feng jing qu	1
+五羊邨站	wu yang cun zhan	1
+五股区	wu gu qu	1
+五莲路站	wu lian lu zhan	1
+五里河站	wu li he zhan	1
+井儿胡同	jing er hu tong	1
+井冈山站	jing gang shan zhan	1
+井冈山经济技术开发区	jing gang shan jing ji ji shu kai fa qu	1
+井冈山自然保护区	jing gang shan zi ran bao hu qu	1
+井川站	jing chuan zhan	1
+井町站	jing ting zhan	1
+亚代尔县	ya dai er xian	1
+亚士兰县	ya shi lan xian	1
+亚布力站	ya bu li zhan	1
+亚当斯县	ya dang si xian	1
+亚沙汉县	ya sha han xian	1
+亚海堡	ya hai bao	1
+交通局站	jiao tong ju zhan	1
+京南经济开发区	jing nan jing ji kai fa qu	1
+京口社区	jing kou she qu	1
+京口经济开发区	jing kou jing ji kai fa qu	1
+亭子站	ting zi zhan	1
+亭湖新区	ting hu xin qu	1
+亳州利辛县	bo zhou li xin xian	1
+亳州市利辛县	bo zhou shi li xin xian	1
+亳州市涡阳县	bo zhou shi guo yang xian	1
+亳州市蒙城县	bo zhou shi meng cheng xian	1
+亳州涡阳县	bo zhou guo yang xian	1
+亳州蒙城县	bo zhou meng cheng xian	1
+亳州高新技术产业开发区	bo zhou gao xin ji shu chan ye kai fa qu	1
+人和公园	ren he gong yuan	1
+人民大垸农场管理区	ren min da yuan nong chang guan li qu	1
+什图姆县	shi tu mu xian	1
+仁厚社区	ren hou she qu	1
+仁和寺	ren he si	1
+仁寿寺	ren shou si	1
+仁德站	ren de zhan	1
+仁王寺	ren wang si	1
+今小町站	jin xiao ting zhan	1
+介休站	jie xiu zhan	1
+从化经济开发区	cong hua jing ji kai fa qu	1
+仓前站	cang qian zhan	1
+仓吉站	cang ji zhan	1
+仓圣公园	cang sheng gong yuan	1
+仓姑寺	cang gu si	1
+仓敷站	cang fu zhan	1
+仓边路站	cang bian lu zhan	1
+仓镇	cang zhen	1
+仔脚庄	zai jiao zhuang	1
+仙佛寺	xian fo si	1
+仙堂寺	xian tang si	1
+仙岩寺	xian yan si	1
+仙川站	xian chuan zhan	1
+仙景社区	xian jing she qu	1
+仙林站	xian lin zhan	1
+仙葫经济开发区	xian hu jing ji kai fa qu	1
+仙鹤寺	xian he si	1
+代田站	dai tian zhan	1
+代福塞站	dai fu sai zhan	1
+以郡统县	yi jun tong xian	1
+仪刑赤县	yi xing chi xian	1
+仰山寺	yang shan si	1
+仲之町站	zhong zhi ting zhan	1
+仲町站	zhong ting zhan	1
+任泽	ren ze	1
+伊吾县山南开发区	yi wu xian shan nan kai fa qu	1
+伊吾县工业加工区	yi wu xian gong ye jia gong qu	1
+伊奇洛县	yi qi luo xian	1
+伊春丰林县	yi chun feng lin xian	1
+伊春南岔县	yi chun nan cha xian	1
+伊春嘉荫县	yi chun jia yin xian	1
+伊春大箐山县	yi chun da qing shan xian	1
+伊春市丰林县	yi chun shi feng lin xian	1
+伊春市乌翠区	yi chun shi wu cui qu	1
+伊春市伊美区	yi chun shi yi mei qu	1
+伊春市南岔县	yi chun shi nan cha xian	1
+伊春市友好区	yi chun shi you hao qu	1
+伊春市嘉荫县	yi chun shi jia yin xian	1
+伊春市大箐山县	yi chun shi da qing shan xian	1
+伊春市汤旺县	yi chun shi tang wang xian	1
+伊春市金林区	yi chun shi jin lin qu	1
+伊春市铁力市	yi chun shi tie li shi	1
+伊春汤旺县	yi chun tang wang xian	1
+伊森堡	yi sen bao	1
+伊泽德县	yi ze de xian	1
+伊犁伊犁哈萨克自治州	yi li yi li ha sa ke zi zhi zhou	1
+伊犁哈萨克自治州伊宁县	yi li ha sa ke zi zhi zhou yi ning xian	1
+伊犁哈萨克自治州伊宁市	yi li ha sa ke zi zhi zhou yi ning shi	1
+伊犁哈萨克自治州奎屯市	yi li ha sa ke zi zhi zhou kui tun shi	1
+伊犁哈萨克自治州尼勒克县	yi li ha sa ke zi zhi zhou ni le ke xian	1
+伊犁哈萨克自治州巩留县	yi li ha sa ke zi zhi zhou gong liu xian	1
+伊犁哈萨克自治州新源县	yi li ha sa ke zi zhi zhou xin yuan xian	1
+伊犁哈萨克自治州昭苏县	yi li ha sa ke zi zhi zhou zhao su xian	1
+伊犁哈萨克自治州特克斯县	yi li ha sa ke zi zhi zhou te ke si xian	1
+伊犁哈萨克自治州霍城县	yi li ha sa ke zi zhi zhou huo cheng xian	1
+伊犁哈萨克自治州霍尔果斯市	yi li ha sa ke zi zhi zhou huo er guo si shi	1
+伊通公园	yi tong gong yuan	1
+伊鲁亚县	yi lu ya xian	1
+伍山石窟	wu shan shi ku	1
+伍德站	wu de zhan	1
+伏羲山风景区	fu xi shan feng jing qu	1
+伏龙寺	fu long si	1
+休兵宇县	xiu bing yu xian	1
+众泾社区	zhong jing she qu	1
+会展站	hui zhan zhan	1
+伦敦公园	lun dun gong yuan	1
+伯先公园	bo xian gong yuan	1
+伸港	shen gang	1
+低涌站	di yong zhan	1
+住吉站	zhu ji zhan	1
+佐川站	zuo chuan zhan	1
+佐敦站	zuo dun zhan	1
+佐钦寺	zuo qin si	1
+佑国寺	you guo si	1
+佑民寺	you min si	1
+佑胜教寺	you sheng jiao si	1
+佑顺寺	you shun si	1
+何园	he yuan	1
+何家店	he jia dian	1
+何家湾站	he jia wan zhan	1
+何山	he shan	1
+何山公园	he shan gong yuan	1
+何王庙	he wang miao	1
+何贤公园	he xian gong yuan	1
+佘山度假区	she shan du jia qu	1
+余姚北	yu yao bei	1
+余姚北站	yu yao bei zhan	1
+余姚江	yu yao jiang	1
+余姚站	yu yao zhan	1
+余家坪	yu jia ping	1
+余家店	yu jia dian	1
+余市町	yu shi ting	1
+余干	yu gan	1
+余干县城市社区	yu gan xian cheng shi she qu	1
+余庆堂	yu qing tang	1
+余庆楼	yu qing lou	1
+余庆里	yu qing li	1
+余杭塘	yu hang tang	1
+余杭站	yu hang zhan	1
+余淮	yu huai	1
+余粮堡	yu liang bao	1
+佛国寺	fo guo si	1
+佛图寺	fo tu si	1
+佛塔寺	fo ta si	1
+佛宝山生态综合开发区	fo bao shan sheng tai zong he kai fa qu	1
+佛宫寺	fo gong si	1
+佛山公园	fo shan gong yuan	1
+佛授记寺	fo shou ji si	1
+佛教寺	fo jiao si	1
+佛新社区	fo xin she qu	1
+佛禅寺	fo chan si	1
+佛通寺	fo tong si	1
+佛顶寺	fo ding si	1
+你在单县	ni zai shan xian	1
+你在蓟县	ni zai ji xian	1
+佩尼佩县	pei ni pei xian	1
+佩陶克县	pei tao ke xian	1
+佳木斯市东风区	jia mu si shi dong feng qu	1
+佳木斯市前进区	jia mu si shi qian jin qu	1
+佳木斯市同江市	jia mu si shi tong jiang shi	1
+佳木斯市向阳区	jia mu si shi xiang yang qu	1
+佳木斯市富锦市	jia mu si shi fu jin shi	1
+佳木斯市抚远市	jia mu si shi fu yuan shi	1
+佳木斯市桦南县	jia mu si shi hua nan xian	1
+佳木斯市桦川县	jia mu si shi hua chuan xian	1
+佳木斯市汤原县	jia mu si shi tang yuan xian	1
+佳木斯桦南县	jia mu si hua nan xian	1
+佳木斯桦川县	jia mu si hua chuan xian	1
+佳木斯汤原县	jia mu si tang yuan xian	1
+侏儒山街道成功片区	zhu ru shan jie dao cheng gong pian qu	1
+侏儒山街道洪北片区	zhu ru shan jie dao hong bei pian qu	1
+依牛堡	yi niu bao	1
+侨州郡县	qiao zhou jun xian	1
+侯马北站	hou ma bei zhan	1
+侯马站	hou ma zhan	1
+保兴社区	bao xing she qu	1
+保利公园	bao li gong yuan	1
+保定博野县	bao ding bo ye xian	1
+保定国家高新区	bao ding guo jia gao xin qu	1
+保定安新县	bao ding an xin xian	1
+保定定州	bao ding ding zhou	1
+保定容城县	bao ding rong cheng xian	1
+保定市博野县	bao ding shi bo ye xian	1
+保定市唐县	bao ding shi tang xian	1
+保定市安国市	bao ding shi an guo shi	1
+保定市安新县	bao ding shi an xin xian	1
+保定市定兴县	bao ding shi ding xing xian	1
+保定市定州市	bao ding shi ding zhou shi	1
+保定市容城县	bao ding shi rong cheng xian	1
+保定市曲阳县	bao ding shi qu yang xian	1
+保定市望都县	bao ding shi wang du xian	1
+保定市涞水县	bao ding shi lai shui xian	1
+保定市涞源县	bao ding shi lai yuan xian	1
+保定市涿州市	bao ding shi zhuo zhou shi	1
+保定市蠡县	bao ding shi li xian	1
+保定市阜平县	bao ding shi fu ping xian	1
+保定市雄县	bao ding shi xiong xian	1
+保定市顺平县	bao ding shi shun ping xian	1
+保定市高碑店市	bao ding shi gao bei dian shi	1
+保定市高阳县	bao ding shi gao yang xian	1
+保定曲阳县	bao ding qu yang xian	1
+保定望都县	bao ding wang du xian	1
+保定涞水县	bao ding lai shui xian	1
+保定涞源县	bao ding lai yuan xian	1
+保定阜平县	bao ding fu ping xian	1
+保定雄县	bao ding xiong xian	1
+保定顺平县	bao ding shun ping xian	1
+保定高新技术产业开发区	bao ding gao xin ji shu chan ye kai fa qu	1
+保定高阳县	bao ding gao yang xian	1
+保山市施甸县	bao shan shi shi dian xian	1
+保山市昌宁县	bao shan shi chang ning xian	1
+保山市腾冲市	bao shan shi teng chong shi	1
+保山市龙陵县	bao shan shi long ling xian	1
+保山施甸县	bao shan shi dian xian	1
+保山昌宁县	bao shan chang ning xian	1
+保山龙陵县	bao shan long ling xian	1
+保护开发区	bao hu kai fa qu	1
+保町站	bao ting zhan	1
+保税区站	bao shui qu zhan	1
+信阳光山县	xin yang guang shan xian	1
+信阳商城县	xin yang shang cheng xian	1
+信阳固始县	xin yang gu shi xian	1
+信阳市商城县	xin yang shi shang cheng xian	1
+信阳市固始县	xin yang shi gu shi xian	1
+信阳市息县	xin yang shi xi xian	1
+信阳市淮滨县	xin yang shi huai bin xian	1
+信阳市潢川县	xin yang shi huang chuan xian	1
+信阳市罗山县	xin yang shi luo shan xian	1
+信阳淮滨县	xin yang huai bin xian	1
+信阳潢川县	xin yang huang chuan xian	1
+信阳罗山县	xin yang luo shan xian	1
+信阳高新技术产业开发区	xin yang gao xin ji shu chan ye kai fa qu	1
+修德寺	xiu de si	1
+俸伯站	feng bo zhan	1
+候机楼站	hou ji lou zhan	1
+倪利克县	ni li ke xian	1
+储气站	chu qi zhan	1
+儋州临高县	dan zhou lin gao xian	1
+儋州定安县	dan zhou ding an xian	1
+儋州屯昌县	dan zhou tun chang xian	1
+儋州市万宁市	dan zhou shi wan ning shi	1
+儋州市东方市	dan zhou shi dong fang shi	1
+儋州市临高县	dan zhou shi lin gao xian	1
+儋州市乐东黎族自治县	dan zhou shi le dong li zu zi zhi xian	1
+儋州市五指山市	dan zhou shi wu zhi shan shi	1
+儋州市保亭黎族苗族自治县	dan zhou shi bao ting li zu miao zu zi zhi xian	1
+儋州市定安县	dan zhou shi ding an xian	1
+儋州市屯昌县	dan zhou shi tun chang xian	1
+儋州市文昌市	dan zhou shi wen chang shi	1
+儋州市昌江黎族自治县	dan zhou shi chang jiang li zu zi zhi xian	1
+儋州市澄迈县	dan zhou shi cheng mai xian	1
+儋州市琼中黎族苗族自治县	dan zhou shi qiong zhong li zu miao zu zi zhi xian	1
+儋州市琼海市	dan zhou shi qiong hai shi	1
+儋州市白沙黎族自治县	dan zhou shi bai sha li zu zi zhi xian	1
+儋州市陵水黎族自治县	dan zhou shi ling shui li zu zi zhi xian	1
+儋州澄迈县	dan zhou cheng mai xian	1
+元亨寺	yuan heng si	1
+元兴寺	yuan xing si	1
+元山寺	yuan shan si	1
+元町公园	yuan ting gong yuan	1
+元通站	yuan tong zhan	1
+兆园社区	zhao yuan she qu	1
+兆康站	zhao kang zhan	1
+兆麟街道地区	zhao lin jie dao di qu	1
+先进制造业开发区	xian jin zhi zao ye kai fa qu	1
+光化寺	guang hua si	1
+光华门站	guang hua men zhan	1
+光启公园	guang qi gong yuan	1
+光明站	guang ming zhan	1
+光明路站	guang ming lu zhan	1
+光谷站	guang gu zhan	1
+克伦堡	ke lun bao	1
+克伯森县	ke bo sen xian	1
+克孜勒苏柯尔克孜自治州乌恰县	ke zi le su ke er ke zi zi zhi zhou wu qia xian	1
+克孜勒苏柯尔克孜自治州阿克陶县	ke zi le su ke er ke zi zi zhi zhou a ke tao xian	1
+克孜勒苏柯尔克孜自治州阿合奇县	ke zi le su ke er ke zi zi zhi zhou a he qi xian	1
+克孜勒苏柯尔克孜自治州阿图什市	ke zi le su ke er ke zi zi zhi zhou a tu shi shi	1
+克容诺县	ke rong nuo xian	1
+克拉玛依市乌尔禾区	ke la ma yi shi wu er he qu	1
+克拉玛依市克拉玛依区	ke la ma yi shi ke la ma yi qu	1
+克拉玛依市独山子区	ke la ma yi shi du shan zi qu	1
+克拉玛依市白碱滩区	ke la ma yi shi bai jian tan qu	1
+兖州站	yan zhou zhan	1
+党家庄站	dang jia zhuang zhan	1
+全州市完山区	quan zhou shi wan shan qu	1
+全运路站	quan yun lu zhan	1
+八大公山	ba da gong shan	1
+八德区	ba de qu	1
+八里堡	ba li bao	1
+八里庄站	ba li zhuang zhan	1
+八音在县	ba yin zai xian	1
+公主堡	gong zhu bao	1
+公主岭站	gong zhu ling zhan	1
+公安局站	gong an ju zhan	1
+公庄站	gong zhuang zhan	1
+公所站	gong suo zhan	1
+公汽站	gong qi zhan	1
+公益公园	gong yi gong yuan	1
+六合北站	liu he bei zhan	1
+六合垸管理区	liu he yuan guan li qu	1
+六合开发区	liu he kai fa qu	1
+六型社区	liu xing she qu	1
+六甲区	liu jia qu	1
+六甲站	liu jia zhan	1
+六盘水市六枝特区	liu pan shui shi liu zhi te qu	1
+六盘水市水城区	liu pan shui shi shui cheng qu	1
+六盘水市盘州市	liu pan shui shi pan zhou shi	1
+六盘水水城县	liu pan shui shui cheng xian	1
+六盘水盘州	liu pan shui pan zhou	1
+六里坪站	liu li ping zhan	1
+六龟区	liu gui qu	1
+兰山公园	lan shan gong yuan	1
+兰州北站	lan zhou bei zhan	1
+兰州市永登县	lan zhou shi yong deng xian	1
+兰州市皋兰县	lan zhou shi gao lan xian	1
+兰州开发区	lan zhou kai fa qu	1
+兰州榆中县	lan zhou yu zhong xian	1
+兰州永登县	lan zhou yong deng xian	1
+兰州皋兰县	lan zhou gao lan xian	1
+兰森姆县	lan sen mu xian	1
+兰浦尔县	lan pu er xian	1
+兰西	lan xi	1
+关口站	guan kou zhan	1
+关山站	guan shan zhan	1
+关帝庙站	guan di miao zhan	1
+关林站	guan lin zhan	1
+关西站	guan xi zhan	1
+兴丰社区	xing feng she qu	1
+兴义站	xing yi zhan	1
+兴化寺	xing hua si	1
+兴华公园	xing hua gong yuan	1
+兴卫村站	xing wei cun zhan	1
+兴县经济技术开发区	xing xian jing ji ji shu kai fa qu	1
+兴和	xing he	1
+兴唐寺	xing tang si	1
+兴善寺	xing shan si	1
+兴城滨海经济区	xing cheng bin hai jing ji qu	1
+兴城飞地经济区	xing cheng fei di jing ji qu	1
+兴安盟扎赉特旗	xing an meng zha lai te qi	1
+兴安盟科右中旗	xing an meng ke you zhong qi	1
+兴安盟科右前旗	xing an meng ke you qian qi	1
+兴安盟科尔沁右翼中旗	xing an meng ke er qin you yi zhong qi	1
+兴安盟科尔沁右翼前旗	xing an meng ke er qin you yi qian qi	1
+兴安盟突泉县	xing an meng tu quan xian	1
+兴安盟经济技术开发区	xing an meng jing ji ji shu kai fa qu	1
+兴安盟阿尔山市	xing an meng a er shan shi	1
+兴实达县	xing shi da xian	1
+兴工街站	xing gong jie zhan	1
+兴德寺	xing de si	1
+兴海社区	xing hai she qu	1
+兴涛社区	xing tao she qu	1
+兴源寺	xing yuan si	1
+兴轮寺	xing lun si	1
+兴镇	xing zhen	1
+兴隆堡	xing long bao	1
+兴隆山站	xing long shan zhan	1
+兴隆站	xing long zhan	1
+兵团一三零团分部生活区	bing tuan yi san ling tuan fen bu sheng huo qu	1
+兵团一二五团分部生活区	bing tuan yi er wu tuan fen bu sheng huo qu	1
+兵团一二八团分部生活区	bing tuan yi er ba tuan fen bu sheng huo qu	1
+内江威远县	nei jiang wei yuan xian	1
+内江市隆昌市	nei jiang shi long chang shi	1
+内江资中县	nei jiang zi zhong xian	1
+内蒙古和林格尔新区	nei meng gu he lin ge er xin qu	1
+内蒙古自治区乌兰察布市	nei meng gu zi zhi qu wu lan cha bu shi	1
+内蒙古自治区乌海市	nei meng gu zi zhi qu wu hai shi	1
+内蒙古自治区包头市	nei meng gu zi zhi qu bao tou shi	1
+内蒙古自治区呼伦贝尔市	nei meng gu zi zhi qu hu lun bei er shi	1
+内蒙古自治区呼和浩特市	nei meng gu zi zhi qu hu he hao te shi	1
+内蒙古自治区巴彦淖尔市	nei meng gu zi zhi qu ba yan nao er shi	1
+内蒙古自治区赤峰市	nei meng gu zi zhi qu chi feng shi	1
+内蒙古自治区通辽市	nei meng gu zi zhi qu tong liao shi	1
+内蒙古自治区鄂尔多斯市	nei meng gu zi zhi qu e er duo si shi	1
+内蒙古赤峰商贸服务物流园区	nei meng gu chi feng shang mao fu wu wu liu yuan qu	1
+冉屯路站	ran tun lu zhan	1
+冉庄	ran zhuang	1
+冉魏	ran wei	1
+军营站	jun ying zhan	1
+农业强县	nong ye qiang xian	1
+农业路站	nong ye lu zhan	1
+农大路站	nong da lu zhan	1
+农村改革发展综合试验核心区	nong cun gai ge fa zhan zong he shi yan he xin qu	1
+农林场	nong lin chang	1
+农禅寺	nong chan si	1
+农讲所站	nong jiang suo zhan	1
+冬山	dong shan	1
+冯家口	feng jia kou	1
+冯家坪	feng jia ping	1
+冯家山	feng jia shan	1
+冯家畈	feng jia fan	1
+冯村	feng cun	1
+冷古寺	leng gu si	1
+净住寺	jing zhu si	1
+净因寺	jing yin si	1
+净妙寺	jing miao si	1
+净影寺	jing ying si	1
+净慈禅寺	jing ci chan si	1
+净慧寺	jing hui si	1
+净月公园	jing yue gong yuan	1
+净觉寺	jing jue si	1
+净闲寺	jing xian si	1
+凉山彝族自治州会东县	liang shan yi zu zi zhi zhou hui dong xian	1
+凉山彝族自治州会理市	liang shan yi zu zi zhi zhou hui li shi	1
+凉山彝族自治州冕宁县	liang shan yi zu zi zhi zhou mian ning xian	1
+凉山彝族自治州喜德县	liang shan yi zu zi zhi zhou xi de xian	1
+凉山彝族自治州宁南县	liang shan yi zu zi zhi zhou ning nan xian	1
+凉山彝族自治州布拖县	liang shan yi zu zi zhi zhou bu tuo xian	1
+凉山彝族自治州德昌县	liang shan yi zu zi zhi zhou de chang xian	1
+凉山彝族自治州昭觉县	liang shan yi zu zi zhi zhou zhao jue xian	1
+凉山彝族自治州普格县	liang shan yi zu zi zhi zhou pu ge xian	1
+凉山彝族自治州木里藏族自治县	liang shan yi zu zi zhi zhou mu li zang zu zi zhi xian	1
+凉山彝族自治州甘洛县	liang shan yi zu zi zhi zhou gan luo xian	1
+凉山彝族自治州盐源县	liang shan yi zu zi zhi zhou yan yuan xian	1
+凉山彝族自治州美姑县	liang shan yi zu zi zhi zhou mei gu xian	1
+凉山彝族自治州西昌市	liang shan yi zu zi zhi zhou xi chang shi	1
+凉山彝族自治州越西县	liang shan yi zu zi zhi zhou yue xi xian	1
+凉山彝族自治州金阳县	liang shan yi zu zi zhi zhou jin yang xian	1
+凉山彝族自治州雷波县	liang shan yi zu zi zhi zhou lei bo xian	1
+凉水河子	liang shui he zi	1
+凌翔社区	ling xiang she qu	1
+减河公园	jian he gong yuan	1
+凤凰山站	feng huang shan zhan	1
+凤凰站	feng huang zhan	1
+凤凰路站	feng huang lu zhan	1
+凤山站	feng shan zhan	1
+凤岭公园	feng ling gong yuan	1
+凤德公园	feng de gong yuan	1
+凤阳站	feng yang zhan	1
+凤霞社区	feng xia she qu	1
+凤鸣谷风景区	feng ming gu feng jing qu	1
+凯内迪县	kai nei di xian	1
+凯里站	kai li zhan	1
+出町柳站	chu ting liu zhan	1
+切杰尔县	qie jie er xian	1
+刘村	liu cun	1
+刘湖	liu hu	1
+利斯勒县	li si le xian	1
+利斯堡	li si bao	1
+利斯尔县	li si er xian	1
+利普诺县	li pu nuo xian	1
+利群社区	li qun she qu	1
+别德马县	bie de ma xian	1
+到枣庄	dao zao zhuang	1
+前东社区	qian dong she qu	1
+前圆恩寺	qian yuan en si	1
+前场站	qian chang zhan	1
+前大彦站	qian da yan zhan	1
+前寨社区	qian zhai she qu	1
+前山公园	qian shan gong yuan	1
+前山总站	qian shan zong zhan	1
+前山站	qian shan zhan	1
+前海开发区	qian hai kai fa qu	1
+前湖公园	qian hu gong yuan	1
+前田站	qian tian zhan	1
+前进站	qian jin zhan	1
+剑川路站	jian chuan lu zhan	1
+剑潭公园	jian tan gong yuan	1
+劝修寺	quan xiu si	1
+加列尼站	jia lie ni zhan	1
+加尔兰县	jia er lan xian	1
+加拿逸县	jia na yi xian	1
+加昌站	jia chang zhan	1
+加津佐站	jia jin zuo zhan	1
+加茂站	jia mao zhan	1
+动步公园	dong bu gong yuan	1
+动物公园	dong wu gong yuan	1
+努瓦耶站	nu wa ye zhan	1
+努维永县	nu wei yong xian	1
+努维永站	nu wei yong zhan	1
+劳恩堡	lao en bao	1
+劳西茨县	lao xi ci xian	1
+勒安纳县	le an na xian	1
+勒维恩县	le wei en xian	1
+勺湖公园	shao hu gong yuan	1
+包头固阳县	bao tou gu yang xian	1
+包头市固阳县	bao tou shi gu yang xian	1
+包头市土默特右旗	bao tou shi tu mo te you qi	1
+包头市白云鄂博矿区	bao tou shi bai yun e bo kuang qu	1
+包头市石拐区	bao tou shi shi guai qu	1
+包头市达尔罕茂明安联合旗	bao tou shi da er han mao ming an lian he qi	1
+包头稀土高新技术产业开发区	bao tou xi tu gao xin ji shu chan ye kai fa qu	1
+包头达尔罕茂明安联合旗	bao tou da er han mao ming an lian he qi	1
+包山寺	bao shan si	1
+包河公园	bao he gong yuan	1
+包集	bao ji	1
+化城寺	hua cheng si	1
+化度寺	hua du si	1
+化成寺	hua cheng si	1
+北京密云县	bei jing mi yun xian	1
+北京市宣武区	bei jing shi xuan wu qu	1
+北京经济技术开发区	bei jing jing ji ji shu kai fa qu	1
+北京路站	bei jing lu zhan	1
+北仓站	bei cang zhan	1
+北关站	bei guan zhan	1
+北兴农场	bei xing nong chang	1
+北加油站	bei jia you zhan	1
+北吉样寺	bei ji yang si	1
+北四家子	bei si jia zi	1
+北坞公园	bei wu gong yuan	1
+北塔公园	bei ta gong yuan	1
+北宅站	bei zhai zhan	1
+北安公园	bei an gong yuan	1
+北安站	bei an zhan	1
+北山寺	bei shan si	1
+北山站	bei shan zhan	1
+北山风景区	bei shan feng jing qu	1
+北岗街道地区	bei gang jie dao di qu	1
+北影社区	bei ying she qu	1
+北新站	bei xin zhan	1
+北桥站	bei qiao zhan	1
+北段社区	bei duan she qu	1
+北泽站	bei ze zhan	1
+北海合浦县	bei hai he pu xian	1
+北湖科技开发区	bei hu ke ji kai fa qu	1
+北湖风景管理区	bei hu feng jing guan li qu	1
+北滘公园	bei jiao gong yuan	1
+北滘站	bei jiao zhan	1
+北碚公园	bei bei gong yuan	1
+北碚站	bei bei zhan	1
+北禅寺	bei chan si	1
+北舟冈站	bei zhou gang zhan	1
+北藤冈站	bei teng gang zhan	1
+北街站	bei jie zhan	1
+北辛堡	bei xin bao	1
+北辰开发区	bei chen kai fa qu	1
+北郊公园	bei jiao gong yuan	1
+北郊农场	bei jiao nong chang	1
+北郊站	bei jiao zhan	1
+匹斯堡	pi si bao	1
+区勒祖县	qu le zu xian	1
+区埃丹县	qu ai dan xian	1
+区埃坦县	qu ai tan xian	1
+区客运站	qu ke yun zhan	1
+区庄站	ou zhuang zhan	1
+区总站	qu zong zhan	1
+区政府站	qu zheng fu zhan	1
+区朗塔县	qu lang ta xian	1
+区段站	qu duan zhan	1
+区气象站	qu qi xiang zhan	1
+区绍尼县	qu shao ni xian	1
+区若恩县	qu ruo en xian	1
+区防疫站	qu fang yi zhan	1
+医院东站	yi yuan dong zhan	1
+十八里店地区	shi ba li dian di qu	1
+十堰工业新区	shi yan gong ye xin qu	1
+十堰市丹江口市	shi yan shi dan jiang kou shi	1
+十堰市竹山县	shi yan shi zhu shan xian	1
+十堰市竹溪县	shi yan shi zhu xi xian	1
+十堰市郧西县	shi yan shi yun xi xian	1
+十堰竹山县	shi yan zhu shan xian	1
+十堰竹溪县	shi yan zhu xi xian	1
+十堰郧西县	shi yan yun xi xian	1
+十大名寺	shi da ming si	1
+十川站	shi chuan zhan	1
+十普寺	shi pu si	1
+十渡站	shi du zhan	1
+十里河站	shi li he zhan	1
+十里站	shi li zhan	1
+十里铺站	shi li pu zhan	1
+千佛山站	qian fo shan zhan	1
+千佛山风景区	qian fo shan feng jing qu	1
+千像寺	qian xiang si	1
+千石站	qian shi zhan	1
+千童公园	qian tong gong yuan	1
+千鸟湖风景区	qian niao hu feng jing qu	1
+午山社区	wu shan she qu	1
+半坡站	ban po zhan	1
+半山寺	ban shan si	1
+华业苑	hua ye yuan	1
+华中桥	hua zhong qiao	1
+华中里	hua zhong li	1
+华亭寺	hua ting si	1
+华侨管理区	hua qiao guan li qu	1
+华北站	hua bei zhan	1
+华口	hua kou	1
+华员邨	hua yuan cun	1
+华地	hua di	1
+华城	hua cheng	1
+华天	hua tian	1
+华宁路站	hua ning lu zhan	1
+华安站	hua an zhan	1
+华家堡	hua jia bao	1
+华容	hua rong	1
+华山公园	hua shan gong yuan	1
+华山站	hua shan zhan	1
+华岳	hua yue	1
+华川	hua chuan	1
+华州	hua zhou	1
+华州西	hua zhou xi	1
+华师站	hua shi zhan	1
+华明总站	hua ming zong zhan	1
+华景	hua jing	1
+华泉社区	hua quan she qu	1
+华洲	hua zhou	1
+华洲城	hua zhou cheng	1
+华盛顿站	hua sheng dun zhan	1
+华祖庵	hua zu an	1
+华罗庚高新区	hua luo geng gao xin qu	1
+华荣	hua rong	1
+华莹山	hua ying shan	1
+华蓥	hua ying	1
+华越楼	hua yue lou	1
+华银城	hua yin cheng	1
+华阳	hua yang	1
+华阳公园	hua yang gong yuan	1
+华阳站	hua yang zhan	1
+华阴	hua yin	1
+华阴农场	hua yin nong chang	1
+华顶	hua ding	1
+南七里站	nan qi li zhan	1
+南京公园	nan jing gong yuan	1
+南京市物价局	nan jing shi wu jia ju	1
+南京市白下区	nan jing shi bai xia qu	1
+南京浦口高新技术产业开发区	nan jing pu kou gao xin ji shu chan ye kai fa qu	1
+南京经济技术开发区	nan jing jing ji ji shu kai fa qu	1
+南仓站	nan cang zhan	1
+南充仪陇县	nan chong yi long xian	1
+南充南部县	nan chong nan bu xian	1
+南充市仪陇县	nan chong shi yi long xian	1
+南充市南部县	nan chong shi nan bu xian	1
+南充市营山县	nan chong shi ying shan xian	1
+南充市蓬安县	nan chong shi peng an xian	1
+南充市西充县	nan chong shi xi chong xian	1
+南充市阆中市	nan chong shi lang zhong shi	1
+南充营山县	nan chong ying shan xian	1
+南充蓬安县	nan chong peng an xian	1
+南充西充县	nan chong xi chong xian	1
+南关站	nan guan zhan	1
+南农场	nan nong chang	1
+南加油站	nan jia you zhan	1
+南口地区	nan kou di qu	1
+南台寺	nan tai si	1
+南吉祥寺	nan ji xiang si	1
+南园公园	nan yuan gong yuan	1
+南堡经济开发区	nan bao jing ji kai fa qu	1
+南大寺	nan da si	1
+南大寺站	nan da si zhan	1
+南大港管理区	nan da gang guan li qu	1
+南宁上林县	nan ning shang lin xian	1
+南宁华侨投资区	nan ning hua qiao tou zi qu	1
+南宁宾阳县	nan ning bin yang xian	1
+南宁市上林县	nan ning shi shang lin xian	1
+南宁市宾阳县	nan ning shi bin yang xian	1
+南宁市横州市	nan ning shi heng zhou shi	1
+南宁市隆安县	nan ning shi long an xian	1
+南宁横州	nan ning heng zhou	1
+南宁隆安县	nan ning long an xian	1
+南宁马山县	nan ning ma shan xian	1
+南宗寺	nan zong si	1
+南客站	nan ke zhan	1
+南宫山站	nan gong shan zhan	1
+南宫旅游景区	nan gong lv you jing qu	1
+南屏公园	nan ping gong yuan	1
+南岗站	nan gang zhan	1
+南岸新区	nan an xin qu	1
+南川站	nan chuan zhan	1
+南平光泽县	nan ping guang ze xian	1
+南平市光泽县	nan ping shi guang ze xian	1
+南平市建瓯市	nan ping shi jian ou shi	1
+南平市政和县	nan ping shi zheng he xian	1
+南平市松溪县	nan ping shi song xi xian	1
+南平市武夷山市	nan ping shi wu yi shan shi	1
+南平市浦城县	nan ping shi pu cheng xian	1
+南平市邵武市	nan ping shi shao wu shi	1
+南平市顺昌县	nan ping shi shun chang xian	1
+南平政和县	nan ping zheng he xian	1
+南平松溪县	nan ping song xi xian	1
+南平浦城县	nan ping pu cheng xian	1
+南平顺昌县	nan ping shun chang xian	1
+南新农场	nan xin nong chang	1
+南施街站	nan shi jie zhan	1
+南昆山生态旅游区	nan kun shan sheng tai lv you qu	1
+南昌北站	nan chang bei zhan	1
+南昌南昌县	nan chang nan chang xian	1
+南昌安义县	nan chang an yi xian	1
+南昌市安义县	nan chang shi an yi xian	1
+南昌市红谷滩区	nan chang shi hong gu tan qu	1
+南昌市进贤县	nan chang shi jin xian xian	1
+南昌进贤县	nan chang jin xian xian	1
+南普公园	nan pu gong yuan	1
+南村站	nan cun zhan	1
+南桂路站	nan gui lu zhan	1
+南楼站	nan lou zhan	1
+南沙河站	nan sha he zhan	1
+南河公园	nan he gong yuan	1
+南泉寺	nan quan si	1
+南法信地区	nan fa xin di qu	1
+南法信站	nan fa xin zhan	1
+南洲站	nan zhou zhan	1
+南浦站	nan pu zhan	1
+南湖站	nan hu zhan	1
+南湾街片区	nan wan jie pian qu	1
+南溪公园	nan xi gong yuan	1
+南溪站	nan xi zhan	1
+南滨公园	nan bin gong yuan	1
+南田农场	nan tian nong chang	1
+南町站	nan ting zhan	1
+南疃社区	nan tuan she qu	1
+南码头站	nan ma tou zhan	1
+南磨房地区	nan mo fang di qu	1
+南票飞地经济区	nan piao fei di jing ji qu	1
+南站北站	nan zhan bei zhan	1
+南翔北站	nan xiang bei zhan	1
+南苑公园	nan yuan gong yuan	1
+南茨木站	nan ci mu zhan	1
+南蒂塔县	nan di ta xian	1
+南谯	nan qiao	1
+南通外向型农业开发区	nan tong wai xiang xing nong ye kai fa qu	1
+南通如东县	nan tong ru dong xian	1
+南通市启东市	nan tong shi qi dong shi	1
+南通市如东县	nan tong shi ru dong xian	1
+南通市如皋市	nan tong shi ru gao shi	1
+南通市海安市	nan tong shi hai an shi	1
+南通市海门区	nan tong shi hai men qu	1
+南通市海门区临江新区	nan tong shi hai men qu lin jiang xin qu	1
+南通市海门区经济技术开发区	nan tong shi hai men qu jing ji ji shu kai fa qu	1
+南通经济技术开发区	nan tong jing ji ji shu kai fa qu	1
+南邵站	nan shao zhan	1
+南阳内乡县	nan yang nei xiang xian	1
+南阳南召县	nan yang nan zhao xian	1
+南阳唐河县	nan yang tang he xian	1
+南阳市唐河县	nan yang shi tang he xian	1
+南阳市城乡一体化示范区	nan yang shi cheng xiang yi ti hua shi fan qu	1
+南阳市新野县	nan yang shi xin ye xian	1
+南阳市桐柏县	nan yang shi tong bai xian	1
+南阳市社旗县	nan yang shi she qi xian	1
+南阳市邓州市	nan yang shi deng zhou shi	1
+南阳市镇平县	nan yang shi zhen ping xian	1
+南阳新野县	nan yang xin ye xian	1
+南阳方城县	nan yang fang cheng xian	1
+南阳桐柏县	nan yang tong bai xian	1
+南阳淅川县	nan yang xi chuan xian	1
+南阳社旗	nan yang she qi	1
+南阳社旗县	nan yang she qi xian	1
+南阳西峡县	nan yang xi xia xian	1
+南阳路站	nan yang lu zhan	1
+南阳镇平县	nan yang zhen ping xian	1
+南阳高新技术产业开发区	nan yang gao xin ji shu chan ye kai fa qu	1
+南馆公园	nan guan gong yuan	1
+南麻社区	nan ma she qu	1
+博乐站	bo le zhan	1
+博克图站	bo ke tu zhan	1
+博吉亚县	bo ji ya xian	1
+博尔塔拉蒙古自治州博乐市	bo er ta la meng gu zi zhi zhou bo le shi	1
+博尔塔拉蒙古自治州温泉县	bo er ta la meng gu zi zhi zhou wen quan xian	1
+博尔塔拉蒙古自治州精河县	bo er ta la meng gu zi zhi zhou jing he xian	1
+博尔塔拉蒙古自治州阿拉山口市	bo er ta la meng gu zi zhi zhou a la shan kou shi	1
+博望高新技术产业开发区	bo wang gao xin ji shu chan ye kai fa qu	1
+卜尔汉图	bu er han tu	1
+卡佩伦县	ka pei lun xian	1
+卡卢马县	ka lu ma xian	1
+卡恰尔县	ka qia er xian	1
+卡斯堡	ka si bao	1
+卡洛莫县	ka luo mo xian	1
+卡若	ka ruo	1
+卢利克县	lu li ke xian	1
+卢嫩堡	lu nen bao	1
+卢泽恩县	lu ze en xian	1
+卧龙堡	wo long bao	1
+卧龙岗站	wo long gang zhan	1
+卧龙站	wo long zhan	1
+卫东站	wei dong zhan	1
+卫光街站	wei guang jie zhan	1
+卫星湖	wei xing hu	1
+卫武营	wei wu ying	1
+卫河	wei he	1
+卫辉仓	wei hui cang	1
+卫道观	wei dao guan	1
+卫门府	wei men fu	1
+即戈瓦县	ji ge wa xian	1
+厂洼社区	chang wa she qu	1
+厄奈姆县	e nai mu xian	1
+厚木站	hou mu zhan	1
+原之町站	yuan zhi ting zhan	1
+原平市石豹沟煤矿工矿区	yuan ping shi shi bao gou mei kuang gong kuang qu	1
+原平站	yuan ping zhan	1
+原平经济技术开发区	yuan ping jing ji ji shu kai fa qu	1
+原火车站	yuan huo che zhan	1
+原町站	yuan ting zhan	1
+原筑摩县	yuan zhu mo xian	1
+原起寺	yuan qi si	1
+厦门公园	xia men gong yuan	1
+厦门海沧保税港区	xia men hai cang bao shui gang qu	1
+去新安县	qu xin an xian	1
+去枣庄	qu zao zhuang	1
+去长安县	qu chang an xian	1
+县三草县	xian san cao xian	1
+县九德县	xian jiu de xian	1
+县交川县	xian jiao chuan xian	1
+县仙福县	xian xian fu xian	1
+县代英县	xian dai ying xian	1
+县伯太县	xian bo tai xian	1
+县克伦县	xian ke lun xian	1
+县公路站	xian gong lu zhan	1
+县兽医站	xian shou yi zhan	1
+县加油站	xian jia you zhan	1
+县博昌县	xian bo chang xian	1
+县后站	xian hou zhan	1
+县和川县	xian he chuan xian	1
+县土肥站	xian tu fei zhan	1
+县大牟县	xian da mou xian	1
+县安志县	xian an zhi xian	1
+县客运站	xian ke yun zhan	1
+县尼崎县	xian ni qi xian	1
+县峰冈县	xian feng gang xian	1
+县平嘉县	xian ping jia xian	1
+县广牧县	xian guang mu xian	1
+县庆昌县	xian qing chang xian	1
+县廉昌县	xian lian chang xian	1
+县彦根县	xian yan gen xian	1
+县思蓉县	xian si rong xian	1
+县戈瓦县	xian ge wa xian	1
+县曼柏县	xian man bai xian	1
+县杼秋县	xian zhu qiu xian	1
+县植保站	xian zhi bao zhan	1
+县水文站	xian shui wen zhan	1
+县永穆县	xian yong mu xian	1
+县永绥县	xian yong sui xian	1
+县汉广县	xian han guang xian	1
+县洋川县	xian yang chuan xian	1
+县特产场场区	xian te chan chang chang qu	1
+县瞻榆县	xian zhan yu xian	1
+县种子站	xian zhong zi zhan	1
+县维先县	xian wei xian xian	1
+县罗韶县	xian luo shao xian	1
+县足利县	xian zu li xian	1
+县运管站	xian yun guan zhan	1
+县连水县	xian lian shui xian	1
+县银恩县	xian yin en xian	1
+县防疫站	xian fang yi zhan	1
+县青廉县	xian qing lian xian	1
+县鹤牧县	xian he mu xian	1
+县龙赖县	xian long lai xian	1
+友好公园	you hao gong yuan	1
+友好街道片区	you hao jie dao pian qu	1
+友谊宫站	you yi gong zhan	1
+友谊站	you yi zhan	1
+友谊路站	you yi lu zhan	1
+双丰站	shuang feng zhan	1
+双园社区	shuang yuan she qu	1
+双城堡站	shuang cheng bao zhan	1
+双山公园	shuang shan gong yuan	1
+双山岛旅游度假区	shuang shan dao lv you du jia qu	1
+双山站	shuang shan zhan	1
+双峰山旅游渡假区	shuang feng shan lv you du jia qu	1
+双新社区	shuang xin she qu	1
+双林站	shuang lin zhan	1
+双溪区	shuang xi qu	1
+双溪寺	shuang xi si	1
+双灵寺	shuang ling si	1
+双鸡堡	shuang ji bao	1
+双鸭山友谊县	shuang ya shan you yi xian	1
+双鸭山宝清县	shuang ya shan bao qing xian	1
+双鸭山市友谊县	shuang ya shan shi you yi xian	1
+双鸭山市四方台区	shuang ya shan shi si fang tai qu	1
+双鸭山市宝山区	shuang ya shan shi bao shan qu	1
+双鸭山市宝清县	shuang ya shan shi bao qing xian	1
+双鸭山市岭东区	shuang ya shan shi ling dong qu	1
+双鸭山市集贤县	shuang ya shan shi ji xian xian	1
+双鸭山市饶河县	shuang ya shan shi rao he xian	1
+双鸭山站	shuang ya shan zhan	1
+双鸭山集贤县	shuang ya shan ji xian xian	1
+双鸭山饶河县	shuang ya shan rao he xian	1
+发宿迁县	fa su qian xian	1
+发电厂站	fa dian chang zhan	1
+发运站	fa yun zhan	1
+叠山书院	die shan shu yuan	1
+古乡	gu xiang	1
+古佛寺	gu fo si	1
+古勒巴格	gu le ba ge	1
+古勒鲁克	gu le lu ke	1
+古华公园	gu hua gong yuan	1
+古平岗站	gu ping gang zhan	1
+古思曼县	gu si man xian	1
+古清真寺	gu qing zhen si	1
+古田站	gu tian zhan	1
+古町站	gu ting zhan	1
+古观音寺	gu guan yin si	1
+古迹公园	gu ji gong yuan	1
+古里农场	gu li nong chang	1
+古雄站	gu xiong zhan	1
+古龙寺	gu long si	1
+另一个县	ling yi ge xian	1
+台东站	tai dong zhan	1
+台中东区	tai zhong dong qu	1
+台中中区	tai zhong zhong qu	1
+台中北区	tai zhong bei qu	1
+台中南区	tai zhong nan qu	1
+台中市东势区	tai zhong shi dong shi qu	1
+台中市东区	tai zhong shi dong qu	1
+台中市中区	tai zhong shi zhong qu	1
+台中市丰原区	tai zhong shi feng yuan qu	1
+台中市乌日区	tai zhong shi wu ri qu	1
+台中市北区	tai zhong shi bei qu	1
+台中市北屯区	tai zhong shi bei tun qu	1
+台中市南区	tai zhong shi nan qu	1
+台中市南屯区	tai zhong shi nan tun qu	1
+台中市后里区	tai zhong shi hou li qu	1
+台中市和平区	tai zhong shi he ping qu	1
+台中市外埔区	tai zhong shi wai bu qu	1
+台中市大安区	tai zhong shi da an qu	1
+台中市大甲区	tai zhong shi da jia qu	1
+台中市大肚区	tai zhong shi da du qu	1
+台中市大里区	tai zhong shi da li qu	1
+台中市大雅区	tai zhong shi da ya qu	1
+台中市太平区	tai zhong shi tai ping qu	1
+台中市新社区	tai zhong shi xin she qu	1
+台中市梧栖区	tai zhong shi wu qi qu	1
+台中市沙鹿区	tai zhong shi sha lu qu	1
+台中市清水区	tai zhong shi qing shui qu	1
+台中市潭子区	tai zhong shi tan zi qu	1
+台中市石冈区	tai zhong shi dan gang qu	1
+台中市神冈区	tai zhong shi shen gang qu	1
+台中市西区	tai zhong shi xi qu	1
+台中市西屯区	tai zhong shi xi tun qu	1
+台中市雾峰区	tai zhong shi wu feng qu	1
+台中市龙井区	tai zhong shi long jing qu	1
+台中西区	tai zhong xi qu	1
+台北市万华区	tai bei shi wan hua qu	1
+台北市中山区	tai bei shi zhong shan qu	1
+台北市中正区	tai bei shi zhong zheng qu	1
+台北市内湖区	tai bei shi nei hu qu	1
+台北市北投区	tai bei shi bei tou qu	1
+台北市南港区	tai bei shi nan gang qu	1
+台北市士林区	tai bei shi shi lin qu	1
+台北市大同区	tai bei shi da tong qu	1
+台北市大安区	tai bei shi da an qu	1
+台北市文山区	tai bei shi wen shan qu	1
+台北市松山区	tai bei shi song shan qu	1
+台北西站	tai bei xi zhan	1
+台南东区	tai nan dong qu	1
+台南北区	tai nan bei qu	1
+台南南区	tai nan nan qu	1
+台南市七股区	tai nan shi qi gu qu	1
+台南市下营区	tai nan shi xia ying qu	1
+台南市东区	tai nan shi dong qu	1
+台南市东山区	tai nan shi dong shan qu	1
+台南市中西区	tai nan shi zhong xi qu	1
+台南市仁德区	tai nan shi ren de qu	1
+台南市佳里区	tai nan shi jia li qu	1
+台南市六甲区	tai nan shi liu jia qu	1
+台南市关庙区	tai nan shi guan miao qu	1
+台南市北区	tai nan shi bei qu	1
+台南市北门区	tai nan shi bei men qu	1
+台南市南化区	tai nan shi nan hua qu	1
+台南市南区	tai nan shi nan qu	1
+台南市后壁区	tai nan shi hou bi qu	1
+台南市善化区	tai nan shi shan hua qu	1
+台南市大内区	tai nan shi da nei qu	1
+台南市学甲区	tai nan shi xue jia qu	1
+台南市安南区	tai nan shi an nan qu	1
+台南市安定区	tai nan shi an ding qu	1
+台南市安平区	tai nan shi an ping qu	1
+台南市官田区	tai nan shi guan tian qu	1
+台南市将军区	tai nan shi jiang jun qu	1
+台南市山上区	tai nan shi shan shang qu	1
+台南市左镇区	tai nan shi zuo zhen qu	1
+台南市归仁区	tai nan shi gui ren qu	1
+台南市新化区	tai nan shi xin hua qu	1
+台南市新市区	tai nan shi xin shi qu	1
+台南市新营区	tai nan shi xin ying qu	1
+台南市柳营区	tai nan shi liu ying qu	1
+台南市楠西区	tai nan shi nan xi qu	1
+台南市永康区	tai nan shi yong kang qu	1
+台南市玉井区	tai nan shi yu jing qu	1
+台南市白河区	tai nan shi bai he qu	1
+台南市盐水区	tai nan shi yan shui qu	1
+台南市西港区	tai nan shi xi gang qu	1
+台南市麻豆区	tai nan shi ma dou qu	1
+台南市龙崎区	tai nan shi long qi qu	1
+台南新市	tai nan xin shi	1
+台山公园	tai shan gong yuan	1
+台州三门县	tai zhou san men xian	1
+台州仙居县	tai zhou xian ju xian	1
+台州天台县	tai zhou tian tai xian	1
+台州市三门县	tai zhou shi san men xian	1
+台州市临海市	tai zhou shi lin hai shi	1
+台州市仙居县	tai zhou shi xian ju xian	1
+台州市温岭市	tai zhou shi wen ling shi	1
+台州市玉环市	tai zhou shi yu huan shi	1
+台州开发区	tai zhou kai fa qu	1
+台湾台中市	tai wan tai zhong shi	1
+台湾台南市	tai wan tai nan shi	1
+台湾嘉义市	tai wan jia yi shi	1
+台湾基隆市	tai wan ji long shi	1
+台湾新竹市	tai wan xin zhu shi	1
+台湾桃园市	tai wan tao yuan shi	1
+台湾省台中市	tai wan sheng tai zhong shi	1
+台湾省台北市	tai wan sheng tai bei shi	1
+台湾省台南市	tai wan sheng tai nan shi	1
+台湾省嘉义市	tai wan sheng jia yi shi	1
+台湾省基隆市	tai wan sheng ji long shi	1
+台湾省新北市	tai wan sheng xin bei shi	1
+台湾省新竹市	tai wan sheng xin zhu shi	1
+台湾省桃园市	tai wan sheng tao yuan shi	1
+台湾省高雄市	tai wan sheng gao xiong shi	1
+台铁站	tai tie zhan	1
+台阁牧站	tai ge mu zhan	1
+史匹堡	shi pi bao	1
+史密斯县	shi mi si xian	1
+叶县的	ye xian de	1
+叶坪	ye ping	1
+叶家山	ye jia shan	1
+叶山	ye shan	1
+叶柏寿站	ye bai shou zhan	1
+叶榭	ye xie	1
+叶榭站	ye xie zhan	1
+叶笃庄	ye du zhuang	1
+叶茂台	ye mao tai	1
+叶集	ye ji	1
+号供热站	hao gong re zhan	1
+号空间站	hao kong jian zhan	1
+吃德庄	chi de zhuang	1
+合井站	he jing zhan	1
+合川站	he chuan zhan	1
+合浦合浦县	he pu he pu xian	1
+合淮合作区	he huai he zuo qu	1
+合肥北站	he fei bei zhan	1
+合肥市巢湖市	he fei shi chao hu shi	1
+合肥庐江县	he fei lu jiang xian	1
+合肥新站高新技术产业开发区	he fei xin zhan gao xin ji shu chan ye kai fa qu	1
+合肥经济技术开发区	he fei jing ji ji shu kai fa qu	1
+合肥肥东县	he fei fei dong xian	1
+合肥长丰县	he fei chang feng xian	1
+合肥高新技术产业开发区	he fei gao xin ji shu chan ye kai fa qu	1
+吉安万安县	ji an wan an xian	1
+吉安吉安县	ji an ji an xian	1
+吉安吉州	ji an ji zhou	1
+吉安吉水县	ji an ji shui xian	1
+吉安安福县	ji an an fu xian	1
+吉安峡江县	ji an xia jiang xian	1
+吉安市万安县	ji an shi wan an xian	1
+吉安市井冈山市	ji an shi jing gang shan shi	1
+吉安市吉安县	ji an shi ji an xian	1
+吉安市吉水县	ji an shi ji shui xian	1
+吉安市安福县	ji an shi an fu xian	1
+吉安市峡江县	ji an shi xia jiang xian	1
+吉安市新干县	ji an shi xin gan xian	1
+吉安市永丰县	ji an shi yong feng xian	1
+吉安市永新县	ji an shi yong xin xian	1
+吉安市泰和县	ji an shi tai he xian	1
+吉安市遂川县	ji an shi sui chuan xian	1
+吉安新干县	ji an xin gan xian	1
+吉安永丰县	ji an yong feng xian	1
+吉安永新县	ji an yong xin xian	1
+吉安泰和县	ji an tai he xian	1
+吉安遂川县	ji an sui chuan xian	1
+吉州区工业园小区	ji zhou qu gong ye yuan xiao qu	1
+吉日寺	ji ri si	1
+吉木萨县	ji mu sa xian	1
+吉林中国新加坡食品区	ji lin zhong guo xin jia po shi pin qu	1
+吉林前郭经济技术开发区	ji lin qian guo jing ji ji shu kai fa qu	1
+吉林北站	ji lin bei zhan	1
+吉林吉林市	ji lin ji lin shi	1
+吉林市桦甸市	ji lin shi hua dian shi	1
+吉林市永吉县	ji lin shi yong ji xian	1
+吉林市磐石市	ji lin shi pan shi shi	1
+吉林市舒兰市	ji lin shi shu lan shi	1
+吉林市蛟河市	ji lin shi jiao he shi	1
+吉林永吉县	ji lin yong ji xian	1
+吉林白城市	ji lin bai cheng shi	1
+吉林省延边朝鲜族自治州	ji lin sheng yan bian chao xian zu zi zhi zhou	1
+吉林经济开发区	ji lin jing ji kai fa qu	1
+吉林辽源市	ji lin liao yuan shi	1
+吉林高新技术产业开发区	ji lin gao xin ji shu chan ye kai fa qu	1
+吉隆坡站	ji long po zhan	1
+吉首站	ji shou zhan	1
+同裕胡同	tong yu hu tong	1
+同里站	tong li zhan	1
+名寄站	ming ji zhan	1
+后堡公园	hou bao gong yuan	1
+后壁区	hou bi qu	1
+后沙峪地区	hou sha yu di qu	1
+后里	hou li	1
+后龙	hou long	1
+吐鲁番市托克逊县	tu lu fan shi tuo ke xun xian	1
+吐鲁番市鄯善县	tu lu fan shi shan shan xian	1
+吐鲁番托克逊县	tu lu fan tuo ke xun xian	1
+吐鲁番站	tu lu fan zhan	1
+吐鲁番鄯善县	tu lu fan shan shan xian	1
+向塘站	xiang tang zhan	1
+向阳农场	xiang yang nong chang	1
+吕宋海	lv song hai	1
+吕家庄	lv jia zhuang	1
+吕家院	lv jia yuan	1
+吕根岛	lv gen dao	1
+吕梁中阳县	lv liang zhong yang xian	1
+吕梁临县	lv liang lin xian	1
+吕梁交口县	lv liang jiao kou xian	1
+吕梁交城县	lv liang jiao cheng xian	1
+吕梁兴县	lv liang xing xian	1
+吕梁岚县	lv liang lan xian	1
+吕梁市中阳县	lv liang shi zhong yang xian	1
+吕梁市临县	lv liang shi lin xian	1
+吕梁市交口县	lv liang shi jiao kou xian	1
+吕梁市交城县	lv liang shi jiao cheng xian	1
+吕梁市兴县	lv liang shi xing xian	1
+吕梁市孝义市	lv liang shi xiao yi shi	1
+吕梁市岚县	lv liang shi lan xian	1
+吕梁市文水县	lv liang shi wen shui xian	1
+吕梁市方山县	lv liang shi fang shan xian	1
+吕梁市柳林县	lv liang shi liu lin xian	1
+吕梁市汾阳市	lv liang shi fen yang shi	1
+吕梁市石楼县	lv liang shi dan lou xian	1
+吕梁文水县	lv liang wen shui xian	1
+吕梁方山县	lv liang fang shan xian	1
+吕梁期	lv liang qi	1
+吕梁柳林县	lv liang liu lin xian	1
+吕梁石楼县	lv liang shi lou xian	1
+吕祖殿	lv zu dian	1
+吕米尼县	lv mi ni xian	1
+吕金湖	lv jin hu	1
+启东经济开发区	qi dong jing ji kai fa qu	1
+启东西站	qi dong xi zhan	1
+吴城	wu cheng	1
+吴家井	wu jia jing	1
+吴家场	wu jia chang	1
+吴家垴	wu jia nao	1
+吴家塘	wu jia tang	1
+吴家窑站	wu jia yao zhan	1
+吴忠同心县	wu zhong tong xin xian	1
+吴忠太阳山开发区	wu zhong tai yang shan kai fa qu	1
+吴忠市同心县	wu zhong shi tong xin xian	1
+吴忠市盐池县	wu zhong shi yan chi xian	1
+吴忠市青铜峡市	wu zhong shi qing tong xia shi	1
+吴忠盐池县	wu zhong yan chi xian	1
+吴桥经济技术开发区	wu qiao jing ji ji shu kai fa qu	1
+吴江公园	wu jiang gong yuan	1
+吴江经济技术开发区	wu jiang jing ji ji shu kai fa qu	1
+吴门	wu men	1
+吾屯下寺	wu tun xia si	1
+员山	yuan shan	1
+周口临港开发区	zhou kou lin gang kai fa qu	1
+周口商水县	zhou kou shang shui xian	1
+周口太康县	zhou kou tai kang xian	1
+周口市商水县	zhou kou shi shang shui xian	1
+周口市扶沟县	zhou kou shi fu gou xian	1
+周口市沈丘县	zhou kou shi shen qiu xian	1
+周口市淮阳区	zhou kou shi huai yang qu	1
+周口市西华县	zhou kou shi xi hua xian	1
+周口市郸城县	zhou kou shi dan cheng xian	1
+周口市项城市	zhou kou shi xiang cheng shi	1
+周口店地区	zhou kou dian di qu	1
+周口扶沟县	zhou kou fu gou xian	1
+周口沈丘县	zhou kou shen qiu xian	1
+周口西华县	zhou kou xi hua xian	1
+周口郸城县	zhou kou dan cheng xian	1
+周口鹿邑县	zhou kou lu yi xian	1
+周士庄	zhou shi zhuang	1
+周处庙	zhou chu miao	1
+周家口	zhou jia kou	1
+周家台	zhou jia tai	1
+周家嘴	zhou jia zui	1
+周家坪	zhou jia ping	1
+周家坳	zhou jia ao	1
+周家墩	zhou jia dun	1
+周家山	zhou jia shan	1
+周家沟	zhou jia gou	1
+周家营	zhou jia ying	1
+周山	zhou shan	1
+周李庄站	zhou li zhuang zhan	1
+周河	zhou he	1
+周洛风景区	zhou luo feng jing qu	1
+呼伦贝尔市扎兰屯市	hu lun bei er shi zha lan tun shi	1
+呼伦贝尔市扎赉诺尔区	hu lun bei er shi zha lai nuo er qu	1
+呼伦贝尔市新巴尔虎右旗	hu lun bei er shi xin ba er hu you qi	1
+呼伦贝尔市新巴尔虎左旗	hu lun bei er shi xin ba er hu zuo qi	1
+呼伦贝尔市根河市	hu lun bei er shi gen he shi	1
+呼伦贝尔市海拉尔区	hu lun bei er shi hai la er qu	1
+呼伦贝尔市满洲里市	hu lun bei er shi man zhou li shi	1
+呼伦贝尔市牙克石市	hu lun bei er shi ya ke shi shi	1
+呼伦贝尔市莫力达瓦达斡尔族自治旗	hu lun bei er shi mo li da wa da wo er zu zi zhi qi	1
+呼伦贝尔市鄂伦春自治旗	hu lun bei er shi e lun chun zi zhi qi	1
+呼伦贝尔市鄂温克族自治旗	hu lun bei er shi e wen ke zu zi zhi qi	1
+呼伦贝尔市阿荣旗	hu lun bei er shi a rong qi	1
+呼伦贝尔市陈巴尔虎旗	hu lun bei er shi chen ba er hu qi	1
+呼伦贝尔市额尔古纳市	hu lun bei er shi e er gu na shi	1
+呼伦贝尔新巴尔虎右旗	hu lun bei er xin ba er hu you qi	1
+呼伦贝尔新巴尔虎左旗	hu lun bei er xin ba er hu zuo qi	1
+呼伦贝尔莫旗	hu lun bei er mo qi	1
+呼和木独	hu he mu du	1
+呼和浩特市和林格尔县	hu he hao te shi he lin ge er xian	1
+呼和浩特市土默特左旗	hu he hao te shi tu mo te zuo qi	1
+呼和浩特市托克托县	hu he hao te shi tuo ke tuo xian	1
+呼和浩特市武川县	hu he hao te shi wu chuan xian	1
+呼和浩特市清水河县	hu he hao te shi qing shui he xian	1
+呼和浩特武川县	hu he hao te wu chuan xian	1
+呼和浩特白塔空港物流园区	hu he hao te bai ta kong gang wu liu yuan qu	1
+呼和浩特经济技术开发区	hu he hao te jing ji ji shu kai fa qu	1
+呼和浩特综合保税区	hu he hao te zong he bao shui qu	1
+呼和浩特金山经济技术开发区	hu he hao te jin shan jing ji ji shu kai fa qu	1
+呼玛呼玛县	hu ma hu ma xian	1
+命莲寺	ming lian si	1
+和佛寺	he fo si	1
+和光胡同	he guang hu tong	1
+和平寺	he ping si	1
+和平街道地区	he ping jie dao di qu	1
+和田县经济新区	he tian xian jing ji xin qu	1
+和田地区于田县	he tian di qu yu tian xian	1
+和田地区和安县	he tian di qu he an xian	1
+和田地区和康县	he tian di qu he kang xian	1
+和田地区和田县	he tian di qu he tian xian	1
+和田地区和田市	he tian di qu he tian shi	1
+和田地区墨玉县	he tian di qu mo yu xian	1
+和田地区民丰县	he tian di qu min feng xian	1
+和田地区洛浦县	he tian di qu luo pu xian	1
+和田地区皮山县	he tian di qu pi shan xian	1
+和田地区策勒县	he tian di qu ce le xian	1
+和田市京和物流园区	he tian shi jing he wu liu yuan qu	1
+和硕县马兰公安管区	he shuo xian ma lan gong an guan qu	1
+和静	he jing	1
+咸宁嘉鱼县	xian ning jia yu xian	1
+咸宁崇阳县	xian ning chong yang xian	1
+咸宁市嘉鱼县	xian ning shi jia yu xian	1
+咸宁市崇阳县	xian ning shi chong yang xian	1
+咸宁市经济技术开发区	xian ning shi jing ji ji shu kai fa qu	1
+咸宁市赤壁市	xian ning shi chi bi shi	1
+咸宁市通城县	xian ning shi tong cheng xian	1
+咸宁市通山县	xian ning shi tong shan xian	1
+咸宁通城县	xian ning tong cheng xian	1
+咸宁通山县	xian ning tong shan xian	1
+咸安商贸物流区	xian an shang mao wu liu qu	1
+咸阳三原县	xian yang san yuan xian	1
+咸阳乾县	xian yang qian xian	1
+咸阳市三原县	xian yang shi san yuan xian	1
+咸阳市兴平市	xian yang shi xing ping shi	1
+咸阳市彬州市	xian yang shi bin zhou shi	1
+咸阳市旬邑县	xian yang shi xun yi xian	1
+咸阳市杨陵区	xian yang shi yang ling qu	1
+咸阳市武功县	xian yang shi wu gong xian	1
+咸阳市永寿县	xian yang shi yong shou xian	1
+咸阳市泾阳县	xian yang shi jing yang xian	1
+咸阳市淳化县	xian yang shi chun hua xian	1
+咸阳市礼泉县	xian yang shi li quan xian	1
+咸阳市长武县	xian yang shi zhang wu xian	1
+咸阳开发区	xian yang kai fa qu	1
+咸阳彬州	xian yang bin zhou	1
+咸阳旬邑县	xian yang xun yi xian	1
+咸阳武功县	xian yang wu gong xian	1
+咸阳永寿县	xian yang yong shou xian	1
+咸阳泾阳县	xian yang jing yang xian	1
+咸阳淳化县	xian yang chun hua xian	1
+咸阳礼泉县	xian yang li quan xian	1
+咸阳长武县	xian yang chang wu xian	1
+哈业胡同	ha ye hu tong	1
+哈南站	ha nan zhan	1
+哈图布呼	ha tu bu hu	1
+哈密伊吾县	ha mi yi wu xian	1
+哈密伊州	ha mi yi zhou	1
+哈密市伊吾县	ha mi shi yi wu xian	1
+哈密市巴里坤哈萨克自治县	ha mi shi ba li kun ha sa ke zi zhi xian	1
+哈尔滨依兰县	ha er bin yi lan xian	1
+哈尔滨巴彦县	ha er bin ba yan xian	1
+哈尔滨市五常市	ha er bin shi wu chang shi	1
+哈尔滨市依兰县	ha er bin shi yi lan xian	1
+哈尔滨市宾县	ha er bin shi bin xian	1
+哈尔滨市尚志市	ha er bin shi shang zhi shi	1
+哈尔滨市巴彦县	ha er bin shi ba yan xian	1
+哈尔滨市延寿县	ha er bin shi yan shou xian	1
+哈尔滨市方正县	ha er bin shi fang zheng xian	1
+哈尔滨市木兰县	ha er bin shi mu lan xian	1
+哈尔滨市通河县	ha er bin shi tong he xian	1
+哈尔滨延寿县	ha er bin yan shou xian	1
+哈尔滨方正县	ha er bin fang zheng xian	1
+哈尔滨木兰县	ha er bin mu lan xian	1
+哈尔滨综合保税区地区	ha er bin zong he bao shui qu di qu	1
+哈尔滨通河县	ha er bin tong he xian	1
+哈拉毛都	ha la mao dou	1
+哈拉直沟	ha la zhi gou	1
+哈查尔县	ha cha er xian	1
+哈西客站	ha xi ke zhan	1
+哈达湾	ha da wan	1
+响水堡	xiang shui bao	1
+响水河子	xiang shui he zi	1
+哥登堡	ge deng bao	1
+哲南农场	zhe nan nong chang	1
+唐口公园	tang kou gong yuan	1
+唐家河国家级自然保护区	tang jia he guo jia ji zi ran bao hu qu	1
+唐山市汉沽管理区	tang shan shi han gu guan li qu	1
+唐山市滦南县	tang shan shi luan nan xian	1
+唐山市滦州市	tang shan shi luan zhou shi	1
+唐山市迁安市	tang shan shi qian an shi	1
+唐山市迁西县	tang shan shi qian xi xian	1
+唐山市遵化市	tang shan shi zun hua shi	1
+唐山滦南县	tang shan luan nan xian	1
+唐山滦州	tang shan luan zhou	1
+唐山玉田县	tang shan yu tian xian	1
+唐山迁西县	tang shan qian xi xian	1
+唐山高新技术产业开发区	tang shan gao xin ji shu chan ye kai fa qu	1
+唐斯站	tang si zhan	1
+唐观音寺	tang guan yin si	1
+唐镇	tang zhen	1
+唐闸公园	tang zha gong yuan	1
+唯亭站	wei ting zhan	1
+商丘夏邑县	shang qiu xia yi xian	1
+商丘宁陵县	shang qiu ning ling xian	1
+商丘市夏邑县	shang qiu shi xia yi xian	1
+商丘市宁陵县	shang qiu shi ning ling xian	1
+商丘市柘城县	shang qiu shi zhe cheng xian	1
+商丘市民权县	shang qiu shi min quan xian	1
+商丘市永城市	shang qiu shi yong cheng shi	1
+商丘市睢县	shang qiu shi sui xian	1
+商丘市虞城县	shang qiu shi yu cheng xian	1
+商丘柘城县	shang qiu zhe cheng xian	1
+商丘民权县	shang qiu min quan xian	1
+商丘虞城县	shang qiu yu cheng xian	1
+商城路站	shang cheng lu zhan	1
+商家堡	shang jia bao	1
+商河经济开发区	shang he jing ji kai fa qu	1
+商洛丹凤县	shang luo dan feng xian	1
+商洛区县	shang luo qu xian	1
+商洛商南县	shang luo shang nan xian	1
+商洛商州	shang luo shang zhou	1
+商洛山阳县	shang luo shan yang xian	1
+商洛市丹凤县	shang luo shi dan feng xian	1
+商洛市商南县	shang luo shi shang nan xian	1
+商洛市山阳县	shang luo shi shan yang xian	1
+商洛市柞水县	shang luo shi zha shui xian	1
+商洛市镇安县	shang luo shi zhen an xian	1
+商洛柞水县	shang luo zha shui xian	1
+商洛洛南县	shang luo luo nan xian	1
+商洛镇安县	shang luo zhen an xian	1
+商镇	shang zhen	1
+商队驿站	shang dui yi zhan	1
+喀什地区伽师县	ka shi di qu jia shi xian	1
+喀什地区叶城县	ka shi di qu ye cheng xian	1
+喀什地区喀什市	ka shi di qu ka shi shi	1
+喀什地区塔什库尔干塔吉克自治县	ka shi di qu ta shi ku er gan ta ji ke zi zhi xian	1
+喀什地区岑岭县	ka shi di qu cen ling xian	1
+喀什地区岳普湖县	ka shi di qu yue pu hu xian	1
+喀什地区巴楚县	ka shi di qu ba chu xian	1
+喀什地区泽普县	ka shi di qu ze pu xian	1
+喀什地区疏勒县	ka shi di qu shu le xian	1
+喀什地区疏附县	ka shi di qu shu fu xian	1
+喀什地区英吉沙县	ka shi di qu ying ji sha xian	1
+喀什地区莎车县	ka shi di qu sha che xian	1
+喀什地区麦盖提县	ka shi di qu mai gai ti xian	1
+喀细亚县	ka xi ya xian	1
+善国社区	shan guo she qu	1
+善果寺	shan guo si	1
+善福寺	shan fu si	1
+善通寺	shan tong si	1
+喇荣寺	la rong si	1
+喜久田站	xi jiu tian zhan	1
+嘉义东区	jia yi dong qu	1
+嘉义云林县	jia yi yun lin xian	1
+嘉义南投县	jia yi nan tou xian	1
+嘉义台东县	jia yi tai dong xian	1
+嘉义嘉义县	jia yi jia yi xian	1
+嘉义宜兰县	jia yi yi lan xian	1
+嘉义屏东县	jia yi ping dong xian	1
+嘉义市东区	jia yi shi dong qu	1
+嘉义市云林县	jia yi shi yun lin xian	1
+嘉义市南投县	jia yi shi nan tou xian	1
+嘉义市台东县	jia yi shi tai dong xian	1
+嘉义市嘉义县	jia yi shi jia yi xian	1
+嘉义市宜兰县	jia yi shi yi lan xian	1
+嘉义市屏东县	jia yi shi ping dong xian	1
+嘉义市彰化县	jia yi shi zhang hua xian	1
+嘉义市新竹县	jia yi shi xin zhu xian	1
+嘉义市澎湖县	jia yi shi peng hu xian	1
+嘉义市花莲县	jia yi shi hua lian xian	1
+嘉义市苗栗县	jia yi shi miao li xian	1
+嘉义市西区	jia yi shi xi qu	1
+嘉义市连江县	jia yi shi lian jiang xian	1
+嘉义市金门县	jia yi shi jin men xian	1
+嘉义彰化县	jia yi zhang hua xian	1
+嘉义新竹县	jia yi xin zhu xian	1
+嘉义澎湖县	jia yi peng hu xian	1
+嘉义花莲县	jia yi hua lian xian	1
+嘉义苗栗县	jia yi miao li xian	1
+嘉义西区	jia yi xi qu	1
+嘉义连江县	jia yi lian jiang xian	1
+嘉义金门县	jia yi jin men xian	1
+嘉兴北站	jia xing bei zhan	1
+嘉兴嘉善县	jia xing jia shan xian	1
+嘉兴市平湖市	jia xing shi ping hu shi	1
+嘉兴市桐乡市	jia xing shi tong xiang shi	1
+嘉兴市海宁市	jia xing shi hai ning shi	1
+嘉兴市海盐县	jia xing shi hai yan xian	1
+嘉兴海盐县	jia xing hai yan xian	1
+嘉善站	jia shan zhan	1
+嘉定西站	jia ding xi zhan	1
+嘉峪关站	jia yu guan zhan	1
+嘉模堂区	jia mo tang qu	1
+嘉祥寺	jia xiang si	1
+嘉祥经济开发区	jia xiang jing ji kai fa qu	1
+嘉荫农场	jia yin nong chang	1
+嘉陵公园	jia ling gong yuan	1
+嘎丁寺	ga ding si	1
+噶丹寺	ga dan si	1
+噶伦堡	ga lun bao	1
+噶玛寺	ga ma si	1
+噶陀寺	ga tuo si	1
+四区八县	si qu ba xian	1
+四合永站	si he yong zhan	1
+四季公园	si ji gong yuan	1
+四季青地区	si ji qing di qu	1
+四川攀枝花市	si chuan pan zhi hua shi	1
+四川省凉山彝族自治州	si chuan sheng liang shan yi zu zi zhi zhou	1
+四川省甘孜藏族自治州	si chuan sheng gan zi zang zu zi zhi zhou	1
+四川省阿坝藏族羌族自治州	si chuan sheng a ba zang zu qiang zu zi zhi zhou	1
+四川资阳市	si chuan zi yang shi	1
+四平市伊通满族自治县	si ping shi yi tong man zu zi zhi xian	1
+四平市双辽市	si ping shi shuang liao shi	1
+四平市梨树县	si ping shi li shu xian	1
+四平梨树县	si ping li shu xian	1
+四祖寺	si zu si	1
+四道河子	si dao he zi	1
+四郊五县	si jiao wu xian	1
+回枣庄	hui zao zhuang	1
+回銮寺	hui luan si	1
+因丹萨县	yin dan sa xian	1
+因加维县	yin jia wei xian	1
+因汉津县	yin han jin xian	1
+因陶伯县	yin tao bo xian	1
+团山站	tuan shan zhan	1
+团结站	tuan jie zhan	1
+园区站	yuan qu zhan	1
+园城寺	yuan cheng si	1
+围垦区	wei ken qu	1
+固原原州	gu yuan yuan zhou	1
+固原市彭阳县	gu yuan shi peng yang xian	1
+固原市泾源县	gu yuan shi jing yuan xian	1
+固原市西吉县	gu yuan shi xi ji xian	1
+固原市隆德县	gu yuan shi long de xian	1
+固原彭阳县	gu yuan peng yang xian	1
+固原泾源县	gu yuan jing yuan xian	1
+固原西吉县	gu yuan xi ji xian	1
+固原隆德县	gu yuan long de xian	1
+国兴寺	guo xing si	1
+国境站	guo jing zhan	1
+国子寺	guo zi si	1
+国家苏州太湖旅游度假区	guo jia su zhou tai hu lv you du jia qu	1
+国禅寺	guo chan si	1
+国营公园	guo ying gong yuan	1
+图埃勒县	tu ai le xian	1
+圆光寺	yuan guang si	1
+圆城寺	yuan cheng si	1
+圆山公园	yuan shan gong yuan	1
+圆明寺	yuan ming si	1
+圆照寺	yuan zhao si	1
+圆融寺	yuan rong si	1
+圆陀角旅游度假区	yuan tuo jiao lv you du jia qu	1
+土城站	tu cheng zhan	1
+土牧尔台	tu mu er tai	1
+土贵乌拉	tu gui wu la	1
+圣佛寺	sheng fo si	1
+圣天寺	sheng tian si	1
+圣安寺	sheng an si	1
+圣容寺	sheng rong si	1
+圣恩寺	sheng en si	1
+圣方济各堂区	sheng fang ji ge tang qu	1
+圣果寺	sheng guo si	1
+圣母院站	sheng mu yuan zhan	1
+在九堡	zai jiu bao	1
+在枣庄	zai zao zhuang	1
+圩墩公园	wei dun gong yuan	1
+圭峰区	gui feng qu	1
+场前站	chang qian zhan	1
+坂田站	ban tian zhan	1
+坊镇	fang zhen	1
+坎乡	kan xiang	1
+坝乡	ba xiang	1
+坦尾站	tan wei zhan	1
+坦能堡	tan neng bao	1
+坪林区	ping lin qu	1
+坪梅矿务局坪石管理区	ping mei kuang wu ju ping shi guan li qu	1
+坪梅矿务局梅田管理区	ping mei kuang wu ju mei tian guan li qu	1
+坪石站	ping shi zhan	1
+埃乌克县	ai wu ke xian	1
+埌东站	lang dong zhan	1
+城东路站	cheng dong lu zhan	1
+城中公园	cheng zhong gong yuan	1
+城北园区	cheng bei yuan qu	1
+城北站	cheng bei zhan	1
+城区站	cheng qu zhan	1
+城南经济开发区	cheng nan jing ji kai fa qu	1
+城南经济新区	cheng nan jing ji xin qu	1
+城场社区	cheng chang she qu	1
+城堡公园	cheng bao gong yuan	1
+城市社区管理委员会地区	cheng shi she qu guan li wei yuan hui di qu	1
+城河公园	cheng he gong yuan	1
+城西站	cheng xi zhan	1
+城西车站	cheng xi che zhan	1
+城阳城址保护区	cheng yang cheng zhi bao hu qu	1
+城阳站	cheng yang zhan	1
+埝坛公园	nian tan gong yuan	1
+基威诺县	ji wei nuo xian	1
+基沃尼县	ji wo ni xian	1
+基萨普县	ji sa pu xian	1
+基隆市七堵区	ji long shi qi du qu	1
+基隆市中山区	ji long shi zhong shan qu	1
+基隆市中正区	ji long shi zhong zheng qu	1
+基隆市仁爱区	ji long shi ren ai qu	1
+基隆市信义区	ji long shi xin yi qu	1
+基隆市安乐区	ji long shi an le qu	1
+基隆市暖暖区	ji long shi nuan nuan qu	1
+基雷埃县	ji lei ai xian	1
+基霍斯县	ji huo si xian	1
+堆沙革县	dui sha ge xian	1
+堆龙	dui long	1
+堤角公园	di jiao gong yuan	1
+塔东社区	ta dong she qu	1
+塔之泽站	ta zhi ze zhan	1
+塔克什肯	ta ke shi ken	1
+塔县	ta xian	1
+塔园路站	ta yuan lu zhan	1
+塔坪寺	ta ping si	1
+塔城地区乌苏市	ta cheng di qu wu su shi	1
+塔城地区和布克赛尔蒙古自治县	ta cheng di qu he bu ke sai er meng gu zi zhi xian	1
+塔城地区塔城市	ta cheng di qu ta cheng shi	1
+塔城地区托里县	ta cheng di qu tuo li xian	1
+塔城地区沙湾市	ta cheng di qu sha wan shi	1
+塔城地区裕民县	ta cheng di qu yu min xian	1
+塔城地区额敏县	ta cheng di qu e min xian	1
+塔寺社区	ta si she qu	1
+塔山寺	ta shan si	1
+塔巴林寺	ta ba lin si	1
+塔甘卡站	ta gan ka zhan	1
+塔銮寺	ta luan si	1
+塘市社区	tang shi she qu	1
+塘边站	tang bian zhan	1
+塞鲁延县	sai lu yan xian	1
+增上寺	zeng shang si	1
+墨尔多山	mo er duo shan	1
+壶关县经济技术开发区	hu guan xian jing ji ji shu kai fa qu	1
+复兴站	fu xing zhan	1
+夏冰洞	xia bing dong	1
+夏味馆	xia wei guan	1
+夏安族	xia an zu	1
+夏家梁	xia jia liang	1
+夏家营	xia jia ying	1
+夏小堡	xia xiao bao	1
+夏悫道	xia que dao	1
+夏普吐勒	xia pu tu le	1
+夏普山	xia pu shan	1
+夏朗德	xia lang de	1
+夏格庄	xia ge zhuang	1
+夏琼寺	xia qiong si	1
+夏都公园	xia dou gong yuan	1
+外南梦县	wai nan meng xian	1
+外向型工业加工区	wai xiang xing gong ye jia gong qu	1
+多久站	duo jiu zhan	1
+多伦	duo lun	1
+多伯兰县	duo bo lan xian	1
+多和站	duo he zhan	1
+多寄站	duo ji zhan	1
+多山站	duo shan zhan	1
+多气站	duo qi zhan	1
+多治比县	duo zhi bi xian	1
+多田站	duo tian zhan	1
+多磨站	duo mo zhan	1
+多福寺	duo fu si	1
+多良站	duo liang zhan	1
+多闻寺	duo wen si	1
+大三站	da san zhan	1
+大东门站	da dong men zhan	1
+大中站	da zhong zhan	1
+大丰农场	da feng nong chang	1
+大丰常州高新区	da feng chang zhou gao xin qu	1
+大丰经济开发区	da feng jing ji kai fa qu	1
+大井站	da jing zhan	1
+大任站	da ren zhan	1
+大伦苗县	da lun miao xian	1
+大佛站	da fo zhan	1
+大元站	da yuan zhan	1
+大关站	da guan zhan	1
+大兴农场	da xing nong chang	1
+大兴安岭地区呼玛县	da xing an ling di qu hu ma xian	1
+大兴安岭地区塔河县	da xing an ling di qu ta he xian	1
+大兴安岭地区漠河市	da xing an ling di qu mo he shi	1
+大兴站	da xing zhan	1
+大兴经济开发区	da xing jing ji kai fa qu	1
+大其力县	da qi li xian	1
+大内区	da nei qu	1
+大冈站	da gang zhan	1
+大冲口站	da chong kou zhan	1
+大冶站	da ye zhan	1
+大凑站	da cou zhan	1
+大化站	da hua zhan	1
+大千社区	da qian she qu	1
+大华严寺	da hua yan si	1
+大华站	da hua zhan	1
+大厂站	da chang zhan	1
+大原站	da yuan zhan	1
+大口站	da kou zhan	1
+大召寺	da zhao si	1
+大叻站	da le zhan	1
+大同云州	da tong yun zhou	1
+大同公园	da tong gong yuan	1
+大同天镇县	da tong tian zhen xian	1
+大同左云县	da tong zuo yun xian	1
+大同市天镇县	da tong shi tian zhen xian	1
+大同市左云县	da tong shi zuo yun xian	1
+大同市广灵县	da tong shi guang ling xian	1
+大同市新荣区	da tong shi xin rong qu	1
+大同市浑源县	da tong shi hun yuan xian	1
+大同市灵丘县	da tong shi ling qiu xian	1
+大同市阳高县	da tong shi yang gao xian	1
+大同广灵县	da tong guang ling xian	1
+大同浑源县	da tong hun yuan xian	1
+大同湖管理区	da tong hu guan li qu	1
+大同灵丘县	da tong ling qiu xian	1
+大同阳高县	da tong yang gao xian	1
+大名站	da ming zhan	1
+大和公园	da he gong yuan	1
+大唐社区	da tang she qu	1
+大园站	da yuan zhan	1
+大围站	da wei zhan	1
+大圣寺	da sheng si	1
+大圩站	da wei zhan	1
+大场站	da chang zhan	1
+大坝站	da ba zhan	1
+大坪站	da ping zhan	1
+大城站	dai cheng zhan	1
+大埔墟站	da bu xu zhan	1
+大埔站	da bu zhan	1
+大埤	da pi	1
+大堂站	da tang zhan	1
+大塔寺	da ta si	1
+大塔站	da ta zhan	1
+大塘公园	da tang gong yuan	1
+大塘总站	da tang zong zhan	1
+大塘站	da tang zhan	1
+大墩站	da dun zhan	1
+大学路站	da xue lu zhan	1
+大安寺	da an si	1
+大安站	da an zhan	1
+大安经济开发区	da an jing ji kai fa qu	1
+大富站	da fu zhan	1
+大寨站	da zhai zhan	1
+大寮	da liao	1
+大寮站	da liao zhan	1
+大寺站	da si zhan	1
+大屋站	da wu zhan	1
+大屯站	da tun zhan	1
+大山站	da shan zhan	1
+大岁站	da sui zhan	1
+大岗站	da gang zhan	1
+大岭山站	da ling shan zhan	1
+大岭站	da ling zhan	1
+大峙站	da zhi zhan	1
+大川站	da chuan zhan	1
+大巴扎片区	da ba zha pian qu	1
+大巴站	da ba zhan	1
+大平站	da ping zhan	1
+大庄站	da zhuang zhan	1
+大庆市杜尔伯特蒙古族自治县	da qing shi du er bo te meng gu zu zi zhi xian	1
+大庆市林甸县	da qing shi lin dian xian	1
+大庆市红岗区	da qing shi hong gang qu	1
+大庆市肇州县	da qing shi zhao zhou xian	1
+大庆市肇源县	da qing shi zhao yuan xian	1
+大庆市萨尔图区	da qing shi sa er tu qu	1
+大庆市龙凤区	da qing shi long feng qu	1
+大庆林甸县	da qing lin dian xian	1
+大庆肇州	da qing zhao zhou	1
+大庆肇州县	da qing zhao zhou xian	1
+大庆肇源县	da qing zhao yuan xian	1
+大庙站	da miao zhan	1
+大庭站	da ting zhan	1
+大开站	da kai zhan	1
+大德站	da de zhan	1
+大念寺	da nian si	1
+大成站	da cheng zhan	1
+大新	da xin	1
+大新站	da xin zhan	1
+大方站	da fang zhan	1
+大日站	da ri zhan	1
+大昭站	da zhao zhan	1
+大普恩寺	da pu en si	1
+大智路站	da zhi lu zhan	1
+大曲站	da qu zhan	1
+大更站	da geng zhan	1
+大曹庄管理区	da cao zhuang guan li qu	1
+大朗站	da lang zhan	1
+大木站	da mu zhan	1
+大杉站	da shan zhan	1
+大村站	da cun zhan	1
+大杨站	da yang zhan	1
+大板桥站	da ban qiao zhan	1
+大林场	da lin chang	1
+大林站	da lin zhan	1
+大树站	da shu zhan	1
+大根站	da gen zhan	1
+大桑站	da sang zhan	1
+大梵寺	da fan si	1
+大槌站	da chui zhan	1
+大正站	da zheng zhan	1
+大步头	da bu tou	1
+大步站	da bu zhan	1
+大武站	da wu zhan	1
+大毕庄站	da bi zhuang zhan	1
+大江站	da jiang zhan	1
+大池站	da chi zhan	1
+大沁他拉	da qin ta la	1
+大沙东站	da sha dong zhan	1
+大沙地站	da sha di zhan	1
+大沙头站	da sha tou zhan	1
+大沙湖管理区	da sha hu guan li qu	1
+大沙田站	da sha tian zhan	1
+大沙站	da sha zhan	1
+大沟林业开发管理区	da gou lin ye kai fa guan li qu	1
+大沟站	da gou zhan	1
+大河东站	da he dong zhan	1
+大河站	da he zhan	1
+大沽河省级生态旅游度假区	da gu he sheng ji sheng tai lv you du jia qu	1
+大泉站	da quan zhan	1
+大泊站	da po zhan	1
+大法寺	da fa si	1
+大泷站	da long zhan	1
+大泽站	da ze zhan	1
+大洲站	da zhou zhan	1
+大浦站	da pu zhan	1
+大海寺	da hai si	1
+大涌站	da yong zhan	1
+大涧站	da jian zhan	1
+大渡口站	da du kou zhan	1
+大港公园	da gang gong yuan	1
+大港站	da gang zhan	1
+大湖公园	da hu gong yuan	1
+大湖站	da hu zhan	1
+大湾片区	da wan pian qu	1
+大湾站	da wan zhan	1
+大溪站	da xi zhan	1
+大滩站	da tan zhan	1
+大灰厂站	da hui chang zhan	1
+大牟田站	da mou tian zhan	1
+大王庄站	da wang zhuang zhan	1
+大理白族自治州云龙县	da li bai zu zi zhi zhou yun long xian	1
+大理白族自治州剑川县	da li bai zu zi zhi zhou jian chuan xian	1
+大理白族自治州南涧彝族自治县	da li bai zu zi zhi zhou nan jian yi zu zi zhi xian	1
+大理白族自治州大理市	da li bai zu zi zhi zhou da li shi	1
+大理白族自治州宾川县	da li bai zu zi zhi zhou bin chuan xian	1
+大理白族自治州巍山彝族回族自治县	da li bai zu zi zhi zhou wei shan yi zu hui zu zi zhi xian	1
+大理白族自治州弥渡县	da li bai zu zi zhi zhou mi du xian	1
+大理白族自治州永平县	da li bai zu zi zhi zhou yong ping xian	1
+大理白族自治州洱源县	da li bai zu zi zhi zhou er yuan xian	1
+大理白族自治州漾濞彝族自治县	da li bai zu zi zhi zhou yang bi yi zu zi zhi xian	1
+大理白族自治州祥云县	da li bai zu zi zhi zhou xiang yun xian	1
+大理白族自治州鹤庆县	da li bai zu zi zhi zhou he qing xian	1
+大瓮站	da weng zhan	1
+大生里站	da sheng li zhan	1
+大甲站	da jia zhan	1
+大畑站	da tian zhan	1
+大皇堡	da huang bao	1
+大盐站	da yan zhan	1
+大直站	da zhi zhan	1
+大石寺	da shi si	1
+大石桥站	da shi qiao zhan	1
+大矶站	da ji zhan	1
+大碉堡	da diao bao	1
+大碶站	da qi zhan	1
+大神站	da shen zhan	1
+大禄县	da lu xian	1
+大福站	da fu zhan	1
+大竹林站	da zhu lin zhan	1
+大竹站	da zhu zhan	1
+大红山风景区	da hong shan feng jing qu	1
+大纵湖旅游度假区	da zong hu lv you du jia qu	1
+大肚区	da du qu	1
+大肚站	da du zhan	1
+大良站	da liang zhan	1
+大芬站	da fen zhan	1
+大英站	da ying zhan	1
+大草站	da cao zhan	1
+大蒲柴河	da pu chai he	1
+大蛇站	da she zhan	1
+大街站	da jie zhan	1
+大袋站	da dai zhan	1
+大西站	da xi zhan	1
+大观开发区	da guan kai fa qu	1
+大谷站	da gu zhan	1
+大豫社区	da yu she qu	1
+大越站	da yue zhan	1
+大足站	da zu zhan	1
+大路坝区	da lu ba qu	1
+大路站	da lu zhan	1
+大连市庄河市	da lian shi zhuang he shi	1
+大连市旅顺口区	da lian shi lv shun kou qu	1
+大连市瓦房店市	da lian shi wa fang dian shi	1
+大连市长海县	da lian shi chang hai xian	1
+大连湾站	da lian wan zhan	1
+大连长海县	da lian chang hai xian	1
+大道公园	da dao gong yuan	1
+大邑站	da yi zhan	1
+大邱站	da qiu zhan	1
+大里站	da li zhan	1
+大金寺	da jin si	1
+大金瓦寺	da jin wa si	1
+大钊公园	da zhao gong yuan	1
+大陆站	da lu zhan	1
+大须站	da xu zhan	1
+大馆站	da guan zhan	1
+大马站	da ma zhan	1
+大高站	da gao zhan	1
+大鳄站	da e zhan	1
+大鹏站	da peng zhan	1
+大黄堡	da huang bao	1
+大黑山特别管理区	da hei shan te bie guan li qu	1
+大龙站	da long zhan	1
+天原公园	tian yuan gong yuan	1
+天台站	tian tai zhan	1
+天回镇站	tian hui zhen zhan	1
+天堂堡	tian tang bao	1
+天堂寺	tian tang si	1
+天宫寺	tian gong si	1
+天寿公园	tian shou gong yuan	1
+天寿寺	tian shou si	1
+天山站	tian shan zhan	1
+天平架站	tian ping jia zhan	1
+天开寺	tian kai si	1
+天心公园	tian xin gong yuan	1
+天恩寺	tian en si	1
+天明路站	tian ming lu zhan	1
+天景胡同	tian jing hu tong	1
+天水围站	tian shui wei zhan	1
+天水市农业高新技术示范区	tian shui shi nong ye gao xin ji shu shi fan qu	1
+天水市张家川回族自治县	tian shui shi zhang jia chuan hui zu zi zhi xian	1
+天水市武山县	tian shui shi wu shan xian	1
+天水市清水县	tian shui shi qing shui xian	1
+天水市甘谷县	tian shui shi gan gu xian	1
+天水市秦安县	tian shui shi qin an xian	1
+天水市麦积区三阳工业示范区	tian shui shi mai ji qu san yang gong ye shi fan qu	1
+天水市麦积区廿铺工业示范区	tian shui shi mai ji qu nian pu gong ye shi fan qu	1
+天水武山县	tian shui wu shan xian	1
+天水清水县	tian shui qing shui xian	1
+天水甘谷县	tian shui gan gu xian	1
+天水秦安县	tian shui qin an xian	1
+天水秦州	tian shui qin zhou	1
+天水经济开发区	tian shui jing ji kai fa qu	1
+天池寺	tian chi si	1
+天河站	tian he zhan	1
+天津健康产业国际合作示范区	tian jin jian kang chan ye guo ji he zuo shi fan qu	1
+天津子牙经济技术开发区	tian jin zi ya jing ji ji shu kai fa qu	1
+天津市东丽区临空经济区	tian jin shi dong li qu lin kong jing ji qu	1
+天津市曲艺团	tian jin shi qu yi tuan	1
+天津经济技术开发区西区	tian jin jing ji ji shu kai fa qu xi qu	1
+天津航空物流区	tian jin hang kong wu liu qu	1
+天津静海县	tian jin jing hai xian	1
+天湖风景区	tian hu feng jing qu	1
+天瑞站	tian rui zhan	1
+天界寺	tian jie si	1
+天皇寺	tian huang si	1
+天禧寺	tian xi si	1
+天秀站	tian xiu zhan	1
+天竺三寺	tian zhu san si	1
+天竺地区	tian zhu di qu	1
+天耀站	tian yao zhan	1
+天荣站	tian rong zhan	1
+天逸站	tian yi zhan	1
+天都公园	tian du gong yuan	1
+天门寺	tian men si	1
+天门站	tian men zhan	1
+天隆寺	tian long si	1
+天香公园	tian xiang gong yuan	1
+天鹅洲开发区	tian e zhou kai fa qu	1
+天龙站	tian long zhan	1
+太华寺	tai hua si	1
+太原中北高新技术产业开发区	tai yuan zhong bei gao xin ji shu chan ye kai fa qu	1
+太原北站	tai yuan bei zhan	1
+太原娄烦县	tai yuan lou fan xian	1
+太原寺	tai yuan si	1
+太原市古交市	tai yuan shi gu jiao shi	1
+太原市娄烦县	tai yuan shi lou fan xian	1
+太原市清徐县	tai yuan shi qing xu xian	1
+太原市阳曲县	tai yuan shi yang qu xian	1
+太原清徐县	tai yuan qing xu xian	1
+太原阳曲县	tai yuan yang qu xian	1
+太古站	tai gu zhan	1
+太和站	tai he zhan	1
+太山寺	tai shan si	1
+太平园站	tai ping yuan zhan	1
+太平寺站	tai ping si zhan	1
+太平川站	tai ping chuan zhan	1
+太平庄站	tai ping zhuang zhan	1
+太平桥站	tai ping qiao zhan	1
+太平洋站	tai ping yang zhan	1
+太平站	tai ping zhan	1
+太府寺	tai fu si	1
+太湖旅游度假区	tai hu lv you du jia qu	1
+太阳宫地区	tai yang gong di qu	1
+太阳岛站	tai yang dao zhan	1
+央米丁县	yang mi ding xian	1
+头屋	tou wu	1
+奇夸瓦县	qi kua wa xian	1
+奇帕塔县	qi pa ta xian	1
+奇朗宗县	qi lang zong xian	1
+奇滕登县	qi teng deng xian	1
+奇蒂帕县	qi di pa xian	1
+奉中社区	feng zhong she qu	1
+奉化站	feng hua zhan	1
+奉圣寺	feng sheng si	1
+奉恩寺	feng en si	1
+奉集堡	feng ji bao	1
+奥依塔克	ao yi ta ke	1
+奥斯堡	ao si bao	1
+奥芬堡	ao fen bao	1
+奥运站	ao yun zhan	1
+女皇公园	nv huang gong yuan	1
+好多胡同	hao duo hu tong	1
+如东东安科技园区	ru dong dong an ke ji yuan qu	1
+如意坊站	ru yi fang zhan	1
+如皋高新技术产业开发区	ru gao gao xin ji shu chan ye kai fa qu	1
+妙乐寺	miao le si	1
+妙应寺	miao ying si	1
+妙心寺	miao xin si	1
+妙法寺	miao fa si	1
+妙湛寺	miao zhan si	1
+妙瓦底县	miao wa di xian	1
+妙胜寺	miao sheng si	1
+妙莲寺	miao lian si	1
+妙觉寺	miao jue si	1
+妙音寺	miao yin si	1
+妙高寺	miao gao si	1
+妫水公园	gui shui gong yuan	1
+姆乡	mu xiang	1
+姚丰社区	yao feng she qu	1
+姚公庙	yao gong miao	1
+姚官屯	yao guan tun	1
+姚家井	yao jia jing	1
+姚家坝	yao jia ba	1
+姚家山	yao jia shan	1
+姚家洲	yao jia zhou	1
+姚家站	yao jia zhan	1
+姚家集	yao jia ji	1
+姚庄	yao zhuang	1
+姚村	yao cun	1
+姜女庙	jiang nv miao	1
+姜家坪	jiang jia ping	1
+姜家屯	jiang jia tun	1
+姜家庄	jiang jia zhuang	1
+姜家店	jiang jia dian	1
+姜家畈	jiang jia fan	1
+姜山	jiang shan	1
+威海临港经济技术开发区	wei hai lin gang jing ji ji shu kai fa qu	1
+威海公园	wei hai gong yuan	1
+威海市乳山市	wei hai shi ru shan shi	1
+威海市荣成市	wei hai shi rong cheng shi	1
+威海火炬高技术产业开发区	wei hai huo ju gao ji shu chan ye kai fa qu	1
+威海经济技术开发区	wei hai jing ji ji shu kai fa qu	1
+威登堡	wei deng bao	1
+娄东	lou dong	1
+娄塘	lou tang	1
+娄山	lou shan	1
+娄山关站	lou shan guan zhan	1
+娄底双峰县	lou di shuang feng xian	1
+娄底市冷水江市	lou di shi leng shui jiang shi	1
+娄底市双峰县	lou di shi shuang feng xian	1
+娄底市涟源市	lou di shi lian yuan shi	1
+娄底新化县	lou di xin hua xian	1
+娄底站	lou di zhan	1
+娄江	lou jiang	1
+娄葑	lou feng	1
+娱乐公园	yu le gong yuan	1
+嫩江路站	nen jiang lu zhan	1
+嬉水公园	xi shui gong yuan	1
+孔兹岩	kong zi yan	1
+孔埃洛县	kong ai luo xian	1
+孔家崖	kong jia ya	1
+孔家庄站	kong jia zhuang zhan	1
+孔村	kong cun	1
+孙各庄	sun ge zhuang	1
+孙家坝	sun jia ba	1
+孙家埠站	sun jia bu zhan	1
+孙家渡	sun jia du	1
+孙家滩	sun jia tan	1
+孙家畈	sun jia fan	1
+孙家站	sun jia zhan	1
+孙庄站	sun zhuang zhan	1
+孙村	sun cun	1
+孝感云梦县	xiao gan yun meng xian	1
+孝感大悟县	xiao gan da wu xian	1
+孝感孝昌县	xiao gan xiao chang xian	1
+孝感市云梦县	xiao gan shi yun meng xian	1
+孝感市大悟县	xiao gan shi da wu xian	1
+孝感市孝昌县	xiao gan shi xiao chang xian	1
+孝感市安陆市	xiao gan shi an lu shi	1
+孝感市应城市	xiao gan shi ying cheng shi	1
+孝感市汉川市	xiao gan shi han chuan shi	1
+孝登寺	xiao deng si	1
+孝陵卫站	xiao ling wei zhan	1
+孟公屋	meng gong wu	1
+孟养	meng yang	1
+孟姑集	meng gu ji	1
+孟定	meng ding	1
+孟家井	meng jia jing	1
+孟家坟	meng jia fen	1
+孟家岗	meng jia gang	1
+孟家湾	meng jia wan	1
+孟家铺	meng jia pu	1
+孟帕亚县	meng pa ya xian	1
+孟庙	meng miao	1
+孟府	meng fu	1
+孟恩套力盖矿区	meng en tao li gai kuang qu	1
+孟斐斯	meng fei si	1
+孟母林	meng mu lin	1
+孟连	meng lian	1
+孟门	meng men	1
+孤单公园	gu dan gong yuan	1
+孤山站	gu shan zhan	1
+孪井滩生态移民示范区	luan jing tan sheng tai yi min shi fan qu	1
+宁夏吴忠国家农业科技园区	ning xia wu zhong guo jia nong ye ke ji yuan qu	1
+宁夏回族自治区中卫市	ning xia hui zu zi zhi qu zhong wei shi	1
+宁夏回族自治区吴忠市	ning xia hui zu zi zhi qu wu zhong shi	1
+宁夏回族自治区固原市	ning xia hui zu zi zhi qu gu yuan shi	1
+宁夏回族自治区石嘴山市	ning xia hui zu zi zhi qu shi zui shan shi	1
+宁夏回族自治区银川市	ning xia hui zu zi zhi qu yin chuan shi	1
+宁夏站	ning xia zhan	1
+宁德古田县	ning de gu tian xian	1
+宁德周宁县	ning de zhou ning xian	1
+宁德寿宁县	ning de shou ning xian	1
+宁德屏南县	ning de ping nan xian	1
+宁德市古田县	ning de shi gu tian xian	1
+宁德市周宁县	ning de shi zhou ning xian	1
+宁德市寿宁县	ning de shi shou ning xian	1
+宁德市屏南县	ning de shi ping nan xian	1
+宁德市柘荣县	ning de shi zhe rong xian	1
+宁德市福安市	ning de shi fu an shi	1
+宁德市福鼎市	ning de shi fu ding shi	1
+宁德市霞浦县	ning de shi xia pu xian	1
+宁德柘荣县	ning de zhe rong xian	1
+宁德霞浦县	ning de xia pu xian	1
+宁河区贸易开发区	ning he qu mao yi kai fa qu	1
+宁波北站	ning bo bei zhan	1
+宁波宁海县	ning bo ning hai xian	1
+宁波市余姚市	ning bo shi yu yao shi	1
+宁波市慈溪市	ning bo shi ci xi shi	1
+宁波市江东区	ning bo shi jiang dong qu	1
+宁波象山县	ning bo xiang shan xian	1
+宁芬堡	ning fen bao	1
+宇宙站	yu zhou zhan	1
+安乐寺	an le si	1
+安仁站	an ren zhan	1
+安儿胡同	an er hu tong	1
+安养寺	an yang si	1
+安国站	an guo zhan	1
+安图	an tu	1
+安太堡	an tai bao	1
+安宁堡	an ning bao	1
+安定站	an ding zhan	1
+安家庄站	an jia zhuang zhan	1
+安平开发区	an ping kai fa qu	1
+安平站	an ping zhan	1
+安庆太湖县	an qing tai hu xian	1
+安庆宿松县	an qing su song xian	1
+安庆岳西县	an qing yue xi xian	1
+安庆市太湖县	an qing shi tai hu xian	1
+安庆市宿松县	an qing shi su song xian	1
+安庆市岳西县	an qing shi yue xi xian	1
+安庆市怀宁县	an qing shi huai ning xian	1
+安庆市望江县	an qing shi wang jiang xian	1
+安庆市桐城市	an qing shi tong cheng shi	1
+安庆市潜山市	an qing shi qian shan shi	1
+安庆怀宁县	an qing huai ning xian	1
+安庆望江县	an qing wang jiang xian	1
+安康宁陕县	an kang ning shan xian	1
+安康岚皋县	an kang lan gao xian	1
+安康市宁陕县	an kang shi ning shan xian	1
+安康市岚皋县	an kang shi lan gao xian	1
+安康市旬阳市	an kang shi xun yang shi	1
+安康市汉阴县	an kang shi han yin xian	1
+安康市白河县	an kang shi bai he xian	1
+安康市石泉县	an kang shi dan quan xian	1
+安康市紫阳县	an kang shi zi yang xian	1
+安康市镇坪县	an kang shi zhen ping xian	1
+安康平利县	an kang ping li xian	1
+安康汉阴县	an kang han yin xian	1
+安康白河县	an kang bai he xian	1
+安康石泉县	an kang shi quan xian	1
+安康紫阳县	an kang zi yang xian	1
+安康镇坪县	an kang zhen ping xian	1
+安德站	an de zhan	1
+安德门站	an de men zhan	1
+安徽岳西县	an hui yue xi xian	1
+安徽开发区	an hui kai fa qu	1
+安徽无为	an hui wu wei	1
+安徽池州高新技术产业开发区	an hui chi zhou gao xin ji shu chan ye kai fa qu	1
+安徽省江北产业集中区	an hui sheng jiang bei chan ye ji zhong qu	1
+安徽颍州	an hui ying zhou	1
+安浓津县	an nong jin xian	1
+安石站	an shi zhan	1
+安秀社区	an xiu she qu	1
+安西站	an xi zhan	1
+安诺卡县	an nuo ka xian	1
+安贝诺县	an bei nuo xian	1
+安贞堡	an zhen bao	1
+安达站	an da zhan	1
+安阳内黄县	an yang nei huang xian	1
+安阳安阳县	an yang an yang xian	1
+安阳市内黄县	an yang shi nei huang xian	1
+安阳市安阳县	an yang shi an yang xian	1
+安阳市林州市	an yang shi lin zhou shi	1
+安阳市汤阴县	an yang shi tang yin xian	1
+安阳市滑县	an yang shi hua xian	1
+安阳汤阴县	an yang tang yin xian	1
+安阳高新技术产业开发区	an yang gao xin ji shu chan ye kai fa qu	1
+安靖站	an jing zhan	1
+安顺市关岭布依族苗族自治县	an shun shi guan ling bu yi zu miao zu zi zhi xian	1
+安顺市普定县	an shun shi pu ding xian	1
+安顺市紫云苗族布依族自治县	an shun shi zi yun miao zu bu yi zu zi zhi xian	1
+安顺市镇宁布依族苗族自治县	an shun shi zhen ning bu yi zu miao zu zi zhi xian	1
+安顺普定县	an shun pu ding xian	1
+宋家咀	song jia ju	1
+宋家寨	song jia zhai	1
+宋家岗	song jia gang	1
+宋家滩	song jia tan	1
+宋村	song cun	1
+宏兴社区	hong xing she qu	1
+宏城公园	hong cheng gong yuan	1
+宏庙胡同	hong miao hu tong	1
+宏觉寺	hong jue si	1
+宗关站	zong guan zhan	1
+官园公园	guan yuan gong yuan	1
+官桥站	guan qiao zhan	1
+官洲站	guan zhou zhan	1
+官联州县	guan lian zhou xian	1
+定山寺	ding shan si	1
+定西临洮县	ding xi lin tao xian	1
+定西岷县	ding xi min xian	1
+定西市临洮县	ding xi shi lin tao xian	1
+定西市岷县	ding xi shi min xian	1
+定西市渭源县	ding xi shi wei yuan xian	1
+定西市漳县	ding xi shi zhang xian	1
+定西市通渭县	ding xi shi tong wei xian	1
+定西市陇西县	ding xi shi long xi xian	1
+定西渭源县	ding xi wei yuan xian	1
+定西漳县	ding xi zhang xian	1
+定西通渭县	ding xi tong wei xian	1
+定西陇西县	ding xi long xi xian	1
+宛水公园	wan shui gong yuan	1
+宜兴市公安局	yi xing shi gong an ju	1
+宜兴知县	yi xing zhi xian	1
+宜兴经济开发区	yi xing jing ji kai fa qu	1
+宜城经济开发区	yi cheng jing ji kai fa qu	1
+宜宾兴文县	yi bin xing wen xian	1
+宜宾区县	yi bin qu xian	1
+宜宾叙州	yi bin xu zhou	1
+宜宾屏山县	yi bin ping shan xian	1
+宜宾市江安县	yi bin shi jiang an xian	1
+宜宾市珙县	yi bin shi gong xian	1
+宜宾市筠连县	yi bin shi jun lian xian	1
+宜宾市高县	yi bin shi gao xian	1
+宜宾江安县	yi bin jiang an xian	1
+宜宾站	yi bin zhan	1
+宜宾筠连县	yi bin jun lian xian	1
+宜宾长宁县	yi bin chang ning xian	1
+宜川公园	yi chuan gong yuan	1
+宜昌兴山县	yi chang xing shan xian	1
+宜昌市五峰土家族自治县	yi chang shi wu feng tu jia zu zi zhi xian	1
+宜昌市兴山县	yi chang shi xing shan xian	1
+宜昌市宜都市	yi chang shi yi du shi	1
+宜昌市当阳市	yi chang shi dang yang shi	1
+宜昌市枝江市	yi chang shi zhi jiang shi	1
+宜昌市点军区	yi chang shi dian jun qu	1
+宜昌市猇亭区	yi chang shi xiao ting qu	1
+宜昌市秭归县	yi chang shi zi gui xian	1
+宜昌市远安县	yi chang shi yuan an xian	1
+宜昌市长阳土家族自治县	yi chang shi zhang yang tu jia zu zi zhi xian	1
+宜昌秭归县	yi chang zi gui xian	1
+宜昌远安县	yi chang yuan an xian	1
+宜春万载县	yi chun wan zai xian	1
+宜春上高县	yi chun shang gao xian	1
+宜春丰城高新技术产业开发区	yi chun feng cheng gao xin ji shu chan ye kai fa qu	1
+宜春奉新县	yi chun feng xin xian	1
+宜春宜丰县	yi chun yi feng xian	1
+宜春市万载县	yi chun shi wan zai xian	1
+宜春市上高县	yi chun shi shang gao xian	1
+宜春市丰城市	yi chun shi feng cheng shi	1
+宜春市奉新县	yi chun shi feng xin xian	1
+宜春市宜丰县	yi chun shi yi feng xian	1
+宜春市宜阳新区	yi chun shi yi yang xin qu	1
+宜春市樟树市	yi chun shi zhang shu shi	1
+宜春市铜鼓县	yi chun shi tong gu xian	1
+宜春市靖安县	yi chun shi jing an xian	1
+宜春市高安市	yi chun shi gao an shi	1
+宜春经济开发区	yi chun jing ji kai fa qu	1
+宜春袁州	yi chun yuan zhou	1
+宜春铜鼓县	yi chun tong gu xian	1
+宜春靖安县	yi chun jing an xian	1
+宜阳社区	yi yang she qu	1
+宝严寺	bao yan si	1
+宝丰站	bao feng zhan	1
+宝华寺	bao hua si	1
+宝坻经济开发区	bao di jing ji kai fa qu	1
+宝堂寺	bao tang si	1
+宝塔寺	bao ta si	1
+宝宁寺	bao ning si	1
+宝山站	bao shan zhan	1
+宝岛公园	bao dao gong yuan	1
+宝庆寺	bao qing si	1
+宝成寺	bao cheng si	1
+宝日勿苏	bao ri wu su	1
+宝日希勒	bao ri xi le	1
+宝梵寺	bao fan si	1
+宝泉寺	bao quan si	1
+宝海公园	bao hai gong yuan	1
+宝珠寺	bao zhu si	1
+宝琳站	bao lin zhan	1
+宝町站	bao ting zhan	1
+宝石公园	bao shi gong yuan	1
+宝石路站	bao shi lu zhan	1
+宝禅寺	bao chan si	1
+宝积寺	bao ji si	1
+宝胜寺	bao sheng si	1
+宝觉寺	bao jue si	1
+宝轮寺	bao lun si	1
+宝陀讲寺	bao tuo jiang si	1
+宝鸡千阳县	bao ji qian yang xian	1
+宝鸡太白县	bao ji tai bai xian	1
+宝鸡岐山县	bao ji qi shan xian	1
+宝鸡市凤县	bao ji shi feng xian	1
+宝鸡市凤翔区	bao ji shi feng xiang qu	1
+宝鸡市千阳县	bao ji shi qian yang xian	1
+宝鸡市太白县	bao ji shi tai bai xian	1
+宝鸡市岐山县	bao ji shi qi shan xian	1
+宝鸡市扶风县	bao ji shi fu feng xian	1
+宝鸡市眉县	bao ji shi mei xian	1
+宝鸡市陇县	bao ji shi long xian	1
+宝鸡市麟游县	bao ji shi lin you xian	1
+宝鸡扶风县	bao ji fu feng xian	1
+宝鸡麟游县	bao ji lin you xian	1
+实必丹县	shi bi dan xian	1
+实拉卓县	shi la zhuo xian	1
+实相寺	shi xiang si	1
+实胜寺	shi sheng si	1
+宣化站	xuan hua zhan	1
+宣城宣州	xuan cheng xuan zhou	1
+宣城市宁国市	xuan cheng shi ning guo shi	1
+宣城市广德市	xuan cheng shi guang de shi	1
+宣城市旌德县	xuan cheng shi jing de xian	1
+宣城市郎溪县	xuan cheng shi lang xi xian	1
+宣城旌德县	xuan cheng jing de xian	1
+宣城绩溪县	xuan cheng ji xi xian	1
+宣城郎溪县	xuan cheng lang xi xian	1
+宣家堡	xuan jia bao	1
+室兰站	shi lan zhan	1
+宫之坂站	gong zhi ban zhan	1
+宫古站	gong gu zhan	1
+宫津站	gong jin zhan	1
+容西片区	rong xi pian qu	1
+宽永寺	kuan yong si	1
+宽街站	kuan jie zhan	1
+宿城开发区	su cheng kai fa qu	1
+宿州东部新城行政管理区	su zhou dong bu xin cheng xing zheng guan li qu	1
+宿州市泗县	su zhou shi si xian	1
+宿州市砀山县	su zhou shi dang shan xian	1
+宿州市萧县	su zhou shi xiao xian	1
+宿州灵璧县	su zhou ling bi xian	1
+宿州砀山县	su zhou dang shan xian	1
+宿州经济技术开发区	su zhou jing ji ji shu kai fa qu	1
+宿州高新技术产业开发区	su zhou gao xin ji shu chan ye kai fa qu	1
+宿毛站	su mao zhan	1
+宿豫经济开发区	su yu jing ji kai fa qu	1
+宿迁沭阳县	su qian shu yang xian	1
+宿迁泗洪县	su qian si hong xian	1
+宿迁泗阳县	su qian si yang xian	1
+宿迁经济技术开发区	su qian jing ji ji shu kai fa qu	1
+密印寺	mi yin si	1
+密山站	mi shan zhan	1
+密支那县	mi zhi na xian	1
+密虹公园	mi hong gong yuan	1
+富华总站	fu hua zong zhan	1
+富山总站	fu shan zong zhan	1
+富平站	fu ping zhan	1
+富民兴县	fu min xing xian	1
+富田站	fu tian zhan	1
+富裕站	fu yu zhan	1
+富里	fu li	1
+富阳经济开发区	fu yang jing ji kai fa qu	1
+寒川站	han chuan zhan	1
+察汗乌苏	cha han wu su	1
+寸金公园	cun jin gong yuan	1
+寿佛寺	shou fo si	1
+寿刘胡同	shou liu hu tong	1
+寿圣寺	shou sheng si	1
+寿宁寺	shou ning si	1
+寿安寺	shou an si	1
+寿福寺	shou fu si	1
+封东燕县	feng dong yan xian	1
+封平恩县	feng ping en xian	1
+封平春县	feng ping chun xian	1
+封广阿县	feng guang a xian	1
+封浜站	feng bang zhan	1
+射阳港经济区	she yang gang jing ji qu	1
+将乐	jiang le	1
+将军山风景区	jiang jun shan feng jing qu	1
+将军澳站	jiang jun ao zhan	1
+将台地区	jiang tai di qu	1
+将府公园	jiang fu gong yuan	1
+尉犁尉犁县	yu li yu li xian	1
+尊胜寺	zun sheng si	1
+小仓站	xiao cang zhan	1
+小北站	xiao bei zhan	1
+小南海站	xiao nan hai zhan	1
+小姐站	xiao jie zhan	1
+小寨站	xiao zhai zhan	1
+小山公园	xiao shan gong yuan	1
+小山站	xiao shan zhan	1
+小岩站	xiao yan zhan	1
+小庙托管区	xiao miao tuo guan qu	1
+小杉站	xiao shan zhan	1
+小村庄站	xiao cun zhuang zhan	1
+小松站	xiao song zhan	1
+小樽站	xiao zun zhan	1
+小港站	xiao gang zhan	1
+小港管理区	xiao gang guan li qu	1
+小石站	xiao shi zhan	1
+小红门地区	xiao hong men di qu	1
+小营工贸区	xiao ying gong mao qu	1
+小见川县	xiao jian chuan xian	1
+小长山岛	xiao chang shan dao	1
+小马站	xiao ma zhan	1
+尖山堡	jian shan bao	1
+尚志公园	shang zhi gong yuan	1
+尚湖风景区	shang hu feng jing qu	1
+尚阳堡	shang yang bao	1
+尤斯顿	you si dun	1
+尧山风景区	yao shan feng jing qu	1
+尧都	yao du	1
+尼济察县	ni ji cha xian	1
+尼蒂贝县	ni di bei xian	1
+尼鲁姆县	ni lu mu xian	1
+居里寺	ju li si	1
+屈埃蒙县	qu ai meng xian	1
+屯留经济技术开发区	tun liu jing ji ji shu kai fa qu	1
+山东堡	shan dong bao	1
+山东开发区	shan dong kai fa qu	1
+山亭经济开发区	shan ting jing ji kai fa qu	1
+山佛寺	shan fo si	1
+山北公园	shan bei gong yuan	1
+山南加查县	shan nan jia cha xian	1
+山南市乃东区	shan nan shi nai dong qu	1
+山南市加查县	shan nan shi jia cha xian	1
+山南市扎囊县	shan nan shi zha nang xian	1
+山南市措美县	shan nan shi cuo mei xian	1
+山南市曲松县	shan nan shi qu song xian	1
+山南市桑日县	shan nan shi sang ri xian	1
+山南市洛扎县	shan nan shi luo zha xian	1
+山南市浪卡子县	shan nan shi lang ka zi xian	1
+山南市琼结县	shan nan shi qiong jie xian	1
+山南市贡嘎县	shan nan shi gong ga xian	1
+山南市错那市	shan nan shi cuo na shi	1
+山南市隆子县	shan nan shi long zi xian	1
+山南扎囊县	shan nan zha nang xian	1
+山南措美县	shan nan cuo mei xian	1
+山南曲松县	shan nan qu song xian	1
+山南桑日县	shan nan sang ri xian	1
+山南洛扎县	shan nan luo zha xian	1
+山南浪卡子县	shan nan lang ka zi xian	1
+山南琼结县	shan nan qiong jie xian	1
+山南贡嘎县	shan nan gong ga xian	1
+山南隆子县	shan nan long zi xian	1
+山口站	shan kou zhan	1
+山坡站	shan po zhan	1
+山城堡	shan cheng bao	1
+山多威县	shan duo wei xian	1
+山子背站	shan zi bei zhan	1
+山市站	shan shi zhan	1
+山林场	shan lin chang	1
+山海关站	shan hai guan zhan	1
+山科站	shan ke zhan	1
+山西吕梁市	shan xi lv liang shi	1
+山西朔州市	shan xi shuo zhou shi	1
+山西转型综合改革示范区	shan xi zhuan xing zong he gai ge shi fan qu	1
+山西鲁能晋北铝业工矿区	shan xi lu neng jin bei lv ye gong kuang qu	1
+山角社区	shan jiao she qu	1
+屿头社区	yu tou she qu	1
+岐山路站	qi shan lu zhan	1
+岐江公园	qi jiang gong yuan	1
+岩国站	yan guo zhan	1
+岩士唐县	yan shi tang xian	1
+岩山寺	yan shan si	1
+岩渊站	yan yuan zhan	1
+岩石公园	yan shi gong yuan	1
+岭南站	ling nan zhan	1
+岳家桥	yue jia qiao	1
+岳家湾	yue jia wan	1
+岳屏公园	yue ping gong yuan	1
+岳阳北站	yue yang bei zhan	1
+岳阳华容县	yue yang hua rong xian	1
+岳阳岳阳县	yue yang yue yang xian	1
+岳阳市临湘市	yue yang shi lin xiang shi	1
+岳阳市华容县	yue yang shi hua rong xian	1
+岳阳市屈原管理区	yue yang shi qu yuan guan li qu	1
+岳阳市岳阳县	yue yang shi yue yang xian	1
+岳阳市汨罗市	yue yang shi mi luo shi	1
+岳阳市湘阴县	yue yang shi xiang yin xian	1
+岳阳平江县	yue yang ping jiang xian	1
+岳阳湘阴县	yue yang xiang yin xian	1
+岳麓山风景区	yue lu shan feng jing qu	1
+峙山公园	zhi shan gong yuan	1
+峨眉站	e mei zhan	1
+峪口地区	yu kou di qu	1
+峰山公园	feng shan gong yuan	1
+峰山寺	feng shan si	1
+崇仁路站	chong ren lu zhan	1
+崇元寺	chong yuan si	1
+崇国寺	chong guo si	1
+崇宁堡	chong ning bao	1
+崇寿寺	chong shou si	1
+崇左大新县	chong zuo da xin xian	1
+崇左天等县	chong zuo tian deng xian	1
+崇左宁明县	chong zuo ning ming xian	1
+崇左市凭祥市	chong zuo shi ping xiang shi	1
+崇左市天等县	chong zuo shi tian deng xian	1
+崇左市宁明县	chong zuo shi ning ming xian	1
+崇左市扶绥县	chong zuo shi fu sui xian	1
+崇左市龙州县	chong zuo shi long zhou xian	1
+崇左扶绥县	chong zuo fu sui xian	1
+崇左江州	chong zuo jiang zhou	1
+崇左龙州	chong zuo long zhou	1
+崇左龙州县	chong zuo long zhou xian	1
+崇庆寺	chong qing si	1
+崇教寺	chong jiao si	1
+崇明寺	chong ming si	1
+崇法寺	chong fa si	1
+崔各庄地区	cui ge zhuang di qu	1
+崔家崖	cui jia ya	1
+崔家桥	cui jia qiao	1
+崔家沟	cui jia gou	1
+崔家湾	cui jia wan	1
+崔庄	cui zhuang	1
+崔湖	cui hu	1
+嵖岈山风景区	cha ya shan feng jing qu	1
+嵩山路站	song shan lu zhan	1
+嵩岳寺	song yue si	1
+嵩明杨林经济技术开发区	song ming yang lin jing ji ji shu kai fa qu	1
+嵩祝寺	song zhu si	1
+川町站	chuan ting zhan	1
+巢湖站	chao hu zhan	1
+工业站	gong ye zhan	1
+工人路站	gong ren lu zhan	1
+工程师站	gong cheng shi zhan	1
+左岸公园	zuo an gong yuan	1
+左镇	zuo zhen	1
+巨峰路站	ju feng lu zhan	1
+巫拉甲县	wu la jia xian	1
+己斐站	ji fei zhan	1
+巴中南江县	ba zhong nan jiang xian	1
+巴中巴州	ba zhong ba zhou	1
+巴中平昌县	ba zhong ping chang xian	1
+巴中站	ba zhong zhan	1
+巴中通江县	ba zhong tong jiang xian	1
+巴克什营	ba ke shi ying	1
+巴吉亚县	ba ji ya xian	1
+巴宜	ba yi	1
+巴山站	ba shan zhan	1
+巴彦库仁	ba yan ku ren	1
+巴彦淖尔乌拉特中旗	ba yan nao er wu la te zhong qi	1
+巴彦淖尔乌拉特前旗	ba yan nao er wu la te qian qi	1
+巴彦淖尔乌拉特后旗	ba yan nao er wu la te hou qi	1
+巴彦淖尔五原县	ba yan nao er wu yuan xian	1
+巴彦淖尔市乌拉特中旗	ba yan nao er shi wu la te zhong qi	1
+巴彦淖尔市乌拉特前旗	ba yan nao er shi wu la te qian qi	1
+巴彦淖尔市乌拉特后旗	ba yan nao er shi wu la te hou qi	1
+巴彦淖尔市杭锦后旗	ba yan nao er shi hang jin hou qi	1
+巴彦淖尔市磴口县	ba yan nao er shi deng kou xian	1
+巴彦淖尔杭锦后旗	ba yan nao er hang jin hou qi	1
+巴彦淖尔磴口县	ba yan nao er deng kou xian	1
+巴彦胡硕	ba yan hu shuo	1
+巴彦高勒	ba yan gao le	1
+巴腾堡	ba teng bao	1
+巴芝丹县	ba zhi dan xian	1
+巴都尔寺	ba dou er si	1
+巴里坤县山南开发区	ba li kun xian shan nan kai fa qu	1
+巴音塔拉	ba yin ta la	1
+巴音郭楞蒙古自治州且末县	ba yin guo leng meng gu zi zhi zhou qie mo xian	1
+巴音郭楞蒙古自治州博湖县	ba yin guo leng meng gu zi zhi zhou bo hu xian	1
+巴音郭楞蒙古自治州和硕县	ba yin guo leng meng gu zi zhi zhou he shuo xian	1
+巴音郭楞蒙古自治州和静县	ba yin guo leng meng gu zi zhi zhou he jing xian	1
+巴音郭楞蒙古自治州尉犁县	ba yin guo leng meng gu zi zhi zhou yu li xian	1
+巴音郭楞蒙古自治州库尔勒市	ba yin guo leng meng gu zi zhi zhou ku er le shi	1
+巴音郭楞蒙古自治州焉耆回族自治县	ba yin guo leng meng gu zi zhi zhou yan qi hui zu zi zhi xian	1
+巴音郭楞蒙古自治州若羌县	ba yin guo leng meng gu zi zhi zhou ruo qiang xian	1
+巴音郭楞蒙古自治州轮台县	ba yin guo leng meng gu zi zhi zhou lun tai xian	1
+巴音锡勒	ba yin xi le	1
+巴音陶亥	ba yin tao hai	1
+巴黎公园	ba li gong yuan	1
+市军供站	shi jun gong zhan	1
+市北高新区	shi bei gao xin qu	1
+市府站	shi fu zhan	1
+市振站	shi zhen zhan	1
+市质检站	shi zhi jian zhan	1
+市高新开发区	shi gao xin kai fa qu	1
+布亚摩县	bu ya mo xian	1
+布帕兰寺	bu pa lan si	1
+布庞亚县	bu pang ya xian	1
+布敦化矿区	bu dun hua kuang qu	1
+布茨克县	bu ci ke xian	1
+布衣知县	bu yi zhi xian	1
+希农堡	xi nong bao	1
+希厄特县	xi e te xian	1
+希尼茨县	xi ni ci xian	1
+希拉穆仁	xi la mu ren	1
+希望街道片区	xi wang jie dao pian qu	1
+帕乌敦县	pa wu dun xian	1
+帕乌特县	pa wu te xian	1
+帕尼艾县	pa ni ai xian	1
+帕萨赫县	pa sa he xian	1
+常州经济开发区	chang zhou jing ji kai fa qu	1
+常平站	chang ping zhan	1
+常德临澧县	chang de lin li xian	1
+常德安乡县	chang de an xiang xian	1
+常德市临澧县	chang de shi lin li xian	1
+常德市安乡县	chang de shi an xiang xian	1
+常德市汉寿县	chang de shi han shou xian	1
+常德市津市市	chang de shi jin shi shi	1
+常德市澧县	chang de shi li xian	1
+常德市石门县	chang de shi dan men xian	1
+常德市西洞庭管理区	chang de shi xi dong ting guan li qu	1
+常德桃源县	chang de tao yuan xian	1
+常德汉寿县	chang de han shou xian	1
+常德石门县	chang de shi men xian	1
+常熟尚湖风景区	chang shu shang hu feng jing qu	1
+常熟经济开发区	chang shu jing ji kai fa qu	1
+常熟经济技术开发区	chang shu jing ji ji shu kai fa qu	1
+常熟高新技术产业开发区	chang shu gao xin ji shu chan ye kai fa qu	1
+常营公园	chang ying gong yuan	1
+常营地区	chang ying di qu	1
+帽山社区	mao shan she qu	1
+幌延站	huang yan zhan	1
+干休所站	gan xiu suo zhan	1
+平东站	ping dong zhan	1
+平乐寺	ping le si	1
+平井站	ping jing zhan	1
+平凉崆峒山大景区	ping liang kong tong shan da jing qu	1
+平凉崇信县	ping liang chong xin xian	1
+平凉市华亭市	ping liang shi hua ting shi	1
+平凉市崇信县	ping liang shi chong xin xian	1
+平凉市庄浪县	ping liang shi zhuang lang xian	1
+平凉市泾川县	ping liang shi jing chuan xian	1
+平凉市灵台县	ping liang shi ling tai xian	1
+平凉市静宁县	ping liang shi jing ning xian	1
+平凉庄浪县	ping liang zhuang lang xian	1
+平凉泾川县	ping liang jing chuan xian	1
+平凉灵台县	ping liang ling tai xian	1
+平凉静宁县	ping liang jing ning xian	1
+平吉堡	ping ji bao	1
+平天湖风景区	ping tian hu feng jing qu	1
+平安寺	ping an si	1
+平山站	ping shan zhan	1
+平度经济开发区	ping du jing ji kai fa qu	1
+平房公园	ping fang gong yuan	1
+平房地区	ping fang di qu	1
+平果铝	ping guo lv	1
+平桂	ping gui	1
+平泉站	ping quan zhan	1
+平溪区	ping xi qu	1
+平田站	ping tian zhan	1
+平石站	ping shi zhan	1
+平西社区	ping xi she qu	1
+平陆县社区	ping lu xian she qu	1
+平顶山宝丰县	ping ding shan bao feng xian	1
+平顶山市叶县	ping ding shan shi ye xian	1
+平顶山市城乡一体化示范区	ping ding shan shi cheng xiang yi ti hua shi fan qu	1
+平顶山市汝州市	ping ding shan shi ru zhou shi	1
+平顶山市石龙区	ping ding shan shi dan long qu	1
+平顶山市舞钢市	ping ding shan shi wu gang shi	1
+平顶山汝州	ping ding shan ru zhou	1
+平顶山站	ping ding shan zhan	1
+平顶山高新技术产业开发区	ping ding shan gao xin ji shu chan ye kai fa qu	1
+平顶山鲁山县	ping ding shan lu shan xian	1
+平顺生态文化旅游示范区	ping shun sheng tai wen hua lv you shi fan qu	1
+平顺经济技术开发区	ping shun jing ji ji shu kai fa qu	1
+年宗城县	nian zong cheng xian	1
+年析津县	nian xi jin xian	1
+年永保县	nian yong bao xian	1
+年都乎寺	nian dou hu si	1
+年鲁乌县	nian lu wu xian	1
+幸福开发区	xing fu kai fa qu	1
+幸福站	xing fu zhan	1
+幽栖寺	you qi si	1
+广东惠东古田省级自然保护区	guang dong hui dong gu tian sheng ji zi ran bao hu qu	1
+广东汕尾市	guang dong shan wei shi	1
+广东阳江市	guang dong yang jiang shi	1
+广佑寺	guang you si	1
+广允缅寺	guang yun mian si	1
+广元利州	guang yuan li zhou	1
+广元剑阁县	guang yuan jian ge xian	1
+广元市剑阁县	guang yuan shi jian ge xian	1
+广元市青川县	guang yuan shi qing chuan xian	1
+广元旺苍县	guang yuan wang cang xian	1
+广元站	guang yuan zhan	1
+广元苍溪县	guang yuan cang xi xian	1
+广元青川县	guang yuan qing chuan xian	1
+广善寺	guang shan si	1
+广宁寺	guang ning si	1
+广安寺	guang an si	1
+广安岳池县	guang an yue chi xian	1
+广安市华蓥市	guang an shi hua ying shi	1
+广安市岳池县	guang an shi yue chi xian	1
+广安市武胜县	guang an shi wu sheng xian	1
+广安武胜县	guang an wu sheng xian	1
+广安站	guang an zhan	1
+广安邻水县	guang an lin shui xian	1
+广宗寺	guang zong si	1
+广尾站	guang wei zhan	1
+广州公园	guang zhou gong yuan	1
+广庆寺	guang qing si	1
+广德经济开发区	guang de jing ji kai fa qu	1
+广惠寺	guang hui si	1
+广惠社区	guang hui she qu	1
+广慈寺	guang ci si	1
+广慧寺	guang hui si	1
+广水站	guang shui zhan	1
+广汉站	guang han zhan	1
+广法寺	guang fa si	1
+广胜上寺	guang sheng shang si	1
+广胜下寺	guang sheng xia si	1
+广西凭祥综合保税区	guang xi ping xiang zong he bao shui qu	1
+广西壮族自治区北海市	guang xi zhuang zu zi zhi qu bei hai shi	1
+广西壮族自治区南宁市	guang xi zhuang zu zi zhi qu nan ning shi	1
+广西壮族自治区崇左市	guang xi zhuang zu zi zhi qu chong zuo shi	1
+广西壮族自治区来宾市	guang xi zhuang zu zi zhi qu lai bin shi	1
+广西壮族自治区柳州市	guang xi zhuang zu zi zhi qu liu zhou shi	1
+广西壮族自治区桂林市	guang xi zhuang zu zi zhi qu gui lin shi	1
+广西壮族自治区梧州市	guang xi zhuang zu zi zhi qu wu zhou shi	1
+广西壮族自治区河池市	guang xi zhuang zu zi zhi qu he chi shi	1
+广西壮族自治区玉林市	guang xi zhuang zu zi zhi qu yu lin shi	1
+广西壮族自治区百色市	guang xi zhuang zu zi zhi qu bai se shi	1
+广西壮族自治区贵港市	guang xi zhuang zu zi zhi qu gui gang shi	1
+广西壮族自治区贺州市	guang xi zhuang zu zi zhi qu he zhou shi	1
+广西壮族自治区钦州市	guang xi zhuang zu zi zhi qu qin zhou shi	1
+广西壮族自治区防城港市	guang xi zhuang zu zi zhi qu fang cheng gang shi	1
+广西钦州保税港区	guang xi qin zhou bao shui gang qu	1
+广觉寺	guang jue si	1
+广通站	guang tong zhan	1
+广陵经济开发区	guang ling jing ji kai fa qu	1
+广隆寺	guang long si	1
+庄严寺	zhuang yan si	1
+庄儿里	zhuang er li	1
+庄北隔	zhuang bei ge	1
+庄头北	zhuang tou bei	1
+庄府巷	zhuang fu xiang	1
+庄敬里	zhuang jing li	1
+庄村北	zhuang cun bei	1
+庄村口	zhuang cun kou	1
+庄村西	zhuang cun xi	1
+庄桥站	zhuang qiao zhan	1
+庄里西	zhuang li xi	1
+庄镇	zhuang zhen	1
+庄门口	zhuang men kou	1
+庆华街道地区	qing hua jie dao di qu	1
+庆善寺	qing shan si	1
+庆安站	qing an zhan	1
+庆寿寺	qing shou si	1
+庆柳社区	qing liu she qu	1
+庆阳华池县	qing yang hua chi xian	1
+庆阳合水县	qing yang he shui xian	1
+庆阳宁县	qing yang ning xian	1
+庆阳市华池县	qing yang shi hua chi xian	1
+庆阳市合水县	qing yang shi he shui xian	1
+庆阳市宁县	qing yang shi ning xian	1
+庆阳市庆城县	qing yang shi qing cheng xian	1
+庆阳市正宁县	qing yang shi zheng ning xian	1
+庆阳市环县	qing yang shi huan xian	1
+庆阳市镇原县	qing yang shi zhen yuan xian	1
+庆阳庆城县	qing yang qing cheng xian	1
+庆阳正宁县	qing yang zheng ning xian	1
+庆阳环县	qing yang huan xian	1
+庆阳镇原县	qing yang zhen yuan xian	1
+庐阳工业区	lu yang gong ye qu	1
+库瑟尔县	ku se er xian	1
+库资胡同	ku zi hu tong	1
+库车经济技术开发区	ku che jing ji ji shu kai fa qu	1
+店镇	dian zhen	1
+庙头站	miao tou zhan	1
+庙镇	miao zhen	1
+府山公园	fu shan gong yuan	1
+府辖四县	fu xia si xian	1
+庞努阿县	pang nu a xian	1
+庞多雷县	pang duo lei xian	1
+度井仲县	du jing zhong xian	1
+度门寺	du men si	1
+康城站	kang cheng zhan	1
+康契钦县	kang qi qin xian	1
+康庄站	kang zhuang zhan	1
+康玛尔寺	kang ma er si	1
+康都街道片区	kang dou jie dao pian qu	1
+康马	kang ma	1
+廊坊北站	lang fang bei zhan	1
+廊坊市三河市	lang fang shi san he shi	1
+廊坊市大厂回族自治县	lang fang shi da chang hui zu zi zhi xian	1
+廊坊市文安县	lang fang shi wen an xian	1
+廊坊市永清县	lang fang shi yong qing xian	1
+廊坊市霸州市	lang fang shi ba zhou shi	1
+廊坊文安县	lang fang wen an xian	1
+廊坊永清县	lang fang yong qing xian	1
+廊坊经济技术开发区	lang fang jing ji ji shu kai fa qu	1
+廊坊香河县	lang fang xiang he xian	1
+廊坊龙河高新技术产业开发区	lang fang long he gao xin ji shu chan ye kai fa qu	1
+廖家沟	liao jia gou	1
+延吉站	yan ji zhan	1
+延安北站	yan an bei zhan	1
+延安吴起县	yan an wu qi xian	1
+延安宜川县	yan an yi chuan xian	1
+延安富县	yan an fu xian	1
+延安市吴起县	yan an shi wu qi xian	1
+延安市子长市	yan an shi zi chang shi	1
+延安市富县	yan an shi fu xian	1
+延安市延川县	yan an shi yan chuan xian	1
+延安市延长县	yan an shi yan chang xian	1
+延安市志丹县	yan an shi zhi dan xian	1
+延安市洛川县	yan an shi luo chuan xian	1
+延安市甘泉县	yan an shi gan quan xian	1
+延安市黄陵县	yan an shi huang ling xian	1
+延安市黄龙县	yan an shi huang long xian	1
+延安延川县	yan an yan chuan xian	1
+延安延长县	yan an yan chang xian	1
+延安志丹县	yan an zhi dan xian	1
+延安洛川县	yan an luo chuan xian	1
+延安甘泉县	yan an gan quan xian	1
+延安站	yan an zhan	1
+延安黄陵县	yan an huang ling xian	1
+延安黄龙县	yan an huang long xian	1
+延庆北站	yan qing bei zhan	1
+延庆寺	yan qing si	1
+延恩寺	yan en si	1
+延福寺	yan fu si	1
+延福禅寺	yan fu chan si	1
+延边新兴工业集中区	yan bian xin xing gong ye ji zhong qu	1
+延边朝鲜族自治州和龙市	yan bian chao xian zu zi zhi zhou he long shi	1
+延边朝鲜族自治州图们市	yan bian chao xian zu zi zhi zhou tu men shi	1
+延边朝鲜族自治州安图县	yan bian chao xian zu zi zhi zhou an tu xian	1
+延边朝鲜族自治州延吉市	yan bian chao xian zu zi zhi zhou yan ji shi	1
+延边朝鲜族自治州敦化市	yan bian chao xian zu zi zhi zhou dun hua shi	1
+延边朝鲜族自治州汪清县	yan bian chao xian zu zi zhi zhou wang qing xian	1
+延边朝鲜族自治州珲春市	yan bian chao xian zu zi zhi zhou hun chun shi	1
+延边朝鲜族自治州龙井市	yan bian chao xian zu zi zhi zhou long jing shi	1
+建中社区	jian zhong she qu	1
+建仁寺	jian ren si	1
+建佛寺	jian fo si	1
+建初寺	jian chu si	1
+建国公园	jian guo gong yuan	1
+建德站	jian de zhan	1
+建昌飞地经济区	jian chang fei di jing ji qu	1
+建设站	jian she zhan	1
+建设路站	jian she lu zhan	1
+建长寺	jian chang si	1
+建阳站	jian yang zhan	1
+开原站	kai yuan zhan	1
+开发区站	kai fa qu zhan	1
+开善寺	kai shan si	1
+开姆尔县	kai mu er xian	1
+开封兰考县	kai feng lan kao xian	1
+开封尉氏县	kai feng wei shi xian	1
+开封市兰考县	kai feng shi lan kao xian	1
+开封市尉氏县	kai feng shi wei shi xian	1
+开封市杞县	kai feng shi qi xian	1
+开封市禹王台区	kai feng shi yu wang tai qu	1
+开封市通许县	kai feng shi tong xu xian	1
+开封市顺河回族区	kai feng shi shun he hui zu qu	1
+开封通许县	kai feng tong xu xian	1
+开工胡同	kai gong hu tong	1
+开心寺	kai xin si	1
+开放兴县	kai fang xing xian	1
+开福	kai fu	1
+开远站	kai yuan zhan	1
+引田站	yin tian zhan	1
+弗雷堡	fu lei bao	1
+张台	zhang tai	1
+张家口尚义县	zhang jia kou shang yi xian	1
+张家口市下花园区	zhang jia kou shi xia hua yuan qu	1
+张家口市塞北管理区	zhang jia kou shi sai bei guan li qu	1
+张家口市察北管理区	zhang jia kou shi cha bei guan li qu	1
+张家口市尚义县	zhang jia kou shi shang yi xian	1
+张家口市康保县	zhang jia kou shi kang bao xian	1
+张家口市怀安县	zhang jia kou shi huai an xian	1
+张家口市怀来县	zhang jia kou shi huai lai xian	1
+张家口市沽源县	zhang jia kou shi gu yuan xian	1
+张家口市涿鹿县	zhang jia kou shi zhuo lu xian	1
+张家口市赤城县	zhang jia kou shi chi cheng xian	1
+张家口市阳原县	zhang jia kou shi yang yuan xian	1
+张家口康保县	zhang jia kou kang bao xian	1
+张家口张北县	zhang jia kou zhang bei xian	1
+张家口怀安县	zhang jia kou huai an xian	1
+张家口沽源县	zhang jia kou gu yuan xian	1
+张家口涿鹿县	zhang jia kou zhuo lu xian	1
+张家口赤城县	zhang jia kou chi cheng xian	1
+张家口阳原县	zhang jia kou yang yuan xian	1
+张家嘴	zhang jia zui	1
+张家场	zhang jia chang	1
+张家坊	zhang jia fang	1
+张家墩	zhang jia dun	1
+张家山站	zhang jia shan zhan	1
+张家岭	zhang jia ling	1
+张家洼	zhang jia wa	1
+张家港市现代农业示范园区	zhang jia gang shi xian dai nong ye shi fan yuan qu	1
+张家港经济技术开发区	zhang jia gang jing ji ji shu kai fa qu	1
+张家湾站	zhang jia wan zhan	1
+张家溪	zhang jia xi	1
+张家畈	zhang jia fan	1
+张家界慈利县	zhang jia jie ci li xian	1
+张家界桑植县	zhang jia jie sang zhi xian	1
+张家界站	zhang jia jie zhan	1
+张家畔	zhang jia pan	1
+张家窑	zhang jia yao	1
+张家营	zhang jia ying	1
+张家铺	zhang jia pu	1
+张庄桥	zhang zhuang qiao	1
+张庄站	zhang zhuang zhan	1
+张店	zhang dian	1
+张府园站	zhang fu yuan zhan	1
+张戈庄	zhang ge zhuang	1
+张掖临泽县	zhang ye lin ze xian	1
+张掖山丹县	zhang ye shan dan xian	1
+张掖市临泽县	zhang ye shi lin ze xian	1
+张掖市山丹县	zhang ye shi shan dan xian	1
+张掖市民乐县	zhang ye shi min yue xian	1
+张掖市肃南裕固族自治县	zhang ye shi su nan yu gu zu zi zhi xian	1
+张掖市高台县	zhang ye shi gao tai xian	1
+张掖民乐县	zhang ye min yue xian	1
+张掖甘州	zhang ye gan zhou	1
+张掖经济技术开发区	zhang ye jing ji ji shu kai fa qu	1
+张掖高台县	zhang ye gao tai xian	1
+张文庄	zhang wen zhuang	1
+张犁庄	zhang li zhuang	1
+张贵庄站	zhang gui zhuang zhan	1
+张镇	zhang zhen	1
+强巴林寺	qiang ba lin si	1
+强罗站	qiang luo zhan	1
+当涂大青山李白文化旅游区	dang tu da qing shan li bai wen hua lv you qu	1
+当涂现代农业示范区	dang tu xian dai nong ye shi fan qu	1
+当涂经济开发区	dang tu jing ji kai fa qu	1
+彦淖尔五原县	yan nao er wu yuan xian	1
+彦淖尔市五原县	yan nao er shi wu yuan xian	1
+彩灵堡	cai ling bao	1
+彩虹桥站	cai hong qiao zhan	1
+彩虹站	cai hong zhan	1
+彬乌伦县	bin wu lun xian	1
+彭埠站	peng bu zhan	1
+彭比纳县	peng bi na xian	1
+彭水站	peng shui zhan	1
+役所站	yi suo zhan	1
+往平冢站	wang ping zhong zhan	1
+徐家坝	xu jia ba	1
+徐家坪	xu jia ping	1
+徐家埠	xu jia bu	1
+徐家山	xu jia shan	1
+徐家岭	xu jia ling	1
+徐家店	xu jia dian	1
+徐家浜	xu jia bang	1
+徐家渡	xu jia du	1
+徐家湖	xu jia hu	1
+徐屯	xu tun	1
+徐州仓	xu zhou cang	1
+徐州北站	xu zhou bei zhan	1
+徐州市邳州市	xu zhou shi pi zhou shi	1
+徐州开发区	xu zhou kai fa qu	1
+徐州睢宁县	xu zhou sui ning xian	1
+徐州经济技术开发区	xu zhou jing ji ji shu kai fa qu	1
+徐州邳州	xu zhou pi zhou	1
+徐州高新技术产业开发区	xu zhou gao xin ji shu chan ye kai fa qu	1
+徐庄	xu zhuang	1
+徐庄子	xu zhuang zi	1
+徐庄高新技术产业开发区	xu zhuang gao xin ji shu chan ye kai fa qu	1
+徐戎社区	xu rong she qu	1
+徐水	xu shui	1
+徐继庄	xu ji zhuang	1
+德宏傣族景颇族自治州梁河县	de hong dai zu jing po zu zi zhi zhou liang he xian	1
+德宏傣族景颇族自治州瑞丽市	de hong dai zu jing po zu zi zhi zhou rui li shi	1
+德宏傣族景颇族自治州盈江县	de hong dai zu jing po zu zi zhi zhou ying jiang xian	1
+德宏傣族景颇族自治州芒市	de hong dai zu jing po zu zi zhi zhou mang shi	1
+德宏傣族景颇族自治州陇川县	de hong dai zu jing po zu zi zhi zhou long chuan xian	1
+德山公园	de shan gong yuan	1
+德州临邑县	de zhou lin yi xian	1
+德州夏津县	de zhou xia jin xian	1
+德州天衢新区	de zhou tian qu xin qu	1
+德州宁津县	de zhou ning jin xian	1
+德州市临邑县	de zhou shi lin yi xian	1
+德州市夏津县	de zhou shi xia jin xian	1
+德州市宁津县	de zhou shi ning jin xian	1
+德州市平原县	de zhou shi ping yuan xian	1
+德州市庆云县	de zhou shi qing yun xian	1
+德州市武城县	de zhou shi wu cheng xian	1
+德州市禹城市	de zhou shi yu cheng shi	1
+德州平原县	de zhou ping yuan xian	1
+德州庆云县	de zhou qing yun xian	1
+德州武城县	de zhou wu cheng xian	1
+德州齐河县	de zhou qi he xian	1
+德庆区	de qing qu	1
+德庆寺	de qing si	1
+德清站	de qing zhan	1
+德胜公园	de sheng gong yuan	1
+德钦寺	de qin si	1
+德阳中江县	de yang zhong jiang xian	1
+德阳市什邡市	de yang shi shi fang shi	1
+德阳市广汉市	de yang shi guang han shi	1
+德阳市绵竹市	de yang shi mian zhu shi	1
+德阳站	de yang zhan	1
+心湖公园	xin hu gong yuan	1
+忠义站	zhong yi zhan	1
+忠仑公园	zhong lun gong yuan	1
+忠山公园	zhong shan gong yuan	1
+快轨站	kuai gui zhan	1
+念佛寺	nian fo si	1
+念坛公园	nian tan gong yuan	1
+忻州五台县	xin zhou wu tai xian	1
+忻州五寨县	xin zhou wu zhai xian	1
+忻州代县	xin zhou dai xian	1
+忻州保德县	xin zhou bao de xian	1
+忻州偏关县	xin zhou pian guan xian	1
+忻州宁武县	xin zhou ning wu xian	1
+忻州定襄县	xin zhou ding xiang xian	1
+忻州岢岚县	xin zhou ke lan xian	1
+忻州市五台县	xin zhou shi wu tai xian	1
+忻州市五寨县	xin zhou shi wu zhai xian	1
+忻州市代县	xin zhou shi dai xian	1
+忻州市保德县	xin zhou shi bao de xian	1
+忻州市偏关县	xin zhou shi pian guan xian	1
+忻州市原平市	xin zhou shi yuan ping shi	1
+忻州市宁武县	xin zhou shi ning wu xian	1
+忻州市定襄县	xin zhou shi ding xiang xian	1
+忻州市岢岚县	xin zhou shi ke lan xian	1
+忻州市河曲县	xin zhou shi he qu xian	1
+忻州市神池县	xin zhou shi shen chi xian	1
+忻州市繁峙县	xin zhou shi fan shi xian	1
+忻州市静乐县	xin zhou shi jing le xian	1
+忻州河曲县	xin zhou he qu xian	1
+忻州神池县	xin zhou shen chi xian	1
+忻州繁峙县	xin zhou fan shi xian	1
+忻州静乐县	xin zhou jing le xian	1
+怀化中方县	huai hua zhong fang xian	1
+怀化会同县	huai hua hui tong xian	1
+怀化市中方县	huai hua shi zhong fang xian	1
+怀化市会同县	huai hua shi hui tong xian	1
+怀化市新晃侗族自治县	huai hua shi xin huang dong zu zi zhi xian	1
+怀化市沅陵县	huai hua shi yuan ling xian	1
+怀化市洪江市	huai hua shi hong jiang shi	1
+怀化市洪江管理区	huai hua shi hong jiang guan li qu	1
+怀化市溆浦县	huai hua shi xu pu xian	1
+怀化市芷江侗族自治县	huai hua shi zhi jiang dong zu zi zhi xian	1
+怀化市辰溪县	huai hua shi chen xi xian	1
+怀化市通道侗族自治县	huai hua shi tong dao dong zu zi zhi xian	1
+怀化市靖州苗族侗族自治县	huai hua shi jing zhou miao zu dong zu zi zhi xian	1
+怀化市麻阳苗族自治县	huai hua shi ma yang miao zu zi zhi xian	1
+怀化沅陵县	huai hua yuan ling xian	1
+怀化溆浦县	huai hua xu pu xian	1
+怀化站	huai hua zhan	1
+怀化辰溪县	huai hua chen xi xian	1
+怀化靖州	huai hua jing zhou	1
+怀圣寺	huai sheng si	1
+怀柔北站	huai rou bei zhan	1
+怒江傈僳族自治州泸水市	nu jiang li su zu zi zhi zhou lu shui shi	1
+怒江傈僳族自治州福贡县	nu jiang li su zu zi zhi zhou fu gong xian	1
+思北站	si bei zhan	1
+思拉堡	si la bao	1
+思贤公园	si xian gong yuan	1
+怡园公园	yi yuan gong yuan	1
+怡新社区	yi xin she qu	1
+总口管理区	zong kou guan li qu	1
+恒安站	heng an zhan	1
+恩塔兰县	en ta lan xian	1
+恩平园区	en ping yuan qu	1
+恩慕寺	en mu si	1
+恩施土家族苗族自治州仙桃市	en shi tu jia zu miao zu zi zhi zhou xian tao shi	1
+恩施土家族苗族自治州利川市	en shi tu jia zu miao zu zi zhi zhou li chuan shi	1
+恩施土家族苗族自治州咸丰县	en shi tu jia zu miao zu zi zhi zhou xian feng xian	1
+恩施土家族苗族自治州天门市	en shi tu jia zu miao zu zi zhi zhou tian men shi	1
+恩施土家族苗族自治州宣恩县	en shi tu jia zu miao zu zi zhi zhou xuan en xian	1
+恩施土家族苗族自治州巴东县	en shi tu jia zu miao zu zi zhi zhou ba dong xian	1
+恩施土家族苗族自治州建始县	en shi tu jia zu miao zu zi zhi zhou jian shi xian	1
+恩施土家族苗族自治州恩施市	en shi tu jia zu miao zu zi zhi zhou en shi shi	1
+恩施土家族苗族自治州来凤县	en shi tu jia zu miao zu zi zhi zhou lai feng xian	1
+恩施土家族苗族自治州潜江市	en shi tu jia zu miao zu zi zhi zhou qian jiang shi	1
+恩施土家族苗族自治州神农架林区	en shi tu jia zu miao zu zi zhi zhou shen nong jia lin qu	1
+恩施土家族苗族自治州鹤峰县	en shi tu jia zu miao zu zi zhi zhou he feng xian	1
+恩格尔河灌区	en ge er he guan qu	1
+恰尔巴格	qia er ba ge	1
+悟峰山度假区	wu feng shan du jia qu	1
+悟真寺	wu zhen si	1
+悟空寺	wu kong si	1
+悦海公园	yue hai gong yuan	1
+惜薪胡同	xi xin hu tong	1
+惠东县港口海龟湾自然保护区	hui dong xian gang kou hai gui wan zi ran bao hu qu	1
+惠力寺	hui li si	1
+惠南工业区	hui nan gong ye qu	1
+惠安堡	hui an bao	1
+惠安社区	hui an she qu	1
+惠山站	hui shan zhan	1
+惠州惠东县	hui zhou hui dong xian	1
+惠州龙门县	hui zhou long men xian	1
+惠济	hui ji	1
+惠济寺	hui ji si	1
+惠济站	hui ji zhan	1
+惠贞书院	hui zhen shu yuan	1
+感应寺	gan ying si	1
+慈仁寺	ci ren si	1
+慈利站	ci li zhan	1
+慈化寺	ci hua si	1
+慈善寺	ci shan si	1
+慈城站	ci cheng zhan	1
+慈惠农场	ci hui nong chang	1
+慈清寺	ci qing si	1
+慈湖高新技术产业开发区	ci hu gao xin ji shu chan ye kai fa qu	1
+慈灯寺	ci deng si	1
+慈相寺	ci xiang si	1
+慈胜寺	ci sheng si	1
+慈航寺	ci hang si	1
+慧丰寺	hui feng si	1
+慧居寺	hui ju si	1
+慧聚寺	hui ju si	1
+戈登堡	ge deng bao	1
+成山路站	cheng shan lu zhan	1
+成新农场	cheng xin nong chang	1
+成都市崇州市	cheng du shi chong zhou shi	1
+成都市彭州市	cheng du shi peng zhou shi	1
+成都市简阳市	cheng du shi jian yang shi	1
+成都市邛崃市	cheng du shi qiong lai shi	1
+成都市都江堰市	cheng du shi du jiang yan shi	1
+成都开发区	cheng du kai fa qu	1
+成都蒲江县	cheng du pu jiang xian	1
+我们绛县	wo men jiang xian	1
+我在歙县	wo zai she xian	1
+我在萧县	wo zai xiao xian	1
+我在蓟县	wo zai ji xian	1
+戒幢律寺	jie zhuang lv si	1
+戚公祠	qi gong ci	1
+戚城公园	qi cheng gong yuan	1
+戚家墩	qi jia dun	1
+戴家山	dai jia shan	1
+戴家湾	dai jia wan	1
+戴村	dai cun	1
+戴村坝	dai cun ba	1
+戴河	dai he	1
+户冢站	hu zhong zhan	1
+户县东站	hu xian dong zhan	1
+户封八县	hu feng ba xian	1
+户部山回龙窝历史文化街区	hu bu shan hui long wo li shi wen hua jie qu	1
+房山站	fang shan zhan	1
+扎兰屯站	zha lan tun zhan	1
+扎兰营子	zha lan ying zi	1
+扎叶巴寺	zha ye ba si	1
+扎嘎斯台	zha ga si tai	1
+扎西寺	zha xi si	1
+扎赉诺尔矿区	zha lai nuo er kuang qu	1
+打浦社区	da pu she qu	1
+扫石站	sao shi zhan	1
+扬州宝应县	yang zhou bao ying xian	1
+扬州市仪征市	yang zhou shi yi zheng shi	1
+扬州市高邮市	yang zhou shi gao you shi	1
+扬州开发区	yang zhou kai fa qu	1
+扬州经济技术开发区	yang zhou jing ji ji shu kai fa qu	1
+扶绥县木业家居产业集聚区	fu sui xian mu ye jia ju chan ye ji ju qu	1
+承化寺	cheng hua si	1
+承德兴隆县	cheng de xing long xian	1
+承德市丰宁满族自治县	cheng de shi feng ning man zu zi zhi xian	1
+承德市兴隆县	cheng de shi xing long xian	1
+承德市围场满族蒙古族自治县	cheng de shi wei chang man zu meng gu zu zi zhi xian	1
+承德市宽城满族自治县	cheng de shi kuan cheng man zu zi zhi xian	1
+承德市平泉市	cheng de shi ping quan shi	1
+承德市承德县	cheng de shi cheng de xian	1
+承德市滦平县	cheng de shi luan ping xian	1
+承德市隆化县	cheng de shi long hua xian	1
+承德市鹰手营子矿区	cheng de shi ying shou ying zi kuang qu	1
+承德承德县	cheng de cheng de xian	1
+承德滦平县	cheng de luan ping xian	1
+承德站	cheng de zhan	1
+承德隆化县	cheng de long hua xian	1
+承德高新技术产业开发区	cheng de gao xin ji shu chan ye kai fa qu	1
+抚州乐安县	fu zhou le an xian	1
+抚州南丰县	fu zhou nan feng xian	1
+抚州南城县	fu zhou nan cheng xian	1
+抚州宜黄县	fu zhou yi huang xian	1
+抚州崇仁县	fu zhou chong ren xian	1
+抚州市乐安县	fu zhou shi le an xian	1
+抚州市南丰县	fu zhou shi nan feng xian	1
+抚州市南城县	fu zhou shi nan cheng xian	1
+抚州市宜黄县	fu zhou shi yi huang xian	1
+抚州市崇仁县	fu zhou shi chong ren xian	1
+抚州市广昌县	fu zhou shi guang chang xian	1
+抚州市资溪县	fu zhou shi zi xi xian	1
+抚州市金溪县	fu zhou shi jin xi xian	1
+抚州市黎川县	fu zhou shi li chuan xian	1
+抚州广昌县	fu zhou guang chang xian	1
+抚州资溪县	fu zhou zi xi xian	1
+抚州金溪县	fu zhou jin xi xian	1
+抚州黎川县	fu zhou li chuan xian	1
+抚河公园	fu he gong yuan	1
+抚顺北站	fu shun bei zhan	1
+抚顺市东洲区	fu shun shi dong zhou qu	1
+抚顺市抚顺县	fu shun shi fu shun xian	1
+抚顺市新宾满族自治县	fu shun shi xin bin man zu zi zhi xian	1
+抚顺市望花区	fu shun shi wang hua qu	1
+抚顺市清原满族自治县	fu shun shi qing yuan man zu zi zhi xian	1
+抚顺市顺城区	fu shun shi shun cheng qu	1
+抚顺抚顺县	fu shun fu shun xian	1
+抚顺经济开发区	fu shun jing ji kai fa qu	1
+抡才书院	lun cai shu yuan	1
+护林站	hu lin zhan	1
+护法寺	hu fa si	1
+报本寺	bao ben si	1
+抬头寺	tai tou si	1
+拈花寺	nian hua si	1
+拉加寺	la jia si	1
+拉斯堡	la si bao	1
+拉萨墨竹工卡县	la sa mo zhu gong ka xian	1
+拉萨尼木县	la sa ni mu xian	1
+拉萨市堆龙德庆区	la sa shi dui long de qing qu	1
+拉萨市墨竹工卡县	la sa shi mo zhu gong ka xian	1
+拉萨市尼木县	la sa shi ni mu xian	1
+拉萨市当雄县	la sa shi dang xiong xian	1
+拉萨市曲水县	la sa shi qu shui xian	1
+拉萨市林周县	la sa shi lin zhou xian	1
+拉萨市经济技术开发区	la sa shi jing ji ji shu kai fa qu	1
+拉萨市达孜区	la sa shi da zi qu	1
+拉萨当雄县	la sa dang xiong xian	1
+拉萨曲水县	la sa qu shui xian	1
+拉萨林周县	la sa lin zhou xian	1
+拉萨经济技术开发区	la sa jing ji ji shu kai fa qu	1
+拓石站	tuo shi zhan	1
+招提寺	zhao ti si	1
+招隐寺	zhao yin si	1
+拜塔迪县	bai ta di xian	1
+拱北站	gong bei zhan	1
+指云寺	zhi yun si	1
+指林寺	zhi lin si	1
+振兴乡村生态文化旅游区	zhen xing xiang cun sheng tai wen hua lv you qu	1
+挽刘知县	wan liu zhi xian	1
+挽巴茵县	wan ba yin xian	1
+挽柯莲县	wan ke lian xian	1
+捞刀河站	lao dao he zhan	1
+排湖风景区	pai hu feng jing qu	1
+接四岐县	jie si qi xian	1
+接太瑞县	jie tai rui xian	1
+接布泽县	jie bu ze xian	1
+接文江县	jie wen jiang xian	1
+推动我县	tui dong wo xian	1
+措普寺	cuo pu si	1
+揭阳市普宁市	jie yang shi pu ning shi	1
+揭阳惠来县	jie yang hui lai xian	1
+揭阳揭西县	jie yang jie xi xian	1
+揭阳高新技术产业开发区	jie yang gao xin ji shu chan ye kai fa qu	1
+摩士公园	mo shi gong yuan	1
+摩川站	mo chuan zhan	1
+攀枝花市盐边县	pan zhi hua shi yan bian xian	1
+攀枝花盐边县	pan zhi hua yan bian xian	1
+攀枝花站	pan zhi hua zhan	1
+攀枝花米易县	pan zhi hua mi yi xian	1
+支提寺	zhi ti si	1
+改安京县	gai an jing xian	1
+改巴燕县	gai ba yan xian	1
+改益昌县	gai yi chang xian	1
+政七街站	zheng qi jie zhan	1
+政通路站	zheng tong lu zhan	1
+故县	gu xian	1
+敏月公园	min yue gong yuan	1
+敏珠林寺	min zhu lin si	1
+敖勒召其	ao le zhao qi	1
+敦化站	dun hua zhan	1
+敦煌站	dun huang zhan	1
+敦贺站	dun he zhan	1
+文井路站	wen jing lu zhan	1
+文化路站	wen hua lu zhan	1
+文塔公园	wen ta gong yuan	1
+文山壮族苗族自治州丘北县	wen shan zhuang zu miao zu zi zhi zhou qiu bei xian	1
+文山壮族苗族自治州富宁县	wen shan zhuang zu miao zu zi zhi zhou fu ning xian	1
+文山壮族苗族自治州广南县	wen shan zhuang zu miao zu zi zhi zhou guang nan xian	1
+文山壮族苗族自治州文山市	wen shan zhuang zu miao zu zi zhi zhou wen shan shi	1
+文山壮族苗族自治州砚山县	wen shan zhuang zu miao zu zi zhi zhou yan shan xian	1
+文山壮族苗族自治州西畴县	wen shan zhuang zu miao zu zi zhi zhou xi chou xian	1
+文山壮族苗族自治州马关县	wen shan zhuang zu miao zu zi zhi zhou ma guan xian	1
+文山壮族苗族自治州麻栗坡县	wen shan zhuang zu miao zu zi zhi zhou ma li po xian	1
+文山高新技术产业开发区	wen shan gao xin ji shu chan ye kai fa qu	1
+文峰寺	wen feng si	1
+文德站	wen de zhan	1
+文灶站	wen zao zhan	1
+文锦站	wen jin zhan	1
+斑鸠寺	ban jiu si	1
+斯加堡	si jia bao	1
+斯尔萨县	si er sa xian	1
+斯文堡	si wen bao	1
+斯滕堡	si teng bao	1
+斯登堡	si deng bao	1
+斯鲁森站	si lu sen zhan	1
+新丰站	xin feng zhan	1
+新九站	xin jiu zhan	1
+新乡原阳县	xin xiang yuan yang xian	1
+新乡封丘县	xin xiang feng qiu xian	1
+新乡市卫辉市	xin xiang shi wei hui shi	1
+新乡市原阳县	xin xiang shi yuan yang xian	1
+新乡市封丘县	xin xiang shi feng qiu xian	1
+新乡市平原城乡一体化示范区	xin xiang shi ping yuan cheng xiang yi ti hua shi fan qu	1
+新乡市延津县	xin xiang shi yan jin xian	1
+新乡市新乡县	xin xiang shi xin xiang xian	1
+新乡市纺织工业聚集区	xin xiang shi fang zhi gong ye ju ji qu	1
+新乡市获嘉县	xin xiang shi huo jia xian	1
+新乡市辉县市	xin xiang shi hui xian shi	1
+新乡市长垣市	xin xiang shi zhang yuan shi	1
+新乡市食品工业聚集区	xin xiang shi shi pin gong ye ju ji qu	1
+新乡延津县	xin xiang yan jin xian	1
+新乡新乡县	xin xiang xin xiang xian	1
+新乡站	xin xiang zhan	1
+新乡红旗	xin xiang hong qi	1
+新乡经济开发区	xin xiang jing ji kai fa qu	1
+新乡经济技术开发区	xin xiang jing ji ji shu kai fa qu	1
+新乡高新区	xin xiang gao xin qu	1
+新乡高新技术产业开发区	xin xiang gao xin ji shu chan ye kai fa qu	1
+新井站	xin jing zhan	1
+新伊钦县	xin yi qin xian	1
+新会经济开发区	xin hui jing ji kai fa qu	1
+新余分宜县	xin yu fen yi xian	1
+新余市分宜县	xin yu shi fen yi xian	1
+新兴公园	xin xing gong yuan	1
+新兴站	xin xing zhan	1
+新化社区	xin hua she qu	1
+新化站	xin hua zhan	1
+新北市万里区	xin bei shi wan li qu	1
+新北市三峡区	xin bei shi san xia qu	1
+新北市三芝区	xin bei shi san zhi qu	1
+新北市三重区	xin bei shi san chong qu	1
+新北市中和区	xin bei shi zhong he qu	1
+新北市乌来区	xin bei shi wu lai qu	1
+新北市五股区	xin bei shi wu gu qu	1
+新北市八里区	xin bei shi ba li qu	1
+新北市双溪区	xin bei shi shuang xi qu	1
+新北市土城区	xin bei shi tu cheng qu	1
+新北市坪林区	xin bei shi ping lin qu	1
+新北市平溪区	xin bei shi ping xi qu	1
+新北市新庄区	xin bei shi xin zhuang qu	1
+新北市新店区	xin bei shi xin dian qu	1
+新北市板桥区	xin bei shi ban qiao qu	1
+新北市林口区	xin bei shi lin kou qu	1
+新北市树林区	xin bei shi shu lin qu	1
+新北市永和区	xin bei shi yong he qu	1
+新北市汐止区	xin bei shi xi zhi qu	1
+新北市泰山区	xin bei shi tai shan qu	1
+新北市淡水区	xin bei shi dan shui qu	1
+新北市深坑区	xin bei shi shen keng qu	1
+新北市瑞芳区	xin bei shi rui fang qu	1
+新北市石碇区	xin bei shi dan ding qu	1
+新北市石门区	xin bei shi dan men qu	1
+新北市芦洲区	xin bei shi lu zhou qu	1
+新北市莺歌区	xin bei shi ying ge qu	1
+新北市贡寮区	xin bei shi gong liao qu	1
+新北市金山区	xin bei shi jin shan qu	1
+新博社区	xin bo she qu	1
+新发站	xin fa zhan	1
+新和	xin he	1
+新和县新材料园区生活区	xin he xian xin cai liao yuan qu sheng huo qu	1
+新和县物流园区生活区	xin he xian wu liu yuan qu sheng huo qu	1
+新园站	xin yuan zhan	1
+新围站	xin wei zhan	1
+新城区站	xin cheng qu zhan	1
+新城区鸿盛高科技园区	xin cheng qu hong sheng gao ke ji yuan qu	1
+新城堡	xin cheng bao	1
+新城开发区	xin cheng kai fa qu	1
+新安江站	xin an jiang zhan	1
+新安站	xin an zhan	1
+新富蕴县	xin fu yun xian	1
+新川站	xin chuan zhan	1
+新市站	xin shi zhan	1
+新建开发区	xin jian kai fa qu	1
+新开站	xin kai zhan	1
+新所泽站	xin suo ze zhan	1
+新昌站	xin chang zhan	1
+新星市核心区	xin xing shi he xin qu	1
+新林站	xin lin zhan	1
+新民堡	xin min bao	1
+新民站	xin min zhan	1
+新汉堡	xin han bao	1
+新沂站	xin yi zhan	1
+新河站	xin he zhan	1
+新泾公园	xin jing gong yuan	1
+新洲站	xin zhou zhan	1
+新浦经济开发区	xin pu jing ji kai fa qu	1
+新海农场	xin hai nong chang	1
+新港站	xin gang zhan	1
+新湖公园	xin hu gong yuan	1
+新町站	xin ting zhan	1
+新疆农场	xin jiang nong chang	1
+新疆维吾尔自治区乌鲁木齐市	xin jiang wei wu er zi zhi qu wu lu mu qi shi	1
+新疆维吾尔自治区伊犁哈萨克自治州	xin jiang wei wu er zi zhi qu yi li ha sa ke zi zhi zhou	1
+新疆维吾尔自治区克拉玛依市	xin jiang wei wu er zi zhi qu ke la ma yi shi	1
+新疆维吾尔自治区吐鲁番市	xin jiang wei wu er zi zhi qu tu lu fan shi	1
+新疆维吾尔自治区和田地区	xin jiang wei wu er zi zhi qu he tian di qu	1
+新疆维吾尔自治区哈密市	xin jiang wei wu er zi zhi qu ha mi shi	1
+新疆维吾尔自治区喀什地区	xin jiang wei wu er zi zhi qu ka shi di qu	1
+新疆维吾尔自治区塔城地区	xin jiang wei wu er zi zhi qu ta cheng di qu	1
+新疆维吾尔自治区昌吉回族自治州	xin jiang wei wu er zi zhi qu chang ji hui zu zi zhi zhou	1
+新疆维吾尔自治区阿克苏地区	xin jiang wei wu er zi zhi qu a ke su di qu	1
+新疆维吾尔自治区阿勒泰地区	xin jiang wei wu er zi zhi qu a le tai di qu	1
+新立堡	xin li bao	1
+新竹东区	xin zhu dong qu	1
+新竹北区	xin zhu bei qu	1
+新竹市东区	xin zhu shi dong qu	1
+新竹市北区	xin zhu shi bei qu	1
+新竹市香山区	xin zhu shi xiang shan qu	1
+新绛县社区	xin jiang xian she qu	1
+新绛县经济技术开发区	xin jiang xian jing ji ji shu kai fa qu	1
+新胜寺	xin sheng si	1
+新胜社区	xin sheng she qu	1
+新芝社区	xin zhi she qu	1
+新苏社区	xin su she qu	1
+新药师寺	xin yao shi si	1
+新莲浦站	xin lian pu zhan	1
+新蕾公园	xin lei gong yuan	1
+新街口商务商贸街区	xin jie kou shang wu shang mao jie qu	1
+新西客站	xin xi ke zhan	1
+新超峰寺	xin chao feng si	1
+新造站	xin zao zhan	1
+新邱	xin qiu	1
+新郑新区	xin zheng xin qu	1
+新郑站	xin zheng zhan	1
+新阳站	xin yang zhan	1
+方兴社区	fang xing she qu	1
+方塔公园	fang ta gong yuan	1
+方家营站	fang jia ying zhan	1
+方岩风景区	fang yan feng jing qu	1
+方广寺	fang guang si	1
+方洲公园	fang zhou gong yuan	1
+方石站	fang shi zhan	1
+施克堡	shi ke bao	1
+施南府	shi nan fu	1
+施家嘴	shi jia zui	1
+施家梁	shi jia liang	1
+施瓦宾	shi wa bin	1
+施维茨	shi wei ci	1
+施韦因	shi wei yin	1
+施韦特	shi wei te	1
+施韦茨县	shi wei ci xian	1
+旅途驿站	lv tu yi zhan	1
+旌忠寺	jing zhong si	1
+无为寺	wu wei si	1
+无人站	wu ren zhan	1
+无合表县	wu he biao xian	1
+无宁寺	wu ning si	1
+无染寺	wu ran si	1
+无锡市南长区	wu xi shi nan chang qu	1
+无锡市宜兴市	wu xi shi yi xing shi	1
+无锡开发区	wu xi kai fa qu	1
+无锡惠山工业转型集聚区	wu xi hui shan gong ye zhuan xing ji ju qu	1
+无锡锡山开发区	wu xi xi shan kai fa qu	1
+无锡高新区综合保税区	wu xi gao xin qu zong he bao shui qu	1
+无锡高新技术产业开发区	wu xi gao xin ji shu chan ye kai fa qu	1
+日东公园	ri dong gong yuan	1
+日叻务县	ri le wu xian	1
+日吉站	ri ji zhan	1
+日喀则亚东县	ri ka ze ya dong xian	1
+日喀则仁布县	ri ka ze ren bu xian	1
+日喀则仲巴县	ri ka ze zhong ba xian	1
+日喀则南木林县	ri ka ze nan mu lin xian	1
+日喀则县	ri ka ze xian	1
+日喀则吉隆县	ri ka ze ji long xian	1
+日喀则定日县	ri ka ze ding ri xian	1
+日喀则定结县	ri ka ze ding jie xian	1
+日喀则岗巴县	ri ka ze gang ba xian	1
+日喀则市亚东县	ri ka ze shi ya dong xian	1
+日喀则市仁布县	ri ka ze shi ren bu xian	1
+日喀则市仲巴县	ri ka ze shi zhong ba xian	1
+日喀则市南木林县	ri ka ze shi nan mu lin xian	1
+日喀则市吉隆县	ri ka ze shi ji long xian	1
+日喀则市定日县	ri ka ze shi ding ri xian	1
+日喀则市定结县	ri ka ze shi ding jie xian	1
+日喀则市岗巴县	ri ka ze shi gang ba xian	1
+日喀则市康马县	ri ka ze shi kang ma xian	1
+日喀则市拉孜县	ri ka ze shi la zi xian	1
+日喀则市昂仁县	ri ka ze shi ang ren xian	1
+日喀则市桑珠孜区	ri ka ze shi sang zhu zi qu	1
+日喀则市江孜县	ri ka ze shi jiang zi xian	1
+日喀则市白朗县	ri ka ze shi bai lang xian	1
+日喀则市聂拉木县	ri ka ze shi nie la mu xian	1
+日喀则市萨嘎县	ri ka ze shi sa ga xian	1
+日喀则市萨迦县	ri ka ze shi sa jia xian	1
+日喀则市谢通门县	ri ka ze shi xie tong men xian	1
+日喀则康马县	ri ka ze kang ma xian	1
+日喀则拉孜县	ri ka ze la zi xian	1
+日喀则昂仁县	ri ka ze ang ren xian	1
+日喀则江孜县	ri ka ze jiang zi xian	1
+日喀则白朗县	ri ka ze bai lang xian	1
+日喀则聂拉木县	ri ka ze nie la mu xian	1
+日喀则萨嘎县	ri ka ze sa ga xian	1
+日喀则萨迦县	ri ka ze sa jia xian	1
+日喀则谢通门县	ri ka ze xie tong men xian	1
+日照五莲县	ri zhao wu lian xian	1
+日照经济技术开发区	ri zhao jing ji ji shu kai fa qu	1
+日町站	ri ting zhan	1
+日野站	ri ye zhan	1
+旧镇社区	jiu zhen she qu	1
+旮旯胡同	ga la hu tong	1
+时思寺	shi si si	1
+时村社区	shi cun she qu	1
+旺角东站	wang jiao dong zhan	1
+昂莱站	ang lai zhan	1
+昆士堡	kun shi bao	1
+昆山旅游度假区	kun shan lv you du jia qu	1
+昆明公园	kun ming gong yuan	1
+昆明北站	kun ming bei zhan	1
+昆明国家高新技术产业开发区	kun ming guo jia gao xin ji shu chan ye kai fa qu	1
+昆明宜良县	kun ming yi liang xian	1
+昆明富民县	kun ming fu min xian	1
+昆明嵩明县	kun ming song ming xian	1
+昆明市安宁市	kun ming shi an ning shi	1
+昆明市富民县	kun ming shi fu min xian	1
+昆明市寻甸回族彝族自治县	kun ming shi xun dian hui zu yi zu zi zhi xian	1
+昆明市嵩明县	kun ming shi song ming xian	1
+昆明市石林彝族自治县	kun ming shi dan lin yi zu zi zhi xian	1
+昆明市禄劝彝族苗族自治县	kun ming shi lu quan yi zu miao zu zi zhi xian	1
+昆明滇池国家旅游度假区	kun ming dian chi guo jia lv you du jia qu	1
+昆明经济技术开发区	kun ming jing ji ji shu kai fa qu	1
+昆明阳宗海风景名胜区	kun ming yang zong hai feng jing ming sheng qu	1
+昊天公园	hao tian gong yuan	1
+昊天寺	hao tian si	1
+昌列寺	chang lie si	1
+昌吉回族自治州吉木萨尔县	chang ji hui zu zi zhi zhou ji mu sa er xian	1
+昌吉回族自治州呼图壁县	chang ji hui zu zi zhi zhou hu tu bi xian	1
+昌吉回族自治州奇台县	chang ji hui zu zi zhi zhou qi tai xian	1
+昌吉回族自治州昌吉市	chang ji hui zu zi zhi zhou chang ji shi	1
+昌吉回族自治州木垒哈萨克自治县	chang ji hui zu zi zhi zhou mu lei ha sa ke zi zhi xian	1
+昌吉回族自治州玛纳斯县	chang ji hui zu zi zhi zhou ma na si xian	1
+昌吉回族自治州阜康市	chang ji hui zu zi zhi zhou fu kang shi	1
+昌吉国家高新技术产业开发区	chang ji guo jia gao xin ji shu chan ye kai fa qu	1
+昌江化工园区	chang jiang hua gong yuan qu	1
+昌江开发区	chang jiang kai fa qu	1
+昌都丁青县	chang du ding qing xian	1
+昌都八宿县	chang du ba xiu xian	1
+昌都察雅县	chang du cha ya xian	1
+昌都左贡县	chang du zuo gong xian	1
+昌都市丁青县	chang du shi ding qing xian	1
+昌都市八宿县	chang du shi ba xiu xian	1
+昌都市卡若区	chang du shi ka ruo qu	1
+昌都市察雅县	chang du shi cha ya xian	1
+昌都市左贡县	chang du shi zuo gong xian	1
+昌都市江达县	chang du shi jiang da xian	1
+昌都市洛隆县	chang du shi luo long xian	1
+昌都市类乌齐县	chang du shi lei wu qi xian	1
+昌都市芒康县	chang du shi mang kang xian	1
+昌都市贡觉县	chang du shi gong jue xian	1
+昌都市边坝县	chang du shi bian ba xian	1
+昌都江达县	chang du jiang da xian	1
+昌都洛隆县	chang du luo long xian	1
+昌都类乌齐县	chang du lei wu qi xian	1
+昌都芒康县	chang du mang kang xian	1
+昌都贡觉县	chang du gong jue xian	1
+昌都边坝县	chang du bian ba xian	1
+昌黎站	chang li zhan	1
+明光寺	ming guang si	1
+明南社区	ming nan she qu	1
+明故宫站	ming gu gong zhan	1
+明月寺	ming yue si	1
+明港工业管理区	ming gang gong ye guan li qu	1
+明珠公园	ming zhu gong yuan	1
+明珠站	ming zhu zhan	1
+明石站	ming shi zhan	1
+昙华寺	tan hua si	1
+昝岗片区	zan gang pian qu	1
+星塘街站	xing tang jie zhan	1
+星川站	xing chuan zhan	1
+星沙开发区	xing sha kai fa qu	1
+星都经济开发试验区	xing du jing ji kai fa shi yan qu	1
+春申站	chun shen zhan	1
+春申路站	chun shen lu zhan	1
+春苑公园	chun yuan gong yuan	1
+昭化寺	zhao hua si	1
+昭庆寺	zhao qing si	1
+昭明寺	zhao ming si	1
+昭通大关县	zhao tong da guan xian	1
+昭通威信县	zhao tong wei xin xian	1
+昭通巧家县	zhao tong qiao jia xian	1
+昭通市大关县	zhao tong shi da guan xian	1
+昭通市威信县	zhao tong shi wei xin xian	1
+昭通市巧家县	zhao tong shi qiao jia xian	1
+昭通市彝良县	zhao tong shi yi liang xian	1
+昭通市水富市	zhao tong shi shui fu shi	1
+昭通市永善县	zhao tong shi yong shan xian	1
+昭通市盐津县	zhao tong shi yan jin xian	1
+昭通市绥江县	zhao tong shi sui jiang xian	1
+昭通市鲁甸县	zhao tong shi lu dian xian	1
+昭通彝良县	zhao tong yi liang xian	1
+昭通永善县	zhao tong yong shan xian	1
+昭通盐津县	zhao tong yan jin xian	1
+昭通绥江县	zhao tong sui jiang xian	1
+昭通镇雄县	zhao tong zhen xiong xian	1
+昭通鲁甸县	zhao tong lu dian xian	1
+显圣寺	xian sheng si	1
+显应寺	xian ying si	1
+晃州晃县	huang zhou huang xian	1
+晋中和顺县	jin zhong he shun xian	1
+晋中寿阳县	jin zhong shou yang xian	1
+晋中左权县	jin zhong zuo quan xian	1
+晋中市介休市	jin zhong shi jie xiu shi	1
+晋中市和顺县	jin zhong shi he shun xian	1
+晋中市太谷区	jin zhong shi tai gu qu	1
+晋中市寿阳县	jin zhong shi shou yang xian	1
+晋中市左权县	jin zhong shi zuo quan xian	1
+晋中市平遥县	jin zhong shi ping yao xian	1
+晋中市昔阳县	jin zhong shi xi yang xian	1
+晋中市榆社县	jin zhong shi yu she xian	1
+晋中市灵石县	jin zhong shi ling shi xian	1
+晋中市祁县	jin zhong shi qi xian	1
+晋中平遥县	jin zhong ping yao xian	1
+晋中昔阳县	jin zhong xi yang xian	1
+晋中榆社县	jin zhong yu she xian	1
+晋中灵石县	jin zhong ling shi xian	1
+晋中祁县	jin zhong qi xian	1
+晋城北站	jin cheng bei zhan	1
+晋城市沁水县	jin cheng shi qin shui xian	1
+晋城市陵川县	jin cheng shi ling chuan xian	1
+晋城市高平市	jin cheng shi gao ping shi	1
+晋城沁水县	jin cheng qin shui xian	1
+晋城泽州	jin cheng ze zhou	1
+晋城泽州县	jin cheng ze zhou xian	1
+晋城站	jin cheng zhan	1
+晋城阳城县	jin cheng yang cheng xian	1
+晋城陵川县	jin cheng ling chuan xian	1
+晋江站	jin jiang zhan	1
+晓港公园	xiao gang gong yuan	1
+普乐寺	pu le si	1
+普佑寺	pu you si	1
+普净寺	pu jing si	1
+普加尔县	pu jia er xian	1
+普化寺	pu hua si	1
+普埃伦县	pu ai lun xian	1
+普度寺	pu du si	1
+普惠寺	pu hui si	1
+普斯堡	pu si bao	1
+普明寺	pu ming si	1
+普洱市墨江哈尼族自治县	pu er shi mo jiang ha ni zu zi zhi xian	1
+普洱市孟连傣族拉祜族佤族自治县	pu er shi meng lian dai zu la hu zu wa zu zi zhi xian	1
+普洱市宁洱哈尼族彝族自治县	pu er shi ning er ha ni zu yi zu zi zhi xian	1
+普洱市景东彝族自治县	pu er shi jing dong yi zu zi zhi xian	1
+普洱市景谷傣族彝族自治县	pu er shi jing gu dai zu yi zu zi zhi xian	1
+普洱市江城哈尼族彝族自治县	pu er shi jiang cheng ha ni zu yi zu zi zhi xian	1
+普洱市澜沧拉祜族自治县	pu er shi lan cang la hu zu zi zhi xian	1
+普洱市西盟佤族自治县	pu er shi xi meng wa zu zi zhi xian	1
+普洱市镇沅彝族哈尼族拉祜族自治县	pu er shi zhen yuan yi zu ha ni zu la hu zu zi zhi xian	1
+普渡寺	pu du si	1
+普玛江塘	pu ma jiang tang	1
+普茨克县	pu ci ke xian	1
+普莱特县	pu lai te xian	1
+普觉寺	pu jue si	1
+普门寺	pu men si	1
+景安站	jing an zhan	1
+景德寺	jing de si	1
+景德禅寺	jing de chan si	1
+景德镇市乐平市	jing de zhen shi le ping shi	1
+景德镇市昌江区	jing de zhen shi chang jiang qu	1
+景德镇市浮梁县	jing de zhen shi fu liang xian	1
+景德镇市珠山区	jing de zhen shi zhu shan qu	1
+景德镇浮梁县	jing de zhen fu liang xian	1
+景德镇站	jing de zhen zhan	1
+景泰站	jing tai zhan	1
+景湖公园	jing hu gong yuan	1
+晶塔兰寺	jing ta lan si	1
+暗亭寺	an ting si	1
+暗影堡	an ying bao	1
+曲仁矿务局曲仁管理区	qu ren kuang wu ju qu ren guan li qu	1
+曲仁矿务局田螺冲管理区	qu ren kuang wu ju tian luo chong guan li qu	1
+曲古寺	qu gu si	1
+曲德寺	qu de si	1
+曲江公园	qu jiang gong yuan	1
+曲玛莱县	qu ma lai xian	1
+曲阳公园	qu yang gong yuan	1
+曲靖会泽县	qu jing hui ze xian	1
+曲靖富源县	qu jing fu yuan xian	1
+曲靖市宣威市	qu jing shi xuan wei shi	1
+曲靖市富源县	qu jing shi fu yuan xian	1
+曲靖市师宗县	qu jing shi shi zong xian	1
+曲靖市罗平县	qu jing shi luo ping xian	1
+曲靖市陆良县	qu jing shi lu liang xian	1
+曲靖市马龙区	qu jing shi ma long qu	1
+曲靖师宗县	qu jing shi zong xian	1
+曲靖罗平县	qu jing luo ping xian	1
+曲靖陆良县	qu jing lu liang xian	1
+曲龙寺	qu long si	1
+曹安店	cao an dian	1
+曹家元	cao jia yuan	1
+曹家圈	cao jia quan	1
+曹家坝	cao jia ba	1
+曹家坡	cao jia po	1
+曹家坪	cao jia ping	1
+曹家寨	cao jia zhai	1
+曹家岭	cao jia ling	1
+曹家桥	cao jia qiao	1
+曹家滩	cao jia tan	1
+曹家集	cao jia ji	1
+曹庄子	cao zhuang zi	1
+曹庄社区	cao zhuang she qu	1
+曹村	cao cun	1
+曹添堡	cao tian bao	1
+曹溪	cao xi	1
+曹禺公园	cao yu gong yuan	1
+曼德勒县	man de le xian	1
+曼柯廉县	man ke lian xian	1
+曼瑟拉县	man se la xian	1
+曼谷公园	man gu gong yuan	1
+月冈站	yue gang zhan	1
+月城园区	yue cheng yuan qu	1
+月精寺	yue jing si	1
+有州共县	you zhou gong xian	1
+朔州右玉县	shuo zhou you yu xian	1
+朔州山阴县	shuo zhou shan yin xian	1
+朔州市右玉县	shuo zhou shi you yu xian	1
+朔州市山阴县	shuo zhou shi shan yin xian	1
+朔州市应县	shuo zhou shi ying xian	1
+朔州市怀仁市	shuo zhou shi huai ren shi	1
+朔州应县	shuo zhou ying xian	1
+朔州站	shuo zhou zhan	1
+朗屏站	lang ping zhan	1
+朗木寺	lang mu si	1
+朗沙社区	lang sha she qu	1
+朗贝埃县	lang bei ai xian	1
+望安	wang an	1
+望德堂区	wang de tang qu	1
+望溪公园	wang xi gong yuan	1
+望都	wang du	1
+望都经济开发区	wang du jing ji kai fa qu	1
+朝晖公园	zhao hui gong yuan	1
+朝阳北站	chao yang bei zhan	1
+朝阳市凌源市	chao yang shi ling yuan shi	1
+朝阳市北票市	chao yang shi bei piao shi	1
+朝阳市喀喇沁左翼蒙古族自治县	chao yang shi ka la qin zuo yi meng gu zu zi zhi xian	1
+朝阳市建平县	chao yang shi jian ping xian	1
+朝阳市朝阳县	chao yang shi chao yang xian	1
+朝阳市龙城区	chao yang shi long cheng qu	1
+朝阳建平县	chao yang jian ping xian	1
+朝阳朝阳县	chao yang chao yang xian	1
+木凯淖尔	mu kai nao er	1
+木古站	mu gu zhan	1
+木各具县	mu ge ju xian	1
+木塔寺	mu ta si	1
+木太町站	mu tai ting zhan	1
+木如寺	mu ru si	1
+木津站	mu jin zhan	1
+木浦站	mu pu zhan	1
+木渎站	mu du zhan	1
+木门寺	mu men si	1
+木龙寺	mu long si	1
+本宁堡	ben ning bao	1
+本溪市南芬区	ben xi shi nan fen qu	1
+本溪市平山区	ben xi shi ping shan qu	1
+本溪市明山区	ben xi shi ming shan qu	1
+本溪市本溪满族自治县	ben xi shi ben xi man zu zi zhi xian	1
+本溪市桓仁满族自治县	ben xi shi huan ren man zu zi zhi xian	1
+本溪市溪湖区	ben xi shi xi hu qu	1
+本溪路站	ben xi lu zhan	1
+本町站	ben ting zhan	1
+朱仙庄	zhu xian zhuang	1
+朱厄尔县	zhu e er xian	1
+朱古达	zhu gu da	1
+朱各庄	zhu ge zhuang	1
+朱家坝	zhu jia ba	1
+朱家寨	zhu jia zhai	1
+朱家岗	zhu jia gang	1
+朱家巷	zhu jia xiang	1
+朱家店	zhu jia dian	1
+朱家房	zhu jia fang	1
+朱家洼	zhu jia wa	1
+朱家湖	zhu jia hu	1
+朱家窑	zhu jia yao	1
+朱巴	zhu ba	1
+朱拜勒	zhu bai le	1
+朱杨溪	zhu yang xi	1
+朱河	zhu he	1
+朱艾龙县	zhu ai long xian	1
+朱茅胡同	zhu mao hu tong	1
+机场前站	ji chang qian zhan	1
+机场路站	ji chang lu zhan	1
+杉杉公园	shan shan gong yuan	1
+杉田站	shan tian zhan	1
+李官庄	li guan zhuang	1
+李家冲	li jia chong	1
+李家台	li jia tai	1
+李家嘴	li jia zui	1
+李家坝	li jia ba	1
+李家埠	li jia bu	1
+李家堡	li jia bao	1
+李家塘	li jia tang	1
+李家墩	li jia dun	1
+李家屯	li jia tun	1
+李家崖	li jia ya	1
+李家店	li jia dian	1
+李家院	li jia yuan	1
+李庄站	li zhuang zhan	1
+李明庄	li ming zhuang	1
+李村	li cun	1
+李石寨站	li shi zhai zhan	1
+李茂庄	li mao zhuang	1
+杏山旅游管理区	xing shan lv you guan li qu	1
+杏林站	xing lin zhan	1
+村医疗站	cun yi liao zhan	1
+村宁仁县	cun ning ren xian	1
+村邮站	cun you zhan	1
+杜伦县	du lun xian	1
+杜佩县	du pei xian	1
+杜家营	du jia ying	1
+杜桥社区	du qiao she qu	1
+条顿堡	tiao dun bao	1
+来义	lai yi	1
+来华投资区	lai hua tou zi qu	1
+来宾市兴宾区	lai bin shi xing bin qu	1
+来宾市合山市	lai bin shi he shan shi	1
+来宾市忻城县	lai bin shi xin cheng xian	1
+来宾市武宣县	lai bin shi wu xuan xian	1
+来宾市象州县	lai bin shi xiang zhou xian	1
+来宾市金秀瑶族自治县	lai bin shi jin xiu yao zu zi zhi xian	1
+来宾忻城县	lai bin xin cheng xian	1
+来宾武宣县	lai bin wu xuan xian	1
+来宾象州	lai bin xiang zhou	1
+来宾象州县	lai bin xiang zhou xian	1
+来广营地区	lai guang ying di qu	1
+来枣庄	lai zao zhuang	1
+杨家厂	yang jia chang	1
+杨家口	yang jia kou	1
+杨家嘴	yang jia zui	1
+杨家坊	yang jia fang	1
+杨家坡	yang jia po	1
+杨家坳	yang jia ao	1
+杨家屯	yang jia tun	1
+杨家店	yang jia dian	1
+杨家杖子	yang jia zhang zi	1
+杨家湖	yang jia hu	1
+杨家溪风景区	yang jia xi feng jing qu	1
+杨家滩	yang jia tan	1
+杨家铺	yang jia pu	1
+杨庄站	yang zhuang zhan	1
+杨府	yang fu	1
+杨村	yang cun	1
+杨村桥	yang cun qiao	1
+杨村站	yang cun zhan	1
+杨杖子	yang zhang zi	1
+杨柳井	yang liu jing	1
+杨柳河站	yang liu he zhan	1
+杨柳青站	yang liu qing zhan	1
+杨树湾	yang shu wan	1
+杨梅庄	yang mei zhuang	1
+杨河	yang he	1
+杨河社区	yang he she qu	1
+杨辛庄	yang xin zhuang	1
+杭州公园	hang zhou gong yuan	1
+杭州市临平区	hang zhou shi lin ping qu	1
+杭州市建德市	hang zhou shi jian de shi	1
+杭州市钱塘区	hang zhou shi qian tang qu	1
+杭州开发区	hang zhou kai fa qu	1
+杭州桐庐县	hang zhou tong lu xian	1
+杭氧站	hang yang zhan	1
+杰克逊站	jie ke xun zhan	1
+杰尼瓦县	jie ni wa xian	1
+杰萨曼县	jie sa man xian	1
+松原乾安县	song yuan qian an xian	1
+松原市乾安县	song yuan shi qian an xian	1
+松原市前郭尔罗斯蒙古族自治县	song yuan shi qian guo er luo si meng gu zu zi zhi xian	1
+松原市扶余市	song yuan shi fu yu shi	1
+松原市长岭县	song yuan shi zhang ling xian	1
+松原长岭县	song yuan chang ling xian	1
+松宜矿区	song yi kuang qu	1
+松尾寺	song wei si	1
+松山寺	song shan si	1
+松山站	song shan zhan	1
+松岗公园	song gang gong yuan	1
+松岗站	song gang zhan	1
+松广寺	song guang si	1
+松林店	song lin dian	1
+松江河站	song jiang he zhan	1
+松浦站	song pu zhan	1
+松陵公园	song ling gong yuan	1
+板桥站	ban qiao zhan	1
+极地公园	ji di gong yuan	1
+林东	lin dong	1
+林乡	lin xiang	1
+林亭口	lin ting kou	1
+林县的	lin xian de	1
+林口区	lin kou qu	1
+林口站	lin kou zhan	1
+林和西站	lin he xi zhan	1
+林塘	lin tang	1
+林墩工业区	lin dun gong ye qu	1
+林子头	lin zi tou	1
+林家山	lin jia shan	1
+林家铺	lin jia pu	1
+林庄	lin zhuang	1
+林技员县	lin ji yuan xian	1
+林投围	lin tou wei	1
+林村	lin cun	1
+林村南	lin cun nan	1
+林村谷	lin cun gu	1
+林河	lin he	1
+林泉寺	lin quan si	1
+林泉里	lin quan li	1
+林海公园	lin hai gong yuan	1
+林溪	lin xi	1
+林溪湾	lin xi wan	1
+林溪谷	lin xi gu	1
+林田山	lin tian shan	1
+林芝墨脱县	lin zhi mo tuo xian	1
+林芝察隅县	lin zhi cha yu xian	1
+林芝工布江达县	lin zhi gong bu jiang da xian	1
+林芝市墨脱县	lin zhi shi mo tuo xian	1
+林芝市察隅县	lin zhi shi cha yu xian	1
+林芝市工布江达县	lin zhi shi gong bu jiang da xian	1
+林芝市朗县	lin zhi shi lang xian	1
+林芝市波密县	lin zhi shi bo mi xian	1
+林芝市米林市	lin zhi shi mi lin shi	1
+林芝朗县	lin zhi lang xian	1
+林芝波密县	lin zhi bo mi xian	1
+林虑山	lin lv shan	1
+林西	lin xi	1
+林西矿	lin xi kuang	1
+林贵埔	lin gui pu	1
+林贾尼	lin jia ni	1
+林遮峪	lin zhe yu	1
+林镇	lin zhen	1
+林阳禅寺	lin yang chan si	1
+果园站	guo yuan zhan	1
+果塔延县	guo ta yan xian	1
+果山公园	guo shan gong yuan	1
+果洛藏族自治州久治县	guo luo zang zu zi zhi zhou jiu zhi xian	1
+果洛藏族自治州玛多县	guo luo zang zu zi zhi zhou ma duo xian	1
+果洛藏族自治州玛沁县	guo luo zang zu zi zhi zhou ma qin xian	1
+果洛藏族自治州班玛县	guo luo zang zu zi zhi zhou ban ma xian	1
+果洛藏族自治州甘德县	guo luo zang zu zi zhi zhou gan de xian	1
+果洛藏族自治州达日县	guo luo zang zu zi zhi zhou da ri xian	1
+枝川站	zhi chuan zhan	1
+枞阳经济开发区	zong yang jing ji kai fa qu	1
+枣园公园	zao yuan gong yuan	1
+枣园站	zao yuan zhan	1
+枣庄市滕州市	zao zhuang shi teng zhou shi	1
+枣林湾旅游度假区	zao lin wan lv you du jia qu	1
+枣林社区	zao lin she qu	1
+枣阳经济开发区	zao yang jing ji kai fa qu	1
+枫杨社区	feng yang she qu	1
+柏庄站	bai zhuang zhan	1
+柏林庄站	bo lin zhuang zhan	1
+柑橘公园	gan ju gong yuan	1
+查帕雷县	cha pa lei xian	1
+查干郭勒	cha gan guo le	1
+查扬塔县	cha yang ta xian	1
+查武马县	cha wu ma xian	1
+柯士甸站	ke shi dian zhan	1
+柯能堡	ke neng bao	1
+柳乡	liu xiang	1
+柳塘社区	liu tang she qu	1
+柳州市三江侗族自治县	liu zhou shi san jiang dong zu zi zhi xian	1
+柳州市柳城县	liu zhou shi liu cheng xian	1
+柳州市融水苗族自治县	liu zhou shi rong shui miao zu zi zhi xian	1
+柳州市鹿寨县	liu zhou shi lu zhai xian	1
+柳州柳城县	liu zhou liu cheng xian	1
+柳州融安县	liu zhou rong an xian	1
+柳州鹿寨县	liu zhou lu zhai xian	1
+柳村南站	liu cun nan zhan	1
+柳河社区	liu he she qu	1
+柳湖公园	liu hu gong yuan	1
+柴湾站	chai wan zhan	1
+树林站	shu lin zhan	1
+栖云寺	qi yun si	1
+栖禅寺	qi chan si	1
+栖贤寺	qi xian si	1
+栖隐寺	qi yin si	1
+栖霞山站	qi xia shan zhan	1
+栖霞经济开发区	qi xia jing ji kai fa qu	1
+株洲北站	zhu zhou bei zhan	1
+株洲市攸县	zhu zhou shi you xian	1
+株洲市炎陵县	zhu zhou shi yan ling xian	1
+株洲市石峰区	zhu zhou shi dan feng qu	1
+株洲市茶陵县	zhu zhou shi cha ling xian	1
+株洲市醴陵市	zhu zhou shi li ling shi	1
+株洲炎陵县	zhu zhou yan ling xian	1
+株洲茶陵县	zhu zhou cha ling xian	1
+根斯堡	gen si bao	1
+根津站	gen jin zhan	1
+根贾姆县	gen jia mu xian	1
+格劳利县	ge lao li xian	1
+格吕埃县	ge lv ai xian	1
+格尔底寺	ge er di si	1
+格尔木站	ge er mu zhan	1
+格洛堡	ge luo bao	1
+桂城站	gui cheng zhan	1
+桂川站	gui chuan zhan	1
+桂林全州县	gui lin quan zhou xian	1
+桂林兴安县	gui lin xing an xian	1
+桂林市全州县	gui lin shi quan zhou xian	1
+桂林市兴安县	gui lin shi xing an xian	1
+桂林市平乐县	gui lin shi ping le xian	1
+桂林市恭城瑶族自治县	gui lin shi gong cheng yao zu zi zhi xian	1
+桂林市永福县	gui lin shi yong fu xian	1
+桂林市灌阳县	gui lin shi guan yang xian	1
+桂林市荔浦市	gui lin shi li pu shi	1
+桂林市资源县	gui lin shi zi yuan xian	1
+桂林市龙胜各族自治县	gui lin shi long sheng ge zu zi zhi xian	1
+桂林平乐县	gui lin ping le xian	1
+桂林永福县	gui lin yong fu xian	1
+桂林灌阳县	gui lin guan yang xian	1
+桂林灵川县	gui lin ling chuan xian	1
+桂林资源县	gui lin zi yuan xian	1
+桂林阳朔县	gui lin yang shuo xian	1
+桂湖公园	gui hu gong yuan	1
+桃园公园	tao yuan gong yuan	1
+桃园市中坜区	tao yuan shi zhong li qu	1
+桃园市八德区	tao yuan shi ba de qu	1
+桃园市复兴区	tao yuan shi fu xing qu	1
+桃园市大园区	tao yuan shi da yuan qu	1
+桃园市大溪区	tao yuan shi da xi qu	1
+桃园市平镇区	tao yuan shi ping zhen qu	1
+桃园市新屋区	tao yuan shi xin wu qu	1
+桃园市杨梅区	tao yuan shi yang mei qu	1
+桃园市桃园区	tao yuan shi tao yuan qu	1
+桃园市芦竹区	tao yuan shi lu zhu qu	1
+桃园市观音区	tao yuan shi guan yin qu	1
+桃园市龙潭区	tao yuan shi long tan qu	1
+桃园市龟山区	tao yuan shi gui shan qu	1
+桃园车站	tao yuan che zhan	1
+桃涧堡	tao jian bao	1
+桃源公园	tao yuan gong yuan	1
+桃溪寺	tao xi si	1
+桃花寺	tao hua si	1
+桐城经济开发区	tong cheng jing ji kai fa qu	1
+桐泾公园	tong jing gong yuan	1
+桐湖	tong hu	1
+桑丹林寺	sang dan lin si	1
+桑博恩县	sang bo en xian	1
+桑园站	sang yuan zhan	1
+桑德堡	sang de bao	1
+桑披寺	sang pi si	1
+桑林寺	sang lin si	1
+桑浦寺	sang pu si	1
+桑特堡	sang te bao	1
+桑甘站	sang gan zhan	1
+桥北站	qiao bei zhan	1
+桥南站	qiao nan zhan	1
+桥头站	qiao tou zhan	1
+桥湾站	qiao wan zhan	1
+桦林公园	hua lin gong yuan	1
+梁后庄	liang hou zhuang	1
+梁家坪	liang jia ping	1
+梁家寨	liang jia zhai	1
+梁家屯	liang jia tun	1
+梁家渡	liang jia du	1
+梁家渡站	liang jia du zhan	1
+梁思庄	liang si zhuang	1
+梅园公园	mei yuan gong yuan	1
+梅山公园	mei shan gong yuan	1
+梅山寺	mei shan si	1
+梅川公园	mei chuan gong yuan	1
+梅州丰顺县	mei zhou feng shun xian	1
+梅州五华县	mei zhou wu hua xian	1
+梅州大埔县	mei zhou da bu xian	1
+梅州市兴宁市	mei zhou shi xing ning shi	1
+梅州市平远县	mei zhou shi ping yuan xian	1
+梅州市蕉岭县	mei zhou shi jiao ling xian	1
+梅州平远县	mei zhou ping yuan xian	1
+梅州梅县区	mei zhou mei xian qu	1
+梅州蕉岭县	mei zhou jiao ling xian	1
+梅村站	mei cun zhan	1
+梅林公园	mei lin gong yuan	1
+梅江站	mei jiang zhan	1
+梅沙站	mei sha zhan	1
+梅河口站	mei he kou zhan	1
+梅泽堡	mei ze bao	1
+梅津寺	mei jin si	1
+梅田站	mei tian zhan	1
+梅花公园	mei hua gong yuan	1
+梅花山站	mei hua shan zhan	1
+梅莱茨县	mei lai ci xian	1
+梅道站	mei dao zhan	1
+梅铁拉县	mei tie la xian	1
+梅陇站	mei long zhan	1
+梓官区	zi guan qu	1
+梓路寺	zi lu si	1
+梦想驿站	meng xiang yi zhan	1
+梦湖公园	meng hu gong yuan	1
+梧州市岑溪市	wu zhou shi cen xi shi	1
+梧州市苍梧县	wu zhou shi cang wu xian	1
+梧州市蒙山县	wu zhou shi meng shan xian	1
+梧州市藤县	wu zhou shi teng xian	1
+梧州市龙圩区	wu zhou shi long xu qu	1
+梧州苍梧县	wu zhou cang wu xian	1
+梧州蒙山县	wu zhou meng shan xian	1
+梧桐湖新区	wu tong hu xin qu	1
+梨树湾站	li shu wan zhan	1
+梵天寺	fan tian si	1
+梵鱼寺	fan yu si	1
+森防总站	sen fang zong zhan	1
+楚克州	chu ke zhou	1
+楚城	chu cheng	1
+楚家湖	chu jia hu	1
+楚布寺	chu bu si	1
+楚德湖	chu de hu	1
+楚果寺	chu guo si	1
+楚格峰	chu ge feng	1
+楚格州	chu ge zhou	1
+楚格湖	chu ge hu	1
+楚水	chu shui	1
+楚江	chu jiang	1
+楚江东	chu jiang dong	1
+楚王城	chu wang cheng	1
+楚王宫	chu wang gong	1
+楚瓦什	chu wa shi	1
+楚雄彝族自治州元谋县	chu xiong yi zu zi zhi zhou yuan mou xian	1
+楚雄彝族自治州南华县	chu xiong yi zu zi zhi zhou nan hua xian	1
+楚雄彝族自治州双柏县	chu xiong yi zu zi zhi zhou shuang bai xian	1
+楚雄彝族自治州大姚县	chu xiong yi zu zi zhi zhou da yao xian	1
+楚雄彝族自治州姚安县	chu xiong yi zu zi zhi zhou yao an xian	1
+楚雄彝族自治州楚雄市	chu xiong yi zu zi zhi zhou chu xiong shi	1
+楚雄彝族自治州武定县	chu xiong yi zu zi zhi zhou wu ding xian	1
+楚雄彝族自治州永仁县	chu xiong yi zu zi zhi zhou yong ren xian	1
+楚雄彝族自治州牟定县	chu xiong yi zu zi zhi zhou mou ding xian	1
+楚雄彝族自治州禄丰市	chu xiong yi zu zi zhi zhou lu feng shi	1
+楚鲁松杰	chu lu song jie	1
+楞严禅寺	leng yan chan si	1
+楠代德县	nan dai de xian	1
+楠溪江站	nan xi jiang zhan	1
+楼兰街道片区	lou lan jie dao pian qu	1
+榆林佳县	yu lin jia xian	1
+榆林吴堡县	yu lin wu bu xian	1
+榆林子洲县	yu lin zi zhou xian	1
+榆林定边县	yu lin ding bian xian	1
+榆林市佳县	yu lin shi jia xian	1
+榆林市吴堡县	yu lin shi wu bu xian	1
+榆林市子洲县	yu lin shi zi zhou xian	1
+榆林市定边县	yu lin shi ding bian xian	1
+榆林市府谷县	yu lin shi fu gu xian	1
+榆林市清涧县	yu lin shi qing jian xian	1
+榆林市神木市	yu lin shi shen mu shi	1
+榆林市米脂县	yu lin shi mi zhi xian	1
+榆林市绥德县	yu lin shi sui de xian	1
+榆林市靖边县	yu lin shi jing bian xian	1
+榆林府谷县	yu lin fu gu xian	1
+榆林开发区	yu lin kai fa qu	1
+榆林清涧县	yu lin qing jian xian	1
+榆林站	yu lin zhan	1
+榆林米脂县	yu lin mi zhi xian	1
+榆林绥德县	yu lin sui de xian	1
+榆林靖边县	yu lin jing bian xian	1
+榆树公园	yu shu gong yuan	1
+榉林公园	ju lin gong yuan	1
+榴花公园	liu hua gong yuan	1
+槐新公园	huai xin gong yuan	1
+槐树店站	huai shu dian zhan	1
+樊城	fan cheng	1
+樟树站	zhang shu zhan	1
+横丁站	heng ding zhan	1
+横山寺	heng shan si	1
+横山站	heng shan zhan	1
+横岗社区	heng gang she qu	1
+横峰站	heng feng zhan	1
+横川站	heng chuan zhan	1
+樱丘站	ying qiu zhan	1
+樱井站	ying jing zhan	1
+樱岐埠县	ying qi bu xian	1
+欢乐堡	huan le bao	1
+欣戈利县	xin ge li xian	1
+欣澳站	xin ao zhan	1
+歌德堡	ge de bao	1
+歙县经济开发区	she xian jing ji kai fa qu	1
+正法寺	zheng fa si	1
+武乡县现代农业产业示范区	wu xiang xian xian dai nong ye chan ye shi fan qu	1
+武乡经济技术开发区	wu xiang jing ji ji shu kai fa qu	1
+武侯祠站	wu hou ci zhan	1
+武夷山站	wu yi shan zhan	1
+武威凉州	wu wei liang zhou	1
+武威南站	wu wei nan zhan	1
+武威古浪县	wu wei gu lang xian	1
+武威市古浪县	wu wei shi gu lang xian	1
+武威市天祝藏族自治县	wu wei shi tian zhu zang zu zi zhi xian	1
+武威市民勤县	wu wei shi min qin xian	1
+武威民勤县	wu wei min qin xian	1
+武展社区	wu zhan she qu	1
+武昌东站	wu chang dong zhan	1
+武昌公园	wu chang gong yuan	1
+武昌北站	wu chang bei zhan	1
+武昌南站	wu chang nan zhan	1
+武昌车站	wu chang che zhan	1
+武清站	wu qing zhan	1
+武清经济技术开发区	wu qing jing ji ji shu kai fa qu	1
+武湖农场	wu hu nong chang	1
+武荖坑风景区	wu lao keng feng jing qu	1
+武西堡	wu xi bao	1
+武进经济开发区	wu jin jing ji kai fa qu	1
+武镇	wu zhen	1
+段家庄	duan jia zhuang	1
+段家桥	duan jia qiao	1
+段家楼	duan jia lou	1
+段家湾	duan jia wan	1
+段家滩	duan jia tan	1
+殿前社区	dian qian she qu	1
+比灵斯县	bi ling si xian	1
+比犹拉县	bi you la xian	1
+比瓦尼县	bi wa ni xian	1
+比鲁兰县	bi lu lan xian	1
+毕节大方县	bi jie da fang xian	1
+毕节市威宁彝族回族苗族自治县	bi jie shi wei ning yi zu hui zu miao zu zi zhi xian	1
+毕节市纳雍县	bi jie shi na yong xian	1
+毕节市织金县	bi jie shi zhi jin xian	1
+毕节市赫章县	bi jie shi he zhang xian	1
+毕节市金沙县	bi jie shi jin sha xian	1
+毕节市黔西市	bi jie shi qian xi shi	1
+毕节纳雍县	bi jie na yong xian	1
+毕节织金县	bi jie zhi jin xian	1
+毕节赫章县	bi jie he zhang xian	1
+毕节金沙县	bi jie jin sha xian	1
+毛淡棉县	mao dan mian xian	1
+民乐站	min yue zhan	1
+民星公园	min xing gong yuan	1
+氢气站	qing qi zhan	1
+氧气站	yang qi zhan	1
+水东站	shui dong zhan	1
+水俣站	shui yu zhan	1
+水原市劝善区	shui yuan shi quan shan qu	1
+水口站	shui kou zhan	1
+水城站	shui cheng zhan	1
+水宁寺	shui ning si	1
+水岩寺	shui yan si	1
+水文总站	shui wen zong zhan	1
+水文测站	shui wen ce zhan	1
+水无濑站	shui wu lai zhan	1
+水月寺	shui yue si	1
+水林	shui lin	1
+水泊寺	shui po si	1
+水湖公园	shui hu gong yuan	1
+水牛公园	shui niu gong yuan	1
+水霞公园	shui xia gong yuan	1
+永乐公园	yong le gong yuan	1
+永乐寺	yong le si	1
+永乐站	yong le zhan	1
+永安站	yong an zhan	1
+永安街道片区	yong an jie dao pian qu	1
+永定地区	yong ding di qu	1
+永寿寺	yong shou si	1
+永山站	yong shan zhan	1
+永川站	yong chuan zhan	1
+永州东安县	yong zhou dong an xian	1
+永州双牌县	yong zhou shuang pai xian	1
+永州宁远县	yong zhou ning yuan xian	1
+永州市东安县	yong zhou shi dong an xian	1
+永州市双牌县	yong zhou shi shuang pai xian	1
+永州市回龙圩管理区	yong zhou shi hui long xu guan li qu	1
+永州市宁远县	yong zhou shi ning yuan xian	1
+永州市新田县	yong zhou shi xin tian xian	1
+永州市江华瑶族自治县	yong zhou shi jiang hua yao zu zi zhi xian	1
+永州市江永县	yong zhou shi jiang yong xian	1
+永州市祁阳市	yong zhou shi qi yang shi	1
+永州市蓝山县	yong zhou shi lan shan xian	1
+永州新田县	yong zhou xin tian xian	1
+永州江永县	yong zhou jiang yong xian	1
+永州站	yong zhou zhan	1
+永州经济技术开发区	yong zhou jing ji ji shu kai fa qu	1
+永州蓝山县	yong zhou lan shan xian	1
+永平寺	yong ping si	1
+永庆寺	yong qing si	1
+永昌堡	yong chang bao	1
+永昌寺	yong chang si	1
+永明寺	yong ming si	1
+永泰站	yong tai zhan	1
+永清寺	yong qing si	1
+永源寺	yong yuan si	1
+永福站	yong fu zhan	1
+永青社区	yong qing she qu	1
+汀棠公园	ting tang gong yuan	1
+汇宗寺	hui zong si	1
+汉中佛坪县	han zhong fo ping xian	1
+汉中城固县	han zhong cheng gu xian	1
+汉中宁强县	han zhong ning qiang xian	1
+汉中市佛坪县	han zhong shi fo ping xian	1
+汉中市勉县	han zhong shi mian xian	1
+汉中市城固县	han zhong shi cheng gu xian	1
+汉中市宁强县	han zhong shi ning qiang xian	1
+汉中市洋县	han zhong shi yang xian	1
+汉中市留坝县	han zhong shi liu ba xian	1
+汉中市略阳县	han zhong shi lve yang xian	1
+汉中市西乡县	han zhong shi xi xiang xian	1
+汉中市镇巴县	han zhong shi zhen ba xian	1
+汉中留坝县	han zhong liu ba xian	1
+汉中略阳县	han zhong lve yang xian	1
+汉中西乡县	han zhong xi xiang xian	1
+汉中镇巴县	han zhong zhen ba xian	1
+汉传佛寺	han chuan fo si	1
+汉南农场	han nan nong chang	1
+汉川市经济技术开发区	han chuan shi jing ji ji shu kai fa qu	1
+汉水公园	han shui gong yuan	1
+汉汽社区	han qi she qu	1
+汉沽站	han gu zhan	1
+汉阳公园	han yang gong yuan	1
+汉阳站	han yang zhan	1
+汕头南澳县	shan tou nan ao xian	1
+汕头市南澳县	shan tou shi nan ao xian	1
+汕尾市陆丰市	shan wei shi lu feng shi	1
+汕尾市陆河县	shan wei shi lu he xian	1
+汕尾海丰县	shan wei hai feng xian	1
+汕尾陆河县	shan wei lu he xian	1
+汝城经济开发区	ru cheng jing ji kai fa qu	1
+江东南	jiang dong nan	1
+江东店	jiang dong dian	1
+江东开发区	jiang dong kai fa qu	1
+江东郡	jiang dong jun	1
+江之浦站	jiang zhi pu zhan	1
+江乡	jiang xiang	1
+江井岛	jiang jing dao	1
+江关	jiang guan	1
+江北农场	jiang bei nong chang	1
+江北店	jiang bei dian	1
+江北桥	jiang bei qiao	1
+江北町	jiang bei ting	1
+江北站	jiang bei zhan	1
+江北管理区	jiang bei guan li qu	1
+江北里	jiang bei li	1
+江华郡	jiang hua jun	1
+江厦	jiang xia	1
+江厦公园	jiang xia gong yuan	1
+江古田	jiang gu tian	1
+江坂站	jiang ban zhan	1
+江坝	jiang ba	1
+江堰	jiang yan	1
+江夏梁子湖风景区	jiang xia liang zi hu feng jing qu	1
+江夏站	jiang xia zhan	1
+江外	jiang wai	1
+江头	jiang tou	1
+江头公园	jiang tou gong yuan	1
+江子山	jiang zi shan	1
+江子翠	jiang zi cui	1
+江宁滨江开发区	jiang ning bin jiang kai fa qu	1
+江安	jiang an	1
+江家屯	jiang jia tun	1
+江家站	jiang jia zhan	1
+江寺	jiang si	1
+江尖公园	jiang jian gong yuan	1
+江尾站	jiang wei zhan	1
+江山站	jiang shan zhan	1
+江岭北	jiang ling bei	1
+江左岸	jiang zuo an	1
+江差町	jiang cha ting	1
+江布尔	jiang bu er	1
+江布州	jiang bu zhou	1
+江干	jiang gan	1
+江心寺	jiang xin si	1
+江收费站	jiang shou fei zhan	1
+江星桥	jiang xing qiao	1
+江月路站	jiang yue lu zhan	1
+江桥	jiang qiao	1
+江桥北	jiang qiao bei	1
+江楼	jiang lou	1
+江汀社区	jiang ting she qu	1
+江汉桥	jiang han qiao	1
+江汉经济开发区	jiang han jing ji kai fa qu	1
+江沙	jiang sha	1
+江河口	jiang he kou	1
+江河溪	jiang he xi	1
+江油站	jiang you zhan	1
+江泰州	jiang tai zhou	1
+江泰路站	jiang tai lu zhan	1
+江洋畈	jiang yang fan	1
+江津站	jiang jin zhan	1
+江浦公园	jiang pu gong yuan	1
+江海关	jiang hai guan	1
+江海塘	jiang hai tang	1
+江海站	jiang hai zhan	1
+江海镇区	jiang hai zhen qu	1
+江涨桥	jiang zhang qiao	1
+江湾桥	jiang wan qiao	1
+江源头	jiang yuan tou	1
+江田	jiang tian	1
+江田站	jiang tian zhan	1
+江背	jiang bei	1
+江背山	jiang bei shan	1
+江舟	jiang zhou	1
+江苏开发区	jiang su kai fa qu	1
+江苏泗阳开发区	jiang su si yang kai fa qu	1
+江西永修云山经济技术开发区	jiang xi yong xiu yun shan jing ji ji shu kai fa qu	1
+江西青云谱新经济产业集聚区	jiang xi qing yun pu xin jing ji chan ye ji ju qu	1
+江西龙南经济技术开发区	jiang xi long nan jing ji ji shu kai fa qu	1
+江达	jiang da	1
+江都	jiang du	1
+江金桥	jiang jin qiao	1
+江锦城	jiang jin cheng	1
+江镇	jiang zhen	1
+江门市台山市	jiang men shi tai shan shi	1
+江门市开平市	jiang men shi kai ping shi	1
+江门市恩平市	jiang men shi en ping shi	1
+江门市鹤山市	jiang men shi he shan shi	1
+江阳	jiang yang	1
+江阴园区	jiang yin yuan qu	1
+江阴站	jiang yin zhan	1
+江阴高新技术产业开发区	jiang yin gao xin ji shu chan ye kai fa qu	1
+江高	jiang gao	1
+池州东至县	chi zhou dong zhi xian	1
+池州市东至县	chi zhou shi dong zhi xian	1
+池州市杏花村文化旅游区	chi zhou shi xing hua cun wen hua lv you qu	1
+池州市石台县	chi zhou shi dan tai xian	1
+池州石台县	chi zhou shi tai xian	1
+池州经济技术开发区	chi zhou jing ji ji shu kai fa qu	1
+池州青阳县	chi zhou qing yang xian	1
+池田站	chi tian zhan	1
+汤之泽站	tang zhi ze zhan	1
+汤公胡同	tang gong hu tong	1
+汤原	tang yuan	1
+汤泽站	tang ze zhan	1
+汤湖公园	tang hu gong yuan	1
+汤阴站	tang yin zhan	1
+汨罗站	mi luo zhan	1
+汪通郎县	wang tong lang xian	1
+汽南社区	qi nan she qu	1
+汾河站	fen he zhan	1
+汾湖路站	fen hu lu zhan	1
+沁县现代农业产业示范区	qin xian xian dai nong ye chan ye shi fan qu	1
+沁河公园	qin he gong yuan	1
+沁源经济技术开发区	qin yuan jing ji ji shu kai fa qu	1
+沃姆扎县	wo mu zha xian	1
+沃巴什县	wo ba shi xian	1
+沃帕卡县	wo pa ka xian	1
+沃贝兹县	wo bei zi xian	1
+沈丘	shen qiu	1
+沈丹线	shen dan xian	1
+沈北	shen bei	1
+沈园	shen yuan	1
+沈大线	shen da xian	1
+沈家坝	shen jia ba	1
+沈家寨	shen jia zhai	1
+沈家山	shen jia shan	1
+沈家弄	shen jia nong	1
+沈家湾	shen jia wan	1
+沈河	shen he	1
+沈阳仓	shen yang cang	1
+沈阳公园	shen yang gong yuan	1
+沈阳局	shen yang ju	1
+沈阳市康平县	shen yang shi kang ping xian	1
+沈阳市新民市	shen yang shi xin min shi	1
+沈阳市法库县	shen yang shi fa ku xian	1
+沈阳市经济技术开发区	shen yang shi jing ji ji shu kai fa qu	1
+沈阳康平县	shen yang kang ping xian	1
+沈阳开发区	shen yang kai fa qu	1
+沈阳法库县	shen yang fa ku xian	1
+沈阳西	shen yang xi	1
+沌口经济开发区	zhuan kou jing ji kai fa qu	1
+沙仑站	sha lun zhan	1
+沙利文县	sha li wen xian	1
+沙口路站	sha kou lu zhan	1
+沙园站	sha yuan zhan	1
+沙城堡	sha cheng bao	1
+沙城站	sha cheng zhan	1
+沙尔沁工业区	sha er qin gong ye qu	1
+沙山公园	sha shan gong yuan	1
+沙岗站	sha gang zhan	1
+沙日浩来	sha ri hao lai	1
+沙沟站	sha gou zhan	1
+沙河堡站	sha he bao zhan	1
+沙洋农场	sha yang nong chang	1
+沙洋新港区	sha yang xin gang qu	1
+沙洋滨江新区	sha yang bin jiang xin qu	1
+沙湾站	sha wan zhan	1
+沙溪站	sha xi zhan	1
+沙络胡同	sha luo hu tong	1
+沙罗站	sha luo zhan	1
+沙连堡	sha lian bao	1
+沟帮子站	gou bang zi zhan	1
+沧口站	cang kou zhan	1
+沧州东光县	cang zhou dong guang xian	1
+沧州南皮县	cang zhou nan pi xian	1
+沧州吴桥县	cang zhou wu qiao xian	1
+沧州市东光县	cang zhou shi dong guang xian	1
+沧州市任丘市	cang zhou shi ren qiu shi	1
+沧州市南皮县	cang zhou shi nan pi xian	1
+沧州市吴桥县	cang zhou shi wu qiao xian	1
+沧州市孟村回族自治县	cang zhou shi meng cun hui zu zi zhi xian	1
+沧州市沧县	cang zhou shi cang xian	1
+沧州市河间市	cang zhou shi he jian shi	1
+沧州市泊头市	cang zhou shi bo tou shi	1
+沧州市海兴县	cang zhou shi hai xing xian	1
+沧州市献县	cang zhou shi xian xian	1
+沧州市盐山县	cang zhou shi yan shan xian	1
+沧州市肃宁县	cang zhou shi su ning xian	1
+沧州市青县	cang zhou shi qing xian	1
+沧州市黄骅市	cang zhou shi huang hua shi	1
+沧州沧县	cang zhou cang xian	1
+沧州海兴县	cang zhou hai xing xian	1
+沧州盐山县	cang zhou yan shan xian	1
+沧州肃宁县	cang zhou su ning xian	1
+沧州高新技术产业开发区	cang zhou gao xin ji shu chan ye kai fa qu	1
+沧湖开发区	cang hu kai fa qu	1
+沭阳经济开发区	shu yang jing ji kai fa qu	1
+沮河社区	ju he she qu	1
+河东站	he dong zhan	1
+河内温县	he nei wen xian	1
+河北三河国家农业科技园区	he bei san he guo jia nong ye ke ji yuan qu	1
+河北冀州高新技术产业开发区	he bei ji zhou gao xin ji shu chan ye kai fa qu	1
+河北唐山国家农业科技园区	he bei tang shan guo jia nong ye ke ji yuan qu	1
+河北大厂高新技术产业开发区	he bei da chang gao xin ji shu chan ye kai fa qu	1
+河北廊坊高新技术产业开发区	he bei lang fang gao xin ji shu chan ye kai fa qu	1
+河北衡水高新技术产业开发区	he bei heng shui gao xin ji shu chan ye kai fa qu	1
+河北鹿泉	he bei lu quan	1
+河南平顶山市	he nan ping ding shan shi	1
+河南开发区	he nan kai fa qu	1
+河南省潢川经济技术开发区	he nan sheng huang chuan jing ji ji shu kai fa qu	1
+河南鹤壁市	he nan he bi shi	1
+河口站	he kou zhan	1
+河口经济开发区	he kou jing ji kai fa qu	1
+河山街站	he shan jie zhan	1
+河松街站	he song jie zhan	1
+河池东兰县	he chi dong lan xian	1
+河池凤山县	he chi feng shan xian	1
+河池南丹县	he chi nan dan xian	1
+河池天峨县	he chi tian e xian	1
+河池市东兰县	he chi shi dong lan xian	1
+河池市凤山县	he chi shi feng shan xian	1
+河池市南丹县	he chi shi nan dan xian	1
+河池市大化瑶族自治县	he chi shi da hua yao zu zi zhi xian	1
+河池市天峨县	he chi shi tian e xian	1
+河池市巴马瑶族自治县	he chi shi ba ma yao zu zi zhi xian	1
+河池市环江毛南族自治县	he chi shi huan jiang mao nan zu zi zhi xian	1
+河池市罗城仫佬族自治县	he chi shi luo cheng mu lao zu zi zhi xian	1
+河池市都安瑶族自治县	he chi shi du an yao zu zi zhi xian	1
+河沙站	he sha zhan	1
+河津站	he jin zhan	1
+河湾公园	he wan gong yuan	1
+河源东源县	he yuan dong yuan xian	1
+河源和平县	he yuan he ping xian	1
+河源市连平县	he yuan shi lian ping xian	1
+河源紫金县	he yuan zi jin xian	1
+河源连平县	he yuan lian ping xian	1
+河源龙川县	he yuan long chuan xian	1
+河滩公园	he tan gong yuan	1
+河田站	he tian zhan	1
+河西开发区	he xi kai fa qu	1
+河西站	he xi zhan	1
+河边站	he bian zhan	1
+油坊桥站	you fang qiao zhan	1
+油塘站	you tang zhan	1
+油田总站	you tian zong zhan	1
+治临沅县	zhi lin yuan xian	1
+治允吾县	zhi yun wu xian	1
+治平寺	zhi ping si	1
+沼津站	zhao jin zhan	1
+沾益站	zhan yi zhan	1
+沿江开发区	yan jiang kai fa qu	1
+沿海经济区	yan hai jing ji qu	1
+泉山庄	quan shan zhuang	1
+泉岳寺	quan yue si	1
+泉州安溪县	quan zhou an xi xian	1
+泉州市南安市	quan zhou shi nan an shi	1
+泉州市安溪县	quan zhou shi an xi xian	1
+泉州市德化县	quan zhou shi de hua xian	1
+泉州市惠安县	quan zhou shi hui an xian	1
+泉州市晋江市	quan zhou shi jin jiang shi	1
+泉州市永春县	quan zhou shi yong chun xian	1
+泉州市石狮市	quan zhou shi dan shi shi	1
+泉州市金门县	quan zhou shi jin men xian	1
+泉州德化县	quan zhou de hua xian	1
+泉州惠安县	quan zhou hui an xian	1
+泉州永春县	quan zhou yong chun xian	1
+泉州综合保税区	quan zhou zong he bao shui qu	1
+泉州金门县	quan zhou jin men xian	1
+泉水站	quan shui zhan	1
+泉龙社区	quan long she qu	1
+泊镇	po zhen	1
+法住寺	fa zhu si	1
+法兴寺	fa xing si	1
+法净寺	fa jing si	1
+法净禅寺	fa jing chan si	1
+法宝寺	fa bao si	1
+法性寺	fa xing si	1
+法恩堡	fa en bao	1
+法明寺	fa ming si	1
+法泉寺	fa quan si	1
+法胜寺	fa sheng si	1
+法藏寺	fa zang si	1
+法身寺	fa shen si	1
+法迈亚县	fa mai ya xian	1
+法镇	fa zhen	1
+法镜寺	fa jing si	1
+泗塘公园	si tang gong yuan	1
+泗水站	si shui zhan	1
+泗洲寺	si zhou si	1
+波兰站	bo lan zhan	1
+波海公园	bo hai gong yuan	1
+波阳公园	bo yang gong yuan	1
+泰丰公园	tai feng gong yuan	1
+泰安东平县	tai an dong ping xian	1
+泰安宁阳县	tai an ning yang xian	1
+泰安市宁阳县	tai an shi ning yang xian	1
+泰安市新泰市	tai an shi xin tai shi	1
+泰安市肥城市	tai an shi fei cheng shi	1
+泰山公园	tai shan gong yuan	1
+泰州南站	tai zhou nan zhan	1
+泰州市兴化市	tai zhou shi xing hua shi	1
+泰州市泰兴市	tai zhou shi tai xing shi	1
+泰州市靖江市	tai zhou shi jing jiang shi	1
+泰州西站	tai zhou xi zhan	1
+泰达站	tai da zhan	1
+泷川站	long chuan zhan	1
+泸州叙永县	lu zhou xu yong xian	1
+泸州古蔺县	lu zhou gu lin xian	1
+泸州合江县	lu zhou he jiang xian	1
+泸州泸县	lu zhou lu xian	1
+泽库泽库县	ze ku ze ku xian	1
+泽普泽普县	ze pu ze pu xian	1
+泾东公园	jing dong gong yuan	1
+洁莲社区	jie lian she qu	1
+洈水风景区	wei shui feng jing qu	1
+洋浦开发区	yang pu kai fa qu	1
+洗马站	xian ma zhan	1
+洛乌尼县	luo wu ni xian	1
+洛泰堡	luo tai bao	1
+洛溪站	luo xi zhan	1
+洛艾萨县	luo ai sa xian	1
+洛辛堡	luo xin bao	1
+洛阳伊川县	luo yang yi chuan xian	1
+洛阳公园	luo yang gong yuan	1
+洛阳宜阳县	luo yang yi yang xian	1
+洛阳市偃师区	luo yang shi yan shi qu	1
+洛阳市吉利区	luo yang shi ji li qu	1
+洛阳市孟津区	luo yang shi meng jin qu	1
+洛阳市宜阳县	luo yang shi yi yang xian	1
+洛阳市汝阳县	luo yang shi ru yang xian	1
+洛阳市洛宁县	luo yang shi luo ning xian	1
+洛阳市瀍河回族区	luo yang shi chan he hui zu qu	1
+洛阳新安县	luo yang xin an xian	1
+洛阳栾川县	luo yang luan chuan xian	1
+洛阳汝阳县	luo yang ru yang xian	1
+洛阳洛宁县	luo yang luo ning xian	1
+洛阳高新技术产业开发区	luo yang gao xin ji shu chan ye kai fa qu	1
+津南开发区东区	jin nan kai fa qu dong qu	1
+津南开发区西区	jin nan kai fa qu xi qu	1
+洪圣公园	hong sheng gong yuan	1
+洪山寺	hong shan si	1
+洪文社区	hong wen she qu	1
+洪文站	hong wen zhan	1
+洪河站	hong he zhan	1
+洪泽经济开发区	hong ze jing ji kai fa qu	1
+洪都公园	hong du gong yuan	1
+洱海公园	er hai gong yuan	1
+洹水公园	huan shui gong yuan	1
+洼川站	wa chuan zhan	1
+浅川站	qian chuan zhan	1
+浉河公园	shi he gong yuan	1
+济南公园	ji nan gong yuan	1
+济南商河县	ji nan shang he xian	1
+济南市钢城区	ji nan shi gang cheng qu	1
+济南平阴县	ji nan ping yin xian	1
+济南高新技术产业开发区	ji nan gao xin ji shu chan ye kai fa qu	1
+济宁嘉祥县	ji ning jia xiang xian	1
+济宁市微山县	ji ning shi wei shan xian	1
+济宁市曲阜市	ji ning shi qu fu shi	1
+济宁市汶上县	ji ning shi wen shang xian	1
+济宁市泗水县	ji ning shi si shui xian	1
+济宁市邹城市	ji ning shi zou cheng shi	1
+济宁市金乡县	ji ning shi jin xiang xian	1
+济宁市鱼台县	ji ning shi yu tai xian	1
+济宁微山县	ji ning wei shan xian	1
+济宁梁山县	ji ning liang shan xian	1
+济宁汶上县	ji ning wen shang xian	1
+济宁泗水县	ji ning si shui xian	1
+济宁金乡县	ji ning jin xiang xian	1
+济宁高新技术产业开发区	ji ning gao xin ji shu chan ye kai fa qu	1
+济宁鱼台县	ji ning yu tai xian	1
+浑河堡	hun he bao	1
+浒墅关经开区	xu shu guan jing kai qu	1
+浓大町站	nong da ting zhan	1
+浙常山县	zhe chang shan xian	1
+浣花公园	huan hua gong yuan	1
+浦中学	pu zhong xue	1
+浦佐站	pu zuo zhan	1
+浦安站	pu an zhan	1
+浦江镇站	pu jiang zhen zhan	1
+浮石寺	fu shi si	1
+浮石站	fu shi zhan	1
+海东市互助土族自治县	hai dong shi hu zhu tu zu zi zhi xian	1
+海东市化隆回族自治县	hai dong shi hua long hui zu zi zhi xian	1
+海东市循化撒拉族自治县	hai dong shi xun hua sa la zu zi zhi xian	1
+海东市民和回族土族自治县	hai dong shi min he hui zu tu zu zi zhi xian	1
+海丰农场	hai feng nong chang	1
+海乌姆县	hai wu mu xian	1
+海云寺	hai yun si	1
+海伦站	hai lun zhan	1
+海兰公园	hai lan gong yuan	1
+海兴开发区	hai xing kai fa qu	1
+海北藏族自治州刚察县	hai bei zang zu zi zhi zhou gang cha xian	1
+海北藏族自治州海晏县	hai bei zang zu zi zhi zhou hai yan xian	1
+海北藏族自治州祁连县	hai bei zang zu zi zhi zhou qi lian xian	1
+海北藏族自治州门源回族自治县	hai bei zang zu zi zhi zhou men yuan hui zu zi zhi xian	1
+海南三沙市	hai nan san sha shi	1
+海南农场	hai nan nong chang	1
+海南藏族自治州共和县	hai nan zang zu zi zhi zhou gong he xian	1
+海南藏族自治州兴海县	hai nan zang zu zi zhi zhou xing hai xian	1
+海南藏族自治州同德县	hai nan zang zu zi zhi zhou tong de xian	1
+海南藏族自治州贵南县	hai nan zang zu zi zhi zhou gui nan xian	1
+海南藏族自治州贵德县	hai nan zang zu zi zhi zhou gui de xian	1
+海印公园	hai yin gong yuan	1
+海城站	hai cheng zhan	1
+海宁站	hai ning zhan	1
+海安社区	hai an she qu	1
+海安站	hai an zhan	1
+海宝公园	hai bao gong yuan	1
+海宝社区	hai bao she qu	1
+海山寺	hai shan si	1
+海州经济开发区	hai zhou jing ji kai fa qu	1
+海心公园	hai xin gong yuan	1
+海心沙站	hai xin sha zhan	1
+海恒社区	hai heng she qu	1
+海拉尔站	hai la er zhan	1
+海曙公园	hai shu gong yuan	1
+海棠寺	hai tang si	1
+海港经济开发区	hai gang jing ji kai fa qu	1
+海源寺	hai yuan si	1
+海石公园	hai shi gong yuan	1
+海端	hai duan	1
+海莱乌站	hai lai wu zhan	1
+海藏寺	hai cang si	1
+海西三明生态工贸区	hai xi san ming sheng tai gong mao qu	1
+海西自治州	hai xi zi zhi zhou	1
+海西自治州乌兰县	hai xi zi zhi zhou wu lan xian	1
+海西自治州天峻县	hai xi zi zhi zhou tian jun xian	1
+海西自治州德令哈市	hai xi zi zhi zhou de ling ha shi	1
+海西自治州格尔木市	hai xi zi zhi zhou ge er mu shi	1
+海西自治州茫崖市	hai xi zi zhi zhou mang ya shi	1
+海西自治州都兰县	hai xi zi zhi zhou du lan xian	1
+海阳站	hai yang zhan	1
+海音寺	hai yin si	1
+海龙寺	hai long si	1
+涂山寺	tu shan si	1
+消灾寺	xiao zai si	1
+涌莲寺	yong lian si	1
+涌金公园	yong jin gong yuan	1
+涞源站	lai yuan zhan	1
+涧东区	jian dong qu	1
+涿州站	zhuo zhou zhan	1
+淄博桓台县	zi bo huan tai xian	1
+淄博沂源县	zi bo yi yuan xian	1
+淄博高青县	zi bo gao qing xian	1
+淘金站	tao jin zhan	1
+淞南公园	song nan gong yuan	1
+淞滨路站	song bin lu zhan	1
+淮北濉溪县	huai bei sui xi xian	1
+淮南凤台县	huai nan feng tai xian	1
+淮南寿县	huai nan shou xian	1
+淮南市八公山区	huai nan shi ba gong shan qu	1
+淮南市凤台县	huai nan shi feng tai xian	1
+淮南市大通区	huai nan shi da tong qu	1
+淮南市寿县	huai nan shi shou xian	1
+淮南市潘集区	huai nan shi pan ji qu	1
+淮南市谢家集区	huai nan shi xie jia ji qu	1
+淮南经济开发区	huai nan jing ji kai fa qu	1
+淮安涟水县	huai an lian shui xian	1
+淮安盱眙县	huai an xu yi xian	1
+淮安经济技术开发区	huai an jing ji ji shu kai fa qu	1
+淮安金湖县	huai an jin hu xian	1
+淮安高新技术产业开发区	huai an gao xin ji shu chan ye kai fa qu	1
+淮河路站	huai he lu zhan	1
+深圳坪山综合保税区	shen zhen ping shan zong he bao shui qu	1
+深圳开发区	shen zhen kai fa qu	1
+深圳盐田综合保税区	shen zhen yan tian zong he bao shui qu	1
+深坑区	shen keng qu	1
+深川站	shen chuan zhan	1
+深水埗站	shen shui bu zhan	1
+深沟寺	shen gou si	1
+淳化寺	chun hua si	1
+清化寺	qing hua si	1
+清水县科技养殖示范园区	qing shui xian ke ji yang zhi shi fan yuan qu	1
+清河农场	qing he nong chang	1
+清河城站	qing he cheng zhan	1
+清河管理区	qing he guan li qu	1
+清渊卫县	qing yuan wei xian	1
+清源公园	qing yuan gong yuan	1
+清滨公园	qing bin gong yuan	1
+清潭站	qing tan zhan	1
+清濛经济开发区	qing meng jing ji kai fa qu	1
+清真中寺	qing zhen zhong si	1
+清真女寺	qing zhen nv si	1
+清禅寺	qing chan si	1
+清远佛冈县	qing yuan fo gang xian	1
+清远市佛冈县	qing yuan shi fo gang xian	1
+清远市英德市	qing yuan shi ying de shi	1
+清远市连南瑶族自治县	qing yuan shi lian nan yao zu zi zhi xian	1
+清远市连山壮族瑶族自治县	qing yuan shi lian shan zhuang zu yao zu zi zhi xian	1
+清远市连州市	qing yuan shi lian zhou shi	1
+清远市高新技术产业开发区	qing yuan shi gao xin ji shu chan ye kai fa qu	1
+清远阳山县	qing yuan yang shan xian	1
+渊泽站	yuan ze zhan	1
+渌口	lu kou	1
+渌水道站	lu shui dao zhan	1
+渔夫堡	yu fu bao	1
+渔港公园	yu gang gong yuan	1
+渔阳地区	yu yang di qu	1
+渥太华县	wo tai hua xian	1
+温县西	wen xian xi	1
+温塘峡	wen tang xia	1
+温州北	wen zhou bei	1
+温州市乐清市	wen zhou shi yue qing shi	1
+温州市文成县	wen zhou shi wen cheng xian	1
+温州市泰顺县	wen zhou shi tai shun xian	1
+温州市瑞安市	wen zhou shi rui an shi	1
+温州市苍南县	wen zhou shi cang nan xian	1
+温州市龙港市	wen zhou shi long gang shi	1
+温州平阳县	wen zhou ping yang xian	1
+温州文成县	wen zhou wen cheng xian	1
+温州泰顺县	wen zhou tai shun xian	1
+温水站	wen shui zhan	1
+温河	wen he	1
+温泉地区	wen quan di qu	1
+温泉寺	wen quan si	1
+温泉站	wen quan zhan	1
+温莎宫	wen sha gong	1
+温迪亚	wen di ya	1
+温馨岛	wen xin dao	1
+渭南华州	wei nan hua zhou	1
+渭南南站	wei nan nan zhan	1
+渭南合阳县	wei nan he yang xian	1
+渭南大荔县	wei nan da li xian	1
+渭南富平县	wei nan fu ping xian	1
+渭南市华阴市	wei nan shi hua yin shi	1
+渭南市合阳县	wei nan shi he yang xian	1
+渭南市大荔县	wei nan shi da li xian	1
+渭南市富平县	wei nan shi fu ping xian	1
+渭南市潼关县	wei nan shi tong guan xian	1
+渭南市澄城县	wei nan shi cheng cheng xian	1
+渭南市白水县	wei nan shi bai shui xian	1
+渭南市蒲城县	wei nan shi pu cheng xian	1
+渭南市韩城市	wei nan shi han cheng shi	1
+渭南潼关县	wei nan tong guan xian	1
+渭南澄城县	wei nan cheng cheng xian	1
+渭南白水县	wei nan bai shui xian	1
+渭南站	wei nan zhan	1
+渭南蒲城县	wei nan pu cheng xian	1
+渭河公园	wei he gong yuan	1
+港口站	gang kou zhan	1
+港城路站	gang cheng lu zhan	1
+港闸开发区	gang zha kai fa qu	1
+游仙寺	you xian si	1
+游少林寺	you shao lin si	1
+渺弥亚县	miao mi ya xian	1
+湖东站	hu dong zhan	1
+湖光路站	hu guang lu zhan	1
+湖内区	hu nei qu	1
+湖北省恩施土家族苗族自治州	hu bei sheng en shi tu jia zu miao zu zi zhi zhou	1
+湖北钟祥胡集经济技术开发区	hu bei zhong xiang hu ji jing ji ji shu kai fa qu	1
+湖南省湘西土家族苗族自治州	hu nan sheng xiang xi tu jia zu miao zu zi zhi zhou	1
+湖山公园	hu shan gong yuan	1
+湖山庄	hu shan zhuang	1
+湖州安吉县	hu zhou an ji xian	1
+湖州德清县	hu zhou de qing xian	1
+湖州长兴县	hu zhou zhang xing xian	1
+湖心公园	hu xin gong yuan	1
+湖普伦县	hu pu lun xian	1
+湖泊风景区	hu po feng jing qu	1
+湖滨站	hu bin zhan	1
+湖西桥站	hu xi qiao zhan	1
+湖里公园	hu li gong yuan	1
+湖镇站	hu zhen zhan	1
+湘湖站	xiang hu zhan	1
+湘湖风景区	xiang hu feng jing qu	1
+湘潭九华示范区	xiang tan jiu hua shi fan qu	1
+湘潭市湘乡市	xiang tan shi xiang xiang shi	1
+湘潭市湘潭县	xiang tan shi xiang tan xian	1
+湘潭市韶山市	xiang tan shi shao shan shi	1
+湘潭昭山示范区	xiang tan zhao shan shi fan qu	1
+湘潭湘潭县	xiang tan xiang tan xian	1
+湘潭站	xiang tan zhan	1
+湘西土家族苗族自治州保靖县	xiang xi tu jia zu miao zu zi zhi zhou bao jing xian	1
+湘西土家族苗族自治州凤凰县	xiang xi tu jia zu miao zu zi zhi zhou feng huang xian	1
+湘西土家族苗族自治州古丈县	xiang xi tu jia zu miao zu zi zhi zhou gu zhang xian	1
+湘西土家族苗族自治州吉首市	xiang xi tu jia zu miao zu zi zhi zhou ji shou shi	1
+湘西土家族苗族自治州永顺县	xiang xi tu jia zu miao zu zi zhi zhou yong shun xian	1
+湘西土家族苗族自治州泸溪县	xiang xi tu jia zu miao zu zi zhi zhou lu xi xian	1
+湘西土家族苗族自治州花垣县	xiang xi tu jia zu miao zu zi zhi zhou hua yuan xian	1
+湘西土家族苗族自治州龙山县	xiang xi tu jia zu miao zu zi zhi zhou long shan xian	1
+湛江奋勇高新技术产业开发区	zhan jiang fen yong gao xin ji shu chan ye kai fa qu	1
+湛江市吴川市	zhan jiang shi wu chuan shi	1
+湛江市廉江市	zhan jiang shi lian jiang shi	1
+湛江市雷州市	zhan jiang shi lei zhou shi	1
+湛江徐闻县	zhan jiang xu wen xian	1
+湛江遂溪县	zhan jiang sui xi xian	1
+湾仔站	wan zai zhan	1
+湾坞工业集中区	wan wu gong ye ji zhong qu	1
+源潭站	yuan tan zhan	1
+溥仁寺	pu ren si	1
+溧水站	li shui zhan	1
+溧阳站	li yang zhan	1
+溪东社区	xi dong she qu	1
+溪南社区	xi nan she qu	1
+溪头公园	xi tou gong yuan	1
+溪水公园	xi shui gong yuan	1
+溪滨公园	xi bin gong yuan	1
+滁州全椒县	chu zhou quan jiao xian	1
+滁州凤阳县	chu zhou feng yang xian	1
+滁州定远县	chu zhou ding yuan xian	1
+滁州市全椒县	chu zhou shi quan jiao xian	1
+滁州市凤阳县	chu zhou shi feng yang xian	1
+滁州市天长市	chu zhou shi tian chang shi	1
+滁州市定远县	chu zhou shi ding yuan xian	1
+滁州市明光市	chu zhou shi ming guang shi	1
+滁州市来安县	chu zhou shi lai an xian	1
+滁州市经济技术开发区	chu zhou shi jing ji ji shu kai fa qu	1
+滁州来安县	chu zhou lai an xian	1
+滁州经济技术开发区	chu zhou jing ji ji shu kai fa qu	1
+滑翔公园	hua xiang gong yuan	1
+满州	man zhou	1
+满洲里市互市贸易区	man zhou li shi hu shi mao yi qu	1
+满洲里市经济合作区	man zhou li shi jing ji he zuo qu	1
+满洲里综合保税区	man zhou li zong he bao shui qu	1
+滦县站	luan xian zhan	1
+滨州博兴县	bin zhou bo xing xian	1
+滨州市博兴县	bin zhou shi bo xing xian	1
+滨州市邹平市	bin zhou shi zou ping shi	1
+滨州市阳信县	bin zhou shi yang xin xian	1
+滨州惠民县	bin zhou hui min xian	1
+滨州无棣县	bin zhou wu di xian	1
+滨州阳信县	bin zhou yang xin xian	1
+滨江站	bin jiang zhan	1
+滨河路站	bin he lu zhan	1
+滨海开发区	bin hai kai fa qu	1
+滨海港经济区	bin hai gang jing ji qu	1
+滨海经济开发区	bin hai jing ji kai fa qu	1
+滨湖新区教育园区	bin hu xin qu jiao yu yuan qu	1
+演教寺	yan jiao si	1
+演武公园	yan wu gong yuan	1
+漕河泾新兴技术开发区	cao he jing xin xing ji shu kai fa qu	1
+漕溪公园	cao xi gong yuan	1
+漠河站	mo he zhan	1
+漪汾公园	yi fen gong yuan	1
+漯河经济技术开发区	luo he jing ji ji shu kai fa qu	1
+漳州东山县	zhang zhou dong shan xian	1
+漳州云霄县	zhang zhou yun xiao xian	1
+漳州华安县	zhang zhou hua an xian	1
+漳州南靖县	zhang zhou nan jing xian	1
+漳州市东山县	zhang zhou shi dong shan xian	1
+漳州市云霄县	zhang zhou shi yun xiao xian	1
+漳州市华安县	zhang zhou shi hua an xian	1
+漳州市南靖县	zhang zhou shi nan jing xian	1
+漳州市平和县	zhang zhou shi ping he xian	1
+漳州市诏安县	zhang zhou shi zhao an xian	1
+漳州市长泰区	zhang zhou shi zhang tai qu	1
+漳州市龙海区	zhang zhou shi long hai qu	1
+漳州平和县	zhang zhou ping he xian	1
+漳州漳浦县	zhang zhou zhang pu xian	1
+漳州诏安县	zhang zhou zhao an xian	1
+漳平站	zhang ping zhan	1
+潍坊临朐县	wei fang lin qu xian	1
+潍坊市安丘市	wei fang shi an qiu shi	1
+潍坊市寿光市	wei fang shi shou guang shi	1
+潍坊市昌乐县	wei fang shi chang le xian	1
+潍坊市昌邑市	wei fang shi chang yi shi	1
+潍坊市诸城市	wei fang shi zhu cheng shi	1
+潍坊市青州市	wei fang shi qing zhou shi	1
+潍坊市高密市	wei fang shi gao mi shi	1
+潍坊昌乐县	wei fang chang le xian	1
+潍坊滨海经济技术开发区	wei fang bin hai jing ji ji shu kai fa qu	1
+潍城经济开发区	wei cheng jing ji kai fa qu	1
+潘家堡	pan jia bao	1
+潘州公园	pan zhou gong yuan	1
+潜溪寺	qian xi si	1
+潜龙寺	qian long si	1
+潜龙社区	qian long she qu	1
+潞城经济技术开发区	lu cheng jing ji ji shu kai fa qu	1
+潭子区	tan zi qu	1
+潭岗站	tan gang zhan	1
+潭村站	tan cun zhan	1
+潭河社区	tan he she qu	1
+潮州饶平县	chao zhou rao ping xian	1
+潼关站	tong guan zhan	1
+澜北苑	lan bei yuan	1
+澜南苑	lan nan yuan	1
+澜石站	lan shi zhan	1
+澳门嘉模堂区	ao men jia mo tang qu	1
+澳门望德堂区	ao men wang de tang qu	1
+澳门特别行政区圣安多尼堂区	ao men te bie xing zheng qu sheng an duo ni tang qu	1
+澳门特别行政区圣方济各堂区	ao men te bie xing zheng qu sheng fang ji ge tang qu	1
+澳门特别行政区大堂区	ao men te bie xing zheng qu da tang qu	1
+澳门特别行政区澳门特别行政区	ao men te bie xing zheng qu ao men te bie xing zheng qu	1
+澳门特别行政区花地玛堂区	ao men te bie xing zheng qu hua di ma tang qu	1
+澳门风顺堂区	ao men feng shun tang qu	1
+濂溪	lian xi	1
+濉河公园	sui he gong yuan	1
+濠河风景区	hao he feng jing qu	1
+濮公山管理区	pu gong shan guan li qu	1
+濮水公园	pu shui gong yuan	1
+濮阳南乐县	pu yang nan le xian	1
+濮阳台前县	pu yang tai qian xian	1
+濮阳市南乐县	pu yang shi nan le xian	1
+濮阳市台前县	pu yang shi tai qian xian	1
+濮阳市清丰县	pu yang shi qing feng xian	1
+濮阳市濮阳县	pu yang shi pu yang xian	1
+濮阳市范县	pu yang shi fan xian	1
+濮阳清丰县	pu yang qing feng xian	1
+濮阳濮阳县	pu yang pu yang xian	1
+濮阳经济技术开发区	pu yang jing ji ji shu kai fa qu	1
+瀛洲公园	ying zhou gong yuan	1
+瀛海地区	ying hai di qu	1
+灌云临港产业区	guan yun lin gang chan ye qu	1
+灌云经济开发区	guan yun jing ji kai fa qu	1
+火炬高技术开发区	huo ju gao ji shu kai fa qu	1
+火炭站	huo tan zhan	1
+火车站开发区	huo che zhan kai fa qu	1
+火车站街区	huo che zhan jie qu	1
+灯塔公园	deng ta gong yuan	1
+灯塔站	deng ta zhan	1
+灵丘站	ling qiu zhan	1
+灵宝寺	ling bao si	1
+灵山岛省级自然保护区	ling shan dao sheng ji zi ran bao hu qu	1
+灵岩社区	ling yan she qu	1
+灵岳寺	ling yue si	1
+灵峰寺	ling feng si	1
+灵川站	ling chuan zhan	1
+灵悦寺	ling yue si	1
+灵感寺	ling gan si	1
+灵渡寺	ling du si	1
+灵石寺	ling shi si	1
+灵通寺	ling tong si	1
+灵鹫寺	ling jiu si	1
+灵鹫禅寺	ling jiu chan si	1
+炮台山站	pao tai shan zhan	1
+炼化社区	lian hua she qu	1
+烟台市招远市	yan tai shi zhao yuan shi	1
+烟台市栖霞市	yan tai shi qi xia shi	1
+烟台市海阳市	yan tai shi hai yang shi	1
+烟台市莱州市	yan tai shi lai zhou shi	1
+烟台市莱阳市	yan tai shi lai yang shi	1
+烟台市蓬莱区	yan tai shi peng lai qu	1
+烟台市龙口市	yan tai shi long kou shi	1
+烟台经济技术开发区	yan tai jing ji ji shu kai fa qu	1
+烟台高新技术产业开发区	yan tai gao xin ji shu chan ye kai fa qu	1
+烤腿堡	kao tui bao	1
+烧石站	shao shi zhan	1
+热带公园	re dai gong yuan	1
+热振寺	re zhen si	1
+热狗堡	re gou bao	1
+焦作修武县	jiao zuo xiu wu xian	1
+焦作博爱县	jiao zuo bo ai xian	1
+焦作城乡一体化示范区	jiao zuo cheng xiang yi ti hua shi fan qu	1
+焦作孟州	jiao zuo meng zhou	1
+焦作市中站区	jiao zuo shi zhong zhan qu	1
+焦作市博爱县	jiao zuo shi bo ai xian	1
+焦作市孟州市	jiao zuo shi meng zhou shi	1
+焦作市武陟县	jiao zuo shi wu zhi xian	1
+焦作市沁阳市	jiao zuo shi qin yang shi	1
+焦作市马村区	jiao zuo shi ma cun qu	1
+焦作武陟县	jiao zuo wu zhi xian	1
+焦山公园	jiao shan gong yuan	1
+焦山寺	jiao shan si	1
+熊口管理区	xiong kou guan li qu	1
+燕北社区	yan bei she qu	1
+燕塘站	yan tang zhan	1
+燕山站	yan shan zhan	1
+燕岗站	yan gang zhan	1
+燕郊公园	yan jiao gong yuan	1
+燕郊站	yan jiao zhan	1
+燕郊高新技术产业开发区	yan jiao gao xin ji shu chan ye kai fa qu	1
+爱河站	ai he zhan	1
+牌楼站	pai lou zhan	1
+牙克石站	ya ke shi zhan	1
+牛圈子沟	niu juan zi gou	1
+牛头山站	niu tou shan zhan	1
+牛头角站	niu tou jiao zhan	1
+牛市口站	niu shi kou zhan	1
+牛河林业开发管理区	niu he lin ye kai fa guan li qu	1
+牛王庙站	niu wang miao zhan	1
+牛田站	niu tian zhan	1
+牛街站	niu jie zhan	1
+牛角沱站	niu jiao tuo zhan	1
+牛首山风景区	niu shou shan feng jing qu	1
+牟岐站	mou qi zhan	1
+牡丹江市东宁市	mu dan jiang shi dong ning shi	1
+牡丹江市东安区	mu dan jiang shi dong an qu	1
+牡丹江市宁安市	mu dan jiang shi ning an shi	1
+牡丹江市林口县	mu dan jiang shi lin kou xian	1
+牡丹江市海林市	mu dan jiang shi hai lin shi	1
+牡丹江市爱民区	mu dan jiang shi ai min qu	1
+牡丹江市穆棱市	mu dan jiang shi mu ling shi	1
+牡丹江市绥芬河市	mu dan jiang shi sui fen he shi	1
+牡丹江市西安区	mu dan jiang shi xi an qu	1
+牡丹江市阳明区	mu dan jiang shi yang ming qu	1
+牡丹江林口县	mu dan jiang lin kou xian	1
+牧城公园	mu cheng gong yuan	1
+特利堡	te li bao	1
+特莫戈县	te mo ge xian	1
+犀浦东站	xi pu dong zhan	1
+犬山站	quan shan zhan	1
+狩场泽站	shou chang ze zhan	1
+独贵塔拉	du gui ta la	1
+狮城公园	shi cheng gong yuan	1
+狮子山站	shi zi shan zhan	1
+狮山社区	shi shan she qu	1
+狮峰寺	shi feng si	1
+狮甲站	shi jia zhan	1
+狼窝铺站	lang wo pu zhan	1
+献县经济开发区	xian xian jing ji kai fa qu	1
+玄光寺	xuan guang si	1
+玉佛山风景区	yu fo shan feng jing qu	1
+玉华寺	yu hua si	1
+玉台寺	yu tai si	1
+玉屏站	yu ping zhan	1
+玉山公园	yu shan gong yuan	1
+玉山寺	yu shan si	1
+玉山站	yu shan zhan	1
+玉山路站	yu shan lu zhan	1
+玉峰寺	yu feng si	1
+玉林兴业县	yu lin xing ye xian	1
+玉林博白县	yu lin bo bai xian	1
+玉林市兴业县	yu lin shi xing ye xian	1
+玉林市北流市	yu lin shi bei liu shi	1
+玉林市容县	yu lin shi rong xian	1
+玉林玉州	yu lin yu zhou	1
+玉林陆川县	yu lin lu chuan xian	1
+玉树藏族自治州囊谦县	yu shu zang zu zi zhi zhou nang qian xian	1
+玉树藏族自治州曲麻莱县	yu shu zang zu zi zhi zhou qu ma lai xian	1
+玉树藏族自治州杂多县	yu shu zang zu zi zhi zhou za duo xian	1
+玉树藏族自治州治多县	yu shu zang zu zi zhi zhou zhi duo xian	1
+玉树藏族自治州玉树市	yu shu zang zu zi zhi zhou yu shu shi	1
+玉树藏族自治州称多县	yu shu zang zu zi zhi zhou cheng duo xian	1
+玉水站	yu shui zhan	1
+玉泉公园	yu quan gong yuan	1
+玉泉站	yu quan zhan	1
+玉泉营站	yu quan ying zhan	1
+玉洞站	yu dong zhan	1
+玉溪华宁县	yu xi hua ning xian	1
+玉溪南站	yu xi nan zhan	1
+玉溪市元江哈尼族彝族傣族自治县	yu xi shi yuan jiang ha ni zu yi zu dai zu zi zhi xian	1
+玉溪市华宁县	yu xi shi hua ning xian	1
+玉溪市峨山彝族自治县	yu xi shi e shan yi zu zi zhi xian	1
+玉溪市新平彝族傣族自治县	yu xi shi xin ping yi zu dai zu zi zhi xian	1
+玉溪市易门县	yu xi shi yi men xian	1
+玉溪市江川区	yu xi shi jiang chuan qu	1
+玉溪市澄江市	yu xi shi cheng jiang shi	1
+玉溪市通海县	yu xi shi tong hai xian	1
+玉溪易门县	yu xi yi men xian	1
+玉溪通海县	yu xi tong hai xian	1
+玉环经济开发区	yu huan jing ji kai fa qu	1
+玉石站	yu shi zhan	1
+玉蜓公园	yu ting gong yuan	1
+王乃平县	wang nai ping xian	1
+王兰庄	wang lan zhuang	1
+王卜庄	wang bo zhuang	1
+王厝社区	wang cuo she qu	1
+王四营地区	wang si ying di qu	1
+王子庄	wang zi zhuang	1
+王家井	wang jia jing	1
+王家厂	wang jia chang	1
+王家台	wang jia tai	1
+王家嘴	wang jia zui	1
+王家坡	wang jia po	1
+王家峪	wang jia yu	1
+王家沱	wang jia tuo	1
+王家洼	wang jia wa	1
+王家渡	wang jia du	1
+王家港	wang jia gang	1
+王家湾站	wang jia wan zhan	1
+王庄站	wang zhuang zhan	1
+王戈庄	wang ge zhuang	1
+王新庄	wang xin zhuang	1
+王村	wang cun	1
+王武庄	wang wu zhuang	1
+王母宫经济发展区	wang mu gong jing ji fa zhan qu	1
+王稳庄	wang wen zhuang	1
+王金庄	wang jin zhuang	1
+王陵公园	wang ling gong yuan	1
+王顶堤站	wang ding di zhan	1
+玛乡	ma xiang	1
+玛家	ma jia	1
+玛电工业区	ma dian gong ye qu	1
+环岛公园	huan dao gong yuan	1
+现河公园	xian he gong yuan	1
+珍珠堡	zhen zhu bao	1
+珍珠寺	zhen zhu si	1
+珍珠泉旅游度假区	zhen zhu quan lv you du jia qu	1
+珞璜站	luo huang zhan	1
+珠海公园	zhu hai gong yuan	1
+班车站	ban che zhan	1
+琅琊寺	lang ya si	1
+理安寺	li an si	1
+琉璃寺	liu li si	1
+琉璃河站	liu li he zhan	1
+瑙姆堡	nao mu bao	1
+瑞丰站	rui feng zhan	1
+瑞云寺	rui yun si	1
+瑞应寺	rui ying si	1
+瑞芳区	rui fang qu	1
+瑞金站	rui jin zhan	1
+瑞龙寺	rui long si	1
+瑶海公园	yao hai gong yuan	1
+瓜西莫县	gua xi mo xian	1
+瓦佩洛县	wa pei luo xian	1
+瓦官寺	wa guan si	1
+瓦尔堡	wa er bao	1
+瓦戈纳县	wa ge na xian	1
+瓦房店站	wa fang dian zhan	1
+瓦瑟堡	wa se bao	1
+瓦辛姆县	wa xin mu xian	1
+甘南藏族自治州临潭县	gan nan zang zu zi zhi zhou lin tan xian	1
+甘南藏族自治州卓尼县	gan nan zang zu zi zhi zhou zhuo ni xian	1
+甘南藏族自治州合作市	gan nan zang zu zi zhi zhou he zuo shi	1
+甘南藏族自治州夏河县	gan nan zang zu zi zhi zhou xia he xian	1
+甘南藏族自治州玛曲县	gan nan zang zu zi zhi zhou ma qu xian	1
+甘南藏族自治州碌曲县	gan nan zang zu zi zhi zhou lu qu xian	1
+甘南藏族自治州舟曲县	gan nan zang zu zi zhi zhou zhou qu xian	1
+甘南藏族自治州迭部县	gan nan zang zu zi zhi zhou die bu xian	1
+甘孜藏族自治州丹巴县	gan zi zang zu zi zhi zhou dan ba xian	1
+甘孜藏族自治州九龙县	gan zi zang zu zi zhi zhou jiu long xian	1
+甘孜藏族自治州乡城县	gan zi zang zu zi zhi zhou xiang cheng xian	1
+甘孜藏族自治州巴塘县	gan zi zang zu zi zhi zhou ba tang xian	1
+甘孜藏族自治州康定市	gan zi zang zu zi zhi zhou kang ding shi	1
+甘孜藏族自治州得荣县	gan zi zang zu zi zhi zhou de rong xian	1
+甘孜藏族自治州德格县	gan zi zang zu zi zhi zhou de ge xian	1
+甘孜藏族自治州新龙县	gan zi zang zu zi zhi zhou xin long xian	1
+甘孜藏族自治州泸定县	gan zi zang zu zi zhi zhou lu ding xian	1
+甘孜藏族自治州炉霍县	gan zi zang zu zi zhi zhou lu huo xian	1
+甘孜藏族自治州理塘县	gan zi zang zu zi zhi zhou li tang xian	1
+甘孜藏族自治州甘孜县	gan zi zang zu zi zhi zhou gan zi xian	1
+甘孜藏族自治州白玉县	gan zi zang zu zi zhi zhou bai yu xian	1
+甘孜藏族自治州石渠县	gan zi zang zu zi zhi zhou shi qu xian	1
+甘孜藏族自治州稻城县	gan zi zang zu zi zhi zhou dao cheng xian	1
+甘孜藏族自治州色达县	gan zi zang zu zi zhi zhou se da xian	1
+甘孜藏族自治州道孚县	gan zi zang zu zi zhi zhou dao fu xian	1
+甘孜藏族自治州雅江县	gan zi zang zu zi zhi zhou ya jiang xian	1
+甘河农场	gan he nong chang	1
+甘泉堡	gan quan bao	1
+甘泉寺	gan quan si	1
+甘肃嘉峪关市	gan su jia yu guan shi	1
+甘肃省临夏回族自治州	gan su sheng lin xia hui zu zi zhi zhou	1
+甘肃省甘南藏族自治州	gan su sheng gan nan zang zu zi zhi zhou	1
+甘肃金昌市	gan su jin chang shi	1
+甘贾姆县	gan jia mu xian	1
+生田站	sheng tian zhan	1
+田城社区	tian cheng she qu	1
+田寮区	tian liao qu	1
+田横岛省级旅游度假区	tian heng dao sheng ji lv you du jia qu	1
+田町站	tian ting zhan	1
+田边社区	tian bian she qu	1
+由公井县	you gong jing xian	1
+甲佐站	jia zuo zhan	1
+甲八站	jia ba zhan	1
+甲南站	jia nan zhan	1
+甲浦站	jia pu zhan	1
+甲贺站	jia he zhan	1
+甲路站	jia lu zhan	1
+电力分站	dian li fen zhan	1
+电影公园	dian ying gong yuan	1
+电视塔站	dian shi ta zhan	1
+町田站	ting tian zhan	1
+界牌站	jie pai zhan	1
+留云禅寺	liu yun chan si	1
+留萌站	liu meng zhan	1
+疗养院站	liao yang yuan zhan	1
+登仕堡	deng shi bao	1
+登比察县	deng bi cha xian	1
+登莱胡同	deng lai hu tong	1
+白云庄	bai yun zhuang	1
+白云路站	bai yun lu zhan	1
+白城市大安市	bai cheng shi da an shi	1
+白城市洮南市	bai cheng shi tao nan shi	1
+白城市通榆县	bai cheng shi tong yu xian	1
+白城市镇赉县	bai cheng shi zhen lai xian	1
+白城通榆县	bai cheng tong yu xian	1
+白城镇赉县	bai cheng zhen lai xian	1
+白塔堡	bai ta bao	1
+白塘公园	bai tang gong yuan	1
+白山市临江市	bai shan shi lin jiang shi	1
+白山市抚松县	bai shan shi fu song xian	1
+白山市长白朝鲜族自治县	bai shan shi zhang bai chao xian zu zi zhi xian	1
+白山市靖宇县	bai shan shi jing yu xian	1
+白山抚松县	bai shan fu song xian	1
+白山靖宇县	bai shan jing yu xian	1
+白川社区	bai chuan she qu	1
+白杨坪林业开发管理区	bai yang ping lin ye kai fa guan li qu	1
+白果寺	bai guo si	1
+白水坝	bai shui ba	1
+白河公园	bai he gong yuan	1
+白河堡	bai he bao	1
+白河站	bai he zhan	1
+白湖农场	bai hu nong chang	1
+白湖监狱生活社区	bai hu jian yu sheng huo she qu	1
+白玉寺	bai yu si	1
+白石站	bai shi zhan	1
+白竹园寺	bai zhu yuan si	1
+白胎寺	bai tai si	1
+白莲寺	bai lian si	1
+白雀寺	bai que si	1
+白音察干	bai yin cha gan	1
+白音特拉	bai yin te la	1
+白马寺站	bai ma si zhan	1
+白马庄	bai ma zhuang	1
+白鹿公园	bai lu gong yuan	1
+百丈寺	bai zhang si	1
+百合公园	bai he gong yuan	1
+百家湖站	bai jia hu zhan	1
+百鸟公园	bai niao gong yuan	1
+皇德寺	huang de si	1
+皋埠站	gao bu zhan	1
+皮山农场	pi shan nong chang	1
+皮条胡同	pi tiao hu tong	1
+皮特堡	pi te bao	1
+盈翠社区	ying cui she qu	1
+益田站	yi tian zhan	1
+益阳东站	yi yang dong zhan	1
+益阳站	yi yang zhan	1
+盐城北站	yan cheng bei zhan	1
+盐尻站	yan kao zhan	1
+盐渎公园	yan du gong yuan	1
+监理旁站	jian li pang zhan	1
+盖兹堡	gai zi bao	1
+盗跖庄	dao zhi zhuang	1
+盘谷寺	pan gu si	1
+盘锦北站	pan jin bei zhan	1
+盘龙寺	pan long si	1
+直沽站	zhi gu zhan	1
+直贡梯寺	zhi gong ti si	1
+相门站	xiang men zhan	1
+省电社区	sheng dian she qu	1
+省防疫站	sheng fang yi zhan	1
+眉山站	mei shan zhan	1
+真教寺	zhen jiao si	1
+知恩寺	zhi en si	1
+石刻公园	shi ke gong yuan	1
+石咀站	shi ju zhan	1
+石嘴山站	shi zui shan zhan	1
+石垟林场	shi yang lin chang	1
+石埠站	shi bu zhan	1
+石壁站	shi bi zhan	1
+石头河子	shi tou he zi	1
+石家庄晋州	shi jia zhuang jin zhou	1
+石山公园	shi shan gong yuan	1
+石山寺	shi shan si	1
+石岭站	shi ling zhan	1
+石峰堡	shi feng bao	1
+石板滩站	shi ban tan zhan	1
+石林寺	shi lin si	1
+石桥站	shi qiao zhan	1
+石洞寺	shi dong si	1
+石湖公园	shi hu gong yuan	1
+石湾公园	shi wan gong yuan	1
+石溪公园	shi xi gong yuan	1
+石滩站	shi tan zhan	1
+石灵社区	shi ling she qu	1
+石牌公园	shi pai gong yuan	1
+石田站	shi tian zhan	1
+石硖尾站	shi xia wei zhan	1
+石藏寺	shi cang si	1
+石角站	shi jiao zhan	1
+石门坎站	shi men kan zhan	1
+石门寺	shi men si	1
+石门岭站	shi men ling zhan	1
+石门站	shi men zhan	1
+石马公园	shi ma gong yuan	1
+石马寺	shi ma si	1
+石鼓寺	shi gu si	1
+石龙路站	shi long lu zhan	1
+矿中社区	kuang zhong she qu	1
+码头站	ma tou zhan	1
+砂川站	sha chuan zhan	1
+破山寺	po shan si	1
+碧塘公园	bi tang gong yuan	1
+碧山寺	bi shan si	1
+碧山社区	bi shan she qu	1
+碧岩寺	bi yan si	1
+碧桐书院	bi tong shu yuan	1
+碧水公园	bi shui gong yuan	1
+碧水寺	bi shui si	1
+碧津站	bi jin zhan	1
+碧湖公园	bi hu gong yuan	1
+磐石站	pan shi zhan	1
+磨丁站	mo ding zhan	1
+磨子桥站	mo zi qiao zhan	1
+磨碟沙站	mo die sha zhan	1
+社店社区	she dian she qu	1
+祁东站	qi dong zhan	1
+祁阳站	qi yang zhan	1
+祖越寺	zu yue si	1
+祝贡寺	zhu gong si	1
+神代站	shen dai zhan	1
+神前总站	shen qian zong zhan	1
+神护寺	shen hu si	1
+神木站	shen mu zhan	1
+神通寺	shen tong si	1
+祥溪林场	xiang xi lin chang	1
+祥符寺	xiang fu si	1
+禅古寺	chan gu si	1
+禅房寺	chan fang si	1
+禅智寺	chan zhi si	1
+禅源寺	chan yuan si	1
+福严寺	fu yan si	1
+福临堡	fu lin bao	1
+福佑寺	fu you si	1
+福兴寺	fu xing si	1
+福利屯站	fu li tun zhan	1
+福利院站	fu li yuan zhan	1
+福国寺	fu guo si	1
+福安站	fu an zhan	1
+福山公园	fu shan gong yuan	1
+福山寺	fu shan si	1
+福屿社区	fu yu she qu	1
+福州公园	fu zhou gong yuan	1
+福庆寺	fu qing si	1
+福德站	fu de zhan	1
+福慧寺	fu hui si	1
+福民公园	fu min gong yuan	1
+福济寺	fu ji si	1
+福海寺	fu hai si	1
+福祥寺	fu xiang si	1
+福缘寺	fu yuan si	1
+秀山公园	xiu shan gong yuan	1
+秀山站	xiu shan zhan	1
+秀峰寺	xiu feng si	1
+秀水河子	xiu shui he zi	1
+秋山萧寺	qiu shan xiao si	1
+科耶站	ke ye zhan	1
+科迦寺	ke jia si	1
+秘密寺	mi mi si	1
+秦克湖	qin ke hu	1
+秦唐府	qin tang fu	1
+秦家坡	qin jia po	1
+秦家屯	qin jia tun	1
+秦家岗	qin jia gang	1
+秦家庄	qin jia zhuang	1
+秦家湾	qin jia wan	1
+秦岭上	qin ling shang	1
+秦岭梁	qin ling liang	1
+秦岭社区	qin ling she qu	1
+秦岭站	qin ling zhan	1
+秦州	qin zhou	1
+秦巴	qin ba	1
+秦庄	qin zhuang	1
+秦村	qin cun	1
+秦楼	qin lou	1
+秦皇宫	qin huang gong	1
+秦镇	qin zhen	1
+程介村站	cheng jie cun zhan	1
+稽山公园	ji shan gong yuan	1
+穆列什	mu lie shi	1
+穆卡拉	mu ka la	1
+穆塔雷	mu ta lei	1
+穆斯堡	mu si bao	1
+穆杰罗	mu jie luo	1
+穆纳尔	mu na er	1
+穆罗姆	mu luo mu	1
+穆萨纳	mu sa na	1
+穿山公园	chuan shan gong yuan	1
+窑广社区	yao guang she qu	1
+窗东社区	chuang dong she qu	1
+窝疃社区	wo tuan she qu	1
+立川市	li chuan shi	1
+立石寺	li shi si	1
+立石站	li shi zhan	1
+站前站	zhan qian zhan	1
+站南社区	zhan nan she qu	1
+站坂町站	zhan ban ting zhan	1
+竞秀公园	jing xiu gong yuan	1
+章丘站	zhang qiu zhan	1
+章华寺	zhang hua si	1
+章村社区	zhang cun she qu	1
+童子寺	tong zi si	1
+竹之冢站	zhu zhi zhong zhan	1
+竹溪寺	zhu xi si	1
+竹田站	zhu tian zhan	1
+竹莲寺	zhu lian si	1
+笋岗站	sun gang zhan	1
+笔山公园	bi shan gong yuan	1
+笕桥站	jian qiao zhan	1
+笠间市	li jian shi	1
+符兹堡	fu zi bao	1
+符离集站	fu li ji zhan	1
+筇竹寺	qiong zhu si	1
+筒石站	tong shi zhan	1
+筲箕湾站	shao ji wan zhan	1
+管庄站	guan zhuang zhan	1
+篆塘公园	zhuan tang gong yuan	1
+簿仁寺	bu ren si	1
+米东	mi dong	1
+米德堡	mi de bao	1
+米汉堡	mi han bao	1
+类乌齐寺	lei wu qi si	1
+粉岭站	fen ling zhan	1
+糖房胡同	tang fang hu tong	1
+紫云寺	zi yun si	1
+紫凤公园	zi feng gong yuan	1
+紫竹寺	zi zhu si	1
+紫荆山站	zi jing shan zhan	1
+紫薇公园	zi wei gong yuan	1
+紫金寺	zi jin si	1
+紫金山站	zi jin shan zhan	1
+紫阳公园	zi yang gong yuan	1
+紫阳站	zi yang zhan	1
+綦江站	qi jiang zhan	1
+红专路站	hong zhuan lu zhan	1
+红云寺	hong yun si	1
+红光镇站	hong guang zhen zhan	1
+红华农场	hong hua nong chang	1
+红卫站	hong wei zhan	1
+红山堡	hong shan bao	1
+红岩寺	hong yan si	1
+红岸公园	hong an gong yuan	1
+红崖子沟	hong ya zi gou	1
+红旗站	hong qi zhan	1
+红果站	hong guo zhan	1
+红桥站	hong qiao zhan	1
+红牌楼站	hong pai lou zhan	1
+红联站	hong lian zhan	1
+红花寺	hong hua si	1
+红花尔基	hong hua er ji	1
+红门站	hong men zhan	1
+约克堡	yue ke bao	1
+约翰逊站	yue han xun zhan	1
+纳丹堡	na dan bao	1
+纺织公园	fang zhi gong yuan	1
+纽约公园	niu yue gong yuan	1
+线延冈站	xian yan gang zhan	1
+线西	xian xi	1
+练马站	lian ma zhan	1
+绍姆堡	shao mu bao	1
+经三路站	jing san lu zhan	1
+经五路站	jing wu lu zhan	1
+绒乡	rong xiang	1
+结古寺	jie gu si	1
+绣山公园	xiu shan gong yuan	1
+绥中北站	sui zhong bei zhan	1
+绫濑站	ling lai zhan	1
+维桑堡	wei sang bao	1
+维滕堡	wei teng bao	1
+绵阳站	mian yang zhan	1
+绿丘站	lv qiu zhan	1
+绿茵路站	lv yin lu zhan	1
+绿荫公园	lv yin gong yuan	1
+缙云寺	jin yun si	1
+罔极寺	wang ji si	1
+罕艾日克	han ai ri ke	1
+罗家塘	luo jia tang	1
+罗家墩	luo jia dun	1
+罗家屯	luo jia tun	1
+罗家房	luo jia fang	1
+罗家港	luo jia gang	1
+罗滕堡	luo teng bao	1
+罗腾堡	luo teng bao	1
+羊八井寺	yang ba jing si	1
+羊管胡同	yang guan hu tong	1
+美兰站	mei lan zhan	1
+翟镇	di zhen	1
+翠塔社区	cui ta she qu	1
+翠屏山站	cui ping shan zhan	1
+翠湖站	cui hu zhan	1
+翠溪社区	cui xi she qu	1
+老南站	lao nan zhan	1
+老收费站	lao shou fei zhan	1
+老祖寺	lao zu si	1
+老西站	lao xi zhan	1
+考亭书院	kao ting shu yuan	1
+聂耳墓	nie er mu	1
+聂荣	nie rong	1
+联乡	lian xiang	1
+聚龙站	ju long zhan	1
+肃宁北站	su ning bei zhan	1
+肖公庙	xiao gong miao	1
+肖家巷	xiao jia xiang	1
+肖村	xiao cun	1
+肖特兰	xiao te lan	1
+育新站	yu xin zhan	1
+育红社区	yu hong she qu	1
+胜丰社区	sheng feng she qu	1
+胜利桥站	sheng li qiao zhan	1
+胜利站	sheng li zhan	1
+胜哄站	sheng hong zhan	1
+胜山站	sheng shan zhan	1
+胜果寺	sheng guo si	1
+胜田站	sheng tian zhan	1
+胜龙寺	sheng long si	1
+胡家园站	hu jia yuan zhan	1
+胶州公园	jiao zhou gong yuan	1
+胶州站	jiao zhou zhan	1
+胶河农场	jiao he nong chang	1
+舍利寺	she li si	1
+舍姆站	she mu zhan	1
+舍巴农场	she ba nong chang	1
+舒伦堡	shu lun bao	1
+舜玉公园	shun yu gong yuan	1
+航津路站	hang jin lu zhan	1
+航空四站	hang kong si zhan	1
+航空路站	hang kong lu zhan	1
+舵落口站	duo luo kou zhan	1
+艮园社区	gen yuan she qu	1
+良景站	liang jing zhan	1
+色丁寺	se ding si	1
+色乡	se xiang	1
+色瓦龙寺	se wa long si	1
+色结寺	se jie si	1
+艳湖公园	yan hu gong yuan	1
+芙蓉路站	fu rong lu zhan	1
+芝士堡	zhi shi bao	1
+芝山公园	zhi shan gong yuan	1
+芦台农场	lu tai nong chang	1
+芦墅公园	lu shu gong yuan	1
+芦川站	lu chuan zhan	1
+芦恒路站	lu heng lu zhan	1
+芦花公园	lu hua gong yuan	1
+芬园	fen yuan	1
+芬威公园	fen wei gong yuan	1
+芬皇寺	fen huang si	1
+花冲公园	hua chong gong yuan	1
+花园寺	hua yuan si	1
+花园庄	hua yuan zhuang	1
+花园路站	hua yuan lu zhan	1
+花地湾站	hua di wan zhan	1
+花城公园	hua cheng gong yuan	1
+花墟公园	hua xu gong yuan	1
+花山公园	hua shan gong yuan	1
+花拉公园	hua la gong yuan	1
+花石站	hua shi zhan	1
+芳联堡	fang lian bao	1
+苏家坝	su jia ba	1
+苏家塘	su jia tang	1
+苏家院	su jia yuan	1
+苏布尔嘎	su bu er ga	1
+苑马寺	yuan ma si	1
+苜蓿园站	mu xu yuan zhan	1
+英艾日克	ying ai ri ke	1
+茂林寺	mao lin si	1
+范光胡同	fan guang hu tong	1
+范公祠	fan gong ci	1
+范增墓	fan zeng mu	1
+范家山	fan jia shan	1
+范家店	fan jia dian	1
+范家湾	fan jia wan	1
+范湖	fan hu	1
+范湖站	fan hu zhan	1
+范石湖	fan shi hu	1
+范蠡公园	fan li gong yuan	1
+范蠡墓	fan li mu	1
+范蠡湖	fan li hu	1
+范达湖	fan da hu	1
+范镇	fan zhen	1
+范阳郡	fan yang jun	1
+茄萣	qie ding	1
+茅崎站	mao qi zhan	1
+茅野站	mao ye zhan	1
+茶亭站	cha ting zhan	1
+茶客老站	cha ke lao zhan	1
+茶店子站	cha dian zi zhan	1
+茶林场	cha lin chang	1
+茶淀站	cha dian zhan	1
+茶马驿站	cha ma yi zhan	1
+荃湾站	quan wan zhan	1
+荃湾西站	quan wan xi zhan	1
+荆川公园	jing chuan gong yuan	1
+荆州荆州	jing zhou jing zhou	1
+草埔站	cao pu zhan	1
+草津站	cao jin zhan	1
+荒石公园	huang shi gong yuan	1
+荔景站	li jing zhan	1
+荔枝角站	li zhi jiao zhan	1
+荟福寺	hui fu si	1
+荣誉堡	rong yu bao	1
+药泉寺	yao quan si	1
+药草台寺	yao cao tai si	1
+荷林社区	he lin she qu	1
+荷马岭站	he ma ling zhan	1
+莘庄公园	xin zhuang gong yuan	1
+莫愁湖站	mo chou hu zhan	1
+莱班站	lai ban zhan	1
+莱西站	lai xi zhan	1
+莱阳站	lai yang zhan	1
+莲华寺	lian hua si	1
+莲台寺	lian tai si	1
+莲宗寺	lian zong si	1
+莲开净寺	lian kai jing si	1
+莲池公园	lian chi gong yuan	1
+莲溪寺	lian xi si	1
+莲花山站	lian hua shan zhan	1
+莲西社区	lian xi she qu	1
+莿桐	ci tong	1
+菅牟田站	jian mou tian zhan	1
+菏泽站	he ze zhan	1
+菱湖公园	ling hu gong yuan	1
+菲利普站	fei li pu zhan	1
+萍乡站	ping xiang zhan	1
+萝峰寺	luo feng si	1
+营北社区	ying bei she qu	1
+营盘站	ying pan zhan	1
+萧山站	xiao shan zhan	1
+萨茨堡	sa ci bao	1
+落合站	luo he zhan	1
+落石站	luo shi zhan	1
+董公寺	dong gong si	1
+董村社区	dong cun she qu	1
+葫芦岛站	hu lu dao zhan	1
+葵兴站	kui xing zhan	1
+葵芳站	kui fang zhan	1
+蒋家嘴	jiang jia zui	1
+蒋家坝	jiang jia ba	1
+蒋家坪	jiang jia ping	1
+蒋家庄	jiang jia zhuang	1
+蒋庄	jiang zhuang	1
+蒋村	jiang cun	1
+蒋村站	jiang cun zhan	1
+蒋湖	jiang hu	1
+蒙古营站	meng gu ying zhan	1
+蒲田站	pu tian zhan	1
+蓝兴堡	lan xing bao	1
+蓝村站	lan cun zhan	1
+蓝田公园	lan tian gong yuan	1
+蓝田站	lan tian zhan	1
+蓟县南站	ji xian nan zhan	1
+蓟县站	ji xian zhan	1
+蓟县西站	ji xian xi zhan	1
+蓟野站	ji ye zhan	1
+蓬莱站	peng lai zhan	1
+蔓趣公园	man qu gong yuan	1
+蔡厝	cai cuo	1
+蔡厝港	cai cuo gang	1
+蔡塘站	cai tang zhan	1
+蔡家关	cai jia guan	1
+蔡家坡站	cai jia po zhan	1
+蔡家堡	cai jia bao	1
+蔡家宅	cai jia zhai	1
+蔡家峪	cai jia yu	1
+蔡家桥	cai jia qiao	1
+蔡家湾	cai jia wan	1
+蔡家田	cai jia tian	1
+蔡意桥	cai yi qiao	1
+蔡村	cai cun	1
+蔡桥	cai qiao	1
+薛家岛站	xue jia dao zhan	1
+薛河	xue he	1
+薯田埔站	shu tian pu zhan	1
+藏传佛寺	cang chuan fo si	1
+藤丘站	teng qiu zhan	1
+藤井寺	teng jing si	1
+虎山公园	hu shan gong yuan	1
+虎山站	hu shan zhan	1
+虎泉站	hu quan zhan	1
+虎穴寺	hu xue si	1
+虎英公园	hu ying gong yuan	1
+虎跑寺	hu pao si	1
+虹山社区	hong shan she qu	1
+蜀山站	shu shan zhan	1
+螅镇	xi zhen	1
+蟠龙寺	pan long si	1
+蠡湖公园	li hu gong yuan	1
+行太仆寺	xing tai pu si	1
+街火车站	jie huo che zhan	1
+衡山公园	heng shan gong yuan	1
+衡山站	heng shan zhan	1
+衡水深州	heng shui shen zhou	1
+表背胡同	biao bei hu tong	1
+袁家山	yuan jia shan	1
+袁家沟	yuan jia gou	1
+装卸站	zhuang xie zhan	1
+裕华路站	yu hua lu zhan	1
+裘皮城	qiu pi cheng	1
+裴家营	pei jia ying	1
+褐石公园	he shi gong yuan	1
+褚家营	chu jia ying	1
+襄阳襄州	xiang yang xiang zhou	1
+西三胡同	xi san hu tong	1
+西中胡同	xi zhong hu tong	1
+西乡站	xi xiang zhan	1
+西云寺	xi yun si	1
+西五家子	xi wu jia zi	1
+西佛寺	xi fo si	1
+西六家子	xi liu jia zi	1
+西兴站	xi xing zhan	1
+西北站	xi bei zhan	1
+西区公园	xi qu gong yuan	1
+西华公园	xi hua gong yuan	1
+西南站	xi nan zhan	1
+西印田站	xi yin tian zhan	1
+西台社区	xi tai she qu	1
+西四站	xi si zhan	1
+西固公园	xi gu gong yuan	1
+西场站	xi chang zhan	1
+西天寺	xi tian si	1
+西安公园	xi an gong yuan	1
+西安堡	xi an bao	1
+西安市物价局	xi an shi wu jia ju	1
+西安桥站	xi an qiao zhan	1
+西客运站	xi ke yun zhan	1
+西山寺	xi shan si	1
+西岗公园	xi gang gong yuan	1
+西岩寺	xi yan si	1
+西峰寺	xi feng si	1
+西方寺	xi fang si	1
+西明寺	xi ming si	1
+西村站	xi cun zhan	1
+西林公园	xi lin gong yuan	1
+西林场	xi lin chang	1
+西柳公园	xi liu gong yuan	1
+西河公园	xi he gong yuan	1
+西河站	xi he zhan	1
+西沽公园	xi gu gong yuan	1
+西洋站	xi yang zhan	1
+西添田站	xi tian tian zhan	1
+西清公园	xi qing gong yuan	1
+西湾河站	xi wan he zhan	1
+西溪公园	xi xi gong yuan	1
+西环路站	xi huan lu zhan	1
+西电社区	xi dian she qu	1
+西站路站	xi zhan lu zhan	1
+西芳寺	xi fang si	1
+西行寺	xi xing si	1
+西里站	xi li zhan	1
+西铁站	xi tie zhan	1
+西门口站	xi men kou zhan	1
+西黄寺	xi huang si	1
+观东站	guan dong zhan	1
+观塘站	guan tang zhan	1
+观宗寺	guan zong si	1
+观海寺	guan hai si	1
+观马胡同	guan ma hu tong	1
+觉囊寺	jue nang si	1
+觉山寺	jue shan si	1
+觉林寺	jue lin si	1
+觉禅寺	jue chan si	1
+角美站	jiao mei zhan	1
+解放桥站	jie fang qiao zhan	1
+议会站	yi hui zhan	1
+许家台	xu jia tai	1
+许家坝	xu jia ba	1
+许家崖	xu jia ya	1
+许家桥	xu jia qiao	1
+许家洞	xu jia dong	1
+许家洼	xu jia wa	1
+许家窑	xu jia yao	1
+许州	xu zhou	1
+许庄	xu zhuang	1
+许昌站	xu chang zhan	1
+许村	xu cun	1
+证果寺	zheng guo si	1
+诚苑社区	cheng yuan she qu	1
+诸暨站	zhu ji zhan	1
+调景岭站	diao jing ling zhan	1
+谛音寺	di yin si	1
+谢东山	xie dong shan	1
+谢利堡	xie li bao	1
+谢家坡	xie jia po	1
+谢岗	xie gang	1
+谢斐道	xie fei dao	1
+谢灵顿	xie ling dun	1
+谢珀顿	xie po dun	1
+谢瓦莱	xie wa lai	1
+谢眺楼	xie tiao lou	1
+谢里敦	xie li dun	1
+谷山站	gu shan zhan	1
+豆蔻寺	dou kou si	1
+象山书院	xiang shan shu yuan	1
+象湖公园	xiang hu gong yuan	1
+豪仕堡	hao shi bao	1
+豪德寺	hao de si	1
+贝恩堡	bei en bao	1
+贝斯堡	bei si bao	1
+贡嘎寺	gong ga si	1
+贡巴孜寺	gong ba zi si	1
+贡巴寺	gong ba si	1
+货站街站	huo zhan jie zhan	1
+贵州省黔东南苗族侗族自治州	gui zhou sheng qian dong nan miao zu dong zu zi zhi zhou	1
+贵州省黔南布依族苗族自治州	gui zhou sheng qian nan bu yi zu miao zu zi zhi zhou	1
+贵州省黔西南布依族苗族自治州	gui zhou sheng qian xi nan bu yi zu miao zu zi zhi zhou	1
+贵溪站	gui xi zhan	1
+贺丞社区	he cheng she qu	1
+贺根堡	he gen bao	1
+贺野站	he ye zhan	1
+贾家社区	jia jia she qu	1
+资国寺	zi guo si	1
+资圣寺	zi sheng si	1
+资圣禅寺	zi sheng chan si	1
+资寿寺	zi shou si	1
+资福寺	zi fu si	1
+资阳站	zi yang zhan	1
+赤井站	chi jing zhan	1
+赤冢站	chi zhong zhan	1
+赤壁站	chi bi zhan	1
+赤岗塔站	chi gang ta zhan	1
+赤岗站	chi gang zhan	1
+赤峰市巴林右旗	chi feng shi ba lin you qi	1
+赤峰市敖汉旗	chi feng shi ao han qi	1
+赤峰市阿鲁科尔沁旗	chi feng shi a lu ke er qin qi	1
+赤峰站	chi feng zhan	1
+赤水站	chi shui zhan	1
+赤石站	chi shi zhan	1
+赵佗公园	zhao tuo gong yuan	1
+赵家台	zhao jia tai	1
+赵家墩	zhao jia dun	1
+赵家屯	zhao jia tun	1
+赵家山	zhao jia shan	1
+赵家岗	zhao jia gang	1
+赵家店	zhao jia dian	1
+赵家庙	zhao jia miao	1
+赵家渡	zhao jia du	1
+赵家溪	zhao jia xi	1
+赵家窑	zhao jia yao	1
+赵家院	zhao jia yuan	1
+赵村	zhao cun	1
+赵杲观	zhao gao guan	1
+赵王城	zhao wang cheng	1
+赵王陵	zhao wang ling	1
+赵苑公园	zhao yuan gong yuan	1
+赵辛庄	zhao xin zhuang	1
+超化寺	chao hua si	1
+超峰寺	chao feng si	1
+超戒寺	chao jie si	1
+路停靠站	lu ting kao zhan	1
+路总站	lu zong zhan	1
+路终点站	lu zhong dian zhan	1
+路边公园	lu bian gong yuan	1
+车检站	che jian zhan	1
+车陂站	che bei zhan	1
+轻纺城站	qing fang cheng zhan	1
+输气站	shu qi zhan	1
+输油末站	shu you mo zhan	1
+辣腿堡	la tui bao	1
+辽宁路站	liao ning lu zhan	1
+达扎寺	da zha si	1
+达摩寺	da mo si	1
+达旺寺	da wang si	1
+达普寺	da pu si	1
+达来呼布	da lai hu bu	1
+达磨寺	da mo si	1
+达达木图	da da mu tu	1
+达隆寺	da long si	1
+迁安站	qian an zhan	1
+迎宾馆站	ying bin guan zhan	1
+运城站	yun cheng zhan	1
+近江站	jin jiang zhan	1
+还有四站	hai you si zhan	1
+迪维尔站	di wei er zhan	1
+通惠门站	tong hui men zhan	1
+通教寺	tong jiao si	1
+通辽东站	tong liao dong zhan	1
+通辽市库伦旗	tong liao shi ku lun qi	1
+通辽市扎鲁特旗	tong liao shi zha lu te qi	1
+通辽市科尔沁左翼中旗	tong liao shi ke er qin zuo yi zhong qi	1
+通辽市科尔沁左翼后旗	tong liao shi ke er qin zuo yi hou qi	1
+通辽科左中旗	tong liao ke zuo zhong qi	1
+通辽科左后旗	tong liao ke zuo hou qi	1
+遐福寺	xia fu si	1
+道北社区	dao bei she qu	1
+道口站	dao kou zhan	1
+道场寺	dao chang si	1
+道林寺	dao lin si	1
+道湾胡同	dao wan hu tong	1
+道源寺	dao yuan si	1
+道镇	dao zhen	1
+遮放农场	zhe fang nong chang	1
+遵义播州	zun yi bo zhou	1
+邓善沽站	deng shan gu zhan	1
+邓州站	deng zhou zhan	1
+邢台东站	xing tai dong zhan	1
+邢台站	xing tai zhan	1
+邮局站	you ju zhan	1
+邮政局站	you zheng ju zhan	1
+邳州东站	pi zhou dong zhan	1
+邳州站	pi zhou zhan	1
+邵州	shao zhou	1
+邵稼楼	shao jia lou	1
+邵阳北站	shao yang bei zhan	1
+邵陵	shao ling	1
+邹城站	zou cheng zhan	1
+邹容墓	zou rong mu	1
+邻里公园	lin li gong yuan	1
+郁林	yu lin	1
+郁林州	yu lin zhou	1
+郁江道	yu jiang dao	1
+郁陵郡	yu ling jun	1
+郑和公园	zheng he gong yuan	1
+郑家坞	zheng jia wu	1
+郑家埭	zheng jia dai	1
+郑家屯站	zheng jia tun zhan	1
+郑家沟	zheng jia gou	1
+郑屯	zheng tun	1
+郑州仓	zheng zhou cang	1
+郑汴路站	zheng bian lu zhan	1
+郝家社区	hao jia she qu	1
+郫县站	pi xian zhan	1
+郫都	pi du	1
+郭家坝	guo jia ba	1
+郭家庙	guo jia miao	1
+郭家桥	guo jia qiao	1
+郭村	guo cun	1
+郭镇	guo zhen	1
+郴州站	chen zhou zhan	1
+都会公园	dou hui gong yuan	1
+都市公园	du shi gong yuan	1
+都江堰站	du jiang yan zhan	1
+鄂尔多斯市乌审旗	e er duo si shi wu shen qi	1
+鄂尔多斯市伊金霍洛旗	e er duo si shi yi jin huo luo qi	1
+鄂尔多斯市准格尔旗	e er duo si shi zhun ge er qi	1
+鄂尔多斯市杭锦旗	e er duo si shi hang jin qi	1
+鄂尔多斯市达拉特旗	e er duo si shi da la te qi	1
+鄂尔多斯市鄂托克前旗	e er duo si shi e tuo ke qian qi	1
+鄂尔多斯市鄂托克旗	e er duo si shi e tuo ke qi	1
+鄂尔多斯鄂托克前旗	e er duo si e tuo ke qian qi	1
+鄂尔多斯鄂托克旗	e er duo si e tuo ke qi	1
+配气站	pei qi zhan	1
+酒吧公园	jiu ba gong yuan	1
+酒泉瓜州	jiu quan gua zhou	1
+酒泉肃州	jiu quan su zhou	1
+醉观公园	zui guan gong yuan	1
+醴陵站	li ling zhan	1
+采石站	cai shi zhan	1
+采血站	cai xie zhan	1
+释迦寺	shi jia si	1
+重庆公园	chong qing gong yuan	1
+野里社区	ye li she qu	1
+金五台子	jin wu tai zi	1
+金仕堡	jin shi bao	1
+金仙寺	jin xian si	1
+金兰寺	jin lan si	1
+金兹堡	jin zi bao	1
+金凤寺	jin feng si	1
+金刚峰寺	jin gang feng si	1
+金华寺	jin hua si	1
+金华西站	jin hua xi zhan	1
+金厂沟梁	jin chang gou liang	1
+金园社区	jin yuan she qu	1
+金城公园	jin cheng gong yuan	1
+金城堡	jin cheng bao	1
+金城江站	jin cheng jiang zhan	1
+金城站	jin cheng zhan	1
+金堂站	jin tang zhan	1
+金塔寺	jin ta si	1
+金山北站	jin shan bei zhan	1
+金山庄	jin shan zhuang	1
+金峰寺	jin feng si	1
+金州站	jin zhou zhan	1
+金平路站	jin ping lu zhan	1
+金昌站	jin chang zhan	1
+金枫路站	jin feng lu zhan	1
+金殿公园	jin dian gong yuan	1
+金水路站	jin shui lu zhan	1
+金沙公园	jin sha gong yuan	1
+金沙寺	jin sha si	1
+金沙滩站	jin sha tan zhan	1
+金沟站	jin gou zhan	1
+金河寺	jin he si	1
+金河路站	jin he lu zhan	1
+金泉寺	jin quan si	1
+金泽站	jin ze zhan	1
+金洞寺	jin dong si	1
+金洲站	jin zhou zhan	1
+金灯寺	jin deng si	1
+金狮湖站	jin shi hu zhan	1
+金田站	jin tian zhan	1
+金町站	jin ting zhan	1
+金石滩站	jin shi tan zhan	1
+金砂公园	jin sha gong yuan	1
+金碧公园	jin bi gong yuan	1
+金花站	jin hua zhan	1
+金茨堡	jin ci bao	1
+金莲寺	jin lian si	1
+金街社区	jin jie she qu	1
+金诺站	jin nuo zhan	1
+金象社区	jin xiang she qu	1
+金轮寺	jin lun si	1
+金野站	jin ye zhan	1
+金钟寺	jin zhong si	1
+金钟站	jin zhong zhan	1
+金钢公园	jin gang gong yuan	1
+金阳客站	jin yang ke zhan	1
+金顶寺	jin ding si	1
+金马寺	jin ma si	1
+金马路站	jin ma lu zhan	1
+釜山站	fu shan zhan	1
+釜石站	fu shi zhan	1
+鉴山寺	jian shan si	1
+钟南街站	zhong nan jie zhan	1
+钟大湖	zhong da hu	1
+钟家村站	zhong jia cun zhan	1
+钟山	zhong shan	1
+钟山台	zhong shan tai	1
+钟村	zhong cun	1
+钱塘江站	qian tang jiang zhan	1
+钻石山站	zuan shi shan zhan	1
+钻石站	zuan shi zhan	1
+铁塔寺	tie ta si	1
+铁岭银州	tie ling yin zhou	1
+铁干里克	tie gan li ke	1
+铁炉寺	tie lu si	1
+铁热克提	tie re ke ti	1
+铁瓦寺	tie wa si	1
+铁矿站	tie kuang zhan	1
+铁路北站	tie lu bei zhan	1
+铁铺岭站	tie pu ling zhan	1
+铜光胡同	tong guang hu tong	1
+铜川站	tong chuan zhan	1
+铜川耀州	tong chuan yao zhou	1
+铜锣湾站	tong luo wan zhan	1
+银冈书院	yin gang shu yuan	1
+银北社区	yin bei she qu	1
+银华社区	yin hua she qu	1
+银城社区	yin cheng she qu	1
+银座站	yin zuo zhan	1
+银湖公园	yin hu gong yuan	1
+银都路站	yin dou lu zhan	1
+锡林郭勒盟东乌珠穆沁旗	xi lin guo le meng dong wu zhu mu qin qi	1
+锡林郭勒盟太仆寺旗	xi lin guo le meng tai pu si qi	1
+锡林郭勒盟正蓝旗	xi lin guo le meng zheng lan qi	1
+锡林郭勒盟正镶白旗	xi lin guo le meng zheng xiang bai qi	1
+锡林郭勒盟苏尼特右旗	xi lin guo le meng su ni te you qi	1
+锡林郭勒盟苏尼特左旗	xi lin guo le meng su ni te zuo qi	1
+锡林郭勒盟西乌珠穆沁旗	xi lin guo le meng xi wu zhu mu qin qi	1
+锡林郭勒盟镶黄旗	xi lin guo le meng xiang huang qi	1
+锡林郭勒盟阿巴嘎旗	xi lin guo le meng a ba ga qi	1
+锦上路站	jin shang lu zhan	1
+锦屏公园	jin ping gong yuan	1
+镇农机站	zhen nong ji zhan	1
+镇农科站	zhen nong ke zhan	1
+镇南站	zhen nan zhan	1
+镇口社区	zhen kou she qu	1
+镇林业站	zhen lin ye zhan	1
+镇沅	zhen yuan	1
+镇海路站	zhen hai lu zhan	1
+镇火车站	zhen huo che zhan	1
+镇远站	zhen yuan zhan	1
+镜湖公园	jing hu gong yuan	1
+长丰	chang feng	1
+长丰公园	chang feng gong yuan	1
+长丰站	chang feng zhan	1
+长乐公园	chang le gong yuan	1
+长乐寺	chang le si	1
+长兴站	chang xing zhan	1
+长咀社区	chang ju she qu	1
+长安寺	chang an si	1
+长安站	chang an zhan	1
+长客总站	chang ke zong zhan	1
+长客西站	chang ke xi zhan	1
+长寿寺	chang shou si	1
+长岛公园	chang dao gong yuan	1
+长干寺	chang gan si	1
+长庆寺	chang qing si	1
+长延堡	chang yan bao	1
+长春北站	chang chun bei zhan	1
+长江站	chang jiang zhan	1
+长沙北站	chang sha bei zhan	1
+长沙湾站	chang sha wan zhan	1
+长河公园	chang he gong yuan	1
+长河站	chang he zhan	1
+长治北站	chang zhi bei zhan	1
+长治潞州	chang zhi lu zhou	1
+长治站	chang zhi zhan	1
+长泾社区	chang jing she qu	1
+长湴公园	chang ban gong yuan	1
+长濑站	chang lai zhan	1
+长田站	chang tian zhan	1
+长福路站	chang fu lu zhan	1
+长缨社区	chang ying she qu	1
+长谷寺	chang gu si	1
+长辛店站	chang xin dian zhan	1
+长阳	chang yang	1
+闫家岗	yan jia gang	1
+闵行公园	min hang gong yuan	1
+闵行站	min hang zhan	1
+闽清站	min qing zhan	1
+阁院寺	ge yuan si	1
+阎村	yan cun	1
+阎王庙	yan wang miao	1
+阎良	yan liang	1
+阔什塔格	kuo shi ta ge	1
+阔斯特克	kuo si te ke	1
+阜阳颍州	fu yang ying zhou	1
+阮巷	ruan xiang	1
+防城港站	fang cheng gang zhan	1
+阳平关站	yang ping guan zhan	1
+阳新站	yang xin zhan	1
+阳泉站	yang quan zhan	1
+阿依库勒	a yi ku le	1
+阿弥岭站	a mi ling zhan	1
+阿拉善盟阿拉善右旗	a la shan meng a la shan you qi	1
+阿拉善盟阿拉善左旗	a la shan meng a la shan zuo qi	1
+阿拉善盟额济纳旗	a la shan meng e ji na qi	1
+阿艾石窟	a ai shi ku	1
+阿难陀寺	a nan tuo si	1
+陆公祠	lu gong ci	1
+陆家屯	lu jia tun	1
+陆家山	lu jia shan	1
+陆家浜站	lu jia bang zhan	1
+陆慕	lu mu	1
+陆水湖	lu shui hu	1
+陆缘海	lu yuan hai	1
+陆连岛	lu lian dao	1
+陆间海	lu jian hai	1
+陇安社区	long an she qu	1
+陇海路站	long hai lu zhan	1
+陈县	chen xian	1
+陈塘	chen tang	1
+陈宅	chen zhai	1
+陈家冲	chen jia chong	1
+陈家口	chen jia kou	1
+陈家嘴	chen jia zui	1
+陈家坡	chen jia po	1
+陈家堡	chen jia bao	1
+陈家寨	chen jia zhai	1
+陈家岗	chen jia gang	1
+陈家峪	chen jia yu	1
+陈家店	chen jia dian	1
+陈家渠	chen jia qu	1
+陈家祠站	chen jia ci zhan	1
+陈家营	chen jia ying	1
+陈家铺	chen jia pu	1
+陈家阁	chen jia ge	1
+陈家院	chen jia yuan	1
+陈村北	chen cun bei	1
+陈湖	chen hu	1
+陈第公园	chen di gong yuan	1
+陶家寨	tao jia zhai	1
+陶家渡	tao jia du	1
+陶岭社区	tao ling she qu	1
+隆德寺	long de si	1
+隆昌寺	long chang si	1
+隆礼胡同	long li hu tong	1
+隐居寺	yin ju si	1
+难波公园	nan bo gong yuan	1
+雀离大寺	que li da si	1
+雁塔寺	yan ta si	1
+雁峰公园	yan feng gong yuan	1
+雁峰寺	yan feng si	1
+雁滩公园	yan tan gong yuan	1
+雁鸣湖站	yan ming hu zhan	1
+集宁南站	ji ning nan zhan	1
+集安站	ji an zhan	1
+集福寺	ji fu si	1
+集美站	ji mei zhan	1
+集贤公园	ji xian gong yuan	1
+集贤社区	ji xian she qu	1
+雨阳公园	yu yang gong yuan	1
+雪峰公园	xue feng gong yuan	1
+雷丁站	lei ding zhan	1
+雷家坡	lei jia po	1
+雷家庄	lei jia zhuang	1
+雷岗公园	lei gang gong yuan	1
+雷炎公园	lei yan gong yuan	1
+霍伊姆	huo yi mu	1
+霍伯肯	huo bo ken	1
+霍克森	huo ke sen	1
+霍博肯	huo bo ken	1
+霍城	huo cheng	1
+霍塔岩	huo ta yan	1
+霍塔湖	huo ta hu	1
+霍夫堡	huo fu bao	1
+霍夫宫	huo fu gong	1
+霍夫湖	huo fu hu	1
+霍姆堡	huo mu bao	1
+霍姆岛	huo mu dao	1
+霍姆湾	huo mu wan	1
+霍尔湖	huo er hu	1
+霍尔门	huo er men	1
+霍山	huo shan	1
+霍布罗	huo bu luo	1
+霍恩湖	huo en hu	1
+霍拉姆	huo la mu	1
+霍拉山	huo la shan	1
+霍村	huo cun	1
+霍童	huo tong	1
+霍茹夫	huo ru fu	1
+霍贾利	huo jia li	1
+霍达兰	huo da lan	1
+霍邱	huo qiu	1
+霞园社区	xia yuan she qu	1
+霞山公园	xia shan gong yuan	1
+霸州站	ba zhou zhan	1
+青东农场	qing dong nong chang	1
+青云站	qing yun zhan	1
+青云谱站	qing yun pu zhan	1
+青城公园	qing cheng gong yuan	1
+青城山站	qing cheng shan zhan	1
+青埔站	qing pu zhan	1
+青山站	qing shan zhan	1
+青岛市工商局	qing dao shi gong shang ju	1
+青岛市文物局	qing dao shi wen wu ju	1
+青川站	qing chuan zhan	1
+青州市站	qing zhou shi zhan	1
+青春驿站	qing chun yi zhan	1
+青林寺	qing lin si	1
+青格达湖	qing ge da hu	1
+青洋路站	qing yang lu zhan	1
+青海省果洛藏族自治州	qing hai sheng guo luo zang zu zi zhi zhou	1
+青海省海北藏族自治州	qing hai sheng hai bei zang zu zi zhi zhou	1
+青海省海南藏族自治州	qing hai sheng hai nan zang zu zi zhi zhou	1
+青海省海西自治州	qing hai sheng hai xi zi zhi zhou	1
+青海省玉树藏族自治州	qing hai sheng yu shu zang zu zi zhi zhou	1
+青海省黄南藏族自治州	qing hai sheng huang nan zang zu zi zhi zhou	1
+青田站	qing tian zhan	1
+青白江站	qing bai jiang zhan	1
+青砥站	qing di zhan	1
+青莎公园	qing sha gong yuan	1
+青衣公园	qing yi gong yuan	1
+青衣站	qing yi zhan	1
+青龙山站	qing long shan zhan	1
+青龙站	qing long zhan	1
+靖宇公园	jing yu gong yuan	1
+靖江站	jing jiang zhan	1
+靖江路站	jing jiang lu zhan	1
+靖远寺	jing yuan si	1
+静海站	jing hai zhan	1
+鞍马寺	an ma si	1
+韩中阁	han zhong ge	1
+韩国国	han guo guo	1
+韩城	han cheng	1
+韩家堡	han jia bao	1
+韩家岭	han jia ling	1
+韩家岭站	han jia ling zhan	1
+韩家巷	han jia xiang	1
+韩家沟	han jia gou	1
+韩家社区	han jia she qu	1
+韩帝园	han di yuan	1
+韩庄子	han zhuang zi	1
+韩村	han cun	1
+韩罗苑	han luo yuan	1
+韩都	han dou	1
+韩镇	han zhen	1
+韬光寺	tao guang si	1
+音乐寺	yin yue si	1
+音乐驿站	yin yue yi zhan	1
+韶山站	shao shan zhan	1
+顶埔站	ding pu zhan	1
+项王公园	xiang wang gong yuan	1
+顺海林场	shun hai lin chang	1
+须崎站	xu qi zhan	1
+顾乡公园	gu xiang gong yuan	1
+顾家岛	gu jia dao	1
+顾家店	gu jia dian	1
+颛桥站	zhuan qiao zhan	1
+风情驿站	feng qing yi zhan	1
+风湖公园	feng hu gong yuan	1
+飞英公园	fei ying gong yuan	1
+首义公园	shou yi gong yuan	1
+香光莲寺	xiang guang lian si	1
+香坊公园	xiang fang gong yuan	1
+香坊农场	xiang fang nong chang	1
+香坊站	xiang fang zhan	1
+香山顶寺	xiang shan ding si	1
+香岩寺	xiang yan si	1
+香日德寺	xiang ri de si	1
+香泉寺	xiang quan si	1
+香港公园	xiang gang gong yuan	1
+香溪社区	xiang xi she qu	1
+香炉礁站	xiang lu jiao zhan	1
+香界寺	xiang jie si	1
+香荣社区	xiang rong she qu	1
+香通寺	xiang tong si	1
+马丁角	ma ding jiao	1
+马乡	ma xiang	1
+马伦哥	ma lun ge	1
+马伦戈	ma lun ge	1
+马公湖	ma gong hu	1
+马兴庄	ma xing zhuang	1
+马利兰	ma li lan	1
+马努斯	ma nu si	1
+马卡萨	ma ka sa	1
+马口	ma kou	1
+马口湖	ma kou hu	1
+马号社区	ma hao she qu	1
+马嘶岩	ma si yan	1
+马垄社区	ma long she qu	1
+马城	ma cheng	1
+马头水	ma tou shui	1
+马头站	ma tou zhan	1
+马宁水	ma ning shui	1
+马家口	ma jia kou	1
+马家台	ma jia tai	1
+马家园	ma jia yuan	1
+马家坪	ma jia ping	1
+马家堰	ma jia yan	1
+马家屯	ma jia tun	1
+马家岭	ma jia ling	1
+马家洲	ma jia zhou	1
+马家浜	ma jia bang	1
+马家渡	ma jia du	1
+马家港	ma jia gang	1
+马家湖	ma jia hu	1
+马家溪	ma jia xi	1
+马家滩	ma jia tan	1
+马家院	ma jia yuan	1
+马尼卡	ma ni ka	1
+马尼山	ma ni shan	1
+马尼托	ma ni tuo	1
+马山庄	ma shan zhuang	1
+马州	ma zhou	1
+马庄桥	ma zhuang qiao	1
+马当	ma dang	1
+马料水	ma liao shui	1
+马村	ma cun	1
+马林湖	ma lin hu	1
+马林迪	ma lin di	1
+马栏	ma lan	1
+马江	ma jiang	1
+马沙巴	ma sha ba	1
+马河	ma he	1
+马游塘	ma you tang	1
+马湖	ma hu	1
+马湾	ma wan	1
+马石庄	ma shi zhuang	1
+马耶讷	ma ye ne	1
+马肯湖	ma ken hu	1
+马芝堡	ma zhi bao	1
+马莲台	ma lian tai	1
+马萨瓦	ma sa wa	1
+马赛港	ma sai gang	1
+马车驿站	ma che yi zhan	1
+马连庄	ma lian zhuang	1
+马都拉	ma dou la	1
+马里博	ma li bo	1
+马镇	ma zhen	1
+马镇坝	ma zhen ba	1
+马陵	ma ling	1
+马鞍石	ma an shi	1
+马鸣庙	ma ming miao	1
+驴市胡同	lv shi hu tong	1
+验潮站	yan chao zhan	1
+骨窟寺	gu ku si	1
+高丽寺	gao li si	1
+高井站	gao jing zhan	1
+高升桥站	gao sheng qiao zhan	1
+高原町	gao yuan ting	1
+高台站	gao tai zhan	1
+高叶塘	gao ye tang	1
+高圆寺	gao yuan si	1
+高坪社区	gao ping she qu	1
+高城町	gao cheng ting	1
+高增站	gao zeng zhan	1
+高威公园	gao wei gong yuan	1
+高安站	gao an zhan	1
+高密站	gao mi zhan	1
+高山站	gao shan zhan	1
+高峰寺	gao feng si	1
+高峰站	gao feng zhan	1
+高敞郡	gao chang jun	1
+高新区站	gao xin qu zhan	1
+高新站	gao xin zhan	1
+高明寺	gao ming si	1
+高月台	gao yue tai	1
+高村站	gao cun zhan	1
+高桥站	gao qiao zhan	1
+高濑川	gao lai chuan	1
+高濑站	gao lai zhan	1
+高田站	gao tian zhan	1
+高碑店站	gao bei dian zhan	1
+高良涧	gao liang jian	1
+高藏寺	gao cang si	1
+高远町	gao yuan ting	1
+高野町	gao ye ting	1
+魁奇路站	kui qi lu zhan	1
+魏博	wei bo	1
+魏孝庄	wei xiao zhuang	1
+魏家坝	wei jia ba	1
+魏州	wei zhou	1
+魏村	wei cun	1
+魏杖子	wei zhang zi	1
+魏桥	wei qiao	1
+魏森堡	wei sen bao	1
+魏王堤	wei wang di	1
+魏郡	wei jun	1
+鱼峰公园	yu feng gong yuan	1
+鱼川站	yu chuan zhan	1
+鱼津站	yu jin zhan	1
+鲁化寺	lu hua si	1
+鲁家山	lu jia shan	1
+鲁家峪	lu jia yu	1
+鲁家沟	lu jia gou	1
+鲁文庄	lu wen zhuang	1
+鲁普岩寺	lu pu yan si	1
+鳌山湾站	ao shan wan zhan	1
+鸟栖站	niao qi zhan	1
+鸡街站	ji jie zhan	1
+鸭川站	ya chuan zhan	1
+鸭得堡	ya de bao	1
+鸭德堡	ya de bao	1
+鸿山寺	hong shan si	1
+鹅山公园	e shan gong yuan	1
+鹅掌坦站	e zhang tan zhan	1
+鹤山公园	he shan gong yuan	1
+鹤山站	he shan zhan	1
+鹤林寺	he lin si	1
+鹤见市	he jian shi	1
+鹫峰寺	jiu feng si	1
+鹭江站	lu jiang zhan	1
+鹰岭公园	ying ling gong yuan	1
+鹰潭公园	ying tan gong yuan	1
+鹳山公园	guan shan gong yuan	1
+鹿山公园	lu shan gong yuan	1
+鹿草	lu cao	1
+鹿龄寺	lu ling si	1
+麒麟寺	qi lin si	1
+麒麟站	qi lin zhan	1
+麓谷公园	lu gu gong yuan	1
+麦秀林场	mai xiu lin chang	1
+麻城站	ma cheng zhan	1
+麻植冢站	ma zhi zhong zhan	1
+麻田站	ma tian zhan	1
+黄冈黄州	huang gang huang zhou	1
+黄冕林场	huang mian lin chang	1
+黄台	huang tai	1
+黄台站	huang tai zhan	1
+黄土坡站	huang tu po zhan	1
+黄土站	huang tu zhan	1
+黄坑	huang keng	1
+黄埔公园	huang pu gong yuan	1
+黄壁庄	huang bi zhuang	1
+黄大仙站	huang da xian zhan	1
+黄家湖站	huang jia hu zhan	1
+黄山徽州	huang shan hui zhou	1
+黄岗寺	huang gang si	1
+黄州站	huang zhou zhan	1
+黄巢堡	huang chao bao	1
+黄新庄	huang xin zhuang	1
+黄桶站	huang tong zhan	1
+黄梅站	huang mei zhan	1
+黄泥堡	huang ni bao	1
+黄浦公园	huang pu gong yuan	1
+黄浦路站	huang pu lu zhan	1
+黄港	huang gang	1
+黄牛庄	huang niu zhuang	1
+黄田农场	huang tian nong chang	1
+黄田站	huang tian zhan	1
+黄营	huang ying	1
+黄藏寺	huang cang si	1
+黄集站	huang ji zhan	1
+黄鹤楼站	huang he lou zhan	1
+黎刹公园	li cha gong yuan	1
+黎安公园	li an gong yuan	1
+黎阳社区	li yang she qu	1
+黑井站	hei jing zhan	1
+黑山寺	hei shan si	1
+黑崎站	hei qi zhan	1
+黑川站	hei chuan zhan	1
+黑沙公园	hei sha gong yuan	1
+黑石站	hei shi zhan	1
+黑石铺站	hei shi pu zhan	1
+黔明寺	qian ming si	1
+默伦站	mo lun zhan	1
+鼎山公园	ding shan gong yuan	1
+鼓山寺	gu shan si	1
+齐云塔	qi yun ta	1
+齐化门	qi hua men	1
+齐北线	qi bei xian	1
+齐安郡	qi an jun	1
+齐家屯	qi jia tun	1
+齐州	qi zhou	1
+齐河	qi he	1
+齐海营	qi hai ying	1
+齐王寨	qi wang zhai	1
+齐都	qi dou	1
+齐鲁台	qi lu tai	1
+龙云寺	long yun si	1
+龙井站	long jing zhan	1
+龙光寺	long guang si	1
+龙凤寺	long feng si	1
+龙北站	long bei zhan	1
+龙南社区	long nan she qu	1
+龙嘉站	long jia zhan	1
+龙塘站	long tang zhan	1
+龙头站	long tou zhan	1
+龙宫寺	long gong si	1
+龙家堡	long jia bao	1
+龙家营站	long jia ying zhan	1
+龙山站	long shan zhan	1
+龙岗公园	long gang gong yuan	1
+龙岗站	long gang zhan	1
+龙帛寺	long bo si	1
+龙庄讲寺	long zhuang jiang si	1
+龙康社区	long kang she qu	1
+龙恩寺	long en si	1
+龙江站	long jiang zhan	1
+龙泉站	long quan zhan	1
+龙泉驿站	long quan yi zhan	1
+龙海站	long hai zhan	1
+龙游站	long you zhan	1
+龙潭寺站	long tan si zhan	1
+龙潭站	long tan zhan	1
+龙爪社区	long zhao she qu	1
+龙珠寺	long zhu si	1
+龙观桥	long guan qiao	1
+龙观站	long guan zhan	1
+龙造寺	long zao si	1
+龙里站	long li zhan	1
+龙镇	long zhen	1
+龙隐寺	long yin si	1
+龟冈站	gui gang zhan	1
+龟浦站	gui pu zhan	1
+龟甲站	gui jia zhan	1

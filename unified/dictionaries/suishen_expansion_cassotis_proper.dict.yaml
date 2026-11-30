@@ -1,0 +1,101 @@
+# Rime dictionary
+# Source: Cassotis Lexicon. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_cassotis_proper
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+七加二	qi jia er	1
+东日	dong ri	1
+东日软件	dong ri ruan jian	1
+乘彼白鹿	cheng bi bai lu	1
+五代史伶官传序	wu dai shi ling guan zhuan xu	1
+佬肥猫	lao fei mao	1
+兆芯	zhao xin	1
+典论论文	dian lun lun wen	1
+冯谖客孟尝君	feng xuan ke meng chang jun	1
+前进四	qian jin si	1
+千问	qian wen	1
+华为盘古	hua wei pan gu	1
+南乡子登京口北固亭有怀	nan xiang zi deng jing kou bei gu ting you huai	1
+可灵	ke ling	1
+周亚夫军细柳	zhou ya fu jun xi liu	1
+商汤日日新	shang tang ri ri xin	1
+壁仞	bi ren	1
+壁仞科技	bi ren ke ji	1
+声声慢寻寻觅觅	sheng sheng man xun xun mi mi	1
+大松	da song	1
+天净沙秋思	tian jing sha qiu si	1
+天工大模型	tian gong da mo xing	1
+威乐	wei le	1
+子路曾皙冉有公西华侍坐	zi lu zeng xi ran you gong xi hua shi zuo	1
+季氏将伐颛臾	ji shi jiang fa zhuan yu	1
+定风波莫听穿林打叶声	ding feng bo mo ting chuan lin da ye sheng	1
+屈原列传	qu yuan lie zhuan	1
+山坡羊潼关怀古	shan po yang tong guan huai gu	1
+岚图	lan tu	1
+张衡传	zhang heng zhuan	1
+归田赋	gui tian fu	1
+念奴娇赤壁怀古	nian nu jiao chi bi huai gu	1
+念奴娇过洞庭	nian nu jiao guo dong ting	1
+扬州慢淮左名都	yang zhou man huai zuo ming du	1
+报任少卿书	bao ren shao qing shu	1
+摩尔线程	mo er xian cheng	1
+文心大模型	wen xin da mo xing	1
+昆仑芯	kun lun xin	1
+昇腾	sheng teng	1
+星火大模型	xing huo da mo xing	1
+春夜宴从弟桃花园序	chun ye yan cong di tao hua yuan xu	1
+智己	zhi ji	1
+智谱清言	zhi pu qing yan	1
+望海潮东南形胜	wang hai chao dong nan xing sheng	1
+朝天子咏喇叭	chao tian zi yong la ba	1
+桂枝香金陵怀古	gui zhi xiang jin ling huai gu	1
+水调歌头明月几时有	shui diao ge tou ming yue ji shi you	1
+永恒的舞动	yong heng de wu dong	1
+永遇乐京口北固亭怀古	yong yu le jing kou bei gu ting huai gu	1
+江城子密州出猎	jiang cheng zi mi zhou chu lie	1
+沐曦	mu xi	1
+沐曦集成	mu xi ji cheng	1
+海光信息	hai guang xin xi	1
+混元大模型	hun yuan da mo xing	1
+渔家傲秋思	yu jia ao qiu si	1
+满江红怒发冲冠	man jiang hong nu fa chong guan	1
+燧原	sui yuan	1
+申威	shen wei	1
+登快阁	deng kuai ge	1
+百川大模型	bai chuan da mo xing	1
+盘古大模型	pan gu da mo xing	1
+破阵子为陈同甫赋壮词以寄之	po zhen zi wei chen tong fu fu zhuang ci yi ji zhi	1
+礼运	li yun	1
+答司马谏议书	da si ma jian yi shu	1
+细选	xi xuan	1
+细选网	xi xuan wang	1
+腾势	teng shi	1
+腾讯元宝	teng xun yuan bao	1
+腾讯混元	teng xun hun yuan	1
+苏幕遮燎沉香	su mu zhe liao chen xiang	1
+苏武传	su wu zhuan	1
+虞美人春花秋月何时了	yu mei ren chun hua qiu yue he shi liao	1
+虽有嘉肴	sui you jia yao	1
+言泉	yan quan	1
+言泉拼音输入法	yan quan pin yin shu ru fa	1
+言泉输入法	yan quan shu ru fa	1
+讯飞星火	xun fei xing huo	1
+论语十二章	lun yu shi er zhang	1
+豆包大模型	dou bao da mo xing	1
+跃问	yue wen	1
+通义	tong yi	1
+通义万相	tong yi wan xiang	1
+通义听悟	tong yi ting wu	1
+通义灵码	tong yi ling ma	1
+阶跃	jie yue	1
+阶跃星辰	jie yue xing chen	1
+阿里通义	a li tong yi	1
+零一万物	ling yi wan wu	1
+零跑	ling pao	1
+马说	ma shuo	1
+鸿蒙智行	hong meng zhi xing	1
+鹊桥仙纤云弄巧	que qiao xian xian yun nong qiao	1
+黄冈竹楼记	huang gang zhu lou ji	1

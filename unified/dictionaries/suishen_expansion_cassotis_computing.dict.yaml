@@ -1,0 +1,28 @@
+# Rime dictionary
+# Source: Cassotis Lexicon. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_cassotis_computing
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+企业盘	qi ye pan	100
+候选列表	hou xuan lie biao	100
+候选窗口	hou xuan chuang kou	100
+候选重排	hou xuan chong pai	100
+内存爆了	nei cun bao le	100
+列间距	lie jian ju	100
+可重现	ke chong xian	100
+向量值	xiang liang zhi	100
+屏闪	ping shan	100
+提交推送	ti jiao tui song	100
+显存爆了	xian cun bao le	100
+爆内存	bao nei cun	100
+爆显存	bao xian cun	100
+端到端测试	duan dao duan ce shi	100
+纯虚	chun xu	100
+缓存命中	huan cun ming zhong	100
+软换行	ruan huan hang	100
+运维组	yun wei zu	100
+重排器	chong pai qi	100
+预运算	yu yun suan	100

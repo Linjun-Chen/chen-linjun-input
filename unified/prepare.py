@@ -121,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10030"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.30"'),
+        ("versionCode = 20261101", "versionCode = 10031"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.31"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1569,15 +1569,20 @@ def install_expanded_profile(path, profile):
 def install_public_dictionary(assets):
     source = HERE / "dictionaries"
     manifest = json.loads((source / "index.json").read_text(encoding="utf-8"))
+    expansion = json.loads((source / "expansion.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    for table in manifest["tables"]:
+    for table in manifest["tables"] + expansion["tables"]:
         name = table["name"]
-        if not re.fullmatch(r"suishen_public_[a-z]+", name):
+        if not re.fullmatch(r"suishen_(?:public_[a-z]+|expansion_[a-z]+_[a-z]+)", name):
             raise ValueError(f"Invalid bundled dictionary name: {name}")
         filename = f"{name}.dict.yaml"
+        destination = profile / "cn_dicts" / filename
+        if not table.get("enabled", True):
+            destination.unlink(missing_ok=True)
+            continue
         verify(source / filename, table["sha256"])
-        shutil.copyfile(source / filename, profile / "cn_dicts" / filename)
+        shutil.copyfile(source / filename, destination)
         imports.append(f"  - cn_dicts/{name}\n")
     dictionary = profile / "rime_ice.dict.yaml"
     anchor = "  - cn_dicts/others   # 一些杂项\n"
@@ -1585,8 +1590,34 @@ def install_public_dictionary(assets):
                                     [(anchor, anchor + "".join(imports))]))
     notices = assets / "licenses/suishen-dictionary"
     notices.mkdir(parents=True, exist_ok=True)
-    for name in ("SOURCES.md", "index.json", "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt"):
+    for name in ("SOURCES.md", "index.json", "expansion.json", "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt",
+                 "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
+    mixed = expansion.get("include_mixed", True)
+    for scheme in ("full", "flypy"):
+        filename = f"suishen_expansion_mixed_{scheme}.txt"
+        spec = expansion["mixed"][scheme]
+        if spec["file"] != filename:
+            raise ValueError(f"Invalid mixed dictionary: {spec['file']}")
+        destination = profile / filename
+        if mixed:
+            verify(source / filename, spec["sha256"])
+            shutil.copyfile(source / filename, destination)
+        else:
+            destination.unlink(missing_ok=True)
+    return mixed
+
+
+def expansion_mixed_patch(scheme):
+    return f'''  "engine/translators/@after last": table_translator@suishen_expansion_mixed
+  suishen_expansion_mixed:
+    dictionary: ""
+    user_dict: suishen_expansion_mixed_{scheme}
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 0.5
+'''
 
 
 def install_flypy(ice, profile):
@@ -1667,7 +1698,7 @@ def install_mixed_table(source, destination):
     save(destination, "\n".join([*header, *rows.values()]) + "\n")
 
 
-def write_input_overlays(profile, english, expanded_profile):
+def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     keyboard = HERE / "keyboard"
     for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
@@ -1730,7 +1761,10 @@ def write_input_overlays(profile, english, expanded_profile):
     enable_completion: false
     enable_sentence: false
     initial_quality: 100
-''')
+''' + (expansion_mixed_patch("full") if bundled_mixed else ""))
+    if bundled_mixed:
+        double_patch = profile / "double_pinyin_flypy.custom.yaml"
+        save(double_patch, double_patch.read_text(encoding="utf-8") + expansion_mixed_patch("flypy"))
     english_patch = profile / f"{english}.custom.yaml"
     existing = english_patch.read_text(encoding="utf-8") if english_patch.is_file() else "patch:\n"
     save(english_patch, existing.rstrip() + '\n  "engine/filters/+":\n'
@@ -1788,13 +1822,14 @@ def package_assets(args, output):
                 extract(archive, name, native / name.removeprefix("lib/"))
     profile = assets / "rime"
     english = install_expanded_profile(args.profile, profile) if args.profile else install_upstream_ice(args.rime_ice, assets)
+    bundled_mixed = False
     if not args.profile:
         # Reset our generated overlay before assembling a subsequent build in this directory.
         save(profile / "rime_ice.custom.yaml", "patch:\n")
-        install_public_dictionary(assets)
+        bundled_mixed = install_public_dictionary(assets)
     (profile / GRAMMAR_NAME).unlink(missing_ok=True)
     install_flypy(args.rime_ice, profile)
-    write_input_overlays(profile, english, bool(args.profile))
+    write_input_overlays(profile, english, bool(args.profile), bundled_mixed)
     save(profile / "default.custom.yaml", f"patch:\n  __include: suishen_menu.custom:/patch\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n")
     save(profile / "suishen_menu.custom.yaml", "patch:\n  menu/page_size: 7\n")
     save(profile / "suishen_phrases.txt", "# Rime table\n# coding: utf-8\n#@/db_name\tsuishen_phrases.txt\n#@/db_type\ttabledb\n")

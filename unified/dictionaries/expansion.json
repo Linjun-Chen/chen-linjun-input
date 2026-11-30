@@ -1,0 +1,191 @@
+{
+  "inputs": {
+    "cassotis-LICENSE.txt": {
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/LICENSE"
+    },
+    "cassotis-computing.tsv": {
+      "sha256": "89c6cbce50c367220ef5e5c5ff4d5f5b80e6bf950d88a70b4ca7e7adf11dfb1a",
+      "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/manifests/vertical/computing.tsv"
+    },
+    "cassotis-daily.tsv": {
+      "sha256": "947c1774e180e01e67f964404584b6d1ff2cca3551719f8a5e60c2d11075764b",
+      "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/manifests/curated_daily_phrases.tsv"
+    },
+    "cassotis-idioms.tsv": {
+      "sha256": "5d172678f8e070e31a725cbaa9f781902a0ad465d38722b5e7eb1ad071958580",
+      "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/manifests/vertical/idioms_allusions.tsv"
+    },
+    "cassotis-names.tsv": {
+      "sha256": "dcd3c74b7b13e1f0a178ea0f0f19be888b1f1ebf8fb6e9fbc157ae680e0d740e",
+      "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/manifests/vertical/people_names.tsv"
+    },
+    "cassotis-proper.tsv": {
+      "sha256": "c2e5fbef588fd6d9dd719311b6a54a9c2f35a8d146430ec78a0621ccfa88bc6b",
+      "source": "https://raw.githubusercontent.com/shenmin/cassotis-lexicon/94532d843ab8621b2ecc4d6e511fd297f34c416b/manifests/vertical/proper_nouns.tsv"
+    },
+    "diming.dict.yaml": {
+      "sha256": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/diming.dict.yaml"
+    },
+    "huaxue.dict.yaml": {
+      "sha256": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/huaxue.dict.yaml"
+    },
+    "lishimingren.txt": {
+      "sha256": "d0e5094016e6db8c55d363dc022f48f7b1753cf6d07e216f63cf522ce8e53605",
+      "source": "https://raw.githubusercontent.com/thunlp/THUOCL/a30ce79d895d01ab5132a5c74c29703ff7efb4cc/data/THUOCL_lishimingren.txt"
+    },
+    "miaob-LICENSE.txt": {
+      "sha256": "28a9529c7d0bb4dc51f4bf5c116a3d16ef247a052f7591466768ddf563fd1cf5",
+      "source": "https://raw.githubusercontent.com/cobola/miaob-dictionary/2c7725a0e89d44648b115d424a959f521b25f8c1/LICENSE"
+    },
+    "miaob-idioms.json": {
+      "sha256": "92dbbad6a7741cb295e3b5cb09e4b8f588818abe4e2c51b728aaddb0709f9da6",
+      "source": "https://raw.githubusercontent.com/cobola/miaob-dictionary/2c7725a0e89d44648b115d424a959f521b25f8c1/idiom-dict.json"
+    },
+    "previous_index.json": {
+      "sha256": "1e5f2eb58b55f12b47a20005332d839b5d06f6a96804aeeedd2c9169512b35ae",
+      "version": "2026-11-28"
+    },
+    "reviewed_daily_phrases.txt": {
+      "sha256": "84882baac5877b96c7365dd4ac537ecc8118b87197b45f10bee4cc7acca3ab0d"
+    },
+    "rime-ice.zip": {
+      "sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab"
+    },
+    "wanxiang-base.pinned.yaml": {
+      "sha256": "6623a4828c417d76590b203f1ecb338f8a4b88632ede897fb1da4a78e3923893",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/jichu.dict.yaml"
+    },
+    "wanxiang-mixed.pinned.yaml": {
+      "sha256": "7985fcbb897da478c0a5836be464a0ec411bc5181ef6858df0876016de6e69cd",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/mixed.dict.yaml"
+    },
+    "wuzhong.dict.yaml": {
+      "sha256": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/wuzhong.dict.yaml"
+    },
+    "yaopin.dict.yaml": {
+      "sha256": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yaopin.dict.yaml"
+    },
+    "yixue.dict.yaml": {
+      "sha256": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yixue.dict.yaml"
+    }
+  },
+  "mixed": {
+    "flypy": {
+      "file": "suishen_expansion_mixed_flypy.txt",
+      "sha256": "13daa7740f8d2c77481942fd78a37d2435704ba737f9de4327728d42c536ba72",
+      "words": 264
+    },
+    "full": {
+      "file": "suishen_expansion_mixed_full.txt",
+      "sha256": "73eeca5da76e21ca666ed927c25098d41029fb70e7875b7368c3913fba8672b6",
+      "words": 264
+    }
+  },
+  "net_new_forms": 32272,
+  "previous_distinct_forms": 1975494,
+  "tables": [
+    {
+      "category": "names",
+      "name": "suishen_expansion_cassotis_names",
+      "sha256": "8b6f32dfb7084bf80c680d4636a9959ecdbbf7e117122e590505961077229b5e",
+      "source": "Cassotis Lexicon",
+      "weight": 100,
+      "words": 2
+    },
+    {
+      "category": "idioms",
+      "name": "suishen_expansion_cassotis_idioms",
+      "sha256": "7f296d41a5f59ec8c51879f0d94c0eb4eef0553df9d3ad0b2c44431aeb647027",
+      "source": "Cassotis Lexicon",
+      "weight": 200,
+      "words": 2
+    },
+    {
+      "category": "computing",
+      "name": "suishen_expansion_cassotis_computing",
+      "sha256": "01dd7545abd279baa06172b7cc84724d3a217af359f7ba7caaf12b669c11d1da",
+      "source": "Cassotis Lexicon",
+      "weight": 100,
+      "words": 20
+    },
+    {
+      "category": "proper",
+      "name": "suishen_expansion_cassotis_proper",
+      "sha256": "535373f7a4ca97696dc31fe240a827832d2f4789f677736b0c64a0d9772d1c5f",
+      "source": "Cassotis Lexicon",
+      "weight": 1,
+      "words": 93
+    },
+    {
+      "category": "daily",
+      "name": "suishen_expansion_cassotis_daily",
+      "sha256": "a2fa5aa9f4d5c62c7829620d7f8471d2c626176077dd70ad6df0602a80cc40c6",
+      "source": "Cassotis Lexicon",
+      "weight": 1,
+      "words": 265
+    },
+    {
+      "category": "historical_names",
+      "name": "suishen_expansion_thuocl_names",
+      "sha256": "ac1198688aff07b55a24638108f8fe26826dfc982a11f423fcbce473fa3fc1de",
+      "source": "THUOCL",
+      "weight": 1,
+      "words": 282
+    },
+    {
+      "category": "idioms",
+      "name": "suishen_expansion_miaob_idioms",
+      "sha256": "ad6b1118e2a56c5d3173bc14e962bdf8f93a09a4699f2c4966d700cac9311128",
+      "source": "Miaob Dictionary",
+      "weight": 200,
+      "words": 344
+    },
+    {
+      "category": "places",
+      "name": "suishen_expansion_wanxiang_diming",
+      "sha256": "ebcdc4aeef84fc2eef49209752fdaf85747de3e1359c4ee68fc52ac9a1436f25",
+      "source": "Wanxiang Pinyin",
+      "weight": 1,
+      "words": 7000
+    },
+    {
+      "category": "medicine",
+      "name": "suishen_expansion_wanxiang_yixue",
+      "sha256": "7a3d903f10c22e02e62d4c678ab020c2099c508ee3a8bfac765848ab855e167c",
+      "source": "Wanxiang Pinyin",
+      "weight": 1,
+      "words": 6500
+    },
+    {
+      "category": "medicines",
+      "name": "suishen_expansion_wanxiang_yaopin",
+      "sha256": "48b44de70e3133ed1a7f8db0193e04982a18935433a7e98900184bcc6bae59b7",
+      "source": "Wanxiang Pinyin",
+      "weight": 1,
+      "words": 3500
+    },
+    {
+      "category": "chemistry",
+      "name": "suishen_expansion_wanxiang_huaxue",
+      "sha256": "3c11f6b738a2766101e45092e32427db7651a769bc712e9d0ae42aa328df0e6a",
+      "source": "Wanxiang Pinyin",
+      "weight": 1,
+      "words": 8000
+    },
+    {
+      "category": "species",
+      "name": "suishen_expansion_wanxiang_wuzhong",
+      "sha256": "e637442da3cd4805953d2d73c4ae0391f549dc4763235e86273f939b42540069",
+      "source": "Wanxiang Pinyin",
+      "weight": 1,
+      "words": 6000
+    }
+  ],
+  "version": "2026-11-30"
+}

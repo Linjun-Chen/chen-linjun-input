@@ -1,0 +1,3508 @@
+# Rime dictionary
+# Source: Wanxiang Pinyin. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_wanxiang_yaopin
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+普仑司特胶囊	pu lun si te jiao nang	1
+普奈洛尔片	pu nai luo er pian	1
+普拉替尼	pu la ti ni	1
+普拉洛芬滴眼剂	pu la luo fen di yan ji	1
+普拉洛芬滴眼液	pu la luo fen di yan ye	1
+普洛萘尔注射液	pu luo nai er zhu she ye	1
+普洛萘尔片	pu luo nai er pian	1
+普济消毒丸	pu ji xiao du wan	1
+普济消毒饮	pu ji xiao du yin	1
+普济痔疮栓	pu ji zhi chuang shuan	1
+普特利单抗	pu te li dan kang	1
+普瑞博思片	pu rui bo si pian	1
+普米克令舒	pu mi ke ling shu	1
+普罗帕酮注射液	pu luo pa tong zhu she ye	1
+普罗帕酮片	pu luo pa tong pian	1
+普罗帕酮胶囊	pu luo pa tong jiao nang	1
+普罗碘铵注射液	pu luo dian an zhu she ye	1
+普罗雌烯乳膏	pu luo ci xi ru gao	1
+普萘洛尔注射液	pu nai luo er zhu she ye	1
+普萘洛尔片	pu nai luo er pian	1
+普萘洛尔缓释片	pu nai luo er huan shi pian	1
+普诺宁思胶囊	pu nuo ning si jiao nang	1
+普鲁卡因注射液	pu lu ka yin zhu she ye	1
+普鲁卡因溶液	pu lu ka yin rong ye	1
+普鲁卡因片	pu lu ka yin pian	1
+普鲁卡因胺片	pu lu ka yin an pian	1
+普鲁卡地鲁片	pu lu ka di lu pian	1
+普鲁苯辛片	pu lu ben xin pian	1
+景天三七糖浆	jing tian san qi tang jiang	1
+景天五加颗粒	jing tian wu jia ke li	1
+景天清肺胶囊	jing tian qing fei jiao nang	1
+景天祛斑胶囊	jing tian qu ban jiao nang	1
+景天红花胶囊	jing tian hong hua jiao nang	1
+景天虫草含片	jing tian chong cao han pian	1
+景志安神口服液	jing zhi an shen kou fu ye	1
+晶体心脏停搏液	jing ti xin zang ting bo ye	1
+晶珠心脑通	jing zhu xin nao tong	1
+晶珠胃泰胶囊	jing zhu wei tai jiao nang	1
+晶福眼药水	jing fu yan yao shui	1
+晶粒间界扩散	jing li jian jie kuo san	1
+智托洁白丸	zhi tuo jie bai wan	1
+暖宫七味丸水丸	nuan gong qi wei wan shui wan	1
+暖宫七味散	nuan gong qi wei san	1
+暖胃舒乐片	nuan wei shu le pian	1
+暖胃舒乐颗粒	nuan wei shu le ke li	1
+暖脐膏橡胶膏	nuan qi gao xiang jiao gao	1
+暧胃舒乐颗粒	ai wei shu le ke li	1
+曲克芦丁冻干	qu ke lu ding dong gan	1
+曲克芦丁口服液	qu ke lu ding kou fu ye	1
+曲克芦丁葡萄糖	qu ke lu ding pu tao tang	1
+曲克芦丁颗粒	qu ke lu ding ke li	1
+曲克芦丁香草醛	qu ke lu ding xiang cao quan	1
+曲克芦丁香豆素	qu ke lu ding xiang dou su	1
+曲匹布通片	qu pi bu tong pian	1
+曲吡那敏片	qu bi na min pian	1
+曲咪新复合乳膏	qu mi xin fu he ru gao	1
+曲安奈德乳膏	qu an nai de ru gao	1
+曲安奈德新霉素	qu an nai de xin mei su	1
+曲安缩松尿素	qu an suo song niao su	1
+曲安缩松注射液	qu an suo song zhu she ye	1
+曲安西龙片	qu an xi long pian	1
+曲尼司特片	qu ni si te pian	1
+曲尼司特胶囊	qu ni si te jiao nang	1
+曲尼司特颗粒	qu ni si te ke li	1
+曲拉西利	qu la xi li	1
+曲昔匹特片	qu xi pi te pian	1
+曲昔匹特胶囊	qu xi pi te jiao nang	1
+曲昔派特胶囊	qu xi pai te jiao nang	1
+曲终人未散	qu zhong ren wei san	1
+曲美他嗪片	qu mei ta qin pian	1
+曲美布汀片	qu mei bu ting pian	1
+曲马多分散片	qu ma duo fen san pian	1
+曲马多注射液	qu ma duo zhu she ye	1
+曲马多滴剂	qu ma duo di ji	1
+曲马多缓释片	qu ma duo huan shi pian	1
+曲马多缓释胶囊	qu ma duo huan shi jiao nang	1
+曲麦枳术丸	qu mai zhi shu wan	1
+更年宁心胶囊	geng nian ning xin jiao nang	1
+更年安胶囊	geng nian an jiao nang	1
+更年安胶蘘	geng nian an jiao rang	1
+更年欣胶囊	geng nian xin jiao nang	1
+更年灵胶囊	geng nian ling jiao nang	1
+更昔洛韦冻干	geng xi luo wei dong gan	1
+更昔洛韦注射液	geng xi luo wei zhu she ye	1
+更昔洛韦滴眼液	geng xi luo wei di yan ye	1
+更昔洛韦眼用凝	geng xi luo wei yan yong ning	1
+更昔洛韦眼膏	geng xi luo wei yan gao	1
+更昔洛韦胶囊	geng xi luo wei jiao nang	1
+更昔洛韦葡萄糖	geng xi luo wei pu tao tang	1
+更有丹栀逍遥散	geng you dan zhi xiao yao san	1
+更美宁胶囊	geng mei ning jiao nang	1
+曼秀雷登薄荷膏	man xiu lei deng bo he gao	1
+替利珠单抗	ti li zhu dan kang	1
+替加氟注射液	ti jia fu zhu she ye	1
+替卡西林钠	ti ka xi lin na	1
+替妥洛单抗	ti tuo luo dan kang	1
+替尼泊苷注射液	ti ni po gan zhu she ye	1
+替格鲁西布	ti ge lu xi bu	1
+替硝唑注射液	ti xiao zuo zhu she ye	1
+替硝唑葡萄糖	ti xiao zuo pu tao tang	1
+替硝唑阴道片	ti xiao zuo yin dao pian	1
+替硝肌胶囊	ti xiao ji jiao nang	1
+替考拉宁冻干	ti kao la ning dong gan	1
+替莫唑胺胶囊	ti mo zuo an jiao nang	1
+替莫西林钠	ti mo xi lin na	1
+替非珠单抗	ti fei zhu dan kang	1
+月光宝鹏丸	yue guang bao peng wan	1
+月泰贴脐片	yue tai tie qi pian	1
+月白珍珠散	yue bai zhen zhu san	1
+月芝软胶囊	yue zhi ruan jiao nang	1
+月见草油乳	yue jian cao you ru	1
+有效成分片	you xiao cheng fen pian	1
+木瓜丸大蜜丸	mu gua wan da mi wan	1
+木瓜壮骨丸	mu gua zhuang gu wan	1
+木瓜酶肠溶片	mu gua mei chang rong pian	1
+木瓜酶肠溶胶囊	mu gua mei chang rong jiao nang	1
+木瓜降糖丸	mu gua jiang tang wan	1
+木糖醇口服液	mu tang chun kou fu ye	1
+木糖醇注射液	mu tang chun zhu she ye	1
+木防己去石膏加茯苓芒硝汤	mu fang ji qu shi gao jia fu ling mang xiao tang	1
+木防己汤方	mu fang ji tang fang	1
+木香理气丸	mu xiang li qi wan	1
+木香理气片	mu xiang li qi pian	1
+木香通气丸	mu xiang tong qi wan	1
+木香顺气丸水丸	mu xiang shun qi wan shui wan	1
+木香顺气颗粒	mu xiang shun qi ke li	1
+本事鳖甲丸	ben shi bie jia wan	1
+本芴醇软胶囊	ben wu chun ruan jiao nang	1
+朱珀安神丹丸	zhu po an shen dan wan	1
+朱砂安神片	zhu sha an shen pian	1
+朱虎化瘀酊	zhu hu hua yu ding	1
+朴实颗粒无糖型	pu shi ke li wu tang xing	1
+朴沉化郁丸	pu chen hua yu wan	1
+朴雪口服液	pu xue kou fu ye	1
+杀外寄生虫药	sha wai ji sheng chong yao	1
+杀菌止痒洗剂	sha jun zhi yang xi ji	1
+杆菌活菌制剂	gan jun huo jun zhi ji	1
+李氏清暑益气汤	li shi qing shu yi qi tang	1
+杏仁止咳口服液	xing ren zhi ke kou fu ye	1
+杏仁止咳颗粒	xing ren zhi ke ke li	1
+杏仁滑石汤	xing ren hua shi tang	1
+杏苏口服液	xing su kou fu ye	1
+杏苏感冒冲剂	xing su gan mao chong ji	1
+杏苏感冒颗粒	xing su gan mao ke li	1
+杏苏止咳口服液	xing su zhi ke kou fu ye	1
+杏苏止咳露	xing su zhi ke lu	1
+杏苏止咳露糖浆	xing su zhi ke lu tang jiang	1
+杏荷止咳糖浆	xing he zhi ke tang jiang	1
+杏贝止咳颗粒	xing bei zhi ke ke li	1
+杏香兔耳风片	xing xiang tu er feng pian	1
+杏香兔耳风胶囊	xing xiang tu er feng jiao nang	1
+杏香兔耳风颗粒	xing xiang tu er feng ke li	1
+杜仲双降袋泡剂	du zhong shuang jiang dai pao ji	1
+杜仲壮骨丸	du zhong zhuang gu wan	1
+杜仲山楂猪肚汤	du zhong shan zha zhu du tang	1
+杜仲平压片	du zhong ping ya pian	1
+杜仲平压胶囊	du zhong ping ya jiao nang	1
+杜仲补天素	du zhong bu tian su	1
+杜仲补天素丸	du zhong bu tian su wan	1
+杜仲补天素片	du zhong bu tian su pian	1
+杜仲补腰口服液	du zhong bu yao kou fu ye	1
+杜仲颗粒无糖型	du zhong ke li wu tang xing	1
+杜记独角膏	du ji du jiao gao	1
+杜香油胶丸	du xiang you jiao wan	1
+杞参补肾颗粒	qi can bu shen ke li	1
+杞天口服液	qi tian kou fu ye	1
+杞茸助阳口服液	qi rong zhu yang kou fu ye	1
+杞药消渴口服液	qi yao xiao ke kou fu ye	1
+杞菊地黄浓缩丸	qi ju di huang nong suo wan	1
+杞菊地黄片	qi ju di huang pian	1
+杞菊地黄胶囊	qi ju di huang jiao nang	1
+杞菊润目颗粒	qi ju run mu ke li	1
+杞蓉养血口服液	qi rong yang xue kou fu ye	1
+杞蓉益精颗粒	qi rong yi jing ke li	1
+杞鹿温肾胶囊	qi lu wen shen jiao nang	1
+杞黄益肾口服液	qi huang yi shen kou fu ye	1
+来氟米特片	lai fu mi te pian	1
+来罗西利	lai luo xi li	1
+杷叶润肺止咳膏	pa ye run fei zhi ke gao	1
+松根油吸入剂	song gen you xi ru ji	1
+松胆元胡搽剂	song dan yuan hu cha ji	1
+松节油搽剂	song jie you cha ji	1
+松花痱子粉	song hua fei zi fen	1
+松补力口服液	song bu li kou fu ye	1
+松龄血脉康	song ling xue mai kang	1
+板兰大青颗粒	ban lan da qing ke li	1
+板兰根颗粒	ban lan gen ke li	1
+板蓝大青颗粒	ban lan da qing ke li	1
+板蓝根咀嚼片	ban lan gen ju jue pian	1
+板蓝根软胶囊	ban lan gen ruan jiao nang	1
+板蓝解毒注射液	ban lan jie du zhu she ye	1
+枇杷清肺饮	pi pa qing fei yin	1
+林可霉素栓	lin ke mei su shuan	1
+林可霉素注射液	lin ke mei su zhu she ye	1
+林可霉素溶液	lin ke mei su rong ye	1
+林可霉素滴眼液	lin ke mei su di yan ye	1
+林可霉素滴耳液	lin ke mei su di er ye	1
+林可霉素片	lin ke mei su pian	1
+林可霉素胶囊	lin ke mei su jiao nang	1
+林可霉素软膏	lin ke mei su ruan gao	1
+林普利塞	lin pu li sai	1
+果糖二磷酸钙片	guo tang er lin suan gai pian	1
+果糖二磷酸钠片	guo tang er lin suan na pian	1
+果糖酸钙注射液	guo tang suan gai zhu she ye	1
+果糖酸钲注射液	guo tang suan zheng zhu she ye	1
+枣仁安神口服液	zao ren an shen kou fu ye	1
+枣仁安神胶囊	zao ren an shen jiao nang	1
+枣参口服液	zao can kou fu ye	1
+枣参安神胶囊	zao can an shen jiao nang	1
+枣椹安神口服液	zao shen an shen kou fu ye	1
+枫苓口服液	feng ling kou fu ye	1
+枫蓼肠胃康	feng liao chang wei kang	1
+枫蓼肠胃康合剂	feng liao chang wei kang he ji	1
+枫蓼肠胃康片	feng liao chang wei kang pian	1
+枫蓼肠胃康颗粒	feng liao chang wei kang ke li	1
+枫香脂十味丸	feng xiang zhi shi wei wan	1
+枳实栀子鼓汤	zhi shi zhi zi gu tang	1
+枳实栝楼桂枝汤	zhi shi gua lou gui zhi tang	1
+枳实消痞丸	zhi shi xiao pi wan	1
+枳实理中丸	zhi shi li zhong wan	1
+枳实芍药散方	zhi shi shao yao san fang	1
+枳实薤白桂枝汤	zhi shi xie bai gui zhi tang	1
+枳术宽中胶囊	zhi shu kuan zhong jiao nang	1
+枳陈消食口服液	zhi chen xiao shi kou fu ye	1
+枸地氯雷他定片	gou di lv lei ta ding pian	1
+枸杞巴戟酒	gou qi ba ji jiu	1
+枸杞消渴胶囊	gou qi xiao ke jiao nang	1
+枸杞益元酒	gou qi yi yuan jiu	1
+枸杞益肾胶囊	gou qi yi shen jiao nang	1
+枸杞羊肉汤	gou qi yang rou tang	1
+枸橼酸乙胺嗪片	ju yuan suan yi an qin pian	1
+枸橼酸哌嗪片	ju yuan suan pai qin pian	1
+枸橼酸盐口服液	ju yuan suan yan kou fu ye	1
+枸橼酸钙咀嚼片	ju yuan suan gai ju jue pian	1
+枸橼酸钠抗凝剂	ju yuan suan na kang ning ji	1
+枸橼酸钾口服液	ju yuan suan jia kou fu ye	1
+枸橼酸锌片	ju yuan suan xin pian	1
+枸磺新啶片	gou huang xin ding pian	1
+柏子养心汤	bai zi yang xin tang	1
+柏子养心片	bai zi yang xin pian	1
+柏子养心胶囊	bai zi yang xin jiao nang	1
+柏子滋心丸	bai zi zi xin wan	1
+柏子滋心浓缩丸	bai zi zi xin nong suo wan	1
+柏栀祛湿喷雾剂	bai zhi qu shi pen wu ji	1
+柏栀祛湿洗液	bai zhi qu shi xi ye	1
+柏黄静神丸	bai huang jing shen wan	1
+柔肝健脾口服液	rou gan jian pi kou fu ye	1
+柔肝解毒口服液	rou gan jie du kou fu ye	1
+柔肝顺气丸	rou gan shun qi wan	1
+柳氮磺吡啶栓	liu dan huang bi ding shuan	1
+柳氮磺吡啶片	liu dan huang bi ding pian	1
+柳氮磺胺吡啶片	liu dan huang an bi ding pian	1
+柳胺酚胶囊	liu an fen jiao nang	1
+柴前梅连散	chai qian mei lian san	1
+柴枳四逆散	chai zhi si ni san	1
+柴桂退热颗粒	chai gui tui re ke li	1
+柴梗半夏汤	chai geng ban xia tang	1
+柴独苍术汤	chai du cang zhu tang	1
+柴磁地黄丸	chai ci di huang wan	1
+柴胡丁香汤	chai hu ding xiang tang	1
+柴胡健肝胶囊	chai hu jian gan jiao nang	1
+柴胡六合汤	chai hu liu he tang	1
+柴胡养营汤	chai hu yang ying tang	1
+柴胡加桂汤	chai hu jia gui tang	1
+柴胡加芒硝汤	chai hu jia mang xiao tang	1
+柴胡升麻汤	chai hu sheng ma tang	1
+柴胡厚朴汤	chai hu hou po tang	1
+柴胡去半夏加栝蒌根汤	chai hu qu ban xia jia gua lou gen tang	1
+柴胡参术汤	chai hu can shu tang	1
+柴胡复生汤	chai hu fu sheng tang	1
+柴胡姜桂汤	chai hu jiang gui tang	1
+柴胡抑肝汤	chai hu yi gan tang	1
+柴胡枳桔汤	chai hu zhi ju tang	1
+柴胡栀子散	chai hu zhi zi san	1
+柴胡栀连汤	chai hu zhi lian tang	1
+柴胡梅连散	chai hu mei lian san	1
+柴胡清肝散	chai hu qing gan san	1
+柴胡清肝汤	chai hu qing gan tang	1
+柴胡清肝饮	chai hu qing gan yin	1
+柴胡清膈煎	chai hu qing ge jian	1
+柴胡独活汤	chai hu du huo tang	1
+柴胡白虎汤	chai hu bai hu tang	1
+柴胡羌活汤	chai hu qiang huo tang	1
+柴胡羚角汤	chai hu ling jiao tang	1
+柴胡胜湿汤	chai hu sheng shi tang	1
+柴胡芎归汤	chai hu xiong gui tang	1
+柴胡达原饮	chai hu da yuan yin	1
+柴胡退翳丸	chai hu tui yi wan	1
+柴胡通经汤	chai hu tong jing tang	1
+柴胡镇咳片	chai hu zhen ke pian	1
+柴胡防风汤	chai hu fang feng tang	1
+柴胡陷胸汤	chai hu xian xiong tang	1
+柴胡鳖甲汤	chai hu bie jia tang	1
+柴胡麦冬散	chai hu mai dong san	1
+柴芍六君丸	chai shao liu jun wan	1
+柴芩清解颗粒	chai qin qing jie ke li	1
+柴芩软胶囊	chai qin ruan jiao nang	1
+柴葛平胃散	chai ge ping wei san	1
+柴葛桂枝汤	chai ge gui zhi tang	1
+柴葛芩连汤	chai ge qin lian tang	1
+柴辛感冒注射液	chai xin gan mao zhu she ye	1
+柴连口服液	chai lian kou fu ye	1
+柴银感冒颗粒	chai yin gan mao ke li	1
+柴黄口服液	chai huang kou fu ye	1
+柴黄清热颗粒	chai huang qing re ke li	1
+柴黄片	chai huang pian	1
+柴黄软胶囊	chai huang ruan jiao nang	1
+柴龙解郁丹	chai long jie yu dan	1
+栀子厚朴汤	zhi zi hou po tang	1
+栀子大黄汤	zhi zi da huang tang	1
+栀子大黄汤方	zhi zi da huang tang fang	1
+栀子导赤汤	zhi zi dao chi tang	1
+栀子干姜汤	zhi zi gan jiang tang	1
+栀子柏皮汤	zhi zi bai pi tang	1
+栀子甘草豉汤	zhi zi gan cao chi tang	1
+栀子生姜豉汤	zhi zi sheng jiang chi tang	1
+栀子豉汤方	zhi zi chi tang fang	1
+栀子金花汤	zhi zi jin hua tang	1
+栀芩清热液	zhi qin qing re ye	1
+栝蒌杏连丸	gua lou xing lian wan	1
+栝蒌枳实汤	gua lou zhi shi tang	1
+栝蒌桂枝汤	gua lou gui zhi tang	1
+栝蒌牛蒡汤	gua lou niu bang tang	1
+栝蒌牡蛎散	gua lou mu li san	1
+栝蒌瞿麦丸	gua lou qu mai wan	1
+栝蒌薤白半夏汤	gua lou xie bai ban xia tang	1
+栝蒌薤白白酒汤	gua lou xie bai bai jiu tang	1
+栝蒌青黛丸	gua lou qing dai wan	1
+核糖霉素注射液	he tang mei su zhu she ye	1
+核酪口服溶液	he lao kou fu rong ye	1
+核酪注射液	he lao zhu she ye	1
+核酸合成抑制剂	he suan he cheng yi zhi ji	1
+核酸抑制剂	he suan yi zhi ji	1
+核黄素磷酸钠片	he huang su lin suan na pian	1
+根毒愈十三味	gen du yu shi san wei	1
+根痛平薄膜衣片	gen tong ping bao mo yi pian	1
+根管充填剂	gen guan chong tian ji	1
+根管内封药	gen guan nei feng yao	1
+根管清洁糊剂	gen guan qing jie hu ji	1
+格列吡嗪分散片	ge lie bi qin fen san pian	1
+格列吡嗪缓释片	ge lie bi qin huan shi pian	1
+格列吡嗪胶囊	ge lie bi qin jiao nang	1
+格列喹酮胶囊	ge lie kui tong jiao nang	1
+格列嘧啶钠	ge lie mi ding na	1
+格列本脲胶囊	ge lie ben niao jiao nang	1
+格列比嗪片	ge lie bi qin pian	1
+格列美脲滴丸	ge lie mei niao di wan	1
+格列苯脲片	ge lie ben niao pian	1
+格列西隆注射液	ge lie xi long zhu she ye	1
+格列齐特胶囊	ge lie qi te jiao nang	1
+格拉司琼注射液	ge la si qiong zhu she ye	1
+格拉司琼片	ge la si qiong pian	1
+格拉司琼胶囊	ge la si qiong jiao nang	1
+格拉诺赛特	ge la nuo sai te	1
+格索雷塞	ge suo lei sai	1
+格菲妥单抗	ge fei tuo dan kang	1
+格隆溴铵片	ge long xiu an pian	1
+格鲁米特片	ge lu mi te pian	1
+桂圆琼玉颗粒	gui yuan qiong yu ke li	1
+桂枝二越婢一汤	gui zhi er yue bi yi tang	1
+桂枝二麻黄一汤	gui zhi er ma huang yi tang	1
+桂枝加大黄汤	gui zhi jia da huang tang	1
+桂枝加归芍汤	gui zhi jia gui shao tang	1
+桂枝加当归汤	gui zhi jia dang gui tang	1
+桂枝加桂汤	gui zhi jia gui tang	1
+桂枝加芍药汤	gui zhi jia shao yao tang	1
+桂枝加葛根汤	gui zhi jia ge gen tang	1
+桂枝加附子汤	gui zhi jia fu zi tang	1
+桂枝加黄芪汤	gui zhi jia huang qi tang	1
+桂枝半夏汤	gui zhi ban xia tang	1
+桂枝去桂加茯苓白术汤	gui zhi qu gui jia fu ling bai zhu tang	1
+桂枝去芍药加皂荚汤	gui zhi qu shao yao jia zao jia tang	1
+桂枝去芍药加蜀漆牡蛎龙骨救逆汤	gui zhi qu shao yao jia shu qi mu li long gu jiu ni tang	1
+桂枝去芍药加附子汤	gui zhi qu shao yao jia fu zi tang	1
+桂枝去芍药汤	gui zhi qu shao yao tang	1
+桂枝口服液	gui zhi kou fu ye	1
+桂枝四七汤	gui zhi si qi tang	1
+桂枝姜附汤	gui zhi jiang fu tang	1
+桂枝新加汤	gui zhi xin jia tang	1
+桂枝柴胡汤	gui zhi chai hu tang	1
+桂枝桃仁汤	gui zhi tao ren tang	1
+桂枝甘草汤	gui zhi gan cao tang	1
+桂枝甘草龙骨牡蛎汤	gui zhi gan cao long gu mu li tang	1
+桂枝生姜枳实汤	gui zhi sheng jiang zhi shi tang	1
+桂枝白虎汤	gui zhi bai hu tang	1
+桂枝石膏汤	gui zhi shi gao tang	1
+桂枝续命汤	gui zhi xu ming tang	1
+桂枝羌活汤	gui zhi qiang huo tang	1
+桂枝芍药汤	gui zhi shao yao tang	1
+桂枝芍药知母汤	gui zhi shao yao zhi mu tang	1
+桂枝茯芩丸	gui zhi fu qin wan	1
+桂枝茯芩胶囊	gui zhi fu qin jiao nang	1
+桂枝茯苓片	gui zhi fu ling pian	1
+桂枝葛根汤	gui zhi ge gen tang	1
+桂枝防风汤	gui zhi fang feng tang	1
+桂枝附子汤	gui zhi fu zi tang	1
+桂枝麻黄各半汤	gui zhi ma huang ge ban tang	1
+桂枝麻黄汤	gui zhi ma huang tang	1
+桂枝黄芩汤	gui zhi huang qin tang	1
+桂枝黄芪汤	gui zhi huang qi tang	1
+桂枝龙骨牡蛎汤	gui zhi long gu mu li tang	1
+桂苓五味甘草汤	gui ling wu wei gan cao tang	1
+桂苓甘术汤	gui ling gan shu tang	1
+桂苓甘露散	gui ling gan lu san	1
+桂苓甘露饮	gui ling gan lu yin	1
+桂苓白术丸	gui ling bai zhu wan	1
+桂苓白术散	gui ling bai zhu san	1
+桂苓神术汤	gui ling shen shu tang	1
+桂茸固本丸	gui rong gu ben wan	1
+桂茸枸杞酒	gui rong gou qi jiu	1
+桂附八味丸	gui fu ba wei wan	1
+桂附地黄片	gui fu di huang pian	1
+桂附地黄胶囊	gui fu di huang jiao nang	1
+桂附地黄颗粒	gui fu di huang ke li	1
+桂香祛暑散	gui xiang qu shu san	1
+桂香祛署散	gui xiang qu shu san	1
+桂龙益肾通络	gui long yi shen tong luo	1
+桃仁红花汤	tao ren hong hua tang	1
+桃核承气汤	tao he cheng qi tang	1
+桃芪生血胶囊	tao qi sheng xue jiao nang	1
+桃花化浊汤	tao hua hua zhuo tang	1
+桉柠蒎肠溶软胶	an ning pai chang rong ruan jiao	1
+桉油尿素乳膏	an you niao su ru gao	1
+桉油尿素软膏	an you niao su ruan gao	1
+桑丹泻白汤	sang dan xie bai tang	1
+桑塔缓释片	sang ta huan shi pian	1
+桑姜感冒注射液	sang jiang gan mao zhu she ye	1
+桑姜感冒胶囊	sang jiang gan mao jiao nang	1
+桑杞脑康颗粒	sang qi nao kang ke li	1
+桑根白皮丸	sang gen bai pi wan	1
+桑菊感冒口服液	sang ju gan mao kou fu ye	1
+桑菊感冒散	sang ju gan mao san	1
+桑菊感昌片	sang ju gan chang pian	1
+桑菊感昌颗粒	sang ju gan chang ke li	1
+桑葛降脂丸	sang ge jiang zhi wan	1
+桑螵蛸酒调散	sang piao shao jiu diao san	1
+桑龙利肝颗粒	sang long li gan ke li	1
+桔梗二陈汤	jie geng er chen tang	1
+桔梗八味颗粒	jie geng ba wei ke li	1
+桔梗冬花片	jie geng dong hua pian	1
+桔梗冬花颗粒	jie geng dong hua ke li	1
+桔梗杏仁煎	jie geng xing ren jian	1
+桔梗枳壳汤	jie geng zhi qiao tang	1
+桔梗流浸膏	jie geng liu jin gao	1
+桔红化痰片	ju hong hua tan pian	1
+桔红痰咳液	ju hong tan ke ye	1
+桔贝口服液	ju bei kou fu ye	1
+桔贝止咳祛痰	ju bei zhi ke qu tan	1
+桔贝止咳祛痰片	ju bei zhi ke qu tan pian	1
+桔远止咳片	ju yuan zhi ke pian	1
+桔香祛暑和胃茶	ju xiang qu shu he wei cha	1
+梁财信跌打	liang cai xin die da	1
+梅翁退热片	mei weng tui re pian	1
+梅翁退热颗粒	mei weng tui re ke li	1
+梅花入骨丹	mei hua ru gu dan	1
+梅花点舌丸	mei hua dian she wan	1
+梅花点舌片	mei hua dian she pian	1
+梅花点舌胶囊	mei hua dian she jiao nang	1
+梅花鹿茸精针	mei hua lu rong jing zhen	1
+梅苓口服液	mei ling kou fu ye	1
+梧州龟苓膏	wu zhou gui ling gao	1
+棕榈合霉素	zong lv he mei su	1
+棕榈哌泊塞嗪	zong lv pai po sai qin	1
+棕榈氯霉素片	zong lv lv mei su pian	1
+棘豆消痒洗剂	ji dou xiao yang xi ji	1
+森铁能注射液	sen tie neng zhu she ye	1
+棱贝通鼻片	leng bei tong bi pian	1
+椭圆环形垫片	tuo yuan huan xing dian pian	1
+楂明调脂颗粒	zha ming diao zhi ke li	1
+楂曲平胃口服液	zha qu ping wei kou fu ye	1
+楂麦健脾颗粒	zha mai jian pi ke li	1
+榕消得生片	rong xiao de sheng pian	1
+槐角丸大蜜丸	huai jiao wan da mi wan	1
+槐角丸水蜜丸	huai jiao wan shui mi wan	1
+槐角地榆丸	huai jiao di yu wan	1
+槟榔七味丸	bing lang qi wei wan	1
+槟榔十三味	bing lang shi san wei	1
+槟榔十三味丸	bing lang shi san wei wan	1
+槟榔四消大蜜丸	bing lang si xiao da mi wan	1
+槟榔四消水丸	bing lang si xiao shui wan	1
+槟榔四消蜜丸	bing lang si xiao mi wan	1
+槟榔花口服液	bing lang hua kou fu ye	1
+槟藿痛风口服液	bin huo tong feng kou fu ye	1
+槽形金属垫片	cao xing jin shu dian pian	1
+樟柳碱注射液	zhang liu jian zhu she ye	1
+樟硫炉洗剂	zhang liu lu xi ji	1
+橄榄晶冲剂	gan lan jing chong ji	1
+橄榄晶颗粒	gan lan jing ke li	1
+橘半枳术丸	ju ban zhi shu wan	1
+橘半止咳颗粒	ju ban zhi ke ke li	1
+橘皮汤主之	ju pi tang zhu zhi	1
+橘皮竹茹汤	ju pi zhu ru tang	1
+橘皮竹茹汤方	ju pi zhu ru tang fang	1
+橘红丸大蜜丸	ju hong wan da mi wan	1
+橘红丸水蜜丸	ju hong wan shui mi wan	1
+橘红化痰片	ju hong hua tan pian	1
+橘红枇杷片	ju hong pi pa pian	1
+橘红疝气丸	ju hong shan qi wan	1
+橘红痰咳颗粒	ju hong tan ke ke li	1
+橘红颗粒冲剂	ju hong ke li chong ji	1
+橘茴排石颗粒	ju hui pai shi ke li	1
+橘贝半夏颗粒	ju bei ban xia ke li	1
+橡皮生肌膏	xiang pi sheng ji gao	1
+次氯酸钠消毒剂	ci lv suan na xiao du ji	1
+次硝酸铋片	ci xiao suan bi pian	1
+次碳酸铋片	ci tan suan bi pian	1
+欣力康颗粒	xin li kang ke li	1
+欣力隆胶囊	xin li long jiao nang	1
+欧乃影注射液	ou nai ying zhu she ye	1
+欧乃派克注射液	ou nai pai ke zhu she ye	1
+欧博士止咳露	ou bo shi zhi ke lu	1
+欧苏注射液	ou su zhu she ye	1
+欧车前亲水胶	ou che qian qin shui jiao	1
+止吐六味散	zhi tu liu wei san	1
+止咳化痰口服液	zhi ke hua tan kou fu ye	1
+止咳喘热参片	zhi ke chuan re can pian	1
+止咳喘颗粒	zhi ke chuan ke li	1
+止咳宁嗽胶囊	zhi ke ning sou jiao nang	1
+止咳定喘片	zhi ke ding chuan pian	1
+止咳平喘膏	zhi ke ping chuan gao	1
+止咳枇杷口服液	zhi ke pi pa kou fu ye	1
+止咳枇杷合剂	zhi ke pi pa he ji	1
+止咳桔红颗粒	zhi ke ju hong ke li	1
+止咳梨煎膏	zhi ke li jian gao	1
+止咳梨糖浆	zhi ke li tang jiang	1
+止咳消痰片	zhi ke xiao tan pian	1
+止咳灵口服液	zhi ke ling kou fu ye	1
+止咳祛痰糖浆	zhi ke qu tan tang jiang	1
+止咳祛痰颗粒	zhi ke qu tan ke li	1
+止咳立效丸	zhi ke li xiao wan	1
+止喘灵口服液	zhi chuan ling kou fu ye	1
+止喘灵注射液	zhi chuan ling zhu she ye	1
+止嗽化痰丸	zhi sou hua tan wan	1
+止嗽咳喘宁糖浆	zhi sou ke chuan ning tang jiang	1
+止嗽安喘口服液	zhi sou an chuan kou fu ye	1
+止嗽定喘丸	zhi sou ding chuan wan	1
+止嗽定喘口服液	zhi sou ding chuan kou fu ye	1
+止嗽定喘浓缩丸	zhi sou ding chuan nong suo wan	1
+止嗽定喘片	zhi sou ding chuan pian	1
+止嗽立效丸	zhi sou li xiao wan	1
+止嗽立效胶囊	zhi sou li xiao jiao nang	1
+止嗽青果口服液	zhi sou qing guo kou fu ye	1
+止嗽青果片	zhi sou qing guo pian	1
+止客川贝末胶囊	zhi ke chuan bei mo jiao nang	1
+止泻保童颗粒	zhi xie bao tong ke li	1
+止泻利颗粒	zhi xie li ke li	1
+止泻灵糖浆	zhi xie ling tang jiang	1
+止泻灵颗粒	zhi xie ling ke li	1
+止消通脉胶囊	zhi xiao tong mai jiao nang	1
+止渴抗疲劳冲剂	zhi ke kang pi lao chong ji	1
+止痒洗剂	zhi yang xi ji	1
+止痒消炎王	zhi yang xiao yan wang	1
+止痛化症片	zhi tong hua zheng pian	1
+止痛化症胶囊	zhi tong hua zheng jiao nang	1
+止痛化胶囊	zhi tong hua jiao nang	1
+止痛紫金丸	zhi tong zi jin wan	1
+止痛风湿丸	zhi tong feng shi wan	1
+止痢七味散	zhi li qi wei san	1
+止痢十五味丸	zhi li shi wu wei wan	1
+止红肠辟丸	zhi hong chang pi wan	1
+止血复脉口服液	zhi xue fu mai kou fu ye	1
+止血宁胶囊	zhi xue ning jiao nang	1
+止血定痛片	zhi xue ding tong pian	1
+止血宝胶囊	zhi xue bao jiao nang	1
+止血宝颗粒	zhi xue bao ke li	1
+止血愈疡颗粒	zhi xue yu yang ke li	1
+止血护创膏	zhi xue hu chuang gao	1
+止血敏注射液	zhi xue min zhu she ye	1
+止血明目片	zhi xue ming mu pian	1
+止血灵胶囊	zhi xue ling jiao nang	1
+止血痛胶囊	zhi xue tong jiao nang	1
+止血祛瘀明目片	zhi xue qu yu ming mu pian	1
+止血纤维贴	zhi xue xian wei tie	1
+止血脑棉片	zhi xue nao mian pian	1
+止骨增生丸	zhi gu zeng sheng wan	1
+正伤消痛膏	zheng shang xiao tong gao	1
+正天丸水丸	zheng tian wan shui wan	1
+正心降脂片	zheng xin jiang zhi pian	1
+正柴胡饮冲剂	zheng chai hu yin chong ji	1
+正柴胡饮胶囊	zheng chai hu yin jiao nang	1
+正气天香散	zheng qi tian xiang san	1
+正清风痛宁	zheng qing feng tong ning	1
+正清风痛宁片	zheng qing feng tong ning pian	1
+正精风痛宁片	zheng jing feng tong ning pian	1
+正骨紫金丸	zheng gu zi jin wan	1
+正骨紫金丹	zheng gu zi jin dan	1
+正骨麻药方	zheng gu ma yao fang	1
+步长祛风止痛	bu chang qu feng zhi tong	1
+步长脑心通胶囊	bu chang nao xin tong jiao nang	1
+每伴清清宝	mei ban qing qing bao	1
+毒剧药散剂	du ju yao san ji	1
+毒性中药饮片	du xing zhong yao yin pian	1
+毒毛花苷注射液	du mao hua gan zhu she ye	1
+毒素类毒素合剂	du su lei du su he ji	1
+比卡鲁胺片	bi ka lu an pian	1
+比卡鲁胺胶囊	bi ka lu an jiao nang	1
+比拜克胶囊	bi bai ke jiao nang	1
+比沙可啶栓	bi sha ke ding shuan	1
+比沙可啶片	bi sha ke ding pian	1
+比索洛尔片	bi suo luo er pian	1
+毛叶草芍药	mao ye cao shao yao	1
+毛果芸香碱片	mao guo yun xiang jian pian	1
+毛皮护甲片	mao pi hu jia pian	1
+毛鸡补血酒	mao ji bu xue jiu	1
+民间瓦罐煨汤	min jian wa guan wei tang	1
+气滞胃痛冲剂	qi zhi wei tong chong ji	1
+气滞胃痛片	qi zhi wei tong pian	1
+气滞胃痛胶囊	qi zhi wei tong jiao nang	1
+气血双生口服液	qi xue shuang sheng kou fu ye	1
+气血双补膏	qi xue shuang bu gao	1
+气血和胶囊	qi xue he jiao nang	1
+气血康口服液	qi xue kang kou fu ye	1
+气血春口服液	qi xue chun kou fu ye	1
+氘瑞米德韦	dao rui mi de wei	1
+氟伏沙明片	fu fu sha ming pian	1
+氟伐他汀胶囊	fu fa ta ting jiao nang	1
+氟伐他汀钠胶囊	fu fa ta ting na jiao nang	1
+氟化钠甘油糊剂	fu hua na gan you hu ji	1
+氟化钠糊剂	fu hua na hu ji	1
+氟吗西尼注射液	fu ma xi ni zhu she ye	1
+氟哌利多注射液	fu pai li duo zhu she ye	1
+氟哌啶注射液	fu pai ding zhu she ye	1
+氟哌啶醇注射液	fu pai ding chun zhu she ye	1
+氟唑帕利	fu zuo pa li	1
+氟嘧啶霜剂	fu mi ding shuang ji	1
+氟基表面活性剂	fu ji biao mian huo xing ji	1
+氟奋乃静注射液	fu fen nai jing zhu she ye	1
+氟奋乃静片	fu fen nai jing pian	1
+氟尿嘧啶乳剂	fu niao mi ding ru ji	1
+氟尿嘧啶口服乳	fu niao mi ding kou fu ru	1
+氟尿嘧啶口服液	fu niao mi ding kou fu ye	1
+氟尿嘧啶注射液	fu niao mi ding zhu she ye	1
+氟尿嘧啶片	fu niao mi ding pian	1
+氟尿嘧啶软膏	fu niao mi ding ruan gao	1
+氟康唑分散片	fu kang zuo fen san pian	1
+氟康唑气雾剂	fu kang zuo qi wu ji	1
+氟桂利嗪片	fu gui li qin pian	1
+氟桂利嗪胶囊	fu gui li qin jiao nang	1
+氟桂嗪胶囊	fu gui qin jiao nang	1
+氟比洛芬片	fu bi luo fen pian	1
+氟比洛芬缓释片	fu bi luo fen huan shi pian	1
+氟氯西林胶囊	fu lv xi lin jiao nang	1
+氟氯西林钠胶囊	fu lv xi lin na jiao nang	1
+氟泽雷塞	fu ze lei sai	1
+氟罗沙星分散片	fu luo sha xing fen san pian	1
+氟罗沙星片	fu luo sha xing pian	1
+氟罗沙星胶囊	fu luo sha xing jiao nang	1
+氟胞嘧啶注射液	fu bao mi ding zhu she ye	1
+氟芬那酸丁酯	fu fen na suan ding zhi	1
+氟芬那酸片	fu fen na suan pian	1
+氟芬那酸胶囊	fu fen na suan jiao nang	1
+氟表面活性剂	fu biao mian huo xing ji	1
+氟西汀分散片	fu xi ting fen san pian	1
+氟西泮胶囊	fu xi pan jiao nang	1
+氟轻松搽剂	fu qing song cha ji	1
+氟轻松软膏	fu qing song ruan gao	1
+氟马替尼	fu ma ti ni	1
+氟马西尼注射液	fu ma xi ni zhu she ye	1
+氢化催化剂	qing hua cui hua ji	1
+氢化可的松软膏	qing hua ke di song ruan gao	1
+氢化泼尼松软膏	qing hua po ni song ruan gao	1
+氢氧化钙糊剂	qing yang hua gai hu ji	1
+氢氯吡格片	qing lv bi ge pian	1
+氢溴酸樟柳碱片	qing xiu suan zhang liu jian pian	1
+氦丁烷合剂	hai ding wan he ji	1
+氧化樟脑注射液	yang hua zhang nao zhu she ye	1
+氧化酶纸片	yang hua mei zhi pian	1
+氧化锌搽剂	yang hua xin cha ji	1
+氧化锌洗剂	yang hua xin xi ji	1
+氧化锌硫软膏	yang hua xin liu ruan gao	1
+氧氟沙星含片	yang fu sha xing han pian	1
+氧氟沙星注射液	yang fu sha xing zhu she ye	1
+氧氟沙星缓释片	yang fu sha xing huan shi pian	1
+氧氟沙星耳液	yang fu sha xing er ye	1
+氧氟沙星软膏	yang fu sha xing ruan gao	1
+氧烯洛尔片	yang xi luo er pian	1
+氧罗沙星注射液	yang luo sha xing zhu she ye	1
+氨丁三醇注射液	an ding san chun zhu she ye	1
+氨力农注射液	an li nong zhu she ye	1
+氨咖柳胺片	an ka liu an pian	1
+氨咖麻敏胶囊	an ka ma min jiao nang	1
+氨咖黄敏口服液	an ka huang min kou fu ye	1
+氨咖黄敏片	an ka huang min pian	1
+氨啡咖敏片	an fei ka min pian	1
+氨基丁酸拮抗剂	an ji ding suan jie kang ji	1
+氨基丁酸激动剂	an ji ding suan ji dong ji	1
+氨基己磺酸片	an ji ji huang suan pian	1
+氨基己酸注射液	an ji ji suan zhu she ye	1
+氨基己酸片	an ji ji suan pian	1
+氨基已酸注射液	an ji yi suan zhu she ye	1
+氨基葡萄糖片	an ji pu tao tang pian	1
+氨基葡萄糖胶囊	an ji pu tao tang jiao nang	1
+氨基蝶呤片	an ji die ling pian	1
+氨基酮戊酸制剂	an ji tong wu suan zhi ji	1
+氨基酸螯合钙胶囊	an ji suan ao he gai jiao nang	1
+氨愈美麻分散片	an yu mei ma fen san pian	1
+氨愈美麻片	an yu mei ma pian	1
+氨杞康口服液	an qi kang kou fu ye	1
+氨林酚咖胶囊	an lin fen ka jiao nang	1
+氨氯地平片	an lv di ping pian	1
+氨氯地平胶囊	an lv di ping jiao nang	1
+氨溴特罗口服液	an xiu te luo kou fu ye	1
+氨溴索口服溶液	an xiu suo kou fu rong ye	1
+氨溴索缓释胶囊	an xiu suo huan shi jiao nang	1
+氨溴索葡萄糖	an xiu suo pu tao tang	1
+氨甲环酸片	an jia huan suan pian	1
+氨甲环酸胶囊	an jia huan suan jiao nang	1
+氨甲苯酸注射液	an jia ben suan zhu she ye	1
+氨甲苯酸片	an jia ben suan pian	1
+氨碘肽注射液	an dian tai zhu she ye	1
+氨碘肽滴眼液	an dian tai di yan ye	1
+氨糖美辛肠溶片	an tang mei xin chang rong pian	1
+氨羧络合剂	an suo luo he ji	1
+氨肽素硫酸锌片	an tai su liu suan xin pian	1
+氨芬伪麻那敏片	an fen wei ma na min pian	1
+氨苄哌替啶	an bian pai ti ding	1
+氨苄毒霉素	an bian du mei su	1
+氨苄西林丙磺舒	an bian xi lin bing huang shu	1
+氨苄西林栓	an bian xi lin shuan	1
+氨苄西林片	an bian xi lin pian	1
+氨苄西林颗粒	an bian xi lin ke li	1
+氨苄青霉素钠	an bian qing mei su na	1
+氨苄青霉素钠栓	an bian qing mei su na shuan	1
+氨苯伪麻片	an ben wei ma pian	1
+氨苯蝶啶片	an ben die ding pian	1
+氨茶碱缓释片	an cha jian huan shi pian	1
+氨茶缓控释片	an cha huan kong shi pian	1
+氨酚伪麻分散片	an fen wei ma fen san pian	1
+氨酚伪麻咀嚼片	an fen wei ma ju jue pian	1
+氨酚伪麻氯汀片	an fen wei ma lv ting pian	1
+氨酚伪麻滴剂	an fen wei ma di ji	1
+氨酚伪麻美芬	an fen wei ma mei fen	1
+氨酚伪麻美那敏	an fen wei ma mei na min	1
+氨酚伪麻那敏	an fen wei ma na min	1
+氨酚伪麻颗粒	an fen wei ma ke li	1
+氨酚匹林咖啡因	an fen pi lin ka fei yin	1
+氨酚匹林咖啡因片	an fen pi lin ka fei yin pian	1
+氨酚咖匹林	an fen ka pi lin	1
+氨酚咖匹林片	an fen ka pi lin pian	1
+氨酚咖敏片	an fen ka min pian	1
+氨酚咖那敏	an fen ka na min	1
+氨酚咖那敏片	an fen ka na min pian	1
+氨酚咖黄烷胺片	an fen ka huang wan an pian	1
+氨酚巴妥片	an fen ba tuo pian	1
+氨酚异丙嗪	an fen yi bing qin	1
+氨酚待因号片	an fen dai yin hao pian	1
+氨酚拉明口服液	an fen la ming kou fu ye	1
+氨酚拉明片	an fen la ming pian	1
+氨酚曲马多	an fen qu ma duo	1
+氨酚曲麻片	an fen qu ma pian	1
+氨酚柴胡注射液	an fen chai hu zhu she ye	1
+氨酚比林注射液	an fen bi lin zhu she ye	1
+氨酚氯宗分散片	an fen lv zong fen san pian	1
+氨酚氯汀伪麻片	an fen lv ting wei ma pian	1
+氨酚美芬伪麻	an fen mei fen wei ma	1
+氨酚羟考酮片	an fen qiang kao tong pian	1
+氨酚羟考酮胶囊	an fen qiang kao tong jiao nang	1
+氨酚那敏颗粒	an fen na min ke li	1
+氨酚麻美糖浆	an fen ma mei tang jiang	1
+氨酚黄那敏片	an fen huang na min pian	1
+氨酚黄那敏颗粒	an fen huang na min ke li	1
+氨酪酸注射液	an lao suan zhu she ye	1
+氨酪酸调节剂	an lao suan tiao jie ji	1
+氨酰心安片	an xian xin an pian	1
+氨钾环酸注射液	an jia huan suan zhu she ye	1
+氨钾环酸片	an jia huan suan pian	1
+氨钾环酸胶囊	an jia huan suan jiao nang	1
+氨鲁米特片	an lu mi te pian	1
+氮卓斯汀鼻喷剂	dan zhuo si ting bi pen ji	1
+氮普噻吨注射液	dan pu sai dun zhu she ye	1
+氮芥注射液	dan jie zhu she ye	1
+氮酮康唑滴耳液	dan tong kang zuo di er ye	1
+氯丙咪嗪片	lv bing mi qin pian	1
+氯丙咪注射液	lv bing mi zhu she ye	1
+氯丙嗪注射液	lv bing qin zhu she ye	1
+氯丙那林片	lv bing na lin pian	1
+氯化亚铊注射液	lv hua ya ta zhu she ye	1
+氯化氨基汞软膏	lv hua an ji gong ruan gao	1
+氯化钙注射液	lv hua gai zhu she ye	1
+氯化钙试剂	lv hua gai shi ji	1
+氯化钾口服溶液	lv hua jia kou fu rong ye	1
+氯化钾控释片	lv hua jia kong shi pian	1
+氯化铵合剂	lv hua an he ji	1
+氯化铵基汞软膏	lv hua an ji gong ruan gao	1
+氯吡格雷片	lv bi ge lei pian	1
+氯咖黄敏片	lv ka huang min pian	1
+氯咖黄敏胶囊	lv ka huang min jiao nang	1
+氯咪帕明片	lv mi pa ming pian	1
+氯唑沙宗片	lv zuo sha zong pian	1
+氯唑沙宗胶囊	lv zuo sha zong jiao nang	1
+氯唑西林钠胶囊	lv zuo xi lin na jiao nang	1
+氯屈膦酸二钠片	lv qu lin suan er na pian	1
+氯己定含漱剂	lv ji ding han shu ji	1
+氯普噻吨注射液	lv pu sai dun zhu she ye	1
+氯普噻吨片	lv pu sai dun pian	1
+氯氟舒松涂剂	lv fu shu song tu ji	1
+氯氟舒松软膏	lv fu shu song ruan gao	1
+氯氧喹胶囊	lv yang kui jiao nang	1
+氯法齐明软胶囊	lv fa qi ming ruan jiao nang	1
+氯波必利片	lv bo bi li pian	1
+氯环利嗪片	lv huan li qin pian	1
+氯甲环酸胶囊	lv jia huan suan jiao nang	1
+氯硝安定片	lv xiao an ding pian	1
+氯硝柳胺片	lv xiao liu an pian	1
+氯硝西泮注射液	lv xiao xi pan zhu she ye	1
+氯米帕明注射液	lv mi pa ming zhu she ye	1
+氯米帕明片	lv mi pa ming pian	1
+氯胺酮注射液	lv an tong zhu she ye	1
+氯膦酸二钠片	lv lin suan er na pian	1
+氯芬待因复方片	lv fen dai yin fu fang pian	1
+氯芬待因片	lv fen dai yin pian	1
+氯芬那酸片	lv fen na suan pian	1
+氯苯那敏注射液	lv ben na min zhu she ye	1
+氯苯那敏片	lv ben na min pian	1
+氯诺昔康分散片	lv nuo xi kang fen san pian	1
+氯诺昔康片	lv nuo xi kang pian	1
+氯贝丁酯胶囊	lv bei ding zhi jiao nang	1
+氯贝酸铝片	lv bei suan lv pian	1
+氯酚待因复方片	lv fen dai yin fu fang pian	1
+氯铂酸催化剂	lv bo suan cui hua ji	1
+氯雷他定分散片	lv lei ta ding fen san pian	1
+氯雷他定泡腾片	lv lei ta ding pao teng pian	1
+氯雷伪麻缓释片	lv lei wei ma huan shi pian	1
+氯霉素搽剂	lv mei su cha ji	1
+氯霉素泼尼松片	lv mei su po ni song pian	1
+氯霉素滴耳液	lv mei su di er ye	1
+氯霉素甘油滴耳液	lv mei su gan you di er ye	1
+氯霉素软胶囊	lv mei su ruan jiao nang	1
+水合氯醛口服液	shui he lv quan kou fu ye	1
+水合氯醛合剂	shui he lv quan he ji	1
+水基钻井液	shui ji zuan jing ye	1
+水性浸出制剂	shui xing jin chu zhi ji	1
+水扬酸软膏	shui yang suan ruan gao	1
+水杨酸咪唑片	shui yang suan mi zuo pian	1
+水杨酸复合洗剂	shui yang suan fu he xi ji	1
+水杨酸搽剂	shui yang suan cha ji	1
+水杨酸涂剂	shui yang suan tu ji	1
+水杨酸滴耳液	shui yang suan di er ye	1
+水杨酸苯酚软膏	shui yang suan ben fen ruan gao	1
+水杨酸钠片	shui yang suan na pian	1
+水杨酸镁片	shui yang suan mei pian	1
+水杨酸镁胶囊	shui yang suan mei jiao nang	1
+水牛角解毒丸	shui niu jiao jie du wan	1
+水线和胃颗粒	shui xian he wei ke li	1
+水解蛋白口服液	shui jie dan bai kou fu ye	1
+水解蛋白注射液	shui jie dan bai zhu she ye	1
+水陆二仙汤	shui lu er xian tang	1
+水陆二味丸	shui lu er wei wan	1
+水陆二味片	shui lu er wei pian	1
+水飞蓟素胶囊	shui fei ji su jiao nang	1
+永隆驱风油	yong long qu feng you	1
+永龙号驱风油	yong long hao qu feng you	1
+永龙感冒片	yong long gan mao pian	1
+永龙正红花油	yong long zheng hong hua you	1
+永龙驱风油	yong long qu feng you	1
+求偶素软膏	qiu ou su ruan gao	1
+汇仁乌鸡白凤丸	hui ren wu ji bai feng wan	1
+汇仁氧氟沙星片	hui ren yang fu sha xing pian	1
+汇仁阿奇霉素	hui ren a qi mei su	1
+汇克感冒片	hui ke gan mao pian	1
+汉肌松注射液	han ji song zhu she ye	1
+汉防己甲素片	han fang ji jia su pian	1
+汞溴红药水	gong xiu hong yao shui	1
+江南卷柏片	jiang nan juan bai pian	1
+沉香利气丸	chen xiang li qi wan	1
+沉香化气片	chen xiang hua qi pian	1
+沉香十七味	chen xiang shi qi wei	1
+沉香四宝丸	chen xiang si bao wan	1
+沉香安神散	chen xiang an shen san	1
+沉香理气丸	chen xiang li qi wan	1
+沉香舒气丸	chen xiang shu qi wan	1
+沉香舒郁丸	chen xiang shu yu wan	1
+沉香舒郁片	chen xiang shu yu pian	1
+沉香降气丸	chen xiang jiang qi wan	1
+沙丁胺醇注射液	sha ding an chun zhu she ye	1
+沙丁胺醇片	sha ding an chun pian	1
+沙丁胺醇缓释片	sha ding an chun huan shi pian	1
+沙丁胺醇胶囊	sha ding an chun jiao nang	1
+沙丁醇雾剂	sha ding chun wu ji	1
+沙利度胺片	sha li du an pian	1
+沙刺油软胶囊	sha ci you ruan jiao nang	1
+沙参止咳汤	sha shen zhi ke tang	1
+沙参玉竹猪皮汤	sha shen yu zhu zhu pi tang	1
+沙参麦门冬汤	sha shen mai men dong tang	1
+沙梅消渴胶囊	sha mei xiao ke jiao nang	1
+沙棘干乳剂	sha ji gan ru ji	1
+沙棘籽油口服液	sha ji zi you kou fu ye	1
+沙棘籽油胶丸	sha ji zi you jiao wan	1
+沙棘籽油软胶囊	sha ji zi you ruan jiao nang	1
+沙芬伪麻咀嚼片	sha fen wei ma ju jue pian	1
+沙雷肽酶片	sha lei tai mei pian	1
+沥水调脂胶囊	li shui diao zhi jiao nang	1
+河车大造胶囊	he che da zao jiao nang	1
+油基压裂液	you ji ya lie ye	1
+油性凝胶剂	you xing ning jiao ji	1
+治伤消瘀丸水丸	zhi shang xiao yu wan shui wan	1
+治伤跌打丸	zhi shang die da wan	1
+治偏痛胶囊	zhi pian tong jiao nang	1
+治咳川贝枇杷	zhi ke chuan bei pi pa	1
+治咳枇杷露	zhi ke pi pa lu	1
+治带片	zhi dai pian	1
+治感佳胶囊	zhi gan jia jiao nang	1
+治感灵颗粒	zhi gan ling ke li	1
+治湿平胃丸	zhi shi ping wei wan	1
+治疗用肉毒毒素	zhi liao yong rou du du su	1
+治疝茴香丸	zhi shan hui xiang wan	1
+治糜灵泡腾片	zhi mi ling pao teng pian	1
+治裂护肤膏	zhi lie hu fu gao	1
+治近宁眼药水	zhi jin ning yan yao shui	1
+泊那替尼	po na ti ni	1
+泌尿宁颗粒	mi niao ning ke li	1
+泌感口服液	mi gan kou fu ye	1
+泌石通胶囊	mi shi tong jiao nang	1
+法制半夏曲	fa zhi ban xia qu	1
+法可林滴眼液	fa ke lin di yan ye	1
+法式龙虾浓汤	fa shi long xia nong tang	1
+法斯通凝胶	fa si tong ning jiao	1
+法益宁塑料安瓿	fa yi ning su liao an bu	1
+法莫替丁冻干	fa mo ti ding dong gan	1
+法莫替丁分散片	fa mo ti ding fen san pian	1
+法莫替丁散	fa mo ti ding san	1
+法莫替丁注射液	fa mo ti ding zhu she ye	1
+法莫替丁片	fa mo ti ding pian	1
+法莫替丁缓释片	fa mo ti ding huan shi pian	1
+法莫替丁胶囊	fa mo ti ding jiao nang	1
+法莫替丁葡萄糖	fa mo ti ding pu tao tang	1
+法莫替丁钙镁	fa mo ti ding gai mei	1
+法莫替丁颗粒	fa mo ti ding ke li	1
+泛影葡胺注射液	fan ying pu an zhu she ye	1
+泛影葡胺胶液	fan ying pu an jiao ye	1
+泛影酸钠注射液	fan ying suan na zhu she ye	1
+泛昔洛韦胶囊	fan xi luo wei jiao nang	1
+泛昔洛韦颗粒	fan xi luo wei ke li	1
+泛硫乙胺片	fan liu yi an pian	1
+泛硫乙胺胶囊	fan liu yi an jiao nang	1
+泡腾性冲剂	pao teng xing chong ji	1
+泡腾颗粒剂	pao teng ke li ji	1
+波纹金属垫片	bo wen jin shu dian pian	1
+注射曲克芦丁	zhu she qu ke lu ding	1
+注射液尼麦角林	zhu she ye ni mai jiao lin	1
+注射用丁卡因	zhu she yong ding ka yin	1
+注射用丹参	zhu she yong dan shen	1
+注射用乳剂	zhu she yong ru ji	1
+注射用亚胺醌	zhu she yong ya an kun	1
+注射用利他林	zhu she yong li ta lin	1
+注射用利福平	zhu she yong li fu ping	1
+注射用加贝酯	zhu she yong jia bei zhi	1
+注射用去铁胺	zhu she yong qu tie an	1
+注射用吡多胺	zhu she yong bi duo an	1
+注射用呋塞米	zhu she yong fu sai mi	1
+注射用哌甲酯	zhu she yong pai jia zhi	1
+注射用四环素	zhu she yong si huan su	1
+注射用天麻素	zhu she yong tian ma su	1
+注射用奥硝唑	zhu she yong ao xiao zuo	1
+注射用川芎嗪	zhu she yong chuan xiong qin	1
+注射用巴曲亭	zhu she yong ba qu ting	1
+注射用干扰素	zhu she yong gan rao su	1
+注射用平阳星	zhu she yong ping yang xing	1
+注射用异烟肼	zhu she yong yi yan jing	1
+注射用抑肽酶	zhu she yong yi tai mei	1
+注射用氨力农	zhu she yong an li nong	1
+注射用氨磷汀	zhu she yong an lin ting	1
+注射用清开灵	zhu she yong qing kai ling	1
+注射用溶媒	zhu she yong rong mei	1
+注射用烟酰胺	zhu she yong yan xian an	1
+注射用甲强龙	zhu she yong jia qiang long	1
+注射用甲硝唑	zhu she yong jia xiao zuo	1
+注射用甲钴胺	zhu she yong jia gu an	1
+注射用硝卡芥	zhu she yong xiao ka jie	1
+注射用科博肽	zhu she yong ke bo tai	1
+注射用立芷雪	zhu she yong li zhi xue	1
+注射用红霉素	zhu she yong hong mei su	1
+注射用纤溶酶	zhu she yong xian rong mei	1
+注射用维生素	zhu she yong wei sheng su	1
+注射用缩宫素	zhu she yong suo gong su	1
+注射用肌苷	zhu she yong ji gan	1
+注射用肝复肽	zhu she yong gan fu tai	1
+注射用胶原酶	zhu she yong jiao yuan mei	1
+注射用脑心康	zhu she yong nao xin kang	1
+注射用苦参素	zhu she yong ku shen su	1
+注射用菌必治	zhu she yong jun bi zhi	1
+注射用蜂毒	zhu she yong feng du	1
+注射用血塞通	zhu she yong xue sai tong	1
+注射用辅酶	zhu she yong fu mei	1
+注射用通脉脂	zhu she yong tong mai zhi	1
+注射用链霉素	zhu she yong lian mei su	1
+注射用阿霉素	zhu she yong a mei su	1
+注射用降纤酶	zhu she yong jiang xian mei	1
+泮库溴铵注射液	pan ku xiu an zhu she ye	1
+泮托拉唑注射液	pan tuo la zuo zhu she ye	1
+泮托拉唑片	pan tuo la zuo pian	1
+泮托拉唑钠胶囊	pan tuo la zuo na jiao nang	1
+泰山盘石散	tai shan pan shi san	1
+泰山磐石散	tai shan pan shi san	1
+泰瑞西利	tai rui xi li	1
+泰诺宁康胶囊	tai nuo ning kang jiao nang	1
+泻停封胶囊	xie ting feng jiao nang	1
+泻心导赤丸	xie xin dao chi wan	1
+泻火解毒片	xie huo jie du pian	1
+泻热口服液	xie re kou fu ye	1
+泻痢保童丸	xie li bao tong wan	1
+泻痢固肠片	xie li gu chang pian	1
+泻痢消胶囊	xie li xiao jiao nang	1
+泻肝安神丸	xie gan an shen wan	1
+泻肝安神胶囊	xie gan an shen jiao nang	1
+泻肺定喘片	xie fei ding chuan pian	1
+泼尼松尿素乳膏	po ni song niao su ru gao	1
+泼尼松滴眼液	po ni song di yan ye	1
+泼尼松龙含漱水	po ni song long han shu shui	1
+泼尼松龙注射液	po ni song long zhu she ye	1
+泼尼松龙片	po ni song long pian	1
+泼尼松龙软膏	po ni song long ruan gao	1
+泽尼达妥单抗	ze ni da tuo dan kang	1
+泽桂癃爽片	ze gui long shuang pian	1
+泽桂癃爽胶囊	ze gui long shuang jiao nang	1
+泽沃基奥仑赛	ze wo ji ao lun sai	1
+泽菲注射液	ze fei zhu she ye	1
+泽贝妥单抗	ze bei tuo dan kang	1
+洁尔舒洗剂	jie er shu xi ji	1
+洁尔阴洗液合装	jie er yin xi ye he zhuang	1
+洁康宁喷雾剂	jie kang ning pen wu ji	1
+洁康舒洗剂	jie kang shu xi ji	1
+洁牙抛光膏	jie ya pao guang gao	1
+洁白丸水蜜丸	jie bai wan shui mi wan	1
+洁而美洗液	jie er mei xi ye	1
+洁肤净洗剂	jie fu jing xi ji	1
+洁阴止痒洗液	jie yin zhi yang xi ye	1
+洁阴舒洗液	jie yin shu xi ye	1
+洋参五加口服液	yang shen wu jia kou fu ye	1
+洋参保肺口服液	yang shen bao fei kou fu ye	1
+洋参保肺颗粒	yang shen bao fei ke li	1
+洋参炖鸡汤	yang shen dun ji tang	1
+洋地黄毒苷	yang di huang du gan	1
+洋地黄毒苷片	yang di huang du gan pian	1
+洗必泰口胶	xi bi tai kou jiao	1
+洗必泰痔疮栓	xi bi tai zhi chuang shuan	1
+洛伐他汀分散	luo fa ta ting fen san	1
+洛伐他汀分散片	luo fa ta ting fen san pian	1
+洛伐他汀片	luo fa ta ting pian	1
+洛伐他汀胶囊	luo fa ta ting jiao nang	1
+洛伐他汀颗粒	luo fa ta ting ke li	1
+洛哌丁胺片	luo pai ding an pian	1
+洛哌丁胺胶囊	luo pai ding an jiao nang	1
+洛哌丁胺颗粒	luo pai ding an ke li	1
+洛布桑口服液	luo bu sang kou fu ye	1
+洛布桑胶囊	luo bu sang jiao nang	1
+洛度沙胺滴眼液	luo du sha an di yan ye	1
+洛拉替尼	luo la ti ni	1
+洛索洛芬钠胶囊	luo suo luo fen na jiao nang	1
+洛索洛芬钠颗粒	luo suo luo fen na ke li	1
+洛美沙星乳膏	luo mei sha xing ru gao	1
+洛美沙星注射液	luo mei sha xing zhu she ye	1
+洛美沙星滴眼液	luo mei sha xing di yan ye	1
+洛美沙星滴耳液	luo mei sha xing di er ye	1
+洛美沙星片	luo mei sha xing pian	1
+洛美沙星胶囊	luo mei sha xing jiao nang	1
+洛美沙星颗粒	luo mei sha xing ke li	1
+洛芬伪麻片	luo fen wei ma pian	1
+洛芬待因缓释片	luo fen dai yin huan shi pian	1
+洛芬葡锌那敏	luo fen pu xin na min	1
+洛莫司汀胶囊	luo mo si ting jiao nang	1
+洛贝林注射液	luo bei lin zhu she ye	1
+洛非西定片	luo fei xi ding pian	1
+津力达口服液	jin li da kou fu ye	1
+活力源薄膜衣片	huo li yuan bao mo yi pian	1
+活心丸水丸	huo xin wan shui wan	1
+活性钙冲剂	huo xing gai chong ji	1
+活络健身液	huo luo jian shen ye	1
+活络效灵丹	huo luo xiao ling dan	1
+活络效灵汤	huo luo xiao ling tang	1
+活络消痛片	huo luo xiao tong pian	1
+活络通口服液	huo luo tong kou fu ye	1
+活血健骨片	huo xue jian gu pian	1
+活血化瘀丸	huo xue hua yu wan	1
+活血壮筋丸丹	huo xue zhuang jin wan dan	1
+活血壮筋丹	huo xue zhuang jin dan	1
+活血安痛酒	huo xue an tong jiu	1
+活血浓炎丸	huo xue nong yan wan	1
+活血消痛酊	huo xue xiao tong ding	1
+活血理伤丸	huo xue li shang wan	1
+活血益痔酊	huo xue yi zhi ding	1
+活血舒筋酊	huo xue shu jin ding	1
+活血解痛膏	huo xue jie tong gao	1
+活血通络口服液	huo xue tong luo kou fu ye	1
+活血通络片	huo xue tong luo pian	1
+活血通脉胶囊	huo xue tong mai jiao nang	1
+活血降浊口服液	huo xue jiang zhuo kou fu ye	1
+活血风寒膏	huo xue feng han gao	1
+派安普利单抗	pai an pu li dan kang	1
+流脑多糖体疫苗	liu nao duo tang ti yi miao	1
+济生万应锭	ji sheng wan ying ding	1
+济生圣气丸	ji sheng sheng qi wan	1
+济生橘核丸	ji sheng ju he wan	1
+济生肾气片	ji sheng shen qi pian	1
+浓人工肾透析液	nong ren gong shen tou xi ye	1
+浓替硝唑含漱液	nong ti xiao zuo han shu ye	1
+浓柏灵口服液	nong bai ling kou fu ye	1
+浓氯化钠注射液	nong lv hua na zhu she ye	1
+浓煤焦油溶液	nong mei jiao you rong ye	1
+浓甲硝唑含漱液	nong jia xiao zuo han shu ye	1
+浓维生素注射液	nong wei sheng su zhu she ye	1
+浓缩养荣丸	nong suo yang rong wan	1
+浓缩水牛角片	nong suo shui niu jiao pian	1
+浓缩水牛角颗粒	nong suo shui niu jiao ke li	1
+浓缩益肾蠲痹丸	nong suo yi shen juan bi wan	1
+浓芳香水剂	nong fang xiang shui ji	1
+浮翳坠翳丸	fu yi zhui yi wan	1
+浮萍银翘汤	fu ping yin qiao tang	1
+海他西林钾	hai ta xi lin jia	1
+海墨止血片	hai mo zhi xue pian	1
+海天益肾胶囊	hai tian yi shen jiao nang	1
+海巴明青霉素	hai ba ming qing mei su	1
+海巴青霉素	hai ba qing mei su	1
+海普宁注射液	hai pu ning zhu she ye	1
+海洋胃药丸	hai yang wei yao wan	1
+海浮石滑石散	hai fu shi hua shi san	1
+海珠喘息定	hai zhu chuan xi ding	1
+海珠神滴眼液	hai zhu shen di yan ye	1
+海益元口服液	hai yi yuan kou fu ye	1
+海索那林片	hai suo na lin pian	1
+海茸益肾胶囊	hai rong yi shen jiao nang	1
+海藏五饮汤	hai cang wu yin tang	1
+海藏当归丸	hai cang dang gui wan	1
+海藏紫菀散	hai cang zi wan san	1
+海藻散坚丸	hai zao san jian wan	1
+海藻溃坚丸	hai zao kui jian wan	1
+海藻玉壶汤	hai zao yu hu tang	1
+海藻酸钠软膏	hai zao suan na ruan gao	1
+海蛇天麻酒	hai she tian ma jiu	1
+海贝胃疡胶囊	hai bei wei yang jiao nang	1
+海马万应膏	hai ma wan ying gao	1
+海马全蝎丸	hai ma quan xie wan	1
+海马强肾丸	hai ma qiang shen wan	1
+海马舒活膏	hai ma shu huo gao	1
+海麒舒肝胶囊	hai qi shu gan jiao nang	1
+海龙胶口服液	hai long jiao kou fu ye	1
+海龙蛤蚧口服液	hai long ge jie kou fu ye	1
+消下破血汤	xiao xia po xue tang	1
+消中保中丸	xiao zhong bao zhong wan	1
+消乳散结胶囊	xiao ru san jie jiao nang	1
+消乳癖胶囊	xiao ru pi jiao nang	1
+消伤痛搽剂	xiao shang tong cha ji	1
+消凝大丸子	xiao ning da wan zi	1
+消咳喘片	xiao ke chuan pian	1
+消咳喘胶囊	xiao ke chuan jiao nang	1
+消咳喘颗粒	xiao ke chuan ke li	1
+消咳平喘口服液	xiao ke ping chuan kou fu ye	1
+消咳止咳糖浆	xiao ke zhi ke tang jiang	1
+消导二陈汤	xiao dao er chen tang	1
+消旋卡多曲片	xiao xuan ka duo qu pian	1
+消旋卡多曲胶囊	xiao xuan ka duo qu jiao nang	1
+消旋吗拉胺	xiao xuan ma la an	1
+消暑十全散	xiao shu shi quan san	1
+消朦片	xiao meng pian	1
+消栓再造丸水丸	xiao shuan zai zao wan shui wan	1
+消栓肠溶胶囊	xiao shuan chang rong jiao nang	1
+消栓胶囊肠溶	xiao shuan jiao nang chang rong	1
+消栓通冲剂	xiao shuan tong chong ji	1
+消栓通络胶囊	xiao shuan tong luo jiao nang	1
+消栓通络颗粒	xiao shuan tong luo ke li	1
+消栓通颗粒	xiao shuan tong ke li	1
+消核灵胶囊	xiao he ling jiao nang	1
+消核片	xiao he pian	1
+消毒化癍汤	xiao du hua ban tang	1
+消毒圣神汤	xiao du sheng shen tang	1
+消毒定痛散	xiao du ding tong san	1
+消毒弹性创可贴	xiao du tan xing chuang ke tie	1
+消毒犀角饮	xiao du xi jiao yin	1
+消水导滞丸	xiao shui dao zhi wan	1
+消洁防疤液	xiao jie fang ba ye	1
+消淋败毒丸	xiao lin bai du wan	1
+消淋败毒散	xiao lin bai du san	1
+消渴停胶囊	xiao ke ting jiao nang	1
+消渴灵薄膜衣片	xiao ke ling bao mo yi pian	1
+消渴灵颗粒	xiao ke ling ke li	1
+消火解毒丸	xiao huo jie du wan	1
+消炎利胆滴丸	xiao yan li dan di wan	1
+消炎利胆胶囊	xiao yan li dan jiao nang	1
+消炎利胆软胶囊	xiao yan li dan ruan jiao nang	1
+消炎利胆颗粒	xiao yan li dan ke li	1
+消炎化毒汤	xiao yan hua du tang	1
+消炎止咳口服液	xiao yan zhi ke kou fu ye	1
+消炎止带外洗液	xiao yan zhi dai wai xi ye	1
+消炎止痢丸	xiao yan zhi li wan	1
+消炎止痢灵	xiao yan zhi li ling	1
+消炎治脓膏	xiao yan zhi nong gao	1
+消炎灵胶囊	xiao yan ling jiao nang	1
+消炎生肌膏	xiao yan sheng ji gao	1
+消炎解痛巴布膏	xiao yan jie tong ba bu gao	1
+消疣口服液	xiao you kou fu ye	1
+消疣灵注射液	xiao you ling zhu she ye	1
+消疮口服液	xiao chuang kou fu ye	1
+消疲灵颗粒	xiao pi ling ke li	1
+消疳败毒散	xiao gan bai du san	1
+消症口服液	xiao zheng kou fu ye	1
+消症扶正口服液	xiao zheng fu zheng kou fu ye	1
+消症益肝片	xiao zheng yi gan pian	1
+消痈提毒膏	xiao yong ti du gao	1
+消痈散毒汤	xiao yong san du tang	1
+消痔千金散	xiao zhi qian jin san	1
+消痔注射液	xiao zhi zhu she ye	1
+消痞阿魏丸	xiao pi a wei wan	1
+消瘀定痛膏	xiao yu ding tong gao	1
+消瘀康胶囊	xiao yu kang jiao nang	1
+消瘀荡秽汤	xiao yu dang hui tang	1
+消瘤碧玉散	xiao liu bi yu san	1
+消瘰夏枯草膏	xiao luo xia ku cao gao	1
+消瘿五海丸	xiao ying wu hai wan	1
+消瘿五海饮	xiao ying wu hai yin	1
+消瘿气瘰丸	xiao ying qi luo wan	1
+消癌平咀嚼片	xiao ai ping ju jue pian	1
+消癌平注射液	xiao ai ping zhu she ye	1
+消癍活命饮	xiao ban huo ming yin	1
+消癍青黛饮	xiao ban qing dai yin	1
+消癖口服液	xiao pi kou fu ye	1
+消白口服液	xiao bai kou fu ye	1
+消眩止晕片	xiao xuan zhi yun pian	1
+消眩治瘫丸	xiao xuan zhi tan wan	1
+消石利胆胶囊	xiao shi li dan jiao nang	1
+消石矾石散	xiao shi fan shi san	1
+消石矾石散方	xiao shi fan shi san fang	1
+消石素颗粒	xiao shi su ke li	1
+消积健儿片	xiao ji jian er pian	1
+消积化滞片	xiao ji hua zhi pian	1
+消积化滞颗粒	xiao ji hua zhi ke li	1
+消积化虫散	xiao ji hua chong san	1
+消积化虫糖浆	xiao ji hua chong tang jiang	1
+消积化虫胶囊	xiao ji hua chong jiao nang	1
+消积正元散	xiao ji zheng yuan san	1
+消积洁白丸	xiao ji jie bai wan	1
+消积肥儿丸	xiao ji fei er wan	1
+消积通便胶囊	xiao ji tong bian jiao nang	1
+消积通经丸	xiao ji tong jing wan	1
+消积集香丸	xiao ji ji xiang wan	1
+消积顺气丸	xiao ji shun qi wan	1
+消糜阴道泡腾片	xiao mi yin dao pao teng pian	1
+消结安口服液	xiao jie an kou fu ye	1
+消结神应丸	xiao jie shen ying wan	1
+消络痛胶囊	xiao luo tong jiao nang	1
+消翳复明膏	xiao yi fu ming gao	1
+消肝利胆颗粒	xiao gan li dan ke li	1
+消肠通便胶囊	xiao chang tong bian jiao nang	1
+消肿九味散	xiao zhong jiu wei san	1
+消肿健脾汤	xiao zhong jian pi tang	1
+消肿接骨胶囊	xiao zhong jie gu jiao nang	1
+消肿橡胶膏	xiao zhong xiang jiao gao	1
+消肿止痛散	xiao zhong zhi tong san	1
+消肿止痛贴	xiao zhong zhi tong tie	1
+消肿痔疮片	xiao zhong zhi chuang pian	1
+消肿痛醋膏	xiao zhong tong cu gao	1
+消胀顺气丸	xiao zhang shun qi wan	1
+消葵通络胶囊	xiao kui tong luo jiao nang	1
+消血内消丸	xiao xue nei xiao wan	1
+消银口服液	xiao yin kou fu ye	1
+消银片	xiao yin pian	1
+消风宁嗽汤	xiao feng ning sou tang	1
+消风导赤汤	xiao feng dao chi tang	1
+消风止痒颗粒	xiao feng zhi yang ke li	1
+消风止痛宁	xiao feng zhi tong ning	1
+消风止痛宁胶囊	xiao feng zhi tong ning jiao nang	1
+消风玉容散	xiao feng yu rong san	1
+消风百解散	xiao feng bai jie san	1
+消风豁痰汤	xiao feng huo tan tang	1
+消食保和液	xiao shi bao he ye	1
+消食健儿冲剂	xiao shi jian er chong ji	1
+消食健儿糖浆	xiao shi jian er tang jiang	1
+消食健儿颗粒	xiao shi jian er ke li	1
+消食健脾丸	xiao shi jian pi wan	1
+消食健脾片	xiao shi jian pi pian	1
+消食养胃片	xiao shi yang wei pian	1
+消食化痰丸	xiao shi hua tan wan	1
+消食十味丸	xiao shi shi wei wan	1
+消食十味胶囊	xiao shi shi wei jiao nang	1
+消食开胃颗粒	xiao shi kai wei ke li	1
+消食理气颗粒	xiao shi li qi ke li	1
+消食退热糖浆	xiao shi tui re tang jiang	1
+消食顺气片	xiao shi shun qi pian	1
+涤痰汤用竹茹星	di tan tang yong zhu ru xing	1
+润伊容口服液	run yi rong kou fu ye	1
+润可明滴眼液	run ke ming di yan ye	1
+润清护理液	run qing hu li ye	1
+润燥安胎汤	run zao an tai tang	1
+润燥泻肺汤	run zao xie fei tang	1
+润肌皮肤膏	run ji pi fu gao	1
+润肠丸浓缩丸	run chang wan nong suo wan	1
+润肠宁神膏	run chang ning shen gao	1
+润肠果子糖片	run chang guo zi tang pian	1
+润肠通便茶	run chang tong bian cha	1
+润肠通秘茶	run chang tong mi cha	1
+润肺化核膏	run fei hua he gao	1
+润肺化炎汤	run fei hua yan tang	1
+润肺化痰丸	run fei hua tan wan	1
+润肺止咳口服液	run fei zhi ke kou fu ye	1
+润肺止嗽方	run fei zhi sou fang	1
+润肺降气汤	run fei jiang qi tang	1
+润舒滴眼液	run shu di yan ye	1
+涩肠止泻散	se chang zhi xie san	1
+液体绊创膏	ye ti ban chuang gao	1
+液滴状态分散	ye di zhuang tai fen san	1
+淋疣一喷消	lin you yi pen xiao	1
+淑旗减肥胶囊	shu qi jian fei jiao nang	1
+混合核苷片	hun he he gan pian	1
+混合雌激素片	hun he ci ji su pian	1
+混悬凝胶剂	hun xuan ning jiao ji	1
+混悬型喷雾剂	hun xuan xing pen wu ji	1
+添康采脱发停	tian kang cai tuo fa ting	1
+添精补肾膏	tian jing bu shen gao	1
+清凉止痒搽剂	qing liang zhi yang cha ji	1
+清咳平喘颗粒	qing ke ping chuan ke li	1
+清咽丸清音丸	qing yan wan qing yin wan	1
+清咽利喉袋泡剂	qing yan li hou dai pao ji	1
+清咽利膈丸	qing yan li ge wan	1
+清咽口服液	qing yan kou fu ye	1
+清咽抑火丸	qing yan yi huo wan	1
+清咽润喉丸	qing yan run hou wan	1
+清咽解毒散	qing yan jie du san	1
+清喉咽口服液	qing hou yan kou fu ye	1
+清喉咽合剂	qing hou yan he ji	1
+清喉咽颗粒	qing hou yan ke li	1
+清喉咽颗粒冲剂	qing hou yan ke li chong ji	1
+清喉爽喉宝	qing hou shuang hou bao	1
+清宁丸浓缩丸	qing ning wan nong suo wan	1
+清宁浓缩丸	qing ning nong suo wan	1
+清宣口服液	qing xuan kou fu ye	1
+清宣止咳颗粒	qing xuan zhi ke ke li	1
+清开灵分散片	qing kai ling fen san pian	1
+清开灵泡腾片	qing kai ling pao teng pian	1
+清开灵滴丸	qing kai ling di wan	1
+清心凉膈散	qing xin liang ge san	1
+清心安神口服液	qing xin an shen kou fu ye	1
+清心明目上清	qing xin ming mu shang qing	1
+清心沉香八味	qing xin chen xiang ba wei	1
+清心沉香八味散	qing xin chen xiang ba wei san	1
+清心滚痰丸	qing xin gun tan wan	1
+清心牛黄片	qing xin niu huang pian	1
+清感九味丸	qing gan jiu wei wan	1
+清感九味丸水丸	qing gan jiu wei wan shui wan	1
+清感穿心莲	qing gan chuan xin lian	1
+清感穿心莲片	qing gan chuan xin lian pian	1
+清感穿心莲胶囊	qing gan chuan xin lian jiao nang	1
+清气化痰浓缩丸	qing qi hua tan nong suo wan	1
+清浊祛毒丸	qing zhuo qu du wan	1
+清涎快膈丸	qing xian kuai ge wan	1
+清淋颗粒无糖型	qing lin ke li wu tang xing	1
+清湿化痰汤	qing shi hua tan tang	1
+清火养元胶囊	qing huo yang yuan jiao nang	1
+清火明目丸	qing huo ming mu wan	1
+清火桅麦片	qing huo wei mai pian	1
+清火桅麦胶囊	qing huo wei mai jiao nang	1
+清火片薄膜衣片	qing huo pian bao mo yi pian	1
+清热二十三味散	qing re er shi san wei san	1
+清热二十五味丸	qing re er shi wu wei wan	1
+清热八味散	qing re ba wei san	1
+清热养阴丸	qing re yang yin wan	1
+清热凉血丸	qing re liang xue wan	1
+清热凉血膏	qing re liang xue gao	1
+清热利胆颗粒	qing re li dan ke li	1
+清热化毒丸	qing re hua du wan	1
+清热化滞颗粒	qing re hua zhi ke li	1
+清热化痰口服液	qing re hua tan kou fu ye	1
+清热安宫丸	qing re an gong wan	1
+清热定惊散	qing re ding jing san	1
+清热宣肺贴膏	qing re xuan fei tie gao	1
+清热导滞散	qing re dao zhi san	1
+清热康肤口服液	qing re kang fu kou fu ye	1
+清热感昌颗粒	qing re gan chang ke li	1
+清热散结片	qing re san jie pian	1
+清热散结胶囊	qing re san jie jiao nang	1
+清热暗疮片	qing re an chuang pian	1
+清热止咳散	qing re zhi ke san	1
+清热止崩汤	qing re zhi beng tang	1
+清热止消胶囊	qing re zhi xiao jiao nang	1
+清热止痒洗剂	qing re zhi yang xi ji	1
+清热治痢丸	qing re zhi li wan	1
+清热消炎宁	qing re xiao yan ning	1
+清热消炎宁片	qing re xiao yan ning pian	1
+清热消肿丸	qing re xiao zhong wan	1
+清热消蛾颗粒	qing re xiao e ke li	1
+清热疏肝口服液	qing re shu gan kou fu ye	1
+清热祛毒丸	qing re qu du wan	1
+清热祛湿冲剂	qing re qu shi chong ji	1
+清热祛痱搽剂	qing re qu fei cha ji	1
+清热神芎丸	qing re shen xiong wan	1
+清热解毒化浊片	qing re jie du hua zhuo pian	1
+清热解毒泡腾片	qing re jie du pao teng pian	1
+清热解毒糖浆	qing re jie du tang jiang	1
+清热醒脑灵	qing re xing nao ling	1
+清热醒脑灵丸	qing re xing nao ling wan	1
+清热醒脑灵片	qing re xing nao ling pian	1
+清热银花糖浆	qing re yin hua tang jiang	1
+清燥润肺口服液	qing zao run fei kou fu ye	1
+清燥润肺合剂	qing zao run fei he ji	1
+清痹通络药酒	qing bi tong luo yao jiu	1
+清瘟消肿九味丸	qing wen xiao zhong jiu wei wan	1
+清瘟解毒膏	qing wen jie du gao	1
+清皮饮口服液	qing pi yin kou fu ye	1
+清眩降压片	qing xuan jiang ya pian	1
+清经止血汤	qing jing zhi xue tang	1
+清肝七味散	qing gan qi wei san	1
+清肝九味散	qing gan jiu wei san	1
+清肝二十七味	qing gan er shi qi wei	1
+清肝二十七味丸	qing gan er shi qi wei wan	1
+清肝健脾口服液	qing gan jian pi kou fu ye	1
+清肝健脾颗粒	qing gan jian pi ke li	1
+清肝利胆胶囊	qing gan li dan jiao nang	1
+清肝利胆颗粒	qing gan li dan ke li	1
+清肝扶正胶囊	qing gan fu zheng jiao nang	1
+清肝明目丸	qing gan ming mu wan	1
+清肝毒胶囊	qing gan du jiao nang	1
+清肝注射液	qing gan zhu she ye	1
+清肝祛黄胶囊	qing gan qu huang jiao nang	1
+清肝解毒片	qing gan jie du pian	1
+清肝败毒丸	qing gan bai du wan	1
+清肠通便胶囊	qing chang tong bian jiao nang	1
+清肤止痒酊	qing fu zhi yang ding	1
+清肺十三味散	qing fei shi san wei san	1
+清肺宁嗽丸	qing fei ning sou wan	1
+清肺抑火膏	qing fei yi huo gao	1
+清肺散结丸微丸	qing fei san jie wan wei wan	1
+清肺止咳丸	qing fei zhi ke wan	1
+清肺止咳散	qing fei zhi ke san	1
+清肾热十味	qing shen re shi wei	1
+清胃保安丸	qing wei bao an wan	1
+清胃和中丸	qing wei he zhong wan	1
+清胃止痛微丸	qing wei zhi tong wei wan	1
+清胃消渴胶囊	qing wei xiao ke jiao nang	1
+清胃黄连丸水丸	qing wei huang lian wan shui wan	1
+清胃黄连水丸	qing wei huang lian shui wan	1
+清胃黄连片	qing wei huang lian pian	1
+清胃黄连蜜丸	qing wei huang lian mi wan	1
+清胆利胆口服液	qing dan li dan kou fu ye	1
+清胆泻火汤	qing dan xie huo tang	1
+清胰利胆颗粒	qing yi li dan ke li	1
+清脂果酯胶囊	qing zhi guo zhi jiao nang	1
+清脑安神丸	qing nao an shen wan	1
+清脑降压胶囊	qing nao jiang ya jiao nang	1
+清舒油软膏	qing shu you ruan gao	1
+清血八味片	qing xue ba wei pian	1
+清血内消丸	qing xue nei xiao wan	1
+清血解毒片	qing xue jie du pian	1
+清解片	qing jie pian	1
+清身饮颗粒	qing shen yin ke li	1
+清金宁肺丸	qing jin ning fei wan	1
+清金止嗽化痰丸	qing jin zhi sou hua tan wan	1
+清金止嗽西瓜膏	qing jin zhi sou xi gua gao	1
+清金止嗽西瓜霜	qing jin zhi sou xi gua shuang	1
+清金理嗽丸	qing jin li sou wan	1
+清金饮口服液	qing jin yin kou fu ye	1
+清降片	qing jiang pian	1
+清障明目胶囊	qing zhang ming mu jiao nang	1
+渗透消增散	shen tou xiao zeng san	1
+温中健胃饮	wen zhong jian wei yin	1
+温中止泻丸	wen zhong zhi xie wan	1
+温经养血口服液	wen jing yang xue kou fu ye	1
+温经养血合剂	wen jing yang xue he ji	1
+温经止痛膏	wen jing zhi tong gao	1
+温经活血片	wen jing huo xue pian	1
+温经白带丸	wen jing bai dai wan	1
+温肾全鹿丸	wen shen quan lu wan	1
+温肾助阳药酒	wen shen zhu yang yao jiu	1
+温肾苏拉甫片	wen shen su la fu pian	1
+温胃止痛膏	wen wei zhi tong gao	1
+温胃舒泡腾片	wen wei shu pao teng pian	1
+温胃阿亚然及片	wen wei a ya ran ji pian	1
+温胃降逆颗粒	wen wei jiang ni ke li	1
+温胆汤中苓半草	wen dan tang zhong ling ban cao	1
+温脾止泻丸	wen pi zhi xie wan	1
+温补气血口服液	wen bu qi xue kou fu ye	1
+温补肾阳酒	wen bu shen yang jiu	1
+温里宜四逆汤	wen li yi si ni tang	1
+温阳益肾口服液	wen yang yi shen kou fu ye	1
+渴乐宁颗粒	ke le ning ke li	1
+湛江蟾蜍膏	zhan jiang chan chu gao	1
+湿热清口服液	shi re qing kou fu ye	1
+湿疡气雾剂	shi yang qi wu ji	1
+溃平宁颗粒	kui ping ning ke li	1
+溃得康颗粒	kui de kang ke li	1
+溃疡宁胶囊	kui yang ning jiao nang	1
+溃疡散胶囊	kui yang san jiao nang	1
+溃疡灵胶囊	kui yang ling jiao nang	1
+源吉林甘和	yuan ji lin gan he	1
+溴丙胺太林片	xiu bing an tai lin pian	1
+溴化异丙托品	xiu hua yi bing tuo pin	1
+溴化新斯的明	xiu hua xin si de ming	1
+溴化钙注射液	xiu hua gai zhu she ye	1
+溴吡斯的明片	xiu bi si de ming pian	1
+溴噻乙啶片	xiu sai yi ding pian	1
+溴己新气雾剂	xiu ji xin qi wu ji	1
+溴己新注射液	xiu ji xin zhu she ye	1
+溴环己胺醇片	xiu huan ji an chun pian	1
+溴甲东莨菪碱片	xiu jia dong lang dang jian pian	1
+溴甲托品滴眼液	xiu jia tuo pin di yan ye	1
+溴甲贝那替嗪	xiu jia bei na ti qin	1
+溴甲贝那替嗪片	xiu jia bei na ti qin pian	1
+溴甲贝那替秦	xiu jia bei na ti qin	1
+溴甲贝那替秦片	xiu jia bei na ti qin pian	1
+溴甲阿托品	xiu jia a tuo pin	1
+溴米因注射液	xiu mi yin zhu she ye	1
+溴苄铵注射液	xiu bian an zhu she ye	1
+溶媒结晶粉针剂	rong mei jie jing fen zhen ji	1
+溶菌酶口含片	rong jun mei kou han pian	1
+溶菌酶口腔药膜	rong jun mei kou qiang yao mo	1
+溶菌酶肠溶片	rong jun mei chang rong pian	1
+溶酶小球菌底物	rong mei xiao qiu jun di wu	1
+溶链菌制剂	rong lian jun zhi ji	1
+滇桂艾纳香片	dian gui ai na xiang pian	1
+滇桂艾纳香胶囊	dian gui ai na xiang jiao nang	1
+滇白珠糖浆	dian bai zhu tang jiang	1
+滋心阴口服液	zi xin yin kou fu ye	1
+滋心阴胶囊	zi xin yin jiao nang	1
+滋心阴颗粒	zi xin yin ke li	1
+滋肾健脑液	zi shen jian nao ye	1
+滋肾健脑颗粒	zi shen jian nao ke li	1
+滋肾宁神丸	zi shen ning shen wan	1
+滋肾明目胶囊	zi shen ming mu jiao nang	1
+滋补健身丸	zi bu jian shen wan	1
+滋补参茸丸	zi bu shen rong wan	1
+滋补水鸭口服液	zi bu shui ya kou fu ye	1
+滋补酥油丸	zi bu su you wan	1
+滋阴强生口服液	zi yin qiang sheng kou fu ye	1
+滋阴明目丸	zi yin ming mu wan	1
+滋阴润肠口服液	zi yin run chang kou fu ye	1
+滋阴益胃胶囊	zi yin yi wei jiao nang	1
+滋阴虎潜丸	zi yin hu qian wan	1
+滑石白鱼散	hua shi bai yu san	1
+满山红油滴丸	man shan hong you di wan	1
+满山红油胶丸	man shan hong you jiao wan	1
+满金止咳片	man jin zhi ke pian	1
+滤光器滤光片	lv guang qi lv guang pian	1
+滴虫净卫生栓	di chong jing wei sheng shuan	1
+潞党参口服液	lu dang shen kou fu ye	1
+潮安片	chao an pian	1
+澳泰乐胶囊	ao tai le jiao nang	1
+激肽酶抑制剂	ji tai mei yi zhi ji	1
+灭丘口服液	mie qiu kou fu ye	1
+灭菌凡士林纱布	mie jun fan shi lin sha bu	1
+灭菌结晶磺胺	mie jun jie jing huang an	1
+灯心止血糖浆	deng xin zhi xue tang jiang	1
+灯盏地龙胶囊	deng zhan di long jiao nang	1
+灯盏细辛口服液	deng zhan xi xin kou fu ye	1
+灯盏细辛注射液	deng zhan xi xin zhu she ye	1
+灯盏细辛浸膏	deng zhan xi xin jin gao	1
+灯盏细辛胶囊	deng zhan xi xin jiao nang	1
+灯盏花滴丸	deng zhan hua di wan	1
+灯盏花素冻干	deng zhan hua su dong gan	1
+灯银脑通胶囊	deng yin nao tong jiao nang	1
+灰黄霉素片	hui huang mei su pian	1
+灰黄霉素胶囊	hui huang mei su jiao nang	1
+灵丹草口服液	ling dan cao kou fu ye	1
+灵丹草胶囊	ling dan cao jiao nang	1
+灵孢多糖注射液	ling bao duo tang zhu she ye	1
+灵宝如意丸	ling bao ru yi wan	1
+灵宝护心丹	ling bao hu xin dan	1
+灵异恐怖片	ling yi kong bu pian	1
+灵敏色辉片	ling min se hui pian	1
+灵杞益肝口服液	ling qi yi gan kou fu ye	1
+灵源万应茶	ling yuan wan ying cha	1
+灵猫香解毒丸	ling mao xiang jie du wan	1
+灵芝北芪片	ling zhi bei qi pian	1
+灵芝双参口服液	ling zhi shuang can kou fu ye	1
+灵芝桂园酒	ling zhi gui yuan jiu	1
+灵芝桂圆酒	ling zhi gui yuan jiu	1
+灵芝浸膏片	ling zhi jin gao pian	1
+灵芝茵陈胶囊	ling zhi yin chen jiao nang	1
+灵芝菌口服液	ling zhi jun kou fu ye	1
+灵芪养心口服液	ling qi yang xin kou fu ye	1
+灵芪养心胶囊	ling qi yang xin jiao nang	1
+灵芪加口服液	ling qi jia kou fu ye	1
+灵芪红胶囊	ling qi hong jiao nang	1
+灵龙感冒胶囊	ling long gan mao jiao nang	1
+炉甘石樟脑洗剂	lu gan shi zhang nao xi ji	1
+炉甘石硫洗剂	lu gan shi liu xi ji	1
+炎可宁胶囊	yan ke ning jiao nang	1
+炎宁片	yan ning pian	1
+炎得平胶丸	yan de ping jiao wan	1
+炎得平胶囊	yan de ping jiao nang	1
+炎必消胶囊	yan bi xiao jiao nang	1
+炎毒清注射液	yan du qing zhu she ye	1
+炎消迪娜儿糖浆	yan xiao di na er tang jiang	1
+炎消迪娜尔糖浆	yan xiao di na er tang jiang	1
+炎热清胶囊	yan re qing jiao nang	1
+炎热清软胶囊	yan re qing ruan jiao nang	1
+炎痛喜康片	yan tong xi kang pian	1
+炔诺孕酮片	que nuo yun tong pian	1
+炔诺酮双相片	que nuo tong shuang xiang pian	1
+炔诺酮探亲片	que nuo tong tan qin pian	1
+炙甘草口服液	zhi gan cao kou fu ye	1
+炭疽活菌苗	tan ju huo jun miao	1
+炼蜜合为四丸	lian mi he wei si wan	1
+烟肼丁醇片	yan jing ding chun pian	1
+烟胺占替诺片	yan an zhan ti nuo pian	1
+烟酰胺注射液	yan xian an zhu she ye	1
+烟酸占替诺片	yan suan zhan ti nuo pian	1
+烟酸注射液	yan suan zhu she ye	1
+烟酸缓释胶囊	yan suan huan shi jiao nang	1
+烟酸肌醇片	yan suan ji chun pian	1
+烟酸肌醇脂片	yan suan ji chun zhi pian	1
+烟酸肌醇酯片	yan suan ji chun zhi pian	1
+烤瓷包埋液	kao ci bao mai ye	1
+烧伤净喷雾剂	shao shang jing pen wu ji	1
+烧伤止痛药膏	shao shang zhi tong yao gao	1
+烧伤肤康液	shao shang fu kang ye	1
+烧烫宁喷雾剂	shao tang ning pen wu ji	1
+热可平注射液	re ke ping zhu she ye	1
+热感清喷雾剂	re gan qing pen wu ji	1
+热毒平胶囊	re du ping jiao nang	1
+热淋清糖浆	re lin qing tang jiang	1
+热淋清胶囊	re lin qing jiao nang	1
+热炎宁口服液	re yan ning kou fu ye	1
+热炎宁无糖型	re yan ning wu tang xing	1
+热炎宁胶囊	re yan ning jiao nang	1
+热痛净糖丸	re tong jing tang wan	1
+热藏胎盘组织液	re cang tai pan zu zhi ye	1
+烯丙吗啡注射液	xi bing ma fei zhu she ye	1
+烯丙雌醇片	xi bing ci chun pian	1
+焦楂化滞丸	jiao zha hua zhi wan	1
+煤焦油洗剂	mei jiao you xi ji	1
+照山白浸膏片	zhao shan bai jin gao pian	1
+熄风通络头痛片	xi feng tong luo tou tong pian	1
+熊胆复明液	xiong dan fu ming ye	1
+熊胆开明片	xiong dan kai ming pian	1
+熊胆排石片	xiong dan pai shi pian	1
+熊胆救心丹丸	xiong dan jiu xin dan wan	1
+熊胆粉滴眼液	xiong dan fen di yan ye	1
+熊胆舒肝利胆	xiong dan shu gan li dan	1
+熏洗灌肠液	xun xi guan chang ye	1
+熏火龙的鳞片	xun huo long de lin pian	1
+爱活尿通肠溶片	ai huo niao tong chang rong pian	1
+爽口托疮膜	shuang kou tuo chuang mo	1
+爽脚宝喷剂	shuang jiao bao pen ji	1
+片仔癀锭剂	pian zai huang ding ji	1
+牙周康胶囊	ya zhou kang jiao nang	1
+牙周康药膏	ya zhou kang yao gao	1
+牙痛宁滴丸	ya tong ning di wan	1
+牙痛安胶囊	ya tong an jiao nang	1
+牙痛清火口服液	ya tong qing huo kou fu ye	1
+牙痛立可停	ya tong li ke ting	1
+牙科用黏合剂	ya ke yong nian he ji	1
+牙髓塑化剂	ya sui su hua ji	1
+牙髓失活剂	ya sui shi huo ji	1
+牙龈分离膏	ya yin fen li gao	1
+牛尾蒿油滴丸	niu wei hao you di wan	1
+牛心包补片	niu xin bao bu pian	1
+牛皮癣洗剂	niu pi xuan xi ji	1
+牛肺表面活性剂	niu fei biao mian huo xing ji	1
+牛至肝康丸	niu zhi gan kang wan	1
+牛黄上清软胶囊	niu huang shang qing ruan jiao nang	1
+牛黄八宝丸	niu huang ba bao wan	1
+牛黄净脑片	niu huang jing nao pian	1
+牛黄化毒片	niu huang hua du pian	1
+牛黄十三味	niu huang shi san wei	1
+牛黄十三味丸	niu huang shi san wei wan	1
+牛黄噙化丸	niu huang qin hua wan	1
+牛黄宁宫片	niu huang ning gong pian	1
+牛黄安心丸	niu huang an xin wan	1
+牛黄抱龙丸	niu huang bao long wan	1
+牛黄抱龙片	niu huang bao long pian	1
+牛黄消炎灵	niu huang xiao yan ling	1
+牛黄消炎灵丸	niu huang xiao yan ling wan	1
+牛黄清宫丸	niu huang qing gong wan	1
+牛黄清心丸局方	niu huang qing xin wan ju fang	1
+牛黄清胶开窃丸	niu huang qing jiao kai qie wan	1
+牛黄清脑丸	niu huang qing nao wan	1
+牛黄清脑开窍丸	niu huang qing nao kai qiao wan	1
+牛黄痔清栓	niu huang zhi qing shuan	1
+牛黄益金片	niu huang yi jin pian	1
+牛黄至宝丸	niu huang zhi bao wan	1
+牛黄蛇胆川贝散	niu huang she dan chuan bei san	1
+牛黄西羚丸	niu huang xi ling wan	1
+牛黄解毒水丸	niu huang jie du shui wan	1
+牛黄郁金丸	niu huang yu jin wan	1
+牛黄醒消丸	niu huang xing xiao wan	1
+牛黄醒消丸水丸	niu huang xing xiao wan shui wan	1
+牛黄醒脑丸	niu huang xing nao wan	1
+牡荆油滴丸	mu jing you di wan	1
+牡荆油胶丸浓	mu jing you jiao wan nong	1
+牡蛎泽泻散	mu li ze xie san	1
+牵牛子黑白丑	qian niu zi hei bai chou	1
+特制狗皮膏	te zhi gou pi gao	1
+特布他林气雾剂	te bu ta lin qi wu ji	1
+特布他林片	te bu ta lin pian	1
+特布他林雾化剂	te bu ta lin wu hua ji	1
+特拉唑嗪片	te la zuo qin pian	1
+特拉唑嗪胶囊	te la zuo qin jiao nang	1
+特效新肤松乳膏	te xiao xin fu song ru gao	1
+特比奈芬泡腾	te bi nai fen pao teng	1
+特比萘芬乳膏	te bi nai fen ru gao	1
+特比萘芬凝胶	te bi nai fen ning jiao	1
+特比萘芬喷雾剂	te bi nai fen pen wu ji	1
+特比萘芬搽剂	te bi nai fen cha ji	1
+特比萘芬散	te bi nai fen san	1
+特比萘芬溶液	te bi nai fen rong ye	1
+特比萘芬片	te bi nai fen pian	1
+特比萘芬软膏	te bi nai fen ruan gao	1
+特比萘酚片	te bi nai fen pian	1
+特泊替尼	te po ti ni	1
+特洛伪麻胶囊	te luo wei ma jiao nang	1
+特立妥单抗	te li tuo dan kang	1
+特质三鞭补酒	te zhi san bian bu jiu	1
+特酚伪麻片	te fen wei ma pian	1
+特非那丁分散片	te fei na ding fen san pian	1
+特非那丁胶囊	te fei na ding jiao nang	1
+特非那丁颗粒	te fei na ding ke li	1
+特非那定胶囊	te fei na ding jiao nang	1
+犀角地黄芍药丹	xi jiao di huang shao yao dan	1
+状元补身酒	zhuang yuan bu shen jiu	1
+狂犬病纯化疫苗	kuang quan bing chun hua yi miao	1
+狄奥宁滴眼液	di ao ning di yan ye	1
+狐臭爽身液	hu chou shuang shen ye	1
+狝猴桃颗粒	xian hou tao ke li	1
+独一味分散片	du yi wei fen san pian	1
+独克士霉素	du ke shi mei su	1
+独活寄生丸	du huo ji sheng wan	1
+独活寄生口服液	du huo ji sheng kou fu ye	1
+独活寄生合剂	du huo ji sheng he ji	1
+独活寄生颗粒	du huo ji sheng ke li	1
+独活止痛搽剂	du huo zhi tong cha ji	1
+狭叶红景天片	xia ye hong jing tian pian	1
+狮子岛霉素	shi zi dao mei su	1
+狮马龙活络油	shi ma long huo luo you	1
+猪脱氧胆酸片	zhu tuo yang dan suan pian	1
+猪苓多糖胶囊	zhu ling duo tang jiao nang	1
+猫抓草胶囊	mao zhua cao jiao nang	1
+猴头健胃灵	hou tou jian wei ling	1
+猴头健胃灵胶囊	hou tou jian wei ling jiao nang	1
+猴头健胃胶囊	hou tou jian wei jiao nang	1
+猴头菌提取物	hou tou jun ti qu wu	1
+猴头菌糖衣片	hou tou jun tang yi pian	1
+猴枣牛黄散	hou zao niu huang san	1
+猴耳环消炎颗粒	hou er huan xiao yan ke li	1
+猴菇饮口服液	hou gu yin kou fu ye	1
+猿飞木叶丸	yuan fei mu ye wan	1
+玄七通痹胶囊	xuan qi tong bi jiao nang	1
+玄参升麻汤	xuan shen sheng ma tang	1
+玄参甘桔颗粒	xuan shen gan ju ke li	1
+玄参麦冬口服液	xuan shen mai dong kou fu ye	1
+玄夏祛毒胶囊	xuan xia qu du jiao nang	1
+玄柏爽声颗粒	xuan bai shuang sheng ke li	1
+玄气痛痹胶囊	xuan qi tong bi jiao nang	1
+玄胡六合汤	xuan hu liu he tang	1
+玄胡当归散	xuan hu dang gui san	1
+玄胡止痛片	xuan hu zhi tong pian	1
+玄芪口服液	xuan qi kou fu ye	1
+玄霜雪梨膏	xuan shuang xue li gao	1
+玄麦甘桔冲剂	xuan mai gan ju chong ji	1
+玄麦甘桔含片	xuan mai gan ju han pian	1
+玄麦甘桔胶囊	xuan mai gan ju jiao nang	1
+玉兰降糖胶囊	yu lan jiang tang jiao nang	1
+玉叶消渴颗粒	yu ye xiao ke ke li	1
+玉叶解毒糖浆	yu ye jie du tang jiang	1
+玉叶解毒颗粒	yu ye jie du ke li	1
+玉女煎去牛膝熟地加细生地元参方	yu nv jian qu niu xi shu di jia xi sheng di yuan shen fang	1
+玉屏风袋泡茶	yu ping feng dai pao cha	1
+玉屑无忧散	yu xie wu you san	1
+玉林清火片	yu lin qing huo pian	1
+玉液消渴颗粒	yu ye xiao ke ke li	1
+玉盘消渴片	yu pan xiao ke pian	1
+玉竹高龄酒	yu zhu gao ling jiu	1
+玉簪清咽十五味	yu zan qing yan shi wu wei	1
+玉苓消渴茶	yu ling xiao ke cha	1
+王回回狗皮膏	wang hui hui gou pi gao	1
+王老吉凉茶颗粒	wang lao ji liang cha ke li	1
+玛木然止泻胶囊	ma mu ran zhi xie jiao nang	1
+玛舒拉沙韦	ma shu la sha wei	1
+玫参补肾口服液	mei can bu shen kou fu ye	1
+玫果口服液	mei guo kou fu ye	1
+玫瑰糠洗剂	mei gui kang xi ji	1
+玫瑰花口服液	mei gui hua kou fu ye	1
+玫瑰花糖膏	mei gui hua tang gao	1
+玫芦消痤膏	mei lu xiao cuo gao	1
+环丙沙星乳膏	huan bing sha xing ru gao	1
+环丙沙星栓	huan bing sha xing shuan	1
+环丙沙星滴耳液	huan bing sha xing di er ye	1
+环丙沙星眼膏	huan bing sha xing yan gao	1
+环丙沙星缓释片	huan bing sha xing huan shi pian	1
+环丙沙星胶囊	huan bing sha xing jiao nang	1
+环丙沙星软膏	huan bing sha xing ruan gao	1
+环丙沙星颗粒	huan bing sha xing ke li	1
+环仓特罗片	huan cang te luo pian	1
+环吡司胺软膏	huan bi si an ruan gao	1
+环吡酮胺软膏	huan bi tong an ruan gao	1
+环孢素口服液	huan bao su kou fu ye	1
+环孢素口服溶液	huan bao su kou fu rong ye	1
+环孢素注射液	huan bao su zhu she ye	1
+环孢菌素胶囊	huan bao jun su jiao nang	1
+环己巴比妥	huan ji ba bi tuo	1
+环己甲哌啶	huan ji jia pai ding	1
+环已巴比妥	huan yi ba bi tuo	1
+环形连接金属垫片	huan xing lian jie jin shu dian pian	1
+环戊保泰松	huan wu bao tai song	1
+环戊噻嗪片	huan wu sai qin pian	1
+环戊硫酮片	huan wu liu tong pian	1
+环扁桃酯片	huan bian tao zhi pian	1
+环扁桃酯胶囊	huan bian tao zhi jiao nang	1
+环氧乙烷消毒剂	huan yang yi wan xiao du ji	1
+环磷腺苷冻干	huan lin xian gan dong gan	1
+环磷腺苷葡胺	huan lin xian gan pu an	1
+环磷酰胺片	huan lin xian an pian	1
+环磷酰苷葡胺	huan lin xian gan pu an	1
+环轮宁注射液	huan lun ning zhu she ye	1
+现代药物制剂	xian dai yao wu zhi ji	1
+玻璃微纤维片	bo li wei xian wei pian	1
+玻璃离子粘固液	bo li li zi zhan gu ye	1
+玻璃纤维滤片	bo li xian wei lv pian	1
+玻璃酸酶注射液	bo li suan mei zhu she ye	1
+玻璃酸钠注射液	bo li suan na zhu she ye	1
+珊瑚七十味	shan hu qi shi wei	1
+珍元清咽散	zhen yuan qing yan san	1
+珍凤口服液	zhen feng kou fu ye	1
+珍宝丸水丸	zhen bao wan shui wan	1
+珍宝解毒胶囊	zhen bao jie du jiao nang	1
+珍杉理胃片	zhen shan li wei pian	1
+珍母口服液	zhen mu kou fu ye	1
+珍牡肾骨胶囊	zhen mu shen gu jiao nang	1
+珍珠层粉胶囊	zhen zhu ceng fen jiao nang	1
+珍珠明目液	zhen zhu ming mu ye	1
+珍珠消积丸	zhen zhu xiao ji wan	1
+珍珠牛黄散	zhen zhu niu huang san	1
+珍珠胃安丸	zhen zhu wei an wan	1
+珍珠胃安丸水丸	zhen zhu wei an wan shui wan	1
+珍珠蕲蛇口服液	zhen zhu qi she kou fu ye	1
+珍石烧伤膏	zhen shi shao shang gao	1
+珍芝安神胶囊	zhen zhi an shen jiao nang	1
+珍芪补血口服液	zhen qi bu xue kou fu ye	1
+珍苓解郁胶囊	zhen ling jie yu jiao nang	1
+珍视明眼水	zhen shi ming yan shui	1
+珍黄安宫片	zhen huang an gong pian	1
+珍龙醒脑胶囊	zhen long xing nao jiao nang	1
+珠子肝泰胶囊	zhu zi gan tai jiao nang	1
+珠珀保婴散	zhu po bao ying san	1
+珠珀安神丹	zhu po an shen dan	1
+珠珀猴枣散	zhu po hou zao san	1
+珠珍胃安丸	zhu zhen wei an wan	1
+珠贝定喘丸	zhu bei ding chuan wan	1
+珠黄八宝散	zhu huang ba bao san	1
+珠黄吹喉散	zhu huang chui hou san	1
+班蝥素乳膏	ban mao su ru gao	1
+班贝霉素类	ban bei mei su lei	1
+理中丸主温中阳	li zhong wan zhu wen zhong yang	1
+理中丸浓缩丸	li zhong wan nong suo wan	1
+理中化痰汤	li zhong hua tan tang	1
+理中安蛔汤	li zhong an hui tang	1
+理中片	li zhong pian	1
+理气化瘀口服液	li qi hua yu kou fu ye	1
+理气和胃胶囊	li qi he wei jiao nang	1
+理气定喘丸	li qi ding chuan wan	1
+琥乙红霉素颗粒	hu yi hong mei su ke li	1
+琥珀利气丸	hu po li qi wan	1
+琥珀化痰镇惊丸	hu po hua tan zhen jing wan	1
+琥珀多寐丸	hu po duo mei wan	1
+琥珀抱龙丸	hu po bao long wan	1
+琥珀抱龙胶囊	hu po bao long jiao nang	1
+琥珀消石颗粒	hu po xiao shi ke li	1
+琥珀酰明注射液	hu po xian ming zhu she ye	1
+琥珀酸亚铁片	hu po suan ya tie pian	1
+瑞厄替尼	rui e ti ni	1
+瑞基奥仑赛	rui ji ao lun sai	1
+瑞姬氏染色液	rui ji shi ran se ye	1
+瑞巴派特片	rui ba pai te pian	1
+瑞帕妥单抗	rui pa tuo dan kang	1
+瑞康曲妥珠单抗	rui kang qu tuo zhu dan kang	1
+瑞易宁控释片	rui yi ning kong shi pian	1
+瑞普替尼	rui pu ti ni	1
+瑞替普酶冻干	rui ti pu mei dong gan	1
+瑞氏快速染色液	rui shi kuai su ran se ye	1
+瑞氏染色液	rui shi ran se ye	1
+瑞波西利	rui bo xi li	1
+瑞派替尼	rui pai ti ni	1
+瑞维鲁胺	rui wei lu an	1
+瑞齐替尼	rui qi ti ni	1
+瓜蒂神妙散	gua di shen miao san	1
+瓜蒌枳实汤	gua lou zhi shi tang	1
+瓜蒌皮注射液	gua lou pi zhu she ye	1
+瓜霜退热灵	gua shuang tui re ling	1
+甘姜苓术汤	gan jiang ling shu tang	1
+甘家松脂膏	gan jia song zhi gao	1
+甘桔止咳糖浆	gan ju zhi ke tang jiang	1
+甘桔防风汤	gan ju fang feng tang	1
+甘氨双唑钠	gan an shuang zuo na	1
+甘氨酸茶碱钠片	gan an suan cha jian na pian	1
+甘氯林气雾剂	gan lv lin qi wu ji	1
+甘油果糖塑料瓶	gan you guo tang su liao ping	1
+甘油果糖注射液	gan you guo tang zhu she ye	1
+甘油果糖软袋	gan you guo tang ruan dai	1
+甘海胃康胶囊	gan hai wei kang jiao nang	1
+甘珀酸钠片	gan po suan na pian	1
+甘珀酸钠胶囊	gan po suan na jiao nang	1
+甘石创愈散	gan shi chuang yu san	1
+甘磷酰芥片	gan lin xian jie pian	1
+甘罗溴铵片	gan luo xiu an pian	1
+甘芍消渴片	gan shao xiao ke pian	1
+甘芪和胃颗粒	gan qi he wei ke li	1
+甘草小麦大枣汤	gan cao xiao mai da zao tang	1
+甘草小麦红枣汤	gan cao xiao mai hong zao tang	1
+甘草干姜汤	gan cao gan jiang tang	1
+甘草干姜汤方	gan cao gan jiang tang fang	1
+甘草甜味素散	gan cao tian wei su san	1
+甘草甜素片	gan cao tian su pian	1
+甘草甜素糖衣片	gan cao tian su tang yi pian	1
+甘草粉蜜汤	gan cao fen mi tang	1
+甘草辛胶囊	gan cao xin jiao nang	1
+甘草酸二胺胶囊	gan cao suan er an jiao nang	1
+甘草酸二铵肠溶	gan cao suan er an chang rong	1
+甘草酸单钾盐片	gan cao suan dan jia yan pian	1
+甘草锌口胶	gan cao xin kou jiao	1
+甘草锌胶囊	gan cao xin jiao nang	1
+甘草麻桂汤	gan cao ma gui tang	1
+甘草麻黄汤方	gan cao ma huang tang fang	1
+甘草麻黄碱片	gan cao ma huang jian pian	1
+甘菊荆芥汤	gan ju jing jie tang	1
+甘遂半夏汤	gan sui ban xia tang	1
+甘遂半夏汤方	gan sui ban xia tang fang	1
+甘遂通结汤	gan sui tong jie tang	1
+甘镁颠茄片	gan mei dian qie pian	1
+甘露六烟酯	gan lu liu yan zhi	1
+甘露六烟酯片	gan lu liu yan zhi pian	1
+甘露月晶丸	gan lu yue jing wan	1
+甘露消毒饮	gan lu xiao du yin	1
+甘露聚糖肽注射	gan lu ju tang tai zhu she	1
+甘露聚糖肽胶囊	gan lu ju tang tai jiao nang	1
+甘露解热口服液	gan lu jie re kou fu ye	1
+甘露酥油丸	gan lu su you wan	1
+甘露醇烟酸酯片	gan lu chun yan suan zhi pian	1
+生乳口服液	sheng ru kou fu ye	1
+生乳灵口服液	sheng ru ling kou fu ye	1
+生乳片	sheng ru pian	1
+生化丸大蜜丸	sheng hua wan da mi wan	1
+生化六和汤	sheng hua liu he tang	1
+生化通用定标液	sheng hua tong yong ding biao ye	1
+生化通用质控液	sheng hua tong yong zhi kong ye	1
+生发神效黑豆膏	sheng fa shen xiao hei dou gao	1
+生地八物汤	sheng di ba wu tang	1
+生地麦冬饮	sheng di mai dong yin	1
+生地黄饮子	sheng di huang yin zi	1
+生地黄黄连汤	sheng di huang huang lian tang	1
+生姜半夏汤方	sheng jiang ban xia tang fang	1
+生姜泄心片	sheng jiang xie xin pian	1
+生姜甘草汤	sheng jiang gan cao tang	1
+生尔发糖浆	sheng er fa tang jiang	1
+生干地黄丸	sheng gan di huang wan	1
+生干地黄散	sheng gan di huang san	1
+生料四物汤	sheng liao si wu tang	1
+生桂口服液	sheng gui kou fu ye	1
+生津养血汤	sheng jin yang xue tang	1
+生津四物汤	sheng jin si wu tang	1
+生津消渴胶囊	sheng jin xiao ke jiao nang	1
+生津葛根汤	sheng jin ge gen tang	1
+生熟三黄汤	sheng shu san huang tang	1
+生熟地黄丸	sheng shu di huang wan	1
+生物技术药制剂	sheng wu ji shu yao zhi ji	1
+生物碱试剂	sheng wu jian shi ji	1
+生物酶清洗液	sheng wu mei qing xi ye	1
+生白口服液	sheng bai kou fu ye	1
+生肌八宝丹	sheng ji ba bao dan	1
+生肌八宝散	sheng ji ba bao san	1
+生肌定痛散	sheng ji ding tong san	1
+生肌干脓散	sheng ji gan nong san	1
+生肌愈创膏	sheng ji yu chuang gao	1
+生肌愈皮膏	sheng ji yu pi gao	1
+生肌白玉膏	sheng ji bai yu gao	1
+生脉增液通胶囊	sheng mai zeng ye tong jiao nang	1
+生脉散注射液	sheng mai san zhu she ye	1
+生脉片	sheng mai pian	1
+生脉片党参方	sheng mai pian dang shen fang	1
+生脉糖浆党参方	sheng mai tang jiang dang shen fang	1
+生脉补精汤	sheng mai bu jing tang	1
+生脉颗粒党参方	sheng mai ke li dang shen fang	1
+生脉饮人参方	sheng mai yin ren shen fang	1
+生脉饮党参方	sheng mai yin dang shen fang	1
+生芪消渴胶囊	sheng qi xiao ke jiao nang	1
+生茂午时茶	sheng mao wu shi cha	1
+生血丸水蜜丸	sheng xue wan shui mi wan	1
+生血复元口服液	sheng xue fu yuan kou fu ye	1
+生血宝口服液	sheng xue bao kou fu ye	1
+生血宝合剂	sheng xue bao he ji	1
+生血宝颗粒	sheng xue bao ke li	1
+生血康口服液	sheng xue kang kou fu ye	1
+生血康合剂	sheng xue kang he ji	1
+生血止崩汤	sheng xue zhi beng tang	1
+生血补髓汤	sheng xue bu sui tang	1
+生血铁口服液	sheng xue tie kou fu ye	1
+生达润眼液	sheng da run yan ye	1
+生长抑制剂	sheng zhang yi zhi ji	1
+生长抑素冻干	sheng zhang yi su dong gan	1
+生附四君子汤	sheng fu si jun zi tang	1
+生髓育麟丹	sheng sui yu lin dan	1
+生龙驱风药酒	sheng long qu feng yao jiu	1
+用六君子汤加减	yong liu jun zi tang jia jian	1
+田七痛经散	tian qi tong jing san	1
+田七跌打丸	tian qi die da wan	1
+田基黄注射液	tian ji huang zhu she ye	1
+田田妇康宝	tian tian fu kang bao	1
+甲丙氨酯片	jia bing an zhi pian	1
+甲哌利福霉素	jia pai li fu mei su	1
+甲哌力复霉素	jia pai li fu mei su	1
+甲哌啶基吡嗪	jia pai ding ji bi qin	1
+甲哌四环素	jia pai si huan su	1
+甲地孕酮分散片	jia di yun tong fen san pian	1
+甲地孕酮片	jia di yun tong pian	1
+甲地高辛片	jia di gao xin pian	1
+甲型肝炎减毒活	jia xing gan yan jian du huo	1
+甲型肝炎灭活疫	jia xing gan yan mie huo yi	1
+甲型肝炎疫苗	jia xing gan yan yi miao	1
+甲基异炔诺酮片	jia ji yi que nuo tong pian	1
+甲基斑蝥胺片	jia ji ban mao an pian	1
+甲基硫氧嘧啶片	jia ji liu yang mi ding pian	1
+甲巯咪唑软膏	jia qiu mi zuo ruan gao	1
+甲巯脒唑片	jia qiu mi zuo pian	1
+甲己化土汤	jia ji hua tu tang	1
+甲氧基红霉素	jia yang ji hong mei su	1
+甲氧基辛可芬	jia yang ji xin ke fen	1
+甲氧异腈冻干	jia yang yi jing dong gan	1
+甲氧明注射液	jia yang ming zhu she ye	1
+甲氧沙林溶液	jia yang sha lin rong ye	1
+甲氧沙林片	jia yang sha lin pian	1
+甲氧苄啶注射液	jia yang bian ding zhu she ye	1
+甲氧苄啶片	jia yang bian ding pian	1
+甲氧苄啶颗粒	jia yang bian ding ke li	1
+甲氧苄喹酯	jia yang bian kui zhi	1
+甲氧苄氨嘧啶	jia yang bian an mi ding	1
+甲氧苄胺嘧啶片	jia yang bian an mi ding pian	1
+甲氧补骨脂素	jia yang bu gu zhi su	1
+甲氧补骨酯素	jia yang bu gu zhi su	1
+甲氧西林钠	jia yang xi lin na	1
+甲氧那明片	jia yang na ming pian	1
+甲氨喋呤注射液	jia an die ling zhu she ye	1
+甲氨蝶呤冻干	jia an die ling dong gan	1
+甲氨蝶呤注射液	jia an die ling zhu she ye	1
+甲氯芬那酸片	jia lv fen na suan pian	1
+甲氯芬酯胶囊	jia lv fen zhi jiao nang	1
+甲氰咪胍片	jia qing mi gua pian	1
+甲泼尼松龙片	jia po ni song long pian	1
+甲泼尼龙制剂	jia po ni long zhi ji	1
+甲泼尼龙注射液	jia po ni long zhu she ye	1
+甲溴后马托品	jia xiu hou ma tuo pin	1
+甲溴贝那替嗪片	jia xiu bei na ti qin pian	1
+甲溴贝那替秦	jia xiu bei na ti qin	1
+甲溴贝那替秦片	jia xiu bei na ti qin pian	1
+甲溴阿托品	jia xiu a tuo pin	1
+甲溴阿托品片	jia xiu a tuo pin pian	1
+甲灭酸胶囊	jia mie suan jiao nang	1
+甲炔诺酮埋植剂	jia que nuo tong mai zhi ji	1
+甲状腺素制剂	jia zhuang xian su zhi ji	1
+甲疏咪唑片	jia shu mi zuo pian	1
+甲砜霉素片	jia feng mei su pian	1
+甲砜霉素颗粒	jia feng mei su ke li	1
+甲硝唑口含片	jia xiao zuo kou han pian	1
+甲硝唑含嗽液	jia xiao zuo han sou ye	1
+甲硝唑泡腾片	jia xiao zuo pao teng pian	1
+甲硝唑注射剂	jia xiao zuo zhu she ji	1
+甲硝唑混悬液	jia xiao zuo hun xuan ye	1
+甲硝唑片片	jia xiao zuo pian pian	1
+甲硝唑维片	jia xiao zuo wei pian	1
+甲硝唑芬布芬	jia xiao zuo fen bu fen	1
+甲硝唑芬布芬胶	jia xiao zuo fen bu fen jiao	1
+甲硝唑葡萄糖	jia xiao zuo pu tao tang	1
+甲硝唑阴道凝胶	jia xiao zuo yin dao ning jiao	1
+甲硝唑阴道泡腾	jia xiao zuo yin dao pao teng	1
+甲硫咪唑软膏	jia liu mi zuo ruan gao	1
+甲硫氧嘧啶片	jia liu yang mi ding pian	1
+甲硫氨酸片	jia liu an suan pian	1
+甲磺酸溴隐亭片	jia huang suan xiu yin ting pian	1
+甲羟孕酮分散片	jia qiang yun tong fen san pian	1
+甲羟孕酮注射液	jia qiang yun tong zhu she ye	1
+甲羟孕酮胶囊	jia qiang yun tong jiao nang	1
+甲胂酸钠注射液	jia shen suan na zhu she ye	1
+甲芪肝纤颗粒	jia qi gan xian ke li	1
+甲芬那酸片	jia fen na suan pian	1
+甲芬那酸胶囊	jia fen na suan jiao nang	1
+甲苯咪唑片	jia ben mi zuo pian	1
+甲萘氢醌片	jia nai qing kun pian	1
+甲酚皂消毒液	jia fen zao xiao du ye	1
+甲酰溶肉瘤素	jia xian rong rou liu su	1
+甲醛甲酚溶液	jia quan jia fen rong ye	1
+甲钴胺分散片	jia gu an fen san pian	1
+甲钴胺注射液	jia gu an zhu she ye	1
+甲钴胺片代芳	jia gu an pian dai fang	1
+甲钴铵注射液	jia gu an zhu she ye	1
+甲鱼软坚膏	jia yu ruan jian gao	1
+甲麻芩苷那敏	jia ma qin gan na min	1
+甲麻芩苷那敏片	jia ma qin gan na min pian	1
+甲麻黄碱片	jia ma huang jian pian	1
+电介质色散	dian jie zhi se san	1
+电解质平衡液	dian jie zhi ping heng ye	1
+男春宝胶囊	nan chun bao jiao nang	1
+畅鼻通颗粒	chang bi tong ke li	1
+疏筋活血汤	shu jin huo xue tang	1
+疏肝活血颗粒	shu gan huo xue ke li	1
+疏肝理脾汤	shu gan li pi tang	1
+疏肝理脾片	shu gan li pi pian	1
+疏肝益阳胶囊	shu gan yi yang jiao nang	1
+疏通安涂膜剂	shu tong an tu mo ji	1
+疏风散热胶囊	shu feng san re jiao nang	1
+疏风活络丸	shu feng huo luo wan	1
+疏风活络片	shu feng huo luo pian	1
+疏风活血汤	shu feng huo xue tang	1
+疏风清热胶囊	shu feng qing re jiao nang	1
+疗癣卡西甫丸	liao xuan ka xi fu wan	1
+疝修预裁补片	shan xiu yu cai bu pian	1
+疝环充填式补片	shan huan chong tian shi bu pian	1
+疡必愈止痛片	yang bi yu zhi tong pian	1
+疤痕止痒软化膏	ba hen zhi yang ruan hua gao	1
+疤痕软化针	ba hen ruan hua zhen	1
+疥得治乳膏	jie dei zhi ru gao	1
+疮炎灵软膏	chuang yan ling ruan gao	1
+疮疥灵软膏	chuang jie ling ruan gao	1
+疮肿灵软膏	chuang zhong ling ruan gao	1
+疱疹净滴眼液	pao zhen jing di yan ye	1
+病毒样颗粒	bing du yang ke li	1
+痔康舒口服液	zhi kang shu kou fu ye	1
+痔康袋泡剂	zhi kang dai pao ji	1
+痔清消袋泡剂	zhi qing xiao dai pao ji	1
+痔炎消片	zhi yan xiao pian	1
+痔炎消颗粒	zhi yan xiao ke li	1
+痔特佳胶囊	zhi te jia jiao nang	1
+痔疮外洗药	zhi chuang wai xi yao	1
+痔疮止血丸	zhi chuang zhi xue wan	1
+痔疮软膏一	zhi chuang ruan gao yi	1
+痔痛安搽剂	zhi tong an cha ji	1
+痔舒适洗液	zhi shu shi xi ye	1
+痔速宁胶囊	zhi su ning jiao nang	1
+痛可宁注射液	tong ke ning zhu she ye	1
+痛安注射液	tong an zhu she ye	1
+痛经停颗粒	tong jing ting ke li	1
+痛经宁口服液	tong jing ning kou fu ye	1
+痛经宁糖浆	tong jing ning tang jiang	1
+痛经宁颗粒	tong jing ning ke li	1
+痛经灵颗粒	tong jing ling ke li	1
+痛经薄膜衣片	tong jing bao mo yi pian	1
+痛经调理口服液	tong jing tiao li kou fu ye	1
+痛肿灵酊剂	tong zhong ling ding ji	1
+痛血康胶囊	tong xue kang jiao nang	1
+痛风克颗粒	tong feng ke ke li	1
+痛风定胶囊	tong feng ding jiao nang	1
+痢特敏胶囊	li te min jiao nang	1
+痢特敏颗粒	li te min ke li	1
+痤疮平颗粒	cuo chuang ping ke li	1
+痧药蟾酥丸	sha yao chan su wan	1
+瘀净饮口服液	yu jing yin kou fu ye	1
+瘀祛斑胶囊	yu qu ban jiao nang	1
+瘀血痹胶囊	yu xue bi jiao nang	1
+瘀血痹颗粒	yu xue bi ke li	1
+癃疏清颗粒	long shu qing ke li	1
+癃闭通胶囊	long bi tong jiao nang	1
+癣药玉红膏	xuan yao yu hong gao	1
+癫狂马宝散	dian kuang ma bao san	1
+癫狂龙虎丸	dian kuang long hu wan	1
+癫痫康胶囊	dian xian kang jiao nang	1
+登玉堂阿胶	deng yu tang e jiao	1
+白内停滴眼液	bai nei ting di yan ye	1
+白加黑感冒片	bai jia hei gan mao pian	1
+白头翁止痢片	bai tou weng zhi li pian	1
+白头翁汤方	bai tou weng tang fang	1
+白头翁汤治热痢	bai tou weng tang zhi re li	1
+白带丸水丸	bai dai wan shui wan	1
+白术和中汤	bai zhu he zhong tang	1
+白术安胃散	bai zhu an wei san	1
+白术芍药散	bai zhu shao yao san	1
+白术芍药汤	bai zhu shao yao tang	1
+白术苡仁汤	bai zhu yi ren tang	1
+白术附子汤	bai zhu fu zi tang	1
+白术黄芩汤	bai zhu huang qin tang	1
+白毛夏枯草片	bai mao xia ku cao pian	1
+白消安注射液	bai xiao an zhu she ye	1
+白消安马利兰	bai xiao an ma li lan	1
+白玉化痰丸	bai yu hua tan wan	1
+白癜风浓缩丸	bai dian feng nong suo wan	1
+白百抗痨颗粒	bai bai kang lao ke li	1
+白百破疫苗	bai bai po yi miao	1
+白眉蛇毒凝血酶	bai mei she du ning xue mei	1
+白眉蛇毒血凝酶	bai mei she du xue ning mei	1
+白纸扇感冒颗粒	bai zhi shan gan mao ke li	1
+白细胞颗粒异常	bai xi bao ke li yi chang	1
+白绒止咳糖浆	bai rong zhi ke tang jiang	1
+白芷升麻汤	bai zhi sheng ma tang	1
+白芷护心散	bai zhi hu xin san	1
+白芷石膏汤	bai zhi shi gao tang	1
+白苓健脾颗粒	bai ling jian pi ke li	1
+白草香解郁安神	bai cao xiang jie yu an shen	1
+白葡奈氏菌片	bai pu nai shi jun pian	1
+白葡萄球菌片	bai pu tao qiu jun pian	1
+白蒲黄胶囊	bai pu huang jiao nang	1
+白蔹薏苡汤	bai lian yi yi tang	1
+白蔻调中丸	bai kou tiao zhong wan	1
+白虎加仓术汤	bai hu jia cang shu tang	1
+白虎加桂枝汤	bai hu jia gui zhi tang	1
+白虎加桂枝汤方	bai hu jia gui zhi tang fang	1
+白虎加苍术汤	bai hu jia cang zhu tang	1
+白虎化癍汤	bai hu hua ban tang	1
+白虎膏知甘草粳	bai hu gao zhi gan cao jing	1
+白贝止咳糖浆	bai bei zhi ke tang jiang	1
+白贝止咳胶囊	bai bei zhi ke jiao nang	1
+白连止痢胶囊	bai lian zhi li jiao nang	1
+白通加猪胆汁汤	bai tong jia zhu dan zhi tang	1
+百中兴隆驱风油	bai zhong xing long qu feng you	1
+百亿清甘宁	bai yi qing gan ning	1
+百仙妇炎清栓	bai xian fu yan qing shuan	1
+百合固金二地黄	bai he gu jin er di huang	1
+百合固金口服液	bai he gu jin kou fu ye	1
+百合固金浓缩丸	bai he gu jin nong suo wan	1
+百合固金片	bai he gu jin pian	1
+百合更年安	bai he geng nian an	1
+百合更年安颗粒	bai he geng nian an ke li	1
+百合款冬花饮	bai he kuan dong hua yin	1
+百合知母汤	bai he zhi mu tang	1
+百合酸枣仁胶囊	bai he suan zao ren jiao nang	1
+百合鸡子汤	bai he ji zi tang	1
+百咳宁颗粒	bai ke ning ke li	1
+百咳静颗粒	bai ke jing ke li	1
+百地滋阴丸	bai di zi yin wan	1
+百宝丹搽剂	bai bao dan cha ji	1
+百梅止咳糖浆	bai mei zhi ke tang jiang	1
+百梅止咳颗粒	bai mei zhi ke ke li	1
+百痒消乳膏	bai yang xiao ru gao	1
+百癣夏塔热	bai xuan xia ta re	1
+百白破混合疫苗	bai bai po hun he yi miao	1
+百白破精制疫苗	bai bai po jing zhi yi miao	1
+百益软胶囊	bai yi ruan jiao nang	1
+百花定喘丸	bai hua ding chuan wan	1
+百花定喘片	bai hua ding chuan pian	1
+百花活血跌打膏	bai hua huo xue die da gao	1
+百草妇炎清	bai cao fu yan qing	1
+百草妇炎清栓	bai cao fu yan qing shuan	1
+百补增力丸	bai bu zeng li wan	1
+百贝益肺胶囊	bai bei yi fei jiao nang	1
+百部止咳糖浆	bai bu zhi ke tang jiang	1
+皖贝止咳胶囊	wan bei zhi ke jiao nang	1
+皮下注射用片	pi xia zhu she yong pian	1
+皮宝粉刺霜	pi bao fen ci shuang	1
+皮敏消胶囊	pi min xiao jiao nang	1
+皮炎袋泡剂	pi yan dai pao ji	1
+皮肤代谢抑制剂	pi fu dai xie yi zhi ji	1
+皮肤康洗液	pi fu kang xi ye	1
+皮肤黏膜消毒液	pi fu nian mo xiao du ye	1
+皮质醇检测试剂	pi zhi chun jian ce shi ji	1
+皲裂护肤膏	jun lie hu fu gao	1
+皿治林缓释片	min zhi lin huan shi pian	1
+盆炎净口服液	pen yan jing kou fu ye	1
+盆炎灵口服液	pen yan ling kou fu ye	1
+盆腔炎口服液	pen qiang yan kou fu ye	1
+盈信氨酚伪麻片	ying xin an fen wei ma pian	1
+盈博顿克拉霉素	ying bo dun ke la mei su	1
+益中生血片	yi zhong sheng xue pian	1
+益中生血胶囊	yi zhong sheng xue jiao nang	1
+益元黄精糖浆	yi yuan huang jing tang jiang	1
+益冠灵胶囊	yi guan ling jiao nang	1
+益多酯胶囊	yi duo zhi jiao nang	1
+益妇止血丸	yi fu zhi xue wan	1
+益安回生口服液	yi an hui sheng kou fu ye	1
+益宫宁血口服液	yi gong ning xue kou fu ye	1
+益康倍松乳膏	yi kang bei song ru gao	1
+益康唑喷雾剂	yi kang zuo pen wu ji	1
+益康唑气雾剂	yi kang zuo qi wu ji	1
+益康补元颗粒	yi kang bu yuan ke li	1
+益心健脾颗粒	yi xin jian pi ke li	1
+益心口服液	yi xin kou fu ye	1
+益心复脉颗粒	yi xin fu mai ke li	1
+益心宁神片	yi xin ning shen pian	1
+益心康泰胶囊	yi xin kang tai jiao nang	1
+益心舒颗粒	yi xin shu ke li	1
+益心通脉颗粒	yi xin tong mai ke li	1
+益心酮胶囊	yi xin tong jiao nang	1
+益心酮软胶囊	yi xin tong ruan jiao nang	1
+益心阳口服液	yi xin yang kou fu ye	1
+益智和中汤	yi zhi he zhong tang	1
+益智安神口服液	yi zhi an shen kou fu ye	1
+益智温肾十味	yi zhi wen shen shi wei	1
+益母口服液	yi mu kou fu ye	1
+益母康颗粒	yi mu kang ke li	1
+益母胜金丹	yi mu sheng jin dan	1
+益母草口服液	yi mu cao kou fu ye	1
+益母草注射液	yi mu cao zhu she ye	1
+益母草煎丸	yi mu cao jian wan	1
+益母草颗粒冲剂	yi mu cao ke li chong ji	1
+益母调经丸	yi mu tiao jing wan	1
+益母颗粒无糖型	yi mu ke li wu tang xing	1
+益比奥注射液	yi bi ao zhu she ye	1
+益气健肾膏	yi qi jian shen gao	1
+益气健脾口服液	yi qi jian pi kou fu ye	1
+益气六君丸	yi qi liu jun wan	1
+益气养元颗粒	yi qi yang yuan ke li	1
+益气养心片	yi qi yang xin pian	1
+益气养血糖浆	yi qi yang xue tang jiang	1
+益气养血补酒	yi qi yang xue bu jiu	1
+益气养阴口服液	yi qi yang yin kou fu ye	1
+益气固肾胶囊	yi qi gu shen jiao nang	1
+益气增乳胶囊	yi qi zeng ru jiao nang	1
+益气复脉冻干	yi qi fu mai dong gan	1
+益气复脉口服液	yi qi fu mai kou fu ye	1
+益气复脉片	yi qi fu mai pian	1
+益气复脉胶囊	yi qi fu mai jiao nang	1
+益气复脉颗粒	yi qi fu mai ke li	1
+益气安神汤	yi qi an shen tang	1
+益气安神片	yi qi an shen pian	1
+益气强身胶囊	yi qi qiang shen jiao nang	1
+益气强身颗粒	yi qi qiang shen ke li	1
+益气提神含片	yi qi ti shen han pian	1
+益气明目丸	yi qi ming mu wan	1
+益气止消胶囊	yi qi zhi xiao jiao nang	1
+益气止血颗粒	yi qi zhi xue ke li	1
+益气活血颗粒	yi qi huo xue ke li	1
+益气消渴丸	yi qi xiao ke wan	1
+益气清金汤	yi qi qing jin tang	1
+益气温阳胶囊	yi qi wen yang jiao nang	1
+益气生津茶	yi qi sheng jin cha	1
+益气生血口服液	yi qi sheng xue kou fu ye	1
+益气疏风汤	yi qi shu feng tang	1
+益气祛痰口服液	yi qi qu tan kou fu ye	1
+益气糖康胶囊	yi qi tang kang jiao nang	1
+益气维血片	yi qi wei xue pian	1
+益气维血胶囊	yi qi wei xue jiao nang	1
+益气维血颗粒	yi qi wei xue ke li	1
+益气舒肝片	yi qi shu gan pian	1
+益气补肺汤	yi qi bu fei tang	1
+益气补肾胶囊	yi qi bu shen jiao nang	1
+益气补肾颗粒	yi qi bu shen ke li	1
+益气补血片	yi qi bu xue pian	1
+益气逐瘀丸	yi qi zhu yu wan	1
+益津降糖口服液	yi jin jiang tang kou fu ye	1
+益津降糖颗粒	yi jin jiang tang ke li	1
+益精口服液	yi jing kou fu ye	1
+益糖平颗粒	yi tang ping ke li	1
+益肝乐胶囊	yi gan le jiao nang	1
+益肝乐颗粒	yi gan le ke li	1
+益肝养血酒	yi gan yang xue jiu	1
+益肝活血明目丸	yi gan huo xue ming mu wan	1
+益肝灵分散片	yi gan ling fen san pian	1
+益肝灵液体胶囊	yi gan ling ye ti jiao nang	1
+益肝灵滴丸	yi gan ling di wan	1
+益肝灵胶囊	yi gan ling jiao nang	1
+益肝灵软胶囊	yi gan ling ruan jiao nang	1
+益肝除湿口服液	yi gan chu shi kou fu ye	1
+益肝除湿合剂	yi gan chu shi he ji	1
+益肠灌肠液	yi chang guan chang ye	1
+益肺健脾颗粒	yi fei jian pi ke li	1
+益肺化痰胶囊	yi fei hua tan jiao nang	1
+益肺止咳胶囊	yi fei zhi ke jiao nang	1
+益肺清化膏	yi fei qing hua gao	1
+益肾乌发口服液	yi shen wu fa kou fu ye	1
+益肾健胃口服液	yi shen jian wei kou fu ye	1
+益肾健脾胶囊	yi shen jian pi jiao nang	1
+益肾健腰口服液	yi shen jian yao kou fu ye	1
+益肾兴阳胶囊	yi shen xing yang jiao nang	1
+益肾养元口服液	yi shen yang yuan kou fu ye	1
+益肾养元合剂	yi shen yang yuan he ji	1
+益肾十七味	yi shen shi qi wei	1
+益肾回春丸	yi shen hui chun wan	1
+益肾固本丸	yi shen gu ben wan	1
+益肾壮骨胶囊	yi shen zhuang gu jiao nang	1
+益肾妇灵丸	yi shen fu ling wan	1
+益肾安神膏	yi shen an shen gao	1
+益肾康胶囊	yi shen kang jiao nang	1
+益肾止晕颗粒	yi shen zhi yun ke li	1
+益肾消渴胶囊	yi shen xiao ke jiao nang	1
+益肾消肿丸	yi shen xiao zhong wan	1
+益肾灵冲剂	yi shen ling chong ji	1
+益肾灵胶囊	yi shen ling jiao nang	1
+益肾灵颗粒	yi shen ling ke li	1
+益肾生发丸	yi shen sheng fa wan	1
+益肾蠲痹丸水丸	yi shen juan bi wan shui wan	1
+益肾补骨口服液	yi shen bu gu kou fu ye	1
+益肾补骨液	yi shen bu gu ye	1
+益肾降白胶囊	yi shen jiang bai jiao nang	1
+益肾降糖饮	yi shen jiang tang yin	1
+益胃升阳汤	yi wei sheng yang tang	1
+益胃口服液	yi wei kou fu ye	1
+益胃宁胶囊	yi wei ning jiao nang	1
+益胆片	yi dan pian	1
+益脂平胶囊	yi zhi ping jiao nang	1
+益脉康分散片	yi mai kang fen san pian	1
+益脉康软胶囊	yi mai kang ruan jiao nang	1
+益脑宁片	yi nao ning pian	1
+益脑宁胶囊	yi nao ning jiao nang	1
+益脑心颗粒	yi nao xin ke li	1
+益脑晶睛口服液	yi nao jing jing kou fu ye	1
+益脾壮身散	yi pi zhuang shen san	1
+益脾消食片	yi pi xiao shi pian	1
+益脾镇惊散	yi pi zhen jing san	1
+益血晶颗粒	yi xue jing ke li	1
+益血润肠丸	yi xue run chang wan	1
+益血灵口服液	yi xue ling kou fu ye	1
+益视明目颗粒	yi shi ming mu ke li	1
+益贞女金片	yi zhen nv jin pian	1
+益金解毒片	yi jin jie du pian	1
+益钙宁注射液	yi gai ning zhu she ye	1
+益阳口服液	yi yang kou fu ye	1
+益阴消渴胶囊	yi yin xiao ke jiao nang	1
+益阴肾气丸	yi yin shen qi wan	1
+益香当红膏	yi xiang dang hong gao	1
+益鼻喷雾剂	yi bi pen wu ji	1
+盐汤探吐方	yan tang tan tu fang	1
+盐酚芬氟拉明片	yan fen fen fu la ming pian	1
+盐酯苯环壬酯片	yan zhi ben huan ren zhi pian	1
+盐酸丁卡因片	yan suan ding ka yin pian	1
+盐酸丁咯地尔片	yan suan ding ge di er pian	1
+盐酸丁氯喘片	yan suan ding lv chuan pian	1
+盐酸丁螺环酮片	yan suan ding luo huan tong pian	1
+盐酸万乃洛韦片	yan suan wan nai luo wei pian	1
+盐酸三氟哌多片	yan suan san fu pai duo pian	1
+盐酸三氟拉嗪片	yan suan san fu la qin pian	1
+盐酸丙卡特罗片	yan suan bing ka te luo pian	1
+盐酸丙咪嗪片	yan suan bing mi qin pian	1
+盐酸丙哌维林片	yan suan bing pai wei lin pian	1
+盐酸丙米嗪片	yan suan bing mi qin pian	1
+盐酸乐卡地平片	yan suan le ka di ping pian	1
+盐酸乙哌立松片	yan suan yi pai li song pian	1
+盐酸乙胺丁醇片	yan suan yi an ding chun pian	1
+盐酸二氧丙嗪片	yan suan er yang bing qin pian	1
+盐酸二氯丙嗪片	yan suan er lv bing qin pian	1
+盐酸二甲弗林片	yan suan er jia fu lin pian	1
+盐酸仑氨西林片	yan suan lun an xi lin pian	1
+盐酸伊托必利片	yan suan yi tuo bi li pian	1
+盐酸伐地那非片	yan suan fa di na fei pian	1
+盐酸伪麻黄碱片	yan suan wei ma huang jian pian	1
+盐酸依匹斯汀片	yan suan yi pi si ting pian	1
+盐酸依托必利片	yan suan yi tuo bi li pian	1
+盐酸依普拉酮片	yan suan yi pu la tong pian	1
+盐酸倍他司汀片	yan suan bei ta si ting pian	1
+盐酸加替沙星片	yan suan jia ti sha xing pian	1
+盐酸卡波罗孟片	yan suan ka bo luo meng pian	1
+盐酸去氯羟嗪片	yan suan qu lv qiang qin pian	1
+盐酸可乐定片	yan suan ke le ding pian	1
+盐酸司他斯汀片	yan suan si ta si ting pian	1
+盐酸司来吉兰片	yan suan si lai ji lan pian	1
+盐酸吗啡控释片	yan suan ma fei kong shi pian	1
+盐酸吗啡缓释片	yan suan ma fei huan shi pian	1
+盐酸吡硫醇片	yan suan bi liu chun pian	1
+盐酸吡硫醇胶囊	yan suan bi liu chun jiao nang	1
+盐酸咪达普利片	yan suan mi da pu li pian	1
+盐酸哌仑西平片	yan suan pai lun xi ping pian	1
+盐酸哌唑嗪片	yan suan pai zuo qin pian	1
+盐酸哌甲酯片	yan suan pai jia zhi pian	1
+盐酸哌醋甲酯片	yan suan pai cu jia zhi pian	1
+盐酸喹那普利片	yan suan kui na pu li pian	1
+盐酸噻氯匹定片	yan suan sai lv pi ding pian	1
+盐酸土霉素片	yan suan tu mei su pian	1
+盐酸土霉素胶囊	yan suan tu mei su jiao nang	1
+盐酸地尔硫卓片	yan suan di er liu zhuo pian	1
+盐酸地美索酯片	yan suan di mei suo zhi pian	1
+盐酸坦洛新胶囊	yan suan tan luo xin jiao nang	1
+盐酸埃克替尼片	yan suan ai ke ti ni pian	1
+盐酸塞利洛尔片	yan suan sai li luo er pian	1
+盐酸多西环素片	yan suan duo xi huan su pian	1
+盐酸奈福泮胶囊	yan suan nai fu pan jiao nang	1
+盐酸奥昔布宁片	yan suan ao xi bu ning pian	1
+盐酸奥昔非君片	yan suan ao xi fei jun pian	1
+盐酸妥卡尼片	yan suan tuo ka ni pian	1
+盐酸妥卡尼胶囊	yan suan tuo ka ni jiao nang	1
+盐酸妥拉唑啉片	yan suan tuo la zuo lin pian	1
+盐酸妥洛特罗片	yan suan tuo luo te luo pian	1
+盐酸安他唑啉片	yan suan an ta zuo lin pian	1
+盐酸安非他酮片	yan suan an fei ta tong pian	1
+盐酸安非拉酮片	yan suan an fei la tong pian	1
+盐酸小檗碱胶囊	yan suan xiao bo jian jiao nang	1
+盐酸小檗胺片	yan suan xiao bo an pian	1
+盐酸小襞碱片	yan suan xiao bi jian pian	1
+盐酸尼卡地平片	yan suan ni ka di ping pian	1
+盐酸屈他维林片	yan suan qu ta wei lin pian	1
+盐酸巴氨西林片	yan suan ba an xi lin pian	1
+盐酸布桂嗪片	yan suan bu gui qin pian	1
+盐酸布酚宁片	yan suan bu fen ning pian	1
+盐酸平痛新片	yan suan ping tong xin pian	1
+盐酸异可利定片	yan suan yi ke li ding pian	1
+盐酸恩丹西酮片	yan suan en dan xi tong pian	1
+盐酸托哌酮片	yan suan tuo pai tong pian	1
+盐酸托哌酮胶囊	yan suan tuo pai tong jiao nang	1
+盐酸托烷司琼片	yan suan tuo wan si qiong pian	1
+盐酸拉贝洛尔片	yan suan la bei luo er pian	1
+盐酸昂丹司琼片	yan suan ang dan si qiong pian	1
+盐酸普拉克索片	yan suan pu la ke suo pian	1
+盐酸普荼洛尔片	yan suan pu tu luo er pian	1
+盐酸普鲁卡因片	yan suan pu lu ka yin pian	1
+盐酸曲吡那敏片	yan suan qu bi na min pian	1
+盐酸曲唑酮片	yan suan qu zuo tong pian	1
+盐酸曲普利啶片	yan suan qu pu li ding pian	1
+盐酸曲马多滴剂	yan suan qu ma duo di ji	1
+盐酸曲马多胶囊	yan suan qu ma duo jiao nang	1
+盐酸替扎尼定片	yan suan ti zha ni ding pian	1
+盐酸林可霉素片	yan suan lin ke mei su pian	1
+盐酸格拉司琼片	yan suan ge la si qiong pian	1
+盐酸氟奋乃静片	yan suan fu fen nai jing pian	1
+盐酸氟桂利嗪片	yan suan fu gui li qin pian	1
+盐酸氟西汀片	yan suan fu xi ting pian	1
+盐酸氟西汀胶囊	yan suan fu xi ting jiao nang	1
+盐酸氟西泮胶囊	yan suan fu xi pan jiao nang	1
+盐酸氨溴索口服	yan suan an xiu suo kou fu	1
+盐酸氨溴索胶囊	yan suan an xiu suo jiao nang	1
+盐酸氮卓斯汀片	yan suan dan zhuo si ting pian	1
+盐酸氮芥搽剂	yan suan dan jie cha ji	1
+盐酸氮芥注射液	yan suan dan jie zhu she ye	1
+盐酸氯丙嗪片	yan suan lv bing qin pian	1
+盐酸氯丙那林片	yan suan lv bing na lin pian	1
+盐酸氯吡格雷片	yan suan lv bi ge lei pian	1
+盐酸氯哌丁片	yan suan lv pai ding pian	1
+盐酸氯环利嗪片	yan suan lv huan li qin pian	1
+盐酸氯米帕明片	yan suan lv mi pa ming pian	1
+盐酸氯雷他定片	yan suan lv lei ta ding pian	1
+盐酸泰必利片	yan suan tai bi li pian	1
+盐酸洛美利嗪片	yan suan luo mei li qin pian	1
+盐酸洛非西定片	yan suan luo fei xi ding pian	1
+盐酸海索那林片	yan suan hai suo na lin pian	1
+盐酸溴已新片	yan suan xiu yi xin pian	1
+盐酸特比萘芬喷雾剂	yan suan te bi nai fen pen wu ji	1
+盐酸特比萘芬片	yan suan te bi nai fen pian	1
+盐酸环仑特罗片	yan suan huan lun te luo pian	1
+盐酸班布特罗片	yan suan ban bu te luo pian	1
+盐酸甲氧那明片	yan suan jia yang na ming pian	1
+盐酸甲麻黄碱片	yan suan jia ma huang jian pian	1
+盐酸硫利哒嗪片	yan suan liu li da qin pian	1
+盐酸硫利达嗪片	yan suan liu li da qin pian	1
+盐酸硫必利片	yan suan liu bi li pian	1
+盐酸米多君片	yan suan mi duo jun pian	1
+盐酸米安色林片	yan suan mi an se lin pian	1
+盐酸米诺环素片	yan suan mi nuo huan su pian	1
+盐酸精氨酸片	yan suan jing an suan pian	1
+盐酸索他洛尔片	yan suan suo ta luo er pian	1
+盐酸纳曲酮片	yan suan na qu tong pian	1
+盐酸纳洛酮片	yan suan na luo tong pian	1
+盐酸罂粟碱片	yan suan ying su jian pian	1
+盐酸罗匹尼罗片	yan suan luo pi ni luo pian	1
+盐酸罗格列酮片	yan suan luo ge lie tong pian	1
+盐酸罗通定片	yan suan luo tong ding pian	1
+盐酸美克洛嗪片	yan suan mei ke luo qin pian	1
+盐酸美司坦片	yan suan mei si tan pian	1
+盐酸美沙酮片	yan suan mei sha tong pian	1
+盐酸美西律片	yan suan mei xi lv pian	1
+盐酸美西律胶囊	yan suan mei xi lv jiao nang	1
+盐酸羟嗪片	yan suan qiang qin pian	1
+盐酸育亨宾片	yan suan yu heng bin pian	1
+盐酸肼屈嗪片	yan suan jing qu qin pian	1
+盐酸胺碘酮片	yan suan an dian tong pian	1
+盐酸舍曲林片	yan suan she qu lin pian	1
+盐酸舍曲林胶囊	yan suan she qu lin jiao nang	1
+盐酸舒托必利片	yan suan shu tuo bi li pian	1
+盐酸芦氟沙星片	yan suan lu fu sha xing pian	1
+盐酸芬氟拉明片	yan suan fen fu la ming pian	1
+盐酸苄普地尔片	yan suan bian pu di er pian	1
+盐酸苄达明片	yan suan bian da ming pian	1
+盐酸苯乙双胍片	yan suan ben yi shuang gua pian	1
+盐酸苯羟甲胺片	yan suan ben qiang jia an pian	1
+盐酸莫索尼定片	yan suan mo suo ni ding pian	1
+盐酸莫西沙星片	yan suan mo xi sha xing pian	1
+盐酸莫雷西嗪片	yan suan mo lei xi qin pian	1
+盐酸萘替芬软膏	yan suan nai ti fen ruan gao	1
+盐酸贝凡洛尔片	yan suan bei fan luo er pian	1
+盐酸贝尼地平片	yan suan bei ni di ping pian	1
+盐酸贝那替嗪片	yan suan bei na ti qin pian	1
+盐酸赖氨酸片	yan suan lai an suan pian	1
+盐酸赛克力嗪片	yan suan sai ke li qin pian	1
+盐酸赛庚啶片	yan suan sai geng ding pian	1
+盐酸酚苄明片	yan suan fen bian ming pian	1
+盐酸酚苄明胶囊	yan suan fen bian ming jiao nang	1
+盐酸金刚乙胺片	yan suan jin gang yi an pian	1
+盐酸阿呋唑嗪片	yan suan a fu zuo qin pian	1
+盐酸阿地芬宁片	yan suan a di fen ning pian	1
+盐酸阿夫唑嗪片	yan suan a fu zuo qin pian	1
+盐酸阿扎司琼片	yan suan a zha si qiong pian	1
+盐酸阿普林定片	yan suan a pu lin ding pian	1
+盐酸阿米替林片	yan suan a mi ti lin pian	1
+盐酸阿米洛利片	yan suan a mi luo li pian	1
+盐酸阿罗洛尔片	yan suan a luo luo er pian	1
+盐酸雷洛昔芬片	yan suan lei luo xi fen pian	1
+盐酸马普替林片	yan suan ma pu ti lin pian	1
+盐酸麻黄碱片	yan suan ma huang jian pian	1
+盐酸黄莲素片	yan suan huang lian su pian	1
+盐酸黄酮哌酯片	yan suan huang tong pai zhi pian	1
+盐酸齐拉西酮片	yan suan qi la xi tong pian	1
+盘骨止痛膏	pan gu zhi tong gao	1
+盘龙七药酒	pan long qi yao jiu	1
+直肠透析液	zhi chang tou xi ye	1
+真人活命饮	zhen ren huo ming yin	1
+真君妙贴散	zhen jun miao tie san	1
+真菌竹黄胶囊	zhen jun zhu huang jiao nang	1
+真菌药敏纸片	zhen jun yao min zhi pian	1
+真菌降脂素	zhen jun jiang zhi su	1
+眠安宁合剂	mian an ning he ji	1
+眠安宁颗粒	mian an ning ke li	1
+眠安康口服液	mian an kang kou fu ye	1
+眩晕宁片	xuan yun ning pian	1
+眩晕宁颗粒	xuan yun ning ke li	1
+眼圣眼药水	yan sheng yan yao shui	1
+眼安宁口服液	yan an ning kou fu ye	1
+眼氨肽注射液	yan an tai zhu she ye	1
+眼氨肽滴眼液	yan an tai di yan ye	1
+眼洁滴眼露	yan jie di yan lu	1
+眼用制剂类	yan yong zhi ji lei	1
+眼用灌注液	yan yong guan zhu ye	1
+睾酮检测试剂	gao tong jian ce shi ji	1
+睾酮雌酮注射剂	gao tong ci tong zhu she ji	1
+瞳孔放大片	tong kong fang da pian	1
+知柏地黄口服液	zhi bai di huang kou fu ye	1
+知柏地黄汤	zhi bai di huang tang	1
+知柏地黄片	zhi bai di huang pian	1
+知柏地黄胶囊	zhi bai di huang jiao nang	1
+短棒状杆菌制剂	duan bang zhuang gan jun zhi ji	1
+石刻安肾丸	shi ke an shen wan	1
+石斛明目丸	shi hu ming mu wan	1
+石斛牛膝汤	shi hu niu xi tang	1
+石杉碱甲片	shi shan jian jia pian	1
+石杏痰咳片	shi xing tan ke pian	1
+石椒草咳喘	shi jiao cao ke chuan	1
+石榴健胃丸	shi liu jian wei wan	1
+石榴健胃胶囊	shi liu jian wei jiao nang	1
+石榴普安散	shi liu pu an san	1
+石榴莲花散	shi liu lian hua san	1
+石淋通冲剂	shi lin tong chong ji	1
+石淋通胶囊	shi lin tong jiao nang	1
+石淋通颗粒	shi lin tong ke li	1
+石灰硫磺合剂	shi hui liu huang he ji	1
+石灰硫黄合剂	shi hui liu huang he ji	1
+石膏二十五味散	shi gao er shi wu wei san	1
+石膏六合汤	shi gao liu he tang	1
+石膏泻白散	shi gao xie bai san	1
+石膏知母汤	shi gao zhi mu tang	1
+石膏葱白汤	shi gao cong bai tang	1
+石韦瞿麦散	shi wei qu mai san	1
+石麦清口服液	shi mai qing kou fu ye	1
+石黄抗菌片	shi huang kang jun pian	1
+砂仁驱风油	sha ren qu feng you	1
+砂连和胃胶囊	sha lian he wei jiao nang	1
+研立爽滴眼液	yan li shuang di yan ye	1
+破积导饮丸	po ji dao yin wan	1
+破血散瘀汤	po xue san yu tang	1
+破血红花散	po xue hong hua san	1
+硅氟催化剂	gui fu cui hua ji	1
+硅酸盐粘固剂	gui suan yan zhan gu ji	1
+硒杞补肝口服液	xi qi bu gan kou fu ye	1
+硝呋太尔制霉素	xiao fu tai er zhi mei su	1
+硝呋太尔片	xiao fu tai er pian	1
+硝呋太尔阴道片	xiao fu tai er yin dao pian	1
+硝山异梨酯缓片	xiao shan yi li zhi huan pian	1
+硝旋山莨菪碱片	xiao xuan shan lang dang jian pian	1
+硝普钠注射液	xiao pu na zhu she ye	1
+硝石矾石散	xiao shi fan shi san	1
+硝苯地平注射液	xiao ben di ping zhu she ye	1
+硝苯地平胶囊	xiao ben di ping jiao nang	1
+硝酸咪康唑胶囊	xiao suan mi kang zuo jiao nang	1
+硝酸咪康唑软膏	xiao suan mi kang zuo ruan gao	1
+硝酸异山梨脂片	xiao suan yi shan li zhi pian	1
+硝酸异山梨酯片	xiao suan yi shan li zhi pian	1
+硝酸戊四醇酯片	xiao suan wu si chun zhi pian	1
+硝酸甘油贴剂	xiao suan gan you tie ji	1
+硝酸益康唑喷剂	xiao suan yi kang zuo pen ji	1
+硝酸益康唑软膏	xiao suan yi kang zuo ruan gao	1
+硝酸硫胺片	xiao suan liu an pian	1
+硫利哒嗪片	liu li da qin pian	1
+硫化延迟剂	liu hua yan chi ji	1
+硫唑嘌呤片	liu zuo piao ling pian	1
+硫喷妥钠注射液	liu pen tuo na zhu she ye	1
+硫必利注射液	liu bi li zhu she ye	1
+硫普罗宁片	liu pu luo ning pian	1
+硫普罗宁肠溶片	liu pu luo ning chang rong pian	1
+硫柳汞防腐剂	liu liu gong fang fu ji	1
+硫磺羟氯喹片	liu huang qiang lv kui pian	1
+硫糖铝分散片	liu tang lv fen san pian	1
+硫糖铝口服液	liu tang lv kou fu ye	1
+硫糖铝小檗碱片	liu tang lv xiao bo jian pian	1
+硫糖铝悬胶剂	liu tang lv xuan jiao ji	1
+硫辛酸注射液	liu xin suan zhu she ye	1
+硫酸亚铁含片	liu suan ya tie han pian	1
+硫酸亚铁缓释片	liu suan ya tie huan shi pian	1
+硫酸卡那霉素片	liu suan ka na mei su pian	1
+硫酸双肼屈嗪片	liu suan shuang jing qu qin pian	1
+硫酸吗啡控释片	liu suan ma fei kong shi pian	1
+硫酸吗啡注射液	liu suan ma fei zhu she ye	1
+硫酸奎宁片	liu suan kui ning pian	1
+硫酸奎尼丁片	liu suan kui ni ding pian	1
+硫酸小诺霉素片	liu suan xiao nuo mei su pian	1
+硫酸巴龙霉素片	liu suan ba long mei su pian	1
+硫酸庆大霉素片	liu suan qing da mei su pian	1
+硫酸新霉素片	liu suan xin mei su pian	1
+硫酸新霉素软膏	liu suan xin mei su ruan gao	1
+硫酸氯吡格雷片	liu suan lv bi ge lei pian	1
+硫酸粘菌素片	liu suan nian jun su pian	1
+硫酸罗通定片	liu suan luo tong ding pian	1
+硫酸胍乙啶片	liu suan gua yi ding pian	1
+硫酸苯丙胺片	liu suan ben bing an pian	1
+硫酸茚地那韦片	liu suan yin di na wei pian	1
+硫酸软骨素胶囊	liu suan ruan gu su jiao nang	1
+硫酸钡干混悬剂	liu suan bei gan hun xuan ji	1
+硫酸链霉素片	liu suan lian mei su pian	1
+硫酸阿托品片	liu suan a tuo pin pian	1
+硫鸟嘌呤片	liu niao piao ling pian	1
+硬脂酸红霉素片	ying zhi suan hong mei su pian	1
+硬脑膜下积水液	ying nao mo xia ji shui ye	1
+硼替佐米冻干	peng ti zuo mi dong gan	1
+硼砂漱口水	peng sha shu kou shui	1
+硼酸冰片滴耳液	peng suan bing pian di er ye	1
+硼酸氧化锌软膏	peng suan yang hua xin ruan gao	1
+硼酸滴耳液	peng suan di er ye	1
+硼酸甘油滴耳液	peng suan gan you di er ye	1
+硼酸软膏一	peng suan ruan gao yi	1
+硼酸酒精滴耳液	peng suan jiu jing di er ye	1
+硼锌鱼软膏	peng xin yu ruan gao	1
+碘他拉葡胺	dian ta la pu an	1
+碘伏消毒剂	dian fu xiao du ji	1
+碘佛醇注射液	dian fo chun zhu she ye	1
+碘克沙醇注射液	dian ke sha chun zhu she ye	1
+碘化油咀嚼片	dian hua you ju jue pian	1
+碘化油注射液	dian hua you zhu she ye	1
+碘化油胶丸	dian hua you jiao wan	1
+碘化钠口服液	dian hua na kou fu ye	1
+碘化钾口服液	dian hua jia kou fu ye	1
+碘塞罗宁钠	dian sai luo ning na	1
+碘帕醇注射液	dian pa chun zhu she ye	1
+碘必乐注射液	dian bi le zhu she ye	1
+碘曲伦注射液	dian qu lun zhu she ye	1
+碘比醇注射液	dian bi chun zhu she ye	1
+碘海醇注射液	dian hai chun zhu she ye	1
+碘脱氧尿苷	dian tuo yang niao gan	1
+碘脱氧胞苷	dian tuo yang bao gan	1
+碘苯酚涂剂	dian ben fen tu ji	1
+碘苯酯注射液	dian ben zhi zhu she ye	1
+碘苷滴眼液	dian gan di yan ye	1
+碘解磷定注射液	dian jie lin ding zhu she ye	1
+碘酸钾口服液	dian suan jia kou fu ye	1
+碘间碘苄胍	dian jian dian bian gua	1
+碟脉灵注射液	die mai ling zhu she ye	1
+碧云砂乙肝	bi yun sha yi gan	1
+碧云砂乙肝颗粒	bi yun sha yi gan ke li	1
+碱式硝酸铋片	jian shi xiao suan bi pian	1
+碱式碳酸铋片	jian shi tan suan bi pian	1
+碳酸氢钠滴耳液	tan suan qing na di er ye	1
+碳酸酐酶抑制剂	tan suan gan mei yi zhi ji	1
+碳酸钙咀嚼片	tan suan gai ju jue pian	1
+碳酸钙干混悬剂	tan suan gai gan hun xuan ji	1
+碳酸锂缓释片	tan suan li huan shi pian	1
+磁性控释制剂	ci xing kong shi zhi ji	1
+磁性药物制剂	ci xing yao wu zhi ji	1
+磁致旋光色散	ci zhi xuan guang se san	1
+磷丙泊酚二钠	lin bing bo fen er na	1
+磷酸丙吡胺片	lin suan bing bi an pian	1
+磷酸可待因片	lin suan ke dai yin pian	1
+磷酸可待因胶囊	lin suan ke dai yin jiao nang	1
+磷酸咯萘啶片	lin suan ge nai ding pian	1
+磷酸哌嗪片	lin suan pai qin pian	1
+磷酸川芎嗪片	lin suan chuan xiong qin pian	1
+磷酸川芎嗪胶囊	lin suan chuan xiong qin jiao nang	1
+磷酸氢钙咀嚼片	lin suan qing gai ju jue pian	1
+磷酸氢钙片	lin suan qing gai pian	1
+磷酸氨基嘌呤片	lin suan an ji piao ling pian	1
+磷酸氯喹注射液	lin suan lv kui zhu she ye	1
+磷酸盐缓冲剂	lin suan yan huan chong ji	1
+磷酸硅粘固剂	lin suan gui zhan gu ji	1
+磷酸组胺注射液	lin suan zu an zhu she ye	1
+磷酸腺嘌呤片	lin suan xian piao ling pian	1
+磷酸苯丙哌林片	lin suan ben bing pai lin pian	1
+磷酸苯吡胺片	lin suan ben bi an pian	1
+磷酸萘酚喹片	lin suan nai fen kui pian	1
+磷酸钠口服液	lin suan na kou fu ye	1
+磷酸钠注射液	lin suan na zhu she ye	1
+磷酸钠盐灌肠液	lin suan na yan guan chang ye	1
+磷酸锌粘固剂	lin suan xin zhan gu ji	1
+磷霉素钙胶囊	lin mei su gai jiao nang	1
+磷霉素钙颗粒	lin mei su gai ke li	1
+磺吡苄头孢菌素	huang bi bian tou bao jun su	1
+磺啶冰黄片	huang ding bing huang pian	1
+磺啶新林胶囊	huang ding xin lin jiao nang	1
+磺啶新林颗粒	huang ding xin lin ke li	1
+磺巯嘌呤钠	huang qiu piao ling na	1
+磺溴酞钠注射液	huang xiu tai na zhu she ye	1
+磺胺二甲嘧啶片	huang an er jia mi ding pian	1
+磺胺嘧啶混悬剂	huang an mi ding hun xuan ji	1
+磺胺嘧啶眼膏	huang an mi ding yan gao	1
+磺胺嘧啶软膏	huang an mi ding ruan gao	1
+磺胺嘧啶速释片	huang an mi ding su shi pian	1
+磺胺嘧啶银软膏	huang an mi ding yin ruan gao	1
+磺胺嘧啶银霜	huang an mi ding yin shuang	1
+磺胺嘧啶锌散	huang an mi ding xin san	1
+磺胺嘧啶锌软膏	huang an mi ding xin ruan gao	1
+磺胺嘧啶颗粒	huang an mi ding ke li	1
+磺胺噻唑软膏	huang an sai zuo ruan gao	1
+磺胺噻唑钠	huang an sai zuo na	1
+磺胺增效剂	huang an zeng xiao ji	1
+磺胺多辛片	huang an duo xin pian	1
+磺胺异恶唑	huang an yi e zuo	1
+磺胺异恶唑片	huang an yi e zuo pian	1
+磺胺托嘧啶	huang an tuo mi ding	1
+磺胺氧化锌软膏	huang an yang hua xin ruan gao	1
+磺胺甲恶唑散	huang an jia e zuo san	1
+磺胺甲恶唑片	huang an jia e zuo pian	1
+磺胺米柯定	huang an mi ke ding	1
+磺胺索嘧啶	huang an suo mi ding	1
+磺达肝癸钠	huang da gan gui na	1
+磺酸氨氯地平片	huang suan an lv di ping pian	1
+礞石滚痰丸	meng shi gun tan wan	1
+礞石滚痰丸水丸	meng shi gun tan wan shui wan	1
+祁门蛇药片	qi men she yao pian	1
+祖师麻注射液	zu shi ma zhu she ye	1
+祖师麻膏药	zu shi ma gao yao	1
+祖师麻风湿膏	zu shi ma feng shi gao	1
+祖狮麻注射液	zu shi ma zhu she ye	1
+祛伤消肿酊	qu shang xiao zhong ding	1
+祛斑调经胶囊	qu ban tiao jing jiao nang	1
+祛毒灌肠液	qu du guan chang ye	1
+祛疣口服液	qu you kou fu ye	1
+祛痛健身膏	qu tong jian shen gao	1
+祛痰平喘片	qu tan ping chuan pian	1
+祛痰止咳冲剂	qu tan zhi ke chong ji	1
+祛痰止咳颗粒	qu tan zhi ke ke li	1
+祛痹舒肩丸	qu bi shu jian wan	1
+祛瘀健脾茶	qu yu jian pi cha	1
+祛瘀散结胶囊	qu yu san jie jiao nang	1
+祛瘀止痛膏	qu yu zhi tong gao	1
+祛瘀止痛酒	qu yu zhi tong jiu	1
+祛瘀益胃胶囊	qu yu yi wei jiao nang	1
+祛脂生发精	qu zhi sheng fa jing	1
+祛脂降糖胶囊	qu zhi jiang tang jiao nang	1
+祛腐二香栓	qu fu er xiang shuan	1
+祛风化痰丸	qu feng hua tan wan	1
+祛风息痛丸	qu feng xi tong wan	1
+祛风止痒口服液	qu feng zhi yang kou fu ye	1
+祛风止痛片	qu feng zhi tong pian	1
+祛风止痛胶囊	qu feng zhi tong jiao nang	1
+祛风湿散寒药	qu feng shi san han yao	1
+祛风湿止痛散	qu feng shi zhi tong san	1
+祛风湿清热药	qu feng shi qing re yao	1
+祛风湿骨痛酒	qu feng shi gu tong jiu	1
+祛风痛解搽剂	qu feng tong jie cha ji	1
+祛风胜湿酒	qu feng sheng shi jiu	1
+祛风至宝丹	qu feng zhi bao dan	1
+祛风通络酒	qu feng tong luo jiu	1
+祛风除湿药酒	qu feng chu shi yao jiu	1
+祛风骨痛巴布膏	qu feng gu tong ba bu gao	1
+神农茶颗粒	shen nong cha ke li	1
+神农驱风油	shen nong qu feng you	1
+神力康胶囊	shen li kang jiao nang	1
+神奇止泻灵	shen qi zhi xie ling	1
+神奇珊瑚癣净	shen qi shan hu xuan jing	1
+神州跌打丸	shen zhou die da wan	1
+神应养真丹	shen ying yang zhen dan	1
+神应养真饮	shen ying yang zhen yin	1
+神效托里散	shen xiao tuo li san	1
+神曲丸磁朱丸	shen qu wan ci zhu wan	1
+神曲胃痛片	shen qu wei tong pian	1
+神机四枢丸	shen ji si shu wan	1
+神渴消胶囊	shen ke xiao jiao nang	1
+神衰康胶囊	shen shuai kang jiao nang	1
+神衰果素片	shen shuai guo su pian	1
+神香苏合丸	shen xiang su he wan	1
+神黄钠铝胶囊	shen huang na lv jiao nang	1
+祺尔百服咛	qi er bai fu ning	1
+祺尔百服宁	qi er bai fu ning	1
+福多司坦片	fu duo si tan pian	1
+福尔可定片	fu er ke ding pian	1
+福牌花旗参丸	fu pai hua qi shen wan	1
+福莫司汀冻干	fu mo si ting dong gan	1
+福莫特罗片	fu mo te luo pian	1
+福西二氏酚试液	fu xi er shi fen shi ye	1
+秋泻灵口服液	qiu xie ling kou fu ye	1
+种子三达丸	zhong zi san da wan	1
+科博肽注射液	ke bo tai zhu she ye	1
+秘传噎膈膏	mi chuan ye ge gao	1
+秘传抱龙丸	mi chuan bao long wan	1
+秘传敛瘤膏	mi chuan lian liu gao	1
+秘制太和丸	mi zhi tai he wan	1
+秘方万应丸	mi fang wan ying wan	1
+秘方定振丸	mi fang ding zhen wan	1
+秘方茶调散	mi fang cha tiao san	1
+秘旨安神丸	mi zhi an shen wan	1
+秘验清胃饮	mi yan qing wei yin	1
+秦川通痹片	qin chuan tong bi pian	1
+秦王九疸散	qin wang jiu dan san	1
+秦皮接骨胶囊	qin pi jie gu jiao nang	1
+秦艽升麻汤	qin jiao sheng ma tang	1
+秦艽地黄汤	qin jiao di huang tang	1
+秦艽当归汤	qin jiao dang gui tang	1
+秦艽扶羸汤	qin jiao fu lei tang	1
+秦艽牛蒡汤	qin jiao niu bang tang	1
+秦艽白术丸	qin jiao bai zhu wan	1
+秦艽羌活汤	qin jiao qiang huo tang	1
+秦艽苍术汤	qin jiao cang zhu tang	1
+秦艽防风汤	qin jiao fang feng tang	1
+秦艽鳖甲散	qin jiao bie jia san	1
+秦苏缓释片	qin su huan shi pian	1
+积术宽中胶囊	ji shu kuan zhong jiao nang	1
+积雪苷脂软膏	ji xue gan zhi ruan gao	1
+积雪苷霜软膏	ji xue gan shuang ruan gao	1
+稚儿灵冲剂	zhi er ling chong ji	1
+稚儿灵膏滋	zhi er ling gao zi	1
+稚儿灵颗粒	zhi er ling ke li	1
+稳心安神片	wen xin an shen pian	1
+空心服七丸	kong xin fu qi wan	1
+空心螺钉垫片	kong xin luo ding dian pian	1
+空腹酒服一丸	kong fu jiu fu yi wan	1
+穿山龙注射液	chuan shan long zhu she ye	1
+穿心莲内脂片	chuan xin lian nei zhi pian	1
+穿心莲内酯片	chuan xin lian nei zhi pian	1
+穿心莲内酯胶囊	chuan xin lian nei zhi jiao nang	1
+穿心莲软胶囊	chuan xin lian ruan jiao nang	1
+穿王消炎片	chuan wang xiao yan pian	1
+穿王消炎胶囊	chuan wang xiao yan jiao nang	1
+穿金益肝片	chuan jin yi gan pian	1
+穿黄清热片	chuan huang qing re pian	1
+穿龙骨刺片	chuan long gu ci pian	1
+立应四物汤	li ying si wu tang	1
+立马回疔丹	li ma hui ding dan	1
+章光育发剂	zhang guang yu fa ji	1
+竭红跌打酊	jie hong die da ding	1
+竹叶柳蒡汤	zhu ye liu bang tang	1
+竹沥口服液	zhu li kou fu ye	1
+竹沥达痰丸	zhu li da tan wan	1
+竹皮大丸方	zhu pi da wan fang	1
+竹红菌素软膏	zhu hong jun su ruan gao	1
+竺黄安宁丸	zhu huang an ning wan	1
+第一代制剂	di yi dai zhi ji	1
+第三代制剂	di san dai zhi ji	1
+第二代制剂	di er dai zhi ji	1
+第五代制剂	di wu dai zhi ji	1
+第五福龙丸	di wu fu long wan	1
+第四代制剂	di si dai zhi ji	1
+筋伤宁湿敷剂	jin shang ning shi fu ji	1
+筋络宁软膏	jin luo ning ruan gao	1
+筋骨伤喷雾剂	jin gu shang pen wu ji	1
+筋骨宁搽剂	jin gu ning cha ji	1
+筋骨止痛膏	jin gu zhi tong gao	1
+筋骨活天麻胶囊	jin gu huo tian ma jiao nang	1
+筋骨疯痛药	jin gu feng tong yao	1
+筋骨疼痛酒	jin gu teng tong jiu	1
+筋骨痛消丸	jin gu tong xiao wan	1
+筋骨跌打丸	jin gu die da wan	1
+米勒海顿肉汤	mi le hai dun rou tang	1
+米卡芬净钠	mi ka fen jing na	1
+米古来宁注射液	mi gu lai ning zhu she ye	1
+米安色林片	mi an se lin pian	1
+米托蒽醌注射液	mi tuo en kun zhu she ye	1
+米曲菌胰酶	mi qu jun yi mei	1
+米格列醇片	mi ge lie chun pian	1
+米格来宁注射液	mi ge lai ning zhu she ye	1
+米格来宁片	mi ge lai ning pian	1
+米西宁注射液	mi xi ning zhu she ye	1
+米诺地尔片	mi nuo di er pian	1
+米诺环素片	mi nuo huan su pian	1
+粉刺一扫光	fen ci yi sao guang	1
+粉刺口服液	fen ci kou fu ye	1
+粉尘螨注射液	fen chen man zhu she ye	1
+粘虫颗粒体病毒	nian chong ke li ti bing du	1
+粘蛋白腺癌液	zhan dan bai xian ai ye	1
+粤语莞宝片	yue yu guan bao pian	1
+精业本草素女散	jing ye ben cao su nv san	1
+精制乙脑疫苗	jing zhi yi nao yi miao	1
+精制五加皮	jing zhi wu jia pi	1
+精制五加皮酒	jing zhi wu jia pi jiu	1
+精制冠心胶囊	jing zhi guan xin jiao nang	1
+精制海马追风	jing zhi hai ma zhui feng	1
+精制海马追风膏	jing zhi hai ma zhui feng gao	1
+精制狂犬疫苗	jing zhi kuang quan yi miao	1
+精制狂犬病疫苗	jing zhi kuang quan bing yi miao	1
+精制狗皮膏	jing zhi gou pi gao	1
+精制猴枣散	jing zhi hou zao san	1
+精制破白破疫苗	jing zhi po bai po yi miao	1
+精制银翘解毒	jing zhi yin qiao jie du	1
+精制黑豆馏油	jing zhi hei dou liu you	1
+精子分离液	jing zi fen li ye	1
+精子制动液	jing zi zhi dong ye	1
+精杞参胶囊	jing qi can jiao nang	1
+精氨加压素	jing an jia ya su	1
+精氨洛芬颗粒	jing an luo fen ke li	1
+精氨酸注射液	jing an suan zhu she ye	1
+精神抑制药	jing shen yi zhi yao	1
+精神活性药物	jing shen huo xing yao wu	1
+精纯抗栓酶	jing chun kang shuan mei	1
+精芪双参胶囊	jing qi shuang can jiao nang	1
+精苓口服液	jing ling kou fu ye	1
+精蛋白锌胰岛素	jing dan bai xin yi dao su	1
+糖尿康胶囊	tang niao kang jiao nang	1
+糖泰得口服液	tang tai de kou fu ye	1
+糖络通胶囊	tang luo tong jiao nang	1
+糖肽类抗生素	tang tai lei kang sheng su	1
+糖酸钙口服液	tang suan gai kou fu ye	1
+糜蛋白酶注射液	mi dan bai mei zhu she ye	1
+糠馏油酚软膏	kang liu you fen ruan gao	1
+系统基础晶片	xi tong ji chu jing pian	1
+素高捷疗眼膏	su gao jie liao yan gao	1
+索他洛尔片	suo ta luo er pian	1
+索卡佐利单抗	suo ka zuo li dan kang	1
+索立德吉	suo li de ji	1
+索米妥昔单抗	suo mi tuo xi dan kang	1
+索阳固精丸	suo yang gu jing wan	1
+紫丹活血片	zi dan huo xue pian	1
+紫丹银屑胶囊	zi dan yin xie jiao nang	1
+紫地宁血散	zi di ning xue san	1
+紫松皮炎膏	zi song pi yan gao	1
+紫桔止咳糖浆	zi ju zhi ke tang jiang	1
+紫楼胃康胶囊	zi lou wei kang jiao nang	1
+紫河大造丸	zi he da zao wan	1
+紫珠止血液	zi zhu zhi xue ye	1
+紫肾通关丸	zi shen tong guan wan	1
+紫胡舒肝丸	zi hu shu gan wan	1
+紫芝多糖浆	zi zhi duo tang jiang	1
+紫芝多糖片	zi zhi duo tang pian	1
+紫芪克咳口服液	zi qi ke ke kou fu ye	1
+紫花地丁软膏	zi hua di ding ruan gao	1
+紫花杜鹃胶囊	zi hua du juan jiao nang	1
+紫花烧伤膏	zi hua shao shang gao	1
+紫苏降脂软胶囊	zi su jiang zhi ruan jiao nang	1
+紫菁玉蓉膏	zi jing yu rong gao	1
+紫蔻丸大蜜丸	zi kou wan da mi wan	1
+紫铜消白片	zi tong xiao bai pian	1
+红卫蛇药片	hong wei she yao pian	1
+红枣黑木耳汤	hong zao hei mu er tang	1
+红甲虫草口服液	hong jia chong cao kou fu ye	1
+红糖姜枣汤	hong tang jiang zao tang	1
+红羊填精胶囊	hong yang tian jing jiao nang	1
+红色打样膏	hong se da yang gao	1
+红色正金软膏	hong se zheng jin ruan gao	1
+红花如意丸	hong hua ru yi wan	1
+红花注射液精制	hong hua zhu she ye jing zhi	1
+红茴香注射液	hong hui xiang zhu she ye	1
+红菊补肾片	hong ju bu shen pian	1
+红血球浓厚液	hong xue qiu nong hou ye	1
+红衣补血口服液	hong yi bu xue kou fu ye	1
+红金消结胶囊	hong jin xiao jie jiao nang	1
+红霉素肠溶散	hong mei su chang rong san	1
+红霉素肠溶液	hong mei su chang rong ye	1
+红霉素肠溶胶囊	hong mei su chang rong jiao nang	1
+红香止痛酊	hong xiang zhi tong ding	1
+纤溶酶注射液	xian rong mei zhu she ye	1
+纳催离缓释片	na cui li huan shi pian	1
+纳基奥仑赛	na ji ao lun sai	1
+纳洛酮注射液	na luo tong zhu she ye	1
+纳米银抗菌凝胶	na mi yin kang jun ning jiao	1
+纳络酮注射液	na luo tong zhu she ye	1
+线头影测量片	xian tou ying ce liang pian	1
+细减肥降脂胶囊	xi jian fei jiang zhi jiao nang	1
+细胞色素注射液	xi bao se su zhu she ye	1
+细胞色素肠溶片	xi bao se su chang rong pian	1
+细菌溶解物胶囊	xi jun rong jie wu jiao nang	1
+细菌药敏纸片	xi jun yao min zhi pian	1
+绍兴大补酒	shao xing da bu jiu	1
+经典动画长片	jing dian dong hua chang pian	1
+经前舒颗粒	jing qian shu ke li	1
+经带宁洁阴液	jing dai ning jie yin ye	1
+经悦白凤口服液	jing yue bai feng kou fu ye	1
+经痛灵胶囊	jing tong ling jiao nang	1
+经皮吸收制剂	jing pi xi shou zhi ji	1
+经皮吸收剂	jing pi xi shou ji	1
+经皮治疗制剂	jing pi zhi liao zhi ji	1
+经络通注射液	jing luo tong zhu she ye	1
+绒促性素冻干	rong cu xing su dong gan	1
+绒促性素注射液	rong cu xing su zhu she ye	1
+绒膜促性腺激素	rong mo cu xing xian ji su	1
+结合雌激素乳膏	jie he ci ji su ru gao	1
+结合雌激素片	jie he ci ji su pian	1
+结合雌激素软膏	jie he ci ji su ruan gao	1
+结构控制剂	jie gou kong zhi ji	1
+结核丸大蜜丸	jie he wan da mi wan	1
+结核康欣片	jie he kang xin pian	1
+结肠宁灌肠剂	jie chang ning guan chang ji	1
+结肠消颗粒	jie chang xiao ke li	1
+结肠灵胶囊	jie chang ling jiao nang	1
+结肠舒胶囊	jie chang shu jiao nang	1
+给喜古纳丸	gei xi gu na wan	1
+给药系统制剂	gei yao xi tong zhi ji	1
+绛糖宁胶囊	jiang tang ning jiao nang	1
+绛糖宁颗粒	jiang tang ning ke li	1
+络欣通舒血宁片	luo xin tong shu xue ning pian	1
+绞股蓝总苷胶囊	jiao gu lan zong gan jiao nang	1
+绞股蓝总苷颗粒	jiao gu lan zong gan ke li	1
+绯色的弹丸	fei se de dan wan	1
+维丁胶性钙	wei ding jiao xing gai	1
+维丙胺注射液	wei bing an zhu she ye	1
+维丙胺胶囊	wei bing an jiao nang	1
+维他保健滴眼液	wei ta bao jian di yan ye	1
+维他利匹特成人	wei ta li pi te cheng ren	1
+维他参颗粒	wei ta can ke li	1
+维儿康洗液	wei er kang xi ye	1
+维参锌胶囊	wei can xin jiao nang	1
+维四高丝注射液	wei si gao si zhu she ye	1
+维多康泡腾片	wei duo kang pao teng pian	1
+维奈克拉	wei nai ke la	1
+维妇康洗液	wei fu kang xi ye	1
+维宫素注射液	wei gong su zhu she ye	1
+维尔新胶囊	wei er xin jiao nang	1
+维尔蛋白胶囊	wei er dan bai jiao nang	1
+维布妥昔单抗	wei bu tuo xi dan kang	1
+维库溴铵冻干	wei ku xiu an dong gan	1
+维库溴铵注射液	wei ku xiu an zhu she ye	1
+维思通利培酮片	wei si tong li pei tong pian	1
+维恩妥尤单抗	wei en tuo you dan kang	1
+维拉帕乐胶囊	wei la pa le jiao nang	1
+维拉帕米注射液	wei la pa mi zhu she ye	1
+维拉帕米片	wei la pa mi pian	1
+维拉帕米缓释片	wei la pa mi huan shi pian	1
+维昙清喘静片	wei tan qing chuan jing pian	1
+维橙皮苷颗粒	wei cheng pi gan ke li	1
+维氨啉滴眼液	wei an lin di yan ye	1
+维泊妥珠单抗	wei po tuo zhu dan kang	1
+维甜美降糖茶	wei tian mei jiang tang cha	1
+维生素注射液	wei sheng su zhu she ye	1
+维生素滴剂	wei sheng su di ji	1
+维磷葡钙片	wei lin pu gai pian	1
+维磷酸氢钙片	wei lin suan qing gai pian	1
+维胺酯维乳膏	wei an zhi wei ru gao	1
+维胺酯胶丸	wei an zhi jiao wan	1
+维脂康胶囊	wei zhi kang jiao nang	1
+维脑路通片	wei nao lu tong pian	1
+维莫非尼	wei mo fei ni	1
+维营养奶片	wei ying yang nai pian	1
+维血宁口服液	wei xue ning kou fu ye	1
+维血康糖浆	wei xue kang tang jiang	1
+维血康糖膏	wei xue kang tang gao	1
+维迪西妥单抗	wei di xi tuo dan kang	1
+维钙咀嚼片	wei gai ju jue pian	1
+维铁缓释片	wei tie huan shi pian	1
+维银翘颗粒	wei yin qiao ke li	1
+维锌口服液	wei xin kou fu ye	1
+维锌铁钙胶囊	wei xin tie gai jiao nang	1
+维颠茄铝胶囊	wei dian qie lv jiao nang	1
+维颠茄铝镁片	wei dian qie lv mei pian	1
+维骨力胶囊	wei gu li jiao nang	1
+维高钙咀嚼片	wei gao gai ju jue pian	1
+绿及咳喘颗粒	lv ji ke chuan ke li	1
+绿子活血化瘀茶	lv zi huo xue hua yu cha	1
+绿梅止泻颗粒	lv mei zhi xie ke li	1
+绿脓杆菌制剂	lv nong gan jun zhi ji	1
+绿茸益血胶囊	lv rong yi xue jiao nang	1
+绿萼点舌丸	lv e dian she wan	1
+绿谷灵芝宝	lv gu ling zhi bao	1
+缓释亮丙瑞林	huan shi liang bing rui lin	1
+缓释异博定	huan shi yi bo ding	1
+缓释异搏定	huan shi yi bo ding	1
+缓释控释制剂	huan shi kong shi zhi ji	1
+缓释胶囊剂	huan shi jiao nang ji	1
+缓释颗粒剂	huan shi ke li ji	1
+编号五味子糖浆	bian hao wu wei zi tang jiang	1
+编织填料垫片	bian zhi tian liao dian pian	1
+缬更昔洛韦	xie geng xi luo wei	1
+罂粟果提取物粉	ying su guo ti qu wu fen	1
+罂粟碱注射液	ying su jian zhu she ye	1
+罗哌卡因注射液	luo pai ka yin zhu she ye	1
+罗培干扰素	luo pei gan rao su	1
+罗己降压片	luo ji jiang ya pian	1
+罗布麻叶颗粒	luo bu ma ye ke li	1
+罗布麻浸膏	luo bu ma jin gao	1
+罗库溴铵注射液	luo ku xiu an zhu she ye	1
+罗汉果柿饼汤	luo han guo shi bing tang	1
+罗汉果止咳片	luo han guo zhi ke pian	1
+罗汉果止咳糖浆	luo han guo zhi ke tang jiang	1
+罗汉果止咳膏	luo han guo zhi ke gao	1
+罗汉果玉竹颗粒	luo han guo yu zhu ke li	1
+罗汉果菊花颗粒	luo han guo ju hua ke li	1
+罗汉果银花含片	luo han guo yin hua han pian	1
+罗汉茶化浊颗粒	luo han cha hua zhuo ke li	1
+罗浮山凉茶颗粒	luo fu shan liang cha ke li	1
+罗痛定注射液	luo tong ding zhu she ye	1
+罗盖全胶丸	luo gai quan jiao wan	1
+罗红霉素细粒剂	luo hong mei su xi li ji	1
+罗红霉素缓释片	luo hong mei su huan shi pian	1
+罗黄降压片	luo huang jiang ya pian	1
+羊乳维钙片	yang ru wei gai pian	1
+羊痫疯癫丸	yang xian feng dian wan	1
+羊肝明目片	yang gan ming mu pian	1
+羊胆水胶囊	yang dan shui jiao nang	1
+羊藿三川颗粒	yang huo san chuan ke li	1
+羊藿巴戟口服液	yang huo ba ji kou fu ye	1
+羊藿益肾酒	yang huo yi shen jiu	1
+美他环素片	mei ta huan su pian	1
+美他环素胶囊	mei ta huan su jiao nang	1
+美伏明滴眼液	mei fu ming di yan ye	1
+美克洛嗪片	mei ke luo qin pian	1
+美司那注射液	mei si na zhu she ye	1
+美司钠注射剂	mei si na zhu she ji	1
+美司钠注射液	mei si na zhu she ye	1
+美声喉泰含片	mei sheng hou tai han pian	1
+美太蛋白营养液	mei tai dan bai ying yang ye	1
+美宝净肤霜	mei bao jing fu shuang	1
+美宝湿润烧伤膏	mei bao shi run shao shang gao	1
+美宝烧伤膏	mei bao shao shang gao	1
+美尔伪麻溶液	mei er wei ma rong ye	1
+美尔福血塞通片	mei er fu xue sai tong pian	1
+美开朗滴眼液	mei kai lang di yan ye	1
+美息伪麻拉明	mei xi wei ma la ming	1
+美息伪麻片	mei xi wei ma pian	1
+美息伪麻软胶囊	mei xi wei ma ruan jiao nang	1
+美愈伪麻口服液	mei yu wei ma kou fu ye	1
+美愈伪麻颗粒	mei yu wei ma ke li	1
+美扑伪麻口服液	mei pu wei ma kou fu ye	1
+美扑伪麻咀嚼片	mei pu wei ma ju jue pian	1
+美扑伪麻胶囊	mei pu wei ma jiao nang	1
+美扑伪麻颗粒	mei pu wei ma ke li	1
+美托哌丙嗪	mei tuo pai bing qin	1
+美托洛尔注射液	mei tuo luo er zhu she ye	1
+美托洛尔片	mei tuo luo er pian	1
+美托洛尔缓释片	mei tuo luo er huan shi pian	1
+美托洛尔胶囊	mei tuo luo er jiao nang	1
+美敏伪麻口服液	mei min wei ma kou fu ye	1
+美敏伪麻咀嚼片	mei min wei ma ju jue pian	1
+美施康定片	mei shi kang ding pian	1
+美欧卡霉素	mei ou ka mei su	1
+美沙拉嗪栓	mei sha la qin shuan	1
+美沙拉嗪肠溶片	mei sha la qin chang rong pian	1
+美沙拉秦栓	mei sha la qin shuan	1
+美沙拉秦灌肠剂	mei sha la qin guan chang ji	1
+美沙拉秦肠溶片	mei sha la qin chang rong pian	1
+美沙酮口服液	mei sha tong kou fu ye	1
+美沙酮戒毒片	mei sha tong jie du pian	1
+美沙酮注射液	mei sha tong zhu she ye	1
+美洛昔康分散片	mei luo xi kang fen san pian	1
+美洛昔康片	mei luo xi kang pian	1
+美洛昔康胶囊	mei luo xi kang jiao nang	1
+美洛西林舒巴坦	mei luo xi lin shu ba tan	1
+美满霉素胶囊	mei man mei su jiao nang	1
+美索巴莫注射液	mei suo ba mo zhu she ye	1
+美索巴莫片	mei suo ba mo pian	1
+美索巴莫胶囊	mei suo ba mo jiao nang	1
+美络宁注射液	mei luo ning zhu she ye	1
+美罗胃痛宁片	mei luo wei tong ning pian	1
+美羧伪麻片	mei suo wei ma pian	1
+美羧伪麻胶囊	mei suo wei ma jiao nang	1
+美羧伪麻颗粒	mei suo wei ma ke li	1
+美肤螨灵霜	mei fu man ling shuang	1
+美西律注射液	mei xi lv zhu she ye	1
+美诺平颗粒	mei nuo ping ke li	1
+美达消肿膏	mei da xiao zhong gao	1
+美酚伪麻片	mei fen wei ma pian	1
+羚甲淀粉钠溶液	ling jia dian fen na rong ye	1
+羚羊感冒口服液	ling yang gan mao kou fu ye	1
+羚羊感冒颗粒	ling yang gan mao ke li	1
+羚羊感胃口服液	ling yang gan wei kou fu ye	1
+羚羊清肺散	ling yang qing fei san	1
+羚羊清肺片	ling yang qing fei pian	1
+羚羊清肺胶囊	ling yang qing fei jiao nang	1
+羚羊角注射液	ling yang jiao zhu she ye	1
+羚翘解毒口服液	ling qiao jie du kou fu ye	1
+羚翘解毒水丸	ling qiao jie du shui wan	1
+羚翘解毒浓缩丸	ling qiao jie du nong suo wan	1
+羚翘解毒颗粒	ling qiao jie du ke li	1
+羚角钩藤汤	ling jiao gou teng tang	1
+羚角钩藤饮	ling jiao gou teng yin	1
+羚黄氨咖敏	ling huang an ka min	1
+羚黄氨咖敏片	ling huang an ka min pian	1
+羟丁酸钠注射液	qiang ding suan na zhu she ye	1
+羟乙基淀粉血浆	qiang yi ji dian fen xue jiang	1
+羟乙磷酸钠片	qiang yi lin suan na pian	1
+羟乙膦酸钠片	qiang yi lin suan na pian	1
+羟喜树碱注射液	qiang xi shu jian zhu she ye	1
+羟基大黄素	qiang ji da huang su	1
+羟氨苄青霉素	qiang an bian qing mei su	1
+羟氨苄青霉素钠	qiang an bian qing mei su na	1
+羟甲司坦口服液	qiang jia si tan kou fu ye	1
+羟甲司坦含片	qiang jia si tan han pian	1
+羟甲司坦片	qiang jia si tan pian	1
+羟甲司坦颗粒	qiang jia si tan ke li	1
+羟甲唑啉喷雾剂	qiang jia zuo lin pen wu ji	1
+羟甲唑啉滴鼻液	qiang jia zuo lin di bi ye	1
+羟甲淀粉钠溶液	qiang jia dian fen na rong ye	1
+羟甲烟胺胶囊	qiang jia yan an jiao nang	1
+羟甲烟酰胺胶囊	qiang jia yan xian an jiao nang	1
+羟甲芬太尼	qiang jia fen tai ni	1
+羟甲金霉素	qiang jia jin mei su	1
+羟甲香豆素片	qiang jia xiang dou su pian	1
+羟甲香豆素胶囊	qiang jia xiang dou su jiao nang	1
+羟癸甲氧醌片	qiang gui jia yang kun pian	1
+羟考酮控释片	qiang kao tong kong shi pian	1
+羟苄唑滴眼液	qiang bian zuo di yan ye	1
+羟苯磺酸钙片	qiang ben huang suan gai pian	1
+羟葵甲氧醌片	qiang kui jia yang kun pian	1
+群流脑疫苗	qun liu nao yi miao	1
+群链球菌制剂	qun lian qiu jun zhi ji	1
+羧甲司坦口服液	suo jia si tan kou fu ye	1
+羧甲司坦含片	suo jia si tan han pian	1
+羧甲司坦泡腾片	suo jia si tan pao teng pian	1
+羧甲司坦颗粒	suo jia si tan ke li	1
+羧苄西林二钠	suo bian xi lin er na	1
+羧苄西林双钠	suo bian xi lin shuang na	1
+羧苄西林茚满	suo bian xi lin yin man	1
+羧苄西林钠	suo bian xi lin na	1
+羧苄青霉素	suo bian qing mei su	1
+羧苄青霉素钠	suo bian qing mei su na	1
+翁沥通胶囊	weng li tong jiao nang	1
+翁沥通颗粒	weng li tong ke li	1
+翘栀牙痛颗粒	qiao zhi ya tong ke li	1
+翘胡子洋芋片	qiao hu zi yang yu pian	1
+翠莲解毒片	cui lian jie du pian	1
+老年咳喘片	lao nian ke chuan pian	1
+考来烯胺散	kao lai xi an san	1
+耆婆万病丸	qi po wan bing wan	1
+耆鹿逐痹胶囊	qi lu zhu bi jiao nang	1
+耐昔妥珠单抗	nai xi tuo zhu dan kang	1
+耳聋左慈浓缩丸	er long zuo ci nong suo wan	1
+耳聪口服液	er cong kou fu ye	1
+联磺甲氧苄啶片	lian huang jia yang bian ding pian	1
+联苯双酯片	lian ben shuang zhi pian	1
+联苯双酯胶囊	lian ben shuang zhi jiao nang	1
+联苯苄唑喷雾剂	lian ben bian zuo pen wu ji	1
+联苯苄唑软膏	lian ben bian zuo ruan gao	1
+联苯苄唑阴道片	lian ben bian zuo yin dao pian	1
+联苯苄唑霜剂	lian ben bian zuo shuang ji	1
+聚乙二醇散剂	ju yi er chun san ji	1
+聚合抑制剂	ju he yi zhi ji	1
+聚甲酚磺醛溶液	ju jia fen huang quan rong ye	1
+聚维酮碘泡腾片	ju wei tong dian pao teng pian	1
+聚维酮碘软膏	ju wei tong dian ruan gao	1
+聚羧酸盐粘固剂	ju suo suan yan zhan gu ji	1
+肉丸糊辣汤	rou wan hu la tang	1
+肉蔻五味丸	rou kou wu wei wan	1
+肋柱花四味汤散	lei zhu hua si wei tang san	1
+肌氨肽苷冻干	ji an tai gan dong gan	1
+肌甘口服液	ji gan kou fu ye	1
+肌甘注射液	ji gan zhu she ye	1
+肌瘤内消丸	ji liu nei xiao wan	1
+肌肉松弛药	ji rou song chi yao	1
+肌苷口服液	ji gan kou fu ye	1
+肌醇烟酸酯片	ji chun yan suan zhi pian	1
+肌醇烟酸酯软膏	ji chun yan suan zhi ruan gao	1
+肌骨伤痛膏	ji gu shang tong gao	1
+肚痛健胃整肠	du tong jian wei zheng chang	1
+肝乐欣胶囊	gan le xin jiao nang	1
+肝净注射液	gan jing zhu she ye	1
+肝喜乐胶囊	gan xi le jiao nang	1
+肝喜乐颗粒	gan xi le ke li	1
+肝喜口服液	gan xi kou fu ye	1
+肝复乐胶囊	gan fu le jiao nang	1
+肝太乐注射液	gan tai le zhu she ye	1
+肝安注射液	gan an zhu she ye	1
+肝康口服液	gan kang kou fu ye	1
+肝得乐胶囊	gan de le jiao nang	1
+肝得治胶囊	gan dei zhi jiao nang	1
+肝必复胶囊	gan bi fu jiao nang	1
+肝欣泰注射液	gan xin tai zhu she ye	1
+肝毒清胶囊	gan du qing jiao nang	1
+肝水解肽注射液	gan shui jie tai zhu she ye	1
+肝水解肽西林瓶	gan shui jie tai xi lin ping	1
+肝泰舒胶囊	gan tai shu jiao nang	1
+肝精补血素	gan jing bu xue su	1
+肝素钙注射液	gan su gai zhu she ye	1
+肝素钠维乳膏	gan su na wei ru gao	1
+肝肾安糖浆	gan shen an tang jiang	1
+肝肾康糖浆	gan shen kang tang jiang	1
+肝肾糠糖浆	gan shen kang tang jiang	1
+肝肾补糖浆	gan shen bu tang jiang	1
+肝肾补颗粒	gan shen bu ke li	1
+肝胃气痛片	gan wei qi tong pian	1
+肝胆双清口服液	gan dan shuang qing kou fu ye	1
+肝胆双清颗粒	gan dan shuang qing ke li	1
+肝胆清胶囊	gan dan qing jiao nang	1
+肝胆舒康胶囊	gan dan shu kang jiao nang	1
+肝脾再生丸	gan pi zai sheng wan	1
+肝脾康胶囊	gan pi kang jiao nang	1
+肝舒乐冲剂	gan shu le chong ji	1
+肝舒乐颗粒	gan shu le ke li	1
+肝舒宁颗粒	gan shu ning ke li	1
+肝苏片	gan su pian	1
+肝苏颗粒无糖型	gan su ke li wu tang xing	1
+肝达康胶囊	gan da kang jiao nang	1
+肝达康颗粒	gan da kang ke li	1
+肠内营养粉剂	chang nei ying yang fen ji	1
+肠嗜酸性肉芽肿	chang shi suan xing rou ya zhong	1
+肠多糖冠心舒	chang duo tang guan xin shu	1
+肠康薄膜衣片	chang kang bao mo yi pian	1
+肠泰口服液	chang tai kou fu ye	1
+肠溶控释片	chang rong kong shi pian	1
+肠溶控释胶囊	chang rong kong shi jiao nang	1
+肠溶缓释片	chang rong huan shi pian	1
+肠溶缓释胶囊	chang rong huan shi jiao nang	1
+肠溶缓释颗粒剂	chang rong huan shi ke li ji	1
+肠溶胶囊剂	chang rong jiao nang ji	1
+肠溶颗粒剂	chang rong ke li ji	1
+肠炎宁糖浆	chang yan ning tang jiang	1
+肠炎康灌肠液	chang yan kang guan chang ye	1
+肠炎灵胶囊	chang yan ling jiao nang	1
+肠胃健胶囊	chang wei jian jiao nang	1
+肠胃宁胶囊	chang wei ning jiao nang	1
+肠胃适胶囊	chang wei shi jiao nang	1
+肠舒止泻胶囊	chang shu zhi xie jiao nang	1
+股头康复片	gu tou kang fu pian	1
+股蓝蜂花胶囊	gu lan feng hua jiao nang	1
+肤乐喷脚王	fu le pen jiao wang	1
+肤净康洗剂	fu jing kang xi ji	1
+肤康涂膜剂	fu kang tu mo ji	1
+肤炎宁搽剂	fu yan ning cha ji	1
+肤痒颗粒无糖型	fu yang ke li wu tang xing	1
+肤痔清软膏	fu zhi qing ruan gao	1
+肤舒止痒膏	fu shu zhi yang gao	1
+肤芪止痒洗剂	fu qi zhi yang xi ji	1
+肤螨灵软膏	fu man ling ruan gao	1
+肤阴洁湿巾	fu yin jie shi jin	1
+肥儿口服液	fei er kou fu ye	1
+肥儿宝颗粒	fei er bao ke li	1
+肥儿疳积颗粒	fei er gan ji ke li	1
+肥达氏菌液	fei da shi jun ye	1
+育发乌发丸	yu fa wu fa wan	1
+育阴降糖丸	yu yin jiang tang wan	1
+肺力咳口服液	fei li ke kou fu ye	1
+肺宁口服液	fei ning kou fu ye	1
+肺宁片	fei ning pian	1
+肺宝三效片	fei bao san xiao pian	1
+肺心夏治胶囊	fei xin xia zhi jiao nang	1
+肺炎多价疫苗	fei yan duo jia yi miao	1
+肺炎清热口服液	fei yan qing re kou fu ye	1
+肺炎链球菌疫苗	fei yan lian qiu jun yi miao	1
+肺热咳喘颗粒	fei re ke chuan ke li	1
+肺热普清散	fei re pu qing san	1
+肽杞口服液	tai qi kou fu ye	1
+肽酶抑制剂	tai mei yi zhi ji	1
+肾上腺色腙	shen shang xian se zong	1
+肾上腺色腙片	shen shang xian se zong pian	1
+肾复康胶囊	shen fu kang jiao nang	1
+肾复康颗粒	shen fu kang ke li	1
+肾安干糖浆	shen an gan tang jiang	1
+肾安注射液	shen an zhu she ye	1
+肾宝口服液	shen bao kou fu ye	1
+肾康口服液	shen kang kou fu ye	1
+肾康宁薄膜衣片	shen kang ning bao mo yi pian	1
+肾康炎胶囊	shen kang yan jiao nang	1
+肾气归口服液	shen qi gui kou fu ye	1
+肾炎四味胶囊	shen yan si wei jiao nang	1
+肾炎四味颗粒	shen yan si wei ke li	1
+肾炎安胶囊	shen yan an jiao nang	1
+肾炎安颗粒	shen yan an ke li	1
+肾炎平颗粒	shen yan ping ke li	1
+肾炎康复糖衣片	shen yan kang fu tang yi pian	1
+肾炎消肿片	shen yan xiao zhong pian	1
+肾炎清胶囊	shen yan qing jiao nang	1
+肾炎温阳片	shen yan wen yang pian	1
+肾炎灵胶囊	shen yan ling jiao nang	1
+肾炎片	shen yan pian	1
+肾炎舒胶囊	shen yan shu jiao nang	1
+肾炎舒颗粒	shen yan shu ke li	1
+肾炎解热片	shen yan jie re pian	1
+肾石通冲剂	shen shi tong chong ji	1
+肾石通颗粒	shen shi tong ke li	1
+肾肝宁胶囊	shen gan ning jiao nang	1
+肾舒颗粒无糖型	shen shu ke li wu tang xing	1
+肾血宁胶囊	shen xue ning jiao nang	1
+肾衰宁灌肠液	shen shuai ning guan chang ye	1
+肾衰宁片	shen shuai ning pian	1
+肾衰宁薄膜衣片	shen shuai ning bao mo yi pian	1
+肾衰康灌肠液	shen shuai kang guan chang ye	1
+肾衰康颗粒	shen shuai kang ke li	1
+肾颗粒细胞癌	shen ke li xi bao ai	1
+肾骨片	shen gu pian	1
+肿痛外擦酊	zhong tong wai ca ding	1
+肿痛舒喷雾剂	zhong tong shu pen wu ji	1
+肿节风浸膏	zhong jie feng jin gao	1
+肿节风软胶囊	zhong jie feng ruan jiao nang	1
+胃乐新冲剂	wei le xin chong ji	1
+胃乐新颗粒	wei le xin ke li	1
+胃乐舒口服液	wei le shu kou fu ye	1
+胃力康颗粒	wei li kang ke li	1
+胃复宁胶囊	wei fu ning jiao nang	1
+胃复舒胶囊	wei fu shu jiao nang	1
+胃太平胶囊	wei tai ping jiao nang	1
+胃得宁胶囊	wei de ning jiao nang	1
+胃得安胶囊	wei de an jiao nang	1
+胃必康颗粒	wei bi kang ke li	1
+胃欣舒胶囊	wei xin shu jiao nang	1
+胃泰和胶囊	wei tai he jiao nang	1
+胃泰康胶囊	wei tai kang jiao nang	1
+胃灵口服液	wei ling kou fu ye	1
+胃疡安胶囊	wei yang an jiao nang	1
+胃疡灵颗粒	wei yang ling ke li	1
+胃病宁胶囊	wei bing ning jiao nang	1
+胃痛宁胶囊	wei tong ning jiao nang	1
+胃痛安口服液	wei tong an kou fu ye	1
+胃痛平糖浆	wei tong ping tang jiang	1
+胃痛平胶囊	wei tong ping jiao nang	1
+胃痛灵胶囊	wei tong ling jiao nang	1
+胃盲刻宁片	wei mang ke ning pian	1
+胃祥宁颗粒	wei xiang ning ke li	1
+胃福通胶囊	wei fu tong jiao nang	1
+胃肠促动药	wei chang cu dong yao	1
+胃肠健胶囊	wei chang jian jiao nang	1
+胃肠动力药	wei chang dong li yao	1
+胃肠复元膏	wei chang fu yuan gao	1
+胃肠宁冲剂	wei chang ning chong ji	1
+胃肠宁胶囊	wei chang ning jiao nang	1
+胃肠宁颗粒	wei chang ning ke li	1
+胃肠安丸水丸	wei chang an wan shui wan	1
+胃肠灵胶囊	wei chang ling jiao nang	1
+胃肠解痉药	wei chang jie jing yao	1
+胃肠适胶囊	wei chang shi jiao nang	1
+胃肠透析盐	wei chang tou xi yan	1
+胃脘舒颗粒	wei wan shu ke li	1
+胃舒乐胶囊	wei shu le jiao nang	1
+胃舒宁胶囊	wei shu ning jiao nang	1
+胃舒欣颗粒	wei shu xin ke li	1
+胃舒止痛片	wei shu zhi tong pian	1
+胃舒灵颗粒	wei shu ling ke li	1
+胃苏颗粒无糖	wei su ke li wu tang	1
+胃苏颗粒无糖型	wei su ke li wu tang xing	1
+胃蛋白酶口服液	wei dan bai mei kou fu ye	1
+胃蛋白酶合剂	wei dan bai mei he ji	1
+胃蛋白酶散	wei dan bai mei san	1
+胃蛋白酶颗粒	wei dan bai mei ke li	1
+胃超声显像液	wei chao sheng xian xiang ye	1
+胃逆安胶囊	wei ni an jiao nang	1
+胃逆康胶囊	wei ni kang jiao nang	1
+胃铋镁颗粒	wei bi mei ke li	1
+胃镜润滑胶浆	wei jing run hua jiao jiang	1
+胆利舒胶囊	dan li shu jiao nang	1
+胆康片	dan kang pian	1
+胆影葡胺注射液	dan ying pu an zhu she ye	1
+胆星胆南星	dan xing dan nan xing	1
+胆木浸膏糖浆	dan mu jin gao tang jiang	1
+胆炎康胶囊	dan yan kang jiao nang	1
+胆石利通片	dan shi li tong pian	1
+胆石通利胶囊	dan shi tong li jiao nang	1
+胆石通胶囊	dan shi tong jiao nang	1

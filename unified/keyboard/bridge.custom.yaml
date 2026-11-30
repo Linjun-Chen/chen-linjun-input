@@ -1,5 +1,8 @@
 # SPDX-License-Identifier: MIT
 patch:
+  style/comment_position: top
+  style/candidate_view_height: 34
+
   tool_bar:
     __include: tongwenfeng.trime:/tool_bar
     back_style: 返回

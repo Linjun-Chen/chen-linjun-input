@@ -14,7 +14,7 @@
 | 离线翻译运行时 | [Foxlet Translate v0.5.0 源码及预编译 AAR](https://github.com/yinvoke/foxlet-translate/releases/tag/v0.5.0) · [组件清单](https://github.com/yinvoke/foxlet-translate/tree/v0.5.0) |
 | 简体中文与英文翻译模型 | [Mozilla 模型与 MPL-2.0](https://github.com/mozilla/firefox-translations-models) · [构建用模型清单与 SHA-256](translation-models.json) |
 
-构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本、Foxlet 随 AAR 提供的声明及两条翻译模型的来源。语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。默认构建使用固定版本的雾凇词库，保留其来源声明，并加入清华 THUOCL、万象和 CC-CEDICT 的独立扩展表。扩展表分别按各自条款分发，随包的 `assets/licenses/suishen-dictionary/` 提供来源、处理说明、校验值和许可信息。 [扩展词库声明](dictionaries/SOURCES.md)
+构建脚本记录输入与校验值。安装包中的 `assets/licenses/` 附有许可文本、Foxlet 随 AAR 提供的声明及两条翻译模型的来源。语音的运行时、图标和模型说明见 [语音组件声明](../voice/NOTICE.md)。默认构建使用固定版本的雾凇词库，并加入清华 THUOCL、万象、CC-CEDICT、言泉和妙笔词典的独立扩展表。扩展表分别按各自条款分发，随包的 `assets/licenses/suishen-dictionary/` 提供来源、处理说明、校验值和许可信息。 [扩展词库声明](dictionaries/SOURCES.md)
 
 `prepare.py --profile` 支持另行提供经校验的底包，保留包内词表来源和编码说明。底包所用 SHA-256 固定在 `prepare.py`。设备学习词频由用户另行交换。
 
