@@ -1,0 +1,415 @@
+{
+  "groups": {
+    "crowding": [
+      {
+        "id": "b46-plants-and-trees-0002-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "宽翅飞蛾槭",
+        "keys": "kriifweeqi",
+        "reading": "kuan chi fei e qi"
+      },
+      {
+        "id": "b46-plants-and-trees-0003-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "岩生秋海棠",
+        "keys": "yjugqqhdth",
+        "reading": "yan sheng qiu hai tang"
+      },
+      {
+        "id": "b46-plants-and-trees-0004-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "长苞斑叶兰",
+        "keys": "changbaobanyelan",
+        "reading": "chang bao ban ye lan"
+      },
+      {
+        "id": "b46-plants-and-trees-0004-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "长苞斑叶兰",
+        "keys": "ihbcbjyelj",
+        "reading": "chang bao ban ye lan"
+      },
+      {
+        "id": "b46-transport-and-places-0008-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "象山森林公园",
+        "keys": "xiangshansenlingongyuan",
+        "reading": "xiang shan sen lin gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0008-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "象山森林公园",
+        "keys": "xlujsflbgsyr",
+        "reading": "xiang shan sen lin gong yuan"
+      }
+    ],
+    "controls": [
+      {
+        "id": "b46-plants-and-trees-0001-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "糙叶卷柏",
+        "keys": "caoyejuanbai",
+        "reading": "cao ye juan bai"
+      },
+      {
+        "id": "b46-plants-and-trees-0001-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "糙叶卷柏",
+        "keys": "ccyejrbd",
+        "reading": "cao ye juan bai"
+      },
+      {
+        "id": "b46-plants-and-trees-0002-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "宽翅飞蛾槭",
+        "keys": "kuanchifeieqi",
+        "reading": "kuan chi fei e qi"
+      },
+      {
+        "id": "b46-plants-and-trees-0003-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "岩生秋海棠",
+        "keys": "yanshengqiuhaitang",
+        "reading": "yan sheng qiu hai tang"
+      },
+      {
+        "id": "b46-plants-and-trees-0005-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "羽叶花柏",
+        "keys": "yuyehuabai",
+        "reading": "yu ye hua bai"
+      },
+      {
+        "id": "b46-plants-and-trees-0005-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "羽叶花柏",
+        "keys": "yuyehxbd",
+        "reading": "yu ye hua bai"
+      },
+      {
+        "id": "b46-plants-and-trees-0006-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "矮小秋海棠",
+        "keys": "aixiaoqiuhaitang",
+        "reading": "ai xiao qiu hai tang"
+      },
+      {
+        "id": "b46-plants-and-trees-0006-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "矮小秋海棠",
+        "keys": "aixnqqhdth",
+        "reading": "ai xiao qiu hai tang"
+      },
+      {
+        "id": "b46-plants-and-trees-0007-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "杯海百合",
+        "keys": "beihaibaihe",
+        "reading": "bei hai bai he"
+      },
+      {
+        "id": "b46-plants-and-trees-0007-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "杯海百合",
+        "keys": "bwhdbdhe",
+        "reading": "bei hai bai he"
+      },
+      {
+        "id": "b46-plants-and-trees-0008-full",
+        "family": "plants_and_trees",
+        "scheme": "full",
+        "target": "大蜘蛛兰",
+        "keys": "dazhizhulan",
+        "reading": "da zhi zhu lan"
+      },
+      {
+        "id": "b46-plants-and-trees-0008-xiaohe",
+        "family": "plants_and_trees",
+        "scheme": "xiaohe",
+        "target": "大蜘蛛兰",
+        "keys": "davivulj",
+        "reading": "da zhi zhu lan"
+      },
+      {
+        "id": "b46-reviewed-0001-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "反激变换器",
+        "keys": "fanjibianhuanqi",
+        "reading": "fan ji bian huan qi"
+      },
+      {
+        "id": "b46-reviewed-0001-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "反激变换器",
+        "keys": "fjjibmhrqi",
+        "reading": "fan ji bian huan qi"
+      },
+      {
+        "id": "b46-reviewed-0002-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "冗余校验",
+        "keys": "rongyujiaoyan",
+        "reading": "rong yu jiao yan"
+      },
+      {
+        "id": "b46-reviewed-0002-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "冗余校验",
+        "keys": "rsyujnyj",
+        "reading": "rong yu jiao yan"
+      },
+      {
+        "id": "b46-reviewed-0003-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "资金审计",
+        "keys": "zijinshenji",
+        "reading": "zi jin shen ji"
+      },
+      {
+        "id": "b46-reviewed-0003-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "资金审计",
+        "keys": "zijbufji",
+        "reading": "zi jin shen ji"
+      },
+      {
+        "id": "b46-reviewed-0004-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "主发电机",
+        "keys": "zhufadianji",
+        "reading": "zhu fa dian ji"
+      },
+      {
+        "id": "b46-reviewed-0004-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "主发电机",
+        "keys": "vufadmji",
+        "reading": "zhu fa dian ji"
+      },
+      {
+        "id": "b46-reviewed-0005-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "同步接口",
+        "keys": "tongbujiekou",
+        "reading": "tong bu jie kou"
+      },
+      {
+        "id": "b46-reviewed-0005-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "同步接口",
+        "keys": "tsbujpkz",
+        "reading": "tong bu jie kou"
+      },
+      {
+        "id": "b46-reviewed-0006-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "向心轴承",
+        "keys": "xiangxinzhoucheng",
+        "reading": "xiang xin zhou cheng"
+      },
+      {
+        "id": "b46-reviewed-0006-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "向心轴承",
+        "keys": "xlxbvzig",
+        "reading": "xiang xin zhou cheng"
+      },
+      {
+        "id": "b46-reviewed-0007-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "赔款支出",
+        "keys": "peikuanzhichu",
+        "reading": "pei kuan zhi chu"
+      },
+      {
+        "id": "b46-reviewed-0007-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "赔款支出",
+        "keys": "pwkrviiu",
+        "reading": "pei kuan zhi chu"
+      },
+      {
+        "id": "b46-reviewed-0008-full",
+        "family": "reviewed",
+        "scheme": "full",
+        "target": "远期合同",
+        "keys": "yuanqihetong",
+        "reading": "yuan qi he tong"
+      },
+      {
+        "id": "b46-reviewed-0008-xiaohe",
+        "family": "reviewed",
+        "scheme": "xiaohe",
+        "target": "远期合同",
+        "keys": "yrqihets",
+        "reading": "yuan qi he tong"
+      },
+      {
+        "id": "b46-transport-and-places-0001-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "莲峰公园",
+        "keys": "lianfenggongyuan",
+        "reading": "lian feng gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0001-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "莲峰公园",
+        "keys": "lmfggsyr",
+        "reading": "lian feng gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0002-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "思源公园",
+        "keys": "siyuangongyuan",
+        "reading": "si yuan gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0002-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "思源公园",
+        "keys": "siyrgsyr",
+        "reading": "si yuan gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0003-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "仕奇公园",
+        "keys": "shiqigongyuan",
+        "reading": "shi qi gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0003-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "仕奇公园",
+        "keys": "uiqigsyr",
+        "reading": "shi qi gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0004-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "芬斯伯里公园",
+        "keys": "fensiboligongyuan",
+        "reading": "fen si bo li gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0004-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "芬斯伯里公园",
+        "keys": "ffsiboligsyr",
+        "reading": "fen si bo li gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0005-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "前进林场",
+        "keys": "qianjinlinchang",
+        "reading": "qian jin lin chang"
+      },
+      {
+        "id": "b46-transport-and-places-0005-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "前进林场",
+        "keys": "qmjblbih",
+        "reading": "qian jin lin chang"
+      },
+      {
+        "id": "b46-transport-and-places-0006-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "战争纪念公园",
+        "keys": "zhanzhengjiniangongyuan",
+        "reading": "zhan zheng ji nian gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0006-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "战争纪念公园",
+        "keys": "vjvgjinmgsyr",
+        "reading": "zhan zheng ji nian gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0007-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "南关公园",
+        "keys": "nanguangongyuan",
+        "reading": "nan guan gong yuan"
+      },
+      {
+        "id": "b46-transport-and-places-0007-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "南关公园",
+        "keys": "njgrgsyr",
+        "reading": "nan guan gong yuan"
+      }
+    ],
+    "park": [
+      {
+        "id": "b47-park-full",
+        "family": "transport_and_places",
+        "scheme": "full",
+        "target": "钟山公园",
+        "keys": "zhongshangongyuan",
+        "reading": "zhong shan gong yuan"
+      },
+      {
+        "id": "b47-park-xiaohe",
+        "family": "transport_and_places",
+        "scheme": "xiaohe",
+        "target": "钟山公园",
+        "keys": "vsujgsyr",
+        "reading": "zhong shan gong yuan"
+      }
+    ]
+  },
+  "sha256": {
+    "crowding": "85a30a2373d0bc2018b7d023bdd3d41b156d6db5ca5d9e21820d7de9a78cbe3c",
+    "controls": "d8790610ac845dd04c3cb5a04120e838e669af4751b23514229ec1e166a60ce7",
+    "park": "05facbfc1777db1a1700fdd99980f6436031d07de73fccdf7e4a299fff2d4853"
+  }
+}

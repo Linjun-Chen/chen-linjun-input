@@ -14,38 +14,53 @@
       "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/wuzhong.dict.yaml",
       "sha256": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552",
       "license": "CC BY 4.0"
+    },
+    "yixue": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yixue.dict.yaml",
+      "sha256": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
+      "license": "CC BY 4.0"
+    },
+    "huaxue": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/huaxue.dict.yaml",
+      "sha256": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
+      "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "d4d9c9e0ffe560137e9ae531efb05bae2d038fdd8da43277a634535d11a910b5",
-  "reviewed_words_sha256": "6dcb5d200a2744c7260f20fd4770dbaf17dbf1114ed65ab97e633643bc41f766",
+  "baseline_apk_sha256": "327857cd9a55699624e10929740e7e8988610a289a2a521890fb988d1deb9254",
+  "reviewed_words_sha256": "a1ae824c90f59d449ed4410261b4bca7f54364e7cf4d00d187e70d907a42dbff",
   "counts": {
-    "reviewed": 142,
+    "reviewed": 150,
     "places": 638,
     "species": 640,
     "transport_and_places": 705,
-    "plants_and_trees": 215
+    "plants_and_trees": 215,
+    "parks_and_landmarks": 230,
+    "clinical_terms": 100,
+    "chemistry_terms": 340,
+    "wildlife_and_wildflowers": 340
   },
-  "net_new_forms": 2340,
+  "net_new_forms": 3358,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "33eee4f63da8b12e93ae514d20cff0a6de47463c0e15166583bd20bfc160bd15"
+      "sha256": "58871fb6ee370eafcbf3093c60dfc508daa3ca5a8e7ccd0d7ab13b25b9b88c1d"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "05cad69274e5839e0f71e93838eb937a7592b4ad4fe896b095ef792736bcc6ae"
+      "sha256": "2d2647cb6dc196e394b6bcd04f6a7a89a4ca62af8576660e74f870db91021c0f"
     }
   },
-  "exclusions": {
-    "钟山公园": "Failed unchanged candidates or top seven on b46-transport_and_places-0180-xiaohe"
-  },
+  "exclusions": {},
   "extension": {
-    "prior_manifest_sha256": "5aaad71819a36ac8ae02ff06c00e8315fde4a5c636f6ea8e72e6dca38f43a078",
+    "prior_manifest_sha256": "f967291cd186c3d08b892f0d6d45133e83768420e2f2e17f3be541d737e60342",
     "counts": {
-      "reviewed": 28,
-      "transport_and_places": 705,
-      "plants_and_trees": 215
+      "reviewed": 8,
+      "parks_and_landmarks": 230,
+      "clinical_terms": 100,
+      "chemistry_terms": 340,
+      "wildlife_and_wildflowers": 340
     },
-    "net_new_forms": 948
+    "net_new_forms": 1018,
+    "batch": "beta47"
   }
 }

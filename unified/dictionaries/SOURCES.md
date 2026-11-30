@@ -60,3 +60,7 @@ python unified/extend_topic_dictionary.py --rime-ice PATH_TO_ZIP --wanxiang PATH
 beta.46 对照 beta.45 APK 扩充完整编码表，新增交通与地点、花草树木和经筛选的日常短语、工程及财会术语。`extension` 记录本批净增词数和上一版词表清单的 SHA-256，`counts` 记录累计词数。先校验旧表，再预留全部旧编码。普通构建直接使用仓库里的校验表。 [复算命令与试打](../BETA-46.md)
 
 Beta.46 extends the exact-code tables from the beta.45 APK with transport and place names, plants and trees, and reviewed phrases and terms from engineering and accounting. `extension` records the additions and the SHA-256 of the previous manifest. `counts` holds the cumulative totals. The generator verifies the prior tables and reserves their codes. Ordinary APK builds use the checked-in tables. [Rebuild and typing checks](../BETA-46.md#english)
+
+beta.47 使用 `--batch beta47` 追加景点和公共场所、医学检查与解剖术语、化学词、动物及野生花草名，以及经复核的常用短语和术语。继续保留已有完整编码和来源记录。 [生成与试打](../BETA-47.md)
+
+Beta.47 uses `--batch beta47` to add landmarks, clinical and chemistry terms, wildlife and wildflowers, and reviewed phrases and terms. It carries forward the previous codes and source records. [Rebuild and typing checks](../BETA-47.md#english)

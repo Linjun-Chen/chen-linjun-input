@@ -37,6 +37,33 @@ EXTENSION_TOPICS = {
          "乌桕", "樟", "柿", "悬铃木", "椴", "槐", "桧", "木槿", "忍冬", "黄栌", "凤凰木", "乌木"),
     ),
 }
+BETA47_TOPICS = {
+    "diming": (
+        "parks_and_landmarks", 230,
+        ("公园", "植物园", "体育馆", "博物馆", "美术馆", "文化馆", "科技馆", "图书馆", "纪念馆",
+         "风景区", "自然保护区", "古城", "古塔", "天文台", "观景台", "广场", "会展中心",
+         "书院", "胡同", "古道", "农场", "寺", "瀑布", "观景亭"),
+    ),
+    "yixue": (
+        "clinical_terms", 180,
+        ("综合征", "症候群", "水肿", "反射", "检查", "切面", "成像", "障碍", "损伤", "内膜",
+         "狭窄", "分支", "移位", "异常", "位点", "试验", "化生", "血栓", "关节炎", "失调", "萎缩",
+         "曲张", "骨折", "导管", "梗阻", "畸形", "造影", "细胞", "移植", "变性", "肌病", "贫血", "神经核"),
+    ),
+    "huaxue": (
+        "chemistry_terms", 340,
+        ("化合物", "酸盐", "络合物", "共聚物", "乳液", "晶体", "酰胺", "乙烯", "乙酸", "脂", "二醇",
+         "三醇", "乙酯", "甲酯", "乙胺", "乙醚", "乙醛", "酮", "糖苷", "衍生物", "缓冲液", "催化剂"),
+    ),
+    "wuzhong": (
+        "wildlife_and_wildflowers", 340,
+        ("鹦鹉", "绣眼鸟", "潜鸟", "鸫", "鹀", "鸲", "鸬鹚", "比目鱼", "文昌鱼", "鲈", "鲭", "鲱",
+         "鳚", "鲉", "魟", "鲨", "鲳", "麂", "羚", "山羊", "蝽", "蛱蝶", "粉蝶", "尺蛾", "三叶草",
+         "卫矛", "菝葜", "杓兰", "报春", "秋海棠", "龙胆", "马先蒿", "石斛", "鸢尾"),
+    ),
+}
+# Revisit this previously screened homophone before selecting from the broader place-name list.
+BATCH_PRIORITY = {"beta47": {"钟山公园"}}
 
 
 def stock_dictionary(archive):
@@ -100,18 +127,20 @@ def existing_catalog(archive):
     if (tables["full"].keys() != tables["flypy"].keys() or len(tables["full"]) != total
             or sum(manifest["counts"].values()) != total):
         raise ValueError("Existing exact lookup table totals do not agree")
-    return tables, Counter(manifest["counts"]), sha256(notice).hexdigest()
+    return tables, manifest, sha256(notice).hexdigest()
 
 
 def generate(args):
     initial = {"full": {}, "flypy": {}}
-    prior_counts = Counter()
+    prior_manifest = {}
     prior_manifest_sha256 = None
+    if args.batch and not args.extend_existing:
+        raise ValueError("--batch requires --extend-existing")
     with ZipFile(args.prior_apk) as archive:
         stock, readings = stock_dictionary(archive)
         double = xiaohe_algebra(archive.read(RIME + "double_pinyin_flypy.schema.yaml").decode("utf-8"))
         if args.extend_existing:
-            initial, prior_counts, prior_manifest_sha256 = existing_catalog(archive)
+            initial, prior_manifest, prior_manifest_sha256 = existing_catalog(archive)
 
     paths = {"jichu": args.wanxiang_base}
     specs = {"jichu": (BASE_REVISION, BASE_SHA256)}
@@ -126,6 +155,8 @@ def generate(args):
         if not isinstance(exclusions, dict) or not all(isinstance(reason, str) and reason for reason in exclusions.values()):
             raise ValueError("Exclusions must map words to reasons")
     topics = EXTENSION_TOPICS if args.extend_existing else TOPICS
+    if args.batch == "beta47":
+        topics = BETA47_TOPICS
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
@@ -138,8 +169,10 @@ def generate(args):
     counts = Counter()
     picked = {}
     occupied = {scheme: set(rows.values()) for scheme, rows in initial.items()}
+    priority = BATCH_PRIORITY.get(args.batch, ())
     for category, (cap, candidates) in by_category.items():
-        for word, reading in sorted(candidates, key=lambda row: (-candidates[row], row[0], row[1])):
+        in_order = sorted(candidates, key=lambda row: (row[0] not in priority, -candidates[row], *row))
+        for word, reading in in_order:
             if counts[category] == cap:
                 break
             if word_key(word) in picked or len(unique[word]) != 1:
@@ -165,7 +198,7 @@ def generate(args):
         raise ValueError("Exact lookup table is empty")
 
     args.output.mkdir(parents=True, exist_ok=True)
-    source = {}
+    source = dict(prior_manifest.get("source", {}))
     for label, (revision, checksum) in specs.items():
         source[label] = {
             "source": f"https://github.com/amzxyz/rime-wanxiang-data/blob/{revision}/dicts/{label}.dict.yaml",
@@ -192,7 +225,7 @@ def generate(args):
         "source": source,
         "baseline_apk_sha256": digest(args.prior_apk),
         "reviewed_words_sha256": digest(args.reviewed),
-        "counts": prior_counts + counts,
+        "counts": Counter(prior_manifest.get("counts", {})) + counts,
         "net_new_forms": len(initial["full"]) + len(picked),
         "tables": tables,
         "exclusions": exclusions,
@@ -201,6 +234,8 @@ def generate(args):
         manifest["extension"] = {
             "prior_manifest_sha256": prior_manifest_sha256, "counts": counts, "net_new_forms": len(picked),
         }
+        if args.batch:
+            manifest["extension"]["batch"] = args.batch
     save(args.output / "exact-words.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     return inventory
 
@@ -214,6 +249,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--exclusions", type=Path)
     parser.add_argument("--inventory", type=Path)
+    parser.add_argument("--batch", choices=("beta47",), help="Use the selected expansion's topic rules")
     parser.add_argument("--extend-existing", action="store_true",
                         help="Keep the verified APK catalog and fill only unused full Pinyin and Xiaohe codes")
     args = parser.parse_args()

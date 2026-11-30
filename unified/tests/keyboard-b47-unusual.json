@@ -1,0 +1,320 @@
+{
+  "groups": {
+    "operator": [
+      {
+        "id": "b47-unusual-01-full",
+        "family": "operator",
+        "target": "运算符重载",
+        "scheme": "full",
+        "keys": "yunsuanfuchongzai"
+      },
+      {
+        "id": "b47-unusual-01-xiaohe",
+        "family": "operator",
+        "target": "运算符重载",
+        "scheme": "xiaohe",
+        "keys": "yysrfuiszd"
+      }
+    ],
+    "measurement": [
+      {
+        "id": "b47-unusual-02-full",
+        "family": "measurement",
+        "target": "测量重复性",
+        "scheme": "full",
+        "keys": "celiangchongfuxing"
+      },
+      {
+        "id": "b47-unusual-02-xiaohe",
+        "family": "measurement",
+        "target": "测量重复性",
+        "scheme": "xiaohe",
+        "keys": "cellisfuxk"
+      }
+    ],
+    "place": [
+      {
+        "id": "b47-unusual-03-full",
+        "family": "place",
+        "target": "重庆市南岸区",
+        "scheme": "full",
+        "keys": "chongqingshinananqu"
+      },
+      {
+        "id": "b47-unusual-03-xiaohe",
+        "family": "place",
+        "target": "重庆市南岸区",
+        "scheme": "xiaohe",
+        "keys": "isqkuinjanqu"
+      }
+    ],
+    "historic-name": [
+      {
+        "id": "b47-unusual-04-full",
+        "family": "historic-name",
+        "target": "尉迟恭",
+        "scheme": "full",
+        "keys": "yuchigong"
+      },
+      {
+        "id": "b47-unusual-04-xiaohe",
+        "family": "historic-name",
+        "target": "尉迟恭",
+        "scheme": "xiaohe",
+        "keys": "yuiigs"
+      },
+      {
+        "id": "b47-unusual-05-full",
+        "family": "historic-name",
+        "target": "仇英",
+        "scheme": "full",
+        "keys": "qiuying"
+      },
+      {
+        "id": "b47-unusual-05-xiaohe",
+        "family": "historic-name",
+        "target": "仇英",
+        "scheme": "xiaohe",
+        "keys": "qqyk"
+      },
+      {
+        "id": "b47-unusual-06-full",
+        "family": "historic-name",
+        "target": "单雄信",
+        "scheme": "full",
+        "keys": "shanxiongxin"
+      },
+      {
+        "id": "b47-unusual-06-xiaohe",
+        "family": "historic-name",
+        "target": "单雄信",
+        "scheme": "xiaohe",
+        "keys": "ujxsxb"
+      },
+      {
+        "id": "b47-unusual-07-full",
+        "family": "historic-name",
+        "target": "令狐楚",
+        "scheme": "full",
+        "keys": "linghuchu"
+      },
+      {
+        "id": "b47-unusual-07-xiaohe",
+        "family": "historic-name",
+        "target": "令狐楚",
+        "scheme": "xiaohe",
+        "keys": "lkhuiu"
+      },
+      {
+        "id": "b47-unusual-08-full",
+        "family": "historic-name",
+        "target": "纪昀",
+        "scheme": "full",
+        "keys": "jiyun"
+      },
+      {
+        "id": "b47-unusual-08-xiaohe",
+        "family": "historic-name",
+        "target": "纪昀",
+        "scheme": "xiaohe",
+        "keys": "jiyy"
+      },
+      {
+        "id": "b47-unusual-09-full",
+        "family": "historic-name",
+        "target": "第五伦",
+        "scheme": "full",
+        "keys": "diwulun"
+      },
+      {
+        "id": "b47-unusual-09-xiaohe",
+        "family": "historic-name",
+        "target": "第五伦",
+        "scheme": "xiaohe",
+        "keys": "diwuly"
+      },
+      {
+        "id": "b47-unusual-10-full",
+        "family": "historic-name",
+        "target": "郦道元",
+        "scheme": "full",
+        "keys": "lidaoyuan"
+      },
+      {
+        "id": "b47-unusual-10-xiaohe",
+        "family": "historic-name",
+        "target": "郦道元",
+        "scheme": "xiaohe",
+        "keys": "lidcyr"
+      }
+    ],
+    "location": [
+      {
+        "id": "b47-unusual-11-full",
+        "family": "location",
+        "target": "从延安路走到延安东路",
+        "scheme": "full",
+        "keys": "congyananluzoudaoyanandonglu"
+      },
+      {
+        "id": "b47-unusual-11-xiaohe",
+        "family": "location",
+        "target": "从延安路走到延安东路",
+        "scheme": "xiaohe",
+        "keys": "csyjanluzzdcyjandslu"
+      },
+      {
+        "id": "b47-unusual-12-full",
+        "family": "location",
+        "target": "单县和郓城都在菏泽",
+        "scheme": "full",
+        "keys": "shanxianheyunchengdouzaiheze"
+      },
+      {
+        "id": "b47-unusual-12-xiaohe",
+        "family": "location",
+        "target": "单县和郓城都在菏泽",
+        "scheme": "xiaohe",
+        "keys": "ujxmheyyigdzzdheze"
+      }
+    ],
+    "word-boundary": [
+      {
+        "id": "b47-unusual-13-full",
+        "family": "word-boundary",
+        "target": "西安和新安的名字很像",
+        "scheme": "full",
+        "keys": "xianhexinandemingzihenxiang"
+      },
+      {
+        "id": "b47-unusual-13-xiaohe",
+        "family": "word-boundary",
+        "target": "西安和新安的名字很像",
+        "scheme": "xiaohe",
+        "keys": "xianhexbandemkzihfxl"
+      },
+      {
+        "id": "b47-unusual-14-full",
+        "family": "word-boundary",
+        "target": "审核完再合并旧表",
+        "scheme": "full",
+        "keys": "shenhewanzaihebingjiubiao"
+      },
+      {
+        "id": "b47-unusual-14-xiaohe",
+        "family": "word-boundary",
+        "target": "审核完再合并旧表",
+        "scheme": "xiaohe",
+        "keys": "ufhewjzdhebkjqbn"
+      }
+    ],
+    "number-homophone": [
+      {
+        "id": "b47-unusual-15-full",
+        "family": "number-homophone",
+        "target": "盐水再加两毫升",
+        "scheme": "full",
+        "keys": "yanshuizaijialianghaosheng"
+      },
+      {
+        "id": "b47-unusual-15-xiaohe",
+        "family": "number-homophone",
+        "target": "盐水再加两毫升",
+        "scheme": "xiaohe",
+        "keys": "yjuvzdjxllhcug"
+      },
+      {
+        "id": "b47-unusual-16-full",
+        "family": "number-homophone",
+        "target": "每一卷都贴好批号",
+        "scheme": "full",
+        "keys": "meiyijuandoutiehaopihao"
+      },
+      {
+        "id": "b47-unusual-16-xiaohe",
+        "family": "number-homophone",
+        "target": "每一卷都贴好批号",
+        "scheme": "xiaohe",
+        "keys": "mwyijrdztphcpihc"
+      }
+    ],
+    "idiom": [
+      {
+        "id": "b47-unusual-17-full",
+        "family": "idiom",
+        "target": "日臻完善",
+        "scheme": "full",
+        "keys": "rizhenwanshan"
+      },
+      {
+        "id": "b47-unusual-17-xiaohe",
+        "family": "idiom",
+        "target": "日臻完善",
+        "scheme": "xiaohe",
+        "keys": "rivfwjuj"
+      },
+      {
+        "id": "b47-unusual-18-full",
+        "family": "idiom",
+        "target": "日积月累",
+        "scheme": "full",
+        "keys": "rijiyuelei"
+      },
+      {
+        "id": "b47-unusual-18-xiaohe",
+        "family": "idiom",
+        "target": "日积月累",
+        "scheme": "xiaohe",
+        "keys": "rijiytlw"
+      },
+      {
+        "id": "b47-unusual-19-full",
+        "family": "idiom",
+        "target": "月明星稀",
+        "scheme": "full",
+        "keys": "yuemingxingxi"
+      },
+      {
+        "id": "b47-unusual-19-xiaohe",
+        "family": "idiom",
+        "target": "月明星稀",
+        "scheme": "xiaohe",
+        "keys": "ytmkxkxi"
+      }
+    ],
+    "abbreviation": [
+      {
+        "id": "b47-unusual-20-full",
+        "family": "abbreviation",
+        "target": "导入 mRNA 序列",
+        "scheme": "full",
+        "keys": "daorumRNAxulie"
+      },
+      {
+        "id": "b47-unusual-21-full",
+        "family": "abbreviation",
+        "target": "记录 URL 路径",
+        "scheme": "full",
+        "keys": "jiluURLlujing"
+      },
+      {
+        "id": "b47-unusual-22-full",
+        "family": "abbreviation",
+        "target": "核对 CRC 校验值",
+        "scheme": "full",
+        "keys": "heduiCRCjiaoyanzhi"
+      }
+    ]
+  },
+  "sha256": {
+    "operator": "db27d8ab3dc98a44741d6abced963b133cc7183ffe1f420012a9ffb36abaf841",
+    "measurement": "dbe85516cecc9c76cabed44dfa06cf8e286b97df6f49702ff8eef08f788a5996",
+    "place": "2b4bb54ba6e71232655ccf6c19c0dc241bb6cad13fa1698a7b9343189d46f01d",
+    "historic-name": "6bd48dd06ca852ef99a5a193b2a9a1dfbdc14c18ca8cf771aae7f20820c33e22",
+    "location": "e3a8d6ef7fe96944205e497a03356e17bb3f17c749fd17a8161bad897876061a",
+    "word-boundary": "76b87a2bce01153dbbca941fc6a19c1a830f8f5482c9d6f28b310b529d9495bb",
+    "number-homophone": "ab4de162ae1eade4c27c5b2dfbeac998dfccc09230e265d69b877a1765662373",
+    "idiom": "8a5e17a04fe97de75e56c0cc8da7bea564ceafd9838928b93c065e56cb6212cd",
+    "abbreviation": "ff1b96e48903af831fe3e2ab75c2f85a7aa56af7ae90aa8387879ddfac354842"
+  }
+}

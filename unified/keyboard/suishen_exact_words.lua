@@ -44,15 +44,31 @@ function M.func(input, env)
             if rank == 7 then break end
         end
     end
-    for rank = 1, protected do yield(originals[rank]) end
-
-    local added
+    local exact
     for candidate in translation:iter() do
         if candidate.start == 0 and candidate._end == length and not seen[candidate.text] then
-            added = candidate.text
-            yield(ShadowCandidate(candidate, "suishen_exact_catalog", candidate.text, candidate.comment))
+            exact = candidate
             break
         end
+    end
+
+    if exact and protected == 7 and originals[7]:get_genuine().type == "completion" then
+        -- An exact spelling can use one place ahead of the trailing prediction.
+        protected = 6
+    elseif exact and protected == 3 and originals[1]:get_genuine().type == "sentence"
+        and originals[2]:get_genuine().type == "sentence" then
+        local third = originals[3]
+        if third:get_genuine().type == "sentence" or third._end < length then
+            -- Keep both leading sentence choices and place the exact word before the weaker third choice.
+            protected = 2
+        end
+    end
+
+    for rank = 1, protected do yield(originals[rank]) end
+    local added
+    if exact then
+        added = exact.text
+        yield(ShadowCandidate(exact, "suishen_exact_catalog", exact.text, exact.comment))
     end
     for rank = protected + 1, #originals do yield(originals[rank]) end
     for candidate in next_candidate, stream do
