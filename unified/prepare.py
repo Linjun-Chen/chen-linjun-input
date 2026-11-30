@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10047"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.47"'),
+        ("versionCode = 20261101", "versionCode = 10048"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.48"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1472,6 +1472,8 @@ def apply_diagnostics(source, output):
          "suspend fun selectCandidate(idx: Int, global: Boolean, trace: ImeDiagnostics.Action? = null): Boolean"),
         ("suspend fun changeCandidatePage(backward: Boolean): Boolean",
          "suspend fun changeCandidatePage(backward: Boolean, trace: ImeDiagnostics.Action? = null): Boolean"),
+        ("    suspend fun simulateKeySequence(",
+         "    suspend fun appendMixedDigit(digit: Char): Boolean\n\n    suspend fun simulateKeySequence("),
         ("    suspend fun updateConfig()", "    suspend fun <T> withIdleUserDictionaries(block: () -> T): T\n\n    suspend fun updateConfig()"),
     ])
     patch(source, output, KOTLIN + "core/RimeMessage.kt", [
@@ -1516,6 +1518,17 @@ def apply_diagnostics(source, output):
     ): Boolean = withRimeContext {
         processKeyInner(value.value, modifiers.toInt(), isVirtual, trace)
 '''),
+        ("    override suspend fun simulateKeySequence(", '''    override suspend fun appendMixedDigit(digit: Char): Boolean = withRimeContext {
+        val status = getRimeStatus()
+        if (digit !in '0'..'9' || !status.isComposing || status.isAsciiMode ||
+            (status.schemaId != "rime_ice" && status.schemaId != "double_pinyin_flypy")
+        ) return@withRimeContext false
+        // This event is internal to the two Chinese schemas. A rejected digit is inserted by the panel.
+        val modifiers = (KeyModifier.Control or KeyModifier.Mod3).toInt()
+        processRimeKey(digit.code, modifiers).also { if (it) emitResponse() }
+    }
+
+    override suspend fun simulateKeySequence('''),
         ('        Timber.d("simulateKeySequence: $sequence")\n', ""),
         ("    override suspend fun updateConfig() = withRimeContext {",
          '''    override suspend fun <T> withIdleUserDictionaries(block: () -> T): T = lock.withLock {
@@ -1912,6 +1925,25 @@ def install_reviewed_initials(source, profile):
     save(profile / "lua/suishen_reviewed_initials.lua", "\n".join([*module, "}"]) + "\n")
 
 
+def numeric_mixed_patch(scheme):
+    return f'''  "engine/processors/@before 4": lua_processor@*suishen_numeric_mixed*processor
+  "engine/segmentors/@before 2": lua_segmentor@*suishen_numeric_mixed*segmentor
+  "engine/translators/@before 2": lua_translator@*suishen_numeric_mixed*translator
+  suishen_mixed_span:
+    dictionary: rime_ice
+    prism: {scheme}
+    packs:
+      - suishen_collocations
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    strict_spelling: true
+    contextual_suggestions: false
+    spelling_hints: 64
+    always_show_comments: true
+'''
+
+
 def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     keyboard = HERE / "keyboard"
     for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
@@ -1919,7 +1951,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     install_reviewed_initials(keyboard / "suishen_reviewed_initials.tsv", profile)
     for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
-                     "suishen_inline_mixed.lua", "suishen_sentence_alternatives.lua", "suishen_initials_sentences.lua",
+                     "suishen_inline_mixed.lua", "suishen_numeric_mixed.lua",
+                     "suishen_sentence_alternatives.lua", "suishen_initials_sentences.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
@@ -1962,17 +1995,6 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     enable_completion: false
     enable_sentence: false
     initial_quality: 5
-  suishen_mixed_span:
-    dictionary: rime_ice
-    packs:
-      - suishen_collocations
-    enable_user_dict: false
-    enable_completion: false
-    enable_word_completion: false
-    strict_spelling: true
-    contextual_suggestions: false
-    spelling_hints: 64
-    always_show_comments: true
   suishen_phrases:
     dictionary: ""
     user_dict: suishen_phrases
@@ -1996,11 +2018,11 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     db_class: stabledb
     enable_completion: false
     enable_sentence: false
-''' + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
+''' + numeric_mixed_patch("rime_ice") + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
     install_initials(profile)
-    if bundled_mixed:
-        double_patch = profile / "double_pinyin_flypy.custom.yaml"
-        save(double_patch, double_patch.read_text(encoding="utf-8") + expansion_mixed_patch("flypy"))
+    double_patch = profile / "double_pinyin_flypy.custom.yaml"
+    save(double_patch, double_patch.read_text(encoding="utf-8") + numeric_mixed_patch("double_pinyin_flypy")
+         + (expansion_mixed_patch("flypy") if bundled_mixed else ""))
     english_patch = profile / f"{english}.custom.yaml"
     existing = english_patch.read_text(encoding="utf-8") if english_patch.is_file() else "patch:\n"
     english_filter = '    - lua_filter@*suishen_english_spelling\n' if english == "melt_eng" else ""

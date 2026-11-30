@@ -18,8 +18,10 @@ import local.rime.ui.UiStyle
 import org.kodein.di.DI
 import org.kodein.di.instance
 
-// Keep literal input in the same queue as the preceding Rime key and commit.
-internal fun TrimeInputMethodService.afterComposition(insert: (InputConnection) -> Unit) {
+internal fun TrimeInputMethodService.afterComposition(
+    mixedDigit: Char? = null,
+    insert: (InputConnection) -> Unit,
+) {
     val connection = currentInputConnection ?: return
     val editor = currentInputEditorInfo
     postRimeJob {
@@ -27,6 +29,7 @@ internal fun TrimeInputMethodService.afterComposition(insert: (InputConnection) 
                 currentInputConnection === connection && currentInputEditorInfo === editor
             }
         ) {
+            if (mixedDigit != null && appendMixedDigit(mixedDigit)) return@postRimeJob
             commitComposition()
             withContext(Dispatchers.Main) {
                 if (currentInputConnection === connection && currentInputEditorInfo === editor) insert(connection)
@@ -102,7 +105,10 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
         }
     }
 
-    private fun insert(text: String) = service.afterComposition { service.commitText(text) }
+    private fun insert(text: String) {
+        val digit = text.singleOrNull()?.takeIf { it in '0'..'9' }
+        service.afterComposition(digit) { service.commitText(text) }
+    }
 
     override fun onStartInput(info: android.view.inputmethod.EditorInfo) {
         windows.attachWindow(KeyboardWindow)

@@ -26,10 +26,10 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "327857cd9a55699624e10929740e7e8988610a289a2a521890fb988d1deb9254",
-  "reviewed_words_sha256": "a1ae824c90f59d449ed4410261b4bca7f54364e7cf4d00d187e70d907a42dbff",
+  "baseline_apk_sha256": "35259c20e3c1d13c09f7981e6fa350eb9db3e0665122c33918b21c2f2deeab8c",
+  "reviewed_words_sha256": "7fdf0d53b7f8b66be61e2817684c2dfeec6ed53510f56cf482362b2301da69b1",
   "counts": {
-    "reviewed": 150,
+    "reviewed": 153,
     "places": 638,
     "species": 640,
     "transport_and_places": 705,
@@ -37,30 +37,45 @@
     "parks_and_landmarks": 230,
     "clinical_terms": 100,
     "chemistry_terms": 340,
-    "wildlife_and_wildflowers": 340
+    "wildlife_and_wildflowers": 340,
+    "places_and_transport": 340,
+    "medical_expression": 42,
+    "chemical_names": 109,
+    "additional_species": 339
   },
-  "net_new_forms": 3358,
+  "net_new_forms": 4191,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "58871fb6ee370eafcbf3093c60dfc508daa3ca5a8e7ccd0d7ab13b25b9b88c1d"
+      "sha256": "bec533201bace495db6cdbf0053d783541c138c9547c544884789f3d0e113646"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "2d2647cb6dc196e394b6bcd04f6a7a89a4ca62af8576660e74f870db91021c0f"
+      "sha256": "61457d700d3585cb8f35e2e58e1690410196ab033629c9f79d3678da263557bc"
     }
   },
-  "exclusions": {},
+  "exclusions": {
+    "一硝酸盐": "Unspecified salt name",
+    "乙二醇独甲醚": "Unverified spelling or synonym",
+    "二草酸四羟基": "Incomplete chemical name",
+    "伯醇氧化至羧酸": "Sentence fragment",
+    "十九种氨基酸": "Arbitrary quantity phrase",
+    "十二烧基硫酸钠": "Suspected character error",
+    "单班桂脂鲤": "Unverified character in species name",
+    "氧化伯醇到羧酸": "Sentence fragment",
+    "氨基物盐酸盐": "Unspecified salt name",
+    "过氢化物": "Unverified chemical name"
+  },
   "extension": {
-    "prior_manifest_sha256": "f967291cd186c3d08b892f0d6d45133e83768420e2f2e17f3be541d737e60342",
+    "prior_manifest_sha256": "383e7ad92da889421c585a6f9773a7b27cb6539178ca78ed365285ca07685207",
     "counts": {
-      "reviewed": 8,
-      "parks_and_landmarks": 230,
-      "clinical_terms": 100,
-      "chemistry_terms": 340,
-      "wildlife_and_wildflowers": 340
+      "reviewed": 3,
+      "places_and_transport": 340,
+      "medical_expression": 42,
+      "chemical_names": 109,
+      "additional_species": 339
     },
-    "net_new_forms": 1018,
-    "batch": "beta47"
+    "net_new_forms": 833,
+    "batch": "beta48"
   }
 }

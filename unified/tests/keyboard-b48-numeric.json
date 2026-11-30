@@ -1,0 +1,354 @@
+{
+  "cases": [
+    {
+      "id": "sha256",
+      "scheme": "full",
+      "keys": "heduiSHA256jiaoyanzhi",
+      "target": "核对 SHA256 校验值",
+      "group": "numeric"
+    },
+    {
+      "id": "utf8",
+      "scheme": "full",
+      "keys": "baocunUTF8wenben",
+      "target": "保存 UTF8 文本",
+      "group": "numeric"
+    },
+    {
+      "id": "ipv6",
+      "scheme": "full",
+      "keys": "jianchaIPv6dizhi",
+      "target": "检查 IPv6 地址",
+      "group": "numeric"
+    },
+    {
+      "id": "h264",
+      "scheme": "full",
+      "keys": "qiyongH264bianma",
+      "target": "启用 H264 编码",
+      "group": "numeric"
+    },
+    {
+      "id": "wifi6",
+      "scheme": "full",
+      "keys": "lianjieWiFi6luyouqi",
+      "target": "连接 WiFi6 路由器",
+      "group": "numeric"
+    },
+    {
+      "id": "a4",
+      "scheme": "full",
+      "keys": "huanchengA4zhi",
+      "target": "换成 A4 纸",
+      "group": "numeric"
+    },
+    {
+      "id": "b12",
+      "scheme": "full",
+      "keys": "weishengsuB12",
+      "target": "维生素 B12",
+      "group": "numeric"
+    },
+    {
+      "id": "hdmi2",
+      "scheme": "full",
+      "keys": "shiyongHDMI2jiekou",
+      "target": "使用 HDMI2 接口",
+      "group": "numeric"
+    },
+    {
+      "id": "formula",
+      "scheme": "full",
+      "keys": "shuruH2Ohuaxueshi",
+      "target": "输入 H2O 化学式",
+      "group": "numeric"
+    },
+    {
+      "id": "cr2032",
+      "scheme": "full",
+      "keys": "charuCR2032dianchi",
+      "target": "插入 CR2032 电池",
+      "group": "numeric"
+    },
+    {
+      "id": "usb4",
+      "scheme": "full",
+      "keys": "caiyongUSB4jiekou",
+      "target": "采用 USB4 接口",
+      "group": "numeric"
+    },
+    {
+      "id": "ddr5",
+      "scheme": "full",
+      "keys": "xuanzeDDR5neicun",
+      "target": "选择 DDR5 内存",
+      "group": "numeric"
+    },
+    {
+      "id": "f12",
+      "scheme": "full",
+      "keys": "ceshiF12anjian",
+      "target": "测试 F12 按键",
+      "group": "numeric"
+    },
+    {
+      "id": "standalone-sha",
+      "scheme": "full",
+      "keys": "SHA256",
+      "target": "SHA256",
+      "group": "numeric"
+    },
+    {
+      "id": "standalone-formula",
+      "scheme": "full",
+      "keys": "H2O",
+      "target": "H2O",
+      "group": "numeric"
+    },
+    {
+      "id": "unmapped-model",
+      "scheme": "full",
+      "keys": "jianchaZX974banben",
+      "target": "检查 ZX974 版本",
+      "group": "numeric"
+    },
+    {
+      "id": "zero-and-uppercase",
+      "scheme": "full",
+      "keys": "ceshiG0Xjiekou",
+      "target": "测试 G0X 接口",
+      "group": "numeric"
+    },
+    {
+      "id": "partial-suffix",
+      "scheme": "full",
+      "keys": "heduiSHA256j",
+      "target": "heduiSHA256j",
+      "group": "numeric"
+    },
+    {
+      "id": "backspace",
+      "scheme": "full",
+      "keys": [
+        "heduiSHA257",
+        "BackSpace",
+        "6jiaoyanzhi"
+      ],
+      "target": "核对 SHA256 校验值",
+      "group": "numeric"
+    },
+    {
+      "id": "xiaohe-sha",
+      "scheme": "xiaohe",
+      "keys": "hedvSHA256jnyjvi",
+      "target": "核对 SHA256 校验值",
+      "group": "numeric"
+    },
+    {
+      "id": "xiaohe-ipv6",
+      "scheme": "xiaohe",
+      "keys": "jmiaIPv6divi",
+      "target": "检查 IPv6 地址",
+      "group": "numeric"
+    },
+    {
+      "id": "xiaohe-wifi6",
+      "scheme": "xiaohe",
+      "keys": "lmjpWiFi6luyzqi",
+      "target": "连接 WiFi6 路由器",
+      "group": "numeric"
+    },
+    {
+      "id": "xiaohe-h2o",
+      "scheme": "xiaohe",
+      "keys": "uuruH2Ohxxtui",
+      "target": "输入 H2O 化学式",
+      "group": "numeric"
+    },
+    {
+      "id": "xiaohe-standalone",
+      "scheme": "xiaohe",
+      "keys": "USB4",
+      "target": "USB4",
+      "group": "numeric"
+    },
+    {
+      "id": "literal-panel",
+      "scheme": "full",
+      "keys": [
+        "heduiSHA",
+        "Panel2",
+        "Panel5",
+        "Panel6",
+        "jiaoyanzhi"
+      ],
+      "target": "核对 SHA256 校验值",
+      "group": "numeric"
+    },
+    {
+      "id": "literal-panel-xiaohe",
+      "scheme": "xiaohe",
+      "keys": [
+        "jmiaIPv",
+        "Panel6",
+        "divi"
+      ],
+      "target": "检查 IPv6 地址",
+      "group": "numeric"
+    },
+    {
+      "id": "leading-digit-safe-alternative",
+      "scheme": "full",
+      "keys": [
+        "dakai",
+        "space",
+        "3D",
+        "Return",
+        "moxing"
+      ],
+      "target": "打开3D模型",
+      "group": "outcome"
+    },
+    {
+      "id": "plain-pinyin-digit",
+      "scheme": "full",
+      "keys": "shi2",
+      "target": "时",
+      "group": "control"
+    },
+    {
+      "id": "plain-xiaohe-digit",
+      "scheme": "xiaohe",
+      "keys": "ui2",
+      "target": "时",
+      "group": "control"
+    },
+    {
+      "id": "plain-initials-digit",
+      "scheme": "full",
+      "keys": "sxwck3",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "no-digit-mixed",
+      "scheme": "full",
+      "keys": "jianchaURLdizhi",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "bare-digits",
+      "scheme": "full",
+      "keys": "256",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "pure-ascii",
+      "scheme": "english",
+      "keys": "SHA256",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "lowercase-digits",
+      "scheme": "full",
+      "keys": "heduisha256",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "number-conversion",
+      "scheme": "full",
+      "keys": "R1024",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "unicode",
+      "scheme": "full",
+      "keys": "U4e2d",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "calendar",
+      "scheme": "full",
+      "keys": "N20261201",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "xiaohe-symbol",
+      "scheme": "xiaohe",
+      "keys": "V10",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "standalone-version-symbol",
+      "scheme": "full",
+      "keys": "v10",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "calculator",
+      "scheme": "full",
+      "keys": "cC2",
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "control-digit",
+      "scheme": "full",
+      "keys": [
+        "heduiSHA",
+        "Control+2"
+      ],
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "alt-digit",
+      "scheme": "full",
+      "keys": [
+        "heduiSHA",
+        "Alt+2"
+      ],
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "shift-digit",
+      "scheme": "full",
+      "keys": [
+        "heduiSHA",
+        "Shift+2"
+      ],
+      "target": "",
+      "group": "control"
+    },
+    {
+      "id": "panel-other-context",
+      "scheme": "full",
+      "keys": [
+        "nihao",
+        "Panel2"
+      ],
+      "target": "",
+      "group": "panel-reject"
+    },
+    {
+      "id": "panel-melt-eng",
+      "scheme": "english",
+      "keys": [
+        "hello",
+        "Panel2"
+      ],
+      "target": "",
+      "group": "control"
+    }
+  ]
+}

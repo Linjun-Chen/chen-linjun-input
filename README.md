@@ -6,7 +6,7 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-beta.47 隔离测试版扩充地点、动植物、医学和化学词库，改善少见词被组句和长词补全挤到后面的问题。 [更新和试打示例](unified/BETA-47.md)
+beta.48 隔离测试版支持连续输入「核对 SHA256 校验值」等带数字的中英混输，并补充地名、物种名、医学和化学词。 [更新和试打示例](unified/BETA-48.md)
 
 beta.40 隔离测试版新增了 23,500 个地名、医学词、药名、化学词和物种名。 [词库和测试记录](unified/BETA-40.md)
 

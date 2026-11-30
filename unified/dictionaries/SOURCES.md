@@ -64,3 +64,7 @@ Beta.46 extends the exact-code tables from the beta.45 APK with transport and pl
 beta.47 使用 `--batch beta47` 追加景点和公共场所、医学检查与解剖术语、化学词、动物及野生花草名，以及经复核的常用短语和术语。继续保留已有完整编码和来源记录。 [生成与试打](../BETA-47.md)
 
 Beta.47 uses `--batch beta47` to add landmarks, clinical and chemistry terms, wildlife and wildflowers, and reviewed phrases and terms. It carries forward the previous codes and source records. [Rebuild and typing checks](../BETA-47.md#english)
+
+beta.48 使用 `--batch beta48` 继续追加地点、物种、化学与医学词和技术短语。暂缓词面包括拼写待查的术语、句子片段和未通过候选测试的词。 [生成与试打](../BETA-48.md)
+
+Beta.48 uses `--batch beta48` to add place names, species, chemical and medical terms, and technical phrases. The exclusions include unverified spellings, sentence fragments, and entries that failed candidate checks. [Rebuild and typing checks](../BETA-48.md#english)

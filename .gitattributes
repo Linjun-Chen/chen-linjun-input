@@ -13,3 +13,6 @@ unified/dictionaries/SOURCES.md text eol=lf
 unified/translation-models.json text eol=lf
 voice/NOTICE.md text eol=lf
 voice/licenses/*.txt text eol=lf
+
+# The beta.48 replays checksum their frozen inputs.
+unified/tests/keyboard-b48-*.json text eol=lf

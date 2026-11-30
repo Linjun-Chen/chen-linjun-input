@@ -83,7 +83,7 @@ local function find_terms(raw)
     return terms
 end
 
-local function read_chinese(translator, code)
+function M.read_chinese(translator, code, compare_spelling)
     local segment = Segment(0, #code)
     segment.tags = Set({"abc"})
     local translation = translator:query(code, segment)
@@ -93,7 +93,7 @@ local function read_chinese(translator, code)
         if cand._end < #code then break end
         -- A complete span must account for the literal syllables. Do not grab a
         -- prefix, a corrected spelling, or a sentence guessed from initials.
-        if cand._end == #code and cand.comment:gsub("[' ]", "") == spelling
+        if cand._end == #code and (not compare_spelling or cand.comment:gsub("[' ]", "") == spelling)
             and cand.text ~= "" and not cand.text:find("[%z\1-\127]") then
             return cand.text
         end
@@ -112,7 +112,7 @@ local function build_candidate(raw, translator)
         local code = slice(first, last)
         if code == "" then return "" end
         if readings[code] == nil then
-            readings[code] = not code:find("[A-Z]") and read_chinese(translator, code) or false
+            readings[code] = not code:find("[A-Z]") and M.read_chinese(translator, code, true) or false
         end
         return readings[code] or nil
     end

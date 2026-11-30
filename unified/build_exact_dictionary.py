@@ -62,6 +62,35 @@ BETA47_TOPICS = {
          "卫矛", "菝葜", "杓兰", "报春", "秋海棠", "龙胆", "马先蒿", "石斛", "鸢尾"),
     ),
 }
+BETA48_TOPICS = {
+    "diming": (
+        "places_and_transport", 340,
+        ("立交桥", "铁路桥", "高架桥", "海峡", "国道", "交通枢纽", "换乘站", "公交站", "汽车站",
+         "火车站", "港湾", "大道", "工业园", "产业园", "历史街区", "菜市场", "广场", "商场",
+         "码头", "隧道", "胡同", "车道", "名胜区", "湿地公园", "体育公园", "纪念园", "景区",
+         "行政村", "居民区", "新村", "小区", "家园", "花苑", "新苑", "石桥", "山岭", "水库", "海湾",
+         "矿区", "海港", "村委会", "海岸", "河口", "江口", "滩涂", "古镇", "峡谷", "渡口", "铁路"),
+    ),
+    "yixue": (
+        "medical_expression", 150,
+        ("囊肿", "成像", "炎症", "镇痛", "显微镜", "上皮", "药物", "检验", "管壁", "肌腱",
+         "淋巴结", "衰竭", "色素", "感染", "钙化", "导管", "抗体", "核苷酸", "功能", "胶囊",
+         "血管", "肺泡", "神经", "肉芽", "瓣膜", "干细胞", "骨盆", "超声", "培养", "干扰素"),
+    ),
+    "huaxue": (
+        "chemical_names", 330,
+        ("羧酸", "氨基酸", "磷酸盐", "硝酸盐", "脂肪酸", "硫酸钠", "碳酸盐", "胺盐", "羟基",
+         "氢化物", "聚合物", "溴化物", "碘化物", "盐酸盐", "丙酸", "磺酸盐", "甲醚", "乙醚", "助剂"),
+    ),
+    "wuzhong": (
+        "additional_species", 340,
+        ("木兰", "杜鹃", "刺绣球", "斑蝉", "堇菜", "水蕨", "棘鲷", "脂鲤", "裸鲤", "鰕虎鱼",
+         "豹蛛", "忍冬", "黄芪", "苔草", "番红花", "大戟", "野豌豆", "槭", "黄杨", "鬣蜥", "鳄蜥",
+         "鸡鱼", "银鱼", "角鲨", "背鲨", "猫鲨", "阔叶藻", "观音莲", "虾脊兰", "凤仙花", "六道木",
+         "鹦鹉螺", "石鳖", "绣线菊", "天门冬", "金线莲", "虎耳草", "酢浆草", "半边莲", "地锦"),
+    ),
+}
+EXACT_BATCH_TOPICS = {"beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS}
 # Revisit this previously screened homophone before selecting from the broader place-name list.
 BATCH_PRIORITY = {"beta47": {"钟山公园"}}
 
@@ -155,13 +184,12 @@ def generate(args):
         if not isinstance(exclusions, dict) or not all(isinstance(reason, str) and reason for reason in exclusions.values()):
             raise ValueError("Exclusions must map words to reasons")
     topics = EXTENSION_TOPICS if args.extend_existing else TOPICS
-    if args.batch == "beta47":
-        topics = BETA47_TOPICS
+    topics = EXACT_BATCH_TOPICS.get(args.batch, topics)
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        rules[label] = (category, cap,
-                        lambda word, suffixes=suffixes: len(word) >= 4 and word.endswith(suffixes))
+        minimum = 3 if args.batch == "beta48" else 4
+        rules[label] = (category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings))
     for label, path in paths.items():
         verify(path, specs[label][1])
 
@@ -249,7 +277,7 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--exclusions", type=Path)
     parser.add_argument("--inventory", type=Path)
-    parser.add_argument("--batch", choices=("beta47",), help="Use the selected expansion's topic rules")
+    parser.add_argument("--batch", choices=EXACT_BATCH_TOPICS, help="Use the selected expansion's topic rules")
     parser.add_argument("--extend-existing", action="store_true",
                         help="Keep the verified APK catalog and fill only unused full Pinyin and Xiaohe codes")
     args = parser.parse_args()
