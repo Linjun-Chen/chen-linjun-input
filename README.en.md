@@ -6,7 +6,7 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 **[Download the beta.27 Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [All downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-The isolated beta.43 preview adds 275 everyday words, phrases and sayings, and restores four groups of homophone sentences to the candidate list. Type `meiyigendou` in Full Pinyin or `mwyigfdz` in Xiaohe to select 每一根都. [Update and typing examples](unified/BETA-43.md#english)
+The isolated beta.44 preview improves word boundaries in sentences such as 每一批药都留样 and adds everyday phrases, technical terms and place names. [Update and typing examples](unified/BETA-44.md#english)
 
 The beta.40 preview added 23,500 entries for places, medicine, drug names, chemistry, and species. [Dictionary and test notes](unified/BETA-40.md#english)
 

@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10043"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.43"'),
+        ("versionCode = 20261101", "versionCode = 10044"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.44"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1703,9 +1703,10 @@ def install_public_dictionary(assets):
     manifest = json.loads((source / "index.json").read_text(encoding="utf-8"))
     expansion = json.loads((source / "expansion.json").read_text(encoding="utf-8"))
     topics = json.loads((source / "topics.json").read_text(encoding="utf-8"))
+    wanxiang = json.loads((source / "wanxiang-reviewed.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    for table in manifest["tables"] + expansion["tables"] + topics["tables"]:
+    for table in manifest["tables"] + expansion["tables"] + topics["tables"] + wanxiang["tables"]:
         name = table["name"]
         if not re.fullmatch(r"suishen_(?:public_[a-z]+|expansion_[a-z]+_[a-z]+)", name):
             raise ValueError(f"Invalid bundled dictionary name: {name}")
@@ -1717,18 +1718,18 @@ def install_public_dictionary(assets):
         verify(source / filename, table["sha256"])
         shutil.copyfile(source / filename, destination)
         imports.append(f"  - cn_dicts/{name}\n")
-    reviewed = "suishen_reviewed_homophones"
-    filename = f"{reviewed}.dict.yaml"
-    shutil.copyfile(HERE / "keyboard" / filename, profile / "cn_dicts" / filename)
-    imports.append(f"  - cn_dicts/{reviewed}\n")
+    for reviewed in ("suishen_reviewed_homophones", "suishen_sentence_fragments"):
+        filename = f"{reviewed}.dict.yaml"
+        shutil.copyfile(HERE / "keyboard" / filename, profile / "cn_dicts" / filename)
+        imports.append(f"  - cn_dicts/{reviewed}\n")
     dictionary = profile / "rime_ice.dict.yaml"
     anchor = "  - cn_dicts/others   # 一些杂项\n"
     save(dictionary, replace_pinned(dictionary.read_text(encoding="utf-8"), dictionary.name,
                                     [(anchor, anchor + "".join(imports))]))
     notices = assets / "licenses/suishen-dictionary"
     notices.mkdir(parents=True, exist_ok=True)
-    for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt",
-                 "Cassotis-CC-BY-SA-4.0.txt"):
+    for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "wanxiang-reviewed.json",
+                 "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt", "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
     mixed = expansion.get("include_mixed", True)
     for scheme in ("full", "flypy"):

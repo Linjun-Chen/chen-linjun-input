@@ -1,0 +1,15 @@
+{
+  "revision": "92b32292f36285a8ddf98efcfb8b371fddc0b225",
+  "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/92b32292f36285a8ddf98efcfb8b371fddc0b225/dicts/jichu.dict.yaml",
+  "source_sha256": "f135f743e26f5fc1bba788eae89de0137ccfdbdb4aaebb6579d7c71f77745cf2",
+  "license": "CC BY 4.0",
+  "net_new_forms": 49,
+  "tables": [
+    {
+      "name": "suishen_expansion_wanxiang_reviewed",
+      "words": 49,
+      "weight": 1,
+      "sha256": "f3f07ae4c6338eec8863eb72d7f0c05428a7d48818e7501a204879b49cd56743"
+    }
+  ]
+}

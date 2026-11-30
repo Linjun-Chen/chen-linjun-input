@@ -1,0 +1,1573 @@
+{
+  "cases": [
+    {
+      "id": "miss-01-full",
+      "family": "miss",
+      "scheme": "full",
+      "keys": "meiyipiyaodouliuyang",
+      "target": "每一批药都留样"
+    },
+    {
+      "id": "miss-01-xiaohe",
+      "family": "miss",
+      "scheme": "xiaohe",
+      "keys": "mwyipiycdzlqyh",
+      "target": "每一批药都留样"
+    },
+    {
+      "id": "miss-02-full",
+      "family": "miss",
+      "scheme": "full",
+      "keys": "meiyigenxiandoutiebiaoqian",
+      "target": "每一根线都贴标签"
+    },
+    {
+      "id": "miss-02-xiaohe",
+      "family": "miss",
+      "scheme": "xiaohe",
+      "keys": "mwyigfxmdztpbnqm",
+      "target": "每一根线都贴标签"
+    },
+    {
+      "id": "miss-03-full",
+      "family": "miss",
+      "scheme": "full",
+      "keys": "meiyipihuodouchengzhong",
+      "target": "每一批货都称重"
+    },
+    {
+      "id": "miss-03-xiaohe",
+      "family": "miss",
+      "scheme": "xiaohe",
+      "keys": "mwyipihodzigvs",
+      "target": "每一批货都称重"
+    },
+    {
+      "id": "holdout-01-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zhepiyaoxianliuyang",
+      "target": "这批药先留样"
+    },
+    {
+      "id": "holdout-01-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "vepiycxmlqyh",
+      "target": "这批药先留样"
+    },
+    {
+      "id": "holdout-02-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "gaipiyaodeiliuyang",
+      "target": "该批药得留样"
+    },
+    {
+      "id": "holdout-02-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "gdpiycdwlqyh",
+      "target": "该批药得留样"
+    },
+    {
+      "id": "holdout-03-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "suoyouyangpindouliuyang",
+      "target": "所有样品都留样"
+    },
+    {
+      "id": "holdout-03-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "soyzyhpbdzlqyh",
+      "target": "所有样品都留样"
+    },
+    {
+      "id": "holdout-04-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "gongchangmeiyipiyaodouyaoliuyang",
+      "target": "工厂每一批药都要留样"
+    },
+    {
+      "id": "holdout-04-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "gsihmwyipiycdzyclqyh",
+      "target": "工厂每一批药都要留样"
+    },
+    {
+      "id": "holdout-05-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "meiyipiyuanliaodouyaoliuyang",
+      "target": "每一批原料都要留样"
+    },
+    {
+      "id": "holdout-05-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "mwyipiyrlndzyclqyh",
+      "target": "每一批原料都要留样"
+    },
+    {
+      "id": "holdout-06-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "tamenmeipiyaodouquyang",
+      "target": "他们每批药都取样"
+    },
+    {
+      "id": "holdout-06-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "tamfmwpiycdzquyh",
+      "target": "他们每批药都取样"
+    },
+    {
+      "id": "holdout-07-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "qingxianbayangpinliuhao",
+      "target": "请先把样品留好"
+    },
+    {
+      "id": "holdout-07-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "qkxmbayhpblqhc",
+      "target": "请先把样品留好"
+    },
+    {
+      "id": "holdout-08-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zheyipiyaomingtiansongjian",
+      "target": "这一批药明天送检"
+    },
+    {
+      "id": "holdout-08-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "veyipiycmktmssjm",
+      "target": "这一批药明天送检"
+    },
+    {
+      "id": "holdout-09-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "bazheyipiyaofengcun",
+      "target": "把这一批药封存"
+    },
+    {
+      "id": "holdout-09-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "baveyipiycfgcy",
+      "target": "把这一批药封存"
+    },
+    {
+      "id": "holdout-10-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "xuyaochongxinchengguozhongliang",
+      "target": "需要重新称过重量"
+    },
+    {
+      "id": "holdout-10-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "xuycisxbiggovsll",
+      "target": "需要重新称过重量"
+    },
+    {
+      "id": "holdout-11-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "meiyipihuoxianchengzhongzaitiebiaoqian",
+      "target": "每一批货先称重再贴标签"
+    },
+    {
+      "id": "holdout-11-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "mwyipihoxmigvszdtpbnqm",
+      "target": "每一批货先称重再贴标签"
+    },
+    {
+      "id": "holdout-12-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zheyipihuoyeyaochengzhong",
+      "target": "这一批货也要称重"
+    },
+    {
+      "id": "holdout-12-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "veyipihoyeycigvs",
+      "target": "这一批货也要称重"
+    },
+    {
+      "id": "holdout-13-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "chukuzhiqiandouchengzhong",
+      "target": "出库之前都称重"
+    },
+    {
+      "id": "holdout-13-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "iukuviqmdzigvs",
+      "target": "出库之前都称重"
+    },
+    {
+      "id": "holdout-14-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "tamenyijinggeihuochengzhong",
+      "target": "他们已经给货称重"
+    },
+    {
+      "id": "holdout-14-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "tamfyijkgwhoigvs",
+      "target": "他们已经给货称重"
+    },
+    {
+      "id": "holdout-15-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zhepihuodaolejiuchengzhong",
+      "target": "这批货到了就称重"
+    },
+    {
+      "id": "holdout-15-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "vepihodclejqigvs",
+      "target": "这批货到了就称重"
+    },
+    {
+      "id": "holdout-16-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "huodaolexiananjianchengzhong",
+      "target": "货到了先按件称重"
+    },
+    {
+      "id": "holdout-16-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "hodclexmanjmigvs",
+      "target": "货到了先按件称重"
+    },
+    {
+      "id": "holdout-17-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "geimeiyigenxiantieshangbiaoqian",
+      "target": "给每一根线贴上标签"
+    },
+    {
+      "id": "holdout-17-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "gwmwyigfxmtpuhbnqm",
+      "target": "给每一根线贴上标签"
+    },
+    {
+      "id": "holdout-18-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zuobianmeiyigenxiandouyaojiedi",
+      "target": "左边每一根线都要接地"
+    },
+    {
+      "id": "holdout-18-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "zobmmwyigfxmdzycjpdi",
+      "target": "左边每一根线都要接地"
+    },
+    {
+      "id": "holdout-19-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zhetiaoxianyeyaotiebiaoqian",
+      "target": "这条线也要贴标签"
+    },
+    {
+      "id": "holdout-19-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "vetnxmyeyctpbnqm",
+      "target": "这条线也要贴标签"
+    },
+    {
+      "id": "holdout-20-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "xianlanxiantiebiaoqianzaijieshang",
+      "target": "线缆先贴标签再接上"
+    },
+    {
+      "id": "holdout-20-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "xmljxmtpbnqmzdjpuh",
+      "target": "线缆先贴标签再接上"
+    },
+    {
+      "id": "holdout-21-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "womenxianbadaizibiaojihao",
+      "target": "我们先把袋子标记好"
+    },
+    {
+      "id": "holdout-21-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "womfxmbaddzibnjihc",
+      "target": "我们先把袋子标记好"
+    },
+    {
+      "id": "holdout-22-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "tiewanbiaoqianzaizhuangxiang",
+      "target": "贴完标签再装箱"
+    },
+    {
+      "id": "holdout-22-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "tpwjbnqmzdvlxl",
+      "target": "贴完标签再装箱"
+    },
+    {
+      "id": "holdout-23-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "geiyoucemeigenxianbianhao",
+      "target": "给右侧每根线编号"
+    },
+    {
+      "id": "holdout-23-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "gwyzcemwgfxmbmhc",
+      "target": "给右侧每根线编号"
+    },
+    {
+      "id": "holdout-24-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "qingzaimeigenxianshangtiebiaoqian",
+      "target": "请在每根线上贴标签"
+    },
+    {
+      "id": "holdout-24-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "qkzdmwgfxmuhtpbnqm",
+      "target": "请在每根线上贴标签"
+    },
+    {
+      "id": "holdout-25-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "womenbameiyigenxiandoulihaole",
+      "target": "我们把每一根线都理好了"
+    },
+    {
+      "id": "holdout-25-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "womfbamwyigfxmdzlihcle",
+      "target": "我们把每一根线都理好了"
+    },
+    {
+      "id": "holdout-26-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "chengzhongliusuderenhenduo",
+      "target": "城中留宿的人很多"
+    },
+    {
+      "id": "holdout-26-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "igvslqsuderfhfdo",
+      "target": "城中留宿的人很多"
+    },
+    {
+      "id": "holdout-27-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "tamenbayaoshiliuzaichengzhong",
+      "target": "他们把钥匙留在城中"
+    },
+    {
+      "id": "holdout-27-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "tamfbaycuilqzdigvs",
+      "target": "他们把钥匙留在城中"
+    },
+    {
+      "id": "holdout-28-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "guoqiaojiunengdaochengzhong",
+      "target": "过桥就能到城中"
+    },
+    {
+      "id": "holdout-28-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "goqnjqngdcigvs",
+      "target": "过桥就能到城中"
+    },
+    {
+      "id": "holdout-29-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "qingwuchangshijiandouliu",
+      "target": "请勿长时间逗留"
+    },
+    {
+      "id": "holdout-29-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "qkwuihuijmdzlq",
+      "target": "请勿长时间逗留"
+    },
+    {
+      "id": "holdout-30-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "biezaimenkoudouliutaijiu",
+      "target": "别在门口逗留太久"
+    },
+    {
+      "id": "holdout-30-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "bpzdmfkzdzlqtdjq",
+      "target": "别在门口逗留太久"
+    },
+    {
+      "id": "holdout-31-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zuowanzaizhelidouliuleyihuier",
+      "target": "昨晚在这里逗留了一会儿"
+    },
+    {
+      "id": "holdout-31-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "zowjzdvelidzlqleyihver",
+      "target": "昨晚在这里逗留了一会儿"
+    },
+    {
+      "id": "holdout-32-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "haizimenhaizailouxiadouliu",
+      "target": "孩子们还在楼下逗留"
+    },
+    {
+      "id": "holdout-32-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "hdzimfhdzdlzxxdzlq",
+      "target": "孩子们还在楼下逗留"
+    },
+    {
+      "id": "holdout-33-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "tazuotianzhiduanzandouliu",
+      "target": "他昨天只短暂逗留"
+    },
+    {
+      "id": "holdout-33-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "tazotmvidrzjdzlq",
+      "target": "他昨天只短暂逗留"
+    },
+    {
+      "id": "holdout-34-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "baxiandoujiaogeiwukong",
+      "target": "把仙豆交给悟空"
+    },
+    {
+      "id": "holdout-34-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "baxmdzjngwwuks",
+      "target": "把仙豆交给悟空"
+    },
+    {
+      "id": "holdout-35-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "tashuonashikexiandou",
+      "target": "她说那是颗仙豆"
+    },
+    {
+      "id": "holdout-35-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "tauonauikexmdz",
+      "target": "她说那是颗仙豆"
+    },
+    {
+      "id": "holdout-36-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "xiandouhebiandouhenxiang",
+      "target": "仙豆和扁豆很像"
+    },
+    {
+      "id": "holdout-36-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "xmdzhebmdzhfxl",
+      "target": "仙豆和扁豆很像"
+    },
+    {
+      "id": "holdout-37-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zhebianmeiyigenxiannengyong",
+      "target": "这边没一根线能用"
+    },
+    {
+      "id": "holdout-37-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "vebmmwyigfxmngys",
+      "target": "这边没一根线能用"
+    },
+    {
+      "id": "holdout-38-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "yizhengtianmeiyipihuofachu",
+      "target": "一整天没一批货发出"
+    },
+    {
+      "id": "holdout-38-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "yivgtmmwyipihofaiu",
+      "target": "一整天没一批货发出"
+    },
+    {
+      "id": "holdout-39-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "kufanglimeiyouyipiyuanliao",
+      "target": "库房里没有一批原料"
+    },
+    {
+      "id": "holdout-39-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "kufhlimwyzyipiyrln",
+      "target": "库房里没有一批原料"
+    },
+    {
+      "id": "holdout-40-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "meiyipiyaonenganshisongdao",
+      "target": "没一批药能按时送到"
+    },
+    {
+      "id": "holdout-40-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "mwyipiycnganuissdc",
+      "target": "没一批药能按时送到"
+    },
+    {
+      "id": "holdout-41-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "meiyigenxiantielebianhao",
+      "target": "没一根线贴了编号"
+    },
+    {
+      "id": "holdout-41-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "mwyigfxmtplebmhc",
+      "target": "没一根线贴了编号"
+    },
+    {
+      "id": "holdout-42-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "zheduanhangxiandoutiaozhengguo",
+      "target": "这段航线都调整过"
+    },
+    {
+      "id": "holdout-42-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "vedrhhxmdztnvggo",
+      "target": "这段航线都调整过"
+    },
+    {
+      "id": "holdout-43-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "bingbushiyaoliangbugou",
+      "target": "并不是药量不够"
+    },
+    {
+      "id": "holdout-43-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "bkbuuiycllbugz",
+      "target": "并不是药量不够"
+    },
+    {
+      "id": "holdout-44-full",
+      "family": "holdout",
+      "scheme": "full",
+      "keys": "jianchayixiashuliangduibudui",
+      "target": "检查一下数量对不对"
+    },
+    {
+      "id": "holdout-44-xiaohe",
+      "family": "holdout",
+      "scheme": "xiaohe",
+      "keys": "jmiayixxuulldvbudv",
+      "target": "检查一下数量对不对"
+    },
+    {
+      "id": "lookup-01-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "douliuyang",
+      "target": "都留样"
+    },
+    {
+      "id": "lookup-01-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "dzlqyh",
+      "target": "都留样"
+    },
+    {
+      "id": "lookup-02-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "douchengzhong",
+      "target": "都称重"
+    },
+    {
+      "id": "lookup-02-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "dzigvs",
+      "target": "都称重"
+    },
+    {
+      "id": "lookup-03-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "doutiebiaoqian",
+      "target": "都贴标签"
+    },
+    {
+      "id": "lookup-03-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "dztpbnqm",
+      "target": "都贴标签"
+    },
+    {
+      "id": "lookup-04-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "yipiyao",
+      "target": "一批药"
+    },
+    {
+      "id": "lookup-04-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "yipiyc",
+      "target": "一批药"
+    },
+    {
+      "id": "lookup-05-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "meiyipiyao",
+      "target": "每一批药"
+    },
+    {
+      "id": "lookup-05-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "mwyipiyc",
+      "target": "每一批药"
+    },
+    {
+      "id": "lookup-06-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "meiyigenxian",
+      "target": "每一根线"
+    },
+    {
+      "id": "lookup-06-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "mwyigfxm",
+      "target": "每一根线"
+    },
+    {
+      "id": "lookup-07-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "meiyipihuo",
+      "target": "每一批货"
+    },
+    {
+      "id": "lookup-07-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "mwyipiho",
+      "target": "每一批货"
+    },
+    {
+      "id": "lookup-08-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "yaoliuyang",
+      "target": "要留样"
+    },
+    {
+      "id": "lookup-08-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "yclqyh",
+      "target": "要留样"
+    },
+    {
+      "id": "lookup-09-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "xianliuyang",
+      "target": "先留样"
+    },
+    {
+      "id": "lookup-09-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "xmlqyh",
+      "target": "先留样"
+    },
+    {
+      "id": "lookup-10-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "zailiuyang",
+      "target": "再留样"
+    },
+    {
+      "id": "lookup-10-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "zdlqyh",
+      "target": "再留样"
+    },
+    {
+      "id": "lookup-11-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "zhupiliuyang",
+      "target": "逐批留样"
+    },
+    {
+      "id": "lookup-11-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "vupilqyh",
+      "target": "逐批留样"
+    },
+    {
+      "id": "lookup-12-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "zhepiyao",
+      "target": "这批药"
+    },
+    {
+      "id": "lookup-12-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "vepiyc",
+      "target": "这批药"
+    },
+    {
+      "id": "lookup-13-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "meipiyao",
+      "target": "每批药"
+    },
+    {
+      "id": "lookup-13-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "mwpiyc",
+      "target": "每批药"
+    },
+    {
+      "id": "lookup-14-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "zheyipiyao",
+      "target": "这一批药"
+    },
+    {
+      "id": "lookup-14-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "veyipiyc",
+      "target": "这一批药"
+    },
+    {
+      "id": "lookup-15-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "gaipiyao",
+      "target": "该批药"
+    },
+    {
+      "id": "lookup-15-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "gdpiyc",
+      "target": "该批药"
+    },
+    {
+      "id": "lookup-16-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "yipiyuanliao",
+      "target": "一批原料"
+    },
+    {
+      "id": "lookup-16-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "yipiyrln",
+      "target": "一批原料"
+    },
+    {
+      "id": "lookup-17-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "xianchengzhong",
+      "target": "先称重"
+    },
+    {
+      "id": "lookup-17-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "xmigvs",
+      "target": "先称重"
+    },
+    {
+      "id": "lookup-18-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "zhepihuo",
+      "target": "这批货"
+    },
+    {
+      "id": "lookup-18-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "vepiho",
+      "target": "这批货"
+    },
+    {
+      "id": "lookup-19-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "meigenxian",
+      "target": "每根线"
+    },
+    {
+      "id": "lookup-19-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "mwgfxm",
+      "target": "每根线"
+    },
+    {
+      "id": "lookup-20-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "xiantiebiaoqian",
+      "target": "先贴标签"
+    },
+    {
+      "id": "lookup-20-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "xmtpbnqm",
+      "target": "先贴标签"
+    },
+    {
+      "id": "lookup-21-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "zaitiebiaoqian",
+      "target": "再贴标签"
+    },
+    {
+      "id": "lookup-21-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "zdtpbnqm",
+      "target": "再贴标签"
+    },
+    {
+      "id": "lookup-22-full",
+      "family": "lookup",
+      "scheme": "full",
+      "keys": "tiehaobiaoqian",
+      "target": "贴好标签"
+    },
+    {
+      "id": "lookup-22-xiaohe",
+      "family": "lookup",
+      "scheme": "xiaohe",
+      "keys": "tphcbnqm",
+      "target": "贴好标签"
+    },
+    {
+      "id": "segmentation-01-full",
+      "family": "prior",
+      "target": "请给每一根线编号",
+      "keys": "qinggeimeiyigenxianbianhao",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-01-xiaohe",
+      "family": "prior",
+      "target": "请给每一根线编号",
+      "keys": "qkgwmwyigfxmbmhc",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-02-full",
+      "family": "prior",
+      "target": "这一捆没有一根线断掉",
+      "keys": "zheyikunmeiyouyigenxianduandiao",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-02-xiaohe",
+      "family": "prior",
+      "target": "这一捆没有一根线断掉",
+      "keys": "veyikymwyzyigfxmdrdn",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-03-full",
+      "family": "prior",
+      "target": "没一根线能穿过去",
+      "keys": "meiyigenxiannengchuanguoqu",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-03-xiaohe",
+      "family": "prior",
+      "target": "没一根线能穿过去",
+      "keys": "mwyigfxmngirgoqu",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-04-full",
+      "family": "prior",
+      "target": "每一批药都要过检",
+      "keys": "meiyipiyaodouyaoguojian",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-04-xiaohe",
+      "family": "prior",
+      "target": "每一批药都要过检",
+      "keys": "mwyipiycdzycgojm",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-05-full",
+      "family": "prior",
+      "target": "每一批货都打上编号",
+      "keys": "meiyipihuodoudashangbianhao",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-05-xiaohe",
+      "family": "prior",
+      "target": "每一批货都打上编号",
+      "keys": "mwyipihodzdauhbmhc",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-06-full",
+      "family": "prior",
+      "target": "每一批货都称过重量",
+      "keys": "meiyipihuodouchengguozhongliang",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-06-xiaohe",
+      "family": "prior",
+      "target": "每一批货都称过重量",
+      "keys": "mwyipihodziggovsll",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-07-full",
+      "family": "prior",
+      "target": "留样已经入库",
+      "keys": "liuyangyijingruku",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-07-xiaohe",
+      "family": "prior",
+      "target": "留样已经入库",
+      "keys": "lqyhyijkruku",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-08-full",
+      "family": "prior",
+      "target": "等他把货都称重了",
+      "keys": "dengtabahuodouchengzhongle",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-08-xiaohe",
+      "family": "prior",
+      "target": "等他把货都称重了",
+      "keys": "dgtabahodzigvsle",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-09-full",
+      "family": "prior",
+      "target": "他们在仓库称重",
+      "keys": "tamenzaicangkuchengzhong",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-09-xiaohe",
+      "family": "prior",
+      "target": "他们在仓库称重",
+      "keys": "tamfzdchkuigvs",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-10-full",
+      "family": "prior",
+      "target": "货已经称重了",
+      "keys": "huoyijingchengzhongle",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-10-xiaohe",
+      "family": "prior",
+      "target": "货已经称重了",
+      "keys": "hoyijkigvsle",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-11-full",
+      "family": "prior",
+      "target": "城中有一条古街",
+      "keys": "chengzhongyouyitiaogujie",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-11-xiaohe",
+      "family": "prior",
+      "target": "城中有一条古街",
+      "keys": "igvsyzyitngujp",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-12-full",
+      "family": "prior",
+      "target": "这故事里有一颗仙豆",
+      "keys": "zhegushiliyouyikexiandou",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-12-xiaohe",
+      "family": "prior",
+      "target": "这故事里有一颗仙豆",
+      "keys": "veguuiliyzyikexmdz",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-13-full",
+      "family": "prior",
+      "target": "旅客可以在这里逗留",
+      "keys": "lvkekeyizaizhelidouliu",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-13-xiaohe",
+      "family": "prior",
+      "target": "旅客可以在这里逗留",
+      "keys": "lvkekeyizdvelidzlq",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "segmentation-14-full",
+      "family": "prior",
+      "target": "每个箱子都贴了标签",
+      "keys": "meigexiangzidoutielebiaoqian",
+      "scheme": "full"
+    },
+    {
+      "id": "segmentation-14-xiaohe",
+      "family": "prior",
+      "target": "每个箱子都贴了标签",
+      "keys": "mwgexlzidztplebnqm",
+      "scheme": "xiaohe"
+    },
+    {
+      "id": "short-context-01-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "xinpinpaiyimianshijiuzouhong",
+      "target": "新品牌一面世就走红"
+    },
+    {
+      "id": "short-context-01-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "xbpbpdyimmuijqzzhs",
+      "target": "新品牌一面世就走红"
+    },
+    {
+      "id": "short-context-02-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "xinruanjianyimianshijiu",
+      "target": "新软件一面世就"
+    },
+    {
+      "id": "short-context-02-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "xbrrjmyimmuijq",
+      "target": "新软件一面世就"
+    },
+    {
+      "id": "short-context-03-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "yimianshijiuhenshouhuanying",
+      "target": "一面世就很受欢迎"
+    },
+    {
+      "id": "short-context-03-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "yimmuijqhfuzhryk",
+      "target": "一面世就很受欢迎"
+    },
+    {
+      "id": "short-context-04-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "chanpinyimianshijiu",
+      "target": "产品一面试就"
+    },
+    {
+      "id": "short-context-04-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "ijpbyimmuijq",
+      "target": "产品一面试就"
+    },
+    {
+      "id": "short-context-05-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "yimianshijiujinzhang",
+      "target": "一面试就紧张"
+    },
+    {
+      "id": "short-context-05-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "yimmuijqjbvh",
+      "target": "一面试就紧张"
+    },
+    {
+      "id": "short-context-06-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "yimianshidahai",
+      "target": "一面是大海"
+    },
+    {
+      "id": "short-context-06-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "yimmuidahd",
+      "target": "一面是大海"
+    },
+    {
+      "id": "short-context-07-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "qiangdeyimianshilanse",
+      "target": "墙的一面是蓝色"
+    },
+    {
+      "id": "short-context-07-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "qldeyimmuiljse",
+      "target": "墙的一面是蓝色"
+    },
+    {
+      "id": "short-context-08-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "dianlanmeiyigendou",
+      "target": "电缆每一根都"
+    },
+    {
+      "id": "short-context-08-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "dmljmwyigfdz",
+      "target": "电缆每一根都"
+    },
+    {
+      "id": "short-context-10-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "meiyigendouxuyaojiancha",
+      "target": "每一根都需要检查"
+    },
+    {
+      "id": "short-context-10-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "mwyigfdzxuycjmia",
+      "target": "每一根都需要检查"
+    },
+    {
+      "id": "short-context-11-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "lianyigendoumeisheng",
+      "target": "连一根都没剩"
+    },
+    {
+      "id": "short-context-11-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "lmyigfdzmwug",
+      "target": "连一根都没剩"
+    },
+    {
+      "id": "short-context-12-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "meiyouyigenshihuaide",
+      "target": "没有一根是坏的"
+    },
+    {
+      "id": "short-context-12-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "mwyzyigfuihkde",
+      "target": "没有一根是坏的"
+    },
+    {
+      "id": "short-context-13-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "zhuoshangmeiyigenbi",
+      "target": "桌上没一根笔"
+    },
+    {
+      "id": "short-context-13-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "vouhmwyigfbi",
+      "target": "桌上没一根笔"
+    },
+    {
+      "id": "short-context-14-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "jianchameiyipihuo",
+      "target": "检查每一批货"
+    },
+    {
+      "id": "short-context-14-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "jmiamwyipiho",
+      "target": "检查每一批货"
+    },
+    {
+      "id": "short-context-17-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "meiyipidoubutong",
+      "target": "每一批都不同"
+    },
+    {
+      "id": "short-context-17-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "mwyipidzbuts",
+      "target": "每一批都不同"
+    },
+    {
+      "id": "short-context-18-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "jintianmeiyipihuodaoqi",
+      "target": "今天没一批货到齐"
+    },
+    {
+      "id": "short-context-18-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "jbtmmwyipihodcqi",
+      "target": "今天没一批货到齐"
+    },
+    {
+      "id": "short-context-19-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "shangyipaideren",
+      "target": "上一排的人"
+    },
+    {
+      "id": "short-context-19-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "uhyipdderf",
+      "target": "上一排的人"
+    },
+    {
+      "id": "short-context-20-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "xiayigerenlai",
+      "target": "下一个人来"
+    },
+    {
+      "id": "short-context-20-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "xxyigerfld",
+      "target": "下一个人来"
+    },
+    {
+      "id": "short-context-21-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "qiaojixiajiuhao",
+      "target": "敲几下就好"
+    },
+    {
+      "id": "short-context-21-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "qnjixxjqhc",
+      "target": "敲几下就好"
+    },
+    {
+      "id": "short-context-22-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "quanjiashangchele",
+      "target": "全家上车了"
+    },
+    {
+      "id": "short-context-22-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "qrjxuhiele",
+      "target": "全家上车了"
+    },
+    {
+      "id": "short-context-23-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "badongxiquanjiashang",
+      "target": "把东西全加上"
+    },
+    {
+      "id": "short-context-23-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "badsxiqrjxuh",
+      "target": "把东西全加上"
+    },
+    {
+      "id": "short-context-24-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "qiaojixiafanganniu",
+      "target": "敲击下方按钮"
+    },
+    {
+      "id": "short-context-24-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "qnjixxfhannq",
+      "target": "敲击下方按钮"
+    },
+    {
+      "id": "short-context-25-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "xianhechaguole",
+      "target": "先核查过了"
+    },
+    {
+      "id": "short-context-25-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "xmheiagole",
+      "target": "先核查过了"
+    },
+    {
+      "id": "short-context-26-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "hechaguohouzailiao",
+      "target": "喝茶过后再聊"
+    },
+    {
+      "id": "short-context-26-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "heiagohzzdln",
+      "target": "喝茶过后再聊"
+    },
+    {
+      "id": "short-context-27-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "xiayujiuhuijia",
+      "target": "下雨就回家"
+    },
+    {
+      "id": "short-context-27-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "xxyujqhvjx",
+      "target": "下雨就回家"
+    },
+    {
+      "id": "short-context-28-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "zhegewenjiannengdakaima",
+      "target": "这个文件能打开吗"
+    },
+    {
+      "id": "short-context-28-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "vegewfjmngdakdma",
+      "target": "这个文件能打开吗"
+    },
+    {
+      "id": "short-context-29-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "youshierzhongbutongdezuofa",
+      "target": "有十二种不同的做法"
+    },
+    {
+      "id": "short-context-29-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "yzuiervsbutsdezofa",
+      "target": "有十二种不同的做法"
+    },
+    {
+      "id": "short-context-30-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "duofayifenhaole",
+      "target": "多发一份好了"
+    },
+    {
+      "id": "short-context-30-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "dofayiffhcle",
+      "target": "多发一份好了"
+    },
+    {
+      "id": "short-context-31-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "womenzaishiyici",
+      "target": "我们再试一次"
+    },
+    {
+      "id": "short-context-31-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "womfzduiyici",
+      "target": "我们再试一次"
+    },
+    {
+      "id": "short-context-32-full",
+      "family": "prior",
+      "scheme": "full",
+      "keys": "zhegecizenmexie",
+      "target": "这个词怎么写"
+    },
+    {
+      "id": "short-context-32-xiaohe",
+      "family": "prior",
+      "scheme": "xiaohe",
+      "keys": "vegecizfmexp",
+      "target": "这个词怎么写"
+    }
+  ],
+  "cases_sha256": "2689538a84cde638d3202908562d60240d559edc1967b7d0fe3167b88c54cc9d"
+}

@@ -1,0 +1,31 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Reusable phrases that help the sentence model cross homophone boundaries.
+# Keep additions covered by full Pinyin, Xiaohe and independent sentence tests.
+---
+name: suishen_sentence_fragments
+version: "2026-12-01"
+sort: by_weight
+columns: [text, code, weight]
+...
+一批原料	yi pi yuan liao	200
+一批药	yi pi yao	200
+先留样	xian liu yang	200
+先称重	xian cheng zhong	200
+先贴标签	xian tie biao qian	200
+再留样	zai liu yang	200
+再贴标签	zai tie biao qian	200
+每一批药	mei yi pi yao	200
+每一批货	mei yi pi huo	200
+每一根线	mei yi gen xian	200
+每批药	mei pi yao	200
+每根线	mei gen xian	200
+要留样	yao liu yang	200
+该批药	gai pi yao	200
+贴好标签	tie hao biao qian	200
+这一批药	zhe yi pi yao	200
+这批药	zhe pi yao	200
+这批货	zhe pi huo	200
+逐批留样	zhu pi liu yang	200
+都留样	dou liu yang	200
+都称重	dou cheng zhong	1000
+都贴标签	dou tie biao qian	200

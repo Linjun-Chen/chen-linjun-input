@@ -6,7 +6,7 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-beta.43 隔离测试版补齐四组同音整句候选，扩充 275 个日常短语、词和俗语。全拼输入 `meiyigendou` 或小鹤输入 `mwyigfdz` 后，可以点选「每一根都」。 [更新和试打示例](unified/BETA-43.md)
+beta.44 隔离测试版改善「每一批药都留样」等长句的分词，增加日常短语、技术术语和地名。 [更新和试打示例](unified/BETA-44.md)
 
 beta.40 隔离测试版新增了 23,500 个地名、医学词、药名、化学词和物种名。 [词库和测试记录](unified/BETA-40.md)
 

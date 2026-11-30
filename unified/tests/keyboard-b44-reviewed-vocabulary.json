@@ -1,0 +1,2364 @@
+{
+  "groups": {
+    "new_words": [
+      {
+        "id": "wanxiang44-001-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yichuwenti",
+        "target": "一出问题",
+        "reading": "yi chu wen ti"
+      },
+      {
+        "id": "wanxiang44-001-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yiiuwfti",
+        "target": "一出问题",
+        "reading": "yi chu wen ti"
+      },
+      {
+        "id": "wanxiang44-002-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xiacihuijia",
+        "target": "下次回家",
+        "reading": "xia ci hui jia"
+      },
+      {
+        "id": "wanxiang44-002-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xxcihvjx",
+        "target": "下次回家",
+        "reading": "xia ci hui jia"
+      },
+      {
+        "id": "wanxiang44-003-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xiabanhenwan",
+        "target": "下班很晚",
+        "reading": "xia ban hen wan"
+      },
+      {
+        "id": "wanxiang44-003-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xxbjhfwj",
+        "target": "下班很晚",
+        "reading": "xia ban hen wan"
+      },
+      {
+        "id": "wanxiang44-004-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "bujibuxu",
+        "target": "不急不徐",
+        "reading": "bu ji bu xu"
+      },
+      {
+        "id": "wanxiang44-004-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bujibuxu",
+        "target": "不急不徐",
+        "reading": "bu ji bu xu"
+      },
+      {
+        "id": "wanxiang44-005-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "lehelehe",
+        "target": "乐呵乐呵",
+        "reading": "le he le he"
+      },
+      {
+        "id": "wanxiang44-005-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "lehelehe",
+        "target": "乐呵乐呵",
+        "reading": "le he le he"
+      },
+      {
+        "id": "wanxiang44-006-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shijianxulie",
+        "target": "事件序列",
+        "reading": "shi jian xu lie"
+      },
+      {
+        "id": "wanxiang44-006-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uijmxulp",
+        "target": "事件序列",
+        "reading": "shi jian xu lie"
+      },
+      {
+        "id": "wanxiang44-007-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "nimangnide",
+        "target": "你忙你的",
+        "reading": "ni mang ni de"
+      },
+      {
+        "id": "wanxiang44-007-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "nimhnide",
+        "target": "你忙你的",
+        "reading": "ni mang ni de"
+      },
+      {
+        "id": "wanxiang44-008-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "houxuanhanshu",
+        "target": "候选函数",
+        "reading": "hou xuan han shu"
+      },
+      {
+        "id": "wanxiang44-008-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "hzxrhjuu",
+        "target": "候选函数",
+        "reading": "hou xuan han shu"
+      },
+      {
+        "id": "wanxiang44-009-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "biewanglena",
+        "target": "别忘了拿",
+        "reading": "bie wang le na"
+      },
+      {
+        "id": "wanxiang44-009-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bpwhlena",
+        "target": "别忘了拿",
+        "reading": "bie wang le na"
+      },
+      {
+        "id": "wanxiang44-010-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "biewanglekan",
+        "target": "别忘了看",
+        "reading": "bie wang le kan"
+      },
+      {
+        "id": "wanxiang44-010-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bpwhlekj",
+        "target": "别忘了看",
+        "reading": "bie wang le kan"
+      },
+      {
+        "id": "wanxiang44-011-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "nananpudun",
+        "target": "南安普顿",
+        "reading": "nan an pu dun"
+      },
+      {
+        "id": "wanxiang44-011-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "njanpudy",
+        "target": "南安普顿",
+        "reading": "nan an pu dun"
+      },
+      {
+        "id": "wanxiang44-012-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuoxinhao",
+        "target": "压缩信号",
+        "reading": "ya suo xin hao"
+      },
+      {
+        "id": "wanxiang44-012-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasoxbhc",
+        "target": "压缩信号",
+        "reading": "ya suo xin hao"
+      },
+      {
+        "id": "wanxiang44-013-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuocanshu",
+        "target": "压缩参数",
+        "reading": "ya suo can shu"
+      },
+      {
+        "id": "wanxiang44-013-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasocjuu",
+        "target": "压缩参数",
+        "reading": "ya suo can shu"
+      },
+      {
+        "id": "wanxiang44-014-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuochengxing",
+        "target": "压缩成形",
+        "reading": "ya suo cheng xing"
+      },
+      {
+        "id": "wanxiang44-014-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasoigxk",
+        "target": "压缩成形",
+        "reading": "ya suo cheng xing"
+      },
+      {
+        "id": "wanxiang44-015-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "jijiwaiwai",
+        "target": "唧唧歪歪",
+        "reading": "ji ji wai wai"
+      },
+      {
+        "id": "wanxiang44-015-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "jijiwdwd",
+        "target": "唧唧歪歪",
+        "reading": "ji ji wai wai"
+      },
+      {
+        "id": "wanxiang44-016-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuxiangwenben",
+        "target": "图像文本",
+        "reading": "tu xiang wen ben"
+      },
+      {
+        "id": "wanxiang44-016-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tuxlwfbf",
+        "target": "图像文本",
+        "reading": "tu xiang wen ben"
+      },
+      {
+        "id": "wanxiang44-017-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuxiangbiaoji",
+        "target": "图像标记",
+        "reading": "tu xiang biao ji"
+      },
+      {
+        "id": "wanxiang44-017-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tuxlbnji",
+        "target": "图像标记",
+        "reading": "tu xiang biao ji"
+      },
+      {
+        "id": "wanxiang44-018-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zaibuyuanchu",
+        "target": "在不远处",
+        "reading": "zai bu yuan chu"
+      },
+      {
+        "id": "wanxiang44-018-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "zdbuyriu",
+        "target": "在不远处",
+        "reading": "zai bu yuan chu"
+      },
+      {
+        "id": "wanxiang44-019-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "waimaomatou",
+        "target": "外贸码头",
+        "reading": "wai mao ma tou"
+      },
+      {
+        "id": "wanxiang44-019-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "wdmcmatz",
+        "target": "外贸码头",
+        "reading": "wai mao ma tou"
+      },
+      {
+        "id": "wanxiang44-020-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "dakaidahe",
+        "target": "大开大阖",
+        "reading": "da kai da he"
+      },
+      {
+        "id": "wanxiang44-020-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "dakddahe",
+        "target": "大开大阖",
+        "reading": "da kai da he"
+      },
+      {
+        "id": "wanxiang44-021-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "haojiuhaozai",
+        "target": "好就好在",
+        "reading": "hao jiu hao zai"
+      },
+      {
+        "id": "wanxiang44-021-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "hcjqhczd",
+        "target": "好就好在",
+        "reading": "hao jiu hao zai"
+      },
+      {
+        "id": "wanxiang44-022-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "rongqiwaike",
+        "target": "容器外壳",
+        "reading": "rong qi wai ke"
+      },
+      {
+        "id": "wanxiang44-022-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rsqiwdke",
+        "target": "容器外壳",
+        "reading": "rong qi wai ke"
+      },
+      {
+        "id": "wanxiang44-023-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "pingshizaijia",
+        "target": "平时在家",
+        "reading": "ping shi zai jia"
+      },
+      {
+        "id": "wanxiang44-023-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "pkuizdjx",
+        "target": "平时在家",
+        "reading": "ping shi zai jia"
+      },
+      {
+        "id": "wanxiang44-024-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuiliji",
+        "target": "推理机",
+        "reading": "tui li ji"
+      },
+      {
+        "id": "wanxiang44-024-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tvliji",
+        "target": "推理机",
+        "reading": "tui li ji"
+      },
+      {
+        "id": "wanxiang44-025-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tiqianbantian",
+        "target": "提前半天",
+        "reading": "ti qian ban tian"
+      },
+      {
+        "id": "wanxiang44-025-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tiqmbjtm",
+        "target": "提前半天",
+        "reading": "ti qian ban tian"
+      },
+      {
+        "id": "wanxiang44-026-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujuyichu",
+        "target": "数据溢出",
+        "reading": "shu ju yi chu"
+      },
+      {
+        "id": "wanxiang44-026-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujuyiiu",
+        "target": "数据溢出",
+        "reading": "shu ju yi chu"
+      },
+      {
+        "id": "wanxiang44-027-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujubianpai",
+        "target": "数据编排",
+        "reading": "shu ju bian pai"
+      },
+      {
+        "id": "wanxiang44-027-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujubmpd",
+        "target": "数据编排",
+        "reading": "shu ju bian pai"
+      },
+      {
+        "id": "wanxiang44-028-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujubiaoming",
+        "target": "数据表名",
+        "reading": "shu ju biao ming"
+      },
+      {
+        "id": "wanxiang44-028-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujubnmk",
+        "target": "数据表名",
+        "reading": "shu ju biao ming"
+      },
+      {
+        "id": "wanxiang44-029-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujujiemi",
+        "target": "数据解密",
+        "reading": "shu ju jie mi"
+      },
+      {
+        "id": "wanxiang44-029-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujujpmi",
+        "target": "数据解密",
+        "reading": "shu ju jie mi"
+      },
+      {
+        "id": "wanxiang44-030-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shiyougongyi",
+        "target": "施釉工艺",
+        "reading": "shi you gong yi"
+      },
+      {
+        "id": "wanxiang44-030-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uiyzgsyi",
+        "target": "施釉工艺",
+        "reading": "shi you gong yi"
+      },
+      {
+        "id": "wanxiang44-031-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "rizhigengxin",
+        "target": "日志更新",
+        "reading": "ri zhi geng xin"
+      },
+      {
+        "id": "wanxiang44-031-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "riviggxb",
+        "target": "日志更新",
+        "reading": "ri zhi geng xin"
+      },
+      {
+        "id": "wanxiang44-032-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "bihuabihua",
+        "target": "比划比划",
+        "reading": "bi hua bi hua"
+      },
+      {
+        "id": "wanxiang44-032-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bihxbihx",
+        "target": "比划比划",
+        "reading": "bi hua bi hua"
+      },
+      {
+        "id": "wanxiang44-033-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenshirongye",
+        "target": "真实溶液",
+        "reading": "zhen shi rong ye"
+      },
+      {
+        "id": "wanxiang44-033-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfuirsye",
+        "target": "真实溶液",
+        "reading": "zhen shi rong ye"
+      },
+      {
+        "id": "wanxiang44-034-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shenshendaodao",
+        "target": "神神叨叨",
+        "reading": "shen shen dao dao"
+      },
+      {
+        "id": "wanxiang44-034-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "ufufdcdc",
+        "target": "神神叨叨",
+        "reading": "shen shen dao dao"
+      },
+      {
+        "id": "wanxiang44-035-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "lixianfasong",
+        "target": "离线发送",
+        "reading": "li xian fa song"
+      },
+      {
+        "id": "wanxiang44-035-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "lixmfass",
+        "target": "离线发送",
+        "reading": "li xian fa song"
+      },
+      {
+        "id": "wanxiang44-036-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "wangluorukou",
+        "target": "网络入口",
+        "reading": "wang luo ru kou"
+      },
+      {
+        "id": "wanxiang44-036-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "whlorukz",
+        "target": "网络入口",
+        "reading": "wang luo ru kou"
+      },
+      {
+        "id": "wanxiang44-037-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "wangluotubiao",
+        "target": "网络图表",
+        "reading": "wang luo tu biao"
+      },
+      {
+        "id": "wanxiang44-037-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "whlotubn",
+        "target": "网络图表",
+        "reading": "wang luo tu biao"
+      },
+      {
+        "id": "wanxiang44-038-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xilixiya",
+        "target": "西利西亚",
+        "reading": "xi li xi ya"
+      },
+      {
+        "id": "wanxiang44-038-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xilixiya",
+        "target": "西利西亚",
+        "reading": "xi li xi ya"
+      },
+      {
+        "id": "wanxiang44-039-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shebeiyilai",
+        "target": "设备依赖",
+        "reading": "she bei yi lai"
+      },
+      {
+        "id": "wanxiang44-039-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uebwyild",
+        "target": "设备依赖",
+        "reading": "she bei yi lai"
+      },
+      {
+        "id": "wanxiang44-040-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenduanfenlei",
+        "target": "诊断分类",
+        "reading": "zhen duan fen lei"
+      },
+      {
+        "id": "wanxiang44-040-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfdrfflw",
+        "target": "诊断分类",
+        "reading": "zhen duan fen lei"
+      },
+      {
+        "id": "wanxiang44-041-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenduanriqi",
+        "target": "诊断日期",
+        "reading": "zhen duan ri qi"
+      },
+      {
+        "id": "wanxiang44-041-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfdrriqi",
+        "target": "诊断日期",
+        "reading": "zhen duan ri qi"
+      },
+      {
+        "id": "wanxiang44-042-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yuyinsouxun",
+        "target": "语音搜寻",
+        "reading": "yu yin sou xun"
+      },
+      {
+        "id": "wanxiang44-042-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yuybszxy",
+        "target": "语音搜寻",
+        "reading": "yu yin sou xun"
+      },
+      {
+        "id": "wanxiang44-043-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "ruanruojiaceng",
+        "target": "软弱夹层",
+        "reading": "ruan ruo jia ceng"
+      },
+      {
+        "id": "wanxiang44-043-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rrrojxcg",
+        "target": "软弱夹层",
+        "reading": "ruan ruo jia ceng"
+      },
+      {
+        "id": "wanxiang44-044-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shurukouling",
+        "target": "输入口令",
+        "reading": "shu ru kou ling"
+      },
+      {
+        "id": "wanxiang44-044-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uurukzlk",
+        "target": "输入口令",
+        "reading": "shu ru kou ling"
+      },
+      {
+        "id": "wanxiang44-045-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shurupingtai",
+        "target": "输入平台",
+        "reading": "shu ru ping tai"
+      },
+      {
+        "id": "wanxiang44-045-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uurupktd",
+        "target": "输入平台",
+        "reading": "shu ru ping tai"
+      },
+      {
+        "id": "wanxiang44-046-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shuruwucha",
+        "target": "输入误差",
+        "reading": "shu ru wu cha"
+      },
+      {
+        "id": "wanxiang44-046-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uuruwuia",
+        "target": "输入误差",
+        "reading": "shu ru wu cha"
+      },
+      {
+        "id": "wanxiang44-047-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "caiyangceshi",
+        "target": "采样测试",
+        "reading": "cai yang ce shi"
+      },
+      {
+        "id": "wanxiang44-047-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "cdyhceui",
+        "target": "采样测试",
+        "reading": "cai yang ce shi"
+      },
+      {
+        "id": "wanxiang44-048-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "chongxinbuji",
+        "target": "重新补给",
+        "reading": "chong xin bu ji"
+      },
+      {
+        "id": "wanxiang44-048-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "isxbbuji",
+        "target": "重新补给",
+        "reading": "chong xin bu ji"
+      },
+      {
+        "id": "wanxiang44-049-full",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "duiliechangdu",
+        "target": "队列长度",
+        "reading": "dui lie chang du"
+      },
+      {
+        "id": "wanxiang44-049-xiaohe",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "dvlpihdu",
+        "target": "队列长度",
+        "reading": "dui lie chang du"
+      }
+    ],
+    "new_prefixes": [
+      {
+        "id": "wanxiang44-001-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yichuwen",
+        "target": "一出问题",
+        "reading": "yi chu wen ti"
+      },
+      {
+        "id": "wanxiang44-001-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yichuwent",
+        "target": "一出问题",
+        "reading": "yi chu wen ti"
+      },
+      {
+        "id": "wanxiang44-001-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yiiuwf",
+        "target": "一出问题",
+        "reading": "yi chu wen ti"
+      },
+      {
+        "id": "wanxiang44-001-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yiiuwft",
+        "target": "一出问题",
+        "reading": "yi chu wen ti"
+      },
+      {
+        "id": "wanxiang44-002-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xiacihui",
+        "target": "下次回家",
+        "reading": "xia ci hui jia"
+      },
+      {
+        "id": "wanxiang44-002-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xiacihuiji",
+        "target": "下次回家",
+        "reading": "xia ci hui jia"
+      },
+      {
+        "id": "wanxiang44-002-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xxcihv",
+        "target": "下次回家",
+        "reading": "xia ci hui jia"
+      },
+      {
+        "id": "wanxiang44-002-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xxcihvj",
+        "target": "下次回家",
+        "reading": "xia ci hui jia"
+      },
+      {
+        "id": "wanxiang44-003-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xiabanhen",
+        "target": "下班很晚",
+        "reading": "xia ban hen wan"
+      },
+      {
+        "id": "wanxiang44-003-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xiabanhenwa",
+        "target": "下班很晚",
+        "reading": "xia ban hen wan"
+      },
+      {
+        "id": "wanxiang44-003-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xxbjhf",
+        "target": "下班很晚",
+        "reading": "xia ban hen wan"
+      },
+      {
+        "id": "wanxiang44-003-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xxbjhfw",
+        "target": "下班很晚",
+        "reading": "xia ban hen wan"
+      },
+      {
+        "id": "wanxiang44-004-full-prefix-6",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "bujibu",
+        "target": "不急不徐",
+        "reading": "bu ji bu xu"
+      },
+      {
+        "id": "wanxiang44-004-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "bujibux",
+        "target": "不急不徐",
+        "reading": "bu ji bu xu"
+      },
+      {
+        "id": "wanxiang44-004-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bujibu",
+        "target": "不急不徐",
+        "reading": "bu ji bu xu"
+      },
+      {
+        "id": "wanxiang44-004-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bujibux",
+        "target": "不急不徐",
+        "reading": "bu ji bu xu"
+      },
+      {
+        "id": "wanxiang44-005-full-prefix-6",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "lehele",
+        "target": "乐呵乐呵",
+        "reading": "le he le he"
+      },
+      {
+        "id": "wanxiang44-005-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "leheleh",
+        "target": "乐呵乐呵",
+        "reading": "le he le he"
+      },
+      {
+        "id": "wanxiang44-005-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "lehele",
+        "target": "乐呵乐呵",
+        "reading": "le he le he"
+      },
+      {
+        "id": "wanxiang44-005-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "leheleh",
+        "target": "乐呵乐呵",
+        "reading": "le he le he"
+      },
+      {
+        "id": "wanxiang44-006-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shijianxu",
+        "target": "事件序列",
+        "reading": "shi jian xu lie"
+      },
+      {
+        "id": "wanxiang44-006-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shijianxuli",
+        "target": "事件序列",
+        "reading": "shi jian xu lie"
+      },
+      {
+        "id": "wanxiang44-006-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uijmxu",
+        "target": "事件序列",
+        "reading": "shi jian xu lie"
+      },
+      {
+        "id": "wanxiang44-006-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uijmxul",
+        "target": "事件序列",
+        "reading": "shi jian xu lie"
+      },
+      {
+        "id": "wanxiang44-007-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "nimangni",
+        "target": "你忙你的",
+        "reading": "ni mang ni de"
+      },
+      {
+        "id": "wanxiang44-007-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "nimangnid",
+        "target": "你忙你的",
+        "reading": "ni mang ni de"
+      },
+      {
+        "id": "wanxiang44-007-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "nimhni",
+        "target": "你忙你的",
+        "reading": "ni mang ni de"
+      },
+      {
+        "id": "wanxiang44-007-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "nimhnid",
+        "target": "你忙你的",
+        "reading": "ni mang ni de"
+      },
+      {
+        "id": "wanxiang44-008-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "houxuanhan",
+        "target": "候选函数",
+        "reading": "hou xuan han shu"
+      },
+      {
+        "id": "wanxiang44-008-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "houxuanhansh",
+        "target": "候选函数",
+        "reading": "hou xuan han shu"
+      },
+      {
+        "id": "wanxiang44-008-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "hzxrhj",
+        "target": "候选函数",
+        "reading": "hou xuan han shu"
+      },
+      {
+        "id": "wanxiang44-008-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "hzxrhju",
+        "target": "候选函数",
+        "reading": "hou xuan han shu"
+      },
+      {
+        "id": "wanxiang44-009-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "biewangle",
+        "target": "别忘了拿",
+        "reading": "bie wang le na"
+      },
+      {
+        "id": "wanxiang44-009-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "biewanglen",
+        "target": "别忘了拿",
+        "reading": "bie wang le na"
+      },
+      {
+        "id": "wanxiang44-009-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bpwhle",
+        "target": "别忘了拿",
+        "reading": "bie wang le na"
+      },
+      {
+        "id": "wanxiang44-009-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bpwhlen",
+        "target": "别忘了拿",
+        "reading": "bie wang le na"
+      },
+      {
+        "id": "wanxiang44-010-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "biewangle",
+        "target": "别忘了看",
+        "reading": "bie wang le kan"
+      },
+      {
+        "id": "wanxiang44-010-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "biewangleka",
+        "target": "别忘了看",
+        "reading": "bie wang le kan"
+      },
+      {
+        "id": "wanxiang44-010-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bpwhle",
+        "target": "别忘了看",
+        "reading": "bie wang le kan"
+      },
+      {
+        "id": "wanxiang44-010-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bpwhlek",
+        "target": "别忘了看",
+        "reading": "bie wang le kan"
+      },
+      {
+        "id": "wanxiang44-011-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "nananpu",
+        "target": "南安普顿",
+        "reading": "nan an pu dun"
+      },
+      {
+        "id": "wanxiang44-011-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "nananpudu",
+        "target": "南安普顿",
+        "reading": "nan an pu dun"
+      },
+      {
+        "id": "wanxiang44-011-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "njanpu",
+        "target": "南安普顿",
+        "reading": "nan an pu dun"
+      },
+      {
+        "id": "wanxiang44-011-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "njanpud",
+        "target": "南安普顿",
+        "reading": "nan an pu dun"
+      },
+      {
+        "id": "wanxiang44-012-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuoxin",
+        "target": "压缩信号",
+        "reading": "ya suo xin hao"
+      },
+      {
+        "id": "wanxiang44-012-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuoxinha",
+        "target": "压缩信号",
+        "reading": "ya suo xin hao"
+      },
+      {
+        "id": "wanxiang44-012-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasoxb",
+        "target": "压缩信号",
+        "reading": "ya suo xin hao"
+      },
+      {
+        "id": "wanxiang44-012-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasoxbh",
+        "target": "压缩信号",
+        "reading": "ya suo xin hao"
+      },
+      {
+        "id": "wanxiang44-013-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuocan",
+        "target": "压缩参数",
+        "reading": "ya suo can shu"
+      },
+      {
+        "id": "wanxiang44-013-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuocansh",
+        "target": "压缩参数",
+        "reading": "ya suo can shu"
+      },
+      {
+        "id": "wanxiang44-013-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasocj",
+        "target": "压缩参数",
+        "reading": "ya suo can shu"
+      },
+      {
+        "id": "wanxiang44-013-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasocju",
+        "target": "压缩参数",
+        "reading": "ya suo can shu"
+      },
+      {
+        "id": "wanxiang44-014-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuocheng",
+        "target": "压缩成形",
+        "reading": "ya suo cheng xing"
+      },
+      {
+        "id": "wanxiang44-014-full-prefix-13",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yasuochengxin",
+        "target": "压缩成形",
+        "reading": "ya suo cheng xing"
+      },
+      {
+        "id": "wanxiang44-014-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasoig",
+        "target": "压缩成形",
+        "reading": "ya suo cheng xing"
+      },
+      {
+        "id": "wanxiang44-014-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yasoigx",
+        "target": "压缩成形",
+        "reading": "ya suo cheng xing"
+      },
+      {
+        "id": "wanxiang44-015-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "jijiwai",
+        "target": "唧唧歪歪",
+        "reading": "ji ji wai wai"
+      },
+      {
+        "id": "wanxiang44-015-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "jijiwaiwa",
+        "target": "唧唧歪歪",
+        "reading": "ji ji wai wai"
+      },
+      {
+        "id": "wanxiang44-015-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "jijiwd",
+        "target": "唧唧歪歪",
+        "reading": "ji ji wai wai"
+      },
+      {
+        "id": "wanxiang44-015-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "jijiwdw",
+        "target": "唧唧歪歪",
+        "reading": "ji ji wai wai"
+      },
+      {
+        "id": "wanxiang44-016-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuxiangwen",
+        "target": "图像文本",
+        "reading": "tu xiang wen ben"
+      },
+      {
+        "id": "wanxiang44-016-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuxiangwenbe",
+        "target": "图像文本",
+        "reading": "tu xiang wen ben"
+      },
+      {
+        "id": "wanxiang44-016-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tuxlwf",
+        "target": "图像文本",
+        "reading": "tu xiang wen ben"
+      },
+      {
+        "id": "wanxiang44-016-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tuxlwfb",
+        "target": "图像文本",
+        "reading": "tu xiang wen ben"
+      },
+      {
+        "id": "wanxiang44-017-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuxiangbiao",
+        "target": "图像标记",
+        "reading": "tu xiang biao ji"
+      },
+      {
+        "id": "wanxiang44-017-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuxiangbiaoj",
+        "target": "图像标记",
+        "reading": "tu xiang biao ji"
+      },
+      {
+        "id": "wanxiang44-017-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tuxlbn",
+        "target": "图像标记",
+        "reading": "tu xiang biao ji"
+      },
+      {
+        "id": "wanxiang44-017-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tuxlbnj",
+        "target": "图像标记",
+        "reading": "tu xiang biao ji"
+      },
+      {
+        "id": "wanxiang44-018-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zaibuyuan",
+        "target": "在不远处",
+        "reading": "zai bu yuan chu"
+      },
+      {
+        "id": "wanxiang44-018-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zaibuyuanch",
+        "target": "在不远处",
+        "reading": "zai bu yuan chu"
+      },
+      {
+        "id": "wanxiang44-018-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "zdbuyr",
+        "target": "在不远处",
+        "reading": "zai bu yuan chu"
+      },
+      {
+        "id": "wanxiang44-018-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "zdbuyri",
+        "target": "在不远处",
+        "reading": "zai bu yuan chu"
+      },
+      {
+        "id": "wanxiang44-019-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "waimaoma",
+        "target": "外贸码头",
+        "reading": "wai mao ma tou"
+      },
+      {
+        "id": "wanxiang44-019-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "waimaomato",
+        "target": "外贸码头",
+        "reading": "wai mao ma tou"
+      },
+      {
+        "id": "wanxiang44-019-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "wdmcma",
+        "target": "外贸码头",
+        "reading": "wai mao ma tou"
+      },
+      {
+        "id": "wanxiang44-019-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "wdmcmat",
+        "target": "外贸码头",
+        "reading": "wai mao ma tou"
+      },
+      {
+        "id": "wanxiang44-020-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "dakaida",
+        "target": "大开大阖",
+        "reading": "da kai da he"
+      },
+      {
+        "id": "wanxiang44-020-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "dakaidah",
+        "target": "大开大阖",
+        "reading": "da kai da he"
+      },
+      {
+        "id": "wanxiang44-020-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "dakdda",
+        "target": "大开大阖",
+        "reading": "da kai da he"
+      },
+      {
+        "id": "wanxiang44-020-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "dakddah",
+        "target": "大开大阖",
+        "reading": "da kai da he"
+      },
+      {
+        "id": "wanxiang44-021-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "haojiuhao",
+        "target": "好就好在",
+        "reading": "hao jiu hao zai"
+      },
+      {
+        "id": "wanxiang44-021-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "haojiuhaoza",
+        "target": "好就好在",
+        "reading": "hao jiu hao zai"
+      },
+      {
+        "id": "wanxiang44-021-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "hcjqhc",
+        "target": "好就好在",
+        "reading": "hao jiu hao zai"
+      },
+      {
+        "id": "wanxiang44-021-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "hcjqhcz",
+        "target": "好就好在",
+        "reading": "hao jiu hao zai"
+      },
+      {
+        "id": "wanxiang44-022-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "rongqiwai",
+        "target": "容器外壳",
+        "reading": "rong qi wai ke"
+      },
+      {
+        "id": "wanxiang44-022-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "rongqiwaik",
+        "target": "容器外壳",
+        "reading": "rong qi wai ke"
+      },
+      {
+        "id": "wanxiang44-022-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rsqiwd",
+        "target": "容器外壳",
+        "reading": "rong qi wai ke"
+      },
+      {
+        "id": "wanxiang44-022-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rsqiwdk",
+        "target": "容器外壳",
+        "reading": "rong qi wai ke"
+      },
+      {
+        "id": "wanxiang44-023-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "pingshizai",
+        "target": "平时在家",
+        "reading": "ping shi zai jia"
+      },
+      {
+        "id": "wanxiang44-023-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "pingshizaiji",
+        "target": "平时在家",
+        "reading": "ping shi zai jia"
+      },
+      {
+        "id": "wanxiang44-023-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "pkuizd",
+        "target": "平时在家",
+        "reading": "ping shi zai jia"
+      },
+      {
+        "id": "wanxiang44-023-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "pkuizdj",
+        "target": "平时在家",
+        "reading": "ping shi zai jia"
+      },
+      {
+        "id": "wanxiang44-024-full-prefix-5",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuili",
+        "target": "推理机",
+        "reading": "tui li ji"
+      },
+      {
+        "id": "wanxiang44-024-full-prefix-6",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tuilij",
+        "target": "推理机",
+        "reading": "tui li ji"
+      },
+      {
+        "id": "wanxiang44-024-xiaohe-prefix-4",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tvli",
+        "target": "推理机",
+        "reading": "tui li ji"
+      },
+      {
+        "id": "wanxiang44-024-xiaohe-prefix-5",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tvlij",
+        "target": "推理机",
+        "reading": "tui li ji"
+      },
+      {
+        "id": "wanxiang44-025-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tiqianban",
+        "target": "提前半天",
+        "reading": "ti qian ban tian"
+      },
+      {
+        "id": "wanxiang44-025-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "tiqianbantia",
+        "target": "提前半天",
+        "reading": "ti qian ban tian"
+      },
+      {
+        "id": "wanxiang44-025-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tiqmbj",
+        "target": "提前半天",
+        "reading": "ti qian ban tian"
+      },
+      {
+        "id": "wanxiang44-025-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "tiqmbjt",
+        "target": "提前半天",
+        "reading": "ti qian ban tian"
+      },
+      {
+        "id": "wanxiang44-026-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujuyi",
+        "target": "数据溢出",
+        "reading": "shu ju yi chu"
+      },
+      {
+        "id": "wanxiang44-026-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujuyich",
+        "target": "数据溢出",
+        "reading": "shu ju yi chu"
+      },
+      {
+        "id": "wanxiang44-026-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujuyi",
+        "target": "数据溢出",
+        "reading": "shu ju yi chu"
+      },
+      {
+        "id": "wanxiang44-026-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujuyii",
+        "target": "数据溢出",
+        "reading": "shu ju yi chu"
+      },
+      {
+        "id": "wanxiang44-027-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujubian",
+        "target": "数据编排",
+        "reading": "shu ju bian pai"
+      },
+      {
+        "id": "wanxiang44-027-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujubianpa",
+        "target": "数据编排",
+        "reading": "shu ju bian pai"
+      },
+      {
+        "id": "wanxiang44-027-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujubm",
+        "target": "数据编排",
+        "reading": "shu ju bian pai"
+      },
+      {
+        "id": "wanxiang44-027-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujubmp",
+        "target": "数据编排",
+        "reading": "shu ju bian pai"
+      },
+      {
+        "id": "wanxiang44-028-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujubiao",
+        "target": "数据表名",
+        "reading": "shu ju biao ming"
+      },
+      {
+        "id": "wanxiang44-028-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujubiaomin",
+        "target": "数据表名",
+        "reading": "shu ju biao ming"
+      },
+      {
+        "id": "wanxiang44-028-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujubn",
+        "target": "数据表名",
+        "reading": "shu ju biao ming"
+      },
+      {
+        "id": "wanxiang44-028-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujubnm",
+        "target": "数据表名",
+        "reading": "shu ju biao ming"
+      },
+      {
+        "id": "wanxiang44-029-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujujie",
+        "target": "数据解密",
+        "reading": "shu ju jie mi"
+      },
+      {
+        "id": "wanxiang44-029-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shujujiem",
+        "target": "数据解密",
+        "reading": "shu ju jie mi"
+      },
+      {
+        "id": "wanxiang44-029-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujujp",
+        "target": "数据解密",
+        "reading": "shu ju jie mi"
+      },
+      {
+        "id": "wanxiang44-029-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uujujpm",
+        "target": "数据解密",
+        "reading": "shu ju jie mi"
+      },
+      {
+        "id": "wanxiang44-030-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shiyougong",
+        "target": "施釉工艺",
+        "reading": "shi you gong yi"
+      },
+      {
+        "id": "wanxiang44-030-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shiyougongy",
+        "target": "施釉工艺",
+        "reading": "shi you gong yi"
+      },
+      {
+        "id": "wanxiang44-030-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uiyzgs",
+        "target": "施釉工艺",
+        "reading": "shi you gong yi"
+      },
+      {
+        "id": "wanxiang44-030-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uiyzgsy",
+        "target": "施釉工艺",
+        "reading": "shi you gong yi"
+      },
+      {
+        "id": "wanxiang44-031-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "rizhigeng",
+        "target": "日志更新",
+        "reading": "ri zhi geng xin"
+      },
+      {
+        "id": "wanxiang44-031-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "rizhigengxi",
+        "target": "日志更新",
+        "reading": "ri zhi geng xin"
+      },
+      {
+        "id": "wanxiang44-031-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rivigg",
+        "target": "日志更新",
+        "reading": "ri zhi geng xin"
+      },
+      {
+        "id": "wanxiang44-031-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "riviggx",
+        "target": "日志更新",
+        "reading": "ri zhi geng xin"
+      },
+      {
+        "id": "wanxiang44-032-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "bihuabi",
+        "target": "比划比划",
+        "reading": "bi hua bi hua"
+      },
+      {
+        "id": "wanxiang44-032-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "bihuabihu",
+        "target": "比划比划",
+        "reading": "bi hua bi hua"
+      },
+      {
+        "id": "wanxiang44-032-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bihxbi",
+        "target": "比划比划",
+        "reading": "bi hua bi hua"
+      },
+      {
+        "id": "wanxiang44-032-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "bihxbih",
+        "target": "比划比划",
+        "reading": "bi hua bi hua"
+      },
+      {
+        "id": "wanxiang44-033-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenshirong",
+        "target": "真实溶液",
+        "reading": "zhen shi rong ye"
+      },
+      {
+        "id": "wanxiang44-033-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenshirongy",
+        "target": "真实溶液",
+        "reading": "zhen shi rong ye"
+      },
+      {
+        "id": "wanxiang44-033-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfuirs",
+        "target": "真实溶液",
+        "reading": "zhen shi rong ye"
+      },
+      {
+        "id": "wanxiang44-033-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfuirsy",
+        "target": "真实溶液",
+        "reading": "zhen shi rong ye"
+      },
+      {
+        "id": "wanxiang44-034-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shenshendao",
+        "target": "神神叨叨",
+        "reading": "shen shen dao dao"
+      },
+      {
+        "id": "wanxiang44-034-full-prefix-13",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shenshendaoda",
+        "target": "神神叨叨",
+        "reading": "shen shen dao dao"
+      },
+      {
+        "id": "wanxiang44-034-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "ufufdc",
+        "target": "神神叨叨",
+        "reading": "shen shen dao dao"
+      },
+      {
+        "id": "wanxiang44-034-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "ufufdcd",
+        "target": "神神叨叨",
+        "reading": "shen shen dao dao"
+      },
+      {
+        "id": "wanxiang44-035-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "lixianfa",
+        "target": "离线发送",
+        "reading": "li xian fa song"
+      },
+      {
+        "id": "wanxiang44-035-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "lixianfason",
+        "target": "离线发送",
+        "reading": "li xian fa song"
+      },
+      {
+        "id": "wanxiang44-035-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "lixmfa",
+        "target": "离线发送",
+        "reading": "li xian fa song"
+      },
+      {
+        "id": "wanxiang44-035-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "lixmfas",
+        "target": "离线发送",
+        "reading": "li xian fa song"
+      },
+      {
+        "id": "wanxiang44-036-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "wangluoru",
+        "target": "网络入口",
+        "reading": "wang luo ru kou"
+      },
+      {
+        "id": "wanxiang44-036-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "wangluoruko",
+        "target": "网络入口",
+        "reading": "wang luo ru kou"
+      },
+      {
+        "id": "wanxiang44-036-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "whloru",
+        "target": "网络入口",
+        "reading": "wang luo ru kou"
+      },
+      {
+        "id": "wanxiang44-036-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "whloruk",
+        "target": "网络入口",
+        "reading": "wang luo ru kou"
+      },
+      {
+        "id": "wanxiang44-037-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "wangluotu",
+        "target": "网络图表",
+        "reading": "wang luo tu biao"
+      },
+      {
+        "id": "wanxiang44-037-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "wangluotubia",
+        "target": "网络图表",
+        "reading": "wang luo tu biao"
+      },
+      {
+        "id": "wanxiang44-037-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "whlotu",
+        "target": "网络图表",
+        "reading": "wang luo tu biao"
+      },
+      {
+        "id": "wanxiang44-037-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "whlotub",
+        "target": "网络图表",
+        "reading": "wang luo tu biao"
+      },
+      {
+        "id": "wanxiang44-038-full-prefix-6",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xilixi",
+        "target": "西利西亚",
+        "reading": "xi li xi ya"
+      },
+      {
+        "id": "wanxiang44-038-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "xilixiy",
+        "target": "西利西亚",
+        "reading": "xi li xi ya"
+      },
+      {
+        "id": "wanxiang44-038-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xilixi",
+        "target": "西利西亚",
+        "reading": "xi li xi ya"
+      },
+      {
+        "id": "wanxiang44-038-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "xilixiy",
+        "target": "西利西亚",
+        "reading": "xi li xi ya"
+      },
+      {
+        "id": "wanxiang44-039-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shebeiyi",
+        "target": "设备依赖",
+        "reading": "she bei yi lai"
+      },
+      {
+        "id": "wanxiang44-039-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shebeiyila",
+        "target": "设备依赖",
+        "reading": "she bei yi lai"
+      },
+      {
+        "id": "wanxiang44-039-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uebwyi",
+        "target": "设备依赖",
+        "reading": "she bei yi lai"
+      },
+      {
+        "id": "wanxiang44-039-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uebwyil",
+        "target": "设备依赖",
+        "reading": "she bei yi lai"
+      },
+      {
+        "id": "wanxiang44-040-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenduanfen",
+        "target": "诊断分类",
+        "reading": "zhen duan fen lei"
+      },
+      {
+        "id": "wanxiang44-040-full-prefix-13",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenduanfenle",
+        "target": "诊断分类",
+        "reading": "zhen duan fen lei"
+      },
+      {
+        "id": "wanxiang44-040-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfdrff",
+        "target": "诊断分类",
+        "reading": "zhen duan fen lei"
+      },
+      {
+        "id": "wanxiang44-040-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfdrffl",
+        "target": "诊断分类",
+        "reading": "zhen duan fen lei"
+      },
+      {
+        "id": "wanxiang44-041-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenduanri",
+        "target": "诊断日期",
+        "reading": "zhen duan ri qi"
+      },
+      {
+        "id": "wanxiang44-041-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "zhenduanriq",
+        "target": "诊断日期",
+        "reading": "zhen duan ri qi"
+      },
+      {
+        "id": "wanxiang44-041-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfdrri",
+        "target": "诊断日期",
+        "reading": "zhen duan ri qi"
+      },
+      {
+        "id": "wanxiang44-041-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "vfdrriq",
+        "target": "诊断日期",
+        "reading": "zhen duan ri qi"
+      },
+      {
+        "id": "wanxiang44-042-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yuyinsou",
+        "target": "语音搜寻",
+        "reading": "yu yin sou xun"
+      },
+      {
+        "id": "wanxiang44-042-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "yuyinsouxu",
+        "target": "语音搜寻",
+        "reading": "yu yin sou xun"
+      },
+      {
+        "id": "wanxiang44-042-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yuybsz",
+        "target": "语音搜寻",
+        "reading": "yu yin sou xun"
+      },
+      {
+        "id": "wanxiang44-042-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "yuybszx",
+        "target": "语音搜寻",
+        "reading": "yu yin sou xun"
+      },
+      {
+        "id": "wanxiang44-043-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "ruanruojia",
+        "target": "软弱夹层",
+        "reading": "ruan ruo jia ceng"
+      },
+      {
+        "id": "wanxiang44-043-full-prefix-13",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "ruanruojiacen",
+        "target": "软弱夹层",
+        "reading": "ruan ruo jia ceng"
+      },
+      {
+        "id": "wanxiang44-043-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rrrojx",
+        "target": "软弱夹层",
+        "reading": "ruan ruo jia ceng"
+      },
+      {
+        "id": "wanxiang44-043-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "rrrojxc",
+        "target": "软弱夹层",
+        "reading": "ruan ruo jia ceng"
+      },
+      {
+        "id": "wanxiang44-044-full-prefix-8",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shurukou",
+        "target": "输入口令",
+        "reading": "shu ru kou ling"
+      },
+      {
+        "id": "wanxiang44-044-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shurukoulin",
+        "target": "输入口令",
+        "reading": "shu ru kou ling"
+      },
+      {
+        "id": "wanxiang44-044-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uurukz",
+        "target": "输入口令",
+        "reading": "shu ru kou ling"
+      },
+      {
+        "id": "wanxiang44-044-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uurukzl",
+        "target": "输入口令",
+        "reading": "shu ru kou ling"
+      },
+      {
+        "id": "wanxiang44-045-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shuruping",
+        "target": "输入平台",
+        "reading": "shu ru ping tai"
+      },
+      {
+        "id": "wanxiang44-045-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shurupingta",
+        "target": "输入平台",
+        "reading": "shu ru ping tai"
+      },
+      {
+        "id": "wanxiang44-045-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uurupk",
+        "target": "输入平台",
+        "reading": "shu ru ping tai"
+      },
+      {
+        "id": "wanxiang44-045-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uurupkt",
+        "target": "输入平台",
+        "reading": "shu ru ping tai"
+      },
+      {
+        "id": "wanxiang44-046-full-prefix-7",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shuruwu",
+        "target": "输入误差",
+        "reading": "shu ru wu cha"
+      },
+      {
+        "id": "wanxiang44-046-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "shuruwuch",
+        "target": "输入误差",
+        "reading": "shu ru wu cha"
+      },
+      {
+        "id": "wanxiang44-046-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uuruwu",
+        "target": "输入误差",
+        "reading": "shu ru wu cha"
+      },
+      {
+        "id": "wanxiang44-046-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "uuruwui",
+        "target": "输入误差",
+        "reading": "shu ru wu cha"
+      },
+      {
+        "id": "wanxiang44-047-full-prefix-9",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "caiyangce",
+        "target": "采样测试",
+        "reading": "cai yang ce shi"
+      },
+      {
+        "id": "wanxiang44-047-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "caiyangcesh",
+        "target": "采样测试",
+        "reading": "cai yang ce shi"
+      },
+      {
+        "id": "wanxiang44-047-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "cdyhce",
+        "target": "采样测试",
+        "reading": "cai yang ce shi"
+      },
+      {
+        "id": "wanxiang44-047-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "cdyhceu",
+        "target": "采样测试",
+        "reading": "cai yang ce shi"
+      },
+      {
+        "id": "wanxiang44-048-full-prefix-10",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "chongxinbu",
+        "target": "重新补给",
+        "reading": "chong xin bu ji"
+      },
+      {
+        "id": "wanxiang44-048-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "chongxinbuj",
+        "target": "重新补给",
+        "reading": "chong xin bu ji"
+      },
+      {
+        "id": "wanxiang44-048-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "isxbbu",
+        "target": "重新补给",
+        "reading": "chong xin bu ji"
+      },
+      {
+        "id": "wanxiang44-048-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "isxbbuj",
+        "target": "重新补给",
+        "reading": "chong xin bu ji"
+      },
+      {
+        "id": "wanxiang44-049-full-prefix-11",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "duiliechang",
+        "target": "队列长度",
+        "reading": "dui lie chang du"
+      },
+      {
+        "id": "wanxiang44-049-full-prefix-12",
+        "family": "vocabulary",
+        "scheme": "full",
+        "keys": "duiliechangd",
+        "target": "队列长度",
+        "reading": "dui lie chang du"
+      },
+      {
+        "id": "wanxiang44-049-xiaohe-prefix-6",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "dvlpih",
+        "target": "队列长度",
+        "reading": "dui lie chang du"
+      },
+      {
+        "id": "wanxiang44-049-xiaohe-prefix-7",
+        "family": "vocabulary",
+        "scheme": "xiaohe",
+        "keys": "dvlpihd",
+        "target": "队列长度",
+        "reading": "dui lie chang du"
+      }
+    ]
+  },
+  "sha256": {
+    "new_words": "c4a3a804417308b93960bda91632bc77f0bd2ab6b4e6f00312dd0ccead45f109",
+    "new_prefixes": "ae2a7262c9ffb3b2fd35c4c69500747241624a20fe9ace1e758e0c89f1f79a58"
+  }
+}
