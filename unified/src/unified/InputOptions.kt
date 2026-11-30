@@ -50,6 +50,18 @@ internal object InputOptions {
     fun setExplain(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("explain_candidates", enabled).apply()
     }
+    fun englishCorrection(context: Context) = prefs(context).getBoolean("english_correction", true)
+    fun setEnglishCorrection(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean("english_correction", enabled).apply()
+    }
+    fun englishCompletion(context: Context) = prefs(context).getBoolean("english_completion", true)
+    fun setEnglishCompletion(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean("english_completion", enabled).apply()
+    }
+    fun englishContinuation(context: Context) = prefs(context).getBoolean("english_continuation", true)
+    fun setEnglishContinuation(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean("english_continuation", enabled).apply()
+    }
     fun englishPunctuation(context: Context) = prefs(context).getBoolean("english_punctuation", false)
     fun setEnglishPunctuation(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("english_punctuation", enabled).apply()
@@ -91,6 +103,9 @@ internal object InputOptions {
         remove("floating")
         remove("explain_candidates")
         remove("english_punctuation")
+        remove("english_correction")
+        remove("english_completion")
+        remove("english_continuation")
     }
 
     fun savedFiles(): Map<File, String?> {

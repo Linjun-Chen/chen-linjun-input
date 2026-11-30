@@ -20,14 +20,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.31
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.32
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.31'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.32'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -36,6 +36,8 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 
 默认构建包括雾凇拼音、小鹤双拼、独立英文，以及已经生成并校验的公共扩展词库。自定义构建可通过 `prepare.py --profile` 指定另行持有的已校验底包，使用底包提供的扩展词。个人词频和账号配置由各设备保存。 [扩词规则、来源及复现说明](dictionaries/SOURCES.md)
 
+英文补全、拼写纠错和下一词表已生成，正常构建直接使用。补全表把仍匹配输入前缀的常见变形合并到词库已有的词根，给首屏留出更多选择。复现时准备 `unified/keyboard/english_model.json` 指定哈希的 Tatoeba 英文 CC0 快照，以及下载缓存中的 `rime-ice.zip`。在源码根目录运行 `python unified/build_english_model.py --corpus PATH_TO_CORPUS --rime-ice PATH_TO_RIME_ICE --output build/english-rebuilt`。输出的三份 TSV 用清单里的 SHA-256 核对。Tatoeba 会更新下载文件，复现旧版需要保留对应快照。 [Tatoeba 下载和授权](https://tatoeba.org/en/downloads)
+
 发布前核对实际 APK 的 `enhancements-v1.json` 和四份 ZIP 的成员大小与 SHA-256。将签名后的 APK、ZIP、`version.json` 和 `SHA256SUMS.txt` 放在同一版本的 Release。版本清单用 `versionName`、`versionCode` 和 `sha256` 记录 APK 清单版本与文件散列。
 
 ## 验证改动
@@ -43,6 +45,8 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 在已有随身输入的手机上回归时，构建命令加 `-PisolatedPreview=true`，以独立的包名安装测试版。给该版本单独准备 USB 交换文件夹和合成快照。检查首次授权、再次打开应用后的一键交换、更换成缺文件的目录时的提示，再核对中英文两份输出。
 
 通过 USB 调试安装时，用 `adb -s SERIAL install -r "APK_PATH"` 指定设备和 APK。有些 HyperOS 版本会弹出带倒计时的确认框。如果返回 `INSTALL_FAILED_USER_RESTRICTED`，把已核对签名的 APK 传到手机「下载」，从系统「文件」打开并确认安装。编写自动化时应点名称对应的可点击文件卡片或按钮。安装界面需显示预期的应用名和版本，安装后回读包名、版本和 APK 校验值。
+
+离线安装时，如果 HyperOS 因无法连接验证服务而只显示返回选项，可在已核对来源、签名和版本的安装页打开「更多」，选「单次安装授权」。授权仅用于当前安装。
 
 USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` 核对手机上的副本。若与电脑端的 SHA-256 不一致，可用 `adb -s SERIAL push -Z LOCAL_PATH DEVICE_PATH` 关闭传输压缩重试，再核对校验值。
 

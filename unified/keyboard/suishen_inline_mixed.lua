@@ -15,9 +15,26 @@ local acronyms = {
 local words = {
     "android", "backup", "bash", "bug", "build", "cache", "chrome", "commit",
     "debug", "docker", "drive", "excel", "fastboot", "git", "github", "gitlab",
-    "gradle", "kotlin", "linux", "log", "markdown", "npm", "python", "redis",
+    "gradle", "kotlin", "linux", "log", "markdown", "nginx", "npm", "python", "redis",
     "release", "server", "token", "windows", "word",
 }
+-- Match established multi-word names atomically. A generic Latin split would
+-- also parse common Pinyin sequences as English.
+local phrases = {
+    androidstudio = "Android Studio",
+    githubactions = "GitHub Actions",
+    githubissue = "GitHub Issue",
+    googledrive = "Google Drive",
+    pullrequest = "pull request",
+    vscode = "VS Code",
+}
+local services = { docker = true, redis = true, nginx = true }
+local service_suffixes = { fuwu = true, rongqi = true, shili = true, jincheng = true }
+local platform_names = { docker = "Docker", redis = "Redis" }
+local platform_suffixes = {
+    baogao = true, banben = true, jingxiang = true, peizhi = true, wendang = true,
+}
+local formats = { csv = true, json = true, sql = true, yaml = true }
 local by_initial = {}
 
 local function register(word, casing)
@@ -29,6 +46,7 @@ end
 
 for word, casing in pairs(acronyms) do register(word, casing) end
 for _, word in ipairs(words) do register(word) end
+for code, casing in pairs(phrases) do register(code, casing) end
 for _, group in pairs(by_initial) do
     table.sort(group, function(a, b)
         return #a.code > #b.code or (#a.code == #b.code and a.code < b.code)
@@ -54,7 +72,8 @@ local function find_terms(raw)
                         and raw:sub(first - 1, first - 1) == "'" and raw:sub(last + 1, last + 1) == "'"
                     if #typed >= 3 or typed == term.casing or delimited then
                         terms[#terms + 1] = {
-                            first = first, last = last, text = term.casing or typed, delimited = delimited,
+                            first = first, last = last, code = term.code,
+                            text = term.casing or typed, delimited = delimited,
                         }
                     end
                 end
@@ -85,8 +104,12 @@ local function build_candidate(raw, translator)
     local terms = find_terms(raw)
     if #terms == 0 or #terms > 12 then return end
     local readings = {}
+    local function slice(first, last)
+        return raw:sub(first, last):gsub("^'+", ""):gsub("'+$", "")
+    end
+
     local function span(first, last)
-        local code = raw:sub(first, last):gsub("^'+", ""):gsub("'+$", "")
+        local code = slice(first, last)
         if code == "" then return "" end
         if readings[code] == nil then
             readings[code] = not code:find("[A-Z]") and read_chinese(translator, code) or false
@@ -94,31 +117,60 @@ local function build_candidate(raw, translator)
         return readings[code] or nil
     end
 
-    local function match(first, index, remaining, has_chinese)
+    local function with_context(first, before, following)
+        local code = slice(first, following.first - 1)
+        if code == "zhongqi" and services[following.code] and
+            service_suffixes[slice(following.last + 1, #raw)] then
+            return "重启"
+        end
+        if code == "zhuancheng" and before and before.code ~= following.code and
+            formats[before.code] and formats[following.code] then
+            return "转成"
+        end
+    end
+
+    local function join(left, term, right)
+        return (left ~= "" and left .. " " or "") .. term .. (right ~= "" and " " .. right or "")
+    end
+
+    local function term_text(term)
+        -- Keep command spellings in explicitly delimited spans and ordinary prose.
+        local after = slice(term.last + 1, #raw)
+        if term.text == term.code and not term.delimited and
+            (service_suffixes[after] or platform_suffixes[after]) then
+            return platform_names[term.code] or term.text
+        end
+        return term.text
+    end
+
+    local function match(first, index, remaining, has_chinese, previous)
         for i = index, #terms do
             local term = terms[i]
             if term.first >= first then
                 local left = span(first, term.first - 1)
                 if left then
                     local chinese = has_chinese or left ~= ""
-                    local right, right_delimited
+                    local right, right_delimited, literal_right
                     if remaining > 1 then
-                        right, right_delimited = match(term.last + 1, i + 1, remaining - 1, chinese)
+                        right, right_delimited, literal_right =
+                            match(term.last + 1, i + 1, remaining - 1, chinese, term)
                     end
                     if not right then
                         right = span(term.last + 1, #raw)
                         if right == "" and not chinese then right = nil end
                     end
                     if right then
-                        return (left ~= "" and left .. " " or "") .. term.text ..
-                            (right ~= "" and " " .. right or ""), term.delimited or right_delimited
+                        local revised = with_context(first, previous, term) or left
+                        local text = term_text(term)
+                        return join(revised, text, right), term.delimited or right_delimited,
+                            join(left, text, literal_right or right)
                     end
                 end
             end
         end
     end
 
-    local text, delimited = match(1, 1, 3, false)
+    local text, delimited, literal = match(1, 1, 3, false)
     if text then
         -- A fully spelled Chinese reading has priority over an ambiguous
         -- lowercase match, for example a-pi inside a longer Chinese sentence.
@@ -130,7 +182,7 @@ local function build_candidate(raw, translator)
             if not prefix or utf8.len(prefix) < 2 or utf8.len(suffix) < 2 or
                 prefix:match("[a-zA-Z]") or suffix:match("[a-zA-Z]") then return end
         end
-        return text, chinese_first
+        return text, chinese_first, literal ~= text and literal or nil
     end
 end
 
@@ -138,17 +190,27 @@ function M.func(input, env)
     local ctx = env.engine.context
     local raw = ctx.input
     local segment = ctx.composition:back()
-    local candidate, preserve_first
+    local candidate, literal, preserve_first
     if env.translator and segment and segment.start == 0 and segment._end == #raw
         and segment:has_tag("abc") and ctx.caret_pos == #raw
         and #raw >= 5 and #raw <= 64 and raw:match("^[A-Za-z][A-Za-z']+$") then
-        local text, chinese_first = build_candidate(raw, env.translator)
+        local text, chinese_first, literal_text = build_candidate(raw, env.translator)
         if text then
             preserve_first = chinese_first
             candidate = Candidate("suishen_inline_mixed", 0, #raw, text, "")
             candidate.preedit = raw
+            if literal_text then
+                literal = Candidate("suishen_inline_mixed", 0, #raw, literal_text, "")
+                literal.preedit = raw
+            end
         end
     end
+    local function publish_mixed()
+        yield(candidate)
+        if literal then yield(literal) end
+        candidate = nil
+    end
+
     local first = true
     for cand in input:iter() do
         if first and candidate then
@@ -157,18 +219,16 @@ function M.func(input, env)
                 preserve_first or kind == "table" or kind == "user_table" or
                 kind == "user_phrase" or kind == "user_entry")
             if not keep then
-                yield(candidate)
-                candidate = nil
+                publish_mixed()
             end
         end
         yield(cand)
         if first and candidate then
-            yield(candidate)
-            candidate = nil
+            publish_mixed()
         end
         first = false
     end
-    if candidate then yield(candidate) end
+    if candidate then publish_mixed() end
 end
 
 return M

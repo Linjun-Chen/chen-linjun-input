@@ -121,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10031"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.31"'),
+        ("versionCode = 20261101", "versionCode = 10032"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.32"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -568,8 +568,12 @@ def apply_overlay(source, output):
 
             private fun toggleUnifiedLanguage() {
                 service.postRimeJob {
-                    if (selectedSchemaId() != "rime_ice") {
-                        if (selectSchema("rime_ice")) setRuntimeOption("ascii_mode", false)
+                    if (selectedSchemaId() in setOf("melt_eng", "wanxiang_english")) {
+                        val preferred = com.osfans.trime.unified.InputOptions.chineseSchema(service)
+                        val schemata = selectedSchemata()
+                        val target = schemata.firstOrNull { it.id == preferred }
+                            ?: schemata.firstOrNull { it.id == "rime_ice" }
+                        if (target != null && selectSchema(target.id)) setRuntimeOption("ascii_mode", false)
                     } else {
                         val ascii = getRuntimeOption("ascii_mode")
                         if (!ascii) {
@@ -619,12 +623,17 @@ def apply_overlay(source, output):
     apply_candidate_pages(source, output)
     apply_candidate_origin(source, output)
     apply_floating_keyboard(source, output)
+    apply_english_predictions(output)
 
     app = output / "app/src/main"
     unified = output / KOTLIN / "unified"
     shutil.copytree(HERE / "src/unified", unified, dirs_exist_ok=True)
     shutil.copytree(HERE / "res", app / "res", dirs_exist_ok=True)
     (app / "assets").mkdir(exist_ok=True)
+    english_manifest = json.loads((HERE / "keyboard/english_model.json").read_text(encoding="utf-8"))
+    for filename in ("english_next.tsv", "english_spelling.tsv", "english_prefix.tsv"):
+        verify(HERE / "keyboard" / filename, english_manifest["assets"][filename])
+    shutil.copy2(HERE / "keyboard/english_next.tsv", app / "assets/english_next.tsv")
     for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "ime-holdout-v2.tsv",
                    "ime-inline-mixed.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
@@ -643,6 +652,127 @@ def apply_overlay(source, output):
     ui = app / "java/local/rime/ui"
     ui.mkdir(parents=True, exist_ok=True)
     shutil.copy2(BRIDGE / "ui/UiStyle.java", ui)
+
+
+def apply_english_predictions(output):
+    def extend(file, replacements):
+        relative = KOTLIN + file
+        path = output / relative
+        save(path, replace_pinned(path.read_text(encoding="utf-8"), relative, replacements))
+
+    extend("core/Rime.kt", [
+        ("        lastAsciiTipsText = asciiTipsText(getRimeStatus())\n        if (trace != null && value == 0x20)",
+         "        val before = getRimeStatus()\n"
+         "        lastAsciiTipsText = asciiTipsText(before)\n"
+         "        val englishSpace = value == 0x20 && modifiers == 0 && before.isComposing &&\n"
+         "            before.schemaId == \"melt_eng\" && !before.isAsciiMode\n"
+         "        if (trace != null && value == 0x20)"),
+        ("emitResponse(trace = trace, pageDelta = pageDelta)",
+         "emitResponse(trace = trace, pageDelta = pageDelta, englishSpace = handled && englishSpace)"),
+        ("private fun emitResponse(commit: CommitProto? = null, trace: ImeDiagnostics.Action? = null, pageDelta: Int = 0)",
+         "private fun emitResponse(commit: CommitProto? = null, trace: ImeDiagnostics.Action? = null,\n"
+         "        pageDelta: Int = 0, englishSpace: Boolean = false)"),
+        ("        val result = commit ?: response.commit",
+         "        val selected = commit ?: response.commit\n"
+         "        val text = selected.text\n"
+         "        val result = if (englishSpace && !response.status.isComposing &&\n"
+         "            text != null && text.lastOrNull()?.isLetterOrDigit() == true) CommitProto(text + \" \") else selected"),
+    ])
+    extend("ime/core/TrimeInputMethodService.kt", [
+        ("        ImeDiagnostics.focus(attribute)\n",
+         "        ImeDiagnostics.focus(attribute)\n"
+         "        val englishSuggestions = com.osfans.trime.unified.EnglishContinuation.allowedEditor(attribute)\n"
+         "        val correction = englishSuggestions && com.osfans.trime.unified.InputOptions.englishCorrection(this)\n"
+         "        val completion = englishSuggestions && com.osfans.trime.unified.InputOptions.englishCompletion(this)\n"),
+        ("            setRuntimeOption(\"_suishen_hide_origin\",",
+         "            setRuntimeOption(\"_suishen_disable_english_correction\", !correction)\n"
+         "            setRuntimeOption(\"_suishen_disable_english_completion\", !completion)\n"
+         "            setRuntimeOption(\"_suishen_hide_origin\","),
+        ("    private fun watchDiagnosticFrame() {",
+         "    internal val englishSpaceLabel: Boolean\n"
+         "        get() = rime.run { statusCached.isAsciiMode || statusCached.schemaId == \"melt_eng\" }\n\n"
+         "    private fun watchDiagnosticFrame() {"),
+    ])
+    extend("ime/keyboard/KeyView.kt", [
+        ("        val label = key.getLabel().let {",
+         "        val label = if (isSpace && service.englishSpaceLabel) \"English\" else key.getLabel().let {"),
+    ])
+    extend("ime/bar/ui/AlwaysUi.kt", [
+        ("        Dictation,\n", "        Dictation,\n        EnglishContinuation,\n"),
+        ("    private val dictation = FrameLayout(ctx)",
+         "    private val continuations = FrameLayout(ctx)\n"
+         "    fun setContinuations(view: View) {\n"
+         "        continuations.addView(view, continuations.lParams(view.matchParent, view.matchParent))\n"
+         "    }\n\n"
+         "    private val dictation = FrameLayout(ctx)"),
+        ("            add(dictation, lParams(matchParent, matchParent))",
+         "            add(dictation, lParams(matchParent, matchParent))\n"
+         "            add(continuations, lParams(matchParent, matchParent))"),
+    ])
+    extend("ime/core/InputView.kt", [
+        ("            is RimeMessage.BulkCandidatesMessage -> {",
+         "            is RimeMessage.StatusMessage -> broadcaster.onInputStatusUpdate(it.data)\n\n"
+         "            is RimeMessage.BulkCandidatesMessage -> {"),
+    ])
+    extend("ime/bar/InputBarDelegate.kt", [
+        ("import com.osfans.trime.core.RimeMessage\n",
+         "import com.osfans.trime.core.RimeMessage\nimport com.osfans.trime.core.SchemaItem\n"
+         "import com.osfans.trime.core.StatusProto\nimport com.osfans.trime.unified.EnglishContinuation\n"
+         "import com.osfans.trime.unified.InputOptions\n"),
+        ("    private fun evalAlwaysUiState() {",
+         '''    private val english by lazy {
+        EnglishContinuation(context, service, scope, ::englishSuggestionsAllowed,
+            { barStateMachine.currentState == QuickBarStateMachine.State.Always &&
+                alwaysUi.currentState == AlwaysUi.State.EnglishContinuation },
+            ::evalAlwaysUiState)
+    }
+
+    private fun englishSuggestionsAllowed(): Boolean {
+        val status = rime.run { statusCached }
+        return status.schemaId == "melt_eng" && !status.isAsciiMode && !status.isComposing &&
+            service.isInputViewShown && InputOptions.englishContinuation(context) &&
+            EnglishContinuation.allowedContext(service.currentInputEditorInfo)
+    }
+
+    private var selectionStart = -1
+    private var selectionEnd = -1
+    private var composing = false
+
+    override fun onSelectionUpdate(start: Int, end: Int) {
+        selectionStart = start
+        selectionEnd = end
+        english.update(start, end)
+    }
+
+    override fun onInputStatusUpdate(value: StatusProto) {
+        val finishedWord = composing && !value.isComposing
+        composing = value.isComposing
+        if (value.isComposing || value.isAsciiMode) {
+            english.clear()
+        } else if (finishedWord) {
+            english.update(selectionStart, selectionEnd)
+        }
+    }
+
+    private fun resetContinuations() {
+        selectionStart = -1
+        selectionEnd = -1
+        composing = false
+        english.clear()
+    }
+
+    override fun onRimeSchemaUpdated(schema: SchemaItem) = resetContinuations()
+
+    private fun evalAlwaysUiState() {'''),
+        ("                isInlineSuggestionPresent -> AlwaysUi.State.InlineSuggestion",
+         "                isInlineSuggestionPresent -> AlwaysUi.State.InlineSuggestion\n"
+         "                english.visible -> AlwaysUi.State.EnglishContinuation"),
+        ("            hideKeyboardButton.apply {",
+         "            setContinuations(english.view)\n            hideKeyboardButton.apply {"),
+        ("        alwaysUi.refreshColors()\n", "        alwaysUi.refreshColors()\n        english.refreshColors()\n"),
+        ("    override fun onStartInput(info: EditorInfo) {",
+         "    override fun onStartInput(info: EditorInfo) {\n        resetContinuations()"),
+    ])
 
 
 def apply_privacy(source, output):
@@ -1704,7 +1834,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua",
-                     "suishen_inline_mixed.lua"):
+                     "suishen_inline_mixed.lua", "suishen_english_spelling.lua", "english_spelling.tsv",
+                     "english_prefix.tsv"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
 
     chinese_patch = profile / "rime_ice.custom.yaml"
@@ -1767,7 +1898,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
         save(double_patch, double_patch.read_text(encoding="utf-8") + expansion_mixed_patch("flypy"))
     english_patch = profile / f"{english}.custom.yaml"
     existing = english_patch.read_text(encoding="utf-8") if english_patch.is_file() else "patch:\n"
-    save(english_patch, existing.rstrip() + '\n  "engine/filters/+":\n'
+    english_filter = '    - lua_filter@*suishen_english_spelling\n' if english == "melt_eng" else ""
+    save(english_patch, existing.rstrip() + '\n  "engine/filters/+":\n' + english_filter +
          '    - lua_filter@*suishen_candidate_origin\n    - lua_filter@*suishen_privacy\n')
 
 

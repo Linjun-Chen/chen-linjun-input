@@ -1,0 +1,15 @@
+{
+  "assets": {
+    "english_next.tsv": "e64b8bfa1441f4a76fbcd85f1db52ca5dcb13367f1ef7189886b18ca760f1cb1",
+    "english_prefix.tsv": "11a03ca72f65e22032d875cfa752a357149291f9d1598a0ea1ee4146ed666462",
+    "english_spelling.tsv": "40e65202deeab2e479ed26ea9859d8b5b8c708ecdc2889092c8a193706d7c78d"
+  },
+  "completion_prefixes": 13524,
+  "continuation_contexts": 11195,
+  "corpus_sha256": "c2e2edd063a31cbbc8e416a4858225e934bbb0afff485031821e59f230ccf1ca",
+  "distinct_sentences": 41512,
+  "ice_sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
+  "license": "CC0-1.0",
+  "source": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
+  "unambiguous_swaps": 9561
+}

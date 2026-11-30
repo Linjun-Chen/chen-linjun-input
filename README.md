@@ -32,7 +32,7 @@ beta.29 隔离测试版支持用全拼输入整句中英混输。在「试打」
 
 ## 常用设置和升级
 
-- **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。打字语言用键盘上的「中/英」切换。
+- **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。点「中/英」切换直输，或从键盘的「工具 → 输入模式」开启英文联想。
 - **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
 - **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
 - **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-arm64.apk`，Linux 用 `sha256sum suishen-input-arm64.apk`。核对 ZIP 时换成相应文件名。 [SHA-256 清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)

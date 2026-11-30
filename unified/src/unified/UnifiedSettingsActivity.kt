@@ -519,6 +519,15 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         toggle(typing, t("长按候选显示来源", "Hold candidates to show their source"), InputOptions.explain(this)) {
             InputOptions.setExplain(this, it)
         }
+        toggle(typing, t("英文拼写纠错", "English spelling correction"), InputOptions.englishCorrection(this)) {
+            InputOptions.setEnglishCorrection(this, it)
+        }
+        toggle(typing, t("优先补全常用英文词", "Prioritize common English completions"), InputOptions.englishCompletion(this)) {
+            InputOptions.setEnglishCompletion(this, it)
+        }
+        toggle(typing, t("英文下一词联想", "Predict the next English word"), InputOptions.englishContinuation(this)) {
+            InputOptions.setEnglishContinuation(this, it)
+        }
         val editing = section(Group.EDITING)
         settingGrid(editing, editingSettings())
         description(editing, t("键盘顶栏的「编辑」可移动光标、选字和撤销。", "Tap Edit on the keyboard toolbar to move the cursor, select text or undo."))
@@ -1176,6 +1185,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         return typingSettings() + editingSettings() + sizeSettings() + dictionarySettings() + listOf(
             jump(Group.EDITING, "编辑文字", "Edit text", "光标 选字 选中 移动 撤销 重做 undo redo cursor"),
             jump(Group.TYPING, "长按候选显示来源", "Hold candidates to show their source", "词频 解释"),
+            jump(Group.TYPING, "英文拼写纠错", "English spelling correction", "英文 拼写 纠错 typo"),
+            jump(Group.TYPING, "英文单词补全", "Complete English words", "英文 单词 补全 completion"),
+            jump(Group.TYPING, "英文下一词联想", "Predict the next English word", "英文 联想 下一词 next word"),
             jump(Group.SHORT, "长按空格", "Hold the spacebar", "短句 麦克风 语音 short dictation push to talk"),
             jump(Group.RECORDING, "录音时长与停顿", "Recording length and pause", "长听写 连续 时长 结束 microphone continuous"),
             jump(Group.RECOGNITION, "识别语言", "Speech language", "英文 中文 中英混说 language offline model"),
