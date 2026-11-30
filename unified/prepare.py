@@ -121,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10035"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.35"'),
+        ("versionCode = 20261101", "versionCode = 10036"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.36"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1756,11 +1756,13 @@ def install_flypy(ice, profile):
     with ZipFile(ice) as archive:
         for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
             extract(archive, ICE_ROOT + name, profile / name)
+    # Collapse duplicate display text after all candidate transformations, as in full Pinyin.
     save(profile / "double_pinyin_flypy.custom.yaml", '''patch:
   "engine/filters/+":
     - lua_filter@*suishen_sentence_alternatives
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
+    - uniquifier
   grammar:
     language:
       __include: suishen_grammar.custom:/language

@@ -1,0 +1,8248 @@
+{
+  "source": "https://universaldependencies.org/treebanks/zh_gsdsimp/",
+  "authors": "UD Chinese GSDSimp contributors",
+  "license": "CC BY-SA 4.0",
+  "revision": "9cec74a70258bd354327d40a8e9837d942d88f85",
+  "source_git_blobs": {
+    "LICENSE.txt": "9af2e0b2f73cf29fe1f60cb6376b176d9c2ba846",
+    "zh_gsdsimp-ud-dev.conllu": "af8cc878e7934b38ce3c1a266053100e7c47de6f",
+    "zh_gsdsimp-ud-test.conllu": "4e0ba003ca267a21857185c73c2cab755ab6fe4f"
+  },
+  "seed": "suishen-beta36-annotated-self-test-v1",
+  "excluded_manifests_sha256": [
+    "ba3a41760146e40342a4d7e57d06d1ea20161a422d904ab306130ffcb98ddd3a",
+    "b7443ec530d1f91fe994936a8da5739613bdb310abee75e62251d51c03d46e1d",
+    "4860fa9dff9d8729c4faeaf97003718e6c0fc902167d441a2535eb8d8b3d1ff8"
+  ],
+  "scope": "New annotated names and encyclopedic phrases. Source sentences, targets and input keys are disjoint from the previous annotated suite. Candidate scores were not sampled.",
+  "groups": {
+    "proper_name": [
+      {
+        "source_id": "test-s261",
+        "span": [
+          12,
+          12
+        ],
+        "target": "河北",
+        "pinyin_syllables": [
+          "he",
+          "bei"
+        ],
+        "scheme": "full",
+        "keys": "hebei",
+        "id": "b36-proper-name-test-s261",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s213",
+        "span": [
+          7,
+          7
+        ],
+        "target": "日本",
+        "pinyin_syllables": [
+          "ri",
+          "ben"
+        ],
+        "scheme": "full",
+        "keys": "riben",
+        "id": "b36-proper-name-test-s213",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s491",
+        "span": [
+          8,
+          9
+        ],
+        "target": "孙文",
+        "pinyin_syllables": [
+          "sun",
+          "wen"
+        ],
+        "scheme": "full",
+        "keys": "sunwen",
+        "id": "b36-proper-name-test-s491",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s204",
+        "span": [
+          1,
+          1
+        ],
+        "target": "大统华",
+        "pinyin_syllables": [
+          "da",
+          "tong",
+          "hua"
+        ],
+        "scheme": "full",
+        "keys": "datonghua",
+        "id": "b36-proper-name-test-s204",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s72",
+        "span": [
+          21,
+          21
+        ],
+        "target": "海军",
+        "pinyin_syllables": [
+          "hai",
+          "jun"
+        ],
+        "scheme": "full",
+        "keys": "haijun",
+        "id": "b36-proper-name-dev-s72",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s178",
+        "span": [
+          3,
+          3
+        ],
+        "target": "伊斯兰",
+        "pinyin_syllables": [
+          "yi",
+          "si",
+          "lan"
+        ],
+        "scheme": "full",
+        "keys": "yisilan",
+        "id": "b36-proper-name-test-s178",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s200",
+        "span": [
+          19,
+          19
+        ],
+        "target": "大溪",
+        "pinyin_syllables": [
+          "da",
+          "xi"
+        ],
+        "scheme": "full",
+        "keys": "daxi",
+        "id": "b36-proper-name-test-s200",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s96",
+        "span": [
+          24,
+          24
+        ],
+        "target": "印尼",
+        "pinyin_syllables": [
+          "yin",
+          "ni"
+        ],
+        "scheme": "full",
+        "keys": "yinni",
+        "id": "b36-proper-name-test-s96",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s373",
+        "span": [
+          4,
+          4
+        ],
+        "target": "呼延",
+        "pinyin_syllables": [
+          "hu",
+          "yan"
+        ],
+        "scheme": "full",
+        "keys": "huyan",
+        "id": "b36-proper-name-dev-s373",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s118",
+        "span": [
+          4,
+          4
+        ],
+        "target": "太美斯普",
+        "pinyin_syllables": [
+          "tai",
+          "mei",
+          "si",
+          "pu"
+        ],
+        "scheme": "full",
+        "keys": "taimeisipu",
+        "id": "b36-proper-name-test-s118",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s379",
+        "span": [
+          12,
+          12
+        ],
+        "target": "费城",
+        "pinyin_syllables": [
+          "fei",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "feicheng",
+        "id": "b36-proper-name-test-s379",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s3",
+        "span": [
+          21,
+          21
+        ],
+        "target": "台大",
+        "pinyin_syllables": [
+          "tai",
+          "da"
+        ],
+        "scheme": "full",
+        "keys": "taida",
+        "id": "b36-proper-name-test-s3",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s305",
+        "span": [
+          9,
+          9
+        ],
+        "target": "星驰",
+        "pinyin_syllables": [
+          "xing",
+          "chi"
+        ],
+        "scheme": "full",
+        "keys": "xingchi",
+        "id": "b36-proper-name-dev-s305",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s408",
+        "span": [
+          6,
+          6
+        ],
+        "target": "苏美尔",
+        "pinyin_syllables": [
+          "su",
+          "mei",
+          "er"
+        ],
+        "scheme": "full",
+        "keys": "sumeier",
+        "id": "b36-proper-name-test-s408",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s202",
+        "span": [
+          6,
+          6
+        ],
+        "target": "盖梯尔",
+        "pinyin_syllables": [
+          "gai",
+          "ti",
+          "er"
+        ],
+        "scheme": "full",
+        "keys": "gaitier",
+        "id": "b36-proper-name-dev-s202",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s158",
+        "span": [
+          17,
+          17
+        ],
+        "target": "巴伐利亚",
+        "pinyin_syllables": [
+          "ba",
+          "fa",
+          "li",
+          "ya"
+        ],
+        "scheme": "full",
+        "keys": "bafaliya",
+        "id": "b36-proper-name-dev-s158",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s410",
+        "span": [
+          17,
+          17
+        ],
+        "target": "罗斯福",
+        "pinyin_syllables": [
+          "luo",
+          "si",
+          "fu"
+        ],
+        "scheme": "full",
+        "keys": "luosifu",
+        "id": "b36-proper-name-dev-s410",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s293",
+        "span": [
+          3,
+          3
+        ],
+        "target": "普鲁申科",
+        "pinyin_syllables": [
+          "pu",
+          "lu",
+          "shen",
+          "ke"
+        ],
+        "scheme": "full",
+        "keys": "pulushenke",
+        "id": "b36-proper-name-dev-s293",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s290",
+        "span": [
+          7,
+          7
+        ],
+        "target": "小文",
+        "pinyin_syllables": [
+          "xiao",
+          "wen"
+        ],
+        "scheme": "full",
+        "keys": "xiaowen",
+        "id": "b36-proper-name-dev-s290",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s88",
+        "span": [
+          8,
+          8
+        ],
+        "target": "温哥华",
+        "pinyin_syllables": [
+          "wen",
+          "ge",
+          "hua"
+        ],
+        "scheme": "full",
+        "keys": "wengehua",
+        "id": "b36-proper-name-dev-s88",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s486",
+        "span": [
+          22,
+          22
+        ],
+        "target": "罗店",
+        "pinyin_syllables": [
+          "luo",
+          "dian"
+        ],
+        "scheme": "full",
+        "keys": "luodian",
+        "id": "b36-proper-name-dev-s486",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s361",
+        "span": [
+          10,
+          10
+        ],
+        "target": "黑斯廷斯",
+        "pinyin_syllables": [
+          "hei",
+          "si",
+          "ting",
+          "si"
+        ],
+        "scheme": "full",
+        "keys": "heisitingsi",
+        "id": "b36-proper-name-test-s361",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s370",
+        "span": [
+          24,
+          24
+        ],
+        "target": "古巴",
+        "pinyin_syllables": [
+          "gu",
+          "ba"
+        ],
+        "scheme": "full",
+        "keys": "guba",
+        "id": "b36-proper-name-test-s370",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s295",
+        "span": [
+          8,
+          8
+        ],
+        "target": "奇尔沙治",
+        "pinyin_syllables": [
+          "qi",
+          "er",
+          "sha",
+          "zhi"
+        ],
+        "scheme": "full",
+        "keys": "qiershazhi",
+        "id": "b36-proper-name-test-s295",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s278",
+        "span": [
+          3,
+          3
+        ],
+        "target": "澳大利亚",
+        "pinyin_syllables": [
+          "ao",
+          "da",
+          "li",
+          "ya"
+        ],
+        "scheme": "full",
+        "keys": "aodaliya",
+        "id": "b36-proper-name-test-s278",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s297",
+        "span": [
+          5,
+          6
+        ],
+        "target": "公司马",
+        "pinyin_syllables": [
+          "gong",
+          "si",
+          "ma"
+        ],
+        "scheme": "full",
+        "keys": "gongsima",
+        "id": "b36-proper-name-dev-s297",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s185",
+        "span": [
+          14,
+          14
+        ],
+        "target": "广岛",
+        "pinyin_syllables": [
+          "guang",
+          "dao"
+        ],
+        "scheme": "full",
+        "keys": "guangdao",
+        "id": "b36-proper-name-test-s185",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s91",
+        "span": [
+          4,
+          4
+        ],
+        "target": "义峰",
+        "pinyin_syllables": [
+          "yi",
+          "feng"
+        ],
+        "scheme": "full",
+        "keys": "yifeng",
+        "id": "b36-proper-name-dev-s91",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s499",
+        "span": [
+          5,
+          5
+        ],
+        "target": "清华",
+        "pinyin_syllables": [
+          "qing",
+          "hua"
+        ],
+        "scheme": "full",
+        "keys": "qinghua",
+        "id": "b36-proper-name-dev-s499",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s209",
+        "span": [
+          5,
+          5
+        ],
+        "target": "美国",
+        "pinyin_syllables": [
+          "mei",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "meiguo",
+        "id": "b36-proper-name-test-s209",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s148",
+        "span": [
+          7,
+          7
+        ],
+        "target": "登辉",
+        "pinyin_syllables": [
+          "deng",
+          "hui"
+        ],
+        "scheme": "full",
+        "keys": "denghui",
+        "id": "b36-proper-name-test-s148",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s493",
+        "span": [
+          1,
+          1
+        ],
+        "target": "安仁屋",
+        "pinyin_syllables": [
+          "an",
+          "ren",
+          "wu"
+        ],
+        "scheme": "full",
+        "keys": "anrenwu",
+        "id": "b36-proper-name-test-s493",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s153",
+        "span": [
+          8,
+          9
+        ],
+        "target": "美国阿拉斯加",
+        "pinyin_syllables": [
+          "mei",
+          "guo",
+          "a",
+          "la",
+          "si",
+          "jia"
+        ],
+        "scheme": "full",
+        "keys": "meiguoalasijia",
+        "id": "b36-proper-name-dev-s153",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s106",
+        "span": [
+          1,
+          1
+        ],
+        "target": "朝鲜",
+        "pinyin_syllables": [
+          "chao",
+          "xian"
+        ],
+        "scheme": "full",
+        "keys": "chaoxian",
+        "id": "b36-proper-name-dev-s106",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s404",
+        "span": [
+          12,
+          12
+        ],
+        "target": "哈特兰德",
+        "pinyin_syllables": [
+          "ha",
+          "te",
+          "lan",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "hatelande",
+        "id": "b36-proper-name-dev-s404",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s43",
+        "span": [
+          8,
+          8
+        ],
+        "target": "甘地",
+        "pinyin_syllables": [
+          "gan",
+          "di"
+        ],
+        "scheme": "full",
+        "keys": "gandi",
+        "id": "b36-proper-name-test-s43",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s338",
+        "span": [
+          7,
+          7
+        ],
+        "target": "润发",
+        "pinyin_syllables": [
+          "run",
+          "fa"
+        ],
+        "scheme": "full",
+        "keys": "runfa",
+        "id": "b36-proper-name-dev-s338",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s273",
+        "span": [
+          8,
+          9
+        ],
+        "target": "林奇",
+        "pinyin_syllables": [
+          "lin",
+          "qi"
+        ],
+        "scheme": "full",
+        "keys": "linqi",
+        "id": "b36-proper-name-test-s273",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s299",
+        "span": [
+          19,
+          19
+        ],
+        "target": "法国",
+        "pinyin_syllables": [
+          "fa",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "faguo",
+        "id": "b36-proper-name-test-s299",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s338",
+        "span": [
+          2,
+          3
+        ],
+        "target": "康守时",
+        "pinyin_syllables": [
+          "kang",
+          "shou",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "kangshoushi",
+        "id": "b36-proper-name-test-s338",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s134",
+        "span": [
+          8,
+          8
+        ],
+        "target": "落马",
+        "pinyin_syllables": [
+          "luo",
+          "ma"
+        ],
+        "scheme": "full",
+        "keys": "luoma",
+        "id": "b36-proper-name-test-s134",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s187",
+        "span": [
+          16,
+          16
+        ],
+        "target": "凡尔纳",
+        "pinyin_syllables": [
+          "fan",
+          "er",
+          "na"
+        ],
+        "scheme": "full",
+        "keys": "fanerna",
+        "id": "b36-proper-name-test-s187",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s230",
+        "span": [
+          10,
+          10
+        ],
+        "target": "藤子",
+        "pinyin_syllables": [
+          "teng",
+          "zi"
+        ],
+        "scheme": "full",
+        "keys": "tengzi",
+        "id": "b36-proper-name-test-s230",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s157",
+        "span": [
+          16,
+          16
+        ],
+        "target": "五世",
+        "pinyin_syllables": [
+          "wu",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "wushi",
+        "id": "b36-proper-name-dev-s157",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s431",
+        "span": [
+          11,
+          11
+        ],
+        "target": "安哥拉",
+        "pinyin_syllables": [
+          "an",
+          "ge",
+          "la"
+        ],
+        "scheme": "full",
+        "keys": "angela",
+        "id": "b36-proper-name-test-s431",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s315",
+        "span": [
+          3,
+          3
+        ],
+        "target": "德国",
+        "pinyin_syllables": [
+          "de",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "deguo",
+        "id": "b36-proper-name-test-s315",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s444",
+        "span": [
+          5,
+          5
+        ],
+        "target": "德甲",
+        "pinyin_syllables": [
+          "de",
+          "jia"
+        ],
+        "scheme": "full",
+        "keys": "dejia",
+        "id": "b36-proper-name-test-s444",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s150",
+        "span": [
+          1,
+          1
+        ],
+        "target": "苏联",
+        "pinyin_syllables": [
+          "su",
+          "lian"
+        ],
+        "scheme": "full",
+        "keys": "sulian",
+        "id": "b36-proper-name-dev-s150",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s291",
+        "span": [
+          21,
+          21
+        ],
+        "target": "少毅",
+        "pinyin_syllables": [
+          "shao",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "shaoyi",
+        "id": "b36-proper-name-dev-s291",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s244",
+        "span": [
+          9,
+          9
+        ],
+        "target": "大南",
+        "pinyin_syllables": [
+          "da",
+          "nan"
+        ],
+        "scheme": "full",
+        "keys": "danan",
+        "id": "b36-proper-name-dev-s244",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s461",
+        "span": [
+          4,
+          5
+        ],
+        "target": "严光",
+        "pinyin_syllables": [
+          "yan",
+          "guang"
+        ],
+        "scheme": "full",
+        "keys": "yanguang",
+        "id": "b36-proper-name-dev-s461",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s83",
+        "span": [
+          19,
+          19
+        ],
+        "target": "道加瓦",
+        "pinyin_syllables": [
+          "dao",
+          "jia",
+          "wa"
+        ],
+        "scheme": "full",
+        "keys": "daojiawa",
+        "id": "b36-proper-name-test-s83",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s287",
+        "span": [
+          8,
+          9
+        ],
+        "target": "叶企孙",
+        "pinyin_syllables": [
+          "ye",
+          "qi",
+          "sun"
+        ],
+        "scheme": "full",
+        "keys": "yeqisun",
+        "id": "b36-proper-name-dev-s287",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s263",
+        "span": [
+          25,
+          25
+        ],
+        "target": "厦门",
+        "pinyin_syllables": [
+          "xia",
+          "men"
+        ],
+        "scheme": "full",
+        "keys": "xiamen",
+        "id": "b36-proper-name-test-s263",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s314",
+        "span": [
+          5,
+          5
+        ],
+        "target": "奥林匹亚",
+        "pinyin_syllables": [
+          "ao",
+          "lin",
+          "pi",
+          "ya"
+        ],
+        "scheme": "full",
+        "keys": "aolinpiya",
+        "id": "b36-proper-name-test-s314",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s217",
+        "span": [
+          11,
+          11
+        ],
+        "target": "金门",
+        "pinyin_syllables": [
+          "jin",
+          "men"
+        ],
+        "scheme": "full",
+        "keys": "jinmen",
+        "id": "b36-proper-name-dev-s217",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "test-s232",
+        "span": [
+          1,
+          2
+        ],
+        "target": "朝韩",
+        "pinyin_syllables": [
+          "chao",
+          "han"
+        ],
+        "scheme": "full",
+        "keys": "chaohan",
+        "id": "b36-proper-name-test-s232",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s351",
+        "span": [
+          3,
+          3
+        ],
+        "target": "纽西兰",
+        "pinyin_syllables": [
+          "niu",
+          "xi",
+          "lan"
+        ],
+        "scheme": "full",
+        "keys": "niuxilan",
+        "id": "b36-proper-name-dev-s351",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s268",
+        "span": [
+          6,
+          6
+        ],
+        "target": "小龙",
+        "pinyin_syllables": [
+          "xiao",
+          "long"
+        ],
+        "scheme": "full",
+        "keys": "xiaolong",
+        "id": "b36-proper-name-dev-s268",
+        "family": "proper_name"
+      },
+      {
+        "source_id": "dev-s206",
+        "span": [
+          16,
+          16
+        ],
+        "target": "意大利",
+        "pinyin_syllables": [
+          "yi",
+          "da",
+          "li"
+        ],
+        "scheme": "full",
+        "keys": "yidali",
+        "id": "b36-proper-name-dev-s206",
+        "family": "proper_name"
+      }
+    ],
+    "sentence": [
+      {
+        "source_id": "test-s336",
+        "span": [
+          11,
+          17
+        ],
+        "target": "比较注重外表而不重实用",
+        "pinyin_syllables": [
+          "bi",
+          "jiao",
+          "zhu",
+          "zhong",
+          "wai",
+          "biao",
+          "er",
+          "bu",
+          "zhong",
+          "shi",
+          "yong"
+        ],
+        "scheme": "full",
+        "keys": "bijiaozhuzhongwaibiaoerbuzhongshiyong",
+        "id": "b36-sentence-test-s336",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s382",
+        "span": [
+          17,
+          23
+        ],
+        "target": "包括全球多个市场最大的",
+        "pinyin_syllables": [
+          "bao",
+          "kuo",
+          "quan",
+          "qiu",
+          "duo",
+          "ge",
+          "shi",
+          "chang",
+          "zui",
+          "da",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "baokuoquanqiuduogeshichangzuidade",
+        "id": "b36-sentence-dev-s382",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s196",
+        "span": [
+          9,
+          15
+        ],
+        "target": "太阳辐射对对流层的水",
+        "pinyin_syllables": [
+          "tai",
+          "yang",
+          "fu",
+          "she",
+          "dui",
+          "dui",
+          "liu",
+          "ceng",
+          "de",
+          "shui"
+        ],
+        "scheme": "full",
+        "keys": "taiyangfusheduiduiliucengdeshui",
+        "id": "b36-sentence-test-s196",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s414",
+        "span": [
+          9,
+          13
+        ],
+        "target": "成员多样化的喜好",
+        "pinyin_syllables": [
+          "cheng",
+          "yuan",
+          "duo",
+          "yang",
+          "hua",
+          "de",
+          "xi",
+          "hao"
+        ],
+        "scheme": "full",
+        "keys": "chengyuanduoyanghuadexihao",
+        "id": "b36-sentence-dev-s414",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s184",
+        "span": [
+          10,
+          14
+        ],
+        "target": "海军战斗机向大和",
+        "pinyin_syllables": [
+          "hai",
+          "jun",
+          "zhan",
+          "dou",
+          "ji",
+          "xiang",
+          "da",
+          "he"
+        ],
+        "scheme": "full",
+        "keys": "haijunzhandoujixiangdahe",
+        "id": "b36-sentence-test-s184",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s177",
+        "span": [
+          2,
+          5
+        ],
+        "target": "的塔什库尔干塔吉克自治县",
+        "pinyin_syllables": [
+          "de",
+          "ta",
+          "shi",
+          "ku",
+          "er",
+          "gan",
+          "ta",
+          "ji",
+          "ke",
+          "zi",
+          "zhi",
+          "xian"
+        ],
+        "scheme": "full",
+        "keys": "detashikuergantajikezizhixian",
+        "id": "b36-sentence-test-s177",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s335",
+        "span": [
+          28,
+          33
+        ],
+        "target": "自己的靴筒上放这",
+        "pinyin_syllables": [
+          "zi",
+          "ji",
+          "de",
+          "xue",
+          "tong",
+          "shang",
+          "fang",
+          "zhe"
+        ],
+        "scheme": "full",
+        "keys": "zijidexuetongshangfangzhe",
+        "id": "b36-sentence-dev-s335",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s357",
+        "span": [
+          4,
+          10
+        ],
+        "target": "福信在辽阳市看守所拘留",
+        "pinyin_syllables": [
+          "fu",
+          "xin",
+          "zai",
+          "liao",
+          "yang",
+          "shi",
+          "kan",
+          "shou",
+          "suo",
+          "ju",
+          "liu"
+        ],
+        "scheme": "full",
+        "keys": "fuxinzailiaoyangshikanshousuojuliu",
+        "id": "b36-sentence-test-s357",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s417",
+        "span": [
+          13,
+          18
+        ],
+        "target": "和伤风感冒及风沙入眼",
+        "pinyin_syllables": [
+          "he",
+          "shang",
+          "feng",
+          "gan",
+          "mao",
+          "ji",
+          "feng",
+          "sha",
+          "ru",
+          "yan"
+        ],
+        "scheme": "full",
+        "keys": "heshangfengganmaojifengsharuyan",
+        "id": "b36-sentence-dev-s417",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s16",
+        "span": [
+          6,
+          10
+        ],
+        "target": "提到游戏在日本的",
+        "pinyin_syllables": [
+          "ti",
+          "dao",
+          "you",
+          "xi",
+          "zai",
+          "ri",
+          "ben",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "tidaoyouxizairibende",
+        "id": "b36-sentence-dev-s16",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s282",
+        "span": [
+          7,
+          12
+        ],
+        "target": "时代杂志评为桑坦最",
+        "pinyin_syllables": [
+          "shi",
+          "dai",
+          "za",
+          "zhi",
+          "ping",
+          "wei",
+          "sang",
+          "tan",
+          "zui"
+        ],
+        "scheme": "full",
+        "keys": "shidaizazhipingweisangtanzui",
+        "id": "b36-sentence-dev-s282",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s353",
+        "span": [
+          6,
+          11
+        ],
+        "target": "动物命名法委员会经过",
+        "pinyin_syllables": [
+          "dong",
+          "wu",
+          "ming",
+          "ming",
+          "fa",
+          "wei",
+          "yuan",
+          "hui",
+          "jing",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "dongwumingmingfaweiyuanhuijingguo",
+        "id": "b36-sentence-test-s353",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s190",
+        "span": [
+          8,
+          14
+        ],
+        "target": "因此作品中常见到这样",
+        "pinyin_syllables": [
+          "yin",
+          "ci",
+          "zuo",
+          "pin",
+          "zhong",
+          "chang",
+          "jian",
+          "dao",
+          "zhe",
+          "yang"
+        ],
+        "scheme": "full",
+        "keys": "yincizuopinzhongchangjiandaozheyang",
+        "id": "b36-sentence-dev-s190",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s408",
+        "span": [
+          39,
+          46
+        ],
+        "target": "一名刚从二战战场退役的",
+        "pinyin_syllables": [
+          "yi",
+          "ming",
+          "gang",
+          "cong",
+          "er",
+          "zhan",
+          "zhan",
+          "chang",
+          "tui",
+          "yi",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "yiminggangcongerzhanzhanchangtuiyide",
+        "id": "b36-sentence-dev-s408",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s212",
+        "span": [
+          3,
+          7
+        ],
+        "target": "主角或者选择游戏提供",
+        "pinyin_syllables": [
+          "zhu",
+          "jue",
+          "huo",
+          "zhe",
+          "xuan",
+          "ze",
+          "you",
+          "xi",
+          "ti",
+          "gong"
+        ],
+        "scheme": "full",
+        "keys": "zhujuehuozhexuanzeyouxitigong",
+        "id": "b36-sentence-test-s212",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s18",
+        "span": [
+          10,
+          13
+        ],
+        "target": "记忆系统记录进度",
+        "pinyin_syllables": [
+          "ji",
+          "yi",
+          "xi",
+          "tong",
+          "ji",
+          "lu",
+          "jin",
+          "du"
+        ],
+        "scheme": "full",
+        "keys": "jiyixitongjilujindu",
+        "id": "b36-sentence-dev-s18",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s220",
+        "span": [
+          21,
+          26
+        ],
+        "target": "夺得最多次歌曲奖的",
+        "pinyin_syllables": [
+          "duo",
+          "de",
+          "zui",
+          "duo",
+          "ci",
+          "ge",
+          "qu",
+          "jiang",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "duodezuiduocigequjiangde",
+        "id": "b36-sentence-dev-s220",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s500",
+        "span": [
+          9,
+          14
+        ],
+        "target": "有足够的讨论时间与",
+        "pinyin_syllables": [
+          "you",
+          "zu",
+          "gou",
+          "de",
+          "tao",
+          "lun",
+          "shi",
+          "jian",
+          "yu"
+        ],
+        "scheme": "full",
+        "keys": "youzugoudetaolunshijianyu",
+        "id": "b36-sentence-dev-s500",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s315",
+        "span": [
+          2,
+          11
+        ],
+        "target": "种行为本身造成了一种对后现代",
+        "pinyin_syllables": [
+          "zhong",
+          "xing",
+          "wei",
+          "ben",
+          "shen",
+          "zao",
+          "cheng",
+          "le",
+          "yi",
+          "zhong",
+          "dui",
+          "hou",
+          "xian",
+          "dai"
+        ],
+        "scheme": "full",
+        "keys": "zhongxingweibenshenzaochengleyizhongduihouxiandai",
+        "id": "b36-sentence-dev-s315",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s485",
+        "span": [
+          11,
+          17
+        ],
+        "target": "是英国的一座博物馆",
+        "pinyin_syllables": [
+          "shi",
+          "ying",
+          "guo",
+          "de",
+          "yi",
+          "zuo",
+          "bo",
+          "wu",
+          "guan"
+        ],
+        "scheme": "full",
+        "keys": "shiyingguodeyizuobowuguan",
+        "id": "b36-sentence-dev-s485",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s194",
+        "span": [
+          4,
+          8
+        ],
+        "target": "寺建筑为明朝建筑",
+        "pinyin_syllables": [
+          "si",
+          "jian",
+          "zhu",
+          "wei",
+          "ming",
+          "chao",
+          "jian",
+          "zhu"
+        ],
+        "scheme": "full",
+        "keys": "sijianzhuweimingchaojianzhu",
+        "id": "b36-sentence-dev-s194",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s477",
+        "span": [
+          23,
+          30
+        ],
+        "target": "促进电磁学的教育和学术交流",
+        "pinyin_syllables": [
+          "cu",
+          "jin",
+          "dian",
+          "ci",
+          "xue",
+          "de",
+          "jiao",
+          "yu",
+          "he",
+          "xue",
+          "shu",
+          "jiao",
+          "liu"
+        ],
+        "scheme": "full",
+        "keys": "cujindiancixuedejiaoyuhexueshujiaoliu",
+        "id": "b36-sentence-dev-s477",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s197",
+        "span": [
+          6,
+          9
+        ],
+        "target": "地区铁路运量逐年",
+        "pinyin_syllables": [
+          "di",
+          "qu",
+          "tie",
+          "lu",
+          "yun",
+          "liang",
+          "zhu",
+          "nian"
+        ],
+        "scheme": "full",
+        "keys": "diqutieluyunliangzhunian",
+        "id": "b36-sentence-test-s197",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s345",
+        "span": [
+          10,
+          14
+        ],
+        "target": "小酒馆并在加泰隆尼亚",
+        "pinyin_syllables": [
+          "xiao",
+          "jiu",
+          "guan",
+          "bing",
+          "zai",
+          "jia",
+          "tai",
+          "long",
+          "ni",
+          "ya"
+        ],
+        "scheme": "full",
+        "keys": "xiaojiuguanbingzaijiatailongniya",
+        "id": "b36-sentence-test-s345",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s412",
+        "span": [
+          4,
+          10
+        ],
+        "target": "哥伦比亚正在流通使用的货币",
+        "pinyin_syllables": [
+          "ge",
+          "lun",
+          "bi",
+          "ya",
+          "zheng",
+          "zai",
+          "liu",
+          "tong",
+          "shi",
+          "yong",
+          "de",
+          "huo",
+          "bi"
+        ],
+        "scheme": "full",
+        "keys": "gelunbiyazhengzailiutongshiyongdehuobi",
+        "id": "b36-sentence-dev-s412",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s311",
+        "span": [
+          6,
+          11
+        ],
+        "target": "宪法委员会为此事件",
+        "pinyin_syllables": [
+          "xian",
+          "fa",
+          "wei",
+          "yuan",
+          "hui",
+          "wei",
+          "ci",
+          "shi",
+          "jian"
+        ],
+        "scheme": "full",
+        "keys": "xianfaweiyuanhuiweicishijian",
+        "id": "b36-sentence-test-s311",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s475",
+        "span": [
+          17,
+          25
+        ],
+        "target": "是国家属人优越权的重要内容之",
+        "pinyin_syllables": [
+          "shi",
+          "guo",
+          "jia",
+          "shu",
+          "ren",
+          "you",
+          "yue",
+          "quan",
+          "de",
+          "zhong",
+          "yao",
+          "nei",
+          "rong",
+          "zhi"
+        ],
+        "scheme": "full",
+        "keys": "shiguojiashurenyouyuequandezhongyaoneirongzhi",
+        "id": "b36-sentence-dev-s475",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s239",
+        "span": [
+          12,
+          18
+        ],
+        "target": "可再生能源技术正在迅速",
+        "pinyin_syllables": [
+          "ke",
+          "zai",
+          "sheng",
+          "neng",
+          "yuan",
+          "ji",
+          "shu",
+          "zheng",
+          "zai",
+          "xun",
+          "su"
+        ],
+        "scheme": "full",
+        "keys": "kezaishengnengyuanjishuzhengzaixunsu",
+        "id": "b36-sentence-dev-s239",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s317",
+        "span": [
+          13,
+          18
+        ],
+        "target": "度登上太空的日本宇航",
+        "pinyin_syllables": [
+          "du",
+          "deng",
+          "shang",
+          "tai",
+          "kong",
+          "de",
+          "ri",
+          "ben",
+          "yu",
+          "hang"
+        ],
+        "scheme": "full",
+        "keys": "dudengshangtaikongderibenyuhang",
+        "id": "b36-sentence-dev-s317",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s18",
+        "span": [
+          28,
+          35
+        ],
+        "target": "的分散的个体的农业经济和",
+        "pinyin_syllables": [
+          "de",
+          "fen",
+          "san",
+          "de",
+          "ge",
+          "ti",
+          "de",
+          "nong",
+          "ye",
+          "jing",
+          "ji",
+          "he"
+        ],
+        "scheme": "full",
+        "keys": "defensandegetidenongyejingjihe",
+        "id": "b36-sentence-test-s18",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s228",
+        "span": [
+          18,
+          24
+        ],
+        "target": "全国的退休人员的卫生保健",
+        "pinyin_syllables": [
+          "quan",
+          "guo",
+          "de",
+          "tui",
+          "xiu",
+          "ren",
+          "yuan",
+          "de",
+          "wei",
+          "sheng",
+          "bao",
+          "jian"
+        ],
+        "scheme": "full",
+        "keys": "quanguodetuixiurenyuandeweishengbaojian",
+        "id": "b36-sentence-test-s228",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s134",
+        "span": [
+          17,
+          24
+        ],
+        "target": "航空事务处扩组而成的航空",
+        "pinyin_syllables": [
+          "hang",
+          "kong",
+          "shi",
+          "wu",
+          "chu",
+          "kuo",
+          "zu",
+          "er",
+          "cheng",
+          "de",
+          "hang",
+          "kong"
+        ],
+        "scheme": "full",
+        "keys": "hangkongshiwuchukuozuerchengdehangkong",
+        "id": "b36-sentence-dev-s134",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s140",
+        "span": [
+          20,
+          26
+        ],
+        "target": "了位于肯布兰两个高炉",
+        "pinyin_syllables": [
+          "le",
+          "wei",
+          "yu",
+          "ken",
+          "bu",
+          "lan",
+          "liang",
+          "ge",
+          "gao",
+          "lu"
+        ],
+        "scheme": "full",
+        "keys": "leweiyukenbulanlianggegaolu",
+        "id": "b36-sentence-dev-s140",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s64",
+        "span": [
+          11,
+          17
+        ],
+        "target": "方位及其形成原因的问题",
+        "pinyin_syllables": [
+          "fang",
+          "wei",
+          "ji",
+          "qi",
+          "xing",
+          "cheng",
+          "yuan",
+          "yin",
+          "de",
+          "wen",
+          "ti"
+        ],
+        "scheme": "full",
+        "keys": "fangweijiqixingchengyuanyindewenti",
+        "id": "b36-sentence-dev-s64",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s240",
+        "span": [
+          28,
+          33
+        ],
+        "target": "产生世界上大部分电力",
+        "pinyin_syllables": [
+          "chan",
+          "sheng",
+          "shi",
+          "jie",
+          "shang",
+          "da",
+          "bu",
+          "fen",
+          "dian",
+          "li"
+        ],
+        "scheme": "full",
+        "keys": "chanshengshijieshangdabufendianli",
+        "id": "b36-sentence-dev-s240",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s171",
+        "span": [
+          1,
+          7
+        ],
+        "target": "后来印刷的范围扩大到其他",
+        "pinyin_syllables": [
+          "hou",
+          "lai",
+          "yin",
+          "shua",
+          "de",
+          "fan",
+          "wei",
+          "kuo",
+          "da",
+          "dao",
+          "qi",
+          "ta"
+        ],
+        "scheme": "full",
+        "keys": "houlaiyinshuadefanweikuodadaoqita",
+        "id": "b36-sentence-dev-s171",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s144",
+        "span": [
+          3,
+          8
+        ],
+        "target": "的庆典吸引了许多法国",
+        "pinyin_syllables": [
+          "de",
+          "qing",
+          "dian",
+          "xi",
+          "yin",
+          "le",
+          "xu",
+          "duo",
+          "fa",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "deqingdianxiyinlexuduofaguo",
+        "id": "b36-sentence-dev-s144",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s141",
+        "span": [
+          24,
+          32
+        ],
+        "target": "铸造过程中可能会产生多个铸件",
+        "pinyin_syllables": [
+          "zhu",
+          "zao",
+          "guo",
+          "cheng",
+          "zhong",
+          "ke",
+          "neng",
+          "hui",
+          "chan",
+          "sheng",
+          "duo",
+          "ge",
+          "zhu",
+          "jian"
+        ],
+        "scheme": "full",
+        "keys": "zhuzaoguochengzhongkenenghuichanshengduogezhujian",
+        "id": "b36-sentence-test-s141",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s131",
+        "span": [
+          22,
+          26
+        ],
+        "target": "餐旅服务总所等单位",
+        "pinyin_syllables": [
+          "can",
+          "lv",
+          "fu",
+          "wu",
+          "zong",
+          "suo",
+          "deng",
+          "dan",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "canlvfuwuzongsuodengdanwei",
+        "id": "b36-sentence-dev-s131",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s335",
+        "span": [
+          4,
+          7
+        ],
+        "target": "小跟母亲相依为命",
+        "pinyin_syllables": [
+          "xiao",
+          "gen",
+          "mu",
+          "qin",
+          "xiang",
+          "yi",
+          "wei",
+          "ming"
+        ],
+        "scheme": "full",
+        "keys": "xiaogenmuqinxiangyiweiming",
+        "id": "b36-sentence-test-s335",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s375",
+        "span": [
+          92,
+          95
+        ],
+        "target": "大学和普林斯顿大学",
+        "pinyin_syllables": [
+          "da",
+          "xue",
+          "he",
+          "pu",
+          "lin",
+          "si",
+          "dun",
+          "da",
+          "xue"
+        ],
+        "scheme": "full",
+        "keys": "daxuehepulinsidundaxue",
+        "id": "b36-sentence-test-s375",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s55",
+        "span": [
+          2,
+          6
+        ],
+        "target": "于校园北区的重要",
+        "pinyin_syllables": [
+          "yu",
+          "xiao",
+          "yuan",
+          "bei",
+          "qu",
+          "de",
+          "zhong",
+          "yao"
+        ],
+        "scheme": "full",
+        "keys": "yuxiaoyuanbeiqudezhongyao",
+        "id": "b36-sentence-dev-s55",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s41",
+        "span": [
+          8,
+          12
+        ],
+        "target": "保障印度人民自由的",
+        "pinyin_syllables": [
+          "bao",
+          "zhang",
+          "yin",
+          "du",
+          "ren",
+          "min",
+          "zi",
+          "you",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "baozhangyindurenminziyoude",
+        "id": "b36-sentence-test-s41",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s11",
+        "span": [
+          7,
+          11
+        ],
+        "target": "罗马帝国皇帝查理四世",
+        "pinyin_syllables": [
+          "luo",
+          "ma",
+          "di",
+          "guo",
+          "huang",
+          "di",
+          "cha",
+          "li",
+          "si",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "luomadiguohuangdichalisishi",
+        "id": "b36-sentence-dev-s11",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s45",
+        "span": [
+          9,
+          15
+        ],
+        "target": "文物和书籍转移到山洞里",
+        "pinyin_syllables": [
+          "wen",
+          "wu",
+          "he",
+          "shu",
+          "ji",
+          "zhuan",
+          "yi",
+          "dao",
+          "shan",
+          "dong",
+          "li"
+        ],
+        "scheme": "full",
+        "keys": "wenwuheshujizhuanyidaoshandongli",
+        "id": "b36-sentence-test-s45",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s146",
+        "span": [
+          16,
+          23
+        ],
+        "target": "一定程度上解释同源词在各",
+        "pinyin_syllables": [
+          "yi",
+          "ding",
+          "cheng",
+          "du",
+          "shang",
+          "jie",
+          "shi",
+          "tong",
+          "yuan",
+          "ci",
+          "zai",
+          "ge"
+        ],
+        "scheme": "full",
+        "keys": "yidingchengdushangjieshitongyuancizaige",
+        "id": "b36-sentence-test-s146",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s332",
+        "span": [
+          27,
+          32
+        ],
+        "target": "公认任何一位通过这",
+        "pinyin_syllables": [
+          "gong",
+          "ren",
+          "ren",
+          "he",
+          "yi",
+          "wei",
+          "tong",
+          "guo",
+          "zhe"
+        ],
+        "scheme": "full",
+        "keys": "gongrenrenheyiweitongguozhe",
+        "id": "b36-sentence-test-s332",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s21",
+        "span": [
+          7,
+          14
+        ],
+        "target": "中的部分也被用在土星",
+        "pinyin_syllables": [
+          "zhong",
+          "de",
+          "bu",
+          "fen",
+          "ye",
+          "bei",
+          "yong",
+          "zai",
+          "tu",
+          "xing"
+        ],
+        "scheme": "full",
+        "keys": "zhongdebufenyebeiyongzaituxing",
+        "id": "b36-sentence-test-s21",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s129",
+        "span": [
+          5,
+          13
+        ],
+        "target": "拱结构来支撑桥身石材与水流的",
+        "pinyin_syllables": [
+          "gong",
+          "jie",
+          "gou",
+          "lai",
+          "zhi",
+          "cheng",
+          "qiao",
+          "shen",
+          "shi",
+          "cai",
+          "yu",
+          "shui",
+          "liu",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "gongjiegoulaizhichengqiaoshenshicaiyushuiliude",
+        "id": "b36-sentence-test-s129",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s416",
+        "span": [
+          1,
+          6
+        ],
+        "target": "宁波最早的广播电台开办",
+        "pinyin_syllables": [
+          "ning",
+          "bo",
+          "zui",
+          "zao",
+          "de",
+          "guang",
+          "bo",
+          "dian",
+          "tai",
+          "kai",
+          "ban"
+        ],
+        "scheme": "full",
+        "keys": "ningbozuizaodeguangbodiantaikaiban",
+        "id": "b36-sentence-test-s416",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s416",
+        "span": [
+          14,
+          20
+        ],
+        "target": "才能盖起这样的建筑物",
+        "pinyin_syllables": [
+          "cai",
+          "neng",
+          "gai",
+          "qi",
+          "zhe",
+          "yang",
+          "de",
+          "jian",
+          "zhu",
+          "wu"
+        ],
+        "scheme": "full",
+        "keys": "cainenggaiqizheyangdejianzhuwu",
+        "id": "b36-sentence-dev-s416",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s488",
+        "span": [
+          6,
+          12
+        ],
+        "target": "等人也试图做近卫师团",
+        "pinyin_syllables": [
+          "deng",
+          "ren",
+          "ye",
+          "shi",
+          "tu",
+          "zuo",
+          "jin",
+          "wei",
+          "shi",
+          "tuan"
+        ],
+        "scheme": "full",
+        "keys": "dengrenyeshituzuojinweishituan",
+        "id": "b36-sentence-test-s488",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s400",
+        "span": [
+          14,
+          18
+        ],
+        "target": "职务工资和医疗待遇",
+        "pinyin_syllables": [
+          "zhi",
+          "wu",
+          "gong",
+          "zi",
+          "he",
+          "yi",
+          "liao",
+          "dai",
+          "yu"
+        ],
+        "scheme": "full",
+        "keys": "zhiwugongziheyiliaodaiyu",
+        "id": "b36-sentence-dev-s400",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s209",
+        "span": [
+          6,
+          13
+        ],
+        "target": "宣布实行免费的中等教育及高等",
+        "pinyin_syllables": [
+          "xuan",
+          "bu",
+          "shi",
+          "xing",
+          "mian",
+          "fei",
+          "de",
+          "zhong",
+          "deng",
+          "jiao",
+          "yu",
+          "ji",
+          "gao",
+          "deng"
+        ],
+        "scheme": "full",
+        "keys": "xuanbushixingmianfeidezhongdengjiaoyujigaodeng",
+        "id": "b36-sentence-dev-s209",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s489",
+        "span": [
+          3,
+          6
+        ],
+        "target": "表示赞同外相东乡",
+        "pinyin_syllables": [
+          "biao",
+          "shi",
+          "zan",
+          "tong",
+          "wai",
+          "xiang",
+          "dong",
+          "xiang"
+        ],
+        "scheme": "full",
+        "keys": "biaoshizantongwaixiangdongxiang",
+        "id": "b36-sentence-test-s489",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s147",
+        "span": [
+          4,
+          7
+        ],
+        "target": "有时叫做弗雷格原理",
+        "pinyin_syllables": [
+          "you",
+          "shi",
+          "jiao",
+          "zuo",
+          "fu",
+          "lei",
+          "ge",
+          "yuan",
+          "li"
+        ],
+        "scheme": "full",
+        "keys": "youshijiaozuofuleigeyuanli",
+        "id": "b36-sentence-test-s147",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s392",
+        "span": [
+          7,
+          11
+        ],
+        "target": "开始分析和研究有关",
+        "pinyin_syllables": [
+          "kai",
+          "shi",
+          "fen",
+          "xi",
+          "he",
+          "yan",
+          "jiu",
+          "you",
+          "guan"
+        ],
+        "scheme": "full",
+        "keys": "kaishifenxiheyanjiuyouguan",
+        "id": "b36-sentence-dev-s392",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s474",
+        "span": [
+          4,
+          10
+        ],
+        "target": "被视为万物的起源和",
+        "pinyin_syllables": [
+          "bei",
+          "shi",
+          "wei",
+          "wan",
+          "wu",
+          "de",
+          "qi",
+          "yuan",
+          "he"
+        ],
+        "scheme": "full",
+        "keys": "beishiweiwanwudeqiyuanhe",
+        "id": "b36-sentence-test-s474",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s463",
+        "span": [
+          20,
+          23
+        ],
+        "target": "举行概念设计比赛",
+        "pinyin_syllables": [
+          "ju",
+          "xing",
+          "gai",
+          "nian",
+          "she",
+          "ji",
+          "bi",
+          "sai"
+        ],
+        "scheme": "full",
+        "keys": "juxinggainianshejibisai",
+        "id": "b36-sentence-test-s463",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s172",
+        "span": [
+          11,
+          15
+        ],
+        "target": "公司推出的动画影集",
+        "pinyin_syllables": [
+          "gong",
+          "si",
+          "tui",
+          "chu",
+          "de",
+          "dong",
+          "hua",
+          "ying",
+          "ji"
+        ],
+        "scheme": "full",
+        "keys": "gongsituichudedonghuayingji",
+        "id": "b36-sentence-test-s172",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s422",
+        "span": [
+          13,
+          19
+        ],
+        "target": "可以不借助任何媒介使查克拉",
+        "pinyin_syllables": [
+          "ke",
+          "yi",
+          "bu",
+          "jie",
+          "zhu",
+          "ren",
+          "he",
+          "mei",
+          "jie",
+          "shi",
+          "cha",
+          "ke",
+          "la"
+        ],
+        "scheme": "full",
+        "keys": "keyibujiezhurenhemeijieshichakela",
+        "id": "b36-sentence-test-s422",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s110",
+        "span": [
+          7,
+          15
+        ],
+        "target": "报复者会产生一种罪恶的快感",
+        "pinyin_syllables": [
+          "bao",
+          "fu",
+          "zhe",
+          "hui",
+          "chan",
+          "sheng",
+          "yi",
+          "zhong",
+          "zui",
+          "e",
+          "de",
+          "kuai",
+          "gan"
+        ],
+        "scheme": "full",
+        "keys": "baofuzhehuichanshengyizhongzuiedekuaigan",
+        "id": "b36-sentence-test-s110",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s102",
+        "span": [
+          8,
+          14
+        ],
+        "target": "一支英军向北侦察",
+        "pinyin_syllables": [
+          "yi",
+          "zhi",
+          "ying",
+          "jun",
+          "xiang",
+          "bei",
+          "zhen",
+          "cha"
+        ],
+        "scheme": "full",
+        "keys": "yizhiyingjunxiangbeizhencha",
+        "id": "b36-sentence-test-s102",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s442",
+        "span": [
+          13,
+          17
+        ],
+        "target": "被送到亲戚处寄养",
+        "pinyin_syllables": [
+          "bei",
+          "song",
+          "dao",
+          "qin",
+          "qi",
+          "chu",
+          "ji",
+          "yang"
+        ],
+        "scheme": "full",
+        "keys": "beisongdaoqinqichujiyang",
+        "id": "b36-sentence-test-s442",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s443",
+        "span": [
+          5,
+          11
+        ],
+        "target": "视为棒球界的一颗",
+        "pinyin_syllables": [
+          "shi",
+          "wei",
+          "bang",
+          "qiu",
+          "jie",
+          "de",
+          "yi",
+          "ke"
+        ],
+        "scheme": "full",
+        "keys": "shiweibangqiujiedeyike",
+        "id": "b36-sentence-dev-s443",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s84",
+        "span": [
+          13,
+          17
+        ],
+        "target": "要听到演员开口说话",
+        "pinyin_syllables": [
+          "yao",
+          "ting",
+          "dao",
+          "yan",
+          "yuan",
+          "kai",
+          "kou",
+          "shuo",
+          "hua"
+        ],
+        "scheme": "full",
+        "keys": "yaotingdaoyanyuankaikoushuohua",
+        "id": "b36-sentence-dev-s84",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s495",
+        "span": [
+          1,
+          7
+        ],
+        "target": "目前博爱校区并无餐厅进驻",
+        "pinyin_syllables": [
+          "mu",
+          "qian",
+          "bo",
+          "ai",
+          "xiao",
+          "qu",
+          "bing",
+          "wu",
+          "can",
+          "ting",
+          "jin",
+          "zhu"
+        ],
+        "scheme": "full",
+        "keys": "muqianboaixiaoqubingwucantingjinzhu",
+        "id": "b36-sentence-dev-s495",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s340",
+        "span": [
+          10,
+          15
+        ],
+        "target": "她曾被安排到西北",
+        "pinyin_syllables": [
+          "ta",
+          "ceng",
+          "bei",
+          "an",
+          "pai",
+          "dao",
+          "xi",
+          "bei"
+        ],
+        "scheme": "full",
+        "keys": "tacengbeianpaidaoxibei",
+        "id": "b36-sentence-dev-s340",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s363",
+        "span": [
+          4,
+          9
+        ],
+        "target": "期早期着手开始写文章",
+        "pinyin_syllables": [
+          "qi",
+          "zao",
+          "qi",
+          "zhuo",
+          "shou",
+          "kai",
+          "shi",
+          "xie",
+          "wen",
+          "zhang"
+        ],
+        "scheme": "full",
+        "keys": "qizaoqizhuoshoukaishixiewenzhang",
+        "id": "b36-sentence-test-s363",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s429",
+        "span": [
+          4,
+          11
+        ],
+        "target": "轮船也开始提供安全室作为",
+        "pinyin_syllables": [
+          "lun",
+          "chuan",
+          "ye",
+          "kai",
+          "shi",
+          "ti",
+          "gong",
+          "an",
+          "quan",
+          "shi",
+          "zuo",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "lunchuanyekaishitigonganquanshizuowei",
+        "id": "b36-sentence-test-s429",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s311",
+        "span": [
+          5,
+          11
+        ],
+        "target": "共为日本国家足球队出场",
+        "pinyin_syllables": [
+          "gong",
+          "wei",
+          "ri",
+          "ben",
+          "guo",
+          "jia",
+          "zu",
+          "qiu",
+          "dui",
+          "chu",
+          "chang"
+        ],
+        "scheme": "full",
+        "keys": "gongweiribenguojiazuqiuduichuchang",
+        "id": "b36-sentence-dev-s311",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s93",
+        "span": [
+          7,
+          11
+        ],
+        "target": "城堡设计的美学因素",
+        "pinyin_syllables": [
+          "cheng",
+          "bao",
+          "she",
+          "ji",
+          "de",
+          "mei",
+          "xue",
+          "yin",
+          "su"
+        ],
+        "scheme": "full",
+        "keys": "chengbaoshejidemeixueyinsu",
+        "id": "b36-sentence-test-s93",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s454",
+        "span": [
+          1,
+          6
+        ],
+        "target": "现时该公司市场遍布香港",
+        "pinyin_syllables": [
+          "xian",
+          "shi",
+          "gai",
+          "gong",
+          "si",
+          "shi",
+          "chang",
+          "bian",
+          "bu",
+          "xiang",
+          "gang"
+        ],
+        "scheme": "full",
+        "keys": "xianshigaigongsishichangbianbuxianggang",
+        "id": "b36-sentence-test-s454",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s432",
+        "span": [
+          12,
+          17
+        ],
+        "target": "来神明的力量于自身",
+        "pinyin_syllables": [
+          "lai",
+          "shen",
+          "ming",
+          "de",
+          "li",
+          "liang",
+          "yu",
+          "zi",
+          "shen"
+        ],
+        "scheme": "full",
+        "keys": "laishenmingdeliliangyuzishen",
+        "id": "b36-sentence-dev-s432",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s150",
+        "span": [
+          13,
+          20
+        ],
+        "target": "其子女出席复活节滚彩蛋活动",
+        "pinyin_syllables": [
+          "qi",
+          "zi",
+          "nv",
+          "chu",
+          "xi",
+          "fu",
+          "huo",
+          "jie",
+          "gun",
+          "cai",
+          "dan",
+          "huo",
+          "dong"
+        ],
+        "scheme": "full",
+        "keys": "qizinvchuxifuhuojieguncaidanhuodong",
+        "id": "b36-sentence-test-s150",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s142",
+        "span": [
+          24,
+          29
+        ],
+        "target": "中的注射室相匹配",
+        "pinyin_syllables": [
+          "zhong",
+          "de",
+          "zhu",
+          "she",
+          "shi",
+          "xiang",
+          "pi",
+          "pei"
+        ],
+        "scheme": "full",
+        "keys": "zhongdezhusheshixiangpipei",
+        "id": "b36-sentence-test-s142",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s123",
+        "span": [
+          29,
+          35
+        ],
+        "target": "权威则都是间接地或直接",
+        "pinyin_syllables": [
+          "quan",
+          "wei",
+          "ze",
+          "dou",
+          "shi",
+          "jian",
+          "jie",
+          "de",
+          "huo",
+          "zhi",
+          "jie"
+        ],
+        "scheme": "full",
+        "keys": "quanweizedoushijianjiedehuozhijie",
+        "id": "b36-sentence-test-s123",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s407",
+        "span": [
+          1,
+          6
+        ],
+        "target": "该处为一个小型遗址",
+        "pinyin_syllables": [
+          "gai",
+          "chu",
+          "wei",
+          "yi",
+          "ge",
+          "xiao",
+          "xing",
+          "yi",
+          "zhi"
+        ],
+        "scheme": "full",
+        "keys": "gaichuweiyigexiaoxingyizhi",
+        "id": "b36-sentence-dev-s407",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s222",
+        "span": [
+          7,
+          13
+        ],
+        "target": "的夫妻年龄结构也大约是",
+        "pinyin_syllables": [
+          "de",
+          "fu",
+          "qi",
+          "nian",
+          "ling",
+          "jie",
+          "gou",
+          "ye",
+          "da",
+          "yue",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "defuqinianlingjiegouyedayueshi",
+        "id": "b36-sentence-dev-s222",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s426",
+        "span": [
+          11,
+          16
+        ],
+        "target": "可以充分发挥他才华的",
+        "pinyin_syllables": [
+          "ke",
+          "yi",
+          "chong",
+          "fen",
+          "fa",
+          "hui",
+          "ta",
+          "cai",
+          "hua",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "keyichongfenfahuitacaihuade",
+        "id": "b36-sentence-test-s426",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s359",
+        "span": [
+          31,
+          36
+        ],
+        "target": "又一次获得第一名",
+        "pinyin_syllables": [
+          "you",
+          "yi",
+          "ci",
+          "huo",
+          "de",
+          "di",
+          "yi",
+          "ming"
+        ],
+        "scheme": "full",
+        "keys": "youyicihuodediyiming",
+        "id": "b36-sentence-test-s359",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s449",
+        "span": [
+          17,
+          21
+        ],
+        "target": "大陆第三家引进泰国",
+        "pinyin_syllables": [
+          "da",
+          "lu",
+          "di",
+          "san",
+          "jia",
+          "yin",
+          "jin",
+          "tai",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "daludisanjiayinjintaiguo",
+        "id": "b36-sentence-test-s449",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s5",
+        "span": [
+          20,
+          26
+        ],
+        "target": "提供了一个理论性的",
+        "pinyin_syllables": [
+          "ti",
+          "gong",
+          "le",
+          "yi",
+          "ge",
+          "li",
+          "lun",
+          "xing",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "tigongleyigelilunxingde",
+        "id": "b36-sentence-dev-s5",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s331",
+        "span": [
+          16,
+          21
+        ],
+        "target": "因偷窃而被学校开除",
+        "pinyin_syllables": [
+          "yin",
+          "tou",
+          "qie",
+          "er",
+          "bei",
+          "xue",
+          "xiao",
+          "kai",
+          "chu"
+        ],
+        "scheme": "full",
+        "keys": "yintouqieerbeixuexiaokaichu",
+        "id": "b36-sentence-dev-s331",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s462",
+        "span": [
+          3,
+          8
+        ],
+        "target": "持有单位台湾银行对古迹",
+        "pinyin_syllables": [
+          "chi",
+          "you",
+          "dan",
+          "wei",
+          "tai",
+          "wan",
+          "yin",
+          "hang",
+          "dui",
+          "gu",
+          "ji"
+        ],
+        "scheme": "full",
+        "keys": "chiyoudanweitaiwanyinhangduiguji",
+        "id": "b36-sentence-dev-s462",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s13",
+        "span": [
+          27,
+          31
+        ],
+        "target": "明星及专业配音员",
+        "pinyin_syllables": [
+          "ming",
+          "xing",
+          "ji",
+          "zhuan",
+          "ye",
+          "pei",
+          "yin",
+          "yuan"
+        ],
+        "scheme": "full",
+        "keys": "mingxingjizhuanyepeiyinyuan",
+        "id": "b36-sentence-dev-s13",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s276",
+        "span": [
+          4,
+          10
+        ],
+        "target": "英国军方开始采用史特林冲锋枪",
+        "pinyin_syllables": [
+          "ying",
+          "guo",
+          "jun",
+          "fang",
+          "kai",
+          "shi",
+          "cai",
+          "yong",
+          "shi",
+          "te",
+          "lin",
+          "chong",
+          "feng",
+          "qiang"
+        ],
+        "scheme": "full",
+        "keys": "yingguojunfangkaishicaiyongshitelinchongfengqiang",
+        "id": "b36-sentence-dev-s276",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s348",
+        "span": [
+          14,
+          20
+        ],
+        "target": "他仍然跟母亲及两个",
+        "pinyin_syllables": [
+          "ta",
+          "reng",
+          "ran",
+          "gen",
+          "mu",
+          "qin",
+          "ji",
+          "liang",
+          "ge"
+        ],
+        "scheme": "full",
+        "keys": "tarengrangenmuqinjiliangge",
+        "id": "b36-sentence-dev-s348",
+        "family": "sentence"
+      },
+      {
+        "source_id": "dev-s138",
+        "span": [
+          19,
+          23
+        ],
+        "target": "掌管河南全省的教务",
+        "pinyin_syllables": [
+          "zhang",
+          "guan",
+          "he",
+          "nan",
+          "quan",
+          "sheng",
+          "de",
+          "jiao",
+          "wu"
+        ],
+        "scheme": "full",
+        "keys": "zhangguanhenanquanshengdejiaowu",
+        "id": "b36-sentence-dev-s138",
+        "family": "sentence"
+      },
+      {
+        "source_id": "test-s98",
+        "span": [
+          3,
+          10
+        ],
+        "target": "提及了连续偏序集合和代数偏序",
+        "pinyin_syllables": [
+          "ti",
+          "ji",
+          "le",
+          "lian",
+          "xu",
+          "pian",
+          "xu",
+          "ji",
+          "he",
+          "he",
+          "dai",
+          "shu",
+          "pian",
+          "xu"
+        ],
+        "scheme": "full",
+        "keys": "tijilelianxupianxujihehedaishupianxu",
+        "id": "b36-sentence-test-s98",
+        "family": "sentence"
+      }
+    ],
+    "full": [
+      {
+        "source_id": "test-s334",
+        "span": [
+          3,
+          5
+        ],
+        "target": "两个无厘头",
+        "pinyin_syllables": [
+          "liang",
+          "ge",
+          "wu",
+          "li",
+          "tou"
+        ],
+        "scheme": "full",
+        "keys": "lianggewulitou",
+        "id": "b36-full-test-s334",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s149",
+        "span": [
+          9,
+          12
+        ],
+        "target": "与社会发展研究",
+        "pinyin_syllables": [
+          "yu",
+          "she",
+          "hui",
+          "fa",
+          "zhan",
+          "yan",
+          "jiu"
+        ],
+        "scheme": "full",
+        "keys": "yushehuifazhanyanjiu",
+        "id": "b36-full-test-s149",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s136",
+        "span": [
+          15,
+          17
+        ],
+        "target": "在印度南方",
+        "pinyin_syllables": [
+          "zai",
+          "yin",
+          "du",
+          "nan",
+          "fang"
+        ],
+        "scheme": "full",
+        "keys": "zaiyindunanfang",
+        "id": "b36-full-dev-s136",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s205",
+        "span": [
+          2,
+          5
+        ],
+        "target": "大统华便完全成",
+        "pinyin_syllables": [
+          "da",
+          "tong",
+          "hua",
+          "bian",
+          "wan",
+          "quan",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "datonghuabianwanquancheng",
+        "id": "b36-full-test-s205",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s208",
+        "span": [
+          4,
+          7
+        ],
+        "target": "也有重要的",
+        "pinyin_syllables": [
+          "ye",
+          "you",
+          "zhong",
+          "yao",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "yeyouzhongyaode",
+        "id": "b36-full-dev-s208",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s411",
+        "span": [
+          4,
+          7
+        ],
+        "target": "日本知名漫画家",
+        "pinyin_syllables": [
+          "ri",
+          "ben",
+          "zhi",
+          "ming",
+          "man",
+          "hua",
+          "jia"
+        ],
+        "scheme": "full",
+        "keys": "ribenzhimingmanhuajia",
+        "id": "b36-full-test-s411",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s81",
+        "span": [
+          10,
+          13
+        ],
+        "target": "时的人口为",
+        "pinyin_syllables": [
+          "shi",
+          "de",
+          "ren",
+          "kou",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "shiderenkouwei",
+        "id": "b36-full-test-s81",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s74",
+        "span": [
+          10,
+          13
+        ],
+        "target": "音开始的音乐",
+        "pinyin_syllables": [
+          "yin",
+          "kai",
+          "shi",
+          "de",
+          "yin",
+          "yue"
+        ],
+        "scheme": "full",
+        "keys": "yinkaishideyinyue",
+        "id": "b36-full-dev-s74",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s429",
+        "span": [
+          13,
+          16
+        ],
+        "target": "负债表上体现",
+        "pinyin_syllables": [
+          "fu",
+          "zhai",
+          "biao",
+          "shang",
+          "ti",
+          "xian"
+        ],
+        "scheme": "full",
+        "keys": "fuzhaibiaoshangtixian",
+        "id": "b36-full-dev-s429",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s133",
+        "span": [
+          3,
+          5
+        ],
+        "target": "年代以后塞维亚",
+        "pinyin_syllables": [
+          "nian",
+          "dai",
+          "yi",
+          "hou",
+          "sai",
+          "wei",
+          "ya"
+        ],
+        "scheme": "full",
+        "keys": "niandaiyihousaiweiya",
+        "id": "b36-full-test-s133",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s405",
+        "span": [
+          14,
+          17
+        ],
+        "target": "它在运动过程",
+        "pinyin_syllables": [
+          "ta",
+          "zai",
+          "yun",
+          "dong",
+          "guo",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "tazaiyundongguocheng",
+        "id": "b36-full-test-s405",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s32",
+        "span": [
+          8,
+          10
+        ],
+        "target": "立面改建为",
+        "pinyin_syllables": [
+          "li",
+          "mian",
+          "gai",
+          "jian",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "limiangaijianwei",
+        "id": "b36-full-test-s32",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s22",
+        "span": [
+          4,
+          5
+        ],
+        "target": "印度尼西亚的",
+        "pinyin_syllables": [
+          "yin",
+          "du",
+          "ni",
+          "xi",
+          "ya",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "yindunixiyade",
+        "id": "b36-full-dev-s22",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s341",
+        "span": [
+          5,
+          7
+        ],
+        "target": "一般保护等级",
+        "pinyin_syllables": [
+          "yi",
+          "ban",
+          "bao",
+          "hu",
+          "deng",
+          "ji"
+        ],
+        "scheme": "full",
+        "keys": "yibanbaohudengji",
+        "id": "b36-full-dev-s341",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s358",
+        "span": [
+          17,
+          19
+        ],
+        "target": "的音乐总监",
+        "pinyin_syllables": [
+          "de",
+          "yin",
+          "yue",
+          "zong",
+          "jian"
+        ],
+        "scheme": "full",
+        "keys": "deyinyuezongjian",
+        "id": "b36-full-test-s358",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s191",
+        "span": [
+          29,
+          31
+        ],
+        "target": "以本站为",
+        "pinyin_syllables": [
+          "yi",
+          "ben",
+          "zhan",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "yibenzhanwei",
+        "id": "b36-full-dev-s191",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s330",
+        "span": [
+          6,
+          9
+        ],
+        "target": "他实质上获得",
+        "pinyin_syllables": [
+          "ta",
+          "shi",
+          "zhi",
+          "shang",
+          "huo",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "tashizhishanghuode",
+        "id": "b36-full-dev-s330",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s307",
+        "span": [
+          1,
+          2
+        ],
+        "target": "名人会议",
+        "pinyin_syllables": [
+          "ming",
+          "ren",
+          "hui",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "mingrenhuiyi",
+        "id": "b36-full-dev-s307",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s199",
+        "span": [
+          12,
+          16
+        ],
+        "target": "用它们的皮来",
+        "pinyin_syllables": [
+          "yong",
+          "ta",
+          "men",
+          "de",
+          "pi",
+          "lai"
+        ],
+        "scheme": "full",
+        "keys": "yongtamendepilai",
+        "id": "b36-full-test-s199",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s42",
+        "span": [
+          10,
+          11
+        ],
+        "target": "招生只有",
+        "pinyin_syllables": [
+          "zhao",
+          "sheng",
+          "zhi",
+          "you"
+        ],
+        "scheme": "full",
+        "keys": "zhaoshengzhiyou",
+        "id": "b36-full-dev-s42",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s288",
+        "span": [
+          3,
+          5
+        ],
+        "target": "他躲入一",
+        "pinyin_syllables": [
+          "ta",
+          "duo",
+          "ru",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "taduoruyi",
+        "id": "b36-full-dev-s288",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s100",
+        "span": [
+          8,
+          9
+        ],
+        "target": "逐渐形成",
+        "pinyin_syllables": [
+          "zhu",
+          "jian",
+          "xing",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "zhujianxingcheng",
+        "id": "b36-full-dev-s100",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s137",
+        "span": [
+          22,
+          23
+        ],
+        "target": "国家工程",
+        "pinyin_syllables": [
+          "guo",
+          "jia",
+          "gong",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "guojiagongcheng",
+        "id": "b36-full-dev-s137",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s327",
+        "span": [
+          13,
+          14
+        ],
+        "target": "带有花园",
+        "pinyin_syllables": [
+          "dai",
+          "you",
+          "hua",
+          "yuan"
+        ],
+        "scheme": "full",
+        "keys": "daiyouhuayuan",
+        "id": "b36-full-dev-s327",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s79",
+        "span": [
+          1,
+          4
+        ],
+        "target": "由于认为德义",
+        "pinyin_syllables": [
+          "you",
+          "yu",
+          "ren",
+          "wei",
+          "de",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "youyurenweideyi",
+        "id": "b36-full-test-s79",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s386",
+        "span": [
+          2,
+          3
+        ],
+        "target": "咖啡一般",
+        "pinyin_syllables": [
+          "ka",
+          "fei",
+          "yi",
+          "ban"
+        ],
+        "scheme": "full",
+        "keys": "kafeiyiban",
+        "id": "b36-full-dev-s386",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s329",
+        "span": [
+          2,
+          5
+        ],
+        "target": "也可以用化学",
+        "pinyin_syllables": [
+          "ye",
+          "ke",
+          "yi",
+          "yong",
+          "hua",
+          "xue"
+        ],
+        "scheme": "full",
+        "keys": "yekeyiyonghuaxue",
+        "id": "b36-full-dev-s329",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s285",
+        "span": [
+          7,
+          10
+        ],
+        "target": "以前史学的全部",
+        "pinyin_syllables": [
+          "yi",
+          "qian",
+          "shi",
+          "xue",
+          "de",
+          "quan",
+          "bu"
+        ],
+        "scheme": "full",
+        "keys": "yiqianshixuedequanbu",
+        "id": "b36-full-dev-s285",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s88",
+        "span": [
+          6,
+          8
+        ],
+        "target": "派去指挥占领",
+        "pinyin_syllables": [
+          "pai",
+          "qu",
+          "zhi",
+          "hui",
+          "zhan",
+          "ling"
+        ],
+        "scheme": "full",
+        "keys": "paiquzhihuizhanling",
+        "id": "b36-full-test-s88",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s14",
+        "span": [
+          4,
+          7
+        ],
+        "target": "主要产品分为",
+        "pinyin_syllables": [
+          "zhu",
+          "yao",
+          "chan",
+          "pin",
+          "fen",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "zhuyaochanpinfenwei",
+        "id": "b36-full-test-s14",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s258",
+        "span": [
+          14,
+          15
+        ],
+        "target": "二战结束",
+        "pinyin_syllables": [
+          "er",
+          "zhan",
+          "jie",
+          "shu"
+        ],
+        "scheme": "full",
+        "keys": "erzhanjieshu",
+        "id": "b36-full-dev-s258",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s72",
+        "span": [
+          25,
+          27
+        ],
+        "target": "不止一个",
+        "pinyin_syllables": [
+          "bu",
+          "zhi",
+          "yi",
+          "ge"
+        ],
+        "scheme": "full",
+        "keys": "buzhiyige",
+        "id": "b36-full-test-s72",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s453",
+        "span": [
+          15,
+          18
+        ],
+        "target": "均配合派员执行",
+        "pinyin_syllables": [
+          "jun",
+          "pei",
+          "he",
+          "pai",
+          "yuan",
+          "zhi",
+          "xing"
+        ],
+        "scheme": "full",
+        "keys": "junpeihepaiyuanzhixing",
+        "id": "b36-full-test-s453",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s362",
+        "span": [
+          12,
+          13
+        ],
+        "target": "判处死刑",
+        "pinyin_syllables": [
+          "pan",
+          "chu",
+          "si",
+          "xing"
+        ],
+        "scheme": "full",
+        "keys": "panchusixing",
+        "id": "b36-full-dev-s362",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s50",
+        "span": [
+          23,
+          24
+        ],
+        "target": "国家资源",
+        "pinyin_syllables": [
+          "guo",
+          "jia",
+          "zi",
+          "yuan"
+        ],
+        "scheme": "full",
+        "keys": "guojiaziyuan",
+        "id": "b36-full-test-s50",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s443",
+        "span": [
+          8,
+          9
+        ],
+        "target": "界限很难",
+        "pinyin_syllables": [
+          "jie",
+          "xian",
+          "hen",
+          "nan"
+        ],
+        "scheme": "full",
+        "keys": "jiexianhennan",
+        "id": "b36-full-test-s443",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s1",
+        "span": [
+          16,
+          18
+        ],
+        "target": "结果也不",
+        "pinyin_syllables": [
+          "jie",
+          "guo",
+          "ye",
+          "bu"
+        ],
+        "scheme": "full",
+        "keys": "jieguoyebu",
+        "id": "b36-full-dev-s1",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s396",
+        "span": [
+          13,
+          15
+        ],
+        "target": "铁路总工会",
+        "pinyin_syllables": [
+          "tie",
+          "lu",
+          "zong",
+          "gong",
+          "hui"
+        ],
+        "scheme": "full",
+        "keys": "tieluzonggonghui",
+        "id": "b36-full-test-s396",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s490",
+        "span": [
+          28,
+          29
+        ],
+        "target": "香港航空",
+        "pinyin_syllables": [
+          "xiang",
+          "gang",
+          "hang",
+          "kong"
+        ],
+        "scheme": "full",
+        "keys": "xiangganghangkong",
+        "id": "b36-full-dev-s490",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s323",
+        "span": [
+          8,
+          9
+        ],
+        "target": "继恩密谋",
+        "pinyin_syllables": [
+          "ji",
+          "en",
+          "mi",
+          "mou"
+        ],
+        "scheme": "full",
+        "keys": "jienmimou",
+        "id": "b36-full-dev-s323",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s364",
+        "span": [
+          14,
+          15
+        ],
+        "target": "文化以及",
+        "pinyin_syllables": [
+          "wen",
+          "hua",
+          "yi",
+          "ji"
+        ],
+        "scheme": "full",
+        "keys": "wenhuayiji",
+        "id": "b36-full-test-s364",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s6",
+        "span": [
+          2,
+          3
+        ],
+        "target": "北极研究",
+        "pinyin_syllables": [
+          "bei",
+          "ji",
+          "yan",
+          "jiu"
+        ],
+        "scheme": "full",
+        "keys": "beijiyanjiu",
+        "id": "b36-full-test-s6",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s446",
+        "span": [
+          15,
+          18
+        ],
+        "target": "了绝大多数",
+        "pinyin_syllables": [
+          "le",
+          "jue",
+          "da",
+          "duo",
+          "shu"
+        ],
+        "scheme": "full",
+        "keys": "lejuedaduoshu",
+        "id": "b36-full-test-s446",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s6",
+        "span": [
+          11,
+          14
+        ],
+        "target": "则中断了生产",
+        "pinyin_syllables": [
+          "ze",
+          "zhong",
+          "duan",
+          "le",
+          "sheng",
+          "chan"
+        ],
+        "scheme": "full",
+        "keys": "zezhongduanleshengchan",
+        "id": "b36-full-dev-s6",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s226",
+        "span": [
+          1,
+          4
+        ],
+        "target": "他会用极细",
+        "pinyin_syllables": [
+          "ta",
+          "hui",
+          "yong",
+          "ji",
+          "xi"
+        ],
+        "scheme": "full",
+        "keys": "tahuiyongjixi",
+        "id": "b36-full-dev-s226",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s184",
+        "span": [
+          4,
+          6
+        ],
+        "target": "美洲最大",
+        "pinyin_syllables": [
+          "mei",
+          "zhou",
+          "zui",
+          "da"
+        ],
+        "scheme": "full",
+        "keys": "meizhouzuida",
+        "id": "b36-full-dev-s184",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s107",
+        "span": [
+          21,
+          23
+        ],
+        "target": "发射器里",
+        "pinyin_syllables": [
+          "fa",
+          "she",
+          "qi",
+          "li"
+        ],
+        "scheme": "full",
+        "keys": "fasheqili",
+        "id": "b36-full-test-s107",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s324",
+        "span": [
+          5,
+          6
+        ],
+        "target": "做到珍惜",
+        "pinyin_syllables": [
+          "zuo",
+          "dao",
+          "zhen",
+          "xi"
+        ],
+        "scheme": "full",
+        "keys": "zuodaozhenxi",
+        "id": "b36-full-dev-s324",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s316",
+        "span": [
+          20,
+          23
+        ],
+        "target": "只能寄生在",
+        "pinyin_syllables": [
+          "zhi",
+          "neng",
+          "ji",
+          "sheng",
+          "zai"
+        ],
+        "scheme": "full",
+        "keys": "zhinengjishengzai",
+        "id": "b36-full-dev-s316",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s85",
+        "span": [
+          23,
+          25
+        ],
+        "target": "也因兄长",
+        "pinyin_syllables": [
+          "ye",
+          "yin",
+          "xiong",
+          "zhang"
+        ],
+        "scheme": "full",
+        "keys": "yeyinxiongzhang",
+        "id": "b36-full-dev-s85",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s15",
+        "span": [
+          30,
+          32
+        ],
+        "target": "透过切割菌肉",
+        "pinyin_syllables": [
+          "tou",
+          "guo",
+          "qie",
+          "ge",
+          "jun",
+          "rou"
+        ],
+        "scheme": "full",
+        "keys": "touguoqiegejunrou",
+        "id": "b36-full-test-s15",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s164",
+        "span": [
+          23,
+          24
+        ],
+        "target": "风险较低",
+        "pinyin_syllables": [
+          "feng",
+          "xian",
+          "jiao",
+          "di"
+        ],
+        "scheme": "full",
+        "keys": "fengxianjiaodi",
+        "id": "b36-full-test-s164",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s7",
+        "span": [
+          3,
+          6
+        ],
+        "target": "者年龄不可超过",
+        "pinyin_syllables": [
+          "zhe",
+          "nian",
+          "ling",
+          "bu",
+          "ke",
+          "chao",
+          "guo"
+        ],
+        "scheme": "full",
+        "keys": "zhenianlingbukechaoguo",
+        "id": "b36-full-test-s7",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s156",
+        "span": [
+          12,
+          15
+        ],
+        "target": "后来又提出请",
+        "pinyin_syllables": [
+          "hou",
+          "lai",
+          "you",
+          "ti",
+          "chu",
+          "qing"
+        ],
+        "scheme": "full",
+        "keys": "houlaiyoutichuqing",
+        "id": "b36-full-test-s156",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s51",
+        "span": [
+          14,
+          16
+        ],
+        "target": "米的高度",
+        "pinyin_syllables": [
+          "mi",
+          "de",
+          "gao",
+          "du"
+        ],
+        "scheme": "full",
+        "keys": "midegaodu",
+        "id": "b36-full-test-s51",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s166",
+        "span": [
+          27,
+          31
+        ],
+        "target": "也因此被称",
+        "pinyin_syllables": [
+          "ye",
+          "yin",
+          "ci",
+          "bei",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "yeyincibeicheng",
+        "id": "b36-full-dev-s166",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s99",
+        "span": [
+          5,
+          7
+        ],
+        "target": "是中国的",
+        "pinyin_syllables": [
+          "shi",
+          "zhong",
+          "guo",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "shizhongguode",
+        "id": "b36-full-dev-s99",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s146",
+        "span": [
+          14,
+          15
+        ],
+        "target": "提供合格",
+        "pinyin_syllables": [
+          "ti",
+          "gong",
+          "he",
+          "ge"
+        ],
+        "scheme": "full",
+        "keys": "tigonghege",
+        "id": "b36-full-dev-s146",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s143",
+        "span": [
+          15,
+          18
+        ],
+        "target": "至天盐川的",
+        "pinyin_syllables": [
+          "zhi",
+          "tian",
+          "yan",
+          "chuan",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "zhitianyanchuande",
+        "id": "b36-full-test-s143",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s251",
+        "span": [
+          6,
+          9
+        ],
+        "target": "郑明有宝物",
+        "pinyin_syllables": [
+          "zheng",
+          "ming",
+          "you",
+          "bao",
+          "wu"
+        ],
+        "scheme": "full",
+        "keys": "zhengmingyoubaowu",
+        "id": "b36-full-test-s251",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s236",
+        "span": [
+          14,
+          15
+        ],
+        "target": "和卡哈马卡",
+        "pinyin_syllables": [
+          "he",
+          "ka",
+          "ha",
+          "ma",
+          "ka"
+        ],
+        "scheme": "full",
+        "keys": "hekahamaka",
+        "id": "b36-full-test-s236",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s67",
+        "span": [
+          8,
+          10
+        ],
+        "target": "被不断切割",
+        "pinyin_syllables": [
+          "bei",
+          "bu",
+          "duan",
+          "qie",
+          "ge"
+        ],
+        "scheme": "full",
+        "keys": "beibuduanqiege",
+        "id": "b36-full-test-s67",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s424",
+        "span": [
+          2,
+          3
+        ],
+        "target": "空中星宿",
+        "pinyin_syllables": [
+          "kong",
+          "zhong",
+          "xing",
+          "xiu"
+        ],
+        "scheme": "full",
+        "keys": "kongzhongxingxiu",
+        "id": "b36-full-test-s424",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s103",
+        "span": [
+          6,
+          7
+        ],
+        "target": "湾狂轰滥炸",
+        "pinyin_syllables": [
+          "wan",
+          "kuang",
+          "hong",
+          "lan",
+          "zha"
+        ],
+        "scheme": "full",
+        "keys": "wankuanghonglanzha",
+        "id": "b36-full-test-s103",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s250",
+        "span": [
+          7,
+          9
+        ],
+        "target": "需大力加强",
+        "pinyin_syllables": [
+          "xu",
+          "da",
+          "li",
+          "jia",
+          "qiang"
+        ],
+        "scheme": "full",
+        "keys": "xudalijiaqiang",
+        "id": "b36-full-dev-s250",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s428",
+        "span": [
+          28,
+          29
+        ],
+        "target": "安全部队",
+        "pinyin_syllables": [
+          "an",
+          "quan",
+          "bu",
+          "dui"
+        ],
+        "scheme": "full",
+        "keys": "anquanbudui",
+        "id": "b36-full-test-s428",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s266",
+        "span": [
+          4,
+          8
+        ],
+        "target": "前三个提示可以",
+        "pinyin_syllables": [
+          "qian",
+          "san",
+          "ge",
+          "ti",
+          "shi",
+          "ke",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "qiansangetishikeyi",
+        "id": "b36-full-test-s266",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s180",
+        "span": [
+          8,
+          10
+        ],
+        "target": "其具有了",
+        "pinyin_syllables": [
+          "qi",
+          "ju",
+          "you",
+          "le"
+        ],
+        "scheme": "full",
+        "keys": "qijuyoule",
+        "id": "b36-full-test-s180",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s326",
+        "span": [
+          28,
+          31
+        ],
+        "target": "年多次进行",
+        "pinyin_syllables": [
+          "nian",
+          "duo",
+          "ci",
+          "jin",
+          "xing"
+        ],
+        "scheme": "full",
+        "keys": "nianduocijinxing",
+        "id": "b36-full-dev-s326",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s308",
+        "span": [
+          13,
+          15
+        ],
+        "target": "这说明了",
+        "pinyin_syllables": [
+          "zhe",
+          "shuo",
+          "ming",
+          "le"
+        ],
+        "scheme": "full",
+        "keys": "zheshuomingle",
+        "id": "b36-full-test-s308",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s292",
+        "span": [
+          43,
+          46
+        ],
+        "target": "的由来已久的",
+        "pinyin_syllables": [
+          "de",
+          "you",
+          "lai",
+          "yi",
+          "jiu",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "deyoulaiyijiude",
+        "id": "b36-full-dev-s292",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s77",
+        "span": [
+          15,
+          16
+        ],
+        "target": "铁路车辆",
+        "pinyin_syllables": [
+          "tie",
+          "lu",
+          "che",
+          "liang"
+        ],
+        "scheme": "full",
+        "keys": "tielucheliang",
+        "id": "b36-full-dev-s77",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s97",
+        "span": [
+          7,
+          10
+        ],
+        "target": "被认为最原始",
+        "pinyin_syllables": [
+          "bei",
+          "ren",
+          "wei",
+          "zui",
+          "yuan",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "beirenweizuiyuanshi",
+        "id": "b36-full-test-s97",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s133",
+        "span": [
+          12,
+          14
+        ],
+        "target": "私人游泳池",
+        "pinyin_syllables": [
+          "si",
+          "ren",
+          "you",
+          "yong",
+          "chi"
+        ],
+        "scheme": "full",
+        "keys": "sirenyouyongchi",
+        "id": "b36-full-dev-s133",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s306",
+        "span": [
+          19,
+          21
+        ],
+        "target": "乘船向他",
+        "pinyin_syllables": [
+          "cheng",
+          "chuan",
+          "xiang",
+          "ta"
+        ],
+        "scheme": "full",
+        "keys": "chengchuanxiangta",
+        "id": "b36-full-test-s306",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s476",
+        "span": [
+          16,
+          18
+        ],
+        "target": "重定语从句",
+        "pinyin_syllables": [
+          "chong",
+          "ding",
+          "yu",
+          "cong",
+          "ju"
+        ],
+        "scheme": "full",
+        "keys": "chongdingyucongju",
+        "id": "b36-full-test-s476",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s126",
+        "span": [
+          6,
+          8
+        ],
+        "target": "享用多媒体",
+        "pinyin_syllables": [
+          "xiang",
+          "yong",
+          "duo",
+          "mei",
+          "ti"
+        ],
+        "scheme": "full",
+        "keys": "xiangyongduomeiti",
+        "id": "b36-full-dev-s126",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s322",
+        "span": [
+          9,
+          10
+        ],
+        "target": "代数几何",
+        "pinyin_syllables": [
+          "dai",
+          "shu",
+          "ji",
+          "he"
+        ],
+        "scheme": "full",
+        "keys": "daishujihe",
+        "id": "b36-full-dev-s322",
+        "family": "full"
+      },
+      {
+        "source_id": "test-s23",
+        "span": [
+          8,
+          12
+        ],
+        "target": "从起飞前一直到",
+        "pinyin_syllables": [
+          "cong",
+          "qi",
+          "fei",
+          "qian",
+          "yi",
+          "zhi",
+          "dao"
+        ],
+        "scheme": "full",
+        "keys": "congqifeiqianyizhidao",
+        "id": "b36-full-test-s23",
+        "family": "full"
+      },
+      {
+        "source_id": "dev-s242",
+        "span": [
+          4,
+          5
+        ],
+        "target": "普遍认为",
+        "pinyin_syllables": [
+          "pu",
+          "bian",
+          "ren",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "pubianrenwei",
+        "id": "b36-full-dev-s242",
+        "family": "full"
+      }
+    ],
+    "initials": [
+      {
+        "source_id": "test-s214",
+        "span": [
+          1,
+          3
+        ],
+        "target": "她受到野生",
+        "pinyin_syllables": [
+          "ta",
+          "shou",
+          "dao",
+          "ye",
+          "sheng"
+        ],
+        "scheme": "full",
+        "keys": "tsdys",
+        "id": "b36-initials-test-s214",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s63",
+        "span": [
+          13,
+          15
+        ],
+        "target": "匹克球设",
+        "pinyin_syllables": [
+          "pi",
+          "ke",
+          "qiu",
+          "she"
+        ],
+        "scheme": "full",
+        "keys": "pkqs",
+        "id": "b36-initials-dev-s63",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s104",
+        "span": [
+          2,
+          4
+        ],
+        "target": "年南加州",
+        "pinyin_syllables": [
+          "nian",
+          "nan",
+          "jia",
+          "zhou"
+        ],
+        "scheme": "full",
+        "keys": "nnjz",
+        "id": "b36-initials-dev-s104",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s120",
+        "span": [
+          18,
+          20
+        ],
+        "target": "研究南极冰层",
+        "pinyin_syllables": [
+          "yan",
+          "jiu",
+          "nan",
+          "ji",
+          "bing",
+          "ceng"
+        ],
+        "scheme": "full",
+        "keys": "yjnjbc",
+        "id": "b36-initials-dev-s120",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s125",
+        "span": [
+          2,
+          4
+        ],
+        "target": "强迫妇女服从",
+        "pinyin_syllables": [
+          "qiang",
+          "po",
+          "fu",
+          "nv",
+          "fu",
+          "cong"
+        ],
+        "scheme": "full",
+        "keys": "qpfnfc",
+        "id": "b36-initials-test-s125",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s465",
+        "span": [
+          24,
+          27
+        ],
+        "target": "时期的碑刻基本",
+        "pinyin_syllables": [
+          "shi",
+          "qi",
+          "de",
+          "bei",
+          "ke",
+          "ji",
+          "ben"
+        ],
+        "scheme": "full",
+        "keys": "sqdbkjb",
+        "id": "b36-initials-dev-s465",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s207",
+        "span": [
+          9,
+          12
+        ],
+        "target": "不断去争夺丈夫",
+        "pinyin_syllables": [
+          "bu",
+          "duan",
+          "qu",
+          "zheng",
+          "duo",
+          "zhang",
+          "fu"
+        ],
+        "scheme": "full",
+        "keys": "bdqzdzf",
+        "id": "b36-initials-test-s207",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s186",
+        "span": [
+          9,
+          12
+        ],
+        "target": "的另五篇",
+        "pinyin_syllables": [
+          "de",
+          "ling",
+          "wu",
+          "pian"
+        ],
+        "scheme": "full",
+        "keys": "dlwp",
+        "id": "b36-initials-dev-s186",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s293",
+        "span": [
+          18,
+          22
+        ],
+        "target": "塌缩变可能成为",
+        "pinyin_syllables": [
+          "ta",
+          "suo",
+          "bian",
+          "ke",
+          "neng",
+          "cheng",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "tsbkncw",
+        "id": "b36-initials-test-s293",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s441",
+        "span": [
+          15,
+          17
+        ],
+        "target": "姐夫保罗王子",
+        "pinyin_syllables": [
+          "jie",
+          "fu",
+          "bao",
+          "luo",
+          "wang",
+          "zi"
+        ],
+        "scheme": "full",
+        "keys": "jfblwz",
+        "id": "b36-initials-dev-s441",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s268",
+        "span": [
+          3,
+          6
+        ],
+        "target": "的颜色非常显目",
+        "pinyin_syllables": [
+          "de",
+          "yan",
+          "se",
+          "fei",
+          "chang",
+          "xian",
+          "mu"
+        ],
+        "scheme": "full",
+        "keys": "dysfcxm",
+        "id": "b36-initials-test-s268",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s468",
+        "span": [
+          19,
+          22
+        ],
+        "target": "安顺市的景色",
+        "pinyin_syllables": [
+          "an",
+          "shun",
+          "shi",
+          "de",
+          "jing",
+          "se"
+        ],
+        "scheme": "full",
+        "keys": "assdjs",
+        "id": "b36-initials-test-s468",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s271",
+        "span": [
+          14,
+          17
+        ],
+        "target": "球会历史上最高",
+        "pinyin_syllables": [
+          "qiu",
+          "hui",
+          "li",
+          "shi",
+          "shang",
+          "zui",
+          "gao"
+        ],
+        "scheme": "full",
+        "keys": "qhlsszg",
+        "id": "b36-initials-dev-s271",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s163",
+        "span": [
+          1,
+          2
+        ],
+        "target": "多利纳是",
+        "pinyin_syllables": [
+          "duo",
+          "li",
+          "na",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "dlns",
+        "id": "b36-initials-test-s163",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s83",
+        "span": [
+          1,
+          3
+        ],
+        "target": "这是红军",
+        "pinyin_syllables": [
+          "zhe",
+          "shi",
+          "hong",
+          "jun"
+        ],
+        "scheme": "full",
+        "keys": "zshj",
+        "id": "b36-initials-dev-s83",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s442",
+        "span": [
+          36,
+          38
+        ],
+        "target": "并没有获得",
+        "pinyin_syllables": [
+          "bing",
+          "mei",
+          "you",
+          "huo",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "bmyhd",
+        "id": "b36-initials-dev-s442",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s164",
+        "span": [
+          23,
+          27
+        ],
+        "target": "部份是以孩童为",
+        "pinyin_syllables": [
+          "bu",
+          "fen",
+          "shi",
+          "yi",
+          "hai",
+          "tong",
+          "wei"
+        ],
+        "scheme": "full",
+        "keys": "bfsyhtw",
+        "id": "b36-initials-dev-s164",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s438",
+        "span": [
+          4,
+          6
+        ],
+        "target": "担任公务员",
+        "pinyin_syllables": [
+          "dan",
+          "ren",
+          "gong",
+          "wu",
+          "yuan"
+        ],
+        "scheme": "full",
+        "keys": "drgwy",
+        "id": "b36-initials-dev-s438",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s445",
+        "span": [
+          1,
+          3
+        ],
+        "target": "通常此光束",
+        "pinyin_syllables": [
+          "tong",
+          "chang",
+          "ci",
+          "guang",
+          "shu"
+        ],
+        "scheme": "full",
+        "keys": "tccgs",
+        "id": "b36-initials-dev-s445",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s86",
+        "span": [
+          7,
+          10
+        ],
+        "target": "他在美国巡回",
+        "pinyin_syllables": [
+          "ta",
+          "zai",
+          "mei",
+          "guo",
+          "xun",
+          "hui"
+        ],
+        "scheme": "full",
+        "keys": "tzmgxh",
+        "id": "b36-initials-test-s86",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s1",
+        "span": [
+          3,
+          5
+        ],
+        "target": "这样的处理",
+        "pinyin_syllables": [
+          "zhe",
+          "yang",
+          "de",
+          "chu",
+          "li"
+        ],
+        "scheme": "full",
+        "keys": "zydcl",
+        "id": "b36-initials-test-s1",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s232",
+        "span": [
+          3,
+          4
+        ],
+        "target": "语言简洁",
+        "pinyin_syllables": [
+          "yu",
+          "yan",
+          "jian",
+          "jie"
+        ],
+        "scheme": "full",
+        "keys": "yyjj",
+        "id": "b36-initials-dev-s232",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s214",
+        "span": [
+          7,
+          9
+        ],
+        "target": "一定的规律",
+        "pinyin_syllables": [
+          "yi",
+          "ding",
+          "de",
+          "gui",
+          "lv"
+        ],
+        "scheme": "full",
+        "keys": "yddgl",
+        "id": "b36-initials-dev-s214",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s284",
+        "span": [
+          2,
+          5
+        ],
+        "target": "剑的历史虽",
+        "pinyin_syllables": [
+          "jian",
+          "de",
+          "li",
+          "shi",
+          "sui"
+        ],
+        "scheme": "full",
+        "keys": "jdlss",
+        "id": "b36-initials-test-s284",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s123",
+        "span": [
+          16,
+          20
+        ],
+        "target": "使分行及支行达",
+        "pinyin_syllables": [
+          "shi",
+          "fen",
+          "hang",
+          "ji",
+          "zhi",
+          "hang",
+          "da"
+        ],
+        "scheme": "full",
+        "keys": "sfhjzhd",
+        "id": "b36-initials-dev-s123",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s223",
+        "span": [
+          36,
+          37
+        ],
+        "target": "得名松柏",
+        "pinyin_syllables": [
+          "de",
+          "ming",
+          "song",
+          "bai"
+        ],
+        "scheme": "full",
+        "keys": "dmsb",
+        "id": "b36-initials-test-s223",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s433",
+        "span": [
+          9,
+          11
+        ],
+        "target": "芝加哥大学法",
+        "pinyin_syllables": [
+          "zhi",
+          "jia",
+          "ge",
+          "da",
+          "xue",
+          "fa"
+        ],
+        "scheme": "full",
+        "keys": "zjgdxf",
+        "id": "b36-initials-test-s433",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s458",
+        "span": [
+          5,
+          7
+        ],
+        "target": "的称呼与",
+        "pinyin_syllables": [
+          "de",
+          "cheng",
+          "hu",
+          "yu"
+        ],
+        "scheme": "full",
+        "keys": "dchy",
+        "id": "b36-initials-dev-s458",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s135",
+        "span": [
+          26,
+          28
+        ],
+        "target": "飞行主任教官",
+        "pinyin_syllables": [
+          "fei",
+          "xing",
+          "zhu",
+          "ren",
+          "jiao",
+          "guan"
+        ],
+        "scheme": "full",
+        "keys": "fxzrjg",
+        "id": "b36-initials-dev-s135",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s480",
+        "span": [
+          22,
+          25
+        ],
+        "target": "西南向东北倾斜",
+        "pinyin_syllables": [
+          "xi",
+          "nan",
+          "xiang",
+          "dong",
+          "bei",
+          "qing",
+          "xie"
+        ],
+        "scheme": "full",
+        "keys": "xnxdbqx",
+        "id": "b36-initials-test-s480",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s54",
+        "span": [
+          25,
+          28
+        ],
+        "target": "以实现血糖达标",
+        "pinyin_syllables": [
+          "yi",
+          "shi",
+          "xian",
+          "xue",
+          "tang",
+          "da",
+          "biao"
+        ],
+        "scheme": "full",
+        "keys": "ysxxtdb",
+        "id": "b36-initials-test-s54",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s154",
+        "span": [
+          8,
+          10
+        ],
+        "target": "曾效力纽卡素",
+        "pinyin_syllables": [
+          "ceng",
+          "xiao",
+          "li",
+          "niu",
+          "ka",
+          "su"
+        ],
+        "scheme": "full",
+        "keys": "cxlnks",
+        "id": "b36-initials-dev-s154",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s410",
+        "span": [
+          5,
+          8
+        ],
+        "target": "名的射击能手",
+        "pinyin_syllables": [
+          "ming",
+          "de",
+          "she",
+          "ji",
+          "neng",
+          "shou"
+        ],
+        "scheme": "full",
+        "keys": "mdsjns",
+        "id": "b36-initials-test-s410",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s359",
+        "span": [
+          2,
+          4
+        ],
+        "target": "第二年开始",
+        "pinyin_syllables": [
+          "di",
+          "er",
+          "nian",
+          "kai",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "denks",
+        "id": "b36-initials-dev-s359",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s205",
+        "span": [
+          2,
+          5
+        ],
+        "target": "裁判所的正式",
+        "pinyin_syllables": [
+          "cai",
+          "pan",
+          "suo",
+          "de",
+          "zheng",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "cpsdzs",
+        "id": "b36-initials-dev-s205",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s345",
+        "span": [
+          2,
+          6
+        ],
+        "target": "在月光石上施咒",
+        "pinyin_syllables": [
+          "zai",
+          "yue",
+          "guang",
+          "shi",
+          "shang",
+          "shi",
+          "zhou"
+        ],
+        "scheme": "full",
+        "keys": "zygsssz",
+        "id": "b36-initials-dev-s345",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s280",
+        "span": [
+          5,
+          7
+        ],
+        "target": "前的民意",
+        "pinyin_syllables": [
+          "qian",
+          "de",
+          "min",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "qdmy",
+        "id": "b36-initials-test-s280",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s309",
+        "span": [
+          22,
+          25
+        ],
+        "target": "以及苏丹在不同",
+        "pinyin_syllables": [
+          "yi",
+          "ji",
+          "su",
+          "dan",
+          "zai",
+          "bu",
+          "tong"
+        ],
+        "scheme": "full",
+        "keys": "yjsdzbt",
+        "id": "b36-initials-test-s309",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s67",
+        "span": [
+          24,
+          26
+        ],
+        "target": "各式工艺品",
+        "pinyin_syllables": [
+          "ge",
+          "shi",
+          "gong",
+          "yi",
+          "pin"
+        ],
+        "scheme": "full",
+        "keys": "gsgyp",
+        "id": "b36-initials-dev-s67",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s12",
+        "span": [
+          21,
+          24
+        ],
+        "target": "民航飞机的主要",
+        "pinyin_syllables": [
+          "min",
+          "hang",
+          "fei",
+          "ji",
+          "de",
+          "zhu",
+          "yao"
+        ],
+        "scheme": "full",
+        "keys": "mhfjdzy",
+        "id": "b36-initials-test-s12",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s59",
+        "span": [
+          10,
+          11
+        ],
+        "target": "全线通车",
+        "pinyin_syllables": [
+          "quan",
+          "xian",
+          "tong",
+          "che"
+        ],
+        "scheme": "full",
+        "keys": "qxtc",
+        "id": "b36-initials-dev-s59",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s276",
+        "span": [
+          8,
+          10
+        ],
+        "target": "末端竖立起",
+        "pinyin_syllables": [
+          "mo",
+          "duan",
+          "shu",
+          "li",
+          "qi"
+        ],
+        "scheme": "full",
+        "keys": "mdslq",
+        "id": "b36-initials-test-s276",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s291",
+        "span": [
+          17,
+          21
+        ],
+        "target": "未予以全力袭击",
+        "pinyin_syllables": [
+          "wei",
+          "yu",
+          "yi",
+          "quan",
+          "li",
+          "xi",
+          "ji"
+        ],
+        "scheme": "full",
+        "keys": "wyyqlxj",
+        "id": "b36-initials-test-s291",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s155",
+        "span": [
+          8,
+          11
+        ],
+        "target": "母亲带着三",
+        "pinyin_syllables": [
+          "mu",
+          "qin",
+          "dai",
+          "zhe",
+          "san"
+        ],
+        "scheme": "full",
+        "keys": "mqdzs",
+        "id": "b36-initials-dev-s155",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s437",
+        "span": [
+          3,
+          6
+        ],
+        "target": "内战末年一直留",
+        "pinyin_syllables": [
+          "nei",
+          "zhan",
+          "mo",
+          "nian",
+          "yi",
+          "zhi",
+          "liu"
+        ],
+        "scheme": "full",
+        "keys": "nzmnyzl",
+        "id": "b36-initials-dev-s437",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s215",
+        "span": [
+          6,
+          11
+        ],
+        "target": "是一种发育性的",
+        "pinyin_syllables": [
+          "shi",
+          "yi",
+          "zhong",
+          "fa",
+          "yu",
+          "xing",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "syzfyxd",
+        "id": "b36-initials-dev-s215",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s251",
+        "span": [
+          5,
+          8
+        ],
+        "target": "民营报纸亦于",
+        "pinyin_syllables": [
+          "min",
+          "ying",
+          "bao",
+          "zhi",
+          "yi",
+          "yu"
+        ],
+        "scheme": "full",
+        "keys": "mybzyy",
+        "id": "b36-initials-dev-s251",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s367",
+        "span": [
+          2,
+          4
+        ],
+        "target": "他留学期间",
+        "pinyin_syllables": [
+          "ta",
+          "liu",
+          "xue",
+          "qi",
+          "jian"
+        ],
+        "scheme": "full",
+        "keys": "tlxqj",
+        "id": "b36-initials-test-s367",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s79",
+        "span": [
+          5,
+          8
+        ],
+        "target": "反对政府的监督",
+        "pinyin_syllables": [
+          "fan",
+          "dui",
+          "zheng",
+          "fu",
+          "de",
+          "jian",
+          "du"
+        ],
+        "scheme": "full",
+        "keys": "fdzfdjd",
+        "id": "b36-initials-dev-s79",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s183",
+        "span": [
+          3,
+          5
+        ],
+        "target": "是台湾的",
+        "pinyin_syllables": [
+          "shi",
+          "tai",
+          "wan",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "stwd",
+        "id": "b36-initials-test-s183",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s333",
+        "span": [
+          6,
+          7
+        ],
+        "target": "早年没有",
+        "pinyin_syllables": [
+          "zao",
+          "nian",
+          "mei",
+          "you"
+        ],
+        "scheme": "full",
+        "keys": "znmy",
+        "id": "b36-initials-test-s333",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s368",
+        "span": [
+          6,
+          7
+        ],
+        "target": "继承爸爸",
+        "pinyin_syllables": [
+          "ji",
+          "cheng",
+          "ba",
+          "ba"
+        ],
+        "scheme": "full",
+        "keys": "jcbb",
+        "id": "b36-initials-dev-s368",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s158",
+        "span": [
+          18,
+          22
+        ],
+        "target": "多年生草本植物",
+        "pinyin_syllables": [
+          "duo",
+          "nian",
+          "sheng",
+          "cao",
+          "ben",
+          "zhi",
+          "wu"
+        ],
+        "scheme": "full",
+        "keys": "dnscbzw",
+        "id": "b36-initials-test-s158",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s195",
+        "span": [
+          4,
+          6
+        ],
+        "target": "夕阳照在",
+        "pinyin_syllables": [
+          "xi",
+          "yang",
+          "zhao",
+          "zai"
+        ],
+        "scheme": "full",
+        "keys": "xyzz",
+        "id": "b36-initials-test-s195",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s163",
+        "span": [
+          9,
+          11
+        ],
+        "target": "军事行动以",
+        "pinyin_syllables": [
+          "jun",
+          "shi",
+          "xing",
+          "dong",
+          "yi"
+        ],
+        "scheme": "full",
+        "keys": "jsxdy",
+        "id": "b36-initials-dev-s163",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s324",
+        "span": [
+          1,
+          2
+        ],
+        "target": "平均每户",
+        "pinyin_syllables": [
+          "ping",
+          "jun",
+          "mei",
+          "hu"
+        ],
+        "scheme": "full",
+        "keys": "pjmh",
+        "id": "b36-initials-test-s324",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s112",
+        "span": [
+          9,
+          10
+        ],
+        "target": "北曲杂剧",
+        "pinyin_syllables": [
+          "bei",
+          "qu",
+          "za",
+          "ju"
+        ],
+        "scheme": "full",
+        "keys": "bqzj",
+        "id": "b36-initials-dev-s112",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s397",
+        "span": [
+          11,
+          14
+        ],
+        "target": "一座三层",
+        "pinyin_syllables": [
+          "yi",
+          "zuo",
+          "san",
+          "ceng"
+        ],
+        "scheme": "full",
+        "keys": "yzsc",
+        "id": "b36-initials-test-s397",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s186",
+        "span": [
+          12,
+          14
+        ],
+        "target": "轰炸而中",
+        "pinyin_syllables": [
+          "hong",
+          "zha",
+          "er",
+          "zhong"
+        ],
+        "scheme": "full",
+        "keys": "hzez",
+        "id": "b36-initials-test-s186",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s426",
+        "span": [
+          17,
+          19
+        ],
+        "target": "的电视剧",
+        "pinyin_syllables": [
+          "de",
+          "dian",
+          "shi",
+          "ju"
+        ],
+        "scheme": "full",
+        "keys": "ddsj",
+        "id": "b36-initials-dev-s426",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s132",
+        "span": [
+          2,
+          5
+        ],
+        "target": "众议院共有",
+        "pinyin_syllables": [
+          "zhong",
+          "yi",
+          "yuan",
+          "gong",
+          "you"
+        ],
+        "scheme": "full",
+        "keys": "zyygy",
+        "id": "b36-initials-test-s132",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s255",
+        "span": [
+          2,
+          6
+        ],
+        "target": "和世界上其他的",
+        "pinyin_syllables": [
+          "he",
+          "shi",
+          "jie",
+          "shang",
+          "qi",
+          "ta",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "hsjsqtd",
+        "id": "b36-initials-test-s255",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s230",
+        "span": [
+          1,
+          3
+        ],
+        "target": "他幼年受",
+        "pinyin_syllables": [
+          "ta",
+          "you",
+          "nian",
+          "shou"
+        ],
+        "scheme": "full",
+        "keys": "tyns",
+        "id": "b36-initials-dev-s230",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s420",
+        "span": [
+          14,
+          16
+        ],
+        "target": "以使用真实",
+        "pinyin_syllables": [
+          "yi",
+          "shi",
+          "yong",
+          "zhen",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "ysyzs",
+        "id": "b36-initials-test-s420",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s154",
+        "span": [
+          11,
+          14
+        ],
+        "target": "家庭的女教师",
+        "pinyin_syllables": [
+          "jia",
+          "ting",
+          "de",
+          "nv",
+          "jiao",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "jtdnjs",
+        "id": "b36-initials-test-s154",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s372",
+        "span": [
+          5,
+          7
+        ],
+        "target": "阶级行动的",
+        "pinyin_syllables": [
+          "jie",
+          "ji",
+          "xing",
+          "dong",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "jjxdd",
+        "id": "b36-initials-test-s372",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s111",
+        "span": [
+          2,
+          4
+        ],
+        "target": "事件被称",
+        "pinyin_syllables": [
+          "shi",
+          "jian",
+          "bei",
+          "cheng"
+        ],
+        "scheme": "full",
+        "keys": "sjbc",
+        "id": "b36-initials-test-s111",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s322",
+        "span": [
+          5,
+          6
+        ],
+        "target": "法甲球队",
+        "pinyin_syllables": [
+          "fa",
+          "jia",
+          "qiu",
+          "dui"
+        ],
+        "scheme": "full",
+        "keys": "fjqd",
+        "id": "b36-initials-test-s322",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s425",
+        "span": [
+          15,
+          18
+        ],
+        "target": "上也都夺得",
+        "pinyin_syllables": [
+          "shang",
+          "ye",
+          "dou",
+          "duo",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "syddd",
+        "id": "b36-initials-test-s425",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s218",
+        "span": [
+          20,
+          22
+        ],
+        "target": "构筑岛上工事",
+        "pinyin_syllables": [
+          "gou",
+          "zhu",
+          "dao",
+          "shang",
+          "gong",
+          "shi"
+        ],
+        "scheme": "full",
+        "keys": "gzdsgs",
+        "id": "b36-initials-dev-s218",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s37",
+        "span": [
+          20,
+          21
+        ],
+        "target": "体制改革",
+        "pinyin_syllables": [
+          "ti",
+          "zhi",
+          "gai",
+          "ge"
+        ],
+        "scheme": "full",
+        "keys": "tzgg",
+        "id": "b36-initials-dev-s37",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s254",
+        "span": [
+          2,
+          4
+        ],
+        "target": "这些事件中",
+        "pinyin_syllables": [
+          "zhe",
+          "xie",
+          "shi",
+          "jian",
+          "zhong"
+        ],
+        "scheme": "full",
+        "keys": "zxsjz",
+        "id": "b36-initials-dev-s254",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s7",
+        "span": [
+          17,
+          19
+        ],
+        "target": "现已没落",
+        "pinyin_syllables": [
+          "xian",
+          "yi",
+          "mo",
+          "luo"
+        ],
+        "scheme": "full",
+        "keys": "xyml",
+        "id": "b36-initials-dev-s7",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s272",
+        "span": [
+          2,
+          4
+        ],
+        "target": "个时代的",
+        "pinyin_syllables": [
+          "ge",
+          "shi",
+          "dai",
+          "de"
+        ],
+        "scheme": "full",
+        "keys": "gsdd",
+        "id": "b36-initials-test-s272",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s122",
+        "span": [
+          37,
+          40
+        ],
+        "target": "先写英文",
+        "pinyin_syllables": [
+          "xian",
+          "xie",
+          "ying",
+          "wen"
+        ],
+        "scheme": "full",
+        "keys": "xxyw",
+        "id": "b36-initials-dev-s122",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s347",
+        "span": [
+          1,
+          5
+        ],
+        "target": "她亦曾在芬兰",
+        "pinyin_syllables": [
+          "ta",
+          "yi",
+          "ceng",
+          "zai",
+          "fen",
+          "lan"
+        ],
+        "scheme": "full",
+        "keys": "tyczfl",
+        "id": "b36-initials-test-s347",
+        "family": "initials"
+      },
+      {
+        "source_id": "test-s392",
+        "span": [
+          2,
+          5
+        ],
+        "target": "底色是锈红色",
+        "pinyin_syllables": [
+          "di",
+          "se",
+          "shi",
+          "xiu",
+          "hong",
+          "se"
+        ],
+        "scheme": "full",
+        "keys": "dssxhs",
+        "id": "b36-initials-test-s392",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s364",
+        "span": [
+          12,
+          14
+        ],
+        "target": "威胁西周王朝",
+        "pinyin_syllables": [
+          "wei",
+          "xie",
+          "xi",
+          "zhou",
+          "wang",
+          "chao"
+        ],
+        "scheme": "full",
+        "keys": "wxxzwc",
+        "id": "b36-initials-dev-s364",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s357",
+        "span": [
+          10,
+          12
+        ],
+        "target": "说他喜欢",
+        "pinyin_syllables": [
+          "shuo",
+          "ta",
+          "xi",
+          "huan"
+        ],
+        "scheme": "full",
+        "keys": "stxh",
+        "id": "b36-initials-dev-s357",
+        "family": "initials"
+      },
+      {
+        "source_id": "dev-s491",
+        "span": [
+          6,
+          8
+        ],
+        "target": "国立中央",
+        "pinyin_syllables": [
+          "guo",
+          "li",
+          "zhong",
+          "yang"
+        ],
+        "scheme": "full",
+        "keys": "glzy",
+        "id": "b36-initials-dev-s491",
+        "family": "initials"
+      }
+    ],
+    "xiaohe": [
+      {
+        "source_id": "dev-s20",
+        "span": [
+          11,
+          13
+        ],
+        "target": "警察和暴徒",
+        "pinyin_syllables": [
+          "jing",
+          "cha",
+          "he",
+          "bao",
+          "tu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "jkiahebctu",
+        "id": "b36-xiaohe-dev-s20",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s279",
+        "span": [
+          4,
+          5
+        ],
+        "target": "很远很远",
+        "pinyin_syllables": [
+          "hen",
+          "yuan",
+          "hen",
+          "yuan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "hfyrhfyr",
+        "id": "b36-xiaohe-dev-s279",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s360",
+        "span": [
+          3,
+          6
+        ],
+        "target": "猎户座大星云",
+        "pinyin_syllables": [
+          "lie",
+          "hu",
+          "zuo",
+          "da",
+          "xing",
+          "yun"
+        ],
+        "scheme": "xiaohe",
+        "keys": "lphuzodaxkyy",
+        "id": "b36-xiaohe-test-s360",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s282",
+        "span": [
+          13,
+          15
+        ],
+        "target": "吉川原作没有",
+        "pinyin_syllables": [
+          "ji",
+          "chuan",
+          "yuan",
+          "zuo",
+          "mei",
+          "you"
+        ],
+        "scheme": "xiaohe",
+        "keys": "jiiryrzomwyz",
+        "id": "b36-xiaohe-test-s282",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s447",
+        "span": [
+          7,
+          10
+        ],
+        "target": "是最不适合",
+        "pinyin_syllables": [
+          "shi",
+          "zui",
+          "bu",
+          "shi",
+          "he"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uizvbuuihe",
+        "id": "b36-xiaohe-test-s447",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s117",
+        "span": [
+          3,
+          5
+        ],
+        "target": "在印度西姆拉",
+        "pinyin_syllables": [
+          "zai",
+          "yin",
+          "du",
+          "xi",
+          "mu",
+          "la"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zdybduximula",
+        "id": "b36-xiaohe-test-s117",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s481",
+        "span": [
+          2,
+          4
+        ],
+        "target": "总统只是",
+        "pinyin_syllables": [
+          "zong",
+          "tong",
+          "zhi",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zstsviui",
+        "id": "b36-xiaohe-dev-s481",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s80",
+        "span": [
+          9,
+          13
+        ],
+        "target": "是一种松科植物",
+        "pinyin_syllables": [
+          "shi",
+          "yi",
+          "zhong",
+          "song",
+          "ke",
+          "zhi",
+          "wu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uiyivssskeviwu",
+        "id": "b36-xiaohe-dev-s80",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s385",
+        "span": [
+          5,
+          7
+        ],
+        "target": "组成家庭的",
+        "pinyin_syllables": [
+          "zu",
+          "cheng",
+          "jia",
+          "ting",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zuigjxtkde",
+        "id": "b36-xiaohe-test-s385",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s402",
+        "span": [
+          16,
+          18
+        ],
+        "target": "附加赛取得",
+        "pinyin_syllables": [
+          "fu",
+          "jia",
+          "sai",
+          "qu",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "fujxsdqude",
+        "id": "b36-xiaohe-dev-s402",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s485",
+        "span": [
+          7,
+          8
+        ],
+        "target": "排除观众",
+        "pinyin_syllables": [
+          "pai",
+          "chu",
+          "guan",
+          "zhong"
+        ],
+        "scheme": "xiaohe",
+        "keys": "pdiugrvs",
+        "id": "b36-xiaohe-test-s485",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s328",
+        "span": [
+          1,
+          3
+        ],
+        "target": "普通平民为",
+        "pinyin_syllables": [
+          "pu",
+          "tong",
+          "ping",
+          "min",
+          "wei"
+        ],
+        "scheme": "xiaohe",
+        "keys": "putspkmbww",
+        "id": "b36-xiaohe-dev-s328",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s121",
+        "span": [
+          15,
+          17
+        ],
+        "target": "将其行政",
+        "pinyin_syllables": [
+          "jiang",
+          "qi",
+          "xing",
+          "zheng"
+        ],
+        "scheme": "xiaohe",
+        "keys": "jlqixkvg",
+        "id": "b36-xiaohe-dev-s121",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s105",
+        "span": [
+          2,
+          3
+        ],
+        "target": "方案最终",
+        "pinyin_syllables": [
+          "fang",
+          "an",
+          "zui",
+          "zhong"
+        ],
+        "scheme": "xiaohe",
+        "keys": "fhanzvvs",
+        "id": "b36-xiaohe-dev-s105",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s110",
+        "span": [
+          41,
+          42
+        ],
+        "target": "石油勘探",
+        "pinyin_syllables": [
+          "shi",
+          "you",
+          "kan",
+          "tan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uiyzkjtj",
+        "id": "b36-xiaohe-dev-s110",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s24",
+        "span": [
+          18,
+          19
+        ],
+        "target": "国家宝藏",
+        "pinyin_syllables": [
+          "guo",
+          "jia",
+          "bao",
+          "zang"
+        ],
+        "scheme": "xiaohe",
+        "keys": "gojxbczh",
+        "id": "b36-xiaohe-test-s24",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s142",
+        "span": [
+          7,
+          10
+        ],
+        "target": "亮所安排般",
+        "pinyin_syllables": [
+          "liang",
+          "suo",
+          "an",
+          "pai",
+          "ban"
+        ],
+        "scheme": "xiaohe",
+        "keys": "llsoanpdbj",
+        "id": "b36-xiaohe-dev-s142",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s343",
+        "span": [
+          2,
+          4
+        ],
+        "target": "的历史最早",
+        "pinyin_syllables": [
+          "de",
+          "li",
+          "shi",
+          "zui",
+          "zao"
+        ],
+        "scheme": "xiaohe",
+        "keys": "deliuizvzc",
+        "id": "b36-xiaohe-test-s343",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s294",
+        "span": [
+          7,
+          8
+        ],
+        "target": "离开舰队",
+        "pinyin_syllables": [
+          "li",
+          "kai",
+          "jian",
+          "dui"
+        ],
+        "scheme": "xiaohe",
+        "keys": "likdjmdv",
+        "id": "b36-xiaohe-test-s294",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s105",
+        "span": [
+          11,
+          13
+        ],
+        "target": "但在撤离",
+        "pinyin_syllables": [
+          "dan",
+          "zai",
+          "che",
+          "li"
+        ],
+        "scheme": "xiaohe",
+        "keys": "djzdieli",
+        "id": "b36-xiaohe-test-s105",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s2",
+        "span": [
+          12,
+          14
+        ],
+        "target": "企业界陆续",
+        "pinyin_syllables": [
+          "qi",
+          "ye",
+          "jie",
+          "lu",
+          "xu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "qiyejpluxu",
+        "id": "b36-xiaohe-test-s2",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s381",
+        "span": [
+          26,
+          28
+        ],
+        "target": "感情也可以",
+        "pinyin_syllables": [
+          "gan",
+          "qing",
+          "ye",
+          "ke",
+          "yi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "gjqkyekeyi",
+        "id": "b36-xiaohe-dev-s381",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s9",
+        "span": [
+          1,
+          4
+        ],
+        "target": "这些电话经交换",
+        "pinyin_syllables": [
+          "zhe",
+          "xie",
+          "dian",
+          "hua",
+          "jing",
+          "jiao",
+          "huan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "vexpdmhxjkjnhr",
+        "id": "b36-xiaohe-test-s9",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s220",
+        "span": [
+          15,
+          17
+        ],
+        "target": "包括了一",
+        "pinyin_syllables": [
+          "bao",
+          "kuo",
+          "le",
+          "yi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "bckoleyi",
+        "id": "b36-xiaohe-test-s220",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s250",
+        "span": [
+          6,
+          9
+        ],
+        "target": "往往一般认为她",
+        "pinyin_syllables": [
+          "wang",
+          "wang",
+          "yi",
+          "ban",
+          "ren",
+          "wei",
+          "ta"
+        ],
+        "scheme": "xiaohe",
+        "keys": "whwhyibjrfwwta",
+        "id": "b36-xiaohe-test-s250",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s464",
+        "span": [
+          14,
+          15
+        ],
+        "target": "明朝版图",
+        "pinyin_syllables": [
+          "ming",
+          "chao",
+          "ban",
+          "tu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "mkicbjtu",
+        "id": "b36-xiaohe-dev-s464",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s107",
+        "span": [
+          13,
+          15
+        ],
+        "target": "以陋卷进呈",
+        "pinyin_syllables": [
+          "yi",
+          "lou",
+          "juan",
+          "jin",
+          "cheng"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yilzjrjbig",
+        "id": "b36-xiaohe-dev-s107",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s26",
+        "span": [
+          11,
+          13
+        ],
+        "target": "的人口为",
+        "pinyin_syllables": [
+          "de",
+          "ren",
+          "kou",
+          "wei"
+        ],
+        "scheme": "xiaohe",
+        "keys": "derfkzww",
+        "id": "b36-xiaohe-test-s26",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s38",
+        "span": [
+          12,
+          14
+        ],
+        "target": "在校生的",
+        "pinyin_syllables": [
+          "zai",
+          "xiao",
+          "sheng",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zdxnugde",
+        "id": "b36-xiaohe-dev-s38",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s16",
+        "span": [
+          9,
+          10
+        ],
+        "target": "的入野松原",
+        "pinyin_syllables": [
+          "de",
+          "ru",
+          "ye",
+          "song",
+          "yuan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "deruyessyr",
+        "id": "b36-xiaohe-test-s16",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s139",
+        "span": [
+          33,
+          36
+        ],
+        "target": "国家参与壁球的",
+        "pinyin_syllables": [
+          "guo",
+          "jia",
+          "can",
+          "yu",
+          "bi",
+          "qiu",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "gojxcjyubiqqde",
+        "id": "b36-xiaohe-test-s139",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s34",
+        "span": [
+          12,
+          14
+        ],
+        "target": "东西各一",
+        "pinyin_syllables": [
+          "dong",
+          "xi",
+          "ge",
+          "yi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "dsxigeyi",
+        "id": "b36-xiaohe-dev-s34",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s340",
+        "span": [
+          9,
+          11
+        ],
+        "target": "这种文字",
+        "pinyin_syllables": [
+          "zhe",
+          "zhong",
+          "wen",
+          "zi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "vevswfzi",
+        "id": "b36-xiaohe-test-s340",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s446",
+        "span": [
+          12,
+          15
+        ],
+        "target": "室有关科学技术",
+        "pinyin_syllables": [
+          "shi",
+          "you",
+          "guan",
+          "ke",
+          "xue",
+          "ji",
+          "shu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uiyzgrkextjiuu",
+        "id": "b36-xiaohe-dev-s446",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s467",
+        "span": [
+          16,
+          18
+        ],
+        "target": "跟着皇父",
+        "pinyin_syllables": [
+          "gen",
+          "zhe",
+          "huang",
+          "fu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "gfvehlfu",
+        "id": "b36-xiaohe-dev-s467",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s215",
+        "span": [
+          3,
+          6
+        ],
+        "target": "种解释来自",
+        "pinyin_syllables": [
+          "zhong",
+          "jie",
+          "shi",
+          "lai",
+          "zi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "vsjpuildzi",
+        "id": "b36-xiaohe-test-s215",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s320",
+        "span": [
+          16,
+          18
+        ],
+        "target": "改良过的",
+        "pinyin_syllables": [
+          "gai",
+          "liang",
+          "guo",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "gdllgode",
+        "id": "b36-xiaohe-test-s320",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s377",
+        "span": [
+          3,
+          5
+        ],
+        "target": "是台湾对于",
+        "pinyin_syllables": [
+          "shi",
+          "tai",
+          "wan",
+          "dui",
+          "yu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uitdwjdvyu",
+        "id": "b36-xiaohe-dev-s377",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s287",
+        "span": [
+          10,
+          12
+        ],
+        "target": "丰臣秀次后",
+        "pinyin_syllables": [
+          "feng",
+          "chen",
+          "xiu",
+          "ci",
+          "hou"
+        ],
+        "scheme": "xiaohe",
+        "keys": "fgifxqcihz",
+        "id": "b36-xiaohe-test-s287",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s73",
+        "span": [
+          15,
+          17
+        ],
+        "target": "一世准备让",
+        "pinyin_syllables": [
+          "yi",
+          "shi",
+          "zhun",
+          "bei",
+          "rang"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yiuivybwrh",
+        "id": "b36-xiaohe-test-s73",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s236",
+        "span": [
+          11,
+          13
+        ],
+        "target": "的组合规律",
+        "pinyin_syllables": [
+          "de",
+          "zu",
+          "he",
+          "gui",
+          "lv"
+        ],
+        "scheme": "xiaohe",
+        "keys": "dezuhegvlv",
+        "id": "b36-xiaohe-dev-s236",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s177",
+        "span": [
+          10,
+          12
+        ],
+        "target": "扩展到印第安",
+        "pinyin_syllables": [
+          "kuo",
+          "zhan",
+          "dao",
+          "yin",
+          "di",
+          "an"
+        ],
+        "scheme": "xiaohe",
+        "keys": "kovjdcybdian",
+        "id": "b36-xiaohe-dev-s177",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s189",
+        "span": [
+          10,
+          13
+        ],
+        "target": "厅授予广东省",
+        "pinyin_syllables": [
+          "ting",
+          "shou",
+          "yu",
+          "guang",
+          "dong",
+          "sheng"
+        ],
+        "scheme": "xiaohe",
+        "keys": "tkuzyugldsug",
+        "id": "b36-xiaohe-test-s189",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s249",
+        "span": [
+          30,
+          33
+        ],
+        "target": "可使用不同的",
+        "pinyin_syllables": [
+          "ke",
+          "shi",
+          "yong",
+          "bu",
+          "tong",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "keuiysbutsde",
+        "id": "b36-xiaohe-test-s249",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s57",
+        "span": [
+          2,
+          5
+        ],
+        "target": "的任务重心就是",
+        "pinyin_syllables": [
+          "de",
+          "ren",
+          "wu",
+          "zhong",
+          "xin",
+          "jiu",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "derfwuvsxbjqui",
+        "id": "b36-xiaohe-test-s57",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s62",
+        "span": [
+          15,
+          17
+        ],
+        "target": "了河流地貌",
+        "pinyin_syllables": [
+          "le",
+          "he",
+          "liu",
+          "di",
+          "mao"
+        ],
+        "scheme": "xiaohe",
+        "keys": "lehelqdimc",
+        "id": "b36-xiaohe-test-s62",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s21",
+        "span": [
+          5,
+          8
+        ],
+        "target": "的中间数为",
+        "pinyin_syllables": [
+          "de",
+          "zhong",
+          "jian",
+          "shu",
+          "wei"
+        ],
+        "scheme": "xiaohe",
+        "keys": "devsjmuuww",
+        "id": "b36-xiaohe-dev-s21",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s460",
+        "span": [
+          8,
+          9
+        ],
+        "target": "和马利迪莫",
+        "pinyin_syllables": [
+          "he",
+          "ma",
+          "li",
+          "di",
+          "mo"
+        ],
+        "scheme": "xiaohe",
+        "keys": "hemalidimo",
+        "id": "b36-xiaohe-test-s460",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s436",
+        "span": [
+          7,
+          8
+        ],
+        "target": "皮克特生",
+        "pinyin_syllables": [
+          "pi",
+          "ke",
+          "te",
+          "sheng"
+        ],
+        "scheme": "xiaohe",
+        "keys": "piketeug",
+        "id": "b36-xiaohe-dev-s436",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s256",
+        "span": [
+          13,
+          16
+        ],
+        "target": "回顾民众的真实",
+        "pinyin_syllables": [
+          "hui",
+          "gu",
+          "min",
+          "zhong",
+          "de",
+          "zhen",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "hvgumbvsdevfui",
+        "id": "b36-xiaohe-dev-s256",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s86",
+        "span": [
+          21,
+          23
+        ],
+        "target": "人移民法案",
+        "pinyin_syllables": [
+          "ren",
+          "yi",
+          "min",
+          "fa",
+          "an"
+        ],
+        "scheme": "xiaohe",
+        "keys": "rfyimbfaan",
+        "id": "b36-xiaohe-dev-s86",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s492",
+        "span": [
+          11,
+          13
+        ],
+        "target": "然而关键人物",
+        "pinyin_syllables": [
+          "ran",
+          "er",
+          "guan",
+          "jian",
+          "ren",
+          "wu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "rjergrjmrfwu",
+        "id": "b36-xiaohe-test-s492",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s89",
+        "span": [
+          8,
+          13
+        ],
+        "target": "又找了几任情人",
+        "pinyin_syllables": [
+          "you",
+          "zhao",
+          "le",
+          "ji",
+          "ren",
+          "qing",
+          "ren"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yzvclejirfqkrf",
+        "id": "b36-xiaohe-test-s89",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s394",
+        "span": [
+          5,
+          6
+        ],
+        "target": "为九三五",
+        "pinyin_syllables": [
+          "wei",
+          "jiu",
+          "san",
+          "wu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "wwjqsjwu",
+        "id": "b36-xiaohe-dev-s394",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s452",
+        "span": [
+          4,
+          6
+        ],
+        "target": "喜爱研究历史",
+        "pinyin_syllables": [
+          "xi",
+          "ai",
+          "yan",
+          "jiu",
+          "li",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "xiaiyjjqliui",
+        "id": "b36-xiaohe-dev-s452",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s395",
+        "span": [
+          6,
+          8
+        ],
+        "target": "坐落于中国",
+        "pinyin_syllables": [
+          "zuo",
+          "luo",
+          "yu",
+          "zhong",
+          "guo"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zoloyuvsgo",
+        "id": "b36-xiaohe-test-s395",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s216",
+        "span": [
+          2,
+          4
+        ],
+        "target": "项分析否定",
+        "pinyin_syllables": [
+          "xiang",
+          "fen",
+          "xi",
+          "fou",
+          "ding"
+        ],
+        "scheme": "xiaohe",
+        "keys": "xlffxifzdk",
+        "id": "b36-xiaohe-test-s216",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s266",
+        "span": [
+          22,
+          24
+        ],
+        "target": "于新兴的",
+        "pinyin_syllables": [
+          "yu",
+          "xin",
+          "xing",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yuxbxkde",
+        "id": "b36-xiaohe-dev-s266",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s376",
+        "span": [
+          4,
+          7
+        ],
+        "target": "全美第二历史",
+        "pinyin_syllables": [
+          "quan",
+          "mei",
+          "di",
+          "er",
+          "li",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "qrmwdierliui",
+        "id": "b36-xiaohe-test-s376",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s225",
+        "span": [
+          14,
+          17
+        ],
+        "target": "长男在满洲出生",
+        "pinyin_syllables": [
+          "zhang",
+          "nan",
+          "zai",
+          "man",
+          "zhou",
+          "chu",
+          "sheng"
+        ],
+        "scheme": "xiaohe",
+        "keys": "vhnjzdmjvziuug",
+        "id": "b36-xiaohe-test-s225",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s444",
+        "span": [
+          6,
+          9
+        ],
+        "target": "单模光纤是",
+        "pinyin_syllables": [
+          "dan",
+          "mo",
+          "guang",
+          "xian",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "djmoglxmui",
+        "id": "b36-xiaohe-dev-s444",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s29",
+        "span": [
+          10,
+          12
+        ],
+        "target": "时的人口",
+        "pinyin_syllables": [
+          "shi",
+          "de",
+          "ren",
+          "kou"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uiderfkz",
+        "id": "b36-xiaohe-test-s29",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s159",
+        "span": [
+          5,
+          8
+        ],
+        "target": "制定外交政策是",
+        "pinyin_syllables": [
+          "zhi",
+          "ding",
+          "wai",
+          "jiao",
+          "zheng",
+          "ce",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "vidkwdjnvgceui",
+        "id": "b36-xiaohe-test-s159",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s352",
+        "span": [
+          27,
+          29
+        ],
+        "target": "更为古老的",
+        "pinyin_syllables": [
+          "geng",
+          "wei",
+          "gu",
+          "lao",
+          "de"
+        ],
+        "scheme": "xiaohe",
+        "keys": "ggwwgulcde",
+        "id": "b36-xiaohe-test-s352",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s49",
+        "span": [
+          12,
+          13
+        ],
+        "target": "受到搁浅",
+        "pinyin_syllables": [
+          "shou",
+          "dao",
+          "ge",
+          "qian"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uzdcgeqm",
+        "id": "b36-xiaohe-test-s49",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s388",
+        "span": [
+          2,
+          3
+        ],
+        "target": "民国时期",
+        "pinyin_syllables": [
+          "min",
+          "guo",
+          "shi",
+          "qi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "mbgouiqi",
+        "id": "b36-xiaohe-dev-s388",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s176",
+        "span": [
+          19,
+          21
+        ],
+        "target": "运动的概念",
+        "pinyin_syllables": [
+          "yun",
+          "dong",
+          "de",
+          "gai",
+          "nian"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yydsdegdnm",
+        "id": "b36-xiaohe-dev-s176",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s192",
+        "span": [
+          3,
+          4
+        ],
+        "target": "友邦保险",
+        "pinyin_syllables": [
+          "you",
+          "bang",
+          "bao",
+          "xian"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yzbhbcxm",
+        "id": "b36-xiaohe-dev-s192",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s296",
+        "span": [
+          1,
+          3
+        ],
+        "target": "次年司马炎",
+        "pinyin_syllables": [
+          "ci",
+          "nian",
+          "si",
+          "ma",
+          "yan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "cinmsimayj",
+        "id": "b36-xiaohe-dev-s296",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s149",
+        "span": [
+          3,
+          5
+        ],
+        "target": "统治时间是",
+        "pinyin_syllables": [
+          "tong",
+          "zhi",
+          "shi",
+          "jian",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "tsviuijmui",
+        "id": "b36-xiaohe-dev-s149",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s423",
+        "span": [
+          4,
+          6
+        ],
+        "target": "为青光石",
+        "pinyin_syllables": [
+          "wei",
+          "qing",
+          "guang",
+          "shi"
+        ],
+        "scheme": "xiaohe",
+        "keys": "wwqkglui",
+        "id": "b36-xiaohe-test-s423",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s468",
+        "span": [
+          9,
+          11
+        ],
+        "target": "距西安站",
+        "pinyin_syllables": [
+          "ju",
+          "xi",
+          "an",
+          "zhan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "juxianvj",
+        "id": "b36-xiaohe-dev-s468",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s191",
+        "span": [
+          3,
+          5
+        ],
+        "target": "属多孔菌科",
+        "pinyin_syllables": [
+          "shu",
+          "duo",
+          "kong",
+          "jun",
+          "ke"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uudoksjyke",
+        "id": "b36-xiaohe-test-s191",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s224",
+        "span": [
+          22,
+          24
+        ],
+        "target": "再度回到满洲",
+        "pinyin_syllables": [
+          "zai",
+          "du",
+          "hui",
+          "dao",
+          "man",
+          "zhou"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zdduhvdcmjvz",
+        "id": "b36-xiaohe-test-s224",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s248",
+        "span": [
+          1,
+          4
+        ],
+        "target": "在植物的帮助",
+        "pinyin_syllables": [
+          "zai",
+          "zhi",
+          "wu",
+          "de",
+          "bang",
+          "zhu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zdviwudebhvu",
+        "id": "b36-xiaohe-test-s248",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s281",
+        "span": [
+          1,
+          4
+        ],
+        "target": "许多美国报纸因",
+        "pinyin_syllables": [
+          "xu",
+          "duo",
+          "mei",
+          "guo",
+          "bao",
+          "zhi",
+          "yin"
+        ],
+        "scheme": "xiaohe",
+        "keys": "xudomwgobcviyb",
+        "id": "b36-xiaohe-test-s281",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s283",
+        "span": [
+          6,
+          9
+        ],
+        "target": "省宜章县下辖",
+        "pinyin_syllables": [
+          "sheng",
+          "yi",
+          "zhang",
+          "xian",
+          "xia",
+          "xia"
+        ],
+        "scheme": "xiaohe",
+        "keys": "ugyivhxmxxxx",
+        "id": "b36-xiaohe-test-s283",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s30",
+        "span": [
+          9,
+          12
+        ],
+        "target": "间人口上升了",
+        "pinyin_syllables": [
+          "jian",
+          "ren",
+          "kou",
+          "shang",
+          "sheng",
+          "le"
+        ],
+        "scheme": "xiaohe",
+        "keys": "jmrfkzuhugle",
+        "id": "b36-xiaohe-test-s30",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s374",
+        "span": [
+          25,
+          27
+        ],
+        "target": "担任美国证监",
+        "pinyin_syllables": [
+          "dan",
+          "ren",
+          "mei",
+          "guo",
+          "zheng",
+          "jian"
+        ],
+        "scheme": "xiaohe",
+        "keys": "djrfmwgovgjm",
+        "id": "b36-xiaohe-test-s374",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s277",
+        "span": [
+          4,
+          6
+        ],
+        "target": "一片热带",
+        "pinyin_syllables": [
+          "yi",
+          "pian",
+          "re",
+          "dai"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yipmredd",
+        "id": "b36-xiaohe-test-s277",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s237",
+        "span": [
+          12,
+          14
+        ],
+        "target": "教区中教友",
+        "pinyin_syllables": [
+          "jiao",
+          "qu",
+          "zhong",
+          "jiao",
+          "you"
+        ],
+        "scheme": "xiaohe",
+        "keys": "jnquvsjnyz",
+        "id": "b36-xiaohe-test-s237",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s221",
+        "span": [
+          21,
+          23
+        ],
+        "target": "无休止争斗",
+        "pinyin_syllables": [
+          "wu",
+          "xiu",
+          "zhi",
+          "zheng",
+          "dou"
+        ],
+        "scheme": "xiaohe",
+        "keys": "wuxqvivgdz",
+        "id": "b36-xiaohe-test-s221",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s35",
+        "span": [
+          5,
+          8
+        ],
+        "target": "个网球场和",
+        "pinyin_syllables": [
+          "ge",
+          "wang",
+          "qiu",
+          "chang",
+          "he"
+        ],
+        "scheme": "xiaohe",
+        "keys": "gewhqqihhe",
+        "id": "b36-xiaohe-test-s35",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s56",
+        "span": [
+          14,
+          17
+        ],
+        "target": "首映的一部",
+        "pinyin_syllables": [
+          "shou",
+          "ying",
+          "de",
+          "yi",
+          "bu"
+        ],
+        "scheme": "xiaohe",
+        "keys": "uzykdeyibu",
+        "id": "b36-xiaohe-test-s56",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s24",
+        "span": [
+          4,
+          7
+        ],
+        "target": "全线共设有车站",
+        "pinyin_syllables": [
+          "quan",
+          "xian",
+          "gong",
+          "she",
+          "you",
+          "che",
+          "zhan"
+        ],
+        "scheme": "xiaohe",
+        "keys": "qrxmgsueyzievj",
+        "id": "b36-xiaohe-dev-s24",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s435",
+        "span": [
+          9,
+          12
+        ],
+        "target": "也可以感染病毒",
+        "pinyin_syllables": [
+          "ye",
+          "ke",
+          "yi",
+          "gan",
+          "ran",
+          "bing",
+          "du"
+        ],
+        "scheme": "xiaohe",
+        "keys": "yekeyigjrjbkdu",
+        "id": "b36-xiaohe-dev-s435",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s208",
+        "span": [
+          11,
+          13
+        ],
+        "target": "路上也被",
+        "pinyin_syllables": [
+          "lu",
+          "shang",
+          "ye",
+          "bei"
+        ],
+        "scheme": "xiaohe",
+        "keys": "luuhyebw",
+        "id": "b36-xiaohe-test-s208",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s165",
+        "span": [
+          2,
+          3
+        ],
+        "target": "历史记载",
+        "pinyin_syllables": [
+          "li",
+          "shi",
+          "ji",
+          "zai"
+        ],
+        "scheme": "xiaohe",
+        "keys": "liuijizd",
+        "id": "b36-xiaohe-dev-s165",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "dev-s237",
+        "span": [
+          10,
+          12
+        ],
+        "target": "等都不会",
+        "pinyin_syllables": [
+          "deng",
+          "dou",
+          "bu",
+          "hui"
+        ],
+        "scheme": "xiaohe",
+        "keys": "dgdzbuhv",
+        "id": "b36-xiaohe-dev-s237",
+        "family": "xiaohe"
+      },
+      {
+        "source_id": "test-s40",
+        "span": [
+          7,
+          11
+        ],
+        "target": "在南非对印度人",
+        "pinyin_syllables": [
+          "zai",
+          "nan",
+          "fei",
+          "dui",
+          "yin",
+          "du",
+          "ren"
+        ],
+        "scheme": "xiaohe",
+        "keys": "zdnjfwdvybdurf",
+        "id": "b36-xiaohe-test-s40",
+        "family": "xiaohe"
+      }
+    ]
+  },
+  "pronunciation_review": {
+    "original_fixture_sha256": "40f651e87b18d43da0b417df6c60d0c07cebdca5e5db8561dd73db0e98716787",
+    "method": "Check for discrepancies against the bundled upstream phrase readings; verify flagged words in their source context. This does not establish the accuracy of every remaining code. Engine ranking was not used to select readings.",
+    "cases_screened": 400,
+    "cases_with_phrase_reference": 383,
+    "retained_flagged_source_ids": {
+      "test-s123": "间接地 ends with the adverbial particle 地 (de).",
+      "test-s308": "说明了 ends with the particle 了 (le)."
+    },
+    "references": {
+      "甘地": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=69757&la=0&powerMode=0",
+      "厦门": "https://www.xmta.org.cn/wp-content/uploads/2021/07/Guidelines-for-English-Translation-of-Public-Signs-Part-1-General-Rules.pdf",
+      "着手": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=118968&la=0&powerMode=0",
+      "没落": "https://dict.revised.moe.edu.tw/dictView.jsp?ID=27672&q=1&word=%E8%90%BD"
+    },
+    "corrections": [
+      {
+        "id": "b36-proper-name-test-s43",
+        "before_keys": "gande",
+        "after_keys": "gandi",
+        "previous_syllables": [
+          "gan",
+          "de"
+        ],
+        "context_review": [
+          "甘地"
+        ]
+      },
+      {
+        "id": "b36-proper-name-test-s263",
+        "before_keys": "shamen",
+        "after_keys": "xiamen",
+        "previous_syllables": [
+          "sha",
+          "men"
+        ],
+        "context_review": [
+          "厦门"
+        ]
+      },
+      {
+        "id": "b36-sentence-test-s177",
+        "before_keys": "detashenkuergantajikezizhixian",
+        "after_keys": "detashikuergantajikezizhixian",
+        "previous_syllables": [
+          "de",
+          "ta",
+          "shen",
+          "ku",
+          "er",
+          "gan",
+          "ta",
+          "ji",
+          "ke",
+          "zi",
+          "zhi",
+          "xian"
+        ],
+        "context_review": [
+          "塔什库尔干"
+        ]
+      },
+      {
+        "id": "b36-sentence-test-s212",
+        "before_keys": "zhujiaohuozhexuanzeyouxitigong",
+        "after_keys": "zhujuehuozhexuanzeyouxitigong",
+        "previous_syllables": [
+          "zhu",
+          "jiao",
+          "huo",
+          "zhe",
+          "xuan",
+          "ze",
+          "you",
+          "xi",
+          "ti",
+          "gong"
+        ],
+        "context_review": [
+          "主角"
+        ]
+      },
+      {
+        "id": "b36-sentence-test-s197",
+        "before_keys": "dequtieluyunliangzhunian",
+        "after_keys": "diqutieluyunliangzhunian",
+        "previous_syllables": [
+          "de",
+          "qu",
+          "tie",
+          "lu",
+          "yun",
+          "liang",
+          "zhu",
+          "nian"
+        ],
+        "context_review": [
+          "地区"
+        ]
+      },
+      {
+        "id": "b36-sentence-test-s363",
+        "before_keys": "qizaoqizheshoukaishixiewenzhang",
+        "after_keys": "qizaoqizhuoshoukaishixiewenzhang",
+        "previous_syllables": [
+          "qi",
+          "zao",
+          "qi",
+          "zhe",
+          "shou",
+          "kai",
+          "shi",
+          "xie",
+          "wen",
+          "zhang"
+        ],
+        "context_review": [
+          "着手"
+        ]
+      },
+      {
+        "id": "b36-sentence-dev-s462",
+        "before_keys": "chiyoudanweitaiwanyinxingduiguji",
+        "after_keys": "chiyoudanweitaiwanyinhangduiguji",
+        "previous_syllables": [
+          "chi",
+          "you",
+          "dan",
+          "wei",
+          "tai",
+          "wan",
+          "yin",
+          "xing",
+          "dui",
+          "gu",
+          "ji"
+        ],
+        "context_review": [
+          "台湾银行"
+        ]
+      },
+      {
+        "id": "b36-full-dev-s74",
+        "before_keys": "yinkaishideyinle",
+        "after_keys": "yinkaishideyinyue",
+        "previous_syllables": [
+          "yin",
+          "kai",
+          "shi",
+          "de",
+          "yin",
+          "le"
+        ],
+        "context_review": [
+          "音乐"
+        ]
+      },
+      {
+        "id": "b36-full-test-s358",
+        "before_keys": "deyinlezongjian",
+        "after_keys": "deyinyuezongjian",
+        "previous_syllables": [
+          "de",
+          "yin",
+          "le",
+          "zong",
+          "jian"
+        ],
+        "context_review": [
+          "音乐总监"
+        ]
+      },
+      {
+        "id": "b36-full-test-s424",
+        "before_keys": "kongzhongxingsu",
+        "after_keys": "kongzhongxingxiu",
+        "previous_syllables": [
+          "kong",
+          "zhong",
+          "xing",
+          "su"
+        ],
+        "context_review": [
+          "星宿"
+        ]
+      },
+      {
+        "id": "b36-full-test-s476",
+        "before_keys": "zhongdingyucongju",
+        "after_keys": "chongdingyucongju",
+        "previous_syllables": [
+          "zhong",
+          "ding",
+          "yu",
+          "cong",
+          "ju"
+        ],
+        "context_review": [
+          "Excerpt starts within 多重定语从句"
+        ]
+      },
+      {
+        "id": "b36-initials-dev-s123",
+        "before_keys": "sfxjzxd",
+        "after_keys": "sfhjzhd",
+        "previous_syllables": [
+          "shi",
+          "fen",
+          "xing",
+          "ji",
+          "zhi",
+          "xing",
+          "da"
+        ],
+        "context_review": [
+          "银行分行",
+          "银行支行"
+        ]
+      },
+      {
+        "id": "b36-initials-dev-s7",
+        "before_keys": "xyml",
+        "after_keys": "xyml",
+        "previous_syllables": [
+          "xian",
+          "yi",
+          "mei",
+          "luo"
+        ],
+        "context_review": [
+          "没落"
+        ]
+      },
+      {
+        "id": "b36-xiaohe-test-s24",
+        "before_keys": "gojxbcch",
+        "after_keys": "gojxbczh",
+        "previous_syllables": [
+          "guo",
+          "jia",
+          "bao",
+          "cang"
+        ],
+        "context_review": [
+          "国家宝藏"
+        ]
+      },
+      {
+        "id": "b36-xiaohe-test-s62",
+        "before_keys": "lehelqdemc",
+        "after_keys": "lehelqdimc",
+        "previous_syllables": [
+          "le",
+          "he",
+          "liu",
+          "de",
+          "mao"
+        ],
+        "context_review": [
+          "河流地貌"
+        ]
+      }
+    ]
+  }
+}

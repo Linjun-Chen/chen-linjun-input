@@ -20,14 +20,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.35
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.36
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.35'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.36'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -74,6 +74,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 `ime-selftest.tsv`、`ime-holdout.tsv` 和 `ime-holdout-v2.tsv` 分别包含 30、20 和 40 条样本，覆盖日常表达、人名地名、术语、简拼、中英混输和长句。旧独立集的「重复校验」使用 `chongfujiaoyan`。每句先预热一次，再取三次耗时的中位数。计时从首个引擎按键到读出前 50 名候选。每组的首句计入命中率，其余样本计算 P50、P90 和总体标准差。候选排名从 1 开始，`null` 表示前 50 名中未找到。
 
 `ime-inline-mixed.tsv` 另测 13 条整句混输，结果见报告的 `inline_mixed`。对比版本时，先核对三组原语料的 SHA-256 和万象开关，再比首选和前七命中。用相同设置回放 [中文和英文保护样本](tests/ime-inline-mixed-guards.tsv)，逐项核对旧版首选。
+
+小鹤双拼候选去重有一条真机回归。在安装万象组句的隔离测试版里，等首页显示「键盘已就绪」后切到小鹤，输入 `ujmduinjjivzde`。候选栏应只显示一个 `⛰️`，空格提交「山脉是南极洲的」。按 [beta.36 自测说明](BETA-36.md) 使用独立词库和空白学习状态。
 
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 

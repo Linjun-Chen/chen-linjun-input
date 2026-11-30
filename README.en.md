@@ -10,7 +10,7 @@ The beta.28 source bundles additional idioms, proverbs, phrases, names, places a
 
 The isolated beta.29 preview supports mixed Chinese and English sentences in Full Pinyin. In **Practice**, type `jidelianjieusbtiaoshi` to select 记得连接 USB 调试. For two-letter acronyms, use capitals as in `woxuyaotijiaoPR`. [Test results in Chinese](unified/BETA-29.md)
 
-The isolated beta.35 preview adds whole-sentence choices and improves two confirmed English spelling cases. [Preview and test guide](unified/BETA-35.md#english)
+The isolated beta.36 preview fixes duplicate Xiaohe candidates and adds 400 independent typing cases. [Preview and test guide](unified/BETA-36.md#english)
 
 In the isolated beta.30 preview, both voice entry points insert the original transcript first. Tap **Format** on the keyboard to tidy it, **Term suggestions** to review individual changes, and **Restore original** to undo the edit. If the editor can no longer locate the transcript, copy the draft from the preview.
 
