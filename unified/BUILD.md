@@ -52,7 +52,7 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 
 USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` 核对手机上的副本。若与电脑端的 SHA-256 不一致，可用 `adb -s SERIAL push -Z LOCAL_PATH DEVICE_PATH` 关闭传输压缩重试，再核对校验值。
 
-复跑真机对照时，每次给临时状态目录和测试按键文件加同一个唯一标记。移出学习文件后校验备份，确认测试状态为空。跑完后还原原测试设置并核对文件哈希，再开始下一组。
+复跑真机对照时，每次给临时状态目录和测试按键文件加同一个唯一标记。移出学习文件后校验备份，确认测试状态为空。跑完后还原原测试设置并核对文件哈希，再开始下一组。用 `uiautomator dump` 切换方案前先结束候选观察器，再重新开启观察器做点击测试。
 
 准备生成工程后，从源码根目录运行文字整理测试。以下命令适用于 Windows、macOS 和 Linux 的 JDK 21。
 
