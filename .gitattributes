@@ -2,3 +2,7 @@
 unified/dictionaries/*.dict.yaml text eol=lf
 unified/dictionaries/*.txt text eol=lf
 unified/dictionaries/*.json text eol=lf
+
+# Packaged keyboard and test assets retain their checked-in bytes.
+unified/keyboard/** -text
+unified/res-selftest/** -text
