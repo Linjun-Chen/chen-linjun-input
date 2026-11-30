@@ -1,0 +1,4 @@
+# Dictionary checksums are calculated from the LF-encoded source files.
+unified/dictionaries/*.dict.yaml text eol=lf
+unified/dictionaries/*.txt text eol=lf
+unified/dictionaries/*.json text eol=lf

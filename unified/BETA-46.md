@@ -20,6 +20,8 @@ python unified/build_exact_dictionary.py --extend-existing --prior-apk PATH_TO_B
 
 「钟山公园」与「中山公园」同音。扩词草案在两种编码下都将它放在第八位，本版暂缓收录，保留现有首屏的顺序。
 
+Git 检出词库时会保留 LF 换行，包括 Windows 开启 `core.autocrlf=true` 的环境。校验值对应仓库中词库文件的原始字节。
+
 ## English
 
 The isolated beta.46 preview adds 948 exact-code word forms and 21 reusable phrases for sentence composition in Full Pinyin and Xiaohe.
@@ -29,3 +31,5 @@ The isolated beta.46 preview adds 948 exact-code word forms and 21 reusable phra
 3. Type the complete code for a new word. Try `tongbujiekou` for 同步接口. Clear the composition first if it includes a space or a manually entered syllable separator.
 
 Compare beta.45 and beta.46 with the same keystrokes, empty learning data and the same grammar file. Reset the composition before every item. The fixtures cover alternate readings, new words, prefixes and explicit syllable boundaries. Use the command above with the beta.45 APK and the pinned source files to regenerate the tables. [Sentence cases](tests/keyboard-b46-holdout.json) · [Vocabulary cases](tests/keyboard-b46-catalog.json) · [Source checksums](dictionaries/exact-words.json)
+
+Git keeps LF line endings for the dictionary files, including Windows checkouts with `core.autocrlf=true`. The checksums cover the original file bytes.
