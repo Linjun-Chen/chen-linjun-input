@@ -12,7 +12,9 @@ function M.func(input, env)
         if explain then
             local genuine = cand:get_genuine()
             local kind = genuine.type
-            if kind == "user_phrase" or kind == "user_table" then
+            if cand.type == "suishen_reviewed_initials" then
+                origin = "dictionary"
+            elseif kind == "user_phrase" or kind == "user_table" then
                 local phrase = genuine:to_phrase()
                 local count = phrase and phrase.entry.commit_count or 0
                 if not private then origin = "user:" .. math.max(0, count) end

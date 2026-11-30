@@ -1,0 +1,503 @@
+{
+  "method": "Frozen review of everyday phrases displaced by imported topic terms",
+  "baseline_apk_sha256": "8f9a079f125a349276b23caf0e621d0d91bca73f5359048a7636d67b98e9b0bf",
+  "cases": [
+    {
+      "id": "cnsqj-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "从那时起就",
+      "keys": "cnsqj",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "cnsqj-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "侧脑室前角",
+      "keys": "cnsqj",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "cnsqj-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "侧脑室前角",
+      "keys": "cenaoshiqianjiao",
+      "preserve_first_page": true
+    },
+    {
+      "id": "cnsqj-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "侧脑室前角",
+      "keys": "cencuiqmjn",
+      "preserve_first_page": true
+    },
+    {
+      "id": "gzdms-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "工作的模式",
+      "keys": "gzdms",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "gzdms-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "冠状动脉术",
+      "keys": "gzdms",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "gzdms-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "冠状动脉术",
+      "keys": "guanzhuangdongmaishu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "gzdms-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "冠状动脉术",
+      "keys": "grvldsmduu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "hdjjs-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "回到家就是",
+      "keys": "hdjjs",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "hdjjs-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "环丁基甲酸",
+      "keys": "hdjjs",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "hdjjs-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "环丁基甲酸",
+      "keys": "huandingjijiasuan",
+      "preserve_first_page": true
+    },
+    {
+      "id": "hdjjs-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "环丁基甲酸",
+      "keys": "hrdkjijxsr",
+      "preserve_first_page": true
+    },
+    {
+      "id": "xxjlb-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "学校俱乐部",
+      "keys": "xxjlb",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "xxjlb-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "溴硝基联苯",
+      "keys": "xxjlb",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "xxjlb-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "溴硝基联苯",
+      "keys": "xiuxiaojilianben",
+      "preserve_first_page": true
+    },
+    {
+      "id": "xxjlb-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "溴硝基联苯",
+      "keys": "xqxnjilmbf",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgkzq-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "这个控制器",
+      "keys": "zgkzq",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "zgkzq-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "子宫扩张器",
+      "keys": "zgkzq",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "zgkzq-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "子宫扩张器",
+      "keys": "zigongkuozhangqi",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgkzq-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "子宫扩张器",
+      "keys": "zigskovhqi",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgqqs-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "这个恰恰是",
+      "keys": "zgqqs",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "zgqqs-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "子宫全切术",
+      "keys": "zgqqs",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "zgqqs-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "子宫全切术",
+      "keys": "zigongquanqieshu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgqqs-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "子宫全切术",
+      "keys": "zigsqrqpuu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgsjtcs-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "这个时间通常是",
+      "keys": "zgsjtcs",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "zgsjtcs-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "坐骨神经探查术",
+      "keys": "zgsjtcs",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "zgsjtcs-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "坐骨神经探查术",
+      "keys": "zuogushenjingtanchashu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgsjtcs-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "坐骨神经探查术",
+      "keys": "zoguufjktjiauu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgjkzs-daily-initials",
+      "family": "daily-initials",
+      "scheme": "full",
+      "target": "这个健康知识",
+      "keys": "zgjkzs",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "zgjkzs-topic-initials",
+      "family": "topic-initials",
+      "scheme": "full",
+      "target": "子宫颈扩张术",
+      "keys": "zgjkzs",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "zgjkzs-topic-full",
+      "family": "topic-full",
+      "scheme": "full",
+      "target": "子宫颈扩张术",
+      "keys": "zigongjingkuozhangshu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgjkzs-topic-xiaohe",
+      "family": "topic-xiaohe",
+      "scheme": "xiaohe",
+      "target": "子宫颈扩张术",
+      "keys": "zigsjkkovhuu",
+      "preserve_first_page": true
+    },
+    {
+      "id": "cnsqj-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "congnashiqijiu",
+      "target": "从那时起就",
+      "preserve_first_page": true
+    },
+    {
+      "id": "cnsqj-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "csnauiqijq",
+      "target": "从那时起就",
+      "preserve_first_page": true
+    },
+    {
+      "id": "cnsqj-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "cnsqjd",
+      "target": "从那时起就",
+      "preserve_first_page": true
+    },
+    {
+      "id": "gzdms-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "gongzuodemoshi",
+      "target": "工作的模式",
+      "preserve_first_page": true
+    },
+    {
+      "id": "gzdms-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "gszodemoui",
+      "target": "工作的模式",
+      "preserve_first_page": true
+    },
+    {
+      "id": "gzdms-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "gzdmsd",
+      "target": "工作的模式",
+      "preserve_first_page": true
+    },
+    {
+      "id": "hdjjs-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "huidaojiajiushi",
+      "target": "回到家就是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "hdjjs-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "hvdcjxjqui",
+      "target": "回到家就是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "hdjjs-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "hdjjsd",
+      "target": "回到家就是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "xxjlb-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "xuexiaojulebu",
+      "target": "学校俱乐部",
+      "preserve_first_page": true
+    },
+    {
+      "id": "xxjlb-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "xtxnjulebu",
+      "target": "学校俱乐部",
+      "preserve_first_page": true
+    },
+    {
+      "id": "xxjlb-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "xxjlbd",
+      "target": "学校俱乐部",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgkzq-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "zhegekongzhiqi",
+      "target": "这个控制器",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgkzq-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "vegeksviqi",
+      "target": "这个控制器",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgkzq-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "zgkzqd",
+      "target": "这个控制器",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgqqs-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "zhegeqiaqiashi",
+      "target": "这个恰恰是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgqqs-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "vegeqxqxui",
+      "target": "这个恰恰是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgqqs-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "zgqqsd",
+      "target": "这个恰恰是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgsjtcs-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "zhegeshijiantongchangshi",
+      "target": "这个时间通常是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgsjtcs-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "vegeuijmtsihui",
+      "target": "这个时间通常是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgsjtcs-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "zgsjtcsd",
+      "target": "这个时间通常是",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgjkzs-daily-full",
+      "family": "daily-full",
+      "scheme": "full",
+      "keys": "zhegejiankangzhishi",
+      "target": "这个健康知识",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgjkzs-daily-xiaohe",
+      "family": "daily-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "vegejmkhviui",
+      "target": "这个健康知识",
+      "preserve_first_page": true
+    },
+    {
+      "id": "zgjkzs-daily-longer",
+      "family": "daily-longer",
+      "scheme": "full",
+      "keys": "zgjkzsd",
+      "target": "这个健康知识",
+      "preserve_first_page": true
+    }
+  ],
+  "cases_sha256": "1b85739c37fc2947d832e0b2dd152565c9d4fdc6e7f14c1dec7fefefd3ac2dfd"
+}

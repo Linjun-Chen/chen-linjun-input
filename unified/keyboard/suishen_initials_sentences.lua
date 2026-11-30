@@ -1,10 +1,6 @@
 -- SPDX-License-Identifier: GPL-3.0-or-later
 local M = {}
-
--- Reviewed collisions where an imported word suppresses a previously available sentence.
-local collisions = {
-    tmzgw = { word = "天麻壮骨丸", sentence = "他们在国外" },
-}
+local collisions = require("suishen_reviewed_initials")
 
 local function initials_segment(ctx, code)
     if #code < 5 or #code > 8 or not code:match("^[bcdfghjklmnpqrstvwxyz]+$")
@@ -29,17 +25,18 @@ local function complete_sentence(candidate, length)
     return true
 end
 
-local function recover_sentence(env, code, segment, first)
+local function recover_phrase(env, code, segment, first)
     local collision = collisions[code]
     if not collision or first.text ~= collision.word or first:get_genuine().type ~= "phrase" then
         return
     end
+    if env.engine.context:get_option("traditionalization") then return end
     local translation = env.recovery:query(code, segment)
     if not translation then return end
     for candidate in translation:iter() do
-        if candidate.type ~= "sentence" then return end
-        if candidate.text == collision.sentence and complete_sentence(candidate, #code) then
-            return candidate
+        if candidate.text == collision.phrase and candidate.start == 0 and candidate._end == #code then
+            -- The bundled table returns a genuine selectable entry with no personal history.
+            return ShadowCandidate(candidate, "suishen_reviewed_initials", candidate.text, candidate.comment)
         end
     end
 end
@@ -48,7 +45,7 @@ function M.init(env)
     local language = env.engine.schema.config:get_string("grammar/language")
     if language and language ~= "" then
         env.translator = Component.ScriptTranslator(env.engine, "suishen_initials_sentences", "script_translator")
-        env.recovery = Component.ScriptTranslator(env.engine, "suishen_initials_recovery", "script_translator")
+        env.recovery = Component.TableTranslator(env.engine, "suishen_initials_recovery", "table_translator")
     end
 end
 
@@ -76,12 +73,12 @@ function M.func(input, env)
             seen[candidate.text] = true
             local rank = #originals
             if rank == 1 then
-                local sentence = recover_sentence(env, code, segment, candidate)
-                if sentence then
-                    seen[sentence.text] = true
-                    additions[sentence.text] = true
+                local phrase = recover_phrase(env, code, segment, candidate)
+                if phrase then
+                    seen[phrase.text] = true
+                    additions[phrase.text] = true
                     recovered = 1
-                    yield(sentence)
+                    yield(phrase)
                 end
             end
             if rank <= 4 then

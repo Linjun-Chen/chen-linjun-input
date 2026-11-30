@@ -49,7 +49,7 @@
       "version": "2026-11-28"
     },
     "reviewed_daily_phrases.txt": {
-      "sha256": "84882baac5877b96c7365dd4ac537ecc8118b87197b45f10bee4cc7acca3ab0d"
+      "sha256": "8b4038748d06522b8732c4af5de7c918c94d25d7228a4125eb931f208519d511"
     },
     "rime-ice.zip": {
       "sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab"
@@ -87,7 +87,7 @@
       "words": 264
     }
   },
-  "net_new_forms": 32272,
+  "net_new_forms": 32385,
   "previous_distinct_forms": 1975494,
   "tables": [
     {
@@ -125,10 +125,10 @@
     {
       "category": "daily",
       "name": "suishen_expansion_cassotis_daily",
-      "sha256": "a2fa5aa9f4d5c62c7829620d7f8471d2c626176077dd70ad6df0602a80cc40c6",
+      "sha256": "b4305f97e29ea261ceea541a1c6626dab27903b0eae6e4c6c5f95addeaf557a7",
       "source": "Cassotis Lexicon",
       "weight": 1,
-      "words": 265
+      "words": 378
     },
     {
       "category": "historical_names",

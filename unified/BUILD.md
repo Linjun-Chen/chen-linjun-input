@@ -16,18 +16,18 @@
 
 ## 生成 APK
 
-在源码根目录运行以下命令，构建 beta.41 隔离测试包。
+在源码根目录运行以下命令，构建 beta.42 隔离测试包。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.41 -PisolatedPreview=true
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.42 -PisolatedPreview=true
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.41' '-PisolatedPreview=true'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.42' '-PisolatedPreview=true'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -84,6 +84,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 新增专业词后，在两版的独立简拼题里逐条比较首选和前七。如果原首选被新专业词挤出，即使原题目标两版都没命中，也要另开复现题。在空白词频下复验该候选、专业词的全拼和小鹤输入，以及同码长一字的候选。 [beta.41 复现步骤](BETA-41.md)
 
 检查常规题集未覆盖的入库简拼时，从词表提取五到八位纯声母编码。每个编码在两个自有版本的全新会话里各输入一次，同样取前七项。把新专业词升到首选且旧首选离开前七的结果列给人工核对。先核实旧候选是否自然、专业词是否正确，再选取可重复的案例补入回归集。
+
+新版本在 `keyboard-b42-reviewed-initials.json` 里固定了受影响的简拼、同码术语、双方全拼和小鹤输入，以及长一键的对照。用同一离线模型在两套空白词频上各回放一次，评分后再单开学习测试。学习测试从另一套空白词频开始，重复点选术语，核对已学会的候选能回到首选。 [beta.42 复现步骤](BETA-42.md)
 
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 

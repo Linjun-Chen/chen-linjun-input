@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10041"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.41"'),
+        ("versionCode = 20261101", "versionCode = 10042"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.42"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1846,11 +1846,34 @@ def install_mixed_table(source, destination):
     save(destination, "\n".join([*header, *rows.values()]) + "\n")
 
 
+def install_reviewed_initials(source, profile):
+    entries = {}
+    for line in source.read_text(encoding="utf-8").splitlines():
+        if not line or line.startswith("#"):
+            continue
+        code, phrase, word = line.split("\t")
+        han = rf"[\u4e00-\u9fff]{{{len(code)}}}"
+        if (not re.fullmatch(r"[bcdfghjklmnpqrstvwxyz]{5,8}", code) or code in entries
+                or phrase == word or not all(re.fullmatch(han, value) for value in (phrase, word))):
+            raise ValueError(f"Invalid reviewed initials entry: {line}")
+        entries[code] = phrase, word
+    if not entries:
+        raise ValueError("The reviewed initials table is empty")
+    table = ["# Rime table", "# coding: utf-8"]
+    module = ["-- Generated from suishen_reviewed_initials.tsv.", "return {"]
+    for code, (phrase, word) in sorted(entries.items()):
+        table.append(f"{phrase}\t{code}\t1")
+        module.append(f'    {code} = {{ phrase = "{phrase}", word = "{word}" }},')
+    save(profile / "suishen_reviewed_initials.txt", "\n".join(table) + "\n")
+    save(profile / "lua/suishen_reviewed_initials.lua", "\n".join([*module, "}"]) + "\n")
+
+
 def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     keyboard = HERE / "keyboard"
     for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
+    install_reviewed_initials(keyboard / "suishen_reviewed_initials.tsv", profile)
     for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
                      "suishen_inline_mixed.lua", "suishen_sentence_alternatives.lua", "suishen_initials_sentences.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
@@ -1924,17 +1947,11 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     max_homophones: 24
     sentence_cutoff_threshold: 0.3
   suishen_initials_recovery:
-    dictionary: rime_ice
-    packs:
-      - suishen_collocations
-    enable_user_dict: false
+    dictionary: ""
+    user_dict: suishen_reviewed_initials
+    db_class: stabledb
     enable_completion: false
-    enable_word_completion: false
-    max_sentences: 8
-    max_homophones: 24
-    sentence_cutoff_threshold: 0.3
-    dictionary_exclude:
-      - 天麻壮骨丸
+    enable_sentence: false
 ''' + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
     install_initials(profile)
     if bundled_mixed:
