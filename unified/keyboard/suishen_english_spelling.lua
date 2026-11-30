@@ -23,9 +23,9 @@ local function learned(candidate)
     return kind == "user_table" or kind == "user_phrase" or kind == "user_entry"
 end
 
-local function publish_correction(raw, correct)
+local function publish_correction(raw, correct, fallback)
     if correct ~= raw then yield(Candidate("suishen_spelling", 0, #raw, correct, "")) end
-    yield(Candidate("suishen_literal", 0, #raw, raw, ""))
+    if fallback ~= raw then yield(Candidate("suishen_literal", 0, #raw, raw, "")) end
 end
 
 local function publish_completions(raw, rows, priorities)
@@ -76,8 +76,11 @@ function M.func(input, env)
     local first = true
     for candidate in input:iter() do
         if correct then
-            if first and not learned(candidate) and candidate.text:lower() ~= raw:lower() then
-                publish_correction(raw, correct)
+            local known_literal = candidate.text:lower() == raw:lower()
+                and (candidate:get_genuine().type ~= "sentence" or correct == raw)
+            if first and not learned(candidate) and not known_literal then
+                -- Rime can assemble an unknown spelling from short fragments.
+                publish_correction(raw, correct, candidate.text)
             end
             correct = nil
         end

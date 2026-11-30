@@ -50,6 +50,10 @@ internal object InputOptions {
     fun setExplain(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("explain_candidates", enabled).apply()
     }
+    fun sentenceAlternatives(context: Context) = prefs(context).getBoolean("sentence_alternatives", true)
+    fun setSentenceAlternatives(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean("sentence_alternatives", enabled).apply()
+    }
     fun englishCorrection(context: Context) = prefs(context).getBoolean("english_correction", true)
     fun setEnglishCorrection(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("english_correction", enabled).apply()
@@ -102,6 +106,7 @@ internal object InputOptions {
         remove("split_wide")
         remove("floating")
         remove("explain_candidates")
+        remove("sentence_alternatives")
         remove("english_punctuation")
         remove("english_correction")
         remove("english_completion")

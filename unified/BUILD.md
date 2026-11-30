@@ -20,14 +20,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.34
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.35
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.34'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.35'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -35,6 +35,8 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 如果 Wrapper 下载卡住，可从官方发行页取得 Gradle 9.8.1，核对发行页的 SHA-256，再用本机的 `gradle` 或 `gradle.bat` 运行同一条构建命令。已有完整依赖缓存时可以加 `--offline`。 [Gradle 发行页](https://gradle.org/releases/) · [Gradle 校验值](https://gradle.org/release-checksums/)
 
 默认构建包括雾凇拼音、小鹤双拼、独立英文，以及已经生成并校验的公共扩展词库。自定义构建可通过 `prepare.py --profile` 指定另行持有的已校验底包，使用底包提供的扩展词。个人词频和账号配置由各设备保存。 [扩词规则、来源及复现说明](dictionaries/SOURCES.md)
+
+开启万象组句后，「打字 → 更多整句候选」会为长句补充最多两个选项。候选保留原首选，新增选项与首选覆盖相同拼音。关闭开关后，下一次打开键盘时恢复原候选列表。
 
 英文补全、拼写纠错和下一词表已生成，正常构建直接使用。补全表把仍匹配输入前缀的常见变形合并到词库已有的词根，给首屏留出更多选择。纠错表覆盖相邻字母颠倒和常见单词中间漏字母，用 ENABLE2K 核验可能被误改的有效拼写。复现时准备 `unified/keyboard/english_model.json` 指定哈希的 Tatoeba 英文 CC0 快照、ENABLE2K 压缩包和下载缓存中的 `rime-ice.zip`。在源码根目录运行 `python unified/build_english_model.py --corpus PATH_TO_CORPUS --rime-ice PATH_TO_RIME_ICE --enable2k PATH_TO_ENABLE2K_ZIP --output build/english-rebuilt`。输出的三份 TSV 用清单里的 SHA-256 核对。Tatoeba 会更新下载文件，复现旧版需要保留对应快照。 [Tatoeba 下载和授权](https://tatoeba.org/en/downloads)
 

@@ -519,6 +519,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         toggle(typing, t("长按候选显示来源", "Hold candidates to show their source"), InputOptions.explain(this)) {
             InputOptions.setExplain(this, it)
         }
+        toggle(typing, t("更多整句候选", "More sentence choices"), InputOptions.sentenceAlternatives(this)) {
+            InputOptions.setSentenceAlternatives(this, it)
+        }
         toggle(typing, t("英文拼写纠错", "English spelling correction"), InputOptions.englishCorrection(this)) {
             InputOptions.setEnglishCorrection(this, it)
         }
@@ -1185,6 +1188,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         return typingSettings() + editingSettings() + sizeSettings() + dictionarySettings() + listOf(
             jump(Group.EDITING, "编辑文字", "Edit text", "光标 选字 选中 移动 撤销 重做 undo redo cursor"),
             jump(Group.TYPING, "长按候选显示来源", "Hold candidates to show their source", "词频 解释"),
+            jump(Group.TYPING, "更多整句候选", "More sentence choices", "候选 组句 全拼 双拼 sentence alternatives"),
             jump(Group.TYPING, "英文拼写纠错", "English spelling correction", "英文 拼写 纠错 typo"),
             jump(Group.TYPING, "英文单词补全", "Complete English words", "英文 单词 补全 completion"),
             jump(Group.TYPING, "英文下一词联想", "Predict the next English word", "英文 联想 下一词 next word"),

@@ -121,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10034"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.34"'),
+        ("versionCode = 20261101", "versionCode = 10035"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.35"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -683,10 +683,12 @@ def apply_english_predictions(output):
          "        ImeDiagnostics.focus(attribute)\n"
          "        val englishSuggestions = com.osfans.trime.unified.EnglishContinuation.allowedEditor(attribute)\n"
          "        val correction = englishSuggestions && com.osfans.trime.unified.InputOptions.englishCorrection(this)\n"
-         "        val completion = englishSuggestions && com.osfans.trime.unified.InputOptions.englishCompletion(this)\n"),
+         "        val completion = englishSuggestions && com.osfans.trime.unified.InputOptions.englishCompletion(this)\n"
+         "        val moreSentences = com.osfans.trime.unified.InputOptions.sentenceAlternatives(this)\n"),
         ("            setRuntimeOption(\"_suishen_hide_origin\",",
          "            setRuntimeOption(\"_suishen_disable_english_correction\", !correction)\n"
          "            setRuntimeOption(\"_suishen_disable_english_completion\", !completion)\n"
+         "            setRuntimeOption(\"_suishen_disable_sentence_alternatives\", !moreSentences)\n"
          "            setRuntimeOption(\"_suishen_hide_origin\","),
         ("    private fun watchDiagnosticFrame() {",
          "    internal val englishSpaceLabel: Boolean\n"
@@ -1756,6 +1758,7 @@ def install_flypy(ice, profile):
             extract(archive, ICE_ROOT + name, profile / name)
     save(profile / "double_pinyin_flypy.custom.yaml", '''patch:
   "engine/filters/+":
+    - lua_filter@*suishen_sentence_alternatives
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
   grammar:
@@ -1763,7 +1766,19 @@ def install_flypy(ice, profile):
       __include: suishen_grammar.custom:/language
     collocation_max_length: 7
     collocation_min_length: 3
-''')
+''' + sentence_variants_patch("flypy"))
+
+
+def sentence_variants_patch(scheme):
+    dictionary = ("    packs:\n      - suishen_collocations\n" if scheme == "full" else
+                  "    prism: double_pinyin_flypy\n")
+    return '''  suishen_sentence_variants:
+    dictionary: rime_ice
+    enable_user_dict: false
+    enable_word_completion: true
+    max_sentences: 3
+    max_homophones: 4
+''' + dictionary
 
 
 def install_translation(cache, assets, libs):
@@ -1834,7 +1849,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua",
-                     "suishen_inline_mixed.lua", "suishen_english_spelling.lua", "english_spelling.tsv",
+                     "suishen_inline_mixed.lua", "suishen_sentence_alternatives.lua",
+                     "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
 
@@ -1864,6 +1880,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
   "engine/translators/@next": table_translator@suishen_phrases
   "engine/filters/+":
     - lua_filter@*suishen_inline_mixed
+    - lua_filter@*suishen_sentence_alternatives
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
     - uniquifier
@@ -1892,7 +1909,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     enable_completion: false
     enable_sentence: false
     initial_quality: 100
-''' + (expansion_mixed_patch("full") if bundled_mixed else ""))
+''' + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
     if bundled_mixed:
         double_patch = profile / "double_pinyin_flypy.custom.yaml"
         save(double_patch, double_patch.read_text(encoding="utf-8") + expansion_mixed_patch("flypy"))
