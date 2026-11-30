@@ -1,6 +1,6 @@
 {
   "version": "2026-12-01",
-  "previous_distinct_forms": 2007615,
+  "previous_distinct_forms": 2007614,
   "tables": [
     {
       "name": "suishen_expansion_topics_diming",
@@ -61,7 +61,7 @@
   "input_sha256": {
     "rime-ice.zip": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
     "index.json": "1e5f2eb58b55f12b47a20005332d839b5d06f6a96804aeeedd2c9169512b35ae",
-    "expansion.json": "4812d0aa0aae1c35024417a22876b26cc5d965e552734171222bcbd254832a02",
+    "expansion.json": "adba9ce52e6e182d176a570f4317480c3afdd5392a8214cfcc9d53a394fe5766",
     "diming.dict.yaml": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
     "yixue.dict.yaml": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
     "yaopin.dict.yaml": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",

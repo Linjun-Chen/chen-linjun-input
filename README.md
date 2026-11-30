@@ -6,7 +6,7 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-beta.42 隔离测试版恢复八条日常简拼首选，新增 113 条常用短语。用全拼输入 `hdjjs` 时，空格提交「回到家就是」，同码的「环丁基甲酸」仍可选。 [更新和试打示例](unified/BETA-42.md)
+beta.42 隔离测试版恢复八条日常简拼首选，新增 112 条常用短语。用全拼输入 `hdjjs` 时，空格提交「回到家就是」，同码的「环丁基甲酸」仍可选。 [更新和试打示例](unified/BETA-42.md)
 
 beta.40 隔离测试版新增了 23,500 个地名、医学词、药名、化学词和物种名。 [词库和测试记录](unified/BETA-40.md)
 

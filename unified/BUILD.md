@@ -87,6 +87,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 新版本在 `keyboard-b42-reviewed-initials.json` 里固定了受影响的简拼、同码术语、双方全拼和小鹤输入，以及长一键的对照。用同一离线模型在两套空白词频上各回放一次，评分后再单开学习测试。学习测试从另一套空白词频开始，重复点选术语，核对已学会的候选能回到首选。 [beta.42 复现步骤](BETA-42.md)
 
+对新词分别去掉最后一键、最后一整个音节，再检查旧首选是否还在前七。筛出确实能用在句子里的旧候选后，用完整读音重新比较全拼和小鹤。例如，同音新词「由始而终」曾挡住「有十二种」。把完整读音的测试纳入每次扩词回归。 [完整读音保护题](tests/keyboard-b42-homophone-guards.json)
+
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 
 实打上屏延迟从触发选词计到输入连接返回。新版首帧事件记录 `onStartInput` 到 `onStartInputView`、以及 `onStartInputView` 到首帧提交。已有输入连接的重新显示可能只有第二段。API 29 起在硬件渲染时记录帧提交，其余设备记录绘制前回调。提交回调记录画面进入渲染队列的时刻。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))

@@ -1,0 +1,182 @@
+{
+  "method": "Replay plausible candidates displaced from a partially typed reading",
+  "cases_sha256": "9796e4ce96e9f03a9260500456325d53ade22c8fd1d0f1af8a9095c2fe515bde",
+  "cases": [
+    {
+      "id": "spell-1-full",
+      "target": "和茶馆",
+      "keys": "hechaguan",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-1-xiaohe",
+      "target": "和茶馆",
+      "keys": "heiagr",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-2-full",
+      "target": "很拉开",
+      "keys": "henlakai",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-2-xiaohe",
+      "target": "很拉开",
+      "keys": "hflakd",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-3-full",
+      "target": "流放两天",
+      "keys": "liufangliangtian",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-3-xiaohe",
+      "target": "流放两天",
+      "keys": "lqfhlltm",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-4-full",
+      "target": "有十二种",
+      "keys": "youshierzhong",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-4-xiaohe",
+      "target": "有十二种",
+      "keys": "yzuiervs",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-5-full",
+      "target": "写到我",
+      "keys": "xiedaowo",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-5-xiaohe",
+      "target": "写到我",
+      "keys": "xpdcwo",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-6-full",
+      "target": "要改的",
+      "keys": "yaogaide",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-6-xiaohe",
+      "target": "要改的",
+      "keys": "ycgdde",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-7-full",
+      "target": "全家是",
+      "keys": "quanjiashi",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        null,
+        null
+      ]
+    },
+    {
+      "id": "spell-7-xiaohe",
+      "target": "全家是",
+      "keys": "qrjxui",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-8-full",
+      "target": "真拉开",
+      "keys": "zhenlakai",
+      "scheme": "full",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "spell-8-xiaohe",
+      "target": "真拉开",
+      "keys": "vflakd",
+      "scheme": "xiaohe",
+      "family": "homophone-complete",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    }
+  ]
+}
