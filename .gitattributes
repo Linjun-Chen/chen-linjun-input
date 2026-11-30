@@ -6,3 +6,10 @@ unified/dictionaries/*.json text eol=lf
 # Packaged keyboard and test assets retain their checked-in bytes.
 unified/keyboard/** -text
 unified/res-selftest/** -text
+
+# Notices copied directly into packaged assets retain their original bytes.
+/LICENSE.MIT text eol=lf
+unified/dictionaries/SOURCES.md text eol=lf
+unified/translation-models.json text eol=lf
+voice/NOTICE.md text eol=lf
+voice/licenses/*.txt text eol=lf
