@@ -1,0 +1,93 @@
+{
+  "description": "Exact initials collisions, verified homophonic spellings, and guard inputs. Ties between the two official spellings are valid.",
+  "cases": [
+    {
+      "id": "daily-initials",
+      "scheme": "full",
+      "keys": "tmzgw",
+      "target": "他们在国外",
+      "max_rank": 1
+    },
+    {
+      "id": "drug-initials",
+      "scheme": "full",
+      "keys": "tmzgw",
+      "target": "天麻壮骨丸",
+      "max_rank": 2
+    },
+    {
+      "id": "drug-full",
+      "scheme": "full",
+      "keys": "tianmazhuangguwan",
+      "target": "天麻壮骨丸",
+      "max_rank": 1
+    },
+    {
+      "id": "drug-delimited",
+      "scheme": "full",
+      "keys": "tian'ma'zhuang'gu'wan",
+      "target": "天麻壮骨丸",
+      "max_rank": 1
+    },
+    {
+      "id": "drug-xiaohe",
+      "scheme": "xiaohe",
+      "keys": "tmmavlguwj",
+      "target": "天麻壮骨丸",
+      "max_rank": 1
+    },
+    {
+      "id": "verified-spelling-full-1",
+      "scheme": "full",
+      "keys": "dahuangzhechongjiaonang",
+      "target": "大黄䗪虫胶囊",
+      "max_rank": 2,
+      "absent_from_top_seven": "大黄蜇虫胶囊"
+    },
+    {
+      "id": "verified-spelling-full-2",
+      "scheme": "full",
+      "keys": "dahuangzhechongjiaonang",
+      "target": "大黄蛰虫胶囊",
+      "max_rank": 2,
+      "absent_from_top_seven": "大黄蜇虫胶囊"
+    },
+    {
+      "id": "verified-spelling-xiaohe-1",
+      "scheme": "xiaohe",
+      "keys": "dahlveisjnnh",
+      "target": "大黄䗪虫胶囊",
+      "max_rank": 2,
+      "absent_from_top_seven": "大黄蜇虫胶囊"
+    },
+    {
+      "id": "verified-spelling-xiaohe-2",
+      "scheme": "xiaohe",
+      "keys": "dahlveisjnnh",
+      "target": "大黄蛰虫胶囊",
+      "max_rank": 2,
+      "absent_from_top_seven": "大黄蜇虫胶囊"
+    },
+    {
+      "id": "same-code-longer",
+      "scheme": "full",
+      "keys": "tmzgwgz",
+      "target": "他们在国外工作",
+      "preserve_rank": true
+    },
+    {
+      "id": "drug-longer",
+      "scheme": "full",
+      "keys": "tmzgwyf",
+      "target": "天麻壮骨丸用法",
+      "preserve_rank": true
+    },
+    {
+      "id": "daily-spelled",
+      "scheme": "full",
+      "keys": "tamenzaiguowai",
+      "target": "他们在国外",
+      "preserve_rank": true
+    }
+  ]
+}

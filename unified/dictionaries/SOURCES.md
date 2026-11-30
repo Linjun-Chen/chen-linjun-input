@@ -33,6 +33,10 @@ python unified/expand_dictionary.py --rime-ice PATH_TO_ZIP --inputs PATH_TO_INPU
 
 Medicine entries with identical full Pinyin that differ by one character are held for review. The manifest’s `medicine_review` records verified spellings and references. This check applies to the new imports.
 
+处方用名「大黄䗪虫胶囊」和「大黄蛰虫胶囊」分别按目录登记保留。两者用全拼 `dahuangzhechongjiaonang` 查找。雾凇 8105 字表收录了这两个字的 `zhe` 拼音。 [「䗪」用名出处](https://ylbz.tj.gov.cn/xwzx/tzgg/202412/W020241217555076485828.pdf) · [「蛰」用名出处](https://ylbz.tj.gov.cn/xwzx/tzgg/202509/W020250930623799595211.pdf)
+
+The official catalog lists both 大黄䗪虫胶囊 and 大黄蛰虫胶囊. Both spellings are available with `dahuangzhechongjiaonang`. Rime Ice's 8105 character table includes `zhe` for both characters.
+
 简拼回归发现「柠檬酸铜水」这个疑似截断的试剂名会抢占日常候选。产品资料用名为「柠檬酸铜」。排除的词面及核验出处记在 `chemistry_review`。 [生工柠檬酸铜产品资料](https://store.sangon.com/productImage/SDS/A500338/A500338_ZH_S.pdf)
 
 The initials regression caught a likely truncated reagent name, 柠檬酸铜水, displacing everyday candidates. The manufacturer's sheet lists it as 柠檬酸铜. Exclusions and their sources are recorded under `chemistry_review`. [Manufacturer’s sheet](https://store.sangon.com/productImage/SDS/A500338/A500338_ZH_S.pdf)

@@ -6,7 +6,9 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 **[Download the beta.27 Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [All downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-The isolated beta.40 preview adds 23,500 Chinese entries for places, medicine, drug names, chemistry, and species. The same entries work in Full Pinyin and Xiaohe Double Pinyin. [Preview guide and typing examples](unified/BETA-40.md#english)
+The isolated beta.41 preview brings back an everyday sentence displaced by a specialist word and adds two official spellings for drug names. The added entries work in Full Pinyin and Xiaohe Double Pinyin. [Update and typing examples](unified/BETA-41.md#english)
+
+The beta.40 preview added 23,500 entries for places, medicine, drug names, chemistry, and species. [Dictionary and test notes](unified/BETA-40.md#english)
 
 The beta.28 source bundles additional idioms, proverbs, phrases, names, places and technical terms. Add your own phrases under **Sync → Dictionary and phrases → Custom phrases**. To prefill a phrase from a missed result, use **Advanced → Diagnostics and self-test**, run a test and tap **Add a phrase from missed cases**. Deploy the dictionary after saving. [Dictionary sources](unified/dictionaries/SOURCES.md)
 

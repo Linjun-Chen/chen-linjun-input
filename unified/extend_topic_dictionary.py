@@ -26,6 +26,10 @@ VERIFIED_MEDICINES = {
     "加味逍遥丸": PHARMACOPOEIA,
     "奥沙普秦分散片": "https://amr.hainan.gov.cn/himpa/ztzl/fzy/201712/t20171208_1591613.html",
 }
+OFFICIAL_MEDICINE_ADDITIONS = {
+    "大黄䗪虫胶囊": ("da huang zhe chong jiao nang", "https://ylbz.tj.gov.cn/xwzx/tzgg/202412/W020241217555076485828.pdf"),
+    "大黄蛰虫胶囊": ("da huang zhe chong jiao nang", "https://ylbz.tj.gov.cn/xwzx/tzgg/202509/W020250930623799595211.pdf"),
+}
 CHEMISTRY_EXCLUSIONS = {
     "柠檬酸铜水": "https://store.sangon.com/productImage/SDS/A500338/A500338_ZH_S.pdf",
 }
@@ -121,6 +125,17 @@ def build(ice, sources, output):
                 break
         if len(chosen) != cap:
             raise ValueError(f"{name}: wanted {cap} checked forms, found {len(chosen)}")
+        if name == "yaopin":
+            for word, (code, _) in OFFICIAL_MEDICINE_ADDITIONS.items():
+                key = word_key(word)
+                if key in words or not valid_form(word) or validate(word, code) != code:
+                    raise ValueError(f"Invalid official medicine entry: {word}")
+                chosen.append((word, code))
+                words.add(key)
+            manifest["medicine_review"]["official_additions"] = {
+                word: {"reading": code, "source": source}
+                for word, (code, source) in OFFICIAL_MEDICINE_ADDITIONS.items()
+            }
 
         table = f"suishen_expansion_topics_{name}"
         path = output / f"{table}.dict.yaml"
@@ -134,10 +149,11 @@ def build(ice, sources, output):
                                    "source": f"{WANXIANG_ROOT}/dicts/{name}.dict.yaml", "source_sha256": checksum,
                                    "license": "CC BY 4.0", "weight": 1})
     manifest["net_new_forms"] = len(words) - previous
-    if manifest["net_new_forms"] != sum(TOPICS.values()):
+    if manifest["net_new_forms"] != sum(TOPICS.values()) + len(OFFICIAL_MEDICINE_ADDITIONS):
         raise ValueError("Topic count differs from net new normalized forms")
     save(output / "topics.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
-    print(json.dumps({"net_new_forms": manifest["net_new_forms"], "categories": TOPICS}))
+    print(json.dumps({"net_new_forms": manifest["net_new_forms"],
+                      "categories": {row["category"]: row["words"] for row in manifest["tables"]}}))
 
 
 if __name__ == "__main__":

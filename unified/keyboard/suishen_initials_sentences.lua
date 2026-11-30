@@ -1,6 +1,11 @@
 -- SPDX-License-Identifier: GPL-3.0-or-later
 local M = {}
 
+-- Reviewed collisions where an imported word suppresses a previously available sentence.
+local collisions = {
+    tmzgw = { word = "天麻壮骨丸", sentence = "他们在国外" },
+}
+
 local function initials_segment(ctx, code)
     if #code < 5 or #code > 8 or not code:match("^[bcdfghjklmnpqrstvwxyz]+$")
         or ctx.caret_pos ~= #code or ctx:get_option("ascii_mode")
@@ -24,11 +29,32 @@ local function complete_sentence(candidate, length)
     return true
 end
 
+local function recover_sentence(env, code, segment, first)
+    local collision = collisions[code]
+    if not collision or first.text ~= collision.word or first:get_genuine().type ~= "phrase" then
+        return
+    end
+    local translation = env.recovery:query(code, segment)
+    if not translation then return end
+    for candidate in translation:iter() do
+        if candidate.type ~= "sentence" then return end
+        if candidate.text == collision.sentence and complete_sentence(candidate, #code) then
+            return candidate
+        end
+    end
+end
+
 function M.init(env)
     local language = env.engine.schema.config:get_string("grammar/language")
     if language and language ~= "" then
         env.translator = Component.ScriptTranslator(env.engine, "suishen_initials_sentences", "script_translator")
+        env.recovery = Component.ScriptTranslator(env.engine, "suishen_initials_recovery", "script_translator")
     end
+end
+
+function M.fini(env)
+    if env.translator then env.translator:disconnect() end
+    if env.recovery then env.recovery:disconnect() end
 end
 
 function M.func(input, env)
@@ -43,11 +69,21 @@ function M.func(input, env)
     local next_candidate, stream = input:iter()
     local originals, seen, additions = {}, {}, {}
     local protected = 0
+    local recovered = 0
     for candidate in next_candidate, stream do
         if not seen[candidate.text] then
             originals[#originals + 1] = candidate
             seen[candidate.text] = true
             local rank = #originals
+            if rank == 1 then
+                local sentence = recover_sentence(env, code, segment, candidate)
+                if sentence then
+                    seen[sentence.text] = true
+                    additions[sentence.text] = true
+                    recovered = 1
+                    yield(sentence)
+                end
+            end
             if rank <= 4 then
                 yield(candidate)
                 protected = rank
@@ -60,7 +96,7 @@ function M.func(input, env)
     end
     for rank = 5, protected do yield(originals[rank]) end
 
-    local slots = math.min(2, 7 - protected)
+    local slots = math.min(2, 7 - protected - recovered)
     if slots > 0 and originals[1] and not originals[1].text:find("[%z\1-\127]") then
         local translation = env.translator:query(code, segment)
         if translation then

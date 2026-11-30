@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10040"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.40"'),
+        ("versionCode = 20261101", "versionCode = 10041"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.41"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1923,6 +1923,18 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     max_sentences: 8
     max_homophones: 24
     sentence_cutoff_threshold: 0.3
+  suishen_initials_recovery:
+    dictionary: rime_ice
+    packs:
+      - suishen_collocations
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    max_sentences: 8
+    max_homophones: 24
+    sentence_cutoff_threshold: 0.3
+    dictionary_exclude:
+      - 天麻壮骨丸
 ''' + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
     install_initials(profile)
     if bundled_mixed:

@@ -24,8 +24,8 @@
     },
     {
       "name": "suishen_expansion_topics_yaopin",
-      "words": 3000,
-      "sha256": "f4beb93cccd68c4eb5ac6acfad8a864edcabc15548ccc46eca625ad2d2995767",
+      "words": 3002,
+      "sha256": "24f5d4ab41c15592a7b6de5bbe0a95cdc3a03fa4df43d683a8a46b2a7ea90ad5",
       "category": "medicines",
       "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yaopin.dict.yaml",
       "source_sha256": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
@@ -75,7 +75,17 @@
       "加味逍遥口服液": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1742899061887079524.pdf",
       "加味逍遥丸": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1742899061887079524.pdf",
       "奥沙普秦分散片": "https://amr.hainan.gov.cn/himpa/ztzl/fzy/201712/t20171208_1591613.html"
+    },
+    "official_additions": {
+      "大黄䗪虫胶囊": {
+        "reading": "da huang zhe chong jiao nang",
+        "source": "https://ylbz.tj.gov.cn/xwzx/tzgg/202412/W020241217555076485828.pdf"
+      },
+      "大黄蛰虫胶囊": {
+        "reading": "da huang zhe chong jiao nang",
+        "source": "https://ylbz.tj.gov.cn/xwzx/tzgg/202509/W020250930623799595211.pdf"
+      }
     }
   },
-  "net_new_forms": 23500
+  "net_new_forms": 23502
 }
