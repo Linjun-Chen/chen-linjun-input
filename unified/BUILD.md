@@ -36,7 +36,7 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 
 默认构建包括雾凇拼音、小鹤双拼、独立英文，以及已经生成并校验的公共扩展词库。自定义构建可通过 `prepare.py --profile` 指定另行持有的已校验底包，使用底包提供的扩展词。个人词频和账号配置由各设备保存。 [扩词规则、来源及复现说明](dictionaries/SOURCES.md)
 
-开启万象组句后，「打字 → 更多整句候选」会为长句补充最多两个选项。候选保留原首选，新增选项与首选覆盖相同拼音。关闭开关后，下一次打开键盘时恢复原候选列表。
+开启万象组句后，「打字 → 更多整句候选」会为长句补充最多两个选项，放在原首选之后并覆盖相同拼音。已审核的简拼同码优先显示日常短语。关闭开关后，下一次打开键盘时恢复原候选列表。
 
 英文补全、拼写纠错和下一词表已生成，正常构建直接使用。补全表把仍匹配输入前缀的常见变形合并到词库已有的词根，给首屏留出更多选择。纠错表覆盖相邻字母颠倒和常见单词中间漏字母，用 ENABLE2K 核验可能被误改的有效拼写。复现时准备 `unified/keyboard/english_model.json` 指定哈希的 Tatoeba 英文 CC0 快照、ENABLE2K 压缩包和下载缓存中的 `rime-ice.zip`。在源码根目录运行 `python unified/build_english_model.py --corpus PATH_TO_CORPUS --rime-ice PATH_TO_RIME_ICE --enable2k PATH_TO_ENABLE2K_ZIP --output build/english-rebuilt`。输出的三份 TSV 用清单里的 SHA-256 核对。Tatoeba 会更新下载文件，复现旧版需要保留对应快照。 [Tatoeba 下载和授权](https://tatoeba.org/en/downloads)
 
@@ -51,6 +51,8 @@ APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核
 离线安装时，如果 HyperOS 因无法连接验证服务而只显示返回选项，可在已核对来源、签名和版本的安装页打开「更多」，选「单次安装授权」。授权仅用于当前安装。
 
 USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` 核对手机上的副本。若与电脑端的 SHA-256 不一致，可用 `adb -s SERIAL push -Z LOCAL_PATH DEVICE_PATH` 关闭传输压缩重试，再核对校验值。
+
+复跑真机对照时，每次给临时状态目录和测试按键文件加同一个唯一标记。移出学习文件后校验备份，确认测试状态为空。跑完后还原原测试设置并核对文件哈希，再开始下一组。
 
 准备生成工程后，从源码根目录运行文字整理测试。以下命令适用于 Windows、macOS 和 Linux 的 JDK 21。
 
@@ -88,6 +90,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 新版本在 `keyboard-b42-reviewed-initials.json` 里固定了受影响的简拼、同码术语、双方全拼和小鹤输入，以及长一键的对照。用同一离线模型在两套空白词频上各回放一次，评分后再单开学习测试。学习测试从另一套空白词频开始，重复点选术语，核对已学会的候选能回到首选。 [beta.42 复现步骤](BETA-42.md)
 
 对新词分别去掉最后一键、最后一整个音节，再检查旧首选是否还在前七。筛出确实能用在句子里的旧候选后，用完整读音重新比较全拼和小鹤。例如，同音新词「由始而终」曾挡住「有十二种」。把完整读音的测试纳入每次扩词回归。 [完整读音保护题](tests/keyboard-b42-homophone-guards.json)
+
+两种写法都常用时，可以在共用词表 `keyboard/suishen_reviewed_homophones.dict.yaml` 给旧写法补完整拼音。测试包含裸拼、带上下文的整句和手机候选点击。两个写法都要能在前两位找到，并检查扩充前可找到的长句。 [60 条同音及上下文回归题](tests/keyboard-b42-shared-homophones.json)
 
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 

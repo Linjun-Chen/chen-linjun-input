@@ -1,0 +1,607 @@
+{
+  "method": "Complete spellings of reviewed homophones and independent sentence contexts",
+  "baseline_apk_sha256": "8f9a079f125a349276b23caf0e621d0d91bca73f5359048a7636d67b98e9b0bf",
+  "cases_sha256": "6e4f8e2fc95e5d39632bda6714609c9191d9905c6ab2450ff6d16b719790cf97",
+  "cases": [
+    {
+      "id": "pair-01-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "yimianshi",
+      "target": "一面是",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-01-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "yimmui",
+      "target": "一面是",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-01-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "yimianshi",
+      "target": "一面世",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-01-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "yimmui",
+      "target": "一面世",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-02-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "shangyipai",
+      "target": "上一派",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-02-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "uhyipd",
+      "target": "上一派",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-02-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "shangyipai",
+      "target": "上一排",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-02-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "uhyipd",
+      "target": "上一排",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-03-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "xiayipai",
+      "target": "下一派",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-03-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "xxyipd",
+      "target": "下一派",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-03-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "xiayipai",
+      "target": "下一排",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-03-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "xxyipd",
+      "target": "下一排",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-04-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "quanjiashang",
+      "target": "全家上",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-04-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "qrjxuh",
+      "target": "全家上",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-04-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "quanjiashang",
+      "target": "全加上",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-04-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "qrjxuh",
+      "target": "全加上",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-05-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "youjiashang",
+      "target": "有加上",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-05-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "yzjxuh",
+      "target": "有加上",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-05-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "youjiashang",
+      "target": "又加上",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-05-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "yzjxuh",
+      "target": "又加上",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-06-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "gaoliangge",
+      "target": "高两个",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-06-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "gcllge",
+      "target": "高两个",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-06-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "gaoliangge",
+      "target": "搞两个",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-06-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "gcllge",
+      "target": "搞两个",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-07-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "qiaojixia",
+      "target": "敲击下",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-07-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "qnjixx",
+      "target": "敲击下",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-07-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "qiaojixia",
+      "target": "敲几下",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-07-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "qnjixx",
+      "target": "敲几下",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-08-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "meiyipi",
+      "target": "没一批",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-08-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "mwyipi",
+      "target": "没一批",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-08-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "meiyipi",
+      "target": "每一批",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-08-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "mwyipi",
+      "target": "每一批",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-09-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "meiyigen",
+      "target": "没一根",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-09-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "mwyigf",
+      "target": "没一根",
+      "expected_ranks": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pair-09-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "meiyigen",
+      "target": "每一根",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-09-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "mwyigf",
+      "target": "每一根",
+      "expected_ranks": [
+        null,
+        2
+      ]
+    },
+    {
+      "id": "pair-10-old-full",
+      "family": "old",
+      "scheme": "full",
+      "keys": "hechaguo",
+      "target": "喝茶过",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-10-old-xiaohe",
+      "family": "old",
+      "scheme": "xiaohe",
+      "keys": "heiago",
+      "target": "喝茶过",
+      "expected_ranks": [
+        1,
+        2
+      ]
+    },
+    {
+      "id": "pair-10-new-full",
+      "family": "new",
+      "scheme": "full",
+      "keys": "hechaguo",
+      "target": "核查过",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "pair-10-new-xiaohe",
+      "family": "new",
+      "scheme": "xiaohe",
+      "keys": "heiago",
+      "target": "核查过",
+      "expected_ranks": [
+        null,
+        1
+      ]
+    },
+    {
+      "id": "context-01-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "genggaoliangge",
+      "target": "更高两个",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-01-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "gggcllge",
+      "target": "更高两个",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-02-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "yimianshishan",
+      "target": "一面是山",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-02-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "yimmuiuj",
+      "target": "一面是山",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-03-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "yimianshijiu",
+      "target": "一面世就",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-03-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "yimmuijq",
+      "target": "一面世就",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-04-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "chanpinyimianshijiu",
+      "target": "产品一面世就",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-04-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "ijpbyimmuijq",
+      "target": "产品一面世就",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-05-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "genbenmeiyigen",
+      "target": "根本没一根",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-05-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "gfbfmwyigf",
+      "target": "根本没一根",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-06-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "meiyigendou",
+      "target": "每一根都",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-06-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "mwyigfdz",
+      "target": "每一根都",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-07-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "meiyipihuo",
+      "target": "每一批货",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-07-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "mwyipiho",
+      "target": "每一批货",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-08-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "kaimenqiaojixia",
+      "target": "开门敲几下",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-08-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "kdmfqnjixx",
+      "target": "开门敲几下",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-09-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "quanjiaqu",
+      "target": "全家去",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-09-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "qrjxqu",
+      "target": "全家去",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-10-full",
+      "family": "context",
+      "scheme": "full",
+      "keys": "quanjiashangche",
+      "target": "全家上车",
+      "preserve_rank": true
+    },
+    {
+      "id": "context-10-xiaohe",
+      "family": "context",
+      "scheme": "xiaohe",
+      "keys": "qrjxuhie",
+      "target": "全家上车",
+      "preserve_rank": true
+    }
+  ]
+}

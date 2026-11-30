@@ -1717,6 +1717,10 @@ def install_public_dictionary(assets):
         verify(source / filename, table["sha256"])
         shutil.copyfile(source / filename, destination)
         imports.append(f"  - cn_dicts/{name}\n")
+    reviewed = "suishen_reviewed_homophones"
+    filename = f"{reviewed}.dict.yaml"
+    shutil.copyfile(HERE / "keyboard" / filename, profile / "cn_dicts" / filename)
+    imports.append(f"  - cn_dicts/{reviewed}\n")
     dictionary = profile / "rime_ice.dict.yaml"
     anchor = "  - cn_dicts/others   # 一些杂项\n"
     save(dictionary, replace_pinned(dictionary.read_text(encoding="utf-8"), dictionary.name,

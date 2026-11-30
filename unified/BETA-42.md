@@ -10,6 +10,8 @@
 
 新词导入时补测了没打完的拼音。发现「由始而终」可能挤掉「有十二种」，因此暂缓导入前者。在全拼输入 `youshierzhong` 或小鹤输入 `yzuiervs`，「有十二种」仍可以按空格上屏。 [完整读音回归题](tests/keyboard-b42-homophone-guards.json)
 
+全拼输入 `meiyigen`，或小鹤输入 `mwyigf`，可以在前两位选到「没一根」和「每一根」。同样可试打全拼 `yimianshi` 或小鹤 `yimmui`，查看「一面是」和「一面世」两个候选。 [同音和整句回归题](tests/keyboard-b42-shared-homophones.json)
+
 ## English
 
 1. Open the same-signed ARM64 preview APK and tap **Update**. In Suishen Input, open **Advanced**, deploy the dictionary, and wait for confirmation. Enable the Wanxiang sentence model for the initials examples. You can use the pack you already imported or follow the [offline pack instructions](../README.en.md#add-offline-packs).
@@ -19,3 +21,5 @@
 This round compares two versions of Suishen Input starting from the same blank learning state. The 112 everyday phrases come from pinned open dictionaries. The initials table covers reviewed collisions. [Dictionary sources](dictionaries/SOURCES.md) · [Build and validation](BUILD.md) · [56 initials regression cases](tests/keyboard-b42-reviewed-initials.json)
 
 The prefix audit found that adding 由始而终 displaced 有十二种 even with complete input, so this release holds that addition. With `youshierzhong` in Full Pinyin or `yzuiervs` in Xiaohe, Space still commits 有十二种. [Regression cases for complete spellings](tests/keyboard-b42-homophone-guards.json)
+
+Type `meiyigen` in Full Pinyin or `mwyigf` in Xiaohe to select either 没一根 or 每一根 among the first two candidates. With `yimianshi` or `yimmui`, both 一面是 and 一面世 are available. [Homophone and sentence regression cases](tests/keyboard-b42-shared-homophones.json)
