@@ -7,6 +7,7 @@
 | 同文源码与 ARM64 运行库 | [Trime v3.3.13](https://github.com/osfans/trime/tree/v3.3.13) · [同版 APK](https://github.com/osfans/trime/releases/tag/v3.3.13) |
 | 雾凇拼音和 Easy English | [固定版本的雾凇源码与 GPL](https://github.com/iDvel/rime-ice/tree/927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6) |
 | 英文补全、拼写纠错与下一词数据 | [Tatoeba 英文 CC0 导出](https://downloads.tatoeba.org/exports/per_language/eng/) · [快照和生成表的 SHA-256](keyboard/english_model.json)。少量常用会话搭配由项目编写，同样按 CC0 提供 |
+| 英文纠错中的有效拼写核验 | Alan Beale 和 ENABLE 贡献者发布到公有领域的 `WORD.LST`，来自 [固定版本 ENABLE2K 源包](https://github.com/en-wl/wordlist/blob/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip)。压缩包内的 `README` 记录来源与声明 |
 | 语音运行时 | [sherpa-onnx 2.0.3](https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.3) · [同版静态链接 AAR](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3) |
 | SenseVoice Small INT8 模型 | [模型作者与上游模型](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [固定版本的 ONNX 转换](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tree/2365baeacb507f821a0c8120fcee3d484dba7a07) · [模型条款](../voice/licenses/FunASR-Model.txt) |
 | X-ASR INT8 模型 | [模型与 Apache 2.0 许可说明](MIXED-SPEECH-NOTICE.md) |

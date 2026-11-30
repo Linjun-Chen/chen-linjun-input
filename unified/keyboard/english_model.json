@@ -2,7 +2,7 @@
   "assets": {
     "english_next.tsv": "e64b8bfa1441f4a76fbcd85f1db52ca5dcb13367f1ef7189886b18ca760f1cb1",
     "english_prefix.tsv": "11a03ca72f65e22032d875cfa752a357149291f9d1598a0ea1ee4146ed666462",
-    "english_spelling.tsv": "40e65202deeab2e479ed26ea9859d8b5b8c708ecdc2889092c8a193706d7c78d"
+    "english_spelling.tsv": "f810824ae326dd3fc4340eb91ffccea23ba07cb1316352097ae8ca27ce665988"
   },
   "completion_prefixes": 13524,
   "continuation_contexts": 11195,
@@ -10,6 +10,15 @@
   "distinct_sentences": 41512,
   "ice_sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
   "license": "CC0-1.0",
+  "protected_words": 353,
   "source": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences_CC0.tsv.bz2",
-  "unambiguous_swaps": 9561
+  "spelling_guard": {
+    "credit": "Alan Beale and the ENABLE contributors",
+    "license": "Public domain",
+    "sha256": "44e2dd5c16c14336e8d4075a2f625af55a47cbb8b9f9ebcb7fcc3b5b1e1f0e5e",
+    "source": "https://raw.githubusercontent.com/en-wl/wordlist/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip",
+    "words": 173528
+  },
+  "unambiguous_omissions": 4760,
+  "unambiguous_swaps": 9476
 }

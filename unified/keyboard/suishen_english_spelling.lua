@@ -24,7 +24,7 @@ local function learned(candidate)
 end
 
 local function publish_correction(raw, correct)
-    yield(Candidate("suishen_spelling", 0, #raw, correct, ""))
+    if correct ~= raw then yield(Candidate("suishen_spelling", 0, #raw, correct, "")) end
     yield(Candidate("suishen_literal", 0, #raw, raw, ""))
 end
 
@@ -55,8 +55,14 @@ function M.func(input, env)
     local correct, prefixes
     if segment and segment.start == 0 and segment._end == #raw and ctx.caret_pos == #raw
         and raw:match("^[A-Za-z][a-z]+$") and not ctx:get_option("ascii_mode") then
-        if not ctx:get_option("_suishen_disable_english_correction") then
-            correct = env.spelling[raw:lower()]
+        local lower = raw:lower()
+        local spelling = env.spelling[lower]
+        -- A self-mapping protects a valid spelling missing from the base table.
+        -- Keep it available even when speculative corrections are disabled.
+        if spelling == lower then
+            correct = raw
+        elseif not ctx:get_option("_suishen_disable_english_correction") then
+            correct = spelling
             if correct and raw:match("^[A-Z]") then
                 correct = correct:sub(1, 1):upper() .. correct:sub(2)
             end
