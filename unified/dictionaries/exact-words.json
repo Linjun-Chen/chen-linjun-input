@@ -16,26 +16,36 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "cc42e1caadc31d76c2a1e6c707a40b404e69bb091e15ccf2a991f1f2f525b191",
-  "reviewed_words_sha256": "aa72d96ab407d97dcf9b5ddf52a2ae214fbd0c093286a16a1977a9d0a03f66e7",
+  "baseline_apk_sha256": "d4d9c9e0ffe560137e9ae531efb05bae2d038fdd8da43277a634535d11a910b5",
+  "reviewed_words_sha256": "6dcb5d200a2744c7260f20fd4770dbaf17dbf1114ed65ab97e633643bc41f766",
   "counts": {
-    "reviewed": 114,
+    "reviewed": 142,
     "places": 638,
-    "species": 640
+    "species": 640,
+    "transport_and_places": 705,
+    "plants_and_trees": 215
   },
-  "net_new_forms": 1392,
+  "net_new_forms": 2340,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "4bffd78d0308067e38c955f57a2aa4a63e6df625c64059fbff91f4f43a2c3235"
+      "sha256": "33eee4f63da8b12e93ae514d20cff0a6de47463c0e15166583bd20bfc160bd15"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "f24c00573f1ba278ea773e95fce56a3af6f26ac9aa56286d40dd7d8406d05d44"
+      "sha256": "05cad69274e5839e0f71e93838eb937a7592b4ad4fe896b095ef792736bcc6ae"
     }
   },
   "exclusions": {
-    "七星区街道": "区名接行政单位泛称，先留待核对完整地名。",
-    "万州区街道": "区名接行政单位泛称，先留待核对完整地名。"
+    "钟山公园": "Failed unchanged candidates or top seven on b46-transport_and_places-0180-xiaohe"
+  },
+  "extension": {
+    "prior_manifest_sha256": "5aaad71819a36ac8ae02ff06c00e8315fde4a5c636f6ea8e72e6dca38f43a078",
+    "counts": {
+      "reviewed": 28,
+      "transport_and_places": 705,
+      "plants_and_trees": 215
+    },
+    "net_new_forms": 948
   }
 }

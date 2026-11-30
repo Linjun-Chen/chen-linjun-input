@@ -4,6 +4,7 @@
 
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
+from hashlib import sha256
 from io import TextIOWrapper
 import json
 from pathlib import Path
@@ -22,6 +23,19 @@ NAME = "suishen_exact_words"
 TOPICS = {
     "diming": ("places", 640, ("自治州", "街道", "苏木", "群岛", "水库", "山脉", "乡", "镇", "村")),
     "wuzhong": ("species", 640, ("鳅", "鲤", "鲷", "鳗", "鳟", "蕨", "蝶", "鸢", "鸥", "鹦鹉", "杜鹃", "睡莲")),
+}
+EXTENSION_TOPICS = {
+    "diming": (
+        "transport_and_places", 720,
+        ("车站", "客运站", "轨道站", "停车场", "服务区", "渡口", "码头", "港口", "半岛", "河口", "峡谷",
+         "海湾", "古镇", "飞机场", "高铁站", "公园", "植物园", "体育馆", "博物馆", "水族馆", "步行街", "林场", "湿地"),
+    ),
+    "wuzhong": (
+        "plants_and_trees", 320,
+        ("茉莉", "枫", "桦", "芍药", "玉兰", "木兰", "栎", "蔷薇", "山茶", "杜鹃", "百合", "牡丹",
+         "松", "柏", "榆", "杨", "榕", "榉", "槭", "棠", "桑", "柳", "油茶", "栀子", "茶藨子", "茶花", "兰",
+         "乌桕", "樟", "柿", "悬铃木", "椴", "槐", "桧", "木槿", "忍冬", "黄栌", "凤凰木", "乌木"),
+    ),
 }
 
 
@@ -66,10 +80,38 @@ def words(paths, rules, stock, readings):
     return by_category, readings_by_word
 
 
+def existing_catalog(archive):
+    notice = archive.read("assets/licenses/suishen-dictionary/exact-words.json")
+    manifest = json.loads(notice)
+    tables = {}
+    for scheme in ("full", "flypy"):
+        name = f"{NAME}_{scheme}.txt"
+        contents = archive.read(RIME + name)
+        spec = manifest["tables"][scheme]
+        if spec != {"file": name, "sha256": sha256(contents).hexdigest()}:
+            raise ValueError(f"Existing exact lookup table failed verification: {name}")
+        rows = [line.split("\t") for line in contents.decode("utf-8").splitlines()
+                if line and not line.startswith("#")]
+        tables[scheme] = {word: code for word, code, weight in rows}
+        if (not all(weight == "1" for _, _, weight in rows)
+                or len(rows) != len(tables[scheme]) or len({code for _, code, _ in rows}) != len(rows)):
+            raise ValueError(f"Invalid existing exact lookup rows: {name}")
+    total = manifest["net_new_forms"]
+    if (tables["full"].keys() != tables["flypy"].keys() or len(tables["full"]) != total
+            or sum(manifest["counts"].values()) != total):
+        raise ValueError("Existing exact lookup table totals do not agree")
+    return tables, Counter(manifest["counts"]), sha256(notice).hexdigest()
+
+
 def generate(args):
+    initial = {"full": {}, "flypy": {}}
+    prior_counts = Counter()
+    prior_manifest_sha256 = None
     with ZipFile(args.prior_apk) as archive:
         stock, readings = stock_dictionary(archive)
         double = xiaohe_algebra(archive.read(RIME + "double_pinyin_flypy.schema.yaml").decode("utf-8"))
+        if args.extend_existing:
+            initial, prior_counts, prior_manifest_sha256 = existing_catalog(archive)
 
     paths = {"jichu": args.wanxiang_base}
     specs = {"jichu": (BASE_REVISION, BASE_SHA256)}
@@ -83,7 +125,8 @@ def generate(args):
         exclusions = json.loads(args.exclusions.read_text(encoding="utf-8"))
         if not isinstance(exclusions, dict) or not all(isinstance(reason, str) and reason for reason in exclusions.values()):
             raise ValueError("Exclusions must map words to reasons")
-    for label, (category, cap, suffixes) in TOPICS.items():
+    topics = EXTENSION_TOPICS if args.extend_existing else TOPICS
+    for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
         rules[label] = (category, cap,
@@ -94,7 +137,7 @@ def generate(args):
     by_category, unique = words(paths, rules, stock, readings)
     counts = Counter()
     picked = {}
-    occupied = {"full": set(), "flypy": set()}
+    occupied = {scheme: set(rows.values()) for scheme, rows in initial.items()}
     for category, (cap, candidates) in by_category.items():
         for word, reading in sorted(candidates, key=lambda row: (-candidates[row], row[0], row[1])):
             if counts[category] == cap:
@@ -137,21 +180,28 @@ def generate(args):
             "# coding: utf-8",
             "# Wanxiang Pinyin contributors. Adapted under CC BY 4.0.",
         ]
-        table = sorted((codes[scheme], word) for word, _, _, codes in picked.values())
+        entries = [(code, word) for word, code in initial[scheme].items()]
+        entries.extend((codes[scheme], word) for word, _, _, codes in picked.values())
+        table = sorted(entries)
         rows = [f"{word}\t{code}\t1" for code, word in table]
         save(args.output / filename, "\n".join(header + rows) + "\n")
         tables[scheme] = {"file": filename, "sha256": digest(args.output / filename)}
     inventory = [{"word": word, "reading": reading, "category": category}
                  for word, reading, category, _ in sorted(picked.values())]
-    save(args.output / "exact-words.json", json.dumps({
+    manifest = {
         "source": source,
         "baseline_apk_sha256": digest(args.prior_apk),
         "reviewed_words_sha256": digest(args.reviewed),
-        "counts": counts,
-        "net_new_forms": len(picked),
+        "counts": prior_counts + counts,
+        "net_new_forms": len(initial["full"]) + len(picked),
         "tables": tables,
         "exclusions": exclusions,
-    }, ensure_ascii=False, indent=2) + "\n")
+    }
+    if prior_manifest_sha256:
+        manifest["extension"] = {
+            "prior_manifest_sha256": prior_manifest_sha256, "counts": counts, "net_new_forms": len(picked),
+        }
+    save(args.output / "exact-words.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     return inventory
 
 
@@ -164,6 +214,8 @@ def main():
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--exclusions", type=Path)
     parser.add_argument("--inventory", type=Path)
+    parser.add_argument("--extend-existing", action="store_true",
+                        help="Keep the verified APK catalog and fill only unused full Pinyin and Xiaohe codes")
     args = parser.parse_args()
     inventory = generate(args)
     if args.inventory:

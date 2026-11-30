@@ -1,0 +1,690 @@
+{
+  "groups": {
+    "inventory": [
+      {
+        "id": "b46-inventory-01-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "dengjianyanyuanqianzizhihouzaifahuo",
+        "target": "等检验员签字之后再发货",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-01-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "dgjmyjyrqmzivihzzdfaho",
+        "target": "等检验员签字之后再发货",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-02-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "qinganyanyuanmingdangeifangkefazheng",
+        "target": "请按演员名单给访客发证",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-02-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "qkanyjyrmkdjgwfhkefavg",
+        "target": "请按演员名单给访客发证",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-03-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "huoyidaojiutongzhicangkuderen",
+        "target": "货一到就通知仓库的人",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-03-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "hoyidcjqtsvichkuderf",
+        "target": "货一到就通知仓库的人",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-04-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "wohetayidaoqucangkuchahuo",
+        "target": "我和他一道去仓库查货",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-04-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "wohetayidcquchkuiaho",
+        "target": "我和他一道去仓库查货",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-05-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "xianbazaxiantiaochulaizaizhuangxiang",
+        "target": "先把杂线挑出来再装箱",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-05-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "xmbazaxmtniuldzdvlxl",
+        "target": "先把杂线挑出来再装箱",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-06-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "nataijiqiwaikedexiantiaohenzhi",
+        "target": "那台机器外壳的线条很直",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-06-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "natdjiqiwdkedexmtnhfvi",
+        "target": "那台机器外壳的线条很直",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-07-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "zhegezhixiangduochengyicigengbaoxian",
+        "target": "这个纸箱多称一次更保险",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-07-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "vegevixldoigyiciggbcxm",
+        "target": "这个纸箱多称一次更保险",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-08-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "walengzhiyongduocengjiegoubijiaolao",
+        "target": "瓦楞纸用多层结构比较牢",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-08-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "walgviysdocgjpgzbijnlc",
+        "target": "瓦楞纸用多层结构比较牢",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-09-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "jichuzhiqianjidepaizhangzhaopian",
+        "target": "寄出之前记得拍张照片",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-09-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "jiiuviqmjidepdvhvcpm",
+        "target": "寄出之前记得拍张照片",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-inventory-10-full",
+        "family": "inventory",
+        "scheme": "full",
+        "keys": "xianbajichuzhishichongxinjiangyibian",
+        "target": "先把基础知识重新讲一遍",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-inventory-10-xiaohe",
+        "family": "inventory",
+        "scheme": "xiaohe",
+        "keys": "xmbajiiuviuiisxbjlyibm",
+        "target": "先把基础知识重新讲一遍",
+        "touchscreen": false
+      }
+    ],
+    "money_and_numbers": [
+      {
+        "id": "b46-money_and_numbers-01-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "wanyidianbaduizhangdanchuandaoqunli",
+        "target": "晚一点把对账单传到群里",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-01-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "wjyidmbadvvhdjirdcqyli",
+        "target": "晚一点把对账单传到群里",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-02-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "yusuanshangxianshiyidianbawanyuan",
+        "target": "预算上限是一点八万元",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-02-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "yusruhxmuiyidmbawjyr",
+        "target": "预算上限是一点八万元",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-03-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "caiwuyaodengduizhangdansongguolai",
+        "target": "财务要等对账单送过来",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-03-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "cdwuycdgdvvhdjssgold",
+        "target": "财务要等对账单送过来",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-04-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "chumenqiannibazhezhangdandaishang",
+        "target": "出门前你把这张单带上",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-04-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "iumfqmnibavevhdjdduh",
+        "target": "出门前你把这张单带上",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-05-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "zhegecangkumeiyipihuonengtui",
+        "target": "这个仓库没一批货能退",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-05-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "vegechkumwyipihongtv",
+        "target": "这个仓库没一批货能退",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-06-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "meiyipihuodoudeidangchangqueren",
+        "target": "每一批货都得当场确认",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-06-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "mwyipihodzdwdhihqtrf",
+        "target": "每一批货都得当场确认",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-07-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "zhepimeiyigenxiangouchang",
+        "target": "这批没一根线够长",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-07-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "vepimwyigfxmgzih",
+        "target": "这批没一根线够长",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-08-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "meiyigenxiandouyoudulibianhao",
+        "target": "每一根线都有独立编号",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-08-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "mwyigfxmdzyzdulibmhc",
+        "target": "每一根线都有独立编号",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-09-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "shoudaofapiaohouqingzaiheshijine",
+        "target": "收到发票后请再核实金额",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-09-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "uzdcfapnhzqkzdheuijbee",
+        "target": "收到发票后请再核实金额",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-money_and_numbers-10-full",
+        "family": "money_and_numbers",
+        "scheme": "full",
+        "keys": "zhegeriqifangzaihetonglizuiheshi",
+        "target": "这个日期放在合同里最合适",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-money_and_numbers-10-xiaohe",
+        "family": "money_and_numbers",
+        "scheme": "xiaohe",
+        "keys": "vegeriqifhzdhetslizvheui",
+        "target": "这个日期放在合同里最合适",
+        "touchscreen": false
+      }
+    ],
+    "daily_and_idioms": [
+      {
+        "id": "b46-daily_and_idioms-01-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "tadianpingzuopinxianglaiyizhenjianxie",
+        "target": "她点评作品向来一针见血",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-01-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "tadmpkzopbxlldyivfjmxp",
+        "target": "她点评作品向来一针见血",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-02-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "nayizhenzidajiadouyiweihuixiayu",
+        "target": "那一阵子大家都以为会下雨",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-02-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "nayivfzidajxdzyiwwhvxxyu",
+        "target": "那一阵子大家都以为会下雨",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-03-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "nibazhegeshuyujianxiezaipangbian",
+        "target": "你把这个术语简写在旁边",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-03-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "nibavegeuuyujmxpzdphbm",
+        "target": "你把这个术语简写在旁边",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-04-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "xianglaidianliderenhuibangmang",
+        "target": "想来店里的人会帮忙",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-04-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "xllddmliderfhvbhmh",
+        "target": "想来店里的人会帮忙",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-05-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "yiyuanfujinhaikailejijiayaodian",
+        "target": "医院附近还开了几家药店",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-05-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "yiyrfujbhdkdlejijxycdm",
+        "target": "医院附近还开了几家药店",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-06-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "xianbajintianhuiyideyaodianfachulai",
+        "target": "先把今天会议的要点发出来",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-06-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "xmbajbtmhvyideycdmfaiuld",
+        "target": "先把今天会议的要点发出来",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-07-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "luguochengzhongwoxiangshunbiankankanxindian",
+        "target": "路过城中我想顺便看看新店",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-07-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "lugoigvswoxluybmkjkjxbdm",
+        "target": "路过城中我想顺便看看新店",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-08-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "ganluguochengzhongturanxiaqiyu",
+        "target": "赶路过程中突然下起雨",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-08-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "gjlugoigvsturjxxqiyu",
+        "target": "赶路过程中突然下起雨",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-09-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "huiyijieshuqianqingdakaijingyinmoshi",
+        "target": "会议结束前请打开静音模式",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-09-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "hvyijpuuqmqkdakdjkybmoui",
+        "target": "会议结束前请打开静音模式",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-10-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "jingyingmoshigaibianhoukaixiaoshaole",
+        "target": "经营模式改变后开销少了",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-10-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "jkykmouigdbmhzkdxnucle",
+        "target": "经营模式改变后开销少了",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-11-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "jingyinmoshikaiqihouqingzaiceyibian",
+        "target": "静音模式开启后请再测一遍",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-11-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "jkybmouikdqihzqkzdceyibm",
+        "target": "静音模式开启后请再测一遍",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-daily_and_idioms-12-full",
+        "family": "daily_and_idioms",
+        "scheme": "full",
+        "keys": "xuyaozaicheshangxiandakaidaohang",
+        "target": "需要在车上先打开导航",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-daily_and_idioms-12-xiaohe",
+        "family": "daily_and_idioms",
+        "scheme": "xiaohe",
+        "keys": "xuyczdieuhxmdakddchh",
+        "target": "需要在车上先打开导航",
+        "touchscreen": false
+      }
+    ],
+    "unusual_boundaries": [
+      {
+        "id": "b46-unusual_boundaries-01-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "baxiandouhebiandoufenpanshangzhuo",
+        "target": "把鲜豆和扁豆分盘上桌",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-unusual_boundaries-01-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "baxmdzhebmdzffpjuhvo",
+        "target": "把鲜豆和扁豆分盘上桌",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-unusual_boundaries-02-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "wutaishangdebaxiandouchuanzhexifu",
+        "target": "舞台上的八仙都穿着戏服",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-unusual_boundaries-02-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "wutduhdebaxmdzirvexifu",
+        "target": "舞台上的八仙都穿着戏服",
+        "touchscreen": true
+      },
+      {
+        "id": "b46-unusual_boundaries-03-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "xianweixianchailezhihouzaijieshang",
+        "target": "纤维线拆了之后再接上",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-03-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "xmwwxmidlevihzzdjpuh",
+        "target": "纤维线拆了之后再接上",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-04-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "jiaqizaijieshanghainengmaidaopiao",
+        "target": "假期在街上还能买到票",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-04-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "jxqizdjpuhhdngmddcpn",
+        "target": "假期在街上还能买到票",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-05-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "qingzaiyunnanzhaotongzhuanyiciche",
+        "target": "请在云南昭通转一次车",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-05-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "qkzdyynjvctsvryiciie",
+        "target": "请在云南昭通转一次车",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-06-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "zhetiaoguanxianyingjishikeyipanglu",
+        "target": "这条管线应急时可以旁路",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-06-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "vetngrxmykjiuikeyiphlu",
+        "target": "这条管线应急时可以旁路",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-07-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "xiansuojinshizicaochentouluoding",
+        "target": "先锁紧十字槽沉头螺钉",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-07-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "xmsojbuizicciftzlodk",
+        "target": "先锁紧十字槽沉头螺钉",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-08-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "zaijianchayibiandulixiankagongdian",
+        "target": "再检查一遍独立显卡供电",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-08-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "zdjmiayibmdulixmkagsdm",
+        "target": "再检查一遍独立显卡供电",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-09-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "tajuedingxianquyinhangzaihuihangli",
+        "target": "他决定先去银行再回行里",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-09-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "tajtdkxmquybhhzdhvhhli",
+        "target": "他决定先去银行再回行里",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-10-full",
+        "family": "unusual_boundaries",
+        "scheme": "full",
+        "keys": "zhegelingjianfenliangbuqinghaiyisui",
+        "target": "这个零件分量不轻还易碎",
+        "touchscreen": false
+      },
+      {
+        "id": "b46-unusual_boundaries-10-xiaohe",
+        "family": "unusual_boundaries",
+        "scheme": "xiaohe",
+        "keys": "vegelkjmffllbuqkhdyisv",
+        "target": "这个零件分量不轻还易碎",
+        "touchscreen": false
+      }
+    ]
+  },
+  "sha256": {
+    "inventory": "20adbe01ca5e0e9e90746325f206e3e7235257d80957516594747f8540fe79c7",
+    "money_and_numbers": "fed93bedc3982170b179181772fe89cfff4d3f4b9bfa6eaa0f90c8194c577098",
+    "daily_and_idioms": "98fa77537014736bb727e72b87e3a263276d9d7395b4943bcfe46bf785847232",
+    "unusual_boundaries": "df0a7d81364c7917897ba6cbc404acc63a54ef1e770700fa451af06f788bac14"
+  }
+}

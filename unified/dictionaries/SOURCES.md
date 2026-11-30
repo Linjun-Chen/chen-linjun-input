@@ -56,3 +56,7 @@ python unified/extend_topic_dictionary.py --rime-ice PATH_TO_ZIP --wanxiang PATH
 [exact-words.json](exact-words.json) 对应独立的完整拼音表，收录地名、物种名称和经过筛选的日常短语及技术术语。上游数据用于选词，清单记录快照、许可、校验值及暂缓词面。生成时核对字音、剔除已有词面并避免表内同码。全拼和小鹤的每个编码只收一个词面。
 
 [exact-words.json](exact-words.json) tracks the separate full-spelling lookup tables for places, species, and reviewed everyday phrases and technical terms. It records the source snapshots, licenses, checksums, and held entries. The generator verifies pronunciations, removes existing forms, and keeps one form per code in both Full Pinyin and Xiaohe.
+
+beta.46 对照 beta.45 APK 扩充完整编码表，新增交通与地点、花草树木和经筛选的日常短语、工程及财会术语。`extension` 记录本批净增词数和上一版词表清单的 SHA-256，`counts` 记录累计词数。先校验旧表，再预留全部旧编码。普通构建直接使用仓库里的校验表。 [复算命令与试打](../BETA-46.md)
+
+Beta.46 extends the exact-code tables from the beta.45 APK with transport and place names, plants and trees, and reviewed phrases and terms from engineering and accounting. `extension` records the additions and the SHA-256 of the previous manifest. `counts` holds the cumulative totals. The generator verifies the prior tables and reserves their codes. Ordinary APK builds use the checked-in tables. [Rebuild and typing checks](../BETA-46.md#english)

@@ -101,6 +101,8 @@ beta.44 的分词题覆盖全拼和小鹤，每组运行时使用相同的万象
 
 beta.45 用相同设置对照 beta.44。完整拼音表分别查每个全拼和小鹤编码。截短或加入显式音节分隔符时，对照前七候选的完整顺序。另测新编的 64 条长句按键用例和旧回归题。运行真机测试时使用空白词频，语音输入通过离线 PCM 直送识别器。 [beta.45 自测步骤](BETA-45.md) · [长句题](tests/keyboard-b45-holdout.json) · [词库题](tests/keyboard-b45-catalog.json)
 
+beta.46 以 beta.45 为基线，增加 84 条独立按键用例，覆盖同音词、数字、成语和词边界。逐条检查新增完整编码及抽取的前缀和显式音节分隔输入。完整编码沿用上一版已占用的全拼和小鹤编码。 [beta.46 自测步骤](BETA-46.md) · [长句题](tests/keyboard-b46-holdout.json) · [词库题](tests/keyboard-b46-catalog.json)
+
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 
 实打上屏延迟从触发选词计到输入连接返回。新版首帧事件记录 `onStartInput` 到 `onStartInputView`、以及 `onStartInputView` 到首帧提交。已有输入连接的重新显示可能只有第二段。API 29 起在硬件渲染时记录帧提交，其余设备记录绘制前回调。提交回调记录画面进入渲染队列的时刻。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))
