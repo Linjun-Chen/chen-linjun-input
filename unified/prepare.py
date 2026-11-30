@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10038"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.38"'),
+        ("versionCode = 20261101", "versionCode = 10039"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.39"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1851,7 +1851,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
-                     "suishen_inline_mixed.lua", "suishen_sentence_alternatives.lua",
+                     "suishen_inline_mixed.lua", "suishen_sentence_alternatives.lua", "suishen_initials_sentences.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
@@ -1883,6 +1883,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
   "engine/filters/+":
     - lua_filter@*suishen_inline_mixed
     - lua_filter@*suishen_sentence_alternatives
+    - lua_filter@*suishen_initials_sentences
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
     - uniquifier
@@ -1911,6 +1912,16 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     enable_completion: false
     enable_sentence: false
     initial_quality: 100
+  suishen_initials_sentences:
+    dictionary: rime_ice
+    packs:
+      - suishen_collocations
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    max_sentences: 8
+    max_homophones: 24
+    sentence_cutoff_threshold: 0.3
 ''' + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
     install_initials(profile)
     if bundled_mixed:
