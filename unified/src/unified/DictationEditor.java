@@ -35,14 +35,15 @@ final class DictationEditor {
     private static final String PERIOD = "(?:凌晨|早上|上午|中午|下午|傍晚|晚上)";
     private static final String CLOCK = PERIOD + "?" + NUMBER + "点(?:半|" + NUMBER + "分)?";
     private static final String DIGITAL_CLOCK = "(?:[01]?[0-9]|2[0-3])[:：][0-5][0-9]";
-    private static final String UNIT = "(?:块钱|元|块|％|%|个人|人|个|份|张|分钟|小时|天|公里|米|秒)";
+    private static final String UNIT = "(?:块钱|美元|港元|欧元|元|块|％|%|个人|人|个|份|张|分钟|小时|天|"
+        + "公里|厘米|毫米|米|秒|千克|公斤|毫克|克|毫升|升|摄氏度)";
     private static final String VALUE = "(?:" + DAY + "|" + DATE + "|" + CLOCK + "|(?<![0-9.:：])"
         + DIGITAL_CLOCK + "|" + NUMBER + "[ \\t]*" + UNIT + ")";
     private static final String LEAD = "约在|改到|定在|需要|安排|还要|准备";
     private static final String SPOKEN_REVISION = "[啊阿呃](?:不对|不是)|(?:我)?说错了";
     private static final String EXPLICIT_REVISION = "不对|" + SPOKEN_REVISION + "|更正一下";
     private static final String REVISION_GAP = "[ \\t]*(?:[，,][ \\t]*(?:" + EXPLICIT_REVISION
-        + "|我是说|应该是|改成)|。[ \\t]*(?:" + EXPLICIT_REVISION + ")|[ \\t]+(?:" + EXPLICIT_REVISION
+        + "|我是说|应该是|改成)|[。.][ \\t]*(?:" + EXPLICIT_REVISION + ")|[ \\t]+(?:" + EXPLICIT_REVISION
         + ")(?=[，, \\t])|(?:" + SPOKEN_REVISION + "))[，, \\t]*(?:是[ \\t]*)?";
     private static final String VALUE_END = "(?![0-9零〇一二两三四五六七八九十百千万年月日号点分小时]|[:：.．][0-9])";
     private static final Pattern CORRECTION = Pattern.compile(
