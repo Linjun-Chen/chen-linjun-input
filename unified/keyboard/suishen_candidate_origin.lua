@@ -12,7 +12,7 @@ function M.func(input, env)
         if explain then
             local genuine = cand:get_genuine()
             local kind = genuine.type
-            if cand.type == "suishen_reviewed_initials" then
+            if cand.type == "suishen_reviewed_initials" or cand.type == "suishen_exact_catalog" then
                 origin = "dictionary"
             elseif kind == "user_phrase" or kind == "user_table" then
                 local phrase = genuine:to_phrase()

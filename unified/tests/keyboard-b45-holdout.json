@@ -1,0 +1,453 @@
+{
+  "cases": [
+    {
+      "id": "b45-holdout-01-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "qingdengjianyanyuanguolaiquyang",
+      "target": "请等检验员过来取样"
+    },
+    {
+      "id": "b45-holdout-01-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "qkdgjmyjyrgoldquyh",
+      "target": "请等检验员过来取样"
+    },
+    {
+      "id": "b45-holdout-02-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "yaopinquyanghoumashangfengcun",
+      "target": "药品取样后马上封存"
+    },
+    {
+      "id": "b45-holdout-02-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "ycpbquyhhzmauhfgcy",
+      "target": "药品取样后马上封存"
+    },
+    {
+      "id": "b45-holdout-03-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "mingtianzhibanderenfuzecaiyang",
+      "target": "明天值班的人负责采样"
+    },
+    {
+      "id": "b45-holdout-03-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "mktmvibjderffuzecdyh",
+      "target": "明天值班的人负责采样"
+    },
+    {
+      "id": "b45-holdout-04-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "qingbafeizhichengzhonghoudengji",
+      "target": "请把废纸称重后登记"
+    },
+    {
+      "id": "b45-holdout-04-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "qkbafwviigvshzdgji",
+      "target": "请把废纸称重后登记"
+    },
+    {
+      "id": "b45-holdout-05-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "jichuzhiqianxuyaoduochengyici",
+      "target": "寄出之前需要多称一次"
+    },
+    {
+      "id": "b45-holdout-05-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "jiiuviqmxuycdoigyici",
+      "target": "寄出之前需要多称一次"
+    },
+    {
+      "id": "b45-holdout-06-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "daihuieranxiangzizhongliangjifei",
+      "target": "待会儿按箱子重量计费"
+    },
+    {
+      "id": "b45-holdout-06-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "ddhveranxlzivslljifw",
+      "target": "待会儿按箱子重量计费"
+    },
+    {
+      "id": "b45-holdout-07-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "huoyidaojiutieshangxinbiaoqian",
+      "target": "货一到就贴上新标签"
+    },
+    {
+      "id": "b45-holdout-07-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "hoyidcjqtpuhxbbnqm",
+      "target": "货一到就贴上新标签"
+    },
+    {
+      "id": "b45-holdout-08-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "xinbiaoqianyaotiezaifengtiaopangbian",
+      "target": "新标签要贴在封条旁边"
+    },
+    {
+      "id": "b45-holdout-08-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "xbbnqmyctpzdfgtnphbm",
+      "target": "新标签要贴在封条旁边"
+    },
+    {
+      "id": "b45-holdout-09-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "batiecuobiaoqiandexiantiaochulai",
+      "target": "把贴错标签的线挑出来"
+    },
+    {
+      "id": "b45-holdout-09-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "batpcobnqmdexmtniuld",
+      "target": "把贴错标签的线挑出来"
+    },
+    {
+      "id": "b45-holdout-10-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "luguochengzhongshishunbiankanzhan",
+      "target": "路过城中时顺便看展"
+    },
+    {
+      "id": "b45-holdout-10-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "lugoigvsuiuybmkjvj",
+      "target": "路过城中时顺便看展"
+    },
+    {
+      "id": "b45-holdout-11-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "haiguanzanshikouliuleyipihuo",
+      "target": "海关暂时扣留了一批货"
+    },
+    {
+      "id": "b45-holdout-11-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "hdgrzjuikzlqleyipiho",
+      "target": "海关暂时扣留了一批货"
+    },
+    {
+      "id": "b45-holdout-12-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "shichangshangmeiyipiyaoshitongjia",
+      "target": "市场上没一批药是同价"
+    },
+    {
+      "id": "b45-holdout-12-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "uiihuhmwyipiycuitsjx",
+      "target": "市场上没一批药是同价"
+    },
+    {
+      "id": "b45-holdout-13-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "meiyigenxiandechangdugouyong",
+      "target": "没一根线的长度够用"
+    },
+    {
+      "id": "b45-holdout-13-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "mwyigfxmdeihdugzys",
+      "target": "没一根线的长度够用"
+    },
+    {
+      "id": "b45-holdout-14-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "meiyigenxiandechangdudoubutong",
+      "target": "每一根线的长度都不同"
+    },
+    {
+      "id": "b45-holdout-14-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "mwyigfxmdeihdudzbuts",
+      "target": "每一根线的长度都不同"
+    },
+    {
+      "id": "b45-holdout-15-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "buyaorangreliangliuzaiguizili",
+      "target": "不要让热量留在柜子里"
+    },
+    {
+      "id": "b45-holdout-15-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "buycrhrelllqzdgvzili",
+      "target": "不要让热量留在柜子里"
+    },
+    {
+      "id": "b45-holdout-16-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "zhetiaojieshanghaiyouliangjiayaodian",
+      "target": "这条街上还有两家药店"
+    },
+    {
+      "id": "b45-holdout-16-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "vetnjpuhhdyzlljxycdm",
+      "target": "这条街上还有两家药店"
+    },
+    {
+      "id": "b45-holdout-17-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "baxiandoulaidaoyuanzilile",
+      "target": "八仙都来到院子里了"
+    },
+    {
+      "id": "b45-holdout-17-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "baxmdzlddcyrzilile",
+      "target": "八仙都来到院子里了"
+    },
+    {
+      "id": "b45-holdout-18-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "putaofangjinxiangzilijiuxing",
+      "target": "葡萄放进箱子里就行"
+    },
+    {
+      "id": "b45-holdout-18-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "putcfhjbxlzilijqxk",
+      "target": "葡萄放进箱子里就行"
+    },
+    {
+      "id": "b45-holdout-19-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "wanyidianbaduizhangdanfageiwo",
+      "target": "晚一点把对账单发给我"
+    },
+    {
+      "id": "b45-holdout-19-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "wjyidmbadvvhdjfagwwo",
+      "target": "晚一点把对账单发给我"
+    },
+    {
+      "id": "b45-holdout-20-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "xiufuwanchenghouchongxinkaiyici",
+      "target": "修复完成后重新开一次"
+    },
+    {
+      "id": "b45-holdout-20-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "xqfuwjighzisxbkdyici",
+      "target": "修复完成后重新开一次"
+    },
+    {
+      "id": "b45-holdout-21-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "chumenyiqianjianchayixiachazuo",
+      "target": "出门以前检查一下插座"
+    },
+    {
+      "id": "b45-holdout-21-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "iumfyiqmjmiayixxiazo",
+      "target": "出门以前检查一下插座"
+    },
+    {
+      "id": "b45-holdout-22-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "zhexieguigehaixuyaozaiheshi",
+      "target": "这些规格还需要再核实"
+    },
+    {
+      "id": "b45-holdout-22-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "vexpgvgehdxuyczdheui",
+      "target": "这些规格还需要再核实"
+    },
+    {
+      "id": "b45-holdout-23-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "daoshihoubangwoliuyifenbeifen",
+      "target": "到时候帮我留一份备份"
+    },
+    {
+      "id": "b45-holdout-23-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "dcuihzbhwolqyiffbwff",
+      "target": "到时候帮我留一份备份"
+    },
+    {
+      "id": "b45-holdout-24-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "baguzhangrizhicundaozhuomianshang",
+      "target": "把故障日志存到桌面上"
+    },
+    {
+      "id": "b45-holdout-24-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "baguvhrivicydcvommuh",
+      "target": "把故障日志存到桌面上"
+    },
+    {
+      "id": "b45-holdout-25-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "lingyigefangjiankeyijieshangxian",
+      "target": "另一个房间可以接上线"
+    },
+    {
+      "id": "b45-holdout-25-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "lkyigefhjmkeyijpuhxm",
+      "target": "另一个房间可以接上线"
+    },
+    {
+      "id": "b45-holdout-26-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "jingyinmoshikaiqiyihouzaice",
+      "target": "静音模式开启以后再测"
+    },
+    {
+      "id": "b45-holdout-26-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "jkybmouikdqiyihzzdce",
+      "target": "静音模式开启以后再测"
+    },
+    {
+      "id": "b45-holdout-27-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "jintianfachudedingdanquanbudaoqi",
+      "target": "今天发出的订单全部到齐"
+    },
+    {
+      "id": "b45-holdout-27-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "jbtmfaiudedkdjqrbudcqi",
+      "target": "今天发出的订单全部到齐"
+    },
+    {
+      "id": "b45-holdout-28-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "xiaoxinxiangzihuicongxiepohuaxiaqu",
+      "target": "小心箱子会从斜坡滑下去"
+    },
+    {
+      "id": "b45-holdout-28-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "xnxbxlzihvcsxppohxxxqu",
+      "target": "小心箱子会从斜坡滑下去"
+    },
+    {
+      "id": "b45-holdout-29-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "tashuohuaxianglaiyizhenjianxie",
+      "target": "他说话向来一针见血"
+    },
+    {
+      "id": "b45-holdout-29-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "tauohxxlldyivfjmxp",
+      "target": "他说话向来一针见血"
+    },
+    {
+      "id": "b45-holdout-30-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "bajielaidegongjuanshiguihuan",
+      "target": "把借来的工具按时归还"
+    },
+    {
+      "id": "b45-holdout-30-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "bajplddegsjuanuigvhr",
+      "target": "把借来的工具按时归还"
+    },
+    {
+      "id": "b45-holdout-31-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "zhefenwenjianxuyaotongyimingming",
+      "target": "这份文件需要统一命名"
+    },
+    {
+      "id": "b45-holdout-31-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "veffwfjmxuyctsyimkmk",
+      "target": "这份文件需要统一命名"
+    },
+    {
+      "id": "b45-holdout-32-full",
+      "family": "fresh",
+      "scheme": "full",
+      "keys": "bendicikukeyizidongjiazai",
+      "target": "本地词库可以自动加载"
+    },
+    {
+      "id": "b45-holdout-32-xiaohe",
+      "family": "fresh",
+      "scheme": "xiaohe",
+      "keys": "bfdicikukeyizidsjxzd",
+      "target": "本地词库可以自动加载"
+    }
+  ],
+  "cases_sha256": "64ba9962ea115b25d87147c3829a45199581c44b224b0cdc14bd24557e117cd3"
+}

@@ -52,3 +52,7 @@ python unified/extend_topic_dictionary.py --rime-ice PATH_TO_ZIP --wanxiang PATH
 [wanxiang-reviewed.json](wanxiang-reviewed.json) 记录第三批万象词库所用的基础表快照、本批净增词数和 SHA-256。选词先从已安装词库中排重，再核对 8105 所收字音与上游读音，保留来源明确、可单独输入的词和短语。采用权重 1。只收入全拼和小鹤完整读音都能进入前七、截短输入下旧首选仍在前七的条目。 [万象基础表固定快照](https://github.com/amzxyz/rime-wanxiang-data/blob/92b32292f36285a8ddf98efcfb8b371fddc0b225/dicts/jichu.dict.yaml) · [CC BY 4.0](Wanxiang-CC-BY-4.0.txt)
 
 [wanxiang-reviewed.json](wanxiang-reviewed.json) records the pinned Wanxiang base dictionary, the count of new forms and the SHA-256 checksums. The selection excludes existing word forms, checks source readings against the 8105 character table and keeps forms that can be entered on their own. All entries use weight 1. They must reach the top seven on complete Full Pinyin and Xiaohe input and keep the previous first choice in the top seven for the tested prefixes. [Pinned Wanxiang source](https://github.com/amzxyz/rime-wanxiang-data/blob/92b32292f36285a8ddf98efcfb8b371fddc0b225/dicts/jichu.dict.yaml) · [CC BY 4.0](Wanxiang-CC-BY-4.0.txt)
+
+[exact-words.json](exact-words.json) 对应独立的完整拼音表，收录地名、物种名称和经过筛选的日常短语及技术术语。上游数据用于选词，清单记录快照、许可、校验值及暂缓词面。生成时核对字音、剔除已有词面并避免表内同码。全拼和小鹤的每个编码只收一个词面。
+
+[exact-words.json](exact-words.json) tracks the separate full-spelling lookup tables for places, species, and reviewed everyday phrases and technical terms. It records the source snapshots, licenses, checksums, and held entries. The generator verifies pronunciations, removes existing forms, and keeps one form per code in both Full Pinyin and Xiaohe.

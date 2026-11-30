@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10044"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.44"'),
+        ("versionCode = 20261101", "versionCode = 10045"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.45"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1758,6 +1758,38 @@ def expansion_mixed_patch(scheme):
 '''
 
 
+def install_exact_dictionary(assets):
+    source = HERE / "dictionaries"
+    manifest = json.loads((source / "exact-words.json").read_text(encoding="utf-8"))
+    for scheme in ("full", "flypy"):
+        filename = f"suishen_exact_words_{scheme}.txt"
+        spec = manifest["tables"][scheme]
+        if spec["file"] != filename:
+            raise ValueError(f"Invalid exact lookup dictionary: {spec['file']}")
+        verify(source / filename, spec["sha256"])
+        shutil.copyfile(source / filename, assets / "rime" / filename)
+    shutil.copyfile(source / "exact-words.json", assets / "licenses/suishen-dictionary/exact-words.json")
+    shutil.copyfile(HERE / "keyboard/suishen_exact_words.lua", assets / "rime/lua/suishen_exact_words.lua")
+
+
+def add_exact_words(profile, scheme):
+    schema = {"full": "rime_ice", "flypy": "double_pinyin_flypy"}[scheme]
+    patch = profile / f"{schema}.custom.yaml"
+    existing = patch.read_text(encoding="utf-8")
+    anchor = "    - lua_filter@*suishen_candidate_origin\n"
+    settings = f'''  suishen_exact_catalog:
+    dictionary: ""
+    user_dict: suishen_exact_words_{scheme}
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    enable_encoder: false
+'''
+    save(patch, replace_pinned(existing, patch.name, [
+        (anchor, "    - lua_filter@*suishen_exact_words\n" + anchor),
+    ]) + settings)
+
+
 def install_flypy(ice, profile):
     with ZipFile(ice) as archive:
         for name in ("double_pinyin_flypy.schema.yaml", "en_dicts/cn_en_flypy.txt"):
@@ -2035,6 +2067,10 @@ def package_assets(args, output):
     (profile / GRAMMAR_NAME).unlink(missing_ok=True)
     install_flypy(args.rime_ice, profile)
     write_input_overlays(profile, english, bool(args.profile), bundled_mixed)
+    if not args.profile:
+        install_exact_dictionary(assets)
+        for scheme in ("full", "flypy"):
+            add_exact_words(profile, scheme)
     save(profile / "default.custom.yaml", f"patch:\n  __include: suishen_menu.custom:/patch\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n")
     save(profile / "suishen_menu.custom.yaml", "patch:\n  menu/page_size: 7\n")
     save(profile / "suishen_phrases.txt", "# Rime table\n# coding: utf-8\n#@/db_name\tsuishen_phrases.txt\n#@/db_type\ttabledb\n")

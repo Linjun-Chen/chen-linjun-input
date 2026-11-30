@@ -9,23 +9,50 @@ columns: [text, code, weight]
 ...
 一批原料	yi pi yuan liao	200
 一批药	yi pi yao	200
+先取样	xian qu yang	250
 先留样	xian liu yang	200
 先称重	xian cheng zhong	200
+先称重再	xian cheng zhong zai	450
 先贴标签	xian tie biao qian	200
+再接上	zai jie shang	700
 再留样	zai liu yang	200
+再装箱	zai zhuang xiang	700
 再贴标签	zai tie biao qian	200
+取样之后	qu yang zhi hou	250
+取样完成	qu yang wan cheng	250
+取样登记	qu yang deng ji	250
+和扁豆	he bian dou	250
+就称重	jiu cheng zhong	800
+已贴标签	yi tie biao qian	250
+按件称重	an jian cheng zhong	450
 每一批药	mei yi pi yao	200
 每一批货	mei yi pi huo	200
 每一根线	mei yi gen xian	200
 每批药	mei pi yao	200
+每批药都	mei pi yao dou	600
 每根线	mei gen xian	200
+没一批药	mei yi pi yao	200
+留存记录	liu cun ji lu	250
+称过重量	cheng guo zhong liang	450
+称重再	cheng zhong zai	450
+称重后	cheng zhong hou	400
+线缆接上	xian lan jie shang	250
+药品取样	yao pin qu yang	250
+要取样	yao qu yang	250
 要留样	yao liu yang	200
 该批药	gai pi yao	200
 贴好标签	tie hao biao qian	200
+贴完标签	tie wan biao qian	700
+贴错标签	tie cuo biao qian	250
 这一批药	zhe yi pi yao	200
 这批药	zhe pi yao	200
 这批货	zhe pi huo	200
 逐批留样	zhu pi liu yang	200
+都取样	dou qu yang	600
+都理好	dou li hao	500
 都留样	dou liu yang	200
 都称重	dou cheng zhong	1000
 都贴标签	dou tie biao qian	200
+重新称过	chong xin cheng guo	450
+需要接上	xu yao jie shang	250
+需要称重	xu yao cheng zhong	250

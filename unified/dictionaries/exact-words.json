@@ -1,0 +1,41 @@
+{
+  "source": {
+    "jichu": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/92b32292f36285a8ddf98efcfb8b371fddc0b225/dicts/jichu.dict.yaml",
+      "sha256": "f135f743e26f5fc1bba788eae89de0137ccfdbdb4aaebb6579d7c71f77745cf2",
+      "license": "CC BY 4.0"
+    },
+    "diming": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/diming.dict.yaml",
+      "sha256": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
+      "license": "CC BY 4.0"
+    },
+    "wuzhong": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/wuzhong.dict.yaml",
+      "sha256": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552",
+      "license": "CC BY 4.0"
+    }
+  },
+  "baseline_apk_sha256": "cc42e1caadc31d76c2a1e6c707a40b404e69bb091e15ccf2a991f1f2f525b191",
+  "reviewed_words_sha256": "aa72d96ab407d97dcf9b5ddf52a2ae214fbd0c093286a16a1977a9d0a03f66e7",
+  "counts": {
+    "reviewed": 114,
+    "places": 638,
+    "species": 640
+  },
+  "net_new_forms": 1392,
+  "tables": {
+    "full": {
+      "file": "suishen_exact_words_full.txt",
+      "sha256": "4bffd78d0308067e38c955f57a2aa4a63e6df625c64059fbff91f4f43a2c3235"
+    },
+    "flypy": {
+      "file": "suishen_exact_words_flypy.txt",
+      "sha256": "f24c00573f1ba278ea773e95fce56a3af6f26ac9aa56286d40dd7d8406d05d44"
+    }
+  },
+  "exclusions": {
+    "七星区街道": "区名接行政单位泛称，先留待核对完整地名。",
+    "万州区街道": "区名接行政单位泛称，先留待核对完整地名。"
+  }
+}
