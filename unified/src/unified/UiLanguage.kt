@@ -36,7 +36,7 @@ internal object UiLanguage {
         if (selected.isEmpty()) return context
         val locales = LocaleList.forLanguageTags(selected)
         val current = context.resources.configuration
-        if (locales[0] == current.locales[0]) return context
+        if (locales == current.locales) return context
         return context.createConfigurationContext(Configuration(current).apply { setLocales(locales) })
     }
 

@@ -20,14 +20,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.37
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.38
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.37'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.38'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -77,7 +77,7 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 小鹤双拼候选去重有一条真机回归。在安装万象组句的隔离测试版里，等首页显示「键盘已就绪」后切到小鹤，输入 `ujmduinjjivzde`。候选栏应只显示一个 `⛰️`，空格提交「山脉是南极洲的」。按 [beta.36 自测说明](BETA-36.md) 使用独立词库和空白学习状态。
 
-全拼简拼使用随包词表生成分片索引。检索测试输入 `zhxs` 和 `bjzch`，核对第 5 位的「章回小说」和「邦交正常化」。用「更多」找到词条，点选并核对上屏。测试候选面板的「更多」和「收起」时分别检查中文、英文文字与无障碍名称。 [beta.37 测试词库与步骤](BETA-37.md)
+全拼简拼使用随包词表生成分片索引。检索测试输入 `zhxs` 和 `bjzch`，核对第 5 位的「章回小说」和「邦交正常化」。用「更多」找到词条，点选并核对上屏。分别用中文和英文打开候选面板，核对页码及翻页按钮、展开及收起的文字与无障碍名称。 [beta.38 复现步骤](BETA-38.md)
 
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 

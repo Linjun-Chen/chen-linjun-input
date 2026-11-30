@@ -14,8 +14,8 @@ import com.osfans.trime.util.roundedRippleDrawable
 import splitties.dimensions.dp
 
 internal class CandidatePageControls(context: Context, private val scope: ThemeScope) : LinearLayout(context) {
-    val previous = button(R.string.unified_candidate_previous_page)
-    val next = button(R.string.unified_candidate_next_page)
+    val previous = button()
+    val next = button()
     private val label = TextView(context).apply {
         gravity = Gravity.CENTER
         textSize = 13f
@@ -33,7 +33,10 @@ internal class CandidatePageControls(context: Context, private val scope: ThemeS
     }
 
     fun update(page: Int, hasPrevious: Boolean, hasNext: Boolean) {
-        label.text = context.getString(R.string.unified_candidate_page_number, page)
+        val localized = UiLanguage.contextFor(context)
+        label.text = localized.getString(R.string.unified_candidate_page_number, page)
+        previous.text = localized.getText(R.string.unified_candidate_previous_page)
+        next.text = localized.getText(R.string.unified_candidate_next_page)
         previous.isEnabled = hasPrevious
         next.isEnabled = hasNext
         previous.alpha = if (hasPrevious) 1f else .4f
@@ -49,8 +52,7 @@ internal class CandidatePageControls(context: Context, private val scope: ThemeS
         }
     }
 
-    private fun button(label: Int) = Button(context).apply {
-        setText(label)
+    private fun button() = Button(context).apply {
         isAllCaps = false
         isSingleLine = true
         textSize = 13f
