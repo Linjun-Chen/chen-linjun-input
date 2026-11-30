@@ -24,3 +24,19 @@ The index records SHA-256 values for the inputs and output tables, along with th
 ```sh
 python unified/expand_dictionary.py --rime-ice PATH_TO_ZIP --inputs PATH_TO_INPUTS --wanxiang PATH_TO_WANXIANG --thuocl PATH_TO_THUOCL
 ```
+
+[topics.json](topics.json) 记录第二批万象分类词表的来源、校验值和净增量，覆盖地名、医学、药名、化学和物种。与随包词库去重，规范拼音，跳过分类表中读音互相冲突的词。保留上游类目，以来源频次和词条形式筛选，写入最低权重。各表可单独在清单中设为 `"enabled": false`，重新打包后部署。
+
+[topics.json](topics.json) lists the sources, checksums and net additions for the second batch of Wanxiang topic dictionaries. The batch covers places, medicine, medicines, chemistry and species. We normalized readings, removed existing word forms and skipped entries with conflicting readings across the source tables. Rank signals from the source guided selection. Added words receive the lowest weight. Disable individual tables with `"enabled": false` in the manifest before rebuilding and deploying.
+
+药名表中同一全拼且只差一个字的词面，先留待核对。可确认的用字及核验来源列在清单的 `medicine_review`。这道筛选针对本批导入的词项。 [2025 年版《中国药典》一部目录](https://www.nmpa.gov.cn/directory/web/nmpa/images/1742899061887079524.pdf) · [仿制药参比制剂目录第八批](https://amr.hainan.gov.cn/himpa/ztzl/fzy/201712/t20171208_1591613.html)
+
+Medicine entries with identical full Pinyin that differ by one character are held for review. The manifest’s `medicine_review` records verified spellings and references. This check applies to the new imports.
+
+简拼回归发现「柠檬酸铜水」这个疑似截断的试剂名会抢占日常候选。产品资料用名为「柠檬酸铜」。排除的词面及核验出处记在 `chemistry_review`。 [生工柠檬酸铜产品资料](https://store.sangon.com/productImage/SDS/A500338/A500338_ZH_S.pdf)
+
+The initials regression caught a likely truncated reagent name, 柠檬酸铜水, displacing everyday candidates. The manufacturer's sheet lists it as 柠檬酸铜. Exclusions and their sources are recorded under `chemistry_review`. [Manufacturer’s sheet](https://store.sangon.com/productImage/SDS/A500338/A500338_ZH_S.pdf)
+
+```sh
+python unified/extend_topic_dictionary.py --rime-ice PATH_TO_ZIP --wanxiang PATH_TO_WANXIANG
+```

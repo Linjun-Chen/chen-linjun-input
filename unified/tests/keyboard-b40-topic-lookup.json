@@ -1,0 +1,5505 @@
+{
+  "seed": "suishen-topics-delivery-20261201-v1",
+  "base_apk_sha256": "8e9f7610f5453806a9471b8198e3de17a493dadfc5aa5d930ec47da7021648b2",
+  "topics_sha256": "027ec957fcebaf57190f2fb0ff1d74348a2d515fc53a6d505a1cd6eb4ed6f3b9",
+  "scope": "Delivery lookup samples selected from the newly shipped tables before measuring either engine.",
+  "attribution": "Wanxiang Pinyin contributors, CC BY 4.0. See topic table manifest for exact sources.",
+  "groups": {
+    "places_full": [
+      {
+        "id": "topic-places-full-01",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "yanjiangxiang",
+        "target": "沿江乡",
+        "pinyin_syllables": [
+          "yan",
+          "jiang",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-02",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "yuetanzhen",
+        "target": "岳滩镇",
+        "pinyin_syllables": [
+          "yue",
+          "tan",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-03",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "toutaixiang",
+        "target": "头台乡",
+        "pinyin_syllables": [
+          "tou",
+          "tai",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-04",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "benzhaizhen",
+        "target": "本寨镇",
+        "pinyin_syllables": [
+          "ben",
+          "zhai",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-05",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "yuduzhen",
+        "target": "渔渡镇",
+        "pinyin_syllables": [
+          "yu",
+          "du",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-06",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "xinnanluzhan",
+        "target": "新南路站",
+        "pinyin_syllables": [
+          "xin",
+          "nan",
+          "lu",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-full-07",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "beiyezhen",
+        "target": "北冶镇",
+        "pinyin_syllables": [
+          "bei",
+          "ye",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-08",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "bagangzhen",
+        "target": "八岗镇",
+        "pinyin_syllables": [
+          "ba",
+          "gang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-09",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "runhezhen",
+        "target": "润河镇",
+        "pinyin_syllables": [
+          "run",
+          "he",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-10",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "xixizhen",
+        "target": "犀溪镇",
+        "pinyin_syllables": [
+          "xi",
+          "xi",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-11",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "huzhongzhen",
+        "target": "呼中镇",
+        "pinyin_syllables": [
+          "hu",
+          "zhong",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-12",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "anshuzhen",
+        "target": "安恕镇",
+        "pinyin_syllables": [
+          "an",
+          "shu",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-13",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "nanhuxiang",
+        "target": "南湖乡",
+        "pinyin_syllables": [
+          "nan",
+          "hu",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-14",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "jiangjunzhen",
+        "target": "将军镇",
+        "pinyin_syllables": [
+          "jiang",
+          "jun",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-15",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "hengliangxiang",
+        "target": "横梁乡",
+        "pinyin_syllables": [
+          "heng",
+          "liang",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-16",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "qihuxiang",
+        "target": "七户乡",
+        "pinyin_syllables": [
+          "qi",
+          "hu",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-17",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "qifoxiang",
+        "target": "七佛乡",
+        "pinyin_syllables": [
+          "qi",
+          "fo",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-18",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "houyaozhen",
+        "target": "后窑镇",
+        "pinyin_syllables": [
+          "hou",
+          "yao",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-19",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "anpingzhen",
+        "target": "安坪镇",
+        "pinyin_syllables": [
+          "an",
+          "ping",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-20",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "yintangxiang",
+        "target": "印塘乡",
+        "pinyin_syllables": [
+          "yin",
+          "tang",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-21",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "gangwuzhen",
+        "target": "岗乌镇",
+        "pinyin_syllables": [
+          "gang",
+          "wu",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-22",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "xinfuzhen",
+        "target": "新抚镇",
+        "pinyin_syllables": [
+          "xin",
+          "fu",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-23",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "tangchuanxiang",
+        "target": "汤川乡",
+        "pinyin_syllables": [
+          "tang",
+          "chuan",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-full-24",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "bingmayingzhan",
+        "target": "兵马营站",
+        "pinyin_syllables": [
+          "bing",
+          "ma",
+          "ying",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-full-25",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "huajiazhen",
+        "target": "华家镇",
+        "pinyin_syllables": [
+          "hua",
+          "jia",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-26",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "wanglingzhen",
+        "target": "王灵镇",
+        "pinyin_syllables": [
+          "wang",
+          "ling",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-27",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "fengyangzhen",
+        "target": "凤阳镇",
+        "pinyin_syllables": [
+          "feng",
+          "yang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-28",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "yinzhuangzhen",
+        "target": "印庄镇",
+        "pinyin_syllables": [
+          "yin",
+          "zhuang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-29",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "guantangzhen",
+        "target": "官塘镇",
+        "pinyin_syllables": [
+          "guan",
+          "tang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-full-30",
+        "family": "places_full",
+        "scheme": "full",
+        "keys": "maochangzhen",
+        "target": "猫场镇",
+        "pinyin_syllables": [
+          "mao",
+          "chang",
+          "zhen"
+        ]
+      }
+    ],
+    "places_xiaohe": [
+      {
+        "id": "topic-places-xiaohe-01",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jkuvvj",
+        "target": "静水站",
+        "pinyin_syllables": [
+          "jing",
+          "shui",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-02",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xkqrvf",
+        "target": "兴泉镇",
+        "pinyin_syllables": [
+          "xing",
+          "quan",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-03",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ybxlvf",
+        "target": "殷巷镇",
+        "pinyin_syllables": [
+          "yin",
+          "xiang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-04",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "qranvf",
+        "target": "全安镇",
+        "pinyin_syllables": [
+          "quan",
+          "an",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-05",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fhujcy",
+        "target": "方山村",
+        "pinyin_syllables": [
+          "fang",
+          "shan",
+          "cun"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-06",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bcjixl",
+        "target": "保吉乡",
+        "pinyin_syllables": [
+          "bao",
+          "ji",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-07",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "shxivf",
+        "target": "桑溪镇",
+        "pinyin_syllables": [
+          "sang",
+          "xi",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-08",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "anljvf",
+        "target": "安澜镇",
+        "pinyin_syllables": [
+          "an",
+          "lan",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-09",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bdyjvf",
+        "target": "白岩镇",
+        "pinyin_syllables": [
+          "bai",
+          "yan",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-10",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "trwhvf",
+        "target": "团旺镇",
+        "pinyin_syllables": [
+          "tuan",
+          "wang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-11",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "qmhevf",
+        "target": "千河镇",
+        "pinyin_syllables": [
+          "qian",
+          "he",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-12",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "legsxl",
+        "target": "勒功乡",
+        "pinyin_syllables": [
+          "le",
+          "gong",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-13",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjdjvf",
+        "target": "散旦镇",
+        "pinyin_syllables": [
+          "san",
+          "dan",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-14",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jldhxl",
+        "target": "江当乡",
+        "pinyin_syllables": [
+          "jiang",
+          "dang",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-15",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "kdyyvf",
+        "target": "开云镇",
+        "pinyin_syllables": [
+          "kai",
+          "yun",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-16",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dyvdvf",
+        "target": "敦寨镇",
+        "pinyin_syllables": [
+          "dun",
+          "zhai",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-17",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "wudevf",
+        "target": "五德镇",
+        "pinyin_syllables": [
+          "wu",
+          "de",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-18",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lokzvf",
+        "target": "洛口镇",
+        "pinyin_syllables": [
+          "luo",
+          "kou",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-19",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "qilhxl",
+        "target": "启浪乡",
+        "pinyin_syllables": [
+          "qi",
+          "lang",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-20",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "wuthcy",
+        "target": "吴堂村",
+        "pinyin_syllables": [
+          "wu",
+          "tang",
+          "cun"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-21",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dshsvf",
+        "target": "东洪镇",
+        "pinyin_syllables": [
+          "dong",
+          "hong",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-22",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xknkvf",
+        "target": "兴宁镇",
+        "pinyin_syllables": [
+          "xing",
+          "ning",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-23",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "soyuxl",
+        "target": "梭峪乡",
+        "pinyin_syllables": [
+          "suo",
+          "yu",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-24",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "wjlkvf",
+        "target": "湾岭镇",
+        "pinyin_syllables": [
+          "wan",
+          "ling",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-25",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "heuivf",
+        "target": "河失镇",
+        "pinyin_syllables": [
+          "he",
+          "shi",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-26",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "qntkxl",
+        "target": "桥亭乡",
+        "pinyin_syllables": [
+          "qiao",
+          "ting",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-27",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "tdyrvf",
+        "target": "台源镇",
+        "pinyin_syllables": [
+          "tai",
+          "yuan",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-28",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xmduxl",
+        "target": "仙渡乡",
+        "pinyin_syllables": [
+          "xian",
+          "du",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-29",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "mcbaxl",
+        "target": "毛坝乡",
+        "pinyin_syllables": [
+          "mao",
+          "ba",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-places-xiaohe-30",
+        "family": "places_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lqglvf",
+        "target": "六广镇",
+        "pinyin_syllables": [
+          "liu",
+          "guang",
+          "zhen"
+        ]
+      }
+    ],
+    "places_initials": [
+      {
+        "id": "topic-places-initials-01",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "xxcz",
+        "target": "新乡车站",
+        "pinyin_syllables": [
+          "xin",
+          "xiang",
+          "che",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-02",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "wzzz",
+        "target": "魏杖子站",
+        "pinyin_syllables": [
+          "wei",
+          "zhang",
+          "zi",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-03",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "snhz",
+        "target": "水碾河站",
+        "pinyin_syllables": [
+          "shui",
+          "nian",
+          "he",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-04",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "xqyz",
+        "target": "小憩驿站",
+        "pinyin_syllables": [
+          "xiao",
+          "qi",
+          "yi",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-05",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "sfyz",
+        "target": "双凤驿站",
+        "pinyin_syllables": [
+          "shuang",
+          "feng",
+          "yi",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-06",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "grlz",
+        "target": "广饶路站",
+        "pinyin_syllables": [
+          "guang",
+          "rao",
+          "lu",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-07",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "sssz",
+        "target": "三十三站",
+        "pinyin_syllables": [
+          "san",
+          "shi",
+          "san",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-08",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "kdkz",
+        "target": "库都克站",
+        "pinyin_syllables": [
+          "ku",
+          "dou",
+          "ke",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-09",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "wgtz",
+        "target": "文官屯站",
+        "pinyin_syllables": [
+          "wen",
+          "guan",
+          "tun",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-10",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "yjlz",
+        "target": "颜家垄站",
+        "pinyin_syllables": [
+          "yan",
+          "jia",
+          "long",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-11",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "tlbz",
+        "target": "通辽北站",
+        "pinyin_syllables": [
+          "tong",
+          "liao",
+          "bei",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-12",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "syqz",
+        "target": "商业区站",
+        "pinyin_syllables": [
+          "shang",
+          "ye",
+          "qu",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-13",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "dpzz",
+        "target": "东圃总站",
+        "pinyin_syllables": [
+          "dong",
+          "pu",
+          "zong",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-14",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "djwz",
+        "target": "邓家湾站",
+        "pinyin_syllables": [
+          "deng",
+          "jia",
+          "wan",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-15",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "tybz",
+        "target": "通远堡站",
+        "pinyin_syllables": [
+          "tong",
+          "yuan",
+          "bao",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-16",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "xybz",
+        "target": "旬阳北站",
+        "pinyin_syllables": [
+          "xun",
+          "yang",
+          "bei",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-17",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "xznz",
+        "target": "徐州南站",
+        "pinyin_syllables": [
+          "xu",
+          "zhou",
+          "nan",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-18",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "dtbz",
+        "target": "大屯北站",
+        "pinyin_syllables": [
+          "da",
+          "tun",
+          "bei",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-19",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "pldz",
+        "target": "普兰店站",
+        "pinyin_syllables": [
+          "pu",
+          "lan",
+          "dian",
+          "zhan"
+        ]
+      },
+      {
+        "id": "topic-places-initials-20",
+        "family": "places_initials",
+        "scheme": "full",
+        "keys": "bzzz",
+        "target": "北站总站",
+        "pinyin_syllables": [
+          "bei",
+          "zhan",
+          "zong",
+          "zhan"
+        ]
+      }
+    ],
+    "medicine_full": [
+      {
+        "id": "topic-medicine-full-01",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "zhouqixingshuizhong",
+        "target": "周期性水肿",
+        "pinyin_syllables": [
+          "zhou",
+          "qi",
+          "xing",
+          "shui",
+          "zhong"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-02",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "yandianfenyangbian",
+        "target": "咽淀粉样变",
+        "pinyin_syllables": [
+          "yan",
+          "dian",
+          "fen",
+          "yang",
+          "bian"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-03",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "kadaoershifa",
+        "target": "卡道二氏法",
+        "pinyin_syllables": [
+          "ka",
+          "dao",
+          "er",
+          "shi",
+          "fa"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-04",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "zigongdongmaijiezashu",
+        "target": "子宫动脉结扎术",
+        "pinyin_syllables": [
+          "zi",
+          "gong",
+          "dong",
+          "mai",
+          "jie",
+          "za",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-05",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "xiantianxingzhijixing",
+        "target": "先天性指畸形",
+        "pinyin_syllables": [
+          "xian",
+          "tian",
+          "xing",
+          "zhi",
+          "ji",
+          "xing"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-06",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "buningtuizhenghouqun",
+        "target": "不宁腿症候群",
+        "pinyin_syllables": [
+          "bu",
+          "ning",
+          "tui",
+          "zheng",
+          "hou",
+          "qun"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-07",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "dailixingyangbingzheng",
+        "target": "代理性佯病症",
+        "pinyin_syllables": [
+          "dai",
+          "li",
+          "xing",
+          "yang",
+          "bing",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-08",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "yuduweiqingzheng",
+        "target": "余毒未清证",
+        "pinyin_syllables": [
+          "yu",
+          "du",
+          "wei",
+          "qing",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-09",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "qitaeryinghuazheng",
+        "target": "其他耳硬化症",
+        "pinyin_syllables": [
+          "qi",
+          "ta",
+          "er",
+          "ying",
+          "hua",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-10",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "neilinbajianyashu",
+        "target": "内淋巴减压术",
+        "pinyin_syllables": [
+          "nei",
+          "lin",
+          "ba",
+          "jian",
+          "ya",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-11",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "tongjiyinyizhiwu",
+        "target": "同基因移植物",
+        "pinyin_syllables": [
+          "tong",
+          "ji",
+          "yin",
+          "yi",
+          "zhi",
+          "wu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-12",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "zigongjiliutichushu",
+        "target": "子宫肌瘤剔除术",
+        "pinyin_syllables": [
+          "zi",
+          "gong",
+          "ji",
+          "liu",
+          "ti",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-13",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "yanfengwozhiyan",
+        "target": "咽蜂窝织炎",
+        "pinyin_syllables": [
+          "yan",
+          "feng",
+          "wo",
+          "zhi",
+          "yan"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-14",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "lebiershizonghezheng",
+        "target": "勒比二氏综合征",
+        "pinyin_syllables": [
+          "le",
+          "bi",
+          "er",
+          "shi",
+          "zong",
+          "he",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-15",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "tingjueweizhishuo",
+        "target": "听觉位置说",
+        "pinyin_syllables": [
+          "ting",
+          "jue",
+          "wei",
+          "zhi",
+          "shuo"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-16",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "shengshuncigongzhen",
+        "target": "声顺磁共振",
+        "pinyin_syllables": [
+          "sheng",
+          "shun",
+          "ci",
+          "gong",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-17",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "fenlixingmujiang",
+        "target": "分离性木僵",
+        "pinyin_syllables": [
+          "fen",
+          "li",
+          "xing",
+          "mu",
+          "jiang"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-18",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "renshenxingyangzhen",
+        "target": "妊娠性痒疹",
+        "pinyin_syllables": [
+          "ren",
+          "shen",
+          "xing",
+          "yang",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-19",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "biduoquanjimei",
+        "target": "吡哆醛激酶",
+        "pinyin_syllables": [
+          "bi",
+          "duo",
+          "quan",
+          "ji",
+          "mei"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-20",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "dongmaizhouyangban",
+        "target": "动脉粥样斑",
+        "pinyin_syllables": [
+          "dong",
+          "mai",
+          "zhou",
+          "yang",
+          "ban"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-21",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "houlouguanbiheshu",
+        "target": "喉瘘管闭合术",
+        "pinyin_syllables": [
+          "hou",
+          "lou",
+          "guan",
+          "bi",
+          "he",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-22",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "houruanguruanhuabing",
+        "target": "喉软骨软化病",
+        "pinyin_syllables": [
+          "hou",
+          "ruan",
+          "gu",
+          "ruan",
+          "hua",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-23",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "quanxuexibaojianshaozheng",
+        "target": "全血细胞减少症",
+        "pinyin_syllables": [
+          "quan",
+          "xue",
+          "xi",
+          "bao",
+          "jian",
+          "shao",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-24",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "zhongshushenjingxi",
+        "target": "中枢神经系",
+        "pinyin_syllables": [
+          "zhong",
+          "shu",
+          "shen",
+          "jing",
+          "xi"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-25",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "guanjienangfengheshu",
+        "target": "关节囊缝合术",
+        "pinyin_syllables": [
+          "guan",
+          "jie",
+          "nang",
+          "feng",
+          "he",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-26",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "renshenduxuezhen",
+        "target": "妊娠毒血疹",
+        "pinyin_syllables": [
+          "ren",
+          "shen",
+          "du",
+          "xue",
+          "zhen"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-27",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "xiyanzhejiaohuabing",
+        "target": "吸烟者角化病",
+        "pinyin_syllables": [
+          "xi",
+          "yan",
+          "zhe",
+          "jiao",
+          "hua",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-28",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "cenaoshifenliushu",
+        "target": "侧脑室分流术",
+        "pinyin_syllables": [
+          "ce",
+          "nao",
+          "shi",
+          "fen",
+          "liu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-29",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "waiyinsaoyangzheng",
+        "target": "外阴瘙痒症",
+        "pinyin_syllables": [
+          "wai",
+          "yin",
+          "sao",
+          "yang",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-full-30",
+        "family": "medicine_full",
+        "scheme": "full",
+        "keys": "danaozhongshenjingmai",
+        "target": "大脑中深静脉",
+        "pinyin_syllables": [
+          "da",
+          "nao",
+          "zhong",
+          "shen",
+          "jing",
+          "mai"
+        ]
+      }
+    ],
+    "medicine_xiaohe": [
+      {
+        "id": "topic-medicine-xiaohe-01",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "tkjtirdclu",
+        "target": "听觉传导路",
+        "pinyin_syllables": [
+          "ting",
+          "jue",
+          "chuan",
+          "dao",
+          "lu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-02",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "grjpirciuu",
+        "target": "关节穿刺术",
+        "pinyin_syllables": [
+          "guan",
+          "jie",
+          "chuan",
+          "ci",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-03",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "doyujnviqpiuuu",
+        "target": "多余脚趾切除术",
+        "pinyin_syllables": [
+          "duo",
+          "yu",
+          "jiao",
+          "zhi",
+          "qie",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-04",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjjmbjhrsouu",
+        "target": "三尖瓣环缩术",
+        "pinyin_syllables": [
+          "san",
+          "jian",
+          "ban",
+          "huan",
+          "suo",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-05",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "rfuzgshrirrjbk",
+        "target": "人兽共患传染病",
+        "pinyin_syllables": [
+          "ren",
+          "shou",
+          "gong",
+          "huan",
+          "chuan",
+          "ran",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-06",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fuxkxnvijx",
+        "target": "复型小趾甲",
+        "pinyin_syllables": [
+          "fu",
+          "xing",
+          "xiao",
+          "zhi",
+          "jia"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-07",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uhiyjiddqu",
+        "target": "上唇系带区",
+        "pinyin_syllables": [
+          "shang",
+          "chun",
+          "ji",
+          "dai",
+          "qu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-08",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bjruthndll",
+        "target": "半乳糖耐量",
+        "pinyin_syllables": [
+          "ban",
+          "ru",
+          "tang",
+          "nai",
+          "liang"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-09",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "zigsjkhojmuu",
+        "target": "子宫颈活检术",
+        "pinyin_syllables": [
+          "zi",
+          "gong",
+          "jing",
+          "huo",
+          "jian",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-10",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "djdujysibdxtbk",
+        "target": "丹毒菌丝败血病",
+        "pinyin_syllables": [
+          "dan",
+          "du",
+          "jun",
+          "si",
+          "bai",
+          "xue",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-11",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "toyegrggzu",
+        "target": "唾液管梗阻",
+        "pinyin_syllables": [
+          "tuo",
+          "ye",
+          "guan",
+          "geng",
+          "zu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-12",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "zigsybdccs",
+        "target": "子宫阴道丛",
+        "pinyin_syllables": [
+          "zi",
+          "gong",
+          "yin",
+          "dao",
+          "cong"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-13",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yjbusilpxqbuuu",
+        "target": "咽部撕裂修补术",
+        "pinyin_syllables": [
+          "yan",
+          "bu",
+          "si",
+          "lie",
+          "xiu",
+          "bu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-14",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "diqqdjbdxt",
+        "target": "低球蛋白血",
+        "pinyin_syllables": [
+          "di",
+          "qiu",
+          "dan",
+          "bai",
+          "xue"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-15",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xmtmxkhwbmbk",
+        "target": "先天性黑变病",
+        "pinyin_syllables": [
+          "xian",
+          "tian",
+          "xing",
+          "hei",
+          "bian",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-16",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "rumixkxsuv",
+        "target": "乳糜性胸水",
+        "pinyin_syllables": [
+          "ru",
+          "mi",
+          "xing",
+          "xiong",
+          "shui"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-17",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "zigslzgrbiheuu",
+        "target": "子宫瘘管闭合术",
+        "pinyin_syllables": [
+          "zi",
+          "gong",
+          "lou",
+          "guan",
+          "bi",
+          "he",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-18",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "qmdrviqigr",
+        "target": "前段支气管",
+        "pinyin_syllables": [
+          "qian",
+          "duan",
+          "zhi",
+          "qi",
+          "guan"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-19",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fufaxkyiyu",
+        "target": "复发性抑郁",
+        "pinyin_syllables": [
+          "fu",
+          "fa",
+          "xing",
+          "yi",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-20",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "cedzvzwwnsvs",
+        "target": "侧窦周围脓肿",
+        "pinyin_syllables": [
+          "ce",
+          "dou",
+          "zhou",
+          "wei",
+          "nong",
+          "zhong"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-21",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "mdfuyabaiuuu",
+        "target": "埋伏牙拔除术",
+        "pinyin_syllables": [
+          "mai",
+          "fu",
+          "ya",
+          "ba",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-22",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "grvldsmdyj",
+        "target": "冠状动脉炎",
+        "pinyin_syllables": [
+          "guan",
+          "zhuang",
+          "dong",
+          "mai",
+          "yan"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-23",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "zigsphzuvi",
+        "target": "子宫旁组织",
+        "pinyin_syllables": [
+          "zi",
+          "gong",
+          "pang",
+          "zu",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-24",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yrfaxkwuru",
+        "target": "原发性无乳",
+        "pinyin_syllables": [
+          "yuan",
+          "fa",
+          "xing",
+          "wu",
+          "ru"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-25",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dsmdjxyavuue",
+        "target": "动脉加压注射",
+        "pinyin_syllables": [
+          "dong",
+          "mai",
+          "jia",
+          "ya",
+          "zhu",
+          "she"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-26",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "liloeruizshevg",
+        "target": "利罗二氏综合征",
+        "pinyin_syllables": [
+          "li",
+          "luo",
+          "er",
+          "shi",
+          "zong",
+          "he",
+          "zheng"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-27",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jinwyaxmisbk",
+        "target": "几内亚线虫病",
+        "pinyin_syllables": [
+          "ji",
+          "nei",
+          "ya",
+          "xian",
+          "chong",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-28",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "kzbmxkjnviuu",
+        "target": "口变形矫治术",
+        "pinyin_syllables": [
+          "kou",
+          "bian",
+          "xing",
+          "jiao",
+          "zhi",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-29",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "hzqmlbbajp",
+        "target": "喉前淋巴结",
+        "pinyin_syllables": [
+          "hou",
+          "qian",
+          "lin",
+          "ba",
+          "jie"
+        ]
+      },
+      {
+        "id": "topic-medicine-xiaohe-30",
+        "family": "medicine_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "djxmwwjidmtu",
+        "target": "单纤维肌电图",
+        "pinyin_syllables": [
+          "dan",
+          "xian",
+          "wei",
+          "ji",
+          "dian",
+          "tu"
+        ]
+      }
+    ],
+    "medicine_initials": [
+      {
+        "id": "topic-medicine-initials-01",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "lxszx",
+        "target": "两性生殖腺",
+        "pinyin_syllables": [
+          "liang",
+          "xing",
+          "sheng",
+          "zhi",
+          "xian"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-02",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "rpfbdgr",
+        "target": "人偏肺病毒感染",
+        "pinyin_syllables": [
+          "ren",
+          "pian",
+          "fei",
+          "bing",
+          "du",
+          "gan",
+          "ran"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-03",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "sclcqcs",
+        "target": "双侧卵巢切除术",
+        "pinyin_syllables": [
+          "shuang",
+          "ce",
+          "luan",
+          "chao",
+          "qie",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-04",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "csxgjyb",
+        "target": "创伤性关节炎病",
+        "pinyin_syllables": [
+          "chuang",
+          "shang",
+          "xing",
+          "guan",
+          "jie",
+          "yan",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-05",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "yggyb",
+        "target": "咽鼓管咽襞",
+        "pinyin_syllables": [
+          "yan",
+          "gu",
+          "guan",
+          "yan",
+          "bi"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-06",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "ygggb",
+        "target": "咽鼓管骨部",
+        "pinyin_syllables": [
+          "yan",
+          "gu",
+          "guan",
+          "gu",
+          "bu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-07",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "jjjjh",
+        "target": "咀嚼肌结核",
+        "pinyin_syllables": [
+          "ju",
+          "jue",
+          "ji",
+          "jie",
+          "he"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-08",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "wsxhp",
+        "target": "外伤性喉蹼",
+        "pinyin_syllables": [
+          "wai",
+          "shang",
+          "xing",
+          "hou",
+          "pu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-09",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "hsxkky",
+        "target": "坏死性龈口炎",
+        "pinyin_syllables": [
+          "huai",
+          "si",
+          "xing",
+          "ken",
+          "kou",
+          "yan"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-10",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "yqsqcs",
+        "target": "咽憩室切除术",
+        "pinyin_syllables": [
+          "yan",
+          "qi",
+          "shi",
+          "qie",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-11",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "cshgjb",
+        "target": "创伤后关节病",
+        "pinyin_syllables": [
+          "chuang",
+          "shang",
+          "hou",
+          "guan",
+          "jie",
+          "bing"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-12",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "lcbsqcs",
+        "target": "卵巢病损切除术",
+        "pinyin_syllables": [
+          "luan",
+          "chao",
+          "bing",
+          "sun",
+          "qie",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-13",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "djmxyh",
+        "target": "动静脉血氧合",
+        "pinyin_syllables": [
+          "dong",
+          "jing",
+          "mai",
+          "xue",
+          "yang",
+          "he"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-14",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "sjxjh",
+        "target": "双极性疾患",
+        "pinyin_syllables": [
+          "shuang",
+          "ji",
+          "xing",
+          "ji",
+          "huan"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-15",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "xrxfnz",
+        "target": "吸入性肺脓肿",
+        "pinyin_syllables": [
+          "xi",
+          "ru",
+          "xing",
+          "fei",
+          "nong",
+          "zhong"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-16",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "gzdmzys",
+        "target": "冠状动脉造影术",
+        "pinyin_syllables": [
+          "guan",
+          "zhuang",
+          "dong",
+          "mai",
+          "zao",
+          "ying",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-17",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "wshyw",
+        "target": "外伤后阳萎",
+        "pinyin_syllables": [
+          "wai",
+          "shang",
+          "hou",
+          "yang",
+          "wei"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-18",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "ctxlqcs",
+        "target": "垂体腺瘤切除术",
+        "pinyin_syllables": [
+          "chui",
+          "ti",
+          "xian",
+          "liu",
+          "qie",
+          "chu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-19",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "sqjmgz",
+        "target": "上腔静脉梗阻",
+        "pinyin_syllables": [
+          "shang",
+          "qiang",
+          "jing",
+          "mai",
+          "geng",
+          "zu"
+        ]
+      },
+      {
+        "id": "topic-medicine-initials-20",
+        "family": "medicine_initials",
+        "scheme": "full",
+        "keys": "slxpb",
+        "target": "双菱形皮瓣",
+        "pinyin_syllables": [
+          "shuang",
+          "ling",
+          "xing",
+          "pi",
+          "ban"
+        ]
+      }
+    ],
+    "medicines_full": [
+      {
+        "id": "topic-medicines-full-01",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "shanmudanjiaonang",
+        "target": "山牡丹胶囊",
+        "pinyin_syllables": [
+          "shan",
+          "mu",
+          "dan",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-02",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "qianggankoufuye",
+        "target": "强肝口服液",
+        "pinyin_syllables": [
+          "qiang",
+          "gan",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-03",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "yidisuangainapian",
+        "target": "依地酸钙钠片",
+        "pinyin_syllables": [
+          "yi",
+          "di",
+          "suan",
+          "gai",
+          "na",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-04",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "liangxuekoufuye",
+        "target": "亮雪口服液",
+        "pinyin_syllables": [
+          "liang",
+          "xue",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-05",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "kangbingduruanjiaonang",
+        "target": "抗病毒软胶囊",
+        "pinyin_syllables": [
+          "kang",
+          "bing",
+          "du",
+          "ruan",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-06",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "toubaobingxijujuepian",
+        "target": "头孢丙烯咀嚼片",
+        "pinyin_syllables": [
+          "tou",
+          "bao",
+          "bing",
+          "xi",
+          "ju",
+          "jue",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-07",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "zhuangyaojianshenkoufuye",
+        "target": "壮腰健肾口服液",
+        "pinyin_syllables": [
+          "zhuang",
+          "yao",
+          "jian",
+          "shen",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-08",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "jiaweixiaoyaokoufuye",
+        "target": "加味逍遥口服液",
+        "pinyin_syllables": [
+          "jia",
+          "wei",
+          "xiao",
+          "yao",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-09",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "fufanghaqingzhusheye",
+        "target": "复方蛤青注射液",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "ha",
+          "qing",
+          "zhu",
+          "she",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-10",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "guiqisanqikoufuye",
+        "target": "归芪三七口服液",
+        "pinyin_syllables": [
+          "gui",
+          "qi",
+          "san",
+          "qi",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-11",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "zhisuanzhitongjiaonang",
+        "target": "制酸止痛胶囊",
+        "pinyin_syllables": [
+          "zhi",
+          "suan",
+          "zhi",
+          "tong",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-12",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "angdansiqiongjiaonang",
+        "target": "昂丹司琼胶囊",
+        "pinyin_syllables": [
+          "ang",
+          "dan",
+          "si",
+          "qiong",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-13",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "fufangxitanyin",
+        "target": "复方矽炭银",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "xi",
+          "tan",
+          "yin"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-14",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "qingsejingsongpian",
+        "target": "情色惊悚片",
+        "pinyin_syllables": [
+          "qing",
+          "se",
+          "jing",
+          "song",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-15",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "canzhihuoxuejiaonang",
+        "target": "参蛭活血胶囊",
+        "pinyin_syllables": [
+          "can",
+          "zhi",
+          "huo",
+          "xue",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-16",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "shitulunyanshui",
+        "target": "施图伦眼水",
+        "pinyin_syllables": [
+          "shi",
+          "tu",
+          "lun",
+          "yan",
+          "shui"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-17",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "xiaoerxiesutingkeli",
+        "target": "小儿泻速停颗粒",
+        "pinyin_syllables": [
+          "xiao",
+          "er",
+          "xie",
+          "su",
+          "ting",
+          "ke",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-18",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "xiaoerliusuanqingdameisukeli",
+        "target": "小儿硫酸庆大霉素颗粒",
+        "pinyin_syllables": [
+          "xiao",
+          "er",
+          "liu",
+          "suan",
+          "qing",
+          "da",
+          "mei",
+          "su",
+          "ke",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-19",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "zhonghuaganlingjiaonang",
+        "target": "中华肝灵胶囊",
+        "pinyin_syllables": [
+          "zhong",
+          "hua",
+          "gan",
+          "ling",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-20",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "sanqishangyaokeli",
+        "target": "三七伤药颗粒",
+        "pinyin_syllables": [
+          "san",
+          "qi",
+          "shang",
+          "yao",
+          "ke",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-21",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "dishudankang",
+        "target": "地舒单抗",
+        "pinyin_syllables": [
+          "di",
+          "shu",
+          "dan",
+          "kang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-22",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "yiruixishabilipian",
+        "target": "怡瑞西沙比利片",
+        "pinyin_syllables": [
+          "yi",
+          "rui",
+          "xi",
+          "sha",
+          "bi",
+          "li",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-23",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "jiuzhixiangfuwan",
+        "target": "九制香附丸",
+        "pinyin_syllables": [
+          "jiu",
+          "zhi",
+          "xiang",
+          "fu",
+          "wan"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-24",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "dahuangzhechongjiaonang",
+        "target": "大黄蜇虫胶囊",
+        "pinyin_syllables": [
+          "da",
+          "huang",
+          "zhe",
+          "chong",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-25",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "yituolvmeisupian",
+        "target": "依托氯霉素片",
+        "pinyin_syllables": [
+          "yi",
+          "tuo",
+          "lv",
+          "mei",
+          "su",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-26",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "fenglingheji",
+        "target": "枫苓合剂",
+        "pinyin_syllables": [
+          "feng",
+          "ling",
+          "he",
+          "ji"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-27",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "qiefengzhitongpian",
+        "target": "怯风止痛片",
+        "pinyin_syllables": [
+          "qie",
+          "feng",
+          "zhi",
+          "tong",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-28",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "shishiaiqingpian",
+        "target": "史诗爱情片",
+        "pinyin_syllables": [
+          "shi",
+          "shi",
+          "ai",
+          "qing",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-29",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "xiaoerkesouningtangjiang",
+        "target": "小儿咳嗽宁糖浆",
+        "pinyin_syllables": [
+          "xiao",
+          "er",
+          "ke",
+          "sou",
+          "ning",
+          "tang",
+          "jiang"
+        ]
+      },
+      {
+        "id": "topic-medicines-full-30",
+        "family": "medicines_full",
+        "scheme": "full",
+        "keys": "yitilinsuanernapian",
+        "target": "依替膦酸二钠片",
+        "pinyin_syllables": [
+          "yi",
+          "ti",
+          "lin",
+          "suan",
+          "er",
+          "na",
+          "pian"
+        ]
+      }
+    ],
+    "medicines_xiaohe": [
+      {
+        "id": "topic-medicines-xiaohe-01",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yhybjlthpm",
+        "target": "养阴降糖片",
+        "pinyin_syllables": [
+          "yang",
+          "yin",
+          "jiang",
+          "tang",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-02",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "vlyrjmufjnnh",
+        "target": "壮元健肾胶囊",
+        "pinyin_syllables": [
+          "zhuang",
+          "yuan",
+          "jian",
+          "shen",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-03",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ullvqkmwsunapm",
+        "target": "双氯青霉素钠片",
+        "pinyin_syllables": [
+          "shuang",
+          "lv",
+          "qing",
+          "mei",
+          "su",
+          "na",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-04",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yuilwwlbnambpm",
+        "target": "愈创维林那敏片",
+        "pinyin_syllables": [
+          "yu",
+          "chuang",
+          "wei",
+          "lin",
+          "na",
+          "min",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-05",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dosimavipm",
+        "target": "多司马酯片",
+        "pinyin_syllables": [
+          "duo",
+          "si",
+          "ma",
+          "zhi",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-06",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dslkccthyipm",
+        "target": "冬凌草糖衣片",
+        "pinyin_syllables": [
+          "dong",
+          "ling",
+          "cao",
+          "tang",
+          "yi",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-07",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bjxxluthjl",
+        "target": "半夏露糖浆",
+        "pinyin_syllables": [
+          "ban",
+          "xia",
+          "lu",
+          "tang",
+          "jiang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-08",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "aouapuqbffsjpm",
+        "target": "奥沙普秦分散片",
+        "pinyin_syllables": [
+          "ao",
+          "sha",
+          "pu",
+          "qin",
+          "fen",
+          "san",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-09",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "zgyekzfuye",
+        "target": "增液口服液",
+        "pinyin_syllables": [
+          "zeng",
+          "ye",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-10",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yipuhltsjnnh",
+        "target": "依普黄酮胶囊",
+        "pinyin_syllables": [
+          "yi",
+          "pu",
+          "huang",
+          "tong",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-11",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "khuklkkzfuye",
+        "target": "抗衰灵口服液",
+        "pinyin_syllables": [
+          "kang",
+          "shuai",
+          "ling",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-12",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jxcjughxth",
+        "target": "加参生化汤",
+        "pinyin_syllables": [
+          "jia",
+          "can",
+          "sheng",
+          "hua",
+          "tang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-13",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fufhbfxnpupm",
+        "target": "复方苯硝朴片",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "ben",
+          "xiao",
+          "pu",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-14",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yyerxitspm",
+        "target": "孕二烯酮片",
+        "pinyin_syllables": [
+          "yun",
+          "er",
+          "xi",
+          "tong",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-15",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "mivijnnh",
+        "target": "秘治胶囊",
+        "pinyin_syllables": [
+          "mi",
+          "zhi",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-16",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "kuufjnnh",
+        "target": "苦参胶囊",
+        "pinyin_syllables": [
+          "ku",
+          "shen",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-17",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fufhuihupm",
+        "target": "复方石斛片",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "shi",
+          "hu",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-18",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "hxyuqubjjnnh",
+        "target": "化瘀祛斑胶囊",
+        "pinyin_syllables": [
+          "hua",
+          "yu",
+          "qu",
+          "ban",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-19",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yykhthjl",
+        "target": "孕康糖浆",
+        "pinyin_syllables": [
+          "yun",
+          "kang",
+          "tang",
+          "jiang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-20",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "gelixitini",
+        "target": "戈利昔替尼",
+        "pinyin_syllables": [
+          "ge",
+          "li",
+          "xi",
+          "ti",
+          "ni"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-21",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "kylqanjnnh",
+        "target": "坤流安胶囊",
+        "pinyin_syllables": [
+          "kun",
+          "liu",
+          "an",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-22",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fufhglansrpm",
+        "target": "复方胱氨酸片",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "guang",
+          "an",
+          "suan",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-23",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xmfgsihcjnnh",
+        "target": "先锋四号胶囊",
+        "pinyin_syllables": [
+          "xian",
+          "feng",
+          "si",
+          "hao",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-24",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yixiciffrrgc",
+        "target": "乙烯雌酚软膏",
+        "pinyin_syllables": [
+          "yi",
+          "xi",
+          "ci",
+          "fen",
+          "ruan",
+          "gao"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-25",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "rujilkkeli",
+        "target": "乳疾灵颗粒",
+        "pinyin_syllables": [
+          "ru",
+          "ji",
+          "ling",
+          "ke",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-26",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yhybhuiihjpm",
+        "target": "养阴护齿含片",
+        "pinyin_syllables": [
+          "yang",
+          "yin",
+          "hu",
+          "chi",
+          "han",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-27",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjjqtstdkzfuye",
+        "target": "三九童泰口服液",
+        "pinyin_syllables": [
+          "san",
+          "jiu",
+          "tong",
+          "tai",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-28",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bawwtjxlwj",
+        "target": "八味檀香丸",
+        "pinyin_syllables": [
+          "ba",
+          "wei",
+          "tan",
+          "xiang",
+          "wan"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-29",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xbqkssrrgc",
+        "target": "新氢松软膏",
+        "pinyin_syllables": [
+          "xin",
+          "qing",
+          "song",
+          "ruan",
+          "gao"
+        ]
+      },
+      {
+        "id": "topic-medicines-xiaohe-30",
+        "family": "medicines_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lipwtskzfuye",
+        "target": "利培酮口服液",
+        "pinyin_syllables": [
+          "li",
+          "pei",
+          "tong",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      }
+    ],
+    "medicines_initials": [
+      {
+        "id": "topic-medicines-initials-01",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "yxblfp",
+        "target": "右旋布洛芬片",
+        "pinyin_syllables": [
+          "you",
+          "xuan",
+          "bu",
+          "luo",
+          "fen",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-02",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "rgtkfy",
+        "target": "乳果糖口服液",
+        "pinyin_syllables": [
+          "ru",
+          "guo",
+          "tang",
+          "kou",
+          "fu",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-03",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "cgzzw",
+        "target": "参桂再造丸",
+        "pinyin_syllables": [
+          "can",
+          "gui",
+          "zai",
+          "zao",
+          "wan"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-04",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "kflyshp",
+        "target": "康富来洋参含片",
+        "pinyin_syllables": [
+          "kang",
+          "fu",
+          "lai",
+          "yang",
+          "shen",
+          "han",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-05",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "fkmjj",
+        "target": "妇科毛鸡酒",
+        "pinyin_syllables": [
+          "fu",
+          "ke",
+          "mao",
+          "ji",
+          "jiu"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-06",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "tmwsp",
+        "target": "天麻乌首片",
+        "pinyin_syllables": [
+          "tian",
+          "ma",
+          "wu",
+          "shou",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-07",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "dwysjjp",
+        "target": "多维元素咀嚼片",
+        "pinyin_syllables": [
+          "duo",
+          "wei",
+          "yuan",
+          "su",
+          "ju",
+          "jue",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-08",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "ckzzsy",
+        "target": "喘可治注射液",
+        "pinyin_syllables": [
+          "chuan",
+          "ke",
+          "zhi",
+          "zhu",
+          "she",
+          "ye"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-09",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "sqfzw",
+        "target": "参芪扶正丸",
+        "pinyin_syllables": [
+          "shen",
+          "qi",
+          "fu",
+          "zheng",
+          "wan"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-10",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "sxbdykl",
+        "target": "双辛鼻窦炎颗粒",
+        "pinyin_syllables": [
+          "shuang",
+          "xin",
+          "bi",
+          "dou",
+          "yan",
+          "ke",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-11",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "fxlwp",
+        "target": "伐昔洛韦片",
+        "pinyin_syllables": [
+          "fa",
+          "xi",
+          "luo",
+          "wei",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-12",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "ffnrmjn",
+        "target": "复方凝乳酶胶囊",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "ning",
+          "ru",
+          "mei",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-13",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "fykrjn",
+        "target": "妇炎康软胶囊",
+        "pinyin_syllables": [
+          "fu",
+          "yan",
+          "kang",
+          "ruan",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-14",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "ffdsjn",
+        "target": "复方丹参胶囊",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "dan",
+          "shen",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-15",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "yfzkkl",
+        "target": "宜肺止咳颗粒",
+        "pinyin_syllables": [
+          "yi",
+          "fei",
+          "zhi",
+          "ke",
+          "ke",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-16",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "rdqp",
+        "target": "热毒清片",
+        "pinyin_syllables": [
+          "re",
+          "du",
+          "qing",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-17",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "yfnjn",
+        "target": "优福宁胶囊",
+        "pinyin_syllables": [
+          "you",
+          "fu",
+          "ning",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-18",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "zfjn",
+        "target": "追风胶囊",
+        "pinyin_syllables": [
+          "zhui",
+          "feng",
+          "jiao",
+          "nang"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-19",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "jhqzp",
+        "target": "姜黄清脂片",
+        "pinyin_syllables": [
+          "jiang",
+          "huang",
+          "qing",
+          "zhi",
+          "pian"
+        ]
+      },
+      {
+        "id": "topic-medicines-initials-20",
+        "family": "medicines_initials",
+        "scheme": "full",
+        "keys": "pdmdp",
+        "target": "匹多莫德片",
+        "pinyin_syllables": [
+          "pi",
+          "duo",
+          "mo",
+          "de",
+          "pian"
+        ]
+      }
+    ],
+    "chemistry_full": [
+      {
+        "id": "topic-chemistry-full-01",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "wushierjiazhuang",
+        "target": "五十二甲庄",
+        "pinyin_syllables": [
+          "wu",
+          "shi",
+          "er",
+          "jia",
+          "zhuang"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-02",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "rusuanxinkeding",
+        "target": "乳酸心可定",
+        "pinyin_syllables": [
+          "ru",
+          "suan",
+          "xin",
+          "ke",
+          "ding"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-03",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "shuangbanguangyizhi",
+        "target": "双半胱乙酯",
+        "pinyin_syllables": [
+          "shuang",
+          "ban",
+          "guang",
+          "yi",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-04",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "xiusanjiajiben",
+        "target": "溴三甲基苯",
+        "pinyin_syllables": [
+          "xiu",
+          "san",
+          "jia",
+          "ji",
+          "ben"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-05",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "zhuliutiqiankuang",
+        "target": "柱硫锑铅矿",
+        "pinyin_syllables": [
+          "zhu",
+          "liu",
+          "ti",
+          "qian",
+          "kuang"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-06",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "shuangerbenjilin",
+        "target": "双二苯基膦",
+        "pinyin_syllables": [
+          "shuang",
+          "er",
+          "ben",
+          "ji",
+          "lin"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-07",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "jiajiqiyechun",
+        "target": "甲基七叶醇",
+        "pinyin_syllables": [
+          "jia",
+          "ji",
+          "qi",
+          "ye",
+          "chun"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-08",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "guhuacujinji",
+        "target": "固化促进剂",
+        "pinyin_syllables": [
+          "gu",
+          "hua",
+          "cu",
+          "jin",
+          "ji"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-09",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "wuqiangjihuangtong",
+        "target": "五羟基黄酮",
+        "pinyin_syllables": [
+          "wu",
+          "qiang",
+          "ji",
+          "huang",
+          "tong"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-10",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "wushuiyanghuagai",
+        "target": "无水氧化钙",
+        "pinyin_syllables": [
+          "wu",
+          "shui",
+          "yang",
+          "hua",
+          "gai"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-11",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "lvjiasuanjiazhi",
+        "target": "氯甲酸甲酯",
+        "pinyin_syllables": [
+          "lv",
+          "jia",
+          "suan",
+          "jia",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-12",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "anjilvbenfen",
+        "target": "氨基氯苯酚",
+        "pinyin_syllables": [
+          "an",
+          "ji",
+          "lv",
+          "ben",
+          "fen"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-13",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "eryijiqiangan",
+        "target": "二乙基羟胺",
+        "pinyin_syllables": [
+          "er",
+          "yi",
+          "ji",
+          "qiang",
+          "an"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-14",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "erlverbenfeng",
+        "target": "二氯二苯砜",
+        "pinyin_syllables": [
+          "er",
+          "lv",
+          "er",
+          "ben",
+          "feng"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-15",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "dingersuanerbianzhi",
+        "target": "丁二酸二苄酯",
+        "pinyin_syllables": [
+          "ding",
+          "er",
+          "suan",
+          "er",
+          "bian",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-16",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "erdanhuaerliu",
+        "target": "二氮化二硫",
+        "pinyin_syllables": [
+          "er",
+          "dan",
+          "hua",
+          "er",
+          "liu"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-17",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "wuliuhuaeran",
+        "target": "五硫化二铵",
+        "pinyin_syllables": [
+          "wu",
+          "liu",
+          "hua",
+          "er",
+          "an"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-18",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "lvxiaobenxianan",
+        "target": "氯硝苯酰胺",
+        "pinyin_syllables": [
+          "lv",
+          "xiao",
+          "ben",
+          "xian",
+          "an"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-19",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "erliuhuayiqing",
+        "target": "二硫化一氢",
+        "pinyin_syllables": [
+          "er",
+          "liu",
+          "hua",
+          "yi",
+          "qing"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-20",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "qingyanghuayameng",
+        "target": "氢氧化亚锰",
+        "pinyin_syllables": [
+          "qing",
+          "yang",
+          "hua",
+          "ya",
+          "meng"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-21",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "erlvyingzhisuan",
+        "target": "二氯硬脂酸",
+        "pinyin_syllables": [
+          "er",
+          "lv",
+          "ying",
+          "zhi",
+          "suan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-22",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "yinzuojiaxianan",
+        "target": "吲唑甲酰胺",
+        "pinyin_syllables": [
+          "yin",
+          "zuo",
+          "jia",
+          "xian",
+          "an"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-23",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "gengsuanxibingzhi",
+        "target": "庚酸烯丙酯",
+        "pinyin_syllables": [
+          "geng",
+          "suan",
+          "xi",
+          "bing",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-24",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "beishuibanqinxi",
+        "target": "倍水半芹烯",
+        "pinyin_syllables": [
+          "bei",
+          "shui",
+          "ban",
+          "qin",
+          "xi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-25",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "shierwanbenfen",
+        "target": "十二烷苯酚",
+        "pinyin_syllables": [
+          "shi",
+          "er",
+          "wan",
+          "ben",
+          "fen"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-26",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "jiaochashigouxiang",
+        "target": "交叉式构象",
+        "pinyin_syllables": [
+          "jiao",
+          "cha",
+          "shi",
+          "gou",
+          "xiang"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-27",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "lvdaishiliuwan",
+        "target": "氯代十六烷",
+        "pinyin_syllables": [
+          "lv",
+          "dai",
+          "shi",
+          "liu",
+          "wan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-28",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "xitingjuheyou",
+        "target": "烯烃聚合油",
+        "pinyin_syllables": [
+          "xi",
+          "ting",
+          "ju",
+          "he",
+          "you"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-29",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "jixingbiaomianji",
+        "target": "极性表面积",
+        "pinyin_syllables": [
+          "ji",
+          "xing",
+          "biao",
+          "mian",
+          "ji"
+        ]
+      },
+      {
+        "id": "topic-chemistry-full-30",
+        "family": "chemistry_full",
+        "scheme": "full",
+        "keys": "lvshuiyangxianan",
+        "target": "氯水杨酰胺",
+        "pinyin_syllables": [
+          "lv",
+          "shui",
+          "yang",
+          "xian",
+          "an"
+        ]
+      }
+    ],
+    "chemistry_xiaohe": [
+      {
+        "id": "topic-chemistry-xiaohe-01",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "anjidjzafw",
+        "target": "氨基氮杂菲",
+        "pinyin_syllables": [
+          "an",
+          "ji",
+          "dan",
+          "za",
+          "fei"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-02",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "erjxcisjiy",
+        "target": "二甲雌三醇",
+        "pinyin_syllables": [
+          "er",
+          "jia",
+          "ci",
+          "san",
+          "chun"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-03",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yijibflqff",
+        "target": "乙基苯硫酚",
+        "pinyin_syllables": [
+          "yi",
+          "ji",
+          "ben",
+          "liu",
+          "fen"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-04",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uuvivljkti",
+        "target": "树枝状晶体",
+        "pinyin_syllables": [
+          "shu",
+          "zhi",
+          "zhuang",
+          "jing",
+          "ti"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-05",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "aovzqpbmjm",
+        "target": "澳洲茄边碱",
+        "pinyin_syllables": [
+          "ao",
+          "zhou",
+          "qie",
+          "bian",
+          "jian"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-06",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jxjiqlsean",
+        "target": "甲基羟色胺",
+        "pinyin_syllables": [
+          "jia",
+          "ji",
+          "qiang",
+          "se",
+          "an"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-07",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "muxltknwvi",
+        "target": "木香烃内酯",
+        "pinyin_syllables": [
+          "mu",
+          "xiang",
+          "ting",
+          "nei",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-08",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiqtjibidk",
+        "target": "乙炔基吡啶",
+        "pinyin_syllables": [
+          "yi",
+          "que",
+          "ji",
+          "bi",
+          "ding"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-09",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "huposrhujy",
+        "target": "琥珀酸弧菌",
+        "pinyin_syllables": [
+          "hu",
+          "po",
+          "suan",
+          "hu",
+          "jun"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-10",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ulyaxnsryj",
+        "target": "双亚硝酸盐",
+        "pinyin_syllables": [
+          "shuang",
+          "ya",
+          "xiao",
+          "suan",
+          "yan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-11",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yrgvsryhlu",
+        "target": "原硅酸氧镥",
+        "pinyin_syllables": [
+          "yuan",
+          "gui",
+          "suan",
+          "yang",
+          "lu"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-12",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjuudkjilb",
+        "target": "三叔丁基膦",
+        "pinyin_syllables": [
+          "san",
+          "shu",
+          "ding",
+          "ji",
+          "lin"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-13",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjfuyisrse",
+        "target": "三氟乙酸铯",
+        "pinyin_syllables": [
+          "san",
+          "fu",
+          "yi",
+          "suan",
+          "se"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-14",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fuhlsrsjdm",
+        "target": "氟磺酸三碘",
+        "pinyin_syllables": [
+          "fu",
+          "huang",
+          "suan",
+          "san",
+          "dian"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-15",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uvyhqlwosr",
+        "target": "水杨羟肟酸",
+        "pinyin_syllables": [
+          "shui",
+          "yang",
+          "qiang",
+          "wo",
+          "suan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-16",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xqhlsrjilmbf",
+        "target": "溴磺酸基联苯",
+        "pinyin_syllables": [
+          "xiu",
+          "huang",
+          "suan",
+          "ji",
+          "lian",
+          "ben"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-17",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lvmwsuyjuv",
+        "target": "氯霉素眼水",
+        "pinyin_syllables": [
+          "lv",
+          "mei",
+          "su",
+          "yan",
+          "shui"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-18",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "anjiyilqiy",
+        "target": "氨基乙硫醇",
+        "pinyin_syllables": [
+          "an",
+          "ji",
+          "yi",
+          "liu",
+          "chun"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-19",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ggsrqybols",
+        "target": "庚酸群勃龙",
+        "pinyin_syllables": [
+          "geng",
+          "suan",
+          "qun",
+          "bo",
+          "long"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-20",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fuhxxnsrxm",
+        "target": "氟化硝酸氙",
+        "pinyin_syllables": [
+          "fu",
+          "hua",
+          "xiao",
+          "suan",
+          "xian"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-21",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bktssryivi",
+        "target": "丙酮酸乙酯",
+        "pinyin_syllables": [
+          "bing",
+          "tong",
+          "suan",
+          "yi",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-22",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "fjyzsrvrww",
+        "target": "反油酸转位",
+        "pinyin_syllables": [
+          "fan",
+          "you",
+          "suan",
+          "zhuan",
+          "wei"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-23",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bpyillansr",
+        "target": "别异亮氨酸",
+        "pinyin_syllables": [
+          "bie",
+          "yi",
+          "liang",
+          "an",
+          "suan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-24",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjjxjihdyb",
+        "target": "三甲基海因",
+        "pinyin_syllables": [
+          "san",
+          "jia",
+          "ji",
+          "hai",
+          "yin"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-25",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "muliludusu",
+        "target": "木藜芦毒素",
+        "pinyin_syllables": [
+          "mu",
+          "li",
+          "lu",
+          "du",
+          "su"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-26",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jxxitumwsu",
+        "target": "甲烯土霉素",
+        "pinyin_syllables": [
+          "jia",
+          "xi",
+          "tu",
+          "mei",
+          "su"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-27",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "sjxnjiwuts",
+        "target": "三硝基芴酮",
+        "pinyin_syllables": [
+          "san",
+          "xiao",
+          "ji",
+          "wu",
+          "tong"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-28",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "gulothsrnwvi",
+        "target": "古洛糖酸内酯",
+        "pinyin_syllables": [
+          "gu",
+          "luo",
+          "tang",
+          "suan",
+          "nei",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-29",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dobaputhgj",
+        "target": "多巴葡糖苷",
+        "pinyin_syllables": [
+          "duo",
+          "ba",
+          "pu",
+          "tang",
+          "gan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-xiaohe-30",
+        "family": "chemistry_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yzjisrtsyj",
+        "target": "有机酸铜盐",
+        "pinyin_syllables": [
+          "you",
+          "ji",
+          "suan",
+          "tong",
+          "yan"
+        ]
+      }
+    ],
+    "chemistry_initials": [
+      {
+        "id": "topic-chemistry-initials-01",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "yswss",
+        "target": "乙酸维生素",
+        "pinyin_syllables": [
+          "yi",
+          "suan",
+          "wei",
+          "sheng",
+          "su"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-02",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "dzygw",
+        "target": "对掌异构物",
+        "pinyin_syllables": [
+          "dui",
+          "zhang",
+          "yi",
+          "gou",
+          "wu"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-03",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "yxbtp",
+        "target": "乙酰丙酮镨",
+        "pinyin_syllables": [
+          "yi",
+          "xian",
+          "bing",
+          "tong",
+          "pu"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-04",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "fsxsx",
+        "target": "放射性射线",
+        "pinyin_syllables": [
+          "fang",
+          "she",
+          "xing",
+          "she",
+          "xian"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-05",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "fdsgf",
+        "target": "沸点升高法",
+        "pinyin_syllables": [
+          "fei",
+          "dian",
+          "sheng",
+          "gao",
+          "fa"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-06",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "ngdjs",
+        "target": "内过渡金属",
+        "pinyin_syllables": [
+          "nei",
+          "guo",
+          "du",
+          "jin",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-07",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "yxsqs",
+        "target": "亚硒酸氢铯",
+        "pinyin_syllables": [
+          "ya",
+          "xi",
+          "suan",
+          "qing",
+          "se"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-08",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "slyht",
+        "target": "三氯氧化钽",
+        "pinyin_syllables": [
+          "san",
+          "lv",
+          "yang",
+          "hua",
+          "tan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-09",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "jytby",
+        "target": "仅孕酮避孕",
+        "pinyin_syllables": [
+          "jin",
+          "yun",
+          "tong",
+          "bi",
+          "yun"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-10",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "dxjbf",
+        "target": "对硝基苯酚",
+        "pinyin_syllables": [
+          "dui",
+          "xiao",
+          "ji",
+          "ben",
+          "fen"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-11",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "jyjfn",
+        "target": "甲氧基呋喃",
+        "pinyin_syllables": [
+          "jia",
+          "yang",
+          "ji",
+          "fu",
+          "nan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-12",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "qyhyt",
+        "target": "氢氧化亚铜",
+        "pinyin_syllables": [
+          "qing",
+          "yang",
+          "hua",
+          "ya",
+          "tong"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-13",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "hbgtl",
+        "target": "环吡咯酮类",
+        "pinyin_syllables": [
+          "huan",
+          "bi",
+          "ge",
+          "tong",
+          "lei"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-14",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "sbpsg",
+        "target": "四苯硼酸根",
+        "pinyin_syllables": [
+          "si",
+          "ben",
+          "peng",
+          "suan",
+          "gen"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-15",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "dgsnz",
+        "target": "当归酸内酯",
+        "pinyin_syllables": [
+          "dang",
+          "gui",
+          "suan",
+          "nei",
+          "zhi"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-16",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "sfxjw",
+        "target": "三氟溴甲烷",
+        "pinyin_syllables": [
+          "san",
+          "fu",
+          "xiu",
+          "jia",
+          "wan"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-17",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "lqjyy",
+        "target": "沥青基原油",
+        "pinyin_syllables": [
+          "li",
+          "qing",
+          "ji",
+          "yuan",
+          "you"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-18",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "jjbxxl",
+        "target": "甲基丙烯酰氯",
+        "pinyin_syllables": [
+          "jia",
+          "ji",
+          "bing",
+          "xi",
+          "xian",
+          "lv"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-19",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "wsslht",
+        "target": "无水三氯化铁",
+        "pinyin_syllables": [
+          "wu",
+          "shui",
+          "san",
+          "lv",
+          "hua",
+          "tie"
+        ]
+      },
+      {
+        "id": "topic-chemistry-initials-20",
+        "family": "chemistry_initials",
+        "scheme": "full",
+        "keys": "fflhg",
+        "target": "复方氯化汞",
+        "pinyin_syllables": [
+          "fu",
+          "fang",
+          "lv",
+          "hua",
+          "gong"
+        ]
+      }
+    ],
+    "species_full": [
+      {
+        "id": "topic-species-full-01",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "yuanhoupanyu",
+        "target": "圆喉盘鱼",
+        "pinyin_syllables": [
+          "yuan",
+          "hou",
+          "pan",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-full-02",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "qianxixie",
+        "target": "黔溪蟹",
+        "pinyin_syllables": [
+          "qian",
+          "xi",
+          "xie"
+        ]
+      },
+      {
+        "id": "topic-species-full-03",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "kuanyeshanhao",
+        "target": "宽叶山蒿",
+        "pinyin_syllables": [
+          "kuan",
+          "ye",
+          "shan",
+          "hao"
+        ]
+      },
+      {
+        "id": "topic-species-full-04",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "qidaijinyu",
+        "target": "七带锦鱼",
+        "pinyin_syllables": [
+          "qi",
+          "dai",
+          "jin",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-full-05",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "moshutu",
+        "target": "模鼠兔",
+        "pinyin_syllables": [
+          "mo",
+          "shu",
+          "tu"
+        ]
+      },
+      {
+        "id": "topic-species-full-06",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "xiaofushu",
+        "target": "小负鼠",
+        "pinyin_syllables": [
+          "xiao",
+          "fu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-species-full-07",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "yunnanshuangdunmu",
+        "target": "云南双盾木",
+        "pinyin_syllables": [
+          "yun",
+          "nan",
+          "shuang",
+          "dun",
+          "mu"
+        ]
+      },
+      {
+        "id": "topic-species-full-08",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "nixiji",
+        "target": "拟细鲫",
+        "pinyin_syllables": [
+          "ni",
+          "xi",
+          "ji"
+        ]
+      },
+      {
+        "id": "topic-species-full-09",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "jinyuzhu",
+        "target": "近隅蛛",
+        "pinyin_syllables": [
+          "jin",
+          "yu",
+          "zhu"
+        ]
+      },
+      {
+        "id": "topic-species-full-10",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "dahuidie",
+        "target": "大灰蝶",
+        "pinyin_syllables": [
+          "da",
+          "hui",
+          "die"
+        ]
+      },
+      {
+        "id": "topic-species-full-11",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "ditaie",
+        "target": "滴苔蛾",
+        "pinyin_syllables": [
+          "di",
+          "tai",
+          "e"
+        ]
+      },
+      {
+        "id": "topic-species-full-12",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "ganguacan",
+        "target": "杆瓜参",
+        "pinyin_syllables": [
+          "gan",
+          "gua",
+          "can"
+        ]
+      },
+      {
+        "id": "topic-species-full-13",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "nishanxie",
+        "target": "拟扇蟹",
+        "pinyin_syllables": [
+          "ni",
+          "shan",
+          "xie"
+        ]
+      },
+      {
+        "id": "topic-species-full-14",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "geshitang",
+        "target": "格氏螳",
+        "pinyin_syllables": [
+          "ge",
+          "shi",
+          "tang"
+        ]
+      },
+      {
+        "id": "topic-species-full-15",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "juxingcao",
+        "target": "聚星草",
+        "pinyin_syllables": [
+          "ju",
+          "xing",
+          "cao"
+        ]
+      },
+      {
+        "id": "topic-species-full-16",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "qisaimanyagang",
+        "target": "七鳃鳗亚纲",
+        "pinyin_syllables": [
+          "qi",
+          "sai",
+          "man",
+          "ya",
+          "gang"
+        ]
+      },
+      {
+        "id": "topic-species-full-17",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "moguixie",
+        "target": "魔鬼蟹",
+        "pinyin_syllables": [
+          "mo",
+          "gui",
+          "xie"
+        ]
+      },
+      {
+        "id": "topic-species-full-18",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "maoqingxian",
+        "target": "毛青藓",
+        "pinyin_syllables": [
+          "mao",
+          "qing",
+          "xian"
+        ]
+      },
+      {
+        "id": "topic-species-full-19",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "yingjingcao",
+        "target": "樱井草",
+        "pinyin_syllables": [
+          "ying",
+          "jing",
+          "cao"
+        ]
+      },
+      {
+        "id": "topic-species-full-20",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "dailvchun",
+        "target": "黛绿蝽",
+        "pinyin_syllables": [
+          "dai",
+          "lv",
+          "chun"
+        ]
+      },
+      {
+        "id": "topic-species-full-21",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "xingsuisha",
+        "target": "星穗莎",
+        "pinyin_syllables": [
+          "xing",
+          "sui",
+          "sha"
+        ]
+      },
+      {
+        "id": "topic-species-full-22",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "wangliangniao",
+        "target": "王椋鸟",
+        "pinyin_syllables": [
+          "wang",
+          "liang",
+          "niao"
+        ]
+      },
+      {
+        "id": "topic-species-full-23",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "sanbandouyu",
+        "target": "三斑斗鱼",
+        "pinyin_syllables": [
+          "san",
+          "ban",
+          "dou",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-full-24",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "shuangfengjie",
+        "target": "双峰介",
+        "pinyin_syllables": [
+          "shuang",
+          "feng",
+          "jie"
+        ]
+      },
+      {
+        "id": "topic-species-full-25",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "guanlianzao",
+        "target": "管链藻",
+        "pinyin_syllables": [
+          "guan",
+          "lian",
+          "zao"
+        ]
+      },
+      {
+        "id": "topic-species-full-26",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "yinglinran",
+        "target": "硬鳞蚺",
+        "pinyin_syllables": [
+          "ying",
+          "lin",
+          "ran"
+        ]
+      },
+      {
+        "id": "topic-species-full-27",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "qiupanjun",
+        "target": "球盘菌",
+        "pinyin_syllables": [
+          "qiu",
+          "pan",
+          "jun"
+        ]
+      },
+      {
+        "id": "topic-species-full-28",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "luyee",
+        "target": "鲁夜蛾",
+        "pinyin_syllables": [
+          "lu",
+          "ye",
+          "e"
+        ]
+      },
+      {
+        "id": "topic-species-full-29",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "jiaosenying",
+        "target": "蕉森莺",
+        "pinyin_syllables": [
+          "jiao",
+          "sen",
+          "ying"
+        ]
+      },
+      {
+        "id": "topic-species-full-30",
+        "family": "species_full",
+        "scheme": "full",
+        "keys": "cijushi",
+        "target": "刺菊石",
+        "pinyin_syllables": [
+          "ci",
+          "ju",
+          "shi"
+        ]
+      }
+    ],
+    "species_xiaohe": [
+      {
+        "id": "topic-species-xiaohe-01",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "vigfsrmo",
+        "target": "直根酸模",
+        "pinyin_syllables": [
+          "zhi",
+          "gen",
+          "suan",
+          "mo"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-02",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "gxxuww",
+        "target": "寡须鳚",
+        "pinyin_syllables": [
+          "gua",
+          "xu",
+          "wei"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-03",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "qrxmdp",
+        "target": "泉蚬蝶",
+        "pinyin_syllables": [
+          "quan",
+          "xian",
+          "die"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-04",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bhdmmj",
+        "target": "棒电鳗",
+        "pinyin_syllables": [
+          "bang",
+          "dian",
+          "man"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-05",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "siiixm",
+        "target": "四齿藓",
+        "pinyin_syllables": [
+          "si",
+          "chi",
+          "xian"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-06",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "nikybu",
+        "target": "拟昆布",
+        "pinyin_syllables": [
+          "ni",
+          "kun",
+          "bu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-07",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "vzyebciy",
+        "target": "皱叶报春",
+        "pinyin_syllables": [
+          "zhou",
+          "ye",
+          "bao",
+          "chun"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-08",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uiyjww",
+        "target": "石岩鳚",
+        "pinyin_syllables": [
+          "shi",
+          "yan",
+          "wei"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-09",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "irvuxi",
+        "target": "串珠蜥",
+        "pinyin_syllables": [
+          "chuan",
+          "zhu",
+          "xi"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-10",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "hesijl",
+        "target": "合丝姜",
+        "pinyin_syllables": [
+          "he",
+          "si",
+          "jiang"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-11",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "tjtsjy",
+        "target": "贪铜菌",
+        "pinyin_syllables": [
+          "tan",
+          "tong",
+          "jun"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-12",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "cimcmucc",
+        "target": "刺毛母草",
+        "pinyin_syllables": [
+          "ci",
+          "mao",
+          "mu",
+          "cao"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-13",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jxliyu",
+        "target": "颊丽鱼",
+        "pinyin_syllables": [
+          "jia",
+          "li",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-14",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiwois",
+        "target": "异涡虫",
+        "pinyin_syllables": [
+          "yi",
+          "wo",
+          "chong"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-15",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "hsdmcc",
+        "target": "红点草",
+        "pinyin_syllables": [
+          "hong",
+          "dian",
+          "cao"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-16",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xizuiy",
+        "target": "细足蝽",
+        "pinyin_syllables": [
+          "xi",
+          "zu",
+          "chun"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-17",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "madcyk",
+        "target": "马岛莺",
+        "pinyin_syllables": [
+          "ma",
+          "dao",
+          "ying"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-18",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ihgemj",
+        "target": "常革螨",
+        "pinyin_syllables": [
+          "chang",
+          "ge",
+          "man"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-19",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yzvzvu",
+        "target": "疣舟蛛",
+        "pinyin_syllables": [
+          "you",
+          "zhou",
+          "zhu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-20",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ufyexixb",
+        "target": "肾叶细辛",
+        "pinyin_syllables": [
+          "shen",
+          "ye",
+          "xi",
+          "xin"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-21",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ujnjruyu",
+        "target": "山南乳鱼",
+        "pinyin_syllables": [
+          "shan",
+          "nan",
+          "ru",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-22",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "cojiyu",
+        "target": "锉棘鱼",
+        "pinyin_syllables": [
+          "cuo",
+          "ji",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-23",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lcyauiismu",
+        "target": "劳亚食虫目",
+        "pinyin_syllables": [
+          "lao",
+          "ya",
+          "shi",
+          "chong",
+          "mu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-24",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "mhuemj",
+        "target": "盲蛇鳗",
+        "pinyin_syllables": [
+          "mang",
+          "she",
+          "man"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-25",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bmluuu",
+        "target": "扁颅鼠",
+        "pinyin_syllables": [
+          "bian",
+          "lu",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-26",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "dozilo",
+        "target": "多子螺",
+        "pinyin_syllables": [
+          "duo",
+          "zi",
+          "luo"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-27",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "rspcjy",
+        "target": "绒泡菌",
+        "pinyin_syllables": [
+          "rong",
+          "pao",
+          "jun"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-28",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ssuuui",
+        "target": "松鼠虱",
+        "pinyin_syllables": [
+          "song",
+          "shu",
+          "shi"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-29",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yibasjnjxk",
+        "target": "一把伞南星",
+        "pinyin_syllables": [
+          "yi",
+          "ba",
+          "san",
+          "nan",
+          "xing"
+        ]
+      },
+      {
+        "id": "topic-species-xiaohe-30",
+        "family": "species_xiaohe",
+        "scheme": "xiaohe",
+        "keys": "xlpirj",
+        "target": "橡皮蚺",
+        "pinyin_syllables": [
+          "xiang",
+          "pi",
+          "ran"
+        ]
+      }
+    ],
+    "species_initials": [
+      {
+        "id": "topic-species-initials-01",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "blwy",
+        "target": "斑裸吻鱼",
+        "pinyin_syllables": [
+          "ban",
+          "luo",
+          "wen",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-02",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "dlhy",
+        "target": "刀浪花鱼",
+        "pinyin_syllables": [
+          "dao",
+          "lang",
+          "hua",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-03",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "zydj",
+        "target": "皱叶杜鹃",
+        "pinyin_syllables": [
+          "zhou",
+          "ye",
+          "du",
+          "juan"
+        ]
+      },
+      {
+        "id": "topic-species-initials-04",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "xyhy",
+        "target": "下银汉鱼",
+        "pinyin_syllables": [
+          "xia",
+          "yin",
+          "han",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-05",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "hfdhn",
+        "target": "会飞的候鸟",
+        "pinyin_syllables": [
+          "hui",
+          "fei",
+          "de",
+          "hou",
+          "niao"
+        ]
+      },
+      {
+        "id": "topic-species-initials-06",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "rbxy",
+        "target": "日本仙鱼",
+        "pinyin_syllables": [
+          "ri",
+          "ben",
+          "xian",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-07",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "xyzj",
+        "target": "狭叶帚菊",
+        "pinyin_syllables": [
+          "xia",
+          "ye",
+          "zhou",
+          "ju"
+        ]
+      },
+      {
+        "id": "topic-species-initials-08",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "wydj",
+        "target": "尾叶杜鹃",
+        "pinyin_syllables": [
+          "wei",
+          "ye",
+          "du",
+          "juan"
+        ]
+      },
+      {
+        "id": "topic-species-initials-09",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "nhdy",
+        "target": "南海带鱼",
+        "pinyin_syllables": [
+          "nan",
+          "hai",
+          "dai",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-10",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "ymly",
+        "target": "郁矛丽鱼",
+        "pinyin_syllables": [
+          "yu",
+          "mao",
+          "li",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-11",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "mhdy",
+        "target": "美蝴蝶鱼",
+        "pinyin_syllables": [
+          "mei",
+          "hu",
+          "die",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-12",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "slyyg",
+        "target": "三裂叶野葛",
+        "pinyin_syllables": [
+          "san",
+          "lie",
+          "ye",
+          "ye",
+          "ge"
+        ]
+      },
+      {
+        "id": "topic-species-initials-13",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "wyml",
+        "target": "尾叶马蓝",
+        "pinyin_syllables": [
+          "wei",
+          "ye",
+          "ma",
+          "lan"
+        ]
+      },
+      {
+        "id": "topic-species-initials-14",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "mycl",
+        "target": "毛叶稠李",
+        "pinyin_syllables": [
+          "mao",
+          "ye",
+          "chou",
+          "li"
+        ]
+      },
+      {
+        "id": "topic-species-initials-15",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "rttc",
+        "target": "乳突苔草",
+        "pinyin_syllables": [
+          "ru",
+          "tu",
+          "tai",
+          "cao"
+        ]
+      },
+      {
+        "id": "topic-species-initials-16",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "cwcy",
+        "target": "长吻唇鱼",
+        "pinyin_syllables": [
+          "chang",
+          "wen",
+          "chun",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-17",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "syxjs",
+        "target": "三叶橡胶树",
+        "pinyin_syllables": [
+          "san",
+          "ye",
+          "xiang",
+          "jiao",
+          "shu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-18",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "xbjy",
+        "target": "胸斑锦鱼",
+        "pinyin_syllables": [
+          "xiong",
+          "ban",
+          "jin",
+          "yu"
+        ]
+      },
+      {
+        "id": "topic-species-initials-19",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "jmzxjm",
+        "target": "决明子小决明",
+        "pinyin_syllables": [
+          "jue",
+          "ming",
+          "zi",
+          "xiao",
+          "jue",
+          "ming"
+        ]
+      },
+      {
+        "id": "topic-species-initials-20",
+        "family": "species_initials",
+        "scheme": "full",
+        "keys": "xyyj",
+        "target": "细叶亚菊",
+        "pinyin_syllables": [
+          "xi",
+          "ye",
+          "ya",
+          "ju"
+        ]
+      }
+    ]
+  }
+}

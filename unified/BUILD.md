@@ -16,18 +16,18 @@
 
 ## 生成 APK
 
-macOS 或 Linux 在源码根目录运行以下命令。
+在源码根目录运行以下命令，构建 beta.40 隔离测试包。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.39
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.40 -PisolatedPreview=true
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.39'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.40' '-PisolatedPreview=true'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。

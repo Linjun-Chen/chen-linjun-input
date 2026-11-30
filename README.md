@@ -6,6 +6,8 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
+beta.40 隔离测试版净增 23,500 个中文词，覆盖地名、医学、药名、化学和物种。全拼和小鹤双拼共用这些词。 [新版说明和试打示例](unified/BETA-40.md)
+
 beta.28 源码已加入公共扩词和单条补词入口。成语、俗语、通用短语、人名地名和专业术语随 APK 部署。 [扩展词库来源](unified/dictionaries/SOURCES.md) · [添加短语与自检](unified/README.md#管理已经学会的词)
 
 beta.29 隔离测试版支持用全拼输入整句中英混输。在「试打」输入 `jidelianjieusbtiaoshi`，可以直接选「记得连接 USB 调试」。两字母缩写建议直接输入大写，例如 `woxuyaotijiaoPR`。 [测试结果](unified/BETA-29.md)

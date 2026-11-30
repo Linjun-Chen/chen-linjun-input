@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10039"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.39"'),
+        ("versionCode = 20261101", "versionCode = 10040"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.40"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1702,9 +1702,10 @@ def install_public_dictionary(assets):
     source = HERE / "dictionaries"
     manifest = json.loads((source / "index.json").read_text(encoding="utf-8"))
     expansion = json.loads((source / "expansion.json").read_text(encoding="utf-8"))
+    topics = json.loads((source / "topics.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    for table in manifest["tables"] + expansion["tables"]:
+    for table in manifest["tables"] + expansion["tables"] + topics["tables"]:
         name = table["name"]
         if not re.fullmatch(r"suishen_(?:public_[a-z]+|expansion_[a-z]+_[a-z]+)", name):
             raise ValueError(f"Invalid bundled dictionary name: {name}")
@@ -1722,7 +1723,7 @@ def install_public_dictionary(assets):
                                     [(anchor, anchor + "".join(imports))]))
     notices = assets / "licenses/suishen-dictionary"
     notices.mkdir(parents=True, exist_ok=True)
-    for name in ("SOURCES.md", "index.json", "expansion.json", "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt",
+    for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt",
                  "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
     mixed = expansion.get("include_mixed", True)
