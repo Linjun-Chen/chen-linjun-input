@@ -93,6 +93,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 
 两种写法都常用时，可以在共用词表 `keyboard/suishen_reviewed_homophones.dict.yaml` 给旧写法补完整拼音。测试包含裸拼、带上下文的整句和手机候选点击。两个写法都要能在前两位找到，并检查扩充前可找到的长句。 [60 条同音及上下文回归题](tests/keyboard-b42-shared-homophones.json)
 
+手动复验时，按题里的 `scheme` 选择全拼或小鹤，逐键输入 `keys`，找 `target` 的位置。`expected_ranks` 依次是旧版和新版的预期名次，`null` 表示前 50 项里未找到。带 `preserve_rank` 的整句对照两版，只要求原来能找到的候选保持名次或前移。
+
 在结果页点「从失败项添加短语」，检查词语和实际输入编码已经带入，编辑并保存，再部署词库。另从「词频 → 自定义短语」单条添加和导入 [16 条示例](tests/phrases-seed.tsv)，检查同词同编码的条目数量和部署后的候选。自检固定使用随安装包的词库。
 
 实打上屏延迟从触发选词计到输入连接返回。新版首帧事件记录 `onStartInput` 到 `onStartInputView`、以及 `onStartInputView` 到首帧提交。已有输入连接的重新显示可能只有第二段。API 29 起在硬件渲染时记录帧提交，其余设备记录绘制前回调。提交回调记录画面进入渲染队列的时刻。 [Android 帧回调](https://developer.android.com/reference/android/view/ViewTreeObserver#registerFrameCommitCallback(java.lang.Runnable))
