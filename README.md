@@ -4,13 +4,13 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 发布页与全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+**[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
 beta.28 源码已加入公共扩词和单条补词入口。成语、俗语、通用短语、人名地名和专业术语随 APK 部署。 [扩展词库来源](unified/dictionaries/SOURCES.md) · [添加短语与自检](unified/README.md#管理已经学会的词)
 
 beta.29 隔离测试版支持用全拼输入整句中英混输。在「试打」输入 `jidelianjieusbtiaoshi`，可以直接选「记得连接 USB 调试」。两字母缩写建议直接输入大写，例如 `woxuyaotijiaoPR`。 [测试结果](unified/BETA-29.md)
 
-beta.36 隔离测试版修复了小鹤双拼的重复候选，增加 400 条独立打字测试题。 [新版说明和自测方法](unified/BETA-36.md)
+beta.37 隔离测试版让部分全拼简拼词更容易找到，同时恢复候选栏「更多」和「收起」的文字。新增 560 条测试词句。 [新版说明和自测方法](unified/BETA-37.md)
 
 适用于 ARM64 手机和 Android 8 或更新版本。这版以 12 GB 内存设备为测试基准。下载时请登录有仓库访问权限的 GitHub 账号。手机也可以接 USB，从电脑复制 APK 和所需 ZIP 到「下载」。
 

@@ -10,6 +10,8 @@ import shutil
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 
+from build_initials import install_initials
+
 
 HERE = Path(__file__).resolve().parent
 BRIDGE = HERE.parent
@@ -121,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10036"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.36"'),
+        ("versionCode = 20261101", "versionCode = 10037"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.37"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -342,15 +344,6 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "ime/bar/ui/CandidateUi.kt", [
         ("lParams(dp(40)) {", "lParams(dp(44)) {"),
-    ])
-    patch(source, output, KOTLIN + "ime/bar/InputBarDelegate.kt", [
-        ("import com.osfans.trime.R\n", "import com.osfans.trime.R\nimport com.osfans.trime.unified.UiLanguage\n"),
-        ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_more_24)",
-         '''        candidateUi.unrollButton.setText(UiLanguage.text(context, "更多", "More"))
-        candidateUi.unrollButton.contentDescription = UiLanguage.text(context, "更多候选", "More candidates")'''),
-        ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_less_24)",
-         '''        candidateUi.unrollButton.setText(UiLanguage.text(context, "收起", "Close"))
-        candidateUi.unrollButton.contentDescription = UiLanguage.text(context, "收起候选，返回键盘", "Close candidates and return to the keyboard")'''),
     ])
     patch(source, output, KOTLIN + "ime/candidates/unrolled/UnrolledCandidateLayout.kt", [
         ("isVerticalScrollBarEnabled = false", "isVerticalScrollBarEnabled = true"),
@@ -892,6 +885,13 @@ import com.osfans.trime.unified.afterComposition
         ],
     ])
     patch(source, output, KOTLIN + "ime/bar/InputBarDelegate.kt", [
+        ("import com.osfans.trime.R\n", "import com.osfans.trime.R\nimport com.osfans.trime.unified.UiLanguage\n"),
+        ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_more_24)",
+         '''        candidateUi.unrollButton.setText(UiLanguage.text(context, "更多", "More"))
+        candidateUi.unrollButton.contentDescription = UiLanguage.text(context, "更多候选", "More candidates")'''),
+        ("        candidateUi.unrollButton.setIcon(R.drawable.ic_baseline_expand_less_24)",
+         '''        candidateUi.unrollButton.setText(UiLanguage.text(context, "收起", "Close"))
+        candidateUi.unrollButton.contentDescription = UiLanguage.text(context, "收起候选，返回键盘", "Close candidates and return to the keyboard")'''),
         ("import com.osfans.trime.data.db.ClipboardHelper",
          "import com.osfans.trime.unified.PrivacyControls\nimport com.osfans.trime.unified.afterComposition\n"
          "import com.osfans.trime.data.db.ClipboardHelper"),
@@ -1850,7 +1850,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
-    for filename in ("short_word_filter.lua", "suishen_privacy.lua", "suishen_candidate_origin.lua",
+    for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
                      "suishen_inline_mixed.lua", "suishen_sentence_alternatives.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
@@ -1912,6 +1912,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     enable_sentence: false
     initial_quality: 100
 ''' + sentence_variants_patch("full") + (expansion_mixed_patch("full") if bundled_mixed else ""))
+    install_initials(profile)
     if bundled_mixed:
         double_patch = profile / "double_pinyin_flypy.custom.yaml"
         save(double_patch, double_patch.read_text(encoding="utf-8") + expansion_mixed_patch("flypy"))

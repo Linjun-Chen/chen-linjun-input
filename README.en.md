@@ -4,13 +4,13 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 release and all downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+**[Download the beta.27 Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [All downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
 The beta.28 source bundles additional idioms, proverbs, phrases, names, places and technical terms. Add your own phrases under **Sync → Dictionary and phrases → Custom phrases**. To prefill a phrase from a missed result, use **Advanced → Diagnostics and self-test**, run a test and tap **Add a phrase from missed cases**. Deploy the dictionary after saving. [Dictionary sources](unified/dictionaries/SOURCES.md)
 
 The isolated beta.29 preview supports mixed Chinese and English sentences in Full Pinyin. In **Practice**, type `jidelianjieusbtiaoshi` to select 记得连接 USB 调试. For two-letter acronyms, use capitals as in `woxuyaotijiaoPR`. [Test results in Chinese](unified/BETA-29.md)
 
-The isolated beta.36 preview fixes duplicate Xiaohe candidates and adds 400 independent typing cases. [Preview and test guide](unified/BETA-36.md#english)
+The isolated beta.37 preview makes some Full Pinyin initials easier to find and restores the candidate panel's **More** and **Close** labels. It adds 560 typing cases. [Preview and test guide](unified/BETA-37.md#english)
 
 In the isolated beta.30 preview, both voice entry points insert the original transcript first. Tap **Format** on the keyboard to tidy it, **Term suggestions** to review individual changes, and **Restore original** to undo the edit. If the editor can no longer locate the transcript, copy the draft from the preview.
 
