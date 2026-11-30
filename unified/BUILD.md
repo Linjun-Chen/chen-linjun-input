@@ -20,14 +20,14 @@ macOS 或 Linux 在源码根目录运行以下命令。
 
 ```sh
 cd build/trime-3.3.13
-bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.29
+bash ./gradlew :app:assembleDebug -PbuildABI=arm64-v8a -PbuildVersionName=1.0.0-beta.30
 ```
 
 Windows PowerShell 给完整的 `-P` 参数加引号，确保版本号按一个参数传给 Gradle。
 
 ```powershell
 Set-Location build/trime-3.3.13
-.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.29'
+.\gradlew.bat ':app:assembleDebug' '-PbuildABI=arm64-v8a' '-PbuildVersionName=1.0.0-beta.30'
 ```
 
 APK 位于 `app/build/outputs/apk/debug/`。用 `aapt dump badging APK_PATH` 核对应用包名、版本名、版本编号和 ARM64，再用 `apksigner verify --print-certs APK_PATH` 核对签名。默认包名为 `local.rime.unified`，加 `-PisolatedPreview=true` 后包名为 `local.rime.unified.qa`。两种构建默认使用调试签名。后续版本必须用首次安装的签名才能覆盖更新。
@@ -49,7 +49,7 @@ USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` �
 准备生成工程后，从源码根目录运行文字整理测试。以下命令适用于 Windows、macOS 和 Linux 的 JDK 21。
 
 ```sh
-javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/src/unified/VoiceRegression.java unified/tests/DictationEditorTest.java
+javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/src/unified/DictationRange.java unified/src/unified/VoiceRegression.java unified/tests/DictationEditorTest.java
 java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/dictation.tsv unified/res-selftest/voice-v1.tsv
 javac -encoding UTF-8 -d text-tests voice/SpeechSegments.java unified/tests/SpeechSegmentsTest.java
 java -cp text-tests local.rime.voice.SpeechSegmentsTest
@@ -95,6 +95,8 @@ java -cp text-tests local.rime.voice.SpeechSegmentsTest
 ### 编辑、数字、剪贴板与混说
 
 在独立的测试输入框输入两行合成文本，点键盘上方「编辑」。检查行首行尾、逐字和逐词移动、向上向下移动。开启「选字」，用左右箭头选中片段，测试复制、剪切和粘贴。在支持撤销的原生输入框删除一个字符后，验证撤销及重做。切换输入框时应返回字母键盘，可继续打拼音并选词。
+
+在隔离测试框预填带表情的前文和后文，分别从长按空格和顶部麦克风听写。核对原稿，点「整理」检查明确改口，逐条采用「术语建议」，再点「换回原文」。逐字核对前后文和原稿。另测移动光标、选中文字、同长度改字、拼音组字、切换同一应用内的输入框、网页输入框和长度受限的输入框。位置无法验证时可复制稿件。安卓 14 起编辑器可提供原地替换。
 
 1. 在试打框键入 `nihao`，保持组字，点「123」，确认「你好」上屏。实打 `-123.45%`，用退格删除一个字符，再从「更多」进完整符号面板。返回字母键盘，切换上排英文标点，用英文逗号重试。再打开一个系统小数输入框，验证数字键盘仍适配输入类型。
 2. 在独立测试应用复制合成文本。打开「剪贴板」，用「粘贴当前内容」粘贴一次，再直接选历史条目。用 `⋯` 置顶其中一项，打开「设置」清空未置顶历史，再验证置顶条目仍可粘贴。从一个限制个性化学习的测试输入框打开剪贴板，检查历史区域是否隐藏。

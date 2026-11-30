@@ -4,7 +4,7 @@ package com.osfans.trime.unified;
 import java.nio.charset.StandardCharsets;
 import java.nio.file.Files;
 import java.nio.file.Path;
-import java.util.Set;
+import java.util.BitSet;
 
 /** Runs the deterministic text suite on a desktop JDK without installing the APK. */
 public final class DictationEditorTest {
@@ -21,26 +21,23 @@ public final class DictationEditorTest {
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
         same("uncertain term remains a suggestion", spoken, terminology.formatted);
-        same("both contextual errors", "今天先测试上下文窗口再用 Google Drive 同步词频。", terminology.suggested);
-        same("multiple changes require review each time", null, terminology.rememberableRule);
+        same("both contextual errors", "今天先测试上下文窗口再用 Google Drive 同步词频。", acceptAll(terminology));
+        same("one confirmation changes just that term", "今天先测试上下文窗口再用gle drive同步词频。",
+            accept(terminology, 1));
         String repeated = "我们今天同步频。";
         VoicePhraseHints.Suggestion correction = VoicePhraseHints.suggest(repeated, "输入法词库已经备份。");
-        String rule = "frequency.missing-word";
-        DictationEditor.Draft first = DictationEditor.draft(repeated, correction, "", true, Set.of());
-        same("single correction can be remembered", rule, first.rememberableRule);
+        DictationEditor.Draft first = DictationEditor.draft(repeated, correction, "", true);
         same("first visit needs confirmation", repeated, first.formatted);
-        DictationEditor.Draft next = DictationEditor.draft(repeated, correction, "", true, Set.of(rule));
-        same("same unambiguous context", "我们今天同步词频。", next.formatted);
-        same("remembered suggestion has no second review", null, next.suggested);
-        same("remembered suggestion preserves original", repeated, next.raw);
+        same("first confirmation", "我们今天同步词频。", accept(first, 0));
+        DictationEditor.Draft next = DictationEditor.draft(repeated, correction, "", true);
+        same("new utterance still asks for confirmation", repeated, next.formatted);
+        same("suggestion preserves original", repeated, next.raw);
         String noContext = "我们现在同步频。";
-        same("remembered rule still requires its context", noContext, DictationEditor
-            .draft(noContext, VoicePhraseHints.suggest(noContext, ""), "", true, Set.of(rule)).formatted);
+        same("suggestion still requires its context", noContext, DictationEditor
+            .draft(noContext, VoicePhraseHints.suggest(noContext, ""), "", true).formatted);
         String quoted = "原话是「我们用 Google Drive 同步频」。";
-        same("keep quotations even with remembered rules", quoted, DictationEditor
-            .draft(quoted, VoicePhraseHints.suggest(quoted, "词库"), "", true, Set.of(rule)).formatted);
-        same("different suggestion still requires review", repeated,
-            DictationEditor.draft(repeated, correction, "", true, Set.of("weasel.name")).formatted);
+        same("keep quotations with all suggestions selected", quoted, acceptAll(DictationEditor
+            .draft(quoted, VoicePhraseHints.suggest(quoted, "词库"), "", true)));
         String earlier = "这里讨论键盘。接下来要同步词频快照。";
         same("editor context", "我已经处理词频。", VoicePhraseHints.suggest("我已经处理磁屏。", earlier).text);
         same("no editor context", null, VoicePhraseHints.suggest("我已经处理磁屏。", ""));
@@ -48,15 +45,33 @@ public final class DictationEditorTest {
         String snapshot = "手机每天同步磁屏快照。";
         VoicePhraseHints.Suggestion snapshotHint = VoicePhraseHints.suggest(snapshot, "");
         DictationEditor.Draft snapshotDraft = DictationEditor.draft(snapshot, snapshotHint, "", true);
-        same("snapshot can use the term directly", "手机每天同步词频快照。", snapshotDraft.formatted);
-        same("no extra review for an unambiguous term", null, snapshotDraft.suggested);
+        same("high-confidence suggestion stays separate", snapshot, snapshotDraft.formatted);
+        same("snapshot after explicit confirmation", "手机每天同步词频快照。", accept(snapshotDraft, 0));
+        String spokenRevision = "嗯每天同步持平快照，我们周三阿不是周四见面。";
+        DictationEditor.Draft recorded = DictationEditor.draft(spokenRevision,
+            VoicePhraseHints.suggest(spokenRevision, ""), "", true);
+        same("recorded transcript remains intact", spokenRevision, recorded.raw);
+        same("format a spoken revision without punctuation", "每天同步持平快照，我们周四见面。", recorded.formatted);
+        same("confirm the recorded snapshot suggestion", "每天同步词频快照，我们周四见面。", accept(recorded, 0));
+        for (String misheard : new String[]{"磁平", "辞平"}) {
+            String utterance = "每天同步" + misheard + "快照。";
+            DictationEditor.Draft newSnapshot = DictationEditor.draft(utterance,
+                VoicePhraseHints.suggest(utterance, ""), "", true);
+            same("leave the snapshot term in the raw wording", utterance, newSnapshot.formatted);
+            same("apply the snapshot term after confirmation", "每天同步词频快照。", accept(newSnapshot, 0));
+        }
+        same("do not offer a snapshot term for signal analysis", null,
+            VoicePhraseHints.suggest("同步磁平快照时已经开始采样。", ""));
+        same("keep a financial description", null, VoicePhraseHints.suggest("销售额持平，已同步本周快照。", "词频"));
+        same("bare negation is not a spoken revision", "会议在周三不是周四。", DictationEditor
+            .draft("会议在周三不是周四。", null, "", true).formatted);
         same("keep what the recognizer heard", snapshot, snapshotDraft.raw);
         same("automatic correction follows the polish preference", snapshot,
             DictationEditor.draft(snapshot, snapshotHint, "", false).formatted);
-        same("optional suggestion when automatic polishing is off", "手机每天同步词频快照。",
-            DictationEditor.draft(snapshot, snapshotHint, "", false).suggested);
+        same("optional suggestion when formatting is off", "手机每天同步词频快照。",
+            accept(DictationEditor.draft(snapshot, snapshotHint, "", false), 0));
         String driveSync = "键盘用Google Drive同步频。";
-        same("cloud sync in a keyboard context", "键盘用 Google Drive 同步词频。",
+        same("formatting preserves the inferred terminology", "键盘用 Google Drive 同步频。",
             DictationEditor.draft(driveSync, VoicePhraseHints.suggest(driveSync, ""), "", true).formatted);
         for (String held : new String[] {
             "手机每天同步磁屏快照，查看磁场。",
@@ -70,41 +85,43 @@ public final class DictationEditorTest {
                 DictationEditor.draft(held, VoicePhraseHints.suggest(held, "词频"), "", true).formatted);
         }
         same("keep signal context from the editor", snapshot,
-            DictationEditor.draft(snapshot, VoicePhraseHints.suggest(snapshot, "目前在测量磁场。"), "", true).formatted);
+            acceptAll(DictationEditor.draft(snapshot, VoicePhraseHints.suggest(snapshot, "目前在测量磁场。"), "", true)));
+        same("no term suggestion during signal measurement", null,
+            VoicePhraseHints.suggest("刚才记录电路的同步频。", "正在查看键盘词频设置。"));
         String mixedConfidence = snapshot + "安装说明放到GHub。";
         DictationEditor.Draft mixed = DictationEditor.draft(mixedConfidence,
             VoicePhraseHints.suggest(mixedConfidence, ""), "", true);
-        same("keep confident change alongside optional term", "手机每天同步词频快照。安装说明放到GHub。", mixed.formatted);
-        same("other spellings await review", "手机每天同步词频快照。安装说明放到 GitHub。", mixed.suggested);
-        same("only the remaining term can be remembered", "repo.recognition", mixed.rememberableRule);
+        same("both changes await review", mixedConfidence, mixed.formatted);
+        same("confirm the second term independently", "手机每天同步磁屏快照。安装说明放到 GitHub。", accept(mixed, 1));
+        same("both spellings after two confirmations", "手机每天同步词频快照。安装说明放到 GitHub。", acceptAll(mixed));
         same("cloud file action with two clear recognition errors",
             "今天先检查上下文窗口，再用 Google Drive 同步词频。",
-            polished("今天先检查上下文窗口，再用gogle drive同步频。", ""));
+            confirmed("今天先检查上下文窗口，再用gogle drive同步频。", ""));
         same("Rime before input method", "我们现在配置 Rime 输入法。",
-            polished("我们现在配置rme输入法。", ""));
+            confirmed("我们现在配置rme输入法。", ""));
         same("keyboard term after update context", "本次更新只同步词频，不用复制安装文件。",
-            polished("本次更新只同步磁频，不用复制安装文件。", "请先备份词库。"));
+            confirmed("本次更新只同步磁频，不用复制安装文件。", "请先备份词库。"));
         same("tool name linked to a snapshot", "等小狼豪豪写完快照。等小狼毫写完快照再退出。",
-            polished("等小狼豪豪写完快照。等小狼嚎写完快照再退出。", ""));
+            confirmed("等小狼豪豪写完快照。等小狼嚎写完快照再退出。", ""));
         same("GitHub with a repository action", "请把文档更新到 GitHub。",
-            polished("请把文档更新到gitthub。", ""));
+            confirmed("请把文档更新到gitthub。", ""));
         same("SenseVoice named in a model discussion", "试一下 SenseVoice 的离线识别。",
-            polished("试一下sensense voice的离线识别。", ""));
+            confirmed("试一下sensense voice的离线识别。", ""));
         same("a peripheral utility keeps its name", null,
             VoicePhraseHints.suggest("按安装说明配置罗技鼠标的GHub。", "在 GitHub 下载过源码。"));
         same("rhyming in a different context keeps its meaning", null,
             VoicePhraseHints.suggest("这个英文单词的rhyme叫什么？", "Rime 输入法已经配置好了。"));
         String rhymeDeployment = "更新Rhyme的词库后重新部署。";
         VoicePhraseHints.Suggestion rhymeHint = VoicePhraseHints.suggest(rhymeDeployment, "在这个 Rime 方案里操作。");
-        DictationEditor.Draft rhyme = DictationEditor.draft(rhymeDeployment, rhymeHint, "", true, Set.of("rime.recognition"));
-        same("a previously remembered spelling does not authorize a homophone", rhymeDeployment, rhyme.formatted);
-        same("an ambiguous product name is offered separately", "更新 Rime 的词库后重新部署。", rhyme.suggested);
+        DictationEditor.Draft rhyme = DictationEditor.draft(rhymeDeployment, rhymeHint, "", true);
+        same("homophone stays unchanged when formatting", rhymeDeployment, rhyme.formatted);
+        same("an ambiguous product name is offered separately", "更新 Rime 的词库后重新部署。", accept(rhyme, 0));
         same("a drive acronym without the file context is optional", "去看下gogle drive的文件。",
-            polished("去看下gogle drive的文件。", ""));
+            DictationEditor.draft("去看下gogle drive的文件。", VoicePhraseHints.suggest("去看下gogle drive的文件。", ""), "", true).formatted);
         same("the complete term from an audio workflow stays put", "请用 Google Drive 同步频谱。",
-            polished("请用google drive同步频谱。", "词频同步已经配置好了。"));
+            confirmed("请用google drive同步频谱。", "词频同步已经配置好了。"));
         same("a quoted term remains as spoken", "原话是「用gogle drive同步频」。",
-            polished("原话是「用gogle drive同步频」。", ""));
+            confirmed("原话是「用gogle drive同步频」。", ""));
         same("unknown terms preserved", "请和袁梓淇确认。", DictationEditor.draft("请和袁梓淇确认。", null, "", true).formatted);
         same("personal term", "请让魏子琪和顾工来一下。",
             DictationEditor.draft("请让卫子琪和顾工来一下。", null, "卫子琪=魏子琪\n卫子=另一位", true).formatted);
@@ -135,19 +152,20 @@ public final class DictationEditorTest {
             DictationEditor.draft("呃，预算是3000元，不对，是3500元。", null, "", false).formatted);
         String codeSwitch = "请用Python和Visual Studio检查don't的问题。";
         same("mixed speech spacing", "请用 Python 和 Visual Studio 检查 don't 的问题。",
-            DictationEditor.draft(codeSwitch, null, "", true, false, true, Set.of()).formatted);
+            DictationEditor.draft(codeSwitch, null, "", true, false, true).formatted);
         same("mixed speech spacing disabled", codeSwitch,
-            DictationEditor.draft(codeSwitch, null, "", true, false, false, Set.of()).formatted);
+            DictationEditor.draft(codeSwitch, null, "", true, false, false).formatted);
         same("original mixed speech remains available", codeSwitch,
-            DictationEditor.draft(codeSwitch, null, "", true, false, true, Set.of()).raw);
+            DictationEditor.draft(codeSwitch, null, "", true, false, true).raw);
         String technical = "用C++访问https://example.com/a?x=1，账号dev@example.com，接口USB-C和路径C:\\src\\App。";
         same("mixed spacing preserves technical tokens", technical,
-            DictationEditor.draft(technical, null, "", true, false, true, Set.of()).formatted);
+            DictationEditor.draft(technical, null, "", true, false, true).formatted);
         invalid("无等号");
         invalid("旧写法=");
         invalid("同样的=同样的");
         invalid("旧写法=新写法\n旧写法=别的写法");
         invalid("a=乙");
+        rangeChecks();
         if (args.length > 1) {
             try (var reader = Files.newBufferedReader(Path.of(args[1]), StandardCharsets.UTF_8)) {
                 int audio = 0;
@@ -165,11 +183,50 @@ public final class DictationEditorTest {
         return text.replace("\\n", "\n").replace("\\x60", Character.toString(96));
     }
 
-    private static String polished(String raw, String prefix) {
-        return DictationEditor.draft(raw, VoicePhraseHints.suggest(raw, prefix), "", true).formatted;
+    private static void rangeChecks() {
+        String before = "前缀🙂";
+        String after = "后缀";
+        int start = 120 + before.length();
+        DictationRange original = DictationRange.read(before + after, 120, before.length(), before.length(), 96);
+        same("UTF-16 absolute anchor", start, original.start());
+        DictationRange written = original.afterReplacement("保留周一，不对，周二");
+        int end = written.end() - 120;
+        same("full original read-back", written,
+            DictationRange.read(written.before() + after, 120, end, end, written.before().length()));
+        same("a moved cursor invalidates the range", false, written.equals(
+            DictationRange.read(written.before() + after, 120, end - 1, end - 1, written.before().length())));
+        same("same-length text changes invalidate the range", false, written.equals(
+            DictationRange.read(written.before().replace("周二", "周三") + after, 120, end, end, written.before().length())));
+        same("changing the suffix invalidates the range", false, written.equals(
+            DictationRange.read(written.before() + "新尾", 120, end, end, written.before().length())));
+        same("a selected range invalidates the collapsed anchor", false, written.equals(
+            DictationRange.read(written.before() + after, 120, end - 1, end, written.before().length())));
+        same("unknown editor offset", null, DictationRange.read(before, -1, 0, 0, 96));
+        same("selection across an emoji surrogate pair", null, DictationRange.read(before, 0, 3, 3, 96));
+        same("out-of-range selection", null, DictationRange.read(before, 0, 6, 6, 96));
+        same("oversized replacement", null, original.afterReplacement("字".repeat(DictationRange.MAX_TEXT + 1)));
+        same("formatted draft preserves the original prefix", before + "保留周二", original.afterReplacement("保留周二").before());
+        same("partial filtered write is not a verified replacement", false, original.afterReplacement("星期一").equals(
+            DictationRange.read(before + "星期" + after, 120, before.length() + 2, before.length() + 2, 96)));
     }
 
-    private static void same(String label, String expected, Object found) {
+    private static String confirmed(String raw, String prefix) {
+        return acceptAll(DictationEditor.draft(raw, VoicePhraseHints.suggest(raw, prefix), "", true));
+    }
+
+    private static String acceptAll(DictationEditor.Draft draft) {
+        BitSet selected = new BitSet();
+        selected.set(0, draft.suggestions().size());
+        return draft.withAcceptedTerms(selected);
+    }
+
+    private static String accept(DictationEditor.Draft draft, int index) {
+        BitSet selected = new BitSet();
+        selected.set(index);
+        return draft.withAcceptedTerms(selected);
+    }
+
+    private static void same(String label, Object expected, Object found) {
         if (!java.util.Objects.equals(expected, found)) {
             throw new AssertionError(label + "\nExpected: " + expected + "\nActual:   " + found);
         }

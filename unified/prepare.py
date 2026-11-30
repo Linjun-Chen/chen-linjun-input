@@ -121,8 +121,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10029"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.29"'),
+        ("versionCode = 20261101", "versionCode = 10030"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.30"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -264,6 +264,21 @@ def apply_overlay(source, output):
     ])
     patch(source, output, KOTLIN + "ime/bar/ui/AlwaysUi.kt", [
         ("import splitties.views.dsl.core.Ui\n", "import splitties.dimensions.dp\nimport splitties.views.dsl.core.Ui\n"),
+        ("import android.widget.ViewAnimator\n", "import android.view.View\nimport android.widget.FrameLayout\nimport android.widget.ViewAnimator\n"),
+        ("        InlineSuggestion,\n", "        InlineSuggestion,\n        Dictation,\n"),
+        ("    private val animator =", '''    private val dictation = FrameLayout(ctx)
+    val hasDictation get() = dictation.childCount > 0
+
+    fun setDictationActions(actions: View?) {
+        dictation.removeAllViews()
+        if (actions != null) dictation.addView(actions, FrameLayout.LayoutParams(
+            android.view.ViewGroup.LayoutParams.MATCH_PARENT, android.view.ViewGroup.LayoutParams.MATCH_PARENT))
+    }
+
+    private val animator ='''),
+        ("            add(inlineSuggestionsUi.root, lParams(matchParent, matchParent))",
+         "            add(inlineSuggestionsUi.root, lParams(matchParent, matchParent))\n"
+         "            add(dictation, lParams(matchParent, matchParent))"),
         ("    private val animator =", '''    private val voiceButton =
         ToolButton(ctx, R.drawable.unified_voice_mic, scope).apply {
             contentDescription = ctx.getString(R.string.unified_voice_button)
@@ -404,20 +419,21 @@ def apply_overlay(source, output):
         ("        inputView?.updateEnterKeyLabel(currentInputEditorInfo)",
          "        currentInputEditorInfo?.let { inputView?.updateEnterKeyLabel(it) }"),
         ("    private fun replaceInputView(scope: ThemeScope): InputView {",
-         "    private val inlineVoice by lazy { com.osfans.trime.unified.InlineVoice(this) }\n"
+         "    private val inlineVoice by lazy {\n"
+         "        com.osfans.trime.unified.InlineVoice(this, { inputView?.setDictationActions(it) },\n"
+         "            { composingText.isNotEmpty() || rime.run { statusCached.isComposing } })\n"
+         "    }\n"
          "    private var keyboardPreinflated = false\n"
          "    private var consumedVoiceBack = false\n\n"
          "    internal var chineseInterface = false\n"
          "        private set\n\n"
          "    fun openUnifiedVoice() {\n"
          "        val keyboard = inputView ?: return\n"
-         "        if (inlineVoice.open(keyboard, keyboard.keyboardView.height)) postRimeJob { commitComposition() }\n"
+         "        inlineVoice.open(keyboard, keyboard.keyboardView.height)\n"
          "    }\n\n"
          "    fun openSpaceVoice(hold: Boolean): Boolean {\n"
          "        val keyboard = inputView ?: return false\n"
-         "        if (!inlineVoice.openShort(keyboard, keyboard.keyboardView.height, hold)) return false\n"
-         "        postRimeJob { commitComposition() }\n"
-         "        return true\n"
+         "        return inlineVoice.openShort(keyboard, keyboard.keyboardView.height, hold)\n"
          "    }\n\n"
          "    fun releaseSpaceVoice(canceled: Boolean) = inlineVoice.releaseSpace(canceled)\n\n"
          "    private fun replaceInputView(scope: ThemeScope): InputView {\n"
@@ -433,7 +449,6 @@ def apply_overlay(source, output):
 
     override fun onUpdateSelection(
 '''),
-        ("        cursorUpdateIndex += 1", "        inlineVoice.selectionChanged(newSelStart, newSelEnd, candidatesStart)\n        cursorUpdateIndex += 1"),
         ("    override fun onConfigurationChanged(newConfig: Configuration) {",
          "    override fun onConfigurationChanged(newConfig: Configuration) {\n        inlineVoice.close()"),
         ("    override fun onComputeInsets(outInsets: Insets) {",
@@ -507,7 +522,7 @@ def apply_overlay(source, output):
          "    ): Boolean {\n"
          "        if (keyCode == KeyEvent.KEYCODE_BACK && inlineVoice.currentPanel() != null) {\n"
          "            consumedVoiceBack = true\n"
-         "            inlineVoice.close()\n"
+         "            inlineVoice.dismissPanel()\n"
          "            return true\n"
          "        }\n"
          "        if (inputDeviceManager.evaluateOnKeyDown"),
@@ -752,6 +767,16 @@ import com.osfans.trime.unified.afterComposition
          "        service.lifecycleScope.launch {\n"
          "            if (!clipboardSuggestion || PrivacyControls.blocksHistory || it.text.isNullOrEmpty()) {"),
         ("                isClipboardFresh -> AlwaysUi.State.Clipboard",
+         "                isClipboardFresh && clipboardSuggestion && !PrivacyControls.blocksHistory -> AlwaysUi.State.Clipboard"),
+        ("    private fun evalAlwaysUiState() {", '''    fun setDictationActions(actions: View?) {
+        alwaysUi.setDictationActions(actions)
+        view.visibility = if (hideQuickBar && actions == null) View.GONE else View.VISIBLE
+        evalAlwaysUiState()
+    }
+
+    private fun evalAlwaysUiState() {'''),
+        ("                isClipboardFresh && clipboardSuggestion && !PrivacyControls.blocksHistory -> AlwaysUi.State.Clipboard",
+         "                alwaysUi.hasDictation -> AlwaysUi.State.Dictation\n"
          "                isClipboardFresh && clipboardSuggestion && !PrivacyControls.blocksHistory -> AlwaysUi.State.Clipboard"),
         ("                    content?.let { service.commitText(it) }",
          "                    if (content != null && !PrivacyControls.blocksHistory) service.afterComposition {\n"
@@ -1263,6 +1288,9 @@ def apply_candidate_pages(source, output):
 
 def apply_floating_keyboard(source, output):
     patch(source, output, KOTLIN + "ime/core/InputView.kt", [
+        ("    val keyboardView: View", '''    fun setDictationActions(actions: View?) = inputBar.setDictationActions(actions)
+
+    val keyboardView: View'''),
         ("    val keyboardView: View\n",
          '''    val keyboardView: View
     private lateinit var floatingKeyboard: com.osfans.trime.unified.FloatingKeyboard

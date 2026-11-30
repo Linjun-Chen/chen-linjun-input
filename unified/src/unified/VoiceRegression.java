@@ -5,7 +5,6 @@ import java.io.BufferedReader;
 import java.io.IOException;
 import java.io.Reader;
 import java.util.ArrayList;
-import java.util.Collections;
 import java.util.List;
 
 /** Exercises the packaged editor without using a microphone or personal data. */
@@ -53,7 +52,7 @@ final class VoiceRegression {
             String raw = parts[2];
             long started = System.nanoTime();
             String actual = DictationEditor.draft(raw, VoicePhraseHints.suggest(raw, ""), rules, true,
-                numbers, Collections.emptySet()).formatted;
+                numbers, false).formatted;
             double milliseconds = (System.nanoTime() - started) / 1_000_000.0;
             samples.add(new Sample(id, parts[1], expected, actual, false, milliseconds));
         }

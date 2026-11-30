@@ -44,9 +44,10 @@ final class VoicePhraseHints {
         new Term("ONNX", latin("onnx"), SPEECH + "|推理|运行时"),
         new Term("vosk.recognition", "Vosk", latin("vosk|fost"), null),
         new Term("context.window", "上下文窗口", "上下闻窗口|上下文窗囗", "大模型|窗口大小|长度|截断|token"),
-        new Term("weasel.name", "小狼毫", "小狼嚎|小郎毫|小狼豪", INPUT + "|快照|输入长句"),
+        new Term("weasel.name", "小狼毫", "(?:小狼嚎|小郎毫|小狼豪)(?![嚎毫豪])", INPUT + "|快照|输入长句"),
         new Term("frequency.homophones", "词频", "磁屏(?!蔽|幕)|词屏|词品", INPUT + "|同步[^。！？\n]{0,16}快照"),
         new Term("frequency.after-sync", "词频", "(?<=同步)(?:持屏|磁频)", INPUT + "|" + DRIVE + "|云端硬盘|快照"),
+        new Term("frequency.snapshot-homophone", "词频", "(?<=同步)(?:持平|磁平|辞平)(?=快照)", "同步(?:持平|磁平|辞平)快照"),
         new Term("frequency.missing-word", "词频", "(?<=同步)频(?=$|[。！？；，,.!?])",
             DRIVE + "|" + DRIVE_ERRORS + "|用户词典|词库|词频快照"),
     };
@@ -66,50 +67,26 @@ final class VoicePhraseHints {
                 if ("rime.homophone".equals(term.key)
                     && !(alreadyUsed && RIME_DEPLOYMENT.matcher(local).find())) continue;
                 if ("repo.recognition".equals(term.key) && PERIPHERAL_CONTEXT.matcher(local).find()) continue;
+                if (term.spelling.equals("词频")
+                    && (SIGNAL_CONTEXT.matcher(local).find() || SIGNAL_CONTEXT.matcher(context).find())) continue;
                 boolean certain = highConfidence(term, recognized, context, local, match, alreadyUsed);
                 boolean supported = term.cues != null && (term.cues.matcher(context).find()
                     || term.cues.matcher(local).find());
                 if (alreadyUsed || supported || certain) {
-                    changes.add(new Change(match.start(), match.end(), match.group(), term, certain));
+                    changes.add(new Change(match.start(), match.end(), match.group(), term.spelling));
                 }
             }
         }
         if (changes.isEmpty()) return null;
         changes.sort(Comparator.comparingInt(change -> change.start));
-        StringBuilder alternative = new StringBuilder(recognized.length());
-        StringBuilder safe = new StringBuilder(recognized.length());
-        Change first = null;
-        Change firstCorrection = null;
-        Change firstUncertain = null;
-        int corrections = 0;
-        int uncertain = 0;
-        int edits = 0;
+        List<Change> distinct = new ArrayList<>();
         int at = 0;
-        int safeAt = 0;
         for (Change change : changes) {
             if (change.start < at) continue;
-            if (first == null) first = change;
-            boolean spelling = change.spellingOnly();
-            if (!spelling) {
-                if (firstCorrection == null) firstCorrection = change;
-                corrections++;
-            }
-            if (change.certain || spelling) {
-                safe.append(recognized, safeAt, change.start).append(change.spelling);
-                safeAt = change.end;
-            } else {
-                if (firstUncertain == null) firstUncertain = change;
-                uncertain++;
-            }
-            alternative.append(recognized, at, change.start).append(change.spelling);
+            distinct.add(change);
             at = change.end;
-            edits++;
         }
-        Change example = firstUncertain != null ? firstUncertain : firstCorrection != null ? firstCorrection : first;
-        String safeText = corrections > uncertain ? safe.append(recognized, safeAt, recognized.length()).toString() : null;
-        return new Suggestion(alternative.append(recognized, at, recognized.length()).toString(), edits,
-            corrections == 0, example.before + " → " + example.spelling,
-            corrections == 1 ? firstCorrection.key : null, safeText, uncertain == 1 ? firstUncertain.key : null);
+        return new Suggestion(recognized, distinct);
     }
 
     private static boolean highConfidence(Term term, String text, String context, String local,
@@ -137,7 +114,6 @@ final class VoicePhraseHints {
     }
 
     private static boolean isKeyboardFrequency(String text, String context, String local, Matcher match) {
-        if (SIGNAL_CONTEXT.matcher(local).find() || SIGNAL_CONTEXT.matcher(context).find()) return false;
         String left = text.substring(Math.max(0, match.start() - 32), match.start());
         boolean isSnapshot = text.startsWith("快照", match.end()) && SNAPSHOT_ACTION.matcher(left).find();
         if (isSnapshot && (KEYBOARD_WORKFLOW.matcher(local).find() || local.contains("手机"))) return true;
@@ -190,48 +166,42 @@ final class VoicePhraseHints {
 
     static final class Suggestion {
         final String text;
-        final int edits;
-        final boolean spellingOnly;
-        final String example;
-        final String key;
-        final String safeText;
-        final String remainingRule;
+        final List<Change> changes;
 
-        Suggestion(String text, int edits, boolean spellingOnly, String example, String key,
-                String safeText, String remainingRule) {
-            this.text = text;
-            this.edits = edits;
-            this.spellingOnly = spellingOnly;
-            this.example = example;
-            this.key = key;
-            this.safeText = safeText;
-            this.remainingRule = remainingRule;
+        Suggestion(String raw, List<Change> changes) {
+            this.changes = java.util.Collections.unmodifiableList(changes);
+            text = apply(raw, index -> true);
+        }
+
+        String apply(String raw, java.util.function.IntPredicate selected) {
+            StringBuilder alternative = new StringBuilder(raw.length());
+            int at = 0;
+            for (int index = 0; index < changes.size(); index++) {
+                if (!selected.test(index)) continue;
+                Change change = changes.get(index);
+                alternative.append(raw, at, change.start).append(change.spelling);
+                at = change.end;
+            }
+            return alternative.append(raw, at, raw.length()).toString();
         }
     }
 
-    private static final class Change {
+    static final class Change {
         final int start;
         final int end;
         final String before;
         final String spelling;
-        final String key;
-        final boolean certain;
 
-        Change(int start, int end, String before, Term term, boolean certain) {
+        Change(int start, int end, String before, String spelling) {
             this.start = start;
             this.end = end;
             this.before = before;
-            this.spelling = term.spelling;
-            this.key = term.key;
-            this.certain = certain;
+            this.spelling = spelling;
         }
 
-        boolean spellingOnly() {
-            return stripSpellingSeparators(before).equalsIgnoreCase(stripSpellingSeparators(spelling));
+        String label() {
+            return before + " → " + spelling;
         }
 
-        private static String stripSpellingSeparators(String text) {
-            return text.replace(" ", "");
-        }
     }
 }

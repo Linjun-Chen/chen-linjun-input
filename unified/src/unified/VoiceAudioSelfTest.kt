@@ -74,7 +74,7 @@ internal object VoiceAudioSelfTest {
                 val raw = engine.decode(samples)
                 val recognized = (SystemClock.elapsedRealtimeNanos() - started) / 1_000_000.0
                 val hint = VoicePhraseHints.suggest(raw, "")
-                val formatted = DictationEditor.draft(raw, hint, "", true, false, true, emptySet()).formatted
+                val formatted = DictationEditor.draft(raw, hint, "", true, false, true).formatted
                 val formatting = (SystemClock.elapsedRealtimeNanos() - started) / 1_000_000.0 - recognized
                 val expected = tokens(reference)
                 val rawEdits = distance(expected, tokens(raw))

@@ -3,11 +3,9 @@ package local.rime.voice;
 
 import android.content.Context;
 import android.content.res.ColorStateList;
-import android.text.TextUtils;
 import android.view.Gravity;
 import android.view.View;
 import android.widget.FrameLayout;
-import android.widget.Button;
 import android.widget.ImageButton;
 import android.widget.LinearLayout;
 import android.widget.ProgressBar;
@@ -117,9 +115,13 @@ final class VoicePanel extends FrameLayout {
     }
 
     void waiting(String hint, Runnable cancel) {
+        waiting(t("正在识别…", "Transcribing…"), hint, cancel);
+    }
+
+    void waiting(String heading, String hint, Runnable cancel) {
         LinearLayout content = style.column();
         content.setGravity(Gravity.CENTER);
-        TextView text = centered(t("正在识别…", "Transcribing…"), 16, style.ink, true);
+        TextView text = centered(heading, 16, style.ink, true);
         text.setAccessibilityLiveRegion(View.ACCESSIBILITY_LIVE_REGION_POLITE);
         content.addView(text, new LinearLayout.LayoutParams(-1, -2));
         ProgressBar activity = new ProgressBar(getContext(), null, android.R.attr.progressBarStyleHorizontal);
@@ -143,25 +145,17 @@ final class VoicePanel extends FrameLayout {
         if (onAction != null) actions.addView(style.button(action, true, onAction), actionWidth(1));
     }
 
-    void review(String draft, String detail, String error, String[] labels, int selected,
-            java.util.function.IntConsumer choose, Runnable play, Runnable retry, Runnable insert) {
-        title.setText(t("听写结果", "Dictation result"));
+    void review(String heading, String draft, String detail, Runnable play, String alternate,
+            Runnable onAlternate, String action, Runnable onAction) {
+        review(heading, draft, detail, play, alternate, onAlternate, null, null, action, onAction);
+    }
+
+    void review(String heading, String draft, String detail, Runnable play, String alternate,
+            Runnable onAlternate, String extra, Runnable onExtra, String action, Runnable onAction) {
+        title.setText(heading);
         LinearLayout content = style.column();
         content.setPadding(style.dp(10), style.dp(4), style.dp(10), style.dp(4));
 
-        if (labels.length > 1) {
-            LinearLayout versions = new LinearLayout(getContext());
-            for (int index = 0; index < labels.length; index++) {
-                int version = index;
-                Button option = style.button(labels[index], index == selected, () -> choose.accept(version));
-                option.setSelected(index == selected);
-                option.setTextSize(13);
-                LinearLayout.LayoutParams layout = actionWidth(1);
-                if (index < labels.length - 1) layout.rightMargin = style.dp(4);
-                versions.addView(option, layout);
-            }
-            style.add(content, versions, 0);
-        }
         TextView result = style.label(draft, 18, style.ink, false);
         result.setLineSpacing(style.dp(3), 1.0f);
         result.setPadding(style.dp(5), style.dp(6), style.dp(5), style.dp(4));
@@ -169,17 +163,16 @@ final class VoicePanel extends FrameLayout {
         transcript.setFillViewport(true);
         transcript.addView(result);
         content.addView(transcript, new LinearLayout.LayoutParams(-1, 0, 1));
-        TextView changes = style.label(error.isEmpty() ? detail : error, 12, error.isEmpty() ? style.muted : style.record, false);
-        changes.setMaxLines(2);
-        changes.setEllipsize(TextUtils.TruncateAt.END);
+        TextView changes = style.label(detail, 13, style.muted, false);
         style.add(content, changes, 1);
         useBody(content);
 
         actions.setVisibility(VISIBLE);
         actions.removeAllViews();
         if (play != null) addAction(t("试听", "Play"), false, 1, play, true);
-        addAction(t("重说", "Retry"), false, 1, retry, true);
-        addAction(t("插入并返回", "Insert and return"), true, 2, insert, false);
+        if (onAlternate != null) addAction(alternate, false, 2, onAlternate, onExtra != null || onAction != null);
+        if (onExtra != null) addAction(extra, false, 2, onExtra, onAction != null);
+        if (onAction != null) addAction(action, true, 3, onAction, false);
     }
 
     private void addAction(String label, boolean primary, int weight, Runnable run, boolean gap) {

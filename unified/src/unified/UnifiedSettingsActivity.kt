@@ -1451,38 +1451,32 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             prefs.edit().putBoolean("context", it).apply()
         }
         description(common, t("参考光标前最多 96 个字符生成术语建议。识别和整理都在手机上完成。", "Uses up to 96 characters before the cursor for term suggestions. Recognition and formatting happen on your phone."))
-        toggle(common, t("记住我采用的术语建议", "Remember accepted term suggestions"), prefs.getBoolean(InlineVoice.REMEMBER_CORRECTIONS, true)) {
-            prefs.edit().putBoolean(InlineVoice.REMEMBER_CORRECTIONS, it).apply()
-        }
-        description(common, t("选用一条术语建议并插入后，相同场景下会尝试直接使用。仅保存术语规则。", "Stores the correction rules you accept and tries them again in similar contexts."))
-        val remembered = prefs.getStringSet(InlineVoice.CORRECTIONS, emptySet()).orEmpty()
+        description(common, t("点「术语建议」核对人名和术语，逐条采用。", "Open Term suggestions to review names and terms and apply them individually."))
+        val remembered = prefs.getStringSet("accepted_term_corrections", emptySet()).orEmpty()
         if (remembered.isNotEmpty()) {
-            action(common, t("清除已记住的术语建议（${remembered.size} 条）", "Clear remembered suggestions (${remembered.size})")) {
+            action(common, t("清除旧版术语记录（${remembered.size} 条）", "Clear legacy term records (${remembered.size})")) {
                 AlertDialog.Builder(this)
                     .setTitle(t("清除术语建议记录？", "Clear remembered term suggestions?"))
                     .setNegativeButton(t("取消", "Cancel"), null)
                     .setPositiveButton(t("清除", "Clear")) { _, _ ->
-                        prefs.edit().remove(InlineVoice.CORRECTIONS).apply()
+                        prefs.edit().remove("accepted_term_corrections").apply()
                         render()
                     }
                     .show()
             }
         }
         val output = section(Group.OUTPUT)
-        toggle(output, t("听写后自动插入", "Insert dictation automatically"), prefs.getBoolean("insert_on_stop", true)) {
+        toggle(output, t("听写结束插入原稿", "Insert the original transcript when done"), prefs.getBoolean("insert_on_stop", true)) {
             prefs.edit().putBoolean("insert_on_stop", it).apply()
         }
-        description(output, t("遇到待确认内容时先预览。自动插入整理稿后可点「换回原文」。", "Preview text that needs review. After automatic insertion, tap Use original text to undo formatting."))
-        toggle(output, t("自动整理听写结果", "Automatically format dictation"), prefs.getBoolean("polish", true)) {
-            prefs.edit().putBoolean("polish", it).apply()
-        }
+        description(output, t("短句和长段都先出原稿。点键盘上的「整理」处理改口、重复和排版，点「换回原文」可撤回。", "Short and long dictation start with the original transcript. Use Format on the keyboard to tidy restarts, repetitions and layout. Restore original reverts the edit."))
         toggle(output, t("中英文之间留空格", "Space Chinese and English words"), prefs.getBoolean(InlineVoice.MIXED_SPACING, true)) {
             prefs.edit().putBoolean(InlineVoice.MIXED_SPACING, it).apply()
         }
         toggle(output, t("数字与时间用数字显示", "Use digits for numbers and times"), prefs.getBoolean(InlineVoice.NORMALIZE_NUMBERS, false)) {
             prefs.edit().putBoolean(InlineVoice.NORMALIZE_NUMBERS, it).apply()
         }
-        description(output, t("开启整理后，明确的时间和金额可以写成「15:30」和「2300 元」。", "With formatting enabled, clear times and amounts can appear as 15:30 and 2,300 yuan."))
+        description(output, t("点「整理」时，明确的时间和金额可以写成「15:30」和「2300 元」。", "When you tap Format, clear times and amounts can appear as 15:30 and 2,300 yuan."))
     }
 
     private fun option(parent: LinearLayout, title: String, choices: List<String>, current: Int, select: (Int) -> Unit) {

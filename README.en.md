@@ -10,6 +10,8 @@ The beta.28 source bundles additional idioms, proverbs, phrases, names, places a
 
 The isolated beta.29 preview supports mixed Chinese and English sentences in Full Pinyin. In **Practice**, type `jidelianjieusbtiaoshi` to select 记得连接 USB 调试. For two-letter acronyms, use capitals as in `woxuyaotijiaoPR`. [Test results in Chinese](unified/BETA-29.md)
 
+In the isolated beta.30 preview, both voice entry points insert the original transcript first. Tap **Format** on the keyboard to tidy it, **Term suggestions** to review individual changes, and **Restore original** to undo the edit. If the editor can no longer locate the transcript, copy the draft from the preview.
+
 Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with 12 GB of RAM. Sign in to GitHub with repository access to download. You can also download on a computer and copy the APK and ZIP files you need to your phone’s Downloads folder over USB.
 
 ## Start typing in two steps

@@ -2,13 +2,13 @@
 package com.osfans.trime.unified;
 
 import java.util.ArrayList;
+import java.util.BitSet;
 import java.util.Collections;
 import java.util.Comparator;
 import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
-import java.util.Set;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -39,10 +39,11 @@ final class DictationEditor {
     private static final String VALUE = "(?:" + DAY + "|" + DATE + "|" + CLOCK + "|(?<![0-9.:：])"
         + DIGITAL_CLOCK + "|" + NUMBER + "[ \\t]*" + UNIT + ")";
     private static final String LEAD = "约在|改到|定在|需要|安排|还要|准备";
-    private static final String EXPLICIT_REVISION = "(?:啊|呃)?不对|啊不是|(?:我)?说错了|更正一下";
+    private static final String SPOKEN_REVISION = "[啊阿呃](?:不对|不是)|(?:我)?说错了";
+    private static final String EXPLICIT_REVISION = "不对|" + SPOKEN_REVISION + "|更正一下";
     private static final String REVISION_GAP = "[ \\t]*(?:[，,][ \\t]*(?:" + EXPLICIT_REVISION
         + "|我是说|应该是|改成)|。[ \\t]*(?:" + EXPLICIT_REVISION + ")|[ \\t]+(?:" + EXPLICIT_REVISION
-        + ")(?=[，, \\t]))[，, \\t]*(?:是[ \\t]*)?";
+        + ")(?=[，, \\t])|(?:" + SPOKEN_REVISION + "))[，, \\t]*(?:是[ \\t]*)?";
     private static final String VALUE_END = "(?![0-9零〇一二两三四五六七八九十百千万年月日号点分小时]|[:：.．][0-9])";
     private static final Pattern CORRECTION = Pattern.compile(
         "(" + LEAD + ")?(" + VALUE + ")" + REVISION_GAP + "(" + LEAD + ")?(" + VALUE + ")" + VALUE_END);
@@ -85,31 +86,12 @@ final class DictationEditor {
     private DictationEditor() {}
 
     static Draft draft(String raw, VoicePhraseHints.Suggestion hint, String terms, boolean tidy) {
-        return draft(raw, hint, terms, tidy, Collections.emptySet());
-    }
-
-    static Draft draft(String raw, VoicePhraseHints.Suggestion hint, String terms, boolean tidy, Set<String> remembered) {
-        return draft(raw, hint, terms, tidy, false, remembered);
+        return draft(raw, hint, terms, tidy, false, false);
     }
 
     static Draft draft(String raw, VoicePhraseHints.Suggestion hint, String terms, boolean tidy,
-            boolean normalizeNumbers, Set<String> remembered) {
-        return draft(raw, hint, terms, tidy, normalizeNumbers, false, remembered);
-    }
-
-    static Draft draft(String raw, VoicePhraseHints.Suggestion hint, String terms, boolean tidy,
-            boolean normalizeNumbers, boolean mixedSpacing, Set<String> remembered) {
-        Map<String, String> aliases = parseTerms(terms);
-        String formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
-        if (hint == null || formatted.isEmpty() || quoted(raw)) return new Draft(raw, formatted, null, null);
-        if (tidy && hint.safeText != null) formatted = format(hint.safeText, aliases, true, normalizeNumbers, mixedSpacing);
-        String suggested = format(hint.text, aliases, tidy, normalizeNumbers, mixedSpacing);
-        String rule = tidy ? hint.remainingRule : hint.key;
-        if (hint.spellingOnly || (rule != null && remembered.contains(rule))) {
-            return new Draft(raw, suggested, null, null);
-        }
-        return suggested.equals(formatted) ? new Draft(raw, formatted, null, null)
-            : new Draft(raw, formatted, suggested, rule);
+            boolean normalizeNumbers, boolean mixedSpacing) {
+        return new Draft(raw, hint, parseTerms(terms), tidy, normalizeNumbers, mixedSpacing);
     }
 
     private static String format(String text, Map<String, String> terms, boolean tidy, boolean normalizeNumbers, boolean mixedSpacing) {
@@ -467,14 +449,30 @@ final class DictationEditor {
     static final class Draft {
         final String raw;
         final String formatted;
-        final String suggested;
-        final String rememberableRule;
+        private final VoicePhraseHints.Suggestion hint;
+        private final Map<String, String> aliases;
+        private final boolean tidy;
+        private final boolean normalizeNumbers;
+        private final boolean mixedSpacing;
 
-        Draft(String raw, String formatted, String suggested, String rememberableRule) {
+        Draft(String raw, VoicePhraseHints.Suggestion hint, Map<String, String> aliases,
+                boolean tidy, boolean normalizeNumbers, boolean mixedSpacing) {
             this.raw = raw;
-            this.formatted = formatted;
-            this.suggested = suggested;
-            this.rememberableRule = rememberableRule;
+            this.aliases = aliases;
+            this.tidy = tidy;
+            this.normalizeNumbers = normalizeNumbers;
+            this.mixedSpacing = mixedSpacing;
+            formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
+            this.hint = formatted.isEmpty() || quoted(raw) ? null : hint;
+        }
+
+        List<VoicePhraseHints.Change> suggestions() {
+            return hint == null ? Collections.emptyList() : hint.changes;
+        }
+
+        String withAcceptedTerms(BitSet selected) {
+            if (hint == null || selected.isEmpty()) return formatted;
+            return format(hint.apply(raw, selected::get), aliases, tidy, normalizeNumbers, mixedSpacing);
         }
     }
 }
