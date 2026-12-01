@@ -1,0 +1,223 @@
+#!/usr/bin/env python3
+# SPDX-License-Identifier: MIT
+"""Local Windows dictation with an editable draft and explicit formatting."""
+
+import argparse
+from locale import getlocale
+from pathlib import Path
+from queue import Empty, SimpleQueue
+from threading import Event, Thread
+import tkinter as tk
+from tkinter import filedialog, ttk
+
+from dictation_probe import MODELS, decode, format_transcript, recognizer, recording
+
+
+RECORD_LIMIT_SECONDS = 180
+
+
+def capture(stop):
+    # Opening a file and starting the window work without loading the microphone library.
+    import sounddevice
+
+    rate = round(sounddevice.query_devices(kind="input")["default_samplerate"])
+    pcm = bytearray()
+    remaining = RECORD_LIMIT_SECONDS * rate
+    with sounddevice.RawInputStream(samplerate=rate, channels=1, dtype="int16") as stream:
+        while remaining and not stop.is_set():
+            frames = min(rate // 20, remaining)
+            block, overflowed = stream.read(frames)
+            if overflowed:
+                raise RuntimeError("Microphone samples were dropped. Start a new recording.")
+            pcm.extend(block)
+            remaining -= frames
+    return bytes(pcm), rate
+
+
+class DictationWindow:
+    def __init__(self, root, model_dir, model, language, chinese, initial_file=None):
+        self.root = root
+        self.chinese = chinese
+        self.engine = None
+        self.original = ""
+        self.done = None
+        self.stop = None
+        self.results = SimpleQueue()
+        self.status = tk.StringVar(root)
+
+        title = self.t("随身输入 · 听写", "Suishen Input · Dictation")
+        root.title(title)
+        root.minsize(460, 330)
+        root.geometry("620x440")
+        root.protocol("WM_DELETE_WINDOW", self.close)
+        panel = ttk.Frame(root, padding=20)
+        panel.pack(expand=True, fill="both")
+        ttk.Label(panel, text=title, font=("Segoe UI", 17, "bold")).pack(anchor="w")
+        ttk.Label(panel, text=self.t("先看原稿，点「整理」生成公式。", "Review the draft, then choose Format for math.")).pack(
+            anchor="w", pady=(4, 12),
+        )
+
+        controls = ttk.Frame(panel)
+        controls.pack(fill="x")
+        self.record_button = ttk.Button(controls, command=self.toggle_recording)
+        self.record_button.pack(side="left")
+        self.file_button = ttk.Button(controls, text=self.t("打开 WAV", "Open WAV"), command=self.choose_file)
+        self.file_button.pack(side="left", padx=(8, 0))
+
+        editor_frame = ttk.Frame(panel)
+        editor_frame.pack(fill="both", expand=True, pady=12)
+        self.editor = tk.Text(editor_frame, wrap="word", undo=True, font=("Segoe UI", 12), padx=10, pady=10)
+        scrollbar = ttk.Scrollbar(editor_frame, orient="vertical", command=self.editor.yview)
+        self.editor.configure(yscrollcommand=scrollbar.set)
+        scrollbar.pack(side="right", fill="y")
+        self.editor.pack(side="left", expand=True, fill="both")
+
+        actions = ttk.Frame(panel)
+        actions.pack(fill="x")
+        self.format_button = ttk.Button(actions, text=self.t("整理", "Format"), command=self.format)
+        self.format_button.pack(side="left")
+        self.restore_button = ttk.Button(actions, text=self.t("换回原稿", "Restore draft"), command=self.restore)
+        self.restore_button.pack(side="left", padx=(8, 0))
+        self.copy_button = ttk.Button(actions, text=self.t("复制", "Copy"), command=self.copy)
+        self.copy_button.pack(side="right")
+        ttk.Label(panel, textvariable=self.status, wraplength=420).pack(anchor="w", pady=(10, 0))
+
+        def loaded(engine):
+            self.engine = engine
+            self.status.set(self.t("离线模型已就绪", "Offline model ready"))
+            if initial_file is not None:
+                self.open_file(initial_file)
+
+        self.submit(self.t("正在加载离线模型", "Loading the offline model"),
+                    lambda: recognizer(model_dir, model, language), loaded)
+        root.after(30, self.poll)
+
+    def t(self, zh, en):
+        return zh if self.chinese else en
+
+    def update_controls(self):
+        ready = self.engine is not None and self.done is None
+        recording = self.stop is not None and not self.stop.is_set()
+        self.record_button.configure(text=self.t("停止并识别", "Stop and transcribe") if recording
+                                     else self.t("开始录音", "Record"))
+        controls = ((self.record_button, ready or recording), (self.file_button, ready),
+                    (self.format_button, ready), (self.restore_button, ready and bool(self.original)),
+                    (self.copy_button, ready))
+        for button, enabled in controls:
+            button.state(["!disabled" if enabled else "disabled"])
+        self.editor.configure(state="normal" if self.done is None else "disabled")
+
+    def submit(self, label, job, done):
+        self.done = done
+        self.status.set(label)
+        self.update_controls()
+
+        def worker():
+            try:
+                value = job()
+            except Exception as error:
+                self.results.put((False, str(error)))
+            else:
+                self.results.put((True, value))
+
+        Thread(target=worker, daemon=True).start()
+
+    def poll(self):
+        try:
+            success, value = self.results.get_nowait()
+        except Empty:
+            pass
+        else:
+            done, self.done = self.done, None
+            self.stop = None
+            self.update_controls()
+            if success:
+                done(value)
+            else:
+                self.status.set(self.t("处理失败 · ", "Could not finish · ") + value)
+            self.update_controls()
+        self.root.after(30, self.poll)
+
+    def text(self):
+        return self.editor.get("1.0", "end-1c")
+
+    def set_text(self, value):
+        self.editor.delete("1.0", "end")
+        self.editor.insert("1.0", value)
+
+    def draft(self, raw):
+        self.original = raw
+        self.set_text(raw)
+        self.editor.edit_reset()
+        self.status.set(self.t("已显示原稿", "Raw draft ready") if raw
+                        else self.t("这段录音中没有可识别的语音", "No speech detected"))
+
+    def choose_file(self):
+        value = filedialog.askopenfilename(parent=self.root, filetypes=[("PCM WAV", "*.wav")])
+        if value:
+            self.open_file(Path(value))
+
+    def open_file(self, path):
+        self.submit(self.t("正在识别文件", "Transcribing the file"),
+                    lambda: decode(self.engine, recording(path)), self.draft)
+
+    def toggle_recording(self):
+        if self.stop is not None:
+            self.stop.set()
+            self.status.set(self.t("正在识别", "Transcribing"))
+            self.update_controls()
+            return
+
+        stop = self.stop = Event()
+
+        def recognize_capture():
+            pcm, rate = capture(stop)
+            return decode(self.engine, pcm, rate)
+
+        self.submit(self.t("正在录音 · 最长三分钟", "Recording · Up to 3 minutes"), recognize_capture, self.draft)
+
+    def format(self):
+        value = self.text()
+        if not value.strip():
+            return
+
+        def show_formatted(formatted):
+            self.set_text(formatted)
+            self.status.set(self.t("已整理 · 可换回原稿", "Formatted · Restore draft to undo"))
+
+        self.submit(self.t("正在整理", "Formatting"), lambda: format_transcript(value), show_formatted)
+
+    def restore(self):
+        self.set_text(self.original)
+        self.status.set(self.t("已换回原稿", "Raw draft restored"))
+
+    def copy(self):
+        value = self.text()
+        if value:
+            self.root.clipboard_clear()
+            self.root.clipboard_append(value)
+            self.status.set(self.t("已复制", "Copied"))
+
+    def close(self):
+        if self.stop is not None:
+            self.stop.set()
+        self.root.destroy()
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--model-dir", type=Path, required=True)
+    parser.add_argument("--model", choices=MODELS, default="sensevoice")
+    parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto")
+    default_locale = (getlocale()[0] or "").lower()
+    parser.add_argument("--ui-language", choices=("zh", "en"),
+                        default="zh" if default_locale.startswith(("zh", "chinese")) else "en")
+    parser.add_argument("--wav", type=Path, help="Open a 16 kHz mono PCM WAV at startup")
+    args = parser.parse_args()
+    root = tk.Tk()
+    DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh", args.wav)
+    root.mainloop()
+
+
+if __name__ == "__main__":
+    main()

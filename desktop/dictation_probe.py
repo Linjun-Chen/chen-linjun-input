@@ -45,15 +45,15 @@ def recognizer(directory, model, language):
     )
 
 
-def decode(engine, pcm):
+def decode(engine, pcm, rate=RATE):
     samples = array("h")
     samples.frombytes(pcm)
     if sys.byteorder != "little":
         samples.byteswap()
-    if not any(abs(sample) > 1 for sample in samples):
+    if len(samples) < rate // 10 or not any(abs(sample) > 1 for sample in samples):
         return ""
     stream = engine.create_stream()
-    stream.accept_waveform(RATE, [sample / 32768.0 for sample in samples])
+    stream.accept_waveform(rate, [sample / 32768.0 for sample in samples])
     engine.decode_stream(stream)
     return re.sub(r"<\|[^|]*\|>", "", stream.result.text).strip()
 
