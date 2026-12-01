@@ -33,6 +33,18 @@ local function publish_correction(raw, correct, fallback)
     if fallback ~= raw then yield(Candidate("suishen_literal", 0, #raw, raw, "")) end
 end
 
+local function publish_single_letter(input, raw)
+    local first = true
+    for candidate in input:iter() do
+        if first and candidate.text ~= raw then
+            yield(Candidate("suishen_literal", 0, 1, raw, ""))
+        end
+        if first or candidate.text ~= raw then yield(candidate) end
+        first = false
+    end
+    if first then yield(Candidate("suishen_literal", 0, 1, raw, "")) end
+end
+
 local function publish_completions(raw, rows, priorities, preferred, keep_literal)
     local emitted = {}
     local exact = case_collisions[raw:lower()] and raw:lower() or raw
@@ -67,9 +79,16 @@ function M.func(input, env)
     local ctx = env.engine.context
     local raw = ctx.input
     local segment = ctx.composition:back()
+    local standalone = segment and segment.start == 0 and segment._end == #raw
+        and ctx.caret_pos == #raw and not ctx:get_option("ascii_mode")
+    if standalone and raw:match("^[A-Za-z]$") then
+        -- Keep the typed case for initials and variables. Prefix candidates stay selectable.
+        publish_single_letter(input, raw)
+        return
+    end
+
     local correct, prefixes, preferred, keep_literal
-    if segment and segment.start == 0 and segment._end == #raw and ctx.caret_pos == #raw
-        and (raw:match("^[A-Za-z][a-z]+$") or raw == "WERE") and not ctx:get_option("ascii_mode") then
+    if standalone and (raw:match("^[A-Za-z][a-z]+$") or raw == "WERE") then
         local lower = raw:lower()
         local spelling = env.spelling[lower]
         local correction_enabled = not ctx:get_option("_suishen_disable_english_correction")
