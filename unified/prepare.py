@@ -1419,6 +1419,37 @@ def apply_candidate_pages(source, output):
 
 
 def apply_floating_keyboard(source, output):
+    patch(source, output, KOTLIN + "ime/core/TouchEventReceiverWindow.kt", [
+        ("    private var isWindowShowing = false",
+         '''    private var followContentBounds = false
+
+    init {
+        // Rime can replay a composition before the input view has a window.
+        contentView.addOnLayoutChangeListener { _, _, _, _, _, _, _, _, _ ->
+            if (followContentBounds) show()
+        }
+        contentView.addOnAttachStateChangeListener(object : View.OnAttachStateChangeListener {
+            override fun onViewAttachedToWindow(view: View) {
+                view.post { if (followContentBounds) show() }
+            }
+
+            override fun onViewDetachedFromWindow(view: View) = dismiss()
+        })
+    }'''),
+        ("        isWindowShowing = true\n        if (window.isShowing) {",
+         "        if (!contentView.isAttachedToWindow || contentView.windowToken == null) return\n"
+         "        if (window.isShowing) {"),
+        ("    fun show() {\n        val (x, y)",
+         "    fun show() {\n        followContentBounds = true\n"
+         "        if (contentView.width == 0 || contentView.height == 0) return\n"
+         "        val (x, y)"),
+        ('''        if (isWindowShowing) {
+            isWindowShowing = false
+            window.dismiss()
+        }''',
+         '''        followContentBounds = false
+        if (window.isShowing) window.dismiss()'''),
+    ])
     patch(source, output, KOTLIN + "ime/core/InputView.kt", [
         ("    val keyboardView: View", '''    fun setDictationActions(actions: View?) = inputBar.setDictationActions(actions)
 

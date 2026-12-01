@@ -8,6 +8,8 @@
 
 新增词和旧词同前缀时，保留已经可用的补全。例如，输入 `huangguanj` 仍能选「黄冠菊」，输入 `huangguanjianduwa` 能查到新词「皇冠箭毒蛙」。
 
+修复键盘刚唤起时偶发退出。输入法收到上次未完成的拼音时，候选触控浮窗会等键盘窗口就绪后显示。可以先输入拼音，再切走并重新打开编辑框来复测。
+
 ## 试打
 
 打开测试版的「试打」，选择雾凇全拼，键入下表中的简拼并点选地名。横栏显示的候选数量随屏宽和文字长度变化。横栏放不下时，点「更多」查看候选。
@@ -37,6 +39,8 @@ Full Pinyin adds 1,574 abbreviations for subdistricts, towns and townships. Each
 Both Full Pinyin and Xiaohe get 506 more full-code terms. This brings the controlled extension to 12,751 terms. The additions cover 487 plant, animal and crop names, 18 transit and public facility names, and one rehabilitation assessment.
 
 Existing completions remain available when a new, longer code shares their prefix. For example, `huangguanj` still brings up `黄冠菊`, and the full code `huangguanjianduwa` brings up the new term `皇冠箭毒蛙`.
+
+The keyboard waits for its Android window before showing the touch overlay for unfinished input. To check the startup fix, enter Pinyin, leave the editor, and reopen it before choosing a candidate.
 
 Open **Practice**, select **Full Pinyin**, then type the keys shown in the table. Tap the target, or open **More** when it does not fit in the strip. Compare builds with the same grammar model and settings and with empty learning data at the start of each case. Record the first choice, top-seven coverage, and text committed on tap.
 
