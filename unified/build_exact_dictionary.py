@@ -1,11 +1,13 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Generate full-spelling lookup tables from verified Wanxiang source snapshots."""
+"""Generate full-spelling lookup tables from verified public snapshots."""
 
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
+from csv import DictReader
 from hashlib import sha256
 from io import TextIOWrapper
+from itertools import zip_longest
 import json
 from pathlib import Path
 import re
@@ -186,8 +188,18 @@ BETA51_TOPICS = {
 
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
-    "beta51": BETA51_TOPICS,
+    "beta51": BETA51_TOPICS, "beta52": {},
 }
+TOWNSHIP_SOURCE = {
+    "source": (
+        "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/"
+        "c49d495b40ac73eb1a66f6eeae5f8fd10696f035/dist/streets.csv"
+    ),
+    "sha256": "831dc1c483079cee166717118e57f4b69ef6212c699dbd4bff868b59513ac14b",
+    "license": "WTFPL-2.0",
+    "as_of": "2023-06-30",
+}
+TOWNSHIP_NAME = re.compile(r"[\u4e00-\u9fff]{2,6}(?:街道|镇|乡)")
 # Revisit this previously screened homophone before selecting from the broader place-name list.
 BATCH_PRIORITY = {"beta47": {"钟山公园"}}
 
@@ -274,25 +286,58 @@ def editorial_rows(path, stock, readings):
     return entries
 
 
+def township_rows(path, stock, readings):
+    verify(path, TOWNSHIP_SOURCE["sha256"])
+    provinces = defaultdict(list)
+    seen = set()
+    with path.open(encoding="utf-8-sig", newline="") as stream:
+        reader = DictReader(stream)
+        if reader.fieldnames != ["code", "name", "areaCode", "provinceCode", "cityCode"]:
+            raise ValueError("Unexpected township snapshot columns")
+        for row in reader:
+            name = row["name"]
+            key = word_key(name)
+            if key in seen:
+                continue
+            seen.add(key)
+            if (key not in stock and TOWNSHIP_NAME.fullmatch(name)
+                    and all(len(readings.get(char, ())) == 1 for char in name)):
+                reading = " ".join(next(iter(readings[char])) for char in name)
+                provinces[row["provinceCode"]].append((name, reading))
+
+    # Interleave provinces before resolving same-code names.
+    ordered = (entry for group in zip_longest(*(provinces[key] for key in sorted(provinces)))
+               for entry in group if entry is not None)
+    return {entry: -index for index, entry in enumerate(ordered)}
+
+
 def generate(args):
     initial = {"full": {}, "flypy": {}}
     prior_manifest = {}
     prior_manifest_sha256 = None
     if args.batch and not args.extend_existing:
         raise ValueError("--batch requires --extend-existing")
+    if (args.batch == "beta52") != bool(args.townships):
+        raise ValueError("--townships is required for beta52 and reserved for that batch")
+    if args.batch != "beta52" and not (args.reviewed and args.wanxiang_base):
+        raise ValueError("--reviewed and --wanxiang-base are required for this batch")
+    if bool(args.reviewed) != bool(args.wanxiang_base):
+        raise ValueError("--reviewed and --wanxiang-base must be supplied together")
     with ZipFile(args.prior_apk) as archive:
         stock, readings = stock_dictionary(archive)
         double = xiaohe_algebra(archive.read(RIME + "double_pinyin_flypy.schema.yaml").decode("utf-8"))
         if args.extend_existing:
             initial, prior_manifest, prior_manifest_sha256 = existing_catalog(archive)
 
-    paths = {"jichu": args.wanxiang_base}
-    specs = {"jichu": (BASE_REVISION, BASE_SHA256)}
-    reviewed = {
-        word for line in args.reviewed.read_text(encoding="utf-8").splitlines()
-        if not line.startswith("#") for word in line.split()
-    }
-    rules = {"jichu": ("reviewed", len(reviewed), reviewed.__contains__)}
+    paths, specs, rules = {}, {}, {}
+    if args.reviewed:
+        reviewed = {
+            word for line in args.reviewed.read_text(encoding="utf-8").splitlines()
+            if not line.startswith("#") for word in line.split()
+        }
+        paths["jichu"] = args.wanxiang_base
+        specs["jichu"] = BASE_REVISION, BASE_SHA256
+        rules["jichu"] = "reviewed", len(reviewed), reviewed.__contains__
     exclusions = {}
     if args.exclusions:
         exclusions = json.loads(args.exclusions.read_text(encoding="utf-8"))
@@ -300,6 +345,8 @@ def generate(args):
             raise ValueError("Exclusions must map words to reasons")
     topics = EXTENSION_TOPICS if args.extend_existing else TOPICS
     topics = EXACT_BATCH_TOPICS.get(args.batch, topics)
+    if topics and args.topics is None:
+        raise ValueError("--topics is required for this batch")
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
@@ -314,6 +361,11 @@ def generate(args):
         for word, reading in manual:
             unique[word].add(reading)
         by_category = {"editorial_phrases": (len(manual), manual), **by_category}
+    if args.townships:
+        places = township_rows(args.townships, stock, readings)
+        for word, reading in places:
+            unique[word].add(reading)
+        by_category["townships_and_subdistricts"] = len(places), places
     counts = Counter()
     picked = {}
     occupied = {scheme: set(rows.values()) for scheme, rows in initial.items()}
@@ -353,6 +405,8 @@ def generate(args):
             "sha256": checksum,
             "license": "CC BY 4.0",
         }
+    if args.townships:
+        source["townships"] = TOWNSHIP_SOURCE
     tables = {}
     for scheme in occupied:
         filename = f"{NAME}_{scheme}.txt"
@@ -361,6 +415,8 @@ def generate(args):
             "# coding: utf-8",
             "# Wanxiang Pinyin contributors. Adapted under CC BY 4.0.",
         ]
+        if "townships" in source:
+            header.append("# Township names from modood and contributors, WTFPL-2.0.")
         entries = [(code, word) for word, code in initial[scheme].items()]
         entries.extend((codes[scheme], word) for word, _, _, codes in picked.values())
         table = sorted(entries)
@@ -372,12 +428,15 @@ def generate(args):
     manifest = {
         "source": source,
         "baseline_apk_sha256": digest(args.prior_apk),
-        "reviewed_words_sha256": digest(args.reviewed),
+    }
+    if args.reviewed:
+        manifest["reviewed_words_sha256"] = digest(args.reviewed)
+    manifest.update({
         "counts": Counter(prior_manifest.get("counts", {})) + counts,
         "net_new_forms": len(initial["full"]) + len(picked),
         "tables": tables,
         "exclusions": exclusions,
-    }
+    })
     if args.editorial:
         manifest["editorial_words_sha256"] = digest(args.editorial)
     if prior_manifest_sha256:
@@ -393,10 +452,11 @@ def generate(args):
 def main():
     parser = ArgumentParser(description=__doc__)
     parser.add_argument("--prior-apk", type=Path, required=True)
-    parser.add_argument("--wanxiang-base", type=Path, required=True)
-    parser.add_argument("--topics", type=Path, required=True)
-    parser.add_argument("--reviewed", type=Path, required=True)
+    parser.add_argument("--wanxiang-base", type=Path)
+    parser.add_argument("--topics", type=Path)
+    parser.add_argument("--reviewed", type=Path)
     parser.add_argument("--editorial", type=Path, help="Reviewed word and Pinyin pairs checked against Rime Ice readings")
+    parser.add_argument("--townships", type=Path, help="Pinned streets.csv snapshot for the beta52 expansion")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--exclusions", type=Path)
     parser.add_argument("--inventory", type=Path)

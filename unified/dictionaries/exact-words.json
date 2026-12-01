@@ -24,10 +24,15 @@
       "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/huaxue.dict.yaml",
       "sha256": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
       "license": "CC BY 4.0"
+    },
+    "townships": {
+      "source": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/c49d495b40ac73eb1a66f6eeae5f8fd10696f035/dist/streets.csv",
+      "sha256": "831dc1c483079cee166717118e57f4b69ef6212c699dbd4bff868b59513ac14b",
+      "license": "WTFPL-2.0",
+      "as_of": "2023-06-30"
     }
   },
-  "baseline_apk_sha256": "06ede25ae19e34d1ce587376ccc68265f562d9176571a7bcb96b62d710d65643",
-  "reviewed_words_sha256": "9354388007e61914242cfc469ad71373092d579967595ea26aaa411034c69e31",
+  "baseline_apk_sha256": "9d0e3523660dc24d77acfe67fbe937c8a2d06efb07dcb50721baa79c95ea6dfa",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -53,34 +58,27 @@
     "transport_and_local_landmarks": 53,
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
-    "polymer_and_imaging_materials": 28
+    "polymer_and_imaging_materials": 28,
+    "townships_and_subdistricts": 4993
   },
-  "net_new_forms": 5891,
+  "net_new_forms": 10884,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "b4f39c002c865c2275bd83eb7f734d7a76146904c007c01b5f5f6869b9756a1d"
+      "sha256": "32e10f27fb7e2b0dafa5d142a7abce8d832659dc0046940d41b7a167e415541f"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "14875d97e3c1621b02cb5efdf65a382bb15120f75e907d7e496ce0df3bb9750e"
+      "sha256": "56fdc88e5f3090144e335b57ad18d4c6e147d3679da0a8d0f18417918be1882f"
     }
   },
-  "exclusions": {
-    "师司令部旧址": "作为地点名称缺少番号或地名，暂缓收录。"
-  },
-  "editorial_words_sha256": "22be80c89d56280d7fac90d4027fcf7aa765b6dbebe9b3450f7369fddf673ced",
+  "exclusions": {},
   "extension": {
-    "prior_manifest_sha256": "17db54809dc279fb897a391535645ac3bba0b71edf12972f132420503ce0f2ad",
+    "prior_manifest_sha256": "2070b4d630741ca48645e240c484afe65f393d0f048fd2ddbc843498adbcc424",
     "counts": {
-      "editorial_phrases": 152,
-      "reviewed": 1,
-      "transport_and_local_landmarks": 53,
-      "additional_local_species": 240,
-      "imaging_and_clinical_terms": 5,
-      "polymer_and_imaging_materials": 28
+      "townships_and_subdistricts": 4993
     },
-    "net_new_forms": 479,
-    "batch": "beta51"
+    "net_new_forms": 4993,
+    "batch": "beta52"
   }
 }
