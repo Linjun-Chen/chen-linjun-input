@@ -6,7 +6,7 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-beta.55 隔离测试版补充了与完整拼写一致的整句候选。本轮验收配有 60 句新试打题，每题列出按键和目标。 [更新和试打](unified/BETA-55.md)
+beta.56 隔离测试版新增 22 个输入法和软件术语，并补充全拼整句候选。可以用全拼或小鹤双拼试打新词和新句。 [更新和试打](unified/BETA-56.md)
 
 含数字的中英混输可连续输入，例如「核对 SHA256 校验值」。 [按键示例](unified/BETA-48.md)
 
