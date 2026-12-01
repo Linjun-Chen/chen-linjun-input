@@ -6,7 +6,7 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 **[Download the beta.27 Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [All downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-The beta.52 test build adds complete Full Pinyin and Xiaohe codes for 4,993 subdistricts, towns, and townships. [Update and typing examples](unified/BETA-52.md#english)
+The beta.52 test build adds complete Full Pinyin and Xiaohe codes for 4,992 subdistricts, towns, and townships. [Update and typing examples](unified/BETA-52.md#english)
 
 Digits can stay inside a mixed input such as 核对 SHA256 校验值. [Keystroke examples](unified/BETA-48.md#english)
 

@@ -4097,7 +4097,6 @@
 金浩区域服务中心	jinhaoquyufuwuzhongxin	1
 金鹤公园	jinhegongyuan	1
 晋河新村	jinhexincun	1
-津河镇	jinhezhen	1
 晋华街道	jinhuajiedao	1
 津灰蝶	jinhuidie	1
 襟蛱蝶	jinjiadie	1

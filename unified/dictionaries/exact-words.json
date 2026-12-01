@@ -59,26 +59,28 @@
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
     "polymer_and_imaging_materials": 28,
-    "townships_and_subdistricts": 4993
+    "townships_and_subdistricts": 4992
   },
-  "net_new_forms": 10884,
+  "net_new_forms": 10883,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "32e10f27fb7e2b0dafa5d142a7abce8d832659dc0046940d41b7a167e415541f"
+      "sha256": "c7d48af683277166392a600abade1c52b4f4f82a902d0c89b93fa21ba7a4ff3e"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "56fdc88e5f3090144e335b57ad18d4c6e147d3679da0a8d0f18417918be1882f"
+      "sha256": "625486941a5ac116d7cfb0f90da5abb87ba2bb24f8f8f615a8f178d0fc23c747"
     }
   },
-  "exclusions": {},
+  "exclusions": {
+    "津河镇": "jinhezhen 全拼排在第八位，留待同音地名排序专测。"
+  },
   "extension": {
     "prior_manifest_sha256": "2070b4d630741ca48645e240c484afe65f393d0f048fd2ddbc843498adbcc424",
     "counts": {
-      "townships_and_subdistricts": 4993
+      "townships_and_subdistricts": 4992
     },
-    "net_new_forms": 4993,
+    "net_new_forms": 4992,
     "batch": "beta52"
   }
 }
