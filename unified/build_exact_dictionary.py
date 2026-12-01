@@ -15,7 +15,7 @@ from zipfile import ZipFile
 
 from build_dictionary import WANXIANG, WANXIANG_TABLES, dictionary_rows, reading_validator, wanxiang_rows
 from expand_dictionary import word_key, xiaohe_algebra
-from prepare import digest, save, verify
+from prepare import digest, exact_prefix_completions, save, verify
 
 
 BASE_REVISION = "92b32292f36285a8ddf98efcfb8b371fddc0b225"
@@ -363,6 +363,7 @@ def township_rows(path, stock, readings):
 
 def generate(args):
     initial = {"full": {}, "flypy": {}}
+    published_prefixes = {scheme: {} for scheme in initial}
     prior_manifest = {}
     prior_manifest_sha256 = None
     if args.batch and not args.extend_existing:
@@ -378,6 +379,17 @@ def generate(args):
         double = xiaohe_algebra(archive.read(RIME + "double_pinyin_flypy.schema.yaml").decode("utf-8"))
         if args.extend_existing:
             initial, prior_manifest, prior_manifest_sha256 = existing_catalog(archive)
+            for scheme, complete_codes in initial.items():
+                path = RIME + f"suishen_exact_prefix_{scheme}.txt"
+                if path in archive.namelist():
+                    rows = [line.split("\t") for line in archive.read(path).decode("utf-8").splitlines()
+                            if line and not line.startswith("#")]
+                    aliases = {prefix: word for word, prefix, _ in rows}
+                    expected = exact_prefix_completions(complete_codes)
+                    expected.update(prior_manifest.get("preserved_prefixes", {}).get(scheme, {}))
+                    if len(aliases) != len(rows) or aliases != expected or any(row[-1] != "1" for row in rows):
+                        raise ValueError(f"Existing prefix table failed verification: {path}")
+                    published_prefixes[scheme] = aliases
 
     paths, specs, rules = {}, {}, {}
     if args.reviewed:
@@ -418,7 +430,7 @@ def generate(args):
         by_category["townships_and_subdistricts"] = len(places), places
     counts = Counter()
     picked = {}
-    occupied = {scheme: set(rows.values()) for scheme, rows in initial.items()}
+    occupied = {scheme: set(rows.values()) | published_prefixes[scheme].keys() for scheme, rows in initial.items()}
     priority = BATCH_PRIORITY.get(args.batch, ())
     for category, (cap, candidates) in by_category.items():
         in_order = sorted(candidates, key=lambda row: (row[0] not in priority, -candidates[row], *row))
@@ -458,6 +470,7 @@ def generate(args):
     if args.townships:
         source["townships"] = TOWNSHIP_SOURCE
     tables = {}
+    preserved = {}
     for scheme in occupied:
         filename = f"{NAME}_{scheme}.txt"
         header = [
@@ -473,6 +486,11 @@ def generate(args):
         rows = [f"{word}\t{code}\t1" for code, word in table]
         save(args.output / filename, "\n".join(header + rows) + "\n")
         tables[scheme] = {"file": filename, "sha256": digest(args.output / filename)}
+        current_aliases = exact_prefix_completions({word: code for code, word in table})
+        exceptions = {prefix: word for prefix, word in sorted(published_prefixes[scheme].items())
+                      if prefix not in current_aliases}
+        if exceptions:
+            preserved[scheme] = exceptions
     inventory = [{"word": word, "reading": reading, "category": category}
                  for word, reading, category, _ in sorted(picked.values())]
     manifest = {
@@ -489,6 +507,8 @@ def generate(args):
     })
     if args.editorial:
         manifest["editorial_words_sha256"] = digest(args.editorial)
+    if preserved:
+        manifest["preserved_prefixes"] = preserved
     if prior_manifest_sha256:
         manifest["extension"] = {
             "prior_manifest_sha256": prior_manifest_sha256, "counts": counts, "net_new_forms": len(picked),

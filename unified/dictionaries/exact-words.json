@@ -85,6 +85,14 @@
     }
   },
   "exclusions": {},
+  "preserved_prefixes": {
+    "full": {
+      "gouchi": "钩翅蛾",
+      "huangguanj": "黄冠菊",
+      "jindai": "金带蛾",
+      "zhanye": "展夜蛾"
+    }
+  },
   "extension": {
     "prior_manifest_sha256": "440025176e47228545dc7aaa8af4dc66be43e18796fdb2eaaac78dab169663d8",
     "counts": {

@@ -37,6 +37,20 @@ class ExactPrefixTest(unittest.TestCase):
                 "壬\teabcdef\t1",
             ])
 
+    def test_keeps_an_existing_prefix_when_a_longer_word_shares_it(self):
+        with TemporaryDirectory() as directory:
+            source = Path(directory) / "exact.txt"
+            target = Path(directory) / "prefixes.txt"
+            source.write_text("黄冠菊\thuangguanju\t1\n皇冠箭毒蛙\thuangguanjianduwa\t1\n", encoding="utf-8")
+            write_exact_prefix_table(source, target, {"huangguanj": "黄冠菊"})
+            self.assertIn("黄冠菊\thuangguanj\t1", target.read_text(encoding="utf-8"))
+            self.assertIn("皇冠箭毒蛙\thuangguanjianduw\t1", target.read_text(encoding="utf-8"))
+
+            with source.open("a", encoding="utf-8") as stream:
+                stream.write("甲\thuangguanj\t1\n")
+            with self.assertRaisesRegex(ValueError, "Invalid preserved exact prefix"):
+                write_exact_prefix_table(source, target, {"huangguanj": "黄冠菊"})
+
 
 if __name__ == "__main__":
     unittest.main()

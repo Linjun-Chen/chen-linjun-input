@@ -1771,19 +1771,10 @@ def expansion_mixed_patch(scheme):
 '''
 
 
-def write_exact_prefix_table(source, output):
-    """Allow one missing key only when the complete code is unique in the catalog."""
-    headers = []
-    entries = []
-    for line in source.read_text(encoding="utf-8").splitlines():
-        if line.startswith("#"):
-            headers.append(line)
-        elif line:
-            word, code, _ = line.split("\t")
-            entries.append((code, word))
-    entries.sort()
-
-    aliases = []
+def exact_prefix_completions(words):
+    """Find one-key completions with a single matching complete code in the catalog."""
+    entries = sorted((code, word) for word, code in words.items())
+    aliases = {}
     for index, (code, word) in enumerate(entries):
         prefix = code[:-1]
         if len(prefix) < 6:
@@ -1792,8 +1783,31 @@ def write_exact_prefix_table(source, output):
             continue
         if index + 1 < len(entries) and entries[index + 1][0].startswith(prefix):
             continue
-        aliases.append(f"{word}\t{prefix}\t1")
-    save(output, "\n".join(headers + ["# Unique one-key completions."] + aliases) + "\n")
+        aliases[prefix] = word
+    return aliases
+
+
+def write_exact_prefix_table(source, output, preserved=None):
+    headers = []
+    words = {}
+    for line in source.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            headers.append(line)
+        elif line:
+            word, code, _ = line.split("\t")
+            words[word] = code
+    aliases = exact_prefix_completions(words)
+    headers.append("# Unique one-key completions.")
+    if preserved:
+        headers.append("# Previously available completions are retained.")
+        complete_codes = set(words.values())
+        for prefix, word in preserved.items():
+            if (len(prefix) < 6 or words.get(word, "")[:-1] != prefix or prefix in complete_codes
+                    or (prefix in aliases and aliases[prefix] != word)):
+                raise ValueError(f"Invalid preserved exact prefix: {prefix} {word}")
+        aliases.update(preserved)
+    rows = [f"{word}\t{prefix}\t1" for prefix, word in sorted(aliases.items())]
+    save(output, "\n".join(headers + rows) + "\n")
 
 
 def install_exact_dictionary(assets):
@@ -1806,7 +1820,8 @@ def install_exact_dictionary(assets):
             raise ValueError(f"Invalid exact lookup dictionary: {spec['file']}")
         verify(source / filename, spec["sha256"])
         shutil.copyfile(source / filename, assets / "rime" / filename)
-        write_exact_prefix_table(source / filename, assets / "rime" / f"suishen_exact_prefix_{scheme}.txt")
+        preserved = manifest.get("preserved_prefixes", {}).get(scheme)
+        write_exact_prefix_table(source / filename, assets / "rime" / f"suishen_exact_prefix_{scheme}.txt", preserved)
     shutil.copyfile(source / "exact-words.json", assets / "licenses/suishen-dictionary/exact-words.json")
     initials = source / "township-initials.json"
     spec = json.loads(initials.read_text(encoding="utf-8"))
