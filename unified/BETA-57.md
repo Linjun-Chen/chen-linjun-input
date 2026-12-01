@@ -4,7 +4,7 @@
 
 ## 中文
 
-在隔离测试手机打开 `suishen-input-test-beta57-arm64.apk`，按系统提示更新。首次使用时，打开随身输入，点「启用随身输入」，再从系统键盘列表选中它。覆盖更新沿用已有的离线增强包。文件校验值见本页末尾。
+本页记录 beta.57 的词库和方案改动。真机测试发现偶发启动崩溃。请使用含修复的新版测试包。 [更新到 beta.58](BETA-58.md)
 
 在「键盘 → 输入方案」选择雾凇全拼或小鹤双拼。键盘确认新方案后，弹窗会自动关闭。切换失败时可在原弹窗查看原因并重试。
 
@@ -33,7 +33,7 @@ python unified/build_exact_dictionary.py --extend-existing --prior-apk PATH_TO_B
 
 ## English
 
-Open `suishen-input-test-beta57-arm64.apk` on the isolated test phone and follow Android’s update prompt. On a first install, open Suishen Input, tap **Enable Suishen Input**, then select it in Android’s keyboard list. An in-place update keeps the installed offline packs. The file checksum is at the end of this page.
+This page records the dictionary and scheme changes in beta.57. Phone trials found an intermittent startup crash. Install the updated test APK with the fix. [Update to beta.58](BETA-58.md#english)
 
 Under **Keyboard → Input schemes**, pick Rime Ice Full Pinyin or Xiaohe Double Pinyin. The picker closes after the keyboard confirms the new scheme. If switching fails, the picker gives a reason and remains available for a retry.
 

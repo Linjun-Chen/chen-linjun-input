@@ -1,0 +1,1133 @@
+{
+  "baseline_sha256": "e60fe2f11cf771b05b9885f42fb17d921ea677a9869842fbaedfa137db87f263",
+  "new_count": 13,
+  "groups": {
+    "names": [
+      {
+        "id": "next-catalog-0183-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "linju",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0183-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lbju",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0185-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "huanjie",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0185-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "hrjp",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0186-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "guanlu",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0186-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "grlu",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0188-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "bingyuan",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0188-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "bkyr",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0189-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "dourong",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0189-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "dzrs",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0190-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "yuji",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0190-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "yuji",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0192-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "zhushan",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0192-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "vuuj",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0199-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "qixia",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0199-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "qixx",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0200-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "fanzhi",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0200-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "fjvi",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0204-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "gaonu",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0204-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "gcnu",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0210-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "houlan",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0210-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "hzlj",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0215-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "lvben",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0215-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lvbf",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0218-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "duangui",
+        "target": "段珪"
+      },
+      {
+        "id": "next-catalog-0218-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "drgv",
+        "target": "段珪"
+      }
+    ],
+    "existing_short": [
+      {
+        "id": "next-catalog-0025-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "bushi",
+        "target": "布什"
+      },
+      {
+        "id": "next-catalog-0025-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "buui",
+        "target": "布什"
+      },
+      {
+        "id": "next-catalog-0093-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "liwei",
+        "target": "李伟"
+      },
+      {
+        "id": "next-catalog-0093-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "liww",
+        "target": "李伟"
+      },
+      {
+        "id": "next-catalog-0119-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "lijing",
+        "target": "李静"
+      },
+      {
+        "id": "next-catalog-0119-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lijk",
+        "target": "李静"
+      },
+      {
+        "id": "next-catalog-0158-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "qianshi",
+        "target": "钱时"
+      },
+      {
+        "id": "next-catalog-0158-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "qmui",
+        "target": "钱时"
+      },
+      {
+        "id": "next-catalog-0168-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "yanzi",
+        "target": "晏子"
+      },
+      {
+        "id": "next-catalog-0168-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "yjzi",
+        "target": "晏子"
+      },
+      {
+        "id": "next-catalog-0170-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "lijian",
+        "target": "李健"
+      },
+      {
+        "id": "next-catalog-0170-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lijm",
+        "target": "李健"
+      },
+      {
+        "id": "next-catalog-0180-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "wuwei",
+        "target": "武威"
+      },
+      {
+        "id": "next-catalog-0180-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "wuww",
+        "target": "武威"
+      },
+      {
+        "id": "next-catalog-0579-full",
+        "family": "technology",
+        "scheme": "full",
+        "keys": "xianshi",
+        "target": "显式"
+      },
+      {
+        "id": "next-catalog-0579-xiaohe",
+        "family": "technology",
+        "scheme": "xiaohe",
+        "keys": "xmui",
+        "target": "显式"
+      },
+      {
+        "id": "next-catalog-0001-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "maozedong",
+        "target": "毛泽东"
+      },
+      {
+        "id": "next-catalog-0001-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "mczeds",
+        "target": "毛泽东"
+      },
+      {
+        "id": "next-catalog-0002-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "hujintao",
+        "target": "胡锦涛"
+      },
+      {
+        "id": "next-catalog-0002-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "hujbtc",
+        "target": "胡锦涛"
+      },
+      {
+        "id": "next-catalog-0003-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "pujing",
+        "target": "普京"
+      },
+      {
+        "id": "next-catalog-0003-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "pujk",
+        "target": "普京"
+      },
+      {
+        "id": "next-catalog-0004-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "wenjiabao",
+        "target": "温家宝"
+      },
+      {
+        "id": "next-catalog-0004-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "wfjxbc",
+        "target": "温家宝"
+      },
+      {
+        "id": "next-catalog-0005-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "zhaobenshan",
+        "target": "赵本山"
+      },
+      {
+        "id": "next-catalog-0005-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "vcbfuj",
+        "target": "赵本山"
+      },
+      {
+        "id": "next-catalog-0006-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "mayingjiu",
+        "target": "马英九"
+      },
+      {
+        "id": "next-catalog-0006-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "maykjq",
+        "target": "马英九"
+      },
+      {
+        "id": "next-catalog-0007-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "sunzi",
+        "target": "孙子"
+      },
+      {
+        "id": "next-catalog-0007-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "syzi",
+        "target": "孙子"
+      },
+      {
+        "id": "next-catalog-0008-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "lujun",
+        "target": "陆军"
+      },
+      {
+        "id": "next-catalog-0008-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lujy",
+        "target": "陆军"
+      },
+      {
+        "id": "next-catalog-0009-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "guojingjing",
+        "target": "郭晶晶"
+      },
+      {
+        "id": "next-catalog-0009-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "gojkjk",
+        "target": "郭晶晶"
+      },
+      {
+        "id": "next-catalog-0010-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "yuehan",
+        "target": "约翰"
+      },
+      {
+        "id": "next-catalog-0010-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "ythj",
+        "target": "约翰"
+      },
+      {
+        "id": "next-catalog-0011-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "zhouenlai",
+        "target": "周恩来"
+      },
+      {
+        "id": "next-catalog-0011-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "vzenld",
+        "target": "周恩来"
+      },
+      {
+        "id": "next-catalog-0012-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "linbiao",
+        "target": "林彪"
+      },
+      {
+        "id": "next-catalog-0012-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lbbn",
+        "target": "林彪"
+      },
+      {
+        "id": "next-catalog-0013-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "tianjian",
+        "target": "田间"
+      },
+      {
+        "id": "next-catalog-0013-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "tmjm",
+        "target": "田间"
+      },
+      {
+        "id": "next-catalog-0014-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "zhuangzedong",
+        "target": "庄则栋"
+      },
+      {
+        "id": "next-catalog-0014-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "vlzeds",
+        "target": "庄则栋"
+      },
+      {
+        "id": "next-catalog-0015-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "gaoang",
+        "target": "高昂"
+      },
+      {
+        "id": "next-catalog-0015-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "gcah",
+        "target": "高昂"
+      },
+      {
+        "id": "next-catalog-0016-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "xilali",
+        "target": "希拉里"
+      },
+      {
+        "id": "next-catalog-0016-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "xilali",
+        "target": "希拉里"
+      },
+      {
+        "id": "next-catalog-0017-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "lipeng",
+        "target": "李鹏"
+      },
+      {
+        "id": "next-catalog-0017-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lipg",
+        "target": "李鹏"
+      },
+      {
+        "id": "next-catalog-0018-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "kelindun",
+        "target": "克林顿"
+      },
+      {
+        "id": "next-catalog-0018-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "kelbdy",
+        "target": "克林顿"
+      },
+      {
+        "id": "next-catalog-0019-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "panjiwen",
+        "target": "潘基文"
+      },
+      {
+        "id": "next-catalog-0019-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "pjjiwf",
+        "target": "潘基文"
+      },
+      {
+        "id": "next-catalog-0020-full",
+        "family": "history",
+        "scheme": "full",
+        "keys": "leifeng",
+        "target": "雷锋"
+      },
+      {
+        "id": "next-catalog-0020-xiaohe",
+        "family": "history",
+        "scheme": "xiaohe",
+        "keys": "lwfg",
+        "target": "雷锋"
+      }
+    ],
+    "short_edges": [
+      {
+        "id": "next-catalog-0183-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "linj",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0183-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "lin",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0183-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "lin'ju",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0183-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "lbj",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0183-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "lb",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0183-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "lb'ju",
+        "target": "临沮"
+      },
+      {
+        "id": "next-catalog-0185-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "huanji",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0185-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "huan",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0185-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "huan'jie",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0185-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "hrj",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0185-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "hr",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0185-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "hr'jp",
+        "target": "桓阶"
+      },
+      {
+        "id": "next-catalog-0186-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "guanl",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0186-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "guan",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0186-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "guan'lu",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0186-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "grl",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0186-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "gr",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0186-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "gr'lu",
+        "target": "管辂"
+      },
+      {
+        "id": "next-catalog-0188-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "bingyua",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0188-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "bing",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0188-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "bing'yuan",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0188-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "bky",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0188-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "bk",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0188-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "bk'yr",
+        "target": "邴原"
+      },
+      {
+        "id": "next-catalog-0189-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "douron",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0189-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "dou",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0189-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "dou'rong",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0189-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "dzr",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0189-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "dz",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0189-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "dz'rs",
+        "target": "窦融"
+      },
+      {
+        "id": "next-catalog-0190-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "yuj",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0190-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "yu",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0190-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "yu'ji",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0190-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "yuj",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0190-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "yu",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0190-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "yu'ji",
+        "target": "虞集"
+      },
+      {
+        "id": "next-catalog-0192-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "zhusha",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0192-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "zhu",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0192-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "zhu'shan",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0192-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "vuu",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0192-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "vu",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0192-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "vu'uj",
+        "target": "朱善"
+      },
+      {
+        "id": "next-catalog-0199-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "qixi",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0199-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "qi",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0199-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "qi'xia",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0199-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "qix",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0199-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "qi",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0199-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "qi'xx",
+        "target": "漆侠"
+      },
+      {
+        "id": "next-catalog-0200-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "fanzh",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0200-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "fan",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0200-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "fan'zhi",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0200-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "fjv",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0200-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "fj",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0200-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "fj'vi",
+        "target": "范质"
+      },
+      {
+        "id": "next-catalog-0204-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "gaon",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0204-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "gao",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0204-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "gao'nu",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0204-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "gcn",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0204-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "gc",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0204-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "gc'nu",
+        "target": "高奴"
+      },
+      {
+        "id": "next-catalog-0210-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "houla",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0210-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "hou",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0210-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "hou'lan",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0210-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "hzl",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0210-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "hz",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0210-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "hz'lj",
+        "target": "侯览"
+      },
+      {
+        "id": "next-catalog-0215-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "lvbe",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0215-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "lv",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0215-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "lv'ben",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0215-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "lvb",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0215-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "lv",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0215-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "lv'bf",
+        "target": "吕本"
+      },
+      {
+        "id": "next-catalog-0218-full-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "full",
+        "keys": "duangu",
+        "target": "段珪"
+      },
+      {
+        "id": "next-catalog-0218-full-first-syllable",
+        "family": "first-syllable",
+        "scheme": "full",
+        "keys": "duan",
+        "target": "段珪"
+      },
+      {
+        "id": "next-catalog-0218-full-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "full",
+        "keys": "duan'gui",
+        "target": "段珪"
+      },
+      {
+        "id": "next-catalog-0218-xiaohe-one-key-shorter",
+        "family": "one-key-shorter",
+        "scheme": "xiaohe",
+        "keys": "drg",
+        "target": "段珪"
+      },
+      {
+        "id": "next-catalog-0218-xiaohe-first-syllable",
+        "family": "first-syllable",
+        "scheme": "xiaohe",
+        "keys": "dr",
+        "target": "段珪"
+      },
+      {
+        "id": "next-catalog-0218-xiaohe-syllable-boundary",
+        "family": "syllable-boundary",
+        "scheme": "xiaohe",
+        "keys": "dr'gv",
+        "target": "段珪"
+      }
+    ]
+  },
+  "cases_sha256": "c8acf0d2d4f775d8da4694ad52170a46b3ac92bec4f11216e587ed3ede89c8aa"
+}

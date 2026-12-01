@@ -6,7 +6,7 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-beta.57 隔离测试版补充两字人名和古地名。打开「键盘 → 输入方案」可切换全拼或小鹤双拼，再用「试打」核对候选。 [更新和试打](unified/BETA-57.md)
+beta.58 隔离测试版修复键盘偶发启动崩溃，并收录新审校的两字人名、古地名。打开「键盘 → 输入方案」切换全拼或小鹤，再用「试打」核对候选。 [更新和自测](unified/BETA-58.md)
 
 含数字的中英混输可连续输入，例如「核对 SHA256 校验值」。 [按键示例](unified/BETA-48.md)
 
