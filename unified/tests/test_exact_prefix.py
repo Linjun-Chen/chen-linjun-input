@@ -12,15 +12,16 @@ class ExactPrefixTest(unittest.TestCase):
     def test_requires_one_missing_key_and_a_unique_catalog_completion(self):
         # Give the writer unsorted input. Cap the cases at ordinary letter-code prefixes.
         rows = (
-            "甲\tabcdefg\t1",
-            "乙\tabczab\t1",
-            "丙\tbabcdef\t1",
-            "丁\tbabcdeg\t1",
-            "戊\tcabcde\t1",
-            "己\tcabcdef\t1",
-            "庚\tdabcdef\t1",
-            "辛\tdabcdefgh\t1",
-            "壬\teabcdefg\t1",
+            "门店码\tabcdefg\t1",
+            "测试词\tabczab\t1",
+            "备用键\tbabcdef\t1",
+            "备用码\tbabcdeg\t1",
+            "完整词\tcabcde\t1",
+            "完整码\tcabcdef\t1",
+            "短编码\tdabcdef\t1",
+            "长编码\tdabcdefgh\t1",
+            "一键装\teabcdefg\t1",
+            "短词\tfabcdefg\t1",
         )
         with TemporaryDirectory() as directory:
             source = Path(directory) / "exact.txt"
@@ -32,9 +33,9 @@ class ExactPrefixTest(unittest.TestCase):
                 "# Rime table",
                 "# Source notice",
                 "# Unique one-key completions.",
-                "甲\tabcdef\t1",
-                "辛\tdabcdefg\t1",
-                "壬\teabcdef\t1",
+                "门店码\tabcdef\t1",
+                "长编码\tdabcdefg\t1",
+                "一键装\teabcdef\t1",
             ])
 
     def test_keeps_an_existing_prefix_when_a_longer_word_shares_it(self):
