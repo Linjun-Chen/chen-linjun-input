@@ -131,8 +131,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10069"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.69"'),
+        ("versionCode = 20261101", "versionCode = 10071"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.71"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -645,7 +645,8 @@ def apply_overlay(source, output):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
     shutil.copytree(HERE / "res-selftest/voice-audio-v1", app / "assets/voice-audio-v1", dirs_exist_ok=True)
     voice = BRIDGE / "voice"
-    for filename in ("VoicePanel.java", "VoiceCapture.java", "VoiceEngine.java", "VoiceRuntime.java", "VoicePhraseHints.java", "SpeechSegments.java"):
+    for filename in ("VoicePanel.java", "VoiceCapture.java", "VoiceEngine.java", "VoiceRuntime.java", "VoicePhraseHints.java", "SpeechSegments.java",
+                     "SpeechCaptureBuffer.java"):
         java = (voice / filename).read_text(encoding="utf-8")
         java = java.replace("package local.rime.voice;", "package com.osfans.trime.unified;")
         if filename == "VoicePanel.java":

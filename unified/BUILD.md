@@ -67,6 +67,8 @@ javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osf
 java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/dictation.tsv unified/res-selftest/voice-v1.tsv
 javac -encoding UTF-8 -d text-tests voice/SpeechSegments.java unified/tests/SpeechSegmentsTest.java
 java -cp text-tests local.rime.voice.SpeechSegmentsTest
+javac -encoding UTF-8 -d text-tests voice/SpeechCaptureBuffer.java unified/tests/SpeechCaptureBufferTest.java
+java -cp text-tests local.rime.voice.SpeechCaptureBufferTest
 ```
 
 ### 诊断回归

@@ -1,0 +1,62 @@
+// SPDX-License-Identifier: MIT
+package local.rime.voice;
+
+import java.util.Arrays;
+
+/** Tracks speech and stores the PCM received during a take. */
+final class SpeechCaptureBuffer {
+    private final float[] audio;
+    private final int endPause;
+    private final int waitForSpeech;
+    private final int minimumSpeech;
+    private final int automaticPadding;
+    private int size;
+    private int speechSamples;
+    private int lastLoud;
+    private double quiet = 0.002;
+
+    SpeechCaptureBuffer(int rate, int maxSeconds, int pauseMillis) {
+        audio = new float[rate * maxSeconds];
+        endPause = rate * pauseMillis / 1000;
+        waitForSpeech = 8 * rate;
+        minimumSpeech = rate / 6;
+        automaticPadding = rate / 3;
+    }
+
+    boolean isEmpty() {
+        return size == 0;
+    }
+
+    int remaining() {
+        return audio.length - size;
+    }
+
+    double append(short[] frame, int length) {
+        double square = 0;
+        for (int index = 0; index < length; index++) {
+            float sample = frame[index] / 32768.0f;
+            audio[size + index] = sample;
+            square += sample * sample;
+        }
+        size += length;
+        double rms = Math.sqrt(square / length);
+        if (rms > Math.max(0.007, quiet * 2.7)) {
+            speechSamples += length;
+            lastLoud = size;
+        } else {
+            quiet = 0.98 * quiet + 0.02 * rms;
+        }
+        return rms;
+    }
+
+    boolean reachedPause() {
+        return endPause > 0 && (speechSamples >= minimumSpeech ? size - lastLoud >= endPause : size >= waitForSpeech);
+    }
+
+    float[] finish(boolean cancelled, boolean userStopped) {
+        if (cancelled || speechSamples < minimumSpeech) return new float[0];
+        // In manual mode the end of the recording also sets the end of the utterance.
+        int end = userStopped || endPause == 0 ? size : Math.min(size, lastLoud + automaticPadding);
+        return Arrays.copyOf(audio, end);
+    }
+}
