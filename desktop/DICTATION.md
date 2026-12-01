@@ -24,7 +24,7 @@ beta.63 用 52 条相同的合成 PCM 验证了 Windows 听写和 Android 共用
 
 电脑和手机各自在本机识别。两端先用现有 Drive 通道来回交换中英文选词快照。语音原稿和录音由发起端处理。同步验收用独立测试目录和测试身份，逐一核对两份快照及双向回读。手机无 Google 账号时走 USB。 [Drive 配置](../unified/README.md#有-google-账号时试用-drive-自动同步) · [Windows USB 同步](WINDOWS.md)
 
-已在隔离目录验证四份快照的读写和校验、重复同步以及拒收过期快照。手机登录 Google Drive 后，再验收真机和电脑的后台双向同步。
+已在隔离目录验证四份快照的读写和校验、重复同步以及拒收过期快照。beta.63 在私人 Drive 演练目录回读两份电脑快照和两份模拟手机快照，四份校验值正确，文件 ID 保留。Windows 收取两份，重复运行时导入零份。手机登录 Google Drive 后，再验收真机和电脑的后台双向同步。
 
 ## English
 
@@ -38,4 +38,4 @@ In beta.63, the terminal probe matched the Android baseline’s raw transcript o
 
 The proposed desktop window preloads the model and offers a configurable shortcut, a raw draft, optional formatting, and confirmed insertion. If focus has moved, keep the draft available for copying. Both devices run inference locally. Drive exchanges Chinese and English learning snapshots. Use a separate QA exchange folder to verify both directions, or use USB on a phone without a Google account. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [Windows USB sync](WINDOWS.en.md)
 
-An isolated local exchange passed checks for all four snapshots, repeated synchronization, and rejection of older snapshots. The next sync check needs a handset signed in to Drive so background updates can be verified in both directions.
+An isolated local exchange passed checks for all four snapshots, repeated synchronization, and rejection of older snapshots. A private Drive trial also read back two Windows snapshots and two simulated phone snapshots. All four checksums and file IDs matched. Windows received both phone fixtures and skipped them on the second run. Background updates in both directions still need a handset signed in to Drive.

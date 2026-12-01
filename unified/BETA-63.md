@@ -11,7 +11,7 @@
 
 净新增 330 个词面，涉及数学、统计、地名和物种。全拼和小鹤的完整编码扩展表各有 14,166 个词面。「室町幕府」增加 `shi ting mu fu`，「阿其所好」按成语读音用 `e qi suo hao`。 [词表来源](dictionaries/exact-words.json) · [「町」的日语地名读音](https://kotobank.jp/zhjaword/%E7%94%BA) · [「阿其所好」读音](https://dict.idioms.moe.edu.tw/idiomView.jsp?ID=1796&la=0&webMd=1)
 
-在 Redmi Note 12 Turbo 上，两个修正读音都能从第一屏点选。「饺子」和平方符号也通过了点选验证。两版都回放了同一批 52 条合成语音。40 条公式的逐字命中从 0 条升到 24 条，另有 12 条只差变量大小写。12 条普通输入的整理结果逐条一致。识别原稿与 beta.62 相同。
+在 Redmi Note 12 Turbo 上，两个修正读音都能从第一屏点选。「饺子」和平方符号也通过了点选验证，数字页实测可直接输入 `2²+3³`。两版都回放了同一批 52 条合成语音。40 条公式的逐字命中从 0 条升到 24 条，另有 12 条只差变量大小写。12 条普通输入的整理结果逐条一致。识别原稿与 beta.62 相同。
 
 新增词的 660 条完整编码都进前七，少打一键时有 510/660 条进前七。独立题集用 2,600 个词面和 160 组近音词检验旧词排序。每题从空学习词频开始。 [新增词键序](tests/keyboard-b63-catalog.json) · [独立题集](tests/keyboard-b63-holdout.tsv) · [成语与读音](tests/keyboard-b63-readings.json) · [合成音频题目](tests/dictation-b63-pcm.tsv)
 
@@ -36,7 +36,7 @@ Formatting uses the variable that speech recognition heard. If it hears `c` for 
 
 This release adds 330 terms in maths, statistics, geography and taxonomy. The Full Pinyin and Xiaohe exact-code tables each contain 14,166 terms, with reviewed readings for 室町幕府 and 阿其所好. Use the command above and the pinned source files to regenerate the tables. [Dictionary manifest](dictionaries/exact-words.json) · [APK checksum](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.63/SHA256SUMS.txt)
 
-Four touchscreen checks passed on the Redmi Note 12 Turbo. In a paired replay of 52 synthetic speech clips, exact formula matches rose from 0 to 24 out of 40. Another 12 differed only in variable case. The raw transcripts and all 12 ordinary formatting controls matched the beta.62 baseline.
+Touchscreen checks passed on the Redmi Note 12 Turbo, including typing `2²+3³` on the number page. In a paired replay of 52 synthetic speech clips, exact formula matches rose from 0 to 24 out of 40. Another 12 differed only in variable case. The raw transcripts and all 12 ordinary formatting controls matched the beta.62 baseline.
 
 All 660 full codes for the new terms reached the top seven. With the last key omitted, 510 of 660 reached the top seven. The independent set adds 2,600 word forms and 160 sets of similar-sounding words. Each case starts without learned words. [New word cases](tests/keyboard-b63-catalog.json) · [Independent vocabulary](tests/keyboard-b63-holdout.tsv) · [Reading cases](tests/keyboard-b63-readings.json) · [Synthetic speech prompts](tests/dictation-b63-pcm.tsv)
 
