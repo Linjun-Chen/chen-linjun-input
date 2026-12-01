@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10053"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.53"'),
+        ("versionCode = 20261101", "versionCode = 10054"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.54"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1808,7 +1808,25 @@ def install_exact_dictionary(assets):
         shutil.copyfile(source / filename, assets / "rime" / filename)
         write_exact_prefix_table(source / filename, assets / "rime" / f"suishen_exact_prefix_{scheme}.txt")
     shutil.copyfile(source / "exact-words.json", assets / "licenses/suishen-dictionary/exact-words.json")
+    initials = source / "township-initials.json"
+    spec = json.loads(initials.read_text(encoding="utf-8"))
+    filename = "suishen_township_initials.txt"
+    if spec["file"] != filename:
+        raise ValueError(f"Invalid township lookup dictionary: {spec['file']}")
+    verify(source / filename, spec["sha256"])
+    shutil.copyfile(source / filename, assets / "rime" / filename)
+    shutil.copyfile(initials, assets / "licenses/suishen-dictionary" / initials.name)
     shutil.copyfile(HERE / "keyboard/suishen_exact_words.lua", assets / "rime/lua/suishen_exact_words.lua")
+
+
+TOWNSHIP_INITIALS_SETTINGS = '''  suishen_township_initials:
+    dictionary: ""
+    user_dict: suishen_township_initials
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    enable_encoder: false
+'''
 
 
 def add_exact_words(profile, scheme):
@@ -1831,6 +1849,8 @@ def add_exact_words(profile, scheme):
     enable_sentence: false
     enable_encoder: false
 '''
+    if scheme == "full":
+        settings += TOWNSHIP_INITIALS_SETTINGS
     save(patch, replace_pinned(existing, patch.name, [
         (anchor, "    - lua_filter@*suishen_exact_words\n" + anchor),
     ]) + settings)

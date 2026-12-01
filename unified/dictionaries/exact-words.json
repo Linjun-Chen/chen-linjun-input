@@ -37,7 +37,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "911d9f14b12c0c8d691fb6f0e015b14bccf5b8341ccb58481d144cafd28613d4",
+  "baseline_apk_sha256": "11b850b43b51dfa0e70c85da680a8753e3f134132ba4443b048571c2ffaf5276",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -68,29 +68,31 @@
     "taxonomy_and_species": 720,
     "chemistry_and_reagents": 500,
     "anatomy_and_medical_terms": 14,
-    "drug_formulations": 128
+    "drug_formulations": 128,
+    "public_services_and_transport": 18,
+    "additional_wildlife_and_crops": 487,
+    "rehabilitation_and_examinations": 1
   },
-  "net_new_forms": 12245,
+  "net_new_forms": 12751,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "de00c71703b2bcf9ceab31179d1763b146aa4afeba2ee7faf96119430e800110"
+      "sha256": "a948b76bd914f9e240b13f9d9f37e18a9365eb9c1e0eeaa54edf31c45a24aa81"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "1be364e3f50e13d490b38b718fe1e0176208a4e67cc7aff3d0286650a76e9f85"
+      "sha256": "80835df3fe06f478c0a39bed3bca98100638b72be74d44bd14d08825e291c47c"
     }
   },
   "exclusions": {},
   "extension": {
-    "prior_manifest_sha256": "eab4739961d4463e5d707116957163cab8a3a197d8bf58407bd472de20131c71",
+    "prior_manifest_sha256": "440025176e47228545dc7aaa8af4dc66be43e18796fdb2eaaac78dab169663d8",
     "counts": {
-      "taxonomy_and_species": 720,
-      "chemistry_and_reagents": 500,
-      "anatomy_and_medical_terms": 14,
-      "drug_formulations": 128
+      "public_services_and_transport": 18,
+      "additional_wildlife_and_crops": 487,
+      "rehabilitation_and_examinations": 1
     },
-    "net_new_forms": 1362,
-    "batch": "beta53"
+    "net_new_forms": 506,
+    "batch": "beta54"
   }
 }

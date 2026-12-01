@@ -210,9 +210,35 @@ BETA53_TOPICS = {
     ),
 }
 
+BETA54_TOPICS = {
+    "diming": (
+        "public_services_and_transport", 600,
+        ("客运中心", "高铁站", "轨道交通站", "公交枢纽", "快速路", "环路", "大道", "宾馆", "招待所",
+         "卫生院", "卫生服务中心", "服务大厅", "服务站", "供销社", "粮站", "敬老院", "福利院",
+         "活动站", "活动中心", "会议中心", "开发区", "园区", "科技园", "创意园", "创业园",
+         "校区", "学院", "少年宫", "展厅", "艺术馆", "艺术中心", "训练馆", "纪念馆",
+         "检票口", "检票站", "电站", "水库", "闸", "渡口", "驿站", "隧道", "桥", "码头"),
+    ),
+    "wuzhong": (
+        "additional_wildlife_and_crops", 560,
+        ("扁桃", "樟", "椿", "椴", "槐", "槭", "桦", "栎", "栗", "梓", "杜梨", "樱桃", "百里香",
+         "香草", "薰衣草", "苋", "葱", "藜", "荠", "蓼", "芥", "山楂", "麦", "稻", "稗",
+         "榛", "豆", "藤", "葛", "冬青", "石楠", "铁线莲", "鸢尾", "鸦", "翠鸟", "鸮",
+         "鹡鸰", "鹊", "鹀", "䴓", "柳莺", "林莺", "鵐", "斑鸠", "貂", "鼬", "蝾螈",
+         "壁虎", "蜥", "蛙", "薮猫", "熊狸", "跳鼠", "沙鼠", "鲂", "鲽", "鳎", "节虾", "长臂虾"),
+    ),
+    "yixue": (
+        "rehabilitation_and_examinations", 160,
+        ("随访", "普查", "评估", "成像", "影像", "功能", "测验", "练习", "矫正", "重建",
+         "康复", "运动", "锻炼", "力量", "骨密度", "筋膜", "步态", "针刺", "电刺激",
+         "机能", "反射", "神经元", "关节囊", "止点", "跟腱", "腱鞘", "肌腱", "骨盐",
+         "角膜", "瓣膜", "虹膜", "照射", "呼吸道", "肠道", "耳蜗", "骨骼肌", "乳头肌"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
-    "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS,
+    "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS, "beta54": BETA54_TOPICS,
 }
 TOWNSHIP_SOURCE = {
     "source": (
@@ -343,7 +369,7 @@ def generate(args):
         raise ValueError("--batch requires --extend-existing")
     if (args.batch == "beta52") != bool(args.townships):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
-    if args.batch not in ("beta52", "beta53") and not (args.reviewed and args.wanxiang_base):
+    if args.batch not in ("beta52", "beta53", "beta54") and not (args.reviewed and args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
@@ -374,7 +400,7 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53") else 4
+        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53", "beta54") else 4
         rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)
     for label, path in paths.items():
         verify(path, specs[label][1])

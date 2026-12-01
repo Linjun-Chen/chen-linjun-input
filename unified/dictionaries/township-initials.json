@@ -1,0 +1,12 @@
+{
+  "source": {
+    "source": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/c49d495b40ac73eb1a66f6eeae5f8fd10696f035/dist/streets.csv",
+    "sha256": "831dc1c483079cee166717118e57f4b69ef6212c699dbd4bff868b59513ac14b",
+    "license": "WTFPL-2.0",
+    "as_of": "2023-06-30"
+  },
+  "baseline_apk_sha256": "11b850b43b51dfa0e70c85da680a8753e3f134132ba4443b048571c2ffaf5276",
+  "file": "suishen_township_initials.txt",
+  "sha256": "fef48ef5035e2cc875c62062835690b3b96bc0330442cefb48c2526a859225e3",
+  "count": 1574
+}

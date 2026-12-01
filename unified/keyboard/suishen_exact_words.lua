@@ -3,27 +3,34 @@ local M = {}
 
 function M.init(env)
     env.catalog = Component.TableTranslator(env.engine, "suishen_exact_catalog", "table_translator")
-    if env.engine.schema.config:get_string("suishen_exact_prefix/user_dict") then
+    local config = env.engine.schema.config
+    if config:get_string("suishen_exact_prefix/user_dict") then
         env.prefixes = Component.TableTranslator(env.engine, "suishen_exact_prefix", "table_translator")
+    end
+    if config:get_string("suishen_township_initials/user_dict") then
+        env.townships = Component.TableTranslator(env.engine, "suishen_township_initials", "table_translator")
     end
 end
 
 function M.fini(env)
     if env.catalog then env.catalog:disconnect() end
     if env.prefixes then env.prefixes:disconnect() end
+    if env.townships then env.townships:disconnect() end
 end
 
 local function lookup(env)
     local ctx = env.engine.context
     local code = ctx.input
+    local initials = env.townships and #code >= 4 and #code <= 8
+        and code:match("^[bpmfdtnlgkhjqxzcsryw]+$") and not ctx:get_option("_suishen_private")
     -- Keep explicit syllable boundaries with the ordinary translator.
-    if #code < 6 or #code > 48 or not code:match("^[a-z]+$") or ctx.caret_pos ~= #code
+    if (#code < 6 and not initials) or #code > 48 or not code:match("^[a-z]+$") or ctx.caret_pos ~= #code
         or ctx:get_option("ascii_mode") or ctx:get_option("traditionalization") then
         return
     end
     local segment = ctx.composition:back()
     if segment and segment.start == 0 and segment._end == #code and segment:has_tag("abc") then
-        return code, segment
+        return code, segment, initials
     end
 end
 
@@ -36,15 +43,20 @@ local function unseen_candidate(translation, length, seen)
 end
 
 function M.func(input, env)
-    local code, segment = lookup(env)
-    local translation, is_prefix
-    if segment then
+    local code, segment, initials = lookup(env)
+    local translation, kind
+    if segment and #code >= 6 then
         translation = env.catalog:query(code, segment)
+        kind = "word"
         -- TableTranslator can return an exhausted stream even when there is no exact match.
         if (not translation or translation.exhausted) and env.prefixes then
             translation = env.prefixes:query(code, segment)
-            is_prefix = true
+            kind = "prefix"
         end
+    end
+    if initials and (not translation or translation.exhausted) then
+        translation = env.townships:query(code, segment)
+        kind = "township"
     end
     if not translation or translation.exhausted then
         for candidate in input:iter() do yield(candidate) end
@@ -67,14 +79,14 @@ function M.func(input, env)
         end
     end
     local exact
-    if not is_prefix or protected < 7 then
+    if kind ~= "prefix" or protected < 7 then
         exact = unseen_candidate(translation, length, seen)
     end
 
-    if exact and not is_prefix and protected == 7 and originals[7]:get_genuine().type == "completion" then
+    if exact and kind == "word" and protected == 7 and originals[7]:get_genuine().type == "completion" then
         -- An exact spelling can use one place ahead of the trailing prediction.
         protected = 6
-    elseif exact and not is_prefix and protected == 3 and originals[1]:get_genuine().type == "sentence"
+    elseif exact and kind == "word" and protected == 3 and originals[1]:get_genuine().type == "sentence"
         and originals[2]:get_genuine().type == "sentence" then
         local third = originals[3]
         if third:get_genuine().type == "sentence" or third._end < length then
