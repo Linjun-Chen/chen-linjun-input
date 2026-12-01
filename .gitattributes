@@ -3,6 +3,7 @@ unified/dictionaries/*.dict.yaml text eol=lf
 unified/dictionaries/*.txt text eol=lf
 unified/dictionaries/editorial_exact_words_b51.tsv text eol=lf
 unified/dictionaries/editorial-beta59.tsv text eol=lf
+unified/dictionaries/editorial-beta60.tsv text eol=lf
 unified/dictionaries/*.json text eol=lf
 
 # Packaged keyboard and test assets retain their checked-in bytes.
@@ -27,3 +28,5 @@ unified/tests/keyboard-b58-*.json text eol=lf
 unified/tests/keyboard-b58-holdout.tsv text eol=lf
 unified/tests/keyboard-b59-*.json text eol=lf
 unified/tests/keyboard-b59-holdout.tsv text eol=lf
+unified/tests/keyboard-b60-*.json text eol=lf
+unified/tests/keyboard-b60-holdout.tsv text eol=lf
