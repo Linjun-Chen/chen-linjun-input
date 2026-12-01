@@ -1506,6 +1506,7 @@
 春溪国家公园	chunxiguojiagongyuan	1
 春熙路街道	chunxilujiedao	1
 唇脂鲤	chunzhili	1
+触屏误触	chupingwuchu	1
 雏田苔草	chutiantaicao	1
 出头岭镇	chutoulingzhen	1
 滁阳街道	chuyangjiedao	1
@@ -1547,6 +1548,7 @@
 刺沫蝉	cimochan	1
 刺囊苔草	cinangtaicao	1
 刺牛肝菌	ciniuganjun	1
+词频回滚	cipinhuigun	1
 词频快照	cipinkuaizhao	1
 刺球菌	ciqiujun	1
 刺蕊锦香草	ciruijinxiangcao	1
@@ -2145,6 +2147,7 @@
 东湖塘镇	donghutangzhen	1
 东简街道	dongjianjiedao	1
 东漖街道	dongjiaojiedao	1
+冻结题集	dongjietiji	1
 东吉街道	dongjijiedao	1
 东京城镇	dongjingchengzhen	1
 东荆街道	dongjingjiedao	1
@@ -2292,6 +2295,7 @@
 斗篷蜥	doupengxi	1
 斗玉珞巴民族乡	douyuluobaminzuxiang	1
 短柄毛锦香草	duanbingmaojinxiangcao	1
+端侧推理	duancetuili	1
 短翅安徽槭	duanchianhuiqi	1
 短翅青皮槭	duanchiqingpiqi	1
 短翅鱼藤	duanchiyuteng	1
@@ -4677,6 +4681,7 @@
 建宁路街道	jianninglujiedao	1
 键盘避让	jianpanbirang	1
 键盘翻页	jianpanfanye	1
+简拼索引	jianpinsuoyin	1
 健睥益肾颗粒	jianpiyishenkeli	1
 建桥街道	jianqiaojiedao	1
 尖山子乡	jianshanzixiang	1
@@ -4714,6 +4719,7 @@
 涧峪岔镇	jianyuchazhen	1
 建章路街道	jianzhanglujiedao	1
 建政街道	jianzhengjiedao	1
+键值缓存	jianzhihuancun	1
 建中街街道	jianzhongjiejiedao	1
 剑舟蛾	jianzhoue	1
 尖字沽乡	jianziguxiang	1
@@ -5264,6 +5270,7 @@
 克尔根卓街道	keergenzhuojiedao	1
 克尔碱镇	keerjianzhen	1
 克尔台乡	keertaixiang	1
+可复现构建	kefuxiangoujian	1
 克感敏冲剂	keganminchongji	1
 克古新唇脂鲤	keguxinchunzhili	1
 克汉二氏溶液	kehanershirongye	1
@@ -6304,6 +6311,7 @@
 眯了眯眼	milemiyan	1
 密毛酸模叶蓼	mimaosuanmoyeliao	1
 民安街道	minanjiedao	1
+敏感数据遮盖	minganshujuzhegai	1
 明安图镇	mingantuzhen	1
 洺北街道	mingbeijiedao	1
 明城新村	mingchengxincun	1
@@ -6886,6 +6894,7 @@
 平庄东城街道	pingzhuangdongchengjiedao	1
 平庄西城街道	pingzhuangxichengjiedao	1
 琵弄蝶	pinongdie	1
+拼音全码	pinyinquanma	1
 伾山街道	pishanjiedao	1
 匹氏兔脂鲤	pishituzhili	1
 破伞菊	posanju	1
@@ -6999,6 +7008,7 @@
 千里山镇	qianlishanzhen	1
 前美新村	qianmeixincun	1
 前门街道	qianmenjiedao	1
+签名包校验	qianmingbaojiaoyan	1
 前磨头镇	qianmotouzhen	1
 钱尼湖	qiannihu	1
 嵌弄蝶	qiannongdie	1
@@ -7831,6 +7841,7 @@
 三里城镇	sanlichengzhen	1
 三里店乡	sanlidianxiang	1
 三列海胆	sanliehaidan	1
+散列校验	sanliejiaoyan	1
 三列蕨	sanliejue	1
 三列丽鲷	sanlielidiao	1
 三裂绣线菊	sanliexiuxianju	1
@@ -8341,6 +8352,7 @@
 生铁冢镇	shengtiezhongzhen	1
 申果庄乡	shenguozhuangxiang	1
 生物科技产业园	shengwukejichanyeyuan	1
+声学特征	shengxuetezheng	1
 剩余应力	shengyuyingli	1
 深海带鱼	shenhaidaiyu	1
 深海拟野鲈	shenhainiyelu	1
@@ -8446,6 +8458,7 @@
 石排公园	shipaigongyuan	1
 十盘水母	shipanshuimu	1
 石袍菌	shipaojun	1
+时频掩蔽	shipinyanbi	1
 石皮藻	shipizao	1
 十羟基环戊烷	shiqiangjihuanwuwan	1
 市桥街道	shiqiaojiedao	1
@@ -8782,6 +8795,7 @@
 书院路街道	shuyuanlujiedao	1
 曙苑新村	shuyuanxincun	1
 术语建议	shuyujianyi	1
+术语热词	shuyureci	1
 树掌镇	shuzhangzhen	1
 梳趾跳鼠	shuzhitiaoshu	1
 梳子铺乡	shuzipuxiang	1
@@ -9466,6 +9480,7 @@
 桐君街道	tongjunjiedao	1
 同乐林场	tonglelinchang	1
 同练瑶族乡	tonglianyaozuxiang	1
+同码词组	tongmacizu	1
 通门林场	tongmenlinchang	1
 桐丘街道	tongqiujiedao	1
 铜仁碧江	tongrenbijiang	1
@@ -9963,6 +9978,7 @@
 文冲街道	wenchongjiedao	1
 文萃街道	wencuijiedao	1
 纹袋貂	wendaidiao	1
+文档分词	wendangfenci	1
 文登营镇	wendengyingzhen	1
 温滴楼镇	wendilouzhen	1
 文东佤族乡	wendongwazuxiang	1
@@ -11583,6 +11599,7 @@
 异孔石鲈	yikongshilu	1
 伊拉哈镇	yilahazhen	1
 伊拉湖镇	yilahuzhen	1
+依赖项锁定	yilaixiangsuoding	1
 伊拉克似真小鲤	yilakesizhenxiaoli	1
 伊朗丽鲷	yilanglidiao	1
 伊朗盲鲤	yilangmangli	1
@@ -11643,6 +11660,7 @@
 音轨锁定	yinguisuoding	1
 隐鼓蜥	yinguxi	1
 缨尾蜥	yingweixi	1
+英文直输	yingwenzhishu	1
 潆溪街道	yingxijiedao	1
 英雄纪念公园	yingxiongjiniangongyuan	1
 营业部旧址	yingyebujiuzhi	1
@@ -12167,6 +12185,7 @@
 羽叶花柏	yuyehuabai	1
 语音草稿	yuyincaogao	1
 语音叠加	yuyindiejia	1
+语音断句	yuyinduanju	1
 育婴堂旧址	yuyingtangjiuzhi	1
 语音活动检测	yuyinhuodongjiance	1
 语音响应	yuyinxiangying	1
@@ -12185,6 +12204,7 @@
 枣林街道	zaolinjiedao	1
 枣林坪镇	zaolinpingzhen	1
 枣山街道	zaoshanjiedao	1
+噪声门限	zaoshengmenxian	1
 噪声整形	zaoshengzhengxing	1
 枣园革命旧址	zaoyuangemingjiuzhi	1
 造纸林场	zaozhilinchang	1
@@ -12412,6 +12432,7 @@
 治平畲族乡	zhipingshezuxiang	1
 枝莎蕨	zhishajue	1
 肢蛇蜥	zhishexi	1
+知识蒸馏	zhishizhengliu	1
 栉尾蜥	zhiweixi	1
 织线藻	zhixianzao	1
 之形翘嘴脂鲤	zhixingqiaozuizhili	1
@@ -12534,6 +12555,7 @@
 中眼蚬蝶	zhongyanxiandie	1
 中眼巽他银鱼	zhongyanxuntayinyu	1
 中叶藻	zhongyezao	1
+中英混说	zhongyinghunshuo	1
 中原街道	zhongyuanjiedao	1
 中原路街道	zhongyuanlujiedao	1
 中原四大名寺	zhongyuansidamingsi	1

@@ -1198,6 +1198,7 @@
 刺莓蔷薇	cimwqlww	1
 刺囊苔草	cinhtdcc	1
 刺牛肝菌	cinqgjjy	1
+词频回滚	cipbhvgy	1
 词频快照	cipbkkvc	1
 刺球菌	ciqqjy	1
 刺蕊锦香草	cirvjbxlcc	1
@@ -1789,6 +1790,7 @@
 叠裂银莲花	dplpyblmhx	1
 叠瓦效应	dpwaxnyk	1
 短柄毛锦香草	drbkmcjbxlcc	1
+端侧推理	drcetvli	1
 断点续传进度	drdmxuirjbdu	1
 短萼飞蛾藤	dreefweetg	1
 短萼齿棘豆	dreeiijidz	1
@@ -1949,6 +1951,7 @@
 动静脉短路血管	dsjkmddrluxtgr	1
 东简街道	dsjmjpdc	1
 东漖街道	dsjnjpdc	1
+冻结题集	dsjptiji	1
 东旧寨镇	dsjqvdvf	1
 东局子街道	dsjuzijpdc	1
 东卡林场	dskalbih	1
@@ -4469,6 +4472,7 @@
 褚家桥	iujxqn	1
 楚鲁松杰乡	iulussjpxl	1
 触摸回馈	iumohvkv	1
+触屏误触	iupkwuiu	1
 雏田苔草	iutmtdcc	1
 出头岭镇	iutzlkvf	1
 处州公园	iuvzgsyr	1
@@ -4774,6 +4778,7 @@
 建南新村	jmnjxbcy	1
 建宁街道	jmnkjpdc	1
 建宁路街道	jmnklujpdc	1
+简拼索引	jmpbsoyb	1
 健睥益肾颗粒	jmpiyiufkeli	1
 键盘避让	jmpjbirh	1
 键盘翻页	jmpjfjye	1
@@ -4788,6 +4793,7 @@
 剪水鹱	jmuvhu	1
 建政街道	jmvgjpdc	1
 建章路街道	jmvhlujpdc	1
+键值缓存	jmvihrcy	1
 建中街街道	jmvsjpjpdc	1
 剑舟蛾	jmvzee	1
 剑尾灰蝶	jmwwhvdp	1
@@ -5230,6 +5236,7 @@
 克尔根卓街道	keergfvojpdc	1
 克尔碱镇	keerjmvf	1
 克尔台乡	keertdxl	1
+可复现构建	kefuxmgzjm	1
 克感敏冲剂	kegjmbisji	1
 克古新唇脂鲤	keguxbiyvili	1
 刻痕锯胸脂鲤	kehfjuxsvili	1
@@ -6143,6 +6150,7 @@
 玛眼蝶	mayjdp	1
 马园公园	mayrgsyr	1
 民安街道	mbanjpdc	1
+敏感数据遮盖	mbgjuujuvegd	1
 民航路街道	mbhhlujpdc	1
 闵行文化公园	mbhhwfhxgsyr	1
 民慧街道	mbhvjpdc	1
@@ -6725,6 +6733,7 @@
 帕拉塞尔群岛	palasderqydc	1
 帕奇短头蚓蜥	paqidrtzybxi	1
 帕眼蝶	payjdp	1
+拼音全码	pbybqrma	1
 脬果荠	pcgoji	1
 泡崖街道	pcyajpdc	1
 泡眼长蝽	pcyjihiy	1
@@ -7230,6 +7239,7 @@
 前列地尔尿道栓	qmlpdiernndcur	1
 前列蚬蝶	qmlpxmdp	1
 前门街道	qmmfjpdc	1
+签名包校验	qmmkbcjnyj	1
 前磨头镇	qmmotzvf	1
 前美新村	qmmwxbcy	1
 钱尼湖	qmnihu	1
@@ -8082,6 +8092,7 @@
 三里营村	sjliykcy	1
 三良坂村	sjllbjcy	1
 三列海胆	sjlphddj	1
+散列校验	sjlpjnyj	1
 三列蕨	sjlpjt	1
 三列丽鲷	sjlplidn	1
 三裂绣线菊	sjlpxqxmju	1
@@ -8755,6 +8766,7 @@
 桐君街道	tsjyjpdc	1
 同乐林场	tslelbih	1
 同练瑶族乡	tslmyczuxl	1
+同码词组	tsmacizu	1
 通门林场	tsmflbih	1
 桐丘街道	tsqqjpdc	1
 铜仁碧江	tsrfbijl	1
@@ -8986,6 +8998,7 @@
 胜山林场	ugujlbih	1
 圣水峪镇	uguvyuvf	1
 生物科技产业园	ugwukejiijyeyr	1
+声学特征	ugxttevg	1
 剩余应力	ugyuykli	1
 上巴河镇	uhbahevf	1
 上八里镇	uhbalivf	1
@@ -9206,6 +9219,7 @@
 十六十八叔胺	uilquibauuan	1
 十六酰胺乙醇	uilqxmanyiiy	1
 十美堂镇	uimwthvf	1
+时频掩蔽	uipbyjbi	1
 石袍菌	uipcjy	1
 石排公园	uipdgsyr	1
 石皮藻	uipizc	1
@@ -9522,6 +9536,7 @@
 书院路街道	uuyrlujpdc	1
 曙苑新村	uuyrxbcy	1
 术语建议	uuyujmyi	1
+术语热词	uuyureci	1
 梳子铺乡	uuzipuxl	1
 水坝塘镇	uvbathvf	1
 水部街道	uvbujpdc	1
@@ -9799,6 +9814,7 @@
 治平畲族乡	vipkuezuxl	1
 枝莎蕨	viuajt	1
 肢蛇蜥	viuexi	1
+知识蒸馏	viuivglq	1
 稚脂鲤	vivili	1
 蜘蛛百合	vivubdhe	1
 栉尾蜥	viwwxi	1
@@ -9952,6 +9968,7 @@
 中洋新村	vsyhxbcy	1
 中眼蚬蝶	vsyjxmdp	1
 中眼巽他银鱼	vsyjxytaybyu	1
+中英混说	vsykhyuo	1
 中原街道	vsyrjpdc	1
 中原路街道	vsyrlujpdc	1
 中原四大名寺	vsyrsidamksi	1
@@ -10128,6 +10145,7 @@
 文萃街道	wfcvjpdc	1
 纹袋貂	wfdddn	1
 文登营镇	wfdgykvf	1
+文档分词	wfdhffci	1
 温滴楼镇	wfdilzvf	1
 文东佤族乡	wfdswazuxl	1
 文斗镇	wfdzvf	1
@@ -12023,6 +12041,7 @@
 伊拉湖镇	yilahuvf	1
 伊拉克似真小鲤	yilakesivfxnli	1
 一拉溪镇	yilaxivf	1
+依赖项锁定	yildxlsodk	1
 伊朗丽鲷	yilhlidn	1
 伊朗盲鲤	yilhmhli	1
 异丽金龟	yilijbgv	1
@@ -12263,6 +12282,7 @@
 瀛洲街道	ykvzjpdc	1
 瀛州路街道	ykvzlujpdc	1
 瀛洲生态公园	ykvzugtdgsyr	1
+英文直输	ykwfviuu	1
 缨尾蜥	ykwwxi	1
 潆溪街道	ykxijpdc	1
 英雄纪念公园	ykxsjinmgsyr	1
@@ -12534,6 +12554,7 @@
 渔峡口镇	yuxxkzvf	1
 语音草稿	yuybccgc	1
 语音叠加	yuybdpjx	1
+语音断句	yuybdrju	1
 语音活动检测	yuybhodsjmce	1
 语音响应	yuybxlyk	1
 羽叶花柏	yuyehxbd	1
@@ -12668,6 +12689,7 @@
 枣灰蝶	zchvdp	1
 枣林街道	zclbjpdc	1
 枣林坪镇	zclbpkvf	1
+噪声门限	zcugmfxm	1
 噪声整形	zcugvgxk	1
 枣山街道	zcujjpdc	1
 造纸林场	zcvilbih	1

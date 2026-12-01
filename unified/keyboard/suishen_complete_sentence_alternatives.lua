@@ -12,11 +12,10 @@ local function family(text)
     return last and text:sub(1, last - 1) or text
 end
 
-local function recover(env, segment, raw, length, seen, heads, families, clustered, slots)
+local function recover(env, segment, raw, length, seen, families, slots)
     local translation = env.translator:query(raw, segment)
     if not translation then return {} end
     local typed = raw:gsub("'", "")
-    local fuzzy_head = false
     local alternatives, added = {}, {}
     for candidate in translation:iter() do
         if candidate.type ~= "sentence" then break end
@@ -30,20 +29,15 @@ local function recover(env, segment, raw, length, seen, heads, families, cluster
                     families[prefix] = true
                     added[text] = true
                 end
-            elseif heads[text] then
-                fuzzy_head = true
             end
         end
     end
 
-    if clustered or fuzzy_head then
-        local comment = env.engine.context:get_option("_suishen_hide_origin") and "" or "\31sentence"
-        for _, candidate in ipairs(alternatives) do
-            yield(ShadowCandidate(candidate, candidate.type, candidate.text, comment))
-        end
-        return added
+    local comment = env.engine.context:get_option("_suishen_hide_origin") and "" or "\31sentence"
+    for _, candidate in ipairs(alternatives) do
+        yield(ShadowCandidate(candidate, candidate.type, candidate.text, comment))
     end
-    return {}
+    return added
 end
 
 function M.init(env)
@@ -80,9 +74,9 @@ function M.func(input, env)
         return
     end
 
-    local originals, seen, heads = {first}, {[first.text] = true}, {[first.text] = true}
+    local originals, seen = {first}, {[first.text] = true}
     local families = {[family(first.text)] = true}
-    local clustered, protected = false, 1
+    local protected = 1
     for candidate in next_candidate, stream do
         local text = candidate.text
         if not seen[text] then
@@ -93,10 +87,7 @@ function M.func(input, env)
                 protected = rank
             end
             if full_sentence(candidate, #raw) then
-                local prefix = family(text)
-                clustered = clustered or families[prefix] == true
-                families[prefix] = true
-                if rank <= 3 then heads[text] = true end
+                families[family(text)] = true
             end
             if rank == 7 then break end
         end
@@ -106,7 +97,7 @@ function M.func(input, env)
     local slots = math.min(2, 7 - protected)
     local added = {}
     if slots > 0 then
-        added = recover(env, segment, raw, length, seen, heads, families, clustered, slots)
+        added = recover(env, segment, raw, length, seen, families, slots)
     end
     for rank = protected + 1, #originals do yield(originals[rank]) end
     for candidate in next_candidate, stream do

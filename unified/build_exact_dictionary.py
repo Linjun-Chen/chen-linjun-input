@@ -366,14 +366,17 @@ def generate(args):
     published_prefixes = {scheme: {} for scheme in initial}
     prior_manifest = {}
     prior_manifest_sha256 = None
+    editorial_only = args.extend_existing and args.editorial and not any(
+        (args.batch, args.topics, args.reviewed, args.wanxiang_base)
+    )
     if args.batch and not args.extend_existing:
         raise ValueError("--batch requires --extend-existing")
     if (args.batch == "beta52") != bool(args.townships):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
-    if args.batch not in ("beta52", "beta53", "beta54") and not (args.reviewed and args.wanxiang_base):
-        raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
+    if not editorial_only and args.batch not in ("beta52", "beta53", "beta54") and not args.reviewed:
+        raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     with ZipFile(args.prior_apk) as archive:
         stock, readings = stock_dictionary(archive)
         double = xiaohe_algebra(archive.read(RIME + "double_pinyin_flypy.schema.yaml").decode("utf-8"))
@@ -405,8 +408,10 @@ def generate(args):
         exclusions = json.loads(args.exclusions.read_text(encoding="utf-8"))
         if not isinstance(exclusions, dict) or not all(isinstance(reason, str) and reason for reason in exclusions.values()):
             raise ValueError("Exclusions must map words to reasons")
-    topics = EXTENSION_TOPICS if args.extend_existing else TOPICS
-    topics = EXACT_BATCH_TOPICS.get(args.batch, topics)
+    if editorial_only:
+        topics = {}
+    else:
+        topics = EXACT_BATCH_TOPICS.get(args.batch, EXTENSION_TOPICS if args.extend_existing else TOPICS)
     if topics and args.topics is None:
         raise ValueError("--topics is required for this batch")
     for label, (category, cap, suffixes) in topics.items():
