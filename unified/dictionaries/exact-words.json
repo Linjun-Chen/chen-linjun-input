@@ -37,7 +37,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "4bc4a71c279bf14128770c7869df9b3b9b3338a83bb81aabe3edb061f0b696c8",
+  "baseline_apk_sha256": "e60fe2f11cf771b05b9885f42fb17d921ea677a9869842fbaedfa137db87f263",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -59,7 +59,7 @@
     "clinical_and_lab_terms": 18,
     "laboratory_materials": 136,
     "additional_birds_and_plants": 460,
-    "editorial_phrases": 174,
+    "editorial_phrases": 187,
     "transport_and_local_landmarks": 53,
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
@@ -73,19 +73,19 @@
     "additional_wildlife_and_crops": 487,
     "rehabilitation_and_examinations": 1
   },
-  "net_new_forms": 12773,
+  "net_new_forms": 12786,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "01a0e451d8430acbc81f1cb16c8510feb9dde71a94c62ee94829f9c39284b06d"
+      "sha256": "7435147ab7d685ad1e47d48cc680ef803cfdaa7e5a0cd47f62bf719dc70c442b"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "7dd1ce797507c50ba05c0f215a79bcb38029df0f48298b8139a563f2953b20f6"
+      "sha256": "122c52bfd2b3e25da8856d144f65be2c09c4c608b27f811d0730d718f6076ea2"
     }
   },
   "exclusions": {},
-  "editorial_words_sha256": "eacb2455a7ebc34c13042ef45823d903537bb34a928ee023921536fbf9cf3262",
+  "editorial_words_sha256": "25967a2b518a4de7cc05ba4416b52e7824fa0c2319ceb13f2860972e02bd9078",
   "preserved_prefixes": {
     "full": {
       "gouchi": "钩翅蛾",
@@ -95,10 +95,10 @@
     }
   },
   "extension": {
-    "prior_manifest_sha256": "c227d9c146019091cb956ee4d450baf8a9e5fadfc0b80ac1c4a2c1e5314bf6c3",
+    "prior_manifest_sha256": "95868847fb042c89c2041a7352a7ab95caf22db439454f646aaaee417e5ae786",
     "counts": {
-      "editorial_phrases": 22
+      "editorial_phrases": 13
     },
-    "net_new_forms": 22
+    "net_new_forms": 13
   }
 }

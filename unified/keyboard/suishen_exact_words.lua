@@ -24,7 +24,7 @@ local function lookup(env)
     local initials = env.townships and #code >= 4 and #code <= 8
         and code:match("^[bpmfdtnlgkhjqxzcsryw]+$") and not ctx:get_option("_suishen_private")
     -- Keep explicit syllable boundaries with the ordinary translator.
-    if (#code < 6 and not initials) or #code > 48 or not code:match("^[a-z]+$") or ctx.caret_pos ~= #code
+    if #code < 4 or #code > 48 or not code:match("^[a-z]+$") or ctx.caret_pos ~= #code
         or ctx:get_option("ascii_mode") or ctx:get_option("traditionalization") then
         return
     end
@@ -45,11 +45,11 @@ end
 function M.func(input, env)
     local code, segment, initials = lookup(env)
     local translation, kind
-    if segment and #code >= 6 then
+    if segment then
         translation = env.catalog:query(code, segment)
         kind = "word"
         -- TableTranslator can return an exhausted stream even when there is no exact match.
-        if (not translation or translation.exhausted) and env.prefixes then
+        if #code >= 6 and (not translation or translation.exhausted) and env.prefixes then
             translation = env.prefixes:query(code, segment)
             kind = "prefix"
         end
@@ -86,7 +86,7 @@ function M.func(input, env)
     if exact and kind == "word" and protected == 7 and originals[7]:get_genuine().type == "completion" then
         -- An exact spelling can use one place ahead of the trailing prediction.
         protected = 6
-    elseif exact and kind == "word" and protected == 3 and originals[1]:get_genuine().type == "sentence"
+    elseif exact and kind == "word" and length >= 6 and protected == 3 and originals[1]:get_genuine().type == "sentence"
         and originals[2]:get_genuine().type == "sentence" then
         local third = originals[3]
         if third:get_genuine().type == "sentence" or third._end < length then

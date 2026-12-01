@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10056"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.56"'),
+        ("versionCode = 20261101", "versionCode = 10057"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.57"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1506,6 +1506,8 @@ def apply_diagnostics(source, output):
         ("    suspend fun simulateKeySequence(",
          "    suspend fun appendMixedDigit(digit: Char): Boolean\n\n    suspend fun simulateKeySequence("),
         ("    suspend fun updateConfig()", "    suspend fun <T> withIdleUserDictionaries(block: () -> T): T\n\n    suspend fun updateConfig()"),
+        ("    suspend fun selectedSchemaId(): String",
+         "    suspend fun selectVerifiedSchema(schemaId: String): Boolean\n\n    suspend fun selectedSchemaId(): String"),
     ])
     patch(source, output, KOTLIN + "core/RimeMessage.kt", [
         ("package com.osfans.trime.core\n", "package com.osfans.trime.core\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
@@ -1519,6 +1521,14 @@ def apply_diagnostics(source, output):
     deploy_body = rime.split("    override suspend fun deploy() = lock.withLock {\n", 1)[1].split("\n    }\n", 1)[0]
     patch(source, output, rime_path, [
         ("package com.osfans.trime.core\n", "package com.osfans.trime.core\n\nimport com.osfans.trime.unified.ImeDiagnostics\n"),
+        ("    override suspend fun selectedSchemaId()", '''    override suspend fun selectVerifiedSchema(schemaId: String): Boolean = lock.withLock {
+        withRimeContext {
+            if (getCurrentRimeSchema() != schemaId) selectRimeSchema(schemaId)
+            getCurrentRimeSchema() == schemaId
+        }
+    }
+
+    override suspend fun selectedSchemaId()'''),
         (deploy_body, '        val diagnostic = ImeDiagnostics.beginDeployment()\n'
          '        var success = false\n'
          '        try {\n'

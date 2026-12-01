@@ -327,7 +327,7 @@ def editorial_rows(path, stock, readings):
             continue
         word, code = line.split("\t")
         key = word_key(word)
-        if (not 3 <= len(word) <= 8 or not all(char in readings for char in word)
+        if (not 2 <= len(word) <= 8 or not all(char in readings for char in word)
                 or validate(word, code) != code or key in seen):
             raise ValueError(f"Invalid editorial entry in {path}:{number}: {word}")
         seen.add(key)
@@ -449,7 +449,8 @@ def generate(args):
             if any(part is None for part in syllables):
                 continue
             codes = {"full": "".join(parts), "flypy": "".join(syllables)}
-            if any(len(code) < 6 or code in occupied[scheme] for scheme, code in codes.items()):
+            minimum = 4 if category == "editorial_phrases" and len(word) == 2 else 6
+            if any(len(code) < minimum or code in occupied[scheme] for scheme, code in codes.items()):
                 continue
             for scheme, code in codes.items():
                 occupied[scheme].add(code)

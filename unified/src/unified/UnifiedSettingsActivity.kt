@@ -57,8 +57,10 @@ import kotlinx.coroutines.delay
 import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
+import kotlinx.coroutines.withTimeoutOrNull
 import local.rime.ui.UiStyle
 import org.json.JSONObject
+import timber.log.Timber
 
 class UnifiedSettingsActivity : LocalizedActivity() {
     private enum class Page(val chinese: String, val english: String) {
@@ -749,67 +751,102 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun schemeCatalog() {
+        val schemes = mapOf(
+            "rime_ice" to t("雾凇全拼", "Rime Ice Full Pinyin"),
+            "double_pinyin_flypy" to t("小鹤双拼", "Xiaohe Double Pinyin"),
+        )
         val panel = settingsDialogBody()
-        description(panel, t("点一种方案启用并切换。原有方案可在键盘工具中切换。", "Tap a scheme to enable it. Switch your enabled schemes from Keyboard tools."))
-        description(panel, t("全拼和小鹤共用雾凇词库。中英文词频使用固定名称交换。", "Full Pinyin and Xiaohe use the same Rime Ice dictionary. Sync uses fixed names for both learning snapshots."))
-        val dialog = AlertDialog.Builder(this).setTitle(t("输入方案", "Input schemes")).setView(panel)
+        val currentId = InputOptions.chineseSchema(this)
+        val current = schemes[currentId] ?: currentId
+        description(panel, t("当前中文方案 · $current", "Current Chinese scheme · $current"))
+        val status = description(panel, t("全拼和小鹤共用雾凇词库。", "Full Pinyin and Xiaohe share the Rime Ice dictionary.")).apply {
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+        }
+        val dialog = AlertDialog.Builder(this).setTitle(t("输入方案", "Input schemes"))
+            .setView(ScrollView(this).apply { addView(panel) })
             .setPositiveButton(t("关闭", "Close"), null).create()
-        for ((label, id) in listOf(t("雾凇全拼", "Rime Ice Full Pinyin") to "rime_ice", t("小鹤双拼", "Xiaohe Double Pinyin") to "double_pinyin_flypy")) {
-            action(panel, label) {
-                dialog.dismiss()
-                chooseScheme(id)
+        val actions = mutableListOf<Button>()
+        for ((id, label) in schemes) {
+            actions += action(panel, label, primary = id == currentId) {
+                if (deploymentBusy || busy) {
+                    status.text = t("词库正在更新。完成后可在这里重试。", "The dictionary is updating. Try again here when it finishes.")
+                    return@action
+                }
+                deploymentBusy = true
+                refreshDeployment()
+                status.text = t("正在切换到「$label」…", "Switching to $label…")
+                actions.forEach { it.isEnabled = false }
+                dialog.getButton(AlertDialog.BUTTON_POSITIVE).isEnabled = false
+                dialog.setCancelable(false)
+                lifecycleScope.launch {
+                    try {
+                        switchScheme(id)
+                        dialog.dismiss()
+                        Toast.makeText(this@UnifiedSettingsActivity, t("已切换输入方案。", "Input scheme switched."), Toast.LENGTH_SHORT).show()
+                    } catch (error: CancellationException) {
+                        throw error
+                    } catch (error: Exception) {
+                        Timber.w(error, "Input scheme transition failed: %s", id)
+                        status.text = t("未能切换。", "Could not switch. ") +
+                            (error.message ?: t("请重试。", "Try again."))
+                    } finally {
+                        deploymentBusy = false
+                        refreshDeployment()
+                        if (dialog.isShowing) {
+                            actions.forEach { it.isEnabled = true }
+                            dialog.getButton(AlertDialog.BUTTON_POSITIVE).isEnabled = true
+                            dialog.setCancelable(true)
+                        }
+                    }
+                }
             }
         }
-        action(panel, t("管理全部已安装方案", "Manage installed schemes")) {
+        actions += action(panel, t("管理全部已安装方案", "Manage installed schemes")) {
             dialog.dismiss()
             openNative(NavigationRoute.SchemaList)
         }
-        action(panel, t("在浏览器查看万象方案", "View the Wanxiang scheme")) { openExternal("https://github.com/amzxyz/rime-wanxiang") }
+        actions += action(panel, t("在浏览器查看万象方案", "View the Wanxiang scheme")) { openExternal("https://github.com/amzxyz/rime-wanxiang") }
         dialog.show()
     }
 
-    private fun chooseScheme(id: String) {
-        if (deploymentBusy || busy || preparation != Preparation.READY) {
-            Toast.makeText(this, t("词库正在准备中，请稍后重试。", "The dictionary is still loading. Try again shortly."), Toast.LENGTH_SHORT).show()
-            return
-        }
-        deploymentBusy = true
-        refreshDeployment()
-        lifecycleScope.launch {
-            val key = "unified-scheme-picker"
-            val session = RimeDaemon.createSession(key)
-            try {
-                session.runOnReady {
-                    val previous = enabledSchemata().map { it.id }
-                    val adding = id !in previous
-                    if (adding) {
-                        check(availableSchemata().any { it.id == id }) { t("此方案未随当前安装包提供。", "This scheme is unavailable in the installed build.") }
-                        check(setEnabledSchemata((previous + id).toTypedArray())) { t("无法启用输入方案。", "Could not enable the input scheme.") }
+    private suspend fun switchScheme(id: String) = withContext(Dispatchers.IO) {
+        val key = "unified-scheme-picker-${System.identityHashCode(this@UnifiedSettingsActivity)}"
+        val session = RimeDaemon.createSession(key)
+        try {
+            check(withTimeoutOrNull(30_000) { session.awaitKeyboardProfile() } == true) {
+                t("词库仍在准备中，请稍后重试。", "The dictionary is still loading. Try again shortly.")
+            }
+            session.runOnReady {
+                val previous = enabledSchemata().map { it.id }
+                val adding = id !in previous
+                if (adding) {
+                    check(availableSchemata().any { it.id == id }) {
+                        t("此方案未随当前安装包提供。", "This scheme is unavailable in the installed build.")
                     }
-                    try {
-                        if (adding) deploy()
-                        check(selectedSchemaId() == id || selectSchema(id)) { t("无法切换输入方案。", "Could not switch input schemes.") }
-                    } catch (error: Exception) {
-                        if (adding) withContext(NonCancellable) {
-                            runCatching {
-                                check(setEnabledSchemata(previous.toTypedArray()))
-                                deploy()
-                            }.onFailure(error::addSuppressed)
-                        }
-                        throw error
+                    check(setEnabledSchemata((previous + id).toTypedArray())) {
+                        t("启用方案失败，请重试。", "Could not enable the scheme. Try again.")
                     }
                 }
-                InputOptions.setChineseSchema(this@UnifiedSettingsActivity, id)
-                Toast.makeText(this@UnifiedSettingsActivity, t("已切换输入方案。", "Input scheme switched."), Toast.LENGTH_SHORT).show()
-            } catch (error: CancellationException) {
-                throw error
-            } catch (error: Exception) {
-                Toast.makeText(this@UnifiedSettingsActivity, error.message ?: t("输入方案切换失败。", "Could not switch input schemes."), Toast.LENGTH_LONG).show()
-            } finally {
-                RimeDaemon.destroySession(key)
-                deploymentBusy = false
-                refreshDeployment()
+                try {
+                    if (adding) deploy()
+                    withContext(NonCancellable) {
+                        check(selectVerifiedSchema(id)) {
+                            t("键盘未确认新方案，请重试。", "The keyboard could not confirm the scheme. Try again.")
+                        }
+                        InputOptions.setChineseSchema(this@UnifiedSettingsActivity, id)
+                    }
+                } catch (error: Exception) {
+                    if (adding) withContext(NonCancellable) {
+                        runCatching {
+                            check(setEnabledSchemata(previous.toTypedArray()))
+                            deploy()
+                        }.onFailure(error::addSuppressed)
+                    }
+                    throw error
+                }
             }
+        } finally {
+            RimeDaemon.destroySession(key)
         }
     }
 

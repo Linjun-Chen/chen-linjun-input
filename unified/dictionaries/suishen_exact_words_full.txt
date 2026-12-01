@@ -955,6 +955,7 @@
 冰雪虎耳草	bingxuehuercao	1
 柄眼长蝽	bingyanchangchun	1
 兵营镇	bingyingzhen	1
+邴原	bingyuan	1
 丙中洛镇	bingzhongluozhen	1
 滨海港镇	binhaigangzhen	1
 滨海路街道	binhailujiedao	1
@@ -2293,6 +2294,7 @@
 斗姆湖街道	doumuhujiedao	1
 痘姆乡	doumuxiang	1
 斗篷蜥	doupengxi	1
+窦融	dourong	1
 斗玉珞巴民族乡	douyuluobaminzuxiang	1
 短柄毛锦香草	duanbingmaojinxiangcao	1
 端侧推理	duancetuili	1
@@ -2310,6 +2312,7 @@
 短梗尾叶樱桃	duangengweiyeyingtao	1
 短梗星毛杜鹃	duangengxingmaodujuan	1
 短冠香花藤	duanguanxianghuateng	1
+段珪	duangui	1
 短果大蒜芥	duanguodasuanjie	1
 短果小柱芥	duanguoxiaozhujie	1
 段甲岭镇	duanjialingzhen	1
@@ -2984,6 +2987,7 @@
 反氧化芳樟醇	fanyanghuafangzhangchun	1
 帆影公园	fanyinggongyuan	1
 反折果苔草	fanzheguotaicao	1
+范质	fanzhi	1
 发鳍草鳚	faqicaowei	1
 发射体层显像	fasheticengxianxiang	1
 伐氏似绯鲤	fashisifeili	1
@@ -3433,6 +3437,7 @@
 高顶螳	gaodingtang	1
 高东公园	gaodonggongyuan	1
 高腹菌	gaofujun	1
+高奴	gaonu	1
 高山鼹	gaoshanyan	1
 高渗溶液	gaoshenrongye	1
 槁眼蝶	gaoyandie	1
@@ -3653,6 +3658,7 @@
 关节活动度测量	guanjiehuodongduceliang	1
 冠孔菌	guankongjun	1
 关林街道	guanlinjiedao	1
+管辂	guanlu	1
 冠芒草	guanmangcao	1
 管弄蝶	guannongdie	1
 冠雀鹀	guanquewu	1
@@ -4157,6 +4163,7 @@
 厚角金龟	houjiaojingui	1
 厚街体育公园	houjietiyugongyuan	1
 候口街道	houkoujiedao	1
+侯览	houlan	1
 厚裂凤仙花	houliefengxianhua	1
 后丽盲蝽	houlimangchun	1
 侯岭街道	houlingjiedao	1
@@ -4316,6 +4323,7 @@
 幻蛱蝶	huanjiadie	1
 环己胺碳酸盐	huanjiantansuanyan	1
 环己胺盐酸盐	huanjianyansuanyan	1
+桓阶	huanjie	1
 环节藻	huanjiezao	1
 环境光补偿	huanjingguangbuchang	1
 欢乐海洋公园	huanlehaiyanggongyuan	1
@@ -5770,6 +5778,7 @@
 临江铺镇	linjiangpuzhen	1
 林鹪鹩	linjiaoliao	1
 林机街道	linjijiedao	1
+临沮	linju	1
 鳞孔藻	linkongzao	1
 林口彝族苗族乡	linkouyizumiaozuxiang	1
 林茂山林场	linmaoshanlinchang	1
@@ -6091,6 +6100,7 @@
 潞源街道	luyuanjiedao	1
 芦源林场	luyuanlinchang	1
 氯氨基苯甲酸	lvanjibenjiasuan	1
+吕本	lvben	1
 氯苯肼盐酸盐	lvbenjingyansuanyan	1
 氯苯基乙酰氯	lvbenjiyixianlv	1
 绿臂菌	lvbijun	1
@@ -7312,6 +7322,7 @@
 七王坟村	qiwangfencun	1
 七味清咽气雾剂	qiweiqingyanqiwuji	1
 七味胃痛胶囊	qiweiweitongjiaonang	1
+漆侠	qixia	1
 七贤街道	qixianjiedao	1
 七贤岭街道	qixianlingjiedao	1
 七贤桥村	qixianqiaocun	1
@@ -12075,6 +12086,7 @@
 渔湖街道	yuhujiedao	1
 羽瑚菌	yuhujun	1
 玉湖镇	yuhuzhen	1
+虞集	yuji	1
 余蛱蝶	yujiadie	1
 裕廊飞禽公园	yulangfeiqingongyuan	1
 玉垒乡	yuleixiang	1
@@ -12690,6 +12702,7 @@
 侏儒山街道	zhurushanjiedao	1
 侏儒蜥	zhuruxi	1
 侏儒鹦鹉	zhuruyingwu	1
+朱善	zhushan	1
 珠山公园	zhushangongyuan	1
 主山国家公园	zhushanguojiagongyuan	1
 珠山街道	zhushanjiedao	1

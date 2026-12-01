@@ -806,6 +806,7 @@
 冰雪虎耳草	bkxthuercc	1
 柄眼长蝽	bkyjihiy	1
 兵营镇	bkykvf	1
+邴原	bkyr	1
 变斑隐势瓢虫	bmbjybuipnis	1
 扁刺蛾	bmciee	1
 编辑部旧址	bmjibujqvi	1
@@ -1804,6 +1805,7 @@
 短果大蒜芥	drgodasrjp	1
 短果小柱芥	drgoxnvujp	1
 短冠香花藤	drgrxlhxtg	1
+段珪	drgv	1
 短翅安徽槭	driianhvqi	1
 短翅青皮槭	driiqkpiqi	1
 短翅鱼藤	driiyutg	1
@@ -2173,6 +2175,7 @@
 斗姆湖街道	dzmuhujpdc	1
 痘姆乡	dzmuxl	1
 斗篷蜥	dzpgxi	1
+窦融	dzrs	1
 斗玉珞巴民族乡	dzyulobambzuxl	1
 轭瓣兰	eebjlj	1
 轭灰蝶	eehvdp	1
@@ -2766,6 +2769,7 @@
 反式甲基戊烯	fjuijxjiwuxi	1
 帆水母	fjuvmu	1
 反折果苔草	fjvegotdcc	1
+范质	fjvi	1
 反氧化芳樟醇	fjyhhxfhvhiy	1
 帆影公园	fjykgsyr	1
 佛波醇二丁酸盐	foboiyerdksryj	1
@@ -3000,6 +3004,7 @@
 高东公园	gcdsgsyr	1
 高腹菌	gcfujy	1
 高淳县傅家坛林场	gciyxmfujxtjlbih	1
+高奴	gcnu	1
 高渗溶液	gcufrsye	1
 高山鼹	gcujyj	1
 高张溶液	gcvhrsye	1
@@ -3272,6 +3277,7 @@
 关节活动度测量	grjphodsducell	1
 冠孔菌	grksjy	1
 关林街道	grlbjpdc	1
+管辂	grlu	1
 冠芒草	grmhcc	1
 管弄蝶	grnsdp	1
 冠雀鹀	grqtwu	1
@@ -3814,6 +3820,7 @@
 环己胺碳酸盐	hrjiantjsryj	1
 环己胺盐酸盐	hrjianyjsryj	1
 环境光补偿	hrjkglbuih	1
+桓阶	hrjp	1
 环节藻	hrjpzc	1
 幻蛱蝶	hrjxdp	1
 欢乐海洋公园	hrlehdyhgsyr	1
@@ -4119,6 +4126,7 @@
 厚颊绵鳚	hzjxmmww	1
 候口街道	hzkzjpdc	1
 后丽盲蝽	hzlimhiy	1
+侯览	hzlj	1
 侯岭街道	hzlkjpdc	1
 厚裂凤仙花	hzlpfgxmhx	1
 后留名府乡	hzlqmkfuxl	1
@@ -5483,6 +5491,7 @@
 林机街道	lbjijpdc	1
 临江铺镇	lbjlpuvf	1
 林鹪鹩	lbjnln	1
+临沮	lbju	1
 林蛱蝶	lbjxdp	1
 鳞孔藻	lbkszc	1
 林口彝族苗族乡	lbkzyizumnzuxl	1
@@ -6074,6 +6083,7 @@
 潞源街道	luyrjpdc	1
 芦源林场	luyrlbih	1
 氯氨基苯甲酸	lvanjibfjxsr	1
+吕本	lvbf	1
 氯苯基乙酰氯	lvbfjiyixmlv	1
 氯苯肼盐酸盐	lvbfjkyjsryj	1
 绿臂菌	lvbijy	1
@@ -7105,6 +7115,7 @@
 七贤桥村	qixmqncy	1
 七硝基立方烷	qixnjilifhwj	1
 七雄街道	qixsjpdc	1
+漆侠	qixx	1
 旗下营镇	qixxykvf	1
 七一街道	qiyijpdc	1
 七一路街道	qiyilujpdc	1
@@ -10042,6 +10053,7 @@
 侏儒鹦鹉	vuruykwu	1
 朱石寨	vuuivd	1
 珠市彝族乡	vuuiyizuxl	1
+朱善	vuuj	1
 主山国家公园	vuujgojxgsyr	1
 珠山公园	vuujgsyr	1
 珠山街道	vuujjpdc	1
@@ -12491,6 +12503,7 @@
 玉成街道	yuigjpdc	1
 羽翅鲎	yuiihz	1
 玉蝉街道	yuijjpdc	1
+虞集	yuji	1
 余蛱蝶	yujxdp	1
 玉林店镇	yulbdmvf	1
 榆林街道	yulbjpdc	1
