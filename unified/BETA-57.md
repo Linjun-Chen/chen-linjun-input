@@ -21,6 +21,8 @@
 
 测试词库新收 2,000 个词、4,000 条完整编码，覆盖历史、IT、财经、法律、饮食、汽车、成语和短语。这批词用于查漏。与 beta.56 对照时，桌面回放使用相同的 librime、万象模型和键序，每题从空白会话开始。手机对照使用同一设备，每题从空白学习和短语设置开始，结束后按哈希验还原。
 
+新题库有 12 条键序的目标落在第八位或更后。以「梨子」为例，全拼输入 `lizi` 时，「理智」和「荔枝」等模糊音候选排在它前面。单独关闭平翘舌模糊映射的桌面回放中，「梨子」从第十升到第六。用「键盘 → 模糊音」查看这组开关，保存后点「部署词库」使改动生效。
+
 维持旧的前缀补全规则。核对较短输入、显式音节分隔和同码首选，同时检查完整编码的候选位置。测试输入方案时，同时回读应用设置与引擎选中值。
 
 普通构建直接用仓库里的词表。维护者可用签名的 beta.56 APK 复算。
@@ -40,6 +42,8 @@ This round adds thirteen reviewed two-character personal names and historical pl
 On a crowded spelling the new word can use the seventh slot. With `yuji`, 预计 remains first, 虞集 appears seventh, and 郁积 moves down one place.
 
 The test vocabulary adds 2,000 forms and 4,000 complete codes across history, IT, finance, law, food, cars, idioms and phrases. These fixtures help identify missing words and ranking issues. Desktop replays compare against beta.56 with the same librime, Wanxiang grammar model and keystrokes, starting a fresh session for every case. Phone trials start with empty learned dictionaries and personal phrases. The original QA files are restored and verified by checksum after each case.
+
+Twelve inputs in the new test set placed the expected word eighth or lower. In Full Pinyin, `lizi` can show fuzzy matches such as 理智 and 荔枝 ahead of 梨子. In a desktop replay that disabled only the retroflex fuzzy rules, 梨子 moved from tenth to sixth. To see the toggles, open **Keyboard → Fuzzy Pinyin**. Save and tap **Deploy dictionary** to apply changes.
 
 Checks cover shorter input, explicit syllable boundaries, the first choice for homophones and the rank of each complete code. The scheme tests read both the app setting and the engine's selection.
 
