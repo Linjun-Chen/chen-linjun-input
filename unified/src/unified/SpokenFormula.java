@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 package com.osfans.trime.unified;
 
+import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
 import java.util.regex.Matcher;
@@ -39,7 +40,7 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
         + INTEGER + ")(?![0-9]|" + DECIMAL + ")");
-    private static final List<String> DENOMINATORS = List.of("half", "third", "fourth", "fifth", "sixth",
+    private static final List<String> DENOMINATORS = Arrays.asList("half", "third", "fourth", "fifth", "sixth",
         "seventh", "eighth", "ninth", "tenth");
     private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|" + ENGLISH_NUMBER
         + ")(?:[ \\t]+|[-‐‑])(half|halves|(?:quarter|"
@@ -91,7 +92,15 @@ final class SpokenFormula {
         return rendered != null && parser.hasMath && parser.at == input.length() ? label + rendered : text;
     }
 
-    private record Operand(String text, boolean fraction) {
+    private static final class Operand {
+        final String text;
+        final boolean fraction;
+
+        Operand(String text, boolean fraction) {
+            this.text = text;
+            this.fraction = fraction;
+        }
+
         String after(char operator) {
             boolean arithmetic = "+−×÷".indexOf(operator) >= 0;
             boolean multiplyOrDivide = operator == '×' || operator == '÷';
@@ -102,7 +111,7 @@ final class SpokenFormula {
     private String parse(boolean allowComparison) {
         Operand first = operand();
         if (first == null) return null;
-        StringBuilder result = new StringBuilder(first.text());
+        StringBuilder result = new StringBuilder(first.text);
         Matcher operator;
         while ((operator = take(OPERATOR)) != null) {
             int group = 1;
