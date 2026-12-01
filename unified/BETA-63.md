@@ -15,6 +15,8 @@
 
 新增词的 660 条完整编码都进前七，少打一键时有 510/660 条进前七。独立题集用 2,600 个词面和 160 组近音词检验旧词排序。每题从空学习词频开始。 [新增词键序](tests/keyboard-b63-catalog.json) · [独立题集](tests/keyboard-b63-holdout.tsv) · [成语与读音](tests/keyboard-b63-readings.json) · [合成音频题目](tests/dictation-b63-pcm.tsv)
 
+用 Windows librime 回放 41,212 条键序。807 条新进前七，两条因修正旧读音退出，其余原本在前七的候选均留在前七。
+
 音频题目表里的 `SAME_AS_BASELINE` 表示整理稿须与 beta.62 一致。
 
 维护者可用 beta.62 APK、固定版本的万象 `diming.dict.yaml` 和 `shengwu.dict.yaml` 复算扩展表。 [固定版本与校验](dictionaries/exact-words.json)
@@ -39,5 +41,7 @@ This release adds 330 terms in maths, statistics, geography and taxonomy. The Fu
 Touchscreen checks passed on the Redmi Note 12 Turbo, including typing `2²+3³` on the number page. In a paired replay of 52 synthetic speech clips, exact formula matches rose from 0 to 24 out of 40. Another 12 differed only in variable case. The raw transcripts and all 12 ordinary formatting controls matched the beta.62 baseline.
 
 All 660 full codes for the new terms reached the top seven. With the last key omitted, 510 of 660 reached the top seven. The independent set adds 2,600 word forms and 160 sets of similar-sounding words. Each case starts without learned words. [New word cases](tests/keyboard-b63-catalog.json) · [Independent vocabulary](tests/keyboard-b63-holdout.tsv) · [Reading cases](tests/keyboard-b63-readings.json) · [Synthetic speech prompts](tests/dictation-b63-pcm.tsv)
+
+In a Windows librime replay of 41,212 key sequences, 807 targets entered the top seven. Two outdated readings were removed. All other targets that started in the top seven stayed there.
 
 In the audio fixture, `SAME_AS_BASELINE` means the formatted text must match beta.62.
