@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10054"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.54"'),
+        ("versionCode = 20261101", "versionCode = 10055"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.55"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -2064,7 +2064,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
                      "suishen_inline_mixed.lua", "suishen_numeric_mixed.lua",
                      "suishen_sentence_alternatives.lua", "suishen_exact_pinyin_sentence.lua",
-                     "suishen_initials_sentences.lua",
+                     "suishen_complete_sentence_alternatives.lua", "suishen_initials_sentences.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
@@ -2101,6 +2101,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     - lua_filter@*suishen_privacy
     - uniquifier
     - lua_filter@*suishen_exact_pinyin_sentence
+    - lua_filter@*suishen_complete_sentence_alternatives
   suishen_mixed:
     dictionary: ""
     user_dict: suishen_mixed

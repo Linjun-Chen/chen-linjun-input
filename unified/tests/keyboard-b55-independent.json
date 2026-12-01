@@ -1,0 +1,1058 @@
+{
+  "groups": {
+    "front-nasal": [
+      {
+        "id": "b55-independent-001-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "明早把新品样机送到前台",
+        "keys": "mingzaobaxinpinyangjisongdaoqiantai"
+      },
+      {
+        "id": "b55-independent-001-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "明早把新品样机送到前台",
+        "keys": "mkzcbaxbpbyhjissdcqmtd"
+      },
+      {
+        "id": "b55-independent-002-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "发完短信就关闭提示灯",
+        "keys": "fawanduanxinjiuguanbitishideng"
+      },
+      {
+        "id": "b55-independent-002-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "发完短信就关闭提示灯",
+        "keys": "fawjdrxbjqgrbitiuidg"
+      },
+      {
+        "id": "b55-independent-003-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "样张的颜色接近原图",
+        "keys": "yangzhangdeyansejiejinyuantu"
+      },
+      {
+        "id": "b55-independent-003-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "样张的颜色接近原图",
+        "keys": "yhvhdeyjsejpjbyrtu"
+      },
+      {
+        "id": "b55-independent-004-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "下午请跟设计师确认版式",
+        "keys": "xiawuqinggenshejishiquerenbanshi"
+      },
+      {
+        "id": "b55-independent-004-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "下午请跟设计师确认版式",
+        "keys": "xxwuqkgfuejiuiqtrfbjui"
+      },
+      {
+        "id": "b55-independent-005-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "请用灰色卡纸衬一下",
+        "keys": "qingyonghuisekazhichenyixia"
+      },
+      {
+        "id": "b55-independent-005-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "请用灰色卡纸衬一下",
+        "keys": "qkyshvsekaviifyixx"
+      },
+      {
+        "id": "b55-independent-006-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "盆里的清水先留着",
+        "keys": "penlideqingshuixianliuzhe"
+      },
+      {
+        "id": "b55-independent-006-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "盆里的清水先留着",
+        "keys": "pflideqkuvxmlqve"
+      },
+      {
+        "id": "b55-independent-007-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "师傅把紧固件放到左边了",
+        "keys": "shifubajingujianfangdaozuobianle"
+      },
+      {
+        "id": "b55-independent-007-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "师傅把紧固件放到左边了",
+        "keys": "uifubajbgujmfhdczobmle"
+      },
+      {
+        "id": "b55-independent-008-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "请拿一把干净的纸巾",
+        "keys": "qingnayibaganjingdezhijin"
+      },
+      {
+        "id": "b55-independent-008-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "请拿一把干净的纸巾",
+        "keys": "qknayibagjjkdevijb"
+      },
+      {
+        "id": "b55-independent-009-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "把邻居送来的信带上",
+        "keys": "balinjusonglaidexindaishang"
+      },
+      {
+        "id": "b55-independent-009-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "把邻居送来的信带上",
+        "keys": "balbjusslddexbdduh"
+      },
+      {
+        "id": "b55-independent-010-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "别把金色和银色配件混装",
+        "keys": "biebajinseheyinsepeijianhunzhuang"
+      },
+      {
+        "id": "b55-independent-010-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "别把金色和银色配件混装",
+        "keys": "bpbajbseheybsepwjmhyvl"
+      },
+      {
+        "id": "b55-independent-011-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "冷藏柜的声音比以前轻了",
+        "keys": "lengcangguideshengyinbiyiqianqingle"
+      },
+      {
+        "id": "b55-independent-011-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "冷藏柜的声音比以前轻了",
+        "keys": "lgchgvdeugybbiyiqmqkle"
+      },
+      {
+        "id": "b55-independent-012-full-joined",
+        "family": "front-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "把信封放回蓝色抽屉",
+        "keys": "baxinfengfanghuilansechouti"
+      },
+      {
+        "id": "b55-independent-012-xiaohe-joined",
+        "family": "front-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "把信封放回蓝色抽屉",
+        "keys": "baxbfgfhhvljseizti"
+      }
+    ],
+    "back-nasal": [
+      {
+        "id": "b55-independent-013-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "会议录音正在转成文本",
+        "keys": "huiyiluyinzhengzaizhuanchengwenben"
+      },
+      {
+        "id": "b55-independent-013-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "会议录音正在转成文本",
+        "keys": "hvyiluybvgzdvrigwfbf"
+      },
+      {
+        "id": "b55-independent-014-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "营业厅旁边新增了停车位",
+        "keys": "yingyetingpangbianxinzengletingchewei"
+      },
+      {
+        "id": "b55-independent-014-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "营业厅旁边新增了停车位",
+        "keys": "ykyetkphbmxbzgletkieww"
+      },
+      {
+        "id": "b55-independent-015-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "这个命令执行完再退出",
+        "keys": "zhegeminglingzhixingwanzaituichu"
+      },
+      {
+        "id": "b55-independent-015-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "这个命令执行完再退出",
+        "keys": "vegemklkvixkwjzdtviu"
+      },
+      {
+        "id": "b55-independent-016-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "请说明下周的试运行时间",
+        "keys": "qingshuomingxiazhoudeshiyunxingshijian"
+      },
+      {
+        "id": "b55-independent-016-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "请说明下周的试运行时间",
+        "keys": "qkuomkxxvzdeuiyyxkuijm"
+      },
+      {
+        "id": "b55-independent-017-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "仓库新装了应急照明灯",
+        "keys": "cangkuxinzhuangleyingjizhaomingdeng"
+      },
+      {
+        "id": "b55-independent-017-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "仓库新装了应急照明灯",
+        "keys": "chkuxbvlleykjivcmkdg"
+      },
+      {
+        "id": "b55-independent-018-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "收银台旁的屏幕亮了",
+        "keys": "shouyintaipangdepingmuliangle"
+      },
+      {
+        "id": "b55-independent-018-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "收银台旁的屏幕亮了",
+        "keys": "uzybtdphdepkmullle"
+      },
+      {
+        "id": "b55-independent-019-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "这个镜头只对焦一次",
+        "keys": "zhegejingtouzhiduijiaoyici"
+      },
+      {
+        "id": "b55-independent-019-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "这个镜头只对焦一次",
+        "keys": "vegejktzvidvjnyici"
+      },
+      {
+        "id": "b55-independent-020-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "校准完成就登记编号",
+        "keys": "jiaozhunwanchengjiudengjibianhao"
+      },
+      {
+        "id": "b55-independent-020-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "校准完成就登记编号",
+        "keys": "jnvywjigjqdgjibmhc"
+      },
+      {
+        "id": "b55-independent-021-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "加热板冷却后再清洗",
+        "keys": "jiarebanlengquehouzaiqingxi"
+      },
+      {
+        "id": "b55-independent-021-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "加热板冷却后再清洗",
+        "keys": "jxrebjlgqthzzdqkxi"
+      },
+      {
+        "id": "b55-independent-022-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "请把行程变更发给前台",
+        "keys": "qingbaxingchengbiangengfageiqiantai"
+      },
+      {
+        "id": "b55-independent-022-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "请把行程变更发给前台",
+        "keys": "qkbaxkigbmggfagwqmtd"
+      },
+      {
+        "id": "b55-independent-023-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "点击图标即可停止计时",
+        "keys": "dianjitubiaojiketingzhijishi"
+      },
+      {
+        "id": "b55-independent-023-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "点击图标即可停止计时",
+        "keys": "dmjitubnjiketkvijiui"
+      },
+      {
+        "id": "b55-independent-024-full-joined",
+        "family": "back-nasal",
+        "scheme": "full",
+        "route": "joined",
+        "target": "调低屏幕亮度省一点电",
+        "keys": "tiaodipingmuliangdushengyidiandian"
+      },
+      {
+        "id": "b55-independent-024-xiaohe-joined",
+        "family": "back-nasal",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "调低屏幕亮度省一点电",
+        "keys": "tndipkmullduugyidmdm"
+      }
+    ],
+    "vowel-boundary": [
+      {
+        "id": "b55-independent-025-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "报案记录需要现场确认",
+        "keys": "baoanjiluxuyaoxianchangqueren"
+      },
+      {
+        "id": "b55-independent-025-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "报案记录需要现场确认",
+        "keys": "bcanjiluxuycxmihqtrf"
+      },
+      {
+        "id": "b55-independent-025-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "报案记录需要现场确认",
+        "keys": "bao'anjiluxuyaoxianchangqueren"
+      },
+      {
+        "id": "b55-independent-026-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "档案柜钥匙还在值班室",
+        "keys": "danganguiyaoshihaizaizhibanshi"
+      },
+      {
+        "id": "b55-independent-026-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "档案柜钥匙还在值班室",
+        "keys": "dhangvycuihdzdvibjui"
+      },
+      {
+        "id": "b55-independent-026-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "档案柜钥匙还在值班室",
+        "keys": "dang'anguiyaoshihaizaizhibanshi"
+      },
+      {
+        "id": "b55-independent-027-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "画展的参观方案明天公布",
+        "keys": "huazhandecanguanfanganmingtiangongbu"
+      },
+      {
+        "id": "b55-independent-027-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "画展的参观方案明天公布",
+        "keys": "hxvjdecjgrfhanmktmgsbu"
+      },
+      {
+        "id": "b55-independent-027-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "画展的参观方案明天公布",
+        "keys": "huazhandecanguanfang'anmingtiangongbu"
+      },
+      {
+        "id": "b55-independent-028-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "海岸附近经常有大风",
+        "keys": "haianfujinjingchangyoudafeng"
+      },
+      {
+        "id": "b55-independent-028-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "海岸附近经常有大风",
+        "keys": "hdanfujbjkihyzdafg"
+      },
+      {
+        "id": "b55-independent-028-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "海岸附近经常有大风",
+        "keys": "hai'anfujinjingchangyoudafeng"
+      },
+      {
+        "id": "b55-independent-029-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "楼道入口加装了感应灯",
+        "keys": "loudaorukoujiazhuangleganyingdeng"
+      },
+      {
+        "id": "b55-independent-029-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "楼道入口加装了感应灯",
+        "keys": "lzdcrukzjxvllegjykdg"
+      },
+      {
+        "id": "b55-independent-030-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "桥上可以看见对岸的电厂",
+        "keys": "qiaoshangkeyikanjianduiandedianchang"
+      },
+      {
+        "id": "b55-independent-030-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "桥上可以看见对岸的电厂",
+        "keys": "qnuhkeyikjjmdvandedmih"
+      },
+      {
+        "id": "b55-independent-030-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "桥上可以看见对岸的电厂",
+        "keys": "qiaoshangkeyikanjiandui'andedianchang"
+      },
+      {
+        "id": "b55-independent-031-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "取件码要到柜台输入",
+        "keys": "qujianmayaodaoguitaishuru"
+      },
+      {
+        "id": "b55-independent-031-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "取件码要到柜台输入",
+        "keys": "qujmmaycdcgvtduuru"
+      },
+      {
+        "id": "b55-independent-032-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "先按步骤把样品封存",
+        "keys": "xiananbuzhoubayangpinfengcun"
+      },
+      {
+        "id": "b55-independent-032-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "先按步骤把样品封存",
+        "keys": "xmanbuvzbayhpbfgcy"
+      },
+      {
+        "id": "b55-independent-032-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "先按步骤把样品封存",
+        "keys": "xian'anbuzhoubayangpinfengcun"
+      },
+      {
+        "id": "b55-independent-033-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "询问接收方的备案编号",
+        "keys": "xunwenjieshoufangdebeianbianhao"
+      },
+      {
+        "id": "b55-independent-033-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "询问接收方的备案编号",
+        "keys": "xywfjpuzfhdebwanbmhc"
+      },
+      {
+        "id": "b55-independent-033-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "询问接收方的备案编号",
+        "keys": "xunwenjieshoufangdebei'anbianhao"
+      },
+      {
+        "id": "b55-independent-034-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "天黑前要走到安全区",
+        "keys": "tianheiqianyaozoudaoanquanqu"
+      },
+      {
+        "id": "b55-independent-034-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "天黑前要走到安全区",
+        "keys": "tmhwqmyczzdcanqrqu"
+      },
+      {
+        "id": "b55-independent-034-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "天黑前要走到安全区",
+        "keys": "tianheiqianyaozoudao'anquanqu"
+      },
+      {
+        "id": "b55-independent-035-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "出门前查一下答案",
+        "keys": "chumenqianchayixiadaan"
+      },
+      {
+        "id": "b55-independent-035-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "出门前查一下答案",
+        "keys": "iumfqmiayixxdaan"
+      },
+      {
+        "id": "b55-independent-035-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "出门前查一下答案",
+        "keys": "chumenqianchayixiada'an"
+      },
+      {
+        "id": "b55-independent-036-full-joined",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "joined",
+        "target": "夜间作业先要安排照明",
+        "keys": "yejianzuoyexianyaoanpaizhaoming"
+      },
+      {
+        "id": "b55-independent-036-xiaohe-joined",
+        "family": "vowel-boundary",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "夜间作业先要安排照明",
+        "keys": "yejmzoyexmycanpdvcmk"
+      },
+      {
+        "id": "b55-independent-036-full-boundary",
+        "family": "vowel-boundary",
+        "scheme": "full",
+        "route": "boundary",
+        "target": "夜间作业先要安排照明",
+        "keys": "yejianzuoyexianyao'anpaizhaoming"
+      }
+    ],
+    "homophone-context": [
+      {
+        "id": "b55-independent-037-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "挑一个光线好的位置合影",
+        "keys": "tiaoyigeguangxianhaodeweizhiheying"
+      },
+      {
+        "id": "b55-independent-037-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "挑一个光线好的位置合影",
+        "keys": "tnyigeglxmhcdewwviheyk"
+      },
+      {
+        "id": "b55-independent-038-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "施工记录要按日期归档",
+        "keys": "shigongjiluyaoanriqiguidang"
+      },
+      {
+        "id": "b55-independent-038-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "施工记录要按日期归档",
+        "keys": "uigsjiluycanriqigvdh"
+      },
+      {
+        "id": "b55-independent-039-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "她将旧门锁换成了新款",
+        "keys": "tajiangjiumensuohuanchenglexinkuan"
+      },
+      {
+        "id": "b55-independent-039-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "她将旧门锁换成了新款",
+        "keys": "tajljqmfsohriglexbkr"
+      },
+      {
+        "id": "b55-independent-040-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "调出报表后再筛选条件",
+        "keys": "tiaochubaobiaohouzaishaixuantiaojian"
+      },
+      {
+        "id": "b55-independent-040-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "调出报表后再筛选条件",
+        "keys": "tniubcbnhzzdudxrtnjm"
+      },
+      {
+        "id": "b55-independent-041-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "我用旧的表格核对一次",
+        "keys": "woyongjiudebiaogeheduiyici"
+      },
+      {
+        "id": "b55-independent-041-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "我用旧的表格核对一次",
+        "keys": "woysjqdebngehedvyici"
+      },
+      {
+        "id": "b55-independent-042-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "窗户左边留下两指空隙",
+        "keys": "chuanghuzuobianliuxialiangzhikongxi"
+      },
+      {
+        "id": "b55-independent-042-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "窗户左边留下两指空隙",
+        "keys": "ilhuzobmlqxxllviksxi"
+      },
+      {
+        "id": "b55-independent-043-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "请使用新装的采集程序",
+        "keys": "qingshiyongxinzhuangdecaijichengxu"
+      },
+      {
+        "id": "b55-independent-043-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "请使用新装的采集程序",
+        "keys": "qkuiysxbvldecdjiigxu"
+      },
+      {
+        "id": "b55-independent-044-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "关上气阀以后再松开卡扣",
+        "keys": "guanshangqifayihouzaisongkaikakou"
+      },
+      {
+        "id": "b55-independent-044-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "关上气阀以后再松开卡扣",
+        "keys": "gruhqifayihzzdsskdkakz"
+      },
+      {
+        "id": "b55-independent-045-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "下午将车交给维修工",
+        "keys": "xiawujiangchejiaogeiweixiugong"
+      },
+      {
+        "id": "b55-independent-045-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "下午将车交给维修工",
+        "keys": "xxwujliejngwwwxqgs"
+      },
+      {
+        "id": "b55-independent-046-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "把投票截止的时间写清楚",
+        "keys": "batoupiaojiezhideshijianxieqingchu"
+      },
+      {
+        "id": "b55-independent-046-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "把投票截止的时间写清楚",
+        "keys": "batzpnjpvideuijmxpqkiu"
+      },
+      {
+        "id": "b55-independent-047-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "新入库的货架已经贴标",
+        "keys": "xinrukudehuojiayijingtiebiao"
+      },
+      {
+        "id": "b55-independent-047-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "新入库的货架已经贴标",
+        "keys": "xbrukudehojxyijktpbn"
+      },
+      {
+        "id": "b55-independent-048-full-joined",
+        "family": "homophone-context",
+        "scheme": "full",
+        "route": "joined",
+        "target": "会前需要核查表格内容",
+        "keys": "huiqianxuyaohechabiaogeneirong"
+      },
+      {
+        "id": "b55-independent-048-xiaohe-joined",
+        "family": "homophone-context",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "会前需要核查表格内容",
+        "keys": "hvqmxuycheiabngenwrs"
+      }
+    ],
+    "daily-control": [
+      {
+        "id": "b55-independent-049-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "把袋子放到架子上面",
+        "keys": "badaizifangdaojiazishangmian"
+      },
+      {
+        "id": "b55-independent-049-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "把袋子放到架子上面",
+        "keys": "baddzifhdcjxziuhmm"
+      },
+      {
+        "id": "b55-independent-050-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "下雨的话就从东门进",
+        "keys": "xiayudehuajiucongdongmenjin"
+      },
+      {
+        "id": "b55-independent-050-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "下雨的话就从东门进",
+        "keys": "xxyudehxjqcsdsmfjb"
+      },
+      {
+        "id": "b55-independent-051-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "早上记得把面包带走",
+        "keys": "zaoshangjidebamianbaodaizou"
+      },
+      {
+        "id": "b55-independent-051-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "早上记得把面包带走",
+        "keys": "zcuhjidebammbcddzz"
+      },
+      {
+        "id": "b55-independent-052-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "办理手续前先取号",
+        "keys": "banlishouxuqianxianquhao"
+      },
+      {
+        "id": "b55-independent-052-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "办理手续前先取号",
+        "keys": "bjliuzxuqmxmquhc"
+      },
+      {
+        "id": "b55-independent-053-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "水管拧好以后看一下",
+        "keys": "shuiguanninghaoyihoukanyixia"
+      },
+      {
+        "id": "b55-independent-053-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "水管拧好以后看一下",
+        "keys": "uvgrnkhcyihzkjyixx"
+      },
+      {
+        "id": "b55-independent-054-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "等货到了我再通知你",
+        "keys": "denghuodaolewozaitongzhini"
+      },
+      {
+        "id": "b55-independent-054-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "等货到了我再通知你",
+        "keys": "dghodclewozdtsvini"
+      },
+      {
+        "id": "b55-independent-055-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "晾干的外套放在右手边",
+        "keys": "lianggandewaitaofangzaiyoushoubian"
+      },
+      {
+        "id": "b55-independent-055-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "晾干的外套放在右手边",
+        "keys": "llgjdewdtcfhzdyzuzbm"
+      },
+      {
+        "id": "b55-independent-056-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "把蓝色的收纳盒递给我",
+        "keys": "balansedeshounahedigeiwo"
+      },
+      {
+        "id": "b55-independent-056-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "把蓝色的收纳盒递给我",
+        "keys": "baljsedeuznahedigwwo"
+      },
+      {
+        "id": "b55-independent-057-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "明天下午有一场球赛",
+        "keys": "mingtianxiawuyouyichangqiusai"
+      },
+      {
+        "id": "b55-independent-057-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "明天下午有一场球赛",
+        "keys": "mktmxxwuyzyiihqqsd"
+      },
+      {
+        "id": "b55-independent-058-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "我把缴费单贴在门口",
+        "keys": "wobajiaofeidantiezaimenkou"
+      },
+      {
+        "id": "b55-independent-058-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "我把缴费单贴在门口",
+        "keys": "wobajnfwdjtpzdmfkz"
+      },
+      {
+        "id": "b55-independent-059-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "门把手可以先拆下来",
+        "keys": "menbashoukeyixianchaixialai"
+      },
+      {
+        "id": "b55-independent-059-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "门把手可以先拆下来",
+        "keys": "mfbauzkeyixmidxxld"
+      },
+      {
+        "id": "b55-independent-060-full-joined",
+        "family": "daily-control",
+        "scheme": "full",
+        "route": "joined",
+        "target": "骑车过去会快一些",
+        "keys": "qicheguoquhuikuaiyixie"
+      },
+      {
+        "id": "b55-independent-060-xiaohe-joined",
+        "family": "daily-control",
+        "scheme": "xiaohe",
+        "route": "joined",
+        "target": "骑车过去会快一些",
+        "keys": "qiiegoquhvkkyixp"
+      }
+    ]
+  },
+  "cases_sha256": "4db0c73d7decef21c6be6e937421c1ca6779bfd76b28e798ec245c5bb7776310",
+  "reading_reference_apk": "1723175dc23b7578f9a6d05bf250ad7672d6b38e8b2cd964380ad60bf028c375",
+  "tsv_sha256": "c46f561742f2efd9825f61aa21fce3f3d904ebd5383cfa4d0edf968b417f17dc",
+  "authored_test_text": true
+}

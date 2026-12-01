@@ -20,3 +20,5 @@ unified/tests/keyboard-b48-*.json text eol=lf
 unified/tests/keyboard-b49-*.json text eol=lf
 unified/tests/keyboard-b50-*.json text eol=lf
 unified/tests/keyboard-b51-*.json text eol=lf
+unified/tests/keyboard-b55-independent.json text eol=lf
+unified/tests/keyboard-b55-independent.tsv text eol=lf
