@@ -20,7 +20,6 @@ import kotlinx.coroutines.Dispatchers
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
-import java.util.Locale
 
 internal class EnglishContinuation(
     context: Context,
@@ -30,7 +29,7 @@ internal class EnglishContinuation(
     private val canTap: () -> Boolean,
     private val onChanged: () -> Unit,
 ) {
-    private data class ContextWindow(val before: String, val after: String)
+    private data class ContextWindow(val before: String, val after: String, val atStart: Boolean)
     private data class Suggestions(
         val connection: InputConnection,
         val editor: EditorInfo,
@@ -42,14 +41,7 @@ internal class EnglishContinuation(
     private var job: Job? = null
     private var shown: Suggestions? = null
     val visible get() = shown != null
-    private val predictionTable by lazy {
-        context.assets.open("english_next.tsv").bufferedReader().useLines { lines ->
-            lines.filter { it.isNotEmpty() && !it.startsWith('#') }.associate { row ->
-                val columns = row.split('\t')
-                columns[0] to columns.drop(1)
-            }
-        }
-    }
+    private val nextWords by lazy { EnglishNextWords(context.assets.open("english_continuation.tsv").bufferedReader()) }
 
     private val words = List(3) { index ->
         TextView(context).apply {
@@ -90,7 +82,7 @@ internal class EnglishContinuation(
         job = service.lifecycleScope.launch {
             val guess = withContext(Dispatchers.IO) {
                 val surrounding = read(connection, start) ?: return@withContext null
-                val options = predict(surrounding)
+                val options = nextWords.predict(surrounding.before, surrounding.after, surrounding.atStart)
                 if (options.isEmpty()) null else Suggestions(connection, editor, start, surrounding, options)
             }
             if (guess != null && stillActive(guess)) render(guess)
@@ -125,45 +117,35 @@ internal class EnglishContinuation(
         onChanged()
     }
 
-    private fun predict(context: ContextWindow): List<String> {
-        if (context.after.firstOrNull()?.let { it.isLetterOrDigit() || it == '\'' || it == '’' } == true) {
-            return emptyList()
-        }
-        val sequence = END_WORDS.find(context.before.lowercase(Locale.ROOT).replace('’', '\'')) ?: return emptyList()
-        val pair = sequence.groupValues[1]
-        val last = sequence.groupValues[2]
-        return (predictionTable[pair].orEmpty() + predictionTable[last].orEmpty())
-            .distinct().take(3).map { if (it == "i" || it.startsWith("i'")) "I" + it.drop(1) else it }
-    }
-
     private fun read(connection: InputConnection, position: Int): ContextWindow? = runCatching {
         if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.S) {
-            val surrounding = connection.getSurroundingText(LOOK_BEHIND, 1, 0)
+            val surrounding = connection.getSurroundingText(LOOK_BEHIND, LOOK_AHEAD, 0)
             if (surrounding != null && surrounding.offset >= 0) {
                 if (surrounding.offset + surrounding.selectionStart != position ||
                     surrounding.selectionStart != surrounding.selectionEnd) return null
-                return split(surrounding.text, surrounding.selectionStart)
+                return split(surrounding.text, surrounding.selectionStart, surrounding.offset)
             }
         }
-        val request = ExtractedTextRequest().apply { hintMaxChars = LOOK_BEHIND + 1; hintMaxLines = 1 }
+        val request = ExtractedTextRequest().apply { hintMaxChars = LOOK_BEHIND + LOOK_AHEAD; hintMaxLines = 1 }
         val extracted = connection.getExtractedText(request, 0) ?: return null
         if (extracted.startOffset < 0 || extracted.startOffset + extracted.selectionStart != position ||
             extracted.selectionStart != extracted.selectionEnd || extracted.partialStartOffset >= 0) return null
-        split(extracted.text, extracted.selectionStart)
+        split(extracted.text, extracted.selectionStart, extracted.startOffset)
     }.getOrNull()
 
-    private fun split(text: CharSequence, caret: Int): ContextWindow? {
+    private fun split(text: CharSequence, caret: Int, offset: Int): ContextWindow? {
         if (caret !in 1..text.length) return null
+        val start = (caret - LOOK_BEHIND).coerceAtLeast(0)
         return ContextWindow(
-            text.subSequence((caret - LOOK_BEHIND).coerceAtLeast(0), caret).toString(),
-            text.subSequence(caret, (caret + 1).coerceAtMost(text.length)).toString(),
+            text.subSequence(start, caret).toString(),
+            text.subSequence(caret, (caret + LOOK_AHEAD).coerceAtMost(text.length)).toString(),
+            offset + start == 0,
         )
     }
 
     companion object {
         private const val LOOK_BEHIND = 64
-        private const val TOKEN = "[a-z]+(?:'[a-z]+)?"
-        private val END_WORDS = Regex("(?<![a-z0-9'@./_-])((?:$TOKEN )?($TOKEN))[ \t]*\\z")
+        private const val LOOK_AHEAD = 2
 
         fun allowedContext(info: EditorInfo?): Boolean = info != null && allowedEditor(info) &&
             info.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING == 0

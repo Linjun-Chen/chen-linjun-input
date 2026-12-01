@@ -40,6 +40,8 @@ APK 位于 `app/build/outputs/apk/debug/`。版本名和编号由 `unified/prepa
 
 英文补全、拼写纠错和下一词表已生成，正常构建直接使用。补全表把仍匹配输入前缀的常见变形合并到词库已有的词根，给首屏留出更多选择。纠错表覆盖相邻字母颠倒和常见单词中间漏字母，用 ENABLE2K 核验可能被误改的有效拼写。复现时准备 `unified/keyboard/english_model.json` 指定哈希的 Tatoeba 英文 CC0 快照、ENABLE2K 压缩包和下载缓存中的 `rime-ice.zip`。在源码根目录运行 `python unified/build_english_model.py --corpus PATH_TO_CORPUS --rime-ice PATH_TO_RIME_ICE --enable2k PATH_TO_ENABLE2K_ZIP --output build/english-rebuilt`。输出的三份 TSV 用清单里的 SHA-256 核对。Tatoeba 会更新下载文件，复现旧版需要保留对应快照。 [Tatoeba 下载和授权](https://tatoeba.org/en/downloads)
 
+安装包使用最多三词前文的扩展联想表。它由完整英文导出和上述基础 CC0 表生成。 [扩展联想表的复现和许可](ENGLISH-CONTINUATION.md)
+
 发布前核对实际 APK 的 `enhancements-v1.json` 和四份 ZIP 的成员大小与 SHA-256。将签名后的 APK、ZIP、`version.json` 和 `SHA256SUMS.txt` 放在同一版本的 Release。版本清单用 `versionName`、`versionCode` 和 `sha256` 记录 APK 清单版本与文件散列。
 
 ## 验证改动

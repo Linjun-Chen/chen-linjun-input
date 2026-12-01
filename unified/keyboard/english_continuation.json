@@ -1,0 +1,11 @@
+{
+  "source": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2",
+  "credit": "Tatoeba contributors",
+  "license": "CC-BY-2.0-FR AND CC0-1.0",
+  "corpus_sha256": "00e8f4618f4eadc799a55956af237ed70fdcbd7163151c81711971d71ef40302",
+  "baseline_table_sha256": "e64b8bfa1441f4a76fbcd85f1db52ca5dcb13367f1ef7189886b18ca760f1cb1",
+  "table_sha256": "d6c0c3b4fcb41103a67f8e6bc6a3719526168da20fe912013d0043faa2a9d684",
+  "table_bytes": 2889864,
+  "training_sentences": 1904268,
+  "contexts": 111829
+}

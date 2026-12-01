@@ -131,8 +131,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10064"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.64"'),
+        ("versionCode = 20261101", "versionCode = 10065"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.65"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -634,7 +634,12 @@ def apply_overlay(source, output):
     english_manifest = json.loads((HERE / "keyboard/english_model.json").read_text(encoding="utf-8"))
     for filename in ("english_next.tsv", "english_spelling.tsv", "english_prefix.tsv"):
         verify(HERE / "keyboard" / filename, english_manifest["assets"][filename])
-    shutil.copy2(HERE / "keyboard/english_next.tsv", app / "assets/english_next.tsv")
+    continuation_manifest = json.loads((HERE / "keyboard/english_continuation.json").read_text(encoding="utf-8"))
+    continuation = HERE / "keyboard/english_continuation.tsv"
+    verify(continuation, continuation_manifest["table_sha256"])
+    shutil.copy2(continuation, app / "assets" / continuation.name)
+    (app / "assets/licenses").mkdir(exist_ok=True)
+    shutil.copy2(HERE / "ENGLISH-CONTINUATION.md", app / "assets/licenses/ENGLISH-CONTINUATION.md")
     for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "ime-holdout-v2.tsv",
                    "ime-inline-mixed.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)
