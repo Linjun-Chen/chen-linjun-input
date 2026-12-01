@@ -6,6 +6,7 @@ import argparse
 from array import array
 import json
 from locale import getencoding
+from math import sqrt
 from pathlib import Path
 import re
 from shutil import which
@@ -16,6 +17,10 @@ import wave
 
 
 RATE = 16_000
+# The pinned X-ASR encoder has a finite positional context. Keep the existing
+# complete-utterance path through the verified safe duration.
+X_ASR_DIRECT_SECONDS = 40
+X_ASR_WINDOW_SECONDS = 24
 MODELS = {
     "sensevoice": ("model.int8.onnx", "tokens.txt"),
     "x-asr": (
@@ -45,17 +50,68 @@ def recognizer(directory, model, language):
     )
 
 
-def decode(engine, pcm, rate=RATE):
-    samples = array("h")
-    samples.frombytes(pcm)
-    if sys.byteorder != "little":
-        samples.byteswap()
+def decode_window(engine, samples, rate):
     if len(samples) < rate // 10 or not any(abs(sample) > 1 for sample in samples):
         return ""
     stream = engine.create_stream()
     stream.accept_waveform(rate, [sample / 32768.0 for sample in samples])
     engine.decode_stream(stream)
     return re.sub(r"<\|[^|]*\|>", "", stream.result.text).strip()
+
+
+def x_asr_window_ends(samples, rate):
+    """Use the phone's pause search to keep desktop X-ASR inputs within bounds."""
+    start = 0
+    step = rate // 50
+    while len(samples) - start > X_ASR_WINDOW_SECONDS * rate:
+        limit = min(start + X_ASR_WINDOW_SECONDS * rate, len(samples) - 5 * rate)
+        search_start = start + 9 * rate
+        levels = [
+            sqrt(sum(sample * sample for sample in samples[at:at + step]) / step) / 32768
+            for at in range(search_start, limit - step + 1, step)
+        ]
+        quiet = max(.004, min(.018, sorted(levels)[len(levels) // 5] * 1.8))
+        pause_start, pauses = 0, []
+        for index in range(len(levels) + 1):
+            if index < len(levels) and levels[index] <= quiet:
+                continue
+            if index - pause_start >= 16:
+                pauses.append(search_start + (pause_start + index) * step // 2)
+            pause_start = index + 1
+
+        if pauses:
+            target = start + 15 * rate
+            start = min(pauses, key=lambda end: abs(end - target))
+        else:
+            # A fallback seam keeps the recognizer usable for uninterrupted speech.
+            choices = range(len(levels) - 3 * rate // step, len(levels))
+            nearest = min(choices, key=lambda index: (levels[index], -index))
+            start = search_start + nearest * step + step // 2
+        yield start
+    yield len(samples)
+
+
+def decode(engine, pcm, rate=RATE, *, model="sensevoice"):
+    samples = array("h")
+    samples.frombytes(pcm)
+    if sys.byteorder != "little":
+        samples.byteswap()
+    if model != "x-asr" or len(samples) <= X_ASR_DIRECT_SECONDS * rate:
+        return decode_window(engine, samples, rate)
+
+    parts = []
+    start = 0
+    for end in x_asr_window_ends(samples, rate):
+        part = decode_window(engine, samples[start:end], rate)
+        start = end
+        if not part:
+            continue
+        if parts:
+            tail, head = parts[-1][-1], part[0]
+            if head.isascii() and head.isalnum() and tail.isascii() and (tail.isalnum() or tail in ".,!?:"):
+                parts.append(" ")
+        parts.append(part)
+    return "".join(parts)
 
 
 def recording(path):
@@ -109,7 +165,7 @@ def main():
     try:
         pcm = recording(args.wav)
         engine = recognizer(args.model_dir, args.model, args.language)
-        raw = decode(engine, pcm)
+        raw = decode(engine, pcm, model=args.model)
         if args.format:
             formatted, suggested = preview_transcript(raw)
             output = {"raw": raw, "formatted": formatted}

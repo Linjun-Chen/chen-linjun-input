@@ -18,6 +18,8 @@ uv run --python 3.12 --with sherpa-onnx==2.0.3 --with sounddevice==0.5.5 python 
 
 普通话用 `--language zh`，英语用 `--language en`。一句话混说中英文时，解压混说增强包，用 `--model x-asr`，把 `--model-dir` 换成包含 `encoder-epoch-99-avg-1.int8.onnx` 的目录。窗口语言默认跟随系统，也可用 `--ui-language zh` 或 `--ui-language en`。
 
+混说录音超过 40 秒时，Windows 听写会优先在停顿处分段解码，再给出一份原稿。「打开 WAV」和「停止并识别」使用同一流程。点「整理」后可核对公式和建议，再选择是否采用。
+
 ## 静音验证
 
 第 67 版用相同的 16 段 PCM 回放核对原始转写，并用中英文界面分别测试公式预览、手动采用和恢复原稿。第 66 版在独立 Windows 桌面验证了打开 WAV、整理、恢复、复制、录音输入回调，以及向另一个原生编辑器进程插入文本。在同一编辑器内验证了替换选中文字、撤销和密码框保护。物理麦克风和常用第三方编辑器的覆盖仍待真机验收。
@@ -47,6 +49,8 @@ Select **Record**, then **Stop and transcribe** when you finish speaking. Each r
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. The shortcut is available while the window runs with `--insert-shortcut`. Native Windows Edit and RichEdit controls receive Unicode text and support their own undo command. Use **Copy** for browser editors and when another program holds the shortcut. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
 Use `--language en` for English. For a mix of Chinese and English in the same sentence, extract the mixed speech pack, add `--model x-asr`, and set `--model-dir` to the folder with `encoder-epoch-99-avg-1.int8.onnx`. The window follows the system language. Use `--ui-language en` or `--ui-language zh` to override it.
+
+For mixed speech longer than 40 seconds, Windows looks for pauses, recognizes each segment, and assembles one raw draft. **Open WAV** and **Stop and transcribe** use the same decoder. Choose **Format** to review any formula suggestions.
 
 Beta.67 replayed 16 fixed PCM clips and exercised formula review, confirmation, and restoration in both UI languages. Beta.66 was tested on a separate Windows desktop with WAV import, formatting, restoration, copying, simulated input and insertion into a separate native editor process. Selection replacement, undo and password-field protection were also checked. Physical microphones and commonly used third-party editors still need acceptance testing. The second command above verifies the raw and formatted drafts in the terminal.
 

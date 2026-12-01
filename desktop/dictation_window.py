@@ -39,6 +39,7 @@ class DictationWindow:
     def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False):
         self.root = root
         self.chinese = chinese
+        self.model = model
         self.engine = None
         self.original = ""
         self.pending_formula = None
@@ -200,7 +201,7 @@ class DictationWindow:
 
     def open_file(self, path):
         self.submit(self.t("正在识别文件", "Transcribing the file"),
-                    lambda: decode(self.engine, recording(path)), self.draft)
+                    lambda: decode(self.engine, recording(path), model=self.model), self.draft)
 
     def toggle_recording(self):
         if self.stop is not None:
@@ -213,7 +214,7 @@ class DictationWindow:
 
         def recognize_capture():
             pcm, rate = capture(stop)
-            return decode(self.engine, pcm, rate)
+            return decode(self.engine, pcm, rate, model=self.model)
 
         self.submit(self.t("正在录音 · 最长三分钟", "Recording · Up to 3 minutes"), recognize_capture, self.draft)
 
