@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10060"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.60"'),
+        ("versionCode = 20261101", "versionCode = 10061"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.61"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1803,7 +1803,7 @@ def install_public_dictionary(assets):
         verify(source / filename, table["sha256"])
         shutil.copyfile(source / filename, destination)
         imports.append(f"  - cn_dicts/{name}\n")
-    for reviewed in ("suishen_reviewed_homophones", "suishen_sentence_fragments"):
+    for reviewed in ("suishen_reviewed_homophones", "suishen_sentence_fragments", "suishen_reviewed_readings"):
         filename = f"{reviewed}.dict.yaml"
         shutil.copyfile(HERE / "keyboard" / filename, profile / "cn_dicts" / filename)
         imports.append(f"  - cn_dicts/{reviewed}\n")

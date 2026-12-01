@@ -1,0 +1,284 @@
+{
+  "baseline_sha256": "80245ae4861a9149ec77b9b2e78c1b8f28c428a732402746f85ff667d9acf3a4",
+  "cases_sha256": "96767b90509c3a3c9466e9925d1b90085178faebdda27ddf06453063c925c25d",
+  "groups": {
+    "new_readings": [
+      {
+        "id": "b61-reading-1-new_readings-full-kou-jue",
+        "target": "口角",
+        "scheme": "full",
+        "keys": "koujue",
+        "reading": "kou jue",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-1-new_readings-xiaohe-kou-jue",
+        "target": "口角",
+        "scheme": "xiaohe",
+        "keys": "kzjt",
+        "reading": "kou jue",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-2-new_readings-full-bi-se",
+        "target": "鼻塞",
+        "scheme": "full",
+        "keys": "bise",
+        "reading": "bi se",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-2-new_readings-xiaohe-bi-se",
+        "target": "鼻塞",
+        "scheme": "xiaohe",
+        "keys": "bise",
+        "reading": "bi se",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-3-new_readings-full-zhi-qiao",
+        "target": "枳壳",
+        "scheme": "full",
+        "keys": "zhiqiao",
+        "reading": "zhi qiao",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-3-new_readings-xiaohe-zhi-qiao",
+        "target": "枳壳",
+        "scheme": "xiaohe",
+        "keys": "viqn",
+        "reading": "zhi qiao",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-4-new_readings-full-mo-di-li",
+        "target": "蓦地里",
+        "scheme": "full",
+        "keys": "modili",
+        "reading": "mo di li",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-4-new_readings-xiaohe-mo-di-li",
+        "target": "蓦地里",
+        "scheme": "xiaohe",
+        "keys": "modili",
+        "reading": "mo di li",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-5-new_readings-full-wu-hang-ba-zuo",
+        "target": "五行八作",
+        "scheme": "full",
+        "keys": "wuhangbazuo",
+        "reading": "wu hang ba zuo",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-5-new_readings-xiaohe-wu-hang-ba-zuo",
+        "target": "五行八作",
+        "scheme": "xiaohe",
+        "keys": "wuhhbazo",
+        "reading": "wu hang ba zuo",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-6-new_readings-full-ceng-xian-die-chu",
+        "target": "层见叠出",
+        "scheme": "full",
+        "keys": "cengxiandiechu",
+        "reading": "ceng xian die chu",
+        "family": "new_readings"
+      },
+      {
+        "id": "b61-reading-6-new_readings-xiaohe-ceng-xian-die-chu",
+        "target": "层见叠出",
+        "scheme": "xiaohe",
+        "keys": "cgxmdpiu",
+        "reading": "ceng xian die chu",
+        "family": "new_readings"
+      }
+    ],
+    "existing_readings": [
+      {
+        "id": "b61-reading-1-existing_readings-full-kou-jiao",
+        "target": "口角",
+        "scheme": "full",
+        "keys": "koujiao",
+        "reading": "kou jiao",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-1-existing_readings-xiaohe-kou-jiao",
+        "target": "口角",
+        "scheme": "xiaohe",
+        "keys": "kzjn",
+        "reading": "kou jiao",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-2-existing_readings-full-bi-sai",
+        "target": "鼻塞",
+        "scheme": "full",
+        "keys": "bisai",
+        "reading": "bi sai",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-2-existing_readings-xiaohe-bi-sai",
+        "target": "鼻塞",
+        "scheme": "xiaohe",
+        "keys": "bisd",
+        "reading": "bi sai",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-3-existing_readings-full-zhi-ke",
+        "target": "枳壳",
+        "scheme": "full",
+        "keys": "zhike",
+        "reading": "zhi ke",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-3-existing_readings-xiaohe-zhi-ke",
+        "target": "枳壳",
+        "scheme": "xiaohe",
+        "keys": "vike",
+        "reading": "zhi ke",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-4-existing_readings-full-mo-de-li",
+        "target": "蓦地里",
+        "scheme": "full",
+        "keys": "modeli",
+        "reading": "mo de li",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-4-existing_readings-xiaohe-mo-de-li",
+        "target": "蓦地里",
+        "scheme": "xiaohe",
+        "keys": "modeli",
+        "reading": "mo de li",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-5-existing_readings-full-wu-xing-ba-zuo",
+        "target": "五行八作",
+        "scheme": "full",
+        "keys": "wuxingbazuo",
+        "reading": "wu xing ba zuo",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-5-existing_readings-xiaohe-wu-xing-ba-zuo",
+        "target": "五行八作",
+        "scheme": "xiaohe",
+        "keys": "wuxkbazo",
+        "reading": "wu xing ba zuo",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-6-existing_readings-full-ceng-jian-die-chu",
+        "target": "层见叠出",
+        "scheme": "full",
+        "keys": "cengjiandiechu",
+        "reading": "ceng jian die chu",
+        "family": "existing_readings"
+      },
+      {
+        "id": "b61-reading-6-existing_readings-xiaohe-ceng-jian-die-chu",
+        "target": "层见叠出",
+        "scheme": "xiaohe",
+        "keys": "cgjmdpiu",
+        "reading": "ceng jian die chu",
+        "family": "existing_readings"
+      }
+    ],
+    "nearby_candidates": [
+      {
+        "id": "b61-neighbor-bise-full-1",
+        "target": "闭塞",
+        "scheme": "full",
+        "keys": "bise",
+        "reading": "bi se",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-bise-full-2",
+        "target": "碧色",
+        "scheme": "full",
+        "keys": "bise",
+        "reading": "bi se",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-bise-xiaohe-1",
+        "target": "闭塞",
+        "scheme": "xiaohe",
+        "keys": "bise",
+        "reading": "bi se",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-bise-xiaohe-2",
+        "target": "碧色",
+        "scheme": "xiaohe",
+        "keys": "bise",
+        "reading": "bi se",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-bisai-full-1",
+        "target": "比赛",
+        "scheme": "full",
+        "keys": "bisai",
+        "reading": "bi sai",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-bisd-xiaohe-1",
+        "target": "比赛",
+        "scheme": "xiaohe",
+        "keys": "bisd",
+        "reading": "bi sai",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-koujue-full-1",
+        "target": "口诀",
+        "scheme": "full",
+        "keys": "koujue",
+        "reading": "kou jue",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-kzjt-xiaohe-1",
+        "target": "口诀",
+        "scheme": "xiaohe",
+        "keys": "kzjt",
+        "reading": "kou jue",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-zhike-full-1",
+        "target": "止咳",
+        "scheme": "full",
+        "keys": "zhike",
+        "reading": "zhi ke",
+        "family": "nearby_candidates"
+      },
+      {
+        "id": "b61-neighbor-vike-xiaohe-1",
+        "target": "止咳",
+        "scheme": "xiaohe",
+        "keys": "vike",
+        "reading": "zhi ke",
+        "family": "nearby_candidates"
+      }
+    ]
+  }
+}

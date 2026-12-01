@@ -1,0 +1,16 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Additional readings checked against dictionary references in BETA-61.md.
+---
+name: suishen_reviewed_readings
+version: "2026-12-01"
+columns:
+  - text
+  - code
+  - weight
+...
+口角	kou jue	0
+鼻塞	bi se	0
+枳壳	zhi qiao	0
+蓦地里	mo di li	0
+五行八作	wu hang ba zuo	0
+层见叠出	ceng xian die chu	0

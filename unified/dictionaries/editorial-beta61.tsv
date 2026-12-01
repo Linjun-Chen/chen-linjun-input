@@ -1,0 +1,285 @@
+# Word and full Pinyin. The generator verifies readings and skips existing forms.
+# Messages and everyday coordination
+先留个位置	xian liu ge wei zhi
+先说到这里	xian shuo dao zhe li
+我们换个地方	wo men huan ge di fang
+还有哪一天	hai you na yi tian
+我刚看了一下	wo gang kan le yi xia
+你到哪儿了	ni dao na er le
+我到楼下了	wo dao lou xia le
+到了跟我说	dao le gen wo shuo
+等我两分钟	deng wo liang fen zhong
+我这边有空	wo zhe bian you kong
+我再确认一下	wo zai que ren yi xia
+稍后发给你	shao hou fa gei ni
+我把链接发你	wo ba lian jie fa ni
+方便接电话吗	fang bian jie dian hua ma
+有空回我一下	you kong hui wo yi xia
+给我留个座	gei wo liu ge zuo
+等你忙完再说	deng ni mang wan zai shuo
+我先出门了	wo xian chu men le
+我从侧门进去	wo cong ce men jin qu
+可以晚点到	ke yi wan dian dao
+我换了个号码	wo huan le ge hao ma
+现场还有空位	xian chang hai you kong wei
+你先往前走	ni xian wang qian zou
+我已经在路上	wo yi jing zai lu shang
+下楼取快递	xia lou qu kuai di
+听到了回个话	ting dao le hui ge hua
+这事我来处理	zhe shi wo lai chu li
+我这里没问题	wo zhe li mei wen ti
+晚点再回复	wan dian zai hui fu
+到家了说一声	dao jia le shuo yi sheng
+这周末方便吗	zhe zhou mo fang bian ma
+新地址发一下	xin di zhi fa yi xia
+你先帮我收着	ni xian bang wo shou zhe
+已经放在门口	yi jing fang zai men kou
+这次我来安排	zhe ci wo lai an pai
+见面再细说	jian mian zai xi shuo
+我得改个时间	wo dei gai ge shi jian
+我改天再过去	wo gai tian zai guo qu
+有件事想问你	you jian shi xiang wen ni
+你有空看一下	ni you kong kan yi xia
+明天还按原计划	ming tian hai an yuan ji hua
+发到另一个群	fa dao ling yi ge qun
+帮我带份饭	bang wo dai fen fan
+今天先到这里	jin tian xian dao zhe li
+# Travel and local services
+车站临时停运	che zhan lin shi ting yun
+末班车时刻	mo ban che shi ke
+同台换乘	tong tai huan cheng
+站内便民服务	zhan nei bian min fu wu
+远程值机	yuan cheng zhi ji
+随身行李限额	sui shen xing li xian e
+托运行李票据	tuo yun xing li piao ju
+提前选座服务	ti qian xuan zuo fu wu
+机场接驳点	ji chang jie bo dian
+多段联程票	duo duan lian cheng piao
+行李超额收费	xing li chao e shou fei
+航站楼接送点	hang zhan lou jie song dian
+查看登机序号	cha kan deng ji xu hao
+过站旅客休息区	guo zhan lv ke xiu xi qu
+电子乘车凭证	dian zi cheng che ping zheng
+城际列车停靠站	cheng ji lie che ting kao zhan
+步行过街设施	bu xing guo jie she shi
+临时借道通行	lin shi jie dao tong xing
+车位现场缴费	che wei xian chang jiao fei
+车库回转区	che ku hui zhuan qu
+分时停车收费	fen shi ting che shou fei
+返程接送时间	fan cheng jie song shi jian
+骑行绕行路线	qi xing rao xing lu xian
+错过进站时间	cuo guo jin zhan shi jian
+请在此处候车	qing zai ci chu hou che
+人行过街按钮	ren xing guo jie an niu
+查找最近出口	cha zhao zui jin chu kou
+城市通勤路线	cheng shi tong qin lu xian
+步行接驳通道	bu xing jie bo tong dao
+社区便民驿站	she qu bian min yi zhan
+社区办事预约	she qu ban shi yu yue
+公共储物柜	gong gong chu wu gui
+小区物业值班	xiao qu wu ye zhi ban
+城际拼车订单	cheng ji pin che ding dan
+# Shops, food and household errands
+可选甜度	ke xuan tian du
+去冰少糖	qu bing shao tang
+去香菜	qu xiang cai
+分开打包	fen kai da bao
+热菜单独装	re cai dan du zhuang
+到店换领	dao dian huan ling
+无门槛券	wu men kan quan
+小份试吃	xiao fen shi chi
+干料另放	gan liao ling fang
+甜咸口味	tian xian kou wei
+先结账后取餐	xian jie zhang hou qu can
+现场补差价	xian chang bu cha jia
+预约取号时间	yu yue qu hao shi jian
+登记取餐号码	deng ji qu can hao ma
+找零不够	zhao ling bu gou
+按重量结算	an zhong liang jie suan
+扫码自助下单	sao ma zi zhu xia dan
+支付方式变更	zhi fu fang shi bian geng
+电子小票找回	dian zi xiao piao zhao hui
+到店核销码	dao dian he xiao ma
+扫码领取小票	sao ma ling qu xiao piao
+冷藏保存时间	leng cang bao cun shi jian
+熟食复热建议	shu shi fu re jian yi
+预包装配料表	yu bao zhuang pei liao biao
+高峰配送费	gao feng pei song fei
+包装破损补寄	bao zhuang po sun bu ji
+退件物流单	tui jian wu liu dan
+上门取件时段	shang men qu jian shi duan
+订单超时关闭	ding dan chao shi guan bi
+门口临时寄放	men kou lin shi ji fang
+自提超时提醒	zi ti chao shi ti xing
+快递柜续存费	kuai di gui xu cun fei
+运费合并结算	yun fei he bing jie suan
+分批发货提醒	fen pi fa huo ti xing
+异常签收查询	yi chang qian shou cha xun
+水电账单明细	shui dian zhang dan ming xi
+插座接触不良	cha zuo jie chu bu liang
+室内临时停水	shi nei lin shi ting shui
+管道清理预约	guan dao qing li yu yue
+安静施工时段	an jing shi gong shi duan
+家电上门维修	jia dian shang men wei xiu
+上门测量尺寸	shang men ce liang chi cun
+物业维修回执	wu ye wei xiu hui zhi
+# Study and collaboration
+试听回放链接	shi ting hui fang lian jie
+课程进度提醒	ke cheng jin du ti xing
+补交作业入口	bu jiao zuo ye ru kou
+离线题目解析	li xian ti mu jie xi
+多选题漏选	duo xuan ti lou xuan
+错题来源标注	cuo ti lai yuan biao zhu
+按章浏览错题	an zhang liu lan cuo ti
+跨章节复习	kua zhang jie fu xi
+本周复习卡片	ben zhou fu xi ka pian
+课堂临时笔记	ke tang lin shi bi ji
+上课签到记录	shang ke qian dao ji lu
+分组名单确认	fen zu ming dan que ren
+引用格式说明	yin yong ge shi shuo ming
+目录级别调整	mu lu ji bie tiao zheng
+稿件返修记录	gao jian fan xiu ji lu
+讲义自助下载	jiang yi zi zhu xia zai
+展示用演示稿	zhan shi yong yan shi gao
+章节完成进度	zhang jie wan cheng jin du
+错题批量重练	cuo ti pi liang chong lian
+按课时计费	an ke shi ji fei
+网课补看期限	wang ke bu kan qi xian
+机房座位预约	ji fang zuo wei yu yue
+书库借阅期限	shu ku jie yue qi xian
+借阅到期提示	jie yue dao qi ti shi
+提前交换议程	ti qian jiao huan yi cheng
+按议题分组	an yi ti fen zu
+异步征集意见	yi bu zheng ji yi jian
+会议纪要勘误	hui yi ji yao kan wu
+内测意见汇总	nei ce yi jian hui zong
+改版需求收集	gai ban xu qiu shou ji
+到下周再复盘	dao xia zhou zai fu pan
+跨时区排期	kua shi qu pai qi
+最后确认稿	zui hou que ren gao
+重新提交流程	chong xin ti jiao liu cheng
+已有报名记录	yi you bao ming ji lu
+到现场再登记	dao xian chang zai deng ji
+缺席原因备注	que xi yuan yin bei zhu
+先看图再填表	xian kan tu zai tian biao
+设备借用归还	she bei jie yong gui huan
+场地钥匙交接	chang di yao shi jiao jie
+# Device settings and accessibility
+系统字体放大	xi tong zi ti fang da
+单手键盘高度	dan shou jian pan gao du
+减少动画效果	jian shao dong hua xiao guo
+增大文字间距	zeng da wen zi jian ju
+放大候选栏	fang da hou xuan lan
+朗读当前选区	lang du dang qian xuan qu
+按键重复间隔	an jian chong fu jian ge
+关闭连按反馈	guan bi lian an fan kui
+自动替换提示	zi dong ti huan ti shi
+按空格确认	an kong ge que ren
+关闭候选补全	guan bi hou xuan bu quan
+忽略单词大小写	hu lve dan ci da xiao xie
+自动保留段落	zi dong bao liu duan luo
+阿拉伯数字输入	a la bo shu zi shu ru
+手动选词上屏	shou dong xuan ci shang ping
+常用扩展字符	chang yong kuo zhan zi fu
+切换页面滚动	qie huan ye mian gun dong
+维持屏幕常亮	wei chi ping mu chang liang
+恢复单手模式	hui fu dan shou mo shi
+断开外接键盘	duan kai wai jie jian pan
+键盘悬浮窗口	jian pan xuan fu chuang kou
+按键触控区域	an jian chu kong qu yu
+缩小候选栏	suo xiao hou xuan lan
+屏幕键盘边距	ping mu jian pan bian ju
+检查录音权限	jian cha lu yin quan xian
+撤回文本替换	che hui wen ben ti huan
+复制整理结果	fu zhi zheng li jie guo
+切换听写语言	qie huan ting xie yu yan
+合并语音段落	he bing yu yin duan luo
+加入当前词典	jia ru dang qian ci dian
+调低通知音量	tiao di tong zhi yin liang
+暂停设备同步	zan ting she bei tong bu
+从离线包恢复	cong li xian bao hui fu
+系统键盘设置	xi tong jian pan she zhi
+辅助触控菜单	fu zhu chu kong cai dan
+外部音频设备	wai bu yin pin she bei
+解除设备配对	jie chu she bei pei dui
+按更新日期排序	an geng xin ri qi pai xu
+提高清晰度	ti gao qing xi du
+检查小窗权限	jian cha xiao chuang quan xian
+# Finance and work documents
+电子发票查重	dian zi fa piao cha chong
+取消自动扣费	qu xiao zi dong kou fei
+扣款失败提醒	kou kuan shi bai ti xing
+按交易日对账	an jiao yi ri dui zhang
+账单逾期天数	zhang dan yu qi tian shu
+资金到账通知	zi jin dao zhang tong zhi
+撤销自动续费	che xiao zi dong xu fei
+发票抬头修改	fa piao tai tou xiu gai
+统一付款期限	tong yi fu kuan qi xian
+同城转账限额	tong cheng zhuan zhang xian e
+财务凭证附件	cai wu ping zheng fu jian
+银行回单编号	yin hang hui dan bian hao
+收款账户变更	shou kuan zhang hu bian geng
+重复扣费核查	chong fu kou fei he cha
+日终结余	ri zhong jie yu
+汇率换算记录	hui lv huan suan ji lu
+汇总开票金额	hui zong kai piao jin e
+费用分摊说明	fei yong fen tan shuo ming
+退费到账短信	tui fei dao zhang duan xin
+付款凭证编号	fu kuan ping zheng bian hao
+含税金额合计	han shui jin e he ji
+整批导出账单	zheng pi dao chu zhang dan
+补交收款凭证	bu jiao shou kuan ping zheng
+零钱归集	ling qian gui ji
+年度费用分摊	nian du fei yong fen tan
+按家庭成员分组	an jia ting cheng yuan fen zu
+个人报销额度	ge ren bao xiao e du
+按店铺分类	an dian pu fen lei
+收据签收日期	shou ju qian shou ri qi
+数字化整理档案	shu zi hua zheng li dang an
+# Software and engineering
+接口幂等设计	jie kou mi deng she ji
+游标式分页	you biao shi fen ye
+回滚点选择	hui gun dian xuan ze
+回归样本标注	hui gui yang ben biao zhu
+测试语料脱敏	ce shi yu liao tuo min
+挂起任务恢复	gua qi ren wu hui fu
+原子文件替换	yuan zi wen jian ti huan
+显示字符宽度	xian shi zi fu kuan du
+按域名聚合	an yu ming ju he
+按任务批次筛选	an ren wu pi ci shai xuan
+工作流回放	gong zuo liu hui fang
+错误上下文采样	cuo wu shang xia wen cai yang
+终止后台重试	zhong zhi hou tai chong shi
+文件尾部追加	wen jian wei bu zhui jia
+静态资源校验	jing tai zi yuan jiao yan
+字符归一化	zi fu gui yi hua
+重试等待间隔	chong shi deng dai jian ge
+日志过滤规则	ri zhi guo lv gui ze
+长连接超时	chang lian jie chao shi
+命令行参数转义	ming ling hang can shu zhuan yi
+编译缓存命中	bian yi huan cun ming zhong
+无头模式运行	wu tou mo shi yun xing
+容器镜像层	rong qi jing xiang ceng
+滚动窗口聚合	gun dong chuang kou ju he
+同源请求策略	tong yuan qing qiu ce lve
+查询字段排序	cha xun zi duan pai xu
+筛选器状态恢复	shai xuan qi zhuang tai hui fu
+序列化字段名	xu lie hua zi duan ming
+读写分离延迟	du xie fen li yan chi
+反向索引更新	fan xiang suo yin geng xin
+增量校验清单	zeng liang jiao yan qing dan
+边界样本生成	bian jie yang ben sheng cheng
+接口限流阈值	jie kou xian liu yu zhi
+转换后文本	zhuan huan hou wen ben
+修改时间匹配	xiu gai shi jian pi pei
+终端深色配色	zhong duan shen se pei se
+选择性复制	xuan ze xing fu zhi
+回收空闲连接	hui shou kong xian lian jie
+语句预编译	yu ju yu bian yi
+索引覆盖查询	suo yin fu gai cha xun
+缓存容量估算	huan cun rong liang gu suan
+跨进程传递	kua jin cheng chuan di
+装载顺序校验	zhuang zai shun xu jiao yan
+离线样本回放	li xian yang ben hui fang
+高频组合键	gao pin zu he jian
+历史命令检索	li shi ming ling jian suo

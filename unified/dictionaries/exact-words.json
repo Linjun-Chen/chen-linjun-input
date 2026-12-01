@@ -37,7 +37,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "5ab45eab1bc75552ccdeb547ad5da397043c92a4311928b22d9f319c70898bde",
+  "baseline_apk_sha256": "80245ae4861a9149ec77b9b2e78c1b8f28c428a732402746f85ff667d9acf3a4",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -59,7 +59,7 @@
     "clinical_and_lab_terms": 18,
     "laboratory_materials": 136,
     "additional_birds_and_plants": 460,
-    "editorial_phrases": 310,
+    "editorial_phrases": 580,
     "transport_and_local_landmarks": 53,
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
@@ -75,23 +75,23 @@
     "additional_waterbirds_and_plants": 85,
     "public_buildings_and_landmarks": 11,
     "materials_and_analytical_chemistry": 61,
-    "additional_trees_insects_and_fish": 210
+    "additional_trees_insects_and_fish": 210,
+    "city_services_and_neighborhoods": 45,
+    "clinical_tests_and_rehabilitation": 5
   },
-  "net_new_forms": 13276,
+  "net_new_forms": 13596,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "34eafdfd3b3d827d5aa45816a6b364a1fcbafd4ac29f3db62abac44fce884458"
+      "sha256": "98819400706d4591f8ae46129e5b6e0a000350579c6da9401677d10749c0af11"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "8eadfb699af462890efe9e18b333b3abc588b224b78ffff224901d74099d3775"
+      "sha256": "a3cbba08f0e38d0b1c91b2cae9e38c687466e397a2870052a49128ba7cddb590"
     }
   },
-  "exclusions": {
-    "春医院": "地点名称缺少可辨认的全称。"
-  },
-  "editorial_words_sha256": "c993d5c34ca804dffa44ddf3b6d9a95187f409a33c73c519cea319ef9112af81",
+  "exclusions": {},
+  "editorial_words_sha256": "f370a7f8e3a22508e947f8703868d07ab123b59107129dfeefc5518b1fdebbaf",
   "preserved_prefixes": {
     "full": {
       "baoliu": "豹瘤蛾",
@@ -101,22 +101,25 @@
       "jindai": "金带蛾",
       "lanchi": "蓝尺蛾",
       "lintai": "鳞苔蛾",
+      "wangfujieda": "王府街道",
+      "weichi": "尾尺蛾",
       "yanchi": "岩尺蛾",
       "zhanye": "展夜蛾"
     },
     "flypy": {
-      "dayemul": "大叶木兰"
+      "dayemul": "大叶木兰",
+      "jkhegsy": "荆河公园",
+      "whfujpd": "王府街道"
     }
   },
   "extension": {
-    "prior_manifest_sha256": "be6eb2ed779080caee70742a2e6fa0b949f98fff5c49ff62a6de5a922d4239a5",
+    "prior_manifest_sha256": "1e136899a7eb25f302a64e1ece9c37d7028143590c4f8033ab5e40df5a21972a",
     "counts": {
-      "editorial_phrases": 79,
-      "public_buildings_and_landmarks": 11,
-      "materials_and_analytical_chemistry": 61,
-      "additional_trees_insects_and_fish": 210
+      "editorial_phrases": 270,
+      "city_services_and_neighborhoods": 45,
+      "clinical_tests_and_rehabilitation": 5
     },
-    "net_new_forms": 361,
-    "batch": "beta60"
+    "net_new_forms": 320,
+    "batch": "beta61"
   }
 }
