@@ -1,6 +1,6 @@
 {
   "baseline_sha256": "0802284998b6a4e5c160f455bb9ab380cd514464d56512e9365bd15aec0f7203",
-  "cases_sha256": "82ce56b33721be2d828d3333dc2a77717c39ff40f04ae7a5d1b3e30486a45a67",
+  "cases_sha256": "574e81c6075245f47afdf8bdf8adeef384e0ab4ea825059ac5e50daa93c4061d",
   "groups": {
     "explicit_math": [
       {
@@ -76,28 +76,28 @@
       {
         "id": "b62-math-multiply-full",
         "scheme": "full",
-        "keys": "chenghao",
+        "keys": "chengfafuhao",
         "target": "×",
         "family": "explicit_math"
       },
       {
         "id": "b62-math-multiply-xiaohe",
         "scheme": "xiaohe",
-        "keys": "ighc",
+        "keys": "igfafuhc",
         "target": "×",
         "family": "explicit_math"
       },
       {
         "id": "b62-math-divide-full",
         "scheme": "full",
-        "keys": "chuhao",
+        "keys": "chufafuhao",
         "target": "÷",
         "family": "explicit_math"
       },
       {
         "id": "b62-math-divide-xiaohe",
         "scheme": "xiaohe",
-        "keys": "iuhc",
+        "keys": "iufafuhc",
         "target": "÷",
         "family": "explicit_math"
       },
@@ -185,6 +185,48 @@
         "scheme": "xiaohe",
         "keys": "gfh",
         "target": "√",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-short-multiply-full",
+        "scheme": "full",
+        "keys": "chenghao",
+        "target": "×",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-short-multiply-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ighc",
+        "target": "×",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-short-divide-full",
+        "scheme": "full",
+        "keys": "chuhao",
+        "target": "÷",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-short-divide-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "iuhc",
+        "target": "÷",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-multiply-homophone-full",
+        "scheme": "full",
+        "keys": "chenghao",
+        "target": "程颢",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-multiply-homophone-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ighc",
+        "target": "程颢",
         "family": "adjacent_text"
       }
     ]

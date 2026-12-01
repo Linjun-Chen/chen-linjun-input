@@ -2,11 +2,11 @@
 local symbols = {
     rime_ice = {
         pingfang = "²", depingfang = "²", lifang = "³", delifang = "³",
-        genhao = "√", chenghao = "×", chuhao = "÷", zhengfuhao = "±",
+        genhao = "√", chengfafuhao = "×", chufafuhao = "÷", zhengfuhao = "±",
     },
     double_pinyin_flypy = {
         pkfh = "²", depkfh = "²", lifh = "³", delifh = "³",
-        gfhc = "√", ighc = "×", iuhc = "÷", vgfuhc = "±",
+        gfhc = "√", igfafuhc = "×", iufafuhc = "÷", vgfuhc = "±",
     },
 }
 
