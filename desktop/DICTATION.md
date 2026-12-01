@@ -20,7 +20,7 @@ python -X utf8 desktop/dictation_probe.py input.wav --model-dir PATH_TO_SPEECH -
 
 beta.63 用 52 条相同的合成 PCM 验证了 Windows 听写和 Android 共用的整理规则。Windows 原稿逐条与 Android 基线一致，整理后 40 条公式中 24 条逐字匹配，12 条只差变量大小写。桌面验证使用文件输入，结果输出到终端。 [公式用法](../unified/BETA-63.md)
 
-独立桌面口述窗口的设计是先在后台加载模型。用自定义快捷键录音，停止后先显示原稿，再由用户点「整理」或确认术语建议。插入前核对原输入窗口和焦点，焦点变化时保留预览供复制。验收用例包括中英混说、连续口述、按键冲突和 `x²` 等 Unicode 文本。 [Windows 全局快捷键](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey) · [Windows Unicode 键盘输入](https://learn.microsoft.com/en-us/windows/win32/api/winuser/ns-winuser-keybdinput)
+独立桌面口述窗口的设计是先在后台加载模型。用自定义快捷键开始麦克风采集，停止后先显示原稿，再由用户点「整理」或确认术语建议。插入前核对原输入窗口和焦点。焦点变化或目标窗口需要更高权限时，保留预览供复制。验收用例包括快捷键冲突、中英混说、连续口述、切换输入窗口和 `x²` 等 Unicode 文本。 [Windows 全局快捷键](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey) · [本地音频采集](https://learn.microsoft.com/en-us/windows/win32/coreaudio/capturing-a-stream) · [Windows 文本插入限制](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput)
 
 电脑和手机各自在本机识别。两端先用现有 Drive 通道来回交换中英文选词快照。语音原稿和录音由发起端处理。同步验收用独立测试目录和测试身份，逐一核对两份快照及双向回读。手机无 Google 账号时走 USB。 [Drive 配置](../unified/README.md#有-google-账号时试用-drive-自动同步) · [Windows USB 同步](WINDOWS.md)
 
@@ -36,6 +36,8 @@ On the same public PCM samples, Windows and Android produced identical transcrip
 
 In beta.63, the terminal probe matched the Android baseline’s raw transcript on all 52 synthetic PCM clips. Applying the shared Android formatter gave 24 exact matches out of 40 formulas, with another 12 differing only in variable case. [Formula entry guide](../unified/BETA-63.md#english)
 
-The proposed desktop window preloads the model and offers a configurable shortcut, a raw draft, optional formatting, and confirmed insertion. If focus has moved, keep the draft available for copying. Both devices run inference locally. Drive exchanges Chinese and English learning snapshots. Use a separate QA exchange folder to verify both directions, or use USB on a phone without a Google account. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [Windows USB sync](WINDOWS.en.md)
+The proposed desktop window preloads the model and offers a configurable shortcut to capture microphone audio. It shows a raw draft with optional formatting and confirmed insertion. If the original field lost focus or the target app requires higher privileges, keep the draft available for copying. [Windows hotkeys](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey) · [Local audio capture](https://learn.microsoft.com/en-us/windows/win32/coreaudio/capturing-a-stream) · [Text insertion restrictions](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-sendinput)
+
+Both devices run inference locally. Drive exchanges Chinese and English learning snapshots. Use a separate QA exchange folder to verify both directions, or use USB on a phone without a Google account. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [Windows USB sync](WINDOWS.en.md)
 
 An isolated local exchange passed checks for all four snapshots, repeated synchronization, and rejection of older snapshots. A private Drive trial also read back two Windows snapshots and two simulated phone snapshots. All four checksums and file IDs matched. Windows received both phone fixtures and skipped them on the second run. Background updates in both directions still need a handset signed in to Drive.
