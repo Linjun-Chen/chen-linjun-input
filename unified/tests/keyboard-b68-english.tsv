@@ -1,0 +1,50 @@
+id	family	keys	target
+shes-alone	contraction	shes	she's
+shes-typing	contraction	shes typing	she's typing
+shes-ready	contraction	shes ready now	she's ready now
+she-apostrophe	contraction	she's ready	she's ready
+shes-waiting	contraction	i think shes waiting	i think she's waiting
+shes-where	contraction	shes where she should be	she's where she should be
+shes-quiet	contraction	perhaps shes quiet	perhaps she's quiet
+receive-alone	spelling	recieve	receive
+receive-please	spelling	please recieve the file	please receive the file
+receive-confirm	spelling	did you recieve the message	did you receive the message
+receive-delivery	spelling	did they recieve it	did they receive it
+receive-today	spelling	we will recieve it today	we will receive it today
+receive-title	spelling	Recieve this message	Receive this message
+receive-exact	spelling	receive	receive
+received-exact	spelling	received	received
+receiving-exact	spelling	receiving	receiving
+window-plural	case	windows	windows
+windows-two	case	two windows	two windows
+windows-clean	case	clean the windows	clean the windows
+windows-shut	case	the windows were open	the windows were open
+windows-new	case	we need new windows	we need new windows
+windows-room	case	rooms with big windows	rooms with big windows
+windows-vendor	case	Windows	Windows
+windows-vendor-context	case	try Windows again	try Windows again
+window-singular	guard	window	window
+prefix-beauty	guard	beauty	beauty
+prefix-beautiful	guard	beautiful	beautiful
+valid-beau	guard	beau	beau
+valid-shed	guard	shed	shed
+valid-shell	guard	shell	shell
+valid-hell	guard	hell	hell
+valid-well	guard	well	well
+valid-ill	guard	ill	ill
+valid-were	guard	were	were
+valid-its	guard	its	its
+valid-weather	guard	weather	weather
+valid-friend	guard	friend	friend
+valid-username	guard	username	username
+valid-apple	guard	Apple	Apple
+valid-shell-case	guard	PowerShell	PowerShell
+valid-github	guard	GitHub	GitHub
+valid-nearby	guard	where were they	where were they
+valid-british	guard	behaviour	behaviour
+valid-us	guard	behavior	behavior
+valid-title-receive	guard	Receive	Receive
+valid-word-ache	guard	ache	ache
+valid-file-share	guard	file sharing	file sharing
+guard-correction	guard	teh	the
+guard-no-escape	guard	receive the files	receive the files

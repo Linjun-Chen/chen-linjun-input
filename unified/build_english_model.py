@@ -23,6 +23,8 @@ ENABLE2K = ("https://raw.githubusercontent.com/en-wl/wordlist/"
 ENABLE2K_SHA = "44e2dd5c16c14336e8d4075a2f625af55a47cbb8b9f9ebcb7fcc3b5b1e1f0e5e"
 TOKEN = re.compile(r"[A-Za-z]+(?:['’][A-Za-z]+)?")
 PLAIN = re.compile(r"[a-z]{3,20}")
+# The base word occurs too few times in the pinned corpus for the automatic threshold.
+REVIEWED_SWAPS = {"recieve": "receive"}
 # Common standalone conversational formulas lack coverage in this CC0 export.
 # Keep this list small and use the corpus for the broader vocabulary.
 FORMULAS = {
@@ -146,6 +148,12 @@ def write_tables(corpus, ice, enable2k, output):
     transposed = swaps(unigrams, stock)
     transposed_literals = transposed.keys() & valid_words
     transposed = {typo: word for typo, word in transposed.items() if typo not in transposed_literals}
+    for typo, word in REVIEWED_SWAPS.items():
+        if word not in stock or typo in stock or typo in unigrams or typo in valid_words or typo not in transpositions(word):
+            raise ValueError(f"Invalid reviewed English transposition: {typo} -> {word}")
+        transposed.setdefault(typo, word)
+        if transposed[typo] != word:
+            raise ValueError(f"Conflicting English transposition: {typo}")
     prefixes = completions(unigrams, stock)
     omitted, omitted_literals = omissions(unigrams, stock, valid_words, transposed.keys() | prefixes.keys())
     literals = transposed_literals | omitted_literals
@@ -172,6 +180,7 @@ def write_tables(corpus, ice, enable2k, output):
                            "words": len(valid_words), "credit": "Alan Beale and the ENABLE contributors"},
         "distinct_sentences": sentences, "continuation_contexts": len(continuations),
         "unambiguous_swaps": len(transposed), "unambiguous_omissions": len(omitted),
+        "reviewed_swaps": REVIEWED_SWAPS,
         "protected_words": len(literals),
         "completion_prefixes": len(prefixes),
         "assets": {name: digest(output / name) for name in files},
