@@ -45,20 +45,23 @@ function M.func(input, env)
     local first = next_candidate(stream)
     if not first then return end
     yield(first)
-    local _, first_is_exact = reading(first, raw)
-    if not first_is_exact then
+    local first_spelling, first_is_exact = reading(first, raw)
+    if not first_spelling then
         for candidate in next_candidate, stream do yield(candidate) end
         return
     end
 
     local rank, seen_readings = 1, {}
+    local only_fuzzy = not first_is_exact
+    if only_fuzzy then seen_readings[first_spelling] = true end
     for candidate in next_candidate, stream do
         rank = rank + 1
         local spelling, exact = reading(candidate, raw)
         if rank == page_size then
-            -- Keep all earlier positions and at least one candidate for each fuzzy reading.
+            -- A fuzzy-only page can hide the typed spelling. Keep earlier positions
+            -- and at least one candidate for each fuzzy reading.
             local following = {}
-            if spelling and not exact and seen_readings[spelling] then
+            if (first_is_exact or only_fuzzy) and spelling and not exact and seen_readings[spelling] then
                 for later in next_candidate, stream do
                     local later_spelling, later_is_exact = reading(later, raw)
                     if later_is_exact then
@@ -74,6 +77,7 @@ function M.func(input, env)
             break
         end
         if spelling and not exact then seen_readings[spelling] = true end
+        only_fuzzy = only_fuzzy and spelling ~= nil and not exact
         yield(candidate)
     end
     for candidate in next_candidate, stream do yield(candidate) end

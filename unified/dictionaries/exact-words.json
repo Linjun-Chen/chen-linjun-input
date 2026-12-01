@@ -37,7 +37,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "e56f5eb102848ab66dcfbd488e144683d0ba8fe0de855252cb37fa0eca73782e",
+  "baseline_apk_sha256": "5ab45eab1bc75552ccdeb547ad5da397043c92a4311928b22d9f319c70898bde",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -59,7 +59,7 @@
     "clinical_and_lab_terms": 18,
     "laboratory_materials": 136,
     "additional_birds_and_plants": 460,
-    "editorial_phrases": 231,
+    "editorial_phrases": 310,
     "transport_and_local_landmarks": 53,
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
@@ -72,29 +72,36 @@
     "public_services_and_transport": 18,
     "additional_wildlife_and_crops": 487,
     "rehabilitation_and_examinations": 1,
-    "additional_waterbirds_and_plants": 85
+    "additional_waterbirds_and_plants": 85,
+    "public_buildings_and_landmarks": 11,
+    "materials_and_analytical_chemistry": 61,
+    "additional_trees_insects_and_fish": 210
   },
-  "net_new_forms": 12915,
+  "net_new_forms": 13276,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "42242e4c9feb1e5a7ed37d6727989e230c2320ddb9c0e54645105220f14d3d5d"
+      "sha256": "34eafdfd3b3d827d5aa45816a6b364a1fcbafd4ac29f3db62abac44fce884458"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "d5112d4f72c4fd09f532ce61daf37a6410893cf8f68fd54adedb968df88759ae"
+      "sha256": "8eadfb699af462890efe9e18b333b3abc588b224b78ffff224901d74099d3775"
     }
   },
   "exclusions": {
-    "陈氏炖鸭": "物种名用字待核对。"
+    "春医院": "地点名称缺少可辨认的全称。"
   },
-  "editorial_words_sha256": "3fe6c17238b0c2cc384f263159beb583cbca27c13f677acd1d1be67bd2698ce5",
+  "editorial_words_sha256": "c993d5c34ca804dffa44ddf3b6d9a95187f409a33c73c519cea319ef9112af81",
   "preserved_prefixes": {
     "full": {
+      "baoliu": "豹瘤蛾",
+      "dianchi": "点尺蛾",
       "gouchi": "钩翅蛾",
       "huangguanj": "黄冠菊",
       "jindai": "金带蛾",
       "lanchi": "蓝尺蛾",
+      "lintai": "鳞苔蛾",
+      "yanchi": "岩尺蛾",
       "zhanye": "展夜蛾"
     },
     "flypy": {
@@ -102,12 +109,14 @@
     }
   },
   "extension": {
-    "prior_manifest_sha256": "6d16fc0f684342b27de31aa38962401da2b2fd69d196f9ee9c2b209126264636",
+    "prior_manifest_sha256": "be6eb2ed779080caee70742a2e6fa0b949f98fff5c49ff62a6de5a922d4239a5",
     "counts": {
-      "editorial_phrases": 44,
-      "additional_waterbirds_and_plants": 85
+      "editorial_phrases": 79,
+      "public_buildings_and_landmarks": 11,
+      "materials_and_analytical_chemistry": 61,
+      "additional_trees_insects_and_fish": 210
     },
-    "net_new_forms": 129,
-    "batch": "beta59"
+    "net_new_forms": 361,
+    "batch": "beta60"
   }
 }

@@ -244,10 +244,28 @@ BETA59_TOPICS = {
     ),
 }
 
+BETA60_TOPICS = {
+    "diming": (
+        "public_buildings_and_landmarks", 260,
+        ("学院", "研究院", "研究所", "会议中心", "展览馆", "美术馆", "展览中心", "剧院", "医院",
+         "图书馆", "纪念馆", "电影院", "体育中心", "体育场", "温泉", "街市", "园区", "口岸", "要塞"),
+    ),
+    "huaxue": (
+        "materials_and_analytical_chemistry", 220,
+        ("混合物", "悬浮液", "溶液", "聚合物", "冷却剂", "显色剂", "增塑剂", "清洗剂", "标准品",
+         "试剂", "溶剂", "树脂", "蜡", "纤维", "硅胶", "染料", "填料", "指示剂", "电解质", "稳定剂"),
+    ),
+    "wuzhong": (
+        "additional_trees_insects_and_fish", 210,
+        ("栎", "枫", "槭", "松", "杉", "柏", "木槿", "枣", "兰", "牡丹", "蝉", "蜂", "蟋蟀",
+         "天牛", "蚁", "瓢虫", "叶甲", "萤", "青鳉", "鳑鲏", "石斑鱼", "鲤", "鲫", "鲈"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
     "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS, "beta54": BETA54_TOPICS,
-    "beta59": BETA59_TOPICS,
+    "beta59": BETA59_TOPICS, "beta60": BETA60_TOPICS,
 }
 TOWNSHIP_SOURCE = {
     "source": (
@@ -384,7 +402,7 @@ def generate(args):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
-    if not editorial_only and args.batch not in ("beta52", "beta53", "beta54", "beta59") and not args.reviewed:
+    if not editorial_only and args.batch not in ("beta52", "beta53", "beta54", "beta59", "beta60") and not args.reviewed:
         raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     with ZipFile(args.prior_apk) as archive:
         stock, readings = stock_dictionary(archive)
@@ -426,7 +444,7 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59") else 4
+        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59", "beta60") else 4
         rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)
     for label, path in paths.items():
         verify(path, specs[label][1])

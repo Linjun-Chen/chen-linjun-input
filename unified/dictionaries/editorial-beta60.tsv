@@ -1,0 +1,128 @@
+# Word and full Pinyin. Previously bundled forms are skipped by the generator.
+# Device and input workflows
+切换输入语言	qie huan shu ru yu yan
+恢复默认排序	hui fu mo ren pai xu
+保留候选顺序	bao liu hou xuan shun xu
+剪贴板已清空	jian tie ban yi qing kong
+复制带格式文本	fu zhi dai ge shi wen ben
+默认纯文本粘贴	mo ren chun wen ben zhan tie
+语音转写草稿	yu yin zhuan xie cao gao
+导出识别记录	dao chu shi bie ji lu
+继续录制音频	ji xu lu zhi yin pin
+暂停语音转写	zan ting yu yin zhuan xie
+术语补全	shu yu bu quan
+关闭声音反馈	guan bi sheng yin fan kui
+显示音节边界	xian shi yin jie bian jie
+录音剩余时长	lu yin sheng yu shi chang
+中英文混排	zhong ying wen hun pai
+英文首字母小写	ying wen shou zi mu xiao xie
+修正空格位置	xiu zheng kong ge wei zhi
+全角转半角	quan jiao zhuan ban jiao
+暂存未发消息	zan cun wei fa xiao xi
+截图转为文本	jie tu zhuan wei wen ben
+标签页分组	biao qian ye fen zu
+跨设备复制	kua she bei fu zhi
+密码自动填充	mi ma zi dong tian chong
+切换深色主题	qie huan shen se zhu ti
+跟随显示设置	gen sui xian shi she zhi
+压缩图片大小	ya suo tu pian da xiao
+开启本地备份	kai qi ben di bei fen
+恢复本地副本	hui fu ben di fu ben
+按文件名排序	an wen jian ming pai xu
+按拍摄时间排序	an pai she shi jian pai xu
+显示文件扩展名	xian shi wen jian kuo zhan ming
+移动到其他文件夹	yi dong dao qi ta wen jian jia
+长按分享链接	chang an fen xiang lian jie
+下载离线地图	xia zai li xian di tu
+蓝牙配对模式	lan ya pei dui mo shi
+清理临时缓存	qing li lin shi huan cun
+批量重命名	pi liang chong ming ming
+电池优化名单	dian chi you hua ming dan
+蓝牙音频延迟	lan ya yin pin yan chi
+删除重复照片	shan chu chong fu zhao pian
+家庭共享空间	jia ting gong xiang kong jian
+关闭悬浮窗口	guan bi xuan fu chuang kou
+屏幕色温校准	ping mu se wen jiao zhun
+数据文件校验	shu ju wen jian jiao yan
+保留旧版配置	bao liu jiu ban pei zhi
+分辨率自适应	fen bian lv zi shi ying
+迁移完成通知	qian yi wan cheng tong zhi
+批注同步失败	pi zhu tong bu shi bai
+缓存写入失败	huan cun xie ru shi bai
+校验值不匹配	jiao yan zhi bu pi pei
+后台下载完成	hou tai xia zai wan cheng
+改用移动网络	gai yong yi dong wang luo
+手动暂停同步	shou dong zan ting tong bu
+仅在充电时备份	jin zai chong dian shi bei fen
+优先使用无线网	you xian shi yong wu xian wang
+未找到本地副本	wei zhao dao ben di fu ben
+退订到期提醒	tui ding dao qi ti xing
+分组折叠显示	fen zu zhe die xian shi
+批量移除标签	pi liang yi chu biao qian
+按住录音松开发送	an zhu lu yin song kai fa song
+冻结测试样本	dong jie ce shi yang ben
+独立保留样本	du li bao liu yang ben
+区分同音候选	qu fen tong yin hou xuan
+候选栏长按	hou xuan lan chang an
+统计误触次数	tong ji wu chu ci shu
+回退到上一版本	hui tui dao shang yi ban ben
+延迟加载模型	yan chi jia zai mo xing
+重试失败任务	chong shi shi bai ren wu
+检测静音片段	jian ce jing yin pian duan
+识别中英文混说	shi bie zhong ying wen hun shuo
+超长录音分段	chao chang lu yin fen duan
+跨页面持续输入	kua ye mian chi xu shu ru
+压缩前后对照	ya suo qian hou dui zhao
+会议提前结束	hui yi ti qian jie shu
+会议纪要归档	hui yi ji yao gui dang
+查看快递柜编号	cha kan kuai di gui bian hao
+回收旧电池	hui shou jiu dian chi
+把快递先放门口	ba kuai di xian fang men kou
+# Idioms and established expressions
+一言以蔽之	yi yan yi bi zhi
+磨刀不误砍柴工	mo dao bu wu kan chai gong
+和而不同	he er bu tong
+纲举目张	gang ju mu zhang
+春风化雨	chun feng hua yu
+手不释卷	shou bu shi juan
+焚膏继晷	fen gao ji gui
+踔厉奋发	chuo li fen fa
+克勤克俭	ke qin ke jian
+高屋建瓴	gao wu jian ling
+量体裁衣	liang ti cai yi
+切中肯綮	qie zhong ken qing
+扪心自问	men xin zi wen
+补苴罅漏	bu ju xia lou
+去伪存真	qu wei cun zhen
+冰释前嫌	bing shi qian xian
+引而不发	yin er bu fa
+执两用中	zhi liang yong zhong
+善始善终	shan shi shan zhong
+疏而不漏	shu er bu lou
+相沿成习	xiang yan cheng xi
+白圭之玷	bai gui zhi dian
+嘉言懿行	jia yan yi xing
+含英咀华	han ying ju hua
+执经问难	zhi jing wen nan
+日就月将	ri jiu yue jiang
+功不唐捐	gong bu tang juan
+存乎一心	cun hu yi xin
+积羽沉舟	ji yu chen zhou
+曾参杀人	zeng shen sha ren
+# Public figures
+吴健雄	wu jian xiong
+赵忠尧	zhao zhong yao
+王淦昌	wang gan chang
+程开甲	cheng kai jia
+屠守锷	tu shou e
+陈芳允	chen fang yun
+郭永怀	guo yong huai
+侯德榜	hou de bang
+张钰哲	zhang yu zhe
+何泽慧	he ze hui
+林兰英	lin lan ying
+黄昆	huang kun
+陶行知	tao xing zhi
+竺可桢	zhu ke zhen
+奥本海默	ao ben hai mo
+洛夫莱斯	luo fu lai si
