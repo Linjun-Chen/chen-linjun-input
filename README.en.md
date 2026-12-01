@@ -4,7 +4,7 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.69 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.69/suishen-input-test-beta69-arm64.apk)** · [Install and test](unified/BETA-69.md#english)
+**[Download the isolated beta.71 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.71/suishen-input-test-beta71-arm64.apk)** · [Install and test](unified/BETA-71.md#english)
 
 In English prediction mode, type `is happy and`, press space, then tap `healthy`. Find the toggle under **Typing → Predict the next English word**.
 
@@ -49,7 +49,7 @@ Allow about 3 GB of storage to import all packs. If a ZIP copied by USB is missi
 - **Language and dark mode**　Under **Advanced → App language and privacy → App language**, choose English, 简体中文, or Device language. The app follows the phone's light or dark mode. Tap **中/英** for direct English typing, or open **Tools → Input mode** for English suggestions.
 - **Switch back to your usual keyboard**　Tap **Switch keyboard** in the app or open Android’s keyboard picker.
 - **Update an existing installation**　Open the new APK and tap **Update** if its package name and signature match. Back up learned words, phrases and terms under **Sync** before updating. If Android reports a signature conflict, verify the source and signature before migrating. beta.27 is a debug-signed beta built from public dictionary sources.
-- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta69-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta69-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta69-arm64.apk`. [Beta.69 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.69/SHA256SUMS.txt) · [Optional pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta71-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta71-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta71-arm64.apk`. [Beta.71 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.71/SHA256SUMS.txt) · [Optional pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **Sync learned words with a computer**　Windows supports USB exchange and Drive testing. Rime snapshots can also be exchanged manually on other desktop systems. [Windows USB setup](desktop/WINDOWS.en.md) · [Drive setup](desktop/DICTATION.md#english)
 
 [Build from source](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [Components and licenses](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
