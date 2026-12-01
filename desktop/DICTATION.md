@@ -12,7 +12,7 @@
 uv run --python 3.12 --with sherpa-onnx==2.0.3 --with sounddevice==0.5.5 python desktop/dictation_window.py --model-dir 'D:\RimeLab\sensevoice' --language zh --insert-shortcut
 ```
 
-点「开始录音」，说完点「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变为 `²`，把「x 下标十二的平方」变为 `x₁₂²`。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-66.md)
+点「开始录音」，说完点「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变为 `²`，把「x 下标十二的平方」变为 `x₁₂²`。遇到完整下标算式里的疑似字母，点「整理」会显示公式建议。核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-67.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。快捷键在听写窗口运行且启动时加了 `--insert-shortcut` 的情况下生效。Windows 原生 Edit 和 RichEdit 可在光标处接收文本，并支持编辑框自己的撤销。遇到浏览器等未支持的编辑器或快捷键冲突，点「复制」再粘贴。公式以 Unicode 文本插入。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
@@ -20,7 +20,7 @@ uv run --python 3.12 --with sherpa-onnx==2.0.3 --with sounddevice==0.5.5 python 
 
 ## 静音验证
 
-第 66 版在独立 Windows 桌面验证了打开 WAV、整理、恢复、复制、录音输入回调，以及向另一个原生编辑器进程插入文本。在同一编辑器内验证了替换选中文字、撤销和密码框保护。物理麦克风和常用第三方编辑器的覆盖仍待真机验收。
+第 67 版用相同的 16 段 PCM 回放核对原始转写，并用中英文界面分别测试公式预览、手动采用和恢复原稿。第 66 版在独立 Windows 桌面验证了打开 WAV、整理、恢复、复制、录音输入回调，以及向另一个原生编辑器进程插入文本。在同一编辑器内验证了替换选中文字、撤销和密码框保护。物理麦克风和常用第三方编辑器的覆盖仍待真机验收。
 
 命令行可单独核验原稿和整理稿。另需 JDK 21。 [SenseVoice 接口](https://k2-fsa.github.io/sherpa/onnx/sense-voice/python-api.html) · [X-ASR 接口](https://k2-fsa.github.io/sherpa/onnx/x-asr/python-api.html)
 
@@ -42,12 +42,12 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 2. Extract the offline speech pack and locate the folder containing `model.int8.onnx` and `tokens.txt`. [Download the speech packs](../README.en.md#add-offline-packs)
 3. From the repository root, run the first command above with your model directory. The first run uses `uv` to prepare Python 3.12 and its dependencies. Wait until **Offline model ready** appears.
 
-Select **Record**, then **Stop and transcribe** when you finish speaking. Each recording can run for up to three minutes. Edit the raw draft, choose **Format** to turn “superscript two” into `²` or “a subscript one plus b subscript two” into `a₁+b₂`, or choose **Restore draft** to undo formatting. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-66.md#english)
+Select **Record**, then **Stop and transcribe** when you finish speaking. Each recording can run for up to three minutes. Edit the raw draft, choose **Format** to turn “superscript two” into `²` or “a subscript one plus b subscript two” into `a₁+b₂`, or choose **Restore draft** to undo formatting. If Format suggests a letter in a complete subscript expression, review it and choose Apply formula. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-67.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. The shortcut is available while the window runs with `--insert-shortcut`. Native Windows Edit and RichEdit controls receive Unicode text and support their own undo command. Use **Copy** for browser editors and when another program holds the shortcut. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
 Use `--language en` for English. For a mix of Chinese and English in the same sentence, extract the mixed speech pack, add `--model x-asr`, and set `--model-dir` to the folder with `encoder-epoch-99-avg-1.int8.onnx`. The window follows the system language. Use `--ui-language en` or `--ui-language zh` to override it.
 
-Beta.66 was tested on a separate Windows desktop with WAV import, formatting, restoration, copying, simulated input and insertion into a separate native editor process. Selection replacement, undo and password-field protection were also checked. Physical microphones and commonly used third-party editors still need acceptance testing. The second command above verifies the raw and formatted drafts in the terminal.
+Beta.67 replayed 16 fixed PCM clips and exercised formula review, confirmation, and restoration in both UI languages. Beta.66 was tested on a separate Windows desktop with WAV import, formatting, restoration, copying, simulated input and insertion into a separate native editor process. Selection replacement, undo and password-field protection were also checked. Physical microphones and commonly used third-party editors still need acceptance testing. The second command above verifies the raw and formatted drafts in the terminal.
 
 Drive exchanges Chinese and English learning snapshots. Audio is processed on each device. Have Rime generate its local snapshots, run the `sync` command above to receive and publish, then run Rime sync again to merge the received snapshots. Use a device-specific folder mounted by Drive for desktop, a separate Rime sync directory, and your test Rime `installation_id`. Run `init` the first time with the same arguments. Windows Task Scheduler can run the command after local snapshot generation. The phone needs a Drive sign-in and access to the four files for its background sync. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [USB setup](WINDOWS.en.md)

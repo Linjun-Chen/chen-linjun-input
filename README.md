@@ -4,11 +4,11 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.66 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.66/suishen-input-test-beta66-arm64.apk)** · [安装和自测](unified/BETA-66.md)
+**[下载 beta.67 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.67/suishen-input-test-beta67-arm64.apk)** · [安装和自测](unified/BETA-67.md)
 
 切到英文联想模式，输入 `is happy and` 后按空格，可以点选 `healthy`。设置路径为「打字 → 英文下一词联想」。
 
-全拼打 `depingfang`，或小鹤双拼打 `depkfh`，按空格直接上屏 `²`。「123」上也能点选平方、立方、根号和运算符。长按空格口述后点「整理」，可生成下标、分数和负次方。 [数学输入](unified/BETA-66.md) · [Windows 离线听写](desktop/DICTATION.md)
+全拼打 `depingfang`，或小鹤双拼打 `depkfh`，按空格直接上屏 `²`。「123」上也能点选平方、立方、根号和运算符。长按空格口述后点「整理」，可生成下标、分数和负次方。出现公式建议时，先核对，再点「采用这条建议」。 [数学输入](unified/BETA-67.md) · [Windows 离线听写](desktop/DICTATION.md)
 
 [beta.27 普通版](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
@@ -47,7 +47,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 - **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。点「中/英」切换直输，或从键盘的「工具 → 输入模式」开启英文联想。
 - **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
 - **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
-- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta66-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta66-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta66-arm64.apk`。 [beta.66 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.66/SHA256SUMS.txt) · [增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta67-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta67-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta67-arm64.apk`。 [beta.67 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.67/SHA256SUMS.txt) · [增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **和电脑同步学习词频**　Windows 支持 USB 词频交换，也可试用 Drive。其他桌面平台可用 Rime 快照手动交换。 [Windows USB 设置](desktop/WINDOWS.md) · [Drive 设置](unified/README.md#有-google-账号时试用-drive-自动同步)
 
 [完整使用说明](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md) · [源码构建](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [组件与许可](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
