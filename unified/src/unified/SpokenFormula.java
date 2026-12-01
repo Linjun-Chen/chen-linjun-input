@@ -36,8 +36,16 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern SUBSCRIPT = Pattern.compile("(?:下[标標][ \\t]*|subscript[ \\t]+)("
-        + INTEGER + "|" + ENGLISH_NUMBER + ")(?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
+    private static final String INDEX_MARKER = "(?:下[标標][ \\t]*|subscript[ \\t]+)";
+    private static final String INDEX_VALUE = "(?:" + INTEGER + "|" + ENGLISH_NUMBER + ")(?![A-Za-z0-9_])";
+    private static final Pattern SUBSCRIPT = Pattern.compile(INDEX_MARKER + "(" + INDEX_VALUE + ")",
+        Pattern.CASE_INSENSITIVE);
+    private static final String WORD_START = "(?<![A-Za-z0-9_])";
+    private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + INDEX_VALUE + ")";
+    private static final Pattern INDEXED_LETTER = Pattern.compile(WORD_START + "[A-Za-z]" + BEFORE_INDEX,
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern INDEXED_B_HOMOPHONE = Pattern.compile(WORD_START + "(?:bee|be)" + BEFORE_INDEX,
+        Pattern.CASE_INSENSITIVE);
     private static final Pattern OPEN = Pattern.compile("左括[号號]|[（(]|(?:open|left)[ \\t]+parenthesis(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthesis(?![A-Za-z])",
@@ -99,6 +107,23 @@ final class SpokenFormula {
         SpokenFormula parser = new SpokenFormula(input);
         String rendered = parser.parse(true);
         return rendered != null && parser.hasMath && parser.at == input.length() ? label + rendered : text;
+    }
+
+    /** Offers a replacement only if another indexed letter anchors a complete expression. */
+    static VoicePhraseHints.Change suggestIndexedLetter(String text) {
+        if (text.length() > 160 || !INDEXED_LETTER.matcher(text).find()) return null;
+        Matcher mistaken = INDEXED_B_HOMOPHONE.matcher(text);
+        if (!mistaken.find()) return null;
+        int start = mistaken.start();
+        int end = mistaken.end();
+        String spoken = mistaken.group();
+        String letter = Character.isUpperCase(spoken.charAt(0)) ? "B" : "b";
+        if (mistaken.find()) return null;
+        String original = text.trim();
+        if (!format(original).equals(original)) return null;
+        String alternate = (text.substring(0, start) + letter + text.substring(end)).trim();
+        if (format(alternate).equals(alternate)) return null;
+        return new VoicePhraseHints.Change(start, end, spoken, letter);
     }
 
     private static final class Operand {

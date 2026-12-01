@@ -70,6 +70,11 @@ def recording(path):
 
 
 def format_transcript(text):
+    return preview_transcript(text)[0]
+
+
+def preview_transcript(text):
+    from base64 import b64decode
     java, javac = which("java"), which("javac")
     if not java or not javac:
         raise FileNotFoundError("Install JDK 21 and add java and javac to PATH to use --format")
@@ -86,10 +91,11 @@ def format_transcript(text):
                    desktop / "DictationPreview.java")
         run([javac, "-encoding", "UTF-8", "-d", classes, *sources], check=True, capture_output=True, timeout=30)
         result = run(
-            [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview"],
+            [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview", "--review"],
             input=text.encode("utf-8"), check=True, capture_output=True, timeout=10,
         )
-    return result.stdout.decode("utf-8")
+    output = [b64decode(line, validate=True).decode("utf-8") for line in result.stdout.splitlines()]
+    return output[0], output[1] if len(output) == 2 else None
 
 
 def main():
@@ -105,7 +111,11 @@ def main():
         engine = recognizer(args.model_dir, args.model, args.language)
         raw = decode(engine, pcm)
         if args.format:
-            print(json.dumps({"raw": raw, "formatted": format_transcript(raw)}, ensure_ascii=False))
+            formatted, suggested = preview_transcript(raw)
+            output = {"raw": raw, "formatted": formatted}
+            if suggested is not None:
+                output["formula_suggestion"] = suggested
+            print(json.dumps(output, ensure_ascii=False))
         else:
             print(raw)
     except CalledProcessError as error:

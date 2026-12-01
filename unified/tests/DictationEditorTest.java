@@ -23,6 +23,7 @@ public final class DictationEditorTest {
                 same("math without formatting", raw, DictationEditor.draft(raw, null, "", false).formatted);
             }
         }
+        formulaSuggestions();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
         same("uncertain term remains a suggestion", spoken, terminology.formatted);
@@ -213,6 +214,37 @@ public final class DictationEditorTest {
         same("formatted draft preserves the original prefix", before + "保留周二", original.afterReplacement("保留周二").before());
         same("partial filtered write is not a verified replacement", false, original.afterReplacement("星期一").equals(
             DictationRange.read(before + "星期" + after, 120, before.length() + 2, before.length() + 2, 96)));
+    }
+
+    private static void formulaSuggestions() {
+        String raw = "A subscript 1+ be subscript 2.";
+        DictationEditor.Draft review = DictationEditor.draft(raw, null, "", true);
+        same("typed formula review retains the source", raw, review.raw);
+        same("formatting alone retains the homophone", raw, review.formatted);
+        same("formula suggestion is marked separately from terms", true, review.formulaSuggestion);
+        same("one localized correction", "be → b", review.suggestions().get(0).label());
+        same("formula requires confirmation", raw, review.withAcceptedTerms(new BitSet()));
+        same("confirm inference and render the complete formula", "A₁+b₂", accept(review, 0));
+        same("restore the identical original", raw, review.raw);
+        same("review is enabled when unrelated user aliases exist", true,
+            DictationEditor.draft(raw, null, "foo=bar", true).formulaSuggestion);
+        same("no inference for literal editors", false,
+            DictationEditor.draft(raw, null, "", false).formulaSuggestion);
+        same("confirm a mixed-language expression", "公式是 B₂+a₁",
+            accept(DictationEditor.draft("公式是 Bee下标二加a下标一。", null, "", true), 0));
+        same("confirm a lower-case mathematical variable", "x₁−b₁₂",
+            accept(DictationEditor.draft("x subscript one minus bee subscript 12", null, "", true), 0));
+        for (String control : new String[] {
+            "Be subscript two.", "Please let A subscript one be subscript two.",
+            "A subscript 1+ bee subscript 2 watts.", "A subscript 1 plus beach subscript 2.",
+            "A subscript 1+ be subscript 2 plus bee subscript 3.", "A subscript 1+ be subscript 2+",
+            "A subscript 1 plus be subscript 123.", "「A subscript 1+ be subscript 2」",
+            "https://example.org/A subscript 1+ be subscript 2."
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);
+            same("no formula suggestion / " + control, false, draft.formulaSuggestion);
+            same("no accepted change / " + control, draft.formatted, acceptAll(draft));
+        }
     }
 
     private static String confirmed(String raw, String prefix) {

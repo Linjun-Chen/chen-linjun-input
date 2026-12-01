@@ -11,7 +11,7 @@ import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from dictation_probe import MODELS, decode, format_transcript, recognizer, recording
+from dictation_probe import MODELS, decode, preview_transcript, recognizer, recording
 
 
 RECORD_LIMIT_SECONDS = 180
@@ -41,6 +41,7 @@ class DictationWindow:
         self.chinese = chinese
         self.engine = None
         self.original = ""
+        self.pending_formula = None
         self.done = None
         self.stop = None
         self.results = SimpleQueue()
@@ -74,13 +75,18 @@ class DictationWindow:
         scrollbar.pack(side="right", fill="y")
         self.editor.pack(side="left", expand=True, fill="both")
 
-        actions = ttk.Frame(panel)
-        actions.pack(fill="x")
-        self.format_button = ttk.Button(actions, text=self.t("整理", "Format"), command=self.format)
+        self.review_row = ttk.Frame(panel)
+        self.review_label = ttk.Label(self.review_row, wraplength=315)
+        self.review_label.pack(side="left", fill="x", expand=True)
+        self.apply_button = ttk.Button(self.review_row, text=self.t("采用公式", "Apply formula"), command=self.apply_formula)
+        self.apply_button.pack(side="right")
+        self.actions = ttk.Frame(panel)
+        self.actions.pack(fill="x")
+        self.format_button = ttk.Button(self.actions, text=self.t("整理", "Format"), command=self.format)
         self.format_button.pack(side="left")
-        self.restore_button = ttk.Button(actions, text=self.t("换回原稿", "Restore draft"), command=self.restore)
+        self.restore_button = ttk.Button(self.actions, text=self.t("换回原稿", "Restore draft"), command=self.restore)
         self.restore_button.pack(side="left", padx=(8, 0))
-        self.copy_button = ttk.Button(actions, text=self.t("复制", "Copy"), command=self.copy)
+        self.copy_button = ttk.Button(self.actions, text=self.t("复制", "Copy"), command=self.copy)
         self.copy_button.pack(side="right")
         if insert_shortcut:
             from windows_insert import InsertShortcut
@@ -115,7 +121,7 @@ class DictationWindow:
                                      else self.t("开始录音", "Record"))
         controls = ((self.record_button, ready or recording), (self.file_button, ready),
                     (self.format_button, ready), (self.restore_button, ready and bool(self.original)),
-                    (self.copy_button, ready))
+                    (self.copy_button, ready), (self.apply_button, ready and self.pending_formula is not None))
         for button, enabled in controls:
             button.state(["!disabled" if enabled else "disabled"])
         self.editor.configure(state="normal" if self.done is None else "disabled")
@@ -176,6 +182,7 @@ class DictationWindow:
         return self.editor.get("1.0", "end-1c")
 
     def set_text(self, value):
+        self.clear_formula()
         self.editor.delete("1.0", "end")
         self.editor.insert("1.0", value)
 
@@ -215,11 +222,36 @@ class DictationWindow:
         if not value.strip():
             return
 
-        def show_formatted(formatted):
-            self.set_text(formatted)
-            self.status.set(self.t("已整理 · 可换回原稿", "Formatted · Restore draft to undo"))
+        self.clear_formula()
 
-        self.submit(self.t("正在整理", "Formatting"), lambda: format_transcript(value), show_formatted)
+        def show_formatted(review):
+            formatted, suggested = review
+            self.set_text(formatted)
+            if suggested is None:
+                self.status.set(self.t("已整理 · 可换回原稿", "Formatted · Restore draft to undo"))
+            else:
+                self.pending_formula = (formatted, suggested)
+                self.review_label.configure(text=suggested)
+                self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
+                self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
+
+        self.submit(self.t("正在整理", "Formatting"), lambda: preview_transcript(value), show_formatted)
+
+    def clear_formula(self):
+        self.pending_formula = None
+        self.review_row.pack_forget()
+
+    def apply_formula(self):
+        if self.pending_formula is None:
+            return
+        before, suggested = self.pending_formula
+        if self.text() != before:
+            self.clear_formula()
+            self.status.set(self.t("文字已有改动，请重新整理。", "The text changed. Format it again to review the formula."))
+        else:
+            self.set_text(suggested)
+            self.status.set(self.t("已采用公式 · 可换回原稿", "Formula applied · Restore draft to undo"))
+        self.update_controls()
 
     def restore(self):
         self.set_text(self.original)

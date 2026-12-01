@@ -439,7 +439,7 @@ public final class InlineVoice {
                 recording = samples;
                 preferences.edit().putLong("last_response_ms", responseMs).putLong("last_first_ms", firstMs)
                     .remove("last_insert_ms").apply();
-                if (considerUsage) {
+                if (considerUsage && !result.formulaSuggestion) {
                     for (VoicePhraseHints.Change suggestion : result.suggestions()) {
                         VoiceTermHistory.suggestion(preferences, suggestion.label());
                     }
@@ -557,6 +557,7 @@ public final class InlineVoice {
         boolean canRestore = !written.equals(draft.raw);
         int nextTerm = acceptedTerms.nextClearBit(0);
         boolean hasTerm = nextTerm < draft.suggestions().size();
+        boolean reviewFormula = hasTerm && draft.formulaSuggestion;
         if (!canFormat && !canRestore && !hasTerm) {
             close();
             return;
@@ -566,7 +567,9 @@ public final class InlineVoice {
         LinearLayout bar = new LinearLayout(localized);
         bar.setGravity(Gravity.CENTER_VERTICAL);
         boolean canReplace = Build.VERSION.SDK_INT >= 34 && writtenRange != null;
-        if (canFormat) {
+        if (reviewFormula) {
+            addAction(bar, style, t("整理", "Format"), () -> previewTerm(nextTerm));
+        } else if (canFormat) {
             addAction(bar, style, canReplace ? t("整理", "Format") : t("整理稿", "Draft"), () ->
                 replaceWritten(draft.formatted, () -> {
                     formatted = true;
@@ -581,7 +584,7 @@ public final class InlineVoice {
                     ImeDiagnostics.voiceRawRestored();
                 }));
         }
-        if (hasTerm && !canFormat) {
+        if (hasTerm && !canFormat && !reviewFormula) {
             addAction(bar, style, t("术语建议", "Term suggestions"), () -> previewTerm(nextTerm));
         }
         bar.addView(style.icon(R.drawable.ic_outline_cancel_24, t("关闭听写操作", "Dismiss dictation actions"),
@@ -617,9 +620,10 @@ public final class InlineVoice {
         String duration = String.format(java.util.Locale.ROOT, t("本次 %.2f 秒", "Ready in %.2f s"), responseMs / 1000.0);
         boolean offerDraft = copyOnly && !draft.formatted.equals(draft.raw);
         boolean offerTerms = copyOnly && !offerDraft && !draft.suggestions().isEmpty();
-        String alternate = offerDraft ? t("查看整理稿", "View draft")
+        boolean offerFormula = copyOnly && draft.formulaSuggestion;
+        String alternate = offerFormula ? t("整理", "Format") : offerDraft ? t("查看整理稿", "View draft")
             : offerTerms ? t("术语建议", "Term suggestions") : t("重说", "Retry");
-        Runnable onAlternate = offerDraft ? () -> showCopy(draft.formatted)
+        Runnable onAlternate = offerFormula ? () -> previewTerm(0) : offerDraft ? () -> showCopy(draft.formatted)
             : offerTerms ? () -> previewTerm(0) : this::startCapture;
         panel.review(t("听写原稿", "Original dictation"), draft.raw, copyOnly ? manualNote() : duration,
             recording == null ? null : this::playRecording, alternate, onAlternate,
@@ -638,13 +642,14 @@ public final class InlineVoice {
         boolean canReplace = Build.VERSION.SDK_INT >= 34 && matches(writtenRange);
         state = State.REVIEW;
         String change = draft.suggestions().get(index).label();
-        panel.review(t("术语建议", "Term suggestion"), revised, canReplace ? change : change + " · " + manualNote(),
+        String title = draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
+        panel.review(title, revised, canReplace ? change : change + " · " + manualNote(),
             null, t("下一条", "Next"), nextIndex == index ? null : () -> previewTerm(nextIndex),
             canReplace ? t("采用这条建议", "Apply this suggestion") : t("复制建议稿", "Copy suggested draft"),
             canReplace ? () -> replaceWritten(revised, () -> {
                 acceptedTerms.set(index);
                 formatted = true;
-                countTerms();
+                if (!draft.formulaSuggestion) countTerms();
             }) : () -> copy(revised));
     }
 
@@ -657,7 +662,8 @@ public final class InlineVoice {
         panel.review(original ? t("听写原稿", "Original dictation") : t("听写整理稿", "Formatted draft"),
             text.isEmpty() ? t("整理后没有文字", "No text remains after formatting") : text, manualNote(),
             null, t("查看原文", "View original"), original ? null : () -> showCopy(draft.raw),
-            t("术语建议", "Term suggestions"), offerTerm ? () -> previewTerm(nextTerm) : null,
+            draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestions"),
+            offerTerm ? () -> previewTerm(nextTerm) : null,
             t("复制并返回", "Copy and return"), text.isEmpty() ? null : () -> copy(text));
     }
 

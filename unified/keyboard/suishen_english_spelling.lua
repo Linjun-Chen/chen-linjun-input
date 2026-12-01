@@ -54,7 +54,7 @@ function M.func(input, env)
     local segment = ctx.composition:back()
     local correct, prefixes
     if segment and segment.start == 0 and segment._end == #raw and ctx.caret_pos == #raw
-        and raw:match("^[A-Za-z][a-z]+$") and not ctx:get_option("ascii_mode") then
+        and (raw:match("^[A-Za-z][a-z]+$") or raw == "WERE") and not ctx:get_option("ascii_mode") then
         local lower = raw:lower()
         local spelling = env.spelling[lower]
         -- A self-mapping protects a valid spelling missing from the base table.
@@ -67,8 +67,14 @@ function M.func(input, env)
                 correct = correct:sub(1, 1):upper() .. correct:sub(2)
             end
         end
-        if not correct and not ctx:get_option("_suishen_disable_english_completion") then
-            prefixes = env.prefixes[raw]
+        if not correct then
+            -- The apostrophe-free alias for "we're" shares its code with "were".
+            -- Put the existing exact candidate first while retaining learned choices and the alias.
+            if lower == "were" then
+                prefixes = ""
+            elseif not ctx:get_option("_suishen_disable_english_completion") then
+                prefixes = env.prefixes[raw]
+            end
         end
     end
 

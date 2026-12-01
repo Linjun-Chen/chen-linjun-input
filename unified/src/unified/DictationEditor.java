@@ -452,6 +452,7 @@ final class DictationEditor {
     static final class Draft {
         final String raw;
         final String formatted;
+        final boolean formulaSuggestion;
         private final VoicePhraseHints.Suggestion hint;
         private final Map<String, String> aliases;
         private final boolean tidy;
@@ -466,7 +467,13 @@ final class DictationEditor {
             this.normalizeNumbers = normalizeNumbers;
             this.mixedSpacing = mixedSpacing;
             formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
-            this.hint = formatted.isEmpty() || quoted(raw) ? null : hint;
+            boolean canSuggest = !formatted.isEmpty() && !quoted(raw);
+            VoicePhraseHints.Change indexedLetter = canSuggest && tidy && applyTerms(raw, aliases).equals(raw)
+                ? SpokenFormula.suggestIndexedLetter(raw) : null;
+            formulaSuggestion = indexedLetter != null;
+            this.hint = formulaSuggestion
+                ? new VoicePhraseHints.Suggestion(raw, Collections.singletonList(indexedLetter))
+                : canSuggest ? hint : null;
         }
 
         List<VoicePhraseHints.Change> suggestions() {
