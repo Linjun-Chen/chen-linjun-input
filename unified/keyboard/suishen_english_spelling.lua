@@ -35,6 +35,7 @@ end
 
 local function publish_completions(raw, rows, priorities, preferred, keep_literal)
     local emitted = {}
+    local exact = case_collisions[raw:lower()] and raw:lower() or raw
     local function publish(candidate)
         if candidate and not emitted[candidate] then
             emitted[candidate] = true
@@ -56,7 +57,7 @@ local function publish_completions(raw, rows, priorities, preferred, keep_litera
         if keep_literal then publish(known[raw] or Candidate("suishen_literal", 0, #raw, raw, "")) end
     end
     for _, candidate in ipairs(rows) do
-        if learned(candidate) or candidate.text:lower() == raw then publish(candidate) end
+        if learned(candidate) or candidate.text:lower() == exact then publish(candidate) end
     end
     for word in priorities:gmatch("[a-z]+") do publish(known[word]) end
     for _, candidate in ipairs(rows) do publish(candidate) end
