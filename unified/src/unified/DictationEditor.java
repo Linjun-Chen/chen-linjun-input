@@ -107,6 +107,8 @@ final class DictationEditor {
         cleaned = RESTART.matcher(cleaned).replaceAll("$1$2");
         cleaned = REPEATED_MARKER.matcher(cleaned).replaceFirst("$1");
         if (normalizedLength(cleaned) * 2 < normalizedLength(edited)) cleaned = edited;
+        String formula = SpokenFormula.format(cleaned);
+        if (!formula.equals(cleaned)) return formula;
         cleaned = KEEP_LAST_INSTRUCTION.matcher(cleaned).replaceFirst("$1");
         cleaned = applyCorrections(cleaned);
         cleaned = DIAL_REVISION.matcher(cleaned).replaceFirst("打 $1$2");

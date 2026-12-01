@@ -79,6 +79,7 @@
 安宫牛黄栓	angongniuhuangshuan	1
 安化街道	anhuajiedao	1
 安化彝族乡	anhuayizuxiang	1
+暗弧蛤	anhuha	1
 安灰蝶	anhuidie	1
 氨茴内酐	anhuineigan	1
 安徽芜湖鸠江	anhuiwuhujiujiang	1
@@ -344,6 +345,7 @@
 白肌银鱼	baijiyinyu	1
 白脸角鸮	bailianjiaoxiao	1
 白脸鸮	bailianxiao	1
+白令鳐	bailingyao	1
 白岭镇	bailingzhen	1
 白鳞莎草	bailinsuocao	1
 白鹭公园	bailugongyuan	1
@@ -380,12 +382,14 @@
 白坡彝族乡	baipoyizuxiang	1
 白清姚千街道	baiqingyaoqianjiedao	1
 白求恩手术室旧址	baiqiuenshoushushijiuzhi	1
+白球蛤	baiqiuha	1
 白旗寨满族乡	baiqizhaimanzuxiang	1
 百泉公园	baiquangongyuan	1
 白箬铺镇	bairuopuzhen	1
 白乳泉街道	bairuquanjiedao	1
 百色右江	baiseyoujiang	1
 白沙埠镇	baishabuzhen	1
+白沙丁鱼	baishadingyu	1
 白沙河街道	baishahejiedao	1
 白沙路街道	baishalujiedao	1
 白山浑江	baishanhunjiang	1
@@ -435,6 +439,7 @@
 白牙市镇	baiyashizhen	1
 白崖台乡	baiyataixiang	1
 白依拉嘎乡	baiyilagaxiang	1
+白樱蛤	baiyingha	1
 白银库伦牧场	baiyinkulunmuchang	1
 白源街街道	baiyuanjiejiedao	1
 白羽街道	baiyujiedao	1
@@ -507,6 +512,7 @@
 板房子镇	banfangzizhen	1
 班芙国家公园	banfuguojiagongyuan	1
 半杆脂鲤	banganzhili	1
+帮斗蛤	bangdouha	1
 棒蝠蛾	bangfue	1
 棒杆藻	bangganzao	1
 蚌湖公园	banghugongyuan	1
@@ -581,6 +587,7 @@
 半醒半醉	banxingbanzui	1
 半星海胆	banxinghaidan	1
 斑叶锦香草	banyejinxiangcao	1
+伴溢蛤	banyiha	1
 半泳鲤	banyongli	1
 半疣柄牛肝菌	banyoubingniuganjun	1
 斑渔鸮	banyuxiao	1
@@ -626,6 +633,7 @@
 宝界公园	baojiegongyuan	1
 保基苗族彝族乡	baojimiaozuyizuxiang	1
 保康街道办事处	baokangjiedaobanshichu	1
+薄壳蛤	baokeha	1
 薄孔菌	baokongjun	1
 宝库乡	baokuxiang	1
 宝莲街道	baolianjiedao	1
@@ -653,6 +661,7 @@
 宝石草鳚	baoshicaowei	1
 包氏凤仙花	baoshifengxianhua	1
 宝石兰	baoshilan	1
+鲍氏瓮鳐	baoshiwengyao	1
 宝石轴承	baoshizhoucheng	1
 宝塔街道	baotajiedao	1
 保滩街道	baotanjiedao	1
@@ -661,6 +670,7 @@
 鲍特菌	baotejun	1
 保亭近腹吸鳅	baotingjinfuxiqiu	1
 抱突蛱蝶	baotujiadie	1
+豹纹鲨	baowensha	1
 报晓新村	baoxiaoxincun	1
 宝西街道	baoxijiedao	1
 宝兴鼠尾草	baoxingshuweicao	1
@@ -764,6 +774,7 @@
 杯苞菊	beibaoju	1
 北城铺镇	beichengpuzhen	1
 北陈集镇	beichenjizhen	1
+杯齿蛤	beichiha	1
 北村街道	beicunjiedao	1
 北道埠街道	beidaobujiedao	1
 北道门街道	beidaomenjiedao	1
@@ -807,6 +818,7 @@
 倍加造镇	beijiazaozhen	1
 北街办事处街道	beijiebanshichujiedao	1
 北街街道	beijiejiedao	1
+北极蛤	beijiha	1
 北极街道	beijijiedao	1
 北京报国寺	beijingbaoguosi	1
 北京路街道	beijinglujiedao	1
@@ -923,6 +935,7 @@
 变色丽脂鲤	bianselizhili	1
 变色拟上口脂鲤	biansenishangkouzhili	1
 变色跳岩鳚	biansetiaoyanwei	1
+变上限积分	bianshangxianjifen	1
 鞭鞘藻	bianshaozao	1
 扁头哈那鲨	biantouhanasha	1
 扁头叶蝉	biantouyechan	1
@@ -936,9 +949,13 @@
 编译缓存命中	bianyihuancunmingzhong	1
 变异铁角蕨	bianyitiejiaojue	1
 边缘防误触	bianyuanfangwuchu	1
+边缘概率分布	bianyuangailvfenbu	1
+边缘似然估计	bianyuansiranguji	1
 变珠藻	bianzhuzao	1
 标湖林场	biaohulinchang	1
 标签页分组	biaoqianyefenzu	1
+标准误估计	biaozhunwuguji	1
+标准正交基	biaozhunzhengjiaoji	1
 璧城街道	bichengjiedao	1
 篦齿蕨	bichijue	1
 篦齿眼子菜	bichiyanzicai	1
@@ -1095,6 +1112,7 @@
 博克氏诺德脂鲤	bokeshinuodezhili	1
 博克图镇	boketuzhen	1
 波拉波拉	bolabola	1
+波浪蛤	bolangha	1
 玻璃忽镜乡	bolihujingxiang	1
 玻璃山镇	bolishanzhen	1
 博利瓦溪脂鲤	boliwaxizhili	1
@@ -1131,11 +1149,13 @@
 博斯坦乡	bositanxiang	1
 博斯坦镇	bositanzhen	1
 博斯腾湖乡	bositenghuxiang	1
+泊松近似	bosongjinsi	1
 波塘镇	botangzhen	1
 伯特氏金翅雀鲷	boteshijinchiquediao	1
 拨土蛙	botuwa	1
 博望街道	bowangjiedao	1
 僰王山镇	bowangshanzhen	1
+波纹蛤	bowenha	1
 波纹小尺蛾	bowenxiaochie	1
 波纹藻	bowenzao	1
 博兴街道	boxingjiedao	1
@@ -1146,6 +1166,8 @@
 亳州路街道	bozhoulujiedao	1
 博孜达克镇	bozidakezhen	1
 不饱和化合物	bubaohehuahewu	1
+不变子空间	bubianzikongjian	1
+步长自适应	buchangzishiying	1
 补充收件地址	buchongshoujiandizhi	1
 埠村街道	bucunjiedao	1
 步达远镇	budayuanzhen	1
@@ -1161,10 +1183,12 @@
 布伦口乡	bulunkouxiang	1
 布洛芬滴剂	buluofendiji	1
 布洛伪麻混悬液	buluoweimahunxuanye	1
+布目蛤	bumuha	1
 布诺洛尔盐酸盐	bunuoluoeryansuanyan	1
 不溶性偶氮染料	burongxingoudanranliao	1
 布氏藻	bushizao	1
 不似丽脂鲤	busilizhili	1
+不完全平方	buwanquanpingfang	1
 不稳定化合物	buwendinghuahewu	1
 不稳定氢化物	buwendingqinghuawu	1
 步文街道	buwenjiedao	1
@@ -1191,7 +1215,10 @@
 采样偏倚	caiyangpianyi	1
 采样时钟	caiyangshizhong	1
 彩织街道	caizhijiedao	1
+残差平方和	canchapingfanghe	1
+残差诊断	canchazhenduan	1
 残齿鲤	canchili	1
+蚕豆蛤	candouha	1
 仓埠街道	cangbujiedao	1
 藏花忍冬	canghuarendong	1
 沧口街道	cangkoujiedao	1
@@ -1207,6 +1234,7 @@
 参梅养胃冲剂	canmeiyangweichongji	1
 草孢菌	caobaojun	1
 曹城街道	caochengjiedao	1
+糙齿鲨	caochisha	1
 曹范街道	caofanjiedao	1
 草稿验算	caogaoyansuan	1
 曹黄林镇	caohuanglinzhen	1
@@ -1377,6 +1405,7 @@
 昌马镇	changmazhen	1
 长宁区公园	changningqugongyuan	1
 长宁社区服务中心	changningshequfuwuzhongxin	1
+唱片蛤	changpianha	1
 昌平区公园	changpingqugongyuan	1
 常青街街道	changqingjiejiedao	1
 长鳍乌鲂	changqiwufang	1
@@ -1392,10 +1421,14 @@
 长滩办事处	changtanbanshichu	1
 长头叶蝉	changtouyechan	1
 长臀银鱼	changtunyinyu	1
+常微分方程组	changweifenfangchengzu	1
+长尾鳐	changweiyao	1
+长吻蛤	changwenha	1
 长吻蛙	changwenwa	1
 长小穗莎草	changxiaosuisuocao	1
 常兴店镇	changxingdianzhen	1
 长雄苔草	changxiongtaicao	1
+常系数方程	changxishufangcheng	1
 长须蜂	changxufeng	1
 长阳公园	changyanggongyuan	1
 长叶枹栎	changyebaoli	1
@@ -1482,6 +1515,7 @@
 城东湖街道	chengdonghujiedao	1
 城东路街道	chengdonglujiedao	1
 橙端粉蝶	chengduanfendie	1
+成对样本检验	chengduiyangbenjianyan	1
 承恩街道	chengenjiedao	1
 橙腹鹦鹉	chengfuyingwu	1
 城港路街道	chengganglujiedao	1
@@ -1530,6 +1564,7 @@
 陈氏耳蕨	chenshierjue	1
 陈圩林场	chenweilinchang	1
 陈涌公园	chenyonggongyuan	1
+砗磲蛤	chequha	1
 车上林场	cheshanglinchang	1
 车位现场缴费	cheweixianchangjiaofei	1
 撤销自动续费	chexiaozidongxufei	1
@@ -1538,6 +1573,7 @@
 翅柄岩荠	chibingyanji	1
 齿耳菌	chierjun	1
 齿蛱蛾	chijiae	1
+翅旗鱼	chiqiyu	1
 赤石斑鱼	chishibanyu	1
 翅线藻	chixianzao	1
 池阳街道	chiyangjiedao	1
@@ -1545,6 +1581,7 @@
 齿叶景天	chiyejingtian	1
 驰足螳	chizutang	1
 崇安寺街道	chongansijiedao	1
+重采样检验	chongcaiyangjianyan	1
 崇德街道	chongdejiedao	1
 崇德路街道	chongdelujiedao	1
 崇法寺街道	chongfasijiedao	1
@@ -1604,6 +1641,8 @@
 串珠环蝶	chuanzhuhuandie	1
 川主乡	chuanzhuxiang	1
 串珠眼蝶	chuanzhuyandie	1
+初等行变换	chudenghangbianhuan	1
+初等列变换	chudengliebianhuan	1
 厨房鼠尾草	chufangshuweicao	1
 楚古兰街道	chugulanjiedao	1
 垂边红孢牛肝菌	chuibianhongbaoniuganjun	1
@@ -1651,6 +1690,7 @@
 春熙路街道	chunxilujiedao	1
 唇脂鲤	chunzhili	1
 触屏误触	chupingwuchu	1
+初始概率分布	chushigailvfenbu	1
 雏田苔草	chutiantaicao	1
 出头岭镇	chutoulingzhen	1
 滁阳街道	chuyangjiedao	1
@@ -1767,6 +1807,7 @@
 大岱林场	dadailinchang	1
 大刀螳	dadaotang	1
 大岛章鱼	dadaozhangyu	1
+大电鲼	dadianfen	1
 大东新村	dadongxincun	1
 大法幢寺	dafazhuangsi	1
 大风子酸乙酯	dafengzisuanyizhi	1
@@ -1813,6 +1854,7 @@
 带叶兰	daiyelan	1
 呆鹰岭镇	daiyinglingzhen	1
 代字营镇	daiziyingzhen	1
+大角蛤	dajiaoha	1
 大角金龟	dajiaojingui	1
 大角苔	dajiaotai	1
 大茎点菌	dajingdianjun	1
@@ -2039,6 +2081,7 @@
 等你忙完再说	dengnimangwanzaishuo	1
 登沙河街道	dengshahejiedao	1
 灯丝兰	dengsilan	1
+灯塔蛤	dengtaha	1
 灯塔街道	dengtajiedao	1
 登特科镇	dengtekezhen	1
 等我两分钟	dengwoliangfenzhong	1
@@ -2049,6 +2092,7 @@
 德容街道	derongjiedao	1
 德荣马乡	derongmaxiang	1
 德山街道	deshanjiedao	1
+德文蛤	dewenge	1
 德溪街道	dexijiedao	1
 德馨街道	dexinjiedao	1
 德新镇	dexinzhen	1
@@ -2063,6 +2107,7 @@
 点刺蛾	diancie	1
 淀粉碘化钾试纸	dianfendianhuajiashizhi	1
 淀粉糖类复合物	dianfentangleifuhewu	1
+点估计量	diangujiliang	1
 电海街道	dianhaijiedao	1
 电荷转移络合物	dianhezhuanyiluohewu	1
 电灰蝶	dianhuidie	1
@@ -2106,7 +2151,9 @@
 蝶灯蛾	diedenge	1
 叠裂银莲花	dielieyinlianhua	1
 迪尔公园	diergongyuan	1
+第二类曲线积分	dierleiquxianjifen	1
 叠瓦效应	diewaxiaoying	1
+碟文蛤	diewenge	1
 地方国营六连林场	difangguoyingliulianlinchang	1
 棣丰街道	difengjiedao	1
 地杆菌	diganjun	1
@@ -2126,6 +2173,7 @@
 丁埠头村	dingbutoucun	1
 定城街道	dingchengjiedao	1
 订单超时关闭	dingdanchaoshiguanbi	1
+叮当蛤	dingdangha	1
 丁道口村	dingdaokoucun	1
 丁德尔国家公园	dingdeerguojiagongyuan	1
 定鼎门街道	dingdingmenjiedao	1
@@ -2261,6 +2309,7 @@
 弟兄山镇	dixiongshanzhen	1
 低氧激发试验	diyangjifashiyan	1
 低眼鲑脂鲤	diyanguizhili	1
+第一类曲线积分	diyileiquxianjifen	1
 地鹦鹉	diyingwu	1
 狄寨街道	dizhaijiedao	1
 地杖菌	dizhangjun	1
@@ -2268,6 +2317,7 @@
 地震纪念公园	dizhenjiniangongyuan	1
 地震遗址公园	dizhenyizhigongyuan	1
 地质国家公园	dizhiguojiagongyuan	1
+低秩矩阵近似	dizhijuzhenjinsi	1
 低株鹅观草	dizhueguancao	1
 东安各庄镇	dongangezhuangzhen	1
 东岸街道	donganjiedao	1
@@ -2387,6 +2437,7 @@
 东刘集镇	dongliujizhen	1
 东力新村	donglixincun	1
 东里庄镇	donglizhuangzhen	1
+东龙古村	donglonggucun	1
 东鲁街道	donglujiedao	1
 东洛乡	dongluoxiang	1
 东马坊街道	dongmafangjiedao	1
@@ -2610,6 +2661,7 @@
 对丙基苯甲醚	duibingjibenjiami	1
 对丙基苯甲酸	duibingjibenjiasuan	1
 对丙基苯乙酮	duibingjibenyitong	1
+对称半正定	duichenbanzhengding	1
 对刺藤	duiciteng	1
 对丁基苯甲酸	duidingjibenjiasuan	1
 对丁基苯乙酮	duidingjibenyitong	1
@@ -2625,11 +2677,13 @@
 对甲苯亚磺酸	duijiabenyahuangsuan	1
 对甲基马尿酸盐	duijiajimaniaosuanyan	1
 对焦辅助灯	duijiaofuzhudeng	1
+对角蛤	duijiaoha	1
 对氯苯磺酰氯	duilvbenhuangxianlv	1
 对氯汞苯甲酸	duilvgongbenjiasuan	1
 对偶氮苯胂酸盐	duioudanbenshensuanyan	1
 对青山镇	duiqingshanzhen	1
 对巯基苯甲酸	duiqiujibenjiasuan	1
+对数似然比	duishusiranbi	1
 对穗草	duisuicao	1
 堆随乡	duisuixiang	1
 对突叶蝉	duituyechan	1
@@ -2654,6 +2708,8 @@
 独立公式行	duligongshihang	1
 杜岭街道	dulingjiedao	1
 渡灵螳	dulingtang	1
+独立同分布	dulitongfenbu	1
+独立样本检验	duliyangbenjianyan	1
 渡马镇	dumazhen	1
 盾蜾蠃	dunguoluo	1
 盾果藻	dunguozao	1
@@ -2664,6 +2720,7 @@
 盾天蛾	duntiane	1
 钝吻草鳚	dunwencaowei	1
 盾吻鲽	dunwendie	1
+钝吻鲨	dunwensha	1
 钝夜蛾	dunyee	1
 盾叶苣苔	dunyejutai	1
 钝叶拉拉藤	dunyelalateng	1
@@ -2676,6 +2733,7 @@
 钝叶腺柳	dunyexianliu	1
 钝叶眼子菜	dunyeyanzicai	1
 钝叶云南碎米荠	dunyeyunnansuimiji	1
+盾樱蛤	dunyingha	1
 多宝街道	duobaojiedao	1
 多宝山镇	duobaoshanzhen	1
 多变鹅观草	duobianeguancao	1
@@ -2739,6 +2797,8 @@
 多纹矮冠鳚	duowenaiguanwei	1
 多纹锉灰蝶	duowencuohuidie	1
 多纹红绵鳚	duowenhongmianwei	1
+多项式长除法	duoxiangshichangchufa	1
+多项式插值	duoxiangshichazhi	1
 多选题漏选	duoxuantilouxuan	1
 多叶斑叶兰	duoyebanyelan	1
 多叶杜鹃	duoyedujuan	1
@@ -2752,6 +2812,8 @@
 多叶越南槐	duoyeyuenanhuai	1
 多叶羽扇豆	duoyeyushandou	1
 多元醇磷酸脂	duoyuanchunlinsuanzhi	1
+多元泰勒展开	duoyuantailezhankai	1
+多元正态分布	duoyuanzhengtaifenbu	1
 多羽铁角蕨	duoyutiejiaojue	1
 多语种混合输入	duoyuzhonghunheshuru	1
 多枝藻	duozhizao	1
@@ -2831,7 +2893,13 @@
 二臂栉水母	erbizhishuimu	1
 二长棘犁齿鲷	erchangjilichidiao	1
 洱尺蛾	erchie	1
+耳齿鲨	erchisha	1
+二次根式乘法	ercigenshichengfa	1
+二次根式除法	ercigenshichufa	1
 二次根式化简	ercigenshihuajian	1
+二次根式加减	ercigenshijiajian	1
+二次函数顶点	ercihanshudingdian	1
+二次函数零点	ercihanshulingdian	1
 二次乙基三胺	erciyijisanan	1
 二次有机气溶胶	erciyoujiqirongjiao	1
 二醋酸雌二醇	ercusuancierchun	1
@@ -2862,6 +2930,7 @@
 二峨苔草	eretaicao	1
 二芳基甲烷染料	erfangjijiawanranliao	1
 二坊坪镇	erfangpingzhen	1
+二分图完美匹配	erfentuwanmeipipei	1
 二份子乡	erfenzixiang	1
 二氟苯甲酰胺	erfubenjiaxianan	1
 二氟苯甲酰氯	erfubenjiaxianlv	1
@@ -2959,7 +3028,10 @@
 二甲氧基乙胺	erjiayangjiyian	1
 二甲氧基乙醇	erjiayangjiyichun	1
 二甲氧基乙烷	erjiayangjiyiwan	1
+二阶充分条件	erjiechongfentiaojian	1
 二界沟街道	erjiegoujiedao	1
+二阶混合偏导	erjiehunhepiandao	1
+二阶微分方程	erjieweifenfangcheng	1
 耳机盒充电	erjihechongdian	1
 二基磷酸氢酯	erjilinsuanqingzhi	1
 二九一农场	erjiuyinongchang	1
@@ -3098,6 +3170,7 @@
 二维呋喃唑酮	erweifunanzuotong	1
 二维葡醛内酯	erweipuquanneizhi	1
 二维鱼肝油凝胶	erweiyuganyouningjiao	1
+二项式展开式	erxiangshizhankaishi	1
 二线绿尺蛾	erxianlvchie	1
 二硝基苯甲醚	erxiaojibenjiami	1
 二硝基苯甲酸	erxiaojibenjiasuan	1
@@ -3201,7 +3274,9 @@
 发界街道	fajiejiedao	1
 法拉隆群岛	falalongqundao	1
 法拉桑群岛	falasangqundao	1
+反比例函数图像	fanbilihanshutuxiang	1
 返程接送时间	fanchengjiesongshijian	1
+范德蒙德矩阵	fandemengdejuzhen	1
 反萼银莲花	faneyinlianhua	1
 仿半线脂鲤	fangbanxianzhili	1
 方便接电话吗	fangbianjiedianhuama	1
@@ -3231,9 +3306,11 @@
 仿乡野螳	fangxiangyetang	1
 方兴湖公园	fangxinghugongyuan	1
 方兴新村	fangxingxincun	1
+仿樱蛤	fangyingha	1
 方圆街道	fangyuanjiedao	1
 方庄街道	fangzhuangjiedao	1
 方庄体育公园	fangzhuangtiyugongyuan	1
+泛函极值	fanhanjizhi	1
 反激变换器	fanjibianhuanqi	1
 反己烯醋酸盐	fanjixicusuanyan	1
 范科特兰公园	fanketelangongyuan	1
@@ -3244,6 +3321,7 @@
 梵尼兰	fannilan	1
 帆弄蝶	fannongdie	1
 帆鳍鲂	fanqifang	1
+反三角函数值	fansanjiaohanshuzhi	1
 反式二苯乙烯	fanshierbenyixi	1
 反式二氯丁烯	fanshierlvdingxi	1
 反式二氯乙烯	fanshierlvyixi	1
@@ -3266,6 +3344,7 @@
 法泗街道	fasijiedao	1
 垡头街道	fatoujiedao	1
 法王寺镇	fawangsizhen	1
+法向量夹角	faxiangliangjiajiao	1
 发育性卵巢囊肿	fayuxingluanchaonangzhong	1
 发展河哈尼族乡	fazhanhehanizuxiang	1
 发展林场	fazhanlinchang	1
@@ -3277,6 +3356,7 @@
 斐济鬣蜥	feijiliexi	1
 肥距兰	feijulan	1
 飞珀菊	feipoju	1
+非齐次方程组	feiqicifangchengzu	1
 肥沙鼠	feishashu	1
 费氏藻	feishizao	1
 非水溶液	feishuirongye	1
@@ -3293,12 +3373,14 @@
 粉背石栎	fenbeishili	1
 分辨带宽	fenbiandaikuan	1
 分辨率自适应	fenbianlvzishiying	1
+分层随机抽样	fencengsuijichouyang	1
 粉尺蛾	fenchie	1
 粉灯蛾	fendenge	1
 芬迪国家公园	fendiguojiagongyuan	1
 奋斗街道	fendoujiedao	1
 奋斗路街道	fendoulujiedao	1
 分段采样	fenduancaiyang	1
+分段多项式	fenduanduoxiangshi	1
 峰斑螟	fengbanming	1
 凤北街道	fengbeijiedao	1
 丰财街道	fengcaijiedao	1
@@ -3352,6 +3434,7 @@
 奉浦街道	fengpujiedao	1
 枫桥湖街道	fengqiaohujiedao	1
 枫桥街道	fengqiaojiedao	1
+缝栖蛤	fengqiha	1
 丰庆路街道	fengqinglujiedao	1
 峰区国家公园	fengquguojiagongyuan	1
 丰荣街道	fengrongjiedao	1
@@ -3413,13 +3496,16 @@
 分水岭镇	fenshuilingzhen	1
 分水亭镇	fenshuitingzhen	1
 分数线样式	fenshuxianyangshi	1
+分数指数幂	fenshuzhishumi	1
 芬斯伯里公园	fensiboligongyuan	1
 酚酞溶液	fentairongye	1
+分位数回归	fenweishuhuigui	1
 粉叶小檗	fenyexiaobo	1
 粉叶鱼藤	fenyeyuteng	1
 分枝莎草蕨	fenzhisuocaojue	1
 分子臭氧化物	fenzichouyanghuawu	1
 分子氮络合物	fenzidanluohewu	1
+分子有理化	fenziyoulihua	1
 分组名单确认	fenzumingdanqueren	1
 分组折叠显示	fenzuzhediexianshi	1
 佛波醇二丁酸盐	fobochunerdingsuanyan	1
@@ -3440,6 +3526,7 @@
 副虫鳎	fuchongta	1
 富春江镇	fuchunjiangzhen	1
 傅村街道	fucunjiedao	1
+浮点舍入模式	fudiansherumoshi	1
 滏东街道	fudongjiedao	1
 氟对苯二甲酸	fuduibenerjiasuan	1
 副耳齿鲨	fuerchisha	1
@@ -3525,6 +3612,7 @@
 副睫螳	fujietang	1
 弗姬蜂	fujifeng	1
 腹棘海鲂	fujihaifang	1
+副棘鲆	fujiping	1
 副卷蛾	fujuane	1
 副锯翅青尺蛾	fujuchiqingchie	1
 副康吉鳗	fukangjiman	1
@@ -3541,6 +3629,8 @@
 副丽蛇鳗	fulisheman	1
 副里氏螳	fulishitang	1
 副柳螳	fuliutang	1
+傅里叶变换对	fuliyebianhuandui	1
+傅里叶系数	fuliyexishu	1
 伏龙坪街道	fulongpingjiedao	1
 伏龙泉镇	fulongquanzhen	1
 富绿新村	fulvxincun	1
@@ -3592,6 +3682,7 @@
 副噬脂鲤	fushizhili	1
 福寿公园	fushougongyuan	1
 副双棘蛇鲭	fushuangjisheqing	1
+复数极坐标	fushujizuobiao	1
 抚顺城街道	fushunchengjiedao	1
 抚顺东洲	fushundongzhou	1
 抚顺街道	fushunjiedao	1
@@ -3632,8 +3723,11 @@
 富裕新村	fuyuxincun	1
 复张性肺水肿	fuzhangxingfeishuizhong	1
 伏褶菌	fuzhejun	1
+负整数指数	fuzhengshuzhishu	1
 妇之宝凝胶	fuzhibaoningjiao	1
 复制带格式文本	fuzhidaigeshiwenben	1
+腹肢鲆	fuzhiping	1
+复指数函数	fuzhishuhanshu	1
 匐枝银莲花	fuzhiyinlianhua	1
 附枝藻	fuzhizao	1
 复制整理结果	fuzhizhenglijieguo	1
@@ -3798,6 +3892,7 @@
 根思乡	gensixiang	1
 跟随显示设置	gensuixianshishezhi	1
 根叶藻	genyezao	1
+根与系数关系	genyuxishuguanxi	1
 根竹镇	genzhuzhen	1
 戈坪乡	gepingxiang	1
 个人报销额度	gerenbaoxiaoedu	1
@@ -3805,10 +3900,12 @@
 格瑞那丁群岛	geruinadingqundao	1
 格萨拉彝族乡	gesalayizuxiang	1
 各属地清真寺	geshudiqingzhensi	1
+格特蛤	geteha	1
 格凸河镇	getuhezhen	1
 革蟹蛛	gexiezhu	1
 革褶菌	gezhejun	1
 鸽子兰	gezilan	1
+弓背蚌	gongbeibang	1
 拱北街道	gongbeijiedao	1
 贡贝溪国家公园	gongbeixiguojiagongyuan	1
 弓背叶蝉	gongbeiyechan	1
@@ -3882,6 +3979,7 @@
 钩叶豆	gouyedou	1
 构夜蛾	gouyee	1
 挂榜山林场	guabangshanlinchang	1
+寡齿蛤	guachiha	1
 瓜儿豆	guaerdou	1
 怪足螳	guaizutang	1
 寡聚葡萄糖苷	guajuputaotanggan	1
@@ -3917,6 +4015,7 @@
 广布铁角蕨	guangbutiejiaojue	1
 光尺蛾	guangchie	1
 光唇草鳚	guangchuncaowei	1
+光唇鲨	guangchunsha	1
 广氮新村	guangdanxincun	1
 广东高秆莎草	guangdonggaogansuocao	1
 广东公园	guangdonggongyuan	1
@@ -3956,6 +4055,7 @@
 光缆接头	guanglanjietou	1
 光亮鳞毛蕨	guanglianglinmaojue	1
 广灵新村	guanglingxincun	1
+光鳞鲨	guanglinsha	1
 光鳞驼背脂鲤	guanglintuobeizhili	1
 光脉假毛蕨	guangmaijiamaojue	1
 光明路街道	guangminglujiedao	1
@@ -3968,6 +4068,7 @@
 光荣街道	guangrongjiedao	1
 光社街道	guangshejiedao	1
 广生新村	guangshengxincun	1
+光水蚤	guangshuizao	1
 光穗鹅观草	guangsuieguancao	1
 光探测器	guangtanceqi	1
 广体叶蝉	guangtiyechan	1
@@ -3986,6 +4087,7 @@
 光叶银莲花	guangyeyinlianhua	1
 光叶轴脉蕨	guangyezhoumaijue	1
 光叶紫柄蕨	guangyezibingjue	1
+广义二重积分	guangyierchongjifen	1
 广益新村	guangyixincun	1
 光缘虎耳草	guangyuanhuercao	1
 光缘瓢虫	guangyuanpiaochong	1
@@ -4007,6 +4109,7 @@
 关林街道	guanlinjiedao	1
 管辂	guanlu	1
 冠芒草	guanmangcao	1
+冠毛鲆	guanmaoping	1
 管弄蝶	guannongdie	1
 冠雀鹀	guanquewu	1
 管蕊鸢尾	guanruiyuanwei	1
@@ -4102,6 +4205,7 @@
 鼓岭柳杉王公园	gulingliushanwanggongyuan	1
 古林街道	gulinjiedao	1
 古林箐乡	gulinqingxiang	1
+孤立奇点	guliqidian	1
 古柳街道	guliujiedao	1
 古龙冈镇	gulonggangzhen	1
 古楼街道	guloujiedao	1
@@ -4210,6 +4314,7 @@
 还好得很	haihaodehen	1
 海河路街道	haihelujiedao	1
 海河外滩公园	haihewaitangongyuan	1
+海滑蛤	haihuaha	1
 海灰蝶	haihuidie	1
 海垦街道	haikenjiedao	1
 海口街道	haikoujiedao	1
@@ -4230,6 +4335,7 @@
 海曲公园	haiqugongyuan	1
 海润街道	hairunjiedao	1
 海山街道	haishanjiedao	1
+海神蛤	haishenha	1
 海狮公园	haishigongyuan	1
 海氏菌	haishijun	1
 海棠街道	haitangjiedao	1
@@ -4267,6 +4373,7 @@
 哈林格尔镇	halingeerzhen	1
 哈里牛肝菌	haliniuganjun	1
 哈姆氏培养基	hamushipeiyangji	1
+哈那鲨	hanasha	1
 汉昌街道	hanchangjiedao	1
 汉城街道	hanchengjiedao	1
 涵东街道	handongjiedao	1
@@ -4274,6 +4381,7 @@
 汉风街道	hanfengjiedao	1
 韩高湖	hangaohu	1
 杭垓镇	hanggaizhen	1
+行空间维数	hangkongjianweishu	1
 行内公式	hangneigongshi	1
 汉关街道	hanguanjiedao	1
 汉沽街道	hangujiedao	1
@@ -4360,6 +4468,7 @@
 黑叩壁蜥	heikoubixi	1
 黑龙江红岗	heilongjianghonggang	1
 黑卵蜂	heiluanfeng	1
+黑皮旗鱼	heipiqiyu	1
 黑色渡鸦	heiseduya	1
 黑氏饭店旧址	heishifandianjiuzhi	1
 黑穗菌	heisuijun	1
@@ -4407,6 +4516,7 @@
 横荷街道	henghejiedao	1
 横泾街道	hengjingjiedao	1
 横梁街道	hengliangjiedao	1
+横帘蛤	henglianha	1
 横立山乡	henglishanxiang	1
 横龙街道	henglongjiedao	1
 亨尼氏柔丽鲷	hengnishiroulidiao	1
@@ -4488,6 +4598,7 @@
 洪庆街道	hongqingjiedao	1
 红球藻	hongqiuzao	1
 宏仁镇	hongrenzhen	1
+红肉旗鱼	hongrouqiyu	1
 洪山殿镇	hongshandianzhen	1
 鸿山公园	hongshangongyuan	1
 洪山街道	hongshanjiedao	1
@@ -4529,6 +4640,7 @@
 后尖毛螳	houjianmaotang	1
 厚角金龟	houjiaojingui	1
 厚街体育公园	houjietiyugongyuan	1
+厚壳蛤	houkeha	1
 候口街道	houkoujiedao	1
 侯览	houlan	1
 厚裂凤仙花	houliefengxianhua	1
@@ -4575,6 +4687,8 @@
 候选条目	houxuantiaomu	1
 候选字号	houxuanzihao	1
 后验概率校准	houyangailvjiaozhun	1
+后验预测分布	houyanyucefenbu	1
+后验众数估计	houyanzhongshuguji	1
 厚叶翅膜菊	houyechimoju	1
 厚叶刺蕨	houyecijue	1
 后夜蛾	houyee	1
@@ -4592,6 +4706,7 @@
 后洲街道	houzhoujiedao	1
 厚髭绵鳚	houzimianwei	1
 桦斑蝶	huabandie	1
+花瓣蛤	huabanha	1
 华北铁角蕨	huabeitiejiaojue	1
 花边叶蛙	huabianyewa	1
 华滨新村	huabinxincun	1
@@ -4634,6 +4749,7 @@
 华晶新村	huajingxincun	1
 华卷蛾	huajuane	1
 华康街道	huakangjiedao	1
+花篮蛤	hualanha	1
 华丽长臀脂鲤	hualichangtunzhili	1
 华丽凤仙花	hualifengxianhua	1
 华丽蜾蠃	hualiguoluo	1
@@ -4703,6 +4819,7 @@
 黄叶甲	huangyejia	1
 黄嘴鹭	huangzuilu	1
 环河街街道	huanhejiejiedao	1
+滑鸟蛤	huaniaoha	1
 华牛肝菌	huaniuganjun	1
 幻蛱蝶	huanjiadie	1
 环己氨基丙磺酸	huanjianjibinghuangsuan	1
@@ -4729,6 +4846,7 @@
 环秀街道	huanxiujiedao	1
 欢喜庄乡	huanxizhuangxiang	1
 幻夜蛾	huanyee	1
+环樱蛤	huanyingha	1
 幻锥螳	huanzhuitang	1
 环渚街道	huanzhujiedao	1
 滑盘藻	huapanzao	1
@@ -4785,6 +4903,7 @@
 虎斑鹭	hubanlu	1
 湖北口回族乡	hubeikouhuizuxiang	1
 湖北路街道	hubeilujiedao	1
+弧长参数化	huchangcanshuhua	1
 虎尺蛾	huchie	1
 湖岛街道	hudaojiedao	1
 湖东街道	hudongjiedao	1
@@ -4811,6 +4930,7 @@
 恢复本地副本	huifubendifuben	1
 恢复单手模式	huifudanshoumoshi	1
 恢复默认排序	huifumorenpaixu	1
+回归平方和	huiguipingfanghe	1
 回归样本标注	huiguiyangbenbiaozhu	1
 回滚点选择	huigundianxuanze	1
 灰褐尺蛾	huihechie	1
@@ -4880,11 +5000,13 @@
 混翅鲎	hunchihou	1
 混合精度训练	hunhejingduxunlian	1
 浑河农场	hunhenongchang	1
+混合偏导数	hunhepiandaoshu	1
 混合糖电解质	hunhetangdianjiezhi	1
 浑河湾街道	hunhewanjiedao	1
 混合语种检测	hunheyuzhongjiance	1
 浑河站东街道	hunhezhandongjiedao	1
 浑河站西街道	hunhezhanxijiedao	1
+湖鸟蛤	huniaoha	1
 昏弄蝶	hunnongdie	1
 混说错误率	hunshuocuowulv	1
 浑源窑乡	hunyuanyaoxiang	1
@@ -4927,6 +5049,7 @@
 湖塘街道	hutangjiedao	1
 湖田街道	hutianjiedao	1
 呼图壁镇	hutubizhen	1
+互相关函数	huxiangguanhanshu	1
 湖西街道	huxijiedao	1
 斛兴街道	huxingjiedao	1
 湖西畲族乡	huxishezuxiang	1
@@ -4966,6 +5089,7 @@
 假耳羽短肠蕨	jiaeryuduanchangjue	1
 假耳羽双盖蕨	jiaeryushuanggaijue	1
 甲酚磺酸	jiafenhuangsuan	1
+加夫蛤	jiafuha	1
 假复叶耳蕨	jiafuyeerjue	1
 假干旱毛蕨	jiaganhanmaojue	1
 加尕斯台镇	jiagasitaizhen	1
@@ -5038,10 +5162,12 @@
 监察院旧址	jianchayuanjiuzhi	1
 尖齿狗舌草	jianchigoushecao	1
 剑池街道	jianchijiedao	1
+尖齿鲨	jianchisha	1
 尖齿铁角蕨	jianchitiejiaojue	1
 剑川高原鳅	jianchuangaoyuanqiu	1
 剑川虎耳草	jianchuanhuercao	1
 剑唇兰	jianchunlan	1
+简单随机抽样	jiandansuijichouyang	1
 湔氐镇	jiandizhen	1
 健儿素冲剂	jianersuchongji	1
 尖非鲫	jianfeiji	1
@@ -5102,6 +5228,7 @@
 涧河街道	jianhejiedao	1
 建华街道	jianhuajiedao	1
 尖灰蝶	jianhuidie	1
+剑喙旗鱼	jianhuiqiyu	1
 假拟蕨马先蒿	jianijuemaxianhao	1
 假牛肝菌	jianiuganjun	1
 尖棘鲷	jianjidiao	1
@@ -5128,6 +5255,7 @@
 尖山子乡	jianshanzixiang	1
 减少动画效果	jianshaodonghuaxiaoguo	1
 建设北街街道	jianshebeijiejiedao	1
+坚石蛤	jianshiha	1
 剪水鹱	jianshuihu	1
 剪索叶蝉	jiansuoyechan	1
 坚藤壶	jiantenghu	1
@@ -5141,6 +5269,7 @@
 健胃愈疡颗粒	jianweiyuyangkeli	1
 尖尾藻	jianweizao	1
 剑尾脂鲤	jianweizhili	1
+剑吻鲨	jianwensha	1
 吉安峡江	jianxiajiang	1
 建湘新村	jianxiangxincun	1
 见笑见笑	jianxiaojianxiao	1
@@ -5191,6 +5320,7 @@
 胶孔菌	jiaokongjun	1
 交口河镇	jiaokouhezhen	1
 交口街道	jiaokoujiedao	1
+绞口鲨	jiaokousha	1
 角盔螳	jiaokuitang	1
 交连假瘤蕨	jiaolianjialiujue	1
 交联交联聚维酮	jiaolianjiaolianjuweitong	1
@@ -5212,6 +5342,7 @@
 校验文件	jiaoyanwenjian	1
 校验值不匹配	jiaoyanzhibupipei	1
 校验周期	jiaoyanzhouqi	1
+角樱蛤	jiaoyingha	1
 教苑新村	jiaoyuanxincun	1
 角状藻	jiaozhuangzao	1
 浇注工艺	jiaozhugongyi	1
@@ -5222,6 +5353,7 @@
 加彭断线脂鲤	jiapengduanxianzhili	1
 加彭雅非洲脂鲤	jiapengyafeizhouzhili	1
 假普蛇蜥	jiapushexi	1
+加权邻接矩阵	jiaquanlinjiejuzhen	1
 甲醛肟盐酸盐	jiaquanwoyansuanyan	1
 加热萨乡	jiaresaxiang	1
 佳荣高原鳅	jiaronggaoyuanqiu	1
@@ -5267,6 +5399,7 @@
 假掌袋貂	jiazhangdaidiao	1
 假蜘蛛兰	jiazhizhulan	1
 佳州街道	jiazhoujiedao	1
+加州鳐	jiazhouyao	1
 吉巴门巴民族乡	jibamenbaminzuxiang	1
 己榜国家公园	jibangguojiagongyuan	1
 济北街道	jibeijiedao	1
@@ -5274,8 +5407,11 @@
 机场接驳点	jichangjiebodian	1
 机场街道	jichangjiedao	1
 机场路街道	jichanglujiedao	1
+基齿鲨	jichisha	1
 戟齿锥齿鲨	jichizhuichisha	1
+极大团搜索	jidatuansousuo	1
 吉大新村	jidaxincun	1
+积的乘方	jidechengfang	1
 记得录像	jideluxiang	1
 基底膜复合物	jidimofuhewu	1
 济东物业服务中心	jidongwuyefuwuzhongxin	1
@@ -5285,6 +5421,7 @@
 截翅叶蝉	jiechiyechan	1
 解除设备配对	jiechushebeipeidui	1
 杰德秀镇	jiedexiuzhen	1
+截断奇异值	jieduanqiyizhi	1
 接官亭镇	jieguantingzhen	1
 介贵山蹄盖蕨	jieguishantigaijue	1
 结果保留位数	jieguobaoliuweishu	1
@@ -5321,6 +5458,7 @@
 脊红蚁	jihongyi	1
 季华公园	jihuagongyuan	1
 基花苔草	jihuataicao	1
+几乎必然收敛	jihubiranshoulian	1
 畸灰蝶	jihuidie	1
 集壶菌	jihujun	1
 几江街道	jijiangjiedao	1
@@ -5563,6 +5701,7 @@
 集中营旧址	jizhongyingjiuzhi	1
 姬舟蛾	jizhoue	1
 绢蛱蝶	juanjiadie	1
+卷积积分	juanjijifen	1
 卷尾鬣蜥	juanweiliexi	1
 卷尾蜥	juanweixi	1
 绢眼蝶	juanyandie	1
@@ -5570,10 +5709,12 @@
 距瓣豆	jubandou	1
 巨宝山乡	jubaoshanxiang	1
 巨宝山镇	jubaoshanzhen	1
+局部截断误差	jubujieduanwucha	1
 巨草蜥	jucaoxi	1
 巨翅绢粉蝶	juchijuanfendie	1
 具齿叶蝉	juchiyechan	1
 句东农场	judongnongchang	1
+绝对舍入误差	jueduisheruwucha	1
 掘港街道	juegangjiedao	1
 决明松葡萄糖苷	juemingsongputaotanggan	1
 觉悟社旧址	juewushejiuzhi	1
@@ -5586,6 +5727,7 @@
 具梗虎耳草	jugenghuercao	1
 巨各庄镇	jugezhuangzhen	1
 距钩蛾	jugoue	1
+矩估计法	jugujifa	1
 居蛄菌	jugujun	1
 巨股长蝽	juguzhangchun	1
 巨狐猴	juhuhou	1
@@ -5595,6 +5737,7 @@
 锯角萤	jujiaoying	1
 具结中条鳅	jujiezhongtiaoqiu	1
 巨棘花鲈	jujihualu	1
+拒绝抽样法	jujuechouyangfa	1
 具孔菌	jukongjun	1
 巨口铺镇	jukoupuzhen	1
 巨浪牧场	julangmuchang	1
@@ -5607,6 +5750,7 @@
 聚醚树脂	jumishuzhi	1
 句末标点	jumobiaodian	1
 巨膜长蝽	jumochangchun	1
+矩母函数	jumuhanshu	1
 均苯三甲酰氯	junbensanjiaxianlv	1
 均苯四甲酸二酐	junbensijiasuanergan	1
 均苯四甲酰氯	junbensijiaxianlv	1
@@ -5615,6 +5759,7 @@
 军川农场	junchuannongchang	1
 峻德路街道	jundelujiedao	1
 军东新村	jundongxincun	1
+均方根误差	junfanggenwucha	1
 均禾街道	junhejiedao	1
 军垦街道	junkenjiedao	1
 军垦路街道	junkenlujiedao	1
@@ -5641,6 +5786,7 @@
 巨首蚁	jushouyi	1
 菊潭公园	jutangongyuan	1
 巨藤壶	jutenghu	1
+锯尾鲨	juweisha	1
 巨蟹蛛	juxiezhu	1
 锯胸海鲂	juxionghaifang	1
 具隙藻	juxizao	1
@@ -5657,8 +5803,11 @@
 枸橼酸钠二水合物	juyuansuannaershuihewu	1
 枸橼酸哌嗪颗粒	juyuansuanpaiqinkeli	1
 矩阵分块	juzhenfenkuai	1
+矩阵行列式	juzhenhanglieshi	1
+矩阵特征分解	juzhentezhengfenjie	1
 巨针鼹	juzhenyan	1
 矩阵秩计算	juzhenzhijisuan	1
+矩阵主对角线	juzhenzhuduijiaoxian	1
 巨脂鲤	juzhili	1
 喀尔墩乡	kaerdunxiang	1
 喀尔交镇	kaerjiaozhen	1
@@ -5671,11 +5820,13 @@
 凯蒂柯氏鳅	kaidikeshiqiu	1
 开发区沿海工业园	kaifaquyanhaigongyeyuan	1
 开封鼓楼	kaifenggulou	1
+开腹蛤	kaifuha	1
 凯夫拉尔纤维	kaifulaerxianwei	1
 开怀街道	kaihuaijiedao	1
 开华街道	kaihuajiedao	1
 凯科斯群岛	kaikesiqundao	1
 开库康镇	kaikukangzhen	1
+凯利蛤	kailiha	1
 铠鳞蜥	kailinxi	1
 凯里臀点脂鲤	kailitundianzhili	1
 凯伦藻	kailunzao	1
@@ -5771,6 +5922,7 @@
 克比二氏试剂	kebiershishiji	1
 课程进度提醒	kechengjindutixing	1
 刻齿雀鲷	kechiquediao	1
+可达上确界	kedashangquejie	1
 克尔根卓街道	keergenzhuojiedao	1
 克尔碱镇	keerjianzhen	1
 克尔台乡	keertaixiang	1
@@ -5812,6 +5964,7 @@
 珂弄蝶	kenongdie	1
 克瓢蜡蝉	kepiaolachan	1
 柯桥街道	keqiaojiedao	1
+可去奇点	kequqidian	1
 刻绒茧蜂	kerongjianfeng	1
 可溶性复合物	kerongxingfuhewu	1
 克伤痛气雾剂	keshangtongqiwuji	1
@@ -5834,6 +5987,7 @@
 克氏真唇脂鲤	keshizhenchunzhili	1
 课堂板书图	ketangbanshutu	1
 课堂临时笔记	ketanglinshibiji	1
+柯西中值定理	kexizhongzhidingli	1
 可选甜度	kexuantiandu	1
 柯岩街道	keyanjiedao	1
 克音河乡	keyinhexiang	1
@@ -5853,6 +6007,7 @@
 孔浦街道	kongpujiedao	1
 孔切湖	kongqiehu	1
 孔雀豆	kongquedou	1
+孔雀蛤	kongqueha	1
 孔石藻	kongshizao	1
 孔苏湖	kongsuhu	1
 孔蚬蝶	kongxiandie	1
@@ -5875,6 +6030,7 @@
 口语化改写	kouyuhuagaixie	1
 口镇街道	kouzhenjiedao	1
 快递柜续存费	kuaidiguixucunfei	1
+块对角矩阵	kuaiduijiaojuzhen	1
 快尔玛乡	kuaiermaxiang	1
 块节凤仙花	kuaijiefengxianhua	1
 块茎银莲花	kuaijingyinlianhua	1
@@ -5885,6 +6041,7 @@
 宽凹食植瓢虫	kuanaoshizhipiaochong	1
 宽瓣海胆	kuanbanhaidan	1
 宽斑螟	kuanbanming	1
+宽瓣鲨	kuanbansha	1
 宽翅飞蛾槭	kuanchifeieqi	1
 宽翅合耳菊	kuanchiheerju	1
 宽翅蕨盲蝽	kuanchijuemangchun	1
@@ -5899,6 +6056,7 @@
 宽球藻	kuanqiuzao	1
 宽箬鳎	kuanruota	1
 宽身花鲈	kuanshenhualu	1
+宽水蚤	kuanshuizao	1
 宽头长蝽	kuantouchangchun	1
 宽头地长蝽	kuantoudichangchun	1
 宽尾灰蝶	kuanweihuidie	1
@@ -5969,6 +6127,7 @@
 拉比达蜥	labidaxi	1
 拉布拉多鸭	labuladuoya	1
 拉布普乡	labupuxiang	1
+拉格朗日对偶	lagelangriduiou	1
 拉古满族乡	lagumanzuxiang	1
 腊灰蝶	lahuidie	1
 来安街道	laianjiedao	1
@@ -6056,6 +6215,7 @@
 劳氏溪脂鲤	laoshixizhili	1
 劳氏皱牙脂鲤	laoshizhouyazhili	1
 拉日马镇	larimazhen	1
+拉沙蛤	lashaha	1
 拉思花鳚	lasihuawei	1
 拉斯奎镇	lasikuizhen	1
 拉斯特乡	lasitexiang	1
@@ -6068,6 +6228,9 @@
 雷达导航	leidadaohang	1
 肋果慈姑	leiguocigu	1
 肋蛱蝶	leijiadie	1
+类间平方和	leijianpingfanghe	1
+累计频率分布	leijipinlvfenbu	1
+类内平方和	leineipingfanghe	1
 肋藤壶	leitenghu	1
 棱背蜥	lengbeixi	1
 棱鼻树蛙	lengbishuwa	1
@@ -6083,6 +6246,7 @@
 棱尾蜥	lengweixi	1
 乐山沙湾	leshanshawan	1
 勒氏兔脂鲤	leshituzhili	1
+勒特蛤	leteha	1
 乐园百合	leyuanbaihe	1
 勒詹二氏培养基	lezhanershipeiyangji	1
 乐至报国寺	lezhibaoguosi	1
@@ -6161,12 +6325,17 @@
 亮中桥镇	liangzhongqiaozhen	1
 凉州户镇	liangzhouhuzhen	1
 梁祝文化公园	liangzhuwenhuagongyuan	1
+联合分布函数	lianhefenbuhanshu	1
+联合概率密度	lianhegailvmidu	1
+联合置信区域	lianhezhixinquyu	1
 莲花石公园	lianhuashigongyuan	1
 立案回执	lianhuizhi	1
 镰弧菌	lianhujun	1
 莲湖农场	lianhunongchang	1
 涟江街道	lianjiangjiedao	1
+连接两点的向量	lianjieliangdiandexiangliang	1
 连理藤	lianliteng	1
+帘鸟蛤	lianniaoha	1
 蠊泥蜂	liannifeng	1
 链盘菌	lianpanjun	1
 链鞘藻	lianqiaozao	1
@@ -6184,6 +6353,7 @@
 寥廓街道	liaokuojiedao	1
 里奥裸眼蜥	liaoluoyanxi	1
 钌酸盐	liaosuanyan	1
+辽阳灯塔	liaoyangdengta	1
 燎原街道	liaoyuanjiedao	1
 丽斑尺蛾	libanchie	1
 丽半线脂鲤	libanxianzhili	1
@@ -6203,6 +6373,7 @@
 列齿蛇鳗	liechisheman	1
 列东街道	liedongjiedao	1
 裂萼苔	lieetai	1
+列空间维数	liekongjianweishu	1
 蛎萼兰	lielan	1
 鬣鳞蜥	lielinxi	1
 烈山区工业园	lieshanqugongyeyuan	1
@@ -6214,6 +6385,8 @@
 裂叶地黄	lieyedihuang	1
 裂叶耳蕨	lieyeerjue	1
 裂叶紫椴	lieyeziduan	1
+立方差公式	lifangchagongshi	1
+立方和公式	lifanghegongshi	1
 利富平胶囊	lifupingjiaonang	1
 丽弗氏螳	lifushitang	1
 利福塔镇	lifutazhen	1
@@ -6248,6 +6421,7 @@
 利津街道	lijinjiedao	1
 李进士堂镇	lijinshitangzhen	1
 丽金小蜂	lijinxiaofeng	1
+丽棘鲨	lijisha	1
 里卷蛾	lijuane	1
 利君沙片剂	lijunshapianji	1
 丽科明眼用凝胶	likemingyanyongningjiao	1
@@ -6301,6 +6475,7 @@
 灵山满族乡	lingshanmanzuxiang	1
 灵山卫街道	lingshanweijiedao	1
 灵溪街道	lingxijiedao	1
+菱形蚌	lingxingbang	1
 羚羊国家公园	lingyangguojiagongyuan	1
 灵隐街道	lingyinjiedao	1
 灵源街道	lingyuanjiedao	1
@@ -6333,6 +6508,7 @@
 林茂山林场	linmaoshanlinchang	1
 磷钼酸盐	linmusuanyan	1
 临盘街道	linpanjiedao	1
+鳞皮蚌	linpibang	1
 临邛街道	linqiongjiedao	1
 淋球菌检测试剂	linqiujunjianceshiji	1
 临岐镇	linqizhen	1
@@ -6363,6 +6539,7 @@
 李棋街道	liqijiedao	1
 李七庄街道	liqizhuangjiedao	1
 李旗庄镇	liqizhuangzhen	1
+丽人蛤	lirenha	1
 丽容蜥	lirongxi	1
 历山街道	lishanjiedao	1
 栗山镇	lishanzhen	1
@@ -6555,6 +6732,7 @@
 栎叶槲蕨	liyehujue	1
 李叶甲	liyejia	1
 丽叶泡蛙	liyepaowa	1
+蜊樱蛤	liyingha	1
 李营街道	liyingjiedao	1
 李郢孜镇	liyingzizhen	1
 丽园街道	liyuanjiedao	1
@@ -6570,6 +6748,7 @@
 栗子房镇	lizifangzhen	1
 离子溶液	lizirongye	1
 犁足蛙	lizuwa	1
+隆背鳐	longbeiyao	1
 龙河镇保安林场	longhezhenbaoanlinchang	1
 龙河镇国庆林场	longhezhenguoqinglinchang	1
 龙河镇茂山林场	longhezhenmaoshanlinchang	1
@@ -6583,6 +6762,7 @@
 龙源湖	longyuanhu	1
 龙爪兰	longzhaolan	1
 龙洲公园	longzhougongyuan	1
+露齿鲨	louchisha	1
 娄底冷水江	loudilengshuijiang	1
 娄葑街道	loufengjiedao	1
 娄桥街道	louqiaojiedao	1
@@ -6740,6 +6920,7 @@
 麦鳕鲈	maixuelu	1
 麻蛱蝶	majiadie	1
 马姬蜂	majifeng	1
+马珂蛤	makeha	1
 马来鲽	malaidie	1
 马拉利蜥	malalixi	1
 马连林场	malianlinchang	1
@@ -6768,6 +6949,7 @@
 满银沟镇	manyingouzhen	1
 蔓泽兰	manzelan	1
 满杖子乡	manzhangzixiang	1
+满秩分解	manzhifenjie	1
 满趾蜥	manzhixi	1
 毛坝河镇	maobahezhen	1
 毛白杜鹃	maobaidujuan	1
@@ -6839,11 +7021,13 @@
 媚灰蝶	meihuidie	1
 梅江街道	meijiangjiedao	1
 煤矿街道	meikuangjiedao	1
+美丽蛤	meiliha	1
 美丽莲	meililian	1
 美林公园	meilingongyuan	1
 梅里斯街道	meilisijiedao	1
 梅里斯镇	meilisizhen	1
 梅龙街道	meilongjiedao	1
+美女蛤	meinvha	1
 煤绒菌	meirongjun	1
 梅沙街道	meishajiedao	1
 煤山公园	meishangongyuan	1
@@ -6873,6 +7057,7 @@
 梅子垭镇	meiziyazhen	1
 门店核销码	mendianhexiaoma	1
 门店自提码	mendianzitima	1
+蒙措蛤	mengcuoha	1
 勐底农场	mengdinongchang	1
 猛硐瑶族乡	mengdongyaozuxiang	1
 勐董镇	mengdongzhen	1
@@ -6885,6 +7070,7 @@
 勐撒农场	mengsanongchang	1
 勐省农场	mengshengnongchang	1
 孟泰公园	mengtaigongyuan	1
+蒙特卡洛积分	mengtekaluojifen	1
 梦溪街道	mengxijiedao	1
 勐醒农场	mengxingnongchang	1
 孟兴庄镇	mengxingzhuangzhen	1
@@ -6917,9 +7103,12 @@
 妙山林场	miaoshanlinchang	1
 庙山新村	miaoshanxincun	1
 弥尺蛾	michie	1
+幂的乘方	midechengfang	1
 密封腔体	mifengqiangti	1
 幂函数图像	mihanshutuxiang	1
 洣江街道	mijiangjiedao	1
+幂级数收敛域	mijishushoulianyu	1
+幂级数展开	mijishuzhankai	1
 米勒古蜥	mileguxi	1
 眯了眯眼	milemiyan	1
 密毛酸模叶蓼	mimaosuanmoyeliao	1
@@ -7008,6 +7197,7 @@
 模拉里乌鲨	molaliwusha	1
 魔龙刺蛙	molongciwa	1
 漠泥沟乡	monigouxiang	1
+模逆元	moniyuan	1
 墨盘街道	mopanjiedao	1
 默认纯文本粘贴	morenchunwenbenzhantie	1
 默认词库	morenciku	1
@@ -7018,6 +7208,7 @@
 墨西哥盲蜥	moxigemangxi	1
 模型存储空间	moxingcunchukongjian	1
 膜叶冷蕨	moyelengjue	1
+模运算规则	moyunsuanguize	1
 磨脂鲤	mozhili	1
 木城街道	muchengjiedao	1
 沐尘畲族乡	muchenshezuxiang	1
@@ -7099,6 +7290,7 @@
 南京市马群科技园	nanjingshimaqunkejiyuan	1
 南京书院	nanjingshuyuan	1
 南康市工业园	nankangshigongyeyuan	1
+南拉古村	nanlagucun	1
 南岭灰蝶	nanlinghuidie	1
 南林农场	nanlinnongchang	1
 南美阿克塞脂鲤	nanmeiakesaizhili	1
@@ -7209,7 +7401,10 @@
 拟白翅叶蝉	nibaichiyechan	1
 拟斑花蟹蛛	nibanhuaxiezhu	1
 拟斑蛱蝶	nibanjiadie	1
+拟杓蛤	nibiaoha	1
 拟长臂虾	nichangbixia	1
+拟齿蚌	nichibang	1
+拟刺鲨	nicisha	1
 拟大鲎	nidahou	1
 拟单性木兰	nidanxingmulan	1
 拟刀角瓢虫	nidaojiaopiaochong	1
@@ -7249,6 +7444,7 @@
 尼鳞苔	nilintai	1
 拟隆胎鳚	nilongtaiwei	1
 拟卵叶银莲花	niluanyeyinlianhua	1
+尼罗蛤	niluoha	1
 拟鳗鲡	nimanli	1
 拟毛兰	nimaolan	1
 拟毛轴莎草	nimaozhousuocao	1
@@ -7279,6 +7475,7 @@
 宁镇山脉	ningzhenshanmai	1
 宁州街道	ningzhoujiedao	1
 宁舟新村	ningzhouxincun	1
+拟牛顿迭代	niniudundiedai	1
 拟片脊叶蝉	nipianjiyechan	1
 拟奇矮鲉	niqiaiyou	1
 拟绒皮鲉	nirongpiyou	1
@@ -7298,6 +7495,7 @@
 牛场布依族乡	niuchangbuyizuxiang	1
 牛场苗族彝族乡	niuchangmiaozuyizuxiang	1
 牛道口镇	niudaokouzhen	1
+牛顿插值法	niudunchazhifa	1
 牛杜镇	niuduzhen	1
 牛牯坪乡	niugupingxiang	1
 牛古吐镇	niugutuzhen	1
@@ -7327,6 +7525,7 @@
 尼小叶蝉	nixiaoyechan	1
 尼呷镇	nixiazhen	1
 拟新长蝽	nixinchangchun	1
+拟心蛤	nixinha	1
 拟锈花蟹蛛	nixiuhuaxiezhu	1
 拟眼翅螳	niyanchitang	1
 拟眼蛱蝶	niyanjiadie	1
@@ -7363,6 +7562,8 @@
 女织寨镇	nvzhizhaizhen	1
 欧白芥	oubaijie	1
 欧江岔镇	oujiangchazhen	1
+欧几里得除法	oujilidechufa	1
+欧拉拉格朗日方程	oulalagelangrifangcheng	1
 欧拉秀玛乡	oulaxiumaxiang	1
 欧里镇	oulizhen	1
 欧鸬鹚	ouluci	1
@@ -7385,6 +7586,7 @@
 派姬蜂	paijifeng	1
 排壳菌	paikejun	1
 拍了拍手	pailepaishou	1
+排列检验	pailiejianyan	1
 牌楼街道	pailoujiedao	1
 排卵检测试纸	pailuanjianceshizhi	1
 哌泊噻棕榈酸酯	paiposaizonglvsuanzhi	1
@@ -7421,6 +7623,7 @@
 攀枝花乡	panzhihuaxiang	1
 潘庄农场	panzhuangnongchang	1
 脬果荠	paoguoji	1
+抛物线焦点	paowuxianjiaodian	1
 泡崖街道	paoyajiedao	1
 泡眼长蝽	paoyanchangchun	1
 泡子沿街道	paoziyanjiedao	1
@@ -7496,6 +7699,7 @@
 平齿蜥	pingchixi	1
 平川街道	pingchuanjiedao	1
 坪村镇	pingcunzhen	1
+平锉蛤	pingcuoha	1
 平德街道	pingdejiedao	1
 平顶山街道	pingdingshanjiedao	1
 平顶山镇	pingdingshanzhen	1
@@ -7517,6 +7721,8 @@
 平江镇	pingjiangzhen	1
 平姬蜂	pingjifeng	1
 平吉新村	pingjixincun	1
+平均绝对偏差	pingjunjueduipiancha	1
+平均绝对误差	pingjunjueduiwucha	1
 平凯街道	pingkaijiedao	1
 平乐新村	pinglexincun	1
 平凉路街道	pinglianglujiedao	1
@@ -7541,6 +7747,7 @@
 平通羌族乡	pingtongqiangzuxiang	1
 平头川镇	pingtouchuanzhen	1
 平头蚁	pingtouyi	1
+平稳概率分布	pingwengailvfenbu	1
 萍乡市中医院	pingxiangshizhongyiyuan	1
 苹绡蝶	pingxiaodie	1
 平喜街道	pingxijiedao	1
@@ -7556,6 +7763,7 @@
 平庄东城街道	pingzhuangdongchengjiedao	1
 平庄西城街道	pingzhuangxichengjiedao	1
 琵弄蝶	pinongdie	1
+频数分布直方图	pinshufenbuzhifangtu	1
 拼音全码	pinyinquanma	1
 伾山街道	pishanjiedao	1
 匹氏兔脂鲤	pishituzhili	1
@@ -7643,10 +7851,12 @@
 前肛棘臀鲷	qiangangjitundiao	1
 千竿胡同	qianganhutong	1
 前高庙乡	qiangaomiaoxiang	1
+强大数定律	qiangdashudinglv	1
 羟丁酸盐	qiangdingsuanyan	1
 腔海胆	qianghaidan	1
 千工坪镇	qiangongpingzhen	1
 前沟藻	qiangouzao	1
+强鳍鳐	qiangqiyao	1
 前郭尔罗斯镇	qianguoerluosizhen	1
 强制覆盖	qiangzhifugai	1
 强足蛙	qiangzuwa	1
@@ -7658,6 +7868,7 @@
 前江街道	qianjiangjiedao	1
 潜江森林公园	qianjiangsenlingongyuan	1
 钱江世纪公园	qianjiangshijigongyuan	1
+前嵴蚌	qianjibang	1
 前进道街道	qianjindaojiedao	1
 千金街道	qianjinjiedao	1
 前进街街道	qianjinjiejiedao	1
@@ -7681,6 +7892,7 @@
 钱尼湖	qiannihu	1
 嵌弄蝶	qiannongdie	1
 迁糯佛寺	qiannuofosi	1
+前鳍鲼	qianqifen	1
 前鳍高原鳅	qianqigaoyuanqiu	1
 前七号机械林场	qianqihaojixielinchang	1
 前七号镇	qianqihaozhen	1
@@ -7762,6 +7974,7 @@
 崎齿瓢虫	qichipiaochong	1
 齐椎蜥	qichuixi	1
 奇唇兰	qichunlan	1
+齐次方程组	qicifangchengzu	1
 七带柔丽鲷	qidairoulidiao	1
 七带天竺鲷	qidaitianzhudiao	1
 七带鹦竺鲷	qidaiyingzhudiao	1
@@ -8066,6 +8279,7 @@
 全纹鹦竺鲷	quanwenyingzhudiao	1
 泉绡蝶	quanxiaodie	1
 泉西街道	quanxijiedao	1
+圈心蛤	quanxinha	1
 泉秀街道	quanxiujiedao	1
 劝业场街道	quanyechangjiedao	1
 全叶瘤足蕨	quanyeliuzujue	1
@@ -8078,6 +8292,7 @@
 泉脂鲤	quanzhili	1
 泉子街镇	quanzijiezhen	1
 全字匹配	quanzipipei	1
+曲背蛤	qubeiha	1
 去冰少糖	qubingshaotang	1
 取柴河镇	quchaihezhen	1
 曲翅萤	quchiying	1
@@ -8093,8 +8308,11 @@
 渠沟镇	qugouzhen	1
 曲河街道	quhejiedao	1
 去甲氯地孕酮	qujialvdiyuntong	1
+区间乘法	qujianchengfa	1
+区间抽样	qujianchouyang	1
 渠江街道	qujiangjiedao	1
 曲江遗址公园	qujiangyizhigongyuan	1
+区间加法	qujianjiafa	1
 屈角蝉	qujiaochan	1
 曲姬蜂	qujifeng	1
 去离子甲酰胺	qulizijiaxianan	1
@@ -8168,6 +8386,7 @@
 人行过街按钮	renxingguojieanniu	1
 仁兴街道	renxingjiedao	1
 人造蛋白质纤维	renzaodanbaizhixianwei	1
+人字蛤	renziha	1
 仁宗街道	renzongjiedao	1
 热水河乡	reshuihexiang	1
 热水塘街道	reshuitangjiedao	1
@@ -8238,6 +8457,7 @@
 汝宁街道	runingjiedao	1
 乳牛肝菌	runiuganjun	1
 润扬森林公园	runyangsenlingongyuan	1
+弱大数定律	ruodashudinglv	1
 弱视草鳚	ruoshicaowei	1
 弱夜蛾	ruoyee	1
 乳色真小鲤	rusezhenxiaoli	1
@@ -8509,6 +8729,7 @@
 三角地村	sanjiaodicun	1
 三角萼凤仙花	sanjiaoefengxianhua	1
 三角光鳃雀鲷	sanjiaoguangsaiquediao	1
+三角恒等变换	sanjiaohengdengbianhuan	1
 三角金毛裸蕨	sanjiaojinmaoluojue	1
 三角鳞毛蕨	sanjiaolinmaojue	1
 三角滩村	sanjiaotancun	1
@@ -8745,6 +8966,7 @@
 三元里街道	sanyuanlijiedao	1
 三源浦朝鲜族镇	sanyuanpuchaoxianzuzhen	1
 三元四村	sanyuansicun	1
+三元一次方程	sanyuanyicifangcheng	1
 三元一村	sanyuanyicun	1
 三元朱村	sanyuanzhucun	1
 三月桂酸甘油酯	sanyueguisuanganyouzhi	1
@@ -8925,6 +9147,7 @@
 上饶横峰	shangraohengfeng	1
 上任郑村	shangrenzhengcun	1
 上三工村	shangsangongcun	1
+上三角矩阵	shangsanjiaojuzhen	1
 上三汲乡	shangsanjixiang	1
 上三塘村	shangsantangcun	1
 上山门村	shangshanmencun	1
@@ -9035,6 +9258,7 @@
 少棱圆鲱	shaolengyuanfei	1
 少林街道	shaolinjiedao	1
 哨酸益康唑溶液	shaosuanyikangzuorongye	1
+沙鸥蛤	shaouha	1
 少先路街道	shaoxianlujiedao	1
 少羽铁角蕨	shaoyutiejiaojue	1
 哨子河乡	shaozihexiang	1
@@ -9102,6 +9326,7 @@
 剩余应力	shengyuyingli	1
 深海带鱼	shenhaidaiyu	1
 深海拟野鲈	shenhainiyelu	1
+深海鳐	shenhaiyao	1
 深海鼬鳚	shenhaiyouwei	1
 深井子街道	shenjingzijiedao	1
 深井子牧场	shenjingzimuchang	1
@@ -9115,6 +9340,7 @@
 深水三鳍鳚	shenshuisanqiwei	1
 沈水湾公园	shenshuiwangongyuan	1
 深水须鳚	shenshuixuwei	1
+深水鳐	shenshuiyao	1
 深水鼬鳚	shenshuiyouwei	1
 申诉回执	shensuhuizhi	1
 神蚬蝶	shenxiandie	1
@@ -9157,6 +9383,7 @@
 十二碳二元醇	shiertaneryuanchun	1
 十二指肠后动脉	shierzhichanghoudongmai	1
 十二指肠上动脉	shierzhichangshangdongmai	1
+石房蛤	shifangha	1
 十方普觉寺	shifangpujuesi	1
 石峰公园	shifenggongyuan	1
 市府东路街道	shifudonglujiedao	1
@@ -9240,6 +9467,7 @@
 十四烷酸甲酯	shisiwansuanjiazhi	1
 嗜酸性颗粒细胞	shisuanxingkelixibao	1
 师素镇	shisuzhen	1
+石田螺	shitianluo	1
 试听回放链接	shitinghuifanglianjie	1
 仕望集镇	shiwangjizhen	1
 施万湖	shiwanhu	1
@@ -9336,6 +9564,7 @@
 双茨科镇	shuangcikezhen	1
 双簇花蟹蛛	shuangcuhuaxiezhu	1
 双带副牙脂鲤	shuangdaifuyazhili	1
+双带蛤	shuangdaiha	1
 双岛湾街道	shuangdaowanjiedao	1
 双德街道	shuangdejiedao	1
 双顶螳	shuangdingtang	1
@@ -9385,6 +9614,7 @@
 双棘蛇鲭	shuangjisheqing	1
 双棘鼬鳚	shuangjiyouwei	1
 双卷蛾	shuangjuane	1
+双锯鲨	shuangjusha	1
 双孔花蟹蛛	shuangkonghuaxiezhu	1
 双孔鲤	shuangkongli	1
 双狼绵鳚	shuanglangmianwei	1
@@ -9419,6 +9649,9 @@
 双桥坪镇	shuangqiaopingzhen	1
 双氰乙基苯胺	shuangqingyijibenan	1
 双犬齿蜥	shuangquanchixi	1
+双曲线渐近线	shuangquxianjianjinxian	1
+双曲余弦函数	shuangquyuxianhanshu	1
+双曲正弦函数	shuangquzhengxianhanshu	1
 双刃齿蜥	shuangrenchixi	1
 双三氟甲基甲烷	shuangsanfujiajijiawan	1
 双色石脂鲤	shuangseshizhili	1
@@ -9582,7 +9815,9 @@
 术语确认卡	shuyuquerenka	1
 术语热词	shuyureci	1
 树掌镇	shuzhangzhen	1
+数值积分公式	shuzhijifengongshi	1
 梳趾跳鼠	shuzhitiaoshu	1
+数值稳定区域	shuzhiwendingquyu	1
 数字分组符	shuzifenzufu	1
 数字化整理档案	shuzihuazhenglidangan	1
 梳子铺乡	shuzipuxiang	1
@@ -9625,6 +9860,7 @@
 四方台镇	sifangtaizhen	1
 四方坨子农场	sifangtuozinongchang	1
 四房吴镇	sifangwuzhen	1
+四分位距	sifenweiju	1
 四氟二氯乙烷	sifuerlvyiwan	1
 四氟环氧乙烷	sifuhuanyangyiwan	1
 四氟甲醚菊酯	sifujiamijuzhi	1
@@ -9734,6 +9970,7 @@
 四氢呋喃甲醇	siqingfunanjiachun	1
 四氢咪唑硫酮	siqingmizuoliutong	1
 似鲭水狼脂鲤	siqingshuilangzhili	1
+丝鳍鲆	siqiping	1
 丝鳍翘嘴脂鲤	siqiqiaozuizhili	1
 丝鳍天竺鲷	siqitianzhudiao	1
 似球瓢蜡蝉	siqiupiaolachan	1
@@ -10138,6 +10375,7 @@
 滕庄子镇	tengzhuangzizhen	1
 特吾里克镇	tewulikezhen	1
 特兴街道	texingjiedao	1
+特征子空间	tezhengzikongjian	1
 天宝林场	tianbaolinchang	1
 天宝路街道	tianbaolujiedao	1
 田坝桥镇	tianbaqiaozhen	1
@@ -10240,12 +10478,14 @@
 天中街道	tianzhongjiedao	1
 天舟蛾	tianzhoue	1
 田庄台镇	tianzhuangtaizhen	1
+天竺鲨	tianzhusha	1
 天竺山林场	tianzhushanlinchang	1
 天柱山乡	tianzhushanxiang	1
 天柱山镇	tianzhushanzhen	1
 天子湖镇	tianzihuzhen	1
 调低通知音量	tiaoditongzhiyinliang	1
 条件概率公式	tiaojiangailvgongshi	1
+条件概率密度	tiaojiangailvmidu	1
 挑了挑眉	tiaoletiaomei	1
 跳树蛙	tiaoshuwa	1
 条藤壶	tiaotenghu	1
@@ -10259,6 +10499,7 @@
 调整键盘高度	tiaozhengjianpangaodu	1
 体斑兔脂鲤	tibantuzhili	1
 体被先天性畸形	tibeixiantianxingjixing	1
+梯度下降步长	tiduxiajiangbuchang	1
 铁岗公园	tieganggongyuan	1
 铁灵藤	tielingteng	1
 铁路调度席	tieludiaoduxi	1
@@ -10267,6 +10508,7 @@
 题干拆解	tiganchaijie	1
 锑杆菌	tiganjun	1
 提高清晰度	tigaoqingxidu	1
+提公因式法	tigongyinshifa	1
 停车楼入口	tingchelourukou	1
 听到了回个话	tingdaolehuigehua	1
 汀流河镇	tingliuhezhen	1
@@ -10287,6 +10529,7 @@
 同城转账限额	tongchengzhuanzhangxiane	1
 铜翅鸭	tongchiya	1
 同德街道	tongdejiedao	1
+同底数幂	tongdishumi	1
 同福街道	tongfujiedao	1
 佟沟街道	tonggoujiedao	1
 同沟寺镇	tonggousizhen	1
@@ -10302,11 +10545,14 @@
 同距凤仙花	tongjufengxianhua	1
 筒距兰	tongjulan	1
 桐君街道	tongjunjiedao	1
+同类二次根式	tongleiercigenshi	1
+同类项合并	tongleixianghebing	1
 同乐林场	tonglelinchang	1
 同练瑶族乡	tonglianyaozuxiang	1
 同码词组	tongmacizu	1
 通门林场	tongmenlinchang	1
 桐丘街道	tongqiujiedao	1
+同鳍鳐	tongqiyao	1
 铜仁碧江	tongrenbijiang	1
 铜仁德江	tongrendejiang	1
 铜仁印江	tongrenyinjiang	1
@@ -10318,6 +10564,7 @@
 同太乡	tongtaixiang	1
 筒天牛	tongtianniu	1
 桐乡街道	tongxiangjiedao	1
+同心蛤	tongxinha	1
 同心街道	tongxinjiedao	1
 同心满族乡	tongxinmanzuxiang	1
 同心清真大寺	tongxinqingzhendasi	1
@@ -10325,6 +10572,7 @@
 同益街道	tongyijiedao	1
 同音候选	tongyinhouxuan	1
 同源请求策略	tongyuanqingqiucelve	1
+同余方程组	tongyufangchengzu	1
 桐屿街道	tongyujiedao	1
 桐寨铺镇	tongzhaipuzhen	1
 同州街道	tongzhoujiedao	1
@@ -10343,6 +10591,7 @@
 头颈部皮下囊肿	toujingbupixianangzhong	1
 头颈部血管畸形	toujingbuxueguanjixing	1
 头桥街道	touqiaojiedao	1
+透视投影变换	toushitouyingbianhuan	1
 头痛头昏	toutongtouhun	1
 头坞新村	touwuxincun	1
 透绡蝶	touxiaodie	1
@@ -10402,6 +10651,7 @@
 吐列毛杜农场	tuliemaodunongchang	1
 吐列毛杜镇	tuliemaoduzhen	1
 图里河镇	tulihezhen	1
+凸卵蛤	tuluanha	1
 秃马勃	tumabo	1
 图曼丽脂鲤	tumanlizhili	1
 土门墩街道	tumendunjiedao	1
@@ -10430,11 +10680,13 @@
 托木吾斯塘镇	tuomuwusitangzhen	1
 托弄蝶	tuonongdie	1
 托普鲁克乡	tuopulukexiang	1
+拓扑排序算法	tuopupaixusuanfa	1
 托斯卡纳群岛	tuosikanaqundao	1
 脱羰甲酸	tuotangjiasuan	1
 唾液酸糖鞘脂	tuoyesuantangqiaozhi	1
 唾液腺动态显像	tuoyexiandongtaixianxiang	1
 唾液腺静态显像	tuoyexianjingtaixianxiang	1
+椭圆焦半径	tuoyuanjiaobanjing	1
 托运行李票据	tuoyunxinglipiaoju	1
 土盘菌	tupanjun	1
 吐沙拉镇	tushalazhen	1
@@ -10445,6 +10697,7 @@
 图形边界点	tuxingbianjiedian	1
 土崖塔乡	tuyataxiang	1
 秃叶红豆	tuyehongdou	1
+凸约束优化	tuyueshuyouhua	1
 吐峪沟乡	tuyugouxiang	1
 兔脂鲤	tuzhili	1
 土舟蛾	tuzhoue	1
@@ -10465,6 +10718,7 @@
 外耳活组织检查	waierhuozuzhijiancha	1
 外踝开放性骨折	waihuaikaifangxingguzhe	1
 外郎乡	wailangxiang	1
+歪帘蛤	wailianha	1
 外贸新村	waimaoxincun	1
 外砂街道	waishajiedao	1
 外伤性表皮囊肿	waishangxingbiaopinangzhong	1
@@ -10496,6 +10750,7 @@
 万昌店村	wanchangdiancun	1
 丸尺蛾	wanchie	1
 弯翅色木槭	wanchisemuqi	1
+弯齿鲨	wanchisha	1
 弯齿跳岩鳚	wanchitiaoyanwei	1
 万春街道	wanchunjiedao	1
 万带兰	wandailan	1
@@ -10679,8 +10934,10 @@
 万青山村	wanqingshancun	1
 万泉湖村	wanquanhucun	1
 万泉街道	wanquanjiedao	1
+完全立方公式	wanquanlifanggongshi	1
 万泉寺村	wanquansicun	1
 万全庄村	wanquanzhuangcun	1
+弯曲蛤	wanquha	1
 弯曲楔齿蜥	wanquxiechixi	1
 万溶江乡	wanrongjiangxiang	1
 万善公园	wanshangongyuan	1
@@ -10930,8 +11187,10 @@
 五岔路乡	wuchaluxiang	1
 误差区间	wuchaqujian	1
 吴陈河镇	wuchenhezhen	1
+无齿蚌	wuchibang	1
 无翅蚱	wuchizha	1
 五唇兰	wuchunlan	1
+无刺鲼	wucifen	1
 无刺蚁	wuciyi	1
 梧村街道	wucunjiedao	1
 五带副天竺鲷	wudaifutianzhudiao	1
@@ -11165,6 +11424,7 @@
 吴王口乡	wuwangkouxiang	1
 五维赖氨酸颗粒	wuweilaiansuankeli	1
 五五新镇街道	wuwuxinzhenjiedao	1
+无向连通图	wuxiangliantongtu	1
 无线鸡冠鳚	wuxianjiguanwei	1
 五线石斑鱼	wuxianshibanyu	1
 无线投屏协议	wuxiantoupingxieyi	1
@@ -11291,8 +11551,11 @@
 厢白满族乡	xiangbaimanzuxiang	1
 向坝乡	xiangbaxiang	1
 象鼻兰	xiangbilan	1
+相对舍入误差	xiangduisheruwucha	1
 香毒蛙	xiangduwa	1
 香港离岛	xiangganglidao	1
+相关图矩阵	xiangguantujuzhen	1
+相关系数矩阵	xiangguanxishujuzhen	1
 湘湖农场	xianghunongchang	1
 湘江源瑶族乡	xiangjiangyuanyaozuxiang	1
 湘口街道	xiangkoujiedao	1
@@ -11365,6 +11628,7 @@
 咸平街道	xianpingjiedao	1
 咸普顿公园	xianpudungongyuan	1
 仙桥街道	xianqiaojiedao	1
+线鳍鲆	xianqiping	1
 线鳍瓦鲽	xianqiwadie	1
 仙人渡镇	xianrenduzhen	1
 仙人桥镇	xianrenqiaozhen	1
@@ -11492,6 +11756,7 @@
 小棘足螳	xiaojizutang	1
 小康营乡	xiaokangyingxiang	1
 小口鲽	xiaokoudie	1
+小魁蛤	xiaokuiha	1
 小葵花鹦鹉	xiaokuihuayingwu	1
 小蓝金刚鹦鹉	xiaolanjingangyingwu	1
 小链菌	xiaolianjun	1
@@ -11536,6 +11801,7 @@
 小佘太镇	xiaoshetaizhen	1
 肖氏螳	xiaoshitang	1
 小数点对齐	xiaoshudianduiqi	1
+小鼠蛤	xiaoshuha	1
 小寺沟镇	xiaosigouzhen	1
 小思茅香草	xiaosimaoxiangcao	1
 小蒜芥	xiaosuanjie	1
@@ -11609,6 +11875,7 @@
 下丘脑脊髓纤维	xiaqiunaojisuixianwei	1
 下丘脑皮质纤维	xiaqiunaopizhixianwei	1
 下茹越乡	xiaruyuexiang	1
+下三角矩阵	xiasanjiaojuzhen	1
 峡山街道	xiashanjiedao	1
 峡山口街道	xiashankoujiedao	1
 峡山林场	xiashanlinchang	1
@@ -11685,10 +11952,12 @@
 楔天牛	xietianniu	1
 斜土路街道	xietulujiedao	1
 斜尾新村	xieweixincun	1
+楔形蛤	xiexingha	1
 斜眼长蝽	xieyanchangchun	1
 楔叶蝉	xieyechan	1
 楔叶山杨	xieyeshanyang	1
 斜叶铁角蕨	xieyetiejiaojue	1
+楔樱蛤	xieyingha	1
 斜皱叶蝉	xiezhouyechan	1
 息烽集中营旧址	xifengjizhongyingjiuzhi	1
 西丰林场	xifenglinchang	1
@@ -11719,6 +11988,7 @@
 新北芦洲	xinbeiluzhou	1
 新碧街道	xinbijiedao	1
 新滨公园	xinbingongyuan	1
+新臂鲆	xinbiping	1
 新埠街道	xinbujiedao	1
 新曹农场	xincaonongchang	1
 新昌公园	xinchanggongyuan	1
@@ -11783,6 +12053,7 @@
 杏花营镇	xinghuayingzhen	1
 兴建街道	xingjianjiedao	1
 兴建路街道	xingjianlujiedao	1
+星棘鲨	xingjisha	1
 星卷蛾	xingjuane	1
 兴凯湖乡	xingkaihuxiang	1
 行李超额收费	xinglichaoeshoufei	1
@@ -11921,6 +12192,8 @@
 新阮店乡	xinruandianxiang	1
 新山村街道	xinshancunjiedao	1
 新山傈僳族乡	xinshanlisuzuxiang	1
+新舍古村	xinshegucun	1
+新胜古村	xinshenggucun	1
 新胜街道	xinshengjiedao	1
 新深海鲱	xinshenhaifei	1
 心舌蛙	xinshewa	1
@@ -12004,6 +12277,7 @@
 希日塔拉街道	xiritalajiedao	1
 吸入用七氟烷	xiruyongqifuwan	1
 系数比较法	xishubijiaofa	1
+稀疏对称矩阵	xishuduichenjuzhen	1
 系统键盘设置	xitongjianpanshezhi	1
 系统字体放大	xitongzitifangda	1
 绣川书院	xiuchuanshuyuan	1
@@ -12023,6 +12297,7 @@
 休氏孔雀鲷	xiushikongquediao	1
 休氏啮脂鲤	xiushiniezhili	1
 休氏舌天竺鲷	xiushishetianzhudiao	1
+朽叶蛤	xiuyeha	1
 溴乙胺盐酸盐	xiuyianyansuanyan	1
 秀羽蛾	xiuyue	1
 修正空格位置	xiuzhengkonggeweizhi	1
@@ -12074,6 +12349,7 @@
 旋轴藻	xuanzhouzao	1
 徐碧街道	xubijiedao	1
 徐城街道	xuchengjiedao	1
+雪锉蛤	xuecuoha	1
 雪灯蛾	xuedenge	1
 薛淀湖	xuedianhu	1
 雪枫公园	xuefenggongyuan	1
@@ -12103,6 +12379,7 @@
 浔阳街道	xunyangjiedao	1
 旬阳新村	xunyangxincun	1
 旭日街道	xurijiedao	1
+许水蚤	xushuizao	1
 徐杨街道	xuyangjiedao	1
 徐洋新村	xuyangxincun	1
 旭园街道	xuyuanjiedao	1
@@ -12231,6 +12508,7 @@
 洋沙湖镇	yangshahuzhen	1
 仰山公园	yangshangongyuan	1
 扬声器网罩	yangshengqiwangzhao	1
+羊舌鲆	yangsheping	1
 杨士岗镇	yangshigangzhen	1
 杨树房街道	yangshufangjiedao	1
 杨税务镇	yangshuiwuzhen	1
@@ -12244,6 +12522,7 @@
 杨堂新村	yangtangxincun	1
 洋淘湖镇	yangtaohuzhen	1
 仰天湖瑶族乡	yangtianhuyaozuxiang	1
+样条插值函数	yangtiaochazhihanshu	1
 咽鼓管压力测定	yanguguanyaliceding	1
 杨文街道	yangwenjiedao	1
 杨屋新村	yangwuxincun	1
@@ -12431,6 +12710,7 @@
 冶山街道	yeshanjiedao	1
 叶舌蜂	yeshefeng	1
 液体丁腈橡胶	yetidingjingxiangjiao	1
+叶须鲨	yexusha	1
 叶芽南芥	yeyananjie	1
 夜鹦鹉	yeyingwu	1
 冶源街道	yeyuanjiedao	1
@@ -12458,6 +12738,7 @@
 宜城路街道	yichenglujiedao	1
 异翅尺蛾	yichichie	1
 异齿豆	yichidou	1
+异齿鲨	yichisha	1
 宜川新村	yichuanxincun	1
 乙醇酸异丙酯	yichunsuanyibingzhi	1
 乙醇酸异辛酯	yichunsuanyixinzhi	1
@@ -12493,6 +12774,7 @@
 伊芙琳短线脂鲤	yifulinduanxianzhili	1
 一氟三氯甲烷	yifusanlvjiawan	1
 一氟三氯乙烷	yifusanlvyiwan	1
+依概率收敛	yigailvshoulian	1
 义岗川镇	yigangchuanzhen	1
 乙肝解毒胶囊	yiganjiedujiaonang	1
 宜肝乐颗粒	yiganlekeli	1
@@ -12567,6 +12849,7 @@
 以礼街道	yilijiedao	1
 异丽金龟	yilijingui	1
 伊立基藤	yilijiteng	1
+异鳞鲨	yilinsha	1
 伊力萨蜥	yilisaxi	1
 乙硫氨基乙醇	yiliuanjiyichun	1
 一立镇	yilizhen	1
@@ -12604,9 +12887,11 @@
 鹰尺蛾	yingchie	1
 应店街镇	yingdianjiezhen	1
 婴儿黏液性水肿	yingernianyexingshuizhong	1
+迎风差分格式	yingfengchafengeshi	1
 盈湖公园	yinghugongyuan	1
 硬尖神香草	yingjianshenxiangcao	1
 颖蜡蝉	yinglachan	1
+硬篮蛤	yinglanha	1
 鹰山公园	yingshangongyuan	1
 影山湖街道	yingshanhujiedao	1
 应山街道	yingshanjiedao	1
@@ -12751,6 +13036,7 @@
 乙醯乙酸乙酯	yixiyisuanyizhi	1
 异序尺蛾	yixuchie	1
 翼靴兰	yixuelan	1
+异须鲨	yixusha	1
 异牙草鳚	yiyacaowei	1
 宜阳街道	yiyangjiedao	1
 乙氧基环己酮	yiyangjihuanjitong	1
@@ -12767,10 +13053,13 @@
 一乙胺盐酸盐	yiyianyansuanyan	1
 一乙酸甘油酯	yiyisuanganyouzhi	1
 已有报名记录	yiyoubaomingjilu	1
+一元二次不等式	yiyuanercibudengshi	1
+一元分式方程	yiyuanfenshifangcheng	1
 一元街道	yiyuanjiedao	1
 怡园新村	yiyuanxincun	1
 医源性卵巢衰竭	yiyuanxingluanchaoshuaijie	1
 异脂鲤	yizhili	1
+一致连续性	yizhilianxuxing	1
 蚁舟蛾	yizhoue	1
 义洲街道	yizhoujiedao	1
 乙状结肠静脉	yizhuangjiechangjingmai	1
@@ -12848,6 +13137,7 @@
 尤拉西镇	youlaxizhen	1
 右肋间上静脉	youleijianshangjingmai	1
 友联新村	youlianxincun	1
+有理根定理	youligendingli	1
 有理化分母	youlihuafenmu	1
 幽灵箭毒蛙	youlingjianduwa	1
 幽灵螳	youlingtang	1
@@ -12868,10 +13158,12 @@
 优素福圆顶寺	yousufuyuandingsi	1
 犹他蜥	youtaxi	1
 油桐林场	youtonglinchang	1
+有限差分商	youxianchafenshang	1
 幽蚬蝶	youxiandie	1
 攸县工业园	youxiangongyeyuan	1
 游仙街道	youxianjiedao	1
 优先使用无线网	youxianshiyongwuxianwang	1
+有限元基函数	youxianyuanjihanshu	1
 友协街道	youxiejiedao	1
 幼泻宁冲剂	youxieningchongji	1
 尤犀金龟	youxijingui	1
@@ -12882,6 +13174,7 @@
 右旋糖酐硫酸酯	youxuantangganliusuanzhi	1
 右旋烯丙菊酯	youxuanxibingjuzhi	1
 优雅鳞毛蕨	youyalinmaojue	1
+鼬眼蛤	youyanha	1
 友谊农场	youyinongchang	1
 右玉宝宁寺	youyubaoningsi	1
 优越虎耳草	youyuehuercao	1
@@ -13016,6 +13309,7 @@
 粤海关旧址	yuehaiguanjiuzhi	1
 月河公园	yuehegongyuan	1
 月河街道	yuehejiedao	1
+约化行阶梯形	yuehuahangjietixing	1
 岳灰蝶	yuehuidie	1
 月湖街道	yuehujiedao	1
 月江镇	yuejiangzhen	1
@@ -13224,6 +13518,7 @@
 泽口街道	zekoujiedao	1
 增大文字间距	zengdawenzijianju	1
 增福街道	zengfujiedao	1
+增广拉格朗日	zengguanglagelangri	1
 增量校验清单	zengliangjiaoyanqingdan	1
 增脉叶蝉	zengmaiyechan	1
 憎弄蝶	zengnongdie	1
@@ -13310,6 +13605,7 @@
 张完集乡	zhangwanjixiang	1
 彰武街道	zhangwujiedao	1
 张夏街道	zhangxiajiedao	1
+胀心蛤	zhangxinha	1
 张新街道	zhangxinjiedao	1
 丈烟台村	zhangyantaicun	1
 张崾先镇	zhangyaoxianzhen	1
@@ -13379,6 +13675,7 @@
 诊断试验	zhenduanshiyan	1
 诊断用药	zhenduanyongyao	1
 正安街道	zhenganjiedao	1
+正比例函数图像	zhengbilihanshutuxiang	1
 正岔街道	zhengchajiedao	1
 正东路街道	zhengdonglujiedao	1
 正钒酸盐	zhengfansuanyan	1
@@ -13386,12 +13683,18 @@
 正光街道	zhengguangjiedao	1
 郑家湖	zhengjiahu	1
 正江山林场	zhengjiangshanlinchang	1
+正交补空间	zhengjiaobukongjian	1
+正交矩阵分解	zhengjiaojuzhenfenjie	1
+正交投影矩阵	zhengjiaotouyingjuzhen	1
 整句权重	zhengjuquanzhong	1
 正良街道	zhengliangjiedao	1
 整批导出账单	zhengpidaochuzhangdan	1
+正切函数图像	zhengqiehanshutuxiang	1
+整式乘法	zhengshichengfa	1
 正钛酸盐	zhengtaisuanyan	1
 整臀瓢虫	zhengtunpiaochong	1
 真冠带鱼	zhenguandaiyu	1
+正弦型函数	zhengxianxinghanshu	1
 正阳关镇	zhengyangguanzhen	1
 正阳街道	zhengyangjiedao	1
 正阳林场	zhengyanglinchang	1
@@ -13414,10 +13717,12 @@
 振兴街道	zhenxingjiedao	1
 振兴中路街道	zhenxingzhonglujiedao	1
 珍眼蝶	zhenyandie	1
+针叶石竹	zhenyeshizhu	1
 真异齿鳚	zhenyichiwei	1
 真银鲈	zhenyinlu	1
 蓁蓁鱿鱼	zhenzhenyouyu	1
 振中街道	zhenzhongjiedao	1
+真珠蛤	zhenzhuha	1
 珍珠街道	zhenzhujiedao	1
 珍珠路街道	zhenzhulujiedao	1
 珍珠泉乡	zhenzhuquanxiang	1
@@ -13435,8 +13740,10 @@
 这周末方便吗	zhezhoumofangbianma	1
 制版工艺	zhibangongyi	1
 纸苞兰	zhibaolan	1
+直齿鲨	zhichisha	1
 只楚街道	zhichujiedao	1
 支出凭证	zhichupingzheng	1
+栉锉蛤	zhicuoha	1
 只读历史存档	zhidulishicundang	1
 栉耳蜥	zhierxi	1
 脂肪酸酐	zhifangsuangan	1
@@ -13444,11 +13751,13 @@
 支付方式变更	zhifufangshibiangeng	1
 指管藻	zhiguanzao	1
 治河渡镇	zhiheduzhen	1
+秩和检验	zhihejianyan	1
 治淮街道	zhihuaijiedao	1
 枝瑚菌	zhihujun	1
 之江大学旧址	zhijiangdaxuejiuzhi	1
 栉姬蜂	zhijifeng	1
 制锦市街道	zhijinshijiedao	1
+栉棘鲨	zhijisha	1
 痣卷蛾	zhijuane	1
 支口街道	zhikoujiedao	1
 直链藻	zhilianzao	1
@@ -13460,13 +13769,19 @@
 制霉素阴道栓	zhimeisuyindaoshuan	1
 指盘蛙	zhipanwa	1
 治平畲族乡	zhipingshezuxiang	1
+指鳍鲨	zhiqisha	1
 枝莎蕨	zhishajue	1
 肢蛇蜥	zhishexi	1
 知识蒸馏	zhishizhengliu	1
 指数表达式	zhishubiaodashi	1
+指数分布族	zhishufenbuzu	1
+指数量级	zhishuliangji	1
 栉尾蜥	zhiweixi	1
+指纹蛤	zhiwenha	1
+秩相关检验	zhixiangguanjianyan	1
 织线藻	zhixianzao	1
 之形翘嘴脂鲤	zhixingqiaozuizhili	1
+置信区间估计	zhixinqujianguji	1
 稚夜蛾	zhiyee	1
 栉叶兰	zhiyelan	1
 智远街道	zhiyuanjiedao	1
@@ -13574,6 +13889,7 @@
 肿腿蜂	zhongtuifeng	1
 中文标点模式	zhongwenbiaodianmoshi	1
 中西林场	zhongxilinchang	1
+中心差分公式	zhongxinchafengongshi	1
 中心店镇	zhongxindianzhen	1
 中兴街道	zhongxingjiedao	1
 众兴集镇	zhongxingjizhen	1
@@ -13591,6 +13907,7 @@
 中洋新村	zhongyangxincun	1
 中眼蚬蝶	zhongyanxiandie	1
 中眼巽他银鱼	zhongyanxuntayinyu	1
+重要性抽样	zhongyaoxingchouyang	1
 中叶藻	zhongyezao	1
 中英混说	zhongyinghunshuo	1
 中英文混排	zhongyingwenhunpai	1
@@ -13642,6 +13959,7 @@
 周王庙镇	zhouwangmiaozhen	1
 周洼新村	zhouwaxincun	1
 帚尾袋貂	zhouweidaidiao	1
+皱纹蛤	zhouwenha	1
 皱叶冬青	zhouyedongqing	1
 宙夜蛾	zhouyee	1
 皱叶鼠李	zhouyeshuli	1
@@ -13655,6 +13973,7 @@
 庄前新村	zhuangqianxincun	1
 庄桥街道	zhuangqiaojiedao	1
 庄市街道	zhuangshijiedao	1
+状态转移概率	zhuangtaizhuanyigailv	1
 壮蟹蛛	zhuangxiezhu	1
 状元街道	zhuangyuanjiedao	1
 装载顺序校验	zhuangzaishunxujiaoyan	1
@@ -13673,6 +13992,7 @@
 朱村街道	zhucunjiedao	1
 侏袋鼬	zhudaiyou	1
 柱担菌	zhudanjun	1
+逐点收敛	zhudianshoulian	1
 珠点蛙鳚	zhudianwawei	1
 主动脉后淋巴结	zhudongmaihoulinbajie	1
 主动脉旁淋巴结	zhudongmaipanglinbajie	1
@@ -13697,6 +14017,7 @@
 竹狐猴	zhuhuhou	1
 珠灰蝶	zhuhuidie	1
 朱湖农场	zhuhunongchang	1
+锥规划问题	zhuiguihuawenti	1
 锥海胆	zhuihaidan	1
 锥囊菌	zhuinangjun	1
 锥囊藻	zhuinangzao	1
@@ -13732,6 +14053,7 @@
 卓筒井镇	zhuotongjingzhen	1
 卓眼蝶	zhuoyandie	1
 卓资山镇	zhuozishanzhen	1
+主曲率方向	zhuqulvfangxiang	1
 珠日河牧场	zhurihemuchang	1
 侏儒杜鹃	zhurudujuan	1
 侏儒光鳃雀鲷	zhuruguangsaiquediao	1
@@ -13800,6 +14122,7 @@
 自提超时提醒	zitichaoshitixing	1
 子拖西乡	zituoxixiang	1
 子午街道	ziwujiedao	1
+自相关序列	zixiangguanxulie	1
 字呷乡	zixiaxiang	1
 鲻形汤鲤	zixingtangli	1
 紫溪山森林公园	zixishansenlingongyuan	1
@@ -13814,6 +14137,7 @@
 宗汉街道	zonghanjiedao	1
 宗角禄康公园	zongjiaolukanggongyuan	1
 总口农场	zongkounongchang	1
+总离差平方和	zonglichapingfanghe	1
 总铺镇	zongpuzhen	1
 总前委旧址	zongqianweijiuzhi	1
 总十庄镇	zongshizhuangzhen	1
@@ -13821,13 +14145,19 @@
 棕头鹦鹉	zongtouyingwu	1
 鬃尾袋鼬	zongweidaiyou	1
 钻灰蝶	zuanhuidie	1
+钻叶石竹	zuanyeshizhu	1
+最大公约数计算	zuidagongyueshujisuan	1
 最后确认稿	zuihouquerengao	1
+最简二次根式	zuijianercigenshi	1
 最良新村	zuiliangxincun	1
+最小割定理	zuixiaogedingli	1
 足甲藻	zujiazao	1
 祖科蒂公园	zukedigongyuan	1
 足利花卉公园	zulihuahuigongyuan	1
 足囊藻	zunangzao	1
 尊祖庄镇	zunzuzhuangzhen	1
+坐标平移公式	zuobiaopingyigongshi	1
+坐标旋转公式	zuobiaoxuanzhuangongshi	1
 坐标原点偏移	zuobiaoyuandianpianyi	1
 坐标增量	zuobiaozengliang	1
 座担菌	zuodanjun	1

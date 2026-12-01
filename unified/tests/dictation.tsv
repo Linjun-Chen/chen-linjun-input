@@ -110,3 +110,71 @@ guard	用量是500毫升，不对，是450毫升左右。	用量是500毫升，�
 guard	温度是12摄氏度至14摄氏度，不对，16摄氏度。	温度是12摄氏度至14摄氏度，不对，16摄氏度。
 guard	他写了「温度是12摄氏度，不对，14摄氏度」。	他写了「温度是12摄氏度，不对，14摄氏度」。
 guard	会议时间定在16:30. 应该是17:30之前结束。	会议时间定在16:30. 应该是17:30之前结束。
+math	x 的平方	x²
+math	二的平方加三的立方	2²+3³
+math	x的平方加上y的平方等于z的平方	x²+y²=z²
+math	x 的十次方	x¹⁰
+math	y的0次方	y⁰
+math	二的三次方等于八。	2³=8
+math	根号二	√2
+math	根号二十五等于五。	√(25)=5
+math	根号二点二五	√(2.25)
+math	根号 x 加上 2	√x+2
+math	负三乘以二等于负六	−3×2=−6
+math	十减去负四	10−(−4)
+math	十减二等于八	10−2=8
+math	三点零五减一等于二点零五	3.05−1=2.05
+math	2点5 加 两点五 等于5	2.5+2.5=5
+math	5.25加0.75等于6.	5.25+0.75=6
+math	十五点六乘二	15.6×2
+math	十二除以三等于四	12÷3=4
+math	x 不小于 2	x≥2
+math	三小于四	3<4
+math	a 大于或等于零	a≥0
+math	x不等于y	x≠y
+math	公式是圆周率乘以二。	公式是 π×2
+math	算式：二十加九十二	算式： 20+92
+math	方程为z的二十一次方等于a	方程为 z²¹=a
+math	square root of two.	√2
+math	X squared plus three equals seven	X²+3=7
+math	x squared + y cubed = z to the power of two	x²+y³=z²
+math	z to the power of 12	z¹²
+math	 pi times two 	π×2
+math	x cubed 加 five	x³+5
+math	two multiplied by 8	2×8
+math	ten divided by two equals five	10÷2=5
+math	negative two minus negative four	−2−(−4)
+math	x greater than 5	x>5
+math	呃，x 的平方。	x²
+math	x²加3	x²+3
+math-guard	普通话里的平方和立方都是数学词。	普通话里的平方和立方都是数学词。
+math-guard	我想把 x 的平方发给你。	我想把 x 的平方发给你。
+math-guard	平方公里。	平方公里。
+math-guard	那块地有三点五平方公里。	那块地有三点五平方公里。
+math-guard	这个包重两点五千克。	这个包重两点五千克。
+math-guard	负二的平方。	负二的平方。
+math-guard	根号二的平方。	根号二的平方。
+math-guard	二的平方根。	二的平方根。
+math-guard	二的平方加。	二的平方加。
+math-guard	不等于三。	不等于三。
+math-guard	一加二再去买咖啡。	一加二再去买咖啡。
+math-guard	二三加五。	二三加五。
+math-guard	一百二加一。	一百二加一。
+math-guard	下午三点半开会。	下午三点半开会。
+math-guard	a/b平方	a/b平方。
+math-guard	A-12项目开始了。	A-12项目开始了。
+math-guard	v2.5加上新版工具。	v2.5加上新版工具。
+math-guard	以“x 的平方”为标题。	以“x 的平方”为标题。
+math-guard	https://x.dev/plus	https://x.dev/plus
+math-guard	\x60x平方\x60	\x60x平方\x60
+math-guard	x squared?	x squared?
+math-guard	one plus two cards	one plus two cards
+math-guard	a plus training	a plus training
+math-guard	3.5 + 2 = 5.5	3.5 + 2 = 5.5
+math-guard	2²+3³	2²+3³
+math-guard	三。	三。
+math-guard	x²	x²
+math-guard	x²给我	x²给我。
+math-guard	x 加 y 等于 z 等于二。	x 加 y 等于 z 等于二。
+math-guard	x 的 100 次方。	x 的 100 次方。
+math-guard	two to the power of 2.5.	two to the power of 2.5.

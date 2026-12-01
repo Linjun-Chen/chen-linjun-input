@@ -287,10 +287,24 @@ BETA62_TOPICS = {
     ),
 }
 
+BETA63_TOPICS = {
+    "diming": (
+        "cultural_sites_and_public_spaces", 170,
+        ("文化馆", "展览厅", "少年宫", "文化宫", "艺术中心", "文体中心", "古迹", "遗址", "广场",
+         "观景台", "步道", "码头", "灯塔", "文化街", "古镇", "古村", "书院", "会馆", "纪念碑"),
+    ),
+    "wuzhong": (
+        "wetland_and_marine_species", 140,
+        ("蛤", "蚌", "鲆", "鳐", "魟", "鲨", "鲼", "海星", "海兔", "海胆", "磷虾", "水母", "石珊瑚",
+         "旗鱼", "沙丁鱼", "水蚤", "田螺", "湿地苔", "兰", "石竹", "报春", "杜鹃"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
     "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS, "beta54": BETA54_TOPICS,
     "beta59": BETA59_TOPICS, "beta60": BETA60_TOPICS, "beta61": BETA61_TOPICS, "beta62": BETA62_TOPICS,
+    "beta63": BETA63_TOPICS,
 }
 TOWNSHIP_SOURCE = {
     "source": (
@@ -430,7 +444,7 @@ def generate(args):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
-    topic_only_batches = ("beta52", "beta53", "beta54", "beta59", "beta60", "beta61", "beta62")
+    topic_only_batches = ("beta52", "beta53", "beta54", "beta59", "beta60", "beta61", "beta62", "beta63")
     if not editorial_only and args.batch not in topic_only_batches and not args.reviewed:
         raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     correct_ice = args.batch == "beta62"
@@ -475,7 +489,7 @@ def generate(args):
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
         three_character_batches = (
-            "beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59", "beta60", "beta61", "beta62",
+            "beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59", "beta60", "beta61", "beta62", "beta63",
         )
         minimum = 3 if args.batch in three_character_batches else 4
         rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)

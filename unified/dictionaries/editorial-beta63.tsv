@@ -1,0 +1,224 @@
+# Project-authored mathematics, statistics and numerical computing phrases with full Pinyin.
+一元二次方程	yi yuan er ci fang cheng
+二元二次方程	er yuan er ci fang cheng
+三元一次方程	san yuan yi ci fang cheng
+一元三次方程	yi yuan san ci fang cheng
+齐次方程组	qi ci fang cheng zu
+非齐次方程组	fei qi ci fang cheng zu
+常系数方程	chang xi shu fang cheng
+二阶微分方程	er jie wei fen fang cheng
+线性微分方程	xian xing wei fen fang cheng
+常微分方程组	chang wei fen fang cheng zu
+反比例函数图像	fan bi li han shu tu xiang
+正比例函数图像	zheng bi li han shu tu xiang
+二次函数顶点	er ci han shu ding dian
+二次函数零点	er ci han shu ling dian
+一元二次不等式	yi yuan er ci bu deng shi
+同类项合并	tong lei xiang he bing
+同底数幂	tong di shu mi
+幂的乘方	mi de cheng fang
+积的乘方	ji de cheng fang
+负整数指数	fu zheng shu zhi shu
+有理数指数	you li shu zhi shu
+分数指数幂	fen shu zhi shu mi
+二次根式乘法	er ci gen shi cheng fa
+二次根式除法	er ci gen shi chu fa
+二次根式加减	er ci gen shi jia jian
+同类二次根式	tong lei er ci gen shi
+最简二次根式	zui jian er ci gen shi
+分母有理化	fen mu you li hua
+分子有理化	fen zi you li hua
+一元分式方程	yi yuan fen shi fang cheng
+整式乘法	zheng shi cheng fa
+多项式长除法	duo xiang shi chang chu fa
+综合除法	zong he chu fa
+提公因式法	ti gong yin shi fa
+十字相乘法	shi zi xiang cheng fa
+待定系数法	dai ding xi shu fa
+根与系数关系	gen yu xi shu guan xi
+多项式因式分解	duo xiang shi yin shi fen jie
+有理根定理	you li gen ding li
+多项式插值	duo xiang shi cha zhi
+牛顿插值法	niu dun cha zhi fa
+拉格朗日插值	la ge lang ri cha zhi
+样条插值函数	yang tiao cha zhi han shu
+分段多项式	fen duan duo xiang shi
+频数分布直方图	pin shu fen bu zhi fang tu
+累积频数	lei ji pin shu
+累计频率分布	lei ji pin lv fen bu
+四分位距	si fen wei ju
+分位数回归	fen wei shu hui gui
+置信区间估计	zhi xin qu jian gu ji
+点估计量	dian gu ji liang
+矩估计法	ju gu ji fa
+极大似然估计	ji da si ran gu ji
+对数似然比	dui shu si ran bi
+相关系数矩阵	xiang guan xi shu ju zhen
+偏相关系数	pian xiang guan xi shu
+互相关函数	hu xiang guan han shu
+自相关序列	zi xiang guan xu lie
+相关图矩阵	xiang guan tu ju zhen
+标准误估计	biao zhun wu gu ji
+残差平方和	can cha ping fang he
+总离差平方和	zong li cha ping fang he
+回归平方和	hui gui ping fang he
+平均绝对偏差	ping jun jue dui pian cha
+平均绝对误差	ping jun jue dui wu cha
+均方根误差	jun fang gen wu cha
+类内平方和	lei nei ping fang he
+类间平方和	lei jian ping fang he
+混淆矩阵	hun xiao ju zhen
+残差诊断	can cha zhen duan
+累积分布函数	lei ji fen bu han shu
+联合分布函数	lian he fen bu han shu
+联合概率密度	lian he gai lv mi du
+边缘概率分布	bian yuan gai lv fen bu
+条件概率密度	tiao jian gai lv mi du
+全概率公式	quan gai lv gong shi
+独立同分布	du li tong fen bu
+矩母函数	ju mu han shu
+概率母函数	gai lv mu han shu
+中心极限定理	zhong xin ji xian ding li
+大数定律	da shu ding lv
+依概率收敛	yi gai lv shou lian
+几乎必然收敛	ji hu bi ran shou lian
+弱大数定律	ruo da shu ding lv
+强大数定律	qiang da shu ding lv
+泊松近似	bo song jin si
+指数分布族	zhi shu fen bu zu
+多元正态分布	duo yuan zheng tai fen bu
+联合置信区域	lian he zhi xin qu yu
+成对样本检验	cheng dui yang ben jian yan
+独立样本检验	du li yang ben jian yan
+秩和检验	zhi he jian yan
+秩相关检验	zhi xiang guan jian yan
+蒙特卡洛积分	meng te ka luo ji fen
+重要性抽样	zhong yao xing chou yang
+拒绝抽样法	ju jue chou yang fa
+分层随机抽样	fen ceng sui ji chou yang
+简单随机抽样	jian dan sui ji chou yang
+区间抽样	qu jian chou yang
+重采样检验	chong cai yang jian yan
+排列检验	pai lie jian yan
+贝叶斯估计	bei ye si gu ji
+后验预测分布	hou yan yu ce fen bu
+后验众数估计	hou yan zhong shu gu ji
+边缘似然估计	bian yuan si ran gu ji
+马尔可夫链	ma er ke fu lian
+状态转移概率	zhuang tai zhuan yi gai lv
+平稳概率分布	ping wen gai lv fen bu
+初始概率分布	chu shi gai lv fen bu
+正交投影矩阵	zheng jiao tou ying ju zhen
+正交矩阵分解	zheng jiao ju zhen fen jie
+矩阵特征分解	ju zhen te zheng fen jie
+奇异值分解	qi yi zhi fen jie
+截断奇异值	jie duan qi yi zhi
+特征子空间	te zheng zi kong jian
+不变子空间	bu bian zi kong jian
+满秩分解	man zhi fen jie
+低秩矩阵近似	di zhi ju zhen jin si
+列空间维数	lie kong jian wei shu
+行空间维数	hang kong jian wei shu
+正交补空间	zheng jiao bu kong jian
+对称半正定	dui chen ban zheng ding
+矩阵行列式	ju zhen hang lie shi
+范德蒙德矩阵	fan de meng de ju zhen
+稀疏对称矩阵	xi shu dui chen ju zhen
+矩阵主对角线	ju zhen zhu dui jiao xian
+块对角矩阵	kuai dui jiao ju zhen
+上三角矩阵	shang san jiao ju zhen
+下三角矩阵	xia san jiao ju zhen
+约化行阶梯形	yue hua hang jie ti xing
+初等行变换	chu deng hang bian huan
+初等列变换	chu deng lie bian huan
+仿射子空间	fang she zi kong jian
+方向导数	fang xiang dao shu
+混合偏导数	hun he pian dao shu
+二阶混合偏导	er jie hun he pian dao
+多元泰勒展开	duo yuan tai le zhan kai
+洛必达法则	luo bi da fa ze
+柯西中值定理	ke xi zhong zhi ding li
+可达上确界	ke da shang que jie
+一致连续性	yi zhi lian xu xing
+逐点收敛	zhu dian shou lian
+幂级数展开	mi ji shu zhan kai
+幂级数收敛域	mi ji shu shou lian yu
+傅里叶变换对	fu li ye bian huan dui
+卷积积分	juan ji ji fen
+变上限积分	bian shang xian ji fen
+第一类曲线积分	di yi lei qu xian ji fen
+第二类曲线积分	di er lei qu xian ji fen
+换元积分法	huan yuan ji fen fa
+广义二重积分	guang yi er chong ji fen
+傅里叶级数	fu li ye ji shu
+傅里叶系数	fu li ye xi shu
+泛函极值	fan han ji zhi
+欧拉拉格朗日方程	ou la la ge lang ri fang cheng
+二阶充分条件	er jie chong fen tiao jian
+凸约束优化	tu yue shu you hua
+拟牛顿迭代	ni niu dun die dai
+共轭梯度法	gong e ti du fa
+梯度下降步长	ti du xia jiang bu chang
+增广拉格朗日	zeng guang la ge lang ri
+拉格朗日对偶	la ge lang ri dui ou
+锥规划问题	zhui gui hua wen ti
+透视投影变换	tou shi tou ying bian huan
+指数量级	zhi shu liang ji
+有限差分商	you xian cha fen shang
+中心差分公式	zhong xin cha fen gong shi
+迎风差分格式	ying feng cha fen ge shi
+有限元基函数	you xian yuan ji han shu
+数值积分公式	shu zhi ji fen gong shi
+步长自适应	bu chang zi shi ying
+数值稳定区域	shu zhi wen ding qu yu
+局部截断误差	ju bu jie duan wu cha
+相对舍入误差	xiang dui she ru wu cha
+绝对舍入误差	jue dui she ru wu cha
+浮点舍入模式	fu dian she ru mo shi
+区间加法	qu jian jia fa
+区间乘法	qu jian cheng fa
+模运算规则	mo yun suan gui ze
+欧几里得除法	ou ji li de chu fa
+模逆元	mo ni yuan
+同余方程组	tong yu fang cheng zu
+扩展欧几里得	kuo zhan ou ji li de
+最大公约数计算	zui da gong yue shu ji suan
+二项式展开式	er xiang shi zhan kai shi
+完全立方公式	wan quan li fang gong shi
+立方差公式	li fang cha gong shi
+立方和公式	li fang he gong shi
+不完全平方	bu wan quan ping fang
+三角恒等变换	san jiao heng deng bian huan
+正弦型函数	zheng xian xing han shu
+正切函数图像	zheng qie han shu tu xiang
+反三角函数值	fan san jiao han shu zhi
+主值区间	zhu zhi qu jian
+椭圆焦半径	tuo yuan jiao ban jing
+抛物线焦点	pao wu xian jiao dian
+双曲线渐近线	shuang qu xian jian jin xian
+双曲正弦函数	shuang qu zheng xian han shu
+双曲余弦函数	shuang qu yu xian han shu
+坐标平移公式	zuo biao ping yi gong shi
+坐标旋转公式	zuo biao xuan zhuan gong shi
+复数极坐标	fu shu ji zuo biao
+复指数函数	fu zhi shu han shu
+留数定理	liu shu ding li
+孤立奇点	gu li qi dian
+可去奇点	ke qu qi dian
+解析延拓	jie xi yan tuo
+弧长参数化	hu chang can shu hua
+曲率半径	qu lv ban jing
+主曲率方向	zhu qu lv fang xiang
+法向量夹角	fa xiang liang jia jiao
+标准正交基	biao zhun zheng jiao ji
+连接两点的向量	lian jie liang dian de xiang liang
+拓扑排序算法	tuo pu pai xu suan fa
+最短路径算法	zui duan lu jing suan fa
+加权邻接矩阵	jia quan lin jie ju zhen
+无向连通图	wu xiang lian tong tu
+有向无环图	you xiang wu huan tu
+最大二分匹配	zui da er fen pi pei
+最小割定理	zui xiao ge ding li
+最大流最小割	zui da liu zui xiao ge
+二分图完美匹配	er fen tu wan mei pi pei
+极大团搜索	ji da tuan sou suo

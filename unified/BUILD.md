@@ -61,7 +61,7 @@ USB 传输较大的文件后，用 `adb -s SERIAL shell sha256sum DEVICE_PATH` �
 准备生成工程后，从源码根目录运行文字整理测试。以下命令适用于 Windows、macOS 和 Linux 的 JDK 21。
 
 ```sh
-javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/src/unified/DictationRange.java unified/src/unified/VoiceRegression.java unified/tests/DictationEditorTest.java
+javac -encoding UTF-8 -d text-tests build/trime-3.3.13/app/src/main/java/com/osfans/trime/unified/VoicePhraseHints.java unified/src/unified/DictationEditor.java unified/src/unified/SpokenFormula.java unified/src/unified/DictationRange.java unified/src/unified/VoiceRegression.java unified/tests/DictationEditorTest.java
 java -cp text-tests com.osfans.trime.unified.DictationEditorTest unified/tests/dictation.tsv unified/res-selftest/voice-v1.tsv
 javac -encoding UTF-8 -d text-tests voice/SpeechSegments.java unified/tests/SpeechSegmentsTest.java
 java -cp text-tests local.rime.voice.SpeechSegmentsTest

@@ -16,7 +16,12 @@ public final class DictationEditorTest {
             String[] fields = line.split("\t", -1);
             String raw = literal(fields[1]);
             String expected = literal(fields[2]);
-            same(fields[0] + " / " + raw, expected, DictationEditor.draft(raw, null, "", true).formatted);
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+            same(fields[0] + " / " + raw, expected, draft.formatted);
+            if (fields[0].startsWith("math")) {
+                same("math raw draft", raw, draft.raw);
+                same("math without formatting", raw, DictationEditor.draft(raw, null, "", false).formatted);
+            }
         }
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);

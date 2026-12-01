@@ -131,8 +131,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10062"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.62"'),
+        ("versionCode = 20261101", "versionCode = 10063"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.63"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1770,7 +1770,9 @@ def install_upstream_ice(path, assets):
                 extract(archive, name, profile / relative)
         extract(archive, ICE_ROOT + "LICENSE", license_dir / "LICENSE")
     extension = profile / ICE_EXT
-    save(extension, remove_incorrect_ice_readings(extension.read_text(encoding="utf-8")))
+    corrected = remove_incorrect_ice_readings(extension.read_text(encoding="utf-8"))
+    # The reviewed readings table supplies ē qí suǒ hào.
+    save(extension, replace_pinned(corrected, ICE_EXT, [("\n阿其所好\ta qi suo hao\t100\n", "\n")]))
     save(license_dir / "SOURCE.txt",
          f"Rime Ice, revision {ICE_REVISION}\nhttps://github.com/iDvel/rime-ice/tree/{ICE_REVISION}\n"
          "随身输入 selects the two default schemas and configures the English learning database.\n")
