@@ -26,10 +26,10 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "d0d6e30596e0bca348d1d3a83ffd0098e36574bea9bc3a784547972a77447a23",
-  "reviewed_words_sha256": "4b3096c002bf558f480ffd61b3d97e05fa8e52ea5ce184a1b8b92b9ef60ad99c",
+  "baseline_apk_sha256": "06ede25ae19e34d1ce587376ccc68265f562d9176571a7bcb96b62d710d65643",
+  "reviewed_words_sha256": "9354388007e61914242cfc469ad71373092d579967595ea26aaa411034c69e31",
   "counts": {
-    "reviewed": 155,
+    "reviewed": 156,
     "places": 638,
     "species": 640,
     "transport_and_places": 705,
@@ -48,43 +48,39 @@
     "local_sites_and_transport": 80,
     "clinical_and_lab_terms": 18,
     "laboratory_materials": 136,
-    "additional_birds_and_plants": 460
+    "additional_birds_and_plants": 460,
+    "editorial_phrases": 152,
+    "transport_and_local_landmarks": 53,
+    "additional_local_species": 240,
+    "imaging_and_clinical_terms": 5,
+    "polymer_and_imaging_materials": 28
   },
-  "net_new_forms": 5412,
+  "net_new_forms": 5891,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "2d59237e3c5e399637cbea29c0ef051773d772256b8d6d23a5f89b736fb43c90"
+      "sha256": "b4f39c002c865c2275bd83eb7f734d7a76146904c007c01b5f5f6869b9756a1d"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "3e694af773059e0b7570fe6c9386c851a945582bab10b096f92278b4537aaff0"
+      "sha256": "14875d97e3c1621b02cb5efdf65a382bb15120f75e907d7e496ce0df3bb9750e"
     }
   },
   "exclusions": {
-    "乙基氯化甲酸": "The preferred compound name is 氯甲酸乙酯",
-    "二甲氧苯二甲酸": "Incomplete substituent name",
-    "公主陵牧场": "Reading and current place name need independent confirmation",
-    "合氨基苯甲酸": "Unverified compound name",
-    "四乙基三氯化铵": "Unverified compound name",
-    "堆积硅珠烷基": "Incomplete phrase",
-    "多孔硅珠烷基": "Incomplete phrase",
-    "梧州长洲": "Source reads zhang zhou; the district name reads chang zhou",
-    "烷基甲酸": "Ambiguous compound name",
-    "甘油二硬脂酸": "The source omits 酯 from the common ester name",
-    "妊娠伴澳抗阳性": "Abbreviated clinical note with unclear terminology",
-    "都拉塔口岸": "Unverified pronunciation of the proper name"
+    "师司令部旧址": "作为地点名称缺少番号或地名，暂缓收录。"
   },
+  "editorial_words_sha256": "22be80c89d56280d7fac90d4027fcf7aa765b6dbebe9b3450f7369fddf673ced",
   "extension": {
-    "prior_manifest_sha256": "8fb63f59789679fa95536dc042f33e8f92d6ed53f19841ed448a97b9b2a35e7c",
+    "prior_manifest_sha256": "17db54809dc279fb897a391535645ac3bba0b71edf12972f132420503ce0f2ad",
     "counts": {
-      "reviewed": 2,
-      "local_sites_and_transport": 80,
-      "clinical_and_lab_terms": 18,
-      "laboratory_materials": 136,
-      "additional_birds_and_plants": 460
+      "editorial_phrases": 152,
+      "reviewed": 1,
+      "transport_and_local_landmarks": 53,
+      "additional_local_species": 240,
+      "imaging_and_clinical_terms": 5,
+      "polymer_and_imaging_materials": 28
     },
-    "net_new_forms": 696,
-    "batch": "beta50"
+    "net_new_forms": 479,
+    "batch": "beta51"
   }
 }

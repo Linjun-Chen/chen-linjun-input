@@ -1,6 +1,7 @@
 # Dictionary checksums are calculated from the LF-encoded source files.
 unified/dictionaries/*.dict.yaml text eol=lf
 unified/dictionaries/*.txt text eol=lf
+unified/dictionaries/editorial_exact_words_b51.tsv text eol=lf
 unified/dictionaries/*.json text eol=lf
 
 # Packaged keyboard and test assets retain their checked-in bytes.
@@ -18,3 +19,4 @@ voice/licenses/*.txt text eol=lf
 unified/tests/keyboard-b48-*.json text eol=lf
 unified/tests/keyboard-b49-*.json text eol=lf
 unified/tests/keyboard-b50-*.json text eol=lf
+unified/tests/keyboard-b51-*.json text eol=lf

@@ -150,8 +150,43 @@ BETA50_TOPICS = {
          "蒿", "芥", "穗草", "地不容", "黑三棱", "铁角蕨", "泽泻", "藜"),
     ),
 }
+BETA51_TOPICS = {
+    "diming": (
+        "transport_and_local_landmarks", 340,
+        ("大桥", "铁路站", "旅游区", "保护区", "航站楼", "水电站", "气象站", "观测站",
+         "校区", "旧址", "故居", "陵园", "文创园", "产业园", "园区", "园林", "城墙",
+         "市集", "步道", "港区", "半山", "公路", "水道", "隧道", "铁路", "绿道", "码头"),
+    ),
+    "wuzhong": (
+        "additional_local_species", 240,
+        ("水母", "海胆", "海星", "鲎", "鳗鲡", "鳟", "鲴", "鸻", "鸢", "鹱", "䴓",
+         "鸦", "凤头鹦鹉", "隼", "长臂猿", "狐", "獾", "鼹", "丝鼠", "凤蝶", "灰蝶", "蟋蟀",
+         "蝼蛄", "蜣螂", "象甲", "尺蠖", "羊肚菌", "牛肝菌", "地衣", "石耳", "石蕊",
+         "拟南芥", "龙葵", "金缕梅", "蜡梅", "女贞", "玉簪", "鸢尾", "铁线莲", "鼠尾草",
+         "槲寄生", "糯米椴", "无患子", "楝", "鹅掌楸", "构树", "榉", "白蜡", "鹅耳枥",
+         "珊瑚菌", "马勃", "离褶伞", "鹅膏", "平菇", "小檗", "苎麻", "委陵菜", "景天",
+         "芒草", "金丝桃", "合欢", "乌头", "紫珠", "接骨木", "五味子", "瓜蒌", "防风",
+         "远志", "白芷", "沙参", "瞿麦", "商陆", "蓼", "菊", "苋", "鹅观草", "羊茅"),
+    ),
+    "yixue": (
+        "imaging_and_clinical_terms", 180,
+        ("显像", "摄影", "视力", "声束", "甲状腺", "内窥镜", "电子镜", "内镜", "胶片", "镇静",
+         "传导", "穿刺", "活检", "固定术", "综合征", "增厚", "测量", "插管", "心房", "血管",
+         "脑电图", "心电图", "肌电图", "胰蛋白酶", "缓冲液", "淋巴管", "唾液腺", "髓鞘",
+         "核磁共振", "对比剂", "血氧饱和度", "时间窗", "造影剂", "显微图", "聚焦", "图谱"),
+    ),
+    "huaxue": (
+        "polymer_and_imaging_materials", 230,
+        ("胶黏剂", "黏合剂", "增稠剂", "防腐剂", "稳定剂", "固化剂", "增韧剂", "上光剂", "涂饰剂",
+         "树脂", "合成胶", "橡胶", "预聚体", "聚醚", "感光剂", "光敏剂", "耐火剂", "氧化铝",
+         "改性剂", "阻燃剂", "杀菌剂", "起泡剂", "消泡剂", "抗氧剂", "润滑剂", "偶联剂",
+         "发色剂", "分散剂", "促进剂", "脱模剂", "着色剂", "反应剂", "表面活性剂", "电解质"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
+    "beta51": BETA51_TOPICS,
 }
 # Revisit this previously screened homophone before selecting from the broader place-name list.
 BATCH_PRIORITY = {"beta47": {"钟山公园"}}
@@ -221,6 +256,24 @@ def existing_catalog(archive):
     return tables, manifest, sha256(notice).hexdigest()
 
 
+def editorial_rows(path, stock, readings):
+    validate = reading_validator(readings)
+    entries = {}
+    seen = set()
+    for number, line in enumerate(path.read_text(encoding="utf-8").splitlines(), 1):
+        if not line or line.startswith("#"):
+            continue
+        word, code = line.split("\t")
+        key = word_key(word)
+        if (not 3 <= len(word) <= 8 or not all(char in readings for char in word)
+                or validate(word, code) != code or key in seen):
+            raise ValueError(f"Invalid editorial entry in {path}:{number}: {word}")
+        seen.add(key)
+        if key not in stock:
+            entries[word, code] = 1
+    return entries
+
+
 def generate(args):
     initial = {"full": {}, "flypy": {}}
     prior_manifest = {}
@@ -250,12 +303,17 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch in ("beta48", "beta49", "beta50") else 4
-        rules[label] = (category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings))
+        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51") else 4
+        rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)
     for label, path in paths.items():
         verify(path, specs[label][1])
 
     by_category, unique = words(paths, rules, stock, readings)
+    if args.editorial:
+        manual = editorial_rows(args.editorial, stock, readings)
+        for word, reading in manual:
+            unique[word].add(reading)
+        by_category = {"editorial_phrases": (len(manual), manual), **by_category}
     counts = Counter()
     picked = {}
     occupied = {scheme: set(rows.values()) for scheme, rows in initial.items()}
@@ -320,6 +378,8 @@ def generate(args):
         "tables": tables,
         "exclusions": exclusions,
     }
+    if args.editorial:
+        manifest["editorial_words_sha256"] = digest(args.editorial)
     if prior_manifest_sha256:
         manifest["extension"] = {
             "prior_manifest_sha256": prior_manifest_sha256, "counts": counts, "net_new_forms": len(picked),
@@ -336,6 +396,7 @@ def main():
     parser.add_argument("--wanxiang-base", type=Path, required=True)
     parser.add_argument("--topics", type=Path, required=True)
     parser.add_argument("--reviewed", type=Path, required=True)
+    parser.add_argument("--editorial", type=Path, help="Reviewed word and Pinyin pairs checked against Rime Ice readings")
     parser.add_argument("--output", type=Path, required=True)
     parser.add_argument("--exclusions", type=Path)
     parser.add_argument("--inventory", type=Path)

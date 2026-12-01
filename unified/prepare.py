@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10050"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.50"'),
+        ("versionCode = 20261101", "versionCode = 10051"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.51"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1825,6 +1825,18 @@ def install_flypy(ice, profile):
 def sentence_variants_patch(scheme):
     dictionary = ("    packs:\n      - suishen_collocations\n" if scheme == "full" else
                   "    prism: double_pinyin_flypy\n")
+    full_pinyin = '''  suishen_exact_pinyin_sentence:
+    dictionary: rime_ice
+    packs:
+      - suishen_collocations
+    enable_user_dict: false
+    enable_word_completion: true
+    spelling_hints: 64
+    always_show_comments: true
+    max_sentences: 12
+    max_homophones: 20
+    sentence_cutoff_threshold: 1.0
+''' if scheme == "full" else ""
     return '''  suishen_sentence_variants:
     dictionary: rime_ice
     enable_user_dict: false
@@ -1838,7 +1850,7 @@ def sentence_variants_patch(scheme):
     max_sentences: 12
     max_homophones: 20
     sentence_cutoff_threshold: 1.0
-''' + dictionary
+''' + dictionary + full_pinyin
 
 
 def install_translation(cache, assets, libs):
@@ -1952,7 +1964,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     install_reviewed_initials(keyboard / "suishen_reviewed_initials.tsv", profile)
     for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
                      "suishen_inline_mixed.lua", "suishen_numeric_mixed.lua",
-                     "suishen_sentence_alternatives.lua", "suishen_initials_sentences.lua",
+                     "suishen_sentence_alternatives.lua", "suishen_exact_pinyin_sentence.lua",
+                     "suishen_initials_sentences.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
         shutil.copy2(keyboard / filename, profile / "lua" / filename)
@@ -1988,6 +2001,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_privacy
     - uniquifier
+    - lua_filter@*suishen_exact_pinyin_sentence
   suishen_mixed:
     dictionary: ""
     user_dict: suishen_mixed

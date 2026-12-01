@@ -76,3 +76,7 @@ Beta.49 uses `--batch beta49` to extend the complete-code tables with place name
 beta.50 使用 `--batch beta50` 补充地点和公共设施、动植物名、实验室及临床词。完整编码表用上一版 APK 核对词面、读音和编码。筛选记录保留字音、词形和候选检查中的待核对项目。「新安」一词的读音来自同一份已校验的万象基础表。 [筛选记录](exact-exclusions-b50.json) · [生成与试打](../BETA-50.md)
 
 Beta.50 uses `--batch beta50` for additional places, public facilities, species, laboratory terms and clinical terms. It checks forms, readings and complete codes against the previous APK. The reading for 新安 in the sentence dictionary comes from the same pinned Wanxiang base table. [Excluded forms](exact-exclusions-b50.json) · [Rebuild and typing checks](../BETA-50.md#english)
+
+beta.51 使用 `--batch beta51` 补充地名、物种、医学影像和材料术语。「候选字号」「音量步进」「门店自提码」等短语和声调已省略的拼音由项目编写，记在 [短语清单](editorial_exact_words_b51.tsv)。生成时核对雾凇 8105 字音、用旧包排重并保留已占用的完整编码。 [生成与试打](../BETA-51.md)
+
+Beta.51 uses `--batch beta51` for place names, species, medical imaging terms and materials. The project-authored phrases and untoned pronunciations are in the [phrase list](editorial_exact_words_b51.tsv). The generator checks the readings against Rime Ice 8105, checks the previous APK for duplicates and reserves its exact codes. [Rebuild and typing checks](../BETA-51.md#english)

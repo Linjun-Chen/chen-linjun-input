@@ -1,0 +1,173 @@
+# Project-authored term and pronunciation pairs. Spellings are untoned.
+# Digital devices and everyday software
+文件时间戳	wen jian shi jian chuo
+共享文件夹	gong xiang wen jian jia
+删除线样式	shan chu xian yang shi
+读写权限	du xie quan xian
+查找重复项	cha zhao chong fu xiang
+勿扰时段	wu rao shi duan
+夜间勿扰	ye jian wu rao
+截图预览	jie tu yu lan
+悬浮快捷键	xuan fu kuai jie jian
+触控采样率	chu kong cai yang lv
+边缘防误触	bian yuan fang wu chu
+息屏后	xi ping hou
+抬手亮屏	tai shou liang ping
+护眼色温	hu yan se wen
+色温曲线	se wen qu xian
+横屏适配	heng ping shi pei
+横屏锁定	heng ping suo ding
+窗口贴边	chuang kou tie bian
+窗口吸附	chuang kou xi fu
+触摸回馈	chu mo hui kui
+调整键盘高度	tiao zheng jian pan gao du
+键盘避让	jian pan bi rang
+长按加速	chang an jia su
+扬声器网罩	yang sheng qi wang zhao
+音量步进	yin liang bu jin
+耳机盒充电	er ji he chong dian
+充电触点	chong dian chu dian
+后台耗电	hou tai hao dian
+电池健康度	dian chi jian kang du
+电量保护	dian liang bao hu
+灰阶渐变	hui jie jian bian
+笔尖压感	bi jian ya gan
+自定义行距	zi ding yi hang ju
+自定义字号	zi ding yi zi hao
+自动补标点	zi dong bu biao dian
+断点续传进度	duan dian xu chuan jin du
+设备验证页	she bei yan zheng ye
+错误提示行	cuo wu ti shi hang
+解锁手势	jie suo shou shi
+离线文件夹	li xian wen jian jia
+家庭共享组	jia ting gong xiang zu
+自动备份频率	zi dong bei fen pin lv
+分列显示	fen lie xian shi
+自适应列宽	zi shi ying lie kuan
+合并重复项	he bing chong fu xiang
+先复制再编辑	xian fu zhi zai bian ji
+先保存再退出	xian bao cun zai tui chu
+无线投屏协议	wu xian tou ping xie yi
+接力复制	jie li fu zhi
+语音草稿	yu yin cao gao
+语音叠加	yu yin die jia
+离线听写	li xian ting xie
+离线告警	li xian gao jing
+默认词库	mo ren ci ku
+词库快照	ci ku kuai zhao
+词频快照	ci pin kuai zhao
+术语建议	shu yu jian yi
+完整拼写	wan zheng pin xie
+前鼻音韵尾	qian bi yin yun wei
+后鼻音韵尾	hou bi yin yun wei
+音节分隔符	yin jie fen ge fu
+候选条目	hou xuan tiao mu
+候选栏高度	hou xuan lan gao du
+候选字号	hou xuan zi hao
+自定义短语	zi ding yi duan yu
+删除候选	shan chu hou xuan
+整句权重	zheng ju quan zhong
+中文标点模式	zhong wen biao dian mo shi
+词库导入	ci ku dao ru
+# Engineering, audio, and media
+渲染视图	xuan ran shi tu
+自适应码率	zi shi ying ma lv
+混合精度训练	hun he jing du xun lian
+感知量化	gan zhi liang hua
+均匀量化	jun yun liang hua
+量化误差	liang hua wu cha
+逐帧渲染	zhu zhen xuan ran
+像素密度校正	xiang su mi du jiao zheng
+预缓存	yu huan cun
+片上缓存	pian shang huan cun
+读写时序	du xie shi xu
+页缓存	ye huan cun
+分段采样	fen duan cai yang
+采样偏倚	cai yang pian yi
+坐标增量	zuo biao zeng liang
+分辨带宽	fen bian dai kuan
+雷达导航	lei da dao hang
+闭环带宽	bi huan dai kuan
+播客剪辑	bo ke jian ji
+音频时间轴	yin pin shi jian zhou
+音轨锁定	yin gui suo ding
+降噪强度	jiang zao qiang du
+语音活动检测	yu yin huo dong jian ce
+多语种混合输入	duo yu zhong hun he shu ru
+自动转写草稿	zi dong zhuan xie cao gao
+录音笔底噪	lu yin bi di zao
+麦克风啸叫	mai ke feng xiao jiao
+中置声道	zhong zhi sheng dao
+人声轨	ren sheng gui
+心理声学	xin li sheng xue
+竖拍手柄	shu pai shou bing
+棱镜取景器	leng jing qu jing qi
+腰平取景器	yao ping qu jing qi
+实时取景模式	shi shi qu jing mo shi
+白平衡校正	bai ping heng jiao zheng
+色温片	se wen pian
+亚像素位移	ya xiang su wei yi
+自适应背光	zi shi ying bei guang
+环境光补偿	huan jing guang bu chang
+显示帧率	xian shi zhen lv
+默认音轨	mo ren yin gui
+人声压缩	ren sheng ya suo
+校对时间码	jiao dui shi jian ma
+分轨采样	fen gui cai yang
+降噪门限	jiang zao men xian
+自适应曝光	zi shi ying bao guang
+对焦辅助灯	dui jiao fu zhu deng
+运动补偿	yun dong bu chang
+# Travel, bills, and routine work
+申诉回执	shen su hui zhi
+办结回执	ban jie hui zhi
+立案回执	li an hui zhi
+邮政回执	you zheng hui zhi
+回执号	hui zhi hao
+汇款回执	hui kuan hui zhi
+差旅报销单	chai lv bao xiao dan
+付款凭证编号	fu kuan ping zheng bian hao
+电子回单	dian zi hui dan
+门店自提码	men dian zi ti ma
+退票手续费	tui piao shou xu fei
+行李寄存柜	xing li ji cun gui
+无障碍通行	wu zhang ai tong xing
+过夜停车费	guo ye ting che fei
+推荐航线	tui jian hang xian
+接驳船	jie bo chuan
+接驳口	jie bo kou
+终点接驳	zhong dian jie bo
+候车信息屏	hou che xin xi ping
+站内换乘通道	zhan nei huan cheng tong dao
+换乘提醒	huan cheng ti xing
+首末车时刻	shou mo che shi ke
+夜间接驳	ye jian jie bo
+货柜交接	huo gui jiao jie
+铁路调度席	tie lu diao du xi
+区域限行	qu yu xian xing
+无纸化查验	wu zhi hua cha yan
+备用登机口	bei yong deng ji kou
+临时作业区	lin shi zuo ye qu
+来访登记簿	lai fang deng ji bu
+临时办公点	lin shi ban gong dian
+交接清单	jiao jie qing dan
+退还押金	tui huan ya jin
+退款进度查询	tui kuan jin du cha xun
+收货时间段	shou huo shi jian duan
+临时取货点	lin shi qu huo dian
+会议签到簿	hui yi qian dao bu
+补充收件地址	bu chong shou jian di zhi
+空调滤网	kong tiao lv wang
+滤芯复位	lv xin fu wei
+温控探头	wen kong tan tou
+防滑脚垫	fang hua jiao dian
+换气间隙	huan qi jian xi
+水平泡	shui ping pao
+排班互换	pai ban hu huan
+费用预估	fei yong yu gu
+多笔入账	duo bi ru zhang
+隔日结算	ge ri jie suan
+按月对账	an yue dui zhang
+余量盘点	yu liang pan dian
+待补附件	dai bu fu jian
+返工清单	fan gong qing dan
