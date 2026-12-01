@@ -83,15 +83,20 @@ function M.func(input, env)
         exact = unseen_candidate(translation, length, seen)
     end
 
-    if exact and kind == "word" and protected == 7 and originals[7]:get_genuine().type == "completion" then
-        -- An exact spelling can use one place ahead of the trailing prediction.
-        protected = 6
-    elseif exact and kind == "word" and length >= 6 and protected == 3 and originals[1]:get_genuine().type == "sentence"
-        and originals[2]:get_genuine().type == "sentence" then
-        local third = originals[3]
-        if third:get_genuine().type == "sentence" or third._end < length then
-            -- Keep both leading sentence choices and place the exact word before the weaker third choice.
-            protected = 2
+    if exact and kind == "word" then
+        if protected == 7 then
+            local tail = originals[7]:get_genuine().type
+            -- A reviewed two-character spelling can also move the last static phrase down by one.
+            if tail == "completion" or (utf8.len(exact.text) == 2 and tail == "phrase") then
+                protected = 6
+            end
+        elseif length >= 6 and protected == 3 and originals[1]:get_genuine().type == "sentence"
+            and originals[2]:get_genuine().type == "sentence" then
+            local third = originals[3]
+            if third:get_genuine().type == "sentence" or third._end < length then
+                -- Preserve both leading sentence choices.
+                protected = 2
+            end
         end
     end
 

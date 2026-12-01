@@ -1818,7 +1818,7 @@ def exact_prefix_completions(words):
     aliases = {}
     for index, (code, word) in enumerate(entries):
         prefix = code[:-1]
-        if len(prefix) < 6:
+        if len(word) < 3 or len(prefix) < 6:
             continue
         if index and entries[index - 1][0].startswith(prefix):
             continue
