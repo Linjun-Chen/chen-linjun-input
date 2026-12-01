@@ -162,7 +162,7 @@ def receive(exchange, local, desktop_id):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("operation", choices=("init", "receive", "publish"))
+    parser.add_argument("operation", choices=("init", "receive", "publish", "sync"))
     parser.add_argument("--exchange", type=Path, required=True, help="Drive 的安卓手机词频目录")
     parser.add_argument("--local-sync", type=Path, required=True, help="桌面 Rime 的 sync_dir")
     parser.add_argument("--desktop-id", required=True)
@@ -174,6 +174,11 @@ def main():
             raise ValueError("桌面 Rime 的同步目录不存在")
         if args.exchange.resolve() == args.local_sync.resolve():
             raise ValueError("词频交换目录和 Rime 本机同步目录需要分别指定")
+        if args.operation == "sync":
+            received = receive(args.exchange, args.local_sync, args.desktop_id)
+            sent = publish(args.exchange, args.local_sync, args.desktop_id)
+            print(f"已核对，收到手机快照 {received} 份，写入电脑快照 {sent} 份")
+            return
         operation = {"init": initialize, "receive": receive, "publish": publish}[args.operation]
         count = operation(args.exchange, args.local_sync, args.desktop_id)
         print(f"已核对，写入更新 {count} 份")

@@ -7,6 +7,7 @@ from locale import getlocale
 from pathlib import Path
 from queue import Empty, SimpleQueue
 from threading import Event, Thread
+import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 
@@ -35,7 +36,7 @@ def capture(stop):
 
 
 class DictationWindow:
-    def __init__(self, root, model_dir, model, language, chinese, initial_file=None):
+    def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False):
         self.root = root
         self.chinese = chinese
         self.engine = None
@@ -44,6 +45,7 @@ class DictationWindow:
         self.stop = None
         self.results = SimpleQueue()
         self.status = tk.StringVar(root)
+        self.shortcut = None
 
         title = self.t("随身输入 · 听写", "Suishen Input · Dictation")
         root.title(title)
@@ -80,6 +82,17 @@ class DictationWindow:
         self.restore_button.pack(side="left", padx=(8, 0))
         self.copy_button = ttk.Button(actions, text=self.t("复制", "Copy"), command=self.copy)
         self.copy_button.pack(side="right")
+        if insert_shortcut:
+            from windows_insert import InsertShortcut
+
+            try:
+                self.shortcut = InsertShortcut()
+                tip = self.t("核对稿件后，回到编辑光标按 Ctrl+Alt+D 插入。",
+                             "Review the draft, then press Ctrl+Alt+D at the editor caret.")
+            except OSError:
+                tip = self.t("Ctrl+Alt+D 当前不可用。请用「复制」。",
+                             "Ctrl+Alt+D is unavailable. Use Copy.")
+            ttk.Label(panel, text=tip, wraplength=570).pack(anchor="w", pady=(10, 0))
         ttk.Label(panel, textvariable=self.status, wraplength=420).pack(anchor="w", pady=(10, 0))
 
         def loaded(engine):
@@ -123,6 +136,8 @@ class DictationWindow:
         Thread(target=worker, daemon=True).start()
 
     def poll(self):
+        if self.shortcut is not None:
+            self.poll_insert()
         try:
             success, value = self.results.get_nowait()
         except Empty:
@@ -137,6 +152,25 @@ class DictationWindow:
                 self.status.set(self.t("处理失败 · ", "Could not finish · ") + value)
             self.update_controls()
         self.root.after(30, self.poll)
+
+    def poll_insert(self):
+        from windows_insert import insert_draft
+
+        try:
+            target = self.shortcut.events.get_nowait()
+        except Empty:
+            return
+        if self.done is not None:
+            self.status.set(self.t("请等原稿就绪，再按插入快捷键。", "Wait for the draft before inserting."))
+            return
+        value = self.text()
+        if not value.strip():
+            return
+        if insert_draft(target, value):
+            self.status.set(self.t("已发送到编辑光标", "Sent to the editor caret"))
+        else:
+            self.status.set(self.t("此光标无法直接插入。请用「复制」。",
+                                   "Direct insertion is unavailable here. Use Copy."))
 
     def text(self):
         return self.editor.get("1.0", "end-1c")
@@ -201,6 +235,8 @@ class DictationWindow:
     def close(self):
         if self.stop is not None:
             self.stop.set()
+        if self.shortcut is not None:
+            self.shortcut.close()
         self.root.destroy()
 
 
@@ -213,9 +249,14 @@ def main():
     parser.add_argument("--ui-language", choices=("zh", "en"),
                         default="zh" if default_locale.startswith(("zh", "chinese")) else "en")
     parser.add_argument("--wav", type=Path, help="Open a 16 kHz mono PCM WAV at startup")
+    parser.add_argument("--insert-shortcut", action="store_true",
+                        help="Enable Ctrl+Alt+D in supported native Windows edit controls")
     args = parser.parse_args()
+    if args.insert_shortcut and sys.platform != "win32":
+        parser.error("--insert-shortcut requires Windows")
     root = tk.Tk()
-    DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh", args.wav)
+    DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh",
+                    args.wav, args.insert_shortcut)
     root.mainloop()
 
 

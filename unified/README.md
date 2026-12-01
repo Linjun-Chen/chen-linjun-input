@@ -108,9 +108,9 @@ python desktop/usb_transfer.py receive "PATH_TO_NEW_INBOX"
 
 ## 有 Google 账号时试用 Drive 自动同步
 
-1. 在电脑用 `desktop/exchange.py init` 为该手机建立专用交换目录，参数与 `publish` 相同。再用 `publish` 写入电脑快照。
+1. 在电脑用 `desktop/exchange.py init` 为该手机建立专用交换目录，参数与 `publish` 相同。它会写好两份电脑快照和两份手机占位文件。
 2. 手机登录 Drive。在「词频 → Google Drive → 连接四份 Drive 快照」一次选中同一目录的两份电脑输入和两份手机输出。
-3. 连接后会先交换一次，联网时约每小时安排同步。可以点「立即同步」查看状态。
+3. 连接后会先交换一次，联网时约每小时安排同步。可以点「立即同步」查看状态。电脑可用 `desktop/exchange.py sync` 一次接收手机快照和发布电脑快照，参数与 `init` 相同。 [Windows 命令例子](../desktop/DICTATION.md#手机和电脑交换词频)
 
 系统需要保留四个文件的访问授权，并能写入手机导出文件。息屏、省电策略和 Drive 客户端的上传会影响到达时间，是否已传到云端以另一台设备能读到快照为准。 [Android 文件访问框架](https://developer.android.com/training/data-storage/shared/documents-files) · [WorkManager 周期任务](https://developer.android.com/reference/androidx/work/PeriodicWorkRequest)
 
