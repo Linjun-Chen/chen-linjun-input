@@ -42,7 +42,8 @@ final class SpokenFormula {
     private static final List<String> DENOMINATORS = List.of("half", "third", "fourth", "fifth", "sixth",
         "seventh", "eighth", "ninth", "tenth");
     private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|" + ENGLISH_NUMBER
-        + ")[ \\t]+(half|halves|(?:quarter|" + String.join("|", DENOMINATORS.subList(1, DENOMINATORS.size())) + ")s?)(?![A-Za-z0-9_])",
+        + ")(?:[ \\t]+|[-‐‑])(half|halves|(?:quarter|"
+        + String.join("|", DENOMINATORS.subList(1, DENOMINATORS.size())) + ")s?)(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern OPERATOR = Pattern.compile(
         "(加上?|plus(?![A-Za-z])|[+＋])"

@@ -245,3 +245,8 @@ math-guard	two half	two half
 math-guard	two halfs	two halfs
 math-guard	left parenthesis two plus	left parenthesis two plus
 math-guard	what is two thirds?	what is two thirds?
+math	Two-thirds.	2/3
+math	one-half	1/2
+math	One divided by three-fifths.	1÷(3/5)
+math	three‑quarters equals six eighths	3/4=6/8
+math-guard	two-thirds of the budget	two-thirds of the budget
