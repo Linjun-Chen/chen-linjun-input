@@ -11,6 +11,7 @@
 | 英文纠错中的有效拼写核验 | Alan Beale 和 ENABLE 贡献者发布到公有领域的 `WORD.LST`，来自 [固定版本 ENABLE2K 源包](https://github.com/en-wl/wordlist/blob/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip)。压缩包内的 `README` 记录来源与声明 |
 | 语音运行时 | [sherpa-onnx 2.0.3](https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.3) · [同版静态链接 AAR](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3) |
 | SenseVoice Small INT8 模型 | [模型作者与上游模型](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [固定版本的 ONNX 转换](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tree/2365baeacb507f821a0c8120fcee3d484dba7a07) · [模型条款](../voice/licenses/FunASR-Model.txt) |
+| Silero 语音活动检测模型 | [Silero Team](https://github.com/snakers4/silero-vad) · [MIT](../voice/licenses/Silero-MIT.txt) |
 | X-ASR INT8 模型 | [模型与 Apache 2.0 许可说明](MIXED-SPEECH-NOTICE.md) |
 | 小鹤双拼编码 | [Rime 双拼方案](https://github.com/rime/rime-double-pinyin) |
 | 万象简体 LTS 组句模型 | [原始模型、固定校验值与 CC BY 4.0](ENHANCEMENT-NOTICE.md) |

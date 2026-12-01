@@ -1,11 +1,13 @@
 // SPDX-License-Identifier: MIT
 package local.rime.voice;
 
+import android.content.res.AssetManager;
 import android.media.AudioFormat;
 import android.media.AudioRecord;
 import android.media.MediaRecorder;
 import android.os.SystemClock;
 import java.io.IOException;
+import java.util.function.BooleanSupplier;
 
 /** Records an utterance into memory and ends it after a pause or an explicit stop. */
 final class VoiceCapture {
@@ -19,11 +21,8 @@ final class VoiceCapture {
 
     interface Level { void sample(float amount); }
 
-    float[] record(Runnable started, Level level) throws IOException {
-        return record(started, level, 24, DEFAULT_PAUSE_MILLIS);
-    }
-
-    float[] record(Runnable started, Level level, int maxSeconds, int pauseMillis) throws IOException {
+    float[] record(AssetManager assets, Runnable started, Level level, int maxSeconds, int pauseMillis)
+            throws IOException {
         int minimum = AudioRecord.getMinBufferSize(RATE, AudioFormat.CHANNEL_IN_MONO, AudioFormat.ENCODING_PCM_16BIT);
         if (minimum <= 0) throw new IOException("麦克风无法以 16 kHz 录音");
         var audio = new SpeechCaptureBuffer(RATE, maxSeconds, pauseMillis);
@@ -51,12 +50,18 @@ final class VoiceCapture {
                 }
                 if (audio.reachedPause()) break;
             }
-            return audio.finish(cancel, stop);
         } finally {
             endedAt = stoppedAt > 0 ? stoppedAt : SystemClock.elapsedRealtime();
             if (microphone.getRecordingState() == AudioRecord.RECORDSTATE_RECORDING) microphone.stop();
             microphone.release();
         }
+        return prepareForDecoding(audio, stop, assets, () -> cancel);
+    }
+
+    static float[] prepareForDecoding(SpeechCaptureBuffer audio, boolean userStopped, AssetManager assets,
+                                      BooleanSupplier cancelled) {
+        return audio.finish(cancelled.getAsBoolean(), userStopped,
+            (pcm, length, peakRms) -> QuietSpeechDetector.hasSpeech(assets, pcm, length, peakRms, cancelled));
     }
 
     void requestStop() {

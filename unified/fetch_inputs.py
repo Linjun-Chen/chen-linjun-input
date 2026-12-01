@@ -32,6 +32,8 @@ INPUTS = {
     "aar": ("sherpa-static-2.0.3.aar", f"{SHERPA}/sherpa-onnx-static-link-onnxruntime-2.0.3.aar"),
     "model.int8.onnx": ("sensevoice/model.int8.onnx", f"{SENSEVOICE}/model.int8.onnx"),
     "tokens.txt": ("sensevoice/tokens.txt", f"{SENSEVOICE}/tokens.txt"),
+    "silero_vad.onnx": ("vad/silero_vad.onnx", "https://github.com/k2-fsa/sherpa-onnx/"
+                                            "releases/download/asr-models/silero_vad.onnx"),
     "foxlet": ("foxlet/foxlet-v0.5.0.aar", f"{FOXLET}/foxlet-v0.5.0.aar"),
     "foxlet-license": ("foxlet/LICENSE", "https://raw.githubusercontent.com/yinvoke/foxlet-translate/v0.5.0/LICENSE"),
     "mozilla-license": ("foxlet/MPL-2.0.txt", "https://raw.githubusercontent.com/mozilla/firefox-translations-models/main/LICENSE"),
@@ -101,6 +103,7 @@ def main():
                     "--trime-apk", str(cache / INPUTS["apk"][0]),
                     "--rime-ice", str(cache / INPUTS["rime-ice"][0]),
                     "--voice-aar", str(cache / INPUTS["aar"][0]),
+                    "--vad-model", str(cache / INPUTS["silero_vad.onnx"][0]),
                     "--model-dir", str(cache / "sensevoice"),
                     "--foxlet-dir", str(cache / "foxlet"),
                     "--build-dir", str(args.build_dir.resolve()), *enhancements], check=True)

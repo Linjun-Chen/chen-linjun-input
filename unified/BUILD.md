@@ -6,7 +6,7 @@
 
 需要 Python 3.11 或更新版本、JDK 21、Android SDK Platform 37.0、Build Tools 36.1.0 和 Platform-Tools。设置 `ANDROID_HOME` 指向 SDK，`JAVA_HOME` 指向 JDK。构建使用 Trime v3.3.13 的 ARM64 原生库。 [Android 17 SDK 设置](https://developer.android.com/about/versions/17/setup-sdk)
 
-在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。加 `--enhancement-dir build/packs` 会同时生成可供安卓导入的语音和翻译 ZIP。再加 `--mixed-speech` 可下载并打包 X-ASR。APK 内留存增强包成员的文件名、字节数和 SHA-256，模型文件放在对应 ZIP 中。
+在源码根目录运行 `python unified/fetch_inputs.py`。Windows 也可用 `py -3 unified/fetch_inputs.py`。脚本从上游取得固定版本的 Trime、雾凇、sherpa-onnx、Silero 语音检测模型、SenseVoice、Foxlet 和 Mozilla 中英翻译模型。校验 SHA-256 后生成 `build/trime-3.3.13`。加 `--enhancement-dir build/packs` 会同时生成可供安卓导入的语音和翻译 ZIP。再加 `--mixed-speech` 可下载并打包 X-ASR。APK 内留存增强包成员的文件名、字节数和 SHA-256，识别与翻译模型文件放在对应 ZIP 中。用于轻声补录检查的 Silero 语音检测模型随 APK 安装。
 
 万象包可直接使用同一发布页提供的 `suishen-grammar-v1.zip`。需要重新打包时，取其中 `grammar/wanxiang-lts-zh-hans.gram`，把 `--grammar-model PATH_TO_GRAM` 和 `--enhancement-dir build/packs` 一起传入。脚本核对固定的 407,160,876 字节和 SHA-256。上游 LTS 可能会发布不同的权重文件。 [万象包来源与许可](ENHANCEMENT-NOTICE.md)
 

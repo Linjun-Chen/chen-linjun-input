@@ -27,6 +27,7 @@ UPSTREAM = {
     "rime-ice": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
     "aar": "7744a3a8f08f017d59c2d8ed8d9b700345561f5abe9f4e06dc6eaef3a0b977b4",
     "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
+    "silero_vad.onnx": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
     "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
     "foxlet": "5dbb384907d69c2aba129fd15dba30dda94ede0fa556dc6a167d041ee479ec0e",
     "foxlet-license": "4e644ae6e353b88300ae0a39fa30fcca755d6352147a1160f3ccb3c8aca1fceb",
@@ -131,8 +132,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10071"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.71"'),
+        ("versionCode = 20261101", "versionCode = 10072"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.72"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -646,7 +647,7 @@ def apply_overlay(source, output):
     shutil.copytree(HERE / "res-selftest/voice-audio-v1", app / "assets/voice-audio-v1", dirs_exist_ok=True)
     voice = BRIDGE / "voice"
     for filename in ("VoicePanel.java", "VoiceCapture.java", "VoiceEngine.java", "VoiceRuntime.java", "VoicePhraseHints.java", "SpeechSegments.java",
-                     "SpeechCaptureBuffer.java"):
+                     "SpeechCaptureBuffer.java", "QuietSpeechDetector.java"):
         java = (voice / filename).read_text(encoding="utf-8")
         java = java.replace("package local.rime.voice;", "package com.osfans.trime.unified;")
         if filename == "VoicePanel.java":
@@ -2297,6 +2298,8 @@ def package_assets(args, output):
     speech = assets / "speech"
     for name in ("model.int8.onnx", "tokens.txt", "engine.txt"):
         (speech / name).unlink(missing_ok=True)
+    speech.mkdir(exist_ok=True)
+    shutil.copy2(args.vad_model, speech / "silero_vad.onnx")
     shutil.copy2(BRIDGE / "voice/NOTICE.md", assets / "SPEECH-NOTICE.md")
     shutil.copytree(BRIDGE / "voice/licenses", assets / "licenses/speech", dirs_exist_ok=True)
     shutil.copy2(output / "LICENSE", assets / "licenses/Trime-GPL-3.0.txt")
@@ -2311,6 +2314,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     for name in ("trime-source", "trime-apk", "voice-aar", "model-dir", "foxlet-dir", "build-dir"):
         parser.add_argument(f"--{name}", required=True, type=Path)
+    parser.add_argument("--vad-model", required=True, type=Path, help="pinned Silero speech detector model")
     parser.add_argument("--rime-ice", required=True, type=Path, help="pinned upstream Rime Ice archive")
     parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
     parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
@@ -2330,6 +2334,7 @@ def main():
         "apk": args.trime_apk,
         "aar": args.voice_aar,
         "rime-ice": args.rime_ice,
+        "silero_vad.onnx": args.vad_model,
     }
     profile_name = "profile" if args.profile else "rime-ice"
     if args.profile:

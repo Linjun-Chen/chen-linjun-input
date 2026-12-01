@@ -377,7 +377,7 @@ public final class InlineVoice {
             boolean mixedRecovery, int pauseMillis, long requested, int maxSeconds, boolean keepListening,
             File model, String language) {
         try {
-            float[] samples = take.record(() -> {
+            float[] samples = take.record(service.getAssets(), () -> {
                 Log.i(VoiceRuntime.TAG, "Microphone ready in " + (SystemClock.elapsedRealtime() - requested) + " ms");
                 main.post(() -> {
                     if (capture == take && state == State.STARTING) {

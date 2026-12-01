@@ -13,7 +13,13 @@ final class SpeechCaptureBuffer {
     private int size;
     private int speechSamples;
     private int lastLoud;
+    private double peakRms;
     private double quiet = 0.002;
+
+    @FunctionalInterface
+    interface SpeechCheck {
+        boolean containsSpeech(float[] pcm, int length, double peakRms);
+    }
 
     SpeechCaptureBuffer(int rate, int maxSeconds, int pauseMillis) {
         audio = new float[rate * maxSeconds];
@@ -40,6 +46,7 @@ final class SpeechCaptureBuffer {
         }
         size += length;
         double rms = Math.sqrt(square / length);
+        peakRms = Math.max(peakRms, rms);
         if (rms > Math.max(0.007, quiet * 2.7)) {
             speechSamples += length;
             lastLoud = size;
@@ -54,7 +61,19 @@ final class SpeechCaptureBuffer {
     }
 
     float[] finish(boolean cancelled, boolean userStopped) {
-        if (cancelled || speechSamples < minimumSpeech) return new float[0];
+        return finish(cancelled, userStopped, null);
+    }
+
+    float[] finish(boolean cancelled, boolean userStopped, SpeechCheck quietSpeech) {
+        if (cancelled || size == 0) return new float[0];
+        if (speechSamples < minimumSpeech) {
+            // Keep the existing automatic end-of-speech behavior.
+            boolean manual = userStopped || endPause == 0;
+            if (!manual || quietSpeech == null || !quietSpeech.containsSpeech(audio, size, peakRms)) {
+                return new float[0];
+            }
+            return Arrays.copyOf(audio, size);
+        }
         // In manual mode the end of the recording also sets the end of the utterance.
         int end = userStopped || endPause == 0 ? size : Math.min(size, lastLoud + automaticPadding);
         return Arrays.copyOf(audio, end);

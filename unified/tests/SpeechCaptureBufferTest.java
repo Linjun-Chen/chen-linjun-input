@@ -13,7 +13,9 @@ public final class SpeechCaptureBufferTest {
         automaticPauseUsesItsOriginalBoundary();
         cancelAndSilenceDoNotTranscribe();
         manualLimitPreservesCapturedFrames();
-        System.out.println("Five capture-buffer scenarios passed");
+        recoveryKeepsTheOriginalPcm();
+        recoveryOnlyRunsForQuietManualTakes();
+        System.out.println("Seven capture-buffer scenarios passed");
     }
 
     private static void releasePreservesQuietTail() {
@@ -69,6 +71,39 @@ public final class SpeechCaptureBufferTest {
         feed(take, 40, (short) 110);
         check(take.remaining() == 0, "recording exceeded its configured cap");
         check(take.finish(false, false).length == RATE, "cap discarded the quiet finish");
+    }
+
+    private static void recoveryKeepsTheOriginalPcm() {
+        var take = new SpeechCaptureBuffer(RATE, 24, 1700);
+        feed(take, 20, (short) 83);
+        feed(take, 6, (short) 20);
+        float[] result = take.finish(false, true, (audio, length, peak) -> {
+            check(length == 26 * FRAME, "recovery received incomplete audio");
+            check(Math.abs(peak - 83 / 32768.0) < 1e-7, "recorded peak level differs");
+            return true;
+        });
+        check(result.length == 26 * FRAME, "recovery discarded the take");
+        check(result[0] == 83 / 32768f && result[result.length - 1] == 20 / 32768f,
+            "recovery changed the recorded PCM");
+        check(take.finish(false, true, (audio, length, peak) -> false).length == 0,
+            "non-speech was passed to recognition");
+    }
+
+    private static void recoveryOnlyRunsForQuietManualTakes() {
+        SpeechCaptureBuffer.SpeechCheck unexpected = (audio, length, peak) -> {
+            throw new AssertionError("this recording should bypass recovery");
+        };
+        var manual = new SpeechCaptureBuffer(RATE, 24, 0);
+        check(manual.finish(false, true, unexpected).length == 0, "empty take reached recognition");
+        feed(manual, 20, (short) 83);
+        check(manual.finish(true, true, unexpected).length == 0, "cancelled quiet take was retained");
+        feed(manual, 20, (short) 1024);
+        check(manual.finish(false, true, unexpected).length == 40 * FRAME,
+            "already accepted speech was changed");
+        var automatic = new SpeechCaptureBuffer(RATE, 24, 1700);
+        feed(automatic, 400, (short) 83);
+        check(automatic.reachedPause(), "automatic timeout was changed");
+        check(automatic.finish(false, false, unexpected).length == 0, "automatic detection was changed");
     }
 
     private static void feed(SpeechCaptureBuffer take, int count, short sample) {

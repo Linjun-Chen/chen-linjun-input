@@ -6,6 +6,7 @@ The standalone voice keyboard code is MIT licensed. Its binary includes sherpa-o
 | --- | --- |
 | Sherpa-ONNX and native libraries | [Sherpa-ONNX](https://github.com/k2-fsa/sherpa-onnx), Apache-2.0. [ONNX Runtime](https://github.com/microsoft/onnxruntime), MIT. |
 | X-ASR INT8 for Suishen Input | [X-ASR model](https://huggingface.co/GilgameshWind/X-ASR), Apache-2.0. [ONNX conversion](https://k2-fsa.github.io/sherpa/onnx/x-asr/index.html). |
+| Silero speech activity detection model | [Silero Team](https://github.com/snakers4/silero-vad), [MIT](licenses/Silero-MIT.txt). The APK includes the [Sherpa-ONNX export](https://k2-fsa.github.io/sherpa/onnx/vad/silero-vad.html). |
 | Kotlin Standard Library 2.1.0 | [Kotlin](https://github.com/JetBrains/kotlin), Apache-2.0. |
 | Microphone, stop, and back icons | [Material Icons](https://github.com/google/material-design-icons), Google, Apache-2.0. The vector drawables use the icons' path data. |
 | SenseVoice Small INT8 | [FunAudioLLM and Alibaba Group](https://huggingface.co/FunAudioLLM/SenseVoiceSmall). [ONNX conversion by the sherpa-onnx project](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17). Model weights are governed by the [FunASR Model Open Source License Agreement](https://github.com/modelscope/FunASR/blob/main/MODEL_LICENSE). |
