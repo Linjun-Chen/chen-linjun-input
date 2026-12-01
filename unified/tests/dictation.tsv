@@ -250,3 +250,21 @@ math	one-half	1/2
 math	One divided by three-fifths.	1÷(3/5)
 math	three‑quarters equals six eighths	3/4=6/8
 math-guard	two-thirds of the budget	two-thirds of the budget
+math	得平方	²
+math	地立方	³
+math	二得平方	2²
+math	x地负三次方	x⁻³
+math	左括号二加三右括号得平方	(2+3)²
+math	公式是 x 得平方加三	公式是 x²+3
+math	下标二	₂
+math	下標十二	₁₂
+math	subscript three	₃
+math	x下标零	x₀
+math	x下标十二的平方	x₁₂²
+math	a subscript one plus b subscript two	a₁+b₂
+math	左括号一加二右括号下标三	(1+2)₃
+math	三分之一的平方	(1/3)²
+math-guard	我们得平方一下。	我们得平方一下。
+math-guard	输入下标时先核对。	输入下标时先核对。
+math-guard	x下标一百	x下标一百。
+math-guard	He typed subscript two in Word.	He typed subscript two in Word.

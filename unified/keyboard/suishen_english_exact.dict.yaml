@@ -1,0 +1,47 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+---
+name: suishen_english_exact
+version: "2026-12-02"
+sort: by_weight
+...
+backtick	backtick
+backticks	backticks
+codebase	codebase
+codebases	codebases
+codepoint	codepoint
+codepoints	codepoints
+deduplicate	deduplicate
+deduplicated	deduplicated
+deserialization	deserialization
+deserialize	deserialize
+deserialized	deserialized
+desync	desync
+desynced	desynced
+doctest	doctest
+doctests	doctests
+HyperOS	HyperOS
+its	its	2
+Jupyter	Jupyter
+keycap	keycap
+keycaps	keycaps
+LibriSpeech	LibriSpeech
+microservice	microservice
+microservices	microservices
+prefill	prefill
+pretrained	pretrained
+rerank	rerank
+reranker	reranker
+reranking	reranking
+sandboxed	sandboxed
+SenseVoice	SenseVoice
+sideloaded	sideloaded
+subfolder	subfolder
+subfolders	subfolders
+Tatoeba	Tatoeba
+timecode	timecode
+tokenize	tokenize
+tokenized	tokenized
+tokenizers	tokenizers
+treebank	treebank
+treebanks	treebanks
+were	were	2

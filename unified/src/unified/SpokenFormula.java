@@ -11,6 +11,8 @@ import java.util.regex.Pattern;
 final class SpokenFormula {
     private static final String DIGITS = "零一二三四五六七八九";
     private static final String SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
+    private static final String SUBSCRIPTS = "₀₁₂₃₄₅₆₇₈₉";
+    private static final String POWER_PREFIX = "的得地";
     private static final String NONZERO = "[一二两三四五六七八九]";
     private static final String INTEGER = "(?:[0-9]+|" + NONZERO + "?十" + NONZERO + "?|[" + DIGITS + "〇两])";
     private static final String[] ENGLISH_NUMBERS = {
@@ -26,7 +28,7 @@ final class SpokenFormula {
     private static final Pattern NEGATIVE = Pattern.compile("负|負|negative(?![A-Za-z])|[−-]", Pattern.CASE_INSENSITIVE);
     private static final Pattern RADICAL = Pattern.compile("根号|根號|square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern POWER = Pattern.compile("(?:的[ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
+    private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
         + "[ \\t]*次方)|squared(?![A-Za-z])|cubed(?![A-Za-z])"
         + "|to[ \\t]+the[ \\t]+power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER + "))(?![A-Za-z])"
         + "|⁻?[" + SUPERSCRIPTS + "]+", Pattern.CASE_INSENSITIVE);
@@ -34,6 +36,8 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern SUBSCRIPT = Pattern.compile("(?:下[标標][ \\t]*|subscript[ \\t]+)("
+        + INTEGER + "|" + ENGLISH_NUMBER + ")(?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern OPEN = Pattern.compile("左括[号號]|[（(]|(?:open|left)[ \\t]+parenthesis(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthesis(?![A-Za-z])",
@@ -81,8 +85,13 @@ final class SpokenFormula {
         if (label.isEmpty()) {
             if (SQUARE_SYMBOL.matcher(input).matches()) return "²";
             if (CUBE_SYMBOL.matcher(input).matches()) return "³";
+            Matcher subscript = SUBSCRIPT.matcher(input);
+            if (subscript.matches()) {
+                String rendered = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
+                if (rendered != null) return rendered;
+            }
             Matcher power = POWER.matcher(input);
-            if (input.startsWith("的") && power.matches()) {
+            if (POWER_PREFIX.indexOf(input.charAt(0)) >= 0 && power.matches()) {
                 String exponent = exponent(power);
                 if (exponent != null) return exponent;
             }
@@ -158,6 +167,13 @@ final class SpokenFormula {
                 if (base.equalsIgnoreCase("pi") || base.equals("圆周率")) base = "π";
             }
         }
+        Matcher subscript = take(SUBSCRIPT);
+        if (subscript != null) {
+            String index = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
+            if (index == null) return null;
+            base = (fraction ? "(" + base + ")" : base) + index;
+            fraction = false;
+        }
         Matcher power = take(POWER);
         if (power != null) {
             // A sign or radical combined with a power needs explicit grouping from the speaker.
@@ -166,7 +182,7 @@ final class SpokenFormula {
             if (exponent == null) return null;
             base = (fraction ? "(" + base + ")" : base) + exponent;
         }
-        hasMath |= grouped || fraction || radical || power != null;
+        hasMath |= grouped || fraction || radical || subscript != null || power != null;
         if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
@@ -199,11 +215,15 @@ final class SpokenFormula {
         Matcher sign = NEGATIVE.matcher(value);
         boolean negative = sign.lookingAt();
         String integer = number(negative ? value.substring(sign.end()).trim() : value);
+        String script = scriptDigits(integer, SUPERSCRIPTS);
+        return script == null ? null : negative ? "⁻" + script : script;
+    }
+
+    private static String scriptDigits(String integer, String alphabet) {
         if (!integer.matches("[0-9]{1,2}")) return null;
-        StringBuilder result = new StringBuilder();
-        if (negative) result.append('⁻');
+        StringBuilder result = new StringBuilder(integer.length());
         for (int index = 0; index < integer.length(); index++) {
-            result.append(SUPERSCRIPTS.charAt(integer.charAt(index) - '0'));
+            result.append(alphabet.charAt(integer.charAt(index) - '0'));
         }
         return result.toString();
     }

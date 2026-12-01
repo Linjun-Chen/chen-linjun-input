@@ -1,0 +1,44 @@
+id	family	keys	target
+were-literal	collision	were	were
+its-literal	collision	its	its
+past-ready	collision	they were ready	they were ready
+past-back	collision	we were back	we were back
+past-present	collision	you were there	you were there
+past-offline	collision	they were offline	they were offline
+past-late	collision	we were late	we were late
+past-available	collision	you were available	you were available
+possessive-name	collision	its name	its name
+possessive-shape	collision	its shape	its shape
+possessive-screen	collision	its screen	its screen
+possessive-plan	collision	check its size	check its size
+possessive-speed	collision	its speed	its speed
+possessive-sound	collision	its sound	its sound
+codebase	extension	codebase	codebase
+codepoints	extension	codepoints	codepoints
+deduplicate	extension	deduplicate	deduplicate
+deserialize	extension	deserialize	deserialize
+doctests	extension	doctests	doctests
+keycap	extension	keycap	keycap
+microservice	extension	microservice	microservice
+prefill	extension	prefill	prefill
+reranker	extension	reranker	reranker
+subfolder	extension	subfolder	subfolder
+tokenizers	extension	tokenizers	tokenizers
+treebank	extension	treebank	treebank
+hyperos	extension	hyperos	HyperOS
+jupyter	extension	jupyter	Jupyter
+sensevoice	extension	sensevoice	SenseVoice
+ordinary-can	guard	cant	can't
+ordinary-will	guard	wont	won't
+ordinary-do	guard	dont	don't
+ordinary-she	guard	shes	she's
+ordinary-the	guard	teh	the
+ordinary-receive	guard	recieve	receive
+ordinary-research	guard	reserch	research
+ordinary-here	guard	here	here
+ordinary-where	guard	where	where
+ordinary-itself	guard	itself	itself
+ordinary-form	guard	form	form
+ordinary-well	guard	well	well
+ordinary-shed	guard	shed	shed
+ordinary-we	guard	we	we

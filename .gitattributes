@@ -31,3 +31,5 @@ unified/tests/keyboard-b59-*.json text eol=lf
 unified/tests/keyboard-b59-holdout.tsv text eol=lf
 unified/tests/keyboard-b60-*.json text eol=lf
 unified/tests/keyboard-b60-holdout.tsv text eol=lf
+unified/tests/keyboard-b66-english.tsv text eol=lf
+unified/tests/keyboard-b66-math.tsv text eol=lf
