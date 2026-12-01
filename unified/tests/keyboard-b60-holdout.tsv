@@ -1,0 +1,2401 @@
+word	reading	full	xiaohe	bundled	corroborated	idiom	category	source_table	source_frequency
+透析	tou xi	touxi	tzxi	True	True	False	medical	medical	4598
+乡村医生	xiang cun yi sheng	xiangcunyisheng	xlcyyiug	True	True	False	medical	medical	4566
+免疫系统	mian yi xi tong	mianyixitong	mmyixits	True	True	False	medical	medical	4516
+喷雾	pen wu	penwu	pfwu	True	True	False	medical	medical	4514
+烧死	shao si	shaosi	ucsi	True	True	False	medical	medical	4504
+心率	xin lv	xinlv	xblv	True	True	False	medical	medical	4441
+水肿	shui zhong	shuizhong	uvvs	True	True	False	medical	medical	4440
+淋浴	lin yu	linyu	lbyu	True	True	False	medical	medical	4414
+头皮	tou pi	toupi	tzpi	True	True	False	medical	medical	4405
+失能	shi neng	shineng	uing	True	True	False	medical	medical	4390
+伸展	shen zhan	shenzhan	ufvj	True	True	False	medical	medical	4380
+变性	bian xing	bianxing	bmxk	True	True	False	medical	medical	4374
+抗体	kang ti	kangti	khti	True	True	False	medical	medical	4367
+流感疫苗	liu gan yi miao	liuganyimiao	lqgjyimn	True	True	False	medical	medical	4362
+癫痫	dian xian	dianxian	dmxm	True	True	False	medical	medical	4361
+亚健康	ya jian kang	yajiankang	yajmkh	True	True	False	medical	medical	4358
+胃肠道	wei chang dao	weichangdao	wwihdc	True	True	False	medical	medical	4347
+溃疡	kui yang	kuiyang	kvyh	True	True	False	medical	medical	4323
+塑化剂	su hua ji	suhuaji	suhxji	True	True	False	medical	medical	4318
+血站	xue zhan	xuezhan	xtvj	True	True	False	medical	medical	4312
+乳房	ru fang	rufang	rufh	True	True	False	medical	medical	4297
+性病	xing bing	xingbing	xkbk	True	True	False	medical	medical	4295
+潜意识	qian yi shi	qianyishi	qmyiui	True	True	False	medical	medical	4283
+避孕	bi yun	biyun	biyy	True	True	False	medical	medical	4276
+精子	jing zi	jingzi	jkzi	True	True	False	medical	medical	4275
+面罩	mian zhao	mianzhao	mmvc	True	True	False	medical	medical	4272
+安眠药	an mian yao	anmianyao	anmmyc	True	True	False	medical	medical	4257
+绷带	beng dai	bengdai	bgdd	True	True	False	medical	medical	4242
+同源	tong yuan	tongyuan	tsyr	True	True	False	medical	medical	4236
+神志不清	shen zhi bu qing	shenzhibuqing	ufvibuqk	True	True	False	medical	medical	4224
+优生	you sheng	yousheng	yzug	True	True	False	medical	medical	4223
+海豹	hai bao	haibao	hdbc	True	True	False	medical	medical	4221
+兴奋剂	xing fen ji	xingfenji	xkffji	True	True	False	medical	medical	4215
+体外	ti wai	tiwai	tiwd	True	True	False	medical	medical	4205
+精神科	jing shen ke	jingshenke	jkufke	True	True	False	medical	medical	4193
+眩晕	xuan yun	xuanyun	xryy	True	True	False	medical	medical	4142
+四强	si qiang	siqiang	siql	True	True	False	medical	medical	4108
+氨基酸	an ji suan	anjisuan	anjisr	True	True	False	medical	medical	4104
+复诊	fu zhen	fuzhen	fuvf	True	True	False	medical	medical	4054
+植物人	zhi wu ren	zhiwuren	viwurf	True	True	False	medical	medical	4050
+聋哑	long ya	longya	lsya	True	True	False	medical	medical	4045
+酸痛	suan tong	suantong	srts	True	True	False	medical	medical	4007
+处方药	chu fang yao	chufangyao	iufhyc	True	True	False	medical	medical	4004
+潜伏期	qian fu qi	qianfuqi	qmfuqi	True	True	False	medical	medical	3981
+解毒	jie du	jiedu	jpdu	True	True	False	medical	medical	3977
+毛发	mao fa	maofa	mcfa	True	True	False	medical	medical	3967
+消化系统	xiao hua xi tong	xiaohuaxitong	xnhxxits	True	True	False	medical	medical	3965
+浸润	jin run	jinrun	jbry	True	True	False	medical	medical	3951
+外科手术	wai ke shou shu	waikeshoushu	wdkeuzuu	True	True	False	medical	medical	3938
+肺病	fei bing	feibing	fwbk	True	True	False	medical	medical	3926
+筋骨	jin gu	jingu	jbgu	True	True	False	medical	medical	3912
+肩部	jian bu	jianbu	jmbu	True	True	False	medical	medical	3911
+表皮	biao pi	biaopi	bnpi	True	True	False	medical	medical	3909
+二氧化氮	er yang hua dan	eryanghuadan	eryhhxdj	True	True	False	medical	medical	3903
+鼻涕	bi ti	biti	biti	True	True	False	medical	medical	3869
+血小板	xue xiao ban	xuexiaoban	xtxnbj	True	True	False	medical	medical	3868
+胃病	wei bing	weibing	wwbk	True	True	False	medical	medical	3839
+角膜	jiao mo	jiaomo	jnmo	True	True	False	medical	medical	3810
+骨髓移植	gu sui yi zhi	gusuiyizhi	gusvyivi	True	True	False	medical	medical	3805
+肝病	gan bing	ganbing	gjbk	True	True	False	medical	medical	3780
+裂纹	lie wen	liewen	lpwf	True	True	False	medical	medical	3772
+喘息	chuan xi	chuanxi	irxi	True	True	False	medical	medical	3764
+鼻腔	bi qiang	biqiang	biql	True	True	False	medical	medical	3763
+哺乳期	bu ru qi	buruqi	buruqi	True	True	False	medical	medical	3738
+变态	bian tai	biantai	bmtd	True	True	False	medical	medical	3725
+产前	chan qian	chanqian	ijqm	True	True	False	medical	medical	3719
+胸腔	xiong qiang	xiongqiang	xsql	True	True	False	medical	medical	3714
+登革热	deng ge re	denggere	dggere	True	True	False	medical	medical	3700
+绝症	jue zheng	juezheng	jtvg	True	True	False	medical	medical	3691
+口渴	kou ke	kouke	kzke	True	True	False	medical	medical	3674
+无意识	wu yi shi	wuyishi	wuyiui	True	True	False	medical	medical	3650
+颜面	yan mian	yanmian	yjmm	True	True	False	medical	medical	3649
+消炎	xiao yan	xiaoyan	xnyj	True	True	False	medical	medical	3649
+瘙痒	sao yang	saoyang	scyh	True	True	False	medical	medical	3632
+排泄	pai xie	paixie	pdxp	True	True	False	medical	medical	3630
+胰岛素	yi dao su	yidaosu	yidcsu	True	True	False	medical	medical	3626
+泌尿外科	mi niao wai ke	miniaowaike	minnwdke	True	True	False	medical	medical	3625
+出生率	chu sheng lv	chushenglv	iuuglv	True	True	False	medical	medical	3612
+关节炎	guan jie yan	guanjieyan	grjpyj	True	True	False	medical	medical	3610
+鼻梁	bi liang	biliang	bill	True	True	False	medical	medical	3589
+乳腺	ru xian	ruxian	ruxm	True	True	False	medical	medical	3586
+肝硬化	gan ying hua	ganyinghua	gjykhx	True	True	False	medical	medical	3584
+空腹	kong fu	kongfu	ksfu	True	True	False	medical	medical	3574
+换气	huan qi	huanqi	hrqi	True	True	False	medical	medical	3527
+鼻炎	bi yan	biyan	biyj	True	True	False	medical	medical	3523
+成活	cheng huo	chenghuo	igho	True	True	False	medical	medical	3503
+扭伤	niu shang	niushang	nquh	True	True	False	medical	medical	3493
+排泄物	pai xie wu	paixiewu	pdxpwu	True	True	False	medical	medical	3481
+腹腔	fu qiang	fuqiang	fuql	True	True	False	medical	medical	3467
+脾胃	pi wei	piwei	piww	True	True	False	medical	medical	3461
+综合症	zong he zheng	zonghezheng	zshevg	True	True	False	medical	medical	3458
+颈椎病	jing zhui bing	jingzhuibing	jkvvbk	True	True	False	medical	medical	3451
+肝炎	gan yan	ganyan	gjyj	True	True	False	medical	medical	3419
+学名	xue ming	xueming	xtmk	True	True	False	medical	medical	3406
+昏厥	hun jue	hunjue	hyjt	True	True	False	medical	medical	3405
+携带者	xie dai zhe	xiedaizhe	xpddve	True	True	False	medical	medical	3396
+结核病	jie he bing	jiehebing	jphebk	True	True	False	medical	medical	3395
+移位	yi wei	yiwei	yiww	True	True	False	medical	medical	3385
+温度计	wen du ji	wenduji	wfduji	True	True	False	medical	medical	3381
+梗阻	geng zu	gengzu	ggzu	True	True	False	medical	medical	3355
+痉挛	jing luan	jingluan	jklr	True	True	False	medical	medical	3324
+手足口病	shou zu kou bing	shouzukoubing	uzzukzbk	True	True	False	medical	medical	3318
+海马	hai ma	haima	hdma	True	True	False	medical	medical	3314
+毁容	hui rong	huirong	hvrs	True	True	False	medical	medical	3305
+试剂	shi ji	shiji	uiji	True	True	False	medical	medical	3286
+脑震荡	nao zhen dang	naozhendang	ncvfdh	True	True	False	medical	medical	3274
+流行病	liu xing bing	liuxingbing	lqxkbk	True	True	False	medical	medical	3257
+经络	jing luo	jingluo	jklo	True	True	False	medical	medical	3254
+鼻孔	bi kong	bikong	biks	True	True	False	medical	medical	3243
+骨质疏松	gu zhi shu song	guzhishusong	guviuuss	True	True	False	medical	medical	3242
+生育率	sheng yu lv	shengyulv	ugyulv	True	True	False	medical	medical	3237
+无菌	wu jun	wujun	wujy	True	True	False	medical	medical	3230
+不规则	bu gui ze	buguize	bugvze	True	True	False	medical	medical	3229
+疗养院	liao yang yuan	liaoyangyuan	lnyhyr	True	True	False	medical	medical	3206
+甲醇	jia chun	jiachun	jxiy	True	True	False	medical	medical	3202
+显微镜	xian wei jing	xianweijing	xmwwjk	True	True	False	medical	medical	3198
+甲状腺	jia zhuang xian	jiazhuangxian	jxvlxm	True	True	False	medical	medical	3198
+味蕾	wei lei	weilei	wwlw	True	True	False	medical	medical	3177
+疟疾	nve ji	nveji	ntji	True	True	False	medical	medical	3135
+缺血	que xue	quexue	qtxt	True	True	False	medical	medical	3119
+寄生虫	ji sheng chong	jishengchong	jiugis	True	True	False	medical	medical	3102
+窗口期	chuang kou qi	chuangkouqi	ilkzqi	True	True	False	medical	medical	3093
+呼气	hu qi	huqi	huqi	True	True	False	medical	medical	3091
+药学	yao xue	yaoxue	ycxt	True	True	False	medical	medical	3077
+湿热	shi re	shire	uire	True	True	False	medical	medical	3069
+葡萄糖	pu tao tang	putaotang	putcth	True	True	False	medical	medical	3065
+止痛	zhi tong	zhitong	vits	True	True	False	medical	medical	3058
+阴道	yin dao	yindao	ybdc	True	True	False	medical	medical	3047
+盲道	mang dao	mangdao	mhdc	True	True	False	medical	medical	3020
+味觉	wei jue	weijue	wwjt	True	True	False	medical	medical	3018
+显性	xian xing	xianxing	xmxk	True	True	False	medical	medical	2971
+斑点	ban dian	bandian	bjdm	True	True	False	medical	medical	2959
+血性	xue xing	xuexing	xtxk	True	True	False	medical	medical	2955
+脐带	qi dai	qidai	qidd	True	True	False	medical	medical	2950
+血栓	xue shuan	xueshuan	xtur	True	True	False	medical	medical	2948
+晕厥	yun jue	yunjue	yyjt	True	True	False	medical	medical	2938
+预防接种	yu fang jie zhong	yufangjiezhong	yufhjpvs	True	True	False	medical	medical	2930
+排便	pai bian	paibian	pdbm	True	True	False	medical	medical	2930
+充血	chong xue	chongxue	isxt	True	True	False	medical	medical	2920
+皮疹	pi zhen	pizhen	pivf	True	True	False	medical	medical	2919
+气泡	qi pao	qipao	qipc	True	True	False	medical	medical	2881
+假肢	jia zhi	jiazhi	jxvi	True	True	False	medical	medical	2843
+润滑油	run hua you	runhuayou	ryhxyz	True	True	False	medical	medical	2837
+退烧	tui shao	tuishao	tvuc	True	True	False	medical	medical	2836
+偏瘫	pian tan	piantan	pmtj	True	True	False	medical	medical	2833
+真皮	zhen pi	zhenpi	vfpi	True	True	False	medical	medical	2823
+交叉感染	jiao cha gan ran	jiaochaganran	jniagjrj	True	True	False	medical	medical	2821
+前列腺	qian lie xian	qianliexian	qmlpxm	True	True	False	medical	medical	2818
+毛细血管	mao xi xue guan	maoxixueguan	mcxixtgr	True	True	False	medical	medical	2763
+过敏反应	guo min fan ying	guominfanying	gombfjyk	True	True	False	medical	medical	2761
+血浆	xue jiang	xuejiang	xtjl	True	True	False	medical	medical	2757
+肌腱	ji jian	jijian	jijm	True	True	False	medical	medical	2746
+大肠杆菌	da chang gan jun	dachangganjun	daihgjjy	True	True	False	medical	medical	2744
+耳鸣	er ming	erming	ermk	True	True	False	medical	medical	2740
+抗菌	kang jun	kangjun	khjy	True	True	False	medical	medical	2723
+检定	jian ding	jianding	jmdk	True	True	False	medical	medical	2687
+增生	zeng sheng	zengsheng	zgug	True	True	False	medical	medical	2686
+肿块	zhong kuai	zhongkuai	vskk	True	True	False	medical	medical	2679
+雌激素	ci ji su	cijisu	cijisu	True	True	False	medical	medical	2673
+放射线	fang she xian	fangshexian	fhuexm	True	True	False	medical	medical	2673
+可卡因	ke ka yin	kekayin	kekayb	True	True	False	medical	medical	2669
+肛门	gang men	gangmen	ghmf	True	True	False	medical	medical	2641
+亲子鉴定	qin zi jian ding	qinzijianding	qbzijmdk	True	True	False	medical	medical	2640
+结石	jie shi	jieshi	jpui	True	True	False	medical	medical	2630
+头骨	tou gu	tougu	tzgu	True	True	False	medical	medical	2624
+血库	xue ku	xueku	xtku	True	True	False	medical	medical	2623
+基因组	ji yin zu	jiyinzu	jiybzu	True	True	False	medical	medical	2593
+后脑	hou nao	hounao	hznc	True	True	False	medical	medical	2588
+冻伤	dong shang	dongshang	dsuh	True	True	False	medical	medical	2583
+生殖器	sheng zhi qi	shengzhiqi	ugviqi	True	True	False	medical	medical	2578
+病程	bing cheng	bingcheng	bkig	True	True	False	medical	medical	2578
+血清	xue qing	xueqing	xtqk	True	True	False	medical	medical	2575
+唾液	tuo ye	tuoye	toye	True	True	False	medical	medical	2560
+颅骨	lu gu	lugu	lugu	True	True	False	medical	medical	2554
+淋巴	lin ba	linba	lbba	True	True	False	medical	medical	2544
+脑死亡	nao si wang	naosiwang	ncsiwh	True	True	False	medical	medical	2530
+梅毒	mei du	meidu	mwdu	True	True	False	medical	medical	2489
+生理学	sheng li xue	shenglixue	uglixt	True	True	False	medical	medical	2488
+狂犬病	kuang quan bing	kuangquanbing	klqrbk	True	True	False	medical	medical	2462
+心悸	xin ji	xinji	xbji	True	True	False	medical	medical	2461
+体液	ti ye	tiye	tiye	True	True	False	medical	medical	2461
+动脉硬化	dong mai ying hua	dongmaiyinghua	dsmdykhx	True	True	False	medical	medical	2447
+高原反应	gao yuan fan ying	gaoyuanfanying	gcyrfjyk	True	True	False	medical	medical	2443
+脑梗塞	nao geng se	naogengse	ncggse	True	True	False	medical	medical	2441
+五脏	wu zang	wuzang	wuzh	True	True	False	medical	medical	2437
+转角	zhuan jiao	zhuanjiao	vrjn	True	True	False	medical	medical	2437
+致病菌	zhi bing jun	zhibingjun	vibkjy	True	True	False	medical	medical	2430
+吞咽	tun yan	tunyan	tyyj	True	True	False	medical	medical	2425
+卵巢	luan chao	luanchao	lric	True	True	False	medical	medical	2424
+鼻塞	bi se	bise	bise	True	True	False	medical	medical	2418
+霉菌	mei jun	meijun	mwjy	True	True	False	medical	medical	2415
+霍乱	huo luan	huoluan	holr	True	True	False	medical	medical	2411
+传染源	chuan ran yuan	chuanranyuan	irrjyr	True	True	False	medical	medical	2404
+卵子	luan zi	luanzi	lrzi	True	True	False	medical	medical	2397
+补血	bu xue	buxue	buxt	True	True	False	medical	medical	2397
+注射器	zhu she qi	zhusheqi	vuueqi	True	True	False	medical	medical	2395
+视网膜	shi wang mo	shiwangmo	uiwhmo	True	True	False	medical	medical	2394
+避孕套	bi yun tao	biyuntao	biyytc	True	True	False	medical	medical	2392
+癌变	ai bian	aibian	aibm	True	True	False	medical	medical	2392
+太阳穴	tai yang xue	taiyangxue	tdyhxt	True	True	False	medical	medical	2376
+耳聋	er long	erlong	erls	True	True	False	medical	medical	2375
+暴饮暴食	bao yin bao shi	baoyinbaoshi	bcybbcui	True	True	False	medical	medical	2375
+触觉	chu jue	chujue	iujt	True	True	False	medical	medical	2373
+整形外科	zheng xing wai ke	zhengxingwaike	vgxkwdke	True	True	False	medical	medical	2373
+耐药性	nai yao xing	naiyaoxing	ndycxk	True	True	False	medical	medical	2352
+盆腔	pen qiang	penqiang	pfql	True	True	False	medical	medical	2325
+膀胱	pang guang	pangguang	phgl	True	True	False	medical	medical	2314
+活血	huo xue	huoxue	hoxt	True	True	False	medical	medical	2307
+胎盘	tai pan	taipan	tdpj	True	True	False	medical	medical	2307
+湿疹	shi zhen	shizhen	uivf	True	True	False	medical	medical	2298
+节育	jie yu	jieyu	jpyu	True	True	False	medical	medical	2285
+食道	shi dao	shidao	uidc	True	True	False	medical	medical	2280
+羊水	yang shui	yangshui	yhuv	True	True	False	medical	medical	2276
+低血糖	di xue tang	dixuetang	dixtth	True	True	False	medical	medical	2274
+心绞痛	xin jiao tong	xinjiaotong	xbjnts	True	True	False	medical	medical	2272
+主动脉	zhu dong mai	zhudongmai	vudsmd	True	True	False	medical	medical	2262
+脂肪肝	zhi fang gan	zhifanggan	vifhgj	True	True	False	medical	medical	2257
+循环系统	xun huan xi tong	xunhuanxitong	xyhrxits	True	True	False	medical	medical	2247
+麻疹	ma zhen	mazhen	mavf	True	True	False	medical	medical	2242
+中医学	zhong yi xue	zhongyixue	vsyixt	True	True	False	medical	medical	2233
+高位截瘫	gao wei jie tan	gaoweijietan	gcwwjptj	True	True	False	medical	medical	2227
+胃痛	wei tong	weitong	wwts	True	True	False	medical	medical	2223
+白细胞	bai xi bao	baixibao	bdxibc	True	True	False	medical	medical	2204
+精液	jing ye	jingye	jkye	True	True	False	medical	medical	2197
+软骨	ruan gu	ruangu	rrgu	True	True	False	medical	medical	2195
+营养学	ying yang xue	yingyangxue	ykyhxt	True	True	False	medical	medical	2194
+失语	shi yu	shiyu	uiyu	True	True	False	medical	medical	2191
+血常规	xue chang gui	xuechanggui	xtihgv	True	True	False	medical	medical	2186
+迈步	mai bu	maibu	mdbu	True	True	False	medical	medical	2179
+真菌	zhen jun	zhenjun	vfjy	True	True	False	medical	medical	2170
+大肠	da chang	dachang	daih	True	True	False	medical	medical	2168
+韧带	ren dai	rendai	rfdd	True	True	False	medical	medical	2166
+剖宫产	pou gong chan	pougongchan	pzgsij	True	True	False	medical	medical	2164
+小肠	xiao chang	xiaochang	xnih	True	True	False	medical	medical	2158
+超声波	chao sheng bo	chaoshengbo	icugbo	True	True	False	medical	medical	2156
+尿素	niao su	niaosu	nnsu	True	True	False	medical	medical	2151
+药膏	yao gao	yaogao	ycgc	True	True	False	medical	medical	2111
+排尿	pai niao	painiao	pdnn	True	True	False	medical	medical	2104
+青紫	qing zi	qingzi	qkzi	True	True	False	medical	medical	2101
+抗病毒	kang bing du	kangbingdu	khbkdu	True	True	False	medical	medical	2101
+止痛药	zhi tong yao	zhitongyao	vitsyc	True	True	False	medical	medical	2100
+灵芝	ling zhi	lingzhi	lkvi	True	True	False	medical	medical	2098
+结核	jie he	jiehe	jphe	True	True	False	medical	medical	2097
+加温	jia wen	jiawen	jxwf	True	True	False	medical	medical	2090
+蒲公英	pu gong ying	pugongying	pugsyk	True	True	False	medical	medical	2089
+产卵	chan luan	chanluan	ijlr	True	True	False	medical	medical	2086
+脾脏	pi zang	pizang	pizh	True	True	False	medical	medical	2085
+痛风	tong feng	tongfeng	tsfg	True	True	False	medical	medical	2069
+氯胺酮	lv an tong	lvantong	lvants	True	True	False	medical	medical	2066
+腰围	yao wei	yaowei	ycww	True	True	False	medical	medical	2063
+老城	lao cheng	laocheng	lcig	True	True	False	diming	diming	7351
+南开大学	nan kai da xue	nankaidaxue	njkddaxt	True	True	False	diming	diming	7329
+富士康	fu shi kang	fushikang	fuuikh	True	True	False	diming	diming	7272
+葫芦	hu lu	hulu	hulu	True	True	False	diming	diming	7244
+洼地	wa di	wadi	wadi	True	True	False	diming	diming	7217
+管理站	guan li zhan	guanlizhan	grlivj	True	True	False	diming	diming	7180
+苗族	miao zu	miaozu	mnzu	True	True	False	diming	diming	7173
+中兴	zhong xing	zhongxing	vsxk	True	True	False	diming	diming	7162
+山城	shan cheng	shancheng	ujig	True	True	False	diming	diming	7036
+下院	xia yuan	xiayuan	xxyr	True	True	False	diming	diming	7012
+颐和园	yi he yuan	yiheyuan	yiheyr	True	True	False	diming	diming	7003
+斜坡	xie po	xiepo	xppo	True	True	False	diming	diming	6929
+交大	jiao da	jiaoda	jnda	True	True	False	diming	diming	6924
+路桥	lu qiao	luqiao	luqn	True	True	False	diming	diming	6906
+公馆	gong guan	gongguan	gsgr	True	True	False	diming	diming	6897
+泉水	quan shui	quanshui	qruv	True	True	False	diming	diming	6780
+王府井	wang fu jing	wangfujing	whfujk	True	True	False	diming	diming	6720
+轮渡	lun du	lundu	lydu	True	True	False	diming	diming	6712
+小道	xiao dao	xiaodao	xndc	True	True	False	diming	diming	6699
+洞口	dong kou	dongkou	dskz	True	True	False	diming	diming	6660
+小岛	xiao dao	xiaodao	xndc	True	True	False	diming	diming	6656
+绿洲	lv zhou	lvzhou	lvvz	True	True	False	diming	diming	6634
+造纸	zao zhi	zaozhi	zcvi	True	True	False	diming	diming	6590
+广袤	guang mao	guangmao	glmc	True	True	False	diming	diming	6584
+加利福尼亚州	jia li fu ni ya zhou	jialifuniyazhou	jxlifuniyavz	True	True	False	diming	diming	6562
+大洲	da zhou	dazhou	davz	True	True	False	diming	diming	6545
+海港	hai gang	haigang	hdgh	True	True	False	diming	diming	6484
+国美	guo mei	guomei	gomw	True	True	False	diming	diming	6478
+墓葬	mu zang	muzang	muzh	True	True	False	diming	diming	6466
+下坡	xia po	xiapo	xxpo	True	True	False	diming	diming	6459
+牌坊	pai fang	paifang	pdfh	True	True	False	diming	diming	6360
+西洋	xi yang	xiyang	xiyh	True	True	False	diming	diming	6341
+公证处	gong zheng chu	gongzhengchu	gsvgiu	True	True	False	diming	diming	6325
+新华书店	xin hua shu dian	xinhuashudian	xbhxuudm	True	True	False	diming	diming	6217
+师大	shi da	shida	uida	True	True	False	diming	diming	6081
+陵园	ling yuan	lingyuan	lkyr	True	True	False	diming	diming	5999
+技校	ji xiao	jixiao	jixn	True	True	False	diming	diming	5994
+利比里亚	li bi li ya	libiliya	libiliya	True	True	False	diming	diming	5993
+东南大学	dong nan da xue	dongnandaxue	dsnjdaxt	True	True	False	diming	diming	5990
+少年宫	shao nian gong	shaoniangong	ucnmgs	True	True	False	diming	diming	5934
+北疆	bei jiang	beijiang	bwjl	True	True	False	diming	diming	5931
+中行	zhong hang	zhonghang	vshh	True	True	False	diming	diming	5907
+中澳	zhong ao	zhongao	vsao	True	True	False	diming	diming	5907
+黄浦江	huang pu jiang	huangpujiang	hlpujl	True	True	False	diming	diming	5854
+水沟	shui gou	shuigou	uvgz	True	True	False	diming	diming	5745
+金黄	jin huang	jinhuang	jbhl	True	True	False	diming	diming	5715
+南京路	nan jing lu	nanjinglu	njjklu	True	True	False	diming	diming	5628
+北师大	bei shi da	beishida	bwuida	True	True	False	diming	diming	5614
+回族	hui zu	huizu	hvzu	True	True	False	diming	diming	5608
+蒙古族	meng gu zu	mengguzu	mgguzu	True	True	False	diming	diming	5546
+祠堂	ci tang	citang	cith	True	True	False	diming	diming	5513
+冷库	leng ku	lengku	lgku	True	True	False	diming	diming	5494
+山沟	shan gou	shangou	ujgz	True	True	False	diming	diming	5411
+兴业银行	xing ye yin hang	xingyeyinhang	xkyeybhh	True	True	False	diming	diming	5397
+和美	he mei	hemei	hemw	True	True	False	diming	diming	5391
+华美	hua mei	huamei	hxmw	True	True	False	diming	diming	5341
+台东	tai dong	taidong	tdds	True	True	False	diming	diming	5323
+西江	xi jiang	xijiang	xijl	True	True	False	diming	diming	5322
+南洋	nan yang	nanyang	njyh	True	True	False	diming	diming	5300
+四海	si hai	sihai	sihd	True	True	False	diming	diming	5279
+音乐学院	yin yue xue yuan	yinyuexueyuan	ybytxtyr	True	True	False	diming	diming	5258
+草场	cao chang	caochang	ccih	True	True	False	diming	diming	5249
+东江	dong jiang	dongjiang	dsjl	True	True	False	diming	diming	5221
+新竹	xin zhu	xinzhu	xbvu	True	True	False	diming	diming	5179
+俄国	e guo	eguo	eego	True	True	False	diming	diming	5119
+工农	gong nong	gongnong	gsns	True	True	False	diming	diming	5077
+天台	tian tai	tiantai	tmtd	True	True	False	diming	diming	5071
+屠宰场	tu zai chang	tuzaichang	tuzdih	True	True	False	diming	diming	4953
+西单	xi dan	xidan	xidj	True	True	False	diming	diming	4951
+紫金山	zi jin shan	zijinshan	zijbuj	True	True	False	diming	diming	4927
+水田	shui tian	shuitian	uvtm	True	True	False	diming	diming	4921
+分水岭	fen shui ling	fenshuiling	ffuvlk	True	True	False	diming	diming	4902
+四合院	si he yuan	siheyuan	siheyr	True	True	False	diming	diming	4848
+奉贤	feng xian	fengxian	fgxm	True	True	False	diming	diming	4846
+崇明	chong ming	chongming	ismk	True	True	False	diming	diming	4834
+昆仑	kun lun	kunlun	kyly	True	True	False	diming	diming	4795
+青浦	qing pu	qingpu	qkpu	True	True	False	diming	diming	4780
+金三角	jin san jiao	jinsanjiao	jbsjjn	True	True	False	diming	diming	4775
+塞拉利昂	sai la li ang	sailaliang	sdlaliah	True	True	False	diming	diming	4751
+渡口	du kou	dukou	dukz	True	True	False	diming	diming	4676
+彝族	yi zu	yizu	yizu	True	True	False	diming	diming	4644
+财源	cai yuan	caiyuan	cdyr	True	True	False	diming	diming	4643
+琶洲	pa zhou	pazhou	pavz	True	True	False	diming	diming	4628
+钟楼	zhong lou	zhonglou	vslz	True	True	False	diming	diming	4628
+主楼	zhu lou	zhulou	vulz	True	True	False	diming	diming	4593
+梨园	li yuan	liyuan	liyr	True	True	False	diming	diming	4592
+游泳馆	you yong guan	youyongguan	yzysgr	True	True	False	diming	diming	4588
+上首	shang shou	shangshou	uhuz	True	True	False	diming	diming	4582
+嘉义	jia yi	jiayi	jxyi	True	True	False	diming	diming	4560
+麒麟	qi lin	qilin	qilb	True	True	False	diming	diming	4529
+仙境	xian jing	xianjing	xmjk	True	True	False	diming	diming	4519
+珊瑚	shan hu	shanhu	ujhu	True	True	False	diming	diming	4512
+嘉陵江	jia ling jiang	jialingjiang	jxlkjl	True	True	False	diming	diming	4500
+北京航空航天大学	bei jing hang kong hang tian da xue	beijinghangkonghangtiandaxue	bwjkhhkshhtmdaxt	True	True	False	diming	diming	4483
+菜园	cai yuan	caiyuan	cdyr	True	True	False	diming	diming	4438
+游乐园	you le yuan	youleyuan	yzleyr	True	True	False	diming	diming	4373
+几内亚	ji nei ya	jineiya	jinwya	True	True	False	diming	diming	4317
+清正	qing zheng	qingzheng	qkvg	True	True	False	diming	diming	4288
+信用社	xin yong she	xinyongshe	xbysue	True	True	False	diming	diming	4282
+津巴布韦	jin ba bu wei	jinbabuwei	jbbabuww	True	True	False	diming	diming	4281
+巴州	ba zhou	bazhou	bavz	True	True	False	diming	diming	4194
+协和	xie he	xiehe	xphe	True	True	False	diming	diming	4166
+燕山	yan shan	yanshan	yjuj	True	True	False	diming	diming	4136
+戒毒所	jie du suo	jiedusuo	jpduso	True	True	False	diming	diming	4133
+金牛	jin niu	jinniu	jbnq	True	True	False	diming	diming	4099
+小林	xiao lin	xiaolin	xnlb	True	True	False	diming	diming	4090
+公社	gong she	gongshe	gsue	True	True	False	diming	diming	4078
+修理厂	xiu li chang	xiulichang	xqliih	True	True	False	diming	diming	4041
+水底	shui di	shuidi	uvdi	True	True	False	diming	diming	4034
+城门	cheng men	chengmen	igmf	True	True	False	diming	diming	4031
+上水	shang shui	shangshui	uhuv	True	True	False	diming	diming	4016
+船厂	chuan chang	chuanchang	irih	True	True	False	diming	diming	3992
+技工学校	ji gong xue xiao	jigongxuexiao	jigsxtxn	True	True	False	diming	diming	3990
+屏东	ping dong	pingdong	pkds	True	True	False	diming	diming	3961
+西海	xi hai	xihai	xihd	True	True	False	diming	diming	3952
+福地	fu di	fudi	fudi	True	True	False	diming	diming	3951
+百货公司	bai huo gong si	baihuogongsi	bdhogssi	True	True	False	diming	diming	3920
+大义	da yi	dayi	dayi	True	True	False	diming	diming	3873
+格力	ge li	geli	geli	True	True	False	diming	diming	3825
+小溪	xiao xi	xiaoxi	xnxi	True	True	False	diming	diming	3817
+酒厂	jiu chang	jiuchang	jqih	True	True	False	diming	diming	3815
+造船厂	zao chuan chang	zaochuanchang	zcirih	True	True	False	diming	diming	3787
+光华	guang hua	guanghua	glhx	True	True	False	diming	diming	3784
+黄花	huang hua	huanghua	hlhx	True	True	False	diming	diming	3783
+宜兰	yi lan	yilan	yilj	True	True	False	diming	diming	3745
+后任	hou ren	houren	hzrf	True	True	False	diming	diming	3727
+开元	kai yuan	kaiyuan	kdyr	True	True	False	diming	diming	3723
+松花江	song hua jiang	songhuajiang	sshxjl	True	True	False	diming	diming	3720
+唐人街	tang ren jie	tangrenjie	thrfjp	True	True	False	diming	diming	3715
+地坛	di tan	ditan	ditj	True	True	False	diming	diming	3710
+公元前	gong yuan qian	gongyuanqian	gsyrqm	True	True	False	diming	diming	3700
+上头	shang tou	shangtou	uhtz	True	True	False	diming	diming	3685
+丰产	feng chan	fengchan	fgij	True	True	False	diming	diming	3658
+印刷厂	yin shua chang	yinshuachang	ybuxih	True	True	False	diming	diming	3648
+华府	hua fu	huafu	hxfu	True	True	False	diming	diming	3647
+大漠	da mo	damo	damo	True	True	False	diming	diming	3633
+开源	kai yuan	kaiyuan	kdyr	True	True	False	diming	diming	3632
+春光	chun guang	chunguang	iygl	True	True	False	diming	diming	3622
+海防	hai fang	haifang	hdfh	True	True	False	diming	diming	3613
+河滩	he tan	hetan	hetj	True	True	False	diming	diming	3591
+土家族	tu jia zu	tujiazu	tujxzu	True	True	False	diming	diming	3555
+彰化	zhang hua	zhanghua	vhhx	True	True	False	diming	diming	3545
+珀斯	po si	posi	posi	True	True	False	diming	diming	3510
+金刚	jin gang	jingang	jbgh	True	True	False	diming	diming	3483
+浦西	pu xi	puxi	puxi	True	True	False	diming	diming	3483
+天坛	tian tan	tiantan	tmtj	True	True	False	diming	diming	3433
+圆明园	yuan ming yuan	yuanmingyuan	yrmkyr	True	True	False	diming	diming	3416
+大观园	da guan yuan	daguanyuan	dagryr	True	True	False	diming	diming	3414
+妇幼	fu you	fuyou	fuyz	True	True	False	diming	diming	3410
+兵营	bing ying	bingying	bkyk	True	True	False	diming	diming	3386
+文化宫	wen hua gong	wenhuagong	wfhxgs	True	True	False	diming	diming	3381
+油库	you ku	youku	yzku	True	True	False	diming	diming	3345
+电子科技大学	dian zi ke ji da xue	dianzikejidaxue	dmzikejidaxt	True	True	False	diming	diming	3337
+下边	xia bian	xiabian	xxbm	True	True	False	diming	diming	3335
+南开	nan kai	nankai	njkd	True	True	False	diming	diming	3333
+大同市	da tong shi	datongshi	datsui	True	True	False	diming	diming	3331
+上家	shang jia	shangjia	uhjx	True	True	False	diming	diming	3325
+沙田	sha tian	shatian	uatm	True	True	False	diming	diming	3294
+渭河	wei he	weihe	wwhe	True	True	False	diming	diming	3286
+后头	hou tou	houtou	hztz	True	True	False	diming	diming	3282
+凉亭	liang ting	liangting	lltk	True	True	False	diming	diming	3265
+兵马俑	bing ma yong	bingmayong	bkmays	True	True	False	diming	diming	3259
+东直门	dong zhi men	dongzhimen	dsvimf	True	True	False	diming	diming	3257
+俄亥俄州	e hai e zhou	ehaiezhou	eehdeevz	True	True	False	diming	diming	3256
+钟头	zhong tou	zhongtou	vstz	True	True	False	diming	diming	3255
+湖滨	hu bin	hubin	hubb	True	True	False	diming	diming	3249
+小桥	xiao qiao	xiaoqiao	xnqn	True	True	False	diming	diming	3249
+人寿保险	ren shou bao xian	renshoubaoxian	rfuzbcxm	True	True	False	diming	diming	3239
+居民点	ju min dian	jumindian	jumbdm	True	True	False	diming	diming	3236
+钱庄	qian zhuang	qianzhuang	qmvl	True	True	False	diming	diming	3228
+养鸡场	yang ji chang	yangjichang	yhjiih	True	True	False	diming	diming	3224
+海河	hai he	haihe	hdhe	True	True	False	diming	diming	3223
+杭州湾	hang zhou wan	hangzhouwan	hhvzwj	True	True	False	diming	diming	3223
+板桥	ban qiao	banqiao	bjqn	True	True	False	diming	diming	3221
+向阳	xiang yang	xiangyang	xlyh	True	True	False	diming	diming	3197
+武陵源	wu ling yuan	wulingyuan	wulkyr	True	True	False	diming	diming	3192
+红树林	hong shu lin	hongshulin	hsuulb	True	True	False	diming	diming	3187
+王宫	wang gong	wanggong	whgs	True	True	False	diming	diming	3185
+葡萄园	pu tao yuan	putaoyuan	putcyr	True	True	False	diming	diming	3177
+上海大学	shang hai da xue	shanghaidaxue	uhhddaxt	True	True	False	diming	diming	3167
+槟榔	bing lang	binglang	bklh	True	True	False	diming	diming	3147
+热电厂	re dian chang	redianchang	redmih	True	True	False	diming	diming	3141
+东非	dong fei	dongfei	dsfw	True	True	False	diming	diming	3141
+澄迈	cheng mai	chengmai	igmd	True	True	False	diming	diming	3133
+刚果	gang guo	gangguo	ghgo	True	True	False	diming	diming	3127
+大亚湾	da ya wan	dayawan	dayawj	True	True	False	diming	diming	3120
+中山陵	zhong shan ling	zhongshanling	vsujlk	True	True	False	diming	diming	3102
+天津大学	tian jin da xue	tianjindaxue	tmjbdaxt	True	True	False	diming	diming	3096
+澎湖	peng hu	penghu	pghu	True	True	False	diming	diming	3082
+体坛	ti tan	titan	titj	True	True	False	diming	diming	3077
+昆曲	kun qu	kunqu	kyqu	True	True	False	diming	diming	3063
+深井	shen jing	shenjing	ufjk	True	True	False	diming	diming	3059
+南投	nan tou	nantou	njtz	True	True	False	diming	diming	3051
+水边	shui bian	shuibian	uvbm	True	True	False	diming	diming	3051
+酉阳	you yang	youyang	yzyh	True	True	False	diming	diming	3035
+瑶族	yao zu	yaozu	yczu	True	True	False	diming	diming	3031
+冰山	bing shan	bingshan	bkuj	True	True	False	diming	diming	3029
+永嘉	yong jia	yongjia	ysjx	True	True	False	diming	diming	3013
+巨龙	ju long	julong	juls	True	True	False	diming	diming	3012
+影剧院	ying ju yuan	yingjuyuan	ykjuyr	True	True	False	diming	diming	3002
+荷塘	he tang	hetang	heth	True	True	False	diming	diming	2987
+西北大学	xi bei da xue	xibeidaxue	xibwdaxt	True	True	False	diming	diming	2983
+紫荆	zi jing	zijing	zijk	True	True	False	diming	diming	2982
+名古屋	ming gu wu	mingguwu	mkguwu	True	True	False	diming	diming	2969
+天井	tian jing	tianjing	tmjk	True	True	False	diming	diming	2935
+密苏里州	mi su li zhou	misulizhou	misulivz	True	True	False	diming	diming	2904
+条子	tiao zi	tiaozi	tnzi	True	True	False	diming	diming	2890
+平头	ping tou	pingtou	pktz	True	True	False	diming	diming	2853
+少林	shao lin	shaolin	uclb	True	True	False	diming	diming	2845
+维新	wei xin	weixin	wwxb	True	True	False	diming	diming	2828
+琵琶	pi pa	pipa	pipa	True	True	False	diming	diming	2817
+洪都拉斯	hong du la si	hongdulasi	hsdulasi	True	True	False	diming	diming	2814
+爱沙尼亚	ai sha ni ya	aishaniya	aiuaniya	True	True	False	diming	diming	2797
+大港	da gang	dagang	dagh	True	True	False	diming	diming	2770
+同乐	tong le	tongle	tsle	True	True	False	diming	diming	2764
+满族	man zu	manzu	mjzu	True	True	False	diming	diming	2749
+布下	bu xia	buxia	buxx	True	True	False	diming	diming	2740
+卧龙	wo long	wolong	wols	True	True	False	diming	diming	2735
+荷包	he bao	hebao	hebc	True	True	False	diming	diming	2730
+前边	qian bian	qianbian	qmbm	True	True	False	diming	diming	2729
+旺角	wang jiao	wangjiao	whjn	True	True	False	diming	diming	2725
+美食街	mei shi jie	meishijie	mwuijp	True	True	False	diming	diming	2724
+八宝山	ba bao shan	babaoshan	babcuj	True	True	False	diming	diming	2712
+陵水	ling shui	lingshui	lkuv	True	True	False	diming	diming	2701
+同济	tong ji	tongji	tsji	True	True	False	diming	diming	2700
+福冈	fu gang	fugang	fugh	True	True	False	diming	diming	2685
+桃花源	tao hua yuan	taohuayuan	tchxyr	True	True	False	diming	diming	2659
+秦淮河	qin huai he	qinhuaihe	qbhkhe	True	True	False	diming	diming	2655
+山腰	shan yao	shanyao	ujyc	True	True	False	diming	diming	2647
+营房	ying fang	yingfang	ykfh	True	True	False	diming	diming	2639
+碑林	bei lin	beilin	bwlb	True	True	False	diming	diming	2625
+电视塔	dian shi ta	dianshita	dmuita	True	True	False	diming	diming	2624
+梅林	mei lin	meilin	mwlb	True	True	False	diming	diming	2611
+秀山	xiu shan	xiushan	xquj	True	True	False	diming	diming	2611
+东方红	dong fang hong	dongfanghong	dsfhhs	True	True	False	diming	diming	2606
+胶州湾	jiao zhou wan	jiaozhouwan	jnvzwj	True	True	False	diming	diming	2598
+三里屯	san li tun	sanlitun	sjlity	True	True	False	diming	diming	2587
+独木桥	du mu qiao	dumuqiao	dumuqn	True	True	False	diming	diming	2585
+长青	chang qing	changqing	ihqk	True	True	False	diming	diming	2584
+台子	tai zi	taizi	tdzi	True	True	False	diming	diming	2565
+华夏银行	hua xia yin hang	huaxiayinhang	hxxxybhh	True	True	False	diming	diming	2559
+苗栗	miao li	miaoli	mnli	True	True	False	diming	diming	2552
+生产队	sheng chan dui	shengchandui	ugijdv	True	True	False	diming	diming	2535
+梧桐	wu tong	wutong	wuts	True	True	False	diming	diming	2523
+沙井	sha jing	shajing	uajk	True	True	False	diming	diming	2512
+田中	tian zhong	tianzhong	tmvs	True	True	False	diming	diming	2512
+观景台	guan jing tai	guanjingtai	grjktd	True	True	False	diming	diming	2494
+船闸	chuan zha	chuanzha	irva	True	True	False	diming	diming	2490
+昆仑山	kun lun shan	kunlunshan	kylyuj	True	True	False	diming	diming	2472
+职高	zhi gao	zhigao	vigc	True	True	False	diming	diming	2471
+南岳	nan yue	nanyue	njyt	True	True	False	diming	diming	2430
+明尼苏达州	ming ni su da zhou	mingnisudazhou	mknisudavz	True	True	False	diming	diming	2423
+宝塔	bao ta	baota	bcta	True	True	False	diming	diming	2421
+大黄	da huang	dahuang	dahl	True	True	False	diming	diming	2415
+亚利桑那州	ya li sang na zhou	yalisangnazhou	yalishnavz	True	True	False	diming	diming	2413
+中央民族大学	zhong yang min zu da xue	zhongyangminzudaxue	vsyhmbzudaxt	True	True	False	diming	diming	2395
+松柏	song bai	songbai	ssbd	True	True	False	diming	diming	2394
+赣江	gan jiang	ganjiang	gjjl	True	True	False	diming	diming	2365
+宾夕法尼亚州	bin xi fa ni ya zhou	binxifaniyazhou	bbxifaniyavz	True	True	False	diming	diming	2364
+山门	shan men	shanmen	ujmf	True	True	False	diming	diming	2363
+原语	yuan yu	yuanyu	yryu	True	True	False	IT	IT	4158
+采样率	cai yang lv	caiyanglv	cdyhlv	True	True	False	IT	IT	4153
+排错	pai cuo	paicuo	pdco	True	True	False	IT	IT	4143
+单点故障	dan dian gu zhang	dandianguzhang	djdmguvh	True	True	False	IT	IT	4138
+发短信	fa duan xin	faduanxin	fadrxb	True	True	False	IT	IT	4118
+白名单	bai ming dan	baimingdan	bdmkdj	True	True	False	IT	IT	4070
+网络管理	wang luo guan li	wangluoguanli	whlogrli	True	True	False	IT	IT	4043
+双核	shuang he	shuanghe	ulhe	True	True	False	IT	IT	4030
+开放源码	kai fang yuan ma	kaifangyuanma	kdfhyrma	True	True	False	IT	IT	3963
+省略号	sheng lve hao	shenglvehao	uglthc	True	True	False	IT	IT	3932
+跨语言	kua yu yan	kuayuyan	kxyuyj	True	True	False	IT	IT	3835
+上架	shang jia	shangjia	uhjx	True	True	False	IT	IT	3828
+邻域	lin yu	linyu	lbyu	True	True	False	IT	IT	3824
+滑块	hua kuai	huakuai	hxkk	True	True	False	IT	IT	3822
+工具链	gong ju lian	gongjulian	gsjulm	True	True	False	IT	IT	3810
+工具条	gong ju tiao	gongjutiao	gsjutn	True	True	False	IT	IT	3795
+封包	feng bao	fengbao	fgbc	True	True	False	IT	IT	3727
+即时通讯	ji shi tong xun	jishitongxun	jiuitsxy	True	True	False	IT	IT	3657
+保护模式	bao hu mo shi	baohumoshi	bchumoui	True	True	False	IT	IT	3648
+热键	re jian	rejian	rejm	True	True	False	IT	IT	3629
+闪存	shan cun	shancun	ujcy	True	True	False	IT	IT	3562
+网页设计	wang ye she ji	wangyesheji	whyeueji	True	True	False	IT	IT	3536
+任务栏	ren wu lan	renwulan	rfwulj	True	True	False	IT	IT	3533
+垃圾邮件	la ji you jian	lajiyoujian	lajiyzjm	True	True	False	IT	IT	3528
+感叹号	gan tan hao	gantanhao	gjtjhc	True	True	False	IT	IT	3512
+服务质量	fu wu zhi liang	fuwuzhiliang	fuwuvill	True	True	False	IT	IT	3507
+自动装箱	zi dong zhuang xiang	zidongzhuangxiang	zidsvlxl	True	True	False	IT	IT	3484
+段错误	duan cuo wu	duancuowu	drcowu	True	True	False	IT	IT	3425
+数学模型	shu xue mo xing	shuxuemoxing	uuxtmoxk	True	True	False	IT	IT	3422
+可移植	ke yi zhi	keyizhi	keyivi	True	True	False	IT	IT	3412
+侧边栏	ce bian lan	cebianlan	cebmlj	True	True	False	IT	IT	3408
+聊天室	liao tian shi	liaotianshi	lntmui	True	True	False	IT	IT	3379
+递推公式	di tui gong shi	dituigongshi	ditvgsui	True	True	False	IT	IT	3379
+饼图	bing tu	bingtu	bktu	True	True	False	IT	IT	3361
+闪退	shan tui	shantui	ujtv	True	True	False	IT	IT	3342
+开发周期	kai fa zhou qi	kaifazhouqi	kdfavzqi	True	True	False	IT	IT	3338
+信息技术	xin xi ji shu	xinxijishu	xbxijiuu	True	True	False	IT	IT	3302
+类目	lei mu	leimu	lwmu	True	True	False	IT	IT	3298
+浮点运算	fu dian yun suan	fudianyunsuan	fudmyysr	True	True	False	IT	IT	3178
+自由软件	zi you ruan jian	ziyouruanjian	ziyzrrjm	True	True	False	IT	IT	3167
+数据接口	shu ju jie kou	shujujiekou	uujujpkz	True	True	False	IT	IT	3158
+动态更新	dong tai geng xin	dongtaigengxin	dstdggxb	True	True	False	IT	IT	3151
+图像识别	tu xiang shi bie	tuxiangshibie	tuxluibp	True	True	False	IT	IT	3143
+指示符	zhi shi fu	zhishifu	viuifu	True	True	False	IT	IT	3119
+方程组	fang cheng zu	fangchengzu	fhigzu	True	True	False	IT	IT	3070
+条件概率	tiao jian gai lv	tiaojiangailv	tnjmgdlv	True	True	False	IT	IT	3059
+校验码	jiao yan ma	jiaoyanma	jnyjma	True	True	False	IT	IT	3013
+虚拟网络	xu ni wang luo	xuniwangluo	xuniwhlo	True	True	False	IT	IT	2981
+模态	mo tai	motai	motd	True	True	False	IT	IT	2979
+杀毒软件	sha du ruan jian	shaduruanjian	uadurrjm	True	True	False	IT	IT	2957
+折线图	zhe xian tu	zhexiantu	vexmtu	True	True	False	IT	IT	2957
+相对地址	xiang dui di zhi	xiangduidizhi	xldvdivi	True	True	False	IT	IT	2953
+非对称	fei dui chen	feiduichen	fwdvif	True	True	False	IT	IT	2930
+超文本	chao wen ben	chaowenben	icwfbf	True	True	False	IT	IT	2930
+折线	zhe xian	zhexian	vexm	True	True	False	IT	IT	2904
+叉积	cha ji	chaji	iaji	True	True	False	IT	IT	2903
+四则运算	si ze yun suan	sizeyunsuan	sizeyysr	True	True	False	IT	IT	2896
+脱机	tuo ji	tuoji	toji	True	True	False	IT	IT	2890
+技术方案	ji shu fang an	jishufangan	jiuufhan	True	True	False	IT	IT	2888
+触屏	chu ping	chuping	iupk	True	True	False	IT	IT	2873
+热插拔	re cha ba	rechaba	reiaba	True	True	False	IT	IT	2873
+静音	jing yin	jingyin	jkyb	True	True	False	IT	IT	2873
+富文本	fu wen ben	fuwenben	fuwfbf	True	True	False	IT	IT	2814
+收藏夹	shou cang jia	shoucangjia	uzchjx	True	True	False	IT	IT	2810
+图像分割	tu xiang fen ge	tuxiangfenge	tuxlffge	True	True	False	IT	IT	2768
+置顶	zhi ding	zhiding	vidk	True	True	False	IT	IT	2742
+个人电脑	ge ren dian nao	gerendiannao	gerfdmnc	True	True	False	IT	IT	2730
+词法	ci fa	cifa	cifa	True	True	False	IT	IT	2721
+手游	shou you	shouyou	uzyz	True	True	False	IT	IT	2711
+框图	kuang tu	kuangtu	kltu	True	True	False	IT	IT	2695
+反例	fan li	fanli	fjli	True	True	False	IT	IT	2681
+三角函数	san jiao han shu	sanjiaohanshu	sjjnhjuu	True	True	False	IT	IT	2672
+分屏	fen ping	fenping	ffpk	True	True	False	IT	IT	2606
+时间序列	shi jian xu lie	shijianxulie	uijmxulp	True	True	False	IT	IT	2602
+抗锯齿	kang ju chi	kangjuchi	khjuii	True	True	False	IT	IT	2600
+黑盒	hei he	heihe	hwhe	True	True	False	IT	IT	2563
+词频	ci pin	cipin	cipb	True	True	False	IT	IT	2555
+缓冲器	huan chong qi	huanchongqi	hrisqi	True	True	False	IT	IT	2537
+循环节	xun huan jie	xunhuanjie	xyhrjp	True	True	False	IT	IT	2534
+分包	fen bao	fenbao	ffbc	True	True	False	IT	IT	2532
+外链	wai lian	wailian	wdlm	True	True	False	IT	IT	2518
+云存储	yun cun chu	yuncunchu	yycyiu	True	True	False	IT	IT	2504
+时间轴	shi jian zhou	shijianzhou	uijmvz	True	True	False	IT	IT	2502
+点积	dian ji	dianji	dmji	True	True	False	IT	IT	2450
+数字信号	shu zi xin hao	shuzixinhao	uuzixbhc	True	True	False	IT	IT	2447
+客户服务	ke hu fu wu	kehufuwu	kehufuwu	True	True	False	IT	IT	2417
+码率	ma lv	malv	malv	True	True	False	IT	IT	2411
+有效数字	you xiao shu zi	youxiaoshuzi	yzxnuuzi	True	True	False	IT	IT	2411
+信息管理	xin xi guan li	xinxiguanli	xbxigrli	True	True	False	IT	IT	2388
+数据总线	shu ju zong xian	shujuzongxian	uujuzsxm	True	True	False	IT	IT	2373
+递推关系	di tui guan xi	dituiguanxi	ditvgrxi	True	True	False	IT	IT	2370
+上标	shang biao	shangbiao	uhbn	True	True	False	IT	IT	2362
+码表	ma biao	mabiao	mabn	True	True	False	IT	IT	2351
+悬停	xuan ting	xuanting	xrtk	True	True	False	IT	IT	2349
+组合数学	zu he shu xue	zuheshuxue	zuheuuxt	True	True	False	IT	IT	2346
+语义分析	yu yi fen xi	yuyifenxi	yuyiffxi	True	True	False	IT	IT	2292
+树莓派	shu mei pai	shumeipai	uumwpd	True	True	False	IT	IT	2288
+极客	ji ke	jike	jike	True	True	False	IT	IT	2284
+看门狗	kan men gou	kanmengou	kjmfgz	True	True	False	IT	IT	2258
+协方差	xie fang cha	xiefangcha	xpfhia	True	True	False	IT	IT	2246
+晶振	jing zhen	jingzhen	jkvf	True	True	False	IT	IT	2245
+软件平台	ruan jian ping tai	ruanjianpingtai	rrjmpktd	True	True	False	IT	IT	2236
+密码保护	mi ma bao hu	mimabaohu	mimabchu	True	True	False	IT	IT	2216
+嗅探	xiu tan	xiutan	xqtj	True	True	False	IT	IT	2211
+插槽	cha cao	chacao	iacc	True	True	False	IT	IT	2206
+搜索树	sou suo shu	sousuoshu	szsouu	True	True	False	IT	IT	2164
+淡入	dan ru	danru	djru	True	True	False	IT	IT	2162
+移动硬盘	yi dong ying pan	yidongyingpan	yidsykpj	True	True	False	IT	IT	2157
+红外	hong wai	hongwai	hswd	True	True	False	IT	IT	2148
+信令	xin ling	xinling	xblk	True	True	False	IT	IT	2138
+百度知道	bai du zhi dao	baiduzhidao	bdduvidc	True	True	False	IT	IT	2136
+最小二乘	zui xiao er cheng	zuixiaoercheng	zvxnerig	True	True	False	IT	IT	2120
+企业管理	qi ye guan li	qiyeguanli	qiyegrli	True	True	False	IT	IT	2114
+目标检测	mu biao jian ce	mubiaojiance	mubnjmce	True	True	False	IT	IT	2078
+等差数列	deng cha shu lie	dengchashulie	dgiauulp	True	True	False	IT	IT	2059
+归零	gui ling	guiling	gvlk	True	True	False	IT	IT	2058
+有道	you dao	youdao	yzdc	True	True	False	IT	IT	2047
+作用域链	zuo yong yu lian	zuoyongyulian	zoysyulm	True	True	False	IT	IT	2043
+生态圈	sheng tai quan	shengtaiquan	ugtdqr	True	True	False	IT	IT	2028
+逆向工程	ni xiang gong cheng	nixianggongcheng	nixlgsig	True	True	False	IT	IT	2017
+科学技术	ke xue ji shu	kexuejishu	kextjiuu	True	True	False	IT	IT	2009
+破解版	po jie ban	pojieban	pojpbj	True	True	False	IT	IT	2009
+中国电信	zhong guo dian xin	zhongguodianxin	vsgodmxb	True	True	False	IT	IT	2009
+执行力	zhi xing li	zhixingli	vixkli	True	True	False	IT	IT	1993
+剪切板	jian qie ban	jianqieban	jmqpbj	True	True	False	IT	IT	1989
+先验概率	xian yan gai lv	xianyangailv	xmyjgdlv	True	True	False	IT	IT	1979
+贴吧	tie ba	tieba	tpba	True	True	False	IT	IT	1966
+免费软件	mian fei ruan jian	mianfeiruanjian	mmfwrrjm	True	True	False	IT	IT	1939
+单点登录	dan dian deng lu	dandiandenglu	djdmdglu	True	True	False	IT	IT	1912
+陀螺仪	tuo luo yi	tuoluoyi	toloyi	True	True	False	IT	IT	1910
+分叉	fen cha	fencha	ffia	True	True	False	IT	IT	1897
+虚拟现实	xu ni xian shi	xunixianshi	xunixmui	True	True	False	IT	IT	1896
+特征值	te zheng zhi	tezhengzhi	tevgvi	True	True	False	IT	IT	1877
+记忆化	ji yi hua	jiyihua	jiyihx	True	True	False	IT	IT	1874
+社交媒体	she jiao mei ti	shejiaomeiti	uejnmwti	True	True	False	IT	IT	1864
+虚拟环境	xu ni huan jing	xunihuanjing	xunihrjk	True	True	False	IT	IT	1852
+插值	cha zhi	chazhi	iavi	True	True	False	IT	IT	1816
+定界符	ding jie fu	dingjiefu	dkjpfu	True	True	False	IT	IT	1814
+一闪而过	yi shan er guo	yishanerguo	yiujergo	True	True	False	IT	IT	1809
+质因数	zhi yin shu	zhiyinshu	viybuu	True	True	False	IT	IT	1808
+上载	shang zai	shangzai	uhzd	True	True	False	IT	IT	1806
+离散数学	li san shu xue	lisanshuxue	lisjuuxt	True	True	False	IT	IT	1805
+社交网站	she jiao wang zhan	shejiaowangzhan	uejnwhvj	True	True	False	IT	IT	1801
+渐变色	jian bian se	jianbianse	jmbmse	True	True	False	IT	IT	1794
+幂等	mi deng	mideng	midg	True	True	False	IT	IT	1786
+网际	wang ji	wangji	whji	True	True	False	IT	IT	1768
+点乘	dian cheng	diancheng	dmig	True	True	False	IT	IT	1766
+转义序列	zhuan yi xu lie	zhuanyixulie	vryixulp	True	True	False	IT	IT	1757
+变现	bian xian	bianxian	bmxm	True	True	False	IT	IT	1741
+安全措施	an quan cuo shi	anquancuoshi	anqrcoui	True	True	False	IT	IT	1734
+超级链接	chao ji lian jie	chaojilianjie	icjilmjp	True	True	False	IT	IT	1733
+播放列表	bo fang lie biao	bofangliebiao	bofhlpbn	True	True	False	IT	IT	1719
+折半	zhe ban	zheban	vebj	True	True	False	IT	IT	1701
+设计规范	she ji gui fan	shejiguifan	uejigvfj	True	True	False	IT	IT	1699
+科学研究	ke xue yan jiu	kexueyanjiu	kextyjjq	True	True	False	IT	IT	1695
+向量空间	xiang liang kong jian	xiangliangkongjian	xlllksjm	True	True	False	IT	IT	1694
+对换	dui huan	duihuan	dvhr	True	True	False	IT	IT	1693
+母函数	mu han shu	muhanshu	muhjuu	True	True	False	IT	IT	1688
+凸多边形	tu duo bian xing	tuduobianxing	tudobmxk	True	True	False	IT	IT	1665
+通信技术	tong xin ji shu	tongxinjishu	tsxbjiuu	True	True	False	IT	IT	1638
+定义域	ding yi yu	dingyiyu	dkyiyu	True	True	False	IT	IT	1636
+饼状图	bing zhuang tu	bingzhuangtu	bkvltu	True	True	False	IT	IT	1613
+码字	ma zi	mazi	mazi	True	True	False	IT	IT	1610
+叉乘	cha cheng	chacheng	iaig	True	True	False	IT	IT	1598
+恶意软件	e yi ruan jian	eyiruanjian	eeyirrjm	True	True	False	IT	IT	1540
+回弹	hui tan	huitan	hvtj	True	True	False	IT	IT	1539
+数据链路	shu ju lian lu	shujulianlu	uujulmlu	True	True	False	IT	IT	1535
+固态硬盘	gu tai ying pan	gutaiyingpan	gutdykpj	True	True	False	IT	IT	1532
+读研	du yan	duyan	duyj	True	True	False	IT	IT	1506
+即插即用	ji cha ji yong	jichajiyong	jiiajiys	True	True	False	IT	IT	1496
+技术规范	ji shu gui fan	jishuguifan	jiuugvfj	True	True	False	IT	IT	1496
+机器翻译	ji qi fan yi	jiqifanyi	jiqifjyi	True	True	False	IT	IT	1494
+双绞线	shuang jiao xian	shuangjiaoxian	uljnxm	True	True	False	IT	IT	1471
+机顶盒	ji ding he	jidinghe	jidkhe	True	True	False	IT	IT	1449
+数字电路	shu zi dian lu	shuzidianlu	uuzidmlu	True	True	False	IT	IT	1408
+多点触控	duo dian chu kong	duodianchukong	dodmiuks	True	True	False	IT	IT	1385
+罗马数字	luo ma shu zi	luomashuzi	lomauuzi	True	True	False	IT	IT	1375
+网银	wang yin	wangyin	whyb	True	True	False	IT	IT	1332
+无障碍	wu zhang ai	wuzhangai	wuvhai	True	True	False	IT	IT	1327
+多模块	duo mo kuai	duomokuai	domokk	True	True	False	IT	IT	1321
+数独	shu du	shudu	uudu	True	True	False	IT	IT	1313
+文字处理	wen zi chu li	wenzichuli	wfziiuli	True	True	False	IT	IT	1297
+芯片组	xin pian zu	xinpianzu	xbpmzu	True	True	False	IT	IT	1279
+动漫	dong man	dongman	dsmj	True	True	False	IT	IT	1250
+信噪比	xin zao bi	xinzaobi	xbzcbi	True	True	False	IT	IT	1249
+词性	ci xing	cixing	cixk	True	True	False	IT	IT	1246
+线性规划	xian xing gui hua	xianxingguihua	xmxkgvhx	True	True	False	IT	IT	1221
+技术知识	ji shu zhi shi	jishuzhishi	jiuuviui	True	True	False	IT	IT	1188
+扩展程序	kuo zhan cheng xu	kuozhanchengxu	kovjigxu	True	True	False	IT	IT	1175
+通信网络	tong xin wang luo	tongxinwangluo	tsxbwhlo	True	True	False	IT	IT	1172
+限流	xian liu	xianliu	xmlq	True	True	False	IT	IT	1168
+四元数	si yuan shu	siyuanshu	siyruu	True	True	False	IT	IT	1142
+三极管	san ji guan	sanjiguan	sjjigr	True	True	False	IT	IT	1142
+质量管理	zhi liang guan li	zhiliangguanli	villgrli	True	True	False	IT	IT	1140
+经典案例	jing dian an li	jingdiananli	jkdmanli	True	True	False	IT	IT	1117
+超媒体	chao mei ti	chaomeiti	icmwti	True	True	False	IT	IT	1116
+正弦波	zheng xian bo	zhengxianbo	vgxmbo	True	True	False	IT	IT	1100
+图灵奖	tu ling jiang	tulingjiang	tulkjl	True	True	False	IT	IT	1095
+闪回	shan hui	shanhui	ujhv	True	True	False	IT	IT	1093
+黑科技	hei ke ji	heikeji	hwkeji	True	True	False	IT	IT	1086
+三国	san guo	sanguo	sjgo	True	True	False	IT	IT	1079
+增强现实	zeng qiang xian shi	zengqiangxianshi	zgqlxmui	True	True	False	IT	IT	1074
+记法	ji fa	jifa	jifa	True	True	False	IT	IT	1031
+逐行扫描	zhu hang sao miao	zhuhangsaomiao	vuhhscmn	True	True	False	IT	IT	1020
+因式分解	yin shi fen jie	yinshifenjie	ybuiffjp	True	True	False	IT	IT	1011
+远程监控	yuan cheng jian kong	yuanchengjiankong	yrigjmks	True	True	False	IT	IT	1004
+轮廓线	lun kuo xian	lunkuoxian	lykoxm	True	True	False	IT	IT	983
+摩尔定律	mo er ding lv	moerdinglv	moerdklv	True	True	False	IT	IT	983
+极值	ji zhi	jizhi	jivi	True	True	False	IT	IT	964
+小马	xiao ma	xiaoma	xnma	True	True	False	IT	IT	954
+语音合成	yu yin he cheng	yuyinhecheng	yuybheig	True	True	False	IT	IT	937
+电子工程	dian zi gong cheng	dianzigongcheng	dmzigsig	True	True	False	IT	IT	918
+端系统	duan xi tong	duanxitong	drxits	True	True	False	IT	IT	916
+新媒体	xin mei ti	xinmeiti	xbmwti	True	True	False	IT	IT	915
+悬浮窗	xuan fu chuang	xuanfuchuang	xrfuil	True	True	False	IT	IT	912
+动效	dong xiao	dongxiao	dsxn	True	True	False	IT	IT	901
+情感分析	qing gan fen xi	qingganfenxi	qkgjffxi	True	True	False	IT	IT	874
+开放系统	kai fang xi tong	kaifangxitong	kdfhxits	True	True	False	IT	IT	866
+拖延症	tuo yan zheng	tuoyanzheng	toyjvg	True	True	False	IT	IT	856
+覆盖物	fu gai wu	fugaiwu	fugdwu	True	True	False	IT	IT	851
+副主席	fu zhu xi	fuzhuxi	fuvuxi	True	True	False	caijing	caijing	33608
+密度	mi du	midu	midu	True	True	False	caijing	caijing	33557
+均价	jun jia	junjia	jyjx	True	True	False	caijing	caijing	33447
+闲置	xian zhi	xianzhi	xmvi	True	True	False	caijing	caijing	33392
+区域性	qu yu xing	quyuxing	quyuxk	True	True	False	caijing	caijing	33169
+冻结	dong jie	dongjie	dsjp	True	True	False	caijing	caijing	33061
+核准	he zhun	hezhun	hevy	True	True	False	caijing	caijing	32880
+楼盘	lou pan	loupan	lzpj	True	True	False	caijing	caijing	32718
+观测	guan ce	guance	grce	True	True	False	caijing	caijing	32649
+董事	dong shi	dongshi	dsui	True	True	False	caijing	caijing	32637
+凭证	ping zheng	pingzheng	pkvg	True	True	False	caijing	caijing	32214
+拖欠	tuo qian	tuoqian	toqm	True	True	False	caijing	caijing	32167
+编号	bian hao	bianhao	bmhc	True	True	False	caijing	caijing	32129
+团购	tuan gou	tuangou	trgz	True	True	False	caijing	caijing	32005
+欺骗	qi pian	qipian	qipm	True	True	False	caijing	caijing	31687
+增长率	zeng zhang lv	zengzhanglv	zgvhlv	True	True	False	caijing	caijing	31624
+博弈	bo yi	boyi	boyi	True	True	False	caijing	caijing	31567
+利好	li hao	lihao	lihc	True	True	False	caijing	caijing	31520
+泡沫	pao mo	paomo	pcmo	True	True	False	caijing	caijing	31382
+世博	shi bo	shibo	uibo	True	True	False	caijing	caijing	31335
+实战	shi zhan	shizhan	uivj	True	True	False	caijing	caijing	31122
+全国性	quan guo xing	quanguoxing	qrgoxk	True	True	False	caijing	caijing	30984
+卖出	mai chu	maichu	mdiu	True	True	False	caijing	caijing	30936
+募集	mu ji	muji	muji	True	True	False	caijing	caijing	30698
+透明度	tou ming du	toumingdu	tzmkdu	True	True	False	caijing	caijing	30687
+汇率	hui lv	huilv	hvlv	True	True	False	caijing	caijing	30539
+稳健	wen jian	wenjian	wfjm	True	True	False	caijing	caijing	30480
+彩票	cai piao	caipiao	cdpn	True	True	False	caijing	caijing	30037
+薪酬	xin chou	xinchou	xbiz	True	True	False	caijing	caijing	29991
+社会保险	she hui bao xian	shehuibaoxian	uehvbcxm	True	True	False	caijing	caijing	29946
+折扣	zhe kou	zhekou	vekz	True	True	False	caijing	caijing	29929
+英镑	ying bang	yingbang	ykbh	True	True	False	caijing	caijing	29915
+投标	tou biao	toubiao	tzbn	True	True	False	caijing	caijing	29607
+进场	jin chang	jinchang	jbih	True	True	False	caijing	caijing	29412
+落下	luo xia	luoxia	loxx	True	True	False	caijing	caijing	29102
+日元	ri yuan	riyuan	riyr	True	True	False	caijing	caijing	28792
+交易所	jiao yi suo	jiaoyisuo	jnyiso	True	True	False	caijing	caijing	28424
+集合	ji he	jihe	jihe	True	True	False	caijing	caijing	28110
+核定	he ding	heding	hedk	True	True	False	caijing	caijing	28020
+基准	ji zhun	jizhun	jivy	True	True	False	caijing	caijing	27905
+参保	can bao	canbao	cjbc	True	True	False	caijing	caijing	27630
+总收入	zong shou ru	zongshouru	zsuzru	True	True	False	caijing	caijing	27520
+破产	po chan	pochan	poij	True	True	False	caijing	caijing	27380
+规章	gui zhang	guizhang	gvvh	True	True	False	caijing	caijing	27150
+修正	xiu zheng	xiuzheng	xqvg	True	True	False	caijing	caijing	26799
+津贴	jin tie	jintie	jbtp	True	True	False	caijing	caijing	26795
+飙升	biao sheng	biaosheng	bnug	True	True	False	caijing	caijing	26668
+免职	mian zhi	mianzhi	mmvi	True	True	False	caijing	caijing	26657
+油价	you jia	youjia	yzjx	True	True	False	caijing	caijing	26512
+查封	cha feng	chafeng	iafg	True	True	False	caijing	caijing	26363
+轮胎	lun tai	luntai	lytd	True	True	False	caijing	caijing	26259
+开盘	kai pan	kaipan	kdpj	True	True	False	caijing	caijing	26185
+走私	zou si	zousi	zzsi	True	True	False	caijing	caijing	26041
+外汇	wai hui	waihui	wdhv	True	True	False	caijing	caijing	26022
+免除	mian chu	mianchu	mmiu	True	True	False	caijing	caijing	25840
+报价	bao jia	baojia	bcjx	True	True	False	caijing	caijing	25794
+失业率	shi ye lv	shiyelv	uiyelv	True	True	False	caijing	caijing	25782
+打折	da zhe	dazhe	dave	True	True	False	caijing	caijing	25755
+转账	zhuan zhang	zhuanzhang	vrvh	True	True	False	caijing	caijing	25736
+崩溃	beng kui	bengkui	bgkv	True	True	False	caijing	caijing	25695
+代理人	dai li ren	dailiren	ddlirf	True	True	False	caijing	caijing	25320
+弊端	bi duan	biduan	bidr	True	True	False	caijing	caijing	25291
+信誉	xin yu	xinyu	xbyu	True	True	False	caijing	caijing	25264
+升值	sheng zhi	shengzhi	ugvi	True	True	False	caijing	caijing	25183
+黑名单	hei ming dan	heimingdan	hwmkdj	True	True	False	caijing	caijing	25159
+石化	shi hua	shihua	uihx	True	True	False	caijing	caijing	25046
+预留	yu liu	yuliu	yulq	True	True	False	caijing	caijing	24510
+操纵	cao zong	caozong	cczs	True	True	False	caijing	caijing	24398
+股价	gu jia	gujia	gujx	True	True	False	caijing	caijing	24109
+华夏	hua xia	huaxia	hxxx	True	True	False	caijing	caijing	24047
+新京报	xin jing bao	xinjingbao	xbjkbc	True	True	False	caijing	caijing	23999
+天价	tian jia	tianjia	tmjx	True	True	False	caijing	caijing	23875
+环球时报	huan qiu shi bao	huanqiushibao	hrqquibc	True	True	False	caijing	caijing	23795
+基调	ji diao	jidiao	jidn	True	True	False	caijing	caijing	23792
+附加	fu jia	fujia	fujx	True	True	False	caijing	caijing	23639
+仲裁	zhong cai	zhongcai	vscd	True	True	False	caijing	caijing	23429
+写字楼	xie zi lou	xiezilou	xpzilz	True	True	False	caijing	caijing	23282
+董事会	dong shi hui	dongshihui	dsuihv	True	True	False	caijing	caijing	23269
+激增	ji zeng	jizeng	jizg	True	True	False	caijing	caijing	23221
+杠杆	gang gan	ganggan	ghgj	True	True	False	caijing	caijing	23033
+拨付	bo fu	bofu	bofu	True	True	False	caijing	caijing	22839
+跌幅	die fu	diefu	dpfu	True	True	False	caijing	caijing	22669
+席位	xi wei	xiwei	xiww	True	True	False	caijing	caijing	22541
+延期	yan qi	yanqi	yjqi	True	True	False	caijing	caijing	22535
+央企	yang qi	yangqi	yhqi	True	True	False	caijing	caijing	22450
+证监会	zheng jian hui	zhengjianhui	vgjmhv	True	True	False	caijing	caijing	22393
+匮乏	kui fa	kuifa	kvfa	True	True	False	caijing	caijing	21961
+震荡	zhen dang	zhendang	vfdh	True	True	False	caijing	caijing	21868
+总价	zong jia	zongjia	zsjx	True	True	False	caijing	caijing	21811
+买单	mai dan	maidan	mddj	True	True	False	caijing	caijing	21807
+所有权	suo you quan	suoyouquan	soyzqr	True	True	False	caijing	caijing	21649
+票据	piao ju	piaoju	pnju	True	True	False	caijing	caijing	21637
+期货	qi huo	qihuo	qiho	True	True	False	caijing	caijing	21635
+子公司	zi gong si	zigongsi	zigssi	True	True	False	caijing	caijing	21631
+金融业	jin rong ye	jinrongye	jbrsye	True	True	False	caijing	caijing	21554
+汇款	hui kuan	huikuan	hvkr	True	True	False	caijing	caijing	21545
+多媒体	duo mei ti	duomeiti	domwti	True	True	False	caijing	caijing	21299
+保证金	bao zheng jin	baozhengjin	bcvgjb	True	True	False	caijing	caijing	21289
+价位	jia wei	jiawei	jxww	True	True	False	caijing	caijing	20766
+知情人	zhi qing ren	zhiqingren	viqkrf	True	True	False	caijing	caijing	20671
+筹资	chou zi	chouzi	izzi	True	True	False	caijing	caijing	20509
+集装箱	ji zhuang xiang	jizhuangxiang	jivlxl	True	True	False	caijing	caijing	20140
+机电	ji dian	jidian	jidm	True	True	False	caijing	caijing	20086
+抛出	pao chu	paochu	pciu	True	True	False	caijing	caijing	20035
+产出	chan chu	chanchu	ijiu	True	True	False	caijing	caijing	19942
+贬值	bian zhi	bianzhi	bmvi	True	True	False	caijing	caijing	19771
+中标	zhong biao	zhongbiao	vsbn	True	True	False	caijing	caijing	19586
+差价	cha jia	chajia	iajx	True	True	False	caijing	caijing	19584
+同级	tong ji	tongji	tsji	True	True	False	caijing	caijing	19538
+投机	tou ji	touji	tzji	True	True	False	caijing	caijing	19492
+合伙	he huo	hehuo	heho	True	True	False	caijing	caijing	19459
+收盘	shou pan	shoupan	uzpj	True	True	False	caijing	caijing	19418
+抽奖	chou jiang	choujiang	izjl	True	True	False	caijing	caijing	19408
+解散	jie san	jiesan	jpsj	True	True	False	caijing	caijing	19241
+获准	huo zhun	huozhun	hovy	True	True	False	caijing	caijing	18948
+经济危机	jing ji wei ji	jingjiweiji	jkjiwwji	True	True	False	caijing	caijing	18947
+下落	xia luo	xialuo	xxlo	True	True	False	caijing	caijing	18945
+停职	ting zhi	tingzhi	tkvi	True	True	False	caijing	caijing	18907
+赚取	zhuan qu	zhuanqu	vrqu	True	True	False	caijing	caijing	18873
+审慎	shen shen	shenshen	ufuf	True	True	False	caijing	caijing	18749
+生产能力	sheng chan neng li	shengchannengli	ugijngli	True	True	False	caijing	caijing	18622
+波音	bo yin	boyin	boyb	True	True	False	caijing	caijing	18537
+关税	guan shui	guanshui	gruv	True	True	False	caijing	caijing	18505
+充斥	chong chi	chongchi	isii	True	True	False	caijing	caijing	18362
+封顶	feng ding	fengding	fgdk	True	True	False	caijing	caijing	18288
+储蓄	chu xu	chuxu	iuxu	True	True	False	caijing	caijing	18268
+复核	fu he	fuhe	fuhe	True	True	False	caijing	caijing	18216
+监护人	jian hu ren	jianhuren	jmhurf	True	True	False	caijing	caijing	18131
+暴涨	bao zhang	baozhang	bcvh	True	True	False	caijing	caijing	17882
+分红	fen hong	fenhong	ffhs	True	True	False	caijing	caijing	17834
+盘活	pan huo	panhuo	pjho	True	True	False	caijing	caijing	17816
+理赔	li pei	lipei	lipw	True	True	False	caijing	caijing	17793
+社会团体	she hui tuan ti	shehuituanti	uehvtrti	True	True	False	caijing	caijing	17771
+逆转	ni zhuan	nizhuan	nivr	True	True	False	caijing	caijing	17728
+市值	shi zhi	shizhi	uivi	True	True	False	caijing	caijing	17693
+港元	gang yuan	gangyuan	ghyr	True	True	False	caijing	caijing	17665
+停滞	ting zhi	tingzhi	tkvi	True	True	False	caijing	caijing	17542
+评级	ping ji	pingji	pkji	True	True	False	caijing	caijing	17423
+负债	fu zhai	fuzhai	fuvd	True	True	False	caijing	caijing	17374
+扣留	kou liu	kouliu	kzlq	True	True	False	caijing	caijing	17278
+赤字	chi zi	chizi	iizi	True	True	False	caijing	caijing	17182
+深层次	shen ceng ci	shencengci	ufcgci	True	True	False	caijing	caijing	17148
+欧元区	ou yuan qu	ouyuanqu	ouyrqu	True	True	False	caijing	caijing	17021
+薪水	xin shui	xinshui	xbuv	True	True	False	caijing	caijing	17017
+手势	shou shi	shoushi	uzui	True	True	False	caijing	caijing	16841
+不动产	bu dong chan	budongchan	budsij	True	True	False	caijing	caijing	16757
+网购	wang gou	wanggou	whgz	True	True	False	caijing	caijing	16602
+国债	guo zhai	guozhai	govd	True	True	False	caijing	caijing	16480
+托管	tuo guan	tuoguan	togr	True	True	False	caijing	caijing	16403
+不定期	bu ding qi	budingqi	budkqi	True	True	False	caijing	caijing	16361
+清算	qing suan	qingsuan	qksr	True	True	False	caijing	caijing	16346
+主业	zhu ye	zhuye	vuye	True	True	False	caijing	caijing	16344
+远东	yuan dong	yuandong	yrds	True	True	False	caijing	caijing	16062
+欠款	qian kuan	qiankuan	qmkr	True	True	False	caijing	caijing	15988
+协议书	xie yi shu	xieyishu	xpyiuu	True	True	False	caijing	caijing	15967
+偏离	pian li	pianli	pmli	True	True	False	caijing	caijing	15962
+港币	gang bi	gangbi	ghbi	True	True	False	caijing	caijing	15915
+白银	bai yin	baiyin	bdyb	True	True	False	caijing	caijing	15807
+黄海	huang hai	huanghai	hlhd	True	True	False	caijing	caijing	15792
+年薪	nian xin	nianxin	nmxb	True	True	False	caijing	caijing	15758
+暴利	bao li	baoli	bcli	True	True	False	caijing	caijing	15641
+撤回	che hui	chehui	iehv	True	True	False	caijing	caijing	15621
+经纪人	jing ji ren	jingjiren	jkjirf	True	True	False	caijing	caijing	15500
+收益率	shou yi lv	shouyilv	uzyilv	True	True	False	caijing	caijing	15458
+宽带	kuan dai	kuandai	krdd	True	True	False	caijing	caijing	15375
+境内外	jing nei wai	jingneiwai	jknwwd	True	True	False	caijing	caijing	15333
+计量	ji liang	jiliang	jill	True	True	False	caijing	caijing	15273
+国际贸易	guo ji mao yi	guojimaoyi	gojimcyi	True	True	False	caijing	caijing	15110
+圣地	sheng di	shengdi	ugdi	True	True	False	caijing	caijing	14926
+联谊	lian yi	lianyi	lmyi	True	True	False	caijing	caijing	14843
+赌场	du chang	duchang	duih	True	True	False	caijing	caijing	14781
+透支	tou zhi	touzhi	tzvi	True	True	False	caijing	caijing	14740
+发起人	fa qi ren	faqiren	faqirf	True	True	False	caijing	caijing	14733
+保费	bao fei	baofei	bcfw	True	True	False	caijing	caijing	14396
+上行	shang xing	shangxing	uhxk	True	True	False	caijing	caijing	14376
+保值	bao zhi	baozhi	bcvi	True	True	False	caijing	caijing	14345
+中石化	zhong shi hua	zhongshihua	vsuihx	True	True	False	caijing	caijing	14159
+发货	fa huo	fahuo	faho	True	True	False	caijing	caijing	14090
+交易额	jiao yi e	jiaoyie	jnyiee	True	True	False	caijing	caijing	13941
+补办	bu ban	buban	bubj	True	True	False	caijing	caijing	13873
+差额	cha e	chae	iaee	True	True	False	caijing	caijing	13800
+福彩	fu cai	fucai	fucd	True	True	False	caijing	caijing	13694
+受惠	shou hui	shouhui	uzhv	True	True	False	caijing	caijing	13678
+暴跌	bao die	baodie	bcdp	True	True	False	caijing	caijing	13647
+信托	xin tuo	xintuo	xbto	True	True	False	caijing	caijing	13621
+对外贸易	dui wai mao yi	duiwaimaoyi	dvwdmcyi	True	True	False	caijing	caijing	13419
+会计师	kuai ji shi	kuaijishi	kkjiui	True	True	False	caijing	caijing	13391
+井喷	jing pen	jingpen	jkpf	True	True	False	caijing	caijing	13378
+本金	ben jin	benjin	bfjb	True	True	False	caijing	caijing	13362
+中欧	zhong ou	zhongou	vsou	True	True	False	caijing	caijing	13273
+成因	cheng yin	chengyin	igyb	True	True	False	caijing	caijing	13254
+净利润	jing li run	jinglirun	jkliry	True	True	False	caijing	caijing	13024
+精密	jing mi	jingmi	jkmi	True	True	False	caijing	caijing	12946
+通货膨胀	tong huo peng zhang	tonghuopengzhang	tshopgvh	True	True	False	caijing	caijing	12930
+贴息	tie xi	tiexi	tpxi	True	True	False	caijing	caijing	12926
+券商	quan shang	quanshang	qruh	True	True	False	caijing	caijing	12714
+交易日	jiao yi ri	jiaoyiri	jnyiri	True	True	False	caijing	caijing	12689
+跨国公司	kua guo gong si	kuaguogongsi	kxgogssi	True	True	False	caijing	caijing	12631
+银监会	yin jian hui	yinjianhui	ybjmhv	True	True	False	caijing	caijing	12620
+下单	xia dan	xiadan	xxdj	True	True	False	caijing	caijing	12360
+大西洋	da xi yang	daxiyang	daxiyh	True	True	False	caijing	caijing	12338
+套取	tao qu	taoqu	tcqu	True	True	False	caijing	caijing	12310
+特许	te xu	texu	texu	True	True	False	caijing	caijing	12200
+金融时报	jin rong shi bao	jinrongshibao	jbrsuibc	True	True	False	caijing	caijing	12191
+开户	kai hu	kaihu	kdhu	True	True	False	caijing	caijing	12004
+洗钱	xi qian	xiqian	xiqm	True	True	False	caijing	caijing	11930
+代理商	dai li shang	dailishang	ddliuh	True	True	False	caijing	caijing	11918
+购买力	gou mai li	goumaili	gzmdli	True	True	False	caijing	caijing	11841
+筹码	chou ma	chouma	izma	True	True	False	caijing	caijing	11840
+财长	cai zhang	caizhang	cdvh	True	True	False	caijing	caijing	11763
+资本市场	zi ben shi chang	zibenshichang	zibfuiih	True	True	False	caijing	caijing	11655
+股民	gu min	gumin	gumb	True	True	False	caijing	caijing	11641
+孵化器	fu hua qi	fuhuaqi	fuhxqi	True	True	False	caijing	caijing	11622
+定金	ding jin	dingjin	dkjb	True	True	False	caijing	caijing	11460
+单据	dan ju	danju	djju	True	True	False	caijing	caijing	11455
+回扣	hui kou	huikou	hvkz	True	True	False	caijing	caijing	11375
+罢工	ba gong	bagong	bags	True	True	False	caijing	caijing	11325
+年报	nian bao	nianbao	nmbc	True	True	False	caijing	caijing	11267
+平价	ping jia	pingjia	pkjx	True	True	False	caijing	caijing	11161
+华尔街	hua er jie	huaerjie	hxerjp	True	True	False	caijing	caijing	11115
+报表	bao biao	baobiao	bcbn	True	True	False	caijing	caijing	11086
+上浮	shang fu	shangfu	uhfu	True	True	False	caijing	caijing	11036
+卖点	mai dian	maidian	mddm	True	True	False	caijing	caijing	11021
+变数	bian shu	bianshu	bmuu	True	True	False	caijing	caijing	10918
+房贷	fang dai	fangdai	fhdd	True	True	False	caijing	caijing	10830
+专款	zhuan kuan	zhuankuan	vrkr	True	True	False	caijing	caijing	10774
+建筑业	jian zhu ye	jianzhuye	jmvuye	True	True	False	caijing	caijing	10756
+中西	zhong xi	zhongxi	vsxi	True	True	False	caijing	caijing	10690
+互换	hu huan	huhuan	huhr	True	True	False	caijing	caijing	10687
+变卖	bian mai	bianmai	bmmd	True	True	False	caijing	caijing	10619
+凉皮	liang pi	liangpi	llpi	True	True	False	food	food	16550
+山核桃	shan he tao	shanhetao	ujhetc	True	True	False	food	food	16434
+哈密瓜	ha mi gua	hamigua	hamigx	True	True	False	food	food	16348
+鱼生	yu sheng	yusheng	yuug	True	True	False	food	food	16293
+脐橙	qi cheng	qicheng	qiig	True	True	False	food	food	16269
+红油	hong you	hongyou	hsyz	True	True	False	food	food	16219
+红果	hong guo	hongguo	hsgo	True	True	False	food	food	16174
+大红袍	da hong pao	dahongpao	dahspc	True	True	False	food	food	15862
+薏仁	yi ren	yiren	yirf	True	True	False	food	food	15847
+春卷	chun juan	chunjuan	iyjr	True	True	False	food	food	15691
+驼峰	tuo feng	tuofeng	tofg	True	True	False	food	food	15464
+西兰花	xi lan hua	xilanhua	xiljhx	True	True	False	food	food	15428
+椒盐	jiao yan	jiaoyan	jnyj	True	True	False	food	food	15133
+里脊	li ji	liji	liji	True	True	False	food	food	14941
+乳化剂	ru hua ji	ruhuaji	ruhxji	True	True	False	food	food	14927
+辣椒酱	la jiao jiang	lajiaojiang	lajnjl	True	True	False	food	food	14882
+鳕鱼	xue yu	xueyu	xtyu	True	True	False	food	food	14876
+樟脑	zhang nao	zhangnao	vhnc	True	True	False	food	food	14697
+白茶	bai cha	baicha	bdia	True	True	False	food	food	14637
+腊八粥	la ba zhou	labazhou	labavz	True	True	False	food	food	14461
+酥油茶	su you cha	suyoucha	suyzia	True	True	False	food	food	14412
+海蜇	hai zhe	haizhe	hdve	True	True	False	food	food	14343
+小酒馆	xiao jiu guan	xiaojiuguan	xnjqgr	True	True	False	food	food	14183
+炒面	chao mian	chaomian	icmm	True	True	False	food	food	13971
+甜味剂	tian wei ji	tianweiji	tmwwji	True	True	False	food	food	13938
+生蚝	sheng hao	shenghao	ughc	True	True	False	food	food	13925
+金针菇	jin zhen gu	jinzhengu	jbvfgu	True	True	False	food	food	13809
+苏打水	su da shui	sudashui	sudauv	True	True	False	food	food	13766
+狮子头	shi zi tou	shizitou	uizitz	True	True	False	food	food	13760
+汤包	tang bao	tangbao	thbc	True	True	False	food	food	13716
+银鱼	yin yu	yinyu	ybyu	True	True	False	food	food	13601
+起司	qi si	qisi	qisi	True	True	False	food	food	13400
+螺蛳	luo si	luosi	losi	True	True	False	food	food	13069
+鹅肝	e gan	egan	eegj	True	True	False	food	food	13058
+木糖醇	mu tang chun	mutangchun	muthiy	True	True	False	food	food	12968
+氯化钾	lv hua jia	lvhuajia	lvhxjx	True	True	False	food	food	12815
+高岭土	gao ling tu	gaolingtu	gclktu	True	True	False	food	food	12698
+豆皮	dou pi	doupi	dzpi	True	True	False	food	food	12573
+鹿肉	lu rou	lurou	lurz	True	True	False	food	food	12445
+烟酸	yan suan	yansuan	yjsr	True	True	False	food	food	12392
+面筋	mian jin	mianjin	mmjb	True	True	False	food	food	12367
+过桥米线	guo qiao mi xian	guoqiaomixian	goqnmixm	True	True	False	food	food	12239
+核黄素	he huang su	hehuangsu	hehlsu	True	True	False	food	food	12202
+葡萄柚	pu tao you	putaoyou	putcyz	True	True	False	food	food	12184
+解百纳	jie bai na	jiebaina	jpbdna	True	True	False	food	food	12159
+甜酒	tian jiu	tianjiu	tmjq	True	True	False	food	food	12146
+香槟酒	xiang bin jiu	xiangbinjiu	xlbbjq	True	True	False	food	food	12144
+鲁菜	lu cai	lucai	lucd	True	True	False	food	food	12015
+明矾	ming fan	mingfan	mkfj	True	True	False	food	food	11938
+蛋卷	dan juan	danjuan	djjr	True	True	False	food	food	11852
+冰糖葫芦	bing tang hu lu	bingtanghulu	bkthhulu	True	True	False	food	food	11766
+罗汉果	luo han guo	luohanguo	lohjgo	True	True	False	food	food	11722
+炸酱面	zha jiang mian	zhajiangmian	vajlmm	True	True	False	food	food	11531
+莴笋	wo sun	wosun	wosy	True	True	False	food	food	11416
+豆汁	dou zhi	douzhi	dzvi	True	True	False	food	food	11348
+礼记	li ji	liji	liji	True	True	False	food	food	11347
+孜然	zi ran	ziran	zirj	True	True	False	food	food	11305
+吐司	tu si	tusi	tusi	True	True	False	food	food	11293
+豆腐脑	dou fu nao	doufunao	dzfunc	True	True	False	food	food	11230
+火龙果	huo long guo	huolongguo	holsgo	True	True	False	food	food	11229
+动物油	dong wu you	dongwuyou	dswuyz	True	True	False	food	food	11148
+鱼子酱	yu zi jiang	yuzijiang	yuzijl	True	True	False	food	food	10858
+西芹	xi qin	xiqin	xiqb	True	True	False	food	food	10848
+白粥	bai zhou	baizhou	bdvz	True	True	False	food	food	10809
+金屋藏娇	jin wu cang jiao	jinwucangjiao	jbwuchjn	True	True	True	food	food	10712
+苦中作乐	ku zhong zuo le	kuzhongzuole	kuvszole	True	True	True	food	food	10676
+松茸	song rong	songrong	ssrs	True	True	False	food	food	10523
+啫喱	zhe li	zheli	veli	True	True	False	food	food	10482
+硬脂酸	ying zhi suan	yingzhisuan	ykvisr	True	True	False	food	food	10398
+薄饼	bao bing	baobing	bcbk	True	True	False	food	food	10364
+亚麻酸	ya ma suan	yamasuan	yamasr	True	True	False	food	food	10186
+山竹	shan zhu	shanzhu	ujvu	True	True	False	food	food	10171
+蒜苗	suan miao	suanmiao	srmn	True	True	False	food	food	10109
+八宝粥	ba bao zhou	babaozhou	babcvz	True	True	False	food	food	10044
+凤爪	feng zhua	fengzhua	fgvx	True	True	False	food	food	9914
+芭乐	ba le	bale	bale	True	True	False	food	food	9906
+牛鞭	niu bian	niubian	nqbm	True	True	False	food	food	9891
+花生仁	hua sheng ren	huashengren	hxugrf	True	True	False	food	food	9838
+青果	qing guo	qingguo	qkgo	True	True	False	food	food	9742
+肠粉	chang fen	changfen	ihff	True	True	False	food	food	9724
+通心粉	tong xin fen	tongxinfen	tsxbff	True	True	False	food	food	9718
+羊排	yang pai	yangpai	yhpd	True	True	False	food	food	9649
+泡馍	pao mo	paomo	pcmo	True	True	False	food	food	9585
+回锅肉	hui guo rou	huiguorou	hvgorz	True	True	False	food	food	9522
+糕饼	gao bing	gaobing	gcbk	True	True	False	food	food	9506
+牛磺酸	niu huang suan	niuhuangsuan	nqhlsr	True	True	False	food	food	9391
+淀粉酶	dian fen mei	dianfenmei	dmffmw	True	True	False	food	food	9336
+卤味	lu wei	luwei	luww	True	True	False	food	food	9267
+糖衣炮弹	tang yi pao dan	tangyipaodan	thyipcdj	True	True	False	food	food	9249
+蛋挞	dan ta	danta	djta	True	True	False	food	food	9235
+漂白剂	piao bai ji	piaobaiji	pnbdji	True	True	False	food	food	9111
+馍馍	mo mo	momo	momo	True	True	False	food	food	9026
+肥肠	fei chang	feichang	fwih	True	True	False	food	food	8986
+葡萄汁	pu tao zhi	putaozhi	putcvi	True	True	False	food	food	8909
+黑胡椒	hei hu jiao	heihujiao	hwhujn	True	True	False	food	food	8907
+姜黄	jiang huang	jianghuang	jlhl	True	True	False	food	food	8784
+爆肚	bao du	baodu	bcdu	True	True	False	food	food	8708
+锅贴	guo tie	guotie	gotp	True	True	False	food	food	8673
+琼脂	qiong zhi	qiongzhi	qsvi	True	True	False	food	food	8671
+甲壳素	jia qiao su	jiaqiaosu	jxqnsu	True	True	False	food	food	8634
+炒米	chao mi	chaomi	icmi	True	True	False	food	food	8380
+糌粑	zan ba	zanba	zjba	True	True	False	food	food	8369
+茭白	jiao bai	jiaobai	jnbd	True	True	False	food	food	8349
+花卷	hua juan	huajuan	hxjr	True	True	False	food	food	8321
+甘氨酸	gan an suan	ganansuan	gjansr	True	True	False	food	food	8250
+茼蒿	tong hao	tonghao	tshc	True	True	False	food	food	8201
+黑茶	hei cha	heicha	hwia	True	True	False	food	food	8201
+轩尼诗	xuan ni shi	xuannishi	xrniui	True	True	False	food	food	8192
+氧化镁	yang hua mei	yanghuamei	yhhxmw	True	True	False	food	food	8177
+酒精饮料	jiu jing yin liao	jiujingyinliao	jqjkybln	True	True	False	food	food	8156
+蒜蓉	suan rong	suanrong	srrs	True	True	False	food	food	8133
+龙凤呈祥	long feng cheng xiang	longfengchengxiang	lsfgigxl	True	True	True	food	food	8050
+烧心	shao xin	shaoxin	ucxb	True	True	False	food	food	8008
+提拉米苏	ti la mi su	tilamisu	tilamisu	True	True	False	food	food	7989
+焦糖	jiao tang	jiaotang	jnth	True	True	False	food	food	7940
+炖肉	dun rou	dunrou	dyrz	True	True	False	food	food	7901
+米果	mi guo	miguo	migo	True	True	False	food	food	7794
+土豆泥	tu dou ni	tudouni	tudzni	True	True	False	food	food	7791
+小茴香	xiao hui xiang	xiaohuixiang	xnhvxl	True	True	False	food	food	7767
+草菇	cao gu	caogu	ccgu	True	True	False	food	food	7665
+发菜	fa cai	facai	facd	True	True	False	food	food	7592
+蜜柑	mi gan	migan	migj	True	True	False	food	food	7539
+碳酸氢钠	tan suan qing na	tansuanqingna	tjsrqkna	True	True	False	food	food	7536
+肉夹馍	rou jia mo	roujiamo	rzjxmo	True	True	False	food	food	7532
+板鸭	ban ya	banya	bjya	True	True	False	food	food	7492
+氢氧化钠	qing yang hua na	qingyanghuana	qkyhhxna	True	True	False	food	food	7466
+芬达	fen da	fenda	ffda	True	True	False	food	food	7410
+丙氨酸	bing an suan	bingansuan	bkansr	True	True	False	food	food	7407
+凉面	liang mian	liangmian	llmm	True	True	False	food	food	7354
+安格斯	an ge si	angesi	angesi	True	True	False	food	food	7281
+抓饭	zhua fan	zhuafan	vxfj	True	True	False	food	food	7279
+竹荪	zhu sun	zhusun	vusy	True	True	False	food	food	7236
+糍粑	ci ba	ciba	ciba	True	True	False	food	food	7207
+刀削面	dao xiao mian	daoxiaomian	dcxnmm	True	True	False	food	food	7105
+蒸饺	zheng jiao	zhengjiao	vgjn	True	True	False	food	food	7081
+靛蓝	dian lan	dianlan	dmlj	True	True	False	food	food	6925
+燕麦片	yan mai pian	yanmaipian	yjmdpm	True	True	False	food	food	6875
+石斑鱼	shi ban yu	shibanyu	uibjyu	True	True	False	food	food	6871
+芸豆	yun dou	yundou	yydz	True	True	False	food	food	6800
+菠萝蜜	bo luo mi	boluomi	bolomi	True	True	False	food	food	6764
+麻婆豆腐	ma po dou fu	mapodoufu	mapodzfu	True	True	False	food	food	6627
+硫酸铜	liu suan tong	liusuantong	lqsrts	True	True	False	food	food	6622
+徽菜	hui cai	huicai	hvcd	True	True	False	food	food	6538
+白胡椒	bai hu jiao	baihujiao	bdhujn	True	True	False	food	food	6487
+方糖	fang tang	fangtang	fhth	True	True	False	food	food	6485
+刺五加	ci wu jia	ciwujia	ciwujx	True	True	False	food	food	6393
+增稠剂	zeng chou ji	zengchouji	zgizji	True	True	False	food	food	6390
+比目鱼	bi mu yu	bimuyu	bimuyu	True	True	False	food	food	6366
+糖粉	tang fen	tangfen	thff	True	True	False	food	food	6214
+顶呱呱	ding gua gua	dingguagua	dkgxgx	True	True	False	food	food	6200
+牛柳	niu liu	niuliu	nqlq	True	True	False	food	food	6176
+平菇	ping gu	pinggu	pkgu	True	True	False	food	food	6132
+鱼香肉丝	yu xiang rou si	yuxiangrousi	yuxlrzsi	True	True	False	food	food	6127
+芝士蛋糕	zhi shi dan gao	zhishidangao	viuidjgc	True	True	False	food	food	6106
+沱茶	tuo cha	tuocha	toia	True	True	False	food	food	6080
+番石榴	fan shi liu	fanshiliu	fjuilq	True	True	False	food	food	6068
+金桔	jin ju	jinju	jbju	True	True	False	food	food	6018
+甜甜圈	tian tian quan	tiantianquan	tmtmqr	True	True	False	food	food	6001
+脱脂牛奶	tuo zhi niu nai	tuozhiniunai	tovinqnd	True	True	False	food	food	5991
+辣子鸡	la zi ji	laziji	laziji	True	True	False	food	food	5823
+五香粉	wu xiang fen	wuxiangfen	wuxlff	True	True	False	food	food	5794
+泡芙	pao fu	paofu	pcfu	True	True	False	food	food	5780
+覆盆子	fu pen zi	fupenzi	fupfzi	True	True	False	food	food	5741
+黄花鱼	huang hua yu	huanghuayu	hlhxyu	True	True	False	food	food	5718
+朗姆酒	lang mu jiu	langmujiu	lhmujq	True	True	False	food	food	5651
+奶汤	nai tang	naitang	ndth	True	True	False	food	food	5648
+抗坏血酸	kang huai xue suan	kanghuaixuesuan	khhkxtsr	True	True	False	food	food	5600
+东坡肉	dong po rou	dongporou	dsporz	True	True	False	food	food	5563
+鱼露	yu lu	yulu	yulu	True	True	False	food	food	5546
+佛跳墙	fo tiao qiang	fotiaoqiang	fotnql	True	True	False	food	food	5400
+沙士	sha shi	shashi	uaui	True	True	False	food	food	5368
+阳春面	yang chun mian	yangchunmian	yhiymm	True	True	False	food	food	5353
+鲥鱼	shi yu	shiyu	uiyu	True	True	False	food	food	5331
+叉烧包	cha shao bao	chashaobao	iaucbc	True	True	False	food	food	5272
+速溶咖啡	su rong ka fei	surongkafei	surskafw	True	True	False	food	food	5246
+西冷	xi leng	xileng	xilg	True	True	False	food	food	5235
+冰沙	bing sha	bingsha	bkua	True	True	False	food	food	5177
+苹果派	ping guo pai	pingguopai	pkgopd	True	True	False	food	food	5128
+龟苓膏	gui ling gao	guilinggao	gvlkgc	True	True	False	food	food	5113
+猴头菇	hou tou gu	houtougu	hztzgu	True	True	False	food	food	5108
+李靖	li jing	lijing	lijk	True	True	False	lishimingren	lishimingren	1548
+彭德怀	peng de huai	pengdehuai	pgdehk	True	True	False	lishimingren	lishimingren	1547
+高翔	gao xiang	gaoxiang	gcxl	True	True	False	lishimingren	lishimingren	1544
+韦伯	wei bo	weibo	wwbo	True	True	False	lishimingren	lishimingren	1533
+恩格斯	en ge si	engesi	engesi	True	True	False	lishimingren	lishimingren	1527
+克劳斯	ke lao si	kelaosi	kelcsi	True	True	False	lishimingren	lishimingren	1493
+希尔	xi er	xier	xier	True	True	False	lishimingren	lishimingren	1487
+玄奘	xuan zang	xuanzang	xrzh	True	True	False	lishimingren	lishimingren	1453
+孙权	sun quan	sunquan	syqr	True	True	False	lishimingren	lishimingren	1452
+希尔顿	xi er dun	xierdun	xierdy	True	True	False	lishimingren	lishimingren	1448
+潘多拉	pan duo la	panduola	pjdola	True	True	False	lishimingren	lishimingren	1424
+马歇尔	ma xie er	maxieer	maxper	True	True	False	lishimingren	lishimingren	1421
+陈独秀	chen du xiu	chenduxiu	ifduxq	True	True	False	lishimingren	lishimingren	1414
+井上	jing shang	jingshang	jkuh	True	True	False	lishimingren	lishimingren	1412
+凯撒	kai sa	kaisa	kdsa	True	True	False	lishimingren	lishimingren	1389
+李鸿章	li hong zhang	lihongzhang	lihsvh	True	True	False	lishimingren	lishimingren	1379
+武则天	wu ze tian	wuzetian	wuzetm	True	True	False	lishimingren	lishimingren	1377
+王维	wang wei	wangwei	whww	True	True	False	lishimingren	lishimingren	1361
+阿兰	a lan	alan	aalj	True	True	False	lishimingren	lishimingren	1310
+西施	xi shi	xishi	xiui	True	True	False	lishimingren	lishimingren	1307
+蒙娜丽莎	meng na li sha	mengnalisha	mgnaliua	True	True	False	lishimingren	lishimingren	1290
+白居易	bai ju yi	baijuyi	bdjuyi	True	True	False	lishimingren	lishimingren	1288
+梅子	mei zi	meizi	mwzi	True	True	False	lishimingren	lishimingren	1276
+汉密尔顿	han mi er dun	hanmierdun	hjmierdy	True	True	False	lishimingren	lishimingren	1273
+康有为	kang you wei	kangyouwei	khyzww	True	True	False	lishimingren	lishimingren	1268
+宋教仁	song jiao ren	songjiaoren	ssjnrf	True	True	False	lishimingren	lishimingren	1266
+戈尔巴乔夫	ge er ba qiao fu	geerbaqiaofu	geerbaqnfu	True	True	False	lishimingren	lishimingren	1262
+张飞	zhang fei	zhangfei	vhfw	True	True	False	lishimingren	lishimingren	1259
+伏特	fu te	fute	fute	True	True	False	lishimingren	lishimingren	1252
+林则徐	lin ze xu	linzexu	lbzexu	True	True	False	lishimingren	lishimingren	1241
+爱迪生	ai di sheng	aidisheng	aidiug	True	True	False	lishimingren	lishimingren	1235
+康德	kang de	kangde	khde	True	True	False	lishimingren	lishimingren	1212
+刘备	liu bei	liubei	lqbw	True	True	False	lishimingren	lishimingren	1199
+罗生门	luo sheng men	luoshengmen	lougmf	True	True	False	lishimingren	lishimingren	1191
+司马迁	si ma qian	simaqian	simaqm	True	True	False	lishimingren	lishimingren	1156
+谷雨	gu yu	guyu	guyu	True	True	False	lishimingren	lishimingren	1149
+纳达尔	na da er	nadaer	nadaer	True	True	False	lishimingren	lishimingren	1132
+张之洞	zhang zhi dong	zhangzhidong	vhvids	True	True	False	lishimingren	lishimingren	1123
+迪奥	di ao	diao	diao	True	True	False	lishimingren	lishimingren	1100
+王羲之	wang xi zhi	wangxizhi	whxivi	True	True	False	lishimingren	lishimingren	1097
+伊藤	yi teng	yiteng	yitg	True	True	False	lishimingren	lishimingren	1059
+格雷	ge lei	gelei	gelw	True	True	False	lishimingren	lishimingren	1052
+元朗	yuan lang	yuanlang	yrlh	True	True	False	lishimingren	lishimingren	1033
+高阳	gao yang	gaoyang	gcyh	True	True	False	lishimingren	lishimingren	1032
+费德勒	fei de le	feidele	fwdele	True	True	False	lishimingren	lishimingren	1024
+周瑜	zhou yu	zhouyu	vzyu	True	True	False	lishimingren	lishimingren	1017
+李时珍	li shi zhen	lishizhen	liuivf	True	True	False	lishimingren	lishimingren	1010
+松本	song ben	songben	ssbf	True	True	False	lishimingren	lishimingren	977
+张狂	zhang kuang	zhangkuang	vhkl	True	True	False	lishimingren	lishimingren	967
+亚里士多德	ya li shi duo de	yalishiduode	yaliuidode	True	True	False	lishimingren	lishimingren	950
+呼来喝去	hu lai he qu	hulaihequ	huldhequ	True	True	True	idiom		0
+神不守舍	shen bu shou she	shenbushoushe	ufbuuzue	True	True	True	idiom		0
+明哲保身	ming zhe bao shen	mingzhebaoshen	mkvebcuf	True	True	True	idiom		0
+淫词秽语	yin ci hui yu	yincihuiyu	ybcihvyu	True	True	True	idiom		0
+引颈就戮	yin jing jiu lu	yinjingjiulu	ybjkjqlu	True	True	True	idiom		0
+大意失荆州	da yi shi jing zhou	dayishijingzhou	dayiuijkvz	True	True	True	idiom		0
+百废待兴	bai fei dai xing	baifeidaixing	bdfwddxk	True	True	True	idiom		0
+方枘圆凿	fang rui yuan zao	fangruiyuanzao	fhrvyrzc	True	True	True	idiom		0
+万马奔腾	wan ma ben teng	wanmabenteng	wjmabftg	True	True	True	idiom		0
+点金成铁	dian jin cheng tie	dianjinchengtie	dmjbigtp	True	True	True	idiom		0
+冤家路窄	yuan jia lu zhai	yuanjialuzhai	yrjxluvd	True	True	True	idiom		0
+破除迷信	po chu mi xin	pochumixin	poiumixb	True	True	True	idiom		0
+各就各位	ge jiu ge wei	gejiugewei	gejqgeww	True	True	True	idiom		0
+目无全牛	mu wu quan niu	muwuquanniu	muwuqrnq	True	True	True	idiom		0
+终而复始	zhong er fu shi	zhongerfushi	vserfuui	True	True	True	idiom		0
+九死一生	jiu si yi sheng	jiusiyisheng	jqsiyiug	True	True	True	idiom		0
+不负众望	bu fu zhong wang	bufuzhongwang	bufuvswh	True	True	True	idiom		0
+跑马圈地	pao ma quan di	paomaquandi	pcmaqrdi	True	True	True	idiom		0
+无可非议	wu ke fei yi	wukefeiyi	wukefwyi	True	True	True	idiom		0
+聊胜于无	liao sheng yu wu	liaoshengyuwu	lnugyuwu	True	True	True	idiom		0
+用武之地	yong wu zhi di	yongwuzhidi	yswuvidi	True	True	True	idiom		0
+亲如手足	qin ru shou zu	qinrushouzu	qbruuzzu	True	True	True	idiom		0
+胡编乱造	hu bian luan zao	hubianluanzao	hubmlrzc	True	True	True	idiom		0
+以虚带实	yi xu dai shi	yixudaishi	yixuddui	True	True	True	idiom		0
+十全十美	shi quan shi mei	shiquanshimei	uiqruimw	True	True	True	idiom		0
+高歌猛进	gao ge meng jin	gaogemengjin	gcgemgjb	True	True	True	idiom		0
+自上而下	zi shang er xia	zishangerxia	ziuherxx	True	True	True	idiom		0
+病急乱投医	bing ji luan tou yi	bingjiluantouyi	bkjilrtzyi	True	True	True	idiom		0
+不成功便成仁	bu cheng gong bian cheng ren	buchenggongbianchengren	buiggsbmigrf	True	True	True	idiom		0
+齿颊生香	chi jia sheng xiang	chijiashengxiang	iijxugxl	True	True	True	idiom		0
+臭气熏天	chou qi xun tian	chouqixuntian	izqixytm	True	True	True	idiom		0
+可遇不可求	ke yu bu ke qiu	keyubukeqiu	keyubukeqq	True	True	True	idiom		0
+指鹿为马	zhi lu wei ma	zhiluweima	viluwwma	True	True	True	idiom		0
+了然于胸	liao ran yu xiong	liaoranyuxiong	lnrjyuxs	True	True	True	idiom		0
+花天酒地	hua tian jiu di	huatianjiudi	hxtmjqdi	True	True	True	idiom		0
+公之于世	gong zhi yu shi	gongzhiyushi	gsviyuui	True	True	True	idiom		0
+破财免灾	po cai mian zai	pocaimianzai	pocdmmzd	True	True	True	idiom		0
+欺行霸市	qi hang ba shi	qihangbashi	qihhbaui	True	True	True	idiom		0
+谈情说爱	tan qing shuo ai	tanqingshuoai	tjqkuoai	True	True	True	idiom		0
+相形见绌	xiang xing jian chu	xiangxingjianchu	xlxkjmiu	True	True	True	idiom		0
+香味扑鼻	xiang wei pu bi	xiangweipubi	xlwwpubi	True	True	True	idiom		0
+空无所有	kong wu suo you	kongwusuoyou	kswusoyz	True	True	True	idiom		0
+不言自明	bu yan zi ming	buyanziming	buyjzimk	True	True	True	idiom		0
+不分伯仲	bu fen bo zhong	bufenbozhong	buffbovs	True	True	True	idiom		0
+礼崩乐坏	li beng yue huai	libengyuehuai	libgythk	True	True	True	idiom		0
+难以启齿	nan yi qi chi	nanyiqichi	njyiqiii	True	True	True	idiom		0
+映入眼帘	ying ru yan lian	yingruyanlian	ykruyjlm	True	True	True	idiom		0
+天下乌鸦一般黑	tian xia wu ya yi ban hei	tianxiawuyayibanhei	tmxxwuyayibjhw	True	True	True	idiom		0
+风雨同舟	feng yu tong zhou	fengyutongzhou	fgyutsvz	True	True	True	idiom		0
+平安无事	ping an wu shi	pinganwushi	pkanwuui	True	True	True	idiom		0
+如臂使指	ru bi shi zhi	rubishizhi	rubiuivi	True	True	True	idiom		0
+欺人太甚	qi ren tai shen	qirentaishen	qirftduf	True	True	True	idiom		0
+一言九鼎	yi yan jiu ding	yiyanjiuding	yiyjjqdk	True	True	True	idiom		0
+应机立断	ying ji li duan	yingjiliduan	ykjilidr	True	True	True	idiom		0
+宁缺毋滥	ning que wu lan	ningquewulan	nkqtwulj	True	True	True	idiom		0
+魂飞魄散	hun fei po san	hunfeiposan	hyfwposj	True	True	True	idiom		0
+感天动地	gan tian dong di	gantiandongdi	gjtmdsdi	True	True	True	idiom		0
+横空出世	heng kong chu shi	hengkongchushi	hgksiuui	True	True	True	idiom		0
+不问青红皂白	bu wen qing hong zao bai	buwenqinghongzaobai	buwfqkhszcbd	True	True	True	idiom		0
+豆蔻年华	dou kou nian hua	doukounianhua	dzkznmhx	True	True	True	idiom		0
+碧海青天	bi hai qing tian	bihaiqingtian	bihdqktm	True	True	True	idiom		0
+无依无靠	wu yi wu kao	wuyiwukao	wuyiwukc	True	True	True	idiom		0
+言不尽意	yan bu jin yi	yanbujinyi	yjbujbyi	True	True	True	idiom		0
+一钱如命	yi qian ru ming	yiqianruming	yiqmrumk	True	True	True	idiom		0
+名从主人	ming cong zhu ren	mingcongzhuren	mkcsvurf	True	True	True	idiom		0
+感情用事	gan qing yong shi	ganqingyongshi	gjqkysui	True	True	True	idiom		0
+真刀真枪	zhen dao zhen qiang	zhendaozhenqiang	vfdcvfql	True	True	True	idiom		0
+变化无常	bian hua wu chang	bianhuawuchang	bmhxwuih	True	True	True	idiom		0
+嫌贫爱富	xian pin ai fu	xianpinaifu	xmpbaifu	True	True	True	idiom		0
+声色犬马	sheng se quan ma	shengsequanma	ugseqrma	True	True	True	idiom		0
+见缝就钻	jian feng jiu zuan	jianfengjiuzuan	jmfgjqzr	True	True	True	idiom		0
+唾面自干	tuo mian zi gan	tuomianzigan	tommzigj	True	True	True	idiom		0
+孤苦伶仃	gu ku ling ding	gukulingding	gukulkdk	True	True	True	idiom		0
+疏不间亲	shu bu jian qin	shubujianqin	uubujmqb	True	True	True	idiom		0
+轻饶素放	qing rao su fang	qingraosufang	qkrcsufh	True	True	True	idiom		0
+铁齿铜牙	tie chi tong ya	tiechitongya	tpiitsya	True	True	True	idiom		0
+喜跃抃舞	xi yue bian wu	xiyuebianwu	xiytbmwu	True	True	True	idiom		0
+言行不一	yan xing bu yi	yanxingbuyi	yjxkbuyi	True	True	True	idiom		0
+漫天遍地	man tian bian di	mantianbiandi	mjtmbmdi	True	True	True	idiom		0
+颐养天年	yi yang tian nian	yiyangtiannian	yiyhtmnm	True	True	True	idiom		0
+云山雾罩	yun shan wu zhao	yunshanwuzhao	yyujwuvc	True	True	True	idiom		0
+羊质虎皮	yang zhi hu pi	yangzhihupi	yhvihupi	True	True	True	idiom		0
+问鼎轻重	wen ding qing zhong	wendingqingzhong	wfdkqkvs	True	True	True	idiom		0
+麟角凤觜	lin jiao feng zui	linjiaofengzui	lbjnfgzv	True	True	True	idiom		0
+一了百了	yi liao bai liao	yiliaobailiao	yilnbdln	True	True	True	idiom		0
+指桑骂槐	zhi sang ma huai	zhisangmahuai	vishmahk	True	True	True	idiom		0
+引蛇出洞	yin she chu dong	yinshechudong	ybueiuds	True	True	True	idiom		0
+期期艾艾	qi qi ai ai	qiqiaiai	qiqiaiai	True	True	True	idiom		0
+张冠李戴	zhang guan li dai	zhangguanlidai	vhgrlidd	True	True	True	idiom		0
+着手成春	zhuo shou cheng chun	zhuoshouchengchun	vouzigiy	True	True	True	idiom		0
+年少无知	nian shao wu zhi	nianshaowuzhi	nmucwuvi	True	True	True	idiom		0
+见风使舵	jian feng shi duo	jianfengshiduo	jmfguido	True	True	True	idiom		0
+凌乱不堪	ling luan bu kan	lingluanbukan	lklrbukj	True	True	True	idiom		0
+一望无垠	yi wang wu yin	yiwangwuyin	yiwhwuyb	True	True	True	idiom		0
+一丝一毫	yi si yi hao	yisiyihao	yisiyihc	True	True	True	idiom		0
+鳏寡孤独	guan gua gu du	guanguagudu	grgxgudu	True	True	True	idiom		0
+物是人非	wu shi ren fei	wushirenfei	wuuirffw	True	True	True	idiom		0
+年功加俸	nian gong jia feng	niangongjiafeng	nmgsjxfg	True	True	True	idiom		0
+左右两难	zuo you liang nan	zuoyouliangnan	zoyzllnj	True	True	True	idiom		0
+无话不谈	wu hua bu tan	wuhuabutan	wuhxbutj	True	True	True	idiom		0
+罪魁祸首	zui kui huo shou	zuikuihuoshou	zvkvhouz	True	True	True	idiom		0
+风流倜傥	feng liu ti tang	fengliutitang	fglqtith	True	True	True	idiom		0
+论功行赏	lun gong xing shang	lungongxingshang	lygsxkuh	True	True	True	idiom		0
+削足适履	xue zu shi lv	xuezushilv	xtzuuilv	True	True	True	idiom		0
+巧舌如簧	qiao she ru huang	qiaosheruhuang	qnueruhl	True	True	True	idiom		0
+如影随形	ru ying sui xing	ruyingsuixing	ruyksvxk	True	True	True	idiom		0
+兼收并蓄	jian shou bing xu	jianshoubingxu	jmuzbkxu	True	True	True	idiom		0
+求贤若渴	qiu xian ruo ke	qiuxianruoke	qqxmroke	True	True	True	idiom		0
+蜕化变质	tui hua bian zhi	tuihuabianzhi	tvhxbmvi	True	True	True	idiom		0
+囫囵吞枣	hu lun tun zao	huluntunzao	hulytyzc	True	True	True	idiom		0
+同甘共苦	tong gan gong ku	tonggangongku	tsgjgsku	True	True	True	idiom		0
+不见棺材不落泪	bu jian guan cai bu luo lei	bujianguancaibuluolei	bujmgrcdbulolw	True	True	True	idiom		0
+贵人多忘	gui ren duo wang	guirenduowang	gvrfdowh	True	True	True	idiom		0
+有头有尾	you tou you wei	youtouyouwei	yztzyzww	True	True	True	idiom		0
+阳光明媚	yang guang ming mei	yangguangmingmei	yhglmkmw	True	True	True	idiom		0
+高风峻节	gao feng jun jie	gaofengjunjie	gcfgjyjp	True	True	True	idiom		0
+众人拾柴火焰高	zhong ren shi chai huo yan gao	zhongrenshichaihuoyangao	vsrfuiidhoyjgc	True	True	True	idiom		0
+高处不胜寒	gao chu bu sheng han	gaochubushenghan	gciubuughj	True	True	True	idiom		0
+彼此彼此	bi ci bi ci	bicibici	bicibici	True	True	True	idiom		0
+人云亦云	ren yun yi yun	renyunyiyun	rfyyyiyy	True	True	True	idiom		0
+满城风雨	man cheng feng yu	manchengfengyu	mjigfgyu	True	True	True	idiom		0
+聊表心意	liao biao xin yi	liaobiaoxinyi	lnbnxbyi	True	True	True	idiom		0
+明珠暗投	ming zhu an tou	mingzhuantou	mkvuantz	True	True	True	idiom		0
+勃然大怒	bo ran da nu	borandanu	borjdanu	True	True	True	idiom		0
+展翅高飞	zhan chi gao fei	zhanchigaofei	vjiigcfw	True	True	True	idiom		0
+肝肠寸断	gan chang cun duan	ganchangcunduan	gjihcydr	True	True	True	idiom		0
+难解难分	nan jie nan fen	nanjienanfen	njjpnjff	True	True	True	idiom		0
+山长水远	shan chang shui yuan	shanchangshuiyuan	ujihuvyr	True	True	True	idiom		0
+志士仁人	zhi shi ren ren	zhishirenren	viuirfrf	True	True	True	idiom		0
+不胜其苦	bu sheng qi ku	bushengqiku	buugqiku	True	True	True	idiom		0
+兼善天下	jian shan tian xia	jianshantianxia	jmujtmxx	True	True	True	idiom		0
+单打独斗	dan da du dou	dandadudou	djdadudz	True	True	True	idiom		0
+当机立断	dang ji li duan	dangjiliduan	dhjilidr	True	True	True	idiom		0
+嫉恶如仇	ji e ru chou	jieruchou	jieeruiz	True	True	True	idiom		0
+无拘无束	wu ju wu shu	wujuwushu	wujuwuuu	True	True	True	idiom		0
+锦囊妙计	jin nang miao ji	jinnangmiaoji	jbnhmnji	True	True	True	idiom		0
+执迷不悟	zhi mi bu wu	zhimibuwu	vimibuwu	True	True	True	idiom		0
+言之凿凿	yan zhi zao zao	yanzhizaozao	yjvizczc	True	True	True	idiom		0
+不容小觑	bu rong xiao qu	burongxiaoqu	bursxnqu	True	True	True	idiom		0
+原形毕露	yuan xing bi lu	yuanxingbilu	yrxkbilu	True	True	True	idiom		0
+招风惹草	zhao feng re cao	zhaofengrecao	vcfgrecc	True	True	True	idiom		0
+岁月如梭	sui yue ru suo	suiyuerusuo	svytruso	True	True	True	idiom		0
+淑人君子	shu ren jun zi	shurenjunzi	uurfjyzi	True	True	True	idiom		0
+秋后算账	qiu hou suan zhang	qiuhousuanzhang	qqhzsrvh	True	True	True	idiom		0
+博文约礼	bo wen yue li	bowenyueli	bowfytli	True	True	True	idiom		0
+层峦叠嶂	ceng luan die zhang	cengluandiezhang	cglrdpvh	True	True	True	idiom		0
+上贼船	shang zei chuan	shangzeichuan	uhzwir	True	True	True	idiom		0
+寻根问底	xun gen wen di	xungenwendi	xygfwfdi	True	True	True	idiom		0
+甜言蜜语	tian yan mi yu	tianyanmiyu	tmyjmiyu	True	True	True	idiom		0
+伤筋动骨	shang jin dong gu	shangjindonggu	uhjbdsgu	True	True	True	idiom		0
+男尊女卑	nan zun nv bei	nanzunnvbei	njzynvbw	True	True	True	idiom		0
+万死不辞	wan si bu ci	wansibuci	wjsibuci	True	True	True	idiom		0
+傲慢无礼	ao man wu li	aomanwuli	aomjwuli	True	True	True	idiom		0
+放情丘壑	fang qing qiu he	fangqingqiuhe	fhqkqqhe	True	True	True	idiom		0
+睹物思人	du wu si ren	duwusiren	duwusirf	True	True	True	idiom		0
+丰衣足食	feng yi zu shi	fengyizushi	fgyizuui	True	True	True	idiom		0
+数见不鲜	shuo jian bu xian	shuojianbuxian	uojmbuxm	True	True	True	idiom		0
+转悲为喜	zhuan bei wei xi	zhuanbeiweixi	vrbwwwxi	True	True	True	idiom		0
+平平无奇	ping ping wu qi	pingpingwuqi	pkpkwuqi	True	True	True	idiom		0
+困兽犹斗	kun shou you dou	kunshouyoudou	kyuzyzdz	True	True	True	idiom		0
+视如敝屣	shi ru bi xi	shirubixi	uirubixi	True	True	True	idiom		0
+烟消云散	yan xiao yun san	yanxiaoyunsan	yjxnyysj	True	True	True	idiom		0
+看家本领	kan jia ben ling	kanjiabenling	kjjxbflk	True	True	True	idiom		0
+但说无妨	dan shuo wu fang	danshuowufang	djuowufh	True	True	True	idiom		0
+仗义执言	zhang yi zhi yan	zhangyizhiyan	vhyiviyj	True	True	True	idiom		0
+有始有终	you shi you zhong	youshiyouzhong	yzuiyzvs	True	True	True	idiom		0
+羞于启齿	xiu yu qi chi	xiuyuqichi	xqyuqiii	True	True	True	idiom		0
+以德报怨	yi de bao yuan	yidebaoyuan	yidebcyr	True	True	True	idiom		0
+含英咀华	han ying ju hua	hanyingjuhua	hjykjuhx	True	True	True	idiom		0
+不堪入耳	bu kan ru er	bukanruer	bukjruer	True	True	True	idiom		0
+成年累月	cheng nian lei yue	chengnianleiyue	ignmlwyt	True	True	True	idiom		0
+弃农经商	qi nong jing shang	qinongjingshang	qinsjkuh	True	True	True	idiom		0
+狼狈为奸	lang bei wei jian	langbeiweijian	lhbwwwjm	True	True	True	idiom		0
+光芒万丈	guang mang wan zhang	guangmangwanzhang	glmhwjvh	True	True	True	idiom		0
+丑妻近地家中宝	chou qi jin di jia zhong bao	chouqijindijiazhongbao	izqijbdijxvsbc	True	True	True	idiom		0
+老牛破车	lao niu po che	laoniupoche	lcnqpoie	True	True	True	idiom		0
+不撞南墙不回头	bu zhuang nan qiang bu hui tou	buzhuangnanqiangbuhuitou	buvlnjqlbuhvtz	True	True	True	idiom		0
+加官进爵	jia guan jin jue	jiaguanjinjue	jxgrjbjt	True	True	True	idiom		0
+口口声声	kou kou sheng sheng	koukoushengsheng	kzkzugug	True	True	True	idiom		0
+装点门面	zhuang dian men mian	zhuangdianmenmian	vldmmfmm	True	True	True	idiom		0
+忠肝义胆	zhong gan yi dan	zhongganyidan	vsgjyidj	True	True	True	idiom		0
+死不瞑目	si bu ming mu	sibumingmu	sibumkmu	True	True	True	idiom		0
+移花接木	yi hua jie mu	yihuajiemu	yihxjpmu	True	True	True	idiom		0
+坐井观天	zuo jing guan tian	zuojingguantian	zojkgrtm	True	True	True	idiom		0
+恶叉白赖	e cha bai lai	echabailai	eeiabdld	True	True	True	idiom		0
+孜孜以求	zi zi yi qiu	ziziyiqiu	ziziyiqq	True	True	True	idiom		0
+双进双出	shuang jin shuang chu	shuangjinshuangchu	uljbuliu	True	True	True	idiom		0
+一字不提	yi zi bu ti	yizibuti	yizibuti	True	True	True	idiom		0
+借古讽今	jie gu feng jin	jiegufengjin	jpgufgjb	True	True	True	idiom		0
+一概而论	yi gai er lun	yigaierlun	yigderly	True	True	True	idiom		0
+称心如意	chen xin ru yi	chenxinruyi	ifxbruyi	True	True	True	idiom		0
+东方不亮西方亮	dong fang bu liang xi fang liang	dongfangbuliangxifangliang	dsfhbullxifhll	True	True	True	idiom		0
+杯酒解怨	bei jiu jie yuan	beijiujieyuan	bwjqjpyr	True	True	True	idiom		0
+裹足不前	guo zu bu qian	guozubuqian	gozubuqm	True	True	True	idiom		0
+富商大贾	fu shang da gu	fushangdagu	fuuhdagu	True	True	True	idiom		0
+一窍不通	yi qiao bu tong	yiqiaobutong	yiqnbuts	True	True	True	idiom		0
+风雨晦冥	feng yu hui ming	fengyuhuiming	fgyuhvmk	True	True	True	idiom		0
+病民蛊国	bing min gu guo	bingminguguo	bkmbgugo	True	True	True	idiom		0
+滚油煎心	gun you jian xin	gunyoujianxin	gyyzjmxb	True	True	True	idiom		0
+俯首称臣	fu shou cheng chen	fushouchengchen	fuuzigif	True	True	True	idiom		0
+不啻天渊	bu chi tian yuan	buchitianyuan	buiitmyr	True	True	True	idiom		0
+正颜厉色	zheng yan li se	zhengyanlise	vgyjlise	True	True	True	idiom		0
+是非分明	shi fei fen ming	shifeifenming	uifwffmk	True	True	True	idiom		0
+挥洒自如	hui sa zi ru	huisaziru	hvsaziru	True	True	True	idiom		0
+招摇过市	zhao yao guo shi	zhaoyaoguoshi	vcycgoui	True	True	True	idiom		0
+情真意切	qing zhen yi qie	qingzhenyiqie	qkvfyiqp	True	True	True	idiom		0
+毁于一旦	hui yu yi dan	huiyuyidan	hvyuyidj	True	True	True	idiom		0
+冲口而出	chong kou er chu	chongkouerchu	iskzeriu	True	True	True	idiom		0
+翻箱倒柜	fan xiang dao gui	fanxiangdaogui	fjxldcgv	True	True	True	idiom		0
+活灵活现	huo ling huo xian	huolinghuoxian	holkhoxm	True	True	True	idiom		0
+客死异乡	ke si yi xiang	kesiyixiang	kesiyixl	True	True	True	idiom		0
+不甘后人	bu gan hou ren	buganhouren	bugjhzrf	True	True	True	idiom		0
+赤手空拳	chi shou kong quan	chishoukongquan	iiuzksqr	True	True	True	idiom		0
+殷忧启圣	yin you qi sheng	yinyouqisheng	ybyzqiug	True	True	True	idiom		0
+好男不跟女斗	hao nan bu gen nv dou	haonanbugennvdou	hcnjbugfnvdz	True	True	True	idiom		0
+其貌不扬	qi mao bu yang	qimaobuyang	qimcbuyh	True	True	True	idiom		0
+手到拈来	shou dao nian lai	shoudaonianlai	uzdcnmld	True	True	True	idiom		0
+爱理不理	ai li bu li	ailibuli	ailibuli	True	True	True	idiom		0
+失魂落魄	shi hun luo po	shihunluopo	uihylopo	True	True	True	idiom		0
+素昧平生	su mei ping sheng	sumeipingsheng	sumwpkug	True	True	True	idiom		0
+雁杳鱼沉	yan yao yu chen	yanyaoyuchen	yjycyuif	True	True	True	idiom		0
+有眼无珠	you yan wu zhu	youyanwuzhu	yzyjwuvu	True	True	True	idiom		0
+围魏救赵	wei wei jiu zhao	weiweijiuzhao	wwwwjqvc	True	True	True	idiom		0
+坐吃山空	zuo chi shan kong	zuochishankong	zoiiujks	True	True	True	idiom		0
+著作等身	zhu zuo deng shen	zhuzuodengshen	vuzodguf	True	True	True	idiom		0
+后会无期	hou hui wu qi	houhuiwuqi	hzhvwuqi	True	True	True	idiom		0
+万古长新	wan gu chang xin	wanguchangxin	wjguihxb	True	True	True	idiom		0
+以夷制夷	yi yi zhi yi	yiyizhiyi	yiyiviyi	True	True	True	idiom		0
+搔首弄姿	sao shou nong zi	saoshounongzi	scuznszi	True	True	True	idiom		0
+眼瞎耳聋	yan xia er long	yanxiaerlong	yjxxerls	True	True	True	idiom		0
+听天安命	ting tian an ming	tingtiananming	tktmanmk	True	True	True	idiom		0
+蚍蜉撼树	pi fu han shu	pifuhanshu	pifuhjuu	True	True	True	idiom		0
+五光十色	wu guang shi se	wuguangshise	wugluise	True	True	True	idiom		0
+喜结良缘	xi jie liang yuan	xijieliangyuan	xijpllyr	True	True	True	idiom		0
+黯然神伤	an ran shen shang	anranshenshang	anrjufuh	True	True	True	idiom		0
+大动肝火	da dong gan huo	dadongganhuo	dadsgjho	True	True	True	idiom		0
+善罢甘休	shan ba gan xiu	shanbaganxiu	ujbagjxq	True	True	True	idiom		0
+不可抗拒	bu ke kang ju	bukekangju	bukekhju	True	True	True	idiom		0
+稳操胜券	wen cao sheng quan	wencaoshengquan	wfccugqr	True	True	True	idiom		0
+更深人静	geng shen ren jing	gengshenrenjing	ggufrfjk	True	True	True	idiom		0
+芙蓉出水	fu rong chu shui	furongchushui	fursiuuv	True	True	True	idiom		0
+天南地北	tian nan di bei	tiannandibei	tmnjdibw	True	True	True	idiom		0
+盘龙卧虎	pan long wo hu	panlongwohu	pjlswohu	True	True	True	idiom		0
+良心发现	liang xin fa xian	liangxinfaxian	llxbfaxm	True	True	True	idiom		0
+神乎其技	shen hu qi ji	shenhuqiji	ufhuqiji	True	True	True	idiom		0
+待价而沽	dai jia er gu	daijiaergu	ddjxergu	True	True	True	idiom		0
+罄竹难书	qing zhu nan shu	qingzhunanshu	qkvunjuu	True	True	True	idiom		0
+替天行道	ti tian xing dao	titianxingdao	titmxkdc	True	True	True	idiom		0
+怙恶不悛	hu e bu quan	huebuquan	hueebuqr	True	True	True	idiom		0
+事后聪明	shi hou cong ming	shihoucongming	uihzcsmk	True	True	True	idiom		0
+轻手轻脚	qing shou qing jiao	qingshouqingjiao	qkuzqkjn	True	True	True	idiom		0
+生死有命	sheng si you ming	shengsiyouming	ugsiyzmk	True	True	True	idiom		0
+群起而攻之	qun qi er gong zhi	qunqiergongzhi	qyqiergsvi	True	True	True	idiom		0
+完璧归赵	wan bi gui zhao	wanbiguizhao	wjbigvvc	True	True	True	idiom		0
+车到山前必有路	che dao shan qian bi you lu	chedaoshanqianbiyoulu	iedcujqmbiyzlu	True	True	True	idiom		0
+以汤沃沸	yi tang wo fei	yitangwofei	yithwofw	True	True	True	idiom		0
+表里如一	biao li ru yi	biaoliruyi	bnliruyi	True	True	True	idiom		0
+寿比南山	shou bi nan shan	shoubinanshan	uzbinjuj	True	True	True	idiom		0
+狐假虎威	hu jia hu wei	hujiahuwei	hujxhuww	True	True	True	idiom		0
+万里江山	wan li jiang shan	wanlijiangshan	wjlijluj	True	True	True	idiom		0
+破罐破摔	po guan po shuai	poguanposhuai	pogrpouk	True	True	True	idiom		0
+吴下阿蒙	wu xia a meng	wuxiaameng	wuxxaamg	True	True	True	idiom		0
+举步维艰	ju bu wei jian	jubuweijian	jubuwwjm	True	True	True	idiom		0
+绝世佳人	jue shi jia ren	jueshijiaren	jtuijxrf	True	True	True	idiom		0
+趁人之危	chen ren zhi wei	chenrenzhiwei	ifrfviww	True	True	True	idiom		0
+日久岁深	ri jiu sui shen	rijiusuishen	rijqsvuf	True	True	True	idiom		0
+愁肠百结	chou chang bai jie	chouchangbaijie	izihbdjp	True	True	True	idiom		0
+打情骂俏	da qing ma qiao	daqingmaqiao	daqkmaqn	True	True	True	idiom		0
+旧愁新恨	jiu chou xin hen	jiuchouxinhen	jqizxbhf	True	True	True	idiom		0
+胸有城府	xiong you cheng fu	xiongyouchengfu	xsyzigfu	True	True	True	idiom		0
+招兵买马	zhao bing mai ma	zhaobingmaima	vcbkmdma	True	True	True	idiom		0
+扪心无愧	men xin wu kui	menxinwukui	mfxbwukv	True	True	True	idiom		0
+心惊胆战	xin jing dan zhan	xinjingdanzhan	xbjkdjvj	True	True	True	idiom		0
+有征无战	you zheng wu zhan	youzhengwuzhan	yzvgwuvj	True	True	True	idiom		0
+率兽食人	shuai shou shi ren	shuaishoushiren	ukuzuirf	True	True	True	idiom		0
+悔之无及	hui zhi wu ji	huizhiwuji	hvviwuji	True	True	True	idiom		0
+酒池肉林	jiu chi rou lin	jiuchiroulin	jqiirzlb	True	True	True	idiom		0
+鱼目混珠	yu mu hun zhu	yumuhunzhu	yumuhyvu	True	True	True	idiom		0
+福如东海	fu ru dong hai	furudonghai	furudshd	True	True	True	idiom		0
+胸无城府	xiong wu cheng fu	xiongwuchengfu	xswuigfu	True	True	True	idiom		0
+山穷水尽	shan qiong shui jin	shanqiongshuijin	ujqsuvjb	True	True	True	idiom		0
+青云直上	qing yun zhi shang	qingyunzhishang	qkyyviuh	True	True	True	idiom		0
+相视而笑	xiang shi er xiao	xiangshierxiao	xluierxn	True	True	True	idiom		0
+落井下石	luo jing xia shi	luojingxiashi	lojkxxui	True	True	True	idiom		0
+切中时病	qie zhong shi bing	qiezhongshibing	qpvsuibk	True	True	True	idiom		0
+巧诈不如拙诚	qiao zha bu ru zhuo cheng	qiaozhaburuzhuocheng	qnvaburuvoig	True	True	True	idiom		0
+发愤图强	fa fen tu qiang	fafentuqiang	fafftuql	True	True	True	idiom		0
+一掷千金	yi zhi qian jin	yizhiqianjin	yiviqmjb	True	True	True	idiom		0
+罗雀掘鼠	luo que jue shu	luoquejueshu	loqtjtuu	True	True	True	idiom		0
+义愤填胸	yi fen tian xiong	yifentianxiong	yifftmxs	True	True	True	idiom		0
+开锣喝道	kai luo he dao	kailuohedao	kdlohedc	True	True	True	idiom		0
+吃粮不管事	chi liang bu guan shi	chiliangbuguanshi	iillbugrui	True	True	True	idiom		0
+功德无量	gong de wu liang	gongdewuliang	gsdewull	True	True	True	idiom		0
+涓埃之力	juan ai zhi li	juanaizhili	jraivili	True	True	True	idiom		0
+不偏不倚	bu pian bu yi	bupianbuyi	bupmbuyi	True	True	True	idiom		0
+高不成低不就	gao bu cheng di bu jiu	gaobuchengdibujiu	gcbuigdibujq	True	True	True	idiom		0
+清风两袖	qing feng liang xiu	qingfengliangxiu	qkfgllxq	True	True	True	idiom		0
+不计前嫌	bu ji qian xian	bujiqianxian	bujiqmxm	True	True	True	idiom		0
+涕泪交流	ti lei jiao liu	tileijiaoliu	tilwjnlq	True	True	True	idiom		0
+万寿无疆	wan shou wu jiang	wanshouwujiang	wjuzwujl	True	True	True	idiom		0
+伤风败俗	shang feng bai su	shangfengbaisu	uhfgbdsu	True	True	True	idiom		0
+上气不接下气	shang qi bu jie xia qi	shangqibujiexiaqi	uhqibujpxxqi	True	True	True	idiom		0
+无可救药	wu ke jiu yao	wukejiuyao	wukejqyc	True	True	True	idiom		0
+百无禁忌	bai wu jin ji	baiwujinji	bdwujbji	True	True	True	idiom		0
+前所未闻	qian suo wei wen	qiansuoweiwen	qmsowwwf	True	True	True	idiom		0
+说到做到	shuo dao zuo dao	shuodaozuodao	uodczodc	True	True	True	idiom		0
+断壁残垣	duan bi can yuan	duanbicanyuan	drbicjyr	True	True	True	idiom		0
+适逢其会	shi feng qi hui	shifengqihui	uifgqihv	True	True	True	idiom		0
+人言籍籍	ren yan ji ji	renyanjiji	rfyjjiji	True	True	True	idiom		0
+锄强扶弱	chu qiang fu ruo	chuqiangfuruo	iuqlfuro	True	True	True	idiom		0
+危如累卵	wei ru lei luan	weiruleiluan	wwrulwlr	True	True	True	idiom		0
+一命呜呼	yi ming wu hu	yimingwuhu	yimkwuhu	True	True	True	idiom		0
+枕冷衾寒	zhen leng qin han	zhenlengqinhan	vflgqbhj	True	True	True	idiom		0
+有气无力	you qi wu li	youqiwuli	yzqiwuli	True	True	True	idiom		0
+时势造英雄	shi shi zao ying xiong	shishizaoyingxiong	uiuizcykxs	True	True	True	idiom		0
+半通不通	ban tong bu tong	bantongbutong	bjtsbuts	True	True	True	idiom		0
+血脉偾张	xue mai fen zhang	xuemaifenzhang	xtmdffvh	True	True	True	idiom		0
+蓬户瓮牖	peng hu weng you	penghuwengyou	pghuwgyz	True	True	True	idiom		0
+积劳成疾	ji lao cheng ji	jilaochengji	jilcigji	True	True	True	idiom		0
+大惊失色	da jing shi se	dajingshise	dajkuise	True	True	True	idiom		0
+转面无情	zhuan mian wu qing	zhuanmianwuqing	vrmmwuqk	True	True	True	idiom		0
+海阔天空	hai kuo tian kong	haikuotiankong	hdkotmks	True	True	True	idiom		0
+夕阳西下	xi yang xi xia	xiyangxixia	xiyhxixx	True	True	True	idiom		0
+覆水难收	fu shui nan shou	fushuinanshou	fuuvnjuz	True	True	True	idiom		0
+功名利禄	gong ming li lu	gongminglilu	gsmklilu	True	True	True	idiom		0
+不可收拾	bu ke shou shi	bukeshoushi	bukeuzui	True	True	True	idiom		0
+封妻荫子	feng qi yin zi	fengqiyinzi	fgqiybzi	True	True	True	idiom		0
+诚惶诚恐	cheng huang cheng kong	chenghuangchengkong	ighligks	True	True	True	idiom		0
+良辰美景	liang chen mei jing	liangchenmeijing	llifmwjk	True	True	True	idiom		0
+孤魂野鬼	gu hun ye gui	guhunyegui	guhyyegv	True	True	True	idiom		0
+鬼斧神工	gui fu shen gong	guifushengong	gvfuufgs	True	True	True	idiom		0
+井底之蛙	jing di zhi wa	jingdizhiwa	jkdiviwa	True	True	True	idiom		0
+喋喋不休	die die bu xiu	diediebuxiu	dpdpbuxq	True	True	True	idiom		0
+枕戈寝甲	zhen ge qin jia	zhengeqinjia	vfgeqbjx	True	True	True	idiom		0
+海枯石烂	hai ku shi lan	haikushilan	hdkuuilj	True	True	True	idiom		0
+海市蜃楼	hai shi shen lou	haishishenlou	hduiuflz	True	True	True	idiom		0
+酒逢知己千杯少	jiu feng zhi ji qian bei shao	jiufengzhijiqianbeishao	jqfgvijiqmbwuc	True	True	True	idiom		0
+言之无物	yan zhi wu wu	yanzhiwuwu	yjviwuwu	True	True	True	idiom		0
+逍遥自得	xiao yao zi de	xiaoyaozide	xnyczide	True	True	True	idiom		0
+不识高低	bu shi gao di	bushigaodi	buuigcdi	True	True	True	idiom		0
+大义灭亲	da yi mie qin	dayimieqin	dayimpqb	True	True	True	idiom		0
+畏首畏尾	wei shou wei wei	weishouweiwei	wwuzwwww	True	True	True	idiom		0
+重男轻女	zhong nan qing nv	zhongnanqingnv	vsnjqknv	True	True	True	idiom		0
+万头攒动	wan tou cuan dong	wantoucuandong	wjtzcrds	True	True	True	idiom		0
+一哄而散	yi hong er san	yihongersan	yihsersj	True	True	True	idiom		0
+天公不作美	tian gong bu zuo mei	tiangongbuzuomei	tmgsbuzomw	True	True	True	idiom		0
+入土为安	ru tu wei an	rutuweian	rutuwwan	True	True	True	idiom		0
+捷报频传	jie bao pin chuan	jiebaopinchuan	jpbcpbir	True	True	True	idiom		0
+金盆洗手	jin pen xi shou	jinpenxishou	jbpfxiuz	True	True	True	idiom		0
+波谲云诡	bo jue yun gui	bojueyungui	bojtyygv	True	True	True	idiom		0
+调虎离山	diao hu li shan	diaohulishan	dnhuliuj	True	True	True	idiom		0
+大吵大闹	da chao da nao	dachaodanao	daicdanc	True	True	True	idiom		0
+欣喜若狂	xin xi ruo kuang	xinxiruokuang	xbxirokl	True	True	True	idiom		0
+胡诌八扯	hu zhou ba che	huzhoubache	huvzbaie	True	True	True	idiom		0
+乐于助人	le yu zhu ren	leyuzhuren	leyuvurf	True	True	True	idiom		0
+敬惜字纸	jing xi zi zhi	jingxizizhi	jkxizivi	True	True	True	idiom		0
+蹈常袭故	dao chang xi gu	daochangxigu	dcihxigu	True	True	True	idiom		0
+灯红酒绿	deng hong jiu lv	denghongjiulv	dghsjqlv	True	True	True	idiom		0
+先入为主	xian ru wei zhu	xianruweizhu	xmruwwvu	True	True	True	idiom		0
+明知故问	ming zhi gu wen	mingzhiguwen	mkviguwf	True	True	True	idiom		0
+大惑不解	da huo bu jie	dahuobujie	dahobujp	True	True	True	idiom		0
+害人不浅	hai ren bu qian	hairenbuqian	hdrfbuqm	True	True	True	idiom		0
+抱恨终天	bao hen zhong tian	baohenzhongtian	bchfvstm	True	True	True	idiom		0
+挂一漏万	gua yi lou wan	guayilouwan	gxyilzwj	True	True	True	idiom		0
+偷偷摸摸	tou tou mo mo	toutoumomo	tztzmomo	True	True	True	idiom		0
+列祖列宗	lie zu lie zong	liezuliezong	lpzulpzs	True	True	True	idiom		0
+怯声怯气	qie sheng qie qi	qieshengqieqi	qpugqpqi	True	True	True	idiom		0
+挖肉补疮	wa rou bu chuang	waroubuchuang	warzbuil	True	True	True	idiom		0
+如临深渊	ru lin shen yuan	rulinshenyuan	rulbufyr	True	True	True	idiom		0
+案甲休兵	an jia xiu bing	anjiaxiubing	anjxxqbk	True	True	True	idiom		0
+听之任之	ting zhi ren zhi	tingzhirenzhi	tkvirfvi	True	True	True	idiom		0
+少见多怪	shao jian duo guai	shaojianduoguai	ucjmdogk	True	True	True	idiom		0
+好汉不吃眼前亏	hao han bu chi yan qian kui	haohanbuchiyanqiankui	hchjbuiiyjqmkv	True	True	True	idiom		0
+赴汤蹈火	fu tang dao huo	futangdaohuo	futhdcho	True	True	True	idiom		0
+百善孝为先	bai shan xiao wei xian	baishanxiaoweixian	bdujxnwwxm	True	True	True	idiom		0
+自视清高	zi shi qing gao	zishiqinggao	ziuiqkgc	True	True	True	idiom		0
+竹马之交	zhu ma zhi jiao	zhumazhijiao	vumavijn	True	True	True	idiom		0
+任人唯亲	ren ren wei qin	renrenweiqin	rfrfwwqb	True	True	True	idiom		0
+地狭人稠	di xia ren chou	dixiarenchou	dixxrfiz	True	True	True	idiom		0
+一醉方休	yi zui fang xiu	yizuifangxiu	yizvfhxq	True	True	True	idiom		0
+烽烟四起	feng yan si qi	fengyansiqi	fgyjsiqi	True	True	True	idiom		0
+积于忽微	ji yu hu wei	jiyuhuwei	jiyuhuww	True	True	True	idiom		0
+打落水狗	da luo shui gou	daluoshuigou	dalouvgz	True	True	True	idiom		0
+为仁不富	wei ren bu fu	weirenbufu	wwrfbufu	True	True	True	idiom		0
+龙生九子	long sheng jiu zi	longshengjiuzi	lsugjqzi	True	True	True	idiom		0
+看人行事	kan ren xing shi	kanrenxingshi	kjrfxkui	True	True	True	idiom		0
+后院起火	hou yuan qi huo	houyuanqihuo	hzyrqiho	True	True	True	idiom		0
+坐观成败	zuo guan cheng bai	zuoguanchengbai	zogrigbd	True	True	True	idiom		0
+何乐不为	he le bu wei	helebuwei	helebuww	True	True	True	idiom		0
+血气方刚	xue qi fang gang	xueqifanggang	xtqifhgh	True	True	True	idiom		0
+寒窗	han chuang	hanchuang	hjil	True	True	True	idiom		0
+木讷寡言	mu ne gua yan	muneguayan	munegxyj	True	True	True	idiom		0
+旁观者清	pang guan zhe qing	pangguanzheqing	phgrveqk	True	True	True	idiom		0
+一箭之仇	yi jian zhi chou	yijianzhichou	yijmviiz	True	True	True	idiom		0
+面色如土	mian se ru tu	mianserutu	mmserutu	True	True	True	idiom		0
+师出无名	shi chu wu ming	shichuwuming	uiiuwumk	True	True	True	idiom		0
+快马加鞭	kuai ma jia bian	kuaimajiabian	kkmajxbm	True	True	True	idiom		0
+朝秦暮楚	zhao qin mu chu	zhaoqinmuchu	vcqbmuiu	True	True	True	idiom		0
+缚鸡之力	fu ji zhi li	fujizhili	fujivili	True	True	True	idiom		0
+垂死挣扎	chui si zheng zha	chuisizhengzha	ivsivgva	True	True	True	idiom		0
+雕栏玉砌	diao lan yu qi	diaolanyuqi	dnljyuqi	True	True	True	idiom		0
+不恤人言	bu xu ren yan	buxurenyan	buxurfyj	True	True	True	idiom		0
+奉为圭臬	feng wei gui nie	fengweiguinie	fgwwgvnp	True	True	True	idiom		0
+束手就擒	shu shou jiu qin	shushoujiuqin	uuuzjqqb	True	True	True	idiom		0
+左顾右盼	zuo gu you pan	zuoguyoupan	zoguyzpj	True	True	True	idiom		0
+青出于蓝而胜于蓝	qing chu yu lan er sheng yu lan	qingchuyulanershengyulan	qkiuyuljerugyulj	True	True	True	idiom		0
+舍生忘死	she sheng wang si	sheshengwangsi	ueugwhsi	True	True	True	idiom		0
+口蜜腹剑	kou mi fu jian	koumifujian	kzmifujm	True	True	True	idiom		0
+百闻不如一见	bai wen bu ru yi jian	baiwenburuyijian	bdwfburuyijm	True	True	True	idiom		0
+卑鄙无耻	bei bi wu chi	beibiwuchi	bwbiwuii	True	True	True	idiom		0
+择善而从	ze shan er cong	zeshanercong	zeujercs	True	True	True	idiom		0
+自我吹嘘	zi wo chui xu	ziwochuixu	ziwoivxu	True	True	True	idiom		0
+佛口蛇心	fo kou she xin	fokoushexin	fokzuexb	True	True	True	idiom		0
+灵丹妙药	ling dan miao yao	lingdanmiaoyao	lkdjmnyc	True	True	True	idiom		0
+日落西山	ri luo xi shan	riluoxishan	riloxiuj	True	True	True	idiom		0
+方兴未已	fang xing wei yi	fangxingweiyi	fhxkwwyi	True	True	True	idiom		0
+熟能生巧	shu neng sheng qiao	shunengshengqiao	uungugqn	True	True	True	idiom		0
+双宿双飞	shuang su shuang fei	shuangsushuangfei	ulsuulfw	True	True	True	idiom		0
+风流韵事	feng liu yun shi	fengliuyunshi	fglqyyui	True	True	True	idiom		0
+头痛欲裂	tou tong yu lie	toutongyulie	tztsyulp	True	True	True	idiom		0
+渺乎其微	miao hu qi wei	miaohuqiwei	mnhuqiww	True	True	True	idiom		0
+如蛆附骨	ru qu fu gu	ruqufugu	ruqufugu	True	True	True	idiom		0
+揽辔澄清	lan pei cheng qing	lanpeichengqing	ljpwigqk	True	True	True	idiom		0
+自说自话	zi shuo zi hua	zishuozihua	ziuozihx	True	True	True	idiom		0
+黄金时间	huang jin shi jian	huangjinshijian	hljbuijm	True	True	True	idiom		0
+头角峥嵘	tou jiao zheng rong	toujiaozhengrong	tzjnvgrs	True	True	True	idiom		0
+吴头楚尾	wu tou chu wei	wutouchuwei	wutziuww	True	True	True	idiom		0
+桃腮粉脸	tao sai fen lian	taosaifenlian	tcsdfflm	True	True	True	idiom		0
+投缳自缢	tou huan zi yi	touhuanziyi	tzhrziyi	True	True	True	idiom		0
+鸿毛泰山	hong mao tai shan	hongmaotaishan	hsmctduj	True	True	True	idiom		0
+安闲自在	an xian zi zai	anxianzizai	anxmzizd	True	True	True	idiom		0
+酒肉朋友	jiu rou peng you	jiuroupengyou	jqrzpgyz	True	True	True	idiom		0
+层见叠出	ceng xian die chu	cengxiandiechu	cgxmdpiu	True	True	True	idiom		0
+暮色苍茫	mu se cang mang	musecangmang	musechmh	True	True	True	idiom		0
+才貌双全	cai mao shuang quan	caimaoshuangquan	cdmculqr	True	True	True	idiom		0
+舞文弄墨	wu wen nong mo	wuwennongmo	wuwfnsmo	True	True	True	idiom		0
+无地自容	wu di zi rong	wudizirong	wudizirs	True	True	True	idiom		0
+苦思冥想	ku si ming xiang	kusimingxiang	kusimkxl	True	True	True	idiom		0
+青天霹雳	qing tian pi li	qingtianpili	qktmpili	True	True	True	idiom		0
+从中作梗	cong zhong zuo geng	congzhongzuogeng	csvszogg	True	True	True	idiom		0
+心房颤动	xin fang chan dong	xinfangchandong	xbfhijds	True	True	False	phrase		0
+陪审员	pei shen yuan	peishenyuan	pwufyr	True	True	False	phrase		0
+制药企业	zhi yao qi ye	zhiyaoqiye	viycqiye	True	True	False	phrase		0
+沱沱河	tuo tuo he	tuotuohe	totohe	True	True	False	phrase		0
+潜水夫病	qian shui fu bing	qianshuifubing	qmuvfubk	True	True	False	phrase		0
+扎扎实实	zha zha shi shi	zhazhashishi	vavauiui	True	True	False	phrase		0
+支配力	zhi pei li	zhipeili	vipwli	True	True	False	phrase		0
+按摩棒	an mo bang	anmobang	anmobh	True	True	False	phrase		0
+拥挤不堪	yong ji bu kan	yongjibukan	ysjibukj	True	True	False	phrase		0
+寄存处	ji cun chu	jicunchu	jicyiu	True	True	False	phrase		0
+信息化	xin xi hua	xinxihua	xbxihx	True	True	False	phrase		0
+家庭暴力	jia ting bao li	jiatingbaoli	jxtkbcli	True	True	False	phrase		0
+删简压缩	shan jian ya suo	shanjianyasuo	ujjmyaso	True	True	False	phrase		0
+旅行团	lv xing tuan	lvxingtuan	lvxktr	True	True	False	phrase		0
+电晶体	dian jing ti	dianjingti	dmjkti	True	True	False	phrase		0
+威克岛	wei ke dao	weikedao	wwkedc	True	True	False	phrase		0
+懒洋洋	lan yang yang	lanyangyang	ljyhyh	True	True	False	phrase		0
+布拉索夫	bu la suo fu	bulasuofu	bulasofu	True	True	False	phrase		0
+醛固酮	quan gu tong	quangutong	qrguts	True	True	False	phrase		0
+马其顿	ma qi dun	maqidun	maqidy	True	True	False	phrase		0
+异病同治	yi bing tong zhi	yibingtongzhi	yibktsvi	True	True	False	phrase		0
+数学物理	shu xue wu li	shuxuewuli	uuxtwuli	True	True	False	phrase		0
+阿里郎	a li lang	alilang	aalilh	True	True	False	phrase		0
+阿尔及尔	a er ji er	aerjier	aaerjier	True	True	False	phrase		0
+巡捕房	xun bu fang	xunbufang	xybufh	True	True	False	phrase		0
+作风正派	zuo feng zheng pai	zuofengzhengpai	zofgvgpd	True	True	False	phrase		0
+不景气	bu jing qi	bujingqi	bujkqi	True	True	False	phrase		0
+一时半霎	yi shi ban sha	yishibansha	yiuibjua	True	True	False	phrase		0
+套中人	tao zhong ren	taozhongren	tcvsrf	True	True	False	phrase		0
+反式脂肪	fan shi zhi fang	fanshizhifang	fjuivifh	True	True	False	phrase		0
+检测器	jian ce qi	jianceqi	jmceqi	True	True	False	phrase		0
+龙山文化	long shan wen hua	longshanwenhua	lsujwfhx	True	True	False	phrase		0
+老司机	lao si ji	laosiji	lcsiji	True	True	False	phrase		0
+取景框	qu jing kuang	qujingkuang	qujkkl	True	True	False	phrase		0
+月台票	yue tai piao	yuetaipiao	yttdpn	True	True	False	phrase		0
+与时俱进	yu shi ju jin	yushijujin	yuuijujb	True	True	False	phrase		0
+无限期	wu xian qi	wuxianqi	wuxmqi	True	True	False	phrase		0
+植树造林	zhi shu zao lin	zhishuzaolin	viuuzclb	True	True	False	phrase		0
+喇叭裙	la ba qun	labaqun	labaqy	True	True	False	phrase		0
+嘴巴子	zui ba zi	zuibazi	zvbazi	True	True	False	phrase		0
+脑力劳动	nao li lao dong	naolilaodong	nclilcds	True	True	False	phrase		0
+得益于	de yi yu	deyiyu	deyiyu	True	True	False	phrase		0
+开车人	kai che ren	kaicheren	kdierf	True	True	False	phrase		0
+偶联反应	ou lian fan ying	oulianfanying	oulmfjyk	True	True	False	phrase		0
+干脆利落	gan cui li luo	gancuililuo	gjcvlilo	True	True	False	phrase		0
+沙漠化	sha mo hua	shamohua	uamohx	True	True	False	phrase		0
+领角鸮	ling jiao xiao	lingjiaoxiao	lkjnxn	True	True	False	phrase		0
+不待说	bu dai shuo	budaishuo	budduo	True	True	False	phrase		0
+标准状态	biao zhun zhuang tai	biaozhunzhuangtai	bnvyvltd	True	True	False	phrase		0
+吃不住	chi bu zhu	chibuzhu	iibuvu	True	True	False	phrase		0
+佳丽酿	jia li niang	jialiniang	jxlinl	True	True	False	phrase		0
+弯曲度	wan qu du	wanqudu	wjqudu	True	True	False	phrase		0
+泡泡纱	pao pao sha	paopaosha	pcpcua	True	True	False	phrase		0
+东道主	dong dao zhu	dongdaozhu	dsdcvu	True	True	False	phrase		0
+思密达	si mi da	simida	simida	True	True	False	phrase		0
+拉沙病毒	la sha bing du	lashabingdu	lauabkdu	True	True	False	phrase		0
+硬着陆	ying zhuo lu	yingzhuolu	ykvolu	True	True	False	phrase		0
+压蒜器	ya suan qi	yasuanqi	yasrqi	True	True	False	phrase		0
+传心术	chuan xin shu	chuanxinshu	irxbuu	True	True	False	phrase		0
+岩浆岩	yan jiang yan	yanjiangyan	yjjlyj	True	True	False	phrase		0
+花生酱	hua sheng jiang	huashengjiang	hxugjl	True	True	False	phrase		0
+球面度	qiu mian du	qiumiandu	qqmmdu	True	True	False	phrase		0
+周期系	zhou qi xi	zhouqixi	vzqixi	True	True	False	phrase		0
+大家闺秀	da jia gui xiu	dajiaguixiu	dajxgvxq	True	True	False	phrase		0
+彭博社	peng bo she	pengboshe	pgboue	True	True	False	phrase		0
+从心所欲	cong xin suo yu	congxinsuoyu	csxbsoyu	True	True	False	phrase		0
+倒计时	dao ji shi	daojishi	dcjiui	True	True	False	phrase		0
+赞美诗	zan mei shi	zanmeishi	zjmwui	True	True	False	phrase		0
+荤笑话	hun xiao hua	hunxiaohua	hyxnhx	True	True	False	phrase		0
+曲霉毒素	qu mei du su	qumeidusu	qumwdusu	True	True	False	phrase		0
+聊以解闷	liao yi jie men	liaoyijiemen	lnyijpmf	True	True	False	phrase		0
+收票员	shou piao yuan	shoupiaoyuan	uzpnyr	True	True	False	phrase		0
+触控点	chu kong dian	chukongdian	iuksdm	True	True	False	phrase		0
+梳妆台	shu zhuang tai	shuzhuangtai	uuvltd	True	True	False	phrase		0
+稀松平常	xi song ping chang	xisongpingchang	xisspkih	True	True	False	phrase		0
+诺贝尔奖	nuo bei er jiang	nuobeierjiang	nobwerjl	True	True	False	phrase		0
+生态旅游	sheng tai lv you	shengtailvyou	ugtdlvyz	True	True	False	phrase		0
+急性子	ji xing zi	jixingzi	jixkzi	True	True	False	phrase		0
+火山豆	huo shan dou	huoshandou	houjdz	True	True	False	phrase		0
+青藏线	qing zang xian	qingzangxian	qkzhxm	True	True	False	phrase		0
+鄂托克	e tuo ke	etuoke	eetoke	True	True	False	phrase		0
+赚吆喝	zhuan yao he	zhuanyaohe	vryche	True	True	False	phrase		0
+柳橙汁	liu cheng zhi	liuchengzhi	lqigvi	True	True	False	phrase		0
+人身攻击	ren shen gong ji	renshengongji	rfufgsji	True	True	False	phrase		0
+四号电池	si hao dian chi	sihaodianchi	sihcdmii	True	True	False	phrase		0
+事到如今	shi dao ru jin	shidaorujin	uidcrujb	True	True	False	phrase		0
+毛泽东选集	mao ze dong xuan ji	maozedongxuanji	mczedsxrji	True	True	False	phrase		0
+杂牌军	za pai jun	zapaijun	zapdjy	True	True	False	phrase		0
+信号台	xin hao tai	xinhaotai	xbhctd	True	True	False	phrase		0
+铁了心	tie le xin	tielexin	tplexb	True	True	False	phrase		0
+牙釉质	ya you zhi	yayouzhi	yayzvi	True	True	False	phrase		0
+故态复萌	gu tai fu meng	gutaifumeng	gutdfumg	True	True	False	phrase		0
+审判庭	shen pan ting	shenpanting	ufpjtk	True	True	False	phrase		0
+绞肉机	jiao rou ji	jiaorouji	jnrzji	True	True	False	phrase		0
+三次方	san ci fang	sancifang	sjcifh	True	True	False	phrase		0
+对外政策	dui wai zheng ce	duiwaizhengce	dvwdvgce	True	True	False	phrase		0
+闹脾气	nao pi qi	naopiqi	ncpiqi	True	True	False	phrase		0
+铁力木	tie li mu	tielimu	tplimu	True	True	False	phrase		0
+小儿经	xiao er jing	xiaoerjing	xnerjk	True	True	False	phrase		0
+进水闸	jin shui zha	jinshuizha	jbuvva	True	True	False	phrase		0
+合格证	he ge zheng	hegezheng	hegevg	True	True	False	phrase		0
+锤骨柄	chui gu bing	chuigubing	ivgubk	True	True	False	phrase		0
+磨制石器	mo zhi shi qi	mozhishiqi	moviuiqi	True	True	False	phrase		0
+人力车	ren li che	renliche	rfliie	True	True	False	phrase		0
+三角凳	san jiao deng	sanjiaodeng	sjjndg	True	True	False	phrase		0
+吸顶灯	xi ding deng	xidingdeng	xidkdg	True	True	False	phrase		0
+帝企鹅	di qi e	diqie	diqiee	True	True	False	phrase		0
+投机倒把	tou ji dao ba	toujidaoba	tzjidcba	True	True	False	phrase		0
+射手座	she shou zuo	sheshouzuo	ueuzzo	True	True	False	phrase		0
+少子化	shao zi hua	shaozihua	uczihx	True	True	False	phrase		0
+棒约翰	bang yue han	bangyuehan	bhythj	True	True	False	phrase		0
+摩擦力	mo ca li	mocali	mocali	True	True	False	phrase		0
+名誉学位	ming yu xue wei	mingyuxuewei	mkyuxtww	True	True	False	phrase		0
+速效救心丸	su xiao jiu xin wan	suxiaojiuxinwan	suxnjqxbwj	True	True	False	phrase		0
+假仁假义	jia ren jia yi	jiarenjiayi	jxrfjxyi	True	True	False	phrase		0
+网际网络	wang ji wang luo	wangjiwangluo	whjiwhlo	True	True	False	phrase		0
+开黑店	kai hei dian	kaiheidian	kdhwdm	True	True	False	phrase		0
+得偿所愿	de chang suo yuan	dechangsuoyuan	deihsoyr	True	True	False	phrase		0
+老来得子	lao lai de zi	laolaidezi	lclddezi	True	True	False	phrase		0
+连字符号	lian zi fu hao	lianzifuhao	lmzifuhc	True	True	False	phrase		0
+防毒靴套	fang du xue tao	fangduxuetao	fhduxttc	True	True	False	phrase		0
+美人计	mei ren ji	meirenji	mwrfji	True	True	False	phrase		0
+再生稻	zai sheng dao	zaishengdao	zdugdc	True	True	False	phrase		0
+预防性	yu fang xing	yufangxing	yufhxk	True	True	False	phrase		0
+忽隐忽现	hu yin hu xian	huyinhuxian	huybhuxm	True	True	False	phrase		0
+北京科技大学	bei jing ke ji da xue	beijingkejidaxue	bwjkkejidaxt	True	True	False	phrase		0
+油菜花	you cai hua	youcaihua	yzcdhx	True	True	False	phrase		0
+玻璃钢	bo li gang	boligang	boligh	True	True	False	phrase		0
+上确界	shang que jie	shangquejie	uhqtjp	True	True	False	phrase		0
+鬼故事	gui gu shi	guigushi	gvguui	True	True	False	phrase		0
+人格神	ren ge shen	rengeshen	rfgeuf	True	True	False	phrase		0
+物业费	wu ye fei	wuyefei	wuyefw	True	True	False	phrase		0
+内务部	nei wu bu	neiwubu	nwwubu	True	True	False	phrase		0
+芬多精	fen duo jing	fenduojing	ffdojk	True	True	False	phrase		0
+翻筋斗	fan jin dou	fanjindou	fjjbdz	True	True	False	phrase		0
+官方语言	guan fang yu yan	guanfangyuyan	grfhyuyj	True	True	False	phrase		0
+中微子	zhong wei zi	zhongweizi	vswwzi	True	True	False	phrase		0
+昏迷不醒	hun mi bu xing	hunmibuxing	hymibuxk	True	True	False	phrase		0
+暖气机	nuan qi ji	nuanqiji	nrqiji	True	True	False	phrase		0
+原被告	yuan bei gao	yuanbeigao	yrbwgc	True	True	False	phrase		0
+虚情假意	xu qing jia yi	xuqingjiayi	xuqkjxyi	True	True	False	phrase		0
+菩提树	pu ti shu	putishu	putiuu	True	True	False	phrase		0
+反空降	fan kong jiang	fankongjiang	fjksjl	True	True	False	phrase		0
+联谊会	lian yi hui	lianyihui	lmyihv	True	True	False	phrase		0
+憋不住	bie bu zhu	biebuzhu	bpbuvu	True	True	False	phrase		0
+大千世界	da qian shi jie	daqianshijie	daqmuijp	True	True	False	phrase		0
+紫罗兰	zi luo lan	ziluolan	zilolj	True	True	False	phrase		0
+蓦地里	mo di li	modili	modili	True	True	False	phrase		0
+良朋益友	liang peng yi you	liangpengyiyou	llpgyiyz	True	True	False	phrase		0
+弗里敦	fu li dun	fulidun	fulidy	True	True	False	phrase		0
+自由行	zi you xing	ziyouxing	ziyzxk	True	True	False	phrase		0
+领土完整	ling tu wan zheng	lingtuwanzheng	lktuwjvg	True	True	False	phrase		0
+青花瓷	qing hua ci	qinghuaci	qkhxci	True	True	False	phrase		0
+修补匠	xiu bu jiang	xiubujiang	xqbujl	True	True	False	phrase		0
+梯恩梯	ti en ti	tienti	tienti	True	True	False	phrase		0
+横说竖说	heng shuo shu shuo	hengshuoshushuo	hguouuuo	True	True	False	phrase		0
+副驾驶员	fu jia shi yuan	fujiashiyuan	fujxuiyr	True	True	False	phrase		0
+燕京啤酒	yan jing pi jiu	yanjingpijiu	yjjkpijq	True	True	False	phrase		0
+电视棒	dian shi bang	dianshibang	dmuibh	True	True	False	phrase		0
+羊角豆	yang jiao dou	yangjiaodou	yhjndz	True	True	False	phrase		0
+数量积	shu liang ji	shuliangji	uullji	True	True	False	phrase		0
+排水沟	pai shui gou	paishuigou	pduvgz	True	True	False	phrase		0
+巴别塔	ba bie ta	babieta	babpta	True	True	False	phrase		0
+警察局	jing cha ju	jingchaju	jkiaju	True	True	False	phrase		0
+禁不住	jin bu zhu	jinbuzhu	jbbuvu	True	True	False	phrase		0
+美联储	mei lian chu	meilianchu	mwlmiu	True	True	False	phrase		0
+桌上型	zhuo shang xing	zhuoshangxing	vouhxk	True	True	False	phrase		0
+化粪池	hua fen chi	huafenchi	hxffii	True	True	False	phrase		0
+自报公议	zi bao gong yi	zibaogongyi	zibcgsyi	True	True	False	phrase		0
+总汇三明治	zong hui san ming zhi	zonghuisanmingzhi	zshvsjmkvi	True	True	False	phrase		0
+后脑勺	hou nao shao	hounaoshao	hzncuc	True	True	False	phrase		0
+蓝宝石	lan bao shi	lanbaoshi	ljbcui	True	True	False	phrase		0
+伐木场	fa mu chang	famuchang	famuih	True	True	False	phrase		0
+牛仔裤	niu zai ku	niuzaiku	nqzdku	True	True	False	phrase		0
+国语罗马字	guo yu luo ma zi	guoyuluomazi	goyulomazi	True	True	False	phrase		0
+发生关系	fa sheng guan xi	fashengguanxi	fauggrxi	True	True	False	phrase		0
+气动泵	qi dong beng	qidongbeng	qidsbg	True	True	False	phrase		0
+锡箔纸	xi bo zhi	xibozhi	xibovi	True	True	False	phrase		0
+伊斯兰国	yi si lan guo	yisilanguo	yisiljgo	True	True	False	phrase		0
+副书记	fu shu ji	fushuji	fuuuji	True	True	False	phrase		0
+异戊二烯	yi wu er xi	yiwuerxi	yiwuerxi	True	True	False	phrase		0
+十四行诗	shi si hang shi	shisihangshi	uisihhui	True	True	False	phrase		0
+商品粮	shang pin liang	shangpinliang	uhpbll	True	True	False	phrase		0
+读者文摘	du zhe wen zhai	duzhewenzhai	duvewfvd	True	True	False	phrase		0
+鉴往知来	jian wang zhi lai	jianwangzhilai	jmwhvild	True	True	False	phrase		0
+典型化	dian xing hua	dianxinghua	dmxkhx	True	True	False	phrase		0
+伪善者	wei shan zhe	weishanzhe	wwujve	True	True	False	phrase		0
+眼明手快	yan ming shou kuai	yanmingshoukuai	yjmkuzkk	True	True	False	phrase		0
+八块腹肌	ba kuai fu ji	bakuaifuji	bakkfuji	True	True	False	phrase		0
+迷迷糊糊	mi mi hu hu	mimihuhu	mimihuhu	True	True	False	phrase		0
+兔崽子	tu zai zi	tuzaizi	tuzdzi	True	True	False	phrase		0
+定冠词	ding guan ci	dingguanci	dkgrci	True	True	False	phrase		0
+标准规格	biao zhun gui ge	biaozhunguige	bnvygvge	True	True	False	phrase		0
+各自为政	ge zi wei zheng	geziweizheng	geziwwvg	True	True	False	phrase		0
+伊通火山群	yi tong huo shan qun	yitonghuoshanqun	yitshoujqy	True	True	False	phrase		0
+预浸料	yu jin liao	yujinliao	yujbln	True	True	False	phrase		0
+撑竿跳	cheng gan tiao	chenggantiao	iggjtn	True	True	False	phrase		0
+博帕尔	bo pa er	bopaer	bopaer	True	True	False	phrase		0
+阿利坎特	a li kan te	alikante	aalikjte	True	True	False	phrase		0
+一学就会	yi xue jiu hui	yixuejiuhui	yixtjqhv	True	True	False	phrase		0
+澜沧江	lan cang jiang	lancangjiang	ljchjl	True	True	False	phrase		0
+量子阱	liang zi jing	liangzijing	llzijk	True	True	False	phrase		0
+记事簿	ji shi bu	jishibu	jiuibu	True	True	False	phrase		0
+听证会	ting zheng hui	tingzhenghui	tkvghv	True	True	False	phrase		0
+这就是说	zhe jiu shi shuo	zhejiushishuo	vejquiuo	True	True	False	phrase		0
+曼荼罗	man tu luo	mantuluo	mjtulo	True	True	False	phrase		0
+里程计	li cheng ji	lichengji	liigji	True	True	False	phrase		0
+三叉神经	san cha shen jing	sanchashenjing	sjiaufjk	True	True	False	phrase		0
+案发现场	an fa xian chang	anfaxianchang	anfaxmih	True	True	False	phrase		0
+大陆妹	da lu mei	dalumei	dalumw	True	True	False	phrase		0
+陆基导弹	lu ji dao dan	lujidaodan	lujidcdj	True	True	False	phrase		0
+血皮菜	xue pi cai	xuepicai	xtpicd	True	True	False	phrase		0
+魔术贴	mo shu tie	moshutie	mouutp	True	True	False	phrase		0
+马萨诸塞	ma sa zhu sai	masazhusai	masavusd	True	True	False	phrase		0
+神奈川	shen nai chuan	shennaichuan	ufndir	True	True	False	phrase		0
+被和谐	bei he xie	beihexie	bwhexp	True	True	False	phrase		0
+反粒子	fan li zi	fanlizi	fjlizi	True	True	False	phrase		0
+十常侍	shi chang shi	shichangshi	uiihui	True	True	False	phrase		0
+稀里光当	xi li guang dang	xiliguangdang	xiligldh	True	True	False	phrase		0
+空中飞人	kong zhong fei ren	kongzhongfeiren	ksvsfwrf	True	True	False	phrase		0
+鸭蛋青	ya dan qing	yadanqing	yadjqk	True	True	False	phrase		0
+碧欧泉	bi ou quan	biouquan	biouqr	True	True	False	phrase		0
+橄榄枝	gan lan zhi	ganlanzhi	gjljvi	True	True	False	phrase		0
+南海子	nan hai zi	nanhaizi	njhdzi	True	True	False	phrase		0
+欧阳修	ou yang xiu	ouyangxiu	ouyhxq	True	True	False	phrase		0
+两性动物	liang xing dong wu	liangxingdongwu	llxkdswu	True	True	False	phrase		0
+锦标赛	jin biao sai	jinbiaosai	jbbnsd	True	True	False	phrase		0
+通讯地址	tong xun di zhi	tongxundizhi	tsxydivi	True	True	False	phrase		0
+桑塔纳	sang ta na	sangtana	shtana	True	True	False	phrase		0
+实报实销	shi bao shi xiao	shibaoshixiao	uibcuixn	True	True	False	phrase		0
+吃馆子	chi guan zi	chiguanzi	iigrzi	True	True	False	phrase		0
+疏肝理气	shu gan li qi	shuganliqi	uugjliqi	True	True	False	phrase		0
+借书单	jie shu dan	jieshudan	jpuudj	True	True	False	phrase		0
+不干不净	bu gan bu jing	buganbujing	bugjbujk	True	True	False	phrase		0
+晨昏线	chen hun xian	chenhunxian	ifhyxm	True	True	False	phrase		0
+捋虎须	luo hu xu	luohuxu	lohuxu	True	True	False	phrase		0
+亲和力	qin he li	qinheli	qbheli	True	True	False	phrase		0
+工人党	gong ren dang	gongrendang	gsrfdh	True	True	False	phrase		0
+够得着	gou de zhao	goudezhao	gzdevc	True	True	False	phrase		0
+花池子	hua chi zi	huachizi	hxiizi	True	True	False	phrase		0
+易变质	yi bian zhi	yibianzhi	yibmvi	True	True	False	phrase		0
+电磁感应	dian ci gan ying	dianciganying	dmcigjyk	True	True	False	phrase		0
+电饭煲	dian fan bao	dianfanbao	dmfjbc	True	True	False	phrase		0
+角膜炎	jiao mo yan	jiaomoyan	jnmoyj	True	True	False	phrase		0
+苹果电脑	ping guo dian nao	pingguodiannao	pkgodmnc	True	True	False	phrase		0
+外务省	wai wu sheng	waiwusheng	wdwuug	True	True	False	phrase		0
+百胜餐饮	bai sheng can yin	baishengcanyin	bdugcjyb	True	True	False	phrase		0
+寒蝉效应	han chan xiao ying	hanchanxiaoying	hjijxnyk	True	True	False	phrase		0
+擦枪走火	ca qiang zou huo	caqiangzouhuo	caqlzzho	True	True	False	phrase		0
+坏家伙	huai jia huo	huaijiahuo	hkjxho	True	True	False	phrase		0
+父亲节	fu qin jie	fuqinjie	fuqbjp	True	True	False	phrase		0
+著作权	zhu zuo quan	zhuzuoquan	vuzoqr	True	True	False	phrase		0
+味噌汤	wei ceng tang	weicengtang	wwcgth	True	True	False	phrase		0
+保险箱	bao xian xiang	baoxianxiang	bcxmxl	True	True	False	phrase		0
+信用危机	xin yong wei ji	xinyongweiji	xbyswwji	True	True	False	phrase		0
+许可证	xu ke zheng	xukezheng	xukevg	True	True	False	phrase		0
+居高不下	ju gao bu xia	jugaobuxia	jugcbuxx	True	True	False	phrase		0
+萨尔州	sa er zhou	saerzhou	saervz	True	True	False	phrase		0
+太阳能	tai yang neng	taiyangneng	tdyhng	True	True	False	phrase		0
+公德心	gong de xin	gongdexin	gsdexb	True	True	False	phrase		0
+成功感	cheng gong gan	chenggonggan	iggsgj	True	True	False	phrase		0
+保管箱	bao guan xiang	baoguanxiang	bcgrxl	True	True	False	phrase		0
+贝叶棕	bei ye zong	beiyezong	bwyezs	True	True	False	phrase		0
+奶油小生	nai you xiao sheng	naiyouxiaosheng	ndyzxnug	True	True	False	phrase		0
+无机化学	wu ji hua xue	wujihuaxue	wujihxxt	True	True	False	phrase		0
+门诊部	men zhen bu	menzhenbu	mfvfbu	True	True	False	phrase		0
+重新做人	chong xin zuo ren	chongxinzuoren	isxbzorf	True	True	False	phrase		0
+立体交叉	li ti jiao cha	litijiaocha	litijnia	True	True	False	phrase		0
+现象学	xian xiang xue	xianxiangxue	xmxlxt	True	True	False	phrase		0
+二级士官	er ji shi guan	erjishiguan	erjiuigr	True	True	False	phrase		0
+天地玄黄	tian di xuan huang	tiandixuanhuang	tmdixrhl	True	True	False	phrase		0
+光接收器	guang jie shou qi	guangjieshouqi	gljpuzqi	True	True	False	phrase		0
+抱成一团	bao cheng yi tuan	baochengyituan	bcigyitr	True	True	False	phrase		0
+协同作用	xie tong zuo yong	xietongzuoyong	xptszoys	True	True	False	phrase		0
+录取线	lu qu xian	luquxian	luquxm	True	True	False	phrase		0
+臭名昭著	chou ming zhao zhu	choumingzhaozhu	izmkvcvu	True	True	False	phrase		0
+葡萄紫	pu tao zi	putaozi	putczi	True	True	False	phrase		0
+结膜炎	jie mo yan	jiemoyan	jpmoyj	True	True	False	phrase		0
+不自在	bu zi zai	buzizai	buzizd	True	True	False	phrase		0
+供应室	gong ying shi	gongyingshi	gsykui	True	True	False	phrase		0
+犹太复国主义	you tai fu guo zhu yi	youtaifuguozhuyi	yztdfugovuyi	True	True	False	phrase		0
+丫头片子	ya tou pian zi	yatoupianzi	yatzpmzi	True	True	False	phrase		0
+弱相互作用	ruo xiang hu zuo yong	ruoxianghuzuoyong	roxlhuzoys	True	True	False	phrase		0
+不吝赐教	bu lin ci jiao	bulincijiao	bulbcijn	True	True	False	phrase		0
+皇太后	huang tai hou	huangtaihou	hltdhz	True	True	False	phrase		0
+有神论	you shen lun	youshenlun	yzufly	True	True	False	phrase		0
+不着痕迹	bu zhuo hen ji	buzhuohenji	buvohfji	True	True	False	phrase		0
+土方子	tu fang zi	tufangzi	tufhzi	True	True	False	phrase		0
+千难万难	qian nan wan nan	qiannanwannan	qmnjwjnj	True	True	False	phrase		0
+佐治亚	zuo zhi ya	zuozhiya	zoviya	True	True	False	phrase		0
+忍俊不禁	ren jun bu jin	renjunbujin	rfjybujb	True	True	False	phrase		0
+合成法	he cheng fa	hechengfa	heigfa	True	True	False	phrase		0
+捐赠者	juan zeng zhe	juanzengzhe	jrzgve	True	True	False	phrase		0
+普罗大众	pu luo da zhong	puluodazhong	pulodavs	True	True	False	phrase		0
+疑问代词	yi wen dai ci	yiwendaici	yiwfddci	True	True	False	phrase		0
+蒙古国	meng gu guo	mengguguo	mggugo	True	True	False	phrase		0
+印古什	yin gu shi	yingushi	ybguui	True	True	False	phrase		0
+大屠杀	da tu sha	datusha	datuua	True	True	False	phrase		0
+计数率仪	ji shu lv yi	jishulvyi	jiuulvyi	True	True	False	phrase		0
+整倍数	zheng bei shu	zhengbeishu	vgbwuu	True	True	False	phrase		0
+婚前财产公证	hun qian cai chan gong zheng	hunqiancaichangongzheng	hyqmcdijgsvg	True	True	False	phrase		0
+有限元	you xian yuan	youxianyuan	yzxmyr	True	True	False	phrase		0
+四季豆腐	si ji dou fu	sijidoufu	sijidzfu	True	True	False	phrase		0
+加里曼丹岛	jia li man dan dao	jialimandandao	jxlimjdjdc	True	True	False	phrase		0
+南方周末	nan fang zhou mo	nanfangzhoumo	njfhvzmo	True	True	False	phrase		0
+精神食粮	jing shen shi liang	jingshenshiliang	jkufuill	True	True	False	phrase		0
+欧式几何	ou shi ji he	oushijihe	ouuijihe	True	True	False	phrase		0
+八角枫	ba jiao feng	bajiaofeng	bajnfg	True	True	False	phrase		0
+北山羊	bei shan yang	beishanyang	bwujyh	True	True	False	phrase		0
+风险投资	feng xian tou zi	fengxiantouzi	fgxmtzzi	True	True	False	phrase		0
+雷蒙德	lei meng de	leimengde	lwmgde	True	True	False	phrase		0
+静脉注射	jing mai zhu she	jingmaizhushe	jkmdvuue	True	True	False	phrase		0
+黄土高原	huang tu gao yuan	huangtugaoyuan	hltugcyr	True	True	False	phrase		0
+北京话	bei jing hua	beijinghua	bwjkhx	True	True	False	phrase		0
+受夹板气	shou jia ban qi	shoujiabanqi	uzjxbjqi	True	True	False	phrase		0
+政治关系	zheng zhi guan xi	zhengzhiguanxi	vgvigrxi	True	True	False	phrase		0
+先王之政	xian wang zhi zheng	xianwangzhizheng	xmwhvivg	True	True	False	phrase		0
+死对头	si dui tou	siduitou	sidvtz	True	True	False	phrase		0
+单音词	dan yin ci	danyinci	djybci	True	True	False	phrase		0
+白腰叉尾海燕	bai yao cha wei hai yan	baiyaochaweihaiyan	bdyciawwhdyj	True	True	False	phrase		0
+艳阳天	yan yang tian	yanyangtian	yjyhtm	True	True	False	phrase		0
+前不久	qian bu jiu	qianbujiu	qmbujq	True	True	False	phrase		0
+好朋友	hao peng you	haopengyou	hcpgyz	True	True	False	phrase		0
+异花授粉	yi hua shou fen	yihuashoufen	yihxuzff	True	True	False	phrase		0
+刺芹菇	ci qin gu	ciqingu	ciqbgu	True	True	False	phrase		0
+心律不齐	xin lv bu qi	xinlvbuqi	xblvbuqi	True	True	False	phrase		0
+工作流	gong zuo liu	gongzuoliu	gszolq	True	True	False	phrase		0
+吃奶之力	chi nai zhi li	chinaizhili	iindvili	True	True	False	phrase		0
+八音盒	ba yin he	bayinhe	baybhe	True	True	False	phrase		0
+饱经忧患	bao jing you huan	baojingyouhuan	bcjkyzhr	True	True	False	phrase		0
+正骨八法	zheng gu ba fa	zhenggubafa	vggubafa	True	True	False	phrase		0
+主车群	zhu che qun	zhuchequn	vuieqy	True	True	False	phrase		0
+卫星图像	wei xing tu xiang	weixingtuxiang	wwxktuxl	True	True	False	phrase		0
+新民晚报	xin min wan bao	xinminwanbao	xbmbwjbc	True	True	False	phrase		0
+烷基苯	wan ji ben	wanjiben	wjjibf	True	True	False	phrase		0
+卢卡斯	lu ka si	lukasi	lukasi	True	True	False	phrase		0
+尿不湿	niao bu shi	niaobushi	nnbuui	True	True	False	phrase		0
+伊普西隆	yi pu xi long	yipuxilong	yipuxils	True	True	False	phrase		0
+旋风脚	xuan feng jiao	xuanfengjiao	xrfgjn	True	True	False	phrase		0
+垂直线	chui zhi xian	chuizhixian	ivvixm	True	True	False	phrase		0
+一见如故	yi jian ru gu	yijianrugu	yijmrugu	True	True	False	phrase		0
+无性生殖	wu xing sheng zhi	wuxingshengzhi	wuxkugvi	True	True	False	phrase		0
+厚此薄彼	hou ci bo bi	houcibobi	hzcibobi	True	True	False	phrase		0
+浑然不觉	hun ran bu jue	hunranbujue	hyrjbujt	True	True	False	phrase		0
+本土派	ben tu pai	bentupai	bftupd	True	True	False	phrase		0
+火山灰	huo shan hui	huoshanhui	houjhv	True	True	False	phrase		0
+土崩瓦解	tu beng wa jie	tubengwajie	tubgwajp	True	True	False	phrase		0
+麻风病	ma feng bing	mafengbing	mafgbk	True	True	False	phrase		0
+理发厅	li fa ting	lifating	lifatk	True	True	False	phrase		0
+互不侵犯	hu bu qin fan	hubuqinfan	hubuqbfj	True	True	False	phrase		0
+刑事审判庭	xing shi shen pan ting	xingshishenpanting	xkuiufpjtk	True	True	False	phrase		0
+大舌头	da she tou	dashetou	dauetz	True	True	False	phrase		0
+五颜六色	wu yan liu se	wuyanliuse	wuyjlqse	True	True	False	phrase		0
+秋叶原	qiu ye yuan	qiuyeyuan	qqyeyr	True	True	False	phrase		0
+良家妇女	liang jia fu nv	liangjiafunv	lljxfunv	True	True	False	phrase		0
+万灵节	wan ling jie	wanlingjie	wjlkjp	True	True	False	phrase		0
+红骨髓	hong gu sui	honggusui	hsgusv	True	True	False	phrase		0
+大丈夫	da zhang fu	dazhangfu	davhfu	True	True	False	phrase		0
+见色忘友	jian se wang you	jiansewangyou	jmsewhyz	True	True	False	phrase		0
+黑醋栗	hei cu li	heiculi	hwculi	True	True	False	phrase		0
+中心粒	zhong xin li	zhongxinli	vsxbli	True	True	False	phrase		0
+阿诺德	a nuo de	anuode	aanode	True	True	False	phrase		0
+布朗大学	bu lang da xue	bulangdaxue	bulhdaxt	True	True	False	phrase		0
+德雷斯顿	de lei si dun	deleisidun	delwsidy	True	True	False	phrase		0
+城市规划	cheng shi gui hua	chengshiguihua	iguigvhx	True	True	False	phrase		0
+非宗教	fei zong jiao	feizongjiao	fwzsjn	True	True	False	phrase		0
+无患子	wu huan zi	wuhuanzi	wuhrzi	True	True	False	phrase		0
+淡灰眉岩鹀	dan hui mei yan wu	danhuimeiyanwu	djhvmwyjwu	True	True	False	phrase		0
+终年积雪	zhong nian ji xue	zhongnianjixue	vsnmjixt	True	True	False	phrase		0
+美容院	mei rong yuan	meirongyuan	mwrsyr	True	True	False	phrase		0
+购物券	gou wu quan	gouwuquan	gzwuqr	True	True	False	phrase		0
+解民倒悬	jie min dao xuan	jiemindaoxuan	jpmbdcxr	True	True	False	phrase		0
+遗传性	yi chuan xing	yichuanxing	yiirxk	True	True	False	phrase		0
+本国人	ben guo ren	benguoren	bfgorf	True	True	False	phrase		0
+民意测验	min yi ce yan	minyiceyan	mbyiceyj	True	True	False	phrase		0
+发明创造	fa ming chuang zao	famingchuangzao	famkilzc	True	True	False	phrase		0
+心理分析	xin li fen xi	xinlifenxi	xbliffxi	True	True	False	phrase		0
+克他命	ke ta ming	ketaming	ketamk	True	True	False	phrase		0
+圈内人	quan nei ren	quanneiren	qrnwrf	True	True	False	phrase		0
+获胜者	huo sheng zhe	huoshengzhe	hougve	True	True	False	phrase		0
+屈膝礼	qu xi li	quxili	quxili	True	True	False	phrase		0
+全球通	quan qiu tong	quanqiutong	qrqqts	True	True	False	phrase		0
+乱葬岗	luan zang gang	luanzanggang	lrzhgh	True	True	False	phrase		0
+平面镜	ping mian jing	pingmianjing	pkmmjk	True	True	False	phrase		0
+白羊座	bai yang zuo	baiyangzuo	bdyhzo	True	True	False	phrase		0
+除不尽	chu bu jin	chubujin	iubujb	True	True	False	phrase		0
+第四季	di si ji	disiji	disiji	True	True	False	phrase		0
+鸡毛店	ji mao dian	jimaodian	jimcdm	True	True	False	phrase		0
+高尔基体	gao er ji ti	gaoerjiti	gcerjiti	True	True	False	phrase		0
+酸辣粉	suan la fen	suanlafen	srlaff	True	True	False	phrase		0
+银熊奖	yin xiong jiang	yinxiongjiang	ybxsjl	True	True	False	phrase		0
+刺激剂	ci ji ji	cijiji	cijiji	True	True	False	phrase		0
+平方英尺	ping fang ying chi	pingfangyingchi	pkfhykii	True	True	False	phrase		0
+使人信服	shi ren xin fu	shirenxinfu	uirfxbfu	True	True	False	phrase		0
+油乎乎	you hu hu	youhuhu	yzhuhu	True	True	False	phrase		0
+总统大选	zong tong da xuan	zongtongdaxuan	zstsdaxr	True	True	False	phrase		0
+交流电	jiao liu dian	jiaoliudian	jnlqdm	True	True	False	phrase		0
+两节棍	liang jie gun	liangjiegun	lljpgy	True	True	False	phrase		0
+不甘寂寞	bu gan ji mo	buganjimo	bugjjimo	True	True	False	phrase		0
+自动免疫	zi dong mian yi	zidongmianyi	zidsmmyi	True	True	False	phrase		0
+登机桥	deng ji qiao	dengjiqiao	dgjiqn	True	True	False	phrase		0
+肿瘤学	zhong liu xue	zhongliuxue	vslqxt	True	True	False	phrase		0
+幕后黑手	mu hou hei shou	muhouheishou	muhzhwuz	True	True	False	phrase		0
+外接圆	wai jie yuan	waijieyuan	wdjpyr	True	True	False	phrase		0
+自由意志	zi you yi zhi	ziyouyizhi	ziyzyivi	True	True	False	phrase		0
+电话网	dian hua wang	dianhuawang	dmhxwh	True	True	False	phrase		0
+单放机	dan fang ji	danfangji	djfhji	True	True	False	phrase		0
+共轭复数	gong e fu shu	gongefushu	gseefuuu	True	True	False	phrase		0
+架不住	jia bu zhu	jiabuzhu	jxbuvu	True	True	False	phrase		0
+比什凯克	bi shi kai ke	bishikaike	biuikdke	True	True	False	phrase		0
+撑场面	cheng chang mian	chengchangmian	igihmm	True	True	False	phrase		0
+量贩式	liang fan shi	liangfanshi	llfjui	True	True	False	phrase		0
+性关系	xing guan xi	xingguanxi	xkgrxi	True	True	False	phrase		0
+报喜不报忧	bao xi bu bao you	baoxibubaoyou	bcxibubcyz	True	True	False	phrase		0
+一言以蔽之	yi yan yi bi zhi	yiyanyibizhi	yiyjyibivi	True	True	False	phrase		0
+弯曲空间	wan qu kong jian	wanqukongjian	wjquksjm	True	True	False	phrase		0
+清洁器	qing jie qi	qingjieqi	qkjpqi	True	True	False	phrase		0
+悉悉索索	xi xi suo suo	xixisuosuo	xixisoso	True	True	False	phrase		0
+目录学	mu lu xue	muluxue	muluxt	True	True	False	phrase		0
+头昏脑眩	tou hun nao xuan	touhunnaoxuan	tzhyncxr	True	True	False	phrase		0
+百褶裙	bai zhe qun	baizhequn	bdveqy	True	True	False	phrase		0
+笑吟吟	xiao yin yin	xiaoyinyin	xnybyb	True	True	False	phrase		0
+代名词	dai ming ci	daimingci	ddmkci	True	True	False	phrase		0
+着眼点	zhuo yan dian	zhuoyandian	voyjdm	True	True	False	phrase		0
+塌棵菜	ta ke cai	takecai	takecd	True	True	False	phrase		0
+乱成一团	luan cheng yi tuan	luanchengyituan	lrigyitr	True	True	False	phrase		0
+信息茧房	xin xi jian fang	xinxijianfang	xbxijmfh	True	True	False	phrase		0
+体积单位	ti ji dan wei	tijidanwei	tijidjww	True	True	False	phrase		0
+早睡早起	zao shui zao qi	zaoshuizaoqi	zcuvzcqi	True	True	False	phrase		0
+主谓宾	zhu wei bin	zhuweibin	vuwwbb	True	True	False	phrase		0
+法制日报	fa zhi ri bao	fazhiribao	faviribc	True	True	False	phrase		0
+戊戌维新	wu xu wei xin	wuxuweixin	wuxuwwxb	True	True	False	phrase		0
+皮划艇	pi hua ting	pihuating	pihxtk	True	True	False	phrase		0
+闭上嘴巴	bi shang zui ba	bishangzuiba	biuhzvba	True	True	False	phrase		0
+大麦町	da mai ting	damaiting	damdtk	True	True	False	phrase		0
+委婉语	wei wan yu	weiwanyu	wwwjyu	True	True	False	phrase		0
+红利股票	hong li gu piao	hongligupiao	hsligupn	True	True	False	phrase		0
+抗议者	kang yi zhe	kangyizhe	khyive	True	True	False	phrase		0
+外地人	wai di ren	waidiren	wddirf	True	True	False	phrase		0
+核聚变	he ju bian	hejubian	hejubm	True	True	False	phrase		0
+偏三轮摩托车	pian san lun mo tuo che	piansanlunmotuoche	pmsjlymotoie	True	True	False	phrase		0
+盖玻片	gai bo pian	gaibopian	gdbopm	True	True	False	phrase		0
+应用平台	ying yong ping tai	yingyongpingtai	ykyspktd	True	True	False	phrase		0
+徐霞客游记	xu xia ke you ji	xuxiakeyouji	xuxxkeyzji	True	True	False	phrase		0
+人心果	ren xin guo	renxinguo	rfxbgo	True	True	False	phrase		0
+喷雾器	pen wu qi	penwuqi	pfwuqi	True	True	False	phrase		0
+物理层	wu li ceng	wuliceng	wulicg	True	True	False	phrase		0
+塔塔尔	ta ta er	tataer	tataer	True	True	False	phrase		0
+罚出场	fa chu chang	fachuchang	faiuih	True	True	False	phrase		0
+气管炎	qi guan yan	qiguanyan	qigryj	True	True	False	phrase		0
+深明大义	shen ming da yi	shenmingdayi	ufmkdayi	True	True	False	phrase		0
+十字路口	shi zi lu kou	shizilukou	uizilukz	True	True	False	phrase		0
+人人有责	ren ren you ze	renrenyouze	rfrfyzze	True	True	False	phrase		0
+布林迪西	bu lin di xi	bulindixi	bulbdixi	True	True	False	phrase		0
+有核国家	you he guo jia	youheguojia	yzhegojx	True	True	False	phrase		0
+空心菜	kong xin cai	kongxincai	ksxbcd	True	True	False	phrase		0
+基加利	ji jia li	jijiali	jijxli	True	True	False	phrase		0
+风马旗	feng ma qi	fengmaqi	fgmaqi	True	True	False	phrase		0
+屈原祠	qu yuan ci	quyuanci	quyrci	True	True	False	phrase		0
+人口稠密	ren kou chou mi	renkouchoumi	rfkzizmi	True	True	False	phrase		0
+持份者	chi fen zhe	chifenzhe	iiffve	True	True	False	phrase		0
+腹股沟	fu gu gou	fugugou	fugugz	True	True	False	phrase		0
+涮涮锅	shuan shuan guo	shuanshuanguo	ururgo	True	True	False	phrase		0
+李斯特氏菌	li si te shi jun	lisiteshijun	lisiteuijy	True	True	False	phrase		0
+凤头鹦鹉	feng tou ying wu	fengtouyingwu	fgtzykwu	True	True	False	phrase		0
+文言文	wen yan wen	wenyanwen	wfyjwf	True	True	False	phrase		0
+玩家角色	wan jia jue se	wanjiajuese	wjjxjtse	True	True	False	phrase		0
+狮子座	shi zi zuo	shizizuo	uizizo	True	True	False	phrase		0
+心灵上	xin ling shang	xinlingshang	xblkuh	True	True	False	phrase		0
+光功率	guang gong lv	guanggonglv	glgslv	True	True	False	phrase		0
+长期以来	chang qi yi lai	changqiyilai	ihqiyild	True	True	False	phrase		0
+什一奉献	shi yi feng xian	shiyifengxian	uiyifgxm	True	True	False	phrase		0
+热处理	re chu li	rechuli	reiuli	True	True	False	phrase		0
+妈卖批	ma mai pi	mamaipi	mamdpi	True	True	False	phrase		0
+裸体主义	luo ti zhu yi	luotizhuyi	lotivuyi	True	True	False	phrase		0
+可乐定	ke le ding	keleding	keledk	True	True	False	phrase		0
+婚姻法	hun yin fa	hunyinfa	hyybfa	True	True	False	phrase		0
+洗发液	xi fa ye	xifaye	xifaye	True	True	False	phrase		0
+中国人民大学	zhong guo ren min da xue	zhongguorenmindaxue	vsgorfmbdaxt	True	True	False	phrase		0
+卫生球	wei sheng qiu	weishengqiu	wwugqq	True	True	False	phrase		0
+大屿山	da yu shan	dayushan	dayuuj	True	True	False	phrase		0
+会奖旅游	hui jiang lv you	huijianglvyou	hvjllvyz	True	True	False	phrase		0
+八角床	ba jiao chuang	bajiaochuang	bajnil	True	True	False	phrase		0
+黑龙江	hei long jiang	heilongjiang	hwlsjl	True	True	False	phrase		0
+赛璐珞	sai lu luo	sailuluo	sdlulo	True	True	False	phrase		0
+四一二事变	si yi er shi bian	siyiershibian	siyieruibm	True	True	False	phrase		0
+浸信会	jin xin hui	jinxinhui	jbxbhv	True	True	False	phrase		0
+没经验	mei jing yan	meijingyan	mwjkyj	True	True	False	phrase		0
+瞧不起	qiao bu qi	qiaobuqi	qnbuqi	True	True	False	phrase		0
+哈巴狗	ha ba gou	habagou	habagz	True	True	False	phrase		0
+模块式	mo kuai shi	mokuaishi	mokkui	True	True	False	phrase		0
+飞马座	fei ma zuo	feimazuo	fwmazo	True	True	False	phrase		0
+统治者	tong zhi zhe	tongzhizhe	tsvive	True	True	False	phrase		0
+留兰香	liu lan xiang	liulanxiang	lqljxl	True	True	False	phrase		0
+双刃剑	shuang ren jian	shuangrenjian	ulrfjm	True	True	False	phrase		0
+耳根子软	er gen zi ruan	ergenziruan	ergfzirr	True	True	False	phrase		0
+大腿袜	da tui wa	datuiwa	datvwa	True	True	False	phrase		0
+阳关道	yang guan dao	yangguandao	yhgrdc	True	True	False	phrase		0
+正离子	zheng li zi	zhenglizi	vglizi	True	True	False	phrase		0
+泼出去的水	po chu qu de shui	pochuqudeshui	poiuqudeuv	True	True	False	phrase		0
+拥有权	yong you quan	yongyouquan	ysyzqr	True	True	False	phrase		0
+童子尿	tong zi niao	tongziniao	tszinn	True	True	False	phrase		0
+蛇纹石	she wen shi	shewenshi	uewfui	True	True	False	phrase		0
+乳白色	ru bai se	rubaise	rubdse	True	True	False	phrase		0
+星期三	xing qi san	xingqisan	xkqisj	True	True	False	phrase		0
+供应品	gong ying pin	gongyingpin	gsykpb	True	True	False	phrase		0
+诸子百家	zhu zi bai jia	zhuzibaijia	vuzibdjx	True	True	False	phrase		0
+舌尖后音	she jian hou yin	shejianhouyin	uejmhzyb	True	True	False	phrase		0
+叽叽歪歪	ji ji wai wai	jijiwaiwai	jijiwdwd	True	True	False	phrase		0
+膨松剂	peng song ji	pengsongji	pgssji	True	True	False	phrase		0
+明文规定	ming wen gui ding	mingwenguiding	mkwfgvdk	True	True	False	phrase		0
+自由业	zi you ye	ziyouye	ziyzye	True	True	False	phrase		0
+顺势疗法	shun shi liao fa	shunshiliaofa	uyuilnfa	True	True	False	phrase		0
+运行时	yun xing shi	yunxingshi	yyxkui	True	True	False	phrase		0
+秘书长	mi shu zhang	mishuzhang	miuuvh	True	True	False	phrase		0
+亲和性	qin he xing	qinhexing	qbhexk	True	True	False	phrase		0
+海水倒灌	hai shui dao guan	haishuidaoguan	hduvdcgr	True	True	False	phrase		0
+溴化钾	xiu hua jia	xiuhuajia	xqhxjx	True	True	False	phrase		0
+放映室	fang ying shi	fangyingshi	fhykui	True	True	False	phrase		0
+光纤电缆	guang xian dian lan	guangxiandianlan	glxmdmlj	True	True	False	phrase		0
+对流层	dui liu ceng	duiliuceng	dvlqcg	True	True	False	phrase		0
+刑事犯	xing shi fan	xingshifan	xkuifj	True	True	False	phrase		0
+吃白食	chi bai shi	chibaishi	iibdui	True	True	False	phrase		0
+编年史	bian nian shi	biannianshi	bmnmui	True	True	False	phrase		0
+象拔蚌	xiang ba bang	xiangbabang	xlbabh	True	True	False	phrase		0
+己型肝炎	ji xing gan yan	jixingganyan	jixkgjyj	True	True	False	phrase		0
+极端主义	ji duan zhu yi	jiduanzhuyi	jidrvuyi	True	True	False	phrase		0
+哈伦裤	ha lun ku	halunku	halyku	True	True	False	phrase		0
+响叮当	xiang ding dang	xiangdingdang	xldkdh	True	True	False	phrase		0
+气咻咻	qi xiu xiu	qixiuxiu	qixqxq	True	True	False	phrase		0
+白巧克力	bai qiao ke li	baiqiaokeli	bdqnkeli	True	True	False	phrase		0
+透视画	tou shi hua	toushihua	tzuihx	True	True	False	phrase		0
+演说者	yan shuo zhe	yanshuozhe	yjuove	True	True	False	phrase		0
+横躺竖卧	heng tang shu wo	hengtangshuwo	hgthuuwo	True	True	False	phrase		0
+格林尼治	ge lin ni zhi	gelinnizhi	gelbnivi	True	True	False	phrase		0
+边角料	bian jiao liao	bianjiaoliao	bmjnln	True	True	False	phrase		0
+流水账	liu shui zhang	liushuizhang	lquvvh	True	True	False	phrase		0
+点鬼火	dian gui huo	dianguihuo	dmgvho	True	True	False	phrase		0
+半截衫	ban jie shan	banjieshan	bjjpuj	True	True	False	phrase		0
+开幕式	kai mu shi	kaimushi	kdmuui	True	True	False	phrase		0
+发源地	fa yuan di	fayuandi	fayrdi	True	True	False	phrase		0
+充填物	chong tian wu	chongtianwu	istmwu	True	True	False	phrase		0
+冰咖啡	bing ka fei	bingkafei	bkkafw	True	True	False	phrase		0
+格林纳达	ge lin na da	gelinnada	gelbnada	True	True	False	phrase		0
+追踪号码	zhui zong hao ma	zhuizonghaoma	vvzshcma	True	True	False	phrase		0
+心荡神驰	xin dang shen chi	xindangshenchi	xbdhufii	True	True	False	phrase		0
+主麻日	zhu ma ri	zhumari	vumari	True	True	False	phrase		0
+锕系元素	a xi yuan su	axiyuansu	aaxiyrsu	True	True	False	phrase		0
+十分位数	shi fen wei shu	shifenweishu	uiffwwuu	True	True	False	phrase		0
+第二声	di er sheng	diersheng	dierug	True	True	False	phrase		0
+信息图	xin xi tu	xinxitu	xbxitu	True	True	False	phrase		0
+神经管	shen jing guan	shenjingguan	ufjkgr	True	True	False	phrase		0
+安定器	an ding qi	andingqi	andkqi	True	True	False	phrase		0
+压舌板	ya she ban	yasheban	yauebj	True	True	False	phrase		0
+有德行	you de xing	youdexing	yzdexk	True	True	False	phrase		0
+圣基茨和尼维斯	sheng ji ci he ni wei si	shengjiciheniweisi	ugjiciheniwwsi	True	True	False	phrase		0
+木吉他	mu ji ta	mujita	mujita	True	True	False	phrase		0
+社区大学	she qu da xue	shequdaxue	uequdaxt	True	True	False	phrase		0
+亲朋好友	qin peng hao you	qinpenghaoyou	qbpghcyz	True	True	False	phrase		0
+咕噜肉	gu lu rou	gulurou	gulurz	True	True	False	phrase		0
+耶稣会	ye su hui	yesuhui	yesuhv	True	True	False	phrase		0
+羟氯喹	qiang lv kui	qianglvkui	qllvkv	True	True	False	phrase		0
+阿姆河	a mu he	amuhe	aamuhe	True	True	False	phrase		0
+数字钟	shu zi zhong	shuzizhong	uuzivs	True	True	False	phrase		0
+聚居地	ju ju di	jujudi	jujudi	True	True	False	phrase		0
+同义反复	tong yi fan fu	tongyifanfu	tsyifjfu	True	True	False	phrase		0
+好立克	hao li ke	haolike	hclike	True	True	False	phrase		0
+接力赛跑	jie li sai pao	jielisaipao	jplisdpc	True	True	False	phrase		0
+不行了	bu xing le	buxingle	buxkle	True	True	False	phrase		0
+不易之论	bu yi zhi lun	buyizhilun	buyivily	True	True	False	phrase		0
+平安符	ping an fu	pinganfu	pkanfu	True	True	False	phrase		0
+圣诞卡	sheng dan ka	shengdanka	ugdjka	True	True	False	phrase		0
+雷亚尔	lei ya er	leiyaer	lwyaer	True	True	False	phrase		0
+吸奶器	xi nai qi	xinaiqi	xindqi	True	True	False	phrase		0
+棕榈油	zong lv you	zonglvyou	zslvyz	True	True	False	phrase		0
+蒂森克虏伯	di sen ke lu bo	disenkelubo	disfkelubo	True	True	False	phrase		0
+有性生殖	you xing sheng zhi	youxingshengzhi	yzxkugvi	True	True	False	phrase		0
+三棱草	san leng cao	sanlengcao	sjlgcc	True	True	False	phrase		0
+骺软骨板	hou ruan gu ban	houruanguban	hzrrgubj	True	True	False	phrase		0
+蚂蚁金服	ma yi jin fu	mayijinfu	mayijbfu	True	True	False	phrase		0
+网罟座	wang gu zuo	wangguzuo	whguzo	True	True	False	phrase		0
+亲自动手	qin zi dong shou	qinzidongshou	qbzidsuz	True	True	False	phrase		0
+片麻岩	pian ma yan	pianmayan	pmmayj	True	True	False	phrase		0
+文具店	wen ju dian	wenjudian	wfjudm	True	True	False	phrase		0
+矮子里拔将军	ai zi li ba jiang jun	aizilibajiangjun	aizilibajljy	True	True	False	phrase		0
+领导人	ling dao ren	lingdaoren	lkdcrf	True	True	False	phrase		0
+雪地靴	xue di xue	xuedixue	xtdixt	True	True	False	phrase		0
+二手烟	er shou yan	ershouyan	eruzyj	True	True	False	phrase		0
+瘦巴巴	shou ba ba	shoubaba	uzbaba	True	True	False	phrase		0
+闭目养神	bi mu yang shen	bimuyangshen	bimuyhuf	True	True	False	phrase		0
+嘉峪关	jia yu guan	jiayuguan	jxyugr	True	True	False	phrase		0
+多晶硅	duo jing gui	duojinggui	dojkgv	True	True	False	phrase		0
+不可逆转	bu ke ni zhuan	bukenizhuan	bukenivr	True	True	False	phrase		0
+木卡姆	mu ka mu	mukamu	mukamu	True	True	False	phrase		0
+卢森堡	lu sen bao	lusenbao	lusfbc	True	True	False	phrase		0
+遗害无穷	yi hai wu qiong	yihaiwuqiong	yihdwuqs	True	True	False	phrase		0
+开倒车	kai dao che	kaidaoche	kddcie	True	True	False	phrase		0
+地缘战略	di yuan zhan lve	diyuanzhanlve	diyrvjlt	True	True	False	phrase		0
+疾驰而过	ji chi er guo	jichierguo	jiiiergo	True	True	False	phrase		0
+耗油量	hao you liang	haoyouliang	hcyzll	True	True	False	phrase		0
+长途话费	chang tu hua fei	changtuhuafei	ihtuhxfw	True	True	False	phrase		0
+扎猛子	zha meng zi	zhamengzi	vamgzi	True	True	False	phrase		0
+依山傍水	yi shan bang shui	yishanbangshui	yiujbhuv	True	True	False	phrase		0
+柔能克刚	rou neng ke gang	rounengkegang	rzngkegh	True	True	False	phrase		0
+女傧相	nv bin xiang	nvbinxiang	nvbbxl	True	True	False	phrase		0
+积习成俗	ji xi cheng su	jixichengsu	jixiigsu	True	True	False	phrase		0
+等因奉此	deng yin feng ci	dengyinfengci	dgybfgci	True	True	False	phrase		0
+刮刮卡	gua gua ka	guaguaka	gxgxka	True	True	False	phrase		0
+亚瑟士	ya se shi	yaseshi	yaseui	True	True	False	phrase		0
+线速度	xian su du	xiansudu	xmsudu	True	True	False	phrase		0
+瓦尔德	wa er de	waerde	waerde	True	True	False	phrase		0
+随大流	sui da liu	suidaliu	svdalq	True	True	False	phrase		0
+维也纳	wei ye na	weiyena	wwyena	True	True	False	phrase		0
+针叶林	zhen ye lin	zhenyelin	vfyelb	True	True	False	phrase		0
+民间舞	min jian wu	minjianwu	mbjmwu	True	True	False	phrase		0
+工资卡	gong zi ka	gongzika	gszika	True	True	False	phrase		0
+蜂窝网络	feng wo wang luo	fengwowangluo	fgwowhlo	True	True	False	phrase		0
+甜不辣	tian bu la	tianbula	tmbula	True	True	False	phrase		0
+找岔子	zhao cha zi	zhaochazi	vciazi	True	True	False	phrase		0
+拨乱反正	bo luan fan zheng	boluanfanzheng	bolrfjvg	True	True	False	phrase		0
+蛋白酶	dan bai mei	danbaimei	djbdmw	True	True	False	phrase		0
+最高法院	zui gao fa yuan	zuigaofayuan	zvgcfayr	True	True	False	phrase		0
+脊髓灰质炎	ji sui hui zhi yan	jisuihuizhiyan	jisvhvviyj	True	True	False	phrase		0
+大提琴手	da ti qin shou	datiqinshou	datiqbuz	True	True	False	phrase		0
+零和博弈	ling he bo yi	lingheboyi	lkheboyi	True	True	False	phrase		0
+千层面	qian ceng mian	qiancengmian	qmcgmm	True	True	False	phrase		0
+约翰保罗	yue han bao luo	yuehanbaoluo	ythjbclo	True	True	False	phrase		0
+推进舱	tui jin cang	tuijincang	tvjbch	True	True	False	phrase		0
+小食中心	xiao shi zhong xin	xiaoshizhongxin	xnuivsxb	True	True	False	phrase		0
+絮状物	xu zhuang wu	xuzhuangwu	xuvlwu	True	True	False	phrase		0
+义勇军	yi yong jun	yiyongjun	yiysjy	True	True	False	phrase		0
+主题曲	zhu ti qu	zhutiqu	vutiqu	True	True	False	phrase		0
+开伯尔	kai bo er	kaiboer	kdboer	True	True	False	phrase		0
+沿岸地区	yan an di qu	yanandiqu	yjandiqu	True	True	False	phrase		0
+岗位培训	gang wei pei xun	gangweipeixun	ghwwpwxy	True	True	False	phrase		0
+五祖拳	wu zu quan	wuzuquan	wuzuqr	True	True	False	phrase		0
+踏板车	ta ban che	tabanche	tabjie	True	True	False	phrase		0
+步步高升	bu bu gao sheng	bubugaosheng	bubugcug	True	True	False	phrase		0
+忽高忽低	hu gao hu di	hugaohudi	hugchudi	True	True	False	phrase		0
+基尔特	ji er te	jierte	jierte	True	True	False	phrase		0
+委托书	wei tuo shu	weituoshu	wwtouu	True	True	False	phrase		0
+三驾马车	san jia ma che	sanjiamache	sjjxmaie	True	True	False	phrase		0
+迦太基	jia tai ji	jiataiji	jxtdji	True	True	False	phrase		0
+脱北者	tuo bei zhe	tuobeizhe	tobwve	True	True	False	phrase		0
+六月份	liu yue fen	liuyuefen	lqytff	True	True	False	phrase		0
+非同凡响	fei tong fan xiang	feitongfanxiang	fwtsfjxl	True	True	False	phrase		0
+水煎包	shui jian bao	shuijianbao	uvjmbc	True	True	False	phrase		0
+无所不为	wu suo bu wei	wusuobuwei	wusobuww	True	True	False	phrase		0
+紧箍咒	jin gu zhou	jinguzhou	jbguvz	True	True	False	phrase		0
+说不出	shuo bu chu	shuobuchu	uobuiu	True	True	False	phrase		0
+量身定做	liang shen ding zuo	liangshendingzuo	llufdkzo	True	True	False	phrase		0
+增温层	zeng wen ceng	zengwenceng	zgwfcg	True	True	False	phrase		0
+操作员	cao zuo yuan	caozuoyuan	cczoyr	True	True	False	phrase		0
+荚膜组织胞浆菌	jia mo zu zhi bao jiang jun	jiamozuzhibaojiangjun	jxmozuvibcjljy	True	True	False	phrase		0
+肌肉记忆	ji rou ji yi	jiroujiyi	jirzjiyi	True	True	False	phrase		0
+定时炸弹	ding shi zha dan	dingshizhadan	dkuivadj	True	True	False	phrase		0
+外蒙古	wai meng gu	waimenggu	wdmggu	True	True	False	phrase		0
+基本法	ji ben fa	jibenfa	jibffa	True	True	False	phrase		0
+水烟袋	shui yan dai	shuiyandai	uvyjdd	True	True	False	phrase		0
+维新派	wei xin pai	weixinpai	wwxbpd	True	True	False	phrase		0
+红烧肉	hong shao rou	hongshaorou	hsucrz	True	True	False	phrase		0
+幸福学	xing fu xue	xingfuxue	xkfuxt	True	True	False	phrase		0
+连环画	lian huan hua	lianhuanhua	lmhrhx	True	True	False	phrase		0
+六韬三略	liu tao san lve	liutaosanlve	lqtcsjlt	True	True	False	phrase		0
+杜莎夫人	du sha fu ren	dushafuren	duuafurf	True	True	False	phrase		0
+流水线	liu shui xian	liushuixian	lquvxm	True	True	False	phrase		0
+沙丁胺醇	sha ding an chun	shadinganchun	uadkaniy	True	True	False	phrase		0
+莱姆病	lai mu bing	laimubing	ldmubk	True	True	False	phrase		0
+大哥大	da ge da	dageda	dageda	True	True	False	phrase		0
+夹脚拖	jia jiao tuo	jiajiaotuo	jxjnto	True	True	False	phrase		0
+路径依赖	lu jing yi lai	lujingyilai	lujkyild	True	True	False	phrase		0
+白云机场	bai yun ji chang	baiyunjichang	bdyyjiih	True	True	False	phrase		0
+硬邦邦	ying bang bang	yingbangbang	ykbhbh	True	True	False	phrase		0
+傀儡戏	kui lei xi	kuileixi	kvlwxi	True	True	False	phrase		0
+抹香鲸	mo xiang jing	moxiangjing	moxljk	True	True	False	phrase		0
+双人间	shuang ren jian	shuangrenjian	ulrfjm	True	True	False	phrase		0
+克莱斯勒	ke lai si le	kelaisile	keldsile	True	True	False	phrase		0
+都江堰	du jiang yan	dujiangyan	dujlyj	True	True	False	phrase		0
+中研院	zhong yan yuan	zhongyanyuan	vsyjyr	True	True	False	phrase		0
+药动学	yao dong xue	yaodongxue	ycdsxt	True	True	False	phrase		0
+东海岸	dong hai an	donghaian	dshdan	True	True	False	phrase		0
+不自然	bu zi ran	buziran	buzirj	True	True	False	phrase		0
+青春永驻	qing chun yong zhu	qingchunyongzhu	qkiyysvu	True	True	False	phrase		0
+指甲油	zhi jia you	zhijiayou	vijxyz	True	True	False	phrase		0
+陆海空军	lu hai kong jun	luhaikongjun	luhdksjy	True	True	False	phrase		0
+核不扩散	he bu kuo san	hebukuosan	hebukosj	True	True	False	phrase		0
+药师经	yao shi jing	yaoshijing	ycuijk	True	True	False	phrase		0
+卷尾猴	juan wei hou	juanweihou	jrwwhz	True	True	False	phrase		0
+攀高枝	pan gao zhi	pangaozhi	pjgcvi	True	True	False	phrase		0
+哨子声	shao zi sheng	shaozisheng	ucziug	True	True	False	phrase		0
+通灵板	tong ling ban	tonglingban	tslkbj	True	True	False	phrase		0
+海军大校	hai jun da xiao	haijundaxiao	hdjydaxn	True	True	False	phrase		0
+种植体	zhong zhi ti	zhongzhiti	vsviti	True	True	False	phrase		0
+细胞毒性	xi bao du xing	xibaoduxing	xibcduxk	True	True	False	phrase		0
+进行性	jin xing xing	jinxingxing	jbxkxk	True	True	False	phrase		0
+说不出话来	shuo bu chu hua lai	shuobuchuhualai	uobuiuhxld	True	True	False	phrase		0
+风水先生	feng shui xian sheng	fengshuixiansheng	fguvxmug	True	True	False	phrase		0
+龙骨瓣	long gu ban	longguban	lsgubj	True	True	False	phrase		0
+口服液	kou fu ye	koufuye	kzfuye	True	True	False	phrase		0
+压轴好戏	ya zhou hao xi	yazhouhaoxi	yavzhcxi	True	True	False	phrase		0
+休眠火山	xiu mian huo shan	xiumianhuoshan	xqmmhouj	True	True	False	phrase		0
+长毛象	chang mao xiang	changmaoxiang	ihmcxl	True	True	False	phrase		0
+填塞物	tian se wu	tiansewu	tmsewu	True	True	False	phrase		0
+蓝绿藻	lan lv zao	lanlvzao	ljlvzc	True	True	False	phrase		0
+亚热带	ya re dai	yaredai	yaredd	True	True	False	phrase		0
+炒地皮	chao di pi	chaodipi	icdipi	True	True	False	phrase		0
+全脂牛奶	quan zhi niu nai	quanzhiniunai	qrvinqnd	True	True	False	phrase		0
+加害人	jia hai ren	jiahairen	jxhdrf	True	True	False	phrase		0
+反贪腐	fan tan fu	fantanfu	fjtjfu	True	True	False	phrase		0
+完形填空	wan xing tian kong	wanxingtiankong	wjxktmks	True	True	False	phrase		0
+动宾式	dong bin shi	dongbinshi	dsbbui	True	True	False	phrase		0
+匹马力	pi ma li	pimali	pimali	True	True	False	phrase		0
+蓝翡翠	lan fei cui	lanfeicui	ljfwcv	True	True	False	phrase		0
+母权制	mu quan zhi	muquanzhi	muqrvi	True	True	False	phrase		0
+糟糠妻	zao kang qi	zaokangqi	zckhqi	True	True	False	phrase		0
+大红大绿	da hong da lv	dahongdalv	dahsdalv	True	True	False	phrase		0
+禁欲主义	jin yu zhu yi	jinyuzhuyi	jbyuvuyi	True	True	False	phrase		0
+集市贸易	ji shi mao yi	jishimaoyi	jiuimcyi	True	True	False	phrase		0
+下不来	xia bu lai	xiabulai	xxbuld	True	True	False	phrase		0
+右箭头键	you jian tou jian	youjiantoujian	yzjmtzjm	True	True	False	phrase		0
+油菜籽	you cai zi	youcaizi	yzcdzi	True	True	False	phrase		0
+菲尔兹奖	fei er zi jiang	feierzijiang	fwerzijl	True	True	False	phrase		0
+黄巢之乱	huang chao zhi luan	huangchaozhiluan	hlicvilr	True	True	False	phrase		0
+规律性	gui lv xing	guilvxing	gvlvxk	True	True	False	phrase		0
+八字步	ba zi bu	bazibu	bazibu	True	True	False	phrase		0
+火浣布	huo huan bu	huohuanbu	hohrbu	True	True	False	phrase		0
+科学知识	ke xue zhi shi	kexuezhishi	kextviui	True	True	False	phrase		0
+娱乐中心	yu le zhong xin	yulezhongxin	yulevsxb	True	True	False	phrase		0
+简化字	jian hua zi	jianhuazi	jmhxzi	True	True	False	phrase		0
+报关员	bao guan yuan	baoguanyuan	bcgryr	True	True	False	phrase		0
+三权分立	san quan fen li	sanquanfenli	sjqrffli	True	True	False	phrase		0
+热香饼	re xiang bing	rexiangbing	rexlbk	True	True	False	phrase		0
+金瓜石	jin gua shi	jinguashi	jbgxui	True	True	False	phrase		0
+干粮袋	gan liang dai	ganliangdai	gjlldd	True	True	False	phrase		0
+帮宝适	bang bao shi	bangbaoshi	bhbcui	True	True	False	phrase		0
+毛绒绒	mao rong rong	maorongrong	mcrsrs	True	True	False	phrase		0
+老鼻子	lao bi zi	laobizi	lcbizi	True	True	False	phrase		0
+起皱纹	qi zhou wen	qizhouwen	qivzwf	True	True	False	phrase		0
+童话故事	tong hua gu shi	tonghuagushi	tshxguui	True	True	False	phrase		0
+盈亏自负	ying kui zi fu	yingkuizifu	ykkvzifu	True	True	False	phrase		0
+大中华	da zhong hua	dazhonghua	davshx	True	True	False	phrase		0
+茶马古道	cha ma gu dao	chamagudao	iamagudc	True	True	False	phrase		0
+杯中物	bei zhong wu	beizhongwu	bwvswu	True	True	False	phrase		0
+戴森球	dai sen qiu	daisenqiu	ddsfqq	True	True	False	phrase		0
+妇洗器	fu xi qi	fuxiqi	fuxiqi	True	True	False	phrase		0
+双面人	shuang mian ren	shuangmianren	ulmmrf	True	True	False	phrase		0
+庶吉士	shu ji shi	shujishi	uujiui	True	True	False	phrase		0
+拖字诀	tuo zi jue	tuozijue	tozijt	True	True	False	phrase		0
+参考书	can kao shu	cankaoshu	cjkcuu	True	True	False	phrase		0
+断头路	duan tou lu	duantoulu	drtzlu	True	True	False	phrase		0
+聚丙烯	ju bing xi	jubingxi	jubkxi	True	True	False	phrase		0
+整装待发	zheng zhuang dai fa	zhengzhuangdaifa	vgvlddfa	True	True	False	phrase		0
+身心科	shen xin ke	shenxinke	ufxbke	True	True	False	phrase		0
+巴氏涂片	ba shi tu pian	bashitupian	bauitupm	True	True	False	phrase		0
+片尾曲	pian wei qu	pianweiqu	pmwwqu	True	True	False	phrase		0
+邓世昌	deng shi chang	dengshichang	dguiih	True	True	False	phrase		0
+小丑鱼	xiao chou yu	xiaochouyu	xnizyu	True	True	False	phrase		0
+难以实现	nan yi shi xian	nanyishixian	njyiuixm	True	True	False	phrase		0
+微整形	wei zheng xing	weizhengxing	wwvgxk	True	True	False	phrase		0
+避重就轻	bi zhong jiu qing	bizhongjiuqing	bivsjqqk	True	True	False	phrase		0
+氢氧化钙	qing yang hua gai	qingyanghuagai	qkyhhxgd	True	True	False	phrase		0
+自掏腰包	zi tao yao bao	zitaoyaobao	zitcycbc	True	True	False	phrase		0
+游泳圈	you yong quan	youyongquan	yzysqr	True	True	False	phrase		0
+杏仁豆腐	xing ren dou fu	xingrendoufu	xkrfdzfu	True	True	False	phrase		0
+知更鸟	zhi geng niao	zhigengniao	viggnn	True	True	False	phrase		0
+乌干达	wu gan da	wuganda	wugjda	True	True	False	phrase		0
+一地鸡毛	yi di ji mao	yidijimao	yidijimc	True	True	False	phrase		0
+援助交际	yuan zhu jiao ji	yuanzhujiaoji	yrvujnji	True	True	False	phrase		0
+股动脉	gu dong mai	gudongmai	gudsmd	True	True	False	phrase		0
+华容道	hua rong dao	huarongdao	hxrsdc	True	True	False	phrase		0

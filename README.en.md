@@ -4,9 +4,11 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the beta.27 Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [All downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+**[Download the isolated beta.60 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.60/suishen-input-test-beta60-arm64.apk)** · [Install and test](unified/BETA-60.md#english)
 
-The isolated beta.59 build improves ranking around fuzzy Full Pinyin spellings and adds 129 entries with complete codes. Download one APK to start typing. [Isolated test APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.59/suishen-input-test-beta59-arm64.apk) · [Install and test](unified/BETA-59.md#english)
+Beta.60 adds 361 complete-code entries and improves exact Full Pinyin recall when fuzzy matches fill the first page. Download one APK to start typing.
+
+[Standard beta.27 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
 Digits can stay inside a mixed input such as 核对 SHA256 校验值. [Keystroke examples](unified/BETA-48.md#english)
 

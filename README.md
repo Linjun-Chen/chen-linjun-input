@@ -4,9 +4,11 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+**[下载 beta.60 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.60/suishen-input-test-beta60-arm64.apk)** · [安装和自测](unified/BETA-60.md)
 
-beta.59 隔离测试版改善了全拼近音候选排序，新增 129 个完整编码词条。下载一个 APK 即可开始试打。 [隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.59/suishen-input-test-beta59-arm64.apk) · [安装和自测](unified/BETA-59.md)
+beta.60 补充 361 个完整编码词条，并改善模糊音挤满首页时的全拼候选。下载一个 APK 即可开始试打。
+
+[beta.27 普通版](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
 含数字的中英混输可连续输入，例如「核对 SHA256 校验值」。 [按键示例](unified/BETA-48.md)
 
