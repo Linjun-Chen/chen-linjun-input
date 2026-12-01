@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10057"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.57"'),
+        ("versionCode = 20261101", "versionCode = 10058"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.58"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1536,6 +1536,7 @@ def apply_diagnostics(source, output):
          + "\n            success = true\n        } finally {\n            ImeDiagnostics.endDeployment(diagnostic, success)\n        }"),
         ("    private fun startRime(fullCheck: Boolean) {\n        DataManager.sync()",
          "    private fun startRime(fullCheck: Boolean, diagnostic: ImeDiagnostics.Deployment? = null) {\n"
+         "        asciiSwitchTipsJob?.cancel()\n        asciiSwitchTipsJob = null\n"
          "        diagnostic?.advance(ImeDiagnostics.DeployStage.CONFIG)\n        DataManager.sync()"),
         ("        startupRime(\n            sharedDataDir,",
          "        diagnostic?.advance(ImeDiagnostics.DeployStage.COMPILE)\n        startupRime(\n            sharedDataDir,"),
@@ -1634,6 +1635,36 @@ def apply_diagnostics(source, output):
         ('            Timber.d("Handling $message")', '            Timber.d("Handling ${message.messageType}")'),
         ("private fun registerRimeMessageHandler(", "internal fun registerRimeMessageHandler("),
         ("private fun unregisterRimeMessageHandler(", "internal fun unregisterRimeMessageHandler("),
+        ('''            delay(1000L)
+            val ctx = getRimeContext()
+            handleRimeMessage(6, arrayOf(ctx.composition))
+''', '''            delay(1000L)
+            val tipJob = coroutineContext[Job]
+            // Even a read can create the native session. Keep it on rime-main.
+            dispatcher.enqueueIfRunning {
+                if (isReady && asciiSwitchTipsJob === tipJob && compositionCached === tips) {
+                    val context = getRimeContext()
+                    handleRimeMessage(6, arrayOf(context.composition))
+                }
+            }
+'''),
+    ])
+    patch(source, output, KOTLIN + "core/RimeDispatcher.kt", [
+        ("        return if (isRunning.compareAndSet(true, false)) {",
+         "        return if (synchronized(queue) { isRunning.compareAndSet(true, false) }) {"),
+        ('''        if (!isRunning.get()) {
+            throw IllegalStateException("Dispatcher is not in running state!")
+        }
+        queue.offer(WrappedRunnable(block))
+    }
+''', '''        check(enqueueIfRunning(block)) { "Dispatcher is not in running state!" }
+    }
+
+    // Optional UI updates can be discarded once shutdown begins.
+    fun enqueueIfRunning(block: Runnable): Boolean = synchronized(queue) {
+        isRunning.get() && queue.offer(WrappedRunnable(block))
+    }
+'''),
     ])
     patch(source, output, KOTLIN + "daemon/RimeDaemon.kt", [
         ("    private val rimeImpl by lazy { object : RimeApi by realRime {} }",
