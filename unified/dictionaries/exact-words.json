@@ -37,7 +37,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "e60fe2f11cf771b05b9885f42fb17d921ea677a9869842fbaedfa137db87f263",
+  "baseline_apk_sha256": "e56f5eb102848ab66dcfbd488e144683d0ba8fe0de855252cb37fa0eca73782e",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -59,7 +59,7 @@
     "clinical_and_lab_terms": 18,
     "laboratory_materials": 136,
     "additional_birds_and_plants": 460,
-    "editorial_phrases": 187,
+    "editorial_phrases": 231,
     "transport_and_local_landmarks": 53,
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
@@ -71,34 +71,43 @@
     "drug_formulations": 128,
     "public_services_and_transport": 18,
     "additional_wildlife_and_crops": 487,
-    "rehabilitation_and_examinations": 1
+    "rehabilitation_and_examinations": 1,
+    "additional_waterbirds_and_plants": 85
   },
-  "net_new_forms": 12786,
+  "net_new_forms": 12915,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "7435147ab7d685ad1e47d48cc680ef803cfdaa7e5a0cd47f62bf719dc70c442b"
+      "sha256": "42242e4c9feb1e5a7ed37d6727989e230c2320ddb9c0e54645105220f14d3d5d"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "122c52bfd2b3e25da8856d144f65be2c09c4c608b27f811d0730d718f6076ea2"
+      "sha256": "d5112d4f72c4fd09f532ce61daf37a6410893cf8f68fd54adedb968df88759ae"
     }
   },
-  "exclusions": {},
-  "editorial_words_sha256": "25967a2b518a4de7cc05ba4416b52e7824fa0c2319ceb13f2860972e02bd9078",
+  "exclusions": {
+    "陈氏炖鸭": "物种名用字待核对。"
+  },
+  "editorial_words_sha256": "3fe6c17238b0c2cc384f263159beb583cbca27c13f677acd1d1be67bd2698ce5",
   "preserved_prefixes": {
     "full": {
       "gouchi": "钩翅蛾",
       "huangguanj": "黄冠菊",
       "jindai": "金带蛾",
+      "lanchi": "蓝尺蛾",
       "zhanye": "展夜蛾"
+    },
+    "flypy": {
+      "dayemul": "大叶木兰"
     }
   },
   "extension": {
-    "prior_manifest_sha256": "95868847fb042c89c2041a7352a7ab95caf22db439454f646aaaee417e5ae786",
+    "prior_manifest_sha256": "6d16fc0f684342b27de31aa38962401da2b2fd69d196f9ee9c2b209126264636",
     "counts": {
-      "editorial_phrases": 13
+      "editorial_phrases": 44,
+      "additional_waterbirds_and_plants": 85
     },
-    "net_new_forms": 13
+    "net_new_forms": 129,
+    "batch": "beta59"
   }
 }

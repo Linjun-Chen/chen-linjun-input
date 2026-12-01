@@ -190,6 +190,7 @@
 奥沙普嗪肠溶片	aouapuqbihrspm	1
 奥氏蛙	aouiwa	1
 澳洲柏松	aovzbdss	1
+澳洲斑鸭	aovzbjya	1
 澳洲鲑鲈	aovzgvlu	1
 澳洲河鲱	aovzhefw	1
 凹尾扁天竺鲷	aowwbmtmvudn	1
@@ -353,6 +354,7 @@
 滨海新动能产业园	bbhdxbdsngijyeyr	1
 滨湖街道	bbhujpdc	1
 斌郎街道	bblhjpdc	1
+滨浪鹬	bblhyu	1
 滨南林场	bbnjlbih	1
 滨兴街道	bbxkjpdc	1
 宾阳街道	bbyhjpdc	1
@@ -460,9 +462,12 @@
 白峰街道	bdfgjpdc	1
 百福公园	bdfugsyr	1
 白腹菌	bdfujy	1
+白腹鸬鹚	bdfuluci	1
+白腹麻鸭	bdfumaya	1
 白浮图镇	bdfutuvf	1
 白果井街道	bdgojkjpdc	1
 白果街道	bdgojpdc	1
+白冠虎鹭	bdgrhulu	1
 白关镇	bdgrvf	1
 白公街道	bdgsjpdc	1
 白骨藤	bdgutg	1
@@ -482,8 +487,10 @@
 白桦尺蠖	bdhxiiho	1
 白花金唇兰	bdhxjbiylj	1
 白花卷瓣兰	bdhxjrbjlj	1
+白花毛轴莎草	bdhxmcvzsocc	1
 白花楸	bdhxqq	1
 白花碎米荠	bdhxsvmiji	1
+白花庭菖蒲	bdhxtkihpu	1
 白花铁富豆	bdhxtpfudz	1
 白花石豆兰	bdhxuidzlj	1
 百花山林场	bdhxujlbih	1
@@ -498,12 +505,14 @@
 白喉蓝头鹊	bdhzljtzqt	1
 白城牧场	bdigmuih	1
 白齿菌	bdiijy	1
+白翅栖鸭	bdiiqiya	1
 白芨沟街道	bdjigzjpdc	1
 白及兰	bdjilj	1
 白济汛乡	bdjixyxl	1
 白肌银鱼	bdjiybyu	1
 白颈鼬	bdjkyz	1
 白蛱蝶	bdjxdp	1
+白鳞莎草	bdlbsocc	1
 白岭镇	bdlkvf	1
 白脸角鸮	bdlmjnxn	1
 白脸鸮	bdlmxn	1
@@ -643,6 +652,7 @@
 闭环带宽	bihrddkr	1
 璧城街道	biigjpdc	1
 篦齿蕨	biiijt	1
+篦齿眼子菜	biiiyjzicd	1
 笔尖压感	bijmyagj	1
 吡罗昔康凝胶	biloxikhnkjn	1
 吡硫翁锌气雾剂	bilqwgxbqiwuji	1
@@ -681,11 +691,13 @@
 半胡萝卜素酮	bjhulobosuts	1
 半琥珀雌二醇	bjhupocieriy	1
 半花翘嘴脂鲤	bjhxqnzvvili	1
+斑长脚鹬	bjihjnyu	1
 斑翅鹪鹩	bjiijnln	1
 斑翅田鸡	bjiitmji	1
 半齿脂鲤	bjiivili	1
 半脊荠	bjjiji	1
 班吉塔镇	bjjitavf	1
+半精度推理	bjjkdutvli	1
 半截店牧场	bjjpdmmuih	1
 半截沟镇	bjjpgzvf	1
 办结回执	bjjphvvi	1
@@ -696,12 +708,14 @@
 搬口街道	bjkzjpdc	1
 半拉门镇	bjlamfvf	1
 板栗树乡	bjliuuxl	1
+半领彩鹬	bjlkcdyu	1
 半隆胎鳚	bjlstdww	1
 半毛菊	bjmcju	1
 半啮脂鲤	bjnpvili	1
 半盘藻	bjpjzc	1
 半坡店镇	bjpodmvf	1
 半坡店乡	bjpodmxl	1
+瓣蹼鹬	bjpuyu	1
 板桥店镇	bjqndmvf	1
 板桥集镇	bjqnjivf	1
 板桥口镇	bjqnkzvf	1
@@ -822,6 +836,7 @@
 扁头叶蝉	bmtzyeij	1
 鞭鞘藻	bmuczc	1
 变珠藻	bmvuzc	1
+扁无根萍	bmwugfpk	1
 鞭乌贼	bmwuzw	1
 鞭尾蜥	bmwwxi	1
 扁犀金龟	bmxijbgv	1
@@ -841,6 +856,7 @@
 博爱县月山镇	boaixmytujvf	1
 伯埃兹半啮脂鲤	boaizibjnpvili	1
 帛斑蝶	bobjdp	1
+波斑鹭	bobjlu	1
 博大公园	bodagsyr	1
 伯德二氏培养基	bodeeruipwyhji	1
 博尔顿亨特试剂	boerdyhgteuiji	1
@@ -1166,6 +1182,7 @@
 刺孢牛肝菌	cibcnqgjjy	1
 刺柄凤尾蕨	cibkfgwwjt	1
 刺柄双盖蕨	cibkulgdjt	1
+词表归一化	cibngvyihx	1
 刺担菌	cidjjy	1
 刺垫菌	cidmjy	1
 刺盾藻	cidyzc	1
@@ -1229,6 +1246,7 @@
 丛台西街道	cstdxijpdc	1
 丛蚬蝶	csxmdp	1
 丛叶铁角蕨	csyetpjnjt	1
+粗根茎莎草	cugfjksocc	1
 促甲状腺素受体	cujxvlxmsuuzti	1
 徂徕山林场	culdujlbih	1
 簇弄蝶	cunsdp	1
@@ -1327,6 +1345,7 @@
 大遐畜牧场	daxxxumuih	1
 大牙克林场	dayakelbih	1
 大叶白蜡	dayebdla	1
+大叶半枝莲	dayebjvilm	1
 大叶杓兰	dayebnlj	1
 大叶葱芥	dayecsjp	1
 大叶东京鱼藤	dayedsjkyutg	1
@@ -1339,6 +1358,7 @@
 大叶毛茛	dayemcgf	1
 大野牡丹	dayemudj	1
 大叶木兰	dayemulj	1
+大叶木莲	dayemulm	1
 大叶女蒿	dayenvhc	1
 大叶奇兰	dayeqilj	1
 大叶蔷薇	dayeqlww	1
@@ -1383,6 +1403,7 @@
 倒淌河镇	dcthhevf	1
 刀石斧脂鲤	dcuifuvili	1
 盗脂鲤	dcvili	1
+到站提醒	dcvjtixk	1
 倒转藻	dcvrzc	1
 倒悬鹦鹉	dcxrykwu	1
 倒叶瘤足蕨	dcyelqzujt	1
@@ -1501,6 +1522,7 @@
 单斑半线琴脂鲤	djbjbjxmqbvili	1
 单边铁角蕨	djbmtpjnjt	1
 单侧面神经萎缩	djcemmufjkwwso	1
+单词级时间戳	djcijiuijmio	1
 单带红脂鲤	djddhsvili	1
 丹东街道	djdsjpdc	1
 丹凤街道	djfgjpdc	1
@@ -1792,6 +1814,8 @@
 叠瓦效应	dpwaxnyk	1
 短柄毛锦香草	drbkmcjbxlcc	1
 端侧推理	drcetvli	1
+端侧转写	drcevrxp	1
+断点校验	drdmjnyj	1
 断点续传进度	drdmxuirjbdu	1
 短萼飞蛾藤	dreefweetg	1
 短萼齿棘豆	dreeiijidz	1
@@ -1807,6 +1831,7 @@
 短冠香花藤	drgrxlhxtg	1
 段珪	drgv	1
 短翅安徽槭	driianhvqi	1
+短翅鸬鹚	driiluci	1
 短翅青皮槭	driiqkpiqi	1
 短翅鱼藤	driiyutg	1
 短棘草鳚	drjiccww	1
@@ -1815,6 +1840,7 @@
 短茎隔距兰	drjkgejulj	1
 短茎秋海棠	drjkqqhdth	1
 短节百里香	drjpbdlixl	1
+断节莎草	drjpsocc	1
 短距苞叶兰	drjubcyelj	1
 短距槽舌兰	drjuccuelj	1
 短距粉蝶兰	drjuffdplj	1
@@ -1852,10 +1878,12 @@
 短吻三线舌鳎	drwfsjxmueta	1
 断纹真动齿鳚	drwfvfdsiiww	1
 短吻栉鳞鳎	drwfvilbta	1
+断网回归测试	drwhhvgvceui	1
 短尾斑袋貂	drwwbjdddn	1
 短尾带鱼	drwwddyu	1
 短尾雀鹀	drwwqtwu	1
 短尾铁线莲	drwwtpxmlm	1
+短尾头观音座莲	drwwtzgrybzolm	1
 短尾乌贼	drwwwuzw	1
 短尾叶石栎	drwwyeuili	1
 断线日鲈	drxmrilu	1
@@ -2167,6 +2195,7 @@
 钝叶碎米荠	dyyesvmiji	1
 盾叶铁线莲	dyyetpxmlm	1
 钝叶腺柳	dyyexmlq	1
+钝叶眼子菜	dyyeyjzicd	1
 钝叶云南碎米荠	dyyeyynjsvmiji	1
 豆灰蝶	dzhvdp	1
 斗笠山镇	dzliujvf	1
@@ -2696,6 +2725,7 @@
 凤台街道	fgtdjpdc	1
 丰台区公园	fgtdqugsyr	1
 凤头山雀	fgtzujqt	1
+凤头鸭	fgtzya	1
 冯氏鳞毛蕨	fguilbmcjt	1
 冯氏裸天竺鲷	fguilotmvudn	1
 冯氏铁线蕨	fguitpxmjt	1
@@ -3143,7 +3173,10 @@
 光背奇蝽	glbwqiiy	1
 光背翼条鳅	glbwyitnqq	1
 广氮新村	gldjxbcy	1
+广东高秆莎草	gldsgcgjsocc	1
 广东公园	gldsgsyr	1
+广东离秆莎草	gldsligjsocc	1
+广东水莎草	gldsuvsocc	1
 光萼虎耳草	gleehuercc	1
 光丰街道	glfgjpdc	1
 光复道街道	glfudcjpdc	1
@@ -3151,6 +3184,7 @@
 光盖鳞盖蕨	glgdlbgdjt	1
 光梗虎耳草	glgghuercc	1
 广刚果螳	glghgoth	1
+光杆轮伞莎草	glgjlysjsocc	1
 光果银莲花	glgoyblmhx	1
 光冠菊	glgrju	1
 光固化复合树脂	glguhxfuheuuvi	1
@@ -3274,6 +3308,7 @@
 冠长臂猿	grihbiyr	1
 冠翅蛾	griiee	1
 冠唇鸢尾	griyyrww	1
+冠叫鸭	grjnya	1
 关节活动度测量	grjphodsducell	1
 冠孔菌	grksjy	1
 关林街道	grlbjpdc	1
@@ -3540,6 +3575,7 @@
 海丰红宫红场旧址	hdfghsgshsihjqvi	1
 海丰街道	hdfgjpdc	1
 海防办事处乡	hdfhbjuiiuxl	1
+海番鸭	hdfjya	1
 海府街道	hdfujpdc	1
 还好得很	hdhcdehf	1
 海河路街道	hdhelujpdc	1
@@ -3784,6 +3820,8 @@
 黄狮寨林场	hluivdlbih	1
 黄山雀	hlujqt	1
 黄扇鸢尾	hlujyrww	1
+黄嘴鹭	hlzvlu	1
+火把莲	hobalm	1
 火斗山镇	hodzujvf	1
 货柜交接	hogvjnjp	1
 火红鸢尾	hohsyrww	1
@@ -3805,6 +3843,7 @@
 活性炭吸附剂	hoxktjxifuji	1
 火眼蝶	hoyjdp	1
 火焰山镇	hoyjujvf	1
+换绑手机号	hrbhuzjihc	1
 环刺蛾	hrciee	1
 环刺藻	hrcizc	1
 环翠街道	hrcvjpdc	1
@@ -3869,6 +3908,7 @@
 洪塘街道	hsthjpdc	1
 红天蛾	hstmee	1
 宏图新村	hstuxbcy	1
+红腿鸬鹚	hstvluci	1
 红头苔草	hstztdcc	1
 洪山殿镇	hsujdmvf	1
 鸿山公园	hsujgsyr	1
@@ -3884,6 +3924,7 @@
 洪相镇	hsxlvf	1
 红眼蝶	hsyjdp	1
 虎斑兰	hubjlj	1
+虎斑鹭	hubjlu	1
 湖北口回族乡	hubwkzhvzuxl	1
 湖北路街道	hubwlujpdc	1
 湖岛街道	hudcjpdc	1
@@ -3991,6 +4032,7 @@
 黑冠黄雀鹀	hwgrhlqtwu	1
 黑河嫩江	hwhenfjl	1
 黑虎耳草	hwhuercc	1
+黑翅草雁	hwiiccyj	1
 黑叩壁蜥	hwkzbixi	1
 黑龙江红岗	hwlsjlhsgh	1
 黑色渡鸦	hwseduya	1
@@ -4038,6 +4080,7 @@
 华芒鳞苔草	hxmhlbtdcc	1
 华明街道	hxmkjpdc	1
 华明路街道	hxmklujpdc	1
+华木莲	hxmulm	1
 华美半线脂鲤	hxmwbjxmvili	1
 华南花蟹蛛	hxnjhxxpvu	1
 华南热作学院	hxnjrezoxtyr	1
@@ -4050,6 +4093,7 @@
 滑盘藻	hxpjzc	1
 华侨路街道	hxqnlujpdc	1
 华桥新村	hxqnxbcy	1
+花穗水莎草	hxsvuvsocc	1
 华他卡藤	hxtakatg	1
 华泰街道	hxtdjpdc	1
 花体草鳚	hxticcww	1
@@ -4067,6 +4111,7 @@
 华中路街道	hxvslujpdc	1
 华中铁角蕨	hxvstpjnjt	1
 华洲街道	hxvzjpdc	1
+花纹鸭	hxwfya	1
 华王乡	hxwhxl	1
 华新街道	hxxbjpdc	1
 华新街街道	hxxbjpjpdc	1
@@ -4098,8 +4143,10 @@
 浑河站东街道	hyhevjdsjpdc	1
 浑河站西街道	hyhevjxijpdc	1
 浑河湾街道	hyhewjjpdc	1
+混合语种检测	hyheyuvsjmce	1
 混翅鲎	hyiihz	1
 昏弄蝶	hynsdp	1
+混说错误率	hyuocowulv	1
 昏舟蛾	hyvzee	1
 浑源窑乡	hyyrycxl	1
 后鼻音韵尾	hzbiybyyww	1
@@ -4169,16 +4216,19 @@
 后溪新村	hzxixbcy	1
 厚线藻	hzxmzc	1
 候选栏高度	hzxrljgcdu	1
+候选列表回放	hzxrlpbnhvfh	1
 候选条目	hzxrtnmu	1
 候选字号	hzxrzihc	1
 厚叶刺蕨	hzyecijt	1
 后夜蛾	hzyeee	1
 厚叶翅膜菊	hzyeiimoju	1
 厚叶景天	hzyejktm	1
+厚叶莲	hzyelm	1
 厚叶毛兰	hzyemclj	1
 厚叶铁角蕨	hzyetpjnjt	1
 厚叶实蕨	hzyeuijt	1
 厚叶乌头	hzyewutz	1
+后验概率校准	hzyjgdlvjnvy	1
 厚髭绵鳚	hzzimmww	1
 察多二氏溶液	iadoeruirsye	1
 察尔森镇	iaersfvf	1
@@ -4214,6 +4264,7 @@
 叉枝斑鸠菊	iavibjjqju	1
 叉枝虎耳草	iavihuercc	1
 叉枝牛角兰	iavinqjnlj	1
+叉柱岩菖蒲	iavuyjihpu	1
 查舟蛾	iavzee	1
 察瓦龙乡	iawalsxl	1
 叉纹稀棘鳚	iawfxijiww	1
@@ -4304,6 +4355,8 @@
 城子河街道	igzihejpdc	1
 城子街街道	igzijpjpdc	1
 城子坦街道	igzitjjpdc	1
+长按菜单	ihancddj	1
+长按触发时长	ihaniufauiih	1
 长按加速	ihanjxsu	1
 长苞斑叶兰	ihbcbjyelj	1
 长苞高山栎	ihbcgcujli	1
@@ -4330,6 +4383,7 @@
 长柄紫果槭	ihbkzigoqi	1
 长埠林场	ihbulbih	1
 常村路街道	ihcylujpdc	1
+长段转写	ihdrvrxp	1
 长萼鹿角藤	iheelujntg	1
 长萼蔓延香草	iheemjyjxlcc	1
 长萼铁线莲	iheetpxmlm	1
@@ -4375,6 +4429,7 @@
 常青街街道	ihqkjpjpdc	1
 昌荣镇	ihrsvf	1
 长蕊青兰	ihrvqklj	1
+长穗高秆莎草	ihsvgcgjsocc	1
 长臀银鱼	ihtyybyu	1
 长头叶蝉	ihtzyeij	1
 长沙市博物馆	ihuauibowugr	1
@@ -4392,6 +4447,7 @@
 常州公园	ihvzgsyr	1
 长吻蛙	ihwfwa	1
 常兴店镇	ihxkdmvf	1
+长小穗莎草	ihxnsvsocc	1
 长雄苔草	ihxstdcc	1
 长叶菝葜	ihyebaqx	1
 长叶枹栎	ihyebcli	1
@@ -4403,6 +4459,8 @@
 长叶膜蕨	ihyemojt	1
 长叶木兰	ihyemulj	1
 长叶实蕨	ihyeuijt	1
+长叶睡莲	ihyeuvlm	1
+长叶瓦莲	ihyewalm	1
 长叶香草	ihyexlcc	1
 长阳公园	ihyhgsyr	1
 翅柄岩荠	iibkyjji	1
@@ -5003,7 +5061,9 @@
 巨浪牧场	julhmuih	1
 居力很镇	julihfvf	1
 具芒灰帽苔草	jumhhvmctdcc	1
+具芒碎米莎草	jumhsvmisocc	1
 聚醚树脂	jumiuuvi	1
+句末标点	jumobndm	1
 巨膜长蝽	jumoihiy	1
 锯弄蝶	junsdp	1
 巨䴙䴘	jupiti	1
@@ -5037,6 +5097,7 @@
 甲苯基苯二甲酸	jxbfjibferjxsr	1
 甲苯基二氯硅烷	jxbfjierlvgvwj	1
 假半育耳蕨	jxbjyuerjt	1
+加冰不加糖	jxbkbujxth	1
 假柄果菊	jxbkgoju	1
 假边果鳞毛蕨	jxbmgolbmcjt	1
 夹边沟林场	jxbmgzlbih	1
@@ -5088,6 +5149,7 @@
 假镰羽短肠蕨	jxlmyudrihjt	1
 假镰羽双盖蕨	jxlmyuulgdjt	1
 假路南鳞毛蕨	jxlunjlbmcjt	1
+假芦苇	jxluww	1
 加马铁热克乡	jxmatprekexl	1
 架玛吐镇	jxmatuvf	1
 甲马营镇	jxmaykvf	1
@@ -5133,6 +5195,7 @@
 假蜘蛛兰	jxvivulj	1
 佳州街道	jxvzjpdc	1
 假万带兰	jxwjddlj	1
+假芜萍	jxwupk	1
 佳味康吉鳗	jxwwkhjimj	1
 假稀羽鳞毛蕨	jxxiyulbmcjt	1
 假性结肠梗阻	jxxkjpihggzu	1
@@ -5367,6 +5430,7 @@
 宽尾灰蝶	krwwhvdp	1
 宽膝螳	krxith	1
 宽胸气雾剂	krxsqiwuji	1
+宽叶多脉莎草	kryedomdsocc	1
 宽叶鹅观草	kryeeegrcc	1
 宽叶柳兰	kryelqlj	1
 宽叶蔓豆	kryemjdz	1
@@ -5418,6 +5482,7 @@
 葵叶报春	kvyebciy	1
 奎依巴格乡	kvyibagexl	1
 胯舟蛾	kxvzee	1
+跨语种转写	kxyuvsvrxp	1
 昆北街道	kybwjpdc	1
 昆工路街道	kygslujpdc	1
 昆仑街道	kylyjpdc	1
@@ -5442,10 +5507,12 @@
 口泉街道	kzqrjpdc	1
 口镇街道	kzvfjpdc	1
 口夜蛾	kzyeee	1
+口语化改写	kzyuhxgdxp	1
 喇叭沟门满族乡	labagzmfmjzuxl	1
 喇叭河镇	labahevf	1
 喇叭菌	labajy	1
 拉比达蜥	labidaxi	1
+拉布拉多鸭	labuladoya	1
 拉布普乡	labupuxl	1
 拉古满族乡	lagumjzuxl	1
 腊灰蝶	lahvdp	1
@@ -5467,6 +5534,7 @@
 拉韦齐群岛	lawwqiqydc	1
 蜡绡蝶	laxndp	1
 拉依喀乡	layikaxl	1
+蜡嘴雁	lazvyj	1
 临苯二甲酸酯	lbbferjxsrvi	1
 临北回族乡	lbbwhvzuxl	1
 临沧双江	lbchuljl	1
@@ -5544,6 +5612,7 @@
 棱背蜥	lgbwxi	1
 棱镜取景器	lgjkqujkqi	1
 冷凝集试验阳性	lgnkjiuiyjyhxk	1
+冷启动回归	lgqidshvgv	1
 冷水关镇	lguvgrvf	1
 冷水江街道	lguvjljpdc	1
 冷水林场	lguvlbih	1
@@ -5662,6 +5731,7 @@
 李相街道	lixljpdc	1
 理想溶液	lixlrsye	1
 离线告警	lixmgcjk	1
+离线重排	lixmispd	1
 离线听写	lixmtkxp	1
 离线文件夹	lixmwfjmjx	1
 丽绡蚬蝶	lixnxmdp	1
@@ -5696,6 +5766,7 @@
 兰花鸢尾	ljhxyrww	1
 兰城街道	ljigjpdc	1
 蓝尺蛾	ljiiee	1
+蓝翅雁	ljiiyj	1
 兰卡石龙子	ljkauilszi	1
 兰岭乡	ljlkxl	1
 拦隆口镇	ljlskzvf	1
@@ -5718,6 +5789,7 @@
 蓝星百合	ljxkbdhe	1
 蓝星鸢尾	ljxkyrww	1
 兰亚街道	ljyajpdc	1
+蓝眼鸬鹚	ljyjluci	1
 岭北街道	lkbwjpdc	1
 岭东街道	lkdsjpdc	1
 灵峰街道	lkfgjpdc	1
@@ -5751,6 +5823,7 @@
 灵隐街道	lkybjpdc	1
 羚羊国家公园	lkyhgojxgsyr	1
 灵源街道	lkyrjpdc	1
+领域词重排	lkyuciispd	1
 凌云册乡	lkyycexl	1
 凌云路街道	lkyylujpdc	1
 凌云蹄盖蕨	lkyytigdjt	1
@@ -5988,6 +6061,7 @@
 流沙河镇	lquahevf	1
 刘氏大眼鲷	lquidayjdn	1
 六十户乡	lquihuxl	1
+流式解码器	lquijpmaqi	1
 六十铺镇	lquipuvf	1
 柳山湖镇	lqujhuvf	1
 柳树店乡	lquudmxl	1
@@ -6083,6 +6157,7 @@
 潞源街道	luyrjpdc	1
 芦源林场	luyrlbih	1
 氯氨基苯甲酸	lvanjibfjxsr	1
+绿白穗莎草	lvbdsvsocc	1
 吕本	lvbf	1
 氯苯基乙酰氯	lvbfjiyixmlv	1
 氯苯肼盐酸盐	lvbfjkyjsryj	1
@@ -6102,6 +6177,7 @@
 氯化镁四水合物	lvhxmwsiuvhewu	1
 氯化三甲基硅烷	lvhxsjjxjigvwj	1
 绿城公园	lviggsyr	1
+绿翅雁	lviiyj	1
 绿胶藻	lvjnzc	1
 缕蛱蝶	lvjxdp	1
 氯甲基苯甲酸	lvjxjibfjxsr	1
@@ -6119,6 +6195,7 @@
 绿叶木蓼	lvyemuln	1
 氯乙胺盐酸盐	lvyianyjsryj	1
 雷达导航	lwdadchh	1
+肋果慈姑	lwgocigu	1
 肋蛱蝶	lwjxdp	1
 肋藤壶	lwtghu	1
 伦布雪乡	lybuxtxl	1
@@ -6206,6 +6283,7 @@
 毛壳菌	mckejy	1
 帽盔山街道	mckvujjpdc	1
 毛里湖镇	mclihuvf	1
+毛笠莎草	mclisocc	1
 毛蔓豆	mcmjdz	1
 牦牛坪乡	mcnqpkxl	1
 猫弄蝶	mcnsdp	1
@@ -6232,6 +6310,7 @@
 麦克风啸叫	mdkefgxnjn	1
 霾弄蝶	mdnsdp	1
 麦氏铁爪鹀	mduitpvxwu	1
+门店核销码	mfdmhexnma	1
 门店自提码	mfdmzitima	1
 勐底农场	mgdinsih	1
 勐董镇	mgdsvf	1
@@ -6271,6 +6350,7 @@
 密叶杜鹃	miyedujr	1
 密叶棘豆	miyejidz	1
 密叶荆芥	miyejkjp	1
+密叶石莲	miyeuilm	1
 弥阳街道	miyhjpdc	1
 咪唑羧酸	mizososr	1
 满德堂乡	mjdethxl	1
@@ -6369,6 +6449,7 @@
 墨天牛	motmnq	1
 磨脂鲤	movili	1
 墨西哥盲蜥	moxigemhxi	1
+模型存储空间	moxkcyiuksjm	1
 膜蟹蛛	moxpvu	1
 膜叶冷蕨	moyelgjt	1
 牡丹街道	mudjjpdc	1
@@ -6401,6 +6482,7 @@
 木子店镇	muzidmvf	1
 梅村街道	mwcyjpdc	1
 梅尔基奥群岛	mwerjiaoqydc	1
+玫瑰琵鹭	mwgvpilu	1
 美钩蛾	mwgzee	1
 媚灰蝶	mwhvdp	1
 梅花村街道	mwhxcyjpdc	1
@@ -6408,6 +6490,7 @@
 梅江街道	mwjljpdc	1
 煤矿街道	mwkljpdc	1
 美林公园	mwlbgsyr	1
+美丽莲	mwlilm	1
 梅里斯街道	mwlisijpdc	1
 梅里斯镇	mwlisivf	1
 梅龙街道	mwlsjpdc	1
@@ -6421,9 +6504,11 @@
 眉刷蕨	mwuxjt	1
 美洲兜兰	mwvzdzlj	1
 美舟蛾	mwvzee	1
+美洲鹮	mwvzhr	1
 美洲林跳鼠	mwvzlbtnuu	1
 美洲鬣蜥	mwvzlpxi	1
 梅州梅江	mwvzmwjl	1
+美洲夜鹭	mwvzyelu	1
 美洲鸢	mwvzyr	1
 梅溪公园	mwxigsyr	1
 梅溪湖街道	mwxihujpdc	1
@@ -6495,6 +6580,7 @@
 拟卵叶银莲花	nilryeyblmhx	1
 拟隆胎鳚	nilstdww	1
 拟毛兰	nimclj	1
+拟毛轴莎草	nimcvzsocc	1
 拟鳗鲡	nimjli	1
 尼美舒利凝胶	nimwuulinkjn	1
 拟片脊叶蝉	nipmjiyeij	1
@@ -6730,6 +6816,7 @@
 欧拉秀玛乡	oulaxqmaxl	1
 欧里镇	oulivf	1
 欧罗蜥	ouloxi	1
+欧鸬鹚	ouluci	1
 欧沐沦街道	oumulyjpdc	1
 欧洲鸬鹚	ouvzluci	1
 欧文蜥	ouwfxi	1
@@ -6958,6 +7045,7 @@
 佩氏丽脂鲤	pwuilivili	1
 佩氏拟无齿脂鲤	pwuiniwuiivili	1
 佩氏兔脂鲤	pwuituvili	1
+配置回读	pwvihvdu	1
 培英街道	pwykjpdc	1
 培元街道	pwyrjpdc	1
 勤锋农场	qbfgnsih	1
@@ -6973,6 +7061,7 @@
 七百间街道	qibdjmjpdc	1
 七百弄乡	qibdnsxl	1
 漆斑菌	qibjjy	1
+七瓣莲	qibjlm	1
 旗斑螟	qibjmk	1
 奇波灰蝶	qibohvdp	1
 七步沟村	qibugzcy	1
@@ -7317,6 +7406,7 @@
 桥梓公园	qnzigsyr	1
 桥子林场	qnzilbih	1
 桥自弯镇	qnziwjvf	1
+鞘嘴鸥	qnzvou	1
 切孢藻	qpbczc	1
 切翅单环蝶	qpiidjhrdp	1
 切翅眉眼蝶	qpiimwyjdp	1
@@ -7333,6 +7423,7 @@
 球绿藻	qqlvzc	1
 球毛藻	qqmczc	1
 求索街道	qqsojpdc	1
+球穗莎草	qqsvsocc	1
 丘苔蛾	qqtdee	1
 全斑驼背脂鲤	qrbjtobwvili	1
 全斑兔脂鲤	qrbjtuvili	1
@@ -7428,6 +7519,8 @@
 恰秀路街道	qxxqlujpdc	1
 裙绡蝶	qyxndp	1
 娆粉蝶	rcffdp	1
+热词重打分	reciisdaff	1
+热词偏置	recipmvi	1
 热固性黏合剂	reguxknmheji	1
 热硫化型硅橡胶	relqhxxkgvxljn	1
 热斯坦街道	resitjjpdc	1
@@ -7685,6 +7778,7 @@
 四鳞爪蜥	silbvcxi	1
 四棱蒿	silghc	1
 四棱荠	silgji	1
+四棱穗莎草	silgsvsocc	1
 似狼绵鳚	silhmmww	1
 四里村街道	silicyjpdc	1
 四里店镇	silidmvf	1
@@ -8760,6 +8854,7 @@
 团叶杜鹃	tryedujr	1
 团叶槲蕨	tryehujt	1
 同斑螟	tsbjmk	1
+同步冲突副本	tsbuistufubf	1
 同步接口	tsbujpkz	1
 同德街道	tsdejpdc	1
 同福街道	tsfujpdc	1
@@ -8770,6 +8865,7 @@
 通化二道江	tshxerdcjl	1
 通化梅河口	tshxmwhekz	1
 桐城街道	tsigjpdc	1
+铜翅鸭	tsiiya	1
 同济新村	tsjixbcy	1
 同景公园	tsjkgsyr	1
 同卷蛾	tsjree	1
@@ -8796,6 +8892,7 @@
 同心满族乡	tsxbmjzuxl	1
 同心清真大寺	tsxbqkvfdasi	1
 桐乡街道	tsxljpdc	1
+同音候选	tsybhzxr	1
 同益街道	tsyijpdc	1
 桐屿街道	tsyujpdc	1
 桐子林镇	tszilbvf	1
@@ -8870,6 +8967,7 @@
 头痛头昏	tztstzhy	1
 头寨子镇	tzvdzivf	1
 头站镇	tzvjvf	1
+头状穗莎草	tzvlsvsocc	1
 头坞新村	tzwuxbcy	1
 透绡蝶	tzxndp	1
 沙包街道	uabcjpdc	1
@@ -8940,6 +9038,8 @@
 韶关浈江	ucgrvfjl	1
 韶关武江	ucgrwujl	1
 少海街道	uchdjpdc	1
+少花毛轴莎草	uchxmcvzsocc	1
+少花穗莎草	uchxsvsocc	1
 少林街道	uclbjpdc	1
 少棱圆鲱	uclgyrfw	1
 哨酸益康唑溶液	ucsryikhzorsye	1
@@ -9001,6 +9101,7 @@
 省军区旧址	ugjyqujqvi	1
 省立恐龙公园	uglikslsgsyr	1
 生米街道	ugmijpdc	1
+声母混淆	ugmuhyxn	1
 升平街道	ugpkjpdc	1
 圣泉街道	ugqrjpdc	1
 圣人涧镇	ugrfjmvf	1
@@ -9009,6 +9110,7 @@
 胜山林场	ugujlbih	1
 圣水峪镇	uguvyuvf	1
 生物科技产业园	ugwukejiijyeyr	1
+声学模型量化	ugxtmoxkllhx	1
 声学特征	ugxttevg	1
 剩余应力	ugyuykli	1
 上巴河镇	uhbahevf	1
@@ -9229,6 +9331,7 @@
 十六酸十六酯	uilqsruilqvi	1
 十六十八叔胺	uilquibauuan	1
 十六酰胺乙醇	uilqxmanyiiy	1
+始鸬鹚	uiluci	1
 十美堂镇	uimwthvf	1
 时频掩蔽	uipbyjbi	1
 石袍菌	uipcjy	1
@@ -9448,6 +9551,7 @@
 双庙街乡	ulmnjpxl	1
 双庙子镇	ulmnzivf	1
 双囊藻	ulnhzc	1
+双拼补全	ulpbbuqr	1
 双牌打鼓坪林场	ulpddagupklbih	1
 双牌五星岭林场	ulpdwuxklklbih	1
 双朋西乡	ulpgxixl	1
@@ -9498,6 +9602,7 @@
 双唑泰棉栓	ulzotdmmur	1
 双足蚓蜥	ulzuybxi	1
 烁划椿	uohxiy	1
+说话人日志	uohxrfrivi	1
 栓齿菌	uriijy	1
 栓孔菌	urksjy	1
 梳杯兰	uubwlj	1
@@ -9586,6 +9691,7 @@
 水鼩鼱	uvqujk	1
 水曲柳镇	uvqulqvf	1
 水溶性抗氧剂	uvrsxkkhyhji	1
+水莎草	uvsocc	1
 水塔街街道	uvtajpjpdc	1
 水塔山街道	uvtaujjpdc	1
 水亭畲族乡	uvtkuezuxl	1
@@ -9601,12 +9707,14 @@
 水寨街道	uvvdjpdc	1
 水西街道	uvxijpdc	1
 水西门街道	uvximfjpdc	1
+水仙菖蒲	uvxmihpu	1
 水泄彝族乡	uvxpyizuxl	1
 水冶街道	uvyejpdc	1
 水营街道	uvykjpdc	1
 水月寺街街道	uvytsijpjpdc	1
 水月寺镇	uvytsivf	1
 水峪贯乡	uvyugrxl	1
+刷码进站	uxmajbvj	1
 舜德乡	uydexl	1
 顺城公园	uyiggsyr	1
 寿安街道	uzanjpdc	1
@@ -9615,6 +9723,7 @@
 收货时间段	uzhouijmdr	1
 瘦甲藻	uzjxzc	1
 首末车时刻	uzmoieuike	1
+首屏命中率	uzpkmkvslv	1
 手撕发票	uzsifapn	1
 寿山寺镇	uzujsivf	1
 寿张集镇	uzvhjivf	1
@@ -9645,7 +9754,9 @@
 昭仁街道	vcrfjpdc	1
 沼潭街道	vctjjpdc	1
 昭通绥江	vctssvjl	1
+沼生水莎草	vcuguvsocc	1
 招束沟镇	vcuugzvf	1
+爪哇黑莎草	vcwahwsocc	1
 照旺庄镇	vcwhvlvf	1
 赵西垸林场	vcxiyrlbih	1
 昭阳街道	vcyhjpdc	1
@@ -9802,6 +9913,7 @@
 丈子头村	vhzitzcy	1
 纸苞兰	vibclj	1
 制版工艺	vibjgsyi	1
+只读历史存档	viduliuicydh	1
 栉耳蜥	vierxi	1
 智凤街道	vifgjpdc	1
 指管藻	vigrzc	1
@@ -9967,6 +10079,7 @@
 中心街街道	vsxbjpjpdc	1
 中新连齿鲨	vsxblmiiua	1
 中心路街道	vsxblujpdc	1
+中新麻鸭	vsxbmaya	1
 中新猛鸮	vsxbmgxn	1
 中西林场	vsxilbih	1
 众兴集镇	vsxkjivf	1
@@ -10031,6 +10144,7 @@
 珠街街道	vujpjpdc	1
 竹节兰	vujplj	1
 珠街彝族乡	vujpyizuxl	1
+逐句核对	vujuhedv	1
 侏锯齿脂鲤	vujuiivili	1
 朱家祠	vujxci	1
 朱家新村	vujxxbcy	1
@@ -10761,6 +10875,7 @@
 无叶豆	wuyedz	1
 五叶凤尾蕨	wuyefgwwjt	1
 乌叶蝉	wuyeij	1
+无叶莲	wuyelm	1
 乌杨街道	wuyhjpdc	1
 五羊新村	wuyhxbcy	1
 武夷街道	wuyijpdc	1
@@ -11274,6 +11389,7 @@
 仙市古镇	xmuiguvf	1
 显示帧率	xmuivflv	1
 先知清真寺	xmviqkvfsi	1
+线状穗莎草	xmvlsvsocc	1
 仙霞铁线蕨	xmxxtpxmjt	1
 仙霞镇	xmxxvf	1
 仙霞新村街道	xmxxxbcyjpdc	1
@@ -11530,6 +11646,7 @@
 宣化店镇	xrhxdmvf	1
 旋花藻	xrhxzc	1
 旋桨鸢尾	xrjlyrww	1
+旋鳞莎草	xrlbsocc	1
 宣平街道	xrpkjpdc	1
 旋鞘藻	xrqnzc	1
 渲染视图	xrrjuitu	1
@@ -11677,6 +11794,7 @@
 下应街道	xxykjpdc	1
 夏园新村	xxyrxbcy	1
 下渔口镇	xxyukzvf	1
+狭嘴潜鸭	xxzvqmya	1
 巡船胡同	xyirhuts	1
 巡检司镇	xyjmsivf	1
 寻山街道	xyujjpdc	1
@@ -12037,6 +12155,7 @@
 怡景新村	yijkxbcy	1
 挹江门街道	yijlmfjpdc	1
 一间房村	yijmfhcy	1
+一键恢复默认	yijmhvfumorf	1
 一建新村	yijmxbcy	1
 异角蟾	yijnij	1
 漪蛱蝶	yijxdp	1
@@ -12254,6 +12373,7 @@
 岩生碎米荠	yjugsvmiji	1
 岩生小报春	yjugxnbciy	1
 岩生银莲花	yjugyblmhx	1
+延时摄影模式	yjuiueykmoui	1
 岩石州立公园	yjuivzligsyr	1
 燕山街道	yjujjpdc	1
 燕山路街道	yjujlujpdc	1
@@ -12323,6 +12443,7 @@
 园东新村	yrdsxbcy	1
 原儿茶酸乙酯	yreriasryivi	1
 圆腹棱鲱	yrfulgfw	1
+圆果慈姑	yrgocigu	1
 原管藻	yrgrzc	1
 沅古坪镇	yrgupkvf	1
 原硅酸四甲酯	yrgvsrsijxvi	1
@@ -12366,6 +12487,7 @@
 原圣役螳	yrugyith	1
 原始比目鱼	yruibimuyu	1
 圆石斧脂鲤	yruifuvili	1
+原始观音座莲	yruigrybzolm	1
 袁山公园	yrujgsyr	1
 元山子乡	yrujzixl	1
 原指树蛙	yrviuuwa	1
@@ -12567,11 +12689,13 @@
 渔峡口镇	yuxxkzvf	1
 语音草稿	yuybccgc	1
 语音叠加	yuybdpjx	1
+语音端点检测	yuybdrdmjmce	1
 语音断句	yuybdrju	1
 语音活动检测	yuybhodsjmce	1
 语音响应	yuybxlyk	1
 羽叶花柏	yuyehxbd	1
 育婴堂旧址	yuykthjqvi	1
+预约取件	yuytqujm	1
 余字乡	yuzixl	1
 云斑锉唇蛇鳗	yybjcoiyuemj	1
 云顶滑雪公园	yydkhxxtgsyr	1
@@ -12597,6 +12721,7 @@
 云门大觉禅寺	yymfdajtijsi	1
 云门街道	yymfjpdc	1
 云门山街道	yymfujjpdc	1
+韵母混淆	yymuhyxn	1
 云南毛蕨	yynjmcjt	1
 云南网蕨	yynjwhjt	1
 云鹏道街道	yypgdcjpdc	1
@@ -12627,6 +12752,7 @@
 云苑新村	yyyrxbcy	1
 右安门街道	yzanmfjpdc	1
 疣胞苔	yzbctd	1
+疣鼻栖鸭	yzbiqiya	1
 疣背毒蛙	yzbwduwa	1
 右北平镇	yzbwpkvf	1
 优刺蛾	yzciee	1
@@ -12722,6 +12848,7 @@
 增生性毛发囊肿	zgugxkmcfanhvs	1
 增生性毛囊囊肿	zgugxkmcnhnhvs	1
 子材街道	zicdjpdc	1
+字词召回	zicivchv	1
 自定义行距	zidkyihhju	1
 自定义字号	zidkyizihc	1
 自动补标点	zidsbubndm	1
@@ -12747,6 +12874,7 @@
 梓门桥镇	zimfqnvf	1
 滋泥泉子镇	ziniqrzivf	1
 自凝树脂	zinkuuvi	1
+紫穗毛轴莎草	zisvmcvzsocc	1
 子拖西乡	zitoxixl	1
 自适应曝光	ziuiykbcgl	1
 自适应背光	ziuiykbwgl	1
@@ -12773,6 +12901,7 @@
 钻灰蝶	zrhvdp	1
 纵胞藻	zsbczc	1
 棕鞭藻	zsbmzc	1
+棕背燕鸥	zsbwyjou	1
 宗汉街道	zshjjpdc	1
 宗角禄康公园	zsjnlukhgsyr	1
 总口农场	zskznsih	1

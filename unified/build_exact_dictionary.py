@@ -236,9 +236,18 @@ BETA54_TOPICS = {
     ),
 }
 
+BETA59_TOPICS = {
+    "wuzhong": (
+        "additional_waterbirds_and_plants", 128,
+        ("鸊鷉", "鹭", "鹳", "鹮", "鹬", "雁", "鹈鹕", "鸥", "鸭", "鸬鹚",
+         "眼子菜", "浮萍", "睡莲", "莲", "慈姑", "茨菇", "莎草", "芦苇", "菖蒲", "菱", "萍"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
     "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS, "beta54": BETA54_TOPICS,
+    "beta59": BETA59_TOPICS,
 }
 TOWNSHIP_SOURCE = {
     "source": (
@@ -375,7 +384,7 @@ def generate(args):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
-    if not editorial_only and args.batch not in ("beta52", "beta53", "beta54") and not args.reviewed:
+    if not editorial_only and args.batch not in ("beta52", "beta53", "beta54", "beta59") and not args.reviewed:
         raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     with ZipFile(args.prior_apk) as archive:
         stock, readings = stock_dictionary(archive)
@@ -417,7 +426,7 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53", "beta54") else 4
+        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59") else 4
         rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)
     for label, path in paths.items():
         verify(path, specs[label][1])

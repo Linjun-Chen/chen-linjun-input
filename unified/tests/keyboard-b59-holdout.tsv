@@ -1,0 +1,1501 @@
+category	word	reading	full	xiaohe	bundled	corroborated	idiom	source_table	source_frequency
+medicine	精神	jing shen	jingshen	jkuf	True	True	False	medical	606946
+medicine	医院	yi yuan	yiyuan	yiyr	True	True	False	medical	580436
+medicine	检查	jian cha	jiancha	jmia	True	True	False	medical	580138
+medicine	死亡	si wang	siwang	siwh	True	True	False	medical	428687
+medicine	恢复	hui fu	huifu	hvfu	True	True	False	medical	329411
+medicine	意识	yi shi	yishi	yiui	True	True	False	medical	299155
+medicine	医疗	yi liao	yiliao	yiln	True	True	False	medical	290407
+medicine	治疗	zhi liao	zhiliao	viln	True	True	False	medical	287165
+medicine	卫生	wei sheng	weisheng	wwug	True	True	False	medical	242636
+medicine	患者	huan zhe	huanzhe	hrve	True	True	False	medical	195788
+medicine	检测	jian ce	jiance	jmce	True	True	False	medical	189815
+medicine	接触	jie chu	jiechu	jpiu	True	True	False	medical	186659
+medicine	监测	jian ce	jiance	jmce	True	True	False	medical	179771
+medicine	应急	ying ji	yingji	ykji	True	True	False	medical	176681
+medicine	缓解	huan jie	huanjie	hrjp	True	True	False	medical	174909
+medicine	预防	yu fang	yufang	yufh	True	True	False	medical	161366
+medicine	损害	sun hai	sunhai	syhd	True	True	False	medical	155599
+medicine	疾病	ji bing	jibing	jibk	True	True	False	medical	152915
+medicine	手术	shou shu	shoushu	uzuu	True	True	False	medical	117069
+medicine	病人	bing ren	bingren	bkrf	True	True	False	medical	109328
+medicine	人体	ren ti	renti	rfti	True	True	False	medical	94970
+medicine	感染	gan ran	ganran	gjrj	True	True	False	medical	94768
+medicine	症状	zheng zhuang	zhengzhuang	vgvl	True	True	False	medical	89318
+medicine	医学	yi xue	yixue	yixt	True	True	False	medical	86135
+medicine	诊断	zhen duan	zhenduan	vfdr	True	True	False	medical	82265
+medicine	医药	yi yao	yiyao	yiyc	True	True	False	medical	78913
+medicine	防治	fang zhi	fangzhi	fhvi	True	True	False	medical	77390
+medicine	辐射	fu she	fushe	fuue	True	True	False	medical	75581
+medicine	生物	sheng wu	shengwu	ugwu	True	True	False	medical	70512
+medicine	吸收	xi shou	xishou	xiuz	True	True	False	medical	70373
+medicine	敏感	min gan	mingan	mbgj	True	True	False	medical	69913
+medicine	药物	yao wu	yaowu	ycwu	True	True	False	medical	69709
+medicine	部位	bu wei	buwei	buww	True	True	False	medical	66422
+medicine	康复	kang fu	kangfu	khfu	True	True	False	medical	66120
+medicine	自杀	zi sha	zisha	ziua	True	True	False	medical	65113
+medicine	营养	ying yang	yingyang	ykyh	True	True	False	medical	64702
+medicine	流行	liu xing	liuxing	lqxk	True	True	False	medical	64209
+medicine	高压	gao ya	gaoya	gcya	True	True	False	medical	63018
+medicine	急救	ji jiu	jijiu	jijq	True	True	False	medical	58974
+medicine	残疾人	can ji ren	canjiren	cjjirf	True	True	False	medical	58094
+medicine	婴儿	ying er	yinger	yker	True	True	False	medical	54553
+medicine	血液	xue ye	xueye	xtye	True	True	False	medical	54242
+medicine	皮肤	pi fu	pifu	pifu	True	True	False	medical	53703
+medicine	复苏	fu su	fusu	fusu	True	True	False	medical	53233
+medicine	临床	lin chuang	linchuang	lbil	True	True	False	medical	52763
+medicine	扩张	kuo zhang	kuozhang	kovh	True	True	False	medical	52225
+medicine	保健	bao jian	baojian	bcjm	True	True	False	medical	50989
+medicine	残疾	can ji	canji	cjji	True	True	False	medical	50379
+medicine	抑制	yi zhi	yizhi	yivi	True	True	False	medical	47641
+medicine	视觉	shi jue	shijue	uijt	True	True	False	medical	46790
+medicine	良性	liang xing	liangxing	llxk	True	True	False	medical	46549
+medicine	样本	yang ben	yangben	yhbf	True	True	False	medical	45940
+medicine	不适	bu shi	bushi	buui	True	True	False	medical	45057
+medicine	疫情	yi qing	yiqing	yiqk	True	True	False	medical	44789
+medicine	身高	shen gao	shengao	ufgc	True	True	False	medical	44536
+medicine	中医	zhong yi	zhongyi	vsyi	True	True	False	medical	42569
+medicine	重组	chong zu	chongzu	iszu	True	True	False	medical	42474
+medicine	体内	ti nei	tinei	tinw	True	True	False	medical	42460
+medicine	损伤	sun shang	sunshang	syuh	True	True	False	medical	40020
+medicine	消化	xiao hua	xiaohua	xnhx	True	True	False	medical	40001
+medicine	怀孕	huai yun	huaiyun	hkyy	True	True	False	medical	39849
+medicine	积水	ji shui	jishui	jiuv	True	True	False	medical	39447
+medicine	病毒	bing du	bingdu	bkdu	True	True	False	medical	38831
+medicine	诊疗	zhen liao	zhenliao	vfln	True	True	False	medical	38621
+medicine	心脏	xin zang	xinzang	xbzh	True	True	False	medical	38546
+medicine	计划生育	ji hua sheng yu	jihuashengyu	jihxugyu	True	True	False	medical	37743
+medicine	体重	ti zhong	tizhong	tivs	True	True	False	medical	37618
+medicine	视角	shi jiao	shijiao	uijn	True	True	False	medical	37574
+medicine	恶性	e xing	exing	eexk	True	True	False	medical	36729
+medicine	神经	shen jing	shenjing	ufjk	True	True	False	medical	36506
+medicine	癌症	ai zheng	aizheng	aivg	True	True	False	medical	35606
+medicine	骨折	gu zhe	guzhe	guve	True	True	False	medical	35382
+medicine	致死	zhi si	zhisi	visi	True	True	False	medical	35355
+medicine	消毒	xiao du	xiaodu	xndu	True	True	False	medical	34296
+medicine	疲劳	pi lao	pilao	pilc	True	True	False	medical	34216
+medicine	呼吸	hu xi	huxi	huxi	True	True	False	medical	33975
+medicine	公共卫生	gong gong wei sheng	gonggongweisheng	gsgswwug	True	True	False	medical	33940
+medicine	疼痛	teng tong	tengtong	tgts	True	True	False	medical	33557
+medicine	孕妇	yun fu	yunfu	yyfu	True	True	False	medical	32878
+medicine	基因	ji yin	jiyin	jiyb	True	True	False	medical	32641
+medicine	瘫痪	tan huan	tanhuan	tjhr	True	True	False	medical	31795
+medicine	昏迷	hun mi	hunmi	hymi	True	True	False	medical	31442
+medicine	伤口	shang kou	shangkou	uhkz	True	True	False	medical	31081
+medicine	检疫	jian yi	jianyi	jmyi	True	True	False	medical	30790
+medicine	外科	wai ke	waike	wdke	True	True	False	medical	28090
+medicine	高血压	gao xue ya	gaoxueya	gcxtya	True	True	False	medical	27960
+medicine	心脏病	xin zang bing	xinzangbing	xbzhbk	True	True	False	medical	27533
+medicine	卫生局	wei sheng ju	weishengju	wwugju	True	True	False	medical	27235
+medicine	样品	yang pin	yangpin	yhpb	True	True	False	medical	27048
+medicine	中毒	zhong du	zhongdu	vsdu	True	True	False	medical	26243
+medicine	肢体	zhi ti	zhiti	viti	True	True	False	medical	25456
+medicine	睡眠	shui mian	shuimian	uvmm	True	True	False	medical	25340
+medicine	生命力	sheng ming li	shengmingli	ugmkli	True	True	False	medical	25218
+medicine	中药	zhong yao	zhongyao	vsyc	True	True	False	medical	24400
+medicine	生理	sheng li	shengli	ugli	True	True	False	medical	24183
+medicine	大脑	da nao	danao	danc	True	True	False	medical	24157
+medicine	肿瘤	zhong liu	zhongliu	vslq	True	True	False	medical	23899
+medicine	发育	fa yu	fayu	fayu	True	True	False	medical	23811
+medicine	按摩	an mo	anmo	anmo	True	True	False	medical	23557
+medicine	乏力	fa li	fali	fali	True	True	False	medical	23492
+medicine	呼吸道	hu xi dao	huxidao	huxidc	True	True	False	medical	23457
+medicine	萎缩	wei suo	weisuo	wwso	True	True	False	medical	23334
+medicine	弹性	tan xing	tanxing	tjxk	True	True	False	medical	23069
+medicine	肌肉	ji rou	jirou	jirz	True	True	False	medical	23007
+medicine	体质	ti zhi	tizhi	tivi	True	True	False	medical	22322
+medicine	器官	qi guan	qiguan	qigr	True	True	False	medical	22148
+medicine	再生	zai sheng	zaisheng	zdug	True	True	False	medical	22136
+medicine	发热	fa re	fare	fare	True	True	False	medical	22124
+medicine	呕吐	ou tu	outu	outu	True	True	False	medical	22078
+medicine	治愈	zhi yu	zhiyu	viyu	True	True	False	medical	21678
+medicine	咳嗽	ke sou	kesou	kesz	True	True	False	medical	21412
+medicine	发作	fa zuo	fazuo	fazo	True	True	False	medical	21339
+medicine	急诊	ji zhen	jizhen	jivf	True	True	False	medical	21279
+medicine	血压	xue ya	xueya	xtya	True	True	False	medical	21033
+medicine	轮椅	lun yi	lunyi	lyyi	True	True	False	medical	21010
+medicine	发烧	fa shao	fashao	fauc	True	True	False	medical	20921
+medicine	传染病	chuan ran bing	chuanranbing	irrjbk	True	True	False	medical	20805
+medicine	头痛	tou tong	toutong	tzts	True	True	False	medical	20602
+medicine	移植	yi zhi	yizhi	yivi	True	True	False	medical	20519
+medicine	细菌	xi jun	xijun	xijy	True	True	False	medical	19962
+medicine	注射	zhu she	zhushe	vuue	True	True	False	medical	19915
+medicine	疫苗	yi miao	yimiao	yimn	True	True	False	medical	19780
+medicine	负荷	fu he	fuhe	fuhe	True	True	False	medical	19325
+medicine	慢性	man xing	manxing	mjxk	True	True	False	medical	19192
+medicine	急性	ji xing	jixing	jixk	True	True	False	medical	19191
+medicine	矫正	jiao zheng	jiaozheng	jnvg	True	True	False	medical	19094
+medicine	血管	xue guan	xueguan	xtgr	True	True	False	medical	18957
+medicine	颈部	jing bu	jingbu	jkbu	True	True	False	medical	18908
+medicine	视力	shi li	shili	uili	True	True	False	medical	18907
+medicine	植入	zhi ru	zhiru	viru	True	True	False	medical	18675
+medicine	诊治	zhen zhi	zhenzhi	vfvi	True	True	False	medical	18601
+medicine	监护	jian hu	jianhu	jmhu	True	True	False	medical	18501
+medicine	烧伤	shao shang	shaoshang	ucuh	True	True	False	medical	18427
+medicine	创伤	chuang shang	chuangshang	iluh	True	True	False	medical	18031
+medicine	分化	fen hua	fenhua	ffhx	True	True	False	medical	17981
+medicine	细胞	xi bao	xibao	xibc	True	True	False	medical	17869
+medicine	发病率	fa bing lv	fabinglv	fabklv	True	True	False	medical	17541
+medicine	头晕	tou yun	touyun	tzyy	True	True	False	medical	17373
+medicine	恶心	e xin	exin	eexb	True	True	False	medical	17356
+medicine	白血病	bai xue bing	baixuebing	bdxtbk	True	True	False	medical	17294
+medicine	外伤	wai shang	waishang	wduh	True	True	False	medical	17157
+medicine	死亡率	si wang lv	siwanglv	siwhlv	True	True	False	medical	16314
+medicine	新生儿	xin sheng er	xinshenger	xbuger	True	True	False	medical	16210
+medicine	艾滋病	ai zi bing	aizibing	aizibk	True	True	False	medical	16147
+medicine	大腿	da tui	datui	datv	True	True	False	medical	15964
+medicine	背部	bei bu	beibu	bwbu	True	True	False	medical	15826
+medicine	流泪	liu lei	liulei	lqlw	True	True	False	medical	15809
+medicine	腹泻	fu xie	fuxie	fuxp	True	True	False	medical	15751
+medicine	抽样	chou yang	chouyang	izyh	True	True	False	medical	15700
+medicine	水污染	shui wu ran	shuiwuran	uvwurj	True	True	False	medical	15673
+medicine	医疗器械	yi liao qi xie	yiliaoqixie	yilnqixp	True	True	False	medical	15571
+medicine	内科	nei ke	neike	nwke	True	True	False	medical	15542
+medicine	大拇指	da mu zhi	damuzhi	damuvi	True	True	False	medical	15539
+medicine	精神病	jing shen bing	jingshenbing	jkufbk	True	True	False	medical	15503
+medicine	脂肪	zhi fang	zhifang	vifh	True	True	False	medical	15265
+medicine	激光	ji guang	jiguang	jigl	True	True	False	medical	15251
+medicine	化验	hua yan	huayan	hxyj	True	True	False	medical	15171
+medicine	儿科	er ke	erke	erke	True	True	False	medical	15136
+medicine	根治	gen zhi	genzhi	gfvi	True	True	False	medical	15094
+medicine	生命体征	sheng ming ti zheng	shengmingtizheng	ugmktivg	True	True	False	medical	15093
+medicine	防疫	fang yi	fangyi	fhyi	True	True	False	medical	14971
+medicine	传染	chuan ran	chuanran	irrj	True	True	False	medical	14944
+medicine	窒息	zhi xi	zhixi	vixi	True	True	False	medical	14936
+medicine	体温	ti wen	tiwen	tiwf	True	True	False	medical	14771
+medicine	畸形	ji xing	jixing	jixk	True	True	False	medical	14560
+medicine	硬化	ying hua	yinghua	ykhx	True	True	False	medical	14167
+medicine	骨头	gu tou	gutou	gutz	True	True	False	medical	14055
+medicine	标本	biao ben	biaoben	bnbf	True	True	False	medical	13989
+medicine	口腔	kou qiang	kouqiang	kzql	True	True	False	medical	13937
+medicine	饱和	bao he	baohe	bche	True	True	False	medical	13908
+medicine	晚期	wan qi	wanqi	wjqi	True	True	False	medical	13860
+medicine	错位	cuo wei	cuowei	coww	True	True	False	medical	13720
+medicine	四肢	si zhi	sizhi	sivi	True	True	False	medical	13661
+medicine	肝脏	gan zang	ganzang	gjzh	True	True	False	medical	13599
+medicine	阳性	yang xing	yangxing	yhxk	True	True	False	medical	13520
+medicine	高危	gao wei	gaowei	gcww	True	True	False	medical	13482
+medicine	献血	xian xue	xianxue	xmxt	True	True	False	medical	13413
+medicine	后遗症	hou yi zheng	houyizheng	hzyivg	True	True	False	medical	13371
+medicine	处方	chu fang	chufang	iufh	True	True	False	medical	13333
+medicine	免疫力	mian yi li	mianyili	mmyili	True	True	False	medical	13192
+medicine	鉴别	jian bie	jianbie	jmbp	True	True	False	medical	13051
+medicine	胎儿	tai er	taier	tder	True	True	False	medical	13050
+medicine	骨科	gu ke	guke	guke	True	True	False	medical	12364
+medicine	复发	fu fa	fufa	fufa	True	True	False	medical	12343
+medicine	遗传	yi chuan	yichuan	yiir	True	True	False	medical	12306
+medicine	输血	shu xue	shuxue	uuxt	True	True	False	medical	12198
+medicine	慢性病	man xing bing	manxingbing	mjxkbk	True	True	False	medical	12182
+medicine	中风	zhong feng	zhongfeng	vsfg	True	True	False	medical	12175
+medicine	失眠	shi mian	shimian	uimm	True	True	False	medical	12103
+medicine	病因	bing yin	bingyin	bkyb	True	True	False	medical	11914
+medicine	舌尖	she jian	shejian	uejm	True	True	False	medical	11851
+medicine	脉络	mai luo	mailuo	mdlo	True	True	False	medical	11597
+medicine	微生物	wei sheng wu	weishengwu	wwugwu	True	True	False	medical	11596
+medicine	抗生素	kang sheng su	kangshengsu	khugsu	True	True	False	medical	11551
+medicine	开裂	kai lie	kailie	kdlp	True	True	False	medical	11527
+medicine	竞争性	jing zheng xing	jingzhengxing	jkvgxk	True	True	False	medical	11369
+medicine	过敏	guo min	guomin	gomb	True	True	False	medical	11217
+medicine	病变	bing bian	bingbian	bkbm	True	True	False	medical	11209
+medicine	包扎	bao za	baoza	bcza	True	True	False	medical	11084
+medicine	猝死	cu si	cusi	cusi	True	True	False	medical	11039
+medicine	关节	guan jie	guanjie	grjp	True	True	False	medical	10974
+medicine	心痛	xin tong	xintong	xbts	True	True	False	medical	10969
+medicine	衰竭	shuai jie	shuaijie	ukjp	True	True	False	medical	10915
+medicine	失明	shi ming	shiming	uimk	True	True	False	medical	10867
+medicine	疗法	liao fa	liaofa	lnfa	True	True	False	medical	10857
+medicine	剂量	ji liang	jiliang	jill	True	True	False	medical	10852
+medicine	肾脏	shen zang	shenzang	ufzh	True	True	False	medical	10690
+medicine	擦伤	ca shang	cashang	cauh	True	True	False	medical	10555
+medicine	低压	di ya	diya	diya	True	True	False	medical	10546
+medicine	血糖	xue tang	xuetang	xtth	True	True	False	medical	10540
+medicine	分娩	fen mian	fenmian	ffmm	True	True	False	medical	10410
+medicine	缺氧	que yang	queyang	qtyh	True	True	False	medical	10409
+medicine	诱因	you yin	youyin	yzyb	True	True	False	medical	10382
+medicine	眼科	yan ke	yanke	yjke	True	True	False	medical	10370
+medicine	眼眶	yan kuang	yankuang	yjkl	True	True	False	medical	10243
+medicine	担架	dan jia	danjia	djjx	True	True	False	medical	10205
+medicine	精神疾病	jing shen ji bing	jingshenjibing	jkufjibk	True	True	False	medical	10187
+medicine	取样	qu yang	quyang	quyh	True	True	False	medical	10111
+medicine	肠胃	chang wei	changwei	ihww	True	True	False	medical	10087
+medicine	胶囊	jiao nang	jiaonang	jnnh	True	True	False	medical	10031
+medicine	接种	jie zhong	jiezhong	jpvs	True	True	False	medical	10029
+medicine	支架	zhi jia	zhijia	vijx	True	True	False	medical	9905
+medicine	妇产科	fu chan ke	fuchanke	fuijke	True	True	False	medical	9903
+medicine	综合征	zong he zheng	zonghezheng	zshevg	True	True	False	medical	9833
+medicine	流产	liu chan	liuchan	lqij	True	True	False	medical	9811
+medicine	刺伤	ci shang	cishang	ciuh	True	True	False	medical	9805
+medicine	防风	fang feng	fangfeng	fhfg	True	True	False	medical	9777
+medicine	肺癌	fei ai	feiai	fwai	True	True	False	medical	9750
+medicine	麻木	ma mu	mamu	mamu	True	True	False	medical	9735
+medicine	解剖	jie pou	jiepou	jppz	True	True	False	medical	9669
+medicine	纱布	sha bu	shabu	uabu	True	True	False	medical	9649
+medicine	抵抗力	di kang li	dikangli	dikhli	True	True	False	medical	9581
+medicine	肺炎	fei yan	feiyan	fwyj	True	True	False	medical	9577
+medicine	心血管	xin xue guan	xinxueguan	xbxtgr	True	True	False	medical	9387
+medicine	免疫	mian yi	mianyi	mmyi	True	True	False	medical	9373
+medicine	超负荷	chao fu he	chaofuhe	icfuhe	True	True	False	medical	9200
+medicine	隐性	yin xing	yinxing	ybxk	True	True	False	medical	9168
+medicine	妇科	fu ke	fuke	fuke	True	True	False	medical	9126
+medicine	食物中毒	shi wu zhong du	shiwuzhongdu	uiwuvsdu	True	True	False	medical	9022
+medicine	消退	xiao tui	xiaotui	xntv	True	True	False	medical	8986
+medicine	麻醉	ma zui	mazui	mazv	True	True	False	medical	8954
+medicine	感染者	gan ran zhe	ganranzhe	gjrjve	True	True	False	medical	8948
+medicine	红肿	hong zhong	hongzhong	hsvs	True	True	False	medical	8897
+medicine	激素	ji su	jisu	jisu	True	True	False	medical	8847
+medicine	分泌	fen mi	fenmi	ffmi	True	True	False	medical	8761
+medicine	苍白	cang bai	cangbai	chbd	True	True	False	medical	8683
+medicine	炎症	yan zheng	yanzheng	yjvg	True	True	False	medical	8670
+medicine	乳腺癌	ru xian ai	ruxianai	ruxmai	True	True	False	medical	8626
+medicine	咬伤	yao shang	yaoshang	ycuh	True	True	False	medical	8491
+medicine	残障	can zhang	canzhang	cjvh	True	True	False	medical	8456
+medicine	异物	yi wu	yiwu	yiwu	True	True	False	medical	8365
+medicine	烫伤	tang shang	tangshang	thuh	True	True	False	medical	8343
+medicine	腹痛	fu tong	futong	futs	True	True	False	medical	8288
+medicine	骨骼	gu ge	guge	guge	True	True	False	medical	8209
+medicine	疫病	yi bing	yibing	yibk	True	True	False	medical	8111
+medicine	胸闷	xiong men	xiongmen	xsmf	True	True	False	medical	8086
+medicine	甲醛	jia quan	jiaquan	jxqr	True	True	False	medical	8073
+medicine	指甲	zhi jia	zhijia	vijx	True	True	False	medical	7926
+medicine	紊乱	wen luan	wenluan	wflr	True	True	False	medical	7832
+medicine	呼吸系统	hu xi xi tong	huxixitong	huxixits	True	True	False	medical	7825
+medicine	下肢	xia zhi	xiazhi	xxvi	True	True	False	medical	7810
+medicine	咽喉	yan hou	yanhou	yjhz	True	True	False	medical	7808
+medicine	内分泌	nei fen mi	neifenmi	nwffmi	True	True	False	medical	7775
+medicine	疗程	liao cheng	liaocheng	lnig	True	True	False	medical	7763
+medicine	休克	xiu ke	xiuke	xqke	True	True	False	medical	7734
+medicine	住院部	zhu yuan bu	zhuyuanbu	vuyrbu	True	True	False	medical	7727
+medicine	软组织	ruan zu zhi	ruanzuzhi	rrzuvi	True	True	False	medical	7719
+medicine	主治医师	zhu zhi yi shi	zhuzhiyishi	vuviyiui	True	True	False	medical	7652
+medicine	机能	ji neng	jineng	jing	True	True	False	medical	7637
+medicine	产后	chan hou	chanhou	ijhz	True	True	False	medical	7606
+medicine	产科	chan ke	chanke	ijke	True	True	False	medical	7553
+medicine	生物技术	sheng wu ji shu	shengwujishu	ugwujiuu	True	True	False	medical	7546
+medicine	复活	fu huo	fuhuo	fuho	True	True	False	medical	7545
+medicine	大动脉	da dong mai	dadongmai	dadsmd	True	True	False	medical	7522
+medicine	月经	yue jing	yuejing	ytjk	True	True	False	medical	7448
+medicine	截肢	jie zhi	jiezhi	jpvi	True	True	False	medical	7405
+medicine	性行为	xing xing wei	xingxingwei	xkxkww	True	True	False	medical	7373
+medicine	变异	bian yi	bianyi	bmyi	True	True	False	medical	7342
+medicine	共生	gong sheng	gongsheng	gsug	True	True	False	medical	7304
+medicine	肤色	fu se	fuse	fuse	True	True	False	medical	7255
+medicine	针灸	zhen jiu	zhenjiu	vfjq	True	True	False	medical	7245
+medicine	预防措施	yu fang cuo shi	yufangcuoshi	yufhcoui	True	True	False	medical	7189
+medicine	生殖	sheng zhi	shengzhi	ugvi	True	True	False	medical	7184
+medicine	抽搐	chou chu	chouchu	iziu	True	True	False	medical	7121
+medicine	水灾	shui zai	shuizai	uvzd	True	True	False	medical	7115
+medicine	麻痹	ma bi	mabi	mabi	True	True	False	medical	7095
+medicine	肠道	chang dao	changdao	ihdc	True	True	False	medical	7020
+medicine	游离	you li	youli	yzli	True	True	False	medical	7001
+medicine	紫外线	zi wai xian	ziwaixian	ziwdxm	True	True	False	medical	7000
+medicine	反射	fan she	fanshe	fjue	True	True	False	medical	6983
+medicine	血流	xue liu	xueliu	xtlq	True	True	False	medical	6963
+medicine	先天性	xian tian xing	xiantianxing	xmtmxk	True	True	False	medical	6926
+medicine	撕裂	si lie	silie	silp	True	True	False	medical	6729
+medicine	骨髓	gu sui	gusui	gusv	True	True	False	medical	6716
+medicine	肝癌	gan ai	ganai	gjai	True	True	False	medical	6677
+medicine	毒素	du su	dusu	dusu	True	True	False	medical	6673
+medicine	凹陷	ao xian	aoxian	aoxm	True	True	False	medical	6648
+medicine	金门	jin men	jinmen	jbmf	True	True	False	medical	6641
+medicine	阴性	yin xing	yinxing	ybxk	True	True	False	medical	6602
+medicine	病理	bing li	bingli	bkli	True	True	False	medical	6595
+medicine	白内障	bai nei zhang	baineizhang	bdnwvh	True	True	False	medical	6589
+medicine	伤疤	shang ba	shangba	uhba	True	True	False	medical	6554
+medicine	脱水	tuo shui	tuoshui	touv	True	True	False	medical	6512
+medicine	刺痛	ci tong	citong	cits	True	True	False	medical	6497
+medicine	职业病	zhi ye bing	zhiyebing	viyebk	True	True	False	medical	6483
+medicine	药剂	yao ji	yaoji	ycji	True	True	False	medical	6468
+medicine	缝合	feng he	fenghe	fghe	True	True	False	medical	6402
+medicine	拇指	mu zhi	muzhi	muvi	True	True	False	medical	6402
+medicine	呼吸机	hu xi ji	huxiji	huxiji	True	True	False	medical	6386
+medicine	一致性	yi zhi xing	yizhixing	yivixk	True	True	False	medical	6368
+medicine	制剂	zhi ji	zhiji	viji	True	True	False	medical	6348
+medicine	神经系统	shen jing xi tong	shenjingxitong	ufjkxits	True	True	False	medical	6295
+medicine	敏感性	min gan xing	minganxing	mbgjxk	True	True	False	medical	6243
+medicine	妊娠	ren shen	renshen	rfuf	True	True	False	medical	6155
+medicine	放射	fang she	fangshe	fhue	True	True	False	medical	6149
+medicine	止血	zhi xue	zhixue	vixt	True	True	False	medical	6148
+medicine	动脉	dong mai	dongmai	dsmd	True	True	False	medical	6043
+medicine	幻觉	huan jue	huanjue	hrjt	True	True	False	medical	6024
+medicine	便秘	bian mi	bianmi	bmmi	True	True	False	medical	6003
+medicine	光滑	guang hua	guanghua	glhx	True	True	False	medical	5991
+medicine	黏膜	nian mo	nianmo	nmmo	True	True	False	medical	5983
+medicine	尿液	niao ye	niaoye	nnye	True	True	False	medical	5971
+medicine	微量元素	wei liang yuan su	weiliangyuansu	wwllyrsu	True	True	False	medical	5962
+medicine	知觉	zhi jue	zhijue	vijt	True	True	False	medical	5888
+medicine	颈椎	jing zhui	jingzhui	jkvv	True	True	False	medical	5858
+medicine	医德	yi de	yide	yide	True	True	False	medical	5809
+medicine	贫血	pin xue	pinxue	pbxt	True	True	False	medical	5774
+medicine	气囊	qi nang	qinang	qinh	True	True	False	medical	5762
+medicine	食指	shi zhi	shizhi	uivi	True	True	False	medical	5753
+medicine	坏死	huai si	huaisi	hksi	True	True	False	medical	5706
+medicine	嗅觉	xiu jue	xiujue	xqjt	True	True	False	medical	5684
+medicine	突变	tu bian	tubian	tubm	True	True	False	medical	5678
+medicine	营养不良	ying yang bu liang	yingyangbuliang	ykyhbull	True	True	False	medical	5663
+medicine	神经外科	shen jing wai ke	shenjingwaike	ufjkwdke	True	True	False	medical	5623
+medicine	气管	qi guan	qiguan	qigr	True	True	False	medical	5608
+medicine	皮肤病	pi fu bing	pifubing	pifubk	True	True	False	medical	5590
+medicine	肋骨	lei gu	leigu	lwgu	True	True	False	medical	5553
+medicine	中枢	zhong shu	zhongshu	vsuu	True	True	False	medical	5484
+medicine	疫区	yi qu	yiqu	yiqu	True	True	False	medical	5430
+medicine	血脂	xue zhi	xuezhi	xtvi	True	True	False	medical	5417
+medicine	重症监护	zhong zheng jian hu	zhongzhengjianhu	vsvgjmhu	True	True	False	medical	5370
+medicine	人参	ren shen	renshen	rfuf	True	True	False	medical	5281
+medicine	近视	jin shi	jinshi	jbui	True	True	False	medical	5267
+medicine	口服	kou fu	koufu	kzfu	True	True	False	medical	5246
+medicine	挥发性	hui fa xing	huifaxing	hvfaxk	True	True	False	medical	5220
+medicine	摄取	she qu	shequ	uequ	True	True	False	medical	5203
+medicine	流行病学	liu xing bing xue	liuxingbingxue	lqxkbkxt	True	True	False	medical	5201
+medicine	子宫	zi gong	zigong	zigs	True	True	False	medical	5184
+medicine	早产	zao chan	zaochan	zcij	True	True	False	medical	5170
+medicine	灼伤	zhuo shang	zhuoshang	vouh	True	True	False	medical	5169
+medicine	愈合	yu he	yuhe	yuhe	True	True	False	medical	5121
+medicine	软化	ruan hua	ruanhua	rrhx	True	True	False	medical	5070
+medicine	闭环	bi huan	bihuan	bihr	True	True	False	medical	5058
+medicine	腰椎	yao zhui	yaozhui	ycvv	True	True	False	medical	5027
+medicine	超生	chao sheng	chaosheng	icug	True	True	False	medical	5017
+medicine	皮肤科	pi fu ke	pifuke	pifuke	True	True	False	medical	4993
+medicine	临床医学	lin chuang yi xue	linchuangyixue	lbilyixt	True	True	False	medical	4980
+medicine	生物科技	sheng wu ke ji	shengwukeji	ugwukeji	True	True	False	medical	4980
+medicine	肺结核	fei jie he	feijiehe	fwjphe	True	True	False	medical	4951
+medicine	中草药	zhong cao yao	zhongcaoyao	vsccyc	True	True	False	medical	4944
+medicine	血型	xue xing	xuexing	xtxk	True	True	False	medical	4943
+medicine	核酸	he suan	hesuan	hesr	True	True	False	medical	4927
+medicine	降压	jiang ya	jiangya	jlya	True	True	False	medical	4869
+medicine	矫治	jiao zhi	jiaozhi	jnvi	True	True	False	medical	4858
+medicine	咀嚼	ju jue	jujue	jujt	True	True	False	medical	4855
+medicine	体征	ti zheng	tizheng	tivg	True	True	False	medical	4826
+medicine	胃癌	wei ai	weiai	wwai	True	True	False	medical	4799
+medicine	心电图	xin dian tu	xindiantu	xbdmtu	True	True	False	medical	4795
+medicine	胆固醇	dan gu chun	danguchun	djguiy	True	True	False	medical	4776
+medicine	推拿	tui na	tuina	tvna	True	True	False	medical	4771
+medicine	听觉	ting jue	tingjue	tkjt	True	True	False	medical	4748
+medicine	传染性	chuan ran xing	chuanranxing	irrjxk	True	True	False	medical	4748
+medicine	难产	nan chan	nanchan	njij	True	True	False	medical	4690
+medicine	器官移植	qi guan yi zhi	qiguanyizhi	qigryivi	True	True	False	medical	4685
+medicine	病毒感染	bing du gan ran	bingduganran	bkdugjrj	True	True	False	medical	4674
+medicine	中指	zhong zhi	zhongzhi	vsvi	True	True	False	medical	4652
+medicine	静脉	jing mai	jingmai	jkmd	True	True	False	medical	4649
+medicine	临界点	lin jie dian	linjiedian	lbjpdm	True	True	False	medical	4643
+medicine	干细胞	gan xi bao	ganxibao	gjxibc	True	True	False	medical	4618
+medicine	理疗	li liao	liliao	liln	True	True	False	medical	4616
+places-and-institutions	中国	zhong guo	zhongguo	vsgo	True	True	False	diming	1932582
+places-and-institutions	北京	bei jing	beijing	bwjk	True	True	False	diming	1119506
+places-and-institutions	美国	mei guo	meiguo	mwgo	True	True	False	diming	864762
+places-and-institutions	学校	xue xiao	xuexiao	xtxn	True	True	False	diming	523819
+places-and-institutions	小区	xiao qu	xiaoqu	xnqu	True	True	False	diming	296799
+places-and-institutions	市委	shi wei	shiwei	uiww	True	True	False	diming	273654
+places-and-institutions	公园	gong yuan	gongyuan	gsyr	True	True	False	diming	263125
+places-and-institutions	南方	nan fang	nanfang	njfh	True	True	False	diming	256007
+places-and-institutions	市政府	shi zheng fu	shizhengfu	uivgfu	True	True	False	diming	247487
+places-and-institutions	公安	gong an	gongan	gsan	True	True	False	diming	243740
+places-and-institutions	公安局	gong an ju	gonganju	gsanju	True	True	False	diming	232177
+places-and-institutions	派出所	pai chu suo	paichusuo	pdiuso	True	True	False	diming	226373
+places-and-institutions	酒店	jiu dian	jiudian	jqdm	True	True	False	diming	201212
+places-and-institutions	广场	guang chang	guangchang	glih	True	True	False	diming	200272
+places-and-institutions	城区	cheng qu	chengqu	igqu	True	True	False	diming	193645
+places-and-institutions	北京市	bei jing shi	beijingshi	bwjkui	True	True	False	diming	189725
+places-and-institutions	公交	gong jiao	gongjiao	gsjn	True	True	False	diming	185562
+places-and-institutions	小学	xiao xue	xiaoxue	xnxt	True	True	False	diming	185465
+places-and-institutions	广东省	guang dong sheng	guangdongsheng	gldsug	True	True	False	diming	182201
+places-and-institutions	学院	xue yuan	xueyuan	xtyr	True	True	False	diming	180428
+places-and-institutions	德国	de guo	deguo	dego	True	True	False	diming	180048
+places-and-institutions	公路	gong lu	gonglu	gslu	True	True	False	diming	162748
+places-and-institutions	亚洲	ya zhou	yazhou	yavz	True	True	False	diming	161695
+places-and-institutions	电视台	dian shi tai	dianshitai	dmuitd	True	True	False	diming	161206
+places-and-institutions	大陆	da lu	dalu	dalu	True	True	False	diming	145538
+places-and-institutions	西方	xi fang	xifang	xifh	True	True	False	diming	139367
+places-and-institutions	路边	lu bian	lubian	lubm	True	True	False	diming	130486
+places-and-institutions	湖南省	hu nan sheng	hunansheng	hunjug	True	True	False	diming	126474
+places-and-institutions	高速公路	gao su gong lu	gaosugonglu	gcsugslu	True	True	False	diming	122493
+places-and-institutions	游泳池	you yong chi	youyongchi	yzysii	True	True	False	diming	120845
+places-and-institutions	中学	zhong xue	zhongxue	vsxt	True	True	False	diming	120816
+places-and-institutions	气象台	qi xiang tai	qixiangtai	qixltd	True	True	False	diming	118226
+places-and-institutions	地下	di xia	dixia	dixx	True	True	False	diming	117932
+places-and-institutions	新兴	xin xing	xinxing	xbxk	True	True	False	diming	116407
+places-and-institutions	炼油厂	lian you chang	lianyouchang	lmyzih	True	True	False	diming	115663
+places-and-institutions	玄武	xuan wu	xuanwu	xrwu	True	True	False	diming	115495
+places-and-institutions	商家	shang jia	shangjia	uhjx	True	True	False	diming	108256
+places-and-institutions	工厂	gong chang	gongchang	gsih	True	True	False	diming	107801
+places-and-institutions	长江	chang jiang	changjiang	ihjl	True	True	False	diming	107102
+places-and-institutions	内地	nei di	neidi	nwdi	True	True	False	diming	106407
+places-and-institutions	研究院	yan jiu yuan	yanjiuyuan	yjjqyr	True	True	False	diming	106061
+places-and-institutions	上海市	shang hai shi	shanghaishi	uhhdui	True	True	False	diming	103874
+places-and-institutions	车站	che zhan	chezhan	ievj	True	True	False	diming	101570
+places-and-institutions	路口	lu kou	lukou	lukz	True	True	False	diming	99482
+places-and-institutions	幼儿园	you er yuan	youeryuan	yzeryr	True	True	False	diming	99108
+places-and-institutions	大厅	da ting	dating	datk	True	True	False	diming	96687
+places-and-institutions	东北	dong bei	dongbei	dsbw	True	True	False	diming	95674
+places-and-institutions	村里	cun li	cunli	cyli	True	True	False	diming	94459
+places-and-institutions	大道	da dao	dadao	dadc	True	True	False	diming	94177
+places-and-institutions	海洋	hai yang	haiyang	hdyh	True	True	False	diming	93290
+places-and-institutions	源头	yuan tou	yuantou	yrtz	True	True	False	diming	92799
+places-and-institutions	深圳市	shen zhen shi	shenzhenshi	ufvfui	True	True	False	diming	91490
+places-and-institutions	马路	ma lu	malu	malu	True	True	False	diming	89237
+places-and-institutions	沿海	yan hai	yanhai	yjhd	True	True	False	diming	86113
+places-and-institutions	自治区	zi zhi qu	zizhiqu	ziviqu	True	True	False	diming	85927
+places-and-institutions	商场	shang chang	shangchang	uhih	True	True	False	diming	82526
+places-and-institutions	江苏省	jiang su sheng	jiangsusheng	jlsuug	True	True	False	diming	82435
+places-and-institutions	车道	che dao	chedao	iedc	True	True	False	diming	81033
+places-and-institutions	四川省	si chuan sheng	sichuansheng	siirug	True	True	False	diming	79853
+places-and-institutions	大楼	da lou	dalou	dalz	True	True	False	diming	79668
+places-and-institutions	水库	shui ku	shuiku	uvku	True	True	False	diming	79400
+places-and-institutions	西南	xi nan	xinan	xinj	True	True	False	diming	78544
+places-and-institutions	大桥	da qiao	daqiao	daqn	True	True	False	diming	78032
+places-and-institutions	市政	shi zheng	shizheng	uivg	True	True	False	diming	77913
+places-and-institutions	火车站	huo che zhan	huochezhan	hoievj	True	True	False	diming	77564
+places-and-institutions	教育部	jiao yu bu	jiaoyubu	jnyubu	True	True	False	diming	77007
+places-and-institutions	停车场	ting che chang	tingchechang	tkieih	True	True	False	diming	75703
+places-and-institutions	办事处	ban shi chu	banshichu	bjuiiu	True	True	False	diming	74031
+places-and-institutions	会同	hui tong	huitong	hvts	True	True	False	diming	73427
+places-and-institutions	山东省	shan dong sheng	shandongsheng	ujdsug	True	True	False	diming	72892
+places-and-institutions	北方	bei fang	beifang	bwfh	True	True	False	diming	67870
+places-and-institutions	浙江省	zhe jiang sheng	zhejiangsheng	vejlug	True	True	False	diming	67301
+places-and-institutions	湖北省	hu bei sheng	hubeisheng	hubwug	True	True	False	diming	66733
+places-and-institutions	宾馆	bin guan	binguan	bbgr	True	True	False	diming	66069
+places-and-institutions	台北	tai bei	taibei	tdbw	True	True	False	diming	65504
+places-and-institutions	重庆市	chong qing shi	chongqingshi	isqkui	True	True	False	diming	62896
+places-and-institutions	武汉市	wu han shi	wuhanshi	wuhjui	True	True	False	diming	62786
+places-and-institutions	餐厅	can ting	canting	cjtk	True	True	False	diming	62518
+places-and-institutions	县政府	xian zheng fu	xianzhengfu	xmvgfu	True	True	False	diming	61959
+places-and-institutions	楼房	lou fang	loufang	lzfh	True	True	False	diming	60449
+places-and-institutions	航空公司	hang kong gong si	hangkonggongsi	hhksgssi	True	True	False	diming	58993
+places-and-institutions	成都市	cheng du shi	chengdushi	igduui	True	True	False	diming	58244
+places-and-institutions	码头	ma tou	matou	matz	True	True	False	diming	57381
+places-and-institutions	华南	hua nan	huanan	hxnj	True	True	False	diming	56811
+places-and-institutions	港口	gang kou	gangkou	ghkz	True	True	False	diming	56702
+places-and-institutions	大街	da jie	dajie	dajp	True	True	False	diming	55027
+places-and-institutions	阿富汗	a fu han	afuhan	aafuhj	True	True	False	diming	54219
+places-and-institutions	楼下	lou xia	louxia	lzxx	True	True	False	diming	54169
+places-and-institutions	大洋	da yang	dayang	dayh	True	True	False	diming	53500
+places-and-institutions	北京大学	bei jing da xue	beijingdaxue	bwjkdaxt	True	True	False	diming	53165
+places-and-institutions	华西	hua xi	huaxi	hxxi	True	True	False	diming	52831
+places-and-institutions	河北省	he bei sheng	hebeisheng	hebwug	True	True	False	diming	52633
+places-and-institutions	商店	shang dian	shangdian	uhdm	True	True	False	diming	51902
+places-and-institutions	车厢	che xiang	chexiang	iexl	True	True	False	diming	50988
+places-and-institutions	花园	hua yuan	huayuan	hxyr	True	True	False	diming	50885
+places-and-institutions	海关	hai guan	haiguan	hdgr	True	True	False	diming	50242
+places-and-institutions	园林	yuan lin	yuanlin	yrlb	True	True	False	diming	49432
+places-and-institutions	三角	san jiao	sanjiao	sjjn	True	True	False	diming	49129
+places-and-institutions	村委会	cun wei hui	cunweihui	cywwhv	True	True	False	diming	48969
+places-and-institutions	东南	dong nan	dongnan	dsnj	True	True	False	diming	48008
+places-and-institutions	陕西省	shan xi sheng	shanxisheng	ujxiug	True	True	False	diming	47447
+places-and-institutions	南非	nan fei	nanfei	njfw	True	True	False	diming	47245
+places-and-institutions	安徽省	an hui sheng	anhuisheng	anhvug	True	True	False	diming	47140
+places-and-institutions	福建省	fu jian sheng	fujiansheng	fujmug	True	True	False	diming	45996
+places-and-institutions	海南省	hai nan sheng	hainansheng	hdnjug	True	True	False	diming	45812
+places-and-institutions	大厦	da sha	dasha	daua	True	True	False	diming	45485
+places-and-institutions	新华	xin hua	xinhua	xbhx	True	True	False	diming	45169
+places-and-institutions	山西省	shan xi sheng	shanxisheng	ujxiug	True	True	False	diming	44875
+places-and-institutions	国道	guo dao	guodao	godc	True	True	False	diming	44011
+places-and-institutions	江西省	jiang xi sheng	jiangxisheng	jlxiug	True	True	False	diming	43234
+places-and-institutions	管委会	guan wei hui	guanweihui	grwwhv	True	True	False	diming	42655
+places-and-institutions	河流	he liu	heliu	helq	True	True	False	diming	41973
+places-and-institutions	振兴	zhen xing	zhenxing	vfxk	True	True	False	diming	41928
+places-and-institutions	民政局	min zheng ju	minzhengju	mbvgju	True	True	False	diming	41184
+places-and-institutions	龙头	long tou	longtou	lstz	True	True	False	diming	40393
+places-and-institutions	西北部	xi bei bu	xibeibu	xibwbu	True	True	False	diming	39269
+places-and-institutions	居委会	ju wei hui	juweihui	juwwhv	True	True	False	diming	38061
+places-and-institutions	北大	bei da	beida	bwda	True	True	False	diming	37718
+places-and-institutions	印尼	yin ni	yinni	ybni	True	True	False	diming	36365
+places-and-institutions	京城	jing cheng	jingcheng	jkig	True	True	False	diming	36168
+places-and-institutions	收费站	shou fei zhan	shoufeizhan	uzfwvj	True	True	False	diming	35901
+places-and-institutions	丝绸之路	si chou zhi lu	sichouzhilu	siizvilu	True	True	False	diming	35712
+places-and-institutions	中原	zhong yuan	zhongyuan	vsyr	True	True	False	diming	35678
+places-and-institutions	上新	shang xin	shangxin	uhxb	True	True	False	diming	35616
+places-and-institutions	甘肃省	gan su sheng	gansusheng	gjsuug	True	True	False	diming	35534
+places-and-institutions	遗址	yi zhi	yizhi	yivi	True	True	False	diming	35332
+places-and-institutions	楼上	lou shang	loushang	lzuh	True	True	False	diming	34049
+places-and-institutions	电台	dian tai	diantai	dmtd	True	True	False	diming	33709
+places-and-institutions	上方	shang fang	shangfang	uhfh	True	True	False	diming	33706
+places-and-institutions	高地	gao di	gaodi	gcdi	True	True	False	diming	31784
+places-and-institutions	贵州省	gui zhou sheng	guizhousheng	gvvzug	True	True	False	diming	31219
+places-and-institutions	清华	qing hua	qinghua	qkhx	True	True	False	diming	31209
+places-and-institutions	浦东	pu dong	pudong	puds	True	True	False	diming	30983
+places-and-institutions	台上	tai shang	taishang	tduh	True	True	False	diming	29756
+places-and-institutions	辽宁省	liao ning sheng	liaoningsheng	lnnkug	True	True	False	diming	29726
+places-and-institutions	云集	yun ji	yunji	yyji	True	True	False	diming	29359
+places-and-institutions	吉林省	ji lin sheng	jilinsheng	jilbug	True	True	False	diming	28944
+places-and-institutions	党校	dang xiao	dangxiao	dhxn	True	True	False	diming	28584
+places-and-institutions	首府	shou fu	shoufu	uzfu	True	True	False	diming	28478
+places-and-institutions	看守所	kan shou suo	kanshousuo	kjuzso	True	True	False	diming	28418
+places-and-institutions	古城	gu cheng	gucheng	guig	True	True	False	diming	28390
+places-and-institutions	隶属	li shu	lishu	liuu	True	True	False	diming	27767
+places-and-institutions	复旦大学	fu dan da xue	fudandaxue	fudjdaxt	True	True	False	diming	27663
+places-and-institutions	中都	zhong du	zhongdu	vsdu	True	True	False	diming	27644
+places-and-institutions	天津市	tian jin shi	tianjinshi	tmjbui	True	True	False	diming	27495
+places-and-institutions	总统府	zong tong fu	zongtongfu	zstsfu	True	True	False	diming	27371
+places-and-institutions	邮政	you zheng	youzheng	yzvg	True	True	False	diming	27090
+places-and-institutions	洛杉矶	luo shan ji	luoshanji	loujji	True	True	False	diming	26953
+places-and-institutions	卫生厅	wei sheng ting	weishengting	wwugtk	True	True	False	diming	26149
+places-and-institutions	艺术学院	yi shu xue yuan	yishuxueyuan	yiuuxtyr	True	True	False	diming	25040
+places-and-institutions	国资委	guo zi wei	guoziwei	goziww	True	True	False	diming	24451
+places-and-institutions	商业银行	shang ye yin hang	shangyeyinhang	uhyeybhh	True	True	False	diming	24433
+places-and-institutions	草坪	cao ping	caoping	ccpk	True	True	False	diming	23365
+places-and-institutions	安定	an ding	anding	andk	True	True	False	diming	22983
+places-and-institutions	集成	ji cheng	jicheng	jiig	True	True	False	diming	22431
+places-and-institutions	体育馆	ti yu guan	tiyuguan	tiyugr	True	True	False	diming	22276
+places-and-institutions	珠江	zhu jiang	zhujiang	vujl	True	True	False	diming	21989
+places-and-institutions	立交桥	li jiao qiao	lijiaoqiao	lijnqn	True	True	False	diming	21988
+places-and-institutions	关口	guan kou	guankou	grkz	True	True	False	diming	21984
+places-and-institutions	北美	bei mei	beimei	bwmw	True	True	False	diming	21980
+places-and-institutions	发售	fa shou	fashou	fauz	True	True	False	diming	21682
+places-and-institutions	菜市场	cai shi chang	caishichang	cduiih	True	True	False	diming	21452
+places-and-institutions	动物园	dong wu yuan	dongwuyuan	dswuyr	True	True	False	diming	21318
+places-and-institutions	厂区	chang qu	changqu	ihqu	True	True	False	diming	21238
+places-and-institutions	高雄	gao xiong	gaoxiong	gcxs	True	True	False	diming	20842
+places-and-institutions	长城	chang cheng	changcheng	ihig	True	True	False	diming	20589
+places-and-institutions	行政区	xing zheng qu	xingzhengqu	xkvgqu	True	True	False	diming	20475
+places-and-institutions	中韩	zhong han	zhonghan	vshj	True	True	False	diming	20216
+places-and-institutions	科学院	ke xue yuan	kexueyuan	kextyr	True	True	False	diming	20186
+places-and-institutions	三峡	san xia	sanxia	sjxx	True	True	False	diming	20176
+places-and-institutions	购物中心	gou wu zhong xin	gouwuzhongxin	gzwuvsxb	True	True	False	diming	19834
+places-and-institutions	岭南	ling nan	lingnan	lknj	True	True	False	diming	19727
+places-and-institutions	大棚	da peng	dapeng	dapg	True	True	False	diming	19266
+places-and-institutions	大河	da he	dahe	dahe	True	True	False	diming	19257
+places-and-institutions	高山	gao shan	gaoshan	gcuj	True	True	False	diming	18735
+places-and-institutions	革新	ge xin	gexin	gexb	True	True	False	diming	18544
+places-and-institutions	天桥	tian qiao	tianqiao	tmqn	True	True	False	diming	18543
+places-and-institutions	矿山	kuang shan	kuangshan	kluj	True	True	False	diming	18213
+places-and-institutions	美术馆	mei shu guan	meishuguan	mwuugr	True	True	False	diming	18199
+places-and-institutions	小店	xiao dian	xiaodian	xndm	True	True	False	diming	17987
+places-and-institutions	巴勒斯坦	ba le si tan	balesitan	balesitj	True	True	False	diming	17725
+places-and-institutions	气象局	qi xiang ju	qixiangju	qixlju	True	True	False	diming	17674
+places-and-institutions	大山	da shan	dashan	dauj	True	True	False	diming	17600
+places-and-institutions	剧院	ju yuan	juyuan	juyr	True	True	False	diming	17396
+places-and-institutions	中心区	zhong xin qu	zhongxinqu	vsxbqu	True	True	False	diming	17375
+places-and-institutions	教学楼	jiao xue lou	jiaoxuelou	jnxtlz	True	True	False	diming	17273
+places-and-institutions	福田	fu tian	futian	futm	True	True	False	diming	17227
+places-and-institutions	海底	hai di	haidi	hddi	True	True	False	diming	16986
+places-and-institutions	殡仪馆	bin yi guan	binyiguan	bbyigr	True	True	False	diming	16914
+places-and-institutions	青海省	qing hai sheng	qinghaisheng	qkhdug	True	True	False	diming	16869
+places-and-institutions	市里	shi li	shili	uili	True	True	False	diming	16722
+places-and-institutions	步行街	bu xing jie	buxingjie	buxkjp	True	True	False	diming	16648
+places-and-institutions	金陵	jin ling	jinling	jblk	True	True	False	diming	16536
+places-and-institutions	天河	tian he	tianhe	tmhe	True	True	False	diming	16406
+places-and-institutions	中国银行	zhong guo yin hang	zhongguoyinhang	vsgoybhh	True	True	False	diming	16311
+places-and-institutions	沙漠	sha mo	shamo	uamo	True	True	False	diming	16175
+places-and-institutions	汽车站	qi che zhan	qichezhan	qiievj	True	True	False	diming	16104
+places-and-institutions	矿产资源	kuang chan zi yuan	kuangchanziyuan	klijziyr	True	True	False	diming	16052
+places-and-institutions	也门	ye men	yemen	yemf	True	True	False	diming	16028
+places-and-institutions	万里	wan li	wanli	wjli	True	True	False	diming	15952
+places-and-institutions	湘江	xiang jiang	xiangjiang	xljl	True	True	False	diming	15539
+places-and-institutions	故宫	gu gong	gugong	gugs	True	True	False	diming	15526
+places-and-institutions	西湖	xi hu	xihu	xihu	True	True	False	diming	15441
+places-and-institutions	检查站	jian cha zhan	jianchazhan	jmiavj	True	True	False	diming	15259
+places-and-institutions	台中	tai zhong	taizhong	tdvs	True	True	False	diming	15226
+places-and-institutions	体育场	ti yu chang	tiyuchang	tiyuih	True	True	False	diming	15132
+places-and-institutions	污水处理厂	wu shui chu li chang	wushuichulichang	wuuviuliih	True	True	False	diming	15121
+places-and-institutions	加工厂	jia gong chang	jiagongchang	jxgsih	True	True	False	diming	15091
+places-and-institutions	关上	guan shang	guanshang	gruh	True	True	False	diming	15023
+places-and-institutions	沙滩	sha tan	shatan	uatj	True	True	False	diming	14977
+places-and-institutions	热带风暴	re dai feng bao	redaifengbao	reddfgbc	True	True	False	diming	14891
+places-and-institutions	医科大学	yi ke da xue	yikedaxue	yikedaxt	True	True	False	diming	14882
+places-and-institutions	电影院	dian ying yuan	dianyingyuan	dmykyr	True	True	False	diming	14843
+places-and-institutions	敬老院	jing lao yuan	jinglaoyuan	jklcyr	True	True	False	diming	14538
+places-and-institutions	山林	shan lin	shanlin	ujlb	True	True	False	diming	14452
+places-and-institutions	欧亚	ou ya	ouya	ouya	True	True	False	diming	14443
+places-and-institutions	近海	jin hai	jinhai	jbhd	True	True	False	diming	14438
+places-and-institutions	后门	hou men	houmen	hzmf	True	True	False	diming	14401
+places-and-institutions	桥面	qiao mian	qiaomian	qnmm	True	True	False	diming	14347
+places-and-institutions	新风	xin feng	xinfeng	xbfg	True	True	False	diming	14270
+places-and-institutions	遗迹	yi ji	yiji	yiji	True	True	False	diming	14222
+places-and-institutions	国税局	guo shui ju	guoshuiju	gouvju	True	True	False	diming	14219
+places-and-institutions	军营	jun ying	junying	jyyk	True	True	False	diming	14187
+places-and-institutions	青山	qing shan	qingshan	qkuj	True	True	False	diming	14075
+places-and-institutions	林地	lin di	lindi	lbdi	True	True	False	diming	14033
+places-and-institutions	武汉大学	wu han da xue	wuhandaxue	wuhjdaxt	True	True	False	diming	14023
+places-and-institutions	南航	nan hang	nanhang	njhh	True	True	False	diming	13991
+places-and-institutions	师范大学	shi fan da xue	shifandaxue	uifjdaxt	True	True	False	diming	13874
+places-and-institutions	福利院	fu li yuan	fuliyuan	fuliyr	True	True	False	diming	13812
+places-and-institutions	电厂	dian chang	dianchang	dmih	True	True	False	diming	13703
+places-and-institutions	黎巴嫩	li ba nen	libanen	libanf	True	True	False	diming	13150
+places-and-institutions	阿联酋	a lian qiu	alianqiu	aalmqq	True	True	False	diming	13105
+places-and-institutions	三甲	san jia	sanjia	sjjx	True	True	False	diming	13082
+places-and-institutions	滨江	bin jiang	binjiang	bbjl	True	True	False	diming	13039
+places-and-institutions	开封	kai feng	kaifeng	kdfg	True	True	False	diming	13010
+places-and-institutions	海滨	hai bin	haibin	hdbb	True	True	False	diming	12889
+places-and-institutions	南疆	nan jiang	nanjiang	njjl	True	True	False	diming	12673
+places-and-institutions	工商银行	gong shang yin hang	gongshangyinhang	gsuhybhh	True	True	False	diming	12640
+places-and-institutions	北京师范大学	bei jing shi fan da xue	beijingshifandaxue	bwjkuifjdaxt	True	True	False	diming	12477
+places-and-institutions	县级市	xian ji shi	xianjishi	xmjiui	True	True	False	diming	12442
+places-and-institutions	渤海	bo hai	bohai	bohd	True	True	False	diming	12438
+places-and-institutions	大同	da tong	datong	dats	True	True	False	diming	12432
+places-and-institutions	车管所	che guan suo	cheguansuo	iegrso	True	True	False	diming	12345
+places-and-institutions	中和	zhong he	zhonghe	vshe	True	True	False	diming	12259
+places-and-institutions	展览馆	zhan lan guan	zhanlanguan	vjljgr	True	True	False	diming	12092
+places-and-institutions	大坝	da ba	daba	daba	True	True	False	diming	12006
+places-and-institutions	交通大学	jiao tong da xue	jiaotongdaxue	jntsdaxt	True	True	False	diming	11982
+places-and-institutions	城郊	cheng jiao	chengjiao	igjn	True	True	False	diming	11922
+places-and-institutions	农林	nong lin	nonglin	nslb	True	True	False	diming	11600
+places-and-institutions	医学院	yi xue yuan	yixueyuan	yixtyr	True	True	False	diming	11427
+places-and-institutions	果园	guo yuan	guoyuan	goyr	True	True	False	diming	11117
+places-and-institutions	台南	tai nan	tainan	tdnj	True	True	False	diming	11022
+places-and-institutions	巷子	xiang zi	xiangzi	xlzi	True	True	False	diming	10965
+places-and-institutions	山下	shan xia	shanxia	ujxx	True	True	False	diming	10962
+places-and-institutions	佛罗里达州	fo luo li da zhou	foluolidazhou	fololidavz	True	True	False	diming	10913
+places-and-institutions	运河	yun he	yunhe	yyhe	True	True	False	diming	10801
+places-and-institutions	南美	nan mei	nanmei	njmw	True	True	False	diming	10718
+places-and-institutions	植物园	zhi wu yuan	zhiwuyuan	viwuyr	True	True	False	diming	10551
+places-and-institutions	消防局	xiao fang ju	xiaofangju	xnfhju	True	True	False	diming	10456
+places-and-institutions	丝路	si lu	silu	silu	True	True	False	diming	10402
+places-and-institutions	分店	fen dian	fendian	ffdm	True	True	False	diming	10353
+places-and-institutions	龙华	long hua	longhua	lshx	True	True	False	diming	10345
+places-and-institutions	夏威夷	xia wei yi	xiaweiyi	xxwwyi	True	True	False	diming	10321
+places-and-institutions	公墓	gong mu	gongmu	gsmu	True	True	False	diming	10265
+places-and-institutions	交通银行	jiao tong yin hang	jiaotongyinhang	jntsybhh	True	True	False	diming	10229
+places-and-institutions	虹桥	hong qiao	hongqiao	hsqn	True	True	False	diming	10198
+places-and-institutions	邮局	you ju	youju	yzju	True	True	False	diming	10169
+places-and-institutions	消防队	xiao fang dui	xiaofangdui	xnfhdv	True	True	False	diming	10099
+places-and-institutions	沃尔玛	wo er ma	woerma	woerma	True	True	False	diming	10087
+places-and-institutions	建行	jian hang	jianhang	jmhh	True	True	False	diming	10024
+places-and-institutions	远洋	yuan yang	yuanyang	yryh	True	True	False	diming	9861
+places-and-institutions	水电站	shui dian zhan	shuidianzhan	uvdmvj	True	True	False	diming	9830
+places-and-institutions	大胜	da sheng	dasheng	daug	True	True	False	diming	9807
+places-and-institutions	江边	jiang bian	jiangbian	jlbm	True	True	False	diming	9805
+places-and-institutions	税务局	shui wu ju	shuiwuju	uvwuju	True	True	False	diming	9785
+places-and-institutions	深山	shen shan	shenshan	ufuj	True	True	False	diming	9737
+places-and-institutions	深港	shen gang	shengang	ufgh	True	True	False	diming	9581
+places-and-institutions	新天地	xin tian di	xintiandi	xbtmdi	True	True	False	diming	9558
+places-and-institutions	自治州	zi zhi zhou	zizhizhou	zivivz	True	True	False	diming	9495
+places-and-institutions	东边	dong bian	dongbian	dsbm	True	True	False	diming	9427
+places-and-institutions	山脚	shan jiao	shanjiao	ujjn	True	True	False	diming	9265
+places-and-institutions	工行	gong hang	gonghang	gshh	True	True	False	diming	9206
+places-and-institutions	家乐福	jia le fu	jialefu	jxlefu	True	True	False	diming	9068
+places-and-institutions	桥头	qiao tou	qiaotou	qntz	True	True	False	diming	8984
+places-and-institutions	泵站	beng zhan	bengzhan	bgvj	True	True	False	diming	8966
+places-and-institutions	同济大学	tong ji da xue	tongjidaxue	tsjidaxt	True	True	False	diming	8935
+places-and-institutions	变电站	bian dian zhan	biandianzhan	bmdmvj	True	True	False	diming	8922
+places-and-institutions	水井	shui jing	shuijing	uvjk	True	True	False	diming	8915
+places-and-institutions	稻田	dao tian	daotian	dctm	True	True	False	diming	8899
+places-and-institutions	火山	huo shan	huoshan	houj	True	True	False	diming	8792
+places-and-institutions	菜地	cai di	caidi	cddi	True	True	False	diming	8623
+places-and-institutions	山头	shan tou	shantou	ujtz	True	True	False	diming	8569
+places-and-institutions	丰盛	feng sheng	fengsheng	fgug	True	True	False	diming	8532
+places-and-institutions	台前	tai qian	taiqian	tdqm	True	True	False	diming	8513
+places-and-institutions	维吾尔族	wei wu er zu	weiwuerzu	wwwuerzu	True	True	False	diming	8425
+places-and-institutions	西门	xi men	ximen	ximf	True	True	False	diming	8415
+places-and-institutions	华润	hua run	huarun	hxry	True	True	False	diming	8360
+places-and-institutions	泰山	tai shan	taishan	tduj	True	True	False	diming	8332
+places-and-institutions	道口	dao kou	daokou	dckz	True	True	False	diming	8328
+places-and-institutions	附中	fu zhong	fuzhong	fuvs	True	True	False	diming	8237
+places-and-institutions	墨尔本	mo er ben	moerben	moerbf	True	True	False	diming	8152
+places-and-institutions	度假村	du jia cun	dujiacun	dujxcy	True	True	False	diming	8137
+places-and-institutions	地震局	di zhen ju	dizhenju	divfju	True	True	False	diming	7988
+places-and-institutions	外滩	wai tan	waitan	wdtj	True	True	False	diming	7933
+places-and-institutions	牧场	mu chang	muchang	muih	True	True	False	diming	7856
+places-and-institutions	前门	qian men	qianmen	qmmf	True	True	False	diming	7755
+places-and-institutions	丰满	feng man	fengman	fgmj	True	True	False	diming	7740
+places-and-institutions	牡丹	mu dan	mudan	mudj	True	True	False	diming	7739
+places-and-institutions	黑马	hei ma	heima	hwma	True	True	False	diming	7738
+places-and-institutions	湖边	hu bian	hubian	hubm	True	True	False	diming	7711
+places-and-institutions	大水	da shui	dashui	dauv	True	True	False	diming	7705
+places-and-institutions	湖畔	hu pan	hupan	hupj	True	True	False	diming	7674
+places-and-institutions	后院	hou yuan	houyuan	hzyr	True	True	False	diming	7660
+places-and-institutions	证券公司	zheng quan gong si	zhengquangongsi	vgqrgssi	True	True	False	diming	7644
+places-and-institutions	邮政局	you zheng ju	youzhengju	yzvgju	True	True	False	diming	7569
+places-and-institutions	化工厂	hua gong chang	huagongchang	hxgsih	True	True	False	diming	7562
+places-and-institutions	桥墩	qiao dun	qiaodun	qndy	True	True	False	diming	7544
+places-and-institutions	纽约州	niu yue zhou	niuyuezhou	nqytvz	True	True	False	diming	7439
+places-and-institutions	泥沙	ni sha	nisha	niua	True	True	False	diming	7427
+places-and-institutions	暨南大学	ji nan da xue	jinandaxue	jinjdaxt	True	True	False	diming	7377
+four-character-idiom	默默无闻	mo mo wu wen	momowuwen	momowuwf	True	True	True	chengyu	7300
+four-character-idiom	来龙去脉	lai long qu mai	lailongqumai	ldlsqumd	True	True	True	chengyu	7236
+four-character-idiom	提心吊胆	ti xin diao dan	tixindiaodan	tixbdndj	True	True	True	chengyu	7205
+four-character-idiom	一无所知	yi wu suo zhi	yiwusuozhi	yiwusovi	True	True	True	chengyu	7151
+four-character-idiom	锲而不舍	qie er bu she	qieerbushe	qperbuue	True	True	True	chengyu	7144
+four-character-idiom	别有用心	bie you yong xin	bieyouyongxin	bpyzysxb	True	True	True	chengyu	7135
+four-character-idiom	同舟共济	tong zhou gong ji	tongzhougongji	tsvzgsji	True	True	True	chengyu	7107
+four-character-idiom	泣不成声	qi bu cheng sheng	qibuchengsheng	qibuigug	True	True	True	chengyu	7019
+four-character-idiom	无人问津	wu ren wen jin	wurenwenjin	wurfwfjb	True	True	True	chengyu	6983
+four-character-idiom	应有尽有	ying you jin you	yingyoujinyou	ykyzjbyz	True	True	True	chengyu	6982
+four-character-idiom	引以为戒	yin yi wei jie	yinyiweijie	ybyiwwjp	True	True	True	chengyu	6965
+four-character-idiom	品学兼优	pin xue jian you	pinxuejianyou	pbxtjmyz	True	True	True	chengyu	6815
+four-character-idiom	司空见惯	si kong jian guan	sikongjianguan	siksjmgr	True	True	True	chengyu	6814
+four-character-idiom	推波助澜	tui bo zhu lan	tuibozhulan	tvbovulj	True	True	True	chengyu	6796
+four-character-idiom	相提并论	xiang ti bing lun	xiangtibinglun	xltibkly	True	True	True	chengyu	6741
+four-character-idiom	束手无策	shu shou wu ce	shushouwuce	uuuzwuce	True	True	True	chengyu	6734
+four-character-idiom	死灰复燃	si hui fu ran	sihuifuran	sihvfurj	True	True	True	chengyu	6643
+four-character-idiom	争分夺秒	zheng fen duo miao	zhengfenduomiao	vgffdomn	True	True	True	chengyu	6615
+four-character-idiom	集思广益	ji si guang yi	jisiguangyi	jisiglyi	True	True	True	chengyu	6592
+four-character-idiom	自力更生	zi li geng sheng	ziligengsheng	ziliggug	True	True	True	chengyu	6590
+four-character-idiom	有的放矢	you di fang shi	youdifangshi	yzdifhui	True	True	True	chengyu	6587
+four-character-idiom	人山人海	ren shan ren hai	renshanrenhai	rfujrfhd	True	True	True	chengyu	6535
+four-character-idiom	国计民生	guo ji min sheng	guojiminsheng	gojimbug	True	True	True	chengyu	6514
+four-character-idiom	求同存异	qiu tong cun yi	qiutongcunyi	qqtscyyi	True	True	True	chengyu	6450
+four-character-idiom	鱼龙混杂	yu long hun za	yulonghunza	yulshyza	True	True	True	chengyu	6437
+four-character-idiom	熙熙攘攘	xi xi rang rang	xixirangrang	xixirhrh	True	True	True	chengyu	6433
+four-character-idiom	一技之长	yi ji zhi chang	yijizhichang	yijiviih	True	True	True	chengyu	6426
+four-character-idiom	大江南北	da jiang nan bei	dajiangnanbei	dajlnjbw	True	True	True	chengyu	6408
+four-character-idiom	公之于众	gong zhi yu zhong	gongzhiyuzhong	gsviyuvs	True	True	True	chengyu	6389
+four-character-idiom	一拍即合	yi pai ji he	yipaijihe	yipdjihe	True	True	True	chengyu	6388
+four-character-idiom	一丝不苟	yi si bu gou	yisibugou	yisibugz	True	True	True	chengyu	6383
+four-character-idiom	微不足道	wei bu zu dao	weibuzudao	wwbuzudc	True	True	True	chengyu	6370
+four-character-idiom	令人瞩目	ling ren zhu mu	lingrenzhumu	lkrfvumu	True	True	True	chengyu	6343
+four-character-idiom	从天而降	cong tian er jiang	congtianerjiang	cstmerjl	True	True	True	chengyu	6329
+four-character-idiom	新陈代谢	xin chen dai xie	xinchendaixie	xbifddxp	True	True	True	chengyu	6275
+four-character-idiom	高高在上	gao gao zai shang	gaogaozaishang	gcgczduh	True	True	True	chengyu	6250
+four-character-idiom	合情合理	he qing he li	heqingheli	heqkheli	True	True	True	chengyu	6241
+four-character-idiom	量力而行	liang li er xing	lianglierxing	lllierxk	True	True	True	chengyu	6240
+four-character-idiom	针锋相对	zhen feng xiang dui	zhenfengxiangdui	vffgxldv	True	True	True	chengyu	6205
+four-character-idiom	高瞻远瞩	gao zhan yuan zhu	gaozhanyuanzhu	gcvjyrvu	True	True	True	chengyu	6196
+four-character-idiom	千千万万	qian qian wan wan	qianqianwanwan	qmqmwjwj	True	True	True	chengyu	6187
+four-character-idiom	连锁反应	lian suo fan ying	liansuofanying	lmsofjyk	True	True	True	chengyu	6171
+four-character-idiom	跃跃欲试	yue yue yu shi	yueyueyushi	ytytyuui	True	True	True	chengyu	6108
+four-character-idiom	聚精会神	ju jing hui shen	jujinghuishen	jujkhvuf	True	True	True	chengyu	6100
+four-character-idiom	承前启后	cheng qian qi hou	chengqianqihou	igqmqihz	True	True	True	chengyu	6092
+four-character-idiom	杯水车薪	bei shui che xin	beishuichexin	bwuviexb	True	True	True	chengyu	6092
+four-character-idiom	一网打尽	yi wang da jin	yiwangdajin	yiwhdajb	True	True	True	chengyu	6088
+four-character-idiom	开花结果	kai hua jie guo	kaihuajieguo	kdhxjpgo	True	True	True	chengyu	6073
+four-character-idiom	慷慨解囊	kang kai jie nang	kangkaijienang	khkdjpnh	True	True	True	chengyu	6053
+four-character-idiom	素不相识	su bu xiang shi	subuxiangshi	subuxlui	True	True	True	chengyu	6050
+four-character-idiom	格格不入	ge ge bu ru	gegeburu	gegeburu	True	True	True	chengyu	6005
+four-character-idiom	蔚然成风	wei ran cheng feng	weiranchengfeng	wwrjigfg	True	True	True	chengyu	5999
+four-character-idiom	生机勃勃	sheng ji bo bo	shengjibobo	ugjibobo	True	True	True	chengyu	5988
+four-character-idiom	吃苦耐劳	chi ku nai lao	chikunailao	iikundlc	True	True	True	chengyu	5983
+four-character-idiom	大相径庭	da xiang jing ting	daxiangjingting	daxljktk	True	True	True	chengyu	5975
+four-character-idiom	如数家珍	ru shu jia zhen	rushujiazhen	ruuujxvf	True	True	True	chengyu	5942
+four-character-idiom	争先恐后	zheng xian kong hou	zhengxiankonghou	vgxmkshz	True	True	True	chengyu	5903
+four-character-idiom	浓墨重彩	nong mo zhong cai	nongmozhongcai	nsmovscd	True	True	True	chengyu	5893
+four-character-idiom	惊慌失措	jing huang shi cuo	jinghuangshicuo	jkhluico	True	True	True	chengyu	5868
+four-character-idiom	高官厚禄	gao guan hou lu	gaoguanhoulu	gcgrhzlu	True	True	True	chengyu	5850
+four-character-idiom	井然有序	jing ran you xu	jingranyouxu	jkrjyzxu	True	True	True	chengyu	5815
+four-character-idiom	形迹可疑	xing ji ke yi	xingjikeyi	xkjikeyi	True	True	True	chengyu	5804
+four-character-idiom	炙手可热	zhi shou ke re	zhishoukere	viuzkere	True	True	True	chengyu	5749
+four-character-idiom	身临其境	shen lin qi jing	shenlinqijing	uflbqijk	True	True	True	chengyu	5740
+four-character-idiom	二话不说	er hua bu shuo	erhuabushuo	erhxbuuo	True	True	True	chengyu	5735
+four-character-idiom	销声匿迹	xiao sheng ni ji	xiaoshengniji	xnugniji	True	True	True	chengyu	5687
+four-character-idiom	打击报复	da ji bao fu	dajibaofu	dajibcfu	True	True	True	chengyu	5679
+four-character-idiom	尽心尽力	jin xin jin li	jinxinjinli	jbxbjbli	True	True	True	chengyu	5669
+four-character-idiom	一以贯之	yi yi guan zhi	yiyiguanzhi	yiyigrvi	True	True	True	chengyu	5663
+four-character-idiom	恍然大悟	huang ran da wu	huangrandawu	hlrjdawu	True	True	True	chengyu	5657
+four-character-idiom	置之不理	zhi zhi bu li	zhizhibuli	vivibuli	True	True	True	chengyu	5655
+four-character-idiom	人来人往	ren lai ren wang	renlairenwang	rfldrfwh	True	True	True	chengyu	5626
+four-character-idiom	青山绿水	qing shan lv shui	qingshanlvshui	qkujlvuv	True	True	True	chengyu	5619
+four-character-idiom	齐头并进	qi tou bing jin	qitoubingjin	qitzbkjb	True	True	True	chengyu	5613
+four-character-idiom	百花齐放	bai hua qi fang	baihuaqifang	bdhxqifh	True	True	True	chengyu	5578
+four-character-idiom	志同道合	zhi tong dao he	zhitongdaohe	vitsdche	True	True	True	chengyu	5565
+four-character-idiom	首屈一指	shou qu yi zhi	shouquyizhi	uzquyivi	True	True	True	chengyu	5537
+four-character-idiom	水到渠成	shui dao qu cheng	shuidaoqucheng	uvdcquig	True	True	True	chengyu	5530
+four-character-idiom	众说纷纭	zhong shuo fen yun	zhongshuofenyun	vsuoffyy	True	True	True	chengyu	5514
+four-character-idiom	语重心长	yu zhong xin chang	yuzhongxinchang	yuvsxbih	True	True	True	chengyu	5502
+four-character-idiom	德才兼备	de cai jian bei	decaijianbei	decdjmbw	True	True	True	chengyu	5488
+four-character-idiom	乐此不疲	le ci bu pi	lecibupi	lecibupi	True	True	True	chengyu	5477
+four-character-idiom	锦上添花	jin shang tian hua	jinshangtianhua	jbuhtmhx	True	True	True	chengyu	5428
+four-character-idiom	推陈出新	tui chen chu xin	tuichenchuxin	tvifiuxb	True	True	True	chengyu	5426
+four-character-idiom	独树一帜	du shu yi zhi	dushuyizhi	duuuyivi	True	True	True	chengyu	5419
+four-character-idiom	省吃俭用	sheng chi jian yong	shengchijianyong	ugiijmys	True	True	True	chengyu	5418
+four-character-idiom	无济于事	wu ji yu shi	wujiyushi	wujiyuui	True	True	True	chengyu	5412
+four-character-idiom	情不自禁	qing bu zi jin	qingbuzijin	qkbuzijb	True	True	True	chengyu	5405
+four-character-idiom	埋头苦干	mai tou ku gan	maitoukugan	mdtzkugj	True	True	True	chengyu	5372
+four-character-idiom	郁郁葱葱	yu yu cong cong	yuyucongcong	yuyucscs	True	True	True	chengyu	5371
+four-character-idiom	事半功倍	shi ban gong bei	shibangongbei	uibjgsbw	True	True	True	chengyu	5360
+four-character-idiom	分门别类	fen men bie lei	fenmenbielei	ffmfbplw	True	True	True	chengyu	5345
+four-character-idiom	别出心裁	bie chu xin cai	biechuxincai	bpiuxbcd	True	True	True	chengyu	5333
+four-character-idiom	热情洋溢	re qing yang yi	reqingyangyi	reqkyhyi	True	True	True	chengyu	5318
+four-character-idiom	防不胜防	fang bu sheng fang	fangbushengfang	fhbuugfh	True	True	True	chengyu	5312
+four-character-idiom	错落有致	cuo luo you zhi	cuoluoyouzhi	coloyzvi	True	True	True	chengyu	5297
+four-character-idiom	趋之若鹜	qu zhi ruo wu	quzhiruowu	quvirowu	True	True	True	chengyu	5247
+four-character-idiom	无微不至	wu wei bu zhi	wuweibuzhi	wuwwbuvi	True	True	True	chengyu	5234
+four-character-idiom	车水马龙	che shui ma long	cheshuimalong	ieuvmals	True	True	True	chengyu	5196
+four-character-idiom	同心同德	tong xin tong de	tongxintongde	tsxbtsde	True	True	True	chengyu	5189
+four-character-idiom	变本加厉	bian ben jia li	bianbenjiali	bmbfjxli	True	True	True	chengyu	5164
+four-character-idiom	崭露头角	zhan lu tou jiao	zhanlutoujiao	vjlutzjn	True	True	True	chengyu	5152
+four-character-idiom	雄心勃勃	xiong xin bo bo	xiongxinbobo	xsxbbobo	True	True	True	chengyu	5152
+four-character-idiom	学以致用	xue yi zhi yong	xueyizhiyong	xtyiviys	True	True	True	chengyu	5143
+four-character-idiom	大起大落	da qi da luo	daqidaluo	daqidalo	True	True	True	chengyu	5082
+four-character-idiom	不厌其烦	bu yan qi fan	buyanqifan	buyjqifj	True	True	True	chengyu	5081
+four-character-idiom	一针见血	yi zhen jian xie	yizhenjianxie	yivfjmxp	True	True	True	chengyu	5076
+four-character-idiom	四通八达	si tong ba da	sitongbada	sitsbada	True	True	True	chengyu	5075
+four-character-idiom	春暖花开	chun nuan hua kai	chunnuanhuakai	iynrhxkd	True	True	True	chengyu	5052
+four-character-idiom	悬而未决	xuan er wei jue	xuanerweijue	xrerwwjt	True	True	True	chengyu	5037
+four-character-idiom	一言不发	yi yan bu fa	yiyanbufa	yiyjbufa	True	True	True	chengyu	5036
+four-character-idiom	水落石出	shui luo shi chu	shuiluoshichu	uvlouiiu	True	True	True	chengyu	5018
+four-character-idiom	大开眼界	da kai yan jie	dakaiyanjie	dakdyjjp	True	True	True	chengyu	5006
+four-character-idiom	载歌载舞	zai ge zai wu	zaigezaiwu	zdgezdwu	True	True	True	chengyu	5002
+four-character-idiom	子虚乌有	zi xu wu you	zixuwuyou	zixuwuyz	True	True	True	chengyu	4990
+four-character-idiom	了如指掌	liao ru zhi zhang	liaoruzhizhang	lnruvivh	True	True	True	chengyu	4987
+four-character-idiom	历历在目	li li zai mu	lilizaimu	lilizdmu	True	True	True	chengyu	4974
+four-character-idiom	徇私枉法	xun si wang fa	xunsiwangfa	xysiwhfa	True	True	True	chengyu	4966
+four-character-idiom	风云变幻	feng yun bian huan	fengyunbianhuan	fgyybmhr	True	True	True	chengyu	4958
+four-character-idiom	奋不顾身	fen bu gu shen	fenbugushen	ffbuguuf	True	True	True	chengyu	4939
+four-character-idiom	轻描淡写	qing miao dan xie	qingmiaodanxie	qkmndjxp	True	True	True	chengyu	4927
+four-character-idiom	不解之缘	bu jie zhi yuan	bujiezhiyuan	bujpviyr	True	True	True	chengyu	4914
+four-character-idiom	有声有色	you sheng you se	youshengyouse	yzugyzse	True	True	True	chengyu	4898
+four-character-idiom	流离失所	liu li shi suo	liulishisuo	lqliuiso	True	True	True	chengyu	4895
+four-character-idiom	诸如此类	zhu ru ci lei	zhurucilei	vurucilw	True	True	True	chengyu	4865
+four-character-idiom	一清二楚	yi qing er chu	yiqingerchu	yiqkeriu	True	True	True	chengyu	4858
+four-character-idiom	众志成城	zhong zhi cheng cheng	zhongzhichengcheng	vsviigig	True	True	True	chengyu	4857
+four-character-idiom	梦寐以求	meng mei yi qiu	mengmeiyiqiu	mgmwyiqq	True	True	True	chengyu	4846
+four-character-idiom	逍遥法外	xiao yao fa wai	xiaoyaofawai	xnycfawd	True	True	True	chengyu	4846
+four-character-idiom	不计其数	bu ji qi shu	bujiqishu	bujiqiuu	True	True	True	chengyu	4829
+four-character-idiom	脱胎换骨	tuo tai huan gu	tuotaihuangu	totdhrgu	True	True	True	chengyu	4823
+four-character-idiom	真心实意	zhen xin shi yi	zhenxinshiyi	vfxbuiyi	True	True	True	chengyu	4814
+four-character-idiom	对簿公堂	dui bu gong tang	duibugongtang	dvbugsth	True	True	True	chengyu	4808
+four-character-idiom	狂风暴雨	kuang feng bao yu	kuangfengbaoyu	klfgbcyu	True	True	True	chengyu	4789
+four-character-idiom	山清水秀	shan qing shui xiu	shanqingshuixiu	ujqkuvxq	True	True	True	chengyu	4776
+four-character-idiom	随心所欲	sui xin suo yu	suixinsuoyu	svxbsoyu	True	True	True	chengyu	4774
+four-character-idiom	浩浩荡荡	hao hao dang dang	haohaodangdang	hchcdhdh	True	True	True	chengyu	4770
+four-character-idiom	叹为观止	tan wei guan zhi	tanweiguanzhi	tjwwgrvi	True	True	True	chengyu	4764
+four-character-idiom	不由自主	bu you zi zhu	buyouzizhu	buyzzivu	True	True	True	chengyu	4756
+four-character-idiom	所见所闻	suo jian suo wen	suojiansuowen	sojmsowf	True	True	True	chengyu	4719
+four-character-idiom	近在咫尺	jin zai zhi chi	jinzaizhichi	jbzdviii	True	True	True	chengyu	4713
+four-character-idiom	惨不忍睹	can bu ren du	canburendu	cjburfdu	True	True	True	chengyu	4708
+four-character-idiom	呼之欲出	hu zhi yu chu	huzhiyuchu	huviyuiu	True	True	True	chengyu	4698
+four-character-idiom	无中生有	wu zhong sheng you	wuzhongshengyou	wuvsugyz	True	True	True	chengyu	4692
+four-character-idiom	街头巷尾	jie tou xiang wei	jietouxiangwei	jptzxlww	True	True	True	chengyu	4673
+four-character-idiom	掷地有声	zhi di you sheng	zhidiyousheng	vidiyzug	True	True	True	chengyu	4662
+four-character-idiom	戛然而止	jia ran er zhi	jiaranerzhi	jxrjervi	True	True	True	chengyu	4660
+four-character-idiom	念念不忘	nian nian bu wang	niannianbuwang	nmnmbuwh	True	True	True	chengyu	4655
+four-character-idiom	偷工减料	tou gong jian liao	tougongjianliao	tzgsjmln	True	True	True	chengyu	4639
+four-character-idiom	津津有味	jin jin you wei	jinjinyouwei	jbjbyzww	True	True	True	chengyu	4636
+four-character-idiom	据为己有	ju wei ji you	juweijiyou	juwwjiyz	True	True	True	chengyu	4624
+four-character-idiom	令人发指	ling ren fa zhi	lingrenfazhi	lkrffavi	True	True	True	chengyu	4607
+four-character-idiom	目瞪口呆	mu deng kou dai	mudengkoudai	mudgkzdd	True	True	True	chengyu	4603
+four-character-idiom	雷厉风行	lei li feng xing	leilifengxing	lwlifgxk	True	True	True	chengyu	4591
+four-character-idiom	江郎才尽	jiang lang cai jin	jianglangcaijin	jllhcdjb	True	True	True	chengyu	4577
+four-character-idiom	美轮美奂	mei lun mei huan	meilunmeihuan	mwlymwhr	True	True	True	chengyu	4561
+four-character-idiom	货真价实	huo zhen jia shi	huozhenjiashi	hovfjxui	True	True	True	chengyu	4548
+four-character-idiom	三令五申	san ling wu shen	sanlingwushen	sjlkwuuf	True	True	True	chengyu	4545
+four-character-idiom	拾金不昧	shi jin bu mei	shijinbumei	uijbbumw	True	True	True	chengyu	4515
+four-character-idiom	因人而异	yin ren er yi	yinreneryi	ybrferyi	True	True	True	chengyu	4514
+four-character-idiom	双管齐下	shuang guan qi xia	shuangguanqixia	ulgrqixx	True	True	True	chengyu	4511
+four-character-idiom	脱口而出	tuo kou er chu	tuokouerchu	tokzeriu	True	True	True	chengyu	4502
+four-character-idiom	曾几何时	ceng ji he shi	cengjiheshi	cgjiheui	True	True	True	chengyu	4498
+four-character-idiom	逃之夭夭	tao zhi yao yao	taozhiyaoyao	tcviycyc	True	True	True	chengyu	4496
+four-character-idiom	一朝一夕	yi zhao yi xi	yizhaoyixi	yivcyixi	True	True	True	chengyu	4488
+four-character-idiom	倾家荡产	qing jia dang chan	qingjiadangchan	qkjxdhij	True	True	True	chengyu	4486
+four-character-idiom	万众一心	wan zhong yi xin	wanzhongyixin	wjvsyixb	True	True	True	chengyu	4456
+four-character-idiom	刻骨铭心	ke gu ming xin	kegumingxin	kegumkxb	True	True	True	chengyu	4440
+four-character-idiom	东窗事发	dong chuang shi fa	dongchuangshifa	dsiluifa	True	True	True	chengyu	4435
+four-character-idiom	开门见山	kai men jian shan	kaimenjianshan	kdmfjmuj	True	True	True	chengyu	4425
+four-character-idiom	风起云涌	feng qi yun yong	fengqiyunyong	fgqiyyys	True	True	True	chengyu	4406
+four-character-idiom	乱七八糟	luan qi ba zao	luanqibazao	lrqibazc	True	True	True	chengyu	4404
+four-character-idiom	年复一年	nian fu yi nian	nianfuyinian	nmfuyinm	True	True	True	chengyu	4388
+four-character-idiom	绝无仅有	jue wu jin you	juewujinyou	jtwujbyz	True	True	True	chengyu	4381
+four-character-idiom	迫不得已	po bu de yi	pobudeyi	pobudeyi	True	True	True	chengyu	4355
+four-character-idiom	独善其身	du shan qi shen	dushanqishen	duujqiuf	True	True	True	chengyu	4353
+four-character-idiom	说三道四	shuo san dao si	shuosandaosi	uosjdcsi	True	True	True	chengyu	4327
+four-character-idiom	蠢蠢欲动	chun chun yu dong	chunchunyudong	iyiyyuds	True	True	True	chengyu	4304
+four-character-idiom	滔滔不绝	tao tao bu jue	taotaobujue	tctcbujt	True	True	True	chengyu	4284
+four-character-idiom	欣欣向荣	xin xin xiang rong	xinxinxiangrong	xbxbxlrs	True	True	True	chengyu	4277
+four-character-idiom	添砖加瓦	tian zhuan jia wa	tianzhuanjiawa	tmvrjxwa	True	True	True	chengyu	4271
+four-character-idiom	来势汹汹	lai shi xiong xiong	laishixiongxiong	lduixsxs	True	True	True	chengyu	4267
+four-character-idiom	指日可待	zhi ri ke dai	zhirikedai	virikedd	True	True	True	chengyu	4262
+four-character-idiom	精打细算	jing da xi suan	jingdaxisuan	jkdaxisr	True	True	True	chengyu	4250
+four-character-idiom	遥遥无期	yao yao wu qi	yaoyaowuqi	ycycwuqi	True	True	True	chengyu	4244
+four-character-idiom	代代相传	dai dai xiang chuan	daidaixiangchuan	ddddxlir	True	True	True	chengyu	4237
+four-character-idiom	好景不长	hao jing bu chang	haojingbuchang	hcjkbuih	True	True	True	chengyu	4225
+four-character-idiom	另辟蹊径	ling pi xi jing	lingpixijing	lkpixijk	True	True	True	chengyu	4223
+four-character-idiom	见怪不怪	jian guai bu guai	jianguaibuguai	jmgkbugk	True	True	True	chengyu	4218
+four-character-idiom	目不暇接	mu bu xia jie	mubuxiajie	mubuxxjp	True	True	True	chengyu	4217
+four-character-idiom	脍炙人口	kuai zhi ren kou	kuaizhirenkou	kkvirfkz	True	True	True	chengyu	4207
+four-character-idiom	无所事事	wu suo shi shi	wusuoshishi	wusouiui	True	True	True	chengyu	4172
+four-character-idiom	甚嚣尘上	shen xiao chen shang	shenxiaochenshang	ufxnifuh	True	True	True	chengyu	4166
+four-character-idiom	一成不变	yi cheng bu bian	yichengbubian	yiigbubm	True	True	True	chengyu	4161
+four-character-idiom	打成一片	da cheng yi pian	dachengyipian	daigyipm	True	True	True	chengyu	4161
+four-character-idiom	身无分文	shen wu fen wen	shenwufenwen	ufwuffwf	True	True	True	chengyu	4122
+four-character-idiom	岌岌可危	ji ji ke wei	jijikewei	jijikeww	True	True	True	chengyu	4089
+four-character-idiom	丰功伟绩	feng gong wei ji	fenggongweiji	fggswwji	True	True	True	chengyu	4087
+four-character-idiom	按部就班	an bu jiu ban	anbujiuban	anbujqbj	True	True	True	chengyu	4063
+four-character-idiom	急转直下	ji zhuan zhi xia	jizhuanzhixia	jivrvixx	True	True	True	chengyu	4058
+four-character-idiom	一举两得	yi ju liang de	yijuliangde	yijullde	True	True	True	chengyu	4054
+four-character-idiom	兴高采烈	xing gao cai lie	xinggaocailie	xkgccdlp	True	True	True	chengyu	4052
+four-character-idiom	同心协力	tong xin xie li	tongxinxieli	tsxbxpli	True	True	True	chengyu	4045
+four-character-idiom	恼羞成怒	nao xiu cheng nu	naoxiuchengnu	ncxqignu	True	True	True	chengyu	4018
+four-character-idiom	天壤之别	tian rang zhi bie	tianrangzhibie	tmrhvibp	True	True	True	chengyu	4017
+four-character-idiom	千篇一律	qian pian yi lv	qianpianyilv	qmpmyilv	True	True	True	chengyu	4011
+four-character-idiom	寸步难行	cun bu nan xing	cunbunanxing	cybunjxk	True	True	True	chengyu	4007
+four-character-idiom	嘘寒问暖	xu han wen nuan	xuhanwennuan	xuhjwfnr	True	True	True	chengyu	4004
+four-character-idiom	直截了当	zhi jie liao dang	zhijieliaodang	vijplndh	True	True	True	chengyu	3997
+four-character-idiom	人去楼空	ren qu lou kong	renquloukong	rfqulzks	True	True	True	chengyu	3979
+four-character-idiom	置若罔闻	zhi ruo wang wen	zhiruowangwen	virowhwf	True	True	True	chengyu	3978
+four-character-idiom	瞠目结舌	cheng mu jie she	chengmujieshe	igmujpue	True	True	True	chengyu	3969
+four-character-idiom	群策群力	qun ce qun li	quncequnli	qyceqyli	True	True	True	chengyu	3953
+four-character-idiom	前车之鉴	qian che zhi jian	qianchezhijian	qmievijm	True	True	True	chengyu	3952
+four-character-idiom	痛定思痛	tong ding si tong	tongdingsitong	tsdksits	True	True	True	chengyu	3943
+four-character-idiom	并肩作战	bing jian zuo zhan	bingjianzuozhan	bkjmzovj	True	True	True	chengyu	3939
+four-character-idiom	始终如一	shi zhong ru yi	shizhongruyi	uivsruyi	True	True	True	chengyu	3928
+four-character-idiom	数不胜数	shu bu sheng shu	shubushengshu	uubuuguu	True	True	True	chengyu	3927
+four-character-idiom	啼笑皆非	ti xiao jie fei	tixiaojiefei	tixnjpfw	True	True	True	chengyu	3927
+four-character-idiom	不闻不问	bu wen bu wen	buwenbuwen	buwfbuwf	True	True	True	chengyu	3924
+four-character-idiom	打草惊蛇	da cao jing she	dacaojingshe	daccjkue	True	True	True	chengyu	3900
+four-character-idiom	三五成群	san wu cheng qun	sanwuchengqun	sjwuigqy	True	True	True	chengyu	3873
+four-character-idiom	赏心悦目	shang xin yue mu	shangxinyuemu	uhxbytmu	True	True	True	chengyu	3858
+four-character-idiom	夜以继日	ye yi ji ri	yeyijiri	yeyijiri	True	True	True	chengyu	3850
+four-character-idiom	爱不释手	ai bu shi shou	aibushishou	aibuuiuz	True	True	True	chengyu	3845
+four-character-idiom	手足无措	shou zu wu cuo	shouzuwucuo	uzzuwuco	True	True	True	chengyu	3844
+four-character-idiom	一分为二	yi fen wei er	yifenweier	yiffwwer	True	True	True	chengyu	3842
+four-character-idiom	喜出望外	xi chu wang wai	xichuwangwai	xiiuwhwd	True	True	True	chengyu	3841
+four-character-idiom	只争朝夕	zhi zheng zhao xi	zhizhengzhaoxi	vivgvcxi	True	True	True	chengyu	3816
+four-character-idiom	亡羊补牢	wang yang bu lao	wangyangbulao	whyhbulc	True	True	True	chengyu	3783
+four-character-idiom	意气风发	yi qi feng fa	yiqifengfa	yiqifgfa	True	True	True	chengyu	3781
+four-character-idiom	摩拳擦掌	mo quan ca zhang	moquancazhang	moqrcavh	True	True	True	chengyu	3777
+four-character-idiom	千差万别	qian cha wan bie	qianchawanbie	qmiawjbp	True	True	True	chengyu	3776
+four-character-idiom	酸甜苦辣	suan tian ku la	suantiankula	srtmkula	True	True	True	chengyu	3773
+four-character-idiom	自相矛盾	zi xiang mao dun	zixiangmaodun	zixlmcdy	True	True	True	chengyu	3765
+four-character-idiom	真相大白	zhen xiang da bai	zhenxiangdabai	vfxldabd	True	True	True	chengyu	3754
+four-character-idiom	异口同声	yi kou tong sheng	yikoutongsheng	yikztsug	True	True	True	chengyu	3745
+four-character-idiom	繁荣昌盛	fan rong chang sheng	fanrongchangsheng	fjrsihug	True	True	True	chengyu	3745
+four-character-idiom	自食其力	zi shi qi li	zishiqili	ziuiqili	True	True	True	chengyu	3724
+four-character-idiom	言传身教	yan chuan shen jiao	yanchuanshenjiao	yjirufjn	True	True	True	chengyu	3721
+four-character-idiom	浴血奋战	yu xue fen zhan	yuxuefenzhan	yuxtffvj	True	True	True	chengyu	3716
+four-character-idiom	大惊小怪	da jing xiao guai	dajingxiaoguai	dajkxngk	True	True	True	chengyu	3700
+four-character-idiom	转危为安	zhuan wei wei an	zhuanweiweian	vrwwwwan	True	True	True	chengyu	3695
+four-character-idiom	见缝插针	jian feng cha zhen	jianfengchazhen	jmfgiavf	True	True	True	chengyu	3691
+four-character-idiom	平易近人	ping yi jin ren	pingyijinren	pkyijbrf	True	True	True	chengyu	3687
+four-character-idiom	古今中外	gu jin zhong wai	gujinzhongwai	gujbvswd	True	True	True	chengyu	3679
+four-character-idiom	怨声载道	yuan sheng zai dao	yuanshengzaidao	yrugzddc	True	True	True	chengyu	3673
+four-character-idiom	人声鼎沸	ren sheng ding fei	renshengdingfei	rfugdkfw	True	True	True	chengyu	3667
+four-character-idiom	千里迢迢	qian li tiao tiao	qianlitiaotiao	qmlitntn	True	True	True	chengyu	3661
+four-character-idiom	融会贯通	rong hui guan tong	ronghuiguantong	rshvgrts	True	True	True	chengyu	3655
+four-character-idiom	得心应手	de xin ying shou	dexinyingshou	dexbykuz	True	True	True	chengyu	3642
+four-character-idiom	守土有责	shou tu you ze	shoutuyouze	uztuyzze	True	True	True	chengyu	3639
+four-character-idiom	破口大骂	po kou da ma	pokoudama	pokzdama	True	True	True	chengyu	3637
+four-character-idiom	永无止境	yong wu zhi jing	yongwuzhijing	yswuvijk	True	True	True	chengyu	3626
+four-character-idiom	袖手旁观	xiu shou pang guan	xiushoupangguan	xquzphgr	True	True	True	chengyu	3614
+four-character-idiom	苦口婆心	ku kou po xin	kukoupoxin	kukzpoxb	True	True	True	chengyu	3611
+four-character-idiom	游刃有余	you ren you yu	yourenyouyu	yzrfyzyu	True	True	True	chengyu	3604
+four-character-idiom	发家致富	fa jia zhi fu	fajiazhifu	fajxvifu	True	True	True	chengyu	3576
+four-character-idiom	耿耿于怀	geng geng yu huai	genggengyuhuai	ggggyuhk	True	True	True	chengyu	3562
+four-character-idiom	油然而生	you ran er sheng	youranersheng	yzrjerug	True	True	True	chengyu	3561
+four-character-idiom	权宜之计	quan yi zhi ji	quanyizhiji	qryiviji	True	True	True	chengyu	3549
+four-character-idiom	背井离乡	bei jing li xiang	beijinglixiang	bwjklixl	True	True	True	chengyu	3546
+four-character-idiom	支离破碎	zhi li po sui	zhiliposui	viliposv	True	True	True	chengyu	3544
+four-character-idiom	风吹草动	feng chui cao dong	fengchuicaodong	fgivccds	True	True	True	chengyu	3516
+four-character-idiom	依依不舍	yi yi bu she	yiyibushe	yiyibuue	True	True	True	chengyu	3515
+four-character-idiom	掩人耳目	yan ren er mu	yanrenermu	yjrfermu	True	True	True	chengyu	3500
+four-character-idiom	实至名归	shi zhi ming gui	shizhiminggui	uivimkgv	True	True	True	chengyu	3493
+four-character-idiom	事与愿违	shi yu yuan wei	shiyuyuanwei	uiyuyrww	True	True	True	chengyu	3493
+four-character-idiom	名目繁多	ming mu fan duo	mingmufanduo	mkmufjdo	True	True	True	chengyu	3483
+four-character-idiom	凤毛麟角	feng mao lin jiao	fengmaolinjiao	fgmclbjn	True	True	True	chengyu	3480
+four-character-idiom	忍气吞声	ren qi tun sheng	renqitunsheng	rfqityug	True	True	True	chengyu	3475
+four-character-idiom	千载难逢	qian zai nan feng	qianzainanfeng	qmzdnjfg	True	True	True	chengyu	3457
+four-character-idiom	满目疮痍	man mu chuang yi	manmuchuangyi	mjmuilyi	True	True	True	chengyu	3452
+four-character-idiom	堆积如山	dui ji ru shan	duijirushan	dvjiruuj	True	True	True	chengyu	3450
+four-character-idiom	一无所有	yi wu suo you	yiwusuoyou	yiwusoyz	True	True	True	chengyu	3446
+four-character-idiom	精神抖擞	jing shen dou sou	jingshendousou	jkufdzsz	True	True	True	chengyu	3444
+four-character-idiom	人心惶惶	ren xin huang huang	renxinhuanghuang	rfxbhlhl	True	True	True	chengyu	3440
+four-character-idiom	朝夕相处	zhao xi xiang chu	zhaoxixiangchu	vcxixliu	True	True	True	chengyu	3438
+four-character-idiom	不依不饶	bu yi bu rao	buyiburao	buyiburc	True	True	True	chengyu	3421
+four-character-idiom	血肉模糊	xue rou mo hu	xueroumohu	xtrzmohu	True	True	True	chengyu	3417
+four-character-idiom	焦头烂额	jiao tou lan e	jiaotoulane	jntzljee	True	True	True	chengyu	3414
+four-character-idiom	无缘无故	wu yuan wu gu	wuyuanwugu	wuyrwugu	True	True	True	chengyu	3411
+four-character-idiom	旷日持久	kuang ri chi jiu	kuangrichijiu	klriiijq	True	True	True	chengyu	3398
+four-character-idiom	成群结队	cheng qun jie dui	chengqunjiedui	igqyjpdv	True	True	True	chengyu	3379
+four-character-idiom	接连不断	jie lian bu duan	jielianbuduan	jplmbudr	True	True	True	chengyu	3376
+four-character-idiom	无稽之谈	wu ji zhi tan	wujizhitan	wujivitj	True	True	True	chengyu	3373
+four-character-idiom	债台高筑	zhai tai gao zhu	zhaitaigaozhu	vdtdgcvu	True	True	True	chengyu	3370
+four-character-idiom	居安思危	ju an si wei	juansiwei	juansiww	True	True	True	chengyu	3366
+four-character-idiom	手忙脚乱	shou mang jiao luan	shoumangjiaoluan	uzmhjnlr	True	True	True	chengyu	3366
+four-character-idiom	轻重缓急	qing zhong huan ji	qingzhonghuanji	qkvshrji	True	True	True	chengyu	3361
+four-character-idiom	应接不暇	ying jie bu xia	yingjiebuxia	ykjpbuxx	True	True	True	chengyu	3360
+four-character-idiom	发人深省	fa ren shen xing	farenshenxing	farfufxk	True	True	True	chengyu	3344
+four-character-idiom	异曲同工	yi qu tong gong	yiqutonggong	yiqutsgs	True	True	True	chengyu	3343
+four-character-idiom	破门而入	po men er ru	pomenerru	pomferru	True	True	True	chengyu	3343
+four-character-idiom	自言自语	zi yan zi yu	ziyanziyu	ziyjziyu	True	True	True	chengyu	3340
+four-character-idiom	乐在其中	le zai qi zhong	lezaiqizhong	lezdqivs	True	True	True	chengyu	3322
+four-character-idiom	以身试法	yi shen shi fa	yishenshifa	yiufuifa	True	True	True	chengyu	3311
+four-character-idiom	养家糊口	yang jia hu kou	yangjiahukou	yhjxhukz	True	True	True	chengyu	3310
+four-character-idiom	众矢之的	zhong shi zhi di	zhongshizhidi	vsuividi	True	True	True	chengyu	3309
+four-character-idiom	心平气和	xin ping qi he	xinpingqihe	xbpkqihe	True	True	True	chengyu	3300
+four-character-idiom	若隐若现	ruo yin ruo xian	ruoyinruoxian	roybroxm	True	True	True	chengyu	3288
+four-character-idiom	纵横交错	zong heng jiao cuo	zonghengjiaocuo	zshgjnco	True	True	True	chengyu	3281
+four-character-idiom	空穴来风	kong xue lai feng	kongxuelaifeng	ksxtldfg	True	True	True	chengyu	3273
+four-character-idiom	叫苦不迭	jiao ku bu die	jiaokubudie	jnkubudp	True	True	True	chengyu	3270
+four-character-idiom	因势利导	yin shi li dao	yinshilidao	ybuilidc	True	True	True	chengyu	3264
+four-character-idiom	德高望重	de gao wang zhong	degaowangzhong	degcwhvs	True	True	True	chengyu	3263
+four-character-idiom	人命关天	ren ming guan tian	renmingguantian	rfmkgrtm	True	True	True	chengyu	3251
+four-character-idiom	昙花一现	tan hua yi xian	tanhuayixian	tjhxyixm	True	True	True	chengyu	3245
+four-character-idiom	息事宁人	xi shi ning ren	xishiningren	xiuinkrf	True	True	True	chengyu	3243
+four-character-idiom	惊天动地	jing tian dong di	jingtiandongdi	jktmdsdi	True	True	True	chengyu	3231
+four-character-idiom	艰难险阻	jian nan xian zu	jiannanxianzu	jmnjxmzu	True	True	True	chengyu	3220
+four-character-idiom	险象环生	xian xiang huan sheng	xianxianghuansheng	xmxlhrug	True	True	True	chengyu	3218
+four-character-idiom	数一数二	shu yi shu er	shuyishuer	uuyiuuer	True	True	True	chengyu	3206
+four-character-idiom	以假乱真	yi jia luan zhen	yijialuanzhen	yijxlrvf	True	True	True	chengyu	3192
+four-character-idiom	天寒地冻	tian han di dong	tianhandidong	tmhjdids	True	True	True	chengyu	3187
+four-character-idiom	任劳任怨	ren lao ren yuan	renlaorenyuan	rflcrfyr	True	True	True	chengyu	3173
+four-character-idiom	走投无路	zou tou wu lu	zoutouwulu	zztzwulu	True	True	True	chengyu	3171
+four-character-idiom	重蹈覆辙	chong dao fu zhe	chongdaofuzhe	isdcfuve	True	True	True	chengyu	3170
+four-character-idiom	令行禁止	ling xing jin zhi	lingxingjinzhi	lkxkjbvi	True	True	True	chengyu	3170
+four-character-idiom	无时无刻	wu shi wu ke	wushiwuke	wuuiwuke	True	True	True	chengyu	3168
+four-character-idiom	成家立业	cheng jia li ye	chengjialiye	igjxliye	True	True	True	chengyu	3167
+four-character-idiom	剑拔弩张	jian ba nu zhang	jianbanuzhang	jmbanuvh	True	True	True	chengyu	3166
+four-character-idiom	将心比心	jiang xin bi xin	jiangxinbixin	jlxbbixb	True	True	True	chengyu	3161
+four-character-idiom	一览无余	yi lan wu yu	yilanwuyu	yiljwuyu	True	True	True	chengyu	3157
+four-character-idiom	为所欲为	wei suo yu wei	weisuoyuwei	wwsoyuww	True	True	True	chengyu	3156
+four-character-idiom	纸上谈兵	zhi shang tan bing	zhishangtanbing	viuhtjbk	True	True	True	chengyu	3153
+four-character-idiom	川流不息	chuan liu bu xi	chuanliubuxi	irlqbuxi	True	True	True	chengyu	3143
+four-character-idiom	夜深人静	ye shen ren jing	yeshenrenjing	yeufrfjk	True	True	True	chengyu	3143
+four-character-idiom	美不胜收	mei bu sheng shou	meibushengshou	mwbuuguz	True	True	True	chengyu	3139
+four-character-idiom	善始善终	shan shi shan zhong	shanshishanzhong	ujuiujvs	True	True	True	chengyu	3136
+four-character-idiom	意料之外	yi liao zhi wai	yiliaozhiwai	yilnviwd	True	True	True	chengyu	3135
+four-character-idiom	斩钉截铁	zhan ding jie tie	zhandingjietie	vjdkjptp	True	True	True	chengyu	3131
+four-character-idiom	风云人物	feng yun ren wu	fengyunrenwu	fgyyrfwu	True	True	True	chengyu	3125
+four-character-idiom	大有裨益	da you bi yi	dayoubiyi	dayzbiyi	True	True	True	chengyu	3122
+four-character-idiom	防微杜渐	fang wei du jian	fangweidujian	fhwwdujm	True	True	True	chengyu	3119
+four-character-idiom	无影无踪	wu ying wu zong	wuyingwuzong	wuykwuzs	True	True	True	chengyu	3118
+four-character-idiom	举手之劳	ju shou zhi lao	jushouzhilao	juuzvilc	True	True	True	chengyu	3116
+four-character-idiom	中西合璧	zhong xi he bi	zhongxihebi	vsxihebi	True	True	True	chengyu	3109
+four-character-idiom	走马上任	zou ma shang ren	zoumashangren	zzmauhrf	True	True	True	chengyu	3101
+four-character-idiom	小心谨慎	xiao xin jin shen	xiaoxinjinshen	xnxbjbuf	True	True	True	chengyu	3093
+four-character-idiom	来历不明	lai li bu ming	lailibuming	ldlibumk	True	True	True	chengyu	3085
+four-character-idiom	海纳百川	hai na bai chuan	hainabaichuan	hdnabdir	True	True	True	chengyu	3085
+four-character-idiom	汗流浃背	han liu jia bei	hanliujiabei	hjlqjxbw	True	True	True	chengyu	3083
+four-character-idiom	本末倒置	ben mo dao zhi	benmodaozhi	bfmodcvi	True	True	True	chengyu	3076
+four-character-idiom	嚎啕大哭	hao tao da ku	haotaodaku	hctcdaku	True	True	True	chengyu	3073
+four-character-idiom	不顾一切	bu gu yi qie	buguyiqie	buguyiqp	True	True	True	chengyu	3073
+four-character-idiom	混淆视听	hun xiao shi ting	hunxiaoshiting	hyxnuitk	True	True	True	chengyu	3071
+four-character-idiom	热血沸腾	re xue fei teng	rexuefeiteng	rextfwtg	True	True	True	chengyu	3068
+four-character-idiom	左右为难	zuo you wei nan	zuoyouweinan	zoyzwwnj	True	True	True	chengyu	3067
+four-character-idiom	风平浪静	feng ping lang jing	fengpinglangjing	fgpklhjk	True	True	True	chengyu	3063
+multi-character-phrase	国有公司	guo you gong si	guoyougongsi	goyzgssi	True	True	False		0
+multi-character-phrase	十字架	shi zi jia	shizijia	uizijx	True	True	False		0
+multi-character-phrase	薄弱环节	bo ruo huan jie	boruohuanjie	borohrjp	True	True	False		0
+multi-character-phrase	僵尸网络	jiang shi wang luo	jiangshiwangluo	jluiwhlo	True	True	False		0
+multi-character-phrase	智慧财产	zhi hui cai chan	zhihuicaichan	vihvcdij	True	True	False		0
+multi-character-phrase	波莱罗	bo lai luo	bolailuo	boldlo	True	True	False		0
+multi-character-phrase	金发碧眼	jin fa bi yan	jinfabiyan	jbfabiyj	True	True	False		0
+multi-character-phrase	贵宾室	gui bin shi	guibinshi	gvbbui	True	True	False		0
+multi-character-phrase	积分变换	ji fen bian huan	jifenbianhuan	jiffbmhr	True	True	False		0
+multi-character-phrase	亚临界	ya lin jie	yalinjie	yalbjp	True	True	False		0
+multi-character-phrase	有氧运动	you yang yun dong	youyangyundong	yzyhyyds	True	True	False		0
+multi-character-phrase	验光师	yan guang shi	yanguangshi	yjglui	True	True	False		0
+multi-character-phrase	气动式	qi dong shi	qidongshi	qidsui	True	True	False		0
+multi-character-phrase	小黄瓜	xiao huang gua	xiaohuanggua	xnhlgx	True	True	False		0
+multi-character-phrase	一眼望去	yi yan wang qu	yiyanwangqu	yiyjwhqu	True	True	False		0
+multi-character-phrase	土味情话	tu wei qing hua	tuweiqinghua	tuwwqkhx	True	True	False		0
+multi-character-phrase	汉他病毒	han ta bing du	hantabingdu	hjtabkdu	True	True	False		0
+multi-character-phrase	不用找	bu yong zhao	buyongzhao	buysvc	True	True	False		0
+multi-character-phrase	文氏图	wen shi tu	wenshitu	wfuitu	True	True	False		0
+multi-character-phrase	拿一血	na yi xue	nayixue	nayixt	True	True	False		0
+multi-character-phrase	岳阳楼	yue yang lou	yueyanglou	ytyhlz	True	True	False		0
+multi-character-phrase	判别式	pan bie shi	panbieshi	pjbpui	True	True	False		0
+multi-character-phrase	鳞次栉比	lin ci zhi bi	lincizhibi	lbcivibi	True	True	False		0
+multi-character-phrase	大嘴鸟	da zui niao	dazuiniao	dazvnn	True	True	False		0
+multi-character-phrase	中古汉语	zhong gu han yu	zhongguhanyu	vsguhjyu	True	True	False		0
+multi-character-phrase	理所应当	li suo ying dang	lisuoyingdang	lisoykdh	True	True	False		0
+multi-character-phrase	出份子	chu fen zi	chufenzi	iuffzi	True	True	False		0
+multi-character-phrase	室内乐	shi nei yue	shineiyue	uinwyt	True	True	False		0
+multi-character-phrase	漂白粉	piao bai fen	piaobaifen	pnbdff	True	True	False		0
+multi-character-phrase	骂骂咧咧	ma ma lie lie	mamalielie	mamalplp	True	True	False		0
+multi-character-phrase	对偶性	dui ou xing	duiouxing	dvouxk	True	True	False		0
+multi-character-phrase	证明力	zheng ming li	zhengmingli	vgmkli	True	True	False		0
+multi-character-phrase	天然纤维	tian ran xian wei	tianranxianwei	tmrjxmww	True	True	False		0
+multi-character-phrase	三法司	san fa si	sanfasi	sjfasi	True	True	False		0
+multi-character-phrase	下三滥	xia san lan	xiasanlan	xxsjlj	True	True	False		0
+multi-character-phrase	司陶特	si tao te	sitaote	sitcte	True	True	False		0
+multi-character-phrase	无船承运人	wu chuan cheng yun ren	wuchuanchengyunren	wuirigyyrf	True	True	False		0
+multi-character-phrase	烘干机	hong gan ji	hongganji	hsgjji	True	True	False		0
+multi-character-phrase	多重国籍	duo chong guo ji	duochongguoji	doisgoji	True	True	False		0
+multi-character-phrase	尼米兹号	ni mi zi hao	nimizihao	nimizihc	True	True	False		0
+multi-character-phrase	四季如春	si ji ru chun	sijiruchun	sijiruiy	True	True	False		0
+multi-character-phrase	不加区别	bu jia qu bie	bujiaqubie	bujxqubp	True	True	False		0
+multi-character-phrase	烟酰胺	yan xian an	yanxianan	yjxman	True	True	False		0
+multi-character-phrase	湄南河	mei nan he	meinanhe	mwnjhe	True	True	False		0
+multi-character-phrase	行家里手	hang jia li shou	hangjialishou	hhjxliuz	True	True	False		0
+multi-character-phrase	横须贺	heng xu he	hengxuhe	hgxuhe	True	True	False		0
+multi-character-phrase	违章者	wei zhang zhe	weizhangzhe	wwvhve	True	True	False		0
+multi-character-phrase	发电厂	fa dian chang	fadianchang	fadmih	True	True	False		0
+multi-character-phrase	普拉亚	pu la ya	pulaya	pulaya	True	True	False		0
+multi-character-phrase	气贯长虹	qi guan chang hong	qiguanchanghong	qigrihhs	True	True	False		0
+multi-character-phrase	维多利亚州	wei duo li ya zhou	weiduoliyazhou	wwdoliyavz	True	True	False		0
+multi-character-phrase	希舒美	xi shu mei	xishumei	xiuumw	True	True	False		0
+multi-character-phrase	四脚蛇	si jiao she	sijiaoshe	sijnue	True	True	False		0
+multi-character-phrase	贷款人	dai kuan ren	daikuanren	ddkrrf	True	True	False		0
+multi-character-phrase	资料片	zi liao pian	ziliaopian	zilnpm	True	True	False		0
+multi-character-phrase	副校长	fu xiao zhang	fuxiaozhang	fuxnvh	True	True	False		0
+multi-character-phrase	丑小鸭	chou xiao ya	chouxiaoya	izxnya	True	True	False		0
+multi-character-phrase	格子花呢	ge zi hua ni	gezihuani	gezihxni	True	True	False		0
+multi-character-phrase	凶杀案	xiong sha an	xiongshaan	xsuaan	True	True	False		0
+multi-character-phrase	陀罗尼	tuo luo ni	tuoluoni	toloni	True	True	False		0
+multi-character-phrase	双孢蘑菇	shuang bao mo gu	shuangbaomogu	ulbcmogu	True	True	False		0
+multi-character-phrase	施虐狂	shi nve kuang	shinvekuang	uintkl	True	True	False		0
+multi-character-phrase	积雪场	ji xue chang	jixuechang	jixtih	True	True	False		0
+multi-character-phrase	真实感	zhen shi gan	zhenshigan	vfuigj	True	True	False		0
+multi-character-phrase	非金属	fei jin shu	feijinshu	fwjbuu	True	True	False		0
+multi-character-phrase	新马泰	xin ma tai	xinmatai	xbmatd	True	True	False		0
+multi-character-phrase	床上戏	chuang shang xi	chuangshangxi	iluhxi	True	True	False		0
+multi-character-phrase	触控笔	chu kong bi	chukongbi	iuksbi	True	True	False		0
+multi-character-phrase	出师未捷身先死	chu shi wei jie shen xian si	chushiweijieshenxiansi	iuuiwwjpufxmsi	True	True	False		0
+multi-character-phrase	演算法	yan suan fa	yansuanfa	yjsrfa	True	True	False		0
+multi-character-phrase	市场份额	shi chang fen e	shichangfene	uiihffee	True	True	False		0
+multi-character-phrase	交通警察	jiao tong jing cha	jiaotongjingcha	jntsjkia	True	True	False		0
+multi-character-phrase	大忙人	da mang ren	damangren	damhrf	True	True	False		0
+multi-character-phrase	烟幕弹	yan mu dan	yanmudan	yjmudj	True	True	False		0
+multi-character-phrase	多米尼克国	duo mi ni ke guo	duominikeguo	dominikego	True	True	False		0
+multi-character-phrase	行政机关	xing zheng ji guan	xingzhengjiguan	xkvgjigr	True	True	False		0
+multi-character-phrase	海警局	hai jing ju	haijingju	hdjkju	True	True	False		0
+multi-character-phrase	红艳艳	hong yan yan	hongyanyan	hsyjyj	True	True	False		0
+multi-character-phrase	苏姆盖特	su mu gai te	sumugaite	sumugdte	True	True	False		0
+multi-character-phrase	磁感应	ci gan ying	ciganying	cigjyk	True	True	False		0
+multi-character-phrase	自营商	zi ying shang	ziyingshang	ziykuh	True	True	False		0
+multi-character-phrase	爱晚亭	ai wan ting	aiwanting	aiwjtk	True	True	False		0
+multi-character-phrase	水炮车	shui pao che	shuipaoche	uvpcie	True	True	False		0
+multi-character-phrase	科考队	ke kao dui	kekaodui	kekcdv	True	True	False		0
+multi-character-phrase	大猩猩	da xing xing	daxingxing	daxkxk	True	True	False		0
+multi-character-phrase	全副武装	quan fu wu zhuang	quanfuwuzhuang	qrfuwuvl	True	True	False		0
+multi-character-phrase	细细品味	xi xi pin wei	xixipinwei	xixipbww	True	True	False		0
+multi-character-phrase	惜寸阴	xi cun yin	xicunyin	xicyyb	True	True	False		0
+multi-character-phrase	广东人	guang dong ren	guangdongren	gldsrf	True	True	False		0
+multi-character-phrase	美洲鸵	mei zhou tuo	meizhoutuo	mwvzto	True	True	False		0
+multi-character-phrase	进身之阶	jin shen zhi jie	jinshenzhijie	jbufvijp	True	True	False		0
+multi-character-phrase	吉利丁	ji li ding	jiliding	jilidk	True	True	False		0
+multi-character-phrase	人民民主专政	ren min min zhu zhuan zheng	renminminzhuzhuanzheng	rfmbmbvuvrvg	True	True	False		0
+multi-character-phrase	铅笔盒	qian bi he	qianbihe	qmbihe	True	True	False		0
+multi-character-phrase	四分音符	si fen yin fu	sifenyinfu	siffybfu	True	True	False		0
+multi-character-phrase	北京中医药大学	bei jing zhong yi yao da xue	beijingzhongyiyaodaxue	bwjkvsyiycdaxt	True	True	False		0
+multi-character-phrase	直愣愣	zhi leng leng	zhilengleng	vilglg	True	True	False		0
+multi-character-phrase	运动方程	yun dong fang cheng	yundongfangcheng	yydsfhig	True	True	False		0
+multi-character-phrase	广播剧	guang bo ju	guangboju	glboju	True	True	False		0
+multi-character-phrase	西弗吉尼亚	xi fu ji ni ya	xifujiniya	xifujiniya	True	True	False		0
+multi-character-phrase	二氯甲烷	er lv jia wan	erlvjiawan	erlvjxwj	True	True	False		0
+multi-character-phrase	一股脑	yi gu nao	yigunao	yigunc	True	True	False		0
+multi-character-phrase	洗衣机	xi yi ji	xiyiji	xiyiji	True	True	False		0
+multi-character-phrase	电饭锅	dian fan guo	dianfanguo	dmfjgo	True	True	False		0
+multi-character-phrase	头朝下	tou chao xia	touchaoxia	tzicxx	True	True	False		0
+multi-character-phrase	阴阳家	yin yang jia	yinyangjia	ybyhjx	True	True	False		0
+multi-character-phrase	苯甲醛	ben jia quan	benjiaquan	bfjxqr	True	True	False		0
+multi-character-phrase	菱花镜	ling hua jing	linghuajing	lkhxjk	True	True	False		0
+multi-character-phrase	葡糖胺	pu tang an	putangan	puthan	True	True	False		0
+multi-character-phrase	猪狗不如	zhu gou bu ru	zhugouburu	vugzburu	True	True	False		0
+multi-character-phrase	琉璃苣	liu li ju	liuliju	lqliju	True	True	False		0
+multi-character-phrase	细颗粒物	xi ke li wu	xikeliwu	xikeliwu	True	True	False		0
+multi-character-phrase	作业系统	zuo ye xi tong	zuoyexitong	zoyexits	True	True	False		0
+multi-character-phrase	联合声明	lian he sheng ming	lianheshengming	lmheugmk	True	True	False		0
+multi-character-phrase	图林根	tu lin gen	tulingen	tulbgf	True	True	False		0
+multi-character-phrase	无脊椎	wu ji zhui	wujizhui	wujivv	True	True	False		0
+multi-character-phrase	大学本科	da xue ben ke	daxuebenke	daxtbfke	True	True	False		0
+multi-character-phrase	珍珠奶茶	zhen zhu nai cha	zhenzhunaicha	vfvundia	True	True	False		0
+multi-character-phrase	相差不多	xiang cha bu duo	xiangchabuduo	xliabudo	True	True	False		0
+multi-character-phrase	方格纸	fang ge zhi	fanggezhi	fhgevi	True	True	False		0
+multi-character-phrase	文旅部	wen lv bu	wenlvbu	wflvbu	True	True	False		0
+multi-character-phrase	程控电话	cheng kong dian hua	chengkongdianhua	igksdmhx	True	True	False		0
+multi-character-phrase	泽西岛	ze xi dao	zexidao	zexidc	True	True	False		0
+multi-character-phrase	北京外国语大学	bei jing wai guo yu da xue	beijingwaiguoyudaxue	bwjkwdgoyudaxt	True	True	False		0
+multi-character-phrase	休斯敦	xiu si dun	xiusidun	xqsidy	True	True	False		0
+multi-character-phrase	日经指数	ri jing zhi shu	rijingzhishu	rijkviuu	True	True	False		0
+multi-character-phrase	鹿豹座	lu bao zuo	lubaozuo	lubczo	True	True	False		0
+multi-character-phrase	团结一心	tuan jie yi xin	tuanjieyixin	trjpyixb	True	True	False		0
+multi-character-phrase	等比数列	deng bi shu lie	dengbishulie	dgbiuulp	True	True	False		0
+multi-character-phrase	陈桥兵变	chen qiao bing bian	chenqiaobingbian	ifqnbkbm	True	True	False		0
+multi-character-phrase	史诗性	shi shi xing	shishixing	uiuixk	True	True	False		0
+multi-character-phrase	舒喘灵	shu chuan ling	shuchuanling	uuirlk	True	True	False		0
+multi-character-phrase	犯罪行为	fan zui xing wei	fanzuixingwei	fjzvxkww	True	True	False		0
+multi-character-phrase	马缨花	ma ying hua	mayinghua	maykhx	True	True	False		0
+multi-character-phrase	挥之不去	hui zhi bu qu	huizhibuqu	hvvibuqu	True	True	False		0
+multi-character-phrase	华纳兄弟	hua na xiong di	huanaxiongdi	hxnaxsdi	True	True	False		0
+multi-character-phrase	温尼伯	wen ni bo	wennibo	wfnibo	True	True	False		0
+multi-character-phrase	浇冷水	jiao leng shui	jiaolengshui	jnlguv	True	True	False		0
+multi-character-phrase	弦外之音	xian wai zhi yin	xianwaizhiyin	xmwdviyb	True	True	False		0
+multi-character-phrase	忙不迭	mang bu die	mangbudie	mhbudp	True	True	False		0
+multi-character-phrase	万福玛丽亚	wan fu ma li ya	wanfumaliya	wjfumaliya	True	True	False		0
+multi-character-phrase	陪葬品	pei zang pin	peizangpin	pwzhpb	True	True	False		0
+multi-character-phrase	健身室	jian shen shi	jianshenshi	jmufui	True	True	False		0
+multi-character-phrase	舍车保帅	she ju bao shuai	shejubaoshuai	uejubcuk	True	True	False		0
+multi-character-phrase	纤维肌痛	xian wei ji tong	xianweijitong	xmwwjits	True	True	False		0
+multi-character-phrase	国势日衰	guo shi ri shuai	guoshirishuai	gouiriuk	True	True	False		0
+multi-character-phrase	大容量	da rong liang	darongliang	darsll	True	True	False		0
+multi-character-phrase	纳什维尔	na shi wei er	nashiweier	nauiwwer	True	True	False		0
+multi-character-phrase	有期徒刑	you qi tu xing	youqituxing	yzqituxk	True	True	False		0
+multi-character-phrase	和平谈判	he ping tan pan	hepingtanpan	hepktjpj	True	True	False		0
+multi-character-phrase	胜利者	sheng li zhe	shenglizhe	uglive	True	True	False		0
+multi-character-phrase	妇女能顶半边天	fu nv neng ding ban bian tian	funvnengdingbanbiantian	funvngdkbjbmtm	True	True	False		0
+multi-character-phrase	绝命书	jue ming shu	juemingshu	jtmkuu	True	True	False		0
+multi-character-phrase	交响乐	jiao xiang yue	jiaoxiangyue	jnxlyt	True	True	False		0
+multi-character-phrase	责任制	ze ren zhi	zerenzhi	zerfvi	True	True	False		0
+multi-character-phrase	老太太	lao tai tai	laotaitai	lctdtd	True	True	False		0
+multi-character-phrase	专题地图	zhuan ti di tu	zhuantiditu	vrtiditu	True	True	False		0
+multi-character-phrase	花红柳绿	hua hong liu lv	huahongliulv	hxhslqlv	True	True	False		0
+multi-character-phrase	磁单极子	ci dan ji zi	cidanjizi	cidjjizi	True	True	False		0
+multi-character-phrase	金夏沙	jin xia sha	jinxiasha	jbxxua	True	True	False		0
+multi-character-phrase	广告商	guang gao shang	guanggaoshang	glgcuh	True	True	False		0
+multi-character-phrase	高尔夫	gao er fu	gaoerfu	gcerfu	True	True	False		0
+multi-character-phrase	专利局	zhuan li ju	zhuanliju	vrliju	True	True	False		0
+multi-character-phrase	玩具枪	wan ju qiang	wanjuqiang	wjjuql	True	True	False		0
+multi-character-phrase	喉擦音	hou ca yin	houcayin	hzcayb	True	True	False		0
+multi-character-phrase	阳光浴	yang guang yu	yangguangyu	yhglyu	True	True	False		0
+multi-character-phrase	一夫多妻	yi fu duo qi	yifuduoqi	yifudoqi	True	True	False		0
+multi-character-phrase	巴哈马	ba ha ma	bahama	bahama	True	True	False		0
+multi-character-phrase	冈仁波齐	gang ren bo qi	gangrenboqi	ghrfboqi	True	True	False		0
+multi-character-phrase	石鼓文	shi gu wen	shiguwen	uiguwf	True	True	False		0
+multi-character-phrase	包吃包住	bao chi bao zhu	baochibaozhu	bciibcvu	True	True	False		0
+multi-character-phrase	大不如前	da bu ru qian	daburuqian	daburuqm	True	True	False		0
+multi-character-phrase	投放市场	tou fang shi chang	toufangshichang	tzfhuiih	True	True	False		0
+multi-character-phrase	效果图	xiao guo tu	xiaoguotu	xngotu	True	True	False		0
+multi-character-phrase	呕吐物	ou tu wu	outuwu	outuwu	True	True	False		0
+multi-character-phrase	抗炎性	kang yan xing	kangyanxing	khyjxk	True	True	False		0
+multi-character-phrase	漫天飞舞	man tian fei wu	mantianfeiwu	mjtmfwwu	True	True	False		0
+multi-character-phrase	冷敷布	leng fu bu	lengfubu	lgfubu	True	True	False		0
+multi-character-phrase	劳动者	lao dong zhe	laodongzhe	lcdsve	True	True	False		0
+multi-character-phrase	有说有笑	you shuo you xiao	youshuoyouxiao	yzuoyzxn	True	True	False		0
+multi-character-phrase	麦田怪圈	mai tian guai quan	maitianguaiquan	mdtmgkqr	True	True	False		0
+multi-character-phrase	船帆座	chuan fan zuo	chuanfanzuo	irfjzo	True	True	False		0
+multi-character-phrase	打吊瓶	da diao ping	dadiaoping	dadnpk	True	True	False		0
+multi-character-phrase	甜高粱	tian gao liang	tiangaoliang	tmgcll	True	True	False		0
+multi-character-phrase	做生日	zuo sheng ri	zuoshengri	zougri	True	True	False		0
+multi-character-phrase	中立国	zhong li guo	zhongliguo	vsligo	True	True	False		0
+multi-character-phrase	泡蘑菇	pao mo gu	paomogu	pcmogu	True	True	False		0
+multi-character-phrase	居酒屋	ju jiu wu	jujiuwu	jujqwu	True	True	False		0
+multi-character-phrase	格洛斯特	ge luo si te	geluosite	gelosite	True	True	False		0
+multi-character-phrase	罗布林卡	luo bu lin ka	luobulinka	lobulbka	True	True	False		0
+multi-character-phrase	公民社会	gong min she hui	gongminshehui	gsmbuehv	True	True	False		0
+multi-character-phrase	小可爱	xiao ke ai	xiaokeai	xnkeai	True	True	False		0
+multi-character-phrase	玛仁糖	ma ren tang	marentang	marfth	True	True	False		0
+multi-character-phrase	青年团	qing nian tuan	qingniantuan	qknmtr	True	True	False		0
+multi-character-phrase	氢原子	qing yuan zi	qingyuanzi	qkyrzi	True	True	False		0
+multi-character-phrase	北柴胡	bei chai hu	beichaihu	bwidhu	True	True	False		0
+multi-character-phrase	口不择言	kou bu ze yan	koubuzeyan	kzbuzeyj	True	True	False		0
+multi-character-phrase	电风扇	dian feng shan	dianfengshan	dmfguj	True	True	False		0
+multi-character-phrase	空气动力	kong qi dong li	kongqidongli	ksqidsli	True	True	False		0
+multi-character-phrase	巴塞隆纳	ba sai long na	basailongna	basdlsna	True	True	False		0
+multi-character-phrase	寡头政治	gua tou zheng zhi	guatouzhengzhi	gxtzvgvi	True	True	False		0
+multi-character-phrase	核工业	he gong ye	hegongye	hegsye	True	True	False		0
+multi-character-phrase	控制权	kong zhi quan	kongzhiquan	ksviqr	True	True	False		0
+multi-character-phrase	量子纠缠	liang zi jiu chan	liangzijiuchan	llzijqij	True	True	False		0
+multi-character-phrase	科教片	ke jiao pian	kejiaopian	kejnpm	True	True	False		0
+multi-character-phrase	燃素说	ran su shuo	ransushuo	rjsuuo	True	True	False		0
+multi-character-phrase	人生赢家	ren sheng ying jia	renshengyingjia	rfugykjx	True	True	False		0
+multi-character-phrase	羊角面包	yang jiao mian bao	yangjiaomianbao	yhjnmmbc	True	True	False		0
+multi-character-phrase	分子量	fen zi liang	fenziliang	ffzill	True	True	False		0
+multi-character-phrase	牺牲打	xi sheng da	xishengda	xiugda	True	True	False		0
+multi-character-phrase	银白杨	yin bai yang	yinbaiyang	ybbdyh	True	True	False		0
+multi-character-phrase	生花妙笔	sheng hua miao bi	shenghuamiaobi	ughxmnbi	True	True	False		0
+multi-character-phrase	访惠聚	fang hui ju	fanghuiju	fhhvju	True	True	False		0
+multi-character-phrase	鉴赏家	jian shang jia	jianshangjia	jmuhjx	True	True	False		0
+multi-character-phrase	戊戌变法	wu xu bian fa	wuxubianfa	wuxubmfa	True	True	False		0
+multi-character-phrase	人民银行	ren min yin hang	renminyinhang	rfmbybhh	True	True	False		0
+multi-character-phrase	压电体	ya dian ti	yadianti	yadmti	True	True	False		0
+multi-character-phrase	夜幕低垂	ye mu di chui	yemudichui	yemudiiv	True	True	False		0
+multi-character-phrase	隐显目标	yin xian mu biao	yinxianmubiao	ybxmmubn	True	True	False		0
+multi-character-phrase	大模大样	da mu da yang	damudayang	damudayh	True	True	False		0
+multi-character-phrase	抓辫子	zhua bian zi	zhuabianzi	vxbmzi	True	True	False		0
+multi-character-phrase	固定资产	gu ding zi chan	gudingzichan	gudkziij	True	True	False		0
+multi-character-phrase	劳动营	lao dong ying	laodongying	lcdsyk	True	True	False		0
+multi-character-phrase	噶玛兰族	ga ma lan zu	gamalanzu	gamaljzu	True	True	False		0
+multi-character-phrase	电气工程	dian qi gong cheng	dianqigongcheng	dmqigsig	True	True	False		0
+multi-character-phrase	政治思想	zheng zhi si xiang	zhengzhisixiang	vgvisixl	True	True	False		0
+multi-character-phrase	热伤风	re shang feng	reshangfeng	reuhfg	True	True	False		0
+multi-character-phrase	外分泌腺	wai fen mi xian	waifenmixian	wdffmixm	True	True	False		0
+multi-character-phrase	始祖鸟	shi zu niao	shizuniao	uizunn	True	True	False		0
+multi-character-phrase	指示剂	zhi shi ji	zhishiji	viuiji	True	True	False		0
+multi-character-phrase	许可协议	xu ke xie yi	xukexieyi	xukexpyi	True	True	False		0
+multi-character-phrase	按键音	an jian yin	anjianyin	anjmyb	True	True	False		0
+multi-character-phrase	宿舍楼	su she lou	sushelou	suuelz	True	True	False		0
+multi-character-phrase	孙女婿	sun nv xu	sunnvxu	synvxu	True	True	False		0
+multi-character-phrase	短期融资	duan qi rong zi	duanqirongzi	drqirszi	True	True	False		0
+multi-character-phrase	注音法	zhu yin fa	zhuyinfa	vuybfa	True	True	False		0
+multi-character-phrase	神学院	shen xue yuan	shenxueyuan	ufxtyr	True	True	False		0
+multi-character-phrase	保护人	bao hu ren	baohuren	bchurf	True	True	False		0
+multi-character-phrase	袖珍音响	xiu zhen yin xiang	xiuzhenyinxiang	xqvfybxl	True	True	False		0
+multi-character-phrase	凡夫俗子	fan fu su zi	fanfusuzi	fjfusuzi	True	True	False		0
+multi-character-phrase	改革开放	gai ge kai fang	gaigekaifang	gdgekdfh	True	True	False		0
+multi-character-phrase	心灵鸡汤	xin ling ji tang	xinlingjitang	xblkjith	True	True	False		0
+multi-character-phrase	罗姆人	luo mu ren	luomuren	lomurf	True	True	False		0
+multi-character-phrase	四清运动	si qing yun dong	siqingyundong	siqkyyds	True	True	False		0
+multi-character-phrase	狗崽子	gou zai zi	gouzaizi	gzzdzi	True	True	False		0
+multi-character-phrase	大谈特谈	da tan te tan	datantetan	datjtetj	True	True	False		0
+multi-character-phrase	总体规划	zong ti gui hua	zongtiguihua	zstigvhx	True	True	False		0
+multi-character-phrase	五言绝句	wu yan jue ju	wuyanjueju	wuyjjtju	True	True	False		0
+multi-character-phrase	汗马功劳	han ma gong lao	hanmagonglao	hjmagslc	True	True	False		0
+multi-character-phrase	录像带	lu xiang dai	luxiangdai	luxldd	True	True	False		0
+multi-character-phrase	腺嘌呤	xian piao ling	xianpiaoling	xmpnlk	True	True	False		0
+multi-character-phrase	古典派	gu dian pai	gudianpai	gudmpd	True	True	False		0
+multi-character-phrase	代表人物	dai biao ren wu	daibiaorenwu	ddbnrfwu	True	True	False		0
+multi-character-phrase	司法机关	si fa ji guan	sifajiguan	sifajigr	True	True	False		0
+multi-character-phrase	手腕子	shou wan zi	shouwanzi	uzwjzi	True	True	False		0
+multi-character-phrase	六边形	liu bian xing	liubianxing	lqbmxk	True	True	False		0
+multi-character-phrase	低音喇叭	di yin la ba	diyinlaba	diyblaba	True	True	False		0
+multi-character-phrase	不堪忍受	bu kan ren shou	bukanrenshou	bukjrfuz	True	True	False		0
+multi-character-phrase	高压锅	gao ya guo	gaoyaguo	gcyago	True	True	False		0
+multi-character-phrase	造山运动	zao shan yun dong	zaoshanyundong	zcujyyds	True	True	False		0
+multi-character-phrase	宇航服	yu hang fu	yuhangfu	yuhhfu	True	True	False		0
+multi-character-phrase	重结晶	chong jie jing	chongjiejing	isjpjk	True	True	False		0
+multi-character-phrase	有阴影	you yin ying	youyinying	yzybyk	True	True	False		0
+multi-character-phrase	粤汉铁路	yue han tie lu	yuehantielu	ythjtplu	True	True	False		0
+multi-character-phrase	吃苦头	chi ku tou	chikutou	iikutz	True	True	False		0
+multi-character-phrase	罗汉肚	luo han du	luohandu	lohjdu	True	True	False		0
+multi-character-phrase	前大灯	qian da deng	qiandadeng	qmdadg	True	True	False		0
+multi-character-phrase	卢浮宫	lu fu gong	lufugong	lufugs	True	True	False		0
+multi-character-phrase	大丽花	da li hua	dalihua	dalihx	True	True	False		0
+multi-character-phrase	叙事诗	xu shi shi	xushishi	xuuiui	True	True	False		0
+multi-character-phrase	江南大学	jiang nan da xue	jiangnandaxue	jlnjdaxt	True	True	False		0
+multi-character-phrase	缔造者	di zao zhe	dizaozhe	dizcve	True	True	False		0
+multi-character-phrase	凤尾蕨	feng wei jue	fengweijue	fgwwjt	True	True	False		0
+multi-character-phrase	爱哭鬼	ai ku gui	aikugui	aikugv	True	True	False		0
+multi-character-phrase	牛魔王	niu mo wang	niumowang	nqmowh	True	True	False		0
+multi-character-phrase	新北界	xin bei jie	xinbeijie	xbbwjp	True	True	False		0
+multi-character-phrase	开门炮	kai men pao	kaimenpao	kdmfpc	True	True	False		0
+multi-character-phrase	生物质	sheng wu zhi	shengwuzhi	ugwuvi	True	True	False		0
+multi-character-phrase	女公爵	nv gong jue	nvgongjue	nvgsjt	True	True	False		0
+multi-character-phrase	惹麻烦	re ma fan	remafan	remafj	True	True	False		0
+multi-character-phrase	观测者	guan ce zhe	guancezhe	grceve	True	True	False		0
+multi-character-phrase	情非得已	qing fei de yi	qingfeideyi	qkfwdeyi	True	True	False		0
+multi-character-phrase	粥样硬化	zhou yang ying hua	zhouyangyinghua	vzyhykhx	True	True	False		0
+multi-character-phrase	元宇宙	yuan yu zhou	yuanyuzhou	yryuvz	True	True	False		0
+multi-character-phrase	有决心	you jue xin	youjuexin	yzjtxb	True	True	False		0
+multi-character-phrase	凸面镜	tu mian jing	tumianjing	tummjk	True	True	False		0
+multi-character-phrase	有两下子	you liang xia zi	youliangxiazi	yzllxxzi	True	True	False		0
+multi-character-phrase	高年级生	gao nian ji sheng	gaonianjisheng	gcnmjiug	True	True	False		0
+multi-character-phrase	保不住	bao bu zhu	baobuzhu	bcbuvu	True	True	False		0
+multi-character-phrase	耍无赖	shua wu lai	shuawulai	uxwuld	True	True	False		0
+multi-character-phrase	高视阔步	gao shi kuo bu	gaoshikuobu	gcuikobu	True	True	False		0
+multi-character-phrase	部落格	bu luo ge	buluoge	buloge	True	True	False		0
+multi-character-phrase	咸猪手	xian zhu shou	xianzhushou	xmvuuz	True	True	False		0
+multi-character-phrase	黏性力	nian xing li	nianxingli	nmxkli	True	True	False		0
+multi-character-phrase	毫不费力	hao bu fei li	haobufeili	hcbufwli	True	True	False		0
+multi-character-phrase	后视镜	hou shi jing	houshijing	hzuijk	True	True	False		0
+multi-character-phrase	古拉格	gu la ge	gulage	gulage	True	True	False		0
+multi-character-phrase	大礼帽	da li mao	dalimao	dalimc	True	True	False		0
+multi-character-phrase	史努比	shi nu bi	shinubi	uinubi	True	True	False		0
+multi-character-phrase	触发清单	chu fa qing dan	chufaqingdan	iufaqkdj	True	True	False		0
+multi-character-phrase	承运人	cheng yun ren	chengyunren	igyyrf	True	True	False		0
+multi-character-phrase	低筋面粉	di jin mian fen	dijinmianfen	dijbmmff	True	True	False		0
+multi-character-phrase	橘子水	ju zi shui	juzishui	juziuv	True	True	False		0
+multi-character-phrase	自驾车	zi jia che	zijiache	zijxie	True	True	False		0
+multi-character-phrase	跟不上	gen bu shang	genbushang	gfbuuh	True	True	False		0
+multi-character-phrase	万用表	wan yong biao	wanyongbiao	wjysbn	True	True	False		0
+multi-character-phrase	公使馆	gong shi guan	gongshiguan	gsuigr	True	True	False		0
+multi-character-phrase	冰晶石	bing jing shi	bingjingshi	bkjkui	True	True	False		0
+multi-character-phrase	擦肩而过	ca jian er guo	cajianerguo	cajmergo	True	True	False		0
+multi-character-phrase	饲养员	si yang yuan	siyangyuan	siyhyr	True	True	False		0
+multi-character-phrase	载重能力	zai zhong neng li	zaizhongnengli	zdvsngli	True	True	False		0
+multi-character-phrase	同盟军	tong meng jun	tongmengjun	tsmgjy	True	True	False		0
+multi-character-phrase	越帮越忙	yue bang yue mang	yuebangyuemang	ytbhytmh	True	True	False		0
+multi-character-phrase	宽广度	kuan guang du	kuanguangdu	krgldu	True	True	False		0
+multi-character-phrase	广泛影响	guang fan ying xiang	guangfanyingxiang	glfjykxl	True	True	False		0
+multi-character-phrase	胃下垂	wei xia chui	weixiachui	wwxxiv	True	True	False		0
+multi-character-phrase	靠得住	kao de zhu	kaodezhu	kcdevu	True	True	False		0
+multi-character-phrase	国宾馆	guo bin guan	guobinguan	gobbgr	True	True	False		0
+multi-character-phrase	协变量	xie bian liang	xiebianliang	xpbmll	True	True	False		0
+multi-character-phrase	荧光屏	ying guang ping	yingguangping	ykglpk	True	True	False		0
+multi-character-phrase	油罐车	you guan che	youguanche	yzgrie	True	True	False		0
+multi-character-phrase	植脂末	zhi zhi mo	zhizhimo	vivimo	True	True	False		0
+multi-character-phrase	周期数	zhou qi shu	zhouqishu	vzqiuu	True	True	False		0
+multi-character-phrase	赛马会	sai ma hui	saimahui	sdmahv	True	True	False		0
+multi-character-phrase	牛脊肉	niu ji rou	niujirou	nqjirz	True	True	False		0
+multi-character-phrase	亮黄灯	liang huang deng	lianghuangdeng	llhldg	True	True	False		0
+multi-character-phrase	晴时多云	qing shi duo yun	qingshiduoyun	qkuidoyy	True	True	False		0
+multi-character-phrase	保鲜纸	bao xian zhi	baoxianzhi	bcxmvi	True	True	False		0
+multi-character-phrase	性禁忌	xing jin ji	xingjinji	xkjbji	True	True	False		0
+multi-character-phrase	不列颠哥伦比亚	bu lie dian ge lun bi ya	buliediangelunbiya	bulpdmgelybiya	True	True	False		0
+multi-character-phrase	未经证实	wei jing zheng shi	weijingzhengshi	wwjkvgui	True	True	False		0
+multi-character-phrase	契约精神	qi yue jing shen	qiyuejingshen	qiytjkuf	True	True	False		0
+multi-character-phrase	防护眼镜	fang hu yan jing	fanghuyanjing	fhhuyjjk	True	True	False		0
+multi-character-phrase	语法糖	yu fa tang	yufatang	yufath	True	True	False		0
+multi-character-phrase	电子烟	dian zi yan	dianziyan	dmziyj	True	True	False		0
+multi-character-phrase	火成岩	huo cheng yan	huochengyan	hoigyj	True	True	False		0
+multi-character-phrase	美索不达米亚	mei suo bu da mi ya	meisuobudamiya	mwsobudamiya	True	True	False		0
+multi-character-phrase	尼日尔河	ni ri er he	nirierhe	nirierhe	True	True	False		0
+multi-character-phrase	真知灼见	zhen zhi zhuo jian	zhenzhizhuojian	vfvivojm	True	True	False		0
+multi-character-phrase	刑诉法	xing su fa	xingsufa	xksufa	True	True	False		0
+multi-character-phrase	中山装	zhong shan zhuang	zhongshanzhuang	vsujvl	True	True	False		0
+multi-character-phrase	排泄系统	pai xie xi tong	paixiexitong	pdxpxits	True	True	False		0
+multi-character-phrase	簧风琴	huang feng qin	huangfengqin	hlfgqb	True	True	False		0
+multi-character-phrase	哥伦比亚大学	ge lun bi ya da xue	gelunbiyadaxue	gelybiyadaxt	True	True	False		0
+multi-character-phrase	植根于	zhi gen yu	zhigenyu	vigfyu	True	True	False		0
+multi-character-phrase	伯劳鸟	bo lao niao	bolaoniao	bolcnn	True	True	False		0
+multi-character-phrase	老头子	lao tou zi	laotouzi	lctzzi	True	True	False		0
+multi-character-phrase	电贝斯	dian bei si	dianbeisi	dmbwsi	True	True	False		0
+multi-character-phrase	耐受力	nai shou li	naishouli	nduzli	True	True	False		0
+multi-character-phrase	密闭舱	mi bi cang	mibicang	mibich	True	True	False		0
+multi-character-phrase	不费事	bu fei shi	bufeishi	bufwui	True	True	False		0
+multi-character-phrase	杀菌剂	sha jun ji	shajunji	uajyji	True	True	False		0
+multi-character-phrase	掏腰包	tao yao bao	taoyaobao	tcycbc	True	True	False		0
+multi-character-phrase	有机化学	you ji hua xue	youjihuaxue	yzjihxxt	True	True	False		0
+multi-character-phrase	利维坦	li wei tan	liweitan	liwwtj	True	True	False		0
+multi-character-phrase	爱德华王子岛	ai de hua wang zi dao	aidehuawangzidao	aidehxwhzidc	True	True	False		0
+multi-character-phrase	筋膜炎	jin mo yan	jinmoyan	jbmoyj	True	True	False		0
+multi-character-phrase	千瓦时	qian wa shi	qianwashi	qmwaui	True	True	False		0
+multi-character-phrase	罗纹鸭	luo wen ya	luowenya	lowfya	True	True	False		0
+multi-character-phrase	戳脊梁骨	chuo ji liang gu	chuojilianggu	iojillgu	True	True	False		0
+multi-character-phrase	沙拉酱	sha la jiang	shalajiang	ualajl	True	True	False		0
+multi-character-phrase	小熊座	xiao xiong zuo	xiaoxiongzuo	xnxszo	True	True	False		0
+multi-character-phrase	燃灯佛	ran deng fo	randengfo	rjdgfo	True	True	False		0
+multi-character-phrase	应用科学	ying yong ke xue	yingyongkexue	ykyskext	True	True	False		0
+multi-character-phrase	气候变化	qi hou bian hua	qihoubianhua	qihzbmhx	True	True	False		0
+multi-character-phrase	国安局	guo an ju	guoanju	goanju	True	True	False		0
+multi-character-phrase	排湾族	pai wan zu	paiwanzu	pdwjzu	True	True	False		0
+multi-character-phrase	支气管炎	zhi qi guan yan	zhiqiguanyan	viqigryj	True	True	False		0
+multi-character-phrase	普遍性	pu bian xing	pubianxing	pubmxk	True	True	False		0
+multi-character-phrase	哆啰美远	duo luo mei yuan	duoluomeiyuan	dolomwyr	True	True	False		0
+multi-character-phrase	毕业典礼	bi ye dian li	biyedianli	biyedmli	True	True	False		0
+multi-character-phrase	内联网	nei lian wang	neilianwang	nwlmwh	True	True	False		0
+multi-character-phrase	地心纬度	di xin wei du	dixinweidu	dixbwwdu	True	True	False		0
+multi-character-phrase	传染病学	chuan ran bing xue	chuanranbingxue	irrjbkxt	True	True	False		0
+multi-character-phrase	工商业	gong shang ye	gongshangye	gsuhye	True	True	False		0
+multi-character-phrase	谋杀罪	mou sha zui	moushazui	mzuazv	True	True	False		0
+multi-character-phrase	肯定句	ken ding ju	kendingju	kfdkju	True	True	False		0
+multi-character-phrase	骄奢淫逸	jiao she yin yi	jiaosheyinyi	jnueybyi	True	True	False		0
+multi-character-phrase	李四光	li si guang	lisiguang	lisigl	True	True	False		0
+multi-character-phrase	番茄汁	fan qie zhi	fanqiezhi	fjqpvi	True	True	False		0
+multi-character-phrase	快步流星	kuai bu liu xing	kuaibuliuxing	kkbulqxk	True	True	False		0
+multi-character-phrase	额菲尔士	e fei er shi	efeiershi	eefwerui	True	True	False		0
+multi-character-phrase	锡嘴雀	xi zui que	xizuique	xizvqt	True	True	False		0
+multi-character-phrase	虚文浮礼	xu wen fu li	xuwenfuli	xuwffuli	True	True	False		0
+multi-character-phrase	国际联盟	guo ji lian meng	guojilianmeng	gojilmmg	True	True	False		0
+multi-character-phrase	水瓶座	shui ping zuo	shuipingzuo	uvpkzo	True	True	False		0
+multi-character-phrase	烂橘子	lan ju zi	lanjuzi	ljjuzi	True	True	False		0
+multi-character-phrase	稀有气体	xi you qi ti	xiyouqiti	xiyzqiti	True	True	False		0
+multi-character-phrase	威逼利诱	wei bi li you	weibiliyou	wwbiliyz	True	True	False		0
+multi-character-phrase	流动率	liu dong lv	liudonglv	lqdslv	True	True	False		0
+multi-character-phrase	手榴弹	shou liu dan	shouliudan	uzlqdj	True	True	False		0
+multi-character-phrase	上级领导	shang ji ling dao	shangjilingdao	uhjilkdc	True	True	False		0
+multi-character-phrase	失语症	shi yu zheng	shiyuzheng	uiyuvg	True	True	False		0
+multi-character-phrase	总主教	zong zhu jiao	zongzhujiao	zsvujn	True	True	False		0
+multi-character-phrase	伪纪录片	wei ji lu pian	weijilupian	wwjilupm	True	True	False		0
+multi-character-phrase	大头照	da tou zhao	datouzhao	datzvc	True	True	False		0
+multi-character-phrase	教育部长	jiao yu bu zhang	jiaoyubuzhang	jnyubuvh	True	True	False		0
+multi-character-phrase	不白之冤	bu bai zhi yuan	bubaizhiyuan	bubdviyr	True	True	False		0
+multi-character-phrase	多彩多姿	duo cai duo zi	duocaiduozi	docddozi	True	True	False		0
+multi-character-phrase	塞内加尔	sai nei jia er	saineijiaer	sdnwjxer	True	True	False		0
+multi-character-phrase	淫羊藿	yin yang huo	yinyanghuo	ybyhho	True	True	False		0
+multi-character-phrase	失明症	shi ming zheng	shimingzheng	uimkvg	True	True	False		0
+multi-character-phrase	翘尾巴	qiao wei ba	qiaoweiba	qnwwba	True	True	False		0
+multi-character-phrase	滑雪索道	hua xue suo dao	huaxuesuodao	hxxtsodc	True	True	False		0
+multi-character-phrase	翼子板	yi zi ban	yiziban	yizibj	True	True	False		0
+multi-character-phrase	井字棋	jing zi qi	jingziqi	jkziqi	True	True	False		0
+multi-character-phrase	不用说	bu yong shuo	buyongshuo	buysuo	True	True	False		0
+multi-character-phrase	庸庸碌碌	yong yong lu lu	yongyonglulu	ysyslulu	True	True	False		0
+multi-character-phrase	透析机	tou xi ji	touxiji	tzxiji	True	True	False		0
+multi-character-phrase	自由素食主义	zi you su shi zhu yi	ziyousushizhuyi	ziyzsuuivuyi	True	True	False		0
+multi-character-phrase	双唇音	shuang chun yin	shuangchunyin	uliyyb	True	True	False		0
+multi-character-phrase	统一发票	tong yi fa piao	tongyifapiao	tsyifapn	True	True	False		0
+multi-character-phrase	平均差	ping jun cha	pingjuncha	pkjyia	True	True	False		0
+multi-character-phrase	引火线	yin huo xian	yinhuoxian	ybhoxm	True	True	False		0
+multi-character-phrase	投影图	tou ying tu	touyingtu	tzyktu	True	True	False		0
+multi-character-phrase	指示器	zhi shi qi	zhishiqi	viuiqi	True	True	False		0
+multi-character-phrase	深孚众望	shen fu zhong wang	shenfuzhongwang	uffuvswh	True	True	False		0
+multi-character-phrase	苦哈哈	ku ha ha	kuhaha	kuhaha	True	True	False		0
+multi-character-phrase	太极拳	tai ji quan	taijiquan	tdjiqr	True	True	False		0
+multi-character-phrase	早上好	zao shang hao	zaoshanghao	zcuhhc	True	True	False		0
+multi-character-phrase	有权势者	you quan shi zhe	youquanshizhe	yzqruive	True	True	False		0
+multi-character-phrase	附加费	fu jia fei	fujiafei	fujxfw	True	True	False		0
+multi-character-phrase	拉普兰	la pu lan	lapulan	lapulj	True	True	False		0
+multi-character-phrase	候机厅	hou ji ting	houjiting	hzjitk	True	True	False		0
+multi-character-phrase	什么事	shen me shi	shenmeshi	ufmeui	True	True	False		0
+multi-character-phrase	犬瘟热	quan wen re	quanwenre	qrwfre	True	True	False		0
+multi-character-phrase	脉络膜	mai luo mo	mailuomo	mdlomo	True	True	False		0
+multi-character-phrase	接班人	jie ban ren	jiebanren	jpbjrf	True	True	False		0
+multi-character-phrase	看在眼里	kan zai yan li	kanzaiyanli	kjzdyjli	True	True	False		0
+multi-character-phrase	空荡荡	kong dang dang	kongdangdang	ksdhdh	True	True	False		0
+multi-character-phrase	圣何塞	sheng he sai	shenghesai	ughesd	True	True	False		0
+multi-character-phrase	纪念碑	ji nian bei	jinianbei	jinmbw	True	True	False		0
+multi-character-phrase	技战术	ji zhan shu	jizhanshu	jivjuu	True	True	False		0
+multi-character-phrase	理货员	li huo yuan	lihuoyuan	lihoyr	True	True	False		0
+multi-character-phrase	摩尼教	mo ni jiao	monijiao	monijn	True	True	False		0
+multi-character-phrase	佩鲁贾	pei lu jia	peilujia	pwlujx	True	True	False		0
+multi-character-phrase	黑不溜秋	hei bu liu qiu	heibuliuqiu	hwbulqqq	True	True	False		0
+multi-character-phrase	招揽生意	zhao lan sheng yi	zhaolanshengyi	vcljugyi	True	True	False		0
+multi-character-phrase	游戏手柄	you xi shou bing	youxishoubing	yzxiuzbk	True	True	False		0
+multi-character-phrase	高卢语	gao lu yu	gaoluyu	gcluyu	True	True	False		0
+multi-character-phrase	脂粉气	zhi fen qi	zhifenqi	viffqi	True	True	False		0
+multi-character-phrase	蓬头垢面	peng tou gou mian	pengtougoumian	pgtzgzmm	True	True	False		0
+multi-character-phrase	热干面	re gan mian	reganmian	regjmm	True	True	False		0
+multi-character-phrase	天刚亮	tian gang liang	tiangangliang	tmghll	True	True	False		0
+multi-character-phrase	低音炮	di yin pao	diyinpao	diybpc	True	True	False		0
+multi-character-phrase	客家语	ke jia yu	kejiayu	kejxyu	True	True	False		0
+multi-character-phrase	不中意	bu zhong yi	buzhongyi	buvsyi	True	True	False		0
+multi-character-phrase	饥馑荐臻	ji jin jian zhen	jijinjianzhen	jijbjmvf	True	True	False		0
+multi-character-phrase	工作面	gong zuo mian	gongzuomian	gszomm	True	True	False		0
+multi-character-phrase	姑姥姥	gu lao lao	gulaolao	gulclc	True	True	False		0
