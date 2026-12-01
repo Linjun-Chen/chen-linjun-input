@@ -1,0 +1,170 @@
+{
+  "baseline_sha256": "76f7eb9827a91fbd8795590a132b17dedbf847c79366c45b5847298c67f923ce",
+  "cases_sha256": "5135bf203a7034bd55bb2f88cca6f73b0d2e7ad2c6c56c75007b6117d806e13d",
+  "groups": {
+    "corrected": [
+      {
+        "id": "b63-reading-1-full",
+        "scheme": "full",
+        "keys": "shitingmufu",
+        "target": "室町幕府",
+        "family": "corrected"
+      },
+      {
+        "id": "b63-reading-1-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uitkmufu",
+        "target": "室町幕府",
+        "family": "corrected"
+      },
+      {
+        "id": "b63-reading-2-full",
+        "scheme": "full",
+        "keys": "eqisuohao",
+        "target": "阿其所好",
+        "family": "corrected"
+      },
+      {
+        "id": "b63-reading-2-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "eeqisohc",
+        "target": "阿其所好",
+        "family": "corrected"
+      }
+    ],
+    "alternate": [
+      {
+        "id": "b63-reading-3-full",
+        "scheme": "full",
+        "keys": "shidingmufu",
+        "target": "室町幕府",
+        "family": "alternate"
+      },
+      {
+        "id": "b63-reading-3-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uidkmufu",
+        "target": "室町幕府",
+        "family": "alternate"
+      }
+    ],
+    "obsolete": [
+      {
+        "id": "b63-reading-4-full",
+        "scheme": "full",
+        "keys": "aqisuohao",
+        "target": "阿其所好",
+        "family": "obsolete"
+      },
+      {
+        "id": "b63-reading-4-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "aaqisohc",
+        "target": "阿其所好",
+        "family": "obsolete"
+      }
+    ],
+    "rare": [
+      {
+        "id": "b63-reading-5-full",
+        "scheme": "full",
+        "keys": "jiaozi",
+        "target": "角子",
+        "family": "rare"
+      },
+      {
+        "id": "b63-reading-6-full",
+        "scheme": "full",
+        "keys": "lizhi",
+        "target": "李贽",
+        "family": "rare"
+      }
+    ],
+    "common": [
+      {
+        "id": "b63-reading-7-full",
+        "scheme": "full",
+        "keys": "jiaozi",
+        "target": "饺子",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-7-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jnzi",
+        "target": "饺子",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-8-full",
+        "scheme": "full",
+        "keys": "lizhi",
+        "target": "理智",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-8-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "livi",
+        "target": "理智",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-9-full",
+        "scheme": "full",
+        "keys": "lizhi",
+        "target": "离职",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-9-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "livi",
+        "target": "离职",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-10-full",
+        "scheme": "full",
+        "keys": "jiaozhi",
+        "target": "脚趾",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-10-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "jnvi",
+        "target": "脚趾",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-11-full",
+        "scheme": "full",
+        "keys": "lizi",
+        "target": "例子",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-11-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lizi",
+        "target": "例子",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-12-full",
+        "scheme": "full",
+        "keys": "yishizhongdi",
+        "target": "一矢中的",
+        "family": "common"
+      },
+      {
+        "id": "b63-reading-12-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiuivsdi",
+        "target": "一矢中的",
+        "family": "common"
+      }
+    ]
+  }
+}

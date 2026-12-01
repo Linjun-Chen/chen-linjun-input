@@ -1,0 +1,27 @@
+id	language	kind	spoken	expected
+math-01	zh	formula	x 的平方	x²
+math-02	zh	formula	y 的立方	y³
+math-03	zh	formula	二的平方加三的立方	2²+3³
+math-04	zh	formula	x 的平方加 y 的平方等于 z 的平方	x²+y²=z²
+math-05	zh	formula	根号二	√2
+math-06	zh	formula	二乘以六等于十二	2×6=12
+math-07	zh	formula	十二除以三等于四	12÷3=4
+math-08	zh	formula	三点五加一点五等于五	3.5+1.5=5
+math-09	zh	formula	a 的五次方	a⁵
+math-10	zh	formula	x 不小于二	x≥2
+math-11	zh	formula	三减负二等于五	3−(−2)=5
+math-12	zh	formula	算式是圆周率乘以二	算式是 π×2
+math-13	zh	guard	面积是三点五平方公里。	SAME_AS_BASELINE
+math-14	zh	guard	请把 x 的平方发给老师。	SAME_AS_BASELINE
+math-15	zh	guard	负二的平方还需要加括号。	SAME_AS_BASELINE
+math-16	zh	guard	团队下午三点半开会。	SAME_AS_BASELINE
+math-17	en	formula	x squared	x²
+math-18	en	formula	y cubed	y³
+math-19	en	formula	x squared plus three equals seven	x²+3=7
+math-20	en	formula	square root of two	√2
+math-21	en	formula	two to the power of five	2⁵
+math-22	en	formula	four times three	4×3
+math-23	en	formula	ten divided by two equals five	10÷2=5
+math-24	en	formula	negative two plus four equals two	−2+4=2
+math-25	en	guard	The area is two square meters.	SAME_AS_BASELINE
+math-26	en	guard	One plus two examples went into the note.	SAME_AS_BASELINE

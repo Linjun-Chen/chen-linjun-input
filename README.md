@@ -4,9 +4,9 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.62 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.62/suishen-input-test-beta62-arm64.apk)** · [安装和自测](unified/BETA-62.md)
+**[下载 beta.63 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.63/suishen-input-test-beta63-arm64.apk)** · [安装和自测](unified/BETA-63.md)
 
-beta.62 增加平方、立方、根号和常用运算符。试打「的平方」可选 `²`，也可以打开「123」直接点选。 [数学输入和新增词库](unified/BETA-62.md) · [Windows 离线口述验证](desktop/DICTATION.md)
+试打「的平方」可选 `²`，也可以打开「123」直接点选。beta.63 支持说完「x 的平方」后点「整理」，得到 `x²`。 [数学输入和新增词库](unified/BETA-63.md) · [Windows 离线口述验证](desktop/DICTATION.md)
 
 [beta.27 普通版](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
@@ -24,7 +24,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 
 ## 两步开始打字
 
-1. 用手机文件管理打开 `suishen-input-test-beta62-arm64.apk`，按系统提示安装。
+1. 用手机文件管理打开 `suishen-input-test-beta63-arm64.apk`，按系统提示安装。
 2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
 
 ## 按需下载增强包
@@ -45,7 +45,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 - **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。点「中/英」切换直输，或从键盘的「工具 → 输入模式」开启英文联想。
 - **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
 - **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
-- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta62-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta62-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta62-arm64.apk`。 [beta.62 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.62/SHA256SUMS.txt) · [增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta63-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta63-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta63-arm64.apk`。 [beta.63 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.63/SHA256SUMS.txt) · [增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **和电脑同步学习词频**　Windows 可通过 USB 自动交换。其他桌面平台可用 Rime 快照手动交换。 [Windows 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/desktop/WINDOWS.md) · [手动交换与 Drive 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md#用-usb-和电脑交换词频)
 
 [完整使用说明](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md) · [源码构建](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [组件与许可](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)

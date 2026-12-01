@@ -4,9 +4,14 @@
 
 import argparse
 from array import array
+import json
+from locale import getencoding
 from pathlib import Path
 import re
+from shutil import which
+from subprocess import CalledProcessError, TimeoutExpired, run
 import sys
+from tempfile import TemporaryDirectory
 import wave
 
 
@@ -64,17 +69,50 @@ def recording(path):
     return pcm
 
 
+def format_transcript(text):
+    java, javac = which("java"), which("javac")
+    if not java or not javac:
+        raise FileNotFoundError("Install JDK 21 and add java and javac to PATH to use --format")
+    desktop = Path(__file__).resolve().parent
+    root = desktop.parent
+    editor = root / "unified/src/unified"
+    with TemporaryDirectory(prefix="suishen-dictation-") as folder:
+        classes = Path(folder)
+        hints = classes / "VoicePhraseHints.java"
+        source = (root / "voice" / hints.name).read_text(encoding="utf-8")
+        hints.write_text(source.replace("package local.rime.voice;", "package com.osfans.trime.unified;"),
+                         encoding="utf-8")
+        sources = (hints, editor / "DictationEditor.java", editor / "SpokenFormula.java",
+                   desktop / "DictationPreview.java")
+        run([javac, "-encoding", "UTF-8", "-d", classes, *sources], check=True, capture_output=True, timeout=30)
+        result = run(
+            [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview"],
+            input=text.encode("utf-8"), check=True, capture_output=True, timeout=10,
+        )
+    return result.stdout.decode("utf-8")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("wav", type=Path)
     parser.add_argument("--model-dir", type=Path, required=True, help="Directory holding the extracted Android model files")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto", help="SenseVoice language")
+    parser.add_argument("--format", action="store_true", help="Preview the original and formatted transcript with JDK 21")
     args = parser.parse_args()
     try:
         pcm = recording(args.wav)
         engine = recognizer(args.model_dir, args.model, args.language)
-        print(decode(engine, pcm))
+        raw = decode(engine, pcm)
+        if args.format:
+            print(json.dumps({"raw": raw, "formatted": format_transcript(raw)}, ensure_ascii=False))
+        else:
+            print(raw)
+    except CalledProcessError as error:
+        detail = error.stderr.decode(getencoding(), errors="replace").strip()
+        parser.exit(1, f"Could not preview the transcript. {detail}\n")
+    except TimeoutExpired:
+        parser.exit(1, "The local formatter did not respond in time.\n")
     except (ImportError, OSError, ValueError, wave.Error) as error:
         parser.exit(1, f"{error}\n")
 
