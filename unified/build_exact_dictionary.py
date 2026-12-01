@@ -6,7 +6,7 @@ from argparse import ArgumentParser
 from collections import Counter, defaultdict
 from csv import DictReader
 from hashlib import sha256
-from io import TextIOWrapper
+from io import StringIO, TextIOWrapper
 from itertools import zip_longest
 import json
 from pathlib import Path
@@ -15,7 +15,9 @@ from zipfile import ZipFile
 
 from build_dictionary import WANXIANG, WANXIANG_TABLES, dictionary_rows, reading_validator, wanxiang_rows
 from expand_dictionary import word_key, xiaohe_algebra
-from prepare import digest, exact_prefix_completions, save, verify
+from prepare import (
+    ICE_EXT, ICE_READING_CORRECTIONS, digest, exact_prefix_completions, remove_incorrect_ice_readings, save, verify,
+)
 
 
 BASE_REVISION = "92b32292f36285a8ddf98efcfb8b371fddc0b225"
@@ -277,10 +279,18 @@ BETA61_TOPICS = {
     ),
 }
 
+BETA62_TOPICS = {
+    "huaxue": (
+        "analytical_and_materials_terms", 260,
+        ("溶液", "高分子", "胶体", "颗粒", "薄膜", "试纸", "钝化剂", "稳定剂", "电解质", "吸附剂",
+         "干燥剂", "复合物", "络合物", "树脂", "聚合物", "酐", "酸盐", "磺酸", "氧化物", "硅酸盐"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
     "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS, "beta54": BETA54_TOPICS,
-    "beta59": BETA59_TOPICS, "beta60": BETA60_TOPICS, "beta61": BETA61_TOPICS,
+    "beta59": BETA59_TOPICS, "beta60": BETA60_TOPICS, "beta61": BETA61_TOPICS, "beta62": BETA62_TOPICS,
 }
 TOWNSHIP_SOURCE = {
     "source": (
@@ -296,14 +306,17 @@ TOWNSHIP_NAME = re.compile(r"[\u4e00-\u9fff]{2,6}(?:街道|镇|乡)")
 BATCH_PRIORITY = {"beta47": {"钟山公园"}}
 
 
-def stock_dictionary(archive):
+def stock_dictionary(archive, *, correct_ice=False):
     stock = set()
     readings = defaultdict(set)
     for name in archive.namelist():
         if not name.startswith(RIME) or not name.endswith(".dict.yaml"):
             continue
         with TextIOWrapper(archive.open(name), encoding="utf-8-sig") as stream:
-            for row in dictionary_rows(stream):
+            lines = stream
+            if correct_ice and name == RIME + ICE_EXT:
+                lines = StringIO(remove_incorrect_ice_readings(stream.read()))
+            for row in dictionary_rows(lines):
                 stock.add(word_key(row[0]))
                 if name == RIME + "cn_dicts/8105.dict.yaml" and len(row) > 1:
                     text, code = row[:2]
@@ -417,11 +430,12 @@ def generate(args):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
-    topic_only_batches = ("beta52", "beta53", "beta54", "beta59", "beta60", "beta61")
+    topic_only_batches = ("beta52", "beta53", "beta54", "beta59", "beta60", "beta61", "beta62")
     if not editorial_only and args.batch not in topic_only_batches and not args.reviewed:
         raise ValueError("--reviewed and --wanxiang-base are required for this batch")
+    correct_ice = args.batch == "beta62"
     with ZipFile(args.prior_apk) as archive:
-        stock, readings = stock_dictionary(archive)
+        stock, readings = stock_dictionary(archive, correct_ice=correct_ice)
         double = xiaohe_algebra(archive.read(RIME + "double_pinyin_flypy.schema.yaml").decode("utf-8"))
         if args.extend_existing:
             initial, prior_manifest, prior_manifest_sha256 = existing_catalog(archive)
@@ -460,7 +474,9 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        three_character_batches = ("beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59", "beta60", "beta61")
+        three_character_batches = (
+            "beta48", "beta49", "beta50", "beta51", "beta53", "beta54", "beta59", "beta60", "beta61", "beta62",
+        )
         minimum = 3 if args.batch in three_character_batches else 4
         rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)
     for label, path in paths.items():
@@ -506,6 +522,13 @@ def generate(args):
     for word in exclusions:
         _, _, category, _ = picked.pop(word_key(word))
         counts[category] -= 1
+    corrections = {}
+    if correct_ice:
+        for (word, obsolete, _), reading in ICE_READING_CORRECTIONS.items():
+            entry = picked.get(word_key(word))
+            if entry is None or (word, reading) != entry[:2]:
+                raise ValueError(f"Corrected reading has no exact lookup entry: {word} {reading}")
+            corrections[word] = {"removed": obsolete, "added": reading}
     if not picked:
         raise ValueError("Exact lookup table is empty")
 
@@ -565,6 +588,9 @@ def generate(args):
         }
         if args.batch:
             manifest["extension"]["batch"] = args.batch
+        if corrections:
+            manifest["extension"]["corrected_stock_forms"] = corrections
+            manifest["extension"]["added_word_forms"] = len(picked) - len(corrections)
     save(args.output / "exact-words.json", json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     return inventory
 

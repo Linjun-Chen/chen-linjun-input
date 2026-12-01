@@ -37,7 +37,7 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "80245ae4861a9149ec77b9b2e78c1b8f28c428a732402746f85ff667d9acf3a4",
+  "baseline_apk_sha256": "0802284998b6a4e5c160f455bb9ab380cd514464d56512e9365bd15aec0f7203",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -59,7 +59,7 @@
     "clinical_and_lab_terms": 18,
     "laboratory_materials": 136,
     "additional_birds_and_plants": 460,
-    "editorial_phrases": 580,
+    "editorial_phrases": 674,
     "transport_and_local_landmarks": 53,
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
@@ -77,21 +77,22 @@
     "materials_and_analytical_chemistry": 61,
     "additional_trees_insects_and_fish": 210,
     "city_services_and_neighborhoods": 45,
-    "clinical_tests_and_rehabilitation": 5
+    "clinical_tests_and_rehabilitation": 5,
+    "analytical_and_materials_terms": 146
   },
-  "net_new_forms": 13596,
+  "net_new_forms": 13836,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "98819400706d4591f8ae46129e5b6e0a000350579c6da9401677d10749c0af11"
+      "sha256": "8ede9bc2b5bfb72376777057d97601e6a4e5650fccec98dd6389711ef35f386d"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "a3cbba08f0e38d0b1c91b2cae9e38c687466e397a2870052a49128ba7cddb590"
+      "sha256": "371654a942b3af04781ab800a4a0c3a30fd536bf9c5aafcc5a86cdda9c2fe628"
     }
   },
   "exclusions": {},
-  "editorial_words_sha256": "f370a7f8e3a22508e947f8703868d07ab123b59107129dfeefc5518b1fdebbaf",
+  "editorial_words_sha256": "cc09c88e3c6107e198190cac86ebb0a0a2b0695da228cb680419d8a95d821af4",
   "preserved_prefixes": {
     "full": {
       "baoliu": "豹瘤蛾",
@@ -113,13 +114,19 @@
     }
   },
   "extension": {
-    "prior_manifest_sha256": "1e136899a7eb25f302a64e1ece9c37d7028143590c4f8033ab5e40df5a21972a",
+    "prior_manifest_sha256": "19f088c06a5d9cf57ae0c084d2a93457cc520f1971f6bcef3f7b64ef935c908a",
     "counts": {
-      "editorial_phrases": 270,
-      "city_services_and_neighborhoods": 45,
-      "clinical_tests_and_rehabilitation": 5
+      "editorial_phrases": 94,
+      "analytical_and_materials_terms": 146
     },
-    "net_new_forms": 320,
-    "batch": "beta61"
+    "net_new_forms": 240,
+    "batch": "beta62",
+    "corrected_stock_forms": {
+      "一矢中的": {
+        "removed": "yi shi zhong de",
+        "added": "yi shi zhong di"
+      }
+    },
+    "added_word_forms": 239
   }
 }

@@ -18,6 +18,8 @@ BRIDGE = HERE.parent
 TRIME_ROOT = "trime-3.3.13/"
 ICE_REVISION = "927e1cf1d3eeb9bf4be85e3f684dba4dd485b6f6"
 ICE_ROOT = "iDvel-rime-ice-927e1cf/"
+ICE_EXT = "cn_dicts/ext.dict.yaml"
+ICE_READING_CORRECTIONS = {("一矢中的", "yi shi zhong de", "100"): "yi shi zhong di"}
 UPSTREAM = {
     "source": "607e1096225afc2c6b0bc1a8850956428a6cf0a3b4880ddda6a96553abfabd3a",
     "apk": "e7535ea421a25962eb2ea37c46ff867838e69d33ba6d935876ab84d108de5020",
@@ -101,6 +103,12 @@ def replace_pinned(content, relative, replacements):
     return content
 
 
+def remove_incorrect_ice_readings(content):
+    return replace_pinned(content, ICE_EXT, [
+        ("\n" + "\t".join(row) + "\n", "\n") for row in ICE_READING_CORRECTIONS
+    ])
+
+
 def patch(source, output, relative, replacements):
     content = source.read(TRIME_ROOT + relative).decode("utf-8").replace("\r\n", "\n")
     save(output / relative, replace_pinned(content, relative, replacements))
@@ -123,8 +131,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10061"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.61"'),
+        ("versionCode = 20261101", "versionCode = 10062"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.62"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1761,6 +1769,8 @@ def install_upstream_ice(path, assets):
             ):
                 extract(archive, name, profile / relative)
         extract(archive, ICE_ROOT + "LICENSE", license_dir / "LICENSE")
+    extension = profile / ICE_EXT
+    save(extension, remove_incorrect_ice_readings(extension.read_text(encoding="utf-8")))
     save(license_dir / "SOURCE.txt",
          f"Rime Ice, revision {ICE_REVISION}\nhttps://github.com/iDvel/rime-ice/tree/{ICE_REVISION}\n"
          "随身输入 selects the two default schemas and configures the English learning database.\n")
@@ -1952,6 +1962,7 @@ def install_flypy(ice, profile):
   "engine/filters/+":
     - lua_filter@*suishen_sentence_alternatives
     - lua_filter@*suishen_candidate_origin
+    - lua_filter@*suishen_math_symbols
     - lua_filter@*suishen_privacy
     - uniquifier
   grammar:
@@ -2102,7 +2113,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     install_reviewed_initials(keyboard / "suishen_reviewed_initials.tsv", profile)
-    for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua",
+    for filename in ("suishen_privacy.lua", "suishen_candidate_origin.lua", "suishen_math_symbols.lua",
                      "suishen_inline_mixed.lua", "suishen_numeric_mixed.lua",
                      "suishen_sentence_alternatives.lua", "suishen_exact_pinyin_sentence.lua",
                      "suishen_complete_sentence_alternatives.lua", "suishen_complete_pinyin_words.lua",
@@ -2140,6 +2151,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     - lua_filter@*suishen_sentence_alternatives
     - lua_filter@*suishen_initials_sentences
     - lua_filter@*suishen_candidate_origin
+    - lua_filter@*suishen_math_symbols
     - lua_filter@*suishen_privacy
     - uniquifier
     - lua_filter@*suishen_exact_pinyin_sentence

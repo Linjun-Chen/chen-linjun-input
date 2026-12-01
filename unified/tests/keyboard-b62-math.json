@@ -1,0 +1,192 @@
+{
+  "baseline_sha256": "0802284998b6a4e5c160f455bb9ab380cd514464d56512e9365bd15aec0f7203",
+  "cases_sha256": "82ce56b33721be2d828d3333dc2a77717c39ff40f04ae7a5d1b3e30486a45a67",
+  "groups": {
+    "explicit_math": [
+      {
+        "id": "b62-math-square-full",
+        "scheme": "full",
+        "keys": "pingfang",
+        "target": "²",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-square-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "pkfh",
+        "target": "²",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-of-square-full",
+        "scheme": "full",
+        "keys": "depingfang",
+        "target": "²",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-of-square-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "depkfh",
+        "target": "²",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-cube-full",
+        "scheme": "full",
+        "keys": "lifang",
+        "target": "³",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-cube-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "lifh",
+        "target": "³",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-of-cube-full",
+        "scheme": "full",
+        "keys": "delifang",
+        "target": "³",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-of-cube-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "delifh",
+        "target": "³",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-square-root-full",
+        "scheme": "full",
+        "keys": "genhao",
+        "target": "√",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-square-root-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "gfhc",
+        "target": "√",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-multiply-full",
+        "scheme": "full",
+        "keys": "chenghao",
+        "target": "×",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-multiply-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "ighc",
+        "target": "×",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-divide-full",
+        "scheme": "full",
+        "keys": "chuhao",
+        "target": "÷",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-divide-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "iuhc",
+        "target": "÷",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-plus-minus-full",
+        "scheme": "full",
+        "keys": "zhengfuhao",
+        "target": "±",
+        "family": "explicit_math"
+      },
+      {
+        "id": "b62-math-plus-minus-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "vgfuhc",
+        "target": "±",
+        "family": "explicit_math"
+      }
+    ],
+    "adjacent_text": [
+      {
+        "id": "b62-math-longer-area-full",
+        "scheme": "full",
+        "keys": "pingfanggongli",
+        "target": "²",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-longer-area-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "pkfhgsli",
+        "target": "²",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-longer-root-full",
+        "scheme": "full",
+        "keys": "pingfanggen",
+        "target": "²",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-longer-root-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "pkfhgf",
+        "target": "²",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-unfinished-square-full",
+        "scheme": "full",
+        "keys": "pingfan",
+        "target": "²",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-unfinished-square-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "pkf",
+        "target": "²",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-longer-cube-full",
+        "scheme": "full",
+        "keys": "shuilifang",
+        "target": "³",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-longer-cube-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "uvlifh",
+        "target": "³",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-unfinished-root-full",
+        "scheme": "full",
+        "keys": "genh",
+        "target": "√",
+        "family": "adjacent_text"
+      },
+      {
+        "id": "b62-math-unfinished-root-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "gfh",
+        "target": "√",
+        "family": "adjacent_text"
+      }
+    ]
+  }
+}

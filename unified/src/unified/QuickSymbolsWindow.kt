@@ -74,6 +74,13 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
                         "␣" -> t("空格", "Space")
                         "⌫" -> t("退格", "Backspace")
                         "↵" -> t("回车", "Enter")
+                        "²" -> t("平方（²）", "Squared (²)")
+                        "³" -> t("立方（³）", "Cubed (³)")
+                        "√" -> t("根号（√）", "Square root (√)")
+                        "×" -> t("乘号（×）", "Multiply (×)")
+                        "÷" -> t("除号（÷）", "Divide (÷)")
+                        "±" -> t("正负号（±）", "Plus or minus (±)")
+                        "π" -> t("圆周率（π）", "Pi (π)")
                         more -> t("更多符号", "More symbols")
                         else -> null
                     }
@@ -86,6 +93,7 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
                 if (body.childCount > 0) topMargin = style.dp(4)
             })
         }
+        row(listOf("²", "³", "√", "×", "÷", "±", "π"))
         row(if (InputOptions.englishPunctuation(context)) listOf(",", "?", "!", "'", "\"", "@", "#", "%")
             else listOf("，", "。", "？", "！", "、", "@", "#", "%"))
         row(listOf("+", "1", "2", "3", "-"))

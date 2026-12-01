@@ -1,0 +1,134 @@
+{
+  "baseline_sha256": "0802284998b6a4e5c160f455bb9ab380cd514464d56512e9365bd15aec0f7203",
+  "cases_sha256": "1e21092f2ddce87fba1029aadd24d43cd8271946a8fcd34ebdae4dbf52545246",
+  "groups": {
+    "corrected": [
+      {
+        "id": "b62-corrected-full",
+        "scheme": "full",
+        "keys": "yishizhongdi",
+        "target": "一矢中的",
+        "family": "corrected"
+      },
+      {
+        "id": "b62-corrected-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiuivsdi",
+        "target": "一矢中的",
+        "family": "corrected"
+      }
+    ],
+    "new_idiom": [
+      {
+        "id": "b62-new_idiom-full",
+        "scheme": "full",
+        "keys": "yishizhidi",
+        "target": "一矢之地",
+        "family": "new_idiom"
+      },
+      {
+        "id": "b62-new_idiom-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiuividi",
+        "target": "一矢之地",
+        "family": "new_idiom"
+      }
+    ],
+    "common_homophone": [
+      {
+        "id": "b62-common_homophone-full",
+        "scheme": "full",
+        "keys": "yishizhongdi",
+        "target": "一是种地",
+        "family": "common_homophone"
+      },
+      {
+        "id": "b62-common_homophone-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiuivsdi",
+        "target": "一是种地",
+        "family": "common_homophone"
+      }
+    ],
+    "nearby_idiom": [
+      {
+        "id": "b62-nearby_idiom-full",
+        "scheme": "full",
+        "keys": "yiyuzhongdi",
+        "target": "一语中的",
+        "family": "nearby_idiom"
+      },
+      {
+        "id": "b62-nearby_idiom-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiyuvsdi",
+        "target": "一语中的",
+        "family": "nearby_idiom"
+      }
+    ],
+    "obsolete_code": [
+      {
+        "id": "b62-obsolete_code-full",
+        "scheme": "full",
+        "keys": "yishizhongde",
+        "target": "一矢中的",
+        "family": "obsolete_code"
+      },
+      {
+        "id": "b62-obsolete_code-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiuivsde",
+        "target": "一矢中的",
+        "family": "obsolete_code"
+      }
+    ],
+    "syllable_separators": [
+      {
+        "id": "b62-syllable_separators-full",
+        "scheme": "full",
+        "keys": "yi'shi'zhong'di",
+        "target": "一矢中的",
+        "family": "syllable_separators"
+      },
+      {
+        "id": "b62-syllable_separators-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yi'ui'vs'di",
+        "target": "一矢中的",
+        "family": "syllable_separators"
+      }
+    ],
+    "idiom_nearby_wrong": [
+      {
+        "id": "b62-idiom_nearby_wrong-full",
+        "scheme": "full",
+        "keys": "yishizhide",
+        "target": "一矢之地",
+        "family": "idiom_nearby_wrong"
+      },
+      {
+        "id": "b62-idiom_nearby_wrong-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "yiuivide",
+        "target": "一矢之地",
+        "family": "idiom_nearby_wrong"
+      }
+    ],
+    "existing_alternate": [
+      {
+        "id": "b62-existing_alternate-full",
+        "scheme": "full",
+        "keys": "bise",
+        "target": "鼻塞",
+        "family": "existing_alternate"
+      },
+      {
+        "id": "b62-existing_alternate-xiaohe",
+        "scheme": "xiaohe",
+        "keys": "bise",
+        "target": "鼻塞",
+        "family": "existing_alternate"
+      }
+    ]
+  }
+}
