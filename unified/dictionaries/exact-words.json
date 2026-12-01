@@ -26,8 +26,8 @@
       "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "35259c20e3c1d13c09f7981e6fa350eb9db3e0665122c33918b21c2f2deeab8c",
-  "reviewed_words_sha256": "7fdf0d53b7f8b66be61e2817684c2dfeec6ed53510f56cf482362b2301da69b1",
+  "baseline_apk_sha256": "7b8070eba253f933f48ead5c012acba04cdc66c3229948fff0d7c2601f5445f3",
+  "reviewed_words_sha256": "1b34590f52085ad293f59c7d44859a126a7b8494c38ff41bb761f231fd44ecb4",
   "counts": {
     "reviewed": 153,
     "places": 638,
@@ -41,41 +41,52 @@
     "places_and_transport": 340,
     "medical_expression": 42,
     "chemical_names": 109,
-    "additional_species": 339
+    "additional_species": 339,
+    "landmarks_and_regions": 171,
+    "diagnosis_and_treatment": 10,
+    "additional_flora_and_fauna": 344
   },
-  "net_new_forms": 4191,
+  "net_new_forms": 4716,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "bec533201bace495db6cdbf0053d783541c138c9547c544884789f3d0e113646"
+      "sha256": "cf2f637c2d0d2bfcd74945f4866bc267211476651dcb2ab487f745d8de1212c4"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "61457d700d3585cb8f35e2e58e1690410196ab033629c9f79d3678da263557bc"
+      "sha256": "94bf67aebe7f21df2f3b96e644960c8ea04b02d1d778935297e055b661557827"
     }
   },
   "exclusions": {
-    "一硝酸盐": "Unspecified salt name",
-    "乙二醇独甲醚": "Unverified spelling or synonym",
-    "二草酸四羟基": "Incomplete chemical name",
-    "伯醇氧化至羧酸": "Sentence fragment",
-    "十九种氨基酸": "Arbitrary quantity phrase",
-    "十二烧基硫酸钠": "Suspected character error",
-    "单班桂脂鲤": "Unverified character in species name",
-    "氧化伯醇到羧酸": "Sentence fragment",
-    "氨基物盐酸盐": "Unspecified salt name",
-    "过氢化物": "Unverified chemical name"
+    "乙班鱿鱼": "Unverified spelling or name",
+    "俄嗦鱿鱼": "Unverified spelling or name",
+    "知识章鱼": "Unverified standard name",
+    "食人章鱼": "Unverified standard name",
+    "白毛乌鸦": "Unverified standard name",
+    "黑色渡鸦": "Descriptive phrase, rather than a verified name",
+    "乙酰醋胺中毒": "Unverified drug spelling",
+    "出汗性血管瘤": "Unverified clinical term",
+    "出血消化性溃疡": "Unverified clinical phrasing",
+    "匐行性血管瘤": "Unverified clinical term",
+    "咽喉鼻腔血管瘤": "Unverified grouping of clinical terms",
+    "儋州昌江": "Potentially misleading administrative grouping",
+    "嘉义连江": "Potentially misleading administrative grouping",
+    "嘉义澎湖": "Potentially misleading administrative grouping",
+    "恩施潜江": "Potentially misleading administrative grouping",
+    "南三明治群岛": "Alternate rendering of 南桑威奇群岛",
+    "土克凯可群岛": "Unverified place-name spelling",
+    "夫兰南群岛": "Unverified place-name spelling",
+    "年罗门群岛": "Suspected character error",
+    "卓越蔚蓝群岛": "Unverified local or commercial name"
   },
   "extension": {
-    "prior_manifest_sha256": "383e7ad92da889421c585a6f9773a7b27cb6539178ca78ed365285ca07685207",
+    "prior_manifest_sha256": "e65c949f11a4371ca8d2799509239abd3fa55770fe1434a4a4fa319435d08eae",
     "counts": {
-      "reviewed": 3,
-      "places_and_transport": 340,
-      "medical_expression": 42,
-      "chemical_names": 109,
-      "additional_species": 339
+      "landmarks_and_regions": 171,
+      "diagnosis_and_treatment": 10,
+      "additional_flora_and_fauna": 344
     },
-    "net_new_forms": 833,
-    "batch": "beta48"
+    "net_new_forms": 525,
+    "batch": "beta49"
   }
 }

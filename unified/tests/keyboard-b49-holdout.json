@@ -1,0 +1,607 @@
+{
+  "sha256": "e7dbcd55161db293cab2a77ec394b37fb40e0c5b3647ae20421c8ecd899a9f67",
+  "cases": [
+    {
+      "id": "b49-holdout-001",
+      "scheme": "full",
+      "family": "city",
+      "target": "西安和西宁都是省会",
+      "keys": "xianhexiningdoushishenghui"
+    },
+    {
+      "id": "b49-holdout-002",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "西安和西宁都是省会",
+      "keys": "xianhexinkdzuiughv"
+    },
+    {
+      "id": "b49-boundary-003",
+      "scheme": "full",
+      "family": "boundary",
+      "target": "西安和西宁都是省会",
+      "keys": "xi'an'he'xi'ning'dou'shi'sheng'hui"
+    },
+    {
+      "id": "b49-holdout-004",
+      "scheme": "full",
+      "family": "city",
+      "target": "西安的城墙上能骑车",
+      "keys": "xiandechengqiangshangnengqiche"
+    },
+    {
+      "id": "b49-holdout-005",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "西安的城墙上能骑车",
+      "keys": "xiandeigqluhngqiie"
+    },
+    {
+      "id": "b49-boundary-006",
+      "scheme": "full",
+      "family": "boundary",
+      "target": "西安的城墙上能骑车",
+      "keys": "xi'an'de'cheng'qiang'shang'neng'qi'che"
+    },
+    {
+      "id": "b49-holdout-007",
+      "scheme": "full",
+      "family": "city",
+      "target": "从西安到新安需要换车",
+      "keys": "congxiandaoxinanxuyaohuanche"
+    },
+    {
+      "id": "b49-holdout-008",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "从西安到新安需要换车",
+      "keys": "csxiandcxbanxuychrie"
+    },
+    {
+      "id": "b49-boundary-009",
+      "scheme": "full",
+      "family": "boundary",
+      "target": "从西安到新安需要换车",
+      "keys": "cong'xi'an'dao'xin'an'xu'yao'huan'che"
+    },
+    {
+      "id": "b49-holdout-010",
+      "scheme": "full",
+      "family": "city",
+      "target": "我听说新安的老街快修好了",
+      "keys": "wotingshuoxinandelaojiekuaixiuhaole"
+    },
+    {
+      "id": "b49-holdout-011",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "我听说新安的老街快修好了",
+      "keys": "wotkuoxbandelcjpkkxqhcle"
+    },
+    {
+      "id": "b49-holdout-012",
+      "scheme": "full",
+      "family": "city",
+      "target": "车票先买到西安再报销",
+      "keys": "chepiaoxianmaidaoxianzaibaoxiao"
+    },
+    {
+      "id": "b49-holdout-013",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "车票先买到西安再报销",
+      "keys": "iepnxmmddcxianzdbcxn"
+    },
+    {
+      "id": "b49-boundary-014",
+      "scheme": "full",
+      "family": "boundary",
+      "target": "车票先买到西安再报销",
+      "keys": "che'piao'xian'mai'dao'xi'an'zai'bao'xiao"
+    },
+    {
+      "id": "b49-holdout-015",
+      "scheme": "full",
+      "family": "city",
+      "target": "沿着西岸步道走到码头",
+      "keys": "yanzhexianbudaozoudaomatou"
+    },
+    {
+      "id": "b49-holdout-016",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "沿着西岸步道走到码头",
+      "keys": "yjvexianbudczzdcmatz"
+    },
+    {
+      "id": "b49-boundary-017",
+      "scheme": "full",
+      "family": "boundary",
+      "target": "沿着西岸步道走到码头",
+      "keys": "yan'zhe'xi'an'bu'dao'zou'dao'ma'tou"
+    },
+    {
+      "id": "b49-holdout-018",
+      "scheme": "full",
+      "family": "city",
+      "target": "这几天一直不能心安",
+      "keys": "zhejitianyizhibunengxinan"
+    },
+    {
+      "id": "b49-holdout-019",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "这几天一直不能心安",
+      "keys": "vejitmyivibungxban"
+    },
+    {
+      "id": "b49-holdout-020",
+      "scheme": "full",
+      "family": "city",
+      "target": "先和同事确认一下时间",
+      "keys": "xianhetongshiquerenyixiashijian"
+    },
+    {
+      "id": "b49-holdout-021",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "先和同事确认一下时间",
+      "keys": "xmhetsuiqtrfyixxuijm"
+    },
+    {
+      "id": "b49-holdout-022",
+      "scheme": "full",
+      "family": "city",
+      "target": "这条河从西南流过来",
+      "keys": "zhetiaohecongxinanliuguolai"
+    },
+    {
+      "id": "b49-holdout-023",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "这条河从西南流过来",
+      "keys": "vetnhecsxinjlqgold"
+    },
+    {
+      "id": "b49-holdout-024",
+      "scheme": "full",
+      "family": "city",
+      "target": "新安县今天有雨",
+      "keys": "xinanxianjintianyouyu"
+    },
+    {
+      "id": "b49-holdout-025",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "新安县今天有雨",
+      "keys": "xbanxmjbtmyzyu"
+    },
+    {
+      "id": "b49-holdout-026",
+      "scheme": "full",
+      "family": "city",
+      "target": "这个牌子的名字很好记",
+      "keys": "zhegepaizidemingzihenhaoji"
+    },
+    {
+      "id": "b49-holdout-027",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "这个牌子的名字很好记",
+      "keys": "vegepdzidemkzihfhcji"
+    },
+    {
+      "id": "b49-holdout-028",
+      "scheme": "full",
+      "family": "city",
+      "target": "两个人的名字很像也容易弄错",
+      "keys": "lianggerendemingzihenxiangyerongyinongcuo"
+    },
+    {
+      "id": "b49-holdout-029",
+      "scheme": "xiaohe",
+      "family": "city",
+      "target": "两个人的名字很像也容易弄错",
+      "keys": "llgerfdemkzihfxlyersyinsco"
+    },
+    {
+      "id": "b49-holdout-030",
+      "scheme": "full",
+      "family": "action",
+      "target": "等网络恢复以后我们再试一次",
+      "keys": "dengwangluohuifuyihouwomenzaishiyici"
+    },
+    {
+      "id": "b49-holdout-031",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "等网络恢复以后我们再试一次",
+      "keys": "dgwhlohvfuyihzwomfzduiyici"
+    },
+    {
+      "id": "b49-holdout-032",
+      "scheme": "full",
+      "family": "action",
+      "target": "用另一条线再试一遍",
+      "keys": "yonglingyitiaoxianzaishiyibian"
+    },
+    {
+      "id": "b49-holdout-033",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "用另一条线再试一遍",
+      "keys": "yslkyitnxmzduiyibm"
+    },
+    {
+      "id": "b49-holdout-034",
+      "scheme": "full",
+      "family": "action",
+      "target": "稍后我会再试一下",
+      "keys": "shaohouwohuizaishiyixia"
+    },
+    {
+      "id": "b49-holdout-035",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "稍后我会再试一下",
+      "keys": "uchzwohvzduiyixx"
+    },
+    {
+      "id": "b49-holdout-036",
+      "scheme": "full",
+      "family": "action",
+      "target": "我还在试新买的设备",
+      "keys": "wohaizaishixinmaideshebei"
+    },
+    {
+      "id": "b49-holdout-037",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "我还在试新买的设备",
+      "keys": "wohdzduixbmddeuebw"
+    },
+    {
+      "id": "b49-holdout-038",
+      "scheme": "full",
+      "family": "action",
+      "target": "这几天一直在试不同的方案",
+      "keys": "zhejitianyizhizaishibutongdefangan"
+    },
+    {
+      "id": "b49-holdout-039",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "这几天一直在试不同的方案",
+      "keys": "vejitmyivizduibutsdefhan"
+    },
+    {
+      "id": "b49-holdout-040",
+      "scheme": "full",
+      "family": "action",
+      "target": "他正在试新键盘",
+      "keys": "tazhengzaishixinjianpan"
+    },
+    {
+      "id": "b49-holdout-041",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "他正在试新键盘",
+      "keys": "tavgzduixbjmpj"
+    },
+    {
+      "id": "b49-holdout-042",
+      "scheme": "full",
+      "family": "action",
+      "target": "等消息到了我们再确认",
+      "keys": "dengxiaoxidaolewomenzaiqueren"
+    },
+    {
+      "id": "b49-holdout-043",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "等消息到了我们再确认",
+      "keys": "dgxnxidclewomfzdqtrf"
+    },
+    {
+      "id": "b49-holdout-044",
+      "scheme": "full",
+      "family": "action",
+      "target": "关掉提示后重新再测",
+      "keys": "guandiaotishihouchongxinzaice"
+    },
+    {
+      "id": "b49-holdout-045",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "关掉提示后重新再测",
+      "keys": "grdntiuihzisxbzdce"
+    },
+    {
+      "id": "b49-holdout-046",
+      "scheme": "full",
+      "family": "action",
+      "target": "我想再核实一遍价格",
+      "keys": "woxiangzaiheshiyibianjiage"
+    },
+    {
+      "id": "b49-holdout-047",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "我想再核实一遍价格",
+      "keys": "woxlzdheuiyibmjxge"
+    },
+    {
+      "id": "b49-holdout-048",
+      "scheme": "full",
+      "family": "action",
+      "target": "包装之前最好再称一次",
+      "keys": "baozhuangzhiqianzuihaozaichengyici"
+    },
+    {
+      "id": "b49-holdout-049",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "包装之前最好再称一次",
+      "keys": "bcvlviqmzvhczdigyici"
+    },
+    {
+      "id": "b49-holdout-050",
+      "scheme": "full",
+      "family": "action",
+      "target": "三块板子都要再量一遍",
+      "keys": "sankuaibanzidouyaozailiangyibian"
+    },
+    {
+      "id": "b49-holdout-051",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "三块板子都要再量一遍",
+      "keys": "sjkkbjzidzyczdllyibm"
+    },
+    {
+      "id": "b49-holdout-052",
+      "scheme": "full",
+      "family": "action",
+      "target": "工人还在量木板的宽度",
+      "keys": "gongrenhaizailiangmubandekuandu"
+    },
+    {
+      "id": "b49-holdout-053",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "工人还在量木板的宽度",
+      "keys": "gsrfhdzdllmubjdekrdu"
+    },
+    {
+      "id": "b49-holdout-054",
+      "scheme": "full",
+      "family": "action",
+      "target": "两台设备都在测试",
+      "keys": "liangtaishebeidouzaiceshi"
+    },
+    {
+      "id": "b49-holdout-055",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "两台设备都在测试",
+      "keys": "lltduebwdzzdceui"
+    },
+    {
+      "id": "b49-holdout-056",
+      "scheme": "full",
+      "family": "action",
+      "target": "同事正在核实仓库数量",
+      "keys": "tongshizhengzaiheshicangkushuliang"
+    },
+    {
+      "id": "b49-holdout-057",
+      "scheme": "xiaohe",
+      "family": "action",
+      "target": "同事正在核实仓库数量",
+      "keys": "tsuivgzdheuichkuuull"
+    },
+    {
+      "id": "b49-holdout-058",
+      "scheme": "full",
+      "family": "edge",
+      "target": "货到以后先按件分开登记",
+      "keys": "huodaoyihouxiananjianfenkaidengji"
+    },
+    {
+      "id": "b49-holdout-059",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "货到以后先按件分开登记",
+      "keys": "hodcyihzxmanjmffkddgji"
+    },
+    {
+      "id": "b49-boundary-060",
+      "scheme": "full",
+      "family": "boundary",
+      "target": "货到以后先按件分开登记",
+      "keys": "huo'dao'yi'hou'xian'an'jian'fen'kai'deng'ji"
+    },
+    {
+      "id": "b49-holdout-061",
+      "scheme": "full",
+      "family": "edge",
+      "target": "线缆都理好以后再盖上",
+      "keys": "xianlandoulihaoyihouzaigaishang"
+    },
+    {
+      "id": "b49-holdout-062",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "线缆都理好以后再盖上",
+      "keys": "xmljdzlihcyihzzdgduh"
+    },
+    {
+      "id": "b49-holdout-063",
+      "scheme": "full",
+      "family": "edge",
+      "target": "他在街上捡到一张车票",
+      "keys": "tazaijieshangjiandaoyizhangchepiao"
+    },
+    {
+      "id": "b49-holdout-064",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "他在街上捡到一张车票",
+      "keys": "tazdjpuhjmdcyivhiepn"
+    },
+    {
+      "id": "b49-holdout-065",
+      "scheme": "full",
+      "family": "edge",
+      "target": "拆下来的线头先别接上",
+      "keys": "chaixialaidexiantouxianbiejieshang"
+    },
+    {
+      "id": "b49-holdout-066",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "拆下来的线头先别接上",
+      "keys": "idxxlddexmtzxmbpjpuh"
+    },
+    {
+      "id": "b49-holdout-067",
+      "scheme": "full",
+      "family": "edge",
+      "target": "原料到齐以后一起点数",
+      "keys": "yuanliaodaoqiyihouyiqidianshu"
+    },
+    {
+      "id": "b49-holdout-068",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "原料到齐以后一起点数",
+      "keys": "yrlndcqiyihzyiqidmuu"
+    },
+    {
+      "id": "b49-holdout-069",
+      "scheme": "full",
+      "family": "edge",
+      "target": "这张会员卡下周就到期",
+      "keys": "zhezhanghuiyuankaxiazhoujiudaoqi"
+    },
+    {
+      "id": "b49-holdout-070",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "这张会员卡下周就到期",
+      "keys": "vevhhvyrkaxxvzjqdcqi"
+    },
+    {
+      "id": "b49-holdout-071",
+      "scheme": "full",
+      "family": "edge",
+      "target": "再按一次按钮就能停下",
+      "keys": "zaianyicianniujiunengtingxia"
+    },
+    {
+      "id": "b49-holdout-072",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "再按一次按钮就能停下",
+      "keys": "zdanyiciannqjqngtkxx"
+    },
+    {
+      "id": "b49-holdout-073",
+      "scheme": "full",
+      "family": "edge",
+      "target": "别把新的样品留在车上",
+      "keys": "biebaxindeyangpinliuzaicheshang"
+    },
+    {
+      "id": "b49-holdout-074",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "别把新的样品留在车上",
+      "keys": "bpbaxbdeyhpblqzdieuh"
+    },
+    {
+      "id": "b49-holdout-075",
+      "scheme": "full",
+      "family": "edge",
+      "target": "每一捆线都按颜色分开",
+      "keys": "meiyikunxiandouanyansefenkai"
+    },
+    {
+      "id": "b49-holdout-076",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "每一捆线都按颜色分开",
+      "keys": "mwyikyxmdzanyjseffkd"
+    },
+    {
+      "id": "b49-holdout-077",
+      "scheme": "full",
+      "family": "edge",
+      "target": "有一根线还没有编号",
+      "keys": "youyigenxianhaimeiyoubianhao"
+    },
+    {
+      "id": "b49-holdout-078",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "有一根线还没有编号",
+      "keys": "yzyigfxmhdmwyzbmhc"
+    },
+    {
+      "id": "b49-holdout-079",
+      "scheme": "full",
+      "family": "edge",
+      "target": "没有一根线夹在盖板下面",
+      "keys": "meiyouyigenxianjiazaigaibanxiamian"
+    },
+    {
+      "id": "b49-holdout-080",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "没有一根线夹在盖板下面",
+      "keys": "mwyzyigfxmjxzdgdbjxxmm"
+    },
+    {
+      "id": "b49-holdout-081",
+      "scheme": "full",
+      "family": "edge",
+      "target": "仓库还有一批货没到",
+      "keys": "cangkuhaiyouyipihuomeidao"
+    },
+    {
+      "id": "b49-holdout-082",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "仓库还有一批货没到",
+      "keys": "chkuhdyzyipihomwdc"
+    },
+    {
+      "id": "b49-holdout-083",
+      "scheme": "full",
+      "family": "edge",
+      "target": "每一批货的编号都不同",
+      "keys": "meiyipihuodebianhaodoubutong"
+    },
+    {
+      "id": "b49-holdout-084",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "每一批货的编号都不同",
+      "keys": "mwyipihodebmhcdzbuts"
+    },
+    {
+      "id": "b49-holdout-085",
+      "scheme": "full",
+      "family": "edge",
+      "target": "电器经过测试才可以装箱",
+      "keys": "dianqijingguoceshicaikeyizhuangxiang"
+    },
+    {
+      "id": "b49-holdout-086",
+      "scheme": "xiaohe",
+      "family": "edge",
+      "target": "电器经过测试才可以装箱",
+      "keys": "dmqijkgoceuicdkeyivlxl"
+    }
+  ]
+}

@@ -68,3 +68,7 @@ Beta.47 uses `--batch beta47` to add landmarks, clinical and chemistry terms, wi
 beta.48 使用 `--batch beta48` 继续追加地点、物种、化学与医学词和技术短语。暂缓词面包括拼写待查的术语、句子片段和未通过候选测试的词。 [生成与试打](../BETA-48.md)
 
 Beta.48 uses `--batch beta48` to add place names, species, chemical and medical terms, and technical phrases. The exclusions include unverified spellings, sentence fragments, and entries that failed candidate checks. [Rebuild and typing checks](../BETA-48.md#english)
+
+beta.49 使用 `--batch beta49` 从固定版本的万象话题表继续补充地名、动植物名和临床词，用全拼和小鹤双拼查找。扩词先避开已有完整编码，再逐条检查新增词与旧版候选。存疑词面和原因见 [筛选记录](exact-exclusions-b49.json)。[生成与试打](../BETA-49.md)
+
+Beta.49 uses `--batch beta49` to extend the complete-code tables with place names, plant and animal names, and clinical terms from the pinned Wanxiang topic dictionaries. It reserves existing codes and checks new entries in Full Pinyin and Xiaohe Double Pinyin. [Excluded forms](exact-exclusions-b49.json) · [Rebuild and typing checks](../BETA-49.md#english)

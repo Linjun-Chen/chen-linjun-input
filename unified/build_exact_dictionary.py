@@ -90,7 +90,33 @@ BETA48_TOPICS = {
          "鹦鹉螺", "石鳖", "绣线菊", "天门冬", "金线莲", "虎耳草", "酢浆草", "半边莲", "地锦"),
     ),
 }
-EXACT_BATCH_TOPICS = {"beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS}
+BETA49_TOPICS = {
+    "diming": (
+        "landmarks_and_regions", 480,
+        ("地铁站", "铁路站", "区政府", "文化中心", "游客中心", "档案馆", "体育中心", "展览馆",
+         "少年宫", "文化宫", "美术馆", "艺术馆", "非遗馆", "大学城", "少年儿童图书馆", "儿童公园",
+         "国家公园", "森林公园", "国家森林公园", "湖泊", "水系", "盐湖", "峡谷", "峰", "湖",
+         "盆地", "平原", "高原", "半岛", "山区", "山口", "沙滩", "岛", "海峡", "江", "运河",
+         "河流", "步行街", "鼓楼", "寺院", "古城", "观景台", "高地", "水库", "保护区"),
+    ),
+    "yixue": (
+        "diagnosis_and_treatment", 200,
+        ("介入治疗", "康复训练", "手术", "检查", "病理", "筛查", "疗法", "评分",
+         "量表", "检测", "受体", "畸形", "分泌", "障碍", "注射", "过敏", "皮疹",
+         "综合征", "病变", "失眠", "中毒", "缺血", "压迫", "反射", "综合症", "骨折",
+         "疼痛", "增生", "退变", "结节", "血管瘤", "病毒", "结石", "重建", "溃疡"),
+    ),
+    "wuzhong": (
+        "additional_flora_and_fauna", 350,
+        ("蜥", "鸦", "椋鸟", "鹨", "燕雀", "蜂鸟", "鹤", "黄鹂", "䴙䴘", "雨燕", "燕鸥",
+         "白鹭", "海雀", "土拨鼠", "松鼠", "羚羊", "鼩鼱", "林鸮", "狐猴", "矶鹬", "鞭尾蝎",
+         "蝶", "斑螟", "蚕蛾", "蜻蜓", "豆娘", "天牛", "麻蜥", "香鳅", "石斑鱼", "带鱼",
+         "鱿鱼", "章鱼", "乌贼", "海螺", "梭子蟹", "珊瑚", "泡桐", "小檗", "绣球", "木槿",
+         "锦葵", "马唐", "飞蓬", "佛甲草", "山楂", "花楸", "杜梨", "鼠李", "卫矛", "山茶",
+         "珙桐", "香榧", "球兰", "松叶蕨", "虎尾草", "蛇床", "报春", "红景天"),
+    ),
+}
+EXACT_BATCH_TOPICS = {"beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS}
 # Revisit this previously screened homophone before selecting from the broader place-name list.
 BATCH_PRIORITY = {"beta47": {"钟山公园"}}
 
@@ -188,7 +214,7 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch == "beta48" else 4
+        minimum = 3 if args.batch in ("beta48", "beta49") else 4
         rules[label] = (category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings))
     for label, path in paths.items():
         verify(path, specs[label][1])

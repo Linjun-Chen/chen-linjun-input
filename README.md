@@ -6,7 +6,9 @@
 
 **[下载 beta.27 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-beta.48 隔离测试版支持连续输入「核对 SHA256 校验值」等带数字的中英混输，并补充地名、物种名、医学和化学词。 [更新和试打示例](unified/BETA-48.md)
+beta.49 隔离测试版改进「我们再试一次」等同音整句候选，补充 525 个地名、动植物名和临床术语。 [更新和试打示例](unified/BETA-49.md)
+
+含数字的中英混输可连续输入，例如「核对 SHA256 校验值」。 [按键示例](unified/BETA-48.md)
 
 beta.40 隔离测试版新增了 23,500 个地名、医学词、药名、化学词和物种名。 [词库和测试记录](unified/BETA-40.md)
 
