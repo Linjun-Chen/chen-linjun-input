@@ -116,7 +116,43 @@ BETA49_TOPICS = {
          "珙桐", "香榧", "球兰", "松叶蕨", "虎尾草", "蛇床", "报春", "红景天"),
     ),
 }
-EXACT_BATCH_TOPICS = {"beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS}
+BETA50_TOPICS = {
+    "diming": (
+        "local_sites_and_transport", 460,
+        ("停车场", "渡船码头", "客运码头", "汽车站", "客运站", "公交总站", "公交场站", "机场",
+         "停车区", "服务站", "服务中心", "火车站", "场站", "走廊", "口岸", "驿站", "观景亭",
+         "市民中心", "文化站", "活动中心", "体育场", "艺术中心", "书院", "书房", "文化馆",
+         "档案馆", "石窟", "古墓", "石刻", "古桥", "古街", "古道", "祠堂", "古迹", "海堤",
+         "湿地", "滩地", "滩涂", "浅滩", "草场", "牧场", "溪谷", "沟口", "河滩", "山坳", "隘口",
+         "山谷", "山涧", "山溪", "河湾", "洲", "岗", "泾", "湾", "寨", "堰", "崖", "嶂", "岬", "祠"),
+    ),
+    "yixue": (
+        "clinical_and_lab_terms", 160,
+        ("积液", "震颤", "判读", "影像", "切除术", "牵引", "损害", "早搏", "纤维化", "免疫法",
+         "敏感性", "干预", "收缩压", "舒张压", "血氧", "采血", "血流量", "梗死", "肌无力",
+         "血糖", "蛋白尿", "视野", "支气管", "通气", "鼻窦炎", "消毒", "阴性", "阳性"),
+    ),
+    "huaxue": (
+        "laboratory_materials", 250,
+        ("水合物", "硅烷", "烷基", "硬脂酸", "软脂酸", "钛酸酯", "酰氯", "氯化铵", "甲酸",
+         "磷脂", "氮化物", "碳化物", "硫化物", "氧化剂", "还原剂", "显影液", "吸附剂",
+         "荧光剂", "络合剂", "交联剂", "增塑剂", "絮凝剂", "离子交换树脂", "前驱体"),
+    ),
+    "wuzhong": (
+        "additional_birds_and_plants", 460,
+        ("山雀", "旋木雀", "岩鹨", "山鹛", "鸦雀", "柳莺", "苇莺", "鹪鹩", "鵐", "蜂鹰", "鹞",
+         "鹰雕", "树鹊", "沙鸡", "秧鸡", "竹鸡", "田鸡", "鸊鷉", "水雉", "矮脚鸡", "林鹬", "滨鹬",
+         "白眉鸭", "秋沙鸭", "花凫", "树蛙", "雨蛙", "角蟾", "蟹蛛", "蜾蠃", "叶蝉", "沫蝉", "虎甲",
+         "石龙子", "守宫", "裸鳃", "藤壶", "瓢虫", "金龟", "螳", "蚱", "薄荷", "地黄", "柴胡",
+         "紫菀", "黄精", "山奈", "卷柏", "石松", "花楸", "稠李", "百里香", "落新妇", "景天",
+         "金腰", "徐长卿", "红豆杉", "马尾藻", "蕨菜", "紫萁", "栝楼", "八角枫", "桔梗",
+         "山龙眼", "银莲花", "银柴", "毛茛", "白头翁", "水青冈", "狗舌草", "千里光", "风信子",
+         "蒿", "芥", "穗草", "地不容", "黑三棱", "铁角蕨", "泽泻", "藜"),
+    ),
+}
+EXACT_BATCH_TOPICS = {
+    "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
+}
 # Revisit this previously screened homophone before selecting from the broader place-name list.
 BATCH_PRIORITY = {"beta47": {"钟山公园"}}
 
@@ -214,7 +250,7 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch in ("beta48", "beta49") else 4
+        minimum = 3 if args.batch in ("beta48", "beta49", "beta50") else 4
         rules[label] = (category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings))
     for label, path in paths.items():
         verify(path, specs[label][1])

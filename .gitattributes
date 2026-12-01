@@ -17,3 +17,4 @@ voice/licenses/*.txt text eol=lf
 # Replays checksum their frozen inputs.
 unified/tests/keyboard-b48-*.json text eol=lf
 unified/tests/keyboard-b49-*.json text eol=lf
+unified/tests/keyboard-b50-*.json text eol=lf

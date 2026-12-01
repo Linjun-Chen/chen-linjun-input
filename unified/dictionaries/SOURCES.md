@@ -72,3 +72,7 @@ Beta.48 uses `--batch beta48` to add place names, species, chemical and medical 
 beta.49 使用 `--batch beta49` 从固定版本的万象话题表继续补充地名、动植物名和临床词，用全拼和小鹤双拼查找。扩词先避开已有完整编码，再逐条检查新增词与旧版候选。存疑词面和原因见 [筛选记录](exact-exclusions-b49.json)。[生成与试打](../BETA-49.md)
 
 Beta.49 uses `--batch beta49` to extend the complete-code tables with place names, plant and animal names, and clinical terms from the pinned Wanxiang topic dictionaries. It reserves existing codes and checks new entries in Full Pinyin and Xiaohe Double Pinyin. [Excluded forms](exact-exclusions-b49.json) · [Rebuild and typing checks](../BETA-49.md#english)
+
+beta.50 使用 `--batch beta50` 补充地点和公共设施、动植物名、实验室及临床词。完整编码表用上一版 APK 核对词面、读音和编码。筛选记录保留字音、词形和候选检查中的待核对项目。「新安」一词的读音来自同一份已校验的万象基础表。 [筛选记录](exact-exclusions-b50.json) · [生成与试打](../BETA-50.md)
+
+Beta.50 uses `--batch beta50` for additional places, public facilities, species, laboratory terms and clinical terms. It checks forms, readings and complete codes against the previous APK. The reading for 新安 in the sentence dictionary comes from the same pinned Wanxiang base table. [Excluded forms](exact-exclusions-b50.json) · [Rebuild and typing checks](../BETA-50.md#english)
