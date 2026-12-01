@@ -186,9 +186,33 @@ BETA51_TOPICS = {
     ),
 }
 
+BETA53_TOPICS = {
+    "wuzhong": (
+        "taxonomy_and_species", 720,
+        ("科", "属", "目", "鹦鹉", "蝙蝠", "兰", "蕨", "苔", "菌", "藻", "蛾"),
+    ),
+    "huaxue": (
+        "chemistry_and_reagents", 500,
+        ("有机酸", "多糖", "醇", "环烷", "共聚物", "化合物", "酮", "聚醚", "聚糖", "氢化物",
+         "溶胶", "溶液", "缓冲液", "标准液", "催化剂", "试剂", "培养基", "二氧化物", "三氧化物",
+         "单体", "萘", "茚", "喹啉", "吡啶", "烷", "烯", "胺", "酯"),
+    ),
+    "yixue": (
+        "anatomy_and_medical_terms", 100,
+        ("反射", "腺", "肌", "韧带", "位点", "触点", "血管", "静脉", "动脉", "细胞",
+         "综合征", "障碍", "切面", "成像", "造影", "蛋白", "束", "腱", "病变", "卵泡", "抗体",
+         "关节", "神经", "神经节", "粘膜", "黏膜"),
+    ),
+    "yaopin": (
+        "drug_formulations", 128,
+        ("胶囊", "颗粒", "冲剂", "片剂", "溶液", "气雾剂", "滴眼液", "滴剂", "软膏",
+         "凝胶", "贴膏", "糖浆", "混悬液", "分散片", "缓释片", "肠溶片", "缓释胶囊", "栓"),
+    ),
+}
+
 EXACT_BATCH_TOPICS = {
     "beta47": BETA47_TOPICS, "beta48": BETA48_TOPICS, "beta49": BETA49_TOPICS, "beta50": BETA50_TOPICS,
-    "beta51": BETA51_TOPICS, "beta52": {},
+    "beta51": BETA51_TOPICS, "beta52": {}, "beta53": BETA53_TOPICS,
 }
 TOWNSHIP_SOURCE = {
     "source": (
@@ -319,7 +343,7 @@ def generate(args):
         raise ValueError("--batch requires --extend-existing")
     if (args.batch == "beta52") != bool(args.townships):
         raise ValueError("--townships is required for beta52 and reserved for that batch")
-    if args.batch != "beta52" and not (args.reviewed and args.wanxiang_base):
+    if args.batch not in ("beta52", "beta53") and not (args.reviewed and args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base are required for this batch")
     if bool(args.reviewed) != bool(args.wanxiang_base):
         raise ValueError("--reviewed and --wanxiang-base must be supplied together")
@@ -350,7 +374,7 @@ def generate(args):
     for label, (category, cap, suffixes) in topics.items():
         paths[label] = args.topics / f"{label}.dict.yaml"
         specs[label] = WANXIANG, WANXIANG_TABLES[label][2]
-        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51") else 4
+        minimum = 3 if args.batch in ("beta48", "beta49", "beta50", "beta51", "beta53") else 4
         rules[label] = category, cap, lambda word, endings=suffixes: len(word) >= minimum and word.endswith(endings)
     for label, path in paths.items():
         verify(path, specs[label][1])

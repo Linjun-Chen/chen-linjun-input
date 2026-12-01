@@ -30,9 +30,14 @@
       "sha256": "831dc1c483079cee166717118e57f4b69ef6212c699dbd4bff868b59513ac14b",
       "license": "WTFPL-2.0",
       "as_of": "2023-06-30"
+    },
+    "yaopin": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yaopin.dict.yaml",
+      "sha256": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
+      "license": "CC BY 4.0"
     }
   },
-  "baseline_apk_sha256": "9d0e3523660dc24d77acfe67fbe937c8a2d06efb07dcb50721baa79c95ea6dfa",
+  "baseline_apk_sha256": "911d9f14b12c0c8d691fb6f0e015b14bccf5b8341ccb58481d144cafd28613d4",
   "counts": {
     "reviewed": 156,
     "places": 638,
@@ -59,28 +64,33 @@
     "additional_local_species": 240,
     "imaging_and_clinical_terms": 5,
     "polymer_and_imaging_materials": 28,
-    "townships_and_subdistricts": 4992
+    "townships_and_subdistricts": 4992,
+    "taxonomy_and_species": 720,
+    "chemistry_and_reagents": 500,
+    "anatomy_and_medical_terms": 14,
+    "drug_formulations": 128
   },
-  "net_new_forms": 10883,
+  "net_new_forms": 12245,
   "tables": {
     "full": {
       "file": "suishen_exact_words_full.txt",
-      "sha256": "c7d48af683277166392a600abade1c52b4f4f82a902d0c89b93fa21ba7a4ff3e"
+      "sha256": "de00c71703b2bcf9ceab31179d1763b146aa4afeba2ee7faf96119430e800110"
     },
     "flypy": {
       "file": "suishen_exact_words_flypy.txt",
-      "sha256": "625486941a5ac116d7cfb0f90da5abb87ba2bb24f8f8f615a8f178d0fc23c747"
+      "sha256": "1be364e3f50e13d490b38b718fe1e0176208a4e67cc7aff3d0286650a76e9f85"
     }
   },
-  "exclusions": {
-    "津河镇": "jinhezhen 全拼排在第八位，留待同音地名排序专测。"
-  },
+  "exclusions": {},
   "extension": {
-    "prior_manifest_sha256": "2070b4d630741ca48645e240c484afe65f393d0f048fd2ddbc843498adbcc424",
+    "prior_manifest_sha256": "eab4739961d4463e5d707116957163cab8a3a197d8bf58407bd472de20131c71",
     "counts": {
-      "townships_and_subdistricts": 4992
+      "taxonomy_and_species": 720,
+      "chemistry_and_reagents": 500,
+      "anatomy_and_medical_terms": 14,
+      "drug_formulations": 128
     },
-    "net_new_forms": 4992,
-    "batch": "beta52"
+    "net_new_forms": 1362,
+    "batch": "beta53"
   }
 }

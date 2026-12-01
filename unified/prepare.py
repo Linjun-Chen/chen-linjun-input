@@ -123,8 +123,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10052"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.52"'),
+        ("versionCode = 20261101", "versionCode = 10053"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.53"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1771,6 +1771,31 @@ def expansion_mixed_patch(scheme):
 '''
 
 
+def write_exact_prefix_table(source, output):
+    """Allow one missing key only when the complete code is unique in the catalog."""
+    headers = []
+    entries = []
+    for line in source.read_text(encoding="utf-8").splitlines():
+        if line.startswith("#"):
+            headers.append(line)
+        elif line:
+            word, code, _ = line.split("\t")
+            entries.append((code, word))
+    entries.sort()
+
+    aliases = []
+    for index, (code, word) in enumerate(entries):
+        prefix = code[:-1]
+        if len(prefix) < 6:
+            continue
+        if index and entries[index - 1][0].startswith(prefix):
+            continue
+        if index + 1 < len(entries) and entries[index + 1][0].startswith(prefix):
+            continue
+        aliases.append(f"{word}\t{prefix}\t1")
+    save(output, "\n".join(headers + ["# Unique one-key completions."] + aliases) + "\n")
+
+
 def install_exact_dictionary(assets):
     source = HERE / "dictionaries"
     manifest = json.loads((source / "exact-words.json").read_text(encoding="utf-8"))
@@ -1781,6 +1806,7 @@ def install_exact_dictionary(assets):
             raise ValueError(f"Invalid exact lookup dictionary: {spec['file']}")
         verify(source / filename, spec["sha256"])
         shutil.copyfile(source / filename, assets / "rime" / filename)
+        write_exact_prefix_table(source / filename, assets / "rime" / f"suishen_exact_prefix_{scheme}.txt")
     shutil.copyfile(source / "exact-words.json", assets / "licenses/suishen-dictionary/exact-words.json")
     shutil.copyfile(HERE / "keyboard/suishen_exact_words.lua", assets / "rime/lua/suishen_exact_words.lua")
 
@@ -1793,6 +1819,13 @@ def add_exact_words(profile, scheme):
     settings = f'''  suishen_exact_catalog:
     dictionary: ""
     user_dict: suishen_exact_words_{scheme}
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    enable_encoder: false
+  suishen_exact_prefix:
+    dictionary: ""
+    user_dict: suishen_exact_prefix_{scheme}
     db_class: stabledb
     enable_completion: false
     enable_sentence: false

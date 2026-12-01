@@ -3,10 +3,14 @@ local M = {}
 
 function M.init(env)
     env.catalog = Component.TableTranslator(env.engine, "suishen_exact_catalog", "table_translator")
+    if env.engine.schema.config:get_string("suishen_exact_prefix/user_dict") then
+        env.prefixes = Component.TableTranslator(env.engine, "suishen_exact_prefix", "table_translator")
+    end
 end
 
 function M.fini(env)
     if env.catalog then env.catalog:disconnect() end
+    if env.prefixes then env.prefixes:disconnect() end
 end
 
 local function lookup(env)
@@ -19,17 +23,35 @@ local function lookup(env)
     end
     local segment = ctx.composition:back()
     if segment and segment.start == 0 and segment._end == #code and segment:has_tag("abc") then
-        return env.catalog:query(code, segment), #code
+        return code, segment
+    end
+end
+
+local function unseen_candidate(translation, length, seen)
+    for candidate in translation:iter() do
+        if candidate.start == 0 and candidate._end == length and not seen[candidate.text] then
+            return candidate
+        end
     end
 end
 
 function M.func(input, env)
-    local translation, length = lookup(env)
-    if not translation then
+    local code, segment = lookup(env)
+    local translation, is_prefix
+    if segment then
+        translation = env.catalog:query(code, segment)
+        -- TableTranslator can return an exhausted stream even when there is no exact match.
+        if (not translation or translation.exhausted) and env.prefixes then
+            translation = env.prefixes:query(code, segment)
+            is_prefix = true
+        end
+    end
+    if not translation or translation.exhausted then
         for candidate in input:iter() do yield(candidate) end
         return
     end
 
+    local length = #code
     local next_candidate, stream = input:iter()
     local originals, seen = {}, {}
     local protected = 0
@@ -45,17 +67,14 @@ function M.func(input, env)
         end
     end
     local exact
-    for candidate in translation:iter() do
-        if candidate.start == 0 and candidate._end == length and not seen[candidate.text] then
-            exact = candidate
-            break
-        end
+    if not is_prefix or protected < 7 then
+        exact = unseen_candidate(translation, length, seen)
     end
 
-    if exact and protected == 7 and originals[7]:get_genuine().type == "completion" then
+    if exact and not is_prefix and protected == 7 and originals[7]:get_genuine().type == "completion" then
         -- An exact spelling can use one place ahead of the trailing prediction.
         protected = 6
-    elseif exact and protected == 3 and originals[1]:get_genuine().type == "sentence"
+    elseif exact and not is_prefix and protected == 3 and originals[1]:get_genuine().type == "sentence"
         and originals[2]:get_genuine().type == "sentence" then
         local third = originals[3]
         if third:get_genuine().type == "sentence" or third._end < length then
