@@ -178,3 +178,70 @@ math-guard	x²给我	x²给我。
 math-guard	x 加 y 等于 z 等于二。	x 加 y 等于 z 等于二。
 math-guard	x 的 100 次方。	x 的 100 次方。
 math-guard	two to the power of 2.5.	two to the power of 2.5.
+math	的平方	²
+math	的 平方。	²
+math	的立方。	³
+math	的四次方	⁴
+math	的负二次方	⁻²
+math	平方符号	²
+math	立方符号	³
+math	上标二	²
+math	上標 3	³
+math	superscript two	²
+math	Superscript 3.	³
+math	三分之二	2/3
+math	百位留空	百位留空。
+math	二十三分之二十一	21/23
+math	四分之三加八分之一	3/4+1/8
+math	二除以三分之一	2÷(1/3)
+math	四分之一乘二	1/4×2
+math	二乘以负五分之三	2×(−3/5)
+math	五分之二的平方	(2/5)²
+math	三分之一的负二次方	(1/3)⁻²
+math	根号六分之一	√(1/6)
+math	two thirds.	2/3
+math	one half	1/2
+math	three halves	3/2
+math	three quarters plus one eighth	3/4+1/8
+math	one divided by three fifths	1÷(3/5)
+math	three times 2 fourths	3×(2/4)
+math	two thirds squared	(2/3)²
+math	左括号二加三右括号的平方	(2+3)²
+math	三乘以左括号二加四右括号	3×(2+4)
+math	（x加1）的平方	(x+1)²
+math	左括號負二右括號的平方	(−2)²
+math	算式是左括号四减一右括号的三次方。	算式是 (4−1)³
+math	左括号二乘左括号三加四右括号右括号的平方	(2×(3+4))²
+math	左括号三减二右括号等于一	(3−2)=1
+math	根号左括号九加十六右括号	√(9+16)
+math	open parenthesis two plus one close parenthesis squared	(2+1)²
+math	two times left parenthesis three plus four right parenthesis	2×(3+4)
+math	左括号 x plus 二右括号 cubed	(x+2)³
+math	2的负三次方	2⁻³
+math	x 的負 十二 次方	x⁻¹²
+math	左括号三加四右括号的负二次方	(3+4)⁻²
+math	five to the power of negative two	5⁻²
+math	x to the power of -3 plus two	x⁻³+2
+math-guard	平方	平方。
+math-guard	立方米	立方米。
+math-guard	我们讨论「的平方」。	我们讨论「的平方」。
+math-guard	我只说了平方符号。	我只说了平方符号。
+math-guard	有三分之二的成员到了。	有三分之二的成员到了。
+math-guard	矩形的面积是二十平方厘米。	矩形的面积是二十平方厘米。
+math-guard	占了二十五分之二十三。	占了二十五分之二十三。
+math-guard	把左括号放在这里。	把左括号放在这里。
+math-guard	左括号二加三	左括号二加三。
+math-guard	二加三右括号	二加三右括号。
+math-guard	左括号二等于三右括号	左括号二等于三右括号。
+math-guard	左括号右括号	左括号右括号。
+math-guard	零分之二	零分之二。
+math-guard	三分之二点五	三分之二点五。
+math-guard	二的负一百次方	二的负一百次方。
+math-guard	根号二的负二次方	根号二的负二次方。
+math-guard	I waited one second.	I waited one second.
+math-guard	two thirds of the hallway	two thirds of the hallway
+math-guard	one thirds	one thirds
+math-guard	two half	two half
+math-guard	two halfs	two halfs
+math-guard	left parenthesis two plus	left parenthesis two plus
+math-guard	what is two thirds?	what is two thirds?

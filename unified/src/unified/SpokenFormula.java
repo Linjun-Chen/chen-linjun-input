@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 package com.osfans.trime.unified;
 
+import java.util.List;
 import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
@@ -8,13 +9,15 @@ import java.util.regex.Pattern;
 /** Renders a complete spoken expression when the user formats the transcript. */
 final class SpokenFormula {
     private static final String DIGITS = "零一二三四五六七八九";
+    private static final String SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
     private static final String NONZERO = "[一二两三四五六七八九]";
     private static final String INTEGER = "(?:[0-9]+|" + NONZERO + "?十" + NONZERO + "?|[" + DIGITS + "〇两])";
     private static final String[] ENGLISH_NUMBERS = {
         "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"
     };
-    private static final String NUMBER = INTEGER + "(?:[.．点][0-9" + DIGITS + "〇]+)?|"
-        + String.join("|", ENGLISH_NUMBERS);
+    private static final String ENGLISH_NUMBER = String.join("|", ENGLISH_NUMBERS);
+    private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
+    private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_NUMBER;
     private static final Pattern HEADING = Pattern.compile("(?:公式|算式|方程)[ \\t]*(?:是|为|[:：])");
     private static final Pattern SPOKEN = Pattern.compile("[\\p{IsHan}]|[A-Za-z]{2,}");
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
@@ -22,10 +25,25 @@ final class SpokenFormula {
     private static final Pattern NEGATIVE = Pattern.compile("负|負|negative(?![A-Za-z])|[−-]", Pattern.CASE_INSENSITIVE);
     private static final Pattern RADICAL = Pattern.compile("根号|根號|square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern POWER = Pattern.compile("(?:的[ \\t]*)?(?:平方|立方|(" + INTEGER + ")"
+    private static final Pattern POWER = Pattern.compile("(?:的[ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
         + "[ \\t]*次方)|squared(?![A-Za-z])|cubed(?![A-Za-z])"
-        + "|to[ \\t]+the[ \\t]+power[ \\t]+of[ \\t]+(" + NUMBER + ")(?![A-Za-z])"
-        + "|[⁰¹²³⁴⁵⁶⁷⁸⁹]+", Pattern.CASE_INSENSITIVE);
+        + "|to[ \\t]+the[ \\t]+power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER + "))(?![A-Za-z])"
+        + "|⁻?[" + SUPERSCRIPTS + "]+", Pattern.CASE_INSENSITIVE);
+    private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern OPEN = Pattern.compile("左括[号號]|[（(]|(?:open|left)[ \\t]+parenthesis(?![A-Za-z])",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthesis(?![A-Za-z])",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
+        + INTEGER + ")(?![0-9]|" + DECIMAL + ")");
+    private static final List<String> DENOMINATORS = List.of("half", "third", "fourth", "fifth", "sixth",
+        "seventh", "eighth", "ninth", "tenth");
+    private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|" + ENGLISH_NUMBER
+        + ")[ \\t]+(half|halves|(?:quarter|" + String.join("|", DENOMINATORS.subList(1, DENOMINATORS.size())) + ")s?)(?![A-Za-z0-9_])",
+        Pattern.CASE_INSENSITIVE);
     private static final Pattern OPERATOR = Pattern.compile(
         "(加上?|plus(?![A-Za-z])|[+＋])"
         + "|(减去?|減去?|minus(?![A-Za-z])|[-−－])"
@@ -58,50 +76,89 @@ final class SpokenFormula {
         if (end <= start) return text;
         String input = text.substring(start, end);
         if (!SPOKEN.matcher(input).find()) return text;
+        if (label.isEmpty()) {
+            if (SQUARE_SYMBOL.matcher(input).matches()) return "²";
+            if (CUBE_SYMBOL.matcher(input).matches()) return "³";
+            Matcher power = POWER.matcher(input);
+            if (input.startsWith("的") && power.matches()) {
+                String exponent = exponent(power);
+                if (exponent != null) return exponent;
+            }
+        }
         SpokenFormula parser = new SpokenFormula(input);
-        String rendered = parser.parse();
-        return rendered == null ? text : label + rendered;
+        String rendered = parser.parse(true);
+        return rendered != null && parser.hasMath && parser.at == input.length() ? label + rendered : text;
     }
 
-    private String parse() {
-        String first = operand();
+    private record Operand(String text, boolean fraction) {
+        String after(char operator) {
+            boolean arithmetic = "+−×÷".indexOf(operator) >= 0;
+            boolean multiplyOrDivide = operator == '×' || operator == '÷';
+            return (arithmetic && text.startsWith("−")) || (multiplyOrDivide && fraction) ? "(" + text + ")" : text;
+        }
+    }
+
+    private String parse(boolean allowComparison) {
+        Operand first = operand();
         if (first == null) return null;
-        StringBuilder result = new StringBuilder(first);
-        boolean comparison = false;
+        StringBuilder result = new StringBuilder(first.text());
         Matcher operator;
         while ((operator = take(OPERATOR)) != null) {
             int group = 1;
             while (operator.group(group) == null) group++;
-            if (comparison && group > 4) return null;
-            comparison |= group > 4;
-            String next = operand();
+            if (group > 4) {
+                if (!allowComparison) return null;
+                allowComparison = false;
+            }
+            Operand next = operand();
             if (next == null) return null;
-            result.append(OPERATORS.charAt(group - 1));
-            if (group <= 4 && next.startsWith("−")) result.append('(').append(next).append(')');
-            else result.append(next);
+            char symbol = OPERATORS.charAt(group - 1);
+            result.append(symbol).append(next.after(symbol));
             hasMath = true;
         }
-        return hasMath && at == expression.length() ? result.toString() : null;
+        return result.toString();
     }
 
-    private String operand() {
+    private Operand operand() {
         boolean negative = take(NEGATIVE) != null;
         boolean radical = take(RADICAL) != null;
-        Matcher atom = take(ATOM);
-        if (atom == null) return null;
-        String base = atom.group(1) == null ? atom.group() : number(atom.group(1));
-        if (base.equalsIgnoreCase("pi") || base.equals("圆周率")) base = "π";
+        boolean grouped = take(OPEN) != null;
+        String base;
+        boolean fraction = false;
+        if (grouped) {
+            String inside = parse(false);
+            if (inside == null || take(CLOSE) == null) return null;
+            base = "(" + inside + ")";
+        } else {
+            Matcher chinese = take(CHINESE_FRACTION);
+            Matcher english = chinese == null ? take(ENGLISH_FRACTION) : null;
+            if (chinese != null) {
+                String denominator = number(chinese.group(1));
+                if (denominator.matches("0+")) return null;
+                base = number(chinese.group(2)) + "/" + denominator;
+                fraction = true;
+            } else if (english != null) {
+                base = englishFraction(english);
+                if (base == null) return null;
+                fraction = true;
+            } else {
+                Matcher atom = take(ATOM);
+                if (atom == null) return null;
+                base = atom.group(1) == null ? atom.group() : number(atom.group(1));
+                if (base.equalsIgnoreCase("pi") || base.equals("圆周率")) base = "π";
+            }
+        }
         Matcher power = take(POWER);
         if (power != null) {
             // A sign or radical combined with a power needs explicit grouping from the speaker.
             if (negative || radical) return null;
             String exponent = exponent(power);
             if (exponent == null) return null;
-            base += exponent;
+            base = (fraction ? "(" + base + ")" : base) + exponent;
         }
-        hasMath |= radical || power != null;
-        if (radical) base = base.length() == 1 ? "√" + base : "√(" + base + ")";
-        return negative ? "−" + base : base;
+        hasMath |= grouped || fraction || radical || power != null;
+        if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
+        return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
 
     private Matcher take(Pattern pattern) {
@@ -112,17 +169,31 @@ final class SpokenFormula {
         return match;
     }
 
+    private static String englishFraction(Matcher match) {
+        String numerator = number(match.group(1));
+        String noun = match.group(2).toLowerCase(Locale.ROOT);
+        boolean plural = noun.endsWith("s");
+        if (plural == numerator.equals("1")) return null;
+        String singular = noun.equals("halves") ? "half" : plural ? noun.substring(0, noun.length() - 1) : noun;
+        if (singular.equals("quarter")) singular = "fourth";
+        return numerator + "/" + (DENOMINATORS.indexOf(singular) + 2);
+    }
+
     private static String exponent(Matcher power) {
         String spoken = power.group().toLowerCase(Locale.ROOT);
         if (spoken.endsWith("平方") || spoken.equals("squared")) return "²";
         if (spoken.endsWith("立方") || spoken.equals("cubed")) return "³";
         String value = power.group(1) != null ? power.group(1) : power.group(2);
         if (value == null) return spoken;
-        String integer = number(value);
+        value = value.trim();
+        Matcher sign = NEGATIVE.matcher(value);
+        boolean negative = sign.lookingAt();
+        String integer = number(negative ? value.substring(sign.end()).trim() : value);
         if (!integer.matches("[0-9]{1,2}")) return null;
-        StringBuilder result = new StringBuilder(integer.length());
+        StringBuilder result = new StringBuilder();
+        if (negative) result.append('⁻');
         for (int index = 0; index < integer.length(); index++) {
-            result.append("⁰¹²³⁴⁵⁶⁷⁸⁹".charAt(integer.charAt(index) - '0'));
+            result.append(SUPERSCRIPTS.charAt(integer.charAt(index) - '0'));
         }
         return result.toString();
     }

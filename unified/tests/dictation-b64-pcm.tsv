@@ -1,0 +1,33 @@
+id	language	kind	spoken	expected
+short-01	zh	formula	的平方	²
+short-02	zh	formula	平方符号	²
+short-03	zh	formula	的立方	³
+short-04	zh	formula	上标二	²
+short-05	en	formula	superscript two	²
+short-06	en	formula	superscript three	³
+fraction-01	zh	formula	三分之二	2/3
+fraction-02	zh	formula	八分之三	3/8
+fraction-03	zh	formula	四分之三加八分之一	3/4+1/8
+fraction-04	zh	formula	二除以三分之一	2÷(1/3)
+fraction-05	zh	formula	五分之二的平方	(2/5)²
+fraction-06	en	formula	two thirds	2/3
+fraction-07	en	formula	three quarters plus one eighth	3/4+1/8
+fraction-08	en	formula	one divided by three fifths	1÷(3/5)
+group-01	zh	formula	左括号二加三右括号的平方	(2+3)²
+group-02	zh	formula	三乘以左括号二加四右括号	3×(2+4)
+group-03	zh	formula	根号左括号九加十六右括号	√(9+16)
+group-04	zh	formula	左括号负二右括号的平方	(−2)²
+group-05	en	formula	open parenthesis two plus one close parenthesis squared	(2+1)²
+group-06	en	formula	two times left parenthesis three plus four right parenthesis	2×(3+4)
+power-01	zh	formula	二的负三次方	2⁻³
+power-02	zh	formula	五的负二次方	5⁻²
+power-03	en	formula	two to the power of negative three	2⁻³
+power-04	en	formula	five to the power of negative two	5⁻²
+guard-01	zh	guard	这套房子有八十平方。	SAME_AS_BASELINE
+guard-02	zh	guard	面积单位是平方厘米。	SAME_AS_BASELINE
+guard-03	zh	guard	三分之二的票还没投。	SAME_AS_BASELINE
+guard-04	zh	guard	左括号里要写上日期。	SAME_AS_BASELINE
+guard-05	zh	guard	这段讲的是负二的平方。	SAME_AS_BASELINE
+guard-06	en	guard	We still need two thirds of the votes.	SAME_AS_BASELINE
+guard-07	en	guard	Write the date in the parentheses.	SAME_AS_BASELINE
+guard-08	en	guard	Two seconds left.	SAME_AS_BASELINE
