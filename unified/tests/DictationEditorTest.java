@@ -28,6 +28,7 @@ public final class DictationEditorTest {
         formulaNotes();
         formulaNotesWithFollowingProse();
         joinedFormulaSuggestions();
+        verbatimRequests();
         misheardOperators();
         interruptedMultiplication();
         spokenNumberReview();
@@ -638,6 +639,25 @@ public final class DictationEditorTest {
             same("reject unit continuations, conflicting scope and literal notes / " + undecided, false,
                 DictationEditor.draft(undecided, null, "", true).formulaSuggestion);
         }
+    }
+
+    private static void verbatimRequests() {
+        for (String raw : new String[]{
+            "保持原文，算式是8加6等于14减号写在封面。",
+            "请保留原文，公式是三的平方等于九。",
+            "按原文抄录：算式是八乘亿等于八。",
+            "逐字记录，算式是10加7等于17。",
+            "請按原文記錄，公式是九除以三等于三。",
+            "Please transcribe verbatim, Google drive.",
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "Google drive=Google Drive", true);
+            same("an explicit verbatim request preserves the draft", raw, draft.formatted);
+            same("an explicit verbatim request offers zero changes", 0, draft.suggestions().size());
+            same("number review does not override an explicit verbatim request", false, draft.canReviewNumbers());
+        }
+        same("a reference to original text can still be followed by a formatted equation",
+            "我准备保留原文的插图，公式是 3²=9。",
+            DictationEditor.draft("我准备保留原文的插图，公式是三的平方等于九。", null, "", true).formatted);
     }
 
     private static void spokenNumberReview() {

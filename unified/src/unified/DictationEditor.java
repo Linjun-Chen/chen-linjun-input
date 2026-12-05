@@ -80,6 +80,10 @@ final class DictationEditor {
     private static final Pattern BRAND = Pattern.compile("(?i)(?<![A-Za-z0-9_@./\\\\-])"
         + "(?:google ?drive|git ?hub|sense ?voice|typeless|rime|onnx|k80 +pro)"
         + "(?![A-Za-z0-9_@/\\\\-]|\\.[A-Za-z0-9])");
+    private static final Pattern VERBATIM_REQUEST = Pattern.compile(
+        "^[ \\t　]*(?:(?:请|請)?[ \\t　]*(?:(?:保持|保留)原文|按原文(?:记录|記錄|抄录|抄錄|复述|複述)"
+        + "|逐字(?:记录|記錄|照录|照錄))|(?i:(?:please[ \\t]+)?(?:keep the original wording|transcribe verbatim)))"
+        + "(?=$|[ \\t　，,。.!！？?：:；;\\r\\n])");
     private static final Pattern ASCII_TOKEN = Pattern.compile("[A-Za-z0-9_@./:\\\\+'%&=#?~!$*-]+");
     private static final Pattern ENGLISH_WORD = Pattern.compile("[A-Za-z]+(?:'[A-Za-z]+)*[.!?]?");
     private static final Pattern ENGLISH_ALIAS = Pattern.compile("[A-Za-z][A-Za-z0-9]*(?:[ \\t]+[A-Za-z0-9]+)*");
@@ -97,7 +101,7 @@ final class DictationEditor {
 
     private static String format(String text, Map<String, String> terms, boolean tidy, boolean normalizeNumbers, boolean mixedSpacing) {
         String edited = applyTerms(text, terms);
-        if (!tidy || quoted(edited)) return edited;
+        if (!tidy || preserveOriginal(edited)) return edited;
         if (FILLER_ONLY.matcher(edited.trim()).matches()) return "";
         String cleaned = HESITATION.matcher(edited).replaceAll("$1");
         cleaned = FILLER.matcher(cleaned).replaceAll("$1").trim();
@@ -155,7 +159,7 @@ final class DictationEditor {
     }
 
     private static String applyTerms(String text, Map<String, String> terms, Map<String, Integer> counts) {
-        if (terms.isEmpty() || quoted(text)) return text;
+        if (terms.isEmpty() || preserveOriginal(text)) return text;
         Map<String, String> flexible = new LinkedHashMap<>();
         for (String source : terms.keySet()) {
             if (!ENGLISH_ALIAS.matcher(source).matches()) continue;
@@ -201,7 +205,8 @@ final class DictationEditor {
         return letter < 128 && Character.isLetterOrDigit(letter);
     }
 
-    private static boolean quoted(String text) {
+    private static boolean preserveOriginal(String text) {
+        if (VERBATIM_REQUEST.matcher(text).lookingAt()) return true;
         return text.codePoints().anyMatch(ch -> ch == 96 || "“”「」『』\"‘".indexOf(ch) >= 0);
     }
 
@@ -473,7 +478,7 @@ final class DictationEditor {
             this.normalizeNumbers = normalizeNumbers;
             this.mixedSpacing = mixedSpacing;
             formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
-            boolean canSuggest = !formatted.isEmpty() && !quoted(raw);
+            boolean canSuggest = !formatted.isEmpty() && !preserveOriginal(raw);
             numberSuggestion = reviewedNumber != null;
             VoicePhraseHints.Change correction = reviewedNumber;
             if (correction == null && canSuggest && tidy && applyTerms(raw, aliases).equals(raw)) {
@@ -486,7 +491,7 @@ final class DictationEditor {
         }
 
         boolean canReviewNumbers() {
-            return tidy && !formulaSuggestion && !quoted(raw) && applyTerms(raw, aliases).equals(raw)
+            return tidy && !formulaSuggestion && !preserveOriginal(raw) && applyTerms(raw, aliases).equals(raw)
                 && SpokenFormula.canRecheckNumber(raw, formatted);
         }
 
