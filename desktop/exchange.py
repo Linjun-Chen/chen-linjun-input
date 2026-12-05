@@ -79,7 +79,7 @@ def filename(db):
     return db + ".userdb.txt"
 
 
-def publish(exchange, local, desktop_id):
+def desktop_payloads(exchange, local, desktop_id):
     payloads = {}
     for db, recipient in FILES.items():
         source = snapshot(local / desktop_id / filename(db), db, native=True)
@@ -89,6 +89,10 @@ def publish(exchange, local, desktop_id):
         data = source.data
         header = f"RIME-SNAPSHOT-SHA256 {sha256(data).hexdigest()}\n".encode("ascii")
         payloads[target] = header + data
+    return payloads
+
+
+def publish_payloads(payloads):
     changed = 0
     for target, payload in payloads.items():
         try:
@@ -108,6 +112,10 @@ def publish(exchange, local, desktop_id):
                 raise OSError("桌面词频写入后的回读不一致")
         changed += 1
     return changed
+
+
+def publish(exchange, local, desktop_id):
+    return publish_payloads(desktop_payloads(exchange, local, desktop_id))
 
 
 def initialize(exchange, local, desktop_id):
@@ -175,8 +183,9 @@ def main():
         if args.exchange.resolve() == args.local_sync.resolve():
             raise ValueError("词频交换目录和 Rime 本机同步目录需要分别指定")
         if args.operation == "sync":
+            payloads = desktop_payloads(args.exchange, args.local_sync, args.desktop_id)
             received = receive(args.exchange, args.local_sync, args.desktop_id)
-            sent = publish(args.exchange, args.local_sync, args.desktop_id)
+            sent = publish_payloads(payloads)
             print(f"已核对，收到手机快照 {received} 份，写入电脑快照 {sent} 份")
             return
         operation = {"init": initialize, "receive": receive, "publish": publish}[args.operation]

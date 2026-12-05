@@ -12,11 +12,22 @@ final class SpokenFormula {
     private static final String DIGITS = "零一二三四五六七八九";
     private static final String SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
     private static final String SUBSCRIPTS = "₀₁₂₃₄₅₆₇₈₉";
+    private static final String PLACE_UNITS = "十百千";
+    private static final int[] PLACE_VALUES = {10, 100, 1000};
     private static final String POWER_PREFIX = "的得地";
     private static final String NONZERO = "[一二两三四五六七八九]";
-    private static final String INTEGER = "(?:[0-9]+|" + NONZERO + "?十" + NONZERO + "?|[" + DIGITS + "〇两])";
+    private static final String ZERO = "[零〇]";
+    private static final String TENS = NONZERO + "十" + NONZERO + "?";
+    private static final String HUNDREDS = NONZERO + "百(?:" + TENS + "|" + ZERO + NONZERO + ")?";
+    private static final String THOUSANDS = NONZERO + "千(?:" + HUNDREDS + "|" + ZERO
+        + "(?:" + TENS + "|" + NONZERO + "))?";
+    private static final String INTEGER = "(?:[0-9]+|" + THOUSANDS + "|" + HUNDREDS + "|" + NONZERO + "?十"
+        + NONZERO + "?|[" + DIGITS + "〇两])";
     private static final String[] ENGLISH_NUMBERS = {
         "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"
+    };
+    private static final String[] ENGLISH_ORDINALS = {
+        "zeroth", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"
     };
     private static final String ENGLISH_NUMBER = String.join("|", ENGLISH_NUMBERS);
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
@@ -26,11 +37,14 @@ final class SpokenFormula {
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
         + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern NEGATIVE = Pattern.compile("负|負|negative(?![A-Za-z])|[−-]", Pattern.CASE_INSENSITIVE);
-    private static final Pattern RADICAL = Pattern.compile("根号|根號|square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
+    private static final Pattern RADICAL = Pattern.compile("根[号號](?:[ \\t　]*下的?)?"
+        + "|square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
-        + "[ \\t]*次方)|squared(?![A-Za-z])|cubed(?![A-Za-z])"
+        + "[ \\t]*次[方幂冪])|squared(?![A-Za-z])|cubed(?![A-Za-z])"
         + "|to[ \\t]+the[ \\t]+power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER + "))(?![A-Za-z])"
+        + "|to[ \\t]+the[ \\t]+((?:negative[ \\t]+)?(?:" + String.join("|", ENGLISH_ORDINALS)
+        + "))[ \\t]+power(?![A-Za-z])"
         + "|⁻?[" + SUPERSCRIPTS + "]+", Pattern.CASE_INSENSITIVE);
     private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
         Pattern.CASE_INSENSITIVE);
@@ -40,6 +54,7 @@ final class SpokenFormula {
     private static final String INDEX_VALUE = "(?:" + INTEGER + "|" + ENGLISH_NUMBER + ")(?![A-Za-z0-9_])";
     private static final Pattern SUBSCRIPT = Pattern.compile(INDEX_MARKER + "(" + INDEX_VALUE + ")",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?[" + SUBSCRIPTS + "]+");
     private static final String WORD_START = "(?<![A-Za-z0-9_])";
     private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + INDEX_VALUE + ")";
     private static final Pattern INDEXED_LETTER = Pattern.compile(WORD_START + "[A-Za-z]" + BEFORE_INDEX,
@@ -58,8 +73,9 @@ final class SpokenFormula {
         + ")(?:[ \\t]+|[-‐‑])(half|halves|(?:quarter|"
         + String.join("|", DENOMINATORS.subList(1, DENOMINATORS.size())) + ")s?)(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern OPERATOR = Pattern.compile(
-        "(加上?|plus(?![A-Za-z])|[+＋])"
+    private static final String PAUSE = "[,，][ \\t　]*";
+    private static final Pattern OPERATOR = Pattern.compile("(?:" + PAUSE + ")?(?:"
+        + "(加上?|plus(?![A-Za-z])|[+＋])"
         + "|(减去?|減去?|minus(?![A-Za-z])|[-−－])"
         + "|(乘以?|times(?![A-Za-z])|multiplied[ \\t]+by(?![A-Za-z])|[×*])"
         + "|(除以|divided[ \\t]+by(?![A-Za-z])|÷)"
@@ -68,7 +84,8 @@ final class SpokenFormula {
         + "|(小于(?:或)?等于|小於(?:或)?等於|不大于|不大於|<=|≤)"
         + "|(等于|等於|equals(?![A-Za-z])|[=＝])"
         + "|(大于|大於|greater[ \\t]+than(?![A-Za-z])|>)"
-        + "|(小于|小於|less[ \\t]+than(?![A-Za-z])|<)", Pattern.CASE_INSENSITIVE);
+        + "|(小于|小於|less[ \\t]+than(?![A-Za-z])|<))"
+        + "(?:[ \\t　]*" + PAUSE + ")?", Pattern.CASE_INSENSITIVE);
     private static final String OPERATORS = "+−×÷≠≥≤=><";
 
     private final String expression;
@@ -193,10 +210,14 @@ final class SpokenFormula {
             }
         }
         Matcher subscript = take(SUBSCRIPT);
+        Matcher writtenSubscript = subscript == null ? take(WRITTEN_SUBSCRIPT) : null;
         if (subscript != null) {
             String index = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
             if (index == null) return null;
             base = (fraction ? "(" + base + ")" : base) + index;
+            fraction = false;
+        } else if (writtenSubscript != null) {
+            base = (fraction ? "(" + base + ")" : base) + writtenSubscript.group();
             fraction = false;
         }
         Matcher power = take(POWER);
@@ -207,7 +228,7 @@ final class SpokenFormula {
             if (exponent == null) return null;
             base = (fraction ? "(" + base + ")" : base) + exponent;
         }
-        hasMath |= grouped || fraction || radical || subscript != null || power != null;
+        hasMath |= grouped || fraction || radical || subscript != null || writtenSubscript != null || power != null;
         if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
@@ -234,7 +255,9 @@ final class SpokenFormula {
         String spoken = power.group().toLowerCase(Locale.ROOT);
         if (spoken.endsWith("平方") || spoken.equals("squared")) return "²";
         if (spoken.endsWith("立方") || spoken.equals("cubed")) return "³";
-        String value = power.group(1) != null ? power.group(1) : power.group(2);
+        String value = power.group(1);
+        if (value == null) value = power.group(2);
+        if (value == null) value = power.group(3);
         if (value == null) return spoken;
         value = value.trim();
         Matcher sign = NEGATIVE.matcher(value);
@@ -255,17 +278,33 @@ final class SpokenFormula {
 
     private static String number(String value) {
         for (int index = 0; index < ENGLISH_NUMBERS.length; index++) {
-            if (value.equalsIgnoreCase(ENGLISH_NUMBERS[index])) return Integer.toString(index);
+            if (value.equalsIgnoreCase(ENGLISH_NUMBERS[index]) || value.equalsIgnoreCase(ENGLISH_ORDINALS[index])) {
+                return Integer.toString(index);
+            }
         }
-        int tens = value.indexOf('十');
         StringBuilder result = new StringBuilder(value.length());
-        if (tens >= 0) {
-            result.append(tens == 0 ? '1' : digit(value.charAt(tens - 1)));
-            if (value.length() == tens + 1 || "点.．".indexOf(value.charAt(tens + 1)) >= 0) result.append('0');
-        }
-        for (int index = tens + 1; index < value.length(); index++) {
+        int point = 0;
+        while (point < value.length() && "点.．".indexOf(value.charAt(point)) < 0) point++;
+        int sum = 0;
+        for (int index = 0; index < point; index++) {
             char current = value.charAt(index);
-            result.append("点.．".indexOf(current) >= 0 ? '.' : digit(current));
+            int place = PLACE_UNITS.indexOf(current);
+            if (place < 0) {
+                result.append(digit(current));
+            } else {
+                int coefficient = result.length() == 0 ? 1 : result.charAt(result.length() - 1) - '0';
+                sum += coefficient * PLACE_VALUES[place];
+                result.setLength(0);
+            }
+        }
+        if (sum != 0) {
+            if (result.length() != 0) sum += result.charAt(result.length() - 1) - '0';
+            result.setLength(0);
+            result.append(sum);
+        }
+        if (point < value.length()) {
+            result.append('.');
+            for (int index = point + 1; index < value.length(); index++) result.append(digit(value.charAt(index)));
         }
         return result.toString();
     }

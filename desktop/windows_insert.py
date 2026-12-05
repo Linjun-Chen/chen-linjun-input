@@ -1,5 +1,5 @@
 # SPDX-License-Identifier: MIT
-"""Insert a reviewed draft at a native Windows editor's focused caret."""
+"""Listen for dictation shortcuts and insert a reviewed draft at a native Windows caret."""
 
 import ctypes as c
 from ctypes import wintypes as w
@@ -12,6 +12,7 @@ WIN = c.WinDLL("user32", use_last_error=True)
 KERNEL = c.WinDLL("kernel32", use_last_error=True)
 MOD_ALT_CONTROL_NOREPEAT = 0x4003
 HOTKEY_ID = 1
+RECORD_HOTKEY_ID = 2
 WM_HOTKEY, WM_QUIT = 0x0312, 0x0012
 EM_REPLACESEL = 0x00C2
 ES_MULTILINE, ES_PASSWORD, ES_READONLY = 0x0004, 0x0020, 0x0800
@@ -102,30 +103,38 @@ def insert_draft(target, text):
                                   0x0022, 300, c.byref(result)))
 
 
-class InsertShortcut:
-    def __init__(self):
+class DictationShortcuts:
+    def __init__(self, *, insert, record):
         self.events = SimpleQueue()
+        self.record_events = SimpleQueue()
+        requested = {}
+        if insert:
+            requested[HOTKEY_ID] = "D"
+        if record:
+            requested[RECORD_HOTKEY_ID] = "R"
         ready = Queue(maxsize=1)
-        self.thread = Thread(target=self.listen, args=(ready,), daemon=True)
+        self.thread = Thread(target=self.listen, args=(requested, ready), daemon=True)
         self.thread.start()
-        self.identifier, error = ready.get()
-        if error is not None:
-            raise error
+        self.identifier, active = ready.get()
+        self.insert_available = HOTKEY_ID in active
+        self.record_available = RECORD_HOTKEY_ID in active
 
-    def listen(self, ready):
+    def listen(self, requested, ready):
         message = w.MSG()
         peek(c.byref(message), None, 0, 0, 0)
-        if not register(None, HOTKEY_ID, MOD_ALT_CONTROL_NOREPEAT, ord("D")):
-            ready.put((None, c.WinError(c.get_last_error())))
-            return
-        ready.put((current_thread(), None))
+        active = frozenset(hotkey for hotkey, key in requested.items()
+                           if register(None, hotkey, MOD_ALT_CONTROL_NOREPEAT, ord(key)))
+        ready.put((current_thread() if active else None, active))
         try:
-            while get_message(c.byref(message), None, 0, 0) > 0:
-                if message.message == WM_HOTKEY and message.wParam == HOTKEY_ID:
-                    self.events.put(focused_edit())
+            while active and get_message(c.byref(message), None, 0, 0) > 0:
+                if message.message == WM_HOTKEY and message.wParam in active:
+                    queue = self.events if message.wParam == HOTKEY_ID else self.record_events
+                    queue.put(focused_edit())
         finally:
-            unregister(None, HOTKEY_ID)
+            for hotkey in active:
+                unregister(None, hotkey)
 
     def close(self):
-        post_thread(self.identifier, WM_QUIT, 0, 0)
+        if self.identifier is not None and self.thread.is_alive():
+            post_thread(self.identifier, WM_QUIT, 0, 0)
         self.thread.join(timeout=1)

@@ -268,3 +268,30 @@ math-guard	我们得平方一下。	我们得平方一下。
 math-guard	输入下标时先核对。	输入下标时先核对。
 math-guard	x下标一百	x下标一百。
 math-guard	He typed subscript two in Word.	He typed subscript two in Word.
+math	x的平方，等于四。	x²=4
+math	二的平方加，三的平方，等于十三。	2²+3²=13
+math	根号下九等于三。	√9=3
+math	根号下的一百四十四等于十二。	√(144)=12
+math	一百二十三加一等于一百二十四。	123+1=124
+math	两千零三加五等于两千零八。	2003+5=2008
+math	一千零一十减十等于一千。	1010−10=1000
+math	两千三百四十五点六减一等于两千三百四十四点六。	2345.6−1=2344.6
+math	两百分之一乘四等于五十分之一。	1/200×4=1/50
+math	左括号一加二右括号的四次幂。	(1+2)⁴
+math	x的负三次幂。	x⁻³
+math	x to the third power equals eight.	x³=8
+math	a to the negative fifth power.	a⁻⁵
+math	Two to the tenth power.	2¹⁰
+math	x squared, plus y cubed, equals one.	x²+y³=1
+math	a₁等于根号下四十九。	a₁=√(49)
+math-guard	一百二。	一百二。
+math-guard	两千三加二。	两千三加二。
+math-guard	负三的平方。	负三的平方。
+math-guard	根号下四的平方。	根号下四的平方。
+math-guard	根号下。	根号下。
+math-guard	平方公里。	平方公里。
+math-guard	平方、立方是不同的概念。	平方、立方是不同的概念。
+math-guard	x的平方。等于四。	x的平方。等于四。
+math-guard	二，三，四。	二，三，四。
+math-guard	3,024等于三千零二十四。	3,024等于三千零二十四。
+math-guard	x to the fifth powerhouse.	x to the fifth powerhouse.
