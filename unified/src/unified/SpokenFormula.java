@@ -95,6 +95,13 @@ final class SpokenFormula {
         "(?:(?:平方|立方)?(?:公[里尺分斤]|千[米克]|毫[米克升]|厘[米升]|分米|微[米克升]|纳米)"
         + "|美元|美金|港元|欧元|英镑|人民币|分钟|小时|季度|平方米|平方英[尺寸]|摄氏度|华氏度|"
         + "[元块米克升秒分天年月日岁角度个份张页件台套只组倍号人本行段颗条枚])");
+    private static final Pattern QUANTITY_RANGE = Pattern.compile(
+        "(?:到|至|和|或|[~～–])[ \\t　]*(?:" + NUMBER + ")");
+    private static final Pattern PLACED_NOTE = Pattern.compile(
+        "[\\p{IsHan}]{2,8}[扣夹夾贴貼粘印盖蓋搁擱放挂掛标標画畫写寫摆擺留刻压壓]在(?=[\\p{IsHan}]{2})");
+    private static final Pattern SYMBOLIC_OPERAND = Pattern.compile(
+        "(?:[这這那另某]一?[个個]?[数數]|[数數][字值式量]|未知|[变變]量|系[数數]|常[数數]"
+        + "|字母|[正负負大小][数數]|[分小][数數]|根[号號]|表[达達]式|[结結]果)");
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
         + "|(?:[，,][ \\t　]*)?(?=(?:" + FORMULA_LABEL + "))"
         + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|"
@@ -243,8 +250,9 @@ final class SpokenFormula {
         return followup;
     }
 
-    // A possible missing comma is only used in the confirmation flow.
-    private static int unpunctuatedNoteStart(String text, int start, int end) {
+    // A prose clause may begin before a later instruction such as “最后一列”.
+    // Use this boundary only for suggestions the user can confirm.
+    private static int inferredNoteStart(String text, int start, int end) {
         int limit = Math.min(end, start + 160);
         Matcher equals = SPELLED_EQUALITY.matcher(text).region(start, limit);
         if (!equals.find()) return end;
@@ -252,9 +260,20 @@ final class SpokenFormula {
         SpokenFormula result = new SpokenFormula(text.substring(rhs, limit));
         if (result.operand() == null) return end;
         int suffix = rhs + result.at;
-        if (suffix == limit || OPERATOR.matcher(text).region(suffix, end).lookingAt()
-            || QUANTITY_SUFFIX.matcher(text).region(suffix, end).lookingAt()) return end;
-        return JOINED_PROSE.matcher(text).region(suffix, end).lookingAt() ? suffix : end;
+        Matcher pause = PROSE_PAUSE.matcher(text).region(suffix, end);
+        int prose = pause.lookingAt() ? pause.end() : suffix;
+        if (prose >= limit || QUANTITY_SUFFIX.matcher(text).region(prose, end).lookingAt()
+            || QUANTITY_RANGE.matcher(text).region(prose, end).lookingAt()) return end;
+
+        Matcher operator = OPERATOR.matcher(text).region(prose, end);
+        if (operator.lookingAt()) {
+            // A single syllable may start a noun such as 加号 or 乘车证.
+            if (operator.end() != prose + 1 || !PLACED_NOTE.matcher(text).region(prose, end).lookingAt()) return end;
+            int argument = operator.end();
+            if (SYMBOLIC_OPERAND.matcher(text).region(argument, end).lookingAt()
+                || new SpokenFormula(text.substring(argument, limit)).operand() != null) return end;
+        }
+        return JOINED_PROSE.matcher(text).region(prose, end).lookingAt() ? suffix : end;
     }
 
     private static String inferredComma(String text, int start) {
@@ -503,13 +522,13 @@ final class SpokenFormula {
         final int start;
         final int end;
         final String comma;
-        final boolean unpunctuated;
+        final boolean needsBoundaryConfirmation;
 
-        ExpressionSpan(int start, int end, String comma, boolean unpunctuated) {
+        ExpressionSpan(int start, int end, String comma, boolean needsBoundaryConfirmation) {
             this.start = start;
             this.end = end;
             this.comma = comma;
-            this.unpunctuated = unpunctuated;
+            this.needsBoundaryConfirmation = needsBoundaryConfirmation;
         }
 
         String in(String text) {
@@ -538,13 +557,13 @@ final class SpokenFormula {
         int boundary = noteEnd(note, NOTE_BOUNDARY.matcher(note), start);
         int end = equationEnd(note, start, boundary);
         if (label.find()) return null;
-        int unpunctuatedStart = end == boundary ? unpunctuatedNoteStart(note, start, boundary) : end;
-        boolean unpunctuated = unpunctuatedStart < end;
-        end = unpunctuatedStart;
+        int inferred = inferredNoteStart(note, start, boundary);
+        boolean needsBoundaryConfirmation = inferred < end;
+        end = Math.min(end, inferred);
         String comma = end < boundary ? inferredComma(note, end) : "";
         while (start < end && " \t　".indexOf(note.charAt(start)) >= 0) start++;
         while (end > start && " \t　".indexOf(note.charAt(end - 1)) >= 0) end--;
-        return start == end ? null : new ExpressionSpan(start, end, comma, unpunctuated);
+        return start == end ? null : new ExpressionSpan(start, end, comma, needsBoundaryConfirmation);
     }
 
     private static boolean looksLikeFlattenedFraction(String before, String after) {
@@ -617,12 +636,12 @@ final class SpokenFormula {
         if (operator.find()) return null;
         String equation = checkedReading(span.replacing(text, change), Equality.TRUE);
         if (equation == null) return null;
-        return span.unpunctuated ? span.replacement(text, equation, true) : change;
+        return span.needsBoundaryConfirmation ? span.replacement(text, equation, true) : change;
     }
 
     private static VoicePhraseHints.Change suggestJoinedFormula(String text) {
         ExpressionSpan span = singleLabeledExpression(text);
-        if (span == null || !span.unpunctuated) return null;
+        if (span == null || !span.needsBoundaryConfirmation) return null;
         String equation = checkedReading(span.in(text), Equality.TRUE);
         return equation == null ? null : span.replacement(text, equation, true);
     }
