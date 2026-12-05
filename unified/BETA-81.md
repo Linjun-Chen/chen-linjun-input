@@ -26,7 +26,7 @@ Drive 用四份独立快照交换中文和英文的选词记录。Windows 已从
 
 ## 试用验证
 
-- 与 beta.80 用相同起始条件对比。测试机两套拼音的 6 项新快捷输入由 0 项升为 6 项成功。6 项平方和普通词回归通过。
+- 与 beta.80 用相同的空词频起始条件对比。测试机两套拼音的 6 项新快捷输入由 0 项升为 6 项成功。6 项平方和普通词回归通过。独立 Rime 回放检查了 1,000 种次方和下标编码，全部排在首选。
 - 两端用相同的静音合成录音，留出 16 段公式笔记。点「整理」后，算式完整写对的从 0 段增加到 12 段。两端各 24 段普通句的整理输出和旧版一致。真实麦克风和更多说话人仍需实测。
 
 ## English
@@ -43,4 +43,4 @@ In the Windows preview, use **Ctrl+Alt+R** to start and stop recording in a supp
 
 Drive exchanges four Chinese and English learning snapshots. Windows imported two simulated phone snapshots and skipped them on a repeat run. Android background sync requires a signed-in Drive provider and access to the four files. The test phone uses USB. [Drive sync setup](README.md#有-google-账号时试用-drive-自动同步)
 
-The wired device test passed all six new shortcuts across Full Pinyin and Xiaohe. Six existing square and prose checks passed. On both platforms, correct formula spans went from 0 of 16 to 12 of 16 on held-out synthetic recordings. Format output stayed the same for 24 ordinary samples. Physical microphones and additional speakers remain to be tested.
+With fresh learning data in both runs, the wired device test passed all six new shortcuts across Full Pinyin and Xiaohe. Six existing square and prose checks passed. In a separate Rime replay, all 1,000 power and subscript spellings ranked first. On both platforms, correct formula spans went from 0 of 16 to 12 of 16 on held-out synthetic recordings. Format output stayed the same for 24 ordinary samples. Physical microphones and additional speakers remain to be tested.
