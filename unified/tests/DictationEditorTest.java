@@ -268,7 +268,22 @@ public final class DictationEditorTest {
             DictationEditor.draft("根号左，括号9加16又，括号大于等于4。", null, "", true), 0));
         same("traditional brackets can contain spaces around the pause", "公式是 (x+2)³", accept(
             DictationEditor.draft("公式是左，括號x加二又 ， 括號的立方。", null, "", true), 0));
+        String multiply = "四剩左，括号九减五又，括号等于十六。";
+        DictationEditor.Draft product = DictationEditor.draft(multiply, null, "", true);
+        same("grouped multiplication keeps the first draft", multiply, product.raw);
+        same("declining both changes leaves the draft intact", multiply, product.withAcceptedTerms(new BitSet()));
+        same("multiplication and bracket corrections use one review", 1, product.suggestions().size());
+        same("apply both corrections", "4×(9−5)=16", accept(product, 0));
+        same("restore the first draft after applying the suggestion", multiply, product.raw);
+        same("correct only the multiplication when the bracket was recognized", "7×(2+6)>55", accept(
+            DictationEditor.draft("七胜左括号二加六右括号大于五十五。", null, "", true), 0));
+        same("correct traditional multiplication homophones", "7×(2+6)>55", accept(
+            DictationEditor.draft("七勝左括號二加六又，括號大於五十五。", null, "", true), 0));
         for (String control : new String[] {
+            "四剩左，括号九减五右，括号。", "四剩左括号九减五又括号等于。",
+            "「四剩左括号九减五又括号等于十六」", "纸上写着水还剩三升，左括号里还有说明。",
+            "四剩左括号二剩左括号九减五右括号右括号等于三十二。",
+            "四剩左括号左括号九减五又括号又括号等于十六。",
             "Be subscript two.", "Please let A subscript one be subscript two.",
             "A subscript 1+ bee subscript 2 watts.", "A subscript 1 plus beach subscript 2.",
             "A subscript 1+ be subscript 2 plus bee subscript 3.", "A subscript 1+ be subscript 2+",

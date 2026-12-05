@@ -144,6 +144,9 @@ final class SpokenFormula {
         + "|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又" + BRACKET_WORD);
+    private static final Pattern GROUPED_MULTIPLY_HOMOPHONE =
+        Pattern.compile("[剩胜勝](?=" + CHINESE_OPERATOR_JOIN + "左" + BRACKET_WORD + ")");
+    private static final Pattern COMPARISON = Pattern.compile("[=≠≥≤><]");
     private static final Pattern PERCENTAGE = Pattern.compile("百分之[ \\t　]*(" + NUMBER + ")|("
         + NUMBER + ")[ \\t　]*[%％]", Pattern.CASE_INSENSITIVE);
     private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
@@ -629,11 +632,36 @@ final class SpokenFormula {
         if (text.length() > 160) return null;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
-        if (change == null) return null;
+        if (change != null) {
+            String original = text.trim();
+            if (!formatExpression(original).equals(original)) return null;
+            String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
+            if (!formatExpression(alternate).equals(alternate)) return change;
+        }
+        return suggestGroupedMultiplication(text);
+    }
+
+    private static VoicePhraseHints.Change suggestGroupedMultiplication(String text) {
+        Matcher multiply = GROUPED_MULTIPLY_HOMOPHONE.matcher(text);
+        if (!multiply.find()) return null;
+        int start = multiply.start();
+        int end = multiply.end();
+        if (multiply.find()) return null;
+        String spelling = "乘";
+
+        Matcher close = CLOSE_HOMOPHONE.matcher(text);
+        if (close.find()) {
+            int bracket = close.start();
+            if (bracket < end || close.find()) return null;
+            spelling += text.substring(end, bracket) + "右";
+            end = bracket + 1;
+        }
         String original = text.trim();
         if (!formatExpression(original).equals(original)) return null;
-        String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
-        return formatExpression(alternate).equals(alternate) ? null : change;
+        String trial = (text.substring(0, start) + spelling + text.substring(end)).trim();
+        String formatted = formatExpression(trial);
+        if (formatted.equals(trial) || !formatted.contains("×(") || !COMPARISON.matcher(formatted).find()) return null;
+        return new VoicePhraseHints.Change(start, end, text.substring(start, end), spelling);
     }
 
     private static VoicePhraseHints.Change suggestMisheardOperator(String text) {
