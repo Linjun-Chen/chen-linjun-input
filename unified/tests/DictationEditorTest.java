@@ -655,6 +655,9 @@ public final class DictationEditorTest {
             "保持原文算式是19加1等于20。",
             "按原文抄录算式是8加6等于14乘车卡放在桌上。",
             "逐字记录公式是32除以4等于8加号标在下一行。",
+            "请逐字记录公式式13乘以4等于52。",
+            "保持原文算式6加9等于15。",
+            "按原文抄录方程为二的平方等于四。",
             "Please transcribe verbatim, Google drive.",
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(raw, null, "Google drive=Google Drive", true);
