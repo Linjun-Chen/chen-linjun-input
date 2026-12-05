@@ -45,10 +45,10 @@ EDITORIAL_MATH = {
 }
 
 
-def installed_words(apk):
+def installed_words(apk, expected_sha256=REFERENCE_APK):
     """Read only public dictionaries packaged in the pinned QA APK."""
     stock, characters, raw_codes = set(), defaultdict(set), defaultdict(set)
-    verify(apk, REFERENCE_APK)
+    verify(apk, expected_sha256)
     with ZipFile(apk) as package:
         for name in package.namelist():
             if not name.startswith(ASSETS):

@@ -1,0 +1,7220 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-數學名詞-兩岸數學學術名詞 (https://data.gov.tw/dataset/15445, snapshot 2026-12-06).
+# 國家教育研究院-數學名詞-兩岸中小學教科書學術名詞 (https://data.gov.tw/dataset/15444, snapshot 2026-12-06).
+# 國家教育研究院-數學學術名詞 (https://data.gov.tw/dataset/15443, snapshot 2026-12-06).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_academic_math
+version: "2026-12-06"
+sort: by_weight
+columns: [text, code, weight]
+...
+一位时间	yi wei shi jian	1
+一元形式	yi yuan xing shi	1
+一元谓词演算	yi yuan wei ci yan suan	1
+一对多函数表	yi dui duo han shu biao	1
+一拍时间	yi pai shi jian	1
+一次同余	yi ci tong yu	1
+一次枝线	yi ci zhi xian	1
+一次近似	yi ci jin si	1
+一次逼近	yi ci bi jin	1
+一次齐次方程	yi ci qi ci fang cheng	1
+一级公式	yi ji gong shi	1
+一级方法	yi ji fang fa	1
+一维基本形	yi wei ji ben xing	1
+一维点集	yi wei dian ji	1
+一致分布	yi zhi fen bu	1
+一致统计量	yi zhi tong ji liang	1
+一致角速度	yi zhi jiao su du	1
+一致顺序	yi zhi shun xu	1
+一般上导数	yi ban shang dao shu	1
+一般下导数	yi ban xia dao shu	1
+一般二次曲面	yi ban er ci qu mian	1
+一般公理	yi ban gong li	1
+一般公设	yi ban gong she	1
+一般因子	yi ban yin zi	1
+一般有理分数	yi ban you li fen shu	1
+一般正规方程	yi ban zheng gui fang cheng	1
+一般特定化	yi ban te ding hua	1
+一般线性变换	yi ban xian xing bian huan	1
+一般螺旋线	yi ban luo xuan xian	1
+一般语法	yi ban yu fa	1
+一般量	yi ban liang	1
+一般零点	yi ban ling dian	1
+一补数	yi bu shu	1
+一补码	yi bu ma	1
+一阶差分方程	yi jie cha fen fang cheng	1
+一阶方程	yi jie fang cheng	1
+一阶极点	yi jie ji dian	1
+一阶求导	yi jie qiu dao	1
+一阶泛函演算	yi jie fan han yan suan	1
+一阶积分微分方程	yi jie ji fen wei fen fang cheng	1
+一阶零位	yi jie ling wei	1
+一阶零点	yi jie ling dian	1
+七位数对数	qi wei shu dui shu	1
+七点锥面	qi dian zhui mian	1
+七维空间	qi wei kong jian	1
+七验法	qi yan fa	1
+万有类	wan you lei	1
+三倍器	san bei qi	1
+三倍量公式	san bei liang gong shi	1
+三元一次方程组	san yuan yi ci fang cheng zu	1
+三元三次型	san yuan san ci xing	1
+三元三次式	san yuan san ci shi	1
+三元二次型	san yuan er ci xing	1
+三元二次式	san yuan er ci shi	1
+三元双线性形式	san yuan shuang xian xing xing shi	1
+三元合成	san yuan he cheng	1
+三元四次型	san yuan si ci xing	1
+三元四次式	san yuan si ci shi	1
+三元型	san yuan xing	1
+三元式	san yuan shi	1
+三分之二公式	san fen zhi er gong shi	1
+三切面重点	san qie mian zhong dian	1
+三叶线	san ye xian	1
+三周期函数	san zhou qi han shu	1
+三因子交互作用	san yin zi jiao hu zuo yong	1
+三因子交互影响	san yin zi jiao hu ying xiang	1
+三圆的相似轴	san yuan de xiang si zhou	1
+三对角线方阵	san dui jiao xian fang zhen	1
+三尖点四次线	san jian dian si ci xian	1
+三度割线	san du ge xian	1
+三指针符号	san zhi zhen fu hao	1
+三数组	san shu zu	1
+三杆曲线	san gan qu xian	1
+三极坐标	san ji zuo biao	1
+三次不尽根	san ci bu jin gen	1
+三次体	san ci ti	1
+三次双曲线	san ci shuang qu xian	1
+三次变换	san ci bian huan	1
+三次同调	san ci tong diao	1
+三次抛物线	san ci pao wu xian	1
+三次挠线	san ci nao xian	1
+三次收敛	san ci shou lian	1
+三次曲线的切线割点	san ci qu xian de qie xian ge dian	1
+三次椭圆线	san ci tuo yuan xian	1
+三歧性	san qi xing	1
+三直角三面形	san zhi jiao san mian xing	1
+三直角四边形	san zhi jiao si bian xing	1
+三直角球面三角形	san zhi jiao qiu mian san jiao xing	1
+三线性型	san xian xing xing	1
+三线点素坐标	san xian dian su zuo biao	1
+三线线素坐标	san xian xian su zuo biao	1
+三结点四次线	san jie dian si ci xian	1
+三维偶极子	san wei ou ji zi	1
+三维几何	san wei ji he	1
+三维基本形	san wei ji ben xing	1
+三维汇点	san wei hui dian	1
+三维连续统	san wei lian xu tong	1
+三角余函数	san jiao yu han shu	1
+三角公式	san jiao gong shi	1
+三角分布	san jiao fen bu	1
+三角分配	san jiao fen pei	1
+三角化法	san jiao hua fa	1
+三角多项式	san jiao duo xiang shi	1
+三角定积分	san jiao ding ji fen	1
+三角对称线	san jiao dui chen xian	1
+三角形之边	san jiao xing zhi bian	1
+三角形公理	san jiao xing gong li	1
+三角形性质	san jiao xing xing zhi	1
+三角微分	san jiao wei fen	1
+三角曲线	san jiao qu xian	1
+三角积分	san jiao ji fen	1
+三角级数论	san jiao ji shu lun	1
+三进位数制	san jin wei shu zhi	1
+三进制算术	san jin zhi suan shu	1
+三进制记数法	san jin zhi ji shu fa	1
+三连通曲线	san lian tong qu xian	1
+三重切线	san chong qie xian	1
+三重切面	san chong qie mian	1
+三重割线	san chong ge xian	1
+三重对称	san chong dui chen	1
+三重正交曲面族	san chong zheng jiao qu mian zu	1
+三重比圆	san chong bi yuan	1
+三重相关系数	san chong xiang guan xi shu	1
+三重表达	san chong biao da	1
+三阶差分	san jie cha fen	1
+三项循环	san xiang xun huan	1
+三项递归	san xiang di gui	1
+上估计	shang gu ji	1
+上变差	shang bian cha	1
+上微分系数	shang wei fen xi shu	1
+上界法	shang jie fa	1
+上积分	shang ji fen	1
+上端点	shang duan dian	1
+上纵标集	shang zong biao ji	1
+上闭链	shang bi lian	1
+下变差	xia bian cha	1
+下标式	xia biao shi	1
+下积分	xia ji fen	1
+下端点	xia duan dian	1
+下边界	xia bian jie	1
+下降次序	xia jiang ci xu	1
+下降阶	xia jiang jie	1
+不一致估计量	bu yi zhi gu ji liang	1
+不一致极限	bu yi zhi ji xian	1
+不交互作用控制	bu jiao hu zuo yong kong zhi	1
+不偏临界区域	bu pian lin jie qu yu	1
+不偏估计	bu pian gu ji	1
+不偏性	bu pian xing	1
+不偏统计量	bu pian tong ji liang	1
+不偏误差	bu pian wu cha	1
+不偏重要性抽样	bu pian zhong yao xing chou yang	1
+不兼容形式	bu jian rong xing shi	1
+不兼容方程	bu jian rong fang cheng	1
+不兼容策略	bu jian rong ce lve	1
+不准确数据	bu zhun que shu ju	1
+不动性	bu dong xing	1
+不变体	bu bian ti	1
+不变假设	bu bian jia she	1
+不变元	bu bian yuan	1
+不变关系	bu bian guan xi	1
+不变决策问题	bu bian jue ce wen ti	1
+不变几何对象	bu bian ji he dui xiang	1
+不变函数	bu bian han shu	1
+不变分布函数	bu bian fen bu han shu	1
+不变分解	bu bian fen jie	1
+不变分配函数	bu bian fen pei han shu	1
+不变双线性函数	bu bian shuang xian xing han shu	1
+不变吸引集	bu bian xi yin ji	1
+不变基性质	bu bian ji xing zhi	1
+不变处理	bu bian chu li	1
+不变子代数	bu bian zi dai shu	1
+不变定义	bu bian ding yi	1
+不变对象	bu bian dui xiang	1
+不变导数	bu bian dao shu	1
+不变延拓	bu bian yan tuo	1
+不变式论	bu bian shi lun	1
+不变张量	bu bian zhang liang	1
+不变形式	bu bian xing shi	1
+不变循环	bu bian xun huan	1
+不变微分	bu bian wei fen	1
+不变微分形式	bu bian wei fen xing shi	1
+不变微分方程	bu bian wei fen fang cheng	1
+不变微分算子	bu bian wei fen suan zi	1
+不变性公设	bu bian xing gong she	1
+不变性定理	bu bian xing ding li	1
+不变性性质	bu bian xing xing zhi	1
+不变性群	bu bian xing qun	1
+不变性论题	bu bian xing lun ti	1
+不变损失函数	bu bian sun shi han shu	1
+不变方法	bu bian fang fa	1
+不变方程	bu bian fang cheng	1
+不变曲线	bu bian qu xian	1
+不变格	bu bian ge	1
+不变测地线	bu bian ce di xian	1
+不变点	bu bian dian	1
+不变理想	bu bian li xiang	1
+不变的线性系统	bu bian de xian xing xi tong	1
+不变积分	bu bian ji fen	1
+不变积分法	bu bian ji fen fa	1
+不变系统	bu bian xi tong	1
+不变维数性质	bu bian wei shu xing zhi	1
+不变群	bu bian qun	1
+不变群类	bu bian qun lei	1
+不变补集	bu bian bu ji	1
+不变表达式	bu bian biao da shi	1
+不变边界	bu bian bian jie	1
+不变量方法	bu bian liang fang fa	1
+不变量理论	bu bian liang li lun	1
+不变锥	bu bian zhui	1
+不变集	bu bian ji	1
+不变面	bu bian mian	1
+不可内转的	bu ke nei zhuan de	1
+不可分体	bu ke fen ti	1
+不可分元	bu ke fen yuan	1
+不可分多项式	bu ke fen duo xiang shi	1
+不可分解矩阵	bu ke fen jie ju zhen	1
+不可判定性	bu ke pan ding xing	1
+不可判定环	bu ke pan ding huan	1
+不可复存法	bu ke fu cun fa	1
+不可整除	bu ke zheng chu	1
+不可比较	bu ke bi jiao	1
+不可比较性	bu ke bi jiao xing	1
+不可比集合	bu ke bi ji he	1
+不可积方程	bu ke ji fang cheng	1
+不可移排列	bu ke yi pai lie	1
+不可约代数方程	bu ke yue dai shu fang cheng	1
+不可约分支	bu ke yue fen zhi	1
+不可约对应	bu ke yue dui ying	1
+不可约幺正表现	bu ke yue yao zheng biao xian	1
+不可约性判别准则	bu ke yue xing pan bie zhun ze	1
+不可约性判别法	bu ke yue xing pan bie fa	1
+不可约数	bu ke yue shu	1
+不可约曲体	bu ke yue qu ti	1
+不可约根	bu ke yue gen	1
+不可约的不兼容性	bu ke yue de bu jian rong xing	1
+不可约群	bu ke yue qun	1
+不可约连续统	bu ke yue lian xu tong	1
+不可约集	bu ke yue ji	1
+不可缩短的	bu ke suo duan de	1
+不可行性形式	bu ke xing xing xing shi	1
+不可辨别的	bu ke bian bie de	1
+不可达值	bu ke da zhi	1
+不可达稳定点	bu ke da wen ding dian	1
+不可达边界点	bu ke da bian jie dian	1
+不可逆状态	bu ke ni zhuang tai	1
+不可通约数	bu ke tong yue shu	1
+不可通约线段	bu ke tong yue xian duan	1
+不合冲双切线	bu he chong shuang qie xian	1
+不合格区域	bu he ge qu yu	1
+不合格域	bu he ge yu	1
+不同类项	bu tong lei xiang	1
+不和谐性	bu he xie xing	1
+不和谐排列	bu he xie pai lie	1
+不和谐样本	bu he xie yang ben	1
+不回返状态	bu hui fan zhuang tai	1
+不增函数	bu zeng han shu	1
+不完全体	bu wan quan ti	1
+不完全区组	bu wan quan qu zu	1
+不完全椭圆积分	bu wan quan tuo yuan ji fen	1
+不完全的	bu wan quan de	1
+不完备的	bu wan bei de	1
+不定分析	bu ding fen xi	1
+不定奇异点	bu ding qi yi dian	1
+不定带	bu ding dai	1
+不定度量	bu ding du liang	1
+不定形式	bu ding xing shi	1
+不定算子	bu ding suan zi	1
+不对称子行列式	bu dui chen zi hang lie shi	1
+不对称点型	bu dui chen dian xing	1
+不对称点组	bu dui chen dian zu	1
+不平滑曲线	bu ping hua qu xian	1
+不易散纽结	bu yi san niu jie	1
+不相交元素	bu xiang jiao yuan su	1
+不相交集合	bu xiang jiao ji he	1
+不相关函数	bu xiang guan han shu	1
+不相关变量	bu xiang guan bian liang	1
+不相关系数	bu xiang guan xi shu	1
+不相联	bu xiang lian	1
+不等式图解	bu deng shi tu jie	1
+不等根	bu deng gen	1
+不自由变分	bu zi you bian fen	1
+不良品百分数	bu liang pin bai fen shu	1
+不规则球面三角形	bu gui ze qiu mian san jiao xing	1
+不起作用的约束	bu qi zuo yong de yue shu	1
+不连续函数	bu lian xu han shu	1
+不连续分布	bu lian xu fen bu	1
+不连续分配	bu lian xu fen pei	1
+不连续变量	bu lian xu bian liang	1
+不连续周期运动	bu lian xu zhou qi yun dong	1
+不连续因子	bu lian xu yin zi	1
+不连续振幅	bu lian xu zhen fu	1
+不连续曲面	bu lian xu qu mian	1
+不连续条件	bu lian xu tiao jian	1
+不连续统	bu lian xu tong	1
+不连续群	bu lian xu qun	1
+不连续跳跃	bu lian xu tiao yue	1
+不连续集	bu lian xu ji	1
+不连通的	bu lian tong de	1
+不适合值	bu shi he zhi	1
+不适定的	bu shi ding de	1
+专用指示数码	zhuan yong zhi shi shu ma	1
+丛空间	cong kong jian	1
+丝线模型	si xian mo xing	1
+两两正交	liang liang zheng jiao	1
+两两独立事件	liang liang du li shi jian	1
+两元网格	liang yuan wang ge	1
+两层公式	liang ceng gong shi	1
+两点边界值问题	liang dian bian jie zhi wen ti	1
+两线迭代法	liang xian die dai fa	1
+两难推论	liang nan tui lun	1
+严格三角方阵	yan ge san jiao fang zhen	1
+严格上三角方阵	yan ge shang san jiao fang zhen	1
+严格准凸函数	yan ge zhun tu han shu	1
+严格蕴涵	yan ge yun han	1
+严格递减函数	yan ge di jian han shu	1
+严格递增函数	yan ge di zeng han shu	1
+严约束	yan yue shu	1
+个体经济模型	ge ti jing ji mo xing	1
+中位差	zhong wei cha	1
+中位数组	zhong wei shu zu	1
+中值方法	zhong zhi fang fa	1
+中垂面	zhong chui mian	1
+中央差分	zhong yang cha fen	1
+中央差分求积分公式	zhong yang cha fen qiu ji fen gong shi	1
+中央差分求面积公式	zhong yang cha fen qiu mian ji gong shi	1
+中心仿射空间	zhong xin fang she kong jian	1
+中心信赖区间	zhong xin xin lai qu jian	1
+中心值	zhong xin zhi	1
+中心分解	zhong xin fen jie	1
+中心图形	zhong xin tu xing	1
+中心均值	zhong xin jun zhi	1
+中心子群	zhong xin zi qun	1
+中心对合	zhong xin dui he	1
+中心导数	zhong xin dao shu	1
+中心射线	zhong xin she xian	1
+中心扩张	zhong xin kuo zhang	1
+中心焦点	zhong xin jiao dian	1
+中心系	zhong xin xi	1
+中心表现	zhong xin biao xian	1
+中心透射	zhong xin tou she	1
+中心锥线	zhong xin zhui xian	1
+中心面	zhong xin mian	1
+中性轴	zhong xing zhou	1
+中断趋势	zhong duan qu shi	1
+中曲面	zhong qu mian	1
+中末比	zhong mo bi	1
+中渐屈线	zhong jian qu xian	1
+中点三角形	zhong dian san jiao xing	1
+中点曲线	zhong dian qu xian	1
+中点法	zhong dian fa	1
+中间微分	zhong jian wei fen	1
+中间性公理	zhong jian xing gong li	1
+中间性公设	zhong jian xing gong she	1
+中间收敛	zhong jian shou lian	1
+中间数字	zhong jian shu zi	1
+中间渐屈线	zhong jian jian qu xian	1
+中间积分	zhong jian ji fen	1
+中间群	zhong jian qun	1
+串引号	chuan yin hao	1
+临界可公度性	lin jie ke gong du xing	1
+临界圆	lin jie yuan	1
+临界曲线	lin jie qu xian	1
+临界格	lin jie ge	1
+临界点指数	lin jie dian zhi shu	1
+临界误差	lin jie wu cha	1
+临界顶点	lin jie ding dian	1
+主切线	zhu qie xian	1
+主合成列	zhu he cheng lie	1
+主命题	zhu ming ti	1
+主因子法	zhu yin zi fa	1
+主坐标面	zhu zuo biao mian	1
+主子群列	zhu zi qun lie	1
+主宰固有值	zhu zai gu you zhi	1
+主导数	zhu dao shu	1
+主左理想	zhu zuo li xiang	1
+主常程	zhu chang cheng	1
+主幂零元素	zhu mi ling yuan su	1
+主平方根	zhu ping fang gen	1
+主振荡	zhu zhen dang	1
+主方程	zhu fang cheng	1
+主星形	zhu xing xing	1
+主曲率中心	zhu qu lv zhong xin	1
+主曲率中心曲面	zhu qu lv zhong xin qu mian	1
+主曲率半径	zhu qu lv ban jing	1
+主曲线	zhu qu xian	1
+主次数	zhu ci shu	1
+主正截面	zhu zheng jie mian	1
+主特征标	zhu te zheng biao	1
+主理想环	zhu li xiang huan	1
+主目式	zhu mu shi	1
+主矩阵	zhu ju zhen	1
+主立方根	zhu li fang gen	1
+主范式	zhu fan shi	1
+主范数	zhu fan shu	1
+主表现	zhu biao xian	1
+主要子行列式	zhu yao zi hang lie shi	1
+主要振幅	zhu yao zhen fu	1
+主要效应	zhu yao xiao ying	1
+主观几率	zhu guan ji lv	1
+主规画	zhu gui hua	1
+主计算	zhu ji suan	1
+主记忆器	zhu ji yi qi	1
+主轴变换	zhu zhou bian huan	1
+主辐角	zhu fu jiao	1
+主迭代	zhu die dai	1
+乘数法则	cheng shu fa ze	1
+乘法关系	cheng fa guan xi	1
+乘法法则	cheng fa fa ze	1
+乘法消去法	cheng fa xiao qu fa	1
+乘法逆元素	cheng fa ni yuan su	1
+乘法逆运算	cheng fa ni yun suan	1
+乘积公式	cheng ji gong shi	1
+乙种尖点	yi zhong jian dian	1
+九点逼近	jiu dian bi jin	1
+九点锥线	jiu dian zhui xian	1
+九线锥线	jiu xian zhui xian	1
+九验法	jiu yan fa	1
+乱序排列	luan xu pai lie	1
+乱数的生成	luan shu de sheng cheng	1
+乱数表	luan shu biao	1
+事前估计值	shi qian gu ji zhi	1
+事前分布	shi qian fen bu	1
+事前分配	shi qian fen pei	1
+事后分布	shi hou fen bu	1
+事后分配	shi hou fen pei	1
+二体问题	er ti wen ti	1
+二元三次代数形式	er yuan san ci dai shu xing shi	1
+二元不变式	er yuan bu bian shi	1
+二元二次型	er yuan er ci xing	1
+二元二次式	er yuan er ci shi	1
+二元从配极	er yuan cong pei ji	1
+二元分布	er yuan fen bu	1
+二元分配	er yuan fen pei	1
+二元合成	er yuan he cheng	1
+二元型	er yuan xing	1
+二元堆	er yuan dui	1
+二元射影群	er yuan she ying qun	1
+二元常态分布	er yuan chang tai fen bu	1
+二元常态分配	er yuan chang tai fen pei	1
+二元形式	er yuan xing shi	1
+二元搜索树	er yuan sou suo shu	1
+二元搜索法	er yuan sou suo fa	1
+二元线性代换	er yuan xian xing dai huan	1
+二元随机过程	er yuan sui ji guo cheng	1
+二分性	er fen xing	1
+二分母体	er fen mu ti	1
+二加一地址	er jia yi di zhi	1
+二因子交互作用	er yin zi jiao hu zuo yong	1
+二度割线	er du ge xian	1
+二样本分析	er yang ben fen xi	1
+二次不尽根	er ci bu jin gen	1
+二次变分	er ci bian fen	1
+二次可积函数	er ci ke ji han shu	1
+二次型类	er ci xing lei	1
+二次对偶	er ci dui ou	1
+二次平均误差	er ci ping jun wu cha	1
+二次式	er ci shi	1
+二次形式	er ci xing shi	1
+二次形式对	er ci xing shi dui	1
+二次微分形式	er ci wei fen xing shi	1
+二次微分的轨道	er ci wei fen de gui dao	1
+二次扩张	er ci kuo zhang	1
+二次曲线束	er ci qu xian shu	1
+二次曲线的中心	er ci qu xian de zhong xin	1
+二次曲面主轴	er ci qu mian zhu zhou	1
+二次曲面束	er ci qu mian shu	1
+二次曲面模型	er ci qu mian mo xing	1
+二次曲面的中心	er ci qu mian di zhong xin	1
+二次曲面的主截面	er ci qu mian di zhu jie mian	1
+二次曲面的二焦点弦	er ci qu mian di er jiao dian xian	1
+二次曲面的切锥面	er ci qu mian di qie zhui mian	1
+二次曲面的极点	er ci qu mian di ji dian	1
+二次曲面的母线	er ci qu mian di mu xian	1
+二次曲面的脐点	er ci qu mian di qi dian	1
+二次曲面的轴	er ci qu mian di zhou	1
+二次曲面的顶点	er ci qu mian di ding dian	1
+二次曲面系列	er ci qu mian xi lie	1
+二次柱面	er ci zhu mian	1
+二次泛函	er ci fan han	1
+二次线丛	er ci xian cong	1
+二次近似	er ci jin si	1
+二次逼近	er ci bi jin	1
+二次锥面	er ci zhui mian	1
+二次锥面的准平面	er ci zhui mian di zhun ping mian	1
+二次非剩余	er ci fei sheng yu	1
+二的补码	er de bu ma	1
+二相法	er xiang fa	1
+二级中点法	er ji zhong dian fa	1
+二维分布	er wei fen bu	1
+二维分配	er wei fen pei	1
+二维场	er wei chang	1
+二维系统	er wei xi tong	1
+二维问题	er wei wen ti	1
+二进位分数	er jin wei fen shu	1
+二进位加法器	er jin wei jia fa qi	1
+二进位数	er jin wei shu	1
+二进位数制	er jin wei shu zhi	1
+二进位数字	er jin wei shu zi	1
+二进位标度	er jin wei biao du	1
+二进位格式档	er jin wei ge shi dang	1
+二进位码	er jin wei ma	1
+二进位码的数字	er jin wei ma de shu zi	1
+二进位算术	er jin wei suan shu	1
+二进制反码	er jin zhi fan ma	1
+二进制小数点	er jin zhi xiao shu dian	1
+二进制补码	er jin zhi bu ma	1
+二进制记数法	er jin zhi ji shu fa	1
+二进十进制转换	er jin shi jin zhi zhuan huan	1
+二重乘法	er chong cheng fa	1
+二重代换	er chong dai huan	1
+二重切面	er chong qie mian	1
+二重孤立子	er chong gu li zi	1
+二重幂级数	er chong mi ji shu	1
+二重抽样方案	er chong chou yang fang an	1
+二重抽验方案	er chong chou yan fang an	1
+二重极限	er chong ji xian	1
+二重椭圆几何	er chong tuo yuan ji he	1
+二重求和法	er chong qiu he fa	1
+二重点积	er chong dian ji	1
+二重矢量	er chong shi liang	1
+二重积	er chong ji	1
+二重线	er chong xian	1
+二重透视的	er chong tou shi de	1
+二重面	er chong mian	1
+二阶差分方程	er jie cha fen fang cheng	1
+二项不尽根	er xiang bu jin gen	1
+二项尝试	er xiang chang shi	1
+二项展开式	er xiang zhan kai shi	1
+二项式公式	er xiang shi gong shi	1
+二项式堆积	er xiang shi dui ji	1
+二项式微分	er xiang shi wei fen	1
+二项式曲线	er xiang shi qu xian	1
+二项树	er xiang shu	1
+二项树状模型	er xiang shu zhuang mo xing	1
+二项检验	er xiang jian yan	1
+二项相关	er xiang xiang guan	1
+二项试验	er xiang shi yan	1
+亏损矩阵	kui sun ju zhen	1
+亏损群	kui sun qun	1
+亏缺指数	kui que zhi shu	1
+互余完全椭圆积分	hu yu wan quan tuo yuan ji fen	1
+互余律	hu yu lv	1
+互余运算	hu yu yun suan	1
+互切不变式	hu qie bu bian shi	1
+互切点	hu qie dian	1
+互反代换	hu fan dai huan	1
+互反公式	hu fan gong shi	1
+互反关系	hu fan guan xi	1
+互反函数	hu fan han shu	1
+互反图形	hu fan tu xing	1
+互反对数曲线	hu fan dui shu qu xian	1
+互反形式	hu fan xing shi	1
+互反微分方程	hu fan wei fen fang cheng	1
+互反性	hu fan xing	1
+互反核	hu fan he	1
+互展曲面	hu zhan qu mian	1
+互斥几率	hu chi ji lv	1
+互斥性	hu chi xing	1
+互斥集	hu chi ji	1
+互斥集合	hu chi ji he	1
+互相奇异的	hu xiang qi yi de	1
+互积分微分算子	hu ji fen wei fen suan zi	1
+互等边多角形	hu deng bian duo jiao xing	1
+互蕴涵	hu yun han	1
+互补律	hu bu lv	1
+互补松弛性	hu bu song chi xing	1
+互补的事件	hu bu de shi jian	1
+互补的线性集合	hu bu de xian xing ji he	1
+互质多项式	hu zhi duo xiang shi	1
+互逆原理	hu ni yuan li	1
+互逆双线性形式	hu ni shuang xian xing xing shi	1
+互逆定律	hu ni ding lv	1
+五中取二码	wu zhong qu er ma	1
+五次不尽根	wu ci bu jin gen	1
+五球坐标	wu qiu zuo biao	1
+五胞超体	wu bao chao ti	1
+五角十二面体	wu jiao shi er mian ti	1
+五角柱	wu jiao zhu	1
+亚交换群	ya jiao huan qun	1
+亚可换积	ya ke huan ji	1
+亚紧致	ya jin zhi	1
+交互作用因子	jiao hu zuo yong yin zi	1
+交互作用空间	jiao hu zuo yong kong jian	1
+交叉检验	jiao cha jian yan	1
+交叉流	jiao cha liu	1
+交叉范数	jiao cha fan shu	1
+交叉谱密度	jiao cha pu mi du	1
+交叉项	jiao cha xiang	1
+交同态	jiao tong tai	1
+交拟阵	jiao ni zhen	1
+交换乘积	jiao huan cheng ji	1
+交换子理想	jiao huan zi li xiang	1
+交换子的类型	jiao huan zi de lei xing	1
+交换子积	jiao huan zi ji	1
+交换法则	jiao huan fa ze	1
+交换的	jiao huan de	1
+交换矩阵	jiao huan ju zhen	1
+交换算则	jiao huan suan ze	1
+交换算子	jiao huan suan zi	1
+交换群的不变式	jiao huan qun de bu bian shi	1
+交换群的特征	jiao huan qun de te zheng	1
+交换集	jiao huan ji	1
+交接公式	jiao jie gong shi	1
+交织抛物线	jiao zhi pao wu xian	1
+交通密度	jiao tong mi du	1
+交错几何级数	jiao cuo ji he ji shu	1
+交错函数	jiao cuo han shu	1
+交错图	jiao cuo tu	1
+交错张量	jiao cuo zhang liang	1
+交错矩阵	jiao cuo ju zhen	1
+交错积	jiao cuo ji	1
+交错级数判别法	jiao cuo ji shu pan bie fa	1
+交错群	jiao cuo qun	1
+交错行列式	jiao cuo hang lie shi	1
+交错表示	jiao cuo biao shi	1
+交错调和级数	jiao cuo tiao he ji shu	1
+交错量	jiao cuo liang	1
+产出函数	chan chu han shu	1
+产方风险率	chan fang feng xian lv	1
+产生曲面	chan sheng qu mian	1
+产生集	chan sheng ji	1
+人为矢量	ren wei shi liang	1
+人为耗散机制	ren wei hao san ji zhi	1
+人为耗散项法	ren wei hao san xiang fa	1
+人力耗散机制	ren li hao san ji zhi	1
+介中关系	jie zhong guan xi	1
+介中性	jie zhong xing	1
+介中性公理	jie zhong xing gong li	1
+介中性公设	jie zhong xing gong she	1
+从切可展曲面	cong qie ke zhan qu mian	1
+从切面	cong qie mian	1
+从属矩阵范数	cong shu ju zhen fan shu	1
+从配极二次曲面	cong pei ji er ci qu mian	1
+从配极性	cong pei ji xing	1
+从配极锥线	cong pei ji zhui xian	1
+代换定律	dai huan ding lv	1
+代换的次数	dai huan de ci shu	1
+代换规则	dai huan gui ze	1
+代数值	dai shu zhi	1
+代数分歧点	dai shu fen qi dian	1
+代数加法	dai shu jia fa	1
+代数加法器	dai shu jia fa qi	1
+代数变换	dai shu bian huan	1
+代数可展曲面	dai shu ke zhan qu mian	1
+代数同伦	dai shu tong lun	1
+代数同余式	dai shu tong yu shi	1
+代数复体	dai shu fu ti	1
+代数完备	dai shu wan bei	1
+代数对应	dai shu dui ying	1
+代数曲体	dai shu qu ti	1
+代数束	dai shu shu	1
+代数构形	dai shu gou xing	1
+代数流形	dai shu liu xing	1
+代数点	dai shu dian	1
+代数独立	dai shu du li	1
+代数独立基底	dai shu du li ji di	1
+代数独立性	dai shu du li xing	1
+代数独立集	dai shu du li ji	1
+代数的单比特	dai shu de dan bi te	1
+代数的直分解	dai shu de zhi fen jie	1
+代数直纹曲面	dai shu zhi wen qu mian	1
+代数相依性	dai shu xiang yi xing	1
+代数相依集	dai shu xiang yi ji	1
+代数符号	dai shu fu hao	1
+代数类	dai shu lei	1
+代数线丛	dai shu xian cong	1
+代数螺线	dai shu luo xian	1
+代数补余	dai shu bu yu	1
+代数语言	dai shu yu yan	1
+代数重数	dai shu chong shu	1
+代数零位	dai shu ling wei	1
+代数项	dai shu xiang	1
+代表样本	dai biao yang ben	1
+代表点	dai biao dian	1
+以上累积频率分布	yi shang lei ji pin lv fen bu	1
+以下累积频率分布	yi xia lei ji pin lv fen bu	1
+以分割完备化	yi fen ge wan bei hua	1
+任意函数	ren yi han shu	1
+任意原点	ren yi yuan dian	1
+任意参数	ren yi can shu	1
+任意平均数	ren yi ping jun shu	1
+任意网格	ren yi wang ge	1
+仿兼容逻辑	fang jian rong luo ji	1
+仿凸集	fang tu ji	1
+仿复数	fang fu shu	1
+仿射全曲率	fang she quan qu lv	1
+仿射几何	fang she ji he	1
+仿射叠合	fang she die he	1
+仿射性	fang she xing	1
+仿射流形	fang she liu xing	1
+仿射独立	fang she du li	1
+仿射环	fang she huan	1
+仿射联系几何学	fang she lian xi ji he xue	1
+仿射轴	fang she zhou	1
+仿紧致	fang jin zhi	1
+优先法	you xian fa	1
+优加性	you jia xing	1
+优加性函数	you jia xing han shu	1
+优势固有值	you shi gu you zhi	1
+优化应用	you hua ying yong	1
+优化水准	you hua shui zhun	1
+优化特征	you hua te zheng	1
+优化特性	you hua te xing	1
+优控函数	you kong han shu	1
+优控化	you kong hua	1
+优控级数	you kong ji shu	1
+优胜率	you sheng lv	1
+优调和边界值	you tiao he bian jie zhi	1
+传染分布	chuan ran fen bu	1
+传统逻辑学	chuan tong luo ji xue	1
+传递关系	chuan di guan xi	1
+传递动力方程	chuan di dong li fang cheng	1
+传递方程	chuan di fang cheng	1
+传递误差	chuan di wu cha	1
+伪相关	wei xiang guan	1
+估计器	gu ji qi	1
+估计方程	gu ji fang cheng	1
+估计理论	gu ji li lun	1
+伴随偏微分方程	ban sui pian wei fen fang cheng	1
+伴随变换	ban sui bian huan	1
+伴随变量	ban sui bian liang	1
+伴随多项式	ban sui duo xiang shi	1
+伴随差分方程	ban sui cha fen fang cheng	1
+伴随微分式	ban sui wei fen shi	1
+伴随方程	ban sui fang cheng	1
+伴随曲线	ban sui qu xian	1
+伴随矢量空间	ban sui shi liang kong jian	1
+伴随积分方程	ban sui ji fen fang cheng	1
+伴随空间	ban sui kong jian	1
+伴随线性变换	ban sui xian xing bian huan	1
+伴随线性微分方程	ban sui xian xing wei fen fang cheng	1
+伴随群	ban sui qun	1
+伴随边界值问题	ban sui bian jie zhi wen ti	1
+伴随问题	ban sui wen ti	1
+伸张比	shen zhang bi	1
+伸缩比	shen suo bi	1
+伸长度	shen chang du	1
+伸长曲面	shen chang qu mian	1
+位势分布	wei shi fen bu	1
+位势分配	wei shi fen pei	1
+位势积分	wei shi ji fen	1
+位移函数	wei yi han shu	1
+位移变换矩阵	wei yi bian huan ju zhen	1
+位移时间图	wei yi shi jian tu	1
+位移法	wei yi fa	1
+位移算子	wei yi suan zi	1
+位置函数	wei zhi han shu	1
+位置强度公式	wei zhi qiang du gong shi	1
+位置检验	wei zhi jian yan	1
+低准质理想	di zhun zhi li xiang	1
+低峰态	di feng tai	1
+低峰态分布	di feng tai fen bu	1
+低峰态分配	di feng tai fen pei	1
+低度相关	di du xiang guan	1
+低松弛法	di song chi fa	1
+低质理想	di zhi li xiang	1
+佐藤超函数	zuo teng chao han shu	1
+体完备化	ti wan bei hua	1
+体心格	ti xin ge	1
+体积元素	ti ji yuan su	1
+余三角函数	yu san jiao han shu	1
+余乘积	yu cheng ji	1
+余事件	yu shi jian	1
+余变分	yu bian fen	1
+余基底	yu ji di	1
+余对数	yu dui shu	1
+余弦变换	yu xian bian huan	1
+余弦圆	yu xian yuan	1
+余弦级数	yu xian ji shu	1
+余弦规则	yu xian gui ze	1
+余曲面	yu qu mian	1
+余极限	yu ji xian	1
+余法线	yu fa xian	1
+余特征	yu te zheng	1
+余生成元	yu sheng cheng yuan	1
+余瘦集	yu shou ji	1
+余矢函数	yu shi han shu	1
+余矢量	yu shi liang	1
+余空间	yu kong jian	1
+余纬度	yu wei du	1
+余补律	yu bu lv	1
+余补方程	yu bu fang cheng	1
+余补波	yu bu bo	1
+余补误差函数	yu bu wu cha han shu	1
+余角恒等式	yu jiao heng deng shi	1
+余辐角定理	yu fu jiao ding li	1
+余链环	yu lian huan	1
+余项函数	yu xiang han shu	1
+作业研究	zuo ye yan jiu	1
+例外整数	li wai zheng shu	1
+例外方向	li wai fang xiang	1
+例外曲体	li wai qu ti	1
+例外点	li wai dian	1
+依存函数	yi cun han shu	1
+依存系数	yi cun xi shu	1
+俘获截面	fu huo jie mian	1
+保向映射	bao xiang ying she	1
+保存容量	bao cun rong liang	1
+保存矩阵	bao cun ju zhen	1
+保序同态	bao xu tong tai	1
+保形状函数	bao xing zhuang han shu	1
+保形联系空间	bao xing lian xi kong jian	1
+保积映射	bao ji ying she	1
+保角参数	bao jiao can shu	1
+保角变换	bao jiao bian huan	1
+保角射影法	bao jiao she ying fa	1
+保角曲率	bao jiao qu lv	1
+保角极小曲面	bao jiao ji xiao qu mian	1
+保角等价	bao jiao deng jia	1
+保角表现	bao jiao biao xian	1
+保角连通空间	bao jiao lian tong kong jian	1
+保距映射	bao ju ying she	1
+信号辨识	xin hao bian shi	1
+信号长度	xin hao chang du	1
+信息函数	xin xi han shu	1
+信息回收	xin xi hui shou	1
+信息寄存器	xin xi ji cun qi	1
+信息转储	xin xi zhuan chu	1
+信赖带	xin lai dai	1
+修匀过程	xiu yun guo cheng	1
+修匀进程	xiu yun jin cheng	1
+修正公式	xiu zheng gong shi	1
+修正谱	xiu zheng pu	1
+倍积曲线	bei ji qu xian	1
+倍立方	bei li fang	1
+倍量公式	bei liang gong shi	1
+倒数关系	dao shu guan xi	1
+倒数关系式	dao shu guan xi shi	1
+倒置并矢	dao zhi bing shi	1
+值分布	zhi fen bu	1
+值分布理论	zhi fen bu li lun	1
+值分配	zhi fen pei	1
+值分配理论	zhi fen pei li lun	1
+值域截断	zhi yu jie duan	1
+假分式	jia fen shi	1
+假定公式	jia ding gong shi	1
+假定平均值	jia ding ping jun zhi	1
+假言三段论	jia yan san duan lun	1
+假警报几率	jia jing bao ji lv	1
+假设命题	jia she ming ti	1
+假设子句	jia she zi ju	1
+假设总体	jia she zong ti	1
+假设检定	jia she jian ding	1
+假设点	jia she dian	1
+偏判域	pian pan yu	1
+偏回归方程	pian hui gui fang cheng	1
+偏坠线	pian zhui xian	1
+偏增量	pian zeng liang	1
+偏大密度	pian da mi du	1
+偏导法	pian dao fa	1
+偏小密度	pian xiao mi du	1
+偏差分	pian cha fen	1
+偏序空间	pian xu kong jian	1
+偏微分方程论	pian wei fen fang cheng lun	1
+偏微分法	pian wei fen fa	1
+偏微分系数	pian wei fen xi shu	1
+偏斜分配	pian xie fen pei	1
+偏斜次数分布	pian xie ci shu fen bu	1
+偏斜次数分配	pian xie ci shu fen pei	1
+偏相关比	pian xiang guan bi	1
+偏相关系数的阶	pian xiang guan xi shu de jie	1
+偏超线性枝线	pian chao xian xing zhi xian	1
+偏重图	pian zhong tu	1
+停止准则	ting zhi zhun ze	1
+停止过程	ting zhi guo cheng	1
+停滞时间	ting zhi shi jian	1
+偶分割	ou fen ge	1
+偶切回路	ou qie hui lu	1
+偶对称	ou dui chen	1
+偶然基点	ou ran ji dian	1
+偶然奇异点	ou ran qi yi dian	1
+偶然收敛	ou ran shou lian	1
+允收品质水准	yun shou pin zhi shui zhun	1
+允收域	yun shou yu	1
+元定理	yuan ding li	1
+元素带	yuan su dai	1
+元素的并	yuan su de bing	1
+元素的次数	yuan su de ci shu	1
+元素的迹	yuan su de ji	1
+元语言的	yuan yu yan de	1
+充分估计量	chong fen gu ji liang	1
+充足理由定律	chong zu li you ding lv	1
+先验误差界	xian yan wu cha jie	1
+克拉姆公式	ke la mu gong shi	1
+克拉姆法则	ke la mu fa ze	1
+入射矢量	ru she shi liang	1
+全不变子群列	quan bu bian zi qun lie	1
+全切触	quan qie chu	1
+全双曲型微分方程	quan shuang qu xing wei fen fang cheng	1
+全因子	quan yin zi	1
+全差分方程	quan cha fen fang cheng	1
+全微分形式	quan wei fen xing shi	1
+全微分方程	quan wei fen fang cheng	1
+全微分系数	quan wei fen xi shu	1
+全数检查	quan shu jian cha	1
+全方阵环	quan fang zhen huan	1
+全概率法则	quan gai lv fa ze	1
+全步法	quan bu fa	1
+全称否定判断	quan cheng fou ding pan duan	1
+全称命题	quan cheng ming ti	1
+全称肯定判断	quan cheng ken ding pan duan	1
+全等式	quan deng shi	1
+全等性质	quan deng xing zhi	1
+全等直射	quan deng zhi she	1
+全等类	quan deng lei	1
+全等线段	quan deng xian duan	1
+全系不变式	quan xi bu bian shi	1
+全系不变量	quan xi bu bian liang	1
+全自反性	quan zi fan xing	1
+全距分布	quan ju fen bu	1
+全距分配	quan ju fen pei	1
+全递归函数	quan di gui han shu	1
+八元素	ba yuan su	1
+八分之三法	ba fen zhi san fa	1
+八度音程	ba du yin cheng	1
+八维空间	ba wei kong jian	1
+八进制记数法	ba jin zhi ji shu fa	1
+八面体群	ba mian ti qun	1
+公式认知	gong shi ren zhi	1
+公有垂线	gong you chui xian	1
+公理主义	gong li zhu yi	1
+公理的一致性	gong li de yi zhi xing	1
+公设主义	gong she zhu yi	1
+公设法	gong she fa	1
+公设的独立性	gong she de du li xing	1
+公设系统	gong she xi tong	1
+公设系统的完备性	gong she xi tong de wan bei xing	1
+六十进位制	liu shi jin wei zhi	1
+六十进制分数	liu shi jin zhi fen shu	1
+六十进制角度	liu shi jin zhi jiao du	1
+六次变换	liu ci bian huan	1
+六次方程	liu ci fang cheng	1
+六次曲线	liu ci qu xian	1
+六次线	liu ci xian	1
+六矢量	liu shi liang	1
+六角算图	liu jiao suan tu	1
+六角线网	liu jiao xian wang	1
+六边形网格	liu bian xing wang ge	1
+六边形网络	liu bian xing wang luo	1
+共变分量	gong bian fen liang	1
+共变基矢量	gong bian ji shi liang	1
+共变异数分析	gong bian yi shu fen xi	1
+共变旋量	gong bian xuan liang	1
+共变曲线	gong bian qu xian	1
+共变法	gong bian fa	1
+共变矢量	gong bian shi liang	1
+共变矢量场	gong bian shi liang chang	1
+共奇异线丛	gong qi yi xian cong	1
+共尾部分	gong wei bu fen	1
+共态矢量	gong tai shi liang	1
+共月三角形	gong yue san jiao xing	1
+共极三角形	gong ji san jiao xing	1
+共点算图	gong dian suan tu	1
+共点线	gong dian xian	1
+共点面	gong dian mian	1
+共焦双曲面	gong jiao shuang qu mian	1
+共焦坐标	gong jiao zuo biao	1
+共焦抛物线族	gong jiao pao wu xian zu	1
+共焦抛物面	gong jiao pao wu mian	1
+共焦族	gong jiao zu	1
+共焦曲线	gong jiao qu xian	1
+共焦椭圆面	gong jiao tuo yuan mian	1
+共焦线汇	gong jiao xian hui	1
+共焦锥线	gong jiao zhui xian	1
+共焦锥线族	gong jiao zhui xian zu	1
+共焦锥面	gong jiao zhui mian	1
+共线点	gong xian dian	1
+共线矢量	gong xian shi liang	1
+共轭事前分布族	gong e shi qian fen bu zu	1
+共轭事前分配族	gong e shi qian fen pei zu	1
+共轭二项不尽根	gong e er xiang bu jin gen	1
+共轭交换团	gong e jiao huan tuan	1
+共轭代数曲体	gong e dai shu qu ti	1
+共轭保角表现	gong e bao jiao biao xian	1
+共轭元素类	gong e yuan su lei	1
+共轭全纯	gong e quan chun	1
+共轭凸锥	gong e tu zhui	1
+共轭分割	gong e fen ge	1
+共轭切线	gong e qie xian	1
+共轭变换	gong e bian huan	1
+共轭复数矩阵	gong e fu shu ju zhen	1
+共轭平面	gong e ping mian	1
+共轭并矢	gong e bing shi	1
+共轭弦	gong e xian	1
+共轭弧	gong e hu	1
+共轭径面	gong e jing mian	1
+共轭性	gong e xing	1
+共轭方向	gong e fang xiang	1
+共轭方向搜索法	gong e fang xiang sou suo fa	1
+共轭根数	gong e gen shu	1
+共轭梯度	gong e ti du	1
+共轭焦点	gong e jiao dian	1
+共轭特征	gong e te zheng	1
+共轭直纹曲面	gong e zhi wen qu mian	1
+共轭矢量空间	gong e shi liang kong jian	1
+共轭积分	gong e ji fen	1
+共轭空间	gong e kong jian	1
+共轭算子	gong e suan zi	1
+共轭类	gong e lei	1
+共轭线性	gong e xian xing	1
+共轭线性代换群	gong e xian xing dai huan qun	1
+共轭线性函数	gong e xian xing han shu	1
+共轭线性变换	gong e xian xing bian huan	1
+共轭线性映射	gong e xian xing ying she	1
+共轭线性空间	gong e xian xing kong jian	1
+共轭群	gong e qun	1
+共轭群元素	gong e qun yuan su	1
+共轭虚元素	gong e xu yuan su	1
+共轭虚根	gong e xu gen	1
+共轭虚点	gong e xu dian	1
+共轭虚线	gong e xu xian	1
+共轭虚面	gong e xu mian	1
+共轭转置矩阵	gong e zhuan zhi ju zhen	1
+共轭运算	gong e yun suan	1
+共轴圆柱	gong zhou yuan zhu	1
+共轴圆锥	gong zhou yuan zhui	1
+共轴性	gong zhou xing	1
+共轴线	gong zhou xian	1
+共面点	gong mian dian	1
+共面矢量	gong mian shi liang	1
+共面线	gong mian xian	1
+关系的域	guan xi de yu	1
+关系组图标	guan xi zu tu biao	1
+关联公设	guan lian gong she	1
+关联对应	guan lian dui ying	1
+关连次数	guan lian ci shu	1
+具消去律半群	ju xiao qu lv ban qun	1
+典型基本不变量	dian xing ji ben bu bian liang	1
+典型平均	dian xing ping jun	1
+典型形式	dian xing xing shi	1
+典型相关	dian xing xiang guan	1
+兼容事件	jian rong shi jian	1
+兼容公理	jian rong gong li	1
+兼容公设	jian rong gong she	1
+兼容原则	jian rong yuan ze	1
+兼容性质	jian rong xing zhi	1
+兼容条件	jian rong tiao jian	1
+兼容联系	jian rong lian xi	1
+兼容赋距	jian rong fu ju	1
+兼容逼近	jian rong bi jin	1
+兼容顺序	jian rong shun xu	1
+内乘法	nei cheng fa	1
+内函数	nei han shu	1
+内分比定理	nei fen bi ding li	1
+内分点公式	nei fen dian gong shi	1
+内半次	nei ban ci	1
+内向映射	nei xiang ying she	1
+内回归	nei hui gui	1
+内在不稳定性	nei zai bu wen ding xing	1
+内在导数	nei zai dao shu	1
+内在精度	nei zai jing du	1
+内存全部打印	nei cun quan bu da yin	1
+内存程序	nei cun cheng xu	1
+内幂定理	nei mi ding li	1
+内微分	nei wei fen	1
+内接三角形	nei jie san jiao xing	1
+内接多边形	nei jie duo bian xing	1
+内接多面体	nei jie duo mian ti	1
+内接棱柱	nei jie leng zhu	1
+内接棱锥	nei jie leng zhui	1
+内接长方形	nei jie chang fang xing	1
+内极点	nei ji dian	1
+内核保存器	nei he bao cun qi	1
+内核半径	nei he ban jing	1
+内模型	nei mo xing	1
+内正则集	nei zheng ze ji	1
+内涵定义	nei han ding yi	1
+内涵逻辑	nei han luo ji	1
+内点变换	nei dian bian huan	1
+内积公式	nei ji gong shi	1
+内积空间	nei ji kong jian	1
+内稳定数	nei wen ding shu	1
+内线性化	nei xian xing hua	1
+内蕴几何学	nei yun ji he xue	1
+内蕴坐标	nei yun zuo biao	1
+内蕴微分几何	nei yun wei fen ji he	1
+内蕴方程	nei yun fang cheng	1
+内蕴状态	nei yun zhuang tai	1
+内蕴面积	nei yun mian ji	1
+内调和函数	nei tiao he han shu	1
+内边界条件	nei bian jie tiao jian	1
+内部元素	nei bu yuan su	1
+内部变换	nei bu bian huan	1
+内部枢轴点	nei bu shu zhou dian	1
+内部聚集	nei bu ju ji	1
+内部间断	nei bu jian duan	1
+决定系数	jue ding xi shu	1
+决策元素	jue ce yuan su	1
+决策进程	jue ce jin cheng	1
+净相关	jing xiang guan	1
+准代数闭域	zhun dai shu bi yu	1
+准仿射簇	zhun fang she cu	1
+准保角反射	zhun bao jiao fan she	1
+准保角映射	zhun bao jiao ying she	1
+准充分性	zhun chong fen xing	1
+准内积	zhun nei ji	1
+准凸函数	zhun tu han shu	1
+准凸性	zhun tu xing	1
+准凸泛函	zhun tu fan han	1
+准则函数	zhun ze han shu	1
+准受囿全称量词	zhun shou you quan cheng liang ci	1
+准受囿存在量词	zhun shou you cun zai liang ci	1
+准可微函数	zhun ke wei han shu	1
+准合取式	zhun he qu shi	1
+准合取等值矩阵	zhun he qu deng zhi ju zhen	1
+准周期函数	zhun zhou qi han shu	1
+准周期解	zhun zhou qi jie	1
+准因子	zhun yin zi	1
+准圆周	zhun yuan zhou	1
+准均匀分布	zhun jun yun fen bu	1
+准均匀分配	zhun jun yun fen pei	1
+准均匀收敛	zhun jun yun shou lian	1
+准复体流形	zhun fu ti liu xing	1
+准完全	zhun wan quan	1
+准射影曲体	zhun she ying qu ti	1
+准局部环	zhun ju bu huan	1
+准左连续	zhun zuo lian xu	1
+准常态族	zhun chang tai zu	1
+准幂零元	zhun mi ling yuan	1
+准幂零环	zhun mi ling huan	1
+准平稳流	zhun ping wen liu	1
+准平稳状态	zhun ping wen zhuang tai	1
+准拉丁方阵	zhun la ding fang zhen	1
+准收敛	zhun shou lian	1
+准收缩半群	zhun shou suo ban qun	1
+准曲线	zhun qu xian	1
+准曲面	zhun qu mian	1
+准析取式	zhun xi qu shi	1
+准析取等值矩阵	zhun xi qu deng zhi ju zhen	1
+准根环	zhun gen huan	1
+准桶型空间	zhun tong xing kong jian	1
+准正交多项式	zhun zheng jiao duo xiang shi	1
+准正则	zhun zheng ze	1
+准正则元素	zhun zheng ze yuan su	1
+准正则函数	zhun zheng ze han shu	1
+准正则右理想	zhun zheng ze you li xiang	1
+准正则左理想	zhun zheng ze zuo li xiang	1
+准正则性	zhun zheng ze xing	1
+准正常状态	zhun zheng chang zhuang tai	1
+准正规	zhun zheng gui	1
+准正规族	zhun zheng gui zu	1
+准渐近稳定	zhun jian jin wen ding	1
+准渐近线	zhun jian jin xian	1
+准球面	zhun qiu mian	1
+准相等	zhun xiang deng	1
+准离散谱	zhun li san pu	1
+准稳定分布	zhun wen ding fen bu	1
+准稳定分布律	zhun wen ding fen bu lv	1
+准稳定分配	zhun wen ding fen pei	1
+准稳定分配律	zhun wen ding fen pei lv	1
+准等值函数	zhun deng zhi han shu	1
+准纯粹局部环	zhun chun cui ju bu huan	1
+准线性	zhun xian xing	1
+准线性偏微分方程	zhun xian xing pian wei fen fang cheng	1
+准线性化	zhun xian xing hua	1
+准线性微分方程	zhun xian xing wei fen fang cheng	1
+准线性方程	zhun xian xing fang cheng	1
+准脐方向	zhun qi fang xiang	1
+准范数	zhun fan shu	1
+准蒙地卡罗法	zhun meng di ka luo fa	1
+准补余	zhun bu yu	1
+准解析函数	zhun jie xi han shu	1
+准诣零环	zhun yi ling huan	1
+准语法	zhun yu fa	1
+准质代数	zhun zhi dai shu	1
+准质成分空间	zhun zhi cheng fen kong jian	1
+准质扩张	zhun zhi kuo zhang	1
+准赋范空间	zhun fu fan kong jian	1
+准赋范线性空间	zhun fu fan xian xing kong jian	1
+准辛空间	zhun xin kong jian	1
+准遍历性假设	zhun bian li xing jia she	1
+准随机点	zhun sui ji dian	1
+准随机矩阵	zhun sui ji ju zhen	1
+减半加倍法	jian ban jia bei fa	1
+减根法	jian gen fa	1
+减缩略图	jian suo lve tu	1
+减范法	jian fan fa	1
+凝聚分布	ning ju fen bu	1
+几何不变式	ji he bu bian shi	1
+几何代数学	ji he dai shu xue	1
+几何位差	ji he wei cha	1
+几何加法	ji he jia fa	1
+几何图样	ji he tu yang	1
+几何复体	ji he fu ti	1
+几何学的基础	ji he xue de ji chu	1
+几何平均直径	ji he ping jun zhi jing	1
+几何数论	ji he shu lun	1
+几何比例定律	ji he bi li ding lv	1
+几何积分论	ji he ji fen lun	1
+几何穷举	ji he qiong ju	1
+几何表现	ji he biao xian	1
+几何解释	ji he jie shi	1
+几率乘法	ji lv cheng fa	1
+几率元素	ji lv yuan su	1
+几率失真	ji lv shi zhen	1
+几率微分	ji lv wei fen	1
+几率性误差估计	ji lv xing wu cha gu ji	1
+几率振幅	ji lv zhen fu	1
+几率方法	ji lv fang fa	1
+几率方程	ji lv fang cheng	1
+几率曲线	ji lv qu xian	1
+几率极限	ji lv ji xian	1
+几率样本	ji lv yang ben	1
+几率模型	ji lv mo xing	1
+几率比例抽样	ji lv bi li chou yang	1
+几率法则	ji lv fa ze	1
+几率矢量	ji lv shi liang	1
+几率积分	ji lv ji fen	1
+几率规划	ji lv gui hua	1
+几率预测	ji lv yu ce	1
+凸凹二元函数	tu ao er yuan han shu	1
+凸凹函数	tu ao han shu	1
+凸曲线	tu qu xian	1
+凸曲面	tu qu mian	1
+凸空间	tu kong jian	1
+凸胞腔	tu bao qiang	1
+凸闭包	tu bi bao	1
+出生函数	chu sheng han shu	1
+函数之限制	han shu zhi xian zhi	1
+函数元素	han shu yuan su	1
+函数变换	han shu bian huan	1
+函数变换对	han shu bian huan dui	1
+函数图形	han shu tu xing	1
+函数导数	han shu dao shu	1
+函数微分方程论	han shu wei fen fang cheng lun	1
+函数描图器	han shu miao tu qi	1
+函数族	han shu zu	1
+函数环	han shu huan	1
+函数的值谱	han shu de zhi pu	1
+函数的元素	han shu de yuan su	1
+函数的变差	han shu de bian cha	1
+函数的合成	han shu de he cheng	1
+函数的周期性	han shu de zhou qi xing	1
+函数的图象	han shu de tu xiang	1
+函数的展开	han shu de zhan kai	1
+函数的延拓	han shu de yan tuo	1
+函数的振荡	han shu de zhen dang	1
+函数的杯积	han shu de bei ji	1
+函数的极值	han shu de ji zhi	1
+函数的等距描图	han shu de deng ju miao tu	1
+函数的自然边界	han shu de zi ran bian jie	1
+函数的零位	han shu de ling wei	1
+函数的零点	han shu de ling dian	1
+函数群	han shu qun	1
+函数行列式	han shu hang lie shi	1
+函数计算器	han shu ji suan qi	1
+函数运算	han shu yun suan	1
+分位法	fen wei fa	1
+分割值	fen ge zhi	1
+分割比	fen ge bi	1
+分割点指令	fen ge dian zhi ling	1
+分割点操作	fen ge dian cao zuo	1
+分割点消息	fen ge dian xiao xi	1
+分割矩阵	fen ge ju zhen	1
+分圆函数	fen yuan han shu	1
+分圆方程	fen yuan fang cheng	1
+分块三对角矩阵	fen kuai san dui jiao ju zhen	1
+分块规划	fen kuai gui hua	1
+分块迭代法	fen kuai die dai fa	1
+分子命题	fen zi ming ti	1
+分层分阶抽样法	fen ceng fen jie chou yang fa	1
+分层随机抽样法	fen ceng sui ji chou yang fa	1
+分布不拘	fen bu bu ju	1
+分布函数类	fen bu han shu lei	1
+分布因数	fen bu yin shu	1
+分式代数	fen shi dai shu	1
+分式体	fen shi ti	1
+分式线性代换	fen shi xian xing dai huan	1
+分式线性群	fen shi xian xing qun	1
+分式运算	fen shi yun suan	1
+分式迭代	fen shi die dai	1
+分拆检验	fen chai jian yan	1
+分散函数	fen san han shu	1
+分数指数法	fen shu zhi shu fa	1
+分数部分	fen shu bu fen	1
+分数阶	fen shu jie	1
+分数阶微分	fen shu jie wei fen	1
+分数阶微积分	fen shu jie wei ji fen	1
+分枝切割	fen zhi qie ge	1
+分枝带	fen zhi dai	1
+分枝指令	fen zhi zhi ling	1
+分枝法	fen zhi fa	1
+分枝线	fen zhi xian	1
+分枝限界法	fen zhi xian jie fa	1
+分歧元素	fen qi yuan su	1
+分歧性奇异点	fen qi xing qi yi dian	1
+分歧扩张	fen qi kuo zhang	1
+分歧阶	fen qi jie	1
+分段仿射	fen duan fang she	1
+分段多项式插值	fen duan duo xiang shi cha zhi	1
+分段平滑	fen duan ping hua	1
+分段平滑函数	fen duan ping hua han shu	1
+分段线性迭代	fen duan xian xing die dai	1
+分段解析函数	fen duan jie xi han shu	1
+分段连续	fen duan lian xu	1
+分段连续函数	fen duan lian xu han shu	1
+分段长条图	fen duan chang tiao tu	1
+分比定理	fen bi ding li	1
+分离余链	fen li yu lian	1
+分离公理	fen li gong li	1
+分离公设	fen li gong she	1
+分离区域	fen li qu yu	1
+分离多项式	fen li duo xiang shi	1
+分离常数	fen li chang shu	1
+分离平面	fen li ping mian	1
+分离空间	fen li kong jian	1
+分离系数	fen li xi shu	1
+分离系数形式	fen li xi shu xing shi	1
+分离规则	fen li gui ze	1
+分类统计量	fen lei tong ji liang	1
+分级数据	fen ji shu ju	1
+分级网格	fen ji wang ge	1
+分组体系	fen zu ti xi	1
+分组抽样	fen zu chou yang	1
+分组检定	fen zu jian ding	1
+分组法	fen zu fa	1
+分组误差	fen zu wu cha	1
+分网络	fen wang luo	1
+分裂同态	fen lie tong tai	1
+分裂技巧	fen lie ji qiao	1
+分裂格式	fen lie ge shi	1
+分裂群	fen lie qun	1
+分裂运算	fen lie yun suan	1
+分解求积法	fen jie qiu ji fa	1
+分解预测	fen jie yu ce	1
+分部求和	fen bu qiu he	1
+分配参数	fen pei can shu	1
+分配性	fen pei xing	1
+分配曲线	fen pei qu xian	1
+分量式乘法	fen liang shi cheng fa	1
+分量式收敛	fen liang shi shou lian	1
+分量空间	fen liang kong jian	1
+分阶分层	fen jie fen ceng	1
+分阶抽样	fen jie chou yang	1
+切割线定理	qie ge xian ding li	1
+切向微分法	qie xiang wei fen fa	1
+切向曲率	qie xiang qu lv	1
+切向运动	qie xiang yun dong	1
+切复体	qie fu ti	1
+切断法	qie duan fa	1
+切曲率线	qie qu lv xian	1
+切欧氏空间	qie ou shi kong jian	1
+切点轨迹	qie dian gui ji	1
+切片映射	qie pian ying she	1
+切矢量场	qie shi liang chang	1
+切线坐标	qie xian zuo biao	1
+切线性质	qie xian xing zhi	1
+切线方程序	qie xian fang cheng xu	1
+切线极坐标	qie xian ji zuo biao	1
+切线逼近法	qie xian bi jin fa	1
+切线长度	qie xian chang du	1
+切距圆曲线	qie ju yuan qu xian	1
+划分数	hua fen shu	1
+列存密度	lie cun mi du	1
+列最小值规则	lie zui xiao zhi gui ze	1
+列等价	lie deng jia	1
+列线图	lie xian tu	1
+列联系数	lie lian xi shu	1
+列轴元	lie zhou yuan	1
+刚体位移	gang ti wei yi	1
+刚体运动	gang ti yun dong	1
+初始位移	chu shi wei yi	1
+初始值公式	chu shi zhi gong shi	1
+初始列	chu shi lie	1
+初始区间	chu shi qu jian	1
+初始射线	chu shi she xian	1
+初始相	chu shi xiang	1
+初始表	chu shi biao	1
+初始输入进程	chu shi shu ru jin cheng	1
+初始间隔	chu shi jian ge	1
+初始顶点	chu shi ding dian	1
+初始项	chu shi xiang	1
+初态流形	chu tai liu xing	1
+初等几何学	chu deng ji he xue	1
+初等几率论	chu deng ji lv lun	1
+初等函数的生成	chu deng han shu de sheng cheng	1
+初等同态	chu deng tong tai	1
+初等统计学	chu deng tong ji xue	1
+判别式函数	pan bie shi han shu	1
+判别指令	pan bie zhi ling	1
+判别比	pan bie bi	1
+判定表	pan ding biao	1
+判断样本	pan duan yang ben	1
+到达分布	dao da fen bu	1
+制限优化	zhi xian you hua	1
+制限变分	zhi xian bian fen	1
+制限最优化	zhi xian zui you hua	1
+制限最适化	zhi xian zui shi hua	1
+制限极值	zhi xian ji zhi	1
+制限系统	zhi xian xi tong	1
+刻画定义	ke hua ding yi	1
+前上标	qian shang biao	1
+前向代换	qian xiang dai huan	1
+前向对象	qian xiang dui xiang	1
+前向导数	qian xiang dao shu	1
+前向射线锥	qian xiang she xian zhui	1
+前向差分法	qian xiang cha fen fa	1
+前向差分算子	qian xiang cha fen suan zi	1
+前向式	qian xiang shi	1
+前向式循环	qian xiang shi xun huan	1
+前向插值	qian xiang cha zhi	1
+前向简波	qian xiang jian bo	1
+前导集合	qian dao ji he	1
+前引比例因子	qian yin bi li yin zi	1
+前移算子	qian yi suan zi	1
+前趋图	qian qu tu	1
+前趋集合	qian qu ji he	1
+剔除法	ti chu fa	1
+剖线边沿	pou xian bian yan	1
+剩余值	sheng yu zhi	1
+剩余变异数	sheng yu bian yi shu	1
+剩余因子	sheng yu yin zi	1
+剩余振荡	sheng yu zhen dang	1
+剩余方程	sheng yu fang cheng	1
+剩余相关	sheng yu xiang guan	1
+剩余矢量	sheng yu shi liang	1
+剩余矩阵	sheng yu ju zhen	1
+剩余类次数	sheng yu lei ci shu	1
+剩余类环	sheng yu lei huan	1
+剩余误差	sheng yu wu cha	1
+剩余集	sheng yu ji	1
+副法矢量	fu fa shi liang	1
+副程序	fu cheng xu	1
+副程序库	fu cheng xu ku	1
+割平面	ge ping mian	1
+割线系数	ge xian xi shu	1
+力矩中心	li ju zhong xin	1
+功效函数	gong xiao han shu	1
+加倍公式	jia bei gong shi	1
+加减器	jia jian qi	1
+加减消元法	jia jian xiao yuan fa	1
+加强的条件	jia qiang de tiao jian	1
+加性函数	jia xing han shu	1
+加性分解	jia xing fen jie	1
+加性区间函数	jia xing qu jian han shu	1
+加性算术	jia xing suan shu	1
+加性类	jia xing lei	1
+加权几何指数	jia quan ji he zhi shu	1
+加权函数	jia quan han shu	1
+加权四位码	jia quan si wei ma	1
+加权数系	jia quan shu xi	1
+加权最小平方	jia quan zui xiao ping fang	1
+加权法	jia quan fa	1
+加权码	jia quan ma	1
+加权算术平均	jia quan suan shu ping jun	1
+加权算术指数	jia quan suan shu zhi shu	1
+加权观察	jia quan guan cha	1
+加横运算	jia heng yun suan	1
+加法法则	jia fa fa ze	1
+加法消去法	jia fa xiao qu fa	1
+加法群	jia fa qun	1
+加法逆	jia fa ni	1
+加速参数	jia su can shu	1
+加速迭代法	jia su die dai fa	1
+劣函数	lie han shu	1
+劣加性函数	lie jia xing han shu	1
+劣可加性	lie ke jia xing	1
+劣线性	lie xian xing	1
+动力影响	dong li ying xiang	1
+动力算子	dong li suan zi	1
+包含单调	bao han dan diao	1
+包络函数	bao luo han shu	1
+包络环	bao luo huan	1
+包络空间曲面	bao luo kong jian qu mian	1
+包络设计	bao luo she ji	1
+包络面	bao luo mian	1
+化圆为方	hua yuan wei fang	1
+化约公式	hua yue gong shi	1
+匹配组	pi pei zu	1
+区别记号	qu bie ji hao	1
+区块有向图解	qu kuai you xiang tu jie	1
+区域不变性	qu yu bu bian xing	1
+区域不变性定理	qu yu bu bian xing ding li	1
+区域套	qu yu tao	1
+区域抽样	qu yu chou yang	1
+区域约束	qu yu yue shu	1
+区间值函数	qu jian zhi han shu	1
+区间值扩充	qu jian zhi kuo chong	1
+区间值扩张	qu jian zhi kuo zhang	1
+区间值部分连分式	qu jian zhi bu fen lian fen shi	1
+区间分半法	qu jian fen ban fa	1
+区间图	qu jian tu	1
+区间拓扑	qu jian tuo pu	1
+区间收缩	qu jian shou suo	1
+区间映射	qu jian ying she	1
+区间矢量值函数	qu jian shi liang zhi han shu	1
+区间积分	qu jian ji fen	1
+区间线性规划	qu jian xian xing gui hua	1
+十一点锥线	shi yi dian zhui xian	1
+十一线锥线	shi yi xian zhui xian	1
+十二级纵标格式	shi er ji zong biao ge shi	1
+十二进位数制	shi er jin wei shu zhi	1
+十五进制	shi wu jin zhi	1
+十六胞超体	shi liu bao chao ti	1
+十分位距	shi fen wei ju	1
+十分逼近法	shi fen bi jin fa	1
+十转十六进制转换	shi zhuan shi liu jin zhi zhuan huan	1
+十进制反码	shi jin zhi fan ma	1
+十进制数系	shi jin zhi shu xi	1
+十进制记数法	shi jin zhi ji shu fa	1
+十进制进位	shi jin zhi jin wei	1
+十进数码	shi jin shu ma	1
+十进记数法	shi jin ji shu fa	1
+升中心群列	sheng zhong xin qun lie	1
+升幂排列	sheng mi pai lie	1
+升幂级数	sheng mi ji shu	1
+升阶法	sheng jie fa	1
+升阶行列式	sheng jie hang lie shi	1
+半三次抛物线	ban san ci pao wu xian	1
+半三角型	ban san jiao xing	1
+半不变式	ban bu bian shi	1
+半中轴	ban zhong zhou	1
+半亚循环群	ban ya xun huan qun	1
+半内四分距	ban nei si fen ju	1
+半分方形	ban fen fang xing	1
+半分配律	ban fen pei lv	1
+半单纯	ban dan chun	1
+半单纯群	ban dan chun qun	1
+半双线性形式	ban shuang xian xing xing shi	1
+半变差	ban bian cha	1
+半变量	ban bian liang	1
+半周期解	ban zhou qi jie	1
+半圆积分路径	ban yuan ji fen lu jing	1
+半均匀性	ban jun yun xing	1
+半定变换	ban ding bian huan	1
+半定型	ban ding xing	1
+半定积分形式	ban ding ji fen xing shi	1
+半定算子	ban ding suan zi	1
+半对数坐标纸	ban dui shu zuo biao zhi	1
+半对称联系	ban dui chen lian xi	1
+半局部收敛性	ban ju bu shou lian xing	1
+半局部连通	ban ju bu lian tong	1
+半幅级数	ban fu ji shu	1
+半度量	ban du liang	1
+半开立方体	ban kai li fang ti	1
+半径倒数	ban jing dao shu	1
+半收敛	ban shou lian	1
+半收敛级数	ban shou lian ji shu	1
+半无限体	ban wu xian ti	1
+半显式格式	ban xian shi ge shi	1
+半极小条件	ban ji xiao tiao jian	1
+半正交坐标	ban zheng jiao zuo biao	1
+半正交面	ban zheng jiao mian	1
+半正则变换	ban zheng ze bian huan	1
+半正合函子	ban zheng he han zi	1
+半正定	ban zheng ding	1
+半正定型	ban zheng ding xing	1
+半正矢	ban zheng shi	1
+半正规	ban zheng gui	1
+半泛函	ban fan han	1
+半直径	ban zhi jing	1
+半矩阵	ban ju zhen	1
+半离散逼近	ban li san bi jin	1
+半稳定分布	ban wen ding fen bu	1
+半稳定分配	ban wen ding fen pei	1
+半稳定律	ban wen ding lv	1
+半稳定性	ban wen ding xing	1
+半等价	ban deng jia	1
+半纯函数	ban chun han shu	1
+半纯性圆	ban chun xing yuan	1
+半纯量积	ban chun liang ji	1
+半线性变换	ban xian xing bian huan	1
+半线性变换的转置	ban xian xing bian huan de zhuan zhi	1
+半线性抛物型方程	ban xian xing pao wu xing fang cheng	1
+半线段	ban xian duan	1
+半负定	ban fu ding	1
+半质代数	ban zhi dai shu	1
+半超越函数	ban chao yue han shu	1
+半超越曲线	ban chao yue qu xian	1
+半轨道	ban gui dao	1
+半边公式	ban bian gong shi	1
+半连续函数	ban lian xu han shu	1
+半连续统	ban lian xu tong	1
+半迭代	ban die dai	1
+半逆法	ban ni fa	1
+半马可夫决策过程	ban ma ke fu jue ce guo cheng	1
+协调性方程	xie tiao xing fang cheng	1
+协调性条件	xie tiao xing tiao jian	1
+单一因子论	dan yi yin zi lun	1
+单一地址码	dan yi di zhi ma	1
+单一性定理	dan yi xing ding li	1
+单价分析	dan jia fen xi	1
+单价原理	dan jia yuan li	1
+单位三角形	dan wei san jiao xing	1
+单位下三角矩阵	dan wei xia san jiao ju zhen	1
+单位位移法	dan wei wei yi fa	1
+单位冲量	dan wei chong liang	1
+单位函数	dan wei han shu	1
+单位分布	dan wei fen bu	1
+单位区间	dan wei qu jian	1
+单位圆盘	dan wei yuan pan	1
+单位复数分解	dan wei fu shu fen jie	1
+单位形式	dan wei xing shi	1
+单位振辐	dan wei zhen fu	1
+单位方阵	dan wei fang zhen	1
+单位法矢量	dan wei fa shi liang	1
+单位类	dan wei lei	1
+单位线段	dan wei xian duan	1
+单体乘数	dan ti cheng shu	1
+单体法	dan ti fa	1
+单体胞腔	dan ti bao qiang	1
+单侧分配律	dan ce fen pei lv	1
+单侧可微性	dan ce ke wei xing	1
+单侧多面体	dan ce duo mian ti	1
+单侧导数	dan ce dao shu	1
+单侧差分	dan ce cha fen	1
+单侧极限	dan ce ji xian	1
+单侧格式	dan ce ge shi	1
+单侧流形	dan ce liu xing	1
+单侧移动平均过程	dan ce yi dong ping jun guo cheng	1
+单侧稳定过程	dan ce wen ding guo cheng	1
+单侧统计检定	dan ce tong ji jian ding	1
+单侧连续性	dan ce lian xu xing	1
+单元函数	dan yuan han shu	1
+单列代数	dan lie dai shu	1
+单变量多项式	dan bian liang duo xiang shi	1
+单叶双曲面的最小椭圆	dan ye shuang qu mian di zui xiao tuo yuan	1
+单叶变换	dan ye bian huan	1
+单叶形线	dan ye xing xian	1
+单叶旋转双曲面	dan ye xuan zhuan shuang qu mian	1
+单叶映射	dan ye ying she	1
+单叶环	dan ye huan	1
+单向极限	dan xiang ji xian	1
+单向消息流	dan xiang xiao xi liu	1
+单字长精度	dan zi chang jing du	1
+单字长运算	dan zi chang yun suan	1
+单次抽样检验计划	dan ci chou yang jian yan ji hua	1
+单步过程	dan bu guo cheng	1
+单比特素	dan bi te su	1
+单点边界条件	dan dian bian jie tiao jian	1
+单稳态	dan wen tai	1
+单纯事件	dan chun shi jian	1
+单纯交错函数	dan chun jiao cuo han shu	1
+单纯代数扩张	dan chun dai shu kuo zhang	1
+单纯体	dan chun ti	1
+单纯体扩张	dan chun ti kuo zhang	1
+单纯同调流形	dan chun tong diao liu xing	1
+单纯回路	dan chun hui lu	1
+单纯弧	dan chun hu	1
+单纯曲线	dan chun qu xian	1
+单纯有限群	dan chun you xian qun	1
+单纯李氏环	dan chun li shi huan	1
+单纯特征曲面	dan chun te zheng qu mian	1
+单纯特征标	dan chun te zheng biao	1
+单纯算法	dan chun suan fa	1
+单纯谱	dan chun pu	1
+单调区间函数	dan diao qu jian han shu	1
+单调性原理	dan diao xing yuan li	1
+单调映射	dan diao ying she	1
+单调矩阵	dan diao ju zhen	1
+单调递减量	dan diao di jian liang	1
+单调递增量	dan diao di zeng liang	1
+单调集合函数	dan diao ji he han shu	1
+单边备择假设	dan bian bei ze jia she	1
+单边对立假设	dan bian dui li jia she	1
+单项不尽根	dan xiang bu jin gen	1
+卡方准则	ka fang zhun ze	1
+卡方分布	ka fang fen bu	1
+卡方分配	ka fang fen pei	1
+卡方检定	ka fang jian ding	1
+即时核对	ji shi he dui	1
+卷积变换	juan ji bian huan	1
+压缩中心	ya suo zhong xin	1
+压缩算子	ya suo suan zi	1
+厚子群	hou zi qun	1
+原切模数	yuan qie mo shu	1
+原始调查	yuan shi diao cha	1
+原始迭代	yuan shi die dai	1
+原有系统	yuan you xi tong	1
+原有非线性分解	yuan you fei xian xing fen jie	1
+原点仿射坐标	yuan dian fang she zuo biao	1
+原点的改变	yuan dian de gai bian	1
+原点的移动	yuan dian de yi dong	1
+原码形式	yuan ma xing shi	1
+去中括弧	qu zhong kuo hu	1
+去九法	qu jiu fa	1
+去小括弧	qu xiao kuo hu	1
+去心邻域	qu xin lin yu	1
+参数化法	can shu hua fa	1
+参数变换	can shu bian huan	1
+参数奇异点	can shu qi yi dian	1
+参数导数	can shu dao shu	1
+参数平面	can shu ping mian	1
+参数形式	can shu xing shi	1
+参数影响系数	can shu ying xiang xi shu	1
+参数推估	can shu tui gu	1
+参数方向	can shu fang xiang	1
+参数曲线	can shu qu xian	1
+参数曲面	can shu qu mian	1
+参数点	can shu dian	1
+参数线	can shu xian	1
+参数表现	can shu biao xian	1
+参考坐标系	can kao zuo biao xi	1
+参考尺度	can kao chi du	1
+参考语言	can kao yu yan	1
+参考轴	can kao zhou	1
+参考集	can kao ji	1
+参考面积	can kao mian ji	1
+友摆线	you bai xian	1
+友旋轮线	you xuan lun xian	1
+双下标	shuang xia biao	1
+双二次	shuang er ci	1
+双二次代数方程	shuang er ci dai shu fang cheng	1
+双二次变换	shuang er ci bian huan	1
+双二次形	shuang er ci xing	1
+双二次形式	shuang er ci xing shi	1
+双二次方程	shuang er ci fang cheng	1
+双二次曲线	shuang er ci qu xian	1
+双五元码	shuang wu yuan ma	1
+双五进制	shuang wu jin zhi	1
+双侧替换	shuang ce ti huan	1
+双侧矢量空间	shuang ce shi liang kong jian	1
+双倍位工作单元	shuang bei wei gong zuo dan yuan	1
+双倍位精度	shuang bei wei jing du	1
+双倍位运算	shuang bei wei yun suan	1
+双值算子	shuang zhi suan zi	1
+双切二次曲面	shuang qie er ci qu mian	1
+双切可展曲面	shuang qie ke zhan qu mian	1
+双切曲线	shuang qie qu xian	1
+双切锥线	shuang qie zhui xian	1
+双卵线	shuang luan xian	1
+双参数表示	shuang can shu biao shi	1
+双变式	shuang bian shi	1
+双叶形线	shuang ye xing xian	1
+双叶旋转双曲面	shuang ye xuan zhuan shuang qu mian	1
+双叶线	shuang ye xian	1
+双叶覆盖流形	shuang ye fu gai liu xing	1
+双向差分	shuang xiang cha fen	1
+双向数列	shuang xiang shu lie	1
+双向连续函数	shuang xiang lian xu han shu	1
+双向连续映射	shuang xiang lian xu ying she	1
+双因子论	shuang yin zi lun	1
+双字长精度	shuang zi chang jing du	1
+双字长运算	shuang zi chang yun suan	1
+双对数尺度	shuang dui shu chi du	1
+双对角线	shuang dui jiao xian	1
+双对角线矩阵	shuang dui jiao xian ju zhen	1
+双射影空间	shuang she ying kong jian	1
+双尖点	shuang jian dian	1
+双尾检定	shuang wei jian ding	1
+双层面	shuang ceng mian	1
+双峰分配	shuang feng fen pei	1
+双平面旋转	shuang ping mian xuan zhuan	1
+双平面重点	shuang ping mian zhong dian	1
+双心线	shuang xin xian	1
+双态组件	shuang tai zu jian	1
+双拐结点	shuang guai jie dian	1
+双数列相关比	shuang shu lie xiang guan bi	1
+双数列系数	shuang shu lie xi shu	1
+双曲余切	shuang qu yu qie	1
+双曲偏微分方程	shuang qu pian wei fen fang cheng	1
+双曲变换	shuang qu bian huan	1
+双曲同调	shuang qu tong diao	1
+双曲圆束	shuang qu yuan shu	1
+双曲坐标	shuang qu zuo biao	1
+双曲坐标系	shuang qu zuo biao xi	1
+双曲型	shuang qu xing	1
+双曲型非欧几何学	shuang qu xing fei ou ji he xue	1
+双曲对合	shuang qu dui he	1
+双曲射影	shuang qu she ying	1
+双曲悬链线	shuang qu xuan lian xian	1
+双曲扇形	shuang qu shan xing	1
+双曲抛物挠线	shuang qu pao wu nao xian	1
+双曲挠线	shuang qu nao xian	1
+双曲方程组	shuang qu fang cheng zu	1
+双曲正切	shuang qu zheng qie	1
+双曲正割	shuang qu zheng ge	1
+双曲直射	shuang qu zhi she	1
+双曲直线	shuang qu zhi xian	1
+双曲线汇	shuang qu xian hui	1
+双曲线轨迹	shuang qu xian gui ji	1
+双曲运动	shuang qu yun dong	1
+双曲逆	shuang qu ni	1
+双曲透射	shuang qu tou she	1
+双曲黎曼曲面	shuang qu li man qu mian	1
+双有序集	shuang you xu ji	1
+双有理变换	shuang you li bian huan	1
+双有理对应	shuang you li dui ying	1
+双极因子	shuang ji yin zi	1
+双极坐标	shuang ji zuo biao	1
+双极小曲面	shuang ji xiao qu mian	1
+双极表示	shuang ji biao shi	1
+双枝三次曲线	shuang zhi san ci qu xian	1
+双枝曲线	shuang zhi qu xian	1
+双正交	shuang zheng jiao	1
+双正交关系	shuang zheng jiao guan xi	1
+双正则环	shuang zheng ze huan	1
+双点积	shuang dian ji	1
+双特征性	shuang te zheng xing	1
+双特征线	shuang te zheng xian	1
+双环道三次线	shuang huan dao san ci xian	1
+双直纹面	shuang zhi wen mian	1
+双直角四边形	shuang zhi jiao si bian xing	1
+双直角球面三角形	shuang zhi jiao qiu mian san jiao xing	1
+双纽线函数	shuang niu xian han shu	1
+双纽线坐标	shuang niu xian zuo biao	1
+双线性伴随物	shuang xian xing ban sui wu	1
+双线性关系	shuang xian xing guan xi	1
+双线性变换	shuang xian xing bian huan	1
+双线性积分型	shuang xian xing ji fen xing	1
+双线悬垂	shuang xian xuan chui	1
+双结点	shuang jie dian	1
+双结点四次圆纹曲面	shuang jie dian si ci yuan wen qu mian	1
+双结点四次线	shuang jie dian si ci xian	1
+双角坐标	shuang jiao zuo biao	1
+双转超抛物面	shuang zhuan chao pao wu mian	1
+双轴坐标	shuang zhou zuo biao	1
+双轴对合	shuang zhou dui he	1
+双轴透射	shuang zhou tou she	1
+双边替换	shuang bian ti huan	1
+双边检定	shuang bian jian ding	1
+双边流形	shuang bian liu xing	1
+双连接性规画	shuang lian jie xing gui hua	1
+双连通区域	shuang lian tong qu yu	1
+双连通曲线	shuang lian tong qu xian	1
+双连通面	shuang lian tong mian	1
+双重分布	shuang chong fen bu	1
+双重回代	shuang chong hui dai	1
+双重密切面	shuang chong mi qie mian	1
+双重对称	shuang chong dui chen	1
+双阶化群	shuang jie hua qun	1
+反代换	fan dai huan	1
+反余切函数	fan yu qie han shu	1
+反余割函数	fan yu ge han shu	1
+反函数元素	fan han shu yuan su	1
+反半径变换	fan ban jing bian huan	1
+反半线变换	fan ban xian bian huan	1
+反半面变换	fan ban mian bian huan	1
+反变基分量	fan bian ji fen liang	1
+反变基矢量	fan bian ji shi liang	1
+反变导数	fan bian dao shu	1
+反变旋量	fan bian xuan liang	1
+反变矢量场	fan bian shi liang chang	1
+反同构代数	fan tong gou dai shu	1
+反向代数	fan xiang dai shu	1
+反向变换	fan xiang bian huan	1
+反向射影	fan xiang she ying	1
+反向弧	fan xiang hu	1
+反向改进格式	fan xiang gai jin ge shi	1
+反向正规曲面	fan xiang zheng gui qu mian	1
+反向群系	fan xiang qun xi	1
+反向自同构	fan xiang zi tong gou	1
+反垂足曲线	fan chui zu qu xian	1
+反对应	fan dui ying	1
+反对称函数	fan dui chen han shu	1
+反对称并矢式	fan dui chen bing shi shi	1
+反对称张量	fan dui chen zhang liang	1
+反对称律	fan dui chen lv	1
+反对称态	fan dui chen tai	1
+反对称方阵	fan dui chen fang zhen	1
+反导函数	fan dao han shu	1
+反射影法	fan she ying fa	1
+反射的	fan she de	1
+反平行线	fan ping xing xian	1
+反序对应	fan xu dui ying	1
+反应图	fan ying tu	1
+反微分	fan wei fen	1
+反换位子	fan huan wei zi	1
+反推理原则	fan tui li yuan ze	1
+反方向变换	fan fang xiang bian huan	1
+反曲点	fan qu dian	1
+反曲线	fan qu xian	1
+反曲面	fan qu mian	1
+反有效的	fan you xiao de	1
+反极条件	fan ji tiao jian	1
+反正切级数	fan zheng qie ji shu	1
+反正则	fan zheng ze	1
+反正割函数	fan zheng ge han shu	1
+反正弦定律	fan zheng xian ding lv	1
+反比例量	fan bi li liang	1
+反比定理	fan bi ding li	1
+反演二进制	fan yan er jin zhi	1
+反演性质	fan yan xing zhi	1
+反演曲线	fan yan qu xian	1
+反演点	fan yan dian	1
+反演算子	fan yan suan zi	1
+反直射	fan zhi she	1
+反矩阵	fan ju zhen	1
+反自反关系	fan zi fan guan xi	1
+反转级数	fan zhuan ji shu	1
+反输入	fan shu ru	1
+反运算	fan yun suan	1
+反迭代	fan die dai	1
+反重合单元	fan chong he dan yuan	1
+反阶乘	fan jie cheng	1
+反阶乘级数	fan jie cheng ji shu	1
+反馈因素	fan kui yin su	1
+反馈搜索	fan kui sou suo	1
+反馈放大器特性	fan kui fang da qi te xing	1
+反馈特征	fan kui te zheng	1
+反马可夫链	fan ma ke fu lian	1
+发散系数	fa san xi shu	1
+发散级数的可和性理论	fa san ji shu de ke he xing li lun	1
+发生法	fa sheng fa	1
+取拒式	qu ju shi	1
+取舍原理	qu she yuan li	1
+受干扰的微分方程	shou gan rao de wei fen fang cheng	1
+变分差分格式	bian fen cha fen ge shi	1
+变参数流	bian can shu liu	1
+变度量算法	bian du liang suan fa	1
+变异数分量	bian yi shu fen liang	1
+变异数律	bian yi shu lv	1
+变异数检定	bian yi shu jian ding	1
+变异数比变换	bian yi shu bi bian huan	1
+变异数的合并估计	bian yi shu de he bing gu ji	1
+变异数的画分	bian yi shu de hua fen	1
+变异数缩减	bian yi shu suo jian	1
+变异数缩减技术	bian yi shu suo jian ji shu	1
+变式类	bian shi lei	1
+变换之值谱	bian huan zhi zhi pu	1
+变换函数	bian huan han shu	1
+变换参数	bian huan can shu	1
+变换因子	bian huan yin zi	1
+变换方程	bian huan fang cheng	1
+变换的值域	bian huan de zhi yu	1
+变换的反对称部分	bian huan de fan dui chen bu fen	1
+变换的可约性	bian huan de ke yue xing	1
+变换的基本点	bian huan de ji ben dian	1
+变换的秩	bian huan de zhi	1
+变换空间	bian huan kong jian	1
+变换算子	bian huan suan zi	1
+变换算子对	bian huan suan zi dui	1
+变曲线	bian qu xian	1
+变流函数	bian liu han shu	1
+变量分离	bian liang fen li	1
+变量加法	bian liang jia fa	1
+变量标志符	bian liang biao zhi fu	1
+变量标识符	bian liang biao shi fu	1
+变量统计学	bian liang tong ji xue	1
+变量范围	bian liang fan wei	1
+变量误差	bian liang wu cha	1
+变量项级数	bian liang xiang ji shu	1
+叠加基本形	die jia ji ben xing	1
+叠合公理	die he gong li	1
+叠合公设	die he gong she	1
+叠合原理	die he yuan li	1
+叠合法	die he fa	1
+叠合点	die he dian	1
+叠合点集	die he dian ji	1
+叠合线段	die he xian duan	1
+古典力学	gu dian li xue	1
+可交换性	ke jiao huan xing	1
+可交换的	ke jiao huan de	1
+可传的	ke chuan de	1
+可公度量	ke gong du liang	1
+可分体	ke fen ti	1
+可分扩张	ke fen kuo zhang	1
+可分生成仿射环	ke fen sheng cheng fang she huan	1
+可分离均匀空间	ke fen li jun yun kong jian	1
+可分规划	ke fen gui hua	1
+可分解模型	ke fen jie mo xing	1
+可分解矩阵	ke fen jie ju zhen	1
+可分解群	ke fen jie qun	1
+可分解表现	ke fen jie biao xian	1
+可分闭包	ke fen bi bao	1
+可列分测度空间	ke lie fen ce du kong jian	1
+可变域	ke bian yu	1
+可变循环操作	ke bian xun huan cao zuo	1
+可变步长	ke bian bu chang	1
+可变端点	ke bian duan dian	1
+可叠加构形	ke die jia gou xing	1
+可和级数	ke he ji shu	1
+可定向闭曲面	ke ding xiang bi qu mian	1
+可展函数	ke zhan han shu	1
+可展拓扑空间	ke zhan tuo pu kong jian	1
+可展曲面的特征线	ke zhan qu mian de te zheng xian	1
+可度量化空间	ke du liang hua kong jian	1
+可建构性公理	ke jian gou xing gong li	1
+可建构性公设	ke jian gou xing gong she	1
+可建构集	ke jian gou ji	1
+可归纳的性质	ke gui na de xing zhi	1
+可微变换	ke wei bian huan	1
+可微性	ke wei xing	1
+可忽视坐标	ke hu shi zuo biao	1
+可控制条件	ke kong zhi tiao jian	1
+可控性矩阵	ke kong xing ju zhen	1
+可控指数列	ke kong zhi shu lie	1
+可数公理	ke shu gong li	1
+可数公设	ke shu gong she	1
+可数加性	ke shu jia xing	1
+可数基底	ke shu ji di	1
+可数性公理	ke shu xing gong li	1
+可数无限域	ke shu wu xian yu	1
+可数次加性	ke shu ci jia xing	1
+可数类	ke shu lei	1
+可数覆盖	ke shu fu gai	1
+可易图形	ke yi tu xing	1
+可枚举性	ke mei ju xing	1
+可枚举的	ke mei ju de	1
+可比较的函数	ke bi jiao de han shu	1
+可测的	ke ce de	1
+可测群	ke ce qun	1
+可测覆盖	ke ce fu gai	1
+可测随机过程	ke ce sui ji guo cheng	1
+可用方向	ke yong fang xiang	1
+可用特性	ke yong te xing	1
+可略集	ke lve ji	1
+可相乘矩阵	ke xiang cheng ju zhen	1
+可积分条件	ke ji fen tiao jian	1
+可积单纯函数	ke ji dan chun han shu	1
+可移去不连续性	ke yi qu bu lian xu xing	1
+可移去不连续点	ke yi qu bu lian xu dian	1
+可移去奇异点	ke yi qu qi yi dian	1
+可移排列	ke yi pai lie	1
+可约代数	ke yue dai shu	1
+可约元素	ke yue yuan su	1
+可约分数	ke yue fen shu	1
+可约变换	ke yue bian huan	1
+可约回路	ke yue hui lu	1
+可约多项式	ke yue duo xiang shi	1
+可约对应	ke yue dui ying	1
+可约微分方程	ke yue wei fen fang cheng	1
+可约性公理	ke yue xing gong li	1
+可约性公设	ke yue xing gong she	1
+可约性准则	ke yue xing zhun ze	1
+可约方程	ke yue fang cheng	1
+可约曲体	ke yue qu ti	1
+可约曲线	ke yue qu xian	1
+可约点	ke yue dian	1
+可约矩阵	ke yue ju zhen	1
+可约算子	ke yue suan zi	1
+可约链	ke yue lian	1
+可约集	ke yue ji	1
+可置换的	ke zhi huan de	1
+可能值	ke neng zhi	1
+可能偏差	ke neng pian cha	1
+可能误差	ke neng wu cha	1
+可观测性矩阵	ke guan ce xing ju zhen	1
+可计数性	ke ji shu xing	1
+可计数的	ke ji shu de	1
+可计数集	ke ji shu ji	1
+可贴性	ke tie xing	1
+可贴曲面	ke tie qu mian	1
+可赋范性	ke fu fan xing	1
+可辨原因	ke bian yuan yin	1
+可达奇异点	ke da qi yi dian	1
+可达子群	ke da zi qun	1
+可达稳定点	ke da wen ding dian	1
+可达边界点	ke da bian jie dian	1
+可返性	ke fan xing	1
+可逆元	ke ni yuan	1
+可逆元素群	ke ni yuan su qun	1
+可逆关系	ke ni guan xi	1
+可逆变化	ke ni bian hua	1
+可逆变换	ke ni bian huan	1
+可逆纽结	ke ni niu jie	1
+可逆赋值矢	ke ni fu zhi shi	1
+可递关系	ke di guan xi	1
+可递次数	ke di ci shu	1
+可递集	ke di ji	1
+可除子环	ke chu zi huan	1
+可除性检验	ke chu xing jian yan	1
+可除闭群	ke chu bi qun	1
+可靠估计	ke kao gu ji	1
+可靠度系数	ke kao du xi shu	1
+可预料过程	ke yu liao guo cheng	1
+可预料随机过程	ke yu liao sui ji guo cheng	1
+可驳公式	ke bo gong shi	1
+右上极限	you shang ji xian	1
+右乘法	you cheng fa	1
+右二面角	you er mian jiao	1
+右准逆	you zhun ni	1
+右分量	you fen liang	1
+右加群	you jia qun	1
+右射影空间	you she ying kong jian	1
+右平移	you ping yi	1
+右张量	you zhang liang	1
+右手三面形	you shou san mian xing	1
+右手螺旋律	you shou luo xuan lv	1
+右挠曲线	you nao qu xian	1
+右方上导数	you fang shang dao shu	1
+右旋曲线	you xuan qu xian	1
+右根基	you gen ji	1
+右正则元素	you zheng ze yuan su	1
+右消去律	you xiao qu lv	1
+右矢量空间	you shi liang kong jian	1
+右结合	you jie he	1
+右连续函数	you lian xu han shu	1
+右陪集空间	you pei ji kong jian	1
+右零化子	you ling hua zi	1
+各向同性散射	ge xiang tong xing san she	1
+各向同性点	ge xiang tong xing dian	1
+各向异性散射	ge xiang yi xing san she	1
+合力定律	he li ding lv	1
+合取变换	he qu bian huan	1
+合并变异数	he bing bian yi shu	1
+合并样本统计量	he bing yang ben tong ji liang	1
+合成之结果	he cheng zhi jie guo	1
+合成关系	he cheng guan xi	1
+合成几率	he cheng ji lv	1
+合成同态	he cheng tong tai	1
+合成子群	he cheng zi qun	1
+合成实验设计	he cheng shi yan she ji	1
+合成曲体	he cheng qu ti	1
+合成流形	he cheng liu xing	1
+合成矢量	he cheng shi liang	1
+合成矩阵	he cheng ju zhen	1
+合格区域	he ge qu yu	1
+合格域	he ge yu	1
+同一路径	tong yi lu jing	1
+同伦临界点	tong lun lin jie dian	1
+同伦余缘运算	tong lun yu yuan yun suan	1
+同伦判别点	tong lun pan bie dian	1
+同伦加法	tong lun jia fa	1
+同伦型	tong lun xing	1
+同伦映射	tong lun ying she	1
+同伦测地线	tong lun ce di xian	1
+同伦论	tong lun lun	1
+同伦路径	tong lun lu jing	1
+同伦边缘运算	tong lun bian yuan yun suan	1
+同伦链映射	tong lun lian ying she	1
+同位小数	tong wei xiao shu	1
+同位线	tong wei xian	1
+同余体	tong yu ti	1
+同余性质	tong yu xing zhi	1
+同余数	tong yu shu	1
+同余整数	tong yu zheng shu	1
+同余根	tong yu gen	1
+同余等价	tong yu deng jia	1
+同余群	tong yu qun	1
+同余量	tong yu liang	1
+同分母分数	tong fen mu fen shu	1
+同向曲面	tong xiang qu mian	1
+同周期函数	tong zhou qi han shu	1
+同奇偶性	tong ji ou xing	1
+同定向	tong ding xiang	1
+同归部分	tong gui bu fen	1
+同心二次曲面	tong xin er ci qu mian	1
+同心椭圆面	tong xin tuo yuan mian	1
+同心线束	tong xin xian shu	1
+同心锥线	tong xin zhui xian	1
+同族相继式	tong zu xiang ji shi	1
+同时列迭代	tong shi lie die dai	1
+同时换位法	tong shi huan wei fa	1
+同时操作	tong shi cao zuo	1
+同时置换法	tong shi zhi huan fa	1
+同时进位	tong shi jin wei	1
+同构延拓	tong gou yan tuo	1
+同步代换	tong bu dai huan	1
+同步变换	tong bu bian huan	1
+同步变量	tong bu bian liang	1
+同程度覆盖	tong cheng du fu gai	1
+同胚空间	tong pei kong jian	1
+同调于	tong diao yu	1
+同调元素	tong diao yuan su	1
+同调函子	tong diao han zi	1
+同调型	tong diao xing	1
+同调基底	tong diao ji di	1
+同调点	tong diao dian	1
+同调球面	tong diao qiu mian	1
+同调线	tong diao xian	1
+同调边缘	tong diao bian yuan	1
+同调项	tong diao xiang	1
+后优化问题	hou you hua wen ti	1
+后向射线锥	hou xiang she xian zhui	1
+后向差分算子	hou xiang cha fen suan zi	1
+后向移位算子	hou xiang yi wei suan zi	1
+后因子	hou yin zi	1
+后效几率	hou xiao ji lv	1
+后退差分	hou tui cha fen	1
+后验误差界	hou yan wu cha jie	1
+向上折算	xiang shang zhe suan	1
+向下折算	xiang xia zhe suan	1
+向右移位	xiang you yi wei	1
+向左移法	xiang zuo yi fa	1
+向量减法	xiang liang jian fa	1
+否定语句	fou ding yu ju	1
+吸收集	xi shou ji	1
+周摆线	zhou bai xian	1
+周期不等式	zhou qi bu deng shi	1
+周期函数的频率	zhou qi han shu de pin lv	1
+周期分量	zhou qi fen liang	1
+周期变换	zhou qi bian huan	1
+周期因子	zhou qi yin zi	1
+周期域	zhou qi yu	1
+周期带	zhou qi dai	1
+周期弧	zhou qi hu	1
+周期强制函数	zhou qi qiang zhi han shu	1
+周期性尺度	zhou qi xing chi du	1
+周期抽样	zhou qi chou yang	1
+周期曲线	zhou qi qu xian	1
+周期格子	zhou qi ge zi	1
+周期测地线	zhou qi ce di xian	1
+周期点	zhou qi dian	1
+周期矩阵	zhou qi ju zhen	1
+周期网格	zhou qi wang ge	1
+周期随机过程	zhou qi sui ji guo cheng	1
+周边速度	zhou bian su du	1
+周道曲面	zhou dao qu mian	1
+周道积分	zhou dao ji fen	1
+命名表达式	ming ming biao da shi	1
+命数法	ming shu fa	1
+和谐样本	he xie yang ben	1
+和谐环	he xie huan	1
+品质规格	pin zhi gui ge	1
+哑下标	ya xia biao	1
+哑指针	ya zhi zhen	1
+哑指针记号	ya zhi zhen ji hao	1
+唯一分解整环	wei yi fen jie zheng huan	1
+唯一可解函数	wei yi ke jie han shu	1
+唯一可解码性	wei yi ke jie ma xing	1
+唯一性定理	wei yi xing ding li	1
+商复体	shang fu ti	1
+商定律	shang ding lv	1
+商扩张	shang kuo zhang	1
+商数关系	shang shu guan xi	1
+商数关系式	shang shu guan xi shi	1
+商标架	shang biao jia	1
+商用算术	shang yong suan shu	1
+商表现	shang biao xian	1
+四元型	si yuan xing	1
+四元数代数	si yuan shu dai shu	1
+四元数函数	si yuan shu han shu	1
+四元数射影空间	si yuan shu she ying kong jian	1
+四元数斜体	si yuan shu xie ti	1
+四元数椭圆空间	si yuan shu tuo yuan kong jian	1
+四元数环	si yuan shu huan	1
+四分位分法	si fen wei fen fa	1
+四分位差	si fen wei cha	1
+四则计算机	si ze ji suan ji	1
+四则运算法则	si ze yun suan fa ze	1
+四圆坐标	si yuan zuo biao	1
+四尖内摆线	si jian nei bai xian	1
+四次不尽根	si ci bu jin gen	1
+四次变换	si ci bian huan	1
+四次式	si ci shi	1
+四次形式	si ci xing shi	1
+四次曲面	si ci qu mian	1
+四端网络	si duan wang luo	1
+四线性型	si xian xing xing	1
+四维格子	si wei ge zi	1
+四维正交	si wei zheng jiao	1
+四边形元	si bian xing yuan	1
+四面函数	si mian han shu	1
+四面坐标	si mian zuo biao	1
+四面复体	si mian fu ti	1
+四面对称曲线	si mian dui chen qu xian	1
+四面形	si mian xing	1
+四面点坐标	si mian dian zuo biao	1
+四面线汇	si mian xian hui	1
+四面面坐标	si mian mian zuo biao	1
+四项相关	si xiang xiang guan	1
+回归定义	hui gui ding yi	1
+回归平面	hui gui ping mian	1
+回归曲线	hui gui qu xian	1
+回归矩阵	hui gui ju zhen	1
+回溯集	hui su ji	1
+回线切	hui xian qie	1
+回线渐近线	hui xian jian jin xian	1
+回线激发函数	hui xian ji fa han shu	1
+回绝服务系统	hui jue fu wu xi tong	1
+回转二次曲面	hui zhuan er ci qu mian	1
+回转抛物面	hui zhuan pao wu mian	1
+回转面的径线	hui zhuan mian di jing xian	1
+因子互换检验	yin zi hu huan jian yan	1
+因子分析中的唯一因子	yin zi fen xi zhong de wei yi yin zi	1
+因子分解技巧	yin zi fen jie ji qiao	1
+因子分解技术	yin zi fen jie ji shu	1
+因子分解方法	yin zi fen jie fang fa	1
+因子同余	yin zi tong yu	1
+因子类	yin zi lei	1
+因子结构	yin zi jie gou	1
+因子设计	yin zi she ji	1
+因子载荷	yin zi zai he	1
+因次单位	yin ci dan wei	1
+因次法	yin ci fa	1
+因素得分	yin su de fen	1
+围道积分	wei dao ji fen	1
+固定加权	gu ding jia quan	1
+固定基点	gu ding ji dian	1
+固定步长	gu ding bu chang	1
+固有仿射性	gu you fang she xing	1
+固有值之画界	gu you zhi zhi hua jie	1
+固有元素	gu you yuan su	1
+固有函数	gu you han shu	1
+固有函数展开式	gu you han shu zhan kai shi	1
+固有多项式	gu you duo xiang shi	1
+固有方程	gu you fang cheng	1
+固有根	gu you gen	1
+固有语言	gu you yu yan	1
+国际数学奥林匹亚	guo ji shu xue ao lin pi ya	1
+图分拆	tu fen chai	1
+图型辨识	tu xing bian shi	1
+图形中心	tu xing zhong xin	1
+图标分解法	tu biao fen jie fa	1
+图标法	tu biao fa	1
+图的分支	tu de fen zhi	1
+图的弧	tu de hu	1
+图的细分	tu de xi fen	1
+图的连通分支	tu de lian tong fen zhi	1
+图着色	tu zhuo se	1
+图解优化	tu jie you hua	1
+图解内插法	tu jie nei cha fa	1
+图解微分法	tu jie wei fen fa	1
+图解计算	tu jie ji suan	1
+圆变换	yuan bian huan	1
+圆周卷积	yuan zhou juan ji	1
+圆周叠积	yuan zhou die ji	1
+圆周次序	yuan zhou ci xu	1
+圆周褶积	yuan zhou zhe ji	1
+圆坐标	yuan zuo biao	1
+圆型检验	yuan xing jian yan	1
+圆型波	yuan xing bo	1
+圆幂定理	yuan mi ding li	1
+圆形图	yuan xing tu	1
+圆心轨迹	yuan xin gui ji	1
+圆柱函数	yuan zhu han shu	1
+圆柱坐标系	yuan zhu zuo biao xi	1
+圆柱型波动函数	yuan zhu xing bo dong han shu	1
+圆柱域	yuan zhu yu	1
+圆柱对称	yuan zhu dui chen	1
+圆柱条件	yuan zhu tiao jian	1
+圆柱螺旋线	yuan zhu luo xuan xian	1
+圆柱调和函数	yuan zhu tiao he han shu	1
+圆的一般式	yuan de yi ban shi	1
+圆的半径	yuan de ban jing	1
+圆的极点	yuan de ji dian	1
+圆的标准式	yuan de biao zhun shi	1
+圆的渐伸线	yuan de jian shen xian	1
+圆的直径	yuan de zhi jing	1
+圆的直径式	yuan de zhi jing shi	1
+圆的第二渐伸线	yuan de di er jian shen xian	1
+圆盘法	yuan pan fa	1
+圆纹曲面	yuan wen qu mian	1
+圆纹矢	yuan wen shi	1
+圆纹矢量	yuan wen shi liang	1
+圆链法	yuan lian fa	1
+圆锥函数	yuan zhui han shu	1
+圆锥管	yuan zhui guan	1
+圆锥螺旋线	yuan zhui luo xuan xian	1
+在一点上的振荡	zai yi dian shang de zhen dang	1
+在无穷远消失	zai wu qiong yuan xiao shi	1
+在线运算	zai xian yun suan	1
+在群上的不变积分	zai qun shang de bu bian ji fen	1
+场曲率	chang qu lv	1
+均值极限	jun zhi ji xian	1
+均值法	jun zhi fa	1
+均匀代数	jun yun dai shu	1
+均匀分布流	jun yun fen bu liu	1
+均匀分配流	jun yun fen pei liu	1
+均匀原始递归	jun yun yuan shi di gui	1
+均匀发散	jun yun fa san	1
+均匀同伦	jun yun tong lun	1
+均匀局部紧致	jun yun ju bu jin zhi	1
+均匀拓扑	jun yun tuo pu	1
+均匀收敛	jun yun shou lian	1
+均匀收敛检验	jun yun shou lian jian yan	1
+均匀有界	jun yun you jie	1
+均匀有界变差	jun yun you jie bian cha	1
+均匀有界定理	jun yun you jie ding li	1
+均匀椭圆型方程	jun yun tuo yuan xing fang cheng	1
+均匀立体	jun yun li ti	1
+均匀绝对连续性	jun yun jue dui lian xu xing	1
+均匀范数	jun yun fan shu	1
+均匀连续	jun yun lian xu	1
+均匀连续性	jun yun lian xu xing	1
+均匀遍历定理	jun yun bian li ding li	1
+均差算子	jun cha suan zi	1
+均方列联	jun fang lie lian	1
+均方回归	jun fang hui gui	1
+均方根判别准则	jun fang gen pan bie zhun ze	1
+均方根离差	jun fang gen li cha	1
+均方连续性	jun fang lian xu xing	1
+均方遍历	jun fang bian li	1
+均距中心	jun ju zhong xin	1
+均齐性	jun qi xing	1
+坐标三角形	zuo biao san jiao xing	1
+坐标三面形	zuo biao san mian xing	1
+坐标化	zuo biao hua	1
+坐标四面体	zuo biao si mian ti	1
+坐标四面形	zuo biao si mian xing	1
+坐标平面	zuo biao ping mian	1
+坐标曲面	zuo biao qu mian	1
+坐标束	zuo biao shu	1
+坐标的原点	zuo biao di yuan dian	1
+坐标系表示法	zuo biao xi biao shi fa	1
+坐标线	zuo biao xian	1
+坐标网	zuo biao wang	1
+坐标表示法	zuo biao biao shi fa	1
+坐标轴的平移	zuo biao zhou de ping yi	1
+坐标轴的旋转	zuo biao zhou de xuan zhuan	1
+垂心曲面	chui xin qu mian	1
+垂直矢量	chui zhi shi liang	1
+垂直线验证	chui zhi xian yan zheng	1
+垂线的章动	chui xian de zhang dong	1
+垂足三角形	chui zu san jiao xing	1
+垂足变换	chui zu bian huan	1
+垂足曲面	chui zu qu mian	1
+垂足线	chui zu xian	1
+垂足限曲面	chui zu xian qu mian	1
+基值记数法	ji zhi ji shu fa	1
+基元素	ji yuan su	1
+基底矢量	ji di shi liang	1
+基数幂	ji shu mi	1
+基数的幂	ji shu de mi	1
+基数积	ji shu ji	1
+基数等价	ji shu deng jia	1
+基本事件之集	ji ben shi jian zhi ji	1
+基本交错式	ji ben jiao cuo shi	1
+基本假定	ji ben jia ding	1
+基本函数系	ji ben han shu xi	1
+基本区域	ji ben qu yu	1
+基本变量	ji ben bian liang	1
+基本因子理想	ji ben yin zi li xiang	1
+基本复体	ji ben fu ti	1
+基本多边形	ji ben duo bian xing	1
+基本定向点集	ji ben ding xiang dian ji	1
+基本对称函数	ji ben dui chen han shu	1
+基本对称变换	ji ben dui chen bian huan	1
+基本对称式	ji ben dui chen shi	1
+基本平行六面体	ji ben ping xing liu mian ti	1
+基本开集	ji ben kai ji	1
+基本引理	ji ben yin li	1
+基本律	ji ben lv	1
+基本循环	ji ben xun huan	1
+基本恒等式	ji ben heng deng shi	1
+基本曲线	ji ben qu xian	1
+基本曲面	ji ben qu mian	1
+基本有向点集	ji ben you xiang dian ji	1
+基本段	ji ben duan	1
+基本泛函	ji ben fan han	1
+基本矢量	ji ben shi liang	1
+基本积分	ji ben ji fen	1
+基本符号	ji ben fu hao	1
+基本细分	ji ben xi fen	1
+基本网格	ji ben wang ge	1
+基本联结词	ji ben lian jie ci	1
+基本表现	ji ben biao xian	1
+基本语句	ji ben yu ju	1
+基本超越函数	ji ben chao yue han shu	1
+基本距离	ji ben ju li	1
+基本轮体闭链	ji ben lun ti bi lian	1
+基本迭代	ji ben die dai	1
+基本逻辑公式	ji ben luo ji gong shi	1
+基本邻域	ji ben lin yu	1
+基本锥	ji ben zhui	1
+基础误差	ji chu wu cha	1
+堪根定理	kan gen ding li	1
+填满空间的曲线	tian man kong jian de qu xian	1
+增值点	zeng zhi dian	1
+增强法	zeng qiang fa	1
+增益特性	zeng yi te xing	1
+增量函数	zeng liang han shu	1
+增量比	zeng liang bi	1
+增长参数	zeng zhang can shu	1
+增长系数	zeng zhang xi shu	1
+处处收敛	chu chu shou lian	1
+处处稠密	chu chu chou mi	1
+处置界限	chu zhi jie xian	1
+复代数曲体	fu dai shu qu ti	1
+复值辐	fu zhi fu	1
+复值辐系数	fu zhi fu xi shu	1
+复元素	fu yuan su	1
+复函数的虚分量	fu han shu de xu fen liang	1
+复合事件	fu he shi jian	1
+复合二次型	fu he er ci xing	1
+复合二次形式	fu he er ci xing shi	1
+复合分布	fu he fen bu	1
+复合型微分方程	fu he xing wei fen fang cheng	1
+复合实验	fu he shi yan	1
+复合尾部	fu he wei bu	1
+复合特征标	fu he te zheng biao	1
+复合矩阵	fu he ju zhen	1
+复合量	fu he liang	1
+复合随机过程	fu he sui ji guo cheng	1
+复常态相关	fu chang tai xiang guan	1
+复指数	fu zhi shu	1
+复振动常数	fu zhen dong chang shu	1
+复数体	fu shu ti	1
+复数内积	fu shu nei ji	1
+复数函数	fu shu han shu	1
+复数反演平面	fu shu fan yan ping mian	1
+复数对数	fu shu dui shu	1
+复数微分	fu shu wei fen	1
+复数曲面	fu shu qu mian	1
+复数极	fu shu ji	1
+复数点	fu shu dian	1
+复数点积	fu shu dian ji	1
+复数的绝对值	fu shu de jue dui zhi	1
+复数矢量空间	fu shu shi liang kong jian	1
+复数积分	fu shu ji fen	1
+复数空间	fu shu kong jian	1
+复数级数	fu shu ji shu	1
+复数线	fu shu xian	1
+复数质因子	fu shu zhi yin zi	1
+复曲线	fu qu xian	1
+复根的检测	fu gen de jian ce	1
+复正交	fu zheng jiao	1
+复直交	fu zhi jiao	1
+复相关比	fu xiang guan bi	1
+复解析曲线	fu jie xi qu xian	1
+复解析联系	fu jie xi lian xi	1
+复连通体	fu lian tong ti	1
+复连通区域	fu lian tong qu yu	1
+复连通开域	fu lian tong kai yu	1
+复连通面	fu lian tong mian	1
+外保角半径	wai bao jiao ban jing	1
+外内比	wai nei bi	1
+外分点公式	wai fen dian gong shi	1
+外切三角形	wai qie san jiao xing	1
+外切四边形	wai qie si bian xing	1
+外切圆锥	wai qie yuan zhui	1
+外切多边形	wai qie duo bian xing	1
+外切多面体	wai qie duo mian ti	1
+外切棱柱	wai qie leng zhu	1
+外切棱锥	wai qie leng zhui	1
+外切长方形	wai qie chang fang xing	1
+外半次	wai ban ci	1
+外存储	wai cun chu	1
+外密度	wai mi du	1
+外幂定理	wai mi ding li	1
+外延定义	wai yan ding yi	1
+外延性公理	wai yan xing gong li	1
+外延性公设	wai yan xing gong she	1
+外延抽象	wai yan chou xiang	1
+外延抽象法	wai yan chou xiang fa	1
+外微分	wai wei fen	1
+外推平均	wai tui ping jun	1
+外映射半径	wai ying she ban jing	1
+外正则集	wai zheng ze ji	1
+外结点	wai jie dian	1
+外置圆锥	wai zhi yuan zhui	1
+外置多边形	wai zhi duo bian xing	1
+外置球	wai zhi qiu	1
+外自同构	wai zi tong gou	1
+外调和	wai tiao he	1
+外运算	wai yun suan	1
+外通系统	wai tong xi tong	1
+外部激发	wai bu ji fa	1
+外配极二次曲面	wai pei ji er ci qu mian	1
+外配极锥线	wai pei ji zhui xian	1
+多余位移	duo yu wei yi	1
+多余参数	duo yu can shu	1
+多余数	duo yu shu	1
+多余方程	duo yu fang cheng	1
+多余比特	duo yu bi te	1
+多倍精度	duo bei jing du	1
+多值决策	duo zhi jue ce	1
+多值映射	duo zhi ying she	1
+多元分布	duo yuan fen bu	1
+多元分配	duo yuan fen pei	1
+多元数据分析	duo yuan shu ju fen xi	1
+多元测试	duo yuan ce shi	1
+多元统计分析	duo yuan tong ji fen xi	1
+多参数规范	duo can shu gui fan	1
+多变曲线	duo bian qu xian	1
+多变的	duo bian de	1
+多变过程	duo bian guo cheng	1
+多变量回归分析	duo bian liang hui gui fen xi	1
+多向分组	duo xiang fen zu	1
+多因子理论	duo yin zi li lun	1
+多圆柱	duo yuan zhu	1
+多圆锥射影	duo yuan zhui she ying	1
+多地址码	duo di zhi ma	1
+多复变量	duo fu bian liang	1
+多字长精度	duo zi chang jing du	1
+多层化	duo ceng hua	1
+多层差分方程	duo ceng cha fen fang cheng	1
+多属性分类	duo shu xing fen lei	1
+多序操作	duo xu cao zuo	1
+多循环群	duo xun huan qun	1
+多投入多产出系统	duo tou ru duo chan chu xi tong	1
+多次归纳循环	duo ci gui na xun huan	1
+多步判决对局	duo bu pan jue dui ju	1
+多步判决对策	duo bu pan jue dui ce	1
+多相抽样法	duo xiang chou yang fa	1
+多端网络	duo duan wang luo	1
+多级误差	duo ji wu cha	1
+多级连续抽样	duo ji lian xu chou yang	1
+多线性化	duo xian xing hua	1
+多维体积	duo wei ti ji	1
+多维常态分布	duo wei chang tai fen bu	1
+多维常态分配	duo wei chang tai fen pei	1
+多维积分	duo wei ji fen	1
+多维配置	duo wei pei zhi	1
+多脚本	duo jiao ben	1
+多角锥	duo jiao zhui	1
+多边域	duo bian yu	1
+多连通区域	duo lian tong qu yu	1
+多重围道	duo chong wei dao	1
+多重插值	duo chong cha zhi	1
+多重水平	duo zhong shui ping	1
+多重水平法	duo zhong shui ping fa	1
+多重点张量场	duo zhong dian zhang liang chang	1
+多重的	duo zhong de	1
+多重目标函数	duo zhong mu biao han shu	1
+多重编程	duo zhong bian cheng	1
+多重链条件	duo zhong lian tiao jian	1
+多阶极点	duo jie ji dian	1
+多阶段决策抽样法	duo jie duan jue ce chou yang fa	1
+多面体函数	duo mian ti han shu	1
+多面体射影	duo mian ti she ying	1
+多面体覆盖同伦性	duo mian ti fu gai tong lun xing	1
+多面凸锥	duo mian tu zhui	1
+多面凸集	duo mian tu ji	1
+多面坐标	duo mian zuo biao	1
+多面角区域	duo mian jiao qu yu	1
+多项分类	duo xiang fen lei	1
+多项展开式	duo xiang zhan kai shi	1
+多项常态分布	duo xiang chang tai fen bu	1
+多项常态分配	duo xiang chang tai fen pei	1
+多项式函数	duo xiang shi han shu	1
+多项式判别式	duo xiang shi pan bie shi	1
+多项式定理	duo xiang shi ding li	1
+多项式展开	duo xiang shi zhan kai	1
+多项式形式	duo xiang shi xing shi	1
+多项式恒等式	duo xiang shi heng deng shi	1
+多项式扩张	duo xiang shi kuo zhang	1
+多项式收缩	duo xiang shi shou suo	1
+多项式理想	duo xiang shi li xiang	1
+多项式矩阵	duo xiang shi ju zhen	1
+多项系数	duo xiang xi shu	1
+大中取小检定	da zhong qu xiao jian ding	1
+大中取小法	da zhong qu xiao fa	1
+大中取小规则	da zhong qu xiao gui ze	1
+大中取小问题	da zhong qu xiao wen ti	1
+大中取小风险函数	da zhong qu xiao feng xian han shu	1
+大数恒性	da shu heng xing	1
+大量服务	da liang fu wu	1
+大量观察	da liang guan cha	1
+大项形式	da xiang xing shi	1
+奇异函数	qi yi han shu	1
+奇异分配	qi yi fen pei	1
+奇异切线	qi yi qie xian	1
+奇异切面	qi yi qie mian	1
+奇异变换	qi yi bian huan	1
+奇异台集	qi yi tai ji	1
+奇异同调论	qi yi tong diao lun	1
+奇异复体	qi yi fu ti	1
+奇异对射	qi yi dui she	1
+奇异对射变换	qi yi dui she bian huan	1
+奇异对应	qi yi dui ying	1
+奇异射影变换	qi yi she ying bian huan	1
+奇异平面	qi yi ping mian	1
+奇异方程	qi yi fang cheng	1
+奇异方阵	qi yi fang zhen	1
+奇异曲面	qi yi qu mian	1
+奇异点凝聚原理	qi yi dian ning ju yuan li	1
+奇异点指数	qi yi dian zhi shu	1
+奇异点的阶	qi yi dian de jie	1
+奇异直射	qi yi zhi she	1
+奇异直射变换	qi yi zhi she bian huan	1
+奇异直线	qi yi zhi xian	1
+奇异相关	qi yi xiang guan	1
+奇异算子	qi yi suan zi	1
+奇异线	qi yi xian	1
+奇异线丛	qi yi xian cong	1
+奇异行列式	qi yi hang lie shi	1
+奇异过程	qi yi guo cheng	1
+奇异闭链	qi yi bi lian	1
+契合法	qi he fa	1
+套叠域	tao die yu	1
+套叠设计	tao die she ji	1
+子副程序	zi fu cheng xu	1
+子区间	zi qu jian	1
+子区间联集	zi qu jian lian ji	1
+子半群	zi ban qun	1
+子整环	zi zheng huan	1
+子有向图	zi you xiang tu	1
+子树图	zi shu tu	1
+子程序库	zi cheng xu ku	1
+子级数	zi ji shu	1
+子结式	zi jie shi	1
+子过程	zi guo cheng	1
+子集代数	zi ji dai shu	1
+字体辨认	zi ti bian ren	1
+字母数字码	zi mu shu zi ma	1
+存储理论	cun chu li lun	1
+存在可定义集	cun zai ke ding yi ji	1
+存在推广	cun zai tui guang	1
+存在规范	cun zai gui fan	1
+孤点三次曲线	gu dian san ci qu xian	1
+孤立值	gu li zhi	1
+孤立元素	gu li yuan su	1
+孤立准质分支	gu li zhun zhi fen zhi	1
+孤立多重点	gu li duo zhong dian	1
+孤立奇异点	gu li qi yi dian	1
+孤立成分	gu li cheng fen	1
+孤立本质奇异点	gu li ben zhi qi yi dian	1
+孤立点	gu li dian	1
+孤立点集	gu li dian ji	1
+守恒差分格式	shou heng cha fen ge shi	1
+安全宽限	an quan kuan xian	1
+安全补偿	an quan bu chang	1
+完全三次式	wan quan san ci shi	1
+完全不连续函数	wan quan bu lian xu han shu	1
+完全临界集	wan quan lin jie ji	1
+完全六点列	wan quan liu dian lie	1
+完全分歧代数	wan quan fen qi dai shu	1
+完全加性集合函数	wan quan jia xing ji he han shu	1
+完全加法族	wan quan jia fa zu	1
+完全加法类	wan quan jia fa lei	1
+完全单调	wan quan dan diao	1
+完全单调函数	wan quan dan diao han shu	1
+完全原函数	wan quan yuan han shu	1
+完全可列分	wan quan ke lie fen	1
+完全可加性	wan quan ke jia xing	1
+完全可加集合函数	wan quan ke jia ji he han shu	1
+完全可积分性	wan quan ke ji fen xing	1
+完全可约算子	wan quan ke yue suan zi	1
+完全可约群	wan quan ke yue qun	1
+完全四边形	wan quan si bian xing	1
+完全垂直平面	wan quan chui zhi ping mian	1
+完全幂	wan quan mi	1
+完全平行平面	wan quan ping xing ping mian	1
+完全张量积	wan quan zhang liang ji	1
+完全归约集合体	wan quan gui yue ji he ti	1
+完全归纳法	wan quan gui na fa	1
+完全微分	wan quan wei fen	1
+完全性公设	wan quan xing gong she	1
+完全扩张	wan quan kuo zhang	1
+完全整闭	wan quan zheng bi	1
+完全方程	wan quan fang cheng	1
+完全方阵代数	wan quan fang zhen dai shu	1
+完全方阵环	wan quan fang zhen huan	1
+完全族	wan quan zu	1
+完全有向集	wan quan you xiang ji	1
+完全极限	wan quan ji xian	1
+完全椭圆积分	wan quan tuo yuan ji fen	1
+完全正交	wan quan zheng jiao	1
+完全正则变换	wan quan zheng ze bian huan	1
+完全正规	wan quan zheng gui	1
+完全正规空间	wan quan zheng gui kong jian	1
+完全独立性	wan quan du li xing	1
+完全的共轭元素系	wan quan de gong e yuan su xi	1
+完全直交	wan quan zhi jiao	1
+完全直积	wan quan zhi ji	1
+完全稳定性	wan quan wen ding xing	1
+完全稳定系统	wan quan wen ding xi tong	1
+完全系	wan quan xi	1
+完全组	wan quan zu	1
+完全组合	wan quan zu he	1
+完全裂解	wan quan lie jie	1
+完全调和空间	wan quan tiao he kong jian	1
+完全进位	wan quan jin wei	1
+完全连续算子	wan quan lian xu suan zi	1
+完全连续线性变换	wan quan lian xu xian xing bian huan	1
+完全连续线性算子	wan quan lian xu xian xing suan zi	1
+完全逆像	wan quan ni xiang	1
+完全高次枝线	wan quan gao ci zhi xian	1
+完备公理	wan bei gong li	1
+完备公设	wan bei gong she	1
+完备性公理	wan bei xing gong li	1
+完备性公设	wan bei xing gong she	1
+完备拟体	wan bei ni ti	1
+完备拟环	wan bei ni huan	1
+完备有序体	wan bei you xu ti	1
+完备空间	wan bei kong jian	1
+完备赋值环	wan bei fu zhi huan	1
+完整性条件	wan zheng xing tiao jian	1
+完整环	wan zheng huan	1
+完整空间	wan zheng kong jian	1
+完美配对	wan mei pei dui	1
+宏观截形	hong guan jie xing	1
+定义公设	ding yi gong she	1
+定义关系	ding yi guan xi	1
+定义关系符	ding yi guan xi fu	1
+定义域截断	ding yi yu jie duan	1
+定义多项式	ding yi duo xiang shi	1
+定义方程	ding yi fang cheng	1
+定义运算符	ding yi yun suan fu	1
+定位中心	ding wei zhong xin	1
+定值全曲率曲面	ding zhi quan qu lv qu mian	1
+定值平均曲率曲面	ding zhi ping jun qu lv qu mian	1
+定值曲率曲面	ding zhi qu lv qu mian	1
+定号形式	ding hao xing shi	1
+定向不变性	ding xiang bu bian xing	1
+定向变量	ding xiang bian liang	1
+定向圆	ding xiang yuan	1
+定向类	ding xiang lei	1
+定向锥面	ding xiang zhui mian	1
+定常状态	ding chang zhuang tai	1
+定态振荡	ding tai zhen dang	1
+定态运动	ding tai yun dong	1
+定性数据	ding xing shu ju	1
+定性方法	ding xing fang fa	1
+定挠率曲线	ding nao lv qu xian	1
+定期抛物拱	ding qi pao wu gong	1
+定点法	ding dian fa	1
+定点系统	ding dian xi tong	1
+定理型	ding li xing	1
+定积分解法	ding ji fen jie fa	1
+定量准则	ding liang zhun ze	1
+定额对局	ding e dui ju	1
+定额样本	ding e yang ben	1
+实二次形式	shi er ci xing shi	1
+实分圆体法	shi fen yuan ti fa	1
+实分量	shi fen liang	1
+实奇异点	shi qi yi dian	1
+实射影平面	shi she ying ping mian	1
+实平移	shi ping yi	1
+实心带体调和函数	shi xin dai ti tiao he han shu	1
+实指数	shi zhi shu	1
+实数因子	shi shu yin zi	1
+实数线	shi shu xian	1
+实正交群	shi zheng jiao qun	1
+实物定义	shi wu ding yi	1
+实用数学	shi yong shu xue	1
+实矢量空间	shi shi liang kong jian	1
+实空间	shi kong jian	1
+实系数多项式	shi xi shu duo xiang shi	1
+实解析函数	shi jie xi han shu	1
+实质导微	shi zhi dao wei	1
+实质收敛	shi zhi shou lian	1
+实质点	shi zhi dian	1
+实质等式	shi zhi deng shi	1
+实质线	shi zhi xian	1
+实赋范代数	shi fu fan dai shu	1
+实赋范环	shi fu fan huan	1
+实部算子	shi bu suan zi	1
+实际必然性	shi ji bi ran xing	1
+实验相关图	shi yan xiang guan tu	1
+实验经济	shi yan jing ji	1
+实验群	shi yan qun	1
+容忍区间	rong ren qu jian	1
+容积变化	rong ji bian hua	1
+容许作用	rong xu zuo yong	1
+容许假设	rong xu jia she	1
+容许区域	rong xu qu yu	1
+容许变分	rong xu bian fen	1
+容许变异	rong xu bian yi	1
+容许变换	rong xu bian huan	1
+容许坐标系	rong xu zuo biao xi	1
+容许曲线	rong xu qu xian	1
+容许曲面	rong xu qu mian	1
+容许正规子群	rong xu zheng gui zi qun	1
+容许统计假设	rong xu tong ji jia she	1
+容许行动	rong xu xing dong	1
+容许配对	rong xu pei dui	1
+密切三次曲线	mi qie san ci qu xian	1
+密切二次曲面	mi qie er ci qu mian	1
+密切坐标	mi qie zuo biao	1
+密切块	mi qie kuai	1
+密切抛物线	mi qie pao wu xian	1
+密切点	mi qie dian	1
+密切球面	mi qie qiu mian	1
+密切线性线丛	mi qie xian xing xian cong	1
+密切螺旋线	mi qie luo xuan xian	1
+密切锥线	mi qie zhui xian	1
+密度方阵	mi du fang zhen	1
+对倍精度	dui bei jing du	1
+对偶不变量	dui ou bu bian liang	1
+对偶元素	dui ou yuan su	1
+对偶关系	dui ou guan xi	1
+对偶化	dui ou hua	1
+对偶单体算法	dui ou dan ti suan fa	1
+对偶变换	dui ou bian huan	1
+对偶命题	dui ou ming ti	1
+对偶复体	dui ou fu ti	1
+对偶对合	dui ou dui he	1
+对偶对应	dui ou dui ying	1
+对偶律	dui ou lv	1
+对偶曲面	dui ou qu mian	1
+对偶最佳解	dui ou zui jia jie	1
+对偶理想子环	dui ou li xiang zi huan	1
+对偶矢量空间	dui ou shi liang kong jian	1
+对偶积分方程	dui ou ji fen fang cheng	1
+对偶线性空间	dui ou xian xing kong jian	1
+对偶网格	dui ou wang ge	1
+对偶群	dui ou qun	1
+对偶自同构	dui ou zi tong gou	1
+对偶范数	dui ou fan shu	1
+对偶非线性分解	dui ou fei xian xing fen jie	1
+对偶非线性规划	dui ou fei xian xing gui hua	1
+对分技术	dui fen ji shu	1
+对合丛	dui he cong	1
+对合中心	dui he zhong xin	1
+对合交叉乘积	dui he jiao cha cheng ji	1
+对合分布	dui he fen bu	1
+对合分配	dui he fen pei	1
+对合反自同构	dui he fan zi tong gou	1
+对合变换	dui he bian huan	1
+对合四元代数	dui he si yuan dai shu	1
+对合对射	dui he dui she	1
+对合循环代数	dui he xun huan dai shu	1
+对合方阵	dui he fang zhen	1
+对合有理代数	dui he you li dai shu	1
+对合直射	dui he zhi she	1
+对合透射	dui he tou she	1
+对圆的镜射	dui yuan de jing she	1
+对应原则	dui ying yuan ze	1
+对应的特征	dui ying de te zheng	1
+对应规则	dui ying gui ze	1
+对弦弧	dui xian hu	1
+对数乘法器	dui shu cheng fa qi	1
+对数减量	dui shu jian liang	1
+对数凸函数	dui shu tu han shu	1
+对数凸性	dui shu tu xing	1
+对数分布	dui shu fen bu	1
+对数分歧点	dui shu fen qi dian	1
+对数分配	dui shu fen pei	1
+对数双纽线	dui shu shuang niu xian	1
+对数双螺线	dui shu shuang luo xian	1
+对数变换	dui shu bian huan	1
+对数坐标	dui shu zuo biao	1
+对数坐标纸	dui shu zuo biao zhi	1
+对数增量	dui shu zeng liang	1
+对数字势函数	dui shu zi shi han shu	1
+对数常态	dui shu chang tai	1
+对数微分	dui shu wei fen	1
+对数性奇异点	dui shu xing qi yi dian	1
+对数性质	dui shu xing zhi	1
+对数法则	dui shu fa ze	1
+对数系	dui shu xi	1
+对数级数	dui shu ji shu	1
+对数螺线	dui shu luo xian	1
+对数计算	dui shu ji suan	1
+对数项	dui shu xiang	1
+对望中心	dui wang zhong xin	1
+对流电流	dui liu dian liu	1
+对称三对角方阵	dui chen san dui jiao fang zhen	1
+对称三面角	dui chen san mian jiao	1
+对称二元关系	dui chen er yuan guan xi	1
+对称二次型	dui chen er ci xing	1
+对称二次形式	dui chen er ci xing shi	1
+对称仿射量	dui chen fang she liang	1
+对称偶	dui chen ou	1
+对称几何构形	dui chen ji he gou xing	1
+对称化	dui chen hua	1
+对称单项组范畴	dui chen dan xiang zu fan chou	1
+对称参数	dui chen can shu	1
+对称双曲型方程	dui chen shuang qu xing fang cheng	1
+对称双线性函数	dui chen shuang xian xing han shu	1
+对称双线性映射	dui chen shuang xian xing ying she	1
+对称坐标	dui chen zuo biao	1
+对称坐标法	dui chen zuo biao fa	1
+对称块循环矩阵	dui chen kuai xun huan ju zhen	1
+对称多面体	dui chen duo mian ti	1
+对称子式	dui chen zi shi	1
+对称对合	dui chen dui he	1
+对称对应	dui chen dui ying	1
+对称差分格式	dui chen cha fen ge shi	1
+对称平面	dui chen ping mian	1
+对称并矢	dui chen bing shi	1
+对称度量	dui chen du liang	1
+对称张量类	dui chen zhang liang lei	1
+对称形式	dui chen xing shi	1
+对称律	dui chen lv	1
+对称性算子	dui chen xing suan zi	1
+对称插值公式	dui chen cha zhi gong shi	1
+对称方程组	dui chen fang cheng zu	1
+对称曲线	dui chen qu xian	1
+对称曲面	dui chen qu mian	1
+对称有界区域	dui chen you jie qu yu	1
+对称检定	dui chen jian ding	1
+对称流形	dui chen liu xing	1
+对称环	dui chen huan	1
+对称球面三角形	dui chen qiu mian san jiao xing	1
+对称稳定过程	dui chen wen ding guo cheng	1
+对称类	dui chen lei	1
+对称纯量积	dui chen chun liang ji	1
+对称线性算子	dui chen xian xing suan zi	1
+对称线性规划	dui chen xian xing gui hua	1
+对称联系	dui chen lian xi	1
+对称逐次超松弛	dui chen zhu ci chao song chi	1
+对称部分	dui chen bu fen	1
+对称重心	dui chen zhong xin	1
+对称锥	dui chen zhui	1
+对称阶梯函数	dui chen jie ti han shu	1
+对称频道	dui chen pin dao	1
+对线的镜射	dui xian de jing she	1
+对角三角形	dui jiao san jiao xing	1
+对角优势矩阵	dui jiao you shi ju zhen	1
+对角保序映射	dui jiao bao xu ying she	1
+对角映射	dui jiao ying she	1
+对角线三次曲面	dui jiao xian san ci qu mian	1
+对角线代数	dui jiao xian dai shu	1
+对角线同态	dui jiao xian tong tai	1
+对角线尺度	dui jiao xian chi du	1
+对角线差分	dui jiao xian cha fen	1
+对角线性变换	dui jiao xian xing bian huan	1
+对角线曲面	dui jiao xian qu mian	1
+对角线法	dui jiao xian fa	1
+对角线直因子	dui jiao xian zhi yin zi	1
+对角线系数	dui jiao xian xi shu	1
+对角线级数	dui jiao xian ji shu	1
+对角线网格	dui jiao xian wang ge	1
+对边三角形	dui bian san jiao xing	1
+对顶点	dui ding dian	1
+对顶的	dui ding de	1
+对顶角锥	dui ding jiao zhui	1
+对顶锥	dui ding zhui	1
+寻常不连续性	xun chang bu lian xu xing	1
+寻常奇异点	xun chang qi yi dian	1
+寻常导数	xun chang dao shu	1
+寻常曲线	xun chang qu xian	1
+寻常曳线	xun chang ye xian	1
+寻常状态	xun chang zhuang tai	1
+导出变换	dao chu bian huan	1
+导出映射	dao chu ying she	1
+导出矢量	dao chu shi liang	1
+导出群列	dao chu qun lie	1
+导出迭代法	dao chu die dai fa	1
+导向曲线	dao xiang qu xian	1
+导来体	dao lai ti	1
+导来复体	dao lai fu ti	1
+导来方程	dao lai fang cheng	1
+导来曲线	dao lai qu xian	1
+导来正规环	dao lai zheng gui huan	1
+导来规则	dao lai gui ze	1
+导来量	dao lai liang	1
+寿命特征	shou ming te zheng	1
+寿命特征曲线	shou ming te zheng qu xian	1
+封闭条件	feng bi tiao jian	1
+射影代数集	she ying dai shu ji	1
+射影关系	she ying guan xi	1
+射影区间	she ying qu jian	1
+射影参数	she ying can shu	1
+射影双纽线	she ying shuang niu xian	1
+射影同态	she ying tong tai	1
+射影对应面	she ying dui ying mian	1
+射影度量空间	she ying du liang kong jian	1
+射影星形线	she ying xing xing xian	1
+射影曲体	she ying qu ti	1
+射影极小曲面	she ying ji xiao qu mian	1
+射影法	she ying fa	1
+射影点列	she ying dian lie	1
+射影特殊单式群	she ying te shu dan shi qun	1
+射影特殊幺正群	she ying te shu yao zheng qun	1
+射影矩阵	she ying ju zhen	1
+射影线束	she ying xian shu	1
+射影群	she ying qun	1
+射影联系几何学	she ying lian xi ji he xue	1
+射影赋距空间	she ying fu ju kong jian	1
+射影轴	she ying zhou	1
+射影面束	she ying mian shu	1
+射线中心	she xian zhong xin	1
+射线束	she xian shu	1
+射线比	she xian bi	1
+小括弧	xiao kuo hu	1
+小数的循环节	xiao shu de xun huan jie	1
+小辅助圆	xiao fu zhu yuan	1
+尖点三次线	jian dian san ci xian	1
+尖点切线	jian dian qie xian	1
+尖点四次线	jian dian si ci xian	1
+尖点指数	jian dian zhi shu	1
+尖点线	jian dian xian	1
+尖点轨迹	jian dian gui ji	1
+尺度乘数	chi du cheng shu	1
+尺度变换	chi du bian huan	1
+尺度变换法	chi du bian huan fa	1
+尺度变量	chi du bian liang	1
+尺度因子	chi du yin zi	1
+尺度改变	chi du gai bian	1
+尺度效应	chi du xiao ying	1
+尺度数目	chi du shu mu	1
+尺度方程	chi du fang cheng	1
+尺度标记	chi du biao ji	1
+尺度模数	chi du mo shu	1
+尺度比	chi du bi	1
+尺度设计	chi du she ji	1
+局内部门	ju nei bu men	1
+局部三角形	ju bu san jiao xing	1
+局部值	ju bu zhi	1
+局部全有界群	ju bu quan you jie qun	1
+局部典范参数	ju bu dian fan can shu	1
+局部可解群	ju bu ke jie qun	1
+局部四面体	ju bu si mian ti	1
+局部坐标	ju bu zuo biao	1
+局部坐标变换	ju bu zuo biao bian huan	1
+局部基矢量	ju bu ji shi liang	1
+局部导算	ju bu dao suan	1
+局部射线锥	ju bu she xian zhui	1
+局部张量积	ju bu zhang liang ji	1
+局部弧连通空间	ju bu hu lian tong kong jian	1
+局部性质	ju bu xing zhi	1
+局部效应	ju bu xiao ying	1
+局部有界	ju bu you jie	1
+局部有界群	ju bu you jie qun	1
+局部有限复体	ju bu you xian fu ti	1
+局部有限的	ju bu you xian de	1
+局部极小化	ju bu ji xiao hua	1
+局部枚举法	ju bu mei ju fa	1
+局部欧氏空间	ju bu ou shi kong jian	1
+局部现象	ju bu xian xiang	1
+局部相图	ju bu xiang tu	1
+局部系数	ju bu xi shu	1
+局部系数群	ju bu xi shu qun	1
+局部紧致	ju bu jin zhi	1
+局部约束	ju bu yue shu	1
+局部编码	ju bu bian ma	1
+局部群	ju bu qun	1
+局部群系	ju bu qun xi	1
+局部舍入误差	ju bu she ru wu cha	1
+局部路径连通空间	ju bu lu jing lian tong kong jian	1
+局部闸函数	ju bu zha han shu	1
+屈服曲面	qu fu qu mian	1
+屈服条件	qu fu tiao jian	1
+展开系数	zhan kai xi shu	1
+展成树	zhan cheng shu	1
+展成部分分式	zhan cheng bu fen fen shi	1
+展成集	zhan cheng ji	1
+属性统计学	shu xing tong ji xue	1
+嵌入分量	qian ru fen liang	1
+嵌入级数	qian ru ji shu	1
+嵌入质理想	qian ru zhi li xiang	1
+嵌型同态	qian xing tong tai	1
+嵌型映射	qian xing ying she	1
+工作域	gong zuo yu	1
+左上极限	zuo shang ji xian	1
+左上标	zuo shang biao	1
+左乘法	zuo cheng fa	1
+左准反元素	zuo zhun fan yuan su	1
+左准正则元	zuo zhun zheng ze yuan	1
+左分配律	zuo fen pei lv	1
+左分量	zuo fen liang	1
+左反元素	zuo fan yuan su	1
+左同余关系	zuo tong yu guan xi	1
+左射影空间	zuo she ying kong jian	1
+左挠曲线	zuo nao qu xian	1
+左方连续性	zuo fang lian xu xing	1
+左旋曲线	zuo xuan qu xian	1
+左根基	zuo gen ji	1
+左消去律	zuo xiao qu lv	1
+左结合	zuo jie he	1
+左连续函数	zuo lian xu han shu	1
+左部表	zuo bu biao	1
+左零化子	zuo ling hua zi	1
+差分化	cha fen hua	1
+差分数组	cha fen shu zu	1
+差分格式的损耗	cha fen ge shi de sun hao	1
+差分格式的色散	cha fen ge shi de se san	1
+差分格式的频散	cha fen ge shi de pin san	1
+差分行列式	cha fen hang lie shi	1
+差分表达式	cha fen biao da shi	1
+差商算法	cha shang suan fa	1
+差错传播	cha cuo chuan bo	1
+已变换代换	yi bian huan dai huan	1
+布朗轨道	bu lang gui dao	1
+布朗运动过程	bu lang yun dong guo cheng	1
+希腊拉丁方格法	xi la la ding fang ge fa	1
+带小数	dai xiao shu	1
+带形区域	dai xing qu yu	1
+带形曲线	dai xing qu xian	1
+带形条件	dai xing tiao jian	1
+带标记变元	dai biao ji bian yuan	1
+带标记变量	dai biao ji bian liang	1
+带流形	dai liu xing	1
+带调和函数	dai tiao he han shu	1
+常峰态	chang feng tai	1
+常峰态分布	chang feng tai fen bu	1
+常差分微分方程	chang cha fen wei fen fang cheng	1
+常态估计量	chang tai gu ji liang	1
+常态几率曲线	chang tai ji lv qu xian	1
+常态分布曲线	chang tai fen bu qu xian	1
+常态分配曲线	chang tai fen pei qu xian	1
+常态化分布	chang tai hua fen bu	1
+常态化分配	chang tai hua fen pei	1
+常态密度函数	chang tai mi du han shu	1
+常态样本	chang tai yang ben	1
+常态次数分布	chang tai ci shu fen bu	1
+常态次数分配	chang tai ci shu fen pei	1
+常态次数曲线	chang tai ci shu qu xian	1
+常态母体	chang tai mu ti	1
+常态相关	chang tai xiang guan	1
+常态相关面	chang tai xiang guan mian	1
+常态积分	chang tai ji fen	1
+常态稳定过程	chang tai wen ding guo cheng	1
+常态量	chang tai liang	1
+常态量表	chang tai liang biao	1
+常态随机过程	chang tai sui ji guo cheng	1
+常数体	chang shu ti	1
+常数函数	chang shu han shu	1
+常数因子	chang shu yin zi	1
+常数映射	chang shu ying she	1
+常数曲率	chang shu qu lv	1
+常数消去法	chang shu xiao qu fa	1
+常数的枚举法	chang shu de mei ju fa	1
+常数的采用值	chang shu de cai yong zhi	1
+常数矩阵	chang shu ju zhen	1
+常数输入	chang shu shu ru	1
+常程序	chang cheng xu	1
+常螺旋线	chang luo xuan xian	1
+常螺旋面	chang luo xuan mian	1
+幂乘积	mi cheng ji	1
+幂平均	mi ping jun	1
+幂指数	mi zhi shu	1
+幂级数体	mi ji shu ti	1
+幂级数的松弛性	mi ji shu de song chi xing	1
+幂级数的缩减	mi ji shu de suo jian	1
+幂规律	mi gui lv	1
+幂零群类	mi ling qun lei	1
+平准线	ping zhun xian	1
+平凡位	ping fan wei	1
+平凡约束	ping fan yue shu	1
+平均中心差分	ping jun zhong xin cha fen	1
+平均乘积法	ping jun cheng ji fa	1
+平均仿射曲率	ping jun fang she qu lv	1
+平均共轭曲线	ping jun gong e qu xian	1
+平均共轭网	ping jun gong e wang	1
+平均再归时间	ping jun zai gui shi jian	1
+平均几率	ping jun ji lv	1
+平均出厂品质界限	ping jun chu chang pin zhi jie xian	1
+平均卵形线	ping jun luan xing xian	1
+平均参数	ping jun can shu	1
+平均变化率	ping jun bian hua lv	1
+平均品质量	ping jun pin zhi liang	1
+平均收敛	ping jun shou lian	1
+平均极限	ping jun ji xian	1
+平均算子	ping jun suan zi	1
+平均自由路径	ping jun zi you lu jing	1
+平均轴	ping jun zhou	1
+平均近似	ping jun jin si	1
+平均连续	ping jun lian xu	1
+平均集中度函数	ping jun ji zhong du han shu	1
+平坦流形	ping tan liu xing	1
+平坦点	ping tan dian	1
+平坦联系	ping tan lian xi	1
+平方关系	ping fang guan xi	1
+平方关系式	ping fang guan xi shi	1
+平方列联	ping fang lie lian	1
+平方取中法	ping fang qu zhong fa	1
+平曲面	ping qu mian	1
+平移曲面	ping yi qu mian	1
+平移算子	ping yi suan zi	1
+平稳分布	ping wen fen bu	1
+平稳分配	ping wen fen pei	1
+平稳切线	ping wen qie xian	1
+平稳密切面	ping wen mi qie mian	1
+平稳平面	ping wen ping mian	1
+平稳指数	ping wen zhi shu	1
+平稳指针	ping wen zhi zhen	1
+平稳流	ping wen liu	1
+平稳转移几率	ping wen zhuan yi ji lv	1
+平稳高斯过程	ping wen gao si guo cheng	1
+平行位移	ping xing wei yi	1
+平行变换	ping xing bian huan	1
+平行四边形定理	ping xing si bian xing ding li	1
+平行平面	ping xing ping mian	1
+平行弦法	ping xing xian fa	1
+平行截痕	ping xing jie hen	1
+平行扭结	ping xing niu jie	1
+平行曲线	ping xing qu xian	1
+平行曲面	ping xing qu mian	1
+平行线束	ping xing xian shu	1
+平行线束层	ping xing xian shu ceng	1
+平行缝隙	ping xing feng xi	1
+平行运动	ping xing yun dong	1
+平衡数组	ping heng shu zu	1
+平衡状位	ping heng zhuang wei	1
+平衡组态	ping heng zu tai	1
+平衡集	ping heng ji	1
+平面代数曲线	ping mian dai shu qu xian	1
+平面元	ping mian yuan	1
+平面公理	ping mian gong li	1
+平面公设	ping mian gong she	1
+平面变形	ping mian bian xing	1
+平面域	ping mian yu	1
+平面多角形	ping mian duo jiao xing	1
+平面对称	ping mian dui chen	1
+平面层	ping mian ceng	1
+平面形变	ping mian xing bian	1
+平面旋转矢量	ping mian xuan zhuan shi liang	1
+平面极坐标	ping mian ji zuo biao	1
+平面构形	ping mian gou xing	1
+平面渐伸线	ping mian jian shen xian	1
+平面渐屈线	ping mian jian qu xian	1
+平面网	ping mian wang	1
+平面联系	ping mian lian xi	1
+平面镜射	ping mian jing she	1
+并列函数	bing lie han shu	1
+并项检验法	bing xiang jian yan fa	1
+幺元分解	yao yuan fen jie	1
+幺拟群	yao ni qun	1
+幺模特性	yao mo te xing	1
+幺正几何	yao zheng ji he	1
+幺正双线性形式	yao zheng shuang xian xing xing shi	1
+幺正基底	yao zheng ji di	1
+幺正子群	yao zheng zi qun	1
+幺正等价	yao zheng deng jia	1
+幺正限制	yao zheng xian zhi	1
+广义上界技巧	guang yi shang jie ji qiao	1
+广义上界法	guang yi shang jie fa	1
+广义二项分布	guang yi er xiang fen bu	1
+广义二项分配	guang yi er xiang fen pei	1
+广义交换子	guang yi jiao huan zi	1
+广义凸函数	guang yi tu han shu	1
+广义单体法	guang yi dan ti fa	1
+广义变异数	guang yi bian yi shu	1
+广义均值定理	guang yi jun zhi ding li	1
+广义多项式	guang yi duo xiang shi	1
+广义实数	guang yi shi shu	1
+广义循环代数	guang yi xun huan dai shu	1
+广义拉格朗日乘子	guang yi la ge lang ri cheng zi	1
+广义指令	guang yi zhi ling	1
+广义指数赋值	guang yi zhi shu fu zhi	1
+广义线性规划	guang yi xian xing gui hua	1
+广义要求空间	guang yi yao qiu kong jian	1
+广义谓词演算	guang yi wei ci yan suan	1
+广义赋值环	guang yi fu zhi huan	1
+广义超几何微分方程	guang yi chao ji he wei fen fang cheng	1
+广义边界条件	guang yi bian jie tiao jian	1
+广义近似	guang yi jin si	1
+广义逆元	guang yi ni yuan	1
+广义逼近	guang yi bi jin	1
+广义阶乘	guang yi jie cheng	1
+广义随机矩阵	guang yi sui ji ju zhen	1
+序凸映射	xu tu ying she	1
+序函数	xu han shu	1
+序同态	xu tong tai	1
+序完备集	xu wan bei ji	1
+序对集合	xu dui ji he	1
+序数代数	xu shu dai shu	1
+序闭包	xu bi bao	1
+库存准则	ku cun zhun ze	1
+应用几率论	ying yong ji lv lun	1
+度量不变量	du liang bu bian liang	1
+度量关系	du liang guan xi	1
+度量几何	du liang ji he	1
+度量变换	du liang bian huan	1
+度量同构	du liang tong gou	1
+度量工具	du liang gong ju	1
+度量张量	du liang zhang liang	1
+度量性质	du liang xing zhi	1
+度量相等	du liang xiang deng	1
+度量积	du liang ji	1
+度量稠密	du liang chou mi	1
+度量等式	du liang deng shi	1
+度量群	du liang qun	1
+延拓法	yan tuo fa	1
+延拓点变换	yan tuo dian bian huan	1
+延滞分布	yan zhi fen bu	1
+延续特性	yan xu te xing	1
+延续记号	yan xu ji hao	1
+延迟分布	yan chi fen bu	1
+延迟服务系统	yan chi fu wu xi tong	1
+延迟系统	yan chi xi tong	1
+延迟趋向于极限	yan chi qu xiang yu ji xian	1
+建模变换	jian mo bian huan	1
+建造函数法	jian zao han shu fa	1
+廿四胞超体	nian si bao chao ti	1
+开区域	kai qu yu	1
+开单体	kai dan ti	1
+开变换	kai bian huan	1
+开圆盘	kai yuan pan	1
+开型副程序	kai xing fu cheng xu	1
+开基底	kai ji di	1
+开复体	kai fu ti	1
+开多边形	kai duo bian xing	1
+开始迭代	kai shi die dai	1
+开子复体	kai zi fu ti	1
+开式求积分公式	kai shi qiu ji fen gong shi	1
+开式求面积公式	kai shi qiu mian ji gong shi	1
+开循环	kai xun huan	1
+开方法	kai fang fa	1
+开曲面	kai qu mian	1
+开流形	kai liu xing	1
+开系统	kai xi tong	1
+开语句	kai yu ju	1
+开连续统	kai lian xu tong	1
+开邻域	kai lin yu	1
+开闭子集	kai bi zi ji	1
+异号相关	yi hao xiang guan	1
+异奇偶性	yi ji ou xing	1
+异样性	yi yang xing	1
+异质分布	yi zhi fen bu	1
+异质分配	yi zhi fen pei	1
+异质性检验	yi zhi xing jian yan	1
+引入变量法	yin ru bian liang fa	1
+张弛振荡	zhang chi zhen dang	1
+张量发散	zhang liang fa san	1
+张量变换	zhang liang bian huan	1
+张量束	zhang liang shu	1
+张量的外积	zhang liang de wai ji	1
+张量的阶	zhang liang de jie	1
+张量等式	zhang liang deng shi	1
+弧元素	hu yuan su	1
+弧度量	hu du liang	1
+弧微分	hu wei fen	1
+弧立元	hu li yuan	1
+弧连通集	hu lian tong ji	1
+弧长元素	hu chang yuan su	1
+弯曲中心	wan qu zhong xin	1
+弯曲面	wan qu mian	1
+弱不连续性	ruo bu lian xu xing	1
+弱内向映射	ruo nei xiang ying she	1
+弱准质	ruo zhun zhi	1
+弱函数	ruo han shu	1
+弱单比特	ruo dan bi te	1
+弱单调函数	ruo dan diao han shu	1
+弱变分	ruo bian fen	1
+弱可测	ruo ke ce	1
+弱同调群	ruo tong diao qun	1
+弱大数法则	ruo da shu fa ze	1
+弱奇异性	ruo qi yi xing	1
+弱完备空间	ruo wan bei kong jian	1
+弱对局	ruo dui ju	1
+弱对角线优势	ruo dui jiao xian you shi	1
+弱导数	ruo dao shu	1
+弱平稳随机过程	ruo ping wen sui ji guo cheng	1
+弱循环矩阵	ruo xun huan ju zhen	1
+弱星拓扑	ruo xing tuo pu	1
+弱星紧致	ruo xing jin zhi	1
+弱有界集	ruo you jie ji	1
+弱条件	ruo tiao jian	1
+弱混合假设	ruo hun he jia she	1
+弱相对极小	ruo xiang dui ji xiao	1
+弱积分	ruo ji fen	1
+弱边界条件	ruo bian jie tiao jian	1
+弱连续随机过程	ruo lian xu sui ji guo cheng	1
+强不变性	qiang bu bian xing	1
+强不连续性	qiang bu lian xu xing	1
+强制函数	qiang zhi han shu	1
+强制映射	qiang zhi ying she	1
+强制运动	qiang zhi yun dong	1
+强度分布	qiang du fen bu	1
+强度分配	qiang du fen pei	1
+强度级	qiang du ji	1
+强弱连续映射	qiang ruo lian xu ying she	1
+强弱闭映射	qiang ruo bi ying she	1
+强连通复体	qiang lian tong fu ti	1
+强连通矢图	qiang lian tong shi tu	1
+强逼近	qiang bi jin	1
+归纳法公理	gui na fa gong li	1
+归纳法公设	gui na fa gong she	1
+归纳法原则	gui na fa yuan ze	1
+归纳统计学	gui na tong ji xue	1
+形变二次式	xing bian er ci shi	1
+形变条件	xing bian tiao jian	1
+形变比	xing bian bi	1
+形变矩阵	xing bian ju zhen	1
+形变链	xing bian lian	1
+形式估计量	xing shi gu ji liang	1
+形式体系化	xing shi ti xi hua	1
+形式公理学	xing shi gong li xue	1
+形式公设学	xing shi gong she xue	1
+形式函数	xing shi han shu	1
+形式变换	xing shi bian huan	1
+形式同调论	xing shi tong diao lun	1
+形式导数	xing shi dao shu	1
+形式展开	xing shi zhan kai	1
+形式幂	xing shi mi	1
+形式幂级数	xing shi mi ji shu	1
+形式形变	xing shi xing bian	1
+形式推导	xing shi tui dao	1
+形式推理	xing shi tui li	1
+形式次数	xing shi ci shu	1
+形式演释	xing shi yan shi	1
+形式的首项系数	xing shi de shou xiang xi shu	1
+形式离散误差	xing shi li san wu cha	1
+形式证明	xing shi zheng ming	1
+形式证法	xing shi zheng fa	1
+形式近似	xing shi jin si	1
+形状函数	xing zhuang han shu	1
+往复方法	wang fu fang fa	1
+径向偏差	jing xiang pian cha	1
+径向对称	jing xiang dui chen	1
+径向应力	jing xiang ying li	1
+径向应变	jing xiang ying bian	1
+径向线	jing xiang xian	1
+径点射影	jing dian she ying	1
+待定乘数	dai ding cheng shu	1
+循环元	xun huan yuan	1
+循环公式	xun huan gong shi	1
+循环关系	xun huan guan xi	1
+循环函数	xun huan han shu	1
+循环分数	xun huan fen shu	1
+循环卷积	xun huan juan ji	1
+循环图	xun huan tu	1
+循环对合	xun huan dui he	1
+循环对称函数	xun huan dui chen han shu	1
+循环射影	xun huan she ying	1
+循环并矢	xun huan bing shi	1
+循环扩张体	xun huan kuo zhang ti	1
+循环排列码	xun huan pai lie ma	1
+循环效应	xun huan xiao ying	1
+循环方阵	xun huan fang zhen	1
+循环极限	xun huan ji xian	1
+循环检验	xun huan jian yan	1
+循环次序	xun huan ci xu	1
+循环法	xun huan fa	1
+循环流	xun huan liu	1
+循环直射	xun huan zhi she	1
+循环相关	xun huan xiang guan	1
+循环空间	xun huan kong jian	1
+循环级数	xun huan ji shu	1
+循环表	xun huan biao	1
+循环表现	xun huan biao xian	1
+循环迭代法	xun huan die dai fa	1
+微分体	wei fen ti	1
+微分分析	wei fen fen xi	1
+微分分析仪	wei fen fen xi yi	1
+微分参数	wei fen can shu	1
+微分因子	wei fen yin zi	1
+微分因子类	wei fen yin zi lei	1
+微分多项式	wei fen duo xiang shi	1
+微分多项式环	wei fen duo xiang shi huan	1
+微分形式的不变性	wei fen xing shi de bu bian xing	1
+微分方程解算机	wei fen fang cheng jie suan ji	1
+微分方程论	wei fen fang cheng lun	1
+微分曲线	wei fen qu xian	1
+微分校正法	wei fen xiao zheng fa	1
+微分的轨道	wei fen de gui dao	1
+微分积分方程	wei fen ji fen fang cheng	1
+微分类	wei fen lei	1
+微分线束几何	wei fen xian shu ji he	1
+微分组	wei fen zu	1
+微分网格方程	wei fen wang ge fang cheng	1
+微分群	wei fen qun	1
+微分质理想	wei fen zhi li xiang	1
+微分连锁律	wei fen lian suo lv	1
+微分阶	wei fen jie	1
+微扰映射	wei rao ying she	1
+微扰法	wei rao fa	1
+微扰矩阵	wei rao ju zhen	1
+微扰项	wei rao xiang	1
+微摄动	wei she dong	1
+微程序计算机	wei cheng xu ji suan ji	1
+德摩根法则	de mo gen fa ze	1
+心射图形	xin she tu xing	1
+心影变换	xin ying bian huan	1
+忠实因子	zhong shi yin zi	1
+快速截取	kuai su jie qu	1
+快速收敛	kuai su shou lian	1
+快速波	kuai su bo	1
+怀疑区域	huai yi qu yu	1
+总体参数	zong ti can shu	1
+总体性质	zong ti xing zhi	1
+总体方差	zong ti fang cha	1
+总体标准差	zong ti biao zhun cha	1
+总体约束	zong ti yue shu	1
+总体经济模型	zong ti jing ji mo xing	1
+总值加权法	zong zhi jia quan fa	1
+总偏离度	zong pian li du	1
+总和公式	zong he gong shi	1
+总回归曲线	zong hui gui qu xian	1
+总矩阵代数	zong ju zhen dai shu	1
+总计算速度	zong ji suan su du	1
+恒等于零	heng deng yu ling	1
+恒等变换	heng deng bian huan	1
+恒等算子	heng deng suan zi	1
+恒等赋值	heng deng fu zhi	1
+恒等量	heng deng liang	1
+悬垂列	xuan chui lie	1
+惩罚函数算法	cheng fa han shu suan fa	1
+惩罚法	cheng fa fa	1
+惯性坐标	guan xing zuo biao	1
+惯量法	guan liang fa	1
+意外寿险数理	yi wai shou xian shu li	1
+慢行停止	man xing ting zhi	1
+成分理想	cheng fen li xiang	1
+成双可迁群	cheng shuang ke qian qun	1
+成组抽样单位	cheng zu chou yang dan wei	1
+截尾级数	jie wei ji shu	1
+截棱柱	jie leng zhu	1
+截面曲率	jie mian qu lv	1
+截面模数	jie mian mo shu	1
+截面法	jie mian fa	1
+所选类	suo xuan lei	1
+扇形球调和函数	shan xing qiu tiao he han shu	1
+扇调和函数	shan tiao he han shu	1
+扩充浮点运算	kuo chong fu dian yun suan	1
+扩大因子	kuo da yin zi	1
+扩大抽样	kuo da chou yang	1
+扩大率	kuo da shuai	1
+扩张映射	kuo zhang ying she	1
+扩张正交群	kuo zhang zheng jiao qun	1
+扫散法	sao san fa	1
+扫散消去法	sao san xiao qu fa	1
+扭曲面	niu qu mian	1
+扭结环面	niu jie huan mian	1
+扭结表	niu jie biao	1
+承载函数	cheng zai han shu	1
+承载形	cheng zai xing	1
+承载曲线	cheng zai qu xian	1
+承载频率	cheng zai pin lv	1
+技术系数	ji shu xi shu	1
+投入产出模型	tou ru chan chu mo xing	1
+投入产出系数	tou ru chan chu xi shu	1
+投引公式	tou yin gong shi	1
+投影尺度	tou ying chi du	1
+投影柱	tou ying zhu	1
+折半插值	zhe ban cha zhi	1
+折半法	zhe ban fa	1
+折叠点	zhe die dian	1
+折叠频率	zhe die pin lv	1
+折扣因子	zhe kou yin zi	1
+折扣最小平方法	zhe kou zui xiao ping fang fa	1
+折扣级数	zhe kou ji shu	1
+折扣费用	zhe kou fei yong	1
+折线函数	zhe xian han shu	1
+折线法	zhe xian fa	1
+抛物分布	pao wu fen bu	1
+抛物双曲线	pao wu shuang qu xian	1
+抛物叶形线	pao wu ye xing xian	1
+抛物圆丛	pao wu yuan cong	1
+抛物型	pao wu xing	1
+抛物型偏微分方程	pao wu xing pian wei fen fang cheng	1
+抛物型变换	pao wu xing bian huan	1
+抛物型超柱面	pao wu xing chao zhu mian	1
+抛物射线丛	pao wu she xian cong	1
+抛物差值	pao wu cha zhi	1
+抛物度量几何	pao wu du liang ji he	1
+抛物度量群	pao wu du liang qun	1
+抛物性射影	pao wu xing she ying	1
+抛物性透射	pao wu xing tou she	1
+抛物悬链线	pao wu xuan lian xian	1
+抛物挠线	pao wu nao xian	1
+抛物曲线	pao wu qu xian	1
+抛物曲面	pao wu qu mian	1
+抛物流形	pao wu liu xing	1
+抛物直射变换	pao wu zhi she bian huan	1
+抛物矩阵	pao wu ju zhen	1
+抛物空间	pao wu kong jian	1
+抛物线拱形	pao wu xian gong xing	1
+抛物线束	pao wu xian shu	1
+抛物线段	pao wu xian duan	1
+抛物线汇	pao wu xian hui	1
+抛物线的顶点	pao wu xian de ding dian	1
+抛物脐点	pao wu qi dian	1
+抛物螺线	pao wu luo xian	1
+抛物透视性	pao wu tou shi xing	1
+抛物锥	pao wu zhui	1
+抛物面坐标	pao wu mian zuo biao	1
+抛物面法	pao wu mian fa	1
+抽样函数	chou yang han shu	1
+抽样分布论	chou yang fen bu lun	1
+抽样性质	chou yang xing zhi	1
+抽样时间	chou yang shi jian	1
+抽样时间截口	chou yang shi jian jie kou	1
+抽样检查用表	chou yang jian cha yong biao	1
+抽象原则	chou xiang yuan ze	1
+抽象实数体	chou xiang shi shu ti	1
+抽象积分	chou xiang ji fen	1
+抽象空间	chou xiang kong jian	1
+抽象算子	chou xiang suan zi	1
+抽象胞腔复体	chou xiang bao qiang fu ti	1
+抽象范畴	chou xiang fan chou	1
+拆解能力	chai jie neng li	1
+拉普拉斯古典概率	la pu la si gu dian gai lv	1
+拉普拉斯概率	la pu la si gai lv	1
+拉格朗日插值多项式	la ge lang ri cha zhi duo xiang shi	1
+拐切线	guai qie xian	1
+拐射线	guai she xian	1
+拐渐近线	guai jian jin xian	1
+拐结点	guai jie dian	1
+拓扑代数	tuo pu dai shu	1
+拓扑体	tuo pu ti	1
+拓扑分析	tuo pu fen xi	1
+拓扑单体	tuo pu dan ti	1
+拓扑基底	tuo pu ji di	1
+拓扑复体	tuo pu fu ti	1
+拓扑完备空间	tuo pu wan bei kong jian	1
+拓扑嵌入	tuo pu qian ru	1
+拓扑形变	tuo pu xing bian	1
+拓扑性质	tuo pu xing zhi	1
+拓扑浸入	tuo pu jin ru	1
+拓扑环	tuo pu huan	1
+拓扑矢量空间	tuo pu shi liang kong jian	1
+拓扑积	tuo pu ji	1
+拓扑等价变换	tuo pu deng jia bian huan	1
+拓扑等价空间	tuo pu deng jia kong jian	1
+拓扑线性代数	tuo pu xian xing dai shu	1
+拓扑认同	tuo pu ren tong	1
+拓扑黏合	tuo pu nian he	1
+拟保角映射	ni bao jiao ying she	1
+拟值谱法	ni zhi pu fa	1
+拟几何环	ni ji he huan	1
+拟函数	ni han shu	1
+拟切线	ni qie xian	1
+拟切面	ni qie mian	1
+拟变量	ni bian liang	1
+拟周期函数	ni zhou qi han shu	1
+拟周期弧	ni zhou qi hu	1
+拟周期问题	ni zhou qi wen ti	1
+拟复体流形	ni fu ti liu xing	1
+拟定义	ni ding yi	1
+拟平行线	ni ping xing xian	1
+拟平行面	ni ping xing mian	1
+拟度量	ni du liang	1
+拟度量空间	ni du liang kong jian	1
+拟张量	ni zhang liang	1
+拟微分方程	ni wei fen fang cheng	1
+拟微分算子	ni wei fen suan zi	1
+拟微分算子符号	ni wei fen suan zi fu hao	1
+拟悬链线	ni xuan lian xian	1
+拟指令	ni zhi ling	1
+拟旋轮类曲线	ni xuan lun lei qu xian	1
+拟旋轮线	ni xuan lun xian	1
+拟曳物线	ni ye wu xian	1
+拟柱体	ni zhu ti	1
+拟椭圆积分	ni tuo yuan ji fen	1
+拟法线	ni fa xian	1
+拟流形	ni liu xing	1
+拟球形曲面	ni qiu xing qu mian	1
+拟球形空间	ni qiu xing kong jian	1
+拟球状螺旋面	ni qiu zhuang luo xuan mian	1
+拟球面	ni qiu mian	1
+拟目标语言	ni mu biao yu yan	1
+拟矢量	ni shi liang	1
+拟箕舌线	ni ji she xian	1
+拟紧致空间	ni jin zhi kong jian	1
+拟纤维空间	ni xian wei kong jian	1
+拟纯量	ni chun liang	1
+拟群结构	ni qun jie gou	1
+拟自守函数	ni zi shou han shu	1
+拟螺线	ni luo xian	1
+拟补余	ni bu yu	1
+拟解析函数	ni jie xi han shu	1
+拟语句	ni yu ju	1
+拟质函数	ni zhi han shu	1
+拟赋值	ni fu zhi	1
+拟赋值环	ni fu zhi huan	1
+拟赋范空间	ni fu fan kong jian	1
+拟赋范线性空间	ni fu fan xian xing kong jian	1
+拟赋距空间	ni fu ju kong jian	1
+拟超椭圆积分	ni chao tuo yuan ji fen	1
+拟随机串行的周期性	ni sui ji chuan xing de zhou qi xing	1
+拟随机信号	ni sui ji xin hao	1
+拟随机数	ni sui ji shu	1
+拟随机矢量	ni sui ji shi liang	1
+拟随机码	ni sui ji ma	1
+拟非定态法	ni fei ding tai fa	1
+拟面积	ni mian ji	1
+择一最佳	ze yi zui jia	1
+择一活动	ze yi huo dong	1
+括弧运算	kuo hu yun suan	1
+拱形曲线	gong xing qu xian	1
+拼三小组	pin san xiao zu	1
+拼三点组	pin san dian zu	1
+指令修改	zhi ling xiu gai	1
+指令集合	zhi ling ji he	1
+指向类	zhi xiang lei	1
+指定基点	zhi ding ji dian	1
+指序编号	zhi xu bian hao	1
+指数不等式	zhi shu bu deng shi	1
+指数同态	zhi shu tong tai	1
+指数外插法	zhi shu wai cha fa	1
+指数式渐近稳定	zhi shu shi jian jin wen ding	1
+指数方程	zhi shu fang cheng	1
+指数法则	zhi shu fa ze	1
+指数级数	zhi shu ji shu	1
+指数群	zhi shu qun	1
+指数衰退	zhi shu shuai tui	1
+指数记号	zhi shu ji hao	1
+指数跳跃函数	zhi shu tiao yue han shu	1
+指数项	zhi shu xiang	1
+指针图	zhi zhen tu	1
+指针律	zhi zhen lv	1
+指针的正交性	zhi zhen de zheng jiao xing	1
+指针相关	zhi zhen xiang guan	1
+指针线	zhi zhen xian	1
+按大小排位	an da xiao pai wei	1
+挠切点	nao qie dian	1
+挠切面	nao qie mian	1
+挠四边形	nao si bian xing	1
+挠平行性	nao ping xing xing	1
+挠平行线	nao ping xing xian	1
+挠度多边形	nao du duo bian xing	1
+挠度方程	nao du fang cheng	1
+挠度曲线	nao du qu xian	1
+挠曲线	nao qu xian	1
+挠点线	nao dian xian	1
+振动不连续点	zhen dong bu lian xu dian	1
+振动中心	zhen dong zhong xin	1
+振动函数	zhen dong han shu	1
+振动因子	zhen dong yin zi	1
+振动因数	zhen dong yin shu	1
+振动曲线	zhen dong qu xian	1
+振动理论	zhen dong li lun	1
+振动间断点	zhen dong jian duan dian	1
+振幅几率密度	zhen fu ji lv mi du	1
+振荡子	zhen dang zi	1
+振荡常数	zhen dang chang shu	1
+振荡系统	zhen dang xi tong	1
+振荡级数	zhen dang ji shu	1
+损失延滞系统	sun shi yan zhi xi tong	1
+损失部分	sun shi bu fen	1
+损根方程	sun gen fang cheng	1
+损耗函数	sun hao han shu	1
+损耗因子	sun hao yin zi	1
+损耗曲线	sun hao qu xian	1
+换位规则	huan wei gui ze	1
+换位运算	huan wei yun suan	1
+换底公式	huan di gong shi	1
+换算因子	huan suan yin zi	1
+换质位	huan zhi wei	1
+换质位法	huan zhi wei fa	1
+换量系数	huan liang xi shu	1
+捷联式	jie lian shi	1
+捷除法	jie chu fa	1
+排列符号	pai lie fu hao	1
+排容原理	pai rong yuan li	1
+排队输入流	pai dui shu ru liu	1
+探测曲线	tan ce qu xian	1
+接同态	jie tong tai	1
+接续值	jie xu zhi	1
+接触不连续	jie chu bu lian xu	1
+接触元素	jie chu yuan su	1
+接触层	jie chu ceng	1
+接触间断	jie chu jian duan	1
+控制水准	kong zhi shui zhun	1
+控制界限	kong zhi jie xian	1
+控制组合	kong zhi zu he	1
+控制群	kong zhi qun	1
+控制记数器	kong zhi ji shu qi	1
+推动信号	tui dong xin hao	1
+推成包络	tui cheng bao luo	1
+推成曲线	tui cheng qu xian	1
+推理规则的完备性	tui li gui ze de wan bei xing	1
+推论统计	tui lun tong ji	1
+推论规则	tui lun gui ze	1
+掷硬币对局	zhi ying bi dui ju	1
+描述函数	miao shu han shu	1
+描述性定义	miao shu xing ding yi	1
+插值级数	cha zhi ji shu	1
+摩擦锥面	mo ca zhui mian	1
+操作字母	cao zuo zi mu	1
+操作字码	cao zuo zi ma	1
+操作指示符号	cao zuo zhi shi fu hao	1
+操作数码	cao zuo shu ma	1
+操作特征函数	cao zuo te zheng han shu	1
+支付矩阵	zhi fu ju zhen	1
+支奇异点	zhi qi yi dian	1
+支撑曲线	zhi cheng qu xian	1
+支空间	zhi kong jian	1
+支路方程	zhi lu fang cheng	1
+收尾作用码	shou wei zuo yong ma	1
+收敛判别准则	shou lian pan bie zhun ze	1
+收敛判别法	shou lian pan bie fa	1
+收敛加速	shou lian jia su	1
+收敛区间	shou lian qu jian	1
+收敛原则	shou lian yuan ze	1
+收敛域	shou lian yu	1
+收敛带	shou lian dai	1
+收敛指数	shou lian zhi shu	1
+收敛插值法	shou lian cha zhi fa	1
+收敛检验	shou lian jian yan	1
+收敛滤透化	shou lian lv tou hua	1
+收敛理论	shou lian li lun	1
+收敛的环带	shou lian de huan dai	1
+收敛矩阵	shou lian ju zhen	1
+收敛积分	shou lian ji fen	1
+收敛语句	shou lian yu ju	1
+收敛趋势	shou lian qu shi	1
+收敛连分数	shou lian lian fen shu	1
+放射螺线	fang she luo xian	1
+放弃优先	fang qi you xian	1
+放流图	fang liu tu	1
+放流曲线	fang liu qu xian	1
+效率估计	xiao lv gu ji	1
+效率因子	xiao lv yin zi	1
+散布系数	san bu xi shu	1
+散布覆盖	san bu fu gai	1
+数值不变量	shu zhi bu bian liang	1
+数值估计	shu zhi gu ji	1
+数值处理	shu zhi chu li	1
+数值实验	shu zhi shi yan	1
+数值常数	shu zhi chang shu	1
+数值张量	shu zhi zhang liang	1
+数值微积分	shu zhi wei ji fen	1
+数值部分	shu zhi bu fen	1
+数字乘法器	shu zi cheng fa qi	1
+数字方程	shu zi fang cheng	1
+数字模拟型	shu zi mo ni xing	1
+数字模拟转换	shu zi mo ni zhuan huan	1
+数字电脑	shu zi dian nao	1
+数字积分	shu zi ji fen	1
+数字自动设备	shu zi zi dong she bei	1
+数字行列式	shu zi hang lie shi	1
+数字语言	shu zi yu yan	1
+数字转换器	shu zi zhuan huan qi	1
+数学哲学	shu xue zhe xue	1
+数据处理机	shu ju chu li ji	1
+数据处理程序	shu ju chu li cheng xu	1
+数据的数组	shu ju de shu zu	1
+数据窗口	shu ju chuang kou	1
+数据简化系统	shu ju jian hua xi tong	1
+数的凑整法则	shu de cou zheng fa ze	1
+数的超越性	shu de chao yue xing	1
+数目识别	shu mu shi bie	1
+数组声明	shu zu sheng ming	1
+数组标志符	shu zu biao zhi fu	1
+数组段	shu zu duan	1
+数组表	shu zu biao	1
+数论法	shu lun fa	1
+整体渐近稳定	zheng ti jian jin wen ding	1
+整体渐进稳定	zheng ti jian jin wen ding	1
+整因子	zheng yin zi	1
+整备拆解	zheng bei chai jie	1
+整性化	zheng xing hua	1
+整数基	zheng shu ji	1
+整数点	zheng shu dian	1
+整数的因数	zheng shu de yin shu	1
+整数的离散性	zheng shu de li san xing	1
+整数系	zheng shu xi	1
+整有理函数	zheng you li han shu	1
+整标度	zheng biao du	1
+整系数多项式	zheng xi shu duo xiang shi	1
+整级数	zheng ji shu	1
+整超越函数	zheng chao yue han shu	1
+整除部分	zheng chu bu fen	1
+文本常数	wen ben chang shu	1
+文本方程	wen ben fang cheng	1
+文本系数	wen ben xi shu	1
+文本表达式	wen ben biao da shi	1
+文本记号	wen ben ji hao	1
+文本辨认	wen ben bian ren	1
+斜上三角形	xie shang san jiao xing	1
+斜交轨迹	xie jiao gui ji	1
+斜升搜索	xie sheng sou suo	1
+斜坡式差分表	xie po shi cha fen biao	1
+斜垂足线	xie chui zu xian	1
+斜对称	xie dui chen	1
+斜对称并矢	xie dui chen bing shi	1
+斜对称矩阵	xie dui chen ju zhen	1
+斜对称算子	xie dui chen suan zi	1
+斜对称纯量积	xie dui chen chun liang ji	1
+斜对称部分	xie dui chen bu fen	1
+斜平行六面体	xie ping xing liu mian ti	1
+斜平面三角形	xie ping mian san jiao xing	1
+斜截柱	xie jie zhu	1
+斜截棱柱	xie jie leng zhu	1
+斜截痕	xie jie hen	1
+斜星形线	xie xing xing xian	1
+斜曲面	xie qu mian	1
+斜激波面	xie ji bo mian	1
+斜环索线	xie huan suo xian	1
+斜矩阵	xie ju zhen	1
+斜螺旋面	xie luo xuan mian	1
+斜行列式	xie hang lie shi	1
+斜角球面三角形	xie jiao qiu mian san jiao xing	1
+斜角锥	xie jiao zhui	1
+斜驶代换	xie shi dai huan	1
+斜驶变换	xie shi bian huan	1
+斜驶循环群	xie shi xun huan qun	1
+斜驶曲线	xie shi qu xian	1
+斜驶螺线	xie shi luo xian	1
+断定号	duan ding hao	1
+断定的	duan ding de	1
+断定错误	duan ding cuo wu	1
+断言集	duan yan ji	1
+方代数	fang dai shu	1
+方位空间	fang wei kong jian	1
+方向几何学	fang xiang ji he xue	1
+方向分量	fang xiang fen liang	1
+方向参数	fang xiang can shu	1
+方向反应样式	fang xiang fan ying yang shi	1
+方向变量	fang xiang bian liang	1
+方向因子	fang xiang yin zi	1
+方向因数	fang xiang yin shu	1
+方向律	fang xiang lv	1
+方向指数	fang xiang zhi shu	1
+方向系数	fang xiang xi shu	1
+方向获益	fang xiang huo yi	1
+方括弧	fang kuo hu	1
+方程序论	fang cheng xu lun	1
+方程组的兼容性	fang cheng zu de jian rong xing	1
+方系统	fang xi tong	1
+方阵固有矢量	fang zhen gu you shi liang	1
+方阵特征值	fang zhen te zheng zhi	1
+方阵环	fang zhen huan	1
+方阵的特征值	fang zhen de te zheng zhi	1
+旋动包络	xuan dong bao luo	1
+旋转双曲面	xuan zhuan shuang qu mian	1
+旋转反射群	xuan zhuan fan she qun	1
+旋转坐标	xuan zhuan zuo biao	1
+旋转抛物面	xuan zhuan pao wu mian	1
+旋转柱体	xuan zhuan zhu ti	1
+旋转椭圆抛物面	xuan zhuan tuo yuan pao wu mian	1
+旋转椭圆面	xuan zhuan tuo yuan mian	1
+旋转矢量场	xuan zhuan shi liang chang	1
+旋轮类曲线	xuan lun lei qu xian	1
+旋轮线	xuan lun xian	1
+旋量相关	xuan liang xiang guan	1
+旗状的	qi zhuang de	1
+无处稠密的	wu chu chou mi de	1
+无尽连分数	wu jin lian fen shu	1
+无差别曲线	wu cha bie qu xian	1
+无心二次曲面	wu xin er ci qu mian	1
+无心锥线	wu xin zhui xian	1
+无权数系	wu quan shu xi	1
+无权码	wu quan ma	1
+无条件不等式	wu tiao jian bu deng shi	1
+无条件收敛	wu tiao jian shou lian	1
+无条件稳定性	wu tiao jian wen ding xing	1
+无条件转移	wu tiao jian zhuan yi	1
+无根基环	wu gen ji huan	1
+无理不变式	wu li bu bian shi	1
+无理对合	wu li dui he	1
+无理指数	wu li zhi shu	1
+无理数论	wu li shu lun	1
+无界覆盖面	wu jie fu gai mian	1
+无穷不连续点	wu qiong bu lian xu dian	1
+无穷增加	wu qiong zeng jia	1
+无穷大的阶	wu qiong da de jie	1
+无穷小位移	wu qiong xiao wei yi	1
+无穷小元素	wu qiong xiao yuan su	1
+无穷小变形	wu qiong xiao bian xing	1
+无穷小变换	wu qiong xiao bian huan	1
+无穷小圆	wu qiong xiao yuan	1
+无穷小旋转	wu qiong xiao xuan zhuan	1
+无穷小法	wu qiong xiao fa	1
+无穷小生成元	wu qiong xiao sheng cheng yuan	1
+无穷小的阶	wu qiong xiao de jie	1
+无穷小线性变换	wu qiong xiao xian xing bian huan	1
+无穷小群	wu qiong xiao qun	1
+无穷性公理	wu qiong xing gong li	1
+无穷性公设	wu qiong xing gong she	1
+无穷积分	wu qiong ji fen	1
+无穷级数论	wu qiong ji shu lun	1
+无穷近	wu qiong jin	1
+无穷近点	wu qiong jin dian	1
+无穷远处奇异点	wu qiong yuan chu qi yi dian	1
+无穷远极	wu qiong yuan ji	1
+无穷远虚圆	wu qiong yuan xu yuan	1
+无穷重数	wu qiong chong shu	1
+无约束不变式	wu yue shu bu bian shi	1
+无约束变量	wu yue shu bian liang	1
+无缺曲线	wu que qu xian	1
+无重复变更	wu chong fu bian geng	1
+无量纲单位	wu liang gang dan wei	1
+无量纲参数	wu liang gang can shu	1
+无量纲系数	wu liang gang xi shu	1
+无限复体	wu xian fu ti	1
+无限直积	wu xian zhi ji	1
+无限矩阵	wu xian ju zhen	1
+无限维积分	wu xian wei ji fen	1
+无限范围逼近	wu xian fan wei bi jin	1
+无限集	wu xian ji	1
+无限页区域	wu xian ye qu yu	1
+既分可测群	ji fen ke ce qun	1
+既拓扑化	ji tuo pu hua	1
+既约的	ji yue de	1
+时空张量	shi kong zhang liang	1
+时间串行的季节效应	shi jian chuan xing de ji jie xiao ying	1
+时间串行的峰点	shi jian chuan xing de feng dian	1
+时间元素	shi jian yuan su	1
+时间可逆向性	shi jian ke ni xiang xing	1
+时间因子	shi jian yin zi	1
+时间最佳	shi jian zui jia	1
+时间路径	shi jian lu jing	1
+星复体	xing fu ti	1
+星形域	xing xing yu	1
+星形映射	xing xing ying she	1
+星形集	xing xing ji	1
+星收敛	xing shou lian	1
+星散线	xing san xian	1
+星有限复体	xing you xian fu ti	1
+星细分	xing xi fen	1
+星芒五角形	xing mang wu jiao xing	1
+映射扩张	ying she kuo zhang	1
+映射的微分	ying she de wei fen	1
+映射的扩张	ying she de kuo zhang	1
+显式教学	xian shi jiao xue	1
+显式有限差分	xian shi you xian cha fen	1
+显式法	xian shi fa	1
+显性松弛	xian xing song chi	1
+显明定义	xian ming ding yi	1
+显示处理器	xian shi chu li qi	1
+显示档	xian shi dang	1
+显示码产生器	xian shi ma chan sheng qi	1
+显示进程	xian shi jin cheng	1
+显著性水准	xian zhu xing shui zhun	1
+普遍有效公式	pu bian you xiao gong shi	1
+普遍有效性	pu bian you xiao xing	1
+暂现行为	zan xian xing wei	1
+曲折形	qu zhe xing	1
+曲率不变式	qu lv bu bian shi	1
+曲率指针线	qu lv zhi zhen xian	1
+曲率方程	qu lv fang cheng	1
+曲率矢量	qu lv shi liang	1
+曲率轴	qu lv zhou	1
+曲率锥	qu lv zhui	1
+曲纹元	qu wen yuan	1
+曲纹汇	qu wen hui	1
+曲线三角形	qu xian san jiao xing	1
+曲线丛	qu xian cong	1
+曲线元	qu xian yuan	1
+曲线光顺	qu xian guang shun	1
+曲线图形	qu xian tu xing	1
+曲线型准则	qu xian xing zhun ze	1
+曲线平移	qu xian ping yi	1
+曲线束	qu xian shu	1
+曲线汇	qu xian hui	1
+曲线流	qu xian liu	1
+曲线画法	qu xian hua fa	1
+曲线的亏格	qu xian de kui ge	1
+曲线的共变式	qu xian de gong bian shi	1
+曲线的内蕴性质	qu xian de nei yun xing zhi	1
+曲线的分支	qu xian de fen zhi	1
+曲线的切线方程序	qu xian de qie xian fang cheng xu	1
+曲线的包络	qu xian de bao luo	1
+曲线的奇异性	qu xian de qi yi xing	1
+曲线的极线	qu xian de ji xian	1
+曲线的轨道	qu xian de gui dao	1
+曲线的阶	qu xian de jie	1
+曲线网	qu xian wang	1
+曲线联集	qu xian lian ji	1
+曲线轨迹法	qu xian gui ji fa	1
+曲面元素	qu mian yuan su	1
+曲面坐标	qu mian zuo biao	1
+曲面拓扑学	qu mian tuo pu xue	1
+曲面族的特征线	qu mian zu de te zheng xian	1
+曲面法线	qu mian fa xian	1
+曲面的内蕴性质	qu mian di nei yun xing zhi	1
+曲面的包络	qu mian di bao luo	1
+曲面的双结点	qu mian di shuang jie dian	1
+曲面的平点	qu mian di ping dian	1
+曲面的形变	qu mian di xing bian	1
+曲面的法线	qu mian di fa xian	1
+曲面的贴合	qu mian di tie he	1
+曲面真表现	qu mian zhen biao xian	1
+曲面素联集	qu mian su lian ji	1
+曲面网	qu mian wang	1
+曲面表现	qu mian biao xian	1
+曳物线回转曲面	ye wu xian hui zhuan qu mian	1
+更比定理	geng bi ding li	1
+更细分割	geng xi fen ge	1
+更细分拓扑	geng xi fen tuo pu	1
+替代原理	ti dai yuan li	1
+替换检定	ti huan jian ding	1
+最优化问题	zui you hua wen ti	1
+最优适应	zui you shi ying	1
+最低有效数字	zui di you xiao shu zi	1
+最低项	zui di xiang	1
+最佳一致逼近	zui jia yi zhi bi jin	1
+最佳估计量	zui jia gu ji liang	1
+最佳变异数	zui jia bian yi shu	1
+最佳均匀逼近	zui jia jun yun bi jin	1
+最佳射线	zui jia she xian	1
+最佳开关函数	zui jia kai guan han shu	1
+最佳性准则	zui jia xing zhun ze	1
+最佳性方程	zui jia xing fang cheng	1
+最佳排序	zui jia pai xu	1
+最佳控制方程	zui jia kong zhi fang cheng	1
+最佳松弛因子	zui jia song chi yin zi	1
+最佳标准差	zui jia biao zhun cha	1
+最佳梯度法	zui jia ti du fa	1
+最佳滤套	zui jia lv tao	1
+最佳程序	zui jia cheng xu	1
+最佳规画	zui jia gui hua	1
+最佳访问编码	zui jia fang wen bian ma	1
+最佳调和优函数	zui jia tiao he you han shu	1
+最佳运算点	zui jia yun suan dian	1
+最佳适应	zui jia shi ying	1
+最佳逐次超松弛	zui jia zhu ci chao song chi	1
+最大下界	zui da xia jie	1
+最大值范数	zui da zhi fan shu	1
+最大公共子群	zui da gong gong zi qun	1
+最大模原理	zui da mo yuan li	1
+最大聚点	zui da ju dian	1
+最大覆盖流形	zui da fu gai liu xing	1
+最大集中度函数	zui da ji zhong du han shu	1
+最小上界	zui xiao shang jie	1
+最小不可数基数	zui xiao bu ke shu ji shu	1
+最小二乘方	zui xiao er cheng fang	1
+最小二乘方线	zui xiao er cheng fang xian	1
+最小作用原理	zui xiao zuo yong yuan li	1
+最小偏差法	zui xiao pian cha fa	1
+最小分裂体	zui xiao fen lie ti	1
+最小剩余	zui xiao sheng yu	1
+最小动态系统	zui xiao dong tai xi tong	1
+最小回路	zui xiao hui lu	1
+最小固有值	zui xiao gu you zhi	1
+最小多项式	zui xiao duo xiang shi	1
+最小平方	zui xiao ping fang	1
+最小平方法的近似	zui xiao ping fang fa de jin si	1
+最小拓扑	zui xiao tuo pu	1
+最小损失判别	zui xiao sun shi pan bie	1
+最小树	zui xiao shu	1
+最小流	zui xiao liu	1
+最小特征值	zui xiao te zheng zhi	1
+最小统计量	zui xiao tong ji liang	1
+最小表现代数	zui xiao biao xian dai shu	1
+最小面积回转曲面	zui xiao mian ji hui zhuan qu mian	1
+最少多余码	zui shao duo yu ma	1
+最快访问进程	zui kuai fang wen jin cheng	1
+最短不偏信赖区间	zui duan bu pian xin lai qu jian	1
+最短信赖区间	zui duan xin lai qu jian	1
+最短线	zui duan xian	1
+最终极限	zui zhong ji xian	1
+最终误差预测准则	zui zhong wu cha yu ce zhun ze	1
+最终顶点	zui zhong ding dian	1
+最近有理逼近	zui jin you li bi jin	1
+最速上升线	zui su shang sheng xian	1
+最速下降线	zui su xia jiang xian	1
+最高位数字	zui gao wei shu zi	1
+最高公约式	zui gao gong yue shi	1
+有上界变量	you shang jie bian liang	1
+有偏估计量	you pian gu ji liang	1
+有偏统计量	you pian tong ji liang	1
+有偏误差	you pian wu cha	1
+有号数	you hao shu	1
+有向球面	you xiang qiu mian	1
+有向群	you xiang qun	1
+有向边	you xiang bian	1
+有基变量	you ji bian liang	1
+有孔平面	you kong ping mian	1
+有序复体	you xu fu ti	1
+有序整环	you xu zheng huan	1
+有序环	you xu huan	1
+有序的导数	you xu de dao shu	1
+有心二次曲面	you xin er ci qu mian	1
+有心简波	you xin jian bo	1
+有心系	you xin xi	1
+有心锥线	you xin zhui xian	1
+有效亏格	you xiao kui ge	1
+有效性域	you xiao xing yu	1
+有效截断频率	you xiao jie duan pin lv	1
+有效统计量	you xiao tong ji liang	1
+有效赋值	you xiao fu zhi	1
+有条件选择法	you tiao jian xuan ze fa	1
+有理值套	you li zhi tao	1
+有理典型简化	you li dian xing jian hua	1
+有理分式函数	you li fen shi han shu	1
+有理分式插值法	you li fen shi cha zhi fa	1
+有理分析	you li fen xi	1
+有理区域	you li qu yu	1
+有理区间函数	you li qu jian han shu	1
+有理变换	you li bian huan	1
+有理四次曲线	you li si ci qu xian	1
+有理形式	you li xing shi	1
+有理指数	you li zhi shu	1
+有理数体	you li shu ti	1
+有理整函数	you li zheng han shu	1
+有理整数	you li zheng shu	1
+有理整数环	you li zheng shu huan	1
+有理曲面	you li qu mian	1
+有理根检验法	you li gen jian yan fa	1
+有理点	you li dian	1
+有理空间	you li kong jian	1
+有理轮体	you li lun ti	1
+有理运算	you li yun suan	1
+有界凸多面体	you jie tu duo mian ti	1
+有界区域	you jie qu yu	1
+有界变分	you jie bian fen	1
+有界变差	you jie bian cha	1
+有界变差的区间函数	you jie bian cha de qu jian han shu	1
+有界变量	you jie bian liang	1
+有界变量算法	you jie bian liang suan fa	1
+有界流形	you jie liu xing	1
+有界矩阵	you jie ju zhen	1
+有界算子	you jie suan zi	1
+有界线性变换	you jie xian xing bian huan	1
+有界群	you jie qun	1
+有界表现	you jie biao xian	1
+有界量	you jie liang	1
+有界集函数	you jie ji han shu	1
+有界齐性域	you jie qi xing yu	1
+有限不连续性	you xian bu lian xu xing	1
+有限乘子	you xian cheng zi	1
+有限乘数	you xian cheng shu	1
+有限乘法群	you xian cheng fa qun	1
+有限交换体	you xian jiao huan ti	1
+有限代数	you xian dai shu	1
+有限代数扩张	you xian dai shu kuo zhang	1
+有限修正	you xian xiu zheng	1
+有限元编程	you xian yuan bian cheng	1
+有限函数	you xian han shu	1
+有限分割	you xian fen ge	1
+有限分解	you xian fen jie	1
+有限加性集合函数	you xian jia xing ji he han shu	1
+有限区域	you xian qu yu	1
+有限区间	you xian qu jian	1
+有限变形	you xian bian xing	1
+有限型黎曼曲面	you xian xing li man qu mian	1
+有限基数	you xian ji shu	1
+有限增量	you xian zeng liang	1
+有限奇异点	you xian qi yi dian	1
+有限射影平面	you xian she ying ping mian	1
+有限差分	you xian cha fen	1
+有限差分方程	you xian cha fen fang cheng	1
+有限差分格式	you xian cha fen ge shi	1
+有限差分法	you xian cha fen fa	1
+有限差分算子	you xian cha fen suan zi	1
+有限差分表达式	you xian cha fen biao da shi	1
+有限差分逼近	you xian cha fen bi jin	1
+有限带宽函数	you xian dai kuan han shu	1
+有限带宽随机过程	you xian dai kuan sui ji guo cheng	1
+有限幂零群	you xian mi ling qun	1
+有限序数	you xian xu shu	1
+有限归纳法	you xian gui na fa	1
+有限循环群	you xian xun huan qun	1
+有限数列	you xian shu lie	1
+有限数学	you xian shu xue	1
+有限数学归纳法	you xian shu xue gui na fa	1
+有限特征	you xian te zheng	1
+有限生成扩张	you xian sheng cheng kuo zhang	1
+有限生成环	you xian sheng cheng huan	1
+有限相交性质	you xian xiang jiao xing zhi	1
+有限离散系统	you xian li san xi tong	1
+有限秩	you xian zhi	1
+有限积分变换	you xian ji fen bian huan	1
+有限维流形	you xian wei liu xing	1
+有限置换群	you xian zhi huan qun	1
+有限群论	you xian qun lun	1
+有限跳跃	you xian tiao yue	1
+有限输入源	you xian shu ru yuan	1
+有限过程	you xian guo cheng	1
+有限迭代	you xian die dai	1
+有限链	you xian lian	1
+有限限制	you xian xian zhi	1
+有限马可夫链	you xian ma ke fu lian	1
+望远镜级数	wang yuan jing ji shu	1
+期望品质水准	qi wang pin zhi shui zhun	1
+期望总报酬	qi wang zong bao chou	1
+期望支付	qi wang zhi fu	1
+期望支给	qi wang zhi gei	1
+期望风险	qi wang feng xian	1
+未加权平均数	wei jia quan ping jun shu	1
+未完全公式	wei wan quan gong shi	1
+未定乘数法	wei ding cheng shu fa	1
+未知周期分量	wei zhi zhou qi fen liang	1
+未知数的权	wei zhi shu de quan	1
+未知项	wei zhi xiang	1
+未舍入的	wei she ru de	1
+本原周期	ben yuan zhou qi	1
+本原周期对	ben yuan zhou qi dui	1
+本原周期带	ben yuan zhou qi dai	1
+本原射影	ben yuan she ying	1
+本原形式	ben yuan xing shi	1
+本原方程	ben yuan fang cheng	1
+本原曲线	ben yuan qu xian	1
+本原规则	ben yuan gui ze	1
+本原语句	ben yuan yu ju	1
+本原项	ben yuan xiang	1
+本质不可判定性	ben zhi bu ke pan ding xing	1
+本质参数	ben zhi can shu	1
+本质奇异性	ben zhi qi yi xing	1
+本质奇异点	ben zhi qi yi dian	1
+本质扩张	ben zhi kuo zhang	1
+本质收敛	ben zhi shou lian	1
+本质最大值	ben zhi zui da zhi	1
+本质有界函数	ben zhi you jie han shu	1
+本质正矩阵	ben zhi zheng ju zhen	1
+本质策略	ben zhi ce lve	1
+本质自伴变换	ben zhi zi ban bian huan	1
+本质边界条件	ben zhi bian jie tiao jian	1
+本质非负矩阵	ben zhi fei fu ju zhen	1
+本质非震荡	ben zhi fei zhen dang	1
+机会变量	ji hui bian liang	1
+机会成因	ji hui cheng yin	1
+机器计算	ji qi ji suan	1
+机器运算	ji qi yun suan	1
+机械模拟计算机	ji xie mo ni ji suan ji	1
+权变计划	quan bian ji hua	1
+权变预测	quan bian yu ce	1
+权重法	quan zhong fa	1
+杖头线	zhang tou xian	1
+束空间	shu kong jian	1
+条件停机指令	tiao jian ting ji zhi ling	1
+条件几率分布	tiao jian ji lv fen bu	1
+条件几率密度	tiao jian ji lv mi du	1
+条件变异数	tiao jian bian yi shu	1
+条件子句	tiao jian zi ju	1
+条件定义	tiao jian ding yi	1
+条件收敛	tiao jian shou lian	1
+条件收敛带	tiao jian shou lian dai	1
+条件方程	tiao jian fang cheng	1
+条件稳定性	tiao jian wen ding xing	1
+条件等式	tiao jian deng shi	1
+条件统计量	tiao jian tong ji liang	1
+条件观测值	tiao jian guan ce zhi	1
+来回方法	lai hui fang fa	1
+杰异合取正规式	jie yi he qu zheng gui shi	1
+杰异子群	jie yi zi qun	1
+杰异边界	jie yi bian jie	1
+松弛条件	song chi tiao jian	1
+松散约束	song san yue shu	1
+极三次曲线	ji san ci qu xian	1
+极三角形	ji san jiao xing	1
+极三面形	ji san mian xing	1
+极值度量	ji zhi du liang	1
+极值性质	ji zhi xing zhi	1
+极值曲线场	ji zhi qu xian chang	1
+极值统计学	ji zhi tong ji xue	1
+极值距离	ji zhi ju li	1
+极分解	ji fen jie	1
+极切线	ji qie xian	1
+极化矢量	ji hua shi liang	1
+极半径	ji ban jing	1
+极四面体	ji si mian ti	1
+极坐标形式	ji zuo biao xing shi	1
+极坐标方程	ji zuo biao fang cheng	1
+极坐标的极点	ji zuo biao di ji dian	1
+极大与极小理论	ji da yu ji xiao li lun	1
+极大列联	ji da lie lian	1
+极大单调	ji da dan diao	1
+极大可分子体	ji da ke fen zi ti	1
+极大方向导数	ji da fang xiang dao shu	1
+极大极小性	ji da ji xiao xing	1
+极大积分流形	ji da ji fen liu xing	1
+极大自共轭子群	ji da zi gong e zi qun	1
+极小体	ji xiao ti	1
+极小函数	ji xiao han shu	1
+极小化变量	ji xiao hua bian liang	1
+极小化映射	ji xiao hua ying she	1
+极小化步骤	ji xiao hua bu zhou	1
+极小双边理想	ji xiao shuang bian li xiang	1
+极小变异数估计	ji xiao bian yi shu gu ji	1
+极小周期	ji xiao zhou qi	1
+极小图	ji xiao tu	1
+极小基底	ji xiao ji di	1
+极小密度	ji xiao mi du	1
+极小嵌入	ji xiao qian ru	1
+极小性	ji xiao xing	1
+极小性质	ji xiao xing zhi	1
+极小截量	ji xiao jie liang	1
+极小扩张	ji xiao kuo zhang	1
+极小扰动	ji xiao rao dong	1
+极小曲体	ji xiao qu ti	1
+极小曲线	ji xiao qu xian	1
+极小极大性	ji xiao ji da xing	1
+极小极大法	ji xiao ji da fa	1
+极小法	ji xiao fa	1
+极小矢量	ji xiao shi liang	1
+极小稠密性	ji xiao chou mi xing	1
+极小空间	ji xiao kong jian	1
+极小类型	ji xiao lei xing	1
+极小线	ji xiao xian	1
+极小质因子	ji xiao zhi yin zi	1
+极小距离法	ji xiao ju li fa	1
+极小轨道	ji xiao gui dao	1
+极小连通图	ji xiao lian tong tu	1
+极小集	ji xiao ji	1
+极小面	ji xiao mian	1
+极度量	ji du liang	1
+极性积分方程	ji xing ji fen fang cheng	1
+极曲面	ji qu mian	1
+极曳物线	ji ye wu xian	1
+极次切线	ji ci qie xian	1
+极次法线	ji ci fa xian	1
+极法线	ji fa xian	1
+极点的重数	ji dian de chong shu	1
+极短路径	ji duan lu jing	1
+极端形式	ji duan xing shi	1
+极端最佳矢量	ji duan zui jia shi liang	1
+极端最佳策略	ji duan zui jia ce lve	1
+极端矢量	ji duan shi liang	1
+极限分析	ji xian fen xi	1
+极限分配	ji xian fen pei	1
+极限品质	ji xian pin zhi	1
+极限圆	ji xian yuan	1
+极限曲线	ji xian qu xian	1
+极限球	ji xian qiu	1
+极限球面	ji xian qiu mian	1
+极限矩阵	ji xian ju zhen	1
+极限线	ji xian xian	1
+极限群	ji xian qun	1
+极限轨道	ji xian gui dao	1
+极限过程	ji xian guo cheng	1
+析取数学	xi qu shu xue	1
+析取逻辑	xi qu luo ji	1
+析因设计	xi yin she ji	1
+枚举函数	mei ju han shu	1
+枚举母函数	mei ju mu han shu	1
+枢纽定理	shu niu ding li	1
+枢轴变量	shu zhou bian liang	1
+枢轴方程	shu zhou fang cheng	1
+枢轴线	shu zhou xian	1
+柯西积分定理	ke xi ji fen ding li	1
+柱公式	zhu gong shi	1
+柱函数	zhu han shu	1
+柱区域	zhu qu yu	1
+柱形面	zhu xing mian	1
+标准化常态分布	biao zhun hua chang tai fen bu	1
+标准化常态分配	biao zhun hua chang tai fen pei	1
+标准化指令	biao zhun hua zhi ling	1
+标准化随机变量	biao zhun hua sui ji bian liang	1
+标准实现	biao zhun shi xian	1
+标准尺度	biao zhun chi du	1
+标准无穷小	biao zhun wu qiong xiao	1
+标准符号	biao zhun fu hao	1
+标号法	biao hao fa	1
+标度乘数	biao du cheng shu	1
+标度变换法	biao du bian huan fa	1
+标度变量	biao du bian liang	1
+标度因子	biao du yin zi	1
+标度改变	biao du gai bian	1
+标度效应	biao du xiao ying	1
+标度数目	biao du shu mu	1
+标度方程	biao du fang cheng	1
+标度模数	biao du mo shu	1
+标度比	biao du bi	1
+标度设计	biao du she ji	1
+标题卡片	biao ti ka pian	1
+标高平面	biao gao ping mian	1
+样式搜索	yang shi sou suo	1
+样式枚举	yang shi mei ju	1
+样式认知	yang shi ren zhi	1
+样本全距	yang ben quan ju	1
+样本均方列联	yang ben jun fang lie lian	1
+样本数据系统	yang ben shu ju xi tong	1
+样本数据范围	yang ben shu ju fan wei	1
+样本数据量度	yang ben shu ju liang du	1
+样本数码	yang ben shu ma	1
+样本数需求	yang ben shu xu qiu	1
+样本离差	yang ben li cha	1
+样本统计量	yang ben tong ji liang	1
+样本路径	yang ben lu jing	1
+根之实性	gen zhi shi xing	1
+根值检验法	gen zhi jian yan fa	1
+根值记数法	gen zhi ji shu fa	1
+根函数	gen han shu	1
+根式指数	gen shi zhi shu	1
+根式方程	gen shi fang cheng	1
+根条件	gen tiao jian	1
+根的近似	gen de jin si	1
+根空间	gen kong jian	1
+格子常数	ge zi chang shu	1
+格子点	ge zi dian	1
+格子点搜索法	ge zi dian sou suo fa	1
+格点搜索法	ge dian sou suo fa	1
+格点的子集	ge dian de zi ji	1
+格网中质点计算法	ge wang zhong zhi dian ji suan fa	1
+梯度变化算法	ti du bian hua suan fa	1
+梯度相关法	ti du xiang guan fa	1
+梯度算子	ti du suan zi	1
+梯度线	ti du xian	1
+梯形公式	ti xing gong shi	1
+梯形法	ti xing fa	1
+梯形迭代	ti xing die dai	1
+梳空间	shu kong jian	1
+棣莫弗公式	di mo fu gong shi	1
+棱柱形	leng zhu xing	1
+棱锥曲面	leng zhui qu mian	1
+棱锥面	leng zhui mian	1
+椭圆主轴	tuo yuan zhu zhou	1
+椭圆函数论	tuo yuan han shu lun	1
+椭圆变换	tuo yuan bian huan	1
+椭圆坐标	tuo yuan zuo biao	1
+椭圆型二次曲面	tuo yuan xing er ci qu mian	1
+椭圆型偏微分方程	tuo yuan xing pian wei fen fang cheng	1
+椭圆型差分方程	tuo yuan xing cha fen fang cheng	1
+椭圆型方程	tuo yuan xing fang cheng	1
+椭圆型问题	tuo yuan xing wen ti	1
+椭圆型非欧几何	tuo yuan xing fei ou ji he	1
+椭圆域	tuo yuan yu	1
+椭圆循环群	tuo yuan xun huan qun	1
+椭圆悬链线	tuo yuan xuan lian xian	1
+椭圆扇形	tuo yuan shan xing	1
+椭圆挠线	tuo yuan nao xian	1
+椭圆族	tuo yuan zu	1
+椭圆柱函数	tuo yuan zhu han shu	1
+椭圆柱坐标	tuo yuan zhu zuo biao	1
+椭圆柱面波函数	tuo yuan zhu mian bo han shu	1
+椭圆次摆线	tuo yuan ci bai xian	1
+椭圆直射	tuo yuan zhi she	1
+椭圆范数	tuo yuan fan shu	1
+椭圆运动	tuo yuan yun dong	1
+椭圆透射	tuo yuan tou she	1
+椭圆锥面	tuo yuan zhui mian	1
+椭性圆束	tuo xing yuan shu	1
+椭性直射	tuo xing zhi she	1
+椭性线汇	tuo xing xian hui	1
+椭球模型	tuo qiu mo xing	1
+椭球界	tuo qiu jie	1
+概线性	gai xian xing	1
+模型完备化	mo xing wan bei hua	1
+模态矩阵	mo tai ju zhen	1
+模态算子	mo tai suan zi	1
+模态系统	mo tai xi tong	1
+模态论理	mo tai lun li	1
+模拟乘法器	mo ni cheng fa qi	1
+模拟计算器	mo ni ji suan qi	1
+模糊集	mo hu ji	1
+横位移	heng wei yi	1
+横截性	heng jie xing	1
+横截曲线	heng jie qu xian	1
+欠定方程组	qian ding fang cheng zu	1
+次伴随曲面	ci ban sui qu mian	1
+次兼容	ci jian rong	1
+次分配性	ci fen pei xing	1
+次切矩	ci qie ju	1
+次射影空间	ci she ying kong jian	1
+次幂等的	ci mi deng de	1
+次序公设	ci xu gong she	1
+次序关系	ci xu guan xi	1
+次强制的	ci qiang zhi de	1
+次数多边形	ci shu duo bian xing	1
+次最佳滤套	ci zui jia lv tao	1
+次正规	ci zheng gui	1
+次正规性	ci zheng gui xing	1
+次法矩	ci fa ju	1
+次法线积分	ci fa xian ji fen	1
+次测地线	ci ce di xian	1
+次焦点	ci jiao dian	1
+次直接的	ci zhi jie de	1
+次要制限	ci yao zhi xian	1
+次要放射	ci yao fang she	1
+次要约束	ci yao yue shu	1
+次调和共振	ci tiao he gong zhen	1
+次阶乘	ci jie cheng	1
+次项形式	ci xiang xing shi	1
+欧氏公设	ou shi gong she	1
+欧氏单体	ou shi dan ti	1
+欧氏复体	ou shi fu ti	1
+欧氏多面体	ou shi duo mian ti	1
+欧氏环	ou shi huan	1
+欧氏联系	ou shi lian xi	1
+欧氏联系几何学	ou shi lian xi ji he xue	1
+欧氏范数	ou shi fan shu	1
+正二十面体	zheng er shi mian ti	1
+正交代换	zheng jiao dai huan	1
+正交几何	zheng jiao ji he	1
+正交函数展开式	zheng jiao han shu zhan kai shi	1
+正交分量	zheng jiao fen liang	1
+正交化步骤	zheng jiao hua bu zhou	1
+正交对合	zheng jiao dui he	1
+正交性区间	zheng jiao xing qu jian	1
+正交数组	zheng jiao shu zu	1
+正交数量	zheng jiao shu liang	1
+正交族	zheng jiao zu	1
+正交曲面	zheng jiao qu mian	1
+正交点	zheng jiao dian	1
+正交的函数系	zheng jiao de han shu xi	1
+正交矢量	zheng jiao shi liang	1
+正交级数	zheng jiao ji shu	1
+正交线性变换	zheng jiao xian xing bian huan	1
+正交维数	zheng jiao wei shu	1
+正交轨线	zheng jiao gui xian	1
+正交锥面	zheng jiao zhui mian	1
+正八面体	zheng ba mian ti	1
+正六面体	zheng liu mian ti	1
+正准共轭变量	zheng zhun gong e bian liang	1
+正准共轭量	zheng zhun gong e liang	1
+正准分布	zheng zhun fen bu	1
+正准分解	zheng zhun fen jie	1
+正准参数	zheng zhun can shu	1
+正准变换	zheng zhun bian huan	1
+正准同态	zheng zhun tong tai	1
+正准坐标	zheng zhun zuo biao	1
+正准基底	zheng zhun ji di	1
+正准大项	zheng zhun da xiang	1
+正准小项	zheng zhun xiao xiang	1
+正准式	zheng zhun shi	1
+正准微分方程	zheng zhun wei fen fang cheng	1
+正准成分	zheng zhun cheng fen	1
+正准方程	zheng zhun fang cheng	1
+正准映射	zheng zhun ying she	1
+正准横截	zheng zhun heng jie	1
+正准类	zheng zhun lei	1
+正准表现	zheng zhun biao xian	1
+正准表示	zheng zhun biao shi	1
+正准重合	zheng zhun chong he	1
+正则不偏临界域	zheng ze bu pian lin jie yu	1
+正则交换子	zheng ze jiao huan zi	1
+正则估计	zheng ze gu ji	1
+正则元素	zheng ze yuan su	1
+正则凸集	zheng ze tu ji	1
+正则分裂	zheng ze fen lie	1
+正则化转置	zheng ze hua zhuan zhi	1
+正则区间	zheng ze qu jian	1
+正则单体	zheng ze dan ti	1
+正则右理想	zheng ze you li xiang	1
+正则域	zheng ze yu	1
+正则多胞形	zheng ze duo bao xing	1
+正则奇异性	zheng ze qi yi xing	1
+正则左理想	zheng ze zuo li xiang	1
+正则序数	zheng ze xu shu	1
+正则弧	zheng ze hu	1
+正则性	zheng ze xing	1
+正则性参数	zheng ze xing can shu	1
+正则性尺度	zheng ze xing chi du	1
+正则收敛	zheng ze shou lian	1
+正则方阵	zheng ze fang zhen	1
+正则星形线	zheng ze xing xing xian	1
+正则曲线	zheng ze qu xian	1
+正则曲面	zheng ze qu mian	1
+正则曲面元素	zheng ze qu mian yuan su	1
+正则流形	zheng ze liu xing	1
+正则理想	zheng ze li xiang	1
+正则积分	zheng ze ji fen	1
+正则算子	zheng ze suan zi	1
+正则系统	zheng ze xi tong	1
+正则细分	zheng ze xi fen	1
+正则结点	zheng ze jie dian	1
+正则网区域	zheng ze wang qu yu	1
+正则置换群	zheng ze zhi huan qun	1
+正则胞体	zheng ze bao ti	1
+正则解析曲线	zheng ze jie xi qu xian	1
+正则设计	zheng ze she ji	1
+正则赋范空间	zheng ze fu fan kong jian	1
+正则连分数	zheng ze lian fen shu	1
+正则量	zheng ze liang	1
+正割公式	zheng ge gong shi	1
+正割圆	zheng ge yuan	1
+正割曲线	zheng ge qu xian	1
+正十二面体	zheng shi er mian ti	1
+正合对	zheng he dui	1
+正合微分	zheng he wei fen	1
+正合微分形式	zheng he wei fen xing shi	1
+正合范畴	zheng he fan chou	1
+正向思维律	zheng xiang si wei lv	1
+正向类	zheng xiang lei	1
+正圆柱体	zheng yuan zhu ti	1
+正圆柱面	zheng yuan zhu mian	1
+正圆锥	zheng yuan zhui	1
+正多面体群	zheng duo mian ti qun	1
+正定函数	zheng ding han shu	1
+正定变换	zheng ding bian huan	1
+正定向	zheng ding xiang	1
+正定向曲线	zheng ding xiang qu xian	1
+正定型	zheng ding xing	1
+正定的	zheng ding de	1
+正定积分形式	zheng ding ji fen xing shi	1
+正定第二变分	zheng ding di er bian fen	1
+正定算子	zheng ding suan zi	1
+正实函数	zheng shi han shu	1
+正密度	zheng mi du	1
+正射影变换	zheng she ying bian huan	1
+正射影法	zheng she ying fa	1
+正常区域	zheng chang qu yu	1
+正常集	zheng chang ji	1
+正弦分布	zheng xian fen bu	1
+正弦分配	zheng xian fen pei	1
+正弦变换	zheng xian bian huan	1
+正弦振动	zheng xian zhen dong	1
+正弦曲线分布	zheng xian qu xian fen bu	1
+正弦积	zheng xian ji	1
+正弦级数	zheng xian ji shu	1
+正弦螺线	zheng xian luo xian	1
+正弦规则	zheng xian gui ze	1
+正弦跳跃函数	zheng xian tiao yue han shu	1
+正态曲线	zheng tai qu xian	1
+正态过程不变性	zheng tai guo cheng bu bian xing	1
+正截口	zheng jie kou	1
+正截形	zheng jie xing	1
+正方网格	zheng fang wang ge	1
+正旋转	zheng xuan zhuan	1
+正曲率曲面	zheng qu lv qu mian	1
+正棱柱	zheng leng zhu	1
+正棱锥	zheng leng zhui	1
+正法向	zheng fa xiang	1
+正环索线	zheng huan suo xian	1
+正矢函数	zheng shi han shu	1
+正矩阵	zheng ju zhen	1
+正算子	zheng suan zi	1
+正类型	zheng lei xing	1
+正线性泛函	zheng xian xing fan han	1
+正螺旋面	zheng luo xuan mian	1
+正规串行的因子	zheng gui chuan xing de yin zi	1
+正规代数曲体	zheng gui dai shu qu ti	1
+正规区域	zheng gui qu yu	1
+正规单纯代数	zheng gui dan chun dai shu	1
+正规双曲方程	zheng gui shuang qu fang cheng	1
+正规反应	zheng gui fan ying	1
+正规可除代数	zheng gui ke chu dai shu	1
+正规固有矢量	zheng gui gu you shi liang	1
+正规复体	zheng gui fu ti	1
+正规峰态	zheng gui feng tai	1
+正规张量	zheng gui zhang liang	1
+正规性条件	zheng gui xing tiao jian	1
+正规抛物方程	zheng gui pao wu fang cheng	1
+正规振动方式	zheng gui zhen dong fang shi	1
+正规振荡方式	zheng gui zhen dang fang shi	1
+正规数域	zheng gui shu yu	1
+正规方式	zheng gui fang shi	1
+正规映射	zheng gui ying she	1
+正规条件	zheng gui tiao jian	1
+正规椭圆积分	zheng gui tuo yuan ji fen	1
+正规模型	zheng gui mo xing	1
+正规模式	zheng gui mo shi	1
+正规流向	zheng gui liu xiang	1
+正规深度	zheng gui shen du	1
+正规系数	zheng gui xi shu	1
+正规紧致算子	zheng gui jin zhi suan zi	1
+正规胞体	zheng gui bao ti	1
+正规自同态	zheng gui zi tong tai	1
+正规覆盖	zheng gui fu gai	1
+正规误差积分	zheng gui wu cha ji fen	1
+正规过程	zheng gui guo cheng	1
+正规连分数	zheng gui lian fen shu	1
+正规锥	zheng gui zhui	1
+正规闭包	zheng gui bi bao	1
+正规随机变量	zheng gui sui ji bian liang	1
+正规随机数	zheng gui sui ji shu	1
+正规随机过程	zheng gui sui ji guo cheng	1
+正规马可夫过程	zheng gui ma ke fu guo cheng	1
+正负号规则	zheng fu hao gui ze	1
+正逆向思维律	zheng ni xiang si wei lv	1
+正部分	zheng bu fen	1
+正齐次的	zheng qi ci de	1
+正齐次算子	zheng qi ci suan zi	1
+步辐改变	bu fu gai bian	1
+步长算法	bu chang suan fa	1
+歪斜线	wai xie xian	1
+殆三角矩阵	dai san jiao ju zhen	1
+殆有界函数	dai you jie han shu	1
+殆有限	dai you xian	1
+殆真映射	dai zhen ying she	1
+殆线性	dai xian xing	1
+殆连续	dai lian xu	1
+殆遍收敛	dai bian shou lian	1
+母体参数	mu ti can shu	1
+母体均值	mu ti jun zhi	1
+母体比例推估	mu ti bi li tui gu	1
+母体比较	mu ti bi jiao	1
+比例分布	bi li fen bu	1
+比例性	bi li xing	1
+比例插值法	bi li cha zhi fa	1
+比例检验法	bi li jian yan fa	1
+比例第三项	bi li di san xiang	1
+比例第四项	bi li di si xiang	1
+比例论	bi li lun	1
+比例部分	bi li bu fen	1
+比例量	bi li liang	1
+比值收敛因子	bi zhi shou lian yin zi	1
+比值检验法	bi zhi jian yan fa	1
+比率极小化	bi lv ji xiao hua	1
+比较域	bi jiao yu	1
+比较审敛法	bi jiao shen lian fa	1
+比较消元法	bi jiao xiao yuan fa	1
+比较系数法	bi jiao xi shu fa	1
+毗连区间	pi lian qu jian	1
+水平参考误差	shui ping can kao wu cha	1
+水平式差分表	shui ping shi cha fen biao	1
+水平迹	shui ping ji	1
+水库论	shui ku lun	1
+求和检验	qiu he jian yan	1
+求根法	qiu gen fa	1
+求积仪	qiu ji yi	1
+求积公式余项	qiu ji gong shi yu xiang	1
+汇合倒差分	hui he dao cha fen	1
+汇流分析	hui liu fen xi	1
+汇集平均值	hui ji ping jun zhi	1
+沙漏线	sha lou xian	1
+沿图追踪	yan tu zhui zong	1
+法三线坐标	fa san xian zuo biao	1
+法向分量	fa xiang fen liang	1
+法向导数	fa xiang dao shu	1
+法向曲面	fa xiang qu mian	1
+法截线的曲率	fa jie xian de qu lv	1
+法曲率线	fa qu lv xian	1
+法线方向	fa xian fang xiang	1
+泛代数曲线	fan dai shu qu xian	1
+泛内积	fan nei ji	1
+泛函变换	fan han bian huan	1
+泛函平均法	fan han ping jun fa	1
+泛函性	fan han xing	1
+泛曲线	fan qu xian	1
+泛测地线	fan ce di xian	1
+泛环索线	fan huan suo xian	1
+波兰表示法	bo lan biao shi fa	1
+波分析	bo fen xi	1
+波幅畸变	bo fu ji bian	1
+波形空间	bo xing kong jian	1
+波纹曲面	bo wen qu mian	1
+活动水准	huo dong shui zhun	1
+活动矢量	huo dong shi liang	1
+流出量图	liu chu liang tu	1
+流动坐标	liu dong zuo biao	1
+流形分类	liu xing fen lei	1
+流形论	liu xing lun	1
+流形连通度	liu xing lian tong du	1
+流数法	liu shu fa	1
+流线体	liu xian ti	1
+流线化	liu xian hua	1
+测地极坐标	ce di ji zuo biao	1
+测地线法	ce di xian fa	1
+测地线理论	ce di xian li lun	1
+测地表现	ce di biao xian	1
+测面仪	ce mian yi	1
+测面积学	ce mian ji xue	1
+浮动地址	fu dong di zhi	1
+浮点控制	fu dian kong zhi	1
+浮点系统	fu dian xi tong	1
+浮点记数法	fu dian ji shu fa	1
+浮点进程	fu dian jin cheng	1
+消去常数	xiao qu chang shu	1
+消去法则	xiao qu fa ze	1
+消失平面	xiao shi ping mian	1
+消失直线	xiao shi zhi xian	1
+消息熵	xiao xi shang	1
+消息通路	xiao xi tong lu	1
+消除操作	xiao chu cao zuo	1
+混合不变式	hun he bu bian shi	1
+混合不尽根	hun he bu jin gen	1
+混合仿射量	hun he fang she liang	1
+混合决策函数	hun he jue ce han shu	1
+混合初始值	hun he chu shi zhi	1
+混合区域	hun he qu yu	1
+混合型微分方程	hun he xing wei fen fang cheng	1
+混合密度	hun he mi du	1
+混合导数	hun he dao shu	1
+混合微分参数	hun he wei fen can shu	1
+混合抽样	hun he chou yang	1
+混合旋子	hun he xuan zi	1
+混合曲面函数	hun he qu mian han shu	1
+混合极线	hun he ji xian	1
+混合构成	hun he gou cheng	1
+混合积	hun he ji	1
+混合端点条件	hun he duan dian tiao jian	1
+混合系数	hun he xi shu	1
+混合线性规划	hun he xian xing gui hua	1
+混合边界值	hun he bian jie zhi	1
+混合进位	hun he jin wei	1
+混合连续群	hun he lian xu qun	1
+混杂分析	hun za fen xi	1
+混杂图	hun za tu	1
+混杂排列	hun za pai lie	1
+混杂模型	hun za mo xing	1
+混杂系统	hun za xi tong	1
+混杂论	hun za lun	1
+混杂设计	hun za she ji	1
+添加变换	tian jia bian huan	1
+渐屈面	jian qu mian	1
+渐近下界	jian jin xia jie	1
+渐近公式	jian jin gong shi	1
+渐近关系	jian jin guan xi	1
+渐近分析	jian jin fen xi	1
+渐近圆	jian jin yuan	1
+渐近对应	jian jin dui ying	1
+渐近常态性	jian jin chang tai xing	1
+渐近平面	jian jin ping mian	1
+渐近抛物线	jian jin pao wu xian	1
+渐近效率	jian jin xiao lv	1
+渐近曲率	jian jin qu lv	1
+渐近曲面	jian jin qu mian	1
+渐近正规性	jian jin zheng gui xing	1
+渐近点	jian jin dian	1
+渐近特性	jian jin te xing	1
+渐近状态	jian jin zhuang tai	1
+渐近直线	jian jin zhi xian	1
+渐近相等	jian jin xiang deng	1
+渐近积分	jian jin ji fen	1
+渐近等价	jian jin deng jia	1
+渐近级数的余项	jian jin ji shu de yu xiang	1
+渐近维数	jian jin wei shu	1
+渐近表示	jian jin biao shi	1
+渐近误差	jian jin wu cha	1
+渐近逼近	jian jin bi jin	1
+渐近随机变量	jian jin sui ji bian liang	1
+源函数	yuan han shu	1
+滑动矢量	hua dong shi liang	1
+滚动曲面	gun dong qu mian	1
+演绎理论	yan yi li lun	1
+演绎逻辑	yan yi luo ji	1
+点二项式	dian er xiang shi	1
+点全步法	dian quan bu fa	1
+点单步法	dian dan bu fa	1
+点反射	dian fan she	1
+点变换	dian bian huan	1
+点图表	dian tu biao	1
+点奇异性	dian qi yi xing	1
+点对合	dian dui he	1
+点对圆的幂	dian dui yuan de mi	1
+点对应	dian dui ying	1
+点对集映射	dian dui ji ying she	1
+点态不连续函数	dian tai bu lian xu han shu	1
+点态均匀性	dian tai jun yun xing	1
+点态收敛	dian tai shou lian	1
+点抽样法	dian chou yang fa	1
+点方程	dian fang cheng	1
+点松弛	dian song chi	1
+点椭圆	dian tuo yuan	1
+点椭面	dian tuo mian	1
+点状的	dian zhuang de	1
+点画线	dian hua xian	1
+点的邻近	dian de lin jin	1
+点线变换	dian xian bian huan	1
+点线段	dian xian duan	1
+点联集	dian lian ji	1
+点连通性	dian lian tong xing	1
+点锥线	dian zhui xian	1
+点间最短距离	dian jian zui duan ju li	1
+点阵常数	dian zhen chang shu	1
+点集拓扑	dian ji tuo pu	1
+点集论	dian ji lun	1
+点面变换	dian mian bian huan	1
+焦半径	jiao ban jing	1
+焦双曲线	jiao shuang qu xian	1
+焦抛物线	jiao pao wu xian	1
+焦椭圆	jiao tuo yuan	1
+焦点坐标	jiao dian zuo biao	1
+焦点对合	jiao dian dui he	1
+焦点性质	jiao dian xing zhi	1
+焦点曲线	jiao dian qu xian	1
+焦点锥线	jiao dian zhui xian	1
+牛顿八分之三法则	niu dun ba fen zhi san fa ze	1
+牛顿有理根判别定理	niu dun you li gen pan bie ding li	1
+特定坐标	te ding zuo biao	1
+特征二次式	te zheng er ci shi	1
+特征余调类	te zheng yu diao lei	1
+特征偏微分方程	te zheng pian wei fen fang cheng	1
+特征变量	te zheng bian liang	1
+特征定义	te zheng ding yi	1
+特征常数	te zheng chang shu	1
+特征指针	te zheng zhi zhen	1
+特征振动	te zheng zhen dong	1
+特征映射	te zheng ying she	1
+特征根	te zheng gen	1
+特征矢量	te zheng shi liang	1
+特征线元素	te zheng xian yuan su	1
+特征线法	te zheng xian fa	1
+特征线的包络	te zheng xian de bao luo	1
+特征群	te zheng qun	1
+特指值	te zhi zhi	1
+特殊函数方程	te shu han shu fang cheng	1
+特殊射影群	te shu she ying qun	1
+特殊相对论	te shu xiang dui lun	1
+特殊积分	te shu ji fen	1
+特殊线性变换	te shu xian xing bian huan	1
+特殊线性线丛	te shu xian xing xian cong	1
+特殊线汇	te shu xian hui	1
+特殊群	te shu qun	1
+特球多项式	te qiu duo xiang shi	1
+特称判断	te cheng pan duan	1
+特称否定判断	te cheng fou ding pan duan	1
+特称命题	te cheng ming ti	1
+特称肯定判断	te cheng ken ding pan duan	1
+特称语句	te cheng yu ju	1
+特质指数	te zhi zhi shu	1
+犀角线	xi jiao xian	1
+状位空间	zhuang wei kong jian	1
+状态几率	zhuang tai ji lv	1
+状态指定	zhuang tai zhi ding	1
+状态的合并	zhuang tai de he bing	1
+状态转移矩阵	zhuang tai zhuan yi ju zhen	1
+独异点曲线	du yi dian qu xian	1
+独立公理	du li gong li	1
+独立公设	du li gong she	1
+独立函数	du li han shu	1
+独立周期	du li zhou qi	1
+独立增量	du li zeng liang	1
+独立性准则	du li xing zhun ze	1
+独立性检定	du li xing jian ding	1
+独立线性方程	du li xian xing fang cheng	1
+独立随机事件	du li sui ji shi jian	1
+独立随机变量	du li sui ji bian liang	1
+独立顶点集	du li ding dian ji	1
+狭谓词演算	xia wei ci yan suan	1
+玫瑰线瓣	mei gui xian ban	1
+环之仿心	huan zhi fang xin	1
+环函数	huan han shu	1
+环变换	huan bian huan	1
+环多角形	huan duo jiao xing	1
+环形圆纹曲面	huan xing yuan wen qu mian	1
+环状排列	huan zhuang pai lie	1
+环的根基	huan de gen ji	1
+环索线	huan suo xian	1
+环绕空间	huan rao kong jian	1
+环道分岔	huan dao fen cha	1
+珍珠线	zhen zhu xian	1
+球中值法	qiu zhong zhi fa	1
+球体坐标	qiu ti zuo biao	1
+球体调和函数	qiu ti tiao he han shu	1
+球带调和函数	qiu dai tiao he han shu	1
+球平均	qiu ping jun	1
+球平均法	qiu ping jun fa	1
+球式循环	qiu shi xun huan	1
+球形穹面	qiu xing qiong mian	1
+球形空间	qiu xing kong jian	1
+球形螺旋面	qiu xing luo xuan mian	1
+球形邻域	qiu xing lin yu	1
+球截形	qiu jie xing	1
+球状曲面	qiu zhuang qu mian	1
+球的大圆	qiu de da yuan	1
+球超柱	qiu chao zhu	1
+球锥调和函数	qiu zhui tiao he han shu	1
+球面函数	qiu mian han shu	1
+球面前位势	qiu mian qian wei shi	1
+球面区域	qiu mian qu yu	1
+球面四次曲线	qiu mian si ci qu xian	1
+球面多边形	qiu mian duo bian xing	1
+球面天文学	qiu mian tian wen xue	1
+球面导数	qiu mian dao shu	1
+球面带	qiu mian dai	1
+球面带形调和函数	qiu mian dai xing tiao he han shu	1
+球面弧度	qiu mian hu du	1
+球面悬链线	qiu mian xuan lian xian	1
+球面指针	qiu mian zhi zhen	1
+球面斜驶线	qiu mian xie shi xian	1
+球面方程	qiu mian fang cheng	1
+球面方程序	qiu mian fang cheng xu	1
+球面曲线	qiu mian qu xian	1
+球面月形	qiu mian yue xing	1
+球面棱锥	qiu mian leng zhui	1
+球面的一般式	qiu mian di yi ban shi	1
+球面的标准式	qiu mian de biao zhun shi	1
+球面的直径式	qiu mian di zhi jing shi	1
+球面空间	qiu mian kong jian	1
+球面螺旋线	qiu mian luo xuan xian	1
+球面螺线	qiu mian luo xian	1
+球面角亏	qiu mian jiao kui	1
+球面调和函数	qiu mian tiao he han shu	1
+球面锥线	qiu mian zhui xian	1
+理想元素	li xiang yuan su	1
+理想函数	li xiang han shu	1
+理想和	li xiang he	1
+理想商	li xiang shang	1
+理想基底	li xiang ji di	1
+理想积	li xiang ji	1
+理想群	li xiang qun	1
+理想论	li xiang lun	1
+理想边界	li xiang bian jie	1
+理想频率分布	li xiang pin lv fen bu	1
+理论公式	li lun gong shi	1
+理论分布函数	li lun fen bu han shu	1
+理论变量	li lun bian liang	1
+理论截断频率	li lun jie duan pin lv	1
+理论计算机科学	li lun ji suan ji ke xue	1
+理论边界	li lun bian jie	1
+理论逻辑学	li lun luo ji xue	1
+理论频率	li lun pin lv	1
+瑕介体	xia jie ti	1
+瑕元素	xia yuan su	1
+瑕固有函数	xia gu you han shu	1
+瑕鞍点	xia an dian	1
+甘梯图	gan ti tu	1
+生成元素	sheng cheng yuan su	1
+生成对	sheng cheng dui	1
+生成的可传类	sheng cheng de ke chuan lei	1
+生成自同构	sheng cheng zi tong gou	1
+用肯定来否定式	yong ken ding lai fou ding shi	1
+田形函数	tian xing han shu	1
+田形调和函数	tian xing tiao he han shu	1
+由上收敛性	you shang shou lian xing	1
+由上连续	you shang lian xu	1
+由下收敛性	you xia shou lian xing	1
+由下连续	you xia lian xu	1
+甲种尖点	jia zhong jian dian	1
+画界定理	hua jie ding li	1
+界限偶	jie xian ou	1
+界限对	jie xian dui	1
+界限对之表	jie xian dui zhi biao	1
+留数法	liu shu fa	1
+留数算法	liu shu suan fa	1
+疏散性	shu san xing	1
+瘦集合	shou ji he	1
+登山法	deng shan fa	1
+百分位距	bai fen wei ju	1
+百分尺度	bai fen chi du	1
+百分清晰度	bai fen qing xi du	1
+皂膜法	zao mo fa	1
+盒状图	he zhuang tu	1
+盒须图	he xu tu	1
+目标特征	mu biao te zheng	1
+目标状态	mu biao zhuang tai	1
+目标辐角	mu biao fu jiao	1
+目标进程	mu biao jin cheng	1
+直圆柱面	zhi yuan zhu mian	1
+直圆锥	zhi yuan zhui	1
+直尺作图法	zhi chi zuo tu fa	1
+直径曲线	zhi jing qu xian	1
+直径面	zhi jing mian	1
+直接代换	zhi jie dai huan	1
+直接分解	zhi jie fen jie	1
+直接因子	zhi jie yin zi	1
+直接射影元素	zhi jie she ying yuan su	1
+直接度量	zhi jie du liang	1
+直接抽样	zhi jie chou yang	1
+直接积分法	zhi jie ji fen fa	1
+直接计算法	zhi jie ji suan fa	1
+直接超越奇异点	zhi jie chao yue qi yi dian	1
+直棱柱	zhi leng zhu	1
+直棱锥	zhi leng zhui	1
+直积分	zhi ji fen	1
+直纹母线	zhi wen mu xian	1
+直纹线汇	zhi wen xian hui	1
+直纹面的基准锥面	zhi wen mian di ji zhun zhui mian	1
+直纹面的奇异母线	zhi wen mian di qi yi mu xian	1
+直纹面的平稳母线	zhi wen mian di ping wen mu xian	1
+直纹面的母线	zhi wen mian di mu xian	1
+直线三角形	zhi xian san jiao xing	1
+直线公理	zhi xian gong li	1
+直线公设	zhi xian gong she	1
+直线参数式	zhi xian can shu shi	1
+直线反射	zhi xian fan she	1
+直线坐标	zhi xian zuo biao	1
+直线多边形	zhi xian duo bian xing	1
+直线对称式	zhi xian dui chen shi	1
+直线平移	zhi xian ping yi	1
+直线排列	zhi xian pai lie	1
+直行曳线	zhi xing ye xian	1
+直观主义逻辑	zhi guan zhu yi luo ji	1
+直角列线图	zhi jiao lie xian tu	1
+直角坐标变换	zhi jiao zuo biao bian huan	1
+直角坐标方程	zhi jiao zuo biao fang cheng	1
+直角球面三角形	zhi jiao qiu mian san jiao xing	1
+直谓集	zhi wei ji	1
+相交零点	xiang jiao ling dian	1
+相伴代数群	xiang ban dai shu qun	1
+相伴准质理想	xiang ban zhun zhi li xiang	1
+相伴同构	xiang ban tong gou	1
+相伴基底	xiang ban ji di	1
+相伴张量	xiang ban zhang liang	1
+相伴理想	xiang ban li xiang	1
+相伴矩阵	xiang ban ju zhen	1
+相伴算子	xiang ban suan zi	1
+相伴类	xiang ban lei	1
+相似中心	xiang si zhong xin	1
+相似二次形式	xiang si er ci xing shi	1
+相似二次曲面	xiang si er ci qu mian	1
+相似代数	xiang si dai shu	1
+相似关系	xiang si guan xi	1
+相似函数	xiang si han shu	1
+相似参数	xiang si can shu	1
+相似域	xiang si yu	1
+相似多边形	xiang si duo bian xing	1
+相似多面体	xiang si duo mian ti	1
+相似定律	xiang si ding lv	1
+相似对应	xiang si dui ying	1
+相似射影表现	xiang si she ying biao xian	1
+相似幂等元素	xiang si mi deng yuan su	1
+相似排列	xiang si pai lie	1
+相似方阵	xiang si fang zhen	1
+相似映射	xiang si ying she	1
+相似曲线	xiang si qu xian	1
+相似有序的	xiang si you xu de	1
+相似有序集	xiang si you xu ji	1
+相似构造	xiang si gou zao	1
+相似算子	xiang si suan zi	1
+相似线性表现	xiang si xian xing biao xian	1
+相似置换群	xiang si zhi huan qun	1
+相似自同态	xiang si zi tong tai	1
+相似表现	xiang si biao xian	1
+相似覆盖	xiang si fu gai	1
+相似轨道法	xiang si gui dao fa	1
+相似锥线	xiang si zhui xian	1
+相位变换	xiang wei bian huan	1
+相位因数	xiang wei yin shu	1
+相位图	xiang wei tu	1
+相位场方程	xiang wei chang fang cheng	1
+相位常数	xiang wei chang shu	1
+相位平面	xiang wei ping mian	1
+相位最佳轨道	xiang wei zui jia gui dao	1
+相位流	xiang wei liu	1
+相位特性	xiang wei te xing	1
+相位积分	xiang wei ji fen	1
+相位线	xiang wei xian	1
+相位轨道	xiang wei gui dao	1
+相位速度	xiang wei su du	1
+相依函数	xiang yi han shu	1
+相依线性方程	xiang yi xian xing fang cheng	1
+相依随机事件	xiang yi sui ji shi jian	1
+相关变量	xiang guan bian liang	1
+相关同质性检定	xiang guan tong zhi xing jian ding	1
+相关均齐性检定	xiang guan jun qi xing jian ding	1
+相关子	xiang guan zi	1
+相关张量	xiang guan zhang liang	1
+相关抽样	xiang guan chou yang	1
+相关曲面	xiang guan qu mian	1
+相关比	xiang guan bi	1
+相关的合并估计	xiang guan de he bing gu ji	1
+相关系数变换	xiang guan xi shu bian huan	1
+相关系统方程	xiang guan xi tong fang cheng	1
+相切不变式	xiang qie bu bian shi	1
+相切圆	xiang qie yuan	1
+相切零点	xiang qie ling dian	1
+相反命题	xiang fan ming ti	1
+相反奇偶性	xiang fan ji ou xing	1
+相反系统	xiang fan xi tong	1
+相叠区间	xiang die qu jian	1
+相容方程	xiang rong fang cheng	1
+相容方程组	xiang rong fang cheng zu	1
+相对偏离	xiang dui pian li	1
+相对几何学	xiang dui ji he xue	1
+相对几率	xiang dui ji lv	1
+相对分量	xiang dui fen liang	1
+相对判别式	xiang dui pan bie shi	1
+相对化原理	xiang dui hua yuan li	1
+相对变异数	xiang dui bian yi shu	1
+相对同胚	xiang dui tong pei	1
+相对同调论	xiang dui tong diao lun	1
+相对圆	xiang dui yuan	1
+相对均匀收敛性	xiang dui jun yun shou lian xing	1
+相对增长率	xiang dui zeng zhang lv	1
+相对密切圆	xiang dui mi qie yuan	1
+相对度量	xiang dui du liang	1
+相对开集	xiang dui kai ji	1
+相对张量	xiang dui zhang liang	1
+相对张量场	xiang dui zhang liang chang	1
+相对成本系数	xiang dui cheng ben xi shu	1
+相对曲率	xiang dui qu lv	1
+相对曲面拟合	xiang dui qu mian ni he	1
+相对有界空间	xiang dui you jie kong jian	1
+相对极值曲线	xiang dui ji zhi qu xian	1
+相对流形	xiang dui liu xing	1
+相对积分不变式	xiang dui ji fen bu bian shi	1
+相对稠密集	xiang dui chou mi ji	1
+相对精度	xiang dui jing du	1
+相对紧致	xiang dui jin zhi	1
+相对累积次数	xiang dui lei ji ci shu	1
+相对编号	xiang dui bian hao	1
+相对编码	xiang dui bian ma	1
+相对范数	xiang dui fan shu	1
+相对逆元	xiang dui ni yuan	1
+相对邻域	xiang dui lin yu	1
+相异号	xiang yi hao	1
+相异性	xiang yi xing	1
+相等几何形	xiang deng ji he xing	1
+相等约束	xiang deng yue shu	1
+相等集	xiang deng ji	1
+相继项	xiang ji xiang	1
+相邻值	xiang lin zhi	1
+相邻切线	xiang lin qie xian	1
+相邻极点	xiang lin ji dian	1
+相邻根	xiang lin gen	1
+相邻点	xiang lin dian	1
+相邻端点	xiang lin duan dian	1
+相面积	xiang mian ji	1
+相面积分	xiang mian ji fen	1
+省略乘法	sheng lve cheng fa	1
+真不连续	zhen bu lian xu	1
+真二次曲面	zhen er ci qu mian	1
+真元素	zhen yuan su	1
+真包含	zhen bao han	1
+真参数	zhen can shu	1
+真商体	zhen shang ti	1
+真幂零元素	zhen mi ling yuan su	1
+真平均数	zhen ping jun shu	1
+真循环	zhen xun huan	1
+真接口	zhen jie kou	1
+真极大	zhen ji da	1
+真极小	zhen ji xiao	1
+真椭圆性	zhen tuo yuan xing	1
+真相关	zhen xiang guan	1
+真积分	zhen ji fen	1
+真结点	zhen jie dian	1
+真补数	zhen bu shu	1
+真表现	zhen biao xian	1
+真表达式	zhen biao da shi	1
+真语句	zhen yu ju	1
+真进位	zhen jin wei	1
+真锥线	zhen zhui xian	1
+着色问题	zhuo se wen ti	1
+瞬时中心	shun shi zhong xin	1
+瞬时变化率	shun shi bian hua lv	1
+瞬时流密度	shun shi liu mi du	1
+矛盾事件	mao dun shi jian	1
+矛盾否定	mao dun fou ding	1
+矛盾命题	mao dun ming ti	1
+矛盾方程	mao dun fang cheng	1
+矛盾方程序	mao dun fang cheng xu	1
+矛盾方程组	mao dun fang cheng zu	1
+矢量不变式	shi liang bu bian shi	1
+矢量位	shi liang wei	1
+矢量势	shi liang shi	1
+矢量子空间	shi liang zi kong jian	1
+矢量密度	shi liang mi du	1
+矢量波动函数	shi liang bo dong han shu	1
+矢量流量	shi liang liu liang	1
+矢量的分解	shi liang de fen jie	1
+矢量的合成	shi liang de he cheng	1
+矢量的欧氏长度	shi liang de ou shi chang du	1
+矢量相关	shi liang xiang guan	1
+矢量算子	shi liang suan zi	1
+矢量线	shi liang xian	1
+矢量群	shi liang qun	1
+矢量范数	shi liang fan shu	1
+矢量辐角	shi liang fu jiao	1
+矩形元素	ju xing yuan su	1
+矩形分配	ju xing fen pei	1
+矩形对局	ju xing dui ju	1
+矩形数组	ju xing shu zu	1
+矩形棱柱	ju xing leng zhu	1
+矩形频率图	ju xing pin lv tu	1
+矩系数	ju xi shu	1
+矩量矩阵	ju liang ju zhen	1
+矩阵代数	ju zhen dai shu	1
+矩阵固有值	ju zhen gu you zhi	1
+矩阵基底	ju zhen ji di	1
+矩阵微分方程	ju zhen wei fen fang cheng	1
+矩阵方法	ju zhen fang fa	1
+矩阵束	ju zhen shu	1
+矩阵符号	ju zhen fu hao	1
+矩阵范数	ju zhen fan shu	1
+短幅内摆线	duan fu nei bai xian	1
+短幅外摆线	duan fu wai bai xian	1
+短幅旋轮线	duan fu xuan lun xian	1
+短曳物线	duan ye wu xian	1
+短程稳定性	duan cheng wen ding xing	1
+码转换	ma zhuan huan	1
+破坏性检查	po huai xing jian cha	1
+破裂图	po lie tu	1
+硬币匹配对局	ying bi pi pei dui ju	1
+确定区域	que ding qu yu	1
+磁盘保存	ci pan bao cun	1
+禁用组合	jin yong zu he	1
+离中趋势	li zhong qu shi	1
+离差指数	li cha zhi shu	1
+离散值目标函数	li san zhi mu biao han shu	1
+离散参数过程	li san can shu guo cheng	1
+离散变量	li san bian liang	1
+离散拓扑空间	li san tuo pu kong jian	1
+离散时间	li san shi jian	1
+离散状态过程	li san zhuang tai guo cheng	1
+离散线性动态系统	li san xian xing dong tai xi tong	1
+离散量	li san liang	1
+离散随机过程	li san sui ji guo cheng	1
+科学计数法	ke xue ji shu fa	1
+秩次推估	zhi ci tui gu	1
+秩空间	zhi kong jian	1
+积事件	ji shi jian	1
+积分不变式	ji fen bu bian shi	1
+积分不变量	ji fen bu bian liang	1
+积分不等式	ji fen bu deng shi	1
+积分元素	ji fen yuan su	1
+积分公式	ji fen gong shi	1
+积分函数	ji fen han shu	1
+积分变量	ji fen bian liang	1
+积分差分方程	ji fen cha fen fang cheng	1
+积分性质	ji fen xing zhi	1
+积分检定法	ji fen jian ding fa	1
+积分矢量	ji fen shi liang	1
+积分符号	ji fen fu hao	1
+积分范围	ji fen fan wei	1
+积分运算	ji fen yun suan	1
+积矩相关	ji ju xiang guan	1
+积矩相关系数	ji ju xiang guan xi shu	1
+积矩阵	ji ju zhen	1
+积表现	ji biao xian	1
+积路径	ji lu jing	1
+移位函数	yi wei han shu	1
+移位参数	yi wei can shu	1
+移位矩阵	yi wei ju zhen	1
+移动平均数	yi dong ping jun shu	1
+移动平均过程	yi dong ping jun guo cheng	1
+程序化记数法	cheng xu hua ji shu fa	1
+程序回路	cheng xu hui lu	1
+程序库带	cheng xu ku dai	1
+程序检验	cheng xu jian yan	1
+稠密域	chou mi yu	1
+稠密定义域算子	chou mi ding yi yu suan zi	1
+稠密度计数	chou mi du ji shu	1
+稠密环	chou mi huan	1
+稠密线性序集	chou mi xian xing xu ji	1
+稠密集	chou mi ji	1
+稳定化子	wen ding hua zi	1
+稳定性判则	wen ding xing pan ze	1
+稳定收敛级数	wen ding shou lian ji shu	1
+稳定流形	wen ding liu xing	1
+稳定的初等变换	wen ding de chu deng bian huan	1
+穷举法证明	qiong ju fa zheng ming	1
+空事件	kong shi jian	1
+空元运算	kong yuan yun suan	1
+空格样板	kong ge yang ban	1
+空比特	kong bi te	1
+空间代数曲线	kong jian dai shu qu xian	1
+空间六次曲线	kong jian liu ci qu xian	1
+空间变量	kong jian bian liang	1
+空间四次曲线	kong jian si ci qu xian	1
+空间坐标系	kong jian zuo biao xi	1
+空间填充曲线	kong jian tian chong qu xian	1
+空间对数螺线	kong jian dui shu luo xian	1
+空间导算	kong jian dao suan	1
+空间曲线的内蕴方程	kong jian qu xian de nei yun fang cheng	1
+空间极坐标	kong jian ji zuo biao	1
+空间构形	kong jian gou xing	1
+空间格子点	kong jian ge zi dian	1
+空间的定向	kong jian de ding xiang	1
+空间的真分解	kong jian de zhen fen jie	1
+空间矢量	kong jian shi liang	1
+空隙检验	kong xi jian yan	1
+穿插表	chuan cha biao	1
+立出方程	li chu fang cheng	1
+立方倍积线	li fang bei ji xian	1
+端点固有值	duan dian gu you zhi	1
+笛卡儿叶形线	di ka er ye xing xian	1
+笛卡儿基底	di ka er ji di	1
+笛卡尔直角坐标	di ka er zhi jiao zuo biao	1
+符号公式化	fu hao gong shi hua	1
+符号函数	fu hao han shu	1
+符号变元	fu hao bian yuan	1
+符号地址	fu hao di zhi	1
+符号多项式	fu hao duo xiang shi	1
+符号式	fu hao shi	1
+符号律	fu hao lv	1
+符号微分方程	fu hao wei fen fang cheng	1
+符号微分法	fu hao wei fen fa	1
+符号方程	fu hao fang cheng	1
+符号模型	fu hao mo xing	1
+符号法	fu hao fa	1
+符号添加	fu hao tian jia	1
+符号矢量	fu hao shi liang	1
+符号秩统计量	fu hao zhi tong ji liang	1
+符号编程	fu hao bian cheng	1
+符号记法	fu hao ji fa	1
+符号运算	fu hao yun suan	1
+第一分量	di yi fen liang	1
+第一卦限	di yi gua xian	1
+第一子行列式	di yi zi hang lie shi	1
+第一曲率	di yi qu lv	1
+第一曲率矢量	di yi qu lv shi liang	1
+第一类不连续性	di yi lei bu lian xu xing	1
+第一类型集	di yi lei xing ji	1
+第一类超限序数	di yi lei chao xian xu shu	1
+第一范畴集合	di yi fan chou ji he	1
+第一超限序数	di yi chao xian xu shu	1
+第一边界值问题	di yi bian jie zhi wen ti	1
+第一近似	di yi jin si	1
+第一障碍	di yi zhang ai	1
+第三变分	di san bian fen	1
+第三基本形式	di san ji ben xing shi	1
+第三边界值问题	di san bian jie zhi wen ti	1
+第二主成分	di er zhu cheng fen	1
+第二几率分布	di er ji lv fen bu	1
+第二几率分配	di er ji lv fen pei	1
+第二四分位数或中位数	di er si fen wei shu huo zhong wei shu	1
+第二均值定律	di er jun zhi ding lv	1
+第二导来集	di er dao lai ji	1
+第二层次谓词	di er ceng ci wei ci	1
+第二微分参数	di er wei fen can shu	1
+第二必要条件	di er bi yao tiao jian	1
+第二曲率	di er qu lv	1
+第二次逼近	di er ci bi jin	1
+第二类不连续性	di er lei bu lian xu xing	1
+第二类型集	di er lei xing ji	1
+第二类曲面	di er lei qu mian	1
+第二类超限序数	di er lei chao xian xu shu	1
+第二辐角	di er fu jiao	1
+第二边界值问题	di er bian jie zhi wen ti	1
+第四调和点	di si tiao he dian	1
+等交比四元组	deng jiao bi si yuan zu	1
+等交比曲线	deng jiao bi qu xian	1
+等交比点	deng jiao bi dian	1
+等交比群	deng jiao bi qun	1
+等价位	deng jia wei	1
+等价偏差	deng jia pian cha	1
+等价关系可递性	deng jia guan xi ke di xing	1
+等价关系的对称性	deng jia guan xi de dui chen xing	1
+等价变换	deng jia bian huan	1
+等价命题	deng jia ming ti	1
+等价基底	deng jia ji di	1
+等价定律	deng jia ding lv	1
+等价延拓	deng jia yan tuo	1
+等价形式	deng jia xing shi	1
+等价扩张	deng jia kuo zhang	1
+等价方程	deng jia fang cheng	1
+等价条件	deng jia tiao jian	1
+等价构形	deng jia gou xing	1
+等价纽结	deng jia niu jie	1
+等价线	deng jia xian	1
+等价线性化	deng jia xian xing hua	1
+等价表现	deng jia biao xian	1
+等价赋值	deng jia fu zhi	1
+等价通性点	deng jia tong xing dian	1
+等价集	deng jia ji	1
+等位仿射	deng wei fang she	1
+等位仿射几何	deng wei fang she ji he	1
+等位仿射群	deng wei fang she qun	1
+等位势	deng wei shi	1
+等位层	deng wei ceng	1
+等位集	deng wei ji	1
+等位面	deng wei mian	1
+等候线	deng hou xian	1
+等候线问题	deng hou xian wen ti	1
+等值曲线	deng zhi qu xian	1
+等值曲面	deng zhi qu mian	1
+等值面	deng zhi mian	1
+等倾法	deng qing fa	1
+等共轭直径	deng gong e zhi jing	1
+等几率曲线	deng ji lv qu xian	1
+等分布	deng fen bu	1
+等分标尺	deng fen biao chi	1
+等分配	deng fen pei	1
+等化系数	deng hua xi shu	1
+等半月变量	deng ban yue bian liang	1
+等参数元素	deng can shu yuan su	1
+等可测函数	deng ke ce han shu	1
+等向线	deng xiang xian	1
+等周图形	deng zhou tu xing	1
+等周多边形	deng zhou duo bian xing	1
+等周常数	deng zhou chang shu	1
+等峰分布	deng feng fen bu	1
+等峰分配	deng feng fen pei	1
+等差中项	deng cha zhong xiang	1
+等差等比级数	deng cha deng bi ji shu	1
+等幂心	deng mi xin	1
+等幂轴	deng mi zhou	1
+等效法	deng xiao fa	1
+等斜平面	deng xie ping mian	1
+等权共变式	deng quan gong bian shi	1
+等权共变式量	deng quan gong bian shi liang	1
+等权多项式	deng quan duo xiang shi	1
+等温共轭网	deng wen gong e wang	1
+等温参数	deng wen can shu	1
+等温曲面	deng wen qu mian	1
+等温曲面坐标	deng wen qu mian zuo biao	1
+等温渐近曲面	deng wen jian jin qu mian	1
+等熵流	deng shang liu	1
+等熵过程	deng shang guo cheng	1
+等相曲面	deng xiang qu mian	1
+等积三角形	deng ji san jiao xing	1
+等积多边形	deng ji duo bian xing	1
+等级相关	deng ji xiang guan	1
+等腰四边形	deng yao si bian xing	1
+等腰球面三角形	deng yao qiu mian san jiao xing	1
+等视角曲线	deng shi jiao qu xian	1
+等角仿射变换	deng jiao fang she bian huan	1
+等角共轭点	deng jiao gong e dian	1
+等角共轭线	deng jiao gong e xian	1
+等角双曲线	deng jiao shuang qu xian	1
+等角变换	deng jiao bian huan	1
+等角图形	deng jiao tu xing	1
+等角多边形	deng jiao duo bian xing	1
+等角对合	deng jiao dui he	1
+等角性	deng jiao xing	1
+等角映射	deng jiao ying she	1
+等角线对	deng jiao xian dui	1
+等角轨迹	deng jiao gui ji	1
+等距参数	deng ju can shu	1
+等距变换	deng ju bian huan	1
+等距同构	deng ju tong gou	1
+等距图	deng ju tu	1
+等距圆	deng ju yuan	1
+等距对应	deng ju dui ying	1
+等距射影	deng ju she ying	1
+等距影射空间	deng ju ying she kong jian	1
+等距曲线族	deng ju qu xian zu	1
+等距点	deng ju dian	1
+等距画法	deng ju hua fa	1
+等距线	deng ju xian	1
+等距表现	deng ju biao xian	1
+等轴双曲线	deng zhou shuang qu xian	1
+等边十字线	deng bian shi zi xian	1
+等边锥面	deng bian zhui mian	1
+等配极变换	deng pei ji bian huan	1
+等量公理	deng liang gong li	1
+等阻悬链线	deng zu xuan lian xian	1
+策略改进	ce lve gai jin	1
+策略改进迭代	ce lve gai jin die dai	1
+策略等价性	ce lve deng jia xing	1
+策略鞍点	ce lve an dian	1
+简化律	jian hua lv	1
+简化解	jian hua jie	1
+简化进程	jian hua jin cheng	1
+简单不连续性	jian dan bu lian xu xing	1
+简单事件	jian dan shi jian	1
+简单交互作用	jian dan jiao hu zuo yong	1
+简单分数	jian dan fen shu	1
+简单分类	jian dan fen lei	1
+简单均匀收敛	jian dan jun yun shou lian	1
+简单基	jian dan ji	1
+简单多面体	jian dan duo mian ti	1
+简单定点	jian dan ding dian	1
+简单尖点	jian dan jian dian	1
+简单差集	jian dan cha ji	1
+简单形式	jian dan xing shi	1
+简单折线	jian dan zhe xian	1
+简单拓扑	jian dan tuo pu	1
+简单拟流形	jian dan ni liu xing	1
+简单曲面	jian dan qu mian	1
+简单枚举法	jian dan mei ju fa	1
+简单相关	jian dan xiang guan	1
+简单码	jian dan ma	1
+简单积	jian dan ji	1
+简单类型论	jian dan lei xing lun	1
+简单统计假设	jian dan tong ji jia she	1
+简单网络	jian dan wang luo	1
+简单路径	jian dan lu jing	1
+简单非正态曲线	jian dan fei zheng tai qu xian	1
+简捷算法	jian jie suan fa	1
+简算法	jian suan fa	1
+简算记号	jian suan ji hao	1
+简约余因子	jian yue yu yin zi	1
+简约公式	jian yue gong shi	1
+简约特征函数	jian yue te zheng han shu	1
+简约特征方程	jian yue te zheng fang cheng	1
+简要法	jian yao fa	1
+简记法	jian ji fa	1
+箕舌线	ji she xian	1
+算子代数	suan zi dai shu	1
+算子函数	suan zi han shu	1
+算子环	suan zi huan	1
+算子群	suan zi qun	1
+算子自同态	suan zi zi tong tai	1
+算子论	suan zi lun	1
+算术不变量	suan shu bu bian liang	1
+算术关系	suan shu guan xi	1
+算术几何平均不等式	suan shu ji he ping jun bu deng shi	1
+算术几何级数	suan shu ji he ji shu	1
+算术数列	suan shu shu lie	1
+算术有效曲线	suan shu you xiao qu xian	1
+算术算子	suan shu suan zi	1
+算术缺失值	suan shu que shi zhi	1
+算术表示	suan shu biao shi	1
+算术语句	suan shu yu ju	1
+算术谓词	suan shu wei ci	1
+算术连续统	suan shu lian xu tong	1
+算术除法	suan shu chu fa	1
+管道曲面	guan dao qu mian	1
+管道螺旋面	guan dao luo xuan mian	1
+类代表值	lei dai biao zhi	1
+类似中线	lei si zhong xian	1
+类似重心	lei si zhong xin	1
+类正弦函数	lei zheng xian han shu	1
+类演算	lei yan suan	1
+类空间	lei kong jian	1
+精确度量	jing que du liang	1
+系数体	xi shu ti	1
+系数区域	xi shu qu yu	1
+系数束	xi shu shu	1
+系数行列式	xi shu hang lie shi	1
+系统松弛步骤	xi tong song chi bu zhou	1
+系统行列式	xi tong hang lie shi	1
+系统超松弛	xi tong chao song chi	1
+系统随机样本	xi tong sui ji yang ben	1
+素因子	su yin zi	1
+素因数	su yin shu	1
+紧致台	jin zhi tai	1
+紧致开拓扑	jin zhi kai tuo pu	1
+紧致形式	jin zhi xing shi	1
+紧致群	jin zhi qun	1
+紧致集	jin zhi ji	1
+紧邻前元	jin lin qian yuan	1
+紧邻后元	jin lin hou yuan	1
+紧随元	jin sui yuan	1
+累加值	lei jia zhi	1
+累加平均	lei jia ping jun	1
+累加进位	lei jia jin wei	1
+累次差分	lei ci cha fen	1
+累次微分	lei ci wei fen	1
+累次极限	lei ci ji xian	1
+累积估计	lei ji gu ji	1
+累积偏差	lei ji pian cha	1
+累积分配函数	lei ji fen pei han shu	1
+累积斜曲线	lei ji xie qu xian	1
+累积次数	lei ji ci shu	1
+累积次数多边形	lei ji ci shu duo bian xing	1
+累积次数折线图	lei ji ci shu zhe xian tu	1
+累积母函数	lei ji mu han shu	1
+累积比	lei ji bi	1
+累积生成函数	lei ji sheng cheng han shu	1
+累积相对次数	lei ji xiang dui ci shu	1
+累积相对次数多边形	lei ji xiang dui ci shu duo bian xing	1
+累积相对次数折线图	lei ji xiang dui ci shu zhe xian tu	1
+累积量函数	lei ji liang han shu	1
+累积频数表	lei ji pin shu biao	1
+累积频率函数	lei ji pin lv han shu	1
+累积频率图	lei ji pin lv tu	1
+累积频率曲线	lei ji pin lv qu xian	1
+累积频率曲线图	lei ji pin lv qu xian tu	1
+累积频率表	lei ji pin lv biao	1
+累计梯形公式	lei ji ti xing gong shi	1
+纤维丛等价	xian wei cong deng jia	1
+纤维化流形	xian wei hua liu xing	1
+纤维同胚	xian wei tong pei	1
+约定定义	yue ding ding yi	1
+约定论	yue ding lun	1
+约束变词	yue shu bian ci	1
+约束变项	yue shu bian xiang	1
+约束项	yue shu xiang	1
+级数加法	ji shu jia fa	1
+级数反演法	ji shu fan yan fa	1
+级数变换	ji shu bian huan	1
+级数的余部	ji shu de yu bu	1
+级数的反演	ji shu de fan yan	1
+级数的部分	ji shu de bu fen	1
+纯不可分体	chun bu ke fen ti	1
+纯不可分元	chun bu ke fen yuan	1
+纯不可分扩张	chun bu ke fen kuo zhang	1
+纯不尽根	chun bu jin gen	1
+纯不连续集合函数	chun bu lian xu ji he han shu	1
+纯值谱	chun zhi pu	1
+纯几何	chun ji he	1
+纯凸的	chun tu de	1
+纯半群	chun ban qun	1
+纯变形	chun bian xing	1
+纯子群	chun zi qun	1
+纯射影几何	chun she ying ji he	1
+纯形变	chun xing bian	1
+纯表现代数	chun biao xian dai shu	1
+纯量位势	chun liang wei shi	1
+纯量扩张	chun liang kuo zhang	1
+纯随机过程	chun sui ji guo cheng	1
+纺锤形圆纹体	fang chui xing yuan wen ti	1
+纺锤形圆纹曲面	fang chui xing yuan wen qu mian	1
+线几何学	xian ji he xue	1
+线反演	xian fan yan	1
+线坐标方程	xian zuo biao fang cheng	1
+线奇异性	xian qi yi xing	1
+线对称	xian dui chen	1
+线性不变点	xian xing bu bian dian	1
+线性代换	xian xing dai huan	1
+线性位移	xian xing wei yi	1
+线性位移几何	xian xing wei yi ji he	1
+线性作用	xian xing zuo yong	1
+线性假设	xian xing jia she	1
+线性分式变换	xian xing fen shi bian huan	1
+线性分式群	xian xing fen shi qun	1
+线性分式规划	xian xing fen shi gui hua	1
+线性包	xian xing bao	1
+线性化方程	xian xing hua fang cheng	1
+线性变换式	xian xing bian huan shi	1
+线性变换的转置	xian xing bian huan de zhuan zhi	1
+线性变换的迹	xian xing bian huan de ji	1
+线性对合	xian xing dui he	1
+线性对比	xian xing dui bi	1
+线性嵌入	xian xing qian ru	1
+线性常微分方程	xian xing chang wei fen fang cheng	1
+线性平滑化	xian xing ping hua hua	1
+线性形变	xian xing xing bian	1
+线性振荡子	xian xing zhen dang zi	1
+线性排列	xian xing pai lie	1
+线性控制系统	xian xing kong zhi xi tong	1
+线性控制过程	xian xing kong zhi guo cheng	1
+线性推估	xian xing tui gu	1
+线性方程组的兼容性	xian xing fang cheng zu de jian rong xing	1
+线性有序集	xian xing you xu ji	1
+线性束	xian xing shu	1
+线性极小化	xian xing ji xiao hua	1
+线性流形	xian xing liu xing	1
+线性点集	xian xing dian ji	1
+线性独立	xian xing du li	1
+线性目标函数	xian xing mu biao han shu	1
+线性相位移	xian xing xiang wei yi	1
+线性相依	xian xing xiang yi	1
+线性矢量函数	xian xing shi liang han shu	1
+线性秩	xian xing zhi	1
+线性等价因子	xian xing deng jia yin zi	1
+线性算子论	xian xing suan zi lun	1
+线性线丛	xian xing xian cong	1
+线性线汇	xian xing xian hui	1
+线性维数	xian xing wei shu	1
+线性网	xian xing wang	1
+线性表现	xian xing biao xian	1
+线性计算	xian xing ji suan	1
+线性趋势	xian xing qu shi	1
+线性运算	xian xing yun suan	1
+线性连续统	xian xing lian xu tong	1
+线性连续集	xian xing lian xu ji	1
+线性预测	xian xing yu ce	1
+线性齐次方程	xian xing qi ci fang cheng	1
+线性齐次群	xian xing qi ci qun	1
+线束对合	xian shu dui he	1
+线汇类	xian hui lei	1
+线渐伸线	xian jian shen xian	1
+线渐屈线	xian jian qu xian	1
+线球变换	xian qiu bian huan	1
+线的交线坐标	xian de jiao xian zuo biao	1
+线的截迹	xian de jie ji	1
+线的指向	xian de zhi xiang	1
+线的极点	xian de ji dian	1
+线素场	xian su chang	1
+线素域	xian su yu	1
+线素的并	xian su de bing	1
+线路行列式	xian lu hang lie shi	1
+线迭代	xian die dai	1
+线锥线	xian zhui xian	1
+组件树	zu jian shu	1
+组内变异数	zu nei bian yi shu	1
+组内相关	zu nei xiang guan	1
+组内相关系数	zu nei xiang guan xi shu	1
+组合几率	zu he ji lv	1
+组合多面体	zu he duo mian ti	1
+组合性质	zu he xing zhi	1
+组合拓扑学	zu he tuo pu xue	1
+组合拟流形	zu he ni liu xing	1
+组合星形	zu he xing xing	1
+组合等价	zu he deng jia	1
+组合规则	zu he gui ze	1
+组合闭包	zu he bi bao	1
+组次数	zu ci shu	1
+组符号	zu fu hao	1
+组间相关	zu jian xiang guan	1
+组频率	zu pin lv	1
+终归稠密的	zhong gui chou mi de	1
+终态流形	zhong tai liu xing	1
+终究有界	zhong jiu you jie	1
+经向振动	jing xiang zhen dong	1
+经向放大	jing xiang fang da	1
+经向数据分析	jing xiang shu ju fen xi	1
+经向波	jing xiang bo	1
+经向轴	jing xiang zhou	1
+经验假定	jing yan jia ding	1
+经验几率	jing yan ji lv	1
+经验分布	jing yan fen bu	1
+经验分配	jing yan fen pei	1
+经验常数	jing yan chang shu	1
+经验方程	jing yan fang cheng	1
+经验熵	jing yan shang	1
+结合关系	jie he guan xi	1
+结合可分解元素	jie he ke fen jie yuan su	1
+结合方案	jie he fang an	1
+结合独立集	jie he du li ji	1
+结合运算	jie he yun suan	1
+结点三次线	jie dian san ci xian	1
+结点位移	jie dian wei yi	1
+结点四次圆纹曲面	jie dian si ci yuan wen qu mian	1
+结点四次线	jie dian si ci xian	1
+结点法	jie dian fa	1
+结点着色	jie dian zhuo se	1
+结点线	jie dian xian	1
+结点轨迹	jie dian gui ji	1
+结点集	jie dian ji	1
+绝对不偏估计式	jue dui bu pian gu ji shi	1
+绝对偏差	jue dui pian cha	1
+绝对共变式	jue dui gong bian shi	1
+绝对加性集合函数	jue dui jia xing ji he han shu	1
+绝对单位制	jue dui dan wei zhi	1
+绝对单体	jue dui dan ti	1
+绝对反变式	jue dui fan bian shi	1
+绝对可和级数	jue dui ke he ji shu	1
+绝对可积分	jue dui ke ji fen	1
+绝对对称函数	jue dui dui chen han shu	1
+绝对导数	jue dui dao shu	1
+绝对嵌射包	jue dui qian she bao	1
+绝对常数	jue dui chang shu	1
+绝对平均差	jue dui ping jun cha	1
+绝对张量	jue dui zhang liang	1
+绝对张量场	jue dui zhang liang chang	1
+绝对微分	jue dui wei fen	1
+绝对极值形式	jue dui ji zhi xing shi	1
+绝对概念	jue dui gai nian	1
+绝对测地曲率	jue dui ce di qu lv	1
+绝对界限	jue dui jie xian	1
+绝对离差	jue dui li cha	1
+绝对第一阶曲率	jue dui di yi jie qu lv	1
+绝对纯量	jue dui chun liang	1
+绝对锥线	jue dui zhui xian	1
+绝对项	jue dui xiang	1
+绝对频率函数	jue dui pin lv han shu	1
+统计仿真	tong ji fang zhen	1
+统计估计	tong ji gu ji	1
+统计决策函数	tong ji jue ce han shu	1
+统计决策函数论	tong ji jue ce han shu lun	1
+统计决策进程	tong ji jue ce jin cheng	1
+统计几率	tong ji ji lv	1
+统计参数	tong ji can shu	1
+统计均衡	tong ji jun heng	1
+统计容许界限	tong ji rong xu jie xian	1
+统计对局	tong ji dui ju	1
+统计控制	tong ji kong zhi	1
+统计样本	tong ji yang ben	1
+统计检定	tong ji jian ding	1
+统计检定法	tong ji jian ding fa	1
+统计次数	tong ji ci shu	1
+统计相依	tong ji xiang yi	1
+统计相对次数	tong ji xiang dui ci shu	1
+统计设计	tong ji she ji	1
+维数公式	wei shu gong shi	1
+维数公理	wei shu gong li	1
+维数函数	wei shu han shu	1
+维数单位	wei shu dan wei	1
+维数叙述	wei shu xu shu	1
+维数的加法定理	wei shu de jia fa ding li	1
+综合器	zong he qi	1
+综合证明	zong he zheng ming	1
+缓冲存货	huan chong cun huo	1
+缓和时间	huan he shi jian	1
+缓和步骤	huan he bu zhou	1
+缓增荷布	huan zeng he bu	1
+编程序的程序	bian cheng xu de cheng xu	1
+缩减空间	suo jian kong jian	1
+缩减集	suo jian ji	1
+缩点三次线	suo dian san ci xian	1
+缺格曲线	que ge qu xian	1
+缺陷分类	que xian fen lei	1
+缺项函数	que xiang han shu	1
+缺项空间	que xiang kong jian	1
+网格参数	wang ge can shu	1
+网格坐标	wang ge zuo biao	1
+网格宽度	wang ge kuan du	1
+网格方程	wang ge fang cheng	1
+网格畸变	wang ge ji bian	1
+网的切线方程序	wang de qie xian fang cheng xu	1
+群松弛	qun song chi	1
+群流形几何学	qun liu xing ji he xue	1
+群特征标	qun te zheng biao	1
+群的交换元素	qun de jiao huan yuan su	1
+群的单比特	qun de dan bi te	1
+群的指数列	qun de zhi shu lie	1
+群的结构	qun de jie gou	1
+群的表现	qun de biao xian	1
+群矩阵	qun ju zhen	1
+群结构	qun jie gou	1
+群表推理	qun biao tui li	1
+群论原理	qun lun yuan li	1
+群迭代法	qun die dai fa	1
+群速度	qun su du	1
+翻转差分	fan zhuan cha fen	1
+耦合元素	ou he yuan su	1
+耦合变量	ou he bian liang	1
+耦合因子	ou he yin zi	1
+耦合方程	ou he fang cheng	1
+耦合矩阵	ou he ju zhen	1
+联合估计	lian he gu ji	1
+联合分配	lian he fen pei	1
+联合变分	lian he bian fen	1
+联合稳态随机过程	lian he wen tai sui ji guo cheng	1
+联合观测	lian he guan ce	1
+联合随机变量	lian he sui ji bian liang	1
+联立一次方程	lian li yi ci fang cheng	1
+联立线性方程	lian li xian xing fang cheng	1
+联系几何学	lian xi ji he xue	1
+联系矩阵	lian xi ju zhen	1
+联结符号	lian jie fu hao	1
+联结运算	lian jie yun suan	1
+联集公理	lian ji gong li	1
+联集公设	lian ji gong she	1
+聚集原理	ju ji yuan li	1
+肯定命题	ken ding ming ti	1
+肾脏线	shen zang xian	1
+背包算法	bei bao suan fa	1
+能达到性	neng da dao xing	1
+能量法	neng liang fa	1
+腰曲线	yao qu xian	1
+腰曲面	yao qu mian	1
+自共轭三角形	zi gong e san jiao xing	1
+自共轭二次曲面	zi gong e er ci qu mian	1
+自共轭元素	zi gong e yuan su	1
+自共轭分割	zi gong e fen ge	1
+自共轭分类	zi gong e fen lei	1
+自共轭四面体	zi gong e si mian ti	1
+自共轭子群	zi gong e zi qun	1
+自共轭矢量空间	zi gong e shi liang kong jian	1
+自共轭算子	zi gong e suan zi	1
+自共轭锥线	zi gong e zhui xian	1
+自切点	zi qie dian	1
+自动控制论	zi dong kong zhi lun	1
+自动数值规格化	zi dong shu zhi gui ge hua	1
+自动数据处理	zi dong shu ju chu li	1
+自动程序规画	zi dong cheng xu gui hua	1
+自协方差函数	zi xie fang cha han shu	1
+自反律	zi fan lv	1
+自反的	zi fan de	1
+自反空间	zi fan kong jian	1
+自同态环	zi tong tai huan	1
+自名表达方式	zi ming biao da fang shi	1
+自回归数列	zi hui gui shu lie	1
+自密切	zi mi qie	1
+自密切点	zi mi qie dian	1
+自对偶	zi dui ou	1
+自对偶系统	zi dui ou xi tong	1
+自对应元素	zi dui ying yuan su	1
+自然乘法	zi ran cheng fa	1
+自然仿样函数	zi ran fang yang han shu	1
+自然倍数	zi ran bei shu	1
+自然加	zi ran jia	1
+自然周频	zi ran zhou pin	1
+自然投影	zi ran tou ying	1
+自然推理演算	zi ran tui li yan suan	1
+自然数级数	zi ran shu ji shu	1
+自然方程	zi ran fang cheng	1
+自然极限	zi ran ji xian	1
+自然模型	zi ran mo xing	1
+自然比极限	zi ran bi ji xian	1
+自然范数	zi ran fan shu	1
+自然边界条件	zi ran bian jie tiao jian	1
+自由代数系	zi you dai shu xi	1
+自由出现	zi you chu xian	1
+自由函数	zi you han shu	1
+自由变分	zi you bian fen	1
+自由形变	zi you xing bian	1
+自由指针	zi you zhi zhen	1
+自由流动性	zi you liu dong xing	1
+自由结合代数	zi you jie he dai shu	1
+自由路径	zi you lu jing	1
+自由路径仿真	zi you lu jing fang zhen	1
+自由运行法	zi you yun xing fa	1
+自由项	zi you xiang	1
+自由驾驶法	zi you jia shi fa	1
+自相关分析	zi xiang guan fen xi	1
+自相关系数	zi xiang guan xi shu	1
+自稠密集	zi chou mi ji	1
+自等价	zi deng jia	1
+自补码	zi bu ma	1
+自身位势	zi shen wei shi	1
+自身指涉	zi shen zhi she	1
+自适合	zi shi he	1
+自适应积分	zi shi ying ji fen	1
+自配极	zi pei ji	1
+自配极三角形	zi pei ji san jiao xing	1
+自配极四面体	zi pei ji si mian ti	1
+自配极曲线	zi pei ji qu xian	1
+自配极曲面	zi pei ji qu mian	1
+舍入常数	she ru chang shu	1
+舍入误差的累积	she ru wu cha de lei ji	1
+舍入进程	she ru jin cheng	1
+舍弃运算	she qi yun suan	1
+舍选法	she xuan fa	1
+良序函数	liang xu han shu	1
+范式余因子	fan shi yu yin zi	1
+范式变量	fan shi bian liang	1
+范式型	fan shi xing	1
+范式形式	fan shi xing shi	1
+范式条件	fan shi tiao jian	1
+范式矩阵	fan shi ju zhen	1
+范数函数	fan shu han shu	1
+荷布论	he bu lun	1
+菱形规	ling xing gui	1
+落后共变异数	luo hou gong bian yi shu	1
+落后回归	luo hou hui gui	1
+落后相关	luo hou xiang guan	1
+落后积	luo hou ji	1
+落后窗口	luo hou chuang kou	1
+蕴涵规则	yun han gui ze	1
+虚二次体嵌入类	xu er ci ti qian ru lei	1
+虚亏格	xu kui ge	1
+虚位功	xu wei gong	1
+虚假相关	xu jia xiang guan	1
+虚元素	xu yuan su	1
+虚处理	xu chu li	1
+虚平面	xu ping mian	1
+虚循环	xu xun huan	1
+虚拟语句	xu ni yu ju	1
+虚指令	xu zhi ling	1
+虚指数	xu zhi shu	1
+虚构存在	xu gou cun zai	1
+虚构方程	xu gou fang cheng	1
+虚构状态	xu gou zhuang tai	1
+虚构量	xu gou liang	1
+虚椭圆	xu tuo yuan	1
+虚椭圆柱面	xu tuo yuan zhu mian	1
+虚椭圆面	xu tuo yuan mian	1
+虚椭球	xu tuo qiu	1
+虚次数	xu ci shu	1
+虚渐近线	xu jian jin xian	1
+虚球圆	xu qiu yuan	1
+虚相交	xu xiang jiao	1
+虚设变量	xu she bian liang	1
+虚部算子	xu bu suan zi	1
+虚部运算	xu bu yun suan	1
+蛇尾线	she wei xian	1
+蜂巢形样式	feng chao xing yang shi	1
+蜣螂线	qiang lang xian	1
+螺旋心坐标	luo xuan xin zuo biao	1
+螺线族	luo xian zu	1
+螺线极点	luo xian ji dian	1
+螺线矢量场	luo xian shi liang chang	1
+蠕动比	ru dong bi	1
+蠕动线	ru dong xian	1
+行列式乘法	hang lie shi cheng fa	1
+行列式因子	hang lie shi yin zi	1
+行列式求值	hang lie shi qiu zhi	1
+行列式秩	hang lie shi zhi	1
+行列式论	hang lie shi lun	1
+行动空间	xing dong kong jian	1
+行走范围	xing zou fan wei	1
+行运算	xing yun suan	1
+行进扰动	xing jin rao dong	1
+行进波	xing jin bo	1
+补偿误差	bu chang wu cha	1
+补元素	bu yuan su	1
+补助估计量	bu zhu gu ji liang	1
+补子空间	bu zi kong jian	1
+补数记数法	bu shu ji shu fa	1
+补矢量	bu shi liang	1
+补码形式	bu ma xing shi	1
+补给周期	bu ji zhou qi	1
+表现代数	biao xian dai shu	1
+表现域	biao xian yu	1
+表现环	biao xian huan	1
+表的格式	biao de ge shi	1
+表示函数	biao shi han shu	1
+表面不连续性	biao mian bu lian xu xing	1
+表面变换	biao mian bian huan	1
+表面放大	biao mian fang da	1
+表面散度	biao mian san du	1
+表面旋量	biao mian xuan liang	1
+表面条件	biao mian tiao jian	1
+衰退因子	shuai tui yin zi	1
+衰退常数	shuai tui chang shu	1
+被动系统	bei dong xi tong	1
+装配线平衡	zhuang pei xian ping heng	1
+要径法	yao jing fa	1
+要求值	yao qiu zhi	1
+要求矢量	yao qiu shi liang	1
+覆盖变换	fu gai bian huan	1
+覆盖同伦定理	fu gai tong lun ding li	1
+覆盖同伦性质	fu gai tong lun xing zhi	1
+覆盖域	fu gai yu	1
+覆盖复体	fu gai fu ti	1
+覆盖流形	fu gai liu xing	1
+覆盖神经体系	fu gai shen jing ti xi	1
+覆盖路径性质	fu gai lu jing xing zhi	1
+覆盖运算	fu gai yun suan	1
+观察求积法	guan cha qiu ji fa	1
+观察误差	guan cha wu cha	1
+观测方程	guan ce fang cheng	1
+观测演算	guan ce yan suan	1
+观测的加权	guan ce de jia quan	1
+规定操作时间	gui ding cao zuo shi jian	1
+规格部分	gui ge bu fen	1
+规范化函数	gui fan hua han shu	1
+规范化因子	gui fan hua yin zi	1
+视察法	shi cha fa	1
+角平分线定理	jiao ping fen xian ding li	1
+角锥台	jiao zhui tai	1
+角锥形法	jiao zhui xing fa	1
+解剖法	jie pou fa	1
+解剖进程	jie pou jin cheng	1
+解析位相学	jie xi wei xiang xue	1
+解析函数的奇异点	jie xi han shu de qi yi dian	1
+解析反函数	jie xi fan han shu	1
+解析变换	jie xi bian huan	1
+解析变换群	jie xi bian huan qun	1
+解析层	jie xi ceng	1
+解析延拓原理	jie xi yan tuo yuan li	1
+解析张量积	jie xi zhang liang ji	1
+解析扩张	jie xi kuo zhang	1
+解析拓扑学	jie xi tuo pu xue	1
+解析曲线	jie xi qu xian	1
+解析曲面	jie xi qu mian	1
+解析模型	jie xi mo xing	1
+解析等价	jie xi deng jia	1
+解析覆盖	jie xi fu gai	1
+解析证法	jie xi zheng fa	1
+解析邻域	jie xi lin yu	1
+解释域	jie shi yu	1
+解释指令	jie shi zhi ling	1
+解释方案	jie shi fang an	1
+触发作用	chu fa zuo yong	1
+计值映射	ji zhi ying she	1
+计划前搜索	ji hua qian sou suo	1
+计步函数	ji bu han shu	1
+计算方案	ji suan fang an	1
+计算机图学	ji suan ji tu xue	1
+计算检查	ji suan jian cha	1
+计算的不稳定性	ji suan de bu wen ding xing	1
+计算的分布	ji suan de fen bu	1
+计算表格	ji suan biao ge	1
+记忆倾印	ji yi qing yin	1
+记数根	ji shu gen	1
+论理方阵	lun li fang zhen	1
+设计之品质	she ji zhi pin zhi	1
+设限随机化	she xian sui ji hua	1
+证明论	zheng ming lun	1
+识别符	shi bie fu	1
+试位平均法	shi wei ping jun fa	1
+试位迭代法	shi wei die dai fa	1
+试凑法	shi cou fa	1
+试探检验	shi tan jian yan	1
+试探调查	shi tan diao cha	1
+试除式	shi chu shi	1
+试除数	shi chu shu	1
+试除法	shi chu fa	1
+试验值	shi yan zhi	1
+话务密度	hua wu mi du	1
+详细均衡	xiang xi jun heng	1
+语句括号	yu ju kuo hao	1
+语句演算	yu ju yan suan	1
+语意悖论	yu yi bei lun	1
+语言符号学	yu yan fu hao xue	1
+误差公式	wu cha gong shi	1
+误差几率	wu cha ji lv	1
+误差分布原理	wu cha fen bu yuan li	1
+误差界限	wu cha jie xian	1
+误差的传递	wu cha de chuan di	1
+误差的检测	wu cha de jian ce	1
+误差的统计估计	wu cha de tong ji gu ji	1
+误差积分	wu cha ji fen	1
+说明项	shuo ming xiang	1
+调和中心	tiao he zhong xin	1
+调和元素	tiao he yuan su	1
+调和分割	tiao he fen ge	1
+调和分量	tiao he fen liang	1
+调和分隔	tiao he fen ge	1
+调和复体	tiao he fu ti	1
+调和对应	tiao he dui ying	1
+调和层	tiao he ceng	1
+调和延拓	tiao he yan tuo	1
+调和张量场	tiao he zhang liang chang	1
+调和微分	tiao he wei fen	1
+调和振子	tiao he zhen zi	1
+调和方程	tiao he fang cheng	1
+调和曲线	tiao he qu xian	1
+调和极线	tiao he ji xian	1
+调和构形	tiao he gou xing	1
+调和比	tiao he bi	1
+调和比例	tiao he bi li	1
+调和点列	tiao he dian lie	1
+调和积分	tiao he ji fen	1
+调和系数	tiao he xi shu	1
+调和纯量场	tiao he chun liang chang	1
+调和线束	tiao he xian shu	1
+调和群	tiao he qun	1
+调和边界	tiao he bian jie	1
+调和面束	tiao he mian shu	1
+调幅正弦曲线	tiao fu zheng xian qu xian	1
+调整函数	tiao zheng han shu	1
+调整子	tiao zheng zi	1
+调用流	diao yong liu	1
+谬误推导	miu wu tui dao	1
+谬误推理	miu wu tui li	1
+谱同调论	pu tong diao lun	1
+谱密度	pu mi du	1
+谱性质	pu xing zhi	1
+谱范数	pu fan shu	1
+象形数字	xiang xing shu zi	1
+象限球面三角形	xiang xian qiu mian san jiao xing	1
+貌似多重点	mao si duo zhong dian	1
+负函数	fu han shu	1
+负向类	fu xiang lei	1
+负定函数	fu ding han shu	1
+负定型	fu ding xing	1
+负定的	fu ding de	1
+负差额	fu cha e	1
+负指数分布	fu zhi shu fen bu	1
+负指数分配	fu zhi shu fen pei	1
+负数的补码表示	fu shu de bu ma biao shi	1
+负结余数	fu jie yu shu	1
+负角关系式	fu jiao guan xi shi	1
+负转置	fu zhuan zhi	1
+负载限度	fu zai xian du	1
+负进位	fu jin wei	1
+负部分	fu bu fen	1
+质因式	zhi yin shi	1
+质因式分解	zhi yin shi fen jie	1
+质多项式	zhi duo xiang shi	1
+质数偶	zhi shu ou	1
+质数的分布	zhi shu de fen bu	1
+质点与力计算法	zhi dian yu li ji suan fa	1
+质点集合	zhi dian ji he	1
+质的属性	zhi de shu xing	1
+质蕴涵	zhi yun han	1
+质量分配	zhi liang fen pei	1
+费马螺线	fei ma luo xian	1
+费马质数	fei ma zhi shu	1
+费马问题	fei ma wen ti	1
+赋值体	fu zhi ti	1
+赋值矢量	fu zhi shi liang	1
+赋序矢量	fu xu shi liang	1
+赋范环	fu fan huan	1
+赋范矢量环	fu fan shi liang huan	1
+赋范矢量空间	fu fan shi liang kong jian	1
+赋范空间	fu fan kong jian	1
+赋范线性空间	fu fan xian xing kong jian	1
+赋距空间的完备化	fu ju kong jian de wan bei hua	1
+赋距群	fu ju qun	1
+赤道半径	chi dao ban jing	1
+赫伦公式	he lun gong shi	1
+走动范围	zou dong fan wei	1
+起始同步	qi shi tong bu	1
+起始方向	qi shi fang xiang	1
+起始方向线	qi shi fang xiang xian	1
+起步进程	qi bu jin cheng	1
+超三码	chao san ma	1
+超二次曲面	chao er ci qu mian	1
+超几何多项式	chao ji he duo xiang shi	1
+超几何方程	chao ji he fang cheng	1
+超几何曲线	chao ji he qu xian	1
+超出值	chao chu zhi	1
+超函数	chao han shu	1
+超双曲型	chao shuang qu xing	1
+超图着色	chao tu zhuo se	1
+超复体	chao fu ti	1
+超定的	chao ding de	1
+超定问题	chao ding wen ti	1
+超密切	chao mi qie	1
+超密切曲线	chao mi qie qu xian	1
+超密切点	chao mi qie dian	1
+超常态	chao chang tai	1
+超平面对称	chao ping mian dui chen	1
+超平面角	chao ping mian jiao	1
+超度元	chao du yuan	1
+超抛物面	chao pao wu mian	1
+超指数分布	chao zhi shu fen bu	1
+超指数分配	chao zhi shu fen pei	1
+超收敛	chao shou lian	1
+超柱体	chao zhu ti	1
+超椭圆体	chao tuo yuan ti	1
+超椭圆函数	chao tuo yuan han shu	1
+超正交群	chao zheng jiao qun	1
+超正规	chao zheng gui	1
+超滤子空间	chao lv zi kong jian	1
+超环面	chao huan mian	1
+超球体积	chao qiu ti ji	1
+超球带函数	chao qiu dai han shu	1
+超球面坐标	chao qiu mian zuo biao	1
+超矩形	chao ju xing	1
+超空间型元素	chao kong jian xing yuan su	1
+超线性枝线	chao xian xing zhi xian	1
+超调和振动	chao tiao he zhen dong	1
+超越奇异点	chao yue qi yi dian	1
+超越曲线	chao yue qu xian	1
+超越曲面	chao yue qu mian	1
+超锥函数	chao zhui han shu	1
+超限函数	chao xian han shu	1
+超限命题	chao xian ming ti	1
+超限维数	chao xian wei shu	1
+趋势直线	qu shi zhi xian	1
+距离元素	ju li yuan su	1
+距离函数	ju li han shu	1
+距离点	ju li dian	1
+距限曲线	ju xian qu xian	1
+跟的变换	gen de bian huan	1
+路径连通集	lu jing lian tong ji	1
+跳步法	tiao bu fa	1
+跳点法	tiao dian fa	1
+跳跃不连续	tiao yue bu lian xu	1
+跳跃函数	tiao yue han shu	1
+跳跃函数变换式	tiao yue han shu bian huan shi	1
+跳跃函数的平移	tiao yue han shu de ping yi	1
+跳跃条件	tiao yue tiao jian	1
+跳跃现象	tiao yue xian xiang	1
+跳跃算子	tiao yue suan zi	1
+轨道空间	gui dao kong jian	1
+转换进程	zhuan huan jin cheng	1
+转移定理	zhuan yi ding li	1
+转移律	zhuan yi lv	1
+转移映射	zhuan yi ying she	1
+转移算子	zhuan yi suan zi	1
+转移群	zhuan yi qun	1
+转置并矢	zhuan zhi bing shi	1
+轮换式	lun huan shi	1
+轮换法	lun huan fa	1
+轮胎体	lun tai ti	1
+软自激	ruan zi ji	1
+轴向迭代法	zhou xiang die dai fa	1
+轴性矢量	zhou xing shi liang	1
+轴性透射	zhou xing tou she	1
+轴曲线	zhou qu xian	1
+轴测法	zhou ce fa	1
+轴量法	zhou liang fa	1
+辅助子进程	fu zhu zi jin cheng	1
+辅助常规程序	fu zhu chang gui cheng xu	1
+辅助微分方程	fu zhu wei fen fang cheng	1
+辅助条件	fu zhu tiao jian	1
+辅助演绎法	fu zhu yan yi fa	1
+辅助积分	fu zhu ji fen	1
+辐射变换	fu she bian huan	1
+辐射矢量的平移公式	fu she shi liang de ping yi gong shi	1
+输入元素	shu ru yuan su	1
+输入区组	shu ru qu zu	1
+输入系数	shu ru xi shu	1
+输出数字	shu chu shu zi	1
+辛几何	xin ji he	1
+辛映射	xin ying she	1
+辛空间	xin kong jian	1
+边界处理	bian jie chu li	1
+边界收缩方法	bian jie shou suo fang fa	1
+边界曲面	bian jie qu mian	1
+边界条件的松弛性	bian jie tiao jian de song chi xing	1
+边界极大和极小	bian jie ji da he ji xiao	1
+边界枢轴点	bian jie shu zhou dian	1
+边界算子	bian jie suan zi	1
+边界聚集	bian jie ju ji	1
+边界配置	bian jie pei zhi	1
+边界集	bian jie ji	1
+边界面	bian jie mian	1
+边着色	bian zhuo se	1
+边缘作用	bian yuan zuo yong	1
+边缘复体	bian yuan fu ti	1
+边缘轮体	bian yuan lun ti	1
+边际值	bian ji zhi	1
+边际几率	bian ji ji lv	1
+边际频率	bian ji pin lv	1
+达成精度	da cheng jing du	1
+迁移规律	qian yi gui lv	1
+过剩信息校验	guo sheng xin xi jiao yan	1
+过剩校验	guo sheng jiao yan	1
+过度黏合	guo du nian he	1
+过渡分布	guo du fen bu	1
+过渡分配	guo du fen pei	1
+过渡点	guo du dian	1
+过程仿真	guo cheng fang zhen	1
+过程平均	guo cheng ping jun	1
+过程语句	guo cheng yu ju	1
+运动坐标	yun dong zuo biao	1
+运动算子	yun dong suan zi	1
+运算体	yun suan ti	1
+运算变换对	yun suan bian huan dui	1
+运算律	yun suan lv	1
+运算级次	yun suan ji ci	1
+运算部件	yun suan bu jian	1
+运行程序时间	yun xing cheng xu shi jian	1
+近似作图	jin si zuo tu	1
+近似单比特	jin si dan bi te	1
+近似展开式	jin si zhan kai shi	1
+近似幺元	jin si yao yuan	1
+近似式	jin si shi	1
+近似收敛	jin si shou lian	1
+近似收缩	jin si shou suo	1
+近似法	jin si fa	1
+近似规划	jin si gui hua	1
+近似计值	jin si ji zhi	1
+近似谱	jin si pu	1
+近似连续	jin si lian xu	1
+近日位置	jin ri wei zhi	1
+返回指令	fan hui zhi ling	1
+返回语句	fan hui yu ju	1
+进位链	jin wei lian	1
+进程变换	jin cheng bian huan	1
+进程图	jin cheng tu	1
+远程奇异点	yuan cheng qi yi dian	1
+连分数插值法	lian fen shu cha zhi fa	1
+连分数的渐近分数	lian fen shu de jian jin fen shu	1
+连判据	lian pan ju	1
+连加号	lian jia hao	1
+连带函数	lian dai han shu	1
+连带形式	lian dai xing shi	1
+连带收敛圆	lian dai shou lian yuan	1
+连带曲面	lian dai qu mian	1
+连带的椭圆积分	lian dai de tuo yuan ji fen	1
+连带积分方程	lian dai ji fen fang cheng	1
+连心线	lian xin xian	1
+连接函数	lian jie han shu	1
+连接复合体	lian jie fu he ti	1
+连接对偶	lian jie dui ou	1
+连接指令	lian jie zhi ling	1
+连接映射	lian jie ying she	1
+连接系数	lian jie xi shu	1
+连等式	lian deng shi	1
+连续依赖	lian xu yi lai	1
+连续像点	lian xu xiang dian	1
+连续内存配置	lian xu nei cun pei zhi	1
+连续单体	lian xu dan ti	1
+连续原理	lian xu yuan li	1
+连续变换	lian xu bian huan	1
+连续可微函数	lian xu ke wei han shu	1
+连续弧	lian xu hu	1
+连续形变	lian xu xing bian	1
+连续性尺度	lian xu xing chi du	1
+连续收敛	lian xu shou lian	1
+连续数据保护	lian xu shu ju bao hu	1
+连续曲线	lian xu qu xian	1
+连续积分	lian xu ji fen	1
+连续线性群	lian xu xian xing qun	1
+连续链	lian xu lian	1
+连续随机过程	lian xu sui ji guo cheng	1
+连贯层	lian guan ceng	1
+连贯群	lian guan qun	1
+连通分区	lian tong fen qu	1
+连通区域	lian tong qu yu	1
+连通图直径	lian tong tu zhi jing	1
+连通复体	lian tong fu ti	1
+连通开集	lian tong kai ji	1
+连通态	lian tong tai	1
+连通有阶代数	lian tong you jie dai shu	1
+连通泛函	lian tong fan han	1
+连锁代换	lian suo dai huan	1
+连锁区域	lian suo qu yu	1
+连锁变换	lian suo bian huan	1
+连锁四次线	lian suo si ci xian	1
+连锁曲面	lian suo qu mian	1
+连锁螺线	lian suo luo xian	1
+连锁进位	lian suo jin wei	1
+迭代几何	die dai ji he	1
+迭代函数的第零周期	die dai han shu de di ling zhou qi	1
+迭代格式	die dai ge shi	1
+迭代计算法	die dai ji suan fa	1
+迭次扩张	die ci kuo zhang	1
+迭次收缩	die ci shou suo	1
+迭次积分	die ci ji fen	1
+迭级数	die ji shu	1
+迳向测地线	jing xiang ce di xian	1
+迳向网络	jing xiang wang luo	1
+迳向边值	jing xiang bian zhi	1
+迳向逼近	jing xiang bi jin	1
+迷向可展曲面	mi xiang ke zhan qu mian	1
+迷向坐标	mi xiang zuo biao	1
+迷向平移	mi xiang ping yi	1
+迷向旋转	mi xiang xuan zhuan	1
+迷向曲线	mi xiang qu xian	1
+迷向曲面	mi xiang qu mian	1
+迷向线汇	mi xiang xian hui	1
+迷向群	mi xiang qun	1
+迷向锥面	mi xiang zhui mian	1
+迹函数	ji han shu	1
+迹条件	ji tiao jian	1
+迹问题	ji wen ti	1
+追踪条件	zhui zong tiao jian	1
+追踪点	zhui zong dian	1
+追踪进程	zhui zong jin cheng	1
+追逐对局	zhui zhu dui ju	1
+退化临界点	tui hua lin jie dian	1
+退化二次形式	tui hua er ci xing shi	1
+退化二次曲面	tui hua er ci qu mian	1
+退化元素	tui hua yuan su	1
+退化区间	tui hua qu jian	1
+退化单体	tui hua dan ti	1
+退化双曲方程	tui hua shuang qu fang cheng	1
+退化变量	tui hua bian liang	1
+退化固有值	tui hua gu you zhi	1
+退化型线	tui hua xing xian	1
+退化微分方程	tui hua wei fen fang cheng	1
+退化抛物方程	tui hua pao wu fang cheng	1
+退化映射	tui hua ying she	1
+退化曲线	tui hua qu xian	1
+退化椭圆方程	tui hua tuo yuan fang cheng	1
+退化次数	tui hua ci shu	1
+退化点集	tui hua dian ji	1
+退化算子	tui hua suan zi	1
+退化级数	tui hua ji shu	1
+退化线性系统	tui hua xian xing xi tong	1
+退化胞腔	tui hua bao qiang	1
+退化链	tui hua lian	1
+退化锥线	tui hua zhui xian	1
+退极化因子	tui ji hua yin zi	1
+适合度检定	shi he du jian ding	1
+适合度统计量	shi he du tong ji liang	1
+适应优化	shi ying you hua	1
+适应回馈控制	shi ying hui kui kong zhi	1
+适应预测	shi ying yu ce	1
+适当平均	shi dang ping jun	1
+适当样本	shi dang yang ben	1
+适时修正	shi shi xiu zheng	1
+适时修正法	shi shi xiu zheng fa	1
+逆仿射变换	ni fang she bian huan	1
+逆假设	ni jia she	1
+逆几率	ni ji lv	1
+逆变分	ni bian fen	1
+逆向思维律	ni xiang si wei lv	1
+逆向极限	ni xiang ji xian	1
+逆向量	ni xiang liang	1
+逆四元数	ni si yuan shu	1
+逆回归	ni hui gui	1
+逆固有值	ni gu you zhi	1
+逆对应	ni dui ying	1
+逆差分算子	ni cha fen suan zi	1
+逆平行线	ni ping xing xian	1
+逆序映射	ni xu ying she	1
+逆形式	ni xing shi	1
+逆抛物线方程序	ni pao wu xian fang cheng xu	1
+逆拟序	ni ni xu	1
+逆排列	ni pai lie	1
+逆方程	ni fang cheng	1
+逆方阵	ni fang zhen	1
+逆极限	ni ji xian	1
+逆正则表现	ni zheng ze biao xian	1
+逆正向思维律	ni zheng xiang si wei lv	1
+逆步变换	ni bu bian huan	1
+逆步变量	ni bu bian liang	1
+逆特征值	ni te zheng zhi	1
+逆相关	ni xiang guan	1
+逆等周问题	ni deng zhou wen ti	1
+逆线性转换	ni xian xing zhuan huan	1
+逆置换	ni zhi huan	1
+逆自守函数	ni zi shou han shu	1
+逆路径	ni lu jing	1
+逆迭代	ni die dai	1
+选择抽样	xuan ze chou yang	1
+选择校验	xuan ze jiao yan	1
+选择核对	xuan ze he dui	1
+选择法则	xuan ze fa ze	1
+选择量	xuan ze liang	1
+选言命题	xuan yan ming ti	1
+透射平面	tou she ping mian	1
+透射轴	tou she zhou	1
+透视三角形	tou shi san jiao xing	1
+透视中心	tou shi zhong xin	1
+透视几何	tou shi ji he	1
+透视四面体	tou shi si mian ti	1
+透视对应	tou shi dui ying	1
+透视平面	tou shi ping mian	1
+透视性	tou shi xing	1
+透视轴	tou shi zhou	1
+逐位进位	zhu wei jin wei	1
+逐时成长常数	zhu shi cheng zhang chang shu	1
+逐次二行超松弛	zhu ci er xing chao song chi	1
+逐次优化	zhu ci you hua	1
+逐次共轭法	zhu ci gong e fa	1
+逐次决策过程	zhu ci jue ce guo cheng	1
+逐次几率比	zhu ci ji lv bi	1
+逐次几率比检定	zhu ci ji lv bi jian ding	1
+逐次单体法	zhu ci dan ti fa	1
+逐次图形识别	zhu ci tu xing shi bie	1
+逐次块与列超松弛	zhu ci kuai yu lie chao song chi	1
+逐次差分	zhu ci cha fen	1
+逐次归纳	zhu ci gui na	1
+逐次微分	zhu ci wei fen	1
+逐次成群超松弛	zhu ci cheng qun chao song chi	1
+逐次扩张	zhu ci kuo zhang	1
+逐次抽样检查方案	zhu ci chou yang jian cha fang an	1
+逐次收缩	zhu ci shou suo	1
+逐次替换法	zhu ci ti huan fa	1
+逐次极限	zhu ci ji xian	1
+逐次法	zhu ci fa	1
+逐次消元	zhu ci xiao yuan	1
+逐次淘汰法	zhu ci tao tai fa	1
+逐次点超松弛法	zhu ci dian chao song chi fa	1
+逐次积分	zhu ci ji fen	1
+逐次简化	zhu ci jian hua	1
+逐次系统	zhu ci xi tong	1
+逐次置换法	zhu ci zhi huan fa	1
+逐次规划	zhu ci gui hua	1
+逐次试探	zhu ci shi tan	1
+逐次超松弛法	zhu ci chao song chi fa	1
+逐次近似法	zhu ci jin si fa	1
+逐次进位	zhu ci jin wei	1
+逐次除法	zhu ci chu fa	1
+逐次随机规划	zhu ci sui ji gui hua	1
+逐次风险函数	zhu ci feng xian han shu	1
+逐步扩张	zhu bu kuo zhang	1
+逐步法	zhu bu fa	1
+逐步进位	zhu bu jin wei	1
+逐步进程	zhu bu jin cheng	1
+逐步连续	zhu bu lian xu	1
+逐段连续	zhu duan lian xu	1
+递升次序	di sheng ci xu	1
+递增元素	di zeng yuan su	1
+递增数列	di zeng shu lie	1
+递归关系	di gui guan xi	1
+递归可实现性	di gui ke shi xian xing	1
+递归子程序	di gui zi cheng xu	1
+递归定义	di gui ding yi	1
+递归滤波	di gui lv bo	1
+递归等价型	di gui deng jia xing	1
+递归线性回归	di gui xian xing hui gui	1
+递归过程	di gui guo cheng	1
+递降积分法	di jiang ji fen fa	1
+通常拓扑	tong chang tuo pu	1
+通常范数	tong chang fan shu	1
+通常赋距	tong chang fu ju	1
+通积分	tong ji fen	1
+通量积分	tong liang ji fen	1
+速乘法	su cheng fa	1
+速度函数	su du han shu	1
+速率因数	su lv yin shu	1
+速长比	su zhang bi	1
+速除法	su chu fa	1
+逸散差分格式	yi san cha fen ge shi	1
+逻辑兼容	luo ji jian rong	1
+逻辑决策	luo ji jue ce	1
+逻辑包含	luo ji bao han	1
+逻辑反面	luo ji fan mian	1
+逻辑定向	luo ji ding xiang	1
+逻辑常项	luo ji chang xiang	1
+逻辑指令	luo ji zhi ling	1
+逻辑数据库	luo ji shu ju ku	1
+逻辑数据模式	luo ji shu ju mo shi	1
+逻辑机	luo ji ji	1
+逻辑条件	luo ji tiao jian	1
+逻辑积	luo ji ji	1
+逻辑等式	luo ji deng shi	1
+逻辑算子	luo ji suan zi	1
+逻辑网络	luo ji wang luo	1
+逻辑谬论	luo ji miu lun	1
+逻辑链接控制	luo ji lian jie kong zhi	1
+逻辑隶属关系	luo ji li shu guan xi	1
+逻辑频道数	luo ji pin dao shu	1
+逼近法	bi jin fa	1
+遍历变换	bian li bian huan	1
+遍历理论	bian li li lun	1
+邻区域	lin qu yu	1
+邻域空间	lin yu kong jian	1
+邻接函数	lin jie han shu	1
+邻接映射	lin jie ying she	1
+邻曲线	lin qu xian	1
+邻近类	lin jin lei	1
+邻近范畴	lin jin fan chou	1
+邻近顶点	lin jin ding dian	1
+部件树	bu jian shu	1
+部分分子	bu fen fen zi	1
+部分分式展开	bu fen fen shi zhan kai	1
+部分分式积分法	bu fen fen shi ji fen fa	1
+部分分母	bu fen fen mu	1
+部分变分	bu fen bian fen	1
+部分命题演算	bu fen ming ti yan suan	1
+部分商	bu fen shang	1
+部分因子设计	bu fen yin zi she ji	1
+部分截痕	bu fen jie hen	1
+部分拷贝	bu fen kao bei	1
+部分映射	bu fen ying she	1
+部分替换	bu fen ti huan	1
+部分枚举法	bu fen mei ju fa	1
+部分正合性	bu fen zheng he xing	1
+部分求和	bu fen qiu he	1
+部分混同	bu fen hun tong	1
+部分程序首部	bu fen cheng xu shou bu	1
+部分误差	bu fen wu cha	1
+部分递归函数	bu fen di gui han shu	1
+部分重复	bu fen chong fu	1
+部门间平衡	bu men jian ping heng	1
+部门间流量	bu men jian liu liang	1
+配对函数	pei dui han shu	1
+配对数据	pei dui shu ju	1
+配极化	pei ji hua	1
+配极反演	pei ji fan yan	1
+配极反演图形	pei ji fan yan tu xing	1
+配极反演曲线	pei ji fan yan qu xian	1
+配极反演曲面	pei ji fan yan qu mian	1
+配极变换	pei ji bian huan	1
+配极可展曲面	pei ji ke zhan qu mian	1
+配极算子	pei ji suan zi	1
+配极论	pei ji lun	1
+配极锥面	pei ji zhui mian	1
+配连微分方程	pei lian wei fen fang cheng	1
+配连条件	pei lian tiao jian	1
+配连极值	pei lian ji zhi	1
+配连边界值问题	pei lian bian jie zhi wen ti	1
+重划分	chong hua fen	1
+重合公式	chong he gong shi	1
+重合单元	chong he dan yuan	1
+重合图形	chong he tu xing	1
+重复变更	chong fu bian geng	1
+重复系统抽样	chong fu xi tong chou yang	1
+重复组合	chong fu zu he	1
+重定序	chong ding xu	1
+重现时间	chong xian shi jian	1
+量的属性	liang de shu xing	1
+量纲法	liang gang fa	1
+量词的相对化	liang ci de xiang dui hua	1
+针孔边界	zhen kong bian jie	1
+钱囊线	qian nang xian	1
+铅垂渐近线	qian chui jian jin xian	1
+铅垂面	qian chui mian	1
+铅直距离	qian zhi ju li	1
+链分解	lian fen jie	1
+链变形	lian bian xing	1
+链同态	lian tong tai	1
+链接力	lian jie li	1
+链接复合体	lian jie fu he ti	1
+链接对偶	lian jie dui ou	1
+链接系数	lian jie xi shu	1
+链条件	lian tiao jian	1
+错位排列	cuo wei pai lie	1
+锥形柱	zhui xing zhu	1
+锥线图	zhui xian tu	1
+锥线射影产生法	zhui xian she ying chan sheng fa	1
+锥线束	zhui xian shu	1
+锥线的准线	zhui xian de zhun xian	1
+锥线的极点	zhui xian de ji dian	1
+锥线的极线	zhui xian de ji xian	1
+锥线的直径	zhui xian de zhi jing	1
+锥线的轴	zhui xian de zhou	1
+锥线系列	zhui xian xi lie	1
+锥线顶点	zhui xian ding dian	1
+锥面斜驶线	zhui mian xie shi xian	1
+锥面螺旋线	zhui mian luo xuan xian	1
+锥顶射影	zhui ding she ying	1
+锥顶点	zhui ding dian	1
+锯齿函数	ju chi han shu	1
+镜对称	jing dui chen	1
+镜射旋转群	jing she xuan zhuan qun	1
+镜射法	jing she fa	1
+镜射矩阵	jing she ju zhen	1
+长度偏倚抽样	chang du pian yi chou yang	1
+长方柱	chang fang zhu	1
+长期方程	chang qi fang cheng	1
+长短径变换	chang duan jing bian huan	1
+长短径曲面	chang duan jing qu mian	1
+门槛信号	men kan xin hao	1
+闭包代数	bi bao dai shu	1
+闭包公理	bi bao gong li	1
+闭包有限的复体	bi bao you xian de fu ti	1
+闭包算子	bi bao suan zi	1
+闭区域	bi qu yu	1
+闭单体	bi dan ti	1
+闭合公理	bi he gong li	1
+闭合公设	bi he gong she	1
+闭合线	bi he xian	1
+闭复体	bi fu ti	1
+闭子复体	bi zi fu ti	1
+闭子程序	bi zi cheng xu	1
+闭平面	bi ping mian	1
+闭平面图形	bi ping mian tu xing	1
+闭开集	bi kai ji	1
+闭式求积分公式	bi shi qiu ji fen gong shi	1
+闭式求面积公式	bi shi qiu mian ji gong shi	1
+闭张量场	bi zhang liang chang	1
+闭微分式	bi wei fen shi	1
+闭拟流形	bi ni liu xing	1
+闭格子	bi ge zi	1
+闭模型	bi mo xing	1
+闭组合流形	bi zu he liu xing	1
+闭边界	bi bian jie	1
+闭邻域	bi lin yu	1
+闭黎曼面	bi li man mian	1
+闲线路	xian xian lu	1
+间接圆变换	jian jie yuan bian huan	1
+间接超越奇异点	jian jie chao yue qi yi dian	1
+间断因子	jian duan yin zi	1
+闸函数	zha han shu	1
+阶乘多项式	jie cheng duo xiang shi	1
+阶乘级数	jie cheng ji shu	1
+阶乘记号	jie cheng ji hao	1
+阶乘跳跃函数	jie cheng tiao yue han shu	1
+阶化群	jie hua qun	1
+阶梯曲线	jie ti qu xian	1
+阶梯网络	jie ti wang luo	1
+阶梯逼近法	jie ti bi jin fa	1
+阶步变换	jie bu bian huan	1
+阻尼因子	zu ni yin zi	1
+阻尼最小平方法	zu ni zui xiao ping fang fa	1
+阻尼矩阵	zu ni ju zhen	1
+阻尼误差	zu ni wu cha	1
+阿列夫壹	a lie fu yi	1
+阿基米德赋值	a ji mi de fu zhi	1
+阿拉伯数学	a la bo shu xue	1
+阿拉伯记数法	a la bo ji shu fa	1
+阿波罗尼奥斯圆	a bo luo ni ao si yuan	1
+附加地址	fu jia di zhi	1
+附加必要条件	fu jia bi yao tiao jian	1
+降幂排列	jiang mi pai lie	1
+降幂级数	jiang mi ji shu	1
+限制收敛	xian zhi shou lian	1
+限制稳定性	xian zhi wen ding xing	1
+限界法	xian jie fa	1
+陪集指针	pei ji zhi zhen	1
+陪集空间	pei ji kong jian	1
+隅角条件	yu jiao tiao jian	1
+随机事件仿真	sui ji shi jian fang zhen	1
+随机关系	sui ji guan xi	1
+随机函数方程	sui ji han shu fang cheng	1
+随机发生	sui ji fa sheng	1
+随机变量变换	sui ji bian liang bian huan	1
+随机号码表	sui ji hao ma biao	1
+随机强制函数	sui ji qiang zhi han shu	1
+随机性检定	sui ji xing jian ding	1
+随机扰动优化	sui ji rao dong you hua	1
+随机抽样分布	sui ji chou yang fen bu	1
+随机抽样分配	sui ji chou yang fen pei	1
+随机抽样法	sui ji chou yang fa	1
+随机收敛	sui ji shou lian	1
+随机数表	sui ji shu biao	1
+随机方向	sui ji fang xiang	1
+随机方向的选择	sui ji fang xiang de xuan ze	1
+随机最佳控制	sui ji zui jia kong zhi	1
+随机独立	sui ji du li	1
+随机相位	sui ji xiang wei	1
+随机相依	sui ji xiang yi	1
+随机矢量仿真	sui ji shi liang fang zhen	1
+随机积分方程	sui ji ji fen fang cheng	1
+随机策略	sui ji ce lve	1
+随机耦合	sui ji ou he	1
+随机路径	sui ji lu jing	1
+随机转移函数	sui ji zhuan yi han shu	1
+随机过程理论	sui ji guo cheng li lun	1
+随机过程统计	sui ji guo cheng tong ji	1
+随机运动	sui ji yun dong	1
+随机配置	sui ji pei zhi	1
+随机顺序	sui ji shun xu	1
+隐微分	yin wei fen	1
+隐数法	yin shu fa	1
+隐涵法	yin han fa	1
+隔根法	ge gen fa	1
+障碍函数	zhang ai han shu	1
+集中常数	ji zhong chang shu	1
+集中度函数	ji zhong du han shu	1
+集中式算法	ji zhong shi suan fa	1
+集中系数	ji zhong xi shu	1
+集中趋势度量	ji zhong qu shi du liang	1
+集函数的强上导数	ji han shu de qiang shang dao shu	1
+集合代数	ji he dai shu	1
+集合变换	ji he bian huan	1
+集合的特征函数	ji he de te zheng han shu	1
+集合的类型	ji he de lei xing	1
+集合覆盖	ji he fu gai	1
+集团抽样	ji tuan chou yang	1
+集团的均值	ji tuan de jun zhi	1
+集团相关函数	ji tuan xiang guan han shu	1
+集团谱密度	ji tuan pu mi du	1
+零代数	ling dai shu	1
+零位移	ling wei yi	1
+零函数	ling han shu	1
+零化代数	ling hua dai shu	1
+零化子	ling hua zi	1
+零化理想	ling hua li xiang	1
+零化算子	ling hua suan zi	1
+零化集	ling hua ji	1
+零变元值	ling bian yuan zhi	1
+零变量值	ling bian liang zhi	1
+零地址指令	ling di zhi zhi ling	1
+零多项式	ling duo xiang shi	1
+零子午线	ling zi wu xian	1
+零容量	ling rong liang	1
+零射线	ling she xian	1
+零平面	ling ping mian	1
+零张量	ling zhang liang	1
+零指数	ling zhi shu	1
+零曲线	ling qu xian	1
+零椭圆	ling tuo yuan	1
+零椭面	ling tuo mian	1
+零次多项式	ling ci duo xiang shi	1
+零测地线	ling ce di xian	1
+零点的重数	ling dian de chong shu	1
+零的消除	ling de xiao chu	1
+零相关	ling xiang guan	1
+零矩线	ling ju xian	1
+零维集	ling wei ji	1
+零缺曲线	ling que qu xian	1
+零路径	ling lu jing	1
+静寂点	jing ji dian	1
+非一致序	fei yi zhi xu	1
+非中心分布	fei zhong xin fen bu	1
+非中心分配	fei zhong xin fen pei	1
+非交换代数	fei jiao huan dai shu	1
+非交换律	fei jiao huan lv	1
+非传递关系	fei chuan di guan xi	1
+非传递群	fei chuan di qun	1
+非保守系统	fei bao shou xi tong	1
+非偶性	fei ou xing	1
+非共线点	fei gong xian dian	1
+非共线点的拼五小组	fei gong xian dian de pin wu xiao zu	1
+非决定系数	fei jue ding xi shu	1
+非分歧代数	fei fen qi dai shu	1
+非分歧体	fei fen qi ti	1
+非分歧延拓	fei fen qi yan tuo	1
+非列线图	fei lie xian tu	1
+非参数容许极限	fei can shu rong xu ji xian	1
+非可分体	fei ke fen ti	1
+非可展直纹曲面	fei ke zhan zhi wen qu mian	1
+非可比元素	fei ke bi yuan su	1
+非可移不连续点	fei ke yi bu lian xu dian	1
+非可迁关系	fei ke qian guan xi	1
+非可迁群	fei ke qian qun	1
+非可递移关系	fei ke di yi guan xi	1
+非周期函数	fei zhou qi han shu	1
+非周期延伸	fei zhou qi yan shen	1
+非周期成分	fei zhou qi cheng fen	1
+非周期现象	fei zhou qi xian xiang	1
+非周期群	fei zhou qi qun	1
+非均匀收敛	fei jun yun shou lian	1
+非均匀趋近	fei jun yun qu jin	1
+非均齐性	fei jun qi xing	1
+非均齐性检验	fei jun qi xing jian yan	1
+非基本变量	fei ji ben bian liang	1
+非奇异二次曲面	fei qi yi er ci qu mian	1
+非奇异对应	fei qi yi dui ying	1
+非奇异方阵	fei qi yi fang zhen	1
+非奇异曲线	fei qi yi qu xian	1
+非奇异点	fei qi yi dian	1
+非奇异直射	fei qi yi zhi she	1
+非奇异相关	fei qi yi xiang guan	1
+非奇异算子	fei qi yi suan zi	1
+非奇异荷布	fei qi yi he bu	1
+非奇异锥线	fei qi yi zhui xian	1
+非定常法	fei ding chang fa	1
+非定常迭代法	fei ding chang die dai fa	1
+非定态法	fei ding tai fa	1
+非对角线的	fei dui jiao xian de	1
+非常态性	fei chang tai xing	1
+非常态方程序	fei chang tai fang cheng xu	1
+非平稳方法	fei ping wen fang fa	1
+非循环迭代法	fei xun huan die dai fa	1
+非循环集	fei xun huan ji	1
+非抽样误差	fei chou yang wu cha	1
+非收敛级数	fei shou lian ji shu	1
+非整数量	fei zheng shu liang	1
+非普通流	fei pu tong liu	1
+非有理函数	fei you li han shu	1
+非本原	fei ben yuan	1
+非本原性定理	fei ben yuan xing ding li	1
+非本原矩阵	fei ben yuan ju zhen	1
+非本性奇异点	fei ben xing qi yi dian	1
+非本质奇异点	fei ben zhi qi yi dian	1
+非本质映射	fei ben zhi ying she	1
+非本质状态	fei ben zhi zhuang tai	1
+非极小相	fei ji xiao xiang	1
+非欧几里德距离	fei ou ji li de ju li	1
+非正交性	fei zheng jiao xing	1
+非正则估计量	fei zheng ze gu ji liang	1
+非正则内结点	fei zheng ze nei jie dian	1
+非正则双有理变换	fei zheng ze shuang you li bian huan	1
+非正则奇异点	fei zheng ze qi yi dian	1
+非正则性	fei zheng ze xing	1
+非正则曲面	fei zheng ze qu mian	1
+非正则点	fei zheng ze dian	1
+非正定型	fei zheng ding xing	1
+非正算子	fei zheng suan zi	1
+非正规奇异点	fei zheng gui qi yi dian	1
+非正规子群	fei zheng gui zi qun	1
+非正规性	fei zheng gui xing	1
+非正规曲线	fei zheng gui qu xian	1
+非正规级数	fei zheng gui ji shu	1
+非直纹二次曲面	fei zhi wen er ci qu mian	1
+非离散赋值	fei li san fu zhi	1
+非空类	fei kong lei	1
+非等距线	fei deng ju xian	1
+非算术语句	fei suan shu yu ju	1
+非约束随机样本	fei yue shu sui ji yang ben	1
+非线性保守系统	fei xian xing bao shou xi tong	1
+非线性分析	fei xian xing fen xi	1
+非线性双曲线组	fei xian xing shuang qu xian zu	1
+非线性变换	fei xian xing bian huan	1
+非线性平滑化	fei xian xing ping hua hua	1
+非线性微分方程	fei xian xing wei fen fang cheng	1
+非线性推估	fei xian xing tui gu	1
+非线性波	fei xian xing bo	1
+非线性相关	fei xian xing xiang guan	1
+非线性算子	fei xian xing suan zi	1
+非线性紧致算子	fei xian xing jin zhi suan zi	1
+非线性联系	fei xian xing lian xi	1
+非线性计算	fei xian xing ji suan	1
+非线性趋势	fei xian xing qu shi	1
+非线性运算	fei xian xing yun suan	1
+非线性问题	fei xian xing wen ti	1
+非结合可除代数	fei jie he ke chu dai shu	1
+非自反关系	fei zi fan guan xi	1
+非自律系统	fei zi lv xi tong	1
+非自治系统	fei zi zhi xi tong	1
+非调和曲线	fei tiao he qu xian	1
+非调和比	fei tiao he bi	1
+非负加性函数	fei fu jia xing han shu	1
+非负变量	fei fu bian liang	1
+非负定型	fei fu ding xing	1
+非负定方阵	fei fu ding fang zhen	1
+非负性条件	fei fu xing tiao jian	1
+非负算子	fei fu suan zi	1
+非迷向子空间	fei mi xiang zi kong jian	1
+非退化内积	fei tui hua nei ji	1
+非退化圆	fei tui hua yuan	1
+非退化曲线	fei tui hua qu xian	1
+非退化球	fei tui hua qiu	1
+非退化线性系统	fei tui hua xian xing xi tong	1
+非逐次随机规划	fei zhu ci sui ji gui hua	1
+非递减函数	fei di jian han shu	1
+非重叠集	fei chong die ji	1
+非阿基米德赋值	fei a ji mi de fu zhi	1
+非零和对局	fei ling he dui ju	1
+非零数字	fei ling shu zi	1
+非齐性	fei qi xing	1
+非齐性形变	fei qi xing xing bian	1
+非齐性微分方程	fei qi xing wei fen fang cheng	1
+非齐性流	fei qi xing liu	1
+非齐性问题	fei qi xing wen ti	1
+非齐次	fei qi ci	1
+非齐次线性差分方程	fei qi ci xian xing cha fen fang cheng	1
+非齐次问题	fei qi ci wen ti	1
+面分布	mian fen bu	1
+面坐标方程	mian zuo biao fang cheng	1
+面心格子	mian xin ge zi	1
+面的截迹	mian di jie ji	1
+面的极点	mian di ji dian	1
+面积仪	mian ji yi	1
+面积元素	mian ji yuan su	1
+面积函数	mian ji han shu	1
+面积坐标	mian ji zuo biao	1
+面积微分	mian ji wei fen	1
+面积抽样法	mian ji chou yang fa	1
+面算子	mian suan zi	1
+面结构	mian jie gou	1
+面联结	mian lian jie	1
+鞍点法	an dian fa	1
+顶点条件	ding dian tiao jian	1
+顶点法	ding dian fa	1
+顶点着色	ding dian zhuo se	1
+顶点连通度	ding dian lian tong du	1
+顺推系统	shun tui xi tong	1
+顺推群系	shun tui qun xi	1
+预报值	yu bao zhi	1
+预报函数	yu bao han shu	1
+预报子	yu bao zi	1
+预报法	yu bao fa	1
+预报滤过器	yu bao lv guo qi	1
+预报理论	yu bao li lun	1
+预条件法	yu tiao jian fa	1
+预检定法	yu jian ding fa	1
+预测滤过器	yu ce lv guo qi	1
+预测理论	yu ce li lun	1
+预紧致	yu jin zhi	1
+预置参数	yu zhi can shu	1
+预闭算子	yu bi suan zi	1
+领元前导子	ling yuan qian dao zi	1
+频度图	pin du tu	1
+频率函数	pin lv han shu	1
+频率分布分组	pin lv fen bu fen zu	1
+频率分解	pin lv fen jie	1
+频率分配分组	pin lv fen pei fen zu	1
+频率变换	pin lv bian huan	1
+频率因子	pin lv yin zi	1
+频率展延	pin lv zhan yan	1
+频率曲线	pin lv qu xian	1
+频率曲线的交叠	pin lv qu xian de jiao die	1
+频率标度	pin lv biao du	1
+频率特征	pin lv te zheng	1
+频率畸变	pin lv ji bian	1
+频率直方图	pin lv zhi fang tu	1
+频率空间	pin lv kong jian	1
+额外因子	e wai yin zi	1
+额外轨迹	e wai gui ji	1
+额外项	e wai xiang	1
+颠峰因数	dian feng yin shu	1
+风车线	feng che xian	1
+饱和设计	bao he she ji	1
+饱和集合	bao he ji he	1
+首一方程	shou yi fang cheng	1
+首主子行列式	shou zhu zi hang lie shi	1
+首尾循环借位	shou wei xun huan jie wei	1
+首尾循环进位	shou wei xun huan jin wei	1
+首次通过	shou ci tong guo	1
+首次通过时间	shou ci tong guo shi jian	1
+首项元素	shou xiang yuan su	1
+首项变量	shou xiang bian liang	1
+马可夫链仿真	ma ke fu lian fang zhen	1
+高准质理想	gao zhun zhi li xiang	1
+高度函数	gao du han shu	1
+高斯几率积分	gao si ji lv ji fen	1
+高斯函数	gao si han shu	1
+高斯分配	gao si fen pei	1
+高斯半群	gao si ban qun	1
+高斯平面	gao si ping mian	1
+高斯微分方程	gao si wei fen fang cheng	1
+高斯整域	gao si zheng yu	1
+高斯整环	gao si zheng huan	1
+高斯级数	gao si ji shu	1
+高斯误差定律	gao si wu cha ding lv	1
+高次多项式	gao ci duo xiang shi	1
+高次平面曲线	gao ci ping mian qu xian	1
+高端交换子	gao duan jiao huan zi	1
+高端切触	gao duan qie chu	1
+高端双曲线	gao duan shuang qu xian	1
+高端变换	gao duan bian huan	1
+高端圆	gao duan yuan	1
+高端导数	gao duan dao shu	1
+高端导来函数	gao duan dao lai han shu	1
+高端相切	gao duan xiang qie	1
+高端等差级数	gao duan deng cha ji shu	1
+高端算术级数	gao duan suan shu ji shu	1
+高端精准度	gao duan jing zhun du	1
+高精度公式	gao jing du gong shi	1
+高质理想	gao zhi li xiang	1
+高速进位	gao su jin wei	1
+黎曼曲面类型	li man qu mian lei xing	1
+齐一性检定	qi yi xing jian ding	1
+齐性不变式	qi xing bu bian shi	1
+齐性不变量	qi xing bu bian liang	1
+齐性代数集	qi xing dai shu ji	1
+齐性仿射变换	qi xing fang she bian huan	1
+齐性函数	qi xing han shu	1
+齐性变换	qi xing bian huan	1
+齐性形变	qi xing xing bian	1
+齐性方程	qi xing fang cheng	1
+齐性曲体	qi xing qu ti	1
+齐次事件流	qi ci shi jian liu	1
+齐次关系	qi ci guan xi	1
+齐次变换	qi ci bian huan	1
+齐次曲体	qi ci qu ti	1
+齐次线性微分方程	qi ci xian xing wei fen fang cheng	1
+齐次线性方程	qi ci xian xing fang cheng	1
+齐次规画	qi ci gui hua	1

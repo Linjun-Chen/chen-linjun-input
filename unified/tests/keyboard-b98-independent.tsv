@@ -1,0 +1,64 @@
+family	text	pinyin
+physics-optics	光束发散角	guang shu fa san jiao
+physics-optics	倏逝波	shu shi bo
+physics-optics	夫琅禾费衍射	fu lang he fei yan she
+physics-optics	菲涅耳区	fei nie er qu
+physics-optics	偏振消光比	pian zhen xiao guang bi
+physics-optics	相位匹配	xiang wei pi pei
+physics-optics	光学相干长度	guang xue xiang gan chang du
+physics-optics	光弹效应	guang tan xiao ying
+physics-optics	马赫曾德尔干涉仪	ma he zeng de er gan she yi
+physics-optics	球面像差	qiu mian xiang cha
+physics-optics	非线性极化率	fei xian xing ji hua lv
+physics-optics	瑞利散射	rui li san she
+physics-mechanics	剪切模量	jian qie mo liang
+physics-mechanics	偏应力张量	pian ying li zhang liang
+physics-mechanics	角动量算符	jiao dong liang suan fu
+physics-mechanics	流体力学不稳定性	liu ti li xue bu wen ding xing
+physics-mechanics	开尔文亥姆霍兹不稳定性	kai er wen hai mu huo zi bu wen ding xing
+physics-mechanics	阻尼振荡	zu ni zhen dang
+physics-mechanics	张量积空间	zhang liang ji kong jian
+physics-mechanics	横向声速	heng xiang sheng su
+physics-mechanics	屈曲临界载荷	qu qu lin jie zai he
+physics-mechanics	热力学势	re li xue shi
+physics-field	朗道能级	lang dao neng ji
+physics-field	横向弛豫	heng xiang chi yu
+physics-field	自旋轨道耦合	zi xuan gui dao ou he
+physics-field	居里外斯定律	ju li wai si ding lv
+physics-field	偶极矩取向	ou ji ju qu xiang
+physics-field	费米狄拉克分布	fei mi di la ke fen bu
+physics-field	电子态密度	dian zi tai mi du
+physics-field	等离子体频率	deng li zi ti pin lv
+physics-field	光电子能谱	guang dian zi neng pu
+physics-field	四极矩张量	si ji ju zhang liang
+physics-field	超导能隙	chao dao neng xi
+physics-field	直接带隙	zhi jie dai xi
+physics-field	界面电荷密度	jie mian dian he mi du
+physics-field	回旋共振	hui xuan gong zhen
+mathematics	施瓦茨空间	shi wa ci kong jian
+mathematics	渐近等价	jian jin deng jia
+mathematics	概率收敛	gai lv shou lian
+mathematics	拉东尼科迪姆导数	la dong ni ke di mu dao shu
+mathematics	符号秩检验	fu hao zhi jian yan
+mathematics	伯努利方程	bo nu li fang cheng
+mathematics	戴德金分割	dai de jin fen ge
+mathematics	格林恒等式	ge lin heng deng shi
+mathematics	正定二次型	zheng ding er ci xing
+mathematics	谱测度	pu ce du
+sentence	用偏振片观察散射光	yong pian zhen pian guan cha san she guang
+sentence	把声速代入波动方程	ba sheng su dai ru bo dong fang cheng
+sentence	这个材料的相位匹配条件	zhe ge cai liao de xiang wei pi pei tiao jian
+sentence	这里的两个势垒高度相等	zhe li de liang ge shi lei gao du xiang deng
+sentence	先把速度投影到水平面	xian ba su du tou ying dao shui ping mian
+sentence	把左右两边都乘以常数	ba zuo you liang bian dou cheng yi chang shu
+sentence	磁场方向和电流方向垂直	ci chang fang xiang he dian liu fang xiang chui zhi
+guard	下周一记得查邮件	xia zhou yi ji de cha you jian
+guard	我们先做一遍测试	wo men xian zuo yi bian ce shi
+guard	上下文窗口	shang xia wen chuang kou
+guard	复查下载记录	fu cha xia zai ji lu
+guard	用完记得关灯	yong wan ji de guan deng
+guard	我在广场旁边等你	wo zai guang chang pang bian deng ni
+guard	看上去比原来亮很多	kan shang qu bi yuan lai liang hen duo
+guard	热水器的电源	re shui qi de dian yuan
+guard	选项设置	xuan xiang she zhi
+guard	测一下这个键盘	ce yi xia zhe ge jian pan

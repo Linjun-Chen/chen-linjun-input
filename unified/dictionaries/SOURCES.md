@@ -106,3 +106,18 @@ Download the cross-strait CSVs from the dataset pages above. Save them together 
 ```sh
 python unified/extend_science_dictionary.py --apk BETA96_APK --sources CSV_DIRECTORY --output OUTPUT_DIRECTORY
 ```
+
+### 学术词库补充 / Additional academic terminology
+
+beta.98 补充國家教育研究院发布的数学、物理学术名词和学校教材词表。大陆译名优先。其余词经 OpenCC 1.1.9 转为简体并统一部分地区用语。保留语料中用方括号标明的短可选成分所形成的词形。加入前核对 beta.97 已装词面、雾凇字音和小鹤编码。读音有歧义的词留待复核。每条新增词的初始权重为 1。 [數學學術名詞](https://data.gov.tw/dataset/15443) · [物理學學術名詞](https://data.gov.tw/dataset/15317) · [政府資料開放授權條款第 1 版](https://data.gov.tw/license)
+
+Beta.98 adds maths, physics, and textbook terminology from the National Academy for Educational Research. Explicit Mainland forms take precedence when a glossary lists them. OpenCC 1.1.9 converts the other forms to simplified script and normalizes some regional wording. The generator expands short optional components marked in square brackets, checks the bundled beta.97 vocabulary for duplicates, and validates readings against Rime Ice and Xiaohe. Ambiguous readings are held for review. Each new entry starts at weight 1. [Mathematics glossary](https://data.gov.tw/dataset/15443) · [Physics glossary](https://data.gov.tw/dataset/15317) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从 [清单](science-supplement.json) 中的数据页下载七份 CSV，按 `filename` 保存并核对 SHA-256。清单记录了候选回归测试中留待复核的词。普通 APK 构建使用已提交的词表，从源数据重建时才需要 OpenCC。 [OpenCC 1.1.9](https://github.com/BYVoid/OpenCC/releases/tag/ver.1.1.9)
+
+Download the seven CSVs from the dataset pages in the [manifest](science-supplement.json). Use the listed filenames and check their SHA-256 values before regenerating. The manifest lists the terms held for further candidate review. Regular APK builds consume the checked-in dictionaries. OpenCC is a dependency of the regeneration step. [OpenCC 1.1.9](https://github.com/BYVoid/OpenCC/releases/tag/ver.1.1.9)
+
+```sh
+python -m pip install OpenCC==1.1.9
+python unified/expand_academic_glossaries.py --apk BETA97_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/science-supplement.json --output OUTPUT_DIRECTORY
+```
