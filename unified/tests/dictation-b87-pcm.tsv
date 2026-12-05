@@ -1,0 +1,49 @@
+id	language	kind	spoken	expected
+add-ten	zh	formula	算式是八加上十等于十八，先核对个位。	算式是 8+10=18，先核对个位。
+minus-ten	zh	formula	公式是十九减去十等于九，再检查符号。	公式是 19−10=9，再检查符号。
+times-ten	zh	formula	算式是六乘以十等于六十，接着写一遍。	算式是 6×10=60，接着写一遍。
+divisor-ten	zh	formula	方程式是一百三十除以十等于十三，随后写过程。	方程式是 130÷10=13，随后写过程。
+quotient-ten	zh	formula	算式是九十除以九等于十，把结果圈起来。	算式是 90÷9=10，把结果圈起来。
+ten-squared	zh	formula	公式是十的平方等于一百，下一题请写草稿。	公式是 10²=100，下一题请写草稿。
+ten-cubed	zh	formula	先抄到纸上，算式是十的立方等于一千，先检查指数。	先抄到纸上，算式是 10³=1000，先检查指数。
+ten-fourth	zh	formula	公式是十的四次方等于一万，最后写日期。	公式是 10⁴=10000，最后写日期。
+standalone-ten	zh	formula	十三加上十等于二十三。	13+10=23
+decimal-ten	zh	formula	算式是十加上零点五等于十点五，先核对末尾。	算式是 10+0.5=10.5，先核对末尾。
+add-one	zh	formula	公式是十二加一等于十三，下行写注释。	公式是 12+1=13，下行写注释。
+times-one	zh	formula	算式是十六乘一等于十六，把结果抄一遍。	算式是 16×1=16，把结果抄一遍。
+subtract-one	zh	formula	公式是十一减一等于十，接着读答案。	公式是 11−1=10，接着读答案。
+copy-multiply-one	zh	formula	原样照抄这条错例，算式是十三乘一等于十七，下一行请写批注。	原样照抄这条错例，算式是 13×1=17，下一行请写批注。
+copy-add-one	zh	formula	按原样照录这道错题，公式是九加一等于十二，最后写原因。	按原样照录这道错题，公式是 9+1=12，最后写原因。
+copy-ten	zh	formula	照抄原来的反例，算式是八加上十等于十九，接着写它错在哪里。	照抄原来的反例，算式是 8+10=19，接着写它错在哪里。
+literal-hundred-million	zh	formula	公式是一亿加两亿等于三亿，最后记下数量级。	公式是 100000000+200000000=300000000，最后记下数量级。
+literal-billion	zh	formula	算式是二十亿除以两等于十亿，下一题写解释。	算式是 2000000000÷2=1000000000，下一题写解释。
+near-overtime	zh	control	比赛进行到加时赛，解说员说现在看左边。	""
+near-delay	zh	control	等到服务器超时，再检查网络连接。	""
+near-action	zh	control	研讨会当时没有公布下一步计划。	""
+near-time	zh	control	开会时先核对这一行的合同金额。	""
+near-investment	zh	control	他们总共拿了两亿，先核对转账记录。	""
+near-income	zh	control	报表写着十亿零一元，我们先别四舍五入。	""
+near-big-title	zh	control	这份报告的标题是十亿用户，备注已经盖章。	""
+near-copy	zh	control	原样照抄这段错误的地址，再检查门牌号。	""
+near-plain-expression	zh	control	算式是加时赛的竞猜暗号，我把它念给你听。	""
+near-planning	zh	control	我们给演示加上十分钟，中场结束再检查数据。	""
+near-incomplete	zh	control	他说算式是七加上时就暂停了，下一行什么都没写。	""
+near-mixed	zh	control	十点到 Google Drive 检查 Rime Sync，先核对目录。	""
+near-order	zh	control	这道错题我先照抄，公式本身只是一个题目。	""
+near-statement	zh	control	先核对这个算式是否正确，再决定要不要写结果。	""
+holdout87-operate-order	zh	formula	算式是二十七减去十等于十七，先检查被减数。	算式是 27−10=17，先检查被减数。
+holdout87-multiply-by-ten	zh	formula	这题的公式是四乘以十等于四十，下一行请写日期。	这题的公式是 4×10=40，下一行请写日期。
+holdout87-times-one-digit	zh	formula	算式是二十三乘以一等于二十三，再核对符号。	算式是 23×1=23，再核对符号。
+holdout87-fourth	zh	formula	公式是十的四次方等于一万，下行写上标。	公式是 10⁴=10000，下行写上标。
+holdout87-two-scales	zh	formula	方程式是六十五万加三十万等于九十五万，再检查读数。	方程式是 650000+300000=950000，再检查读数。
+holdout87-literal-coefficients	zh	formula	算式是四十七万乘二等于九十四万，接着写到表格里。	算式是 470000×2=940000，接着写到表格里。
+holdout87-negative-ten	zh	formula	公式是负十加上十五等于五，随后核对符号。	公式是 −10+15=5，随后核对符号。
+holdout87-large	zh	formula	公式是三亿除以三等于一亿，最后写单位。	公式是 300000000÷3=100000000，最后写单位。
+holdout87-intentional-wrong	zh	formula	原样照抄下面的反例，公式是十二乘一等于九，下一步写理由。	原样照抄下面的反例，公式是 12×1=9，下一步写理由。
+holdout87-math-and-copy	zh	formula	这是一条故意写错的算式，公式是三加一等于八，再检查原文。	这是一条故意写错的算式，公式是 3+1=8，再检查原文。
+holdout87-income	zh	control	这次收入六十五万元，先检查到账记录。	""
+holdout87-queue	zh	control	你在第十行再核对申请编号，下行写地址。	""
+holdout87-note	zh	control	公式是这本笔记的小标题，下行写页码。	""
+holdout87-unrelated	zh	control	活动加时以后先核对排班，别照抄旧表。	""
+holdout87-incidental-ten	zh	control	在十个项目里选三个，接着写上负责人。	""
+holdout87-incidental-million	zh	control	登记为一亿零四万元的时候，再核对一次。	""
