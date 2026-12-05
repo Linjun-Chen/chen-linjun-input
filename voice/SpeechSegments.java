@@ -5,7 +5,15 @@ import java.util.Arrays;
 
 /** Finds a sustained pause near the middle of a long recognition window. */
 final class SpeechSegments {
+    // The packaged X-ASR encoder has a finite positional context.
+    private static final int X_ASR_DIRECT_SECONDS = 40;
+
     private SpeechSegments() {}
+
+    static boolean needsSegmentation(int frameCount, int rate, boolean continuous, boolean xAsr) {
+        if (xAsr) return frameCount > X_ASR_DIRECT_SECONDS * rate;
+        return continuous;
+    }
 
     static int end(float[] samples, int from, int rate) {
         int remaining = samples.length - from;

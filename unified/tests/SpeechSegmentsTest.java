@@ -7,6 +7,14 @@ public final class SpeechSegmentsTest {
     private static final int RATE = 16_000;
 
     public static void main(String[] args) {
+        for (boolean continuous : new boolean[] {false, true}) {
+            require(!SpeechSegments.needsSegmentation(40 * RATE, RATE, continuous, true),
+                "keep complete X-ASR context through forty seconds");
+            require(SpeechSegments.needsSegmentation(40 * RATE + 1, RATE, continuous, true),
+                "bound X-ASR decoding in either recording mode");
+            require(SpeechSegments.needsSegmentation(25 * RATE, RATE, continuous, false) == continuous,
+                "retain the existing SenseVoice recording modes");
+        }
         float[] shortUtterance = tone(3);
         require(SpeechSegments.end(shortUtterance, 0, RATE) == shortUtterance.length, "short speech stays intact");
 

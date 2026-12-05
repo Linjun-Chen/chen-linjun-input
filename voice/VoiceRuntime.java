@@ -89,9 +89,11 @@ final class VoiceRuntime {
                 long firstMs = -1;
                 int segments = 0;
                 int from = 0;
+                boolean segmented = SpeechSegments.needsSegmentation(
+                    samples.length, VoiceEngine.RATE, continuous, VoiceEngine.X_ASR.equals(language));
                 do {
                     if (take.cancel) return;
-                    int to = continuous ? SpeechSegments.end(samples, from, VoiceEngine.RATE) : samples.length;
+                    int to = segmented ? SpeechSegments.end(samples, from, VoiceEngine.RATE) : samples.length;
                     float[] segment = from == 0 && to == samples.length ? samples : Arrays.copyOfRange(samples, from, to);
                     String part = mixedRecovery && !continuous
                         ? engine.decodeWithLanguageRecovery(directory, segment) : engine.decode(segment);
