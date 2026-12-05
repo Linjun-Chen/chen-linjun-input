@@ -98,9 +98,9 @@ final class SpokenFormula {
     private static final Pattern QUANTITY_RANGE = Pattern.compile(
         "(?:到|至|和|或|[~～–])[ \\t　]*(?:" + NUMBER + ")");
     private static final Pattern PLACED_NOTE = Pattern.compile(
-        "[\\p{IsHan}]{2,8}[扣夹夾贴貼粘印盖蓋搁擱放挂掛标標画畫写寫摆擺留刻压壓]在(?=[\\p{IsHan}]{2})");
+        "[\\p{IsHan}]{2,8}[扣夹夾加贴貼粘印盖蓋搁擱放挂掛标標画畫写寫摆擺留刻压壓]在(?=[\\p{IsHan}]{2})");
     private static final Pattern SYMBOLIC_OPERAND = Pattern.compile(
-        "(?:[这這那另某]一?[个個]?[数數]|[数數][字值式量]|未知|[变變]量|系[数數]|常[数數]"
+        "(?:[这這那另某]一?[个個]?)?(?:[数數][字值式量]?|未知|[变變]量|系[数數]|常[数數]"
         + "|字母|[正负負大小][数數]|[分小][数數]|根[号號]|表[达達]式|[结結]果)");
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
         + "|(?:[，,][ \\t　]*)?(?=(?:" + FORMULA_LABEL + "))"

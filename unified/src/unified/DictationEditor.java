@@ -83,7 +83,7 @@ final class DictationEditor {
     private static final Pattern VERBATIM_REQUEST = Pattern.compile(
         "^[ \\t　]*(?:(?:请|請)?[ \\t　]*(?:(?:保持|保留)原文|按原文(?:记录|記錄|抄录|抄錄|复述|複述)"
         + "|逐字(?:记录|記錄|照录|照錄))|(?i:(?:please[ \\t]+)?(?:keep the original wording|transcribe verbatim)))"
-        + "(?=$|[ \\t　，,。.!！？?：:；;\\r\\n])");
+        + "(?=$|[ \\t　，,。.!！？?：:；;\\r\\n]|(?:公式|算式|方程)[是为為：:]|方程式)");
     private static final Pattern ASCII_TOKEN = Pattern.compile("[A-Za-z0-9_@./:\\\\+'%&=#?~!$*-]+");
     private static final Pattern ENGLISH_WORD = Pattern.compile("[A-Za-z]+(?:'[A-Za-z]+)*[.!?]?");
     private static final Pattern ENGLISH_ALIAS = Pattern.compile("[A-Za-z][A-Za-z0-9]*(?:[ \\t]+[A-Za-z0-9]+)*");
