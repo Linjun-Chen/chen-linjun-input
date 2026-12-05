@@ -6,17 +6,17 @@
 
 1. 准备 `uv` 和 JDK 21，在 PATH 上确认 `uv`、`java` 和 `javac` 可用。
 2. 下载离线语音包 ZIP。解压后找到同时包含 `model.int8.onnx` 和 `tokens.txt` 的目录。 [语音包下载](../README.md#按需下载增强包)
-3. 在仓库根目录运行下面的命令。把模型路径换成第 2 步的目录，等窗口显示「离线模型已就绪」。首次运行由 `uv` 准备 Python 3.12 和依赖。
+3. 右键 `desktop/Start-Dictation.ps1`，选「使用 PowerShell 运行」，再选第 2 步的模型目录。也可以在仓库根目录运行下面的命令。等窗口显示「离线模型已就绪」。首次运行由 `uv` 准备 Python 3.12 和依赖。依赖准备好后，加 `-Offline` 可以跳过联网检查。
 
 ```powershell
-uv run --python 3.12 --with sherpa-onnx==2.0.3 --with sounddevice==0.5.5 python desktop/dictation_window.py --model-dir 'D:\RimeLab\sensevoice' --language zh --record-shortcut --insert-shortcut
+.\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh
 ```
 
 在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变为 `²`，把「根号下的一百四十四等于十二」变为 `√(144)=12`。出现公式建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-75.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。Windows 原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。在浏览器编辑器中，可用听写窗口上的按钮录音，核对后点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
-普通话用 `--language zh`，英语用 `--language en`。一句话混说中英文时，解压混说增强包，用 `--model x-asr`，把 `--model-dir` 换成包含 `encoder-epoch-99-avg-1.int8.onnx` 的目录。窗口语言默认跟随系统，也可用 `--ui-language zh` 或 `--ui-language en`。
+普通话用 `-Language zh`，英语用 `-Language en`。一句话混说中英文时，选择解压后的混说增强包目录，启动脚本会识别 X-ASR 文件。窗口语言默认跟随系统，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
 
 混说录音超过 40 秒时，Windows 听写会优先在停顿处分段解码，再给出一份原稿。「打开 WAV」和「停止并识别」使用同一流程。点「整理」后可核对公式和建议，再选择是否采用。
 
@@ -42,13 +42,13 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 
 1. Install `uv` and JDK 21. Make sure `uv`, `java`, and `javac` are on PATH.
 2. Extract the offline speech pack and locate the folder containing `model.int8.onnx` and `tokens.txt`. [Download the speech packs](../README.en.md#add-offline-packs)
-3. From the repository root, run the first command above with your model directory. The first run uses `uv` to prepare Python 3.12 and its dependencies. Wait until **Offline model ready** appears.
+3. Right-click `desktop/Start-Dictation.ps1`, choose **Run with PowerShell**, and select the extracted model folder. You can also run the first command above with your model path. The first run uses `uv` to prepare Python 3.12 and its dependencies. Use `-Offline` once those are cached. Wait until **Offline model ready** appears.
 
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. Review proposed corrections before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-75.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls receive Unicode formulas and support their own undo command. For browser editors, use the buttons in the dictation window to record and choose **Copy** to transfer the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
-Use `--language en` for English. For a mix of Chinese and English in the same sentence, extract the mixed speech pack, add `--model x-asr`, and set `--model-dir` to the folder with `encoder-epoch-99-avg-1.int8.onnx`. The window follows the system language. Use `--ui-language en` or `--ui-language zh` to override it.
+Use `-Language en` for English. For a mix of Chinese and English in the same sentence, select the extracted mixed speech pack folder. The launcher recognizes the X-ASR model files. The window follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
 
 For mixed speech longer than 40 seconds, Windows looks for pauses, recognizes each segment, and assembles one raw draft. **Open WAV** and **Stop and transcribe** use the same decoder. Choose **Format** to review any formula suggestions.
 

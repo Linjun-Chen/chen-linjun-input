@@ -1,0 +1,67 @@
+[CmdletBinding()]
+param(
+    [Parameter(Position = 0)]
+    [string]$ModelDirectory,
+    [ValidateSet('auto', 'zh', 'en')]
+    [string]$Language = 'auto',
+    [ValidateSet('zh', 'en')]
+    [string]$UiLanguage,
+    [switch]$Offline
+)
+
+$ErrorActionPreference = 'Stop'
+
+if (-not $ModelDirectory) {
+    Add-Type -AssemblyName System.Windows.Forms
+    $picker = New-Object System.Windows.Forms.FolderBrowserDialog
+    try {
+        $picker.Description = 'Select the extracted offline speech model folder (with tokens.txt)'
+        if ($picker.ShowDialog() -ne [System.Windows.Forms.DialogResult]::OK) {
+            return
+        }
+        $ModelDirectory = $picker.SelectedPath
+    } finally {
+        $picker.Dispose()
+    }
+}
+
+$folder = Get-Item -LiteralPath $ModelDirectory
+if (-not $folder.PSIsContainer -or
+    -not (Test-Path -LiteralPath (Join-Path $folder.FullName 'tokens.txt') -PathType Leaf)) {
+    throw 'Select the extracted model folder containing tokens.txt.'
+}
+
+if (Test-Path -LiteralPath (Join-Path $folder.FullName 'model.int8.onnx') -PathType Leaf) {
+    $model = 'sensevoice'
+} elseif (Test-Path -LiteralPath (Join-Path $folder.FullName 'encoder-epoch-99-avg-1.int8.onnx') -PathType Leaf) {
+    $model = 'x-asr'
+} else {
+    throw 'The folder is missing the SenseVoice or X-ASR model files.'
+}
+
+$uv = Get-Command uv -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
+if (-not $uv) {
+    throw 'Install uv and add it to PATH before starting dictation.'
+}
+foreach ($command in 'java', 'javac') {
+    if (-not (Get-Command $command -CommandType Application -ErrorAction SilentlyContinue)) {
+        throw 'Install JDK 21 and add java and javac to PATH before starting dictation.'
+    }
+}
+
+$arguments = @('run', '--no-project', '--python', '3.12',
+    '--with', 'sherpa-onnx==2.0.3', '--with', 'sounddevice==0.5.5')
+if ($Offline) {
+    $arguments += '--offline'
+}
+$arguments += @('python', (Join-Path $PSScriptRoot 'dictation_window.py'),
+    '--model-dir', $folder.FullName, '--model', $model, '--language', $Language,
+    '--record-shortcut', '--insert-shortcut')
+if ($UiLanguage) {
+    $arguments += @('--ui-language', $UiLanguage)
+}
+
+& $uv.Source @arguments
+if ($LASTEXITCODE -ne 0) {
+    throw "Dictation exited with code $LASTEXITCODE."
+}

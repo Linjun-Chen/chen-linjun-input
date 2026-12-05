@@ -468,11 +468,11 @@ final class DictationEditor {
             this.mixedSpacing = mixedSpacing;
             formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
             boolean canSuggest = !formatted.isEmpty() && !quoted(raw);
-            VoicePhraseHints.Change indexedLetter = canSuggest && tidy && applyTerms(raw, aliases).equals(raw)
-                ? SpokenFormula.suggestIndexedLetter(raw) : null;
-            formulaSuggestion = indexedLetter != null;
+            VoicePhraseHints.Change correction = canSuggest && tidy && applyTerms(raw, aliases).equals(raw)
+                ? SpokenFormula.suggestCorrection(raw) : null;
+            formulaSuggestion = correction != null;
             this.hint = formulaSuggestion
-                ? new VoicePhraseHints.Suggestion(raw, Collections.singletonList(indexedLetter))
+                ? new VoicePhraseHints.Suggestion(raw, Collections.singletonList(correction))
                 : canSuggest ? hint : null;
         }
 

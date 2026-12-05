@@ -234,12 +234,28 @@ public final class DictationEditorTest {
             accept(DictationEditor.draft("公式是 Bee下标二加a下标一。", null, "", true), 0));
         same("confirm a lower-case mathematical variable", "x₁−b₁₂",
             accept(DictationEditor.draft("x subscript one minus bee subscript 12", null, "", true), 0));
+        String grouped = "左括号一加2又括号的4次幂。";
+        DictationEditor.Draft bracket = DictationEditor.draft(grouped, null, "", true);
+        same("the grouped formula retains the original transcript", grouped, bracket.raw);
+        same("formatting alone leaves the misheard bracket untouched", grouped, bracket.formatted);
+        same("the bracket correction is labeled as a formula suggestion", true, bracket.formulaSuggestion);
+        same("the suggestion identifies the word that changes", "又括号 → 右括号", bracket.suggestions().get(0).label());
+        same("declining the bracket correction retains the transcript", grouped, bracket.withAcceptedTerms(new BitSet()));
+        same("confirm the corrected closing bracket", "(1+2)⁴", accept(bracket, 0));
+        same("confirm the corrected inner bracket", "(2×(3+4))²", accept(
+            DictationEditor.draft("左括号二乘左括号三加四又括号右括号的平方", null, "", true), 0));
+        same("confirm traditional bracket spellings", "公式是 (x+2)³", accept(
+            DictationEditor.draft("公式是左括號x加二又括號的立方", null, "", true), 0));
         for (String control : new String[] {
             "Be subscript two.", "Please let A subscript one be subscript two.",
             "A subscript 1+ bee subscript 2 watts.", "A subscript 1 plus beach subscript 2.",
             "A subscript 1+ be subscript 2 plus bee subscript 3.", "A subscript 1+ be subscript 2+",
             "A subscript 1 plus be subscript 123.", "「A subscript 1+ be subscript 2」",
-            "https://example.org/A subscript 1+ be subscript 2."
+            "https://example.org/A subscript 1+ be subscript 2.",
+            "我又括号写错了。", "一加二又括号的平方。", "左括号一加二又括号的平方厘米。",
+            "左括号左括号二加三又括号又括号的平方。", "左括号一加又括号的平方。",
+            "左括号一等于二又括号。", "「左括号一加二又括号的平方」",
+            "左括号一加二右括号的平方。", "21%乘4等于50分之1。", "2008加1.5等于209.5。"
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);

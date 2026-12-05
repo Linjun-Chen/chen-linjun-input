@@ -72,6 +72,7 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthesis(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又括[号號]");
     private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
         + INTEGER + ")(?![0-9]|" + DECIMAL + ")");
     private static final List<String> DENOMINATORS = Arrays.asList("half", "third", "fourth", "fifth", "sixth",
@@ -133,20 +134,36 @@ final class SpokenFormula {
         return rendered != null && parser.hasMath && parser.at == input.length() ? label + rendered : text;
     }
 
-    /** Offers a replacement only if another indexed letter anchors a complete expression. */
-    static VoicePhraseHints.Change suggestIndexedLetter(String text) {
-        if (text.length() > 160 || !INDEXED_LETTER.matcher(text).find()) return null;
-        Matcher mistaken = INDEXED_B_HOMOPHONE.matcher(text);
+    /** Offers one localized correction when it makes the whole expression valid. */
+    static VoicePhraseHints.Change suggestCorrection(String text) {
+        if (text.length() > 160) return null;
+        VoicePhraseHints.Change change = suggestClosingBracket(text);
+        if (change == null) change = suggestIndexedLetter(text);
+        if (change == null) return null;
+        String original = text.trim();
+        if (!format(original).equals(original)) return null;
+        String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
+        return format(alternate).equals(alternate) ? null : change;
+    }
+
+    private static VoicePhraseHints.Change suggestClosingBracket(String text) {
+        Matcher mistaken = CLOSE_HOMOPHONE.matcher(text);
         if (!mistaken.find()) return null;
         int start = mistaken.start();
         int end = mistaken.end();
         String spoken = mistaken.group();
-        String letter = Character.isUpperCase(spoken.charAt(0)) ? "B" : "b";
         if (mistaken.find()) return null;
-        String original = text.trim();
-        if (!format(original).equals(original)) return null;
-        String alternate = (text.substring(0, start) + letter + text.substring(end)).trim();
-        if (format(alternate).equals(alternate)) return null;
+        return new VoicePhraseHints.Change(start, end, spoken, "右" + spoken.substring(1));
+    }
+
+    private static VoicePhraseHints.Change suggestIndexedLetter(String text) {
+        Matcher mistaken = INDEXED_B_HOMOPHONE.matcher(text);
+        if (!mistaken.find() || !INDEXED_LETTER.matcher(text).find()) return null;
+        int start = mistaken.start();
+        int end = mistaken.end();
+        String spoken = mistaken.group();
+        if (mistaken.find()) return null;
+        String letter = Character.isUpperCase(spoken.charAt(0)) ? "B" : "b";
         return new VoicePhraseHints.Change(start, end, spoken, letter);
     }
 
