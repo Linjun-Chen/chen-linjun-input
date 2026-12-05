@@ -295,3 +295,10 @@ math-guard	x的平方。等于四。	x的平方。等于四。
 math-guard	二，三，四。	二，三，四。
 math-guard	3,024等于三千零二十四。	3,024等于三千零二十四。
 math-guard	x to the fifth powerhouse.	x to the fifth powerhouse.
+math	Two squared plus three squared equals thirteen.	2²+3²=13
+math	ninety-nine minus nineteen equals eighty.	99−19=80
+math	four times twenty two equals eighty-eight.	4×22=88
+math	two to the power of twenty-one.	2²¹
+math	x subscript thirty-one plus one.	x₃₁+1
+math-guard	We need twenty-one records.	We need twenty-one records.
+math-guard	Twenty-one days.	Twenty-one days.

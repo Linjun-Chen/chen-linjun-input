@@ -23,13 +23,20 @@ final class SpokenFormula {
         + "(?:" + TENS + "|" + NONZERO + "))?";
     private static final String INTEGER = "(?:[0-9]+|" + THOUSANDS + "|" + HUNDREDS + "|" + NONZERO + "?十"
         + NONZERO + "?|[" + DIGITS + "〇两])";
-    private static final String[] ENGLISH_NUMBERS = {
-        "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten"
-    };
-    private static final String[] ENGLISH_ORDINALS = {
+    private static final List<String> ENGLISH_NUMBERS = Arrays.asList(
+        "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
+        "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"
+    );
+    private static final List<String> ENGLISH_TENS = Arrays.asList(
+        "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"
+    );
+    private static final List<String> ENGLISH_ORDINALS = Arrays.asList(
         "zeroth", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"
-    };
-    private static final String ENGLISH_NUMBER = String.join("|", ENGLISH_NUMBERS);
+    );
+    private static final String ENGLISH_TENS_SEPARATOR = "[ \\t]+|[-‐‑]";
+    private static final String ENGLISH_NUMBER = "(?:" + String.join("|", ENGLISH_TENS) + ")(?:(?:"
+        + ENGLISH_TENS_SEPARATOR + ")(?:" + String.join("|", ENGLISH_NUMBERS.subList(1, 10)) + "))?|"
+        + String.join("|", ENGLISH_NUMBERS);
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
     private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_NUMBER;
     private static final Pattern HEADING = Pattern.compile("(?:公式|算式|方程)[ \\t]*(?:是|为|[:：])");
@@ -277,11 +284,8 @@ final class SpokenFormula {
     }
 
     private static String number(String value) {
-        for (int index = 0; index < ENGLISH_NUMBERS.length; index++) {
-            if (value.equalsIgnoreCase(ENGLISH_NUMBERS[index]) || value.equalsIgnoreCase(ENGLISH_ORDINALS[index])) {
-                return Integer.toString(index);
-            }
-        }
+        int english = englishNumber(value.toLowerCase(Locale.ROOT));
+        if (english >= 0) return Integer.toString(english);
         StringBuilder result = new StringBuilder(value.length());
         int point = 0;
         while (point < value.length() && "点.．".indexOf(value.charAt(point)) < 0) point++;
@@ -307,6 +311,18 @@ final class SpokenFormula {
             for (int index = point + 1; index < value.length(); index++) result.append(digit(value.charAt(index)));
         }
         return result.toString();
+    }
+
+    private static int englishNumber(String value) {
+        int cardinal = ENGLISH_NUMBERS.indexOf(value);
+        if (cardinal >= 0) return cardinal;
+        int ordinal = ENGLISH_ORDINALS.indexOf(value);
+        if (ordinal >= 0) return ordinal;
+        String[] words = value.split(ENGLISH_TENS_SEPARATOR, 2);
+        int tens = ENGLISH_TENS.indexOf(words[0]);
+        if (tens < 0) return -1;
+        int ones = words.length == 1 ? 0 : ENGLISH_NUMBERS.indexOf(words[1]);
+        return (tens + 2) * 10 + ones;
     }
 
     private static char digit(char value) {
