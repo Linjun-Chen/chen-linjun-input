@@ -2,7 +2,7 @@
   "assets": {
     "english_next.tsv": "e64b8bfa1441f4a76fbcd85f1db52ca5dcb13367f1ef7189886b18ca760f1cb1",
     "english_prefix.tsv": "1876953f73d606b04d80cca02b8cef61cbe86219d000ab47bd05a20b3a9618e9",
-    "english_spelling.tsv": "cfe90e351a1a84459db394430f71533f59aa01aed89b7b6c291f6635771a30db"
+    "english_spelling.tsv": "7076a1aa0a75fc22f6a64d7c4c94d6df22892c51f0314694f62c0bbaf806c78f"
   },
   "completion_prefixes": 13524,
   "continuation_contexts": 11195,
@@ -12,7 +12,7 @@
   "license": "CC0-1.0",
   "protected_words": 353,
   "refinements": {
-    "additional_corrections": 36841,
+    "additional_corrections": 36839,
     "baseline_apk_sha256": "f8b4e6344040e187fd465b26741666daae236261a59ec081138ba9cc2bdd2d50",
     "frequency_corpus": {
       "fold": "train",

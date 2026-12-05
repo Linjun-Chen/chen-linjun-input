@@ -18,7 +18,7 @@ python unified/build_english_exact.py BETA81.apk enable2k.zip eng_sentences.tsv.
 
 ## 英文拼写纠错和补全
 
-纠错补充表筛选有单一更正拼写、能在词库里找到的条目。生成时核对 ENABLE2K、现有词条、旧纠错和补全前缀，并要求更正词有足够的英文训练句支持。输入完整单词时优先使用词库和学习记录。较长的前缀在训练句词频差距足够大时会调整原有候选的顺序。 [生成条件](refine_english_model.py) · [crate-ci/typos 校对表](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT 许可](TYPOS-MIT.txt)
+纠错补充表筛选有单一更正拼写、能在词库里找到的条目。生成时核对 ENABLE2K、现有词条及其无撇号编码、旧纠错和补全前缀，并要求更正词有足够的英文训练句支持。输入完整单词时优先使用词库和学习记录。较长的前缀在训练句词频差距足够大时会调整原有候选的顺序。 [生成条件](refine_english_model.py) · [crate-ci/typos 校对表](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT 许可](TYPOS-MIT.txt)
 
 ## English
 
@@ -34,4 +34,4 @@ Spellings come from the public-domain ENABLE2K list. A new word must appear in a
 
 ### Spelling corrections and completions
 
-Each added correction has one documented target in the keyboard dictionary, supported by distinct English training sentences. The build guards the existing dictionary, ENABLE2K spellings, correction keys, and completion prefixes. Complete words and learned selections keep their usual priority. Longer prefixes can reorder existing choices when there is a clear frequency difference in the training data. [Build rules](refine_english_model.py) · [crate-ci/typos word list](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT license](TYPOS-MIT.txt)
+Each added correction has one documented target in the keyboard dictionary, supported by distinct English training sentences. The build guards existing dictionary words and their apostrophe-free spellings, ENABLE2K spellings, correction keys, and completion prefixes. Complete words and learned selections keep their usual priority. Longer prefixes can reorder existing choices when there is a clear frequency difference in the training data. [Build rules](refine_english_model.py) · [crate-ci/typos word list](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT license](TYPOS-MIT.txt)

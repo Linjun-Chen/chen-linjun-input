@@ -84,7 +84,9 @@ def refine(reference, enable, corpus, typos, manifest, output):
     with ZipFile(reference) as package, ZipFile(enable) as valid_words:
         dictionary = {row[0].casefold() for name in ("en_dicts/en.dict.yaml", "en_dicts/en_ext.dict.yaml", DICTIONARY)
                       for row in table_rows(package, name)}
-        vocabulary = dictionary | set(valid_words.read("WORD.LST").decode("ascii").splitlines())
+        # Rime accepts the apostrophe-free code for existing contractions and possessives.
+        aliases = {word.replace("'", "") for word in dictionary if "'" in word}
+        vocabulary = dictionary | aliases | set(valid_words.read("WORD.LST").decode("ascii").splitlines())
         spelling = dict(table_rows(package, "lua/" + SPELLING))
         prefixes = {prefix: choices for prefix, *choices in table_rows(package, "lua/" + PREFIXES)}
         for name in (SPELLING, PREFIXES):
