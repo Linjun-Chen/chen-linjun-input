@@ -1,0 +1,56 @@
+cohort	id	kind	spoken	expected	language
+development	pause-div-1	formula	下一行算式是，三十八除，以二等于十九，写完看下页。	下一行算式是 38÷2=19，写完看下页。	zh
+development	pause-div-2	formula	算式是，四十五除，以二等于二十二点五，碰到小数单独写。	算式是 45÷2=22.5，碰到小数单独写。	zh
+development	pause-div-3	formula	公式是，负二十六除，以二等于负十三，观察正负号。	公式是 −26÷2=−13，观察正负号。	zh
+development	pause-div-4	formula	检查，算式是，七点八除，以二等于三点九，核对一下小数点。	检查，算式是 7.8÷2=3.9，核对一下小数点。	zh
+development	pause-mul-1	formula	先写，算式是，十二点五乘，以二等于二十五，抄在下面。	先写，算式是 12.5×2=25，抄在下面。	zh
+development	pause-mul-2	formula	公式是，负十六乘，以二等于负三十二，接着核对。	公式是 −16×2=−32，接着核对。	zh
+development	pause-mul-3	formula	算式是，三十一乘，以二等于六十二，记在空白处。	算式是 31×2=62，记在空白处。	zh
+development	pause-mul-4	formula	核对算式是，一点七五乘，以二等于三点五，记在草稿里。	核对算式是 1.75×2=3.5，记在草稿里。	zh
+development	mul-seven-1	formula	算式是，七十四乘以七等于五百一十八，接着检查各位。	算式是 74×7=518，接着检查各位。	zh
+development	mul-seven-2	formula	先核对算式是，三十六乘，以七等于二百五十二，随后翻页。	先核对算式是 36×7=252，随后翻页。	zh
+development	mul-seven-3	formula	算式是，六十八乘以七等于四百七十六，最后写日期。	算式是 68×7=476，最后写日期。	zh
+development	mul-seven-4	formula	先记算式是，十九乘，以七等于一百三十三，等会儿再签字。	先记算式是 19×7=133，等会儿再签字。	zh
+development	mul-seven-5	formula	公式是，负三十八乘以七等于负二百六十六，核对符号。	公式是 −38×7=−266，核对符号。	zh
+development	mul-seven-6	formula	公式是，六点五乘以七等于四十五点五，小数点留在中间。	公式是 6.5×7=45.5，小数点留在中间。	zh
+development	mul-six-1	formula	算式是，七十三乘，以六等于四百三十八，继续往下看。	算式是 73×6=438，继续往下看。	zh
+development	mul-five-1	formula	算式是，八十二乘，以五等于四百一十，注意下面一行。	算式是 82×5=410，注意下面一行。	zh
+development	mul-eight-1	formula	公式是，十四乘，以八等于一百一十二，看看草稿纸。	公式是 14×8=112，看看草稿纸。	zh
+development	div-seven-1	formula	算式是，三百零一除，以七等于四十三，接着核对位数。	算式是 301÷7=43，接着核对位数。	zh
+development	div-seven-2	formula	算式是，一百八十九除，以七等于二十七，再念一遍。	算式是 189÷7=27，再念一遍。	zh
+development	other-exponents	formula	算式是，七的平方等于四十九，然后标注平方。	算式是 7²=49，然后标注平方。	zh
+development	other-root	formula	算式是，根号八十一等于九，最后确认。	算式是 √81=9，最后确认。	zh
+development	other-variable	formula	公式是，艾克斯的平方加三等于十二，下一行解方程。	公式是 x²+3=12，下一行解方程。	zh
+development	ordinary-flour	control	记在笔记上，乘一两勺咖啡粉，每杯出两份。		zh
+development	ordinary-exercise	control	班长说除了那一两道题，剩下的都写完了。		zh
+development	ordinary-height	control	刚才液面上升了一截，乙组的数据等于上一次。		zh
+development	ordinary-name	control	上周齐胜和蒋艺琪一起等了四十七分钟。		zh
+development	ordinary-volume	control	记录里写了三十二升饮用水，另有七箱物资。		zh
+development	ordinary-mixed	control	今天用 Google Drive 同步项目词频，然后打开 VS Code。		zh
+development	ordinary-quote	control	你把他的话原样抄下来，写的是体积等于七十二升。		zh
+development	ordinary-division	control	除了一两份合同以外，其余文件都已经传上去了。		zh
+development	wrong-multiplication	control	这是故意写错的算式，公式是六十七乘以七等于四百六十八，原样保留。		zh
+development	wrong-division	control	记录这道错题，算式是八十四除，以二等于四十，原样抄。		zh
+development	blank-operand	control	公式是五十六乘以，后面留空，先写等于三百九十二。		zh
+development	label-with-two	control	公式是五十六乘，以二等于一百一十二，另一个公式是二十减十等于十。		zh
+development	literal-unit	control	记一下，公式是每桶容积乘桶数等于总量，七升不是七个桶。		zh
+development	literal-repeats	control	别改题面，算式是，十三乘两等于二十六，请照录这行。		zh
+development	heading-generic	control	解释一下上升以后是七号仓库，再写结果等于四百七十六。		zh
+acceptance	addition-card	formula	练习卡上的公式是二十一加十二等于三十三，纸张压在左下角。	练习卡上的公式是 21+12=33，纸张压在左下角。	zh
+acceptance	subtract-card	formula	算式是七十八减二十九等于四十九，答题卡还有四格空着。	算式是 78−29=49，答题卡还有四格空着。	zh
+acceptance	division-nine	formula	算式是一百四十四除以九等于十六，核对试卷编号。	算式是 144÷9=16，核对试卷编号。	zh
+acceptance	decimal-times	formula	算式是十二点四乘以五等于六十二，笔尖还有一点墨水。	算式是 12.4×5=62，笔尖还有一点墨水。	zh
+acceptance	negative-seven	formula	算式是负十二乘以七等于负八十四，旁边贴蓝色标签。	算式是 −12×7=−84，旁边贴蓝色标签。	zh
+acceptance	sign-and-amount	formula	算式是九十六除以三等于三十二，注意这里的印刷颜色。	算式是 96÷3=32，注意这里的印刷颜色。	zh
+acceptance	double-mark	formula	算式是二十四乘，以二等于四十八，竖线在中间。	算式是 24×2=48，竖线在中间。	zh
+acceptance	halves	formula	算式是五十六除，以二等于二十八，订书钉已经取掉了。	算式是 56÷2=28，订书钉已经取掉了。	zh
+acceptance	square-footer	formula	公式是六的平方等于三十六，答案用黑笔圈起来。	公式是 6²=36，答案用黑笔圈起来。	zh
+acceptance	cube-gloss	formula	公式是四的立方等于六十四，纸背还有个表格。	公式是 4³=64，纸背还有个表格。	zh
+acceptance	auscultation	formula	算式是五十四乘以七等于三百七十八，随后核对一遍。	算式是 54×7=378，随后核对一遍。	zh
+acceptance	seven-divisor	formula	公式是二百二十四除以七等于三十二，署名写在空白栏。	公式是 224÷7=32，署名写在空白栏。	zh
+acceptance	ordinary-size	control	会上说的是尺寸差了一两毫米，图纸背面已经标好了。		zh
+acceptance	ordinary-quantity	control	温度上升了七度，等于前一周的气温。		zh
+acceptance	ordinary-code-switch	control	等我打开 GitHub 的 pull request，把版本号填到右边。		zh
+acceptance	citation-wrong	control	照录这个错误的算式，公式是十四乘以七等于一百，后面继续写评语。		zh
+acceptance	keep-unit	control	公式是每只桶的容量乘桶的数量，七升要单独记录。		zh
+acceptance	continue-expression	control	接着念公式是四加五等于八，后面还有「再加一」。		zh
