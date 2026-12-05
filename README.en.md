@@ -4,11 +4,11 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.78 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.78/suishen-input-test-beta78-arm64.apk)** · [Install and test](unified/BETA-78.md#english) · [Windows offline dictation preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.78/suishen-input-windows-beta78-preview.zip)
+**[Download the isolated beta.79 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.79/suishen-input-test-beta79-arm64.apk)** · [Install and test](unified/BETA-79.md#english) · [Windows offline dictation preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.79/suishen-input-windows-beta79-preview.zip)
 
 In English prediction mode, type `is happy and`, press space, then tap `healthy`. Find the toggle under **Typing → Predict the next English word**.
 
-Type `depingfang` in Full Pinyin or `depkfh` in Xiaohe, then press Space to insert `²`. Under **123**, use the formula keys or tap **Superscript** or **Subscript** for multi-digit input such as `2⁻¹²` or `a₁₂`. To dictate subscripts, fractions and negative powers, hold Space, speak, and choose **Format**. Review the proposed changes together before applying a formula or number suggestion. [Math input](unified/BETA-78.md#english) · [Windows offline dictation](desktop/DICTATION.md#english)
+Type `depingfang` in Full Pinyin or `depkfh` in Xiaohe, then press Space to insert `²`. Under **123**, use the formula keys or tap **Superscript** or **Subscript** for multi-digit input such as `2⁻¹²` or `a₁₂`. To dictate subscripts, fractions and negative powers, hold Space, speak, and choose **Format**. Review the proposed changes together before applying a formula or number suggestion. [Math input](unified/BETA-79.md#english) · [Windows offline dictation](desktop/DICTATION.md#english)
 
 [Standard beta.27 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 

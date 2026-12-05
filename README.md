@@ -4,11 +4,11 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.78 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.78/suishen-input-test-beta78-arm64.apk)** · [安装和自测](unified/BETA-78.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.78/suishen-input-windows-beta78-preview.zip)
+**[下载 beta.79 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.79/suishen-input-test-beta79-arm64.apk)** · [安装和自测](unified/BETA-79.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.79/suishen-input-windows-beta79-preview.zip)
 
 切到英文联想模式，输入 `is happy and` 后按空格，可以点选 `healthy`。设置路径为「打字 → 英文下一词联想」。
 
-全拼打 `depingfang`，或小鹤双拼打 `depkfh`，按空格直接上屏 `²`。「123」可直接点平方、立方和根号。顶部的上标、下标可连续输入 `2⁻¹²` 和 `a₁₂`。长按空格口述后点「整理」，可生成分数、下标和负次方。出现「核对数字」时，可一起看清涉及的分数和数字，确认后应用。 [数学输入](unified/BETA-78.md) · [Windows 离线听写](desktop/DICTATION.md)
+全拼打 `depingfang`，或小鹤双拼打 `depkfh`，按空格直接上屏 `²`。「123」可直接点平方、立方和根号。顶部的上标、下标可连续输入 `2⁻¹²` 和 `a₁₂`。长按空格口述后点「整理」，可生成分数、下标和负次方。出现「核对数字」时，可一起看清涉及的分数和数字，确认后应用。 [数学输入](unified/BETA-79.md) · [Windows 离线听写](desktop/DICTATION.md)
 
 [beta.27 普通版](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
