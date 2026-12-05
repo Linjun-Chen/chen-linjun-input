@@ -692,9 +692,10 @@ final class SpokenFormula {
         VoicePhraseHints.Change correction = null;
         for (String reading : readings) {
             VoicePhraseHints.Change candidate = new VoicePhraseHints.Change(start, end, heard, reading);
-            if (checkEquality(formatExpression(span.replacing(text, candidate).trim())) != Equality.TRUE) continue;
+            String equation = checkedReading(span.replacing(text, candidate).trim(), Equality.TRUE);
+            if (equation == null) continue;
             if (correction != null) return null;
-            correction = candidate;
+            correction = span.needsBoundaryConfirmation ? span.replacement(text, equation, true) : candidate;
         }
         return correction;
     }

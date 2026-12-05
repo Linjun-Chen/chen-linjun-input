@@ -614,6 +614,8 @@ public final class DictationEditorTest {
                 "公式是 14×6=84，乘车票加在记事本里。"},
             {"算式是19加9等于28减号写在最后一页。", "算式是 19+9=28，减号写在最后一页。"},
             {"我写的算式是三点六除以二等于一点八标签正在重新排版。", "我写的算式是 3.6÷2=1.8，标签正在重新排版。"},
+            {"算式是10亿的平方等于121减号标在最后一列。", "算式是 11²=121，减号标在最后一列。"},
+            {"公式是八乘以1亿等于八十八，乘车凭条贴在背面。", "公式是 8×11=88，乘车凭条贴在背面。"},
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
             same("an inferred note boundary requires confirmation", example[0], draft.formatted);
@@ -639,6 +641,8 @@ public final class DictationEditorTest {
             "公式是六加八等于14和另一种写法都可以。",
             "算式是6加1等于7纸张压在桌上。另一个公式是三减二等于一。",
             "请原样照抄错例，公式是5加2等于7标签在上面。",
+            "算式是10亿的平方等于120减号标在最后一列。",
+            "算式是10亿的平方等于121平方米标签在最后一列。",
         }) {
             same("reject unit continuations, conflicting scope and literal notes / " + undecided, false,
                 DictationEditor.draft(undecided, null, "", true).formulaSuggestion);
