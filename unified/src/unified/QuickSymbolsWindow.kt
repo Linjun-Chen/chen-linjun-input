@@ -130,6 +130,13 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
                         "÷" -> t("除号（÷）", "Divide (÷)")
                         "±" -> t("正负号（±）", "Plus or minus (±)")
                         "π" -> t("圆周率（π）", "Pi (π)")
+                        "(" -> t("左括号", "Left parenthesis")
+                        ")" -> t("右括号", "Right parenthesis")
+                        "<" -> t("小于（<）", "Less than (<)")
+                        ">" -> t("大于（>）", "Greater than (>)")
+                        "≤" -> t("小于等于（≤）", "Less than or equal to (≤)")
+                        "≥" -> t("大于等于（≥）", "Greater than or equal to (≥)")
+                        "≠" -> t("不等于（≠）", "Not equal to (≠)")
                         more -> t("更多符号", "More symbols")
                         else -> null
                     }
@@ -143,12 +150,12 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
                 if (body.childCount > 0) topMargin = style.dp(2)
             })
         }
-        row(listOf("²", "³", "√", "×", "÷", "±", "π"))
+        row(listOf("²", "³", "√", "×", "÷", "±", "π", "≠"))
         row(if (InputOptions.englishPunctuation(context)) listOf(",", "?", "!", "'", "\"", "@", "#", "%")
             else listOf("，", "。", "？", "！", "、", "@", "#", "%"))
-        row(listOf("+", "1", "2", "3", "-"))
-        row(listOf("/", "4", "5", "6", ":"))
-        row(listOf(".", "7", "8", "9", "="))
+        row(listOf("(", "+", "1", "2", "3", "-", ")"))
+        row(listOf("<", "/", "4", "5", "6", ":", ">"))
+        row(listOf("≤", ".", "7", "8", "9", "=", "≥"))
         row(listOf("ABC", "␣", "0", "⌫", "↵", more)) { key ->
             when (key) {
                 "ABC" -> windows.attachWindow(KeyboardWindow)

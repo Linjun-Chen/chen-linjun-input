@@ -1,0 +1,32 @@
+id	cohort	language	kind	spoken	expected
+dev-ge	development	en	formula	Three is greater than or equal to two.	3≥2
+dev-ne	development	en	formula	Five does not equal six.	5≠6
+dev-bracket	development	zh	formula	左括号三加二右括号的平方。	(3+2)²
+limit-ge	acceptance	en	formula	Thirty two is greater than or equal to twenty one.	32≥21
+limit-le	acceptance	en	formula	Fifteen is less than or equal to eighteen.	15≤18
+limit-ge-root	acceptance	en	formula	Square root of nine is greater than or equal to three.	√9≥3
+limit-power	acceptance	en	formula	Seven squared is less than or equal to fifty.	7²≤50
+limit-ne	acceptance	en	formula	Seventeen does not equal twenty.	17≠20
+limit-ne-to	acceptance	en	formula	Fourteen is not equal to nineteen.	14≠19
+limit-equal	acceptance	en	formula	Six plus seven is equal to thirteen.	6+7=13
+limit-equal-bare	acceptance	en	formula	Twelve equal to twelve.	12=12
+limit-gt	acceptance	en	formula	Forty is greater than thirty eight.	40>38
+limit-lt	acceptance	en	formula	Eleven is less than twenty four.	11<24
+limit-negative	acceptance	en	formula	Negative six is less than or equal to negative two.	−6≤−2
+limit-chinese	acceptance	zh	formula	九不小于六。	9≥6
+limit-chinese-ne	acceptance	zh	formula	七的平方不等于四十八。	7²≠48
+limit-chinese-parentheses	acceptance	zh	formula	左括号二加四右括号的平方小于等于四十。	(2+4)²≤40
+limit-mixed-x	acceptance	mixed	formula	X 的平方大于或等于十六。	x²≥16
+limit-mixed-y	acceptance	mixed	formula	Y 下标二不等于六。	y₂≠6
+old-square	acceptance	zh	regression	得平方。	²
+old-english	acceptance	en	regression	Eight times two equals sixteen.	8×2=16
+old-fraction	acceptance	zh	regression	八分之三加四分之一。	3/8+1/4
+old-mixed	acceptance	mixed	regression	X 加二等于六。	x+2=6
+plain-size	acceptance	en	control	The file size is greater than or equal to three gigabytes.	-
+plain-score	acceptance	en	control	Fifteen is less than or equal to eighteen points on that scale.	-
+plain-quote	acceptance	en	control	Please keep the original wording. Five is not equal to three.	-
+plain-question	acceptance	en	control	Is six greater than or equal to four?	-
+plain-incomplete	acceptance	en	control	Six is greater than or equal to.	-
+plain-calendar	acceptance	zh	control	下午两点半开会，那份练习题先别发。	-
+plain-unit	acceptance	zh	control	房间面积大于等于十二平方米。	-
+plain-mixed	acceptance	mixed	control	请用 Google Drive 保存本次词频快照。	-

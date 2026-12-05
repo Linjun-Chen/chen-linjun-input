@@ -20,11 +20,16 @@ $directory = New-Item -Path $OutputDirectory -ItemType Directory
 $format = New-Object System.Speech.AudioFormat.SpeechAudioFormatInfo(16000,
     [System.Speech.AudioFormat.AudioBitsPerSample]::Sixteen,
     [System.Speech.AudioFormat.AudioChannel]::Mono)
-$voices = @(
+$chineseVoices = @(
     @{ Name = 'Microsoft Kangkang'; Rate = -1; Suffix = 1 }
     @{ Name = 'Microsoft Yaoyao'; Rate = 2; Suffix = 2 }
 )
+$englishVoices = @(
+    @{ Name = 'Microsoft David Desktop'; Rate = -1; Suffix = 1 }
+    @{ Name = 'Microsoft Zira Desktop'; Rate = 2; Suffix = 2 }
+)
 foreach ($case in $selected) {
+    $voices = if ($case.language -eq 'en') { $englishVoices } else { $chineseVoices }
     foreach ($voice in $voices) {
         $target = Join-Path $directory.FullName ('{0}-{1}.wav' -f $case.id, $voice.Suffix)
         if (Test-Path -LiteralPath $target) {

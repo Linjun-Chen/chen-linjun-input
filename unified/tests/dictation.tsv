@@ -145,6 +145,20 @@ math	two multiplied by 8	2×8
 math	ten divided by two equals five	10÷2=5
 math	negative two minus negative four	−2−(−4)
 math	x greater than 5	x>5
+math	x is greater than or equal to five.	x≥5
+math	Two is less than or equal to y₂.	2≤y₂
+math	Six does not equal seven.	6≠7
+math	A doesn’t equal B.	A≠B
+math	Six is not equal to y.	6≠y
+math	Four plus three is equal to seven.	4+3=7
+math	One equal to one.	1=1
+math	Y is less than x.	Y<x
+math	x is less than or equal to 四	x≤4
+math	x is greater than or equal to negative nine.	x≥−9
+math-guard	The file is greater than or equal to eight megabytes.	The file is greater than or equal to eight megabytes.
+math-guard	Nine is not equal to.	Nine is not equal to.
+math-guard	Two is greater than one is less than three.	Two is greater than one is less than three.
+math-guard	Is two greater than or equal to one?	Is two greater than or equal to one?
 math	呃，x 的平方。	x²
 math	x²加3	x²+3
 math-guard	普通话里的平方和立方都是数学词。	普通话里的平方和立方都是数学词。

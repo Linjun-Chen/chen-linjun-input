@@ -160,18 +160,26 @@ final class SpokenFormula {
     private static final Pattern MISHEARD_ONE_HUNDRED_MILLION = Pattern.compile("乘(?:"
         + CHINESE_OPERATOR_JOIN + "以)?[ \\t　]*(?:1|一)亿(?![" + REVIEW_NUMBER_CHARS + "])");
     private static final String ENGLISH_OPERATOR_JOIN = "(?:[ \\t]+|[ \\t]*" + PAUSE + ")";
+    private static final String OPTIONAL_IS = "(?:is" + ENGLISH_OPERATOR_JOIN + ")?";
+    private static final String EQUAL_TO = "equal" + ENGLISH_OPERATOR_JOIN + "to";
+    private static final String OR_EQUAL_TO = ENGLISH_OPERATOR_JOIN + "or" + ENGLISH_OPERATOR_JOIN + EQUAL_TO;
+    private static final String GREATER_THAN = OPTIONAL_IS + "greater" + ENGLISH_OPERATOR_JOIN + "than";
+    private static final String LESS_THAN = OPTIONAL_IS + "less" + ENGLISH_OPERATOR_JOIN + "than";
+    private static final String DOES_NOT_EQUAL = "(?:does" + ENGLISH_OPERATOR_JOIN + "not|doesn['’]t)"
+        + ENGLISH_OPERATOR_JOIN + "equal";
     private static final Pattern OPERATOR = Pattern.compile("(?:" + PAUSE + ")?(?:"
         + "(加上?|plus(?![A-Za-z])|[+＋])"
         + "|(减去?|減去?|minus(?![A-Za-z])|[-−－])"
         + "|(乘(?:" + CHINESE_OPERATOR_JOIN + "以)?|times(?![A-Za-z])|multiplied"
         + ENGLISH_OPERATOR_JOIN + "by(?![A-Za-z])|[×*])"
         + "|(除" + CHINESE_OPERATOR_JOIN + "以|divided" + ENGLISH_OPERATOR_JOIN + "by(?![A-Za-z])|÷)"
-        + "|(不等于|不等於|≠|!=)"
-        + "|(大于(?:或)?等于|大於(?:或)?等於|不小于|不小於|>=|≥)"
-        + "|(小于(?:或)?等于|小於(?:或)?等於|不大于|不大於|<=|≤)"
-        + "|(等于|等於|equals(?![A-Za-z])|[=＝])"
-        + "|(大于|大於|greater[ \\t]+than(?![A-Za-z])|>)"
-        + "|(小于|小於|less[ \\t]+than(?![A-Za-z])|<))"
+        + "|(不等于|不等於|(?:" + OPTIONAL_IS + "not" + ENGLISH_OPERATOR_JOIN + EQUAL_TO
+        + "|" + DOES_NOT_EQUAL + ")(?![A-Za-z])|≠|!=)"
+        + "|(大于(?:或)?等于|大於(?:或)?等於|不小于|不小於|" + GREATER_THAN + OR_EQUAL_TO + "(?![A-Za-z])|>=|≥)"
+        + "|(小于(?:或)?等于|小於(?:或)?等於|不大于|不大於|" + LESS_THAN + OR_EQUAL_TO + "(?![A-Za-z])|<=|≤)"
+        + "|(等于|等於|(?:equals|" + OPTIONAL_IS + EQUAL_TO + ")(?![A-Za-z])|[=＝])"
+        + "|(大于|大於|" + GREATER_THAN + "(?![A-Za-z])|>)"
+        + "|(小于|小於|" + LESS_THAN + "(?![A-Za-z])|<))"
         + "(?:[ \\t　]*" + PAUSE + ")?", Pattern.CASE_INSENSITIVE);
     private static final String OPERATORS = "+−×÷≠≥≤=><";
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
