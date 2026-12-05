@@ -1,4 +1,4 @@
-# English CC0 text from Tatoeba and authored examples.
+# Tatoeba training-corpus English completions.
 aar	aaron
 aaro	aaron
 aba	abandon
@@ -335,7 +335,7 @@ affordab	affordable
 affordabl	affordable
 afg	afghan	afghanistan
 afgh	afghan	afghanistan
-afgha	afghan	afghanistan
+afgha	afghanistan	afghan
 afghan	afghanistan
 afghani	afghanistan
 afghanis	afghanistan
@@ -461,7 +461,7 @@ allegati	allegations
 allegatio	allegations
 allegation	allegations
 allege	alleged
-aller	allergies	allergic
+aller	allergic	allergies
 allerg	allergic	allergies
 allergi	allergic	allergies
 allergie	allergies
@@ -595,8 +595,8 @@ amsterd	amsterdam
 amsterda	amsterdam
 ana	analysts	analysis	analyzed
 anal	analysts	analysis	analyzed
-analy	analysts	analysis	analyzed
-analys	analysts	analysis
+analy	analysis	analysts	analyzed
+analys	analysis	analysts
 analysi	analysis
 analyst	analysts
 analyz	analyzed	analyzes
@@ -775,8 +775,8 @@ apply	applying
 applyi	applying
 applyin	applying
 appo	appointed	appointment
-appoi	appointed	appointment
-appoin	appointed	appointment
+appoi	appointment	appointed
+appoin	appointment	appointed
 appoint	appointed	appointment
 appointe	appointed
 appointm	appointment
@@ -1047,7 +1047,7 @@ attra	attract	attraction	attractive
 attrac	attract	attraction	attractive
 attract	attraction	attractive	attracted
 attracte	attracted
-attracti	attraction	attractive	attracting
+attracti	attractive	attraction	attracting
 attractin	attracting
 attractio	attraction
 attractiv	attractive
@@ -1897,7 +1897,7 @@ carol	carolina
 caroli	carolina
 carolin	carolina
 carr	carry	carriage
-carri	carries	carried	carriage
+carri	carried	carries	carriage
 carria	carriage
 carriag	carriage
 carrie	carries	carried
@@ -2372,7 +2372,7 @@ col	color	cold	college
 cold	colder
 colde	colder
 coll	college	collect	collection
-colla	collaborate	collaboration	collapse
+colla	collapse	collaborate	collaboration
 collab	collaborate	collaboration	collaborative
 collabo	collaborate	collaboration	collaborative
 collabor	collaborate	collaboration	collaborative
@@ -2418,7 +2418,7 @@ colour	coloured
 coloure	coloured
 colu	columns	columbia	columbus
 colum	columns	columbia	columbus
-columb	columbia	columbus
+columb	columbus	columbia
 columbi	columbia
 columbu	columbus
 column	columns
@@ -2776,7 +2776,7 @@ consumpt	consumption
 consumpti	consumption
 consumptio	consumption
 cont	continue	control	contain
-conta	contain	contact	containers
+conta	contact	contain	containers
 contac	contact
 contai	contain	containers
 contain	contains	contained	containing
@@ -2864,7 +2864,7 @@ conversio	conversion
 convert	converted	converts
 converte	converted
 convi	convince	conviction	convicted
-convic	conviction	convicted
+convic	convicted	conviction
 convict	conviction	convicted
 convicte	convicted
 convicti	conviction
@@ -3278,10 +3278,10 @@ defendi	defending
 defendin	defending
 defens	defense
 defi	define	definition	definitely
-defin	define	definition	definitely
+defin	definitely	define	definition
 define	defined	defines
-defini	definition	definitely
-definit	definition	definitely
+defini	definitely	definition
+definit	definitely	definition
 definite	definitely
 definitel	definitely
 definiti	definition
@@ -3402,8 +3402,8 @@ deriv	derived
 derive	derived
 des	design	despite	describe
 desc	describe	description	descendants
-desce	descendants	descend	descent
-descen	descendants	descend	descent
+desce	descent	descendants	descend
+descen	descent	descendants	descend
 descend	descendants
 descenda	descendants
 descendan	descendants
@@ -3644,8 +3644,8 @@ disable	disabled
 disag	disagree
 disagr	disagree
 disagre	disagree
-disap	disappear	disappointed
-disapp	disappear	disappointed
+disap	disappointed	disappear
+disapp	disappointed	disappear
 disappe	disappear
 disappea	disappear
 disappear	disappeared
@@ -4120,8 +4120,8 @@ elepha	elephant
 elephan	elephant
 elephant	elephants
 elev	elevation	elevate	eleven
-eleva	elevation	elevate	elevator
-elevat	elevation	elevate	elevator
+eleva	elevator	elevation	elevate
+elevat	elevator	elevation	elevate
 elevate	elevated
 elevati	elevation
 elevatio	elevation
@@ -4780,7 +4780,7 @@ faciliti	facilities
 facilitie	facilities
 facin	facing
 fact	factor	facts	factory
-facto	factor	factory
+facto	factory	factor
 factor	factory	factors
 factori	factories
 factorie	factories
@@ -5324,7 +5324,7 @@ fungu	fungus
 funn	funny
 fur	further	furry	furnished
 furn	furnished	furniture
-furni	furnished	furniture
+furni	furniture	furnished
 furnis	furnished
 furnish	furnished
 furnishe	furnished
@@ -6217,7 +6217,7 @@ importa	important	importance
 importan	important	importance
 importanc	importance
 importe	imported
-impos	impose	impossible
+impos	impossible	impose
 impose	imposed
 imposi	imposing
 imposin	imposing
@@ -6437,7 +6437,7 @@ inhabita	inhabitants
 inhabitan	inhabitants
 inhabitant	inhabitants
 inhe	inherently	inherited
-inher	inherently	inherited
+inher	inherited	inherently
 inhere	inherently
 inheren	inherently
 inherent	inherently
@@ -6462,7 +6462,7 @@ injecte	injected
 injecti	injection
 injectio	injection
 inju	injury	injured
-injur	injury	injured
+injur	injured	injury
 injure	injured
 injuri	injuries
 injurie	injuries
@@ -6511,7 +6511,7 @@ insta	install	instance	instantly
 instal	install
 install	installed
 installe	installed
-instan	instance	instantly
+instan	instantly	instance
 instanc	instance
 instance	instances
 instant	instantly
@@ -6539,7 +6539,7 @@ instrume	instrument
 instrumen	instrument
 instrument	instruments
 insu	insurance	insulin	insult
-insul	insulin	insult	insulation
+insul	insult	insulin	insulation
 insula	insulation
 insulat	insulation
 insulati	insulation
@@ -7287,7 +7287,7 @@ listenin	listening
 lit	little	literal	litter
 lite	literal	literature	literary
 liter	literal	literature	literary
-litera	literal	literature	literary
+litera	literature	literal	literary
 literal	literally
 literall	literally
 literar	literary
@@ -8433,9 +8433,9 @@ obvious	obviously
 obviousl	obviously
 occ	occur	occurred	occupation
 occa	occasional	occasion
-occas	occasional	occasion
-occasi	occasional	occasion
-occasio	occasional	occasion
+occas	occasion	occasional
+occasi	occasion	occasional
+occasio	occasion	occasional
 occasion	occasional
 occasiona	occasional
 occasional	occasionally
@@ -8461,16 +8461,16 @@ octobe	october
 odd	odds
 off	official	offer	office
 offe	offer	offenders	offended
-offen	offenders	offended
+offen	offended	offenders
 offend	offenders	offended
-offende	offenders	offended
+offende	offended	offenders
 offender	offenders
 offer	offered	offers	offering
 offere	offered
 offeri	offering
 offerin	offering
 offi	official	office	officer
-offic	official	office	officer
+offic	office	official	officer
 office	officer	offices
 officer	officers
 offici	official
@@ -8560,10 +8560,10 @@ opportuni	opportunity
 opportunit	opportunity
 opportuniti	opportunities
 opportunitie	opportunities
-oppos	opposition	oppose	opposite
+oppos	opposite	opposition	oppose
 oppose	opposed
-opposi	opposition	opposite
-opposit	opposition	opposite
+opposi	opposite	opposition
+opposit	opposite	opposition
 oppositi	opposition
 oppositio	opposition
 oppr	oppression
@@ -8576,9 +8576,9 @@ opt	option	optimism	optical
 opti	option	optimism	optical
 optic	optical
 optica	optical
-optim	optimism	optimistic
-optimi	optimism	optimistic
-optimis	optimism	optimistic
+optim	optimistic	optimism
+optimi	optimistic	optimism
+optimis	optimistic	optimism
 optimist	optimistic
 optimisti	optimistic
 optio	option
@@ -8695,7 +8695,7 @@ overdos	overdose
 overh	overhead
 overhe	overhead
 overhea	overhead
-overl	overlap	overlooking	overlooked
+overl	overlooked	overlap	overlooking
 overla	overlap
 overlo	overlooking	overlooked
 overloo	overlooking	overlooked
@@ -8706,7 +8706,7 @@ overlookin	overlooking
 overs	overseas
 overse	overseas
 oversea	overseas
-overw	overwhelming	overweight
+overw	overweight	overwhelming
 overwe	overweight
 overwei	overweight
 overweig	overweight
@@ -8832,9 +8832,9 @@ partia	partially
 partial	partially
 partiall	partially
 partic	particular	particle	participants
-partici	participants	participate
-particip	participants	participate
-participa	participants	participate
+partici	participate	participants
+particip	participate	participants
+participa	participate	participants
 participan	participants
 participant	participants
 participat	participate
@@ -9066,7 +9066,7 @@ philadel	philadelphia
 philadelp	philadelphia
 philadelph	philadelphia
 philadelphi	philadelphia
-phili	philip	philippines
+phili	philippines	philip
 philip	philippines
 philipp	philippines
 philippi	philippines
@@ -9169,7 +9169,7 @@ plain	plains
 plan	plant	planet	plans
 plane	planet	planes
 planet	planets
-plann	planned	planning
+plann	planning	planned
 planne	planned
 planni	planning
 plannin	planning
@@ -9783,7 +9783,7 @@ punctuat	punctuation
 punctuati	punctuation
 punctuatio	punctuation
 puni	punishment	punished
-punis	punishment	punished
+punis	punished	punishment
 punish	punishment	punished
 punishe	punished
 punishm	punishment
@@ -10124,7 +10124,7 @@ rel	religion	release	related
 rela	related	relative	relationship
 relat	related	relative	relationship
 relate	related
-relati	relative	relationship	relations
+relati	relationship	relative	relations
 relatio	relationship	relations
 relation	relationship	relations
 relations	relationship
@@ -10265,9 +10265,9 @@ repti	reptiles
 reptil	reptiles
 reptile	reptiles
 repu	republican	republic	reputation
-repub	republican	republic
-republ	republican	republic
-republi	republican	republic
+repub	republic	republican
+republ	republic	republican
+republi	republic	republican
 republic	republican
 republica	republican
 republican	republicans
@@ -10294,9 +10294,9 @@ resc	rescue
 rescu	rescue
 rescue	rescued
 rese	researcher	research	reserve
-resea	researcher	research
-resear	researcher	research
-researc	researcher	research
+resea	research	researcher
+resear	research	researcher
+researc	research	researcher
 research	researcher
 researche	researcher
 researcher	researchers
@@ -10737,7 +10737,7 @@ schoo	school
 school	schools
 sci	scientist	science	scientific
 scie	scientist	science	scientific
-scien	scientist	science	scientific
+scien	science	scientist	scientific
 scienc	science
 science	sciences
 scient	scientist	scientific
@@ -11865,7 +11865,7 @@ supporte	supported	supporters
 supporter	supporters
 supporti	supporting
 supportin	supporting
-suppos	suppose	supposed
+suppos	supposed	suppose
 suppose	supposed
 supposed	supposedly
 supposedl	supposedly
@@ -11900,9 +11900,9 @@ surprisin	surprising
 surprising	surprisingly
 surprisingl	surprisingly
 surr	surrounding	surrounded
-surro	surrounding	surrounded
-surrou	surrounding	surrounded
-surroun	surrounding	surrounded
+surro	surrounded	surrounding
+surrou	surrounded	surrounding
+surroun	surrounded	surrounding
 surround	surrounding	surrounded
 surrounde	surrounded
 surroundi	surrounding
@@ -12236,7 +12236,7 @@ theorie	theories
 ther	there	therapy	therefore
 thera	therapy	therapist
 therap	therapy	therapist
-therapi	therapies	therapist
+therapi	therapist	therapies
 therapie	therapies
 therapis	therapist
 there	therefore
@@ -12517,7 +12517,7 @@ traumati	traumatic
 trav	travel	traveler	travelling
 trave	travel	traveler	travelling
 travel	travels	traveling	traveler
-travele	traveler	traveled
+travele	traveled	traveler
 traveler	travelers
 traveli	traveling
 travelin	traveling
@@ -13189,8 +13189,8 @@ warrio	warrior
 was	washington	waste	wash
 wash	washington	washed	washing
 washe	washed
-washi	washington	washing
-washin	washington	washing
+washi	washing	washington
+washin	washing	washington
 washing	washington
 washingt	washington
 washingto	washington
@@ -13414,7 +13414,7 @@ woode	wooden
 wor	work	world	word
 word	words
 work	works	working	worker
-worke	worker	worked
+worke	worked	worker
 worker	workers
 workf	workforce
 workfo	workforce

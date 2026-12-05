@@ -132,8 +132,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10082"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.82"'),
+        ("versionCode = 20261101", "versionCode = 10083"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.83"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -641,6 +641,7 @@ def apply_overlay(source, output):
     shutil.copy2(continuation, app / "assets" / continuation.name)
     (app / "assets/licenses").mkdir(exist_ok=True)
     shutil.copy2(HERE / "ENGLISH-CONTINUATION.md", app / "assets/licenses/ENGLISH-CONTINUATION.md")
+    shutil.copy2(HERE / "TYPOS-MIT.txt", app / "assets/licenses/TYPOS-MIT.txt")
     for corpus in ("ime-selftest.tsv", "ime-holdout.tsv", "ime-holdout-v2.tsv",
                    "ime-inline-mixed.tsv", "voice-v1.tsv"):
         shutil.copy2(HERE / "res-selftest" / corpus, app / "assets" / corpus)

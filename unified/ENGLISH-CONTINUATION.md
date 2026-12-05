@@ -16,6 +16,10 @@
 python unified/build_english_exact.py BETA81.apk enable2k.zip eng_sentences.tsv.bz2 expanded.dict.yaml
 ```
 
+## 英文拼写纠错和补全
+
+纠错补充表筛选有单一更正拼写、能在词库里找到的条目。生成时核对 ENABLE2K、现有词条、旧纠错和补全前缀，并要求更正词有足够的英文训练句支持。输入完整单词时优先使用词库和学习记录。较长的前缀在训练句词频差距足够大时会调整原有候选的顺序。 [生成条件](refine_english_model.py) · [crate-ci/typos 校对表](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT 许可](TYPOS-MIT.txt)
+
 ## English
 
 In English mode the candidate bar offers up to three next words after you commit a word. Tap a suggestion to insert it, or keep typing for regular spelling and completion. To turn this off, go to **Typing → Predict the next English word**.
@@ -27,3 +31,7 @@ Verify the English export against the manifest, then run `python unified/build_e
 ### English dictionary coverage
 
 Spellings come from the public-domain ENABLE2K list. A new word must appear in at least 24 distinct Tatoeba training sentences. Selection excludes existing spellings, keys covered by replacement rules, and both held-out folds. The counts determine eligibility. Existing dictionary weights and learned choices continue to apply. Use the command above to reproduce the dictionary. It checks all three inputs by SHA-256. [Pinned ENABLE2K archive](https://github.com/en-wl/wordlist/blob/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip) · [Tatoeba contributors and licenses](https://tatoeba.org/en/downloads)
+
+### Spelling corrections and completions
+
+Each added correction has one documented target in the keyboard dictionary, supported by distinct English training sentences. The build guards the existing dictionary, ENABLE2K spellings, correction keys, and completion prefixes. Complete words and learned selections keep their usual priority. Longer prefixes can reorder existing choices when there is a clear frequency difference in the training data. [Build rules](refine_english_model.py) · [crate-ci/typos word list](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT license](TYPOS-MIT.txt)
