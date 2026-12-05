@@ -25,6 +25,7 @@ public final class DictationEditorTest {
         }
         formulaSuggestions();
         formulaHeadings();
+        formulaNotes();
         spokenNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
@@ -297,6 +298,67 @@ public final class DictationEditorTest {
                 DictationEditor.draft(control, null, "", true).formulaSuggestion);
         }
         same("literal mode disables the review", false, DictationEditor.draft(raw, null, "", false).formulaSuggestion);
+    }
+
+    private static void formulaNotes() {
+        String joined = "记到第三行方程式6的平方等于36下一行留空。";
+        String readable = "记到第三行方程式 6²=36，下一行留空。";
+        DictationEditor.Draft note = DictationEditor.draft(joined, null, "", true);
+        same("joined note preserves the raw draft", joined, note.raw);
+        same("the ordinary equation label is preserved", readable, note.formatted);
+        same("formatting the note twice preserves its new boundary", readable,
+            DictationEditor.draft(readable, null, "", true).formatted);
+        same("pause before the follow-up instruction", "这一题算式是 2+9=11，把结果圈起来。",
+            DictationEditor.draft("这一题算式是2，加上九等于11，把结果圈起来。", null, "", true).formatted);
+        same("missing punctuation after a variable equation", "板书公式是 x+1=2，下一步请检查。",
+            DictationEditor.draft("板书公式是x加一等于二下一步请检查。", null, "", true).formatted);
+        same("keep a unit inside the sentence", "这条公式是二的平方等于四平方厘米下一行留空。",
+            DictationEditor.draft("这条公式是二的平方等于四平方厘米下一行留空。", null, "", true).formatted);
+        same("complete mistaken heading and retain a joined instruction",
+            "算式是 7²=49，下一行写验算。", accept(DictationEditor.draft(
+                "算式十七的平方等于四十九下一行写验算。", null, "", true), 0));
+
+        String asr = "再记一遍，算式是1减去-四等于14，接着核对符号。";
+        DictationEditor.Draft before = DictationEditor.draft(asr, null, "", true);
+        same("math reviews a uniquely conflicting number", true, before.canReviewNumbers());
+        same("formula is unchanged while waiting for review",
+            "再记一遍，算式是 1−(−4)=14，接着核对符号。", before.formatted);
+        DictationEditor.Draft checked = before.withNumberReview("再记一遍算式是十减去负四等于十四接着核对符号");
+        same("the acoustically confirmed value is a suggestion", true, checked.numberSuggestion);
+        same("the (possibly incorrect) raw transcript is unchanged", asr, checked.raw);
+        same("only the confirmed operand changes", "再记一遍，算式是 10−(−4)=14，接着核对符号。", accept(checked, 0));
+        same("a changed operator invalidates a number suggestion", before,
+            before.withNumberReview("再记一遍，算式是十加四等于十四，接着核对符号。"));
+        same("a number without a second reading remains as heard", before, before.withNumberReview(""));
+        same("a number review leaves deliberate errors alone", false, DictationEditor.draft(
+            "保留错例：" + asr, null, "", true).canReviewNumbers());
+        same("a valid identity does not request a second voice decode", false, DictationEditor.draft(
+            "笔记里算式是一乘以十等于十。", null, "", true).canReviewNumbers());
+        same("multiple possible short-number edits remain unconfirmed", false, DictationEditor.draft(
+            "这里列算式是一加一等于十一。", null, "", true).canReviewNumbers());
+
+        DictationEditor.Draft eleven = DictationEditor.draft(
+            "这一道题的算式是10亿的平方等于121。再看下一题。", null, "", true);
+        same("a literal billion can be written without accepting the suggestion",
+            "这一道题的算式是 1000000000²=121。再看下一题。", eleven.formatted);
+        same("a supported equation justifies asking about 十一", "10亿 → 十一", eleven.suggestions().get(0).label());
+        same("manual confirmation restores the numeral 十一",
+            "这一道题的算式是 11²=121。再看下一题。", accept(eleven, 0));
+        same("the second literal magnitude is also safe to query", "题目算式是 11³=1331。下一行留空。",
+            accept(DictationEditor.draft("题目算式是1亿的立方等于1331。下一行留空。", null, "", true), 0));
+        same("review a standalone number after 乘以", "5007×1=5007",
+            accept(DictationEditor.draft("5007乘1亿等于5007。", null, "", true), 0));
+        same("format a literal billion with lower place values",
+            "算式是 1000000011+1=1000000012", DictationEditor.draft(
+                "算式是十亿零十一加一等于10亿零十二", null, "", true).formatted);
+        for (String control : new String[] {
+            "算式是十亿加一等于十亿零一。", "把错例照录，算式是十亿的平方等于一百二十一。",
+            "普通预算是十亿元。", "算式是十亿的平方等于122。", "算式是十亿减去十亿等于零。",
+            "公式是110亿乘三等于三十三。", "「算式是10亿的平方等于121」",
+        }) {
+            same("preserve a literal large number / " + control, false,
+                DictationEditor.draft(control, null, "", true).formulaSuggestion);
+        }
     }
 
     private static void spokenNumberReview() {
