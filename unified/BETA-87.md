@@ -21,7 +21,7 @@
 
 | 公式样本 | Android | Windows |
 | --- | --- | --- |
-| 132 条历史公式 | 113/116 → 116/116 | 113/116 → 116/116 |
+| 116 条两端共有的历史公式 | 113/116 → 116/116 | 113/116 → 116/116 |
 | 36 条本轮新公式 | 17/36 → 24/36 | 15/36 → 22/36 |
 | 20 条代码封版后录制的公式 | — | 7/20 → 16/20 |
 
@@ -39,4 +39,4 @@ After adding an offline speech pack, hold Space to dictate. Check the raw draft 
 
 Unzip the Windows preview and select a local speech model. **Ctrl+Alt+R** starts or stops recording and **Ctrl+Alt+D** inserts the reviewed text in supported editors. Use **Copy** in other editors. The devices process audio locally and exchange Chinese and English learning snapshots through a dedicated Drive folder. USB exchange also works with a phone that has no Google account. Five local snapshot tests passed. [Windows and Drive setup](../desktop/DICTATION.md#english)
 
-With matched, silent PCM, beta.86 to beta.87 scored 113/116 → 116/116 on 132 historical equations and 17/36 → 24/36 on 36 new equations on Android. Windows scored 113/116 → 116/116 and 15/36 → 22/36 on the same sets, plus 7/20 → 16/20 on 20 equations recorded after the source was frozen. All 12 Android keyboard checks started with empty learning data. The 6 new second-pass suggestions took a median of 1.68 s after tapping **Format**. Four Windows GUI checks covered draft, confirmation, insertion, undo and restoration. Physical microphones and background sync on a signed-in phone are pending. [Recording prompts and expected equations](tests/dictation-b87-pcm.tsv)
+With matched, silent PCM, beta.86 to beta.87 scored 113/116 → 116/116 on 116 shared historical equations and 17/36 → 24/36 on 36 new equations on Android. Windows scored 113/116 → 116/116 and 15/36 → 22/36 on the same sets, plus 7/20 → 16/20 on 20 equations recorded after the source was frozen. All 12 Android keyboard checks started with empty learning data. The 6 new second-pass suggestions took a median of 1.68 s after tapping **Format**. Four Windows GUI checks covered draft, confirmation, insertion, undo and restoration. Physical microphones and background sync on a signed-in phone are pending. [Recording prompts and expected equations](tests/dictation-b87-pcm.tsv)
