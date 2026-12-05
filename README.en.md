@@ -4,11 +4,11 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.75 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.75/suishen-input-test-beta75-arm64.apk)** · [Install and test](unified/BETA-75.md#english)
+**[Download the isolated beta.76 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.76/suishen-input-test-beta76-arm64.apk)** · [Install and test](unified/BETA-76.md#english) · [Windows offline dictation preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.76/suishen-input-windows-beta76-preview.zip)
 
 In English prediction mode, type `is happy and`, press space, then tap `healthy`. Find the toggle under **Typing → Predict the next English word**.
 
-Type `depingfang` in Full Pinyin or `depkfh` in Xiaohe, then press space to insert `²`. Under **123**, use the formula keys or tap **Superscript** or **Subscript** for multi-digit input such as `2⁻¹²` or `a₁₂`. To dictate subscripts, fractions and negative powers, hold space, speak, and choose **Format**. Review any proposed correction before choosing **Apply this suggestion**. [Math input](unified/BETA-75.md#english) · [Windows offline dictation](desktop/DICTATION.md#english)
+Type `depingfang` in Full Pinyin or `depkfh` in Xiaohe, then press space to insert `²`. Under **123**, use the formula keys or tap **Superscript** or **Subscript** for multi-digit input such as `2⁻¹²` or `a₁₂`. To dictate subscripts, fractions and negative powers, hold space, speak, and choose **Format**. Review any proposed correction before choosing **Apply this suggestion**. [Math input](unified/BETA-76.md#english) · [Windows offline dictation](desktop/DICTATION.md#english)
 
 [Standard beta.27 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk) · [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
@@ -28,7 +28,7 @@ Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with
 
 ## Start typing in two steps
 
-1. Open `suishen-input-test-beta75-arm64.apk` from your phone’s file manager and follow Android’s installation prompts.
+1. Open `suishen-input-test-beta76-arm64.apk` from your phone’s file manager and follow Android’s installation prompts.
 2. Open Suishen Input and tap **Enable Suishen Input**. Switch it on in Android settings, return to the app, and select Suishen Input from the keyboard list. Once the dictionary is ready, type `nihao` in **Practice** and select 你好.
 
 ## Add offline packs
@@ -49,7 +49,7 @@ Allow about 3 GB of storage to import all packs. If a ZIP copied by USB is missi
 - **Language and dark mode**　Under **Advanced → App language and privacy → App language**, choose English, 简体中文, or Device language. The app follows the phone's light or dark mode. Tap **中/英** for direct English typing, or open **Tools → Input mode** for English suggestions.
 - **Switch back to your usual keyboard**　Tap **Switch keyboard** in the app or open Android’s keyboard picker.
 - **Update an existing installation**　Open the new APK and tap **Update** if its package name and signature match. Back up learned words, phrases and terms under **Sync** before updating. If Android reports a signature conflict, verify the source and signature before migrating. beta.27 is a debug-signed beta built from public dictionary sources.
-- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta75-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta75-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta75-arm64.apk`. [Beta.75 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.75/SHA256SUMS.txt) · [Optional pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta76-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta76-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta76-arm64.apk`. [Beta.76 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.76/SHA256SUMS.txt) · [Optional pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **Sync learned words with a computer**　Windows supports USB exchange and Drive testing. Rime snapshots can also be exchanged manually on other desktop systems. [Windows USB setup](desktop/WINDOWS.en.md) · [Drive setup](desktop/DICTATION.md#english)
 
 [Build from source](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [Components and licenses](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
