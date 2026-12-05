@@ -198,7 +198,7 @@ class TranscriptFormatter:
     def preview(self, text, rehear=None, rehear_multiplier=None):
         self.prepare()
         formatted, suggested, eligible, multiplier = self.review("--review", text)
-        for listen in (rehear, rehear_multiplier if multiplier else None):
+        for listen in (rehear_multiplier if multiplier else None, rehear):
             if suggested is not None or not eligible:
                 break
             spoken = listen() if listen is not None else ""

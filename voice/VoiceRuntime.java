@@ -82,9 +82,10 @@ final class VoiceRuntime {
     void reviewNumber(File directory, String language, float[] samples, File multiplierModel,
             Predicate<String> corroborates, Consumer<String> result) {
         worker.execute(() -> {
-            String heard = VoiceEngine.decodeNumberReview(directory, language, samples);
-            if (multiplierModel != null && !corroborates.test(heard)) {
-                heard = VoiceEngine.decodeNumberReview(multiplierModel, VoiceEngine.NUMBER_REVIEW, samples);
+            String heard = multiplierModel == null ? ""
+                : VoiceEngine.decodeNumberReview(multiplierModel, VoiceEngine.NUMBER_REVIEW, samples);
+            if (multiplierModel == null || !corroborates.test(heard)) {
+                heard = VoiceEngine.decodeNumberReview(directory, language, samples);
             }
             result.accept(heard);
         });

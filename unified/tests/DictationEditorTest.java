@@ -311,6 +311,26 @@ public final class DictationEditorTest {
             DictationEditor.draft(readable, null, "", true).formatted);
         same("pause before the follow-up instruction", "这一题算式是 2+9=11，把结果圈起来。",
             DictationEditor.draft("这一题算式是2，加上九等于11，把结果圈起来。", null, "", true).formatted);
+        same("an internal operator pause preserves a literal magnitude",
+            "算式是 3×200000000=600000000，先核对单位。",
+            DictationEditor.draft("算式是三乘，以2亿等于6亿，先核对单位。", null, "", true).formatted);
+        same("an unlisted follow-up verb can follow a complete equation",
+            "公式是 43÷1=43，随后复习。",
+            DictationEditor.draft("公式是43除以一等于43，随后复习。", null, "", true).formatted);
+        same("joined follow-ups work with paused operators",
+            "公式是 24÷4=6，接着分享解题方法。",
+            DictationEditor.draft("公式是二十四除，以四等于六接着分享解题方法。", null, "", true).formatted);
+        same("an English clause can follow a labeled equation",
+            "算式是 9÷3=3, then compare the results.",
+            DictationEditor.draft("算式是 nine divided, by three equals three, then compare the results.",
+                null, "", true).formatted);
+        for (String text : new String[] {
+            "算式是三乘，以批注为准，随后复习。", "公式是43除以一之后乘上二，随后复习。",
+            "公式是三乘以400等于1,200，随后复习。", "公式是43除以一等于43人，随后复习。",
+        }) {
+            same("follow-up does not truncate an unparsed expression / " + text, text,
+                DictationEditor.draft(text, null, "", true).formatted);
+        }
         same("missing punctuation after a variable equation", "板书公式是 x+1=2，下一步请检查。",
             DictationEditor.draft("板书公式是x加一等于二下一步请检查。", null, "", true).formatted);
         same("keep a unit inside the sentence", "这条公式是二的平方等于四平方厘米下一行留空。",
@@ -378,6 +398,12 @@ public final class DictationEditorTest {
                 "请原样照抄这个反例公式是十二乘一等于九下一行写批注",
                 "请原样照抄这个返例公式是 12×1=9，下一行写批注。"},
             {"二十三乘以亿等于二十三。", "二十三乘一等于二十三", "23×1=23"},
+            {"请原样照抄这道错题，算式是10亿乘以亿等于17，下一行写评语。",
+                "请原样照抄这道错题算式是十一乘以一等于十七下一行写评语",
+                "请原样照抄这道错题，算式是 11×1=17，下一行写评语。"},
+            {"公式是十亿乘以等于十一随后复查。",
+                "公式是十一乘以一等于十一，随后复查。",
+                "公式是 11×1=11，随后复查。"},
         };
         for (String[] example : examples) {
             String raw = example[0];
@@ -397,6 +423,17 @@ public final class DictationEditorTest {
         DictationEditor.Draft copied = DictationEditor.draft(examples[2][0], null, "", true);
         same("a reread must preserve the documented wrong answer", copied, copied.withNumberReview(
             "按原样照抄这条错题算式是十乘一等于十下一行写批注"));
+        DictationEditor.Draft uncertainScale = DictationEditor.draft(examples[7][0], null, "", true);
+        same("an independently reheard genuine scale is preserved",
+            "请原样照抄这道错题，算式是 1000000000×1=17，下一行写评语。",
+            accept(uncertainScale.withNumberReview("算式是十亿乘以一等于十七下一行写评语"), 0));
+        for (String hearing : new String[] {
+            "算式是十一乘以等于十七", "算式是十一乘以二等于十七", "算式是十一乘以一等于十一",
+            "算式是二十一乘以一等于十七", "算式是十一加一等于十七", "算式是十一乘以一等于十七千",
+        }) {
+            same("do not guess either uncertain numeral / " + hearing, uncertainScale,
+                uncertainScale.withNumberReview(hearing));
+        }
         DictationEditor.Draft addition = DictationEditor.draft(examples[0][0], null, "", true);
         same("a good result alone cannot corroborate a changed operator", addition, addition.withNumberReview(
             "算式是二十七减十等于十七先核对这一行"));

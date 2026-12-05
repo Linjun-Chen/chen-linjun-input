@@ -65,7 +65,7 @@ class DictationWindowsTest(unittest.TestCase):
 
 
 class DictationFormatterSessionTest(unittest.TestCase):
-    def test_multiplier_reread_only_runs_when_the_first_review_cannot_confirm(self):
+    def test_multiplier_reread_uses_the_independent_model_first(self):
         original = "算式是16乘以等于16"
         expected = "算式是 16×1=16"
         for eligible, multiplier, first_suggestion in (
@@ -78,8 +78,8 @@ class DictationFormatterSessionTest(unittest.TestCase):
                            (original, expected, False, False)]
                 with patch.object(formatter, "prepare"), patch.object(formatter, "review", side_effect=answers):
                     _, suggestion = formatter.preview(original, offline_review, multiplier_review)
-                self.assertEqual(offline_review.call_count, int(eligible))
-                self.assertEqual(multiplier_review.call_count, int(multiplier and first_suggestion is None))
+                self.assertEqual(multiplier_review.call_count, int(multiplier and eligible))
+                self.assertEqual(offline_review.call_count, int(eligible and (not multiplier or first_suggestion is None)))
                 self.assertEqual(suggestion, expected if multiplier else None)
 
     def test_compiles_once_and_removes_the_session_directory(self):
