@@ -17,12 +17,16 @@ final class SpokenFormula {
     private static final String POWER_PREFIX = "的得地";
     private static final String NONZERO = "[一二两三四五六七八九]";
     private static final String ZERO = "[零〇]";
-    private static final String TENS = NONZERO + "十" + NONZERO + "?";
+    private static final String TEENS = "十" + NONZERO + "?";
+    private static final String TENS = NONZERO + TEENS;
+    private static final String ANY_TENS = NONZERO + "?" + TEENS;
     private static final String HUNDREDS = NONZERO + "百(?:" + TENS + "|" + ZERO + NONZERO + ")?";
     private static final String THOUSANDS = NONZERO + "千(?:" + HUNDREDS + "|" + ZERO
-        + "(?:" + TENS + "|" + NONZERO + "))?";
-    private static final String INTEGER = "(?:[0-9]+|" + THOUSANDS + "|" + HUNDREDS + "|" + NONZERO + "?十"
-        + NONZERO + "?|[" + DIGITS + "〇两])";
+        + "(?:" + ANY_TENS + "|" + NONZERO + "))?";
+    private static final String UNDER_TEN_THOUSAND = THOUSANDS + "|" + HUNDREDS + "|" + ANY_TENS + "|" + NONZERO;
+    private static final String TEN_THOUSANDS = "(?:" + UNDER_TEN_THOUSAND + ")万(?:" + THOUSANDS + "|" + ZERO
+        + "(?:" + HUNDREDS + "|" + ANY_TENS + "|" + NONZERO + "))?";
+    private static final String INTEGER = "(?:[0-9]+|" + TEN_THOUSANDS + "|" + UNDER_TEN_THOUSAND + "|" + ZERO + ")";
     private static final List<String> ENGLISH_NUMBERS = Arrays.asList(
         "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
         "eleven", "twelve", "thirteen", "fourteen", "fifteen", "sixteen", "seventeen", "eighteen", "nineteen"
@@ -148,14 +152,18 @@ final class SpokenFormula {
             && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
     }
 
-    /** Compares two readings of one utterance. Only a single numeric operand may differ. */
+    /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String formatted, String spoken) {
         String original = spoken.trim();
         String heard = format(original);
         if (heard.equals(original)) return null;
         Matcher given = NUMERIC_VALUE.matcher(formatted);
         Matcher reheard = NUMERIC_VALUE.matcher(heard);
-        VoicePhraseHints.Change change = null;
+        int changedStart = -1;
+        int changedEnd = 0;
+        int heardStart = 0;
+        int heardChangedEnd = 0;
+        boolean allChangesHaveDigitEvidence = true;
         int end = 0;
         int heardEnd = 0;
         while (given.find()) {
@@ -165,13 +173,35 @@ final class SpokenFormula {
             String before = given.group();
             String after = reheard.group();
             if (!before.equals(after)) {
-                if (change != null || !worthReviewingNumber(before, after)) return null;
-                change = new VoicePhraseHints.Change(given.start(), given.end(), before, after);
+                if (!worthReviewingNumber(before, after)) return null;
+                allChangesHaveDigitEvidence &= !LARGE_FRACTION.matcher(after).matches()
+                    || looksLikeFlattenedFraction(before, after);
+                if (changedStart < 0) {
+                    changedStart = given.start();
+                    heardStart = reheard.start();
+                } else if (!allChangesHaveDigitEvidence) {
+                    return null;
+                }
+                changedEnd = given.end();
+                heardChangedEnd = reheard.end();
             }
             end = given.end();
             heardEnd = reheard.end();
         }
-        return !reheard.find() && formatted.substring(end).equals(heard.substring(heardEnd)) ? change : null;
+        if (changedStart < 0 || reheard.find() || !formatted.substring(end).equals(heard.substring(heardEnd))) return null;
+        return new VoicePhraseHints.Change(changedStart, changedEnd, formatted.substring(changedStart, changedEnd),
+            heard.substring(heardStart, heardChangedEnd));
+    }
+
+    private static boolean looksLikeFlattenedFraction(String before, String after) {
+        int slash = after.indexOf('/');
+        String numerator = after.substring(0, slash);
+        String denominator = after.substring(slash + 1);
+        String digits = before.endsWith("%") ? before.substring(0, before.length() - 1) : before;
+        int prefix = digits.length() - numerator.length();
+        if (prefix <= 0 || prefix > denominator.length() || !digits.endsWith(numerator)) return false;
+        return denominator.startsWith(digits.substring(0, prefix))
+            && denominator.substring(prefix).chars().allMatch(digit -> digit == '0');
     }
 
     private static boolean worthReviewingNumber(String before, String after) {
@@ -183,7 +213,13 @@ final class SpokenFormula {
         String secondWhole = second.group(1);
         return secondWhole.length() >= 4 && secondWhole.length() > firstWhole.length()
             && java.util.Objects.equals(first.group(2), second.group(2))
-            && insertsOnlyZeroes(firstWhole, secondWhole);
+            && (insertsOnlyZeroes(firstWhole, secondWhole) || insertsImpliedTen(firstWhole, secondWhole));
+    }
+
+    private static boolean insertsImpliedTen(String before, String after) {
+        int tens = after.length() - 2;
+        return after.charAt(tens - 1) == '0' && after.charAt(tens) == '1'
+            && insertsOnlyZeroes(before, after.substring(0, tens) + after.charAt(tens + 1));
     }
 
     private static boolean insertsOnlyZeroes(String before, String after) {
@@ -375,21 +411,28 @@ final class SpokenFormula {
         int point = 0;
         while (point < value.length() && "点.．".indexOf(value.charAt(point)) < 0) point++;
         int sum = 0;
+        int tenThousands = 0;
         for (int index = 0; index < point; index++) {
             char current = value.charAt(index);
             int place = PLACE_UNITS.indexOf(current);
-            if (place < 0) {
+            if (current == '万') {
+                if (result.length() != 0) sum += result.charAt(result.length() - 1) - '0';
+                tenThousands = sum * 10000;
+                sum = 0;
+                result.setLength(0);
+            } else if (place < 0) {
                 result.append(digit(current));
             } else {
                 int coefficient = result.length() == 0 ? 1 : result.charAt(result.length() - 1) - '0';
+                if (place == 0 && coefficient == 0) coefficient = 1;
                 sum += coefficient * PLACE_VALUES[place];
                 result.setLength(0);
             }
         }
-        if (sum != 0) {
+        if (sum != 0 || tenThousands != 0) {
             if (result.length() != 0) sum += result.charAt(result.length() - 1) - '0';
             result.setLength(0);
-            result.append(sum);
+            result.append(tenThousands + sum);
         }
         if (point < value.length()) {
             result.append('.');

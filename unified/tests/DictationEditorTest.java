@@ -288,6 +288,34 @@ public final class DictationEditorTest {
         same("do not solve an equation in place of the speaker", "2008+1.5=209.5", acceptAll(
             DictationEditor.draft("2008加1.5等于209.5。", null, "", true)
                 .withNumberReview("两千零八加一点五等于两百零九点五")));
+        String rawFractions = "52%加53%等于2%。";
+        DictationEditor.Draft fractions = DictationEditor.draft(rawFractions, null, "", true);
+        DictationEditor.Draft fractionReview = fractions.withNumberReview("五百分之二加五百分之三等于百分之二");
+        same("the exact transcription stays available", rawFractions, fractionReview.raw);
+        same("show both uncertain numbers in one suggestion", "52%+53% → 2/500+3/500",
+            fractionReview.suggestions().get(0).label());
+        same("after confirmation, keep the spoken result even if the equation is wrong",
+            "2/500+3/500=2%", accept(fractionReview, 0));
+        same("declining keeps both original numbers", "52%+53%=2%", fractionReview.withAcceptedTerms(new BitSet()));
+        for (String heard : new String[] { "五百分之二加六百分之三等于百分之二",
+                "五百分之二加五百零一分之三等于百分之二", "五百分之三加五百分之二等于百分之二",
+                "五百分之二减五百分之三等于百分之二", "五百分之二加五百分之三等于百分之一" }) {
+            same("do not combine conflicting readings / " + heard, fractions, fractions.withNumberReview(heard));
+        }
+
+        DictationEditor.Draft thousands = DictationEditor.draft("1004乘3等于302。", null, "", true);
+        same("recover the implied tens digit after a thousands placeholder", "1004×3=3012",
+            accept(thousands.withNumberReview("一千零四乘三等于三千零十二"), 0));
+        same("do not add a spoken tens digit in another position", thousands,
+            thousands.withNumberReview("一千零四乘三等于三千一百一十二"));
+        same("read the same tens digit in decimals", "2080.6−69.5=2011.1",
+            SpokenFormula.format("两千零八十点六减六十九点五等于两千零十一点一"));
+        same("read a Chinese ten-thousands group and the following place values", "120805−800=120005",
+            SpokenFormula.format("十二万零八百零五减八百等于十二万零五"));
+        same("read adjacent ten-thousands and thousands groups", "83000−3000=80000",
+            SpokenFormula.format("八万三千减三千等于八万"));
+        same("a written ten-thousands amount in prose stays as spoken", "预算是一万零十五元。",
+            SpokenFormula.format("预算是一万零十五元。"));
         for (String heard : new String[] { "", "百分之二十一乘四等于五十分之一",
                 "百分之二乘四等于五十分之一", "两百分之一乘三等于五十分之一",
                 "两百分之一除以四等于五十分之一", "二分之一乘四等于五十分之一",
