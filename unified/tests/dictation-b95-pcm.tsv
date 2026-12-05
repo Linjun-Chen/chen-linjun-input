@@ -1,0 +1,13 @@
+id	cohort	language	kind	spoken	expected
+b95-divide-after-close	acceptance	zh	formula	左括号六加二右，括号除以二等于四。	(6+2)÷2=4
+b95-root-close	acceptance	zh	formula	根号左，括号十六加九右，括号等于五。	√(16+9)=5
+b95-cube-outside	acceptance	zh	formula	左，括号四减一右，括号的立方等于二十七。	(4−1)³=27
+b95-power-limit	acceptance	zh	formula	左括号八减三右，括号的平方小于等于三十。	(8−3)²≤30
+b95-nested-with-suffix	acceptance	zh	formula	左括号二乘左括号三加四右，括号右括号的平方等于一百九十六。	(2×(3+4))²=196
+b95-multiply-compare	acceptance	zh	formula	三乘左括号五减二右，括号不等于十。	3×(5−2)≠10
+b95-bracket-note	acceptance	zh	control	他说了一次，又，括号里的文字没有改。	-
+b95-label-note	acceptance	zh	control	这一行把数字写到右，括号后加空格。	-
+b95-literal-keep	acceptance	zh	control	请保留原文，左括号二加三右，括号的平方。	-
+b95-incomplete	acceptance	zh	control	左，括号三加六表示开头，结尾请保留原文。	-
+b95-dictate-labels	acceptance	zh	control	请复述左括号，再读右，括号。	-
+b95-unclosed-before-prose	acceptance	zh	control	左括号五减二，括号里的文字还没念完。	-

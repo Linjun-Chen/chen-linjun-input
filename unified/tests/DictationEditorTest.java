@@ -255,6 +255,19 @@ public final class DictationEditorTest {
             DictationEditor.draft("左括号二乘左括号三加四又括号右括号的平方", null, "", true), 0));
         same("confirm traditional bracket spellings", "公式是 (x+2)³", accept(
             DictationEditor.draft("公式是左括號x加二又括號的立方", null, "", true), 0));
+        String paused = "左括号5减2又，括号的立方等于27。";
+        DictationEditor.Draft pausedBracket = DictationEditor.draft(paused, null, "", true);
+        same("a pause inside the misheard bracket keeps the raw draft", paused, pausedBracket.raw);
+        same("formatting still requires confirmation for a misheard bracket", paused, pausedBracket.formatted);
+        same("the review identifies the full bracket with its pause", "又，括号 → 右，括号",
+            pausedBracket.suggestions().get(0).label());
+        same("declining the paused bracket correction leaves the text intact", paused,
+            pausedBracket.withAcceptedTerms(new BitSet()));
+        same("applying the correction joins the bracket and the power", "(5−2)³=27", accept(pausedBracket, 0));
+        same("a paused closing bracket works inside a root", "√(9+16)≥4", accept(
+            DictationEditor.draft("根号左，括号9加16又，括号大于等于4。", null, "", true), 0));
+        same("traditional brackets can contain spaces around the pause", "公式是 (x+2)³", accept(
+            DictationEditor.draft("公式是左，括號x加二又 ， 括號的立方。", null, "", true), 0));
         for (String control : new String[] {
             "Be subscript two.", "Please let A subscript one be subscript two.",
             "A subscript 1+ bee subscript 2 watts.", "A subscript 1 plus beach subscript 2.",
@@ -264,6 +277,10 @@ public final class DictationEditorTest {
             "我又括号写错了。", "一加二又括号的平方。", "左括号一加二又括号的平方厘米。",
             "左括号左括号二加三又括号又括号的平方。", "左括号一加又括号的平方。",
             "左括号一等于二又括号。", "「左括号一加二又括号的平方」",
+            "我又，括号写错了。", "一加二又，括号的平方。", "左括号一加二又，括号的平方厘米。",
+            "左括号左括号二加三又，括号又，括号的平方。", "左括号一加又，括号的平方。",
+            "左括号一等于二又，括号。", "「左括号一加二又，括号的平方」",
+            "请保留原文，左括号一加二又，括号的平方。",
             "左括号一加二右括号的平方。", "21%乘4等于50分之1。", "2008加1.5等于209.5。"
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);

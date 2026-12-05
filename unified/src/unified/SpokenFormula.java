@@ -143,7 +143,7 @@ final class SpokenFormula {
     private static final Pattern CLOSE = Pattern.compile("右" + BRACKET_WORD
         + "|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又括[号號]");
+    private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又" + BRACKET_WORD);
     private static final Pattern PERCENTAGE = Pattern.compile("百分之[ \\t　]*(" + NUMBER + ")|("
         + NUMBER + ")[ \\t　]*[%％]", Pattern.CASE_INSENSITIVE);
     private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
