@@ -491,12 +491,12 @@ final class DictationEditor {
         }
 
         boolean canReviewMultiplier() {
-            return canReviewNumbers() && SpokenFormula.canRecheckMultiplier(formatted);
+            return canReviewNumbers() && SpokenFormula.canRecheckMultiplier(raw, formatted);
         }
 
         Draft withNumberReview(String spoken) {
             if (spoken.isEmpty() || !canReviewNumbers()) return this;
-            VoicePhraseHints.Change correction = SpokenFormula.recheckedNumber(formatted, spoken);
+            VoicePhraseHints.Change correction = SpokenFormula.recheckedNumber(raw, formatted, spoken);
             return correction == null ? this : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, correction);
         }
 

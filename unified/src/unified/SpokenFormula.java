@@ -134,6 +134,10 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final String PAUSE = "[,，][ \\t　]*";
     private static final String CHINESE_OPERATOR_JOIN = "[ \\t　]*(?:" + PAUSE + ")?";
+    private static final Pattern MISHEARD_OPERATOR = Pattern.compile("(胜" + CHINESE_OPERATOR_JOIN
+        + "以)|除[ \\t　]*一(?=[ \\t　]*两)");
+    private static final Pattern MISHEARD_ONE_HUNDRED_MILLION = Pattern.compile("乘(?:"
+        + CHINESE_OPERATOR_JOIN + "以)?[ \\t　]*(?:1|一)亿(?![" + REVIEW_NUMBER_CHARS + "])");
     private static final String ENGLISH_OPERATOR_JOIN = "(?:[ \\t]+|[ \\t]*" + PAUSE + ")";
     private static final Pattern OPERATOR = Pattern.compile("(?:" + PAUSE + ")?(?:"
         + "(加上?|plus(?![A-Za-z])|[+＋])"
@@ -242,24 +246,24 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
-        if (reviewMalformedNumber(formatted) != null || reviewOneOrTen(formatted) != null) return true;
+        if (reviewSpokenNumber(raw, formatted) != null || reviewOneOrTen(formatted) != null) return true;
         String original = raw.trim();
         return !formatted.equals(original) && formatted.equals(formatExpression(original))
             && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
     }
 
-    static boolean canRecheckMultiplier(String formatted) {
-        NumberReview review = reviewMalformedNumber(formatted);
+    static boolean canRecheckMultiplier(String raw, String formatted) {
+        NumberReview review = reviewSpokenNumber(raw, formatted);
         return review != null && review.multiplier;
     }
 
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
-    static VoicePhraseHints.Change recheckedNumber(String formatted, String spoken) {
+    static VoicePhraseHints.Change recheckedNumber(String raw, String formatted, String spoken) {
         String original = spoken.trim();
-        NumberReview malformed = reviewMalformedNumber(formatted);
-        if (malformed != null) {
-            ExpressionSpan span = numberReviewSpan(original, malformed.labeled);
-            return span == null ? null : malformed.confirm(formatted, formatExpression(span.in(original)));
+        NumberReview number = reviewSpokenNumber(raw, formatted);
+        if (number != null) {
+            ExpressionSpan span = numberReviewSpan(original, number.labeled);
+            return span == null ? null : number.confirm(formatted, formatExpression(span.in(original)));
         }
         VoicePhraseHints.Change ten = reviewOneOrTen(formatted);
         if (ten != null) {
@@ -308,6 +312,11 @@ final class SpokenFormula {
             heard.substring(heardStart, heardChangedEnd));
     }
 
+    private static NumberReview reviewSpokenNumber(String raw, String formatted) {
+        NumberReview malformed = reviewMalformedNumber(formatted);
+        return malformed == null ? reviewInflatedMultiplier(raw, formatted) : malformed;
+    }
+
     /** An invalid numeral may be reviewed only when a second decode confirms the complete equation. */
     private static NumberReview reviewMalformedNumber(String text) {
         Matcher number = MALFORMED_NUMBER.matcher(text);
@@ -332,6 +341,27 @@ final class SpokenFormula {
         String withEleven = multiplier ? reviewElevenWithMultiplier(candidate, expected) : null;
         return equation == null && withEleven == null ? null
             : new NumberReview(span, labeled, multiplier, equation, withEleven);
+    }
+
+    private static NumberReview reviewInflatedMultiplier(String raw, String formatted) {
+        Matcher factor = MISHEARD_ONE_HUNDRED_MILLION.matcher(raw);
+        if (!factor.find()) return null;
+        ExpressionSpan source = labeledExpression(raw);
+        ExpressionSpan target = labeledExpression(formatted);
+        if (source == null || target == null || !factor.region(source.start, source.end).find()) return null;
+        String original = target.in(formatted);
+        if (!formatExpression(source.in(raw)).equals(original) || checkEquality(original) != Equality.FALSE
+            || BLANK_MULTIPLIER.matcher(raw).find()) return null;
+        Matcher label = HEADING.matcher(raw);
+        if (!label.find()) return null;
+        boolean copied = COPYING_WRONG_EXAMPLE.matcher(raw).region(0, label.start()).find();
+        if (LITERAL_NOTE.matcher(raw).find() && !copied) return null;
+        String reading = raw.substring(source.start, factor.start()) + "乘以一" + raw.substring(factor.end(), source.end);
+        if (factor.find()) return null;
+        Equality expected = copied ? Equality.FALSE : Equality.TRUE;
+        String equation = checkedReading(reading, expected);
+        String withEleven = reviewElevenWithMultiplier(reading, expected);
+        return equation == null && withEleven == null ? null : new NumberReview(target, true, true, equation, withEleven);
     }
 
     private static String checkedReading(String reading, Equality expected) {
@@ -477,6 +507,8 @@ final class SpokenFormula {
         if (heading != null) return heading;
         VoicePhraseHints.Change scale = suggestMisheardScale(text);
         if (scale != null) return scale;
+        VoicePhraseHints.Change operator = suggestMisheardOperator(text);
+        if (operator != null) return operator;
         if (text.length() > 160) return null;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
@@ -485,6 +517,19 @@ final class SpokenFormula {
         if (!formatExpression(original).equals(original)) return null;
         String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
         return formatExpression(alternate).equals(alternate) ? null : change;
+    }
+
+    private static VoicePhraseHints.Change suggestMisheardOperator(String text) {
+        Matcher operator = MISHEARD_OPERATOR.matcher(text);
+        if (!operator.find()) return null;
+        ExpressionSpan span = singleLabeledExpression(text);
+        if (span == null || !operator.region(span.start, span.end).find()) return null;
+        String reading = span.in(text);
+        if (!formatExpression(reading).equals(reading)) return null;
+        VoicePhraseHints.Change change = new VoicePhraseHints.Change(operator.start(), operator.end(), operator.group(),
+            operator.group(1) != null ? "乘以" : "除以");
+        if (operator.find()) return null;
+        return checkedReading(span.replacing(text, change), Equality.TRUE) == null ? null : change;
     }
 
     private static VoicePhraseHints.Change suggestMisheardHeading(String text) {

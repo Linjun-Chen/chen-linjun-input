@@ -26,6 +26,7 @@ public final class DictationEditorTest {
         formulaSuggestions();
         formulaHeadings();
         formulaNotes();
+        misheardOperators();
         spokenNumberReview();
         malformedNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
@@ -473,6 +474,52 @@ public final class DictationEditorTest {
                     "公式是十的四次方等于一万最后写日期"), 0));
         same("a single 下行 cue preserves the rest of the note", "公式是 12+1=13，下行写注释。",
             DictationEditor.draft("公式是12加1等于13下行写注释。", null, "", true).formatted);
+    }
+
+    private static void misheardOperators() {
+        String[][] cases = {
+            {"算式是3胜，以2亿等于6亿，随后复习。", "算式是 3×200000000=600000000，随后复习。"},
+            {"公式是8.4除一两等于4.2，接着读答案。", "公式是 8.4÷2=4.2，接着读答案。"},
+            {"笔记里算式是负三胜以四等于负十二随后验算。", "笔记里算式是 −3×4=−12，随后验算。"},
+        };
+        for (String[] example : cases) {
+            DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
+            same("operator draft remains verbatim", example[0], draft.raw);
+            same("operator suggestion waits for confirmation", example[0], draft.formatted);
+            same("one ambiguous operator presents a formula suggestion", true, draft.formulaSuggestion);
+            same("confirmed operator preserves operands and surrounding prose", example[1], accept(draft, 0));
+            same("disabled formatting does not propose an operator", false,
+                DictationEditor.draft(example[0], null, "", false).formulaSuggestion);
+        }
+        for (String text : new String[]{
+            "他们已经三胜，以积分第一的成绩入围。",
+            "公式是8.4除一两等于4.2厘米，接着读答案。",
+            "公式是8.4除一两等于7，接着读答案。",
+            "算式是三胜以两等于七，随后照写。",
+            "请原样抄下，算式是三胜以两等于六，随后练习。",
+            "算式是三胜以两等于六，方程式是四加一等于五。",
+            "算式是三胜以两加一胜以两等于八。",
+        }) {
+            same("uncertain, literal, or nonmathematical operator / " + text, false,
+                DictationEditor.draft(text, null, "", true).formulaSuggestion);
+        }
+        DictationEditor.Draft copied = DictationEditor.draft(
+            "照抄这道错题，公式是10亿乘1亿等于18，最后对照笔记。", null, "", true);
+        same("a suspect scale is unchanged without another reading",
+            "照抄这道错题，公式是 1000000000×100000000=18，最后对照笔记。", copied.formatted);
+        same("corroborate the multiplier of a copied equation", true, copied.canReviewMultiplier());
+        same("the second reading keeps the intentionally false result",
+            "照抄这道错题，公式是 11×1=18，最后对照笔记。",
+            accept(copied.withNumberReview("照抄这道错题公式是十一乘以一等于十八最后对照笔记"), 0));
+        for (String hearing : new String[]{
+            "公式是十一乘以一等于十一",
+            "公式是十一乘以亿等于十八",
+            "公式是十一乘以十等于十八",
+        }) {
+            same("a reread must corroborate the whole copied equation", copied, copied.withNumberReview(hearing));
+        }
+        same("a genuine large result does not trigger multiplier review", false, DictationEditor.draft(
+            "公式是两乘一亿等于两亿，随后核对。", null, "", true).canReviewMultiplier());
     }
 
     private static void spokenNumberReview() {
