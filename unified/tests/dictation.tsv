@@ -228,6 +228,10 @@ math	算式是左括号四减一右括号的三次方。	算式是 (4−1)³
 math	左括号二乘左括号三加四右括号右括号的平方	(2×(3+4))²
 math	左括号三减二右括号等于一	(3−2)=1
 math	根号左括号九加十六右括号	√(9+16)
+math	左，括号2加4右，括号的平方小于等于40。	(2+4)²≤40
+math	三乘以左 括号五加二右, 括号	3×(5+2)
+math-guard	在左，括号附近填第二个数。	在左，括号附近填第二个数。
+math-guard	左，括号二加二	左，括号二加二。
 math	open parenthesis two plus one close parenthesis squared	(2+1)²
 math	two times left parenthesis three plus four right parenthesis	2×(3+4)
 math	左括号 x plus 二右括号 cubed	(x+2)³

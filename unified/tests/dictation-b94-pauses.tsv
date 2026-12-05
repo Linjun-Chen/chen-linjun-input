@@ -1,0 +1,7 @@
+id	cohort	language	kind	spoken	expected
+pause-divide	acceptance	zh	formula	十六除以左，括号二加二右，括号等于四。	16÷(2+2)=4
+pause-exponent	acceptance	zh	formula	左括号五减二右，括号的立方等于二十七。	(5−2)³=27
+pause-root	acceptance	zh	formula	根号左，括号九加十六右，括号大于等于四。	√(9+16)≥4
+pause-prose	acceptance	zh	control	先把字往左，括号保留在那一行。	-
+pause-unit	acceptance	zh	control	这一页的左，括号后面是单位。	-
+pause-unclosed	acceptance	zh	control	左，括号一加二。	-

@@ -134,9 +134,14 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern INDEXED_B_HOMOPHONE = Pattern.compile(WORD_START + "(?:bee|be)" + BEFORE_INDEX,
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern OPEN = Pattern.compile("左括[号號]|[（(]|(?:open|left)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
+    private static final String PAUSE = "[,，][ \\t　]*";
+    private static final String CHINESE_OPERATOR_JOIN = "[ \\t　]*(?:" + PAUSE + ")?";
+    private static final String BRACKET_WORD = CHINESE_OPERATOR_JOIN + "括[号號]";
+    private static final Pattern OPEN = Pattern.compile("左" + BRACKET_WORD
+        + "|[（(]|(?:open|left)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
+    private static final Pattern CLOSE = Pattern.compile("右" + BRACKET_WORD
+        + "|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又括[号號]");
     private static final Pattern PERCENTAGE = Pattern.compile("百分之[ \\t　]*(" + NUMBER + ")|("
@@ -149,8 +154,6 @@ final class SpokenFormula {
         + ")(?:[ \\t]+|[-‐‑])(half|halves|(?:quarter|"
         + String.join("|", DENOMINATORS.subList(1, DENOMINATORS.size())) + ")s?)(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
-    private static final String PAUSE = "[,，][ \\t　]*";
-    private static final String CHINESE_OPERATOR_JOIN = "[ \\t　]*(?:" + PAUSE + ")?";
     private static final Pattern MISHEARD_OPERATOR = Pattern.compile("([胜升剩]" + CHINESE_OPERATOR_JOIN
         + "以)|([乘除])" + CHINESE_OPERATOR_JOIN + "(?:一(?=[ \\t　]*两)|[乙已](?=[ \\t　]*["
         + REVIEW_NUMBER_CHARS + "]))");
