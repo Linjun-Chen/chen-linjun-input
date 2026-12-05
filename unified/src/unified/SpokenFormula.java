@@ -7,7 +7,7 @@ import java.util.Locale;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
-/** Renders a complete spoken expression when the user formats the transcript. */
+/** Renders complete spoken expressions when the user formats the transcript. */
 final class SpokenFormula {
     private static final String DIGITS = "零一二三四五六七八九";
     private static final String SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
@@ -43,7 +43,11 @@ final class SpokenFormula {
         + String.join("|", ENGLISH_NUMBERS);
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
     private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_NUMBER;
-    private static final Pattern HEADING = Pattern.compile("(?:公式|算式|方程)[ \\t]*(?:是|为|[:：])");
+    private static final String FORMULA_LABEL = "(?:公式|算式|方程)[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])";
+    private static final Pattern HEADING = Pattern.compile(FORMULA_LABEL);
+    private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
+        + "|(?:[，,][ \\t　]*)?(?=" + FORMULA_LABEL + ")"
+        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续))");
     private static final Pattern SPOKEN = Pattern.compile("[\\p{IsHan}]|[A-Za-z]{2,}");
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
         + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
@@ -118,7 +122,30 @@ final class SpokenFormula {
     }
 
     static String format(String text) {
-        // Whole expressions only. Units, paths, spoken explanations and incomplete formulas stay in prose.
+        String whole = formatExpression(text);
+        if (!whole.equals(text)) return whole;
+        // A complete formula explicitly labeled inside a note can retain its surrounding prose.
+        Matcher labels = HEADING.matcher(text);
+        Matcher boundary = NOTE_BOUNDARY.matcher(text);
+        StringBuilder rendered = null;
+        int copied = 0;
+        while (labels.find()) {
+            int start = labels.start();
+            boundary.region(labels.end(), text.length());
+            int end = boundary.find() ? boundary.start() : text.length();
+            while (end > start && Character.isWhitespace(text.charAt(end - 1))) end--;
+            String original = text.substring(start, end);
+            String formula = formatExpression(original);
+            if (formula.equals(original)) continue;
+            if (rendered == null) rendered = new StringBuilder(text.length());
+            rendered.append(text, copied, start).append(formula);
+            copied = end;
+        }
+        return rendered == null ? text : rendered.append(text, copied, text.length()).toString();
+    }
+
+    private static String formatExpression(String text) {
+        // Units, paths, spoken explanations and incomplete formulas stay in prose.
         if (text.isEmpty() || text.length() > 160) return text;
         Matcher heading = HEADING.matcher(text);
         String label = heading.lookingAt() ? heading.group() + " " : "";
@@ -149,14 +176,14 @@ final class SpokenFormula {
 
     static boolean canRecheckNumber(String raw, String formatted) {
         String original = raw.trim();
-        return !formatted.equals(original) && formatted.equals(format(original))
+        return !formatted.equals(original) && formatted.equals(formatExpression(original))
             && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
     }
 
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String formatted, String spoken) {
         String original = spoken.trim();
-        String heard = format(original);
+        String heard = formatExpression(original);
         if (heard.equals(original)) return null;
         Matcher given = NUMERIC_VALUE.matcher(formatted);
         Matcher reheard = NUMERIC_VALUE.matcher(heard);
@@ -242,9 +269,9 @@ final class SpokenFormula {
         if (change == null) change = suggestIndexedLetter(text);
         if (change == null) return null;
         String original = text.trim();
-        if (!format(original).equals(original)) return null;
+        if (!formatExpression(original).equals(original)) return null;
         String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
-        return format(alternate).equals(alternate) ? null : change;
+        return formatExpression(alternate).equals(alternate) ? null : change;
     }
 
     private static VoicePhraseHints.Change suggestClosingBracket(String text) {
