@@ -1,0 +1,29 @@
+id	language	kind	spoken	expected
+identity-14	zh	formula	公式是十四乘以一等于十四，随后再读一遍。	公式是 14×1=14，随后再读一遍。
+identity-28	zh	formula	算式是二十八乘以一等于二十八，先核对数字。	算式是 28×1=28，先核对数字。
+identity-37	zh	formula	算式是三十七乘以一等于三十七，下一行写日期。	算式是 37×1=37，下一行写日期。
+identity-52	zh	formula	请验算，公式是五十二乘以一等于五十二，接着抄到纸上。	请验算，公式是 52×1=52，接着抄到纸上。
+identity-91	zh	formula	方程式是九十一乘以一等于九十一，先检查符号。	方程式是 91×1=91，先检查符号。
+identity-standalone	zh	formula	六十七乘以一等于六十七。	67×1=67
+identity-no-yi	zh	formula	公式是五十六乘一等于五十六，随后写过程。	公式是 56×1=56，随后写过程。
+identity-negative	zh	formula	算式是负十九乘以一等于负十九，最后写答案。	算式是 −19×1=−19，最后写答案。
+identity-decimal	zh	formula	公式是三点四乘以一等于三点四，下一行写单位。	公式是 3.4×1=3.4，下一行写单位。
+copy-wrong-11	zh	formula	请原样照抄这道错题，算式是十一乘以一等于十七，下一行写评语。	请原样照抄这道错题，算式是 11×1=17，下一行写评语。
+copy-wrong-19	zh	formula	原样照录这个反例，公式是十九乘以一等于八，下一行写批注。	原样照录这个反例，公式是 19×1=8，下一行写批注。
+copy-wrong-31	zh	formula	照抄这条错例：方程式是三十一乘以一等于二十三，再核对原文。	照抄这条错例：方程式是 31×1=23，再核对原文。
+copy-wrong-42	zh	formula	原样照抄这个反例，算式是四十二乘以一等于四十八，随后写日期。	原样照抄这个反例，算式是 42×1=48，随后写日期。
+real-two	zh	formula	算式是三十八乘以二等于七十六，先核对结果。	算式是 38×2=76，先核对结果。
+real-zero	zh	formula	算式是五十七乘以零等于零，接着写一遍。	算式是 57×0=0，接着写一遍。
+real-six	zh	formula	公式是十六乘以六等于九十六，先检查右边。	公式是 16×6=96，先检查右边。
+real-ten	zh	formula	方程式是三十九乘以十等于三百九十，下一行写日期。	方程式是 39×10=390，下一行写日期。
+real-billion	zh	formula	算式是三乘以二亿等于六亿，先核对单位。	算式是 3×200000000=600000000，先核对单位。
+real-division	zh	formula	公式是四十三除以一等于四十三，随后复习。	公式是 43÷1=43，随后复习。
+real-square	zh	formula	公式是十六的平方等于二百五十六，最后写指数。	公式是 16²=256，最后写指数。
+leave-multiplier	zh	control	公式是三十二乘以等于三十二，把乘数先留空。	公式是三十二乘以等于三十二，把乘数先留空。
+leave-blank	zh	control	算式是四十七乘以等于四十七，空白先留着。	算式是四十七乘以等于四十七，空白先留着。
+leave-this	zh	control	公式是七十六乘以等于七十六，这个空不要填。	公式是七十六乘以等于七十六，这个空不要填。
+missing-without-cue	zh	control	三十四乘以，等于三十四。	三十四乘以，等于三十四。
+missing-other-operand	zh	control	公式是十八乘以等于十三，随后就下课。	公式是十八乘以等于十三，随后就下课。
+literal-quote	zh	control	请原样抄这段话，算式是十五乘以等于十五。	请原样抄这段话，算式是十五乘以等于十五。
+prose	zh	control	预算有两亿，今天先核对那几个数字。	预算有两亿，今天先核对那几个数字。
+calendar	zh	control	周一加上两节晚课，乘车回去，先给家里报平安。	周一加上两节晚课，乘车回去，先给家里报平安。
