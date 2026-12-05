@@ -4,6 +4,7 @@
 
 import argparse
 from array import array
+from base64 import b64decode
 import json
 from locale import getencoding
 from math import sqrt
@@ -130,13 +131,14 @@ def format_transcript(text):
     return preview_transcript(text)[0]
 
 
-def number_review_decoder(directory, model, language, pcm, rate=RATE):
+def number_review_decoder(directory, model, language, pcm, rate=RATE, *, alternate_engine=None):
     if model != "sensevoice" or language not in ("zh", "auto") or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS:
         return None
 
     def rehear():
         try:
-            alternate = recognizer(directory, model, language, use_itn=False)
+            alternate = (alternate_engine() if alternate_engine is not None
+                         else recognizer(directory, model, language, use_itn=False))
             return decode(alternate, pcm, rate, model=model)
         except (OSError, RuntimeError, ValueError):
             return ""
@@ -144,43 +146,71 @@ def number_review_decoder(directory, model, language, pcm, rate=RATE):
     return rehear
 
 
-def preview_transcript(text, rehear=None):
-    from base64 import b64decode
-    java, javac = which("java"), which("javac")
-    if not java or not javac:
-        raise FileNotFoundError("Install JDK 21 and add java and javac to PATH to use --format")
-    desktop = Path(__file__).resolve().parent
-    root = desktop.parent
-    editor = root / "unified/src/unified"
-    with TemporaryDirectory(prefix="suishen-dictation-") as folder:
-        classes = Path(folder)
-        hints = classes / "VoicePhraseHints.java"
-        source = (root / "voice" / hints.name).read_text(encoding="utf-8")
-        hints.write_text(source.replace("package local.rime.voice;", "package com.osfans.trime.unified;"),
-                         encoding="utf-8")
-        sources = (hints, editor / "DictationEditor.java", editor / "SpokenFormula.java",
-                   desktop / "DictationPreview.java")
-        run([javac, "-encoding", "UTF-8", "-d", classes, *sources], check=True, capture_output=True, timeout=30)
+class TranscriptFormatter:
+    """Compile the shared formatter once for one desktop session."""
 
-        def review(mode, transcripts):
-            result = run(
-                [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview", mode],
-                input=transcripts.encode("utf-8"), check=True, capture_output=True, timeout=10,
-            )
-            formatted, suggested, eligible = result.stdout.splitlines()
-            return (
-                b64decode(formatted, validate=True).decode("utf-8"),
-                b64decode(suggested, validate=True).decode("utf-8") or None,
-                eligible == b"true",
-            )
+    def __init__(self):
+        self.classes = None
+        self.command = None
 
-        formatted, suggested, eligible = review("--review", text)
+    def prepare(self):
+        if self.command is not None:
+            return
+        java, javac = which("java"), which("javac")
+        if not java or not javac:
+            raise FileNotFoundError("Install JDK 21 and add java and javac to PATH to use formatting")
+        desktop = Path(__file__).resolve().parent
+        root = desktop.parent
+        editor = root / "unified/src/unified"
+        folder = TemporaryDirectory(prefix="suishen-dictation-")
+        classes = Path(folder.name)
+        try:
+            hints = classes / "VoicePhraseHints.java"
+            source = (root / "voice" / hints.name).read_text(encoding="utf-8")
+            hints.write_text(source.replace("package local.rime.voice;", "package com.osfans.trime.unified;"),
+                             encoding="utf-8")
+            sources = (hints, editor / "DictationEditor.java", editor / "SpokenFormula.java",
+                       desktop / "DictationPreview.java")
+            run([javac, "-encoding", "UTF-8", "-d", classes, *sources], check=True, capture_output=True, timeout=30)
+        except BaseException:
+            folder.cleanup()
+            raise
+        self.classes = folder
+        self.command = [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview"]
+
+    def review(self, mode, transcripts):
+        result = run(
+            [*self.command, mode], input=transcripts.encode("utf-8"), check=True, capture_output=True, timeout=10,
+        )
+        formatted, suggested, eligible = result.stdout.splitlines()
+        return (
+            b64decode(formatted, validate=True).decode("utf-8"),
+            b64decode(suggested, validate=True).decode("utf-8") or None,
+            eligible == b"true",
+        )
+
+    def preview(self, text, rehear=None):
+        self.prepare()
+        formatted, suggested, eligible = self.review("--review", text)
         if eligible and rehear is not None:
             spoken = rehear()
             if spoken:
-                formatted, suggested, _ = review("--review-number", text + "\0" + spoken)
+                formatted, suggested, _ = self.review("--review-number", text + "\0" + spoken)
         return formatted, suggested
 
+    def close(self):
+        if self.classes is not None:
+            self.classes.cleanup()
+            self.classes = None
+            self.command = None
+
+
+def preview_transcript(text, rehear=None):
+    formatter = TranscriptFormatter()
+    try:
+        return formatter.preview(text, rehear)
+    finally:
+        formatter.close()
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)

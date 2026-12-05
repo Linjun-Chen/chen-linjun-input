@@ -3,15 +3,17 @@
 """Local Windows dictation with an editable draft and explicit formatting."""
 
 import argparse
+from concurrent.futures import ThreadPoolExecutor
 from locale import getlocale
 from pathlib import Path
 from queue import Empty, SimpleQueue
-from threading import Event, Thread
+from subprocess import CalledProcessError, TimeoutExpired
+from threading import Event
 import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from dictation_probe import MODELS, RATE, decode, number_review_decoder, preview_transcript, recognizer, recording
+from dictation_probe import MODELS, RATE, TranscriptFormatter, decode, number_review_decoder, recognizer, recording
 
 
 RECORD_LIMIT_SECONDS = 180
@@ -44,6 +46,7 @@ class DictationWindow:
         self.model_dir = model_dir
         self.language = language
         self.engine = None
+        self.number_engine = None
         self.original = ""
         self.rehear = None
         self.pending_formula = None
@@ -120,6 +123,9 @@ class DictationWindow:
             if initial_file is not None:
                 self.open_file(initial_file)
 
+        self.formatter = TranscriptFormatter()
+        self.jobs = ThreadPoolExecutor(max_workers=2, thread_name_prefix="suishen-dictation")
+        self.formatter_startup = self.jobs.submit(self.formatter.prepare)
         self.submit(self.t("正在加载离线模型", "Loading the offline model"),
                     lambda: recognizer(model_dir, model, language), loaded)
         root.after(30, self.poll)
@@ -152,7 +158,7 @@ class DictationWindow:
             else:
                 self.results.put((True, value))
 
-        Thread(target=worker, daemon=True).start()
+        self.jobs.submit(worker)
 
     def poll(self):
         if self.shortcut is not None:
@@ -218,9 +224,16 @@ class DictationWindow:
         self.editor.delete("1.0", "end")
         self.editor.insert("1.0", value)
 
+    def alternate_recognizer(self):
+        if self.number_engine is None:
+            self.number_engine = recognizer(self.model_dir, self.model, self.language, use_itn=False)
+        return self.number_engine
+
     def transcribe(self, pcm, rate=RATE):
         raw = decode(self.engine, pcm, rate, model=self.model)
-        return raw, number_review_decoder(self.model_dir, self.model, self.language, pcm, rate) if raw else None
+        rehear = number_review_decoder(self.model_dir, self.model, self.language, pcm, rate,
+                                       alternate_engine=self.alternate_recognizer) if raw else None
+        return raw, rehear
 
     def draft(self, transcription):
         self.original, self.rehear = transcription
@@ -275,7 +288,17 @@ class DictationWindow:
                 self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
                 self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
 
-        self.submit(self.t("正在整理", "Formatting"), lambda: preview_transcript(value, rehear), show_formatted)
+        def format_draft():
+            if self.formatter_startup is not None:
+                startup, self.formatter_startup = self.formatter_startup, None
+                try:
+                    startup.result()
+                except (OSError, CalledProcessError, TimeoutExpired):
+                    # If JDK setup failed at startup, retry when the user explicitly formats.
+                    pass
+            return self.formatter.preview(value, rehear)
+
+        self.submit(self.t("正在整理", "Formatting"), format_draft, show_formatted)
 
     def clear_formula(self):
         self.pending_formula = None
@@ -311,6 +334,10 @@ class DictationWindow:
         if self.shortcut is not None:
             self.shortcut.close()
         self.root.destroy()
+        # Wait for any local work to finish before removing compiled classes.
+        self.jobs.shutdown(wait=True, cancel_futures=True)
+        self.formatter.close()
+        self.engine = self.number_engine = None
 
 
 def main():

@@ -303,6 +303,20 @@ public final class DictationEditorTest {
             same("do not combine conflicting readings / " + heard, fractions, fractions.withNumberReview(heard));
         }
 
+        DictationEditor.Draft compressed = DictationEditor.draft("300加5等于305。", null, "", true);
+        same("a three-digit operand can be the start of a longer spoken number", true, compressed.canReviewNumbers());
+        DictationEditor.Draft clarified = compressed.withNumberReview("三千零十加五等于三千零十五");
+        same("the first reading stays until confirmed", "300+5=305", clarified.formatted);
+        same("use both recovered numbers after confirmation", "3010+5=3015", accept(clarified, 0));
+        same("keep an ordinary three-digit equation unchanged", compressed,
+            compressed.withNumberReview("三百加五等于三百零五"));
+        same("do not replace three-digit operands when the operations differ", compressed,
+            compressed.withNumberReview("三千零十减五等于三千零十五"));
+        same("do not suggest an unrelated fraction for a whole number", compressed,
+            compressed.withNumberReview("七百分之三加五等于三百零五"));
+        same("an unspoken factor is not inferred from a result", false,
+            DictationEditor.draft("8011乘以等于8011。", null, "", true).canReviewNumbers());
+
         DictationEditor.Draft thousands = DictationEditor.draft("1004乘3等于302。", null, "", true);
         same("recover the implied tens digit after a thousands placeholder", "1004×3=3012",
             accept(thousands.withNumberReview("一千零四乘三等于三千零十二"), 0));

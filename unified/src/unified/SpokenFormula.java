@@ -103,7 +103,8 @@ final class SpokenFormula {
     private static final String OPERATORS = "+−×÷≠≥≤=><";
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
-    private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{4,}");
+    private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
+    private static final Pattern NORMALIZATION_CUE = Pattern.compile("[0-9]+[./%]|[0-9]{4,}");
     private static final Pattern LARGE_FRACTION = Pattern.compile("[0-9]+/[1-9][0-9]{2,}");
     private static final Pattern WHOLE_OR_PERCENT = Pattern.compile("[0-9]+%?");
     private static final Pattern LONG_VALUE = Pattern.compile("([0-9]+)(\\.[0-9]+)?");
@@ -163,6 +164,9 @@ final class SpokenFormula {
         int changedEnd = 0;
         int heardStart = 0;
         int heardChangedEnd = 0;
+        // Short integer readings can be missing place values. Require digits to match
+        // before suggesting a fraction when there was no stronger normalization cue.
+        boolean requireDigitEvidence = !NORMALIZATION_CUE.matcher(formatted).find();
         boolean allChangesHaveDigitEvidence = true;
         int end = 0;
         int heardEnd = 0;
@@ -176,11 +180,10 @@ final class SpokenFormula {
                 if (!worthReviewingNumber(before, after)) return null;
                 allChangesHaveDigitEvidence &= !LARGE_FRACTION.matcher(after).matches()
                     || looksLikeFlattenedFraction(before, after);
+                if (!allChangesHaveDigitEvidence && (requireDigitEvidence || changedStart >= 0)) return null;
                 if (changedStart < 0) {
                     changedStart = given.start();
                     heardStart = reheard.start();
-                } else if (!allChangesHaveDigitEvidence) {
-                    return null;
                 }
                 changedEnd = given.end();
                 heardChangedEnd = reheard.end();

@@ -1,10 +1,13 @@
 """Regression tests for Windows mixed-language dictation windows."""
 
 from array import array
+from pathlib import Path
+from subprocess import CalledProcessError
+from types import SimpleNamespace
 import unittest
 from unittest.mock import patch
 
-from dictation_probe import RATE, decode, number_review_decoder, x_asr_window_ends
+from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, x_asr_window_ends
 
 
 class DictationWindowsTest(unittest.TestCase):
@@ -59,6 +62,38 @@ class DictationWindowsTest(unittest.TestCase):
             self.assertEqual(rehear(), "两百分之一")
             load.assert_called_once_with("models", "sensevoice", "zh", use_itn=False)
             recognize.assert_called_once_with("alternate", pcm, RATE, model="sensevoice")
+
+
+class DictationFormatterSessionTest(unittest.TestCase):
+    def test_compiles_once_and_removes_the_session_directory(self):
+        formatter = TranscriptFormatter()
+        output = SimpleNamespace(stdout=b"MjM0KzU=\n\nfalse\n")
+        with (patch("dictation_probe.which", side_effect=lambda command: command),
+              patch("dictation_probe.run", return_value=output) as command):
+            try:
+                formatter.prepare()
+                classes = Path(formatter.classes.name)
+                self.assertEqual(formatter.preview("234加5"), ("234+5", None))
+                self.assertEqual(formatter.preview("另一次识别"), ("234+5", None))
+                self.assertEqual([call.args[0][0] for call in command.call_args_list], ["javac", "java", "java"])
+                self.assertTrue(classes.is_dir())
+            finally:
+                formatter.close()
+        self.assertFalse(classes.exists())
+
+    def test_can_retry_after_a_failed_preparation(self):
+        formatter = TranscriptFormatter()
+        with (patch("dictation_probe.which", side_effect=lambda command: command),
+              patch("dictation_probe.run", side_effect=[CalledProcessError(1, "javac"), None]) as command):
+            with self.assertRaises(CalledProcessError):
+                formatter.prepare()
+            failed_classes = command.call_args.args[0][4]
+            self.assertFalse(failed_classes.exists())
+            try:
+                formatter.prepare()
+                self.assertIsNotNone(formatter.command)
+            finally:
+                formatter.close()
 
 
 if __name__ == "__main__":
