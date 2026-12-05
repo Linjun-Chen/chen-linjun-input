@@ -279,6 +279,22 @@ public final class DictationEditorTest {
             DictationEditor.draft("七胜左括号二加六右括号大于五十五。", null, "", true), 0));
         same("correct traditional multiplication homophones", "7×(2+6)>55", accept(
             DictationEditor.draft("七勝左括號二加六又，括號大於五十五。", null, "", true), 0));
+        String shortened = "20胜左括号15减1又，括号大于等于100。";
+        DictationEditor.Draft missingTen = DictationEditor.draft(shortened, null, "", true);
+        same("wait for the second reading when the model may have shortened ten", true, missingTen.canReviewNumbers());
+        same("avoid a premature recommendation with an uncertain number", false, missingTen.formulaSuggestion);
+        DictationEditor.Draft reheard = missingTen.withNumberReview("二十胜左括号十五减十右括号大于等于一百");
+        same("show the corroborated correction for confirmation", true, reheard.numberSuggestion);
+        same("keep the original when declining number review", shortened, reheard.withAcceptedTerms(new BitSet()));
+        same("apply the second reading of ten", "20×(15−10)≥100", accept(reheard, 0));
+        same("the second reading may recognize multiplication directly", "20×(15−10)≥100", accept(
+            missingTen.withNumberReview("二十乘左括号十五减十右括号大于等于一百"), 0));
+        same("a repeated one remains one", "20×(15−1)≥100", accept(
+            missingTen.withNumberReview("二十乘左括号十五减一右括号大于等于一百"), 0));
+        same("reject a number review that disagrees elsewhere", missingTen,
+            missingTen.withNumberReview("二十乘左括号十六减十右括号大于等于一百"));
+        same("second reading does not change a comparison operator", missingTen,
+            missingTen.withNumberReview("二十乘左括号十五减十右括号小于一百"));
         for (String control : new String[] {
             "四剩左，括号九减五右，括号。", "四剩左括号九减五又括号等于。",
             "「四剩左括号九减五又括号等于十六」", "纸上写着水还剩三升，左括号里还有说明。",

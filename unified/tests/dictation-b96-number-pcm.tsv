@@ -1,0 +1,13 @@
+id	cohort	language	kind	spoken	expected
+b96-number-real-ten-add	numbers	zh	formula	六乘左括号十加三右括号大于七十。	6×(10+3)>70
+b96-number-real-one-subtract	numbers	zh	formula	八乘左括号七减一右，括号小于等于五十。	8×(7−1)≤50
+b96-number-floor-new	numbers	zh	formula	四十乘左括号十八减十右，括号至少等于三百。	40×(18−10)≥300
+b96-number-upper	numbers	zh	formula	五乘左括号七加一右括号小于四十五。	5×(7+1)<45
+b96-number-in-result	numbers	zh	formula	二乘左括号二加三右括号大于等于十。	2×(2+3)≥10
+b96-number-after-decimal	numbers	zh	formula	零点五乘左括号七减一右，括号大于二。	0.5×(7−1)>2
+b96-number-equation	numbers	zh	formula	八乘左括号六加一右括号等于五十六。	8×(6+1)=56
+b96-number-no-ambiguity	numbers	zh	formula	十一乘左括号四减二右，括号大于二十。	11×(4−2)>20
+b96-number-quote	numbers	zh	control	照抄原文，左括号十减一右括号。	-
+b96-number-units	numbers	zh	control	还剩十米，左括号里写着至少十个人。	-
+b96-number-fragment	numbers	zh	control	十个剩左括号，写在线的上面。	-
+b96-number-normal-text	numbers	zh	control	买了十一支笔，还有一支放进了纸箱。	-

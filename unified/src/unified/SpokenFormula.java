@@ -147,6 +147,7 @@ final class SpokenFormula {
     private static final Pattern GROUPED_MULTIPLY_HOMOPHONE =
         Pattern.compile("[剩胜勝](?=" + CHINESE_OPERATOR_JOIN + "左" + BRACKET_WORD + ")");
     private static final Pattern COMPARISON = Pattern.compile("[=≠≥≤><]");
+    private static final Pattern SHORTENED_TEN = Pattern.compile("(?<![.0-9])1(?![.0-9])");
     private static final Pattern PERCENTAGE = Pattern.compile("百分之[ \\t　]*(" + NUMBER + ")|("
         + NUMBER + ")[ \\t　]*[%％]", Pattern.CASE_INSENSITIVE);
     private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
@@ -327,8 +328,10 @@ final class SpokenFormula {
     static boolean canRecheckNumber(String raw, String formatted) {
         if (reviewSpokenNumber(raw, formatted) != null || reviewOneOrTen(formatted) != null) return true;
         String original = raw.trim();
-        return !formatted.equals(original) && formatted.equals(formatExpression(original))
-            && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
+        if (!formatted.equals(original) && formatted.equals(formatExpression(original))
+                && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find()) return true;
+        GroupedMultiplication grouped = groupedMultiplication(raw);
+        return grouped != null && grouped.needsNumberReview();
     }
 
     static boolean canRecheckMultiplier(String raw, String formatted) {
@@ -355,6 +358,11 @@ final class SpokenFormula {
                 }
             }
             return number.confirm(formatted, heard);
+        }
+        GroupedMultiplication grouped = groupedMultiplication(raw);
+        if (grouped != null && grouped.needsNumberReview()) {
+            String reheard = grouped.confirm(original);
+            return reheard == null ? null : new VoicePhraseHints.Change(0, formatted.length(), formatted, reheard);
         }
         VoicePhraseHints.Change ten = reviewOneOrTen(formatted);
         if (ten != null) {
@@ -638,10 +646,12 @@ final class SpokenFormula {
             String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
             if (!formatExpression(alternate).equals(alternate)) return change;
         }
-        return suggestGroupedMultiplication(text);
+        GroupedMultiplication grouped = groupedMultiplication(text);
+        return grouped == null || grouped.needsNumberReview() ? null : grouped.correction;
     }
 
-    private static VoicePhraseHints.Change suggestGroupedMultiplication(String text) {
+    private static GroupedMultiplication groupedMultiplication(String text) {
+        if (text.length() > 160) return null;
         Matcher multiply = GROUPED_MULTIPLY_HOMOPHONE.matcher(text);
         if (!multiply.find()) return null;
         int start = multiply.start();
@@ -661,7 +671,41 @@ final class SpokenFormula {
         String trial = (text.substring(0, start) + spelling + text.substring(end)).trim();
         String formatted = formatExpression(trial);
         if (formatted.equals(trial) || !formatted.contains("×(") || !COMPARISON.matcher(formatted).find()) return null;
-        return new VoicePhraseHints.Change(start, end, text.substring(start, end), spelling);
+        return new GroupedMultiplication(
+            new VoicePhraseHints.Change(start, end, text.substring(start, end), spelling), formatted);
+    }
+
+    private static final class GroupedMultiplication {
+        final VoicePhraseHints.Change correction;
+        final String rendered;
+
+        GroupedMultiplication(VoicePhraseHints.Change correction, String rendered) {
+            this.correction = correction;
+            this.rendered = rendered;
+        }
+
+        boolean needsNumberReview() {
+            return SHORTENED_TEN.matcher(rendered).find();
+        }
+
+        String confirm(String spoken) {
+            String reading = formatExpression(spoken);
+            if (reading.equals(spoken)) {
+                GroupedMultiplication grouped = groupedMultiplication(spoken);
+                if (grouped == null) return null;
+                reading = grouped.rendered;
+            }
+            if (reading.equals(rendered)) return reading;
+            // SenseVoice can shorten spoken ten to 1. The second reading must
+            // confirm every other term and operator before proposing that change.
+            Matcher number = SHORTENED_TEN.matcher(rendered);
+            while (number.find()) {
+                if (reading.equals(rendered.substring(0, number.start()) + "10" + rendered.substring(number.end()))) {
+                    return reading;
+                }
+            }
+            return null;
+        }
     }
 
     private static VoicePhraseHints.Change suggestMisheardOperator(String text) {
