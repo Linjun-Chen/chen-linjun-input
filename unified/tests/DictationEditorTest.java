@@ -27,6 +27,7 @@ public final class DictationEditorTest {
         formulaHeadings();
         formulaNotes();
         formulaNotesWithFollowingProse();
+        joinedFormulaSuggestions();
         misheardOperators();
         interruptedMultiplication();
         spokenNumberReview();
@@ -582,6 +583,49 @@ public final class DictationEditorTest {
         }) {
             same("require a single labeled equation without units or literal instructions / " + text, false,
                 DictationEditor.draft(text, null, "", true).canReviewMultiplier());
+        }
+        String negative = "算式是-12乘乙气等于-84，旁边贴蓝色标签。";
+        DictationEditor.Draft negativeDraft = DictationEditor.draft(negative, null, "", true);
+        same("the comma after a negative formula permits a reread", true, negativeDraft.canReviewMultiplier());
+        same("a negative formula requires a different reading", false, negativeDraft.formulaSuggestion);
+        for (String heard : new String[]{
+            "算式是负十二乘以七等于负八十四旁边贴蓝色标签",
+            "算式是负十二胜以七等于负八十四旁边贴蓝色标签",
+        }) {
+            DictationEditor.Draft reviewed = negativeDraft.withNumberReview(heard);
+            same("reread preserves signed operands and the following note",
+                "算式是 −12×7=−84，旁边贴蓝色标签。", accept(reviewed, 0));
+            same("review remains reversible", negative, reviewed.raw);
+        }
+        same("reread cannot reverse a minus sign", negativeDraft, negativeDraft.withNumberReview(
+            "算式是十二乘以七等于八十四旁边贴蓝色标签"));
+    }
+
+    private static void joinedFormulaSuggestions() {
+        for (String[] example : new String[][]{
+            {"练习卡上的公式是21加12等于33纸张压在左下角。", "练习卡上的公式是 21+12=33，纸张压在左下角。"},
+            {"算式是24胜，以二等于48竖线在中间。", "算式是 24×2=48，竖线在中间。"},
+            {"我写的算式是三点六除以二等于一点八标签正在重新排版。", "我写的算式是 3.6÷2=1.8，标签正在重新排版。"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
+            same("an inferred note boundary requires confirmation", example[0], draft.formatted);
+            same("only the checked equation and its delimiter are changed", example[1], accept(draft, 0));
+            same("the restoration source remains exact", example[0], draft.raw);
+        }
+        for (String undecided : new String[]{
+            "算式是24胜以二等于48厘米刻在尺子上。",
+            "算式是二十加四等于24张照片放在书上。",
+            "算式是一加二等于30纸张压在左下角。",
+            "公式是一加二等于3000页纸摆在中间。",
+            "公式是6加1等于7倍宽度需要复核。",
+            "算式是7减1等于6美元现金放在左边。",
+            "算式是五加三等于八乘上一数字仍然正确。",
+            "公式是六加八等于14和另一种写法都可以。",
+            "算式是6加1等于7纸张压在桌上。另一个公式是三减二等于一。",
+            "请原样照抄错例，公式是5加2等于7标签在上面。",
+        }) {
+            same("reject unit continuations, conflicting scope and literal notes / " + undecided, false,
+                DictationEditor.draft(undecided, null, "", true).formulaSuggestion);
         }
     }
 

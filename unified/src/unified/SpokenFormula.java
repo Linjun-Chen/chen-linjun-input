@@ -87,6 +87,14 @@ final class SpokenFormula {
     private static final Pattern JOINED_FOLLOWUP = Pattern.compile("(?:[，,][ \\t　]*)?(?:"
         + KNOWN_FOLLOWUP + "|" + EQUATION_FOLLOWUP + ")");
     private static final Pattern PROSE_PAUSE = Pattern.compile("[，,][ \\t　]*(?=[\\p{IsHan}A-Za-z])");
+    private static final Pattern SPELLED_EQUALITY = Pattern.compile("等[于於]|[=＝]");
+    private static final Pattern JOINED_PROSE = Pattern.compile(
+        "(?:[\\p{IsHan}]{2,12}(?:在|已经|正在|仍然|保持|需要)"
+        + "|(?:旁边|左右两边|[左右上下前后]边|[上下前后]面)[贴写画放留摆标])(?=[\\p{IsHan}]{2})");
+    private static final Pattern QUANTITY_SUFFIX = Pattern.compile(
+        "(?:(?:平方|立方)?(?:公[里尺分斤]|千[米克]|毫[米克升]|厘[米升]|分米|微[米克升]|纳米)"
+        + "|美元|美金|港元|欧元|英镑|人民币|分钟|小时|季度|平方米|平方英[尺寸]|摄氏度|华氏度|"
+        + "[元块米克升秒分天年月日岁角度个份张页件台套只组倍号人本行段颗条枚])");
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
         + "|(?:[，,][ \\t　]*)?(?=(?:" + FORMULA_LABEL + "))"
         + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|"
@@ -225,7 +233,7 @@ final class SpokenFormula {
             int comma = pauses.start();
             if (continuation.region(comma, end).lookingAt()) continue;
             String body = text.substring(start, comma).trim();
-            if (checkedReading(body, Equality.TRUE) != null) return comma;
+            if (checkedReading(body, Equality.TRUE) != null || interruptedMultiplication(body) != null) return comma;
             Matcher uncertain = MISHEARD_OPERATOR.matcher(body);
             if (!uncertain.find()) continue;
             VoicePhraseHints.Change change = operatorCorrection(uncertain);
@@ -233,6 +241,20 @@ final class SpokenFormula {
             if (!uncertain.find() && checkedReading(reading, Equality.TRUE) != null) return comma;
         }
         return followup;
+    }
+
+    // A possible missing comma is only used in the confirmation flow.
+    private static int unpunctuatedNoteStart(String text, int start, int end) {
+        int limit = Math.min(end, start + 160);
+        Matcher equals = SPELLED_EQUALITY.matcher(text).region(start, limit);
+        if (!equals.find()) return end;
+        int rhs = equals.end();
+        SpokenFormula result = new SpokenFormula(text.substring(rhs, limit));
+        if (result.operand() == null) return end;
+        int suffix = rhs + result.at;
+        if (suffix == limit || OPERATOR.matcher(text).region(suffix, end).lookingAt()
+            || QUANTITY_SUFFIX.matcher(text).region(suffix, end).lookingAt()) return end;
+        return JOINED_PROSE.matcher(text).region(suffix, end).lookingAt() ? suffix : end;
     }
 
     private static String inferredComma(String text, int start) {
@@ -292,7 +314,12 @@ final class SpokenFormula {
             String heard = formatExpression(hearing);
             if (number.multiplier && heard.equals(hearing)) {
                 VoicePhraseHints.Change operator = suggestMisheardOperator(original);
-                if (operator != null) heard = formatExpression(span.replacing(original, operator));
+                if (operator != null) {
+                    String corrected = original.substring(0, operator.start) + operator.spelling
+                        + original.substring(operator.end);
+                    ExpressionSpan correctedSpan = numberReviewSpan(corrected, number.labeled);
+                    if (correctedSpan != null) heard = formatExpression(correctedSpan.in(corrected));
+                }
             }
             return number.confirm(formatted, heard);
         }
@@ -351,15 +378,19 @@ final class SpokenFormula {
     }
 
     private static NumberReview reviewInterruptedMultiplication(String text) {
-        Matcher operator = MISHEARD_TIMES_SEVEN.matcher(text);
-        if (!operator.find()) return null;
+        if (!MISHEARD_TIMES_SEVEN.matcher(text).find()) return null;
         ExpressionSpan span = singleLabeledExpression(text);
-        if (span == null || !operator.region(span.start, span.end).find()) return null;
-        VoicePhraseHints.Change change = new VoicePhraseHints.Change(
-            operator.start(), operator.end(), operator.group(), "乘以七");
-        String equation = checkedReading(span.replacing(text, change), Equality.TRUE);
+        if (span == null) return null;
+        String equation = interruptedMultiplication(span.in(text));
         // Use the arithmetic check to screen the hypothesis. Only a reread can confirm it.
         return equation == null ? null : new NumberReview(span, true, true, equation, null);
+    }
+
+    private static String interruptedMultiplication(String reading) {
+        Matcher operator = MISHEARD_TIMES_SEVEN.matcher(reading);
+        if (!operator.find()) return null;
+        String repaired = reading.substring(0, operator.start()) + "乘以七" + reading.substring(operator.end());
+        return operator.find() ? null : checkedReading(repaired, Equality.TRUE);
     }
 
     /** An invalid numeral may be reviewed only when a second decode confirms the complete equation. */
@@ -426,7 +457,7 @@ final class SpokenFormula {
 
     private static ExpressionSpan numberReviewSpan(String text, boolean labeled) {
         if (labeled) return labeledExpression(text);
-        return HEADING.matcher(text).find() ? null : new ExpressionSpan(0, text.length(), "");
+        return HEADING.matcher(text).find() ? null : new ExpressionSpan(0, text.length(), "", false);
     }
 
     private static final class NumberReview {
@@ -446,8 +477,7 @@ final class SpokenFormula {
 
         VoicePhraseHints.Change confirm(String note, String heard) {
             if (!heard.equals(equation) && !heard.equals(withEleven)) return null;
-            String space = labeled && " \t　".indexOf(note.charAt(span.start - 1)) < 0 ? " " : "";
-            return new VoicePhraseHints.Change(span.start, span.end, span.in(note), space + heard + span.comma);
+            return span.replacement(note, heard, labeled);
         }
     }
 
@@ -473,11 +503,13 @@ final class SpokenFormula {
         final int start;
         final int end;
         final String comma;
+        final boolean unpunctuated;
 
-        ExpressionSpan(int start, int end, String comma) {
+        ExpressionSpan(int start, int end, String comma, boolean unpunctuated) {
             this.start = start;
             this.end = end;
             this.comma = comma;
+            this.unpunctuated = unpunctuated;
         }
 
         String in(String text) {
@@ -486,6 +518,11 @@ final class SpokenFormula {
 
         String replacing(String text, VoicePhraseHints.Change change) {
             return text.substring(start, change.start) + change.spelling + text.substring(change.end, end);
+        }
+
+        VoicePhraseHints.Change replacement(String text, String equation, boolean labeled) {
+            String space = labeled && " \t　".indexOf(text.charAt(start - 1)) < 0 ? " " : "";
+            return new VoicePhraseHints.Change(start, end, in(text), space + equation + comma);
         }
     }
 
@@ -500,11 +537,14 @@ final class SpokenFormula {
         int start = label.end();
         int boundary = noteEnd(note, NOTE_BOUNDARY.matcher(note), start);
         int end = equationEnd(note, start, boundary);
-        String comma = end < boundary ? inferredComma(note, end) : "";
         if (label.find()) return null;
+        int unpunctuatedStart = end == boundary ? unpunctuatedNoteStart(note, start, boundary) : end;
+        boolean unpunctuated = unpunctuatedStart < end;
+        end = unpunctuatedStart;
+        String comma = end < boundary ? inferredComma(note, end) : "";
         while (start < end && " \t　".indexOf(note.charAt(start)) >= 0) start++;
         while (end > start && " \t　".indexOf(note.charAt(end - 1)) >= 0) end--;
-        return start == end ? null : new ExpressionSpan(start, end, comma);
+        return start == end ? null : new ExpressionSpan(start, end, comma, unpunctuated);
     }
 
     private static boolean looksLikeFlattenedFraction(String before, String after) {
@@ -554,6 +594,8 @@ final class SpokenFormula {
         if (scale != null) return scale;
         VoicePhraseHints.Change operator = suggestMisheardOperator(text);
         if (operator != null) return operator;
+        VoicePhraseHints.Change joined = suggestJoinedFormula(text);
+        if (joined != null) return joined;
         if (text.length() > 160) return null;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
@@ -573,7 +615,16 @@ final class SpokenFormula {
         if (!formatExpression(reading).equals(reading)) return null;
         VoicePhraseHints.Change change = operatorCorrection(operator);
         if (operator.find()) return null;
-        return checkedReading(span.replacing(text, change), Equality.TRUE) == null ? null : change;
+        String equation = checkedReading(span.replacing(text, change), Equality.TRUE);
+        if (equation == null) return null;
+        return span.unpunctuated ? span.replacement(text, equation, true) : change;
+    }
+
+    private static VoicePhraseHints.Change suggestJoinedFormula(String text) {
+        ExpressionSpan span = singleLabeledExpression(text);
+        if (span == null || !span.unpunctuated) return null;
+        String equation = checkedReading(span.in(text), Equality.TRUE);
+        return equation == null ? null : span.replacement(text, equation, true);
     }
 
     private static VoicePhraseHints.Change operatorCorrection(Matcher operator) {
@@ -610,7 +661,7 @@ final class SpokenFormula {
         Matcher suspect = MISHEARD_SCALE.matcher(text);
         if (!suspect.find() || LITERAL_NOTE.matcher(text).find()) return null;
         ExpressionSpan span = singleLabeledExpression(text);
-        if (span == null) span = new ExpressionSpan(0, text.length(), "");
+        if (span == null) span = new ExpressionSpan(0, text.length(), "", false);
         if (checkEquality(formatExpression(span.in(text).trim())) != Equality.FALSE) return null;
         suspect.region(span.start, span.end);
         if (!suspect.find()) return null;
