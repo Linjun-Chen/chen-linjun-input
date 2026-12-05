@@ -8,8 +8,8 @@ public final class SpeechSegmentsTest {
 
     public static void main(String[] args) {
         for (boolean continuous : new boolean[] {false, true}) {
-            require(!SpeechSegments.needsSegmentation(40 * RATE, RATE, continuous, true),
-                "keep complete X-ASR context through forty seconds");
+            require(SpeechSegments.needsSegmentation(40 * RATE, RATE, continuous, true) == continuous,
+                "keep the selected recording mode through forty seconds");
             require(SpeechSegments.needsSegmentation(40 * RATE + 1, RATE, continuous, true),
                 "bound X-ASR decoding in either recording mode");
             require(SpeechSegments.needsSegmentation(25 * RATE, RATE, continuous, false) == continuous,

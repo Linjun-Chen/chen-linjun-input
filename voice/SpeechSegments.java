@@ -11,8 +11,7 @@ final class SpeechSegments {
     private SpeechSegments() {}
 
     static boolean needsSegmentation(int frameCount, int rate, boolean continuous, boolean xAsr) {
-        if (xAsr) return frameCount > X_ASR_DIRECT_SECONDS * rate;
-        return continuous;
+        return continuous || (xAsr && frameCount > X_ASR_DIRECT_SECONDS * rate);
     }
 
     static int end(float[] samples, int from, int rate) {
