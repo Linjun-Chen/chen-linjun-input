@@ -27,6 +27,7 @@ public final class DictationEditorTest {
         formulaHeadings();
         formulaNotes();
         spokenNumberReview();
+        malformedNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
         same("uncertain term remains a suggestion", spoken, terminology.formatted);
@@ -359,6 +360,67 @@ public final class DictationEditorTest {
             same("preserve a literal large number / " + control, false,
                 DictationEditor.draft(control, null, "", true).formulaSuggestion);
         }
+    }
+
+    private static void malformedNumberReview() {
+        String[][] examples = {
+            {"算式是7加上时等于17，先核对这一行。", "算式是七加上十等于十七先核对这一行",
+                "算式是 7+10=17，先核对这一行。"},
+            {"公式是十0的立方等于1000，下一题请写过程。", "公式是十的立方等于一千下一题请写过程",
+                "公式是 10³=1000，下一题请写过程。"},
+            {"按原样照抄这条错题算式是10乘亿等于11下一行写批注。",
+                "按原样照抄这条错题算式是十乘一等于十一下一行写批注",
+                "按原样照抄这条错题算式是 10×1=11，下一行写批注。"},
+            {"十三加上時等于23。", "十三加上十等于二十三", "13+10=23"},
+        };
+        for (String[] example : examples) {
+            String raw = example[0];
+            DictationEditor.Draft original = DictationEditor.draft(raw, null, "", true);
+            same("invalid numeral stays as heard before a second reading", raw, original.formatted);
+            same("no suggestion before a second decode", false, original.formulaSuggestion);
+            same("reread a narrowly identifiable number", true, original.canReviewNumbers());
+            DictationEditor.Draft reviewed = original.withNumberReview(example[1]);
+            same("second reading presents a number suggestion", true, reviewed.numberSuggestion);
+            same("declining a suggestion keeps the formatted draft", raw, reviewed.withAcceptedTerms(new BitSet()));
+            same("raw transcript is available after rereading", raw, reviewed.raw);
+            same("explicitly accepting formats the intended equation", example[2], accept(reviewed, 0));
+            same("plain transcription does not request a second reading", false,
+                DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+        }
+
+        DictationEditor.Draft copied = DictationEditor.draft(examples[2][0], null, "", true);
+        same("a reread must preserve the documented wrong answer", copied, copied.withNumberReview(
+            "按原样照抄这条错题算式是十乘一等于十下一行写批注"));
+        DictationEditor.Draft addition = DictationEditor.draft(examples[0][0], null, "", true);
+        same("a good result alone cannot corroborate a changed operator", addition, addition.withNumberReview(
+            "算式是二十七减十等于十七先核对这一行"));
+        same("a partial reread does not confirm the entire expression", addition, addition.withNumberReview(
+            "算式是七加上十"));
+        for (String text : new String[] {
+            "「算式是7加上时等于17」", "加时赛开始后先核对比分。", "公式是七加上时等于时。",
+            "算式是7加上时等于17，公式是2得平方。", "照抄错题算式是7加上时等于17。",
+            "算式是10乘亿等于11。", "照抄算式是10乘亿等于11。", "原样照抄错题算式是10乘亿等于10。",
+            "公司预算是两亿，先核对收据。",
+        }) {
+            same("avoid speculating outside one corroborated equation / " + text, false,
+                DictationEditor.draft(text, null, "", true).canReviewNumbers());
+        }
+        DictationEditor.Draft literal = DictationEditor.draft("算式是十二亿加一等于十二亿零一。", null, "", true);
+        same("keep the complete literal large numbers", "算式是 1200000000+1=1200000001", literal.formatted);
+        same("do not reinterpret a written magnitude as a single digit", literal, literal.withNumberReview(
+            "算式是十二亿加一等于十二亿零一"));
+        same("calculate the written coefficient before 万", "230000+50000=280000",
+            DictationEditor.draft("23万加5万等于28万", null, "", true).formatted);
+        same("keep the short and long forms of the ten-thousand unit in one expression", "210050000+1=210050001",
+            DictationEditor.draft("2亿1005万加1等于2亿1005万零一", null, "", true).formatted);
+        same("quantities outside a formula remain prose", "我们先检查这23万元的报销。",
+            DictationEditor.draft("我们先检查这23万元的报销。", null, "", true).formatted);
+        same("10 to the fourth agrees with the reread of the complete expression",
+            "公式是 10⁴=10000，最后写日期。", accept(DictationEditor.draft(
+                "公式是1的4次方等于1万，最后写日期。", null, "", true).withNumberReview(
+                    "公式是十的四次方等于一万最后写日期"), 0));
+        same("a single 下行 cue preserves the rest of the note", "公式是 12+1=13，下行写注释。",
+            DictationEditor.draft("公式是12加1等于13下行写注释。", null, "", true).formatted);
     }
 
     private static void spokenNumberReview() {

@@ -25,11 +25,12 @@ final class SpokenFormula {
     private static final String THOUSANDS = NONZERO + "千(?:" + HUNDREDS + "|" + ZERO
         + "(?:" + ANY_TENS + "|" + NONZERO + "))?";
     private static final String UNDER_TEN_THOUSAND = THOUSANDS + "|" + HUNDREDS + "|" + ANY_TENS + "|" + NONZERO;
-    private static final String TEN_THOUSANDS = "(?:" + UNDER_TEN_THOUSAND + ")万(?:" + THOUSANDS + "|" + ZERO
+    private static final String LARGE_UNIT_COEFFICIENT = "(?:[1-9][0-9]{0,3}|" + UNDER_TEN_THOUSAND + ")";
+    private static final String TEN_THOUSANDS = LARGE_UNIT_COEFFICIENT + "万(?:" + THOUSANDS + "|" + ZERO
         + "(?:" + HUNDREDS + "|" + ANY_TENS + "|" + NONZERO + "))?";
-    private static final String HUNDRED_MILLIONS = "(?:[1-9][0-9]{0,3}|" + UNDER_TEN_THOUSAND + ")亿"
+    private static final String HUNDRED_MILLIONS = LARGE_UNIT_COEFFICIENT + "亿"
         + "(?:" + TEN_THOUSANDS + "|" + ZERO + "(?:" + TEN_THOUSANDS + "|" + UNDER_TEN_THOUSAND + "))?";
-    private static final String INTEGER = "(?:" + HUNDRED_MILLIONS + "|[0-9]+|" + TEN_THOUSANDS
+    private static final String INTEGER = "(?:" + HUNDRED_MILLIONS + "|" + TEN_THOUSANDS + "|[0-9]+"
         + "|" + UNDER_TEN_THOUSAND + "|" + ZERO + ")";
     private static final List<String> ENGLISH_NUMBERS = Arrays.asList(
         "zero", "one", "two", "three", "four", "five", "six", "seven", "eight", "nine", "ten",
@@ -55,25 +56,32 @@ final class SpokenFormula {
     private static final Pattern MISHEARD_HEADING = Pattern.compile("(" + FORMULA_NAME + ")[ \\t　]*"
         + "(?:(" + MERGED_TEN + ")|[式使失])");
     private static final Pattern LITERAL_NOTE = Pattern.compile("故意|照抄|照录|原样|错题|错误|错例|反例");
+    private static final Pattern COPYING_WRONG_EXAMPLE = Pattern.compile(
+        "(?:照抄|照录|原样)[^。！？；;\\r\\n]{0,16}(?:错题|错例|反例)[^。！？；;\\r\\n]{0,8}$");
     private static final Pattern ONE_OR_TEN = Pattern.compile("(?<![.0-9])(?:10|1)(?![.0-9])");
     private static final String NUMBER_CHARS = "0-9零〇一二三四五六七八九两十百千万亿.．点";
     private static final Pattern MISHEARD_SCALE = Pattern.compile("(?<![" + NUMBER_CHARS
         + "])(?:10|十|(1|一))亿(?![" + NUMBER_CHARS + "])");
+    private static final String REVIEW_NUMBER_CHARS = NUMBER_CHARS + "０-９億";
+    private static final Pattern MALFORMED_NUMBER = Pattern.compile("(?<![" + REVIEW_NUMBER_CHARS
+        + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])");
     private static final String REVIEW_VALUE = "−?[0-9]{1,12}(?:\\.[0-9]{1,6})?";
     private static final Pattern REVIEW_EQUALITY = Pattern.compile("(" + REVIEW_VALUE + ")([²³⁴])?"
         + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
         + "(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?");
     private static final String NOTE_FOLLOWUP = "(?:最后|随后|接着)[ \\t　]*(?:再[ \\t　]*)?"
         + "(?:把|填|写|抄|画|读|记下|核对|检查|验算|保留|标)";
+    private static final String CHECK_FOLLOWUP = "(?:先|再)[ \\t　]*(?:核对|检查)";
     private static final String RESULT_FOLLOWUP = "(?:把|将)[ \\t　]*(?:结果|答案|算式|它)[ \\t　]*"
         + "(?:圈|框|写|抄|填|记|标)";
-    private static final String NEXT_FOLLOWUP = "下[一1](?:行|题|步)[ \\t　]*(?:请[ \\t　]*)?"
+    private static final String NEXT_FOLLOWUP = "下(?:[一1]?行|[一1][题步])[ \\t　]*(?:请[ \\t　]*)?"
         + "(?:留空|写|抄|看|读|画|核对|检查|继续)";
-    private static final Pattern JOINED_FOLLOWUP = Pattern.compile(NOTE_FOLLOWUP + "|" + RESULT_FOLLOWUP + "|" + NEXT_FOLLOWUP);
+    private static final Pattern JOINED_FOLLOWUP = Pattern.compile(NOTE_FOLLOWUP + "|" + RESULT_FOLLOWUP
+        + "|" + NEXT_FOLLOWUP + "|" + CHECK_FOLLOWUP);
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
         + "|(?:[，,][ \\t　]*)?(?=(?:" + FORMULA_LABEL + "))"
-        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|先(?:核对|检查)"
-        + "|记在|我们|继续|" + NOTE_FOLLOWUP + "|" + RESULT_FOLLOWUP + "))");
+        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|"
+        + JOINED_FOLLOWUP.pattern() + "))");
     private static final Pattern SPOKEN = Pattern.compile("[\\p{IsHan}]|[A-Za-z]{2,}");
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
         + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
@@ -220,7 +228,7 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
-        if (reviewOneOrTen(formatted) != null) return true;
+        if (reviewMalformedNumber(formatted) != null || reviewOneOrTen(formatted) != null) return true;
         String original = raw.trim();
         return !formatted.equals(original) && formatted.equals(formatExpression(original))
             && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
@@ -229,6 +237,12 @@ final class SpokenFormula {
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String formatted, String spoken) {
         String original = spoken.trim();
+        NumberReview malformed = reviewMalformedNumber(formatted);
+        if (malformed != null) {
+            ExpressionSpan span = numberReviewSpan(original, malformed.labeled);
+            return span != null && malformed.equation.equals(formatExpression(span.in(original)))
+                ? malformed.change : null;
+        }
         VoicePhraseHints.Change ten = reviewOneOrTen(formatted);
         if (ten != null) {
             ExpressionSpan primary = singleLabeledExpression(formatted);
@@ -276,6 +290,46 @@ final class SpokenFormula {
             heard.substring(heardStart, heardChangedEnd));
     }
 
+    /** An invalid numeral may be reviewed only when a second decode confirms the complete equation. */
+    private static NumberReview reviewMalformedNumber(String text) {
+        Matcher number = MALFORMED_NUMBER.matcher(text);
+        if (!number.find()) return null;
+        Matcher heading = HEADING.matcher(text);
+        boolean labeled = heading.find();
+        ExpressionSpan span = numberReviewSpan(text, labeled);
+        if (span == null || !number.region(span.start, span.end).find()) return null;
+        boolean bareScale = number.group(1) != null;
+        boolean copied = labeled && COPYING_WRONG_EXAMPLE.matcher(text).region(0, heading.start()).find();
+        if (LITERAL_NOTE.matcher(text).find() && !(copied && bareScale)) return null;
+        String candidate = text.substring(span.start, number.start()) + (bareScale ? "一" : "十")
+            + text.substring(number.end(), span.end);
+        if (number.find()) return null;
+        String equation = formatExpression(candidate);
+        if (checkEquality(equation) != (copied ? Equality.FALSE : Equality.TRUE)) return null;
+        String before = span.in(text);
+        String space = labeled && " \t　".indexOf(text.charAt(span.start - 1)) < 0 ? " " : "";
+        String comma = span.joinedFollowup ? "，" : "";
+        return new NumberReview(equation, labeled,
+            new VoicePhraseHints.Change(span.start, span.end, before, space + equation + comma));
+    }
+
+    private static ExpressionSpan numberReviewSpan(String text, boolean labeled) {
+        if (labeled) return labeledExpression(text);
+        return HEADING.matcher(text).find() ? null : new ExpressionSpan(0, text.length(), false);
+    }
+
+    private static final class NumberReview {
+        final String equation;
+        final boolean labeled;
+        final VoicePhraseHints.Change change;
+
+        NumberReview(String equation, boolean labeled, VoicePhraseHints.Change change) {
+            this.equation = equation;
+            this.labeled = labeled;
+            this.change = change;
+        }
+    }
+
     /** The second transcript must confirm the one short integer that makes the equation hold. */
     private static VoicePhraseHints.Change reviewOneOrTen(String formatted) {
         if (!ONE_OR_TEN.matcher(formatted).find()) return null;
@@ -297,10 +351,12 @@ final class SpokenFormula {
     private static final class ExpressionSpan {
         final int start;
         final int end;
+        final boolean joinedFollowup;
 
-        ExpressionSpan(int start, int end) {
+        ExpressionSpan(int start, int end, boolean joinedFollowup) {
             this.start = start;
             this.end = end;
+            this.joinedFollowup = joinedFollowup;
         }
 
         String in(String text) {
@@ -313,14 +369,21 @@ final class SpokenFormula {
     }
 
     private static ExpressionSpan singleLabeledExpression(String note) {
+        // For the older review paths preserve the literal-note rule for both readings.
+        return LITERAL_NOTE.matcher(note).find() ? null : labeledExpression(note);
+    }
+
+    private static ExpressionSpan labeledExpression(String note) {
         Matcher label = HEADING.matcher(note);
-        if (!label.find() || LITERAL_NOTE.matcher(note).find()) return null;
+        if (!label.find()) return null;
         int start = label.end();
-        int end = followupStart(note, start, noteEnd(note, NOTE_BOUNDARY.matcher(note), start));
+        int boundary = noteEnd(note, NOTE_BOUNDARY.matcher(note), start);
+        int end = followupStart(note, start, boundary);
+        boolean joined = end < boundary;
         if (label.find()) return null;
         while (start < end && " \t　".indexOf(note.charAt(start)) >= 0) start++;
         while (end > start && " \t　".indexOf(note.charAt(end - 1)) >= 0) end--;
-        return start == end ? null : new ExpressionSpan(start, end);
+        return start == end ? null : new ExpressionSpan(start, end, joined);
     }
 
     private static boolean looksLikeFlattenedFraction(String before, String after) {
@@ -407,7 +470,7 @@ final class SpokenFormula {
         Matcher suspect = MISHEARD_SCALE.matcher(text);
         if (!suspect.find() || LITERAL_NOTE.matcher(text).find()) return null;
         ExpressionSpan span = singleLabeledExpression(text);
-        if (span == null) span = new ExpressionSpan(0, text.length());
+        if (span == null) span = new ExpressionSpan(0, text.length(), false);
         if (checkEquality(formatExpression(span.in(text).trim())) != Equality.FALSE) return null;
         suspect.region(span.start, span.end);
         if (!suspect.find()) return null;
@@ -634,10 +697,15 @@ final class SpokenFormula {
     private static String number(String value) {
         int english = englishNumber(value.toLowerCase(Locale.ROOT));
         if (english >= 0) return Integer.toString(english);
-        int hundredMillions = value.indexOf('亿');
-        if (hundredMillions >= 0) {
-            BigDecimal major = new BigDecimal(number(value.substring(0, hundredMillions))).scaleByPowerOfTen(8);
-            String remainder = value.substring(hundredMillions + 1);
+        int majorUnit = value.indexOf('亿');
+        int places = 8;
+        if (majorUnit < 0) {
+            majorUnit = value.indexOf('万');
+            places = 4;
+        }
+        if (majorUnit >= 0) {
+            BigDecimal major = new BigDecimal(number(value.substring(0, majorUnit))).scaleByPowerOfTen(places);
+            String remainder = value.substring(majorUnit + 1);
             BigDecimal minor = remainder.isEmpty() ? BigDecimal.ZERO : new BigDecimal(number(remainder));
             return major.add(minor).toPlainString();
         }
@@ -645,16 +713,10 @@ final class SpokenFormula {
         int point = 0;
         while (point < value.length() && "点.．".indexOf(value.charAt(point)) < 0) point++;
         int sum = 0;
-        int tenThousands = 0;
         for (int index = 0; index < point; index++) {
             char current = value.charAt(index);
             int place = PLACE_UNITS.indexOf(current);
-            if (current == '万') {
-                if (result.length() != 0) sum += result.charAt(result.length() - 1) - '0';
-                tenThousands = sum * 10000;
-                sum = 0;
-                result.setLength(0);
-            } else if (place < 0) {
+            if (place < 0) {
                 result.append(digit(current));
             } else {
                 int coefficient = result.length() == 0 ? 1 : result.charAt(result.length() - 1) - '0';
@@ -663,10 +725,10 @@ final class SpokenFormula {
                 result.setLength(0);
             }
         }
-        if (sum != 0 || tenThousands != 0) {
+        if (sum != 0) {
             if (result.length() != 0) sum += result.charAt(result.length() - 1) - '0';
             result.setLength(0);
-            result.append(tenThousands + sum);
+            result.append(sum);
         }
         if (point < value.length()) {
             result.append('.');
