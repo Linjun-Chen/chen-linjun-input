@@ -14,8 +14,9 @@ MOD_ALT_CONTROL_NOREPEAT = 0x4003
 HOTKEY_ID = 1
 RECORD_HOTKEY_ID = 2
 WM_HOTKEY, WM_QUIT = 0x0312, 0x0012
-EM_REPLACESEL = 0x00C2
+WM_GETTEXTLENGTH, EM_GETSEL, EM_GETLIMITTEXT, EM_REPLACESEL = 0x000E, 0x00B0, 0x00D5, 0x00C2
 ES_MULTILINE, ES_PASSWORD, ES_READONLY = 0x0004, 0x0020, 0x0800
+ES_AUTOVSCROLL, ES_AUTOHSCROLL = 0x0040, 0x0080
 EDIT_CLASSES = {"edit", "richedit20w", "richedit50w", "richeditd2dpt"}
 
 
@@ -88,6 +89,13 @@ def focused_edit():
     return EditTarget(window, control, owner.value, thread, bool(style & ES_MULTILINE))
 
 
+def read_edit_value(control, message):
+    result = c.c_size_t()
+    if send_with_timeout(control, message, 0, 0, 0x0022, 300, c.byref(result)):
+        return result.value
+    return None
+
+
 def insert_draft(target, text):
     if target is None or not text or "\x00" in text:
         return False
@@ -96,8 +104,24 @@ def insert_draft(target, text):
     if focused_edit() != target:
         return False
     text = text.replace("\r\n", "\n").replace("\r", "\n").replace("\n", "\r\n")
+    length = len(text.encode("utf-16-le")) // 2
+    # These Edit styles clip text to the visible area unless the control can scroll.
+    scroll = ES_AUTOVSCROLL if target.multiline else ES_AUTOHSCROLL
+    if not window_style(target.control, -16) & scroll:
+        return False
+    selection = read_edit_value(target.control, EM_GETSEL)
+    size = read_edit_value(target.control, WM_GETTEXTLENGTH)
+    limit = read_edit_value(target.control, EM_GETLIMITTEXT)
+    # EM_GETSEL's pointer-free response cannot carry offsets beyond 16 bits.
+    if selection is None or selection >= 0xFFFFFFFF or size is None or limit is None:
+        return False
+    start, end = selection & 0xFFFF, selection >> 16
+    if not 0 <= start <= end <= size or size - (end - start) + length > limit:
+        return False
+    if focused_edit() != target:
+        return False
     # Address the exact, verified control. EM_REPLACESEL preserves its own undo.
-    payload = c.create_unicode_buffer(text, len(text.encode("utf-16-le")) // 2 + 1)
+    payload = c.create_unicode_buffer(text, length + 1)
     result = c.c_size_t()
     return bool(send_with_timeout(target.control, EM_REPLACESEL, 1, c.addressof(payload),
                                   0x0022, 300, c.byref(result)))
