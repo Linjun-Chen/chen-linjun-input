@@ -1,0 +1,29 @@
+id	language	kind	spoken	expected
+followup-divide-63	zh	formula	公式是六十三除以一等于六十三，随后讨论解题思路。	公式是 63÷1=63，随后讨论解题思路。
+followup-add-49	zh	formula	这道题的算式是四十九加七等于五十六，接着讲下一例。	这道题的算式是 49+7=56，接着讲下一例。
+followup-power-18	zh	formula	方程式是十八的平方等于三百二十四，最后答疑。	方程式是 18²=324，最后答疑。
+followup-subtract-34	zh	formula	算式是三十四减九等于二十五，随后说明方法。	算式是 34−9=25，随后说明方法。
+followup-times-74	zh	formula	公式是七十四乘以一等于七十四，接着讨论单位。	公式是 74×1=74，接着讨论单位。
+followup-times-26	zh	formula	算式是二十六乘一等于二十六，最后提交作业。	算式是 26×1=26，最后提交作业。
+followup-times-83	zh	formula	公式是八十三乘以一等于八十三，然后继续。	公式是 83×1=83，然后继续。
+followup-times-62	zh	formula	算式是六十二乘一等于六十二，接着读下一题。	算式是 62×1=62，接着读下一题。
+followup-radical	zh	formula	公式是根号下四十九等于七，随后完成证明。	公式是 √49=7，随后完成证明。
+copy-wrong-eleven-new	zh	formula	照抄这道错题，公式是十一乘以一等于十八，最后对照笔记。	照抄这道错题，公式是 11×1=18，最后对照笔记。
+copy-wrong-seventeen	zh	formula	请照录这个反例，算式是十七乘一等于十三，接着讨论错误。	请照录这个反例，算式是 17×1=13，接着讨论错误。
+copy-wrong-billion	zh	formula	照抄这个错例，算式是十亿乘以一等于十七，随后说明。	照抄这个错例，算式是 1000000000×1=17，随后说明。
+pause-divide-88	zh	formula	公式是八十八除，以十一等于八，接着复习。	公式是 88÷11=8，接着复习。
+pause-times-four	zh	formula	算式是二十九乘，以四等于一百一十六，最后讨论。	算式是 29×4=116，最后讨论。
+pause-times-large	zh	formula	算式是三乘，以两亿等于六亿，随后复习。	算式是 3×200000000=600000000，随后复习。
+pause-divide-decimal	zh	formula	公式是八点四除，以两等于四点二，接着读答案。	公式是 8.4÷2=4.2，接着读答案。
+followup-percent	zh	formula	算式是二十五加百分之五等于二十五点零五，随后讲评。	算式是 25+5%=25.05，随后讲评。
+followup-times-zero	zh	formula	公式是三十七乘以零等于零，接着复查小数点。	公式是 37×0=0，接着复查小数点。
+followup-fraction	zh	formula	公式是三分之二加三分之一等于一，最后换个例子。	公式是 2/3+1/3=1，最后换个例子。
+followup-power-four	zh	formula	公式是三的四次方等于八十一，接着完成草稿。	公式是 3⁴=81，接着完成草稿。
+leave-operand	zh	control	公式是四十一乘以等于四十一，空白先留着，接着交卷。
+leave-operand-short	zh	control	算式是四十五乘以等于四十五，乘数先留空。
+finish-expression	zh	control	算式是二的平方，最后再下除以三。
+unit-area	zh	control	公式说明里有平方厘米，随后换单位。
+unit-after-result	zh	control	公式是二的平方等于四平方厘米，随后标明面积。
+ordinary-billions	zh	control	十亿预算还得进一步核对，接着我们商量。
+verbatim-empty	zh	control	请原样抄下这句话，公式是二十一乘以等于二十一，随后保留空格。
+prose-operator	zh	control	我们坐车时以安全为准，接着商量去哪。
