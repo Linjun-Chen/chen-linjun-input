@@ -81,10 +81,12 @@ final class SpokenFormula {
         + "(?:圈|框|写|抄|填|记|标)";
     private static final String NEXT_FOLLOWUP = "下(?:[一1]?行|[一1][题步])[ \\t　]*(?:请[ \\t　]*)?"
         + "(?:留空|写|抄|看|读|画|核对|检查|继续)";
+    private static final String WRITE_FOLLOWUP = "(?:抄|记)在(?=[\\p{IsHan}])|核对(?:一下)?(?:符号|小数点|答案|结果)";
     private static final String KNOWN_FOLLOWUP = NOTE_FOLLOWUP + "|" + RESULT_FOLLOWUP
-        + "|" + NEXT_FOLLOWUP + "|" + CHECK_FOLLOWUP;
+        + "|" + NEXT_FOLLOWUP + "|" + CHECK_FOLLOWUP + "|" + WRITE_FOLLOWUP;
     private static final Pattern JOINED_FOLLOWUP = Pattern.compile("(?:[，,][ \\t　]*)?(?:"
         + KNOWN_FOLLOWUP + "|" + EQUATION_FOLLOWUP + ")");
+    private static final Pattern PROSE_PAUSE = Pattern.compile("[，,][ \\t　]*(?=[\\p{IsHan}A-Za-z])");
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
         + "|(?:[，,][ \\t　]*)?(?=(?:" + FORMULA_LABEL + "))"
         + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|"
@@ -134,8 +136,12 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final String PAUSE = "[,，][ \\t　]*";
     private static final String CHINESE_OPERATOR_JOIN = "[ \\t　]*(?:" + PAUSE + ")?";
-    private static final Pattern MISHEARD_OPERATOR = Pattern.compile("(胜" + CHINESE_OPERATOR_JOIN
-        + "以)|除[ \\t　]*一(?=[ \\t　]*两)");
+    private static final Pattern MISHEARD_OPERATOR = Pattern.compile("([胜升剩]" + CHINESE_OPERATOR_JOIN
+        + "以)|([乘除])" + CHINESE_OPERATOR_JOIN + "(?:一(?=[ \\t　]*两)|[乙已](?=[ \\t　]*["
+        + REVIEW_NUMBER_CHARS + "]))");
+    private static final Pattern MISHEARD_TIMES_SEVEN = Pattern.compile(
+        "(?:[胜升]" + CHINESE_OPERATOR_JOIN + "[以乙已一]|乘" + CHINESE_OPERATOR_JOIN + "[以乙已])"
+        + CHINESE_OPERATOR_JOIN + "[七7气起其](?=[ \\t　]*(?:等[于於]|[=＝]))");
     private static final Pattern MISHEARD_ONE_HUNDRED_MILLION = Pattern.compile("乘(?:"
         + CHINESE_OPERATOR_JOIN + "以)?[ \\t　]*(?:1|一)亿(?![" + REVIEW_NUMBER_CHARS + "])");
     private static final String ENGLISH_OPERATOR_JOIN = "(?:[ \\t]+|[ \\t]*" + PAUSE + ")";
@@ -183,7 +189,7 @@ final class SpokenFormula {
             String original = text.substring(start, end);
             String formula = formatExpression(original);
             if (formula.equals(original)) {
-                int joined = followupStart(text, labels.end(), end);
+                int joined = equationEnd(text, labels.end(), end);
                 if (joined == end) continue;
                 String body = text.substring(labels.end(), joined).trim();
                 String expression = formatExpression(body);
@@ -209,6 +215,24 @@ final class SpokenFormula {
     private static int followupStart(String text, int start, int end) {
         Matcher followup = JOINED_FOLLOWUP.matcher(text).region(start, end);
         return followup.find() ? followup.start() : end;
+    }
+
+    private static int equationEnd(String text, int start, int end) {
+        int followup = followupStart(text, start, end);
+        Matcher pauses = PROSE_PAUSE.matcher(text).region(start, followup);
+        Matcher continuation = OPERATOR.matcher(text);
+        while (pauses.find() && pauses.start() - start <= 160) {
+            int comma = pauses.start();
+            if (continuation.region(comma, end).lookingAt()) continue;
+            String body = text.substring(start, comma).trim();
+            if (checkedReading(body, Equality.TRUE) != null) return comma;
+            Matcher uncertain = MISHEARD_OPERATOR.matcher(body);
+            if (!uncertain.find()) continue;
+            VoicePhraseHints.Change change = operatorCorrection(uncertain);
+            String reading = body.substring(0, change.start) + change.spelling + body.substring(change.end);
+            if (!uncertain.find() && checkedReading(reading, Equality.TRUE) != null) return comma;
+        }
+        return followup;
     }
 
     private static String inferredComma(String text, int start) {
@@ -263,7 +287,14 @@ final class SpokenFormula {
         NumberReview number = reviewSpokenNumber(raw, formatted);
         if (number != null) {
             ExpressionSpan span = numberReviewSpan(original, number.labeled);
-            return span == null ? null : number.confirm(formatted, formatExpression(span.in(original)));
+            if (span == null) return null;
+            String hearing = span.in(original);
+            String heard = formatExpression(hearing);
+            if (number.multiplier && heard.equals(hearing)) {
+                VoicePhraseHints.Change operator = suggestMisheardOperator(original);
+                if (operator != null) heard = formatExpression(span.replacing(original, operator));
+            }
+            return number.confirm(formatted, heard);
         }
         VoicePhraseHints.Change ten = reviewOneOrTen(formatted);
         if (ten != null) {
@@ -314,7 +345,21 @@ final class SpokenFormula {
 
     private static NumberReview reviewSpokenNumber(String raw, String formatted) {
         NumberReview malformed = reviewMalformedNumber(formatted);
-        return malformed == null ? reviewInflatedMultiplier(raw, formatted) : malformed;
+        if (malformed != null) return malformed;
+        NumberReview inflated = reviewInflatedMultiplier(raw, formatted);
+        return inflated == null ? reviewInterruptedMultiplication(formatted) : inflated;
+    }
+
+    private static NumberReview reviewInterruptedMultiplication(String text) {
+        Matcher operator = MISHEARD_TIMES_SEVEN.matcher(text);
+        if (!operator.find()) return null;
+        ExpressionSpan span = singleLabeledExpression(text);
+        if (span == null || !operator.region(span.start, span.end).find()) return null;
+        VoicePhraseHints.Change change = new VoicePhraseHints.Change(
+            operator.start(), operator.end(), operator.group(), "乘以七");
+        String equation = checkedReading(span.replacing(text, change), Equality.TRUE);
+        // Use the arithmetic check to screen the hypothesis. Only a reread can confirm it.
+        return equation == null ? null : new NumberReview(span, true, true, equation, null);
     }
 
     /** An invalid numeral may be reviewed only when a second decode confirms the complete equation. */
@@ -454,7 +499,7 @@ final class SpokenFormula {
         if (!label.find()) return null;
         int start = label.end();
         int boundary = noteEnd(note, NOTE_BOUNDARY.matcher(note), start);
-        int end = followupStart(note, start, boundary);
+        int end = equationEnd(note, start, boundary);
         String comma = end < boundary ? inferredComma(note, end) : "";
         if (label.find()) return null;
         while (start < end && " \t　".indexOf(note.charAt(start)) >= 0) start++;
@@ -526,10 +571,14 @@ final class SpokenFormula {
         if (span == null || !operator.region(span.start, span.end).find()) return null;
         String reading = span.in(text);
         if (!formatExpression(reading).equals(reading)) return null;
-        VoicePhraseHints.Change change = new VoicePhraseHints.Change(operator.start(), operator.end(), operator.group(),
-            operator.group(1) != null ? "乘以" : "除以");
+        VoicePhraseHints.Change change = operatorCorrection(operator);
         if (operator.find()) return null;
         return checkedReading(span.replacing(text, change), Equality.TRUE) == null ? null : change;
+    }
+
+    private static VoicePhraseHints.Change operatorCorrection(Matcher operator) {
+        return new VoicePhraseHints.Change(operator.start(), operator.end(), operator.group(),
+            operator.group(1) != null ? "乘以" : operator.group(2) + "以");
     }
 
     private static VoicePhraseHints.Change suggestMisheardHeading(String text) {

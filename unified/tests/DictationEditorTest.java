@@ -26,7 +26,9 @@ public final class DictationEditorTest {
         formulaSuggestions();
         formulaHeadings();
         formulaNotes();
+        formulaNotesWithFollowingProse();
         misheardOperators();
+        interruptedMultiplication();
         spokenNumberReview();
         malformedNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
@@ -480,13 +482,17 @@ public final class DictationEditorTest {
         String[][] cases = {
             {"算式是3胜，以2亿等于6亿，随后复习。", "算式是 3×200000000=600000000，随后复习。"},
             {"公式是8.4除一两等于4.2，接着读答案。", "公式是 8.4÷2=4.2，接着读答案。"},
+            {"公式是负26除，一两等于负13，接着检查。", "公式是 −26÷2=−13，接着检查。"},
+            {"算式是12.5乘，一两等于25，随后核对。", "算式是 12.5×2=25，随后核对。"},
+            {"公式是82升，以5等于410，随后核对。", "公式是 82×5=410，随后核对。"},
+            {"算式是189除乙7等于27，再念一遍。", "算式是 189÷7=27，再念一遍。"},
             {"笔记里算式是负三胜以四等于负十二随后验算。", "笔记里算式是 −3×4=−12，随后验算。"},
         };
         for (String[] example : cases) {
             DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
             same("operator draft remains verbatim", example[0], draft.raw);
             same("operator suggestion waits for confirmation", example[0], draft.formatted);
-            same("one ambiguous operator presents a formula suggestion", true, draft.formulaSuggestion);
+            same("one ambiguous operator presents a formula suggestion / " + example[0], true, draft.formulaSuggestion);
             same("confirmed operator preserves operands and surrounding prose", example[1], accept(draft, 0));
             same("disabled formatting does not propose an operator", false,
                 DictationEditor.draft(example[0], null, "", false).formulaSuggestion);
@@ -499,6 +505,8 @@ public final class DictationEditorTest {
             "请原样抄下，算式是三胜以两等于六，随后练习。",
             "算式是三胜以两等于六，方程式是四加一等于五。",
             "算式是三胜以两加一胜以两等于八。",
+            "除一两道题。",
+            "请乘，一两勺咖啡粉。",
         }) {
             same("uncertain, literal, or nonmathematical operator / " + text, false,
                 DictationEditor.draft(text, null, "", true).formulaSuggestion);
@@ -520,6 +528,61 @@ public final class DictationEditorTest {
         }
         same("a genuine large result does not trigger multiplier review", false, DictationEditor.draft(
             "公式是两乘一亿等于两亿，随后核对。", null, "", true).canReviewMultiplier());
+    }
+
+    private static void formulaNotesWithFollowingProse() {
+        for (String[] example : new String[][]{
+            {"下一行算式是38除以二等于19，写完看下页。", "下一行算式是 38÷2=19，写完看下页。"},
+            {"公式是6.5乘以7等于45.5，小数点留在中间。", "公式是 6.5×7=45.5，小数点留在中间。"},
+            {"算式是31乘以2等于62记在空白处。", "算式是 31×2=62，记在空白处。"},
+            {"算式是五加三等于八，乘以一还是八。", "算式是五加三等于八，乘以一还是八。"},
+            {"算式是九减一等于八，九十一组。", "算式是 9−1=8，九十一组。"},
+            {"算式是一加二等于3，000附近要留空。", "算式是一加二等于3，000附近要留空。"},
+            {"公式是6.5乘以7等于46，小数点留在中间。", "公式是6.5乘以7等于46，小数点留在中间。"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
+            same("keep the reported note before formatting", example[0], draft.raw);
+            same("format a complete equation before prose", example[1], draft.formatted);
+        }
+    }
+
+    private static void interruptedMultiplication() {
+        String raw = "先核对算式是62升，乙气等于434，接着检查个位。";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("interrupted multiplication leaves the original draft visible", raw, draft.formatted);
+        same("arithmetic without a second hearing cannot suggest a change", false, draft.formulaSuggestion);
+        same("a second reading can resolve the garbled operator and factor", true, draft.canReviewMultiplier());
+        for (String heard : new String[]{
+            "算式是六十二乘以七等于四百三十四接着检查各位",
+            "算式是六十二胜，以七等于四百三十四接着检查各位",
+        }) {
+            DictationEditor.Draft reviewed = draft.withNumberReview(heard);
+            same("a reread still requires confirmation", raw, reviewed.formatted);
+            same("only the formula changes on confirmation",
+                "先核对算式是 62×7=434，接着检查个位。", accept(reviewed, 0));
+            same("retain the original to restore", raw, reviewed.raw);
+        }
+        for (String heard : new String[]{
+            "算式是六十二乘以六等于四百三十四",
+            "算式是六十二乘以等于四百三十四",
+            "算式是三十一乘以十四等于四百三十四",
+            "算式是六十二乘以七等于四百三十三",
+            "等于四百三十四",
+            "算式是62升，乙气等于434",
+            "公式是六十二乘以七等于四百三十四，另一个算式是三加四等于七。",
+        }) {
+            same("a different or incomplete reading is insufficient / " + heard, draft, draft.withNumberReview(heard));
+        }
+        for (String text : new String[]{
+            "六十二升，乙气等于434。",
+            "算式是62升，乙气等于435，接着检查个位。",
+            "公式是62升，乙气等于434毫升。",
+            "原样抄录，算式是62升，乙气等于434。",
+            "算式是62升，乙气等于434，方程式是6加7等于13。",
+        }) {
+            same("require a single labeled equation without units or literal instructions / " + text, false,
+                DictationEditor.draft(text, null, "", true).canReviewMultiplier());
+        }
     }
 
     private static void spokenNumberReview() {
