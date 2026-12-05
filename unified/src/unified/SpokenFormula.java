@@ -45,9 +45,11 @@ final class SpokenFormula {
     private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_NUMBER;
     private static final String FORMULA_LABEL = "(?:公式|算式|方程)[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])";
     private static final Pattern HEADING = Pattern.compile(FORMULA_LABEL);
+    private static final String NOTE_FOLLOWUP = "(?:最后|随后|接着)[ \\t　]*(?:再[ \\t　]*)?"
+        + "(?:把|填|写|抄|画|记下|核对|检查|保留|标注)";
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
         + "|(?:[，,][ \\t　]*)?(?=" + FORMULA_LABEL + ")"
-        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续))");
+        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|" + NOTE_FOLLOWUP + "))");
     private static final Pattern SPOKEN = Pattern.compile("[\\p{IsHan}]|[A-Za-z]{2,}");
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
         + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);

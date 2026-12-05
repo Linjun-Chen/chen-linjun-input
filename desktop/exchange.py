@@ -14,6 +14,7 @@ import tempfile
 FILES = {"rime_ice": "电脑-中文.rimesnap", "personal_english": "电脑-英文.rimesnap"}
 SEED = "android-setup-empty"
 LIMIT = 24 * 1024 * 1024
+ENVELOPE_LIMIT = LIMIT + 100
 IDENTITY = r"[A-Za-z0-9_-]{1,80}"
 RECORD = re.compile(r"c=(-?[0-9]+) d=([0-9.+eE-]+) t=([0-9]+)")
 
@@ -79,43 +80,56 @@ def filename(db):
     return db + ".userdb.txt"
 
 
-def desktop_payloads(exchange, local, desktop_id):
-    payloads = {}
+def checksum_header(data):
+    return f"RIME-SNAPSHOT-SHA256 {sha256(data).hexdigest()}".encode("ascii")
+
+
+def desktop_publications(exchange, local, desktop_id):
+    pending = {}
     for db, recipient in FILES.items():
         source = snapshot(local / desktop_id / filename(db), db, native=True)
         if source.owner != desktop_id:
             raise ValueError(f"桌面快照与指定设备不一致　{db}")
         target = exchange / recipient
-        data = source.data
-        header = f"RIME-SNAPSHOT-SHA256 {sha256(data).hexdigest()}\n".encode("ascii")
-        payloads[target] = header + data
-    return payloads
-
-
-def publish_payloads(payloads):
-    changed = 0
-    for target, payload in payloads.items():
+        payload = checksum_header(source.data) + b"\n" + source.data
         try:
-            stream = target.open("r+b")
+            with target.open("rb") as stream:
+                previous = stream.read(ENVELOPE_LIMIT)
         except FileNotFoundError:
-            stream = target.open("x+b")
+            previous = None
+        if previous == payload:
+            continue
+        if previous is not None:
+            header, separator, data = previous.partition(b"\n")
+            if not separator or len(data) > LIMIT or header != checksum_header(data):
+                raise ValueError(f"交换目录中的电脑快照校验失败　{db}")
+            published = parse_snapshot(data, db)
+            if published.owner != desktop_id:
+                raise ValueError(f"交换目录属于另一台电脑　{db}")
+            if published.tick > source.tick:
+                raise ValueError(f"电脑本地快照落后，请先重新生成　{db}")
+        pending[target] = previous, payload
+    return pending
+
+
+def publish_payloads(pending):
+    for target, (previous, payload) in pending.items():
         # Existing cloud document IDs retain Android's persistable URI grants.
-        with stream:
-            if stream.read(LIMIT + 100) == payload:
-                continue
+        with target.open("x+b" if previous is None else "r+b") as stream:
+            if previous is not None and stream.read(ENVELOPE_LIMIT) != previous:
+                raise OSError(f"电脑快照在同步期间更新，请重试　{target.name}")
             stream.seek(0)
             stream.write(payload)
             stream.truncate()
             stream.flush()
         with target.open("rb") as check:
-            if check.read(LIMIT + 100) != payload:
+            if check.read(ENVELOPE_LIMIT) != payload:
                 raise OSError("桌面词频写入后的回读不一致")
-        changed += 1
-    return changed
+    return len(pending)
 
 
 def publish(exchange, local, desktop_id):
-    return publish_payloads(desktop_payloads(exchange, local, desktop_id))
+    return publish_payloads(desktop_publications(exchange, local, desktop_id))
 
 
 def initialize(exchange, local, desktop_id):
@@ -183,7 +197,7 @@ def main():
         if args.exchange.resolve() == args.local_sync.resolve():
             raise ValueError("词频交换目录和 Rime 本机同步目录需要分别指定")
         if args.operation == "sync":
-            payloads = desktop_payloads(args.exchange, args.local_sync, args.desktop_id)
+            payloads = desktop_publications(args.exchange, args.local_sync, args.desktop_id)
             received = receive(args.exchange, args.local_sync, args.desktop_id)
             sent = publish_payloads(payloads)
             print(f"已核对，收到手机快照 {received} 份，写入电脑快照 {sent} 份")
