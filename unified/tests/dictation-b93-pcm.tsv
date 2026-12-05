@@ -1,0 +1,19 @@
+cohort	id	kind	spoken	expected	language
+acceptance	invoice-mark	formula	这条公式是三十一加四十四等于七十五，加急条贴在最后一排。	这条公式是 31+44=75，加急条贴在最后一排。	zh
+acceptance	passport-sleeve	formula	算式是六十四除以四等于十六，乘车证夹在后面的夹页上。	算式是 64÷4=16，乘车证夹在后面的夹页上。	zh
+acceptance	decimal-curved	formula	公式是八点二减二点七等于五点五，弧线画在最后一张纸上。	公式是 8.2−2.7=5.5，弧线画在最后一张纸上。	zh
+acceptance	brown-sleeve	formula	算式是二十九乘以三等于八十七，标签印在随后发的借阅卡上。	算式是 29×3=87，标签印在随后发的借阅卡上。	zh
+acceptance	card-flap	formula	计算公式是六十一减三十四等于二十七，纸条折在最后一页下面。	计算公式是 61−34=27，纸条折在最后一页下面。	zh
+acceptance	blue-book	formula	公式是七加三十二等于三十九，乘车票夹在蓝色书页里。	公式是 7+32=39，乘车票夹在蓝色书页里。	zh
+acceptance	large-square	formula	算式是十一的平方等于一百二十一，减号标在最后一列。	算式是 11²=121，减号标在最后一列。	zh
+acceptance	negative-calc	formula	公式是负三十六乘以二等于负七十二，读数写在最后一栏。	公式是 −36×2=−72，读数写在最后一栏。	zh
+acceptance	last-verbatim-wording	control	按原文记录公式是十四加十五等于二十九。	按原文记录公式是十四加十五等于二十九。	zh
+acceptance	last-verbatim-record	control	请逐字记录算式是四十六减十九等于二十七。	请逐字记录算式是四十六减十九等于二十七。	zh
+acceptance	last-verbatim-keep	control	保持原文，公式是五的平方等于二十五，加号写在右边。	保持原文，公式是五的平方等于二十五，加号写在右边。	zh
+acceptance	last-verbatim-retain	control	请保留原文算式是五十六除以八等于七。	请保留原文算式是五十六除以八等于七。	zh
+acceptance	ordinary-record	control	逐字记录已经保存到 Google Drive，最后一页没有改动。	逐字记录已经保存到 Google Drive，最后一页没有改动。	zh
+acceptance	ordinary-quote	control	保留原文的图片，再把其他页面另存到桌面。	保留原文的图片，再把其他页面另存到桌面。	zh
+acceptance	ref-unknown	control	公式是五加十一等于十六减未知数后写在图上。	公式是五加十一等于十六减未知数后写在图上。	zh
+acceptance	wrong-labeled	control	算式是三十五加七等于四十三，乘车票夹在书页里。	算式是三十五加七等于四十三，乘车票夹在书页里。	zh
+acceptance	ref-number	control	算式是六十减十八等于四十二乘二加在右栏的值上。	算式是六十减十八等于四十二乘二加在右栏的值上。	zh
+acceptance	currency-tail	control	算式是三加七等于十元现金放在下面。	算式是三加七等于十元现金放在下面。	zh
