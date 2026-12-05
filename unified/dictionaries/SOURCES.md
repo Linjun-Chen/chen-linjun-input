@@ -92,3 +92,17 @@ Beta.53 selects taxonomy, chemistry, anatomy and drug-form names from the pinned
 beta.54 继续使用固定版本的万象地名、物种和医学分类词表。乡级地名简拼来自同一份 2023 年公开行政区划快照，要求地名已在完整编码表中、读音一致、简拼在已核实读音的地名中唯一。生成时避开已有人工审校简拼、常用简拼索引、中英混输和扩展词码。该表由全拼读取。 [完整编码校验清单](exact-words.json) · [地名简拼校验清单](township-initials.json) · [数据许可证](https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/c49d495b40ac73eb1a66f6eeae5f8fd10696f035/LICENSE)
 
 Beta.54 adds more terms from the pinned Wanxiang place, species and medical dictionaries. Township abbreviations come from the same open 2023 administrative snapshot. A name must match its bundled Full Pinyin reading and have a unique abbreviation among verified public readings. The generator reserves reviewed abbreviations, short-word entries, mixed codes and catalog codes. Full Pinyin loads the resulting table. [Complete codes](exact-words.json) · [Abbreviation checksums](township-initials.json) · [Data license](https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/c49d495b40ac73eb1a66f6eeae5f8fd10696f035/LICENSE)
+
+## 数学和物理词库 / Mathematics and physics
+
+词表取自國家教育研究院 2015 年发布的两份两岸学术名词资料。使用明确标为中国大陆译名的词面，另加入逐条核对的数学读音。生成器先对照 beta.96 APK 中的公开词表去重，再用已有词的明确读音和雾凇 8105 字表核对拼音。多音字仍有歧义的候选留待复核。新增词的初始权重为 1，便于保留日常候选的位置。 [兩岸數學學術名詞](https://data.gov.tw/dataset/15445) · [兩岸對照名詞－物理學學術名詞](https://data.gov.tw/dataset/15274) · [政府資料開放授權條款第 1 版](https://data.gov.tw/license)
+
+The new tables adapt two 2015 cross-strait terminology datasets from the National Academy for Educational Research. We use their explicit Mainland Chinese forms and add a small set of individually reviewed maths readings. The generator checks the public dictionaries from the beta.96 APK for duplicates, then validates the Pinyin using established phrase readings and the Rime Ice 8105 table. It holds ambiguous readings for review. New entries start with weight 1 to preserve the usual choices. [Mathematics glossary](https://data.gov.tw/dataset/15445) · [Physics glossary](https://data.gov.tw/dataset/15274) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从上述数据页各下载对应的 CSV，在同一目录分别保存为 `naer-math-cn.csv` 和 `naer-physics-cn.csv`。用 [science.json](science.json) 核对源文件、beta.96 APK 和输出词表的 SHA-256。普通构建使用已校验并提交的词表。
+
+Download the cross-strait CSVs from the dataset pages above. Save them together as `naer-math-cn.csv` and `naer-physics-cn.csv`. Check the CSVs, the beta.96 APK and the generated tables against [science.json](science.json). Regular builds use the checked-in tables.
+
+```sh
+python unified/extend_science_dictionary.py --apk BETA96_APK --sources CSV_DIRECTORY --output OUTPUT_DIRECTORY
+```

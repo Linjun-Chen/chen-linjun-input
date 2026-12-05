@@ -1,0 +1,106 @@
+family	text	pinyin
+math	变上限积分	bian shang xian ji fen
+math	一致连续性	yi zhi lian xu xing
+math	勒贝格可测集	le bei ge ke ce ji
+math	一致柯西条件	yi zhi ke xi tiao jian
+math	等距同构	deng ju tong gou
+math	伴随算子	ban sui suan zi
+math	对称双线性型	dui chen shuang xian xing xing
+math	拉格朗日插值	la ge lang ri cha zhi
+math	广义特征值	guang yi te zheng zhi
+math	超几何分布	chao ji he fen bu
+math	离散型随机变量	li san xing sui ji bian liang
+math	平稳随机过程	ping wen sui ji guo cheng
+math	柯尔莫哥洛夫公理	ke er mo ge luo fu gong li
+math	皮尔逊相关系数	pi er xun xiang guan xi shu
+math	异方差性	yi fang cha xing
+math	无偏估计量	wu pian gu ji liang
+math	最小方差无偏估计	zui xiao fang cha wu pian gu ji
+math	中心极限定理	zhong xin ji xian ding li
+math	概率生成函数	gai lv sheng cheng han shu
+math	单射满射	dan she man she
+math	伪逆矩阵	wei ni ju zhen
+math	幂等矩阵	mi deng ju zhen
+math	转移概率矩阵	zhuan yi gai lv ju zhen
+math	依概率收敛	yi gai lv shou lian
+math	紧致度量空间	jin zhi du liang kong jian
+math	单连通区域	dan lian tong qu yu
+math	逐点收敛	zhu dian shou lian
+math	闭包算子	bi bao suan zi
+math	多元泰勒公式	duo yuan tai le gong shi
+math	柯西积分公式	ke xi ji fen gong shi
+math	秩零化度定理	zhi ling hua du ding li
+math	初等行变换	chu deng hang bian huan
+math	线性无关组	xian xing wu guan zu
+math	等价无穷小	deng jia wu qiong xiao
+math	重根判别式	chong gen pan bie shi
+math	扇形面积公式	shan xing mian ji gong shi
+math	高阶无穷小	gao jie wu qiong xiao
+math	约当标准形	yue dang biao zhun xing
+math	狄利克雷条件	di li ke lei tiao jian
+math	有理根定理	you li gen ding li
+math	逆向归纳法	ni xiang gui na fa
+physics	光学传递函数	guang xue chuan di han shu
+physics	受激拉曼散射	shou ji la man san she
+physics	矢量衍射	shi liang yan she
+physics	绝热近似	jue re jin si
+physics	德布罗意波长	de bu luo yi bo chang
+physics	光电倍增管	guang dian bei zeng guan
+physics	单色光源	dan se guang yuan
+physics	锁相环	suo xiang huan
+physics	静电屏蔽	jing dian ping bi
+physics	临界阻尼	lin jie zu ni
+physics	非简谐振动	fei jian xie zhen dong
+physics	洛伦兹力	luo lun zi li
+physics	光栅衍射	guang shan yan she
+physics	光子晶体	guang zi jing ti
+physics	纵向磁化强度	zong xiang ci hua qiang du
+physics	弱局域化	ruo ju yu hua
+physics	周期性边界条件	zhou qi xing bian jie tiao jian
+physics	广义相对论	guang yi xiang dui lun
+physics	费米能级	fei mi neng ji
+physics	电极化率	dian ji hua lv
+physics	介电极化	jie dian ji hua
+physics	热扩散系数	re kuo san xi shu
+sentence	先算伴随算子再求特征值	xian suan ban sui suan zi zai qiu te zheng zhi
+sentence	两个子群在这里是等距同构的	liang ge zi qun zai zhe li shi deng ju tong gou de
+sentence	用伪逆矩阵求最小二乘解	yong wei ni ju zhen qiu zui xiao er cheng jie
+sentence	这个随机过程在时间上平稳	zhe ge sui ji guo cheng zai shi jian shang ping wen
+sentence	把函数的逐点收敛写清楚	ba han shu de zhu dian shou lian xie qing chu
+sentence	这个级数在边界上并不一致收敛	zhe ge ji shu zai bian jie shang bing bu yi zhi shou lian
+sentence	这个信号经过锁相环之后稳定了	zhe ge xin hao jing guo suo xiang huan zhi hou wen ding le
+sentence	把光学传递函数画在坐标纸上	ba guang xue chuan di han shu hua zai zuo biao zhi shang
+sentence	先读出热扩散系数再换个材料	xian du chu re kuo san xi shu zai huan ge cai liao
+sentence	请说明这里只能使用绝热近似	qing shuo ming zhe li zhi neng shi yong jue re jin si
+sentence	在平行板之间加入静电屏蔽	zai ping xing ban zhi jian jia ru jing dian ping bi
+sentence	沿着光栅的方向测量衍射角	yan zhe guang shan de fang xiang ce liang yan she jiao
+guard	今天天气很好	jin tian tian qi hen hao
+guard	我把报告发给你	wo ba bao gao fa gei ni
+guard	会议挪到下周一	hui yi nuo dao xia zhou yi
+guard	周末一起去看电影	zhou mo yi qi qu kan dian ying
+guard	午饭吃点什么	wu fan chi dian shen me
+guard	这句话我刚才看过了	zhe ju hua wo gang cai kan guo le
+guard	还没确定出发时间	hai mei que ding chu fa shi jian
+guard	回去以后早点休息	hui qu yi hou zao dian xiu xi
+guard	请确认新的收货地址	qing que ren xin de shou huo di zhi
+guard	给我发一份电子版	gei wo fa yi fen dian zi ban
+guard	下次有机会再聊	xia ci you ji hui zai liao
+guard	市中心图书馆	shi zhong xin tu shu guan
+guard	天气预报	tian qi yu bao
+guard	自由自在	zi you zi zai
+guard	水到渠成	shui dao qu cheng
+guard	不断改进	bu duan gai jin
+guard	上海交通大学	shang hai jiao tong da xue
+guard	张家口南站	zhang jia kou nan zhan
+guard	鲁迅先生	lu xun xian sheng
+guard	上下文窗口	shang xia wen chuang kou
+guard	自定义短语	zi ding yi duan yu
+guard	简体中文	jian ti zhong wen
+guard	接着往下写	jie zhe wang xia xie
+guard	手机输入法	shou ji shu ru fa
+guard	停止自动更新	ting zhi zi dong geng xin
+guard	电脑文件夹	dian nao wen jian jia
+guard	打开新的页面	da kai xin de ye mian
+guard	提前十分钟出发	ti qian shi fen zhong chu fa
+guard	王老师回来了	wang lao shi hui lai le
+guard	距离下一站还有多远	ju li xia yi zhan hai you duo yuan
