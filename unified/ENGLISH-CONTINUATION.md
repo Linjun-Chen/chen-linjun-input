@@ -6,6 +6,16 @@
 
 用清单校验英文导出，再执行 `python unified/build_english_continuation.py PATH_TO_EXPORT PATH_TO_NEW_TSV`。输出文件需尚未存在。对照同一份清单核验结果。Tatoeba 的下载链接会更新，复现需保留清单对应的源快照。
 
+## 英文补词
+
+拼写来自公有领域的 ENABLE2K。筛选时去掉已有拼写与纠错规则的替换键，每个新增词须出现在至少 24 条去重的英文训练句里。训练句来自同一份 Tatoeba 英文导出。验证和测试句均留出，出现次数仅用于筛选词条。原表的权重和用户选词记录照常生效。 [ENABLE2K 固定版本](https://github.com/en-wl/wordlist/blob/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip) · [Tatoeba 贡献者与许可](https://tatoeba.org/en/downloads)
+
+用下方命令生成词库。脚本会校验三个输入的 SHA-256。输出须指向一个新文件。
+
+```sh
+python unified/build_english_exact.py BETA81.apk enable2k.zip eng_sentences.tsv.bz2 expanded.dict.yaml
+```
+
 ## English
 
 In English mode the candidate bar offers up to three next words after you commit a word. Tap a suggestion to insert it, or keep typing for regular spelling and completion. To turn this off, go to **Typing → Predict the next English word**.
@@ -13,3 +23,7 @@ In English mode the candidate bar offers up to three next words after you commit
 The continuation frequencies are derived from English sentences by Tatoeba contributors. The table stores ranked words for contexts of up to four words. Longer contexts also use counts from their shorter suffixes. The build groups normalized sentences and holds out validation and test groups. Existing common phrases and the original CC0 table are retained as backoffs. [Tatoeba source and attribution](https://tatoeba.org/en/downloads) · [CC BY 2.0 FR](https://creativecommons.org/licenses/by/2.0/fr/) · [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) · [Checksums](keyboard/english_continuation.json)
 
 Verify the English export against the manifest, then run `python unified/build_english_continuation.py PATH_TO_EXPORT PATH_TO_NEW_TSV`. Use a new output path and verify it against the same manifest. The live URL changes over time, so retain the matching corpus snapshot to reproduce this table.
+
+### English dictionary coverage
+
+Spellings come from the public-domain ENABLE2K list. A new word must appear in at least 24 distinct Tatoeba training sentences. Selection excludes existing spellings, keys covered by replacement rules, and both held-out folds. The counts determine eligibility. Existing dictionary weights and learned choices continue to apply. Use the command above to reproduce the dictionary. It checks all three inputs by SHA-256. [Pinned ENABLE2K archive](https://github.com/en-wl/wordlist/blob/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip) · [Tatoeba contributors and licenses](https://tatoeba.org/en/downloads)
