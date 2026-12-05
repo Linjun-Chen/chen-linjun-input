@@ -4,11 +4,13 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.82 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.82/suishen-input-test-beta82-arm64.apk)** · [安装和自测](unified/BETA-82.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.81/suishen-input-windows-beta81-preview.zip)
+**[下载 beta.83 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.83/suishen-input-test-beta83-arm64.apk)** · [两步安装与本轮测试](unified/BETA-83.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.81/suishen-input-windows-beta81-preview.zip)
 
-beta.82 补进了 2,404 个英文词，例如 `an`、`raining` 和 `suitcase`。切到「工具 → 输入模式 → 英文联想」，输入 `an` 后按空格即可打出。想要继续点选下一词，可在「打字 → 英文下一词联想」开启。
+**手机打公式**　先输入 `2`，再用全拼打 `depingfang`，或用小鹤双拼打 `depkfh`，按空格即可得到 `2²`。「123」里也能直接点 `²`、`³` 和 `√`。长按空格口述后，先看原稿，再点「整理」。 [次方、下标和口述示例](unified/BETA-81.md)
 
-输入 `2` 后，全拼打 `depingfang`，或小鹤双拼打 `depkfh`，按空格直接上屏 `2²`。也可以用拼音输入「的负十二次方」「下标十二」。「123」可直接点平方、立方和根号。长按空格口述后点「整理」，可以把笔记里的「公式是三的平方等于九」写成「公式是 3²=9」。出现「核对数字」时，确认后再应用。 [数学输入](unified/BETA-81.md) · [Windows 离线听写](desktop/DICTATION.md)
+**英文纠错和补全**　在「工具 → 输入模式 → 英文联想」输入 `seperate`，按空格上屏 `separate`。输入 `analys`，首选是 `analysis`。词库保留了此前新增的 2,404 个英文词。 [本轮对照](unified/BETA-83.md)
+
+**电脑听写和词频**　Windows 用离线听写窗口录音，核对后可复制或插入支持的编辑框。手机与电脑可通过专用 Drive 目录交换中英文词频。 [Windows 安装与 Drive 设置](desktop/DICTATION.md)
 
 [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
@@ -26,7 +28,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 
 ## 两步开始打字
 
-1. 用手机文件管理打开 `suishen-input-test-beta82-arm64.apk`，按系统提示安装。
+1. 用手机文件管理打开 `suishen-input-test-beta83-arm64.apk`，按系统提示安装。
 2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
 
 ## 按需下载增强包
@@ -46,8 +48,8 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 
 - **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。点「中/英」切换直输，或从键盘的「工具 → 输入模式」开启英文联想。
 - **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
-- **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
-- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta82-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta82-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta82-arm64.apk`。 [beta.82 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.82/SHA256SUMS.txt) · [增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。
+- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta83-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta83-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta83-arm64.apk`。 [beta.83 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.83/SHA256SUMS.txt) · [增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **和电脑同步学习词频**　Windows 支持 USB 词频交换，也可试用 Drive。其他桌面平台可用 Rime 快照手动交换。 [Windows USB 设置](desktop/WINDOWS.md) · [Drive 设置](unified/README.md#有-google-账号时试用-drive-自动同步)
 
-[完整使用说明](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md) · [源码构建](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [组件与许可](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
+[完整使用说明](unified/README.md) · [源码构建](unified/BUILD.md) · [组件与许可](unified/THIRD_PARTY.md)

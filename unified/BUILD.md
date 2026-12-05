@@ -40,6 +40,14 @@ APK 位于 `app/build/outputs/apk/debug/`。版本名和编号由 `unified/prepa
 
 英文补全、拼写纠错和下一词表已生成，正常构建直接使用。补全表把仍匹配输入前缀的常见变形合并到词库已有的词根，给首屏留出更多选择。纠错表覆盖相邻字母颠倒和常见单词中间漏字母，用 ENABLE2K 核验可能被误改的有效拼写。复现时准备 `unified/keyboard/english_model.json` 指定哈希的 Tatoeba 英文 CC0 快照、ENABLE2K 压缩包和下载缓存中的 `rime-ice.zip`。在源码根目录运行 `python unified/build_english_model.py --corpus PATH_TO_CORPUS --rime-ice PATH_TO_RIME_ICE --enable2k PATH_TO_ENABLE2K_ZIP --output build/english-rebuilt`。输出的三份 TSV 用清单里的 SHA-256 核对。Tatoeba 会更新下载文件，复现旧版需要保留对应快照。 [Tatoeba 下载和授权](https://tatoeba.org/en/downloads)
 
+复现 beta.83 的英文纠错和补全顺序时，从 beta.82 源码取出旧版 `unified/keyboard/english_model.json`，保存为 `beta82-english-model.json`。准备 beta.82 签名 APK、固定版本的 ENABLE2K、Tatoeba 英文导出和 crate-ci/typos 的 `words.csv`。该英文导出使用 `keyboard/english_model.json` 中 `refinements.frequency_corpus` 对应的快照。
+
+```sh
+python unified/refine_english_model.py BETA82.apk enable2k.zip eng_sentences.tsv.bz2 words.csv beta82-english-model.json build/english-refined
+```
+
+输出目录须尚未存在。把生成的 `english_prefix.tsv` 和 `english_spelling.tsv` 与新版清单的 SHA-256 核对。 [固定来源与许可](ENGLISH-CONTINUATION.md)
+
 安装包使用最多四词前文的扩展联想表。联想表和英文补词都可以用固定版本的英文导出重新生成，构建时直接使用已生成的词表。 [英文词表的复现和许可](ENGLISH-CONTINUATION.md)
 
 发布前核对实际 APK 的 `enhancements-v1.json` 和四份 ZIP 的成员大小与 SHA-256。将签名后的 APK、ZIP、`version.json` 和 `SHA256SUMS.txt` 放在同一版本的 Release。版本清单用 `versionName`、`versionCode` 和 `sha256` 记录 APK 清单版本与文件散列。
