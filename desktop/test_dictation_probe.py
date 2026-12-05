@@ -7,24 +7,24 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, x_asr_window_ends
+from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, pause_window_ends
 
 
 class DictationWindowsTest(unittest.TestCase):
     def test_prefers_a_phrase_pause_and_keeps_a_decodable_tail(self):
         samples = array("h", [1700]) * (30 * RATE)
         samples[16 * RATE:16 * RATE + RATE // 2] = array("h", [12]) * (RATE // 2)
-        self.assertEqual(list(x_asr_window_ends(samples, RATE)), [16 * RATE + RATE // 4, 30 * RATE])
+        self.assertEqual(list(pause_window_ends(samples, RATE)), [16 * RATE + RATE // 4, 30 * RATE])
 
         just_over_limit = array("h", [1700]) * (24 * RATE + 1)
-        ends = list(x_asr_window_ends(just_over_limit, RATE))
+        ends = list(pause_window_ends(just_over_limit, RATE))
         self.assertEqual(len(ends), 2)
         self.assertGreaterEqual(ends[-1] - ends[0], 5 * RATE)
 
     def test_bounds_three_minutes_at_capture_rate_without_dropping_samples(self):
         rate = 48_000
         samples = array("h", [1800]) * (180 * rate)
-        ends = list(x_asr_window_ends(samples, rate))
+        ends = list(pause_window_ends(samples, rate))
         with patch("dictation_probe.decode_window", return_value="one") as recognize:
             text = decode(object(), samples.tobytes(), rate, model="x-asr")
         pieces = [call.args[1] for call in recognize.call_args_list]
@@ -49,6 +49,20 @@ class DictationWindowsTest(unittest.TestCase):
         pcm = (array("h", [1800]) * (60 * RATE)).tobytes()
         with patch("dictation_probe.decode_window", side_effect=["在 Google", "Drive 同步", "词频"]):
             self.assertEqual(decode(object(), pcm, model="x-asr"), "在 Google Drive 同步词频")
+
+    def test_bounds_long_mandarin_without_splitting_short_formulas(self):
+        last_direct = array("h", [1800]) * (24 * RATE)
+        with patch("dictation_probe.decode_window", return_value="二的平方") as recognize:
+            self.assertEqual(decode(object(), last_direct.tobytes(), language="zh"), "二的平方")
+            recognize.assert_called_once()
+        just_over = last_direct + array("h", [1800])
+        with patch("dictation_probe.decode_window", side_effect=["二的平方", "等于四"]) as recognize:
+            self.assertEqual(decode(object(), just_over.tobytes(), language="zh"), "二的平方等于四")
+        parts = array("h")
+        for call in recognize.call_args_list:
+            self.assertLessEqual(len(call.args[1]), 24 * RATE)
+            parts.extend(call.args[1])
+        self.assertEqual(parts, just_over)
 
     def test_reviews_only_short_sensevoice_audio_when_requested(self):
         pcm = bytes(RATE * 2)

@@ -18,7 +18,7 @@
 
 普通话用 `-Language zh`，英语用 `-Language en`。一句话混说中英文时，选择解压后的混说增强包目录，启动脚本会识别 X-ASR 文件。窗口语言默认跟随系统，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
 
-混说录音超过 40 秒时，Windows 听写会优先在停顿处分段解码，再给出一份原稿。「打开 WAV」和「停止并识别」使用同一流程。点「整理」后可核对公式和建议，再选择是否采用。
+用 `-Language zh` 启动普通话听写时，超过 24 秒的录音会优先在停顿处分段，每段最长 24 秒。混说增强包在录音超过 40 秒时启用分段。「打开 WAV」和「停止并识别」都在本地识别，给出一份完整原稿。点「整理」后可核对公式和建议，再选择是否采用。
 
 如果经常口述算式，可以解压「公式数字复核」包，启动时加 `-NumberReviewDirectory 'D:\RimeLab\number-review'`。仍用 `-ModelDirectory` 选原来的普通话听写模型。点「整理」后，符合条件的短段会复听可能漏掉的乘数。确认前保留原稿。 [模型与许可](../unified/NUMBER-REVIEW-NOTICE.md)
 
@@ -54,7 +54,7 @@ Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+
 
 Use `-Language en` for English. For a mix of Chinese and English in the same sentence, select the extracted mixed speech pack folder. The launcher recognizes the X-ASR model files. The window follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
 
-For mixed speech longer than 40 seconds, Windows looks for pauses, recognizes each segment, and assembles one raw draft. **Open WAV** and **Stop and transcribe** use the same decoder. Choose **Format** to review any formula suggestions.
+Start with `-Language zh` for Mandarin. For recordings longer than 24 seconds, Windows looks for pauses and decodes in segments of up to 24 seconds. The mixed speech pack segments recordings longer than 40 seconds. **Open WAV** and **Stop and transcribe** both produce one raw draft locally. Choose **Format** to review any formula suggestions.
 
 For frequent Mandarin equations, extract the optional formula number review pack. Add `-NumberReviewDirectory 'D:\RimeLab\number-review'` to the launch command and keep your Mandarin dictation model in `-ModelDirectory`. **Format** can then recheck a possible missing multiplier in short dictation. The raw draft remains available. [Model and license](../unified/NUMBER-REVIEW-NOTICE.md)
 

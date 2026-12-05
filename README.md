@@ -4,9 +4,9 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.98 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.98/suishen-input-test-beta98-arm64.apk)** · [两步安装与本轮测试](unified/BETA-98.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.96/suishen-input-windows-beta96-preview.zip)
+**[下载 beta.98 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.98/suishen-input-test-beta98-arm64.apk)** · [两步安装与本轮测试](unified/BETA-98.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/windows-dictation-beta.99/suishen-input-windows-beta99-preview.zip)
 
-**手机打公式**　先输入 `2`，再用全拼打 `depingfang`，或用小鹤双拼打 `depkfh`，按空格即可得到 `2²`。「123」里也能直接点 `²`、`³` 和 `√`。长按空格口述后，先看原稿，再点「整理」。本版新增 3,714 个数学和物理词。 [次方、下标和口述示例](unified/BETA-81.md)
+**手机打公式**　先输入 `2`，再用全拼打 `depingfang`，或用小鹤双拼打 `depkfh`，按空格即可得到 `2²`。「123」里也能直接点 `²`、`³` 和 `√`。长按空格口述后，先看原稿，再点「整理」。beta.98 新增 19,721 个数学和物理词。 [次方、下标和口述示例](unified/BETA-81.md)
 
 **英文纠错和补全**　在「工具 → 输入模式 → 英文联想」输入 `seperate`，按空格上屏 `separate`。输入 `analys`，首选是 `analysis`。词库保留了此前新增的 2,404 个英文词。 [本轮对照](unified/BETA-83.md)
 

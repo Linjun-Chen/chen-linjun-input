@@ -23,7 +23,7 @@ MULTIPLIER_MODEL = "number-review"
 # The pinned X-ASR encoder has a finite positional context. Keep the existing
 # complete-utterance path through the verified safe duration.
 X_ASR_DIRECT_SECONDS = 40
-X_ASR_WINDOW_SECONDS = 24
+WINDOW_SECONDS = 24
 MODELS = {
     "sensevoice": ("model.int8.onnx", "tokens.txt"),
     "x-asr": (
@@ -65,12 +65,12 @@ def decode_window(engine, samples, rate):
     return re.sub(r"<\|[^|]*\|>", "", stream.result.text).strip()
 
 
-def x_asr_window_ends(samples, rate):
-    """Use the phone's pause search to keep desktop X-ASR inputs within bounds."""
+def pause_window_ends(samples, rate):
+    """Prefer a sustained pause and keep each decoder window bounded."""
     start = 0
     step = rate // 50
-    while len(samples) - start > X_ASR_WINDOW_SECONDS * rate:
-        limit = min(start + X_ASR_WINDOW_SECONDS * rate, len(samples) - 5 * rate)
+    while len(samples) - start > WINDOW_SECONDS * rate:
+        limit = min(start + WINDOW_SECONDS * rate, len(samples) - 5 * rate)
         search_start = start + 9 * rate
         levels = [
             sqrt(sum(sample * sample for sample in samples[at:at + step]) / step) / 32768
@@ -97,17 +97,23 @@ def x_asr_window_ends(samples, rate):
     yield len(samples)
 
 
-def decode(engine, pcm, rate=RATE, *, model="sensevoice"):
+def decode(engine, pcm, rate=RATE, *, model="sensevoice", language="auto"):
     samples = array("h")
     samples.frombytes(pcm)
     if sys.byteorder != "little":
         samples.byteswap()
-    if model != "x-asr" or len(samples) <= X_ASR_DIRECT_SECONDS * rate:
+    if model == "x-asr":
+        direct_limit = X_ASR_DIRECT_SECONDS * rate
+    elif model == "sensevoice" and language == "zh":
+        direct_limit = WINDOW_SECONDS * rate
+    else:
+        direct_limit = len(samples)
+    if len(samples) <= direct_limit:
         return decode_window(engine, samples, rate)
 
     parts = []
     start = 0
-    for end in x_asr_window_ends(samples, rate):
+    for end in pause_window_ends(samples, rate):
         part = decode_window(engine, samples[start:end], rate)
         start = end
         if not part:
@@ -232,7 +238,7 @@ def main():
     try:
         pcm = recording(args.wav)
         engine = recognizer(args.model_dir, args.model, args.language)
-        raw = decode(engine, pcm, model=args.model)
+        raw = decode(engine, pcm, model=args.model, language=args.language)
         if args.format:
             rehear = number_review_decoder(args.model_dir, args.model, args.language, pcm)
             rehear_multiplier = number_review_decoder(args.number_review_dir, MULTIPLIER_MODEL, args.language, pcm) if rehear else None

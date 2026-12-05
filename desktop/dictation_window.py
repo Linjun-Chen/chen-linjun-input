@@ -233,7 +233,7 @@ class DictationWindow:
         return self.number_engine
 
     def transcribe(self, pcm, rate=RATE):
-        raw = decode(self.engine, pcm, rate, model=self.model)
+        raw = decode(self.engine, pcm, rate, model=self.model, language=self.language)
         rehear = number_review_decoder(self.model_dir, self.model, self.language, pcm, rate,
                                        alternate_engine=self.alternate_recognizer) if raw else None
         rehear_multiplier = (number_review_decoder(self.number_review_dir, MULTIPLIER_MODEL, self.language, pcm, rate)
