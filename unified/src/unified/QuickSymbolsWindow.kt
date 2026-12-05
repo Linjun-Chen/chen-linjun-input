@@ -116,7 +116,7 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
                     background = style.ripple(if (action) style.control else style.surface, 10)
                     setTextSize(if (action) 15f else 19f)
                     setPadding(0, 0, 0, 0)
-                    minHeight = style.dp(40)
+                    minHeight = style.dp(36)
                     minimumHeight = minHeight
                     contentDescription = when (label) {
                         "ABC" -> t("返回字母", "Back to letters")
@@ -140,7 +140,7 @@ class QuickSymbolsWindow(di: DI, private val moreSymbols: () -> Unit) :
                 })
             }
             body.addView(line, LayoutParams(LayoutParams.MATCH_PARENT, LayoutParams.WRAP_CONTENT, 1f).apply {
-                if (body.childCount > 0) topMargin = style.dp(4)
+                if (body.childCount > 0) topMargin = style.dp(2)
             })
         }
         row(listOf("²", "³", "√", "×", "÷", "±", "π"))
