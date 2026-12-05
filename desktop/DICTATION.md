@@ -24,7 +24,7 @@
 
 第 75 版在独立 Windows 桌面验证了快捷键启动和停止、模拟录音出原稿、整理、插入 `²` 和撤销。另测了向其他原生编辑器进程插入、密码框和只读框保护、录音时拦截插入。物理麦克风和第三方编辑器仍待验收。
 
-第 77 版在独立 Windows 桌面通过离线启动、分数建议、插入、撤销和换回原稿验证。 [第 77 轮测试结果](../unified/BETA-77.md#静音对照)
+第 78 版在独立 Windows 桌面验证了离线启动和同一公式中多个数字的复核，也通过插入、撤销和恢复原稿测试。 [第 78 轮测试结果](../unified/BETA-78.md#静音对照)
 
 命令行可单独核验原稿和整理稿。另需 JDK 21。 [SenseVoice 接口](https://k2-fsa.github.io/sherpa/onnx/sense-voice/python-api.html) · [X-ASR 接口](https://k2-fsa.github.io/sherpa/onnx/x-asr/python-api.html)
 
@@ -56,6 +56,6 @@ For mixed speech longer than 40 seconds, Windows looks for pauses, recognizes ea
 
 Beta.75 verified the start and stop shortcuts, simulated audio capture, raw draft, formula formatting, insertion of `²`, and undo on a separate Windows desktop. It also verified insertion into a separate native editor process and guarded password and read-only fields and insertion during capture. Physical microphones and third-party editors still need testing. The second command above verifies the raw and formatted drafts in the terminal.
 
-Beta.77 verified offline launch, fraction review, insertion, undo and raw draft restoration on a separate Windows desktop. [Silent comparison results](../unified/BETA-77.md#english)
+Beta.78 verified offline launch, review of several numbers in one formula, insertion, undo, and raw draft restoration on a separate Windows desktop. [Silent comparison results](../unified/BETA-78.md#english)
 
 Drive exchanges Chinese and English learning snapshots. Audio is processed on each device. Have Rime generate its local snapshots, run the `sync` command above to receive and publish, then run Rime sync again to merge the received snapshots. Use a device-specific folder mounted by Drive for desktop, a separate Rime sync directory, and your test Rime `installation_id`. Run `init` the first time with the same arguments. Windows Task Scheduler can run the command after local snapshot generation. The phone needs a Drive sign-in and access to the four files for its background sync. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [USB setup](WINDOWS.en.md)
