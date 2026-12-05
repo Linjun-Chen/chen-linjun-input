@@ -1,0 +1,51 @@
+cohort	id	kind	spoken	expected	language
+development	place-thread	formula	练习本里的公式是十五加十六等于三十一，胶带压在右上角。	练习本里的公式是 15+16=31，胶带压在右上角。	zh
+development	marker-row	formula	算式是七十九减二十等于五十九，箭头标在中间。	算式是 79−20=59，箭头标在中间。	zh
+development	pasted-sticker	formula	公式是负十四乘以七等于负九十八，旁边贴粉色贴纸。	公式是 −14×7=−98，旁边贴粉色贴纸。	zh
+development	pencil-place	formula	算式是负十六乘以七等于负一百一十二，铅笔放在下面。	算式是 −16×7=−112，铅笔放在下面。	zh
+development	pin-up	formula	先记下算式是二十八乘，以二等于五十六，注释挂在图下。	先记下算式是 28×2=56，注释挂在图下。	zh
+development	division-index	formula	计算公式是九十六除，以六等于十六，虚线画在最后一格。	计算公式是 96÷6=16，虚线画在最后一格。	zh
+development	comma-hold	formula	公式是四十二乘以七等于二百九十四，字迹留在第一行。	公式是 42×7=294，字迹留在第一行。	zh
+development	small-number	formula	算式是四点五乘以六等于二十七，图钉正在固定第二页。	算式是 4.5×6=27，图钉正在固定第二页。	zh
+development	subtracted-with-note	formula	算式是九十五减五十三等于四十二，纸夹在封面的角上。	算式是 95−53=42，纸夹在封面的角上。	zh
+development	finger-note	formula	公式是十二乘，以四等于四十八，题号保持原来的写法。	公式是 12×4=48，题号保持原来的写法。	zh
+development	gold-label	formula	算式是负二十二乘以七等于负一百五十四，左边写演算步骤。	算式是 −22×7=−154，左边写演算步骤。	zh
+development	power-memo	formula	练习题的公式是四的平方等于十六，颜色还需要核对。	练习题的公式是 4²=16，颜色还需要核对。	zh
+development	incorrect-math	control	算式是七乘以四等于二十九，图例在左边。		zh
+development	length-in-note	control	这行公式是五加二等于七厘米，卡在右侧。		zh
+development	unit-currency	control	题上的公式是五加二等于七美元，现金放在口袋里。		zh
+development	classifier	control	算式是七加一等于八张纸放在桌子上。		zh
+development	more-math	control	公式是三加二等于五乘以一，箭头在旁边。		zh
+development	without-name	control	十二减七等于五页纸放在桌上。		zh
+development	literal-copy	control	请把这行原样照抄，算式是八加三等于十一文字在左上角。		zh
+development	embedded-prose	control	今天准备收下二十二张纸，旁边贴一张标签。		zh
+development	continuing-value	control	公式是一加二等于三百四十张票放在这里。		zh
+development	qualified-result	control	公式是六加二等于八个小时，图表仍然在旁边。		zh
+development	recheck-wrong	control	算式是负十四乘以七等于负九十六，纸夹放在下面。		zh
+development	next-heading	control	照抄两条错题，公式是八加三等于十二，算式是四的平方等于十七。		zh
+acceptance	bookmark-left	formula	练习纸上的公式是十七加十二等于二十九，书签压在左下角。	练习纸上的公式是 17+12=29，书签压在左下角。	zh
+acceptance	tape-right	formula	计算公式是八十三减三十一等于五十二，胶带粘在右上角。	计算公式是 83−31=52，胶带粘在右上角。	zh
+acceptance	negative-board	formula	算式是负十三乘以七等于负九十一，旁边贴一张紫色便利贴。	算式是 −13×7=−91，旁边贴一张紫色便利贴。	zh
+acceptance	negative-lower	formula	公式是负十七乘以七等于负一百一十九，下面写具体步骤。	公式是 −17×7=−119，下面写具体步骤。	zh
+acceptance	check-circled	formula	算式是三十六乘，以二等于七十二，圈圈画在表格旁边。	算式是 36×2=72，圈圈画在表格旁边。	zh
+acceptance	crease-index	formula	公式是一百二十除，以八等于十五，折痕留在最后一列。	公式是 120÷8=15，折痕留在最后一列。	zh
+acceptance	paper-clip	formula	练习本上的算式是二十六加三十九等于六十五，夹子扣在封面上。	练习本上的算式是 26+39=65，夹子扣在封面上。	zh
+acceptance	small-decimal	formula	计算公式是九点六除以二等于四点八，光标停在分隔线后面。	计算公式是 9.6÷2=4.8，光标停在分隔线后面。	zh
+acceptance	power-mark	formula	题目的算式是五的平方等于二十五，标记需要再核对。	题目的算式是 5²=25，标记需要再核对。	zh
+acceptance	window-open	formula	公式是五十二减二十五等于二十七，电源已经关掉了。	公式是 52−25=27，电源已经关掉了。	zh
+acceptance	stamp-sheet	formula	算式是二十七乘以四等于一百零八，印章盖在第三张纸上。	算式是 27×4=108，印章盖在第三张纸上。	zh
+acceptance	placed-axis	formula	按照第一张图，算式是三十三乘以七等于二百三十一，横轴标在正中间。	按照第一张图，算式是 33×7=231，横轴标在正中间。	zh
+acceptance	test-note	formula	这条算式是十六加八等于二十四，数字要保持原样。	这条算式是 16+8=24，数字要保持原样。	zh
+acceptance	signed-difference	formula	算式是负十八减六等于负二十四，边框画在上下两侧。	算式是 −18−6=−24，边框画在上下两侧。	zh
+acceptance	recognize-false	control	算式是十三乘以七等于九十二，旁边贴红色标签。		zh
+acceptance	wrong-negative	control	公式是负十五乘以七等于负一百零七，标题放在第四行。		zh
+acceptance	quantity-width	control	公式是四加二等于六毫米，纸卡放在中间。		zh
+acceptance	quantity-age	control	算式是五加三等于八岁的小朋友在教室里。		zh
+acceptance	quantity-area	control	算式是三乘以三等于九平方米，图画挂在门口。		zh
+acceptance	long-number	control	算式是二加八等于一千零二十页纸在储藏柜里。		zh
+acceptance	quoted-draft	control	请原样照抄，算式是六加四等于十海报在桌子上。		zh
+acceptance	continuation-block	control	算式是八减三等于五乘以二，铅笔放在左边。		zh
+acceptance	range-block	control	公式是七加一等于八到十个选项，图例在第一行。		zh
+acceptance	stripped-heading	control	八加二等于十页纸正在印。		zh
+acceptance	warning-just-text	control	操作完成后，旁边贴一张带有十八乘以七字样的便签。		zh
+acceptance	two-subjects	control	请抄下两个错误示例，公式是六加八等于十六，算式是八加二等于十二。		zh

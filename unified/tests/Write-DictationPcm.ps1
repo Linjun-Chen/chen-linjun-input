@@ -3,13 +3,14 @@ param(
     [Parameter(Mandatory)]
     [string]$OutputDirectory,
     [ValidateSet('all', 'development', 'acceptance')]
-    [string]$Cohort = 'all'
+    [string]$Cohort = 'all',
+    [string]$FixtureFile = (Join-Path $PSScriptRoot 'dictation-b91-pcm.tsv')
 )
 
 $ErrorActionPreference = 'Stop'
 Add-Type -AssemblyName System.Speech
 
-$cases = Import-Csv -LiteralPath (Join-Path $PSScriptRoot 'dictation-b91-pcm.tsv') -Delimiter ([char]9) -Encoding UTF8
+$cases = Import-Csv -LiteralPath $FixtureFile -Delimiter ([char]9) -Encoding UTF8
 $selected = @($cases | Where-Object { $Cohort -eq 'all' -or $_.cohort -eq $Cohort })
 if ($selected.Count -eq 0 -or @($selected | Where-Object { $_.id -notmatch '^[a-z0-9-]+$' }).Count -gt 0) {
     throw 'The fixture list is empty or contains an invalid ID.'
