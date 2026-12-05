@@ -12,7 +12,7 @@
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh
 ```
 
-在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变为 `²`，把「根号下的一百四十四等于十二」变为 `√(144)=12`。出现公式建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-76.md)
+在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变为 `²`，把「根号下的一百四十四等于十二」变为 `√(144)=12`。短段普通话公式可能出现数字复核建议，核对后点「采用公式」或保留整理稿中的数字。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-77.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。Windows 原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。在浏览器编辑器中，可用听写窗口上的按钮录音，核对后点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
@@ -24,7 +24,7 @@
 
 第 75 版在独立 Windows 桌面验证了快捷键启动和停止、模拟录音出原稿、整理、插入 `²` 和撤销。另测了向其他原生编辑器进程插入、密码框和只读框保护、录音时拦截插入。物理麦克风和第三方编辑器仍待验收。
 
-第 76 版用离线启动脚本打开听写窗口，回放了含右括号的录音。确认建议后得到 `(1+2)⁴`，验证了插入、撤销和换回原稿。 [静音对照结果](../unified/BETA-76.md#静音对照结果)
+第 77 版在独立 Windows 桌面通过离线启动、分数建议、插入、撤销和换回原稿验证。 [第 77 轮测试结果](../unified/BETA-77.md#静音对照)
 
 命令行可单独核验原稿和整理稿。另需 JDK 21。 [SenseVoice 接口](https://k2-fsa.github.io/sherpa/onnx/sense-voice/python-api.html) · [X-ASR 接口](https://k2-fsa.github.io/sherpa/onnx/x-asr/python-api.html)
 
@@ -46,7 +46,7 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 2. Extract the offline speech pack and locate the folder containing `model.int8.onnx` and `tokens.txt`. [Download the speech packs](../README.en.md#add-offline-packs)
 3. Right-click `desktop/Start-Dictation.ps1`, choose **Run with PowerShell**, and select the extracted model folder. You can also run the first command above with your model path. The first run uses `uv` to prepare Python 3.12 and its dependencies. Use `-Offline` once those are cached. Wait until **Offline model ready** appears.
 
-In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. Review proposed corrections before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-76.md#english)
+In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. When a short Mandarin formula gets a number suggestion, compare the readings before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-77.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls receive Unicode formulas and support their own undo command. For browser editors, use the buttons in the dictation window to record and choose **Copy** to transfer the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel)
 
@@ -56,6 +56,6 @@ For mixed speech longer than 40 seconds, Windows looks for pauses, recognizes ea
 
 Beta.75 verified the start and stop shortcuts, simulated audio capture, raw draft, formula formatting, insertion of `²`, and undo on a separate Windows desktop. It also verified insertion into a separate native editor process and guarded password and read-only fields and insertion during capture. Physical microphones and third-party editors still need testing. The second command above verifies the raw and formatted drafts in the terminal.
 
-Beta.76 verified that the launcher opens the window offline. A closing-parenthesis replay produced `(1+2)⁴` after confirmation, then passed insertion, undo, and raw draft restoration. [Silent comparison results](../unified/BETA-76.md#english)
+Beta.77 verified offline launch, fraction review, insertion, undo and raw draft restoration on a separate Windows desktop. [Silent comparison results](../unified/BETA-77.md#english)
 
 Drive exchanges Chinese and English learning snapshots. Audio is processed on each device. Have Rime generate its local snapshots, run the `sync` command above to receive and publish, then run Rime sync again to merge the received snapshots. Use a device-specific folder mounted by Drive for desktop, a separate Rime sync directory, and your test Rime `installation_id`. Run `init` the first time with the same arguments. Windows Task Scheduler can run the command after local snapshot generation. The phone needs a Drive sign-in and access to the four files for its background sync. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [USB setup](WINDOWS.en.md)
