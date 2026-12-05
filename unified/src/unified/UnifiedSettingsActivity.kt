@@ -662,6 +662,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             val purpose = when (kind) {
                 Enhancements.Kind.SPEECH -> t("听写普通话、英语和简单中英混说。", "Dictate in Mandarin, English or a simple mix of both.")
                 Enhancements.Kind.MIXED_SPEECH -> t("在一句话里交替说普通话和英语。", "Switch between Mandarin and English within a sentence.")
+                Enhancements.Kind.NUMBER_REVIEW -> t("整理普通话听写时复听可能漏掉的乘数。采用建议前可先核对。",
+                    "Recheck a possibly missed multiplier when formatting Mandarin dictation. Review the suggestion before applying it.")
                 Enhancements.Kind.GRAMMAR -> t("调整全拼和小鹤双拼的长句候选顺序。", "Rank longer sentences in Full Pinyin and Xiaohe.")
                 Enhancements.Kind.TRANSLATE -> t("在本机翻译简体中文和英语。", "Translate between Simplified Chinese and English on your phone.")
             }
@@ -683,6 +685,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             when (kind) {
                 Enhancements.Kind.SPEECH -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
                 Enhancements.Kind.MIXED_SPEECH -> action(pack, t("选择识别语言", "Choose speech language")) { open(Page.VOICE, Group.RECOGNITION) }
+                Enhancements.Kind.NUMBER_REVIEW -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
                 Enhancements.Kind.GRAMMAR -> action(pack, t("语法模型", "Sentence model")) { grammarSettings() }
                 Enhancements.Kind.TRANSLATE -> action(pack, t("打开离线翻译", "Open offline translation")) {
                     startActivity(Intent(this, TranslationActivity::class.java))

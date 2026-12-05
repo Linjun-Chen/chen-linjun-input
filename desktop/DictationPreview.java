@@ -31,6 +31,7 @@ public final class DictationPreview {
             }
             System.out.println(encoder.encodeToString(suggested.getBytes(StandardCharsets.UTF_8)));
             System.out.println(draft.canReviewNumbers());
+            System.out.println(draft.canReviewMultiplier());
         } else {
             System.out.write(draft.formatted.getBytes(StandardCharsets.UTF_8));
         }

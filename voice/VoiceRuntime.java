@@ -10,6 +10,7 @@ import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
 import java.util.function.Consumer;
+import java.util.function.Predicate;
 
 /** Shares one recognizer across short visits to the voice keyboard. */
 final class VoiceRuntime {
@@ -78,8 +79,15 @@ final class VoiceRuntime {
         void failed();
     }
 
-    void reviewNumber(File directory, String language, float[] samples, Consumer<String> result) {
-        worker.execute(() -> result.accept(VoiceEngine.decodeNumberReview(directory, language, samples)));
+    void reviewNumber(File directory, String language, float[] samples, File multiplierModel,
+            Predicate<String> corroborates, Consumer<String> result) {
+        worker.execute(() -> {
+            String heard = VoiceEngine.decodeNumberReview(directory, language, samples);
+            if (multiplierModel != null && !corroborates.test(heard)) {
+                heard = VoiceEngine.decodeNumberReview(multiplierModel, VoiceEngine.NUMBER_REVIEW, samples);
+            }
+            result.accept(heard);
+        });
     }
 
     void decode(File directory, VoiceCapture take, float[] samples, String prefix, boolean continuous,

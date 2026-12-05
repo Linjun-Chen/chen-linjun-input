@@ -52,6 +52,16 @@ MIXED_SPEECH_FILES = {
         "sha256": "b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c",
     },
 }
+NUMBER_REVIEW_FILES = {
+    "model.int8.onnx": {
+        "size": 367074356,
+        "sha256": "e291b9c468b651e2697caa09bc684326c3addc6a019e78eb537cfd1a8248ca07",
+    },
+    "tokens.txt": {
+        "size": 13366,
+        "sha256": "6fed8c6c248516f38e7faa19404b57413e8ce259f1cbc1fa4aebc86eac32fdfd",
+    },
+}
 GRAMMAR_NAME = "wanxiang-lts-zh-hans.gram"
 GRAMMAR_MODEL = {
     "size": 407160876,
@@ -132,8 +142,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10087"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.87"'),
+        ("versionCode = 20261101", "versionCode = 10088"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.88"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -2237,19 +2247,25 @@ def package_enhancements(args, assets, translation):
             kind: {name: {"size": path.stat().st_size, "sha256": digest(path)} for name, path in files.items()}
             for kind, files in packs.items()
         }
-        manifest["mixed-speech"] = MIXED_SPEECH_FILES
+        optional_speech = {
+            "mixed-speech": (args.mixed_model_dir, MIXED_SPEECH_FILES),
+            "number-review": (args.number_review_model_dir, NUMBER_REVIEW_FILES),
+        }
+        manifest.update({kind: entries for kind, (_, entries) in optional_speech.items()})
         manifest.setdefault("grammar", {GRAMMAR_NAME: GRAMMAR_MODEL})
         save(assets / "enhancements-v1.json", json.dumps(manifest, sort_keys=True))
         if not args.enhancement_dir:
             return
-        if args.mixed_model_dir:
-            packs["mixed-speech"] = {name: args.mixed_model_dir / name for name in MIXED_SPEECH_FILES}
+        for kind, (directory, entries) in optional_speech.items():
+            if directory:
+                packs[kind] = {name: directory / name for name in entries}
         args.enhancement_dir.mkdir(parents=True, exist_ok=True)
         notices = {
             "speech": [assets / "SPEECH-NOTICE.md", assets / "licenses/speech/FunASR-Model.txt"],
             "translate": [assets / "licenses/mozilla-translations/MPL-2.0.txt", assets / "licenses/mozilla-translations/models.json"],
             "grammar": [HERE / "ENHANCEMENT-NOTICE.md"],
             "mixed-speech": [HERE / "MIXED-SPEECH-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
+            "number-review": [HERE / "NUMBER-REVIEW-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
         }
         for kind, files in packs.items():
             target = args.enhancement_dir / f"suishen-{kind}-v1.zip"
@@ -2320,10 +2336,11 @@ def main():
     parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
     parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
     parser.add_argument("--mixed-model-dir", type=Path, help="include verified X-ASR weights in the optional dictation ZIP")
+    parser.add_argument("--number-review-model-dir", type=Path, help="include verified Zipformer CTC weights in the optional number review ZIP")
     parser.add_argument("--grammar-model", type=Path, help="verified Wanxiang .gram file to package with a public profile build")
     args = parser.parse_args()
-    if args.mixed_model_dir and not args.enhancement_dir:
-        parser.error("--mixed-model-dir requires --enhancement-dir")
+    if (args.mixed_model_dir or args.number_review_model_dir) and not args.enhancement_dir:
+        parser.error("Optional speech model directories require --enhancement-dir")
     if args.grammar_model:
         if not args.enhancement_dir or args.profile:
             parser.error("--grammar-model requires --enhancement-dir and the public profile")
@@ -2344,9 +2361,12 @@ def main():
         verify(path, UPSTREAM[key])
     for name in ("model.int8.onnx", "tokens.txt"):
         verify(args.model_dir / name, UPSTREAM[name])
-    if args.mixed_model_dir:
-        for name, entry in MIXED_SPEECH_FILES.items():
-            path = args.mixed_model_dir / name
+    for directory, entries in ((args.mixed_model_dir, MIXED_SPEECH_FILES),
+                               (args.number_review_model_dir, NUMBER_REVIEW_FILES)):
+        if not directory:
+            continue
+        for name, entry in entries.items():
+            path = directory / name
             if path.stat().st_size != entry["size"]:
                 raise ValueError(f"Size mismatch: {name}")
             verify(path, entry["sha256"])

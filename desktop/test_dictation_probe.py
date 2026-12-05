@@ -5,7 +5,7 @@ from pathlib import Path
 from subprocess import CalledProcessError
 from types import SimpleNamespace
 import unittest
-from unittest.mock import patch
+from unittest.mock import Mock, patch
 
 from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, x_asr_window_ends
 
@@ -65,9 +65,26 @@ class DictationWindowsTest(unittest.TestCase):
 
 
 class DictationFormatterSessionTest(unittest.TestCase):
+    def test_multiplier_reread_only_runs_when_the_first_review_cannot_confirm(self):
+        original = "算式是16乘以等于16"
+        expected = "算式是 16×1=16"
+        for eligible, multiplier, first_suggestion in (
+                (False, False, None), (True, False, None), (True, True, expected), (True, True, None)):
+            with self.subTest(eligible=eligible, multiplier=multiplier, first_suggestion=first_suggestion):
+                formatter = TranscriptFormatter()
+                offline_review = Mock(return_value=original)
+                multiplier_review = Mock(return_value="算式是十六乘一等于十六")
+                answers = [(original, None, eligible, multiplier), (original, first_suggestion, False, False),
+                           (original, expected, False, False)]
+                with patch.object(formatter, "prepare"), patch.object(formatter, "review", side_effect=answers):
+                    _, suggestion = formatter.preview(original, offline_review, multiplier_review)
+                self.assertEqual(offline_review.call_count, int(eligible))
+                self.assertEqual(multiplier_review.call_count, int(multiplier and first_suggestion is None))
+                self.assertEqual(suggestion, expected if multiplier else None)
+
     def test_compiles_once_and_removes_the_session_directory(self):
         formatter = TranscriptFormatter()
-        output = SimpleNamespace(stdout=b"MjM0KzU=\n\nfalse\n")
+        output = SimpleNamespace(stdout=b"MjM0KzU=\n\nfalse\nfalse\n")
         with (patch("dictation_probe.which", side_effect=lambda command: command),
               patch("dictation_probe.run", return_value=output) as command):
             try:

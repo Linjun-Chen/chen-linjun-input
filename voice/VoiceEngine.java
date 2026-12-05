@@ -13,6 +13,7 @@ import com.k2fsa.sherpa.onnx.OfflineStream;
 final class VoiceEngine {
     static final int RATE = 16000;
     static final String X_ASR = "x-asr";
+    static final String NUMBER_REVIEW = "number-review";
     private OfflineRecognizer recognizer;
     private String language = "";
     private File loadedDirectory;
@@ -41,6 +42,8 @@ final class VoiceEngine {
             model.getTransducer().setDecoder(modelPath(directory, "decoder-epoch-99-avg-1.onnx"));
             model.getTransducer().setJoiner(modelPath(directory, "joiner-epoch-99-avg-1.int8.onnx"));
             config.setDecodingMethod("modified_beam_search");
+        } else if (NUMBER_REVIEW.equals(requestedLanguage)) {
+            model.getZipformerCtc().setModel(modelPath(directory, "model.int8.onnx"));
         } else {
             model.getSenseVoice().setModel(modelPath(directory, "model.int8.onnx"));
             model.getSenseVoice().setLanguage(requestedLanguage);
@@ -56,7 +59,7 @@ final class VoiceEngine {
     }
 
     static String decodeNumberReview(File directory, String language, float[] samples) {
-        if (!supportsNumberReview(language, samples.length)) return "";
+        if (!supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length)) return "";
         VoiceEngine retry = new VoiceEngine();
         try {
             retry.prepare(directory, language, false);

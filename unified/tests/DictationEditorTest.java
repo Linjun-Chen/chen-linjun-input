@@ -372,6 +372,12 @@ public final class DictationEditorTest {
                 "按原样照抄这条错题算式是十乘一等于十一下一行写批注",
                 "按原样照抄这条错题算式是 10×1=11，下一行写批注。"},
             {"十三加上時等于23。", "十三加上十等于二十三", "13+10=23"},
+            {"算式是16乘以等于16，先核对右边。", "算式是十六乘一等于十六先核对右边",
+                "算式是 16×1=16，先核对右边。"},
+            {"请原样照抄这个返例公式是12乘以等于9下一行写批注。",
+                "请原样照抄这个反例公式是十二乘一等于九下一行写批注",
+                "请原样照抄这个返例公式是 12×1=9，下一行写批注。"},
+            {"二十三乘以亿等于二十三。", "二十三乘一等于二十三", "23×1=23"},
         };
         for (String[] example : examples) {
             String raw = example[0];
@@ -396,11 +402,20 @@ public final class DictationEditorTest {
             "算式是二十七减十等于十七先核对这一行"));
         same("a partial reread does not confirm the entire expression", addition, addition.withNumberReview(
             "算式是七加上十"));
+        same("addition does not need the multiplier reread model", false, addition.canReviewMultiplier());
+        DictationEditor.Draft multiplication = DictationEditor.draft(examples[4][0], null, "", true);
+        same("an incomplete multiplier is eligible for the optional reread", true, multiplication.canReviewMultiplier());
+        for (String hearing : new String[] {"算式是十六乘以等于十六", "算式是十六除以一等于十六",
+                "算式是十六乘二等于三十二", "算式是十六乘一等于十八"}) {
+            same("require the same complete equation in a second reading / " + hearing,
+                multiplication, multiplication.withNumberReview(hearing));
+        }
         for (String text : new String[] {
             "「算式是7加上时等于17」", "加时赛开始后先核对比分。", "公式是七加上时等于时。",
             "算式是7加上时等于17，公式是2得平方。", "照抄错题算式是7加上时等于17。",
             "算式是10乘亿等于11。", "照抄算式是10乘亿等于11。", "原样照抄错题算式是10乘亿等于10。",
             "公司预算是两亿，先核对收据。",
+            "算式是16乘以等于16，这个空先留着。", "算式是16乘以等于15。",
         }) {
             same("avoid speculating outside one corroborated equation / " + text, false,
                 DictationEditor.draft(text, null, "", true).canReviewNumbers());
@@ -473,8 +488,10 @@ public final class DictationEditorTest {
             compressed.withNumberReview("三千零十减五等于三千零十五"));
         same("do not suggest an unrelated fraction for a whole number", compressed,
             compressed.withNumberReview("七百分之三加五等于三百零五"));
-        same("an unspoken factor is not inferred from a result", false,
-            DictationEditor.draft("8011乘以等于8011。", null, "", true).canReviewNumbers());
+        DictationEditor.Draft incomplete = DictationEditor.draft("8011乘以等于8011。", null, "", true);
+        same("an unspoken factor is not inferred from a result", false, incomplete.numberSuggestion);
+        same("two incomplete reads cannot infer a factor", incomplete,
+            incomplete.withNumberReview("八千零一十一乘以等于八千零一十一"));
 
         DictationEditor.Draft thousands = DictationEditor.draft("1004乘3等于302。", null, "", true);
         same("recover the implied tens digit after a thousands placeholder", "1004×3=3012",

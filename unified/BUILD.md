@@ -12,6 +12,8 @@
 
 有下载缓存时可用 `--cache` 指定目录。如果中断或更换词库后看到 `Use a new build directory`，用 `--build-dir` 指向新目录，继续复用下载缓存。
 
+构建公式数字复核包时，解压上游 Zipformer CTC 归档，把含 `model.int8.onnx` 和 `tokens.txt` 的目录作为 `prepare.py --number-review-model-dir` 的参数，同时传入 `--enhancement-dir build/packs`。脚本核对两份文件后生成 `suishen-number-review-v1.zip`。 [模型下载与许可](NUMBER-REVIEW-NOTICE.md)
+
 如果 Android 构建提示 AAR 在解压时意外结束，先检查源下载的 SHA-256。sherpa-onnx 2.0.3 的静态链接 AAR 应为 39,999,115 字节。下载中断时按发布方校验值核对完整文件，再重跑准备步骤。[运行库发行页](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3)
 
 ## 生成 APK
@@ -50,7 +52,7 @@ python unified/refine_english_model.py BETA82.apk enable2k.zip eng_sentences.tsv
 
 安装包使用最多四词前文的扩展联想表。联想表和英文补词都可以用固定版本的英文导出重新生成，构建时直接使用已生成的词表。 [英文词表的复现和许可](ENGLISH-CONTINUATION.md)
 
-发布前核对实际 APK 的 `enhancements-v1.json` 和四份 ZIP 的成员大小与 SHA-256。将签名后的 APK、ZIP、`version.json` 和 `SHA256SUMS.txt` 放在同一版本的 Release。版本清单用 `versionName`、`versionCode` 和 `sha256` 记录 APK 清单版本与文件散列。
+发布前对照实际 APK 的 `enhancements-v1.json` 核对各增强包 ZIP 的成员大小与 SHA-256。将签名后的 APK、ZIP、`version.json` 和 `SHA256SUMS.txt` 放在同一版本的 Release。版本清单用 `versionName`、`versionCode` 和 `sha256` 记录 APK 清单版本与文件散列。
 
 ## 验证改动
 

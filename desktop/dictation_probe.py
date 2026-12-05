@@ -19,6 +19,7 @@ import wave
 
 RATE = 16_000
 NUMBER_REVIEW_SECONDS = 12
+MULTIPLIER_MODEL = "number-review"
 # The pinned X-ASR encoder has a finite positional context. Keep the existing
 # complete-utterance path through the verified safe duration.
 X_ASR_DIRECT_SECONDS = 40
@@ -37,11 +38,14 @@ MODELS = {
 def recognizer(directory, model, language, *, use_itn=True):
     from sherpa_onnx import OfflineRecognizer
 
-    paths = [directory / name for name in MODELS[model]]
+    files = MODELS["sensevoice"] if model == MULTIPLIER_MODEL else MODELS[model]
+    paths = [directory / name for name in files]
     for path in paths:
         if not path.is_file():
             raise FileNotFoundError(f"Missing model file: {path}")
     common = dict(tokens=str(paths[-1]), num_threads=4, sample_rate=RATE, provider="cpu")
+    if model == MULTIPLIER_MODEL:
+        return OfflineRecognizer.from_zipformer_ctc(model=str(paths[0]), **common)
     if model == "sensevoice":
         return OfflineRecognizer.from_sense_voice(
             model=str(paths[0]), language=language, use_itn=use_itn, **common,
@@ -132,7 +136,8 @@ def format_transcript(text):
 
 
 def number_review_decoder(directory, model, language, pcm, rate=RATE, *, alternate_engine=None):
-    if model != "sensevoice" or language not in ("zh", "auto") or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS:
+    if (directory is None or model not in ("sensevoice", MULTIPLIER_MODEL) or language not in ("zh", "auto")
+            or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS):
         return None
 
     def rehear():
@@ -182,20 +187,23 @@ class TranscriptFormatter:
         result = run(
             [*self.command, mode], input=transcripts.encode("utf-8"), check=True, capture_output=True, timeout=10,
         )
-        formatted, suggested, eligible = result.stdout.splitlines()
+        formatted, suggested, eligible, multiplier = result.stdout.splitlines()
         return (
             b64decode(formatted, validate=True).decode("utf-8"),
             b64decode(suggested, validate=True).decode("utf-8") or None,
             eligible == b"true",
+            multiplier == b"true",
         )
 
-    def preview(self, text, rehear=None):
+    def preview(self, text, rehear=None, rehear_multiplier=None):
         self.prepare()
-        formatted, suggested, eligible = self.review("--review", text)
-        if eligible and rehear is not None:
-            spoken = rehear()
+        formatted, suggested, eligible, multiplier = self.review("--review", text)
+        for listen in (rehear, rehear_multiplier if multiplier else None):
+            if suggested is not None or not eligible:
+                break
+            spoken = listen() if listen is not None else ""
             if spoken:
-                formatted, suggested, _ = self.review("--review-number", text + "\0" + spoken)
+                formatted, suggested, _, _ = self.review("--review-number", text + "\0" + spoken)
         return formatted, suggested
 
     def close(self):
@@ -205,10 +213,10 @@ class TranscriptFormatter:
             self.command = None
 
 
-def preview_transcript(text, rehear=None):
+def preview_transcript(text, rehear=None, rehear_multiplier=None):
     formatter = TranscriptFormatter()
     try:
-        return formatter.preview(text, rehear)
+        return formatter.preview(text, rehear, rehear_multiplier)
     finally:
         formatter.close()
 
@@ -216,6 +224,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("wav", type=Path)
     parser.add_argument("--model-dir", type=Path, required=True, help="Directory holding the extracted Android model files")
+    parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto", help="SenseVoice language")
     parser.add_argument("--format", action="store_true", help="Preview the original and formatted transcript with JDK 21")
@@ -225,9 +234,9 @@ def main():
         engine = recognizer(args.model_dir, args.model, args.language)
         raw = decode(engine, pcm, model=args.model)
         if args.format:
-            formatted, suggested = preview_transcript(
-                raw, number_review_decoder(args.model_dir, args.model, args.language, pcm),
-            )
+            rehear = number_review_decoder(args.model_dir, args.model, args.language, pcm)
+            rehear_multiplier = number_review_decoder(args.number_review_dir, MULTIPLIER_MODEL, args.language, pcm) if rehear else None
+            formatted, suggested = preview_transcript(raw, rehear, rehear_multiplier)
             output = {"raw": raw, "formatted": formatted}
             if suggested is not None:
                 output["formula_suggestion"] = suggested

@@ -6,6 +6,7 @@ param(
     [string]$Language = 'auto',
     [ValidateSet('zh', 'en')]
     [string]$UiLanguage,
+    [string]$NumberReviewDirectory,
     [switch]$Offline
 )
 
@@ -59,6 +60,15 @@ $arguments += @('python', (Join-Path $PSScriptRoot 'dictation_window.py'),
     '--record-shortcut', '--insert-shortcut')
 if ($UiLanguage) {
     $arguments += @('--ui-language', $UiLanguage)
+}
+if ($NumberReviewDirectory) {
+    $review = Get-Item -LiteralPath $NumberReviewDirectory
+    if (-not $review.PSIsContainer -or
+        -not (Test-Path -LiteralPath (Join-Path $review.FullName 'model.int8.onnx') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath (Join-Path $review.FullName 'tokens.txt') -PathType Leaf)) {
+        throw 'Select the extracted number-review folder containing model.int8.onnx and tokens.txt.'
+    }
+    $arguments += @('--number-review-dir', $review.FullName)
 }
 
 & $uv.Source @arguments

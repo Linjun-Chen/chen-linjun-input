@@ -559,10 +559,10 @@ public final class InlineVoice {
 
     private void showActions() {
         if (written == null || !sameEditor()) return;
-        boolean canFormat = !formatted && !draft.raw.equals(draft.formatted);
+        boolean canFormat = !formatted && (!draft.raw.equals(draft.formatted) || hasNumberReviewAudio());
         boolean canRestore = !written.equals(draft.raw);
         int nextTerm = acceptedTerms.nextClearBit(0);
-        boolean hasTerm = nextTerm < draft.suggestions().size();
+        boolean hasTerm = nextTerm < draft.suggestions().size() && !(formatted && draft.numberSuggestion);
         boolean reviewFormula = hasTerm && draft.formulaSuggestion;
         if (!canFormat && !canRestore && !hasTerm) {
             close();
@@ -616,10 +616,20 @@ public final class InlineVoice {
     }
 
     private void formatWritten() {
+        if (draft.formatted.equals(written)) {
+            formatted = true;
+            hidePanel();
+            showActions();
+            return;
+        }
         replaceWritten(draft.formatted, () -> {
             formatted = true;
             countTerms();
         });
+    }
+
+    private boolean hasNumberReviewAudio() {
+        return numberReviewAudio != null && personalEditor(editorInfo);
     }
 
     private void formatWithNumberReview(Runnable format) {
@@ -633,7 +643,9 @@ public final class InlineVoice {
         DictationEditor.Draft utterance = draft;
         changing = true;
         panel.waiting(t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
-        runtime.reviewNumber(modelDirectory, language, samples, heard -> main.post(() -> {
+        File multiplierModel = utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
+        runtime.reviewNumber(modelDirectory, language, samples, multiplierModel,
+            heard -> utterance.withNumberReview(heard).numberSuggestion, heard -> main.post(() -> {
             if (draft != utterance) return;
             changing = false;
             if (!sameEditor()) {
@@ -652,7 +664,7 @@ public final class InlineVoice {
 
     private void previewOriginal(boolean copyOnly) {
         String duration = String.format(java.util.Locale.ROOT, t("本次 %.2f 秒", "Ready in %.2f s"), responseMs / 1000.0);
-        boolean offerDraft = copyOnly && !draft.formatted.equals(draft.raw);
+        boolean offerDraft = hasNumberReviewAudio() || (copyOnly && !draft.formatted.equals(draft.raw));
         boolean offerTerms = copyOnly && !offerDraft && !draft.suggestions().isEmpty();
         boolean offerFormula = copyOnly && draft.formulaSuggestion;
         String alternate = offerFormula ? t("整理", "Format") : offerDraft ? t("查看整理稿", "View draft")

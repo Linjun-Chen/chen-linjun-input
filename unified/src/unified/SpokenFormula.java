@@ -57,14 +57,17 @@ final class SpokenFormula {
         + "(?:(" + MERGED_TEN + ")|[式使失])");
     private static final Pattern LITERAL_NOTE = Pattern.compile("故意|照抄|照录|原样|错题|错误|错例|反例");
     private static final Pattern COPYING_WRONG_EXAMPLE = Pattern.compile(
-        "(?:照抄|照录|原样)[^。！？；;\\r\\n]{0,16}(?:错题|错例|反例)[^。！？；;\\r\\n]{0,8}$");
+        "(?:照抄|照录|原样)[^。！？；;\\r\\n]{0,16}(?:错题|错例|[反返]例)[^。！？；;\\r\\n]{0,8}$");
+    private static final Pattern BLANK_MULTIPLIER = Pattern.compile(
+        "(?:乘数|这个空|这一项|这一处|空白)(?:先|请)?(?:留空|空着|留着|不用填|不要填)");
     private static final Pattern ONE_OR_TEN = Pattern.compile("(?<![.0-9])(?:10|1)(?![.0-9])");
     private static final String NUMBER_CHARS = "0-9零〇一二三四五六七八九两十百千万亿.．点";
     private static final Pattern MISHEARD_SCALE = Pattern.compile("(?<![" + NUMBER_CHARS
         + "])(?:10|十|(1|一))亿(?![" + NUMBER_CHARS + "])");
     private static final String REVIEW_NUMBER_CHARS = NUMBER_CHARS + "０-９億";
     private static final Pattern MALFORMED_NUMBER = Pattern.compile("(?<![" + REVIEW_NUMBER_CHARS
-        + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])");
+        + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])"
+        + "|(乘以)(?=[ \\t　]*(?:等[于於]|[=＝]))");
     private static final String REVIEW_VALUE = "−?[0-9]{1,12}(?:\\.[0-9]{1,6})?";
     private static final Pattern REVIEW_EQUALITY = Pattern.compile("(" + REVIEW_VALUE + ")([²³⁴])?"
         + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
@@ -234,6 +237,11 @@ final class SpokenFormula {
             && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
     }
 
+    static boolean canRecheckMultiplier(String formatted) {
+        NumberReview review = reviewMalformedNumber(formatted);
+        return review != null && review.multiplier;
+    }
+
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String formatted, String spoken) {
         String original = spoken.trim();
@@ -299,9 +307,14 @@ final class SpokenFormula {
         ExpressionSpan span = numberReviewSpan(text, labeled);
         if (span == null || !number.region(span.start, span.end).find()) return null;
         boolean bareScale = number.group(1) != null;
+        boolean missingMultiplier = number.group(2) != null;
         boolean copied = labeled && COPYING_WRONG_EXAMPLE.matcher(text).region(0, heading.start()).find();
-        if (LITERAL_NOTE.matcher(text).find() && !(copied && bareScale)) return null;
-        String candidate = text.substring(span.start, number.start()) + (bareScale ? "一" : "十")
+        if (LITERAL_NOTE.matcher(text).find() && !(copied && (bareScale || missingMultiplier))) return null;
+        String replacement = missingMultiplier ? "乘以一" : bareScale ? "一" : "十";
+        String prefix = text.substring(span.start, number.start());
+        boolean multiplier = missingMultiplier || bareScale && (prefix.endsWith("乘") || prefix.endsWith("乘以"));
+        if (multiplier && BLANK_MULTIPLIER.matcher(text).find()) return null;
+        String candidate = prefix + replacement
             + text.substring(number.end(), span.end);
         if (number.find()) return null;
         String equation = formatExpression(candidate);
@@ -309,7 +322,7 @@ final class SpokenFormula {
         String before = span.in(text);
         String space = labeled && " \t　".indexOf(text.charAt(span.start - 1)) < 0 ? " " : "";
         String comma = span.joinedFollowup ? "，" : "";
-        return new NumberReview(equation, labeled,
+        return new NumberReview(equation, labeled, multiplier,
             new VoicePhraseHints.Change(span.start, span.end, before, space + equation + comma));
     }
 
@@ -321,11 +334,13 @@ final class SpokenFormula {
     private static final class NumberReview {
         final String equation;
         final boolean labeled;
+        final boolean multiplier;
         final VoicePhraseHints.Change change;
 
-        NumberReview(String equation, boolean labeled, VoicePhraseHints.Change change) {
+        NumberReview(String equation, boolean labeled, boolean multiplier, VoicePhraseHints.Change change) {
             this.equation = equation;
             this.labeled = labeled;
+            this.multiplier = multiplier;
             this.change = change;
         }
     }
