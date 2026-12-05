@@ -112,6 +112,7 @@ public final class InlineVoice {
     private long responseMs;
     private long firstMs;
     private float[] recording;
+    private float[] numberReviewAudio;
     private AudioTrack playback;
     private int playbackToken;
     private long deadline;
@@ -437,6 +438,10 @@ public final class InlineVoice {
             ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
             if (!PrivacyControls.INSTANCE.getEnabled()) {
                 recording = samples;
+                if (personalEditor(editorInfo) && VoiceEngine.supportsNumberReview(language, samples.length)
+                        && result.canReviewNumbers()) {
+                    numberReviewAudio = samples;
+                }
                 preferences.edit().putLong("last_response_ms", responseMs).putLong("last_first_ms", firstMs)
                     .remove("last_insert_ms").apply();
                 if (considerUsage && !result.formulaSuggestion) {
@@ -461,6 +466,7 @@ public final class InlineVoice {
         capture = null;
         draft = null;
         recording = null;
+        numberReviewAudio = null;
         stopPlayback();
         diagnosticTake = null;
         acceptedTerms.clear();
@@ -571,10 +577,7 @@ public final class InlineVoice {
             addAction(bar, style, t("整理", "Format"), () -> previewTerm(nextTerm));
         } else if (canFormat) {
             addAction(bar, style, canReplace ? t("整理", "Format") : t("整理稿", "Draft"), () ->
-                replaceWritten(draft.formatted, () -> {
-                    formatted = true;
-                    countTerms();
-                }));
+                formatWithNumberReview(this::formatWritten));
         }
         if (canRestore) {
             addAction(bar, style, canReplace ? t("换回原文", "Restore original") : t("原文", "Original"), () ->
@@ -612,6 +615,37 @@ public final class InlineVoice {
         }
     }
 
+    private void formatWritten() {
+        replaceWritten(draft.formatted, () -> {
+            formatted = true;
+            countTerms();
+        });
+    }
+
+    private void formatWithNumberReview(Runnable format) {
+        float[] samples = numberReviewAudio;
+        numberReviewAudio = null;
+        if (!sameEditor()) return;
+        if (samples == null || !personalEditor(editorInfo) || !showPanel()) {
+            format.run();
+            return;
+        }
+        DictationEditor.Draft utterance = draft;
+        changing = true;
+        panel.waiting(t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
+        runtime.reviewNumber(modelDirectory, language, samples, heard -> main.post(() -> {
+            if (draft != utterance) return;
+            changing = false;
+            if (!sameEditor()) {
+                close();
+                return;
+            }
+            if (personalEditor(editorInfo)) draft = utterance.withNumberReview(heard);
+            if (draft.numberSuggestion) previewTerm(0);
+            else format.run();
+        }));
+    }
+
     private String manualNote() {
         return t("请把稿件粘贴到合适的位置。", "Paste the draft where you want it.");
     }
@@ -623,7 +657,8 @@ public final class InlineVoice {
         boolean offerFormula = copyOnly && draft.formulaSuggestion;
         String alternate = offerFormula ? t("整理", "Format") : offerDraft ? t("查看整理稿", "View draft")
             : offerTerms ? t("术语建议", "Term suggestions") : t("重说", "Retry");
-        Runnable onAlternate = offerFormula ? () -> previewTerm(0) : offerDraft ? () -> showCopy(draft.formatted)
+        Runnable onAlternate = offerFormula ? () -> previewTerm(0)
+            : offerDraft ? () -> formatWithNumberReview(() -> showCopy(draft.formatted))
             : offerTerms ? () -> previewTerm(0) : this::startCapture;
         panel.review(t("听写原稿", "Original dictation"), draft.raw, copyOnly ? manualNote() : duration,
             recording == null ? null : this::playRecording, alternate, onAlternate,
@@ -642,9 +677,15 @@ public final class InlineVoice {
         boolean canReplace = Build.VERSION.SDK_INT >= 34 && matches(writtenRange);
         state = State.REVIEW;
         String change = draft.suggestions().get(index).label();
-        String title = draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
+        String title = draft.numberSuggestion ? t("核对数字", "Review number")
+            : draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
+        String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number") : t("下一条", "Next");
+        Runnable onAlternate = draft.numberSuggestion ? () -> {
+            if (canReplace) formatWritten();
+            else showCopy(draft.formatted);
+        } : nextIndex == index ? null : () -> previewTerm(nextIndex);
         panel.review(title, revised, canReplace ? change : change + " · " + manualNote(),
-            null, t("下一条", "Next"), nextIndex == index ? null : () -> previewTerm(nextIndex),
+            null, alternate, onAlternate,
             canReplace ? t("采用这条建议", "Apply this suggestion") : t("复制建议稿", "Copy suggested draft"),
             canReplace ? () -> replaceWritten(revised, () -> {
                 acceptedTerms.set(index);

@@ -9,6 +9,7 @@ import java.util.Arrays;
 import java.util.concurrent.ScheduledFuture;
 import java.util.concurrent.ScheduledThreadPoolExecutor;
 import java.util.concurrent.TimeUnit;
+import java.util.function.Consumer;
 
 /** Shares one recognizer across short visits to the voice keyboard. */
 final class VoiceRuntime {
@@ -75,6 +76,10 @@ final class VoiceRuntime {
     interface Result {
         void decoded(String text, VoicePhraseHints.Suggestion suggestion, long firstMs);
         void failed();
+    }
+
+    void reviewNumber(File directory, String language, float[] samples, Consumer<String> result) {
+        worker.execute(() -> result.accept(VoiceEngine.decodeNumberReview(directory, language, samples)));
     }
 
     void decode(File directory, VoiceCapture take, float[] samples, String prefix, boolean continuous,

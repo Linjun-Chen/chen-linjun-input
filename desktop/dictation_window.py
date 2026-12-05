@@ -11,7 +11,7 @@ import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from dictation_probe import MODELS, decode, preview_transcript, recognizer, recording
+from dictation_probe import MODELS, RATE, decode, number_review_decoder, preview_transcript, recognizer, recording
 
 
 RECORD_LIMIT_SECONDS = 180
@@ -41,8 +41,11 @@ class DictationWindow:
         self.root = root
         self.chinese = chinese
         self.model = model
+        self.model_dir = model_dir
+        self.language = language
         self.engine = None
         self.original = ""
+        self.rehear = None
         self.pending_formula = None
         self.done = None
         self.stop = None
@@ -215,8 +218,13 @@ class DictationWindow:
         self.editor.delete("1.0", "end")
         self.editor.insert("1.0", value)
 
-    def draft(self, raw):
-        self.original = raw
+    def transcribe(self, pcm, rate=RATE):
+        raw = decode(self.engine, pcm, rate, model=self.model)
+        return raw, number_review_decoder(self.model_dir, self.model, self.language, pcm, rate) if raw else None
+
+    def draft(self, transcription):
+        self.original, self.rehear = transcription
+        raw = self.original
         self.set_text(raw)
         self.editor.edit_reset()
         self.status.set(self.t("已显示原稿", "Raw draft ready") if raw
@@ -228,8 +236,9 @@ class DictationWindow:
             self.open_file(Path(value))
 
     def open_file(self, path):
+        self.rehear = None
         self.submit(self.t("正在识别文件", "Transcribing the file"),
-                    lambda: decode(self.engine, recording(path), model=self.model), self.draft)
+                    lambda: self.transcribe(recording(path)), self.draft)
 
     def toggle_recording(self):
         if self.stop is not None:
@@ -238,11 +247,12 @@ class DictationWindow:
             self.update_controls()
             return
 
+        self.rehear = None
         stop = self.stop = Event()
 
         def recognize_capture():
             pcm, rate = capture(stop)
-            return decode(self.engine, pcm, rate, model=self.model)
+            return self.transcribe(pcm, rate)
 
         self.submit(self.t("正在录音 · 最长三分钟", "Recording · Up to 3 minutes"), recognize_capture, self.draft)
 
@@ -251,6 +261,7 @@ class DictationWindow:
         if not value.strip():
             return
 
+        rehear = self.rehear if value == self.original else None
         self.clear_formula()
 
         def show_formatted(review):
@@ -264,7 +275,7 @@ class DictationWindow:
                 self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
                 self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
 
-        self.submit(self.t("正在整理", "Formatting"), lambda: preview_transcript(value), show_formatted)
+        self.submit(self.t("正在整理", "Formatting"), lambda: preview_transcript(value, rehear), show_formatted)
 
     def clear_formula(self):
         self.pending_formula = None
@@ -294,6 +305,7 @@ class DictationWindow:
             self.status.set(self.t("已复制", "Copied"))
 
     def close(self):
+        self.rehear = None
         if self.stop is not None:
             self.stop.set()
         if self.shortcut is not None:

@@ -24,6 +24,7 @@ public final class DictationEditorTest {
             }
         }
         formulaSuggestions();
+        spokenNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
         same("uncertain term remains a suggestion", spoken, terminology.formatted);
@@ -261,6 +262,44 @@ public final class DictationEditorTest {
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
         }
+    }
+
+    private static void spokenNumberReview() {
+        String raw = "21%乘4等于50分之1。";
+        DictationEditor.Draft first = DictationEditor.draft(raw, null, "", true);
+        same("a percent in an expression is retained", "21%×4=1/50", first.formatted);
+        same("a percent by itself remains prose", "百分之二十一。",
+            DictationEditor.draft("百分之二十一。", null, "", true).formatted);
+        same("powers apply to the grouped percentage", "(21%)²",
+            DictationEditor.draft("百分之二十一的平方。", null, "", true).formatted);
+        same("plural closing parentheses", "(2×(3+4))²",
+            DictationEditor.draft("open parenthesis two times open parenthesis three plus four close parentheses close parentheses squared", null, "", true).formatted);
+        same("short numerical expression can be reviewed", true, first.canReviewNumbers());
+        same("the initial recognition has no numerical suggestion", false, first.numberSuggestion);
+        DictationEditor.Draft review = first.withNumberReview("两百分之一乘四等于五十分之一");
+        same("a second reading keeps the raw draft", raw, review.raw);
+        same("a second reading does not change the unconfirmed formula", first.formatted, review.formatted);
+        same("only one operand is highlighted", "21% → 1/200", review.suggestions().get(0).label());
+        same("confirm a large fraction", "1/200×4=1/50", accept(review, 0));
+        same("keep the first reading", "21%×4=1/50", review.withAcceptedTerms(new BitSet()));
+        same("recover a missing zero", "2008+1.5=2009.5", accept(
+            DictationEditor.draft("2008加1.5等于209.5。", null, "", true)
+                .withNumberReview("两千零八加一点五等于两千零九点五"), 0));
+        same("do not solve an equation in place of the speaker", "2008+1.5=209.5", acceptAll(
+            DictationEditor.draft("2008加1.5等于209.5。", null, "", true)
+                .withNumberReview("两千零八加一点五等于两百零九点五")));
+        for (String heard : new String[] { "", "百分之二十一乘四等于五十分之一",
+                "百分之二乘四等于五十分之一", "两百分之一乘三等于五十分之一",
+                "两百分之一除以四等于五十分之一", "二分之一乘四等于五十分之一",
+                "据我说两百分之一乘四等于五十分之一" }) {
+            same("no credible single number change / " + heard, first, first.withNumberReview(heard));
+        }
+        same("do not review a number in prose", false,
+            DictationEditor.draft("今天的结果是21%。", null, "", true).canReviewNumbers());
+        same("do not re-decode a quotation", false,
+            DictationEditor.draft("「21%乘4等于50分之1。」", null, "", true).canReviewNumbers());
+        same("do not review when formatting is disabled", false,
+            DictationEditor.draft(raw, null, "", false).canReviewNumbers());
     }
 
     private static String confirmed(String raw, String prefix) {

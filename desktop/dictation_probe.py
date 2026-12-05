@@ -17,6 +17,7 @@ import wave
 
 
 RATE = 16_000
+NUMBER_REVIEW_SECONDS = 12
 # The pinned X-ASR encoder has a finite positional context. Keep the existing
 # complete-utterance path through the verified safe duration.
 X_ASR_DIRECT_SECONDS = 40
@@ -32,7 +33,7 @@ MODELS = {
 }
 
 
-def recognizer(directory, model, language):
+def recognizer(directory, model, language, *, use_itn=True):
     from sherpa_onnx import OfflineRecognizer
 
     paths = [directory / name for name in MODELS[model]]
@@ -42,7 +43,7 @@ def recognizer(directory, model, language):
     common = dict(tokens=str(paths[-1]), num_threads=4, sample_rate=RATE, provider="cpu")
     if model == "sensevoice":
         return OfflineRecognizer.from_sense_voice(
-            model=str(paths[0]), language=language, use_itn=True, **common,
+            model=str(paths[0]), language=language, use_itn=use_itn, **common,
         )
     encoder, decoder, joiner = map(str, paths[:3])
     return OfflineRecognizer.from_transducer(
@@ -129,7 +130,21 @@ def format_transcript(text):
     return preview_transcript(text)[0]
 
 
-def preview_transcript(text):
+def number_review_decoder(directory, model, language, pcm, rate=RATE):
+    if model != "sensevoice" or language not in ("zh", "auto") or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS:
+        return None
+
+    def rehear():
+        try:
+            alternate = recognizer(directory, model, language, use_itn=False)
+            return decode(alternate, pcm, rate, model=model)
+        except (OSError, RuntimeError, ValueError):
+            return ""
+
+    return rehear
+
+
+def preview_transcript(text, rehear=None):
     from base64 import b64decode
     java, javac = which("java"), which("javac")
     if not java or not javac:
@@ -146,12 +161,25 @@ def preview_transcript(text):
         sources = (hints, editor / "DictationEditor.java", editor / "SpokenFormula.java",
                    desktop / "DictationPreview.java")
         run([javac, "-encoding", "UTF-8", "-d", classes, *sources], check=True, capture_output=True, timeout=30)
-        result = run(
-            [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview", "--review"],
-            input=text.encode("utf-8"), check=True, capture_output=True, timeout=10,
-        )
-    output = [b64decode(line, validate=True).decode("utf-8") for line in result.stdout.splitlines()]
-    return output[0], output[1] if len(output) == 2 else None
+
+        def review(mode, transcripts):
+            result = run(
+                [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview", mode],
+                input=transcripts.encode("utf-8"), check=True, capture_output=True, timeout=10,
+            )
+            formatted, suggested, eligible = result.stdout.splitlines()
+            return (
+                b64decode(formatted, validate=True).decode("utf-8"),
+                b64decode(suggested, validate=True).decode("utf-8") or None,
+                eligible == b"true",
+            )
+
+        formatted, suggested, eligible = review("--review", text)
+        if eligible and rehear is not None:
+            spoken = rehear()
+            if spoken:
+                formatted, suggested, _ = review("--review-number", text + "\0" + spoken)
+        return formatted, suggested
 
 
 def main():
@@ -167,7 +195,9 @@ def main():
         engine = recognizer(args.model_dir, args.model, args.language)
         raw = decode(engine, pcm, model=args.model)
         if args.format:
-            formatted, suggested = preview_transcript(raw)
+            formatted, suggested = preview_transcript(
+                raw, number_review_decoder(args.model_dir, args.model, args.language, pcm),
+            )
             output = {"raw": raw, "formatted": formatted}
             if suggested is not None:
                 output["formula_suggestion"] = suggested

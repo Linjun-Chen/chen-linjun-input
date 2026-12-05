@@ -24,6 +24,10 @@ final class VoiceEngine {
 
     void prepare(File directory, String requestedLanguage) throws IOException {
         if (isLoaded(directory, requestedLanguage)) return;
+        prepare(directory, requestedLanguage, true);
+    }
+
+    private void prepare(File directory, String requestedLanguage, boolean normalize) throws IOException {
         close();
         OfflineRecognizerConfig config = new OfflineRecognizerConfig();
         OfflineModelConfig model = config.getModelConfig();
@@ -40,11 +44,29 @@ final class VoiceEngine {
         } else {
             model.getSenseVoice().setModel(modelPath(directory, "model.int8.onnx"));
             model.getSenseVoice().setLanguage(requestedLanguage);
-            model.getSenseVoice().setUseInverseTextNormalization(true);
+            model.getSenseVoice().setUseInverseTextNormalization(normalize);
         }
         recognizer = new OfflineRecognizer(null, config);
         loadedDirectory = directory;
         language = requestedLanguage;
+    }
+
+    static boolean supportsNumberReview(String language, int frames) {
+        return ("zh".equals(language) || "auto".equals(language)) && frames > 0 && frames <= 12 * RATE;
+    }
+
+    static String decodeNumberReview(File directory, String language, float[] samples) {
+        if (!supportsNumberReview(language, samples.length)) return "";
+        VoiceEngine retry = new VoiceEngine();
+        try {
+            retry.prepare(directory, language, false);
+            return retry.decode(samples);
+        } catch (IOException | RuntimeException | LinkageError unavailable) {
+            Log.w(VoiceRuntime.TAG, "Spoken-number review unavailable: " + unavailable.getClass().getSimpleName());
+            return "";
+        } finally {
+            retry.close();
+        }
     }
 
     private static String modelPath(File directory, String name) throws IOException {

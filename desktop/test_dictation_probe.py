@@ -4,7 +4,7 @@ from array import array
 import unittest
 from unittest.mock import patch
 
-from dictation_probe import RATE, decode, x_asr_window_ends
+from dictation_probe import RATE, decode, number_review_decoder, x_asr_window_ends
 
 
 class DictationWindowsTest(unittest.TestCase):
@@ -46,6 +46,19 @@ class DictationWindowsTest(unittest.TestCase):
         pcm = (array("h", [1800]) * (60 * RATE)).tobytes()
         with patch("dictation_probe.decode_window", side_effect=["在 Google", "Drive 同步", "词频"]):
             self.assertEqual(decode(object(), pcm, model="x-asr"), "在 Google Drive 同步词频")
+
+    def test_reviews_only_short_sensevoice_audio_when_requested(self):
+        pcm = bytes(RATE * 2)
+        for model, language, recording in (("x-asr", "zh", pcm), ("sensevoice", "en", pcm),
+                                           ("sensevoice", "zh", b""), ("sensevoice", "zh", pcm * 13)):
+            self.assertIsNone(number_review_decoder(None, model, language, recording))
+        with patch("dictation_probe.recognizer", return_value="alternate") as load, \
+                patch("dictation_probe.decode", return_value="两百分之一") as recognize:
+            rehear = number_review_decoder("models", "sensevoice", "zh", pcm)
+            load.assert_not_called()
+            self.assertEqual(rehear(), "两百分之一")
+            load.assert_called_once_with("models", "sensevoice", "zh", use_itn=False)
+            recognize.assert_called_once_with("alternate", pcm, RATE, model="sensevoice")
 
 
 if __name__ == "__main__":

@@ -68,11 +68,13 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern INDEXED_B_HOMOPHONE = Pattern.compile(WORD_START + "(?:bee|be)" + BEFORE_INDEX,
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern OPEN = Pattern.compile("左括[号號]|[（(]|(?:open|left)[ \\t]+parenthesis(?![A-Za-z])",
+    private static final Pattern OPEN = Pattern.compile("左括[号號]|[（(]|(?:open|left)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthesis(?![A-Za-z])",
+    private static final Pattern CLOSE = Pattern.compile("右括[号號]|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又括[号號]");
+    private static final Pattern PERCENTAGE = Pattern.compile("百分之[ \\t　]*(" + NUMBER + ")|("
+        + NUMBER + ")[ \\t　]*[%％]", Pattern.CASE_INSENSITIVE);
     private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
         + INTEGER + ")(?![0-9]|" + DECIMAL + ")");
     private static final List<String> DENOMINATORS = Arrays.asList("half", "third", "fourth", "fifth", "sixth",
@@ -95,6 +97,12 @@ final class SpokenFormula {
         + "|(小于|小於|less[ \\t]+than(?![A-Za-z])|<))"
         + "(?:[ \\t　]*" + PAUSE + ")?", Pattern.CASE_INSENSITIVE);
     private static final String OPERATORS = "+−×÷≠≥≤=><";
+    private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
+    private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
+    private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{4,}");
+    private static final Pattern LARGE_FRACTION = Pattern.compile("[0-9]+/[1-9][0-9]{2,}");
+    private static final Pattern WHOLE_OR_PERCENT = Pattern.compile("[0-9]+%?");
+    private static final Pattern LONG_VALUE = Pattern.compile("([0-9]+)(\\.[0-9]+)?");
 
     private final String expression;
     private int at;
@@ -132,6 +140,60 @@ final class SpokenFormula {
         SpokenFormula parser = new SpokenFormula(input);
         String rendered = parser.parse(true);
         return rendered != null && parser.hasMath && parser.at == input.length() ? label + rendered : text;
+    }
+
+    static boolean canRecheckNumber(String raw, String formatted) {
+        String original = raw.trim();
+        return !formatted.equals(original) && formatted.equals(format(original))
+            && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find();
+    }
+
+    /** Compares two readings of one utterance. Only a single numeric operand may differ. */
+    static VoicePhraseHints.Change recheckedNumber(String formatted, String spoken) {
+        String original = spoken.trim();
+        String heard = format(original);
+        if (heard.equals(original)) return null;
+        Matcher given = NUMERIC_VALUE.matcher(formatted);
+        Matcher reheard = NUMERIC_VALUE.matcher(heard);
+        VoicePhraseHints.Change change = null;
+        int end = 0;
+        int heardEnd = 0;
+        while (given.find()) {
+            if (!reheard.find() || !formatted.substring(end, given.start()).equals(heard.substring(heardEnd, reheard.start()))) {
+                return null;
+            }
+            String before = given.group();
+            String after = reheard.group();
+            if (!before.equals(after)) {
+                if (change != null || !worthReviewingNumber(before, after)) return null;
+                change = new VoicePhraseHints.Change(given.start(), given.end(), before, after);
+            }
+            end = given.end();
+            heardEnd = reheard.end();
+        }
+        return !reheard.find() && formatted.substring(end).equals(heard.substring(heardEnd)) ? change : null;
+    }
+
+    private static boolean worthReviewingNumber(String before, String after) {
+        if (LARGE_FRACTION.matcher(after).matches() && WHOLE_OR_PERCENT.matcher(before).matches()) return true;
+        Matcher first = LONG_VALUE.matcher(before);
+        Matcher second = LONG_VALUE.matcher(after);
+        if (!first.matches() || !second.matches()) return false;
+        String firstWhole = first.group(1);
+        String secondWhole = second.group(1);
+        return secondWhole.length() >= 4 && secondWhole.length() > firstWhole.length()
+            && java.util.Objects.equals(first.group(2), second.group(2))
+            && insertsOnlyZeroes(firstWhole, secondWhole);
+    }
+
+    private static boolean insertsOnlyZeroes(String before, String after) {
+        int from = 0;
+        for (int to = 0; to < after.length(); to++) {
+            char digit = after.charAt(to);
+            if (from < before.length() && before.charAt(from) == digit) from++;
+            else if (digit != '0') return false;
+        }
+        return from == before.length();
     }
 
     /** Offers one localized correction when it makes the whole expression valid. */
@@ -210,14 +272,19 @@ final class SpokenFormula {
         boolean grouped = take(OPEN) != null;
         String base;
         boolean fraction = false;
+        boolean percent = false;
         if (grouped) {
             String inside = parse(false);
             if (inside == null || take(CLOSE) == null) return null;
             base = "(" + inside + ")";
         } else {
-            Matcher chinese = take(CHINESE_FRACTION);
-            Matcher english = chinese == null ? take(ENGLISH_FRACTION) : null;
-            if (chinese != null) {
+            Matcher percentage = take(PERCENTAGE);
+            Matcher chinese = percentage == null ? take(CHINESE_FRACTION) : null;
+            Matcher english = percentage == null && chinese == null ? take(ENGLISH_FRACTION) : null;
+            if (percentage != null) {
+                base = number(percentage.group(1) == null ? percentage.group(2) : percentage.group(1)) + "%";
+                percent = true;
+            } else if (chinese != null) {
                 String denominator = number(chinese.group(1));
                 if (denominator.matches("0+")) return null;
                 base = number(chinese.group(2)) + "/" + denominator;
@@ -237,10 +304,11 @@ final class SpokenFormula {
         Matcher writtenSubscript = subscript == null ? take(WRITTEN_SUBSCRIPT) : null;
         if (subscript != null) {
             String index = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
-            if (index == null) return null;
+            if (index == null || percent) return null;
             base = (fraction ? "(" + base + ")" : base) + index;
             fraction = false;
         } else if (writtenSubscript != null) {
+            if (percent) return null;
             base = (fraction ? "(" + base + ")" : base) + writtenSubscript.group();
             fraction = false;
         }
@@ -250,7 +318,7 @@ final class SpokenFormula {
             if (negative || radical) return null;
             String exponent = exponent(power);
             if (exponent == null) return null;
-            base = (fraction ? "(" + base + ")" : base) + exponent;
+            base = (fraction || percent ? "(" + base + ")" : base) + exponent;
         }
         hasMath |= grouped || fraction || radical || subscript != null || writtenSubscript != null || power != null;
         if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
