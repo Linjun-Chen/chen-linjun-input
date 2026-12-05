@@ -335,11 +335,20 @@ final class SpokenFormula {
             BigDecimal divisor = reviewValue(match.group(5));
             if (divisor.signum() == 0 || operator.equals("÷") && term.signum() == 0) return Equality.UNSUPPORTED;
             switch (operator) {
-                case "+" -> numerator = left.multiply(divisor).add(term);
-                case "−" -> numerator = left.multiply(divisor).subtract(term);
-                case "×" -> numerator = left.multiply(term);
-                case "÷" -> numerator = left.multiply(divisor);
-                default -> throw new IllegalStateException("Unexpected operator");
+                case "+":
+                    numerator = left.multiply(divisor).add(term);
+                    break;
+                case "−":
+                    numerator = left.multiply(divisor).subtract(term);
+                    break;
+                case "×":
+                    numerator = left.multiply(term);
+                    break;
+                case "÷":
+                    numerator = left.multiply(divisor);
+                    break;
+                default:
+                    throw new IllegalStateException("Unexpected operator");
             }
             denominator = operator.equals("÷") ? term : divisor;
         }
