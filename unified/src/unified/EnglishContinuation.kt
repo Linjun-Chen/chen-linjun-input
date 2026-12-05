@@ -144,7 +144,7 @@ internal class EnglishContinuation(
     }
 
     companion object {
-        private const val LOOK_BEHIND = 64
+        private const val LOOK_BEHIND = 96
         private const val LOOK_AHEAD = 2
 
         fun allowedContext(info: EditorInfo?): Boolean = info != null && allowedEditor(info) &&

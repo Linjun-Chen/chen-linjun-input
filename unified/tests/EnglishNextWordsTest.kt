@@ -4,6 +4,7 @@ package com.osfans.trime.unified
 fun main() {
     val table = """
         # Synthetic continuation fixtures
+        know i want to	try	learn
         i want to	learn	know
         want to	know	hear	go
         to	go	learn	do
@@ -17,6 +18,10 @@ fun main() {
         val got = next.predict(before, after, atStart)
         check(got == words.toList()) { "$before | $after => $got, expected " + words.contentToString() }
     }
+    expect("know I want to ", "try", "learn", "know")
+    expect("you know I want to ", "try", "learn", "know")
+    expect("know I want to ", "learn", "know", "hear", atStart = false)
+    expect("hello. know I want to", "try", "learn", "know", atStart = false)
     expect("I want to ", "learn", "know", "hear")
     expect("want to", "know", "hear", "go")
     expect("I want to", "know", "hear", "go", atStart = false)
@@ -38,5 +43,5 @@ fun main() {
     expect("good", atStart = false)
     expect("good.")
     expect(" ")
-    println("21 continuation parsing and ranking checks passed")
+    println("25 continuation parsing and ranking checks passed")
 }

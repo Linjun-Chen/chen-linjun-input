@@ -19,9 +19,13 @@ SOURCE = "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.t
 CORPUS_SHA = "00e8f4618f4eadc799a55956af237ed70fdcbd7163151c81711971d71ef40302"
 TOKEN = re.compile(r"(?<![\w'’@./-])[a-z]+(?:'[a-z]+)?(?![\w'’@/_-])")
 WHITESPACE = re.compile(r"[ \t]+")
-MAX_CONTEXT = 3
+MAX_CONTEXT = 4
 FOLD_SEED = b"suishen-english-fold-v1:"
-ROW_LIMITS = (8_000, 52_000, 50_000)
+ROW_LIMITS = (10_000, 85_000, 80_000, 30_000)
+MIN_CONTINUATIONS = 2
+MIN_CONTEXT_MASS = 5
+MIN_WORD_FREQUENCY = 10
+BACKOFF_STRENGTH = 12
 
 
 def sentences(export):
@@ -79,30 +83,32 @@ def read_table(raw):
             (line.split("\t") for line in raw.decode("utf-8").splitlines() if line and not line.startswith("#"))}
 
 
-def ranked_table(counts, vocabulary, baseline, *, strength=8, max_context=MAX_CONTEXT):
+def ranked_table(counts, vocabulary, baseline):
     result = dict(baseline)
-    for size, (contexts, row_limit) in enumerate(zip(counts[:max_context], ROW_LIMITS), 1):
-        # Keep contexts with recurring evidence and prefer widely observed contexts
-        # when the output reaches its size limit.
+    for size, (contexts, row_limit) in enumerate(zip(counts, ROW_LIMITS, strict=True), 1):
+        # Keep recurring continuations and prefer contexts with more evidence
+        # when they reach the table's size budget.
         supported = (
             (-mass, context) for context, options in contexts.items()
-            if (mass := sum(value for value in options.values() if value >= 3)) >= (6 if size == 3 else 5)
+            if (mass := sum(n for word, n in options.items()
+                            if n >= MIN_CONTINUATIONS and vocabulary[word] >= MIN_WORD_FREQUENCY)) >= MIN_CONTEXT_MASS
         )
         for _, context in heapq.nsmallest(row_limit, supported):
             options = contexts[context]
-            choices = {word for word, n in options.items() if n >= 3 and vocabulary[word] >= 10}
+            choices = {word for word, n in options.items()
+                       if n >= MIN_CONTINUATIONS and vocabulary[word] >= MIN_WORD_FREQUENCY}
             if size > 1:
                 shorter = context[1:]
+                choices.update(result.get(shorter, ()))
                 lower = counts[size - 2].get(shorter, {})
                 mass = sum(lower.values())
-                choices.update(result.get(shorter, ()))
+                # Give the shorter context more weight when the longer context
+                # has many different continuations.
+                strength = BACKOFF_STRENGTH * (1 + min(len(options), 25) / 25)
+                sorted_choices = sorted(choices, key=lambda word: (
+                    -(options[word] + (strength * lower.get(word, 0) / mass if mass else 0)), word))
             else:
-                lower, mass = {}, 0
-            if not choices:
-                continue
-            sorted_choices = sorted(
-                choices, key=lambda word: (-(options[word] + (strength * lower.get(word, 0) / mass if mass else 0)), word)
-            )
+                sorted_choices = sorted(choices, key=lambda word: (-options[word], word))
             result[context] = tuple(sorted_choices[:3])
     for context, words in FORMULAS.items():
         tokens = tuple(context.split())

@@ -4,8 +4,9 @@
   "license": "CC-BY-2.0-FR AND CC0-1.0",
   "corpus_sha256": "00e8f4618f4eadc799a55956af237ed70fdcbd7163151c81711971d71ef40302",
   "baseline_table_sha256": "e64b8bfa1441f4a76fbcd85f1db52ca5dcb13367f1ef7189886b18ca760f1cb1",
-  "table_sha256": "d6c0c3b4fcb41103a67f8e6bc6a3719526168da20fe912013d0043faa2a9d684",
-  "table_bytes": 2889864,
+  "table_sha256": "7c73cd7271d1c2adecfe218214d78910b36b83122474f4f993809336b66b86cf",
+  "table_bytes": 5625278,
   "training_sentences": 1904268,
-  "contexts": 111829
+  "contexts": 206124,
+  "max_context_words": 4
 }

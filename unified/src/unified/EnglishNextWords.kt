@@ -6,9 +6,9 @@ import java.util.Locale
 
 internal class EnglishNextWords(reader: BufferedReader) {
     private val predictions = reader.useLines { lines ->
-        lines.filter { it.isNotEmpty() && !it.startsWith('#') }.associate { row ->
-            val columns = row.split('\t')
-            columns[0] to columns.drop(1)
+        lines.filter { it.contains('\t') && !it.startsWith('#') }.associate { row ->
+            val separator = row.indexOf('\t')
+            row.substring(0, separator) to row.substring(separator + 1)
         }
     }
 
@@ -25,7 +25,8 @@ internal class EnglishNextWords(reader: BufferedReader) {
         val first = if (suffix.range.first == 0 && !atStart) 1 else 0
         val words = LinkedHashSet<String>(3)
         for (offset in first until tokens.size) {
-            for (word in predictions[tokens.subList(offset, tokens.size).joinToString(" ")].orEmpty()) {
+            val matches = predictions[tokens.subList(offset, tokens.size).joinToString(" ")] ?: continue
+            for (word in matches.splitToSequence('\t')) {
                 words.add(word)
                 if (words.size == 3) break
             }
@@ -37,6 +38,6 @@ internal class EnglishNextWords(reader: BufferedReader) {
     companion object {
         private const val TOKEN = "[a-z]+(?:'[a-z]+)?"
         private val SPACE = Regex("[ \t]+")
-        private val END_WORDS = Regex("(?<![\\p{L}\\p{N}'@./_-])((?:$TOKEN[ \t]+){0,2}$TOKEN)[ \t]*\\z")
+        private val END_WORDS = Regex("(?<![\\p{L}\\p{N}'@./_-])((?:$TOKEN[ \t]+){0,3}$TOKEN)[ \t]*\\z")
     }
 }
