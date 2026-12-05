@@ -1,0 +1,35 @@
+id	language	kind	spoken	expected
+pause-mul-47	zh	formula	公式是四十七乘，以三等于一百四十一，随后说明方法。	公式是 47×3=141，随后说明方法。
+pause-mul-62	zh	formula	算式是六十二乘，以七等于四百三十四，接着检查个位。	算式是 62×7=434，接着检查个位。
+pause-mul-negative	zh	formula	方程式是负六乘，以五等于负三十，最后填写答案。	方程式是 −6×5=−30，最后填写答案。
+pause-mul-scale	zh	formula	公式是十四乘，以两亿等于二十八亿，随后换个例子。	公式是 14×200000000=2800000000，随后换个例子。
+mul-continuous	zh	formula	算式是十五乘以八等于一百二十，接着讲下一页。	算式是 15×8=120，接着讲下一页。
+pause-mul-decimal	zh	formula	公式是九点五乘，以两等于十九，最后做笔记。	公式是 9.5×2=19，最后做笔记。
+pause-div-two	zh	formula	公式是三十二除，以两等于十六，接着读结论。	公式是 32÷2=16，接着读结论。
+pause-div-15	zh	formula	算式是十五点六除，以两等于七点八，随后继续。	算式是 15.6÷2=7.8，随后继续。
+pause-div-42	zh	formula	公式是四十二除，以两等于二十一，最后记下答案。	公式是 42÷2=21，最后记下答案。
+div-continuous	zh	formula	算式是零点七六除以两等于零点三八，接着讨论小数。	算式是 0.76÷2=0.38，接着讨论小数。
+pause-div-34	zh	formula	方程式是一百零二除，以三十四等于三，随后做下一题。	方程式是 102÷34=3，随后做下一题。
+div-tens	zh	formula	公式是八百除以十等于八十，最后说一遍。	公式是 800÷10=80，最后说一遍。
+short-factor-84	zh	formula	算式是八十四乘一等于八十四，接着继续读。	算式是 84×1=84，接着继续读。
+literal-copy-14	zh	formula	照抄这道错题，公式是十四乘以一等于三十五，随后核对课本。	照抄这道错题，公式是 14×1=35，随后核对课本。
+literal-copy-large	zh	formula	照录这个错例，算式是一亿乘以一等于十七，接着复习。	照录这个错例，算式是 100000000×1=17，接着复习。
+short-factor-11	zh	formula	公式是十一乘一等于十一，最后作答。	公式是 11×1=11，最后作答。
+power-nine	zh	formula	公式是九的四次方等于六千五百六十一，接着换题。	公式是 9⁴=6561，接着换题。
+power-decimal	zh	formula	这道题的算式是二点五的平方等于六点二五，最后交卷。	这道题的算式是 2.5²=6.25，最后交卷。
+fraction-div	zh	formula	算式是四分之三除以两等于八分之三，随后进行检查。	算式是 3/4÷2=3/8，随后进行检查。
+pause-div-negative	zh	formula	算式是负九除，以两等于负四点五，接着读结果。	算式是 −9÷2=−4.5，接着读结果。
+radical-81	zh	formula	公式是根号下八十一等于九，最后完成证明。	公式是 √81=9，最后完成证明。
+mul-neg-two	zh	formula	方程式是负六乘以负二等于十二，接着解释符号。	方程式是 −6×(−2)=12，接着解释符号。
+verbatim-sport	zh	control	照抄这个反例，算式是三胜以两等于六，随后保留原样。
+bad-operator-result	zh	control	算式是三胜以两等于七，随后先抄一遍。
+literal-unit-div	zh	control	公式是八点四除一两等于四点二厘米，接着换单位。
+literal-copy-liang	zh	control	照录原样，算式是八点四除一两等于四点二，随后把字写下来。
+literal-false-div	zh	control	公式是二十除一两等于三，接着画一个框。
+sport-sentence	zh	control	我们三胜，以小组第二的成绩进入下一轮。
+mass-sentence	zh	control	早餐除一两面包以外，我还吃了一个鸡蛋。
+unit-measure	zh	control	公式说明写的是平方千米，再换面积单位。
+blank-known	zh	control	公式是九十一乘以等于九十一，这个空请留空。
+blank-literal	zh	control	请原样写下，算式是十五乘以等于十五，乘数不用填。
+two-labels	zh	control	公式是三胜以两等于六，方程式是四加一等于五。
+nonmath-transition	zh	control	做完算式后请告诉我，你们队今天是几胜以几负收官。
