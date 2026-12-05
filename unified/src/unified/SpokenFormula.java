@@ -1,6 +1,7 @@
 // SPDX-License-Identifier: GPL-3.0-or-later
 package com.osfans.trime.unified;
 
+import java.math.BigDecimal;
 import java.util.Arrays;
 import java.util.List;
 import java.util.Locale;
@@ -43,13 +44,24 @@ final class SpokenFormula {
         + String.join("|", ENGLISH_NUMBERS);
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
     private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_NUMBER;
-    private static final String FORMULA_LABEL = "(?:公式|算式|方程)[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])";
+    private static final String FORMULA_NAME = "(?:公式|算式|方程)";
+    private static final String FORMULA_LABEL = FORMULA_NAME + "[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])"
+        + "|方程式(?:[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：]))?";
     private static final Pattern HEADING = Pattern.compile(FORMULA_LABEL);
+    private static final String MERGED_TEN = "1(?=[1-9](?![0-9]))|十(?=" + NONZERO + "(?![十百千万]))";
+    private static final Pattern MISHEARD_HEADING = Pattern.compile("(" + FORMULA_NAME + ")[ \\t　]*"
+        + "(?:(" + MERGED_TEN + ")|[式使失])");
+    private static final Pattern LITERAL_NOTE = Pattern.compile("故意|照抄|照录|原样|错题|错误|反例");
+    private static final String REVIEW_VALUE = "−?[0-9]{1,8}(?:\\.[0-9]{1,6})?";
+    private static final Pattern REVIEW_EQUALITY = Pattern.compile("(" + REVIEW_VALUE + ")([²³⁴])?"
+        + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
+        + "(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?");
     private static final String NOTE_FOLLOWUP = "(?:最后|随后|接着)[ \\t　]*(?:再[ \\t　]*)?"
-        + "(?:把|填|写|抄|画|记下|核对|检查|保留|标注)";
+        + "(?:把|填|写|抄|画|读|记下|核对|检查|保留|标)";
     private static final Pattern NOTE_BOUNDARY = Pattern.compile("[。！？?；;\\r\\n]|!(?!=)"
-        + "|(?:[，,][ \\t　]*)?(?=" + FORMULA_LABEL + ")"
-        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|" + NOTE_FOLLOWUP + "))");
+        + "|(?:[，,][ \\t　]*)?(?=(?:" + FORMULA_LABEL + "))"
+        + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|先(?:核对|检查)"
+        + "|记在|我们|继续|" + NOTE_FOLLOWUP + "))");
     private static final Pattern SPOKEN = Pattern.compile("[\\p{IsHan}]|[A-Za-z]{2,}");
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
         + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
@@ -133,9 +145,7 @@ final class SpokenFormula {
         int copied = 0;
         while (labels.find()) {
             int start = labels.start();
-            boundary.region(labels.end(), text.length());
-            int end = boundary.find() ? boundary.start() : text.length();
-            while (end > start && Character.isWhitespace(text.charAt(end - 1))) end--;
+            int end = noteEnd(text, boundary, labels.end());
             String original = text.substring(start, end);
             String formula = formatExpression(original);
             if (formula.equals(original)) continue;
@@ -144,6 +154,13 @@ final class SpokenFormula {
             copied = end;
         }
         return rendered == null ? text : rendered.append(text, copied, text.length()).toString();
+    }
+
+    private static int noteEnd(String text, Matcher boundary, int start) {
+        boundary.region(start, text.length());
+        int end = boundary.find() ? boundary.start() : text.length();
+        while (end > start && Character.isWhitespace(text.charAt(end - 1))) end--;
+        return end;
     }
 
     private static String formatExpression(String text) {
@@ -264,8 +281,10 @@ final class SpokenFormula {
         return from == before.length();
     }
 
-    /** Offers one localized correction when it makes the whole expression valid. */
+    /** Offers one localized correction when a complete expression supports it. */
     static VoicePhraseHints.Change suggestCorrection(String text) {
+        VoicePhraseHints.Change heading = suggestMisheardHeading(text);
+        if (heading != null) return heading;
         if (text.length() > 160) return null;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
@@ -274,6 +293,66 @@ final class SpokenFormula {
         if (!formatExpression(original).equals(original)) return null;
         String alternate = (text.substring(0, change.start) + change.spelling + text.substring(change.end)).trim();
         return formatExpression(alternate).equals(alternate) ? null : change;
+    }
+
+    private static VoicePhraseHints.Change suggestMisheardHeading(String text) {
+        Matcher heading = MISHEARD_HEADING.matcher(text);
+        if (!heading.find() || LITERAL_NOTE.matcher(text).find()) return null;
+        Matcher boundary = NOTE_BOUNDARY.matcher(text);
+        VoicePhraseHints.Change suggested = null;
+        do {
+            int start = heading.start();
+            int body = heading.end();
+            int end = noteEnd(text, boundary, body);
+            // 方程式 is also a literal label handled by the ordinary formatter.
+            if (end - start > 160 || heading.group(1).equals("方程") && text.charAt(body - 1) == '式') continue;
+            String corrected = formatExpression(text.substring(body, end).trim());
+            if (checkEquality(corrected) != Equality.TRUE) continue;
+            if (heading.group(2) != null) {
+                String heard = formatExpression(text.substring(heading.start(2), end));
+                if (checkEquality(heard) != Equality.FALSE) continue;
+            }
+            if (suggested != null) return null;
+            String replacement = heading.group(1) + "是 " + corrected;
+            suggested = new VoicePhraseHints.Change(start, end, text.substring(start, end), replacement);
+        } while (heading.find());
+        return suggested;
+    }
+
+    private enum Equality { TRUE, FALSE, UNSUPPORTED }
+
+    private static Equality checkEquality(String expression) {
+        Matcher match = REVIEW_EQUALITY.matcher(expression);
+        if (!match.matches()) return Equality.UNSUPPORTED;
+        BigDecimal left = reviewValue(match.group(1));
+        String power = match.group(2);
+        if (power != null) left = left.pow("²³⁴".indexOf(power) + 2);
+        BigDecimal numerator = left;
+        BigDecimal denominator = BigDecimal.ONE;
+        String operator = match.group(3);
+        if (operator != null) {
+            BigDecimal term = reviewValue(match.group(4));
+            BigDecimal divisor = reviewValue(match.group(5));
+            if (divisor.signum() == 0 || operator.equals("÷") && term.signum() == 0) return Equality.UNSUPPORTED;
+            switch (operator) {
+                case "+" -> numerator = left.multiply(divisor).add(term);
+                case "−" -> numerator = left.multiply(divisor).subtract(term);
+                case "×" -> numerator = left.multiply(term);
+                case "÷" -> numerator = left.multiply(divisor);
+                default -> throw new IllegalStateException("Unexpected operator");
+            }
+            denominator = operator.equals("÷") ? term : divisor;
+        }
+        BigDecimal right = reviewValue(match.group(6));
+        BigDecimal rightDivisor = reviewValue(match.group(7));
+        if (rightDivisor.signum() == 0) return Equality.UNSUPPORTED;
+        // Cross-multiply without rounding fractions or decimals.
+        return numerator.multiply(rightDivisor).compareTo(right.multiply(denominator)) == 0
+            ? Equality.TRUE : Equality.FALSE;
+    }
+
+    private static BigDecimal reviewValue(String value) {
+        return value == null ? BigDecimal.ONE : new BigDecimal(value.replace('−', '-'));
     }
 
     private static VoicePhraseHints.Change suggestClosingBracket(String text) {

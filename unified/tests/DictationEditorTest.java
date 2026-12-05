@@ -24,6 +24,7 @@ public final class DictationEditorTest {
             }
         }
         formulaSuggestions();
+        formulaHeadings();
         spokenNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
@@ -262,6 +263,40 @@ public final class DictationEditorTest {
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
         }
+    }
+
+    private static void formulaHeadings() {
+        String raw = "笔记里补一道题，算式16加上2分之1等于6.5，先核对分母。";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("a misheard heading keeps the original recording text", raw, draft.raw);
+        same("formatting alone keeps both readings unconfirmed", raw, draft.formatted);
+        same("the user sees the corrected expression", "算式16加上2分之1等于6.5 → 算式是 6+1/2=6.5",
+            draft.suggestions().get(0).label());
+        same("a confirmed correction retains the note around the equation", "笔记里补一道题，算式是 6+1/2=6.5，先核对分母。",
+            accept(draft, 0));
+        same("the other formula in the same note stays independent", "检查算式是 7²=49，另外写公式是 8÷2=4。",
+            accept(DictationEditor.draft("检查算式十七的平方等于49，另外写公式是八除以二等于四。",
+                null, "", true), 0));
+        same("a sound-alike heading can be reviewed without discarding a negative operand",
+            "答案复写一遍，公式是 1−(−4)=5，接着核对这一行。", accept(DictationEditor.draft(
+                "答案复写一遍，公式失一减去负四等于五，接着核对这一行。", null, "", true), 0));
+        same("a valid equation label retains its wording", "先记方程式 12³=1728。请画下横线。",
+            DictationEditor.draft("先记方程式十二的立方等于1728。请画下横线。", null, "", true).formatted);
+        same("the exact check works with fractional multiplication", "算式是 4×(1/3)=4/3",
+            accept(DictationEditor.draft("算式14乘以三分之一等于三分之四", null, "", true), 0));
+        same("the exact check works with fractional division", "算式是 9÷(1/2)=18",
+            accept(DictationEditor.draft("算式19除以二分之一等于十八", null, "", true), 0));
+        for (String control : new String[] {
+            "照抄原文，算式17的平方等于49。", "这是故意写错的算式十二的平方等于四。",
+            "请读「算式17的平方等于49」。", "算式是17的平方等于49。", "算式17的平方等于289。",
+            "算式12乘以零等于零。", "算式12除以零等于零。", "算式12加上二分之一等于二分之零。",
+            "算式是x的平方等于25。", "编号是算式17。", "算式17的平方。", "算式170减二等于五。",
+            "公式式四减三等于十。", "算式17的平方等于49。请写算式12的立方等于8。",
+        }) {
+            same("no inferred correction / " + control, false,
+                DictationEditor.draft(control, null, "", true).formulaSuggestion);
+        }
+        same("literal mode disables the review", false, DictationEditor.draft(raw, null, "", false).formulaSuggestion);
     }
 
     private static void spokenNumberReview() {
