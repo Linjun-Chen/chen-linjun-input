@@ -1,0 +1,77 @@
+# group	Pinyin syllables (|literal| for Latin keys)	Expected text
+touch-root	yi bai si shi si de ping fang gen	√144
+touch-root	gen hao liang bai er shi wu	√225
+touch-power	san bai er shi de ping fang	320²
+touch-fraction	yi wan fen zhi qi	7/10000
+touch-equation	yi qian er bai jia san bai deng yu yi qian wu bai	1200+300=1500
+touch-root	yi qian qi bai er shi ba de li fang gen	∛1728
+touch-weak	yi bai jia er	100+2
+power	yi bai de ping fang	100²
+power	yi bai ling yi de ping fang	101²
+power	yi bai yi shi de ping fang	110²
+power	liang bai ling wu de li fang	205³
+power	jiu bai jiu shi jiu de ping fang	999²
+power	yi qian ling san de ping fang	1003²
+power	si qian wu bai ling liu de ping fang	4506²
+power	liu qian qi bai ba shi jiu de ping fang	6789²
+power	yi wan de ping fang	10000²
+power	yi wan ling si de ping fang	10004²
+power	yi wan ling yi shi de li fang	10010³
+power	yi wan yi qian san bai de ping fang	11300²
+power	jiu qian jiu bai jiu shi jiu wan jiu qian jiu bai jiu shi jiu de ping fang	99999999²
+power	liang wan de ping fang	20000²
+power	san shi wan ling yi de ping fang	300001²
+power	er bai wu shi wan ling liu bai qi shi ba de ping fang	2500678²
+power	yi bai dian ling wu de ping fang	100.05²
+power	liang qian dian qi liu de li fang	2000.76³
+power	yi qian ling si de fu er ci fang	1004⁻²
+fraction	yi bai ling san fen zhi yi qian ling liu	1006/103
+fraction	shi wan fen zhi san bai qi shi	370/100000
+fraction	fu yi qian fen zhi san shi	−30/1000
+fraction	yi bai fen zhi san deng yu ling dian ling san	3/100=0.03
+fraction	yi qian fen zhi yi jia yi qian fen zhi er deng yu yi qian fen zhi san	(1/1000)+(2/1000)=3/1000
+root	gen hao yi wan	√10000
+root	yi bai ling ba de ping fang gen	√108
+root	er dian er wu de ping fang gen	√2.25
+root	fu ba de li fang gen	∛(−8)
+root	|x| de ping fang gen	√x
+root	|X| de li fang gen	∛X
+root	yi bai er shi yi de ping fang gen deng yu shi yi	√121=11
+root	er qian qi bai de li fang gen da yu yi	∛2700>1
+equation	fu yi bai cheng yi san deng yu fu san bai	−100×3=−300
+equation	yi bai ling yi bu deng yu yi bai	101≠100
+equation	yi wan ling ba shi da yu deng yu shi er	10080≥12
+equation	yi bai dian liu wu yue deng yu yi bai dian qi	100.65≈100.7
+weak	liang qian cheng yi er	2000×2
+weak	yi wan jian si qian	10000−4000
+weak	san bai chu yi shi	300÷10
+touch-guard	yi bai kuai	-
+touch-guard	yi bai san de ping fang	-
+touch-guard	yi wan fen zhi	-
+touch-guard	ping fang gen	平方根
+touch-guard	yi bai dian	-
+guard	yi bai	-
+guard	yi bai er	-
+guard	yi bai ling	-
+guard	yi bai ling ling san de ping fang	-
+guard	yi bai ling er shi de ping fang	-
+guard	yi qian er de ping fang	-
+guard	yi qian yi bai er de ping fang	-
+guard	yi wan san de ping fang	-
+guard	yi wan liu bai de ping fang	-
+guard	yi wan ling yi qian de ping fang	-
+guard	yi qian bai de ping fang	-
+guard	yi bai san qian de ping fang	-
+guard	yi wan wan de ping fang	-
+guard	yi wan yi de ping fang	-
+guard	ling wan de ping fang	-
+guard	liang shi de ping fang	-
+guard	yi bai lin shi	-
+guard	yi bai jia ban	-
+guard	yi bai de ping fang gen shu ju	-
+guard	yi bai de li fang mi	-
+guard	yi bai de ping fang gen deng	-
+guard	di yi bai ling san	-
+guard	yi wan ling ba wei yong hu	-
+guard	yi wan fen zhi yi ge	-
+guard	gen hao liang bai dian	-

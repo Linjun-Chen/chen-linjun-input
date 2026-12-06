@@ -67,8 +67,10 @@ local scripts = {
 local number_codes = {
     rime_ice = {
         digits = {"ling", "yi", "er", "san", "si", "wu", "liu", "qi", "ba", "jiu"},
-        ten = "shi", powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
+        ten = "shi", hundred = "bai", thousand = "qian", ten_thousand = "wan",
+        powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
         two = "liang", point = "dian", fraction = "fenzhi", root = "genhao",
+        postfix_roots = {depingfanggen = "√", delifanggen = "∛"},
         operators = {
             jia = "+", jian = "−", chengyi = "×", chuyi = "÷", dengyu = "=",
             dayu = ">", xiaoyu = "<", budengyu = "≠", dayudengyu = "≥", xiaoyudengyu = "≤", yuedengyu = "≈",
@@ -76,8 +78,10 @@ local number_codes = {
     },
     double_pinyin_flypy = {
         digits = {"lk", "yi", "er", "sj", "si", "wu", "lq", "qi", "ba", "jq"},
-        ten = "ui", powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
+        ten = "ui", hundred = "bd", thousand = "qm", ten_thousand = "wj",
+        powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
         two = "ll", point = "dm", fraction = "ffvi", root = "gfhc",
+        postfix_roots = {depkfhgf = "√", delifhgf = "∛"},
         operators = {
             jx = "+", jm = "−", igyi = "×", iuyi = "÷", dgyu = "=",
             dayu = ">", xnyu = "<", budgyu = "≠", dayudgyu = "≥", xnyudgyu = "≤", ytdgyu = "≈",
@@ -111,8 +115,10 @@ for schema, spelling in pairs(number_codes) do
     local endings = scripts[schema]
     local commands = symbols[schema]
     local primary = primary_shortcuts[schema]
-    local integers, digits = {[spelling.two] = "2"}, {}
-    for n, code in ipairs(spelling.digits) do digits[code] = tostring(n - 1) end
+    local place_digits, digits = {[spelling.two] = 2}, {}
+    for n, code in ipairs(spelling.digits) do
+        place_digits[code], digits[code] = n - 1, tostring(n - 1)
+    end
     for number = 0, 99 do
         local tens = math.floor(number / 10)
         local ones = number % 10
@@ -124,7 +130,6 @@ for schema, spelling in pairs(number_codes) do
             upper = superscript[tens + 1] .. upper
             lower = subscript[tens + 1] .. lower
         end
-        integers[code] = tostring(number)
         for _, suffix in ipairs(spelling.powers) do
             local positive = "de" .. code .. suffix
             local negative = "defu" .. code .. suffix
@@ -141,8 +146,10 @@ for schema, spelling in pairs(number_codes) do
         commands[spelling] = script
         primary[spelling] = true
     end
-    spelling.integer_codes = token_table(integers)
+    spelling.place_digits = token_table(place_digits)
+    spelling.small_units = token_table({[spelling.ten] = 10, [spelling.hundred] = 100, [spelling.thousand] = 1000})
     spelling.digit_codes = token_table(digits)
+    spelling.postfix_roots = token_table(spelling.postfix_roots)
     spelling.script_codes = token_table(endings)
     spelling.operator_codes = token_table(spelling.operators)
 end
@@ -155,8 +162,49 @@ local function init(env)
     env.spelling = number_codes[schema]
 end
 
+local function read_section(code, position, spelling)
+    local value, highest, previous, zero = 0, nil, nil, false
+    while true do
+        local digit, after = token(code, position, spelling.place_digits)
+        if not digit then
+            if highest or not starts_with(code, position, spelling.ten) then break end
+            digit, after = 1, position
+        end
+        if digit == 0 then
+            if not highest then return 0, after, 1 end
+            if zero or previous <= 10 then return end
+            zero, position = true, after
+        else
+            local place, next_position = token(code, after, spelling.small_units)
+            place = place or 1
+            -- Skipped places require 零 so that 一百三 is never guessed as 103 or 130.
+            if previous and (place >= previous or zero ~= (place * 10 < previous)) then return end
+            if starts_with(code, position, spelling.two) and (place == 10 or (highest and place == 1)) then return end
+            value, position = value + digit * place, next_position
+            highest, previous, zero = highest or place, place, false
+            if place == 1 then break end
+        end
+    end
+    if highest and not zero then return value, position, highest end
+end
+
+local function read_integer(code, position, spelling)
+    local high, after = read_section(code, position, spelling)
+    if not high then return end
+    if not starts_with(code, after, spelling.ten_thousand) then return tostring(high), after end
+    if high == 0 then return end
+    local next_position = after + #spelling.ten_thousand
+    local zero_code = spelling.digits[1]
+    local zero = starts_with(code, next_position, zero_code)
+    if zero then next_position = next_position + #zero_code end
+    local low, tail, first_place = read_section(code, next_position, spelling)
+    if not low and not zero then return tostring(high * 10000), next_position end
+    if not low or low == 0 or zero ~= (first_place < 1000) then return end
+    return tostring(high * 10000 + low), tail
+end
+
 local function read_number(code, position, spelling)
-    local whole, next_position = token(code, position, spelling.integer_codes)
+    local whole, next_position = read_integer(code, position, spelling)
     if not whole or not starts_with(code, next_position, spelling.point) then return whole, next_position end
     local decimals = {}
     next_position = next_position + #spelling.point
@@ -182,13 +230,18 @@ local function read_operand(code, position, spelling)
         return
     end
     if number and not number:find(".", 1, true) and starts_with(code, next_position, spelling.fraction) then
-        local numerator, after = token(code, next_position + #spelling.fraction, spelling.integer_codes)
+        local numerator, after = read_integer(code, next_position + #spelling.fraction, spelling)
         if numerator then return sign .. numerator .. "/" .. number, after, "fraction" end
         return
     end
     local operand = number or code:sub(position, position):match("^[A-Za-z]$")
     if not operand then return end
     next_position = number and next_position or position + 1
+    local radical, root_end = token(code, next_position, spelling.postfix_roots)
+    if radical then
+        if negative then operand = "(" .. sign .. operand .. ")" end
+        return radical .. operand, root_end, "root"
+    end
     local script, after = token(code, next_position, spelling.script_codes)
     if script then
         if not negative then return operand .. script, after, "script" end
