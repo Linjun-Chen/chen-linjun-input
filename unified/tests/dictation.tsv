@@ -431,3 +431,18 @@ math-guard	x raised to the 2th power	x raised to the 2th power
 math-guard	x raised to the 03rd power	x raised to the 03rd power
 math-guard	x raised to the 100th power	x raised to the 100th power
 math-guard	We measured the 21st power supply.	We measured the 21st power supply.
+math	lowercase sigma squared plus capital delta equals eight.	σ²+Δ=8
+math	公式是，大写欧米伽下标二等于 lambda 的平方。	公式是 Ω₂=λ²
+math	Alpha plus beta equals gamma.	α+β=γ
+math	资本变化。公式是，π approximately equals 3.14。	资本变化。公式是 π≈3.14。
+math	一百零一约等于一百。	101≈100
+math	公式是，八近似等于九。	公式是 8≈9
+math	n factorial equals 120.	n! = 120
+math	左括号五加一右括号的阶乘。	(5+1)!
+math	大写阿尔法的平方加小写贝塔的平方。	Α²+β²
+math-guard	alpha plus beta	alpha plus beta
+math-guard	我们下一步发布 beta 版本。	我们下一步发布 beta 版本。
+math-guard	negative five factorial	negative five factorial
+math-guard	three point five factorial	three point five factorial
+math-guard	five squared factorial	five squared factorial
+math-guard	one half factorial	one half factorial

@@ -3,8 +3,10 @@ package com.osfans.trime.unified;
 
 import java.math.BigDecimal;
 import java.util.Arrays;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Locale;
+import java.util.Map;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -146,8 +148,18 @@ final class SpokenFormula {
         + "|[，,](?=[ \\t　]*(?:请|然后|另外|接下来|下一|再(?:看|写|把)|记在|我们|继续|"
         + KNOWN_FOLLOWUP + "))");
     private static final Pattern SPOKEN = Pattern.compile("[\\p{IsHan}]|[A-Za-z]{2,}");
+    private static final String GREEK_LETTER = "[Α-Ωα-ω]";
+    private static final Map<String, Character> GREEK_NAMES = greekNames();
+    private static final Pattern SPOKEN_GREEK = Pattern.compile(
+        "(?:(capital|uppercase|lowercase)[ \\t]+|([大小][写寫])[ \\t　]*)?("
+        + String.join("|", GREEK_NAMES.keySet()) + ")(?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
+    private static final Pattern GREEK_FORMULA_CUE =
+        Pattern.compile("[0-9" + SUPERSCRIPTS + SUBSCRIPTS + "=≈≠≥≤<>√!]");
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
-        + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
+        + "|" + GREEK_LETTER + "|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
+    private static final Pattern FACTORIAL = Pattern.compile("(?:的)?[阶階]乘|factorial(?![A-Za-z0-9_])",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern FACTORIAL_OPERAND = Pattern.compile("[0-9]+|[A-Za-zΑ-Ωα-ω]");
     private static final Pattern NEGATIVE = Pattern.compile("负|負|negative(?![A-Za-z])|[−-]", Pattern.CASE_INSENSITIVE);
     private static final Pattern RADICAL = Pattern.compile("根[号號](?:[ \\t　]*下的?)?"
         + "|(?:the[ \\t]+)?square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
@@ -175,7 +187,7 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern SHORT_SUBSCRIPT = Pattern.compile("sub(?:[ \\t]+|(?=[0-9]))(" + INDEX_VALUE + ")",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern LATIN_LETTER = Pattern.compile("[A-Za-z]");
+    private static final Pattern VARIABLE = Pattern.compile("[A-Za-zΑ-Ωα-ω]");
     private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?[" + SUBSCRIPTS + "]+");
     private static final String WORD_START = "(?<![A-Za-z0-9_])";
     private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + INDEX_VALUE + ")";
@@ -235,13 +247,14 @@ final class SpokenFormula {
         + "|(小于(?:或)?等于|小於(?:或)?等於|不大于|不大於|" + LESS_THAN + OR_EQUAL_TO + "(?![A-Za-z])|<=|≤)"
         + "|(等于|等於|(?:equals|" + OPTIONAL_IS + EQUAL_TO + ")(?![A-Za-z])|[=＝])"
         + "|(大于|大於|" + GREATER_THAN + "(?![A-Za-z])|>)"
-        + "|(小于|小於|" + LESS_THAN + "(?![A-Za-z])|<))"
+        + "|(小于|小於|" + LESS_THAN + "(?![A-Za-z])|<)"
+        + "|((?:约|約|近似)等[于於]|(?:" + OPTIONAL_IS + "approximately" + ENGLISH_OPERATOR_JOIN
+        + EQUAL_TO + "|approximately" + ENGLISH_OPERATOR_JOIN + "equals)(?![A-Za-z])|≈))"
         + "(?:[ \\t　]*" + PAUSE + ")?", Pattern.CASE_INSENSITIVE);
-    private static final String OPERATORS = "+−×÷≠≥≤=><";
+    private static final String OPERATORS = "+−×÷≠≥≤=><≈";
     private static final String GROUP_SUFFIXES = "和差积積商";
     private static final String GROUP_OPERATORS = "+−××÷";
     private static final Pattern GROUP_SUFFIX = Pattern.compile("的([" + GROUP_SUFFIXES + "])");
-    private static final Pattern VARIABLE = Pattern.compile("[A-Za-zπ]");
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
@@ -253,6 +266,40 @@ final class SpokenFormula {
     private final String expression;
     private int at;
     private boolean hasMath;
+    private boolean spokenGreek;
+
+    private static Map<String, Character> greekNames() {
+        Map<String, Character> names = new LinkedHashMap<>();
+        addGreek(names, 'α', "alpha", "阿尔法", "阿爾法");
+        addGreek(names, 'β', "beta", "贝塔", "貝塔");
+        addGreek(names, 'γ', "gamma", "伽马", "伽馬");
+        addGreek(names, 'δ', "delta", "德尔塔", "德爾塔");
+        addGreek(names, 'ε', "epsilon", "艾普西龙", "艾普西龍");
+        addGreek(names, 'ζ', "zeta");
+        addGreek(names, 'η', "eta");
+        addGreek(names, 'θ', "theta", "西塔");
+        addGreek(names, 'ι', "iota");
+        addGreek(names, 'κ', "kappa");
+        addGreek(names, 'λ', "lambda", "拉姆达", "拉姆達");
+        addGreek(names, 'μ', "mu");
+        addGreek(names, 'ν', "nu");
+        addGreek(names, 'ξ', "xi");
+        addGreek(names, 'ο', "omicron");
+        addGreek(names, 'π', "pi", "圆周率", "圓周率");
+        addGreek(names, 'ρ', "rho");
+        addGreek(names, 'σ', "sigma", "西格玛", "西格瑪");
+        addGreek(names, 'τ', "tau");
+        addGreek(names, 'υ', "upsilon");
+        addGreek(names, 'φ', "phi");
+        addGreek(names, 'χ', "chi");
+        addGreek(names, 'ψ', "psi");
+        addGreek(names, 'ω', "omega", "欧米伽", "歐米伽");
+        return names;
+    }
+
+    private static void addGreek(Map<String, Character> names, char letter, String... readings) {
+        for (String reading : readings) names.put(reading, letter);
+    }
 
     private SpokenFormula(String expression) {
         this.expression = expression;
@@ -386,7 +433,9 @@ final class SpokenFormula {
         }
         SpokenFormula parser = new SpokenFormula(input);
         String rendered = parser.parse(true);
-        return rendered != null && parser.hasMath && parser.at == input.length() ? label + rendered : text;
+        if (rendered == null || !parser.hasMath || parser.at != input.length()) return text;
+        if (parser.spokenGreek && label.isEmpty() && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
+        return label + rendered;
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
@@ -1083,7 +1132,13 @@ final class SpokenFormula {
             }
             Operand next = operand();
             if (next == null) return null;
-            result.append(symbol).append(next.after(symbol));
+            if (symbol == '=' && result.charAt(result.length() - 1) == '!') {
+                // Keep factorial followed by equality distinct from the ASCII spelling of inequality.
+                result.append(" = ");
+            } else {
+                result.append(symbol);
+            }
+            result.append(next.after(symbol));
             hasMath = true;
             Matcher suffix = take(GROUP_SUFFIX);
             if (suffix != null) {
@@ -1132,15 +1187,27 @@ final class SpokenFormula {
                 if (base == null) return null;
                 fraction = true;
             } else {
-                Matcher atom = take(ATOM);
-                if (atom == null) return null;
-                base = atom.group(1) == null ? atom.group() : number(atom.group(1));
-                if (base.equalsIgnoreCase("pi") || base.equals("圆周率")) base = "π";
+                Matcher greek = take(SPOKEN_GREEK);
+                if (greek != null) {
+                    char letter = GREEK_NAMES.get(greek.group(3).toLowerCase(Locale.ROOT));
+                    String englishCase = greek.group(1);
+                    String chineseCase = greek.group(2);
+                    boolean uppercase = "capital".equalsIgnoreCase(englishCase)
+                        || "uppercase".equalsIgnoreCase(englishCase)
+                        || (chineseCase != null && chineseCase.charAt(0) == '大');
+                    // Preserve the existing meaning of unqualified pi in short expressions.
+                    spokenGreek |= letter != 'π' || englishCase != null || chineseCase != null;
+                    base = String.valueOf(uppercase ? Character.toUpperCase(letter) : letter);
+                } else {
+                    Matcher atom = take(ATOM);
+                    if (atom == null) return null;
+                    base = atom.group(1) == null ? atom.group() : number(atom.group(1));
+                }
             }
         }
         Matcher subscript = take(SUBSCRIPT);
         boolean explicitSubscript = subscript != null;
-        if (!explicitSubscript && LATIN_LETTER.matcher(base).matches()) subscript = take(SHORT_SUBSCRIPT);
+        if (!explicitSubscript && VARIABLE.matcher(base).matches()) subscript = take(SHORT_SUBSCRIPT);
         Matcher writtenSubscript = subscript == null ? take(WRITTEN_SUBSCRIPT) : null;
         if (subscript != null) {
             String index = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
@@ -1160,8 +1227,16 @@ final class SpokenFormula {
             if (exponent == null) return null;
             base = (fraction || percent ? "(" + base + ")" : base) + exponent;
         }
+        boolean factorial = take(FACTORIAL) != null;
+        if (factorial) {
+            // Other operand shapes need a spoken pair of parentheses to make the scope clear.
+            if (negative || radical || power != null || (!grouped && !FACTORIAL_OPERAND.matcher(base).matches()))
+                return null;
+            base += "!";
+        }
         // “A sub 2” also occurs outside maths. The short form needs another mathematical cue.
-        hasMath |= grouped || fraction || radical || explicitSubscript || writtenSubscript != null || power != null;
+        hasMath |= grouped || fraction || radical || explicitSubscript || writtenSubscript != null || power != null
+            || factorial;
         if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
