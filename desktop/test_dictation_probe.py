@@ -77,8 +77,12 @@ class DictationWindowsTest(unittest.TestCase):
     def test_reviews_only_short_sensevoice_audio_when_requested(self):
         pcm = bytes(RATE * 2)
         for model, language, recording in (("x-asr", "zh", pcm), ("sensevoice", "unsupported", pcm),
-                                           ("sensevoice", "zh", b""), ("sensevoice", "zh", pcm * 13)):
+                                           ("sensevoice", "zh", b""), ("sensevoice", "zh", pcm * 19),
+                                           ("sensevoice", "en", pcm * 13)):
             self.assertIsNone(number_review_decoder("models", model, language, recording))
+        self.assertIsNotNone(number_review_decoder("models", "sensevoice", "zh", pcm * 18))
+        self.assertIsNotNone(number_review_decoder("models", "sensevoice", "auto", pcm * 18))
+        self.assertIsNotNone(number_review_decoder("models", "sensevoice", "en", pcm * 12))
         with patch("dictation_probe.recognizer", return_value="alternate") as load, \
                 patch("dictation_probe.decode", return_value="两百分之一") as recognize:
             rehear = number_review_decoder("models", "sensevoice", "zh", pcm)

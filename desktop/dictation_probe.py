@@ -18,7 +18,7 @@ import wave
 
 
 RATE = 16_000
-NUMBER_REVIEW_SECONDS = 12
+NUMBER_REVIEW_SECONDS = {"zh": 18, "auto": 18, "en": 12}
 MULTIPLIER_MODEL = "number-review"
 # The pinned X-ASR encoder has a finite positional context. Keep the existing
 # complete-utterance path through the verified safe duration.
@@ -146,7 +146,7 @@ def format_transcript(text):
 def number_review_decoder(directory, model, language, pcm, rate=RATE, *, alternate_engine=None):
     languages = {"sensevoice": ("zh", "auto", "en"), MULTIPLIER_MODEL: ("zh", "auto")}
     if (directory is None or language not in languages.get(model, ())
-            or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS):
+            or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS[language]):
         return None
 
     def rehear():

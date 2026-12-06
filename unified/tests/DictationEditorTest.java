@@ -37,6 +37,7 @@ public final class DictationEditorTest {
         englishNumberReview();
         englishPowerReview();
         malformedNumberReview();
+        equalityChainReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
         same("uncertain term remains a suggestion", spoken, terminology.formatted);
@@ -711,6 +712,52 @@ public final class DictationEditorTest {
                     "公式是十的四次方等于一万最后写日期"), 0));
         same("a single 下行 cue preserves the rest of the note", "公式是 12+1=13，下行写注释。",
             DictationEditor.draft("公式是12加1等于13下行写注释。", null, "", true).formatted);
+    }
+
+    private static void equalityChainReview() {
+        String[][] cases = {
+            {"60等于1乘60等于2乘300等于3乘20等于4乘15等于5乘12等于6乘10。",
+                "六十等于一乘六十等于二乘三十等于三乘二十等于四乘十五等于五乘十二等于六乘十",
+                "60=1×60=2×30=3×20=4×15=5×12=6×10"},
+            {"96等于1乘96等于2乘4，18等于3乘32等于4乘2，14等于6乘16等于8乘12。",
+                "九十六等于一乘九十六等于二乘四十八等于三乘三十二等于四乘二十四等于六乘十六等于八乘十二",
+                "96=1×96=2×48=3×32=4×24=6×16=8×12"},
+            {"5分之4等于5乘14的积分，之4乘14的积等于70分之516。",
+                "五分之四等于五乘十四的积分之四乘十四的积等于七十分之五十六",
+                "4/5=(4×14)/(5×14)=56/70"},
+            {"17加16加15加14加13加12加11加1等于17加10的和乘8除以2等于108。",
+                "十七加十六加十五加十四加十三加十二加十一加十等于十七加十的和乘八除以二等于一百零八",
+                "17+16+15+14+13+12+11+10=(17+10)×8÷2=108"},
+        };
+        for (String[] example : cases) {
+            DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
+            same("read the complete equality chain", true, draft.canReviewNumbers());
+            DictationEditor.Draft reviewed = draft.withNumberReview(example[1]);
+            same("require confirmation for changes to numeric operands", true, reviewed.numberSuggestion);
+            same("accept the supported operands together", example[2], accept(reviewed, 0));
+            same("leave the formatted draft on decline", draft.formatted, reviewed.withAcceptedTerms(new BitSet()));
+            same("preserve the raw recording transcript for restore", example[0], reviewed.raw);
+            same("raw preview requests neither formatting nor a second reading", false,
+                DictationEditor.draft(example[0], null, "", false).canReviewNumbers());
+        }
+
+        String source = "十四等于二乘八等于八加六。";
+        DictationEditor.Draft wrong = DictationEditor.draft(source, null, "", true);
+        for (String alternate : new String[] {
+            "十四等于二乘六等于八加六", "十四等于七加七等于八加六",
+            "十四等于一乘十四等于八加六", "十四等于二乘七",
+            "原样抄写十四等于二乘七等于八加六", "十四等于二乘七等于八加六然后检查一下",
+        }) {
+            same("reject a conflicting or incomplete reread / " + alternate, wrong, wrong.withNumberReview(alternate));
+        }
+        String repeated = "十四等于二乘八等于十四。";
+        DictationEditor.Draft oneAnchor = DictationEditor.draft(repeated, null, "", true);
+        same("one value repeated twice gives only one unchanged expression", oneAnchor,
+            oneAnchor.withNumberReview("十四等于二乘七等于十四"));
+        same("an already consistent chain skips number review", false,
+            DictationEditor.draft("十四等于二乘七等于八加六。", null, "", true).canReviewNumbers());
+        same("no equality chain review of text explicitly dictated verbatim", false,
+            DictationEditor.draft("原样抄写：" + source, null, "", true).canReviewNumbers());
     }
 
     private static void misheardOperators() {

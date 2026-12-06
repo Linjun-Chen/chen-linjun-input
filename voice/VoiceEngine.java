@@ -55,8 +55,9 @@ final class VoiceEngine {
     }
 
     static boolean supportsNumberReview(String language, int frames) {
+        int seconds = "en".equals(language) ? 12 : 18;
         return ("zh".equals(language) || "en".equals(language) || "auto".equals(language))
-            && frames > 0 && frames <= 12 * RATE;
+            && frames > 0 && frames <= seconds * RATE;
     }
 
     static String decodeNumberReview(File directory, String language, float[] samples) {

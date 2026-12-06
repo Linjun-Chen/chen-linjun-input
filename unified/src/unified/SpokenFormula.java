@@ -290,6 +290,8 @@ final class SpokenFormula {
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern EXACT_DECIMAL = Pattern.compile("[0-9]+(?:\\.[0-9]+)?");
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
+    private static final Pattern EQUATION_NUMBER_PAUSE = Pattern.compile(
+        "(?:(?<=[0-9])[，,][ \\t　]*(?=[0-9])|(?<=分)[，,][ \\t　]*(?=之))");
     private static final Pattern NORMALIZATION_CUE = Pattern.compile("[0-9]+[./%]|[0-9]{4,}");
     private static final Pattern LARGE_FRACTION = Pattern.compile("[0-9]+/[1-9][0-9]{2,}");
     private static final Pattern WHOLE_OR_PERCENT = Pattern.compile("[0-9]+%?");
@@ -491,7 +493,7 @@ final class SpokenFormula {
         if (!formatted.equals(original) && formatted.equals(formatExpression(original))
                 && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find()) return true;
         GroupedMultiplication grouped = groupedMultiplication(raw);
-        return grouped != null && grouped.needsNumberReview();
+        return grouped != null && grouped.needsNumberReview() || reviewEqualityChain(raw, formatted) != null;
     }
 
     static boolean canRecheckMultiplier(String raw, String formatted) {
@@ -539,6 +541,8 @@ final class SpokenFormula {
             ExpressionSpan reheard = singleLabeledExpression(alternate);
             if (reheard != null && primary.replacing(formatted, ten).equals(reheard.in(alternate))) return ten;
         }
+        EqualityChainReview chain = reviewEqualityChain(raw, formatted);
+        if (chain != null) return chain.confirm(formatted, original);
         String heard = formatExpression(original);
         if (heard.equals(original)) return null;
         Matcher given = NUMERIC_VALUE.matcher(formatted);
@@ -577,6 +581,90 @@ final class SpokenFormula {
         if (changedStart < 0 || reheard.find() || !formatted.substring(end).equals(heard.substring(heardEnd))) return null;
         return new VoicePhraseHints.Change(changedStart, changedEnd, formatted.substring(changedStart, changedEnd),
             heard.substring(heardStart, heardChangedEnd));
+    }
+
+    private static EqualityChainReview reviewEqualityChain(String raw, String formatted) {
+        if (raw.length() > 160) return null;
+        Matcher equality = SPELLED_EQUALITY.matcher(raw);
+        if (!equality.find() || !equality.find() || LITERAL_NOTE.matcher(raw).find()) return null;
+        boolean labeled = HEADING.matcher(raw).find();
+        ExpressionSpan input = numberReviewSpan(raw, labeled);
+        ExpressionSpan target = numberReviewSpan(formatted, labeled);
+        if (input == null || target == null || input.needsBoundaryConfirmation || target.needsBoundaryConfirmation)
+            return null;
+        // A recognizer can insert a comma within a numeral or within 分之.
+        String body = EQUATION_NUMBER_PAUSE.matcher(input.in(raw)).replaceAll("");
+        List<List<String>> sides = numericEqualitySides(body);
+        return sides.isEmpty() || consistentArithmetic(reviewEquation(body))
+            ? null : new EqualityChainReview(target, labeled, sides);
+    }
+
+    private static List<List<String>> numericEqualitySides(String text) {
+        String body = withoutFinalPeriod(text.trim());
+        if (body.length() > 160) return List.of();
+        List<String> tokens = CompoundFormula.tokenize(body);
+        if (tokens == null || tokens.stream().noneMatch(token -> token.length() == 1 && "+−×÷/".contains(token)))
+            return List.of();
+        List<List<String>> sides = new ArrayList<>();
+        int start = 0;
+        for (int i = 0; i <= tokens.size(); i++) {
+            if (i < tokens.size() && !tokens.get(i).equals("=")) continue;
+            sides.add(tokens.subList(start, i));
+            start = i + 1;
+        }
+        return sides.size() >= 3 && sides.size() <= 8 ? sides : List.of();
+    }
+
+    /** Require a new reading of the same operations and two distinct unchanged sides. */
+    private static final class EqualityChainReview {
+        final ExpressionSpan target;
+        final boolean labeled;
+        final List<List<String>> sides;
+
+        EqualityChainReview(ExpressionSpan target, boolean labeled, List<List<String>> sides) {
+            this.target = target;
+            this.labeled = labeled;
+            this.sides = sides;
+        }
+
+        VoicePhraseHints.Change confirm(String formatted, String spoken) {
+            if (LITERAL_NOTE.matcher(spoken).find()) return null;
+            ExpressionSpan alternate = numberReviewSpan(spoken, labeled);
+            if (alternate == null || alternate.needsBoundaryConfirmation) return null;
+            String body = alternate.in(spoken);
+            List<List<String>> heard = numericEqualitySides(body);
+            if (heard.size() != sides.size()) return null;
+            LinkedHashSet<List<String>> unchanged = new LinkedHashSet<>();
+            int changed = 0;
+            for (int i = 0; i < sides.size(); i++) {
+                List<String> before = sides.get(i);
+                List<String> after = heard.get(i);
+                if (before.equals(after)) unchanged.add(before);
+                else if (++changed > 2 || !oneChangedOperand(before, after)) return null;
+            }
+            if (changed == 0 || unchanged.size() < 2) return null;
+            String rendered = reviewEquation(body);
+            if (!consistentArithmetic(rendered)) {
+                String reading = withoutFinalPeriod(body.trim());
+                rendered = CompoundFormula.read(reading, hasExplicitFractionScope(reading));
+            }
+            return rendered == null || !consistentArithmetic(rendered)
+                ? null : target.replacement(formatted, rendered, labeled);
+        }
+
+        private static boolean oneChangedOperand(List<String> before, List<String> after) {
+            if (before.size() != after.size()) return false;
+            boolean changed = false;
+            for (int i = 0; i < before.size(); i++) {
+                String left = before.get(i);
+                String right = after.get(i);
+                if (left.equals(right)) continue;
+                if (changed || !EXACT_DECIMAL.matcher(left).matches() || !EXACT_DECIMAL.matcher(right).matches())
+                    return false;
+                changed = true;
+            }
+            return changed;
+        }
     }
 
     /** Check whether both readings express the same complete numeric power equation. */
