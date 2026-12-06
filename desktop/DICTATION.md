@@ -22,6 +22,12 @@
 
 如果经常口述算式，可以解压「公式数字复核」包，启动时加 `-NumberReviewDirectory 'D:\RimeLab\number-review'`。仍用 `-ModelDirectory` 选原来的普通话听写模型。点「整理」后，符合条件的短段会复听可能漏掉的乘数。确认前保留原稿。 [模型与许可](../unified/NUMBER-REVIEW-NOTICE.md)
 
+混说模式可用离线语音包里的 SenseVoice 来复听短算式。将 `-ModelDirectory` 指向混说增强包，把 `-ReviewSpeechModelDirectory` 指向含 `model.int8.onnx` 和 `tokens.txt` 的 SenseVoice 目录。点「整理」后，核对出现的数字建议，再点「采用公式」替换。 [语音包下载](../README.md#按需下载增强包)
+
+```powershell
+.\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\x-asr' -ReviewSpeechModelDirectory 'D:\RimeLab\sensevoice'
+```
+
 ## 静音验证
 
 第 75 版在独立 Windows 桌面验证了快捷键启动和停止、模拟录音出原稿、整理、插入 `²` 和撤销。另测了向其他原生编辑器进程插入、密码框和只读框保护、录音时拦截插入。物理麦克风和第三方编辑器仍待验收。
@@ -57,6 +63,12 @@ Use `-Language en` for English. For a mix of Chinese and English in the same sen
 Start with `-Language zh` for Mandarin. For recordings longer than 24 seconds, Windows looks for pauses and decodes in segments of up to 24 seconds. The mixed speech pack segments recordings longer than 40 seconds. **Open WAV** and **Stop and transcribe** both produce one raw draft locally. Choose **Format** to review any formula suggestions.
 
 For frequent Mandarin equations, extract the optional formula number review pack. Add `-NumberReviewDirectory 'D:\RimeLab\number-review'` to the launch command and keep your Mandarin dictation model in `-ModelDirectory`. **Format** can then recheck a possible missing multiplier in short dictation. The raw draft remains available. [Model and license](../unified/NUMBER-REVIEW-NOTICE.md)
+
+In mixed mode, SenseVoice from the offline speech pack can check numbers in short equations. Pass the mixed speech folder as `-ModelDirectory` and the SenseVoice folder containing `model.int8.onnx` and `tokens.txt` as `-ReviewSpeechModelDirectory`. Choose **Format** to review a proposed change. Use **Apply formula** to accept it. [Download the speech packs](../README.en.md#add-offline-packs)
+
+```powershell
+.\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\x-asr' -ReviewSpeechModelDirectory 'D:\RimeLab\sensevoice'
+```
 
 Beta.75 verified the start and stop shortcuts, simulated audio capture, raw draft, formula formatting, insertion of `²`, and undo on a separate Windows desktop. It also verified insertion into a separate native editor process and guarded password and read-only fields and insertion during capture. Physical microphones and third-party editors still need testing. The second command above verifies the raw and formatted drafts in the terminal.
 
