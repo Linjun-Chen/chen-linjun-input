@@ -1,6 +1,6 @@
 # Windows 离线听写
 
-[English](#english) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
+[English](#english) · [Windows 试用包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.106-windows.1) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
 
 ## 试用听写窗口
 
@@ -16,13 +16,13 @@
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。支持滚动且能容纳稿件的原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。浏览器、窄输入框或稿件超出字数限制时，可点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [编辑框截断机制](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
-普通话用 `-Language zh`，英语用 `-Language en`。一句话混说中英文时，选择解压后的混说增强包目录，启动脚本会识别 X-ASR 文件。窗口语言默认跟随系统，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
+在窗口顶部的「识别语言」切换自动、普通话或英语。点「添加语音包」，选择已解压的混说增强包，即可选「中英混说」。当前原稿和待确认的公式会保留，切换后的模式从下一段录音或 WAV 生效。重新启动时可用下面的双模型命令一次载入两个语音包的选项。窗口界面默认跟随系统语言，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
 
 用 `-Language zh` 启动普通话听写时，超过 24 秒的录音会优先在停顿处分段，每段最长 24 秒。混说增强包在录音超过 40 秒时启用分段。「打开 WAV」和「停止并识别」都在本地识别，给出一份完整原稿。点「整理」后可核对公式和建议，再选择是否采用。
 
 如果经常口述算式，可以解压「公式数字复核」包，启动时加 `-NumberReviewDirectory 'D:\RimeLab\number-review'`。仍用 `-ModelDirectory` 选原来的普通话听写模型。点「整理」后，符合条件的短段会复听可能漏掉的乘数。确认前保留原稿。 [模型与许可](../unified/NUMBER-REVIEW-NOTICE.md)
 
-混说模式可用离线语音包里的 SenseVoice 来复听短算式。将 `-ModelDirectory` 指向混说增强包，把 `-ReviewSpeechModelDirectory` 指向含 `model.int8.onnx` 和 `tokens.txt` 的 SenseVoice 目录。点「整理」后，核对出现的数字建议，再点「采用公式」替换。 [语音包下载](../README.md#按需下载增强包)
+下面的命令从中英混说开始，普通话和英语也可在窗口内切换。普通话英语语音包还可帮助复听短算式。点「整理」，核对数字建议后点「采用公式」。 [语音包下载](../README.md#按需下载增强包)
 
 ```powershell
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\x-asr' -ReviewSpeechModelDirectory 'D:\RimeLab\sensevoice'
@@ -58,13 +58,13 @@ In a supported editor, press **Ctrl+Alt+R** to record and press it again for a r
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls that can scroll and fit the draft receive Unicode formulas and support their own undo command. Use **Copy** for browser editors or fields that cannot fit the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [Windows text limits](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
-Use `-Language en` for English. For a mix of Chinese and English in the same sentence, select the extracted mixed speech pack folder. The launcher recognizes the X-ASR model files. The window follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
+Choose **Automatic**, **Mandarin**, or **English** from **Speech language**. Select **Add speech pack** and point it at the extracted mixed speech pack to enable **Chinese + English**. Switching modes preserves the draft and pending formula review and applies to the next recording or WAV. The two-pack command below makes all modes available at launch. The interface follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
 
 Start with `-Language zh` for Mandarin. For recordings longer than 24 seconds, Windows looks for pauses and decodes in segments of up to 24 seconds. The mixed speech pack segments recordings longer than 40 seconds. **Open WAV** and **Stop and transcribe** both produce one raw draft locally. Choose **Format** to review any formula suggestions.
 
 For frequent Mandarin equations, extract the optional formula number review pack. Add `-NumberReviewDirectory 'D:\RimeLab\number-review'` to the launch command and keep your Mandarin dictation model in `-ModelDirectory`. **Format** can then recheck a possible missing multiplier in short dictation. The raw draft remains available. [Model and license](../unified/NUMBER-REVIEW-NOTICE.md)
 
-In mixed mode, SenseVoice from the offline speech pack can check numbers in short equations. Pass the mixed speech folder as `-ModelDirectory` and the SenseVoice folder containing `model.int8.onnx` and `tokens.txt` as `-ReviewSpeechModelDirectory`. Choose **Format** to review a proposed change. Use **Apply formula** to accept it. [Download the speech packs](../README.en.md#add-offline-packs)
+The command below starts in mixed mode and also makes Mandarin and English available. SenseVoice from the offline speech pack can check numbers in short equations. Choose **Format** to review a proposed change and **Apply formula** to accept it. [Download the speech packs](../README.en.md#add-offline-packs)
 
 ```powershell
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\x-asr' -ReviewSpeechModelDirectory 'D:\RimeLab\sensevoice'

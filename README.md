@@ -4,13 +4,13 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.106 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.106/suishen-input-test-beta106-arm64.apk)** · [两步安装与本轮测试](unified/BETA-106.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.106/suishen-input-windows-beta106-preview.zip)
+**[下载 beta.106 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.106/suishen-input-test-beta106-arm64.apk)** · [两步安装与本轮测试](unified/BETA-106.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.106-windows.1)
 
 **手机打公式**　输入 `2`，再打全拼 `depingfang` 或小鹤 `depkfh`，按空格得到 `2²`。打「平方符号」「求和符号」「积分符号」再按空格，直接输入 `²`、`∑`、`∫`。长按空格口述后先看原稿，再点「整理」，可把英文口述的立方公式写成 `7³=343`。 [数学输入示例](unified/BETA-106.md#手机打字和听写)
 
 **英文纠错和补全**　在「工具 → 输入模式 → 英文联想」输入 `seperate`，按空格上屏 `separate`。输入 `analys`，首选是 `analysis`。词库保留了此前新增的 2,404 个英文词。 [本轮对照](unified/BETA-83.md)
 
-**电脑听写和词频**　Windows 用离线听写窗口录音，核对后可复制或插入支持的编辑框。手机与电脑可通过专用 Drive 目录交换中英文词频。 [Windows 安装与 Drive 设置](desktop/DICTATION.md)
+**电脑听写和词频**　Windows 听写窗口可切换普通话、英语和中英混说，核对后把算式插入支持的编辑框。手机与电脑可通过专用 Drive 目录交换中英文词频。 [Windows 安装与 Drive 设置](desktop/DICTATION.md)
 
 [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 

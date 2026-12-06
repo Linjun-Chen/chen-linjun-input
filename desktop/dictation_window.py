@@ -17,6 +17,7 @@ from dictation_probe import MODELS, RATE, TranscriptFormatter, decode, number_re
 
 
 RECORD_LIMIT_SECONDS = 180
+MODEL_BY_MODE = {"auto": "sensevoice", "zh": "sensevoice", "en": "sensevoice", "x-asr": "x-asr"}
 
 
 def capture(stop):
@@ -42,11 +43,17 @@ class DictationWindow:
                  record_shortcut=False, number_review_dir=None, review_speech_model_dir=None):
         self.root = root
         self.chinese = chinese
-        self.model = model
-        self.model_dir = model_dir
-        self.language = language
         self.number_review_dir = number_review_dir
-        self.review_speech_model_dir = review_speech_model_dir
+        self.model_paths = {model: model_dir}
+        if model == "x-asr" and review_speech_model_dir is not None:
+            self.model_paths["sensevoice"] = review_speech_model_dir
+        self.mode = "x-asr" if model == "x-asr" else language
+        self.mode_labels = {
+            "auto": self.t("自动", "Automatic"),
+            "zh": self.t("普通话", "Mandarin"),
+            "en": self.t("英语", "English"),
+            "x-asr": self.t("中英混说", "Chinese + English"),
+        }
         self.engine = None
         self.number_engine = None
         self.original = ""
@@ -69,6 +76,16 @@ class DictationWindow:
         ttk.Label(panel, text=self.t("先看原稿，点「整理」生成公式。", "Review the draft, then choose Format for math.")).pack(
             anchor="w", pady=(4, 12),
         )
+
+        language_controls = ttk.Frame(panel)
+        language_controls.pack(fill="x", pady=(0, 10))
+        ttk.Label(language_controls, text=self.t("识别语言", "Speech language")).pack(side="left")
+        self.mode_picker = ttk.Combobox(language_controls, width=18, state="readonly")
+        self.mode_picker.pack(side="left", padx=8)
+        self.mode_picker.bind("<<ComboboxSelected>>", self.select_mode)
+        self.add_pack_button = ttk.Button(language_controls, text=self.t("添加语音包", "Add speech pack"),
+                                         command=self.add_pack)
+        self.add_pack_button.pack(side="left")
 
         controls = ttk.Frame(panel)
         controls.pack(fill="x")
@@ -119,18 +136,11 @@ class DictationWindow:
             ttk.Label(panel, text=tip, wraplength=570).pack(anchor="w", pady=(10, 0))
         ttk.Label(panel, textvariable=self.status, wraplength=420).pack(anchor="w", pady=(10, 0))
 
-        def loaded(engine):
-            self.engine = engine
-            self.status.set(self.t("离线模型已就绪", "Offline model ready"))
-            if initial_file is not None:
-                self.open_file(initial_file)
-
         self.formatter = TranscriptFormatter()
         self.jobs = ThreadPoolExecutor(max_workers=2, thread_name_prefix="suishen-dictation")
         self.formatter_startup = self.jobs.submit(self.formatter.prepare)
-        self.submit(self.t("正在加载离线模型", "Loading the offline model"),
-                    lambda: recognizer(model_dir, model, language), loaded)
-        root.after(30, self.poll)
+        self.load_mode(self.mode, model_dir, initial_file)
+        self.poll_id = root.after(30, self.poll)
 
     def t(self, zh, en):
         return zh if self.chinese else en
@@ -138,14 +148,61 @@ class DictationWindow:
     def update_controls(self):
         ready = self.engine is not None and self.done is None
         recording = self.stop is not None and not self.stop.is_set()
+        self.visible_modes = [mode for mode, model in MODEL_BY_MODE.items() if model in self.model_paths]
+        self.mode_picker.configure(values=[self.mode_labels[mode] for mode in self.visible_modes],
+                                   state="readonly" if self.done is None else "disabled")
+        self.mode_picker.current(self.visible_modes.index(self.mode))
         self.record_button.configure(text=self.t("停止并识别", "Stop and transcribe") if recording
                                      else self.t("开始录音", "Record"))
         controls = ((self.record_button, ready or recording), (self.file_button, ready),
+                    (self.add_pack_button, self.done is None),
                     (self.format_button, ready), (self.restore_button, ready and bool(self.original)),
                     (self.copy_button, ready), (self.apply_button, ready and self.pending_formula is not None))
         for button, enabled in controls:
             button.state(["!disabled" if enabled else "disabled"])
         self.editor.configure(state="normal" if self.done is None else "disabled")
+
+    def select_mode(self, _event):
+        selected = self.mode_picker.current()
+        if self.done is not None or selected < 0:
+            return
+        mode = self.visible_modes[selected]
+        if mode != self.mode or self.engine is None:
+            self.load_mode(mode, self.model_paths[MODEL_BY_MODE[mode]])
+
+    def add_pack(self):
+        if self.done is not None:
+            return
+        folder = filedialog.askdirectory(parent=self.root, mustexist=True,
+                                         title=self.t("选择解压后的语音包", "Select the extracted speech pack"))
+        if not folder:
+            return
+        directory = Path(folder)
+        for model, files in MODELS.items():
+            if all((directory / name).is_file() for name in files):
+                mode = self.mode
+                if MODEL_BY_MODE[mode] != model:
+                    mode = "x-asr" if model == "x-asr" else "auto"
+                self.load_mode(mode, directory)
+                return
+        self.status.set(self.t("该文件夹缺少语音包文件。请选择解压后含 tokens.txt 的文件夹。",
+                               "Speech pack files are missing. Choose the extracted folder with tokens.txt."))
+
+    def load_mode(self, mode, directory, initial_file=None):
+        model = MODEL_BY_MODE[mode]
+        language = mode if model == "sensevoice" else "auto"
+
+        def loaded(engine):
+            self.engine, self.number_engine = engine, None
+            self.model_dir, self.model, self.language = directory, model, language
+            self.model_paths[model] = directory
+            self.mode = mode
+            self.status.set(self.t("离线模型已就绪", "Offline model ready"))
+            if initial_file is not None:
+                self.open_file(initial_file)
+
+        self.submit(self.t("正在加载离线模型", "Loading the offline model"),
+                    lambda: recognizer(directory, model, language), loaded)
 
     def submit(self, label, job, done):
         self.done = done
@@ -179,7 +236,7 @@ class DictationWindow:
             else:
                 self.status.set(self.t("处理失败 · ", "Could not finish · ") + value)
             self.update_controls()
-        self.root.after(30, self.poll)
+        self.poll_id = self.root.after(30, self.poll)
 
     def poll_record(self):
         from windows_insert import focused_edit
@@ -227,15 +284,16 @@ class DictationWindow:
         self.editor.insert("1.0", value)
 
     def alternate_recognizer(self, directory, model, language):
-        if self.number_engine is None:
-            self.number_engine = recognizer(directory, model, language, use_itn=False)
-        return self.number_engine
+        key = directory, model, language
+        if self.number_engine is None or self.number_engine[0] != key:
+            self.number_engine = key, recognizer(*key, use_itn=False)
+        return self.number_engine[1]
 
     def transcribe(self, pcm, rate=RATE):
         raw = decode(self.engine, pcm, rate, model=self.model, language=self.language)
         reviews = number_review_decoders(
             self.model_dir, self.model, self.language, pcm, rate, multiplier_directory=self.number_review_dir,
-            speech_review_directory=self.review_speech_model_dir, alternate_engine=self.alternate_recognizer,
+            speech_review_directory=self.model_paths.get("sensevoice"), alternate_engine=self.alternate_recognizer,
         ) if raw else (None, None)
         return raw, reviews
 
@@ -332,6 +390,7 @@ class DictationWindow:
             self.status.set(self.t("已复制", "Copied"))
 
     def close(self):
+        self.root.after_cancel(self.poll_id)
         self.rehear = None
         if self.stop is not None:
             self.stop.set()

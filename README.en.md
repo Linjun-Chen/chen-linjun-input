@@ -4,13 +4,13 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.106 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.106/suishen-input-test-beta106-arm64.apk)** · [Two-step setup and test results](unified/BETA-106.md#english) · [Windows offline dictation preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.106/suishen-input-windows-beta106-preview.zip)
+**[Download the isolated beta.106 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.106/suishen-input-test-beta106-arm64.apk)** · [Two-step setup and test results](unified/BETA-106.md#english) · [Windows offline dictation preview](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.106-windows.1)
 
 **Type maths on Android.** Enter `2`, type `depingfang` in Full Pinyin or `depkfh` in Xiaohe, and press Space for `2²`. Type a full symbol name such as 「平方符号」 and press Space to insert it. Hold Space to dictate, review the raw draft, then choose **Format** for expressions such as `7³=343`. [Maths typing examples](unified/BETA-106.md#english)
 
 **English spelling and completion.** In **Tools → Input mode → English suggestions**, type `seperate` and press Space for `separate`, or type `analys` for `analysis`. The dictionary includes the 2,404 words added in the previous beta. [Comparison results](unified/BETA-83.md#english)
 
-**Windows dictation and learned words.** The offline preview records a draft and can copy or insert reviewed text. A dedicated Drive folder can exchange Chinese and English learning snapshots with a phone. [Windows setup and Drive](desktop/DICTATION.md#english)
+**Windows dictation and learned words.** Switch between Mandarin, English and mixed speech in the dictation window. Review a spoken formula and insert it into a supported editor. A dedicated Drive folder exchanges Chinese and English learning snapshots with a phone. [Windows setup and Drive](desktop/DICTATION.md#english)
 
 [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
