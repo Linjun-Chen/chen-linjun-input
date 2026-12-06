@@ -14,11 +14,13 @@
 
 在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变成 `²`。在笔记里可以说「公式是三的平方等于九」，整理成「公式是 3²=9」。不超过 18 秒的普通话算式可在本地复听。出现数字复核建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-109.md)
 
+点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
+
 「一又三分之一」整理为 `(1+1/3)`。说「二加三的和分之七」时，可以核对建议里的 `7/(2+3)`，再点「采用公式」。也可以说「六加二的和加四加五的和等于十七」，再核对建议里的 `(6+2)+(4+5)=17`。可以说出「左括号」和「右括号」来明确范围。 两组分数各自说出「的和」，可以保留外层相除的括号。 [口述公式示例](../unified/BETA-122.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。支持滚动且能容纳稿件的原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。浏览器、窄输入框或稿件超出字数限制时，可点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [编辑框截断机制](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
-在窗口顶部的「识别语言」切换自动、普通话或英语。点「添加语音包」，选择已解压的混说增强包，即可选「中英混说」。当前原稿和待确认的公式会保留，切换后的模式从下一段录音或 WAV 生效。重新启动时可用下面的双模型命令一次载入两个语音包的选项。窗口界面默认跟随系统语言，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
+在窗口顶部的「识别语言」切换自动、普通话或英语。点「添加语音包」，选择已解压的混说增强包，即可选「中英混说」。当前原稿和待确认的建议会保留，切换后的模式从下一段录音或 WAV 生效。重新启动时可用下面的双模型命令一次载入两个语音包的选项。窗口界面默认跟随系统语言，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
 
 用 `-Language zh` 启动普通话听写时，超过 24 秒的录音会优先在停顿处分段，每段最长 24 秒。混说增强包在录音超过 40 秒时启用分段。「打开 WAV」和「停止并识别」都在本地识别，给出一份完整原稿。点「整理」后可核对公式和建议，再选择是否采用。
 
@@ -62,11 +64,13 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
 
+After choosing **Format**, pick a term from the dropdown and select **Apply term**. For example, check `gle drive → Google Drive` before accepting it. Apply suggestions one at a time. **Restore draft** brings back the original transcription.
+
 In Mandarin, “一又三分之一” formats as `(1+1/3)`. Review the proposed `7/(2+3)` for “二加三的和分之七”, then select **Apply formula**. “六加二的和加四加五的和等于十七” can give `(6+2)+(4+5)=17`. Speak both parentheses when the grouping needs to be explicit. Name both sums with “的和” to keep their grouping when dividing one by the other. [Formula examples](../unified/BETA-122.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls that can scroll and fit the draft receive Unicode formulas and support their own undo command. Use **Copy** for browser editors or fields that cannot fit the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [Windows text limits](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
-Choose **Automatic**, **Mandarin**, or **English** from **Speech language**. Select **Add speech pack** and point it at the extracted mixed speech pack to enable **Chinese + English**. Switching modes preserves the draft and pending formula review and applies to the next recording or WAV. The two-pack command below makes all modes available at launch. The interface follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
+Choose **Automatic**, **Mandarin**, or **English** from **Speech language**. Select **Add speech pack** and point it at the extracted mixed speech pack to enable **Chinese + English**. Switching modes preserves the draft and pending suggestions and applies to the next recording or WAV. The two-pack command below makes all modes available at launch. The interface follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
 
 Start with `-Language zh` for Mandarin. For recordings longer than 24 seconds, Windows looks for pauses and decodes in segments of up to 24 seconds. The mixed speech pack segments recordings longer than 40 seconds. **Open WAV** and **Stop and transcribe** both produce one raw draft locally. Choose **Format** to review any formula suggestions.
 

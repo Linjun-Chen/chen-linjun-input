@@ -4,6 +4,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
+from dataclasses import dataclass
 from locale import getlocale
 from pathlib import Path
 from queue import Empty, SimpleQueue
@@ -38,6 +39,17 @@ def capture(stop):
     return bytes(pcm), rate
 
 
+@dataclass(frozen=True)
+class TermReview:
+    raw: str
+    displayed: str
+    suggestions: dict[int, str]
+    accepted: frozenset[int] = frozenset()
+
+    def remaining(self):
+        return [index for index in self.suggestions if index not in self.accepted]
+
+
 class DictationWindow:
     def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False,
                  record_shortcut=False, number_review_dir=None, review_speech_model_dir=None):
@@ -59,6 +71,7 @@ class DictationWindow:
         self.original = ""
         self.rehear = None
         self.pending_formula = None
+        self.term_review = None
         self.done = None
         self.stop = None
         self.results = SimpleQueue()
@@ -73,7 +86,7 @@ class DictationWindow:
         panel = ttk.Frame(root, padding=20)
         panel.pack(expand=True, fill="both")
         ttk.Label(panel, text=title, font=("Segoe UI", 17, "bold")).pack(anchor="w")
-        ttk.Label(panel, text=self.t("先看原稿，点「整理」生成公式。", "Review the draft, then choose Format for math.")).pack(
+        ttk.Label(panel, text=self.t("点「整理」检查公式和术语。", "Choose Format to review formulas and terms.")).pack(
             anchor="w", pady=(4, 12),
         )
 
@@ -107,6 +120,13 @@ class DictationWindow:
         self.review_label.pack(side="left", fill="x", expand=True)
         self.apply_button = ttk.Button(self.review_row, text=self.t("采用公式", "Apply formula"), command=self.apply_formula)
         self.apply_button.pack(side="right")
+
+        self.term_row = ttk.Frame(panel)
+        self.term_picker = ttk.Combobox(self.term_row, state="readonly", width=26)
+        self.term_picker.pack(side="left", fill="x", expand=True)
+        self.term_button = ttk.Button(self.term_row, text=self.t("采用此术语", "Apply term"), command=self.apply_term)
+        self.term_button.pack(side="right", padx=(8, 0))
+
         self.actions = ttk.Frame(panel)
         self.actions.pack(fill="x")
         self.format_button = ttk.Button(self.actions, text=self.t("整理", "Format"), command=self.format)
@@ -157,7 +177,9 @@ class DictationWindow:
         controls = ((self.record_button, ready or recording), (self.file_button, ready),
                     (self.add_pack_button, self.done is None),
                     (self.format_button, ready), (self.restore_button, ready and bool(self.original)),
-                    (self.copy_button, ready), (self.apply_button, ready and self.pending_formula is not None))
+                    (self.copy_button, ready), (self.apply_button, ready and self.pending_formula is not None),
+                    (self.term_button, ready and self.term_review is not None))
+        self.term_picker.configure(state="readonly" if ready else "disabled")
         for button, enabled in controls:
             button.state(["!disabled" if enabled else "disabled"])
         self.editor.configure(state="normal" if self.done is None else "disabled")
@@ -279,7 +301,7 @@ class DictationWindow:
         return self.editor.get("1.0", "end-1c")
 
     def set_text(self, value):
-        self.clear_formula()
+        self.clear_review()
         self.editor.delete("1.0", "end")
         self.editor.insert("1.0", value)
 
@@ -337,18 +359,20 @@ class DictationWindow:
             return
 
         rehear = self.rehear if value == self.original else None
-        self.clear_formula()
+        self.clear_review()
 
         def show_formatted(review):
-            formatted, suggested = review
+            formatted, suggested, terms = review
             self.set_text(formatted)
-            if suggested is None:
-                self.status.set(self.t("已整理 · 可换回原稿", "Formatted · Restore draft to undo"))
-            else:
+            if suggested is not None:
                 self.pending_formula = (formatted, suggested)
                 self.review_label.configure(text=suggested)
                 self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
                 self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
+            elif terms:
+                self.show_terms(TermReview(value, formatted, terms))
+            else:
+                self.status.set(self.t("已整理 · 可换回原稿", "Formatted · Restore draft to undo"))
 
         def format_draft():
             if self.formatter_startup is not None:
@@ -358,20 +382,53 @@ class DictationWindow:
                 except (OSError, CalledProcessError, TimeoutExpired):
                     # If JDK setup failed at startup, retry when the user explicitly formats.
                     pass
-            return self.formatter.preview(value, *(rehear or ()))
+            return self.formatter.preview_with_terms(value, *(rehear or ()))
 
         self.submit(self.t("正在整理", "Formatting"), format_draft, show_formatted)
 
-    def clear_formula(self):
+    def clear_review(self):
         self.pending_formula = None
+        self.term_review = None
         self.review_row.pack_forget()
+        self.term_row.pack_forget()
+
+    def show_terms(self, review):
+        remaining = review.remaining()
+        if not remaining:
+            self.status.set(self.t("已采用术语 · 可换回原稿", "Term applied · Restore draft to undo"))
+            return
+        self.term_review = review
+        options = [f"{position}. {review.suggestions[index]}" for position, index in enumerate(remaining, 1)]
+        self.term_picker.configure(values=options)
+        self.term_picker.current(0)
+        self.term_row.pack(fill="x", before=self.actions, pady=(0, 8))
+        self.status.set(self.t("请核对术语，再采用所选的一条。", "Review the selected term before applying it."))
+
+    def apply_term(self):
+        review = self.term_review
+        choice = self.term_picker.current()
+        if review is None or choice < 0:
+            return
+        if self.text() != review.displayed:
+            self.clear_review()
+            self.status.set(self.t("文字已有改动，请重新整理。", "The text changed. Format it again to review the terms."))
+            self.update_controls()
+            return
+        accepted = review.accepted | {review.remaining()[choice]}
+
+        def applied(value):
+            self.set_text(value)
+            self.show_terms(TermReview(review.raw, value, review.suggestions, accepted))
+
+        self.submit(self.t("正在采用术语", "Applying the term"),
+                    lambda: self.formatter.apply_terms(review.raw, accepted), applied)
 
     def apply_formula(self):
         if self.pending_formula is None:
             return
         before, suggested = self.pending_formula
         if self.text() != before:
-            self.clear_formula()
+            self.clear_review()
             self.status.set(self.t("文字已有改动，请重新整理。", "The text changed. Format it again to review the formula."))
         else:
             self.set_text(suggested)

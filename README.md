@@ -4,13 +4,13 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.132 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [两步安装与试打](unified/BETA-132.md) · [Windows beta.133 听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.133/suishen-input-windows-beta133-preview.zip)
+**[下载 beta.132 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [两步安装与试打](unified/BETA-132.md) · [Windows beta.134 听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.134/suishen-input-windows-beta134-preview.zip)
 
 **手机打公式**　全拼打 `sandepingfangdengyujiu`，或小鹤打 `sjdepkfhdgyujq`，按空格得到 `3²=9`。括号和算式可以一起拼，例如「左括号三加五右括号的平方」可直接输入 `(3+5)²`。长按空格可口述算式，核对原稿后点「整理」。 [数学输入示例](unified/BETA-132.md#用拼音输入带括号的公式)
 
 **英文联想、纠错和补全**　在「工具 → 输入模式 → 英文联想」中，从空白输入框输入 `What` 后按空格，候选是 `do`、`is`、`are`。输入 `seperate` 后按空格得到 `separate`，输入 `analys` 可补全 `analysis`。 [联想对照结果](unified/BETA-110.md#对照结果)
 
-**电脑听写和词频**　Windows 听写窗口可切换普通话、英语和中英混说，核对后把算式插入支持的编辑框。手机与电脑可通过专用 Drive 目录交换中英文词频。 [Windows 安装与 Drive 设置](desktop/DICTATION.md)
+**电脑听写和词频**　Windows 听写窗口可切换普通话、英语和中英混说，术语和公式建议可以逐条核对，稿件可插入支持的编辑框。手机与电脑可通过专用 Drive 目录交换中英文词频。 [Windows 安装与 Drive 设置](desktop/DICTATION.md)
 
 [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 

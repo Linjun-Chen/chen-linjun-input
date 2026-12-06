@@ -201,28 +201,44 @@ class TranscriptFormatter:
         self.classes = folder
         self.command = [java, "-cp", classes, "com.osfans.trime.unified.DictationPreview"]
 
+    def _run_preview(self, mode, transcripts, *arguments):
+        return run(
+            [*self.command, mode, *arguments], input=transcripts.encode("utf-8"),
+            check=True, capture_output=True, timeout=10,
+        ).stdout
+
     def review(self, mode, transcripts):
-        result = run(
-            [*self.command, mode], input=transcripts.encode("utf-8"), check=True, capture_output=True, timeout=10,
-        )
-        formatted, suggested, eligible, multiplier = result.stdout.splitlines()
+        formatted, suggested, eligible, multiplier, *choices = self._run_preview(mode, transcripts).splitlines()
+        terms = {}
+        for choice in choices:
+            index, label = choice.split(b"\t", 1)
+            terms[int(index)] = b64decode(label, validate=True).decode("utf-8")
         return (
             b64decode(formatted, validate=True).decode("utf-8"),
             b64decode(suggested, validate=True).decode("utf-8") or None,
             eligible == b"true",
             multiplier == b"true",
+            terms,
         )
 
-    def preview(self, text, rehear=None, rehear_multiplier=None):
+    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None):
         self.prepare()
-        formatted, suggested, eligible, multiplier = self.review("--review", text)
+        formatted, suggested, eligible, multiplier, terms = self.review("--review", text)
         for listen in (rehear_multiplier if multiplier else None, rehear):
             if suggested is not None or not eligible:
                 break
             spoken = listen() if listen is not None else ""
             if spoken:
-                formatted, suggested, _, _ = self.review("--review-number", text + "\0" + spoken)
+                formatted, suggested, _, _, _ = self.review("--review-number", text + "\0" + spoken)
+        return formatted, suggested, terms if suggested is None else {}
+
+    def preview(self, text, rehear=None, rehear_multiplier=None):
+        formatted, suggested, _ = self.preview_with_terms(text, rehear, rehear_multiplier)
         return formatted, suggested
+
+    def apply_terms(self, text, accepted):
+        self.prepare()
+        return self._run_preview("--apply-terms", text, *map(str, sorted(accepted))).decode("utf-8")
 
     def close(self):
         if self.classes is not None:

@@ -10,7 +10,10 @@ import java.util.BitSet;
 public final class DictationPreview {
     public static void main(String[] args) throws IOException {
         String raw = new String(System.in.readAllBytes(), StandardCharsets.UTF_8);
-        boolean reviewedNumber = args.length == 1 && args[0].equals("--review-number");
+        String operation = args.length == 0 ? "" : args[0];
+        boolean reviewedNumber = operation.equals("--review-number");
+        boolean review = operation.equals("--review");
+        boolean applyTerms = operation.equals("--apply-terms");
         String spoken = "";
         if (reviewedNumber) {
             int separator = raw.indexOf('\0');
@@ -18,9 +21,10 @@ public final class DictationPreview {
             spoken = raw.substring(separator + 1);
             raw = raw.substring(0, separator);
         }
-        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        VoicePhraseHints.Suggestion hint = review || applyTerms ? VoicePhraseHints.suggest(raw, "") : null;
+        DictationEditor.Draft draft = DictationEditor.draft(raw, hint, "", true);
         if (reviewedNumber) draft = draft.withNumberReview(spoken);
-        if (reviewedNumber || args.length == 1 && args[0].equals("--review")) {
+        if (reviewedNumber || review) {
             Base64.Encoder encoder = Base64.getEncoder();
             System.out.println(encoder.encodeToString(draft.formatted.getBytes(StandardCharsets.UTF_8)));
             String suggested = "";
@@ -32,8 +36,31 @@ public final class DictationPreview {
             System.out.println(encoder.encodeToString(suggested.getBytes(StandardCharsets.UTF_8)));
             System.out.println(draft.canReviewNumbers());
             System.out.println(draft.canReviewMultiplier());
+            if (review && !draft.formulaSuggestion) writeTermSuggestions(draft, encoder);
+        } else if (applyTerms) {
+            BitSet accepted = new BitSet();
+            for (int index = 1; index < args.length; index++) {
+                int choice = Integer.parseInt(args[index]);
+                if (draft.formulaSuggestion || choice < 0 || choice >= draft.suggestions().size()) {
+                    throw new IOException("Unknown term suggestion");
+                }
+                accepted.set(choice);
+            }
+            System.out.write(draft.withAcceptedTerms(accepted).getBytes(StandardCharsets.UTF_8));
         } else {
             System.out.write(draft.formatted.getBytes(StandardCharsets.UTF_8));
+        }
+    }
+
+    private static void writeTermSuggestions(DictationEditor.Draft draft, Base64.Encoder encoder) {
+        BitSet selection = new BitSet();
+        for (int index = 0; index < draft.suggestions().size(); index++) {
+            selection.set(index);
+            if (!draft.withAcceptedTerms(selection).equals(draft.formatted)) {
+                String label = draft.suggestions().get(index).label();
+                System.out.println(index + "\t" + encoder.encodeToString(label.getBytes(StandardCharsets.UTF_8)));
+            }
+            selection.clear(index);
         }
     }
 }

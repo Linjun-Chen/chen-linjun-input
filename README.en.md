@@ -4,13 +4,13 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.132 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [Two-step setup and practice](unified/BETA-132.md#english) · [Windows beta.133 dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.133/suishen-input-windows-beta133-preview.zip)
+**[Download the isolated beta.132 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [Two-step setup and practice](unified/BETA-132.md#english) · [Windows beta.134 dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.134/suishen-input-windows-beta134-preview.zip)
 
 **Type maths on Android.** Type `sandepingfangdengyujiu` in Full Pinyin or `sjdepkfhdgyujq` in Xiaohe and press Space for `3²=9`. Spell out the parentheses with the expression to type `(3+5)²` in one step. Hold Space to dictate an equation, review the raw draft, then choose **Format**. [Maths input examples](unified/BETA-132.md#type-formulas-with-parentheses)
 
 **English predictions, spelling and completion.** In **Tools → Input mode → English suggestions**, type `What` in an empty field and press Space to see `do`, `is`, and `are`. Type `seperate` and press Space for `separate`, or type `analys` for `analysis`. [Prediction results](unified/BETA-110.md#english)
 
-**Windows dictation and learned words.** Switch between Mandarin, English and mixed speech in the dictation window. Review a spoken formula and insert it into a supported editor. A dedicated Drive folder exchanges Chinese and English learning snapshots with a phone. [Windows setup and Drive](desktop/DICTATION.md#english)
+**Windows dictation and learned words.** Switch between Mandarin, English and mixed speech in the dictation window. Review term and formula suggestions, then insert the draft into a supported editor. A dedicated Drive folder exchanges Chinese and English learning snapshots with a phone. [Windows setup and Drive](desktop/DICTATION.md#english)
 
 [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 

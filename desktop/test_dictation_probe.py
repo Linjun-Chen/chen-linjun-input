@@ -2,6 +2,7 @@
 
 from array import array
 from pathlib import Path
+from shutil import which
 from subprocess import CalledProcessError
 from types import SimpleNamespace
 import unittest
@@ -119,13 +120,40 @@ class DictationFormatterSessionTest(unittest.TestCase):
                 formatter = TranscriptFormatter()
                 offline_review = Mock(return_value=original)
                 multiplier_review = Mock(return_value="算式是十六乘一等于十六")
-                answers = [(original, None, eligible, multiplier), (original, first_suggestion, False, False),
-                           (original, expected, False, False)]
+                answers = [(original, None, eligible, multiplier, {}), (original, first_suggestion, False, False, {}),
+                           (original, expected, False, False, {})]
                 with patch.object(formatter, "prepare"), patch.object(formatter, "review", side_effect=answers):
                     _, suggestion = formatter.preview(original, offline_review, multiplier_review)
                 self.assertEqual(multiplier_review.call_count, int(multiplier and eligible))
                 self.assertEqual(offline_review.call_count, int(eligible and (not multiplier or first_suggestion is None)))
                 self.assertEqual(suggestion, expected if multiplier else None)
+
+    @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
+    def test_reviews_each_effective_term_separately_from_the_original(self):
+        formatter = TranscriptFormatter()
+        self.addCleanup(formatter.close)
+        raw = "手机用google drive备份文件。安装说明放到gitthub。"
+        formatted, formula, terms = formatter.preview_with_terms(raw)
+        self.assertIsNone(formula)
+        self.assertEqual(formatted, "手机用 Google Drive 备份文件。安装说明放到gitthub。")
+        self.assertEqual(list(terms.values()), ["gitthub → GitHub"])
+        self.assertEqual(formatter.apply_terms(raw, terms),
+                         "手机用 Google Drive 备份文件。安装说明放到 GitHub。")
+
+        raw = "安装说明放到gitthub。手机每天同步持平快照。"
+        formatted, formula, terms = formatter.preview_with_terms(raw)
+        self.assertEqual(formatted, raw)
+        self.assertIsNone(formula)
+        self.assertEqual(list(terms.values()), ["gitthub → GitHub", "持平 → 词频"])
+        last_choice = list(terms)[-1]
+        self.assertEqual(formatter.apply_terms(raw, {last_choice}), "安装说明放到gitthub。手机每天同步词频快照。")
+        self.assertEqual(formatter.apply_terms(raw, terms), "安装说明放到 GitHub。手机每天同步词频快照。")
+        self.assertEqual(formatter.preview(raw), (raw, None))
+
+        for guard in ("同步磁平快照时已经开始采样。", "请保留原文，手机每天同步持平快照。",
+                      "按安装说明配置罗技鼠标的GHub。"):
+            with self.subTest(guard=guard):
+                self.assertEqual(formatter.preview_with_terms(guard), (guard, None, {}))
 
     def test_compiles_once_and_removes_the_session_directory(self):
         formatter = TranscriptFormatter()
