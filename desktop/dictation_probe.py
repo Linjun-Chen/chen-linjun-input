@@ -149,10 +149,12 @@ def number_review_decoder(directory, model, language, pcm, rate=RATE, *, alterna
             or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS[language]):
         return None
 
+    review_language = "auto" if language == "en" else language
+
     def rehear():
         try:
-            alternate = (alternate_engine(directory, model, language) if alternate_engine is not None
-                         else recognizer(directory, model, language, use_itn=False))
+            alternate = (alternate_engine(directory, model, review_language) if alternate_engine is not None
+                         else recognizer(directory, model, review_language, use_itn=False))
             return decode(alternate, pcm, rate, model=model)
         except (OSError, RuntimeError, ValueError):
             return ""

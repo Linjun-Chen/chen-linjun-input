@@ -107,7 +107,7 @@ class DictationWindowsTest(unittest.TestCase):
             self.assertEqual(mixed(), "eight")
             self.assertEqual(english(), "eight")
             self.assertEqual([call.args for call in alternate.call_args_list],
-                             [("standard", "sensevoice", "auto"), ("standard", "sensevoice", "en")])
+                             [("standard", "sensevoice", "auto"), ("standard", "sensevoice", "auto")])
 
 
 class DictationFormatterSessionTest(unittest.TestCase):

@@ -72,8 +72,13 @@ final class SpokenFormula {
     private static final String ENGLISH_HUNDREDS = "(?:a|[1-9]|" + ENGLISH_NONZERO_DIGIT + ")" + ENGLISH_SPACE
         + "hundred(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_HUNDRED + "|[1-9][0-9]?))?";
     private static final String ENGLISH_BELOW_THOUSAND = "(?:" + ENGLISH_HUNDREDS + "|" + ENGLISH_BELOW_HUNDRED + ")";
-    private static final String ENGLISH_INTEGER = "(?:(?:a|[1-9][0-9]{0,2}|" + ENGLISH_BELOW_THOUSAND + ")" + ENGLISH_SPACE
-        + "thousand(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_THOUSAND + "|[1-9][0-9]{0,2}))?|"
+    private static final String ENGLISH_PLACE_GROUP = "(?:" + ENGLISH_BELOW_THOUSAND + "|[1-9][0-9]{0,2})";
+    private static final String ENGLISH_THOUSANDS = englishScale("thousand", ENGLISH_PLACE_GROUP);
+    private static final String ENGLISH_MILLIONS =
+        englishScale("million", ENGLISH_THOUSANDS + "|" + ENGLISH_PLACE_GROUP);
+    private static final String ENGLISH_BILLIONS =
+        englishScale("billion", ENGLISH_MILLIONS + "|" + ENGLISH_THOUSANDS + "|" + ENGLISH_PLACE_GROUP);
+    private static final String ENGLISH_INTEGER = "(?:" + ENGLISH_BILLIONS + "|" + ENGLISH_MILLIONS + "|" + ENGLISH_THOUSANDS + "|"
         + ENGLISH_BELOW_THOUSAND + "|zero)";
     private static final String ENGLISH_FRACTION_DIGIT = "(?:zero|oh|" + ENGLISH_NONZERO_DIGIT + ")";
     private static final String ENGLISH_DECIMAL_POINT = ENGLISH_SPACE + "point" + ENGLISH_SPACE;
@@ -111,17 +116,23 @@ final class SpokenFormula {
         + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])"
         + "|(乘以)(?=[ \\t　]*(?:等[于於]|[=＝]))");
     private static final String REVIEW_VALUE = "−?[0-9]{1,12}(?:\\.[0-9]{1,6})?";
-    private static final Pattern REVIEW_EQUALITY = Pattern.compile("(" + REVIEW_VALUE + ")([²³⁴])?"
-        + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
+    private static final String REVIEW_OPERANDS = "(" + REVIEW_VALUE + ")([²³⁴])?"
+        + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?";
+    private static final Pattern REVIEW_EQUALITY = Pattern.compile(REVIEW_OPERANDS + "="
         + "(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?");
+    private static final Pattern BARE_H_RESULT = Pattern.compile(
+        "\\b(?:equals|equal[ \\t]+to)[ \\t]+h[。.．]?$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern LETTER_EQUALITY = Pattern.compile(REVIEW_OPERANDS + "=[Hh]");
     private static final Pattern POWER_EQUALITY =
         Pattern.compile("[0-9]{1,12}(?:\\.[0-9]{1,6})?⁻?[" + SUPERSCRIPTS + "]{1,2}=" + REVIEW_VALUE);
     private static final Pattern ENGLISH_SCALE = Pattern.compile("\\b(?:hundred|thousand)\\b", Pattern.CASE_INSENSITIVE);
     private static final Pattern ENGLISH_MATH_WORD = Pattern.compile("(?<![A-Za-z])"
-        + "(?:plus|minus|times|divided|equals?|squared|cubed|power|hundred|thousand|root|"
+        + "(?:plus|minus|times|divided|equals?|squared|cubed|power|hundred|thousand|million|billion|root|"
         + String.join("|", ENGLISH_ORDINALS) + ")(?![A-Za-z])", Pattern.CASE_INSENSITIVE);
     private static final Pattern ENGLISH_GROUPED_INTEGER =
         Pattern.compile("(?<![0-9.,])[1-9][0-9]{0,2}(?:,[0-9]{3})+(?![0-9]|,[0-9])");
+    private static final Pattern ENGLISH_SHORT_EQUALITY =
+        Pattern.compile("[ \\t]+is[ \\t]+", Pattern.CASE_INSENSITIVE);
     private static final Pattern BARE_RESULT_ORDINAL = Pattern.compile(
         "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS.subList(0, 11)) + ")[。.．]?$",
         Pattern.CASE_INSENSITIVE);
@@ -489,10 +500,24 @@ final class SpokenFormula {
         }
         SpokenFormula parser = new SpokenFormula(input);
         String rendered = parser.parse(true, inferGrouping);
-        if (rendered == null || parser.at != input.length()
-            || !(parser.hasMath || parser.hasUnits && !label.isEmpty())) return text;
-        if (parser.spokenGreek && label.isEmpty() && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
-        return label + rendered;
+        if (rendered != null && parser.at == input.length()
+                && (parser.hasMath || parser.hasUnits && !label.isEmpty())) {
+            if (parser.spokenGreek && label.isEmpty() && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
+            return label + rendered;
+        }
+        String shortEquality = englishShortEquality(input);
+        return shortEquality == null ? text : label + shortEquality;
+    }
+
+    private static String englishShortEquality(String input) {
+        Matcher shorthand = ENGLISH_SHORT_EQUALITY.matcher(input);
+        if (!shorthand.find()) return null;
+        String explicit = shorthand.replaceFirst(" equals ");
+        SpokenFormula parser = new SpokenFormula(explicit);
+        String rendered = parser.parse(true, false);
+        if (rendered == null || parser.at != explicit.length()) return null;
+        Matcher equality = REVIEW_EQUALITY.matcher(rendered);
+        return equality.matches() && (equality.group(2) != null || equality.group(3) != null) ? rendered : null;
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
@@ -742,7 +767,7 @@ final class SpokenFormula {
         }
     }
 
-    /** Scope scale and result-ordinal review to a complete equality in the same formula span. */
+    /** Review a possible misheard number only within one complete equality. */
     private static EnglishNumberReview englishNumberReview(String raw, String formatted) {
         if (LITERAL_NOTE.matcher(raw).find()) return null;
         boolean labeled = HEADING.matcher(raw).find();
@@ -751,12 +776,20 @@ final class SpokenFormula {
         String body = source.in(raw);
         Matcher ordinal = BARE_RESULT_ORDINAL.matcher(body);
         boolean scale = ENGLISH_SCALE.matcher(body).find();
-        if (!scale && !ordinal.find()) return null;
+        boolean bareLetter = BARE_H_RESULT.matcher(body).find();
+        if (!scale && !bareLetter && !ordinal.find()) return null;
         ExpressionSpan target = numberReviewSpan(formatted, labeled);
         if (target == null || target.needsBoundaryConfirmation) return null;
         String before = reviewEquation(target.in(formatted));
         String proposed = null;
-        if (ordinal.reset().find() && before.equals(withoutFinalPeriod(body))) {
+        if (bareLetter) {
+            Matcher equation = LETTER_EQUALITY.matcher(before);
+            if (!equation.matches() || (equation.group(2) == null && equation.group(3) == null)) return null;
+            // The recognizer can emit H where a second reading hears eight.
+            // Only offer that reading if the other side of the equality supports it.
+            proposed = before.substring(0, before.length() - 1) + "8";
+            if (checkEquality(proposed) != Equality.TRUE) return null;
+        } else if (ordinal.reset().find() && before.equals(withoutFinalPeriod(body))) {
             int cardinal = ENGLISH_ORDINALS.indexOf(ordinal.group(1).toLowerCase(Locale.ROOT));
             proposed = checkedReading(body.substring(0, ordinal.start(1)) + cardinal, Equality.TRUE);
             if (proposed == null) return null;
@@ -779,13 +812,13 @@ final class SpokenFormula {
         final ExpressionSpan target;
         final boolean labeled;
         final String before;
-        final String ordinal;
+        final String expected;
 
-        EnglishNumberReview(ExpressionSpan target, boolean labeled, String before, String ordinal) {
+        EnglishNumberReview(ExpressionSpan target, boolean labeled, String before, String expected) {
             this.target = target;
             this.labeled = labeled;
             this.before = before;
-            this.ordinal = ordinal;
+            this.expected = expected;
         }
 
         VoicePhraseHints.Change confirm(String formatted, String spoken) {
@@ -793,7 +826,7 @@ final class SpokenFormula {
             ExpressionSpan alternate = numberReviewSpan(spoken, labeled);
             if (alternate == null || alternate.needsBoundaryConfirmation) return null;
             String after = reviewEquation(alternate.in(spoken));
-            boolean confirmed = ordinal == null ? confirmsScaleChange(before, after) : ordinal.equals(after);
+            boolean confirmed = expected == null ? confirmsScaleChange(before, after) : expected.equals(after);
             return confirmed ? target.replacement(formatted, after, labeled) : null;
         }
     }
@@ -2420,9 +2453,14 @@ final class SpokenFormula {
         return result.toString();
     }
 
+    private static String englishScale(String name, String remainder) {
+        return "(?:a|" + ENGLISH_PLACE_GROUP + ")" + ENGLISH_SPACE + name
+            + "(?:" + ENGLISH_REMAINDER + "(?:" + remainder + "))?";
+    }
+
     // The operand patterns validate the order of place-value words before reaching this method.
-    private static int englishInteger(String value) {
-        int thousands = 0;
+    private static long englishInteger(String value) {
+        long total = 0;
         int group = 0;
         for (String word : value.split(ENGLISH_TENS_SEPARATOR)) {
             switch (word) {
@@ -2435,7 +2473,15 @@ final class SpokenFormula {
                     group *= 100;
                     break;
                 case "thousand":
-                    thousands = group * 1000;
+                    total += group * 1000L;
+                    group = 0;
+                    break;
+                case "million":
+                    total += group * 1_000_000L;
+                    group = 0;
+                    break;
+                case "billion":
+                    total += group * 1_000_000_000L;
                     group = 0;
                     break;
                 default:
@@ -2447,7 +2493,7 @@ final class SpokenFormula {
                     group += cardinal >= 0 ? cardinal : (ENGLISH_TENS.indexOf(word) + 2) * 10;
             }
         }
-        return thousands + group;
+        return total + group;
     }
 
     private static char digit(char value) {

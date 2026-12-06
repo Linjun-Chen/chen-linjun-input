@@ -414,6 +414,11 @@ math-guard	A thousand times 3 equals 3,00.	A thousand times 3 equals 3,00.
 math-guard	Two raised to the third powerhouse.	Two raised to the third powerhouse.
 math-guard	Please keep x raised to the third power as words.	Please keep x raised to the third power as words.
 math	A thousand times 3 equals 3 thousand.	1000×3=3000
+math	1 billion plus 2 billion equals 3 billion.	1000000000+2000000000=3000000000
+math	Twelve million plus one equals 12,000,001.	12000000+1=12000001
+math	One billion two million three thousand and four minus four equals one billion two million three thousand.	1002003004−4=1002003000
+math-guard	One million two billion plus one.	One million two billion plus one.
+math-guard	One billion plus one million subscribers tuned in.	One billion plus one million subscribers tuned in.
 math	2 hundred and fifteen plus 3 hundred is equal to 5 hundred and fifteen.	215+300=515
 math	123 thousand plus 25 equals 123,025.	123000+25=123025
 math-guard	I need 3 thousand copies.	I need 3 thousand copies.

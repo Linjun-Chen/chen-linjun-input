@@ -38,6 +38,8 @@ public final class DictationEditorTest {
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
+        englishResultReview();
+        englishShortEquality();
         englishPowerReview();
         malformedNumberReview();
         equalityChainReview();
@@ -758,6 +760,48 @@ public final class DictationEditorTest {
                 "One eighth plus one eighth equals one quarter.", "公式是，two cubed 等于八。" }) {
             same("a complete English formula skips the general Mandarin review", false,
                 DictationEditor.draft(complete, null, "", true).canReviewNumbers());
+        }
+    }
+
+    private static void englishResultReview() {
+        String raw = "2 to the third power equals H.";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("the literal letter remains in the formatted draft", "2³=H", draft.formatted);
+        same("a suitable result can request a second reading", true, draft.canReviewNumbers());
+        same("no alternate decode before formatting", false, DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+        for (String reading : new String[] {
+            "2 to the third power equals h", "2 to the third power equals nine", "3 plus 5 equals8",
+            "2 to the third power equals eighteen", "2 to the third power equals8 in the next line"
+        }) {
+            same("preserve the letter without the same complete numeric reading", draft, draft.withNumberReview(reading));
+        }
+        DictationEditor.Draft reviewed = draft.withNumberReview("2 to the third power equals8");
+        same("the second reading offers a confirmation", true, reviewed.numberSuggestion);
+        same("confirm only the result", "2³=8", accept(reviewed, 0));
+        same("declining preserves the letter", "2³=H", reviewed.withAcceptedTerms(new BitSet()));
+        same("the raw draft is still available", raw, reviewed.raw);
+        for (String guard : new String[] {
+            "x to the third power equals H.", "3 squared equals H.", "Two cubed equals A.", "Eight equals H.",
+            "Two cubed equals the letter H.", "The notes record two cubed equals H.", "“Two cubed equals H.”"
+        }) {
+            same("keep literal variables and quoted formulas / " + guard, false,
+                DictationEditor.draft(guard, null, "", true).canReviewNumbers());
+        }
+    }
+
+    private static void englishShortEquality() {
+        same("spoken arithmetic can use is for equality", "2+2=4",
+            DictationEditor.draft("Two plus two is four.", null, "", true).formatted);
+        same("short equality keeps dictated wrong answers", "2+2=5",
+            DictationEditor.draft("2+2 is 5.", null, "", true).formatted);
+        same("a short equality can have an exponent", "3²=9",
+            DictationEditor.draft("Three squared is nine.", null, "", true).formatted);
+        for (String prose : new String[] {
+            "Two is four.", "Two plus two is easy.", "Conference room two plus extension eight is open.",
+            "Two plus two is four in this example.", "x plus two is four.", "“Two plus two is four.”"
+        }) {
+            same("preserve prose and verbatim context / " + prose, prose,
+                DictationEditor.draft(prose, null, "", true).formatted);
         }
     }
 

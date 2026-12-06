@@ -64,7 +64,8 @@ final class VoiceEngine {
         if (!supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length)) return "";
         VoiceEngine retry = new VoiceEngine();
         try {
-            retry.prepare(directory, language, false);
+            // An unconstrained second reading can recover numbers lost in English mode.
+            retry.prepare(directory, "en".equals(language) ? "auto" : language, false);
             return retry.decode(samples);
         } catch (IOException | RuntimeException | LinkageError unavailable) {
             Log.w(VoiceRuntime.TAG, "Spoken-number review unavailable: " + unavailable.getClass().getSimpleName());
