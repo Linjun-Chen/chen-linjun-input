@@ -230,6 +230,10 @@ final class SpokenFormula {
     private static final Pattern CHINESE_FRACTION = Pattern.compile(FRACTION_PARTS);
     private static final Pattern MIXED_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*又[ \\t　]*"
         + FRACTION_PARTS);
+    private static final Pattern MISHEARD_MIXED_FRACTION = Pattern.compile("(?<![" + NUMBER_CHARS + "])("
+        + INTEGER + ")[ \\t　]*[，,、]?[ \\t　]*有" + CHINESE_OPERATOR_JOIN + "(" + FRACTION_PARTS + ")");
+    private static final Pattern RUN_TOGETHER_DENOMINATOR = Pattern.compile("(?<![" + NUMBER_CHARS
+        + "])([2-9])10(?=[ \\t　]*分之)");
     private static final List<String> DENOMINATORS = Arrays.asList("half", "third", "fourth", "fifth", "sixth",
         "seventh", "eighth", "ninth", "tenth");
     private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|zero|" + ENGLISH_BELOW_HUNDRED
@@ -499,6 +503,10 @@ final class SpokenFormula {
             if (span == null) return null;
             String hearing = span.in(original);
             String heard = formatExpression(hearing);
+            if (heard.equals(hearing)) {
+                String groupedReading = formatExpression(hearing.trim(), true);
+                if (consistentArithmetic(groupedReading)) heard = groupedReading;
+            }
             if (number.multiplier && heard.equals(hearing)) {
                 VoicePhraseHints.Change operator = suggestMisheardOperator(original);
                 if (operator != null) {
@@ -679,8 +687,36 @@ final class SpokenFormula {
     private static NumberReview reviewSpokenNumber(String raw, String formatted) {
         NumberReview malformed = reviewMalformedNumber(formatted);
         if (malformed != null) return malformed;
+        NumberReview denominator = reviewDenominator(raw, formatted);
+        if (denominator != null) return denominator;
         NumberReview inflated = reviewInflatedMultiplier(raw, formatted);
         return inflated == null ? reviewInterruptedMultiplication(formatted) : inflated;
+    }
+
+    private static NumberReview reviewDenominator(String raw, String formatted) {
+        if (!RUN_TOGETHER_DENOMINATOR.matcher(raw).find() || LITERAL_NOTE.matcher(raw).find()) return null;
+        boolean labeled = HEADING.matcher(raw).find();
+        ExpressionSpan source = numberReviewSpan(raw, labeled);
+        ExpressionSpan target = numberReviewSpan(formatted, labeled);
+        if (source == null || target == null || source.needsBoundaryConfirmation || target.needsBoundaryConfirmation)
+            return null;
+        String body = source.in(raw).trim();
+        Matcher denominator = RUN_TOGETHER_DENOMINATOR.matcher(body);
+        if (!denominator.find()) return null;
+        String reading = body.substring(0, denominator.start()) + denominator.group(1) + "0"
+            + body.substring(denominator.end());
+        if (denominator.find()) return null;
+        // ITN can join a digit and 10 when the audio says a multiple of ten.
+        // Only ask for a reread when the complete equation supports that one change.
+        String before = formatWithGrouping(body);
+        if (before.equals(body) || before.indexOf('=') < 0 || consistentArithmetic(before)) return null;
+        String after = formatWithGrouping(reading);
+        return consistentArithmetic(after) ? new NumberReview(target, labeled, false, after, null) : null;
+    }
+
+    private static String formatWithGrouping(String text) {
+        String rendered = formatExpression(text);
+        return rendered.equals(text) ? formatExpression(text, true) : rendered;
     }
 
     private static NumberReview reviewInterruptedMultiplication(String text) {
@@ -903,6 +939,8 @@ final class SpokenFormula {
         if (operator != null) return operator;
         VoicePhraseHints.Change joined = suggestJoinedFormula(text);
         if (joined != null) return joined;
+        VoicePhraseHints.Change mixed = suggestMixedFraction(text);
+        if (mixed != null) return mixed;
         if (text.length() > 160) return null;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
@@ -920,6 +958,24 @@ final class SpokenFormula {
         if (proposal.equals(original) || !consistentArithmetic(proposal)) return null;
         int start = text.indexOf(original);
         return new VoicePhraseHints.Change(start, start + original.length(), original, proposal);
+    }
+
+    private static VoicePhraseHints.Change suggestMixedFraction(String text) {
+        if (!MISHEARD_MIXED_FRACTION.matcher(text).find() || LITERAL_NOTE.matcher(text).find()) return null;
+        boolean labeled = HEADING.matcher(text).find();
+        ExpressionSpan span = numberReviewSpan(text, labeled);
+        if (span == null || span.needsBoundaryConfirmation) return null;
+        String body = span.in(text).trim();
+        if (body.length() > 160 || !labeled && !OPERATOR.matcher(body).find()
+                || !formatExpression(body).equals(body)) return null;
+        String spoken = MISHEARD_MIXED_FRACTION.matcher(body).replaceAll("$1又$2");
+        if (spoken.equals(body)) return null;
+        String formula = formatExpression(spoken);
+        if (formula.equals(spoken)) {
+            formula = formatExpression(spoken, true);
+            if (formula.equals(spoken) || !consistentArithmetic(formula)) return null;
+        }
+        return span.replacement(text, formula, labeled);
     }
 
     private static GroupedMultiplication groupedMultiplication(String text) {

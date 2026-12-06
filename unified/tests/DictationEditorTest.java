@@ -30,6 +30,7 @@ public final class DictationEditorTest {
         joinedFormulaSuggestions();
         verbatimRequests();
         misheardOperators();
+        fractionSpeechReview();
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
@@ -344,6 +345,43 @@ public final class DictationEditorTest {
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
         }
+    }
+
+    private static void fractionSpeechReview() {
+        String raw = "笔记里的公式是2，有5分之1加3有5分之2等于5又5分之3，最后核对。";
+        DictationEditor.Draft mixed = DictationEditor.draft(raw, null, "", true);
+        same("before confirming the mixed fractions", raw, mixed.formatted);
+        same("the accepted formula retains surrounding prose",
+            "笔记里的公式是 (2+1/5)+(3+2/5)=(5+3/5)，最后核对。", accept(mixed, 0));
+        same("a transcription with an incorrect answer can still contain a mixed fraction", "(2+1/4)×2=5",
+            accept(DictationEditor.draft("二有四分之一乘二等于五。", null, "", true), 0));
+        for (String control : new String[] {"项目二有三分之一的人参加。", "「二有三分之一加一」",
+                "算式是二有三分之四加一", "二有四分之一加", "照抄算式是二有四分之一加一",
+                "一杯半加二有三分之一", "1.2有四分之一加二。" }) {
+            same("do not interpret prose or an incomplete mixed fraction / " + control, false,
+                DictationEditor.draft(control, null, "", true).formulaSuggestion);
+        }
+
+        raw = "二分之一除以410分之1加120分之1的和等于十五。";
+        DictationEditor.Draft fraction = DictationEditor.draft(raw, null, "", true);
+        same("an uncertain denominator can be checked on Format", true, fraction.canReviewNumbers());
+        same("no denominator change from arithmetic alone", false, fraction.formulaSuggestion);
+        DictationEditor.Draft confirmed = fraction.withNumberReview("二分之一除以四十分之一加一百二十分之一的和等于十五");
+        same("second reading confirms the entire denominator and bracket scope", "1/2÷((1/40)+1/120)=15",
+            accept(confirmed, 0));
+        same("declining the review leaves the draft intact", raw, confirmed.withAcceptedTerms(new BitSet()));
+        same("raw speech remains available after accepting", raw, confirmed.raw);
+        for (String alternate : new String[] {"", "四十分之一", "二分之一除以四百一十分之一加一百二十分之一的和等于十五",
+                "二分之一除以四十分之一加一百二十分之一的和等于十六",
+                "二分之一除以四十分之一减一百二十分之一的差等于三十"}) {
+            same("conflicting or partial readings leave the formula alone / " + alternate, fraction,
+                fraction.withNumberReview(alternate));
+        }
+        raw = "一乘410分之一等于410分之一。";
+        DictationEditor.Draft literal = DictationEditor.draft(raw, null, "", true);
+        same("an actual three-digit denominator is valid", "1×(1/410)=1/410", literal.formatted);
+        same("a true equation cannot be overwritten by a second interpretation", literal,
+            literal.withNumberReview("一乘四十分之一等于四十分之一"));
     }
 
     private static void formulaHeadings() {
