@@ -297,7 +297,31 @@ public final class DictationEditorTest {
             missingTen.withNumberReview("二十乘左括号十六减十右括号大于等于一百"));
         same("second reading does not change a comparison operator", missingTen,
             missingTen.withNumberReview("二十乘左括号十五减十右括号小于一百"));
+        String namedOperand = "二十乘一加七分之五的和等于七分之二百四十。";
+        DictationEditor.Draft scope = DictationEditor.draft(namedOperand, null, "", true);
+        same("the inferred grouping preserves the raw draft", namedOperand, scope.raw);
+        same("format does not apply an inferred grouping", namedOperand, scope.formatted);
+        same("grouping is offered as a formula", true, scope.formulaSuggestion);
+        same("discarding the proposal retains the original", namedOperand, scope.withAcceptedTerms(new BitSet()));
+        same("accept the proposed grouping without changing the numbers", "20×(1+5/7)=240/7", accept(scope, 0));
+        same("the grouping does not require a second reading", false, scope.canReviewNumbers());
+        same("plain dictation keeps the spoken calculation", false,
+            DictationEditor.draft(namedOperand, null, "", false).formulaSuggestion);
+        same("check a proposed divisor with exact fractions", "4/5÷((3/5)+1/2)=8/11", accept(
+            DictationEditor.draft("五分之四除以五分之三加二分之一的和等于十一分之八。", null, "", true), 0));
+        same("confirm only the trailing group of one side", "28×21+28×79=28×(21+79)", accept(
+            DictationEditor.draft("28乘21加28乘79等于28乘21加79的和。", null, "", true), 0));
+        same("a named difference can be used as a factor", "公式是 6×(8−2)=36", accept(
+            DictationEditor.draft("公式是，六乘八减二的差等于三十六。", null, "", true), 0));
+        same("check every side of an equality chain", "10×(0.1+0.2)=3/1=3", accept(
+            DictationEditor.draft("十乘零点一加零点二的和等于一分之三等于三。", null, "", true), 0));
         for (String control : new String[] {
+            "二乘三加四的和等于。", "三乘十减二减一的差。", "二乘三加四的和等于一乘六加八的和。",
+            "「二乘三加四的和」", "请记下二乘三加四的和，晚点讨论。",
+            "二乘三加四的和。", "二乘三加四的和等于十。", "二乘三加X的和等于十四。",
+            "二分之一除以五百一十分之一加七十五分之一的和等于十五。",
+            "一除以二减二的差等于一。", "十乘零点一加零点二的和等于三等于四。",
+            "1加2乘3加4乘5加6的和乘7加8乘9等于303。",
             "四剩左，括号九减五右，括号。", "四剩左括号九减五又括号等于。",
             "「四剩左括号九减五又括号等于十六」", "纸上写着水还剩三升，左括号里还有说明。",
             "四剩左括号二剩左括号九减五右括号右括号等于三十二。",

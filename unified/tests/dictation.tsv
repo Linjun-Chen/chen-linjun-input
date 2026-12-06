@@ -483,3 +483,15 @@ math-guard	x equals 12Ma.	x equals 12Ma.
 math-guard	公式是5m/photos。	公式是5m/photos。
 math-guard	四焦耳每千克乘摄氏度。	四焦耳每千克乘摄氏度。
 math-guard	公式是二的平方厘米。	公式是二的平方厘米。
+math	一又三分之一。	(1+1/3)
+math	三又7分之2加负一又九分之一。	(3+2/7)+(−(1+1/9))
+math	一加三分之一等于一又3分之1。	1+1/3=(1+1/3)
+math	二乘一又二分之一等于三。	2×(1+1/2)=3
+math	一 又 二 分之 一 的平方。	(1+1/2)²
+math	公式是，一又二分之一米。	公式是 (1+1/2) m
+math-guard	一又二分之一米。	一又二分之一米。
+math-guard	一又零分之一。	一又零分之一。
+math-guard	一又二分之三。	一又二分之三。
+math-guard	一又三分之零。	一又三分之零。
+math-guard	一又二分之一点五。	一又二分之一点五。
+math-guard	她买了一又二分之一斤苹果。	她买了一又二分之一斤苹果。

@@ -1,6 +1,6 @@
 # Windows 离线听写
 
-[English](#english) · [Windows 试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.114/suishen-input-windows-beta114-preview.zip) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
+[English](#english) · [Windows 试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.115/suishen-input-windows-beta115-preview.zip) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
 
 ## 试用听写窗口
 
@@ -14,7 +14,7 @@
 
 在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变成 `²`。在笔记里可以说「公式是三的平方等于九」，整理成「公式是 3²=9」。短段普通话公式可能出现数字复核建议，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-109.md)
 
-「二乘十的三次方千克每立方米」可以整理为 `2×10³ kg/m³`。「三和四之和的平方」可以整理为 `(3+4)²`。英文小数中的 “one point oh one” 在完整算式里整理为 `1.01`。 [口述公式示例](../unified/BETA-114.md)
+「一又三分之一」整理为 `(1+1/3)`。说「二乘三加四的和等于十四」时，先核对建议里的 `2×(3+4)=14`，再点「采用公式」。说出「左括号」和「右括号」可以直接明确范围。 [口述公式示例](../unified/BETA-115.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。支持滚动且能容纳稿件的原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。浏览器、窄输入框或稿件超出字数限制时，可点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [编辑框截断机制](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
@@ -58,7 +58,7 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
 
-Say “E equals five times ten to the power of five volts per meter” for `E=5×10⁵ V/m`. In a complete formula, “one point oh one” formats as `1.01`. Say “三和四之和的平方” for `(3+4)²`. [Formula examples](../unified/BETA-114.md#english)
+In Mandarin, “一又三分之一” formats as `(1+1/3)`. Review the proposed `2×(3+4)=14` for “二乘三加四的和等于十四”, then select **Apply formula**. Speak both parentheses to make grouping explicit. [Formula examples](../unified/BETA-115.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls that can scroll and fit the draft receive Unicode formulas and support their own undo command. Use **Copy** for browser editors or fields that cannot fit the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [Windows text limits](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 

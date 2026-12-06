@@ -2,6 +2,7 @@
 package com.osfans.trime.unified;
 
 import java.math.BigDecimal;
+import java.math.BigInteger;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
 import java.util.LinkedHashSet;
@@ -224,8 +225,11 @@ final class SpokenFormula {
     private static final Pattern SHORTENED_TEN = Pattern.compile("(?<![.0-9])1(?![.0-9])");
     private static final Pattern PERCENTAGE = Pattern.compile("百分之[ \\t　]*(" + NUMBER + ")|("
         + NUMBER + ")[ \\t　]*[%％]", Pattern.CASE_INSENSITIVE);
-    private static final Pattern CHINESE_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
-        + INTEGER + ")(?![0-9]|" + DECIMAL + ")");
+    private static final String FRACTION_PARTS = "(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
+        + INTEGER + ")(?![0-9]|" + DECIMAL + ")";
+    private static final Pattern CHINESE_FRACTION = Pattern.compile(FRACTION_PARTS);
+    private static final Pattern MIXED_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*又[ \\t　]*"
+        + FRACTION_PARTS);
     private static final List<String> DENOMINATORS = Arrays.asList("half", "third", "fourth", "fifth", "sixth",
         "seventh", "eighth", "ninth", "tenth");
     private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|zero|" + ENGLISH_BELOW_HUNDRED
@@ -271,6 +275,7 @@ final class SpokenFormula {
     private static final Pattern SUM_LINK = Pattern.compile("[与與和]");
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
+    private static final Pattern EXACT_DECIMAL = Pattern.compile("[0-9]+(?:\\.[0-9]+)?");
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
     private static final Pattern NORMALIZATION_CUE = Pattern.compile("[0-9]+[./%]|[0-9]{4,}");
     private static final Pattern LARGE_FRACTION = Pattern.compile("[0-9]+/[1-9][0-9]{2,}");
@@ -419,6 +424,10 @@ final class SpokenFormula {
     }
 
     private static String formatExpression(String text) {
+        return formatExpression(text, false);
+    }
+
+    private static String formatExpression(String text, boolean inferGrouping) {
         // Standalone measurements, paths and incomplete formulas stay in prose.
         if (text.isEmpty() || text.length() > 160) return text;
         Matcher heading = HEADING.matcher(text);
@@ -429,7 +438,7 @@ final class SpokenFormula {
         if (end <= start) return text;
         String input = text.substring(start, end);
         if (!SPOKEN.matcher(input).find()) return text;
-        if (label.isEmpty()) {
+        if (label.isEmpty() && !inferGrouping) {
             if (SQUARE_SYMBOL.matcher(input).matches()) return "²";
             if (CUBE_SYMBOL.matcher(input).matches()) return "³";
             Matcher subscript = SUBSCRIPT.matcher(input);
@@ -448,7 +457,7 @@ final class SpokenFormula {
             input = ENGLISH_GROUPED_INTEGER.matcher(input).replaceAll(match -> match.group().replace(",", ""));
         }
         SpokenFormula parser = new SpokenFormula(input);
-        String rendered = parser.parse(true);
+        String rendered = parser.parse(true, inferGrouping);
         if (rendered == null || parser.at != input.length()
             || !(parser.hasMath || parser.hasUnits && !label.isEmpty())) return text;
         if (parser.spokenGreek && label.isEmpty() && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
@@ -904,7 +913,13 @@ final class SpokenFormula {
             if (!formatExpression(alternate).equals(alternate)) return change;
         }
         GroupedMultiplication grouped = groupedMultiplication(text);
-        return grouped == null || grouped.needsNumberReview() ? null : grouped.correction;
+        if (grouped != null) return grouped.needsNumberReview() ? null : grouped.correction;
+        String original = text.trim();
+        if (!GROUP_SUFFIX.matcher(original).find()) return null;
+        String proposal = formatExpression(original, true);
+        if (proposal.equals(original) || !consistentArithmetic(proposal)) return null;
+        int start = text.indexOf(original);
+        return new VoicePhraseHints.Change(start, start + original.length(), original, proposal);
     }
 
     private static GroupedMultiplication groupedMultiplication(String text) {
@@ -1085,6 +1100,101 @@ final class SpokenFormula {
         return value == null ? BigDecimal.ONE : new BigDecimal(value.replace('−', '-'));
     }
 
+    private static boolean consistentArithmetic(String formula) {
+        Matcher heading = HEADING.matcher(formula);
+        String body = heading.lookingAt() ? formula.substring(heading.end()).trim() : formula;
+        String[] sides = body.split("=", -1);
+        if (sides.length < 2) return false;
+        ExactValue first = new Arithmetic(sides[0]).evaluate();
+        if (first == null) return false;
+        for (int i = 1; i < sides.length; i++) {
+            ExactValue next = new Arithmetic(sides[i]).evaluate();
+            if (next == null || first.numerator.multiply(next.denominator)
+                    .compareTo(next.numerator.multiply(first.denominator)) != 0) return false;
+        }
+        return true;
+    }
+
+    private static final class ExactValue {
+        final BigDecimal numerator;
+        final BigDecimal denominator;
+
+        ExactValue(BigDecimal numerator, BigDecimal denominator) {
+            this.numerator = numerator;
+            this.denominator = denominator;
+        }
+
+        ExactValue apply(char operator, ExactValue right) {
+            switch (operator) {
+                case '+':
+                case '−':
+                    BigDecimal leftNumerator = numerator.multiply(right.denominator);
+                    BigDecimal rightNumerator = right.numerator.multiply(denominator);
+                    return new ExactValue(operator == '+' ? leftNumerator.add(rightNumerator)
+                        : leftNumerator.subtract(rightNumerator), denominator.multiply(right.denominator));
+                case '×':
+                    return new ExactValue(numerator.multiply(right.numerator), denominator.multiply(right.denominator));
+                case '÷':
+                case '/':
+                    if (right.numerator.signum() == 0) return null;
+                    return new ExactValue(numerator.multiply(right.denominator), denominator.multiply(right.numerator));
+                default:
+                    throw new IllegalArgumentException("Expected an arithmetic operator");
+            }
+        }
+    }
+
+    /** Checks the spoken result with exact fractions before suggesting a bracket placement. */
+    private static final class Arithmetic {
+        final String formula;
+        final Matcher decimal;
+        int at;
+
+        Arithmetic(String formula) {
+            this.formula = formula;
+            this.decimal = EXACT_DECIMAL.matcher(formula);
+        }
+
+        ExactValue evaluate() {
+            ExactValue value = expression(1);
+            return at == formula.length() ? value : null;
+        }
+
+        private ExactValue expression(int minimumPrecedence) {
+            ExactValue value = operand();
+            while (value != null && at < formula.length()) {
+                char operator = formula.charAt(at);
+                int precedence = "+−".indexOf(operator) >= 0 ? 1 : "×÷/".indexOf(operator) >= 0 ? 2 : 0;
+                if (precedence < minimumPrecedence) break;
+                at++;
+                ExactValue right = expression(precedence + 1);
+                if (right == null) return null;
+                value = value.apply(operator, right);
+            }
+            return value;
+        }
+
+        private ExactValue operand() {
+            boolean negative = take('−');
+            ExactValue value;
+            if (take('(')) {
+                value = expression(1);
+                if (value == null || !take(')')) return null;
+            } else {
+                if (!decimal.region(at, formula.length()).lookingAt()) return null;
+                at = decimal.end();
+                value = new ExactValue(new BigDecimal(decimal.group()), BigDecimal.ONE);
+            }
+            return negative ? new ExactValue(value.numerator.negate(), value.denominator) : value;
+        }
+
+        private boolean take(char token) {
+            if (at == formula.length() || formula.charAt(at) != token) return false;
+            at++;
+            return true;
+        }
+    }
+
     private static VoicePhraseHints.Change suggestClosingBracket(String text) {
         Matcher mistaken = CLOSE_HOMOPHONE.matcher(text);
         if (!mistaken.find()) return null;
@@ -1122,7 +1232,7 @@ final class SpokenFormula {
         }
     }
 
-    private String parse(boolean allowComparison) {
+    private String parse(boolean allowComparison, boolean inferGrouping) {
         Operand first = operand();
         if (first == null) return null;
         StringBuilder result = new StringBuilder(first.text);
@@ -1131,6 +1241,9 @@ final class SpokenFormula {
         int groupStart = 0;
         char groupOperator = 0;
         boolean ambiguousGroup = false;
+        int operandStart = 0;
+        int proposedGroupStart = -1;
+        boolean proposedGrouping = false;
         while (true) {
             Matcher operator = take(OPERATOR);
             boolean linkedSum = operator == null && take(SUM_LINK) != null;
@@ -1149,7 +1262,15 @@ final class SpokenFormula {
                 groupStart = result.length() + 1;
                 groupOperator = 0;
                 ambiguousGroup = false;
+                proposedGroupStart = -1;
             } else {
+                if (inferGrouping) {
+                    if ((symbol == '+' || symbol == '−') && (groupOperator == '×' || groupOperator == '÷')) {
+                        proposedGroupStart = operandStart;
+                    } else if (symbol != '+' || groupOperator != '+') {
+                        proposedGroupStart = -1;
+                    }
+                }
                 ambiguousGroup |= groupOperator != 0 && (groupOperator != symbol || symbol == '−' || symbol == '÷');
                 groupOperator = symbol;
             }
@@ -1161,16 +1282,23 @@ final class SpokenFormula {
             } else {
                 result.append(symbol);
             }
+            operandStart = result.length();
             result.append(next.after(symbol));
             hasMath = true;
             Matcher suffix = take(GROUP_SUFFIX);
             if (linkedSum && (suffix == null || !suffix.group(1).equals("和"))) return null;
             if (suffix != null) {
                 // A named group can wrap a homogeneous calculation on this side of the comparison.
-                // When it could apply to multiple spans, keep the spoken wording.
                 char namedOperator = GROUP_OPERATORS.charAt(GROUP_SUFFIXES.indexOf(suffix.group(1).charAt(0)));
-                if (ambiguousGroup || groupOperator != namedOperator) return null;
-                result.insert(groupStart, '(').append(')');
+                if (groupOperator != namedOperator) return null;
+                int start = groupStart;
+                if (ambiguousGroup) {
+                    // Offer one trailing sum or difference as a grouped factor or divisor.
+                    if (!inferGrouping || proposedGrouping || proposedGroupStart < 0) return null;
+                    start = proposedGroupStart;
+                    proposedGrouping = true;
+                }
+                result.insert(start, '(').append(')');
                 Matcher power = take(POWER);
                 if (power != null) {
                     String exponent = exponent(power);
@@ -1178,8 +1306,11 @@ final class SpokenFormula {
                     result.append(exponent);
                 }
                 groupOperator = 0;
+                operandStart = start;
+                proposedGroupStart = -1;
             }
         }
+        if (inferGrouping && !proposedGrouping) return null;
         if (equalityChain && hasVariable) return null;
         String rendered = result.toString();
         if (comparison != 0 && hasUnits) {
@@ -1197,17 +1328,27 @@ final class SpokenFormula {
         boolean grouped = take(OPEN) != null;
         String base;
         boolean fraction = false;
+        boolean mixedFraction = false;
         boolean percent = false;
         boolean quantity = false;
         if (grouped) {
-            String inside = parse(false);
+            String inside = parse(false, false);
             if (inside == null || take(CLOSE) == null) return null;
             base = "(" + inside + ")";
         } else {
-            Matcher percentage = take(PERCENTAGE);
-            Matcher chinese = percentage == null ? take(CHINESE_FRACTION) : null;
-            Matcher english = percentage == null && chinese == null ? take(ENGLISH_FRACTION) : null;
-            if (percentage != null) {
+            Matcher mixed = take(MIXED_FRACTION);
+            Matcher percentage = mixed == null ? take(PERCENTAGE) : null;
+            Matcher chinese = mixed == null && percentage == null ? take(CHINESE_FRACTION) : null;
+            Matcher english = mixed == null && percentage == null && chinese == null ? take(ENGLISH_FRACTION) : null;
+            if (mixed != null) {
+                BigInteger whole = new BigInteger(number(mixed.group(1)));
+                BigInteger denominator = new BigInteger(number(mixed.group(2)));
+                BigInteger numerator = new BigInteger(number(mixed.group(3)));
+                if (whole.signum() <= 0 || numerator.signum() <= 0 || numerator.compareTo(denominator) >= 0) return null;
+                base = "(" + whole + "+" + numerator + "/" + denominator + ")";
+                mixedFraction = true;
+                quantity = true;
+            } else if (percentage != null) {
                 base = number(percentage.group(1) == null ? percentage.group(2) : percentage.group(1)) + "%";
                 percent = true;
             } else if (chinese != null) {
@@ -1279,7 +1420,8 @@ final class SpokenFormula {
         if (unit != null && power != null
             && (power.group().endsWith("平方") || power.group().endsWith("立方"))) return null;
         // “A sub 2” and fractional measurements also occur outside formulas.
-        hasMath |= grouped || fraction && unit == null || radical || explicitSubscript || writtenSubscript != null
+        hasMath |= grouped || (fraction || mixedFraction) && unit == null
+            || radical || explicitSubscript || writtenSubscript != null
             || power != null || factorial;
         if (unit != null) {
             hasUnits = true;
