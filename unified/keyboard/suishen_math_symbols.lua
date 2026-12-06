@@ -70,6 +70,7 @@ local number_codes = {
         ten = "shi", hundred = "bai", thousand = "qian", ten_thousand = "wan",
         powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
         two = "liang", point = "dian", fraction = "fenzhi", root = "genhao",
+        open_group = "zuokuohao", close_group = "youkuohao",
         postfix_roots = {depingfanggen = "√", delifanggen = "∛"},
         operators = {
             jia = "+", jian = "−", chengyi = "×", chuyi = "÷", dengyu = "=",
@@ -81,6 +82,7 @@ local number_codes = {
         ten = "ui", hundred = "bd", thousand = "qm", ten_thousand = "wj",
         powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
         two = "ll", point = "dm", fraction = "ffvi", root = "gfhc",
+        open_group = "zokohc", close_group = "yzkohc",
         postfix_roots = {depkfhgf = "√", delifhgf = "∛"},
         operators = {
             jx = "+", jm = "−", igyi = "×", iuyi = "÷", dgyu = "=",
@@ -218,25 +220,42 @@ local function read_number(code, position, spelling)
     return whole .. "." .. table.concat(decimals), next_position
 end
 
-local function read_operand(code, position, spelling)
+local read_expression
+
+local function read_group(code, position, spelling, depth)
+    if depth >= 6 then return end
+    local inner, after = read_expression(code, position + #spelling.open_group, spelling, depth + 1)
+    if inner and starts_with(code, after, spelling.close_group) then
+        return "(" .. inner .. ")", after + #spelling.close_group
+    end
+end
+
+local function read_operand(code, position, spelling, depth)
     local negative = starts_with(code, position, "fu")
     if negative then position = position + 2 end
     local sign = negative and "−" or ""
     local root = starts_with(code, position, spelling.root)
     if root then position = position + #spelling.root end
-    local number, next_position = read_number(code, position, spelling)
+    local grouped = starts_with(code, position, spelling.open_group)
+    local value, next_position
+    if grouped then
+        value, next_position = read_group(code, position, spelling, depth)
+        if not value then return end
+    else
+        value, next_position = read_number(code, position, spelling)
+    end
     if root then
-        if number then return sign .. "√" .. number, next_position, "root" end
+        if value then return sign .. "√" .. value, next_position, "root" end
         return
     end
-    if number and not number:find(".", 1, true) and starts_with(code, next_position, spelling.fraction) then
+    if value and not grouped and not value:find(".", 1, true) and starts_with(code, next_position, spelling.fraction) then
         local numerator, after = read_integer(code, next_position + #spelling.fraction, spelling)
-        if numerator then return sign .. numerator .. "/" .. number, after, "fraction" end
+        if numerator then return sign .. numerator .. "/" .. value, after, "fraction" end
         return
     end
-    local operand = number or code:sub(position, position):match("^[A-Za-z]$")
+    local operand = value or code:sub(position, position):match("^[A-Za-z]$")
     if not operand then return end
-    next_position = number and next_position or position + 1
+    next_position = value and next_position or position + 1
     local radical, root_end = token(code, next_position, spelling.postfix_roots)
     if radical then
         if negative then operand = "(" .. sign .. operand .. ")" end
@@ -247,21 +266,21 @@ local function read_operand(code, position, spelling)
         if not negative then return operand .. script, after, "script" end
         return
     end
-    return sign .. operand, next_position
+    return sign .. operand, next_position, grouped and "group" or nil
 end
 
-local function typed_formula(code, spelling)
-    if #code < 4 or #code > 96 or not code:match("^[A-Za-z][A-Za-z']*[A-Za-z]$") or code:find("''", 1, true) then
-        return
-    end
-    code = code:gsub("'", "")
-    local pieces, position, previous = {}, 1, nil
+read_expression = function(code, position, spelling, depth)
+    local pieces, previous = {}, nil
     local explicit = false
     repeat
-        local text, after, kind = read_operand(code, position, spelling)
+        local text, after, kind = read_operand(code, position, spelling, depth)
         if not text then return end
         local operator, next_position = token(code, after, spelling.operator_codes)
-        if not operator and after <= #code then return end
+        if depth > 0 and relations[operator] then return end
+        if not operator and after <= #code
+            and (depth == 0 or not starts_with(code, after, spelling.close_group)) then
+            return
+        end
         if kind == "fraction" and ((previous and not relations[previous]) or (operator and not relations[operator])) then
             text = "(" .. text .. ")"
         end
@@ -270,7 +289,15 @@ local function typed_formula(code, spelling)
         explicit = explicit or kind ~= nil or relations[operator] == true
         previous, position = operator, next_position
     until not previous
-    if explicit or #pieces > 1 then return table.concat(pieces), explicit end
+    if depth > 0 or explicit or #pieces > 1 then return table.concat(pieces), position, explicit end
+end
+
+local function typed_formula(code, spelling)
+    if #code < 4 or #code > 96 or not code:match("^[A-Za-z][A-Za-z']*[A-Za-z]$") or code:find("''", 1, true) then
+        return
+    end
+    local expression, _, explicit = read_expression(code:gsub("'", ""), 1, spelling, 0)
+    return expression, explicit
 end
 
 local function formula_input(context, code, env)

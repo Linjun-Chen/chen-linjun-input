@@ -1,0 +1,55 @@
+# group	Pinyin syllables (|literal| for Latin keys)	Expected text
+touch-power	zuo kuo hao san jia wu you kuo hao de ping fang	(3+5)²
+touch-power	zuo kuo hao fu san you kuo hao de ping fang deng yu jiu	(−3)²=9
+touch-roots	gen hao zuo kuo hao shi liu jia jiu you kuo hao	√(16+9)
+touch-roots	zuo kuo hao san shi jian san you kuo hao de li fang gen	∛(30−3)
+touch-scope	san cheng yi zuo kuo hao si jia wu you kuo hao deng yu er shi qi	3×(4+5)=27
+touch-scope	zuo kuo hao wu jia er you kuo hao chu yi zuo kuo hao san jian yi you kuo hao	(5+2)÷(3−1)
+touch-scope	zuo kuo hao |x| jia yi you kuo hao de ping fang deng yu si	(x+1)²=4
+touch-nesting	zuo kuo hao er cheng yi zuo kuo hao san jia wu you kuo hao you kuo hao	(2×(3+5))
+scope	zuo kuo hao san jia wu you kuo hao	(3+5)
+scope	zuo kuo hao san you kuo hao	(3)
+power	zuo kuo hao er jia san you kuo hao de fu er ci fang	(2+3)⁻²
+power	zuo kuo hao yi dian wu jia er dian wu you kuo hao de li fang	(1.5+2.5)³
+power	zuo kuo hao |y| jian wu you kuo hao de liu ci mi	(y−5)⁶
+power	zuo kuo hao er jia san you kuo hao de ling ci fang deng yu yi	(2+3)⁰=1
+power	zuo kuo hao ba jian er you kuo hao de shi ci fang	(8−2)¹⁰
+roots	zuo kuo hao er shi qi you kuo hao de li fang gen	∛(27)
+roots	zuo kuo hao qi jia jiu you kuo hao de ping fang gen deng yu si	√(7+9)=4
+roots	gen hao zuo kuo hao jiu fen zhi si you kuo hao	√(4/9)
+roots	fu gen hao zuo kuo hao liu shi si you kuo hao	−√(64)
+scope	zuo kuo hao shi fen zhi san jia shi fen zhi qi you kuo hao deng yu yi	((3/10)+(7/10))=1
+scope	zuo kuo hao yi bai jia san shi you kuo hao cheng yi er	(100+30)×2
+scope	zuo kuo hao san jia wu you kuo hao xiao yu jiu	(3+5)<9
+scope	zuo kuo hao liang qian chu yi er you kuo hao deng yu yi qian	(2000÷2)=1000
+scope	zuo kuo hao er cheng yi |z| you kuo hao jian yi	(2×z)−1
+scope	fu zuo kuo hao er jia san you kuo hao deng yu fu wu	−(2+3)=−5
+scope	zuo kuo hao yi jia er you kuo hao cheng yi zuo kuo hao si jian er you kuo hao	(1+2)×(4−2)
+nesting	gen hao zuo kuo hao zuo kuo hao wu jian yi you kuo hao de ping fang you kuo hao deng yu si	√((5−1)²)=4
+nesting	zuo kuo hao zuo kuo hao yi jia er you kuo hao cheng yi si you kuo hao de ping fang	((1+2)×4)²
+nesting	zuo kuo hao fu zuo kuo hao yi jia er you kuo hao you kuo hao de ping fang	(−(1+2))²
+nesting	zuo kuo hao er jia zuo kuo hao san cheng yi si you kuo hao you kuo hao jian qi	(2+(3×4))−7
+nesting	zuo kuo hao yi jia zuo kuo hao er jia zuo kuo hao san jia si you kuo hao you kuo hao you kuo hao	(1+(2+(3+4)))
+touch-guard	zuo kuo hao san jia wu	-
+touch-guard	san jia wu you kuo hao	-
+touch-guard	zuo kuo hao you kuo hao	-
+touch-guard	zuo kuo hao san you kuo hao de ping	-
+touch-guard	wo yao shu ru zuo kuo hao	-
+guard	zuo kuo hao san jia you kuo hao	-
+guard	zuo kuo hao san deng yu san you kuo hao de ping fang	-
+guard	zuo kuo hao san jia wu you kuo hao you kuo hao	-
+guard	zuo kuo hao zuo kuo hao san jia wu you kuo hao	-
+guard	zuo kuo hao san you kuo hao wu	-
+guard	zuo kuo hao san jia wu you kuo hao deng yu	-
+guard	zuo kuo hao san jia wu you kuo hao jia you kuo hao	-
+guard	zuo kuo hao yi bai san jia er you kuo hao	-
+guard	yong zuo kuo hao he you kuo hao	-
+guard	kuo hao li mian de ping fang	-
+guard	zuo kuo hao	-
+guard	you kuo hao	-
+guard	gen hao	-
+guard	ping fang	-
+guard	zuo kuo hao zhong wen you kuo hao	-
+guard	wo xiang ba shuo ming fang zai kuo hao li	-
+guard	zuo kuo hao san jia wu you kuo hao de ping fang mi	-
+guard	zuo kuo hao zuo kuo hao zuo kuo hao zuo kuo hao zuo kuo hao zuo kuo hao zuo kuo hao san you kuo hao you kuo hao you kuo hao you kuo hao you kuo hao you kuo hao you kuo hao	-
