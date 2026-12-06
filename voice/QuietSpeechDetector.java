@@ -44,7 +44,7 @@ final class QuietSpeechDetector {
         var vad = new Vad(assets, config);
         try {
             // Amplify only the detector's input. The original PCM remains available for recognition.
-            float gain = (float) Math.min(8.0, Math.max(1.0, 0.022 / peakRms));
+            float gain = detectorGain(pcm, length, peakRms);
             double minRms = Math.max(MIN_RMS, peakRms * 0.07);
             double minPower = WINDOW * minRms * minRms;
             float[] frame = new float[WINDOW];
@@ -69,5 +69,25 @@ final class QuietSpeechDetector {
         } finally {
             vad.release();
         }
+    }
+
+    private static float detectorGain(float[] pcm, int length, double peakRms) {
+        float usualGain = (float) Math.min(8.0, Math.max(1.0, 0.022 / peakRms));
+        float quietGain = (float) Math.min(9.0, Math.max(1.0, 0.029 / peakRms));
+        if (quietGain <= usualGain) return usualGain;
+
+        // Require quieter gaps before using the extra gain. A steady background can
+        // otherwise become speech-like to the detector after amplification.
+        int quietWindowsNeeded = (length / WINDOW + 4) / 5;
+        double quietPower = WINDOW * peakRms * peakRms / 64;
+        for (int offset = 0; offset + WINDOW <= length; offset += WINDOW) {
+            double power = 0;
+            for (int i = offset; i < offset + WINDOW; i++) {
+                float sample = pcm[i];
+                power += sample * sample;
+            }
+            if (power <= quietPower && --quietWindowsNeeded == 0) return quietGain;
+        }
+        return usualGain;
     }
 }
