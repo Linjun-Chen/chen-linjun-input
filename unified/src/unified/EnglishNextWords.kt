@@ -23,20 +23,25 @@ internal class EnglishNextWords(reader: BufferedReader) {
         val tokens = suffix.groupValues[1].split(SPACE)
         // The first token can be a fragment if the editor clipped the text.
         val first = if (suffix.range.first == 0 && !atStart) 1 else 0
-        val words = LinkedHashSet<String>(3)
-        for (offset in first until tokens.size) {
-            val matches = predictions[tokens.subList(offset, tokens.size).joinToString(" ")] ?: continue
-            for (word in matches.splitToSequence('\t')) {
-                words.add(word)
-                if (words.size == 3) break
+        val contexts = sequence {
+            if (atStart && OPENING.matches(text.substring(0, suffix.range.first))) {
+                yield("^ " + tokens.joinToString(" "))
             }
-            if (words.size == 3) break
+            for (offset in first until tokens.size) {
+                yield(tokens.subList(offset, tokens.size).joinToString(" "))
+            }
         }
-        return words.map { if (it == "i" || it.startsWith("i'")) "I" + it.drop(1) else it }
+        return contexts.mapNotNull(predictions::get)
+            .flatMap { it.splitToSequence('\t') }
+            .distinct()
+            .take(3)
+            .map { if (it == "i" || it.startsWith("i'")) "I" + it.drop(1) else it }
+            .toList()
     }
 
     companion object {
         private const val TOKEN = "[a-z]+(?:'[a-z]+)?"
+        private val OPENING = Regex("[ \\t\"“‘(]*")
         private val SPACE = Regex("[ \t]+")
         private val END_WORDS = Regex("(?<![\\p{L}\\p{N}'@./_-])((?:$TOKEN[ \t]+){0,3}$TOKEN)[ \t]*\\z")
     }

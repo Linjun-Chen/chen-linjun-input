@@ -19,9 +19,12 @@ SOURCE = "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.t
 CORPUS_SHA = "00e8f4618f4eadc799a55956af237ed70fdcbd7163151c81711971d71ef40302"
 TOKEN = re.compile(r"(?<![\w'’@./-])[a-z]+(?:'[a-z]+)?(?![\w'’@/_-])")
 WHITESPACE = re.compile(r"[ \t]+")
+OPENING = re.compile(r"""[ \t"“‘(]*""")
 MAX_CONTEXT = 4
 FOLD_SEED = b"suishen-english-fold-v1:"
 ROW_LIMITS = (10_000, 85_000, 80_000, 30_000)
+ADDED_CONTEXT_LIMITS = (5_000, 35_000, 65_000, 60_000)
+OPENING_LIMITS = (1_000, 8_000, 16_000, 23_000)
 MIN_CONTINUATIONS = 2
 MIN_CONTEXT_MASS = 5
 MIN_WORD_FREQUENCY = 10
@@ -62,6 +65,7 @@ def partition(key):
 
 def tally(export):
     counts = [defaultdict(Counter) for _ in range(MAX_CONTEXT)]
+    openings = [defaultdict(Counter) for _ in range(MAX_CONTEXT)]
     seen = set()
     vocabulary = Counter()
     for _, text in sentences(export):
@@ -75,7 +79,12 @@ def tally(export):
             for index in range(1, len(phrase)):
                 for size in range(1, min(index, MAX_CONTEXT) + 1):
                     counts[size - 1][phrase[index - size:index]][phrase[index]] += 1
-    return counts, vocabulary, len(seen)
+        first_match = TOKEN.search(text)
+        if first_match and OPENING.fullmatch(text[:first_match.start()]):
+            first = phrases[0]
+            for index in range(1, min(len(first), MAX_CONTEXT + 1)):
+                openings[index - 1][first[:index]][first[index]] += 1
+    return counts, openings, vocabulary, len(seen)
 
 
 def read_table(raw):
@@ -116,6 +125,50 @@ def ranked_table(counts, vocabulary, baseline):
     return result
 
 
+def choices_for_suffixes(table, context):
+    return tuple(dict.fromkeys(
+        word for offset in range(len(context)) for word in table.get(context[offset:], ())
+    ))[:3]
+
+
+def rank_with_prior(options, prior, fallback, vocabulary, minimum, strength):
+    choices = set(fallback)
+    choices.update(word for word, count in options.items()
+                   if count >= minimum and vocabulary[word] >= MIN_WORD_FREQUENCY)
+    mass = sum(prior.values())
+    return tuple(sorted(choices, key=lambda word: (
+        -(options[word] + (strength * prior.get(word, 0) / mass if mass else 0)), word
+    ))[:3])
+
+
+def add_contexts(table, counts, openings, vocabulary):
+    # Add contexts with repeated evidence and let existing shorter matches
+    # contribute when the new phrases have few examples.
+    for index, (contexts, limit) in enumerate(zip(counts, ADDED_CONTEXT_LIMITS, strict=True)):
+        eligible = ((-strongest, context) for context, options in contexts.items()
+                    if context not in table and (strongest := max(options.values())) >= 3)
+        for _, context in heapq.nsmallest(limit, eligible):
+            suffix = context[1:]
+            prior = counts[index - 1].get(suffix, {}) if index else {}
+            fallback = choices_for_suffixes(table, suffix)
+            ranked = rank_with_prior(contexts[context], prior, fallback, vocabulary, 2, 10)
+            if ranked:
+                table[context] = ranked
+
+    curated = {tuple(phrase.split()) for phrase in FORMULAS}
+    for index, (contexts, limit) in enumerate(zip(openings, OPENING_LIMITS, strict=True)):
+        eligible = ((-mass, context) for context, options in contexts.items()
+                    if max(options.values()) >= 3 and (mass := sum(options.values())) >= 7)
+        for _, context in heapq.nsmallest(limit, eligible):
+            if context in curated:
+                continue
+            fallback = choices_for_suffixes(table, context)
+            ranked = rank_with_prior(contexts[context], counts[index].get(context, {}),
+                                    fallback, vocabulary, 3, 14)
+            if ranked and ranked != fallback:
+                table[("^", *context)] = ranked
+
+
 def table_bytes(table):
     rows = (" ".join(context) + "\t" + "\t".join(words) for context, words in table.items())
     return (
@@ -132,8 +185,9 @@ def main():
     args = parser.parse_args()
     verify(args.corpus, CORPUS_SHA)
     baseline = read_table((HERE / "keyboard/english_next.tsv").read_bytes())
-    counts, vocabulary, sentence_count = tally(args.corpus)
+    counts, openings, vocabulary, sentence_count = tally(args.corpus)
     table = ranked_table(counts, vocabulary, baseline)
+    add_contexts(table, counts, openings, vocabulary)
     with args.output.open("xb") as output:
         output.write(table_bytes(table))
     print(f"{sentence_count} training sentences; {len(table)} contexts; SHA-256 {digest(args.output)}")

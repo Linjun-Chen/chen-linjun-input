@@ -12,6 +12,9 @@ fun main() {
         yes	i	i'm
         world	peace
         good	day
+        ^ just in	case
+        just in	time	case
+        in	the
     """.trimIndent()
     val next = EnglishNextWords(table.reader().buffered())
     fun expect(before: String, vararg words: String, after: String = "", atStart: Boolean = true) {
@@ -43,5 +46,11 @@ fun main() {
     expect("good", atStart = false)
     expect("good.")
     expect(" ")
-    println("25 continuation parsing and ranking checks passed")
+    expect("Just in ", "case", "time", "the")
+    expect("  “Just in", "case", "time", "the")
+    expect("I got here just in ", "time", "case", "the")
+    expect("Earlier. Just in", "time", "case", "the")
+    expect("Just in", "the", atStart = false)
+    expect("Just in", after = "@example")
+    println("31 continuation parsing and ranking checks passed")
 }
