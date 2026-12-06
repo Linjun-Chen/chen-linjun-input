@@ -34,6 +34,7 @@ local platform_names = { docker = "Docker", redis = "Redis" }
 local platform_suffixes = {
     baogao = true, banben = true, jingxiang = true, peizhi = true, wendang = true,
 }
+local convert_codes = { full = "zhuancheng", flypy = "vrig" }
 local formats = { csv = true, json = true, sql = true, yaml = true }
 local by_initial = {}
 
@@ -55,11 +56,18 @@ end
 
 function M.init(env)
     env.translator = Component.ScriptTranslator(env.engine, "suishen_mixed_span", "script_translator")
+    env.full = env.engine.schema.schema_id == "rime_ice"
 end
 
-local function find_terms(raw)
+local function uppercase_boundary(raw, first, last)
+    return (first == 1 or not raw:sub(first - 1, first - 1):match("[A-Z]"))
+        and not raw:sub(last + 1, last + 1):match("[A-Z]")
+end
+
+local function find_terms(raw, full)
     local terms, lower = {}, raw:lower()
     for first = 1, #raw do
+        local group_start = #terms + 1
         local group = by_initial[lower:sub(first, first)]
         if group then
             for _, term in ipairs(group) do
@@ -70,7 +78,10 @@ local function find_terms(raw)
                     -- Only a pair of explicit apostrophes marks a Latin boundary.
                     local delimited = first > 1 and last < #raw
                         and raw:sub(first - 1, first - 1) == "'" and raw:sub(last + 1, last + 1) == "'"
-                    if #typed >= 3 or typed == term.casing or delimited then
+                    local marked = delimited or
+                        (typed:match("[A-Z]") and uppercase_boundary(raw, first, last))
+                    if (full and (#typed >= 3 or typed == term.casing or delimited))
+                        or (not full and marked) then
                         terms[#terms + 1] = {
                             first = first, last = last, code = term.code,
                             text = term.casing or typed, delimited = delimited,
@@ -79,11 +90,22 @@ local function find_terms(raw)
                 end
             end
         end
+        if not full and raw:sub(first, first):match("[A-Z]")
+            and (first == 1 or not raw:sub(first - 1, first - 1):match("[A-Z]")) then
+            -- A capital run has explicit edges even if its acronym is new.
+            local token = raw:sub(first):match("^[A-Z][A-Z]+")
+            local known = terms[group_start]
+            if token and (not known or known.last ~= first + #token - 1) then
+                table.insert(terms, group_start, {
+                    first = first, last = first + #token - 1, code = token:lower(), text = token,
+                })
+            end
+        end
     end
     return terms
 end
 
-function M.read_chinese(translator, code, compare_spelling)
+function M.read_chinese(translator, code, compare_spelling, expected_length)
     local segment = Segment(0, #code)
     segment.tags = Set({"abc"})
     local translation = translator:query(code, segment)
@@ -94,14 +116,31 @@ function M.read_chinese(translator, code, compare_spelling)
         -- A complete span must account for the literal syllables. Do not grab a
         -- prefix, a corrected spelling, or a sentence guessed from initials.
         if cand._end == #code and (not compare_spelling or cand.comment:gsub("[' ]", "") == spelling)
+            and (not expected_length or utf8.len(cand.text) == expected_length)
             and cand.text ~= "" and not cand.text:find("[%z\1-\127]") then
             return cand.text
         end
     end
 end
 
-local function build_candidate(raw, translator)
-    local terms = find_terms(raw)
+local function xiaohe_length(code)
+    local length = 0
+    for piece in code:gmatch("[^']+") do
+        if #piece % 2 ~= 0 then return end
+        length = length + #piece // 2
+    end
+    return length > 0 and length or nil
+end
+
+local function read_span(translator, code, full)
+    if code:find("[A-Z]") then return end
+    if full then return M.read_chinese(translator, code, true) end
+    local length = xiaohe_length(code)
+    if length then return M.read_chinese(translator, code, false, length) end
+end
+
+local function build_candidate(raw, translator, full)
+    local terms = find_terms(raw, full)
     if #terms == 0 or #terms > 12 then return end
     local readings = {}
     local function slice(first, last)
@@ -112,7 +151,7 @@ local function build_candidate(raw, translator)
         local code = slice(first, last)
         if code == "" then return "" end
         if readings[code] == nil then
-            readings[code] = not code:find("[A-Z]") and M.read_chinese(translator, code, true) or false
+            readings[code] = read_span(translator, code, full) or false
         end
         return readings[code] or nil
     end
@@ -123,7 +162,8 @@ local function build_candidate(raw, translator)
             service_suffixes[slice(following.last + 1, #raw)] then
             return "重启"
         end
-        if code == "zhuancheng" and before and before.code ~= following.code and
+        local convert_code = full and convert_codes.full or convert_codes.flypy
+        if code == convert_code and before and before.code ~= following.code and
             formats[before.code] and formats[following.code] then
             return "转成"
         end
@@ -174,7 +214,7 @@ local function build_candidate(raw, translator)
     if text then
         -- A fully spelled Chinese reading has priority over an ambiguous
         -- lowercase match, for example a-pi inside a longer Chinese sentence.
-        local chinese_first = not delimited and span(1, #raw) ~= nil
+        local chinese_first = (not full or not delimited) and span(1, #raw) ~= nil
         if chinese_first then
             local prefix, suffix = text:match("^([^ ]+) .+ ([^ ]+)$")
             -- Avoid suggesting a term made out of a common syllable and the
@@ -193,8 +233,9 @@ function M.func(input, env)
     local candidate, literal, preserve_first
     if env.translator and segment and segment.start == 0 and segment._end == #raw
         and segment:has_tag("abc") and ctx.caret_pos == #raw
-        and #raw >= 5 and #raw <= 64 and raw:match("^[A-Za-z][A-Za-z']+$") then
-        local text, chinese_first, literal_text = build_candidate(raw, env.translator)
+        and #raw >= 5 and #raw <= 64 and raw:match("^[A-Za-z][A-Za-z']+$")
+        and (env.full or raw:find("[A-Z']")) then
+        local text, chinese_first, literal_text = build_candidate(raw, env.translator, env.full)
         if text then
             preserve_first = chinese_first
             candidate = Candidate("suishen_inline_mixed", 0, #raw, text, "")

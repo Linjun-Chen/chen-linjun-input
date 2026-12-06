@@ -142,8 +142,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10125"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.125"'),
+        ("versionCode = 20261101", "versionCode = 10126"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.126"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -2000,6 +2000,7 @@ def install_flypy(ice, profile):
     save(profile / "double_pinyin_flypy.custom.yaml", '''patch:
   "engine/filters/+":
     - lua_filter@*suishen_sentence_alternatives
+    - lua_filter@*suishen_inline_mixed
     - lua_filter@*suishen_candidate_origin
     - lua_filter@*suishen_math_symbols
     - lua_filter@*suishen_privacy

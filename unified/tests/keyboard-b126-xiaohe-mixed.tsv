@@ -1,0 +1,91 @@
+scheme	kind	keys	expected
+xiaohe	dev	qkanvlAPK	请安装 APK
+xiaohe	dev	ysGitHubgrliddma	用 GitHub 管理代码
+xiaohe	dev	baJSONvrigCSV	把 JSON 转成 CSV
+xiaohe	dev	jmiaCPUwfduheGPUwfdu	检查 CPU 温度和 GPU 温度
+xiaohe	dev	qktijnPR	请提交 PR
+xiaohe	dev	fuviURLdcwfdh	复制 URL 到文档
+xiaohe	dev	uuxpDockerbuuuuomk	书写 Docker 部署说明
+xiaohe	dev	qtrfFPGAybjn	确认 FPGA 引脚
+xiaohe	dev	vege'api'cowu	这个 API 错误
+xiaohe	dev	dakdAndroidStudioxlmu	打开 Android Studio 项目
+xiaohe	dev	USBtnuiyiqids	USB 调试已启动
+xiaohe	dev	xxzd'pdf'hzdakd	下载 PDF 后打开
+xiaohe	acronym	dciuPDFbcgc	导出 PDF 报告
+xiaohe	marked	qkiakj'csv'fujm	请查看 CSV 附件
+xiaohe	acronym	fuviURLdcbwwhlu	复制 URL 到备忘录
+xiaohe	acronym	ggxbDNSpwvi	更新 DNS 配置
+xiaohe	acronym	xqfuUIpdbj	修复 UI 排版
+xiaohe	acronym	grliSSHmiyc	管理 SSH 密钥
+xiaohe	acronym	xqfuVPNlmjp	修复 VPN 连接
+xiaohe	acronym	jmiaGPSdkww	检查 GPS 定位
+xiaohe	acronym	wfjmIDyzwu	文件 ID 有误
+xiaohe	acronym	bclqUTFzifu	保留 UTF 字符
+xiaohe	acronym	dakdHTMLwfjm	打开 HTML 文件
+xiaohe	acronym	ffxiASRrivi	分析 ASR 日志
+xiaohe	acronym	iuliOCRjpgo	处理 OCR 结果
+xiaohe	acronym	jmiaOCRvyqtlv	检查 OCR 准确率
+xiaohe	acronym	uuruSQLyuju	输入 SQL 语句
+xiaohe	acronym	anvlSDKhzceui	安装 SDK 后测试
+xiaohe	acronym	qkjmiaAPKbjbf	请检查 APK 版本
+xiaohe	acronym	xxzdRAMceuigsju	下载 RAM 测试工具
+xiaohe	acronym	duquYAMLpwvi	读取 YAML 配置
+xiaohe	acronym	iruuUSBuuju	传输 USB 数据
+xiaohe	name	qkyyxkPythonjnbf	请运行 Python 脚本
+xiaohe	name	dakdExcelgszobu	打开 Excel 工作簿
+xiaohe	name	bmjiMarkdownwfdh	编辑 Markdown 文档
+xiaohe	name	baGoogleDrivejxdcuzch	把 Google Drive 加到收藏
+xiaohe	name	qbziceuiVSCodekovj	亲自测试 VS Code 扩展
+xiaohe	name	bofhChromeyemm	播放 Chrome 页面
+xiaohe	name	tsbuGitLabchku	同步 GitLab 仓库
+xiaohe	name	bmyiKotlinddma	编译 Kotlin 代码
+xiaohe	name	anvlLinuxxits	安装 Linux 系统
+xiaohe	name	xphcGitHubIssuebnti	写好 GitHub Issue 标题
+xiaohe	name	anvlGradlehzvsqi	安装 Gradle 后重启
+xiaohe	name	jmiaNginxrivi	检查 Nginx 日志
+xiaohe	name	zdWindowsuhyyxk	在 Windows 上运行
+xiaohe	name	xqfuRedislmjp	修复 Redis 连接
+xiaohe	name	llgeDockerrsqi	两个 Docker 容器
+xiaohe	new-token	iuliFFTuuju	处理 FFT 数据
+xiaohe	new-token	duquIIRxiuu	读取 IIR 系数
+xiaohe	new-token	ggxbFPGAgsig	更新 FPGA 工程
+xiaohe	new-token	xqliUARTjpkz	修理 UART 接口
+xiaohe	new-token	jxzdONNXmoxk	加载 ONNX 模型
+xiaohe	new-token	qtrfRMSvi	确认 RMS 值
+xiaohe	new-token	anvlGCCgsju	安装 GCC 工具
+xiaohe	new-token	jmiaLBAdivi	检查 LBA 地址
+xiaohe	new-token	fuviSKUbmhc	复制 SKU 编号
+xiaohe	new-token	bijnCPIvibn	比较 CPI 指标
+xiaohe	new-token	zsjpGDPuuju	总结 GDP 数据
+xiaohe	new-token	jmiaHDMIjpkz	检查 HDMI 接口
+xiaohe	new-token	ggxbIEEEbnvy	更新 IEEE 标准
+xiaohe	new-token	jiluROIjpgo	记录 ROI 结果
+xiaohe	new-token	uzjiEEGxbhc	收集 EEG 信号
+xiaohe	new-token	cyiuDCTxiuu	存储 DCT 系数
+xiaohe	marked	ggxb'json'dvxl	更新 JSON 对象
+xiaohe	marked	wjig'ui'ueji	完成 UI 设计
+xiaohe	marked	jmia'dns'jpxi	检查 DNS 解析
+xiaohe	marked	qtrf'github'tsvi	确认 github 通知
+xiaohe	marked	xqgd'npm'bjbf	修改 npm 版本
+xiaohe	position	HTTPqkqqicui	HTTP 请求超时
+xiaohe	position	GPUjisryiwjig	GPU 计算已完成
+xiaohe	position	qkdakdAndroidStudio	请打开 Android Studio
+xiaohe	position	qklmjpUSB	请连接 USB
+xiaohe	position	xqgdCSS	修改 CSS
+xiaohe	position	SDKwfdhyiggxb	SDK 文档已更新
+xiaohe	multi	qkbaPDFheCSVdzfagold	请把 PDF 和 CSV 都发过来
+xiaohe	multi	ysPythonduquJSONwfjm	用 Python 读取 JSON 文件
+xiaohe	multi	jmiaDNSheVPNpwvi	检查 DNS 和 VPN 配置
+xiaohe	multi	bijnCPUheGPUdehcui	比较 CPU 和 GPU 的耗时
+xiaohe	multi	baGitHublmjpcydcGoogleDrive	把 GitHub 链接存到 Google Drive
+xiaohe	multi	zdWindowsuhceuiSDK	在 Windows 上测试 SDK
+xiaohe	multi	qkjmiaFPGAheUARTdelmjp	请检查 FPGA 和 UART 的连接
+xiaohe	shorthand-control	AI	AI
+xiaohe	shorthand-control	USB	USB
+xiaohe	shorthand-control	JSON	JSON
+xiaohe	shorthand-control	GitHub	GitHub
+xiaohe	shorthand-control	ahpudl	安排单
+xiaohe	shorthand-control	ni'hc'ma	你好吗
+xiaohe	shorthand-control	depkfh	²
+xiaohe	shorthand-control	cvui	测试
+xiaohe	shorthand-control	uuju	数据
