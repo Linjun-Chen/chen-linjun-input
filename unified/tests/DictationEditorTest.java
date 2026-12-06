@@ -31,7 +31,7 @@ public final class DictationEditorTest {
         verbatimRequests();
         misheardOperators();
         fractionSpeechReview();
-        compoundFractionSuggestions();
+        compoundFormulaSuggestions();
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
@@ -349,7 +349,7 @@ public final class DictationEditorTest {
         }
     }
 
-    private static void compoundFractionSuggestions() {
+    private static void compoundFormulaSuggestions() {
         for (String[] example : new String[][] {
             {"七分之九等于七分之六加三的和等于一又七分之二。", "9/7=(6+3)/7=(1+2/7)"},
             {"三分之二等于三乘五的积分，之二乘五的积等于十五分之十。", "2/3=(2×5)/(3×5)=10/15"},
@@ -364,7 +364,10 @@ public final class DictationEditorTest {
             {"三乘二，再乘二乘四乘五的积等于二百四十。", "3×2×(2×4×5)=240"},
             {"四乘五乘六的积分之一等于一百二十分之一。", "1/(4×5×6)=1/120"},
             {"五分之三等于五乘四分之三乘四等于二十分之十二。", "3/5=(3×4)/(5×4)=12/20"},
-            {"十六乘十六分之六十四等于四分之一。", "64/(16×16)=1/4"}
+            {"十六乘十六分之六十四等于四分之一。", "64/(16×16)=1/4"},
+            {"108除以10加2的和等于三的平方等于9。", "108÷(10+2)=3²=9"},
+            {"四除以六加十的和等于二的负二次方等于四分之一。", "4÷(6+10)=2⁻²=1/4"},
+            {"四十五除以二加三的和等于左括号负三右括号的平方等于九。", "45÷(2+3)=(−3)²=9"}
         }) {
             DictationEditor.Draft review = DictationEditor.draft(example[0], null, "", true);
             same("compound formula keeps the raw transcript", example[0], review.raw);
@@ -383,7 +386,10 @@ public final class DictationEditorTest {
             "六加二的和乘四加五的和大于二十一。",
             "六加二的和加四加五的和等于十七厘米。",
             "照抄原文，六加二的和加四加五的和等于十七。",
-            "三乘二，再乘二乘四乘五的积等于。"
+            "三乘二，再乘二乘四乘五的积等于。",
+            "108除以10加2的和等于三的平方等于8。",
+            "六除以二加四的和等于零的零次方等于一。",
+            "六除以二加四的和等于零的负一次方等于一。"
         }) {
             DictationEditor.Draft review = DictationEditor.draft(control, null, "", true);
             same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);

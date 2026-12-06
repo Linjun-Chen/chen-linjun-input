@@ -1317,6 +1317,8 @@ final class SpokenFormula {
     }
 
     private static final class ExactValue {
+        private static final int MAX_POWER_DIGITS = 4096;
+
         final BigDecimal numerator;
         final BigDecimal denominator;
 
@@ -1327,6 +1329,19 @@ final class SpokenFormula {
 
         boolean sameValue(ExactValue other) {
             return numerator.multiply(other.denominator).compareTo(other.numerator.multiply(denominator)) == 0;
+        }
+
+        ExactValue power(int exponent, boolean reciprocal) {
+            if (numerator.signum() == 0 && (reciprocal || exponent == 0)) return null;
+            if (exponent == 0) return new ExactValue(BigDecimal.ONE, BigDecimal.ONE);
+            // Bound both components before allocating a potentially very large power.
+            int size = Math.max(Math.max(numerator.precision(), numerator.scale()),
+                Math.max(denominator.precision(), denominator.scale()));
+            if (size > MAX_POWER_DIGITS / exponent) return null;
+            BigDecimal poweredNumerator = numerator.pow(exponent);
+            BigDecimal poweredDenominator = denominator.pow(exponent);
+            return reciprocal ? new ExactValue(poweredDenominator, poweredNumerator)
+                : new ExactValue(poweredNumerator, poweredDenominator);
         }
 
         ExactValue apply(char operator, ExactValue right) {
@@ -1390,7 +1405,25 @@ final class SpokenFormula {
                 at = decimal.end();
                 value = new ExactValue(new BigDecimal(decimal.group()), BigDecimal.ONE);
             }
-            return negative ? new ExactValue(value.numerator.negate(), value.denominator) : value;
+            value = power(value);
+            // Apply the leading minus after the power. A parenthesized sign is part of the base.
+            if (value == null || !negative) return value;
+            return new ExactValue(value.numerator.negate(), value.denominator);
+        }
+
+        private ExactValue power(ExactValue base) {
+            boolean reciprocal = take('⁻');
+            int exponent = 0;
+            int digits = 0;
+            while (at < formula.length()) {
+                int digit = SUPERSCRIPTS.indexOf(formula.charAt(at));
+                if (digit < 0) break;
+                if (++digits > 2) return null;
+                exponent = 10 * exponent + digit;
+                at++;
+            }
+            if (digits == 0) return reciprocal ? null : base;
+            return base.power(exponent, reciprocal);
         }
 
         private boolean take(char token) {
