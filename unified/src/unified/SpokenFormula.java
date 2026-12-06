@@ -11,6 +11,7 @@ import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
+import java.util.function.Function;
 import java.util.regex.Matcher;
 import java.util.regex.Pattern;
 
@@ -104,6 +105,8 @@ final class SpokenFormula {
         "(?<![" + REVIEW_NUMBER_CHARS + "])[2-9]1[1-9](?![" + REVIEW_NUMBER_CHARS + "])");
     private static final Pattern SPOKEN_TENS = Pattern.compile(
         "(?<![" + REVIEW_NUMBER_CHARS + "])[二三四五六七八九]十[一二三四五六七八九](?![" + REVIEW_NUMBER_CHARS + "])");
+    private static final Pattern SPOKEN_HUNDREDS = Pattern.compile(
+        "(?<![" + REVIEW_NUMBER_CHARS + "])[二两三四五六七八九]百一?十[一二三四五六七八九](?![" + REVIEW_NUMBER_CHARS + "])");
     private static final Pattern MALFORMED_NUMBER = Pattern.compile("(?<![" + REVIEW_NUMBER_CHARS
         + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])"
         + "|(乘以)(?=[ \\t　]*(?:等[于於]|[=＝]))");
@@ -507,7 +510,7 @@ final class SpokenFormula {
                 && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find()) return true;
         GroupedMultiplication grouped = groupedMultiplication(raw);
         return grouped != null && grouped.needsNumberReview() || reviewNumericEquation(raw, formatted) != null
-            || compoundFormula(formatted, true) != null;
+            || compoundFormula(formatted, true) != null || boundaryNumberReview(formatted) != null;
     }
 
     static boolean canRecheckMultiplier(String raw, String formatted) {
@@ -559,6 +562,8 @@ final class SpokenFormula {
         if (equation != null) return equation.confirm(formatted, original);
         VoicePhraseHints.Change compound = compoundFormula(formatted, true);
         if (compound != null) return confirmCompoundNumbers(compound, original);
+        VoicePhraseHints.Change boundary = boundaryNumberReview(formatted);
+        if (boundary != null) return confirmBoundaryNumbers(boundary, original);
         String heard = formatExpression(original);
         if (heard.equals(original)) return null;
         Matcher given = NUMERIC_VALUE.matcher(formatted);
@@ -1090,10 +1095,17 @@ final class SpokenFormula {
             }
         }
         VoicePhraseHints.Change compound = suggestCompoundFormula(text);
-        return compound == null ? suggestFormulaBoundary(text) : compound;
+        if (compound != null) return compound;
+        VoicePhraseHints.Change boundary = formulaBoundary(text);
+        return boundary == null || INSERTED_ONE.matcher(boundary.before).find() ? null : boundary;
     }
 
-    private static VoicePhraseHints.Change suggestFormulaBoundary(String text) {
+    private static VoicePhraseHints.Change boundaryNumberReview(String text) {
+        VoicePhraseHints.Change boundary = formulaBoundary(text);
+        return boundary != null && INSERTED_ONE.matcher(boundary.before).find() ? boundary : null;
+    }
+
+    private static VoicePhraseHints.Change formulaBoundary(String text) {
         if (LITERAL_NOTE.matcher(text).find()) return null;
         Matcher heading = HEADING.matcher(text);
         boolean labeled = heading.find();
@@ -1165,27 +1177,50 @@ final class SpokenFormula {
         if (alternate == null) alternate = compoundFormula(spoken, true);
         if (alternate == null) return null;
         if (primary.spelling.equals(alternate.spelling)) return primary;
+        return confirmHeardTens(primary, alternate, spoken, reading -> compoundFormula(reading, true));
+    }
+
+    private static VoicePhraseHints.Change confirmBoundaryNumbers(VoicePhraseHints.Change primary, String spoken) {
+        VoicePhraseHints.Change alternate = formulaBoundary(spoken);
+        if (alternate == null) return null;
+        if (primary.spelling.equals(alternate.spelling)) {
+            // Repeated Arabic digits are not independent evidence for their place value.
+            Matcher digits = INSERTED_ONE.matcher(primary.spelling);
+            if (!digits.find()) return null;
+            String suspect = digits.group();
+            if (digits.find()) return null;
+            Matcher spelled = SPOKEN_HUNDREDS.matcher(alternate.before);
+            while (spelled.find()) {
+                if (suspect.equals(number(spelled.group()))) return primary;
+            }
+            return null;
+        }
+        return confirmHeardTens(primary, alternate, spoken, SpokenFormula::formulaBoundary);
+    }
+
+    private static VoicePhraseHints.Change confirmHeardTens(VoicePhraseHints.Change primary,
+            VoicePhraseHints.Change alternate, String spoken, Function<String, VoicePhraseHints.Change> parse) {
         // The complete formula must agree, with at most one spurious 1 in a spoken tens value.
         Matcher digits = INSERTED_ONE.matcher(primary.spelling);
         while (digits.find()) {
             int extraOne = digits.start() + 1;
             String repaired = primary.spelling.substring(0, extraOne) + primary.spelling.substring(extraOne + 1);
-            if (repaired.equals(alternate.spelling) && confirmsCompoundOperand(primary.spelling, alternate,
-                    spoken, digits.group(), repaired.substring(digits.start(), digits.end() - 1))) {
+            if (repaired.equals(alternate.spelling) && confirmsTensOperand(primary.spelling, alternate,
+                    spoken, digits.group(), repaired.substring(digits.start(), digits.end() - 1), parse)) {
                 return new VoicePhraseHints.Change(primary.start, primary.end, primary.before, repaired);
             }
         }
         return null;
     }
 
-    private static boolean confirmsCompoundOperand(String primary, VoicePhraseHints.Change alternate,
-                                                  String spoken, String originalNumber, String heardNumber) {
+    private static boolean confirmsTensOperand(String primary, VoicePhraseHints.Change alternate,
+            String spoken, String originalNumber, String heardNumber, Function<String, VoicePhraseHints.Change> parse) {
         Matcher tens = SPOKEN_TENS.matcher(spoken).region(alternate.start, alternate.end);
         while (tens.find()) {
             if (!number(tens.group()).equals(heardNumber)) continue;
             // Putting the suspect digit back must change the same operand, even with repeated values.
             String check = spoken.substring(0, tens.start()) + originalNumber + spoken.substring(tens.end());
-            VoicePhraseHints.Change probe = compoundFormula(check, true);
+            VoicePhraseHints.Change probe = parse.apply(check);
             if (probe != null && primary.equals(probe.spelling)) return true;
         }
         return false;

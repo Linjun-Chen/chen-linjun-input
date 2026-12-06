@@ -33,6 +33,7 @@ public final class DictationEditorTest {
         fractionSpeechReview();
         compoundFormulaSuggestions();
         formulaBoundarySuggestions();
+        formulaBoundaryNumberReview();
         compoundNumberReview();
         interruptedMultiplication();
         spokenNumberReview();
@@ -448,6 +449,49 @@ public final class DictationEditorTest {
         }) {
             same("no inferred boundaries / " + raw, false, DictationEditor.draft(raw, null, "", true).formulaSuggestion);
         }
+    }
+
+    private static void formulaBoundaryNumberReview() {
+        for (String[] example : new String[][] {
+            {"等于7分之315加9分之4。", "等于七分之三十五加九分之四", "=35/7+4/9"},
+            {"八乘括号5分之214减6分之5括号。", "八乘括号五分之二十四减六分之五括号", "8×(24/5−5/6)"},
+            {"等于9分之312与6分之5的和乘2分之9。", "等于九分之三十二与六分之五的和乘二分之九",
+                "=(32/9+5/6)×(9/2)"},
+            {"公式是，等于7分之315加9分之4，随后检查。", "公式是等于七分之三十五加九分之四",
+                "公式是 =35/7+4/9，随后检查。"},
+        }) {
+            String raw = example[0];
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+            same("boundary suggestion waits for an independent place value / " + raw, false, draft.formulaSuggestion);
+            same("the place value can be checked on request", true, draft.canReviewNumbers());
+            same("hearing the same Arabic digits is insufficient", draft, draft.withNumberReview(raw));
+            DictationEditor.Draft confirmed = draft.withNumberReview(example[1]);
+            same("confirmation uses the full expression and verified operand / " + raw, example[2], accept(confirmed, 0));
+            same("skip the proposed digit and boundary changes", draft.formatted,
+                confirmed.withAcceptedTerms(new BitSet()));
+            same("retain the original utterance", raw, confirmed.raw);
+            same("number review stays off in the direct draft", false,
+                DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+        }
+        String reading = "等于十一分之四加七分之218。";
+        DictationEditor.Draft draft = DictationEditor.draft(reading, null, "", true);
+        same("corroborated hundreds are kept", "=4/11+218/7",
+            accept(draft.withNumberReview("等于十一分之四加七分之二百一十八"), 0));
+        for (String alternate : new String[] {
+            "二十八", "等于十一分之四加七分之28", "等于十一分之五加七分之二十八",
+            "等于十一分之四减七分之二十八", "等于十一分之四加七分之二十九",
+            "等于十一分之二百一十八加七分之218", "照抄等于十一分之四加七分之二十八"
+        }) {
+            same("the full reading must corroborate the same operand / " + alternate, draft, draft.withNumberReview(alternate));
+        }
+        DictationEditor.Draft repeated = DictationEditor.draft("等于7分之218加9分之28。", null, "", true);
+        same("place value in a different operand does not justify the change", repeated,
+            repeated.withNumberReview("等于七分之28加九分之二十八"));
+        same("numbers already spelled in place values need no additional decode", "=4/11+218/7",
+            accept(DictationEditor.draft("等于十一分之四加七分之二百一十八。", null, "", true), 0));
+        same("two suspect numerals cannot be validated by only one explicit reading", false,
+            DictationEditor.draft("等于7分之218加9分之218。", null, "", true)
+                .withNumberReview("等于七分之二百一十八加九分之218").formulaSuggestion);
     }
 
     private static void poweredMultiplicationReview() {
