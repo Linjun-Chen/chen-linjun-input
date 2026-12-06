@@ -32,6 +32,7 @@ public final class DictationEditorTest {
         misheardOperators();
         fractionSpeechReview();
         compoundFormulaSuggestions();
+        compoundNumberReview();
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
@@ -359,6 +360,13 @@ public final class DictationEditorTest {
             {"二加三的和分之七。", "7/(2+3)"},
             {"五分之左括号三加二右括号。", "(3+2)/5"},
             {"六乘三加二，整体除以八减三。", "(6×3+2)÷(8−3)"},
+            {"8分之3加11分之6，加13分之5的和除以5分之2加9分之4的和。",
+                "(3/8+6/11+5/13)÷(2/5+4/9)"},
+            {"十六分之七加十四分之九的和分之九分之二加七分之四的和。",
+                "(2/9+4/7)/(7/16+9/14)"},
+            {"2乘11的积分之5，加6乘7的积分，之4减3乘8的积分之2。", "5/(2×11)+4/(6×7)−2/(3×8)"},
+            {"笔记里公式是，四分之三减八分之一的差乘九分之七加八分之五的和，随后检查。",
+                "笔记里公式是 (3/4−1/8)×(7/9+5/8)，随后检查。"},
             {"请记公式是，二加三的和分之七，随后检查。", "请记公式是 7/(2+3)，随后检查。"},
             {"六加二的和加四加五的和加三加一的和等于二十一。", "(6+2)+(4+5)+(3+1)=21"},
             {"二十四除以六的商乘十八除以三的商等于二十四。", "(24÷6)×(18÷3)=24"},
@@ -391,7 +399,11 @@ public final class DictationEditorTest {
             "三乘二，再乘二乘四乘五的积等于。",
             "108除以10加2的和等于三的平方等于8。",
             "六除以二加四的和等于零的零次方等于一。",
-            "六除以二加四的和等于零的负一次方等于一。"
+            "六除以二加四的和等于零的负一次方等于一。",
+            "五分之三加六分之一的和除以七分之二减七分之二的差。",
+            "三乘七的积分之二加书页上的累积积分值。",
+            "三乘七的积分之二加四乘八的积分之五千克。",
+            "请保留原文，公式是三乘七的积分之二加四乘八的积分之五。"
         }) {
             DictationEditor.Draft review = DictationEditor.draft(control, null, "", true);
             same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);
@@ -405,6 +417,7 @@ public final class DictationEditorTest {
             {"421200等于二的4次方程，三的4次方程5的平方乘13。", "421200=2⁴×3⁴×5²×13"},
             {"5的4次方乘7的6次方乘5的6次方乘7的4次方等于35的4次方程，35的6次方等于35的10次方。",
                 "5⁴×7⁶×5⁶×7⁴=35⁴×35⁶=35¹⁰"},
+            {"2的5次方程3的平方，再乘6等于1728。", "2⁵×3²×6=1728"},
             {"公式是二的三次方程五等于四十，随后检查。", "公式是 2³×5=40，随后检查。"}
         }) {
             String raw = example[0];
@@ -417,11 +430,38 @@ public final class DictationEditorTest {
         for (String raw : new String[] {
             "请解三次方程三乘x等于一。", "二的三次方程五。", "二的三次方程五等于四十一。",
             "二的三次方程五等于四十等于四十一。", "照抄二的三次方程五等于四十。",
+            "2的5次方程3的平方，再乘6等于1729。",
             "二的三次方程五等于四十厘米。", "二的三次方程五等于四十，另外记一下。"
         }) {
             same("operator suggestion applies only to supported true equations / " + raw,
                 false, DictationEditor.draft(raw, null, "", true).formulaSuggestion);
         }
+    }
+
+    private static void compoundNumberReview() {
+        String raw = "16分之213乘23分之8的积乘13分之15加2分之1的和。";
+        String reread = "十六分之二十三乘二十三分之八的积乘十三分之十五加二分之一的和";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("the original compound formula remains intact", raw, draft.formatted);
+        same("recognizable place-value ambiguity asks for a reread", true, draft.canReviewNumbers());
+        same("do not suggest a compound formula with uncertain numbers", false, draft.formulaSuggestion);
+        DictationEditor.Draft confirmed = draft.withNumberReview(reread);
+        same("a matching full reread confirms a spoken tens value", "(23/16×(8/23))×(15/13+1/2)", accept(confirmed, 0));
+        same("rejecting the suggestion keeps the original compound formula", raw, confirmed.withAcceptedTerms(new BitSet()));
+        same("the original edit is still available", raw, confirmed.raw);
+        same("agreeing readings preserve a legitimate three-digit number", "(213/16×(8/23))×(15/13+1/2)",
+            accept(draft.withNumberReview(reread.replace("之二十三", "之二百一十三")), 0));
+        for (String alternate : new String[] {
+            "二十三", reread.replace("之二十三", "之23"), reread.replace("之二十三", "之二十四"),
+            reread.replace("之八", "之九"), reread.replace("的积乘", "的积除以"), "照抄" + reread,
+        }) {
+            same("no compound formula suggestion when the second reading conflicts / " + alternate,
+                draft, draft.withNumberReview(alternate));
+        }
+        same("compound number review stays off for ordinary notes", false,
+            DictationEditor.draft("把这两组的和和213页的积记录下来。", null, "", true).canReviewNumbers());
+        same("compound number review stays off without a format request", false,
+            DictationEditor.draft(raw, null, "", false).canReviewNumbers());
     }
 
     private static void misnormalizedTensReview() {

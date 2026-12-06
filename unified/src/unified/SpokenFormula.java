@@ -499,7 +499,8 @@ final class SpokenFormula {
         if (!formatted.equals(original) && formatted.equals(formatExpression(original))
                 && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find()) return true;
         GroupedMultiplication grouped = groupedMultiplication(raw);
-        return grouped != null && grouped.needsNumberReview() || reviewNumericEquation(raw, formatted) != null;
+        return grouped != null && grouped.needsNumberReview() || reviewNumericEquation(raw, formatted) != null
+            || compoundFormula(formatted, true) != null;
     }
 
     static boolean canRecheckMultiplier(String raw, String formatted) {
@@ -549,6 +550,8 @@ final class SpokenFormula {
         }
         NumericEquationReview equation = reviewNumericEquation(raw, formatted);
         if (equation != null) return equation.confirm(formatted, original);
+        VoicePhraseHints.Change compound = compoundFormula(formatted, true);
+        if (compound != null) return confirmCompoundNumbers(compound, original);
         String heard = formatExpression(original);
         if (heard.equals(original)) return null;
         Matcher given = NUMERIC_VALUE.matcher(formatted);
@@ -1091,6 +1094,41 @@ final class SpokenFormula {
     }
 
     private static VoicePhraseHints.Change suggestCompoundFormula(String text) {
+        return compoundFormula(text, false);
+    }
+
+    private static VoicePhraseHints.Change confirmCompoundNumbers(VoicePhraseHints.Change primary, String spoken) {
+        VoicePhraseHints.Change alternate = suggestCompoundFormula(spoken);
+        if (alternate == null) alternate = compoundFormula(spoken, true);
+        if (alternate == null) return null;
+        if (primary.spelling.equals(alternate.spelling)) return primary;
+        // The complete formula must agree, with at most one spurious 1 in a spoken tens value.
+        Matcher digits = INSERTED_ONE.matcher(primary.spelling);
+        while (digits.find()) {
+            int extraOne = digits.start() + 1;
+            String repaired = primary.spelling.substring(0, extraOne) + primary.spelling.substring(extraOne + 1);
+            if (repaired.equals(alternate.spelling) && confirmsCompoundOperand(primary.spelling, alternate,
+                    spoken, digits.group(), repaired.substring(digits.start(), digits.end() - 1))) {
+                return new VoicePhraseHints.Change(primary.start, primary.end, primary.before, repaired);
+            }
+        }
+        return null;
+    }
+
+    private static boolean confirmsCompoundOperand(String primary, VoicePhraseHints.Change alternate,
+                                                  String spoken, String originalNumber, String heardNumber) {
+        Matcher tens = SPOKEN_TENS.matcher(spoken).region(alternate.start, alternate.end);
+        while (tens.find()) {
+            if (!number(tens.group()).equals(heardNumber)) continue;
+            // Putting the suspect digit back must change the same operand, even with repeated values.
+            String check = spoken.substring(0, tens.start()) + originalNumber + spoken.substring(tens.end());
+            VoicePhraseHints.Change probe = compoundFormula(check, true);
+            if (probe != null && primary.equals(probe.spelling)) return true;
+        }
+        return false;
+    }
+
+    private static VoicePhraseHints.Change compoundFormula(String text, boolean needsNumberReview) {
         if (LITERAL_NOTE.matcher(text).find() || !hasCompoundScope(text)) return null;
         Matcher heading = HEADING.matcher(text);
         boolean labeled = heading.find();
@@ -1101,10 +1139,13 @@ final class SpokenFormula {
         int end = body.length();
         if ("。.．".indexOf(body.charAt(end - 1)) >= 0) end--;
         String reading = body.substring(0, end);
+        boolean equation = SPELLED_EQUALITY.matcher(reading).find();
+        boolean uncertainNumber = !equation && hasParallelGroups(reading) && INSERTED_ONE.matcher(reading).find();
+        if (uncertainNumber != needsNumberReview) return null;
         String existing = formatExpression(body);
         // A true equality can still have lost the boundaries of separately named groups.
         boolean existingIsConsistent = consistentArithmetic(existing);
-        if ((!SPELLED_EQUALITY.matcher(reading).find() && !existing.equals(body))
+        if ((!equation && !existing.equals(body))
                 || existingIsConsistent && !hasParallelGroups(reading)) return null;
         String proposal = CompoundFormula.read(reading, !existingIsConsistent && hasExplicitFractionScope(reading));
         if (proposal == null || proposal.equals(existing)) return null;
@@ -1117,9 +1158,8 @@ final class SpokenFormula {
     }
 
     private static boolean hasCompoundScope(String text) {
-        return hasExplicitFractionScope(text) || SPELLED_EQUALITY.matcher(text).find()
-            && (FRACTION_BAR.matcher(text).find() || NEXT_OPERATION.matcher(text).find()
-                || hasParallelGroups(text));
+        return hasExplicitFractionScope(text) || hasParallelGroups(text) || SPELLED_EQUALITY.matcher(text).find()
+            && (FRACTION_BAR.matcher(text).find() || NEXT_OPERATION.matcher(text).find());
     }
 
     private static boolean hasExplicitFractionScope(String text) {
@@ -1228,7 +1268,11 @@ final class SpokenFormula {
                 || consistentArithmetic(reviewEquation(body))) return null;
         String corrected = product.replaceAll("次方乘");
         String equation = reviewEquation(corrected);
-        return consistentArithmetic(equation) ? span.replacement(text, equation, labeled) : null;
+        if (consistentArithmetic(equation)) return span.replacement(text, equation, labeled);
+        if (!NEXT_OPERATION.matcher(corrected).find()) return null;
+        // The compound reader verifies every side of an equality before returning it.
+        String chained = CompoundFormula.read(withoutFinalPeriod(corrected.trim()), false);
+        return chained == null ? null : span.replacement(text, chained, labeled);
     }
 
     private static VoicePhraseHints.Change suggestJoinedFormula(String text) {
@@ -1488,6 +1532,11 @@ final class SpokenFormula {
         }
 
         static String read(String spoken, boolean hasExplicitFractionScope) {
+            if (!SPELLED_EQUALITY.matcher(spoken).find() && hasParallelGroups(spoken)) {
+                String scoped = parallelGroups(spoken);
+                if (scoped == null) scoped = sumOfNamedFractions(spoken);
+                if (scoped != null && new Arithmetic(scoped).evaluate() != null) return scoped;
+            }
             List<String> tokens = tokenize(spoken);
             if (tokens == null) return null;
             boolean equation = tokens.contains("=");
@@ -1496,6 +1545,56 @@ final class SpokenFormula {
             String preferred = read(tokens, equation, false);
             if (preferred != null || !equation || !hasExplicitFractionScope) return preferred;
             return read(tokens, true, true);
+        }
+
+        // Each operand is a complete named group, with the connector immediately after the first group.
+        private static String parallelGroups(String spoken) {
+            Matcher groups = GROUP_SUFFIX.matcher(spoken);
+            if (!groups.find()) return null;
+            int firstEnd = groups.end();
+            if (!groups.find() || groups.end() != spoken.length()) return null;
+
+            SpokenFormula lexer = new SpokenFormula(spoken);
+            lexer.at = firstEnd;
+            boolean fraction = lexer.take(FRACTION_BAR) != null;
+            char operator = '/';
+            if (!fraction) {
+                Matcher join = lexer.take(OPERATOR);
+                if (join == null) return null;
+                operator = operatorSymbol(join);
+                if (operator != '×' && operator != '÷') return null;
+            }
+            String left = namedGroup(spoken.substring(0, firstEnd));
+            String right = namedGroup(spoken.substring(lexer.at));
+            if (left == null || right == null) return null;
+            return fraction ? right + "/" + left : left + operator + right;
+        }
+
+        // Unparenthesized 加 or 减 starts another fraction only if its denominator is also named.
+        private static String sumOfNamedFractions(String spoken) {
+            SpokenFormula lexer = new SpokenFormula(spoken);
+            Matcher groups = GROUP_SUFFIX.matcher(spoken);
+            StringBuilder result = new StringBuilder();
+            while (groups.find(lexer.at)) {
+                String denominator = namedGroup(spoken.substring(lexer.at, groups.end()));
+                lexer.at = groups.end();
+                if (denominator == null || lexer.take(FRACTION_BAR) == null) return null;
+                Operand numerator = lexer.operand();
+                if (numerator == null || !EXACT_DECIMAL.matcher(numerator.text).matches()) return null;
+                result.append(numerator.text).append('/').append(denominator);
+
+                Matcher join = lexer.take(OPERATOR);
+                if (join == null) return lexer.at == spoken.length() ? result.toString() : null;
+                char operator = operatorSymbol(join);
+                if (operator != '+' && operator != '−') return null;
+                result.append(operator);
+            }
+            return null;
+        }
+
+        private static String namedGroup(String spoken) {
+            String formula = formatExpression(spoken.trim());
+            return formula.startsWith("(") && formula.endsWith(")") ? formula : null;
         }
 
         private static String read(List<String> tokens, boolean equation, boolean allowWideFractions) {

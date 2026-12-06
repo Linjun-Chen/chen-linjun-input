@@ -14,7 +14,7 @@
 
 在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变成 `²`。在笔记里可以说「公式是三的平方等于九」，整理成「公式是 3²=9」。不超过 18 秒的普通话算式可在本地复听。出现数字复核建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-109.md)
 
-「一又三分之一」整理为 `(1+1/3)`。说「二加三的和分之七」时，可以核对建议里的 `7/(2+3)`，再点「采用公式」。也可以说「六加二的和加四加五的和等于十七」，再核对建议里的 `(6+2)+(4+5)=17`。可以说出「左括号」和「右括号」来明确范围。 [口述公式示例](../unified/BETA-119.md)
+「一又三分之一」整理为 `(1+1/3)`。说「二加三的和分之七」时，可以核对建议里的 `7/(2+3)`，再点「采用公式」。也可以说「六加二的和加四加五的和等于十七」，再核对建议里的 `(6+2)+(4+5)=17`。可以说出「左括号」和「右括号」来明确范围。 两组分数各自说出「的和」，可以保留外层相除的括号。 [口述公式示例](../unified/BETA-122.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。支持滚动且能容纳稿件的原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。浏览器、窄输入框或稿件超出字数限制时，可点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [编辑框截断机制](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
@@ -60,7 +60,7 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
 
-In Mandarin, “一又三分之一” formats as `(1+1/3)`. Review the proposed `7/(2+3)` for “二加三的和分之七”, then select **Apply formula**. “六加二的和加四加五的和等于十七” can give `(6+2)+(4+5)=17`. Speak both parentheses when the grouping needs to be explicit. [Formula examples](../unified/BETA-119.md#english)
+In Mandarin, “一又三分之一” formats as `(1+1/3)`. Review the proposed `7/(2+3)` for “二加三的和分之七”, then select **Apply formula**. “六加二的和加四加五的和等于十七” can give `(6+2)+(4+5)=17`. Speak both parentheses when the grouping needs to be explicit. Name both sums with “的和” to keep their grouping when dividing one by the other. [Formula examples](../unified/BETA-122.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls that can scroll and fit the draft receive Unicode formulas and support their own undo command. Use **Copy** for browser editors or fields that cannot fit the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [Windows text limits](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
 
