@@ -42,12 +42,24 @@ final class SpokenFormula {
     private static final List<String> ENGLISH_ORDINALS = Arrays.asList(
         "zeroth", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"
     );
-    private static final String ENGLISH_TENS_SEPARATOR = "[ \\t]+|[-‐‑]";
-    private static final String ENGLISH_NUMBER = "(?:" + String.join("|", ENGLISH_TENS) + ")(?:(?:"
-        + ENGLISH_TENS_SEPARATOR + ")(?:" + String.join("|", ENGLISH_NUMBERS.subList(1, 10)) + "))?|"
-        + String.join("|", ENGLISH_NUMBERS);
+    private static final String ENGLISH_SPACE = "[ \\t]+";
+    private static final String ENGLISH_TENS_SEPARATOR = ENGLISH_SPACE + "|[-‐‑]";
+    private static final String ENGLISH_NONZERO_DIGIT = String.join("|", ENGLISH_NUMBERS.subList(1, 10));
+    private static final String ENGLISH_BELOW_HUNDRED = "(?:(?:" + String.join("|", ENGLISH_TENS)
+        + ")(?:(?:" + ENGLISH_TENS_SEPARATOR + ")(?:" + ENGLISH_NONZERO_DIGIT + "))?|"
+        + String.join("|", ENGLISH_NUMBERS.subList(1, ENGLISH_NUMBERS.size())) + ")";
+    private static final String ENGLISH_REMAINDER = ENGLISH_SPACE + "(?:and" + ENGLISH_SPACE + ")?";
+    private static final String ENGLISH_HUNDREDS = "(?:a|" + ENGLISH_NONZERO_DIGIT + ")" + ENGLISH_SPACE
+        + "hundred(?:" + ENGLISH_REMAINDER + ENGLISH_BELOW_HUNDRED + ")?";
+    private static final String ENGLISH_BELOW_THOUSAND = "(?:" + ENGLISH_HUNDREDS + "|" + ENGLISH_BELOW_HUNDRED + ")";
+    private static final String ENGLISH_INTEGER = "(?:(?:a|" + ENGLISH_BELOW_THOUSAND + ")" + ENGLISH_SPACE
+        + "thousand(?:" + ENGLISH_REMAINDER + ENGLISH_BELOW_THOUSAND + ")?|" + ENGLISH_BELOW_THOUSAND + "|zero)";
+    private static final String ENGLISH_DIGIT = "(?:zero|" + ENGLISH_NONZERO_DIGIT + ")";
+    private static final String ENGLISH_DECIMAL_POINT = ENGLISH_SPACE + "point" + ENGLISH_SPACE;
+    private static final String ENGLISH_DECIMAL = "(?:" + ENGLISH_DECIMAL_POINT + ENGLISH_DIGIT
+        + "(?:" + ENGLISH_SPACE + ENGLISH_DIGIT + ")*)?";
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
-    private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_NUMBER;
+    private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_INTEGER + ENGLISH_DECIMAL;
     private static final String FORMULA_NAME = "(?:公式|算式|方程)";
     private static final String FORMULA_LABEL = FORMULA_NAME + "[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])"
         + "|方程式(?:[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：]))?";
@@ -111,7 +123,7 @@ final class SpokenFormula {
         + "|圆周率|pi(?![A-Za-z])|π|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern NEGATIVE = Pattern.compile("负|負|negative(?![A-Za-z])|[−-]", Pattern.CASE_INSENSITIVE);
     private static final Pattern RADICAL = Pattern.compile("根[号號](?:[ \\t　]*下的?)?"
-        + "|square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
+        + "|(?:the[ \\t]+)?square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
         + "[ \\t]*次[方幂冪])|squared(?![A-Za-z])|cubed(?![A-Za-z])"
@@ -124,7 +136,7 @@ final class SpokenFormula {
     private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
         Pattern.CASE_INSENSITIVE);
     private static final String INDEX_MARKER = "(?:下[标標][ \\t]*|subscript[ \\t]+)";
-    private static final String INDEX_VALUE = "(?:" + INTEGER + "|" + ENGLISH_NUMBER + ")(?![A-Za-z0-9_])";
+    private static final String INDEX_VALUE = "(?:" + INTEGER + "|" + ENGLISH_INTEGER + ")(?![A-Za-z0-9_])";
     private static final Pattern SUBSCRIPT = Pattern.compile(INDEX_MARKER + "(" + INDEX_VALUE + ")",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?[" + SUBSCRIPTS + "]+");
@@ -154,7 +166,7 @@ final class SpokenFormula {
         + INTEGER + ")(?![0-9]|" + DECIMAL + ")");
     private static final List<String> DENOMINATORS = Arrays.asList("half", "third", "fourth", "fifth", "sixth",
         "seventh", "eighth", "ninth", "tenth");
-    private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|" + ENGLISH_NUMBER
+    private static final Pattern ENGLISH_FRACTION = Pattern.compile("([0-9]+|zero|" + ENGLISH_BELOW_HUNDRED
         + ")(?:[ \\t]+|[-‐‑])(half|halves|(?:quarter|"
         + String.join("|", DENOMINATORS.subList(1, DENOMINATORS.size())) + ")s?)(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
@@ -989,8 +1001,9 @@ final class SpokenFormula {
     }
 
     private static String number(String value) {
-        int english = englishNumber(value.toLowerCase(Locale.ROOT));
-        if (english >= 0) return Integer.toString(english);
+        if (!value.isEmpty() && value.charAt(0) < 128 && Character.isLetter(value.charAt(0))) {
+            return englishNumber(value.toLowerCase(Locale.ROOT));
+        }
         int majorUnit = value.indexOf('亿');
         int places = 8;
         if (majorUnit < 0) {
@@ -1031,16 +1044,44 @@ final class SpokenFormula {
         return result.toString();
     }
 
-    private static int englishNumber(String value) {
-        int cardinal = ENGLISH_NUMBERS.indexOf(value);
-        if (cardinal >= 0) return cardinal;
+    private static String englishNumber(String value) {
         int ordinal = ENGLISH_ORDINALS.indexOf(value);
-        if (ordinal >= 0) return ordinal;
-        String[] words = value.split(ENGLISH_TENS_SEPARATOR, 2);
-        int tens = ENGLISH_TENS.indexOf(words[0]);
-        if (tens < 0) return -1;
-        int ones = words.length == 1 ? 0 : ENGLISH_NUMBERS.indexOf(words[1]);
-        return (tens + 2) * 10 + ones;
+        if (ordinal >= 0) return Integer.toString(ordinal);
+        String[] parts = value.split(ENGLISH_DECIMAL_POINT, 2);
+        StringBuilder result = new StringBuilder().append(englishInteger(parts[0]));
+        if (parts.length == 2) {
+            result.append('.');
+            for (String digit : parts[1].split(ENGLISH_SPACE)) {
+                result.append(ENGLISH_NUMBERS.indexOf(digit));
+            }
+        }
+        return result.toString();
+    }
+
+    // The operand patterns validate the order of place-value words before reaching this method.
+    private static int englishInteger(String value) {
+        int thousands = 0;
+        int group = 0;
+        for (String word : value.split(ENGLISH_TENS_SEPARATOR)) {
+            switch (word) {
+                case "and":
+                    break;
+                case "a":
+                    group += 1;
+                    break;
+                case "hundred":
+                    group *= 100;
+                    break;
+                case "thousand":
+                    thousands = group * 1000;
+                    group = 0;
+                    break;
+                default:
+                    int cardinal = ENGLISH_NUMBERS.indexOf(word);
+                    group += cardinal >= 0 ? cardinal : (ENGLISH_TENS.indexOf(word) + 2) * 10;
+            }
+        }
+        return thousands + group;
     }
 
     private static char digit(char value) {

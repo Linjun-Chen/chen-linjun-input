@@ -155,6 +155,16 @@ math	One equal to one.	1=1
 math	Y is less than x.	Y<x
 math	x is less than or equal to 四	x≤4
 math	x is greater than or equal to negative nine.	x≥−9
+math	Seven cubed equals three hundred forty-three.	7³=343
+math	Nine thousand two hundred and ninety-nine plus one equals nine thousand three hundred.	9299+1=9300
+math	Zero point zero four plus zero point zero six equals zero point one zero.	0.04+0.06=0.10
+math	The square root of one thousand six hundred equals forty.	√(1600)=40
+math	Seven cubed equals three hundred and four.	7³=304
+math	二加 three hundred equals 三百零二。	2+300=302
+math-guard	One point twenty-five plus two.	One point twenty-five plus two.
+math-guard	Three hundred hundred plus four.	Three hundred hundred plus four.
+math-guard	One hundred plus three dollars is the actual price.	One hundred plus three dollars is the actual price.
+math-guard	Two to the power of one hundred.	Two to the power of one hundred.
 math-guard	The file is greater than or equal to eight megabytes.	The file is greater than or equal to eight megabytes.
 math-guard	Nine is not equal to.	Nine is not equal to.
 math-guard	Two is greater than one is less than three.	Two is greater than one is less than three.
