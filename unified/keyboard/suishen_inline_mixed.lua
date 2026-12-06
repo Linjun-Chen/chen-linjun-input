@@ -36,18 +36,34 @@ local platform_suffixes = {
 }
 local convert_codes = { full = "zhuancheng", flypy = "vrig" }
 local formats = { csv = true, json = true, sql = true, yaml = true }
+-- Only recognized capitalized or explicitly separated terms can affect Xiaohe.
+local xiaohe_acronyms = [[
+    ADC AR AUC BER CAN CRC DAC DCT DFT DP DPI DVI ECG EEG EMG ESD FFT FIR
+    FPGA GCC GUID HDMI IIR JPEG LPC MAE MDCT MSE PCB PCI PID PNG PSNR
+    PWM RMS SNR SPI SSIM SVG TCP TID UDP UID UART UUID VGA XML
+]]
+local xiaohe_names = {
+    autocad = "AutoCAD", cmake = "CMake", displayport = "DisplayPort",
+    firefox = "Firefox", javascript = "JavaScript", latex = "LaTeX",
+    libreoffice = "LibreOffice", mathjax = "MathJax", mathml = "MathML",
+    numpy = "NumPy", onedrive = "OneDrive",
+    openai = "OpenAI", pcie = "PCIe", powerpoint = "PowerPoint", powershell = "PowerShell",
+    pytorch = "PyTorch", tensorflow = "TensorFlow", tex = "TeX", typescript = "TypeScript",
+}
 local by_initial = {}
 
-local function register(word, casing)
+local function register(word, casing, xiaohe_only)
     local key = word:sub(1, 1)
     by_initial[key] = by_initial[key] or {}
     local group = by_initial[key]
-    group[#group + 1] = { code = word, casing = casing }
+    group[#group + 1] = { code = word, casing = casing, xiaohe_only = xiaohe_only }
 end
 
 for word, casing in pairs(acronyms) do register(word, casing) end
 for _, word in ipairs(words) do register(word) end
 for code, casing in pairs(phrases) do register(code, casing) end
+for acronym in xiaohe_acronyms:gmatch("%u+") do register(acronym:lower(), acronym, true) end
+for code, casing in pairs(xiaohe_names) do register(code, casing, true) end
 for _, group in pairs(by_initial) do
     table.sort(group, function(a, b)
         return #a.code > #b.code or (#a.code == #b.code and a.code < b.code)
@@ -72,7 +88,7 @@ local function find_terms(raw, full)
         if group then
             for _, term in ipairs(group) do
                 local last = first + #term.code - 1
-                if lower:sub(first, last) == term.code then
+                if (not full or not term.xiaohe_only) and lower:sub(first, last) == term.code then
                     local typed = raw:sub(first, last)
                     -- A Pinyin syllable can start with an apostrophe before a vowel.
                     -- Only a pair of explicit apostrophes marks a Latin boundary.
@@ -82,9 +98,11 @@ local function find_terms(raw, full)
                         (typed:match("[A-Z]") and uppercase_boundary(raw, first, last))
                     if (full and (#typed >= 3 or typed == term.casing or delimited))
                         or (not full and marked) then
+                        local text = term.casing or typed
+                        if term.xiaohe_only and not delimited then text = typed end
                         terms[#terms + 1] = {
                             first = first, last = last, code = term.code,
-                            text = term.casing or typed, delimited = delimited,
+                            text = text, delimited = delimited,
                         }
                     end
                 end
@@ -137,6 +155,71 @@ local function read_span(translator, code, full)
     if full then return M.read_chinese(translator, code, true) end
     local length = xiaohe_length(code)
     if length then return M.read_chinese(translator, code, false, length) end
+end
+
+local function token_set(names)
+    local terms = {}
+    for name in names:gmatch("%S+") do terms[name] = true end
+    return terms
+end
+
+-- Use the complete double-pinyin span and a nearby technical term. Keep the
+-- engine's original reading as an alternative whenever the context changes it.
+local technical_suffixes = {
+    gsui = { text = "公式", terms = token_set("latex mathjax mathml tex") },
+    jpkz = {
+        text = "接口",
+        terms = token_set("adc api can dac displayport dp dvi fpga hdmi pci pcie spi uart usb vga"),
+    },
+    xiuu = { text = "系数", terms = token_set("ar dct dft fft fir iir lpc mdct") },
+    vi = { text = "值", terms = token_set("auc ber mae mse psnr rms snr ssim") },
+}
+local document_formats = token_set("csv html jpeg json pdf png sql svg xml yaml")
+local export_objects = { "报告", "报表", "表格", "文件", "数据", "结果", "格式", "文档",
+                         "图片", "截图", "配置", "日志", "图标", "记录", "附件", "列表" }
+local capture_sources = token_set("adc ecg eeg emg")
+local capture_objects = { "样本", "信号", "数据", "波形", "频谱", "序列" }
+local link_hosts = token_set("github gitlab googledrive onedrive")
+local link_actions = { "添加", "复制", "分享", "点击", "收藏", "发送", "转发", "粘贴", "打开" }
+local link_destinations = { "存到", "发给", "贴到", "放到", "保存", "被粘贴", "被复制", "发过来" }
+local identifiers = token_set("guid id pid tid uid uuid")
+local identifier_subjects = { "订单", "文件", "任务", "用户", "账号", "表单", "消息", "记录", "项目" }
+
+local function starts_with_any(text, choices)
+    for _, word in ipairs(choices) do
+        if text:sub(1, #word) == word then return true end
+    end
+end
+
+local function ends_with_any(text, choices)
+    for _, word in ipairs(choices) do
+        if text:sub(-#word) == word then return true end
+    end
+end
+
+local function technical_prefix(term, code, right)
+    if (code == "dciu" or code == "qkdciu") and document_formats[term.code]
+        and starts_with_any(right, export_objects) then
+        return code == "dciu" and "导出" or "请导出"
+    end
+    if code == "uzji" and capture_sources[term.code] and starts_with_any(right, capture_objects) then
+        return "收集"
+    end
+end
+
+local function technical_suffix(term, code, reading, left)
+    local rule = technical_suffixes[code]
+    if rule and rule.terms[term.code] then return rule.text end
+    if code == "yzwu" and identifiers[term.code] and ends_with_any(left, identifier_subjects) then
+        return "有误"
+    end
+    if link_hosts[term.code] and code:sub(1, 4) == "lmjp" and reading:sub(1, #"连接") == "连接" then
+        local remainder = reading:sub(#"连接" + 1)
+        if starts_with_any(remainder, link_destinations) or
+            (remainder == "" and ends_with_any(left, link_actions)) then
+            return "链接" .. remainder
+        end
+    end
 end
 
 local function build_candidate(raw, translator, full)
@@ -198,11 +281,20 @@ local function build_candidate(raw, translator, full)
                     if not right then
                         right = span(term.last + 1, #raw)
                         if right == "" and not chinese then right = nil end
+                        if right and not full then
+                            literal_right = right
+                            right = technical_suffix(term, slice(term.last + 1, #raw), right, left) or right
+                        end
                     end
                     if right then
-                        local revised = with_context(first, previous, term) or left
+                        local revised = with_context(first, previous, term)
+                        if not full and not revised then
+                            local code = slice(first, term.first - 1)
+                            revised = technical_prefix(term, code, right) or
+                                (previous and technical_suffix(previous, code, left, ""))
+                        end
                         local text = term_text(term)
-                        return join(revised, text, right), term.delimited or right_delimited,
+                        return join(revised or left, text, right), term.delimited or right_delimited,
                             join(left, text, literal_right or right)
                     end
                 end

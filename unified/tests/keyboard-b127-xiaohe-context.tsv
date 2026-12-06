@@ -1,0 +1,86 @@
+scheme	kind	keys	expected
+xiaohe	context	dciuPDFbcgc	导出 PDF 报告
+xiaohe	context	duquIIRxiuu	读取 IIR 系数
+xiaohe	context	xqliUARTjpkz	修理 UART 接口
+xiaohe	context	vcdcDisplayPortjpkz	找到 DisplayPort 接口
+xiaohe	context	PDFdciukejm	PDF 到处可见
+xiaohe	context	qtrfIDyzwu	确认 ID 有无
+xiaohe	context	iakjPCIejpkz	查看 PCIe 接口
+xiaohe	noun	tihrDVIjpkz	替换 DVI 接口
+xiaohe	noun	iakjPCIEjpkz	查看 PCIE 接口
+xiaohe	noun	pwviSPIjpkz	配置 SPI 接口
+xiaohe	noun	ceuiCANjpkz	测试 CAN 接口
+xiaohe	noun	jmyjADCjpkz	检验 ADC 接口
+xiaohe	noun	igxubchjAPIjpkz	程序包含 API 接口
+xiaohe	noun	xitsjmyigghrVGAjpkz	系统建议更换 VGA 接口
+xiaohe	noun	jmyijiluIIRxiuu	建议记录 IIR 系数
+xiaohe	noun	ugigMDCTxiuu	生成 MDCT 系数
+xiaohe	noun	yjsrFIRxiuu	验算 FIR 系数
+xiaohe	noun	qtdkLPCxiuu	确定 LPC 系数
+xiaohe	noun	cyfhARxiuu	存放 AR 系数
+xiaohe	noun	gfjuDFTxiuu	根据 DFT 系数
+xiaohe	noun	vybwdciuDCTxiuu	准备导出 DCT 系数
+xiaohe	noun	duiuBERvi	读出 BER 值
+xiaohe	noun	xmuiMAEvi	显示 MAE 值
+xiaohe	noun	jiluAUCvi	记录 AUC 值
+xiaohe	noun	bccySSIMvi	保存 SSIM 值
+xiaohe	noun	isxbjisrMSEvi	重新计算 MSE 值
+xiaohe	noun	iulidcyibjjiluRMSvi	处理到一半记录 RMS 值
+xiaohe	noun	ggxbPSNRvi	更新 PSNR 值
+xiaohe	action	dciuYAMLpwvi	导出 YAML 配置
+xiaohe	action	dciuSVGtubn	导出 SVG 图标
+xiaohe	action	dciuPNGtupm	导出 PNG 图片
+xiaohe	action	qkdciuHTMLwfdh	请导出 HTML 文档
+xiaohe	action	qkdciuCSVrivi	请导出 CSV 日志
+xiaohe	action	dciuSQLwfjm	导出 SQL 文件
+xiaohe	action	dciuJPEGjptu	导出 JPEG 截图
+xiaohe	action	dciuJSONfujm	导出 JSON 附件
+xiaohe	action	uzjiEEGyhbf	收集 EEG 样本
+xiaohe	action	uzjiADCboxk	收集 ADC 波形
+xiaohe	action	uzjiEMGxulp	收集 EMG 序列
+xiaohe	action	fuviGitHublmjp	复制 GitHub 链接
+xiaohe	action	uzchGitLablmjp	收藏 GitLab 链接
+xiaohe	action	fassGoogleDrivelmjp	发送 Google Drive 链接
+xiaohe	action	ffxlOneDrivelmjp	分享 OneDrive 链接
+xiaohe	action	baGitHublmjpfhdcWordwfdh	把 GitHub 链接放到 Word 文档
+xiaohe	action	baGitLablmjptpdcPDFwfdh	把 GitLab 链接贴到 PDF 文档
+xiaohe	action	bmjixlmuGUIDyzwu	编辑项目 GUID 有误
+xiaohe	action	bndjUUIDyzwu	表单 UUID 有误
+xiaohe	boundary	dakdAutoCADtuvi	打开 AutoCAD 图纸
+xiaohe	boundary	bmyiTypeScriptyrma	编译 TypeScript 源码
+xiaohe	boundary	ceuiJavaScripthjuu	测试 JavaScript 函数
+xiaohe	boundary	yyxkPowerShelljnbf	运行 PowerShell 脚本
+xiaohe	boundary	iakjPowerPointwfjm	查看 PowerPoint 文件
+xiaohe	boundary	tmjxOpenAIvhhc	添加 OpenAI 账号
+xiaohe	boundary	anvlTensorFlowmokk	安装 TensorFlow 模块
+xiaohe	boundary	ggxbPyTorchbjbf	更新 PyTorch 版本
+xiaohe	boundary	uiysNumPyuuzu	使用 NumPy 数组
+xiaohe	boundary	uiysLaTeXgsui	使用 LaTeX 公式
+xiaohe	boundary	ugigCMakepwvi	生成 CMake 配置
+xiaohe	boundary	anvlLibreOfficerrjm	安装 LibreOffice 软件
+xiaohe	boundary	Firefoxlqljqi	Firefox 浏览器
+xiaohe	boundary	ceui'uart'jpkz	测试 UART 接口
+xiaohe	boundary	vybw'dvi'vrjpxm	准备 DVI 转接线
+xiaohe	boundary	jmia'guid'bmhc	检查 GUID 编号
+xiaohe	boundary	cdji'adc'yhbf	采集 ADC 样本
+xiaohe	boundary	duqu'fir'xiuu	读取 FIR 系数
+xiaohe	boundary	bccy'mae'vi	保存 MAE 值
+xiaohe	boundary	ggxb'pcie'quds	更新 PCIE 驱动
+xiaohe	challenge	GitHublmjpyiicui	GitHub 连接已超时
+xiaohe	challenge	GitLablmjpyivsdr	GitLab 连接已中断
+xiaohe	challenge	OneDrivelmjpuibd	OneDrive 连接失败
+xiaohe	challenge	DisplayPortlmjpvltd	DisplayPort 连接状态
+xiaohe	challenge	PDFdciudzngxxzd	PDF 到处都能下载
+xiaohe	challenge	SVGdciudzyz	SVG 到处都有
+xiaohe	challenge	qtrfUUIDyzwu	确认 UUID 有无
+xiaohe	challenge	ARxiuuhzuhbj	AR 洗漱后上班
+xiaohe	challenge	RMSviyzyici	RMS 只有一次
+xiaohe	challenge	QRjpkz	QR 接口
+xiaohe	challenge	EMGuzjiykys	EMG 手机应用
+xiaohe	challenge	OpenAIyigebdsetubn	OpenAI 一个白色图标
+xiaohe	challenge	PCBguvhffxi	PCB 故障分析
+xiaohe	challenge	UDPlmjpyiih	UDP 连接异常
+xiaohe	challenge	tmjxDPIpwvi	添加 DPI 配置
+xiaohe	challenge	APIdciuyztiui	API 到处有提示
+xiaohe	challenge	fagwCSVddli	发给 CSV 代理
+xiaohe	challenge	lmjpUSBqmqtrf	连接 USB 前确认
