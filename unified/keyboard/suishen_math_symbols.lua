@@ -1,10 +1,46 @@
 -- SPDX-License-Identifier: GPL-3.0-or-later
 local symbols = {
     rime_ice = {
+        pingfangfuhao = "²",
+        lifangfuhao = "³",
+        chenghao = "×",
+        chuhao = "÷",
+        jiahao = "+",
+        jianhao = "−",
+        denghao = "=",
+        budengyu = "≠",
+        dayudengyu = "≥",
+        xiaoyudengyu = "≤",
+        yuedengyu = "≈",
+        yuanzhoulv = "π",
+        wuqiongda = "∞",
+        zuokuohao = "(",
+        youkuohao = ")",
+        fenshuxian = "/",
+        qiuhefuhao = "∑",
+        jifenfuhao = "∫",
         pingfang = "²", depingfang = "²", lifang = "³", delifang = "³",
         genhao = "√", chengfafuhao = "×", chufafuhao = "÷", zhengfuhao = "±",
     },
     double_pinyin_flypy = {
+        pkfhfuhc = "²",
+        lifhfuhc = "³",
+        ighc = "×",
+        iuhc = "÷",
+        jxhc = "+",
+        jmhc = "−",
+        dghc = "=",
+        budgyu = "≠",
+        dayudgyu = "≥",
+        xnyudgyu = "≤",
+        ytdgyu = "≈",
+        yrvzlv = "π",
+        wuqsda = "∞",
+        zokohc = "(",
+        yzkohc = ")",
+        ffuuxm = "/",
+        qqhefuhc = "∑",
+        jifffuhc = "∫",
         pkfh = "²", depkfh = "²", lifh = "³", delifh = "³",
         gfhc = "√", igfafuhc = "×", iufafuhc = "÷", vgfuhc = "±",
     },
@@ -18,11 +54,11 @@ local primary_suffixes = {
 local number_codes = {
     rime_ice = {
         digits = {"ling", "yi", "er", "san", "si", "wu", "liu", "qi", "ba", "jiu"},
-        ten = "shi", powers = {"cifang", "cimi"}, subscript = "xiabiao",
+        ten = "shi", powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
     },
     double_pinyin_flypy = {
         digits = {"lk", "yi", "er", "sj", "si", "wu", "lq", "qi", "ba", "jq"},
-        ten = "ui", powers = {"cifh", "cimi"}, subscript = "xxbn",
+        ten = "ui", powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
     },
 }
 
@@ -49,8 +85,14 @@ for schema, spelling in pairs(number_codes) do
             commands[positive], commands[negative] = upper, "⁻" .. upper
             primary[positive], primary[negative] = true, true
         end
-        local index = spelling.subscript .. code
-        commands[index], primary[index] = lower, true
+        local upper_index = spelling.superscript .. code
+        local negative_upper = spelling.superscript .. "fu" .. code
+        local lower_index = spelling.subscript .. code
+        local negative_lower = spelling.subscript .. "fu" .. code
+        commands[upper_index], primary[upper_index] = upper, true
+        commands[negative_upper], primary[negative_upper] = "⁻" .. upper, true
+        commands[lower_index], primary[lower_index] = lower, true
+        commands[negative_lower], primary[negative_lower] = "₋" .. lower, true
     end
 end
 
