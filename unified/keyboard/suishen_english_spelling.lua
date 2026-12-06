@@ -6,6 +6,49 @@ local M = {}
 local reviewed_contractions = { shes = "she's" }
 local case_collisions = { windows = true }
 
+-- These everyday forms are missing from the base English candidate list.
+-- A translator can supply them even when the table returns no candidates.
+local contraction_forms = {}
+for _, word in ipairs({
+    "I'm", "I've", "could've", "would've", "should've", "might've", "must've",
+    "who'd", "who've", "who'll", "y'all",
+}) do
+    contraction_forms[word:lower()] = word
+    contraction_forms[word:lower():gsub("'", "")] = word
+end
+
+local function contraction_for(input)
+    local folded = input:lower()
+    local word = contraction_forms[folded]
+    if not word then return end
+    if input == folded:upper() and input:find("'", 1, true) then
+        return word:upper()
+    end
+    if input == folded:sub(1, 1):upper() .. folded:sub(2) then
+        return word:sub(1, 1):upper() .. word:sub(2)
+    end
+    -- Leave unpunctuated acronyms and mixed-case names to the English table.
+    if input == folded then return word end
+end
+
+function M.contractions(input, segment, env)
+    local ctx = env.engine.context
+    if segment.start ~= 0 or segment._end ~= #ctx.input or ctx.caret_pos ~= #ctx.input
+        or not segment:has_tag("abc") or ctx:get_option("ascii_mode")
+        or ctx:get_option("_suishen_disable_english_correction") then return end
+
+    local word = contraction_for(input)
+    if not word then return end
+    local candidate = Candidate("suishen_spelling", 0, #input, word, "")
+    candidate.preedit = input
+    yield(candidate)
+    if word ~= input then
+        local literal = Candidate("suishen_literal", 0, #input, input, "")
+        literal.preedit = input
+        yield(literal)
+    end
+end
+
 local function load_table(path)
     local rows = {}
     local file = io.open(rime_api.get_user_data_dir() .. "/lua/" .. path, "rb")
@@ -49,8 +92,11 @@ local function publish_completions(raw, rows, priorities, preferred, keep_litera
     local emitted = {}
     local exact = case_collisions[raw:lower()] and raw:lower() or raw
     local function publish(candidate)
-        if candidate and not emitted[candidate] then
-            emitted[candidate] = true
+        if not candidate then return end
+        local text = candidate.text
+        local key = keep_literal and (text == raw or text == preferred) and text or candidate
+        if not emitted[key] then
+            emitted[key] = true
             yield(candidate)
         end
     end
@@ -59,7 +105,11 @@ local function publish_completions(raw, rows, priorities, preferred, keep_litera
     -- candidates so their selection still goes through the normal user dictionary.
     local known = {}
     for _, candidate in ipairs(rows) do
-        if not known[candidate.text] then known[candidate.text] = candidate end
+        local text = candidate.text
+        local prior = known[text]
+        if not prior or (keep_literal and text == preferred and prior.type == "suishen_spelling") then
+            known[text] = candidate
+        end
     end
     if preferred then
         for _, candidate in ipairs(rows) do
@@ -88,11 +138,12 @@ function M.func(input, env)
     end
 
     local correct, prefixes, preferred, keep_literal
-    if standalone and (raw:match("^[A-Za-z][a-z]+$") or raw == "WERE") then
+    local correction_enabled = standalone and not ctx:get_option("_suishen_disable_english_correction")
+    local alias = correction_enabled and contraction_for(raw)
+    if standalone and (alias or raw:match("^[A-Za-z][a-z]+$") or raw == "WERE") then
         local lower = raw:lower()
         local spelling = env.spelling[lower]
-        local correction_enabled = not ctx:get_option("_suishen_disable_english_correction")
-        local contraction = correction_enabled and raw == lower and reviewed_contractions[raw]
+        local contraction = alias or (correction_enabled and raw == lower and reviewed_contractions[raw])
         if contraction then
             preferred, keep_literal = contraction, true
         elseif spelling == lower then

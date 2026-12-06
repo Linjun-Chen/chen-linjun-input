@@ -151,8 +151,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10139"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.139"'),
+        ("versionCode = 20261101", "versionCode = 10140"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.140"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -2243,6 +2243,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
          + (expansion_mixed_patch("flypy") if bundled_mixed else ""))
     english_patch = profile / f"{english}.custom.yaml"
     existing = english_patch.read_text(encoding="utf-8") if english_patch.is_file() else "patch:\n"
+    if english == "melt_eng":
+        existing = existing.rstrip() + '\n  "engine/translators/@before 0": lua_translator@*suishen_english_spelling*contractions\n'
     english_filter = '    - lua_filter@*suishen_english_spelling\n' if english == "melt_eng" else ""
     save(english_patch, existing.rstrip() + '\n  "engine/filters/+":\n' + english_filter +
          '    - lua_filter@*suishen_candidate_origin\n    - lua_filter@*suishen_privacy\n')
