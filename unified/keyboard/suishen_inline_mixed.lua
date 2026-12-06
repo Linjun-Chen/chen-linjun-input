@@ -36,34 +36,34 @@ local platform_suffixes = {
 }
 local convert_codes = { full = "zhuancheng", flypy = "vrig" }
 local formats = { csv = true, json = true, sql = true, yaml = true }
--- Only recognized capitalized or explicitly separated terms can affect Xiaohe.
-local xiaohe_acronyms = [[
+-- Additional names are recognized only when explicitly marked in the input.
+local explicit_acronyms = [[
     ADC AR AUC BER CAN CRC DAC DCT DFT DP DPI DVI ECG EEG EMG ESD FFT FIR
     FPGA GCC GUID HDMI IIR JPEG LPC MAE MDCT MSE PCB PCI PID PNG PSNR
     PWM RMS SNR SPI SSIM SVG TCP TID UDP UID UART UUID VGA XML
 ]]
-local xiaohe_names = {
+local explicit_names = {
     autocad = "AutoCAD", cmake = "CMake", displayport = "DisplayPort",
     firefox = "Firefox", javascript = "JavaScript", latex = "LaTeX",
     libreoffice = "LibreOffice", mathjax = "MathJax", mathml = "MathML",
     numpy = "NumPy", onedrive = "OneDrive",
     openai = "OpenAI", pcie = "PCIe", powerpoint = "PowerPoint", powershell = "PowerShell",
-    pytorch = "PyTorch", tensorflow = "TensorFlow", tex = "TeX", typescript = "TypeScript",
+    pytorch = "PyTorch", socket = "Socket", tensorflow = "TensorFlow", tex = "TeX", typescript = "TypeScript",
 }
 local by_initial = {}
 
-local function register(word, casing, xiaohe_only)
+local function register(word, casing, explicit_only)
     local key = word:sub(1, 1)
     by_initial[key] = by_initial[key] or {}
     local group = by_initial[key]
-    group[#group + 1] = { code = word, casing = casing, xiaohe_only = xiaohe_only }
+    group[#group + 1] = { code = word, casing = casing, explicit_only = explicit_only }
 end
 
 for word, casing in pairs(acronyms) do register(word, casing) end
 for _, word in ipairs(words) do register(word) end
 for code, casing in pairs(phrases) do register(code, casing) end
-for acronym in xiaohe_acronyms:gmatch("%u+") do register(acronym:lower(), acronym, true) end
-for code, casing in pairs(xiaohe_names) do register(code, casing, true) end
+for acronym in explicit_acronyms:gmatch("%u+") do register(acronym:lower(), acronym, true) end
+for code, casing in pairs(explicit_names) do register(code, casing, true) end
 for _, group in pairs(by_initial) do
     table.sort(group, function(a, b)
         return #a.code > #b.code or (#a.code == #b.code and a.code < b.code)
@@ -88,7 +88,7 @@ local function find_terms(raw, full)
         if group then
             for _, term in ipairs(group) do
                 local last = first + #term.code - 1
-                if (not full or not term.xiaohe_only) and lower:sub(first, last) == term.code then
+                if lower:sub(first, last) == term.code then
                     local typed = raw:sub(first, last)
                     -- A Pinyin syllable can start with an apostrophe before a vowel.
                     -- Only a pair of explicit apostrophes marks a Latin boundary.
@@ -96,13 +96,17 @@ local function find_terms(raw, full)
                         and raw:sub(first - 1, first - 1) == "'" and raw:sub(last + 1, last + 1) == "'"
                     local marked = delimited or
                         (typed:match("[A-Z]") and uppercase_boundary(raw, first, last))
-                    if (full and (#typed >= 3 or typed == term.casing or delimited))
-                        or (not full and marked) then
+                    local requires_boundary = not full or term.explicit_only
+                    if (requires_boundary and marked) or (not requires_boundary
+                        and (#typed >= 3 or typed == term.casing or delimited)) then
                         local text = term.casing or typed
-                        if term.xiaohe_only and not delimited then text = typed end
+                        if term.explicit_only and not delimited then text = typed end
                         terms[#terms + 1] = {
                             first = first, last = last, code = term.code,
-                            text = text, delimited = delimited,
+                            text = text, delimited = delimited, marked = marked,
+                            -- In Full Pinyin these names extend clause matching.
+                            -- Other sentences keep the established spelling path.
+                            requires_clause = full and term.explicit_only,
                         }
                     end
                 end
@@ -115,7 +119,7 @@ local function find_terms(raw, full)
             local known = terms[group_start]
             if token and (not known or known.last ~= first + #token - 1) then
                 table.insert(terms, group_start, {
-                    first = first, last = first + #token - 1, code = token:lower(), text = token,
+                    first = first, last = first + #token - 1, code = token:lower(), text = token, marked = true,
                 })
             end
         end
@@ -197,6 +201,110 @@ local function ends_with_any(text, choices)
     end
 end
 
+-- Match a complete clause next to an explicitly typed Latin term. An open-ended
+-- replacement of 后在 or 一 would also change valid Chinese sentences.
+local clause_actions = {
+    ["试"] = {"shi", "ui"}, ["试试"] = {"shishi", "uiui"}, ["试一次"] = {"shiyici", "uiyici"},
+    ["重试"] = {"chongshi", "isui"}, ["登录"] = {"denglu", "dglu"}, ["运行"] = {"yunxing", "yyxk"},
+    ["连接"] = {"lianjie", "lmjp"}, ["刷新"] = {"shuaxin", "uxxb"}, ["尝试"] = {"changshi", "ihui"},
+    ["打开"] = {"dakai", "dakd"}, ["启动"] = {"qidong", "qids"}, ["导出"] = {"daochu", "dciu"},
+    ["输入"] = {"shuru", "uuru"}, ["检查"] = {"jiancha", "jmia"}, ["编译"] = {"bianyi", "bmyi"},
+    ["安装"] = {"anzhuang", "anvl"}, ["另存"] = {"lingcun", "lkcy"}, ["启用"] = {"qiyong", "qiys"},
+    ["导入"] = {"daoru", "dcru"}, ["查看"] = {"chakan", "iakj"}, ["测试"] = {"ceshi", "ceui"},
+    ["保存"] = {"baocun", "bccy"}, ["重启"] = {"chongqi", "isqi"}, ["重连"] = {"chonglian", "islm"},
+    ["停止"] = {"tingzhi", "tkvi"}, ["上传"] = {"shangchuan", "uhir"}, ["提交"] = {"tijiao", "tijn"},
+    ["删除"] = {"shanchu", "ujiu"}, ["退出"] = {"tuichu", "tviu"}, ["关闭"] = {"guanbi", "grbi"},
+    ["运行测试"] = {"yunxingceshi", "yyxkceui"}, ["导出文件"] = {"daochuwenjian", "dciuwfjm"},
+    ["连接服务"] = {"lianjiefuwu", "lmjpfuwu"}, ["发送到"] = {"fasongdao", "fassdc"},
+    ["发送"] = {"fasong", "fass"}, ["完成"] = {"wancheng", "wjig"}, ["恢复"] = {"huifu", "hvfu"},
+    ["超时"] = {"chaoshi", "icui"}, ["建立"] = {"jianli", "jmli"}, ["中断"] = {"zhongduan", "vsdr"},
+    ["断开"] = {"duankai", "drkd"}, ["更新"] = {"gengxin", "ggxb"}, ["结束"] = {"jieshu", "jpuu"},
+    ["生效"] = {"shengxiao", "ugxn"}, ["挂载"] = {"guazai", "gxzd"}, ["用完"] = {"yongwan", "yswj"},
+    ["失效"] = {"shixiao", "uixn"}, ["禁用"] = {"jinyong", "jbys"}, ["卸载"] = {"xiezai", "xpzd"},
+    ["异常"] = {"yichang", "yiih"}, ["正常"] = {"zhengchang", "vgih"},
+}
+local clause_subjects = {
+    {"连接", "lianjie", "lmjp", "恢复 超时 建立 关闭 中断 断开 失效 异常 正常"},
+    {"请求", "qingqiu", "qkqq", "超时 完成 发送 中断 异常"},
+    {"文档", "wendang", "wfdh", "删除 更新 保存 导出 上传"},
+    {"文件", "wenjian", "wfjm", "删除 更新 保存 导出 导入 上传"},
+    {"下载", "xiazai", "xxzd", "完成 停止 中断"}, {"安装", "anzhuang", "anvl", "完成 停止 中断"},
+    {"更新", "gengxin", "ggxb", "完成 停止 中断"}, {"部署", "bushu", "buuu", "完成 停止 中断"},
+    {"同步", "tongbu", "tsbu", "完成 启动 停止 中断 异常"},
+    {"识别", "shibie", "uibp", "完成 停止 结束 异常"},
+    {"进程", "jincheng", "jbig", "启动 停止 结束 异常"},
+    {"容器", "rongqi", "rsqi", "启动 停止 关闭 重启"},
+    {"服务", "fuwu", "fuwu", "启动 停止 关闭 重启 恢复 异常 正常"},
+    {"解析", "jiexi", "jpxi", "完成 恢复 超时 异常 正常"},
+    {"登录", "denglu", "dglu", "完成 启用 关闭 结束 超时 异常"},
+    {"调试", "tiaoshi", "tnui", "启动 启用 关闭 结束"},
+    {"接口", "jiekou", "jpkz", "连接 断开 启用 关闭 异常 正常"},
+    {"配置", "peizhi", "pwvi", "生效 更新 恢复 删除 保存"},
+    {"提交", "tijiao", "tijn", "完成 保存"}, {"启动", "qidong", "qids", "完成 异常 正常"},
+    {"预览", "yulan", "yulj", "完成 关闭 结束"},
+    {"储存", "chucun", "iucy", "挂载"}, {"存储", "cunchu", "cyiu", "挂载"},
+    {"内存", "neicun", "nwcy", "用完"},
+}
+local prior_actions = {
+    "重连", "重启", "重载", "重置", "安装", "卸载", "下载", "更新", "升级", "配置", "部署", "修改", "调整",
+    "打开", "关闭", "启动", "启用", "禁用", "退出", "登录", "保存", "清理", "切换", "选择", "连接", "长按",
+    "编译", "执行", "写好", "加载", "运行",
+}
+local time_markers = {
+    {"后再", "houzai", "hzzd"}, {"之后再", "zhihouzai", "vihzzd"}, {"以后再", "yihouzai", "yihzzd"},
+    {"然后再", "ranhouzai", "rjhzzd"}, {"后", "hou", "hz"}, {"之后", "zhihou", "vihz"},
+    {"以后", "yihou", "yihz"},
+}
+local clause_joiners = {{"再", "zai", "zd"}, {"并", "bing", "bk"}}
+local joined_actions = {
+    "启动", "检查", "保存", "发送到", "打开", "导入", "运行", "上传", "刷新", "导出", "删除", "查看", "登录",
+}
+
+local function index_clauses(spelling)
+    local actions, states, joined = {}, {}, {}
+    for _, marker in ipairs(time_markers) do
+        for action in ("试 试试 试一次 重试 登录 运行 连接 刷新 尝试 打开 启动 导出 输入 检查 编译 安装 另存 启用 " ..
+            "导入 查看 测试 保存 重启 重连 停止 上传 提交 删除 退出 关闭 运行测试 导出文件 连接服务"):gmatch("%S+") do
+            actions[marker[spelling + 1] .. clause_actions[action][spelling]] = marker[1] .. action
+        end
+    end
+    for _, subject in ipairs(clause_subjects) do
+        for action in subject[4]:gmatch("%S+") do
+            local completion = (action == "异常" or action == "正常") and "" or "已"
+            local code = subject[spelling + 1] .. (completion == "" and "" or "yi") .. clause_actions[action][spelling]
+            states[code] = subject[1] .. completion .. action
+        end
+    end
+    for _, connector in ipairs(clause_joiners) do
+        for _, action in ipairs(joined_actions) do
+            joined[#joined + 1] = {
+                code = connector[spelling + 1] .. clause_actions[action][spelling], text = connector[1] .. action,
+            }
+        end
+    end
+    return { actions = actions, states = states, joined = joined }
+end
+
+local full_clauses, xiaohe_clauses = index_clauses(1), index_clauses(2)
+
+local function read_clause(term, code, left, full, followed_by_term)
+    if not term or not term.marked or #code < 4 then return end
+    local clauses = full and full_clauses or xiaohe_clauses
+    local action = clauses.actions[code]
+    if action and ends_with_any(left or "", prior_actions) then return action end
+    local state = clauses.states[code]
+    if state == "连接已失效" and link_hosts[term.code] then return "链接已失效" end
+    if state then return state end
+    if followed_by_term then
+        for _, tail in ipairs(clauses.joined) do
+            if code:sub(-#tail.code) == tail.code then
+                state = clauses.states[code:sub(1, -#tail.code - 1)]
+                if state then return state .. tail.text end
+            end
+        end
+    end
+end
+
 local function technical_prefix(term, code, right)
     if (code == "dciu" or code == "qkdciu") and document_formats[term.code]
         and starts_with_any(right, export_objects) then
@@ -266,36 +374,40 @@ local function build_candidate(raw, translator, full)
         return term.text
     end
 
-    local function match(first, index, remaining, has_chinese, previous)
+    local function match(first, index, remaining, has_chinese, previous, previous_left)
         for i = index, #terms do
             local term = terms[i]
             if term.first >= first then
-                local left = span(first, term.first - 1)
+                local code = slice(first, term.first - 1)
+                local clause_left = read_clause(previous, code, previous_left, full, term.marked)
+                local left = span(first, term.first - 1) or clause_left
                 if left then
                     local chinese = has_chinese or left ~= ""
-                    local right, right_delimited, literal_right
+                    local right, right_delimited, literal_right, right_context
                     if remaining > 1 then
-                        right, right_delimited, literal_right =
-                            match(term.last + 1, i + 1, remaining - 1, chinese, term)
+                        right, right_delimited, literal_right, right_context =
+                            match(term.last + 1, i + 1, remaining - 1, chinese, term, left)
                     end
                     if not right then
-                        right = span(term.last + 1, #raw)
+                        local tail = slice(term.last + 1, #raw)
+                        literal_right = span(term.last + 1, #raw)
+                        local clause_right = read_clause(term, tail, left, full)
+                        right_context = clause_right ~= nil
+                        right = clause_right or literal_right
                         if right == "" and not chinese then right = nil end
-                        if right and not full then
-                            literal_right = right
-                            right = technical_suffix(term, slice(term.last + 1, #raw), right, left) or right
+                        if not full and right and right == literal_right then
+                            right = technical_suffix(term, tail, right, left) or right
                         end
                     end
-                    if right then
-                        local revised = with_context(first, previous, term)
+                    if right and (not term.requires_clause or clause_left or right_context) then
+                        local revised = with_context(first, previous, term) or clause_left
                         if not full and not revised then
-                            local code = slice(first, term.first - 1)
                             revised = technical_prefix(term, code, right) or
                                 (previous and technical_suffix(previous, code, left, ""))
                         end
                         local text = term_text(term)
                         return join(revised or left, text, right), term.delimited or right_delimited,
-                            join(left, text, literal_right or right)
+                            join(left, text, literal_right or right), clause_left ~= nil
                     end
                 end
             end

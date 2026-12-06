@@ -1,0 +1,249 @@
+scheme	kind	keys	expected
+xiaohe	sequence	grbiDockerhzzdui	关闭 Docker 后再试
+full	sequence	guanbiDockerhouzaishi	关闭 Docker 后再试
+xiaohe	sequence	iszdRedishzzddglu	重载 Redis 后再登录
+full	sequence	chongzaiRedishouzaidenglu	重载 Redis 后再登录
+xiaohe	sequence	ugjiPythonvihzzdyyxk	升级 Python 之后再运行
+full	sequence	shengjiPythonzhihouzaiyunxing	升级 Python 之后再运行
+xiaohe	sequence	isviDNSyihzzdlmjp	重置 DNS 以后再连接
+full	sequence	chongzhiDNSyihouzailianjie	重置 DNS 以后再连接
+xiaohe	sequence	buuuNginxhzzduxxb	部署 Nginx 后再刷新
+full	sequence	bushuNginxhouzaishuaxin	部署 Nginx 后再刷新
+xiaohe	sequence	qphrVPNhzzdihui	切换 VPN 后再尝试
+full	sequence	qiehuanVPNhouzaichangshi	切换 VPN 后再尝试
+xiaohe	sequence	tviuGitHubhzzddakd	退出 GitHub 后再打开
+full	sequence	tuichuGitHubhouzaidakai	退出 GitHub 后再打开
+xiaohe	sequence	xxzdAndroidvihzzdqids	下载 Android 之后再启动
+full	sequence	xiazaiAndroidzhihouzaiqidong	下载 Android 之后再启动
+xiaohe	sequence	bccyExcelhzzddciu	保存 Excel 后再导出
+full	sequence	baocunExcelhouzaidaochu	保存 Excel 后再导出
+xiaohe	sequence	grbiSSHhzzduuru	关闭 SSH 后再输入
+full	sequence	guanbiSSHhouzaishuru	关闭 SSH 后再输入
+xiaohe	sequence	dakdPowerShellhzzdjmia	打开 PowerShell 后再检查
+full	sequence	dakaiPowerShellhouzaijiancha	打开 PowerShell 后再检查
+xiaohe	sequence	ggxbSDKyihzzdbmyi	更新 SDK 以后再编译
+full	sequence	gengxinSDKyihouzaibianyi	更新 SDK 以后再编译
+xiaohe	sequence	xpzdLibreOfficehzzdanvl	卸载 LibreOffice 后再安装
+full	sequence	xiezaiLibreOfficehouzaianzhuang	卸载 LibreOffice 后再安装
+xiaohe	sequence	isqiChromehzzdlkcy	重启 Chrome 后再另存
+full	sequence	chongqiChromehouzailingcun	重启 Chrome 后再另存
+xiaohe	sequence	qkliCachehzzdyyxk	清理 Cache 后再运行
+full	sequence	qingliCachehouzaiyunxing	清理 Cache 后再运行
+xiaohe	sequence	jbysOCRhzzdqiys	禁用 OCR 后再启用
+full	sequence	jinyongOCRhouzaiqiyong	禁用 OCR 后再启用
+xiaohe	sequence	lmjpUSBhzzddcru	连接 USB 后再导入
+full	sequence	lianjieUSBhouzaidaoru	连接 USB 后再导入
+xiaohe	sequence	dakdWinDowshzzdiakj	打开 WinDows 后再查看
+full	sequence	dakaiWinDowshouzaichakan	打开 WinDows 后再查看
+xiaohe	sequence	bmyiCMakehzzdceui	编译 CMake 后再测试
+full	sequence	bianyiCMakehouzaiceshi	编译 CMake 后再测试
+xiaohe	sequence	xqgdAPIvihzzdbccy	修改 API 之后再保存
+full	sequence	xiugaiAPIzhihouzaibaocun	修改 API 之后再保存
+xiaohe	sequence	jkgojbjixqfuzdqiysVPNhzzduiyici	经过紧急修复再启用 VPN 后再试一次
+full	sequence	jingguojinjixiufuzaiqiyongVPNhouzaishiyici	经过紧急修复再启用 VPN 后再试一次
+xiaohe	sequence	xrzeCSVrjhzzddciu	选择 CSV 然后再导出
+full	sequence	xuanzeCSVranhouzaidaochu	选择 CSV 然后再导出
+xiaohe	sequence	anvlFirefoxhzisqi	安装 Firefox 后重启
+full	sequence	anzhuangFirefoxhouchongqi	安装 Firefox 后重启
+xiaohe	sequence	xxzdPowerPointhzqids	下载 PowerPoint 后启动
+full	sequence	xiazaiPowerPointhouqidong	下载 PowerPoint 后启动
+xiaohe	sequence	ggxbAndroidvihzisqi	更新 Android 之后重启
+full	sequence	gengxinAndroidzhihouchongqi	更新 Android 之后重启
+xiaohe	sequence	islmVPNhzzdlmjpfuwu	重连 VPN 后再连接服务
+full	sequence	chonglianVPNhouzailianjiefuwu	重连 VPN 后再连接服务
+xiaohe	sequence	ihanUSBhzzdtkvi	长按 USB 后再停止
+full	sequence	changanUSBhouzaitingzhi	长按 USB 后再停止
+xiaohe	sequence	pwviYAMLhzzdyyxkceui	配置 YAML 后再运行测试
+full	sequence	peizhiYAMLhouzaiyunxingceshi	配置 YAML 后再运行测试
+xiaohe	sequence	xrzeExcelhzzddciuwfjm	选择 Excel 后再导出文件
+full	sequence	xuanzeExcelhouzaidaochuwenjian	选择 Excel 后再导出文件
+xiaohe	sequence	qkugjiLinuxhzzduhir	请升级 Linux 后再上传
+full	sequence	qingshengjiLinuxhouzaishangchuan	请升级 Linux 后再上传
+xiaohe	state	HTTPqkqqyiicui	HTTP 请求已超时
+full	state	HTTPqingqiuyichaoshi	HTTP 请求已超时
+xiaohe	state	diyigeAPIqkqqyiwjig	第一个 API 请求已完成
+full	state	diyigeAPIqingqiuyiwancheng	第一个 API 请求已完成
+xiaohe	state	Socketlmjpyidrkd	Socket 连接已断开
+full	state	Socketlianjieyiduankai	Socket 连接已断开
+xiaohe	state	VPNlmjpyihvfu	VPN 连接已恢复
+full	state	VPNlianjieyihuifu	VPN 连接已恢复
+xiaohe	state	SSHlmjpyijmli	SSH 连接已建立
+full	state	SSHlianjieyijianli	SSH 连接已建立
+xiaohe	state	GitHublmjpyiuixn	GitHub 链接已失效
+full	state	GitHublianjieyishixiao	GitHub 链接已失效
+xiaohe	state	UDPlmjpvgih	UDP 连接正常
+full	state	UDPlianjiezhengchang	UDP 连接正常
+xiaohe	state	SDKwfdhyiujiu	SDK 文档已删除
+full	state	SDKwendangyishanchu	SDK 文档已删除
+xiaohe	state	xbdeAPIwfdhyiggxb	新的 API 文档已更新
+full	state	xindeAPIwendangyigengxin	新的 API 文档已更新
+xiaohe	state	Excelwfdhyibccy	Excel 文档已保存
+full	state	Excelwendangyibaocun	Excel 文档已保存
+xiaohe	state	JSONwfjmyidciu	JSON 文件已导出
+full	state	JSONwenjianyidaochu	JSON 文件已导出
+xiaohe	state	CSVwfjmyidcru	CSV 文件已导入
+full	state	CSVwenjianyidaoru	CSV 文件已导入
+xiaohe	state	PDFwfjmyiuhir	PDF 文件已上传
+full	state	PDFwenjianyishangchuan	PDF 文件已上传
+xiaohe	state	Wordwfjmyiujiu	Word 文件已删除
+full	state	Wordwenjianyishanchu	Word 文件已删除
+xiaohe	state	APKxxzdyiwjig	APK 下载已完成
+full	state	APKxiazaiyiwancheng	APK 下载已完成
+xiaohe	state	APKanvlyiwjig	APK 安装已完成
+full	state	APKanzhuangyiwancheng	APK 安装已完成
+xiaohe	state	Androidggxbyiwjig	Android 更新已完成
+full	state	Androidgengxinyiwancheng	Android 更新已完成
+xiaohe	state	Linuxbuuuyiwjig	Linux 部署已完成
+full	state	Linuxbushuyiwancheng	Linux 部署已完成
+xiaohe	state	GitHubtsbuyiwjig	GitHub 同步已完成
+full	state	GitHubtongbuyiwancheng	GitHub 同步已完成
+xiaohe	state	GoogleDrivetsbuyiqids	Google Drive 同步已启动
+full	state	GoogleDrivetongbuyiqidong	Google Drive 同步已启动
+xiaohe	state	OCRuibpyiwjig	OCR 识别已完成
+full	state	OCRshibieyiwancheng	OCR 识别已完成
+xiaohe	state	ASRuibpyijpuu	ASR 识别已结束
+full	state	ASRshibieyijieshu	ASR 识别已结束
+xiaohe	state	Redisjbigyijpuu	Redis 进程已结束
+full	state	Redisjinchengyijieshu	Redis 进程已结束
+xiaohe	state	Dockerrsqiyiqids	Docker 容器已启动
+full	state	Dockerrongqiyiqidong	Docker 容器已启动
+xiaohe	state	Dockerrsqiyitkvi	Docker 容器已停止
+full	state	Dockerrongqiyitingzhi	Docker 容器已停止
+xiaohe	state	Nginxfuwuyigrbi	Nginx 服务已关闭
+full	state	Nginxfuwuyiguanbi	Nginx 服务已关闭
+xiaohe	state	Nginxfuwuyiisqi	Nginx 服务已重启
+full	state	Nginxfuwuyichongqi	Nginx 服务已重启
+xiaohe	state	DNSjpxiyiicui	DNS 解析已超时
+full	state	DNSjiexiyichaoshi	DNS 解析已超时
+xiaohe	state	DNSjpxivgih	DNS 解析正常
+full	state	DNSjiexizhengchang	DNS 解析正常
+xiaohe	state	Pythonjbigyitkvi	Python 进程已停止
+full	state	Pythonjinchengyitingzhi	Python 进程已停止
+xiaohe	state	Windowsdgluyijpuu	Windows 登录已结束
+full	state	Windowsdengluyijieshu	Windows 登录已结束
+xiaohe	state	SSHdgluyigrbi	SSH 登录已关闭
+full	state	SSHdengluyiguanbi	SSH 登录已关闭
+xiaohe	state	SSHdgluyiicui	SSH 登录已超时
+full	state	SSHdengluyichaoshi	SSH 登录已超时
+xiaohe	state	UARTtnuiyiqids	UART 调试已启动
+full	state	UARTtiaoshiyiqidong	UART 调试已启动
+xiaohe	state	USBtnuiyigrbi	USB 调试已关闭
+full	state	USBtiaoshiyiguanbi	USB 调试已关闭
+xiaohe	state	HDMIjpkzyilmjp	HDMI 接口已连接
+full	state	HDMIjiekouyilianjie	HDMI 接口已连接
+xiaohe	state	UARTjpkzyidrkd	UART 接口已断开
+full	state	UARTjiekouyiduankai	UART 接口已断开
+xiaohe	state	JSONpwviyiugxn	JSON 配置已生效
+full	state	JSONpeizhiyishengxiao	JSON 配置已生效
+xiaohe	state	YAMLpwviyiggxb	YAML 配置已更新
+full	state	YAMLpeizhiyigengxin	YAML 配置已更新
+xiaohe	state	APIpwviyihvfu	API 配置已恢复
+full	state	APIpeizhiyihuifu	API 配置已恢复
+xiaohe	state	Gittijnyiwjig	Git 提交已完成
+full	state	Gittijiaoyiwancheng	Git 提交已完成
+xiaohe	state	GitHubtsbuyitkvi	GitHub 同步已停止
+full	state	GitHubtongbuyitingzhi	GitHub 同步已停止
+xiaohe	state	OneDrivetsbuyivsdr	OneDrive 同步已中断
+full	state	OneDrivetongbuyizhongduan	OneDrive 同步已中断
+xiaohe	state	TCPqidsyiih	TCP 启动异常
+full	state	TCPqidongyichang	TCP 启动异常
+xiaohe	state	PDFyuljyiwjig	PDF 预览已完成
+full	state	PDFyulanyiwancheng	PDF 预览已完成
+xiaohe	calibration	GitHublmjpyiicui	GitHub 连接已超时
+full	calibration	GitHublianjieyichaoshi	GitHub 连接已超时
+xiaohe	calibration	GitLablmjpyivsdr	GitLab 连接已中断
+full	calibration	GitLablianjieyizhongduan	GitLab 连接已中断
+xiaohe	calibration	UDPlmjpyiih	UDP 连接异常
+full	calibration	UDPlianjieyichang	UDP 连接异常
+xiaohe	multiple	dakdWordhzzddcruPDFbcgc	打开 Word 后再导入 PDF 报告
+full	multiple	dakaiWordhouzaidaoruPDFbaogao	打开 Word 后再导入 PDF 报告
+xiaohe	multiple	ggxbAPIhzzdjmiaDNSjpxi	更新 API 后再检查 DNS 解析
+full	multiple	gengxinAPIhouzaijianchaDNSjiexi	更新 API 后再检查 DNS 解析
+xiaohe	multiple	bccyExcelvihzzddciuCSVwfjm	保存 Excel 之后再导出 CSV 文件
+full	multiple	baocunExcelzhihouzaidaochuCSVwenjian	保存 Excel 之后再导出 CSV 文件
+xiaohe	multiple	dakdGitHubhzzdislmVPN	打开 GitHub 后再重连 VPN
+full	multiple	dakaiGitHubhouzaichonglianVPN	打开 GitHub 后再重连 VPN
+xiaohe	multiple	xxzdChromehzzddgluGitHub	下载 Chrome 后再登录 GitHub
+full	multiple	xiazaiChromehouzaidengluGitHub	下载 Chrome 后再登录 GitHub
+xiaohe	multiple	JSONpwviyiugxnzdqidsNginx	JSON 配置已生效再启动 Nginx
+full	multiple	JSONpeizhiyishengxiaozaiqidongNginx	JSON 配置已生效再启动 Nginx
+xiaohe	multiple	SSHlmjpyidrkdzdjmiaVPN	SSH 连接已断开再检查 VPN
+full	multiple	SSHlianjieyiduankaizaijianchaVPN	SSH 连接已断开再检查 VPN
+xiaohe	multiple	APIqkqqyiwjigbkbccyJSONwfjm	API 请求已完成并保存 JSON 文件
+full	multiple	APIqingqiuyiwanchengbingbaocunJSONwenjian	API 请求已完成并保存 JSON 文件
+xiaohe	multiple	CSVwfjmyidciubkfassdcGoogleDrive	CSV 文件已导出并发送到 Google Drive
+full	multiple	CSVwenjianyidaochubingfasongdaoGoogleDrive	CSV 文件已导出并发送到 Google Drive
+xiaohe	multiple	VPNlmjpyihvfuzddakdGitHub	VPN 连接已恢复再打开 GitHub
+full	multiple	VPNlianjieyihuifuzaidakaiGitHub	VPN 连接已恢复再打开 GitHub
+xiaohe	multiple	dakdExcelhzzddciuCSVbkdcruPython	打开 Excel 后再导出 CSV 并导入 Python
+full	multiple	dakaiExcelhouzaidaochuCSVbingdaoruPython	打开 Excel 后再导出 CSV 并导入 Python
+xiaohe	multiple	ggxbLinuxvihzzdyyxkDockerrsqi	更新 Linux 之后再运行 Docker 容器
+full	multiple	gengxinLinuxzhihouzaiyunxingDockerrongqi	更新 Linux 之后再运行 Docker 容器
+xiaohe	control	APIqkqqyiicuijqisui	API 请求一超时就重试
+full	control	APIqingqiuyichaoshijiuchongshi	API 请求一超时就重试
+xiaohe	control	DNSjpxiyihvfujqhvbc	DNS 解析一恢复就汇报
+full	control	DNSjiexiyihuifujiuhuibao	DNS 解析一恢复就汇报
+xiaohe	control	GitHubggxbyiwjigjqtsvi	GitHub 更新一完成就通知
+full	control	GitHubgengxinyiwanchengjiutongzhi	GitHub 更新一完成就通知
+xiaohe	control	USBtnuiyiqidsjqgrbi	USB 调试一启动就关闭
+full	control	USBtiaoshiyiqidongjiuguanbi	USB 调试一启动就关闭
+xiaohe	control	OCRuibpyijpuujqbccy	OCR 识别一结束就保存
+full	control	OCRshibieyijieshujiubaocun	OCR 识别一结束就保存
+xiaohe	control	PDFwfjmyixxzdwjjqdakd	PDF 文件一下载完就打开
+full	control	PDFwenjianyixiazaiwanjiudakai	PDF 文件一下载完就打开
+xiaohe	control	VPNlmjpyidrkdjqislm	VPN 连接一断开就重连
+full	control	VPNlianjieyiduankaijiuchonglian	VPN 连接一断开就重连
+xiaohe	control	UARTjpkzyilmjpjqlldg	UART 接口一连接就亮灯
+full	control	UARTjiekouyilianjiejiuliangdeng	UART 接口一连接就亮灯
+xiaohe	control	dakdWordhzzdtuuugrgszo	打开 Word 后在图书馆工作
+full	control	dakaiWordhouzaitushuguangongzuo	打开 Word 后在图书馆工作
+xiaohe	control	grbiExcelhzzdgssidgta	关闭 Excel 后在公司等他
+full	control	guanbiExcelhouzaigongsidengta	关闭 Excel 后在公司等他
+xiaohe	control	xxzdPythonhzzdjxxtxi	下载 Python 后在家学习
+full	control	xiazaiPythonhouzaijiaxuexi	下载 Python 后在家学习
+xiaohe	control	lmuhVPNhzzdhvyiuiddve	连上 VPN 后在会议室待着
+full	control	lianshangVPNhouzaihuiyishidaizhe	连上 VPN 后在会议室待着
+xiaohe	control	dakdGitHubhzzdbmjiqilixqgd	打开 GitHub 后在编辑器里修改
+full	control	dakaiGitHubhouzaibianjiqilixiugai	打开 GitHub 后在编辑器里修改
+xiaohe	control	qidsDockerhzzdhztdyyxk	启动 Docker 后在后台运行
+full	control	qidongDockerhouzaihoutaiyunxing	启动 Docker 后在后台运行
+xiaohe	control	xmjmiaCSVwfjmzddciu	先检查 CSV 文件再导出
+full	control	xianjianchaCSVwenjianzaidaochu	先检查 CSV 文件再导出
+xiaohe	control	SQLqkqqyiugiguijmwwvy	SQL 请求以生成时间为准
+full	control	SQLqingqiuyishengchengshijianweizhun	SQL 请求以生成时间为准
+xiaohe	control	YAMLpwviyixmihwwvy	YAML 配置以现场为准
+full	control	YAMLpeizhiyixianchangweizhun	YAML 配置以现场为准
+xiaohe	control	qkbaGitHublmjpfagwwo	请把 GitHub 链接发给我
+full	control	qingbaGitHublianjiefageiwo	请把 GitHub 链接发给我
+xiaohe	control	GitHublmjpxlmuyzjige	GitHub 连接项目有几个
+full	control	GitHublianjiexiangmuyoujige	GitHub 连接项目有几个
+xiaohe	control	VPNlmjpihihuibd	VPN 连接常常失败
+full	control	VPNlianjiechangchangshibai	VPN 连接常常失败
+xiaohe	control	Androidwfdhyijkggxb	Android 文档已经更新
+full	control	Androidwendangyijinggengxin	Android 文档已经更新
+xiaohe	control	ASRuibpiuxmyiih	ASR 识别出现异常
+full	control	ASRshibiechuxianyichang	ASR 识别出现异常
+xiaohe	control	Excelwfdhyilvbccy	Excel 文档一律保存
+full	control	Excelwendangyilvbaocun	Excel 文档一律保存
+xiaohe	control	APIwfdhbccyle	API 文档保存了
+full	control	APIwendangbaocunle	API 文档保存了
+xiaohe	calibration	islmVPNhzzdui	重连 VPN 后再试
+full	calibration	chonglianVPNhouzaishi	重连 VPN 后再试
+xiaohe	calibration	isqiRedishzzdui	重启 Redis 后再试
+full	calibration	chongqiRedishouzaishi	重启 Redis 后再试
+xiaohe	calibration	anvlPythonhzisqi	安装 Python 后重启
+full	calibration	anzhuangPythonhouchongqi	安装 Python 后重启
+xiaohe	calibration	xphcSQLvihzzdyyxk	写好 SQL 之后再运行
+full	calibration	xiehaoSQLzhihouzaiyunxing	写好 SQL 之后再运行
+xiaohe	calibration	USBtnuiyiqids	USB 调试已启动
+full	calibration	USBtiaoshiyiqidong	USB 调试已启动
+xiaohe	calibration	SDKwfdhyiggxb	SDK 文档已更新
+full	calibration	SDKwendangyigengxin	SDK 文档已更新
+xiaohe	calibration	DNSjpxiyihvfu	DNS 解析已恢复
+full	calibration	DNSjiexiyihuifu	DNS 解析已恢复
+xiaohe	calibration	APIpwviyiugxn	API 配置已生效
+full	calibration	APIpeizhiyishengxiao	API 配置已生效
+xiaohe	calibration	SSHdgluyiqiys	SSH 登录已启用
+full	calibration	SSHdengluyiqiyong	SSH 登录已启用
+xiaohe	calibration	jmiaTCPqidsyiih	检查 TCP 启动异常
+full	calibration	jianchaTCPqidongyichang	检查 TCP 启动异常
