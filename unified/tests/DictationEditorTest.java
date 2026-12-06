@@ -38,6 +38,8 @@ public final class DictationEditorTest {
         englishPowerReview();
         malformedNumberReview();
         equalityChainReview();
+        poweredMultiplicationReview();
+        misnormalizedTensReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
         same("uncertain term remains a suggestion", spoken, terminology.formatted);
@@ -395,6 +397,55 @@ public final class DictationEditorTest {
             same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);
             same("no inferred change / " + control, review.formatted, acceptAll(review));
         }
+    }
+
+    private static void poweredMultiplicationReview() {
+        for (String[] example : new String[][] {
+            {"24乘105等于2的3次方程3的平方乘5乘7。", "24×105=2³×3²×5×7"},
+            {"421200等于二的4次方程，三的4次方程5的平方乘13。", "421200=2⁴×3⁴×5²×13"},
+            {"5的4次方乘7的6次方乘5的6次方乘7的4次方等于35的4次方程，35的6次方等于35的10次方。",
+                "5⁴×7⁶×5⁶×7⁴=35⁴×35⁶=35¹⁰"},
+            {"公式是二的三次方程五等于四十，随后检查。", "公式是 2³×5=40，随后检查。"}
+        }) {
+            String raw = example[0];
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+            same("operator suggestion requires confirmation", true, draft.formulaSuggestion);
+            same("declining keeps the original draft", raw, draft.withAcceptedTerms(new BitSet()));
+            same("accept corroborated multiplication", example[1], accept(draft, 0));
+            same("recovered operation keeps raw speech", raw, draft.raw);
+        }
+        for (String raw : new String[] {
+            "请解三次方程三乘x等于一。", "二的三次方程五。", "二的三次方程五等于四十一。",
+            "二的三次方程五等于四十等于四十一。", "照抄二的三次方程五等于四十。",
+            "二的三次方程五等于四十厘米。", "二的三次方程五等于四十，另外记一下。"
+        }) {
+            same("operator suggestion applies only to supported true equations / " + raw,
+                false, DictationEditor.draft(raw, null, "", true).formulaSuggestion);
+        }
+    }
+
+    private static void misnormalizedTensReview() {
+        String raw = "1加2的和乘1加3加3的平方，加三的立方的和乘1加317的和等于4560。";
+        String literal = "一加二的和乘一加三加三的平方加三的立方的和乘一加三十七的和等于四千五百六十";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("on-demand number review for suspected extra digit", true, draft.canReviewNumbers());
+        same("arithmetic alone does not guess a tens operand", false, draft.formulaSuggestion);
+        DictationEditor.Draft confirmed = draft.withNumberReview(literal);
+        same("the whole expression corroborates the spoken tens",
+            "(1+2)×(1+3+3²+3³)×(1+37)=4560", accept(confirmed, 0));
+        same("the draft with extra digit is available again", raw, confirmed.raw);
+        same("retaining the uncorrected format leaves the reading intact", raw,
+            confirmed.withAcceptedTerms(new BitSet()));
+        for (String alternate : new String[] {
+            "三十七", "", literal.replace("三十七", "37"), literal.replace("三十七", "三百一十七"),
+            literal.replace("四千五百六十", "四千五百六十一"), literal.replace("乘一加", "加一加"),
+            "照抄" + literal
+        }) {
+            same("no suggestion with a partial or conflicting reading / " + alternate,
+                draft, draft.withNumberReview(alternate));
+        }
+        DictationEditor.Draft known = DictationEditor.draft("6加317等于323。", null, "", true);
+        same("a valid three-digit operand remains literal", known, known.withNumberReview("六加三十七等于四十三"));
     }
 
     private static void fractionSpeechReview() {

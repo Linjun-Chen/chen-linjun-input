@@ -98,6 +98,12 @@ final class SpokenFormula {
     private static final Pattern MISHEARD_SCALE = Pattern.compile("(?<![" + NUMBER_CHARS
         + "])(?:10|十|(1|一))亿(?![" + NUMBER_CHARS + "])");
     private static final String REVIEW_NUMBER_CHARS = NUMBER_CHARS + "０-９億";
+    private static final Pattern MISHEARD_POWER_MULTIPLICATION = Pattern.compile("(?<=[" + REVIEW_NUMBER_CHARS
+        + "])次方程[ \\t　]*(?:[，,][ \\t　]*)?(?=[0-9０-９零〇一二三四五六七八九两十百千万亿億负負左(（])");
+    private static final Pattern INSERTED_ONE = Pattern.compile(
+        "(?<![" + REVIEW_NUMBER_CHARS + "])[2-9]1[1-9](?![" + REVIEW_NUMBER_CHARS + "])");
+    private static final Pattern SPOKEN_TENS = Pattern.compile(
+        "(?<![" + REVIEW_NUMBER_CHARS + "])[二三四五六七八九]十[一二三四五六七八九](?![" + REVIEW_NUMBER_CHARS + "])");
     private static final Pattern MALFORMED_NUMBER = Pattern.compile("(?<![" + REVIEW_NUMBER_CHARS
         + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])"
         + "|(乘以)(?=[ \\t　]*(?:等[于於]|[=＝]))");
@@ -493,7 +499,7 @@ final class SpokenFormula {
         if (!formatted.equals(original) && formatted.equals(formatExpression(original))
                 && NUMBER_RECHECK.matcher(formatted).find() && ARITHMETIC.matcher(formatted).find()) return true;
         GroupedMultiplication grouped = groupedMultiplication(raw);
-        return grouped != null && grouped.needsNumberReview() || reviewEqualityChain(raw, formatted) != null;
+        return grouped != null && grouped.needsNumberReview() || reviewNumericEquation(raw, formatted) != null;
     }
 
     static boolean canRecheckMultiplier(String raw, String formatted) {
@@ -541,8 +547,8 @@ final class SpokenFormula {
             ExpressionSpan reheard = singleLabeledExpression(alternate);
             if (reheard != null && primary.replacing(formatted, ten).equals(reheard.in(alternate))) return ten;
         }
-        EqualityChainReview chain = reviewEqualityChain(raw, formatted);
-        if (chain != null) return chain.confirm(formatted, original);
+        NumericEquationReview equation = reviewNumericEquation(raw, formatted);
+        if (equation != null) return equation.confirm(formatted, original);
         String heard = formatExpression(original);
         if (heard.equals(original)) return null;
         Matcher given = NUMERIC_VALUE.matcher(formatted);
@@ -583,10 +589,8 @@ final class SpokenFormula {
             heard.substring(heardStart, heardChangedEnd));
     }
 
-    private static EqualityChainReview reviewEqualityChain(String raw, String formatted) {
-        if (raw.length() > 160) return null;
-        Matcher equality = SPELLED_EQUALITY.matcher(raw);
-        if (!equality.find() || !equality.find() || LITERAL_NOTE.matcher(raw).find()) return null;
+    private static NumericEquationReview reviewNumericEquation(String raw, String formatted) {
+        if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
         boolean labeled = HEADING.matcher(raw).find();
         ExpressionSpan input = numberReviewSpan(raw, labeled);
         ExpressionSpan target = numberReviewSpan(formatted, labeled);
@@ -594,9 +598,11 @@ final class SpokenFormula {
             return null;
         // A recognizer can insert a comma within a numeral or within 分之.
         String body = EQUATION_NUMBER_PAUSE.matcher(input.in(raw)).replaceAll("");
+        Matcher equality = SPELLED_EQUALITY.matcher(body);
+        if (!equality.find() || !equality.find() && !INSERTED_ONE.matcher(body).find()) return null;
         List<List<String>> sides = numericEqualitySides(body);
         return sides.isEmpty() || consistentArithmetic(reviewEquation(body))
-            ? null : new EqualityChainReview(target, labeled, sides);
+            ? null : new NumericEquationReview(target, labeled, sides);
     }
 
     private static List<List<String>> numericEqualitySides(String text) {
@@ -612,16 +618,16 @@ final class SpokenFormula {
             sides.add(tokens.subList(start, i));
             start = i + 1;
         }
-        return sides.size() >= 3 && sides.size() <= 8 ? sides : List.of();
+        return sides.size() >= 2 && sides.size() <= 8 ? sides : List.of();
     }
 
-    /** Require a new reading of the same operations and two distinct unchanged sides. */
-    private static final class EqualityChainReview {
+    /** A chain needs two unchanged sides. A two-sided equation needs corroborated Mandarin tens. */
+    private static final class NumericEquationReview {
         final ExpressionSpan target;
         final boolean labeled;
         final List<List<String>> sides;
 
-        EqualityChainReview(ExpressionSpan target, boolean labeled, List<List<String>> sides) {
+        NumericEquationReview(ExpressionSpan target, boolean labeled, List<List<String>> sides) {
             this.target = target;
             this.labeled = labeled;
             this.sides = sides;
@@ -634,15 +640,16 @@ final class SpokenFormula {
             String body = alternate.in(spoken);
             List<List<String>> heard = numericEqualitySides(body);
             if (heard.size() != sides.size()) return null;
+            boolean single = sides.size() == 2;
             LinkedHashSet<List<String>> unchanged = new LinkedHashSet<>();
             int changed = 0;
             for (int i = 0; i < sides.size(); i++) {
                 List<String> before = sides.get(i);
                 List<String> after = heard.get(i);
                 if (before.equals(after)) unchanged.add(before);
-                else if (++changed > 2 || !oneChangedOperand(before, after)) return null;
+                else if (++changed > 2 || !oneChangedOperand(before, after, body, single)) return null;
             }
-            if (changed == 0 || unchanged.size() < 2) return null;
+            if (changed == 0 || unchanged.size() < (single ? 1 : 2)) return null;
             String reading = withoutFinalPeriod(body.trim());
             String rendered = reviewEquation(body);
             // Matching values cannot distinguish where a named operand starts.
@@ -653,7 +660,8 @@ final class SpokenFormula {
                 ? null : target.replacement(formatted, rendered, labeled);
         }
 
-        private static boolean oneChangedOperand(List<String> before, List<String> after) {
+        private static boolean oneChangedOperand(List<String> before, List<String> after, String spoken,
+                                                  boolean confirmTens) {
             if (before.size() != after.size()) return false;
             boolean changed = false;
             for (int i = 0; i < before.size(); i++) {
@@ -662,9 +670,20 @@ final class SpokenFormula {
                 if (left.equals(right)) continue;
                 if (changed || !EXACT_DECIMAL.matcher(left).matches() || !EXACT_DECIMAL.matcher(right).matches())
                     return false;
+                if (confirmTens && !confirmsSpokenTens(left, right, spoken)) return false;
                 changed = true;
             }
             return changed;
+        }
+
+        private static boolean confirmsSpokenTens(String before, String after, String spoken) {
+            if (!INSERTED_ONE.matcher(before).matches()
+                    || !after.equals(before.substring(0, 1) + before.substring(2))) return false;
+            Matcher tens = SPOKEN_TENS.matcher(spoken);
+            while (tens.find()) {
+                if (number(tens.group()).equals(after)) return true;
+            }
+            return false;
         }
     }
 
@@ -1035,6 +1054,8 @@ final class SpokenFormula {
         if (scale != null) return scale;
         VoicePhraseHints.Change operator = suggestMisheardOperator(text);
         if (operator != null) return operator;
+        VoicePhraseHints.Change powerProduct = suggestPoweredMultiplication(text);
+        if (powerProduct != null) return powerProduct;
         VoicePhraseHints.Change joined = suggestJoinedFormula(text);
         if (joined != null) return joined;
         VoicePhraseHints.Change mixed = suggestMixedFraction(text);
@@ -1194,6 +1215,20 @@ final class SpokenFormula {
         String equation = checkedReading(span.replacing(text, change), Equality.TRUE);
         if (equation == null) return null;
         return span.needsBoundaryConfirmation ? span.replacement(text, equation, true) : change;
+    }
+
+    private static VoicePhraseHints.Change suggestPoweredMultiplication(String text) {
+        if (text.length() > 160 || LITERAL_NOTE.matcher(text).find()) return null;
+        boolean labeled = HEADING.matcher(text).find();
+        ExpressionSpan span = numberReviewSpan(text, labeled);
+        if (span == null || span.needsBoundaryConfirmation) return null;
+        String body = span.in(text);
+        Matcher product = MISHEARD_POWER_MULTIPLICATION.matcher(body);
+        if (!product.find() || !SPELLED_EQUALITY.matcher(body).find()
+                || consistentArithmetic(reviewEquation(body))) return null;
+        String corrected = product.replaceAll("次方乘");
+        String equation = reviewEquation(corrected);
+        return consistentArithmetic(equation) ? span.replacement(text, equation, labeled) : null;
     }
 
     private static VoicePhraseHints.Change suggestJoinedFormula(String text) {

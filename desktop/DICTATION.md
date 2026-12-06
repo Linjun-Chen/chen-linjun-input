@@ -1,6 +1,6 @@
 # Windows 离线听写
 
-[English](#english) · [Windows 试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.119/suishen-input-windows-beta119-preview.zip) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
+[English](#english) · [Windows 试用包下载入口](../README.md) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
 
 ## 试用听写窗口
 
@@ -52,6 +52,8 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 
 ## English
 
+[Windows preview download](../README.en.md) · [Phone and computer Drive sync](#phone-and-computer-learning-sync)
+
 1. Install `uv` and JDK 21. Make sure `uv`, `java`, and `javac` are on PATH.
 2. Extract the offline speech pack and locate the folder containing `model.int8.onnx` and `tokens.txt`. [Download the speech packs](../README.en.md#add-offline-packs)
 3. Right-click `desktop/Start-Dictation.ps1`, choose **Run with PowerShell**, and select the extracted model folder. You can also run the first command above with your model path. The first run uses `uv` to prepare Python 3.12 and its dependencies. Use `-Offline` once those are cached. Wait until **Offline model ready** appears.
@@ -77,5 +79,7 @@ The command below starts in mixed mode and also makes Mandarin and English avail
 Beta.75 verified the start and stop shortcuts, simulated audio capture, raw draft, formula formatting, insertion of `²`, and undo on a separate Windows desktop. It also verified insertion into a separate native editor process and guarded password and read-only fields and insertion during capture. Physical microphones and third-party editors still need testing. The second command above verifies the raw and formatted drafts in the terminal.
 
 Beta.79 prepares the formatter in the background and reuses the alternate decoder after the first recheck in a window. Silent WAV tests covered start and stop, formula suggestions, insertion, undo, and raw draft restoration. [Silent comparison results](../unified/BETA-79.md#english)
+
+### Phone and computer learning sync
 
 Drive exchanges Chinese and English learning snapshots. Audio is processed on each device. Have Rime generate its local snapshots, run the `sync` command above to receive and publish, then run Rime sync again to merge the received snapshots. Use a device-specific folder mounted by Drive for desktop, a separate Rime sync directory, and your test Rime `installation_id`. Run `init` the first time with the same arguments. Windows Task Scheduler can run the command after local snapshot generation. The phone needs a Drive sign-in and access to the four files for its background sync. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [USB setup](WINDOWS.en.md)
