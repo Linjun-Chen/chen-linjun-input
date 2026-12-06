@@ -87,6 +87,9 @@ final class SpokenFormula {
         + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
         + "(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?");
     private static final Pattern ENGLISH_SCALE = Pattern.compile("\\b(?:hundred|thousand)\\b", Pattern.CASE_INSENSITIVE);
+    private static final Pattern ENGLISH_MATH_WORD = Pattern.compile("(?<![A-Za-z])"
+        + "(?:plus|minus|times|divided|equals?|squared|cubed|power|hundred|thousand|root|"
+        + String.join("|", ENGLISH_ORDINALS) + ")(?![A-Za-z])", Pattern.CASE_INSENSITIVE);
     private static final Pattern BARE_RESULT_ORDINAL = Pattern.compile(
         "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS) + ")[。.．]?$",
         Pattern.CASE_INSENSITIVE);
@@ -353,6 +356,13 @@ final class SpokenFormula {
 
     static boolean canRecheckNumber(String raw, String formatted) {
         if (englishNumberReview(raw, formatted) != null) return true;
+        // The Mandarin place-value fallback is broad. English formulas use only the
+        // narrower check above, so already formatted numbers do not trigger a second decode.
+        Matcher english = ENGLISH_MATH_WORD.matcher(raw);
+        if (english.find()) {
+            ExpressionSpan source = numberReviewSpan(raw, HEADING.matcher(raw).find());
+            if (source != null && english.region(source.start, source.end).find()) return false;
+        }
         if (reviewSpokenNumber(raw, formatted) != null || reviewOneOrTen(formatted) != null) return true;
         String original = raw.trim();
         if (!formatted.equals(original) && formatted.equals(formatExpression(original))

@@ -467,6 +467,11 @@ public final class DictationEditorTest {
         DictationEditor.Draft literal = DictationEditor.draft("请原样照抄，算式是 " + wrongScale, null, "", true);
         same("explicit copy request never suggests a scale change", literal,
             literal.withNumberReview("算式是 a thousand plus 15 equals a thousand and 15"));
+        for (String complete : new String[] { "A hundred plus two equals one hundred and 2.",
+                "One eighth plus one eighth equals one quarter.", "公式是，two cubed 等于八。" }) {
+            same("a complete English formula skips the general Mandarin review", false,
+                DictationEditor.draft(complete, null, "", true).canReviewNumbers());
+        }
     }
 
     private static void malformedNumberReview() {
