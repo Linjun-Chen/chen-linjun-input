@@ -14,8 +14,9 @@ public final class SpeechCaptureBufferTest {
         cancelAndSilenceDoNotTranscribe();
         manualLimitPreservesCapturedFrames();
         recoveryKeepsTheOriginalPcm();
-        recoveryOnlyRunsForQuietManualTakes();
-        System.out.println("Seven capture-buffer scenarios passed");
+        recoverySkipsEmptyCancelledAndAcceptedTakes();
+        automaticTimeoutRecoversQuietSpeech();
+        System.out.println("Eight capture-buffer scenarios passed");
     }
 
     private static void releasePreservesQuietTail() {
@@ -89,7 +90,7 @@ public final class SpeechCaptureBufferTest {
             "non-speech was passed to recognition");
     }
 
-    private static void recoveryOnlyRunsForQuietManualTakes() {
+    private static void recoverySkipsEmptyCancelledAndAcceptedTakes() {
         SpeechCaptureBuffer.SpeechCheck unexpected = (audio, length, peak) -> {
             throw new AssertionError("this recording should bypass recovery");
         };
@@ -100,10 +101,22 @@ public final class SpeechCaptureBufferTest {
         feed(manual, 20, (short) 1024);
         check(manual.finish(false, true, unexpected).length == 40 * FRAME,
             "already accepted speech was changed");
+    }
+
+    private static void automaticTimeoutRecoversQuietSpeech() {
         var automatic = new SpeechCaptureBuffer(RATE, 24, 1700);
-        feed(automatic, 400, (short) 83);
+        feed(automatic, 50, (short) 83);
+        feed(automatic, 350, (short) 0);
         check(automatic.reachedPause(), "automatic timeout was changed");
-        check(automatic.finish(false, false, unexpected).length == 0, "automatic detection was changed");
+        float[] recovered = automatic.finish(false, false, (audio, length, peak) -> {
+            check(length == 8 * RATE && audio[50 * FRAME - 1] == 83 / 32768f,
+                "automatic recovery received different PCM");
+            return true;
+        });
+        check(recovered.length == 8 * RATE && recovered[recovered.length - 1] == 0,
+            "automatic recovery discarded or trimmed the take");
+        check(automatic.finish(false, false, (audio, length, peak) -> false).length == 0,
+            "non-speech at the automatic timeout reached recognition");
     }
 
     private static void feed(SpeechCaptureBuffer take, int count, short sample) {

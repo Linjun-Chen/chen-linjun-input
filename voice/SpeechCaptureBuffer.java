@@ -67,9 +67,7 @@ final class SpeechCaptureBuffer {
     float[] finish(boolean cancelled, boolean userStopped, SpeechCheck quietSpeech) {
         if (cancelled || size == 0) return new float[0];
         if (speechSamples < minimumSpeech) {
-            // Keep the existing automatic end-of-speech behavior.
-            boolean manual = userStopped || endPause == 0;
-            if (!manual || quietSpeech == null || !quietSpeech.containsSpeech(audio, size, peakRms)) {
+            if (quietSpeech == null || !quietSpeech.containsSpeech(audio, size, peakRms)) {
                 return new float[0];
             }
             return Arrays.copyOf(audio, size);

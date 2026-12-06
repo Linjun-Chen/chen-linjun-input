@@ -9,7 +9,7 @@ import java.io.IOException;
 import java.util.Arrays;
 import java.util.function.BooleanSupplier;
 
-/** Checks low-level PCM from a manually ended take before passing it to the recognizer. */
+/** Checks low-level PCM before passing a finished take to the recognizer. */
 final class QuietSpeechDetector {
     private static final String MODEL = "speech/silero_vad.onnx";
     private static final int WINDOW = 512;

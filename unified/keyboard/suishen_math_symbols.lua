@@ -46,9 +46,19 @@ local symbols = {
     },
 }
 
-local primary_suffixes = {
-    rime_ice = {depingfang = true, delifang = true},
-    double_pinyin_flypy = {depkfh = true, delifh = true},
+local primary_shortcuts = {
+    rime_ice = {
+        depingfang = true, delifang = true,
+        pingfangfuhao = true, lifangfuhao = true,
+        chengfafuhao = true, chufafuhao = true, zhengfuhao = true,
+        qiuhefuhao = true, jifenfuhao = true,
+    },
+    double_pinyin_flypy = {
+        depkfh = true, delifh = true,
+        pkfhfuhc = true, lifhfuhc = true,
+        igfafuhc = true, iufafuhc = true, vgfuhc = true,
+        qqhefuhc = true, jifffuhc = true,
+    },
 }
 
 local number_codes = {
@@ -67,7 +77,7 @@ local subscript = {"₀", "₁", "₂", "₃", "₄", "₅", "₆", "₇", "₈"
 
 for schema, spelling in pairs(number_codes) do
     local commands = symbols[schema]
-    local primary = primary_suffixes[schema]
+    local primary = primary_shortcuts[schema]
     for number = 0, 99 do
         local tens = math.floor(number / 10)
         local ones = number % 10
@@ -99,7 +109,7 @@ end
 local function init(env)
     local schema = env.engine.schema.schema_id
     env.symbols = symbols[schema] or {}
-    env.primary_suffixes = primary_suffixes[schema] or {}
+    env.primary_shortcuts = primary_shortcuts[schema] or {}
 end
 
 local function suggest(input, env)
@@ -109,7 +119,7 @@ local function suggest(input, env)
     if context.caret_pos == #code and not context:get_option("ascii_mode") then
         symbol = env.symbols[code]
     end
-    local primary = env.primary_suffixes[code]
+    local primary = env.primary_shortcuts[code]
     for candidate in input:iter() do
         local literal
         if symbol and candidate.start == 0 and candidate._end == #code then
@@ -119,7 +129,6 @@ local function suggest(input, env)
             end
             symbol = nil
         end
-        -- Only explicit power and index shortcuts take the ordinary space commit.
         if literal and primary then yield(literal) end
         yield(candidate)
         if literal and not primary then yield(literal) end
