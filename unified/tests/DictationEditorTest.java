@@ -31,6 +31,7 @@ public final class DictationEditorTest {
         verbatimRequests();
         misheardOperators();
         fractionSpeechReview();
+        compoundFractionSuggestions();
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
@@ -344,6 +345,36 @@ public final class DictationEditorTest {
             DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
+        }
+    }
+
+    private static void compoundFractionSuggestions() {
+        for (String[] example : new String[][] {
+            {"七分之九等于七分之六加三的和等于一又七分之二。", "9/7=(6+3)/7=(1+2/7)"},
+            {"三分之二等于三乘五的积分，之二乘五的积等于十五分之十。", "2/3=(2×5)/(3×5)=10/15"},
+            {"十一乘二加三的和分之二等于五分之二十二。", "11×(2/(2+3))=22/5"},
+            {"二加三的和分之七。", "7/(2+3)"},
+            {"五分之左括号三加二右括号。", "(3+2)/5"},
+            {"六乘三加二，整体除以八减三。", "(6×3+2)÷(8−3)"},
+            {"请记公式是，二加三的和分之七，随后检查。", "请记公式是 7/(2+3)，随后检查。"}
+        }) {
+            DictationEditor.Draft review = DictationEditor.draft(example[0], null, "", true);
+            same("compound formula keeps the raw transcript", example[0], review.raw);
+            same("ignoring the formula keeps the formatted draft", review.formatted, review.withAcceptedTerms(new BitSet()));
+            same("the compound formula requires confirmation / " + example[0], true, review.formulaSuggestion);
+            same("apply the compound formula", example[1], accept(review, 0));
+            same("a casual draft skips formula review", false,
+                DictationEditor.draft(example[0], null, "", false).formulaSuggestion);
+        }
+        for (String control : new String[] {
+            "三分之四分之五加六的和。", "五分之三加四的和。", "二减二的差分之三。",
+            "七分之九等于七分之六加三的和等于一又七分之三。", "五分之左括号一加四。",
+            "请按原文记录，公式是二加三的和分之七。", "请擦掉二加三的和分之七旁边的记号。",
+            "二加三的和分之七厘米。"
+        }) {
+            DictationEditor.Draft review = DictationEditor.draft(control, null, "", true);
+            same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);
+            same("no inferred change / " + control, review.formatted, acceptAll(review));
         }
     }
 
