@@ -1,0 +1,49 @@
+# family<TAB>Pinyin syllables<TAB>formula (or - to preserve ordinary candidates).
+touch-formula	bai fen zhi shi er dian wu	12.5%
+touch-formula	qian fen zhi wu dian er	5.2‰
+touch-formula	bai fen zhi fu san	−3%
+touch-formula	fu qian fen zhi ling dian liu	−0.6‰
+touch-formula	bai fen zhi yi bai	100%
+touch-formula	bai fen zhi wu jia qian fen zhi liu	5%+6‰
+touch-formula	san cheng yi bai fen zhi wu deng yu qian fen zhi yi bai wu shi	3×5%=150‰
+touch-formula	zuo kuo hao bai fen zhi shi jia bai fen zhi wu you kuo hao de ping fang	(10%+5%)²
+percent	bai fen zhi ling	0%
+percent	bai fen zhi ling dian ling ling yi	0.001%
+percent	bai fen zhi er dian wu ling	2.50%
+percent	bai fen zhi shi	10%
+percent	bai fen zhi yi bai ling er	102%
+percent	bai fen zhi yi qian er bai	1200%
+percent	bai fen zhi yi wan ling yi	10001%
+percent	fu bai fen zhi qi	−7%
+percent	bai fen zhi fu ling dian si	−0.4%
+permille	qian fen zhi ling	0‰
+permille	qian fen zhi san	3‰
+permille	qian fen zhi yi qian	1000‰
+permille	qian fen zhi ling dian ling jiu	0.09‰
+permille	qian fen zhi fu shi wu dian er	−15.2‰
+combined	bai fen zhi shi da yu qian fen zhi wu	10%>5‰
+combined	qian fen zhi yi qian deng yu bai fen zhi yi bai	1000‰=100%
+combined	qian fen zhi shi jian bai fen zhi yi	10‰−1%
+combined	bai fen zhi wu chu yi qian fen zhi er	5%÷2‰
+combined	zuo kuo hao bai fen zhi shi you kuo hao de li fang	(10%)³
+combined	yi bai cheng yi bai fen zhi yi dian er deng yu yi dian er	100×1.2%=1.2
+combined	|x| cheng yi bai fen zhi shi	x×10%
+touch-guard	bai fen zhi bai	-
+touch-guard	bai fen zhi ba de ren	-
+touch-guard	qian fen zhi wu dian	-
+touch-guard	bai fen bi	-
+touch-guard	ping fang mi	-
+guard	bai fen zhi	-
+guard	qian fen zhi	-
+guard	bai fen zhi yi bai san	-
+guard	bai fen zhi dian wu	-
+guard	fu bai fen zhi fu san	-
+guard	bai fen zhi wu fen zhi san	-
+guard	bai fen zhi shi er dian wu ge	-
+guard	qian fen zhi wu dian er de bi lv	-
+guard	bai fen zhi yi wan ling	-
+guard	bai fen zhi yi bai ling	-
+guard	qian fen hao	-
+guard	shi wu dian ni hao	-
+guard	yi bai wan	-
+guard	ni hao	-

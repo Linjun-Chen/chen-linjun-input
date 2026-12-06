@@ -70,6 +70,7 @@ local number_codes = {
         ten = "shi", hundred = "bai", thousand = "qian", ten_thousand = "wan",
         powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
         two = "liang", point = "dian", fraction = "fenzhi", root = "genhao",
+        ratios = {baifenzhi = "%", qianfenzhi = "‰"},
         open_group = "zuokuohao", close_group = "youkuohao",
         postfix_roots = {depingfanggen = "√", delifanggen = "∛"},
         operators = {
@@ -82,6 +83,7 @@ local number_codes = {
         ten = "ui", hundred = "bd", thousand = "qm", ten_thousand = "wj",
         powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
         two = "ll", point = "dm", fraction = "ffvi", root = "gfhc",
+        ratios = {bdffvi = "%", qmffvi = "‰"},
         open_group = "zokohc", close_group = "yzkohc",
         postfix_roots = {depkfhgf = "√", delifhgf = "∛"},
         operators = {
@@ -151,6 +153,7 @@ for schema, spelling in pairs(number_codes) do
     spelling.place_digits = token_table(place_digits)
     spelling.small_units = token_table({[spelling.ten] = 10, [spelling.hundred] = 100, [spelling.thousand] = 1000})
     spelling.digit_codes = token_table(digits)
+    spelling.ratio_codes = token_table(spelling.ratios)
     spelling.postfix_roots = token_table(spelling.postfix_roots)
     spelling.script_codes = token_table(endings)
     spelling.operator_codes = token_table(spelling.operators)
@@ -234,6 +237,16 @@ local function read_operand(code, position, spelling, depth)
     local negative = starts_with(code, position, "fu")
     if negative then position = position + 2 end
     local sign = negative and "−" or ""
+    local ratio, ratio_end = token(code, position, spelling.ratio_codes)
+    if ratio then
+        if starts_with(code, ratio_end, "fu") then
+            if negative then return end
+            sign, ratio_end = "−", ratio_end + 2
+        end
+        local value, after = read_number(code, ratio_end, spelling)
+        if value then return sign .. value .. ratio, after, "ratio" end
+        return
+    end
     local root = starts_with(code, position, spelling.root)
     if root then position = position + #spelling.root end
     local grouped = starts_with(code, position, spelling.open_group)
