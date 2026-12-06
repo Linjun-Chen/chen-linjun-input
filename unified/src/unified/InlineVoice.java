@@ -438,8 +438,9 @@ public final class InlineVoice {
             ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
             if (!PrivacyControls.INSTANCE.getEnabled()) {
                 recording = samples;
-                if (personalEditor(editorInfo) && VoiceEngine.supportsNumberReview(language, samples.length)
-                        && result.canReviewNumbers()) {
+                if (personalEditor(editorInfo) && result.canReviewNumbers()
+                        && VoiceEngine.supportsNumberReview(VoiceOptions.numberReviewLanguage(language), samples.length)
+                        && VoiceOptions.numberReviewModel(service, modelDirectory, language) != null) {
                     numberReviewAudio = samples;
                 }
                 preferences.edit().putLong("last_response_ms", responseMs).putLong("last_first_ms", firstMs)
@@ -636,7 +637,12 @@ public final class InlineVoice {
         float[] samples = numberReviewAudio;
         numberReviewAudio = null;
         if (!sameEditor()) return;
-        if (samples == null || !personalEditor(editorInfo) || !showPanel()) {
+        if (samples == null || !personalEditor(editorInfo)) {
+            format.run();
+            return;
+        }
+        File reviewDirectory = VoiceOptions.numberReviewModel(service, modelDirectory, language);
+        if (reviewDirectory == null || !showPanel()) {
             format.run();
             return;
         }
@@ -644,7 +650,7 @@ public final class InlineVoice {
         changing = true;
         panel.waiting(t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
         File multiplierModel = utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
-        runtime.reviewNumber(modelDirectory, language, samples, multiplierModel,
+        runtime.reviewNumber(reviewDirectory, VoiceOptions.numberReviewLanguage(language), samples, multiplierModel,
             heard -> utterance.withNumberReview(heard).numberSuggestion, heard -> main.post(() -> {
             if (draft != utterance) return;
             changing = false;

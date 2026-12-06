@@ -7,6 +7,7 @@ param(
     [ValidateSet('zh', 'en')]
     [string]$UiLanguage,
     [string]$NumberReviewDirectory,
+    [string]$ReviewSpeechModelDirectory,
     [switch]$Offline
 )
 
@@ -69,6 +70,15 @@ if ($NumberReviewDirectory) {
         throw 'Select the extracted number-review folder containing model.int8.onnx and tokens.txt.'
     }
     $arguments += @('--number-review-dir', $review.FullName)
+}
+if ($ReviewSpeechModelDirectory) {
+    $speech = Get-Item -LiteralPath $ReviewSpeechModelDirectory
+    if (-not $speech.PSIsContainer -or
+        -not (Test-Path -LiteralPath (Join-Path $speech.FullName 'model.int8.onnx') -PathType Leaf) -or
+        -not (Test-Path -LiteralPath (Join-Path $speech.FullName 'tokens.txt') -PathType Leaf)) {
+        throw 'Select the extracted SenseVoice folder containing model.int8.onnx and tokens.txt.'
+    }
+    $arguments += @('--review-speech-model-dir', $speech.FullName)
 }
 
 & $uv.Source @arguments

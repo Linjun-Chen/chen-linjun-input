@@ -160,6 +160,16 @@ math	Nine thousand two hundred and ninety-nine plus one equals nine thousand thr
 math	Zero point zero four plus zero point zero six equals zero point one zero.	0.04+0.06=0.10
 math	The square root of one thousand six hundred equals forty.	√(1600)=40
 math	Seven cubed equals three hundred and four.	7³=304
+math	A thousand plus 15 equals a thousand and 15.	1000+15=1015
+math	Three hundred and 5 plus twenty equals three hundred 25.	305+20=325
+math	公式是，four squared equals sixteen.	公式是 4²=16
+math	方程式, eight divided by two 等于 eight。	方程式 8÷2=8
+math	他写的算式是，seven squared equals forty-nine，然后检查。	他写的算式是 7²=49，然后检查。
+math-guard	算式是，four squared equals the value below.	算式是，four squared equals the value below.
+math-guard	公式是，	公式是，
+math-guard	他讲完公式是，继续下一题。	他讲完公式是，继续下一题。
+math-guard	One thousand and 1000 plus one.	One thousand and 1000 plus one.
+math-guard	A thousand and 15 people joined the meeting.	A thousand and 15 people joined the meeting.
 math	二加 three hundred equals 三百零二。	2+300=302
 math-guard	One point twenty-five plus two.	One point twenty-five plus two.
 math-guard	Three hundred hundred plus four.	Three hundred hundred plus four.

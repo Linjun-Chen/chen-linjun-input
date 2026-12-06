@@ -54,4 +54,12 @@ public final class VoiceOptions {
         return VoiceEngine.X_ASR.equals(language)
             ? Enhancements.mixedSpeechDirectory(context) : Enhancements.speechDirectory(context);
     }
+
+    static String numberReviewLanguage(String language) {
+        return VoiceEngine.X_ASR.equals(language) ? "auto" : language;
+    }
+
+    static File numberReviewModel(Context context, File primaryModel, String language) {
+        return VoiceEngine.X_ASR.equals(language) ? Enhancements.speechDirectory(context) : primaryModel;
+    }
 }

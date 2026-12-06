@@ -32,6 +32,7 @@ public final class DictationEditorTest {
         misheardOperators();
         interruptedMultiplication();
         spokenNumberReview();
+        englishNumberReview();
         malformedNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
@@ -433,6 +434,39 @@ public final class DictationEditorTest {
             same("preserve a literal large number / " + control, false,
                 DictationEditor.draft(control, null, "", true).formulaSuggestion);
         }
+    }
+
+    private static void englishNumberReview() {
+        String raw = "2 to the third power equals eighth";
+        DictationEditor.Draft ordinal = DictationEditor.draft(raw, null, "", true);
+        same("a bare ordinal can request a second reading", true, ordinal.canReviewNumbers());
+        for (String alternate : new String[] {raw, "2 to the third power equals one eighth",
+                "3 to the third power equals twenty-seven", "2 to the second power equals four"}) {
+            same("the complete equation must be corroborated", ordinal, ordinal.withNumberReview(alternate));
+        }
+        DictationEditor.Draft reviewed = ordinal.withNumberReview("2 to the third power equals8");
+        same("a second reading confirms the result", "2³=8", accept(reviewed, 0));
+        same("the raw ordinal stays available", raw, reviewed.raw);
+        same("declining keeps the draft", raw, reviewed.withAcceptedTerms(new BitSet()));
+
+        String mixed = "算式是 2 cubed 等于 eighth";
+        DictationEditor.Draft mixedOrdinal = DictationEditor.draft(mixed, null, "", true);
+        same("mixed-language review retains the label", "算式是 2³=8",
+            accept(mixedOrdinal.withNumberReview("算式是二的立方等于八"), 0));
+
+        String wrongScale = "Eight thousand plus fifteen equals a thousand and 15.";
+        DictationEditor.Draft scale = DictationEditor.draft(wrongScale, null, "", true);
+        same("preserve both spoken quantities", "8000+15=1015", scale.formatted);
+        same("a confirmed place-value change requires user acceptance", "1000+15=1015",
+            accept(scale.withNumberReview("A thousand plus 15 equals a thousand and 15."), 0));
+        for (String alternate : new String[] {wrongScale, "A thousand plus 15 equals a thousand and 16",
+                "A thousand minus 15 equals 985", "Negative 1000 plus 15 equals negative 985",
+                "Eight thousand plus 16 equals 8016", "A thousand plus fifteen equals the proposed figure"}) {
+            same("ambiguous or conflicting values stay as spoken", scale, scale.withNumberReview(alternate));
+        }
+        DictationEditor.Draft literal = DictationEditor.draft("请原样照抄，算式是 " + wrongScale, null, "", true);
+        same("explicit copy request never suggests a scale change", literal,
+            literal.withNumberReview("算式是 a thousand plus 15 equals a thousand and 15"));
     }
 
     private static void malformedNumberReview() {

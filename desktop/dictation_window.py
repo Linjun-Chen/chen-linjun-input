@@ -13,9 +13,7 @@ import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from dictation_probe import (
-    MODELS, MULTIPLIER_MODEL, RATE, TranscriptFormatter, decode, number_review_decoder, recognizer, recording,
-)
+from dictation_probe import MODELS, RATE, TranscriptFormatter, decode, number_review_decoders, recognizer, recording
 
 
 RECORD_LIMIT_SECONDS = 180
@@ -41,13 +39,14 @@ def capture(stop):
 
 class DictationWindow:
     def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False,
-                 record_shortcut=False, number_review_dir=None):
+                 record_shortcut=False, number_review_dir=None, review_speech_model_dir=None):
         self.root = root
         self.chinese = chinese
         self.model = model
         self.model_dir = model_dir
         self.language = language
         self.number_review_dir = number_review_dir
+        self.review_speech_model_dir = review_speech_model_dir
         self.engine = None
         self.number_engine = None
         self.original = ""
@@ -227,18 +226,18 @@ class DictationWindow:
         self.editor.delete("1.0", "end")
         self.editor.insert("1.0", value)
 
-    def alternate_recognizer(self):
+    def alternate_recognizer(self, directory, model, language):
         if self.number_engine is None:
-            self.number_engine = recognizer(self.model_dir, self.model, self.language, use_itn=False)
+            self.number_engine = recognizer(directory, model, language, use_itn=False)
         return self.number_engine
 
     def transcribe(self, pcm, rate=RATE):
         raw = decode(self.engine, pcm, rate, model=self.model, language=self.language)
-        rehear = number_review_decoder(self.model_dir, self.model, self.language, pcm, rate,
-                                       alternate_engine=self.alternate_recognizer) if raw else None
-        rehear_multiplier = (number_review_decoder(self.number_review_dir, MULTIPLIER_MODEL, self.language, pcm, rate)
-                             if rehear else None)
-        return raw, (rehear, rehear_multiplier)
+        reviews = number_review_decoders(
+            self.model_dir, self.model, self.language, pcm, rate, multiplier_directory=self.number_review_dir,
+            speech_review_directory=self.review_speech_model_dir, alternate_engine=self.alternate_recognizer,
+        ) if raw else (None, None)
+        return raw, reviews
 
     def draft(self, transcription):
         self.original, self.rehear = transcription
@@ -349,6 +348,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-dir", type=Path, required=True)
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
+    parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice model folder for X-ASR review")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto")
     default_locale = (getlocale()[0] or "").lower()
@@ -364,7 +364,8 @@ def main():
         parser.error("Dictation shortcuts require Windows")
     root = tk.Tk()
     DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh",
-                    args.wav, args.insert_shortcut, args.record_shortcut, args.number_review_dir)
+                    args.wav, args.insert_shortcut, args.record_shortcut, args.number_review_dir,
+                    args.review_speech_model_dir)
     root.mainloop()
 
 

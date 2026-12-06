@@ -50,10 +50,11 @@ final class SpokenFormula {
         + String.join("|", ENGLISH_NUMBERS.subList(1, ENGLISH_NUMBERS.size())) + ")";
     private static final String ENGLISH_REMAINDER = ENGLISH_SPACE + "(?:and" + ENGLISH_SPACE + ")?";
     private static final String ENGLISH_HUNDREDS = "(?:a|" + ENGLISH_NONZERO_DIGIT + ")" + ENGLISH_SPACE
-        + "hundred(?:" + ENGLISH_REMAINDER + ENGLISH_BELOW_HUNDRED + ")?";
+        + "hundred(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_HUNDRED + "|[1-9][0-9]?))?";
     private static final String ENGLISH_BELOW_THOUSAND = "(?:" + ENGLISH_HUNDREDS + "|" + ENGLISH_BELOW_HUNDRED + ")";
     private static final String ENGLISH_INTEGER = "(?:(?:a|" + ENGLISH_BELOW_THOUSAND + ")" + ENGLISH_SPACE
-        + "thousand(?:" + ENGLISH_REMAINDER + ENGLISH_BELOW_THOUSAND + ")?|" + ENGLISH_BELOW_THOUSAND + "|zero)";
+        + "thousand(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_THOUSAND + "|[1-9][0-9]{0,2}))?|"
+        + ENGLISH_BELOW_THOUSAND + "|zero)";
     private static final String ENGLISH_DIGIT = "(?:zero|" + ENGLISH_NONZERO_DIGIT + ")";
     private static final String ENGLISH_DECIMAL_POINT = ENGLISH_SPACE + "point" + ENGLISH_SPACE;
     private static final String ENGLISH_DECIMAL = "(?:" + ENGLISH_DECIMAL_POINT + ENGLISH_DIGIT
@@ -64,6 +65,7 @@ final class SpokenFormula {
     private static final String FORMULA_LABEL = FORMULA_NAME + "[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])"
         + "|方程式(?:[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：]))?";
     private static final Pattern HEADING = Pattern.compile(FORMULA_LABEL);
+    private static final Pattern HEADING_PAUSE = Pattern.compile("[ \\t　]*[，,]");
     private static final String MERGED_TEN = "1(?=[1-9](?![0-9]))|十(?=" + NONZERO + "(?![十百千万]))";
     private static final Pattern MISHEARD_HEADING = Pattern.compile("(" + FORMULA_NAME + ")[ \\t　]*"
         + "(?:(" + MERGED_TEN + ")|[式使失])");
@@ -84,6 +86,11 @@ final class SpokenFormula {
     private static final Pattern REVIEW_EQUALITY = Pattern.compile("(" + REVIEW_VALUE + ")([²³⁴])?"
         + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
         + "(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?");
+    private static final Pattern ENGLISH_SCALE = Pattern.compile("\\b(?:hundred|thousand)\\b", Pattern.CASE_INSENSITIVE);
+    private static final Pattern BARE_RESULT_ORDINAL = Pattern.compile(
+        "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS) + ")[。.．]?$",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern REVIEW_WHOLE = Pattern.compile("−?[0-9]{1,12}");
     private static final String NOTE_FOLLOWUP = "(?:最后|随后|接着)[ \\t　]*(?:再[ \\t　]*)?"
         + "(?:把|填|写|抄|画|读|记下|核对|检查|验算|保留|标)";
     private static final String EQUATION_FOLLOWUP = "(?:最后|随后|接着|然后)[ \\t　]*(?=[\\p{IsHan}A-Za-z])"
@@ -231,9 +238,11 @@ final class SpokenFormula {
             String original = text.substring(start, end);
             String formula = formatExpression(original);
             if (formula.equals(original)) {
-                int joined = equationEnd(text, labels.end(), end);
+                int bodyStart = afterHeadingPause(text, labels.end());
+                if (bodyStart >= end) continue;
+                int joined = equationEnd(text, bodyStart, end);
                 if (joined == end) continue;
-                String body = text.substring(labels.end(), joined).trim();
+                String body = text.substring(bodyStart, joined).trim();
                 String expression = formatExpression(body);
                 // Require a complete explicit equation before inserting punctuation into a joined note.
                 if (expression.equals(body) || expression.indexOf('=') < 0) continue;
@@ -245,6 +254,11 @@ final class SpokenFormula {
             copied = end;
         }
         return rendered == null ? text : rendered.append(text, copied, text.length()).toString();
+    }
+
+    private static int afterHeadingPause(String text, int labelEnd) {
+        Matcher pause = HEADING_PAUSE.matcher(text).region(labelEnd, text.length());
+        return pause.lookingAt() ? pause.end() : labelEnd;
     }
 
     private static int noteEnd(String text, Matcher boundary, int start) {
@@ -312,7 +326,7 @@ final class SpokenFormula {
         if (text.isEmpty() || text.length() > 160) return text;
         Matcher heading = HEADING.matcher(text);
         String label = heading.lookingAt() ? heading.group() + " " : "";
-        int start = label.isEmpty() ? 0 : heading.end();
+        int start = label.isEmpty() ? 0 : afterHeadingPause(text, heading.end());
         int end = text.length();
         if ("。.．".indexOf(text.charAt(end - 1)) >= 0) end--;
         if (end <= start) return text;
@@ -338,6 +352,7 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
+        if (englishNumberReview(raw, formatted) != null) return true;
         if (reviewSpokenNumber(raw, formatted) != null || reviewOneOrTen(formatted) != null) return true;
         String original = raw.trim();
         if (!formatted.equals(original) && formatted.equals(formatExpression(original))
@@ -354,6 +369,8 @@ final class SpokenFormula {
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String raw, String formatted, String spoken) {
         String original = spoken.trim();
+        EnglishNumberReview english = englishNumberReview(raw, formatted);
+        if (english != null) return english.confirm(formatted, original);
         NumberReview number = reviewSpokenNumber(raw, formatted);
         if (number != null) {
             ExpressionSpan span = numberReviewSpan(original, number.labeled);
@@ -421,6 +438,80 @@ final class SpokenFormula {
         if (changedStart < 0 || reheard.find() || !formatted.substring(end).equals(heard.substring(heardEnd))) return null;
         return new VoicePhraseHints.Change(changedStart, changedEnd, formatted.substring(changedStart, changedEnd),
             heard.substring(heardStart, heardChangedEnd));
+    }
+
+    /** Scope scale and result-ordinal review to a complete equality in the same formula span. */
+    private static EnglishNumberReview englishNumberReview(String raw, String formatted) {
+        if (LITERAL_NOTE.matcher(raw).find()) return null;
+        boolean labeled = HEADING.matcher(raw).find();
+        ExpressionSpan source = numberReviewSpan(raw, labeled);
+        if (source == null || source.needsBoundaryConfirmation) return null;
+        String body = source.in(raw);
+        Matcher ordinal = BARE_RESULT_ORDINAL.matcher(body);
+        boolean scale = ENGLISH_SCALE.matcher(body).find();
+        if (!scale && !ordinal.find()) return null;
+        ExpressionSpan target = numberReviewSpan(formatted, labeled);
+        if (target == null || target.needsBoundaryConfirmation) return null;
+        String before = reviewEquation(target.in(formatted));
+        String proposed = null;
+        if (ordinal.reset().find() && before.equals(withoutFinalPeriod(body))) {
+            int cardinal = ENGLISH_ORDINALS.indexOf(ordinal.group(1).toLowerCase(Locale.ROOT));
+            proposed = checkedReading(body.substring(0, ordinal.start(1)) + cardinal, Equality.TRUE);
+            if (proposed == null) return null;
+        } else if (!scale || checkEquality(before) != Equality.FALSE) {
+            return null;
+        }
+        return new EnglishNumberReview(target, labeled, before, proposed);
+    }
+
+    private static String reviewEquation(String text) {
+        return withoutFinalPeriod(formatExpression(text.trim()));
+    }
+
+    private static String withoutFinalPeriod(String text) {
+        int end = text.length();
+        return end > 0 && "。.．".indexOf(text.charAt(end - 1)) >= 0 ? text.substring(0, end - 1) : text;
+    }
+
+    private static final class EnglishNumberReview {
+        final ExpressionSpan target;
+        final boolean labeled;
+        final String before;
+        final String ordinal;
+
+        EnglishNumberReview(ExpressionSpan target, boolean labeled, String before, String ordinal) {
+            this.target = target;
+            this.labeled = labeled;
+            this.before = before;
+            this.ordinal = ordinal;
+        }
+
+        VoicePhraseHints.Change confirm(String formatted, String spoken) {
+            if (LITERAL_NOTE.matcher(spoken).find()) return null;
+            ExpressionSpan alternate = numberReviewSpan(spoken, labeled);
+            if (alternate == null || alternate.needsBoundaryConfirmation) return null;
+            String after = reviewEquation(alternate.in(spoken));
+            boolean confirmed = ordinal == null ? confirmsScaleChange(before, after) : ordinal.equals(after);
+            return confirmed ? target.replacement(formatted, after, labeled) : null;
+        }
+    }
+
+    private static boolean confirmsScaleChange(String before, String after) {
+        if (checkEquality(after) != Equality.TRUE) return false;
+        Matcher given = REVIEW_EQUALITY.matcher(before);
+        Matcher heard = REVIEW_EQUALITY.matcher(after);
+        if (!given.matches() || !heard.matches() || given.group(5) != null || given.group(7) != null) return false;
+        for (int group : new int[]{1, 4, 6}) {
+            String left = given.group(group);
+            String right = heard.group(group);
+            if (left == null || right == null || left.equals(right)
+                    || !REVIEW_WHOLE.matcher(left).matches() || !REVIEW_WHOLE.matcher(right).matches()) continue;
+            if (left.startsWith("−") != right.startsWith("−")
+                    || reviewValue(left).longValue() % 100 != reviewValue(right).longValue() % 100) continue;
+            if (before.substring(0, given.start(group)).equals(after.substring(0, heard.start(group)))
+                    && before.substring(given.end(group)).equals(after.substring(heard.end(group)))) return true;
+        }
+        return false;
     }
 
     private static NumberReview reviewSpokenNumber(String raw, String formatted) {
@@ -587,8 +678,9 @@ final class SpokenFormula {
     private static ExpressionSpan labeledExpression(String note) {
         Matcher label = HEADING.matcher(note);
         if (!label.find()) return null;
-        int start = label.end();
-        int boundary = noteEnd(note, NOTE_BOUNDARY.matcher(note), start);
+        int boundary = noteEnd(note, NOTE_BOUNDARY.matcher(note), label.end());
+        int start = afterHeadingPause(note, label.end());
+        if (start >= boundary) return null;
         int end = equationEnd(note, start, boundary);
         if (label.find()) return null;
         int inferred = inferredNoteStart(note, start, boundary);
@@ -1077,6 +1169,10 @@ final class SpokenFormula {
                     group = 0;
                     break;
                 default:
+                    if (Character.isDigit(word.charAt(0))) {
+                        group += Integer.parseInt(word);
+                        break;
+                    }
                     int cardinal = ENGLISH_NUMBERS.indexOf(word);
                     group += cardinal >= 0 ? cardinal : (ENGLISH_TENS.indexOf(word) + 2) * 10;
             }

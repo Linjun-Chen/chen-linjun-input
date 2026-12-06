@@ -7,7 +7,7 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, pause_window_ends
+from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, number_review_decoders, pause_window_ends
 
 
 class DictationWindowsTest(unittest.TestCase):
@@ -66,9 +66,9 @@ class DictationWindowsTest(unittest.TestCase):
 
     def test_reviews_only_short_sensevoice_audio_when_requested(self):
         pcm = bytes(RATE * 2)
-        for model, language, recording in (("x-asr", "zh", pcm), ("sensevoice", "en", pcm),
+        for model, language, recording in (("x-asr", "zh", pcm), ("sensevoice", "unsupported", pcm),
                                            ("sensevoice", "zh", b""), ("sensevoice", "zh", pcm * 13)):
-            self.assertIsNone(number_review_decoder(None, model, language, recording))
+            self.assertIsNone(number_review_decoder("models", model, language, recording))
         with patch("dictation_probe.recognizer", return_value="alternate") as load, \
                 patch("dictation_probe.decode", return_value="两百分之一") as recognize:
             rehear = number_review_decoder("models", "sensevoice", "zh", pcm)
@@ -76,6 +76,23 @@ class DictationWindowsTest(unittest.TestCase):
             self.assertEqual(rehear(), "两百分之一")
             load.assert_called_once_with("models", "sensevoice", "zh", use_itn=False)
             recognize.assert_called_once_with("alternate", pcm, RATE, model="sensevoice")
+
+    def test_mixed_review_uses_the_optional_local_sensevoice_pack(self):
+        pcm = bytes(RATE * 2)
+        alternate = Mock(return_value="alternate")
+        with patch("dictation_probe.decode", return_value="eight"):
+            missing = number_review_decoders("mixed", "x-asr", "en", pcm, multiplier_directory="number")
+            self.assertEqual(missing, (None, None))
+            mixed, _ = number_review_decoders("mixed", "x-asr", "en", pcm, speech_review_directory="standard",
+                                              alternate_engine=alternate)
+            english, multiplier = number_review_decoders("standard", "sensevoice", "en", pcm,
+                                                         multiplier_directory="number", alternate_engine=alternate)
+            self.assertIsNone(multiplier)
+            alternate.assert_not_called()
+            self.assertEqual(mixed(), "eight")
+            self.assertEqual(english(), "eight")
+            self.assertEqual([call.args for call in alternate.call_args_list],
+                             [("standard", "sensevoice", "auto"), ("standard", "sensevoice", "en")])
 
 
 class DictationFormatterSessionTest(unittest.TestCase):

@@ -142,19 +142,29 @@ def format_transcript(text):
 
 
 def number_review_decoder(directory, model, language, pcm, rate=RATE, *, alternate_engine=None):
-    if (directory is None or model not in ("sensevoice", MULTIPLIER_MODEL) or language not in ("zh", "auto")
+    languages = {"sensevoice": ("zh", "auto", "en"), MULTIPLIER_MODEL: ("zh", "auto")}
+    if (directory is None or language not in languages.get(model, ())
             or not 0 < len(pcm) <= 2 * rate * NUMBER_REVIEW_SECONDS):
         return None
 
     def rehear():
         try:
-            alternate = (alternate_engine() if alternate_engine is not None
+            alternate = (alternate_engine(directory, model, language) if alternate_engine is not None
                          else recognizer(directory, model, language, use_itn=False))
             return decode(alternate, pcm, rate, model=model)
         except (OSError, RuntimeError, ValueError):
             return ""
 
     return rehear
+
+
+def number_review_decoders(directory, model, language, pcm, rate=RATE, *, multiplier_directory=None,
+                           speech_review_directory=None, alternate_engine=None):
+    if model == "x-asr":
+        directory, model, language = speech_review_directory, "sensevoice", "auto"
+    rehear = number_review_decoder(directory, model, language, pcm, rate, alternate_engine=alternate_engine)
+    multiplier = number_review_decoder(multiplier_directory, MULTIPLIER_MODEL, language, pcm, rate) if rehear else None
+    return rehear, multiplier
 
 
 class TranscriptFormatter:
@@ -231,6 +241,7 @@ def main():
     parser.add_argument("wav", type=Path)
     parser.add_argument("--model-dir", type=Path, required=True, help="Directory holding the extracted Android model files")
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
+    parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice model folder for X-ASR review")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto", help="SenseVoice language")
     parser.add_argument("--format", action="store_true", help="Preview the original and formatted transcript with JDK 21")
@@ -240,9 +251,10 @@ def main():
         engine = recognizer(args.model_dir, args.model, args.language)
         raw = decode(engine, pcm, model=args.model, language=args.language)
         if args.format:
-            rehear = number_review_decoder(args.model_dir, args.model, args.language, pcm)
-            rehear_multiplier = number_review_decoder(args.number_review_dir, MULTIPLIER_MODEL, args.language, pcm) if rehear else None
-            formatted, suggested = preview_transcript(raw, rehear, rehear_multiplier)
+            reviews = number_review_decoders(args.model_dir, args.model, args.language, pcm,
+                                             multiplier_directory=args.number_review_dir,
+                                             speech_review_directory=args.review_speech_model_dir)
+            formatted, suggested = preview_transcript(raw, *reviews)
             output = {"raw": raw, "formatted": formatted}
             if suggested is not None:
                 output["formula_suggestion"] = suggested
