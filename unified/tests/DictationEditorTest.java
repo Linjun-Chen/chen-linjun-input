@@ -33,6 +33,7 @@ public final class DictationEditorTest {
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
+        englishPowerReview();
         malformedNumberReview();
         String spoken = "今天先测试上下文窗口再用gle drive同步频。";
         DictationEditor.Draft terminology = DictationEditor.draft(spoken, VoicePhraseHints.suggest(spoken, ""), "", true);
@@ -471,6 +472,46 @@ public final class DictationEditorTest {
                 "One eighth plus one eighth equals one quarter.", "公式是，two cubed 等于八。" }) {
             same("a complete English formula skips the general Mandarin review", false,
                 DictationEditor.draft(complete, null, "", true).canReviewNumbers());
+        }
+    }
+
+    private static void englishPowerReview() {
+        String raw = "Eleven rays to the second power equals one hundred twenty.";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("a complete power equality can request a second reading", true, draft.canReviewNumbers());
+        same("power review only uses the ordinary alternate decoder", false, draft.canReviewMultiplier());
+        same("the original remains the draft", raw, draft.formatted);
+        same("an explicit format request is required", false, DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+        for (String reading : new String[] { "11 raised to the 2nd power = 120.", "11 raiseds to the second power equals 120" }) {
+            DictationEditor.Draft reviewed = draft.withNumberReview(reading);
+            same("a matching reading preserves the dictated arithmetic", "11²=120", accept(reviewed, 0));
+            same("declining keeps the original", raw, reviewed.withAcceptedTerms(new BitSet()));
+            same("the original stays available after acceptance", raw, reviewed.raw);
+        }
+        for (String conflict : new String[] { raw, "11 to the 2nd power = 120", "11 raised to the 2nd power equals 121",
+                "11 raised to the 3rd power equals 120", "12 raised to the 2nd power equals 120",
+                "11 raised to the 2nd power exceeds 120", "11 raised to the 2th power = 120",
+                "11 raised to the 2nd power", "Read 11 raised to the 2nd power equals 120",
+                "11 raised to the 2nd power equals 120 watts", "“11 raised to the 2nd power = 120”" }) {
+            same("power review requires the same full reading / " + conflict, draft, draft.withNumberReview(conflict));
+        }
+        String mixed = "今天先记公式是 four rays to the fifth power 等于一千零二十四。然后写单位。";
+        DictationEditor.Draft note = DictationEditor.draft(mixed, null, "", true);
+        for (String reading : new String[] { "算式是 4 raised to the 5th power equals 1024。",
+                "4 raised to the fifth power equals 1024." }) {
+            same("a bilingual reread preserves the rest of the note", "今天先记公式是 4⁵=1024。然后写单位。",
+                accept(note.withNumberReview(reading), 0));
+        }
+        for (String literal : new String[] { "Three rays to the fourth power.",
+                "Four rays to the fifth power is the name of the channel.",
+                "Read three rays to the fourth power equals 81 as written.",
+                "This caption says three rays to the fourth power equals 81.",
+                "Three rays to the fourth power equals 81 watts.",
+                "请原样抄录，公式是 three rays to the fourth power equals 81。",
+                "“Three rays to the fourth power equals 81.”",
+                "3 rays from the sunlight to the fourth power equals 81." }) {
+            same("literal prose does not request power review / " + literal, false,
+                DictationEditor.draft(literal, null, "", true).canReviewNumbers());
         }
     }
 

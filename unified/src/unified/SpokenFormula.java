@@ -40,10 +40,23 @@ final class SpokenFormula {
         "twenty", "thirty", "forty", "fifty", "sixty", "seventy", "eighty", "ninety"
     );
     private static final List<String> ENGLISH_ORDINALS = Arrays.asList(
-        "zeroth", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth"
+        "zeroth", "first", "second", "third", "fourth", "fifth", "sixth", "seventh", "eighth", "ninth", "tenth",
+        "eleventh", "twelfth", "thirteenth", "fourteenth", "fifteenth", "sixteenth", "seventeenth",
+        "eighteenth", "nineteenth"
+    );
+    private static final List<String> ENGLISH_ORDINAL_TENS = Arrays.asList(
+        "twentieth", "thirtieth", "fortieth", "fiftieth", "sixtieth", "seventieth", "eightieth", "ninetieth"
     );
     private static final String ENGLISH_SPACE = "[ \\t]+";
     private static final String ENGLISH_TENS_SEPARATOR = ENGLISH_SPACE + "|[-‐‑]";
+    private static final String NUMERIC_ORDINAL_VALUE = "(?:0|[1-9][0-9]?)";
+    private static final List<String> ORDINAL_SUFFIXES = Arrays.asList("th", "st", "nd", "rd");
+    private static final String ORDINAL_SUFFIX = String.join("|", ORDINAL_SUFFIXES);
+    private static final Pattern NUMERIC_ORDINAL = Pattern.compile("(" + NUMERIC_ORDINAL_VALUE + ")(" + ORDINAL_SUFFIX + ")");
+    private static final String POWER_ORDINAL = NUMERIC_ORDINAL_VALUE + "(?:" + ORDINAL_SUFFIX + ")|"
+        + String.join("|", ENGLISH_ORDINALS) + "|" + String.join("|", ENGLISH_ORDINAL_TENS)
+        + "|(?:" + String.join("|", ENGLISH_TENS) + ")(?:" + ENGLISH_TENS_SEPARATOR + ")(?:"
+        + String.join("|", ENGLISH_ORDINALS.subList(1, 10)) + ")";
     private static final String ENGLISH_NONZERO_DIGIT = String.join("|", ENGLISH_NUMBERS.subList(1, 10));
     private static final String ENGLISH_BELOW_HUNDRED = "(?:(?:" + String.join("|", ENGLISH_TENS)
         + ")(?:(?:" + ENGLISH_TENS_SEPARATOR + ")(?:" + ENGLISH_NONZERO_DIGIT + "))?|"
@@ -86,6 +99,8 @@ final class SpokenFormula {
     private static final Pattern REVIEW_EQUALITY = Pattern.compile("(" + REVIEW_VALUE + ")([²³⁴])?"
         + "(?:([+−×÷])\\(?(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?\\)?)?="
         + "(" + REVIEW_VALUE + ")(?:/(" + REVIEW_VALUE + "))?");
+    private static final Pattern POWER_EQUALITY =
+        Pattern.compile("[0-9]{1,12}(?:\\.[0-9]{1,6})?⁻?[" + SUPERSCRIPTS + "]{1,2}=" + REVIEW_VALUE);
     private static final Pattern ENGLISH_SCALE = Pattern.compile("\\b(?:hundred|thousand)\\b", Pattern.CASE_INSENSITIVE);
     private static final Pattern ENGLISH_MATH_WORD = Pattern.compile("(?<![A-Za-z])"
         + "(?:plus|minus|times|divided|equals?|squared|cubed|power|hundred|thousand|root|"
@@ -93,7 +108,7 @@ final class SpokenFormula {
     private static final Pattern ENGLISH_GROUPED_INTEGER =
         Pattern.compile("(?<![0-9.,])[1-9][0-9]{0,2}(?:,[0-9]{3})+(?![0-9]|,[0-9])");
     private static final Pattern BARE_RESULT_ORDINAL = Pattern.compile(
-        "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS) + ")[。.．]?$",
+        "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS.subList(0, 11)) + ")[。.．]?$",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern REVIEW_WHOLE = Pattern.compile("−?[0-9]{1,12}");
     private static final String NOTE_FOLLOWUP = "(?:最后|随后|接着)[ \\t　]*(?:再[ \\t　]*)?"
@@ -137,13 +152,17 @@ final class SpokenFormula {
     private static final Pattern RADICAL = Pattern.compile("根[号號](?:[ \\t　]*下的?)?"
         + "|(?:the[ \\t]+)?square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
         Pattern.CASE_INSENSITIVE);
-    private static final String ENGLISH_POWER_PREFIX =
-        "(?:raised" + ENGLISH_SPACE + ")?to" + ENGLISH_SPACE + "the" + ENGLISH_SPACE;
+    private static final String ENGLISH_TO_THE = "to" + ENGLISH_SPACE + "the" + ENGLISH_SPACE;
+    private static final String ENGLISH_POWER_PREFIX = "(?:raised" + ENGLISH_SPACE + ")?" + ENGLISH_TO_THE;
+    private static final Pattern MISHEARD_RAISED =
+        Pattern.compile("\\brays" + ENGLISH_SPACE + "(?=" + ENGLISH_TO_THE + ")", Pattern.CASE_INSENSITIVE);
+    private static final Pattern HEARD_RAISED =
+        Pattern.compile("\\braiseds?" + ENGLISH_SPACE + "(?=" + ENGLISH_TO_THE + ")", Pattern.CASE_INSENSITIVE);
     private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
         + "[ \\t]*次[方幂冪])|squared(?![A-Za-z])|cubed(?![A-Za-z])"
         + "|" + ENGLISH_POWER_PREFIX + "power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER
         + "))(?![A-Za-z])"
-        + "|" + ENGLISH_POWER_PREFIX + "((?:negative[ \\t]+)?(?:" + String.join("|", ENGLISH_ORDINALS)
+        + "|" + ENGLISH_POWER_PREFIX + "((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + POWER_ORDINAL
         + "))[ \\t]+power(?![A-Za-z])"
         + "|⁻?[" + SUPERSCRIPTS + "]+", Pattern.CASE_INSENSITIVE);
     private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
@@ -364,7 +383,7 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
-        if (englishNumberReview(raw, formatted) != null) return true;
+        if (englishPowerReview(raw, formatted) != null || englishNumberReview(raw, formatted) != null) return true;
         // The Mandarin place-value fallback is broad. English formulas use only the
         // narrower check above, so already formatted numbers do not trigger a second decode.
         Matcher english = ENGLISH_MATH_WORD.matcher(raw);
@@ -388,6 +407,8 @@ final class SpokenFormula {
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String raw, String formatted, String spoken) {
         String original = spoken.trim();
+        EnglishPowerReview power = englishPowerReview(raw, formatted);
+        if (power != null) return power.confirm(formatted, original);
         EnglishNumberReview english = englishNumberReview(raw, formatted);
         if (english != null) return english.confirm(formatted, original);
         NumberReview number = reviewSpokenNumber(raw, formatted);
@@ -457,6 +478,46 @@ final class SpokenFormula {
         if (changedStart < 0 || reheard.find() || !formatted.substring(end).equals(heard.substring(heardEnd))) return null;
         return new VoicePhraseHints.Change(changedStart, changedEnd, formatted.substring(changedStart, changedEnd),
             heard.substring(heardStart, heardChangedEnd));
+    }
+
+    /** Check whether both readings express the same complete numeric power equation. */
+    private static EnglishPowerReview englishPowerReview(String raw, String formatted) {
+        if (!MISHEARD_RAISED.matcher(raw).find() || LITERAL_NOTE.matcher(raw).find()) return null;
+        boolean labeled = HEADING.matcher(raw).find();
+        ExpressionSpan source = numberReviewSpan(raw, labeled);
+        if (source == null || source.needsBoundaryConfirmation) return null;
+        String equation = powerReading(source.in(raw), MISHEARD_RAISED);
+        if (!POWER_EQUALITY.matcher(equation).matches()) return null;
+        ExpressionSpan target = numberReviewSpan(formatted, labeled);
+        if (target == null || target.needsBoundaryConfirmation
+                || !equation.equals(powerReading(target.in(formatted), MISHEARD_RAISED))) return null;
+        return new EnglishPowerReview(target, equation, labeled);
+    }
+
+    private static String powerReading(String text, Pattern spelling) {
+        Matcher verb = spelling.matcher(text);
+        return verb.find() ? reviewEquation(verb.replaceFirst("raised ")) : "";
+    }
+
+    private static final class EnglishPowerReview {
+        final ExpressionSpan target;
+        final String equation;
+        final boolean labeled;
+
+        EnglishPowerReview(ExpressionSpan target, String equation, boolean labeled) {
+            this.target = target;
+            this.equation = equation;
+            this.labeled = labeled;
+        }
+
+        VoicePhraseHints.Change confirm(String formatted, String spoken) {
+            if (LITERAL_NOTE.matcher(spoken).find()) return null;
+            boolean heardLabel = labeled && HEADING.matcher(spoken).find();
+            ExpressionSpan alternate = numberReviewSpan(spoken, heardLabel);
+            if (alternate == null || alternate.needsBoundaryConfirmation
+                    || !equation.equals(powerReading(alternate.in(spoken), HEARD_RAISED))) return null;
+            return target.replacement(formatted, equation, labeled);
+        }
     }
 
     /** Scope scale and result-ordinal review to a complete equality in the same formula span. */
@@ -1097,9 +1158,28 @@ final class SpokenFormula {
         value = value.trim();
         Matcher sign = NEGATIVE.matcher(value);
         boolean negative = sign.lookingAt();
-        String integer = number(negative ? value.substring(sign.end()).trim() : value);
+        String magnitude = negative ? value.substring(sign.end()).trim() : value;
+        String integer = power.group(3) == null ? number(magnitude) : englishOrdinal(magnitude.toLowerCase(Locale.ROOT));
         String script = scriptDigits(integer, SUPERSCRIPTS);
         return script == null ? null : negative ? "⁻" + script : script;
+    }
+
+    private static String englishOrdinal(String value) {
+        Matcher written = NUMERIC_ORDINAL.matcher(value);
+        if (written.matches()) {
+            String digits = written.group(1);
+            int ordinal = Integer.parseInt(digits);
+            int ones = ordinal % 10;
+            String suffix = ones < ORDINAL_SUFFIXES.size() && (ordinal < 11 || ordinal > 13)
+                ? ORDINAL_SUFFIXES.get(ones) : "th";
+            return written.group(2).equals(suffix) ? digits : "";
+        }
+        int single = ENGLISH_ORDINALS.indexOf(value);
+        if (single >= 0) return Integer.toString(single);
+        int tens = ENGLISH_ORDINAL_TENS.indexOf(value);
+        if (tens >= 0) return Integer.toString((tens + 2) * 10);
+        String[] parts = value.split(ENGLISH_TENS_SEPARATOR);
+        return Integer.toString((ENGLISH_TENS.indexOf(parts[0]) + 2) * 10 + ENGLISH_ORDINALS.indexOf(parts[1]));
     }
 
     private static String scriptDigits(String integer, String alphabet) {

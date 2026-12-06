@@ -387,3 +387,22 @@ math	2 hundred and fifteen plus 3 hundred is equal to 5 hundred and fifteen.	215
 math	123 thousand plus 25 equals 123,025.	123000+25=123025
 math-guard	I need 3 thousand copies.	I need 3 thousand copies.
 math-guard	3 thousand times 2 equals 6 thousand copies.	3 thousand times 2 equals 6 thousand copies.
+math	Three raised to the 4th power equals eighty-one.	3⁴=81
+math	10 raised to the 0th power equals 1.	10⁰=1
+math	4 raised to the negative 2nd power equals 0.0625.	4⁻²=0.0625
+math	x raised to the -3rd power	x⁻³
+math	x raised to the 1st power	x¹
+math	x to the 11th power	x¹¹
+math	x to the twelfth power	x¹²
+math	x to the thirteenth power	x¹³
+math	x to the 14th power	x¹⁴
+math	x to the twenty-first power	x²¹
+math	x to the forty second power	x⁴²
+math	x to the NINETIETH power	x⁹⁰
+math	x to the 99th power	x⁹⁹
+math	公式是，2 raised to the 21st power 等于 2097152。	公式是 2²¹=2097152
+math-guard	x raised to the 11st power	x raised to the 11st power
+math-guard	x raised to the 2th power	x raised to the 2th power
+math-guard	x raised to the 03rd power	x raised to the 03rd power
+math-guard	x raised to the 100th power	x raised to the 100th power
+math-guard	We measured the 21st power supply.	We measured the 21st power supply.
