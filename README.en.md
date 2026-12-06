@@ -4,7 +4,7 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.132 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [Two-step setup and practice](unified/BETA-132.md#english) · [Windows offline dictation preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.124/suishen-input-windows-beta124-preview.zip)
+**[Download the isolated beta.132 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [Two-step setup and practice](unified/BETA-132.md#english) · [Windows beta.133 dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.133/suishen-input-windows-beta133-preview.zip)
 
 **Type maths on Android.** Type `sandepingfangdengyujiu` in Full Pinyin or `sjdepkfhdgyujq` in Xiaohe and press Space for `3²=9`. Spell out the parentheses with the expression to type `(3+5)²` in one step. Hold Space to dictate an equation, review the raw draft, then choose **Format**. [Maths input examples](unified/BETA-132.md#type-formulas-with-parentheses)
 

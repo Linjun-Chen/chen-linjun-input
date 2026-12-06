@@ -47,8 +47,10 @@ uv run --python 3.12 --with sherpa-onnx==2.0.3 python -X utf8 desktop/dictation_
 Drive 通道交换中英文选词快照，两端语音在各自设备上处理。Windows 先让 Rime 生成本机快照，再运行下方命令接收手机快照、发布电脑快照。随后用 Rime 的同步功能合并收到的词频。`--exchange` 指向 Drive for desktop 挂载的专用目录，`--local-sync` 指向独立的 Rime 同步目录。`--desktop-id` 使用该 Rime 实例的 `installation_id`，第一次先用 `init` 建立四份快照。可在独立环境中把 `sync` 放到 Windows 计划任务。手机需要登录 Drive 才能授权四份快照并安排后台同步。 [Drive 设置](../unified/README.md#有-google-账号时试用-drive-自动同步) · [USB 设置](WINDOWS.md)
 
 ```powershell
-python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D:\RimeLab\sync' --desktop-id 'your-lab-rime-id'
+python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D:\RimeLab\sync' --desktop-id 'your-lab-rime-id' --recovery-dir 'D:\RimeLab\drive-recovery'
 ```
+
+电脑写词频时如果 Drive 中断，恢复连接后用同一条命令重试。程序会核对读到的内容是否与本地待写记录吻合，再补完原文件。手机已经授权的文件链接可以继续使用。把 `--recovery-dir` 留在本机，并给定时任务和手动同步使用同一路径。省略它时，Windows 使用 `%LOCALAPPDATA%\SuishenInput\DriveRecovery`。
 
 ## English
 
@@ -83,3 +85,5 @@ Beta.79 prepares the formatter in the background and reuses the alternate decode
 ### Phone and computer learning sync
 
 Drive exchanges Chinese and English learning snapshots. Audio is processed on each device. Have Rime generate its local snapshots, run the `sync` command above to receive and publish, then run Rime sync again to merge the received snapshots. Use a device-specific folder mounted by Drive for desktop, a separate Rime sync directory, and your test Rime `installation_id`. Run `init` the first time with the same arguments. Windows Task Scheduler can run the command after local snapshot generation. The phone needs a Drive sign-in and access to the four files for its background sync. [Drive setup](../unified/README.md#有-google-账号时试用-drive-自动同步) · [USB setup](WINDOWS.en.md)
+
+If Drive disconnects during an upload, restore the connection and rerun the same command. The script checks the partial file against its local recovery copy, then completes the existing file in place so the phone can use its original access grant. Keep `--recovery-dir` on your computer and use the same path for scheduled and manual runs. On Windows it defaults to `%LOCALAPPDATA%\SuishenInput\DriveRecovery`.

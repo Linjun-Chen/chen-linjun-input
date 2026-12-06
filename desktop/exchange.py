@@ -2,6 +2,7 @@
 """Transfer validated Rime snapshots between a local sync folder and Drive."""
 
 import argparse
+from contextlib import contextmanager
 from dataclasses import dataclass
 from hashlib import sha256
 import math
@@ -25,6 +26,14 @@ class Snapshot:
     owner: str
     tick: int
     counts: dict[tuple[str, str], int]
+
+
+@dataclass(frozen=True)
+class Publication:
+    previous: bytes | None
+    payload: bytes
+    journal: Path | None
+    interrupted: bytes | None
 
 
 def snapshot(path, db, *, native=False):
@@ -84,7 +93,22 @@ def checksum_header(data):
     return f"RIME-SNAPSHOT-SHA256 {sha256(data).hexdigest()}".encode("ascii")
 
 
-def desktop_publications(exchange, local, desktop_id):
+def read_publication(path):
+    try:
+        with path.open("rb") as stream:
+            return stream.read(ENVELOPE_LIMIT)
+    except FileNotFoundError:
+        return None
+
+
+def parse_publication(payload, db):
+    header, separator, data = payload.partition(b"\n")
+    if not separator or len(data) > LIMIT or header != checksum_header(data):
+        raise ValueError(f"交换目录中的电脑快照校验失败　{db}")
+    return parse_snapshot(data, db)
+
+
+def desktop_publications(exchange, local, desktop_id, *, recovery=None):
     pending = {}
     for db, recipient in FILES.items():
         source = snapshot(local / desktop_id / filename(db), db, native=True)
@@ -92,49 +116,63 @@ def desktop_publications(exchange, local, desktop_id):
             raise ValueError(f"桌面快照与指定设备不一致　{db}")
         target = exchange / recipient
         payload = checksum_header(source.data) + b"\n" + source.data
-        try:
-            with target.open("rb") as stream:
-                previous = stream.read(ENVELOPE_LIMIT)
-        except FileNotFoundError:
-            previous = None
+        previous = read_publication(target)
         if previous == payload:
             continue
+        journal = recovery / recipient if recovery is not None else None
+        interrupted = None
         if previous is not None:
-            header, separator, data = previous.partition(b"\n")
-            if not separator or len(data) > LIMIT or header != checksum_header(data):
-                raise ValueError(f"交换目录中的电脑快照校验失败　{db}")
-            published = parse_snapshot(data, db)
+            try:
+                published = parse_publication(previous, db)
+            except ValueError:
+                staged = read_publication(journal) if journal is not None else None
+                if staged is None or len(previous) >= len(staged) or not staged.startswith(previous):
+                    raise
+                published = parse_publication(staged, db)
+                interrupted = staged
             if published.owner != desktop_id:
                 raise ValueError(f"交换目录属于另一台电脑　{db}")
             if published.tick > source.tick:
                 raise ValueError(f"电脑本地快照落后，请先重新生成　{db}")
-        pending[target] = previous, payload
+        pending[target] = Publication(previous, payload, journal, interrupted)
     return pending
 
 
+def write_publication(target, previous, payload):
+    # Keep the existing Drive document ID and Android's corresponding URI grant.
+    with target.open("x+b" if previous is None else "r+b") as stream:
+        if previous is not None and stream.read(ENVELOPE_LIMIT) != previous:
+            raise OSError(f"电脑快照在同步期间更新，请重试　{target.name}")
+        stream.seek(0)
+        # After truncation, a stopped write can only leave a prefix of this payload.
+        stream.truncate()
+        stream.write(payload)
+        stream.flush()
+    if read_publication(target) != payload:
+        raise OSError("桌面词频写入后的回读不一致")
+
+
 def publish_payloads(pending):
-    for target, (previous, payload) in pending.items():
-        # Existing cloud document IDs retain Android's persistable URI grants.
-        with target.open("x+b" if previous is None else "r+b") as stream:
-            if previous is not None and stream.read(ENVELOPE_LIMIT) != previous:
-                raise OSError(f"电脑快照在同步期间更新，请重试　{target.name}")
-            stream.seek(0)
-            stream.write(payload)
-            stream.truncate()
-            stream.flush()
-        with target.open("rb") as check:
-            if check.read(ENVELOPE_LIMIT) != payload:
-                raise OSError("桌面词频写入后的回读不一致")
+    for target, publication in pending.items():
+        previous = publication.previous
+        if publication.interrupted is not None:
+            # Complete the old write before replacing its recovery copy.
+            write_publication(target, previous, publication.interrupted)
+            previous = publication.interrupted
+        if previous != publication.payload:
+            if publication.journal is not None:
+                replace_local(publication.journal, publication.payload)
+            write_publication(target, previous, publication.payload)
     return len(pending)
 
 
-def publish(exchange, local, desktop_id):
-    return publish_payloads(desktop_publications(exchange, local, desktop_id))
+def publish(exchange, local, desktop_id, *, recovery=None):
+    return publish_payloads(desktop_publications(exchange, local, desktop_id, recovery=recovery))
 
 
-def initialize(exchange, local, desktop_id):
+def initialize(exchange, local, desktop_id, *, recovery=None):
     exchange.mkdir(parents=True, exist_ok=True)
-    changed = publish(exchange, local, desktop_id)
+    changed = publish(exchange, local, desktop_id, recovery=recovery)
     for db in FILES:
         dest = exchange / filename(db)
         text = (f"# Rime user dictionary\n#@/db_name\t{db}\n#@/db_type\tuserdb\n"
@@ -182,12 +220,49 @@ def receive(exchange, local, desktop_id):
     return len(updates)
 
 
+@contextmanager
+def drive_exchange_lock(exchange, local, desktop_id, recovery_root):
+    exchange = exchange.resolve()
+    local = local.resolve()
+    recovery_root = recovery_root.resolve()
+    if recovery_root.is_relative_to(exchange):
+        raise ValueError("恢复目录需要放在本机，不能放在 Drive 交换目录内。")
+    key = "\0".join((os.path.normcase(str(exchange)), os.path.normcase(str(local)), desktop_id))
+    recovery = recovery_root / sha256(os.fsencode(key)).hexdigest()
+    recovery.mkdir(parents=True, exist_ok=True)
+    with (recovery / "exchange.lock").open("a+b") as lock:
+        lock.seek(0)
+        if os.name == "nt":
+            import msvcrt
+
+            try:
+                msvcrt.locking(lock.fileno(), msvcrt.LK_NBLCK, 1)
+            except OSError as error:
+                raise OSError("词频交换正在运行，请稍后再试。") from error
+        else:
+            import fcntl
+
+            try:
+                fcntl.flock(lock, fcntl.LOCK_EX | fcntl.LOCK_NB)
+            except BlockingIOError as error:
+                raise OSError("词频交换正在运行，请稍后再试。") from error
+        yield recovery
+
+
+def default_recovery_root():
+    if os.name == "nt":
+        return Path(os.environ["LOCALAPPDATA"]) / "SuishenInput" / "DriveRecovery"
+    state = Path(os.environ.get("XDG_STATE_HOME") or Path.home() / ".local" / "state")
+    return state / "suishen-input" / "drive-recovery"
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("operation", choices=("init", "receive", "publish", "sync"))
     parser.add_argument("--exchange", type=Path, required=True, help="Drive 的安卓手机词频目录")
     parser.add_argument("--local-sync", type=Path, required=True, help="桌面 Rime 的 sync_dir")
     parser.add_argument("--desktop-id", required=True)
+    parser.add_argument("--recovery-dir", type=Path, help="保存断点恢复记录的本地目录")
     args = parser.parse_args()
     if not re.fullmatch(IDENTITY, args.desktop_id) or args.desktop_id == SEED:
         parser.error("请指定桌面 Rime 的 installation_id")
@@ -196,15 +271,19 @@ def main():
             raise ValueError("桌面 Rime 的同步目录不存在")
         if args.exchange.resolve() == args.local_sync.resolve():
             raise ValueError("词频交换目录和 Rime 本机同步目录需要分别指定")
-        if args.operation == "sync":
-            payloads = desktop_publications(args.exchange, args.local_sync, args.desktop_id)
-            received = receive(args.exchange, args.local_sync, args.desktop_id)
-            sent = publish_payloads(payloads)
-            print(f"已核对，收到手机快照 {received} 份，写入电脑快照 {sent} 份")
-            return
-        operation = {"init": initialize, "receive": receive, "publish": publish}[args.operation]
-        count = operation(args.exchange, args.local_sync, args.desktop_id)
-        print(f"已核对，写入更新 {count} 份")
+        recovery_root = args.recovery_dir or default_recovery_root()
+        with drive_exchange_lock(args.exchange, args.local_sync, args.desktop_id, recovery_root) as recovery:
+            location = args.exchange, args.local_sync, args.desktop_id
+            if args.operation == "sync":
+                payloads = desktop_publications(*location, recovery=recovery)
+                received = receive(*location)
+                sent = publish_payloads(payloads)
+                print(f"已核对，收到手机快照 {received} 份，写入电脑快照 {sent} 份")
+            else:
+                operation = {"init": initialize, "receive": receive, "publish": publish}[args.operation]
+                options = {} if args.operation == "receive" else {"recovery": recovery}
+                count = operation(*location, **options)
+                print(f"已核对，写入更新 {count} 份")
     except (OSError, ValueError) as error:
         parser.exit(1, f"同步失败　{error}\n")
 

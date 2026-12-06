@@ -2,7 +2,10 @@ import tempfile
 import unittest
 from pathlib import Path
 
-from exchange import FILES, checksum_header, desktop_publications, filename, initialize, publish, publish_payloads
+from exchange import (
+    FILES, checksum_header, desktop_publications, drive_exchange_lock,
+    filename, initialize, publish, publish_payloads,
+)
 
 
 DESKTOP = "desk-test"
@@ -27,6 +30,7 @@ class PublishTest(unittest.TestCase):
         root = Path(temporary.name)
         self.exchange = root / "exchange"
         self.local = root / "local"
+        self.recovery = root / "drive-recovery"
         (self.local / DESKTOP).mkdir(parents=True)
         self.update_local(2)
         self.assertEqual(initialize(self.exchange, self.local, DESKTOP), 2)
@@ -76,6 +80,37 @@ class PublishTest(unittest.TestCase):
             publish_payloads(pending)
         self.assertEqual(self.target(CHINESE).read_bytes(), newer)
         self.assertEqual(self.target(ENGLISH).read_bytes(), envelope(snapshot_bytes(ENGLISH, 2)))
+
+    def test_finishes_owned_partial_write_before_publishing_newer_pair(self):
+        self.recovery.mkdir()
+        partial = envelope(snapshot_bytes(ENGLISH, 3))
+        (self.recovery / FILES[ENGLISH]).write_bytes(partial)
+        target = self.target(ENGLISH)
+        identity = target.stat().st_ino
+        target.write_bytes(partial[:85])
+        self.update_local(4)
+        self.assertEqual(publish(self.exchange, self.local, DESKTOP, recovery=self.recovery), 2)
+        self.assertEqual(publish(self.exchange, self.local, DESKTOP, recovery=self.recovery), 0)
+        self.assertEqual(target.read_bytes(), envelope(snapshot_bytes(ENGLISH, 4)))
+        self.assertEqual(target.stat().st_ino, identity)
+
+    def test_ignores_unrelated_damage_even_if_journal_exists(self):
+        self.recovery.mkdir()
+        (self.recovery / FILES[ENGLISH]).write_bytes(envelope(snapshot_bytes(ENGLISH, 3)))
+        self.target(ENGLISH).write_bytes(b"foreign bytes")
+        self.update_local(4)
+        with self.assertRaisesRegex(ValueError, "校验失败"):
+            publish(self.exchange, self.local, DESKTOP, recovery=self.recovery)
+        self.assertEqual(self.target(ENGLISH).read_bytes(), b"foreign bytes")
+        self.assertEqual(self.target(CHINESE).read_bytes(), envelope(snapshot_bytes(CHINESE, 2)))
+
+    def test_only_one_exchange_can_hold_the_same_recovery_lock(self):
+        args = self.exchange, self.local, DESKTOP, self.recovery
+        with drive_exchange_lock(*args) as state:
+            with self.assertRaisesRegex(OSError, "交换正在运行"), drive_exchange_lock(*args):
+                self.fail("A second exchange acquired the lock")
+        with drive_exchange_lock(*args) as next_state:
+            self.assertEqual(state, next_state)
 
 
 if __name__ == "__main__":

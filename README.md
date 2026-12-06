@@ -4,7 +4,7 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.132 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [两步安装与试打](unified/BETA-132.md) · [Windows 离线听写试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.124/suishen-input-windows-beta124-preview.zip)
+**[下载 beta.132 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.132/suishen-input-test-beta132-arm64.apk)** · [两步安装与试打](unified/BETA-132.md) · [Windows beta.133 听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.133/suishen-input-windows-beta133-preview.zip)
 
 **手机打公式**　全拼打 `sandepingfangdengyujiu`，或小鹤打 `sjdepkfhdgyujq`，按空格得到 `3²=9`。括号和算式可以一起拼，例如「左括号三加五右括号的平方」可直接输入 `(3+5)²`。长按空格可口述算式，核对原稿后点「整理」。 [数学输入示例](unified/BETA-132.md#用拼音输入带括号的公式)
 
