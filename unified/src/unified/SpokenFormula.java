@@ -284,6 +284,7 @@ final class SpokenFormula {
         + "之" + CHINESE_OPERATOR_JOIN);
     private static final Pattern WHOLE_DIVISION = Pattern.compile("(?:" + PAUSE + ")?整[体體]除"
         + CHINESE_OPERATOR_JOIN + "以");
+    private static final Pattern NEXT_OPERATION = Pattern.compile("(?:" + PAUSE + ")?再" + CHINESE_OPERATOR_JOIN);
     private static final Pattern SUM_LINK = Pattern.compile("[与與和]");
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
@@ -961,7 +962,7 @@ final class SpokenFormula {
         GroupedMultiplication grouped = groupedMultiplication(text);
         if (grouped != null) return grouped.needsNumberReview() ? null : grouped.correction;
         String original = text.trim();
-        if (GROUP_SUFFIX.matcher(original).find()) {
+        if (GROUP_SUFFIX.matcher(original).find() && !hasParallelGroups(original)) {
             String proposal = formatExpression(original, true);
             if (!proposal.equals(original) && consistentArithmetic(proposal)) {
                 int start = text.indexOf(original);
@@ -971,6 +972,14 @@ final class SpokenFormula {
         return suggestCompoundFormula(text);
     }
 
+    private static boolean hasParallelGroups(String text) {
+        for (String side : SPELLED_EQUALITY.split(text)) {
+            Matcher groups = GROUP_SUFFIX.matcher(side);
+            if (groups.find() && groups.find()) return true;
+        }
+        return false;
+    }
+
     private static VoicePhraseHints.Change suggestCompoundFormula(String text) {
         if (LITERAL_NOTE.matcher(text).find() || !hasCompoundScope(text)) return null;
         Matcher heading = HEADING.matcher(text);
@@ -978,15 +987,16 @@ final class SpokenFormula {
         ExpressionSpan span = numberReviewSpan(text, labeled);
         if (span == null || span.needsBoundaryConfirmation) return null;
         String body = span.in(text).trim();
-        if (body.length() > 160 || !hasCompoundScope(body)) return null;
+        if (body.isEmpty() || body.length() > 160 || !hasCompoundScope(body)) return null;
         int end = body.length();
         if ("。.．".indexOf(body.charAt(end - 1)) >= 0) end--;
         String reading = body.substring(0, end);
         String existing = formatExpression(body);
-        // Preserve an existing reading that satisfies the entire spoken equality.
+        // A true equality can still have lost the boundaries of separately named groups.
+        boolean existingIsConsistent = consistentArithmetic(existing);
         if ((!SPELLED_EQUALITY.matcher(reading).find() && !existing.equals(body))
-                || consistentArithmetic(existing)) return null;
-        String proposal = CompoundFormula.read(reading);
+                || existingIsConsistent && !hasParallelGroups(reading)) return null;
+        String proposal = CompoundFormula.read(reading, !existingIsConsistent && hasExplicitFractionScope(reading));
         if (proposal == null || proposal.equals(existing)) return null;
         if (labeled && heading.end() < span.start) {
             int start = heading.end();
@@ -997,6 +1007,12 @@ final class SpokenFormula {
     }
 
     private static boolean hasCompoundScope(String text) {
+        return hasExplicitFractionScope(text) || SPELLED_EQUALITY.matcher(text).find()
+            && (FRACTION_BAR.matcher(text).find() || NEXT_OPERATION.matcher(text).find()
+                || hasParallelGroups(text));
+    }
+
+    private static boolean hasExplicitFractionScope(String text) {
         return WHOLE_DIVISION.matcher(text).find() || (FRACTION_BAR.matcher(text).find()
             && (GROUP_SUFFIX.matcher(text).find() || OPEN.matcher(text).find()));
     }
@@ -1303,26 +1319,34 @@ final class SpokenFormula {
 
         private final List<String> tokens;
         private final boolean equation;
+        private final boolean allowWideFractions;
         private final Map<Integer, List<Term>> ranges = new HashMap<>();
         private int combinations;
         private boolean limitReached;
 
-        private CompoundFormula(List<String> tokens, boolean equation) {
+        private CompoundFormula(List<String> tokens, boolean equation, boolean allowWideFractions) {
             this.tokens = tokens;
             this.equation = equation;
+            this.allowWideFractions = allowWideFractions;
         }
 
-        static String read(String spoken) {
+        static String read(String spoken, boolean hasExplicitFractionScope) {
             List<String> tokens = tokenize(spoken);
             if (tokens == null) return null;
             boolean equation = tokens.contains("=");
             if (!equation && !tokens.contains("(") && !tokens.contains("|")
                     && tokens.stream().filter("/"::equals).count() > 1) return null;
+            String preferred = read(tokens, equation, false);
+            if (preferred != null || !equation || !hasExplicitFractionScope) return preferred;
+            return read(tokens, true, true);
+        }
+
+        private static String read(List<String> tokens, boolean equation, boolean allowWideFractions) {
             List<List<Reading>> sides = new ArrayList<>();
             int start = 0;
             for (int i = 0; i <= tokens.size(); i++) {
                 if (i < tokens.size() && !tokens.get(i).equals("=")) continue;
-                CompoundFormula side = new CompoundFormula(tokens.subList(start, i), equation);
+                CompoundFormula side = new CompoundFormula(tokens.subList(start, i), equation, allowWideFractions);
                 List<Reading> values = side.values();
                 if (values.isEmpty()) return null;
                 sides.add(values);
@@ -1362,11 +1386,12 @@ final class SpokenFormula {
                 } else {
                     // The final matcher may have consumed trailing whitespace.
                     if (lexer.at == spoken.length()) break;
+                    boolean next = lexer.take(NEXT_OPERATION) != null;
                     Matcher spokenOperator = lexer.take(OPERATOR);
                     if (spokenOperator == null) return null;
                     char operator = operatorSymbol(spokenOperator);
-                    if ("+−×÷=".indexOf(operator) < 0) return null;
-                    tokens.add(String.valueOf(operator));
+                    if ("+−×÷=".indexOf(operator) < 0 || next && operator == '=') return null;
+                    tokens.add(next ? "再" + operator : String.valueOf(operator));
                     expectsOperand = true;
                 }
             }
@@ -1376,8 +1401,10 @@ final class SpokenFormula {
         private List<Reading> values() {
             List<Term> terms = terms(0, tokens.size());
             if (limitReached) return List.of();
+            Map<String, Term> renderings = new LinkedHashMap<>();
+            for (Term term : terms) add(renderings, term.text, term);
             List<Reading> values = new ArrayList<>();
-            for (Term term : terms) {
+            for (Term term : renderings.values()) {
                 ExactValue value = new Arithmetic(term.text).evaluate();
                 if (value != null) values.add(new Reading(term, value));
             }
@@ -1391,31 +1418,31 @@ final class SpokenFormula {
             for (Reading first : sides.get(0)) {
                 List<String> reading = new ArrayList<>();
                 reading.add(first.term.text);
-                int pairs = first.term.pairedGroups;
+                int cues = first.term.scopeCues;
                 boolean ambiguous = false;
                 for (List<Reading> side : sides.subList(1, sides.size())) {
                     Reading matching = null;
                     boolean sideTied = false;
                     for (Reading choice : side) {
                         if (!first.value.sameValue(choice.value)) continue;
-                        if (matching == null || choice.term.pairedGroups > matching.term.pairedGroups) {
+                        if (matching == null || choice.term.scopeCues > matching.term.scopeCues) {
                             matching = choice;
                             sideTied = false;
-                        } else if (choice.term.pairedGroups == matching.term.pairedGroups) {
+                        } else if (choice.term.scopeCues == matching.term.scopeCues) {
                             sideTied = true;
                         }
                     }
                     if (matching == null) break;
                     reading.add(matching.term.text);
-                    pairs += matching.term.pairedGroups;
+                    cues += matching.term.scopeCues;
                     ambiguous |= sideTied;
                 }
                 if (reading.size() != sides.size()) continue;
-                if (pairs > best) {
-                    best = pairs;
+                if (cues > best) {
+                    best = cues;
                     result = String.join("=", reading);
                     tied = ambiguous;
-                } else if (pairs == best) {
+                } else if (cues == best) {
                     tied = true;
                 }
             }
@@ -1432,21 +1459,21 @@ final class SpokenFormula {
             String last = tokens.get(to - 1);
             if (from + 1 == to) {
                 // Only an operand token may become a leaf.
-                if ("+−×÷/|()".indexOf(first) < 0 && GROUP_SUFFIXES.indexOf(first) < 0) {
-                    Term leaf = new Term(first, first.indexOf('/') >= 0 && !first.startsWith("(") ? '/' : 0, false, 0);
-                    alternatives.put(leaf.text, leaf);
+                if (!first.startsWith("再") && "+−×÷/|()".indexOf(first) < 0 && GROUP_SUFFIXES.indexOf(first) < 0) {
+                    char operator = first.indexOf('/') >= 0 && !first.startsWith("(") ? '/' : 0;
+                    add(alternatives, new Term(first, operator, false, false, false, null, 0));
                 }
             } else {
                 if (first.equals("(") && last.equals(")")) {
                     for (Term inside : terms(from + 1, to - 1)) {
-                        add(alternatives, inside.closed());
+                        add(alternatives, inside.closed(false));
                     }
                 }
                 int suffix = GROUP_SUFFIXES.indexOf(last);
                 if (suffix >= 0) {
                     for (Term inside : terms(from, to - 1)) {
-                        if (inside.operator == GROUP_OPERATORS.charAt(suffix)) {
-                            add(alternatives, inside.closed());
+                        if (!inside.openStep && inside.operator == GROUP_OPERATORS.charAt(suffix)) {
+                            add(alternatives, inside.closed(true));
                         }
                     }
                 }
@@ -1460,48 +1487,69 @@ final class SpokenFormula {
         private void combine(int from, int to, Map<String, Term> alternatives) {
             for (int i = from + 1; i < to - 1 && !limitReached; i++) {
                 String token = tokens.get(i);
-                if (token.length() != 1 || "+−×÷/|".indexOf(token.charAt(0)) < 0) continue;
-                char operator = token.charAt(0);
+                boolean next = token.startsWith("再");
+                char operator = token.charAt(next ? 1 : 0);
+                if ((!next && token.length() != 1) || "+−×÷/|".indexOf(operator) < 0) continue;
                 List<Term> left = terms(from, i);
                 if (left.isEmpty()) continue;
                 List<Term> right = terms(i + 1, to);
                 for (Term a : left) {
                     for (Term b : right) {
-                        if (++combinations > MAX_COMBINATIONS || alternatives.size() >= MAX_ALTERNATIVES) {
+                        if (++combinations > MAX_COMBINATIONS) {
                             limitReached = true;
                             return;
                         }
-                        Term joined = join(a, operator, b);
+                        Term joined = join(a, operator, b, next);
                         if (joined != null) add(alternatives, joined);
+                        if (alternatives.size() > MAX_ALTERNATIVES) {
+                            limitReached = true;
+                            return;
+                        }
                     }
                 }
             }
         }
 
         private static void add(Map<String, Term> alternatives, Term candidate) {
-            Term previous = alternatives.get(candidate.text);
-            if (previous == null || candidate.pairedGroups > previous.pairedGroups) {
-                alternatives.put(candidate.text, candidate);
+            add(alternatives, (candidate.grouped ? "G" : "U") + candidate.text, candidate);
+        }
+
+        private static void add(Map<String, Term> alternatives, String key, Term candidate) {
+            Term previous = alternatives.get(key);
+            if (previous == null || candidate.scopeCues > previous.scopeCues) {
+                alternatives.put(key, candidate);
             }
         }
 
-        private Term join(Term left, char operator, Term right) {
-            int pairedGroups = left.pairedGroups + right.pairedGroups;
+        private Term join(Term left, char operator, Term right, boolean next) {
+            int cues = left.scopeCues + right.scopeCues;
+            boolean openStep = next || left.openStep || right.openStep;
+            boolean containsNamedGroup = left.containsNamedGroup || right.containsNamedGroup;
             if (operator == '/') {
-                // A spoken fraction says the denominator first. A wider implicit span
-                // must be supported by an equality, otherwise require explicit grouping.
                 if (!equation && !(left.bounded() && right.bounded())) return null;
-                // If both sides explicitly close a group, the named pair identifies the bar.
-                if (left.grouped && right.grouped) pairedGroups++;
-                return new Term(right.factor() + "/" + left.factor(), '/', false, pairedGroups);
+                if (!allowWideFractions && !(left.fractionPart() && right.fractionPart())) return null;
+                // Each explicit group anchors that side of the fraction bar. A repeated
+                // ending factor is also evidence of scaling the numerator and denominator.
+                if (left.grouped) cues += 2;
+                if (right.grouped) cues += 2;
+                if (left.productFactor != null && left.productFactor.equals(right.productFactor)) cues++;
+                return new Term(right.factor() + "/" + left.factor(), '/', false,
+                    openStep, containsNamedGroup, null, cues);
             }
             if (operator == '|') {
-                return new Term(left.factor() + "÷" + right.factor(), '|', false, pairedGroups);
+                return new Term(left.factor() + "÷" + right.factor(), '|', false,
+                    openStep, containsNamedGroup, null, cues);
             }
             int precedence = precedence(operator);
             if (left.binding() < precedence || right.binding() <= precedence) return null;
+            // A named operand attaches directly, and 再 marks the start of the next one.
+            if (left.grouped) cues++;
+            if (right.grouped) cues += next ? 2 : 1;
+            if (left.grouped && right.grouped) cues++;
+            String factor = operator == '×' && !openStep && !left.grouped && right.operator == 0
+                && !right.grouped && (left.operator == 0 || left.productFactor != null) ? right.text : null;
             return new Term(left.render(precedence, false) + operator + right.render(precedence, true),
-                operator, false, pairedGroups);
+                operator, false, openStep, containsNamedGroup, factor, cues);
         }
 
         private static int precedence(char operator) {
@@ -1524,21 +1572,34 @@ final class SpokenFormula {
             final String text;
             final char operator;
             final boolean grouped;
-            final int pairedGroups;
+            final boolean openStep;
+            final boolean containsNamedGroup;
+            final String productFactor;
+            final int scopeCues;
 
-            Term(String text, char operator, boolean grouped, int pairedGroups) {
+            Term(String text, char operator, boolean grouped, boolean openStep, boolean containsNamedGroup,
+                    String productFactor, int scopeCues) {
                 this.text = text;
                 this.operator = operator;
                 this.grouped = grouped;
-                this.pairedGroups = pairedGroups;
+                this.openStep = openStep;
+                this.containsNamedGroup = containsNamedGroup;
+                this.productFactor = productFactor;
+                this.scopeCues = scopeCues;
             }
 
-            Term closed() {
-                return new Term(text, operator, true, pairedGroups);
+            Term closed(boolean named) {
+                // Prefer a named clause that does not absorb an earlier named clause.
+                int cues = named && !containsNamedGroup ? scopeCues + 1 : scopeCues;
+                return new Term(text, operator, true, false, named || containsNamedGroup, null, cues);
             }
 
             boolean bounded() {
                 return grouped || operator == 0;
+            }
+
+            boolean fractionPart() {
+                return bounded() || productFactor != null;
             }
 
             int binding() {
@@ -1551,7 +1612,8 @@ final class SpokenFormula {
 
             String render(int parent, boolean right) {
                 int own = precedence(operator);
-                return own < parent || (right && (own == parent || text.startsWith("−"))) ? "(" + text + ")" : text;
+                return grouped || own < parent || (right && (own == parent || text.startsWith("−")))
+                    ? "(" + text + ")" : text;
             }
         }
     }
