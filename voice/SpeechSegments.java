@@ -14,6 +14,22 @@ final class SpeechSegments {
         return continuous || (xAsr && frameCount > X_ASR_DIRECT_SECONDS * rate);
     }
 
+    static void appendPart(StringBuilder transcript, String part) {
+        if (transcript.length() != 0 && !part.isEmpty()) {
+            int previous = transcript.codePointBefore(transcript.length());
+            int next = part.codePointAt(0);
+            // A decoding boundary may be in the middle of a phrase or formula.
+            if (latinOrDigit(next) && (latinOrDigit(previous) || ".!,?:".indexOf(previous) >= 0)) {
+                transcript.append(' ');
+            }
+        }
+        transcript.append(part);
+    }
+
+    private static boolean latinOrDigit(int character) {
+        return Character.isDigit(character) || Character.UnicodeScript.of(character) == Character.UnicodeScript.LATIN;
+    }
+
     static int end(float[] samples, int from, int rate) {
         int remaining = samples.length - from;
         if (remaining <= 18 * rate) return samples.length;

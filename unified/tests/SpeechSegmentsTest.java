@@ -37,7 +37,25 @@ public final class SpeechSegmentsTest {
             from = next;
         }
         require(segments == 3, "split uninterrupted speech into bounded windows");
+        transcript("我的父母注重英文教育", "我的", "父母注重英文教育");
+        transcript("x的平方等于四", "x", "的平方等于四");
+        transcript("二的平方等于四。", "二的", "", "平方等于四。");
+        transcript("音频解码结束。准备提交", "音频解码结束。", "准备提交");
+        transcript("save the résumé as PDF", "save the", "résumé", "as PDF");
+        transcript("Open Google Drive 同步词频", "", "Open Google", "Drive 同步词频");
+        transcript("Version 12. Next step", "Version", "12.", "Next step");
+        transcript("运行第 12 步", "运行第 ", "12 步");
+        transcript("Completed? Yes\nNow resume", "Completed?", "Yes\n", "Now resume");
+        transcript("保存到 Google Drive。", "保存到 Google Drive", "。");
         System.out.println("Long dictation window checks passed.");
+    }
+
+    private static void transcript(String expected, String... parts) {
+        StringBuilder text = new StringBuilder();
+        for (String part : parts) {
+            SpeechSegments.appendPart(text, part);
+        }
+        require(expected.contentEquals(text), "expected " + expected + ", got " + text);
     }
 
     private static float[] tone(int seconds) {

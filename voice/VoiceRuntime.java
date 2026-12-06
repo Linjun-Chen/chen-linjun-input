@@ -114,7 +114,7 @@ final class VoiceRuntime {
                     segments++;
                     if (!part.isEmpty()) {
                         if (firstMs < 0) firstMs = SystemClock.elapsedRealtime() - take.endedAt;
-                        appendSegment(text, part, language);
+                        SpeechSegments.appendPart(text, part);
                     }
                     from = to;
                 } while (from < samples.length);
@@ -127,22 +127,6 @@ final class VoiceRuntime {
                 if (!take.cancel) result.failed();
             }
         });
-    }
-
-    private static void appendSegment(StringBuilder text, String part, String language) {
-        if (text.length() != 0) {
-            int last = text.codePointBefore(text.length());
-            boolean english = "en".equals(language)
-                || (!"zh".equals(language) && Character.UnicodeScript.of(last) == Character.UnicodeScript.LATIN
-                    && Character.UnicodeScript.of(part.codePointAt(0)) == Character.UnicodeScript.LATIN);
-            if ("。！？.!?，,：:\n".indexOf(last) < 0) {
-                text.append(english ? ". " : "。");
-            } else if (english || (".!?,:".indexOf(last) >= 0
-                && Character.UnicodeScript.of(part.codePointAt(0)) == Character.UnicodeScript.LATIN)) {
-                if (last != '\n') text.append(' ');
-            }
-        }
-        text.append(part);
     }
 
     private void ensureLoaded(File directory, String language) throws IOException {
