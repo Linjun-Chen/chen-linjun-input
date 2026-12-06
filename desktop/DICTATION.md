@@ -1,6 +1,6 @@
 # Windows 离线听写
 
-[English](#english) · [Windows 试用包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.106-windows.1) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
+[English](#english) · [Windows 试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.108/suishen-input-windows-beta108-preview.zip) · [手机和电脑的 Drive 词频同步](../unified/README.md#有-google-账号时试用-drive-自动同步)
 
 ## 试用听写窗口
 

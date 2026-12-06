@@ -132,8 +132,10 @@ final class VoiceEngine {
         try {
             stream.acceptWaveform(samples, RATE);
             recognizer.decode(stream);
-            return recognizer.getResult(stream).getText().trim()
+            String text = recognizer.getResult(stream).getText().trim()
                 .replaceAll("<\\|[^|]*\\|>", "").trim();
+            // Both decoders can add a full stop to a take with no recognized words.
+            return ".".equals(text) || "。".equals(text) ? "" : text;
         } finally {
             stream.release();
         }

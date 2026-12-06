@@ -7,10 +7,20 @@ from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from dictation_probe import RATE, TranscriptFormatter, decode, number_review_decoder, number_review_decoders, pause_window_ends
+from dictation_probe import RATE, TranscriptFormatter, decode, decode_window, number_review_decoder, number_review_decoders, pause_window_ends
 
 
 class DictationWindowsTest(unittest.TestCase):
+    def test_drops_only_a_decoder_generated_standalone_full_stop(self):
+        samples = [204] * RATE
+        engine = Mock()
+        stream = engine.create_stream.return_value
+        for raw, expected in ((" . ", ""), ("<|zh|>。", ""), ("句号。", "句号。"),
+                              ("Period.", "Period."), ("2.5", "2.5"), ("2²", "2²"), ("²", "²")):
+            with self.subTest(raw=raw):
+                stream.result.text = raw
+                self.assertEqual(decode_window(engine, samples, RATE), expected)
+
     def test_prefers_a_phrase_pause_and_keeps_a_decodable_tail(self):
         samples = array("h", [1700]) * (30 * RATE)
         samples[16 * RATE:16 * RATE + RATE // 2] = array("h", [12]) * (RATE // 2)

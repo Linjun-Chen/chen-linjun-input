@@ -62,7 +62,9 @@ def decode_window(engine, samples, rate):
     stream = engine.create_stream()
     stream.accept_waveform(rate, [sample / 32768.0 for sample in samples])
     engine.decode_stream(stream)
-    return re.sub(r"<\|[^|]*\|>", "", stream.result.text).strip()
+    text = re.sub(r"<\|[^|]*\|>", "", stream.result.text).strip()
+    # A recognizer can add a full stop even when it found no words.
+    return "" if text in (".", "。") else text
 
 
 def pause_window_ends(samples, rate):
