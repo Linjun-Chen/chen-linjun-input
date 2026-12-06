@@ -71,10 +71,10 @@ final class SpokenFormula {
     private static final String ENGLISH_INTEGER = "(?:(?:a|[1-9][0-9]{0,2}|" + ENGLISH_BELOW_THOUSAND + ")" + ENGLISH_SPACE
         + "thousand(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_THOUSAND + "|[1-9][0-9]{0,2}))?|"
         + ENGLISH_BELOW_THOUSAND + "|zero)";
-    private static final String ENGLISH_DIGIT = "(?:zero|" + ENGLISH_NONZERO_DIGIT + ")";
+    private static final String ENGLISH_FRACTION_DIGIT = "(?:zero|oh|" + ENGLISH_NONZERO_DIGIT + ")";
     private static final String ENGLISH_DECIMAL_POINT = ENGLISH_SPACE + "point" + ENGLISH_SPACE;
-    private static final String ENGLISH_DECIMAL = "(?:" + ENGLISH_DECIMAL_POINT + ENGLISH_DIGIT
-        + "(?:" + ENGLISH_SPACE + ENGLISH_DIGIT + ")*)?";
+    private static final String ENGLISH_DECIMAL = "(?:" + ENGLISH_DECIMAL_POINT + ENGLISH_FRACTION_DIGIT
+        + "(?:" + ENGLISH_SPACE + ENGLISH_FRACTION_DIGIT + ")*)?";
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
     private static final String NUMBER = ENGLISH_INTEGER + ENGLISH_DECIMAL + "|" + INTEGER + "(?:" + DECIMAL + ")?";
     private static final String FORMULA_NAME = "(?:公式|算式|方程)";
@@ -267,7 +267,8 @@ final class SpokenFormula {
     private static final String OPERATORS = "+−×÷≠≥≤=><≈";
     private static final String GROUP_SUFFIXES = "和差积積商";
     private static final String GROUP_OPERATORS = "+−××÷";
-    private static final Pattern GROUP_SUFFIX = Pattern.compile("的([" + GROUP_SUFFIXES + "])");
+    private static final Pattern GROUP_SUFFIX = Pattern.compile("[的之]([" + GROUP_SUFFIXES + "])");
+    private static final Pattern SUM_LINK = Pattern.compile("[与與和]");
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
@@ -1130,10 +1131,16 @@ final class SpokenFormula {
         int groupStart = 0;
         char groupOperator = 0;
         boolean ambiguousGroup = false;
-        Matcher operator;
-        while ((operator = take(OPERATOR)) != null) {
+        while (true) {
+            Matcher operator = take(OPERATOR);
+            boolean linkedSum = operator == null && take(SUM_LINK) != null;
+            if (operator == null && !linkedSum) break;
+            // A spoken conjunction must connect only the two operands of a named sum.
+            if (linkedSum && groupOperator != 0) return null;
             int group = 1;
-            while (operator.group(group) == null) group++;
+            if (!linkedSum) {
+                while (operator.group(group) == null) group++;
+            }
             char symbol = OPERATORS.charAt(group - 1);
             if (group > 4) {
                 if (!allowComparison || (comparison != 0 && (comparison != '=' || symbol != '='))) return null;
@@ -1157,6 +1164,7 @@ final class SpokenFormula {
             result.append(next.after(symbol));
             hasMath = true;
             Matcher suffix = take(GROUP_SUFFIX);
+            if (linkedSum && (suffix == null || !suffix.group(1).equals("和"))) return null;
             if (suffix != null) {
                 // A named group can wrap a homogeneous calculation on this side of the comparison.
                 // When it could apply to multiple spans, keep the spoken wording.
@@ -1481,7 +1489,7 @@ final class SpokenFormula {
         if (parts.length == 2) {
             result.append('.');
             for (String digit : parts[1].split(ENGLISH_SPACE)) {
-                result.append(ENGLISH_NUMBERS.indexOf(digit));
+                result.append(digit.equals("oh") ? 0 : ENGLISH_NUMBERS.indexOf(digit));
             }
         }
         return result.toString();

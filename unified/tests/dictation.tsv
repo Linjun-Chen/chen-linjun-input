@@ -219,12 +219,18 @@ math-guard	五小于六等于六。	五小于六等于六。
 math-guard	二加二等于四等于。	二加二等于四等于。
 math-guard	左括号三等于三等于三右括号。	左括号三等于三等于三右括号。
 math	八分之一加四分之一的和乘十六。	(1/8+1/4)×16
+math	五分之四与十五分之二的和乘十六分之五。	(4/5+2/15)×(5/16)
+math	三和四之和的平方等于四十九。	(3+4)²=49
 math	六加三的和的平方等于八十一。	(6+3)²=81
 math	九等于二加三加四的和。	9=(2+3+4)
 math	三乘五乘四的積等于六十。	(3×5×4)=60
 math	九减四的差乘二等于十。	(9−4)×2=10
 math	十二除以三的商的平方等于十六。	(12÷3)²=16
 math-guard	二乘三加四的和。	二乘三加四的和。
+math-guard	二加三与四之和的平方。	二加三与四之和的平方。
+math-guard	原本有二和三两个选项。	原本有二和三两个选项。
+math-guard	二与三。	二与三。
+math-guard	二与三的和平方公里。	二与三的和平方公里。
 math-guard	十减五减二的差。	十减五减二的差。
 math-guard	一加二的积。	一加二的积。
 math-guard	二加三的和平方公里。	二加三的和平方公里。
@@ -451,6 +457,8 @@ math	加速度公式是a等于九点八米每秒平方。	加速度公式是 a=9
 math	二平方厘米加三平方厘米等于五平方厘米。	2 cm²+3 cm²=5 cm²
 math	一公里等于一千米等于1000米。	1 km=1000 m=1000 m
 math	E equals five times ten to the power of five volts per metre.	E=5×10⁵ V/m
+math	One point oh one times ten to the power of five pascals.	1.01×10⁵ Pa
+math	One point oh oh five plus zero point oh nine equals one point oh nine five.	1.005+0.09=1.095
 math	two point six times 10 to the power of negative four amperes	2.6×10⁻⁴ A
 math	q equals four times ten cubed joules over kilogram	q=4×10³ J/kg
 math	二分之一立方米等于五百升。	(1/2) m³=500 L
@@ -466,6 +474,8 @@ math	公式是十五µm。	公式是 15 μm
 math-guard	今天最高三十摄氏度。	今天最高三十摄氏度。
 math-guard	one half kilogram	one half kilogram
 math-guard	Twenty square metres.	Twenty square metres.
+math-guard	Oh, one point oh one below the line.	Oh, one point oh one below the line.
+math-guard	Oh point one plus two.	Oh point one plus two.
 math-guard	五千克每立方米。	五千克每立方米。
 math-guard	公式是三到五米。	公式是三到五米。
 math-guard	公式是六米每。	公式是六米每。
