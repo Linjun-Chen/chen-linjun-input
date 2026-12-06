@@ -1,0 +1,72 @@
+# group	Pinyin syllables (|literal| for Latin keys)	Expected text
+touch-power	san de ping fang	3²
+touch-equation	san de ping fang deng yu jiu	3²=9
+touch-fraction	wu fen zhi er	2/5
+touch-root	gen hao si shi jiu	√49
+touch-number	fu er cheng yi wu deng yu fu shi	−2×5=−10
+touch-algebra	|x| de ping fang jia |y| de ping fang deng yu er	x²+y²=2
+touch-weak	yi jia er	1+2
+power	ling de ling ci fang	0⁰
+power	shi er de li fang	12³
+power	er shi yi de fu wu ci fang	21⁻⁵
+power	jiu shi jiu de shi er ci mi	99¹²
+power	yi dian wu de ping fang	1.5²
+power	ling dian ling wu de li fang	0.05³
+power	ba shang biao jiu	8⁹
+power	qi xia biao fu si	7₋₄
+power	san |'| de |'| ping |'| fang	3²
+fraction	san fen zhi yi	1/3
+fraction	liu fen zhi wu	5/6
+fraction	shi liu fen zhi qi	7/16
+fraction	er shi wu fen zhi shi er	12/25
+fraction	fu si fen zhi san	−3/4
+fraction	er fen zhi yi chu yi si fen zhi san deng yu san fen zhi er	(1/2)÷(3/4)=2/3
+fraction	shi fen zhi er deng yu ling dian er	2/10=0.2
+fraction	wu fen zhi san da yu er fen zhi yi	3/5>1/2
+root	gen hao er	√2
+root	gen hao shi liu deng yu si	√16=4
+root	gen hao ling dian er wu deng yu ling dian wu	√0.25=0.5
+root	gen hao shi liu da yu san	√16>3
+equation	liang jia er deng yu si	2+2=4
+equation	shi san jian qi deng yu liu	13−7=6
+equation	wu chu yi si deng yu yi dian er wu	5÷4=1.25
+equation	san dian yi si yue deng yu san dian yi	3.14≈3.1
+equation	yi dian er ling deng yu yi dian er	1.20=1.2
+equation	er cheng yi er bu deng yu wu	2×2≠5
+equation	wu da yu deng yu si	5≥4
+equation	jiu xiao yu deng yu shi	9≤10
+equation	qi xiao yu ba xiao yu jiu	7<8<9
+equation	|X| jia er deng yu liu	X+2=6
+equation	|n| xia biao san deng yu jiu	n₃=9
+equation	fu jiu deng yu fu jiu	−9=−9
+equation	liu jia qi cheng yi ba jian jiu deng yu wu shi san	6+7×8−9=53
+weak	er cheng yi san	2×3
+weak	san jian yi	3−1
+weak	|a| jia |b|	a+b
+touch-guard	ping fang mi	平方米
+touch-guard	san de ping fang deng yu	-
+touch-guard	|x| de ping fang	x²
+touch-guard	de ping fang	²
+touch-guard	zhong wen shu ru fa	中文输入法
+guard	yi jia	-
+guard	ping fang	平方
+guard	ping fang gen	平方根
+guard	li fang mi	立方米
+guard	fu er lou	负二楼
+guard	san fen zhi	-
+guard	gen hao	-
+guard	san de ping fang mi	-
+guard	di san de ping fang	-
+guard	san de ping fang mei you cuo	-
+guard	wu fen zhi er de shi yan	-
+guard	gen hao si shi jiu fen zhong	-
+guard	san de li fang jia	-
+guard	shi san jian qi deng	-
+guard	ling dian	-
+guard	yi dian wu ge xiao shi	-
+guard	yi dian wu jia er dian	-
+guard	fu san de ping fang	-
+guard	|AI|	AI
+guard	|USB|	USB
+guard	shi yong	使用
+guard	zhong ying hun shu	中英混输
