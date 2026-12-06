@@ -19,7 +19,7 @@ local symbols = {
         fenshuxian = "/",
         qiuhefuhao = "∑",
         jifenfuhao = "∫",
-        pingfang = "²", depingfang = "²", lifang = "³", delifang = "³",
+        pingfang = "²", lifang = "³",
         genhao = "√", chengfafuhao = "×", chufafuhao = "÷", zhengfuhao = "±",
     },
     double_pinyin_flypy = {
@@ -41,24 +41,27 @@ local symbols = {
         ffuuxm = "/",
         qqhefuhc = "∑",
         jifffuhc = "∫",
-        pkfh = "²", depkfh = "²", lifh = "³", delifh = "³",
+        pkfh = "²", lifh = "³",
         gfhc = "√", igfafuhc = "×", iufafuhc = "÷", vgfuhc = "±",
     },
 }
 
 local primary_shortcuts = {
     rime_ice = {
-        depingfang = true, delifang = true,
         pingfangfuhao = true, lifangfuhao = true,
         chengfafuhao = true, chufafuhao = true, zhengfuhao = true,
         qiuhefuhao = true, jifenfuhao = true,
     },
     double_pinyin_flypy = {
-        depkfh = true, delifh = true,
         pkfhfuhc = true, lifhfuhc = true,
         igfafuhc = true, iufafuhc = true, vgfuhc = true,
         qqhefuhc = true, jifffuhc = true,
     },
+}
+
+local scripts = {
+    rime_ice = {depingfang = "²", delifang = "³"},
+    double_pinyin_flypy = {depkfh = "²", delifh = "³"},
 }
 
 local number_codes = {
@@ -76,6 +79,7 @@ local superscript = {"⁰", "¹", "²", "³", "⁴", "⁵", "⁶", "⁷", "⁸",
 local subscript = {"₀", "₁", "₂", "₃", "₄", "₅", "₆", "₇", "₈", "₉"}
 
 for schema, spelling in pairs(number_codes) do
+    local endings = scripts[schema]
     local commands = symbols[schema]
     local primary = primary_shortcuts[schema]
     for number = 0, 99 do
@@ -92,17 +96,18 @@ for schema, spelling in pairs(number_codes) do
         for _, suffix in ipairs(spelling.powers) do
             local positive = "de" .. code .. suffix
             local negative = "defu" .. code .. suffix
-            commands[positive], commands[negative] = upper, "⁻" .. upper
-            primary[positive], primary[negative] = true, true
+            endings[positive], endings[negative] = upper, "⁻" .. upper
         end
         local upper_index = spelling.superscript .. code
         local negative_upper = spelling.superscript .. "fu" .. code
         local lower_index = spelling.subscript .. code
         local negative_lower = spelling.subscript .. "fu" .. code
-        commands[upper_index], primary[upper_index] = upper, true
-        commands[negative_upper], primary[negative_upper] = "⁻" .. upper, true
-        commands[lower_index], primary[lower_index] = lower, true
-        commands[negative_lower], primary[negative_lower] = "₋" .. lower, true
+        endings[upper_index], endings[negative_upper] = upper, "⁻" .. upper
+        endings[lower_index], endings[negative_lower] = lower, "₋" .. lower
+    end
+    for spelling, script in pairs(endings) do
+        commands[spelling] = script
+        primary[spelling] = true
     end
 end
 
@@ -110,6 +115,17 @@ local function init(env)
     local schema = env.engine.schema.schema_id
     env.symbols = symbols[schema] or {}
     env.primary_shortcuts = primary_shortcuts[schema] or {}
+    env.scripts = scripts[schema] or {}
+end
+
+local function variable_script(context, code, endings)
+    -- Exact script names let users keep the variable in the same composition.
+    local variable, spelling = code:match("^([A-Za-z])'?([a-z]+)$")
+    if not variable or not endings[spelling] then return end
+    local segment = context.composition:back()
+    if segment and segment.start == 0 and segment._end == #code then
+        return variable .. endings[spelling]
+    end
 end
 
 local function suggest(input, env)
@@ -118,6 +134,12 @@ local function suggest(input, env)
     local symbol
     if context.caret_pos == #code and not context:get_option("ascii_mode") then
         symbol = env.symbols[code]
+        local expression = not symbol and variable_script(context, code, env.scripts)
+        if expression then
+            local formula = Candidate("suishen_math", 0, #code, expression, "")
+            formula.preedit = code
+            yield(formula)
+        end
     end
     local primary = env.primary_shortcuts[code]
     for candidate in input:iter() do
