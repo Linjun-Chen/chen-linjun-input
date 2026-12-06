@@ -741,6 +741,15 @@ public final class DictationEditorTest {
                 DictationEditor.draft(example[0], null, "", false).canReviewNumbers());
         }
 
+        DictationEditor.Draft ambiguousGroup = DictationEditor.draft(
+            "11分之2乘13分之7乘35分之216等于11分之2乘1分之1乘5分之2的积等于11分之2乘5分之2等于55分之4。",
+            null, "", true);
+        same("a digit error can trigger review even when the named operand is ambiguous",
+            true, ambiguousGroup.canReviewNumbers());
+        same("equal values cannot establish the extent of the named product", ambiguousGroup,
+            ambiguousGroup.withNumberReview(
+                "十一分之二乘十三分之七乘三十五分之二十六等于十一分之二乘一分之一乘五分之二的积等于十一分之二乘五分之二等于五十五分之四"));
+
         String source = "十四等于二乘八等于八加六。";
         DictationEditor.Draft wrong = DictationEditor.draft(source, null, "", true);
         for (String alternate : new String[] {

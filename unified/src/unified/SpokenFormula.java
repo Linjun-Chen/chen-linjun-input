@@ -643,9 +643,10 @@ final class SpokenFormula {
                 else if (++changed > 2 || !oneChangedOperand(before, after)) return null;
             }
             if (changed == 0 || unchanged.size() < 2) return null;
+            String reading = withoutFinalPeriod(body.trim());
             String rendered = reviewEquation(body);
-            if (!consistentArithmetic(rendered)) {
-                String reading = withoutFinalPeriod(body.trim());
+            // Matching values cannot distinguish where a named operand starts.
+            if (GROUP_SUFFIX.matcher(reading).find() || !consistentArithmetic(rendered)) {
                 rendered = CompoundFormula.read(reading, hasExplicitFractionScope(reading));
             }
             return rendered == null || !consistentArithmetic(rendered)
