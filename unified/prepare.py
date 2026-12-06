@@ -11,6 +11,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 
 from build_initials import install_initials
+from build_next_word_pack import MODEL as ENGLISH_MODEL
 
 
 HERE = Path(__file__).resolve().parent
@@ -26,6 +27,7 @@ UPSTREAM = {
     "profile": "c5bd49bcbe05d5970d259d9bdcae7a53a5b4105509792577ddcde8fc4ebb7a90",
     "rime-ice": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
     "aar": "7744a3a8f08f017d59c2d8ed8d9b700345561f5abe9f4e06dc6eaef3a0b977b4",
+    "english-runtime": "82048d1f462218adae4ba76477089ab0ba76093d84f733540066db1a8ba6b827",
     "model.int8.onnx": "c71f0ce00bec95b07744e116345e33d8cbbe08cef896382cf907bf4b51a2cd51",
     "silero_vad.onnx": "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6",
     "tokens.txt": "f449eb28dc567533d7fa59be34e2abca8784f771850c78a47fb731a31429a1dc",
@@ -60,6 +62,13 @@ NUMBER_REVIEW_FILES = {
     "tokens.txt": {
         "size": 13366,
         "sha256": "6fed8c6c248516f38e7faa19404b57413e8ce259f1cbc1fa4aebc86eac32fdfd",
+    },
+}
+ENGLISH_MODEL_FILES = {
+    "model.int8.onnx": ENGLISH_MODEL,
+    "english-tokens.bin": {
+        "size": 419424,
+        "sha256": "dec1a39995798d2648b6c797f96d9ac63b83f5ddaca453af8a9aed4969658723",
     },
 }
 GRAMMAR_NAME = "wanxiang-lts-zh-hans.gram"
@@ -142,8 +151,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10137"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.137"'),
+        ("versionCode = 20261101", "versionCode = 10138"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.138"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -151,7 +160,7 @@ def apply_overlay(source, output):
          '"@string/unified_qa_name" else "@string/unified_app_name")'),
         ('            applicationIdSuffix = ".debug"\n',
          '            if (providers.gradleProperty("isolatedPreview").orNull == "true") applicationIdSuffix = ".qa"\n'),
-        ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar", "libs/foxlet.aar"))\n    ksp(project(":codegen"))'),
+        ('    ksp(project(":codegen"))', '    implementation(files("libs/sherpa-onnx.aar", "libs/foxlet.aar", "libs/onnxruntime-android.aar"))\n    ksp(project(":codegen"))'),
     ])
     patch(source, output, "app/src/main/AndroidManifest.xml", [
         ('    <uses-permission android:name="android.permission.VIBRATE" />',
@@ -2254,16 +2263,17 @@ def package_enhancements(args, assets, translation):
             kind: {name: {"size": path.stat().st_size, "sha256": digest(path)} for name, path in files.items()}
             for kind, files in packs.items()
         }
-        optional_speech = {
+        optional_models = {
+            "english-next": (args.english_model_dir, ENGLISH_MODEL_FILES),
             "mixed-speech": (args.mixed_model_dir, MIXED_SPEECH_FILES),
             "number-review": (args.number_review_model_dir, NUMBER_REVIEW_FILES),
         }
-        manifest.update({kind: entries for kind, (_, entries) in optional_speech.items()})
+        manifest.update({kind: entries for kind, (_, entries) in optional_models.items()})
         manifest.setdefault("grammar", {GRAMMAR_NAME: GRAMMAR_MODEL})
         save(assets / "enhancements-v1.json", json.dumps(manifest, sort_keys=True))
         if not args.enhancement_dir:
             return
-        for kind, (directory, entries) in optional_speech.items():
+        for kind, (directory, entries) in optional_models.items():
             if directory:
                 packs[kind] = {name: directory / name for name in entries}
         args.enhancement_dir.mkdir(parents=True, exist_ok=True)
@@ -2273,6 +2283,7 @@ def package_enhancements(args, assets, translation):
             "grammar": [HERE / "ENHANCEMENT-NOTICE.md"],
             "mixed-speech": [HERE / "MIXED-SPEECH-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
             "number-review": [HERE / "NUMBER-REVIEW-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
+            "english-next": [HERE / "ENGLISH-NEXT-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
         }
         for kind, files in packs.items():
             target = args.enhancement_dir / f"suishen-{kind}-v1.zip"
@@ -2318,6 +2329,10 @@ def package_assets(args, output):
     libs = output / "app/libs"
     libs.mkdir(exist_ok=True)
     shutil.copy2(args.voice_aar, libs / "sherpa-onnx.aar")
+    copy_arm64_english_runtime(args.english_runtime, libs / "onnxruntime-android.aar")
+    shutil.copy2(HERE / "ENGLISH-NEXT-NOTICE.md", assets / "ENGLISH-NEXT-NOTICE.md")
+    for name in ("ONNXRUNTIME-LICENSE.txt", "ONNXRUNTIME-THIRD-PARTY.txt"):
+        shutil.copy2(HERE / name, assets / "licenses" / name)
     translation = install_translation(args.foxlet_dir, assets, libs)
     speech = assets / "speech"
     for name in ("model.int8.onnx", "tokens.txt", "engine.txt"):
@@ -2334,9 +2349,17 @@ def package_assets(args, output):
     package_enhancements(args, assets, translation)
 
 
+def copy_arm64_english_runtime(source, destination):
+    # The standalone build uses ARM64. On other ABIs Sherpa ships its own runtime.
+    with ZipFile(source) as original, ZipFile(destination, "w") as selected:
+        for member in original.infolist():
+            if not member.filename.startswith("jni/") or member.filename.startswith("jni/arm64-v8a/"):
+                selected.writestr(member, original.read(member))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    for name in ("trime-source", "trime-apk", "voice-aar", "model-dir", "foxlet-dir", "build-dir"):
+    for name in ("trime-source", "trime-apk", "voice-aar", "model-dir", "foxlet-dir", "build-dir", "english-runtime"):
         parser.add_argument(f"--{name}", required=True, type=Path)
     parser.add_argument("--vad-model", required=True, type=Path, help="pinned Silero speech detector model")
     parser.add_argument("--rime-ice", required=True, type=Path, help="pinned upstream Rime Ice archive")
@@ -2344,10 +2367,11 @@ def main():
     parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
     parser.add_argument("--mixed-model-dir", type=Path, help="include verified X-ASR weights in the optional dictation ZIP")
     parser.add_argument("--number-review-model-dir", type=Path, help="include verified Zipformer CTC weights in the optional number review ZIP")
+    parser.add_argument("--english-model-dir", type=Path, help="include the verified English context model and index")
     parser.add_argument("--grammar-model", type=Path, help="verified Wanxiang .gram file to package with a public profile build")
     args = parser.parse_args()
-    if (args.mixed_model_dir or args.number_review_model_dir) and not args.enhancement_dir:
-        parser.error("Optional speech model directories require --enhancement-dir")
+    if any((args.mixed_model_dir, args.number_review_model_dir, args.english_model_dir)) and not args.enhancement_dir:
+        parser.error("Optional model directories require --enhancement-dir")
     if args.grammar_model:
         if not args.enhancement_dir or args.profile:
             parser.error("--grammar-model requires --enhancement-dir and the public profile")
@@ -2358,6 +2382,7 @@ def main():
         "source": args.trime_source,
         "apk": args.trime_apk,
         "aar": args.voice_aar,
+        "english-runtime": args.english_runtime,
         "rime-ice": args.rime_ice,
         "silero_vad.onnx": args.vad_model,
     }
@@ -2369,7 +2394,8 @@ def main():
     for name in ("model.int8.onnx", "tokens.txt"):
         verify(args.model_dir / name, UPSTREAM[name])
     for directory, entries in ((args.mixed_model_dir, MIXED_SPEECH_FILES),
-                               (args.number_review_model_dir, NUMBER_REVIEW_FILES)):
+                               (args.number_review_model_dir, NUMBER_REVIEW_FILES),
+                               (args.english_model_dir, ENGLISH_MODEL_FILES)):
         if not directory:
             continue
         for name, entry in entries.items():

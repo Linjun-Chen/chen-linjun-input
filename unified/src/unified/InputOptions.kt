@@ -66,6 +66,10 @@ internal object InputOptions {
     fun setEnglishContinuation(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("english_continuation", enabled).apply()
     }
+    fun englishModel(context: Context) = prefs(context).getBoolean("english_model", true)
+    fun setEnglishModel(context: Context, enabled: Boolean) {
+        prefs(context).edit().putBoolean("english_model", enabled).apply()
+    }
     fun englishPunctuation(context: Context) = prefs(context).getBoolean("english_punctuation", false)
     fun setEnglishPunctuation(context: Context, enabled: Boolean) {
         prefs(context).edit().putBoolean("english_punctuation", enabled).apply()

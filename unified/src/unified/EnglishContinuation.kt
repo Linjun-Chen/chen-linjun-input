@@ -22,7 +22,7 @@ import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 
 internal class EnglishContinuation(
-    context: Context,
+    private val context: Context,
     private val service: TrimeInputMethodService,
     private val scope: ThemeScope,
     private val canSuggest: () -> Boolean,
@@ -82,7 +82,11 @@ internal class EnglishContinuation(
         job = service.lifecycleScope.launch {
             val guess = withContext(Dispatchers.IO) {
                 val surrounding = read(connection, start) ?: return@withContext null
-                val options = nextWords.predict(surrounding.before, surrounding.after, surrounding.atStart)
+                val lookup = nextWords.lookup(surrounding.before, surrounding.after, surrounding.atStart)
+                val directory = if (lookup.canSupplement && InputOptions.englishModel(context))
+                    Enhancements.englishModelDirectory(context) else null
+                val options = if (directory == null) lookup.words
+                    else lookup.supplement(EnglishContextModel.predict(directory, surrounding.before.trim()))
                 if (options.isEmpty()) null else Suggestions(connection, editor, start, surrounding, options)
             }
             if (guess != null && stillActive(guess)) render(guess)

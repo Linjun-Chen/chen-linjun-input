@@ -533,6 +533,10 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         toggle(typing, t("英文下一词联想", "Predict the next English word"), InputOptions.englishContinuation(this)) {
             InputOptions.setEnglishContinuation(this, it)
         }
+        if (Enhancements.englishModelDirectory(this) != null) {
+            toggle(typing, t("用本地模型补充英文下一词", "Use a local model for English suggestions"),
+                InputOptions.englishModel(this)) { InputOptions.setEnglishModel(this, it) }
+        }
         val editing = section(Group.EDITING)
         settingGrid(editing, editingSettings())
         description(editing, t("键盘顶栏的「编辑」可移动光标、选字和撤销。", "Tap Edit on the keyboard toolbar to move the cursor, select text or undo."))
@@ -664,6 +668,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 Enhancements.Kind.MIXED_SPEECH -> t("在一句话里交替说普通话和英语。", "Switch between Mandarin and English within a sentence.")
                 Enhancements.Kind.NUMBER_REVIEW -> t("整理普通话听写时复听可能漏掉的乘数。采用建议前可先核对。",
                     "Recheck a possibly missed multiplier when formatting Mandarin dictation. Review the suggestion before applying it.")
+                Enhancements.Kind.ENGLISH_MODEL -> t("词表缺少较长的英文前文时，用手机上的模型补充下一词候选。",
+                    "Use an on-device model to add suggestions when a longer English context is missing from the dictionary.")
                 Enhancements.Kind.GRAMMAR -> t("调整全拼和小鹤双拼的长句候选顺序。", "Rank longer sentences in Full Pinyin and Xiaohe.")
                 Enhancements.Kind.TRANSLATE -> t("在本机翻译简体中文和英语。", "Translate between Simplified Chinese and English on your phone.")
             }
@@ -686,6 +692,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 Enhancements.Kind.SPEECH -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
                 Enhancements.Kind.MIXED_SPEECH -> action(pack, t("选择识别语言", "Choose speech language")) { open(Page.VOICE, Group.RECOGNITION) }
                 Enhancements.Kind.NUMBER_REVIEW -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
+                Enhancements.Kind.ENGLISH_MODEL -> action(pack, t("输入与候选", "Typing and candidates")) { open(Page.KEYBOARD, Group.TYPING) }
                 Enhancements.Kind.GRAMMAR -> action(pack, t("语法模型", "Sentence model")) { grammarSettings() }
                 Enhancements.Kind.TRANSLATE -> action(pack, t("打开离线翻译", "Open offline translation")) {
                     startActivity(Intent(this, TranslationActivity::class.java))
@@ -719,6 +726,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                         }
                         t("万象已安装。可在「语法模型」启用并部署长句排序。", "Wanxiang installed. Use Sentence model to enable and deploy sentence ranking.")
                     }
+                    Enhancements.Kind.ENGLISH_MODEL ->
+                        t("英文联想已安装。可在「键盘 → 输入与候选」调整开关。", "English context suggestions installed. Change this under Keyboard → Typing and candidates.")
                     Enhancements.Kind.MIXED_SPEECH ->
                         t("已安装。可在「语音 → 识别 → 识别语言」选择中英混说增强。", "Installed. Choose Enhanced Chinese and English under Voice → Recognition → Speech language.")
                     else -> t("${kind.label(this@UnifiedSettingsActivity)}已安装。", "${kind.label(this@UnifiedSettingsActivity)} installed.")

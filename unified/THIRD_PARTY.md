@@ -9,6 +9,7 @@
 | 英文补全、拼写纠错与基础下一词表 | [Tatoeba 英文 CC0 导出](https://downloads.tatoeba.org/exports/per_language/eng/) · [快照和生成表的 SHA-256](keyboard/english_model.json)。少量常用会话搭配由项目编写，同样按 CC0 提供 |
 | 补充英文纠错与前缀排序 | 从固定的 [crate-ci/typos 校对表](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) 筛选拼写对，按 [MIT](TYPOS-MIT.txt) 提供。检索排序使用完整 Tatoeba 英文导出的训练分组。 [构建输入及校验](keyboard/english_model.json) |
 | 扩展英文下一词表 | 基于 Tatoeba 贡献者的完整英文导出统计，按 CC BY 2.0 FR 与 CC0 分发。 [来源、处理方式及许可](ENGLISH-CONTINUATION.md) · [快照和生成表的 SHA-256](keyboard/english_continuation.json) |
+| 英文上下文联想增强包与 Android 运行库 | DistilGPT2 的固定 INT8 转换按 Apache 2.0 分发。ONNX Runtime Android 1.23.2 按 MIT 分发。 [模型和索引来源](ENGLISH-NEXT-NOTICE.md) · [运行库许可](ONNXRUNTIME-LICENSE.txt) · [传递依赖许可](ONNXRUNTIME-THIRD-PARTY.txt) |
 | 英文纠错中的有效拼写核验 | Alan Beale 和 ENABLE 贡献者发布到公有领域的 `WORD.LST`，来自 [固定版本 ENABLE2K 源包](https://github.com/en-wl/wordlist/blob/cbd0e208d5ac3786e221166f95e805efaeb2316f/other/enable2k.zip)。压缩包内的 `README` 记录来源与声明 |
 | 语音运行时 | [sherpa-onnx 2.0.3](https://github.com/k2-fsa/sherpa-onnx/tree/v2.0.3) · [同版静态链接 AAR](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3) |
 | SenseVoice Small INT8 模型 | [模型作者与上游模型](https://huggingface.co/FunAudioLLM/SenseVoiceSmall) · [固定版本的 ONNX 转换](https://huggingface.co/csukuangfj/sherpa-onnx-sense-voice-zh-en-ja-ko-yue-2024-07-17/tree/2365baeacb507f821a0c8120fcee3d484dba7a07) · [模型条款](../voice/licenses/FunASR-Model.txt) |

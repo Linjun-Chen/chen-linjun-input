@@ -16,6 +16,8 @@
 
 如果 Android 构建提示 AAR 在解压时意外结束，先检查源下载的 SHA-256。sherpa-onnx 2.0.3 的静态链接 AAR 应为 39,999,115 字节。下载中断时按发布方校验值核对完整文件，再重跑准备步骤。[运行库发行页](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3)
 
+英文上下文联想包可通过 `python unified/fetch_inputs.py --english-next --enhancement-dir build/packs` 生成。脚本核对量化模型和分词器的 SHA-256，在本地生成候选索引，打包为 `suishen-english-next-v1.zip`。对应 Android 运行库随 APK 构建。 [模型来源与安装](ENGLISH-NEXT-NOTICE.md)
+
 ## 生成 APK
 
 准备完成后，构建当前隔离测试包。

@@ -22,6 +22,7 @@ internal object Enhancements {
         SPEECH("speech", "离线语音", "Offline dictation"),
         MIXED_SPEECH("mixed-speech", "中英混说增强", "Enhanced Chinese and English"),
         NUMBER_REVIEW("number-review", "公式数字复核", "Formula number review"),
+        ENGLISH_MODEL("english-next", "英文上下文联想", "English context suggestions"),
         GRAMMAR("grammar", "万象长句排序", "Wanxiang sentence ranking"),
         TRANSLATE("translate", "离线翻译", "Offline translation");
 
@@ -75,6 +76,9 @@ internal object Enhancements {
     @JvmStatic fun numberReviewDirectory(context: Context): File? = directory(context, Kind.NUMBER_REVIEW)
         .takeIf { matches(context, Kind.NUMBER_REVIEW, it) }
 
+    fun englishModelDirectory(context: Context): File? = directory(context, Kind.ENGLISH_MODEL)
+        .takeIf { matches(context, Kind.ENGLISH_MODEL, it) }
+
     fun grammarFile(context: Context): File? = directory(context, Kind.GRAMMAR)
         .takeIf { matches(context, Kind.GRAMMAR, it) }?.resolve("${InputOptions.GRAMMAR_MODEL}.gram")
 
@@ -86,6 +90,7 @@ internal object Enhancements {
         Kind.SPEECH -> speechDirectory(context) != null
         Kind.MIXED_SPEECH -> mixedSpeechDirectory(context) != null
         Kind.NUMBER_REVIEW -> numberReviewDirectory(context) != null
+        Kind.ENGLISH_MODEL -> englishModelDirectory(context) != null
         Kind.GRAMMAR -> grammarFile(context) != null
         Kind.TRANSLATE -> translationDirectory(context) != null
     }

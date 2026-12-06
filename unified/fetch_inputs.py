@@ -10,7 +10,8 @@ import sys
 import tempfile
 from urllib.request import Request, urlopen
 
-from prepare import ICE_REVISION, MIXED_SPEECH_FILES, TRANSLATION_MODELS, UPSTREAM, verify
+from build_next_word_pack import TOKENIZER, UPSTREAM as ENGLISH_MODEL_UPSTREAM, build_index
+from prepare import ENGLISH_MODEL_FILES, HERE, ICE_REVISION, MIXED_SPEECH_FILES, TRANSLATION_MODELS, UPSTREAM, verify
 
 
 TRIME = "https://github.com/osfans/trime"
@@ -30,6 +31,8 @@ INPUTS = {
                              "com.osfans.trime-v3.3.13-0-gb5cad1a4-arm64-v8a-release.apk"),
     "rime-ice": ("rime-ice.zip", f"https://api.github.com/repos/iDvel/rime-ice/zipball/{ICE_REVISION}"),
     "aar": ("sherpa-static-2.0.3.aar", f"{SHERPA}/sherpa-onnx-static-link-onnxruntime-2.0.3.aar"),
+    "english-runtime": ("onnxruntime-android-1.23.2.aar", "https://repo.maven.apache.org/maven2/com/microsoft/"
+                         "onnxruntime/onnxruntime-android/1.23.2/onnxruntime-android-1.23.2.aar"),
     "model.int8.onnx": ("sensevoice/model.int8.onnx", f"{SENSEVOICE}/model.int8.onnx"),
     "tokens.txt": ("sensevoice/tokens.txt", f"{SENSEVOICE}/tokens.txt"),
     "silero_vad.onnx": ("vad/silero_vad.onnx", "https://github.com/k2-fsa/sherpa-onnx/"
@@ -68,10 +71,13 @@ def main():
     parser.add_argument("--build-dir", type=Path, default=Path("build"))
     parser.add_argument("--enhancement-dir", type=Path, help="write optional offline enhancement ZIPs")
     parser.add_argument("--mixed-speech", action="store_true", help="also download and package X-ASR")
+    parser.add_argument("--english-next", action="store_true", help="also download and package English context suggestions")
     parser.add_argument("--grammar-model", type=Path, help="also package a verified Wanxiang .gram file")
     args = parser.parse_args()
     if args.mixed_speech and not args.enhancement_dir:
         parser.error("--mixed-speech requires --enhancement-dir")
+    if args.english_next and not args.enhancement_dir:
+        parser.error("--english-next requires --enhancement-dir")
     if args.grammar_model and not args.enhancement_dir:
         parser.error("--grammar-model requires --enhancement-dir")
     cache = args.cache.resolve()
@@ -98,11 +104,25 @@ def main():
             except (OSError, ValueError) as error:
                 parser.exit(1, f"{name}: {error}\n")
         enhancements += ["--mixed-model-dir", str(mixed)]
+    if args.english_next:
+        folder = cache / "english-next"
+        tokenizer = folder / "tokenizer.json"
+        index = folder / "english-tokens.bin"
+        try:
+            download(tokenizer, f"{ENGLISH_MODEL_UPSTREAM}/tokenizer.json", TOKENIZER["sha256"])
+            download(folder / "model.int8.onnx", f"{ENGLISH_MODEL_UPSTREAM}/onnx/decoder_model_quantized.onnx",
+                     ENGLISH_MODEL_FILES["model.int8.onnx"]["sha256"])
+            index.write_bytes(build_index(tokenizer, HERE / "keyboard/english_continuation.tsv"))
+            verify(index, ENGLISH_MODEL_FILES[index.name]["sha256"])
+        except (OSError, ValueError) as error:
+            parser.exit(1, f"english-next: {error}\n")
+        enhancements += ["--english-model-dir", str(folder)]
     subprocess.run([sys.executable, str(Path(__file__).with_name("prepare.py")),
                     "--trime-source", str(cache / INPUTS["source"][0]),
                     "--trime-apk", str(cache / INPUTS["apk"][0]),
                     "--rime-ice", str(cache / INPUTS["rime-ice"][0]),
                     "--voice-aar", str(cache / INPUTS["aar"][0]),
+                    "--english-runtime", str(cache / INPUTS["english-runtime"][0]),
                     "--vad-model", str(cache / INPUTS["silero_vad.onnx"][0]),
                     "--model-dir", str(cache / "sensevoice"),
                     "--foxlet-dir", str(cache / "foxlet"),
