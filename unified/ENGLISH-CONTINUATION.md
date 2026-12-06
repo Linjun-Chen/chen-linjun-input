@@ -20,6 +20,14 @@ python unified/build_english_exact.py BETA81.apk enable2k.zip eng_sentences.tsv.
 
 纠错补充表筛选有单一更正拼写、能在词库里找到的条目。生成时核对 ENABLE2K、现有词条及其无撇号编码、旧纠错和补全前缀，并要求更正词有足够的英文训练句支持。输入完整单词时优先使用词库和学习记录。较长的前缀在训练句词频差距足够大时会调整原有候选的顺序。 [生成条件](refine_english_model.py) · [crate-ci/typos 校对表](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT 许可](TYPOS-MIT.txt)
 
+### QWERTY 邻键纠错
+
+完整英文词误按一个邻键时，候选栏可显示更正和原拼写。新增键序的长度为 5 到 18。生成时保留已知拼写、无撇号缩写、原有纠错、词库前缀和补全前缀。若两个有效单词都可能产生同一错拼，就跳过它。词频沿用 Tatoeba 的训练分组，每个目标词至少出现在 24 条不同的训练句里。最多取出现次数最高的 4,000 个词，控制键盘加载的表大小。 [生成脚本](build_english_neighbors.py) · [来源和校验值](keyboard/english_model.json)
+
+```sh
+python unified/build_english_neighbors.py BETA128.apk enable2k.zip eng_sentences.tsv.bz2 BETA128_english_model.json NEW_OUTPUT_DIR
+```
+
 ## English
 
 In English mode the candidate bar offers up to three next words after you commit a word. Tap a suggestion to insert it, or keep typing for regular spelling and completion. To turn this off, go to **Typing → Predict the next English word**.
@@ -34,4 +42,8 @@ Spellings come from the public-domain ENABLE2K list. A new word must appear in a
 
 ### Spelling corrections and completions
 
-Each added correction has one documented target in the keyboard dictionary, supported by distinct English training sentences. The build guards existing dictionary words and their apostrophe-free spellings, ENABLE2K spellings, correction keys, and completion prefixes. Complete words and learned selections keep their usual priority. Longer prefixes can reorder existing choices when there is a clear frequency difference in the training data. [Build rules](refine_english_model.py) · [crate-ci/typos word list](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT license](TYPOS-MIT.txt)
+Each correction imported from crate-ci/typos has one documented target in the keyboard dictionary, supported by distinct English training sentences. The build guards existing dictionary words and their apostrophe-free spellings, ENABLE2K spellings, correction keys, and completion prefixes. Complete words and learned selections keep their usual priority. Longer prefixes can reorder existing choices when there is a clear frequency difference in the training data. [Build rules](refine_english_model.py) · [crate-ci/typos word list](https://github.com/crate-ci/typos/blob/60a2afeaf487a76eaa8b72f1dae230838b6cd720/crates/typos-dict/assets/words.csv) · [MIT license](TYPOS-MIT.txt)
+
+### Neighboring keys on QWERTY
+
+For a whole English word with one neighboring-key substitution, the candidate bar can show the correction and the typed spelling. The new rules cover keys of 5 to 18 letters. The build protects valid words, apostrophe-free spellings, existing correction keys, dictionary prefixes, and completion prefixes. If two valid words can produce the same misspelling, that rule is skipped. Each correction target must occur in at least 24 distinct sentences from the Tatoeba training split. The build takes up to 4,000 of those words by frequency to limit the size of the loaded table. Use the command above with the signed beta.128 APK, the pinned sources, and its original spelling manifest. [Build rules](build_english_neighbors.py) · [Sources and checksums](keyboard/english_model.json)

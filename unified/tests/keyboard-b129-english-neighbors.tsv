@@ -1,0 +1,21 @@
+# group, keys, expected commit
+neighbor	dowmload	download
+neighbor	mappimg	mapping
+neighbor	ststus	status
+neighbor	synchrpnize	synchronize
+neighbor	docunent	document
+neighbor	keyboars	keyboard
+neighbor	settimgs	settings
+neighbor	recofd	record
+neighbor	conmection	connection
+neighbor	preferebce	preference
+neighbor	develipment	development
+neighbor	Dowmload	Download
+literal	windows	windows
+literal	helps	helps
+literal	USB	USB
+literal	mapping	mapping
+prefix	analys	analysis
+prefix	developm	development
+known	youre	you're
+known	recieve	receive

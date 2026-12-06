@@ -2,7 +2,7 @@
   "assets": {
     "english_next.tsv": "e64b8bfa1441f4a76fbcd85f1db52ca5dcb13367f1ef7189886b18ca760f1cb1",
     "english_prefix.tsv": "1876953f73d606b04d80cca02b8cef61cbe86219d000ab47bd05a20b3a9618e9",
-    "english_spelling.tsv": "7076a1aa0a75fc22f6a64d7c4c94d6df22892c51f0314694f62c0bbaf806c78f"
+    "english_spelling.tsv": "7fdaf2160149c333fdf33af535fe6a32848cea6c2cdb17f7e522df8b1e3313d7"
   },
   "completion_prefixes": 13524,
   "continuation_contexts": 11195,
@@ -10,6 +10,30 @@
   "distinct_sentences": 41512,
   "ice_sha256": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
   "license": "CC0-1.0",
+  "neighbor_corrections": {
+    "ambiguous_keys_excluded": 11448,
+    "baseline_apk_sha256": "4368945d16b9ef10f49846d1a90805c53a52c2981d95bb5626f148f68205dc72",
+    "frequency_corpus": {
+      "fold": "train",
+      "sha256": "00e8f4618f4eadc799a55956af237ed70fdcbd7163151c81711971d71ef40302",
+      "url": "https://downloads.tatoeba.org/exports/per_language/eng/eng_sentences.tsv.bz2"
+    },
+    "layout": [
+      "qwertyuiop",
+      "asdfghjkl",
+      "zxcvbnm"
+    ],
+    "max_target_words": 4000,
+    "min_distinct_training_sentences": 24,
+    "min_target_to_typo_ratio": 50,
+    "new_corrections": 112575,
+    "new_target_words": 4000,
+    "row_offsets_half_keys": [
+      0,
+      1,
+      3
+    ]
+  },
   "protected_words": 353,
   "refinements": {
     "additional_corrections": 36839,
