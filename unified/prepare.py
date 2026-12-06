@@ -142,8 +142,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10124"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.124"'),
+        ("versionCode = 20261101", "versionCode = 10125"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.125"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1834,9 +1834,10 @@ def install_public_dictionary(assets):
     wanxiang = json.loads((source / "wanxiang-reviewed.json").read_text(encoding="utf-8"))
     science = json.loads((source / "science.json").read_text(encoding="utf-8"))
     supplement = json.loads((source / "science-supplement.json").read_text(encoding="utf-8"))
+    engineering = json.loads((source / "engineering.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    tables = (supplement["tables"] + science["tables"] + manifest["tables"] + expansion["tables"]
+    tables = (engineering["tables"] + supplement["tables"] + science["tables"] + manifest["tables"] + expansion["tables"]
               + topics["tables"] + wanxiang["tables"])
     for table in tables:
         name = table["name"]
@@ -1861,7 +1862,7 @@ def install_public_dictionary(assets):
     notices = assets / "licenses/suishen-dictionary"
     notices.mkdir(parents=True, exist_ok=True)
     for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "wanxiang-reviewed.json",
-                 "science.json", "science-supplement.json",
+                 "science.json", "science-supplement.json", "engineering.json",
                  "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt", "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
     mixed = expansion.get("include_mixed", True)

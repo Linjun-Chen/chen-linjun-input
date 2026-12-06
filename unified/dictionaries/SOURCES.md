@@ -121,3 +121,22 @@ Download the seven CSVs from the dataset pages in the [manifest](science-supplem
 python -m pip install OpenCC==1.1.9
 python unified/expand_academic_glossaries.py --apk BETA97_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/science-supplement.json --output OUTPUT_DIRECTORY
 ```
+
+## 工程词库 / Engineering terminology
+
+beta.125 从國家教育研究院发布的五份公开资料中筛选计算机、材料科学、机构与机器原理、通信工程术语。同一英文术语有明确的大陆译名时优先采用该译名。计算机资料中的方括号成分和缩写标注按原表含义解析。生成时用 beta.124 已装词表去重，核对全拼读音和小鹤编码，并记录源表错字与候选测试中暂缓加入的词。 [数据集与 SHA-256](engineering.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+Beta.125 adapts five open glossaries published by the National Academy for Educational Research. They cover computing, materials science, mechanisms, and communications engineering. The generator prefers explicit Mainland forms, reads optional components and acronym annotations in the computing glossaries, checks each reading and Xiaohe code, and checks the beta.124 APK for duplicates. The manifest tracks source errors and forms held for candidate review. [Datasets and SHA-256](engineering.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从清单中的数据页下载五份 CSV，按指定文件名保存并核对 SHA-256。下列命令使用 beta.124 APK 重建。常规构建使用已提交的词表。
+
+Download the five CSVs under the names in the manifest and verify their SHA-256 values. Rebuild from the beta.124 APK using the command below. Regular builds use the checked-in dictionaries.
+
+从已有 Android 构建目录更新词库时，用 `unified/prepare.py` 重建资源和 `assets/checksums.json`。应用升级时根据这份清单部署词库。
+
+When reusing an Android build directory, regenerate the assets and `assets/checksums.json` with `unified/prepare.py`. The app uses that manifest to deploy dictionaries during an update.
+
+```sh
+python -m pip install OpenCC==1.1.9
+python unified/expand_academic_glossaries.py --batch engineering --apk BETA124_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/engineering.json --output OUTPUT_DIRECTORY
+```

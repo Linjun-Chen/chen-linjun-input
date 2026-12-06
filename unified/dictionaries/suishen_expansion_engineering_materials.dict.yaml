@@ -1,0 +1,4161 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-材料科學名詞-兩岸材料科學學術名詞 (https://data.gov.tw/dataset/15263, snapshot 2026-12-06).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_engineering_materials
+version: "2026-12-06"
+sort: by_weight
+columns: [text, code, weight]
+...
+一体化超导线	yi ti hua chao dao xian	1
+丁腈胶乳	ding jing jiao ru	1
+丁苯吡胶乳	ding ben bi jiao ru	1
+丁苯胶乳	ding ben jiao ru	1
+三元相图	san yuan xiang tu	1
+三探针法	san tan zhen fa	1
+三次再结晶	san ci zai jie jing	1
+三次渗碳体	san ci shen tan ti	1
+三点弯曲试验	san dian wan qu shi yan	1
+三硼酸锂晶体	san peng suan li jing ti	1
+三组元超导线	san zu yuan chao dao xian	1
+三维卷曲	san wei juan qu	1
+三维细胞培养	san wei xi bao pei yang	1
+三聚氰胺甲醛树脂	san ju qing an jia quan shu zhi	1
+三铝化钛合金	san lv hua tai he jin	1
+三阳开泰瓷	san yang kai tai ci	1
+上转换发光材料	shang zhuan huan fa guang cai liao	1
+下屈服点	xia qu fu dian	1
+不可逆回火脆性	bu ke ni hui huo cui xing	1
+不可逆析出	bu ke ni xi chu	1
+不均匀变形	bu jun yun bian xing	1
+不稳定流动	bu wen ding liu dong	1
+不良溶剂	bu liang rong ji	1
+不规则状粉	bu gui ze zhuang fen	1
+不连续相变	bu lian xu xiang bian	1
+不连续脱溶	bu lian xu tuo rong	1
+不饱和聚酯模塑料	bu bao he ju zhi mu su liao	1
+专用胶合板	zhuan yong jiao he ban	1
+丙烯腈改性乙丙橡胶	bing xi jing gai xing yi bing xiang jiao	1
+丙烯酸氨基烘漆	bing xi suan an ji hong qi	1
+丙烯酸酯改性乙丙橡胶	bing xi suan zhi gai xing yi bing xiang jiao	1
+两亲嵌段共聚物	liang qin qian duan gong ju wu	1
+两亲聚合物	liang qin ju he wu	1
+中合金超高强度钢	zhong he jin chao gao qiang du gang	1
+中和水解	zhong he shui jie	1
+中子倍增材料	zhong zi bei zeng cai liao	1
+中子嬗变掺杂	zhong zi shan bian chan za	1
+中子照相术	zhong zi zhao xiang shu	1
+中子衍射	zhong zi yan she	1
+中强钛合金	zhong qiang tai he jin	1
+中性包装纸	zhong xing bao zhuang zhi	1
+中性气氛	zhong xing qi fen	1
+中性石蜡纸	zhong xing shi la zhi	1
+中性耐火材料	zhong xing nai huo cai liao	1
+中温回火	zhong wen hui huo	1
+中温封孔	zhong wen feng kong	1
+中热水泥	zhong re shui ni	1
+中空钢	zhong kong gang	1
+中长纤维	zhong chang xian wei	1
+中间退火	zhong jian tui huo	1
+串晶结构	chuan jing jie gou	1
+临界冷却速度	lin jie leng que su du	1
+临界分切应力	lin jie fen qie ying li	1
+临界分子量	lin jie fen zi liang	1
+临界剪切速率	lin jie jian qie su lv	1
+临界应力强度因子	lin jie ying li qiang du yin zi	1
+临界晶核半径	lin jie jing he ban jing	1
+临界直径	lin jie zhi jing	1
+临界相对分子质量	lin jie xiang dui fen zi zhi liang	1
+临界裂纹扩展力	lin jie lie wen kuo zhan li	1
+主动靶向药物释放系统	zhu dong ba xiang yao wu shi fang xi tong	1
+主增塑剂	zhu zeng su ji	1
+主管道材料	zhu guan dao cai liao	1
+主链型铁电液晶高分子	zhu lian xing tie dian ye jing gao fen zi	1
+义齿基托	yi chi ji tuo	1
+义齿基托聚合物	yi chi ji tuo ju he wu	1
+义齿材料	yi chi cai liao	1
+义齿软衬材料	yi chi ruan chen cai liao	1
+乌金釉	wu jin you	1
+乔赫拉尔斯基法	qiao he la er si ji fa	1
+乙炔基封端聚酰亚胺	yi que ji feng duan ju xian ya an	1
+乙烯基咔唑树脂	yi xi ji ka zuo shu zhi	1
+乙烯基硅油	yi xi ji gui you	1
+乙酰化竹材	yi xian hua zhu cai	1
+乳液法制粉	ru ye fa zhi fen	1
+乳液纺丝	ru ye fang si	1
+乳液胶黏剂	ru ye jiao nian ji	1
+乳聚丁二烯橡胶	ru ju ding er xi xiang jiao	1
+乳聚丁苯橡胶	ru ju ding ben xiang jiao	1
+二元相图	er yuan xiang tu	1
+二探针法	er tan zhen fa	1
+二次再结晶	er ci zai jie jing	1
+二次挤压	er ci ji ya	1
+二次渗碳体	er ci shen tan ti	1
+二次石墨	er ci shi mo	1
+二次硫化	er ci liu hua	1
+二次硬化	er ci ying hua	1
+二步煅烧	er bu duan shao	1
+二氧化硅透波复合材料	er yang hua gui tou bo fu he cai liao	1
+二氧化碲晶体	er yang hua di jing ti	1
+二甲基二乙氧基硅烷	er jia ji er yi yang ji gui wan	1
+二甲基硅橡胶	er jia ji gui xiang jiao	1
+二硅氧烷	er gui yang wan	1
+二硼化镁超导体	er peng hua mei chao dao ti	1
+二维形核生长	er wei xing he sheng zhang	1
+二色镜	er se jing	1
+二苯基二氯硅烷	er ben ji er lv gui wan	1
+云母类硅酸盐结构	yun mu lei gui suan yan jie gou	1
+云母陶瓷	yun mu tao ci	1
+云英岩	yun ying yan	1
+互穿网络聚合物	hu chuan wang luo ju he wu	1
+亚共晶体	ya gong jing ti	1
+亚共晶合金	ya gong jing he jin	1
+亚共晶铸铁	ya gong jing zhu tie	1
+亚共析钢	ya gong xi gang	1
+亚微粉	ya wei fen	1
+亚急性毒性	ya ji xing du xing	1
+亚慢性毒性	ya man xing du xing	1
+亚相变点退火	ya xiang bian dian tui huo	1
+亚硝基氟橡胶	ya xiao ji fu xiang jiao	1
+亚硝酸钠晶体	ya xiao suan na jing ti	1
+亚稳相	ya wen xiang	1
+亚铁磁性	ya tie ci xing	1
+交换作用	jiao huan zuo yong	1
+交替丁腈橡胶	jiao ti ding jing xiang jiao	1
+交替共聚物	jiao ti gong ju wu	1
+交流电解着色	jiao liu dian jie zhuo se	1
+交滑移	jiao hua yi	1
+交直流叠加阳极氧化	jiao zhi liu die jia yang ji yang hua	1
+交联丁基橡胶	jiao lian ding ji xiang jiao	1
+人工气候老化	ren gong qi hou lao hua	1
+人工水晶	ren gong shui jing	1
+人工玻璃体	ren gong bo li ti	1
+人工种皮	ren gong zhong pi	1
+人工细胞	ren gong xi bao	1
+人工肝支持系统	ren gong gan zhi chi xi tong	1
+人工胰	ren gong yi	1
+人工颅骨假体	ren gong lu gu jia ti	1
+人造冠	ren zao guan	1
+人造板热压	ren zao ban re ya	1
+人造板甲醛释放限量	ren zao ban jia quan shi fang xian liang	1
+人造板表面加工	ren zao ban biao mian jia gong	1
+人造板表面装饰	ren zao ban biao mian zhuang shi	1
+介入材料	jie ru cai liao	1
+介电击穿	jie dian ji chuan	1
+介电吸收	jie dian xi shou	1
+介电应力	jie dian ying li	1
+介电损耗角正切	jie dian sun hao jiao zheng qie	1
+介电法固化监测	jie dian fa gu hua jian ce	1
+介电相位角	jie dian xiang wei jiao	1
+介电陶瓷	jie dian tao ci	1
+介观尺度	jie guan chi du	1
+介质绝缘晶片	jie zhi jue yuan jing pian	1
+从头计算法	cong tou ji suan fa	1
+仿丝纤维	fang si xian wei	1
+仿射形变	fang she xing bian	1
+仿毛纤维	fang mao xian wei	1
+仿生复合材料	fang sheng fu he cai liao	1
+仿生沉积磷灰石涂层	fang sheng chen ji lin hui shi tu ceng	1
+仿生纤维	fang sheng xian wei	1
+仿麻纤维	fang ma xian wei	1
+传统熔融法	chuan tong rong rong fa	1
+伪共晶体	wei gong jing ti	1
+伪珠光体	wei zhu guang ti	1
+伪装材料	wei zhuang cai liao	1
+伪装涂层	wei zhuang tu ceng	1
+伸展链晶体	shen zhan lian jing ti	1
+伸直链长度	shen zhi lian chang du	1
+伸缩性变形丝	shen suo xing bian xing si	1
+位移型相变	wei yi xing xiang bian	1
+位错交割	wei cuo jiao ge	1
+位错割阶	wei cuo ge jie	1
+位错动力学方法	wei cuo dong li xue fang fa	1
+位错型减振合金	wei cuo xing jian zhen he jin	1
+位错密度	wei cuo mi du	1
+位错对	wei cuo dui	1
+位错应变能	wei cuo ying bian neng	1
+位错排	wei cuo pai	1
+位错攀移	wei cuo pan yi	1
+位错源	wei cuo yuan	1
+位错环	wei cuo huan	1
+位错生长	wei cuo sheng zhang	1
+位错线张力	wei cuo xian zhang li	1
+位错胞	wei cuo bao	1
+位错蚀坑	wei cuo shi keng	1
+位错马氏体	wei cuo ma shi ti	1
+低偏析铸造高温合金	di pian xi zhu zao gao wen he jin	1
+低偏析高温合金	di pian xi gao wen he jin	1
+低共熔共聚物	di gong rong gong ju wu	1
+低压电弧喷涂	di ya dian hu pen tu	1
+低压电瓷	di ya dian ci	1
+低合金超高强度钢	di he jin chao gao qiang du gang	1
+低合金铸钢	di he jin zhu gang	1
+低合金高强度钢	di he jin gao qiang du gang	1
+低周疲劳	di zhou pi lao	1
+低密度防热复合材料	di mi du fang re fu he cai liao	1
+低屈服点钢	di qu fu dian gang	1
+低氢型焊条	di qing xing han tiao	1
+低活化材料	di huo hua cai liao	1
+低淬透性钢	di cui tou xing gang	1
+低温不锈钢	di wen bu xiu gang	1
+低温双相不锈钢	di wen shuang xiang bu xiu gang	1
+低温奥氏体不锈钢	di wen ao shi ti bu xiu gang	1
+低温度系数恒弹性合金	di wen du xi shu heng tan xing he jin	1
+低温度系数磁体	di wen du xi shu ci ti	1
+低温超塑性	di wen chao su xing	1
+低温超导体	di wen chao dao ti	1
+低温轧制	di wen zha zhi	1
+低温辐照损伤回复	di wen fu zhao sun shang hui fu	1
+低温钛合金	di wen tai he jin	1
+低温铁素体钢	di wen tie su ti gang	1
+低温铁镍基超合金	di wen tie nie ji chao he jin	1
+低温镍钢	di wen nie gang	1
+低温马氏体时效不锈钢	di wen ma shi ti shi xiao bu xiu gang	1
+低温高强度钢	di wen gao qiang du gang	1
+低碱度渣	di jian du zha	1
+低碳电工钢	di tan dian gong gang	1
+低维材料	di wei cai liao	1
+低维磁性体	di wei ci xing ti	1
+低聚物发光材料	di ju wu fa guang cai liao	1
+低能电子衍射	di neng dian zi yan she	1
+低膨胀合金	di peng zhang he jin	1
+体型缩聚	ti xing suo ju	1
+体心四方结构	ti xin si fang jie gou	1
+体心斜方结构	ti xin xie fang jie gou	1
+体心立方结构	ti xin li fang jie gou	1
+体扩散	ti kuo san	1
+体积弹性模量	ti ji tan xing mo liang	1
+体积模量	ti ji mo liang	1
+体积颜料	ti ji yan liao	1
+体积黏度	ti ji nian du	1
+体细胞核移植	ti xi bao he yi zhi	1
+佩尔捷效应	pei er jie xiao ying	1
+供气砖	gong qi zhuan	1
+侧向外延	ce xiang wai yan	1
+侧链型铁电液晶高分子	ce lian xing tie dian ye jing gao fen zi	1
+俄歇电子能谱法	e xie dian zi neng pu fa	1
+俄歇跃迁	e xie yue qian	1
+保护气氛热处理	bao hu qi fen re chu li	1
+保护气氛钎焊	bao hu qi fen qian han	1
+信封用纸	xin feng yong zhi	1
+倒易点阵	dao yi dian zhen	1
+倒焰窑	dao yan yao	1
+假塑性流体	jia su xing liu ti	1
+假捻变形丝	jia nian bian xing si	1
+假捻定型变形丝	jia nian ding xing bian xing si	1
+假捻度	jia nian du	1
+偏光显微镜法	pian guang xian wei jing fa	1
+偏晶凝固	pian jing ning gu	1
+偏硼酸钡晶体	pian peng suan bei jing ti	1
+偏轴刚度	pian zhou gang du	1
+偏轴弹性模量	pian zhou tan xing mo liang	1
+偶合终止	ou he zhong zhi	1
+偶氮类引发剂	ou dan lei yin fa ji	1
+储能模量	chu neng mo liang	1
+允许应力	yun xu ying li	1
+元素粉	yuan su fen	1
+元胞自动机法	yuan bao zi dong ji fa	1
+充型能力	chong xing neng li	1
+充氧压铸	chong yang ya zhu	1
+先共晶渗碳体	xian gong jing shen tan ti	1
+先共析渗碳体	xian gong xi shen tan ti	1
+先共析铁素体	xian gong xi tie su ti	1
+光交联聚合物	guang jiao lian ju he wu	1
+光亮热处理	guang liang re chu li	1
+光传输复用器	guang chuan shu fu yong qi	1
+光化学气相沉积	guang hua xue qi xiang chen ji	1
+光声光谱	guang sheng guang pu	1
+光子倍增发光材料	guang zi bei zeng fa guang cai liao	1
+光子器件	guang zi qi jian	1
+光学发射光谱	guang xue fa she guang pu	1
+光学晶体	guang xue jing ti	1
+光学织构	guang xue zhi gou	1
+光学金相	guang xue jin xiang	1
+光学陶瓷	guang xue tao ci	1
+光导热塑高分子材料	guang dao re su gao fen zi cai liao	1
+光导纤维固化监测	guang dao xian wei gu hua jian ce	1
+光屏蔽剂	guang ping bi ji	1
+光开关阵列	guang kai guan zhen lie	1
+光引发聚合	guang yin fa ju he	1
+光弹性应力分析	guang tan xing ying li fen xi	1
+光弹性聚合物	guang tan xing ju he wu	1
+光折变记录材料	guang zhe bian ji lu cai liao	1
+光敏半导体陶瓷	guang min ban dao ti tao ci	1
+光敏变色纤维	guang min bian se xian wei	1
+光敏引发剂	guang min yin fa ji	1
+光敏玻璃	guang min bo li	1
+光敏电阻器材料	guang min dian zu qi cai liao	1
+光敏电阻材料	guang min dian zu cai liao	1
+光敏聚合	guang min ju he	1
+光敏聚合物	guang min ju he wu	1
+光敏胶黏剂	guang min jiao nian ji	1
+光散射法	guang san she fa	1
+光氧化降解	guang yang hua jiang jie	1
+光波导耦合器	guang bo dao ou he qi	1
+光激励发光材料	guang ji li fa guang cai liao	1
+光激发瞬态电流谱	guang ji fa shun tai dian liu pu	1
+光热电离谱	guang re dian li pu	1
+光电子陶瓷	guang dian zi tao ci	1
+光电子集成回路	guang dian zi ji cheng hui lu	1
+光电晶体管	guang dian jing ti guan	1
+光盘存储材料	guang pan cun chu cai liao	1
+光致发光复合材料	guang zhi fa guang fu he cai liao	1
+光致发光材料	guang zhi fa guang cai liao	1
+光致发光谱	guang zhi fa guang pu	1
+光致变色复合材料	guang zhi bian se fu he cai liao	1
+光致变色染料	guang zhi bian se ran liao	1
+光致高分子液晶	guang zhi gao fen zi ye jing	1
+光调制解调器	guang tiao zhi jie tiao qi	1
+光谱选择性吸收涂层	guang pu xuan ze xing xi shou tu ceng	1
+入口效应	ru kou xiao ying	1
+全息检测	quan xi jian ce	1
+全树利用	quan shu li yong	1
+全氟碳乳剂	quan fu tan ru ji	1
+全氟离子交换膜	quan fu li zi jiao huan mo	1
+全氟醚橡胶	quan fu mi xiang jiao	1
+全漂浆	quan piao jiang	1
+全瓷牙冠	quan ci ya guan	1
+全稳定氧化锆陶瓷	quan wen ding yang hua gao tao ci	1
+全致密材料	quan zhi mi cai liao	1
+全陶瓷牙冠	quan tao ci ya guan	1
+六方硫化锌结构	liu fang liu hua xin jie gou	1
+六角网络	liu jiao wang luo	1
+兰伯恩磨耗试验	lan bo en mo hao shi yan	1
+共挤出	gong ji chu	1
+共晶凝固	gong jing ning gu	1
+共晶反应	gong jing fan ying	1
+共晶渗碳体	gong jing shen tan ti	1
+共晶转变	gong jing zhuan bian	1
+共晶间距	gong jing jian ju	1
+共析反应	gong xi fan ying	1
+共析渗碳体	gong xi shen tan ti	1
+共析组织	gong xi zu zhi	1
+共析转变	gong xi zhuan bian	1
+共析铁素体	gong xi tie su ti	1
+共格界面	gong ge jie mian	1
+共格硬化	gong ge ying hua	1
+共格脱溶	gong ge tuo rong	1
+共纺丝	gong fang si	1
+共聚型氯醚橡胶	gong ju xing lv mi xiang jiao	1
+共聚甲醛	gong ju jia quan	1
+共聚芳酯	gong ju fang zhi	1
+内压成形	nei ya cheng xing	1
+内增塑作用	nei zeng su zuo yong	1
+内氧化	nei yang hua	1
+内浇道	nei jiao dao	1
+内禀性标度	nei bing xing biao du	1
+内聚破坏	nei ju po huai	1
+内锡法	nei xi fa	1
+再热裂纹	zai re lie wen	1
+再结晶图	zai jie jing tu	1
+再结晶控制轧制	zai jie jing kong zhi zha zhi	1
+再聚合	zai ju he	1
+再造宝石	zai zao bao shi	1
+农业矿物	nong ye kuang wu	1
+农具钢	nong ju gang	1
+冰点下降法	bing dian xia jiang fa	1
+冰花玻璃	bing hua bo li	1
+冲击式弹性计	chong ji shi tan xing ji	1
+冲击挤压	chong ji ji ya	1
+冲击磨损	chong ji mo sun	1
+冲蚀磨损	chong shi mo sun	1
+冲蚀腐蚀	chong shi fu shi	1
+冶金溶剂	ye jin rong ji	1
+冶金熔体	ye jin rong ti	1
+冷冲裁模具钢	leng chong cai mu ju gang	1
+冷冻浇注成型	leng dong jiao zhu cheng xing	1
+冷却制度	leng que zhi du	1
+冷却曲线	leng que qu xian	1
+冷压焊	leng ya han	1
+冷坩埚晶体生长法	leng gan guo jing ti sheng zhang fa	1
+冷壁外延	leng bi wai yan	1
+冷封孔	leng feng kong	1
+冷弯型材	leng wan xing cai	1
+冷弯试验	leng wan shi yan	1
+冷挤压模具钢	leng ji ya mu ju gang	1
+冷杉胶	leng shan jiao	1
+冷硬铸铁	leng ying zhu tie	1
+冷等静压制	leng deng jing ya zhi	1
+冷等静压成型	leng deng jing ya cheng xing	1
+冷芯盒法	leng xin he fa	1
+冷轧管材	leng zha guan cai	1
+冷轧钢材	leng zha gang cai	1
+冷镦模具钢	leng dun mu ju gang	1
+净载流子浓度	jing zai liu zi nong du	1
+准晶材料	zhun jing cai liao	1
+准解理断裂	zhun jie li duan lie	1
+减振合金	jian zhen he jin	1
+减振铜合金	jian zhen tong he jin	1
+减振锌合金	jian zhen xin he jin	1
+凝固偏析	ning gu pian xi	1
+凝固前沿	ning gu qian yan	1
+凝固动态曲线	ning gu dong tai qu xian	1
+凝固潜热	ning gu qian re	1
+凝固界面形貌	ning gu jie mian xing mao	1
+凝聚体物理学	ning ju ti wu li xue	1
+凝胶型氯丁橡胶	ning jiao xing lv ding xiang jiao	1
+凝胶型离子交换树脂	ning jiao xing li zi jiao huan shu zhi	1
+凝胶渗透色谱法	ning jiao shen tou se pu fa	1
+凝胶点	ning jiao dian	1
+凝胶纺丝	ning jiao fang si	1
+几何软化	ji he ruan hua	1
+分子动力学方法	fen zi dong li xue fang fa	1
+分子取向极化	fen zi qu xiang ji hua	1
+分子层外延	fen zi ceng wai yan	1
+分子生物相容性	fen zi sheng wu xiang rong xing	1
+分子组装	fen zi zu zhuang	1
+分布反馈半导体激光器	fen bu fan kui ban dao ti ji guang qi	1
+分布混合	fen bu hun he	1
+分析电子显微术	fen xi dian zi xian wei shu	1
+分步沉淀	fen bu chen dian	1
+分步降温生长	fen bu jiang wen sheng zhang	1
+分流比	fen liu bi	1
+分离共晶体	fen li gong jing ti	1
+分离渗碳体	fen li shen tan ti	1
+分离限制异质结构	fen li xian zhi yi zhi jie gou	1
+分离限制异质结构激光	fen li xian zhi yi zhi jie gou ji guang	1
+切割球囊	qie ge qiu nang	1
+切片纺丝法	qie pian fang si fa	1
+划痕测试法	hua hen ce shi fa	1
+刚度不变量	gang du bu bian liang	1
+刚玉型结构	gang yu xing jie gou	1
+刚玉瓷	gang yu ci	1
+刚玉耐火浇注料	gang yu nai huo jiao zhu liao	1
+初始强度	chu shi qiang du	1
+初始过渡区	chu shi guo du qu	1
+初晶态非晶硅	chu jing tai fei jing gui	1
+初生相	chu sheng xiang	1
+初生纤维	chu sheng xian wei	1
+刨花模压制品	bao hua mo ya zhi pin	1
+制图纸	zhi tu zhi	1
+制坯模槽	zhi pi mu cao	1
+制浆废液	zhi jiang fei ye	1
+刻划花	ke hua hua	1
+前末端基效应	qian mo duan ji xiao ying	1
+剖面密度	pou mian mi du	1
+剩余极化强度	sheng yu ji hua qiang du	1
+剪切增稠	jian qie zeng chou	1
+剪切稀化	jian qie xi hua	1
+副参考面	fu can kao mian	1
+力化学降解	li hua xue jiang jie	1
+功率降低法	gong lv jiang di fa	1
+功能复合材料	gong neng fu he cai liao	1
+功能梯度复合材料	gong neng ti du fu he cai liao	1
+功能耐火材料	gong neng nai huo cai liao	1
+功能胶合板	gong neng jiao he ban	1
+加压淬火	jia ya cui huo	1
+加压熔浸	jia ya rong jin	1
+加工软化	jia gong ruan hua	1
+加成型硅橡胶	jia cheng xing gui xiang jiao	1
+加速冷却	jia su leng que	1
+加速大气老化	jia su da qi lao hua	1
+动力学细化	dong li xue xi hua	1
+动力学限制生长	dong li xue xian zhi sheng zhang	1
+动态介电分析	dong tai jie dian fen xi	1
+动态再结晶	dong tai zai jie jing	1
+动态力学性能	dong tai li xue xing neng	1
+动态力学热分析	dong tai li xue re fen xi	1
+动态单模激光二极管	dong tai dan mo ji guang er ji guan	1
+动态回复	dong tai hui fu	1
+动态大气老化	dong tai da qi lao hua	1
+动态应变时效	dong tai ying bian shi xiao	1
+动态模量	dong tai mo liang	1
+动态硫化	dong tai liu hua	1
+动态硫化热塑性弹性体	dong tai liu hua re su xing tan xing ti	1
+动态量热法	dong tai liang re fa	1
+动态黏度	dong tai nian du	1
+动态黏弹性	dong tai nian tan xing	1
+动静刚度比	dong jing gang du bi	1
+助溶剂法	zhu rong ji fa	1
+劳埃法	lao ai fa	1
+包卷法	bao juan fa	1
+包套挤压	bao tao ji ya	1
+包套材料	bao tao cai liao	1
+包布硫化	bao bu liu hua	1
+包晶凝固	bao jing ning gu	1
+包晶反应	bao jing fan ying	1
+包晶点	bao jing dian	1
+包析反应	bao xi fan ying	1
+包析点	bao xi dian	1
+包析转变	bao xi zhuan bian	1
+包覆挤压	bao fu ji ya	1
+包覆颗粒燃料	bao fu ke li ran liao	1
+化合物半导体材料	hua he wu ban dao ti cai liao	1
+化合物超导体	hua he wu chao dao ti	1
+化合物雪崩光电二极管	hua he wu xue beng guang dian er ji guan	1
+化学共沉淀法	hua xue gong chen dian fa	1
+化学共沉淀法制粉	hua xue gong chen dian fa zhi fen	1
+化学功能性聚合物	hua xue gong neng xing ju he wu	1
+化学反应法	hua xue fan ying fa	1
+化学发泡剂	hua xue fa pao ji	1
+化学发泡法	hua xue fa pao fa	1
+化学增塑剂	hua xue zeng su ji	1
+化学外加剂	hua xue wai jia ji	1
+化学控制药物释放系统	hua xue kong zhi yao wu shi fang xi tong	1
+化学机械浆	hua xue ji xie jiang	1
+化学束外延	hua xue shu wai yan	1
+化学气相沉积法制粉	hua xue qi xiang chen ji fa zhi fen	1
+化学激发胶凝材料	hua xue ji fa jiao ning cai liao	1
+化学着色	hua xue zhuo se	1
+化学转化膜	hua xue zhuan hua mo	1
+化工搪瓷	hua gong tang ci	1
+化工陶瓷	hua gong tao ci	1
+区域沾污	qu yu zhan wu	1
+医用纤维	yi yong xian wei	1
+升华再结晶法	sheng hua zai jie jing fa	1
+半光漆	ban guang qi	1
+半共格界面	ban gong ge jie mian	1
+半化学浆	ban hua xue jiang	1
+半合成纤维	ban he cheng xian wei	1
+半固态成形	ban gu tai cheng xing	1
+半固态挤压	ban gu tai ji ya	1
+半固态模锻	ban gu tai mu duan	1
+半导体光敏材料	ban dao ti guang min cai liao	1
+半导体导电性	ban dao ti dao dian xing	1
+半导体晶片切口	ban dao ti jing pian qie kou	1
+半导体热敏材料	ban dao ti re min cai liao	1
+半导体磁敏材料	ban dao ti ci min cai liao	1
+半导体钝化玻璃	ban dao ti dun hua bo li	1
+半导体锗	ban dao ti zhe	1
+半导体陶瓷	ban dao ti tao ci	1
+半散孔材	ban san kong cai	1
+半漂浆	ban piao jiang	1
+半环孔材	ban huan kong cai	1
+半硅砖	ban gui zhuan	1
+半硬磁材料	ban ying ci cai liao	1
+半磁半导体	ban ci ban dao ti	1
+半结晶时间	ban jie jing shi jian	1
+半绝缘砷化镓单晶	ban jue yuan shen hua jia dan jing	1
+半致密材料	ban zhi mi cai liao	1
+半透明纸	ban tou ming zhi	1
+半金属汽车刹车材料	ban jin shu qi che sha che cai liao	1
+半镇静钢	ban zhen jing gang	1
+协同增韧	xie tong zeng ren	1
+单体浇铸聚酰胺	dan ti jiao zhu ju xian an	1
+单元相图	dan yuan xiang tu	1
+单分子终止	dan fen zi zhong zhi	1
+单向压制	dan xiang ya zhi	1
+单向导电胶	dan xiang dao dian jiao	1
+单宁胶黏剂	dan ning jiao nian ji	1
+单层偏轴	dan ceng pian zhou	1
+单层偏轴刚度	dan ceng pian zhou gang du	1
+单层偏轴弹性模量	dan ceng pian zhou tan xing mo liang	1
+单层弹性主方向	dan ceng tan xing zhu fang xiang	1
+单层正轴	dan ceng zheng zhou	1
+单层正轴刚度	dan ceng zheng zhou gang du	1
+单层正轴工程常数	dan ceng zheng zhou gong cheng chang shu	1
+单晶半导体	dan jing ban dao ti	1
+单晶镍基高温合金	dan jing nie ji gao wen he jin	1
+单晶高温合金	dan jing gao wen he jin	1
+单板修补	dan ban xiu bu	1
+单板剪裁	dan ban jian cai	1
+单板叠层	dan ban die ceng	1
+单板封边	dan ban feng bian	1
+单板层积材	dan ban ceng ji cai	1
+单板拼接	dan ban pin jie	1
+单板指接	dan ban zhi jie	1
+单板斜接	dan ban xie jie	1
+单板条定向层积材	dan ban tiao ding xiang ceng ji cai	1
+单板柔化处理	dan ban rou hua chu li	1
+单板透胶	dan ban tou jiao	1
+单板陈化时间	dan ban chen hua shi jian	1
+单模激光二极管	dan mo ji guang er ji guan	1
+单片光电子集成电路	dan pian guang dian zi ji cheng dian lu	1
+单质矿物	dan zhi kuang wu	1
+单轴取向膜	dan zhou qu xiang mo	1
+单轴磁各向异性	dan zhou ci ge xiang yi xing	1
+单量子阱激光器	dan liang zi jing ji guang qi	1
+单面点焊	dan mian dian han	1
+卢瑟福电缆	lu se fu dian lan	1
+卢瑟福离子背散射谱法	lu se fu li zi bei san she pu fa	1
+卤化丁基橡胶	lu hua ding ji xiang jiao	1
+卤化乙丙橡胶	lu hua yi bing xiang jiao	1
+卤化物玻璃	lu hua wu bo li	1
+卤水镁砂	lu shui mei sha	1
+卤素阻燃剂	lu su zu ran ji	1
+卧式挤压	wo shi ji ya	1
+卫生搪瓷	wei sheng tang ci	1
+卷绕丝	juan rao si	1
+卷绕张力	juan rao zhang li	1
+卷绕速度	juan rao su du	1
+压力容器钢	ya li rong qi gang	1
+压力注浆成型	ya li zhu jiang cheng xing	1
+压力铸造锌合金	ya li zhu zao xin he jin	1
+压型金属板	ya xing jin shu ban	1
+压延效应	ya yan xiao ying	1
+压敏电阻合金	ya min dian zu he jin	1
+压敏陶瓷	ya min tao ci	1
+压滤成型	ya lv cheng xing	1
+压电复合材料	ya dian fu he cai liao	1
+压电常数	ya dian chang shu	1
+压电生物陶瓷	ya dian sheng wu tao ci	1
+压电高分子	ya dian gao fen zi	1
+压磁铁氧体	ya ci tie yang ti	1
+压缩性曲线	ya suo xing qu xian	1
+压缩耐温实验	ya suo nai wen shi yan	1
+压缩耐温系数	ya suo nai wen xi shu	1
+压边浇口	ya bian jiao kou	1
+压铸模用钢	ya zhu mu yong gang	1
+压铸镁合金	ya zhu mei he jin	1
+厌氧胶黏剂	yan yang jiao nian ji	1
+厚度允许偏差	hou du yun xu pian cha	1
+厚膜电阻材料	hou mo dian zu cai liao	1
+原位复合材料	yuan wei fu he cai liao	1
+原始粉末颗粒边界	yuan shi fen mo ke li bian jie	1
+原子发射光谱	yuan zi fa she guang pu	1
+原子层外延	yuan zi ceng wai yan	1
+原子能级铪	yuan zi neng ji ha	1
+原子能级锆	yuan zi neng ji gao	1
+原子转移自由基聚合	yuan zi zhuan yi zi you ji ju he	1
+原子间作用势模型	yuan zi jian zuo yong shi mo xing	1
+原子间势	yuan zi jian shi	1
+原料皮	yuan liao pi	1
+原料皮浸水	yuan liao pi jin shui	1
+原料皮脱脂	yuan liao pi tuo zhi	1
+原料皮草刺伤	yuan liao pi cao ci shang	1
+原料皮虻眼	yuan liao pi meng yan	1
+原料皮路分	yuan liao pi lu fen	1
+去漆剂	qu qi ji	1
+双交滑移	shuang jiao hua yi	1
+双向压制	shuang xiang ya zhi	1
+双官能硅氧烷	shuang guan neng gui yang wan	1
+双异质结构光电子开关	shuang yi zhi jie gou guang dian zi kai guan	1
+双异质结激光二极管	shuang yi zhi jie ji guang er ji guan	1
+双性能涡轮盘	shuang xing neng wo lun pan	1
+双扩散对流	shuang kuo san dui liu	1
+双相磷酸钙陶瓷	shuang xiang lin suan gai tao ci	1
+双结线	shuang jie xian	1
+双芯焊条	shuang xin han tiao	1
+双药皮焊条	shuang yao pi han tiao	1
+双蒸发蒸镀	shuang zheng fa zheng du	1
+双轴拉伸膜	shuang zhou la shen mo	1
+双辊激冷法	shuang gun ji leng fa	1
+双重组织热处理	shuang chong zu zhi re chu li	1
+双金属铸造	shuang jin shu zhu zao	1
+双面点焊	shuang mian dian han	1
+双马来酰亚胺树脂	shuang ma lai xian ya an shu zhi	1
+反位缺陷	fan wei que xian	1
+反增塑作用	fan zeng su zuo yong	1
+反复弯曲试验	fan fu wan qu shi yan	1
+反射层材料	fan she ceng cai liao	1
+反射差分光谱	fan she cha fen guang pu	1
+反常偏析	fan chang pian xi	1
+反常晶粒长大	fan chang jing li zhang da	1
+反常组织	fan chang zu zhi	1
+反常霍尔效应	fan chang huo er xiao ying	1
+反应型活性纤维	fan ying xing huo xing xian wei	1
+反应型胶黏剂	fan ying xing jiao nian ji	1
+反应注塑成型聚酰胺	fan ying zhu su cheng xing ju xian an	1
+反应注射成型	fan ying zhu she cheng xing	1
+反应溅射	fan ying jian she	1
+反应烧结	fan ying shao jie	1
+反应烧结氮化硅陶瓷	fan ying shao jie dan hua gui tao ci	1
+反应烧结碳化硅陶瓷	fan ying shao jie tan hua gui tao ci	1
+反应热压	fan ying re ya	1
+反应热等静压	fan ying re deng jing ya	1
+反应爆炸固结	fan ying bao zha gu jie	1
+反应研磨	fan ying yan mo	1
+反应蒸镀	fan ying zheng du	1
+反相乳液聚合	fan xiang ru ye ju he	1
+反相悬浮聚合	fan xiang xuan fu ju he	1
+反相畴	fan xiang chou	1
+反相畴界	fan xiang chou jie	1
+反相畴边界	fan xiang chou bian jie	1
+反萤石型结构	fan ying shi xing jie gou	1
+反重力铸造	fan zhong li zhu zao	1
+反铁电液晶材料	fan tie dian ye jing cai liao	1
+反铁电陶瓷	fan tie dian tao ci	1
+反铁磁性恒弹性合金	fan tie ci xing heng tan xing he jin	1
+发光珐琅	fa guang fa lang	1
+发光纤维	fa guang xian wei	1
+发泡玻璃	fa pao bo li	1
+发热剂	fa re ji	1
+发热剂法	fa re ji fa	1
+取向度	qu xiang du	1
+受主能级	shou zhu neng ji	1
+受控热变试验	shou kong re bian shi yan	1
+受激态寿命	shou ji tai shou ming	1
+受限非晶相	shou xian fei jing xiang	1
+变形纤维	bian xing xian wei	1
+变形组织	bian xing zu zhi	1
+变形织构	bian xing zhi gou	1
+变形钛合金	bian xing tai he jin	1
+变形钛铝合金	bian xing tai lv he jin	1
+变形铅合金	bian xing qian he jin	1
+变形锌合金	bian xing xin he jin	1
+变形锡合金	bian xing xi he jin	1
+变形镁合金	bian xing mei he jin	1
+变形镍基高温合金	bian xing nie ji gao wen he jin	1
+变形高温合金	bian xing gao wen he jin	1
+变断面挤压	bian duan mian ji ya	1
+变温法	bian wen fa	1
+变程跳跃电导	bian cheng tiao yue dian dao	1
+变色釉	bian se you	1
+变质剂	bian zhi ji	1
+口腔植入材料	kou qiang zhi ru cai liao	1
+古塔波胶	gu ta bo jiao	1
+可切削微晶玻璃	ke qie xiao wei jing bo li	1
+可切削陶瓷	ke qie xiao tao ci	1
+可变光衰减器	ke bian guang shuai jian qi	1
+可吸收生物材料	ke xi shou sheng wu cai liao	1
+可吸收生物陶瓷	ke xi shou sheng wu tao ci	1
+可吸收纤维	ke xi shou xian wei	1
+可挤压性	ke ji ya xing	1
+可控气氛热处理	ke kong qi fen re chu li	1
+可控自由基聚合	ke kong zi you ji ju he	1
+可机械加工全瓷材料	ke ji xie jia gong quan ci cai liao	1
+可焊铝合金	ke han lv he jin	1
+可熔性聚酰亚胺	ke rong xing ju xian ya an	1
+可瓦合金	ke wa he jin	1
+可见光半导体激光器	ke jian guang ban dao ti ji guang qi	1
+可见光发光二极管	ke jian guang fa guang er ji guan	1
+可见光激光二极管	ke jian guang ji guang er ji guan	1
+可视化仿真	ke shi hua fang zhen	1
+可调谐激光晶体	ke tiao xie ji guang jing ti	1
+可锻化退火	ke duan hua tui huo	1
+可降解医用金属材料	ke jiang jie yi yong jin shu cai liao	1
+台阶流	tai jie liu	1
+台阶生长	tai jie sheng zhang	1
+台阶聚集	tai jie ju ji	1
+各向同性吸波材料	ge xiang tong xing xi bo cai liao	1
+各向同性材料	ge xiang tong xing cai liao	1
+各向同性腐蚀	ge xiang tong xing fu shi	1
+各向异性吸波材料	ge xiang yi xing xi bo cai liao	1
+各向异性磁电阻效应	ge xiang yi xing ci dian zu xiao ying	1
+各向异性磁电阻材料	ge xiang yi xing ci dian zu cai liao	1
+各向异性腐蚀	ge xiang yi xing fu shi	1
+合金渗碳体	he jin shen tan ti	1
+合金电镀	he jin dian du	1
+合金白口铸铁	he jin bai kou zhu tie	1
+合金超导体	he jin chao dao ti	1
+合金过渡系数	he jin guo du xi shu	1
+吉布斯相律	ji bu si xiang lv	1
+同步送粉	tong bu song fen	1
+同种移植物	tong zhong yi zhi wu	1
+同质外延	tong zhi wai yan	1
+同质多晶现象	tong zhi duo jing xian xiang	1
+后收缩率	hou shou suo lv	1
+后硫化	hou liu hua	1
+后聚合	hou ju he	1
+后过渡金属催化剂	hou guo du jin shu cui hua ji	1
+吐液量	tu ye liang	1
+含晶粒非晶硅	han jing li fei jing gui	1
+含氟丙烯酸酯橡胶	han fu bing xi suan zhi xiang jiao	1
+含氟纤维	han fu xian wei	1
+含氮不锈钢	han dan bu xiu gang	1
+含氮铁合金	han dan tie he jin	1
+含氯纤维	han lv xian wei	1
+含碳耐火材料	han tan nai huo cai liao	1
+含萘共聚芳酯	han nai gong ju fang zhi	1
+含钨硬质合金	han wu ying zhi he jin	1
+含钴高速钢	han gu gao su gang	1
+含香金属	han xiang jin shu	1
+吸气剂	xi qi ji	1
+吸水厚度膨胀率	xi shui hou du peng zhang lv	1
+吸油纤维	xi you xian wei	1
+吸湿纤维	xi shi xian wei	1
+吸热式气氛	xi re shi qi fen	1
+吸热玻璃	xi re bo li	1
+吸留胶	xi liu jiao	1
+吸附纤维	xi fu xian wei	1
+吸附表面积	xi fu biao mian ji	1
+周期性边界条件	zhou qi xing bian jie tiao jian	1
+周期换向阳极氧化	zhou qi huan xiang yang ji yang hua	1
+周边锯齿状凹痕	zhou bian ju chi zhuang ao hen	1
+哈金斯参数	ha jin si can shu	1
+喷吹燃料	pen chui ran liao	1
+喷墨打印纸	pen mo da yin zhi	1
+喷射成形	pen she cheng xing	1
+喷射沉积	pen she chen ji	1
+喷射现象	pen she xian xiang	1
+喷煤比	pen mei bi	1
+喷雾热分解法制粉	pen wu re fen jie fa zhi fen	1
+喷雾造粒	pen wu zao li	1
+四丙氟橡胶	si bing fu xiang jiao	1
+四元相图	si yuan xiang tu	1
+四方氧化锆多晶体	si fang yang hua gao duo jing ti	1
+四点弯曲试验	si dian wan qu shi yan	1
+四点探针法	si dian tan zhen fa	1
+四磷酸锂钕晶体	si lin suan li nv jing ti	1
+四端电极法	si duan dian ji fa	1
+回火屈氏体	hui huo qu shi ti	1
+回火稳定性	hui huo wen ding xing	1
+回火索氏体	hui huo suo shi ti	1
+回火马氏体	hui huo ma shi ti	1
+回转屈挠疲劳失效	hui zhuan qu nao pi lao shi xiao	1
+回转屈挠疲劳实验	hui zhuan qu nao pi lao shi yan	1
+回转屈挠疲劳温升	hui zhuan qu nao pi lao wen sheng	1
+回转成形	hui zhuan cheng xing	1
+团状模塑料	tuan zhuang mu su liao	1
+固体氧化物燃料电池	gu ti yang hua wu ran liao dian chi	1
+固体粉末含量	gu ti fen mo han liang	1
+固体能带论	gu ti neng dai lun	1
+固体键合理论	gu ti jian he li lun	1
+固化周期	gu hua zhou qi	1
+固定垫片挤压	gu ding dian pian ji ya	1
+固态源分子束外延	gu tai yuan fen zi shu wai yan	1
+固态离子学	gu tai li zi xue	1
+固溶体半导体材料	gu rong ti ban dao ti cai liao	1
+固溶强化	gu rong qiang hua	1
+固溶强化高温合金	gu rong qiang hua gao wen he jin	1
+固相分数	gu xiang fen shu	1
+固相反应法	gu xiang fan ying fa	1
+固相外延	gu xiang wai yan	1
+固相法制粉	gu xiang fa zhi fen	1
+固相烧结	gu xiang shao jie	1
+固相焊	gu xiang han	1
+固相面	gu xiang mian	1
+圆弧型撕裂强度	yuan hu xing si lie qiang du	1
+圆弧撕裂强度	yuan hu si lie qiang du	1
+圆盘磨粉碎	yuan pan mo fen sui	1
+土壤腐蚀	tu rang fu shi	1
+地图纸	di tu zhi	1
+地板基材用纤维板	di ban ji cai yong xian wei ban	1
+场离子显微术	chang li zi xian wei shu	1
+均匀伸长率	jun yun shen chang lv	1
+均匀化热处理	jun yun hua re chu li	1
+均匀变形	jun yun bian xing	1
+均匀结构硬质合金	jun yun jie gou ying zhi he jin	1
+均方回转半径	jun fang hui zhuan ban jing	1
+均方末端距	jun fang mo duan ju	1
+均方根末端距	jun fang gen mo duan ju	1
+均染剂	jun ran ji	1
+均相聚合	jun xiang ju he	1
+均聚反应	jun ju fan ying	1
+均聚型氯醚橡胶	jun ju xing lv mi xiang jiao	1
+均苯型聚酰亚胺	jun ben xing ju xian ya an	1
+均衡凝固	jun heng ning gu	1
+均质材料	jun zhi cai liao	1
+坩埚加速旋转技术	gan guo jia su xuan zhuan ji shu	1
+垂直梯度凝固法	chui zhi ti du ning gu fa	1
+垂直燃烧法	chui zhi ran shao fa	1
+垂直移动因子	chui zhi yi dong yin zi	1
+垂直腔面发射激光器	chui zhi qiang mian fa she ji guang qi	1
+型材拉拔	xing cai la ba	1
+埃尔因瓦合金	ai er yin wa he jin	1
+埃莱门多夫法撕裂强度	ai lai men duo fu fa si lie qiang du	1
+基体钢	ji ti gang	1
+基因载体	ji yin zai ti	1
+基团转移聚合	ji tuan zhuan yi ju he	1
+基底硅片	ji di gui pian	1
+堆内构件材料	dui nei gou jian cai liao	1
+堆垛序列	dui duo xu lie	1
+塑化过程	su hua guo cheng	1
+塑性原料	su xing yuan liao	1
+塑性图	su xing tu	1
+塑性流体	su xing liu ti	1
+塑性状态图	su xing zhuang tai tu	1
+塑料光导纤维	su liao guang dao xian wei	1
+塑料牙	su liao ya	1
+塑料白度	su liao bai du	1
+塑料表面电镀	su liao biao mian dian du	1
+塑料闪烁剂	su liao shan shuo ji	1
+塑料闪烁器	su liao shan shuo qi	1
+塑溶胶	su rong jiao	1
+增塑粉末挤压	zeng su fen mo ji ya	1
+增容作用	zeng rong zuo yong	1
+增强纤维上浆剂	zeng qiang xian wei shang jiang ji	1
+增深剂	zeng shen ji	1
+壁滑效应	bi hua xiao ying	1
+声光晶体	sheng guang jing ti	1
+声光陶瓷	sheng guang tao ci	1
+声发射技术	sheng fa she ji shu	1
+声子晶体	sheng zi jing ti	1
+声子谱	sheng zi pu	1
+声学显微术	sheng xue xian wei shu	1
+声悬浮	sheng xuan fu	1
+声致疲劳	sheng zhi pi lao	1
+声速法弹性模量	sheng su fa tan xing mo liang	1
+复介电常数	fu jie dian chang shu	1
+复合吹炼转炉炼钢	fu he chui lian zhuan lu lian gang	1
+复合型减振合金	fu he xing jian zhen he jin	1
+复合效应	fu he xiao ying	1
+复合材料主泊松比	fu he cai liao zhu bo song bi	1
+复合材料二次胶接	fu he cai liao er ci jiao jie	1
+复合材料修理容限	fu he cai liao xiu li rong xian	1
+复合材料偶联剂	fu he cai liao ou lian ji	1
+复合材料光固化	fu he cai liao guang gu hua	1
+复合材料共固化	fu he cai liao gong gu hua	1
+复合材料共胶接	fu he cai liao gong jiao jie	1
+复合材料分层	fu he cai liao fen ceng	1
+复合材料加压窗口	fu he cai liao jia ya chuang kou	1
+复合材料后固化	fu he cai liao hou gu hua	1
+复合材料吸湿平衡	fu he cai liao xi shi ping heng	1
+复合材料吸湿率	fu he cai liao xi shi lv	1
+复合材料固化	fu he cai liao gu hua	1
+复合材料固化收缩	fu he cai liao gu hua shou suo	1
+复合材料固化模型	fu he cai liao gu hua mo xing	1
+复合材料基体	fu he cai liao ji ti	1
+复合材料平衡吸湿率	fu he cai liao ping heng xi shi lv	1
+复合材料微波固化	fu he cai liao wei bo gu hua	1
+复合材料损伤阻抗	fu he cai liao sun shang zu kang	1
+复合材料树脂流动模型	fu he cai liao shu zhi liu dong mo xing	1
+复合材料横向弹性模量	fu he cai liao heng xiang tan xing mo liang	1
+复合材料横向强度	fu he cai liao heng xiang qiang du	1
+复合材料比强度	fu he cai liao bi qiang du	1
+复合材料比模量	fu he cai liao bi mo liang	1
+复合材料液体成型	fu he cai liao ye ti cheng xing	1
+复合材料混合定律	fu he cai liao hun he ding lv	1
+复合材料湿热效应	fu he cai liao shi re xiao ying	1
+复合材料湿膨胀系数	fu he cai liao shi peng zhang xi shu	1
+复合材料热化学模型	fu he cai liao re hua xue mo xing	1
+复合材料热固化	fu he cai liao re gu hua	1
+复合材料电子束固化	fu he cai liao dian zi shu gu hua	1
+复合材料界面	fu he cai liao jie mian	1
+复合材料界面力学	fu he cai liao jie mian li xue	1
+复合材料界面反应	fu he cai liao jie mian fan ying	1
+复合材料界面改性	fu he cai liao jie mian gai xing	1
+复合材料界面残余应力	fu he cai liao jie mian can yu ying li	1
+复合材料界面热应力	fu he cai liao jie mian re ying li	1
+复合材料界面相	fu he cai liao jie mian xiang	1
+复合材料界面相容性	fu he cai liao jie mian xiang rong xing	1
+复合材料界面脱黏	fu he cai liao jie mian tuo nian	1
+复合材料界面黏接强度	fu he cai liao jie mian nian jie qiang du	1
+复合材料离型纸	fu he cai liao li xing zhi	1
+复合材料空隙率	fu he cai liao kong xi lv	1
+复合材料空隙率模型	fu he cai liao kong xi lv mo xing	1
+复合材料紫外线固化	fu he cai liao zi wai xian gu hua	1
+复合材料纵向弹性模量	fu he cai liao zong xiang tan xing mo liang	1
+复合材料纵向强度	fu he cai liao zong xiang qiang du	1
+复合材料纵横剪切强度	fu he cai liao zong heng jian qie qiang du	1
+复合材料耐介质性	fu he cai liao nai jie zhi xing	1
+复合材料脱模剂	fu he cai liao tuo mu ji	1
+复合材料许用值	fu he cai liao xu yong zhi	1
+复合材料设计许用值	fu he cai liao she ji xu yong zhi	1
+复合材料质量烧蚀速率	fu he cai liao zhi liang shao shi su lv	1
+复合材料辐射固化	fu he cai liao fu she gu hua	1
+复合材料隔离膜	fu he cai liao ge li mo	1
+复合材料预固化	fu he cai liao yu gu hua	1
+复合材料黏弹性力学	fu he cai liao nian tan xing li xue	1
+复合焊丝	fu he han si	1
+复合碳化物陶瓷	fu he tan hua wu tao ci	1
+复合纺丝	fu he fang si	1
+复合组织	fu he zu zhi	1
+复合超导体	fu he chao dao ti	1
+复合铁合金	fu he tie he jin	1
+复杂黄铜	fu za huang tong	1
+夏比冲击试验	xia bi chong ji shi yan	1
+外助气相沉积法	wai zhu qi xiang chen ji fa	1
+外增塑作用	wai zeng su zuo yong	1
+外延层	wai yan ceng	1
+外延层厚度	wai yan ceng hou du	1
+外延薄膜	wai yan bo mo	1
+外延衬底	wai yan chen di	1
+外科手术缝合线	wai ke shou shu feng he xian	1
+多光子发光材料	duo guang zi fa guang cai liao	1
+多功能激光晶体	duo gong neng ji guang jing ti	1
+多向模锻	duo xiang mu duan	1
+多壁纳米管	duo bi na mi guan	1
+多孔硅	duo kong gui	1
+多孔钨	duo kong wu	1
+多层吹塑成型	duo ceng chui su cheng xing	1
+多层挤塑成型	duo ceng ji su cheng xing	1
+多层注射成型	duo ceng zhu she cheng xing	1
+多层陶瓷	duo ceng tao ci	1
+多弧离子镀	duo hu li zi du	1
+多态波茨蒙特卡罗模型	duo tai bo ci meng te ka luo mo xing	1
+多数载流子	duo shu zai liu zi	1
+多晶半导体	duo jing ban dao ti	1
+多晶材料	duo jing cai liao	1
+多晶锗	duo jing zhe	1
+多模拉拔	duo mo la ba	1
+多涂层合金	duo tu ceng he jin	1
+多炉连浇	duo lu lian jiao	1
+多相复合陶瓷	duo xiang fu he tao ci	1
+多组分复合纤维增强体	duo zu fen fu he xian wei zeng qiang ti	1
+多边形铁素体	duo bian xing tie su ti	1
+多量子阱激光二极管	duo liang zi jing ji guang er ji guan	1
+大分子单体	da fen zi dan ti	1
+大分子引发剂	da fen zi yin fa ji	1
+大孔型交换树脂	da kong xing jiao huan shu zhi	1
+大片刨花定向层积材	da pian bao hua ding xiang ceng ji cai	1
+大白粉	da bai fen	1
+大线能量焊接用钢	da xian neng liang han jie yong gang	1
+大颗粒金刚石	da ke li jin gang shi	1
+天然有机宝石	tian ran you ji bao shi	1
+天然橡胶胶黏剂	tian ran xiang jiao jiao nian ji	1
+天然生物材料	tian ran sheng wu cai liao	1
+天然稳定化处理	tian ran wen ding hua chu li	1
+天甲胶乳	tian jia jiao ru	1
+天目釉	tian mu you	1
+太阳热收集搪瓷	tai yang re shou ji tang ci	1
+失效包线	shi xiao bao xian	1
+失配位错	shi pei wei cuo	1
+夹层模塑	jia ceng mo su	1
+奈尔温度	nai er wen du	1
+奥氏体合金钢	ao shi ti he jin gang	1
+奥氏体形变热处理钢	ao shi ti xing bian re chu li gang	1
+奥氏体沉淀硬化不锈钢	ao shi ti chen dian ying hua bu xiu gang	1
+奥氏体耐热钢	ao shi ti nai re gang	1
+奥氏体铸铁	ao shi ti zhu tie	1
+奥贝球铁	ao bei qiu tie	1
+子层屈曲	zi ceng qu qu	1
+孔型轧制	kong xing zha zhi	1
+字典纸	zi dian zhi	1
+孪晶型减振合金	luan jing xing jian zhen he jin	1
+孪晶生长机制	luan jing sheng zhang ji zhi	1
+孪晶马氏体	luan jing ma shi ti	1
+孪生变形	luan sheng bian xing	1
+孪生靶磁控溅射	luan sheng ba ci kong jian she	1
+安德森定域化	an de sen ding yu hua	1
+完全合金化粉	wan quan he jin hua fen	1
+完全退火	wan quan tui huo	1
+宏观偏析	hong guan pian xi	1
+宏观组织	hong guan zu zhi	1
+定伸强度	ding shen qiang du	1
+定向凝固	ding xiang ning gu	1
+定向凝固共晶高温合金	ding xiang ning gu gong jing gao wen he jin	1
+定向凝固高温合金	ding xiang ning gu gao wen he jin	1
+定域态	ding yu tai	1
+定负荷压缩疲劳温升	ding fu he ya suo pi lao wen sheng	1
+定负荷压缩疲劳试验	ding fu he ya suo pi lao shi yan	1
+定量金相	ding liang jin xiang	1
+定长热定型	ding chang re ding xing	1
+宝石折射仪	bao shi zhe she yi	1
+宝石级金刚石	bao shi ji jin gang shi	1
+实型铸造	shi xing zhu zao	1
+实心注浆	shi xin zhu jiang	1
+室温硫化硅橡胶	shi wen liu hua gui xiang jiao	1
+宽带隙半导体材料	kuan dai xi ban dao ti cai liao	1
+宽砧锻造	kuan zhen duan zao	1
+宾汉姆流体	bin han mu liu ti	1
+宿主反应	su zhu fan ying	1
+密封功能复合材料	mi feng gong neng fu he cai liao	1
+密度偏析	mi du pian xi	1
+密度法结晶度	mi du fa jie jing du	1
+密排六方结构	mi pai liu fang jie gou	1
+密闭式吹氩成分微调法	mi bi shi chui ya cheng fen wei tiao fa	1
+富勒烯球	fu le xi qiu	1
+富氧鼓风	fu yang gu feng	1
+对位黄碲矿晶体	dui wei huang di kuang jing ti	1
+对辊粉碎	dui gun fen sui	1
+导热硅酯	dao re gui zhi	1
+导电复合材料	dao dian fu he cai liao	1
+导电涂层	dao dian tu ceng	1
+导电碳黑吸收剂	dao dian tan hei xi shou ji	1
+导电类型	dao dian lei xing	1
+导电陶瓷	dao dian tao ci	1
+导电高分子吸波材料	dao dian gao fen zi xi bo cai liao	1
+导管电缆导体	dao guan dian lan dao ti	1
+封套纸板	feng tao zhi ban	1
+封接玻璃	feng jie bo li	1
+射线敏材料	she xian min cai liao	1
+射线活动电影摄影术	she xian huo dong dian ying she ying shu	1
+射线电影摄影术	she xian dian ying she ying shu	1
+小平面效应	xiao ping mian xiao ying	1
+小平面生长	xiao ping mian sheng zhang	1
+小角度位错结构	xiao jiao du wei cuo jie gou	1
+小角度晶界	xiao jiao du jing jie	1
+小角激光光散射法	xiao jiao ji guang guang san she fa	1
+少子扩散长度	shao zi kuo san chang du	1
+少数载流子	shao shu zai liu zi	1
+少数载流子寿命	shao shu zai liu zi shou ming	1
+局部平整度	ju bu ping zheng du	1
+局部热处理	ju bu re chu li	1
+局部纳米晶铝合金	ju bu na mi jing lv he jin	1
+层内混杂纤维复合材料	ceng nei hun za xian wei fu he cai liao	1
+层状共晶体	ceng zhuang gong jing ti	1
+层状珠光体	ceng zhuang zhu guang ti	1
+层状硅酸盐结构	ceng zhuang gui suan yan jie gou	1
+层状陶瓷材料	ceng zhuang tao ci cai liao	1
+层错硬化	ceng cuo ying hua	1
+层错能	ceng cuo neng	1
+层间剪切强度	ceng jian jian qie qiang du	1
+层间混杂纤维复合材料	ceng jian hun za xian wei fu he cai liao	1
+屈挠疲劳寿命	qu nao pi lao shou ming	1
+屈服伸长	qu fu shen chang	1
+屈服准则	qu fu zhun ze	1
+岛状生长	dao zhuang sheng zhang	1
+岛状硅酸盐结构	dao zhuang gui suan yan jie gou	1
+岩相分析	yan xiang fen xi	1
+岩石构造	yan shi gou zao	1
+崩裂强度	beng lie qiang du	1
+嵌入磨料颗粒	qian ru mo liao ke li	1
+工业岩石	gong ye yan shi	1
+工业氧化铝	gong ye yang hua lv	1
+工业矿物	gong ye kuang wu	1
+工业纯钛	gong ye chun tai	1
+工业纯铁	gong ye chun tie	1
+工业纯铝	gong ye chun lv	1
+工业纯镁	gong ye chun mei	1
+工程干态	gong cheng gan tai	1
+工程应力应变曲线	gong cheng ying li ying bian qu xian	1
+工程木制品	gong cheng mu zhi pin	1
+工艺润滑	gong yi run hua	1
+巨磁电阻半导体	ju ci dian zu ban dao ti	1
+巨磁电阻效应	ju ci dian zu xiao ying	1
+巨磁电阻材料	ju ci dian zu cai liao	1
+差压铸造	cha ya zhu zao	1
+巴勒斯效应	ba le si xiao ying	1
+巴拉塔胶	ba la ta jiao	1
+布拉本德塑化仪	bu la ben de su hua yi	1
+布拉维点阵	bu la wei dian zhen	1
+布氏硬度试验	bu shi ying du shi yan	1
+带状偏析	dai zhuang pian xi	1
+带状组织	dai zhuang zu zhi	1
+带隙态	dai xi tai	1
+干净超导体	gan jing chao dao ti	1
+干压成形	gan ya cheng xing	1
+干式振动料	gan shi zhen dong liao	1
+干式捣打料	gan shi dao da liao	1
+干板皮	gan ban pi	1
+干热拉伸	gan re la shen	1
+干热空气定型	gan re kong qi ding xing	1
+平均应变速率	ping jun ying bian su lv	1
+平均相对分子质量	ping jun xiang dui fen zi zhi liang	1
+平均粒度	ping jun li du	1
+平均粗糙度	ping jun cu cao du	1
+平炉炼钢	ping lu lian gang	1
+平移因子	ping yi yin zi	1
+平衡凝固	ping heng ning gu	1
+平衡分凝系数	ping heng fen ning xi shu	1
+平衡化聚合	ping heng hua ju he	1
+平衡溶胀比	ping heng rong zhang bi	1
+平衡溶胀法交联度	ping heng rong zhang fa jiao lian du	1
+平衡熔点	ping heng rong dian	1
+平衡电位	ping heng dian wei	1
+平衡降温生长	ping heng jiang wen sheng zhang	1
+平衡高弹性	ping heng gao tan xing	1
+平面应变断裂韧性	ping mian ying bian duan lie ren xing	1
+平面流动铸造法	ping mian liu dong zhu zao fa	1
+平面液固界面	ping mian ye gu jie mian	1
+平面界面	ping mian jie mian	1
+并列型复合纤维	bing lie xing fu he xian wei	1
+幼龄材	you ling cai	1
+序列长度分布	xu lie chang du fen bu	1
+序参量	xu can liang	1
+库尼非合金	ku ni fei he jin	1
+库珀对	ku po dui	1
+库珀电子对	ku po dian zi dui	1
+应力光学系数	ying li guang xue xi shu	1
+应力发白	ying li fa bai	1
+应力弛豫	ying li chi yu	1
+应力弛豫时间	ying li chi yu shi jian	1
+应力弛豫模量	ying li chi yu mo liang	1
+应力弛豫试验	ying li chi yu shi yan	1
+应力弛豫速率	ying li chi yu su lv	1
+应力强度因子	ying li qiang du yin zi	1
+应力疲劳	ying li pi lao	1
+应力腐蚀敏感性	ying li fu shi min gan xing	1
+应变层	ying bian ceng	1
+应变层单量子阱	ying bian ceng dan liang zi jing	1
+应变时效	ying bian shi xiao	1
+应变电阻材料	ying bian dian zu cai liao	1
+应变疲劳	ying bian pi lao	1
+应变硬化	ying bian ying hua	1
+应变能	ying bian neng	1
+应变软化	ying bian ruan hua	1
+应变速率敏感性指数	ying bian su lv min gan xing zhi shu	1
+庞磁电阻材料	pang ci dian zu cai liao	1
+废纸脱墨	fei zhi tuo mo	1
+延迟断裂	yan chi duan lie	1
+延迟裂纹	yan chi lie wen	1
+开坯锻造	kai pi duan zao	1
+开孔孔隙度	kai kong kong xi du	1
+开环聚合	kai huan ju he	1
+异型截面纤维	yi xing jie mian xian wei	1
+异步轧制	yi bu zha zhi	1
+异物反应	yi wu fan ying	1
+异质外延	yi zhi wai yan	1
+异质结光电晶体管	yi zhi jie guang dian jing ti guan	1
+异质结激光器	yi zhi jie ji guang qi	1
+引发剂效率	yin fa ji xiao lv	1
+弗兰克不全位错	fu lan ke bu quan wei cuo	1
+弛豫时间谱	chi yu shi jian pu	1
+弛豫谱	chi yu pu	1
+弛豫铁电陶瓷	chi yu tie dian tao ci	1
+弥散型燃料	mi san xing ran liao	1
+弥散强化	mi san qiang hua	1
+弥散强化材料	mi san qiang hua cai liao	1
+弥散强化相	mi san qiang hua xiang	1
+弥散强化质点间距	mi san qiang hua zhi dian jian ju	1
+弥散强化铜合金	mi san qiang hua tong he jin	1
+弥散界面	mi san jie mian	1
+弦切面	xian qie mian	1
+弱碳化物形成元素	ruo tan hua wu xing cheng yuan su	1
+弹壳黄铜	dan ke huang tong	1
+弹性丝	tan xing si	1
+弹性体印模材料	tan xing ti yin mu cai liao	1
+弹性合金	tan xing he jin	1
+弹性铌合金	tan xing ni he jin	1
+弹性限	tan xing xian	1
+强制性晶体生长	qiang zhi xing jing ti sheng zhang	1
+强迫共振法	qiang po gong zhen fa	1
+强迫非共振法	qiang po fei gong zhen fa	1
+当量厚度	dang liang hou du	1
+形变取向	xing bian qu xiang	1
+形变带	xing bian dai	1
+形变淬火	xing bian cui huo	1
+形变热处理	xing bian re chu li	1
+形变诱导相变	xing bian you dao xiang bian	1
+形变诱导脱溶	xing bian you dao tuo rong	1
+形变诱导铁素体相变	xing bian you dao tie su ti xiang bian	1
+形变诱导马氏体相变	xing bian you dao ma shi ti xiang bian	1
+形态结合	xing tai jie he	1
+形核基底	xing he ji di	1
+形核激活能	xing he ji huo neng	1
+形状记忆聚合物	xing zhuang ji yi ju he wu	1
+径切面	jing qie mian	1
+径向电阻率变化	jing xiang dian zu lv bian hua	1
+径向锻造	jing xiang duan zao	1
+微乳液聚合	wei ru ye ju he	1
+微动疲劳	wei dong pi lao	1
+微合金化	wei he jin hua	1
+微合金化钢	wei he jin hua gang	1
+微合金碳氮化物	wei he jin tan dan hua wu	1
+微合金钢	wei he jin gang	1
+微弧氧化活化改性	wei hu yang hua huo hua gai xing	1
+微弧阳极氧化	wei hu yang ji yang hua	1
+微振压实造型	wei zhen ya shi zao xing	1
+微晶半导体	wei jing ban dao ti	1
+微束等离子弧焊	wei shu deng li zi hu han	1
+微波介质陶瓷	wei bo jie zhi tao ci	1
+微波检测	wei bo jian ce	1
+微波烧结	wei bo shao jie	1
+微波预热连续硫化	wei bo yu re lian xu liu hua	1
+微生物传感器	wei sheng wu chuan gan qi	1
+微生物分解纤维	wei sheng wu fen jie xian wei	1
+微粗糙度	wei cu cao du	1
+微缺陷	wei que xian	1
+微腔激光器	wei qiang ji guang qi	1
+微观可逆性	wei guan ke ni xing	1
+微观组织模拟	wei guan zu zhi mo ni	1
+微通道板	wei tong dao ban	1
+微重力凝固	wei zhong li ning gu	1
+德耳夫特型撕裂强度	de er fu te xing si lie qiang du	1
+心脏封堵器	xin zang feng du qi	1
+快中子增殖堆燃料组件	kuai zhong zi zeng zhi dui ran liao zu jian	1
+快离子导体材料	kuai li zi dao ti cai liao	1
+快速全向压制	kuai su quan xiang ya zhi	1
+快速冷凝粉	kuai su leng ning fen	1
+快速冷凝耐磨铝合金	kuai su leng ning nai mo lv he jin	1
+总厚度变化	zong hou du bian hua	1
+总指示读数	zong zhi shi du shu	1
+恒位移试样	heng wei yi shi yang	1
+恒弹性合金	heng tan xing he jin	1
+恒磁导率合金	heng ci dao lv he jin	1
+恒载荷试样	heng zai he shi yang	1
+悬浮熔炼法	xuan fu rong lian fa	1
+悬浮聚合	xuan fu ju he	1
+悬臂梁冲击强度	xuan bi liang chong ji qiang du	1
+惯性摩擦焊	guan xing mo ca han	1
+惯性约束聚变	guan xing yue shu ju bian	1
+惰性气体保护焊	duo xing qi ti bao hu han	1
+惰性气体保护电子束焊	duo xing qi ti bao hu dian zi shu han	1
+感应焊接	gan ying han jie	1
+感应耦合等离子发射谱	gan ying ou he deng li zi fa she pu	1
+感应钎焊	gan ying qian han	1
+感温电阻材料	gan wen dian zu cai liao	1
+慢化剂材料	man hua ji cai liao	1
+慢应变速率拉伸	man ying bian su lv la shen	1
+戈斯织构	ge si zhi gou	1
+成分波	cheng fen bo	1
+成分过冷	cheng fen guo leng	1
+成型胶合板	cheng xing jiao he ban	1
+成形晶体生长	cheng xing jing ti sheng zhang	1
+成形极限图	cheng xing ji xian tu	1
+成核孕育期	cheng he yun yu qi	1
+手糊成型	shou hu cheng xing	1
+扩孔处理	kuo kong chu li	1
+扩孔试验	kuo kong shi yan	1
+扩展位错	kuo zhan wei cuo	1
+扩展电阻	kuo zhan dian zu	1
+扩展电阻法	kuo zhan dian zu fa	1
+扩张因子	kuo zhang yin zi	1
+扩散型转变	kuo san xing zhuan bian	1
+扩散激活能	kuo san ji huo neng	1
+扩散焊	kuo san han	1
+扩散粉	kuo san fen	1
+扩散边界层	kuo san bian jie ceng	1
+扩散退火	kuo san tui huo	1
+扭摆法	niu bai fa	1
+扭转超导线	niu zhuan chao dao xian	1
+扭辫法	niu bian fa	1
+抗中子辐射高温合金	kang zhong zi fu she gao wen he jin	1
+抗声纳复合材料	kang sheng na fu he cai liao	1
+抗微生物纤维	kang wei sheng wu xian wei	1
+抗日晒牢度剂	kang ri shai lao du ji	1
+抗氢脆高温合金	kang qing cui gao wen he jin	1
+抗氧化高温合金	kang yang hua gao wen he jin	1
+抗渣性	kang zha xing	1
+抗溶剂银纹性	kang rong ji yin wen xing	1
+抗烧蚀性	kang shao shi xing	1
+抗热腐蚀铸造高温合金	kang re fu shi zhu zao gao wen he jin	1
+抗燃纤维	kang ran xian wei	1
+抗硫酸盐水泥	kang liu suan yan shui ni	1
+抗紫外线纤维	kang zi wai xian xian wei	1
+抗细菌纤维	kang xi jun xian wei	1
+抗腐蚀功能复合材料	kang fu shi gong neng fu he cai liao	1
+抗臭氧剂	kang chou yang ji	1
+抗菌性生物陶瓷	kang jun xing sheng wu tao ci	1
+抗菌陶瓷	kang jun tao ci	1
+抗起球纤维	kang qi qiu xian wei	1
+抗辐射纤维	kang fu she xian wei	1
+抗银纹性	kang yin wen xing	1
+抗震钢	kang zhen gang	1
+抗静电纤维	kang jing dian xian wei	1
+折叠链晶片	zhe die lian jing pian	1
+折射指数均匀性	zhe she zhi shu jun yun xing	1
+折射率温度系数	zhe she lv wen du xi shu	1
+折边胶	zhe bian jiao	1
+拉乌尔定律	la wu er ding lv	1
+拉伸倍数	la shen bei shu	1
+拉伸剪切强度	la shen jian qie qiang du	1
+拉伸取向	la shen qu xiang	1
+拉伸流动	la shen liu dong	1
+拉弗斯相贮氢合金	la fu si xiang zhu qing he jin	1
+拉弯成形	la wan cheng xing	1
+拉拔应力	la ba ying li	1
+拉拔模具	la ba mo ju	1
+拉拔速度	la ba su du	1
+拉曼光谱法	la man guang pu fa	1
+拉曼激光二极管	la man ji guang er ji guan	1
+拒水剂	ju shui ji	1
+拟金黄铜	ni jin huang tong	1
+择优取向	ze you qu xiang	1
+择优溶解	ze you rong jie	1
+择优腐蚀	ze you fu shi	1
+持久寿命	chi jiu shou ming	1
+持久强度	chi jiu qiang du	1
+持久强度试验	chi jiu qiang du shi yan	1
+指接材	zhi jie cai	1
+挤出层压复合	ji chu ceng ya fu he	1
+挤出胀大	ji chu zhang da	1
+挤出胀大比	ji chu zhang da bi	1
+挤压包覆	ji ya bao fu	1
+挤压垫	ji ya dian	1
+挤压杆	ji ya gan	1
+挤压模	ji ya mo	1
+挤压比	ji ya bi	1
+挤压筒	ji ya tong	1
+挤压速度	ji ya su du	1
+振动压制	zhen dong ya zhi	1
+振动滚压	zhen dong gun ya	1
+损伤力学	sun shang li xue	1
+损伤容限	sun shang rong xian	1
+损伤阻抗	sun shang zu kang	1
+损耗模量	sun hao mo liang	1
+排除体积	pai chu ti ji	1
+探针损伤	tan zhen sun shang	1
+接枝天然橡胶	jie zhi tian ran xiang jiao	1
+接枝效率	jie zhi xiao lv	1
+接枝点	jie zhi dian	1
+接枝聚丙烯	jie zhi ju bing xi	1
+接枝胶原改性	jie zhi jiao yuan gai xing	1
+接缝密封胶	jie feng mi feng jiao	1
+接触反应钎焊	jie chu fan ying qian han	1
+接触型胶黏剂	jie chu xing jiao nian ji	1
+接触疲劳	jie chu pi lao	1
+接触黏性	jie chu nian xing	1
+控制张力热定型	kong zhi zhang li re ding xing	1
+控制棒导向管	kong zhi bang dao xiang guan	1
+控制棒组件	kong zhi bang zu jian	1
+控制轧制	kong zhi zha zhi	1
+控制释放膜	kong zhi shi fang mo	1
+掺杂片	chan za pian	1
+掺杂钨粉	chan za wu fen	1
+掺杂钼丝	chan za mu si	1
+掺杂钼粉	chan za mu fen	1
+掺杂锗酸铋晶体	chan za zhe suan bi jing ti	1
+掺钕氟化钙晶体	chan nv fu hua gai jing ti	1
+掺钕氟磷酸钙晶体	chan nv fu lin suan gai jing ti	1
+掺钕钒酸钇晶体	chan nv fan suan yi jing ti	1
+掺钕钨酸钙激光晶体	chan nv wu suan gai ji guang jing ti	1
+掺钛蓝宝石晶体	chan tai lan bao shi jing ti	1
+掺钴氟化镁晶体	chan gu fu hua mei jing ti	1
+掺铬氟铝酸钙锂晶体	chan ge fu lv suan gai li jing ti	1
+掺铬氟铝酸锶锂晶体	chan ge fu lv suan si li jing ti	1
+掺铬石榴子石晶体	chan ge shi liu zi shi jing ti	1
+掺镍氟化镁晶体	chan nie fu hua mei jing ti	1
+掼析面	guan xi mian	1
+提拉速率	ti la su lv	1
+插层复合材料	cha ceng fu he cai liao	1
+插层聚合	cha ceng ju he	1
+搓制成型	cuo zhi cheng xing	1
+搪瓷烧皿	tang ci shao min	1
+搭桥生长机制	da qiao sheng zhang ji zhi	1
+摩擦功能复合材料	mo ca gong neng fu he cai liao	1
+摩擦复合材料	mo ca fu he cai liao	1
+擦胶压延	ca jiao ya yan	1
+支化聚合物	zhi hua ju he wu	1
+支架输送系统	zhi jia shu song xi tong	1
+收缩痕	shou suo hen	1
+收缩补偿混凝土	shou suo bu chang hun ning tu	1
+改性松香	gai xing song xiang	1
+改性玻璃	gai xing bo li	1
+改性聚丙烯腈纤维	gai xing ju bing xi jing xian wei	1
+改性聚苯醚	gai xing ju ben mi	1
+放射性管腔内支架	fang she xing guan qiang nei zhi jia	1
+放热式气氛	fang re shi qi fen	1
+放电等离子烧结	fang dian deng li zi shao jie	1
+敏感陶瓷	min gan tao ci	1
+散孔材	san kong cai	1
+整体硬质合金工具	zheng ti ying zhi he jin gong ju	1
+整皮聚氨酯泡沫塑料	zheng pi ju an zhi pao mo su liao	1
+料垛阻力	liao duo zu li	1
+断口分析	duan kou fen xi	1
+断口河流花样	duan kou he liu hua yang	1
+断离状珠光体	duan li zhuang zhu guang ti	1
+断裂功	duan lie gong	1
+断裂物理学	duan lie wu li xue	1
+断裂韧度	duan lie ren du	1
+断裂韧度试验	duan lie ren du shi yan	1
+斯皮诺达点	si pi nuo da dian	1
+斯皮诺达线	si pi nuo da xian	1
+斯诺克效应	si nuo ke xiao ying	1
+新施主缺陷	xin shi zhu que xian	1
+方块电阻	fang kuai dian zu	1
+旋切单板	xuan qie dan ban	1
+旋涡缺陷	xuan wo que xian	1
+旋转坩埚雾化	xuan zhuan gan guo wu hua	1
+旋转模锻	xuan zhuan mu duan	1
+旋转电极雾化	xuan zhuan dian ji wu hua	1
+旋转盘雾化	xuan zhuan pan wu hua	1
+旋转锻造	xuan zhuan duan zao	1
+无光釉	wu guang you	1
+无孔材	wu kong cai	1
+无序固溶体	wu xu gu rong ti	1
+无机层状材料增强体	wu ji ceng zhuang cai liao zeng qiang ti	1
+无机染色	wu ji ran se	1
+无机涂层	wu ji tu ceng	1
+无机物封孔	wu ji wu feng kong	1
+无氧高导性铜	wu yang gao dao xing tong	1
+无渣出钢	wu zha chu gang	1
+无溶剂漆	wu rong ji qi	1
+无色光学玻璃	wu se guang xue bo li	1
+无边模锻	wu bian mu duan	1
+无锡钢板	wu xi gang ban	1
+无间隙原子钢	wu jian xi yuan zi gang	1
+日用搪瓷	ri yong tang ci	1
+时效硬化	shi xiao ying hua	1
+时效硬化合金剪切模量	shi xiao ying hua he jin jian qie mo liang	1
+时间分辨光致发光谱	shi jian fen bian guang zhi fa guang pu	1
+易切削不锈钢	yi qie xiao bu xiu gang	1
+易切削铜合金	yi qie xiao tong he jin	1
+易切削非调质钢	yi qie xiao fei tiao zhi gang	1
+星形支化丁基橡胶	xing xing zhi hua ding ji xiang jiao	1
+星形结构	xing xing jie gou	1
+星形聚合物	xing xing ju he wu	1
+显像管玻璃	xian xiang guan bo li	1
+普适标定	pu shi biao ding	1
+普通氧化铝陶瓷	pu tong yang hua lv tao ci	1
+普通质量钢	pu tong zhi liang gang	1
+晶体原生凹坑	jing ti yuan sheng ao keng	1
+晶体各向异性	jing ti ge xiang yi xing	1
+晶体塑性模型	jing ti su xing mo xing	1
+晶体结合力	jing ti jie he li	1
+晶体结合能	jing ti jie he neng	1
+晶内铁素体	jing nei tie su ti	1
+晶向偏离	jing xiang pian li	1
+晶型转变热	jing xing zhuan bian re	1
+晶格反演	jing ge fan yan	1
+晶格失配	jing ge shi pei	1
+晶片厚度	jing pian hou du	1
+晶片机械强度	jing pian ji xie qiang du	1
+晶界层电容器陶瓷	jing jie ceng dian rong qi tao ci	1
+晶界散射	jing jie san she	1
+晶界能	jing jie neng	1
+晶粒增殖	jing li zeng zhi	1
+晶粒细化强化	jing li xi hua qiang hua	1
+晶粒长大	jing li zhang da	1
+晶间开裂	jing jian kai lie	1
+晶面交角守恒定律	jing mian jiao jiao shou heng ding lv	1
+晶须增强体	jing xu zeng qiang ti	1
+智能型药物释放系统	zhi neng xing yao wu shi fang xi tong	1
+智能支架	zhi neng zhi jia	1
+智能生物材料	zhi neng sheng wu cai liao	1
+智能陶瓷	zhi neng tao ci	1
+晾置时间	liang zhi shi jian	1
+曜变天目釉	yao bian tian mu you	1
+最低临界共溶温度	zui di lin jie gong rong wen du	1
+最低成膜温度	zui di cheng mo wen du	1
+最先一层失效	zui xian yi ceng shi xiao	1
+最共溶温度	zui gong rong wen du	1
+最终失效	zui zhong shi xiao	1
+最高临界共溶温度	zui gao lin jie gong rong wen du	1
+有光漆	you guang qi	1
+有光纤维	you guang xian wei	1
+有孔材	you kong cai	1
+有序固溶体	you xu gu rong ti	1
+有序无序转变	you xu wu xu zhuan bian	1
+有序能	you xu neng	1
+有效分凝系数	you xiao fen ning xi shu	1
+有效淬硬深度	you xiao cui ying shen du	1
+有机光伏材料	you ji guang fu cai liao	1
+有机光导材料	you ji guang dao cai liao	1
+有机光电子材料	you ji guang dian zi cai liao	1
+有机光致变色材料	you ji guang zhi bian se cai liao	1
+有机半导体材料	you ji ban dao ti cai liao	1
+有机染色	you ji ran se	1
+有机氯硅烷直接法合成	you ji lv gui wan zhi jie fa he cheng	1
+有机物封孔	you ji wu feng kong	1
+有机电子传输材料	you ji dian zi chuan shu cai liao	1
+有机电致发光材料	you ji dian zhi fa guang cai liao	1
+有机盐反应法制粉	you ji yan fan ying fa zhi fen	1
+有机硅乳液	you ji gui ru ye	1
+有机硅化合物	you ji gui hua he wu	1
+有机硅树脂基复合材料	you ji gui shu zhi ji fu he cai liao	1
+有机硅脱模剂	you ji gui tuo mu ji	1
+有机纤维增强体	you ji xian wei zeng qiang ti	1
+有机非线性光学材料	you ji fei xian xing guang xue cai liao	1
+有理指数定律	you li zhi shu ding lv	1
+有规立构聚合物	you gui li gou ju he wu	1
+有转子硫化仪	you zhuan zi liu hua yi	1
+木基复合材料	mu ji fu he cai liao	1
+木材人工干燥	mu cai ren gong gan zao	1
+木材光激发	mu cai guang ji fa	1
+木材冲击抗剪强度	mu cai chong ji kang jian qiang du	1
+木材化学组分	mu cai hua xue zu fen	1
+木材变异性	mu cai bian yi xing	1
+木材变色	mu cai bian se	1
+木材变色防治	mu cai bian se fang zhi	1
+木材各向异性	mu cai ge xiang yi xing	1
+木材吸水性	mu cai xi shui xing	1
+木材吸湿性	mu cai xi shi xing	1
+木材吸湿滞后	mu cai xi shi zhi hou	1
+木材垂直剪切强度	mu cai chui zhi jian qie qiang du	1
+木材基本密度	mu cai ji ben mi du	1
+木材声学性质	mu cai sheng xue xing zhi	1
+木材天然耐久性	mu cai tian ran nai jiu xing	1
+木材密度	mu cai mi du	1
+木材尺寸稳定性	mu cai chi cun wen ding xing	1
+木材层积塑料板	mu cai ceng ji su liao ban	1
+木材常规干燥	mu cai chang gui gan zao	1
+木材干存法	mu cai gan cun fa	1
+木材干燥基准	mu cai gan zao ji zhun	1
+木材平衡含水率	mu cai ping heng han shui lv	1
+木材抗劈力	mu cai kang pi li	1
+木材抗弯强度	mu cai kang wan qiang du	1
+木材抽提物	mu cai chou ti wu	1
+木材握钉力	mu cai wo ding li	1
+木材机械应力分等	mu cai ji xie ying li fen deng	1
+木材构造	mu cai gou zao	1
+木材染色	mu cai ran se	1
+木材横纹抗压强度	mu cai heng wen kang ya qiang du	1
+木材水存法	mu cai shui cun fa	1
+木材水解	mu cai shui jie	1
+木材流变性质	mu cai liu bian xing zhi	1
+木材涂饰	mu cai tu shi	1
+木材液化	mu cai ye hua	1
+木材渗透性	mu cai shen tou xing	1
+木材湿存法	mu cai shi cun fa	1
+木材漂白	mu cai piao bai	1
+木材灰分	mu cai hui fen	1
+木材炉气干燥	mu cai lu qi gan zao	1
+木材热值	mu cai re zhi	1
+木材热解	mu cai re jie	1
+木材熏蒸处理	mu cai xun zheng chu li	1
+木材特种干燥	mu cai te zhong gan zao	1
+木材白腐	mu cai bai fu	1
+木材着色	mu cai zhuo se	1
+木材磷光现象	mu cai lin guang xian xiang	1
+木材纤维饱和点	mu cai xian wei bao he dian	1
+木材细胞壁	mu cai xi bao bi	1
+木材缓冲容量	mu cai huan chong rong liang	1
+木材缺陷	mu cai que xian	1
+木材耐光性	mu cai nai guang xing	1
+木材腐朽	mu cai fu xiu	1
+木材花纹	mu cai hua wen	1
+木材荧光现象	mu cai ying guang xian xiang	1
+木材褐腐	mu cai he fu	1
+木材识别	mu cai shi bie	1
+木材软化	mu cai ruan hua	1
+木材软腐	mu cai ruan fu	1
+木材过热蒸气干燥	mu cai guo re zheng qi gan zao	1
+木材透声系数	mu cai tou sheng xi shu	1
+木材防霉	mu cai fang mei	1
+木材陶瓷	mu cai tao ci	1
+木材顺纹抗压强度	mu cai shun wen kang ya qiang du	1
+木材风化	mu cai feng hua	1
+木材高温干燥	mu cai gao wen gan zao	1
+木纤维瓦楞板	mu xian wei wa leng ban	1
+木节土	mu jie tu	1
+未再结晶控制轧制	wei zai jie jing kong zhi zha zhi	1
+未取向丝	wei qu xiang si	1
+未漂浆	wei piao jiang	1
+末端距	mo duan ju	1
+末端过渡区	mo duan guo du qu	1
+本体聚合	ben ti ju he	1
+本体降解	ben ti jiang jie	1
+本体黏度	ben ti nian du	1
+本征光电导	ben zheng guang dian dao	1
+本征扩散系数	ben zheng kuo san xi shu	1
+本征矫顽力	ben zheng jiao wan li	1
+本征硅	ben zheng gui	1
+本征锗	ben zheng zhe	1
+本构方程	ben gou fang cheng	1
+本质粗晶粒钢	ben zhi cu jing li gang	1
+机敏复合材料	ji min fu he cai liao	1
+机敏材料	ji min cai liao	1
+机械力化学法制粉	ji xie li hua xue fa zhi fen	1
+机械合金化	ji xie he jin hua	1
+机械合金化粉	ji xie he jin hua fen	1
+机械合金化高温合金	ji xie he jin hua gao wen he jin	1
+机械增强超导线	ji xie zeng qiang chao dao xian	1
+机械应力缺陷	ji xie ying li que xian	1
+机械浆	ji xie jiang	1
+机械细化	ji xie xi hua	1
+机电耦合系数	ji dian ou he xi shu	1
+杂化人工器官	za hua ren gong qi guan	1
+杂环聚合物	za huan ju he wu	1
+杂质光电导	za zhi guang dian dao	1
+杂质分凝	za zhi fen ning	1
+杂质浓度	za zhi nong du	1
+杂链纤维	za lian xian wei	1
+杂链聚合物	za lian ju he wu	1
+材料体视学	cai liao ti shi xue	1
+材料反应	cai liao fan ying	1
+材料多尺度仿真	cai liao duo chi du fang zhen	1
+材料模型化	cai liao mo xing hua	1
+材料热力学	cai liao re li xue	1
+材料生态设计	cai liao sheng tai she ji	1
+材料科学技术	cai liao ke xue ji shu	1
+材料设计专家系统	cai liao she ji zhuan jia xi tong	1
+条带织构	tiao dai zhi gou	1
+条形结构激光器	tiao xing jie gou ji guang qi	1
+松弛热定型	song chi re ding xing	1
+松脂岩	song zhi yan	1
+松针油	song zhen you	1
+松香衍生物	song xiang yan sheng wu	1
+板条马氏体	ban tiao ma shi ti	1
+板状燃料元件	ban zhuang ran liao yuan jian	1
+板钛矿	ban tai kuang	1
+极化子	ji hua zi	1
+极化子电导	ji hua zi dian dao	1
+极化强度	ji hua qiang du	1
+极化电位	ji hua dian wei	1
+极射赤面投影	ji she chi mian tou ying	1
+极限拉延比	ji xian la yan bi	1
+极限黏度	ji xian nian du	1
+枝晶偏析	zhi jing pian xi	1
+枝晶尖端半径	zhi jing jian duan ban jing	1
+枝晶粗化	zhi jing cu hua	1
+枝晶间偏析	zhi jing jian pian xi	1
+枝晶间距	zhi jing jian ju	1
+架状硅酸盐结构	jia zhuang gui suan yan jie gou	1
+柏木油	bai mu you	1
+柔性多点成形	rou xing duo dian cheng xing	1
+柔性链	rou xing lian	1
+柯垂尔气团	ke chui er qi tuan	1
+柱塞挤出成型	zhu sai ji chu cheng xing	1
+柱状组织	zhu zhuang zu zhi	1
+柱状铁素体	zhu zhuang tie su ti	1
+树枝状粉	shu zhi zhuang fen	1
+树状高分子	shu zhuang gao fen zi	1
+树脂传递模塑	shu zhi chuan di mo su	1
+树脂体系黏度模型	shu zhi ti xi nian du mo xing	1
+树脂牙	shu zhi ya	1
+树脂稀释剂	shu zhi xi shi ji	1
+树脂膜浸渍成型	shu zhi mo jin zi cheng xing	1
+栓塞剂	shuan se ji	1
+核反应分析	he fan ying fen xi	1
+梯度共聚物	ti du gong ju wu	1
+梯度功能材料	ti du gong neng cai liao	1
+梯度结构硬质合金	ti du jie gou ying zhi he jin	1
+梳形聚合物	shu xing ju he wu	1
+棉型纤维	mian xing xian wei	1
+植物纤维增强体	zhi wu xian wei zeng qiang ti	1
+植物鞣料	zhi wu rou liao	1
+椭圆缺陷	tuo yuan que xian	1
+楔子试验	xie zi shi yan	1
+槽形玻璃	cao xing bo li	1
+模压淬火	mo ya cui huo	1
+模量时效硬化	mo liang shi xiao ying hua	1
+横向展宽	heng xiang zhan kuan	1
+横向折断强度	heng xiang zhe duan qiang du	1
+横浇道	heng jiao dao	1
+横纹胶合板	heng wen jiao he ban	1
+橄榄石类硅酸盐结构	gan lan shi lei gui suan yan jie gou	1
+橡胶国际硬度	xiang jiao guo ji ying du	1
+橡胶圆弧撕裂强度	xiang jiao yuan hu si lie qiang du	1
+橡胶态	xiang jiao tai	1
+橡胶补强剂	xiang jiao bu qiang ji	1
+橡胶软化剂	xiang jiao ruan hua ji	1
+次生相	ci sheng xiang	1
+次生黏土	ci sheng nian tu	1
+次级弛豫	ci ji chi yu	1
+次级转变	ci ji zhuan bian	1
+次级转变温度	ci ji zhuan bian wen du	1
+欧拉定律	ou la ding lv	1
+正交晶向偏离	zheng jiao jing xiang pian li	1
+正偏析	zheng pian xi	1
+正压电效应	zheng ya dian xiao ying	1
+正反联合挤压	zheng fan lian he ji ya	1
+正常偏析	zheng chang pian xi	1
+正常凝固	zheng chang ning gu	1
+正常晶粒长大	zheng chang jing li zhang da	1
+正温度系数热敏陶瓷	zheng wen du xi shu re min tao ci	1
+正火钢材	zheng huo gang cai	1
+正硫化点	zheng liu hua dian	1
+正规溶液	zheng gui rong ye	1
+正规铁电体	zheng gui tie dian ti	1
+正轴刚度	zheng zhou gang du	1
+歧化终止	qi hua zhong zhi	1
+残留机械损伤	can liu ji xie sun shang	1
+残留树枝晶组织	can liu shu zhi jing zu zhi	1
+比体积电阻	bi ti ji dian zu	1
+比模量	bi mo liang	1
+比浓对数黏度	bi nong dui shu nian du	1
+毛型纤维	mao xing xian wei	1
+毛方材	mao fang cai	1
+毛竹材	mao zhu cai	1
+毛边材	mao bian cai	1
+毡状增强体	zhan zhuang zeng qiang ti	1
+毯式曲线	tan shi qu xian	1
+气体冷却剂	qi ti leng que ji	1
+气体分解法	qi ti fen jie fa	1
+气体合成法	qi ti he cheng fa	1
+气体悬浮	qi ti xuan fu	1
+气体渗碳	qi ti shen tan	1
+气体辅助注射成型	qi ti fu zhu zhu she cheng xing	1
+气体输运系统	qi ti shu yun xi tong	1
+气体雾化	qi ti wu hua	1
+气候曝露试验	qi hou pu lu shi yan	1
+气态源分子束外延	qi tai yuan fen zi shu wai yan	1
+气敏元件	qi min yuan jian	1
+气敏电阻器材料	qi min dian zu qi cai liao	1
+气敏陶瓷	qi min tao ci	1
+气液固法	qi ye gu fa	1
+气相反应法	qi xiang fan ying fa	1
+气相反应法制粉	qi xiang fan ying fa zhi fen	1
+气相外延	qi xiang wai yan	1
+气相外延生长	qi xiang wai yan sheng zhang	1
+气相掺杂	qi xiang chan za	1
+气相激光辅助反应法	qi xiang ji guang fu zhu fan ying fa	1
+气相生长碳纤维增强体	qi xiang sheng zhang tan xian wei zeng qiang ti	1
+气相等离子辅助反应法	qi xiang deng li zi fu zhu fan ying fa	1
+气硬性胶凝材料	qi ying xing jiao ning cai liao	1
+气胀成形	qi zhang cheng xing	1
+气阀钢	qi fa gang	1
+氚增殖材料	chuan zeng zhi cai liao	1
+氟化磷腈橡胶	fu hua lin jing xiang jiao	1
+氟化钇锂晶体	fu hua yi li jing ti	1
+氟化钙晶体	fu hua gai jing ti	1
+氟化钙结构	fu hua gai jie gou	1
+氟化钡晶体	fu hua bei jing ti	1
+氟化铅晶体	fu hua qian jing ti	1
+氟化铈晶体	fu hua shi jing ti	1
+氟化锂晶体	fu hua li jing ti	1
+氟化镁晶体	fu hua mei jing ti	1
+氢化微晶硅	qing hua wei jing gui	1
+氢化物气相外延	qing hua wu qi xiang wai yan	1
+氢化纳米晶硅	qing hua na mi jing gui	1
+氢化非晶硅	qing hua fei jing gui	1
+氢损伤	qing sun shang	1
+氢气沉淀	qing qi chen dian	1
+氢氯化天然橡胶	qing lv hua tian ran xiang jiao	1
+氢脆敏感性	qing cui min gan xing	1
+氢致塑性损失	qing zhi su xing sun shi	1
+氢致应力开裂	qing zhi ying li kai lie	1
+氢致开裂	qing zhi kai lie	1
+氢致硬化	qing zhi ying hua	1
+氢致软化	qing zhi ruan hua	1
+氢转移聚合	qing zhuan yi ju he	1
+氦弧焊	hai hu han	1
+氧化层错	yang hua ceng cuo	1
+氧化沉淀	yang hua chen dian	1
+氧化渣	yang hua zha	1
+氧化物共晶陶瓷	yang hua wu gong jing tao ci	1
+氧化物半导体	yang hua wu ban dao ti	1
+氧化物半导体材料	yang hua wu ban dao ti cai liao	1
+氧化物基金属陶瓷	yang hua wu ji jin shu tao ci	1
+氧化物弥散强化铜合金	yang hua wu mi san qiang hua tong he jin	1
+氧化物结合碳化硅制品	yang hua wu jie he tan hua gui zhi pin	1
+氧化物缺失	yang hua wu que shi	1
+氧化物陶瓷	yang hua wu tao ci	1
+氧化硅晶须增强体	yang hua gui jing xu zeng qiang ti	1
+氧化磨损	yang hua mo sun	1
+氧化纳米硅	yang hua na mi gui	1
+氧化膜着色	yang hua mo zhuo se	1
+氧化诱导时间	yang hua you dao shi jian	1
+氧化还原型交换树脂	yang hua huan yuan xing jiao huan shu zhi	1
+氧化还原引发剂	yang hua huan yuan yin fa ji	1
+氧化还原聚合	yang hua huan yuan ju he	1
+氧化钍弥散强化镍	yang hua tu mi san qiang hua nie	1
+氧化铁型焊条	yang hua tie xing han tiao	1
+氧化铝晶须增强体	yang hua lv jing xu zeng qiang ti	1
+氧化铝砖	yang hua lv zhuan	1
+氧化铝纤维增强体	yang hua lv xian wei zeng qiang ti	1
+氧化铝耐火纤维制品	yang hua lv nai huo xian wei zhi pin	1
+氧化铝颗粒增强体	yang hua lv ke li zeng qiang ti	1
+氧化锆增韧氧化铝陶瓷	yang hua gao zeng ren yang hua lv tao ci	1
+氧化锆增韧氮化硅陶瓷	yang hua gao zeng ren dan hua gui tao ci	1
+氧化锆增韧莫来石陶瓷	yang hua gao zeng ren mo lai shi tao ci	1
+氧化锆复合耐火材料	yang hua gao fu he nai huo cai liao	1
+氧化锆晶须增强体	yang hua gao jing xu zeng qiang ti	1
+氧化锆相变增韧陶瓷	yang hua gao xiang bian zeng ren tao ci	1
+氧化锆纤维增强体	yang hua gao xian wei zeng qiang ti	1
+氧化锌丁香酚水门汀	yang hua xin ding xiang fen shui men ting	1
+氧化锌压敏陶瓷	yang hua xin ya min tao ci	1
+氧化锌晶须增强体	yang hua xin jing xu zeng qiang ti	1
+氧化镁晶须增强体	yang hua mei jing xu zeng qiang ti	1
+氧气吹炼	yang qi chui lian	1
+氧气顶吹转炉炼钢	yang qi ding chui zhuan lu lian gang	1
+氧氮化物玻璃	yang dan hua wu bo li	1
+氨基改性硅油	an ji gai xing gui you	1
+氩氧脱碳法	ya yang tuo tan fa	1
+氮化硅纤维增强体	dan hua gui xian wei zeng qiang ti	1
+氮化硅结合碳化硅制品	dan hua gui jie he tan hua gui zhi pin	1
+氮化硼制品	dan hua peng zhi pin	1
+氮化硼基复合制品	dan hua peng ji fu he zhi pin	1
+氮化硼晶须增强体	dan hua peng jing xu zeng qiang ti	1
+氮化钛晶须增强体	dan hua tai jing xu zeng qiang ti	1
+氮化铝颗粒增强体	dan hua lv ke li zeng qiang ti	1
+氮氧自由基调控聚合	dan yang zi you ji tiao kong ju he	1
+氮碳共渗	dan tan gong shen	1
+氯丁橡胶胶乳	lv ding xiang jiao jiao ru	1
+氯丁胶黏剂	lv ding jiao nian ji	1
+氯化亚铜晶体	lv hua ya tong jing ti	1
+氯化聚乙烯橡胶	lv hua ju yi xi xiang jiao	1
+氯化铯结构	lv hua se jie gou	1
+氯磺化乙丙橡胶	lv huang hua yi bing xiang jiao	1
+氯磺化聚乙烯橡胶	lv huang hua ju yi xi xiang jiao	1
+氯磺酰化聚乙烯	lv huang xian hua ju yi xi	1
+氯腈橡胶	lv jing xiang jiao	1
+氯苯基硅油	lv ben ji gui you	1
+氯镁胶凝材料	lv mei jiao ning cai liao	1
+氰乙基纤维素	qing yi ji xian wei su	1
+氰化浸出	qing hua jin chu	1
+氰基丙烯酸酯胶黏剂	qing ji bing xi suan zhi jiao nian ji	1
+氰酸酯树脂基复合材料	qing suan zhi shu zhi ji fu he cai liao	1
+水冷炉壁	shui leng lu bi	1
+水力旋流法	shui li xuan liu fa	1
+水化硅酸钙	shui hua gui suan gai	1
+水基胶黏剂	shui ji jiao nian ji	1
+水封挤压	shui feng ji ya	1
+水平反应室	shui ping fan ying shi	1
+水平晶体生长法	shui ping jing ti sheng zhang fa	1
+水平法锗单晶	shui ping fa zhe dan jing	1
+水平燃烧法	shui ping ran shao fa	1
+水平生长法	shui ping sheng zhang fa	1
+水平砷化镓单晶	shui ping shen hua jia dan jing	1
+水泥刨花板	shui ni bao hua ban	1
+水泥基复合材料	shui ni ji fu he cai liao	1
+水泥木丝板	shui ni mu si ban	1
+水热合成	shui re he cheng	1
+水热法制粉	shui re fa zhi fen	1
+水玻璃模数	shui bo li mo shu	1
+水硬性胶凝材料	shui ying xing jiao ning cai liao	1
+水胶体印模材料	shui jiao ti yin mu cai liao	1
+水蒸气湿热定型	shui zheng qi shi re ding xing	1
+水蒸汽渗透率	shui zheng qi shen tou lv	1
+水解沉淀	shui jie chen dian	1
+水锰矿	shui meng kuang	1
+水韧处理	shui ren chu li	1
+永久性发光材料	yong jiu xing fa guang cai liao	1
+永磁复合材料	yong ci fu he cai liao	1
+汤姆逊效应	tang mu xun xiao ying	1
+汤姆逊热量	tang mu xun re liang	1
+汽车大梁钢	qi che da liang gang	1
+沉淀分级	chen dian fen ji	1
+沉淀强化	chen dian qiang hua	1
+沉淀粉	chen dian fen	1
+沉淀聚合	chen dian ju he	1
+沉降法	chen jiang fa	1
+沥青基碳纤维增强体	li qing ji tan xian wei zeng qiang ti	1
+沥青岩	li qing yan	1
+沥青涂料	li qing tu liao	1
+沸水封孔	fei shui feng kong	1
+沸水收缩	fei shui shou suo	1
+沸石类硅酸盐结构	fei shi lei gui suan yan jie gou	1
+油淬火	you cui huo	1
+油鞣革	you rou ge	1
+治疗性克隆	zhi liao xing ke long	1
+沿晶开裂	yan jing kai lie	1
+法向应力差	fa xiang ying li cha	1
+泡沫夹层结构复合材料	pao mo jia ceng jie gou fu he cai liao	1
+泡沫渣	pao mo zha	1
+泡沫金属	pao mo jin shu	1
+泡沫镁合金	pao mo mei he jin	1
+波峰钎焊	bo feng qian han	1
+注射成型牙科陶瓷	zhu she cheng xing ya ke tao ci	1
+注射成型硅橡胶	zhu she cheng xing gui xiang jiao	1
+泽贝克效应	ze bei ke xiao ying	1
+洗脱体积	xi tuo ti ji	1
+洗脱分级	xi tuo fen ji	1
+活化烧结	huo hua shao jie	1
+活化胶粉	huo hua jiao fen	1
+活套轧制	huo tao zha zhi	1
+活性反应蒸镀	huo xing fan ying zheng du	1
+活性碳纤维	huo xing tan xian wei	1
+活性粉末混凝土	huo xing fen mo hun ning tu	1
+流体力学体积	liu ti li xue ti ji	1
+流动双折射	liu dong shuang zhe she	1
+流动图形缺陷	liu dong tu xing que xian	1
+流动温度	liu dong wen du	1
+流化床浸涂	liu hua chuang jin tu	1
+流化床硫化	liu hua chuang liu hua	1
+流变成形	liu bian cheng xing	1
+流延成型	liu yan cheng xing	1
+流态化技术	liu tai hua ji shu	1
+流态床热处理	liu tai chuang re chu li	1
+流态砂造型	liu tai sha zao xing	1
+浆料法预浸料	jiang liao fa yu jin liao	1
+浆粕增强体	jiang po zeng qiang ti	1
+浇口杯	jiao kou bei	1
+浇注型聚氨酯橡胶	jiao zhu xing ju an zhi xiang jiao	1
+浇铸温度	jiao zhu wen du	1
+浊点法	zhuo dian fa	1
+测温环	ce wen huan	1
+浓度起伏	nong du qi fu	1
+浮动芯头拉管	fu dong xin tou la guan	1
+浮雕纤维板	fu diao xian wei ban	1
+浴液定型	yu ye ding xing	1
+海水镁砂	hai shui mei sha	1
+海泡石黏土	hai pao shi nian tu	1
+海洋腐蚀	hai yang fu shi	1
+海绵橡胶	hai mian xiang jiao	1
+海绵粉	hai mian fen	1
+海绵铪	hai mian ha	1
+海绿石质岩	hai lv shi zhi yan	1
+浸料树脂流动度	jin liao shu zhi liu dong du	1
+浸渍法成型	jin zi fa cheng xing	1
+浸渍纸板	jin zi zhi ban	1
+浸渍胶膜纸覆面人造板	jin zi jiao mo zhi fu mian ren zao ban	1
+涂层硬质合金	tu ceng ying zhi he jin	1
+涂层纤维	tu ceng xian wei	1
+涂布白卡纸	tu bu bai ka zhi	1
+涂布白纸板	tu bu bai zhi ban	1
+消光纤维	xiao guang xian wei	1
+消除聚合	xiao chu ju he	1
+涌泉流动	yong quan liu dong	1
+润湿热	run shi re	1
+润滑挤压	run hua ji ya	1
+润滑颜料	run hua yan liao	1
+液体丁苯橡胶	ye ti ding ben xiang jiao	1
+液体冷却剂	ye ti leng que ji	1
+液体栓塞剂	ye ti shuan se ji	1
+液体氯丁橡胶	ye ti lv ding xiang jiao	1
+液压塑性成型	ye ya su xing cheng xing	1
+液固界面能	ye gu jie mian neng	1
+液封覆盖直拉长晶法	ye feng fu gai zhi la chang jing fa	1
+液态挤压	ye tai ji ya	1
+液态模锻	ye tai mu duan	1
+液态金属冷却剂	ye tai jin shu leng que ji	1
+液态金属冷却法	ye tai jin shu leng que fa	1
+液态金属结构	ye tai jin shu jie gou	1
+液态金属腐蚀	ye tai jin shu fu shi	1
+液态金属致脆	ye tai jin shu zhi cui	1
+液晶纺丝	ye jing fang si	1
+液相分数	ye xiang fen shu	1
+液相反应法	ye xiang fan ying fa	1
+液相外延	ye xiang wai yan	1
+液相烧结	ye xiang shao jie	1
+液相面	ye xiang mian	1
+淀粉胶黏剂	dian fen jiao nian ji	1
+淤浆聚合	yu jiang ju he	1
+淬冷时效	cui leng shi xiao	1
+淬冷烈度	cui leng lie du	1
+淬硬性	cui ying xing	1
+淬透性带	cui tou xing dai	1
+淬透性曲线	cui tou xing qu xian	1
+深冲钢	shen chong gang	1
+深冲钢板	shen chong gang ban	1
+深能级	shen neng ji	1
+深能级杂质	shen neng ji za zhi	1
+深能级瞬态谱	shen neng ji shun tai pu	1
+深过冷	shen guo leng	1
+深过冷快速凝固	shen guo leng kuai su ning gu	1
+混合位错	hun he wei cuo	1
+混合氧化物燃料	hun he yang hua wu ran liao	1
+混晶材料	hun jing cai liao	1
+混晶组织	hun jing zu zhi	1
+混杂比	hun za bi	1
+混杂纤维复合材料	hun za xian wei fu he cai liao	1
+混炼型聚氨酯橡胶	hun lian xing ju an zhi xiang jiao	1
+渗硼钢	shen peng gang	1
+渗碳剂	shen tan ji	1
+渗碳轴承钢	shen tan zhou cheng gang	1
+渗透燃烧	shen tou ran shao	1
+渗金属	shen jin shu	1
+渗铝钢	shen lv gang	1
+渣铁比	zha tie bi	1
+温变形	wen bian xing	1
+温差法	wen cha fa	1
+温差电转换	wen cha dian zhuan huan	1
+温度处理	wen du chu li	1
+温度敏感高分子	wen du min gan gao fen zi	1
+温挤压	wen ji ya	1
+温控涂层	wen kong tu ceng	1
+游离碳	you li tan	1
+湿化学法制粉	shi hua xue fa zhi fen	1
+湿心材	shi xin cai	1
+湿敏电阻器材料	shi min dian zu qi cai liao	1
+湿敏电阻材料	shi min dian zu cai liao	1
+湿敏陶瓷	shi min tao ci	1
+湿热拉伸	shi re la shen	1
+湿热老化试验	shi re lao hua shi yan	1
+湿胀系数	shi zhang xi shu	1
+湿膨胀系数	shi peng zhang xi shu	1
+溃散性	kui san xing	1
+溅射沉积	jian she chen ji	1
+溅射清洗	jian she qing xi	1
+溅渣护炉	jian zha hu lu	1
+溢流法	yi liu fa	1
+溶剂型胶黏剂	rong ji xing jiao nian ji	1
+溶剂脱脂	rong ji tuo zhi	1
+溶剂蒸发法	rong ji zheng fa fa	1
+溶液涂膜	rong ye tu mo	1
+溶液生长	rong ye sheng zhang	1
+溶液纺丝	rong ye fang si	1
+溶胀控制药物释放系统	rong zhang kong zhi yao wu shi fang xi tong	1
+溶胀比	rong zhang bi	1
+溶胶凝胶法制粉	rong jiao ning jiao fa zhi fen	1
+溶胶凝胶活化改性	rong jiao ning jiao huo hua gai xing	1
+溶胶凝胶涂层工艺	rong jiao ning jiao tu ceng gong yi	1
+溶质再分配	rong zhi zai fen pei	1
+溶质富集	rong zhi fu ji	1
+溶质扩散系数	rong zhi kuo san xi shu	1
+溶质浓度	rong zhi nong du	1
+滑动摩擦磨损	hua dong mo ca mo sun	1
+滑动水口	hua dong shui kou	1
+滑石片岩	hua shi pian yan	1
+滑石陶瓷	hua shi tao ci	1
+滑移带	hua yi dai	1
+滑移面	hua yi mian	1
+滚动摩擦磨损	gun dong mo ca mo sun	1
+滚压成形	gun ya cheng xing	1
+滚珠轴承钢	gun zhu zhou cheng gang	1
+滚锯末	gun ju mo	1
+滞弹性内耗	zhi tan xing nei hao	1
+滤芯纸板	lv xin zhi ban	1
+潜伏性固化剂	qian fu xing gu hua ji	1
+激光三维成形	ji guang san wei cheng xing	1
+激光上釉	ji guang shang you	1
+激光冲击成形	ji guang chong ji cheng xing	1
+激光冲击硬化	ji guang chong ji ying hua	1
+激光分子束外延	ji guang fen zi shu wai yan	1
+激光刻蚀	ji guang ke shi	1
+激光化学气相沉积	ji guang hua xue qi xiang chen ji	1
+激光原子层外延	ji guang yuan zi ceng wai yan	1
+激光合金化	ji guang he jin hua	1
+激光增强化学气相沉积	ji guang zeng qiang hua xue qi xiang chen ji	1
+激光微探针质谱法	ji guang wei tan zhen zhi pu fa	1
+激光快速成型	ji guang kuai su cheng xing	1
+激光气相沉积	ji guang qi xiang chen ji	1
+激光热化学气相沉积	ji guang re hua xue qi xiang chen ji	1
+激光熔凝	ji guang rong ning	1
+激光玻璃光纤	ji guang bo li guang xian	1
+激光相变硬化	ji guang xiang bian ying hua	1
+激光蒸发沉积	ji guang zheng fa chen ji	1
+激光表面修饰	ji guang biao mian xiu shi	1
+激光表面回火	ji guang biao mian hui huo	1
+激光表面改性	ji guang biao mian gai xing	1
+激光表面淬火	ji guang biao mian cui huo	1
+激光表面清理	ji guang biao mian qing li	1
+激光表面退火	ji guang biao mian tui huo	1
+激光诱导化学反应	ji guang you dao hua xue fan ying	1
+激光辅助化学气相沉积	ji guang fu zhu hua xue qi xiang chen ji	1
+激光钎焊	ji guang qian han	1
+激光陶瓷	ji guang tao ci	1
+激光非晶化	ji guang fei jing hua	1
+激冷层	ji leng ceng	1
+火山灰质混合材	huo shan hui zhi hun he cai	1
+火法冶金	huo fa ye jin	1
+火焰合成法	huo yan he cheng fa	1
+火焰喷枪	huo yan pen qiang	1
+火焰粉末喷涂	huo yan fen mo pen tu	1
+火焰粉末喷焊	huo yan fen mo pen han	1
+火焰钎焊	huo yan qian han	1
+火花塞电极镍合金	huo hua sai dian ji nie he jin	1
+火花源质谱法	huo hua yuan zhi pu fa	1
+灯用发光材料	deng yong fa guang cai liao	1
+灼烧性	zhuo shao xing	1
+炭基复合材料	tan ji fu he cai liao	1
+点着温度	dian zhao wen du	1
+点阵波	dian zhen bo	1
+点阵热传导	dian zhen re chuan dao	1
+炼钢添加剂	lian gang tian jia ji	1
+烟密度试验	yan mi du shi yan	1
+烟雾生成性	yan wu sheng cheng xing	1
+烤瓷熔附金属全冠	kao ci rong fu jin shu quan guan	1
+烧成砖	shao cheng zhuan	1
+烧结不锈钢	shao jie bu xiu gang	1
+烧结合金钢	shao jie he jin gang	1
+烧结摩擦材料	shao jie mo ca cai liao	1
+烧结气氛	shao jie qi fen	1
+烧结活塞环	shao jie huo sai huan	1
+烧结电工材料	shao jie dian gong cai liao	1
+烧结电触头材料	shao jie dian chu tou cai liao	1
+烧结畸变	shao jie ji bian	1
+烧结白铜	shao jie bai tong	1
+烧结硬磁材料	shao jie ying ci cai liao	1
+烧结磁体	shao jie ci ti	1
+烧结软磁材料	shao jie ruan ci cai liao	1
+烧结连接	shao jie lian jie	1
+烧结金属石墨	shao jie jin shu shi mo	1
+烧结钢	shao jie gang	1
+烧结铁	shao jie tie	1
+烧结铜	shao jie tong	1
+烧结铝	shao jie lv	1
+烧结镁砂	shao jie mei sha	1
+烧结青铜	shao jie qing tong	1
+烧结黄铜	shao jie huang tong	1
+烧蚀防热复合材料	shao shi fang re fu he cai liao	1
+热中子控制铝合金	re zhong zi kong zhi lv he jin	1
+热光开关	re guang kai guan	1
+热光效应	re guang xiao ying	1
+热光稳定光学玻璃	re guang wen ding guang xue bo li	1
+热再生离子交换树脂	re zai sheng li zi jiao huan shu zhi	1
+热分解反应	re fen jie fan ying	1
+热分解法	re fen jie fa	1
+热剪切工具钢	re jian qie gong ju gang	1
+热力学优化	re li xue you hua	1
+热力学平衡	re li xue ping heng	1
+热力学评估	re li xue ping gu	1
+热力学过程	re li xue guo cheng	1
+热化学气相沉积	re hua xue qi xiang chen ji	1
+热压烧结	re ya shao jie	1
+热压烧结氮化硅陶瓷	re ya shao jie dan hua gui tao ci	1
+热压烧结碳化硅	re ya shao jie tan hua gui	1
+热压焊	re ya han	1
+热压罐成型	re ya guan cheng xing	1
+热压铸成型	re ya zhu cheng xing	1
+热双金属	re shuang jin shu	1
+热反射涂层	re fan she tu ceng	1
+热喷涂粉末	re pen tu fen mo	1
+热固性树脂基复合材料	re gu xing shu zhi ji fu he cai liao	1
+热塑性树脂基复合材料	re su xing shu zhi ji fu he cai liao	1
+热塑性聚氨酯弹性体	re su xing ju an zhi tan xing ti	1
+热塑性聚氨酯橡胶	re su xing ju an zhi xiang jiao	1
+热壁外延	re bi wai yan	1
+热处理保护涂层	re chu li bao hu tu ceng	1
+热处理工艺周期	re chu li gong yi zhou qi	1
+热弯型钢	re wan xing gang	1
+热弹性相变	re tan xing xiang bian	1
+热强化玻璃	re qiang hua bo li	1
+热扩散系数	re kuo san xi shu	1
+热挤压模具钢	re ji ya mu ju gang	1
+热探针法	re tan zhen fa	1
+热控涂层	re kong tu ceng	1
+热敏变色纤维	re min bian se xian wei	1
+热敏器件	re min qi jian	1
+热敏电阻材料	re min dian zu cai liao	1
+热敏陶瓷	re min tao ci	1
+热施主缺陷	re shi zhu que xian	1
+热机械控制工艺	re ji xie kong zhi gong yi	1
+热核燃料容器材料	re he ran liao rong qi cai liao	1
+热氧化降解	re yang hua jiang jie	1
+热氧老化	re yang lao hua	1
+热激活	re ji huo	1
+热激电容谱	re ji dian rong pu	1
+热激电流谱	re ji dian liu pu	1
+热焓法结晶度	re han fa jie jing du	1
+热生长氧化物	re sheng zhang yang hua wu	1
+热电偶材料	re dian ou cai liao	1
+热电偶法固化监测	re dian ou fa gu hua jian ce	1
+热电发电	re dian fa dian	1
+热电子发射	re dian zi fa she	1
+热电高分子	re dian gao fen zi	1
+热空气老化	re kong qi lao hua	1
+热等静压烧结	re deng jing ya shao jie	1
+热红外伪装材料	re hong wai wei zhuang cai liao	1
+热聚合	re ju he	1
+热脱脂	re tuo zhi	1
+热腐蚀	re fu shi	1
+热膨胀合金	re peng zhang he jin	1
+热致发光	re zhi fa guang	1
+热致变色染料	re zhi bian se ran liao	1
+热芯盒法	re xin he fa	1
+热解反应	re jie fan ying	1
+热解法	re jie fa	1
+热诱导孔洞	re you dao kong dong	1
+热谱图	re pu tu	1
+热轧钢材	re zha gang cai	1
+热释光发光材料	re shi guang fa guang cai liao	1
+热释电效应	re shi dian xiao ying	1
+热释电流	re shi dian liu	1
+热释电流法	re shi dian liu fa	1
+热释电系数	re shi dian xi shu	1
+热量输运方程	re liang shu yun fang cheng	1
+热镀锌铝	re du xin lv	1
+热镀锡	re du xi	1
+热顶偏析	re ding pian xi	1
+烯类聚合物	xi lei ju he wu	1
+焊接温度场	han jie wen du chang	1
+焊缝晶间腐蚀	han feng jing jian fu shi	1
+焦烧时间	jiao shao shi jian	1
+煌斑岩	huang ban yan	1
+煤系高岭土	mei xi gao ling tu	1
+熔体固化成型	rong ti gu hua cheng xing	1
+熔体强度	rong ti qiang du	1
+熔体拖出法	rong ti tuo chu fa	1
+熔体生长法	rong ti sheng zhang fa	1
+熔体破裂	rong ti po lie	1
+熔体纺丝取向	rong ti fang si qu xiang	1
+熔体纺丝结晶	rong ti fang si jie jing	1
+熔合区	rong he qu	1
+熔合线	rong he xian	1
+熔敷系数	rong fu xi shu	1
+熔池搅拌	rong chi jiao ban	1
+熔浸复合材料	rong jin fu he cai liao	1
+熔渣流动性	rong zha liu dong xing	1
+熔焰法	rong yan fa	1
+熔盐法	rong yan fa	1
+熔盐电解	rong yan dian jie	1
+熔盐电镀	rong yan dian du	1
+熔盐腐蚀	rong yan fu shi	1
+熔融玻璃净化法	rong rong bo li jing hua fa	1
+熔融石英制品	rong rong shi ying zhi pin	1
+熔融织构生长法	rong rong zhi gou sheng zhang fa	1
+熔融缩聚	rong rong suo ju	1
+熔融还原	rong rong huan yuan	1
+熔融还原炼铁	rong rong huan yuan lian tie	1
+熔铸砖	rong zhu zhuan	1
+熔铸耐火材料	rong zhu nai huo cai liao	1
+熵弹性	shang tan xing	1
+燃烧合成	ran shao he cheng	1
+燃烧室高温合金	ran shao shi gao wen he jin	1
+燃烧波速率	ran shao bo su lv	1
+爆炸喷涂	bao zha pen tu	1
+爆炸固结	bao zha gu jie	1
+爆炸成形	bao zha cheng xing	1
+爆炸法	bao zha fa	1
+爆炸烧结法	bao zha shao jie fa	1
+爆炸焊	bao zha han	1
+爆破强度	bao po qiang du	1
+片晶厚度	pian jing hou du	1
+片晶增强体	pian jing zeng qiang ti	1
+片状增强体	pian zhuang zeng qiang ti	1
+片状模塑料	pian zhuang mu su liao	1
+片状粉	pian zhuang fen	1
+牙托水	ya tuo shui	1
+牙托粉	ya tuo fen	1
+牙科修复材料	ya ke xiu fu cai liao	1
+牙科充填材料	ya ke chong tian cai liao	1
+牙科分离剂	ya ke fen li ji	1
+牙科印模材料	ya ke yin mu cai liao	1
+牙科固定桥	ya ke gu ding qiao	1
+牙科模型材料	ya ke mo xing cai liao	1
+牙科水门汀	ya ke shui men ting	1
+牙科烧结全瓷材料	ya ke shao jie quan ci cai liao	1
+牙科用金	ya ke yong jin	1
+牙科酸蚀剂	ya ke suan shi ji	1
+牙科银汞合金	ya ke yin gong he jin	1
+牙科铸造包埋材料	ya ke zhu zao bao mai cai liao	1
+牙科铸造陶瓷	ya ke zhu zao tao ci	1
+牛角式浇口	niu jiao shi jiao kou	1
+物态方程	wu tai fang cheng	1
+物理交联	wu li jiao lian	1
+物理发泡剂	wu li fa pao ji	1
+物理发泡法	wu li fa pao fa	1
+物理老化	wu li lao hua	1
+物理软化	wu li ruan hua	1
+特定电阻型热双金属	te ding dian zu xing re shuang jin shu	1
+特性声阻	te xing sheng zu	1
+特殊弹簧钢	te shu tan huang gang	1
+特殊性能钢	te shu xing neng gang	1
+特殊质量钢	te shu zhi liang gang	1
+特种冶金	te zhong ye jin	1
+牺牲阳极用锌合金	xi sheng yang ji yong xin he jin	1
+玄武岩纤维增强体	xuan wu yan xian wei zeng qiang ti	1
+环境应力开裂	huan jing ying li kai lie	1
+环境断裂	huan jing duan lie	1
+环境矿物	huan jing kuang wu	1
+环境补偿系数	huan jing bu chang xi shu	1
+环孔材	huan kong cai	1
+环形激光器	huan xing ji guang qi	1
+环戊二烯树脂	huan wu er xi shu zhi	1
+环氧化天然橡胶	huan yang hua tian ran xiang jiao	1
+环氧化天然胶乳	huan yang hua tian ran jiao ru	1
+环氧树脂基复合材料	huan yang shu zhi ji fu he cai liao	1
+环氧胶黏剂	huan yang jiao nian ji	1
+环聚硅氧烷	huan ju gui yang wan	1
+玲珑瓷	ling long ci	1
+玻尔兹曼常数	bo er zi man chang shu	1
+玻璃内耗	bo li nei hao	1
+玻璃冷加工	bo li leng jia gong	1
+玻璃分相	bo li fen xiang	1
+玻璃基复合材料	bo li ji fu he cai liao	1
+玻璃失透	bo li shi tou	1
+玻璃微球增强体	bo li wei qiu zeng qiang ti	1
+玻璃态离子导体	bo li tai li zi dao ti	1
+玻璃成型	bo li cheng xing	1
+玻璃晶化	bo li jing hua	1
+玻璃润滑挤压	bo li run hua ji ya	1
+玻璃热处理	bo li re chu li	1
+玻璃着色	bo li zhuo se	1
+玻璃纤维增强体	bo li xian wei zeng qiang ti	1
+玻璃表面处理	bo li biao mian chu li	1
+玻璃退火	bo li tui huo	1
+玻耳兹曼叠加原理	bo er zi man die jia yuan li	1
+珍珠面型多孔表面	zhen zhu mian xing duo kong biao mian	1
+珠光体渗碳体	zhu guang ti shen tan ti	1
+珠光体片间距	zhu guang ti pian jian ju	1
+珠光体耐热钢	zhu guang ti nai re gang	1
+球压式硬度	qiu ya shi ying du	1
+球囊扩张式支架	qiu nang kuo zhang shi zhi jia	1
+球团工艺	qiu tuan gong yi	1
+球状渗碳体	qiu zhuang shen tan ti	1
+球状珠光体	qiu zhuang zhu guang ti	1
+球状粉	qiu zhuang fen	1
+球状组织	qiu zhuang zu zhi	1
+球磨粉	qiu mo fen	1
+瑞利比	rui li bi	1
+甘蔗渣浆	gan zhe zha jiang	1
+生态环境材料	sheng tai huan jing cai liao	1
+生态皮革	sheng tai pi ge	1
+生物修复体	sheng wu xiu fu ti	1
+生物假体	sheng wu jia ti	1
+生物力学相容性	sheng wu li xue xiang rong xing	1
+生物功能膜	sheng wu gong neng mo	1
+生物化学信号	sheng wu hua xue xin hao	1
+生物医学贵金属材料	sheng wu yi xue gui jin shu cai liao	1
+生物医用高分子材料	sheng wu yi yong gao fen zi cai liao	1
+生物学环境	sheng wu xue huan jing	1
+生物工程钛合金	sheng wu gong cheng tai he jin	1
+生物弹性体	sheng wu tan xing ti	1
+生物惰性材料	sheng wu duo xing cai liao	1
+生物材料快速成型	sheng wu cai liao kuai su cheng xing	1
+生物材料表面内皮化	sheng wu cai liao biao mian nei pi hua	1
+生物材料诱导作用	sheng wu cai liao you dao zuo yong	1
+生物活性材料	sheng wu huo xing cai liao	1
+生物活性梯度涂层	sheng wu huo xing ti du tu ceng	1
+生物活性涂层	sheng wu huo xing tu ceng	1
+生物活性结合	sheng wu huo xing jie he	1
+生物玻璃	sheng wu bo li	1
+生物玻璃涂层	sheng wu bo li tu ceng	1
+生物相容性材料	sheng wu xiang rong xing cai liao	1
+生物矿化	sheng wu kuang hua	1
+生物粘连	sheng wu zhan lian	1
+生物结合	sheng wu jie he	1
+生物老化	sheng wu lao hua	1
+生物腐蚀	sheng wu fu shi	1
+生物衍生骨	sheng wu yan sheng gu	1
+生物钛合金	sheng wu tai he jin	1
+生物附着	sheng wu fu zhuo	1
+生物降解性管腔支架	sheng wu jiang jie xing guan qiang zhi jia	1
+生物降解高分子	sheng wu jiang jie gao fen zi	1
+生物陶瓷学	sheng wu tao ci xue	1
+生物陶瓷涂层	sheng wu tao ci tu ceng	1
+甲基乙烯基硅橡胶	jia ji yi xi ji gui xiang jiao	1
+甲基含氢硅油	jia ji han qing gui you	1
+甲基氢二氯硅烷	jia ji qing er lv gui wan	1
+甲基苯基硅油	jia ji ben ji gui you	1
+甲基铝氧烷	jia ji lv yang wan	1
+电中性杂质	dian zhong xing za zhi	1
+电光彩	dian guang cai	1
+电光晶体	dian guang jing ti	1
+电光水	dian guang shui	1
+电光陶瓷	dian guang tao ci	1
+电冶金	dian ye jin	1
+电化学反应法	dian hua xue fan ying fa	1
+电化学工艺	dian hua xue gong yi	1
+电化学腐蚀磨损	dian hua xue fu shi mo sun	1
+电子交换树脂	dian zi jiao huan shu zhi	1
+电子位移极化	dian zi wei yi ji hua	1
+电子导电性	dian zi dao dian xing	1
+电子平均自由程	dian zi ping jun zi you cheng	1
+电子弛豫极化	dian zi chi yu ji hua	1
+电子微探针分析	dian zi wei tan zhen fen xi	1
+电子束固化涂料	dian zi shu gu hua tu liao	1
+电子束焊	dian zi shu han	1
+电子束表面合金化	dian zi shu biao mian he jin hua	1
+电子束表面改性	dian zi shu biao mian gai xing	1
+电子束表面淬火	dian zi shu biao mian cui huo	1
+电子束表面熔凝	dian zi shu biao mian rong ning	1
+电子束表面熔覆	dian zi shu biao mian rong fu	1
+电子束表面非晶化	dian zi shu biao mian fei jing hua	1
+电子束辐照连续硫化	dian zi shu fu zhao lian xu liu hua	1
+电子空穴复合	dian zi kong xue fu he	1
+电子背散射衍射	dian zi bei san she yan she	1
+电子能量损失谱	dian zi neng liang sun shi pu	1
+电子自旋共振谱	dian zi zi xuan gong zhen pu	1
+电子轰击电弧放电蒸发	dian zi hong ji dian hu fang dian zheng fa	1
+电子隧道效应	dian zi sui dao xiao ying	1
+电子隧道谱法	dian zi sui dao pu fa	1
+电子顺磁共振谱	dian zi shun ci gong zhen pu	1
+电容器用钽	dian rong qi yong tan	1
+电容器用钽丝	dian rong qi yong tan si	1
+电容器纸	dian rong qi zhi	1
+电容电压法	dian rong dian ya fa	1
+电弧离子镀	dian hu li zi du	1
+电弧等离子枪	dian hu deng li zi qiang	1
+电弧蒸发	dian hu zheng fa	1
+电弧钎焊	dian hu qian han	1
+电损耗吸收剂	dian sun hao xi shou ji	1
+电损耗吸波材料	dian sun hao xi bo cai liao	1
+电泳成型	dian yong cheng xing	1
+电活性杂质	dian huo xing za zhi	1
+电流深能级瞬态谱	dian liu shen neng ji shun tai pu	1
+电火花烧结	dian huo hua shao jie	1
+电热玻璃	dian re bo li	1
+电热电阻材料	dian re dian zu cai liao	1
+电熔砖	dian rong zhuan	1
+电爆成形	dian bao cheng xing	1
+电瓷釉	dian ci you	1
+电磁屏蔽复合材料	dian ci ping bi fu he cai liao	1
+电磁屏蔽玻璃	dian ci ping bi bo li	1
+电磁悬浮	dian ci xuan fu	1
+电磁成形	dian ci cheng xing	1
+电磁波吸收涂层	dian ci bo xi shou tu ceng	1
+电磁约束成形	dian ci yue shu cheng xing	1
+电磁纯铁	dian ci chun tie	1
+电缆纸	dian lan zhi	1
+电致伸缩材料	dian zhi shen suo cai liao	1
+电致伸缩系数	dian zhi shen suo xi shu	1
+电致伸缩陶瓷	dian zhi shen suo tao ci	1
+电致发光搪瓷	dian zhi fa guang tang ci	1
+电致变色染料	dian zhi bian se ran liao	1
+电致变色涂层	dian zhi bian se tu ceng	1
+电致变色陶瓷	dian zhi bian se tao ci	1
+电荷转移聚合	dian he zhuan yi ju he	1
+电解渗碳	dian jie shen tan	1
+电解电容器纸	dian jie dian rong qi zhi	1
+电解着色	dian jie zhuo se	1
+电解粉	dian jie fen	1
+电解质陶瓷	dian jie zhi tao ci	1
+电解铁	dian jie tie	1
+电触头材料	dian chu tou cai liao	1
+电迁移	dian qian yi	1
+电镀浴	dian du yu	1
+电镀用阳极镍	dian du yong yang ji nie	1
+电阻加热蒸发	dian zu jia re zheng fa	1
+电阻对焊	dian zu dui han	1
+电阻率允许偏差	dian zu lv yun xu pian cha	1
+电阻率温度系数	dian zu lv wen du xi shu	1
+电阻钎焊	dian zu qian han	1
+界面电子态	jie mian dian zi tai	1
+界面稳定性	jie mian wen ding xing	1
+界面缩聚	jie mian suo ju	1
+界面聚合	jie mian ju he	1
+界面自由能	jie mian zi you neng	1
+疖状腐蚀	jie zhuang fu shi	1
+疲劳失效	pi lao shi xiao	1
+疲劳温升	pi lao wen sheng	1
+疲劳裂纹扩展	pi lao lie wen kuo zhan	1
+疲劳裂纹长大速率	pi lao lie wen zhang da su lv	1
+瘠性原料	ji xing yuan liao	1
+瘤状粉	liu zhuang fen	1
+白云石砖	bai yun shi zhuan	1
+皮克磨耗试验	pi ke mo hao shi yan	1
+皮内反应	pi nei fan ying	1
+皮芯型复合纤维	pi xin xing fu he xian wei	1
+皮质含量	pi zhi han liang	1
+皮革丰满性能	pi ge feng man xing neng	1
+皮革成型性能	pi ge cheng xing xing neng	1
+皮革撕裂强度	pi ge si lie qiang du	1
+皮革松面	pi ge song mian	1
+皮革柔软性能	pi ge rou ruan xing neng	1
+皮革白霜	pi ge bai shuang	1
+皮革管皱	pi ge guan zhou	1
+皮革粒纹	pi ge li wen	1
+皮革粒面伤残	pi ge li mian shang can	1
+皮革肋条纹	pi ge lei tiao wen	1
+皮革裂面	pi ge lie mian	1
+盐干皮	yan gan pi	1
+盐浴热处理	yan yu re chu li	1
+盐湿皮	yan shi pi	1
+盖斯定律	gai si ding lv	1
+目视光学检测	mu shi guang xue jian ce	1
+直拉单晶硅	zhi la dan jing gui	1
+直拉单晶锗	zhi la dan jing zhe	1
+直拉砷化镓单晶	zhi la shen hua jia dan jing	1
+直接凝固成型	zhi jie ning gu cheng xing	1
+直接印刷人造板	zhi jie yin shua ren zao ban	1
+直接纺丝法	zhi jie fang si fa	1
+直接跃迁型半导体材料	zhi jie yue qian xing ban dao ti cai liao	1
+直接还原法	zhi jie huan yuan fa	1
+直接还原炼铁	zhi jie huan yuan lian tie	1
+直流二极型离子镀	zhi liu er ji xing li zi du	1
+直流光电导衰退法	zhi liu guang dian dao shuai tui fa	1
+直流电导机制	zhi liu dian dao ji zhi	1
+直流电弧放电蒸发	zhi liu dian hu fang dian zheng fa	1
+直浇道	zhi jiao dao	1
+直角撕裂强度	zhi jiao si lie qiang du	1
+相似准则	xiang si zhun ze	1
+相关能	xiang guan neng	1
+相分析	xiang fen xi	1
+相分离纺丝	xiang fen li fang si	1
+相变应力	xiang bian ying li	1
+相变强化	xiang bian qiang hua	1
+相变潜热	xiang bian qian re	1
+相变诱发塑性	xiang bian you fa su xing	1
+相变诱发塑性钢	xiang bian you fa su xing gang	1
+相变超塑性	xiang bian chao su xing	1
+相变韧化	xiang bian ren hua	1
+相场动力学模型	xiang chang dong li xue mo xing	1
+相场方法	xiang chang fang fa	1
+相容性条件	xiang rong xing tiao jian	1
+相对分子质量分布	xiang dui fen zi zhi liang fen bu	1
+相对分子质量多分散性	xiang dui fen zi zhi liang duo fen san xing	1
+相对分子质量微分分布	xiang dui fen zi zhi liang wei fen fen bu	1
+相对分子质量累积分布	xiang dui fen zi zhi liang lei ji fen bu	1
+真空冶金	zhen kong ye jin	1
+真空压铸	zhen kong ya zhu	1
+真空吸铸	zhen kong xi zhu	1
+真空循环脱气法	zhen kong xun huan tuo qi fa	1
+真空成型法	zhen kong cheng xing fa	1
+真空抽滤	zhen kong chou lv	1
+真空渗碳	zhen kong shen tan	1
+真空熔浸	zhen kong rong jin	1
+真空熔炼	zhen kong rong lian	1
+真空电子束熔炼	zhen kong dian zi shu rong lian	1
+真空电弧熔炼	zhen kong dian hu rong lian	1
+真空电弧脱气法	zhen kong dian hu tuo qi fa	1
+真空电渣熔炼	zhen kong dian zha rong lian	1
+真空电阻熔炼	zhen kong dian zu rong lian	1
+真空等离子喷涂	zhen kong deng li zi pen tu	1
+真空精炼	zhen kong jing lian	1
+真空脱氧	zhen kong tuo yang	1
+真空脱脂	zhen kong tuo zhi	1
+真空袋成型	zhen kong dai cheng xing	1
+真空辅助渗透成型	zhen kong fu zhu shen tou cheng xing	1
+真空雾化	zhen kong wu hua	1
+眼刺激	yan ci ji	1
+瞬态液相外延	shun tai ye xiang wai yan	1
+矩磁铁氧体	ju ci tie yang ti	1
+短切纤维增强体	duan qie xian wei zeng qiang ti	1
+短期静液压强度	duan qi jing ye ya qiang du	1
+短梁层间剪切强度	duan liang ceng jian jian qie qiang du	1
+短油醇酸树脂	duan you chun suan shu zhi	1
+短程有序参量	duan cheng you xu can liang	1
+短纤维增强体	duan xian wei zeng qiang ti	1
+石墨化退火	shi mo hua tui huo	1
+石墨晶须增强体	shi mo jing xu zeng qiang ti	1
+石墨片岩	shi mo pian yan	1
+石墨球化处理	shi mo qiu hua chu li	1
+石墨结构	shi mo jie gou	1
+石墨钢	shi mo gang	1
+石墨黏土砖	shi mo nian tu zhuan	1
+石棉纤维增强体	shi mian xian wei zeng qiang ti	1
+石榴子石型激光晶体	shi liu zi shi xing ji guang jing ti	1
+石榴子石型结构	shi liu zi shi xing jie gou	1
+石灰碱釉	shi hui jian you	1
+石灰釉	shi hui you	1
+石膏刨花板	shi gao bao hua ban	1
+石膏型	shi gao xing	1
+石膏型铸造	shi gao xing zhu zao	1
+石膏浆初凝	shi gao jiang chu ning	1
+石膏浆终凝	shi gao jiang zhong ning	1
+石膏纸板	shi gao zhi ban	1
+矽青铜	xi qing tong	1
+矾土砖	fan tu zhuan	1
+矿渣刨花板	kuang zha bao hua ban	1
+矿渣微晶玻璃	kuang zha wei jing bo li	1
+矿物光性	kuang wu guang xing	1
+矿物鞣革	kuang wu rou ge	1
+矿用钢	kuang yong gang	1
+矿石浸出	kuang shi jin chu	1
+砌筑水泥	qi zhu shui ni	1
+砷反位缺陷	shen fan wei que xian	1
+砷空位	shen kong wei	1
+硅化物陶瓷	gui hua wu tao ci	1
+硅基半导体材料	gui ji ban dao ti cai liao	1
+硅工艺中的硅晶锭	gui gong yi zhong de gui jing ding	1
+硅氢加成反应	gui qing jia cheng fan ying	1
+硅氮橡胶	gui dan xiang jiao	1
+硅氮烷	gui dan wan	1
+硅烷化活化改性	gui wan hua huo hua gai xing	1
+硅烷水解缩合反应	gui wan shui jie suo he fan ying	1
+硅烷法多晶硅	gui wan fa duo jing gui	1
+硅硼橡胶	gui peng xiang jiao	1
+硅线石族矿物	gui xian shi zu kuang wu	1
+硅线石砖	gui xian shi zhuan	1
+硅藻土砖	gui zao tu zhuan	1
+硅质耐火材料	gui zhi nai huo cai liao	1
+硅酸盐结构单位	gui suan yan jie gou dan wei	1
+硅酸铋晶体	gui suan bi jing ti	1
+硅酸铝耐火纤维制品	gui suan lv nai huo xian wei zhi pin	1
+硅酸镁晶体	gui suan mei jing ti	1
+硅钙铁合金	gui gai tie he jin	1
+硅铬合金	gui ge he jin	1
+硒化铋	xi hua bi	1
+硒化锡	xi hua xi	1
+硫化沉淀	liu hua chen dian	1
+硫化活性剂	liu hua huo xing ji	1
+硫化物陶瓷	liu hua wu tao ci	1
+硫化程度	liu hua cheng du	1
+硫化胶粉	liu hua jiao fen	1
+硫化返原	liu hua fan yuan	1
+硫化迟延剂	liu hua chi yan ji	1
+硫化锌晶体	liu hua xin jing ti	1
+硫印法	liu yin fa	1
+硫磺混凝土	liu huang hun ning tu	1
+硬线钢	ying xian gang	1
+硬组织修复材料	ying zu zhi xiu fu cai liao	1
+硬组织填充材料	ying zu zhi tian chong cai liao	1
+硬质合金拉丝模	ying zhi he jin la si mo	1
+硬质合金钻齿	ying zhi he jin zuan chi	1
+硬质瓷	ying zhi ci	1
+硬质胶	ying zhi jiao	1
+硬质黏土	ying zhi nian tu	1
+硬铅合金	ying qian he jin	1
+硬面材料	ying mian cai liao	1
+确定性模拟方法	que ding xing mo ni fang fa	1
+硼化物陶瓷	peng hua wu tao ci	1
+硼化钛晶须增强体	peng hua tai jing xu zeng qiang ti	1
+硼化钛纤维增强体	peng hua tai xian wei zeng qiang ti	1
+硼化钛颗粒增强体	peng hua tai ke li zeng qiang ti	1
+硼硅酸铝晶须增强体	peng gui suan lv jing xu zeng qiang ti	1
+硼碳化合物超导体	peng tan hua he wu chao dao ti	1
+硼纤维增强体	peng xian wei zeng qiang ti	1
+硼酸铝晶须增强体	peng suan lv jing xu zeng qiang ti	1
+硼酸铯锂晶体	peng suan se li jing ti	1
+硼酸镁晶须增强体	peng suan mei jing xu zeng qiang ti	1
+硼镁铁矿	peng mei tie kuang	1
+碘化法钛	dian hua fa tai	1
+碘酸钾晶体	dian suan jia jing ti	1
+碧玉岩	bi yu yan	1
+碱回收	jian hui shou	1
+碱式硫酸镁晶须增强体	jian shi liu suan mei jing xu zeng qiang ti	1
+碱性渣	jian xing zha	1
+碱激发矿渣胶凝材料	jian ji fa kuang zha jiao ning cai liao	1
+碱热处理活化改性	jian re chu li huo hua gai xing	1
+碲化锑	di hua ti	1
+碲化锡	di hua xi	1
+碲锌镉	di xin ge	1
+碲锡铅	di xi qian	1
+碲镉汞	di ge gong	1
+碳化物弥散强化铜合金	tan hua wu mi san qiang hua tong he jin	1
+碳化物强化高温合金	tan hua wu qiang hua gao wen he jin	1
+碳化物形成元素	tan hua wu xing cheng yuan su	1
+碳化物生成反应	tan hua wu sheng cheng fan ying	1
+碳化物陶瓷	tan hua wu tao ci	1
+碳化硅压敏陶瓷	tan hua gui ya min tao ci	1
+碳化硅晶须增强体	tan hua gui jing xu zeng qiang ti	1
+碳化硅片晶增强体	tan hua gui pian jing zeng qiang ti	1
+碳化硅类吸波材料	tan hua gui lei xi bo cai liao	1
+碳化硅纤维增强体	tan hua gui xian wei zeng qiang ti	1
+碳化硅耐火制品	tan hua gui nai huo zhi pin	1
+碳化硅颗粒增强体	tan hua gui ke li zeng qiang ti	1
+碳化硼控制棒	tan hua peng kong zhi bang	1
+碳化硼晶须增强体	tan hua peng jing xu zeng qiang ti	1
+碳化硼纤维增强体	tan hua peng xian wei zeng qiang ti	1
+碳化硼颗粒增强体	tan hua peng ke li zeng qiang ti	1
+碳化钛颗粒增强体	tan hua tai ke li zeng qiang ti	1
+碳化钨基硬质合金	tan hua wu ji ying zhi he jin	1
+碳化铬基硬质合金	tan hua ge ji ying zhi he jin	1
+碳微球增强体	tan wei qiu zeng qiang ti	1
+碳晶须增强体	tan jing xu zeng qiang ti	1
+碳氮化物基硬质合金	tan dan hua wu ji ying zhi he jin	1
+碳涂层	tan tu ceng	1
+碳热还原	tan re huan yuan	1
+碳纤维增强体	tan xian wei zeng qiang ti	1
+碳纤维表面处理	tan xian wei biao mian chu li	1
+碳纳米管增强体	tan na mi guan zeng qiang ti	1
+碳纳米贮氢材料	tan na mi zhu qing cai liao	1
+碳链聚合物	tan lian ju he wu	1
+磁光晶体	ci guang jing ti	1
+磁力探伤检验	ci li tan shang jian yan	1
+磁场热处理	ci chang re chu li	1
+磁性合金	ci xing he jin	1
+磁性复合材料	ci xing fu he cai liao	1
+磁性橡胶	ci xing xiang jiao	1
+磁性生物材料	ci xing sheng wu cai liao	1
+磁性纤维	ci xing xian wei	1
+磁性薄膜	ci xing bo mo	1
+磁性铝合金	ci xing lv he jin	1
+磁性陶瓷	ci xing tao ci	1
+磁性高分子	ci xing gao fen zi	1
+磁损耗吸收剂	ci sun hao xi shou ji	1
+磁损耗吸波材料	ci sun hao xi bo cai liao	1
+磁控直拉硅单晶	ci kong zhi la gui dan jing	1
+磁晶各向异性	ci jing ge xiang yi xing	1
+磁晶各向异性能	ci jing ge xiang yi xing neng	1
+磁泡材料	ci pao cai liao	1
+磁滞损失	ci zhi sun shi	1
+磁滞损耗	ci zhi sun hao	1
+磁电阻效应	ci dian zu xiao ying	1
+磁电陶瓷	ci dian tao ci	1
+磁盘基片铝合金	ci pan ji pian lv he jin	1
+磁致伸缩材料	ci zhi shen suo cai liao	1
+磁致伸缩系数	ci zhi shen suo xi shu	1
+磁致伸缩镍合金	ci zhi shen suo nie he jin	1
+磁致伸缩陶瓷	ci zhi shen suo tao ci	1
+磨光玻璃	mo guang bo li	1
+磨损试验	mo sun shi yan	1
+磨木浆	mo mu jiang	1
+磨耗指数	mo hao zhi shu	1
+磨耗系数	mo hao xi shu	1
+磷酸三钙生物陶瓷	lin suan san gai sheng wu tao ci	1
+磷酸二氢钾晶体	lin suan er qing jia jing ti	1
+磷酸氧钛钾晶体	lin suan yang tai jia jing ti	1
+磷酸钙基生物陶瓷	lin suan gai ji sheng wu tao ci	1
+磷酸锌水门汀	lin suan xin shui men ting	1
+离子交换纤维	li zi jiao huan xian wei	1
+离子交联聚合物	li zi jiao lian ju he wu	1
+离子刻蚀	li zi ke shi	1
+离子导电性	li zi dao dian xing	1
+离子弛豫极化	li zi chi yu ji hua	1
+离子微探针分析	li zi wei tan zhen fen xi	1
+离子散射分析	li zi san she fen xi	1
+离子束增强沉积	li zi shu zeng qiang chen ji	1
+离子束外延	li zi shu wai yan	1
+离子束掺杂	li zi shu chan za	1
+离子束溅射	li zi shu jian she	1
+离子束表面改性	li zi shu biao mian gai xing	1
+离子束辅助沉积	li zi shu fu zhu chen ji	1
+离子极化	li zi ji hua	1
+离子沟道背散射谱法	li zi gou dao bei san she pu fa	1
+离子注入掺杂	li zi zhu ru chan za	1
+离子渗氮	li zi shen dan	1
+离子渗碳	li zi shen tan	1
+离子轰击热处理	li zi hong ji re chu li	1
+离子辅助沉积	li zi fu zhu chen ji	1
+离心注浆成型	li xin zhu jiang cheng xing	1
+离心浇铸成形	li xin jiao zhu cheng xing	1
+离心铸铁管	li xin zhu tie guan	1
+离心雾化	li xin wu hua	1
+种子纤维	zhong zi xian wei	1
+种子聚合	zhong zi ju he	1
+积木式方法	ji mu shi fang fa	1
+稀土光学玻璃	xi tu guang xue bo li	1
+稀土化学热处理	xi tu hua xue re chu li	1
+稀土硅铁合金	xi tu gui tie he jin	1
+稀土钴永磁合金	xi tu gu yong ci he jin	1
+稀土钴磁体	xi tu gu ci ti	1
+稀土铁合金	xi tu tie he jin	1
+稀土铝合金	xi tu lv he jin	1
+稀土镁硅铁合金	xi tu mei gui tie he jin	1
+稀有分散金属	xi you fen san jin shu	1
+稀有高熔点金属	xi you gao rong dian jin shu	1
+稀磁半导体	xi ci ban dao ti	1
+稳定化不锈钢	wen ding hua bu xiu gang	1
+稳定化热处理	wen ding hua re chu li	1
+稳定化超导线	wen ding hua chao dao xian	1
+稳定生长区	wen ding sheng zhang qu	1
+稳态液相外延	wen tai ye xiang wai yan	1
+稳态燃烧	wen tai ran shao	1
+稳态相分离	wen tai xiang fen li	1
+穆斯堡尔谱法	mu si bao er pu fa	1
+空心圆柱积材	kong xin yuan zhu ji cai	1
+空心型材挤压	kong xin xing cai ji ya	1
+空心微球增强体	kong xin wei qiu zeng qiang ti	1
+空心注浆	kong xin zhu jiang	1
+空心球砖	kong xin qiu zhuan	1
+空心阴极电子枪	kong xin yin ji dian zi qiang	1
+空心阴极离子镀	kong xin yin ji li zi du	1
+空气燃料比	kong qi ran liao bi	1
+空穴导电性	kong xue dao dian xing	1
+空隙率模型	kong xi lv mo xing	1
+穿孔力	chuan kong li	1
+穿晶断裂	chuan jing duan lie	1
+窄淬透性钢	zhai cui tou xing gang	1
+窄禁带半导体材料	zhai jin dai ban dao ti cai liao	1
+立式反应室	li shi fan ying shi	1
+立式挤压	li shi ji ya	1
+立方氧化锆晶体	li fang yang hua gao jing ti	1
+立方氧化锆陶瓷	li fang yang hua gao tao ci	1
+立方氮化硼晶体	li fang dan hua peng jing ti	1
+立方硫化锌结构	li fang liu hua xin jie gou	1
+竖炉直接炼铁	shu lu zhi jie lian tie	1
+端基分析法	duan ji fen xi fa	1
+端淬试验	duan cui shi yan	1
+竹丝板	zhu si ban	1
+竹塑复合材料	zhu su fu he cai liao	1
+竹木复合制品	zhu mu fu he zhi pin	1
+竹材拼花板	zhu cai pin hua ban	1
+竹焦油	zhu jiao you	1
+竹篾层压板	zhu mie ceng ya ban	1
+竹编胶合板	zhu bian jiao he ban	1
+第一法向应力差	di yi fa xiang ying li cha	1
+第二法向应力差	di er fa xiang ying li cha	1
+第二相	di er xiang	1
+第二相聚集长大	di er xiang ju ji zhang da	1
+笼状聚倍半硅氧烷	long zhuang ju bei ban gui yang wan	1
+等效球	deng xiao qiu	1
+等温形变珠光体化处理	deng wen xing bian zhu guang ti hua chu li	1
+等温挤压	deng wen ji ya	1
+等温热机械处理	deng wen re ji xie chu li	1
+等温转变图	deng wen zhuan bian tu	1
+等温锻造	deng wen duan zao	1
+等电子杂质	deng dian zi za zhi	1
+等离子体冶金	deng li zi ti ye jin	1
+等离子体喷涂涂层	deng li zi ti pen tu tu ceng	1
+等离子体辅助外延	deng li zi ti fu zhu wai yan	1
+等离子冷床熔炼	deng li zi leng chuang rong lian	1
+等离子合成法制粉	deng li zi he cheng fa zhi fen	1
+等离子喷枪	deng li zi pen qiang	1
+等离子喷涂钛多孔表面	deng li zi pen tu tai duo kong biao mian	1
+等离子弧喷焊	deng li zi hu pen han	1
+等离子弧焊	deng li zi hu han	1
+等离子源离子注入	deng li zi yuan li zi zhu ru	1
+等离子熔融还原	deng li zi rong rong huan yuan	1
+等离子雾化	deng li zi wu hua	1
+等规聚丙烯	deng gui ju bing xi	1
+等轴晶	deng zhou jing	1
+等轴晶组织	deng zhou jing zu zhi	1
+等轴晶铸造高温合金	deng zhou jing zhu zao gao wen he jin	1
+等轴状铁素体	deng zhou zhuang tie su ti	1
+等通道转角挤压	deng tong dao zhuan jiao ji ya	1
+等静压制	deng jing ya zhi	1
+筏排化	fa pai hua	1
+筛分析	shai fen xi	1
+简支梁冲击强度	jian zhi liang chong ji qiang du	1
+管孔式	guan kong shi	1
+管式法	guan shi fa	1
+管材冷拔	guan cai leng ba	1
+管材挤压	guan cai ji ya	1
+管材轧制	guan cai zha zhi	1
+箱式渗碳法	xiang shi shen tan fa	1
+箱式退火	xiang shi tui huo	1
+米德马模型	mi de ma mo xing	1
+类晶结构	lei jing jie gou	1
+类金刚石碳膜	lei jin gang shi tan mo	1
+类骨磷灰石	lei gu lin hui shi	1
+粉体分散剂	fen ti fen san ji	1
+粉体包覆技术	fen ti bao fu ji shu	1
+粉体表面修饰	fen ti biao mian xiu shi	1
+粉末光散射法	fen mo guang san she fa	1
+粉末冶金镍基高温合金	fen mo ye jin nie ji gao wen he jin	1
+粉末冶金高温合金	fen mo ye jin gao wen he jin	1
+粉末冶金高速钢	fen mo ye jin gao su gang	1
+粉末压缩性	fen mo ya suo xing	1
+粉末套管法	fen mo tao guan fa	1
+粉末成形性	fen mo cheng xing xing	1
+粉末挤压	fen mo ji ya	1
+粉末掺杂剂	fen mo chan za ji	1
+粉末模锻	fen mo mu duan	1
+粉末法预浸料	fen mo fa yu jin liao	1
+粉末注射成形	fen mo zhu she cheng xing	1
+粉末烧结	fen mo shao jie	1
+粉末熔化法	fen mo rong hua fa	1
+粉末轧制	fen mo zha zhi	1
+粉末黏结剂	fen mo nian jie ji	1
+粉石英	fen shi ying	1
+粉碎粉	fen sui fen	1
+粒状粉	li zhuang fen	1
+粗晶环	cu jing huan	1
+粗晶硬质合金	cu jing ying zhi he jin	1
+粗珠光体	cu zhu guang ti	1
+精密电阻合金	jing mi dian zu he jin	1
+糊状凝固	hu zhuang ning gu	1
+糊状胶黏剂	hu zhuang jiao nian ji	1
+糠脲树脂	kang niao shu zhi	1
+糠酮树脂	kang tong shu zhi	1
+糠醇树脂	kang chun shu zhi	1
+系统毒性	xi tong du xing	1
+紫外光固化涂料	zi wai guang gu hua tu liao	1
+紫外光电子能谱法	zi wai guang dian zi neng pu fa	1
+紫外透过石英玻璃	zi wai tou guo shi ying bo li	1
+紫外高透过光学玻璃	zi wai gao tou guo guang xue bo li	1
+红外光学用锗	hong wai guang xue yong zhe	1
+红外光谱法	hong wai guang pu fa	1
+红外吸收光谱	hong wai xi shou guang pu	1
+红外散射缺陷	hong wai san she que xian	1
+红外激光玻璃	hong wai ji guang bo li	1
+红外用半导体材料	hong wai yong ban dao ti cai liao	1
+红外线干燥	hong wai xian gan zao	1
+红外辐射涂层	hong wai fu she tu ceng	1
+红外透过石英玻璃	hong wai tou guo shi ying bo li	1
+红外陶瓷	hong wai tao ci	1
+红外隐身复合材料	hong wai yin shen fu he cai liao	1
+红外隐身材料	hong wai yin shen cai liao	1
+纤维体积含量	xian wei ti ji han liang	1
+纤维分离	xian wei fen li	1
+纤维分离度	xian wei fen li du	1
+纤维分级	xian wei fen ji	1
+纤维可压缩性	xian wei ke ya suo xing	1
+纤维增强体	xian wei zeng qiang ti	1
+纤维增强水泥复合材料	xian wei zeng qiang shui ni fu he cai liao	1
+纤维增强混凝土	xian wei zeng qiang hun ning tu	1
+纤维增强钛合金	xian wei zeng qiang tai he jin	1
+纤维帚化	xian wei zhou hua	1
+纤维晶	xian wei jing	1
+纤维板后处理	xian wei ban hou chu li	1
+纤维状活性炭	xian wei zhuang huo xing tan	1
+纤维状粉	xian wei zhuang fen	1
+纤维筛分值	xian wei shai fen zhi	1
+纤维粗度	xian wei cu du	1
+纤维素型焊条	xian wei su xing han tiao	1
+纤维素结晶度	xian wei su jie jing du	1
+纤维表面改性	xian wei biao mian gai xing	1
+纤维间质	xian wei jian zhi	1
+纤维面板	xian wei mian ban	1
+纤维预制体	xian wei yu zhi ti	1
+纳米人工骨	na mi ren gong gu	1
+纳米吸收剂	na mi xi shou ji	1
+纳米吸波薄膜	na mi xi bo bo mo	1
+纳米复合支架	na mi fu he zhi jia	1
+纳米晶硬质合金	na mi jing ying zhi he jin	1
+纳米晶软磁合金	na mi jing ruan ci he jin	1
+纳米晶金属	na mi jing jin shu	1
+纳米生物材料	na mi sheng wu cai liao	1
+纳米硅太阳能电池	na mi gui tai yang neng dian chi	1
+纳米粉	na mi fen	1
+纳观尺度	na guan chi du	1
+纸张亮度	zhi zhang liang du	1
+纸张光泽度	zhi zhang guang ze du	1
+纸张定量	zhi zhang ding liang	1
+纸张尘埃	zhi zhang chen ai	1
+纸张平滑度	zhi zhang ping hua du	1
+纸张拉毛	zhi zhang la mao	1
+纸张松厚度	zhi zhang song hou du	1
+纸张灰分	zhi zhang hui fen	1
+纸张紧度	zhi zhang jin du	1
+纸张绝干物含量	zhi zhang jue gan wu han liang	1
+纸张耐折度	zhi zhang nai zhe du	1
+纸张耐破度	zhi zhang nai po du	1
+纸张透气度	zhi zhang tou qi du	1
+纸浆卡帕值	zhi jiang ka pa zhi	1
+纺丝原液	fang si yuan ye	1
+纺丝牵伸比	fang si qian shen bi	1
+纺丝甬道	fang si yong dao	1
+线型聚合物	xian xing ju he wu	1
+线性厚度变化	xian xing hou du bian hua	1
+线性摩擦焊	xian xing mo ca han	1
+线性黏弹性	xian xing nian tan xing	1
+线材拉拔	xian cai la ba	1
+线长大速度	xian zhang da su du	1
+组元空位	zu yuan kong wei	1
+组合烧结	zu he shao jie	1
+组织工程支架	zu zhi gong cheng zhi jia	1
+组织构建与修复	zu zhi gou jian yu xiu fu	1
+组织相容性材料	zu zhi xiang rong xing cai liao	1
+组织结构敏感性能	zu zhi jie gou min gan xing neng	1
+组织诱导性材料	zu zhi you dao xing cai liao	1
+组芯造型	zu xin zao xing	1
+细化剂	xi hua ji	1
+细晶岩	xi jing yan	1
+细晶硬质合金	xi jing ying zhi he jin	1
+细晶铸造高温合金	xi jing zhu zao gao wen he jin	1
+细杂皮	xi za pi	1
+细珠光体	xi zhu guang ti	1
+细胞亲和性	xi bao qin he xing	1
+细胞诱导	xi bao you dao	1
+细菌降解	xi jun jiang jie	1
+织物增强体	zhi wu zeng qiang ti	1
+终点控制	zhong dian kong zhi	1
+终锻模槽	zhong duan mu cao	1
+经皮器件	jing pi qi jian	1
+经验势函数	jing yan shi han shu	1
+结合胶	jie he jiao	1
+结晶器液面控制	jie jing qi ye mian kong zhi	1
+结晶温度区间	jie jing wen du qu jian	1
+结晶界面	jie jing jie mian	1
+结晶聚合物	jie jing ju he wu	1
+结晶釉	jie jing you	1
+结晶雨	jie jing yu	1
+结构人造板	jie gou ren zao ban	1
+结构复合材料	jie gou fu he cai liao	1
+结构胶黏剂	jie gou jiao nian ji	1
+结构起伏	jie gou qi fu	1
+结构阻尼复合材料	jie gou zu ni fu he cai liao	1
+结构隐身复合材料	jie gou yin shen fu he cai liao	1
+结石收集器	jie shi shou ji qi	1
+绝对稳定性	jue dui wen ding xing	1
+绝热变形	jue re bian xing	1
+绝热燃烧温度	jue re ran shao wen du	1
+绝缘体上硅	jue yuan ti shang gui	1
+绝缘复合材料	jue yuan fu he cai liao	1
+绝缘磁体	jue yuan ci ti	1
+统计线团	tong ji xian tuan	1
+绢云母片岩	juan yun mu pian yan	1
+绢云母质瓷	juan yun mu zhi ci	1
+维加洛合金	wei jia luo he jin	1
+维卡软化温度	wei ka ruan hua wen du	1
+维管形成层	wei guan xing cheng ceng	1
+缔合聚合物	di he ju he wu	1
+编织导体	bian zhi dao ti	1
+缝隙浇口	feng xi jiao kou	1
+缩合型硅橡胶	suo he xing gui xiang jiao	1
+缺口敏感性	que kou min gan xing	1
+网状层	wang zhuang ceng	1
+网状渗碳体	wang zhuang shen tan ti	1
+网络聚合物	wang luo ju he wu	1
+置换固溶体	zhi huan gu rong ti	1
+置换固溶强化	zhi huan gu rong qiang hua	1
+置换沉淀	zhi huan chen dian	1
+羟基硅油	qiang ji gui you	1
+羟基磷灰石涂层	qiang ji lin hui shi tu ceng	1
+羧基丁腈胶乳	suo ji ding jing jiao ru	1
+羧基丁苯橡胶胶乳	suo ji ding ben xiang jiao jiao ru	1
+羧基氯丁橡胶	suo ji lv ding xiang jiao	1
+羧胺胶乳	suo an jiao ru	1
+羰基法	tang ji fa	1
+羰基粉	tang ji fen	1
+羰基铁吸收剂	tang ji tie xi shou ji	1
+翘曲度	qiao qu du	1
+老化性能变化率	lao hua xing neng bian hua lv	1
+老化性能试验	lao hua xing neng shi yan	1
+耐候胶合板	nai hou jiao he ban	1
+耐冲击工具钢	nai chong ji gong ju gang	1
+耐冲蚀性	nai chong shi xing	1
+耐回火性	nai hui huo xing	1
+耐晒坚牢度	nai shai jian lao du	1
+耐气蚀钢	nai qi shi gang	1
+耐洗性能	nai xi xing neng	1
+耐海水腐蚀钢	nai hai shui fu shi gang	1
+耐液态金属腐蚀不锈钢	nai ye tai jin shu fu shi bu xiu gang	1
+耐湿胶合板	nai shi jiao he ban	1
+耐火喷补料	nai huo pen bu liao	1
+耐火投射料	nai huo tou she liao	1
+耐火捣打料	nai huo dao da liao	1
+耐火混凝土	nai huo hun ning tu	1
+耐火纤维制品	nai huo xian wei zhi pin	1
+耐火纤维喷涂料	nai huo xian wei pen tu liao	1
+耐火纤维毡	nai huo xian wei zhan	1
+耐火纤维毯	nai huo xian wei tan	1
+耐火钢	nai huo gang	1
+耐热弹簧钢	nai re tan huang gang	1
+耐热混凝土	nai re hun ning tu	1
+耐热钽合金	nai re tan he jin	1
+耐热铝合金	nai re lv he jin	1
+耐热铸造钛合金	nai re zhu zao tai he jin	1
+耐热铸钢	nai re zhu gang	1
+耐热铸铁	nai re zhu tie	1
+耐热镁合金	nai re mei he jin	1
+耐环境应力开裂	nai huan jing ying li kai lie	1
+耐碱耐火浇注料	nai jian nai huo jiao zhu liao	1
+耐磨耐蚀高温合金	nai mo nai shi gao wen he jin	1
+耐磨铜合金	nai mo tong he jin	1
+耐磨铸钢	nai mo zhu gang	1
+耐磨锌合金	nai mo xin he jin	1
+耐腐蚀型热双金属	nai fu shi xing re shuang jin shu	1
+耐蚀金属间化合物	nai shi jin shu jian hua he wu	1
+耐蚀钛合金	nai shi tai he jin	1
+耐蚀钢	nai shi gang	1
+耐蚀钽合金	nai shi tan he jin	1
+耐蚀铅合金	nai shi qian he jin	1
+耐蚀铜合金	nai shi tong he jin	1
+耐蚀铸钢	nai shi zhu gang	1
+耐蚀铸铁	nai shi zhu tie	1
+耐蚀锆合金	nai shi gao he jin	1
+耐蚀镁合金	nai shi mei he jin	1
+耐蚀镍合金	nai shi nie he jin	1
+耐辐照光学玻璃	nai fu zhao guang xue bo li	1
+耐酸耐火浇注料	nai suan nai huo jiao zhu liao	1
+耐高温纤维	nai gao wen xian wei	1
+耗尽层	hao jin ceng	1
+聚丙烯基复合材料	ju bing xi ji fu he cai liao	1
+聚丙烯纤维增强体	ju bing xi xian wei zeng qiang ti	1
+聚丙烯腈预氧化纤维	ju bing xi jing yu yang hua xian wei	1
+聚丙烯酸酯橡胶	ju bing xi suan zhi xiang jiao	1
+聚丙烯酸酯纤维	ju bing xi suan zhi xian wei	1
+聚乙烯醇纤维	ju yi xi chun xian wei	1
+聚倍半硅氧烷	ju bei ban gui yang wan	1
+聚偏二氯乙烯	ju pian er lv yi xi	1
+聚变堆冷却剂材料	ju bian dui leng que ji cai liao	1
+聚变堆材料	ju bian dui cai liao	1
+聚变堆用磁体材料	ju bian dui yong ci ti cai liao	1
+聚变堆用超导材料	ju bian dui yong chao dao cai liao	1
+聚变堆绝缘材料	ju bian dui jue yuan cai liao	1
+聚合物共混物	ju he wu gong hun wu	1
+聚合物加工	ju he wu jia gong	1
+聚合物半导体材料	ju he wu ban dao ti cai liao	1
+聚合物浸渍混凝土	ju he wu jin zi hun ning tu	1
+聚合物混凝土	ju he wu hun ning tu	1
+聚合物电致发光材料	ju he wu dian zhi fa guang cai liao	1
+聚四氟乙烯基复合材料	ju si fu yi xi ji fu he cai liao	1
+聚四氟乙烯纤维	ju si fu yi xi xian wei	1
+聚四氟乙烯纤维增强体	ju si fu yi xi xian wei zeng qiang ti	1
+聚对羟基苯甲酸	ju dui qiang ji ben jia suan	1
+聚对苯二甲酸丙二酯	ju dui ben er jia suan bing er zhi	1
+聚对苯二甲酸乙二酯	ju dui ben er jia suan yi er zhi	1
+聚已内酯	ju yi nei zhi	1
+聚异丁烯橡胶	ju yi ding xi xiang jiao	1
+聚异戊二烯橡胶	ju yi wu er xi xiang jiao	1
+聚氨酯树脂基复合材料	ju an zhi shu zhi ji fu he cai liao	1
+聚氨酯胶黏剂	ju an zhi jiao nian ji	1
+聚氯乙烯基复合材料	ju lv yi xi ji fu he cai liao	1
+聚氯乙烯糊	ju lv yi xi hu	1
+聚烯烃型热塑性弹性体	ju xi ting xing re su xing tan xing ti	1
+聚烯烃纤维	ju xi ting xian wei	1
+聚烯烃纤维增强体	ju xi ting xian wei zeng qiang ti	1
+聚甲醛树脂基复合材料	ju jia quan shu zhi ji fu he cai liao	1
+聚砜基复合材料	ju feng ji fu he cai liao	1
+聚硅氮烷	ju gui dan wan	1
+聚硅烷	ju gui wan	1
+聚硅碳烷	ju gui tan wan	1
+聚缩醛纤维	ju suo quan xian wei	1
+聚芳杂环纤维增强体	ju fang za huan xian wei zeng qiang ti	1
+聚芳砜	ju fang feng	1
+聚芳酯纤维增强体	ju fang zhi xian wei zeng qiang ti	1
+聚芳酰胺浆粕增强体	ju fang xian an jiang po zeng qiang ti	1
+聚芳酰胺纤维增强体	ju fang xian an xian wei zeng qiang ti	1
+聚芳醚酮	ju fang mi tong	1
+聚芳醚酮基复合材料	ju fang mi tong ji fu he cai liao	1
+聚苯乙烯纤维	ju ben yi xi xian wei	1
+聚苯并咪唑	ju ben bing mi zuo	1
+聚苯并咪唑基复合材料	ju ben bing mi zuo ji fu he cai liao	1
+聚苯并咪唑酰亚胺	ju ben bing mi zuo xian ya an	1
+聚苯并噻唑	ju ben bing sai zuo	1
+聚苯并噻唑纤维增强体	ju ben bing sai zuo xian wei zeng qiang ti	1
+聚苯硫醚基复合材料	ju ben liu mi ji fu he cai liao	1
+聚邻苯二甲酸二烯丙酯	ju lin ben er jia suan er xi bing zhi	1
+聚酚醛纤维增强体	ju fen quan xian wei zeng qiang ti	1
+聚酯型热塑性弹性体	ju zhi xing re su xing tan xing ti	1
+聚酯涂料	ju zhi tu liao	1
+聚酯酰亚胺	ju zhi xian ya an	1
+聚酰亚胺泡沫塑料	ju xian ya an pao mo su liao	1
+聚酰亚胺纤维增强体	ju xian ya an xian wei zeng qiang ti	1
+聚酰亚胺胶黏剂	ju xian ya an jiao nian ji	1
+聚酰胺酰亚胺	ju xian an xian ya an	1
+聚酰胺酰亚胺纤维	ju xian an xian ya an xian wei	1
+聚醚改性硅油	ju mi gai xing gui you	1
+聚醚砜基复合材料	ju mi feng ji fu he cai liao	1
+聚醚砜酮	ju mi feng tong	1
+聚醚酮	ju mi tong	1
+聚醚酮酮	ju mi tong tong	1
+聚醚酮醚酮酮	ju mi tong mi tong tong	1
+聚醚酯弹性纤维	ju mi zhi tan xing xian wei	1
+聚醚酰亚胺	ju mi xian ya an	1
+聚醚醚酮纤维增强体	ju mi mi tong xian wei zeng qiang ti	1
+聚醚醚酮酮	ju mi mi tong tong	1
+聚间苯二甲酸二烯丙酯	ju jian ben er jia suan er xi bing zhi	1
+肖克莱不全位错	xiao ke lai bu quan wei cuo	1
+肖特基势垒	xiao te ji shi lei	1
+肖特基势垒光电二极管	xiao te ji shi lei guang dian er ji guan	1
+胎釉中间层	tai you zhong jian ceng	1
+胞状界面	bao zhuang jie mian	1
+胞状结构	bao zhuang jie gou	1
+胞间道	bao jian dao	1
+胶合板分层	jiao he ban fen ceng	1
+胶合板组坯	jiao he ban zu pi	1
+胶合板预压	jiao he ban yu ya	1
+胶合板鼓泡	jiao he ban gu pao	1
+胶态成型	jiao tai cheng xing	1
+胶态注射成型	jiao tai zhu she cheng xing	1
+胶接体系	jiao jie ti xi	1
+胶接接头	jiao jie jie tou	1
+胶版印刷纸	jiao ban yin shua zhi	1
+能量释放速率	neng liang shi fang su lv	1
+脆性断口	cui xing duan kou	1
+脉冲搅拌法	mai chong jiao ban fa	1
+脉冲氩弧焊	mai chong ya hu han	1
+脉冲注入	mai chong zhu ru	1
+脉冲激光沉积	mai chong ji guang chen ji	1
+脉冲激光焊	mai chong ji guang han	1
+脉冲磁控溅射	mai chong ci kong jian she	1
+脉冲释放	mai chong shi fang	1
+脉冲阳极氧化	mai chong yang ji yang hua	1
+脉石英	mai shi ying	1
+脊形波导激光二极管	ji xing bo dao ji guang er ji guan	1
+脊柱矫形材料	ji zhu jiao xing cai liao	1
+脏超导体	zang chao dao ti	1
+脱氢退火	tuo qing tui huo	1
+脱溶序列	tuo rong xu lie	1
+脱皮挤压	tuo pi ji ya	1
+脱碳深度	tuo tan shen du	1
+脱碳组织	tuo tan zu zhi	1
+脱箱造型	tuo xiang zao xing	1
+脱细胞支架	tuo xi bao zhi jia	1
+脲三聚氰胺甲醛树脂	niao san ju qing an jia quan shu zhi	1
+脲甲醛树脂基复合材料	niao jia quan shu zhi ji fu he cai liao	1
+脲甲醛泡沫塑料	niao jia quan pao mo su liao	1
+脲甲醛胶黏剂	niao jia quan jiao nian ji	1
+腈硅橡胶	jing gui xiang jiao	1
+腐蚀坑	fu shi keng	1
+腐蚀电位	fu shi dian wei	1
+腐蚀电位序	fu shi dian wei xu	1
+腐蚀疲劳	fu shi pi lao	1
+膜反应器	mo fan ying qi	1
+膜渗透法	mo shen tou fa	1
+膜状胶黏剂	mo zhuang jiao nian ji	1
+膜蒸馏	mo zheng liu	1
+膨胀性流体	peng zhang xing liu ti	1
+膨胀计法	peng zhang ji fa	1
+自交联	zi jiao lian	1
+自保护焊丝	zi bao hu han si	1
+自催化反应	zi cui hua fan ying	1
+自冷淬火	zi leng cui huo	1
+自凝型义齿基托树脂	zi ning xing yi chi ji tuo shu zhi	1
+自发过程	zi fa guo cheng	1
+自回火	zi hui huo	1
+自旋二极管	zi xuan er ji guan	1
+自旋晶体管	zi xuan jing ti guan	1
+自旋玻璃	zi xuan bo li	1
+自旋量子态	zi xuan liang zi tai	1
+自洁搪瓷	zi jie tang ci	1
+自流耐火浇注料	zi liu nai huo jiao zhu liao	1
+自然储存老化	zi ran chu cun lao hua	1
+自熔性合金喷涂粉末	zi rong xing he jin pen tu fen mo	1
+自由基共聚合	zi you ji gong ju he	1
+自由基引发剂	zi you ji yin fa ji	1
+自由衰减振动法	zi you shuai jian zhen dong fa	1
+自由连结链	zi you lian jie lian	1
+自由非晶相	zi you fei jing xiang	1
+自硬砂	zi ying sha	1
+自硬砂造型	zi ying sha zao xing	1
+自粘性	zi zhan xing	1
+自组织生长	zi zu zhi sheng zhang	1
+自组装生长	zi zu zhuang sheng zhang	1
+自组装系统	zi zu zhuang xi tong	1
+自聚焦现象	zi ju jiao xian xiang	1
+自膨胀式支架	zi peng zhang shi zhi jia	1
+自蔓延燃烧反应法	zi man yan ran shao fan ying fa	1
+自蔓延高温燃烧合成法	zi man yan gao wen ran shao he cheng fa	1
+自调节药物释放系统	zi tiao jie yao wu shi fang xi tong	1
+自钎剂钎料	zi qian ji qian liao	1
+致冷电堆	zhi leng dian dui	1
+致宽效应	zhi kuan xiao ying	1
+致密氧化铬砖	zhi mi yang hua ge zhuan	1
+船用钢	chuan yong gang	1
+良溶剂	liang rong ji	1
+色散本领	se san ben ling	1
+艺术搪瓷	yi shu tang ci	1
+芯板离缝	xin ban li feng	1
+芯棒扩孔	xin bang kuo kong	1
+芯棒拉管	xin bang la guan	1
+花样孔材	hua yang kong cai	1
+芳香族聚酰胺	fang xiang zu ju xian an	1
+苯乙烯类热塑性弹性体	ben yi xi lei re su xing tan xing ti	1
+苯撑硅橡胶	ben cheng gui xiang jiao	1
+茂金属催化剂	mao jin shu cui hua ji	1
+范德瓦尔斯键	fan de wa er si jian	1
+荧光分析	ying guang fen xi	1
+荧光图电影摄影术	ying guang tu dian ying she ying shu	1
+荧光能量转换效率	ying guang neng liang zhuan huan xiao lv	1
+荧光转换效率	ying guang zhuan huan xiao lv	1
+药物控释材料	yao wu kong shi cai liao	1
+药物缓释材料	yao wu huan shi cai liao	1
+莫来石晶须增强体	mo lai shi jing xu zeng qiang ti	1
+莫来石耐火浇注料	mo lai shi nai huo jiao zhu liao	1
+莫来石耐火纤维制品	mo lai shi nai huo xian wei zhi pin	1
+菱锌矿	ling xin kuang	1
+萃取冶金学	cui qu ye jin xue	1
+萃取复型	cui qu fu xing	1
+萤石型结构	ying shi xing jie gou	1
+蒙特卡罗法	meng te ka luo fa	1
+蒸气压渗透法	zheng qi ya shen tou fa	1
+蒸气氧脱碳法	zheng qi yang tuo tan fa	1
+蒸气浴拉伸	zheng qi yu la shen	1
+蓄光材料	xu guang cai liao	1
+蓄热纤维	xu re xian wei	1
+蓄电池铅合金	xu dian chi qian he jin	1
+蓝宝石上硅	lan bao shi shang gui	1
+薄膜巨磁电阻材料	bo mo ju ci dian zu cai liao	1
+薄膜熔体拉伸黏度	bo mo rong ti la shen nian du	1
+薄膜电阻材料	bo mo dian zu cai liao	1
+蛭石砖	zhi shi zhuan	1
+蜂窝夹层复合材料	feng wo jia ceng fu he cai liao	1
+螯合聚合物	ao he ju he wu	1
+蠕化剂	ru hua ji	1
+蠕变数据外推法	ru bian shu ju wai tui fa	1
+蠕变断裂	ru bian duan lie	1
+蠕变柔量	ru bian rou liang	1
+蠕变脆性	ru bian cui xing	1
+蠕变试验	ru bian shi yan	1
+蠕变速率	ru bian su lv	1
+行星轧制	xing xing zha zhi	1
+补体抑制能力	bu ti yi zhi neng li	1
+补体活化能力	bu ti huo hua neng li	1
+补偿掺杂	bu chang chan za	1
+补偿电阻材料	bu chang dian zu cai liao	1
+表面应力	biao mian ying li	1
+表面弛豫	biao mian chi yu	1
+表面微缺陷	biao mian wei que xian	1
+表面改性纤维	biao mian gai xing xian wei	1
+表面机械强化	biao mian ji xie qiang hua	1
+表面生物化	biao mian sheng wu hua	1
+表面生物活化	biao mian sheng wu huo hua	1
+表面电子态	biao mian dian zi tai	1
+表面电阻系数	biao mian dian zu xi shu	1
+表面研磨	biao mian yan mo	1
+表面硬化钢	biao mian ying hua gang	1
+表面等离子体聚合	biao mian deng li zi ti ju he	1
+表面纳米化	biao mian na mi hua	1
+表面织构	biao mian zhi gou	1
+表面织构主方向	biao mian zhi gou zhu fang xiang	1
+表面膜结合强度测试	biao mian mo jie he qiang du ce shi	1
+表面覆盖率	biao mian fu gai lv	1
+表面金属化	biao mian jin shu hua	1
+表面降解	biao mian jiang jie	1
+表面黏附系数	biao mian nian fu xi shu	1
+袋压成型	dai ya cheng xing	1
+被动靶向药物释放系统	bei dong ba xiang yao wu shi fang xi tong	1
+裂化气	lie hua qi	1
+裂变核燃料	lie bian he ran liao	1
+裂纹应力场	lie wen ying li chang	1
+裂纹形核	lie wen xing he	1
+裂纹扩展动力	lie wen kuo zhan dong li	1
+裂纹扩展速率	lie wen kuo zhan su lv	1
+裂纹扩展阻力	lie wen kuo zhan zu li	1
+裂纹敏感性	lie wen min gan xing	1
+裂纹釉	lie wen you	1
+裂纹顶端张开位移	lie wen ding duan zhang kai wei yi	1
+装填系数	zhuang tian xi shu	1
+装甲复合材料	zhuang jia fu he cai liao	1
+装饰单板覆面人造板	zhuang shi dan ban fu mian ren zao ban	1
+装饰搪瓷	zhuang shi tang ci	1
+装饰铜合金	zhuang shi tong he jin	1
+裤形撕裂强度	ku xing si lie qiang du	1
+裸硫化	luo liu hua	1
+西门子法多晶硅	xi men zi fa duo jing gui	1
+规则共晶体	gui ze gong jing ti	1
+规则状粉	gui ze zhuang fen	1
+角状粉	jiao zhuang fen	1
+角闪石岩	jiao shan shi yan	1
+角闪石类硅酸盐结构	jiao shan shi lei gui suan yan jie gou	1
+解理断裂	jie li duan lie	1
+触变性流体	chu bian xing liu ti	1
+触变成形	chu bian cheng xing	1
+计算机断层扫描术	ji suan ji duan ceng sao miao shu	1
+证券纸	zheng quan zhi	1
+诺梅克斯	nuo mei ke si	1
+调制掺杂	tiao zhi chan za	1
+调压铸造	tiao ya zhu zao	1
+负偏析	fu pian xi	1
+负温度系数热敏陶瓷	fu wen du xi shu re min tao ci	1
+负相关能	fu xiang guan neng	1
+负离子配位多面体	fu li zi pei wei duo mian ti	1
+质子照相术	zhi zi zhao xiang shu	1
+质量燃烧速率	zhi liang ran shao su lv	1
+质量输运方程	zhi liang shu yun fang cheng	1
+质量输运限制生长	zhi liang shu yun xian zhi sheng zhang	1
+贮库型药物释放系统	zhu ku xing yao wu shi fang xi tong	1
+贮氢合金	zhu qing he jin	1
+贮氢材料	zhu qing cai liao	1
+贴胶压延	tie jiao ya yan	1
+贴膜玻璃	tie mo bo li	1
+贵金属化合物	gui jin shu hua he wu	1
+贵金属器皿材料	gui jin shu qi min cai liao	1
+贵金属复合材料	gui jin shu fu he cai liao	1
+贵金属引线材料	gui jin shu yin xian cai liao	1
+贵金属弹性材料	gui jin shu tan xing cai liao	1
+贵金属浆料	gui jin shu jiang liao	1
+贵金属测温材料	gui jin shu ce wen cai liao	1
+贵金属烧结材料	gui jin shu shao jie cai liao	1
+贵金属电极材料	gui jin shu dian ji cai liao	1
+贵金属电阻材料	gui jin shu dian zu cai liao	1
+贵金属磁性材料	gui jin shu ci xing cai liao	1
+贵金属药物	gui jin shu yao wu	1
+贵金属蒸发材料	gui jin shu zheng fa cai liao	1
+贵金属钎料	gui jin shu qian liao	1
+贵金属靶材	gui jin shu ba cai	1
+费米能级	fei mi neng ji	1
+赛隆结合刚玉制品	sai long jie he gang yu zhi pin	1
+赛隆结合碳化硅制品	sai long jie he tan hua gui zhi pin	1
+赛隆陶瓷	sai long tao ci	1
+赵氏硬度	zhao shi ying du	1
+起搏电极	qi bo dian ji	1
+超临界干燥	chao lin jie gan zao	1
+超临界萃取脱脂	chao lin jie cui qu tuo zhi	1
+超位错	chao wei cuo	1
+超低碳不锈钢	chao di tan bu xiu gang	1
+超低膨胀微晶玻璃	chao di peng zhang wei jing bo li	1
+超固相线烧结	chao gu xiang xian shao jie	1
+超塑性失稳	chao su xing shi wen	1
+超塑性成形	chao su xing cheng xing	1
+超塑性能指标	chao su xing neng zhi biao	1
+超塑性钢	chao su xing gang	1
+超塑锌合金	chao su xin he jin	1
+超声振动雾化	chao sheng zhen dong wu hua	1
+超声气体雾化	chao sheng qi ti wu hua	1
+超声波滚压	chao sheng bo gun ya	1
+超声波焊	chao sheng bo han	1
+超声粉碎法	chao sheng fen sui fa	1
+超导元素	chao dao yuan su	1
+超导复合材料	chao dao fu he cai liao	1
+超导膜	chao dao mo	1
+超巨磁电阻效应	chao ju ci dian zu xiao ying	1
+超支化聚合物	chao zhi hua ju he wu	1
+超洁净钢	chao jie jing gang	1
+超深冲钢	chao shen chong gang	1
+超深冲钢板	chao shen chong gang ban	1
+超混杂复合材料	chao hun za fu he cai liao	1
+超电位	chao dian wei	1
+超硬晶体	chao ying jing ti	1
+超硬铝	chao ying lv	1
+超硬陶瓷	chao ying tao ci	1
+超硬高速钢	chao ying gao su gang	1
+超离心沉降平衡法	chao li xin chen jiang ping heng fa	1
+超离心沉降速度法	chao li xin chen jiang su du fa	1
+超细晶粒硬质合金	chao xi jing li ying zhi he jin	1
+超细晶钢	chao xi jing gang	1
+超细银粉	chao xi yin fen	1
+超辐射发光二极管	chao fu she fa guang er ji guan	1
+超重力凝固	chao zhong li ning gu	1
+超音速等离子喷涂	chao yin su deng li zi pen tu	1
+超顺磁性	chao shun ci xing	1
+超高亮度发光二极管	chao gao liang du fa guang er ji guan	1
+超高压水雾化	chao gao ya shui wu hua	1
+超高强钛合金	chao gao qiang tai he jin	1
+超高纯度不锈钢	chao gao chun du bu xiu gang	1
+路径相关性	lu jing xiang guan xing	1
+跳跃电导	tiao yue dian dao	1
+轧制力矩	zha zhi li ju	1
+轧制功率	zha zhi gong lv	1
+转炉钢	zhuan lu gang	1
+转移弧	zhuan yi hu	1
+转鼓试验	zhuan gu shi yan	1
+软磁性复合材料	ruan ci xing fu he cai liao	1
+软组织修复材料	ruan zu zhi xiu fu cai liao	1
+软组织填充材料	ruan zu zhi tian chong cai liao	1
+软聚氯乙烯	ruan ju lv yi xi	1
+软锰矿	ruan meng kuang	1
+轴分布图	zhou fen bu tu	1
+轴承腐蚀	zhou cheng fu shi	1
+轴承青铜	zhou cheng qing tong	1
+轻型印刷纸	qing xing yin shua zhi	1
+轻水堆燃料组件	qing shui dui ran liao zu jian	1
+轻质耐火材料	qing zhi nai huo cai liao	1
+轻质耐火浇注料	qing zhi nai huo jiao zhu liao	1
+轻量涂布纸	qing liang tu bu zhi	1
+辉光放电沉积	hui guang fang dian chen ji	1
+辉光放电渗碳	hui guang fang dian shen tan	1
+辉石岩	hui shi yan	1
+辉石类硅酸盐结构	hui shi lei gui suan yan jie gou	1
+辉铋矿	hui bi kuang	1
+辐射孔材	fu she kong cai	1
+辐射屏蔽复合材料	fu she ping bi fu he cai liao	1
+辐射度量学	fu she du liang xue	1
+辐照生长	fu zhao sheng zhang	1
+辐照肿胀	fu zhao zhong zhang	1
+辐照脆化	fu zhao cui hua	1
+辐照蠕变	fu zhao ru bian	1
+辐照试验	fu zhao shi yan	1
+辐照诱发相变	fu zhao you fa xiang bian	1
+辐照降解	fu zhao jiang jie	1
+输运剂	shu yun ji	1
+边缘凸起	bian yuan tu qi	1
+边缘去除区域	bian yuan qu chu qu yu	1
+迁移增强外延	qian yi zeng qiang wai yan	1
+迁移率边	qian yi lv bian	1
+迁移率隙	qian yi lv xi	1
+过共晶体	guo gong jing ti	1
+过共晶合金	guo gong jing he jin	1
+过共晶铸铁	guo gong jing zhu tie	1
+过时效	guo shi xiao	1
+过氧化物引发剂	guo yang hua wu yin fa ji	1
+过渡型钛合金	guo du xing tai he jin	1
+过渡金属催化剂	guo du jin shu cui hua ji	1
+过热区	guo re qu	1
+过热处理	guo re chu li	1
+过热组织	guo re zu zhi	1
+过硫酸盐引发剂	guo liu suan yan yin fa ji	1
+过饱和固溶体	guo bao he gu rong ti	1
+过饱和度	guo bao he du	1
+过饱和比	guo bao he bi	1
+迈斯纳效应	mai si na xiao ying	1
+近净成形	jin jing cheng xing	1
+近平衡凝固	jin ping heng ning gu	1
+近快速凝固	jin kuai su ning gu	1
+近程分子内相互作用	jin cheng fen zi nei xiang hu zuo yong	1
+近程结构	jin cheng jie gou	1
+近红外伪装材料	jin hong wai wei zhuang cai liao	1
+近表面层	jin biao mian ceng	1
+还原制粉法	huan yuan zhi fen fa	1
+还原沉淀	huan yuan chen dian	1
+还原渣	huan yuan zha	1
+还原粉	huan yuan fen	1
+远程分子内相互作用	yuan cheng fen zi nei xiang hu zuo yong	1
+远程结构	yuan cheng jie gou	1
+远端保护器	yuan duan bao hu qi	1
+远红外辐射搪瓷	yuan hong wai fu she tang ci	1
+连续体近似方法	lian xu ti jin si fang fa	1
+连续冷却转变	lian xu leng que zhuan bian	1
+连续固溶体	lian xu gu rong ti	1
+连续定向凝固	lian xu ding xiang ning gu	1
+连续挤压	lian xu ji ya	1
+连续激光沉积	lian xu ji guang chen ji	1
+连续激光焊	lian xu ji guang han	1
+连续炼钢法	lian xu lian gang fa	1
+连续生长	lian xu sheng zhang	1
+连续相变	lian xu xiang bian	1
+连续硫化	lian xu liu hua	1
+连续离子注入	lian xu li zi zhu ru	1
+连续纤维增强体	lian xu xian wei zeng qiang ti	1
+连续脱溶	lian xu tuo rong	1
+连续铸挤	lian xu zhu ji	1
+连续铸钢	lian xu zhu gang	1
+连通孔隙度	lian tong kong xi du	1
+退刀痕	tui dao hen	1
+退火孪晶	tui huo luan jing	1
+退火织构	tui huo zhi gou	1
+退磁曲线	tui ci qu xian	1
+逆偏析	ni pian xi	1
+逆压电效应	ni ya dian xiao ying	1
+逆张力拉拔	ni zhang li la ba	1
+逆转变奥氏体	ni zhuan bian ao shi ti	1
+选择性外延生长	xuan ze xing wai yan sheng zhang	1
+选择性腐蚀	xuan ze xing fu shi	1
+选择滤光功能复合材料	xuan ze lv guang gong neng fu he cai liao	1
+透光复合材料	tou guang fu he cai liao	1
+透射电子显微术	tou she dian zi xian wei shu	1
+透明氧化铝陶瓷	tou ming yang hua lv tao ci	1
+透氧膜	tou yang mo	1
+透水气性	tou shui qi xing	1
+透过性表面积	tou guo xing biao mian ji	1
+逐层失效	zhu ceng shi xiao	1
+逐步聚合	zhu bu ju he	1
+通道效应	tong dao xiao ying	1
+速凝水泥	su ning shui ni	1
+速度边界层	su du bian jie ceng	1
+造孔剂	zao kong ji	1
+造渣材料	zao zha cai liao	1
+造牙水	zao ya shui	1
+造牙粉	zao ya fen	1
+逾渗阈值	yu shen yu zhi	1
+邢窑白瓷	xing yao bai ci	1
+邵坡尔磨耗试验	shao po er mo hao shi yan	1
+邻位面生长	lin wei mian sheng zhang	1
+部分交联型丁腈橡胶	bu fen jiao lian xing ding jing xiang jiao	1
+部分再结晶	bu fen zai jie jing	1
+部分合金化粉	bu fen he jin hua fen	1
+部分稳定氧化锆陶瓷	bu fen wen ding yang hua gao tao ci	1
+部分色散	bu fen se san	1
+配位沉淀	pei wei chen dian	1
+配位聚合	pei wei ju he	1
+配位聚合物	pei wei ju he wu	1
+酚醛树脂基复合材料	fen quan shu zhi ji fu he cai liao	1
+酚醛涂料	fen quan tu liao	1
+酚醛纤维	fen quan xian wei	1
+酚醛胶黏剂	fen quan jiao nian ji	1
+酞菁染料	tai jing ran liao	1
+酪素胶黏剂	lao su jiao nian ji	1
+酸性渣	suan xing zha	1
+酸性焊条	suan xing han tiao	1
+酸性耐火材料	suan xing nai huo cai liao	1
+醇酸涂料	chun suan tu liao	1
+醋酸丙酸纤维素	cu suan bing suan xian wei su	1
+釉面玻璃	you mian bo li	1
+重力偏析	zhong li pian xi	1
+重构型相变	chong gou xing xiang bian	1
+重组装饰单板	chong zu zhuang shi dan ban	1
+重结晶氧化铝陶瓷	chong jie jing yang hua lv tao ci	1
+重结晶碳化硅陶瓷	chong jie jing tan hua gui tao ci	1
+量子微腔	liang zi wei qiang	1
+量子点结构	liang zi dian jie gou	1
+量子阱激光二极管	liang zi jing ji guang er ji guan	1
+量子阱红外光电探测器	liang zi jing hong wai guang dian tan ce qi	1
+金刚石复合刀具	jin gang shi fu he dao ju	1
+金刚石多晶薄膜	jin gang shi duo jing bo mo	1
+金刚石结构	jin gang shi jie gou	1
+金基合金	jin ji he jin	1
+金属主盐	jin shu zhu yan	1
+金属分离膜	jin shu fen li mo	1
+金属型燃料	jin shu xing ran liao	1
+金属塑性	jin shu su xing	1
+金属复合耐火材料	jin shu fu he nai huo cai liao	1
+金属导电性	jin shu dao dian xing	1
+金属晶须增强体	jin shu jing xu zeng qiang ti	1
+金属有机源	jin shu you ji yuan	1
+金属有机源分子束外延	jin shu you ji yuan fen zi shu wai yan	1
+金属有机高分子	jin shu you ji gao fen zi	1
+金属氢化物	jin shu qing hua wu	1
+金属永磁体	jin shu yong ci ti	1
+金属沉淀法	jin shu chen dian fa	1
+金属烤瓷粉	jin shu kao ci fen	1
+金属熔体	jin shu rong ti	1
+金属熔渗钨	jin shu rong shen wu	1
+金属物理学	jin shu wu li xue	1
+金属电子论	jin shu dian zi lun	1
+金属离子注入	jin shu li zi zhu ru	1
+金属纤维增强体	jin shu xian wei zeng qiang ti	1
+金属络合离子电镀	jin shu luo he li zi dian du	1
+金属过滤器	jin shu guo lv qi	1
+金属配合物发光材料	jin shu pei he wu fa guang cai liao	1
+金属陶瓷法	jin shu tao ci fa	1
+金相检查	jin xiang jian cha	1
+金红石型结构	jin hong shi xing jie gou	1
+金红石晶体	jin hong shi jing ti	1
+钆镓石榴子石晶体	ga jia shi liu zi shi jing ti	1
+钆镓石榴石晶体	ga jia shi liu shi jing ti	1
+钇铝石榴子石晶体	yi lv shi liu zi shi jing ti	1
+针状组织	zhen zhuang zu zhi	1
+针状铁素体	zhen zhuang tie su ti	1
+针状铁素体钢	zhen zhuang tie su ti gang	1
+针状马氏体	zhen zhuang ma shi ti	1
+钌合金	liao he jin	1
+钎焊性	qian han xing	1
+钐铁氮磁体	shan tie dan ci ti	1
+钒三镓化合物超导体	fan san jia hua he wu chao dao ti	1
+钒基固溶体贮氢合金	fan ji gu rong ti zhu qing he jin	1
+钒金属间化合物	fan jin shu jian hua he wu	1
+钕铁硼快淬粉	nv tie peng kuai cui fen	1
+钕铁硼永磁体	nv tie peng yong ci ti	1
+钙矾石	gai fan shi	1
+钙钛矿结构	gai tai kuang jie gou	1
+钙铁石榴石	gai tie shi liu shi	1
+钙长石	gai chang shi	1
+钛三铝基合金	tai san lv ji he jin	1
+钛三铝金属间化合物	tai san lv jin shu jian hua he wu	1
+钛丝烧结多孔表面	tai si shao jie duo kong biao mian	1
+钛及钛合金冷坩埚熔炼	tai ji tai he jin leng gan guo rong lian	1
+钛合金冷床炉熔炼	tai he jin leng chuang lu rong lian	1
+钛合金双重退火	tai he jin shuang chong tui huo	1
+钛合金等温锻造	tai he jin deng wen duan zao	1
+钛合金粉	tai he jin fen	1
+钛珠烧结微孔表面	tai zhu shao jie wei kong biao mian	1
+钛酸钡压电陶瓷	tai suan bei ya dian tao ci	1
+钛酸钡热敏陶瓷	tai suan bei re min tao ci	1
+钛酸钾晶须增强体	tai suan jia jing xu zeng qiang ti	1
+钛酸钾纤维增强体	tai suan jia xian wei zeng qiang ti	1
+钛酸铅热释电陶瓷	tai suan qian re shi dian tao ci	1
+钛钙型焊条	tai gai xing han tiao	1
+钛铁矿型焊条	tai tie kuang xing han tiao	1
+钛铁矿型结构	tai tie kuang xing jie gou	1
+钛铁矿结构	tai tie kuang jie gou	1
+钛铁贮氢合金	tai tie zhu qing he jin	1
+钛铝金属间化合物	tai lv jin shu jian hua he wu	1
+钛青铜	tai qing tong	1
+钟罩窑	zhong zhao yao	1
+钠硝石	na xiao shi	1
+钢包喂丝	gang bao wei si	1
+钢包喷粉	gang bao pen fen	1
+钢包处理	gang bao chu li	1
+钢包精炼	gang bao jing lian	1
+钢包脱气	gang bao tuo qi	1
+钢球轧制	gang qiu zha zhi	1
+钢筋钢	gang jin gang	1
+钢纤维增强耐火浇注料	gang xian wei zeng qiang nai huo jiao zhu liao	1
+钢结硬质合金	gang jie ying zhi he jin	1
+钢轨钢	gang gui gang	1
+钢铁脱硫	gang tie tuo liu	1
+钢铁脱碳	gang tie tuo tan	1
+钨钇合金	wu yi he jin	1
+钨钍阴极材料	wu tu yin ji cai liao	1
+钨铜假合金	wu tong jia he jin	1
+钨铜材料	wu tong cai liao	1
+钨铜梯度材料	wu tong ti du cai liao	1
+钨银材料	wu yin cai liao	1
+钨镍铁合金	wu nie tie he jin	1
+钨镍铜合金	wu nie tong he jin	1
+钴基恒弹性合金	gu ji heng tan xing he jin	1
+钴基磁性合金	gu ji ci xing he jin	1
+钴基磁记录合金	gu ji ci ji lu he jin	1
+钴基耐热合金	gu ji nai re he jin	1
+钴基轴尖合金	gu ji zhou jian he jin	1
+钴基铸造高温合金	gu ji zhu zao gao wen he jin	1
+钴基非晶态磁头合金	gu ji fei jing tai ci tou he jin	1
+钴基非晶态软磁合金	gu ji fei jing tai ruan ci he jin	1
+钴基高弹性合金	gu ji gao tan xing he jin	1
+钼稀土合金	mu xi tu he jin	1
+钼酸铅晶体	mu suan qian jing ti	1
+钼钇合金	mu yi he jin	1
+钼钛合金	mu tai he jin	1
+钼钛锆合金	mu tai gao he jin	1
+钼钛锆碳合金	mu tai gao tan he jin	1
+钼钨合金	mu wu he jin	1
+钼铪碳合金	mu ha tan he jin	1
+钼铼合金	mu lai he jin	1
+钼锆铪碳合金	mu gao ha tan he jin	1
+钼镧合金	mu lan he jin	1
+钼顶头	mu ding tou	1
+钽合金	tan he jin	1
+钽基介电薄膜	tan ji jie dian bo mo	1
+钽基电阻薄膜	tan ji dian zu bo mo	1
+钽酸锂晶体	tan suan li jing ti	1
+钽钛合金	tan tai he jin	1
+钽钨合金	tan wu he jin	1
+钽钨铪合金	tan wu ha he jin	1
+钽铌合金	tan ni he jin	1
+钽靶材	tan ba cai	1
+铀合金	you he jin	1
+铁三铝基合金	tie san lv ji he jin	1
+铁基变形高温合金	tie ji bian xing gao wen he jin	1
+铁基摩擦材料	tie ji mo ca cai liao	1
+铁基铸造高温合金	tie ji zhu zao gao wen he jin	1
+铁基高弹性合金	tie ji gao tan xing he jin	1
+铁弹效应	tie dan xiao ying	1
+铁弹相变	tie dan xiang bian	1
+铁弹陶瓷	tie dan tao ci	1
+铁氧体吸波材料	tie yang ti xi bo cai liao	1
+铁水热装	tie shui re zhuang	1
+铁水脱硅	tie shui tuo gui	1
+铁水预处理	tie shui yu chu li	1
+铁电液晶高分子	tie dian ye jing gao fen zi	1
+铁电畴	tie dian chou	1
+铁电陶瓷	tie dian tao ci	1
+铁磁性减振合金	tie ci xing jian zhen he jin	1
+铁磷共晶	tie lin gong jing	1
+铁素体稳定元素	tie su ti wen ding yuan su	1
+铁素体耐热钢	tie su ti nai re gang	1
+铁纤维吸收剂	tie xian wei xi shou ji	1
+铁钴钒永磁合金	tie gu fan yong ci he jin	1
+铁铬钴永磁体	tie ge gu yong ci ti	1
+铁镍基恒弹性合金	tie nie ji heng tan xing he jin	1
+铁镍钴超因瓦合金	tie nie gu chao yin wa he jin	1
+铂合金	bo he jin	1
+铂钴永磁体	bo gu yong ci ti	1
+铂铁永磁合金	bo tie yong ci he jin	1
+铆螺钢	mao luo gang	1
+铋焊料	bi han liao	1
+铌三铝化合物超导体	ni san lv hua he wu chao dao ti	1
+铌三锡化合物超导体	ni san xi hua he wu chao dao ti	1
+铌合金	ni he jin	1
+铌酸钾晶体	ni suan jia jing ti	1
+铌酸锂晶体	ni suan li jing ti	1
+铌酸锂结构	ni suan li jie gou	1
+铌酸锶钡晶体	ni suan si bei jing ti	1
+铌酸锶钡热释电陶瓷	ni suan si bei re shi dian tao ci	1
+铌钛合金	ni tai he jin	1
+铌钛超导合金	ni tai chao dao he jin	1
+铌钛钽超导合金	ni tai tan chao dao he jin	1
+铌钨钼锆合金	ni wu mu gao he jin	1
+铌锆超导合金	ni gao chao dao he jin	1
+铌锡超导体	ni xi chao dao ti	1
+铑合金	lao he jin	1
+铜基形状记忆合金	tong ji xing zhuang ji yi he jin	1
+铜基摩擦材料	tong ji mo ca cai liao	1
+铜氧化物超导体	tong yang hua wu chao dao ti	1
+铜氧层	tong yang ceng	1
+铜氧面	tong yang mian	1
+铜镍铁永磁合金	tong nie tie yong ci he jin	1
+铝基轴瓦合金	lv ji zhou wa he jin	1
+铝炭砖	lv tan zhuan	1
+铝白铜	lv bai tong	1
+铝矾土水泥	lv fan tu shui ni	1
+铝硅炭砖	lv gui tan zhuan	1
+铝硅酸盐玻璃	lv gui suan yan bo li	1
+铝箔衬纸	lv bo chen zhi	1
+铝酸钙水化物	lv suan gai shui hua wu	1
+铝铅合金	lv qian he jin	1
+铝铬砖	lv ge zhuan	1
+铝镁炭砖	lv mei tan zhuan	1
+铝镍钴永磁体	lv nie gu yong ci ti	1
+铟砷磷	yin shen lin	1
+铟银焊料	yin yin han liao	1
+铟镓氮	yin jia dan	1
+铪合金	ha he jin	1
+铪控制棒	ha kong zhi bang	1
+铪电极	ha dian ji	1
+铬刚玉砖	ge gang yu zhuan	1
+铬基变形高温合金	ge ji bian xing gao wen he jin	1
+铬基铸造高温合金	ge ji zhu zao gao wen he jin	1
+铬青铜	ge qing tong	1
+铱合金	yi he jin	1
+银基合金	yin ji he jin	1
+银菊胶	yin ju jiao	1
+铸涂纸	zhu tu zhi	1
+铸造应力	zhu zao ying li	1
+铸造磁体	zhu zao ci ti	1
+铸造织构	zhu zao zhi gou	1
+铸造钛合金	zhu zao tai he jin	1
+铸造钛铝合金	zhu zao tai lv he jin	1
+铸造铅合金	zhu zao qian he jin	1
+铸造铜合金	zhu zao tong he jin	1
+铸造锌合金	zhu zao xin he jin	1
+铸造镁合金	zhu zao mei he jin	1
+铸造镍基高温合金	zhu zao nie ji gao wen he jin	1
+铸造高温合金	zhu zao gao wen he jin	1
+铺层比	pu ceng bi	1
+铺层组	pu ceng zu	1
+铺层设计	pu ceng she ji	1
+铺层顺序	pu ceng shun xu	1
+铺装成型	pu zhuang cheng xing	1
+铼效应	lai xiao ying	1
+链引发	lian yin fa	1
+链构象	lian gou xiang	1
+链状硅酸盐结构	lian zhuang gui suan yan jie gou	1
+链终止剂	lian zhong zhi ji	1
+链缠结	lian chan jie	1
+链转移	lian zhuan yi	1
+链转移剂	lian zhuan yi ji	1
+链转移常数	lian zhuan yi chang shu	1
+锁相外延	suo xiang wai yan	1
+锁相激光器阵列	suo xiang ji guang qi zhen lie	1
+锂离子漂移迁移率	li li zi piao yi qian yi lv	1
+锅炉钢	guo lu gang	1
+锆刚玉砖	gao gang yu zhuan	1
+锆炭砖	gao tan zhuan	1
+锆英石砖	gao ying shi zhuan	1
+锆钛酸铅压电陶瓷	gao tai suan qian ya dian tao ci	1
+锆铌锡铁合金	gao ni xi tie he jin	1
+锆铜合金	gao tong he jin	1
+锆青铜	gao qing tong	1
+锇合金	e he jin	1
+锌白铜	xin bai tong	1
+锐钛矿	rui tai kuang	1
+锐钛矿结构	rui tai kuang jie gou	1
+锑化镓	ti hua jia	1
+锗单晶	zhe dan jing	1
+锗富集物	zhe fu ji wu	1
+锗酸铋晶体	zhe suan bi jing ti	1
+锚链钢	mao lian gang	1
+锡偶联溶聚丁苯橡胶	xi ou lian rong ju ding ben xiang jiao	1
+锡基巴氏合金	xi ji ba shi he jin	1
+锡基白合金	xi ji bai he jin	1
+锡基轴承合金	xi ji zhou cheng he jin	1
+锡盐电解着色	xi yan dian jie zhuo se	1
+锡黄铜	xi huang tong	1
+锤砧法	chui zhen fa	1
+锰铋膜	meng bi mo	1
+锰锌铁氧体	meng xin tie yang ti	1
+锰青铜	meng qing tong	1
+锻件缺陷	duan jian que xian	1
+锻模钢	duan mu gang	1
+锻造力	duan zao li	1
+锻造比	duan zao bi	1
+镀层保护	du ceng bao hu	1
+镀层内应力	du ceng nei ying li	1
+镀铝钢板	du lv gang ban	1
+镀镉钢	du ge gang	1
+镁合金铸件	mei he jin zhu jian	1
+镁尖晶石砖	mei jian jing shi zhuan	1
+镁橄榄石	mei gan lan shi	1
+镁橄榄石砖	mei gan lan shi zhuan	1
+镁牺牲阳极	mei xi sheng yang ji	1
+镁白云石砖	mei bai yun shi zhuan	1
+镁白云石碳砖	mei bai yun shi tan zhuan	1
+镁稀土合金	mei xi tu he jin	1
+镁钙砖	mei gai zhuan	1
+镁钙碳砖	mei gai tan zhuan	1
+镁铝砖	mei lv zhuan	1
+镉焊料	ge han liao	1
+镉青铜	ge qing tong	1
+镍基变形高温合金	nie ji bian xing gao wen he jin	1
+镍基应变电阻合金	nie ji ying bian dian zu he jin	1
+镍基恒磁导率软磁合金	nie ji heng ci dao lv ruan ci he jin	1
+镍基热电偶合金	nie ji re dian ou he jin	1
+镍基电热合金	nie ji dian re he jin	1
+镍基电阻合金	nie ji dian zu he jin	1
+镍基矩磁合金	nie ji ju ci he jin	1
+镍基精密电阻合金	nie ji jing mi dian zu he jin	1
+镍基膨胀合金	nie ji peng zhang he jin	1
+镍基软磁合金	nie ji ruan ci he jin	1
+镍基高导电高弹性合金	nie ji gao dao dian gao tan xing he jin	1
+镍基高弹性合金	nie ji gao tan xing he jin	1
+镍当量	nie dang liang	1
+镍盐电解着色	nie yan dian jie zhuo se	1
+镍铬电偶合金	nie ge dian ou he jin	1
+镓反位缺陷	jia fan wei que xian	1
+镓砷磷	jia shen lin	1
+镓空位	jia kong wei	1
+镓铝砷	jia lv shen	1
+镓铟砷	jia yin shen	1
+镓铟砷磷	jia yin shen lin	1
+镓铟砷锑	jia yin shen ti	1
+镓铟磷	jia yin lin	1
+镓铟铝氮	jia yin lv dan	1
+镜面光泽度	jing mian guang ze du	1
+镶铸法	xiang zhu fa	1
+长石砂岩	chang shi sha yan	1
+长石类硅酸盐结构	chang shi lei gui suan yan jie gou	1
+长石质瓷	chang shi zhi ci	1
+长石釉	chang shi you	1
+长程有序参量	chang cheng you xu can liang	1
+门尼焦烧	men ni jiao shao	1
+门尼黏度	men ni nian du	1
+门槛应力	men kan ying li	1
+门槛应力强度因子	men kan ying li qiang du yin zi	1
+闪蒸蒸镀	shan zheng zheng du	1
+闪锌矿型结构	shan xin kuang xing jie gou	1
+闭孔孔隙度	bi kong kong xi du	1
+闭式模锻	bi shi mu duan	1
+间接跃迁型半导体材料	jian jie yue qian xing ban dao ti cai liao	1
+间接还原	jian jie huan yuan	1
+间规聚丙烯	jian gui ju bing xi	1
+间规聚苯乙烯	jian gui ju ben yi xi	1
+间隙化合物	jian xi hua he wu	1
+间隙原子	jian xi yuan zi	1
+间隙固溶体	jian xi gu rong ti	1
+间隙固溶强化	jian xi gu rong qiang hua	1
+阀门钢	fa men gang	1
+防伪纸	fang wei zhi	1
+防氚渗透材料	fang chuan shen tou cai liao	1
+防流挂剂	fang liu gua ji	1
+防热复合材料	fang re fu he cai liao	1
+防热隐身复合材料	fang re yin shen fu he cai liao	1
+防黏纸	fang nian zhi	1
+阳极氧化涂层	yang ji yang hua tu ceng	1
+阳极溶解	yang ji rong jie	1
+阴极沉积	yin ji chen ji	1
+阴极溅射法	yin ji jian she fa	1
+阴极腐蚀	yin ji fu shi	1
+阻尼复合材料	zu ni fu he cai liao	1
+阻流剂	zu liu ji	1
+阻燃复合材料	zu ran fu he cai liao	1
+阻燃钛合金	zu ran tai he jin	1
+阻燃镁合金	zu ran mei he jin	1
+阻聚作用	zu ju zuo yong	1
+降冰片烯封端聚酰亚胺	jiang bing pian xi feng duan ju xian ya an	1
+陶瓷与金属焊接	tao ci yu jin shu han jie	1
+陶瓷与陶瓷焊接	tao ci yu tao ci han jie	1
+陶瓷吸波材料	tao ci xi bo cai liao	1
+陶瓷型燃料	tao ci xing ran liao	1
+陶瓷棒火焰喷涂	tao ci bang huo yan pen tu	1
+陶瓷燃料电池	tao ci ran liao dian chi	1
+陶瓷电火花加工	tao ci dian huo hua jia gong	1
+陶瓷超声加工	tao ci chao sheng jia gong	1
+随机模拟方法	sui ji mo ni fang fa	1
+随炉件	sui lu jian	1
+隐埋多量子阱	yin mai duo liang zi jing	1
+隐形复合材料	yin xing fu he cai liao	1
+隐身玻璃	yin shen bo li	1
+隔热复合材料	ge re fu he cai liao	1
+隔热涂层	ge re tu ceng	1
+隔热耐火材料	ge re nai huo cai liao	1
+隧道磁电阻效应	sui dao ci dian zu xiao ying	1
+难变形高温合金	nan bian xing gao wen he jin	1
+难溶盐沉淀法	nan rong yan chen dian fa	1
+难熔金属粉末	nan rong jin shu fen mo	1
+集成材地板	ji cheng cai di ban	1
+集成橡胶	ji cheng xiang jiao	1
+集成电路引线铝合金	ji cheng dian lu yin xian lv he jin	1
+雨淋浇口	yu lin jiao kou	1
+雪崩光电二极管	xue beng guang dian er ji guan	1
+零位错单晶	ling wei cuo dan jing	1
+零剪切速率黏度	ling jian qie su lv nian du	1
+零电阻特性	ling dian zu te xing	1
+零膨胀微晶玻璃	ling peng zhang wei jing bo li	1
+雷蒙磨粉碎	lei meng mo fen sui	1
+雷达隐身复合材料	lei da yin shen fu he cai liao	1
+雾化值	wu hua zhi	1
+雾化制粉	wu hua zhi fen	1
+雾化法	wu hua fa	1
+雾化粉	wu hua fen	1
+雾化金属粉	wu hua jin shu fen	1
+雾化铸造	wu hua zhu zao	1
+震凝性流体	zhen ning xing liu ti	1
+震动磨	zhen dong mo	1
+霍尔系数测量	huo er xi shu ce liang	1
+青铜法	qing tong fa	1
+青铜焊	qing tong han	1
+静压头	jing ya tou	1
+静态再结晶	jing tai zai jie jing	1
+静态回复	jing tai hui fu	1
+静态应变时效	jing tai ying bian shi xiao	1
+静态黏弹性	jing tai nian tan xing	1
+静液挤压	jing ye ji ya	1
+静电流化床浸涂	jing dian liu hua chuang jin tu	1
+静脉滤器	jing mai lv qi	1
+非公度结构	fei gong du jie gou	1
+非共格析出物	fei gong ge xi chu wu	1
+非共格界面	fei gong ge jie mian	1
+非合金钢	fei he jin gang	1
+非合金铸钢	fei he jin zhu gang	1
+非均相聚合	fei jun xiang ju he	1
+非均质材料	fei jun zhi cai liao	1
+非平衡凝固	fei ping heng ning gu	1
+非平衡化聚合	fei ping heng hua ju he	1
+非平衡磁控溅射	fei ping heng ci kong jian she	1
+非强制性晶体生长	fei qiang zhi xing jing ti sheng zhang	1
+非扩散转变	fei kuo san zhuan bian	1
+非晶态恒弹性合金	fei jing tai heng tan xing he jin	1
+非晶态离子导体	fei jing tai li zi dao ti	1
+非晶涂层	fei jing tu ceng	1
+非晶硅叠层太阳能电池	fei jing gui die ceng tai yang neng dian chi	1
+非晶硅薄膜晶体管	fei jing gui bo mo jing ti guan	1
+非晶碳硅膜	fei jing tan gui mo	1
+非晶铝合金	fei jing lv he jin	1
+非晶锗硅膜	fei jing zhe gui mo	1
+非晶镁合金	fei jing mei he jin	1
+非木材纤维板	fei mu cai xian wei ban	1
+非木质人造板	fei mu zhi ren zao ban	1
+非氧化物耐火材料	fei yang hua wu nai huo cai liao	1
+非氧化物陶瓷	fei yang hua wu tao ci	1
+非牛顿指数	fei niu dun zhi shu	1
+非牛顿流动	fei niu dun liu dong	1
+非碳化物形成元素	fei tan hua wu xing cheng yuan su	1
+非稳态燃烧	fei wen tai ran shao	1
+非线性厚度变化	fei xian xing hou du bian hua	1
+非线性折射率	fei xian xing zhe she lv	1
+非线性晶体	fei xian xing jing ti	1
+非线性黏弹性	fei xian xing nian tan xing	1
+非组织结构敏感性能	fei zu zhi jie gou min gan xing neng	1
+非结构胶黏剂	fei jie gou jiao nian ji	1
+非自发过程	fei zi fa guo cheng	1
+非规则共晶体	fei gui ze gong jing ti	1
+非调质钢	fei tiao zhi gang	1
+非铁磁性因瓦合金	fei tie ci xing yin wa he jin	1
+非饱和渗透率	fei bao he shen tou lv	1
+面心立方结构	mian xin li fang jie gou	1
+靶向药物释放系统	ba xiang yao wu shi fang xi tong	1
+韦伯模数	wei bo mo shu	1
+韧性断口	ren xing duan kou	1
+韧窝断口	ren wo duan kou	1
+韧脆转变温度	ren cui zhuan bian wen du	1
+顶吹转炉炼钢	ding chui zhuan lu lian gang	1
+顶点模型	ding dian mo xing	1
+顺磁恒弹性合金	shun ci heng tan xing he jin	1
+顺纹胶合板	shun wen jiao he ban	1
+预合金粉	yu he jin fen	1
+预备热处理	yu bei re chu li	1
+预成形坯	yu cheng xing pi	1
+预浸单向带	yu jin dan xiang dai	1
+预浸料凝胶时间	yu jin liao ning jiao shi jian	1
+预浸料凝胶点	yu jin liao ning jiao dian	1
+预浸料单层厚度	yu jin liao dan ceng hou du	1
+预浸料树脂含量	yu jin liao shu zhi han liang	1
+预浸料纤维面密度	yu jin liao xian wei mian mi du	1
+预浸料黏性	yu jin liao nian xing	1
+预浸织物	yu jin zhi wu	1
+预聚合	yu ju he	1
+预锻模槽	yu duan mu cao	1
+预防白点退火	yu fang bai dian tui huo	1
+预马氏体相变	yu ma shi ti xiang bian	1
+颅骨修复体	lu gu xiu fu ti	1
+颅骨板	lu gu ban	1
+领先相	ling xian xiang	1
+频率常数	pin lv chang shu	1
+颗粒增强体	ke li zeng qiang ti	1
+颗粒增强钛合金	ke li zeng qiang tai he jin	1
+颗粒增强铁基复合材料	ke li zeng qiang tie ji fu he cai liao	1
+颗粒弥散强化陶瓷	ke li mi san qiang hua tao ci	1
+颗粒状多晶硅	ke li zhuang duo jing gui	1
+颜基比	yan ji bi	1
+颜料体积浓度	yan liao ti ji nong du	1
+颜料吸油量	yan liao xi you liang	1
+颜色坚牢度	yan se jian lao du	1
+风干浆	feng gan jiang	1
+饰面玻璃	shi mian bo li	1
+饱和固溶体	bao he gu rong ti	1
+饱和渗透率	bao he shen tou lv	1
+马林斯效应	ma lin si xiao ying	1
+马氏体时效不锈钢	ma shi ti shi xiao bu xiu gang	1
+马氏体时效钢	ma shi ti shi xiao gang	1
+马氏体沉淀硬化不锈钢	ma shi ti chen dian ying hua bu xiu gang	1
+马氏体相变	ma shi ti xiang bian	1
+马氏体相变温度	ma shi ti xiang bian wen du	1
+马氏体耐热钢	ma shi ti nai re gang	1
+马蒂亚斯定则	ma di ya si ding ze	1
+骤燃温度	zhou ran wen du	1
+骨填充材料	gu tian chong cai liao	1
+骨外科合金	gu wai ke he jin	1
+骨螺钉	gu luo ding	1
+骨诱导	gu you dao	1
+骨诱导性生物陶瓷	gu you dao xing sheng wu tao ci	1
+高减振钛合金	gao jian zhen tai he jin	1
+高分子催化剂	gao fen zi cui hua ji	1
+高分子冠醚	gao fen zi guan mi	1
+高分子凝胶	gao fen zi ning jiao	1
+高分子分散剂	gao fen zi fen san ji	1
+高分子分离膜	gao fen zi fen li mo	1
+高分子半透膜	gao fen zi ban tou mo	1
+高分子反渗透膜	gao fen zi fan shen tou mo	1
+高分子合金	gao fen zi he jin	1
+高分子同晶现象	gao fen zi tong jing xian xiang	1
+高分子异质同晶现象	gao fen zi yi zhi tong jing xian xiang	1
+高分子微孔烧结膜	gao fen zi wei kong shao jie mo	1
+高分子微滤膜	gao fen zi wei lv mo	1
+高分子微球	gao fen zi wei qiu	1
+高分子快离子导体	gao fen zi kuai li zi dao ti	1
+高分子支撑膜	gao fen zi zhi cheng mo	1
+高分子气体分离膜	gao fen zi qi ti fen li mo	1
+高分子电光材料	gao fen zi dian guang cai liao	1
+高分子相转移催化剂	gao fen zi xiang zhuan yi cui hua ji	1
+高分子绝缘材料	gao fen zi jue yuan cai liao	1
+高分子胶束	gao fen zi jiao shu	1
+高分子致密膜	gao fen zi zhi mi mo	1
+高分子药物	gao fen zi yao wu	1
+高分子表面活性剂	gao fen zi biao mian huo xing ji	1
+高分子超滤膜	gao fen zi chao lv mo	1
+高分子透析膜	gao fen zi tou xi mo	1
+高分子量聚氯乙烯	gao fen zi liang ju lv yi xi	1
+高分子量高密度聚乙烯	gao fen zi liang gao mi du ju yi xi	1
+高分子链结构	gao fen zi lian jie gou	1
+高分子镶嵌膜	gao fen zi xiang qian mo	1
+高分子隐身材料	gao fen zi yin shen cai liao	1
+高分子颜料	gao fen zi yan liao	1
+高分子驻极体	gao fen zi zhu ji ti	1
+高分辨电子显微术	gao fen bian dian zi xian wei shu	1
+高功率半导体激光器	gao gong lv ban dao ti ji guang qi	1
+高功率密度焊接	gao gong lv mi du han jie	1
+高压凝固	gao ya ning gu	1
+高压布里奇曼法	gao ya bu li qi man fa	1
+高压操作	gao ya cao zuo	1
+高压氨浸	gao ya an jin	1
+高压浸出	gao ya jin chu	1
+高压湿法冶金	gao ya shi fa ye jin	1
+高压电子显微术	gao ya dian zi xian wei shu	1
+高压电容器陶瓷	gao ya dian rong qi tao ci	1
+高压电瓷	gao ya dian ci	1
+高压造型	gao ya zao xing	1
+高压釜浸出	gao ya fu jin chu	1
+高合金超高强度钢	gao he jin chao gao qiang du gang	1
+高合金铸钢	gao he jin zhu gang	1
+高吸水纤维	gao xi shui xian wei	1
+高吸油性聚合物	gao xi you xing ju he wu	1
+高固体分涂料	gao gu ti fen tu liao	1
+高导电复合材料	gao dao dian fu he cai liao	1
+高弹性模量铝合金	gao tan xing mo liang lv he jin	1
+高弹性铜合金	gao tan xing tong he jin	1
+高强度金刚石	gao qiang du jin gang shi	1
+高强度铸造镁合金	gao qiang du zhu zao mei he jin	1
+高强度高模量纤维	gao qiang du gao mo liang xian wei	1
+高强耐热铝合金	gao qiang nai re lv he jin	1
+高强钛合金	gao qiang tai he jin	1
+高强铝合金	gao qiang lv he jin	1
+高强铸造钛合金	gao qiang zhu zao tai he jin	1
+高强铸造铝合金	gao qiang zhu zao lv he jin	1
+高强高导电铜合金	gao qiang gao dao dian tong he jin	1
+高性能永磁体	gao xing neng yong ci ti	1
+高性能钢	gao xing neng gang	1
+高技术陶瓷	gao ji shu tao ci	1
+高抗冲聚苯乙烯	gao kang chong ju ben yi xi	1
+高收缩纤维	gao shou suo xian wei	1
+高敏感型热双金属	gao min gan xing re shuang jin shu	1
+高斯链	gao si lian	1
+高润滑性聚甲醛	gao run hua xing ju jia quan	1
+高温体积稳定性	gao wen ti ji wen ding xing	1
+高温吸波材料	gao wen xi bo cai liao	1
+高温型热双金属	gao wen xing re shuang jin shu	1
+高温应用稀土永磁体	gao wen ying yong xi tu yong ci ti	1
+高温应用软磁合金	gao wen ying yong ruan ci he jin	1
+高温强制水解	gao wen qiang zhi shui jie	1
+高温恒弹性合金	gao wen heng tan xing he jin	1
+高温抗氧化涂层	gao wen kang yang hua tu ceng	1
+高温润滑涂层	gao wen run hua tu ceng	1
+高温热敏陶瓷	gao wen re min tao ci	1
+高温硫化硅橡胶	gao wen liu hua gui xiang jiao	1
+高温磁体	gao wen ci ti	1
+高温结构金属间化合物	gao wen jie gou jin shu jian hua he wu	1
+高温绝缘漆	gao wen jue yuan qi	1
+高温节能涂料	gao wen jie neng tu liao	1
+高温蒸气封孔	gao wen zheng qi feng kong	1
+高温超导复合材料	gao wen chao dao fu he cai liao	1
+高温超导陶瓷	gao wen chao dao tao ci	1
+高温钛合金	gao wen tai he jin	1
+高温铌合金	gao wen ni he jin	1
+高温防腐蚀涂层	gao wen fang fu shi tu ceng	1
+高炉余压回收	gao lu yu ya hui shou	1
+高炉利用系数	gao lu li yong xi shu	1
+高炉喷煤	gao lu pen mei	1
+高炉有效容积	gao lu you xiao rong ji	1
+高热流材料	gao re liu cai liao	1
+高石英瓷	gao shi ying ci	1
+高硅氧玻璃	gao gui yang bo li	1
+高硅钢	gao gui gang	1
+高硼低碳高温合金	gao peng di tan gao wen he jin	1
+高碱度渣	gao jian du zha	1
+高碱水泥	gao jian shui ni	1
+高碳铬轴承钢	gao tan ge zhou cheng gang	1
+高磁导率合金	gao ci dao lv he jin	1
+高磁致伸缩合金	gao ci zhi shen suo he jin	1
+高磷铸铁	gao lin zhu tie	1
+高等向性模具钢	gao deng xiang xing mu ju gang	1
+高级相变	gao ji xiang bian	1
+高纯氧化铝陶瓷	gao chun yang hua lv tao ci	1
+高纯钨	gao chun wu	1
+高纯钼	gao chun mu	1
+高纯铁素体不锈钢	gao chun tie su ti bu xiu gang	1
+高纯铜	gao chun tong	1
+高纯镁合金	gao chun mei he jin	1
+高能束热处理	gao neng shu re chu li	1
+高能束焊	gao neng shu han	1
+高能球磨	gao neng qiu mo	1
+高苯乙烯丁苯橡胶	gao ben yi xi ding ben xiang jiao	1
+高苯乙烯胶乳	gao ben yi xi jiao ru	1
+高超声速喷涂	gao chao sheng su pen tu	1
+高辐射涂层	gao fu she tu ceng	1
+高速凝固法	gao su ning gu fa	1
+高速压制	gao su ya zhi	1
+高速模锻	gao su mu duan	1
+高速电弧喷涂	gao su dian hu pen tu	1
+高速锤锻造	gao su chui duan zao	1
+高铝堇青石砖	gao lv jin qing shi zhuan	1
+高铝耐火材料	gao lv nai huo cai liao	1
+高铝耐火浇注料	gao lv nai huo jiao zhu liao	1
+高铝耐火纤维制品	gao lv nai huo xian wei zhi pin	1
+高顺丁橡胶	gao shun ding xiang jiao	1
+高频光电导衰退法	gao pin guang dian dao shuai tui fa	1
+高频感应加热蒸发	gao pin gan ying jia re zheng fa	1
+高频磁控溅射	gao pin ci kong jian she	1
+高频等离子枪	gao pin deng li zi qiang	1
+鲍林规则	bao lin gui ze	1
+鲨鱼皮现象	sha yu pi xian xiang	1
+麦克斯韦模型模型	mai ke si wei mo xing mo xing	1
+黄色指数	huang se zhi shu	1
+黄钇钽矿	huang yi tan kuang	1
+黏土类硅酸盐结构	nian tu lei gui suan yan jie gou	1
+黏土结合碳化硅制品	nian tu jie he tan hua gui zhi pin	1
+黏土结合耐火浇注料	nian tu jie he nai huo jiao zhu liao	1
+黏均相对分子质量	nian jun xiang dui fen zi zhi liang	1
+黏度法	nian du fa	1
+黏弹性力学	nian tan xing li xue	1
+黏流态	nian liu tai	1
+黏结相	nian jie xiang	1
+黏结金属	nian jie jin shu	1
+黏胶基碳纤维增强体	nian jiao ji tan xian wei zeng qiang ti	1
+黏附破坏	nian fu po huai	1
+黏附系数	nian fu xi shu	1
+黑光灯用发光材料	hei guang deng yong fa guang cai liao	1
+黑十字花样	hei shi zi hua yang	1
+鼓式硫化机	gu shi liu hua ji	1
+鼓式硫化机硫化	gu shi liu hua ji liu hua	1

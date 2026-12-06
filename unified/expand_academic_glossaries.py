@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Generate additional science terms from pinned NAER open glossaries."""
+"""Generate additional science and engineering terms from pinned NAER open glossaries."""
 
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
@@ -18,10 +18,8 @@ from extend_science_dictionary import LICENSE, inferred_reading, installed_words
 from prepare import HERE, digest, save, verify
 
 
-BASE_APK_SHA = "58f3c69fe56a5ebf43191907c7d04237c8d499a09f500404df3cb5dc303cab57"
 SNAPSHOT = "2026-12-06"
 OPENCC_VERSION = "1.1.9"
-MANIFEST_NAME = "science-supplement.json"
 MAINLAND = "中國大陸譯名"
 CHINESE = "中文名稱"
 ENGLISH = "英文名稱"
@@ -41,7 +39,7 @@ class Glossary(NamedTuple):
 
 
 # Process explicit Mainland forms before deriving any simplified-script forms.
-SOURCES = (
+SCIENCE_SOURCES = (
     Glossary("math", 15445, "國家教育研究院-數學名詞-兩岸數學學術名詞", "naer-math-cn.csv",
              "3618ae747f4e2fd071a9ca0ee825298d29eada1c347cdb8ffa5110ede3c99352", MAINLAND),
     Glossary("math", 15444, "國家教育研究院-數學名詞-兩岸中小學教科書學術名詞", "naer-math-schools-cn.csv",
@@ -58,6 +56,34 @@ SOURCES = (
              "7d87046b66433e4e9331065473b7b1d3f03cddfab4540e3b2315239ad47e802c", CHINESE),
 )
 
+ENGINEERING_SOURCES = (
+    Glossary("computing", 15406, "國家教育研究院-資訊名詞-兩岸中小學教科書學術名詞", "naer-computing-cn.csv",
+             "25f0919ddbb645befb4146ba26bbe9ed663a0d4edbfd6a923876d88099ab02d3", MAINLAND),
+    Glossary("materials", 15263, "國家教育研究院-材料科學名詞-兩岸材料科學學術名詞", "naer-materials-cn.csv",
+             "f531b9a38d8089ef830fe0b5d04ebf79503a5ac71062846e81f7d27e3897183a", MAINLAND),
+    Glossary("computing", 15407, "國家教育研究院-資訊名詞-高中含以下資訊學術名詞", "naer-computing-highschool.csv",
+             "9931846343405436c5487a1c491a75c7522d93436d75722816cf2e23a6dc10fc", CHINESE),
+    Glossary("mechanisms", 15449, "國家教育研究院-機構與機器原理學術名詞", "naer-mechanisms.csv",
+             "1d50045862c2f50527a0b3afdd93fe24cbc0cb3e13784fe94d56b3ee0a4222ef", CHINESE),
+    Glossary("communications", 15398, "國家教育研究院-通訊工程學術名詞", "naer-communications.csv",
+             "62afa4db11fc9c522dd64276a406a6c902b561c05ed31b9321a1844734ebece8", CHINESE),
+)
+
+
+class Batch(NamedTuple):
+    base_apk_sha: str
+    manifest_name: str
+    table_prefix: str
+    glossaries: tuple[Glossary, ...]
+
+
+BATCHES = {
+    "science": Batch("58f3c69fe56a5ebf43191907c7d04237c8d499a09f500404df3cb5dc303cab57",
+                     "science-supplement.json", "suishen_expansion_academic", SCIENCE_SOURCES),
+    "engineering": Batch("d49a109476bf391abff80995ad30846ee73cf3dbb103867fef76caaf992a08b8",
+                         "engineering.json", "suishen_expansion_engineering", ENGINEERING_SOURCES),
+}
+
 
 def source_rows(source, root):
     path = root / source.filename
@@ -68,10 +94,13 @@ def source_rows(source, root):
             raise ValueError(f"{path} lacks the required glossary columns")
         for row in rows:
             english = " ".join(normalize("NFKC", row[ENGLISH] or "").casefold().split())
+            if source.section == "computing":
+                # One school list appends acronyms such as {=LBA} to the same English term.
+                english = english.partition("{=")[0].rstrip()
             if not english:
                 continue
             for element in normalize("NFKC", row[source.column] or "").split(";"):
-                form = element.strip()
+                form = "".join(element.split()) if source.section == "computing" else element.strip()
                 if HAN.fullmatch(form):
                     yield english, form
                     continue
@@ -83,15 +112,15 @@ def source_rows(source, root):
                     yield english, prefix + suffix
 
 
-def select_words(apk, sources, exclusions, mainland_script, regional_script):
-    stock, characters, phrases, validate = installed_words(apk, BASE_APK_SHA)
+def select_words(apk, sources, exclusions, mainland_script, regional_script, batch):
+    stock, characters, phrases, validate = installed_words(apk, batch.base_apk_sha)
     with ZipFile(apk) as archive:
         encode = xiaohe_algebra(archive.read("assets/rime/double_pinyin_flypy.schema.yaml").decode("utf-8"))
     named_mainland = defaultdict(set)
     tables = defaultdict(dict)
     statistics = {}
     unused = exclusions.copy()
-    for source in SOURCES:
+    for source in batch.glossaries:
         result = Counter()
         convert = mainland_script if source.column == MAINLAND else regional_script
         for english, raw in sorted(set(source_rows(source, sources))):
@@ -131,7 +160,7 @@ def select_words(apk, sources, exclusions, mainland_script, regional_script):
     return tables, statistics
 
 
-def build(apk, sources, output, exclusions_file):
+def build(apk, sources, output, exclusions_file, batch):
     from opencc import OpenCC
     if version("opencc") != OPENCC_VERSION:
         raise RuntimeError(f"Building this snapshot requires OpenCC {OPENCC_VERSION}")
@@ -140,14 +169,14 @@ def build(apk, sources, output, exclusions_file):
         exclusions = set(json.loads(exclusions_file.read_text(encoding="utf-8"))["excluded_from_release"])
     mainland_script = OpenCC("tw2s.json").convert
     regional_script = OpenCC("tw2sp.json").convert
-    tables, counts = select_words(apk, sources, exclusions, mainland_script, regional_script)
+    tables, counts = select_words(apk, sources, exclusions, mainland_script, regional_script, batch)
     output.mkdir(parents=True, exist_ok=True)
     entries = []
     for section, words in sorted(tables.items()):
-        name = f"suishen_expansion_academic_{section}"
+        name = f"{batch.table_prefix}_{section}"
         table = output / f"{name}.dict.yaml"
         header = ["# Rime dictionary", "# National Academy for Educational Research (國家教育研究院), 2015."]
-        for source in SOURCES:
+        for source in batch.glossaries:
             if source.section == section:
                 header.append(f"# {source.title} ({source.url}, snapshot {SNAPSHOT}).")
         header.extend((
@@ -161,22 +190,23 @@ def build(apk, sources, output, exclusions_file):
         save(table, "\n".join(header + rows) + "\n")
         entries.append(dict(name=name, words=len(words), sha256=digest(table), weight=1))
     manifest = dict(
-        version=SNAPSHOT, base_apk_sha256=BASE_APK_SHA, net_new_forms=sum(entry["words"] for entry in entries),
+        version=SNAPSHOT, base_apk_sha256=batch.base_apk_sha, net_new_forms=sum(entry["words"] for entry in entries),
         conversion=dict(tool="OpenCC", version=OPENCC_VERSION,
                         mainland_forms="tw2s.json", regional_forms="tw2sp.json"),
         sources=[dict(source._asdict(), url=source.url, license=LICENSE, processing=counts[str(source.dataset)])
-                 for source in SOURCES],
+                 for source in batch.glossaries],
         excluded_from_release=sorted(exclusions), tables=entries,
     )
-    save(output / MANIFEST_NAME, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
+    save(output / batch.manifest_name, json.dumps(manifest, ensure_ascii=False, indent=2) + "\n")
     print(json.dumps(dict(tables=entries, processing=counts), ensure_ascii=False), flush=True)
 
 
 if __name__ == "__main__":
     cli = ArgumentParser(description=__doc__)
-    cli.add_argument("--apk", required=True, type=Path, help="Pinned beta.97 QA APK")
+    cli.add_argument("--batch", choices=BATCHES, default="science", help="Pinned glossary batch to rebuild")
+    cli.add_argument("--apk", required=True, type=Path, help="Pinned QA APK for the selected batch")
     cli.add_argument("--sources", required=True, type=Path, help="Directory of pinned NAER CSV snapshots")
     cli.add_argument("--output", type=Path, default=HERE / "dictionaries")
     cli.add_argument("--exclusions", type=Path, help="Release manifest listing forms held back after candidate checks")
     args = cli.parse_args()
-    build(args.apk, args.sources, args.output, args.exclusions)
+    build(args.apk, args.sources, args.output, args.exclusions, BATCHES[args.batch])

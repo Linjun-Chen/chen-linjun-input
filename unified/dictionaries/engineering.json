@@ -1,0 +1,164 @@
+{
+  "version": "2026-12-06",
+  "base_apk_sha256": "d49a109476bf391abff80995ad30846ee73cf3dbb103867fef76caaf992a08b8",
+  "net_new_forms": 12120,
+  "conversion": {
+    "tool": "OpenCC",
+    "version": "1.1.9",
+    "mainland_forms": "tw2s.json",
+    "regional_forms": "tw2sp.json"
+  },
+  "sources": [
+    {
+      "section": "computing",
+      "dataset": 15406,
+      "title": "國家教育研究院-資訊名詞-兩岸中小學教科書學術名詞",
+      "filename": "naer-computing-cn.csv",
+      "sha256": "25f0919ddbb645befb4146ba26bbe9ed663a0d4edbfd6a923876d88099ab02d3",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15406",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 913,
+        "existing_or_in_batch": 458,
+        "retained": 234,
+        "unsupported_length_or_shape": 209,
+        "unresolved_reading": 12
+      }
+    },
+    {
+      "section": "materials",
+      "dataset": 15263,
+      "title": "國家教育研究院-材料科學名詞-兩岸材料科學學術名詞",
+      "filename": "naer-materials-cn.csv",
+      "sha256": "f531b9a38d8089ef830fe0b5d04ebf79503a5ac71062846e81f7d27e3897183a",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15263",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 7318,
+        "retained": 4149,
+        "unsupported_length_or_shape": 854,
+        "existing_or_in_batch": 1882,
+        "unresolved_reading": 421,
+        "held_back_after_review": 12
+      }
+    },
+    {
+      "section": "computing",
+      "dataset": 15407,
+      "title": "國家教育研究院-資訊名詞-高中含以下資訊學術名詞",
+      "filename": "naer-computing-highschool.csv",
+      "sha256": "9931846343405436c5487a1c491a75c7522d93436d75722816cf2e23a6dc10fc",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15407",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 988,
+        "existing_or_in_batch": 290,
+        "alternate_with_mainland_form": 501,
+        "unsupported_length_or_shape": 152,
+        "retained": 39,
+        "unresolved_reading": 6
+      }
+    },
+    {
+      "section": "mechanisms",
+      "dataset": 15449,
+      "title": "國家教育研究院-機構與機器原理學術名詞",
+      "filename": "naer-mechanisms.csv",
+      "sha256": "1d50045862c2f50527a0b3afdd93fe24cbc0cb3e13784fe94d56b3ee0a4222ef",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15449",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 1637,
+        "unsupported_length_or_shape": 295,
+        "existing_or_in_batch": 460,
+        "retained": 791,
+        "unresolved_reading": 87,
+        "held_back_after_review": 4
+      }
+    },
+    {
+      "section": "communications",
+      "dataset": 15398,
+      "title": "國家教育研究院-通訊工程學術名詞",
+      "filename": "naer-communications.csv",
+      "sha256": "62afa4db11fc9c522dd64276a406a6c902b561c05ed31b9321a1844734ebece8",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15398",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 10187,
+        "retained": 6907,
+        "unresolved_reading": 588,
+        "unsupported_length_or_shape": 742,
+        "existing_or_in_batch": 1920,
+        "unknown_character": 11,
+        "held_back_after_review": 19
+      }
+    }
+  ],
+  "excluded_from_release": [
+    "交流电玲",
+    "伊辛模型",
+    "体型聚合物",
+    "克肯达尔效应",
+    "净施量",
+    "升余弦频谱派波",
+    "反射比",
+    "圆柱座标",
+    "埃廷豪森效应",
+    "布里渊散射",
+    "干涉计",
+    "弗仑克尔对",
+    "弗仑克尔缺陷",
+    "形变孪晶",
+    "振动线",
+    "接骨丝",
+    "数字式滤波器阻",
+    "数字滤波器阻",
+    "无线电截收",
+    "气相生长",
+    "涧滑剂",
+    "滤波器阻",
+    "球面座标",
+    "电荷藕合组件",
+    "相对坐标系",
+    "矢量法",
+    "算数码",
+    "联心线",
+    "荧光量子效率",
+    "被叫站",
+    "逻辑链结控制",
+    "鉴相器",
+    "高电阻铝合金"
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_engineering_communications",
+      "words": 6907,
+      "sha256": "64c2ddc9de0226af7b41f8c5cf208cd3d8a2f5bccf0c0fd061fa1b14faf5a831",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_engineering_computing",
+      "words": 273,
+      "sha256": "e3a7a31af723ee12e87ffbd6b2c8cef959c9dfb8753a13ecb0b61dae5295516c",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_engineering_materials",
+      "words": 4149,
+      "sha256": "47f3f6e98c5bc75699eb24f4eae85f3fb328109304e2f4b7d56e043c5444ef6e",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_engineering_mechanisms",
+      "words": 791,
+      "sha256": "fdd673f8b9975e16c507dcbdaf42ba79cfd12a3f1f67fd9519414747230e5a82",
+      "weight": 1
+    }
+  ]
+}
