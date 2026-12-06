@@ -372,3 +372,18 @@ math-guard	注意。算式为 3.5 + 2 = 5.5。保留原样。	注意。算式为
 math-guard	公式是二的平方，等于，接下来请填空。	公式是二的平方，等于，接下来请填空。
 math-guard	先记下公式使二加三等于五，请改错字。	先记下公式使二加三等于五，请改错字。
 math-guard	今天这道题的公式是二的平方厘米，请看原题。	今天这道题的公式是二的平方厘米，请看原题。
+math	Two raised to the third power equals eight.	2³=8
+math	Two raised to the eighth power equals two hundred fifty-six.	2⁸=256
+math	x raised to the power of negative five plus two	x⁻⁵+2
+math	A thousand times 3 equals 3,000.	1000×3=3000
+math	1,002.50 plus 1,000.50 equals 2,003.	1002.50+1000.50=2003
+math	公式是， one thousand plus four equals 1,004.	公式是 1000+4=1004
+math-guard	Keep 3,000 rows in the spreadsheet.	Keep 3,000 rows in the spreadsheet.
+math-guard	A thousand times 3 equals 3,00.	A thousand times 3 equals 3,00.
+math-guard	Two raised to the third powerhouse.	Two raised to the third powerhouse.
+math-guard	Please keep x raised to the third power as words.	Please keep x raised to the third power as words.
+math	A thousand times 3 equals 3 thousand.	1000×3=3000
+math	2 hundred and fifteen plus 3 hundred is equal to 5 hundred and fifteen.	215+300=515
+math	123 thousand plus 25 equals 123,025.	123000+25=123025
+math-guard	I need 3 thousand copies.	I need 3 thousand copies.
+math-guard	3 thousand times 2 equals 6 thousand copies.	3 thousand times 2 equals 6 thousand copies.

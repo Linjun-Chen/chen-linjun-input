@@ -49,10 +49,10 @@ final class SpokenFormula {
         + ")(?:(?:" + ENGLISH_TENS_SEPARATOR + ")(?:" + ENGLISH_NONZERO_DIGIT + "))?|"
         + String.join("|", ENGLISH_NUMBERS.subList(1, ENGLISH_NUMBERS.size())) + ")";
     private static final String ENGLISH_REMAINDER = ENGLISH_SPACE + "(?:and" + ENGLISH_SPACE + ")?";
-    private static final String ENGLISH_HUNDREDS = "(?:a|" + ENGLISH_NONZERO_DIGIT + ")" + ENGLISH_SPACE
+    private static final String ENGLISH_HUNDREDS = "(?:a|[1-9]|" + ENGLISH_NONZERO_DIGIT + ")" + ENGLISH_SPACE
         + "hundred(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_HUNDRED + "|[1-9][0-9]?))?";
     private static final String ENGLISH_BELOW_THOUSAND = "(?:" + ENGLISH_HUNDREDS + "|" + ENGLISH_BELOW_HUNDRED + ")";
-    private static final String ENGLISH_INTEGER = "(?:(?:a|" + ENGLISH_BELOW_THOUSAND + ")" + ENGLISH_SPACE
+    private static final String ENGLISH_INTEGER = "(?:(?:a|[1-9][0-9]{0,2}|" + ENGLISH_BELOW_THOUSAND + ")" + ENGLISH_SPACE
         + "thousand(?:" + ENGLISH_REMAINDER + "(?:" + ENGLISH_BELOW_THOUSAND + "|[1-9][0-9]{0,2}))?|"
         + ENGLISH_BELOW_THOUSAND + "|zero)";
     private static final String ENGLISH_DIGIT = "(?:zero|" + ENGLISH_NONZERO_DIGIT + ")";
@@ -60,7 +60,7 @@ final class SpokenFormula {
     private static final String ENGLISH_DECIMAL = "(?:" + ENGLISH_DECIMAL_POINT + ENGLISH_DIGIT
         + "(?:" + ENGLISH_SPACE + ENGLISH_DIGIT + ")*)?";
     private static final String DECIMAL = "[.．点][0-9" + DIGITS + "〇]+";
-    private static final String NUMBER = INTEGER + "(?:" + DECIMAL + ")?|" + ENGLISH_INTEGER + ENGLISH_DECIMAL;
+    private static final String NUMBER = ENGLISH_INTEGER + ENGLISH_DECIMAL + "|" + INTEGER + "(?:" + DECIMAL + ")?";
     private static final String FORMULA_NAME = "(?:公式|算式|方程)";
     private static final String FORMULA_LABEL = FORMULA_NAME + "[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])"
         + "|方程式(?:[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：]))?";
@@ -90,6 +90,8 @@ final class SpokenFormula {
     private static final Pattern ENGLISH_MATH_WORD = Pattern.compile("(?<![A-Za-z])"
         + "(?:plus|minus|times|divided|equals?|squared|cubed|power|hundred|thousand|root|"
         + String.join("|", ENGLISH_ORDINALS) + ")(?![A-Za-z])", Pattern.CASE_INSENSITIVE);
+    private static final Pattern ENGLISH_GROUPED_INTEGER =
+        Pattern.compile("(?<![0-9.,])[1-9][0-9]{0,2}(?:,[0-9]{3})+(?![0-9]|,[0-9])");
     private static final Pattern BARE_RESULT_ORDINAL = Pattern.compile(
         "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS) + ")[。.．]?$",
         Pattern.CASE_INSENSITIVE);
@@ -135,10 +137,13 @@ final class SpokenFormula {
     private static final Pattern RADICAL = Pattern.compile("根[号號](?:[ \\t　]*下的?)?"
         + "|(?:the[ \\t]+)?square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
         Pattern.CASE_INSENSITIVE);
+    private static final String ENGLISH_POWER_PREFIX =
+        "(?:raised" + ENGLISH_SPACE + ")?to" + ENGLISH_SPACE + "the" + ENGLISH_SPACE;
     private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
         + "[ \\t]*次[方幂冪])|squared(?![A-Za-z])|cubed(?![A-Za-z])"
-        + "|to[ \\t]+the[ \\t]+power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER + "))(?![A-Za-z])"
-        + "|to[ \\t]+the[ \\t]+((?:negative[ \\t]+)?(?:" + String.join("|", ENGLISH_ORDINALS)
+        + "|" + ENGLISH_POWER_PREFIX + "power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER
+        + "))(?![A-Za-z])"
+        + "|" + ENGLISH_POWER_PREFIX + "((?:negative[ \\t]+)?(?:" + String.join("|", ENGLISH_ORDINALS)
         + "))[ \\t]+power(?![A-Za-z])"
         + "|⁻?[" + SUPERSCRIPTS + "]+", Pattern.CASE_INSENSITIVE);
     private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
@@ -348,6 +353,10 @@ final class SpokenFormula {
                 String exponent = exponent(power);
                 if (exponent != null) return exponent;
             }
+        }
+        // In English formulas the recognizer may transcribe a thousands separator as a comma.
+        if (input.indexOf(',') >= 0 && ENGLISH_MATH_WORD.matcher(input).find()) {
+            input = ENGLISH_GROUPED_INTEGER.matcher(input).replaceAll(match -> match.group().replace(",", ""));
         }
         SpokenFormula parser = new SpokenFormula(input);
         String rendered = parser.parse(true);
@@ -1103,7 +1112,9 @@ final class SpokenFormula {
     }
 
     private static String number(String value) {
-        if (!value.isEmpty() && value.charAt(0) < 128 && Character.isLetter(value.charAt(0))) {
+        // The grammar only allows whitespace inside a number with English place-value words.
+        if ((!value.isEmpty() && value.charAt(0) < 128 && Character.isLetter(value.charAt(0)))
+                || value.indexOf(' ') >= 0 || value.indexOf('\t') >= 0) {
             return englishNumber(value.toLowerCase(Locale.ROOT));
         }
         int majorUnit = value.indexOf('亿');
