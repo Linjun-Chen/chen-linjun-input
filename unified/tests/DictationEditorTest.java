@@ -32,6 +32,7 @@ public final class DictationEditorTest {
         misheardOperators();
         fractionSpeechReview();
         compoundFormulaSuggestions();
+        formulaBoundarySuggestions();
         compoundNumberReview();
         interruptedMultiplication();
         spokenNumberReview();
@@ -408,6 +409,44 @@ public final class DictationEditorTest {
             DictationEditor.Draft review = DictationEditor.draft(control, null, "", true);
             same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);
             same("no inferred change / " + control, review.formatted, acceptAll(review));
+        }
+    }
+
+    private static void formulaBoundarySuggestions() {
+        for (String[] example : new String[][] {
+            {"24乘括号8分之3除以6加12分之5括号。", "24×(3/8÷6+5/12)"},
+            {"括号三加五括号乘括号二减一括号。", "(3+5)×(2−1)"},
+            {"二乘括号三加括号四乘五括号括号", "2×(3+(4×5))"},
+            {"左括号二分之一加七分之三括号乘九", "(1/2+3/7)×9"},
+            {"括号二十一减十三右括号除以四", "(21−13)÷4"},
+            {"等于七分之三加十一分之五。", "=3/7+5/11"},
+            {"等於，九加二的和等于十一。", "=(9+2)=11"},
+            {"等于负五。", "=−5"},
+            {"等于五。", "=5"},
+            {"等于九点七五。", "=9.75"},
+            {"等于七加五的和分之二", "=2/(7+5)"},
+            {"等于七分之三加九分之四的和除以五分之一加十一分之二的和", "=(3/7+4/9)÷(1/5+2/11)"},
+            {"公式是，等于括号四加六括号乘三等于三十，随后检查。", "公式是 =(4+6)×3=30，随后检查。"}
+        }) {
+            DictationEditor.Draft direct = DictationEditor.draft(example[0], null, "", false);
+            same("direct speech stays raw", example[0], direct.formatted);
+            same("a direct draft does not infer formula boundaries", false, direct.formulaSuggestion);
+            DictationEditor.Draft review = DictationEditor.draft(example[0], null, "", true);
+            same("formula boundary is inferred only on review / " + example[0], true, review.formulaSuggestion);
+            same("skipping the proposal keeps the organized draft", review.formatted, review.withAcceptedTerms(new BitSet()));
+            same("confirm the rendered formula / " + example[0], example[1], accept(review, 0));
+        }
+        for (String raw : new String[] {
+            "二乘括号三加四。", "九加三括号。", "等于四加括号二减一。",
+            "括号七加九括号乘二等于三十。", "等于十一加四等于十六。",
+            "等于六除以括号三减三括号。", "等于二加。", "等于七个人一起休息。", "等于三十加二再乘四",
+            "括号里面记得写清楚单位。", "原样记录，等于五加四。", "请保留原文，等于五加七。",
+            "等于六分之五乘七乘十二乘五分之二的积。",
+            "等于四分之三加四分之一的和加十四分之五加十四分之九的和。",
+            "等于九十九分之一百零四加三十三分之一百零四的和除以九十九分之一百加三十三分之一百的和等于二十五分之二十六。",
+            "「等于七分之三加十一分之五」", "本周的销量等于上周的两倍。", "左括号三加四右括号乘五。"
+        }) {
+            same("no inferred boundaries / " + raw, false, DictationEditor.draft(raw, null, "", true).formulaSuggestion);
         }
     }
 

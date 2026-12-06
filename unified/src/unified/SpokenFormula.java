@@ -226,6 +226,7 @@ final class SpokenFormula {
     private static final Pattern CLOSE = Pattern.compile("右" + BRACKET_WORD
         + "|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern BARE_BRACKET = Pattern.compile("(?:" + PAUSE + ")?括[号號]");
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又" + BRACKET_WORD);
     private static final Pattern GROUPED_MULTIPLY_HOMOPHONE =
         Pattern.compile("[剩胜勝](?=" + CHINESE_OPERATOR_JOIN + "左" + BRACKET_WORD + ")");
@@ -304,6 +305,7 @@ final class SpokenFormula {
     private static final Pattern LONG_VALUE = Pattern.compile("([0-9]+)(\\.[0-9]+)?");
 
     private final String expression;
+    private final boolean inferBrackets;
     private int at;
     private boolean hasMath;
     private boolean spokenGreek;
@@ -344,7 +346,12 @@ final class SpokenFormula {
     }
 
     private SpokenFormula(String expression) {
+        this(expression, false);
+    }
+
+    private SpokenFormula(String expression, boolean inferBrackets) {
         this.expression = expression;
+        this.inferBrackets = inferBrackets;
     }
 
     static String format(String text) {
@@ -1082,7 +1089,63 @@ final class SpokenFormula {
                 return new VoicePhraseHints.Change(start, start + original.length(), original, proposal);
             }
         }
-        return suggestCompoundFormula(text);
+        VoicePhraseHints.Change compound = suggestCompoundFormula(text);
+        return compound == null ? suggestFormulaBoundary(text) : compound;
+    }
+
+    private static VoicePhraseHints.Change suggestFormulaBoundary(String text) {
+        if (LITERAL_NOTE.matcher(text).find()) return null;
+        Matcher heading = HEADING.matcher(text);
+        boolean labeled = heading.find();
+        ExpressionSpan span = numberReviewSpan(text, labeled);
+        if (span == null || span.needsBoundaryConfirmation) return null;
+        String original = withoutFinalPeriod(span.in(text).trim());
+        Matcher equals = SPELLED_EQUALITY.matcher(original);
+        boolean continuation = equals.lookingAt();
+        if (!continuation && (!BARE_BRACKET.matcher(original).find() || !formatExpression(original).equals(original))) {
+            return null;
+        }
+        String reading = continuation ? original.substring(afterHeadingPause(original, equals.end())).trim() : original;
+
+        String proposal = readFormulaBoundary(reading, continuation);
+        if (!completeArithmetic(proposal)) return null;
+        if (continuation) proposal = "=" + proposal;
+        if (proposal.equals(original)) return null;
+        if (labeled && heading.end() < span.start) {
+            int start = heading.end();
+            return new VoicePhraseHints.Change(start, span.end, text.substring(start, span.end), " " + proposal + span.comma);
+        }
+        return span.replacement(text, proposal, labeled);
+    }
+
+    private static String readFormulaBoundary(String reading, boolean continuation) {
+        // After a leading equals sign, the previous side cannot disambiguate a named operand.
+        if (continuation && !simpleNamedScopes(reading)) {
+            String parallel = CompoundFormula.parallelGroups(reading);
+            return parallel == null ? CompoundFormula.sumOfNamedFractions(reading) : parallel;
+        }
+        SpokenFormula parser = new SpokenFormula(reading, true);
+        String proposal = parser.parse(true, false);
+        if (parser.at == reading.length() && (continuation || parser.hasMath) && completeArithmetic(proposal)) {
+            return proposal;
+        }
+        return hasCompoundScope(reading) ? CompoundFormula.read(reading, hasExplicitFractionScope(reading)) : null;
+    }
+
+    private static boolean simpleNamedScopes(String reading) {
+        for (String side : SPELLED_EQUALITY.split(reading)) {
+            Matcher groups = GROUP_SUFFIX.matcher(side);
+            if (!groups.find()) continue;
+            Matcher operators = OPERATOR.matcher(side).region(0, groups.start());
+            if (groups.find() || operators.find() && operators.find()) return false;
+        }
+        return true;
+    }
+
+    private static boolean completeArithmetic(String formula) {
+        if (formula == null) return false;
+        return formula.indexOf('=') >= 0
+            ? consistentArithmetic(formula) : new Arithmetic(formula).evaluate() != null;
     }
 
     private static boolean hasParallelGroups(String text) {
@@ -2010,7 +2073,7 @@ final class SpokenFormula {
     private Operand operand(boolean readSimpleFraction) {
         boolean negative = take(NEGATIVE) != null;
         boolean radical = take(RADICAL) != null;
-        boolean grouped = take(OPEN) != null;
+        boolean grouped = take(OPEN) != null || inferBrackets && take(BARE_BRACKET) != null;
         String base;
         boolean fraction = false;
         boolean mixedFraction = false;
@@ -2018,7 +2081,7 @@ final class SpokenFormula {
         boolean quantity = false;
         if (grouped) {
             String inside = parse(false, false);
-            if (inside == null || take(CLOSE) == null) return null;
+            if (inside == null || (take(CLOSE) == null && (!inferBrackets || take(BARE_BRACKET) == null))) return null;
             base = "(" + inside + ")";
         } else {
             Matcher mixed = take(readSimpleFraction ? MIXED_FRACTION : PAUSED_MIXED_FRACTION);
