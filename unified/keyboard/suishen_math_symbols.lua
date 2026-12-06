@@ -70,6 +70,11 @@ local number_codes = {
         ten = "shi", hundred = "bai", thousand = "qian", ten_thousand = "wan",
         powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
         two = "liang", point = "dian", fraction = "fenzhi", root = "genhao",
+        plus_minus = "zhengfu", explicit_plus_minus = "zhengfuhao", symbol_suffix = "fuhao",
+        named_operands = {
+            aerfa = "α", beita = "β", gama = "γ", deerta = "δ", xita = "θ",
+            lamuda = "λ", yuanzhoulv = "π", xigema = "σ", oumiga = "ω", wuqiongda = "∞",
+        },
         ratios = {baifenzhi = "%", qianfenzhi = "‰"},
         open_group = "zuokuohao", close_group = "youkuohao",
         postfix_roots = {depingfanggen = "√", delifanggen = "∛"},
@@ -83,6 +88,11 @@ local number_codes = {
         ten = "ui", hundred = "bd", thousand = "qm", ten_thousand = "wj",
         powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
         two = "ll", point = "dm", fraction = "ffvi", root = "gfhc",
+        plus_minus = "vgfu", explicit_plus_minus = "vgfuhc", symbol_suffix = "fuhc",
+        named_operands = {
+            aaerfa = "α", bwta = "β", gama = "γ", deerta = "δ", xita = "θ",
+            lamuda = "λ", yrvzlv = "π", xigema = "σ", oumiga = "ω", wuqsda = "∞",
+        },
         ratios = {bdffvi = "%", qmffvi = "‰"},
         open_group = "zokohc", close_group = "yzkohc",
         postfix_roots = {depkfhgf = "√", delifhgf = "∛"},
@@ -150,6 +160,10 @@ for schema, spelling in pairs(number_codes) do
         commands[spelling] = script
         primary[spelling] = true
     end
+    for name, symbol in pairs(spelling.named_operands) do
+        local command = name .. spelling.symbol_suffix
+        commands[command], primary[command] = symbol, true
+    end
     spelling.place_digits = token_table(place_digits)
     spelling.small_units = token_table({[spelling.ten] = 10, [spelling.hundred] = 100, [spelling.thousand] = 1000})
     spelling.digit_codes = token_table(digits)
@@ -157,6 +171,8 @@ for schema, spelling in pairs(number_codes) do
     spelling.postfix_roots = token_table(spelling.postfix_roots)
     spelling.script_codes = token_table(endings)
     spelling.operator_codes = token_table(spelling.operators)
+    spelling.named_codes = token_table(spelling.named_operands)
+    spelling.sign_codes = token_table({fu = "−", [spelling.plus_minus] = "±", [spelling.explicit_plus_minus] = "±"})
 end
 
 local function init(env)
@@ -234,13 +250,12 @@ local function read_group(code, position, spelling, depth)
 end
 
 local function read_operand(code, position, spelling, depth)
-    local negative = starts_with(code, position, "fu")
-    if negative then position = position + 2 end
-    local sign = negative and "−" or ""
+    local sign, after_sign = token(code, position, spelling.sign_codes)
+    sign, position = sign or "", after_sign
     local ratio, ratio_end = token(code, position, spelling.ratio_codes)
     if ratio then
         if starts_with(code, ratio_end, "fu") then
-            if negative then return end
+            if sign ~= "" then return end
             sign, ratio_end = "−", ratio_end + 2
         end
         local value, after = read_number(code, ratio_end, spelling)
@@ -250,36 +265,40 @@ local function read_operand(code, position, spelling, depth)
     local root = starts_with(code, position, spelling.root)
     if root then position = position + #spelling.root end
     local grouped = starts_with(code, position, spelling.open_group)
-    local value, next_position
+    local value, next_position, numeric
     if grouped then
         value, next_position = read_group(code, position, spelling, depth)
         if not value then return end
     else
-        value, next_position = read_number(code, position, spelling)
+        value, next_position = token(code, position, spelling.named_codes)
+        if not value then
+            value, next_position = read_number(code, position, spelling)
+            numeric = value ~= nil
+        end
     end
-    if root then
-        if value then return sign .. "√" .. value, next_position, "root" end
-        return
-    end
-    if value and not grouped and not value:find(".", 1, true) and starts_with(code, next_position, spelling.fraction) then
+    if not root and numeric and not value:find(".", 1, true)
+        and starts_with(code, next_position, spelling.fraction) then
         local numerator, after = read_integer(code, next_position + #spelling.fraction, spelling)
         if numerator then return sign .. numerator .. "/" .. value, after, "fraction" end
         return
     end
-    local operand = value or code:sub(position, position):match("^[A-Za-z]$")
-    if not operand then return end
-    next_position = value and next_position or position + 1
+    if not value then
+        value, next_position = code:sub(position, position):match("^[A-Za-z]$"), position + 1
+        if not value then return end
+    end
+    if root then return sign .. "√" .. value, next_position, "root" end
     local radical, root_end = token(code, next_position, spelling.postfix_roots)
     if radical then
-        if negative then operand = "(" .. sign .. operand .. ")" end
-        return radical .. operand, root_end, "root"
+        if sign ~= "" then value = "(" .. sign .. value .. ")" end
+        return radical .. value, root_end, "root"
     end
     local script, after = token(code, next_position, spelling.script_codes)
     if script then
-        if not negative then return operand .. script, after, "script" end
+        if sign == "" then return value .. script, after, "script" end
         return
     end
-    return sign .. operand, next_position, grouped and "group" or nil
+    local kind = grouped and "group" or (numeric and sign == "±" and "signed" or nil)
+    return sign .. value, next_position, kind
 end
 
 read_expression = function(code, position, spelling, depth)
@@ -302,7 +321,13 @@ read_expression = function(code, position, spelling, depth)
         explicit = explicit or kind ~= nil or relations[operator] == true
         previous, position = operator, next_position
     until not previous
-    if depth > 0 or explicit or #pieces > 1 then return table.concat(pieces), position, explicit end
+    if depth > 0 or explicit or #pieces > 1 then
+        -- 正负 and 政府 share one spelling. Keep the ordinary first candidate
+        -- unless 号 or an infix operator makes the formula explicit.
+        local bare_sign = depth == 0 and starts_with(code, 1, spelling.plus_minus)
+            and not starts_with(code, 1, spelling.explicit_plus_minus)
+        return table.concat(pieces), position, explicit and (not bare_sign or #pieces > 1)
+    end
 end
 
 local function typed_formula(code, spelling)

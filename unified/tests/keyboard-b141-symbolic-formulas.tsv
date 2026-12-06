@@ -1,0 +1,56 @@
+# group	Pinyin syllables (|literal| for Latin keys)	Expected text
+touch-example	|x| de ping fang	x²
+touch-new	gen hao |x|	√x
+touch-new	|x| deng yu zheng fu er	x=±2
+touch-new	yuan zhou lv de ping fang	π²
+touch-new	xi ta de li fang deng yu yuan zhou lv	θ³=π
+touch-new	a er fa fu hao	α
+touch-weak	zheng fu shi er dian wu	±12.5
+touch-new	|v| xiao yu wu qiong da	v<∞
+touch-guard	a er fa ce shi	-
+touch-guard	yuan zhou lv	-
+touch-guard	ping fang mi	-
+touch-guard	zheng fu gong cha	-
+touch-guard	zhong wen shu ru fa	-
+symbol	bei ta fu hao	β
+symbol	ga ma fu hao	γ
+symbol	de er ta fu hao	δ
+symbol	xi ta fu hao	θ
+symbol	la mu da fu hao	λ
+symbol	xi ge ma fu hao	σ
+symbol	ou mi ga fu hao	ω
+symbol	yuan zhou lv fu hao	π
+symbol	wu qiong da fu hao	∞
+formula	bei ta de ping fang jia ga ma de ping fang	β²+γ²
+formula	de er ta deng yu fu bei ta	δ=−β
+formula	la mu da xia biao er deng yu xi ge ma	λ₂=σ
+formula	ou mi ga de fu yi ci fang	ω⁻¹
+guard	geng hao	-
+guard	gen hao	-
+formula	gen hao de er ta	√δ
+formula	fu gen hao |y|	−√y
+formula	gen hao zuo kuo hao |x| jia yuan zhou lv you kuo hao	√(x+π)
+guard	|X| de ping fang gen	-
+formula	|y| deng yu fu yuan zhou lv	y=−π
+formula	|a| deng yu zheng fu gen hao |b|	a=±√b
+formula	|x| deng yu zheng fu san fen zhi yi	x=±1/3
+formula	zheng fu hao bai fen zhi wu	±5%
+formula	zheng fu hao shi er dian wu	±12.5
+weak	zheng fu er	±2
+weak	zheng fu bai fen zhi wu	±5%
+guard	zheng fu jiang	-
+guard	yuan zhou lv shi wu li shu	-
+guard	wu qiong da de gai nian	-
+guard	a er fa ban ben	-
+guard	la mu da biao da shi	-
+guard	xi ge ma zhi liang guan li	-
+guard	zheng fu liang ji	-
+guard	zheng fu |d|	-
+guard	zheng fu liu wan yuan	-
+guard	zheng fu fu er	-
+guard	zheng fu er de ping fang	-
+guard	gen hao |x| de ping fang	-
+guard	gen hao |x| deng yu	-
+guard	gen hao |x| shi shi shu	-
+guard	|x| deng yu zheng fu	-
+guard	ying wen bu quan	-
