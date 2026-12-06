@@ -41,6 +41,7 @@ public final class DictationEditorTest {
         englishResultReview();
         englishShortEquality();
         englishPowerReview();
+        englishOperandReview();
         malformedNumberReview();
         equalityChainReview();
         poweredMultiplicationReview();
@@ -850,6 +851,48 @@ public final class DictationEditorTest {
                 "“Three rays to the fourth power equals 81.”",
                 "3 rays from the sunlight to the fourth power equals 81." }) {
             same("literal prose does not request power review / " + literal, false,
+                DictationEditor.draft(literal, null, "", true).canReviewNumbers());
+        }
+    }
+
+    private static void englishOperandReview() {
+        String[][] examples = {
+            {"OnePlus 7 equals 8.", "one plus seven equals eight", "1+7=8"},
+            {"1Plus 7 equals8.", "1 plus 7 equals 8", "1+7=8"},
+            {"12l minus4 equals 8.", "12 minus 4 equals8", "12−4=8"},
+            {"8ight times1 equals8.", "eight times one equals eight", "8×1=8"},
+            {"FourTimes 12 equals 48.", "4 times 12 equals 48", "4×12=48"},
+            {"Two rays to the power of three equals eighth.", "two raised to the power of three equals8", "2³=8"},
+        };
+        for (String[] example : examples) {
+            String raw = example[0];
+            DictationEditor.Draft first = DictationEditor.draft(raw, null, "", true);
+            same("read a full short equation once more / " + raw, true, first.canReviewNumbers());
+            same("no short-tail retry for an initial operand", false, first.canReviewWithShorterTail());
+            same("require explicit formatting", false, DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+            same("preserve the initial draft", raw, first.formatted);
+            DictationEditor.Draft review = first.withNumberReview(example[1]);
+            same("matching reread offers the whole equation", true, review.numberSuggestion);
+            same("adopting inserts the complete equation", example[2], accept(review, 0));
+            same("keep the draft until the user confirms", first.formatted, review.withAcceptedTerms(new BitSet()));
+            same("restore from the original", raw, review.raw);
+        }
+        DictationEditor.Draft variable = DictationEditor.draft("12l minus4 equals 8.", null, "", true);
+        for (String conflict : new String[] {"12 l minus4 equals 8", "13 minus 5 equals 8", "12 minus 5 equals 7",
+                "12 minus 4 equals 9", "12 minus 4", "12 minus 4 equals eight liters"}) {
+            same("require the same complete numeric reading / " + conflict, variable, variable.withNumberReview(conflict));
+        }
+        DictationEditor.Draft power = DictationEditor.draft(
+            "Two rays to the power of three equals eighth.", null, "", true);
+        for (String conflict : new String[] {"two raised to the power of three equals eighth",
+                "two rays to the power of three equals eight", "two raised to the power of four equals 16"}) {
+            same("both parts of a power reading require confirmation / " + conflict, power, power.withNumberReview(conflict));
+        }
+        for (String literal : new String[] {"OnePlus 7 equals a day of battery life.", "12 l minus four equals eight.",
+                "12L minus four equals eight.", "8ight times one equals the title.", "9ight times one equals nine.",
+                "OnePlus 6 equals 8.", "12l minus4 equals 9.", "8ight times2 equals 18.",
+                "“OnePlus 7 equals 8.”", "照抄原样，公式是 OnePlus 7 equals 8。", "12l equals eight."}) {
+            same("preserve prose, variables and intentional wrong answers / " + literal, false,
                 DictationEditor.draft(literal, null, "", true).canReviewNumbers());
         }
     }

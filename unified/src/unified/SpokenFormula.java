@@ -136,6 +136,14 @@ final class SpokenFormula {
     private static final Pattern BARE_RESULT_ORDINAL = Pattern.compile(
         "(?:\\bequals?|等[于於]|[=＝])[ \\t　]*(" + String.join("|", ENGLISH_ORDINALS.subList(0, 11)) + ")[。.．]?$",
         Pattern.CASE_INSENSITIVE);
+    private static final String SPOKEN_BINARY = "(?:plus|minus|times|divided)(?![A-Za-z])";
+    private static final Pattern JOINED_ENGLISH_OPERATOR = Pattern.compile(
+        "^([0-9]{1,12}|" + String.join("|", ENGLISH_NUMBERS) + ")(?=" + SPOKEN_BINARY + ")",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern MIXED_DIGIT_WORD = Pattern.compile(
+        "^([0-9])([a-z]{2,4})(?=" + ENGLISH_SPACE + SPOKEN_BINARY + ")", Pattern.CASE_INSENSITIVE);
+    private static final Pattern EXTRA_OPERAND_L = Pattern.compile(
+        "^([0-9]{1,12})l(?=" + ENGLISH_SPACE + "(?i:" + SPOKEN_BINARY + "))");
     private static final Pattern REVIEW_WHOLE = Pattern.compile("−?[0-9]{1,12}");
     private static final String NOTE_FOLLOWUP = "(?:最后|随后|接着)[ \\t　]*(?:再[ \\t　]*)?"
         + "(?:把|填|写|抄|画|读|记下|核对|检查|验算|保留|标)";
@@ -733,17 +741,24 @@ final class SpokenFormula {
         boolean labeled = HEADING.matcher(raw).find();
         ExpressionSpan source = numberReviewSpan(raw, labeled);
         if (source == null || source.needsBoundaryConfirmation) return null;
-        String equation = powerReading(source.in(raw), MISHEARD_RAISED);
+        String equation = powerReading(source.in(raw), MISHEARD_RAISED, true);
         if (!POWER_EQUALITY.matcher(equation).matches()) return null;
         ExpressionSpan target = numberReviewSpan(formatted, labeled);
         if (target == null || target.needsBoundaryConfirmation
-                || !equation.equals(powerReading(target.in(formatted), MISHEARD_RAISED))) return null;
+                || !equation.equals(powerReading(target.in(formatted), MISHEARD_RAISED, true))) return null;
         return new EnglishPowerReview(target, equation, labeled);
     }
 
-    private static String powerReading(String text, Pattern spelling) {
+    private static String powerReading(String text, Pattern spelling, boolean recoverOrdinal) {
         Matcher verb = spelling.matcher(text);
-        return verb.find() ? reviewEquation(verb.replaceFirst("raised ")) : "";
+        if (!verb.find()) return "";
+        String reading = verb.replaceFirst("raised ");
+        Matcher ordinal = BARE_RESULT_ORDINAL.matcher(reading);
+        if (recoverOrdinal && ordinal.find()) {
+            String equation = checkedOrdinalReading(reading, ordinal);
+            return equation == null ? "" : equation;
+        }
+        return reviewEquation(reading);
     }
 
     private static final class EnglishPowerReview {
@@ -762,14 +777,14 @@ final class SpokenFormula {
             boolean heardLabel = labeled && HEADING.matcher(spoken).find();
             ExpressionSpan alternate = numberReviewSpan(spoken, heardLabel);
             if (alternate == null || alternate.needsBoundaryConfirmation
-                    || !equation.equals(powerReading(alternate.in(spoken), HEARD_RAISED))) return null;
+                    || !equation.equals(powerReading(alternate.in(spoken), HEARD_RAISED, false))) return null;
             return target.replacement(formatted, equation, labeled);
         }
     }
 
     static boolean canRecheckEnglishResult(String raw, String formatted) {
         var review = englishNumberReview(raw, formatted);
-        return review != null && review.expected != null;
+        return review != null && review.ambiguousResult;
     }
 
     /** Review a possible misheard number only within one complete equality. */
@@ -782,26 +797,50 @@ final class SpokenFormula {
         Matcher ordinal = BARE_RESULT_ORDINAL.matcher(body);
         boolean scale = ENGLISH_SCALE.matcher(body).find();
         boolean bareLetter = BARE_H_RESULT.matcher(body).find();
-        if (!scale && !bareLetter && !ordinal.find()) return null;
+        boolean bareOrdinal = ordinal.find();
+        String recovered = recoverEnglishOperand(body);
+        if (!scale && !bareLetter && !bareOrdinal && recovered == null) return null;
         ExpressionSpan target = numberReviewSpan(formatted, labeled);
         if (target == null || target.needsBoundaryConfirmation) return null;
         String before = reviewEquation(target.in(formatted));
         String proposed = null;
-        if (bareLetter) {
+        if (recovered != null) {
+            if (!before.equals(withoutFinalPeriod(body))) return null;
+            proposed = checkedReading(recovered, Equality.TRUE);
+            if (proposed == null) return null;
+        } else if (bareLetter) {
             Matcher equation = LETTER_EQUALITY.matcher(before);
             if (!equation.matches() || (equation.group(2) == null && equation.group(3) == null)) return null;
             // The recognizer can emit H where a second reading hears eight.
             // Only offer that reading if the other side of the equality supports it.
             proposed = before.substring(0, before.length() - 1) + "8";
             if (checkEquality(proposed) != Equality.TRUE) return null;
-        } else if (ordinal.reset().find() && before.equals(withoutFinalPeriod(body))) {
-            int cardinal = ENGLISH_ORDINALS.indexOf(ordinal.group(1).toLowerCase(Locale.ROOT));
-            proposed = checkedReading(body.substring(0, ordinal.start(1)) + cardinal, Equality.TRUE);
+        } else if (bareOrdinal && before.equals(withoutFinalPeriod(body))) {
+            proposed = checkedOrdinalReading(body, ordinal);
             if (proposed == null) return null;
         } else if (!scale || checkEquality(before) != Equality.FALSE) {
             return null;
         }
-        return new EnglishNumberReview(target, labeled, before, proposed);
+        return new EnglishNumberReview(target, labeled, before, proposed, proposed != null && (bareLetter || bareOrdinal));
+    }
+
+    private static String recoverEnglishOperand(String body) {
+        Matcher joined = JOINED_ENGLISH_OPERATOR.matcher(body);
+        if (joined.find()) return body.substring(0, joined.end()) + " " + body.substring(joined.end());
+        Matcher partial = MIXED_DIGIT_WORD.matcher(body);
+        if (partial.find()) {
+            int digit = partial.group(1).charAt(0) - '0';
+            if (ENGLISH_NUMBERS.get(digit).substring(1).equalsIgnoreCase(partial.group(2))) {
+                return digit + body.substring(partial.end());
+            }
+        }
+        Matcher extra = EXTRA_OPERAND_L.matcher(body);
+        return extra.find() ? extra.group(1) + body.substring(extra.end()) : null;
+    }
+
+    private static String checkedOrdinalReading(String body, Matcher ordinal) {
+        int cardinal = ENGLISH_ORDINALS.indexOf(ordinal.group(1).toLowerCase(Locale.ROOT));
+        return checkedReading(body.substring(0, ordinal.start(1)) + cardinal, Equality.TRUE);
     }
 
     private static String reviewEquation(String text) {
@@ -818,12 +857,14 @@ final class SpokenFormula {
         final boolean labeled;
         final String before;
         final String expected;
+        final boolean ambiguousResult;
 
-        EnglishNumberReview(ExpressionSpan target, boolean labeled, String before, String expected) {
+        EnglishNumberReview(ExpressionSpan target, boolean labeled, String before, String expected, boolean ambiguousResult) {
             this.target = target;
             this.labeled = labeled;
             this.before = before;
             this.expected = expected;
+            this.ambiguousResult = ambiguousResult;
         }
 
         VoicePhraseHints.Change confirm(String formatted, String spoken) {

@@ -16,7 +16,7 @@
 
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
-英语里可以直接说 “two plus two is four”，整理后得到 `2+2=4`。公式里也能读 million 和 billion。短英语算式里有疑似听错的数字时，「整理」会用同一段录音复核。核对后点「采用公式」，也可以保留当前写法。
+英语里可以直接说 “two plus two is four”，整理后得到 `2+2=4`。公式里也能读 million 和 billion。短英语算式里有数字或运算词黏在一起时，「整理」可用同一段录音复听整条等式。例如原稿里的 `OnePlus 7 equals 8` 可出现 `1+7=8` 的建议。核对后点「采用公式」，需要时可「换回原稿」。
 
 「一又三分之一」整理为 `(1+1/3)`。说「二加三的和分之七」时，可以核对建议里的 `7/(2+3)`，再点「采用公式」。也可以说「六加二的和加四加五的和等于十七」，再核对建议里的 `(6+2)+(4+5)=17`。可以说出「左括号」和「右括号」来明确范围。 两组分数各自说出「的和」，可以保留外层相除的括号。 [口述公式示例](../unified/BETA-122.md)
 
@@ -68,7 +68,7 @@ In a supported editor, press **Ctrl+Alt+R** to record and press it again for a r
 
 After choosing **Format**, pick a term from the dropdown and select **Apply term**. For example, check `gle drive → Google Drive` before accepting it. Apply suggestions one at a time. **Restore draft** brings back the original transcription.
 
-Say “two plus two is four” and choose **Format** to get `2+2=4`. You can also say million and billion in an equation. For a short English equation, **Format** may check a likely number error against another reading of the same recording. Choose **Apply formula** after reviewing the suggestion.
+Say “two plus two is four” and choose **Format** to get `2+2=4`. You can also say million and billion in an equation. When a number runs into an operator in a short English equation, **Format** can check the complete equation against a second reading of the same recording. For example, `OnePlus 7 equals 8` can get a `1+7=8` suggestion. After checking it, choose **Apply formula**. **Restore draft** brings the original back.
 
 In Mandarin, “一又三分之一” formats as `(1+1/3)`. Review the proposed `7/(2+3)` for “二加三的和分之七”, then select **Apply formula**. “六加二的和加四加五的和等于十七” can give `(6+2)+(4+5)=17`. Speak both parentheses when the grouping needs to be explicit. Name both sums with “的和” to keep their grouping when dividing one by the other. [Formula examples](../unified/BETA-122.md#english)
 
