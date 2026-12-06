@@ -4,6 +4,7 @@ package com.osfans.trime.unified;
 import java.math.BigDecimal;
 import java.util.Arrays;
 import java.util.LinkedHashMap;
+import java.util.LinkedHashSet;
 import java.util.List;
 import java.util.Locale;
 import java.util.Map;
@@ -155,7 +156,19 @@ final class SpokenFormula {
         + String.join("|", GREEK_NAMES.keySet()) + ")(?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern GREEK_FORMULA_CUE =
         Pattern.compile("[0-9" + SUPERSCRIPTS + SUBSCRIPTS + "=≈≠≥≤<>√!]");
-    private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?![A-Za-z])"
+    private static final String UNIT_END = "(?![\\p{IsLatin}0-9_])";
+    private static final Map<String, String> UNIT_NAMES = unitNames();
+    private static final String UNIT_SYMBOLS = String.join("|", new LinkedHashSet<>(UNIT_NAMES.values()));
+    private static final Pattern UNIT = Pattern.compile("((?i:" + String.join("|", UNIT_NAMES.keySet())
+        + ")|" + UNIT_SYMBOLS + "|[µμ]m|[µμ]s)" + UNIT_END);
+    private static final Pattern UNIT_PREFIX =
+        Pattern.compile("平方|立方|(?i:square|cubic)[ \\t]+");
+    private static final Pattern UNIT_SUFFIX =
+        Pattern.compile("平方|立方|²|³|(?i:squared|cubed)" + UNIT_END);
+    private static final Pattern UNIT_PER = Pattern.compile("每|/|(?i:per|over)" + UNIT_END);
+    private static final Pattern UNIT_TIMES = Pattern.compile("[·⋅×]|乘(?:以)?|(?i:times)" + UNIT_END);
+    private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?:(?![A-Za-z])"
+        + "|(?=(?-i:" + UNIT_SYMBOLS + ")" + UNIT_END + "))"
         + "|" + GREEK_LETTER + "|[A-Za-z](?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern FACTORIAL = Pattern.compile("(?:的)?[阶階]乘|factorial(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
@@ -267,6 +280,8 @@ final class SpokenFormula {
     private int at;
     private boolean hasMath;
     private boolean spokenGreek;
+    private boolean hasVariable;
+    private boolean hasUnits;
 
     private static Map<String, Character> greekNames() {
         Map<String, Character> names = new LinkedHashMap<>();
@@ -403,7 +418,7 @@ final class SpokenFormula {
     }
 
     private static String formatExpression(String text) {
-        // Units, paths, spoken explanations and incomplete formulas stay in prose.
+        // Standalone measurements, paths and incomplete formulas stay in prose.
         if (text.isEmpty() || text.length() > 160) return text;
         Matcher heading = HEADING.matcher(text);
         String label = heading.lookingAt() ? heading.group() + " " : "";
@@ -433,7 +448,8 @@ final class SpokenFormula {
         }
         SpokenFormula parser = new SpokenFormula(input);
         String rendered = parser.parse(true);
-        if (rendered == null || !parser.hasMath || parser.at != input.length()) return text;
+        if (rendered == null || parser.at != input.length()
+            || !(parser.hasMath || parser.hasUnits && !label.isEmpty())) return text;
         if (parser.spokenGreek && label.isEmpty() && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
         return label + rendered;
     }
@@ -1156,7 +1172,15 @@ final class SpokenFormula {
                 groupOperator = 0;
             }
         }
-        return equalityChain && VARIABLE.matcher(result).find() ? null : result.toString();
+        if (equalityChain && hasVariable) return null;
+        String rendered = result.toString();
+        if (comparison != 0 && hasUnits) {
+            // A bare numerical side leaves the scope of a comparison with units unclear.
+            for (String side : rendered.split("[=≠≥≤><≈]")) {
+                if (!VARIABLE.matcher(side).find()) return null;
+            }
+        }
+        return rendered;
     }
 
     private Operand operand() {
@@ -1166,6 +1190,7 @@ final class SpokenFormula {
         String base;
         boolean fraction = false;
         boolean percent = false;
+        boolean quantity = false;
         if (grouped) {
             String inside = parse(false);
             if (inside == null || take(CLOSE) == null) return null;
@@ -1182,10 +1207,12 @@ final class SpokenFormula {
                 if (denominator.matches("0+")) return null;
                 base = number(chinese.group(2)) + "/" + denominator;
                 fraction = true;
+                quantity = true;
             } else if (english != null) {
                 base = englishFraction(english);
                 if (base == null) return null;
                 fraction = true;
+                quantity = true;
             } else {
                 Matcher greek = take(SPOKEN_GREEK);
                 if (greek != null) {
@@ -1198,10 +1225,13 @@ final class SpokenFormula {
                     // Preserve the existing meaning of unqualified pi in short expressions.
                     spokenGreek |= letter != 'π' || englishCase != null || chineseCase != null;
                     base = String.valueOf(uppercase ? Character.toUpperCase(letter) : letter);
+                    hasVariable = true;
                 } else {
                     Matcher atom = take(ATOM);
                     if (atom == null) return null;
-                    base = atom.group(1) == null ? atom.group() : number(atom.group(1));
+                    quantity = atom.group(1) != null;
+                    hasVariable |= !quantity;
+                    base = quantity ? number(atom.group(1)) : atom.group();
                 }
             }
         }
@@ -1219,7 +1249,10 @@ final class SpokenFormula {
             base = (fraction ? "(" + base + ")" : base) + writtenSubscript.group();
             fraction = false;
         }
-        Matcher power = take(POWER);
+        boolean mayHaveUnit = quantity && !radical && subscript == null && writtenSubscript == null;
+        // Read a unit such as “平方厘米” before interpreting “平方” as the value's power.
+        String unit = mayHaveUnit ? unitExpression() : null;
+        Matcher power = unit == null ? take(POWER) : null;
         if (power != null) {
             // A sign or radical combined with a power needs explicit grouping from the speaker.
             if (negative || radical) return null;
@@ -1227,18 +1260,109 @@ final class SpokenFormula {
             if (exponent == null) return null;
             base = (fraction || percent ? "(" + base + ")" : base) + exponent;
         }
-        boolean factorial = take(FACTORIAL) != null;
+        boolean factorial = unit == null && take(FACTORIAL) != null;
         if (factorial) {
             // Other operand shapes need a spoken pair of parentheses to make the scope clear.
             if (negative || radical || power != null || (!grouped && !FACTORIAL_OPERAND.matcher(base).matches()))
                 return null;
             base += "!";
         }
-        // “A sub 2” also occurs outside maths. The short form needs another mathematical cue.
-        hasMath |= grouped || fraction || radical || explicitSubscript || writtenSubscript != null || power != null
-            || factorial;
+        if (unit == null && power != null && mayHaveUnit) unit = unitExpression();
+        if (unit != null && power != null
+            && (power.group().endsWith("平方") || power.group().endsWith("立方"))) return null;
+        // “A sub 2” and fractional measurements also occur outside formulas.
+        hasMath |= grouped || fraction && unit == null || radical || explicitSubscript || writtenSubscript != null
+            || power != null || factorial;
+        if (unit != null) {
+            hasUnits = true;
+            base = (fraction && power == null ? "(" + base + ")" : base) + " " + unit;
+            fraction = false;
+        }
         if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
+    }
+
+    private String unitExpression() {
+        int start = at;
+        String first = unitFactor();
+        if (first == null) {
+            at = start;
+            return null;
+        }
+        int end = at;
+        if (take(UNIT_TIMES) != null) {
+            String factor = unitFactor();
+            if (factor != null) {
+                first += "·" + factor;
+                end = at;
+            }
+        }
+        at = end;
+        if (take(UNIT_PER) != null) {
+            String denominator = unitFactor();
+            if (denominator != null) return first + "/" + denominator;
+        }
+        at = end;
+        return first;
+    }
+
+    private String unitFactor() {
+        Matcher prefix = take(UNIT_PREFIX);
+        Matcher name = take(UNIT);
+        if (name == null) return null;
+        String text = name.group(1);
+        String symbol = UNIT_NAMES.getOrDefault(text.toLowerCase(Locale.ROOT), text).replace('µ', 'μ');
+        Matcher suffix = prefix == null ? take(UNIT_SUFFIX) : null;
+        Matcher scale = prefix == null ? suffix : prefix;
+        if (scale == null) return symbol;
+        String word = scale.group().trim().toLowerCase(Locale.ROOT);
+        return symbol + (word.equals("平方") || word.startsWith("square") || word.equals("²") ? "²" : "³");
+    }
+
+    private static Map<String, String> unitNames() {
+        Map<String, String> names = new LinkedHashMap<>();
+        addUnit(names, "km", "千米 公里 kilometer kilometers kilometre kilometres");
+        addUnit(names, "cm", "厘米 公分 centimeter centimeters centimetre centimetres");
+        addUnit(names, "mm", "毫米 millimeter millimeters millimetre millimetres");
+        addUnit(names, "dm", "分米 decimeter decimeters decimetre decimetres");
+        addUnit(names, "μm", "微米 micrometer micrometers micrometre micrometres");
+        addUnit(names, "nm", "纳米 奈米 nanometer nanometers nanometre nanometres");
+        addUnit(names, "m", "公尺 米 meter meters metre metres");
+        addUnit(names, "kg", "千克 公斤 kilogram kilograms");
+        addUnit(names, "mg", "毫克 milligram milligrams");
+        addUnit(names, "g", "公克 克 gram grams");
+        addUnit(names, "ms", "毫秒 millisecond milliseconds");
+        addUnit(names, "μs", "微秒 microsecond microseconds");
+        addUnit(names, "ns", "纳秒 nanosecond nanoseconds");
+        addUnit(names, "s", "秒钟 秒 second seconds");
+        addUnit(names, "min", "分钟 minute minutes");
+        addUnit(names, "h", "小时 小時 hour hours");
+        addUnit(names, "mL", "毫升 milliliter milliliters millilitre millilitres");
+        addUnit(names, "L", "公升 升 liter liters litre litres");
+        addUnit(names, "N", "牛顿 牛頓 牛 newton newtons");
+        addUnit(names, "kJ", "千焦耳 千焦 kilojoule kilojoules");
+        addUnit(names, "J", "焦耳 焦 joule joules");
+        addUnit(names, "kW", "千瓦 kilowatt kilowatts");
+        addUnit(names, "W", "瓦特 瓦 watt watts");
+        addUnit(names, "kV", "千伏 kilovolt kilovolts");
+        addUnit(names, "mV", "毫伏 millivolt millivolts");
+        addUnit(names, "V", "伏特 伏 volt volts");
+        addUnit(names, "mA", "毫安 milliamp milliampere milliamps milliamperes");
+        addUnit(names, "A", "安培 amp ampere amps amperes");
+        addUnit(names, "Ω", "欧姆 歐姆 ohm ohms");
+        addUnit(names, "MPa", "兆帕 megapascal megapascals");
+        addUnit(names, "kPa", "千帕 kilopascal kilopascals");
+        addUnit(names, "Pa", "帕斯卡 帕 pascal pascals");
+        addUnit(names, "MHz", "兆赫兹 兆赫 megahertz");
+        addUnit(names, "kHz", "千赫兹 千赫 kilohertz");
+        addUnit(names, "Hz", "赫兹 赫茲 赫 hertz");
+        addUnit(names, "K", "开尔文 開爾文 kelvin kelvins");
+        addUnit(names, "°C", "摄氏度 攝氏度 degree_celsius degrees_celsius");
+        return names;
+    }
+
+    private static void addUnit(Map<String, String> names, String symbol, String aliases) {
+        for (String name : aliases.split(" ")) names.put(name.replace("_", " "), symbol);
     }
 
     private Matcher take(Pattern pattern) {
