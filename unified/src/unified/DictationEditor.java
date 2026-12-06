@@ -499,6 +499,10 @@ final class DictationEditor {
             return canReviewNumbers() && SpokenFormula.canRecheckMultiplier(raw, formatted);
         }
 
+        boolean canReviewWithShorterTail() {
+            return canReviewNumbers() && SpokenFormula.canRecheckEnglishResult(raw, formatted);
+        }
+
         Draft withNumberReview(String spoken) {
             if (spoken.isEmpty() || !canReviewNumbers()) return this;
             VoicePhraseHints.Change correction = SpokenFormula.recheckedNumber(raw, formatted, spoken);

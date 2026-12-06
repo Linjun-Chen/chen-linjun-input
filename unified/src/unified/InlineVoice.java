@@ -651,6 +651,7 @@ public final class InlineVoice {
         panel.waiting(t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
         File multiplierModel = utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
         runtime.reviewNumber(reviewDirectory, VoiceOptions.numberReviewLanguage(language), samples, multiplierModel,
+            utterance.canReviewWithShorterTail(),
             heard -> utterance.withNumberReview(heard).numberSuggestion, heard -> main.post(() -> {
             if (draft != utterance) return;
             changing = false;

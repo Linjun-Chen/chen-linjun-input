@@ -16,7 +16,9 @@ public final class SpeechCaptureBufferTest {
         recoveryKeepsTheOriginalPcm();
         recoverySkipsEmptyCancelledAndAcceptedTakes();
         automaticTimeoutRecoversQuietSpeech();
-        System.out.println("Eight capture-buffer scenarios passed");
+        numberReviewKeepsPaddingAndOriginalAudio();
+        numberReviewLeavesShortTailsAndSilenceAlone();
+        System.out.println("Ten capture-buffer scenarios passed");
     }
 
     private static void releasePreservesQuietTail() {
@@ -117,6 +119,24 @@ public final class SpeechCaptureBufferTest {
             "automatic recovery discarded or trimmed the take");
         check(automatic.finish(false, false, (audio, length, peak) -> false).length == 0,
             "non-speech at the automatic timeout reached recognition");
+    }
+
+    private static void numberReviewKeepsPaddingAndOriginalAudio() {
+        float[] original = new float[2 * RATE];
+        Arrays.fill(original, RATE / 5, RATE, 0.01f);
+        float[] shorter = SpeechCaptureBuffer.shortenQuietTail(original, RATE);
+        check(shorter.length == 132 * RATE / 100, "preserve 320 milliseconds after the last speech frame");
+        check(original.length == 2 * RATE && Arrays.equals(shorter, Arrays.copyOf(original, shorter.length)),
+            "review changed part of the original PCM");
+    }
+
+    private static void numberReviewLeavesShortTailsAndSilenceAlone() {
+        float[] samples = new float[2 * RATE];
+        check(SpeechCaptureBuffer.shortenQuietTail(samples, RATE) == samples, "silence needs no retry");
+        Arrays.fill(samples, RATE, 3 * RATE / 2, 0.01f);
+        check(SpeechCaptureBuffer.shortenQuietTail(samples, RATE) == samples, "don't recrop a short tail");
+        Arrays.fill(samples, 9 * RATE / 5, 19 * RATE / 10, 0.003f);
+        check(SpeechCaptureBuffer.shortenQuietTail(samples, RATE) == samples, "preserve quiet speech at the end");
     }
 
     private static void feed(SpeechCaptureBuffer take, int count, short sample) {

@@ -729,6 +729,7 @@ public final class DictationEditorTest {
         String raw = "2 to the third power equals eighth";
         DictationEditor.Draft ordinal = DictationEditor.draft(raw, null, "", true);
         same("a bare ordinal can request a second reading", true, ordinal.canReviewNumbers());
+        same("the bare ordinal can use a shorter quiet tail", true, ordinal.canReviewWithShorterTail());
         for (String alternate : new String[] {raw, "2 to the third power equals one eighth",
                 "3 to the third power equals twenty-seven", "2 to the second power equals four"}) {
             same("the complete equation must be corroborated", ordinal, ordinal.withNumberReview(alternate));
@@ -740,11 +741,13 @@ public final class DictationEditorTest {
 
         String mixed = "算式是 2 cubed 等于 eighth";
         DictationEditor.Draft mixedOrdinal = DictationEditor.draft(mixed, null, "", true);
+        same("bilingual equality can use a shorter quiet tail", true, mixedOrdinal.canReviewWithShorterTail());
         same("mixed-language review retains the label", "算式是 2³=8",
             accept(mixedOrdinal.withNumberReview("算式是二的立方等于八"), 0));
 
         String wrongScale = "Eight thousand plus fifteen equals a thousand and 15.";
         DictationEditor.Draft scale = DictationEditor.draft(wrongScale, null, "", true);
+        same("place-value review keeps the original framing", false, scale.canReviewWithShorterTail());
         same("preserve both spoken quantities", "8000+15=1015", scale.formatted);
         same("a confirmed place-value change requires user acceptance", "1000+15=1015",
             accept(scale.withNumberReview("A thousand plus 15 equals a thousand and 15."), 0));
@@ -768,7 +771,10 @@ public final class DictationEditorTest {
         DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
         same("the literal letter remains in the formatted draft", "2³=H", draft.formatted);
         same("a suitable result can request a second reading", true, draft.canReviewNumbers());
+        same("an ambiguous English result can use a shorter quiet tail", true, draft.canReviewWithShorterTail());
         same("no alternate decode before formatting", false, DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+        same("the original never requests new framing", false,
+            DictationEditor.draft(raw, null, "", false).canReviewWithShorterTail());
         for (String reading : new String[] {
             "2 to the third power equals h", "2 to the third power equals nine", "3 plus 5 equals8",
             "2 to the third power equals eighteen", "2 to the third power equals8 in the next line"
@@ -777,15 +783,18 @@ public final class DictationEditorTest {
         }
         DictationEditor.Draft reviewed = draft.withNumberReview("2 to the third power equals8");
         same("the second reading offers a confirmation", true, reviewed.numberSuggestion);
+        same("a confirmed reading skips further decoding", false, reviewed.canReviewWithShorterTail());
         same("confirm only the result", "2³=8", accept(reviewed, 0));
         same("declining preserves the letter", "2³=H", reviewed.withAcceptedTerms(new BitSet()));
         same("the raw draft is still available", raw, reviewed.raw);
         for (String guard : new String[] {
             "x to the third power equals H.", "3 squared equals H.", "Two cubed equals A.", "Eight equals H.",
-            "Two cubed equals the letter H.", "The notes record two cubed equals H.", "“Two cubed equals H.”"
+            "Two cubed equals the letter H.", "The notes record two cubed equals H.", "“Two cubed equals H.”",
+            "请原样抄录，二的立方 equals H。"
         }) {
-            same("keep literal variables and quoted formulas / " + guard, false,
-                DictationEditor.draft(guard, null, "", true).canReviewNumbers());
+            DictationEditor.Draft literal = DictationEditor.draft(guard, null, "", true);
+            same("keep literal variables and quoted formulas / " + guard, false, literal.canReviewNumbers());
+            same("never shorten the tail for a literal reading / " + guard, false, literal.canReviewWithShorterTail());
         }
     }
 

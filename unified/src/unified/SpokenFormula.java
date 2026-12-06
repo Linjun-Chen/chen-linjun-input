@@ -767,6 +767,11 @@ final class SpokenFormula {
         }
     }
 
+    static boolean canRecheckEnglishResult(String raw, String formatted) {
+        var review = englishNumberReview(raw, formatted);
+        return review != null && review.expected != null;
+    }
+
     /** Review a possible misheard number only within one complete equality. */
     private static EnglishNumberReview englishNumberReview(String raw, String formatted) {
         if (LITERAL_NOTE.matcher(raw).find()) return null;

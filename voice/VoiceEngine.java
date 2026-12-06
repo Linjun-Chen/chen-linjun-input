@@ -4,6 +4,7 @@ package local.rime.voice;
 import android.util.Log;
 import java.io.File;
 import java.io.IOException;
+import java.util.function.Predicate;
 import com.k2fsa.sherpa.onnx.OfflineModelConfig;
 import com.k2fsa.sherpa.onnx.OfflineRecognizer;
 import com.k2fsa.sherpa.onnx.OfflineRecognizerConfig;
@@ -60,13 +61,22 @@ final class VoiceEngine {
             && frames > 0 && frames <= seconds * RATE;
     }
 
-    static String decodeNumberReview(File directory, String language, float[] samples) {
+    static String decodeNumberReview(File directory, String language, float[] samples, boolean retryQuietTail,
+            Predicate<String> corroborates) {
         if (!supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length)) return "";
         VoiceEngine retry = new VoiceEngine();
         try {
             // An unconstrained second reading can recover numbers lost in English mode.
             retry.prepare(directory, "en".equals(language) ? "auto" : language, false);
-            return retry.decode(samples);
+            String heard = retry.decode(samples);
+            if (retryQuietTail && !corroborates.test(heard)) {
+                float[] shorter = SpeechCaptureBuffer.shortenQuietTail(samples, RATE);
+                if (shorter != samples) {
+                    String alternative = retry.decode(shorter);
+                    if (corroborates.test(alternative)) return alternative;
+                }
+            }
+            return heard;
         } catch (IOException | RuntimeException | LinkageError unavailable) {
             Log.w(VoiceRuntime.TAG, "Spoken-number review unavailable: " + unavailable.getClass().getSimpleName());
             return "";

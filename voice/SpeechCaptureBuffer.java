@@ -76,4 +76,23 @@ final class SpeechCaptureBuffer {
         int end = userStopped || endPause == 0 ? size : Math.min(size, lastLoud + automaticPadding);
         return Arrays.copyOf(audio, end);
     }
+
+    /** Shortens a long quiet tail for a second reading without changing the original audio. */
+    static float[] shortenQuietTail(float[] samples, int rate) {
+        int window = rate / 100;
+        int padding = rate * 320 / 1000;
+        int minimumTrim = rate / 5;
+        double activity = window * 0.0025 * 0.0025;
+        for (int end = samples.length; end >= window; end -= window) {
+            double squares = 0;
+            for (int index = end - window; index < end; index++) {
+                squares += samples[index] * samples[index];
+            }
+            if (squares > activity) {
+                return samples.length - end >= padding + minimumTrim
+                    ? Arrays.copyOf(samples, end + padding) : samples;
+            }
+        }
+        return samples;
+    }
 }
