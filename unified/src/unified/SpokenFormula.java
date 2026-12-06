@@ -173,6 +173,9 @@ final class SpokenFormula {
     private static final String INDEX_VALUE = "(?:" + INTEGER + "|" + ENGLISH_INTEGER + ")(?![A-Za-z0-9_])";
     private static final Pattern SUBSCRIPT = Pattern.compile(INDEX_MARKER + "(" + INDEX_VALUE + ")",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern SHORT_SUBSCRIPT = Pattern.compile("sub(?:[ \\t]+|(?=[0-9]))(" + INDEX_VALUE + ")",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern LATIN_LETTER = Pattern.compile("[A-Za-z]");
     private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?[" + SUBSCRIPTS + "]+");
     private static final String WORD_START = "(?<![A-Za-z0-9_])";
     private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + INDEX_VALUE + ")";
@@ -235,6 +238,10 @@ final class SpokenFormula {
         + "|(小于|小於|" + LESS_THAN + "(?![A-Za-z])|<))"
         + "(?:[ \\t　]*" + PAUSE + ")?", Pattern.CASE_INSENSITIVE);
     private static final String OPERATORS = "+−×÷≠≥≤=><";
+    private static final String GROUP_SUFFIXES = "和差积積商";
+    private static final String GROUP_OPERATORS = "+−××÷";
+    private static final Pattern GROUP_SUFFIX = Pattern.compile("的([" + GROUP_SUFFIXES + "])");
+    private static final Pattern VARIABLE = Pattern.compile("[A-Za-zπ]");
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
@@ -1053,21 +1060,48 @@ final class SpokenFormula {
         Operand first = operand();
         if (first == null) return null;
         StringBuilder result = new StringBuilder(first.text);
+        char comparison = 0;
+        boolean equalityChain = false;
+        int groupStart = 0;
+        char groupOperator = 0;
+        boolean ambiguousGroup = false;
         Matcher operator;
         while ((operator = take(OPERATOR)) != null) {
             int group = 1;
             while (operator.group(group) == null) group++;
+            char symbol = OPERATORS.charAt(group - 1);
             if (group > 4) {
-                if (!allowComparison) return null;
-                allowComparison = false;
+                if (!allowComparison || (comparison != 0 && (comparison != '=' || symbol != '='))) return null;
+                equalityChain = comparison == '=';
+                comparison = symbol;
+                groupStart = result.length() + 1;
+                groupOperator = 0;
+                ambiguousGroup = false;
+            } else {
+                ambiguousGroup |= groupOperator != 0 && (groupOperator != symbol || symbol == '−' || symbol == '÷');
+                groupOperator = symbol;
             }
             Operand next = operand();
             if (next == null) return null;
-            char symbol = OPERATORS.charAt(group - 1);
             result.append(symbol).append(next.after(symbol));
             hasMath = true;
+            Matcher suffix = take(GROUP_SUFFIX);
+            if (suffix != null) {
+                // A named group can wrap a homogeneous calculation on this side of the comparison.
+                // When it could apply to multiple spans, keep the spoken wording.
+                char namedOperator = GROUP_OPERATORS.charAt(GROUP_SUFFIXES.indexOf(suffix.group(1).charAt(0)));
+                if (ambiguousGroup || groupOperator != namedOperator) return null;
+                result.insert(groupStart, '(').append(')');
+                Matcher power = take(POWER);
+                if (power != null) {
+                    String exponent = exponent(power);
+                    if (exponent == null) return null;
+                    result.append(exponent);
+                }
+                groupOperator = 0;
+            }
         }
-        return result.toString();
+        return equalityChain && VARIABLE.matcher(result).find() ? null : result.toString();
     }
 
     private Operand operand() {
@@ -1105,6 +1139,8 @@ final class SpokenFormula {
             }
         }
         Matcher subscript = take(SUBSCRIPT);
+        boolean explicitSubscript = subscript != null;
+        if (!explicitSubscript && LATIN_LETTER.matcher(base).matches()) subscript = take(SHORT_SUBSCRIPT);
         Matcher writtenSubscript = subscript == null ? take(WRITTEN_SUBSCRIPT) : null;
         if (subscript != null) {
             String index = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
@@ -1124,7 +1160,8 @@ final class SpokenFormula {
             if (exponent == null) return null;
             base = (fraction || percent ? "(" + base + ")" : base) + exponent;
         }
-        hasMath |= grouped || fraction || radical || subscript != null || writtenSubscript != null || power != null;
+        // “A sub 2” also occurs outside maths. The short form needs another mathematical cue.
+        hasMath |= grouped || fraction || radical || explicitSubscript || writtenSubscript != null || power != null;
         if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
