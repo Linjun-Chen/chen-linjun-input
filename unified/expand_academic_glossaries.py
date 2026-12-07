@@ -92,6 +92,12 @@ REFERENCE_SOURCES = (
 )
 
 
+MECHANICS_SOURCES = (
+    Glossary("mechanics", 14708, "國家教育研究院-力學學術名詞", "naer-mechanics.csv",
+             "67a144265e311d94b73b0b363f10725855d246aeb248a66890e311cc394a5c2c", CHINESE),
+)
+
+
 class Batch(NamedTuple):
     base_apk_sha: str
     manifest_name: str
@@ -107,6 +113,8 @@ BATCHES = {
                          "engineering.json", "suishen_expansion_engineering", ENGINEERING_SOURCES),
     "reference": Batch("c3a9ec1bb4b89561ea8aad1e244b59707e39100f1505564a9a315ff415f3681d",
                        "reference-terms.json", "suishen_expansion_reference", REFERENCE_SOURCES, "2026-12-07"),
+    "mechanics": Batch("ae07b6215e86e9f776fd4f9818253d16ea1245baa547a27738d889d9e0d29cd1",
+                       "mechanics-terms.json", "suishen_expansion_academic", MECHANICS_SOURCES, "2026-12-07"),
 }
 
 

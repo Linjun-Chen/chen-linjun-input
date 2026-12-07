@@ -4,9 +4,11 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.156 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.156/suishen-input-test-beta156-arm64.apk)** · [Windows beta.155 offline dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.155/suishen-input-windows-beta155-review-preview.zip)
+**[Download the isolated beta.157 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.157/suishen-input-test-beta157-arm64.apk)** · [Windows beta.155 offline dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.155/suishen-input-windows-beta155-review-preview.zip)
 
 **Type maths on Android.** Type `xdepingfang` in Full Pinyin or `xdepkfh` in Xiaohe, then press Space for `x²`. Type `sin'x` in either layout for `sin(x)`. The keyboard also supports logarithms, absolute values and factorials. Hold Space, say “lowercase Y squared,” then choose **Format** for `y²`. [Functions and factorials](unified/BETA-156.md#english) · [Fractions and scripts](unified/BETA-152.md#english) · [Dictate formulas](unified/BETA-145.md#english)
+
+**Mechanics dictionary.** The APK adds 3,971 mechanics terms to Full Pinyin and Xiaohe, including 一次矩 and 惯性加速度. [Dictionary and results](unified/BETA-157.md#english)
 
 **English predictions, spelling and completion.** In **Tools → Input mode → English suggestions**, type `What` in an empty field and press Space to see `do`, `is`, and `are`. Type `seperate` and press Space for `separate`, or type `analys` for `analysis`. Type `shouldve` and press Space for `should've`. [Contractions](unified/BETA-140.md#english) · [Prediction results](unified/BETA-110.md#english)
 
@@ -55,7 +57,7 @@ Allow about 3 GB of storage to import all packs. If a ZIP copied by USB is missi
 - **Language and dark mode**　Under **Advanced → App language and privacy → App language**, choose English, 简体中文, or Device language. The app follows the phone's light or dark mode. Tap **中/英** for direct English typing, or open **Tools → Input mode** for English suggestions.
 - **Switch back to your usual keyboard**　Tap **Switch keyboard** in the app or open Android’s keyboard picker.
 - **Update an existing installation**　Open the new APK and tap **Update** if its package name and signature match. Back up learned words, phrases and terms under **Sync** before updating. If Android reports a signature conflict, verify the source and signature before migrating.
-- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta156-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta156-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta156-arm64.apk`. [Beta.156 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.156/SHA256SUMS.txt) · [Other pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta157-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta157-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta157-arm64.apk`. [Beta.157 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.157/SHA256SUMS.txt) · [Other pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **Sync learned words with a computer**　Windows supports USB exchange and Drive testing. Rime snapshots can also be exchanged manually on other desktop systems. [Windows USB setup](desktop/WINDOWS.en.md) · [Drive setup](desktop/DICTATION.md#english)
 
 [Build from source](unified/BUILD.md) · [Components and licenses](unified/THIRD_PARTY.md)

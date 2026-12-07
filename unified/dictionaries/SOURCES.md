@@ -156,3 +156,17 @@ Save the CSV files linked from their dataset pages under the filenames in the ma
 ```sh
 python unified/expand_academic_glossaries.py --batch reference --apk BETA146_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/reference-terms.json --output OUTPUT_DIRECTORY
 ```
+
+### 力学术语 / Mechanics terminology
+
+beta.157 从國家教育研究院的力学学术名词表补充材料力学、流体力学、动力学等术语。用 beta.156 已装词表去重，将文形转为简体，检查读音和小鹤编码。初始权重为 1。 [数据集与校验清单](mechanics-terms.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+Beta.157 adds terminology for solid mechanics, fluid mechanics, dynamics, and related fields from the National Academy for Educational Research. The generator checks for duplicates against the beta.156 APK, converts headwords to Simplified Chinese and validates their Pinyin and Xiaohe codes. Each entry starts at weight 1. [Dataset and checksums](mechanics-terms.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+用清单里的下载链接和 SHA-256 保存 `naer-mechanics.csv`，在 Python 3.12 和 OpenCC 1.1.9 下运行。
+
+Use the manifest’s dataset link and SHA-256 to save `naer-mechanics.csv`, then run with Python 3.12 and OpenCC 1.1.9.
+
+```sh
+python unified/expand_academic_glossaries.py --batch mechanics --apk BETA156_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/mechanics-terms.json --output OUTPUT_DIRECTORY
+```

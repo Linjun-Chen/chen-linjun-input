@@ -1,0 +1,83 @@
+{
+  "version": "2026-12-07",
+  "base_apk_sha256": "ae07b6215e86e9f776fd4f9818253d16ea1245baa547a27738d889d9e0d29cd1",
+  "net_new_forms": 3971,
+  "conversion": {
+    "tool": "OpenCC",
+    "version": "1.1.9",
+    "mainland_forms": "tw2s.json",
+    "regional_forms": "tw2sp.json"
+  },
+  "sources": [
+    {
+      "section": "mechanics",
+      "dataset": 14708,
+      "title": "國家教育研究院-力學學術名詞",
+      "filename": "naer-mechanics.csv",
+      "sha256": "67a144265e311d94b73b0b363f10725855d246aeb248a66890e311cc394a5c2c",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/14708",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 8436,
+        "retained": 3971,
+        "unresolved_reading": 594,
+        "unsupported_length_or_shape": 1418,
+        "existing_or_in_batch": 2406,
+        "held_back_after_review": 42,
+        "unknown_character": 5
+      }
+    }
+  ],
+  "excluded_from_release": [
+    "低限频率",
+    "偶合常数",
+    "偶合系数",
+    "共熔温度",
+    "净落差",
+    "加力器",
+    "劳仑兹条件",
+    "半正定性",
+    "反射比",
+    "圆形波",
+    "土壤水份常数",
+    "场分布",
+    "孔隙比",
+    "弱偶合",
+    "德布罗依波",
+    "恢复力矩",
+    "拉午耳定律",
+    "接点法",
+    "断层屑",
+    "有效孔隙率",
+    "有效水分",
+    "极曲线",
+    "检根法",
+    "欧拉坐标",
+    "正定性",
+    "气体动力论",
+    "波子曼常数",
+    "波子曼统计",
+    "波浪运动",
+    "洪水迹",
+    "牛顿势",
+    "相依性",
+    "矢量偶合",
+    "磁阻尼",
+    "节点函数",
+    "节点法",
+    "蓝德分裂因数",
+    "蓝道阻尼",
+    "解析仪",
+    "费克定律",
+    "里曼映射定理"
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_academic_mechanics",
+      "words": 3971,
+      "sha256": "075cc9c7f386d667fc835278d75426abbc4149cf33f1e83e9ced37ede953bef5",
+      "weight": 1
+    }
+  ]
+}
