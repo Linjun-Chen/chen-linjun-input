@@ -161,6 +161,35 @@ class DictationWindowsTest(unittest.TestCase):
                 engine.assert_called_once()
                 recognize.assert_called_once()
 
+    def test_window_reuses_review_model_for_distinct_drafts(self):
+        from dictation_window import DictationWindow
+
+        window = DictationWindow.__new__(DictationWindow)
+        window.mandarin_engine = None
+        directory = Path("review-model")
+        alternate = Path("other-model")
+        cancelled = Mock(return_value=False)
+
+        def decoder(pcm, selected=directory):
+            return mandarin_review_decoder(
+                selected, "sensevoice", "zh", pcm, cancelled=cancelled, load_engine=window.mandarin_recognizer,
+            )
+
+        with (patch("dictation_window.mandarin_review_recognizer", side_effect=[object(), OSError("missing")]) as load,
+              patch("dictation_probe.decode", side_effect=["第一段", "第二段"]) as recognize):
+            first = decoder(b"first")
+            second = decoder(b"second")
+            load.assert_not_called()
+            self.assertEqual(first(), "第一段")
+            self.assertEqual(second(), "第二段")
+            self.assertEqual(first(), "第一段")
+            load.assert_called_once_with(directory, cancelled=cancelled)
+            self.assertEqual([call.args[1] for call in recognize.call_args_list], [b"first", b"second"])
+            self.assertIs(recognize.call_args_list[0].args[0], recognize.call_args_list[1].args[0])
+            with self.assertRaises(OSError):
+                decoder(b"third", alternate)()
+            self.assertEqual(window.mandarin_engine[0], directory)
+
 
 class DictationFormatterSessionTest(unittest.TestCase):
     def test_multiplier_reread_uses_the_independent_model_first(self):

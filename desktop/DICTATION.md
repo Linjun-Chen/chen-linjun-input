@@ -42,7 +42,9 @@
 
 ### 可选的普通话复听
 
-把固定版本的 Fun-ASR-Nano INT8 模型文件放到 D 盘，保留 `Qwen3-0.6B` 子目录。另需约 1.01 GB 空间。启动时加 `-MandarinReviewDirectory`。Windows 先用平时的模型出原稿，点「整理」后才复听普通话录音。出现「采用所选改词」时，核对前后文字再逐条确认。点「换回原稿」可撤销这些修改。复听会多等几秒，同一份原稿再次整理时会复用上次的识别结果。 [固定版本的模型文件](https://huggingface.co/csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30/tree/6f16bd378457e13f36ccf3910df9017f96c346fb) · [模型来源与许可](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512)
+把固定版本的 Fun-ASR-Nano INT8 模型文件放到 D 盘，保留 `Qwen3-0.6B` 子目录。另需约 1.01 GB 空间。启动时加 `-MandarinReviewDirectory`。Windows 先用平时的模型出原稿，点「整理」后才复听普通话录音。出现「采用所选改词」时，核对前后文字再逐条确认。点「换回原稿」可撤销这些修改。 [固定版本的模型文件](https://huggingface.co/csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30/tree/6f16bd378457e13f36ccf3910df9017f96c346fb) · [模型来源与许可](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512)
+
+第一次复听会加载模型。之后整理新录音时复用这份模型，每段单独识别。切换听写语言或关闭窗口时会释放它。相同原稿再次整理时会复用上次的识别结果。
 
 ```powershell
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh -MandarinReviewDirectory 'D:\RimeLab\fun-asr-nano'
@@ -108,7 +110,9 @@ The command below starts in mixed mode and also makes Mandarin and English avail
 
 ### Optional Mandarin review
 
-Keep the pinned Fun-ASR-Nano INT8 files together, including the `Qwen3-0.6B` subfolder. They take about 1.01 GB. Add `-MandarinReviewDirectory 'D:\RimeLab\fun-asr-nano'` to the Mandarin launch command. The window first shows the original transcript. **Format** can then listen again on your computer. Check the surrounding words and choose **Apply selected change** to accept one suggestion at a time. **Restore draft** undoes these changes. The first review takes a few extra seconds, and formatting the same draft again reuses the result. [Pinned files](https://huggingface.co/csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30/tree/6f16bd378457e13f36ccf3910df9017f96c346fb) · [Model and license](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512)
+Keep the pinned Fun-ASR-Nano INT8 files together, including the `Qwen3-0.6B` subfolder. They take about 1.01 GB. Add `-MandarinReviewDirectory 'D:\RimeLab\fun-asr-nano'` to the Mandarin launch command. The window first shows the original transcript. **Format** can then listen again on your computer. Check the surrounding words and choose **Apply selected change** to accept one suggestion at a time. **Restore draft** undoes these changes. [Pinned files](https://huggingface.co/csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30/tree/6f16bd378457e13f36ccf3910df9017f96c346fb) · [Model and license](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512)
+
+The first review loads the model. Each new recording is decoded independently with that model until you switch the dictation language or close the window. Formatting the same draft again reuses its recognition result.
 
 Beta.75 verified the start and stop shortcuts, simulated audio capture, raw draft, formula formatting, insertion of `²`, and undo on a separate Windows desktop. It also verified insertion into a separate native editor process and guarded password and read-only fields and insertion during capture. Physical microphones and third-party editors still need testing. The second command above verifies the raw and formatted drafts in the terminal.
 

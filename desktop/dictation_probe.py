@@ -207,27 +207,34 @@ def letter_review_decoder(directory, primary_model, pcm, rate=RATE, *, alternate
     return rehear
 
 
-def mandarin_review_decoder(directory, model, language, pcm, rate=RATE, *, cancelled):
+def mandarin_review_recognizer(directory, *, cancelled):
+    from sherpa_onnx import OfflineRecognizer
+
+    for name, expected in MANDARIN_REVIEW_FILES.items():
+        if cancelled():
+            return None
+        with (directory / name).open("rb") as source:
+            if file_digest(source, "sha256").hexdigest() != expected:
+                raise ValueError(f"Unexpected Mandarin review model file: {name}")
+    if cancelled():
+        return None
+    return OfflineRecognizer.from_funasr_nano(
+        encoder_adaptor=str(directory / "encoder_adaptor.int8.onnx"),
+        llm=str(directory / "llm.int8.onnx"), embedding=str(directory / "embedding.int8.onnx"),
+        tokenizer=str(directory / "Qwen3-0.6B"), num_threads=4, sample_rate=RATE, provider="cpu",
+        language="", itn=True, max_new_tokens=512, temperature=1e-6, seed=42, hotwords="",
+    )
+
+
+def mandarin_review_decoder(directory, model, language, pcm, rate=RATE, *, cancelled,
+                            load_engine=mandarin_review_recognizer):
     if directory is None or model != "sensevoice" or language != "zh" or not pcm:
         return None
 
     def rehear():
-        from sherpa_onnx import OfflineRecognizer
-
-        for name, expected in MANDARIN_REVIEW_FILES.items():
-            if cancelled():
-                return ""
-            with (directory / name).open("rb") as source:
-                if file_digest(source, "sha256").hexdigest() != expected:
-                    raise ValueError(f"Unexpected Mandarin review model file: {name}")
-        if cancelled():
+        engine = load_engine(directory, cancelled=cancelled)
+        if engine is None:
             return ""
-        engine = OfflineRecognizer.from_funasr_nano(
-            encoder_adaptor=str(directory / "encoder_adaptor.int8.onnx"),
-            llm=str(directory / "llm.int8.onnx"), embedding=str(directory / "embedding.int8.onnx"),
-            tokenizer=str(directory / "Qwen3-0.6B"), num_threads=4, sample_rate=RATE, provider="cpu",
-            language="", itn=True, max_new_tokens=512, temperature=1e-6, seed=42, hotwords="",
-        )
         return decode(engine, pcm, rate, model=MANDARIN_REVIEW_MODEL, cancelled=cancelled)
 
     return cache(rehear)

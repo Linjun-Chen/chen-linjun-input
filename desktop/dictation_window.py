@@ -15,8 +15,8 @@ import tkinter as tk
 from tkinter import filedialog, ttk
 
 from dictation_probe import (
-    MODELS, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder, number_review_decoders,
-    recognizer, recording,
+    MODELS, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder,
+    mandarin_review_recognizer, number_review_decoders, recognizer, recording,
 )
 
 
@@ -74,6 +74,7 @@ class DictationWindow:
         }
         self.engine = None
         self.number_engine = None
+        self.mandarin_engine = None
         self.original = ""
         self.rehear = None
         self.pending_formula = None
@@ -221,7 +222,8 @@ class DictationWindow:
         language = mode if model == "sensevoice" else "auto"
 
         def loaded(engine):
-            self.engine, self.number_engine = engine, None
+            self.engine = engine
+            self.number_engine = self.mandarin_engine = None
             self.model_dir, self.model, self.language = directory, model, language
             self.model_paths[model] = directory
             self.mode = mode
@@ -317,6 +319,14 @@ class DictationWindow:
             self.number_engine = key, recognizer(*key, use_itn=False)
         return self.number_engine[1]
 
+    def mandarin_recognizer(self, directory, *, cancelled):
+        if self.mandarin_engine is not None and self.mandarin_engine[0] == directory:
+            return self.mandarin_engine[1]
+        engine = mandarin_review_recognizer(directory, cancelled=cancelled)
+        if engine is not None:
+            self.mandarin_engine = directory, engine
+        return engine
+
     def transcribe(self, pcm, rate=RATE):
         raw = decode(self.engine, pcm, rate, model=self.model, language=self.language)
         reviews = number_review_decoders(
@@ -325,8 +335,10 @@ class DictationWindow:
         ) if raw else (None, None)
         letter = letter_review_decoder(self.model_paths.get("x-asr"), self.model, pcm, rate,
                                        alternate_engine=self.alternate_recognizer) if raw else None
-        mandarin = mandarin_review_decoder(self.mandarin_review_dir, self.model, self.language, pcm, rate,
-                                           cancelled=self.closing.is_set) if raw else None
+        mandarin = mandarin_review_decoder(
+            self.mandarin_review_dir, self.model, self.language, pcm, rate,
+            cancelled=self.closing.is_set, load_engine=self.mandarin_recognizer,
+        ) if raw else None
         return raw, (*reviews, letter, mandarin)
 
     def draft(self, transcription):
@@ -490,7 +502,7 @@ class DictationWindow:
         # Wait for any local work to finish before removing compiled classes.
         self.jobs.shutdown(wait=True, cancel_futures=True)
         self.formatter.close()
-        self.engine = self.number_engine = None
+        self.engine = self.number_engine = self.mandarin_engine = None
 
 
 def main():
