@@ -4,13 +4,13 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.165 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.165/suishen-input-test-beta165-arm64.apk)** · [Windows beta.164 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.164/suishen-input-windows-beta164-dictation-preview.zip)
+**[下载 beta.166 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.166/suishen-input-test-beta166-arm64.apk)** · [Windows beta.164 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.164/suishen-input-windows-beta164-dictation-preview.zip)
 
 **手机打公式**　底数已经上屏时，全拼输入 `depingfang` 再按空格加上 `²`，小鹤双拼用 `depkfh`。两种方案都可以用 `sin'x` 输入 `sin(x)`。长按空格说「余弦左括号零右括号等于一」，出原稿后点「整理」得到 `cos(0)=1`。 [手机和 Windows 口述函数](unified/BETA-158.md) · [键盘函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
 
 **全拼短句**　连续输入 `tangmumaileliangche`，展开「更多」可选「汤姆买了辆车」。240 条独立短句的前七命中从 193 条增加到 204 条。 [beta.162 用法与自测](unified/BETA-162.md)
 
-**专名和专业词库**　全拼和小鹤新增 48,645 个统计术语、新闻传播术语和外国地名译名。词库随 APK 一起安装。 [本次词库和对照结果](unified/BETA-165.md) · [此前的专名词库](unified/BETA-160.md)
+**专名和专业词库**　全拼少打最后一键也能找到词，例如输入 `weinisiwa` 后点候选「威尼斯湾」。全拼和小鹤内置 48,645 个统计术语、新闻传播术语和外国地名译名。 [补全示例与测试](unified/BETA-166.md) · [词库来源](unified/BETA-165.md)
 
 **英文联想、纠错和补全**　在「工具 → 输入模式 → 英文联想」中，从空白输入框输入 `What` 后按空格，候选是 `do`、`is`、`are`。输入 `seperate` 后按空格得到 `separate`，输入 `analys` 可补全 `analysis`。输入 `shouldve` 后按空格可得到 `should've`。 [英文缩写](unified/BETA-140.md) · [联想对照结果](unified/BETA-110.md#对照结果)
 
@@ -34,7 +34,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 
 ## 两步开始打字
 
-1. 用手机文件管理打开 `suishen-input-test-beta165-arm64.apk`，按系统提示安装或更新。
+1. 用手机文件管理打开 `suishen-input-test-beta166-arm64.apk`，按系统提示安装或更新。
 2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
 
 ## 按需下载增强包
@@ -57,7 +57,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 - **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。点「中/英」切换直输，或从键盘的「工具 → 输入模式」开启英文联想。
 - **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
 - **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。
-- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta165-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta165-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta165-arm64.apk`。 [beta.165 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.165/SHA256SUMS.txt) · [其他增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-test-beta166-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-test-beta166-arm64.apk`，Linux 用 `sha256sum suishen-input-test-beta166-arm64.apk`。 [beta.166 校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.166/SHA256SUMS.txt) · [其他增强包校验清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
 - **和电脑同步学习词频**　Windows 支持 USB 词频交换，也可试用 Drive。其他桌面平台可用 Rime 快照手动交换。 [Windows USB 设置](desktop/WINDOWS.md) · [Drive 设置](unified/README.md#有-google-账号时试用-drive-自动同步)
 
 [完整使用说明](unified/README.md) · [源码构建](unified/BUILD.md) · [组件与许可](unified/THIRD_PARTY.md)

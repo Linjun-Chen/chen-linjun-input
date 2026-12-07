@@ -9,6 +9,39 @@ from prepare import write_exact_prefix_table
 
 
 class ExactPrefixTest(unittest.TestCase):
+    def test_glossary_completions_respect_existing_complete_codes_and_prefixes(self):
+        with TemporaryDirectory() as directory:
+            profile = Path(directory)
+            (profile / "cn_dicts").mkdir()
+            header = "---\nname: example\n...\n"
+            (profile / "rime_ice.dict.yaml").write_text(header, encoding="utf-8")
+            (profile / "suishen_collocations.dict.yaml").write_text(
+                header + "青竹松\tqing zhu song\t20\n", encoding="utf-8",
+            )
+            (profile / "cn_dicts/base.dict.yaml").write_text(
+                header + "威尼斯\twei ni si\t20\n"
+                         "水轮架\tshui lun jia\t20\n"
+                         "青石山道\tqing shi shan dao\t20\n", encoding="utf-8",
+            )
+            glossary = profile / "cn_dicts/glossary.dict.yaml"
+            glossary.write_text(
+                header + "威尼斯湾\twei ni si wan\t1\n"
+                         "水轮间\tshui lun jian\t1\n"
+                         "青竹诵\tqing zhu song\t1\n"
+                         "青石山\tqing shi shan\t1\n"
+                         "蓝石图\tlan shi tu\t1\n",
+                encoding="utf-8",
+            )
+            catalog = profile / "catalog.txt"
+            catalog.write_text("蓝石土\tlanshitu\t1\n", encoding="utf-8")
+            target = profile / "prefixes.txt"
+            write_exact_prefix_table(catalog, target, glossary_tables=[glossary])
+            self.assertEqual([line for line in target.read_text(encoding="utf-8").splitlines()
+                              if not line.startswith("#")], [
+                "蓝石土\tlanshit\t1",
+                "威尼斯湾\tweinisiwa\t1",
+            ])
+
     def test_requires_one_missing_key_and_a_unique_catalog_completion(self):
         # Give the writer unsorted input. Cap the cases at ordinary letter-code prefixes.
         rows = (

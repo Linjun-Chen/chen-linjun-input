@@ -3,6 +3,7 @@
 
 import argparse
 import hashlib
+from itertools import chain
 import json
 from pathlib import Path, PurePosixPath
 import re
@@ -151,8 +152,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10163"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.163"'),
+        ("versionCode = 20261101", "versionCode = 10166"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.166"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1923,7 +1924,43 @@ def exact_prefix_completions(words):
     return aliases
 
 
-def write_exact_prefix_table(source, output, preserved=None):
+def dictionary_pinyin_codes(source):
+    """Yield explicitly spelled dictionary rows without YAML metadata."""
+    with source.open(encoding="utf-8-sig") as stream:
+        for line in stream:
+            if line.strip() == "...":
+                break
+        else:
+            raise ValueError(f"Missing dictionary header terminator: {source.name}")
+        for line in stream:
+            if line.startswith("#"):
+                continue
+            fields = line.rstrip("\r\n").split("\t")
+            if len(fields) >= 2 and fields[0] and re.fullmatch(r"[a-z]+(?: [a-z]+)*", fields[1]):
+                yield fields[0], fields[1].replace(" ", "")
+
+
+def glossary_prefix_completions(profile, tables, occupied, catalog):
+    words = dict(chain.from_iterable(dictionary_pinyin_codes(table) for table in tables))
+    extra = {prefix: word for prefix, word in exact_prefix_completions(words).items()
+             if prefix not in occupied and len(prefix) <= 48}
+    lengths = sorted({len(prefix) for prefix in extra})
+    stock = [profile / "rime_ice.dict.yaml", profile / "suishen_collocations.dict.yaml",
+             *sorted((profile / "cn_dicts").glob("*.dict.yaml"))]
+    readings = chain(catalog.items(), chain.from_iterable(dictionary_pinyin_codes(table) for table in stock))
+    for word, code in readings:
+        for length in lengths:
+            if length > len(code):
+                break
+            prefix = code[:length]
+            target = extra.get(prefix)
+            # Keep prefixes with one interpretation across the bundled full codes.
+            if target is not None and (target != word or words[target] != code):
+                del extra[prefix]
+    return extra
+
+
+def write_exact_prefix_table(source, output, preserved=None, glossary_tables=()):
     headers = []
     words = {}
     for line in source.read_text(encoding="utf-8").splitlines():
@@ -1943,21 +1980,30 @@ def write_exact_prefix_table(source, output, preserved=None):
                 raise ValueError(f"Invalid preserved exact prefix: {prefix} {word}")
         aliases.update(preserved)
     rows = [f"{word}\t{prefix}\t1" for prefix, word in sorted(aliases.items())]
+    if glossary_tables:
+        extra = glossary_prefix_completions(output.parent, glossary_tables, aliases, words)
+        headers.append("# Additional completions from the bundled statistics, media and place-name glossaries.")
+        rows.extend(f"{word}\t{prefix}\t1" for prefix, word in sorted(extra.items()))
     save(output, "\n".join(headers + rows) + "\n")
 
 
 def install_exact_dictionary(assets):
     source = HERE / "dictionaries"
+    profile = assets / "rime"
     manifest = json.loads((source / "exact-words.json").read_text(encoding="utf-8"))
+    glossary = json.loads((source / "statistics-media-places.json").read_text(encoding="utf-8"))
+    glossary_tables = [profile / "cn_dicts" / f"{table['name']}.dict.yaml"
+                       for table in glossary["tables"] if table.get("enabled", True)]
     for scheme in ("full", "flypy"):
         filename = f"suishen_exact_words_{scheme}.txt"
         spec = manifest["tables"][scheme]
         if spec["file"] != filename:
             raise ValueError(f"Invalid exact lookup dictionary: {spec['file']}")
         verify(source / filename, spec["sha256"])
-        shutil.copyfile(source / filename, assets / "rime" / filename)
+        shutil.copyfile(source / filename, profile / filename)
         preserved = manifest.get("preserved_prefixes", {}).get(scheme)
-        write_exact_prefix_table(source / filename, assets / "rime" / f"suishen_exact_prefix_{scheme}.txt", preserved)
+        write_exact_prefix_table(source / filename, profile / f"suishen_exact_prefix_{scheme}.txt", preserved,
+                                 glossary_tables if scheme == "full" else ())
     shutil.copyfile(source / "exact-words.json", assets / "licenses/suishen-dictionary/exact-words.json")
     initials = source / "township-initials.json"
     spec = json.loads(initials.read_text(encoding="utf-8"))
