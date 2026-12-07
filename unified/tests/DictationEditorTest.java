@@ -41,6 +41,7 @@ public final class DictationEditorTest {
         misheardOperators();
         fractionSpeechReview();
         compoundFormulaSuggestions();
+        namedFormulaOperands();
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
@@ -779,6 +780,39 @@ public final class DictationEditorTest {
             DictationEditor.Draft review = DictationEditor.draft(control, null, "", true);
             same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);
             same("no inferred change / " + control, review.formatted, acceptAll(review));
+        }
+    }
+
+    private static void namedFormulaOperands() {
+        for (String[] example : new String[][] {
+            {"三乘三乘三除以一乘一乘一的积。", "3×3×3÷(1×1×1)"},
+            {"六除以二乘三的积", "6÷(2×3)"},
+            {"七分之五乘一除以二十一分之十的商。", "5/7×(1÷(10/21))"},
+            {"五乘七加二的和等于四十五。", "5×(7+2)=45"},
+            {"七分之二除以四分之一与七分之一的和等于十一分之八。", "2/7÷((1/4)+1/7)=8/11"},
+            {"四除以三减一的差。", "4÷(3−1)"},
+            {"一百二十除以二乘五的積乘三。", "120÷(2×5)×3"},
+            {"0.8乘7.2加X的和除以0.8等于7.92除以0.8。", "0.8×(7.2+X)÷0.8=7.92÷0.8"},
+            {"A乘3X加7Y加Z的和加B乘2X加5Y加Z的和等于X加3Y加Z。",
+                "A×(3X+7Y+Z)+B×(2X+5Y+Z)=X+3Y+Z"},
+            {"算式是，六除以二乘三的积，随后检查。", "算式是 6÷(2×3)，随后检查。"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
+            same("scope remains a suggestion / " + example[0], true, draft.formulaSuggestion);
+            same("original words stay available", example[0], draft.raw);
+            same("declining keeps the original scope", draft.formatted, draft.withAcceptedTerms(new BitSet()));
+            same("accepted scope preserves operands and case", example[1], accept(draft, 0));
+            same("raw mode preserves the original text", example[0],
+                DictationEditor.draft(example[0], null, "", false).formatted);
+        }
+        for (String text : new String[] {
+            "三乘十减二减一的差。", "三乘二十四除以四除以三的商。",
+            "六除以零乘三的积。", "六除以二乘三的积等于五。",
+            "六除以二乘三的积平方米。", "请照抄算式是六除以二乘三的积。",
+            "分了六批，再把两乘三的积记录下来。", "三乘根号X的平方加Y的和等于九。",
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(text, null, "", true);
+            same("leave invalid or ambiguous scope intact / " + text, false, draft.formulaSuggestion);
         }
     }
 

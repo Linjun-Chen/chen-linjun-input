@@ -705,7 +705,7 @@ final class SpokenFormula {
             input = ENGLISH_GROUPED_INTEGER.matcher(input).replaceAll(match -> match.group().replace(",", ""));
         }
         SpokenFormula parser = new SpokenFormula(input);
-        String rendered = parser.parse(true, inferGrouping);
+        String rendered = parser.parse(true, inferGrouping ? Grouping.CHECKED : Grouping.EXPLICIT);
         if (rendered != null && parser.at == input.length()
                 && (parser.hasMath || parser.hasUnits && !label.isEmpty())) {
             if (parser.spokenGreek && label.isEmpty() && !parser.hasFunction
@@ -721,7 +721,7 @@ final class SpokenFormula {
         if (!shorthand.find()) return null;
         String explicit = shorthand.replaceFirst(" equals ");
         SpokenFormula parser = new SpokenFormula(explicit);
-        String rendered = parser.parse(true, false);
+        String rendered = parser.parse(true, Grouping.EXPLICIT);
         if (rendered == null || parser.at != explicit.length()) return null;
         Matcher equality = REVIEW_EQUALITY.matcher(rendered);
         return equality.matches() && (equality.group(2) != null || equality.group(3) != null) ? rendered : null;
@@ -1608,7 +1608,7 @@ final class SpokenFormula {
             return parallel == null ? CompoundFormula.sumOfNamedFractions(reading) : parallel;
         }
         SpokenFormula parser = new SpokenFormula(reading, true);
-        String proposal = parser.parse(true, false);
+        String proposal = parser.parse(true, Grouping.EXPLICIT);
         if (parser.at == reading.length() && (continuation || parser.hasMath) && completeArithmetic(proposal)) {
             return proposal;
         }
@@ -1698,13 +1698,16 @@ final class SpokenFormula {
     }
 
     private static VoicePhraseHints.Change compoundFormula(String text, boolean needsNumberReview) {
-        if (LITERAL_NOTE.matcher(text).find() || !hasCompoundScope(text)) return null;
+        if (LITERAL_NOTE.matcher(text).find()) return null;
+        if (!hasCompoundScope(text) && (needsNumberReview || !GROUP_SUFFIX.matcher(text).find())) return null;
         Matcher heading = HEADING.matcher(text);
         boolean labeled = heading.find();
         ExpressionSpan span = numberReviewSpan(text, labeled);
         if (span == null || span.needsBoundaryConfirmation) return null;
         String body = span.in(text).trim();
-        if (body.isEmpty() || body.length() > 160 || !hasCompoundScope(body)) return null;
+        if (body.isEmpty() || body.length() > 160) return null;
+        boolean compoundScope = hasCompoundScope(body);
+        if (!compoundScope && (needsNumberReview || !GROUP_SUFFIX.matcher(body).find())) return null;
         int end = body.length();
         if ("。.．".indexOf(body.charAt(end - 1)) >= 0) end--;
         String reading = body.substring(0, end);
@@ -1716,7 +1719,9 @@ final class SpokenFormula {
         boolean existingIsConsistent = consistentArithmetic(existing);
         if ((!equation && !existing.equals(body))
                 || existingIsConsistent && !hasParallelGroups(reading)) return null;
-        String proposal = CompoundFormula.read(reading, !existingIsConsistent && hasExplicitFractionScope(reading));
+        String proposal = compoundScope
+            ? CompoundFormula.read(reading, !existingIsConsistent && hasExplicitFractionScope(reading)) : null;
+        if (proposal == null && !needsNumberReview && existing.equals(body)) proposal = namedOperandReading(reading);
         if (proposal == null || proposal.equals(existing)) return null;
         if (labeled && heading.end() < span.start) {
             int start = heading.end();
@@ -1724,6 +1729,18 @@ final class SpokenFormula {
                 " " + proposal + span.comma);
         }
         return span.replacement(text, proposal, labeled);
+    }
+
+    private static String namedOperandReading(String reading) {
+        SpokenFormula parser = new SpokenFormula(reading);
+        String formula = parser.parse(true, Grouping.NAMED_OPERAND);
+        if (formula == null || parser.at != reading.length() || parser.hasUnits) return null;
+        // Keep the result a suggestion. For a numeric equation, the values must also agree.
+        if (!parser.hasVariable) return completeArithmetic(formula) ? formula : null;
+        int equals = formula.indexOf('=');
+        if (equals < 0 || EXACT_DECIMAL.matcher(formula.substring(0, equals)).matches()
+                || EXACT_DECIMAL.matcher(formula.substring(equals + 1)).matches()) return null;
+        return formula;
     }
 
     private static boolean hasCompoundScope(String text) {
@@ -2577,7 +2594,9 @@ final class SpokenFormula {
         }
     }
 
-    private String parse(boolean allowComparison, boolean inferGrouping) {
+    private enum Grouping { EXPLICIT, CHECKED, NAMED_OPERAND }
+
+    private String parse(boolean allowComparison, Grouping grouping) {
         Operand first = operand();
         if (first == null) return null;
         boolean adjacentProduct = first.implicitProduct;
@@ -2589,13 +2608,17 @@ final class SpokenFormula {
         boolean ambiguousGroup = false;
         int operandStart = 0;
         int proposedGroupStart = -1;
-        boolean proposedGrouping = false;
+        int trailingOperators = 0;
+        char proposedGroupOuterOperator = 0;
+        boolean additiveFactorNeedsResult = false;
+        int proposedGroups = 0;
         while (true) {
             Matcher operator = take(OPERATOR);
             boolean linkedSum = operator == null && take(SUM_LINK) != null;
             if (operator == null && !linkedSum) break;
             // A spoken conjunction must connect only the two operands of a named sum.
-            if (linkedSum && groupOperator != 0) return null;
+            if (linkedSum && groupOperator != 0 && !(grouping == Grouping.NAMED_OPERAND
+                    && (groupOperator == '×' || groupOperator == '÷'))) return null;
             char symbol = linkedSum ? '+' : operatorSymbol(operator);
             if ("+−×÷".indexOf(symbol) < 0) {
                 if (!allowComparison || (comparison != 0 && (comparison != '=' || symbol != '='))) return null;
@@ -2606,7 +2629,15 @@ final class SpokenFormula {
                 ambiguousGroup = false;
                 proposedGroupStart = -1;
             } else {
-                if (inferGrouping) {
+                if (grouping == Grouping.NAMED_OPERAND) {
+                    // A named product, sum or quotient can start after a different multiplication or division.
+                    if (symbol != groupOperator) {
+                        proposedGroupStart = groupOperator == '×' || groupOperator == '÷' ? operandStart : -1;
+                        proposedGroupOuterOperator = groupOperator;
+                        trailingOperators = 0;
+                    }
+                    trailingOperators++;
+                } else if (grouping == Grouping.CHECKED) {
                     if ((symbol == '+' || symbol == '−') && (groupOperator == '×' || groupOperator == '÷')) {
                         proposedGroupStart = operandStart;
                     } else if (symbol != '+' || groupOperator != '+') {
@@ -2619,7 +2650,8 @@ final class SpokenFormula {
             Operand next = operand();
             if (next == null) return null;
             // Ask for a named group or parentheses to disambiguate e.g. 六除以二x.
-            if ((symbol == '×' || symbol == '÷') && (adjacentProduct || next.implicitProduct)) return null;
+            if ((symbol == '÷' || symbol == '×' && grouping != Grouping.NAMED_OPERAND)
+                    && (adjacentProduct || next.implicitProduct)) return null;
             adjacentProduct = next.implicitProduct;
             if (symbol == '=' && result.charAt(result.length() - 1) == '!') {
                 // Keep factorial followed by equality distinct from the ASCII spelling of inequality.
@@ -2638,10 +2670,15 @@ final class SpokenFormula {
                 if (groupOperator != namedOperator) return null;
                 int start = groupStart;
                 if (ambiguousGroup) {
-                    // Offer one trailing sum or difference as a grouped factor or divisor.
-                    if (!inferGrouping || proposedGrouping || proposedGroupStart < 0) return null;
+                    if (proposedGroupStart < 0 || grouping == Grouping.CHECKED && proposedGroups != 0) return null;
+                    // Repeated divisions or subtractions need an explicit boundary to name their result.
+                    if (grouping == Grouping.NAMED_OPERAND && trailingOperators > 1
+                            && (namedOperator == '−' || namedOperator == '÷')) return null;
+                    if (proposedGroupOuterOperator == '×' && (namedOperator == '+' || namedOperator == '−')) {
+                        additiveFactorNeedsResult = true;
+                    }
                     start = proposedGroupStart;
-                    proposedGrouping = true;
+                    proposedGroups++;
                 }
                 result.insert(start, '(').append(')');
                 Matcher power = take(POWER);
@@ -2656,7 +2693,10 @@ final class SpokenFormula {
                 adjacentProduct = false;
             }
         }
-        if (inferGrouping && !proposedGrouping) return null;
+        if (grouping != Grouping.EXPLICIT && proposedGroups == 0) return null;
+        // Agreement alone cannot justify two independently inferred numeric boundaries.
+        if (grouping == Grouping.NAMED_OPERAND && proposedGroups > 1 && !hasVariable) return null;
+        if (additiveFactorNeedsResult && comparison != '=') return null;
         if (equalityChain && hasVariable) return null;
         // A phrase like “二的平方根” can be ordinary prose. Require an explicit comparison.
         if (allowComparison && comparison == 0 && hasPostfixRadical) return null;
@@ -2700,7 +2740,7 @@ final class SpokenFormula {
         boolean implicitProduct = false;
         if (grouped) {
             if (function != null) take(FORMULA_PAUSE);
-            String inside = parse(false, false);
+            String inside = parse(false, Grouping.EXPLICIT);
             if (inside == null) return null;
             if (function != null) take(FORMULA_PAUSE);
             if (take(CLOSE) == null
