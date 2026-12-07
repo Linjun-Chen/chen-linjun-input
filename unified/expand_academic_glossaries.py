@@ -97,6 +97,21 @@ MECHANICS_SOURCES = (
              "67a144265e311d94b73b0b363f10725855d246aeb248a66890e311cc394a5c2c", CHINESE),
 )
 
+HUMANITIES_SOURCES = (
+    Glossary("education", 15367, "國家教育研究院-教育學學術名詞", "naer-education.csv",
+             "6a72f8970c4e86999f53063866625df6852b93158b4a425b2a4bd0cab3b87d45", CHINESE),
+    Glossary("library", 15419, "國家教育研究院-圖書館學與資訊科學學術名詞", "naer-library.csv",
+             "0306e6b40dd61ee40fa3eb968702c491e9cde8203ab5efeb4d3bf609ab212838", CHINESE),
+    Glossary("musicians", 15335, "國家教育研究院-音樂名詞-音樂家", "naer-musicians.csv",
+             "b5347eb3f8f6ae1e4dcfebfdde105e7ea9b9b68140d89b1e3edbe5d27ea0b077", CHINESE),
+    Glossary("physicists", 15319, "國家教育研究院-物理學名詞-物理相關科學家", "naer-physicists.csv",
+             "53beaa43682e43b6942f0750c570d58d292206c04202cb04815343f5bfe5871d", CHINESE),
+    Glossary("psychology", 15167, "國家教育研究院-心理學學術名詞", "naer-psychology.csv",
+             "d603fce3628389aa849c73f1af4104653357e715fb82946e35b67507d992f166", CHINESE),
+    Glossary("sports", 15466, "國家教育研究院-體育學術名詞", "naer-sports.csv",
+             "25c53d01d8fc20ce9929f78889dd6484956c7f74e0c0bfef9a316aa537e0674b", CHINESE),
+)
+
 
 class Batch(NamedTuple):
     base_apk_sha: str
@@ -115,6 +130,8 @@ BATCHES = {
                        "reference-terms.json", "suishen_expansion_reference", REFERENCE_SOURCES, "2026-12-07"),
     "mechanics": Batch("ae07b6215e86e9f776fd4f9818253d16ea1245baa547a27738d889d9e0d29cd1",
                        "mechanics-terms.json", "suishen_expansion_academic", MECHANICS_SOURCES, "2026-12-07"),
+    "humanities": Batch("8d62afdf5cd77038a1f1a6ddaec5917a3e51539ced76feeca46747374162a748",
+                        "names-and-humanities.json", "suishen_expansion_reference", HUMANITIES_SOURCES, "2026-12-07"),
 }
 
 

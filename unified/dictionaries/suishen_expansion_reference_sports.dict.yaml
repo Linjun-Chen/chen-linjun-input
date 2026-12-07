@@ -1,0 +1,2064 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-體育學術名詞 (https://data.gov.tw/dataset/15466, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_sports
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一分位姿势	yi fen wei zi shi	1
+一分位姿势挑引	yi fen wei zi shi tiao yin	1
+一分位姿势袭打	yi fen wei zi shi xi da	1
+一分位姿势防守	yi fen wei zi shi fang shou	1
+一只固定住	yi zhi gu ding zhu	1
+一号铁杆	yi hao tie gan	1
+一场比赛时间	yi chang bi sai shi jian	1
+一垒教练	yi lei jiao lian	1
+一级赛事	yi ji sai shi	1
+一般反攻	yi ban fan gong	1
+一般反攻刺	yi ban fan gong ci	1
+一般反攻劈	yi ban fan gong pi	1
+一般犯规	yi ban fan gui	1
+七分位姿势	qi fen wei zi shi	1
+七分位姿势击打	qi fen wei zi shi ji da	1
+七分位姿势挑引	qi fen wei zi shi tiao yin	1
+七分位姿势袭打	qi fen wei zi shi xi da	1
+七分位姿势防守	qi fen wei zi shi fang shou	1
+丈量船	zhang liang chuan	1
+三七步	san qi bu	1
+三人赛	san ren sai	1
+三体船	san ti chuan	1
+三分位姿势击打	san fen wei zi shi ji da	1
+三分位姿势挑引	san fen wei zi shi tiao yin	1
+三分位姿势袭打	san fen wei zi shi xi da	1
+三分位姿势防守	san fen wei zi shi fang shou	1
+三垒教练	san lei jiao lian	1
+三日赛	san ri sai	1
+三段技术	san duan ji shu	1
+三盘两胜制	san pan liang sheng zhi	1
+三秒违例	san miao wei li	1
+三线防守	san xian fang shou	1
+三角传球	san jiao chuan qiu	1
+三角压肘	san jiao ya zhou	1
+三蹄迹	san ti ji	1
+三重连续障碍	san chong lian xu zhang ai	1
+上下转移刺	shang xia zhuan yi ci	1
+上击拳	shang ji quan	1
+上升平衡	shang sheng ping heng	1
+上四方压制	shang si fang ya zhi	1
+上坡跑	shang po pao	1
+上旋击球	shang xuan ji qiu	1
+上旋发球	shang xuan fa qiu	1
+上果岭之击球	shang guo ling zhi ji qiu	1
+上水平系列力量动作	shang shui ping xi lie li liang dong zuo	1
+上端攻击	shang duan gong ji	1
+上端防御	shang duan fang yu	1
+下压踢	xia ya ti	1
+下坡型长板	xia po xing chang ban	1
+下坡跑	xia po pao	1
+下巴带	xia ba dai	1
+下拉索孔	xia la suo kong	1
+下沟球	xia gou qiu	1
+下蹲式	xia dun shi	1
+不合乎规定的器材装备	bu he hu gui ding de qi cai zhuang bei	1
+不完整上搏动作	bu wan zheng shang bo dong zuo	1
+不定向飞靶	bu ding xiang fei ba	1
+不持剑的手	bu chi jian de shou	1
+不破之局	bu po zhi ju	1
+专项体能	zhuan xiang ti neng	1
+专项裁判组	zhuan xiang cai pan zu	1
+专项裁判长	zhuan xiang cai pan zhang	1
+世界举重锦标赛	shi jie ju zhong jin biao sai	1
+世界休闲组织	shi jie xiu xian zu zhi	1
+世界击剑锦标赛	shi jie ji jian jin biao sai	1
+世界划船大师赛	shi jie hua chuan da shi sai	1
+世界划船锦标赛	shi jie hua chuan jin biao sai	1
+世界半程马拉松锦标赛	shi jie ban cheng ma la song jin biao sai	1
+世界大学运动会	shi jie da xue yun dong hui	1
+世界室内划船锦标赛	shi jie shi nei hua chuan jin biao sai	1
+世界小轮车锦标赛	shi jie xiao lun che jin biao sai	1
+世界少棒联盟	shi jie shao bang lian meng	1
+世界帆船	shi jie fan chuan	1
+世界拳击协会	shi jie quan ji xie hui	1
+世界拳击系列赛	shi jie quan ji xi lie sai	1
+世界拳击组织	shi jie quan ji zu zhi	1
+世界杯划船赛	shi jie bei hua chuan sai	1
+世界杯棒球赛	shi jie bei bang qiu sai	1
+世界杯游泳巡回赛	shi jie bei you yong xun hui sai	1
+世界杯软式网球锦标赛	shi jie bei ruan shi wang qiu jin biao sai	1
+世界棒球经典赛	shi jie bang qiu jing dian sai	1
+世界步枪手枪锦标赛	shi jie bu qiang shou qiang jin biao sai	1
+世界海岸划船锦标赛	shi jie hai an hua chuan jin biao sai	1
+世界田径室内锦标赛	shi jie tian jing shi nei jin biao sai	1
+世界田径帕拉锦标赛	shi jie tian jing pa la jin biao sai	1
+世界田径接力锦标赛	shi jie tian jing jie li jin biao sai	1
+世界田径竞走锦标赛	shi jie tian jing jing zou jin biao sai	1
+世界田径越野锦标赛	shi jie tian jing yue ye jin biao sai	1
+世界短水道游泳锦标赛	shi jie duan shui dao you yong jin biao sai	1
+世界移动跑靶锦标赛	shi jie yi dong pao ba jin biao sai	1
+世界羽球联合会	shi jie yu qiu lian he hui	1
+世界羽球锦标赛	shi jie yu qiu jin biao sai	1
+世界超级铁人三项公司	shi jie chao ji tie ren san xiang gong si	1
+世界跆拳道联盟	shi jie tai quan dao lian meng	1
+世界跆拳道锦标赛	shi jie tai quan dao jin biao sai	1
+世界青少年游泳锦标赛	shi jie qing shao nian you yong jin biao sai	1
+世界青少年跳水锦标赛	shi jie qing shao nian tiao shui jin biao sai	1
+世界飞靶锦标赛	shi jie fei ba jin biao sai	1
+业余运动主义	ye yu yun dong zhu yi	1
+东方式握拍法	dong fang shi wo pai fa	1
+两侧裁判	liang ce cai pan	1
+两倍船身	liang bei chuan shen	1
+两次弹跳	liang ci tan tiao	1
+两脚间距离	liang jiao jian ju li	1
+两蹄音步伐	liang ti yin bu fa	1
+两面弧圈球打法	liang mian hu quan qiu da fa	1
+严重重伤	yan zhong zhong shang	1
+个人世界排名	ge ren shi jie pai ming	1
+个人最佳纪录	ge ren zui jia ji lu	1
+个人最适功能区域	ge ren zui shi gong neng qu yu	1
+个人混合式	ge ren hun he shi	1
+个人电子设备	ge ren dian zi she bei	1
+个人计时公路赛	ge ren ji shi gong lu sai	1
+个别召回	ge bie zhao hui	1
+个别罚则	ge bie fa ze	1
+中交叉划水	zhong jiao cha hua shui	1
+中华奥林匹克委员会	zhong hua ao lin pi ke wei yuan hui	1
+中华民国体操协会	zhong hua min guo ti cao xie hui	1
+中华民国体育学会	zhong hua min guo ti yu xue hui	1
+中华民国保龄球协会	zhong hua min guo bao ling qiu xie hui	1
+中华民国冰球协会	zhong hua min guo bing qiu xie hui	1
+中华民国帆船协会	zhong hua min guo fan chuan xie hui	1
+中华民国手球协会	zhong hua min guo shou qiu xie hui	1
+中华民国拳击协会	zhong hua min guo quan ji xie hui	1
+中华民国排球协会	zhong hua min guo pai qiu xie hui	1
+中华民国曲棍球协会	zhong hua min guo qu gun qiu xie hui	1
+中华民国游泳协会	zhong hua min guo you yong xie hui	1
+中华民国滑轮溜冰协会	zhong hua min guo hua lun liu bing xie hui	1
+中华民国篮球协会	zhong hua min guo lan qiu xie hui	1
+中华民国自行车协会	zhong hua min guo zi xing che xie hui	1
+中华民国藤球协会	zhong hua min guo teng qiu xie hui	1
+中华民国跆拳道协会	zhong hua min guo tai quan dao xie hui	1
+中华民国软式网球协会	zhong hua min guo ruan shi wang qiu xie hui	1
+中华职业棒球大联盟	zhong hua zhi ye bang qiu da lian meng	1
+中国体操学校	zhong guo ti cao xue xiao	1
+中场区域	zhong chang qu yu	1
+中央板	zhong yang ban	1
+中央裁判	zhong yang cai pan	1
+中度步伐	zhong du bu fa	1
+中正体育奖章	zhong zheng ti yu jiang zhang	1
+中火手枪	zhong huo shou qiang	1
+中立掷球	zhong li zhi qiu	1
+中立维修	zhong li wei xiu	1
+中立选手	zhong li xuan shou	1
+中端攻击	zhong duan gong ji	1
+中端防御	zhong duan fang yu	1
+中等费力身体活动	zhong deng fei li shen ti huo dong	1
+中途冲刺点	zhong tu chong ci dian	1
+中途计时	zhong tu ji shi	1
+中途计时正式纪录	zhong tu ji shi zheng shi ji lu	1
+中铁杆	zhong tie gan	1
+中间蓝点	zhong jian lan dian	1
+主动负荷	zhu dong fu he	1
+主观健身运动经验量表	zhu guan jian shen yun dong jing yan liang biao	1
+主道与客道	zhu dao yu ke dao	1
+主集团	zhu ji tuan	1
+主题撰写	zhu ti zhuan xie	1
+举重衣	ju zhong yi	1
+乐观型帆船	le guan xing fan chuan	1
+九瓶保龄球	jiu ping bao ling qiu	1
+乳酸系统	ru suan xi tong	1
+争球点	zheng qiu dian	1
+二人接力赛	er ren jie li sai	1
+二分位姿势击打	er fen wei zi shi ji da	1
+二分位姿势挑引	er fen wei zi shi tiao yin	1
+二分位姿势袭打	er fen wei zi shi xi da	1
+二号木杆	er hao mu gan	1
+二次上搏	er ci shang bo	1
+二级赛事	er ji sai shi	1
+二线防守	er xian fang shou	1
+互中对方	hu zhong dui fang	1
+互锁式握杆法	hu suo shi wo gan fa	1
+五分位姿势挑引	wu fen wei zi shi tiao yin	1
+五分位姿势袭打	wu fen wei zi shi xi da	1
+五分位挑引	wu fen wei tiao yin	1
+五号木杆	wu hao mu gan	1
+五盘三胜制	wu pan san sheng zhi	1
+亚洲体操锦标赛	ya zhou ti cao jin biao sai	1
+亚洲保龄球总会	ya zhou bao ling qiu zong hui	1
+亚洲击剑锦标赛	ya zhou ji jian jin biao sai	1
+亚洲十瓶保龄球锦标赛	ya zhou shi ping bao ling qiu jin biao sai	1
+亚洲大学运动总会	ya zhou da xue yun dong zong hui	1
+亚洲室内运动会	ya zhou shi nei yun dong hui	1
+亚洲射箭联盟	ya zhou she jian lian meng	1
+亚洲杯排球锦标赛	ya zhou bei pai qiu jin biao sai	1
+亚洲沙滩排球巡回赛	ya zhou sha tan pai qiu xun hui sai	1
+亚洲沙滩排球锦标赛	ya zhou sha tan pai qiu jin biao sai	1
+亚洲滑轮联合会	ya zhou hua lun lian he hui	1
+亚洲软式网球锦标赛	ya zhou ruan shi wang qiu jin biao sai	1
+亚洲运动会体操赛	ya zhou yun dong hui ti cao sai	1
+亚洲铁人三项联盟	ya zhou tie ren san xiang lian meng	1
+交互理论	jiao hu li lun	1
+交叉步射门	jiao cha bu she men	1
+交叉球道	jiao cha qiu dao	1
+交叉系列动作	jiao cha xi lie dong zuo	1
+交叉阻档	jiao cha zu dang	1
+交换分腿跳	jiao huan fen tui tiao	1
+交换发球权	jiao huan fa qiu quan	1
+交换防守	jiao huan fang shou	1
+交换难度	jiao huan nan du	1
+人体机械效率	ren ti ji xie xiao lv	1
+人体运动学	ren ti yun dong xue	1
+人体运动学原理	ren ti yun dong xue yuan li	1
+人工岩壁	ren gong yan bi	1
+人工攀登	ren gong pan deng	1
+人工草皮球场	ren gong cao pi qiu chang	1
+人的真谛模式	ren de zhen di mo shi	1
+人盯人防守	ren ding ren fang shou	1
+从下而上硬挥	cong xia er shang ying hui	1
+仰式出发握把	yang shi chu fa wo ba	1
+仰式滚转	yang shi gun zhuan	1
+仰式转身标示	yang shi zhuan shen biao shi	1
+仰撑转向系列动作	yang cheng zhuan xiang xi lie dong zuo	1
+仰泳起跳架	yang yong qi tiao jia	1
+仰面位置	yang mian wei zhi	1
+仲裁船	zhong cai chuan	1
+伏击行销	fu ji xing xiao	1
+伏地挺身推跃	fu di ting shen tui yue	1
+休闲效益	xiu xian xiao yi	1
+休闲研究	xiu xian yan jiu	1
+休闲规划	xiu xian gui hua	1
+优先开球者	you xian kai qiu zhe	1
+优势胜	you shi sheng	1
+优霸杯	you ba bei	1
+会场管理	hui chang guan li	1
+传切战术	chuan qie zhan shu	1
+传统的发明	chuan tong de fa ming	1
+伦理行为准则	lun li xing wei zhun ze	1
+伸展缩短周期	shen zhan suo duan zhou qi	1
+伸长步伐	shen chang bu fa	1
+伸长跑步	shen chang pao bu	1
+位置错误	wei zhi cuo wu	1
+低于标准杆一杆	di yu biao zhun gan yi gan	1
+低于标准杆两杆	di yu biao zhun gan liang gan	1
+低强度活动	di qiang du huo dong	1
+低手发球	di shou fa qiu	1
+低手接球	di shou jie qiu	1
+低球截击	di qiu jie ji	1
+体型选材	ti xing xuan cai	1
+体育专业人员	ti yu zhuan ye ren yuan	1
+体育原理	ti yu yuan li	1
+体育哲学	ti yu zhe xue	1
+体育学术	ti yu xue shu	1
+体育实验中学	ti yu shi yan zhong xue	1
+体育政策分析	ti yu zheng ce fen xi	1
+体育政策论述	ti yu zheng ce lun shu	1
+体育教学教材	ti yu jiao xue jiao cai	1
+体育教学目标	ti yu jiao xue mu biao	1
+体育教学评量	ti yu jiao xue ping liang	1
+体育本质	ti yu ben zhi	1
+体育概念	ti yu gai nian	1
+体育目标	ti yu mu biao	1
+体育统计	ti yu tong ji	1
+体育行政	ti yu xing zheng	1
+体育评量	ti yu ping liang	1
+体育运动史	ti yu yun dong shi	1
+体育运动情意测验	ti yu yun dong qing yi ce yan	1
+体育运动认知测验	ti yu yun dong ren zhi ce yan	1
+体能周期	ti neng zhou qi	1
+体适能常模	ti shi neng chang mo	1
+体适能指针	ti shi neng zhi zhen	1
+体适能教育模式	ti shi neng jiao yu mo shi	1
+体适能测验	ti shi neng ce yan	1
+佩剑运动员	pei jian yun dong yuan	1
+佯攻战术	yang gong zhan shu	1
+侧向阻力	ce xiang zu li	1
+侧方推进腿扶助	ce fang tui jin tui fu zhu	1
+侧空翻系列动作	ce kong fan xi lie dong zuo	1
+侧身抽球	ce shen chou qiu	1
+侧身拉正手	ce shen la zheng shou	1
+侮辱性或辱骂性言语	wu ru xing huo ru ma xing yan yu	1
+促请裁决	cu qing cai jue	1
+促进制度	cu jin zhi du	1
+保护与帮助	bao hu yu bang zhu	1
+保护笼	bao hu long	1
+保留比赛	bao liu bi sai	1
+保龄球鞋	bao ling qiu xie	1
+修艇处	xiu ting chu	1
+俯卧式跳高	fu wo shi tiao gao	1
+俯撑系列动作	fu cheng xi lie dong zuo	1
+俯撑转向系列动作	fu cheng zhuan xiang xi lie dong zuo	1
+俯面位置	fu mian wei zhi	1
+倒挂金钩踢法	dao gua jin gou ti fa	1
+倒立移行系列动作	dao li yi hang xi lie dong zuo	1
+候分区	hou fen qu	1
+候补选手	hou bu xuan shou	1
+倾前肩部冲线	qing qian jian bu chong xian	1
+倾前肩部冲线技巧	qing qian jian bu chong xian ji qiao	1
+假动作直刺	jia dong zuo zhi ci	1
+假动作进攻	jia dong zuo jin gong	1
+假变换交叉	jia bian huan jiao cha	1
+假直刺	jia zhi ci	1
+假袭打	jia xi da	1
+假触杀	jia chu sha	1
+假进攻	jia jin gong	1
+假进攻真防守	jia jin gong zhen fang shou	1
+假防守	jia fang shou	1
+停拍的假动作	ting pai de jia dong zuo	1
+健康体适能	jian kang ti shi neng	1
+健康信念模式	jian kang xin nian mo shi	1
+健身拳击	jian shen quan ji	1
+健身运动依赖	jian shen yun dong yi lai	1
+健身运动动机	jian shen yun dong dong ji	1
+健身运动的效益	jian shen yun dong de xiao yi	1
+健身运动阻碍	jian shen yun dong zu ai	1
+先锋攀登	xian feng pan deng	1
+全国学生舞蹈比赛	quan guo xue sheng wu dao bi sai	1
+全场压迫	quan chang ya po	1
+全破之局	quan po zhi ju	1
+全能竞赛	quan neng jing sai	1
+全能马术比赛	quan neng ma shu bi sai	1
+全速跑	quan su pao	1
+全部召回	quan bu zhao hui	1
+八分位姿势挑引	ba fen wei zi shi tiao yin	1
+八分位姿势袭打	ba fen wei zi shi xi da	1
+八分位挑引	ba fen wei tiao yin	1
+八分位防守姿势	ba fen wei fang shou zi shi	1
+公共运动设施	gong gong yun dong she shi	1
+公园地形场地	gong yuan di xing chang di	1
+公开练习	gong kai lian xi	1
+公民身分	gong min shen fen	1
+六分位姿势	liu fen wei zi shi	1
+六分位姿势击打	liu fen wei zi shi ji da	1
+六分位姿势挑引	liu fen wei zi shi tiao yin	1
+六分位姿势袭打	liu fen wei zi shi xi da	1
+六分位姿势防守	liu fen wei zi shi fang shou	1
+关节法	guan jie fa	1
+典型长板	dian xing chang ban	1
+内侧踢	nei ce ti	1
+内侧踩法	nei ce cai fa	1
+内倾岩壁	nei qing yan bi	1
+内挂踢	nei gua ti	1
+内股透	nei gu tou	1
+再上场	zai shang chang	1
+再击球	zai ji qiu	1
+冒险旅游	mao xian lv you	1
+冬季铁人三项	dong ji tie ren san xiang	1
+冰球守门员腿垫	bing qiu shou men yuan tui dian	1
+冰球守门员面罩	bing qiu shou men yuan mian zhao	1
+冰球帽	bing qiu mao	1
+冰球紧身防护裤	bing qiu jin shen fang hu ku	1
+冰球裤	bing qiu ku	1
+冰球鞋	bing qiu xie	1
+冰鞋刀	bing xie dao	1
+冲刺射击	chong ci she ji	1
+冲刺射击世界巡回赛	chong ci she ji shi jie xun hui sai	1
+冲刺距离	chong ci ju li	1
+冲刺道	chong ci dao	1
+冲撞对方	chong zhuang dui fang	1
+冲撞对方球员	chong zhuang dui fang qiu yuan	1
+冲浪型滑板	chong lang xing hua ban	1
+冲突理论	chong tu li lun	1
+决胜赛	jue sheng sai	1
+决赛靶	jue sai ba	1
+准备级	zhun bei ji	1
+减量训练	jian liang xun lian	1
+出发单	chu fa dan	1
+出发止泳绳	chu fa zhi yong sheng	1
+出发顺序	chu fa shun xu	1
+出手角度	chu shou jiao du	1
+出赛名单	chu sai ming dan	1
+击出最远的一球	ji chu zui yuan de yi qiu	1
+击剑上衣	ji jian shang yi	1
+击剑剑术	ji jian jian shu	1
+击剑场	ji jian chang	1
+击剑手套	ji jian shou tao	1
+击剑袋	ji jian dai	1
+击剑裤	ji jian ku	1
+击打后脑	ji da hou nao	1
+击打式防守	ji da shi fang shou	1
+击打防守	ji da fang shou	1
+击球位置	ji qiu wei zhi	1
+击球拍面	ji qiu pai mian	1
+击球甜蜜点	ji qiu tian mi dian	1
+分段成绩	fen duan cheng ji	1
+分组淘汰制	fen zu tao tai zhi	1
+分腿全旋	fen tui quan xuan	1
+分腿回旋	fen tui hui xuan	1
+分腿支撑	fen tui zhi cheng	1
+分腿跳	fen tui tiao	1
+分道赛跑	fen dao sai pao	1
+分隔墙	fen ge qiang	1
+分龄组	fen ling zu	1
+分龄规则	fen ling gui ze	1
+切削发球	qie xiao fa qiu	1
+切吊球	qie diao qiu	1
+切杀球	qie sha qiu	1
+划桨池划船	hua jiang chi hua chuan	1
+划桨长板	hua jiang chang ban	1
+划船运动员	hua chuan yun dong yuan	1
+创意射门	chuang yi she men	1
+创造性舞蹈	chuang zao xing wu dao	1
+创造性过程	chuang zao xing guo cheng	1
+初级花式骑术	chu ji hua shi qi shu	1
+判决灯	pan jue deng	1
+判罚室	pan fa shi	1
+判罚得分	pan fa de fen	1
+判读果岭	pan du guo ling	1
+制动锥体	zhi dong zhui ti	1
+制造商识别	zhi zao shang shi bie	1
+刺中无效	ci zhong wu xiao	1
+刺中有效	ci zhong you xiao	1
+刺中有效数	ci zhong you xiao shu	1
+剃头球	ti tou qiu	1
+前交叉划水	qian jiao cha hua shui	1
+前冲弧圈球	qian chong hu quan qiu	1
+前后移步	qian hou yi bu	1
+前场区域	qian chang qu yu	1
+前导腿	qian dao tui	1
+前手翻	qian shou fan	1
+前手翻接团身前空翻	qian shou fan jie tuan shen qian kong fan	1
+前手翻接空翻系列动作	qian shou fan jie kong fan xi lie dong zuo	1
+前排球员	qian pai qiu yuan	1
+前方推进腿扶助	qian fang tui jin tui fu zhu	1
+前矛位置	qian mao wei zhi	1
+前进阻力	qian jin zu li	1
+剑刃劈	jian ren pi	1
+剑尖轻微接触	jian jian qing wei jie chu	1
+剑柄横梁	jian bing heng liang	1
+剑身位置	jian shen wei zhi	1
+剑身弱部	jian shen ruo bu	1
+剑身末端	jian shen mo duan	1
+剑身的位置或方向	jian shen de wei zhi huo fang xiang	1
+剑身进攻	jian shen jin gong	1
+剧场舞蹈	ju chang wu dao	1
+剪式跳高	jian shi tiao gao	1
+劈中前上臂	pi zhong qian shang bi	1
+劈开前臂	pi kai qian bi	1
+劈护面	pi hu mian	1
+劈胸部	pi xiong bu	1
+劈腹部	pi fu bu	1
+劈起挖起杆	pi qi wa qi gan	1
+功能理论	gong neng li lun	1
+加倍转移	jia bei zhuan yi	1
+加入乱集团	jia ru luan ji tuan	1
+加入拉克	jia ru la ke	1
+加时比赛	jia shi bi sai	1
+加踢射门	jia ti she men	1
+加重物	jia zhong wu	1
+加重表	jia zhong biao	1
+动作分析模式	dong zuo fen xi mo shi	1
+动作区域	dong zuo qu yu	1
+动作后之延续	dong zuo hou zhi yan xu	1
+动作技能选材	dong zuo ji neng xuan cai	1
+动作拙劣	dong zuo zhuo lie	1
+动作探索与发展	dong zuo tan suo yu fa zhan	1
+动作教育模式	dong zuo jiao yu mo shi	1
+动作素质选才	dong zuo su zhi xuan cai	1
+动作语汇	dong zuo yu hui	1
+动作阶段	dong zuo jie duan	1
+动作难度级别	dong zuo nan du ji bie	1
+动力板	dong li ban	1
+动态休息	dong tai xiu xi	1
+动态伸展	dong tai shen zhan	1
+动态伸展技术	dong tai shen zhan ji shu	1
+动态生活	dong tai sheng huo	1
+动态确保	dong tai que bao	1
+动能转移	dong neng zhuan yi	1
+动觉同理	dong jue tong li	1
+助手退场	zhu shou tui chang	1
+助理发令员	zhu li fa ling yuan	1
+助走道	zhu zou dao	1
+助跑标志	zhu pao biao zhi	1
+助跑道	zhu pao dao	1
+劲力动作	jin li dong zuo	1
+勒令退场	le ling tui chang	1
+勒颈法	lei jing fa	1
+勒马控马	le ma kong ma	1
+勒马放慢速度	le ma fang man su du	1
+勾球员	gou qiu yuan	1
+十字压肘	shi zi ya zhou	1
+十字系列力量动作	shi zi xi lie li liang dong zuo	1
+半场休息时间	ban chang xiu xi shi jian	1
+半弓箭步刺	ban gong jian bu ci	1
+半截击	ban jie ji	1
+半盯人式区域防守	ban ding ren shi qu yu fang shou	1
+半程距离	ban cheng ju li	1
+半胜合一胜	ban sheng he yi sheng	1
+半自动计时设备	ban zi dong ji shi she bei	1
+半超铁	ban chao tie	1
+半铁人	ban tie ren	1
+半长刺	ban zhang ci	1
+协力车赛	xie li che sai	1
+协调性训练	xie tiao xing xun lian	1
+单人划艇	dan ren hua ting	1
+单人双桨	dan ren shuang jiang	1
+单人爱斯基摩艇	dan ren ai si ji mo ting	1
+单人跳水	dan ren tiao shui	1
+单体船	dan ti chuan	1
+单手反拍	dan shou fan pai	1
+单手推离	dan shou tui li	1
+单日赛	dan ri sai	1
+单日赛个人世界排名	dan ri sai ge ren shi jie pai ming	1
+单杠大回环	dan gang da hui huan	1
+单杠悬垂摆动系列动作	dan gang xuan chui bai dong xi lie dong zuo	1
+单杠近杠系列动作	dan gang jin gang xi lie dong zuo	1
+单杠项目组群动作	dan gang xiang mu zu qun dong zuo	1
+单环并腿全旋	dan huan bing tui quan xuan	1
+单臂过肩摔	dan bi guo jian shuai	1
+单足旋转	dan zu xuan zhuan	1
+印象分数	yin xiang fen shu	1
+危害对方安全	wei hai dui fang an quan	1
+卸下马鞍	xie xia ma an	1
+压制取消	ya zhi qu xiao	1
+压制法	ya zhi fa	1
+压力下失常	ya li xia shi chang	1
+压缩袜	ya suo wa	1
+厚衬垫短裤	hou chen dian duan ku	1
+原住民舞蹈	yuan zhu min wu dao	1
+原住民运动会	yuan zhu min yun dong hui	1
+原地弓步刺	yuan di gong bu ci	1
+原始报名	yuan shi bao ming	1
+及时刺	ji shi ci	1
+及时劈	ji shi pi	1
+及时进攻	ji shi jin gong	1
+双上网	shuang shang wang	1
+双不定向飞靶	shuang bu ding xiang fei ba	1
+双人划艇	shuang ren hua ting	1
+双人双桨	shuang ren shuang jiang	1
+双人花式绕桩	shuang ren hua shi rao zhuang	1
+双假动作进攻	shuang jia dong zuo jin gong	1
+双发失误	shuang fa shi wu	1
+双层木栅障碍	shuang ceng mu zha zhang ai	1
+双手交叉划水	shuang shou jiao cha hua shui	1
+双手反拍	shuang shou fan pai	1
+双手握的击重剑	shuang shou wo de ji zhong jian	1
+双手锁肩带人	shuang shou suo jian dai ren	1
+双方各胜一局	shuang fang ge sheng yi ju	1
+双方就位	shuang fang jiu wei	1
+双木栏障碍	shuang mu lan zhang ai	1
+双杠之争	shuang gang zhi zheng	1
+双杠悬垂摆动系列动作	shuang gang xuan chui bai dong xi lie dong zuo	1
+双杠支撑摆动系列动作	shuang gang zhi cheng bai dong xi lie dong zuo	1
+双杠浮撑系列动作	shuang gang fu cheng xi lie dong zuo	1
+双杠项目组群动作	shuang gang xiang mu zu qun dong zuo	1
+双洞果岭	shuang dong guo ling	1
+双盗垒	shuang dao lei	1
+双臂过肩摔	shuang bi guo jian shuai	1
+双芭蕾腿位置	shuang ba lei tui wei zhi	1
+双败部复活淘汰赛	shuang bai bu fu huo tao tai sai	1
+双连贯步伐进攻	shuang lian guan bu fa jin gong	1
+反击拳	fan ji quan	1
+反制技术	fan zhi ji shu	1
+反向击球	fan xiang ji qiu	1
+反手拍与正手拍	fan shou pai yu zheng shou pai	1
+反手拍发球	fan shou pai fa qiu	1
+反手拍拦截	fan shou pai lan jie	1
+反手拍高压杀球	fan shou pai gao ya sha qiu	1
+反手拍高球击球	fan shou pai gao qiu ji qiu	1
+反扑击快攻	fan pu ji kuai gong	1
+反跨跳	fan kua tiao	1
+反身跳水	fan shen tiao shui	1
+反还击	fan huan ji	1
+反防守	fan fang shou	1
+发令台	fa ling tai	1
+发令裁判	fa ling cai pan	1
+发令设备	fa ling she bei	1
+发旋转球	fa xuan zhuan qiu	1
+发球延误	fa qiu yan wu	1
+发球方领先	fa qiu fang ling xian	1
+发球标志	fa qiu biao zhi	1
+发球犯规	fa qiu fan gui	1
+发球者	fa qiu zhe	1
+发球触网	fa qiu chu wang	1
+发球踩线犯规	fa qiu cai xian fan gui	1
+发球顺序	fa qiu shun xu	1
+发飘浮球	fa piao fu qiu	1
+受衔正姿势	shou xian zheng zi shi	1
+受训练的马	shou xun lian de ma	1
+变换交叉	bian huan jiao cha	1
+变换交叉反攻	bian huan jiao cha fan gong	1
+变换步态移行	bian huan bu tai yi hang	1
+变换防守	bian huan fang shou	1
+叙述伦理学	xu shu lun li xue	1
+口袋抓法	kou dai zhua fa	1
+古典骑坐姿势	gu dian qi zuo zi shi	1
+召回信号	zhao hui xin hao	1
+召回发令员	zhao hui fa ling yuan	1
+可变磨削表面	ke bian mo xiao biao mian	1
+可逆性原则	ke ni xing yuan ze	1
+台湾舞蹈研究学会	tai wan wu dao yan jiu xue hui	1
+台维斯	tai wei si	1
+台维斯杯网球赛	tai wei si bei wang qiu sai	1
+右侧劈击	you ce pi ji	1
+右侧旋球	you ce xuan qiu	1
+右旋式发球	you xuan shi fa qiu	1
+右曲球	you qu qiu	1
+右脚在前	you jiao zai qian	1
+右舷受风	you xian shou feng	1
+合作性竞技运动	he zuo xing jing ji yun dong	1
+合法冲撞	he fa chong zhuang	1
+合法击倒球瓶	he fa ji dao qiu ping	1
+合法的摔倒	he fa de shuai dao	1
+吊环倒十字系列动作	diao huan dao shi zi xi lie dong zuo	1
+吊环大回环	diao huan da hui huan	1
+吊环摆动力量动作	diao huan bai dong li liang dong zuo	1
+吊环项目组群动作	diao huan xiang mu zu qun dong zuo	1
+吊环项目结束动作	diao huan xiang mu jie shu dong zuo	1
+同分时重赛	tong fen shi chong sai	1
+同化性类固醇	tong hua xing lei gu chun	1
+同性恋运动会	tong xing lian yun dong hui	1
+同时进攻	tong shi jin gong	1
+同步分	tong bu fen	1
+同组竞赛者	tong zu jing sai zhe	1
+同舷风	tong xian feng	1
+后交叉划水	hou jiao cha hua shui	1
+后场运球上篮	hou chang yun qiu shang lan	1
+后奥林匹克主义	hou ao lin pi ke zhu yi	1
+后拉防守	hou la fang shou	1
+后排球员	hou pai qiu yuan	1
+后旋球	hou xuan qiu	1
+后架裟压制	hou jia sha ya zhi	1
+后现代舞蹈	hou xian dai wu dao	1
+后空翻系列动作	hou kong fan xi lie dong zuo	1
+后结构主义	hou jie gou zhu yi	1
+后肢半旋转	hou zhi ban xuan zhuan	1
+向下放	xiang xia fang	1
+向下跳跃	xiang xia tiao yue	1
+向侧方踢腿	xiang ce fang ti tui	1
+向内跳水	xiang nei tiao shui	1
+向前一步刺	xiang qian yi bu ci	1
+向前交叉步	xiang qian jiao cha bu	1
+向前推板指向下方	xiang qian tui ban zhi xiang xia fang	1
+向前移步刺	xiang qian yi bu ci	1
+向前跳水	xiang qian tiao shui	1
+向后一步	xiang hou yi bu	1
+向后传球	xiang hou chuan qiu	1
+向后弓步闪躲	xiang hou gong bu shan duo	1
+向后跳水	xiang hou tiao shui	1
+向圈内传球	xiang quan nei chuan qiu	1
+听障奥林匹克运动会	ting zhang ao lin pi ke yun dong hui	1
+品德伦理学	pin de lun li xue	1
+品牌行销	pin pai xing xiao	1
+唇技巧	chun ji qiao	1
+商品责任	shang pin ze ren	1
+喂食台裁判	wei shi tai cai pan	1
+喂马饲料	wei ma si liao	1
+嘉农棒球队	jia nong bang qiu dui	1
+器材丈量	qi cai zhang liang	1
+器材检查	qi cai jian cha	1
+器材船	qi cai chuan	1
+四个蹄音步伐	si ge ti yin bu fa	1
+四人双桨	si ren shuang jiang	1
+四人双桨有舵手	si ren shuang jiang you duo shou	1
+四分位姿势挑引	si fen wei zi shi tiao yin	1
+四分位姿势袭打	si fen wei zi shi xi da	1
+四分卧姿势挑引	si fen wo zi shi tiao yin	1
+四坏球上垒	si huai qiu shang lei	1
+四大满贯赛	si da man guan sai	1
+回合时间与回合数	hui he shi jian yu hui he shu	1
+回场违例	hui chang wei li	1
+回避道	hui bi dao	1
+因素手段	yin su shou duan	1
+团体士气	tuan ti shi qi	1
+团体溜冰	tuan ti liu bing	1
+团体队服	tuan ti dui fu	1
+团身位置	tuan shen wei zhi	1
+团身冢原跳	tuan shen zhong yuan tiao	1
+团身跳	tuan shen tiao	1
+团队竞速赛	tuan dui jing su sai	1
+团队追逐赛	tuan dui zhui zhu sai	1
+固定船	gu ding chuan	1
+固定障碍	gu ding zhang ai	1
+国家世界排名	guo jia shi jie pai ming	1
+国家奥林匹克委员会	guo jia ao lin pi ke wei yuan hui	1
+国家运动训练中心	guo jia yun dong xun lian zhong xin	1
+国民体育奖章制度	guo min ti yu jiang zhang zhi du	1
+国民体育季刊	guo min ti yu ji kan	1
+国民体育法	guo min ti yu fa	1
+国防体育	guo fang ti yu	1
+国际世界运动总会	guo ji shi jie yun dong zong hui	1
+国际举重总会	guo ji ju zhong zong hui	1
+国际举重总会职员席	guo ji ju zhong zong hui zhi yuan xi	1
+国际举重总会认证	guo ji ju zhong zong hui ren zheng	1
+国际保龄球博物馆	guo ji bao ling qiu bo wu guan	1
+国际保龄球总会	guo ji bao ling qiu zong hui	1
+国际冰球联合会	guo ji bing qiu lian he hui	1
+国际听障运动总会	guo ji ting zhang yun dong zong hui	1
+国际大学运动总会	guo ji da xue yun dong zong hui	1
+国际学校体育总会	guo ji xue xiao ti yu zong hui	1
+国际射击运动联盟	guo ji she ji yun dong lian meng	1
+国际射箭总会	guo ji she jian zong hui	1
+国际帆船总会	guo ji fan chuan zong hui	1
+国际帕拉林匹克委员会	guo ji pa la lin pi ke wei yuan hui	1
+国际技术委员	guo ji ji shu wei yuan	1
+国际拳击协会	guo ji quan ji xie hui	1
+国际拳击协会评分系统	guo ji quan ji xie hui ping fen xi tong	1
+国际桌球总会	guo ji zhuo qiu zong hui	1
+国际浮士德球总会	guo ji fu shi de qiu zong hui	1
+国际游泳总会	guo ji you yong zong hui	1
+国际滑轮联合会	guo ji hua lun lian he hui	1
+国际现代五项运动总会	guo ji xian dai wu xiang yun dong zong hui	1
+国际田径总会	guo ji tian jing zong hui	1
+国际网球总会	guo ji wang qiu zong hui	1
+国际自由车总会	guo ji zi you che zong hui	1
+国际规定动作类别	guo ji gui ding dong zuo lei bie	1
+国际足球总会	guo ji zu qiu zong hui	1
+国际运动哲学学会	guo ji yun dong zhe xue xue hui	1
+国际运动攀登总会	guo ji yun dong pan deng zong hui	1
+国际运动生物力学学会	guo ji yun dong sheng wu li xue xue hui	1
+国际适应体育运动协会	guo ji shi ying ti yu yun dong xie hui	1
+国际铁人三项联盟	guo ji tie ren san xiang lian meng	1
+国际青少年运动会	guo ji qing shao nian yun dong hui	1
+国际马术总会	guo ji ma shu zong hui	1
+图形溜冰	tu xing liu bing	1
+圆形竞技场	yuan xing jing ji chang	1
+土坡腾越赛	tu po teng yue sai	1
+圣乔治级	sheng qiao zhi ji	1
+在罚球点踢球	zai fa qiu dian ti qiu	1
+地板传球	di ban chuan qiu	1
+地板前空翻系列动作	di ban qian kong fan xi lie dong zuo	1
+地板项目组群动作	di ban xiang mu zu qun dong zuo	1
+地面制敌法	di mian zhi di fa	1
+场内障碍赛	chang nei zhang ai sai	1
+场地检查员	chang di jian cha yuan	1
+均速跑	jun su pao	1
+坐姿体前弯测验	zuo zi ti qian wan ce yan	1
+坐式生活型态	zuo shi sheng huo xing tai	1
+垂直岩壁	chui zhi yan bi	1
+垂降装备	chui jiang zhuang bei	1
+基因选材	ji yin xuan cai	1
+基本位置	ji ben wei zhi	1
+基本体能	ji ben ti neng	1
+基本握杆法	ji ben wo gan fa	1
+基本要素分数	ji ben yao su fen shu	1
+增强式训练	zeng qiang shi xun lian	1
+复杂假动作	fu za jia dong zuo	1
+复杂进攻	fu za jin gong	1
+复杂防守	fu za fang shou	1
+复活席	fu huo xi	1
+外侧踢	wai ce ti	1
+外侧踩法	wai ce cai fa	1
+外倾岩壁	wai qing yan bi	1
+外卡制度	wai ka zhi du	1
+外来物体	wai lai wu ti	1
+多体船	duo ti chuan	1
+多向度自我概念	duo xiang du zi wo gai nian	1
+多弩转	duo nu zhuan	1
+多日赛个人世界排名	duo ri sai ge ren shi jie pai ming	1
+多船体	duo chuan ti	1
+多阶层自我概念	duo jie ceng zi wo gai nian	1
+大内割	da nei ge	1
+大外割	da wai ge	1
+大外卷	da wai juan	1
+大奖特级	da jiang te ji	1
+大奖级自由演绎	da jiang ji zi you yan yi	1
+大灾难模式	da zai nan mo shi	1
+大脚解危	da jiao jie wei	1
+大角传球	da jiao chuan qiu	1
+失格球员	shi ge qiu yuan	1
+失误判罚	shi wu pan fa	1
+失败试举	shi bai shi ju	1
+头手前翻	tou shou qian fan	1
+头顶球	tou ding qiu	1
+夺旗橄榄球	duo qi gan lan qiu	1
+夺权比赛	duo quan bi sai	1
+奖牌比赛	jiang pai bi sai	1
+奥林匹克会徽	ao lin pi ke hui hui	1
+奥林匹克团结基金	ao lin pi ke tuan jie ji jin	1
+奥林匹克羽球赛	ao lin pi ke yu qiu sai	1
+奥林匹克运动会体操赛	ao lin pi ke yun dong hui ti cao sai	1
+奥林匹克运动种类	ao lin pi ke yun dong zhong lei	1
+女子世界巡回赛排名	nv zi shi jie xun hui sai pai ming	1
+女子职业网球协会	nv zi zhi ye wang qiu xie hui	1
+女子职业高尔夫协会	nv zi zhi ye gao er fu xie hui	1
+女用护胸	nv yong hu xiong	1
+女骑手服装	nv qi shou fu zhuang	1
+妨碍中篮	fang ai zhong lan	1
+姿势检查员	zi shi jian cha yuan	1
+媒体船	mei ti chuan	1
+学科精熟取向	xue ke jing shu qu xiang	1
+守备位置	shou bei wei zhi	1
+守门员加入进攻	shou men yuan jia ru jin gong	1
+守门员手套	shou men yuan shou tao	1
+守门员犯规	shou men yuan fan gui	1
+守门员胸部护具	shou men yuan xiong bu hu ju	1
+守门员裤	shou men yuan ku	1
+守门员阻挡板	shou men yuan zu dang ban	1
+安全旗	an quan qi	1
+完人概念	wan ren gai nian	1
+完攀点	wan pan dian	1
+完美球局	wan mei qiu ju	1
+宗教舞蹈	zong jiao wu dao	1
+官方记分员	guan fang ji fen yuan	1
+定向飞靶	ding xiang fei ba	1
+实战姿势	shi zhan zi shi	1
+实施分	shi shi fen	1
+审判委员召集人	shen pan wei yuan zhao ji ren	1
+审判委员席	shen pan wei yuan xi	1
+审判委员控制板	shen pan wei yuan kong zhi ban	1
+审美运动	shen mei yun dong	1
+客场进球规则	ke chang jin qiu gui ze	1
+室内曲棍球	shi nei qu gun qiu	1
+室内跑道	shi nei pao dao	1
+室内运动会	shi nei yun dong hui	1
+富兰克林技法	fu lan ke lin ji fa	1
+对抗刺	dui kang ci	1
+对抗性竞技运动	dui kang xing jing ji yun dong	1
+对抗防守	dui kang fang shou	1
+对角球攻击	dui jiao qiu gong ji	1
+导引图	dao yin tu	1
+导航标	dao hang biao	1
+射击线	she ji xian	1
+射场指挥	she chang zhi hui	1
+射箭大奖赛	she jian da jiang sai	1
+小内割	xiao nei ge	1
+小右曲球	xiao you qu qiu	1
+小外割	xiao wai ge	1
+小轮车竞速赛	xiao lun che jing su sai	1
+少棒肘	shao bang zhou	1
+少棒肩	shao bang jian	1
+尾随跟车	wei sui gen che	1
+尾随违法	wei sui wei fa	1
+局末点	ju mo dian	1
+屈肘水平支撑	qu zhou shui ping zhi cheng	1
+屏气蹼泳	bing qi pu yong	1
+屏气蹼泳呼吸技术	bing qi pu yong hu xi ji shu	1
+山协系列动作	shan xie xi lie dong zuo	1
+山地与越野赛	shan di yu yue ye sai	1
+山坡跑训练	shan po pao xun lian	1
+岸上信号旗杆	an shang xin hao qi gan	1
+岸上手援	an shang shou yuan	1
+崎岖不平的路	qi qu bu ping de lu	1
+崩上四方压制	beng shang si fang ya zhi	1
+崩架裟压制	beng jia sha ya zhi	1
+巡弋板	xun yi ban	1
+左侧旋球	zuo ce xuan qiu	1
+左前脚	zuo qian jiao	1
+左右分腿跳	zuo you fen tui tiao	1
+左后脚	zuo hou jiao	1
+左旋式发球	zuo xuan shi fa qiu	1
+左脚在前	zuo jiao zai qian	1
+左脚领先	zuo jiao ling xian	1
+左舷受风	zuo xian shou feng	1
+巧攻战术	qiao gong zhan shu	1
+布标方法	bu biao fang fa	1
+布标的准确度	bu biao di zhun que du	1
+帆前缘	fan qian yuan	1
+帆后缘	fan hou yuan	1
+帆船竞赛规则	fan chuan jing sai gui ze	1
+帮助上马	bang zhu shang ma	1
+帮马梳理	bang ma shu li	1
+干式保暖服	gan shi bao nuan fu	1
+干扰球棍	gan rao qiu gun	1
+平击发球	ping ji fa qiu	1
+平地花式	ping di hua shi	1
+平地跳高	ping di tiao gao	1
+平标准杆	ping biao zhun gan	1
+平稳快步	ping wen kuai bu	1
+平衡决策表	ping heng jue ce biao	1
+平衡木器械规格	ping heng mu qi xie gui ge	1
+平面挥杆	ping mian hui gan	1
+平面胶皮	ping mian jiao pi	1
+年龄选材	nian ling xuan cai	1
+幼儿律动	you er lv dong	1
+序幕赛	xu mu sai	1
+应用运动心理学会	ying yong yun dong xin li xue hui	1
+延伸动作	yan shen dong zuo	1
+延时赛	yan shi sai	1
+延续攻击	yan xu gong ji	1
+延缓劈	yan huan pi	1
+延缓还击	yan huan huan ji	1
+延缓进攻	yan huan jin gong	1
+延迟死球	yan chi si qiu	1
+延迟越位	yan chi yue wei	1
+开始姿势	kai shi zi shi	1
+开始测风	kai shi ce feng	1
+开球点	kai qiu dian	1
+异程接力	yi cheng jie li	1
+弓上吸震器	gong shang xi zhen qi	1
+弓弦减震器	gong xian jian zhen qi	1
+弓箭步还原	gong jian bu huan yuan	1
+引导拳	yin dao quan	1
+引起动机	yin qi dong ji	1
+张指手指击球	zhang zhi shou zhi ji qiu	1
+弯道冲刺	wan dao chong ci	1
+弯道裁判	wan dao cai pan	1
+强力射门	qiang li she men	1
+强力控缰	qiang li kong jiang	1
+强势比赛	qiang shi bi sai	1
+径赛检查员	jing sai jian cha yuan	1
+得分线	de fen xian	1
+得意动作	de yi dong zuo	1
+得益规则	de yi gui ze	1
+循环理论	xun huan li lun	1
+德国新舞风	de guo xin wu feng	1
+心理健康模式	xin li jian kang mo shi	1
+心理康宁	xin li kang ning	1
+心理技能训练	xin li ji neng xun lian	1
+快开自由球	kuai kai zi you qiu	1
+快慢步	kuai man bu	1
+快步马赛	kuai bu ma sai	1
+快步马跑场	kuai bu ma pao chang	1
+快球道	kuai qiu dao	1
+快设手枪	kuai she shou qiang	1
+快速低头闪躲	kuai su di tou shan duo	1
+快速假动作	kuai su jia dong zuo	1
+快速后空翻	kuai su hou kong fan	1
+快速启航	kuai su qi hang	1
+怀旧运动观光	huai jiu yun dong guan guang	1
+怀金格	huai jin ge	1
+急性运动伤害处理原则	ji xing yun dong shang hai chu li yuan ze	1
+悬垂摆动系列动作	xuan chui bai dong xi lie dong zuo	1
+悲伤反应	bei shang fan ying	1
+想像共同体	xiang xiang gong tong ti	1
+意动法	yi dong fa	1
+慕尼黑事件	mu ni hei shi jian	1
+慢举倒立系列动作	man ju dao li xi lie dong zuo	1
+慢快步	man kuai bu	1
+慢跑步	man pao bu	1
+成人游泳规则	cheng ren you yong gui ze	1
+成人通则	cheng ren tong ze	1
+成功试举	cheng gong shi ju	1
+成年女子七项运动	cheng nian nv zi qi xiang yun dong	1
+成年男子十项运动	cheng nian nan zi shi xiang yun dong	1
+成绩相等	cheng ji xiang deng	1
+成绩纪录表	cheng ji ji lu biao	1
+成群到达	cheng qun dao da	1
+成队竞赛	cheng dui jing sai	1
+战术盘	zhan shu pan	1
+战术训练方法	zhan shu xun lian fang fa	1
+手入缝隙锁住	shou ru feng xi suo zhu	1
+手具难度	shou ju nan du	1
+手压肘	shou ya zhou	1
+手心向上握剑法	shou xin xiang shang wo jian fa	1
+手感性	shou gan xing	1
+手持罗经	shou chi luo jing	1
+手指技术	shou zhi ji shu	1
+手指缝隙锁住	shou zhi feng xi suo zhu	1
+手翻系列动作	shou fan xi lie dong zuo	1
+手腕射击	shou wan she ji	1
+手触球	shou chu qiu	1
+手部推挡	shou bu tui dang	1
+手部格挡	shou bu ge dang	1
+扑倒挡球	pu dao dang qiu	1
+打击教练	da ji jiao lian	1
+打到球前方草地	da dao qiu qian fang cao di	1
+打法类型	da fa lei xing	1
+托线盘	tuo xian pan	1
+扣分规定	kou fen gui ding	1
+执法裁判员	zhi fa cai pan yuan	1
+扩大区	kuo da qu	1
+扩散式教学法	kuo san shi jiao xue fa	1
+扶船员	fu chuan yuan	1
+技巧障碍赛	ji qiao zhang ai sai	1
+技术代表检核表	ji shu dai biao jian he biao	1
+技术击倒	ji shu ji dao	1
+技术区域	ji shu qu yu	1
+技术及信息系统	ji shu ji xin xi xi tong	1
+技术多样性	ji shu duo yang xing	1
+技术委员	ji shu wei yuan	1
+技术板	ji shu ban	1
+技术管制员	ji shu guan zhi yuan	1
+技术职员及竞赛管理席	ji shu zhi yuan ji jing sai guan li xi	1
+技术自选	ji shu zi xuan	1
+技术训练方法	ji shu xun lian fang fa	1
+技术评判	ji shu ping pan	1
+技术诊断	ji shu zhen duan	1
+技能成就评量	ji neng cheng jiu ping liang	1
+抑制控制	yi zhi kong zhi	1
+投手教练	tou shou jiao lian	1
+投手犯规	tou shou fan gui	1
+投掷动作	tou zhi dong zuo	1
+投掷弧	tou zhi hu	1
+抗旋胶皮	kang xuan jiao pi	1
+抢跑道标志点	qiang pao dao biao zhi dian	1
+抢道起点	qiang dao qi dian	1
+护裆裤	hu dang ku	1
+抱头防守	bao tou fang shou	1
+抵趾板	di zhi ban	1
+抽签号码	chou qian hao ma	1
+拉邦动作理论	la bang dong zuo li lun	1
+拒走拒跳	ju zou ju tiao	1
+拒跳超越障碍	ju tiao chao yue zhang ai	1
+拖曳球	tuo ye qiu	1
+拖船的车	tuo chuan de che	1
+拦截守备	lan jie shou bei	1
+拦网犯规	lan wang fan gui	1
+拨开剑身	bo kai jian shen	1
+拳击墙靶	quan ji qiang ba	1
+拳击头盔	quan ji tou kui	1
+拳击护裆	quan ji hu dang	1
+拳击教练靶	quan ji jiao lian ba	1
+拳击比赛服装	quan ji bi sai fu zhuang	1
+拳击犯规	quan ji fan gui	1
+拳击绷带	quan ji beng dai	1
+拳击袍	quan ji pao	1
+拳击跳绳	quan ji tiao sheng	1
+拳击速度球	quan ji su du qiu	1
+拳击鞋	quan ji xie	1
+持续移步逼近	chi xu yi bu bi jin	1
+持续跑	chi xu pao	1
+挂勾衣	gua gou yi	1
+指关节防守击球	zhi guan jie fang shou ji qiu	1
+指示发球	zhi shi fa qiu	1
+挥杆路径	hui gan lu jing	1
+挥空杆	hui kong gan	1
+振动式训练	zhen dong shi xun lian	1
+挺身鱼跃前滚翻	ting shen yu yue qian gun fan	1
+捕捉赛	bu zhuo sai	1
+损害补偿金	sun hai bu chang jin	1
+损益平衡分析	sun yi ping heng fen xi	1
+换场区	huan chang qu	1
+换手运球过人	huan shou yun qiu guo ren	1
+掉下岩壁	diao xia yan bi	1
+排列人墙	pai lie ren qiang	1
+排汗衫	pai han shan	1
+接发球抢攻	jie fa qiu qiang gong	1
+接发球者	jie fa qiu zhe	1
+接杀球	jie sha qiu	1
+接棒运动员	jie bang yun dong yuan	1
+接球方	jie qiu fang	1
+接球方领先	jie qiu fang ling xian	1
+接触即兴	jie chu ji xing	1
+控制纸	kong zhi zhi	1
+控靶系统	kong ba xi tong	1
+控马后腿	kong ma hou tui	1
+控马慢跑	kong ma man pao	1
+推杆线	tui gan xian	1
+推球入界	tui qiu ru jie	1
+掷标枪前的交叉步	zhi biao qiang qian de jiao cha bu	1
+掷标枪的前交叉步	zhi biao qiang de qian jiao cha bu	1
+掷球入场	zhi qiu ru chang	1
+掷部赛事	zhi bu sai shi	1
+掷链球	zhi lian qiu	1
+插入式靶纸	cha ru shi ba zhi	1
+握拍法	wo pai fa	1
+握柄胶套	wo bing jiao tao	1
+握桨方法	wo jiang fang fa	1
+搂胸带人	lou xiong dai ren	1
+摔倒法	shuai dao fa	1
+摩托排位赛	mo tuo pai wei sai	1
+摩托车引导员	mo tuo che yin dao yuan	1
+摩斯登教学光谱	mo si deng jiao xue guang pu	1
+撑竿跳高之横杆	cheng gan tiao gao zhi heng gan	1
+撑竿跳高的引体向上	cheng gan tiao gao de yin ti xiang shang	1
+撞墙传球	zhuang qiang chuan qiu	1
+擦板球	ca ban qiu	1
+攀登时穿着装备	pan deng shi chuan zhuo zhuang bei	1
+攀登路线信息	pan deng lu xian xin xi	1
+攀登鞋	pan deng xie	1
+收紧绳	shou jin sheng	1
+改变航线	gai bian hang xian	1
+改换步伐	gai huan bu fa	1
+攻击战术	gong ji zhan shu	1
+攻击犯规	gong ji fan gui	1
+放弃信号	fang qi xin hao	1
+放短球	fang duan qiu	1
+故意冲撞	gu yi chong zhuang	1
+故意四坏球	gu yi si huai qiu	1
+故意拖延比赛	gu yi tuo yan bi sai	1
+效益论	xiao yi lun	1
+敏捷性训练	min jie xing xun lian	1
+救援投手	jiu yuan tou shou	1
+教师回馈	jiao shi hui kui	1
+教生船	jiao sheng chuan	1
+教练战术板	jiao lian zhan shu ban	1
+教练职责	jiao lian zhi ze	1
+教练艇	jiao lian ting	1
+教练行为评估系统	jiao lian xing wei ping gu xi tong	1
+教练限制线	jiao lian xian zhi xian	1
+教育舞蹈	jiao yu wu dao	1
+数字码表	shu zi ma biao	1
+文化帝国主义	wen hua di guo zhu yi	1
+文森支撑	wen sen zhi cheng	1
+斜对肢	xie dui zhi	1
+斜换里怀	xie huan li huai	1
+斜横步	xie heng bu	1
+斜线球	xie xian qiu	1
+斜飞球	xie fei qiu	1
+新古典芭蕾	xin gu dian ba lei	1
+新式健身操	xin shi jian shen cao	1
+旋转式投掷	xuan zhuan shi tou zhi	1
+旋转肌袖	xuan zhuan ji xiu	1
+无保护徙手攀登	wu bao hu xi shou pan deng	1
+无效的跳马动作	wu xiao de tiao ma dong zuo	1
+无效部位	wu xiao bu wei	1
+无氧动力	wu yang dong li	1
+无氧能力	wu yang neng li	1
+无氧阈值	wu yang yu zhi	1
+无遮挡发球	wu zhe dang fa qiu	1
+无难度系数限制	wu nan du xi shu xian zhi	1
+时间判罚	shi jian pan fa	1
+昆斯贝利规则	kun si bei li gui ze	1
+明显在前	ming xian zai qian	1
+星型帆船	xing xing fan chuan	1
+显然得分机会	xian ran de fen ji hui	1
+暂时性次额叶假说	zan shi xing ci e ye jia shuo	1
+暂退球员	zan tui qiu yuan	1
+更改下一站	geng gai xia yi zhan	1
+替换球员	ti huan qiu yuan	1
+最佳竞技运动经验	zui jia jing ji yun dong jing yan	1
+最佳青年选手排名	zui jia qing nian xuan shou pai ming	1
+最后一掷	zui hou yi zhi	1
+最后一次试掷或试跳	zui hou yi ci shi zhi huo shi tiao	1
+最后弯道	zui hou wan dao	1
+最后报名	zui hou bao ming	1
+最大耗氧量	zui da hao yang liang	1
+最大肌爆发力	zui da ji bao fa li	1
+有效动作	you xiao dong zuo	1
+有效发球	you xiao fa qiu	1
+有效试掷	you xiao shi zhi	1
+有效部位	you xiao bu wei	1
+有氧体操	you yang ti cao	1
+有氧动力	you yang dong li	1
+木兰女子足球队	mu lan nv zi zu qiu dui	1
+木栅障碍	mu zha zhang ai	1
+未出赛	wei chu sai	1
+未完赛	wei wan sai	1
+未完赛运动员	wei wan sai yun dong yuan	1
+未开始运动员	wei kai shi yun dong yuan	1
+未起跑	wei qi pao	1
+本季最佳	ben ji zui jia	1
+机械式划船	ji xie shi hua chuan	1
+机械辅助物	ji xie fu zhu wu	1
+机能饮料	ji neng yin liao	1
+权衡效应	quan heng xiao ying	1
+杆尾击人	gan wei ji ren	1
+杆面斜角	gan mian xie jiao	1
+杠下弧形摆动系列动作	gang xia hu xing bai dong xi lie dong zuo	1
+极限运动会	ji xian yun dong hui	1
+果岭信道	guo ling xin dao	1
+果岭费用	guo ling fei yong	1
+果岭边缘	guo ling bian yuan	1
+架拐子	jia guai zi	1
+柏油跑道	bai you pao dao	1
+柔软度训练	rou ruan du xun lian	1
+柔道垫	rou dao dian	1
+栅门障碍	zha men zhang ai	1
+标准凹面型长板	biao zhun ao mian xing chang ban	1
+标准型帆船	biao zhun xing fan chuan	1
+标准手枪	biao zhun shou qiang	1
+标准杆上果岭	biao zhun gan shang guo ling	1
+标准步枪	biao zhun bu qiang	1
+标志带	biao zhi dai	1
+标志竿	biao zhi gan	1
+标志船	biao zhi chuan	1
+标枪助跑道	biao qiang zhu pao dao	1
+标枪的把手处	biao qiang de ba shou chu	1
+标靶线	biao ba xian	1
+栏顶横木	lan ding heng mu	1
+校际体育活动	xiao ji ti yu huo dong	1
+桅杆上截	wei gan shang jie	1
+桅杆下截	wei gan xia jie	1
+检录处	jian lu chu	1
+检录室	jian lu shi	1
+检录时间表	jian lu shi jian biao	1
+检录裁判	jian lu cai pan	1
+检查器械	jian cha qi xie	1
+棒球三冠王	bang qiu san guan wang	1
+横向攀登	heng xiang pan deng	1
+横向移位系列动作	heng xiang yi wei xi lie dong zuo	1
+横四方压制	heng si fang ya zhi	1
+横式握拍	heng shi wo pai	1
+横舍身技	heng she shen ji	1
+次级运动依赖	ci ji yun dong yi lai	1
+欧洲体操联盟	ou zhou ti cao lian meng	1
+欧洲体操锦标赛	ou zhou ti cao jin biao sai	1
+欧洲大学体育总会	ou zhou da xue ti yu zong hui	1
+欧洲奥林匹克委员会	ou zhou ao lin pi ke wei yuan hui	1
+欧洲超级杯足球赛	ou zhou chao ji bei zu qiu sai	1
+正向动力学	zheng xiang dong li xue	1
+正向触发	zheng xiang chu fa	1
+正射弹	zheng she dan	1
+正式成绩	zheng shi cheng ji	1
+正式比赛号码	zheng shi bi sai hao ma	1
+正式比赛装备	zheng shi bi sai zhuang bei	1
+正手射门	zheng shou she men	1
+正手拍	zheng shou pai	1
+正手拍拦截	zheng shou pai lan jie	1
+正手拍高压杀球	zheng shou pai gao ya sha qiu	1
+正手高球击球	zheng shou gao qiu ji qiu	1
+正拍发球	zheng pai fa qiu	1
+正确进球点	zheng que jin qiu dian	1
+正舍身技	zheng she shen ji	1
+正面挡球	zheng mian dang qiu	1
+正骑坐姿势	zheng qi zuo zi shi	1
+步枪三姿	bu qiang san zi	1
+步枪俯姿	bu qiang fu zi	1
+残奥马术	can ao ma shu	1
+比赛中之球	bi sai zhong zhi qiu	1
+比赛中途裁判	bi sai zhong tu cai pan	1
+比赛交锋	bi sai jiao feng	1
+比赛关门时间	bi sai guan men shi jian	1
+比赛分段时间	bi sai fen duan shi jian	1
+比赛包	bi sai bao	1
+比赛台	bi sai tai	1
+比赛场区	bi sai chang qu	1
+比赛用时钟	bi sai yong shi zhong	1
+比赛用铁片	bi sai yong tie pian	1
+比赛用马	bi sai yong ma	1
+比赛终署名	bi sai zhong shu ming	1
+比赛靶	bi sai ba	1
+气膜构造	qi mo gou zao	1
+水平腾越系列	shui ping teng yue xi lie	1
+水平腾越系列动作	shui ping teng yue xi lie dong zuo	1
+水沟障碍	shui gou zhang ai	1
+水球世界杯	shui qiu shi jie bei	1
+水球世界联赛	shui qiu shi jie lian sai	1
+水球世界青少年锦标赛	shui qiu shi jie qing shao nian jin biao sai	1
+水球世界青年锦标赛	shui qiu shi jie qing nian jin biao sai	1
+水球奥运资格赛	shui qiu ao yun zi ge sai	1
+水球挑战者杯	shui qiu tiao zhan zhe bei	1
+水道标志绳	shui dao biao zhi sheng	1
+沙地跑	sha di pao	1
+沙滩式防守击球	sha tan shi fang shou ji qiu	1
+沙滩手球	sha tan shou qiu	1
+沙滩橄榄球	sha tan gan lan qiu	1
+没有放开球	mei you fang kai qiu	1
+没有放开球员	mei you fang kai qiu yuan	1
+没有离开	mei you li kai	1
+油层图	you ceng tu	1
+法定测量员	fa ding ce liang yuan	1
+法特莱克跑	fa te lai ke pao	1
+法特雷克训练法	fa te lei ke xun lian fa	1
+泛美体操联盟	fan mei ti cao lian meng	1
+泳帽编号	yong mao bian hao	1
+泳道标示线	yong dao biao shi xian	1
+洛桑协议	luo sang xie yi	1
+流汗测试	liu han ce shi	1
+流畅经验	liu chang jing yan	1
+测力板	ce li ban	1
+测量竿	ce liang gan	1
+浪漫芭蕾	lang man ba lei	1
+浮力设备	fu li she bei	1
+浮埃迪	fu ai di	1
+浮撑回环	fu cheng hui huan	1
+海绵站	hai mian zhan	1
+涌浪阻力	yong lang zu li	1
+淡水高尔夫球场	dan shui gao er fu qiu chang	1
+混合全能跳水	hun he quan neng tiao shui	1
+混合双人	hun he shuang ren	1
+混合式接力	hun he shi jie li	1
+混合移动靶	hun he yi dong ba	1
+混合航行	hun he hang xing	1
+混合项目竞赛	hun he xiang mu jing sai	1
+混合项目计分表	hun he xiang mu ji fen biao	1
+清理航道	qing li hang dao	1
+渐进式阻力运动	jian jin shi zu li yun dong	1
+渐进放松法	jian jin fang song fa	1
+温布顿锦标赛	wen bu dun jin biao sai	1
+游憩体验	you qi ti yan	1
+游憩治疗	you qi zhi liao	1
+游戏人类学	you xi ren lei xue	1
+游戏冲动	you xi chong dong	1
+游戏哲学	you xi zhe xue	1
+游戏团体	you xi tuan ti	1
+游戏性竞技运动	you xi xing jing ji yun dong	1
+游戏舞蹈	you xi wu dao	1
+游泳冠军系列赛	you yong guan jun xi lie sai	1
+游泳技术委员会	you yong ji shu wei yuan hui	1
+湿式保暖服	shi shi bao nuan fu	1
+溢水沟	yi shui gou	1
+滑剑刺腰	hua jian ci yao	1
+滑剑还击	hua jian huan ji	1
+滑剑进攻	hua jian jin gong	1
+滑轮降速	hua lun jiang su	1
+滚式跳高	gun shi tiao gao	1
+滚翻救球	gun fan jiu qiu	1
+滚翻系列动作	gun fan xi lie dong zuo	1
+潮汐流	chao xi liu	1
+澳洲网球公开赛	ao zhou wang qiu gong kai sai	1
+激光标准型	ji guang biao zhun xing	1
+激光辐射型	ji guang fu she xing	1
+火鹤位置	huo he wei zhi	1
+灵活的踏蹬	ling huo de ta deng	1
+热身台	re shen tai	1
+热适应	re shi ying	1
+煤渣跑道	mei zha pao dao	1
+煽动劣马使性子	shan dong lie ma shi xing zi	1
+爱斯基摩式划桨	ai si ji mo shi hua jiang	1
+爱斯基摩式轻艇	ai si ji mo shi qing ting	1
+爱斯基摩滚	ai si ji mo gun	1
+片十字绞	pian shi zi jiao	1
+特别需求袋	te bie xu qiu dai	1
+特技体操	te ji ti cao	1
+特技体操世锦赛	te ji ti cao shi jin sai	1
+特技体操技术委员会	te ji ti cao ji shu wei yuan hui	1
+特殊奥林匹克运动会	te shu ao lin pi ke yun dong hui	1
+特殊性原则	te shu xing yuan ze	1
+犯规线	fan gui xian	1
+犯规输	fan gui shu	1
+犯规骑乘	fan gui qi cheng	1
+独木舟赛事	du mu zhou sai shi	1
+环形赛道	huan xing sai dao	1
+现场完攀	xian chang wan pan	1
+玻璃纤维竿	bo li xian wei gan	1
+球位标记	qiu wei biao ji	1
+球员装备	qiu yuan zhuang bei	1
+球场界线	qiu chang jie xian	1
+球场计时裁判	qiu chang ji shi cai pan	1
+球拍线	qiu pai xian	1
+球杆勾人	qiu gan gou ren	1
+球杆面	qiu gan mian	1
+球棍刀刃曲线	qiu gun dao ren qu xian	1
+球网设备	qiu wang she bei	1
+球网高度	qiu wang gao du	1
+球道条件	qiu dao tiao jian	1
+球道难易度基准	qiu dao nan yi du ji zhun	1
+球门中线	qiu men zhong xian	1
+球门横杆	qiu men heng gan	1
+球门禁区	qiu men jin qu	1
+球门裁判	qiu men cai pan	1
+球队职员	qiu dui zhi yuan	1
+理解式教学法	li jie shi jiao xue fa	1
+生态工作分析	sheng tai gong zuo fen xi	1
+用压滑剑破坏击剑线	yong ya hua jian po huai ji jian xian	1
+用手指控制剑身	yong shou zhi kong zhi jian shen	1
+用杆打人	yong gan da ren	1
+用棍捕球	yong gun bu qiu	1
+甩剑刺	shuai jian ci	1
+甲子园棒球赛	jia zi yuan bang qiu sai	1
+电动感应触板设备	dian dong gan ying chu ban she bei	1
+电动计时	dian dong ji shi	1
+电动计时器	dian dong ji shi qi	1
+电动计时显示板	dian dong ji shi xian shi ban	1
+电子审判器	dian zi shen pan qi	1
+电子计分靶	dian zi ji fen ba	1
+电审器	dian shen qi	1
+电触击纪录器	dian chu ji ji lu qi	1
+男女混合双人跳水	nan nv hun he shuang ren tiao shui	1
+男女混合比赛	nan nv hun he bi sai	1
+男女组合接力	nan nv zu he jie li	1
+男子五剑赛	nan zi wu jian sai	1
+男子竞技体操	nan zi jing ji ti cao	1
+男子职业网球协会	nan zi zhi ye wang qiu xie hui	1
+画半圆袭打	hua ban yuan xi da	1
+画半圆防守	hua ban yuan fang shou	1
+画圆防守	hua yuan fang shou	1
+登山点	deng shan dian	1
+登阶测验	deng jie ce yan	1
+白板裁判	bai ban cai pan	1
+盘斯心情量表	pan si xin qing liang biao	1
+目标标示线	mu biao biao shi xian	1
+盲人棒球	mang ren bang qiu	1
+盲目传递法	mang mu chuan di fa	1
+直式握拍	zhi shi wo pai	1
+直排轮鞋	zhi pai lun xie	1
+直接刺	zhi jie ci	1
+直接劈	zhi jie pi	1
+直接教学策略	zhi jie jiao xue ce lve	1
+直接自由球	zhi jie zi you qiu	1
+直接袭打	zhi jie xi da	1
+直接还击	zhi jie huan ji	1
+直接还击刺	zhi jie huan ji ci	1
+直接还击劈	zhi jie huan ji pi	1
+直接防守	zhi jie fang shou	1
+直立栏障碍	zhi li lan zhang ai	1
+直线球攻击	zhi xian qiu gong ji	1
+真实动作	zhen shi dong zuo	1
+知识与权力	zhi shi yu quan li	1
+短击球	duan ji qiu	1
+短斜角攻击	duan xie jiao gong ji	1
+短水道	duan shui dao	1
+短跑冲刺	duan pao chong ci	1
+短距离拳手	duan ju li quan shou	1
+短距离赛跑	duan ju li sai pao	1
+短距离赛马	duan ju li sai ma	1
+短铁杆	duan tie gan	1
+短颗粒胶皮	duan ke li jiao pi	1
+破坏击剑线	po huai ji jian xian	1
+硬地球场	ying di qiu chang	1
+确保器	que bao qi	1
+确保者	que bao zhe	1
+碎步快跑	sui bu kuai pao	1
+碗型过渡混凝土	wan xing guo du hun ning tu	1
+碰墙反弹球	peng qiang fan tan qiu	1
+碰撞掉杆	peng zhuang diao gan	1
+碳纤维竿	tan xian wei gan	1
+磷化物系统	lin hua wu xi tong	1
+社会体型焦虑	she hui ti xing jiao lv	1
+社会助长理论	she hui zhu zhang li lun	1
+社会学想像	she hui xue xiang xiang	1
+社区体育组织	she qu ti yu zu zhi	1
+社区运动	she qu yun dong	1
+神经肌接合	shen jing ji jie he	1
+禁药管制站	jin yao guan zhi zhan	1
+禁闭击剑线	jin bi ji jian xian	1
+种子排列	zhong zi pai lie	1
+科学选材	ke xue xuan cai	1
+积水处	ji shui chu	1
+移位击球	yi wei ji qiu	1
+移位垒包	yi wei lei bao	1
+移位攻击	yi wei gong ji	1
+稳向板	wen xiang ban	1
+空中两脚旋踢	kong zhong liang jiao xuan ti	1
+空中换腿	kong zhong huan tui	1
+空枪预习	kong qiang yu xi	1
+空档投篮	kong dang tou lan	1
+空气手枪	kong qi shou qiang	1
+空气步枪	kong qi bu qiang	1
+穿越传球	chuan yue chuan qiu	1
+穿越球	chuan yue qiu	1
+突破僵局	tu po jiang ju	1
+突袭投球	tu xi tou qiu	1
+站立式起跑	zhan li shi qi pao	1
+站立摔法	zhan li shuai fa	1
+竞争性接触	jing zheng xing jie chu	1
+竞技与健身运动心理学	jing ji yu jian shen yun dong xin li xue	1
+竞技体适能	jing ji ti shi neng	1
+竞技运动中的死亡	jing ji yun dong zhong de si wang	1
+竞技运动哲学	jing ji yun dong zhe xue	1
+竞技运动哲学家	jing ji yun dong zhe xue jia	1
+竞技运动暴力行为	jing ji yun dong bao li xing wei	1
+竞技运动的美学	jing ji yun dong de mei xue	1
+竞技运动种族主义	jing ji yun dong zhong zu zhu yi	1
+竞技运动纯洁性	jing ji yun dong chun jie xing	1
+竞技运动经验	jing ji yun dong jing yan	1
+竞赛前	jing sai qian	1
+竞赛区标志	jing sai qu biao zhi	1
+竞赛指导	jing sai zhi dao	1
+竞赛播报	jing sai bo bao	1
+竞赛秘书	jing sai mi shu	1
+竞赛类别	jing sai lei bie	1
+竞赛裁判长	jing sai cai pan zhang	1
+竞赛陪审团	jing sai pei shen tuan	1
+竞赛风气	jing sai feng qi	1
+竞赛首席执行官	jing sai shou xi zhi xing guan	1
+竞走项目	jing zou xiang mu	1
+竞走项目裁判	jing zou xiang mu cai pan	1
+竞轮赛	jing lun sai	1
+竞速小轮车	jing su xiao lun che	1
+竞速溜冰场地赛	jing su liu bing chang di sai	1
+第一中级	di yi zhong ji	1
+第一发球	di yi fa qiu	1
+第一时间出手	di yi shi jian chu shou	1
+第一棒选手	di yi bang xuan shou	1
+第一次攀登	di yi ci pan deng	1
+第一腾空	di yi teng kong	1
+第一裁判	di yi cai pan	1
+第二中级	di er zhong ji	1
+第二腾空	di er teng kong	1
+第四裁判	di si cai pan	1
+等张收缩	deng zhang shou suo	1
+等张运动	deng zhang yun dong	1
+等速收缩	deng su shou suo	1
+等长运动	deng chang yun dong	1
+策略性欺骗	ce lve xing qi pian	1
+简单假动作	jian dan jia dong zuo	1
+简单还击	jian dan huan ji	1
+简单进攻	jian dan jin gong	1
+简单防守	jian dan fang shou	1
+箭头指针	jian tou zhi zhen	1
+篮外空心球	lan wai kong xin qiu	1
+精彩自选	jing cai zi xuan	1
+糖原负荷法	tang yuan fu he fa	1
+系统观察法	xi tong guan cha fa	1
+累计犯规	lei ji fan gui	1
+红土球场	hong tu qiu chang	1
+红角选手	hong jue xuan shou	1
+纪录共同保持者	ji lu gong tong bao chi zhe	1
+纵向移位系列动作	zong xiang yi wei xi lie dong zuo	1
+纵四方压制	zong si fang ya zhi	1
+纵贯式研究	zong guan shi yan jiu	1
+线审裁判	xian shen cai pan	1
+练习后完攀	lian xi hou wan pan	1
+组织社会学	zu zhi she hui xue	1
+终点判罚	zhong dian pan fa	1
+终点摄影	zhong dian she ying	1
+终点摄影裁判	zhong dian she ying cai pan	1
+终点柱	zhong dian zhu	1
+终点线前的直道	zhong dian xian qian de zhi dao	1
+终点船	zhong dian chuan	1
+终点裁判	zhong dian cai pan	1
+终身运动	zhong shen yun dong	1
+结束动作要求	jie shu dong zuo yao qiu	1
+结果目标	jie guo mu biao	1
+结果目标取向	jie guo mu biao qu xiang	1
+结环跳	jie huan tiao	1
+绕圆拨挡	rao yuan bo dang	1
+绕头击球	rao tou ji qiu	1
+绕桩判罚	rao zhuang pan fa	1
+缓冲步	huan chong bu	1
+编排裁判	bian pai cai pan	1
+缝隙射门	feng xi she men	1
+缩短步伐	suo duan bu fa	1
+网前截击	wang qian jie ji	1
+网前防守	wang qian fang shou	1
+网球腿	wang qiu tui	1
+罗经方位	luo jing fang wei	1
+罚失一分	fa shi yi fen	1
+罚球犯规	fa qiu fan gui	1
+美国名人赛	mei guo ming ren sai	1
+美国舞蹈治疗协会	mei guo wu dao zhi liao xie hui	1
+美国运动汽车竞赛协会	mei guo yun dong qi che jing sai xie hui	1
+美式接力赛	mei shi jie li sai	1
+耐力跑走测验	nai li pao zou ce yan	1
+职业与业余配对赛	zhi ye yu ye yu pei dui sai	1
+职业运动联盟	zhi ye yun dong lian meng	1
+职业高尔球协会	zhi ye gao er qiu xie hui	1
+联合级	lian he ji	1
+联邦杯	lian bang bei	1
+肌肉挫伤	ji rou cuo shang	1
+肌酸增补法	ji suan zeng bu fa	1
+肘挡法	zhou dang fa	1
+肝糖合成	gan tang he cheng	1
+肝糖超补法	gan tang chao bu fa	1
+肩上击球	jian shang ji qiu	1
+肩上切发球	jian shang qie fa qiu	1
+肩上发球	jian shang fa qiu	1
+肩内转	jian nei zhuan	1
+肩压制	jian ya zhi	1
+肩挡法	jian dang fa	1
+背后抢球	bei hou qiang qiu	1
+背向式跳高	bei xiang shi tiao gao	1
+背向掩护	bei xiang yan hu	1
+背滚式跳高	bei gun shi tiao gao	1
+背跃式跳高	bei yue shi tiao gao	1
+胫前疼痛	jing qian teng tong	1
+胫膝挡球	jing xi dang qiu	1
+胸部肌群	xiong bu ji qun	1
+能力动机理论	neng li dong ji li lun	1
+能量正平衡	neng liang zheng ping heng	1
+能量负平衡	neng liang fu ping heng	1
+脊椎螺旋运动	ji zhui luo xuan yun dong	1
+脚趾压舱带	jiao zhi ya cang dai	1
+脚蹬板	jiao deng ban	1
+脸部两侧	lian bu liang ce	1
+腋下压肘	ye xia ya zhou	1
+腋下带人	ye xia dai ren	1
+腕十字压肘	wan shi zi ya zhou	1
+腕压肘	wan ya zhou	1
+膝压肘	xi ya zhou	1
+膝盖压肘	xi gai ya zhou	1
+膝盖撑	xi gai cheng	1
+自动确保器	zi dong que bao qi	1
+自然体操	zi ran ti cao	1
+自然步	zi ran bu	1
+自然步伐	zi ran bu fa	1
+自由型溜冰	zi you xing liu bing	1
+自由对练	zi you dui lian	1
+自由式小轮车	zi you shi xiao lun che	1
+自由式接力	zi you shi jie li	1
+自由式滚转	zi you shi gun zhuan	1
+自由式花式	zi you shi hua shi	1
+自由慢步	zi you man bu	1
+自由慢跑	zi you man pao	1
+自由抛球	zi you pao qiu	1
+自由自选	zi you zi xuan	1
+自由车的主要部分故障	zi you che de zhu yao bu fen gu zhang	1
+自由车赛段	zi you che sai duan	1
+自行车争先赛	zi xing che zheng xian sai	1
+自行车传动设备	zi xing che chuan dong she bei	1
+自行车打气筒	zi xing che da qi tong	1
+自行车竞赛	zi xing che jing sai	1
+自行车脚蹬	zi xing che jiao deng	1
+自行车鞍座	zi xing che an zuo	1
+自觉运动强度量表	zi jue yun dong qiang du liang biao	1
+自选动作评审团	zi xuan dong zuo ping shen tuan	1
+舍身技	she shen ji	1
+舞蹈即兴	wu dao ji xing	1
+舞蹈意象	wu dao yi xiang	1
+舞蹈溜冰	wu dao liu bing	1
+舞蹈科学	wu dao ke xue	1
+舞蹈艺术才能班	wu dao yi shu cai neng ban	1
+舞蹈评论	wu dao ping lun	1
+舞蹈评量	wu dao ping liang	1
+舞蹈身心学	wu dao shen xin xue	1
+舞蹈重塑动作模式	wu dao chong su dong zuo mo shi	1
+航行指示书	hang xing zhi shi shu	1
+航道牌	hang dao pai	1
+航道裁判	hang dao cai pan	1
+航道规则	hang dao gui ze	1
+船队标志	chuan dui biao zhi	1
+良性犯规	liang xing fan gui	1
+艺术印象	yi shu yin xiang	1
+艺术印象分数	yi shu yin xiang fen shu	1
+艺术游泳	yi shu you yong	1
+艺术游泳世界系列赛	yi shu you yong shi jie xi lie sai	1
+艺术评分	yi shu ping fen	1
+艾克索跳	ai ke suo tiao	1
+节奏抢分赛	jie zou qiang fen sai	1
+芬兰型帆船	fen lan xing fan chuan	1
+芬兰式握枪法	fen lan shi wo qiang fa	1
+芭蕾腿位置	ba lei tui wei zhi	1
+花剑剑术	hua jian jian shu	1
+花剑剑身	hua jian jian shen	1
+花剑护手盘	hua jian hu shou pan	1
+花剑运动员	hua jian yun dong yuan	1
+花式对抗	hua shi dui kang	1
+花式溜冰鞋	hua shi liu bing xie	1
+花式煞停	hua shi sha ting	1
+花式舞步	hua shi wu bu	1
+英铃型帆船	ying ling xing fan chuan	1
+草地球场	cao di qiu chang	1
+草地跑马场	cao di pao ma chang	1
+菁英竞技运动	jing ying jing ji yun dong	1
+菁英组	jing ying zu	1
+营养增强剂	ying yang zeng qiang ji	1
+落后淘汰赛	luo hou tao tai sai	1
+落地击球	luo di ji qiu	1
+落地得分制	luo di de fen zhi	1
+蒙族舞蹈	meng zu wu dao	1
+虾米跳	xia mi tiao	1
+行动不便者运动	xing dong bu bian zhe yun dong	1
+街头项目	jie tou xiang mu	1
+补位线	bu wei xian	1
+补充水份	bu chong shui fen	1
+补足消耗时间	bu zu xiao hao shi jian	1
+表现与欣赏	biao xian yu xin shang	1
+表现目标	biao xian mu biao	1
+袈裟压制	jia sha ya zhi	1
+袖钓进腰	xiu diao jin yao	1
+被动负荷	bei dong fu he	1
+被追及	bei zhui ji	1
+裁判总称	cai pan zong cheng	1
+裁判护胫	cai pan hu jing	1
+裁判控制盒	cai pan kong zhi he	1
+裁判灯系统	cai pan deng xi tong	1
+裂隙攀登	lie xi pan deng	1
+装备检察长	zhuang bei jian cha zhang	1
+装备检查	zhuang bei jian cha	1
+西方式握拍法	xi fang shi wo pai fa	1
+西松跳	xi song tiao	1
+西班牙舞步	xi ban ya wu bu	1
+规定动作评审团	gui ding dong zuo ping shen tuan	1
+规定难度系数	gui ding nan du xi shu	1
+视觉空间工作记忆	shi jue kong jian gong zuo ji yi	1
+视频回播技术	shi pin hui bo ji shu	1
+解剖参考运动面	jie pou can kao yun dong mian	1
+解除保护	jie chu bao hu	1
+解除确保	jie chu que bao	1
+触摸得分	chu mo de fen	1
+詹森跳	zhan sen tiao	1
+警告线	jing gao xian	1
+计局制	ji ju zhi	1
+计时台	ji shi tai	1
+计时标签	ji shi biao qian	1
+认可通行证	ren ke tong xing zheng	1
+让分比赛	rang fen bi sai	1
+训练台	xun lian tai	1
+训练文件	xun lian wen jian	1
+训练日志	xun lian ri zhi	1
+训练步伐	xun lian bu fa	1
+训练用假人	xun lian yong jia ren	1
+训练用铁片	xun lian yong tie pian	1
+训练科学	xun lian ke xue	1
+记录处	ji lu chu	1
+记录标志	ji lu biao zhi	1
+记点淘汰赛	ji dian tao tai sai	1
+记罚计时员	ji fa ji shi yuan	1
+评估受伤球员	ping gu shou shang qiu yuan	1
+评分室首席官员	ping fen shi shou xi guan yuan	1
+试举号码布	shi ju hao ma bu	1
+试举揭示板	shi ju jie shi ban	1
+试射弹	shi she dan	1
+试射时间	shi she shi jian	1
+语言化	yu yan hua	1
+课室生态	ke shi sheng tai	1
+调教步伐	tiao jiao bu fa	1
+负重全力跑	fu zhong quan li pao	1
+负面上瘾	fu mian shang yin	1
+费力身体活动	fei li shen ti huo dong	1
+赛事准备	sai shi zhun bei	1
+赛事医师	sai shi yi shi	1
+赛事医师席	sai shi yi shi xi	1
+赛事总排名	sai shi zong pai ming	1
+赛事项目种类	sai shi xiang mu zhong lei	1
+赛会管理人员	sai hui guan li ren yuan	1
+赛前减量	sai qian jian liang	1
+赛前技术会议	sai qian ji shu hui yi	1
+赛前练习	sai qian lian xi	1
+赛道检查员	sai dao jian cha yuan	1
+赛马成绩表	sai ma cheng ji biao	1
+赛马跑道标志	sai ma pao dao biao zhi	1
+起扑球	qi pu qiu	1
+起掷弧	qi zhi hu	1
+起点判罚	qi dian pan fa	1
+起点码头	qi dian ma tou	1
+起点船	qi dian chuan	1
+起点裁判	qi dian cai pan	1
+起航信号	qi hang xin hao	1
+起航前	qi hang qian	1
+起跑信号	qi pao xin hao	1
+起跑冲刺	qi pao chong ci	1
+起跑反应	qi pao fan ying	1
+起跑失败	qi pao shi bai	1
+起跑姿势	qi pao zi shi	1
+起跑架	qi pao jia	1
+起跑标志	qi pao biao zhi	1
+起跑框	qi pao kuang	1
+起跑犯规	qi pao fan gui	1
+起跳前的踏地动作	qi tiao qian de ta di dong zuo	1
+起跳标志	qi tiao biao zhi	1
+起跳腿	qi tiao tui	1
+超级铁人三项	chao ji tie ren san xiang	1
+超级马拉松游泳系列赛	chao ji ma la song you yong xi lie sai	1
+超补偿	chao bu chang	1
+超越障碍	chao yue zhang ai	1
+超距离全速跑	chao ju li quan su pao	1
+超长距离变速间歇跑	chao chang ju li bian su jian xie pao	1
+越野接力赛	yue ye jie li sai	1
+越野赛马跑道	yue ye sai ma pao dao	1
+越野障碍赛	yue ye zhang ai sai	1
+足球场界线	zu qiu chang jie xian	1
+足球热	zu qiu re	1
+足背踢	zu bei ti	1
+跃步前进	yue bu qian jin	1
+跆拳道世界杯	tai quan dao shi jie bei	1
+跑垒指导员	pao lei zhi dao yuan	1
+跑垒者	pao lei zhe	1
+跑慢步	pao man bu	1
+跑步经济性	pao bu jing ji xing	1
+距离标志	ju li biao zhi	1
+跨太大步	kua tai da bu	1
+跨栏赛跑	kua lan sai pao	1
+跨步式跳远	kua bu shi tiao yuan	1
+跨理论模式	kua li lun mo shi	1
+跨联盟比赛	kua lian meng bi sai	1
+跳水世界系列赛	tiao shui shi jie xi lie sai	1
+跳水动作号码	tiao shui dong zuo hao ma	1
+跳水动作表	tiao shui dong zuo biao	1
+跳水大奖赛	tiao shui da jiang sai	1
+跳球违例	tiao qiu wei li	1
+跳跃发球	tiao yue fa qiu	1
+跳跃杀球	tiao yue sha qiu	1
+跳跃者膝	tiao yue zhe xi	1
+跳部赛事	tiao bu sai shi	1
+跳马项目组群动作	tiao ma xiang mu zu qun dong zuo	1
+跳高架	tiao gao jia	1
+踏跳步	ta tiao bu	1
+踩线失格	cai xian shi ge	1
+蹄后铁刺	ti hou tie ci	1
+蹄迹线	ti ji xian	1
+蹲坐类	dun zuo lei	1
+蹲踞式起跑	dun ju shi qi pao	1
+蹲踞式跳远	dun ju shi tiao yuan	1
+蹼泳动作周期	pu yong dong zuo zhou qi	1
+蹼泳动作节奏	pu yong dong zuo jie zou	1
+身上带的导线	shen shang dai de dao xian	1
+身体假动作	shen ti jia dong zuo	1
+身体导线	shen ti dao xian	1
+身体波浪	shen ti bo lang	1
+身体焦虑	shen ti jiao lv	1
+身体自尊	shen ti zi zun	1
+身体自我性能	shen ti zi wo xing neng	1
+身体自我概念	shen ti zi wo gai nian	1
+身体觉知	shen ti jue zhi	1
+身体闪躲	shen ti shan duo	1
+身体难度	shen ti nan du	1
+身心障碍划船	shen xin zhang ai hua chuan	1
+身心障碍划船体位分级	shen xin zhang ai hua chuan ti wei fen ji	1
+车轴断裂	che zhou duan lie	1
+转体跳水	zhuan ti tiao shui	1
+转动后背对障碍物	zhuan dong hou bei dui zhang ai wu	1
+转弯裁判	zhuan wan cai pan	1
+转手变线扣球	zhuan shou bian xian kou qiu	1
+转换交叉袭打	zhuan huan jiao cha xi da	1
+转移刺	zhuan yi ci	1
+转脚跟	zhuan jiao gen	1
+转身下蹲弓步上抢攻	zhuan shen xia dun gong bu shang qiang gong	1
+转身投掷	zhuan shen tou zhi	1
+转身检查员	zhuan shen jian cha yuan	1
+转身躲闪	zhuan shen duo shan	1
+轮椅运动	lun yi yun dong	1
+软式网球拍	ruan shi wang qiu pai	1
+轻易驾驭	qing yi jia yu	1
+轻艇竞赛场地	qing ting jing sai chang di	1
+轻艇竞速	qing ting jing su	1
+轻质运动鞋	qing zhi yun dong xie	1
+辅助进球点	fu zhu jin qiu dian	1
+边际理论	bian ji li lun	1
+过度使用伤害	guo du shi yong shang hai	1
+过度训练症候群	guo du xun lian zheng hou qun	1
+过栏动作	guo lan dong zuo	1
+过磅室	guo bang shi	1
+过磅表	guo bang biao	1
+过程目标	guo cheng mu biao	1
+过竿动作	guo gan dong zuo	1
+迎风三角帆	ying feng san jiao fan	1
+迎风换舷	ying feng huan xian	1
+运动不足症	yun dong bu zu zheng	1
+运动与人权	yun dong yu ren quan	1
+运动与意识型态	yun dong yu yi shi xing tai	1
+运动人类学	yun dong ren lei xue	1
+运动仪式	yun dong yi shi	1
+运动仲裁法庭	yun dong zhong cai fa ting	1
+运动价值中立	yun dong jia zhi zhong li	1
+运动仿真训练	yun dong fang zhen xun lian	1
+运动传记	yun dong zhuan ji	1
+运动伤害防护与保健	yun dong shang hai fang hu yu bao jian	1
+运动伦理学	yun dong lun li xue	1
+运动作家	yun dong zuo jia	1
+运动健康中心	yun dong jian kang zhong xin	1
+运动健身俱乐部	yun dong jian shen ju le bu	1
+运动分级	yun dong fen ji	1
+运动劳工迁徙	yun dong lao gong qian xi	1
+运动压力管理	yun dong ya li guan li	1
+运动合作	yun dong he zuo	1
+运动员声明	yun dong yuan sheng ming	1
+运动员心脏	yun dong yuan xin zang	1
+运动员辅助人员	yun dong yuan fu zhu ren yuan	1
+运动商品	yun dong shang pin	1
+运动型态	yun dong xing tai	1
+运动型气喘	yun dong xing qi chuan	1
+运动媒体复合体	yun dong mei ti fu he ti	1
+运动定性分析	yun dong ding xing fen xi	1
+运动定量分析	yun dong ding liang fen xi	1
+运动展演	yun dong zhan yan	1
+运动建筑屋顶结构	yun dong jian zhu wu ding jie gou	1
+运动彩券	yun dong cai quan	1
+运动彩券赔率	yun dong cai quan pei lv	1
+运动性停经	yun dong xing ting jing	1
+运动战术	yun dong zhan shu	1
+运动战略	yun dong zhan lve	1
+运动技能诊断	yun dong ji neng zhen duan	1
+运动技能迁移	yun dong ji neng qian yi	1
+运动持续性	yun dong chi xu xing	1
+运动持续时间	yun dong chi xu shi jian	1
+运动政策	yun dong zheng ce	1
+运动教条	yun dong jiao tiao	1
+运动教育学	yun dong jiao yu xue	1
+运动散文	yun dong san wen	1
+运动文学	yun dong wen xue	1
+运动文学体裁	yun dong wen xue ti cai	1
+运动文学学会	yun dong wen xue xue hui	1
+运动文学题材	yun dong wen xue ti cai	1
+运动新闻	yun dong xin wen	1
+运动明星认同	yun dong ming xing ren tong	1
+运动权利	yun dong quan li	1
+运动治理	yun dong zhi li	1
+运动电影	yun dong dian ying	1
+运动的社会价值	yun dong de she hui jia zhi	1
+运动社会化	yun dong she hui hua	1
+运动社会学	yun dong she hui xue	1
+运动禁药管制办法	yun dong jin yao guan zhi ban fa	1
+运动竞赛原则	yun dong jing sai yuan ze	1
+运动竞赛情搜	yun dong jing sai qing sou	1
+运动竞赛管理	yun dong jing sai guan li	1
+运动经纪人	yun dong jing ji ren	1
+运动绩效评估	yun dong ji xiao ping gu	1
+运动绿色议题	yun dong lv se yi ti	1
+运动能力测验	yun dong neng li ce yan	1
+运动自信心	yun dong zi xin xin	1
+运动营养学	yun dong ying yang xue	1
+运动行销	yun dong xing xiao	1
+运动行销组合	yun dong xing xiao zu he	1
+运动行销近视症	yun dong xing xiao jin shi zheng	1
+运动表演艺术	yun dong biao yan yi shu	1
+运动观光	yun dong guan guang	1
+运动观光冲击	yun dong guan guang chong ji	1
+运动观光政策	yun dong guan guang zheng ce	1
+运动认同	yun dong ren tong	1
+运动训练管理	yun dong xun lian guan li	1
+运动训练计划	yun dong xun lian ji hua	1
+运动训练评量	yun dong xun lian ping liang	1
+运动设施管理	yun dong she shi guan li	1
+运动诗	yun dong shi	1
+运动赛会管理	yun dong sai hui guan li	1
+运动赞助	yun dong zan zhu	1
+运动迷	yun dong mi	1
+运动阅听人	yun dong yue ting ren	1
+运动隐喻	yun dong yin yu	1
+运动领导	yun dong ling dao	1
+运动领导多向度模式	yun dong ling dao duo xiang du mo shi	1
+运行分数	yun xing fen shu	1
+近台快攻打法	jin tai kuai gong da fa	1
+近木动作	jin mu dong zuo	1
+近角球	jin jiao qiu	1
+违例犯规	wei li fan gui	1
+违反运动道德的行为	wei fan yun dong dao de de xing wei	1
+违规再上场	wei gui zai shang chang	1
+违规击球	wei gui ji qiu	1
+违规启动	wei gui qi dong	1
+违规投手	wei gui tou shou	1
+违规接球	wei gui jie qiu	1
+连接价值	lian jie jia zhi	1
+连接动作加分	lian jie dong zuo jia fen	1
+连接步法	lian jie bu fa	1
+连攻法	lian gong fa	1
+连续三次全倒	lian xu san ci quan dao	1
+连续两次全倒	lian xu liang ci quan dao	1
+连续特技动作	lian xu te ji dong zuo	1
+连续障碍	lian xu zhang ai	1
+追击球	zhui ji qiu	1
+追逐线	zhui zhu xian	1
+送襟绞	song jin jiao	1
+适应体育活动	shi ying ti yu huo dong	1
+逆流水门	ni liu shui men	1
+选手休息区	xuan shou xiu xi qu	1
+选手装备	xuan shou zhuang bei	1
+选手通行证	xuan shou tong xing zheng	1
+选材原则	xuan cai yuan ze	1
+选材指针	xuan cai zhi zhen	1
+选材方法	xuan cai fang fa	1
+逐出比赛	zhu chu bi sai	1
+速度过桩	su du guo zhuang	1
+道次顺序	dao ci shun xu	1
+遗失球	yi shi qiu	1
+酌情权	zhuo qing quan	1
+重剑点刺前臂	zhong jian dian ci qian bi	1
+重剑运动员	zhong jian yun dong yuan	1
+重型帆船	zhong xing fan chuan	1
+重复画圆	chong fu hua yuan	1
+重复的假动作	chong fu de jia dong zuo	1
+重复跑	chong fu pao	1
+重复转移	chong fu zhuan yi	1
+重复转移刺	chong fu zhuan yi ci	1
+重复进攻	chong fu jin gong	1
+重新入场区	chong xin ru chang qu	1
+重置球	chong zhi qiu	1
+重量袋	zhong liang dai	1
+金属场地	jin shu chang di	1
+金属衣	jin shu yi	1
+金属道	jin shu dao	1
+金牌级赛事	jin pai ji sai shi	1
+钉鞋之后跟钉	ding xie zhi hou gen ding	1
+钓进腰	diao jin yao	1
+钩握法	gou wo fa	1
+铁人两项	tie ren liang xiang	1
+铁木杆	tie mu gan	1
+铁饼护笼	tie bing hu long	1
+铜牌级赛事	tong pai ji sai shi	1
+铝合金桨	lv he jin jiang	1
+银牌级赛事	yin pai ji sai shi	1
+链条传动设备	lian tiao chuan dong she bei	1
+链球护笼	lian qiu hu long	1
+错误相关负波	cuo wu xiang guan fu bo	1
+镜像同步	jing xiang tong bu	1
+长传战术	chang chuan zhan shu	1
+长距离慢跑	chang ju li man pao	1
+长距离拳手	chang ju li quan shou	1
+长距离赛跑	chang ju li sai pao	1
+间接自由球	jian jie zi you qiu	1
+防守变换交叉还击	fang shou bian huan jiao cha huan ji	1
+防守篮板球	fang shou lan ban qiu	1
+防守高球	fang shou gao qiu	1
+防御姿势	fang yu zi shi	1
+防浪堤	fang lang di	1
+防震性	fang zhen xing	1
+阶段性训练	jie duan xing xun lian	1
+阻挠比赛	zu nao bi sai	1
+阻挡对方	zu dang dui fang	1
+阻挡抢球	zu dang qiang qiu	1
+阻碍绊倒	zu ai ban dao	1
+阿基里斯肌腱炎	a ji li si ji jian yan	1
+陆军操	lu jun cao	1
+限制腿扶助	xian zhi tui fu zhu	1
+隅返摔	yu fan shuai	1
+障碍赛栏架	zhang ai sai lan jia	1
+障碍赛跑道	zhang ai sai pao dao	1
+障碍赛马鞭	zhang ai sai ma bian	1
+障碍超越赛	zhang ai chao yue sai	1
+难度分数	nan du fen shu	1
+难度等级表	nan du deng ji biao	1
+集体出发赛	ji ti chu fa sai	1
+霍比式帆船	huo bi shi fan chuan	1
+青少年组与青年组	qing shao nian zu yu qing nian zu	1
+青年女子七项运动	qing nian nv zi qi xiang yun dong	1
+青年男子五项运动	qing nian nan zi wu xiang yun dong	1
+静态物体	jing tai wu ti	1
+静止力量动作	jing zhi li liang dong zuo	1
+静止姿势	jing zhi zi shi	1
+非公认事故	fei gong ren shi gu	1
+非故意犯规	fei gu yi fan gui	1
+非法冲撞	fei fa chong zhuang	1
+非法改装的器材	fei fa gai zhuang de qi cai	1
+非洲体操联盟	fei zhou ti cao lian meng	1
+非洲奥林匹克委员会	fei zhou ao lin pi ke wei yuan hui	1
+非终点直道	fei zhong dian zhi dao	1
+非资格赛	fei zi ge sai	1
+非钩握法	fei gou wo fa	1
+面包球	mian bao qiu	1
+靶位表	ba wei biao	1
+靶后纸卡	ba hou zhi ka	1
+靶场口令	ba chang kou ling	1
+靶场裁判	ba chang cai pan	1
+靶场裁判长	ba chang cai pan zhang	1
+鞍腰部	an yao bu	1
+鞍马项目组群动作	an ma xiang mu zu qun dong zuo	1
+鞍马项目结束动作	an ma xiang mu jie shu dong zuo	1
+音乐诠释	yin yue quan shi	1
+音效中心经理	yin xiao zhong xin jing li	1
+韵律体操世界杯系列赛	yun lv ti cao shi jie bei xi lie sai	1
+韵律体操世界锦标赛	yun lv ti cao shi jie jin biao sai	1
+韵律步伐	yun lv bu fa	1
+韵律步伐组合	yun lv bu fa zu he	1
+页程赛	ye cheng sai	1
+顺势防守	shun shi fang shou	1
+顺流水门	shun liu shui men	1
+顺风偏转	shun feng pian zhuan	1
+顺风换舷	shun feng huan xian	1
+预备信号	yu bei xin hao	1
+预备裁判	yu bei cai pan	1
+领先传球	ling xian chuan qiu	1
+领先计分赛	ling xian ji fen sai	1
+领先选手	ling xian xuan shou	1
+频率面分析	pin lv mian fen xi	1
+额外球员	e wai qiu yuan	1
+风带仪	feng dai yi	1
+风速测量员	feng su ce liang yuan	1
+飓风型帆船	ju feng xing fan chuan	1
+飞碟球	fei die qiu	1
+飞靶枪	fei ba qiang	1
+首桩判罚	shou zhuang pan fa	1
+首桩线	shou zhuang xian	1
+首次路线完攀	shou ci lu xian wan pan	1
+香蕉球踢法	xiang jiao qiu ti fa	1
+马上技巧	ma shang ji qiao	1
+马上技术	ma shang ji shu	1
+马主人的代理人	ma zhu ren de dai li ren	1
+马体检查	ma ti jian cha	1
+马场裁判台	ma chang cai pan tai	1
+马拉松游泳	ma la song you yong	1
+马拉松游泳世界系列赛	ma la song you yong shi jie xi lie sai	1
+马文件	ma wen jian	1
+马术表演场	ma shu biao yan chang	1
+马术表演者	ma shu biao yan zhe	1
+马眼罩	ma yan zhao	1
+马肚带	ma du dai	1
+马腹带	ma fu dai	1
+马腹带扣	ma fu dai kou	1
+马谱系	ma pu xi	1
+马负重减重	ma fu zhong jian zhong	1
+驯马花式骑术	xun ma hua shi qi shu	1
+验剑架	yan jian jia	1
+验车架	yan che jia	1
+骑上边缘	qi shang bian yuan	1
+骑乘位置	qi cheng wei zhi	1
+骑士体育	qi shi ti yu	1
+骑态上四方压制	qi tai shang si fang ya zhi	1
+骑手帽	qi shou mao	1
+骑手手套	qi shou shou tao	1
+骑手服装	qi shou fu zhuang	1
+骤死赛	zhou si sai	1
+骤死赛点球大战	zhou si sai dian qiu da zhan	1
+髂胫束摩擦症候群	qia jing shu mo ca zheng hou qun	1
+髂胫束症候群	qia jing shu zheng hou qun	1
+高于标准杆	gao yu biao zhun gan	1
+高于标准杆一杆	gao yu biao zhun gan yi gan	1
+高于标准杆二杆	gao yu biao zhun gan er gan	1
+高地适应	gao di shi ying	1
+高实战姿势	gao shi zhan zi shi	1
+高手举球	gao shou ju qiu	1
+高手姿势	gao shou zi shi	1
+高抛式上篮	gao pao shi shang lan	1
+高抛式发球	gao pao shi fa qiu	1
+高空截击	gao kong jie ji	1
+高空跳水世界杯赛	gao kong tiao shui shi jie bei sai	1
+高肘划水	gao zhou hua shui	1
+高质量训练	gao zhi liang xun lian	1
+高踢腿	gao ti tui	1
+高锐角支撑	gao rui jiao zhi cheng	1
+高频航海对讲机	gao pin hang hai dui jiang ji	1
+鱼尾位置	yu wei wei zhi	1
+鱼跃前滚翻	yu yue qian gun fan	1
+鹤鸟位置	he niao wei zhi	1
+麦迪逊赛	mai di xun sai	1
+黄沧浪	huang cang lang	1
+黄金进攻	huang jin jin gong	1
+黑旗规则	hei qi gui ze	1
+龙骨帆船	long gu fan chuan	1

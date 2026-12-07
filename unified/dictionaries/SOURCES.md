@@ -170,3 +170,17 @@ Use the manifest’s dataset link and SHA-256 to save `naer-mechanics.csv`, then
 ```sh
 python unified/expand_academic_glossaries.py --batch mechanics --apk BETA156_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/mechanics-terms.json --output OUTPUT_DIRECTORY
 ```
+
+### 专名与人文词汇 / Names and humanities terminology
+
+从國家教育研究院的六份开放词表补充教育、图书馆学、心理学、体育术语，以及音乐家和物理学家的公开中文译名。用 beta.158 已装词库去重。保持初始权重为 1，并保存会挤掉旧首选或未进入候选前七的暂缓条目。 [数据集、用列与校验清单](names-and-humanities.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+Six open glossaries from the National Academy for Educational Research add terminology for education, library science, psychology, and sports, along with published Chinese name forms for musicians and physicists. Entries start at weight 1 and are deduplicated against the beta.158 APK. The manifest records forms held back after candidate checks. [Datasets, columns and checksums](names-and-humanities.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从数据集页面下载 CSV，按清单中的文件名保存并核对 SHA-256。使用 Python 3.12 和 OpenCC 1.1.9 重建。
+
+Download the CSVs from the dataset pages, save them under the manifest’s filenames, and verify their SHA-256 values. Rebuild with Python 3.12 and OpenCC 1.1.9.
+
+```sh
+python unified/expand_academic_glossaries.py --batch humanities --apk BETA158_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/names-and-humanities.json --output OUTPUT_DIRECTORY
+```

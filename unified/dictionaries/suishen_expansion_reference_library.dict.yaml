@@ -1,0 +1,1127 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-圖書館學與資訊科學學術名詞 (https://data.gov.tw/dataset/15419, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_library
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一对一访谈法	yi dui yi fang tan fa	1
+一般参照说明	yi ban can zhao shuo ming	1
+三角验证研究	san jiao yan zheng yan jiu	1
+不满意的客户	bu man yi de ke hu	1
+不透明缩影数据	bu tou ming suo ying shu ju	1
+专业图书馆员	zhuan ye tu shu guan yuan	1
+专家评鉴法	zhuan jia ping jian fa	1
+专门图书馆	zhuan men tu shu guan	1
+专门图书馆标准	zhuan men tu shu guan biao zhun	1
+专题选粹服务	zhuan ti xuan cui fu wu	1
+丛书书目	cong shu shu mu	1
+个人化学习环境	ge ren hua xue xi huan jing	1
+中世纪回教图书馆	zhong shi ji hui jiao tu shu guan	1
+中小企业信息	zhong xiao qi ye xin xi	1
+中文信息交换码	zhong wen xin xi jiao huan ma	1
+中文电传视频系统	zhong wen dian chuan shi pin xi tong	1
+中文电脑输入	zhong wen dian nao shu ru	1
+中日韩文终端机	zhong ri han wen zhong duan ji	1
+串流视频	chuan liu shi pin	1
+主从架构	zhu cong jia gou	1
+主动学习活动	zhu dong xue xi huo dong	1
+主要款目	zhu yao kuan mu	1
+主题分析段	zhu ti fen xi duan	1
+主题权威合作组织	zhu ti quan wei he zuo zu zhi	1
+主题检索	zhu ti jian suo	1
+主题编目	zhu ti bian mu	1
+乐器数字化接口	yue qi shu zi hua jie kou	1
+乐谱型式叙述	yue pu xing shi xu shu	1
+书后袋	shu hou dai	1
+书目供应中心	shu mu gong ying zhong xin	1
+书目关系	shu mu guan xi	1
+书目分类法	shu mu fen lei fa	1
+书目性参考数据	shu mu xing can kao shu ju	1
+书目技术	shu mu ji shu	1
+书目指导	shu mu zhi dao	1
+书目控制	shu mu kong zhi	1
+书目数据登录栏	shu mu shu ju deng lu lan	1
+书目服务中心	shu mu fu wu zhong xin	1
+书目查证	shu mu cha zheng	1
+书目核对法	shu mu he dui fa	1
+书目纪录	shu mu ji lu	1
+书目计量法	shu mu ji liang fa	1
+书目软件	shu mu ruan jian	1
+书评摘要	shu ping zhai yao	1
+书评索引	shu ping suo yin	1
+书边绘图	shu bian hui tu	1
+二进位码十进制	er jin wei ma shi jin zhi	1
+互联网恶作剧病毒	hu lian wang e zuo ju bing du	1
+互联网通信协定	hu lian wang tong xin xie ding	1
+交易档	jiao yi dang	1
+交替式索引	jiao ti shi suo yin	1
+交谈式电脑系统	jiao tan shi dian nao xi tong	1
+产出评量	chan chu ping liang	1
+亲自造访	qin zi zao fang	1
+人为分类	ren wei fen lei	1
+人为问题	ren wei wen ti	1
+人工实体	ren gong shi ti	1
+人文地图	ren wen di tu	1
+人文学图书馆	ren wen xue tu shu guan	1
+人本计算	ren ben ji suan	1
+人机对谈	ren ji dui tan	1
+代码数据段	dai ma shu ju duan	1
+任务宣言	ren wu xuan yan	1
+仿真与仿真语言	fang zhen yu fang zhen yu yan	1
+仿真游戏	fang zhen you xi	1
+优使性	you shi xing	1
+优使性测试	you shi xing ce shi	1
+会员图书馆	hui yuan tu shu guan	1
+传统预算制度	chuan tong yu suan zhi du	1
+传记参考数据	zhuan ji can kao shu ju	1
+伯恩公约	bo en gong yue	1
+何乐孔卡	he le kong ka	1
+佚名作品	yi ming zuo pin	1
+佚名及假名作品	yi ming ji jia ming zuo pin	1
+佚名经典著作	yi ming jing dian zhu zuo	1
+作业档	zuo ye dang	1
+作业研究法	zuo ye yan jiu fa	1
+作家团体	zuo jia tuan ti	1
+依字母顺序	yi zi mu shun xu	1
+依需协同合作	yi xu xie tong he zuo	1
+保存媒体	bao cun mei ti	1
+保存设备	bao cun she bei	1
+保留内容索引	bao liu nei rong suo yin	1
+信号信道	xin hao xin dao	1
+信息专家	xin xi zhuan jia	1
+信息供应者	xin xi gong ying zhe	1
+信息保存检索系统	xin xi bao cun jian suo xi tong	1
+信息利用者研究	xin xi li yong zhe yan jiu	1
+信息取用	xin xi qu yong	1
+信息完整性	xin xi wan zheng xing	1
+信息寻求	xin xi xun qiu	1
+信息寻求模型	xin xi xun qiu mo xing	1
+信息寻求研究	xin xi xun qiu yan jiu	1
+信息技术素养	xin xi ji shu su yang	1
+信息新奇性	xin xi xin qi xing	1
+信息用户研究	xin xi yong hu yan jiu	1
+信息的道德规范	xin xi de dao de gui fan	1
+信息科学家	xin xi ke xue jia	1
+信息闸道	xin xi zha dao	1
+借阅保证金	jie yue bao zheng jin	1
+借阅协议	jie yue xie yi	1
+假期阅读活动	jia qi yue du huo dong	1
+儿童图书馆员	er tong tu shu guan yuan	1
+儿童图书馆员教育	er tong tu shu guan yuan jiao yu	1
+儿童图书馆服务学会	er tong tu shu guan fu wu xue hui	1
+儿童网络保护法案	er tong wang luo bao hu fa an	1
+儿童阅览室	er tong yue lan shi	1
+光学发声	guang xue fa sheng	1
+光学扫描机	guang xue sao miao ji	1
+光学阅读器	guang xue yue du qi	1
+免提机	mian ti ji	1
+免提系统	mian ti xi tong	1
+全向性麦克风	quan xiang xing mai ke feng	1
+全域更改	quan yu geng gai	1
+全文与全文编辑	quan wen yu quan wen bian ji	1
+全景电影	quan jing dian ying	1
+全色印刷	quan se yin shua	1
+全色片	quan se pian	1
+八进位数字系统	ba jin wei shu zi xi tong	1
+公共出借权	gong gong chu jie quan	1
+公共取用信息	gong gong qu yong xin xi	1
+公共图书馆任务陈述	gong gong tu shu guan ren wu chen shu	1
+公共图书馆学	gong gong tu shu guan xue	1
+公共图书馆标准	gong gong tu shu guan biao zhun	1
+公平雇用机会	gong ping gu yong ji hui	1
+公开发表权	gong kai fa biao quan	1
+公式预算法	gong shi yu suan fa	1
+公用交换网络	gong yong jiao huan wang luo	1
+共同作者著作权	gong tong zuo zhe zhu zuo quan	1
+共用分时系统	gong yong fen shi xi tong	1
+关联式索引法	guan lian shi suo yin fa	1
+关联检索系统	guan lian jian suo xi tong	1
+关联索引	guan lian suo yin	1
+关键事件访谈法	guan jian shi jian fang tan fa	1
+关键因素矩阵	guan jian yin su ju zhen	1
+关键字索引	guan jian zi suo yin	1
+关键纪录	guan jian ji lu	1
+典藏外包	dian cang wai bao	1
+内容取用	nei rong qu yong	1
+内核期刊	nei he qi kan	1
+内核馆藏	nei he guan cang	1
+再生表	zai sheng biao	1
+冒号式分类法	mao hao shi fen lei fa	1
+农业图书馆	nong ye tu shu guan	1
+出版业与图书馆	chu ban ye yu tu shu guan	1
+出版品预行编目	chu ban pin yu xing bian mu	1
+出租馆藏	chu zu guan cang	1
+分布式数据处理	fen bu shi shu ju chu li	1
+分布式电脑系统	fen bu shi dian nao xi tong	1
+分析单元	fen xi dan yuan	1
+分析式索引	fen xi shi suo yin	1
+分析款目	fen xi kuan mu	1
+分析注	fen xi zhu	1
+分析组合式分类法	fen xi zu he shi fen lei fa	1
+分析编目	fen xi bian mu	1
+分类复分表	fen lei fu fen biao	1
+刊头栏	kan tou lan	1
+利益关系者	li yi guan xi zhe	1
+别题名	bie ti ming	1
+到馆造访者	dao guan zao fang zhe	1
+前置扩大机	qian zhi kuo da ji	1
+剔除字	ti chu zi	1
+剪辑数据	jian ji shu ju	1
+副专业馆员	fu zhuan ye guan yuan	1
+剽窃侦测软件	piao qie zhen ce ruan jian	1
+功率扩大机	gong lv kuo da ji	1
+加州数字图书馆	jia zhou shu zi tu shu guan	1
+加强显示	jia qiang xian shi	1
+加权索引法	jia quan suo yin fa	1
+动态输出功率	dong tai shu chu gong lv	1
+助理专员	zhu li zhuan yuan	1
+助理组长	zhu li zu zhang	1
+劳资交涉	lao zi jiao she	1
+北美艺术图书馆学会	bei mei yi shu tu shu guan xue hui	1
+匣式录音带	xia shi lu yin dai	1
+区域专家	qu yu zhuan jia	1
+区域学科馆员	qu yu xue ke guan yuan	1
+医学图书馆	yi xue tu shu guan	1
+医学图书馆员	yi xue tu shu guan yuan	1
+医院图书馆	yi yuan tu shu guan	1
+十四项管理原则	shi si xiang guan li yuan ze	1
+单一概念视频	dan yi gai nian shi pin	1
+单向性麦克风	dan xiang xing mai ke feng	1
+单式纪录流通系统	dan shi ji lu liu tong xi tong	1
+博奕论	bo yi lun	1
+博物馆图书馆	bo wu guan tu shu guan	1
+卡式录像带	ka shi lu xiang dai	1
+卡式电视频	ka shi dian shi pin	1
+印刷数据	yin shua shu ju	1
+即时管理系统	ji shi guan li xi tong	1
+历史法	li shi fa	1
+压缩语音	ya suo yu yin	1
+原定格式	yuan ding ge shi	1
+参与式管理	can yu shi guan li	1
+参考书目管理软件	can kao shu mu guan li ruan jian	1
+参考台	can kao tai	1
+参考晤谈	can kao wu tan	1
+参考服务	can kao fu wu	1
+参考服务区	can kao fu wu qu	1
+参考服务的指导	can kao fu wu de zhi dao	1
+参考服务评鉴	can kao fu wu ping jian	1
+参考纪录	can kao ji lu	1
+参考部门	can kao bu men	1
+参考问题	can kao wen ti	1
+参考馆员	can kao guan yuan	1
+参考馆藏	can kao guan cang	1
+取用时间	qu yong shi jian	1
+取用服务	qu yong fu wu	1
+取用本	qu yong ben	1
+取用查禁	qu yong cha jin	1
+取用管理	qu yong guan li	1
+变体视频	bian ti shi pin	1
+叠慧法	die hui fa	1
+古典管理理论	gu dian guan li li lun	1
+可携式文档格式	ke xie shi wen dang ge shi	1
+可疑行为	ke yi xing wei	1
+可调式分类法	ke tiao shi fen lei fa	1
+可转移著作权	ke zhuan yi zhu zuo quan	1
+台北市立图书馆	tai bei shi li tu shu guan	1
+台式机系统	tai shi ji xi tong	1
+合作采购	he zuo cai gou	1
+合格的图书信息学学程	he ge de tu shu xin xi xue xue cheng	1
+合集层次编目	he ji ceng ci bian mu	1
+同时上线人数	tong shi shang xian ren shu	1
+同步数据传输	tong bu shu ju chuan shu	1
+同轴扬声器	tong zhou yang sheng qi	1
+名义变量	ming yi bian liang	1
+名称权威合作组织	ming cheng quan wei he zuo zu zhi	1
+名称首选形式	ming cheng shou xuan xing shi	1
+后控制词汇	hou kong zhi ci hui	1
+后组合式索引系统	hou zu he shi suo yin xi tong	1
+后设检索	hou she jian suo	1
+吸音天花板	xi yin tian hua ban	1
+员工结构	yuan gong jie gou	1
+周边机连接同时操作	zhou bian ji lian jie tong shi cao zuo	1
+商业图书馆	shang ye tu shu guan	1
+四角号码检字法	si jiao hao ma jian zi fa	1
+回溯数据转换	hui su shu ju zhuan huan	1
+回溯文件	hui su wen jian	1
+回环式电视频	hui huan shi dian shi pin	1
+团体作者	tuan ti zuo zhe	1
+团体动力学	tuan ti dong li xue	1
+国家书目	guo jia shu mu	1
+国际书目控制	guo ji shu mu kong zhi	1
+国际作品	guo ji zuo pin	1
+国际使用段	guo ji shi yong duan	1
+国际儿童数字图书馆	guo ji er tong shu zi tu shu guan	1
+国际出版品交换	guo ji chu ban pin jiao huan	1
+国际分类法	guo ji fen lei fa	1
+国际图书馆协会联盟	guo ji tu shu guan xie hui lian meng	1
+国际图书馆联盟	guo ji tu shu guan lian meng	1
+国际图书馆联盟协会	guo ji tu shu guan lian meng xie hui	1
+国际教育数据文件馆	guo ji jiao yu shu ju wen jian guan	1
+国际标准书目著录	guo ji biao zhun shu mu zhu lu	1
+国际标准期刊号	guo ji biao zhun qi kan hao	1
+国际网络资源保存联盟	guo ji wang luo zi yuan bao cun lian meng	1
+图书保存与维护	tu shu bao cun yu wei hu	1
+图书数据注销	tu shu shu ju zhu xiao	1
+图书标售	tu shu biao shou	1
+图书结构	tu shu jie gou	1
+图书认养计划	tu shu ren yang ji hua	1
+图书赠送	tu shu zeng song	1
+图书选择	tu shu xuan ze	1
+图书馆专业伦理	tu shu guan zhuan ye lun li	1
+图书馆专家	tu shu guan zhuan jia	1
+图书馆之友	tu shu guan zhi you	1
+图书馆事务员	tu shu guan shi wu yuan	1
+图书馆人事管理	tu shu guan ren shi guan li	1
+图书馆人力发展	tu shu guan ren li fa zhan	1
+图书馆人员流动	tu shu guan ren yuan liu dong	1
+图书馆介绍	tu shu guan jie shao	1
+图书馆价值	tu shu guan jia zhi	1
+图书馆任务	tu shu guan ren wu	1
+图书馆任务说明	tu shu guan ren wu shuo ming	1
+图书馆会计	tu shu guan kuai ji	1
+图书馆伦理学	tu shu guan lun li xue	1
+图书馆作为一个场所	tu shu guan zuo wei yi ge chang suo	1
+图书馆使用规则	tu shu guan shi yong gui ze	1
+图书馆保险	tu shu guan bao xian	1
+图书馆俱乐部	tu shu guan ju le bu	1
+图书馆公共关系	tu shu guan gong gong guan xi	1
+图书馆分散管理制	tu shu guan fen san guan li zhi	1
+图书馆利用指导	tu shu guan li yong zhi dao	1
+图书馆利用教育	tu shu guan li yong jiao yu	1
+图书馆利用的信息寻求	tu shu guan li yong de xin xi xun qiu	1
+图书馆助理员	tu shu guan zhu li yuan	1
+图书馆协调	tu shu guan xie tiao	1
+图书馆史	tu shu guan shi	1
+图书馆合作团体	tu shu guan he zuo tuan ti	1
+图书馆员甄选	tu shu guan yuan zhen xuan	1
+图书馆员的地位	tu shu guan yuan de di wei	1
+图书馆员继续教育	tu shu guan yuan ji xu jiao yu	1
+图书馆员资格检定制度	tu shu guan yuan zi ge jian ding zhi du	1
+图书馆员道德规范	tu shu guan yuan dao de gui fan	1
+图书馆咨询顾问服务	tu shu guan zi xun gu wen fu wu	1
+图书馆哲学	tu shu guan zhe xue	1
+图书馆大学	tu shu guan da xue	1
+图书馆委员会	tu shu guan wei yuan hui	1
+图书馆学五定律	tu shu guan xue wu ding lv	1
+图书馆学五律	tu shu guan xue wu lv	1
+图书馆学会	tu shu guan xue hui	1
+图书馆学学位	tu shu guan xue xue wei	1
+图书馆学教育	tu shu guan xue jiao yu	1
+图书馆学校	tu shu guan xue xiao	1
+图书馆安全	tu shu guan an quan	1
+图书馆安全系统	tu shu guan an quan xi tong	1
+图书馆实习	tu shu guan shi xi	1
+图书馆审计	tu shu guan shen ji	1
+图书馆导览	tu shu guan dao lan	1
+图书馆展览	tu shu guan zhan lan	1
+图书馆工作手册	tu shu guan gong zuo shou ce	1
+图书馆工读生	tu shu guan gong du sheng	1
+图书馆弹性式布置	tu shu guan tan xing shi bu zhi	1
+图书馆心理学	tu shu guan xin li xue	1
+图书馆成人教育	tu shu guan cheng ren jiao yu	1
+图书馆手册	tu shu guan shou ce	1
+图书馆指南	tu shu guan zhi nan	1
+图书馆指挥	tu shu guan zhi hui	1
+图书馆指针系统	tu shu guan zhi zhen xi tong	1
+图书馆控制	tu shu guan kong zhi	1
+图书馆推广	tu shu guan tui guang	1
+图书馆推广服务	tu shu guan tui guang fu wu	1
+图书馆搬迁	tu shu guan ban qian	1
+图书馆效率与性能	tu shu guan xiao lv yu xing neng	1
+图书馆教育与人员利用	tu shu guan jiao yu yu ren yuan li yong	1
+图书馆教育史	tu shu guan jiao yu shi	1
+图书馆教育课程	tu shu guan jiao yu ke cheng	1
+图书馆标准	tu shu guan biao zhun	1
+图书馆沟通	tu shu guan gou tong	1
+图书馆照明	tu shu guan zhao ming	1
+图书馆特藏	tu shu guan te cang	1
+图书馆社会学	tu shu guan she hui xue	1
+图书馆福利	tu shu guan fu li	1
+图书馆空间规画	tu shu guan kong jian gui hua	1
+图书馆策略联盟	tu shu guan ce lve lian meng	1
+图书馆练习簿	tu shu guan lian xi bu	1
+图书馆组织	tu shu guan zu zhi	1
+图书馆组织体系	tu shu guan zu zhi ti xi	1
+图书馆组织层级	tu shu guan zu zhi ceng ji	1
+图书馆组织系统图	tu shu guan zu zhi xi tong tu	1
+图书馆统计	tu shu guan tong ji	1
+图书馆网站设计	tu shu guan wang zhan she ji	1
+图书馆董事会	tu shu guan dong shi hui	1
+图书馆行政	tu shu guan xing zheng	1
+图书馆行销	tu shu guan xing xiao	1
+图书馆规画	tu shu guan gui hua	1
+图书馆评鉴	tu shu guan ping jian	1
+图书馆评鉴标准	tu shu guan ping jian biao zhun	1
+图书馆调查	tu shu guan diao cha	1
+图书馆资源示意图	tu shu guan zi yuan shi yi tu	1
+图书馆邮寄服务	tu shu guan you ji fu wu	1
+图书馆集中管理制	tu shu guan ji zhong guan li zhi	1
+图书馆顾问服务	tu shu guan gu wen fu wu	1
+图书馆预算	tu shu guan yu suan	1
+图书馆领导理论	tu shu guan ling dao li lun	1
+图像扫瞄	tu xiang sao miao	1
+图像显示器	tu xiang xian shi qi	1
+图像素养	tu xiang su yang	1
+圆锥地图	yuan zhui di tu	1
+在线主题检索	zai xian zhu ti jian suo	1
+在线信息服务	zai xian xin xi fu wu	1
+在线公用目录	zai xian gong yong mu lu	1
+在线服务提供者	zai xian fu wu ti gong zhe	1
+在线焦点团体访谈法	zai xian jiao dian tuan ti fang tan fa	1
+在线社群	zai xian she qun	1
+在线调查工具	zai xian diao cha gong ju	1
+在线资源	zai xian zi yuan	1
+在线资源使用统计标准	zai xian zi yuan shi yong tong ji biao zhun	1
+在线过刊取用权	zai xian guo kan qu yong quan	1
+在线造访	zai xian zao fang	1
+地区代码	di qu dai ma	1
+地图书目	di tu shu mu	1
+地图投影法	di tu tou ying fa	1
+地图馆藏	di tu guan cang	1
+地热技术	di re ji shu	1
+地理参考数据	di li can kao shu ju	1
+地理图书馆	di li tu shu guan	1
+地质图书馆	di zhi tu shu guan	1
+地面收发站	di mian shou fa zhan	1
+场地整备	chang di zheng bei	1
+声讯邮件	sheng xun you jian	1
+复本控制	fu ben kong zhi	1
+复本馆藏	fu ben guan cang	1
+外展服务	wai zhan fu wu	1
+多元文化图书	duo yuan wen hua tu shu	1
+多元方法的研究	duo yuan fang fa de yan jiu	1
+多功技能	duo gong ji neng	1
+多图像	duo tu xiang	1
+多备份资源保存	duo bei fen zi yuan bao cun	1
+多媒体台式机	duo mei ti tai shi ji	1
+多媒体组件	duo mei ti zu jian	1
+多语主义	duo yu zhu yi	1
+大型幻灯片	da xing huan deng pian	1
+大学图书馆副馆长	da xue tu shu guan fu guan zhang	1
+大学图书馆标准	da xue tu shu guan biao zhun	1
+大学部图书馆	da xue bu tu shu guan	1
+大学院校图书馆标准	da xue yuan xiao tu shu guan biao zhun	1
+大规模多人在线游戏	da gui mo duo ren zai xian you xi	1
+天主教图书馆	tian zhu jiao tu shu guan	1
+天文图	tian wen tu	1
+太阳光电	tai yang guang dian	1
+套装课程	tao zhuang ke cheng	1
+好用性	hao yong xing	1
+如全新版	ru quan xin ban	1
+如发行版	ru fa xing ban	1
+委任作品	wei ren zuo pin	1
+委外服务	wei wai fu wu	1
+婴幼儿早期素养	ying you er zao qi su yang	1
+媒体助理	mei ti zhu li	1
+媒体技术员	mei ti ji shu yuan	1
+孔卡流通法	kong ka liu tong fa	1
+字幕产生器	zi mu chan sheng qi	1
+字形交互索引法	zi xing jiao hu suo yin fa	1
+字母长度	zi mu chang du	1
+字汇控制索引法	zi hui kong zhi suo yin fa	1
+字符串检索	zi fu chuan jian suo	1
+字符辨识	zi fu bian shi	1
+字顺分类目录	zi shun fen lei mu lu	1
+字顺式目录	zi shun shi mu lu	1
+学习型态	xue xi xing tai	1
+学习评估	xue xi ping gu	1
+学习资源中心	xue xi zi yuan zhong xin	1
+学区图书馆	xue qu tu shu guan	1
+学术图书馆	xue shu tu shu guan	1
+学术图书馆学	xue shu tu shu guan xue	1
+学术机构出版品	xue shu ji gou chu ban pin	1
+学术职衔地位	xue shu zhi xian di wei	1
+学校与公共图书馆关系	xue xiao yu gong gong tu shu guan guan xi	1
+学校图书馆员	xue xiao tu shu guan yuan	1
+学校图书馆媒体专家	xue xiao tu shu guan mei ti zhuan jia	1
+学校图书馆标准	xue xiao tu shu guan biao zhun	1
+宗教图书馆	zong jiao tu shu guan	1
+实例选择	shi li xuan ze	1
+实务守则	shi wu shou ze	1
+实物投影机	shi wu tou ying ji	1
+客户参与	ke hu can yu	1
+客户导向服务	ke hu dao xiang fu wu	1
+客户挫折	ke hu cuo zhe	1
+客户服务盘点	ke hu fu wu pan dian	1
+客户服务计划	ke hu fu wu ji hua	1
+客户期待	ke hu qi dai	1
+客户申诉追踪系统	ke hu shen su zhui zong xi tong	1
+客户相关指针	ke hu xiang guan zhi zhen	1
+客户相关评估	ke hu xiang guan ping gu	1
+寄存图书馆	ji cun tu shu guan	1
+密集书架	mi ji shu jia	1
+密集保存	mi ji bao cun	1
+密集排架	mi ji pai jia	1
+少数族群读者服务	shao shu zu qun du zhe fu wu	1
+屋顶系统	wu ding xi tong	1
+工作相关信息	gong zuo xiang guan xin xi	1
+工商图书馆	gong shang tu shu guan	1
+差距服务品质模式	cha ju fu wu pin zhi mo shi	1
+已全部出版	yi quan bu chu ban	1
+巴黎原则	ba li yuan ze	1
+市场觉知	shi chang jue zhi	1
+布拉福定律	bu la fu ding lv	1
+帕京生定律	pa jing sheng ding lv	1
+平均使用成本	ping jun shi yong cheng ben	1
+平版印刷术	ping ban yin shua shu	1
+年度续订	nian du xu ding	1
+年度评论	nian du ping lun	1
+幻灯单片	huan deng dan pian	1
+幻灯卷片	huan deng juan pian	1
+幻灯卷片看片器	huan deng juan pian kan pian qi	1
+广告宣传档	guang gao xuan chuan dang	1
+广域电话服务	guang yu dian hua fu wu	1
+应时数据	ying shi shu ju	1
+建筑师专业资格	jian zhu shi zhuan ye zi ge	1
+建筑师职责	jian zhu shi zhi ze	1
+建筑师评选	jian zhu shi ping xuan	1
+建筑示意图	jian zhu shi yi tu	1
+建筑计划文档	jian zhu ji hua wen dang	1
+建筑计划造价建议书	jian zhu ji hua zao jia jian yi shu	1
+建筑造景	jian zhu zao jing	1
+开放内容联盟	kai fang nei rong lian meng	1
+开放式定地址	kai fang shi ding di zhi	1
+开放式系统互连	kai fang shi xi tong hu lian	1
+开放式课程	kai fang shi ke cheng	1
+开放性系统	kai fang xing xi tong	1
+开架式图书馆	kai jia shi tu shu guan	1
+开路电视	kai lu dian shi	1
+异步协同合作	yi bu xie tong he zuo	1
+引用文献分析法	yin yong wen xian fen xi fa	1
+引用文献管理软件	yin yong wen xian guan li ruan jian	1
+引用索引	yin yong suo yin	1
+弱势用户	ruo shi yong hu	1
+弹跳式窗口封锁	tan tiao shi chuang kou feng suo	1
+强制授权	qiang zhi shou quan	1
+录像带规格	lu xiang dai gui ge	1
+录像数据	lu xiang shu ju	1
+录片机	lu pian ji	1
+录音卡片	lu yin ka pian	1
+录音幻灯单片	lu yin huan deng dan pian	1
+录音指导自学法	lu yin zhi dao zi xue fa	1
+录音数字表演权法	lu yin shu zi biao yan quan fa	1
+录音数据	lu yin shu ju	1
+影音馆藏	ying yin guan cang	1
+微波发送	wei bo fa song	1
+微电脑操作系统	wei dian nao cao zuo xi tong	1
+徽章藏书票	hui zhang cang shu piao	1
+徽章装饰之装订	hui zhang zhuang shi zhi zhuang ding	1
+心型指向性麦克风	xin xing zhi xiang xing mai ke feng	1
+必备栏	bi bei lan	1
+志工活动	zhi gong huo dong	1
+忠诚卡方案	zhong cheng ka fang an	1
+快速参考数据	kuai su can kao shu ju	1
+快速参考服务	kuai su can kao fu wu	1
+总图书馆	zong tu shu guan	1
+恒线速度	heng xian su du	1
+恒角速度	heng jiao su du	1
+悬吊式麦克风	xuan diao shi mai ke feng	1
+情境认知	qing jing ren zhi	1
+情绪冲突	qing xu chong tu	1
+愿景陈述	yuan jing chen shu	1
+成人读者服务	cheng ren du zhe fu wu	1
+成人阅读习惯	cheng ren yue du xi guan	1
+成本效益评估	cheng ben xiao yi ping gu	1
+扩增环境	kuo zeng huan jing	1
+技术服务部门	ji shu fu wu bu men	1
+技术过时	ji shu guo shi	1
+技能范畴	ji neng fan chou	1
+抄书室	chao shu shi	1
+抛物面反射式麦克风	pao wu mian fan she shi mai ke feng	1
+报表编制程序	bao biao bian zhi cheng xu	1
+抽象分类	chou xiang fen lei	1
+拨号信息检索系统	bo hao xin xi jian suo xi tong	1
+拷贝品	kao bei pin	1
+拷贝艺术品	kao bei yi shu pin	1
+指令式检索	zhi ling shi jian suo	1
+指令指言	zhi ling zhi yan	1
+指令统购	zhi ling tong gou	1
+指定数字参考资源	zhi ding shu zi can kao zi yuan	1
+指派索引法	zhi pai suo yin fa	1
+授权使用数据库	shou quan shi yong shu ju ku	1
+授权年度	shou quan nian du	1
+授权政策	shou quan zheng ce	1
+授权权限限制	shou quan quan xian xian zhi	1
+排架错误	pai jia cuo wu	1
+排队理论	pai dui li lun	1
+探索工具	tan suo gong ju	1
+控制字段	kong zhi zi duan	1
+摄录像机	she lu xiang ji	1
+摄影机控制器	she ying ji kong zhi qi	1
+摄影转印法	she ying zhuan yin fa	1
+摇篮本	yao lan ben	1
+摘要与索引	zhai yao yu suo yin	1
+摘要与索引工具	zhai yao yu suo yin gong ju	1
+摘要与索引服务	zhai yao yu suo yin fu wu	1
+摘要服务	zhai yao fu wu	1
+摘要标准	zhai yao biao zhun	1
+摘要通报	zhai yao tong bao	1
+操作型指针	cao zuo xing zhi zhen	1
+收音扩大机	shou yin kuo da ji	1
+放影速度	fang ying su du	1
+放映速度	fang ying su du	1
+放音速度	fang yin su du	1
+政府作品	zheng fu zuo pin	1
+政府出版品	zheng fu chu ban pin	1
+政治地图	zheng zhi di tu	1
+教会图书馆	jiao hui tu shu guan	1
+教学图片	jiao xue tu pian	1
+教学电视	jiao xue dian shi	1
+教学电视专用波段	jiao xue dian shi zhuan yong bo duan	1
+教学科技	jiao xue ke ji	1
+教师指定参考数据	jiao shi zhi ding can kao shu ju	1
+教育传播暨科技学会	jiao yu chuan bo ji ke ji xue hui	1
+教育媒体	jiao yu mei ti	1
+教育工学	jiao yu gong xue	1
+数字典藏	shu zi dian cang	1
+数字化图像特效	shu zi hua tu xiang te xiao	1
+数字千禧年著作权法案	shu zi qian xi nian zhu zuo quan fa an	1
+数字图书馆先导计划	shu zi tu shu guan xian dao ji hua	1
+数字录音带	shu zi lu yin dai	1
+数字授权	shu zi shou quan	1
+数字授权免责	shu zi shou quan mian ze	1
+数字服务空间规划	shu zi fu wu kong jian gui hua	1
+数字资源服务品质评鉴	shu zi zi yuan fu wu pin zhi ping jian	1
+数字音乐加密先导计划	shu zi yin yue jia mi xian dao ji hua	1
+数据交换码	shu ju jiao huan ma	1
+数据供用研究	shu ju gong yong yan jiu	1
+数据保护与安全	shu ju bao hu yu an quan	1
+数据分析与规画	shu ju fen xi yu gui hua	1
+数据单元识别	shu ju dan yuan shi bie	1
+数据备份安全保存系统	shu ju bei fen an quan bao cun xi tong	1
+数据库制作者	shu ju ku zhi zuo zhe	1
+数据库品质控制	shu ju ku pin zhi kong zhi	1
+数据库经销商	shu ju ku jing xiao shang	1
+数据提供测试法	shu ju ti gong ce shi fa	1
+数据提供能力评鉴	shu ju ti gong neng li ping jian	1
+数据数据库	shu ju shu ju ku	1
+数据档	shu ju dang	1
+数据特殊细节项	shu ju te shu xi jie xiang	1
+数据类型标示	shu ju lei xing biao shi	1
+数据组合	shu ju zu he	1
+数据获取与收集	shu ju huo qu yu shou ji	1
+数据转录	shu ju zhuan lu	1
+数据转置	shu ju zhuan zhi	1
+数据链结协定	shu ju lian jie xie ding	1
+数据键路层	shu ju jian lu ceng	1
+数目系统	shu mu xi tong	1
+数组处理	shu zu chu li	1
+整体服务满意度	zheng ti fu wu man yi du	1
+整批处理	zheng pi chu li	1
+文书工作管理	wen shu gong zuo guan li	1
+文书简化法案	wen shu jian hua fa an	1
+文件人员认证学会	wen jian ren yuan ren zheng xue hui	1
+文件价值	wen jian jia zhi	1
+文件完整性	wen jian wan zheng xing	1
+文件数据库	wen jian shu ju ku	1
+文件文档	wen jian wen dang	1
+文件永久性	wen jian yong jiu xing	1
+文件编排	wen jian bian pai	1
+文件馆安全	wen jian guan an quan	1
+文数字	wen shu zi	1
+文数字码	wen shu zi ma	1
+文艺复兴时期图书馆	wen yi fu xing shi qi tu shu guan	1
+新知通告	xin zhi tong gao	1
+新艺拉玛体	xin yi la ma ti	1
+无人服务图书馆	wu ren fu wu tu shu guan	1
+无纸社会	wu zhi she hui	1
+无缝服务	wu feng fu wu	1
+日光银幕	ri guang yin mu	1
+时基校正器	shi ji jiao zheng qi	1
+晶体麦克风	jing ti mai ke feng	1
+智能书	zhi neng shu	1
+智能型图书馆	zhi neng xing tu shu guan	1
+智能型终端机	zhi neng xing zhong duan ji	1
+暂时性著作权	zan shi xing zhu zuo quan	1
+暑期阅读活动	shu qi yue du huo dong	1
+替代款目	ti dai kuan mu	1
+有形媒体	you xing mei ti	1
+有形的服务	you xing de fu wu	1
+有形资源保存	you xing zi yuan bao cun	1
+服务传递速度	fu wu chuan di su du	1
+服务品质评鉴量表	fu wu pin zhi ping jian liang biao	1
+服务回应	fu wu hui ying	1
+服务接触满意度	fu wu jie chu man yi du	1
+期刊订购	qi kan ding gou	1
+期刊评鉴法	qi kan ping jian fa	1
+期刊转换计划	qi kan zhuan huan ji hua	1
+期刊部门	qi kan bu men	1
+未出版作品	wei chu ban zuo pin	1
+未经授权使用	wei jing shou quan shi yong	1
+机器代码与语言	ji qi dai ma yu yu yan	1
+机器导向语言	ji qi dao xiang yu yan	1
+机器无关语言	ji qi wu guan yu yan	1
+机构图书馆	ji gou tu shu guan	1
+机构文件	ji gou wen jian	1
+机读书目交换格式	ji du shu mu jiao huan ge shi	1
+机读作品	ji du zuo pin	1
+权变价值	quan bian jia zhi	1
+权威控制	quan wei kong zhi	1
+权威档	quan wei dang	1
+杜比系统	du bi xi tong	1
+标准复分	biao zhun fu fen	1
+标准技术报告编号	biao zhun ji shu bao gao bian hao	1
+标题型式	biao ti xing shi	1
+栏间分隔符号	lan jian fen ge fu hao	1
+格状无线电	ge zhuang wu xian dian	1
+桌上排版系统	zhuo shang pai ban xi tong	1
+梵谛冈编目规则	fan di gang bian mu gui ze	1
+检定合格图书馆员	jian ding he ge tu shu guan yuan	1
+检索策略	jian suo ce lve	1
+检非所要	jian fei suo yao	1
+植物图书馆	zhi wu tu shu guan	1
+概括分类法	gai kuo fen lei fa	1
+模块二号编程语言	mo kuai er hao bian cheng yu yan	1
+模式标题	mo shi biao ti	1
+模式法	mo shi fa	1
+模拟录音	mo ni lu yin	1
+模拟数字转换	mo ni shu zi zhuan huan	1
+模拟数据传输	mo ni shu ju chuan shu	1
+模拟电脑	mo ni dian nao	1
+模范服务	mo fan fu wu	1
+次序变量	ci xu bian liang	1
+残障读者服务	can zhang du zhe fu wu	1
+母机构	mu ji gou	1
+比率变量	bi lv bian liang	1
+比较图书馆教育	bi jiao tu shu guan jiao yu	1
+比较文件学	bi jiao wen jian xue	1
+比较目录学	bi jiao mu lu xue	1
+气泡片	qi pao pian	1
+永久取用	yong jiu qu yong	1
+永久性授权	yong jiu xing shou quan	1
+汇集商	hui ji shang	1
+汇集商数据库	hui ji shang shu ju ku	1
+汉语拼音系统	han yu pin yin xi tong	1
+沟通流程	gou tong liu cheng	1
+法定授权	fa ding shou quan	1
+法律管辖权	fa lv guan xia quan	1
+法律议题	fa lv yi ti	1
+活页装订	huo ye zhuang ding	1
+流通制度	liu tong zhi du	1
+流通统计	liu tong tong ji	1
+流通部门	liu tong bu men	1
+消息设计	xiao xi she ji	1
+淡入淡出控制器	dan ru dan chu kong zhi qi	1
+清玻璃幻灯片	qing bo li huan deng pian	1
+满意度指针	man yi du zhi zhen	1
+滥入滥出	lan ru lan chu	1
+演出脚本	yan chu jiao ben	1
+激光影碟	ji guang ying die	1
+灰色文献	hui se wen xian	1
+点字资源	dian zi zi yuan	1
+焦点团体法主持人	jiao dian tuan ti fa zhu chi ren	1
+照录原则	zhao lu yuan ze	1
+照明建议	zhao ming jian yi	1
+照相流通法	zhao xiang liu tong fa	1
+版本项	ban ben xiang	1
+特殊字顺目录	te shu zi shun mu lu	1
+特殊效果机	te shu xiao guo ji	1
+特殊读者	te shu du zhe	1
+环场音效	huan chang yin xiao	1
+环状网络	huan zhuang wang luo	1
+环音声	huan yin sheng	1
+现行纪录	xian xing ji lu	1
+玻璃幻灯片	bo li huan deng pian	1
+班级图书馆	ban ji tu shu guan	1
+班级文库	ban ji wen ku	1
+生态立体图	sheng tai li ti tu	1
+生物医学图书馆	sheng wu yi xue tu shu guan	1
+用户教学	yong hu jiao xue	1
+用户训练	yong hu xun lian	1
+由上往下管理理论	you shang wang xia guan li li lun	1
+由下往上理论	you xia wang shang li lun	1
+由下往上管理	you xia wang shang guan li	1
+电传会议	dian chuan hui yi	1
+电传打字服务	dian chuan da zi fu wu	1
+电传视频	dian chuan shi pin	1
+电传视频参考服务	dian chuan shi pin can kao fu wu	1
+电传软件	dian chuan ruan jian	1
+电子化指定参考资源	dian zi hua zhi ding can kao zi yuan	1
+电子式剪辑	dian zi shi jian ji	1
+电子式取用	dian zi shi qu yong	1
+电子排字	dian zi pai zi	1
+电子文档传递	dian zi wen dang chuan di	1
+电子新闻摄影机	dian zi xin wen she ying ji	1
+电子磁卡相机	dian zi ci ka xiang ji	1
+电子资源授权使用版	dian zi zi yuan shou quan shi yong ban	1
+电子资源计量评鉴计划	dian zi zi yuan ji liang ping jian ji hua	1
+电子速算表	dian zi su suan biao	1
+电子馆藏安全系统	dian zi guan cang an quan xi tong	1
+电容式麦克风	dian rong shi mai ke feng	1
+电脑保存密度	dian nao bao cun mi du	1
+电脑信息交易统一法	dian nao xin xi jiao yi tong yi fa	1
+电脑化教学	dian nao hua jiao xue	1
+电脑启动进程	dian nao qi dong jin cheng	1
+电脑图形显示器	dian nao tu xing xian shi qi	1
+电脑性能	dian nao xing neng	1
+电脑架构	dian nao jia gou	1
+电脑磁带技术	dian nao ci dai ji shu	1
+电脑管制缩影查找系统	dian nao guan zhi suo ying cha zhao xi tong	1
+电脑管理教学	dian nao guan li jiao xue	1
+电脑绘图机	dian nao hui tu ji	1
+电脑辅助教学	dian nao fu zhu jiao xue	1
+电脑辅助检索缩影	dian nao fu zhu jian suo suo ying	1
+电脑输入缩影系统	dian nao shu ru suo ying xi tong	1
+电脑输出缩影目录	dian nao shu chu suo ying mu lu	1
+电脑输出缩影系统	dian nao shu chu suo ying xi tong	1
+电视录像机	dian shi lu xiang ji	1
+电视投射机	dian shi tou she ji	1
+电视播映系统	dian shi bo ying xi tong	1
+电视监视器	dian shi jian shi qi	1
+电视素养	dian shi su yang	1
+电视频	dian shi pin	1
+电话参考服务	dian hua can kao fu wu	1
+电路交换式网络	dian lu jiao huan shi wang luo	1
+画面变形效果	hua mian bian xing xiao guo	1
+登录目录	deng lu mu lu	1
+登录簿	deng lu bu	1
+登录纪录	deng lu ji lu	1
+登录顺序	deng lu shun xu	1
+登记借阅者	deng ji jie yue zhe	1
+盘式录音带	pan shi lu yin dai	1
+盘式电视频	pan shi dian shi pin	1
+目录形式	mu lu xing shi	1
+直接访问法	zhi jie fang wen fa	1
+直线职权	zhi xian zhi quan	1
+知识自由	zhi shi zi you	1
+知识验证	zhi shi yan zheng	1
+研究图书馆	yan jiu tu shu guan	1
+研究小间	yan jiu xiao jian	1
+研究部图书馆	yan jiu bu tu shu guan	1
+硝酸盐软片	xiao suan yan ruan pian	1
+碳带式麦克风	tan dai shi mai ke feng	1
+磁性发声	ci xing fa sheng	1
+磁性录音	ci xing lu yin	1
+磁盘保存技术	ci pan bao cun ji shu	1
+社区信息中心	she qu xin xi zhong xin	1
+社区共同天线电视	she qu gong tong tian xian dian shi	1
+社区关系评量	she qu guan xi ping liang	1
+社区相关知识	she qu xiang guan zhi shi	1
+社区群组伙伴关系	she qu qun zu huo ban guan xi	1
+社区需求评估	she qu xu qiu ping gu	1
+神学院图书馆	shen xue yuan tu shu guan	1
+禁止转让之授权	jin zhi zhuan rang zhi shou quan	1
+福传语言	fu chuan yu yan	1
+私用交换分机	si yong jiao huan fen ji	1
+私立图书馆	si li tu shu guan	1
+科学图书馆	ke xue tu shu guan	1
+科技利用指导	ke ji li yong zhi dao	1
+科罗版	ke luo ban	1
+租用线	zu yong xian	1
+积极抗辩	ji ji kang bian	1
+空间数据转换标准格式	kong jian shu ju zhuan huan biao zhun ge shi	1
+立体幻灯片	li ti huan deng pian	1
+立体幻灯看片器	li ti huan deng kan pian qi	1
+立即性	li ji xing	1
+立式文件卷	li shi wen jian juan	1
+立意抽样	li yi chou yang	1
+第二手数据	di er shou shu ju	1
+第五代电脑	di wu dai dian nao	1
+第四代编程语言	di si dai bian cheng yu yan	1
+等积投影法	deng ji tou ying fa	1
+等距变量	deng ju bian liang	1
+等高线地图	deng gao xian di tu	1
+策略品质	ce lve pin zhi	1
+策略地图	ce lve di tu	1
+简易信息聚合	jian yi xin xi ju he	1
+简略编目	jian lve bian mu	1
+类专业图书馆员	lei zhuan ye tu shu guan yuan	1
+粗分法与细分法	cu fen fa yu xi fen fa	1
+系统信息需求书	xi tong xin xi xu qiu shu	1
+系统化教学设计	xi tong hua jiao xue she ji	1
+系谱图书馆	xi pu tu shu guan	1
+索书单	suo shu dan	1
+索书号码	suo shu hao ma	1
+索引与索引法	suo yin yu suo yin fa	1
+索引典	suo yin dian	1
+索引标准	suo yin biao zhun	1
+索引语言	suo yin yu yan	1
+索引顺序档	suo yin shun xu dang	1
+紧急管理的信息技术	jin ji guan li de xin xi ji shu	1
+累进预算制度	lei jin yu suan zhi du	1
+繁简程度	fan jian cheng du	1
+纪录像片	ji lu xiang pian	1
+纪录层次等级	ji lu ceng ci deng ji	1
+纸本索引	zhi ben suo yin	1
+纸本资源	zhi ben zi yuan	1
+纸草纸	zhi cao zhi	1
+纽瓦克流通系统	niu wa ke liu tong xi tong	1
+组合索引法	zu he suo yin fa	1
+组织中的信息寻求行为	zu zhi zhong de xin xi xun qiu xing wei	1
+组织手册	zu zhi shou ce	1
+终身读者	zhong shen du zhe	1
+经折装图书	jing zhe zhuang tu shu	1
+经授权的用户	jing shou quan de yong hu	1
+绘画小说	hui hua xiao shuo	1
+绝对语言	jue dui yu yan	1
+绩效评量	ji xiao ping liang	1
+绿色环保空间解决方案	lv se huan bao kong jian jie jue fang an	1
+编序教学	bian xu jiao xue	1
+编目组	bian mu zu	1
+编辑著作权	bian ji zhu zuo quan	1
+缩印版	suo yin ban	1
+缩小倍率	suo xiao bei lv	1
+缩影单片	suo ying dan pian	1
+缩影卡片	suo ying ka pian	1
+缩影卷片	suo ying juan pian	1
+缩影卷片阅读机	suo ying juan pian yue du ji	1
+缩影发行	suo ying fa xing	1
+缩影媒体	suo ying mei ti	1
+缩影孔卡	suo ying kong ka	1
+缩影类型	suo ying lei xing	1
+缩影纸带	suo ying zhi dai	1
+网站典藏	wang zhan dian cang	1
+网站好用性评估	wang zhan hao yong xing ping gu	1
+网站著作权管理中心	wang zhan zhu zuo quan guan li zhong xin	1
+网络传播净化法案	wang luo chuan bo jing hua fa an	1
+网络信息联盟	wang luo xin xi lian meng	1
+美国书商协会	mei guo shu shang xie hui	1
+美国公共图书馆学会	mei guo gong gong tu shu guan xue hui	1
+美国出版者协会	mei guo chu ban zhe xie hui	1
+美国国家信息标准组织	mei guo guo jia xin xi biao zhun zu zhi	1
+美国国家教育统计中心	mei guo guo jia jiao yu tong ji zhong xin	1
+美国图书馆学会	mei guo tu shu guan xue hui	1
+美国图书馆著作权法案	mei guo tu shu guan zhu zuo quan fa an	1
+美国学校图书馆学会	mei guo xue xiao tu shu guan xue hui	1
+美国建筑师学会	mei guo jian zhu shi xue hui	1
+美国政府文档分类系统	mei guo zheng fu wen dang fen lei xi tong	1
+美国数字图书馆联盟	mei guo shu zi tu shu guan lian meng	1
+美国法律图书馆学会	mei guo fa lv tu shu guan xue hui	1
+美国电子自由基金会	mei guo dian zi zi you ji jin hui	1
+美国神学图书馆学会	mei guo shen xue tu shu guan xue hui	1
+美国绿建筑委员会	mei guo lv jian zhu wei yuan hui	1
+美国著作权局	mei guo zhu zuo quan ju	1
+美国著作权法案	mei guo zhu zuo quan fa an	1
+美国著作权法案教育	mei guo zhu zuo quan fa an jiao yu	1
+美国陆军版	mei guo lu jun ban	1
+群体绩效	qun ti ji xiao	1
+群研伺服	qun yan si fu	1
+群组访谈	qun zu fang tan	1
+老人学信息	lao ren xue xin xi	1
+老人读者服务	lao ren du zhe fu wu	1
+职涯路径	zhi ya lu jing	1
+联合国出版品	lian he guo chu ban pin	1
+联邦政府出版品	lian bang zheng fu chu ban pin	1
+能源与环境先导设计	neng yuan yu huan jing xian dao she ji	1
+能源消耗分析	neng yuan xiao hao fen xi	1
+自动交换系统	zi dong jiao huan xi tong	1
+自动化数据截取	zi dong hua shu ju jie qu	1
+自动化流通系统	zi dong hua liu tong xi tong	1
+自动化采访系统	zi dong hua cai fang xi tong	1
+自动摘要	zi dong zhai yao	1
+自动数据处理系统	zi dong shu ju chu li xi tong	1
+自动核对系统	zi dong he dui xi tong	1
+自动索引法	zi dong suo yin fa	1
+自动选录	zi dong xuan lu	1
+自然分类	zi ran fen lei	1
+自由阅读时间	zi you yue du shi jian	1
+自留额比率	zi liu e bi lv	1
+航照图	hang zhao tu	1
+航空遥测图像	hang kong yao ce tu xiang	1
+良好格式的数据	liang hao ge shi de shu ju	1
+艺术印刷品	yi shu yin shua pin	1
+艺术品原件	yi shu pin yuan jian	1
+艺术图书馆	yi shu tu shu guan	1
+艺术家原稿	yi shu jia yuan gao	1
+艺术手工书	yi shu shou gong shu	1
+英国图书馆员继续教育	ying guo tu shu guan yuan ji xu jiao yu	1
+英国图书馆学会	ying guo tu shu guan xue hui	1
+营业书目	ying ye shu mu	1
+著作人格权	zhu zuo ren ge quan	1
+著作所有权	zhu zuo suo you quan	1
+著作权共同拥有人	zhu zuo quan gong tong yong you ren	1
+著作权到期	zhu zuo quan dao qi	1
+著作权原创性	zhu zuo quan yuan chuang xing	1
+著作权合理使用准则	zhu zuo quan he li shi yong zhun ze	1
+著作权所有	zhu zuo quan suo you	1
+著作权放弃	zhu zuo quan fang qi	1
+著作权期限	zhu zuo quan qi xian	1
+著作权注册	zhu zuo quan zhu ce	1
+著作权清算中心	zhu zuo quan qing suan zhong xin	1
+著作权移转	zhu zuo quan yi zhuan	1
+著作权管理中心	zhu zuo quan guan li zhong xin	1
+著作权管理信息	zhu zuo quan guan li xin xi	1
+著作权许可	zhu zuo quan xu ke	1
+著作权集体组织	zhu zuo quan ji ti zu zhi	1
+著作职责用词	zhu zuo zhi ze yong ci	1
+著作邻接权	zhu zuo lin jie quan	1
+著录层次	zhu lu ceng ci	1
+著者段	zhu zhe duan	1
+藏书标志	cang shu biao zhi	1
+藏书清点	cang shu qing dian	1
+虚拟内存访问方法	xu ni nei cun fang wen fang fa	1
+虚拟访客	xu ni fang ke	1
+行列处理器	hang lie chu li qi	1
+行政反馈	xing zheng fan kui	1
+行政手册	xing zheng shou ce	1
+行政纪录	xing zheng ji lu	1
+要词索引	yao ci suo yin	1
+见习图书馆	jian xi tu shu guan	1
+观念协调	guan nian xie tiao	1
+规划进程	gui hua jin cheng	1
+规画计划预算系统	gui hua ji hua yu suan xi tong	1
+视听图书馆	shi ting tu shu guan	1
+视听数据	shi ting shu ju	1
+视听数据在线数据库	shi ting shu ju zai xian shu ju ku	1
+视听服务标准	shi ting fu wu biao zhun	1
+视觉暂留原理	shi jue zan liu yuan li	1
+视觉素养	shi jue su yang	1
+视障读者服务	shi zhang du zhe fu wu	1
+订购中档	ding gou zhong dang	1
+订购催询	ding gou cui xun	1
+订购进程	ding gou jin cheng	1
+认可标准	ren ke biao zhun	1
+认知冲突	ren zhi chong tu	1
+认购计划	ren gou ji hua	1
+议会图书馆	yi hui tu shu guan	1
+记忆辅助	ji yi fu zhu	1
+记述子	ji shu zi	1
+记述编目	ji shu bian mu	1
+论文层级链接	lun wen ceng ji lian jie	1
+论文影响分数	lun wen ying xiang fen shu	1
+访客用户	fang ke yong hu	1
+访谈记录者	fang tan ji lu zhe	1
+评论性书目	ping lun xing shu mu	1
+识别段	shi bie duan	1
+识别题名	shi bie ti ming	1
+试读本	shi du ben	1
+语言暴力行为	yu yan bao li xing wei	1
+说明参照	shuo ming can zhao	1
+读写素养支持服务	du xie su yang zhi chi fu wu	1
+读者主导采购	du zhe zhu dao cai gou	1
+读者咨询服务	du zhe zi xun fu wu	1
+读者处罚特赦	du zhe chu fa te she	1
+读者意见调查法	du zhe yi jian diao cha fa	1
+读者数据档	du zhe shu ju dang	1
+读者服务区	du zhe fu wu qu	1
+读者档	du zhe dang	1
+读者的问题行为	du zhe de wen ti xing wei	1
+读者研究	du zhe yan jiu	1
+读者统计	du zhe tong ji	1
+读者顾问服务	du zhe gu wen fu wu	1
+调整式排架	tiao zheng shi pai jia	1
+调查工具	diao cha gong ju	1
+调查抽样	diao cha chou yang	1
+调查样本的代表性	diao cha yang ben de dai biao xing	1
+调查研究法	diao cha yan jiu fa	1
+调适系统	tiao shi xi tong	1
+象限分析	xiang xian fen xi	1
+财务规画	cai wu gui hua	1
+质性分析	zhi xing fen xi	1
+质性数据	zhi xing shu ju	1
+资源描述与检索	zi yuan miao shu yu jian suo	1
+资源示意图	zi yuan shi yi tu	1
+超心型指向性麦克风	chao xin xing zhi xiang xing mai ke feng	1
+超级迷你电脑	chao ji mi ni dian nao	1
+超缩影单片	chao suo ying dan pian	1
+跨媒体导航	kua mei ti dao hang	1
+跨文化知识	kua wen hua zhi shi	1
+身心障碍学生	shen xin zhang ai xue sheng	1
+软件保护与盗印	ruan jian bao hu yu dao yin	1
+辅助保存体	fu zhu bao cun ti	1
+辅助科技	fu zhu ke ji	1
+输出入法	shu chu ru fa	1
+输出入设备	shu chu ru she bei	1
+运算标记	yun suan biao ji	1
+进程知识	jin cheng zhi shi	1
+远程取用	yuan cheng qu yong	1
+远程在线用户	yuan cheng zai xian yong hu	1
+远程工作输入	yuan cheng gong zuo shu ru	1
+远距教育	yuan ju jiao yu	1
+违反著作权	wei fan zhu zuo quan	1
+连接款目段	lian jie kuan mu duan	1
+连锁索引法	lian suo suo yin fa	1
+迪克曼流通系统	di ke man liu tong xi tong	1
+逆向档	ni xiang dang	1
+选书原则	xuan shu yuan ze	1
+选书委员会	xuan shu wei yuan hui	1
+选书工具	xuan shu gong ju	1
+选项式检索系统	xuan xiang shi jian suo xi tong	1
+透明片投影机	tou ming pian tou ying ji	1
+通信控制单元	tong xin kong zhi dan yuan	1
+通用复分	tong yong fu fen	1
+通用指令语言	tong yong zhi ling yu yan	1
+通行密码	tong xing mi ma	1
+造访图书馆	zao fang tu shu guan	1
+遥测图像	yao ce tu xiang	1
+邮政借书服务	you zheng jie shu fu wu	1
+酸性纸	suan xing zhi	1
+醋酸盐胶片	cu suan yan jiao pian	1
+采访政策	cai fang zheng ce	1
+采访查找	cai fang cha zhao	1
+采访档	cai fang dang	1
+采访模块	cai fang mo kuai	1
+采访部门	cai fang bu men	1
+采访预算	cai fang yu suan	1
+采访馆员	cai fang guan yuan	1
+采购号	cai gou hao	1
+重低音喇叭	zhong di yin la ba	1
+重复款目	chong fu kuan mu	1
+重定格式	chong ding ge shi	1
+重新订购	chong xin ding gou	1
+重氮片	chong dan pian	1
+钥匙儿	yao shi er	1
+铝带式麦克风	lv dai shi mai ke feng	1
+银盐片	yin yan pian	1
+链接管理器	lian jie guan li qi	1
+错误容许系统	cuo wu rong xu xi tong	1
+长期订购	chang qi ding gou	1
+闭架式书库	bi jia shi shu ku	1
+闭架式图书馆	bi jia shi tu shu guan	1
+问题解决追踪	wen ti jie jue zhui zong	1
+问题读者	wen ti du zhe	1
+间时摄影	jian shi she ying	1
+阅读自由	yue du zi you	1
+阅选订购书商	yue xuan ding gou shu shang	1
+防灾计划	fang zai ji hua	1
+附加款目	fu jia kuan mu	1
+附加题名页	fu jia ti ming ye	1
+附属图书馆	fu shu tu shu guan	1
+限制级内容过滤软件	xian zhi ji nei rong guo lv ruan jian	1
+院系图书馆	yuan xi tu shu guan	1
+除酸纸	chu suan zhi	1
+集中式合作采访计划	ji zhong shi he zuo cai fang ji hua	1
+集成免提机	ji cheng mian ti ji	1
+集成性图书馆系统	ji cheng xing tu shu guan xi tong	1
+集成性通信系统	ji cheng xing tong xin xi tong	1
+集成数据处理系统	ji cheng shu ju chu li xi tong	1
+需求建议书	xu qiu jian yi shu	1
+青少年参与	qing shao nian can yu	1
+青少年空间	qing shao nian kong jian	1
+静画数据	jing hua shu ju	1
+非专业馆员	fei zhuan ye guan yuan	1
+非书数据	fei shu shu ju	1
+非戏剧作品	fei xi ju zuo pin	1
+非戏剧文学作品	fei xi ju wen xue zuo pin	1
+非正式出版品	fei zheng shi chu ban pin	1
+非法持有文件	fei fa chi you wen jian	1
+非随机抽样	fei sui ji chou yang	1
+面对面会议	mian dui mian hui yi	1
+韦杰士罗马拼音系统	wei jie shi luo ma pin yin xi tong	1
+音乐图书馆	yin yue tu shu guan	1
+音乐著作	yin yue zhu zuo	1
+音轨型式	yin gui xing shi	1
+音频回授	yin pin hui shou	1
+顺序访问法	shun xu fang wen fa	1
+领夹式麦克风	ling jia shi mai ke feng	1
+领导的管理技能	ling dao de guan li ji neng	1
+风险管理态势分析法	feng xian guan li tai shi fen xi fa	1
+馆内使用调查法	guan nei shi yong diao cha fa	1
+馆员助理	guan yuan zhu li	1
+馆员安全	guan yuan an quan	1
+馆员训练	guan yuan xun lian	1
+馆藏发展	guan cang fa zhan	1
+馆藏淘汰	guan cang tao tai	1
+馆藏管理	guan cang guan li	1
+馆藏经费支出	guan cang jing fei zhi chu	1
+馆藏维护	guan cang wei hu	1
+馆藏评鉴	guan cang ping jian	1
+馆际合作	guan ji he zuo	1
+馆际合作标准	guan ji he zuo biao zhun	1
+高解像度电视	gao jie xiang du dian shi	1

@@ -1,0 +1,323 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-物理學名詞-物理相關科學家 (https://data.gov.tw/dataset/15319, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_physicists
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+丘克拉斯基	qiu ke la si ji	1
+丹尼耳	dan ni er	1
+乌拉姆	wu la mu	1
+任宁格	ren ning ge	1
+伊恩萧	yi en xiao	1
+伊略普洛斯	yi lve pu luo si	1
+伐立农	fa li nong	1
+伐诺依	fa nuo yi	1
+休立特	xiu li te	1
+伯克霍夫	bo ke huo fu	1
+何夫曼	he fu man	1
+何夫麦斯特	he fu mai si te	1
+傅里德曼	fu li de man	1
+克劳福	ke lao fu	1
+克希何夫	ke xi he fu	1
+克斯登	ke si deng	1
+克来若	ke lai ruo	1
+克耳纳	ke er na	1
+克肯达耳	ke ken da er	1
+克若尼	ke ruo ni	1
+克若聂克	ke ruo nie ke	1
+克莱莫	ke lai mo	1
+克里福	ke li fu	1
+克高斯基	ke gao si ji	1
+冉士登	ran shi deng	1
+冉绍耳	ran shao er	1
+册尼克	ce ni ke	1
+册莫曼	ce mo man	1
+凡何夫	fan he fu	1
+凡德格拉夫	fan de ge la fu	1
+凡扶累克	fan fu lei ke	1
+凡特何夫	fan te he fu	1
+凡瑟特	fan se te	1
+凯迪希	kai di xi	1
+利普森	li pu sen	1
+利特罗	li te luo	1
+利皮希	li pi xi	1
+利萨如	li sa ru	1
+别斯特姆	bie si te mu	1
+加士格冉	jia shi ge ran	1
+加立津	jia li jin	1
+加莫夫	jia mo fu	1
+加莫耳	jia mo er	1
+劳仑次	lao lun ci	1
+包辛格	bao xin ge	1
+午布力西	wu bu li xi	1
+卡拉索多里	ka la suo duo li	1
+卡文迪西	ka wen di xi	1
+卫司吞	wei si tun	1
+厄斯特	e si te	1
+厄米特	e mi te	1
+古奥依	gu ao yi	1
+古赫曼	gu he man	1
+史特瑞	shi te rui	1
+司乃耳	si nai er	1
+吕德斯	lv de si	1
+哈根斯	ha gen si	1
+哈耳西	ha er xi	1
+哈莫耳	ha mo er	1
+坎塔耳	kan ta er	1
+坎贝耳	kan bei er	1
+培特森	pei te sen	1
+塔肯斯	ta ken si	1
+外侧克	wai ce ke	1
+外斯特瑞斯	wai si te rui si	1
+外特曼	wai te man	1
+夫伦克耳	fu lun ke er	1
+夫利兰	fu li lan	1
+夫华萨	fu hua sa	1
+夫来明	fu lai ming	1
+夫洛瑞生	fu luo rui sheng	1
+夫瑞内	fu rui nei	1
+奥里维里斯	ao li wei li si	1
+威姆斯赫斯	wei mu si he si	1
+密切里希	mi qie li xi	1
+密歇耳	mi xie er	1
+密立坎	mi li kan	1
+富比尼	fu bi ni	1
+尼可斯	ni ke si	1
+尼格利	ni ge li	1
+巴克明斯特	ba ke ming si te	1
+巴卡司	ba ka si	1
+巴格曼	ba ge man	1
+巴比内	ba bi nei	1
+巴琴斯基	ba qin si ji	1
+巴立特	ba li te	1
+巴耳曼	ba er man	1
+巴耳末	ba er mo	1
+布内门	bu nei men	1
+布凌克曼	bu ling ke man	1
+布凌克门	bu ling ke men	1
+布利根	bu li gen	1
+布拉登	bu la deng	1
+布拉菲	bu la fei	1
+布新内斯克	bu xin nei si ke	1
+布朗斯	bu lang si	1
+布洛卡	bu luo ka	1
+布若杭	bu ruo hang	1
+布里元	bu li yuan	1
+布里内耳	bu li nei er	1
+布鲁梭	bu lu suo	1
+希德布朗	xi de bu lang	1
+希托夫	xi tuo fu	1
+帕拉休	pa la xiu	1
+帕斯塔	pa si ta	1
+帕特孙	pa te sun	1
+帕瑞希	pa rui xi	1
+帕耳帖	pa er tie	1
+库埃特	ku ai te	1
+库局莫夫	ku ju mo fu	1
+库立芝	ku li zhi	1
+库纳科夫	ku na ke fu	1
+弗朗依德里希	fu lang yi de li xi	1
+弗比尼斯	fu bi ni si	1
+彭加金	peng jia jin	1
+德哈斯	de ha si	1
+德坚内	de jian nei	1
+德富力	de fu li	1
+德拉伯恩	de la bo en	1
+德斯兰德	de si lan de	1
+德斯特里奥	de si te li ao	1
+德朗奈	de lang nai	1
+德汝德	de ru de	1
+德瑞亚金	de rui ya jin	1
+德瑞尔	de rui er	1
+恩斯库格	en si ku ge	1
+惠司同	hui si tong	1
+戈史东	ge shi dong	1
+戈斯基	ge si ji	1
+戈耳斯密特	ge er si mi te	1
+戴因斯	dai yin si	1
+戴维您	dai wei nin	1
+托柔斯	tuo rou si	1
+托瑞克斯	tuo rui ke si	1
+托里切利	tuo li qie li	1
+托马歇克	tuo ma xie ke	1
+拉塞耳	la sai er	1
+拉格耳	la ge er	1
+拉里塔	la li ta	1
+拜耳比	bai er bi	1
+文土里	wen tu li	1
+斯土登特	si tu deng te	1
+斯坦吞	si tan tun	1
+斯坦美次	si tan mei ci	1
+斯太得	si tai de	1
+斯徒姆	si tu mu	1
+斯徒瓦	si tu wa	1
+斯托克巴杰	si tuo ke ba jie	1
+斯沃恩	si wo en	1
+斯特令	si te ling	1
+斯蒂诺	si di nuo	1
+斯雷特	si lei te	1
+施瓦次	shi wa ci	1
+普蓝特	pu lan te	1
+曼德斯坦	man de si tan	1
+本努瓦	ben nu wa	1
+本尼奥夫	ben ni ao fu	1
+杜代耳	du dai er	1
+杜培瑞	du pei rui	1
+杜布瑞基	du bu rui ji	1
+杜耳柴克	du er chai ke	1
+杜菲因	du fei yin	1
+杜西曼	du xi man	1
+杜诺页	du nuo ye	1
+柯克伍德	ke ke wu de	1
+柯克劳夫	ke ke lao fu	1
+柯特雷耳	ke te lei er	1
+格吕奈森	ge lv nai sen	1
+格士纳	ge shi na	1
+格拉秀夫	ge la xiu fu	1
+格林诺夫	ge lin nuo fu	1
+格然姆	ge ran mu	1
+格立菲	ge li fei	1
+格耳克	ge er ke	1
+格里哥利	ge li ge li	1
+格里波夫	ge li bo fu	1
+格里马迪	ge li ma di	1
+格雷布鲁克	ge lei bu lu ke	1
+桑德士	sang de shi	1
+梅卡利	mei ka li	1
+棣莫弗	di mo fu	1
+次外格	ci wai ge	1
+欧匹克	ou pi ke	1
+欧恩斯坦	ou en si tan	1
+毕伏斯	bi fu si	1
+毕达格拉斯	bi da ge la si	1
+沃拉斯吞	wo la si tun	1
+沙庇若	sha bi ruo	1
+沙比特	sha bi te	1
+法布立	fa bu li	1
+法斯沃	fa si wo	1
+法朗肯	fa lang ken	1
+法杰夫	fa jie fu	1
+波以耳	bo yi er	1
+波克斯	bo ke si	1
+波多斯基	bo duo si ji	1
+波戈留波夫	bo ge liu bo fu	1
+波耳德	bo er de	1
+波莫冉洽克	bo mo ran qia ke	1
+泰勒格第	tai le ge di	1
+洛希米特	luo xi mi te	1
+洛维邦	luo wei bang	1
+洽托克	qia tuo ke	1
+派尔斯	pai er si	1
+派瑞克斯	pai rui ke si	1
+浦夫立希	pu fu li xi	1
+浦拉托	pu la tuo	1
+浦肯页	pu ken ye	1
+海兰特	hai lan te	1
+海特勒	hai te le	1
+潘若斯	pan ruo si	1
+潘诺士基	pan nuo shi ji	1
+特士拉	te shi la	1
+特外曼	te wai man	1
+特夫特	te fu te	1
+特如吞	te ru tun	1
+特瑞曼	te rui man	1
+狄利克雷	di li ke lei	1
+瑞奥穆	rui ao mu	1
+瓦拉庭	wa la ting	1
+甘特马克	gan te ma ke	1
+白努利	bai nu li	1
+白格曼	bai ge man	1
+白纳耳	bai na er	1
+皮冉尼	pi ran ni	1
+皮帕德	pi pa de	1
+皮耳士	pi er shi	1
+科若利	ke ruo li	1
+索恩克	suo en ke	1
+索瑞特	suo rui te	1
+累夫斯	lei fu si	1
+纪尼埃	ji ni ai	1
+罗戈夫斯基	luo ge fu si ji	1
+翁沙格	weng sha ge	1
+考比奴	kao bi nu	1
+耳巴赫	er ba he	1
+肖克莱	xiao ke lai	1
+肯乃利	ken nai li	1
+舒布尼可夫	shu bu ni ke fu	1
+艾伦费斯特	ai lun fei si te	1
+艾克司纳	ai ke si na	1
+艾克塔	ai ke ta	1
+艾克特	ai ke te	1
+艾克门	ai ke men	1
+芮赫特	rui he te	1
+若恩斯基	ruo en si ji	1
+若斯比	ruo si bi	1
+若歇耳	ruo xie er	1
+若立格	ruo li ge	1
+英费尔德	ying fei er de	1
+莫乃耳	mo nai er	1
+莫波替斯	mo bo ti si	1
+莫若尔	mo ruo er	1
+莫里尔	mo li er	1
+菲利浦	fei li pu	1
+菲德罗夫	fei de luo fu	1
+菲次吉拉	fei ci ji la	1
+萨波特	sa bo te	1
+蒲芬德	pu fen de	1
+蓝切斯特	lan qie si te	1
+西克士	xi ke shi	1
+西拉德	xi la de	1
+西耳斯	xi er si	1
+许温格	xu wen ge	1
+诺特维特	nuo te wei te	1
+诺马斯基	nuo ma si ji	1
+谢夫尔	xie fu er	1
+谢比雪夫	xie bi xue fu	1
+谢法列	xie fa lie	1
+贝克西	bei ke xi	1
+贝忍斯	bei ren si	1
+贝然内克	bei ran nei ke	1
+贝瑞克	bei rui ke	1
+贝耳采米	bei er cai mi	1
+贝鲁索夫	bei lu suo fu	1
+费根鲍	fei gen bao	1
+费生登	fei sheng deng	1
+费霍姆	fei huo mu	1
+赛格尼特	sai ge ni te	1
+赛格瑞	sai ge rui	1
+赛贝克	sai bei ke	1
+赫兹史普	he zi shi pu	1
+达朗白	da lang bai	1
+达松瓦	da song wa	1
+迈克生	mai ke sheng	1
+郝斯多夫	hao si duo fu	1
+闵考斯基	min kao si ji	1
+阿塔瑞厉	a ta rui li	1
+阿拉戈	a la ge	1
+阿贝耳	a bei er	1
+韦乃特	wei nai te	1
+韦克斯	wei ke si	1
+韦拉斯	wei la si	1
+韦拉里	wei la li	1
+马克仁	ma ke ren	1
+马克士威	ma ke shi wei	1
+马士登	ma shi deng	1
+马尼巴赫	ma ni ba he	1
+马替厄斯	ma ti e si	1
+马替生	ma ti sheng	1
+马格内利	ma ge nei li	1
+马格奴士	ma ge nu shi	1
+马耳特	ma er te	1
+马苏托夫	ma su tuo fu	1
+马若特	ma ruo te	1
+马路斯	ma lu si	1
+高斯密特	gao si mi te	1
+鲁班斯基	lu ban si ji	1
+麦克劳	mai ke lao	1
+麦士纳	mai shi na	1
+黑夫纳	hei fu na	1

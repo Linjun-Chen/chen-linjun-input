@@ -1,0 +1,4849 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-心理學學術名詞 (https://data.gov.tw/dataset/15167, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_psychology
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一次购足	yi ci gou zu	1
+一段式睡眠型态	yi duan shi shui mian xing tai	1
+一致性模式	yi zhi xing mo shi	1
+一致性消息	yi zhi xing xiao xi	1
+一致性购买决策	yi zhi xing gou mai jue ce	1
+一般大众	yi ban da zhong	1
+一般性情感攻击模式	yi ban xing qing gan gong ji mo shi	1
+一般性问题解决程序	yi ban xing wen ti jie jue cheng xu	1
+一般智力	yi ban zhi li	1
+一般紧张理论	yi ban jin zhang li lun	1
+一般线性模式	yi ban xian xing mo shi	1
+一般能力测验	yi ban neng li ce yan	1
+一般语汇知识	yi ban yu hui zhi shi	1
+一般适应症候群	yi ban shi ying zheng hou qun	1
+三元交互性	san yuan jiao hu xing	1
+三原色假说	san yuan se jia shuo	1
+三原色混色律	san yuan se hun se lv	1
+三参数对数模式	san can shu dui shu mo shi	1
+三山作业	san shan zuo ye	1
+三山实验	san shan shi yan	1
+三打理论	san da li lun	1
+三染色体	san ran se ti	1
+三核苷酸重复	san he gan suan chong fu	1
+三环抗郁剂	san huan kang yu ji	1
+三碘甲状腺素	san dian jia zhuang xian su	1
+三级循环反应	san ji xun huan fan ying	1
+三维气质模型	san wei qi zhi mo xing	1
+上丘脑	shang qiu nao	1
+上差异阈	shang cha yi yu	1
+上方光源经验法则	shang fang guang yuan jing yan fa ze	1
+上橄榄体	shang gan lan ti	1
+上绝对阈	shang jue dui yu	1
+上行激发系统	shang xing ji fa xi tong	1
+下侧颞叶皮质	xia ce nie ye pi zhi	1
+下差异阈	xia cha yi yu	1
+下视丘分泌素	xia shi qiu fen mi su	1
+下视丘释放激素	xia shi qiu shi fang ji su	1
+下颞叶皮质	xia nie ye pi zhi	1
+不偏估计值	bu pian gu ji zhi	1
+不充分的制止	bu chong fen de zhi zhi	1
+不充分的辩证	bu chong fen de bian zheng	1
+不兼容反应	bu jian rong fan ying	1
+不利冲击	bu li chong ji	1
+不变消息	bu bian xiao xi	1
+不可能图形	bu ke neng tu xing	1
+不实广告	bu shi guang gao	1
+不实际的乐观主义	bu shi ji de le guan zhu yi	1
+不对称物品畏惧症	bu dui chen wu pin wei ju zheng	1
+不当的反应	bu dang de fan ying	1
+不当的归因	bu dang de gui yin	1
+不批评的态度	bu pi ping de tai du	1
+不注意视盲	bu zhu yi shi mang	1
+不确定管理理论	bu que ding guan li li lun	1
+不自主想像	bu zi zhu xiang xiang	1
+不自主注意	bu zi zhu zhu yi	1
+不自主眼动	bu zi zhu yan dong	1
+不良的发展	bu liang de fa zhan	1
+不良适应信念	bu liang shi ying xin nian	1
+不连续工作	bu lian xu gong zuo	1
+与枪有关的暴力	yu qiang you guan de bao li	1
+专业伦理	zhuan ye lun li	1
+专业枯竭	zhuan ye ku jie	1
+专家可信度	zhuan jia ke xin du	1
+专家效标	zhuan jia xiao biao	1
+专家教师	zhuan jia jiao shi	1
+专家相对于生手	zhuan jia xiang dui yu sheng shou	1
+专家证词	zhuan jia zheng ci	1
+专断的公正	zhuan duan de gong zheng	1
+专注冥想	zhuan zhu ming xiang	1
+专注行为	zhuan zhu xing wei	1
+专题导向学习	zhuan ti dao xiang xue xi	1
+专题本位学习	zhuan ti ben wei xue xi	1
+世代铭印	shi dai ming yin	1
+世俗消费	shi su xiao fei	1
+世界医学会	shi jie yi xue hui	1
+世界技法	shi jie ji fa	1
+丝状伪足	si zhuang wei zu	1
+两阶段沟通理论	liang jie duan gou tong li lun	1
+严格偏误	yan ge pian wu	1
+严苛偏误	yan ke pian wu	1
+个人中心取向	ge ren zhong xin qu xiang	1
+个人中心治疗	ge ren zhong xin zhi liao	1
+个人主义取向	ge ren zhu yi qu xiang	1
+个人主义文化	ge ren zhu yi wen hua	1
+个人信用度模式	ge ren xin yong du mo shi	1
+个人健康指数	ge ren jian kang zhi shu	1
+个人化接口	ge ren hua jie kou	1
+个人化诊断消息	ge ren hua zhen duan xiao xi	1
+个人历程	ge ren li cheng	1
+个人取矢量表	ge ren qu shi liang biao	1
+个人工作适配	ge ren gong zuo shi pei	1
+个人建构理论	ge ren jian gou li lun	1
+个人性能量表	ge ren xing neng liang biao	1
+个人情境争论	ge ren qing jing zheng lun	1
+个人情境信念	ge ren qing jing xin nian	1
+个人成长量表	ge ren cheng zhang liang biao	1
+个人控制感需求	ge ren kong zhi gan xu qiu	1
+个人文献调查法	ge ren wen xian diao cha fa	1
+个人最佳功能区模式	ge ren zui jia gong neng qu mo shi	1
+个人治疗法	ge ren zhi liao fa	1
+个人涉入	ge ren she ru	1
+个人潜意识	ge ren qian yi shi	1
+个人特质归因	ge ren te zhi gui yin	1
+个人特质推论	ge ren te zhi tui lun	1
+个人独特性	ge ren du te xing	1
+个人组织适配	ge ren zu zhi shi pei	1
+个人距离	ge ren ju li	1
+个体内省智力	ge ti nei xing zhi li	1
+个体化刻板反应	ge ti hua ke ban fan ying	1
+个别化推论	ge bie hua tui lun	1
+个别化教学	ge bie hua jiao xue	1
+个别排序法	ge bie pai xu fa	1
+个别的共通性	ge bie de gong tong xing	1
+个别行销	ge bie xing xiao	1
+个案历史法	ge an li shi fa	1
+个案报告	ge an bao gao	1
+个案概念化	ge an gai nian hua	1
+中大脑动脉	zhong da nao dong mai	1
+中央兴奋细胞	zhong yang xing fen xi bao	1
+中央小窝	zhong yang xiao wo	1
+中央抑制细胞	zhong yang yi zhi xi bao	1
+中央窝视觉	zhong yang wo shi jue	1
+中央线索	zhong yang xian suo	1
+中央运行	zhong yang yun xing	1
+中性刺激	zhong xing ci ji	1
+中断平衡模式	zhong duan ping heng mo shi	1
+中期记忆	zhong qi ji yi	1
+中枢型失聪	zhong shu xing shi cong	1
+中枢注射	zhong shu zhu she	1
+中枢神经系统疾患	zhong shu shen jing xi tong ji huan	1
+中脑多巴胺系统	zhong nao duo ba an xi tong	1
+中途流失	zhong tu liu shi	1
+中间性格	zhong jian xing ge	1
+中隔区域	zhong ge qu yu	1
+丰富化研究	feng fu hua yan jiu	1
+串行扫描	chuan xing sao miao	1
+临床实务	lin chuang shi wu	1
+临床实用性轴	lin chuang shi yong xing zhou	1
+临床性能轴	lin chuang xing neng zhou	1
+临床描绘	lin chuang miao hui	1
+临床显著性	lin chuang xian zhu xing	1
+临床测验	lin chuang ce yan	1
+临床神经心理学	lin chuang shen jing xin li xue	1
+临床衡鉴	lin chuang heng jian	1
+临床预测	lin chuang yu ce	1
+临时劳工	lin shi lao gong	1
+临界比	lin jie bi	1
+丹佛发展筛选测验	dan fo fa zhan shai xuan ce yan	1
+主位观点	zhu wei guan dian	1
+主动因应	zhu dong yin ying	1
+主动型基因环境关联性	zhu dong xing ji yin huan jing guan lian xing	1
+主动型攻击	zhu dong xing gong ji	1
+主动处理	zhu dong chu li	1
+主动拒绝者	zhu dong ju jue zhe	1
+主动结构	zhu dong jie gou	1
+主动触觉	zhu dong chu jue	1
+主动采纳者	zhu dong cai na zhe	1
+主成份分析	zhu cheng fen fen xi	1
+主波长	zhu bo chang	1
+主要体感觉皮质	zhu yao ti gan jue pi zhi	1
+主要效果	zhu yao xiao guo	1
+主要组织兼容性复合物	zhu yao zu zhi jian rong xing fu he wu	1
+主要运动皮质	zhu yao yun dong pi zhi	1
+主观困扰评量表	zhu guan kun rao ping liang biao	1
+主观效用	zhu guan xiao yong	1
+主观效用理论	zhu guan xiao yong li lun	1
+主观时间	zhu guan shi jian	1
+主观测验	zhu guan ce yan	1
+主观相等点	zhu guan xiang deng dian	1
+主观论	zhu guan lun	1
+主观轮廓	zhu guan lun kuo	1
+主观预期效用	zhu guan yu qi xiao yong	1
+主观预期效用模式	zhu guan yu qi xiao yong mo shi	1
+主题内容专家	zhu ti nei rong zhuan jia	1
+义务论伦理学	yi wu lun lun li xue	1
+乐捐制度	le juan zhi du	1
+乐观偏误	le guan pian wu	1
+乘幂定律	cheng mi ding lv	1
+乙酰胆碱传导路径	yi xian dan jian chuan dao lu jing	1
+乙酰胆碱转化酶	yi xian dan jian zhuan hua mei	1
+乙酰胆碱酯化酶	yi xian dan jian zhi hua mei	1
+习俗道德	xi su dao de	1
+习得无助	xi de wu zhu	1
+习得需求	xi de xu qiu	1
+习惯丛序	xi guan cong xu	1
+习惯层序	xi guan ceng xu	1
+习惯干扰	xi guan gan rao	1
+习惯强度	xi guan qiang du	1
+习惯性决策	xi guan xing jue ce	1
+习惯消退	xi guan xiao tui	1
+书籍畏惧症	shu ji wei ju zheng	1
+乱语症	luan yu zheng	1
+乳头体	ru tou ti	1
+乳头状体	ru tou zhuang ti	1
+争议型儿童	zheng yi xing er tong	1
+事件后记忆重建	shi jian hou ji yi chong jian	1
+事件基模	shi jian ji mo	1
+事件性失忆症	shi jian xing shi yi zheng	1
+事件行销	shi jian xing xiao	1
+事件记忆	shi jian ji yi	1
+事件采样法	shi jian cai yang fa	1
+事前比较	shi qian bi jiao	1
+事后归因谬误	shi hou gui yin miu wu	1
+事后检定	shi hou jian ding	1
+事后比较	shi hou bi jiao	1
+二乙基人造春情素	er yi ji ren zao chun qing su	1
+二分变项	er fen bian xiang	1
+二分式建构	er fen shi jian gou	1
+二分法思考	er fen fa si kao	1
+二分法题型	er fen fa ti xing	1
+二参数对数模式	er can shu dui shu mo shi	1
+二次趋向	er ci qu xiang	1
+二系列相关	er xi lie xiang guan	1
+二系列相关系数	er xi lie xiang guan xi shu	1
+二阶段抽样法	er jie duan chou yang fa	1
+互为主体性	hu wei zhu ti xing	1
+互补式沟通	hu bu shi gou tong	1
+互补性活动	hu bu xing huo dong	1
+互补模式	hu bu mo shi	1
+互补法则	hu bu fa ze	1
+五大人格分类	wu da ren ge fen lei	1
+五大人格因素模式	wu da ren ge yin su mo shi	1
+五大人格特质	wu da ren ge te zhi	1
+五大人格特质的简称	wu da ren ge te zhi de jian cheng	1
+五大人格量表	wu da ren ge liang biao	1
+五大人格量表修订版	wu da ren ge liang biao xiu ding ban	1
+五大因素模型	wu da yin su mo xing	1
+五阶段改变模式	wu jie duan gai bian mo shi	1
+亚培格量表	ya pei ge liang biao	1
+亚洲心理治疗	ya zhou xin li zhi liao	1
+亚瑟作业量表	ya se zuo ye liang biao	1
+亡灵附身	wang ling fu shen	1
+交互性媒介	jiao hu xing mei jie	1
+交互支配	jiao hu zhi pei	1
+交互激发模式	jiao hu ji fa mo shi	1
+交互论	jiao hu lun	1
+交交互态发展模式	jiao jiao hu tai fa zhan mo shi	1
+交叉区隔	jiao cha qu ge	1
+交感神经链	jiao gan shen jing lian	1
+交换效用	jiao huan xiao yong	1
+交换理论	jiao huan li lun	1
+交换记忆系统	jiao huan ji yi xi tong	1
+交易社群	jiao yi she qun	1
+交替学习	jiao ti xue xi	1
+交替问题学习	jiao ti wen ti xue xi	1
+交通心理学	jiao tong xin li xue	1
+交通死亡率	jiao tong si wang lv	1
+交配后行为	jiao pei hou xing wei	1
+产出法则	chan chu fa ze	1
+产出系统	chan chu xi tong	1
+产前诊断方法	chan qian zhen duan fang fa	1
+产后发病	chan hou fa bing	1
+产品互补性	chan pin hu bu xing	1
+产品人格	chan pin ren ge	1
+产品信号捷思	chan pin xin hao jie si	1
+产品处置	chan pin chu zhi	1
+产品来源国	chan pin lai yuan guo	1
+产品涉入	chan pin she ru	1
+产品符号分析	chan pin fu hao fen xi	1
+产品通路	chan pin tong lu	1
+产程伤害	chan cheng shang hai	1
+产程创伤	chan cheng chuang shang	1
+产能中心的领导者	chan neng zhong xin de ling dao zhe	1
+享乐原则	xiang le yuan ze	1
+享乐维持假说	xiang le wei chi jia shuo	1
+亮度恒常性	liang du heng chang xing	1
+亮暗比	liang an bi	1
+亮适应	liang shi ying	1
+亲和动机	qin he dong ji	1
+亲和需求	qin he xu qiu	1
+亲子心理治疗法	qin zi xin li zhi liao fa	1
+亲属研究	qin shu yan jiu	1
+亲属选择	qin shu xuan ze	1
+亲近人群	qin jin ren qun	1
+人为疾患	ren wei ji huan	1
+人为论	ren wei lun	1
+人事心理学	ren shi xin li xue	1
+人力变迁矩阵	ren li bian qian ju zhen	1
+人口统计区隔	ren kou tong ji qu ge	1
+人口统计变项	ren kou tong ji bian xiang	1
+人口统计特征	ren kou tong ji te zheng	1
+人因分析	ren yin fen xi	1
+人因工程学	ren yin gong cheng xue	1
+人境适配	ren jing shi pei	1
+人性价值认同历程模式	ren xing jia zhi ren tong li cheng mo shi	1
+人性性能历程	ren xing xing neng li cheng	1
+人本主义心理治疗	ren ben zhu yi xin li zhi liao	1
+人本取向	ren ben qu xiang	1
+人权条例	ren quan tiao li	1
+人格动力理论	ren ge dong li li lun	1
+人格向度	ren ge xiang du	1
+人格因素论	ren ge yin su lun	1
+人格建构	ren ge jian gou	1
+人格数据	ren ge shu ju	1
+人格特质取向	ren ge te zhi qu xiang	1
+人格状态	ren ge zhuang tai	1
+人格研究	ren ge yan jiu	1
+人格研究表	ren ge yan jiu biao	1
+人格统整	ren ge tong zheng	1
+人格自陈量表	ren ge zi chen liang biao	1
+人格裂解	ren ge lie jie	1
+人格评定量表	ren ge ping ding liang biao	1
+人格调查	ren ge diao cha	1
+人格量表	ren ge liang biao	1
+人格问卷	ren ge wen juan	1
+人物行销	ren wu xing xiao	1
+人类基因体计划	ren lei ji yin ti ji hua	1
+人类潜能运动	ren lei qian neng yun dong	1
+人类链接记忆	ren lei lian jie ji yi	1
+人道救援心理卫生组织	ren dao jiu yuan xin li wei sheng zu zhi	1
+人际交互	ren ji jiao hu	1
+人际信赖	ren ji xin lai	1
+人际历程	ren ji li cheng	1
+人际吸引力	ren ji xi yin li	1
+人际吸引理论	ren ji xi yin li lun	1
+人际学习	ren ji xue xi	1
+人际层次	ren ji ceng ci	1
+人际影响	ren ji ying xiang	1
+人际排斥	ren ji pai chi	1
+人际智力	ren ji zhi li	1
+人际知觉	ren ji zhi jue	1
+从属建构	cong shu jian gou	1
+从属概念	cong shu gai nian	1
+他人在场	ta ren zai chang	1
+他人导向	ta ren dao xiang	1
+他人归因	ta ren gui yin	1
+他人暗示	ta ren an shi	1
+他律阶段	ta lv jie duan	1
+代名词反转	dai ming ci fan zhuan	1
+代理人为疾患	dai li ren wei ji huan	1
+代理人心态	dai li ren xin tai	1
+代理消费者	dai li xiao fei zhe	1
+代表性捷思法	dai biao xing jie si fa	1
+代表性样本	dai biao xing yang ben	1
+代谢型受体	dai xie xing shou ti	1
+代谢耐受性	dai xie nai shou xing	1
+代间传递	dai jian chuan di	1
+代间效应	dai jian xiao ying	1
+代间流动	dai jian liu dong	1
+以放弃为解决途径	yi fang qi wei jie jue tu jing	1
+仪容整饰仪式	yi rong zheng shi yi shi	1
+仪容整饰行为	yi rong zheng shi xing wei	1
+仪式化行为	yi shi hua xing wei	1
+仪式脚本	yi shi jiao ben	1
+仲介收讯者	zhong jie shou xun zhe	1
+仲介效果	zhong jie xiao guo	1
+仲介神经元	zhong jie shen jing yuan	1
+价值条件	jia zhi tiao jian	1
+价值表达功能	jia zhi biao da gong neng	1
+价值观与生活型态	jia zhi guan yu sheng huo xing tai	1
+任务表现	ren wu biao xian	1
+仿真捷思法	fang zhen jie si fa	1
+仿真法	fang zhen fa	1
+仿真研究法	fang zhen yan jiu fa	1
+企业仿真法	qi ye fang zhen fa	1
+企业对企业的电子商务	qi ye dui qi ye de dian zi shang wu	1
+伍渥斯个人数据表	wu wo si ge ren shu ju biao	1
+休闲治疗	xiu xian zhi liao	1
+优势半球	you shi ban qiu	1
+优势反应	you shi fan ying	1
+优势大脑半球	you shi da nao ban qiu	1
+优质压力	you zhi ya li	1
+会心团体	hui xin tuan ti	1
+会话公设	hui hua gong she	1
+伟人论	wei ren lun	1
+伟大领导者理论	wei da ling dao zhe li lun	1
+传入神经纤维	chuan ru shen jing xian wei	1
+传入轴突	chuan ru zhou tu	1
+传出神经元	chuan chu shen jing yuan	1
+传出神经纤维	chuan chu shen jing xian wei	1
+传导性失聪	chuan dao xing shi cong	1
+传导速率	chuan dao su lv	1
+传播心理学	chuan bo xin li xue	1
+传统型教室	chuan tong xing jiao shi	1
+传统型权威	chuan tong xing quan wei	1
+伦理判断	lun li pan duan	1
+伦理议题	lun li yi ti	1
+伪种族差异	wei zhong zu cha yi	1
+伪科学词汇畏惧症	wei ke xue ci hui wei ju zheng	1
+估计误差	gu ji wu cha	1
+伴侣治疗	ban lv zhi liao	1
+伸手反射	shen shou fan she	1
+伸手可及接口	shen shou ke ji jie kou	1
+伽马氨基丁酸	ga ma an ji ding suan	1
+位置恒常性	wei zhi heng chang xing	1
+位置柱列	wei zhi zhu lie	1
+低学业成就	di xue ye cheng jiu	1
+低张溶液	di zhang rong ye	1
+低径迁移	di jing qian yi	1
+低成就	di cheng jiu	1
+低成就者	di cheng jiu zhe	1
+低涉入购买	di she ru gou mai	1
+低涉入阶层	di she ru jie ceng	1
+低脉络文化	di mai luo wen hua	1
+低落性情感症	di luo xing qing gan zheng	1
+低阔峰	di kuo feng	1
+低阔峰分配	di kuo feng fen pei	1
+体内自生生化物质	ti nei zi sheng sheng hua wu zhi	1
+体恤因素	ti xu yin su	1
+体感觉	ti gan jue	1
+体感觉回馈	ti gan jue hui kui	1
+体染色体	ti ran se ti	1
+体质型肥胖症	ti zhi xing fei pang zheng	1
+体验性决策	ti yan xing jue ce	1
+体验性学习	ti yan xing xue xi	1
+体验性阶层	ti yan xing jie ceng	1
+体验训练法	ti yan xun lian fa	1
+佛洛伊德式说溜嘴	fo luo yi de shi shuo liu zui	1
+作业智商	zuo ye zhi shang	1
+作业智能	zuo ye zhi neng	1
+作业焦点目标	zuo ye jiao dian mu biao	1
+作业目标	zuo ye mu biao	1
+使用情境区隔	shi yong qing jing qu ge	1
+使用相关区隔	shi yong xiang guan qu ge	1
+依序比较决策法则	yi xu bi jiao jue ce fa ze	1
+依赖性认同	yi lai xing ren tong	1
+依钙酵素	yi gai jiao su	1
+侵扰性情绪失控症	qin rao xing qing xu shi kong zheng	1
+促激素	cu ji su	1
+促甲状腺释放激素	cu jia zhuang xian shi fang ji su	1
+促肾上腺素释放因数	cu shen shang xian su shi fang yin shu	1
+促进激素释放素	cu jin ji su shi fang su	1
+保健因数	bao jian yin shu	1
+保存阶段	bao cun jie duan	1
+保守集中	bao shou ji zhong	1
+保护因数	bao hu yin shu	1
+保留论	bao liu lun	1
+信任游戏	xin ren you xi	1
+信号侦测理论	xin hao zhen ce li lun	1
+信心水准	xin xin shui zhun	1
+信息丰富性	xin xi feng fu xing	1
+信息取向诉求	xin xi qu xiang su qiu	1
+信服者	xin fu zhe	1
+信赖界限	xin lai jie xian	1
+信赖系数	xin lai xi shu	1
+修女研究	xiu nv yan jiu	1
+倾听反应	qing ting fan ying	1
+倾斜后效	qing xie hou xiao	1
+假喂食	jia wei shi	1
+假性同性恋	jia xing tong xing lian	1
+假性忠诚	jia xing zhong cheng	1
+假性忧郁症	jia xing you yu zheng	1
+假性相关	jia xing xiang guan	1
+假性进食	jia xing jin shi	1
+假想同伴	jia xiang tong ban	1
+假想玩伴	jia xiang wan ban	1
+假想观众	jia xiang guan zhong	1
+假设性建构	jia she xing jian gou	1
+假设相似性	jia she xiang si xing	1
+假设确认偏误	jia she que ren pian wu	1
+假雌雄同体	jia ci xiong tong ti	1
+偏好法	pian hao fa	1
+偏差职场行为	pian cha zhi chang xing wei	1
+偏差采样	pian cha cai yang	1
+健康促进组织	jian kang cu jin zu zhi	1
+健康照护促进中心	jian kang zhao hu cu jin zhong xin	1
+偶发性同性恋	ou fa xing tong xing lian	1
+偶发性增强	ou fa xing zeng qiang	1
+储物症	chu wu zheng	1
+催眠后失忆	cui mian hou shi yi	1
+催眠后暗示	cui mian hou an shi	1
+僧帽细胞	seng mao xi bao	1
+僵直型静止	jiang zhi xing jing zhi	1
+僵直性疼痛	jiang zhi xing teng tong	1
+儒家动力论	ru jia dong li lun	1
+儒家道德伦理	ru jia dao de lun li	1
+儿少时期	er shao shi qi	1
+儿科心理学	er ke xin li xue	1
+儿童不当对待	er tong bu dang dui dai	1
+儿童中期	er tong zhong qi	1
+儿童养育风格	er tong yang yu feng ge	1
+儿童发展研究学会	er tong fa zhan yan jiu xue hui	1
+儿童导向语言	er tong dao xiang yu yan	1
+儿童晚期	er tong wan qi	1
+儿童期性虐待	er tong qi xing nve dai	1
+儿童期疾患	er tong qi ji huan	1
+儿童精神病	er tong jing shen bing	1
+儿童色情物品	er tong se qing wu pin	1
+儿童行为检核表	er tong xing wei jian he biao	1
+先入法则	xian ru fa ze	1
+先发制人的建构	xian fa zhi ren de jian gou	1
+先备学习	xian bei xue xi	1
+先备知识	xian bei zhi shi	1
+先天性肾上腺增生症	xian tian xing shen shang xian zeng sheng zheng	1
+先天知识	xian tian zhi shi	1
+先天论	xian tian lun	1
+先天论者	xian tian lun zhe	1
+先天适应特质	xian tian shi ying te zhi	1
+先天释放机制	xian tian shi fang ji zhi	1
+先驱用户	xian qu yong hu	1
+光学造影	guang xue zao ying	1
+光度对比	guang du dui bi	1
+光影边界	guang ying bian jie	1
+光源显色性	guang yuan xian se xing	1
+光谱对立细胞	guang pu dui li xi bao	1
+克服羞辱感之练习	ke fu xiu ru gan zhi lian xi	1
+克里奥化	ke li ao hua	1
+免疫假说	mian yi jia shuo	1
+免疫理论	mian yi li lun	1
+入眠困难型失眠	ru mian kun nan xing shi mian	1
+全人教育	quan ren jiao yu	1
+全体一致的表像	quan ti yi zhi de biao xiang	1
+全发性猝发癫痫	quan fa xing cu fa dian xian	1
+全新采购	quan xin cai gou	1
+全方位医疗观	quan fang wei yi liao guan	1
+全方位选择	quan fang wei xuan ze	1
+全有或全无原则	quan you huo quan wu yuan ze	1
+全有或全无律	quan you huo quan wu lv	1
+全有或全无法则	quan you huo quan wu fa ze	1
+全现心像	quan xian xin xiang	1
+全球消费文化	quan qiu xiao fei wen hua	1
+全能干细胞	quan neng gan xi bao	1
+全语文取向	quan yu wen qu xiang	1
+全距受限偏误	quan ju shou xian pian wu	1
+全距限制	quan ju xian zhi	1
+全身性癫痫	quan shen xing dian xian	1
+全部报告实验	quan bu bao gao shi yan	1
+八脚迷津	ba jiao mi jin	1
+公众利益困境	gong zhong li yi kun jing	1
+公众距离	gong zhong ju li	1
+公共财困境	gong gong cai kun jing	1
+公平规范	gong ping gui fan	1
+公开从众	gong kai cong zhong	1
+公开品	gong kai pin	1
+公开式观察	gong kai shi guan cha	1
+公开演说焦虑	gong kai yan shuo jiao lv	1
+公开讨论治疗咨商	gong kai tao lun zhi liao zi shang	1
+公文篮技术	gong wen lan ji shu	1
+公文篮测验	gong wen lan ce yan	1
+公有资源困境	gong you zi yuan kun jing	1
+共变原则	gong bian yuan ze	1
+共变量	gong bian liang	1
+共变量分析	gong bian liang fen xi	1
+共同作用	gong tong zuo yong	1
+共同品牌	gong tong pin pai	1
+共同性过滤	gong tong xing guo lv	1
+共同治疗因素	gong tong zhi liao yin su	1
+共同经验大脑发育	gong tong jing yan da nao fa yu	1
+共振峰转变	gong zhen feng zhuan bian	1
+共有目标	gong you mu biao	1
+共用心智模式	gong yong xin zhi mo shi	1
+共用环境影响	gong yong huan jing ying xiang	1
+共识性消息	gong shi xing xiao xi	1
+共识理想	gong shi li xiang	1
+共轭控制	gong e kong zhi	1
+共轭眼球运动	gong e yan qiu yun dong	1
+关怀取向道德观	guan huai qu xiang dao de guan	1
+关系亲密性	guan xi qin mi xing	1
+关系取向之领导者	guan xi qu xiang zhi ling dao zhe	1
+关系基模	guan xi ji mo	1
+关系攻击	guan xi gong ji	1
+关系治疗	guan xi zhi liao	1
+关系社群	guan xi she qun	1
+关联型游戏	guan lian xing you xi	1
+关联妄想	guan lian wang xiang	1
+关联的我	guan lian de wo	1
+关联需求	guan lian xu qiu	1
+关键消息人物法	guan jian xiao xi ren wu fa	1
+关键频段	guan jian pin duan	1
+兴奋作用	xing fen zuo yong	1
+兴奋性制约	xing fen xing zhi yue	1
+兴奋性链接	xing fen xing lian jie	1
+兴趣社群	xing qu she qun	1
+兴趣量表	xing qu liang biao	1
+具体运思	ju ti yun si	1
+具体运思阶段	ju ti yun si jie duan	1
+具心理疾病之犯罪者	ju xin li ji bing zhi fan zui zhe	1
+典型性效果	dian xing xing xiao guo	1
+典型抗精神症药	dian xing kang jing shen zheng yao	1
+典型消息	dian xing xiao xi	1
+典型表现测验	dian xing biao xian ce yan	1
+内侧颞叶损伤	nei ce nie ye sun shang	1
+内分泌回馈回路	nei fen mi hui kui hui lu	1
+内分泌病理学	nei fen mi bing li xue	1
+内化行为障碍症	nei hua xing wei zhang ai zheng	1
+内向人格	nei xiang ren ge	1
+内嗅皮质	nei xiu pi zhi	1
+内因变项	nei yin bian xiang	1
+内因性时钟	nei yin xing shi zhong	1
+内因性朝向注意	nei yin xing chao xiang zhu yi	1
+内因线索	nei yin xian suo	1
+内团体	nei tuan ti	1
+内团体优势	nei tuan ti you shi	1
+内团体偏私	nei tuan ti pian si	1
+内团体偏误	nei tuan ti pian wu	1
+内在体感制约	nei zai ti gan zhi yue	1
+内在体感系统	nei zai ti gan xi tong	1
+内在参考架构	nei zai can kao jia gou	1
+内在奖赏	nei zai jiang shang	1
+内在导向	nei zai dao xiang	1
+内在我	nei zai wo	1
+内在的表征结构	nei zai de biao zheng jie gou	1
+内在表征	nei zai biao zheng	1
+内在语言	nei zai yu yan	1
+内在运作模式	nei zai yun zuo mo shi	1
+内容性词素	nei rong xing ci su	1
+内感受性	nei gan shou xing	1
+内控者	nei kong zhe	1
+内核价值	nei he jia zhi	1
+内核信念	nei he xin nian	1
+内核倾向	nei he qing xiang	1
+内核家庭	nei he jia ting	1
+内核建构	nei he jian gou	1
+内核概念结构	nei he gai nian jie gou	1
+内核特征	nei he te zheng	1
+内核知识观	nei he zhi shi guan	1
+内核自我评价	nei he zi wo ping jia	1
+内爆层	nei bao ceng	1
+内生性大麻	nei sheng xing da ma	1
+内生性类鸦片	nei sheng xing lei ya pian	1
+内生性配体	nei sheng xing pei ti	1
+内耳纤毛细胞	nei er xian mao xi bao	1
+内脏感觉	nei zang gan jue	1
+内脏知觉	nei zang zhi jue	1
+内部一致性系数	nei bu yi zhi xing xi shu	1
+内部劳动力	nei bu lao dong li	1
+内部参考价格	nei bu can kao jia ge	1
+内部变革代理人	nei bu bian ge dai li ren	1
+内部噪音	nei bu zao yin	1
+内隐刻板印象	nei yin ke ban yin xiang	1
+内隐学习	nei yin xue xi	1
+内隐态度	nei yin tai du	1
+内隐态度测量	nei yin tai du ce liang	1
+内隐智力理论	nei yin zhi li li lun	1
+内隐测量	nei yin ce liang	1
+内隐理论	nei yin li lun	1
+内隐行为	nei yin xing wei	1
+内隐语言	nei yin yu yan	1
+内隐领导理论	nei yin ling dao li lun	1
+内颈动脉	nei jing dong mai	1
+再学法	zai xue fa	1
+再极化	zai ji hua	1
+再认广度	zai ren guang du	1
+再认阈限	zai ren yu xian	1
+再造想像	zai zao xiang xiang	1
+冒险型	mao xian xing	1
+冒险学习	mao xian xue xi	1
+冒险迁移	mao xian qian yi	1
+军事心理学	jun shi xin li xue	1
+冲动性购买	chong dong xing gou mai	1
+冲动控制疾患	chong dong kong zhi ji huan	1
+冲突模式	chong tu mo shi	1
+冲突策略量表	chong tu ce lve liang biao	1
+冲突螺旋	chong tu luo xuan	1
+决定因数	jue ding yin shu	1
+决定基因	jue ding ji yin	1
+决策法则	jue ce fa ze	1
+准备电位	zhun bei dian wei	1
+减弱论	jian ruo lun	1
+凝视点	ning shi dian	1
+凝视眼动	ning shi yan dong	1
+几何子	ji he zi	1
+几何子还原法则	ji he zi huan yuan fa ze	1
+几何类推	ji he lei tui	1
+几何错觉	ji he cuo jue	1
+几率分配	ji lv fen pei	1
+凯利归因理论	kai li gui yin li lun	1
+出声思考法	chu sheng si kao fa	1
+出声思考程序	chu sheng si kao cheng xu	1
+出生前发展	chu sheng qian fa zhan	1
+出生后发展	chu sheng hou fa zhan	1
+出生序	chu sheng xu	1
+出院团体	chu yuan tuan ti	1
+分子吸收理论	fen zi xi shou li lun	1
+分开领养	fen kai ling yang	1
+分散练习	fen san lian xi	1
+分析单位	fen xi dan wei	1
+分泌型免疫	fen mi xing mian yi	1
+分离性法则	fen li xing fa ze	1
+分离理论	fen li li lun	1
+分身技术	fen shen ji shu	1
+分配公平性	fen pei gong ping xing	1
+分配式谈判策略	fen pei shi tan pan ce lve	1
+分配性注意力	fen pei xing zhu yi li	1
+刑事安置	xing shi an zhi	1
+列联相关	lie lian xiang guan	1
+列队指认	lie dui zhi ren	1
+创伤及压力相关障碍症	chuang shang ji ya li xiang guan zhang ai zheng	1
+创伤后压力反应	chuang shang hou ya li fan ying	1
+创伤后压力疾患	chuang shang hou ya li ji huan	1
+创伤心理学	chuang shang xin li xue	1
+创作性思考	chuang zuo xing si kao	1
+创意思考测验	chuang yi si kao ce yan	1
+创意性治疗	chuang yi xing zhi liao	1
+创意次系统	chuang yi ci xi tong	1
+创造心理学	chuang zao xin li xue	1
+创造性想像	chuang zao xing xiang xiang	1
+创造性自我	chuang zao xing zi wo	1
+创造设计系统	chuang zao she ji xi tong	1
+初始接触	chu shi jie chu	1
+初始效应	chu shi xiao ying	1
+初始法则	chu shi fa ze	1
+初次会谈	chu ci hui tan	1
+初级历程	chu ji li cheng	1
+初级增强物	chu ji zeng qiang wu	1
+初级奖赏	chu ji jiang shang	1
+初级循环反应	chu ji xun huan fan ying	1
+初级思考历程	chu ji si kao li cheng	1
+初级感觉皮质	chu ji gan jue pi zhi	1
+初级感觉终端	chu ji gan jue zhong duan	1
+初级视觉皮质	chu ji shi jue pi zhi	1
+初级记忆	chu ji ji yi	1
+初级评估	chu ji ping gu	1
+初级运动皮质	chu ji yun dong pi zhi	1
+初级预防	chu ji yu fang	1
+利他之爱	li ta zhi ai	1
+利他型自杀	li ta xing zi sha	1
+利他式爱情	li ta shi ai qing	1
+利他性格	li ta xing ge	1
+利基选择	li ji xuan ze	1
+利己型自杀	li ji xing zi sha	1
+利益交换的性骚扰	li yi jiao huan de xing sao rao	1
+利益区隔	li yi qu ge	1
+利社会行为	li she hui xing wei	1
+刮脂策略	gua zhi ce lve	1
+到府访谈	dao fu fang tan	1
+制度性歧视	zhi du xing qi shi	1
+制约化情绪反应	zhi yue hua qing xu fan ying	1
+制约味觉嫌恶	zhi yue wei jue xian wu	1
+制约增强物	zhi yue zeng qiang wu	1
+制约学习	zhi yue xue xi	1
+制约的朝向	zhi yue de chao xiang	1
+制约饱足	zhi yue bao zu	1
+刺激反应兼容性	ci ji fan ying jian rong xing	1
+刺激反应理论	ci ji fan ying li lun	1
+刺激变项	ci ji bian xiang	1
+刺激控制	ci ji kong zhi	1
+刺激类化	ci ji lei hua	1
+刺激间距	ci ji jian ju	1
+刺激阈限	ci ji yu xian	1
+刻板印象回弹	ke ban yin xiang hui tan	1
+刻板印象威胁	ke ban yin xiang wei xie	1
+刻板印象提升	ke ban yin xiang ti sheng	1
+刻板反应	ke ban fan ying	1
+剂量过度	ji liang guo du	1
+削减误差比	xue jian wu cha bi	1
+削弱型双语	xue ruo xing shuang yu	1
+前习俗道德	qian xi su dao de	1
+前向屏蔽	qian xiang ping bi	1
+前向推论	qian xiang tui lun	1
+前庭管	qian ting guan	1
+前庭耳蜗神经	qian ting er wo shen jing	1
+前性器期	qian xing qi qi	1
+前意识记忆	qian yi shi ji yi	1
+前扣带回	qian kou dai hui	1
+前扣带回皮质	qian kou dai hui pi zhi	1
+前注意处理	qian zhu yi chu li	1
+前神经节	qian shen jing jie	1
+前端差异假说	qian duan cha yi jia shuo	1
+前缀元音	qian zhui yuan yin	1
+前置因素	qian zhi yin su	1
+前脑内侧神经束	qian nao nei ce shen jing shu	1
+前脑切断术	qian nao qie duan shu	1
+前脑基底部	qian nao ji di bu	1
+前语文建构	qian yu wen jian gou	1
+前运动区	qian yun dong qu	1
+前运动电位	qian yun dong dian wei	1
+前运动皮质	qian yun dong pi zhi	1
+前青少年期	qian qing shao nian qi	1
+前额叶切除术	qian e ye qie chu shu	1
+前额叶活动变质	qian e ye huo dong bian zhi	1
+剥夺仪式	bo duo yi shi	1
+剥夺研究	bo duo yan jiu	1
+副嗅球	fu xiu qiu	1
+副现象论	fu xian xiang lun	1
+副甲状腺亢进	fu jia zhuang xian kang jin	1
+功能分离	gong neng fen li	1
+功能型游戏	gong neng xing you xi	1
+功能式结构	gong neng shi jie gou	1
+功能性冲突	gong neng xing chong tu	1
+功能性失忆症	gong neng xing shi yi zheng	1
+功能性工作分析	gong neng xing gong zuo fen xi	1
+功能性磁振仪	gong neng xing ci zhen yi	1
+功能性磁振造影	gong neng xing ci zhen zao ying	1
+功能性社会支持	gong neng xing she hui zhi chi	1
+功能活化研究	gong neng huo hua yan jiu	1
+功能等价假说	gong neng deng jia jia shuo	1
+功能自主	gong neng zi zhu	1
+功能距离	gong neng ju li	1
+功能风险	gong neng feng xian	1
+加州心理测验	jia zhou xin li ce yan	1
+加州成就测验	jia zhou cheng jiu ce yan	1
+加成型双语	jia cheng xing shuang yu	1
+加成性	jia cheng xing	1
+加权加总法则	jia quan jia zong fa ze	1
+加权平均模式	jia quan ping jun mo shi	1
+加法混色	jia fa hun se	1
+加涅学习模式	jia nie xue xi mo shi	1
+加涅学习阶层	jia nie xue xi jie ceng	1
+加西亚效应	jia xi ya xiao ying	1
+劣势家庭模式	lie shi jia ting mo shi	1
+动作与时间研究	dong zuo yu shi jian yan jiu	1
+动作学习	dong zuo xue xi	1
+动作心像训练	dong zuo xin xiang xun lian	1
+动作意象	dong zuo yi xiang	1
+动作技能疾患	dong zuo ji neng ji huan	1
+动作拷贝历程	dong zuo kao bei li cheng	1
+动作稳定性	dong zuo wen ding xing	1
+动作计划	dong zuo ji hua	1
+动作记忆	dong zuo ji yi	1
+动作量表	dong zuo liang biao	1
+动作障碍症	dong zuo zhang ai zheng	1
+动力特质	dong li te zhi	1
+动态性互依关系	dong tai xing hu yi guan xi	1
+动态控制论	dong tai kong zhi lun	1
+动态格架	dong tai ge jia	1
+动态系统观	dong tai xi tong guan	1
+动态衡鉴	dong tai heng jian	1
+动态连续性创新	dong tai lian xu xing chuang xin	1
+动机享乐理论	dong ji xiang le li lun	1
+动机因素	dong ji yin su	1
+动机理论	dong ji li lun	1
+动机研究	dong ji yan jiu	1
+动机观点的理论	dong ji guan dian de li lun	1
+动机过程	dong ji guo cheng	1
+动物智能	dong wu zhi neng	1
+动物消息沟通	dong wu xiao xi gou tong	1
+动物畏惧症	dong wu wei ju zheng	1
+动物磁场	dong wu ci chang	1
+动物社会行为	dong wu she hui xing wei	1
+动物行为学派	dong wu xing wei xue pai	1
+动物行为学研究取向	dong wu xing wei xue yan jiu qu xiang	1
+动脉粥漾硬化斑	dong mai zhou yang ying hua ban	1
+动觉后效	dong jue hou xiao	1
+动觉计	dong jue ji	1
+动词词组	dong ci ci zu	1
+助人关系	zhu ren guan xi	1
+助人模式	zhu ren mo shi	1
+助人的五步骤决策历程	zhu ren de wu bu zhou jue ce li cheng	1
+助人行为	zhu ren xing wei	1
+助长的情境	zhu chang de qing jing	1
+劳工移民	lao gong yi min	1
+劳资争议	lao zi zheng yi	1
+勤奋感	qin fen gan	1
+勾引发情阶段	gou yin fa qing jie duan	1
+化学亲和假说	hua xue qin he jia shuo	1
+化学传递物质	hua xue chuan di wu zhi	1
+化学吸引因数	hua xue xi yin yin shu	1
+化学感觉系统	hua xue gan jue xi tong	1
+化学排斥因数	hua xue pai chi yin shu	1
+化学突触	hua xue tu chu	1
+北方墨点转渍法	bei fang mo dian zhuan zi fa	1
+匮乏动机	kui fa dong ji	1
+匮乏性动机	kui fa xing dong ji	1
+匮乏需求	kui fa xu qiu	1
+区分性向测验	qu fen xing xiang ce yan	1
+区别范围假说	qu bie fan wei jia shuo	1
+区隔策略	qu ge ce lve	1
+医师协助自杀	yi shi xie zhu zi sha	1
+医疗保险管理组织	yi liao bao xian guan li zu zhi	1
+匿名戒酒协会	ni ming jie jiu xie hui	1
+十六种人格因素问卷	shi liu zhong ren ge yin su wen juan	1
+华森选择作业	hua sen xuan ze zuo ye	1
+协同治疗师	xie tong zhi liao shi	1
+协同肌	xie tong ji	1
+协同领导者	xie tong ling dao zhe	1
+协商单位	xie shang dan wei	1
+协商层级	xie shang ceng ji	1
+协商策略	xie shang ce lve	1
+协调议价行为	xie tiao yi jia xing wei	1
+单一个案实验设计	dan yi ge an shi yan she ji	1
+单一分离	dan yi fen li	1
+单一参与者实验设计	dan yi can yu zhe shi yan she ji	1
+单一受试者实验设计	dan yi shou shi zhe shi yan she ji	1
+单一变量原则	dan yi bian liang yuan ze	1
+单一客观实在	dan yi ke guan shi zai	1
+单一神话	dan yi shen hua	1
+单一细胞电生理记录	dan yi xi bao dian sheng li ji lu	1
+单侧忽略	dan ce hu lve	1
+单向度试题反应模式	dan xiang du shi ti fan ying mo shi	1
+单极性情感疾患	dan ji xing qing gan ji huan	1
+单环路学习	dan huan lu xue xi	1
+单眼深度线索	dan yan shen du xian suo	1
+单眼线索	dan yan xian suo	1
+单纯型部份痉挛	dan chun xing bu fen jing luan	1
+单纯畏惧症	dan chun wei ju zheng	1
+单耳听觉	dan er ting jue	1
+单耳线索	dan er xian suo	1
+单胺类荷尔蒙	dan an lei he er meng	1
+单词语句	dan ci yu ju	1
+单身一期	dan shen yi qi	1
+单身三期	dan shen san qi	1
+单身二期	dan shen er qi	1
+单面或双面消息	dan mian huo shuang mian xiao xi	1
+卖场访谈	mai chang fang tan	1
+南方墨点转渍法	nan fang mo dian zhuan zi fa	1
+南美箭毒	nan mei jian du	1
+卡方差异考验	ka fang cha yi kao yan	1
+卡方考验	ka fang kao yan	1
+卡车载货游戏	ka che zai huo you xi	1
+卡通技术	ka tong ji shu	1
+卫星细胞	wei xing xi bao	1
+印象整饰理论	yin xiang zheng shi li lun	1
+危机事件压力小组会报	wei ji shi jian ya li xiao zu hui bao	1
+危机介入治疗	wei ji jie ru zhi liao	1
+危机支持	wei ji zhi chi	1
+历史决定论	li shi jue ding lun	1
+历史回流模式	li shi hui liu mo shi	1
+历史持续演进模式	li shi chi xu yan jin mo shi	1
+历程取向	li cheng qu xiang	1
+历程研究	li cheng yan jiu	1
+历程聚焦	li cheng ju jiao	1
+历程量表	li cheng liang biao	1
+压力免疫	ya li mian yi	1
+压力免疫训练	ya li mian yi xun lian	1
+压力因应	ya li yin ying	1
+压力因应策略	ya li yin ying ce lve	1
+压力情境	ya li qing jing	1
+压力理论	ya li li lun	1
+压力生活事件	ya li sheng huo shi jian	1
+压力相关障碍症	ya li xiang guan zhang ai zheng	1
+压力管理认知技术	ya li guan li ren zhi ji shu	1
+压力管理训练	ya li guan li xun lian	1
+压力面谈	ya li mian tan	1
+压抑变项	ya yi bian xiang	1
+压抑效果	ya yi xiao guo	1
+压缩工时	ya suo gong shi	1
+原发型嗜睡症	yuan fa xing shi shui zheng	1
+原发型失眠	yuan fa xing shi mian	1
+原发性妄想	yuan fa xing wang xiang	1
+原吗啡黑皮质素	yuan ma fei hei pi zhi su	1
+原型比对	yuan xing bi dui	1
+原型论	yuan xing lun	1
+原始形象	yuan shi xing xiang	1
+原始消息量	yuan shi xiao xi liang	1
+去个人化	qu ge ren hua	1
+去习惯化	qu xi guan hua	1
+去制约	qu zhi yue	1
+去抑制或限制	qu yi zhi huo xian zhi	1
+去抑制效应	qu yi zhi xiao ying	1
+去抑制症候群	qu yi zhi zheng hou qun	1
+去氧核糖核酸定序	qu yang he tang he suan ding xu	1
+去灾难化	qu zai nan hua	1
+去种族化	qu zhong zu hua	1
+去类别化	qu lei bie hua	1
+去脉络化	qu mai luo hua	1
+去除种族隔离	qu chu zhong zu ge li	1
+去雌化作用	qu ci hua zuo yong	1
+参与者内设计	can yu zhe nei she ji	1
+参与者间设计	can yu zhe jian she ji	1
+参照代言人	can zhao dai yan ren	1
+参照记忆	can zhao ji yi	1
+友谊之爱	you yi zhi ai	1
+友谊团体	you yi tuan ti	1
+友谊式爱情	you yi shi ai qing	1
+双变项统计	shuang bian xiang tong ji	1
+双向细目表	shuang xiang xi mu biao	1
+双回路学习	shuang hui lu xue xi	1
+双挫冲突	shuang cuo chong tu	1
+双文化主义	shuang wen hua zhu yi	1
+双条件概念	shuang tiao jian gai nian	1
+双极细胞	shuang ji xi bao	1
+双梯制	shuang ti zhi	1
+双生涯家庭	shuang sheng ya jia ting	1
+双盲技术	shuang mang ji shu	1
+双盲控制	shuang mang kong zhi	1
+双盲测试	shuang mang ce shi	1
+双盲程序	shuang mang cheng xu	1
+双相效应	shuang xiang xiao ying	1
+双眼像差	shuang yan xiang cha	1
+双眼深度敏感细胞	shuang yan shen du min gan xi bao	1
+双眼深度线索	shuang yan shen du xian suo	1
+双眼知觉	shuang yan zhi jue	1
+双眼线索	shuang yan xian suo	1
+双眼视像融合	shuang yan shi xiang rong he	1
+双耳分听	shuang er fen ting	1
+双耳呈现	shuang er cheng xian	1
+双耳强度差	shuang er qiang du cha	1
+双耳时差	shuang er shi cha	1
+双耳时间差	shuang er shi jian cha	1
+双耳相位差	shuang er xiang wei cha	1
+双耳线索	shuang er xian suo	1
+双职权	shuang zhi quan	1
+双股螺旋	shuang gu luo xuan	1
+双重依赖	shuang chong yi lai	1
+双重关系	shuang chong guan xi	1
+双重历程模式	shuang chong li cheng mo shi	1
+双重忧郁症	shuang chong you yu zheng	1
+双重态度	shuang chong tai du	1
+双重束缚冲突	shuang chong shu fu chong tu	1
+双重编码假设	shuang chong bian ma jia she	1
+双重表征	shuang chong biao zheng	1
+双重趋避冲突	shuang chong qu bi chong tu	1
+反事实分析	fan shi shi fen xi	1
+反从众	fan cong zhong	1
+反制约作用	fan zhi yue zuo yong	1
+反区隔	fan qu ge	1
+反向代间影响	fan xiang dai jian ying xiang	1
+反向光学	fan xiang guang xue	1
+反向心理学	fan xiang xin li xue	1
+反向映射问题	fan xiang ying she wen ti	1
+反向炼接推理	fan xiang lian jie tui li	1
+反应变项	fan ying bian xiang	1
+反应学	fan ying xue	1
+反应干扰	fan ying gan rao	1
+反应心向	fan ying xin xiang	1
+反应性忧郁	fan ying xing you yu	1
+反应时距	fan ying shi ju	1
+反应时间测量	fan ying shi jian ce liang	1
+反应行为	fan ying xing wei	1
+反应阶层	fan ying jie ceng	1
+反应需求	fan ying xu qiu	1
+反弹性失眠	fan tan xing shi mian	1
+反抗权威	fan kang quan wei	1
+反映评鉴	fan ying ping jian	1
+反消费	fan xiao fei	1
+反股寡核苷酸	fan gu gua he gan suan	1
+反节庆	fan jie qing	1
+反讽展示	fan feng zhan shi	1
+发声起始时间	fa sheng qi shi shi jian	1
+发展危机	fa zhan wei ji	1
+发展可塑性	fa zhan ke su xing	1
+发展商数	fa zhan shang shu	1
+发展常模	fa zhan chang mo	1
+发展年龄	fa zhan nian ling	1
+发展心理病理学	fa zhan xin li bing li xue	1
+发展样本	fa zhan yang ben	1
+发展社会神经科学	fa zhan she hui shen jing ke xue	1
+发展神经科学	fa zhan shen jing ke xue	1
+发展认知神经科学	fa zhan ren zhi shen jing ke xue	1
+发展阶段理论	fa zhan jie duan li lun	1
+发散型学习风格	fa san xing xue xi feng ge	1
+发现号航天飞机	fa xian hao hang tian fei ji	1
+发现式教学法	fa xian shi jiao xue fa	1
+受体亚型	shou ti ya xing	1
+受体电位	shou ti dian wei	1
+受器细胞	shou qi xi bao	1
+受害者学	shou hai zhe xue	1
+受欢迎利他型儿童	shou huan ying li ta xing er tong	1
+受欢迎反社会型儿童	shou huan ying fan she hui xing er tong	1
+受欢迎型儿童	shou huan ying xing er tong	1
+受试者内设计	shou shi zhe nei she ji	1
+受试者变项	shou shi zhe bian xiang	1
+受试者间设计	shou shi zhe jian she ji	1
+变动时距增强	bian dong shi ju zeng qiang	1
+变动时距增强时制	bian dong shi ju zeng qiang shi zhi	1
+变动时距增强设计	bian dong shi ju zeng qiang she ji	1
+变动比率增强	bian dong bi lv zeng qiang	1
+变动比率增强时制	bian dong bi lv zeng qiang shi zhi	1
+变动比率增强设计	bian dong bi lv zeng qiang she ji	1
+变异数同质性	bian yi shu tong zhi xing	1
+变形语法	bian xing yu fa	1
+变性症	bian xing zheng	1
+变色龙效应	bian se long xiao ying	1
+口味测试	kou wei ce shi	1
+口腔依赖	kou qiang yi lai	1
+口腔性格	kou qiang xing ge	1
+口语传播	kou yu chuan bo	1
+口语记录	kou yu ji lu	1
+口语记录分析	kou yu ji lu fen xi	1
+古典测验理论	gu dian ce yan li lun	1
+古典类别取向	gu dian lei bie qu xiang	1
+古典组织理论	gu dian zu zhi li lun	1
+古巴飞弹危机	gu ba fei dan wei ji	1
+古柯碱使用疾患	gu ke jian shi yong ji huan	1
+古柯碱匿名团体	gu ke jian ni ming tuan ti	1
+古柯碱婴儿	gu ke jian ying er	1
+句法歧异	ju fa qi yi	1
+可信任度	ke xin ren du	1
+可催眠性	ke cui mian xing	1
+可接受价格范围	ke jie shou jia ge fan wei	1
+可支配所得	ke zhi pei suo de	1
+可教育智能不足	ke jiao yu zhi neng bu zu	1
+可渗透建构	ke shen tou jian gou	1
+可渗透性	ke shen tou xing	1
+可渗透性建构	ke shen tou xing jian gou	1
+可类推性	ke lei tui xing	1
+可能性原则	ke neng xing yuan ze	1
+可能的评价来源	ke neng de ping jia lai yuan	1
+可能自我	ke neng zi wo	1
+可解释性线索	ke jie shi xing xian suo	1
+可逆图形	ke ni tu xing	1
+可逆思考	ke ni si kao	1
+史丹福学业技能测验	shi dan fu xue ye ji neng ce yan	1
+史丹福成就测验	shi dan fu cheng jiu ce yan	1
+史楚普干扰	shi chu pu gan rao	1
+史楚普效应	shi chu pu xiao ying	1
+史蒂文斯定律	shi di wen si ding lv	1
+史金纳理论	shi jin na li lun	1
+史金纳箱	shi jin na xiang	1
+右利者	you li zhe	1
+右测大脑半球	you ce da nao ban qiu	1
+司法精神医学	si fa jing shen yi xue	1
+吃食控制的双元假说	chi shi kong zhi de shuang yuan jia shuo	1
+合作动机	he zuo dong ji	1
+合作取向	he zuo qu xiang	1
+合作型游戏	he zuo xing you xi	1
+合成变项指针	he cheng bian xiang zhi zhen	1
+合成效标	he cheng xiao biao	1
+合成镇定剂	he cheng zhen ding ji	1
+同业工会	tong ye gong hui	1
+同侪加害历程	tong chai jia hai li cheng	1
+同侪声誉	tong chai sheng yu	1
+同侪学习	tong chai xue xi	1
+同侪拒绝	tong chai ju jue	1
+同侪接纳	tong chai jie na	1
+同侪提名	tong chai ti ming	1
+同侪衡鉴	tong chai heng jian	1
+同侪评量	tong chai ping liang	1
+同卵双生子	tong luan shuang sheng zi	1
+同情型同理心激发	tong qing xing tong li xin ji fa	1
+同时估计	tong shi gu ji	1
+同时区辩	tong shi qu bian	1
+同时发生的双语	tong shi fa sheng de shuang yu	1
+同时处理	tong shi chu li	1
+同时对比	tong shi dui bi	1
+同时扫描	tong shi sao miao	1
+同构问题	tong gou wen ti	1
+同步化波	tong bu hua bo	1
+同步失认症	tong bu shi ren zheng	1
+同步性雌雄同体	tong bu xing ci xiong tong ti	1
+同源构造	tong yuan gou zao	1
+同理愉悦	tong li yu yue	1
+同理愉悦假说	tong li yu yue jia shuo	1
+同质性团体	tong zhi xing tuan ti	1
+同质性团队	tong zhi xing tuan dui	1
+同质染色体	tong zhi ran se ti	1
+名义变项	ming yi bian xiang	1
+名义团体	ming yi tuan ti	1
+名义团体法	ming yi tuan ti fa	1
+后习俗道德	hou xi su dao de	1
+后大脑动脉	hou da nao dong mai	1
+后效强化	hou xiao qiang hua	1
+后果管理	hou guo guan li	1
+后神经节	hou shen jing jie	1
+后脑部位系统	hou nao bu wei xi tong	1
+后见之明偏误	hou jian zhi ming pian wu	1
+后设认知技巧	hou she ren zhi ji qiao	1
+后设认知记忆	hou she ren zhi ji yi	1
+后设记忆	hou she ji yi	1
+向上社会比较	xiang shang she hui bi jiao	1
+向上调控	xiang shang tiao kong	1
+向下社会比较	xiang xia she hui bi jiao	1
+向内愤怒	xiang nei fen nu	1
+向度分类	xiang du fen lei	1
+向度评估论	xiang du ping gu lun	1
+向度诊断系统	xiang du zhen duan xi tong	1
+否定妄想	fou ding wang xiang	1
+含烟治疗法	han yan zhi liao fa	1
+听力函数	ting li han shu	1
+听力图	ting li tu	1
+听力曲线	ting li qu xian	1
+听力测量	ting li ce liang	1
+听力范围	ting li fan wei	1
+听知觉	ting zhi jue	1
+听觉位置理论	ting jue wei zhi li lun	1
+听觉屏蔽	ting jue ping bi	1
+听觉显示	ting jue xian shi	1
+听觉显示器	ting jue xian shi qi	1
+听觉注意	ting jue zhu yi	1
+听觉皮质	ting jue pi zhi	1
+听觉空间	ting jue kong jian	1
+听觉线索	ting jue xian suo	1
+听觉缓冲器	ting jue huan chong qi	1
+听觉记忆	ting jue ji yi	1
+吲哚胺	yin duo an	1
+吴伟士个人数据表格	wu wei shi ge ren shu ju biao ge	1
+吸吮反射	xi shun fan she	1
+吸吮基模	xi shun ji mo	1
+吸烟者症候群	xi yan zhe zheng hou qun	1
+员工中心的领导者	yuan gong zhong xin de ling dao zhe	1
+员工多元化训练	yuan gong duo yuan hua xun lian	1
+员工甄选	yuan gong zhen xuan	1
+员警心理学	yuan jing xin li xue	1
+周哈里窗	zhou ha li chuang	1
+周年型周期	zhou nian xing zhou qi	1
+周边信号	zhou bian xin hao	1
+味幻觉	wei huan jue	1
+味蕾孔	wei lei kong	1
+味觉分布图	wei jue fen bu tu	1
+味觉受器	wei jue shou qi	1
+味觉四面体	wei jue si mian ti	1
+味觉嫌恶	wei jue xian wu	1
+味觉嫌恶学习	wei jue xian wu xue xi	1
+味觉敏锐度	wei jue min rui du	1
+味觉适应	wei jue shi ying	1
+味道分子	wei dao fen zi	1
+呼吸关联之睡眠性疾患	hu xi guan lian zhi shui mian xing ji huan	1
+呼吸反射	hu xi fan she	1
+呼气酒精浓度测定	hu qi jiu jing nong du ce ding	1
+命名失能症	ming ming shi neng zheng	1
+命题思考	ming ti si kao	1
+命题推理	ming ti tui li	1
+命题理论	ming ti li lun	1
+命题网络模式	ming ti wang luo mo shi	1
+命题表征	ming ti biao zheng	1
+命题记忆	ming ti ji yi	1
+和平心理学	he ping xin li xue	1
+咖啡因使用疾患	ka fei yin shi yong ji huan	1
+咨商心理学	zi shang xin li xue	1
+哀恸团体	ai tong tuan ti	1
+品牌人格	pin pai ren ge	1
+品牌娱乐秀	pin pai yu le xiu	1
+品牌忠诚型决策	pin pai zhong cheng xing jue ce	1
+品牌忠诚度购买	pin pai zhong cheng du gou mai	1
+品牌拟人化	pin pai ni ren hua	1
+品牌杠杆	pin pai gang gan	1
+品牌社群	pin pai she qun	1
+品牌等同	pin pai deng tong	1
+品牌购买决策	pin pai gou mai jue ce	1
+品牌隐敝	pin pai yin bi	1
+哈里森麻醉品法	ha li sen ma zui pin fa	1
+哥伦比亚学派	ge lun bi ya xue pai	1
+唤起程度	huan qi cheng du	1
+商业心理学	shang ye xin li xue	1
+商品化消费者	shang pin hua xiao fei zhe	1
+喂食及饮食障碍症	wei shi ji yin shi zhang ai zheng	1
+善意归因偏误	shan yi gui yin pian wu	1
+嗅觉上皮	xiu jue shang pi	1
+嗅觉显示	xiu jue xian shi	1
+嗅觉显示器	xiu jue xian shi qi	1
+嗅觉皮层	xiu jue pi ceng	1
+嗅觉皮质	xiu jue pi zhi	1
+嗅觉细胞	xiu jue xi bao	1
+嗅觉计	xiu jue ji	1
+嗅觉过敏	xiu jue guo min	1
+嗅觉黏膜	xiu jue nian mo	1
+嘴唇疱疹	zui chun pao zhen	1
+器质性大脑障碍症	qi zhi xing da nao zhang ai zheng	1
+器质性精神障碍症	qi zhi xing jing shen zhang ai zheng	1
+囊切除术	nang qie chu shu	1
+囚犯困境游戏	qiu fan kun jing you xi	1
+四分差	si fen cha	1
+四十亿贫穷人口商机	si shi yi pin qiong ren kou shang ji	1
+四叠体	si die ti	1
+回复正常发育	hui fu zheng chang fa yu	1
+回弹效应	hui tan xiao ying	1
+回归侧向抑制	hui gui ce xiang yi zhi	1
+回归同质假设	hui gui tong zhi jia she	1
+回忆测验	hui yi ce yan	1
+回想回路	hui xiang hui lu	1
+回溯性传输	hui su xing chuan shu	1
+回溯性报告	hui su xing bao gao	1
+回溯性突触	hui su xing tu chu	1
+回溯性记忆	hui su xing ji yi	1
+回路层级分析	hui lu ceng ji fen xi	1
+回避制约学习	hui bi zhi yue xue xi	1
+回避型不安全依附	hui bi xing bu an quan yi fu	1
+回避型不安全焦虑依附	hui bi xing bu an quan jiao lv yi fu	1
+回避型人格违常	hui bi xing ren ge wei chang	1
+回避型焦虑依附	hui bi xing jiao lv yi fu	1
+回避梯度	hui bi ti du	1
+回避目标	hui bi mu biao	1
+回避训练	hui bi xun lian	1
+回馈模式	hui kui mo shi	1
+回馈相关负波	hui kui xiang guan fu bo	1
+回馈网络	hui kui wang luo	1
+因应反应	yin ying fan ying	1
+因应行为	yin ying xing wei	1
+因应量表	yin ying liang biao	1
+因心神丧失而无罪	yin xin shen sang shi er wu zui	1
+因果归因	yin guo gui yin	1
+因果性研究	yin guo xing yan jiu	1
+因果捷思	yin guo jie si	1
+因素矩阵	yin su ju zhen	1
+因素转轴	yin su zhuan zhou	1
+团体一体感	tuan ti yi ti gan	1
+团体不平衡	tuan ti bu ping heng	1
+团体人口统计学	tuan ti ren kou tong ji xue	1
+团体内常模	tuan ti nei chang mo	1
+团体冲突	tuan ti chong tu	1
+团体历程	tuan ti li cheng	1
+团体历程目标	tuan ti li cheng mu biao	1
+团体咨商	tuan ti zi shang	1
+团体失衡	tuan ti shi heng	1
+团体工作专业人员学会	tuan ti gong zuo zhuan ye ren yuan xue hui	1
+团体平衡	tuan ti ping heng	1
+团体形成	tuan ti xing cheng	1
+团体心理学	tuan ti xin li xue	1
+团体感	tuan ti gan	1
+团体支持系统	tuan ti zhi chi xi tong	1
+团体效应	tuan ti xiao ying	1
+团体极化	tuan ti ji hua	1
+团体组成	tuan ti zu cheng	1
+团体结构	tuan ti jie gou	1
+团体维持型领导者	tuan ti wei chi xing ling dao zhe	1
+团体能力测验	tuan ti neng li ce yan	1
+团体表现	tuan ti biao xian	1
+团体规范化	tuan ti gui fan hua	1
+团体解体	tuan ti jie ti	1
+团体认同	tuan ti ren tong	1
+团体训练	tuan ti xun lian	1
+团体选择	tuan ti xuan ze	1
+团体间冲突	tuan ti jian chong tu	1
+团体间接触	tuan ti jian jie chu	1
+团体隐藏图形测验	tuan ti yin cang tu xing ce yan	1
+固定心向	gu ding xin xiang	1
+固定心态	gu ding xin tai	1
+固定效果模式	gu ding xiao guo mo shi	1
+固定时距增强时制	gu ding shi ju zeng qiang shi zhi	1
+固定时距时制	gu ding shi ju shi zhi	1
+固定比率增强时制	gu ding bi lv zeng qiang shi zhi	1
+固定比率时制	gu ding bi lv shi zhi	1
+国际婴儿研究学会	guo ji ying er yan jiu xue hui	1
+国际死因列表	guo ji si yin lie biao	1
+国际消费者组织联盟	guo ji xiao fei zhe zu zhi lian meng	1
+国际疾病分类第十版	guo ji ji bing fen lei di shi ban	1
+国际精神分析协会	guo ji jing shen fen xi xie hui	1
+国际行为发展研究学会	guo ji xing wei fa zhan yan jiu xue hui	1
+图标评等量表	tu biao ping deng liang biao	1
+图片投射法	tu pian tou she fa	1
+图画技术	tu hua ji shu	1
+图画智力测验	tu hua zhi li ce yan	1
+图画深度线索	tu hua shen du xian suo	1
+在地全球化	zai di quan qiu hua	1
+地位特征指针法	di wei te zheng zhi zhen fa	1
+地区性常模	di qu xing chang mo	1
+地区行销	di qu xing xiao	1
+地方行销	di fang xing xiao	1
+地标知识	di biao zhi shi	1
+地理人口统计分析	di li ren kou tong ji fen xi	1
+地理区隔	di li qu ge	1
+场地依赖型	chang di yi lai xing	1
+场地独立型	chang di du li xing	1
+场地论	chang di lun	1
+均衡原则	jun heng yuan ze	1
+坚定的贬抑者	jian ding de bian yi zhe	1
+坚韧性测验	jian ren xing ce yan	1
+垃圾观察法	la ji guan cha fa	1
+城市过度负荷假说	cheng shi guo du fu he jia shuo	1
+基准模型	ji zhun mo xing	1
+基因剔除小鼠	ji yin ti chu xiao shu	1
+基因剔除技术	ji yin ti chu ji shu	1
+基因剔除研究	ji yin ti chu yan jiu	1
+基因印记	ji yin yin ji	1
+基因植入小鼠	ji yin zhi ru xiao shu	1
+基因植入技术	ji yin zhi ru ji shu	1
+基因漂移	ji yin piao yi	1
+基因相似理论	ji yin xiang si li lun	1
+基因表现	ji yin biao xian	1
+基底年龄	ji di nian ling	1
+基本优势	ji ben you shi	1
+基本兴趣量表	ji ben xing qu liang biao	1
+基本冲突	ji ben chong tu	1
+基本劣势	ji ben lie shi	1
+基本劳动人权	ji ben lao dong ren quan	1
+基本层次	ji ben ceng ci	1
+基本工资与薪俸	ji ben gong zi yu xin feng	1
+基本归因偏误	ji ben gui yin pian wu	1
+基本归因谬误	ji ben gui yin miu wu	1
+基本性格量表	ji ben xing ge liang biao	1
+基本敌意	ji ben di yi	1
+基本消息量	ji ben xiao xi liang	1
+基本焦虑	ji ben jiao lv	1
+基本行为库	ji ben xing wei ku	1
+基本语汇假说	ji ben yu hui jia shuo	1
+基本错误	ji ben cuo wu	1
+基本隐喻	ji ben yin yu	1
+基模处理	ji mo chu li	1
+基模理论	ji mo li lun	1
+基础主义理论	ji chu zhu yi li lun	1
+基础作息周期	ji chu zuo xi zhou qi	1
+基频遗漏效应	ji pin yi lou xiao ying	1
+增强价值	zeng qiang jia zhi	1
+增强刺激	zeng qiang ci ji	1
+增强原则	zeng qiang yuan ze	1
+增强对比	zeng qiang dui bi	1
+增强时制	zeng qiang shi zhi	1
+增益作用	zeng yi zuo yong	1
+声压水准	sheng ya shui zhun	1
+声音线索	sheng yin xian suo	1
+声音阴影	sheng yin yin ying	1
+处理层次	chu li ceng ci	1
+复健心理学	fu jian xin li xue	1
+复原的记忆	fu yuan de ji yi	1
+复古品牌	fu gu pin pai	1
+复合音	fu he yin	1
+复杂决策	fu za jue ce	1
+复杂型部份性癫痫	fu za xing bu fen xing dian xian	1
+复杂学习	fu za xue xi	1
+复杂性冲突	fu za xing chong tu	1
+复杂性派生理论	fu za xing pai sheng li lun	1
+复杂性研究	fu za xing yan jiu	1
+复杂细胞	fu za xi bao	1
+复案评估	fu an ping gu	1
+复现干扰	fu xian gan rao	1
+复诵策略	fu song ce lve	1
+夏蓬特错觉	xia peng te cuo jue	1
+外侧下视丘症侯群	wai ce xia shi qiu zheng hou qun	1
+外化性问题	wai hua xing wen ti	1
+外化行为障碍症	wai hua xing wei zhang ai zheng	1
+外向人格	wai xiang ren ge	1
+外向基模	wai xiang ji mo	1
+外向爆发层	wai xiang bao fa ceng	1
+外因性忧郁症	wai yin xing you yu zheng	1
+外因性朝向注意	wai yin xing chao xiang zhu yi	1
+外因性肥胖症	wai yin xing fei pang zheng	1
+外因线索	wai yin xian suo	1
+外团体	wai tuan ti	1
+外团体同质性偏误	wai tuan ti tong zhi xing pian wu	1
+外团体同质性效应	wai tuan ti tong zhi xing xiao ying	1
+外在导向	wai zai dao xiang	1
+外在归因	wai zai gui yin	1
+外在酬赏	wai zai chou shang	1
+外感受性	wai gan shou xing	1
+外旋神经	wai xuan shen jing	1
+外旋神经核	wai xuan shen jing he	1
+外显学习	wai xian xue xi	1
+外显性需求	wai xian xing xu qiu	1
+外显攻击	wai xian gong ji	1
+外显行为	wai xian xing wei	1
+外毛细胞	wai mao xi bao	1
+外派前训练	wai pai qian xun lian	1
+外系统	wai xi tong	1
+外细胞口渴	wai xi bao kou ke	1
+外衍变项	wai yan bian xiang	1
+外衍意义	wai yan yi yi	1
+外部劳动力市场	wai bu lao dong li shi chang	1
+外部参考价格	wai bu can kao jia ge	1
+外部变革代理人	wai bu bian ge dai li ren	1
+外部收集	wai bu shou ji	1
+外部社会动机	wai bu she hui dong ji	1
+外部适应	wai bu shi ying	1
+外部验证	wai bu yan zheng	1
+多元劳动力	duo yuan lao dong li	1
+多元性向测验	duo yuan xing xiang ce yan	1
+多元性向测验组合	duo yuan xing xiang ce yan zu he	1
+多元文化咨商	duo yuan wen hua zi shang	1
+多元文化测验	duo yuan wen hua ce yan	1
+多元文化的应用	duo yuan wen hua de ying yong	1
+多元文化能力	duo yuan wen hua neng li	1
+多元智力	duo yuan zhi li	1
+多元智力论	duo yuan zhi li lun	1
+多元系统治疗	duo yuan xi tong zhi liao	1
+多功能显示器	duo gong neng xian shi qi	1
+多发性梗塞痴呆	duo fa xing geng se chi dai	1
+多变量变异数分析	duo bian liang bian yi shu fen xi	1
+多变量统计	duo bian liang tong ji	1
+多变项复回归分析	duo bian xiang fu hui gui fen xi	1
+多向度焦虑理论	duo xiang du jiao lv li lun	1
+多向度试题反应模式	duo xiang du shi ti fan ying mo shi	1
+多因数变异数分析	duo yin shu bian yi shu fen xi	1
+多因数实验	duo yin shu shi yan	1
+多因数设计	duo yin shu she ji	1
+多基因心理病理学	duo ji yin xin li bing li xue	1
+多层次分析	duo ceng ci fen xi	1
+多层次模式	duo ceng ci mo shi	1
+多层次研究	duo ceng ci yan jiu	1
+多巴胺假说	duo ba an jia shuo	1
+多巴胺理论	duo ba an li lun	1
+多巴胺系统	duo ba an xi tong	1
+多巴胺路径	duo ba an lu jing	1
+多感官知觉	duo gan guan zhi jue	1
+多数人的影响	duo shu ren de ying xiang	1
+多数人的无知	duo shu ren de wu zhi	1
+多种药物滥用	duo zhong yao wu lan yong	1
+多类型感受器	duo lei xing gan shou qi	1
+多轴分类系统	duo zhou fen lei xi tong	1
+多边图	duo bian tu	1
+多重因素领导问卷	duo chong yin su ling dao wen juan	1
+多重属性模式	duo chong shu xing mo shi	1
+多重性伴侣	duo chong xing ban lv	1
+多阶段决策	duo jie duan jue ce	1
+多面向自我	duo mian xiang zi wo	1
+多频道睡眠记录	duo pin dao shui mian ji lu	1
+夜间肌阵挛	ye jian ji zhen luan	1
+大发作型癫痫	da fa zuo xing dian xian	1
+大型品牌	da xing pin pai	1
+大小错觉	da xiao cuo jue	1
+大气透视	da qi tou shi	1
+大脑不对称性	da nao bu dui chen xing	1
+大脑前部系统	da nao qian bu xi tong	1
+大脑历程	da nao li cheng	1
+大脑可塑性	da nao ke su xing	1
+大脑导水管	da nao dao shui guan	1
+大脑皮质联合区	da nao pi zhi lian he qu	1
+大脑衍生神经滋养因子	da nao yan sheng shen jing zi yang yin zi	1
+大量生产技术	da liang sheng chan ji shu	1
+大量行销	da liang xing xiao	1
+大麻受体	da ma shou ti	1
+大麻受体第一型	da ma shou ti di yi xing	1
+大麻受体第二型	da ma shou ti di er xing	1
+大麻受纳器	da ma shou na qi	1
+太空心理学	tai kong xin li xue	1
+太阳导航	tai yang dao hang	1
+失功能	shi gong neng	1
+失功能态度量表	shi gong neng tai du liang biao	1
+失张性癫痫发作	shi zhang xing dian xian fa zuo	1
+失忆性疾患	shi yi xing ji huan	1
+失现实感障碍症	shi xian shi gan zhang ai zheng	1
+失神状态	shi shen zhuang tai	1
+失败恐惧	shi bai kong ju	1
+失败认同	shi bai ren tong	1
+头部关联传递函数	tou bu guan lian chuan di han shu	1
+夸大妄想	kua da wang xiang	1
+奇偶问题学习	ji ou wen ti xue xi	1
+奇迹提问法	qi ji ti wen fa	1
+奖励性薪酬	jiang li xing xin chou	1
+奖赏梯度	jiang shang ti du	1
+奥康诺手指灵巧测验	ao kang nuo shou zhi ling qiao ce yan	1
+女性主义心理学	nv xing zhu yi xin li xue	1
+女性主义心理治疗	nv xing zhu yi xin li zhi liao	1
+女性主义论	nv xing zhu yi lun	1
+女性心理学	nv xing xin li xue	1
+女性高潮疾患	nv xing gao chao ji huan	1
+好心情效果	hao xin qing xiao guo	1
+妄想型失智	wang xiang xing shi zhi	1
+妄想型精神病	wang xiang xing jing shen bing	1
+妄想状态	wang xiang zhuang tai	1
+威尔卡森符号等级检定	wei er ka sen fu hao deng ji jian ding	1
+威斯康辛卡片分类测验	wei si kang xin ka pian fen lei ce yan	1
+威权专制型父母	wei quan zhuan zhi xing fu mu	1
+威胁指数	wei xie zhi shu	1
+威胁自尊模式	wei xie zi zun mo shi	1
+娇宠的教养方式	jiao chong de jiao yang fang shi	1
+婴儿干瘦症	ying er gan shou zheng	1
+婴儿日志	ying er ri zhi	1
+婴儿猝死症候群	ying er cu si zheng hou qun	1
+婴儿经验失忆	ying er jing yan shi yi	1
+媒体心理学	mei ti xin li xue	1
+媒体暴力	mei ti bao li	1
+媒体模仿学习	mei ti mo fang xue xi	1
+媒体涉入	mei ti she ru	1
+媒体策略	mei ti ce lve	1
+嫉妒妄想	ji du wang xiang	1
+嫌恶制约	xian wu zhi yue	1
+嫌恶制约法	xian wu zhi yue fa	1
+嫌恶学习	xian wu xue xi	1
+嫌恶治疗法	xian wu zhi liao fa	1
+孕卵期	yun luan qi	1
+字体失读症	zi ti shi du zheng	1
+字形解体	zi xing jie ti	1
+字形餍足	zi xing yan zu	1
+字母拼读取向	zi mu pin du qu xiang	1
+字词联想	zi ci lian xiang	1
+字词联想测验	zi ci lian xiang ce yan	1
+字钩法	zi gou fa	1
+存在主义取向	cun zai zhu yi qu xiang	1
+存在主义研究	cun zai zhu yi yan jiu	1
+存在动机	cun zai dong ji	1
+存在取向	cun zai qu xiang	1
+存在导向	cun zai dao xiang	1
+存在性焦虑	cun zai xing jiao lv	1
+存在的爱	cun zai de ai	1
+存在的罪恶感	cun zai de zui e gan	1
+存在的虚无	cun zai de xu wu	1
+存在边缘	cun zai bian yuan	1
+存活分析	cun huo fen xi	1
+季节性双极型疾患	ji jie xing shuang ji xing ji huan	1
+季节性忧郁症	ji jie xing you yu zheng	1
+孤儿受体	gu er shou ti	1
+孤独量表	gu du liang biao	1
+学业性向	xue ye xing xiang	1
+学业潜力测验	xue ye qian li ce yan	1
+学习准备度	xue xi zhun bei du	1
+学习困境	xue xi kun jing	1
+学习心向	xue xi xin xiang	1
+学习系数	xue xi xi shu	1
+学习结果型成就动机	xue xi jie guo xing cheng jiu dong ji	1
+学习结果阶层	xue xi jie guo jie ceng	1
+学习者社群	xue xi zhe she qun	1
+学习观点的理论	xue xi guan dian de li lun	1
+学校心理学	xue xiao xin li xue	1
+学校本位介入策略	xue xiao ben wei jie ru ce lve	1
+学生中心教学	xue sheng zhong xin jiao xue	1
+学生小组成就区分法	xue sheng xiao zu cheng jiu qu fen fa	1
+安全堡垒行为	an quan bao lei xing wei	1
+安全行为	an quan xing wei	1
+安全训练	an quan xun lian	1
+安慰剂控制	an wei ji kong zhi	1
+安置性评量	an zhi xing ping liang	1
+安置阶段	an zhi jie duan	1
+安逸型小孩	an yi xing xiao hai	1
+安逸型气质	an yi xing qi zhi	1
+安非他命使用疾患	an fei ta ming shi yong ji huan	1
+安非他命精神病	an fei ta ming jing shen bing	1
+完全正相关	wan quan zheng xiang guan	1
+完全负相关	wan quan fu xiang guan	1
+完全随机设计	wan quan sui ji she ji	1
+完场程序	wan chang cheng xu	1
+完形组织法则	wan xing zu zhi fa ze	1
+完美之爱	wan mei zhi ai	1
+宗教心理学	zong jiao xin li xue	1
+官僚式领导	guan liao shi ling dao	1
+定义性特征	ding yi xing te zheng	1
+定值刺激法	ding zhi ci ji fa	1
+定向力障碍	ding xiang li zhang ai	1
+定向化	ding xiang hua	1
+定向反应	ding xiang fan ying	1
+定向时期	ding xiang shi qi	1
+定向知觉	ding xiang zhi jue	1
+定向调节	ding xiang tiao jie	1
+定型化消费行为	ding xing hua xiao fei xing wei	1
+定点突变	ding dian tu bian	1
+定程序思考	ding cheng xu si kao	1
+定锚捷思法	ding mao jie si fa	1
+定锚效应	ding mao xiao ying	1
+定锚测验	ding mao ce yan	1
+定锚点	ding mao dian	1
+实体风险	shi ti feng xian	1
+实作法	shi zuo fa	1
+实作评量	shi zuo ping liang	1
+实务显著性	shi wu xian zhu xing	1
+实境去敏感化	shi jing qu min gan hua	1
+实境曝露法	shi jing pu lu fa	1
+实征性知识	shi zheng xing zhi shi	1
+实征性研究	shi zheng xing yan jiu	1
+实征效标计分法	shi zheng xiao biao ji fen fa	1
+实征研究	shi zheng yan jiu	1
+实征证据	shi zheng zheng ju	1
+实现倾向	shi xian qing xiang	1
+实用推理基模	shi yong tui li ji mo	1
+实用智力	shi yong zhi li	1
+实用法则	shi yong fa ze	1
+实际领袖	shi ji ling xiu	1
+实验发展心理学	shi yan fa zhan xin li xue	1
+实验同谋	shi yan tong mou	1
+实验室实验法	shi yan shi shi yan fa	1
+实验情境	shi yan qing jing	1
+实验控制	shi yan kong zhi	1
+实验操弄	shi yan cao nong	1
+实验真实性	shi yan zhen shi xing	1
+实验研究法	shi yan yan jiu fa	1
+实验神经心理学	shi yan shen jing xin li xue	1
+实验者偏误	shi yan zhe pian wu	1
+实验者效应	shi yan zhe xiao ying	1
+实验者预期效果	shi yan zhe yu qi xiao guo	1
+实验误差率	shi yan wu cha lv	1
+审慎性消费者行为	shen shen xing xiao fei zhe xing wei	1
+审讯方法	shen xun fang fa	1
+客位观点	ke wei guan dian	1
+客体关系理论	ke ti guan xi li lun	1
+客体同化现象	ke ti tong hua xian xiang	1
+客体我	ke ti wo	1
+客体表征	ke ti biao zheng	1
+客观式测验数据	ke guan shi ce yan shu ju	1
+客观时间	ke guan shi jian	1
+宣泄法	xuan xie fa	1
+家庭信念系统	jia ting xin nian xi tong	1
+家庭图	jia ting tu	1
+家庭基模	jia ting ji mo	1
+家庭心理学	jia ting xin li xue	1
+家庭星座	jia ting xing zuo	1
+家庭次系统	jia ting ci xi tong	1
+家庭环境观察量表	jia ting huan jing guan cha liang biao	1
+家庭留置样本	jia ting liu zhi yang ben	1
+家庭重塑	jia ting chong su	1
+家庭雕塑	jia ting diao su	1
+家族图	jia zu tu	1
+家族相似性	jia zu xiang si xing	1
+家长式领导	jia zhang shi ling dao	1
+宽的分类者	kuan de fen lei zhe	1
+宿命型	su ming xing	1
+密集式个案管理模式	mi ji shi ge an guan li mo shi	1
+察觉时间	cha jue shi jian	1
+寡树突胶细胞	gua shu tu jiao xi bao	1
+对人的正向偏误	dui ren de zheng xiang pian wu	1
+对他人的基模	dui ta ren de ji mo	1
+对他人的归因	dui ta ren de gui yin	1
+对偶基因	dui ou ji yin	1
+对应偏误	dui ying pian wu	1
+对应推论	dui ying tui lun	1
+对应推论理论	dui ying tui lun li lun	1
+对应问题	dui ying wen ti	1
+对抗人群	dui kang ren qun	1
+对抗平衡	dui kang ping heng	1
+对抗平衡设计	dui kang ping heng she ji	1
+对数定律	dui shu ding lv	1
+对数线性模式	dui shu xian xing mo shi	1
+对数转换	dui shu zhuan huan	1
+对比敏锐度	dui bi min rui du	1
+对比链接	dui bi lian jie	1
+对称性捷思法	dui chen xing jie si fa	1
+对立原则	dui li yuan ze	1
+对策偏移	dui ce pian yi	1
+对组关系	dui zu guan xi	1
+对身体不满意	dui shen ti bu man yi	1
+寻求再保证	xun qiu zai bao zheng	1
+寻求变化型决策	xun qiu bian hua xing jue ce	1
+导水管周边灰质	dao shui guan zhou bian hui zhi	1
+封闭回路控制机制	feng bi hui lu kong zhi ji zhi	1
+封闭性团体	feng bi xing tuan ti	1
+尊严死法案	zun yan si fa an	1
+小样本捷思	xiao yang ben jie si	1
+小细胞层	xiao xi bao ceng	1
+小脑皮质	xiao nao pi zhi	1
+少数人的团体	shao shu ren de tuan ti	1
+少数人的影响	shao shu ren de ying xiang	1
+尝试消费理论	chang shi xiao fei li lun	1
+尝试理论	chang shi li lun	1
+就业安置系统	jiu ye an zhi xi tong	1
+尺骨抓握	chi gu zhua wo	1
+尼古丁替代治疗法	ni gu ding ti dai zhi liao fa	1
+局部优先效果	ju bu you xian xiao guo	1
+局部性猝发癫痫	ju bu xing cu fa dian xian	1
+局部独立性	ju bu du li xing	1
+局部脑代谢率	ju bu nao dai xie lv	1
+局部行为	ju bu xing wei	1
+展演性语言行动	zhan yan xing yu yan xing dong	1
+展现目标	zhan xian mu biao	1
+属性价值环链模式	shu xing jia zhi huan lian mo shi	1
+属性变项	shu xing bian xiang	1
+属性拟人化	shu xing ni ren hua	1
+属性衡量	shu xing heng liang	1
+属灵心理学	shu ling xin li xue	1
+山葵过氧化酶	shan kui guo yang hua mei	1
+工业与组织心理学	gong ye yu zu zhi xin li xue	1
+工业关系	gong ye guan xi	1
+工业社会心理学	gong ye she hui xin li xue	1
+工作专精化	gong zuo zhuan jing hua	1
+工作同盟	gong zuo tong meng	1
+工作场所设计	gong zuo chang suo she ji	1
+工作技能过时	gong zuo ji neng guo shi	1
+工作投入理论	gong zuo tou ru li lun	1
+工作样本	gong zuo yang ben	1
+工作特性模式	gong zuo te xing mo shi	1
+工作过度负荷	gong zuo guo du fu he	1
+工作退缩	gong zuo tui suo	1
+工具性价值观	gong ju xing jia zhi guan	1
+工具性依赖	gong ju xing yi lai	1
+工具性功能	gong ju xing gong neng	1
+工具性攻击	gong ju xing gong ji	1
+左侧大脑半球	zuo ce da nao ban qiu	1
+左利者	zuo li zhe	1
+左右脑功能分化观点	zuo you nao gong neng fen hua guan dian	1
+巧合相似	qiao he xiang si	1
+巨大细胞层	ju da xi bao ceng	1
+差别计件制	cha bie ji jian zhi	1
+差异化行销	cha yi hua xing xiao	1
+差异显著性检定	cha yi xian zhu xing jian ding	1
+差异阈	cha yi yu	1
+巴南效应	ba nan xiao ying	1
+巴比妥盐	ba bi tuo yan	1
+巴氏反射	ba shi fan she	1
+市场信念捷思	shi chang xin nian jie si	1
+市场行家	shi chang hang jia	1
+布洛卡失语症	bu luo ka shi yu zheng	1
+布罗斯心理测验研究所	bu luo si xin li ce yan yan jiu suo	1
+布鲁斯效应	bu lu si xiao ying	1
+布鲁纳教学原则	bu lu na jiao xue yuan ze	1
+师徒式训练	shi tu shi xun lian	1
+带通滤波	dai tong lv bo	1
+常态性检定	chang tai xing jian ding	1
+常模分数	chang mo fen shu	1
+常模参照	chang mo can zhao	1
+常模参照评量	chang mo can zhao ping liang	1
+常模成果目标	chang mo cheng guo mu biao	1
+常模成果逃避目标	chang mo cheng guo tao bi mu biao	1
+常模样本	chang mo yang ben	1
+常模能力目标	chang mo neng li mu biao	1
+常模能力逃避目标	chang mo neng li tao bi mu biao	1
+平均模式	ping jun mo shi	1
+平均误差法	ping jun wu cha fa	1
+平民创新者	ping min chuang xin zhe	1
+平缓运动	ping huan yun dong	1
+平行分散处理模式	ping xing fen san chu li mo shi	1
+平行型游戏	ping xing xing you xi	1
+平行处理历程	ping xing chu li li cheng	1
+平行复本	ping xing fu ben	1
+平行扫描	ping xing sao miao	1
+平行测验	ping xing ce yan	1
+年级当量	nian ji dang liang	1
+年龄世代	nian ling shi dai	1
+年龄当量	nian ling dang liang	1
+年龄效应	nian ling xiao ying	1
+年龄次文化	nian ling ci wen hua	1
+年龄离差分数	nian ling li cha fen shu	1
+幸存者症候群	xing cun zhe zheng hou qun	1
+幸存者罪恶感	xing cun zhe zui e gan	1
+幻想技术	huan xiang ji shu	1
+幼儿蛋白质缺乏症	you er dan bai zhi que fa zheng	1
+幽默诉求	you mo su qiu	1
+广告共鸣	guang gao gong ming	1
+广告前测	guang gao qian ce	1
+广告态度模式	guang gao tai du mo shi	1
+广告涉入	guang gao she ru	1
+广告疲乏	guang gao pi fa	1
+广泛失忆症	guang fan shi yi zheng	1
+广泛失语症	guang fan shi yu zheng	1
+广泛性焦虑疾患	guang fan xing jiao lv ji huan	1
+广泛性社会畏惧症	guang fan xing she hui wei ju zheng	1
+广泛性问题解决	guang fan xing wen ti jie jue	1
+库德一般兴趣量表	ku de yi ban xing qu liang biao	1
+应征者背景调查	ying zheng zhe bei jing diao cha	1
+应用发展心理学	ying yong fa zhan xin li xue	1
+应用实验心理学	ying yong shi yan xin li xue	1
+应用社会心理学	ying yong she hui xin li xue	1
+应用行为分析	ying yong xing wei fen xi	1
+庞氏错觉	pang shi cuo jue	1
+庶民心理学	shu min xin li xue	1
+延伸自我	yan shen zi wo	1
+延宕制约	yan dang zhi yue	1
+延宕增强	yan dang zeng qiang	1
+延宕式比对作业	yan dang shi bi dui zuo ye	1
+延宕模仿	yan dang mo fang	1
+延迟分享制	yan chi fen xiang zhi	1
+延迟型失眠	yan chi xing shi mian	1
+建构主义学习论	jian gou zhu yi xue xi lun	1
+建构历程	jian gou li cheng	1
+建构反应测验	jian gou fan ying ce yan	1
+建构型游戏	jian gou xing you xi	1
+建构多元性	jian gou duo yuan xing	1
+建构式教室	jian gou shi jiao shi	1
+建构性知觉	jian gou xing zhi jue	1
+建构性记忆	jian gou xing ji yi	1
+建构推论	jian gou tui lun	1
+建议性冲动购买	jian yi xing chong dong gou mai	1
+建设性面质	jian she xing mian zhi	1
+开放式团体	kai fang shi tuan ti	1
+异分散性	yi fen san xing	1
+异卵双生子	yi luan shuang sheng zi	1
+异型配子	yi xing pei zi	1
+异装症	yi zhuang zheng	1
+异质性团体	yi zhi xing tuan ti	1
+异质性团队	yi zhi xing tuan dui	1
+异质染色体	yi zhi ran se ti	1
+弓形神经束	gong xing shen jing shu	1
+引发的交互作用	yin fa de jiao hu zuo yong	1
+引导式参与	yin dao shi can yu	1
+引导式幻想	yin dao shi huan xiang	1
+引导式心像法	yin dao shi xin xiang fa	1
+引导式想像结构化演练	yin dao shi xiang xiang jie gou hua yan lian	1
+引导式精熟	yin dao shi jing shu	1
+引导性思考	yin dao xing si kao	1
+弗林效应	fu lin xiao ying	1
+张力感受器	zhang li gan shou qi	1
+弹性全球化	tan xing quan qiu hua	1
+强制性交	qiang zhi xing jiao	1
+强制性门诊治疗	qiang zhi xing men zhen zhi liao	1
+强化性支持治疗法	qiang hua xing zhi chi zhi liao fa	1
+强奸迷思	qiang jian mi si	1
+强暴迷思	qiang bao mi si	1
+强迫型人格疾患	qiang po xing ren ge ji huan	1
+强迫性人格违常	qiang po xing ren ge wei chang	1
+强迫性思考	qiang po xing si kao	1
+强迫性消费	qiang po xing xiao fei	1
+强迫性精神官能症	qiang po xing jing shen guan neng zheng	1
+强迫症及相关障碍症	qiang po zheng ji xiang guan zhang ai zheng	1
+强迫自白	qiang po zi bai	1
+强迫进食	qiang po jin shi	1
+强迫选择	qiang po xuan ze	1
+强迫选择形式	qiang po xuan ze xing shi	1
+强迫选择测验	qiang po xuan ze ce yan	1
+归因偏误	gui yin pian wu	1
+归因共变原则	gui yin gong bian yuan ze	1
+归因历程	gui yin li cheng	1
+归因型态问卷	gui yin xing tai wen juan	1
+归因模式	gui yin mo shi	1
+归属学习	gui shu xue xi	1
+归属需求	gui shu xu qiu	1
+归巢族	gui chao zu	1
+当事人中心治疗法	dang shi ren zhong xin zhi liao fa	1
+当期分享制	dang qi fen xiang zhi	1
+形优效果	xing you xiao guo	1
+形容词检核表	xing rong ci jian he biao	1
+形式思考障碍	xing shi si kao zhang ai	1
+形式运思	xing shi yun si	1
+形式运思阶段	xing shi yun si jie duan	1
+形成性模式	xing cheng xing mo shi	1
+形状恒常性	xing zhuang heng chang xing	1
+形状知觉	xing zhuang zhi jue	1
+形素音素转换	xing su yin su zhuan huan	1
+形象表征阶段	xing xiang biao zheng jie duan	1
+彩色图形推理测验	cai se tu xing tui li ce yan	1
+影动错觉	ying dong cuo jue	1
+影响策略	ying xiang ce lve	1
+影响轮	ying xiang lun	1
+征信查核	zheng xin cha he	1
+得失理论	de shi li lun	1
+循环反应	xun huan fan ying	1
+循环式问句	xun huan shi wen ju	1
+循环性因果	xun huan xing yin guo	1
+循环性情感疾患	xun huan xing qing gan ji huan	1
+微胶细胞	wei jiao xi bao	1
+微观分析研究	wei guan fen xi yan jiu	1
+微量注射	wei liang zhu she	1
+德尔塔波	de er ta bo	1
+心像介入	xin xiang jie ru	1
+心像旋转	xin xiang xuan zhuan	1
+心因性失忆症	xin yin xing shi yi zheng	1
+心因性障碍症	xin yin xing zhang ai zheng	1
+心因性需求	xin yin xing xu qiu	1
+心情感染	xin qing gan ran	1
+心情维持假说	xin qing wei chi jia shuo	1
+心搏过缓	xin bo guo huan	1
+心智发展迟缓	xin zhi fa zhan chi huan	1
+心智能力测验	xin zhi neng li ce yan	1
+心智表现	xin zhi biao xian	1
+心灵决定论	xin ling jue ding lun	1
+心灵理论	xin ling li lun	1
+心理传记	xin li zhuan ji	1
+心理兼容性	xin li jian rong xing	1
+心理刺激药物	xin li ci ji yao wu	1
+心理动作发展指数	xin li dong zuo fa zhan zhi shu	1
+心理动作性激躁	xin li dong zuo xing ji zao	1
+心理动作性迟缓	xin li dong zuo xing chi huan	1
+心理动力治疗	xin li dong li zhi liao	1
+心理区隔	xin li qu ge	1
+心理卫士	xin li wei shi	1
+心理历史分析	xin li li shi fen xi	1
+心理场域	xin li chang yu	1
+心理帐户	xin li zhang hu	1
+心理急救	xin li ji jiu	1
+心理性依赖	xin li xing yi lai	1
+心理抗拒	xin li kang ju	1
+心理捷径	xin li jie jing	1
+心理描述法	xin li miao shu fa	1
+心理教育取向	xin li jiao yu qu xiang	1
+心理时间	xin li shi jian	1
+心理模块	xin li mo kuai	1
+心理活动药物	xin li huo dong yao wu	1
+心理测量年鉴	xin li ce liang nian jian	1
+心理物理函数	xin li wu li han shu	1
+心理物理学	xin li wu li xue	1
+心理物理方法	xin li wu li fang fa	1
+心理物理量表	xin li wu li liang biao	1
+心理现象结构	xin li xian xiang jie gou	1
+心理生态学	xin li sheng tai xue	1
+心理疾患名词辞典	xin li ji huan ming ci ci dian	1
+心理疾患的病程	xin li ji huan de bing cheng	1
+心理病态	xin li bing tai	1
+心理病态倾向	xin li bing tai qing xiang	1
+心理社会剥夺	xin li she hui bo duo	1
+心理社会危机	xin li she hui wei ji	1
+心理社会压力	xin li she hui ya li	1
+心理社会发展阶段	xin li she hui fa zhan jie duan	1
+心理社会性侏儒症	xin li she hui xing zhu ru zheng	1
+心理社会理论	xin li she hui li lun	1
+心理社会阶段	xin li she hui jie duan	1
+心理神经肌肉理论	xin li shen jing ji rou li lun	1
+心理科学学会	xin li ke xue xue hui	1
+心理类型	xin li lei xing	1
+心理药物学	xin li yao wu xue	1
+心理衡鉴	xin li heng jian	1
+心理计量取向	xin li ji liang qu xiang	1
+心理计量学	xin li ji liang xue	1
+心理语言商数	xin li yu yan shang shu	1
+心理语言学	xin li yu yan xue	1
+心理语言学家	xin li yu yan xue jia	1
+心理运作模式	xin li yun zuo mo shi	1
+心理运动能力	xin li yun dong neng li	1
+心理风险	xin li feng xian	1
+心理黄金比率	xin li huang jin bi lv	1
+心电图测量技术	xin dian tu ce liang ji shu	1
+心胸封闭	xin xiong feng bi	1
+心跳侦测器	xin tiao zhen ce qi	1
+心跳反应性	xin tiao fan ying xing	1
+心跳变异性	xin tiao bian yi xing	1
+心身关系	xin shen guan xi	1
+心身症	xin shen zheng	1
+忠实等待	zhong shi deng dai	1
+忧郁基模	you yu ji mo	1
+忧郁性的解释风格	you yu xing de jie shi feng ge	1
+忧郁性精神官能症	you yu xing jing shen guan neng zheng	1
+忧郁情感性疾患	you yu qing gan xing ji huan	1
+忧郁情结	you yu qing jie	1
+忧郁症状	you yu zheng zhuang	1
+忧郁认知三角	you yu ren zhi san jiao	1
+忧郁躁狂混合发作	you yu zao kuang hun he fa zuo	1
+快克古柯碱	kuai ke gu ke jian	1
+快速吐烟治疗法	kuai su tu yan zhi liao fa	1
+快速吸烟治疗法	kuai su xi yan zhi liao fa	1
+快速收缩肌纤维	kuai su shou suo ji xian wei	1
+快速消退	kuai su xiao tui	1
+怀特效应	huai te xiao ying	1
+态度分歧行为	tai du fen qi xing wei	1
+态度功能	tai du gong neng	1
+态度强度	tai du qiang du	1
+态度形成	tai du xing cheng	1
+态度测量	tai du ce liang	1
+态度理论	tai du li lun	1
+态度调整	tai du tiao zheng	1
+态度调查	tai du diao cha	1
+态度阶层效应	tai du jie ceng xiao ying	1
+怕中怕假说	pa zhong pa jia shuo	1
+思想联想裂解	si xiang lian xiang lie jie	1
+思想链接松散	si xiang lian jie song san	1
+思想链接裂解	si xiang lian jie lie jie	1
+思维仿真	si wei fang zhen	1
+思维控制训练	si wei kong zhi xun lian	1
+思考内容贫乏	si kao nei rong pin fa	1
+思考历程	si kao li cheng	1
+思考抑制	si kao yi zhi	1
+急性住院病人团体	ji xing zhu yuan bing ren tuan ti	1
+急性创伤后压力疾患	ji xing chuang shang hou ya li ji huan	1
+急性压力反应	ji xing ya li fan ying	1
+急性心因反应	ji xing xin yin fan ying	1
+急性脊髓前灰白质炎	ji xing ji sui qian hui bai zhi yan	1
+急遽戒断症状	ji ju jie duan zheng zhuang	1
+急需劳动力	ji xu lao dong li	1
+性交配闭锁	xing jiao pei bi suo	1
+性侵加害者	xing qin jia hai zhe	1
+性偏好症	xing pian hao zheng	1
+性偏差	xing pian cha	1
+性兴奋期	xing xing fen qi	1
+性别一致性	xing bie yi zhi xing	1
+性别不安	xing bie bu an	1
+性别中心理论	xing bie zhong xin li lun	1
+性别主义	xing bie zhu yi	1
+性别保留概念	xing bie bao liu gai nian	1
+性别偏误	xing bie pian wu	1
+性别刻板印象威胁	xing bie ke ban yin xiang wei xie	1
+性别刻板印象弹性	xing bie ke ban yin xiang tan xing	1
+性别发展	xing bie fa zhan	1
+性别合宜行为	xing bie he yi xing wei	1
+性别基模	xing bie ji mo	1
+性别基模论	xing bie ji mo lun	1
+性别守恒概念	xing bie shou heng gai nian	1
+性别工资差异	xing bie gong zi cha yi	1
+性别异形性	xing bie yi xing xing	1
+性别形成	xing bie xing cheng	1
+性别心理学	xing bie xin li xue	1
+性别意识敏感	xing bie yi shi min gan	1
+性别意识敏感度	xing bie yi shi min gan du	1
+性别标签	xing bie biao qian	1
+性别稳定性	xing bie wen ding xing	1
+性别类型化	xing bie lei xing hua	1
+性别角色信念	xing bie jue se xin nian	1
+性别角色建构测验	xing bie jue se jian gou ce yan	1
+性别认同疾患	xing bie ren tong ji huan	1
+性别配合行为	xing bie pei he xing wei	1
+性别重建手术	xing bie chong jian shou shu	1
+性别隔离	xing bie ge li	1
+性反应周期	xing fan ying zhou qi	1
+性器期性格	xing qi qi xing ge	1
+性器雌雄难辨	xing qi ci xiong nan bian	1
+性嫉妒	xing ji du	1
+性心理发展	xing xin li fa zhan	1
+性心理发展阶段	xing xin li fa zhan jie duan	1
+性格动机	xing ge dong ji	1
+性欲之爱	xing yu zhi ai	1
+性欲望不足疾患	xing yu wang bu zu ji huan	1
+性激素的建构效应	xing ji su de jian gou xiao ying	1
+性物化	xing wu hua	1
+性类固醇	xing lei gu chun	1
+性联基因	xing lian ji yin	1
+性联染色体疾患	xing lian ran se ti ji huan	1
+性能预期	xing neng yu qi	1
+性腺切除术	xing xian qie chu shu	1
+性自我基模量表	xing zi wo ji mo liang biao	1
+性虐待症	xing nve dai zheng	1
+性解剖	xing jie pou	1
+性诉求	xing su qiu	1
+性驱力	xing qu li	1
+性高潮期	xing gao chao qi	1
+性高潮疾患	xing gao chao ji huan	1
+总平均数	zong ping jun shu	1
+总平方和	zong ping fang he	1
+总结性评量	zong jie xing ping liang	1
+恋兽症	lian shou zheng	1
+恋子情结	lian zi qing jie	1
+恐同性恋症	kong tong xing lian zheng	1
+恐惧制约	kong ju zhi yue	1
+恐惧回路	kong ju hui lu	1
+恐惧层	kong ju ceng	1
+恐惧管理理论	kong ju guan li li lun	1
+恐惧自由	kong ju zi you	1
+恐惧表现无法胜任量表	kong ju biao xian wu fa sheng ren liang biao	1
+恒定状态	heng ding zhuang tai	1
+恒定睡眠驱力	heng ding shui mian qu li	1
+恒定补偿机制	heng ding bu chang ji zhi	1
+恶化效果	e hua xiao guo	1
+悖论治疗	bei lun zhi liao	1
+悲观偏误	bei guan pian wu	1
+情境判断测验	qing jing pan duan ce yan	1
+情境动机	qing jing dong ji	1
+情境助忆法	qing jing zhu yi fa	1
+情境式行销	qing jing shi xing xiao	1
+情境我	qing jing wo	1
+情境控制	qing jing kong zhi	1
+情境智力	qing jing zhi li	1
+情境测验	qing jing ce yan	1
+情境涉入	qing jing she ru	1
+情境特殊性	qing jing te shu xing	1
+情境特质	qing jing te zhi	1
+情境线索	qing jing xian suo	1
+情境论	qing jing lun	1
+情意测验	qing yi ce yan	1
+情感信任	qing gan xin ren	1
+情感减退	qing gan jian tui	1
+情感参照决策法则	qing gan can zhao jue ce fa ze	1
+情感反映	qing gan fan ying	1
+情感性承诺	qing gan xing cheng nuo	1
+情感性特质	qing gan xing te zhi	1
+情感性预测	qing gan xing yu ce	1
+情感成分	qing gan cheng fen	1
+情感涉入	qing gan she ru	1
+情感疾患	qing gan ji huan	1
+情感的不贞	qing gan de bu zhen	1
+情感神经科学	qing gan shen jing ke xue	1
+情绪中心因应	qing xu zhong xin yin ying	1
+情绪二因论	qing xu er yin lun	1
+情绪分化理论	qing xu fen hua li lun	1
+情绪分离理论	qing xu fen li li lun	1
+情绪向度	qing xu xiang du	1
+情绪向度理论	qing xu xiang du li lun	1
+情绪孤独	qing xu gu du	1
+情绪性攻击	qing xu xing gong ji	1
+情绪症状	qing xu zheng zhuang	1
+情绪稳定剂	qing xu wen ding ji	1
+情绪类别理论	qing xu lei bie li lun	1
+情绪耗竭	qing xu hao jie	1
+情绪聚焦因应	qing xu ju jiao yin ying	1
+情绪聚焦治疗法	qing xu ju jiao zhi liao fa	1
+情绪虐待	qing xu nve dai	1
+情绪表现规则	qing xu biao xian gui ze	1
+情色可塑性	qing se ke su xing	1
+情色爱情风格	qing se ai qing feng ge	1
+惧童症	ju tong zheng	1
+惧鼠症	ju shu zheng	1
+惩罚物	cheng fa wu	1
+惰性决策	duo xing jue ce	1
+想像曝露法	xiang xiang pu lu fa	1
+想像的意象	xiang xiang de yi xiang	1
+想望心智理论	xiang wang xin zhi li lun	1
+意义归因	yi yi gui yin	1
+意义改变假说	yi yi gai bian jia shuo	1
+意义编码	yi yi bian ma	1
+意志缺失	yi zhi que shi	1
+意志训练	yi zhi xun lian	1
+意念联想	yi nian lian xiang	1
+意念链接	yi nian lian jie	1
+意念飞跃	yi nian fei yue	1
+意见接收者	yi jian jie shou zhe	1
+意识不清的唤醒	yi shi bu qing de huan xing	1
+意识的变化状态	yi shi de bian hua zhuang tai	1
+意识的神经基础	yi shi de shen jing ji chu	1
+意识的自我功能	yi shi de zi wo gong neng	1
+意识评估	yi shi ping gu	1
+意识限制	yi shi xian zhi	1
+感光受体细胞	gan guang shou ti xi bao	1
+感压受器	gan ya shou qi	1
+感受即消息的解释	gan shou ji xiao xi de jie shi	1
+感官刺激寻求	gan guan ci ji xun qiu	1
+感官收录	gan guan shou lu	1
+感官输入	gan guan shu ru	1
+感知对比	gan zhi dui bi	1
+感觉传导	gan jue chuan dao	1
+感觉冲突理论	gan jue chong tu li lun	1
+感觉动作阶段	gan jue dong zuo jie duan	1
+感觉历程	gan jue li cheng	1
+感觉回馈	gan jue hui kui	1
+感觉型	gan jue xing	1
+感觉建构系统	gan jue jian gou xi tong	1
+感觉管道	gan jue guan dao	1
+感觉编码	gan jue bian ma	1
+感觉觉察程序	gan jue jue cha cheng xu	1
+感觉诱发电位	gan jue you fa dian wei	1
+感觉路径	gan jue lu jing	1
+感觉适应	gan jue shi ying	1
+愤怒优先效应	fen nu you xian xiao ying	1
+慈亲抚育	ci qin fu yu	1
+慢性化特征特性	man xing hua te zheng te xing	1
+慢热型小孩	man re xing xiao hai	1
+慢热型气质	man re xing qi zhi	1
+慢速收缩肌纤维	man su shou suo ji xian wei	1
+戏剧治疗	xi ju zhi liao	1
+成人依恋访谈	cheng ren yi lian fang tan	1
+成人心理学	cheng ren xin li xue	1
+成人教育学	cheng ren jiao yu xue	1
+成分智力	cheng fen zhi li	1
+成分辨识理论	cheng fen bian shi li lun	1
+成功恐惧	cheng gong kong ju	1
+成功认同	cheng gong ren tong	1
+成就动机理论	cheng jiu dong ji li lun	1
+成就年龄	cheng jiu nian ling	1
+成就归因理论	cheng jiu gui yin li lun	1
+成就水准	cheng jiu shui zhun	1
+成就目标	cheng jiu mu biao	1
+成就需求	cheng jiu xu qiu	1
+成年前期	cheng nian qian qi	1
+成效测量	cheng xiao ce liang	1
+成效研究	cheng xiao yan jiu	1
+成本极小化策略	cheng ben ji xiao hua ce lve	1
+成本降低策略	cheng ben jiang di ce lve	1
+成本领导策略	cheng ben ling dao ce lve	1
+成果导向评估法	cheng guo dao xiang ping gu fa	1
+成果目标	cheng guo mu biao	1
+成果逃避目标	cheng guo tao bi mu biao	1
+成瘾心理学	cheng yin xin li xue	1
+成瘾性消费行为	cheng yin xing xiao fei xing wei	1
+成长动机	cheng zhang dong ji	1
+成长团体	cheng zhang tuan ti	1
+成长心向	cheng zhang xin xiang	1
+成长曲线模式	cheng zhang qu xian mo shi	1
+成长驱力	cheng zhang qu li	1
+我群团体	wo qun tuan ti	1
+戒赌匿名团体	jie du ni ming tuan ti	1
+戒酒匿名协会	jie jiu ni ming xie hui	1
+戒酒匿名团体	jie jiu ni ming tuan ti	1
+战争压力反应	zhan zheng ya li fan ying	1
+战争精神官能症	zhan zheng jing shen guan neng zheng	1
+战斗疲乏	zhan dou pi fa	1
+截尾平均数	jie wei ping jun shu	1
+截断分数	jie duan fen shu	1
+手套麻痹	shou tao ma bi	1
+手掌抓握反射	shou zhang zhua wo fan she	1
+手足竞争	shou zu jing zheng	1
+打闹游戏	da nao you xi	1
+扣带回切除	kou dai hui qie chu	1
+扣带皮质	kou dai pi zhi	1
+扣带脑回	kou dai nao hui	1
+扩大与创建论	kuo da yu chuang jian lun	1
+扩大原则	kuo da yuan ze	1
+扩大定位	kuo da ding wei	1
+扩张型网络	kuo zhang xing wang luo	1
+扩张焦点	kuo zhang jiao dian	1
+扩散历程	kuo san li cheng	1
+扩散性焦虑	kuo san xing jiao lv	1
+扩散激发	kuo san ji fa	1
+扩散激发模式	kuo san ji fa mo shi	1
+扩等制	kuo deng zhi	1
+技术折衷主义	ji shu zhe zhong zhu yi	1
+技术美学	ji shu mei xue	1
+技能文件	ji neng wen jian	1
+抑制困难症候群	yi zhi kun nan zheng hou qun	1
+抑制型儿童	yi zhi xing er tong	1
+抑制型气质	yi zhi xing qi zhi	1
+抑制性神经传导物	yi zhi xing shen jing chuan dao wu	1
+抑制性链接	yi zhi xing lian jie	1
+投射人格测验	tou she ren ge ce yan	1
+投射假说	tou she jia shuo	1
+抗发炎药物	kang fa yan yao wu	1
+抗拒不安全焦虑型依附	kang ju bu an quan jiao lv xing yi fu	1
+抗拒分析	kang ju fen xi	1
+抗拒变革	kang ju bian ge	1
+抗拒接触	kang ju jie chu	1
+抗拒焦虑型依附	kang ju jiao lv xing yi fu	1
+抗拒阶段	kang ju jie duan	1
+抗焦虑剂	kang jiao lv ji	1
+抗精神性药物	kang jing shen xing yao wu	1
+抗重力肌	kang zhong li ji	1
+抗雄性素作用的黄体素	kang xiong xing su zuo yong de huang ti su	1
+折刀式反射	zhe dao shi fan she	1
+折扣原则	zhe kou yuan ze	1
+折扣线索假说	zhe kou xian suo jia shuo	1
+折扣错误	zhe kou cuo wu	1
+护理之家	hu li zhi jia	1
+报复攻击	bao fu gong ji	1
+报酬过高的不公平	bao chou guo gao de bu gong ping	1
+报酬递减	bao chou di jian	1
+抽样取向	chou yang qu xiang	1
+抽样标准误	chou yang biao zhun wu	1
+担心他人窘迫畏惧症	dan xin ta ren jiong po wei ju zheng	1
+拉丁方格设计	la ding fang ge she ji	1
+拉力理论	la li li lun	1
+拒绝型父母	ju jue xing fu mu	1
+拒绝域	ju jue yu	1
+拒绝忽略型父母	ju jue hu lve xing fu mu	1
+拓扑心理学	tuo pu xin li xue	1
+拓扑梯度假说	tuo pu ti du jia shuo	1
+拔毛症	ba mao zheng	1
+招募产出金字塔	zhao mu chan chu jin zi ta	1
+拟人论	ni ren lun	1
+择偶偏好	ze ou pian hao	1
+拼贴研究	pin tie yan jiu	1
+持续关怀退休者社区	chi xu guan huai tui xiu zhe she qu	1
+持续回馈	chi xu hui kui	1
+持续性偏误	chi xu xing pian wu	1
+持续性忧郁症	chi xu xing you yu zheng	1
+持续涉入	chi xu she ru	1
+持续的功能自主	chi xu de gong neng zi zhu	1
+指定病人	zhi ding bing ren	1
+指导型领导者	zhi dao xing ling dao zhe	1
+指导式咨商	zhi dao shi zi shang	1
+指导式自慰法	zhi dao shi zi wei fa	1
+指挥隶属团	zhi hui li shu tuan	1
+指称手势	zhi cheng shou shi	1
+指针个案	zhi zhen ge an	1
+挑衅型受欺凌者	tiao xin xing shou qi ling zhe	1
+挥之不去的既有想法	hui zhi bu qu de ji you xiang fa	1
+挫折容忍力	cuo zhe rong ren li	1
+振荡回路	zhen dang hui lu	1
+捷思偏误	jie si pian wu	1
+排外心理	pai wai xin li	1
+排斥假说	pai chi jia shuo	1
+排泄障碍症	pai xie zhang ai zheng	1
+探索性因素分析	tan suo xing yin su fen xi	1
+接受型	jie shou xing	1
+接受审判能力	jie shou shen pan neng li	1
+接受式学习	jie shou shi xue xi	1
+接案初谈	jie an chu tan	1
+接触假说	jie chu jia shuo	1
+接近原则	jie jin yuan ze	1
+接近学	jie jin xue	1
+控制与监督	kong zhi yu jian du	1
+控制刺激	kong zhi ci ji	1
+控制历程	kong zhi li cheng	1
+控制变项	kong zhi bian xiang	1
+控制性刻板印象	kong zhi xing ke ban yin xiang	1
+控制癖者	kong zhi pi zhe	1
+控制的错觉	kong zhi de cuo jue	1
+控制观察	kong zhi guan cha	1
+推力理论	tui li li lun	1
+推广组合	tui guang zu he	1
+推论行为理论	tui lun xing wei li lun	1
+描述性消费者信念	miao shu xing xiao fei zhe xin nian	1
+描述性消费者研究	miao shu xing xiao fei zhe yan jiu	1
+描述性研究	miao shu xing yan jiu	1
+提取失败	ti qu shi bai	1
+提取干扰	ti qu gan rao	1
+提取阶段	ti qu jie duan	1
+提名法	ti ming fa	1
+提醒性冲动购买	ti xing xing chong dong gou mai	1
+揭露的相互性	jie lou de xiang hu xing	1
+搭便车效应	da bian che xiao ying	1
+搭便车效果	da bian che xiao guo	1
+搭句法便车	da ju fa bian che	1
+搭售价格	da shou jia ge	1
+搭桥功能	da qiao gong neng	1
+搭语意便车	da yu yi bian che	1
+操作制约箱	cao zuo zhi yue xiang	1
+攀爬纤维	pan pa xian wei	1
+支持团体	zhi chi tuan ti	1
+支持性非口语行为	zhi chi xing fei kou yu xing wei	1
+支持性领导者	zhi chi xing ling dao zhe	1
+支持的环境	zhi chi de huan jing	1
+支架式教学	zhi jia shi jiao xue	1
+支配妄想	zhi pei wang xiang	1
+支配性攻击	zhi pei xing gong ji	1
+支配行为	zhi pei xing wei	1
+收回关爱	shou hui guan ai	1
+收益矩阵	shou yi ju zhen	1
+收缩肌前庭	shou suo ji qian ting	1
+收视记录器	shou shi ji lu qi	1
+改变环境治疗法	gai bian huan jing zhi liao fa	1
+改变视盲	gai bian shi mang	1
+攻击本能	gong ji ben neng	1
+攻击的表达与宣泄	gong ji de biao da yu xuan xie	1
+攻击驱力	gong ji qu li	1
+放射性显影法	fang she xing xian ying fa	1
+放射状胶细胞	fang she zhuang jiao xi bao	1
+放射状迷津作业	fang she zhuang mi jin zuo ye	1
+放松反应	fang song fan ying	1
+放松技术	fang song ji shu	1
+政治心理学	zheng zhi xin li xue	1
+效果编码	xiao guo bian ma	1
+效果阶层	xiao guo jie ceng	1
+效标不足	xiao biao bu zu	1
+效标关联证据	xiao biao guan lian zheng ju	1
+效标分析	xiao biao fen xi	1
+效标参照测验	xiao biao can zhao ce yan	1
+效标变项	xiao biao bian xiang	1
+效标计分量表	xiao biao ji fen liang biao	1
+效用功能	xiao yong gong neng	1
+敌意归因偏误	di yi gui yin pian wu	1
+敌意攻击	di yi gong ji	1
+敌意环境性骚扰	di yi huan jing xing sao rao	1
+敏感度分析	min gan du fen xi	1
+敏感度训练	min gan du xun lian	1
+敏感度训练团体	min gan du xun lian tuan ti	1
+教学心理学	jiao xue xin li xue	1
+教导式指引	jiao dao shi zhi yin	1
+教师性能	jiao shi xing neng	1
+教师期望	jiao shi qi wang	1
+教师自编测验	jiao shi zi bian ce yan	1
+教师衷心学习	jiao shi zhong xin xue xi	1
+教条主义量表	jiao tiao zhu yi liang biao	1
+教练法	jiao lian fa	1
+教育与心理测验标准	jiao yu yu xin li ce yan biao zhun	1
+教育社会心理学	jiao yu she hui xin li xue	1
+散布图分析	san bu tu fen xi	1
+数学心理学	shu xue xin li xue	1
+数据库行销	shu ju ku xing xiao	1
+数据语言	shu ju yu yan	1
+数据驱动历程	shu ju qu dong li cheng	1
+整体优先效果	zheng ti you xian xiao guo	1
+整体功能评估	zheng ti gong neng ping gu	1
+整体叙事	zheng ti xu shi	1
+整体考验	zheng ti kao yan	1
+整体行为	zheng ti xing wei	1
+文书性向测验	wen shu xing xiang ce yan	1
+文件柜问题	wen jian gui wen ti	1
+文兰德适应行为量表	wen lan de shi ying xing wei liang biao	1
+文化偏误	wen hua pian wu	1
+文化公平测验	wen hua gong ping ce yan	1
+文化公式	wen hua gong shi	1
+文化制造系统	wen hua zhi zao xi tong	1
+文化历史心理学	wen hua li shi xin li xue	1
+文化同质性	wen hua tong zhi xing	1
+文化囿限症候群	wen hua you xian zheng hou qun	1
+文化女性主义	wen hua nv xing zhu yi	1
+文化守门员	wen hua shou men yuan	1
+文化异质性	wen hua yi zhi xing	1
+文化心理学	wen hua xin li xue	1
+文化特定治疗	wen hua te ding zhi liao	1
+文化相对观	wen hua xiang dui guan	1
+文化筛选	wen hua shai xuan	1
+文化认同发展	wen hua ren tong fa zhan	1
+文化防卫	wen hua fang wei	1
+文案测试	wen an ce shi	1
+文法词素	wen fa ci su	1
+斜交转轴	xie jiao zhuan zhou	1
+斜纹周围皮质	xie wen zhou wei pi zhi	1
+新人训练	xin ren xun lian	1
+新佛洛伊德学派	xin fo luo yi de xue pai	1
+新佛洛伊德学派治疗师	xin fo luo yi de xue pai zhi liao shi	1
+新生儿反射	xin sheng er fan she	1
+新生儿发展	xin sheng er fa zhan	1
+新生儿的脸孔偏好	xin sheng er de lian kong pian hao	1
+新生儿能力	xin sheng er neng li	1
+新皮亚杰学派	xin pi ya jie xue pai	1
+新皮质	xin pi zhi	1
+新行为主义	xin xing wei zhu yi	1
+新语症	xin yu zheng	1
+新近效应	xin jin xiao ying	1
+方向错乱	fang xiang cuo luan	1
+方向错觉	fang xiang cuo jue	1
+方格技术	fang ge ji shu	1
+旁观型游戏	pang guan xing you xi	1
+旁观者介入	pang guan zhe jie ru	1
+旁观者冷漠	pang guan zhe leng mo	1
+旁观者涉入	pang guan zhe she ru	1
+旋转捷思法	xuan zhuan jie si fa	1
+族群中心理论	zu qun zhong xin li lun	1
+无关变项	wu guan bian xiang	1
+无关增强	wu guan zeng qiang	1
+无心像思考	wu xin xiang si kao	1
+无意识推论	wu yi shi tui lun	1
+无所事事型游戏	wu suo shi shi xing you xi	1
+无法比较之方案	wu fa bi jiao zhi fang an	1
+无理论研究	wu li lun yan jiu	1
+无领导者团体讨论	wu ling dao zhe tuan ti tao lun	1
+日夜生理时钟	ri ye sheng li shi zhong	1
+日常生活经验衡鉴	ri chang sheng huo jing yan heng jian	1
+日常记忆	ri chang ji yi	1
+日间托育	ri jian tuo yu	1
+日间照护	ri jian zhao hu	1
+日间留院	ri jian liu yuan	1
+日间留院治疗	ri jian liu yuan zhi liao	1
+早慧阅读者	zao hui yue du zhe	1
+早期回忆技术	zao qi hui yi ji shu	1
+早期大众	zao qi da zhong	1
+早期立即基因的一种	zao qi li ji ji yin de yi zhong	1
+早期经验	zao qi jing yan	1
+早期选择模式	zao qi xuan ze mo shi	1
+早期采纳者	zao qi cai na zhe	1
+早闭型统合	zao bi xing tong he	1
+时序系统	shi xu xi tong	1
+时空接近性	shi kong jie jin xing	1
+时距增强时制	shi ju zeng qiang shi zhi	1
+时钟依赖警觉历程	shi zhong yi lai jing jue li cheng	1
+时间产生	shi jian chan sheng	1
+时间加成性	shi jian jia cheng xing	1
+时间动作研究	shi jian dong zuo yan jiu	1
+时间性线索	shi jian xing xian suo	1
+时间接近性	shi jian jie jin xing	1
+时间效应	shi jian xiao ying	1
+时间稳定性	shi jian wen ding xing	1
+时间紧迫感	shi jian jin po gan	1
+时间脉络效应	shi jian mai luo xiao ying	1
+时间论	shi jian lun	1
+时间采样法	shi jian cai yang fa	1
+时间错觉	shi jian cuo jue	1
+时间集成实验	shi jian ji cheng shi yan	1
+时间集成派典	shi jian ji cheng pai dian	1
+时间风险	shi jian feng xian	1
+明尼苏达文书测验	ming ni su da wen shu ce yan	1
+明尼苏达空间关系测验	ming ni su da kong jian guan xi ce yan	1
+明视觉系统	ming shi jue xi tong	1
+易遭意外性格	yi zao yi wai xing ge	1
+星状神经胶细胞	xing zhuang shen jing jiao xi bao	1
+星状细胞	xing zhuang xi bao	1
+昨日重现法	zuo ri chong xian fa	1
+昼夜节律性睡眠疾患	zhou ye jie lv xing shui mian ji huan	1
+显微分光光度测光法	xian wei fen guang guang du ce guang fa	1
+显性内容	xian xing nei rong	1
+显性动机	xian xing dong ji	1
+显性特质	xian xing te zhi	1
+显性等位基因	xian xing deng wei ji yin	1
+显著水准	xian zhu shui zhun	1
+晚期大众	wan qi da zhong	1
+晚期过滤模式	wan qi guo lv mo shi	1
+晚期采用者	wan qi cai yong zhe	1
+晤谈检核表	wu tan jian he biao	1
+晤谈法	wu tan fa	1
+普世主义	pu shi zhu yi	1
+普世感	pu shi gan	1
+普通性向	pu tong xing xiang	1
+普通成就测验	pu tong cheng jiu ce yan	1
+普通能力	pu tong neng li	1
+普遍性的团体目标	pu bian xing de tuan ti mu biao	1
+普遍语法	pu bian yu fa	1
+普金斯细胞	pu jin si xi bao	1
+智力三阶理论	zhi li san jie li lun	1
+智力多元论	zhi li duo yuan lun	1
+智力测验分数	zhi li ce yan fen shu	1
+智力结构模式	zhi li jie gou mo shi	1
+智能发展疾患	zhi neng fa zhan ji huan	1
+智能性作业	zhi neng xing zuo ye	1
+智能演化	zhi neng yan hua	1
+暗示训练	an shi xun lian	1
+暗视觉的光敏感度曲线	an shi jue de guang min gan du qu xian	1
+暗视觉系统	an shi jue xi tong	1
+暧昧刺激	ai mei ci ji	1
+暴力色情刊物	bao li se qing kan wu	1
+暴躁发脾气	bao zao fa pi qi	1
+暴露及仪式行为防止法	bao lu ji yi shi xing wei fang zhi fa	1
+暴食清除型厌食症	bao shi qing chu xing yan shi zheng	1
+曲线关系	qu xian guan xi	1
+曲线相关	qu xian xiang guan	1
+更年期症候群	geng nian qi zheng hou qun	1
+更正式广告	geng zheng shi guang gao	1
+替代型仲裁	ti dai xing zhong cai	1
+替代增强	ti dai zeng qiang	1
+替代性制约	ti dai xing zhi yue	1
+替代性单元	ti dai xing dan yuan	1
+替代性注射	ti dai xing zhu she	1
+替代领导	ti dai ling dao	1
+最佳激发水准	zui jia ji fa shui zhun	1
+最佳经验	zui jia jing yan	1
+最后区	zui hou qu	1
+最后通牒游戏	zui hou tong die you xi	1
+最小变化法	zui xiao bian hua fa	1
+最小可听压	zui xiao ke ting ya	1
+最小可听场	zui xiao ke ting chang	1
+最小可存活周数	zui xiao ke cun huo zhou shu	1
+最小团体	zui xiao tuan ti	1
+最小目标水准	zui xiao mu biao shui zhun	1
+月晕效果	yue yun xiao guo	1
+有害的功能失常	you hai de gong neng shi chang	1
+有彩颜色	you cai yan se	1
+有意义的学习	you yi yi de xue xi	1
+有意义的记忆	you yi yi de ji yi	1
+有意义的链接	you yi yi de lian jie	1
+有意识注意	you yi shi zhu yi	1
+有机体评价过程	you ji ti ping jia guo cheng	1
+有机式组织	you ji shi zu zhi	1
+有条件的正向关怀	you tiao jian de zheng xiang guan huai	1
+有色波长光源	you se bo chang guang yuan	1
+有节制的使用	you jie zhi de shi yong	1
+有限性决策	you xian xing jue ce	1
+服务脚本	fu wu jiao ben	1
+朝向注意	chao xiang zhu yi	1
+期待与期望	qi dai yu qi wang	1
+期望价值理论	qi wang jia zhi li lun	1
+期望失验	qi wang shi yan	1
+期望失验模式	qi wang shi yan mo shi	1
+期望效应	qi wang xiao ying	1
+未分化性腺	wei fen hua xing xian	1
+未完成图像测验	wei wan cheng tu xiang ce yan	1
+未完成语句测验	wei wan cheng yu ju ce yan	1
+未定型自我统合	wei ding xing zi wo tong he	1
+本体感觉系统	ben ti gan jue xi tong	1
+本体特质	ben ti te zhi	1
+本土心理学	ben tu xin li xue	1
+本土观点	ben tu guan dian	1
+本能性焦虑	ben neng xing jiao lv	1
+本能漂移	ben neng piao yi	1
+本能论	ben neng lun	1
+机械式刺激	ji xie shi ci ji	1
+机械式刺激感觉系统	ji xie shi ci ji gan jue xi tong	1
+机械式学习	ji xie shi xue xi	1
+机械式组织	ji xie shi zu zhi	1
+机械性向测验	ji xie xing xiang ce yan	1
+机械智力	ji xie zhi li	1
+机组资源管理	ji zu zi yuan guan li	1
+机能系统理论	ji neng xi tong li lun	1
+杀人幻想	sha ren huan xiang	1
+杀手细胞	sha shou xi bao	1
+杂环抗郁剂	za huan kang yu ji	1
+杂讯效应	za xun xiao ying	1
+权力感	quan li gan	1
+权力策略	quan li ce lve	1
+权力议题	quan li yi ti	1
+权力需求	quan li xu qiu	1
+权变模式	quan bian mo shi	1
+权威型领导	quan wei xing ling dao	1
+权威式服从	quan wei shi fu cong	1
+杆状细胞	gan zhuang xi bao	1
+杜林机	du lin ji	1
+杜林测试	du lin ce shi	1
+条件几率	tiao jian ji lv	1
+条件化情绪反应	tiao jian hua qing xu fan ying	1
+条件式知识	tiao jian shi zhi shi	1
+条件指数	tiao jian zhi shu	1
+条件推理	tiao jian tui li	1
+条件概念	tiao jian gai nian	1
+杯状顶	bei zhuang ding	1
+杰克逊性格量表修订版	jie ke xun xing ge liang biao xiu ding ban	1
+杰克逊职业兴趣量表	jie ke xun zhi ye xing qu liang biao	1
+松弛性瘫痪	song chi xing tan huan	1
+板状伪足	ban zhuang wei zu	1
+极限法	ji xian fa	1
+柯索考夫症候群	ke suo kao fu zheng hou qun	1
+标准九	biao zhun jiu	1
+标准刺激	biao zhun ci ji	1
+标准化成就测验	biao zhun hua cheng jiu ce yan	1
+标准化样本	biao zhun hua yang ben	1
+标准图形推理测验	biao zhun tu xing tui li ce yan	1
+标准学习阶层	biao zhun xue xi jie ceng	1
+树状突	shu zhuang tu	1
+树突棘	shu tu ji	1
+树突结	shu tu jie	1
+树突间突触	shu tu jian tu chu	1
+校时器	jiao shi qi	1
+核磁共振造影	he ci gong zhen zao ying	1
+根本的自我	gen ben de zi wo	1
+根源需求	gen yuan xu qiu	1
+桡骨抓握	rao gu zhua wo	1
+档研究法	dang yan jiu fa	1
+梅宁格基金会	mei ning ge ji jin hui	1
+梅氏图画评鉴测验	mei shi tu hua ping jian ce yan	1
+梦想社群	meng xiang she qun	1
+梦的分析	meng de fen xi	1
+梨状皮质	li zhuang pi zhi	1
+梭状回	suo zhuang hui	1
+检定力分析	jian ding li fen xi	1
+检定统计量	jian ding tong ji liang	1
+椎体外径副作用	zhui ti wai jing fu zuo yong	1
+概化理论	gai hua li lun	1
+概化研究	gai hua yan jiu	1
+概念习得	gai nian xi de	1
+概念变项	gai nian bian xiang	1
+概念同化	gai nian tong hua	1
+概念式触发	gai nian shi chu fa	1
+概念效标	gai nian xiao biao	1
+概念结构	gai nian jie gou	1
+概念驱动历程	gai nian qu dong li cheng	1
+模仿式暴力	mo fang shi bao li	1
+模块化程序	mo kuai hua cheng xu	1
+模拟器官	mo ni qi guan	1
+模棱两可图形	mo leng liang ke tu xing	1
+模糊刺激	mo hu ci ji	1
+模糊痕迹论	mo hu hen ji lun	1
+横隔膜呼吸法	heng ge mo hu xi fa	1
+次分类	ci fen lei	1
+次发性妄想	ci fa xing wang xiang	1
+次序性交互作用	ci xu xing jiao hu zuo yong	1
+次数分配曲线	ci shu fen pei qu xian	1
+次系统	ci xi tong	1
+次级传讯者	ci ji chuan xun zhe	1
+次级体感觉皮质	ci ji ti gan jue pi zhi	1
+次级制约	ci ji zhi yue	1
+次级历程	ci ji li cheng	1
+次级历程思考	ci ji li cheng si kao	1
+次级增强	ci ji zeng qiang	1
+次级增强物	ci ji zeng qiang wu	1
+次级循环反应	ci ji xun huan fan ying	1
+次级思考历程	ci ji si kao li cheng	1
+次级感觉皮质	ci ji gan jue pi zhi	1
+次级感觉终端	ci ji gan jue zhong duan	1
+次级控制	ci ji kong zhi	1
+次级被害人	ci ji bei hai ren	1
+次级记忆	ci ji ji yi	1
+次级评价	ci ji ping jia	1
+次级酬赏	ci ji chou shang	1
+次级错误信念作业	ci ji cuo wu xin nian zuo ye	1
+次级需求	ci ji xu qiu	1
+次级预防	ci ji yu fang	1
+次要人格特质	ci yao ren ge te zhi	1
+欧氏神经核	ou shi shen jing he	1
+歇斯底里人格	xie si di li ren ge	1
+歇斯底里视盲	xie si di li shi mang	1
+止痛作用	zhi tong zuo yong	1
+正义取向道德观	zheng yi qu xiang dao de guan	1
+正义遍在观	zheng yi bian zai guan	1
+正向关怀需求	zheng xiang guan huai xu qiu	1
+正向心理学	zheng xiang xin li xue	1
+正向情感	zheng xiang qing gan	1
+正向情绪性	zheng xiang qing xu xing	1
+正向错觉	zheng xiang cuo jue	1
+正子放射造影	zheng zi fang she zao ying	1
+正式团体	zheng shi tuan ti	1
+正弦波滤光栅	zheng xian bo lv guang shan	1
+正成分波	zheng cheng fen bo	1
+正确否定	zheng que fou ding	1
+正确录取	zheng que lu qu	1
+正确性测验	zheng que xing ce yan	1
+正确排除	zheng que pai chu	1
+正确肯定	zheng que ken ding	1
+正诱因	zheng you yin	1
+武器效果	wu qi xiao guo	1
+死之本能	si zhi ben neng	1
+死亡基因	si wang ji yin	1
+残差分析	can cha fen xi	1
+残差变异数	can cha bian yi shu	1
+残差误差	can cha wu cha	1
+毁除研究	hui chu yan jiu	1
+母性驱力	mu xing qu li	1
+母群参数	mu qun can shu	1
+比率增强时制	bi lv zeng qiang shi zhi	1
+比率智商	bi lv zhi shang	1
+比较性分析	bi jiao xing fen xi	1
+比较性团体	bi jiao xing tuan ti	1
+比较性影响	bi jiao xing ying xiang	1
+比较性诉求	bi jiao xing su qiu	1
+比较水准	bi jiao shui zhun	1
+比较组	bi jiao zu	1
+比较错误率	bi jiao cuo wu lv	1
+民主型家长	min zhu xing jia zhang	1
+民主权威型父母	min zhu quan wei xing fu mu	1
+民事安置	min shi an zhi	1
+民事安置法	min shi an zhi fa	1
+民俗疗法	min su liao fa	1
+民族志研究取向	min zu zhi yan jiu qu xiang	1
+气味恐新症	qi wei kong xin zheng	1
+气质向度	qi zhi xiang du	1
+气质特质	qi zhi te zhi	1
+氯离子信道	lv li zi xin dao	1
+水准切面	shui zhun qie mian	1
+水准参差	shui zhun cen ci	1
+水准垂直错觉	shui zhun chui zhi cuo jue	1
+水准式结构	shui zhun shi jie gou	1
+水准思考	shui zhun si kao	1
+水准抽样	shui zhun chou yang	1
+水准细胞	shui zhun xi bao	1
+水准迁移	shui zhun qian yi	1
+求询者	qiu xun zhe	1
+汪氏人事测验	wang shi ren shi ce yan	1
+沃尔夫假说	wo er fu jia shuo	1
+沉没成本谬误	chen mo cheng ben miu wu	1
+沉默商务	chen mo shang wu	1
+沙游治疗	sha you zhi liao	1
+沟通偏差	gou tong pian cha	1
+沟通历程	gou tong li cheng	1
+沟通心理学	gou tong xin li xue	1
+沟通次系统	gou tong ci xi tong	1
+沟通目标	gou tong mu biao	1
+沟通能力缺陷	gou tong neng li que xian	1
+沟通训练	gou tong xun lian	1
+治疗历程	zhi liao li cheng	1
+治疗同盟	zhi liao tong meng	1
+治疗场景	zhi liao chang jing	1
+治疗手册	zhi liao shou ce	1
+治疗者期望效应	zhi liao zhe qi wang xiao ying	1
+泄殖腔外翻	xie zhi qiang wai fan	1
+法制系统	fa zhi xi tong	1
+法庭心理学	fa ting xin li xue	1
+法律心理学	fa lv xin li xue	1
+法西斯量表	fa xi si liang biao	1
+泛性论	fan xing lun	1
+泛流效果	fan liu xiao guo	1
+泡泡文句完成法	pao pao wen ju wan cheng fa	1
+注入式学习	zhu ru shi xue xi	1
+注意力分配	zhu yi li fen pei	1
+注意力广度	zhu yi li guang du	1
+注意力控制	zhu yi li kong zhi	1
+注意力攫取	zhu yi li jue qu	1
+注意力稳定性	zhu yi li wen ding xing	1
+注意力线索	zhu yi li xian suo	1
+注意力缺失疾患	zhu yi li que shi ji huan	1
+注意历程	zhu yi li cheng	1
+注意闸门	zhu yi zha men	1
+注意阶段	zhu yi jie duan	1
+注视偏好派典	zhu shi pian hao pai dian	1
+泰勒罗素表	tai le luo su biao	1
+洪水法	hong shui fa	1
+活动取向	huo dong qu xiang	1
+活动指针	huo dong zhi zhen	1
+活动理论	huo dong li lun	1
+活动记录器	huo dong ji lu qi	1
+流畅失语症	liu chang shi yu zheng	1
+流行产品生命周期	liu xing chan pin sheng ming zhou qi	1
+流行双元性	liu xing shuang yuan xing	1
+流行强势	liu xing qiang shi	1
+流行循环	liu xing xun huan	1
+流行接受周期	liu xing jie shou zhou qi	1
+流行焦虑	liu xing jiao lv	1
+流行生产过程	liu xing sheng chan guo cheng	1
+流行评论者	liu xing ping lun zhe	1
+流行采用者类型	liu xing cai yong zhe lei xing	1
+流行采纳过程	liu xing cai na guo cheng	1
+测谎量表	ce huang liang biao	1
+测量恒等性	ce liang heng deng xing	1
+测量标准误	ce liang biao zhun wu	1
+测验偏差	ce yan pian cha	1
+测验公平性	ce yan gong ping xing	1
+测验手册	ce yan shou ce	1
+测验标准化	ce yan biao zhun hua	1
+测验焦虑量表	ce yan jiao lv liang biao	1
+测验特征函数	ce yan te zheng han shu	1
+测验等化	ce yan deng hua	1
+浪潮效应	lang chao xiao ying	1
+海洋心理学	hai yang xin li xue	1
+浸润性肿瘤	jin run xing zhong liu	1
+消息中间人	xiao xi zhong jian ren	1
+消息函数	xiao xi han shu	1
+消息删减历程	xiao xi shan jian li cheng	1
+消息基模	xiao xi ji mo	1
+消息处理偏误	xiao xi chu li pian wu	1
+消息处理模式	xiao xi chu li mo shi	1
+消息处理理论	xiao xi chu li li lun	1
+消息处理隐喻	xiao xi chu li yin yu	1
+消息扭曲	xiao xi niu qu	1
+消息权力	xiao xi quan li	1
+消息框架	xiao xi kuang jia	1
+消息理论	xiao xi li lun	1
+消息矩阵	xiao xi ju zhen	1
+消息诉求	xiao xi su qiu	1
+消息重复效果	xiao xi chong fu xiao guo	1
+消极聆听	xiao ji ling ting	1
+消费价值系统	xiao fei jia zhi xi tong	1
+消费历程	xiao fei li cheng	1
+消费社群	xiao fei she qun	1
+消费者信念	xiao fei zhe xin nian	1
+消费者创新性	xiao fei zhe chuang xin xing	1
+消费者固定样本	xiao fei zhe gu ding yang ben	1
+消费者心理学	xiao fei zhe xin li xue	1
+消费者惰性	xiao fei zhe duo xing	1
+消费者意象	xiao fei zhe yi xiang	1
+消费者成瘾	xiao fei zhe cheng yin	1
+消费者我族中心主义	xiao fei zhe wo zu zhong xin zhu yi	1
+消费者抱怨	xiao fei zhe bao yuan	1
+消费者文化	xiao fei zhe wen hua	1
+消费者杯葛	xiao fei zhe bei ge	1
+消费者消息处理	xiao fei zhe xiao xi chu li	1
+消费者物质主义	xiao fei zhe wu zhi zhu yi	1
+消费者生命周期	xiao fei zhe sheng ming zhou qi	1
+消费者田野调查	xiao fei zhe tian ye diao cha	1
+消费者社会化	xiao fei zhe she hui hua	1
+消费者类型	xiao fei zhe lei xing	1
+消费者行动团体	xiao fei zhe xing dong tuan ti	1
+消费者轮廓	xiao fei zhe lun kuo	1
+消费者过多选择	xiao fei zhe guo duo xuan ze	1
+消费者运动	xiao fei zhe yun dong	1
+液量式口渴	ye liang shi kou ke	1
+淀粉样蛋白之前驱蛋白	dian fen yang dan bai zhi qian qu dan bai	1
+淀粉样蛋白斑	dian fen yang dan bai ban	1
+淋巴因数	lin ba yin shu	1
+深层心理学	shen ceng xin li xue	1
+混合分享制	hun he fen xiang zhi	1
+混合发作	hun he fa zuo	1
+混合型家庭	hun he xing jia ting	1
+混合式治疗	hun he shi zhi liao	1
+混合效果模式	hun he xiao guo mo shi	1
+混淆变项	hun xiao bian xiang	1
+混淆定位	hun xiao ding wei	1
+清醒暗示	qing xing an shi	1
+清除型心因性暴食症	qing chu xing xin yin xing bao shi zheng	1
+渐弱的外显式自我引导	jian ruo de wai xian shi zi wo yin dao	1
+渐近失忆	jian jin shi yi	1
+渐进互惠降低紧张策略	jian jin hu hui jiang di jin zhang ce lve	1
+渐进学习模式	jian jin xue xi mo shi	1
+渐进式理论	jian jin shi li lun	1
+渐进式纪律管理	jian jin shi ji lv guan li	1
+渐进式肌肉放松	jian jin shi ji rou fang song	1
+渐进律	jian jin lv	1
+渗透压感应神经元	shen tou ya gan ying shen jing yuan	1
+渗透策略	shen tou ce lve	1
+温和的行为主义	wen he de xing wei zhu yi	1
+渴动机	ke dong ji	1
+游击行销	you ji xing xiao	1
+游戏之爱	you xi zhi ai	1
+游戏建构	you xi jian gou	1
+游戏治疗	you xi zhi liao	1
+游标视敏度	you biao shi min du	1
+游泳反射	you yong fan she	1
+游离性焦虑	you li xing jiao lv	1
+游离神经末梢	you li shen jing mo shao	1
+源基细胞	yuan ji xi bao	1
+溶小体	rong xiao ti	1
+滋养因数	zi yang yin shu	1
+满意的欲望模式	man yi de yu wang mo shi	1
+演化发展心理学	yan hua fa zhan xin li xue	1
+演化心理学	yan hua xin li xue	1
+演化的心理机制	yan hua de xin li ji zhi	1
+演绎研究	yan yi yan jiu	1
+漠视型父母	mo shi xing fu mu	1
+潜伏阶段	qian fu jie duan	1
+潜在变项	qian zai bian xiang	1
+潜在特质理论	qian zai te zhi li lun	1
+潜意识冲突	qian yi shi chong tu	1
+潜意识动机	qian yi shi dong ji	1
+潜意识意念动作	qian yi shi yi nian dong zuo	1
+激动性忧郁症	ji dong xing you yu zheng	1
+激励保健因数理论	ji li bao jian yin shu li lun	1
+激励因数	ji li yin shu	1
+激发型基因环境关联性	ji fa xing ji yin huan jing guan lian xing	1
+激素启动效果	ji su qi dong xiao guo	1
+激进女性主义者	ji jin nv xing zhu yi zhe	1
+濒死病人	bin si bing ren	1
+瀑布错觉	pu bu cuo jue	1
+灵性领导	ling xing ling dao	1
+灼痛觉	zhuo tong jue	1
+灾难压力	zai nan ya li	1
+灾难心理学	zai nan xin li xue	1
+炫耀性产品	xuan yao xing chan pin	1
+点二系列相关	dian er xi lie xiang guan	1
+热注意焦点	re zhu yi jiao dian	1
+热炉原则	re lu yuan ze	1
+热痛觉	re tong jue	1
+焦点团体访谈	jiao dian tuan ti fang tan	1
+焦点意识	jiao dian yi shi	1
+焦点治疗	jiao dian zhi liao	1
+焦点解决治疗	jiao dian jie jue zhi liao	1
+焦点访谈法	jiao dian fang tan fa	1
+焦虑敏感度指针	jiao lv min gan du zhi zhen	1
+焦虑特质	jiao lv te zhi	1
+焦虑精神官能症	jiao lv jing shen guan neng zheng	1
+焦虑阶层	jiao lv jie ceng	1
+照常治疗控制组	zhao chang zhi liao kong zhi zu	1
+照顾倾向	zhao gu qing xiang	1
+爬行反射	pa xing fan she	1
+爱情三角理论	ai qing san jiao li lun	1
+爱情风格	ai qing feng ge	1
+爱情风格理论	ai qing feng ge li lun	1
+爱滋病相关并发症	ai zi bing xiang guan bing fa zheng	1
+父情固着	fu qing gu zhuo	1
+父母管教训练	fu mu guan jiao xun lian	1
+父母让步	fu mu rang bu	1
+片断集成历程	pian duan ji cheng li cheng	1
+物体再认	wu ti zai ren	1
+物体恒存	wu ti heng cun	1
+物体恒常性	wu ti heng chang xing	1
+物体辨认	wu ti bian ren	1
+物化理论	wu hua li lun	1
+物种发生	wu zhong fa sheng	1
+物种特定行为	wu zhong te ding xing wei	1
+物质中毒	wu zhi zhong du	1
+物质使用及成瘾疾患	wu zhi shi yong ji cheng yin ji huan	1
+物质使用疾患	wu zhi shi yong ji huan	1
+物质使用障碍症	wu zhi shi yong zhang ai zheng	1
+物质依赖	wu zhi yi lai	1
+物质关联疾患	wu zhi guan lian ji huan	1
+物质相关及成瘾障碍症	wu zhi xiang guan ji cheng yin zhang ai zheng	1
+特定型免疫	te ding xing mian yi	1
+特定属性策略	te ding shu xing ce lve	1
+特定感觉的饱足	te ding gan jue de bao zu	1
+特定经验大脑发育	te ding jing yan da nao fa yu	1
+特定迁移	te ding qian yi	1
+特征侦测器	te zheng zhen ce qi	1
+特征比对理论	te zheng bi dui li lun	1
+特征比较模式	te zheng bi jiao mo shi	1
+特征链接搜索	te zheng lian jie sou suo	1
+特征集成论	te zheng ji cheng lun	1
+特殊智力	te shu zhi li	1
+特质剖面图	te zhi pou mian tu	1
+特质向度	te zhi xiang du	1
+特质因素论	te zhi yin su lun	1
+特质归因	te zhi gui yin	1
+特质性乐观	te zhi xing le guan	1
+特质活化理论	te zhi huo hua li lun	1
+特质焦虑	te zhi jiao lv	1
+犯罪习惯化	fan zui xi guan hua	1
+犯罪但有心理疾病	fan zui dan you xin li ji bing	1
+犯罪心理结构	fan zui xin li jie gou	1
+犯罪性人格	fan zui xing ren ge	1
+犯罪理论	fan zui li lun	1
+犯错效果	fan cuo xiao guo	1
+狂热式爱情	kuang re shi ai qing	1
+狂热式犯罪	kuang re shi fan zui	1
+狂热性产品	kuang re xing chan pin	1
+狂热性宗教	kuang re xing zong jiao	1
+独特性动机模式	du te xing dong ji mo shi	1
+独特销售主张	du te xiao shou zhu zhang	1
+独立我	du li wo	1
+独立样本设计	du li yang ben she ji	1
+独立自我概念	du li zi wo gai nian	1
+独自型游戏	du zi xing you xi	1
+独裁式领导	du cai shi ling dao	1
+玛尔视觉计算理论	ma er shi jue ji suan li lun	1
+环境与基因型相关	huan jing yu ji yin xing xiang guan	1
+环境变项	huan jing bian xiang	1
+环境塑造的特质	huan jing su zao de te zhi	1
+环境外场情境因素	huan jing wai chang qing jing yin su	1
+环境治疗	huan jing zhi liao	1
+环境相同假说	huan jing xiang tong jia shuo	1
+环腺苷单磷酸	huan xian gan dan lin suan	1
+环鸟甘单磷酸	huan niao gan dan lin suan	1
+现代人种	xian dai ren zhong	1
+现代性别歧视主义	xian dai xing bie qi shi zhu yi	1
+现代种族歧视主义	xian dai zhong zu qi shi zhu yi	1
+现场洪水法	xian chang hong shui fa	1
+现实之爱	xian shi zhi ai	1
+现实冲突理论	xian shi chong tu li lun	1
+现实原则	xian shi yuan ze	1
+现实焦虑	xian shi jiao lv	1
+现实震撼	xian shi zhen han	1
+现象场	xian xiang chang	1
+现象学理论	xian xiang xue li lun	1
+现象心理学	xian xiang xin li xue	1
+玻璃天花板效应	bo li tian hua ban xiao ying	1
+班奈特机械理解测验	ban nai te ji xie li jie ce yan	1
+球形检定	qiu xing jian ding	1
+理性信念	li xing xin nian	1
+理性动机	li xing dong ji	1
+理性心理学	li xing xin li xue	1
+理性行为理论	li xing xing wei li lun	1
+理想化自我	li xiang hua zi wo	1
+理想化自我形象	li xiang hua zi wo xing xiang	1
+理想我	li xiang wo	1
+理想美	li xiang mei	1
+理解力缺失症	li jie li que shi zheng	1
+理解策略	li jie ce lve	1
+理论命题	li lun ming ti	1
+理论精准度	li lun jing zhun du	1
+理论统合	li lun tong he	1
+理论论	li lun lun	1
+理论适用的焦点	li lun shi yong de jiao dian	1
+理论适用范围	li lun shi yong fan wei	1
+理论集成	li lun ji cheng	1
+瑞文氏图形推理测验	rui wen shi tu xing tui li ce yan	1
+瓦达测试	wa da ce shi	1
+生之本能	sheng zhi ben neng	1
+生产力阻碍	sheng chan li zu ai	1
+生命主题	sheng ming zhu ti	1
+生命史重建	sheng ming shi chong jian	1
+生态取向	sheng tai qu xiang	1
+生态心理学	sheng tai xin li xue	1
+生态瞬间评估法	sheng tai shun jian ping gu fa	1
+生态行销	sheng tai xing xiao	1
+生成性学习	sheng cheng xing xue xi	1
+生成性学习理论	sheng cheng xing xue xi li lun	1
+生成语意学	sheng cheng yu yi xue	1
+生成语法	sheng cheng yu fa	1
+生活价值观量表	sheng huo jia zhi guan liang biao	1
+生活取向	sheng huo qu xiang	1
+生活型态	sheng huo xing tai	1
+生活型态区隔	sheng huo xing tai qu ge	1
+生活改变单位	sheng huo gai bian dan wei	1
+生活的统整哲学	sheng huo de tong zheng zhe xue	1
+生活脚本	sheng huo jiao ben	1
+生活记录数据	sheng huo ji lu shu ju	1
+生涯介入	sheng ya jie ru	1
+生涯信念量表	sheng ya xin nian liang biao	1
+生涯信息系统	sheng ya xin xi xi tong	1
+生涯兴趣量表	sheng ya xing qu liang biao	1
+生涯已决定者	sheng ya yi jue ding zhe	1
+生涯探索电脑辅助系统	sheng ya tan suo dian nao fu zhu xi tong	1
+生涯未决定的	sheng ya wei jue ding de	1
+生涯自传	sheng ya zi zhuan	1
+生涯自我性能	sheng ya zi wo xing neng	1
+生涯评估量表	sheng ya ping gu liang biao	1
+生涯转换	sheng ya zhuan huan	1
+生涯迷思	sheng ya mi si	1
+生涯阻碍	sheng ya zu ai	1
+生物心理社会模式	sheng wu xin li she hui mo shi	1
+生物性动机	sheng wu xing dong ji	1
+生物性压力反应	sheng wu xing ya li fan ying	1
+生物时钟治疗法	sheng wu shi zhong zhi liao fa	1
+生物模式	sheng wu mo shi	1
+生物模式传统	sheng wu mo shi chuan tong	1
+生物演化论	sheng wu yan hua lun	1
+生物生态理论	sheng wu sheng tai li lun	1
+生物神经机械学	sheng wu shen jing ji xie xue	1
+生物观点	sheng wu guan dian	1
+生物运动	sheng wu yun dong	1
+生理依赖	sheng li yi lai	1
+生理反应测量	sheng li fan ying ce liang	1
+生理取向	sheng li qu xiang	1
+生理心理社会模式	sheng li xin li she hui mo shi	1
+生理恒定负荷失衡	sheng li heng ding fu he shi heng	1
+生理激发的错误归因	sheng li ji fa de cuo wu gui yin	1
+生理计量法	sheng li ji liang fa	1
+生理零度	sheng li ling du	1
+生理饥饿线索	sheng li ji e xian suo	1
+生病畏惧症	sheng bing wei ju zheng	1
+生长的跨代趋势	sheng chang de kua dai qu shi	1
+用户经验	yong hu jing yan	1
+用户经验研究	yong hu jing yan yan jiu	1
+田纳西自我概念量表	tian na xi zi wo gai nian liang biao	1
+由下而上历程	you xia er shang li cheng	1
+由下而上的变革	you xia er shang de bian ge	1
+由下而上的理论	you xia er shang de li lun	1
+甲基天门冬酸	jia ji tian men dong suan	1
+申论测验	shen lun ce yan	1
+申诉条款	shen su tiao kuan	1
+电位传递系统	dian wei chuan di xi tong	1
+电位门控型离子信道	dian wei men kong xing li zi xin dao	1
+电击实验	dian ji shi yan	1
+电击痉挛休克治疗法	dian ji jing luan xiu ke zhi liao fa	1
+电性突触	dian xing tu chu	1
+电报式语言	dian bao shi yu yan	1
+电磁波频谱	dian ci bo pin pu	1
+电缆特性	dian lan te xing	1
+电脑仿真	dian nao fang zhen	1
+电脑化测验	dian nao hua ce yan	1
+电脑化测验解释	dian nao hua ce yan jie shi	1
+电脑化训练法	dian nao hua xun lian fa	1
+电脑化适应性测验	dian nao hua shi ying xing ce yan	1
+电脑支持协同工作	dian nao zhi chi xie tong gong zuo	1
+电脑模型	dian nao mo xing	1
+电脑视觉	dian nao shi jue	1
+电脑辅助学习	dian nao fu zhu xue xi	1
+电脑辅助测验系统	dian nao fu zhu ce yan xi tong	1
+电视暴力	dian shi bao li	1
+男性中心理论	nan xing zhong xin li lun	1
+男性勃起疾患	nan xing bo qi ji huan	1
+男性导向建构	nan xing dao xiang jian gou	1
+男性心理学	nan xing xin li xue	1
+男性认同	nan xing ren tong	1
+男扮女装者	nan ban nv zhuang zhe	1
+画人测验	hua ren ce yan	1
+画图技术	hua tu ji shu	1
+界线紊乱	jie xian wen luan	1
+界限议题	jie xian yi ti	1
+畏避行为	wei bi xing wei	1
+畸零定价	ji ling ding jia	1
+疏离传感验	shu li chuan gan yan	1
+疏离团体	shu li tuan ti	1
+疏离型父母	shu li xing fu mu	1
+疏离性人格	shu li xing ren ge	1
+疯狂之爱	feng kuang zhi ai	1
+疼痛疾患	teng tong ji huan	1
+疼痛闸门控制论	teng tong zha men kong zhi lun	1
+疾病模式	ji bing mo shi	1
+疾病焦虑障碍症	ji bing jiao lv zhang ai zheng	1
+疾病的细菌理论	ji bing de xi jun li lun	1
+疾病的适应	ji bing de shi ying	1
+病态性赌博	bing tai xing du bo	1
+病毒式行销	bing du shi xing xiao	1
+病程调节因素	bing cheng tiao jie yin su	1
+痕迹制约	hen ji zhi yue	1
+痕迹消退	hen ji xiao tui	1
+痕迹理论	hen ji li lun	1
+痛觉感受器	tong jue gan shou qi	1
+痛觉特殊功能论	tong jue te shu gong neng lun	1
+痛觉计	tong jue ji	1
+白昼清醒行为功能	bai zhou qing xing xing wei gong neng	1
+白痴特才	bai chi te cai	1
+皮亚杰理论	pi ya jie li lun	1
+皮尔森相关	pi er sen xiang guan	1
+皮尔森相关系数	pi er sen xiang guan xi shu	1
+皮质层激发	pi zhi ceng ji fa	1
+皮质层灰质	pi zhi ceng hui zhi	1
+皮质性色盲	pi zhi xing se mang	1
+皮质放大因数	pi zhi fang da yin shu	1
+皮质活动	pi zhi huo dong	1
+皮质细胞	pi zhi xi bao	1
+皮质醇过低	pi zhi chun guo di	1
+皮质醇过多	pi zhi chun guo duo	1
+监护式照顾	jian hu shi zhao gu	1
+监狱经验	jian yu jing yan	1
+目击者证词	mu ji zhe zheng ci	1
+目标反应	mu biao fan ying	1
+目标取向领导者	mu biao qu xiang ling dao zhe	1
+目标导向取向	mu biao dao xiang qu xiang	1
+目标导向学习	mu biao dao xiang xue xi	1
+目标导向思维	mu biao dao xiang si wei	1
+目标行为	mu biao xing wei	1
+目标调整行为	mu biao tiao zheng xing wei	1
+目标达成取向领导者	mu biao da cheng qu xiang ling dao zhe	1
+目标阅听者	mu biao yue ting zhe	1
+目的性价值观	mu di xing jia zhi guan	1
+目的论伦理学	mu di lun lun li xue	1
+盲测试	mang ce shi	1
+直接再购	zhi jie zai gou	1
+直接团体	zhi jie tuan ti	1
+直接指令	zhi jie zhi ling	1
+直接教学	zhi jie jiao xue	1
+直接比较性广告	zhi jie bi jiao xing guang gao	1
+直接知觉	zhi jie zhi jue	1
+直立猿人	zhi li yuan ren	1
+直线主管	zhi xian zhu guan	1
+直觉学习	zhi jue xue xi	1
+直觉式推理	zhi jue shi tui li	1
+直角偏误	zhi jiao pian wu	1
+相互式教学	xiang hu shi jiao xue	1
+相互抑制	xiang hu yi zhi	1
+相似他人	xiang si ta ren	1
+相似原则	xiang si yuan ze	1
+相似理论	xiang si li lun	1
+相似端	xiang si duan	1
+相位感受器	xiang wei gan shou qi	1
+相依样本	xiang yi yang ben	1
+相依自我概念	xiang yi zi wo gai nian	1
+相加混色	xiang jia hun se	1
+相反的吸引	xiang fan de xi yin	1
+相反的论点	xiang fan de lun dian	1
+相对位置捷思法	xiang dui wei zhi jie si fa	1
+相对剥夺	xiang dui bo duo	1
+相对历程假说	xiang dui li cheng jia shuo	1
+相对资源论	xiang dui zi yuan lun	1
+相等百分位数法	xiang deng bai fen wei shu fa	1
+真分数理论	zhen fen shu li lun	1
+真实上限	zhen shi shang xian	1
+真实下限	zhen shi xia xian	1
+真实实验研究	zhen shi shi yan yan jiu	1
+真实自我形象	zhen shi zi wo xing xiang	1
+真实评量	zhen shi ping liang	1
+真实运动	zhen shi yun dong	1
+眨眼制约	zha yan zhi yue	1
+眨眼反应	zha yan fan ying	1
+眼动电波图	yan dong dian bo tu	1
+眼动追踪技术	yan dong zhui zong ji shu	1
+眼手协调	yan shou xie tiao	1
+眼球辐辏运动	yan qiu fu cou yun dong	1
+眼球颤动	yan qiu chan dong	1
+眼眶额叶切除术	yan kuang e ye qie chu shu	1
+眼窝额叶皮质	yan wo e ye pi zhi	1
+睡眠中枢	shui mian zhong shu	1
+睡眠呼吸中止	shui mian hu xi zhong zhi	1
+睡眠呼吸中止症候群	shui mian hu xi zhong zhi zheng hou qun	1
+睡眠复原	shui mian fu yuan	1
+睡眠复原理论	shui mian fu yuan li lun	1
+睡眠状态错觉	shui mian zhuang tai cuo jue	1
+睡眠纺锤波	shui mian fang chui bo	1
+睡眠驱力	shui mian qu li	1
+督导者	du dao zhe	1
+瞻妄震颤	zhan wang zhen chan	1
+矛盾型不安全依附	mao dun xing bu an quan yi fu	1
+矛盾型不安全焦虑依附	mao dun xing bu an quan jiao lv yi fu	1
+矛盾型焦虑依附	mao dun xing jiao lv yi fu	1
+矛盾意向	mao dun yi xiang	1
+矛盾意象法	mao dun yi xiang fa	1
+矛盾睡眠	mao dun shui mian	1
+矢量心理学	shi liang xin li xue	1
+知觉不平衡	zhi jue bu ping heng	1
+知觉分析者	zhi jue fen xi zhe	1
+知觉历程	zhi jue li cheng	1
+知觉发展	zhi jue fa zhan	1
+知觉图	zhi jue tu	1
+知觉场	zhi jue chang	1
+知觉型	zhi jue xing	1
+知觉干扰	zhi jue gan rao	1
+知觉平衡	zhi jue ping heng	1
+知觉广度	zhi jue guang du	1
+知觉态度	zhi jue tai du	1
+知觉扭曲	zhi jue niu qu	1
+知觉痕迹	zhi jue hen ji	1
+知觉相似性	zhi jue xiang si xing	1
+知觉组织	zhi jue zu zhi	1
+知觉组织律	zhi jue zu zhi lv	1
+知觉组织支持	zhi jue zu zhi zhi chi	1
+知觉防卫	zhi jue fang wei	1
+知觉阻隔	zhi jue zu ge	1
+知觉集中倾向	zhi jue ji zhong qing xiang	1
+知觉风险	zhi jue feng xian	1
+知识取向测验	zhi shi qu xiang ce yan	1
+知识表征	zhi shi biao zheng	1
+矩阵式结构	ju zhen shi jie gou	1
+矩阵推理	ju zhen tui li	1
+矫正性情绪经验	jiao zheng xing qing xu jing yan	1
+短日节律	duan ri jie lv	1
+短期保存	duan qi bao cun	1
+短期咨商	duan qi zi shang	1
+短期心理动力治疗	duan qi xin li dong li zhi liao	1
+短期记忆广度	duan qi ji yi guang du	1
+矿物皮质酮	kuang wu pi zhi tong	1
+破坏性冲突	po huai xing chong tu	1
+碳酸胆碱	tan suan dan jian	1
+磷酸肌醇酯	lin suan ji chun zhi	1
+示范原则	shi fan yuan ze	1
+社交技巧训练	she jiao ji qiao xun lian	1
+社交表达风格	she jiao biao da feng ge	1
+社会主义女性主义	she hui zhu yi nv xing zhu yi	1
+社会交换理论	she hui jiao huan li lun	1
+社会从众	she hui cong zhong	1
+社会价值取向	she hui jia zhi qu xiang	1
+社会优势取向	she hui you shi qu xiang	1
+社会优势理论	she hui you shi li lun	1
+社会关系图	she hui guan xi tu	1
+社会兴趣	she hui xing qu	1
+社会兴趣指针	she hui xing qu zhi zhen	1
+社会再适应	she hui zai shi ying	1
+社会再适应量表	she hui zai shi ying liang biao	1
+社会冲击	she hui chong ji	1
+社会冲击理论	she hui chong ji li lun	1
+社会刻板印象	she hui ke ban yin xiang	1
+社会动机	she hui dong ji	1
+社会参照	she hui can zhao	1
+社会学习理论	she hui xue xi li lun	1
+社会寂寞	she hui ji mo	1
+社会年龄	she hui nian ling	1
+社会建构主义	she hui jian gou zhu yi	1
+社会建构式教室	she hui jian gou shi jiao shi	1
+社会影响度	she hui ying xiang du	1
+社会志	she hui zhi	1
+社会性变项	she hui xing bian xiang	1
+社会性笑容	she hui xing xiao rong	1
+社会情绪发展	she hui qing xu fa zhan	1
+社会情绪性选择理论	she hui qing xu xing xuan ze li lun	1
+社会戏剧性游戏	she hui xi ju xing you xi	1
+社会抑制	she hui yi zhi	1
+社会推论	she hui tui lun	1
+社会文化历史学派	she hui wen hua li shi xue pai	1
+社会文化取向	she hui wen hua qu xiang	1
+社会文化理论	she hui wen hua li lun	1
+社会智力	she hui zhi li	1
+社会消息处理历程	she hui xiao xi chu li li cheng	1
+社会渗透	she hui shen tou	1
+社会渗透理论	she hui shen tou li lun	1
+社会生物学取向	she hui sheng wu xue qu xiang	1
+社会生物学理论	she hui sheng wu xue li lun	1
+社会病态	she hui bing tai	1
+社会病理学	she hui bing li xue	1
+社会知觉	she hui zhi jue	1
+社会确认	she hui que ren	1
+社会神经科学	she hui shen jing ke xue	1
+社会禁忌	she hui jin ji	1
+社会缩影	she hui suo ying	1
+社会老龄化理论	she hui lao ling hua li lun	1
+社会脉络	she hui mai luo	1
+社会自我形象	she hui zi wo xing xiang	1
+社会行销概念	she hui xing xiao gai nian	1
+社会表征	she hui biao zheng	1
+社会角色理论	she hui jue se li lun	1
+社会计量法	she hui ji liang fa	1
+社会认知神经科学	she hui ren zhi shen jing ke xue	1
+社会责任规范	she hui ze ren gui fan	1
+社会起因假说	she hui qi yin jia shuo	1
+社会边缘型心理病态	she hui bian yuan xing xin li bing tai	1
+社会退缩	she hui tui suo	1
+社会选择理论	she hui xuan ze li lun	1
+社会陪伴	she hui pei ban	1
+社区强化机制取向	she qu qiang hua ji zhi qu xiang	1
+社区心理健康改革运动	she qu xin li jian kang gai ge yun dong	1
+社经地位	she jing di wei	1
+社经脉络	she jing mai luo	1
+祈使手势	qi shi shou shi	1
+祖母细胞	zu mu xi bao	1
+神圣化对象	shen sheng hua dui xiang	1
+神圣化对象消费	shen sheng hua dui xiang xiao fei	1
+神智清明的梦	shen zhi qing ming de meng	1
+神经传导物衡鉴	shen jing chuan dao wu heng jian	1
+神经元学说	shen jing yuan xue shuo	1
+神经分化	shen jing fen hua	1
+神经心理药物学	shen jing xin li yao wu xue	1
+神经性病变疼痛	shen jing xing bing bian teng tong	1
+神经敏感化	shen jing min gan hua	1
+神经新生	shen jing xin sheng	1
+神经沟	shen jing gou	1
+神经滋养因数	shen jing zi yang yin shu	1
+神经炼	shen jing lian	1
+神经生理衡鉴	shen jing sheng li heng jian	1
+神经生长因数	shen jing sheng zhang yin shu	1
+神经皮节	shen jing pi jie	1
+神经科学派典	shen jing ke xue pai dian	1
+神经类固醇	shen jing lei gu chun	1
+神经纤维丝	shen jing xian wei si	1
+神经经济学	shen jing jing ji xue	1
+神经胶细胞	shen jing jiao xi bao	1
+神经节点	shen jing jie dian	1
+神经行销	shen jing xing xiao	1
+神经衡鉴	shen jing heng jian	1
+神经语言学	shen jing yu yan xue	1
+神经质焦虑	shen jing zhi jiao lv	1
+神经质的完美主义	shen jing zhi de wan mei zhu yi	1
+神经质竞争	shen jing zhi jing zheng	1
+神经质需求	shen jing zhi xu qiu	1
+神经轴突结节	shen jing zhou tu jie jie	1
+神经退化	shen jing tui hua	1
+神经造影	shen jing zao ying	1
+神经链接	shen jing lian jie	1
+禁忌效应	jin ji xiao ying	1
+禁食型厌食症	jin shi xing yan shi zheng	1
+离均差分数	li jun cha fen shu	1
+离婚者一期	li hun zhe yi qi	1
+离婚者二期	li hun zhe er qi	1
+离子信道病变	li zi xin dao bing bian	1
+离差智力	li cha zhi li	1
+离散系数	li san xi shu	1
+离胺酸	li an suan	1
+离间系数	li jian xi shu	1
+私人品牌	si ren pin pai	1
+私我自我意识	si wo zi wo yi shi	1
+私有品	si you pin	1
+种族描述	zhong zu miao shu	1
+种族认同	zhong zu ren tong	1
+科学万能主义	ke xue wan neng zhu yi	1
+科技性创新产品	ke ji xing chuang xin chan pin	1
+科技畏惧症	ke ji wei ju zheng	1
+积极想像	ji ji xiang xiang	1
+移动式睡眠多相仪	yi dong shi shui mian duo xiang yi	1
+移情分析	yi qing fen xi	1
+稀有模式	xi you mo shi	1
+程序性记忆	cheng xu xing ji yi	1
+稳定等值系数	wen ding deng zhi xi shu	1
+穹窿下器	qiong long xia qi	1
+空巢症候群	kong chao zheng hou qun	1
+空椅法	kong yi fa	1
+空间加成性	kong jian jia cheng xing	1
+空间性向测验	kong jian xing xiang ce yan	1
+空间性阅读不能	kong jian xing yue du bu neng	1
+空间智力	kong jian zhi li	1
+空间认知	kong jian ren zhi	1
+空间频率理论	kong jian pin lv li lun	1
+空间频率过滤模型	kong jian pin lv guo lv mo xing	1
+穿梭箱	chuan suo xiang	1
+突变种	tu bian zhong	1
+突显性	tu xian xing	1
+突显线索	tu xian xian suo	1
+突现效果	tu xian xiao guo	1
+突触传导	tu chu chuan dao	1
+突触传导物	tu chu chuan dao wu	1
+突触修剪	tu chu xiu jian	1
+突触前神经元	tu chu qian shen jing yuan	1
+突触后受器	tu chu hou shou qi	1
+突触后神经元	tu chu hou shen jing yuan	1
+突触迟滞	tu chu chi zhi	1
+突触重塑	tu chu chong su	1
+突触重组	tu chu chong zu	1
+突触间隙	tu chu jian xi	1
+窄的分类者	zhai de fen lei zhe	1
+窒噎效果	zhi ye xiao guo	1
+窒息畏惧症	zhi xi wei ju zheng	1
+立体定位仪	li ti ding wei yi	1
+立体定位图谱	li ti ding wei tu pu	1
+立体定位技术	li ti ding wei ji shu	1
+立体知觉	li ti zhi jue	1
+立即性记忆	li ji xing ji yi	1
+立即早期基因	li ji zao qi ji yin	1
+立意采样	li yi cai yang	1
+竞争倾向	jing zheng qing xiang	1
+竞争动机	jing zheng dong ji	1
+竞争性配体	jing zheng xing pei ti	1
+竞争议价行为	jing zheng yi jia xing wei	1
+童年失忆症	tong nian shi yi zheng	1
+端点细胞	duan dian xi bao	1
+笔迹学	bi ji xue	1
+符号交互理论	fu hao jiao hu li lun	1
+符号刺激	fu hao ci ji	1
+符号学习	fu hao xue xi	1
+符号学习理论	fu hao xue xi li lun	1
+符号检定	fu hao jian ding	1
+符号表征	fu hao biao zheng	1
+符号表征阶段	fu hao biao zheng jie duan	1
+第一型双相情绪障碍症	di yi xing shuang xiang qing xu zhang ai zheng	1
+第一型类香草素受器	di yi xing lei xiang cao su shou qi	1
+第一轴向疾患	di yi zhou xiang ji huan	1
+第三变项	di san bian xiang	1
+第三轴向疾患	di san zhou xiang ji huan	1
+第二型双相情绪障碍症	di er xing shuang xiang qing xu zhang ai zheng	1
+第二型多巴胺受体	di er xing duo ba an shou ti	1
+第二轴向疾患	di er zhou xiang ji huan	1
+第五轴向疾患	di wu zhou xiang ji huan	1
+第四轴向疾患	di si zhou xiang ji huan	1
+等亮度	deng liang du	1
+等值模型	deng zhi mo xing	1
+等值测验	deng zhi ce yan	1
+等分散性	deng fen san xing	1
+等化分数	deng hua fen shu	1
+等响度曲线	deng xiang du qu xian	1
+等响曲线	deng xiang qu xian	1
+等能光谱	deng neng guang pu	1
+等距分类	deng ju fen lei	1
+等距变项	deng ju bian xiang	1
+等距采样	deng ju cai yang	1
+筑巢行为	zhu chao xing wei	1
+策略性自我呈现	ce lve xing zi wo cheng xian	1
+筛选测验	shai xuan ce yan	1
+简单加总法则	jian dan jia zong fa ze	1
+简单反应时间	jian dan fan ying shi jian	1
+简单细胞	jian dan xi bao	1
+简式症状量表	jian shi zheng zhuang liang biao	1
+简式精神评定量表	jian shi jing shen ping ding liang biao	1
+简述语意	jian shu yu yi	1
+算术缺陷症	suan shu que xian zheng	1
+管理接班人计划	guan li jie ban ren ji hua	1
+管理方格理论	guan li fang ge li lun	1
+管辖建构	guan xia jian gou	1
+类似联想	lei si lian xiang	1
+类似链接	lei si lian jie	1
+类别取向分类	lei bie qu xiang fen lei	1
+类别变项	lei bie bian xiang	1
+类别基础策略	lei bie ji chu ce lve	1
+类别推理	lei bie tui li	1
+类别知觉	lei bie zhi jue	1
+类别线索	lei bie xian suo	1
+类别群聚法	lei bie qun ju fa	1
+类固醇荷尔蒙	lei gu chun he er meng	1
+类忧郁行为	lei you yu xing wei	1
+类我偏误	lei wo pian wu	1
+类推论证	lei tui lun zheng	1
+类神经网络	lei shen jing wang luo	1
+类胰岛素生长因数	lei yi dao su sheng zhang yin shu	1
+类脂质蛋白沉积症	lei zhi zhi dan bai chen ji zheng	1
+类鸦片	lei ya pian	1
+类鸦片受体	lei ya pian shou ti	1
+类鸦片止痛剂	lei ya pian zhi tong ji	1
+类鸦片胜肽	lei ya pian sheng tai	1
+精子竞争	jing zi jing zheng	1
+精熟动机	jing shu dong ji	1
+精熟取向	jing shu qu xiang	1
+精熟学习	jing shu xue xi	1
+精熟挑战目标	jing shu tiao zhan mu biao	1
+精熟游戏	jing shu you xi	1
+精熟目标	jing shu mu biao	1
+精神官能疾患	jing shen guan neng ji huan	1
+精神病特征	jing shen bing te zheng	1
+精神病疾患	jing shen bing ji huan	1
+精神错乱辩护改革法案	jing shen cuo luan bian hu gai ge fa an	1
+精细动作发展	jing xi dong zuo fa zhan	1
+精致化复诵	jing zhi hua fu song	1
+精致化策略	jing zhi hua ce lve	1
+系统取向咨商督导	xi tong qu xiang zi shang du dao	1
+系统回馈	xi tong hui kui	1
+系统间系统	xi tong jian xi tong	1
+素朴心理学	su pu xin li xue	1
+索引特征	suo yin te zheng	1
+紧张理论	jin zhang li lun	1
+紧急情境	jin ji qing jing	1
+累积次数多边图	lei ji ci shu duo bian tu	1
+累积消费	lei ji xiao fei	1
+累积记录	lei ji ji lu	1
+繁殖相关因素	fan zhi xiang guan yin su	1
+红藻氨酸受体	hong zao an suan shou ti	1
+纤毛细胞	xian mao xi bao	1
+纤毛肌	xian mao ji	1
+约会强暴	yue hui qiang bao	1
+约拿情结	yue na qing jie	1
+级量电位	ji liang dian wei	1
+纪律管教	ji lv guan jiao	1
+纯冲动购买	chun chong dong gou mai	1
+纯品系	chun pin xi	1
+纵贯性分析	zong guan xing fen xi	1
+纵贯性设计	zong guan xing she ji	1
+纸笔测验	zhi bi ce yan	1
+纸笔迷津	zhi bi mi jin	1
+纹理梯度	wen li ti du	1
+纽科检定	niu ke jian ding	1
+线性三段论证	xian xing san duan lun zheng	1
+线性模式	xian xing mo shi	1
+线索回忆	xian suo hui yi	1
+线索回忆作业	xian suo hui yi zuo ye	1
+线索有效性	xian suo you xiao xing	1
+线索诱发用药	xian suo you fa yong yao	1
+线索诱发的恐慌发作	xian suo you fa de kong huang fa zuo	1
+组内变异量	zu nei bian yi liang	1
+组内常模	zu nei chang mo	1
+组平均数	zu ping jun shu	1
+组织士气	zu zhi shi qi	1
+组织推论	zu zhi tui lun	1
+组织效应	zu zhi xiao ying	1
+组织更替图表	zu zhi geng ti tu biao	1
+组织架构图表	zu zhi jia gou tu biao	1
+组织消费者	zu zhi xiao fei zhe	1
+组织策略	zu zhi ce lve	1
+组织精简	zu zhi jing jian	1
+组织结构扁平化	zu zhi jie gou bian ping hua	1
+组织购买决策	zu zhi gou mai jue ce	1
+组群原则	zu qun yuan ze	1
+组间变异	zu jian bian yi	1
+细胞之免疫系统	xi bao zhi mian yi xi tong	1
+细胞凋亡抑制蛋白	xi bao diao wang yi zhi dan bai	1
+细胞分枝	xi bao fen zhi	1
+细胞命运	xi bao ming yun	1
+细胞本体	xi bao ben ti	1
+细胞群组	xi bao qun zu	1
+细胞自主分化	xi bao zi zhu fen hua	1
+细胞间交互作用	xi bao jian jiao hu zuo yong	1
+细胞黏着分子	xi bao nian zhuo fen zi	1
+终极归因偏误	zhong ji gui yin pian wu	1
+经前症候群	jing qian zheng hou qun	1
+经期前情绪障碍症	jing qi qian qing xu zhang ai zheng	1
+经济心理学	jing ji xin li xue	1
+经验事件	jing yan shi jian	1
+经验分论	jing yan fen lun	1
+经验周期	jing yan zhou qi	1
+经验心理学	jing yan xin li xue	1
+经验性团体	jing yan xing tuan ti	1
+经验性家庭治疗	jing yan xing jia ting zhi liao	1
+经验性消费者信念	jing yan xing xiao fei zhe xin nian	1
+经验的统合	jing yan de tong he	1
+经验采样法	jing yan cai yang fa	1
+结合位	jie he wei	1
+结局论	jie ju lun	1
+结构主义取向	jie gou zhu yi qu xiang	1
+结构凝聚力	jie gou ning ju li	1
+结构化测验	jie gou hua ce yan	1
+结构原则	jie gou yuan ze	1
+结构式观察法	jie gou shi guan cha fa	1
+结构式诊断晤谈	jie gou shi zhen duan wu tan	1
+结构性社会支持	jie gou xing she hui zhi chi	1
+结构模糊问题	jie gou mo hu wen ti	1
+结构良好的问题	jie gou liang hao de wen ti	1
+结果主义	jie guo zhu yi	1
+结果测量	jie guo ce liang	1
+结果知识	jie guo zhi shi	1
+结果预期	jie guo yu qi	1
+结节乳突神经核	jie jie ru tu shen jing he	1
+绝对决策	jue dui jue ce	1
+绝对必要之职业资格	jue dui bi yao zhi zhi ye zi ge	1
+绝对论	jue dui lun	1
+统我的功能自主	tong wo de gong neng zi zhu	1
+统我的奋斗	tong wo de fen dou	1
+统整理论	tong zheng li lun	1
+统计假设检定	tong ji jia she jian ding	1
+统计决策	tong ji jue ce	1
+统计检定力	tong ji jian ding li	1
+绩效回馈	ji xiao hui kui	1
+维也纳学派	wei ye na xue pai	1
+维持性复诵	wei chi xing fu song	1
+综合成就测验	zong he cheng jiu ce yan	1
+绿色行销	lv se xing xiao	1
+缄默症	jian mo zheng	1
+编码偏误	bian ma pian wu	1
+编码特定性	bian ma te ding xing	1
+缺氧性智能障碍	que yang xing zhi neng zhang ai	1
+缺省因果式推理	que sheng yin guo shi tui li	1
+网状脊髓径	wang zhuang ji sui jing	1
+网络协助	wang luo xie zhu	1
+网络咨商	wang luo zi shang	1
+网络心理学	wang luo xin li xue	1
+网络性爱	wang luo xing ai	1
+罗德不完全语句测验	luo de bu wan quan yu ju ce yan	1
+罗杰斯自我理论	luo jie si zi wo li lun	1
+罗桑智力测验	luo sang zhi li ce yan	1
+罪犯心理矫治	zui fan xin li jiao zhi	1
+罹病信念	li bing xin nian	1
+罹病风险	li bing feng xian	1
+美国人事与辅导学会	mei guo ren shi yu fu dao xue hui	1
+美国传统基金会	mei guo chuan tong ji jin hui	1
+美国咨商与发展学会	mei guo zi shang yu fa zhan xue hui	1
+美国咨商学会	mei guo zi shang xue hui	1
+美国团体心理治疗学会	mei guo tuan ti xin li zhi liao xue hui	1
+美国大学测验	mei guo da xue ce yan	1
+美国大学测验服务社	mei guo da xue ce yan fu wu she	1
+美国失能法案	mei guo shi neng fa an	1
+美国式手语	mei guo shi shou yu	1
+美国教育测验服务社	mei guo jiao yu ce yan fu wu she	1
+美国整型外科医师协会	mei guo zheng xing wai ke yi shi xie hui	1
+美国智能不足协会	mei guo zhi neng bu zu xie hui	1
+美国法律研究院规章	mei guo fa lv yan jiu yuan gui zhang	1
+美国精神医学学会	mei guo jing shen yi xue xue hui	1
+美国退休人员协会	mei guo tui xiu ren yuan xie hui	1
+美国食品暨药物管理局	mei guo shi pin ji yao wu guan li ju	1
+美学知觉测验	mei xue zhi jue ce yan	1
+群众行为	qun zhong xing wei	1
+群体取向	qun ti qu xiang	1
+群聚采样	qun ju cai yang	1
+老人健康照护	lao ren jian kang zhao hu	1
+老化斑块	lao hua ban kuai	1
+老年失智症	lao nian shi zhi zheng	1
+考夫曼儿童评鉴组合	kao fu man er tong ping jian zu he	1
+耐久财	nai jiu cai	1
+耳声传射	er sheng chuan she	1
+耳蜗中管道	er wo zhong guan dao	1
+耳蜗中阶	er wo zhong jie	1
+耳蜗前庭阶	er wo qian ting jie	1
+耳蜗放大器	er wo fang da qi	1
+耳蜗神经	er wo shen jing	1
+耳蜗鼓膜管	er wo gu mo guan	1
+耳蜗鼓阶	er wo gu jie	1
+职业偏好量表	zhi ye pian hao liang biao	1
+职业兴趣量表	zhi ye xing qu liang biao	1
+职业压力管理方案	zhi ye ya li guan li fang an	1
+职业咨商	zhi ye zi shang	1
+职业复健	zhi ye fu jian	1
+职业建构系统	zhi ye jian gou xi tong	1
+职业心理学	zhi ye xin li xue	1
+职业性向	zhi ye xing xiang	1
+职业性向测验	zhi ye xing xiang ce yan	1
+职业自我探索量表	zhi ye zi wo tan suo liang biao	1
+职场健康心理学	zhi chang jian kang xin li xue	1
+职场心理学	zhi chang xin li xue	1
+职能模式	zhi neng mo shi	1
+联合家族治疗	lian he jia zu zhi liao	1
+联合皮质	lian he pi zhi	1
+联想主义	lian xiang zhu yi	1
+联想值	lian xiang zhi	1
+联想型长效增益作用	lian xiang xing chang xiao zeng yi zuo yong	1
+联想律	lian xiang lv	1
+联想心理学	lian xiang xin li xue	1
+联想思考	lian xiang si kao	1
+联想技术	lian xiang ji shu	1
+联想机制	lian xiang ji zhi	1
+联想网络模式	lian xiang wang luo mo shi	1
+聚光灯效应	ju guang deng xiao ying	1
+聚合理论	ju he li lun	1
+聚敛性思考	ju lian xing si kao	1
+肌伸张反射	ji shen zhang fan she	1
+肌梭传入神经元	ji suo chuan ru shen jing yuan	1
+肌梭外纤维	ji suo wai xian wei	1
+肌肉萎缩蛋白	ji rou wei suo dan bai	1
+肌醇三磷酸	ji chun san lin suan	1
+肛门性格	gang men xing ge	1
+肠抑胃激素	chang yi wei ji su	1
+肠道神经系统	chang dao shen jing xi tong	1
+股票选择权	gu piao xuan ze quan	1
+肤电传导	fu dian chuan dao	1
+肤电反应	fu dian fan ying	1
+肤电活动	fu dian huo dong	1
+肤电流反应	fu dian liu fan ying	1
+肥胖体型	fei pang ti xing	1
+肯德尔和谐系数	ken de er he xie xi shu	1
+肾上腺生殖症候群	shen shang xian sheng zhi zheng hou qun	1
+肾上腺素拮抗剂	shen shang xian su jie kang ji	1
+肾上腺素致效剂	shen shang xian su zhi xiao ji	1
+胃肠激素	wei chang ji su	1
+胆汁型	dan zhi xing	1
+胆碱酯分解酵素抑制剂	dan jian zhi fen jie jiao su yi zhi ji	1
+背柱系统	bei zhu xi tong	1
+胎儿烟毒症候群	tai er yan du zheng hou qun	1
+胎儿皮脂	tai er pi zhi	1
+胎儿酒精效应	tai er jiu jing xiao ying	1
+胎儿酒精症候群	tai er jiu jing zheng hou qun	1
+胜肽类神经传导物质	sheng tai lei shen jing chuan dao wu zhi	1
+胜肽类荷尔蒙	sheng tai lei he er meng	1
+胰岛素引发昏厥治疗法	yi dao su yin fa hun jue zhi liao fa	1
+胰岛腺亢进	yi dao xian kang jin	1
+胰岛腺功能低下	yi dao xian gong neng di xia	1
+胼胝型运用失能症	pian zhi xing yun yong shi neng zheng	1
+能力增进观	neng li zeng jin guan	1
+能力本质观	neng li ben zhi guan	1
+能力特质	neng li te zhi	1
+能力逃避目标	neng li tao bi mu biao	1
+能斯特公式	neng si te gong shi	1
+能量保留	neng liang bao liu	1
+脂肪存积层	zhi fang cun ji ceng	1
+脂质分解	zhi zhi fen jie	1
+脂质剥夺	zhi zhi bo duo	1
+脂质恒定理论	zhi zhi heng ding li lun	1
+脂质生成	zhi zhi sheng cheng	1
+脊椎动脉	ji zhui dong mai	1
+脊髓截断动物	ji sui jie duan dong wu	1
+脊髓视丘系统	ji sui shi qiu xi tong	1
+脑下垂体释放激素	nao xia chui ti shi fang ji su	1
+脑仿真	nao fang zhen	1
+脑半球	nao ban qiu	1
+脑叶切除术	nao ye qie chu shu	1
+脑垂体后叶	nao chui ti hou ye	1
+脑室周围组织	nao shi zhou wei zu zhi	1
+脑室系统	nao shi xi tong	1
+脑波图	nao bo tu	1
+脑波记录器	nao bo ji lu qi	1
+脑电位	nao dian wei	1
+脑病变	nao bing bian	1
+脑白质切断器	nao bai zhi qie duan qi	1
+脑白质白斑	nao bai zhi bai ban	1
+脑皮质联合区	nao pi zhi lian he qu	1
+脑磁波仪	nao ci bo yi	1
+脑部上位离断法	nao bu shang wei li duan fa	1
+脑部深层刺激	nao bu shen ceng ci ji	1
+脑部电刺激	nao bu dian ci ji	1
+脚本分析	jiao ben fen xi	1
+脱序型自杀	tuo xu xing zi sha	1
+脸孔失认症	lian kong shi ren zheng	1
+脸孔知觉	lian kong zhi jue	1
+腕骨隧道症候群	wan gu sui dao zheng hou qun	1
+腰椎神经	yao zhui shen jing	1
+腹内侧下视丘症候群	fu nei ce xia shi qiu zheng hou qun	1
+腹语效应	fu yu xiao ying	1
+腺甘酸	xian gan suan	1
+腺苷酸环化酵素	xian gan suan huan hua jiao su	1
+自主单方面决策	zi zhu dan fang mian jue ce	1
+自主工作团队	zi zhu gong zuo tuan dui	1
+自主控制的神经系统	zi zhu kong zhi de shen jing xi tong	1
+自主注意	zi zhu zhu yi	1
+自主运动障碍	zi zhu yun dong zhang ai	1
+自传式记忆	zi zhuan shi ji yi	1
+自传记忆自我	zi zhuan ji yi zi wo	1
+自信心训练	zi xin xin xun lian	1
+自利认知	zi li ren zhi	1
+自制型商店	zi zhi xing shang dian	1
+自动化从众	zi dong hua cong zhong	1
+自动化历程	zi dong hua li cheng	1
+自动化思考	zi dong hua si kao	1
+自动化警戒	zi dong hua jing jie	1
+自动效果	zi dong xiao guo	1
+自动现象	zi dong xian xiang	1
+自动运动错觉	zi dong yun dong cuo jue	1
+自助团体	zi zhu tuan ti	1
+自助式安养院	zi zhu shi an yang yuan	1
+自发活动	zi fa huo dong	1
+自律阶段	zi lv jie duan	1
+自愿主义	zi yuan zhu yi	1
+自我一致性	zi wo yi zhi xing	1
+自我中心定向	zi wo zhong xin ding xiang	1
+自我中心语言	zi wo zhong xin yu yan	1
+自我价值定向	zi wo jia zhi ding xiang	1
+自我价值定向理论	zi wo jia zhi ding xiang li lun	1
+自我做为知者	zi wo zuo wei zhi zhe	1
+自我催眠模式	zi wo cui mian mo shi	1
+自我决定理论	zi wo jue ding li lun	1
+自我分化	zi wo fen hua	1
+自我分歧	zi wo fen qi	1
+自我原型	zi wo yuan xing	1
+自我参照	zi wo can zhao	1
+自我参照效果	zi wo can zhao xiao guo	1
+自我反映	zi wo fan ying	1
+自我回归移动平均	zi wo hui gui yi dong ping jun	1
+自我基模	zi wo ji mo	1
+自我完成象征论	zi wo wan cheng xiang zheng lun	1
+自我实现的指针	zi wo shi xian de zhi zhen	1
+自我客体	zi wo ke ti	1
+自我客观化	zi wo ke guan hua	1
+自我导向型悲伤同理	zi wo dao xiang xing bei shang tong li	1
+自我引导	zi wo yin dao	1
+自我强度	zi wo qiang du	1
+自我归因理论	zi wo gui yin li lun	1
+自我形象一致性模型	zi wo xing xiang yi zhi xing mo xing	1
+自我性能	zi wo xing neng	1
+自我性能理论	zi wo xing neng li lun	1
+自我性能的觉知	zi wo xing neng de jue zhi	1
+自我性能训练	zi wo xing neng xun lian	1
+自我性能预期	zi wo xing neng yu qi	1
+自我情操	zi wo qing cao	1
+自我意识情绪	zi wo yi shi qing xu	1
+自我慈悲	zi wo ci bei	1
+自我打击	zi wo da ji	1
+自我扩展	zi wo kuo zhan	1
+自我扩张	zi wo kuo zhang	1
+自我投注	zi wo tou zhu	1
+自我抗拒	zi wo kang ju	1
+自我指导训练	zi wo zhi dao xun lian	1
+自我挫败	zi wo cuo bai	1
+自我挫败信念	zi wo cuo bai xin nian	1
+自我挫败策略	zi wo cuo bai ce lve	1
+自我暗示放松训练	zi wo an shi fang song xun lian	1
+自我暗示训练	zi wo an shi xun lian	1
+自我标准	zi wo biao zhun	1
+自我涉入	zi wo she ru	1
+自我涵盖他人量表	zi wo han gai ta ren liang biao	1
+自我焦点目标	zi wo jiao dian mu biao	1
+自我特性描述	zi wo te xing miao shu	1
+自我犒赏	zi wo kao shang	1
+自我界线	zi wo jie xian	1
+自我疏离	zi wo shu li	1
+自我知觉	zi wo zhi jue	1
+自我知识	zi wo zhi shi	1
+自我管理方案	zi wo guan li fang an	1
+自我系统	zi wo xi tong	1
+自我统整	zi wo tong zheng	1
+自我聚焦	zi wo ju jiao	1
+自我肯定理论	zi wo ken ding li lun	1
+自我肯定社区治疗模式	zi wo ken ding she qu zhi liao mo shi	1
+自我肯定行为	zi wo ken ding xing wei	1
+自我肯定训练	zi wo ken ding xun lian	1
+自我观察技术	zi wo guan cha ji shu	1
+自我观察推论	zi wo guan cha tui lun	1
+自我认同危机	zi wo ren tong wei ji	1
+自我认定法	zi wo ren ding fa	1
+自我评价反应	zi wo ping jia fan ying	1
+自我评价维持模式	zi wo ping jia wei chi mo shi	1
+自我评量检核表	zi wo ping liang jian he biao	1
+自我调整学习	zi wo tiao zheng xue xi	1
+自我贬抑	zi wo bian yi	1
+自杀防治	zi sha fang zhi	1
+自杀防治中心	zi sha fang zhi zhong xin	1
+自然缓解	zi ran huan jie	1
+自然缓解作用	zi ran huan jie zuo yong	1
+自然观察法	zi ran guan cha fa	1
+自由回忆	zi you hui yi	1
+自由回忆法	zi you hui yi fa	1
+自由式讨论	zi you shi tao lun	1
+自由律动周期	zi you lv dong zhou qi	1
+自由派女性主义者	zi you pai nv xing zhu yi zhe	1
+自白证据	zi bai zheng ju	1
+自磷酸化	zi lin suan hua	1
+自私基因	zi si ji yin	1
+自选式员工福利	zi xuan shi yuan gong fu li	1
+自闭性思考	zi bi xing si kao	1
+自闭性疾患	zi bi xing ji huan	1
+致效药剂	zhi xiao yao ji	1
+致死性家族性失眠症	zhi si xing jia zu xing shi mian zheng	1
+致畸胎因数	zhi ji tai yin shu	1
+舌尖现象	she jian xian xiang	1
+舞蹈律动治疗法	wu dao lv dong zhi liao fa	1
+舞蹈治疗	wu dao zhi liao	1
+航太心理学	hang tai xin li xue	1
+航空心理学	hang kong xin li xue	1
+良好图形	liang hao tu xing	1
+良好连续性法则	liang hao lian xu xing fa ze	1
+色块测验	se kuai ce yan	1
+色彩互补律	se cai hu bu lv	1
+色彩宽容度	se cai kuan rong du	1
+色彩适应	se cai shi ying	1
+色盲测验	se mang ce yan	1
+色觉缺陷	se jue que xian	1
+艾德华个人偏好量表	ai de hua ge ren pian hao liang biao	1
+艾米斯室	ai mi si shi	1
+艾米斯室错觉	ai mi si shi cuo jue	1
+节省法	jie sheng fa	1
+花生酱黏唇畏惧症	hua sheng jiang nian chun wei ju zheng	1
+苍白体	cang bai ti	1
+苏格拉底式对话	su ge la di shi dui hua	1
+苏黎世学派	su li shi xue pai	1
+英语文化畏惧症	ying yu wen hua wei ju zheng	1
+范例策略	fan li ce lve	1
+范本比对	fan ben bi dui	1
+草原田鼠	cao yuan tian shu	1
+荣誉文化	rong yu wen hua	1
+药品管制机构	yao pin guan zhi ji gou	1
+药物依赖型失眠	yao wu yi lai xing shi mian	1
+药物剂量反应曲线	yao wu ji liang fan ying qu xian	1
+药物受体交互作用	yao wu shou ti jiao hu zuo yong	1
+药物替代治疗法	yao wu ti dai zhi liao fa	1
+药物残留后遗症	yao wu can liu hou yi zheng	1
+药物滥用的疾病模式	yao wu lan yong de ji bing mo shi	1
+荷尔蒙补充治疗法	he er meng bu chong zhi liao fa	1
+获取效用	huo qu xiao yong	1
+获得的支持	huo de de zhi chi	1
+葡萄糖剥夺	pu tao tang bo duo	1
+葡萄糖恒定假说	pu tao tang heng ding jia shuo	1
+葡萄糖恒定理论	pu tao tang heng ding li lun	1
+董事会代表	dong shi hui dai biao	1
+葱属植物畏惧症	cong shu zhi wu wei ju zheng	1
+蔓延理论	man yan li lun	1
+蕈毒胆碱类受体	xun du dan jian lei shou ti	1
+薄荷醇受体	bo he chun shou ti	1
+虑病妄想	lv bing wang xiang	1
+虑病妄想精神官能症	lv bing wang xiang jing shen guan neng zheng	1
+虚伪层	xu wei ceng	1
+虚拟伙伴	xu ni huo ban	1
+虚拟变项	xu ni bian xiang	1
+虚拟回归	xu ni hui gui	1
+虚拟实境技术	xu ni shi jing ji shu	1
+虚拟沟通	xu ni gou tong	1
+虚拟消费社群	xu ni xiao fei she qun	1
+虚拟社群	xu ni she qun	1
+虚拟编码	xu ni bian ma	1
+蜘蛛膜	zhi zhu mo	1
+蜘蛛膜下腔	zhi zhu mo xia qiang	1
+蝴蝶曲线	hu die qu xian	1
+蝴蝶曲线模式	hu die qu xian mo shi	1
+融合孔	rong he kong	1
+螺旋后效	luo xuan hou xiao	1
+螺旋式课程	luo xuan shi ke cheng	1
+行为主义学习理论	xing wei zhu yi xue xi li lun	1
+行为主义方法学	xing wei zhu yi fang fa xue	1
+行为区隔	xing wei qu ge	1
+行为变量	xing wei bian liang	1
+行为变项	xing wei bian xiang	1
+行为同源	xing wei tong yuan	1
+行为图表	xing wei tu biao	1
+行为学习	xing wei xue xi	1
+行为学习取向	xing wei xue xi qu xiang	1
+行为学习层级	xing wei xue xi ceng ji	1
+行为定锚评定量表	xing wei ding mao ping ding liang biao	1
+行为工程学	xing wei gong cheng xue	1
+行为影响观点	xing wei ying xiang guan dian	1
+行为心理动力学派	xing wei xin li dong li xue pai	1
+行为态度模式	xing wei tai du mo shi	1
+行为成分	xing wei cheng fen	1
+行为技巧训练	xing wei ji qiao xun lian	1
+行为技术	xing wei ji shu	1
+行为抑制	xing wei yi zhi	1
+行为抑制系统	xing wei yi zhi xi tong	1
+行为描述式面谈	xing wei miao shu shi mian tan	1
+行为效标	xing wei xiao biao	1
+行为检核表	xing wei jian he biao	1
+行为楷模	xing wei kai mo	1
+行为活化	xing wei huo hua	1
+行为活化治疗	xing wei huo hua zhi liao	1
+行为测量	xing wei ce liang	1
+行为潜能	xing wei qian neng	1
+行为的中止参与	xing wei de zhong zhi can yu	1
+行为的分子遗传学	xing wei de fen zi yi chuan xue	1
+行为的参与	xing wei de can yu	1
+行为的识别标志	xing wei de shi bie biao zhi	1
+行为的连续性	xing wei de lian xu xing	1
+行为神经科学	xing wei shen jing ke xue	1
+行为蓝图	xing wei lan tu	1
+行为规范障碍症	xing wei gui fan zhang ai zheng	1
+行为采样	xing wei cai yang	1
+行动倾向	xing dong qing xiang	1
+行动倾向与思考	xing dong qing xiang yu si kao	1
+行动化	xing dong hua	1
+行动化技术	xing dong hua ji shu	1
+行动学习法	xing dong xue xi fa	1
+行销短视症	xing xiao duan shi zheng	1
+行销组合	xing xiao zu he	1
+衍生性特质	yan sheng xing te zhi	1
+衍生特性	yan sheng te xing	1
+衡鉴中心技术	heng jian zhong xin ji shu	1
+补偿追踪	bu chang zhui zong	1
+补强单元	bu qiang dan yuan	1
+表层失读症	biao ceng shi du zheng	1
+表层演出	biao ceng yan chu	1
+表征性思想	biao zheng xing si xiang	1
+表现要素	biao xian yao su	1
+表达型特质	biao da xing te zhi	1
+表达性与言障碍症	biao da xing yu yan zhang ai zheng	1
+表达性艺术治疗	biao da xing yi shu zhi liao	1
+表达性语言行动	biao da xing yu yan xing dong	1
+表面特质	biao mian te zhi	1
+衰退分解	shuai tui fen jie	1
+被动型基因环境关联性	bei dong xing ji yin huan jing guan lian xing	1
+被动消费者	bei dong xiao fei zhe	1
+被压抑的记忆	bei ya yi de ji yi	1
+被拒敏感性量表	bei ju min gan xing liang biao	1
+被拒绝型儿童	bei ju jue xing er tong	1
+被拒绝攻击型儿童	bei ju jue gong ji xing er tong	1
+被拒绝退缩型儿童	bei ju jue tui suo xing er tong	1
+西塔波	xi ta bo	1
+西方墨点转渍法	xi fang mo dian zhuan zi fa	1
+要旨记忆	yao zhi ji yi	1
+要求策略	yao qiu ce lve	1
+观众心理学	guan zhong xin li xue	1
+观众抑制	guan zhong yi zhi	1
+观众特征	guan zhong te zheng	1
+观察分数	guan cha fen shu	1
+观察者中心座标	guan cha zhe zhong xin zuo biao	1
+观察者中心表征	guan cha zhe zhong xin biao zheng	1
+观察者偏误	guan cha zhe pian wu	1
+观察者参与	guan cha zhe can yu	1
+观察者漂移	guan cha zhe piao yi	1
+观察者的影响	guan cha zhe de ying xiang	1
+观点取替	guan dian qu ti	1
+规则基础系统	gui ze ji chu xi tong	1
+规则学习	gui ze xue xi	1
+规范取向	gui fan qu xiang	1
+规范形成阶段	gui fan xing cheng jie duan	1
+规范性参考群体	gui fan xing can kao qun ti	1
+规范性影响	gui fan xing ying xiang	1
+规范性消费者信念	gui fan xing xiao fei zhe xin nian	1
+规范性社会影响	gui fan xing she hui ying xiang	1
+规范性群体	gui fan xing qun ti	1
+规范性语法	gui fan xing yu fa	1
+规避团体	gui bi tuan ti	1
+视动反射	shi dong fan she	1
+视幻觉	shi huan jue	1
+视盲点	shi mang dian	1
+视神经束	shi shen jing shu	1
+视空图画簿	shi kong tu hua bu	1
+视空间素描板	shi kong jian su miao ban	1
+视紫蓝质	shi zi lan zhi	1
+视网膜下视丘路径	shi wang mo xia shi qiu lu jing	1
+视网膜图像大小	shi wang mo tu xiang da xiao	1
+视网膜对应点	shi wang mo dui ying dian	1
+视网膜拓扑地图	shi wang mo tuo pu di tu	1
+视网膜皮层理论	shi wang mo pi ceng li lun	1
+视网膜节细胞	shi wang mo jie xi bao	1
+视色素	shi se su	1
+视蓝质	shi lan zhi	1
+视觉优势板	shi jue you shi ban	1
+视觉优势柱	shi jue you shi zhu	1
+视觉后像	shi jue hou xiang	1
+视觉心像	shi jue xin xiang	1
+视觉忽略	shi jue hu lve	1
+视觉悬崖	shi jue xuan ya	1
+视觉搜索作业	shi jue sou suo zuo ye	1
+视觉敏锐度	shi jue min rui du	1
+视觉显示器	shi jue xian shi qi	1
+视觉皮质	shi jue pi zhi	1
+视觉码	shi jue ma	1
+视觉空间写生板	shi jue kong jian xie sheng ban	1
+视觉组织	shi jue zu zhi	1
+视觉缓冲器	shi jue huan chong qi	1
+视觉路径	shi jue lu jing	1
+视觉配对比较作业	shi jue pei dui bi jiao zuo ye	1
+视觉阈限	shi jue yu xian	1
+视辐射束	shi fu she shu	1
+视顶盖	shi ding gai	1
+视黑素	shi hei su	1
+觉察状态	jue cha zhuang tai	1
+解决导向治疗	jie jue dao xiang zhi liao	1
+解构的行为	jie gou de xing wei	1
+解离型失神疾患	jie li xing shi shen ji huan	1
+解离型药物	jie li xing yao wu	1
+解离经验	jie li jing yan	1
+触摸行为	chu mo xing wei	1
+触棒迷津	chu bang mi jin	1
+触知觉	chu zhi jue	1
+触觉定位	chu jue ding wei	1
+触觉敏锐度	chu jue min rui du	1
+触觉显示	chu jue xian shi	1
+触觉显示器	chu jue xian shi qi	1
+触觉表现测试	chu jue biao xian ce shi	1
+触觉适应	chu jue shi ying	1
+触须桶状结构	chu xu tong zhuang jie gou	1
+言行重复症状	yan xing chong fu zheng zhuang	1
+言语产生	yan yu chan sheng	1
+言语心理学	yan yu xin li xue	1
+言语控制	yan yu kong zhi	1
+言语构音	yan yu gou yin	1
+言语艺术	yan yu yi shu	1
+言语虐待	yan yu nve dai	1
+言语迂回症	yan yu yu hui zheng	1
+言谈贫乏	yan tan pin fa	1
+警觉历程	jing jue li cheng	1
+警觉反应	jing jue fan ying	1
+警觉反应阶段	jing jue fan ying jie duan	1
+计划性冲动购买	ji hua xing chong dong gou mai	1
+计划性解聘	ji hua xing jie pin	1
+计酬因数	ji chou yin shu	1
+认同行销	ren tong xing xiao	1
+认同需求	ren tong xu qiu	1
+认知一致性	ren zhi yi zhi xing	1
+认知三角	ren zhi san jiao	1
+认知个人变项	ren zhi ge ren bian xiang	1
+认知主义	ren zhi zhu yi	1
+认知人因工程学	ren zhi ren yin gong cheng xue	1
+认知仿效	ren zhi fang xiao	1
+认知信任	ren zhi xin ren	1
+认知偏误	ren zhi pian wu	1
+认知协调	ren zhi xie tiao	1
+认知单纯性	ren zhi dan chun xing	1
+认知历程	ren zhi li cheng	1
+认知反应模式	ren zhi fan ying mo shi	1
+认知发展取向	ren zhi fa zhan qu xiang	1
+认知发展理论	ren zhi fa zhan li lun	1
+认知取向	ren zhi qu xiang	1
+认知吝啬	ren zhi lin se	1
+认知因素	ren zhi yin su	1
+认知基模	ren zhi ji mo	1
+认知复杂度	ren zhi fu za du	1
+认知存量假说	ren zhi cun liang jia shuo	1
+认知学习理论	ren zhi xue xi li lun	1
+认知学习论	ren zhi xue xi lun	1
+认知学派	ren zhi xue pai	1
+认知忙碌	ren zhi mang lu	1
+认知性人格特质	ren zhi xing ren ge te zhi	1
+认知扭曲	ren zhi niu qu	1
+认知抑制	ren zhi yi zhi	1
+认知损伤	ren zhi sun shang	1
+认知捷思法	ren zhi jie si fa	1
+认知提升治疗法	ren zhi ti sheng zhi liao fa	1
+认知放松	ren zhi fang song	1
+认知楷模	ren zhi kai mo	1
+认知消息处理	ren zhi xiao xi chu li	1
+认知涉入	ren zhi she ru	1
+认知清晰度	ren zhi qing xi du	1
+认知潜能	ren zhi qian neng	1
+认知焦虑	ren zhi jiao lv	1
+认知疾患	ren zhi ji huan	1
+认知经济性	ren zhi jing ji xing	1
+认知经验自我理论	ren zhi jing yan zi wo li lun	1
+认知自我教导训练	ren zhi zi wo jiao dao xun lian	1
+认知自我调节	ren zhi zi wo tiao jie	1
+认知行为派典	ren zhi xing wei pai dian	1
+认知衡鉴	ren zhi heng jian	1
+认知评估	ren zhi ping gu	1
+认知资源理论	ren zhi zi yuan li lun	1
+认知重建	ren zhi chong jian	1
+认知链接学习	ren zhi lian jie xue xi	1
+认知问卷	ren zhi wen juan	1
+认知防卫	ren zhi fang wei	1
+认知需求	ren zhi xu qiu	1
+认知预演	ren zhi yu yan	1
+认识者强奸	ren shi zhe qiang jian	1
+训练准备度	xun lian zhun bei du	1
+训练团体	xun lian tuan ti	1
+训练评估	xun lian ping gu	1
+训练需求分析	xun lian xu qiu fen xi	1
+记忆分子理论	ji yi fen zi li lun	1
+记忆压抑	ji yi ya yi	1
+记忆双码理论	ji yi shuang ma li lun	1
+记忆心像	ji yi xin xiang	1
+记忆扭曲	ji yi niu qu	1
+记忆类型	ji yi lei xing	1
+记忆组织	ji yi zu zhi	1
+记忆重建	ji yi chong jian	1
+记忆错觉	ji yi cuo jue	1
+许可行销	xu ke xing xiao	1
+论述评核法	lun shu ping he fa	1
+设置点假说	she zhi dian jia shuo	1
+评价忧虑理论	ping jia you lv li lun	1
+评定法	ping ding fa	1
+评定量表法	ping ding liang biao fa	1
+评量性作业	ping liang xing zuo ye	1
+评量标准	ping liang biao zhun	1
+诈欺广告	zha qi guang gao	1
+诉求特性	su qiu te xing	1
+词汇学假设	ci hui xue jia she	1
+词汇歧义	ci hui qi yi	1
+词汇爆发	ci hui bao fa	1
+词汇程序	ci hui cheng xu	1
+词汇触接	ci hui chu jie	1
+词组结构文法	ci zu jie gou wen fa	1
+话题转移策略	hua ti zhuan yi ce lve	1
+语句成分	yu ju cheng fen	1
+语意分析	yu yi fen xi	1
+语意分析法	yu yi fen xi fa	1
+语意区别法	yu yi qu bie fa	1
+语意知识	yu yi zhi shi	1
+语意编码	yu yi bian ma	1
+语意网络	yu yi wang luo	1
+语意记忆	yu yi ji yi	1
+语文抽取历程	yu wen chou qu li cheng	1
+语文智商	yu wen zhi shang	1
+语文智能	yu wen zhi neng	1
+语文流畅性	yu wen liu chang xing	1
+语文测验	yu wen ce yan	1
+语文理解	yu wen li jie	1
+语文码	yu wen ma	1
+语文记忆	yu wen ji yi	1
+语法不能症	yu fa bu neng zheng	1
+语法词素	yu fa ci su	1
+语言产出	yu yan chan chu	1
+语言单位	yu yan dan wei	1
+语言建构	yu yan jian gou	1
+语言智力	yu yan zhi li	1
+语言相对假说	yu yan xiang dui jia shuo	1
+语言知觉	yu yan zhi jue	1
+语言行动	yu yan xing dong	1
+语言重复症	yu yan chong fu zheng	1
+语词沙拉	yu ci sha la	1
+语音回路	yu yin hui lu	1
+语音缓冲器	yu yin huan chong qi	1
+语音范畴知觉	yu yin fan chou zhi jue	1
+误导式广告	wu dao shi guang gao	1
+误差分数	wu cha fen shu	1
+误差变异数	wu cha bian yi shu	1
+误差平方和	wu cha ping fang he	1
+诱发耳声传射	you fa er sheng chuan she	1
+诱发运动	you fa yun dong	1
+诱发颜色	you fa yan se	1
+诱因性动机	you yin xing dong ji	1
+诱因敏感化理论	you yin min gan hua li lun	1
+诱因显著性	you yin xian zhu xing	1
+诱因模式	you yin mo shi	1
+诱因论	you yin lun	1
+诱导式攻击	you dao shi gong ji	1
+诱导性毒品	you dao xing du pin	1
+诱导生理回馈松弛	you dao sheng li hui kui song chi	1
+诱导转向定价	you dao zhuan xiang ding jia	1
+说理诱导法	shuo li you dao fa	1
+读写萌发	du xie meng fa	1
+课堂训练法	ke tang xun lian fa	1
+调和理论	tiao he li lun	1
+调控回路	tiao kong hui lu	1
+调整平均数	tiao zheng ping jun shu	1
+调节变项	tiao jie bian xiang	1
+调节效果	tiao jie xiao guo	1
+谨慎迁移	jin shen qian yi	1
+象征仰慕团体	xiang zheng yang mu tuan ti	1
+象征创新产品	xiang zheng chuang xin chan pin	1
+象征团体	xiang zheng tuan ti	1
+象征型游戏	xiang zheng xing you xi	1
+象征手势	xiang zheng shou shi	1
+象限视野缺损	xiang xian shi ye que sun	1
+贝他波	bei ta bo	1
+贝克忧郁量表	bei ke you yu liang biao	1
+贝式定理	bei shi ding li	1
+贝林氏症候群	bei lin shi zheng hou qun	1
+贝里婴儿发展量表	bei li ying er fa zhan liang biao	1
+负向三角	fu xiang san jiao	1
+负向情绪性	fu xiang qing xu xing	1
+负向极化	fu xiang ji hua	1
+负向特质偏误	fu xiang te zhi pian wu	1
+负向状态解除模式	fu xiang zhuang tai jie chu mo shi	1
+负向认同	fu xiang ren tong	1
+负向认知	fu xiang ren zhi	1
+负向迁移	fu xiang qian yi	1
+负增强物	fu zeng qiang wu	1
+负幻觉	fu huan jue	1
+负性症状	fu xing zheng zhuang	1
+负成分波	fu cheng fen bo	1
+负面态度改变	fu mian tai du gai bian	1
+负面情绪回应	fu mian qing xu hui ying	1
+负面情绪逃避理论	fu mian qing xu tao bi li lun	1
+负面自我观点	fu mian zi wo guan dian	1
+责任分散	ze ren fen san	1
+责任归因	ze ren gui yin	1
+责任恐惧	ze ren kong ju	1
+质性变项	zhi xing bian xiang	1
+购买冲劲	gou mai chong jin	1
+购买前搜索	gou mai qian sou suo	1
+购买后失调	gou mai hou shi tiao	1
+购买情境涉入	gou mai qing jing she ru	1
+购买涉入	gou mai she ru	1
+购物代理人	gou wu dai li ren	1
+购物代理人网站	gou wu dai li ren wang zhan	1
+资源困境	zi yuan kun jing	1
+资赋优异儿童	zi fu you yi er tong	1
+资赋优异教育	zi fu you yi jiao yu	1
+赠礼仪式	zeng li yi shi	1
+赫曼栏栅	he man lan zha	1
+超个人心理学	chao ge ren xin li xue	1
+超低音波	chao di yin bo	1
+超复杂细胞	chao fu za xi bao	1
+超心理学	chao xin li xue	1
+超感知觉	chao gan zhi jue	1
+超感视觉	chao gan shi jue	1
+超越需求	chao yue xu qiu	1
+趋势检定	qu shi jian ding	1
+趋触反应	qu chu fan ying	1
+趋近反应	qu jin fan ying	1
+趋近对象	qu jin dui xiang	1
+趋近梯度	qu jin ti du	1
+趋近目标	qu jin mu biao	1
+跑步者高潮	pao bu zhe gao chao	1
+距状裂	ju zhuang lie	1
+距离恒常性	ju li heng chang xing	1
+距离知觉	ju li zhi jue	1
+距脱机索	ju tuo ji suo	1
+跨功能集成	kua gong neng ji cheng	1
+跨感官知觉	kua gan guan zhi jue	1
+跨文化心理学	kua wen hua xin li xue	1
+跨文化社会心理学	kua wen hua she hui xin li xue	1
+跨文化训练	kua wen hua xun lian	1
+跨皮质型失语症	kua pi zhi xing shi yu zheng	1
+跨神经元退化	kua shen jing yuan tui hua	1
+跨种族认同偏误	kua zhong zu ren tong pian wu	1
+路径知识	lu jing zhi shi	1
+跳舞畏惧症	tiao wu wei ju zheng	1
+踏足反射	ta zu fan she	1
+身份犯	shen fen fan	1
+身体介入	shen ti jie ru	1
+身体关注	shen ti guan zhu	1
+身体型疾患	shen ti xing ji huan	1
+身体性焦虑	shen ti xing jiao lv	1
+身体治疗	shen ti zhi liao	1
+身体畸形畏惧症	shen ti ji xing wei ju zheng	1
+身体症状及相关障碍症	shen ti zheng zhuang ji xiang guan zhang ai zheng	1
+身体症状障碍症	shen ti zheng zhuang zhang ai zheng	1
+身心医学	shen xin yi xue	1
+躯体唤起	qu ti huan qi	1
+躯体生长素	qu ti sheng zhang su	1
+转化型歇斯底里症	zhuan hua xing xie si di li zheng	1
+转录核糖核酸	zhuan lu he tang he suan	1
+转换分数	zhuan huan fen shu	1
+转换律	zhuan huan lv	1
+转换阶段	zhuan huan jie duan	1
+转移型肿瘤	zhuan yi xing zhong liu	1
+转移忠诚	zhuan yi zhong cheng	1
+转运子	zhuan yun zi	1
+软骨环	ruan gu huan	1
+轴向分类	zhou xiang fen lei	1
+轴突丘	zhou tu qiu	1
+轴突树突间突触	zhou tu shu tu jian tu chu	1
+轴突神经小突出	zhou tu shen jing xiao tu chu	1
+轴突细胞本体间突触	zhou tu xi bao ben ti jian tu chu	1
+轴突胞浆运输	zhou tu bao jiang yun shu	1
+轴突轴突间突触	zhou tu zhou tu jian tu chu	1
+轶事类型证据	yi shi lei xing zheng ju	1
+轶事记录	yi shi ji lu	1
+轻于妊娠龄新生儿	qing yu ren shen ling xin sheng er	1
+轻躁症	qing zao zheng	1
+轻躁症发作	qing zao zheng fa zuo	1
+轻镇静剂	qing zhen jing ji	1
+辅助沟通	fu zhu gou tong	1
+辅助沟通策略	fu zhu gou tong ce lve	1
+辐射效果	fu she xiao guo	1
+辐辏眼球运动	fu cou yan qiu yun dong	1
+辩证式行为治疗	bian zheng shi xing wei zhi liao	1
+边缘团体	bian yuan tuan ti	1
+边缘扩大	bian yuan kuo da	1
+边缘特征	bian yuan te zheng	1
+边缘特质	bian yuan te zhi	1
+边缘皮质	bian yuan pi zhi	1
+边缘视觉	bian yuan shi jue	1
+边缘途径	bian yuan tu jing	1
+边际对比	bian ji dui bi	1
+达尔文演化论	da er wen yan hua lun	1
+迁移适宜历程	qian yi shi yi li cheng	1
+过度帮助	guo du bang zhu	1
+过度恒常性	guo du heng chang xing	1
+过度类化	guo du lei hua	1
+过度自我控制	guo du zi wo kong zhi	1
+过早结案	guo zao jie an	1
+过极化	guo ji hua	1
+过程咨询	guo cheng zi xun	1
+过程序控制制	guo cheng xu kong zhi zhi	1
+过程损失	guo cheng sun shi	1
+过程获得	guo cheng huo de	1
+迎头赶上计划	ying tou gan shang ji hua	1
+运作中的自我基模	yun zuo zhong de zi wo ji mo	1
+运作中的自我概念	yun zuo zhong de zi wo gai nian	1
+运动单元	yun dong dan yuan	1
+运动后效	yun dong hou xiao	1
+运动失能症	yun dong shi neng zheng	1
+运动情绪	yun dong qing xu	1
+运动意识	yun dong yi shi	1
+运动成瘾	yun dong cheng yin	1
+运动深度效应	yun dong shen du xiao ying	1
+运动深度线索	yun dong shen du xian suo	1
+运动焦虑症状	yun dong jiao lv zheng zhuang	1
+运动皮质	yun dong pi zhi	1
+运动认知	yun dong ren zhi	1
+运动错觉	yun dong cuo jue	1
+运用失能症	yun yong shi neng zheng	1
+运行功能失常症	yun xing gong neng shi chang zheng	1
+近事遗忘	jin shi yi wang	1
+近侧刺激	jin ce ci ji	1
+近端发展区	jin duan fa zhan qu	1
+近迁移	jin qian yi	1
+返转实验设计	fan zhuan shi yan she ji	1
+进食行为	jin shi xing wei	1
+远期效标	yuan qi xiao biao	1
+远程刺激	yuan cheng ci ji	1
+远距咨商	yuan ju zi shang	1
+远距教学法	yuan ju jiao xue fa	1
+远距联想	yuan ju lian xiang	1
+远迁移	yuan qian yi	1
+违反假设	wei fan jia she	1
+违反界限	wei fan jie xian	1
+违反社会规范	wei fan she hui gui fan	1
+违反禁戒效应	wei fan jin jie xiao ying	1
+违反预期法	wei fan yu qi fa	1
+连合神经束	lian he shen jing shu	1
+连续原则	lian xu yuan ze	1
+连续变项	lian xu bian xiang	1
+连续增强时制	lian xu zeng qiang shi zhi	1
+连续性分类	lian xu xing fen lei	1
+连续性创新	lian xu xing chuang xin	1
+连续性工作	lian xu xing gong zuo	1
+连续渐进	lian xu jian jin	1
+连续请求策略	lian xu qing qiu ce lve	1
+迦玛氨基丁酸受体	jia ma an ji ding suan shou ti	1
+迦玛氨基丁酸系统	jia ma an ji ding suan xi tong	1
+迦玛运动神经元	jia ma yun dong shen jing yuan	1
+迫害妄想	po hai wang xiang	1
+述词交叉模式	shu ci jiao cha mo shi	1
+迷乱理论	mi luan li lun	1
+迷津学习	mi jin xue xi	1
+追求成就	zhui qiu cheng jiu	1
+追踪评估	zhui zong ping gu	1
+追踪运动	zhui zong yun dong	1
+退缩反射	tui suo fan she	1
+适应不良行为	shi ying bu liang xing wei	1
+适应反应	shi ying fan ying	1
+适应型学习风格	shi ying xing xue xi feng ge	1
+适应性攻击行为	shi ying xing gong ji xing wei	1
+适应疾患	shi ying ji huan	1
+适应行为量表	shi ying xing wei liang biao	1
+适配度检验	shi pei du jian yan	1
+适配性假说	shi pei xing jia shuo	1
+适配模式	shi pei mo shi	1
+逃离与逃避	tao li yu tao bi	1
+逃离制约	tao li zhi yue	1
+逃离学习	tao li xue xi	1
+逃避梯度	tao bi ti du	1
+逃避自由	tao bi zi you	1
+逆向制约作用	ni xiang zhi yue zuo yong	1
+逆向助长	ni xiang zhu zhang	1
+逆向干扰	ni xiang gan rao	1
+逆向行销	ni xiang xing xiao	1
+逆流效果	ni liu xiao guo	1
+选择偏移	xuan ze pian yi	1
+选择反应时间	xuan ze fan ying shi jian	1
+选择反应测验	xuan ze fan ying ce yan	1
+选择困境问卷	xuan ze kun jing wen juan	1
+选择性倾听	xuan ze xing qing ting	1
+选择性偏误	xuan ze xing pian wu	1
+选择性增强	xuan ze xing zeng qiang	1
+选择性失忆症	xuan ze xing shi yi zheng	1
+选择性扭曲	xuan ze xing niu qu	1
+选择性曝光	xuan ze xing bao guang	1
+选择性死亡率	xuan ze xing si wang lv	1
+选择性消息处理	xuan ze xing xiao xi chu li	1
+选择性知觉	xuan ze xing zhi jue	1
+选择性适应	xuan ze xing shi ying	1
+选替动机	xuan ti dong ji	1
+透皮神经电刺激	tou pi shen jing dian ci ji	1
+逐字记忆	zhu zi ji yi	1
+逐次删除法则	zhu ci shan chu fa ze	1
+逐步回归分析	zhu bu hui gui fen xi	1
+递归思考	di gui si kao	1
+递归模型	di gui mo xing	1
+递移推论	di yi tui lun	1
+递移推论作业	di yi tui lun zuo ye	1
+通则式取向	tong ze shi qu xiang	1
+通则式测量	tong ze shi ce liang	1
+通则式研究	tong ze shi yan jiu	1
+通路购买决策	tong lu gou mai jue ce	1
+通过语言学习	tong guo yu yan xue xi	1
+速度准确性之权衡	su du zhun que xing zhi quan heng	1
+速度恒常性	su du heng chang xing	1
+造影研究	zao ying yan jiu	1
+逻辑必要性	luo ji bi yao xing	1
+逻辑数学智力	luo ji shu xue zhi li	1
+逻辑斯回归	luo ji si hui gui	1
+道家科学	dao jia ke xue	1
+道德两难	dao de liang nan	1
+道德两难晤谈	dao de liang nan wu tan	1
+道德两难测量	dao de liang nan ce liang	1
+道德互惠观	dao de hu hui guan	1
+道德情绪	dao de qing xu	1
+道德推理	dao de tui li	1
+道德治疗	dao de zhi liao	1
+道德潜在课程	dao de qian zai ke cheng	1
+道德焦虑	dao de jiao lv	1
+道德自我关联性	dao de zi wo guan lian xing	1
+道德要件	dao de yao jian	1
+道德解离	dao de jie li	1
+遗传力估计	yi chuan li gu ji	1
+遗传心理学	yi chuan xin li xue	1
+遗传派典	yi chuan pai dian	1
+遗传潜在特性	yi chuan qian zai te xing	1
+遗传理论	yi chuan li lun	1
+遗传疾患	yi chuan ji huan	1
+部份增强	bu fen zeng qiang	1
+部分报告实验	bu fen bao gao shi yan	1
+部分整体关系	bu fen zheng ti guan xi	1
+部分相关	bu fen xiang guan	1
+部分色盲	bu fen se mang	1
+部落行销	bu luo xing xiao	1
+配体竞争	pei ti jing zheng	1
+配体门控离子信道	pei ti men kong li zi xin dao	1
+配偶虐待	pei ou nve dai	1
+配偶评估报告	pei ou ping gu bao gao	1
+配对假说	pei dui jia shuo	1
+配对分组	pei dui fen zu	1
+配对组设计	pei dui zu she ji	1
+配对链接学习	pei dui lian jie xue xi	1
+配色实验	pei se shi yan	1
+酒测器	jiu ce qi	1
+酒精上瘾者	jiu jing shang yin zhe	1
+酒精使用疾患	jiu jing shi yong ji huan	1
+酒精戒断谵妄	jiu jing jie duan zhan wang	1
+酒精疾患	jiu jing ji huan	1
+酒精短视现象	jiu jing duan shi xian xiang	1
+酬赏学习	chou shang xue xi	1
+酵素分解	jiao su fen jie	1
+酵素抑活作用	jiao su yi huo zuo yong	1
+采用历程	cai yong li cheng	1
+采用者类别	cai yong zhe lei bie	1
+采购类别理论	cai gou lei bie li lun	1
+重复促发测试	chong fu cu fa ce shi	1
+重复视盲	chong fu shi mang	1
+重建法	chong jian fa	1
+重建的记忆	chong jian de ji yi	1
+重新决定模式	chong xin jue ding mo shi	1
+重新框架	chong xin kuang jia	1
+重组型家庭	chong zu xing jia ting	1
+重要感	zhong yao gan	1
+重量恒常性	zhong liang heng chang xing	1
+量值估算	liang zhi gu suan	1
+量化变项	liang hua bian xiang	1
+量化测量	liang hua ce liang	1
+量表值	liang biao zhi	1
+量表分数	liang biao fen shu	1
+钙及携钙蛋白调节酶	gai ji xie gai dan bai tiao jie mei	1
+钙离子信道阻断剂	gai li zi xin dao zu duan ji	1
+钠钾离子帮浦	na jia li zi bang pu	1
+钢琴理论	gang qin li lun	1
+钻石阶级系统	zuan shi jie ji xi tong	1
+银杏萃取物	yin xing cui qu wu	1
+链接主义	lian jie zhu yi	1
+链接值	lian jie zhi	1
+链接型长效增益作用	lian jie xing chang xiao zeng yi zuo yong	1
+链接学习	lian jie xue xi	1
+链接心理学	lian jie xin li xue	1
+链接思考	lian jie si kao	1
+链接性决策法则	lian jie xing jue ce fa ze	1
+链接性方法	lian jie xing fang fa	1
+链接性模式	lian jie xing mo shi	1
+链接性策略	lian jie xing ce lve	1
+链接机制	lian jie ji zhi	1
+链接概念	lian jie gai nian	1
+链接模式	lian jie mo shi	1
+链接神经元	lian jie shen jing yuan	1
+链接网络模式	lian jie wang luo mo shi	1
+链接记忆	lian jie ji yi	1
+销售观念	xiao shou guan nian	1
+错觉轮廓	cuo jue lun kuo	1
+错误信念作业	cuo wu xin nian zuo ye	1
+错误再认	cuo wu zai ren	1
+错误承认	cuo wu cheng ren	1
+错误消息效应	cuo wu xiao xi xiao ying	1
+错误的独特性偏误	cuo wu de du te xing pian wu	1
+错误的独特性效果	cuo wu de du te xing xiao guo	1
+锥体交叉	zhui ti jiao cha	1
+锥体外径	zhui ti wai jing	1
+锥体外径运动系统	zhui ti wai jing yun dong xi tong	1
+镇痛药反弹性头痛	zhen tong yao fan tan xing tou tong	1
+镜中自我认知	jing zhong zi wo ren zhi	1
+镜中自我辨识	jing zhong zi wo bian shi	1
+镜描作业	jing miao zuo ye	1
+镜映作业	jing ying zuo ye	1
+镰孢菌酸	lian bao jun suan	1
+长日节律	chang ri jie lv	1
+长期心理治疗	chang qi xin li zhi liao	1
+门控离子信道	men kong li zi xin dao	1
+闪光灯记忆	shan guang deng ji yi	1
+闪光运动	shan guang yun dong	1
+闪烁临界频率	shan shuo lin jie pin lv	1
+闪烁光度法	shan shuo guang du fa	1
+闪频仪	shan pin yi	1
+闭合原则	bi he yuan ze	1
+问卷数据	wen juan shu ju	1
+问题中心因应	wen ti zhong xin yin ying	1
+问题取向	wen ti qu xiang	1
+问题导向学习	wen ti dao xiang xue xi	1
+问题本位学习	wen ti ben wei xue xi	1
+问题框架	wen ti kuang jia	1
+问题表征	wen ti biao zheng	1
+问题解决团队	wen ti jie jue tuan dui	1
+问题解决循环	wen ti jie jue xun huan	1
+问题解决心像	wen ti jie jue xin xiang	1
+间接参考团体	jian jie can kao tuan ti	1
+间接声音	jian jie sheng yin	1
+间接效果	jian jie xiao guo	1
+间接语言行动	jian jie yu yan xing dong	1
+间断变项	jian duan bian xiang	1
+阅读准备度	yue du zhun bei du	1
+阅读心理学	yue du xin li xue	1
+阅读早慧	yue du zao hui	1
+阅读治疗	yue du zhi liao	1
+阅读测验	yue du ce yan	1
+阈下促发	yu xia cu fa	1
+阈下症状	yu xia zheng zhuang	1
+阉割情节	yan ge qing jie	1
+防卫性反应	fang wei xing fan ying	1
+防卫性归因	fang wei xing gui yin	1
+防卫性悲观	fang wei xing bei guan	1
+防卫性认同	fang wei xing ren tong	1
+防卫机制量表	fang wei ji zhi liang biao	1
+阴暗面原型	yin an mian yuan xing	1
+阴道痉挛症	yin dao jing luan zheng	1
+阵发性暴怒疾患	zhen fa xing bao nu ji huan	1
+阵发性疾患	zhen fa xing ji huan	1
+阶层体系中的沟通	jie ceng ti xi zhong de gou tong	1
+阶层分类	jie ceng fen lei	1
+阶层回归	jie ceng hui gui	1
+阶层处理	jie ceng chu li	1
+阶层实验设计	jie ceng shi yan she ji	1
+阶层建构	jie ceng jian gou	1
+阶层式架构	jie ceng shi jia gou	1
+阶层树	jie ceng shu	1
+阶层模式	jie ceng mo shi	1
+阶层知识	jie ceng zhi shi	1
+阶层线性模式	jie ceng xian xing mo shi	1
+阶层组织	jie ceng zu zhi	1
+阶层网络	jie ceng wang luo	1
+阶层网络模式	jie ceng wang luo mo shi	1
+阶梯治疗法	jie ti zhi liao fa	1
+阶梯法	jie ti fa	1
+阶段性雌雄同体	jie duan xing ci xiong tong ti	1
+阻断效应	zu duan xiao ying	1
+阿兹海默症型失智	a zi hai mo zheng xing shi zhi	1
+阿兹海默症型失智症	a zi hai mo zheng xing shi zhi zheng	1
+附属阴影	fu shu yin ying	1
+陌生人焦虑	mo sheng ren jiao lv	1
+陌生情境测验	mo sheng qing jing ce yan	1
+陌生情境程序	mo sheng qing jing cheng xu	1
+降价价格弹性	jiang jia jia ge tan xing	1
+降级作用	jiang ji zuo yong	1
+险益比	xian yi bi	1
+陪审团审次	pei shen tuan shen ci	1
+陪审团审议	pei shen tuan shen yi	1
+陷入泥淖	xian ru ni nao	1
+随机分派	sui ji fen pai	1
+随机控制研究	sui ji kong zhi yan jiu	1
+随机效果模式	sui ji xiao guo mo shi	1
+随机点立体图	sui ji dian li ti tu	1
+随机组设计	sui ji zu she ji	1
+隐含运动	yin han yun dong	1
+隐喻分析	yin yu fen xi	1
+隐喻性迁移	yin yu xing qian yi	1
+隐性等位基因	yin xing deng wei ji yin	1
+隐性等位基因疾病	yin xing deng wei ji yin ji bing	1
+隐性表征	yin xing biao zheng	1
+隐藏图形	yin cang tu xing	1
+隐藏式攻击	yin cang shi gong ji	1
+隔日广告记忆	ge ri guang gao ji yi	1
+难以到手效应	nan yi dao shou xiao ying	1
+难养型小孩	nan yang xing xiao hai	1
+难养型气质	nan yang xing qi zhi	1
+难度测验	nan du ce yan	1
+雄性激素化	xiong xing ji su hua	1
+雄性激素失敏症候群	xiong xing ji su shi min zheng hou qun	1
+雅痞族	ya pi zu	1
+集中型学习风格	ji zhong xing xue xi feng ge	1
+集中式学习	ji zhong shi xue xi	1
+集中注意力阶段	ji zhong zhu yi li jie duan	1
+集中行销	ji zhong xing xiao	1
+集中赌博	ji zhong du bo	1
+集体主义文化	ji ti zhu yi wen hua	1
+集体劳力模式	ji ti lao li mo shi	1
+集体协约	ji ti xie yue	1
+集体合理化	ji ti he li hua	1
+集体性能	ji ti xing neng	1
+集体独语	ji ti du yu	1
+集合理论模式	ji he li lun mo shi	1
+集成式协商	ji cheng shi xie shang	1
+集成性协议	ji cheng xing xie yi	1
+集成的问题	ji cheng de wen ti	1
+集成行销传播	ji cheng xing xiao chuan bo	1
+零加速	ling jia su	1
+零售主题化	ling shou zhu ti hua	1
+零售吸力定律	ling shou xi li ding lv	1
+零容忍度	ling rong ren du	1
+零组法	ling zu fa	1
+需求互补	xu qiu hu bu	1
+需求投注	xu qiu tou zhu	1
+需求潜能	xu qiu qian neng	1
+需求阶层	xu qiu jie ceng	1
+需求阶层理论	xu qiu jie ceng li lun	1
+需迂回解决之问题	xu yu hui jie jue zhi wen ti	1
+青少年中期	qing shao nian zhong qi	1
+青少年前期	qing shao nian qian qi	1
+青少年型糖尿病	qing shao nian xing tang niao bing	1
+青少年心理学	qing shao nian xin li xue	1
+青少年晚期	qing shao nian wan qi	1
+青少年的酒精滥用	qing shao nian de jiu jing lan yong	1
+青少年研究学会	qing shao nian yan jiu xue hui	1
+青少年言语风格	qing shao nian yan yu feng ge	1
+青春不老药	qing chun bu lao yao	1
+青春期生长陡增	qing chun qi sheng zhang dou zeng	1
+静态显示	jing tai xian shi	1
+静态显示器	jing tai xian shi qi	1
+静态造影	jing tai zao ying	1
+静止状态的神经元	jing zhi zhuang tai de shen jing yuan	1
+静止电位	jing zhi dian wei	1
+静止网膜图像	jing zhi wang mo tu xiang	1
+静电压力	jing dian ya li	1
+非互补性法则	fei hu bu xing fa ze	1
+非交互性媒体	fei jiao hu xing mei ti	1
+非共同效果	fei gong tong xiao guo	1
+非共用消息	fei gong yong xiao xi	1
+非共用环境	fei gong yong huan jing	1
+非共用环境影响	fei gong yong huan jing ying xiang	1
+非典型反应	fei dian xing fan ying	1
+非典型抗精神性药物	fei dian xing kang jing shen xing yao wu	1
+非典型特征特性	fei dian xing te zheng te xing	1
+非单一感官特质	fei dan yi gan guan te zhi	1
+非同源相似性	fei tong yuan xiang si xing	1
+非器质性成长迟缓	fei qi zhi xing cheng zhang chi huan	1
+非基因体作用	fei ji yin ti zuo yong	1
+非常态分配	fei chang tai fen pei	1
+非常态母体	fei chang tai mu ti	1
+非快速眼动睡眠	fei kuai su yan dong shui mian	1
+非意识	fei yi shi	1
+非感官补整	fei gan guan bu zheng	1
+非抑制型儿童	fei yi zhi xing er tong	1
+非抑制型气质	fei yi zhi xing qi zhi	1
+非指导性咨商	fei zhi dao xing zi shang	1
+非暴力文化	fei bao li wen hua	1
+非暴力环境	fei bao li huan jing	1
+非暴力色情	fei bao li se qing	1
+非次序性交互作用	fei ci xu xing jiao hu zuo yong	1
+非正交比较	fei zheng jiao bi jiao	1
+非正定矩阵	fei zheng ding ju zhen	1
+非正式团体	fei zheng shi tuan ti	1
+非正式学习	fei zheng shi xue xi	1
+非清除型暴食症	fei qing chu xing bao shi zheng	1
+非特定迁移	fei te ding qian yi	1
+非理性信念	fei li xing xin nian	1
+非竞争型配体	fei jing zheng xing pei ti	1
+非线性关系	fei xian xing guan xi	1
+非线性模式	fei xian xing mo shi	1
+非线性转换	fei xian xing zhuan huan	1
+非结构刺激	fei jie gou ci ji	1
+非结构化测验	fei jie gou hua ce yan	1
+非营养吸吮实验法	fei ying yang xi shun shi yan fa	1
+非营利行销	fei ying li xing xiao	1
+非计划性购买	fei ji hua xing gou mai	1
+非词复诵作业	fei ci fu song zuo ye	1
+非语文智力测验	fei yu wen zhi li ce yan	1
+非语文记忆	fei yu wen ji yi	1
+非语言沟通管道	fei yu yan gou tong guan dao	1
+非语言消息敏感度量表	fei yu yan xiao xi min gan du liang biao	1
+非语言行为	fei yu yan xing wei	1
+非连续假说	fei lian xu jia shuo	1
+非连续性创新	fei lian xu xing chuang xin	1
+非递归模型	fei di gui mo xing	1
+非链接学习	fei lian jie xue xi	1
+非链接模式	fei lian jie mo shi	1
+非陈述性知识	fei chen shu xing zhi shi	1
+面具人格	mian ju ren ge	1
+面具人格原型	mian ju ren ge yuan xing	1
+面积转换	mian ji zhuan huan	1
+音乐心理学	yin yue xin li xue	1
+音乐感受性	yin yue gan shou xing	1
+音乐智力	yin yue zhi li	1
+音乐知觉	yin yue zhi jue	1
+音感聋	yin gan long	1
+音素回复效果	yin su hui fu xiao guo	1
+音调拓扑地图	yin diao tuo pu di tu	1
+音调知觉	yin diao zhi jue	1
+音调知觉的部位理论	yin diao zhi jue de bu wei li lun	1
+韵律性	yun lv xing	1
+顶枕沟	ding zhen gou	1
+项目导向学习	xiang mu dao xiang xue xi	1
+项目特征函数	xiang mu te zheng han shu	1
+顺从性人格	shun cong xing ren ge	1
+顺向传导	shun xiang chuan dao	1
+顺向助长	shun xiang zhu zhang	1
+顺向失忆症	shun xiang shi yi zheng	1
+顺向抑制	shun xiang yi zhi	1
+顺向染色追踪法	shun xiang ran se zhui zong fa	1
+顺向链接	shun xiang lian jie	1
+顺序回忆	shun xu hui yi	1
+顺摄抑制	shun she yi zhi	1
+顾客成本	gu ke cheng ben	1
+顾客问题解决	gu ke wen ti jie jue	1
+顿悟问题	dun wu wen ti	1
+预期价格范围	yu qi jia ge fan wei	1
+预期反应	yu qi fan ying	1
+预期回馈	yu qi hui kui	1
+预期图	yu qi tu	1
+预期性焦虑	yu qi xing jiao lv	1
+预期性社会化历程	yu qi xing she hui hua li cheng	1
+预期表	yu qi biao	1
+预测变项	yu ce bian xiang	1
+预立遗嘱	yu li yi zhu	1
+预警责任	yu jing ze ren	1
+颅内受伤	lu nei shou shang	1
+领域参照评量	ling yu can zhao ping liang	1
+领域特定性	ling yu te ding xing	1
+领域行为	ling yu xing wei	1
+领导中和剂	ling dao zhong he ji	1
+领导原型	ling dao yuan xing	1
+领导参与模式	ling dao can yu mo shi	1
+领导权变论	ling dao quan bian lun	1
+领导的参与理论	ling dao de can yu li lun	1
+领导的规范模式	ling dao de gui fan mo shi	1
+领导的风格理论	ling dao de feng ge li lun	1
+领导行为论	ling dao xing wei lun	1
+领导魅力论	ling dao mei li lun	1
+频次行销	pin ci xing xiao	1
+频率效果	pin lv xiao guo	1
+频率调适曲线	pin lv tiao shi qu xian	1
+颜色失认症	yan se shi ren zheng	1
+颜色指数	yan se zhi shu	1
+颜色混合律	yan se hun he lv	1
+颜色视觉	yan se shi jue	1
+颜色诱发	yan se you fa	1
+颜色锥体	yan se zhui ti	1
+额叶切除术	e ye qie chu shu	1
+额叶功能低下	e ye gong neng di xia	1
+额叶症候群	e ye zheng hou qun	1
+额叶皮质	e ye pi zhi	1
+额叶联合区	e ye lian he qu	1
+颞侧视网膜	nie ce shi wang mo	1
+颞叶内侧失忆症	nie ye nei ce shi yi zheng	1
+颞叶内侧损伤	nie ye nei ce sun shang	1
+颞叶平面	nie ye ping mian	1
+风险回避	feng xian hui bi	1
+饥饿中枢	ji e zhong shu	1
+饥饿动机	ji e dong ji	1
+饥饿效应	ji e xiao ying	1
+饥饿消息	ji e xiao xi	1
+饮水中枢	yin shui zhong shu	1
+饮食型肥胖症	yin shi xing fei pang zheng	1
+饱食中枢	bao shi zhong shu	1
+饱食感	bao shi gan	1
+首要特质	shou yao te zhi	1
+首音误置	shou yin wu zhi	1
+马基维利价值观	ma ji wei li jia zhi guan	1
+马拉松团体	ma la song tuan ti	1
+马赫带	ma he dai	1
+驱力刺激	qu li ci ji	1
+驱力理论	qu li li lun	1
+验证性因素分析	yan zheng xing yin su fen xi	1
+髓鞘化	sui qiao hua	1
+髓鞘纤维	sui qiao xian wei	1
+髓鞘质	sui qiao zhi	1
+高压强制	gao ya qiang zhi	1
+高压强制家庭环境	gao ya qiang zhi jia ting huan jing	1
+高层回路	gao ceng hui lu	1
+高峰经验	gao feng jing yan	1
+高成就	gao cheng jiu	1
+高涉入购买	gao she ru gou mai	1
+高端睡眠阶段型态	gao duan shui mian jie duan xing tai	1
+高级图形补充测验	gao ji tu xing bu chong ce yan	1
+高级神经活动规律	gao ji shen jing huo dong gui lv	1
+高脉络文化	gao mai luo wen hua	1
+高贵的蛮人	gao gui de man ren	1
+高风险测验	gao feng xian ce yan	1
+高风险研究法	gao feng xian yan jiu fa	1
+魏贝智力量表	wei bei zhi li liang biao	1
+鲁宾人脸花瓶图	lu bin ren lian hua ping tu	1
+鸟鸣管	niao ming guan	1
+鸡尾酒会现象	ji wei jiu hui xian xiang	1
+鸦片受器	ya pian shou qi	1
+鸦片酒	ya pian jiu	1
+鹰架作用	ying jia zuo yong	1
+麦卡锡儿童能力量表	mai ka xi er tong neng li liang biao	1
+麸胺酸受体	fu an suan shou ti	1
+麸胺酸路径	fu an suan lu jing	1
+麸酰胺	fu xian an	1
+黄体脂酮	huang ti zhi tong	1
+黄斑点退化	huang ban dian tui hua	1
+黏液型	nian ye xing	1
+黑寡妇蜘蛛毒	hei gua fu zhi zhu du	1
+黑林错觉	hei lin cuo jue	1
+黑皮质素	hei pi zhi su	1
+黑胆汁型	hei dan zhi xing	1
+默从反应心向	mo cong fan ying xin xiang	1
+鼓索神经	gu suo shen jing	1
+鼓膜张力肌	gu mo zhang li ji	1
