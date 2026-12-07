@@ -140,3 +140,19 @@ When reusing an Android build directory, regenerate the assets and `assets/check
 python -m pip install OpenCC==1.1.9
 python unified/expand_academic_glossaries.py --batch engineering --apk BETA124_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/engineering.json --output OUTPUT_DIRECTORY
 ```
+
+### 通用专业词汇补充 / Additional professional terminology
+
+beta.147 补充会计、行政、管理、天文、地理、地质和生命科学家译名。源表来自國家教育研究院。地理和地质优先使用有大陆译名的对照表，管理表采用大陆译名列。其他词经 OpenCC 1.1.9 转为简体，再核对全拼和小鹤编码。科学家表仅提取公开的译名。每条的初始权重为 1。 [来源、用列和 SHA-256](reference-terms.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+Beta.147 adds accounting, public administration, management, astronomy, geography, geology, and Chinese transliterations of life scientists’ names. The data comes from the National Academy for Educational Research. The generator prefers the cross-strait geography and geology glossaries and uses the Mainland column of the management glossary. OpenCC 1.1.9 converts the other forms before Full Pinyin and Xiaohe validation. The scientists’ glossary contributes the published Chinese name forms. Each entry starts at weight 1. [Source fields and SHA-256](reference-terms.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+将初筛的 26,346 条与 beta.146 的同一批按键结果逐条比较。暂缓 98 条发生完整编码首选冲突的新增词，随后用相同样本和空白学习数据复测。暂缓名单保存在清单的 `excluded_from_release` 中。
+
+The first pass compared 26,346 entries with beta.146 on the same keystrokes. The manifest’s `excluded_from_release` list records the 98 additions held back after first-candidate conflicts on complete codes. A second pass uses the same inputs and empty learning data.
+
+Save the CSV files linked from their dataset pages under the filenames in the manifest. Verify them with the pinned checksums and run with Python 3.12 and OpenCC 1.1.9.
+
+```sh
+python unified/expand_academic_glossaries.py --batch reference --apk BETA146_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/reference-terms.json --output OUTPUT_DIRECTORY
+```

@@ -1,0 +1,2394 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-天文學學術名詞 (https://data.gov.tw/dataset/15166, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_astronomy
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一等三角测量	yi deng san jiao ce liang	1
+一级光谱	yi ji guang pu	1
+丈人一	zhang ren yi	1
+三合系统	san he xi tong	1
+三色光度测量	san se guang du ce liang	1
+三色测光	san se ce guang	1
+三裂星云	san lie xing yun	1
+三轴分布	san zhou fen bu	1
+三重星系	san chong xing xi	1
+下落点	xia luo dian	1
+不照亮半球	bu zhao liang ban qiu	1
+不规则卫星	bu gui ze wei xing	1
+不规则变星	bu gui ze bian xing	1
+不规则星云	bu gui ze xing yun	1
+不连续光谱	bu lian xu guang pu	1
+不透明系数	bu tou ming xi shu	1
+世界历	shi jie li	1
+世纪年	shi ji nian	1
+东方照	dong fang zhao	1
+东西不对称性	dong xi bu dui chen xing	1
+丝状星云	si zhuang xing yun	1
+两色图	liang se tu	1
+两面用转片	liang mian yong zhuan pian	1
+个人误差	ge ren wu cha	1
+中和点	zhong he dian	1
+中和阶梯减光板	zhong he jie ti jian guang ban	1
+中天观测	zhong tian guan ce	1
+中央密集体	zhong yang mi ji ti	1
+中子滴出	zhong zi di chu	1
+中子物质	zhong zi wu zhi	1
+中层大气	zhong ceng da qi	1
+中心密集度	zhong xin mi ji du	1
+中间轨道	zhong jian gui dao	1
+中阶梯光栅摄谱仪	zhong jie ti guang shan she pu yi	1
+中陨铁	zhong yun tie	1
+丰度异常	feng du yi chang	1
+临界层	lin jie ceng	1
+临界表面	lin jie biao mian	1
+临界赤道速度	lin jie chi dao su du	1
+临边增亮	lin bian zeng liang	1
+临边昏暗	lin bian hun an	1
+临边昏暗系数	lin bian hun an xi shu	1
+主光谱	zhu guang pu	1
+主周期	zhu zhou qi	1
+主彗尾	zhu hui wei	1
+主星序前	zhu xing xu qian	1
+主极小	zhu ji xiao	1
+主章动	zhu zhang dong	1
+主黑子	zhu hei zi	1
+义神星	yi shen xing	1
+二光子发射	er guang zi fa she	1
+二分差	er fen cha	1
+二次史塔克效应	er ci shi ta ke xiao ying	1
+互扰日珥	hu rao ri er	1
+五帝座一	wu di zuo yi	1
+井宿三	jing xiu san	1
+亚可比椭圆体	ya ke bi tuo yuan ti	1
+亚耳芬速率	ya er fen su lv	1
+交叉偏振	jiao cha pian zhen	1
+交点周	jiao dian zhou	1
+交点年	jiao dian nian	1
+交点月	jiao dian yue	1
+交点线	jiao dian xian	1
+交点转动	jiao dian zhuan dong	1
+交点退行	jiao dian tui xing	1
+亨耶迹	heng ye ji	1
+亮度分布	liang du fen bu	1
+亮度系数	liang du xi shu	1
+亮物质	liang wu zhi	1
+亮谱斑	liang pu ban	1
+亮边缘	liang bian yuan	1
+人远卫星监视	ren yuan wei xing jian shi	1
+人驶火箭	ren shi huo jian	1
+介电质	jie dian zhi	1
+仪器修正	yi qi xiu zheng	1
+仪器偏振	yi qi pian zhen	1
+仪器内大气折射	yi qi nei da qi zhe she	1
+仪器内折射	yi qi nei zhe she	1
+仪器常数	yi qi chang shu	1
+仪器改正	yi qi gai zheng	1
+仪器效应	yi qi xiao ying	1
+仪器方位角	yi qi fang wei jiao	1
+仪器线廓	yi qi xian kuo	1
+仪器轮廓	yi qi lun kuo	1
+仲甲醛	zhong jia quan	1
+仿视星等	fang shi xing deng	1
+仿视照相物镜	fang shi zhao xiang wu jing	1
+伊卡若斯	yi ka ruo si	1
+会合周	hui he zhou	1
+会合自转周	hui he zi zhuan zhou	1
+会合自转周期	hui he zi zhuan zhou qi	1
+会合运动	hui he yun dong	1
+传播迟滞	chuan bo chi zhi	1
+伴星系	ban xing xi	1
+伽利略式望远镜	jia li lve shi wang yuan jing	1
+位相曲线	wei xiang qu xian	1
+位相突变	wei xiang tu bian	1
+位相角	wei xiang jiao	1
+低光度恒星	di guang du heng xing	1
+低层色球	di ceng se qiu	1
+低温星	di wen xing	1
+低能阶	di neng jie	1
+低色散光谱	di se san guang pu	1
+体电荷	ti dian he	1
+体视比较仪	ti shi bi jiao yi	1
+余割定律	yu ge ding lv	1
+依来拉	yi lai la	1
+侧向色差	ce xiang se cha	1
+修改系数	xiu gai xi shu	1
+修正透镜	xiu zheng tou jing	1
+修正镜片	xiu zheng jing pian	1
+倒像棱镜	dao xiang leng jing	1
+倾斜球	qing xie qiu	1
+倾斜误差	qing xie wu cha	1
+倾角章动	qing jiao zhang dong	1
+假变星	jia bian xing	1
+假太阳	jia tai yang	1
+假张量	jia zhang liang	1
+假设值	jia she zhi	1
+假造父变星	jia zao fu bian xing	1
+假黄道光	jia huang dao guang	1
+偏振光镜	pian zhen guang jing	1
+偏振器	pian zhen qi	1
+偏振干涉滤光器	pian zhen gan she lv guang qi	1
+偏振曲线	pian zhen qu xian	1
+偏振测量	pian zhen ce liang	1
+偏振辐射	pian zhen fu she	1
+偏振面	pian zhen mian	1
+偏食始	pian shi shi	1
+偏食终	pian shi zhong	1
+偕日升	xie ri sheng	1
+偶然关联	ou ran guan lian	1
+偶现日珥	ou xian ri er	1
+偶现流星	ou xian liu xing	1
+傅里叶变换分光仪	fu li ye bian huan fen guang yi	1
+像切分仪	xiang qie fen yi	1
+像加强器	xiang jia qiang qi	1
+像场改正	xiang chang gai zheng	1
+像管摄谱仪	xiang guan she pu yi	1
+儒略世纪	ru lve shi ji	1
+儒略周期	ru lve zhou qi	1
+儒略年	ru lve nian	1
+儒略日数	ru lve ri shu	1
+儒略纪元	ru lve ji yuan	1
+元旦月龄	yuan dan yue ling	1
+先导黑子	xian dao hei zi	1
+先锋计划	xian feng ji hua	1
+光变不规则流星	guang bian bu gui ze liu xing	1
+光变周期	guang bian zhou qi	1
+光变幅	guang bian fu	1
+光变方程	guang bian fang cheng	1
+光变曲线	guang bian qu xian	1
+光变要素	guang bian yao su	1
+光子计数器	guang zi ji shu qi	1
+光学厚度	guang xue hou du	1
+光学双星	guang xue shuang xing	1
+光学增感	guang xue zeng gan	1
+光学天平动	guang xue tian ping dong	1
+光学测微计	guang xue ce wei ji	1
+光学目视双星	guang xue mu shi shuang xing	1
+光学经纬仪	guang xue jing wei yi	1
+光巨变类星体	guang ju bian lei xing ti	1
+光度函数	guang du han shu	1
+光度参数	guang du can shu	1
+光度台	guang du tai	1
+光度学	guang du xue	1
+光度曲线	guang du qu xian	1
+光度标	guang du biao	1
+光度标准	guang du biao zhun	1
+光度校准	guang du jiao zhun	1
+光度直径	guang du zhi jing	1
+光度级	guang du ji	1
+光度距离	guang du ju li	1
+光微中子	guang wei zhong zi	1
+光心轨道	guang xin gui dao	1
+光敏晶体管	guang min jing ti guan	1
+光星云	guang xing yun	1
+光栅光谱	guang shan guang pu	1
+光标盘	guang biao pan	1
+光激微中子过程	guang ji wei zhong zi guo cheng	1
+光球层光斑	guang qiu ceng guang ban	1
+光球爆发	guang qiu bao fa	1
+光电中星仪	guang dian zhong xing yi	1
+光电光度计	guang dian guang du ji	1
+光电分光光度计	guang dian fen guang guang du ji	1
+光电吸收系数	guang dian xi shou xi shu	1
+光电导星镜	guang dian dao xing jing	1
+光电导管	guang dian dao guan	1
+光电摄像管	guang dian she xiang guan	1
+光电星等	guang dian xing deng	1
+光电温度	guang dian wen du	1
+光电激发	guang dian ji fa	1
+光电等高仪	guang dian deng gao yi	1
+光瞳光度计	guang tong guang du ji	1
+光瞳测微光度计	guang tong ce wei guang du ji	1
+光线偏转	guang xian pian zhuan	1
+光致复合	guang zhi fu he	1
+光致游离	guang zhi you li	1
+光致电离	guang zhi dian li	1
+光致脱离	guang zhi tuo li	1
+光谱分类	guang pu fen lei	1
+光谱变星	guang pu bian xing	1
+光谱型	guang pu xing	1
+光谱序	guang pu xu	1
+光谱指数	guang pu zhi shu	1
+光谱能量分布	guang pu neng liang fen bu	1
+光谱项	guang pu xiang	1
+光阶法	guang jie fa	1
+克卜勒方程	ke bu le fang cheng	1
+克卜勒超新星	ke bu le chao xin xing	1
+克卜勒运动	ke bu le yun dong	1
+克瑞马不透明度	ke rui ma bu tou ming du	1
+克瑞马定律	ke rui ma ding lv	1
+入日射	ru ri she	1
+全反射棱镜	quan fan she leng jing	1
+全色底片	quan se di pian	1
+全食始	quan shi shi	1
+全食带	quan shi dai	1
+全食时间	quan shi shi jian	1
+全食终	quan shi zhong	1
+八年法	ba nian fa	1
+八月流星群	ba yue liu xing qun	1
+八月流星雨	ba yue liu xing yu	1
+六十分制	liu shi fen zhi	1
+兰德分裂因子	lan de fen lie yin zi	1
+共动坐标系	gong dong zuo biao xi	1
+共振结构	gong zhen jie gou	1
+共有包层	gong you bao ceng	1
+共生变星	gong sheng bian xing	1
+共生星	gong sheng xing	1
+内因变星	nei yin bian xing	1
+内拉格朗日点	nei la ge lang ri dian	1
+内日冕	nei ri mian	1
+内秉光度	nei bing guang du	1
+内量子数	nei liang zi shu	1
+冈特因子	gang te yin zi	1
+冉斯登目镜	ran si deng mu jing	1
+再俘获	zai fu huo	1
+再发新星	zai fa xin xing	1
+再发闪焰	zai fa shan yan	1
+冕平衡	mian ping heng	1
+军市一	jun shi yi	1
+冠状日弭	guan zhuang ri mi	1
+冰河变异	bing he bian yi	1
+冷离子体	leng li zi ti	1
+冻结磁场	dong jie ci chang	1
+准均匀时	zhun jun yun shi	1
+准平衡态	zhun ping heng tai	1
+准爆发日珥	zhun bao fa ri er	1
+准直管	zhun zhi guan	1
+准直线	zhun zhi xian	1
+准直轴	zhun zhi zhou	1
+准直面	zhun zhi mian	1
+准绝热对流	zhun jue re dui liu	1
+几何反照率	ji he fan zhao lv	1
+几何天平动	ji he tian ping dong	1
+凤凰座流星雨	feng huang zuo liu xing yu	1
+凯克望远镜	kai ke wang yuan jing	1
+凯尔纳目镜	kai er na mu jing	1
+凸凹透镜	tu ao tou jing	1
+刀口测试	dao kou ce shi	1
+分光偏振谱仪	fen guang pian zhen pu yi	1
+分光光度梯度	fen guang guang du ti du	1
+分光光度测量	fen guang guang du ce liang	1
+分光光度温度	fen guang guang du wen du	1
+分光双星	fen guang shuang xing	1
+分光反照率	fen guang fan zhao lv	1
+分光学	fen guang xue	1
+分光感光计	fen guang gan guang ji	1
+分光映射仪	fen guang ying she yi	1
+分光测热图	fen guang ce re tu	1
+分光测热计	fen guang ce re ji	1
+分光要素	fen guang yao su	1
+分光视差	fen guang shi cha	1
+分光轨道	fen guang gui dao	1
+分光透射曲线	fen guang tou she qu xian	1
+分光速度记录仪	fen guang su du ji lu yi	1
+分划线	fen hua xian	1
+分区天体照相仪	fen qu tian ti zhao xiang yi	1
+分区星表	fen qu xing biao	1
+分子际史塔克效应	fen zi ji shi ta ke xiao ying	1
+分立电波源	fen li dian bo yuan	1
+分立间隔定理	fen li jian ge ding li	1
+分类判据	fen lei pan ju	1
+分至周	fen zhi zhou	1
+分至年	fen zhi nian	1
+分至月	fen zhi yue	1
+分裂假说	fen lie jia shuo	1
+切拍法	qie pai fa	1
+切趾法	qie zhi fa	1
+刍蒿增二	chu hao zeng er	1
+则曼效应	ze man xiao ying	1
+初始质量函数	chu shi zhi liang han shu	1
+初始质量分布函数	chu shi zhi liang fen bu han shu	1
+初步命名	chu bu ming ming	1
+制动参数	zhi dong can shu	1
+制动吸收	zhi dong xi shou	1
+制图学投影	zhi tu xue tou ying	1
+刻度弧	ke du hu	1
+刻度误差	ke du wu cha	1
+前兆脉冲	qian zhao mai chong	1
+前导黑子	qian dao hei zi	1
+前景星	qian jing xing	1
+副反射面	fu fan she mian	1
+力学时	li xue shi	1
+加州星云	jia zhou xing yun	1
+加重秒信号	jia zhong miao xin hao	1
+动丝测微器	dong si ce wei qi	1
+动力摩擦	dong li mo ca	1
+动力视差	dong li shi cha	1
+动力飞行	dong li fei xing	1
+动态扁率	dong tai bian lv	1
+动片快门	dong pian kuai men	1
+劳仑兹力	lao lun zi li	1
+劳仑兹变换	lao lun zi bian huan	1
+匀排光谱	yun pai guang pu	1
+包克云球	bao ke yun qiu	1
+化学丰度	hua xue feng du	1
+北斗一	bei dou yi	1
+北斗三	bei dou san	1
+北斗二	bei dou er	1
+北斗五	bei dou wu	1
+北斗六	bei dou liu	1
+北斗四	bei dou si	1
+北极二	bei ji er	1
+北极星序	bei ji xing xu	1
+北极距	bei ji ju	1
+北美洲星云	bei mei zhou xing yun	1
+北银极电波支	bei yin ji dian bo zhi	1
+十一月流星雨	shi yi yue liu xing yu	1
+十公尺波	shi gong chi bo	1
+十字绕射	shi zi rao she	1
+十米波	shi mi bo	1
+十进指数	shi jin zhi shu	1
+千秒差距	qian miao cha ju	1
+升交点	sheng jiao dian	1
+升交点黄经	sheng jiao dian huang jing	1
+升交角距	sheng jiao jiao ju	1
+半分离双星	ban fen li shuang xing	1
+半变幅	ban bian fu	1
+半子午线	ban zi wu xian	1
+半对流	ban dui liu	1
+半无限大气	ban wu xian da qi	1
+半日周弧	ban ri zhou hu	1
+半短径	ban duan jing	1
+半确定时	ban que ding shi	1
+半规则变星	ban gui ze bian xing	1
+半长径	ban chang jing	1
+协变张量	xie bian zhang liang	1
+协变微分	xie bian wei fen	1
+单变量分布	dan bian liang fen bu	1
+单向放大率	dan xiang fang da lv	1
+单极磁区	dan ji ci qu	1
+单极黑子	dan ji hei zi	1
+单线分光双星	dan xian fen guang shuang xing	1
+单线双星	dan xian shuang xing	1
+单色像	dan se xiang	1
+单色吸收	dan se xi shou	1
+单色辐射	dan se fu she	1
+单色辐射平衡	dan se fu she ping heng	1
+单调宇宙模型	dan diao yu zhou mo xing	1
+单调模型	dan diao mo xing	1
+南北不对称性	nan bei bu dui chen xing	1
+南鱼座流星雨	nan yu zuo liu xing yu	1
+博斯星表	bo si xing biao	1
+博斯星表初编	bo si xing biao chu bian	1
+卡利斯多	ka li si duo	1
+卡普坦天区	ka pu tan tian qu	1
+卡林吞旋转	ka lin tun xuan zhuan	1
+卫影凌行星	wei ying ling xing xing	1
+卫星凌行星	wei xing ling xing xing	1
+卯酉面	mao you mian	1
+印度历	yin du li	1
+厄特弗实验	e te fu shi yan	1
+历书天文学	li shu tian wen xue	1
+压力尺度高	ya li chi du gao	1
+压力效应	ya li xiao ying	1
+压力致宽	ya li zhi kuan	1
+压致电离	ya zhi dian li	1
+厚外壳	hou wai ke	1
+厚大气	hou da qi	1
+原太阳	yuan tai yang	1
+原始原子	yuan shi yuan zi	1
+原始数值	yuan shi shu zhi	1
+原始火球	yuan shi huo qiu	1
+原恒星云	yuan heng xing yun	1
+原星团	yuan xing tuan	1
+原星系	yuan xing xi	1
+原甲醛	yuan jia quan	1
+原行星	yuan xing xing	1
+原行星云	yuan xing xing yun	1
+参数变值法	can shu bian zhi fa	1
+参数放大器	can shu fang da qi	1
+参考坐标	can kao zuo biao	1
+参考星	can kao xing	1
+参考椭圆体	can kao tuo yuan ti	1
+叉式设备	cha shi she bei	1
+双变量分布	shuang bian liang fen bu	1
+双子星计划	shuang zi xing ji hua	1
+双星云	shuang xing yun	1
+双曲体	shuang qu ti	1
+双曲线彗星	shuang qu xian hui xing	1
+双曲线流星	shuang qu xian liu xing	1
+双曲线轨道彗星	shuang qu xian gui dao hui xing	1
+双极性扩散	shuang ji xing kuo san	1
+双极星云	shuang ji xing yun	1
+双极磁区	shuang ji ci qu	1
+双电波源	shuang dian bo yuan	1
+双站雷达	shuang zhan lei da	1
+双筒摄星仪	shuang tong she xing yi	1
+双筒赤道仪	shuang tong chi dao yi	1
+双透镜物镜	shuang tou jing wu jing	1
+双重星团	shuang chong xing tuan	1
+双重计数法	shuang chong ji shu fa	1
+双频造父变星	shuang pin zao fu bian xing	1
+反变层	fan bian ceng	1
+反射能量	fan she neng liang	1
+反射镜六分仪	fan she jing liu fen yi	1
+反常彗尾	fan chang hui wei	1
+反底片	fan di pian	1
+反晕圈	fan yun quan	1
+反照率计	fan zhao lv ji	1
+反符合	fan fu he	1
+反银心	fan yin xin	1
+发声火流星	fa sheng huo liu xing	1
+发射云气	fa she yun qi	1
+发射系数	fa she xi shu	1
+发射线星系	fa she xian xing xi	1
+发播时间	fa bo shi jian	1
+受亮半球	shou liang ban qiu	1
+受摄体	shou she ti	1
+受摄坐标	shou she zuo biao	1
+受摄根数	shou she gen shu	1
+受摄要素	shou she yao su	1
+受摄轨道	shou she gui dao	1
+受摄运动	shou she yun dong	1
+受激原子	shou ji yuan zi	1
+受激态	shou ji tai	1
+变像管	bian xiang guan	1
+变电波体	bian dian bo ti	1
+变电波源	bian dian bo yuan	1
+变质量	bian zhi liang	1
+变距干涉仪	bian ju gan she yi	1
+叠代渐近法	die dai jian jin fa	1
+口径比	kou jing bi	1
+古典造父变星	gu dian zao fu bian xing	1
+古地磁学	gu di ci xue	1
+古德带	gu de dai	1
+可能换转片	ke neng huan zhuan pian	1
+可见辐射	ke jian fu she	1
+史塔克效应	shi ta ke xiao ying	1
+史塔克致宽	shi ta ke zhi kuan	1
+史壮格伦四色指数	shi zhuang ge lun si se zhi shu	1
+史托克士参数	shi tuo ke shi can shu	1
+史波尼克人造卫星	shi bo ni ke ren zao wei xing	1
+史特凡定律	shi te fan ding lv	1
+史瓦西奇异点	shi wa xi qi yi dian	1
+史瓦西指数	shi wa xi zhi shu	1
+史瓦西黑洞	shi wa xi hei dong	1
+右摄提一	you she ti yi	1
+右旋偏振	you xuan pian zhen	1
+号角形馈电器	hao jiao xing kui dian qi	1
+司乃耳定律	si nai er ding lv	1
+各向同性传导率	ge xiang tong xing chuan dao lv	1
+各向同性宇宙	ge xiang tong xing yu zhou	1
+各向异性介质	ge xiang yi xing jie zhi	1
+各向异性传导率	ge xiang yi xing chuan dao lv	1
+各向异性宇宙	ge xiang yi xing yu zhou	1
+合成光谱	he cheng guang pu	1
+吉林陨石	ji lin yun shi	1
+同步加速自吸收	tong bu jia su zi xi shou	1
+同步加速辐射	tong bu jia su fu she	1
+同步观测	tong bu guan ce	1
+同调电波爆发	tong diao dian bo bao fa	1
+同重旋	tong zhong xuan	1
+后伽利略变换	hou jia li lve bian huan	1
+后向散射	hou xiang san she	1
+后牛顿效应	hou niu dun xiao ying	1
+向日彗尾	xiang ri hui wei	1
+吸能过程	xi neng guo cheng	1
+吸附平衡	xi fu ping heng	1
+吸附本领	xi fu ben ling	1
+周光关系	zhou guang guan xi	1
+周幅关系	zhou fu guan xi	1
+周日变化	zhou ri bian hua	1
+周日天平动	zhou ri tian ping dong	1
+周日章动	zhou ri zhang dong	1
+周日视动	zhou ri shi dong	1
+周日钟速	zhou ri zhong su	1
+周月章动	zhou yue zhang dong	1
+周期变星	zhou qi bian xing	1
+周期性过程	zhou qi xing guo cheng	1
+周期摄动	zhou qi she dong	1
+周期误差	zhou qi wu cha	1
+周期轨道	zhou qi gui dao	1
+周期项	zhou qi xiang	1
+周转圆	zhou zhuan yuan	1
+周边减光	zhou bian jian guang	1
+哈伯半径	ha bo ban jing	1
+哈伯图	ha bo tu	1
+哈伯定律	ha bo ding lv	1
+哈伯常数	ha bo chang shu	1
+哈伯时间	ha bo shi jian	1
+哈伯星系分类	ha bo xing xi fen lei	1
+哈佛分类法	ha fo fen lei fa	1
+哈佛天区	ha fo tian qu	1
+哈佛星团	ha fo xing tuan	1
+哈佛标准天区	ha fo biao zhun tian qu	1
+哈特曼光阑	ha te man guang lan	1
+哈罗星系	ha luo xing xi	1
+哈金斯定则	ha jin si ding ze	1
+哥白尼天文卫星	ge bai ni tian wen wei xing	1
+噪音因数	zao yin yin shu	1
+四元矢量	si yuan shi liang	1
+四合星	si he xing	1
+四合物镜	si he wu jing	1
+四合系统	si he xi tong	1
+四合透镜物镜	si he tou jing wu jing	1
+四色测光系统	si se ce guang xi tong	1
+回旋加速辐射	hui xuan jia su fu she	1
+回转六分仪	hui zhuan liu fen yi	1
+回转张弛	hui zhuan zhang chi	1
+固有重现性	gu you chong xian xing	1
+国际地球极年	guo ji di qiu ji nian	1
+国际地球物理年	guo ji di qiu wu li nian	1
+国际宁静太阳年	guo ji ning jing tai yang nian	1
+国际极移服务处	guo ji ji yi fu wu chu	1
+国际椭球体	guo ji tuo qiu ti	1
+国际电波科学联合会	guo ji dian bo ke xue lian he hui	1
+国际纬度服务处	guo ji wei du fu wu chu	1
+国际纬度站	guo ji wei du zhan	1
+圆偏振辐射	yuan pian zhen fu she	1
+圆锥截线	yuan zhui jie xian	1
+圆顶室	yuan ding shi	1
+圈状日珥	quan zhuang ri er	1
+圈状星云	quan zhuang xing yun	1
+土卫一	tu wei yi	1
+土卫七	tu wei qi	1
+土卫三	tu wei san	1
+土卫九	tu wei jiu	1
+土卫五	tu wei wu	1
+土卫十	tu wei shi	1
+土卫十一	tu wei shi yi	1
+土卫十七	tu wei shi qi	1
+土卫十三	tu wei shi san	1
+土卫十二	tu wei shi er	1
+土卫十五	tu wei shi wu	1
+土卫十六	tu wei shi liu	1
+土卫十四	tu wei shi si	1
+土卫四	tu wei si	1
+土心坐标	tu xin zuo biao	1
+土面坐标	tu mian zuo biao	1
+土面学	tu mian xue	1
+地心天顶	di xin tian ding	1
+地方大气折射	di fang da qi zhe she	1
+地方平时	di fang ping shi	1
+地方恒星时	di fang heng xing shi	1
+地方折射	di fang zhe she	1
+地方真时	di fang zhen shi	1
+地波传播	di bo chuan bo	1
+地球体系	di qiu ti xi	1
+地球向点	di qiu xiang dian	1
+地球坐标	di qiu zuo biao	1
+地球基准导航	di qiu ji zhun dao hang	1
+地球外文明	di qiu wai wen ming	1
+地球天文物理学	di qiu tian wen wu li xue	1
+地球宇宙体系	di qiu yu zhou ti xi	1
+地球椭圆体	di qiu tuo yuan ti	1
+地球球形体	di qiu qiu xing ti	1
+地球磁层	di qiu ci ceng	1
+地球纬度	di qiu wei du	1
+地球经度	di qiu jing du	1
+地球视动	di qiu shi dong	1
+地球视差	di qiu shi cha	1
+地球距离	di qiu ju li	1
+地球辐射点	di qiu fu she dian	1
+地球运动向点	di qiu yun dong xiang dian	1
+地理子午线	di li zi wu xian	1
+地理经度	di li jing du	1
+地磁记录仪	di ci ji lu yi	1
+地面大气折射	di mian da qi zhe she	1
+地面子午线	di mian zi wu xian	1
+地面折射	di mian zhe she	1
+地面点坐标	di mian dian zuo biao	1
+地面高	di mian gao	1
+均分时间	jun fen shi jian	1
+均功定理质量	jun gong ding li zhi liang	1
+均匀感应	jun yun gan ying	1
+均历运动	jun li yun dong	1
+均方根速度	jun fang gen su du	1
+均质大气	jun zhi da qi	1
+均质宇宙	jun zhi yu zhou	1
+均速运动	jun su yun dong	1
+坐标量度仪	zuo biao liang du yi	1
+垂射天线阵	chui she tian xian zhen	1
+垂直球	chui zhi qiu	1
+垂线偏差	chui xian pian cha	1
+基本大圆	ji ben da yuan	1
+基本太阳运动	ji ben tai yang yun dong	1
+基本星	ji ben xing	1
+基本星表	ji ben xing biao	1
+基级阶	ji ji jie	1
+塌缩星	ta suo xing	1
+塔式望远镜	ta shi wang yuan jing	1
+墙象限仪	qiang xiang xian yi	1
+增强谱线	zeng qiang pu xian	1
+壁宿一	bi xiu yi	1
+壁宿二	bi xiu er	1
+复合光谱	fu he guang pu	1
+复合干涉仪	fu he gan she yi	1
+复合纪元	fu he ji yuan	1
+复合辐射	fu he fu she	1
+复消色差	fu xiao se cha	1
+复线分光双星	fu xian fen guang shuang xing	1
+复线双星	fu xian shuang xing	1
+外因变星	wai yin bian xing	1
+外星文明通信	wai xing wen ming tong xin	1
+外星文明通信计划	wai xing wen ming tong xin ji hua	1
+外气层	wai qi ceng	1
+多元干涉仪	duo yuan gan she yi	1
+多变量分布	duo bian liang fen bu	1
+多天线干涉仪	duo tian xian gan she yi	1
+多方平衡	duo fang ping heng	1
+多方指数	duo fang zhi shu	1
+多方气球体	duo fang qi qiu ti	1
+多相干涉仪	duo xiang gan she yi	1
+多色测光	duo se ce guang	1
+多路望远镜设备	duo lu wang yuan jing she bei	1
+多道接收机	duo dao jie shou ji	1
+多道磁场仪	duo dao ci chang yi	1
+多面镜望远镜	duo mian jing wang yuan jing	1
+夜光余迹	ye guang yu ji	1
+夜光流星余迹	ye guang liu xing yu ji	1
+夜枭星云	ye xiao xing yun	1
+夜气辉	ye qi hui	1
+夜间天空辐射	ye jian tian kong fu she	1
+夜间天空透明度	ye jian tian kong tou ming du	1
+夜间弧	ye jian hu	1
+大地天顶	da di tian ding	1
+大地测量基线	da di ce liang ji xian	1
+大气吸收较差	da qi xi shou jiao cha	1
+大气搅动	da qi jiao dong	1
+大气模型	da qi mo xing	1
+大气消光	da qi xiao guang	1
+大气窗口	da qi chuang kou	1
+大陵五	da ling wu	1
+天体偏振计	tian ti pian zhen ji	1
+天体光度计	tian ti guang du ji	1
+天体光谱仪	tian ti guang pu yi	1
+天体分光计	tian ti fen guang ji	1
+天体摄谱仪	tian ti she pu yi	1
+天体测光	tian ti ce guang	1
+天体测温计	tian ti ce wen ji	1
+天体照相	tian ti zhao xiang	1
+天体照相学	tian ti zhao xiang xue	1
+天囷一	tian qun yi	1
+天大将军一	tian da jiang jun yi	1
+天市右垣一	tian shi you yuan yi	1
+天平动偏异	tian ping dong pian yi	1
+天平动效应	tian ping dong xiao ying	1
+天平动椭圆	tian ping dong tuo yuan	1
+天平动点	tian ping dong dian	1
+天底距	tian di ju	1
+天文三角形	tian wen san jiao xing	1
+天文光度学	tian wen guang du xue	1
+天文化学	tian wen hua xue	1
+天文地质学	tian wen di zhi xue	1
+天文天顶	tian wen tian ding	1
+天文子午线	tian wen zi wu xian	1
+天文定向	tian wen ding xiang	1
+天文年鉴	tian wen nian jian	1
+天文弹道学	tian wen dan dao xue	1
+天文时	tian wen shi	1
+天文曙暮光	tian wen shu mu guang	1
+天文气候学	tian wen qi hou xue	1
+天文水准测量	tian wen shui zhun ce liang	1
+天文测量仪器	tian wen ce liang yi qi	1
+天文测量基线	tian wen ce liang ji xian	1
+天文演化学	tian wen yan hua xue	1
+天文点	tian wen dian	1
+天文照相学	tian wen zhao xiang xue	1
+天文电子学	tian wen dian zi xue	1
+天文电报	tian wen dian bao	1
+天文纬度	tian wen wei du	1
+天文经度	tian wen jing du	1
+天文航行	tian wen hang xing	1
+天文负片	tian wen fu pian	1
+天棓四	tian bei si	1
+天球切面	tian qiu qie mian	1
+天空亮度温度	tian kong liang du wen du	1
+天空巡测	tian kong xun ce	1
+天空巡视仪	tian kong xun shi yi	1
+天空背景杂波	tian kong bei jing za bo	1
+天线功率方向图	tian xian gong lv fang xiang tu	1
+天线匹配	tian xian pi pei	1
+天线温度	tian xian wen du	1
+天线辐射效率	tian xian fu she xiao lv	1
+天船三	tian chuan san	1
+天钩五	tian gou wu	1
+天雾测定计	tian wu ce ding ji	1
+天顶仪	tian ding yi	1
+天顶吸引	tian ding xi yin	1
+天顶大气折射	tian ding da qi zhe she	1
+天顶折射	tian ding zhe she	1
+天顶星等	tian ding xing deng	1
+天顶棱镜	tian ding leng jing	1
+太空天体测量学	tai kong tian ti ce liang xue	1
+太空导航	tai kong dao hang	1
+太空运动	tai kong yun dong	1
+太阳全色照片	tai yang quan se zhao pian	1
+太阳全色照相仪	tai yang quan se zhao xiang yi	1
+太阳单色光照片	tai yang dan se guang zhao pian	1
+太阳单色光照相仪	tai yang dan se guang zhao xiang yi	1
+太阳单色光电影仪	tai yang dan se guang dian ying yi	1
+太阳单色光观测镜	tai yang dan se guang guan ce jing	1
+太阳圆面	tai yang yuan mian	1
+太阳巡视	tai yang xun shi	1
+太阳摄谱仪	tai yang she pu yi	1
+太阳服务	tai yang fu wu	1
+太阳极大期	tai yang ji da qi	1
+太阳极大期任务卫星	tai yang ji da qi ren wu wei xing	1
+太阳活动周期	tai yang huo dong zhou qi	1
+太阳照片	tai yang zhao pian	1
+太阳目镜	tai yang mu jing	1
+太阳相角	tai yang xiang jiao	1
+太阳磁象仪	tai yang ci xiang yi	1
+太阳章动	tai yang zhang dong	1
+太阳系仪	tai yang xi yi	1
+太阳系外行星系	tai yang xi wai xing xing xi	1
+太阳系流星	tai yang xi liu xing	1
+太阳系起源学	tai yang xi qi yuan xue	1
+太阳联合观测	tai yang lian he guan ce	1
+太阳观测塔	tai yang guan ce ta	1
+太阳视频磁像仪	tai yang shi pin ci xiang yi	1
+太阳质子事件	tai yang zhi zi shi jian	1
+太阳通量单位	tai yang tong liang dan wei	1
+太阳速度	tai yang su du	1
+太阴周	tai yin zhou	1
+太阴年	tai yin nian	1
+太阴日	tai yin ri	1
+奔离点	ben li dian	1
+奔赴点	ben fu dian	1
+奥坎简化论	ao kan jian hua lun	1
+奥斯玛计划	ao si ma ji hua	1
+奥盖尔陨石	ao gai er yun shi	1
+娄宿一	lou xiu yi	1
+娄宿三	lou xiu san	1
+子午观测	zi wu guan ce	1
+子卫星	zi wei xing	1
+季节性起伏	ji jie xing qi fu	1
+宁静光谱	ning jing guang pu	1
+宁静太阳	ning jing tai yang	1
+宁静太阳电波	ning jing tai yang dian bo	1
+宁静日珥	ning jing ri er	1
+宇宙丰度	yu zhou feng du	1
+宇宙气体动力学	yu zhou qi ti dong li xue	1
+宇宙物理学	yu zhou wu li xue	1
+宇宙电动力学	yu zhou dian dong li xue	1
+宇宙电波	yu zhou dian bo	1
+宇宙线天文学	yu zhou xian tian wen xue	1
+宇宙线簇射	yu zhou xian cu she	1
+宇宙背景探测卫星	yu zhou bei jing tan ce wei xing	1
+宇宙背景辐射	yu zhou bei jing fu she	1
+宇宙视界	yu zhou shi jie	1
+宇宙论原则	yu zhou lun yuan ze	1
+安全螺旋	an quan luo xuan	1
+安那喀	an na ka	1
+完全简并性	wan quan jian bing xing	1
+完全辐射体	wan quan fu she ti	1
+完美宇宙论原则	wan mei yu zhou lun yuan ze	1
+宏观湍流	hong guan tuan liu	1
+定位三角形	ding wei san jiao xing	1
+定像剂	ding xiang ji	1
+定像液	ding xiang ye	1
+定天镜	ding tian jing	1
+定星镜	ding xing jing	1
+定标星	ding biao xing	1
+定标源	ding biao yuan	1
+实际频率	shi ji pin lv	1
+室宿一	shi xiu yi	1
+室宿二	shi xiu er	1
+容许谱线	rong xu pu xian	1
+密切历元	mi qie li yuan	1
+密切平面	mi qie ping mian	1
+密切轨道	mi qie gui dao	1
+密切轨道根数	mi qie gui dao gen shu	1
+密切轨道要素	mi qie gui dao yao su	1
+密接双星	mi jie shuang xing	1
+密耳式十字天线阵	mi er shi shi zi tian xian zhen	1
+密近双星	mi jin shuang xing	1
+富可摆	fu ke bai	1
+富金属星	fu jin shu xing	1
+对向观测	dui xiang guan ce	1
+对心误差	dui xin wu cha	1
+对比因子	dui bi yin zi	1
+对流带	dui liu dai	1
+对流转移	dui liu zhuan yi	1
+对焦螺旋	dui jiao luo xuan	1
+寻常射线	xun chang she xian	1
+寻常波	xun chang bo	1
+寻彗镜	xun hui jing	1
+寻日器	xun ri qi	1
+寻星盘	xun xing pan	1
+导星显微镜	dao xing xian wei jing	1
+导星设备	dao xing she bei	1
+导星误差	dao xing wu cha	1
+导星镜	dao xing jing	1
+射出光圈	she chu guang quan	1
+小坑洞	xiao keng dong	1
+小行星分类	xiao xing xing fen lei	1
+小行星带隙	xiao xing xing dai xi	1
+小行星族	xiao xing xing zu	1
+小阶梯光栅	xiao jie ti guang shan	1
+尘埃余迹	chen ai yu ji	1
+尘埃带	chen ai dai	1
+尘埃星云	chen ai xing yun	1
+尘埃流星余迹	chen ai liu xing yu ji	1
+尺度高	chi du gao	1
+尼克耳棱镜	ni ke er leng jing	1
+尾随黑子	wei sui hei zi	1
+局部源	ju bu yuan	1
+局部热力平衡	ju bu re li ping heng	1
+居量反转	ju liang fan zhuan	1
+居间日冕	ju jian ri mian	1
+屏蔽变星	ping bi bian xing	1
+屏蔽因子	ping bi yin zi	1
+岁差常数	sui cha chang shu	1
+嵌合反射镜	qian he fan she jing	1
+巡天照相机	xun tian zhao xiang ji	1
+巨星支	ju xing zhi	1
+巨星系	ju xing xi	1
+巴德星	ba de xing	1
+巴德窗	ba de chuang	1
+巴德窗银河	ba de chuang yin he	1
+巴林杰陨石坑	ba lin jie yun shi keng	1
+巴耳麦公式	ba er mai gong shi	1
+巴耳麦减幅	ba er mai jian fu	1
+巴耳麦陡变	ba er mai dou bian	1
+布鲁克斯彗星	bu lu ke si hui xing	1
+希耳达群小行星	xi er da qun xiao xing xing	1
+希腊历	xi la li	1
+希腊时凌晨之金星	xi la shi ling chen zhi jin xing	1
+希达戈	xi da ge	1
+希默利亚	xi mo li ya	1
+帕洛玛星图	pa luo ma xing tu	1
+帕申谱系	pa shen pu xi	1
+带光谱	dai guang pu	1
+带谐函数	dai xie han shu	1
+常态方程	chang tai fang cheng	1
+常数变值法	chang shu bian zhi fa	1
+常规观测	chang gui guan ce	1
+干涉法	gan she fa	1
+平位置	ping wei zhi	1
+平分误差	ping fen wu cha	1
+平均假钟	ping jun jia zhong	1
+平均光变曲线	ping jun guang bian qu xian	1
+平均历元	ping jun li yuan	1
+平均吸收系数	ping jun xi shou xi shu	1
+平均周日运动	ping jun zhou ri yun dong	1
+平均大气折射	ping jun da qi zhe she	1
+平均折射	ping jun zhe she	1
+平均日运动	ping jun ri yun dong	1
+平均轨道	ping jun gui dao	1
+平均运动	ping jun yun dong	1
+平均黄赤交角	ping jun huang chi jiao jiao	1
+平太阳	ping tai yang	1
+平太阳日	ping tai yang ri	1
+平太阳秒	ping tai yang miao	1
+平子夜	ping zi ye	1
+平恒星日	ping heng xing ri	1
+平时式时号	ping shi shi shi hao	1
+平时钟	ping shi zhong	1
+平春分点	ping chun fen dian	1
+平朔望月	ping shuo wang yue	1
+平正午	ping zheng wu	1
+平行球	ping xing qiu	1
+平赤道	ping chi dao	1
+平面平行大气	ping mian ping xing da qi	1
+平黄纬	ping huang wei	1
+平黄经	ping huang jing	1
+平黄道	ping huang dao	1
+年自行	nian zi xing	1
+年进动	nian jin dong	1
+广延电波源	guang yan dian bo yuan	1
+广角底片	guang jiao di pian	1
+广角望远镜	guang jiao wang yuan jing	1
+广角物镜	guang jiao wu jing	1
+庄普勒星	zhuang pu le xing	1
+库楼一	ku lou yi	1
+底片尺度	di pian chi du	1
+底片常数	di pian chang shu	1
+底片库	di pian ku	1
+底片盒	di pian he	1
+庖立不兼容原理	pao li bu jian rong yuan li	1
+延伸包层	yan shen bao ceng	1
+开阳伴星	kai yang ban xing	1
+异常则曼效应	yi chang ze man xiao ying	1
+异常射线	yi chang she xian	1
+异常波	yi chang bo	1
+异氰化氢	yi qing hua qing	1
+引导星	yin dao xing	1
+弥散现象	mi san xian xiang	1
+弥漫物质	mi man wu zhi	1
+弧光谱线	hu guang pu xian	1
+弯月形望远镜	wan yue xing wang yuan jing	1
+弯月形透镜望远镜	wan yue xing tou jing wang yuan jing	1
+弱等效原则	ruo deng xiao yuan ze	1
+强子势垒	qiang zi shi lei	1
+强子时代	qiang zi shi dai	1
+强迫吸收	qiang po xi shou	1
+强迫振荡	qiang po zhen dang	1
+强迫章动	qiang po zhang dong	1
+强迫跃迁	qiang po yue qian	1
+彗星云	hui xing yun	1
+彗星志	hui xing zhi	1
+彗星族	hui xing zu	1
+彗星群	hui xing qun	1
+彗状星云	hui zhuang xing yun	1
+彗生流星	hui sheng liu xing	1
+彗生流星雨	hui sheng liu xing yu	1
+形状轴	xing zhuang zhou	1
+彩色照相	cai se zhao xiang	1
+径向动量	jing xiang dong liang	1
+径向脉动	jing xiang mai dong	1
+循环跃迁	xun huan yue qian	1
+微光光度图	wei guang guang du tu	1
+微光光度描记图	wei guang guang du miao ji tu	1
+微粒流	wei li liu	1
+微粒辐射	wei li fu she	1
+微调螺旋	wei tiao luo xuan	1
+微陨石	wei yun shi	1
+微黑子	wei hei zi	1
+德式设备	de shi she bei	1
+德拜屏蔽距离	de bai ping bi ju li	1
+心射切面投影	xin she qie mian tou ying	1
+快新星	kuai xin xing	1
+总亮度	zong liang du	1
+总吸收	zong xi shou	1
+总吸收系数	zong xi shou xi shu	1
+总岁差	zong sui cha	1
+总自行	zong zi xing	1
+总通量	zong tong liang	1
+总银河系	zong yin he xi	1
+恒向线	heng xiang xian	1
+恒星云	heng xing yun	1
+恒星传感器	heng xing chuan gan qi	1
+恒星光度表	heng xing guang du biao	1
+恒星光谱	heng xing guang pu	1
+恒星光谱序	heng xing guang pu xu	1
+恒星分类	heng xing fen lei	1
+恒星动力学	heng xing dong li xue	1
+恒星周	heng xing zhou	1
+恒星大气	heng xing da qi	1
+恒星天文学	heng xing tian wen xue	1
+恒星导航	heng xing dao hang	1
+恒星干涉仪	heng xing gan she yi	1
+恒星摄谱仪	heng xing she pu yi	1
+恒星模型	heng xing mo xing	1
+恒星演化学	heng xing yan hua xue	1
+恒星环	heng xing huan	1
+恒星相遇	heng xing xiang yu	1
+恒星结构	heng xing jie gou	1
+恒星群形心	heng xing qun xing xin	1
+恒星视差	heng xing shi cha	1
+恒星计数	heng xing ji shu	1
+恒星运动学	heng xing yun dong xue	1
+恒星钟	heng xing zhong	1
+恒星际流星	heng xing ji liu xing	1
+悬水准	xuan shui zhun	1
+惯量半径	guan liang ban jing	1
+感光度图	gan guang du tu	1
+感光计	gan guang ji	1
+感生阻力	gan sheng zu li	1
+慢漂爆发	man piao bao fa	1
+成卷胶片	cheng juan jiao pian	1
+房宿四	fang xiu si	1
+扇状射线	shan zhuang she xian	1
+扇状彗尾	shan zhuang hui wei	1
+扇状星云	shan zhuang xing yun	1
+打印记时仪	da yin ji shi yi	1
+扩张旋臂	kuo zhang xuan bi	1
+扩散增强谱	kuo san zeng qiang pu	1
+扫描分光计	sao miao fen guang ji	1
+扫瓣干涉仪	sao ban gan she yi	1
+扫相干涉仪	sao xiang gan she yi	1
+扫频干涉仪	sao pin gan she yi	1
+扭绞磁场	niu jiao ci chang	1
+投影密度	tou ying mi du	1
+折射天体照相仪	zhe she tian ti zhao xiang yi	1
+折射常数	zhe she chang shu	1
+抛物体	pao wu ti	1
+抛物线彗星	pao wu xian hui xing	1
+抛物线轨道	pao wu xian gui dao	1
+抛物线轨道彗星	pao wu xian gui dao hui xing	1
+抛物线速度	pao wu xian su du	1
+拉普拉士系数	la pu la shi xi shu	1
+拉莫半径	la mo ban jing	1
+拍转散射	pai zhuan san she	1
+拖曳效应	tuo ye xiao ying	1
+拟合条件	ni he tiao jian	1
+拱星星云	gong xing xing yun	1
+拱星物质	gong xing wu zhi	1
+拱星谱线	gong xing pu xian	1
+拱极区	gong ji qu	1
+拱极星座	gong ji xing zuo	1
+拱线周期	gong xian zhou qi	1
+拱线转动	gong xian zhuan dong	1
+拱线转动周期	gong xian zhuan dong zhou qi	1
+拱线运动	gong xian yun dong	1
+拷贝光栅	kao bei guang shan	1
+拷贝底片	kao bei di pian	1
+指向增益	zhi xiang zeng yi	1
+指向性因子	zhi xiang xing yin zi	1
+指向误差	zhi xiang wu cha	1
+指针改正	zhi zhen gai zheng	1
+振动不稳定性	zhen dong bu wen ding xing	1
+振动温度	zhen dong wen du	1
+振子强度	zhen zi qiang du	1
+振幅调度	zhen fu diao du	1
+振荡宇宙模型	zhen dang yu zhou mo xing	1
+振荡模型	zhen dang mo xing	1
+捕获假说	bu huo jia shuo	1
+掠面速度	lve mian su du	1
+接收时刻	jie shou shi ke	1
+接收面积	jie shou mian ji	1
+接触宽度	jie chu kuan du	1
+接触时计	jie chu shi ji	1
+接触测微计	jie chu ce wei ji	1
+接触鼓	jie chu gu	1
+控制纬度	kong zhi wei du	1
+推测航行	tui ce hang xing	1
+掩卫星	yan wei xing	1
+掩食变星	yan shi bian xing	1
+搅动太阳	jiao dong tai yang	1
+搜索星历表	sou suo xing li biao	1
+摄动体	she dong ti	1
+摄动函数	she dong han shu	1
+摄动力	she dong li	1
+摄动方程	she dong fang cheng	1
+摄动阶	she dong jie	1
+摄动项	she dong xiang	1
+摄谱轨道	she pu gui dao	1
+摩根星系分类	mo gen xing xi fen lei	1
+撞击假说	zhuang ji jia shuo	1
+擒纵件	qin zong jian	1
+收缩假说	shou suo jia shuo	1
+收缩宇宙模型	shou suo yu zhou mo xing	1
+收缩模型	shou suo mo xing	1
+收缩相	shou suo xiang	1
+收缩阶段	shou suo jie duan	1
+改正量	gai zheng liang	1
+放射作用	fang she zuo yong	1
+放射热	fang she re	1
+放射现象	fang she xian xiang	1
+放能过程	fang neng guo cheng	1
+散射指示量	san she zhi shi liang	1
+散斑干涉法	san ban gan she fa	1
+散粒杂音	san li za yin	1
+数字分析器	shu zi fen xi qi	1
+斑点变星	ban dian bian xing	1
+斜交坐标	xie jiao zuo biao	1
+斜转子模型	xie zhuan zi mo xing	1
+斯卡特效应	si ka te xiao ying	1
+新总表	xin zong biao	1
+新星爆发	xin xing bao fa	1
+新见星	xin jian xing	1
+方位仪	fang wei yi	1
+方位修正	fang wei xiu zheng	1
+方位差	fang wei cha	1
+方位标	fang wei biao	1
+方位测微计	fang wei ce wei ji	1
+方位线	fang wei xian	1
+方位量子数	fang wei liang zi shu	1
+方英石	fang ying shi	1
+旁瓣电平	pang ban dian ping	1
+旋臂星族	xuan bi xing zu	1
+旋转遮光板	xuan zhuan zhe guang ban	1
+无力磁场	wu li ci chang	1
+无名星系	wu ming xing xi	1
+无线电定向	wu xian dian ding xiang	1
+无线电时号	wu xian dian shi hao	1
+无线电时间记录	wu xian dian shi jian ji lu	1
+无线电跟踪	wu xian dian gen zong	1
+无缝摄谱仪	wu feng she pu yi	1
+无踪质量	wu zong zhi liang	1
+日下点	ri xia dian	1
+日冕凝聚物	ri mian ning ju wu	1
+日冕流	ri mian liu	1
+日冕禁线	ri mian jin xian	1
+日冕观测镜	ri mian guan ce jing	1
+日地关系	ri di guan xi	1
+日射仪	ri she yi	1
+日射强度计	ri she qiang du ji	1
+日射测量法	ri she ce liang fa	1
+日心体系	ri xin ti xi	1
+日心坐标	ri xin zuo biao	1
+日心宇宙体系	ri xin yu zhou ti xi	1
+日心纬度	ri xin wei du	1
+日心经度	ri xin jing du	1
+日心视差	ri xin shi cha	1
+日心距离	ri xin ju li	1
+日心轨道	ri xin gui dao	1
+日心速度	ri xin su du	1
+日斑辐射	ri ban fu she	1
+日新儒略日	ri xin ru lve ri	1
+日晷投影	ri gui tou ying	1
+日月岁差	ri yue sui cha	1
+日月章动	ri yue zhang dong	1
+日月食典	ri yue shi dian	1
+日珥分光镜	ri er fen guang jing	1
+日珥射流	ri er she liu	1
+日珥结	ri er jie	1
+日珥闪焰	ri er shan yan	1
+日耀极光	ri yao ji guang	1
+日面图	ri mian tu	1
+日面坐标	ri mian zuo biao	1
+日面极	ri mian ji	1
+日面纬度	ri mian wei du	1
+日面经度	ri mian jing du	1
+日面边缘	ri mian bian yuan	1
+日食彗	ri shi hui	1
+日食观测队	ri shi guan ce dui	1
+早型发射星	zao xing fa she xing	1
+早型星	zao xing xing	1
+早型星系	zao xing xing xi	1
+早型螺旋	zao xing luo xuan	1
+早型螺旋星系	zao xing luo xuan xing xi	1
+时空几何动力论	shi kong ji he dong li lun	1
+时空连续统	shi kong lian xu tong	1
+时计日速	shi ji ri su	1
+时钟比对	shi zhong bi dui	1
+时间参考尺度	shi jian can kao chi du	1
+时间工作	shi jian gong zuo	1
+时间脉冲	shi jian mai chong	1
+时间计量	shi jian ji liang	1
+时间记号	shi jian ji hao	1
+昏影终	hun ying zhong	1
+星下点	xing xia dian	1
+星云假说	xing yun jia shuo	1
+星云变星	xing yun bian xing	1
+星云摄谱仪	xing yun she pu yi	1
+星云状外壳	xing yun zhuang wai ke	1
+星云状物质	xing yun zhuang wu zhi	1
+星云环	xing yun huan	1
+星云阶段	xing yun jie duan	1
+星团变星	xing tuan bian xing	1
+星团成员	xing tuan cheng yuan	1
+星团视差	xing tuan shi cha	1
+星图学	xing tu xue	1
+星对法	xing dui fa	1
+星径曲率改正	xing jing qu lv gai zheng	1
+星等差	xing deng cha	1
+星等色指数图	xing deng se zhi shu tu	1
+星系体	xing xi ti	1
+星系冕	xing xi mian	1
+星系动力学	xing xi dong li xue	1
+星系协	xing xi xie	1
+星系吸收	xing xi xi shou	1
+星系吸收层	xing xi xi shou ceng	1
+星系团内气体	xing xi tuan nei qi ti	1
+星系团成员	xing xi tuan cheng yuan	1
+星系空间	xing xi kong jian	1
+星系窗孔	xing xi chuang kong	1
+星系结构	xing xi jie gou	1
+星系自转	xing xi zi zhuan	1
+星系自转曲线	xing xi zi zhuan qu xian	1
+星系较差自转	xing xi jiao cha zi zhuan	1
+星系退行	xing xi tui xing	1
+星系际吸收	xing xi ji xi shou	1
+星系际星云	xing xi ji xing yun	1
+星系际气体	xing xi ji qi ti	1
+星系际物质	xing xi ji wu zhi	1
+星系风	xing xi feng	1
+星际云	xing ji yun	1
+星际偏振	xing ji pian zhen	1
+星际分子	xing ji fen zi	1
+星际吸收	xing ji xi shou	1
+星际吸收线	xing ji xi shou xian	1
+星际尘粒	xing ji chen li	1
+星际弥漫物质	xing ji mi man wu zhi	1
+星际氢	xing ji qing	1
+星际泡	xing ji pao	1
+星际消光	xing ji xiao guang	1
+星际磁场	xing ji ci chang	1
+星际航行学	xing ji hang xing xue	1
+星际质点	xing ji zhi dian	1
+星际风	xing ji feng	1
+星震学	xing zhen xue	1
+昴宿一	mao xiu yi	1
+昴宿七	mao xiu qi	1
+昴宿三	mao xiu san	1
+昴宿二	mao xiu er	1
+昴宿五	mao xiu wu	1
+昴宿六	mao xiu liu	1
+昴宿四	mao xiu si	1
+昴宿增十二	mao xiu zeng shi er	1
+显微测微计	xian wei ce wei ji	1
+显现期	xian xian qi	1
+晚型星	wan xing xing	1
+普格逊比率	pu ge xun bi lv	1
+普遍摄动	pu bian she dong	1
+晶体混频器	jing ti hun pin qi	1
+暂定值	zan ding zhi	1
+暂定权	zan ding quan	1
+暂稳态	zan wen tai	1
+暂稳能阶	zan wen neng jie	1
+暗伴星	an ban xing	1
+暗星表	an xing biao	1
+暗绿玻璃	an lv bo li	1
+暗谱斑	an pu ban	1
+暗边缘	an bian yuan	1
+暮光终	mu guang zhong	1
+曙光始	shu guang shi	1
+曙暮光	shu mu guang	1
+曙暮光弧	shu mu guang hu	1
+曝光时计	bao guang shi ji	1
+曲彗尾	qu hui wei	1
+曲线求律	qu xian qiu lv	1
+最可能值	zui ke neng zhi	1
+最小重复天线阵	zui xiao chong fu tian xian zhen	1
+月地空间	yue di kong jian	1
+月心坐标	yue xin zuo biao	1
+月潮间隔	yue chao jian ge	1
+月球激光测距	yue qiu ji guang ce ju	1
+月球火箭	yue qiu huo jian	1
+月球章动	yue qiu zhang dong	1
+月酸性岩	yue suan xing yan	1
+月面命名法	yue mian ming ming fa	1
+月面图	yue mian tu	1
+月面学	yue mian xue	1
+月面层组	yue mian ceng zu	1
+月面测量学	yue mian ce liang xue	1
+月面纬度	yue mian wei du	1
+月面经度	yue mian jing du	1
+月食限	yue shi xian	1
+有效分子量	you xiao fen zi liang	1
+有效半径	you xiao ban jing	1
+有效重力加速度	you xiao zhong li jia su du	1
+望远物镜	wang yuan wu jing	1
+望远镜制造学	wang yuan jing zhi zao xue	1
+望远镜学	wang yuan jing xue	1
+木卫七	mu wei qi	1
+木卫九	mu wei jiu	1
+木卫五	mu wei wu	1
+木卫八	mu wei ba	1
+木卫六	mu wei liu	1
+木卫十一	mu wei shi yi	1
+木卫十三	mu wei shi san	1
+木卫十二	mu wei shi er	1
+木卫十五	mu wei shi wu	1
+木卫十六	mu wei shi liu	1
+木卫十四	mu wei shi si	1
+木星中心坐标	mu xing zhong xin zuo biao	1
+木星坐标	mu xing zuo biao	1
+本动速度	ben dong su du	1
+本地静止标准	ben di jing zhi biao zhun	1
+本星团	ben xing tuan	1
+本星流	ben xing liu	1
+本身光度	ben shen guang du	1
+本身星等	ben shen xing deng	1
+本轮运动	ben lun yun dong	1
+条纹可见度	tiao wen ke jian du	1
+条纹能见度	tiao wen neng jian du	1
+条纹间距	tiao wen jian ju	1
+来曼连续区	lai man lian xu qu	1
+极光下点纬度	ji guang xia dian wei du	1
+极光嘶声	ji guang si sheng	1
+极光谱线	ji guang pu xian	1
+极向扁率	ji xiang bian lv	1
+极向磁场	ji xiang ci chang	1
+极大后光谱	ji da hou guang pu	1
+极性反转	ji xing fan zhuan	1
+极日规	ji ri gui	1
+极标移	ji biao yi	1
+极直径	ji zhi jing	1
+极视直径	ji shi zhi jing	1
+极轴筒	ji zhou tong	1
+极轴镜	ji zhou jing	1
+极限星等	ji xian xing deng	1
+极限曝光时间	ji xian bao guang shi jian	1
+林达博共振	lin da bo gong zhen	1
+柯西色散公式	ke xi se san gong shi	1
+柱密度	zhu mi du	1
+标准坐标	biao zhun zuo biao	1
+标准天体照相仪	biao zhun tian ti zhao xiang yi	1
+标准子午线	biao zhun zi wu xian	1
+标准时号	biao zhun shi hao	1
+标称时刻	biao cheng shi ke	1
+校准接收机	jiao zhun jie shou ji	1
+格林威治子夜	ge lin wei zhi zi ye	1
+格林威治平时	ge lin wei zhi ping shi	1
+格林威治恒星时	ge lin wei zhi heng xing shi	1
+格林威治民用时	ge lin wei zhi min yong shi	1
+格林子午线	ge lin zi wu xian	1
+格林子夜	ge lin zi ye	1
+格林平时	ge lin ping shi	1
+格林恒星时	ge lin heng xing shi	1
+格林民用时	ge lin min yong shi	1
+格里年	ge li nian	1
+格里望远镜	ge li wang yuan jing	1
+梅西耳星表	mei xi er xing biao	1
+棱镜摄谱仪	leng jing she pu yi	1
+棱镜照相仪	leng jing zhao xiang yi	1
+棱镜等高仪	leng jing deng gao yi	1
+椭圆偏振辐射	tuo yuan pian zhen fu she	1
+椭圆彗星	tuo yuan hui xing	1
+椭圆轨道彗星	tuo yuan gui dao hui xing	1
+楔光度计	xie guang du ji	1
+楔常数	xie chang shu	1
+横向传导率	heng xiang chuan dao lv	1
+横向球面像差	heng xiang qiu mian xiang cha	1
+橄榄陨铁	gan lan yun tie	1
+次周期	ci zhou qi	1
+次巨星	ci ju xing	1
+次巨星序	ci ju xing xu	1
+次矮星	ci ai xing	1
+次矮星序	ci ai xing xu	1
+次脉冲	ci mai chong	1
+次闪焰	ci shan yan	1
+欣德星云	xin de xing yun	1
+欧本海默极限	ou ben hai mo ji xian	1
+欧洲南天天文台	ou zhou nan tian tian wen tai	1
+欧特常数	ou te chang shu	1
+正像望远镜	zheng xiang wang yuan jing	1
+正像目镜	zheng xiang mu jing	1
+正则变化	zheng ze bian hua	1
+正则方程	zheng ze fang cheng	1
+正则要素	zheng ze yao su	1
+正射投影	zheng she tou ying	1
+正常则曼效应	zheng chang ze man xiao ying	1
+正形投射	zheng xing tou she	1
+正析像管	zheng xi xiang guan	1
+正色底片	zheng se di pian	1
+正闰秒	zheng run miao	1
+步进原子时	bu jin yuan zi shi	1
+毁灭作用	hui mie zuo yong	1
+每时变化	mei shi bian hua	1
+比光度	bi guang du	1
+比拉流星雨	bi la liu xing yu	1
+比较星	bi jiao xing	1
+比长仪	bi chang yi	1
+民用历	min yong li	1
+民用曙暮光	min yong shu mu guang	1
+气体流星遗迹	qi ti liu xing yi ji	1
+气体遗迹	qi ti yi ji	1
+气泡六分仪	qi pao liu fen yi	1
+氢循环	qing xun huan	1
+氢日珥	qing ri er	1
+氢谱斑	qing pu ban	1
+氢迈射	qing mai she	1
+氰基乙炔	qing ji yi que	1
+水准常数	shui zhun chang shu	1
+水准检验仪	shui zhun jian yan yi	1
+水准气泡室	shui zhun qi pao shi	1
+水准灵敏度	shui zhun ling min du	1
+水准面	shui zhun mian	1
+水平度盘	shui ping du pan	1
+水星计划	shui xing ji hua	1
+汇光透镜	hui guang tou jing	1
+汉垂克相机	han chui ke xiang ji	1
+汤姆逊散射	tang mu xun san she	1
+沃夫图	wo fu tu	1
+沙利叶宇宙	sha li ye yu zhou	1
+沙哈公式	sha ha gong shi	1
+沙哈游离公式	sha ha you li gong shi	1
+沙漏钟	sha lou zhong	1
+河外新星	he wai xin xing	1
+河外空间	he wai kong jian	1
+河外背景光	he wai bei jing guang	1
+法方程	fa fang cheng	1
+波以耳定律	bo yi er ding lv	1
+波兹曼公式	bo zi man gong shi	1
+波兹曼激发公式	bo zi man ji fa gong shi	1
+波文萤光机制	bo wen ying guang ji zhi	1
+波昂星图	bo ang xing tu	1
+波昂星表	bo ang xing biao	1
+波束变宽	bo shu bian kuan	1
+波束宽度	bo shu kuan du	1
+波束效率	bo shu xiao lv	1
+波束面积	bo shu mian ji	1
+波耳原子	bo er yuan zi	1
+波道式天线	bo dao shi tian xian	1
+泰尔各特水准	tai er ge te shui zhun	1
+泰尔各特法	tai er ge te fa	1
+洋底扩张	yang di kuo zhang	1
+洛士贝波	luo shi bei bo	1
+洛希瓣	luo xi ban	1
+洛西特效应	luo xi te xiao ying	1
+活力积分	huo li ji fen	1
+活动日珥	huo dong ri er	1
+活动黑子日珥	huo dong hei zi ri er	1
+活化系数	huo hua xi shu	1
+活跃太阳	huo yue tai yang	1
+活跃日珥	huo yue ri er	1
+活跃星系	huo yue xing xi	1
+活跃黑子日珥	huo yue hei zi ri er	1
+流体静力平衡	liu ti jing li ping heng	1
+流星向点	liu xing xiang dian	1
+流星天文学	liu xing tian wen xue	1
+流星巡天	liu xing xun tian	1
+流星照相机	liu xing zhao xiang ji	1
+流星爆发	liu xing bao fa	1
+流星物质	liu xing wu zhi	1
+流星观测站	liu xing guan ce zhan	1
+流星轨迹	liu xing gui ji	1
+流星雨辐射点	liu xing yu fu she dian	1
+测光偏扰	ce guang pian rao	1
+测光劈片	ce guang pi pian	1
+测光参数	ce guang can shu	1
+测光指示计	ce guang zhi shi ji	1
+测光标准	ce guang biao zhun	1
+测光椭圆	ce guang tuo yuan	1
+测光要素	ce guang yao su	1
+测光轨道	ce guang gui dao	1
+测地学	ce di xue	1
+测地星表	ce di xing biao	1
+测天学	ce tian xue	1
+测定坐标	ce ding zuo biao	1
+测微密度计	ce wei mi du ji	1
+测微时计	ce wei shi ji	1
+测微显微镜	ce wei xian wei jing	1
+测微螺丝	ce wei luo si	1
+测微镜	ce wei jing	1
+测微鼓	ce wei gu	1
+测站漂移	ce zhan piao yi	1
+测站误差	ce zhan wu cha	1
+测谱要素	ce pu yao su	1
+测谱轨道	ce pu gui dao	1
+测量基线	ce liang ji xian	1
+浮动天顶仪	fu dong tian ding yi	1
+海外行星	hai wai xing xing	1
+海尔望远镜	hai er wang yuan jing	1
+海平面订正	hai ping mian ding zheng	1
+消偏振	xiao pian zhen	1
+消像差望远镜	xiao xiang cha wang yuan jing	1
+消球差性	xiao qiu cha xing	1
+消球差望远镜	xiao qiu cha wang yuan jing	1
+涌浪日珥	yong lang ri er	1
+涡流假说	wo liu jia shuo	1
+涡流元	wo liu yuan	1
+涡流结构	wo liu jie gou	1
+混合摄动	hun he she dong	1
+混合长度理论	hun he chang du li lun	1
+混合项	hun he xiang	1
+混色星等	hun se xing deng	1
+渐近模型	jian jin mo xing	1
+温度逆增	wen du ni zeng	1
+游离室	you li shi	1
+游离层相对不透明度计	you li ceng xiang dui bu tou ming du ji	1
+游离层突发性扰动	you li ceng tu fa xing rao dong	1
+游离层采测器	you li ceng cai ce qi	1
+游离效应	you li xiao ying	1
+游离温度	you li wen du	1
+游离界面	you li jie mian	1
+游离能	you li neng	1
+游离限制	you li xian zhi	1
+湍流元	tuan liu yuan	1
+湍流磁场	tuan liu ci chang	1
+湍流速度	tuan liu su du	1
+溢流辐射	yi liu fu she	1
+滤色器	lv se qi	1
+漂移曲线	piao yi qu xian	1
+演化关联	yan hua guan lian	1
+演化图	yan hua tu	1
+演化相	yan hua xiang	1
+演化轨迹	yan hua gui ji	1
+漫反射率	man fan she lv	1
+漫射函数	man she han shu	1
+漫辐射	man fu she	1
+漫辐射场	man fu she chang	1
+潘罗斯转动	pan luo si zhuan dong	1
+潮汐不稳定性	chao xi bu wen ding xing	1
+潮汐位	chao xi wei	1
+潮汐作用	chao xi zuo yong	1
+潮汐加速度	chao xi jia su du	1
+潮汐势	chao xi shi	1
+潮汐变形	chao xi bian xing	1
+潮汐摩擦	chao xi mo ca	1
+潮汐波	chao xi bo	1
+潮汐演化	chao xi yan hua	1
+潮汐隆起	chao xi long qi	1
+激发温度	ji fa wen du	1
+激发电位	ji fa dian wei	1
+激发电势	ji fa dian shi	1
+激变星	ji bian xing	1
+激活系数	ji huo xi shu	1
+火星基准子午线	huo xing ji zhun zi wu xian	1
+火星面极	huo xing mian ji	1
+灰大气	hui da qi	1
+灰大气模型	hui da qi mo xing	1
+炫耀波长	xuan yao bo chang	1
+点源模型	dian yuan mo xing	1
+热光度	re guang du	1
+热力层	re li ceng	1
+热力平衡	re li ping heng	1
+热指数	re zhi shu	1
+热时标	re shi biao	1
+热星等	re xing deng	1
+热盐对流	re yan dui liu	1
+热致游离	re zhi you li	1
+焦外光度测量	jiao wai guang du ce liang	1
+焦外测光	jiao wai ce guang	1
+照相三角测量	zhao xiang san jiao ce liang	1
+照相天顶筒	zhao xiang tian ding tong	1
+照相感光速度	zhao xiang gan guang su du	1
+照相星图	zhao xiang xing tu	1
+照相星表	zhao xiang xing biao	1
+照相望远镜	zhao xiang wang yuan jing	1
+照相流星	zhao xiang liu xing	1
+照相物镜	zhao xiang wu jing	1
+照相观测	zhao xiang guan ce	1
+照相记时仪	zhao xiang ji shi yi	1
+照相辐射点	zhao xiang fu she dian	1
+照相追踪	zhao xiang zhui zong	1
+照相速度	zhao xiang su du	1
+爆前新星	bao qian xin xing	1
+爆发日珥	bao fa ri er	1
+爆发相	bao fa xiang	1
+爆后新星	bao hou xin xing	1
+爆炸核合成	bao zha he he cheng	1
+爱因斯坦观测卫星	ai yin si tan guan ce wei xing	1
+爱斯基摩星云	ai si ji mo xing yun	1
+牛顿宇宙论	niu dun yu zhou lun	1
+牛顿焦点	niu dun jiao dian	1
+物方域	wu fang yu	1
+物理双星	wu li shuang xing	1
+物理变星	wu li bian xing	1
+物理天平动	wu li tian ping dong	1
+物理目视双星	wu li mu shi shuang xing	1
+物端光栅	wu duan guang shan	1
+物端棱镜	wu duan leng jing	1
+物质张量	wu zhi zhang liang	1
+物质时代	wu zhi shi dai	1
+特大天线阵	te da tian xian zhen	1
+特征包络	te zheng bao luo	1
+特殊坐标	te shu zuo biao	1
+特殊摄动	te shu she dong	1
+特殊色指数	te shu se zhi shu	1
+特超巨星	te chao ju xing	1
+特超新星	te chao xin xing	1
+独特变星	du te bian xing	1
+独立日数	du li ri shu	1
+狭义宇宙论原则	xia yi yu zhou lun yuan ze	1
+狭带滤波器	xia dai lv bo qi	1
+狭缝光谱图	xia feng guang pu tu	1
+狭缝摄谱仪	xia feng she pu yi	1
+猎户座四边形	lie hu zuo si bian xing	1
+王良一	wang liang yi	1
+王良四	wang liang si	1
+环形测微计	huan xing ce wei ji	1
+环形磁场	huan xing ci chang	1
+环日轨道	huan ri gui dao	1
+环月火箭	huan yue huo jian	1
+环状星云	huan zhuang xing yun	1
+环状星系	huan zhuang xing xi	1
+玻璃球粒	bo li qiu li	1
+珠宝盒星团	zhu bao he xing tuan	1
+球天线	qiu tian xian	1
+球带函数	qiu dai han shu	1
+球极平面投影网	qiu ji ping mian tou ying wang	1
+球面反照率	qiu mian fan zhao lv	1
+球面散射指示量	qiu mian san she zhi shi liang	1
+球面角超	qiu mian jiao chao	1
+理想坐标	li xiang zuo biao	1
+瑞兹加成原则	rui zi jia cheng yuan ze	1
+瑞曼空间	rui man kong jian	1
+甘姆星云	gan mu xing yun	1
+甘尼米德	gan ni mi de	1
+电四极	dian si ji	1
+电子传热	dian zi chuan re	1
+电子像管	dian zi xiang guan	1
+电子压力	dian zi ya li	1
+电子回旋加速	dian zi hui xuan jia su	1
+电子回旋加速效应	dian zi hui xuan jia su xiao ying	1
+电子声子散射	dian zi sheng zi san she	1
+电子屏蔽	dian zi ping bi	1
+电子时计	dian zi shi ji	1
+电子气	dian zi qi	1
+电子浓度	dian zi nong du	1
+电子照相机	dian zi zhao xiang ji	1
+电子脱离系数	dian zi tuo li xi shu	1
+电子计时仪	dian zi ji shi yi	1
+电子附着系数	dian zi fu zhuo xi shu	1
+电波亮度	dian bo liang du	1
+电波偏振计	dian bo pian zhen ji	1
+电波光度	dian bo guang du	1
+电波六分仪	dian bo liu fen yi	1
+电波发射	dian bo fa she	1
+电波天文台	dian bo tian wen tai	1
+电波太阳单色仪	dian bo tai yang dan se yi	1
+电波太阳单色图	dian bo tai yang dan se tu	1
+电波宁静太阳	dian bo ning jing tai yang	1
+电波干涉仪	dian bo gan she yi	1
+电波指数	dian bo zhi shu	1
+电波日象仪	dian bo ri xiang yi	1
+电波星	dian bo xing	1
+电波星云	dian bo xing yun	1
+电波星图	dian bo xing tu	1
+电波星等	dian bo xing deng	1
+电波星系	dian bo xing xi	1
+电波望远镜	dian bo wang yuan jing	1
+电波流星	dian bo liu xing	1
+电波温度	dian bo wen du	1
+电波源	dian bo yuan	1
+电波源计数	dian bo yuan ji shu	1
+电波直径	dian bo zhi jing	1
+电波碟形天线	dian bo die xing tian xian	1
+电波窗	dian bo chuang	1
+电波谱斑	dian bo pu ban	1
+电波辐射	dian bo fu she	1
+电波连接干涉仪	dian bo lian jie gan she yi	1
+电波频谱仪	dian bo pin pu yi	1
+电流中断	dian liu zhong duan	1
+电流片	dian liu pian	1
+电浆微中子过程	dian jiang wei zhong zi guo cheng	1
+电炉光谱	dian lu guang pu	1
+电磁黏度	dian ci nian du	1
+电色度计	dian se du ji	1
+电花谱线	dian hua pu xian	1
+电荷耦合组件相机	dian he ou he zu jian xiang ji	1
+电视同步脉冲	dian shi tong bu mai chong	1
+疑似变星	yi si bian xing	1
+疑似新星	yi si xin xing	1
+疑似超新星	yi si chao xin xing	1
+登陆火箭	deng lu huo jian	1
+白光日冕	bai guang ri mian	1
+白光日冕光度计	bai guang ri mian guang du ji	1
+白光闪焰	bai guang shan yan	1
+白努利几率	bai nu li ji lv	1
+白塞耳函数	bai sai er han shu	1
+白塞耳年	bai sai er nian	1
+白塞耳日数	bai sai er ri shu	1
+白塞耳根数	bai sai er gen shu	1
+白塞耳要素	bai sai er yao su	1
+白昼余迹	bai zhou yu ji	1
+白昼天空透明度	bai zhou tian kong tou ming du	1
+白昼流星余迹	bai zhou liu xing yu ji	1
+白昼火流星	bai zhou huo liu xing	1
+百万秒差距	bai wan miao cha ju	1
+百公尺波	bai gong chi bo	1
+目视光变曲线	mu shi guang bian qu xian	1
+目视光度	mu shi guang du	1
+目视光度测量	mu shi guang du ce liang	1
+目视光度计	mu shi guang du ji	1
+目视分光光度测量	mu shi fen guang guang du ce liang	1
+目视双星	mu shi shuang xing	1
+目视天顶筒	mu shi tian ding tong	1
+目视折射望远镜	mu shi zhe she wang yuan jing	1
+目视望远镜	mu shi wang yuan jing	1
+目视流星	mu shi liu xing	1
+目视测光	mu shi ce guang	1
+目视物镜	mu shi wu jing	1
+目视色度学	mu shi se du xue	1
+目视观测	mu shi guan ce	1
+目键法	mu jian fa	1
+目镜筒	mu jing tong	1
+直彗尾	zhi hui wei	1
+相位开关干涉仪	xiang wei kai guan gan she yi	1
+相位突异	xiang wei tu yi	1
+相关干涉仪	xiang guan gan she yi	1
+相关接收机	xiang guan jie shou ji	1
+相对光度测量	xiang dui guang du ce liang	1
+相对梯度	xiang dui ti du	1
+相对测光	xiang dui ce guang	1
+相对测定	xiang dui ce ding	1
+相对自行	xiang dui zi xing	1
+相对视向速度	xiang dui shi xiang su du	1
+相对论位移	xiang dui lun wei yi	1
+相对论性电子	xiang dui lun xing dian zi	1
+相对论简并性	xiang dui lun jian bing xing	1
+相对轨道	xiang dui gui dao	1
+相当温度	xiang dang wen du	1
+相移器	xiang yi qi	1
+真亮度	zhen liang du	1
+真双星	zhen shuang xing	1
+真吸收	zhen xi shou	1
+真天平动	zhen tian ping dong	1
+真太阳	zhen tai yang	1
+真太阳日	zhen tai yang ri	1
+真奔赴点	zhen ben fu dian	1
+真实频率	zhen shi pin lv	1
+真恒星时	zhen heng xing shi	1
+真扁率	zhen bian lv	1
+真春分点	zhen chun fen dian	1
+真正午	zhen zheng wu	1
+真直径	zhen zhi jing	1
+真空摄谱仪	zhen kong she pu yi	1
+真误差	zhen wu cha	1
+真赤道	zhen chi dao	1
+真辐射点	zhen fu she dian	1
+真连续吸收	zhen lian xu xi shou	1
+真选择性吸收	zhen xuan ze xing xi shou	1
+真高度	zhen gao du	1
+瞬时极	shun shi ji	1
+瞬时纬度	shun shi wei du	1
+瞬时经度	shun shi jing du	1
+短周期变星	duan zhou qi bian xing	1
+短周期彗星	duan zhou qi hui xing	1
+短周期摄动	duan zhou qi she dong	1
+短期稳定度	duan qi wen ding du	1
+短波衰退	duan bo shuai tui	1
+短波近似法	duan bo jin si fa	1
+矮造父新星	ai zao fu xin xing	1
+石英偏振片单色器	shi ying pian zhen pian dan se qi	1
+石英单色器	shi ying dan se qi	1
+石英摄谱仪	shi ying she pu yi	1
+石英棱镜摄谱仪	shi ying leng jing she pu yi	1
+石质铁陨石	shi zhi tie yun shi	1
+石质陨石	shi zhi yun shi	1
+硒光度计	xi guang du ji	1
+硫甲醛	liu jia quan	1
+确定权	que ding quan	1
+硼硅酸玻璃	peng gui suan bo li	1
+碘化钠侦测器	dian hua na zhen ce qi	1
+碰撞制动	peng zhuang zhi dong	1
+碰撞制动辐射	peng zhuang zhi dong fu she	1
+碰撞强度	peng zhuang qiang du	1
+碰撞游离	peng zhuang you li	1
+碰撞激发	peng zhuang ji fa	1
+碳粒陨石	tan li yun shi	1
+磁中性线	ci zhong xing xian	1
+磁变星	ci bian xing	1
+磁回转辐射	ci hui zhuan fu she	1
+磁子午线	ci zi wu xian	1
+磁层顶	ci ceng ding	1
+磁活动	ci huo dong	1
+磁流体冲击波	ci liu ti chong ji bo	1
+磁流体压缩波	ci liu ti ya suo bo	1
+磁流湍流	ci liu tuan liu	1
+磁流管	ci liu guan	1
+磁累积	ci lei ji	1
+磁致湍流	ci zhi tuan liu	1
+磁赤道	ci chi dao	1
+磁阻尼辐射	ci zu ni fu she	1
+禁制跃迁	jin zhi yue qian	1
+离体子	li ti zi	1
+离子体	li zi ti	1
+离子体抛射	li zi ti pao she	1
+离子体挤压	li zi ti ji ya	1
+离子体振荡	li zi ti zhen dang	1
+离子体波	li zi ti bo	1
+离子体频率	li zi ti pin lv	1
+离子层	li zi ceng	1
+离子粒团	li zi li tuan	1
+移动星团	yi dong xing tuan	1
+移动星团视差	yi dong xing tuan shi cha	1
+稀释因子	xi shi yin zi	1
+稳定位	wen ding wei	1
+稳定势	wen ding shi	1
+稳定恒星	wen ding heng xing	1
+稳定日珥型闪焰	wen ding ri er xing shan yan	1
+稳定电位	wen ding dian wei	1
+稳定电势	wen ding dian shi	1
+稳态学说	wen tai xue shuo	1
+稳态宇宙论	wen tai yu zhou lun	1
+空间基准导航	kong jian ji zhun dao hang	1
+空间密度	kong jian mi du	1
+空间导航	kong jian dao hang	1
+空间弯曲	kong jian wan qu	1
+空间曲率	kong jian qu lv	1
+空间速度	kong jian su du	1
+空间频率	kong jian pin lv	1
+突发磁扰	tu fa ci rao	1
+立体照相	li ti zhao xiang	1
+立体经纬仪	li ti jing wei yi	1
+立方秒差距	li fang miao cha ju	1
+章动常数	zhang dong chang shu	1
+章动椭圆	zhang dong tuo yuan	1
+端射天线阵	duan she tian xian zhen	1
+第一拉格朗日点	di yi la ge lang ri dian	1
+第一星族	di yi xing zu	1
+第三基本星表	di san ji ben xing biao	1
+第二切	di er qie	1
+第二星族	di er xing zu	1
+第四基本星表	di si ji ben xing biao	1
+等值宽度	deng zhi kuan du	1
+等光强线	deng guang qiang xian	1
+等力线	deng li xian	1
+等效温度	deng xiao wen du	1
+等效焦点	deng xiao jiao dian	1
+等时线	deng shi xian	1
+等温内核	deng wen nei he	1
+等温塌缩	deng wen ta suo	1
+等温大气	deng wen da qi	1
+等温平衡	deng wen ping heng	1
+等温跳变	deng wen tiao bian	1
+等距天线阵	deng ju tian xian zhen	1
+等距运动	deng ju yun dong	1
+等高仪	deng gao yi	1
+等高差	deng gao cha	1
+等高法	deng gao fa	1
+简并性	jian bing xing	1
+简并物质	jian bing wu zhi	1
+简并组态	jian bing zu tai	1
+简正模式	jian zheng mo shi	1
+类新星变星	lei xin xing bian xing	1
+类星星系	lei xing xing xi	1
+类星电波源	lei xing dian bo yuan	1
+类行星伴星	lei xing xing ban xing	1
+类行星天体	lei xing xing tian ti	1
+索引星表	suo yin xing biao	1
+紫微右垣一	zi wei you yuan yi	1
+累积亮度	lei ji liang du	1
+累积光谱	lei ji guang pu	1
+累积星光	lei ji xing guang	1
+累积星等	lei ji xing deng	1
+累积辐射	lei ji fu she	1
+累积通量	lei ji tong liang	1
+红外光电管	hong wai guang dian guan	1
+红外线天文卫星	hong wai xian tian wen wei xing	1
+红外线星团	hong wai xian xing tuan	1
+红星等	hong xing deng	1
+纤维丝状结构	xian wei si zhuang jie gou	1
+纬度变化	wei du bian hua	1
+纬度工作	wei du gong zuo	1
+纬度服务	wei du fu wu	1
+纬度采用值	wei du cai yong zhi	1
+纯散射大气	chun san she da qi	1
+纯橄榄岩	chun gan lan yan	1
+纯温度辐射	chun wen du fu she	1
+纵向传导率	zong xiang chuan dao lv	1
+纵向场	zong xiang chang	1
+纵向球面像差	zong xiang qiu mian xiang cha	1
+纵震波	zong zhen bo	1
+线偏振辐射	xian pian zhen fu she	1
+线光谱	xian guang pu	1
+线性史塔克效应	xian xing shi ta ke xiao ying	1
+线散射系数	xian san she xi shu	1
+线直径	xian zhi jing	1
+组合变星	zu he bian xing	1
+细致平衡	xi zhi ping heng	1
+经度采用值	jing du cai yong zhi	1
+经纬度格	jing wei du ge	1
+绕射光栅	rao she guang shan	1
+绕射限制	rao she xian zhi	1
+绝对亮度	jue dui liang du	1
+绝对仿视星等	jue dui fang shi xing deng	1
+绝对光电星等	jue dui guang dian xing deng	1
+绝对分光光度梯度	jue dui fen guang guang du ti du	1
+绝对年龄	jue dui nian ling	1
+绝对摄动	jue dui she dong	1
+绝对星等效应	jue dui xing deng xiao ying	1
+绝对梯度	jue dui ti du	1
+绝对测光	jue dui ce guang	1
+绝对测定	jue dui ce ding	1
+绝对热星等	jue dui re xing deng	1
+绝对照相星等	jue dui zhao xiang xing deng	1
+绝对自行	jue dui zi xing	1
+绝对辐射星等	jue dui fu she xing deng	1
+绝对零点	jue dui ling dian	1
+绝对高程	jue dui gao cheng	1
+绝对黑体	jue dui hei ti	1
+绝热塌缩	jue re ta suo	1
+绝热平衡	jue re ping heng	1
+绝热温度梯度	jue re wen du ti du	1
+绝热线	jue re xian	1
+绝热脉动	jue re mai dong	1
+绝热起伏	jue re qi fu	1
+统计天文学	tong ji tian wen xue	1
+维恩位移定律	wei en wei yi ding lv	1
+维理定理	wei li ding li	1
+维纳定理	wei na ding li	1
+综合孔径	zong he kong jing	1
+缓变分量	huan bian fen liang	1
+缓变相	huan bian xiang	1
+缓慢爆发	huan man bao fa	1
+网状光栏	wang zhuang guang lan	1
+网状星云	wang zhuang xing yun	1
+罗素混合物	luo su hun he wu	1
+罗马历	luo ma li	1
+罗马纪年	luo ma ji nian	1
+美索不达米亚天文学	mei suo bu da mi ya tian wen xue	1
+羟基迈射	qiang ji mai she	1
+羽状物	yu zhuang wu	1
+考纽棱镜	kao niu leng jing	1
+耳目法	er mu fa	1
+背景星	bei jing xing	1
+背景计数	bei jing ji shu	1
+胡克耳望远镜	hu ke er wang yuan jing	1
+能见度函数	neng jian du han shu	1
+能见范围	neng jian fan wei	1
+能量保存	neng liang bao cun	1
+能量张量	neng liang zhang liang	1
+脉冲急速相	mai chong ji su xiang	1
+脉冲爆发	mai chong bao fa	1
+脉冲电波源	mai chong dian bo yuan	1
+脉冲计数器	mai chong ji shu qi	1
+脉动变星	mai dong bian xing	1
+脉动视差	mai dong shi cha	1
+自准直摄谱仪	zi zhun zhi she pu yi	1
+自准直管	zi zhun zhi guan	1
+自动导星	zi dong dao xing	1
+自动导星仪	zi dong dao xing yi	1
+自反变	zi fan bian	1
+自发光余迹	zi fa guang yu ji	1
+自发光流星余迹	zi fa guang liu xing yu ji	1
+自发复合	zi fa fu he	1
+自吸引	zi xi yin	1
+自旋加快	zi xuan jia kuai	1
+自旋翻转碰撞	zi xuan fan zhuan peng zhuang	1
+自旋轨道共振	zi xuan gui dao gong zhen	1
+自洽场方法	zi qia chang fang fa	1
+自游离	zi you li	1
+自然半宽	zi ran ban kuan	1
+自然宽度	zi ran kuan du	1
+自由态间发射	zi you tai jian fa she	1
+自由态间吸收	zi you tai jian xi shou	1
+自由态间跃迁	zi you tai jian yue qian	1
+自由摆	zi you bai	1
+自由章动	zi you zhang dong	1
+自相关型辐射计	zi xiang guan xing fu she ji	1
+自计测微计	zi ji ce wei ji	1
+自记测微计	zi ji ce wei ji	1
+自转不稳定性	zi zhuan bu wen ding xing	1
+自转变星	zi zhuan bian xing	1
+自转效应	zi zhuan xiao ying	1
+自转极	zi zhuan ji	1
+自转温度	zi zhuan wen du	1
+自转角动量	zi zhuan jiao dong liang	1
+致密无线电波源	zhi mi wu xian dian bo yuan	1
+致密星	zhi mi xing	1
+致密星系	zhi mi xing xi	1
+致密电波源	zhi mi dian bo yuan	1
+致淆水平	zhi xiao shui ping	1
+舒斯特机制	shu si te ji zhi	1
+航海曙暮光	hang hai shu mu guang	1
+航海钟	hang hai zhong	1
+航空天文学	hang kong tian wen xue	1
+色差曲线	se cha qu xian	1
+色当量	se dang liang	1
+色散常数	se san chang shu	1
+色散指数	se san zhi shu	1
+色散量	se san liang	1
+色球上的丝状体	se qiu shang de si zhuang ti	1
+色球抛射	se qiu pao she	1
+色球日芒	se qiu ri mang	1
+色球暗条	se qiu an tiao	1
+色球望远镜	se qiu wang yuan jing	1
+色球爆发	se qiu bao fa	1
+色球网络	se qiu wang luo	1
+色球谱斑	se qiu pu ban	1
+色球针状体	se qiu zhen zhuang ti	1
+色球高层	se qiu gao ceng	1
+节奏时号	jie zou shi hao	1
+节摆件	jie bai jian	1
+苏黎世分类	su li shi fen lei	1
+苏黎世黑子分类	su li shi hei zi fen lei	1
+苏黎世黑子相对数	su li shi hei zi xiang dui shu	1
+范扶累克效应	fan fu lei ke xiao ying	1
+范玛伦星	fan ma lun xing	1
+蓝掉队星	lan diao dui xing	1
+蔷薇星云	qiang wei xing yun	1
+薰烟玻璃	xun yan bo li	1
+虚盘面	xu pan mian	1
+虚空模型	xu kong mo xing	1
+蛋形星云	dan xing xing yun	1
+蛋星云	dan xing yun	1
+蜂巢星团	feng chao xing tuan	1
+蝴蝶结星云	hu die jie xing yun	1
+螺倾角	luo qing jiao	1
+螺旋周值	luo xuan zhou zhi	1
+螺旋天线	luo xuan tian xian	1
+螺旋测微镜	luo xuan ce wei jing	1
+螺旋状结构	luo xuan zhuang jie gou	1
+蟹状星云脉冲星	xie zhuang xing yun mai chong xing	1
+行星内空间	xing xing nei kong jian	1
+行星动态	xing xing dong tai	1
+行星外空间	xing xing wai kong jian	1
+行星岁差	xing xing sui cha	1
+行星探测器	xing xing tan ce qi	1
+行星摄动	xing xing she dong	1
+行星流星雨	xing xing liu xing yu	1
+行星演化学	xing xing yan hua xue	1
+行星相	xing xing xiang	1
+行星空间	xing xing kong jian	1
+行星表面学	xing xing biao mian xue	1
+行星轨道内空间	xing xing gui dao nei kong jian	1
+行星际介质	xing xing ji jie zhi	1
+行星际流星	xing xing ji liu xing	1
+行星际空间	xing xing ji kong jian	1
+行星际航行	xing xing ji hang xing	1
+行星际闪烁	xing xing ji shan shuo	1
+衍生宇宙线	yan sheng yu zhou xian	1
+补偿测微光度计	bu chang ce wei guang du ji	1
+表岩屑	biao yan xie	1
+表面效应	biao mian xiao ying	1
+表面重力	biao mian zhong li	1
+衰减因素	shuai jian yin su	1
+衰减距离	shuai jian ju li	1
+袖珍六分仪	xiu zhen liu fen yi	1
+裸奇点	luo qi dian	1
+西方照	xi fang zhao	1
+西距角	xi ju jiao	1
+覆盖效应	fu gai xiao ying	1
+观测平台	guan ce ping tai	1
+观测纲要	guan ce gang yao	1
+规则卫星	gui ze wei xing	1
+规则变星	gui ze bian xing	1
+规则星系	gui ze xing xi	1
+视仿视星等	shi fang shi xing deng	1
+视半径	shi ban jing	1
+视双星	shi shuang xing	1
+视向速度	shi xiang su du	1
+视向速度曲线	shi xiang su du qu xian	1
+视场星云	shi chang xing yun	1
+视场星系	shi chang xing xi	1
+视天平动	shi tian ping dong	1
+视天顶距	shi tian ding ju	1
+视太阳	shi tai yang	1
+视太阳日	shi tai yang ri	1
+视奔赴点	shi ben fu dian	1
+视差动	shi cha dong	1
+视差因子	shi cha yin zi	1
+视差天平动	shi cha tian ping dong	1
+视差椭圆	shi cha tuo yuan	1
+视影盘面	shi ying pan mian	1
+视恒星时	shi heng xing shi	1
+视扁率	shi bian lv	1
+视正午	shi zheng wu	1
+视温度	shi wen du	1
+视热星等	shi re xing deng	1
+视照相星等	shi zhao xiang xing deng	1
+视目视星等	shi mu shi xing deng	1
+视赤纬	shi chi wei	1
+视赤经	shi chi jing	1
+视赤道坐标	shi chi dao zuo biao	1
+视路径	shi lu jing	1
+视轨迹	shi gui ji	1
+视轨道	shi gui dao	1
+视辐射星等	shi fu she xing deng	1
+视辐射点	shi fu she dian	1
+视野弯曲像差	shi ye wan qu xiang cha	1
+视野星	shi ye xing	1
+视野星云	shi ye xing yun	1
+视野星系	shi ye xing xi	1
+角动量轴	jiao dong liang zhou	1
+角锥天线	jiao zhui tian xian	1
+解离复合	jie li fu he	1
+解离平衡	jie li ping heng	1
+解离温度	jie li wen du	1
+解离电位	jie li dian wei	1
+计时学	ji shi xue	1
+计时镜	ji shi jing	1
+记时仪	ji shi yi	1
+设限问题	she xian wen ti	1
+诱发复合	you fa fu he	1
+读数显微镜	du shu xian wei jing	1
+读数测微计	du shu ce wei ji	1
+调制时号	tiao zhi shi hao	1
+调焦环	tiao jiao huan	1
+调焦螺旋	tiao jiao luo xuan	1
+谱斑状闪焰	pu ban zhuang shan yan	1
+谱线位移	pu xian wei yi	1
+谱线形成	pu xian xing cheng	1
+谱线接收器	pu xian jie shou qi	1
+谱线致宽	pu xian zhi kuan	1
+象限三角形	xiang xian san jiao xing	1
+贝他粒子	bei ta li zi	1
+负闰秒	fu run miao	1
+质光关系	zhi guang guan xi	1
+质光比	zhi guang bi	1
+质子闪焰	zhi zi shan yan	1
+质谱学	zhi pu xue	1
+质量函数	zhi liang han shu	1
+质量平衡	zhi liang ping heng	1
+质量散射系数	zhi liang san she xi shu	1
+贫氢恒星	pin qing heng xing	1
+贫金属星	pin jin shu xing	1
+贯穿本领	guan chuan ben ling	1
+贯索四	guan suo si	1
+费米加速	fei mi jia su	1
+费米加速机制	fei mi jia su ji zhi	1
+费米机制	fei mi ji zhi	1
+赤纬圈	chi wei quan	1
+赤纬度盘	chi wei du pan	1
+赤经冲	chi jing chong	1
+赤经自行	chi jing zi xing	1
+赤道加速度	chi dao jia su du	1
+赤道加速现象	chi dao jia su xian xiang	1
+赤道地平视差	chi dao di ping shi cha	1
+赤道坐标	chi dao zuo biao	1
+赤道平太阳	chi dao ping tai yang	1
+赤道视差	chi dao shi cha	1
+赤道订正	chi dao ding zheng	1
+赤道隆起	chi dao long qi	1
+赤道隆起部份	chi dao long qi bu fen	1
+赫格登状态方程	he ge deng zhuang tai fang cheng	1
+起偏振棱镜	qi pian zhen leng jing	1
+起偏振目镜	qi pian zhen mu jing	1
+超光速粒子	chao guang su li zi	1
+超发光散射	chao fa guang san she	1
+超大质量恒星	chao da zhi liang heng xing	1
+超子星	chao zi xing	1
+超密态核反应	chao mi tai he fan ying	1
+超密旋体	chao mi xuan ti	1
+超敏化	chao min hua	1
+超新星残骸	chao xin xing can hai	1
+超施密特望远镜	chao shi mi te wang yuan jing	1
+超日冕	chao ri mian	1
+超星系坐标	chao xing xi zuo biao	1
+超本星系团	chao ben xing xi tuan	1
+超正析像管	chao zheng xi xiang guan	1
+超氦元素	chao hai yuan su	1
+超火流星	chao huo liu xing	1
+超热电子	chao re dian zi	1
+超球面	chao qiu mian	1
+超短周期造父变星	chao duan zhou qi zao fu bian xing	1
+超米粒组织	chao mi li zu zhi	1
+超米粒组织胞	chao mi li zu zhi bao	1
+超绝热对流	chao jue re dui liu	1
+超量金属星	chao liang jin shu xing	1
+超银纬	chao yin wei	1
+超银经	chao yin jing	1
+超高大气学	chao gao da qi xue	1
+距离模数	ju li mo shu	1
+跨水准仪	kua shui zhun yi	1
+轨道交角	gui dao jiao jiao	1
+轨道共面性	gui dao gong mian xing	1
+轨道根数	gui dao gen shu	1
+轨道测定	gui dao ce ding	1
+轨道要素	gui dao yao su	1
+轨道计算	gui dao ji suan	1
+轨道转换	gui dao zhuan huan	1
+轨道量子数	gui dao liang zi shu	1
+转仪设备	zhuan yi she bei	1
+转仪钟	zhuan yi zhong	1
+转动快门	zhuan dong kuai men	1
+转动量子数	zhuan dong liang zi shu	1
+转换方程	zhuan huan fang cheng	1
+转离质量	zhuan li zhi liang	1
+转移方程	zhuan yi fang cheng	1
+转致轮廓	zhuan zhi lun kuo	1
+轻便中星仪	qing bian zhong xing yi	1
+轻子时代	qing zi shi dai	1
+较差大气折射	jiao cha da qi zhe she	1
+较差折射	jiao cha zhe she	1
+较差星表	jiao cha xing biao	1
+较差测光	jiao cha ce guang	1
+较差测定	jiao cha ce ding	1
+较差自转	jiao cha zi zhuan	1
+较差观测	jiao cha guan ce	1
+辇道增七	nian dao zeng qi	1
+辐射制动	fu she zhi dong	1
+辐射接收器	fu she jie shou qi	1
+辐射时代	fu she shi dai	1
+辐射星等	fu she xing deng	1
+辐射温度	fu she wen du	1
+辐射温度梯度	fu she wen du ti du	1
+辐射点分布密度	fu she dian fen bu mi du	1
+辐射点密度	fu she dian mi du	1
+辐射界限	fu she jie xian	1
+辐射纹	fu she wen	1
+辐射纹月面	fu she wen yue mian	1
+辐射纹系统	fu she wen xi tong	1
+辐射致冷	fu she zhi leng	1
+辐射转移方程	fu she zhuan yi fang cheng	1
+边界温度	bian jie wen du	1
+边缘闪焰	bian yuan shan yan	1
+达尔文体	da er wen ti	1
+达尔文椭圆体	da er wen tuo yuan ti	1
+迅速变星	xun su bian xing	1
+运动宇宙论	yun dong yu zhou lun	1
+运动温度	yun dong wen du	1
+运动频谱	yun dong pin pu	1
+运载飞行器	yun zai fei xing qi	1
+近土点	jin tu dian	1
+近场方向图	jin chang fang xiang tu	1
+近抛物线轨道	jin pao wu xian gui dao	1
+近日点前移	jin ri dian qian yi	1
+近日点移动	jin ri dian yi dong	1
+近日点黄经	jin ri dian huang jing	1
+近日距	jin ri ju	1
+近星点前移	jin xing dian qian yi	1
+近极星序	jin ji xing xu	1
+近火点	jin huo dian	1
+近点周	jin dian zhou	1
+近点年	jin dian nian	1
+近点月	jin dian yue	1
+近点转动	jin dian zhuan dong	1
+进入大气速度	jin ru da qi su du	1
+远场方向图	yuan chang fang xiang tu	1
+远日点冲	yuan ri dian chong	1
+远月点	yuan yue dian	1
+远紫外波段	yuan zi wai bo duan	1
+远距双星	yuan ju shuang xing	1
+远镜流星	yuan jing liu xing	1
+连续光谱日冕	lian xu guang pu ri mian	1
+连续孔径	lian xu kong jing	1
+连续日冕	lian xu ri mian	1
+逆向彗尾	ni xiang hui wei	1
+逆向致热	ni xiang zhi re	1
+通约轨道	tong yue gui dao	1
+速度弥散度	su du mi san du	1
+速度椭球分布	su du tuo qiu fen bu	1
+速漂爆发	su piao bao fa	1
+速距关系	su ju guan xi	1
+速逃星	su tao xing	1
+造山过程	zao shan guo cheng	1
+造父视差	zao fu shi cha	1
+遥测记录仪	yao ce ji lu yi	1
+遮光系数	zhe guang xi shu	1
+邦德反照率	bang de fan zhao lv	1
+部份偏振辐射	bu fen pian zhen fu she	1
+部份密度	bu fen mi du	1
+部份简并性	bu fen jian bing xing	1
+都卜勒位移	du bu le wei yi	1
+都卜勒周线	du bu le zhou xian	1
+都卜勒宽度	du bu le kuan du	1
+都卜勒线形	du bu le xian xing	1
+重入大气速度	chong ru da qi su du	1
+重入速度	chong ru su du	1
+重力位移	zhong li wei yi	1
+重力凝聚	zhong li ning ju	1
+重力分化	zhong li fen hua	1
+重力制动辐射	zhong li zhi dong fu she	1
+重力势阱	zhong li shi jing	1
+重力半径	zhong li ban jing	1
+重力同步加速辐射	zhong li tong bu jia su fu she	1
+重力同步辐射	zhong li tong bu fu she	1
+重力塌缩	zhong li ta suo	1
+重力常数	zhong li chang shu	1
+重力张量	zhong li zhang liang	1
+重力折射	zhong li zhe she	1
+重力收缩	zhong li shou suo	1
+重力效应	zhong li xiao ying	1
+重力昏暗	zhong li hun an	1
+重力质量	zhong li zhi liang	1
+重力转动仪	zhong li zhuan dong yi	1
+重金属星	zhong jin shu xing	1
+量子欠缺	liang zi qian que	1
+量度坐标	liang du zuo biao	1
+量日仪	liang ri yi	1
+金属星	jin shu xing	1
+金斯不稳定性	jin si bu wen ding xing	1
+金斯长度	jin si chang du	1
+金星面纬度	jin xing mian wei du	1
+金星面经度	jin xing mian jing du	1
+鉴别本领	jian bie ben ling	1
+针状星云	zhen zhuang xing yun	1
+针铁矿	zhen tie kuang	1
+钙网络	gai wang luo	1
+钙谱斑	gai pu ban	1
+钝化系数	dun hua xi shu	1
+钟面读数	zhong mian du shu	1
+钱卓极限	qian zhuo ji xian	1
+铁氧体隔离器	tie yang ti ge li qi	1
+铁质陨石	tie zhi yun shi	1
+铊原子束	ta yuan zi shu	1
+银心轨道	yin xin gui dao	1
+银河光	yin he guang	1
+银河吸收	yin he xi shou	1
+银河吸收层	yin he xi shou ceng	1
+银河场	yin he chang	1
+银河坐标	yin he zuo biao	1
+银河年	yin he nian	1
+银河新星	yin he xin xing	1
+银河电波支	yin he dian bo zhi	1
+银河盘面	yin he pan mian	1
+银河系动力学	yin he xi dong li xue	1
+银河系势	yin he xi shi	1
+银河系结构	yin he xi jie gou	1
+银河系自转	yin he xi zi zhuan	1
+银河系自转曲线	yin he xi zi zhuan qu xian	1
+银河超新星	yin he chao xin xing	1
+铷气胞	ru qi bao	1
+铷迈射	ru mai she	1
+镀镜膜	du jing mo	1
+镜筒弯曲	jing tong wan qu	1
+长周期彗星	chang zhou qi hui xing	1
+长周期摄动	chang zhou qi she dong	1
+长周期项	chang zhou qi xiang	1
+长年极移	chang nian ji yi	1
+长期不稳定性	chang qi bu wen ding xing	1
+长期加速	chang qi jia su	1
+长期摄动	chang qi she dong	1
+长期视差	chang qi shi cha	1
+闪焰亮条	shan yan liang tiao	1
+闪焰耀斑	shan yan yao ban	1
+阁道三	ge dao san	1
+阴阳年	yin yang nian	1
+阶式模型	jie shi mo xing	1
+阶式结构	jie shi jie gou	1
+阶梯减光板	jie ti jian guang ban	1
+阶梯滤光板	jie ti lv guang ban	1
+阶梯狭缝	jie ti xia feng	1
+阶梯遮光板	jie ti zhe guang ban	1
+阻尼辐射	zu ni fu she	1
+阿尔伐粒子	a er fa li zi	1
+阿波罗族小行星	a bo luo zu xiao xing xing	1
+陀螺六分仪	tuo luo liu fen yi	1
+陨石天文	yun shi tian wen	1
+陨石学	yun shi xue	1
+陨石尘	yun shi chen	1
+陨石撞迹	yun shi zhuang ji	1
+陨石物质	yun shi wu zhi	1
+随机速度	sui ji su du	1
+隐伴星	yin ban xing	1
+隔晕光栏	ge yun guang lan	1
+集光透镜	ji guang tou jing	1
+雪特钟	xue te zhong	1
+零交点	ling jiao dian	1
+零位场	ling wei chang	1
+零势场	ling shi chang	1
+零短程线	ling duan cheng xian	1
+零速度面	ling su du mian	1
+雷达下点	lei da xia dian	1
+雷达流星	lei da liu xing	1
+霍伊尔假说	huo yi er jia shuo	1
+霍巴陨铁	huo ba yun tie	1
+霍金定理	huo jin ding li	1
+静止宇宙模型	jing zhi yu zhou mo xing	1
+静止极限	jing zhi ji xian	1
+静止模型	jing zhi mo xing	1
+静电制动辐射	jing dian zhi dong fu she	1
+非同调再发射	fei tong diao zai fa she	1
+非同调散射	fei tong diao san she	1
+非均匀体	fei jun yun ti	1
+非均匀宇宙	fei jun yun yu zhou	1
+非常射线	fei chang she xian	1
+非常波	fei chang bo	1
+非径向脉动	fei jing xiang mai dong	1
+非挥发性物质	fei hui fa xing wu zhi	1
+非星团星	fei xing tuan xing	1
+非灰色大气	fei hui se da qi	1
+非热电子	fei re dian zi	1
+非相对性宇宙论	fei xiang dui xing yu zhou lun	1
+非相对论简并性	fei xiang dui lun jian bing xing	1
+非稳态宇宙模型	fei wen tai yu zhou mo xing	1
+非稳态模型	fei wen tai mo xing	1
+非绝热脉动	fei jue re mai dong	1
+非谐脉动	fei xie mai dong	1
+非质子闪焰	fei zhi zi shan yan	1
+非轴对称组态	fei zhou dui chen zu tai	1
+非静止宇宙模型	fei jing zhi yu zhou mo xing	1
+非静止模型	fei jing zhi mo xing	1
+面积定律	mian ji ding lv	1
+面积速度	mian ji su du	1
+面纱星云	mian sha xing yun	1
+韦耳假说	wei er jia shuo	1
+预测复返彗星	yu ce fu fan hui xing	1
+预测彗星	yu ce hui xing	1
+频率漂移	pin lv piao yi	1
+饱和函数	bao he han shu	1
+首尾星系	shou wei xing xi	1
+马克斯威方程	ma ke si wei fang cheng	1
+马克苏托夫望远镜	ma ke su tuo fu wang yuan jing	1
+马氏型星系	ma shi xing xing xi	1
+马科维茨月球相机	ma ke wei ci yue qiu xiang ji	1
+马雅天文学	ma ya tian wen xue	1
+驻留流星	zhu liu liu xing	1
+高光度恒星	gao guang du heng xing	1
+高对比底片	gao dui bi di pian	1
+高斯年	gao si nian	1
+高空热气动力学	gao kong re qi dong li xue	1
+高纬黑子	gao wei hei zi	1
+高色散光谱	gao se san guang pu	1
+高速星	gao su xing	1
+鬼宿星团	gui xiu xing tuan	1
+鲍文谱线	bao wen pu xian	1
+鹈鹕星云	ti hu xing yun	1
+麦哲伦云	mai zhe lun yun	1
+麦哲伦流	mai zhe lun liu	1
+黄经圈	huang jing quan	1
+黄经章动	huang jing zhang dong	1
+黄道坐标	huang dao zuo biao	1
+黄道平太阳	huang dao ping tai yang	1
+黄道流星	huang dao liu xing	1
+黑子冕珥	hei zi mian er	1
+黑子周期	hei zi zhou qi	1
+黑子日珥	hei zi ri er	1
+黑子极性	hei zi ji xing	1
+黑子群	hei zi qun	1
+黑子覆盖面积	hei zi fu gai mian ji	1
+黑子辐射	hei zi fu she	1
+黑子闪焰	hei zi shan yan	1
+黑洞双星	hei dong shuang xing	1
+默冬法	mo dong fa	1
+默冬章	mo dong zhang	1
+默奇森陨石	mo qi sen yun shi	1
+齐明望远镜	qi ming wang yuan jing	1
+齐明系统	qi ming xi tong	1
+龙卷日珥	long juan ri er	1

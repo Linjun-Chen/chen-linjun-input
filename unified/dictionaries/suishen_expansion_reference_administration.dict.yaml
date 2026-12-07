@@ -1,0 +1,2273 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-行政學學術名詞 (https://data.gov.tw/dataset/15262, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_administration
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一次抚恤金	yi ci fu xu jin	1
+一次退休金	yi ci tui xiu jin	1
+一般系统理论	yi ban xi tong li lun	1
+一般销售税	yi ban xiao shou shui	1
+三圈学习	san quan xue xi	1
+三边协商	san bian xie shang	1
+不作为管理	bu zuo wei guan li	1
+不公平劳动措施	bu gong ping lao dong cuo shi	1
+不可分的利益	bu ke fen de li yi	1
+不可治理性	bu ke zhi li xing	1
+不在席投票	bu zai xi tou piao	1
+不按比例抽样法	bu an bi li chou yang fa	1
+不确定性避免	bu que ding xing bi mian	1
+不确定程度	bu que ding cheng du	1
+不稀罕效应	bu xi han xiao ying	1
+不良结构问题	bu liang jie gou wen ti	1
+与补助有关的支出	yu bu zhu you guan de zhi chu	1
+与补助有关的税金	yu bu zhu you guan de shui jin	1
+专业中立	zhuan ye zhong li	1
+专业官僚制	zhuan ye guan liao zhi	1
+专业幕僚	zhuan ye mu liao	1
+专业者网络	zhuan ye zhe wang luo	1
+专业自主性	zhuan ye zi zhu xing	1
+专业超然性	zhuan ye chao ran xing	1
+专业部门制	zhuan ye bu men zhi	1
+专卖收入	zhuan mai shou ru	1
+专家估计法	zhuan jia gu ji fa	1
+专家名册	zhuan jia ming ce	1
+专家权力	zhuan jia quan li	1
+专家社群	zhuan jia she qun	1
+专家讨论会	zhuan jia tao lun hui	1
+专家黄页	zhuan jia huang ye	1
+世代间平等	shi dai jian ping deng	1
+世袭阶级制	shi xi jie ji zhi	1
+业余通才	ye yu tong cai	1
+业绩诱因计划	ye ji you yin ji hua	1
+两因理论	liang yin li lun	1
+严格稽查标准	yan ge ji cha biao zhun	1
+个人信息取得权	ge ren xin xi qu de quan	1
+个人课责	ge ren ke ze	1
+个人身分	ge ren shen fen	1
+个体政治学	ge ti zheng zhi xue	1
+个案调查法	ge an diao cha fa	1
+中介变项	zhong jie bian xiang	1
+中介技术	zhong jie ji shu	1
+中国湖示范项目	zhong guo hu shi fan xiang mu	1
+中层理论	zhong ceng li lun	1
+中度结构问题	zhong du jie gou wen ti	1
+中程计划预算制度	zhong cheng ji hua yu suan zhi du	1
+中立伦理	zhong li lun li	1
+中观层次分析	zhong guan ceng ci fen xi	1
+中间选民定理	zhong jian xuan min ding li	1
+临时人力	lin shi ren li	1
+临时任务编组	lin shi ren wu bian zu	1
+临时编组	lin shi bian zu	1
+临时雇用	lin shi gu yong	1
+丹哈特	dan ha te	1
+主动性思惟	zhu dong xing si wei	1
+主动性管理	zhu dong xing guan li	1
+主动性行政	zhu dong xing xing zheng	1
+主动性风格	zhu dong xing feng ge	1
+主管信息系统	zhu guan xin xi xi tong	1
+主管部	zhu guan bu	1
+主观偏失	zhu guan pian shi	1
+主观福祉	zhu guan fu zhi	1
+主观途径规划	zhu guan tu jing gui hua	1
+义务论	yi wu lun	1
+习得技能	xi de ji neng	1
+习得需求理论	xi de xu qiu li lun	1
+乡村俱乐部式管理	xiang cun ju le bu shi guan li	1
+事业部门结构	shi ye bu men jie gou	1
+事件时机预测	shi jian shi ji yu ce	1
+事件结果预测	shi jian jie guo yu ce	1
+事前政策分析	shi qian zheng ce fen xi	1
+事前效率分析	shi qian xiao lv fen xi	1
+事后政策评估	shi hou zheng ce ping gu	1
+事后效率分析	shi hou xiao lv fen xi	1
+事实前提	shi shi qian ti	1
+事实发现	shi shi fa xian	1
+二元逻辑	er yuan luo ji	1
+互惠式互赖	hu hui shi hu lai	1
+互惠法则	hu hui fa ze	1
+亚伯赫	ya bo he	1
+亚罗不可能定理	ya luo bu ke neng ding li	1
+亚罗困境	ya luo kun jing	1
+亚罗的一般可能定理	ya luo de yi ban ke neng ding li	1
+交互主观性	jiao hu zhu guan xing	1
+交互式接口	jiao hu shi jie kou	1
+交叉影响分析法	jiao cha ying xiang fen xi fa	1
+交叉影响矩阵	jiao cha ying xiang ju zhen	1
+交叉影响联结	jiao cha ying xiang lian jie	1
+交换取舍	jiao huan qu she	1
+交易型领导	jiao yi xing ling dao	1
+交易处理系统	jiao yi chu li xi tong	1
+交易成本分析	jiao yi cheng ben fen xi	1
+交易成本经济学	jiao yi cheng ben jing ji xue	1
+产出控制	chan chu kong zhi	1
+产出衡量	chan chu heng liang	1
+产出评估	chan chu ping gu	1
+产出链接	chan chu lian jie	1
+享权资格	xiang quan zi ge	1
+亲和需要	qin he xu yao	1
+人事专家	ren shi zhuan jia	1
+人事分类制度	ren shi fen lei zhi du	1
+人事功能	ren shi gong neng	1
+人事机构	ren shi ji gou	1
+人事考选	ren shi kao xuan	1
+人事行政局	ren shi xing zheng ju	1
+人力缩减	ren li suo jian	1
+人力耗损	ren li hao sun	1
+人力资本理论	ren li zi ben li lun	1
+人力资源管理信息系统	ren li zi yuan guan li xin xi xi tong	1
+人力资源重整	ren li zi yuan chong zheng	1
+人力预测	ren li yu ce	1
+人口生态学	ren kou sheng tai xue	1
+人本主义取向	ren ben zhu yi qu xiang	1
+人本心理学	ren ben xin li xue	1
+人本行政	ren ben xing zheng	1
+人格特质研究法	ren ge te zhi yan jiu fa	1
+人群关系学派	ren qun guan xi xue pai	1
+仁慈的专制	ren ci de zhuan zhi	1
+仇外情节	chou wai qing jie	1
+代理人政府	dai li ren zheng fu	1
+代表性官僚体	dai biao xing guan liao ti	1
+代议政府	dai yi zheng fu	1
+代议民主	dai yi min zhu	1
+代际负担模式	dai ji fu dan mo shi	1
+以上司为中心的领导	yi shang si wei zhong xin de ling dao	1
+以分析为中心的观点	yi fen xi wei zhong xin de guan dian	1
+以分析为中心的论证	yi fen xi wei zhong xin de lun zheng	1
+以团队为基础的管理	yi tuan dui wei ji chu de guan li	1
+以部属为中心的领导	yi bu shu wei zhong xin de ling dao	1
+仲裁性调解	zhong cai xing tiao jie	1
+价值二元性	jia zhi er yuan xing	1
+价值前提	jia zhi qian ti	1
+价值因素	jia zhi yin su	1
+价值守护者	jia zhi shou hu zhe	1
+价值批判	jia zhi pi pan	1
+价值批判式论证	jia zhi pi pan shi lun zheng	1
+任务编组	ren wu bian zu	1
+任务陈述	ren wu chen shu	1
+任用测验	ren yong ce yan	1
+企业伙伴	qi ye huo ban	1
+企业创新主义	qi ye chuang xin zhu yi	1
+企业型官僚	qi ye xing guan liao	1
+企业型政府	qi ye xing zheng fu	1
+企业型预算	qi ye xing yu suan	1
+企业型领导	qi ye xing ling dao	1
+企业家政治	qi ye jia zheng zhi	1
+企业对顾客	qi ye dui gu ke	1
+企业过程再造	qi ye guo cheng zai zao	1
+企业间流程集成	qi ye jian liu cheng ji cheng	1
+企画邀约书	qi hua yao yue shu	1
+伊尔基理论	yi er ji li lun	1
+优先支出	you xian zhi chu	1
+优势团体	you shi tuan ti	1
+优势联盟	you shi lian meng	1
+优弱机威分析	you ruo ji wei fen xi	1
+伙伴关系评量工具	huo ban guan xi ping liang gong ju	1
+伙伴生命周期管理	huo ban sheng ming zhou qi guan li	1
+传统德菲法	chuan tong de fei fa	1
+伦理企业精神	lun li qi ye jing shen	1
+伦理廉正	lun li lian zheng	1
+伦理气候调查	lun li qi hou diao cha	1
+伦理法典	lun li fa dian	1
+伦理热线	lun li re xian	1
+伦理社群	lun li she qun	1
+伦理组织	lun li zu zhi	1
+伦理行为通则	lun li xing wei tong ze	1
+伦理风险承受	lun li feng xian cheng shou	1
+估算税	gu suan shui	1
+似真性分析	si zhen xing fen xi	1
+似真性未来	si zhen xing wei lai	1
+似真性评量	si zhen xing ping liang	1
+低级人员	di ji ren yuan	1
+使命陈述	shi ming chen shu	1
+例行性技术	li xing xing ji shu	1
+例行规划	li xing gui hua	1
+侍从主义	shi cong zhu yi	1
+供应商主导电子市集	gong ying shang zhu dao dian zi shi ji	1
+供应商关系管理	gong ying shang guan xi guan li	1
+供给面政策	gong ji mian zheng ce	1
+依变项	yi bian xiang	1
+依法而治	yi fa er zhi	1
+依法课责	yi fa ke ze	1
+依绩效课责	yi ji xiao ke ze	1
+依证决策	yi zheng jue ce	1
+依证政策分析	yi zheng zheng ce fen xi	1
+依证政策制定	yi zheng zheng ce zhi ding	1
+依赖理论	yi lai li lun	1
+俗民方法学	su min fang fa xue	1
+保守派政策	bao shou pai zheng ce	1
+保障计件计划	bao zhang ji jian ji hua	1
+信任的权威	xin ren de quan wei	1
+信息回报系统	xin xi hui bao xi tong	1
+信息安全管理系统	xin xi an quan guan li xi tong	1
+信息政体	xin xi zheng ti	1
+信息权力	xin xi quan li	1
+信息负载	xin xi fu zai	1
+信托管理收入	xin tuo guan li shou ru	1
+信用落差	xin yong luo cha	1
+信贷预算	xin dai yu suan	1
+信赖水准	xin lai shui zhun	1
+候补职位	hou bu zhi wei	1
+候选人才库	hou xuan ren cai ku	1
+借款能力	jie kuan neng li	1
+借贷权	jie dai quan	1
+倡导型政策	chang dao xing zheng ce	1
+倡导型行政	chang dao xing xing zheng	1
+倡导式主张	chang dao shi zhu zhang	1
+倡导联盟	chang dao lian meng	1
+倡议型政策	chang yi xing zheng ce	1
+倡议联盟	chang yi lian meng	1
+假定分析法	jia ding fen xi fa	1
+假性分权	jia xing fen quan	1
+假日薪	jia ri xin	1
+假评估	jia ping gu	1
+假问题	jia wen ti	1
+偏好性订约	pian hao xing ding yue	1
+偏见动员	pian jian dong yuan	1
+停滞膨胀	ting zhi peng zhang	1
+健康与复健	jian kang yu fu jian	1
+健康警讯	jian kang jing xun	1
+偶遇抽样法	ou yu chou yang fa	1
+偿付矩阵法	chang fu ju zhen fa	1
+傅丽德	fu li de	1
+傅德瑞克森	fu de rui ke sen	1
+傅瑞曼	fu rui man	1
+充分性标准	chong fen xing biao zhun	1
+免受报复之保护	mian shou bao fu zhi bao hu	1
+全像图组织	quan xiang tu zu zhi	1
+全像图结构	quan xiang tu jie gou	1
+全意志	quan yi zhi	1
+全球化策略	quan qiu hua ce lve	1
+全球在地化	quan qiu zai di hua	1
+全球治理指针	quan qiu zhi li zhi zhen	1
+全球贪腐趋势指数	quan qiu tan fu qu shi zhi shu	1
+全观思考	quan guan si kao	1
+全观性观点	quan guan xing guan dian	1
+全观治理	quan guan zhi li	1
+全观论	quan guan lun	1
+全观途径	quan guan tu jing	1
+全钟燮	quan zhong xie	1
+全额损失抵减	quan e sun shi di jian	1
+公债及赊借收入	gong zhai ji she jie shou ru	1
+公共人事专家	gong gong ren shi zhuan jia	1
+公共人事制度	gong gong ren shi zhi du	1
+公共人事管理	gong gong ren shi guan li	1
+公共人事行政	gong gong ren shi xing zheng	1
+公共企业家	gong gong qi ye jia	1
+公共企业精神	gong gong qi ye jing shen	1
+公共区划公听会	gong gong qu hua gong ting hui	1
+公共对话	gong gong dui hua	1
+公共意志	gong gong yi zhi	1
+公共服务民营化	gong gong fu wu min ying hua	1
+公共监督	gong gong jian du	1
+公共行政评论	gong gong xing zheng ping lun	1
+公共议程	gong gong yi cheng	1
+公共课责	gong gong ke ze	1
+公共财	gong gong cai	1
+公共财务管理	gong gong cai wu guan li	1
+公共财政学	gong gong cai zheng xue	1
+公共选择理论	gong gong xuan ze li lun	1
+公共选择经济学	gong gong xuan ze jing ji xue	1
+公共雇用	gong gong gu yong	1
+公务人力	gong wu ren li	1
+公务人员交代条例	gong wu ren yuan jiao dai tiao li	1
+公务人员任用法	gong wu ren yuan ren yong fa	1
+公务人员升迁法	gong wu ren yuan sheng qian fa	1
+公务人员协会法	gong wu ren yuan xie hui fa	1
+公务人员考绩法	gong wu ren yuan kao ji fa	1
+公务人员请假规则	gong wu ren yuan qing jia gui ze	1
+公务伦理	gong wu lun li	1
+公务员惩戒法	gong wu yuan cheng jie fa	1
+公务员服务法	gong wu yuan fu wu fa	1
+公平交易法	gong ping jiao yi fa	1
+公开性政府	gong kai xing zheng fu	1
+公开电子市集	gong kai dian zi shi ji	1
+公式补助款	gong shi bu zhu kuan	1
+公投民主	gong tou min zhu	1
+公民不服从	gong min bu fu cong	1
+公民会议	gong min hui yi	1
+公民信任	gong min xin ren	1
+公民参与阶梯	gong min can yu jie ti	1
+公民委员会	gong min wei yuan hui	1
+公民宪章	gong min xian zhang	1
+公民投入	gong min tou ru	1
+公民治理	gong min zhi li	1
+公民责任感	gong min ze ren gan	1
+公民陪审团	gong min pei shen tuan	1
+公民顾问委员会	gong min gu wen wei yuan hui	1
+公益促进会	gong yi cu jin hui	1
+公私伙伴关系	gong si huo ban guan xi	1
+公经理人	gong jing li ren	1
+公职人员财产申报法	gong zhi ren yuan cai chan shen bao fa	1
+公部门	gong bu men	1
+公部门人事主管	gong bu men ren shi zhu guan	1
+公部门薪俸	gong bu men xin feng	1
+共产党极权体制	gong chan dang ji quan ti zhi	1
+共承风险	gong cheng feng xian	1
+共生性互赖	gong sheng xing hu lai	1
+共识与联盟创建	gong shi yu lian meng chuang jian	1
+共识型政治	gong shi xing zheng zhi	1
+关税暨贸易总协定	guan shui ji mao yi zong xie ding	1
+关系契约	guan xi qi yue	1
+关系行销	guan xi xing xiao	1
+关系需要	guan xi xu yao	1
+关联性人口	guan lian xing ren kou	1
+关联权力	guan lian quan li	1
+关键绩效指针	guan jian ji xiao zhi zhen	1
+关键聚合	guan jian ju he	1
+关键进程领域	guan jian jin cheng ling yu	1
+典则价值	dian ze jia zhi	1
+典范移转	dian fan yi zhuan	1
+内升制	nei sheng zhi	1
+内在报酬	nei zai bao chou	1
+内在目的	nei zai mu di	1
+内外评估	nei wai ping gu	1
+内容分析法	nei rong fen xi fa	1
+内核员工	nei he yuan gong	1
+内核时间	nei he shi jian	1
+内核策略	nei he ce lve	1
+内核职能	nei he zhi neng	1
+内核评估	nei he ping gu	1
+内核需要	nei he xu yao	1
+内核预算	nei he yu suan	1
+内部性	nei bu xing	1
+内部报酬率	nei bu bao chou lv	1
+内部服务链	nei bu fu wu lian	1
+内部标竿	nei bu biao gan	1
+内部行销	nei bu xing xiao	1
+内部过程模式	nei bu guo cheng mo shi	1
+内部顾客	nei bu gu ke	1
+内部顾客满意度	nei bu gu ke man yi du	1
+内隐社会契约	nei yin she hui qi yue	1
+再管制	zai guan zhi	1
+再造实验室	zai zao shi yan shi	1
+再造工程	zai zao gong cheng	1
+再造政府	zai zao zheng fu	1
+冗长报告	rong chang bao gao	1
+军事工业复合体	jun shi gong ye fu he ti	1
+冲突与协商模式	chong tu yu xie shang mo shi	1
+冲突式联邦主义	chong tu shi lian bang zhu yi	1
+决定性预测	jue ding xing yu ce	1
+决策套装	jue ce tao zhuang	1
+决策情境	jue ce qing jing	1
+决策标准	jue ce biao zhun	1
+决策理论评估	jue ce li lun ping gu	1
+决策界面	jue ce jie mian	1
+决策议程	jue ce yi cheng	1
+净利益	jing li yi	1
+净影响	jing ying xiang	1
+净效果	jing xiao guo	1
+准公共财	zhun gong gong cai	1
+准实验设计	zhun shi yan she ji	1
+准投入	zhun tou ru	1
+准自主性官方组织	zhun zi zhu xing guan fang zu zhi	1
+准自主性非政府组织	zhun zi zhu xing fei zheng fu zu zhi	1
+准集体财	zhun ji ti cai	1
+凯因斯主义	kai yin si zhu yi	1
+分化与集成	fen hua yu ji cheng	1
+分层抽样法	fen ceng chou yang fa	1
+分布式政策分析	fen bu shi zheng ce fen xi	1
+分权甄补	fen quan zhen bu	1
+分权遴选	fen quan lin xuan	1
+分析层级进程法	fen xi ceng ji jin cheng fa	1
+分析途径	fen xi tu jing	1
+分立政府	fen li zheng fu	1
+分类预测法	fen lei yu ce fa	1
+分组讨论法	fen zu tao lun fa	1
+分赃制	fen zang zhi	1
+分部化	fen bu hua	1
+分配性行动	fen pei xing xing dong	1
+创建多数决策略	chuang jian duo shu jue ce lve	1
+创建山头	chuang jian shan tou	1
+创建王国	chuang jian wang guo	1
+创意性综合	chuang yi xing zong he	1
+创造式联邦主义	chuang zao shi lian bang zhu yi	1
+创造性的破坏	chuang zao xing de po huai	1
+创造性诠释	chuang zao xing quan shi	1
+判断式评估	pan duan shi ping gu	1
+判断式预测	pan duan shi yu ce	1
+判断考绩法	pan duan kao ji fa	1
+利害关系人分析	li hai guan xi ren fen xi	1
+利益仲裁	li yi zhong cai	1
+利益团体政治	li yi tuan ti zheng zhi	1
+利益团体自由主义	li yi tuan ti zi you zhu yi	1
+利益汇聚	li yi hui ju	1
+制度化协商	zhi du hua xie shang	1
+制度同形主义	zhi du tong xing zhu yi	1
+制度学习	zhi du xue xi	1
+制度研究途径	zhi du yan jiu tu jing	1
+制度移植	zhi du yi zhi	1
+制度移转	zhi du yi zhuan	1
+制度观点	zhi du guan dian	1
+制度议程	zhi du yi cheng	1
+制度论	zhi du lun	1
+制约环境	zhi yue huan jing	1
+制裁功能	zhi cai gong neng	1
+前实验设计	qian shi yan she ji	1
+前测后测设计	qian ce hou ce she ji	1
+前瞻型政府	qian zhan xing zheng fu	1
+前瞻性用人	qian zhan xing yong ren	1
+前瞻性管制	qian zhan xing guan zhi	1
+前瞻政策分析	qian zhan zheng ce fen xi	1
+前瞻模式	qian zhan mo shi	1
+剧本工作坊	ju ben gong zuo fang	1
+剧本撰写法	ju ben zhuan xie fa	1
+功绩体制	gong ji ti zhi	1
+功绩俸	gong ji feng	1
+功绩制公职	gong ji zhi gong zhi	1
+功绩加薪	gong ji jia xin	1
+功绩薪	gong ji xin	1
+功绩薪制	gong ji xin zhi	1
+功能专化	gong neng zhuan hua	1
+功能冲突	gong neng chong tu	1
+功能式矩阵	gong neng shi ju zhen	1
+功能性权威	gong neng xing quan wei	1
+功能性结构	gong neng xing jie gou	1
+功能研究途径	gong neng yan jiu tu jing	1
+功能论	gong neng lun	1
+功能过程理论	gong neng guo cheng li lun	1
+功能预算制	gong neng yu suan zhi	1
+加值税	jia zhi shui	1
+加州第十三号公投案	jia zhou di shi san hao gong tou an	1
+加总性社会福利函数	jia zong xing she hui fu li han shu	1
+加拿大葛拉斯可委员会	jia na da ge la si ke wei yuan hui	1
+劣势者利益最大化原则	lie shi zhe li yi zui da hua yuan ze	1
+劣等财	lie deng cai	1
+动态行政	dong tai xing zheng	1
+动态途径	dong tai tu jing	1
+动时研究	dong shi yan jiu	1
+劳伦兹曲线	lao lun zi qu xian	1
+劳力密集	lao li mi ji	1
+劳工管理	lao gong guan li	1
+劳资伙伴关系	lao zi huo ban guan xi	1
+劳资制度	lao zi zhi du	1
+包裹预算	bao guo yu suan	1
+包默病症	bao mo bing zheng	1
+化约理论	hua yue li lun	1
+匮乏性需要	kui fa xing xu yao	1
+千层糕式联邦主义	qian ceng gao shi lian bang zhu yi	1
+升高承诺	sheng gao cheng nuo	1
+半主权	ban zhu quan	1
+华格纳法则	hua ge na fa ze	1
+协力伙伴关系	xie li huo ban guan xi	1
+协力网络	xie li wang luo	1
+协合组织模式	xie he zu zhi mo shi	1
+协同商务	xie tong shang wu	1
+协和式民主	xie he shi min zhu	1
+协商式国家	xie shang shi guo jia	1
+协商式规则制定	xie shang shi gui ze zhi ding	1
+协商范围	xie shang fan wei	1
+协议裁决	xie yi cai jue	1
+单一制政府	dan yi zhi zheng fu	1
+单一制组织	dan yi zhi zu zhi	1
+单一窗口服务	dan yi chuang kou fu wu	1
+单位决算	dan wei jue suan	1
+单元文化主义	dan yuan wen hua zhu yi	1
+单元文化组织	dan yuan wen hua zu zhi	1
+博奕理论	bo yi li lun	1
+卡内基决策模式	ka nei ji jue ce mo shi	1
+卡内基基金会	ka nei ji ji jin hui	1
+卡方验定	ka fang yan ding	1
+卫达夫斯基	wei da fu si ji	1
+危机感应系统	wei ji gan ying xi tong	1
+危机规划系统	wei ji gui hua xi tong	1
+危机训练系统	wei ji xun lian xi tong	1
+危险加给	wei xian jia gei	1
+危险津贴	wei xian jin tie	1
+危险谬误	wei xian miu wu	1
+即时管理	ji shi guan li	1
+历史制度论	li shi zhi du lun	1
+压力政治对消论	ya li zheng zhi dui xiao lun	1
+压缩工作天	ya suo gong zuo tian	1
+去人性化	qu ren xing hua	1
+去制度化	qu zhi du hua	1
+去国有化	qu guo you hua	1
+去官僚化	qu guan liao hua	1
+去除人情	qu chu ren qing	1
+去集权化	qu ji quan hua	1
+参与式改革	can yu shi gai ge	1
+参与式政府	can yu shi zheng fu	1
+参与式民主	can yu shi min zhu	1
+参与式观察法	can yu shi guan cha fa	1
+参与式预算制	can yu shi yu suan zhi	1
+参与者影响判断	can yu zhe ying xiang pan duan	1
+参与行动研究	can yu xing dong yan jiu	1
+参照团体	can zhao tuan ti	1
+参照权力	can zhao quan li	1
+参照者	can zhao zhe	1
+参考服务中心	can kao fu wu zhong xin	1
+双环困境	shuang huan kun jing	1
+双社群理论	shuang she qun li lun	1
+双轨式联邦主义	shuang gui shi lian bang zhu yi	1
+双避冲突	shuang bi chong tu	1
+双重公共性	shuang chong gong gong xing	1
+双重公民身分	shuang chong gong min shen fen	1
+双重失衡	shuang chong shi heng	1
+双重忠贞	shuang chong zhong zhen	1
+双重生涯途径	shuang chong sheng ya tu jing	1
+双重行政首长制	shuang chong xing zheng shou zhang zhi	1
+反倡议	fan chang yi	1
+反创新情结	fan chuang xin qing jie	1
+反功能	fan gong neng	1
+反向拍卖	fan xiang pai mai	1
+反向歧视	fan xiang qi shi	1
+反基本教义论	fan ji ben jiao yi lun	1
+反官僚态度	fan guan liao tai du	1
+反思性诠释	fan si xing quan shi	1
+反思批判理性	fan si pi pan li xing	1
+反拖拉斯政策	fan tuo la si zheng ce	1
+反政府主义	fan zheng fu zhu yi	1
+反映式衡量	fan ying shi heng liang	1
+反熵作用	fan shang zuo yong	1
+反独占政策	fan du zhan zheng ce	1
+反直觉性	fan zhi jue xing	1
+发展行政	fa zhan xing zheng	1
+发送者间冲突	fa song zhe jian chong tu	1
+受偏好政策	shou pian hao zheng ce	1
+受益负担	shou yi fu dan	1
+变动薪	bian dong xin	1
+变革推动者	bian ge tui dong zhe	1
+叙事分析	xu shi fen xi	1
+叙述统计	xu shu tong ji	1
+口头演示文稿	kou tou yan shi wen gao	1
+口语式模式	kou yu shi mo shi	1
+古典决策模式	gu dian jue ce mo shi	1
+古典时间数列分析法	gu dian shi jian shu lie fen xi fa	1
+古立克	gu li ke	1
+可得的变项	ke de de bian xiang	1
+可支用所得	ke zhi yong suo de	1
+可计算性风险	ke ji suan xing feng xian	1
+可计酬因素	ke ji chou yin su	1
+可评估性评量	ke ping gu xing ping liang	1
+可转换公司债	ke zhuan huan gong si zhai	1
+史塔宁	shi ta ning	1
+史金纳	shi jin na	1
+叶尔钦效应	ye er qin xiao ying	1
+司法审核制	si fa shen he zhi	1
+司法性立法	si fa xing li fa	1
+司法积极论	si fa ji ji lun	1
+合作体	he zuo ti	1
+合作式联邦主义	he zuo shi lian bang zhu yi	1
+合格豁免	he ge huo mian	1
+合法性主张	he fa xing zhu zhang	1
+合法性危机	he fa xing wei ji	1
+合法独占	he fa du zhan	1
+同侪评鉴	tong chai ping jian	1
+同形主义	tong xing zhu yi	1
+同心协力管理	tong xin xie li guan li	1
+同质团体	tong zhi tuan ti	1
+名目团体法	ming mu tuan ti fa	1
+名目所得	ming mu suo de	1
+后官僚典范	hou guan liao dian fan	1
+后官僚组织	hou guan liao zu zhi	1
+后实证论	hou shi zheng lun	1
+后物质主义	hou wu zhi zhu yi	1
+后现代公共行政	hou xian dai gong gong xing zheng	1
+后现代符号政治	hou xian dai fu hao zheng zhi	1
+后福特主义	hou fu te zhu yi	1
+后行为主义	hou xing wei zhu yi	1
+后设伦理学	hou she lun li xue	1
+后设决策	hou she jue ce	1
+后设分析	hou she fen xi	1
+后设意识型态	hou she yi shi xing tai	1
+后设政策	hou she zheng ce	1
+后设治理	hou she zhi li	1
+后设管理	hou she guan li	1
+后设能力	hou she neng li	1
+后设问题	hou she wen ti	1
+后资本主义社会	hou zi ben zhu yi she hui	1
+后门财务支持	hou men cai wu zhi chi	1
+向下课责	xiang xia ke ze	1
+听证检察官	ting zheng jian cha guan	1
+启发性途径	qi fa xing tu jing	1
+启智方案	qi zhi fang an	1
+员工协助方案	yuan gong xie zhu fang an	1
+员工焦虑	yuan gong jiao lv	1
+员工纪录	yuan gong ji lu	1
+咨商策略	zi shang ce lve	1
+品位分类	pin wei fen lei	1
+品位制	pin wei zhi	1
+品质改进团队	pin zhi gai jin tuan dui	1
+品质运动	pin zhi yun dong	1
+商务契约关系	shang wu qi yue guan xi	1
+商品平等主义	shang pin ping deng zhu yi	1
+商议式民主	shang yi shi min zhu	1
+商议式民调	shang yi shi min diao	1
+商议行为	shang yi xing wei	1
+商议过程	shang yi guo cheng	1
+囚犯困境	qiu fan kun jing	1
+回溯性政策分析	hui su xing zheng ce fen xi	1
+回溯逻辑	hui su luo ji	1
+回馈控制模式	hui kui kong zhi mo shi	1
+回馈系统	hui kui xi tong	1
+因果关系模式法	yin guo guan xi mo shi fa	1
+因素计点工作评估法	yin su ji dian gong zuo ping gu fa	1
+团体仿真	tuan ti fang zhen	1
+团体决策	tuan ti jue ce	1
+团体决策支持系统	tuan ti jue ce zhi chi xi tong	1
+团体凝聚力	tuan ti ning ju li	1
+团体动态	tuan ti dong tai	1
+团体压力	tuan ti ya li	1
+团体定价法	tuan ti ding jia fa	1
+团体性格	tuan ti xing ge	1
+团体情境	tuan ti qing jing	1
+团体理论	tuan ti li lun	1
+团体绩效报酬	tuan ti ji xiao bao chou	1
+团体行为	tuan ti xing wei	1
+团体过程	tuan ti guo cheng	1
+团队诱因制度	tuan dui you yin zhi du	1
+困窘策略	kun jiong ce lve	1
+固定价格契约	gu ding jia ge qi yue	1
+固定津贴	gu ding jin tie	1
+国会否决权	guo hui fou jue quan	1
+国会委员会	guo hui wei yuan hui	1
+国会监督	guo hui jian du	1
+国家中心主义	guo jia zhong xin zhu yi	1
+国家中心途径	guo jia zhong xin tu jing	1
+国家信息基础建设	guo jia xin xi ji chu jian she	1
+国家统合主义	guo jia tong he zhu yi	1
+国际透明组织	guo ji tou ming zu zhi	1
+圈定收入	quan ding shou ru	1
+地域社群	di yu she qun	1
+地域薪	di yu xin	1
+地方审计机关	di fang shen ji ji guan	1
+地方治理	di fang zhi li	1
+地方自主民主	di fang zi zhu min zhu	1
+地方间服务协定	di fang jian fu wu xie ding	1
+地毯式抽样法	di tan shi chou yang fa	1
+场域理论	chang yu li lun	1
+均一所得税	jun yi suo de shui	1
+均一税制	jun yi shui zhi	1
+垂直式门户网站	chui zhi shi men hu wang zhan	1
+垂直电子市集	chui zhi dian zi shi ji	1
+垂直联邦制	chui zhi lian bang zhi	1
+垂直衡平	chui zhi heng ping	1
+垂直课责	chui zhi ke ze	1
+垂直链接	chui zhi lian jie	1
+垃圾桶决策模式	la ji tong jue ce mo shi	1
+基层员工职位	ji ceng yuan gong zhi wei	1
+基层行政人员	ji ceng xing zheng ren yuan	1
+基本教义派	ji ben jiao yi pai	1
+基本薪	ji ben xin	1
+声誉评量	sheng yu ping liang	1
+备选服务输送	bei xuan fu wu shu song	1
+夏坎斯基	xia kan si ji	1
+夏福立	xia fu li	1
+外交承认	wai jiao cheng ren	1
+外在报酬	wai zai bao chou	1
+外在经验	wai zai jing yan	1
+外在诱因	wai zai you yin	1
+外推预测法	wai tui yu ce fa	1
+外显化	wai xian hua	1
+外显知识	wai xian zhi shi	1
+外溢效果	wai yi xiao guo	1
+外行人管理	wai hang ren guan li	1
+外补制	wai bu zhi	1
+外部利益	wai bu li yi	1
+外部服务链	wai bu fu wu lian	1
+外部顾客	wai bu gu ke	1
+多元三角定位法	duo yuan san jiao ding wei fa	1
+多元中心主义	duo yuan zhong xin zhu yi	1
+多元中心途径	duo yuan zhong xin tu jing	1
+多元主义民主	duo yuan zhu yi min zhu	1
+多元工作小组	duo yuan gong zuo xiao zu	1
+多元政体	duo yuan zheng ti	1
+多元目标	duo yuan mu biao	1
+多元稽核	duo yuan ji he	1
+多元管理	duo yuan guan li	1
+多元观点分析法	duo yuan guan dian fen xi fa	1
+多元训练	duo yuan xun lian	1
+多元陈述	duo yuan chen shu	1
+多元预测方法	duo yuan yu ce fang fa	1
+多层次治理	duo ceng ci zhi li	1
+多属性效用分析	duo shu xing xiao yong fen xi	1
+多年度规划	duo nian du gui hua	1
+多年度预算	duo nian du yu suan	1
+多数决原则	duo shu jue yuan ze	1
+多数决政治	duo shu jue zheng zhi	1
+多数暴力	duo shu bao li	1
+多数联盟	duo shu lian meng	1
+多源评量模式	duo yuan ping liang mo shi	1
+多边协商	duo bian xie shang	1
+多边政府公共事务	duo bian zheng fu gong gong shi wu	1
+大中取大原则	da zhong qu da yuan ze	1
+大中取小决策原则	da zhong qu xiao jue ce yuan ze	1
+大众冷漠	da zhong leng mo	1
+大众化资本主义	da zhong hua zi ben zhu yi	1
+大众悲剧	da zhong bei ju	1
+大理石蛋糕式联邦主义	da li shi dan gao shi lian bang zhu yi	1
+天生贵族	tian sheng gui zu	1
+失序治理	shi xu zhi li	1
+失重损失	shi zhong sun shi	1
+奈思比	nai si bi	1
+奈格罗	nai ge luo	1
+契约专家	qi yue zhuan jia	1
+契约主客关系	qi yue zhu ke guan xi	1
+契约管理	qi yue guan li	1
+契约谈判	qi yue tan pan	1
+奖赏权力	jiang shang quan li	1
+奥克兰项目	ao ke lan xiang mu	1
+奥立冈标竿	ao li gang biao gan	1
+妥协策略	tuo xie ce lve	1
+委任立法	wei ren li fa	1
+威权性格	wei quan xing ge	1
+威胁利诱论	wei xie li you lun	1
+季节性劳工	ji jie xing lao gong	1
+学习典范	xue xi dian fan	1
+学习型同心协力	xue xi xing tong xin xie li	1
+学习效应曲线	xue xi xiao ying qu xian	1
+学徒制训练	xue tu zhi xun lian	1
+安全电子交易协定	an quan dian zi jiao yi xie ding	1
+完形理论	wan xing li lun	1
+宏观层次分析	hong guan ceng ci fen xi	1
+官僚价值	guan liao jia zhi	1
+官僚企业家	guan liao qi ye jia	1
+官僚体系破产	guan liao ti xi po chan	1
+官僚失灵	guan liao shi ling	1
+官僚帝国主义	guan liao di guo zhu yi	1
+官僚式组织	guan liao shi zu zhi	1
+官僚怠工	guan liao dai gong	1
+官僚惯性	guan liao guan xing	1
+官僚政客	guan liao zheng ke	1
+官僚文化	guan liao wen hua	1
+官僚无能	guan liao wu neng	1
+官僚模式	guan liao mo shi	1
+官僚病理学	guan liao bing li xue	1
+官僚破坏	guan liao po huai	1
+官僚结构	guan liao jie gou	1
+官僚过程模式	guan liao guo cheng mo shi	1
+定性研究途径	ding xing yan jiu tu jing	1
+定量研究途径	ding liang yan jiu tu jing	1
+定额抽样法	ding e chou yang fa	1
+实务社群	shi wu she qun	1
+实物捐献	shi wu juan xian	1
+实物移转	shi wu yi zhuan	1
+实物补助	shi wu bu zhu	1
+实用式论证	shi yong shi lun zheng	1
+实用论证	shi yong lun zheng	1
+实质支出	shi zhi zhi chu	1
+实质收入	shi zhi shou ru	1
+实质理性	shi zhi li xing	1
+审计官	shen ji guan	1
+审计总长	shen ji zong chang	1
+审议式民主	shen yi shi min zhu	1
+客户中心官僚体	ke hu zhong xin guan liao ti	1
+宪政政府	xian zheng zheng fu	1
+家事假	jia shi jia	1
+家庭实验法	jia ting shi yan fa	1
+家长式主义	jia zhang shi zhu yi	1
+宽额预算	kuan e yu suan	1
+密集技术	mi ji ji shu	1
+寇斯定理	kou si ding li	1
+寇斯市场方案	kou si shi chang fang an	1
+寡头铁律	gua tou tie lv	1
+对价性骚扰	dui jia xing sao rao	1
+对单亲家庭补助	dui dan qin jia ting bu zhu	1
+对开本	dui kai ben	1
+对照偏失	dui zhao pian shi	1
+对立操作进程	dui li cao zuo jin cheng	1
+对立模式	dui li mo shi	1
+对话式民主	dui hua shi min zhu	1
+对谈伦理	dui tan lun li	1
+对谈性沟通	dui tan xing gou tong	1
+对谈理论	dui tan li lun	1
+导航政府	dao hang zheng fu	1
+封闭回路系统	feng bi hui lu xi tong	1
+尊荣感需要	zun rong gan xu yao	1
+小中取大原则	xiao zhong qu da yuan ze	1
+小中取小决策原则	xiao zhong qu xiao jue ce yuan ze	1
+小组面谈	xiao zu mian tan	1
+少数团体	shao shu tuan ti	1
+尖峰组合	jian feng zu he	1
+尤伟克	you wei ke	1
+就业偏好	jiu ye pian hao	1
+层级体系	ceng ji ti xi	1
+层级冲突	ceng ji chong tu	1
+层级分析法	ceng ji fen xi fa	1
+层级协调	ceng ji xie tiao	1
+层级文化	ceng ji wen hua	1
+层级课责	ceng ji ke ze	1
+展期现金	zhan qi xian jin	1
+岁入分享	sui ru fen xiang	1
+岁入分享制	sui ru fen xiang zhi	1
+工业主义	gong ye zhu yi	1
+工会认证	gong hui ren zheng	1
+工作专业化	gong zuo zhuan ye hua	1
+工作人力多样化方案	gong zuo ren li duo yang hua fang an	1
+工作人力检核评估	gong zuo ren li jian he ping gu	1
+工作价值因素	gong zuo jia zhi yin su	1
+工作分担	gong zuo fen dan	1
+工作分类	gong zuo fen lei	1
+工作场所冤屈	gong zuo chang suo yuan qu	1
+工作场所暴力	gong zuo chang suo bao li	1
+工作场所民主	gong zuo chang suo min zhu	1
+工作流程管理系统	gong zuo liu cheng guan li xi tong	1
+工作满足	gong zuo man zu	1
+工作生活品质	gong zuo sheng huo pin zhi	1
+工作评等法	gong zuo ping deng fa	1
+工作说明书	gong zuo shuo ming shu	1
+工作重设计	gong zuo zhong she ji	1
+工具价值	gong ju jia zhi	1
+工具型领导	gong ju xing ling dao	1
+工程受益费收入	gong cheng shou yi fei shou ru	1
+巨变方法论	ju bian fang fa lun	1
+差别薪给制	cha bie xin ji zhi	1
+差别计件工资制	cha bie ji jian gong zi zhi	1
+差别货物税	cha bie huo wu shui	1
+巴瑞图	ba rui tu	1
+巴瑞图判准	ba rui tu pan zhun	1
+巴瑞图效率	ba rui tu xiao lv	1
+巴瑞图最适	ba rui tu zui shi	1
+巴瑞图最适性	ba rui tu zui shi xing	1
+市场不完美性	shi chang bu wan mei xing	1
+市场区隔	shi chang qu ge	1
+市场基本主义	shi chang ji ben zhu yi	1
+市场导向管理	shi chang dao xiang guan li	1
+市场缺陷	shi chang que xian	1
+市场资产	shi chang zi chan	1
+市经理	shi jing li	1
+市长议会制	shi zhang yi hui zhi	1
+布朗娄委员会	bu lang lou wei yuan hui	1
+布鲁金斯研究所	bu lu jin si yan jiu suo	1
+常任文官	chang ren wen guan	1
+常识型政府	chang shi xing zheng fu	1
+幕僚单位	mu liao dan wei	1
+幕僚机关	mu liao ji guan	1
+干预主义	gan yu zhu yi	1
+干预理论	gan yu li lun	1
+平等就业机会委员会	ping deng jiu ye ji hui wei yuan hui	1
+平行学习结构	ping xing xue xi jie gou	1
+平行案例	ping xing an li	1
+年资薪	nian zi xin	1
+年金危机	nian jin wei ji	1
+年金管理	nian jin guan li	1
+广博理性	guang bo li xing	1
+广博理性模式	guang bo li xing mo shi	1
+广博类型	guang bo lei xing	1
+广博经济理性	guang bo jing ji li xing	1
+广博规划	guang bo gui hua	1
+广博评估	guang bo ping gu	1
+广告求才	guang gao qiu cai	1
+庇古税	bi gu shui	1
+府际主义	fu ji zhu yi	1
+府际伙伴关系	fu ji huo ban guan xi	1
+府际关系	fu ji guan xi	1
+府际关系顾问委员会	fu ji guan xi gu wen wei yuan hui	1
+府际服务契约	fu ji fu wu qi yue	1
+府际服务移转	fu ji fu wu yi zhuan	1
+府际治理	fu ji zhi li	1
+府际管理	fu ji guan li	1
+府际网络	fu ji wang luo	1
+开放式对话	kai fang shi dui hua	1
+异质程度	yi zhi cheng du	1
+弱势族群优惠政策	ruo shi zu qun you hui zheng ce	1
+弱市长制政府	ruo shi zhang zhi zheng fu	1
+弱点管理	ruo dian guan li	1
+弹性工作时间制	tan xing gong zuo shi jian zhi	1
+弹性工场	tan xing gong chang	1
+弹性政府	tan xing zheng fu	1
+弹性管理	tan xing guan li	1
+强制同形论	qiang zhi tong xing lun	1
+强制型组织	qiang zhi xing zu zhi	1
+强制权力	qiang zhi quan li	1
+强制竞标	qiang zhi jing biao	1
+强制运行	qiang zhi yun xing	1
+强制退休	qiang zhi tui xiu	1
+强势民主	qiang shi min zhu	1
+强迫仲裁	qiang po zhong cai	1
+强迫分配	qiang po fen pei	1
+强迫选择技术	qiang po xuan ze ji shu	1
+归纳途径	gui na tu jing	1
+形式谬误	xing shi miu wu	1
+形态学的分析	xing tai xue de fen xi	1
+形成性研究	xing cheng xing yan jiu	1
+形成性衡量	xing cheng xing heng liang	1
+形成性评估	xing cheng xing ping gu	1
+影响图	ying xiang tu	1
+影子国家	ying zi guo jia	1
+影子组织	ying zi zu zhi	1
+彼得定律	bi de ding lv	1
+待遇套装	dai yu tao zhuang	1
+微观信息	wei guan xin xi	1
+微观层次分析	wei guan ceng ci fen xi	1
+德性论	de xing lun	1
+德菲技术	de fei ji shu	1
+德菲法	de fei fa	1
+心智革命	xin zhi ge ming	1
+心理定锚点	xin li ding mao dian	1
+心理社会系统	xin li she hui xi tong	1
+心理途径	xin li tu jing	1
+志工主义	zhi gong zhu yi	1
+志工组织	zhi gong zu zhi	1
+志愿主义	zhi yuan zhu yi	1
+志愿交换	zhi yuan jiao huan	1
+志愿合作	zhi yuan he zuo	1
+志愿失灵	zhi yuan shi ling	1
+志愿竞争投标	zhi yuan jing zheng tou biao	1
+志愿部门	zhi yuan bu men	1
+快捷决策分析法	kuai jie jue ce fen xi fa	1
+性别平衡	xing bie ping heng	1
+性别衡平	xing bie heng ping	1
+总体效率	zong ti xiao lv	1
+总务管理	zong wu guan li	1
+恩宠制	en chong zhi	1
+恩格尔法则	en ge er fa ze	1
+情境式面谈	qing jing shi mian tan	1
+情境演练	qing jing yan lian	1
+情境理论	qing jing li lun	1
+情境计划法	qing jing ji hua fa	1
+情境领导理论	qing jing ling dao li lun	1
+意识型态	yi shi xing tai	1
+慈善部门	ci shan bu men	1
+成就导向行为	cheng jiu dao xiang xing wei	1
+成本内部化	cheng ben nei bu hua	1
+成本利益分析法	cheng ben li yi fen xi fa	1
+成本性能分析法	cheng ben xing neng fen xi fa	1
+成本要素建构	cheng ben yao su jian gou	1
+成长迟缓	cheng zhang chi huan	1
+我族中心论	wo zu zhong xin lun	1
+所得依赖	suo de yi lai	1
+所得分割	suo de fen ge	1
+所得效果	suo de xiao guo	1
+所罗门四组实验设计	suo luo men si zu shi yan she ji	1
+扁平式组织	bian ping shi zu zhi	1
+手段目的架构	shou duan mu di jia gou	1
+手段目的炼	shou duan mu di lian	1
+托福勒	tuo fu le	1
+扣除费用	kou chu fei yong	1
+扰乱因素	rao luan yin su	1
+批判多元论	pi pan duo yuan lun	1
+批判思考	pi pan si kao	1
+批判观点	pi pan guan dian	1
+批判评估	pi pan ping gu	1
+批评的理性主义	pi ping de li xing zhu yi	1
+扼阻性决定	e zu xing jue ding	1
+技术复杂度	ji shu fu za du	1
+技术官僚制	ji shu guan liao zhi	1
+技术官僚咨商	ji shu guan liao zi shang	1
+技术官僚心态	ji shu guan liao xin tai	1
+技术官僚指导	ji shu guan liao zhi dao	1
+技术官僚新阶级	ji shu guan liao xin jie ji	1
+技术移转	ji shu yi zhuan	1
+投入评估	tou ru ping gu	1
+投票困境	tou piao kun jing	1
+投票者吊诡	tou piao zhe diao gui	1
+抗议策略	kang yi ce lve	1
+抗议队伍	kang yi dui wu	1
+抗贫计划	kang pin ji hua	1
+折现因素	zhe xian yin su	1
+报酬制度	bao chou zhi du	1
+抵用券制度	di yong quan zhi du	1
+拉弗尔曲线	la fu er qu xian	1
+拉普列斯原则	la pu lie si yuan ze	1
+拥挤性	yong ji xing	1
+拷贝性	kao bei xing	1
+拼图网络	pin tu wang luo	1
+指定用途收入	zhi ding yong tu shou ru	1
+指挥控制型态	zhi hui kong zhi xing tai	1
+指挥统一	zhi hui tong yi	1
+指数加权法	zhi shu jia quan fa	1
+按人头计算费用	an ren tou ji suan fei yong	1
+按件计酬制	an jian ji chou zhi	1
+按键式民主	an jian shi min zhu	1
+挫折退缩	cuo zhe tui suo	1
+捐献及赠与收入	juan xian ji zeng yu shou ru	1
+捕蝇纸效果	bu ying zhi xiao guo	1
+损失控管	sun shi kong guan	1
+损益平衡点	sun yi ping heng dian	1
+损益平衡表	sun yi ping heng biao	1
+授权赋能	shou quan fu neng	1
+排挤作用	pai ji zuo yong	1
+排挤效果	pai ji xiao guo	1
+排等评鉴	pai deng ping jian	1
+控制幅度	kong zhi fu du	1
+控制式回馈	kong zhi shi hui kui	1
+控制式实验	kong zhi shi shi yan	1
+推定税	tui ding shui	1
+掳获理论	lu huo li lun	1
+描述式模式	miao shu shi mo shi	1
+描述性政策分析	miao shu xing zheng ce fen xi	1
+揭弊抱怨	jie bi bao yuan	1
+揭弊者	jie bi zhe	1
+揭露标准	jie lu biao zhun	1
+援例办理	yuan li ban li	1
+摸索法	mo suo fa	1
+操作制约	cao zuo zhi yue	1
+操控学	cao kong xue	1
+支出控制预算	zhi chu kong zhi yu suan	1
+政务人员	zheng wu ren yuan	1
+政务首长	zheng wu shou zhang	1
+政商循环	zheng shang xun huan	1
+政府一体途径	zheng fu yi ti tu jing	1
+政府僵局	zheng fu jiang ju	1
+政府再造	zheng fu zai zao	1
+政府失灵	zheng fu shi ling	1
+政府对人民	zheng fu dui ren min	1
+政府对员工	zheng fu dui yuan gong	1
+政府对政府	zheng fu dui zheng fu	1
+政府流程再造	zheng fu liu cheng zai zao	1
+政府腐化	zheng fu fu hua	1
+政府规模	zheng fu gui mo	1
+政府贩售	zheng fu fan shou	1
+政府转型	zheng fu zhuan xing	1
+政权价值	zheng quan jia zhi	1
+政治中立化	zheng zhi zhong li hua	1
+政治义务	zheng zhi yi wu	1
+政治代表性	zheng zhi dai biao xing	1
+政治公正性	zheng zhi gong zheng xing	1
+政治可信度	zheng zhi ke xin du	1
+政治可行性	zheng zhi ke xing xing	1
+政治回应性	zheng zhi hui ying xing	1
+政治场域	zheng zhi chang yu	1
+政治多元主义	zheng zhi duo yuan zhu yi	1
+政治左派	zheng zhi zuo pai	1
+政治平等	zheng zhi ping deng	1
+政治循私主义	zheng zhi xun si zhu yi	1
+政治性人事制度	zheng zhi xing ren shi zhi du	1
+政治性能	zheng zhi xing neng	1
+政治恩惠	zheng zhi en hui	1
+政治活力	zheng zhi huo li	1
+政治活跃份子	zheng zhi huo yue fen zi	1
+政治生态学	zheng zhi sheng tai xue	1
+政治社会化	zheng zhi she hui hua	1
+政治社群	zheng zhi she qun	1
+政治系统理论	zheng zhi xi tong li lun	1
+政治腐化	zheng zhi fu hua	1
+政治菁英	zheng zhi jing ying	1
+政治行为者	zheng zhi xing wei zhe	1
+政治行政二分法	zheng zhi xing zheng er fen fa	1
+政治行政二分论	zheng zhi xing zheng er fen lun	1
+政治论坛	zheng zhi lun tan	1
+政治赡徇	zheng zhi shan xun	1
+政治革新	zheng zhi ge xin	1
+政策与支出管理系统	zheng ce yu zhi chu guan li xi tong	1
+政策产出	zheng ce chan chu	1
+政策企业家	zheng ce qi ye jia	1
+政策信赖度	zheng ce xin lai du	1
+政策倡导者	zheng ce chang dao zhe	1
+政策倡导联盟	zheng ce chang dao lian meng	1
+政策僭越	zheng ce jian yue	1
+政策僵化	zheng ce jiang hua	1
+政策分析人员	zheng ce fen xi ren yuan	1
+政策分析学报	zheng ce fen xi xue bao	1
+政策分析暨管理学会	zheng ce fen xi ji guan li xue hui	1
+政策分析科学	zheng ce fen xi ke xue	1
+政策利害关系者	zheng ce li hai guan xi zhe	1
+政策制定过程	zheng ce zhi ding guo cheng	1
+政策区隔	zheng ce qu ge	1
+政策博奕	zheng ce bo yi	1
+政策原汤	zheng ce yuan tang	1
+政策受益者	zheng ce shou yi zhe	1
+政策变迁	zheng ce bian qian	1
+政策合并	zheng ce he bing	1
+政策合法化	zheng ce he fa hua	1
+政策商议	zheng ce shang yi	1
+政策困境	zheng ce kun jing	1
+政策困窘	zheng ce kun jiong	1
+政策场域	zheng ce chang yu	1
+政策备忘录	zheng ce bei wang lu	1
+政策失灵	zheng ce shi ling	1
+政策实务人员	zheng ce shi wu ren yuan	1
+政策对谈	zheng ce dui tan	1
+政策循环	zheng ce xun huan	1
+政策德菲法	zheng ce de fei fa	1
+政策意涵报告	zheng ce yi han bao gao	1
+政策扩散	zheng ce kuo san	1
+政策投入	zheng ce tou ru	1
+政策抵触	zheng ce di chu	1
+政策指针	zheng ce zhi zhen	1
+政策探究	zheng ce tan jiu	1
+政策推荐者	zheng ce tui jian zhe	1
+政策掮客	zheng ce qian ke	1
+政策提案	zheng ce ti an	1
+政策支持系统	zheng ce zhi chi xi tong	1
+政策文化	zheng ce wen hua	1
+政策断续	zheng ce duan xu	1
+政策替选方案	zheng ce ti xuan fang an	1
+政策模式	zheng ce mo shi	1
+政策次级系统	zheng ce ci ji xi tong	1
+政策汇谈	zheng ce hui tan	1
+政策流	zheng ce liu	1
+政策演化	zheng ce yan hua	1
+政策灵药	zheng ce ling yao	1
+政策牺牲者	zheng ce xi sheng zhe	1
+政策现场	zheng ce xian chang	1
+政策监测	zheng ce jian ce	1
+政策目的	zheng ce mu di	1
+政策知识应用	zheng ce zhi shi ying yong	1
+政策研究与分析利用	zheng ce yan jiu yu fen xi li yong	1
+政策研究学报	zheng ce yan jiu xue bao	1
+政策研究评论	zheng ce yan jiu ping lun	1
+政策社群	zheng ce she qun	1
+政策窗	zheng ce chuang	1
+政策类型	zheng ce lei xing	1
+政策系统	zheng ce xi tong	1
+政策终结	zheng ce zhong jie	1
+政策结果	zheng ce jie guo	1
+政策绩效评估	zheng ce ji xiao ping gu	1
+政策维持	zheng ce wei chi	1
+政策网络	zheng ce wang luo	1
+政策脱轨	zheng ce tuo gui	1
+政策行销	zheng ce xing xiao	1
+政策议程	zheng ce yi cheng	1
+政策议题	zheng ce yi ti	1
+政策议题报告书	zheng ce yi ti bao gao shu	1
+政策论证	zheng ce lun zheng	1
+政策评量	zheng ce ping liang	1
+政策赓续	zheng ce geng xu	1
+政策运行	zheng ce yun xing	1
+政策运行者	zheng ce yun xing zhe	1
+政策途径	zheng ce tu jing	1
+政策部门	zheng ce bu men	1
+政策采纳	zheng ce cai na	1
+政策链接	zheng ce lian jie	1
+政策间隙	zheng ce jian xi	1
+政策顺服	zheng ce shun fu	1
+政策风尚	zheng ce feng shang	1
+政策风格	zheng ce feng ge	1
+效率查看	xiao lv cha kan	1
+效率稽查	xiao lv ji cha	1
+效率评估	xiao lv ping gu	1
+效率评等	xiao lv ping deng	1
+敌对政治	di dui zheng zhi	1
+敏感性训练法	min gan xing xun lian fa	1
+数字产业合流	shu zi chan ye he liu	1
+数字保存	shu zi bao cun	1
+数字民主	shu zi min zhu	1
+数字签章	shu zi qian zhang	1
+数字身分	shu zi shen fen	1
+数据库的知识搜索	shu ju ku de zhi shi sou suo	1
+数据超市	shu ju chao shi	1
+数据转换法	shu ju zhuan huan fa	1
+数据转换闸门	shu ju zhuan huan zha men	1
+整体审计	zheng ti shen ji	1
+整体待遇方案	zheng ti dai yu fang an	1
+文化多元性	wen hua duo yuan xing	1
+文化盘点	wen hua pan dian	1
+文化转型管理	wen hua zhuan xing guan li	1
+文官制	wen guan zhi	1
+文官委员会	wen guan wei yuan hui	1
+文官法	wen guan fa	1
+文本探勘	wen ben tan kan	1
+文档探勘	wen dang tan kan	1
+斡旋协议	wo xuan xie yi	1
+斥责官僚	chi ze guan liao	1
+断续均衡模式	duan xu jun heng mo shi	1
+断续渐进理论	duan xu jian jin li lun	1
+新公共服务	xin gong gong fu wu	1
+新公共管理	xin gong gong guan li	1
+新公共行政	xin gong gong xing zheng	1
+新兴工业化国家	xin xing gong ye hua guo jia	1
+新制度主义	xin zhi du zhu yi	1
+新右派	xin you pai	1
+新多元主义	xin duo yuan zhu yi	1
+新多边主义	xin duo bian zhu yi	1
+新新联邦主义	xin xin lian bang zhu yi	1
+新民粹主义	xin min cui zhu yi	1
+新泰勒主义	xin tai le zhu yi	1
+新理想主义	xin li xiang zhu yi	1
+新管理主义	xin guan li zhu yi	1
+新统合主义	xin tong he zhu yi	1
+新联邦主义	xin lian bang zhu yi	1
+新自由派	xin zi you pai	1
+新闻审查制	xin wen shen cha zhi	1
+新领航行政模式	xin ling hang xing zheng mo shi	1
+新马克斯主义学派	xin ma ke si zhu yi xue pai	1
+方案效用评量	fang an xiao yong ping liang	1
+方案监测	fang an jian ce	1
+方案规划预算制度	fang an gui hua yu suan zhi du	1
+方案评核	fang an ping he	1
+方法论个人主义	fang fa lun ge ren zhu yi	1
+方法论的机会成本	fang fa lun de ji hui cheng ben	1
+方法论证	fang fa lun zheng	1
+族群中心主义	zu qun zhong xin zhu yi	1
+族群团体	zu qun tuan ti	1
+族群属性	zu qun shu xing	1
+族长制	zu zhang zhi	1
+无异曲线	wu yi qu xian	1
+无异曲线图	wu yi qu xian tu	1
+无形成本	wu xing cheng ben	1
+无形物	wu xing wu	1
+无形的政府	wu xing de zheng fu	1
+无形障碍	wu xing zhang ai	1
+无我性	wu wo xing	1
+无所不在的政府	wu suo bu zai de zheng fu	1
+无疆界组织	wu jiang jie zu zhi	1
+无间隙政府	wu jian xi zheng fu	1
+日出立法	ri chu li fa	1
+日落条款	ri luo tiao kuan	1
+日落立法	ri luo li fa	1
+时间与动作研究	shi jian yu dong zuo yan jiu	1
+时间可行性	shi jian ke xing xing	1
+时间监测	shi jian jian ce	1
+明诺布鲁克会议	ming nuo bu lu ke hui yi	1
+普遍法则	pu bian fa ze	1
+普里斯曼	pu li si man	1
+智能资本	zhi neng zi ben	1
+暂时性组织	zan shi xing zu zhi	1
+暂时雇用	zan shi gu yong	1
+替代工作地点	ti dai gong zuo di dian	1
+替代工作时程	ti dai gong zuo shi cheng	1
+替代弹性	ti dai tan xing	1
+替代指针	ti dai zhi zhen	1
+替代效果	ti dai xiao guo	1
+替选性争议解决方法	ti xuan xing zheng yi jie jue fang fa	1
+替选方案	ti xuan fang an	1
+最低工资法	zui di gong zi fa	1
+最佳价值	zui jia jia zhi	1
+最佳实务	zui jia shi wu	1
+最可能发生情况决策法	zui ke neng fa sheng qing kuang jue ce fa	1
+最大可行的参与	zui da ke xing de can yu	1
+最小规模国家	zui xiao gui mo guo jia	1
+最少成本标准	zui shao cheng ben biao zhun	1
+最适政策途径	zui shi zheng ce tu jing	1
+月晕效应	yue yun xiao ying	1
+月退休金	yue tui xiu jin	1
+有形利益	you xing li yi	1
+有形成本	you xing cheng ben	1
+有机式模式	you ji shi mo shi	1
+有给假	you gei jia	1
+服务利润链	fu wu li run lian	1
+服务品质竞赛	fu wu pin zhi jing sai	1
+服务型领导	fu wu xing ling dao	1
+服务购买协定	fu wu gou mai xie ding	1
+期望值决策原则	qi wang zhi jue ce yuan ze	1
+未决问题	wei jue wen ti	1
+未实现资本利得	wei shi xian zi ben li de	1
+未工作时间的支薪	wei gong zuo shi jian de zhi xin	1
+未预期之后果	wei yu qi zhi hou guo	1
+机关型塑	ji guan xing su	1
+机关预算	ji guan yu suan	1
+机构基金	ji gou ji jin	1
+机械式模式	ji xie shi mo shi	1
+权利预算	quan li yu suan	1
+权力依赖理论	quan li yi lai li lun	1
+权力政治	quan li zheng zhi	1
+权力移转	quan li yi zhuan	1
+权力第二个面貌	quan li di er ge mian mao	1
+权变沟通	quan bian gou tong	1
+权变管理	quan bian guan li	1
+权变途径	quan bian tu jing	1
+权变领导理论	quan bian ling dao li lun	1
+权威式论证	quan wei shi lun zheng	1
+权威当局	quan wei dang ju	1
+权威接受论	quan wei jie shou lun	1
+权威漏洞	quan wei lou dong	1
+权衡分析	quan heng fen xi	1
+权责分散化	quan ze fen san hua	1
+权贵风范	quan gui feng fan	1
+李克特	li ke te	1
+条型图	tiao xing tu	1
+条项否决	tiao xiang fou jue	1
+松散链接	song san lian jie	1
+极大性能	ji da xing neng	1
+林布隆	lin bu long	1
+枚举扣除额	mei ju kou chu e	1
+柯门报告	ke men bao gao	1
+柴契尔主义	chai qi er zhu yi	1
+栅栏式联邦主义	zha lan shi lian bang zhu yi	1
+标准作业进程	biao zhun zuo ye jin cheng	1
+标准化测验	biao zhun hua ce yan	1
+标准扣除额	biao zhun kou chu e	1
+标准过细	biao zhun guo xi	1
+标的人口	biao di ren kou	1
+标的团体	biao di tuan ti	1
+标的行销	biao di xing xiao	1
+标竿学习	biao gan xue xi	1
+标竿管理	biao gan guan li	1
+标竿职位	biao gan zhi wei	1
+校园甄补	xiao yuan zhen bu	1
+样式维持	yang shi wei chi	1
+样本调查法	yang ben diao cha fa	1
+检查总长	jian cha zong chang	1
+检核表评鉴	jian he biao ping jian	1
+棱柱型社会	leng zhu xing she hui	1
+棱柱型行政	leng zhu xing xing zheng	1
+棱柱社会理论	leng zhu she hui li lun	1
+概念性技能	gai nian xing ji neng	1
+概念性知识	gai nian xing zhi shi	1
+概念架构	gai nian jia gou	1
+概念畸视	gai nian ji shi	1
+模仿同形主义	mo fang tong xing zhu yi	1
+模块式结构	mo kuai shi jie gou	1
+模式研究途径	mo shi yan jiu tu jing	1
+模拟性论证	mo ni xing lun zheng	1
+模拟规划	mo ni gui hua	1
+模范市方案	mo fan shi fang an	1
+横断面分析	heng duan mian fen xi	1
+横断面研究途径	heng duan mian yan jiu tu jing	1
+横断面调查法	heng duan mian diao cha fa	1
+次佳理性	ci jia li xing	1
+次国家政府	ci guo jia zheng fu	1
+次国家自主性	ci guo jia zi zhu xing	1
+次最适化	ci zui shi hua	1
+次级社区	ci ji she qu	1
+次级社群	ci ji she qun	1
+次级系统理论	ci ji xi tong li lun	1
+欺骗策略	qi pian ce lve	1
+正向回路	zheng xiang hui lu	1
+正常财	zheng chang cai	1
+正式结构	zheng shi jie gou	1
+正当性主张	zheng dang xing zhu zhang	1
+正当性危机	zheng dang xing wei ji	1
+正当法律进程	zheng dang fa lv jin cheng	1
+正当进程	zheng dang jin cheng	1
+歧视性骚扰	qi shi xing sao rao	1
+歧视诉讼案	qi shi su song an	1
+殊途同归性	shu tu tong gui xing	1
+残障歧视	can zhang qi shi	1
+残障退休	can zhang tui xiu	1
+母牛社会学	mu niu she hui xue	1
+毒品滥用检测	du pin lan yong jian ce	1
+比尔盖兹	bi er gai zi	1
+比较个案研究法	bi jiao ge an yan jiu fa	1
+比较公共政策	bi jiao gong gong zheng ce	1
+比较公共行政	bi jiao gong gong xing zheng	1
+比较性需要	bi jiao xing xu yao	1
+比较研究法	bi jiao yan jiu fa	1
+比较研究途径	bi jiao yan jiu tu jing	1
+比较统计方案	bi jiao tong ji fang an	1
+比较途径	bi jiao tu jing	1
+比较风险评量	bi jiao feng xian ping liang	1
+民主困境	min zhu kun jing	1
+民主实验室	min zhu shi yan shi	1
+民主对谈	min zhu dui tan	1
+民主式组织	min zhu shi zu zhi	1
+民主行政	min zhu xing zheng	1
+民主课责	min zhu ke ze	1
+民主道德	min zhu dao de	1
+水平内部团体	shui ping nei bu tuan ti	1
+水平分化	shui ping fen hua	1
+水平分权	shui ping fen quan	1
+水平式结构	shui ping shi jie gou	1
+水平式链接	shui ping shi lian jie	1
+水平攻击集团	shui ping gong ji ji tuan	1
+水平沟通	shui ping gou tong	1
+水平联邦制	shui ping lian bang zhi	1
+水平衡平	shui ping heng ping	1
+水平课责	shui ping ke ze	1
+水平门户网站	shui ping men hu wang zhan	1
+水平防卫集团	shui ping fang wei ji tuan	1
+永业主义	yong ye zhu yi	1
+永业文官	yong ye wen guan	1
+永业文官制	yong ye wen guan zhi	1
+永续减灾剧本	yong xu jian zai ju ben	1
+汇聚式互赖	hui ju shi hu lai	1
+污染权	wu ran quan	1
+污染者付费原则	wu ran zhe fu fei yuan ze	1
+污染费	wu ran fei	1
+沟通式治理	gou tong shi zhi li	1
+沟通扭曲	gou tong niu qu	1
+法国国家行政学院	fa guo guo jia xing zheng xue yuan	1
+法定利益	fa ding li yi	1
+法定支出	fa ding zhi chu	1
+法定要件	fa ding yao jian	1
+法律可行性	fa lv ke xing xing	1
+法律理性	fa lv li xing	1
+法律课责	fa lv ke ze	1
+波伊斯特	bo yi si te	1
+注意的大众	zhu yi de da zhong	1
+派系主义	pai xi zhu yi	1
+派阀文化	pai fa wen hua	1
+流产假	liu chan jia	1
+流动不良风险	liu dong bu liang feng xian	1
+流线型政府	liu xian xing zheng fu	1
+测验专家	ce yan zhuan jia	1
+消极权利	xiao ji quan li	1
+消费的非敌对性	xiao fei de fei di dui xing	1
+消费者主义	xiao fei zhe zhu yi	1
+混合式结构	hun he shi jie gou	1
+混合扫描决策途径	hun he sao miao jue ce tu jing	1
+混合经济福利国家	hun he jing ji fu li guo jia	1
+渐进主义	jian jin zhu yi	1
+渐进决策途径	jian jin jue ce tu jing	1
+渐进式计划	jian jin shi ji hua	1
+渐进调适	jian jin tiao shi	1
+渐进预测法	jian jin yu ce fa	1
+渐进预算	jian jin yu suan	1
+渐退式计划	jian tui shi ji hua	1
+游戏理论	you xi li lun	1
+滚木立法	gun mu li fa	1
+满意决策途径	man yi jue ce tu jing	1
+满意因素	man yi yin su	1
+满意累进模式	man yi lei jin mo shi	1
+漏斗型因果关系	lou dou xing yin guo guan xi	1
+演绎因果分析法	yan yi yin guo fen xi fa	1
+演绎律则解释	yan yi lv ze jie shi	1
+演绎途径	yan yi tu jing	1
+潜在未来	qian zai wei lai	1
+激励保健理论	ji li bao jian li lun	1
+激进女性主义	ji jin nv xing zhu yi	1
+激进民主	ji jin min zhu	1
+激进菁英理论	ji jin jing ying li lun	1
+濡化学习	ru hua xue xi	1
+点名分析法	dian ming fen xi fa	1
+点子大师	dian zi da shi	1
+焦点团体	jiao dian tuan ti	1
+熊彼得	xiong bi de	1
+物质性政策	wu zhi xing zheng ce	1
+特别运行机构	te bie yun xing ji gou	1
+特定支持	te ding zhi chi	1
+特殊性财货	te shu xing cai huo	1
+特质途径	te zhi tu jing	1
+狄马克	di ma ke	1
+独占定价	du zhan ding jia	1
+独占权拍卖	du zhan quan pai mai	1
+独占租	du zhan zu	1
+独立人事制度	du li ren shi zhi du	1
+独立公共监督机构	du li gong gong jian du ji gou	1
+独立机关	du li ji guan	1
+独立管制委员会	du li guan zhi wei yuan hui	1
+环境主义	huan jing zhu yi	1
+环境可行性	huan jing ke xing xing	1
+环境影响说明书	huan jing ying xiang shuo ming shu	1
+环境扫描	huan jing sao miao	1
+环境正义	huan jing zheng yi	1
+环境运动	huan jing yun dong	1
+现代组织理论学派	xian dai zu zhi li lun xue pai	1
+现任者	xian ren zhe	1
+现金周转税	xian jin zhou zhuan shui	1
+现金报酬	xian jin bao chou	1
+理性合法权威	li xing he fa quan wei	1
+理性广博决策途径	li xing guang bo jue ce tu jing	1
+理性形式	li xing xing shi	1
+理性模式	li xing mo shi	1
+理性的吊诡	li xing de diao gui	1
+理性选择制度论	li xing xuan ze zhi du lun	1
+理性选择理论	li xing xuan ze li lun	1
+理性途径规划	li xing tu jing gui hua	1
+理论图法	li lun tu fa	1
+理论模式建构法	li lun mo shi jian gou fa	1
+理论预测法	li lun yu ce fa	1
+生产力管理	sheng chan li guan li	1
+生产者网络	sheng chan zhe wang luo	1
+生化恐怖主义	sheng hua kong bu zhu yi	1
+生命周期成本法	sheng ming zhou qi cheng ben fa	1
+生存关系成长理论	sheng cun guan xi cheng zhang li lun	1
+生存需要	sheng cun xu yao	1
+生态主义	sheng tai zhu yi	1
+生态理论	sheng tai li lun	1
+生态途径	sheng tai tu jing	1
+生活与职涯规划干预法	sheng huo yu zhi ya gui hua gan yu fa	1
+生活费用津贴	sheng huo fei yong jin tie	1
+生涯价值	sheng ya jia zhi	1
+生涯发展理论	sheng ya fa zhan li lun	1
+生涯定向	sheng ya ding xiang	1
+生涯期望	sheng ya qi wang	1
+生涯流动	sheng ya liu dong	1
+生涯管理	sheng ya guan li	1
+生涯高原期	sheng ya gao yuan qi	1
+生物护照	sheng wu hu zhao	1
+生物身分	sheng wu shen fen	1
+用人制	yong ren zhi	1
+用户调查分析	yong hu diao cha fen xi	1
+田野实验法	tian ye shi yan fa	1
+田野研究	tian ye yan jiu	1
+由上而下的政策运行	you shang er xia de zheng ce yun xing	1
+由下而上模式	you xia er shang mo shi	1
+由下而上的政策运行	you xia er shang de zheng ce yun xing	1
+申诉仲裁	shen su zhong cai	1
+申诉机制	shen su ji zhi	1
+申诉进程	shen su jin cheng	1
+电子决策	dian zi jue ce	1
+电子化企业	dian zi hua qi ye	1
+电子化创新	dian zi hua chuang xin	1
+电子化后勤管理	dian zi hua hou qin guan li	1
+电子化政府	dian zi hua zheng fu	1
+电子化社区	dian zi hua she qu	1
+电子参与	dian zi can yu	1
+电子咨询	dian zi zi xun	1
+电子基础建设	dian zi ji chu jian she	1
+电子市集	dian zi shi ji	1
+电子服务品质	dian zi fu wu pin zhi	1
+电子枢纽	dian zi shu niu	1
+电子民主	dian zi min zhu	1
+电子治理	dian zi zhi li	1
+电子社会	dian zi she hui	1
+电子竞标系统	dian zi jing biao xi tong	1
+电子筛选	dian zi shai xuan	1
+电子行政	dian zi xing zheng	1
+电子认证中心	dian zi ren zheng zhong xin	1
+电子隐私	dian zi yin si	1
+电子预算	dian zi yu suan	1
+界限分析	jie xian fen xi	1
+留职留薪休假	liu zhi liu xin xiu jia	1
+白京生	bai jing sheng	1
+白京生定律	bai jing sheng ding lv	1
+白领工作者	bai ling gong zuo zhe	1
+白鲁恂	bai lu xun	1
+盈余分享	ying yu fen xiang	1
+益本比	yi ben bi	1
+盖洛普民意调查	gai luo pu min yi diao cha	1
+目标中立式评估	mu biao zhong li shi ping gu	1
+目标共识	mu biao gong shi	1
+目标冲突	mu biao chong tu	1
+目标取向	mu biao qu xiang	1
+目标导向行为	mu biao dao xiang xing wei	1
+目标聚合	mu biao ju he	1
+目标达成矩阵法	mu biao da cheng ju zhen fa	1
+目标错置	mu biao cuo zhi	1
+目的制图	mu di zhi tu	1
+目的性标准	mu di xing biao zhun	1
+目的性理论	mu di xing li lun	1
+目的树	mu di shu	1
+目的论体系	mu di lun ti xi	1
+目的论解释法	mu di lun jie shi fa	1
+盲点错误	mang dian cuo wu	1
+直接劳工组织	zhi jie lao gong zu zhi	1
+直接服务组织	zhi jie fu wu zu zhi	1
+直接模拟	zhi jie mo ni	1
+直觉式论证	zhi jue shi lun zheng	1
+直觉预测法	zhi jue yu ce fa	1
+相互调适	xiang hu tiao shi	1
+相关分析法	xiang guan fen xi fa	1
+相关树	xiang guan shu	1
+相对剥夺感	xiang dui bo duo gan	1
+真实验设计	zhen shi yan she ji	1
+知基劳力	zhi ji lao li	1
+知基层级	zhi ji ceng ji	1
+知识专家	zhi shi zhuan jia	1
+知识主张	zhi shi zhu zhang	1
+知识保存	zhi shi bao cun	1
+知识分配	zhi shi fen pei	1
+知识创造团队	zhi shi chuang zao tuan dui	1
+知识制图	zhi shi zhi tu	1
+知识取得	zhi shi qu de	1
+知识图	zhi shi tu	1
+知识实务者	zhi shi shi wu zhe	1
+知识层级	zhi shi ceng ji	1
+知识应用	zhi shi ying yong	1
+知识权力	zhi shi quan li	1
+知识汇整	zhi shi hui zheng	1
+知识盘点	zhi shi pan dian	1
+知识蓄积	zhi shi xu ji	1
+知识财产	zhi shi cai chan	1
+知识转换	zhi shi zhuan huan	1
+矩阵结构	ju zhen jie gou	1
+短文评鉴	duan wen ping jian	1
+短程计划	duan cheng ji hua	1
+研究与实务综合法	yan jiu yu shi wu zong he fa	1
+研究途径	yan jiu tu jing	1
+确定给付制	que ding ji fu zhi	1
+示威民主	shi wei min zhu	1
+社会交换	she hui jiao huan	1
+社会剩余	she hui sheng yu	1
+社会困境	she hui kun jing	1
+社会型企业	she hui xing qi ye	1
+社会多元主义	she hui duo yuan zhu yi	1
+社会学制度论	she hui xue zhi du lun	1
+社会实验法	she hui shi yan fa	1
+社会实验途径	she hui shi yan tu jing	1
+社会审计途径	she hui shen ji tu jing	1
+社会影响评估	she hui ying xiang ping gu	1
+社会技术系统	she hui ji shu xi tong	1
+社会折现率	she hui zhe xian lv	1
+社会指针	she hui zhi zhen	1
+社会操控系统	she hui cao kong xi tong	1
+社会政治典范	she hui zheng zhi dian fan	1
+社会民主政府	she hui min zhu zheng fu	1
+社会照护	she hui zhao hu	1
+社会理性	she hui li xing	1
+社会系统会计途径	she hui xi tong kuai ji tu jing	1
+社会统合主义	she hui tong he zhu yi	1
+社会行销	she hui xing xiao	1
+社会衡平	she hui heng ping	1
+社会课责	she hui ke ze	1
+社区公民	she qu gong min	1
+社区公民治理模式	she qu gong min zhi li mo shi	1
+社区发展综合补助款	she qu fa zhan zong he bu zhu kuan	1
+社区型政府	she qu xing zheng fu	1
+社区实务工作者	she qu shi wu gong zuo zhe	1
+社区授权赋能	she qu shou quan fu neng	1
+社区认同	she qu ren tong	1
+社区责任	she qu ze ren	1
+社群治理	she qun zhi li	1
+神权政体	shen quan zheng ti	1
+福利自选计划	fu li zi xuan ji hua	1
+离职金	li zhi jin	1
+私有电子市集	si you dian zi shi ji	1
+私有财	si you cai	1
+私益团体	si yi tuan ti	1
+私部门	si bu men	1
+种族多样性	zhong zu duo yang xing	1
+科学管理学派	ke xue guan li xue pai	1
+科层式组织	ke ceng shi zu zhi	1
+科技评量	ke ji ping liang	1
+科际分析法	ke ji fen xi fa	1
+科际团队评量	ke ji tuan dui ping liang	1
+秘密策略	mi mi ce lve	1
+移位效果	yi wei xiao guo	1
+移转价格	yi zhuan jia ge	1
+移转性支出	yi zhuan xing zhi chu	1
+程序化决策	cheng xu hua jue ce	1
+税基侵蚀	shui ji qin shi	1
+税基共用	shui ji gong yong	1
+税式支出	shui shi zhi chu	1
+税收分享	shui shou fen xiang	1
+税收划分	shui shou hua fen	1
+税收的利益原则	shui shou de li yi yuan ze	1
+税源分割	shui yuan fen ge	1
+税课收入	shui ke shou ru	1
+空洞化国家	kong dong hua guo jia	1
+空间理论	kong jian li lun	1
+立意抽样法	li yi chou yang fa	1
+立法否决	li fa fou jue	1
+竞争型政府	jing zheng xing zheng fu	1
+竞争式联邦主义	jing zheng shi lian bang zhu yi	1
+竞争性互赖	jing zheng xing hu lai	1
+符号专家	fu hao zhuan jia	1
+第一代评估	di yi dai ping gu	1
+第一代运行研究	di yi dai yun xing yan jiu	1
+第一印象错误	di yi yin xiang cuo wu	1
+第一类型错误	di yi lei xing cuo wu	1
+第一类型问题	di yi lei xing wen ti	1
+第一线行政人员	di yi xian xing zheng ren yuan	1
+第三代评估	di san dai ping gu	1
+第三代运行研究	di san dai yun xing yan jiu	1
+第三波文明	di san bo wen ming	1
+第三类型错误	di san lei xing cuo wu	1
+第三类型问题	di san lei xing wen ti	1
+第三者干预法	di san zhe gan yu fa	1
+第三者运行	di san zhe yun xing	1
+第三部门组织	di san bu men zu zhi	1
+第二代评估	di er dai ping gu	1
+第二代运行研究	di er dai yun xing yan jiu	1
+第二类型错误	di er lei xing cuo wu	1
+第二类型问题	di er lei xing wen ti	1
+第四代评估	di si dai ping gu	1
+第四类型错误	di si lei xing cuo wu	1
+第四类型问题	di si lei xing wen ti	1
+等值变量	deng zhi bian liang	1
+策略伙伴	ce lve huo ban	1
+策略信息系统	ce lve xin xi xi tong	1
+策略性人力资源管理	ce lve xing ren li zi yuan guan li	1
+策略议题	ce lve yi ti	1
+策略领导	ce lve ling dao	1
+签约外包	qian yue wai bao	1
+简易选择模式	jian yi xuan ze mo shi	1
+管制困境	guan zhi kun jing	1
+管制委员会	guan zhi wei yuan hui	1
+管制式委外	guan zhi shi wei wai	1
+管制性行动	guan zhi xing xing dong	1
+管制性诱因	guan zhi xing you yin	1
+管制税	guan zhi shui	1
+管制管理	guan zhi guan li	1
+管制评鉴	guan zhi ping jian	1
+管理主义国家	guan li zhu yi guo jia	1
+管理人才库	guan li ren cai ku	1
+管理人才接续计划	guan li ren cai jie xu ji hua	1
+管理型态	guan li xing tai	1
+管理型竞争	guan li xing jing zheng	1
+管理弹性	guan li tan xing	1
+管理格状	guan li ge zhuang	1
+管理格道	guan li ge dao	1
+管理焦虑	guan li jiao lv	1
+管理菁英	guan li jing ying	1
+管理革命	guan li ge ming	1
+管辖权间管理	guan xia quan jian guan li	1
+篮中测验	lan zhong ce yan	1
+类别分析法	lei bie fen xi fa	1
+类别式论证	lei bie shi lun zheng	1
+类别标签	lei bie biao qian	1
+类别补助款	lei bie bu zhu kuan	1
+类我效果	lei wo xiao guo	1
+类推性	lei tui xing	1
+精算式联邦主义	jing suan shi lian bang zhu yi	1
+系统发展生命周期	xi tong fa zhan sheng ming zhou qi	1
+系统性实验	xi tong xing shi yan	1
+系统议程	xi tong yi cheng	1
+紧急处分权	jin ji chu fen quan	1
+累退制	lei tui zhi	1
+繁文褥节	fan wen ru jie	1
+纪登斯	ji deng si	1
+纯公共财	chun gong gong cai	1
+纯经济利益	chun jing ji li yi	1
+纳许均衡	na xu jun heng	1
+纵贯数据搜集法	zong guan shu ju sou ji fa	1
+纵贯研究途径	zong guan yan jiu tu jing	1
+线性趋势估计	xian xing qu shi gu ji	1
+组成指针	zu cheng zhi zhen	1
+组织人本主义	zu zhi ren ben zhu yi	1
+组织公民性	zu zhi gong min xing	1
+组织冲突	zu zhi chong tu	1
+组织动态	zu zhi dong tai	1
+组织化混乱	zu zhi hua hun luan	1
+组织失灵	zu zhi shi ling	1
+组织形构	zu zhi xing gou	1
+组织心理学	zu zhi xin li xue	1
+组织惰性	zu zhi duo xing	1
+组织授权赋能	zu zhi shou quan fu neng	1
+组织替换图	zu zhi ti huan tu	1
+组织气候	zu zhi qi hou	1
+组织生命周期	zu zhi sheng ming zhou qi	1
+组织生态系统	zu zhi sheng tai xi tong	1
+组织硬化症	zu zhi ying hua zheng	1
+组织累赘	zu zhi lei zhui	1
+组织职位图	zu zhi zhi wei tu	1
+组织衰退	zu zhi shuai tui	1
+组织间依赖	zu zhi jian yi lai	1
+组织间政治	zu zhi jian zheng zhi	1
+组织防卫机制	zu zhi fang wei ji zhi	1
+组织集成	zu zhi ji cheng	1
+组织领域	zu zhi ling yu	1
+经济化约论	jing ji hua yue lun	1
+经济合作暨发展组织	jing ji he zuo ji fa zhan zu zhi	1
+经济指针	jing ji zhi zhen	1
+经济理性主义	jing ji li xing zhu yi	1
+经费监测	jing fei jian ce	1
+经验保守主义	jing yan bao shou zhu yi	1
+经验性政策研究	jing yan xing zheng ce yan jiu	1
+结构主义本体论	jie gou zhu yi ben ti lun	1
+结构功能途径	jie gou gong neng tu jing	1
+结构合成论	jie gou he cheng lun	1
+结构惰性	jie gou duo xing	1
+结构缺失征后群	jie gou que shi zheng hou qun	1
+结果导向工作描述	jie guo dao xiang gong zuo miao shu	1
+绕射模式	rao she mo shi	1
+绕道策略	rao dao ce lve	1
+统合主义	tong he zhu yi	1
+统合分析	tong he fen xi	1
+统合多元主义	tong he duo yuan zhu yi	1
+统治心态	tong zhi xin tai	1
+统计分析法	tong ji fen xi fa	1
+统计因果分析	tong ji yin guo fen xi	1
+统计式论证	tong ji shi lun zheng	1
+绩效契约	ji xiao qi yue	1
+绩效导向机制	ji xiao dao xiang ji zhi	1
+绩效导向组织	ji xiao dao xiang zu zhi	1
+绩效待遇制	ji xiao dai yu zhi	1
+绩效指针	ji xiao zhi zhen	1
+绩效管理奖励制度	ji xiao guan li jiang li zhi du	1
+绩效组织	ji xiao zu zhi	1
+绩效薪	ji xiao xin	1
+绩效评等制	ji xiao ping deng zhi	1
+绩效评鉴	ji xiao ping jian	1
+绩效赤字	ji xiao chi zi	1
+绩效预算制度	ji xiao yu suan zhi du	1
+续病假	xu bing jia	1
+续阶计划	xu jie ji hua	1
+综合策略	zong he ce lve	1
+综合补助款	zong he bu zhu kuan	1
+绿色国民生产毛额	lv se guo min sheng chan mao e	1
+网站品质指针	wang zhan pin zhi zhi zhen	1
+网络型组织	wang luo xing zu zhi	1
+网络政府	wang luo zheng fu	1
+网络服务定义语言	wang luo fu wu ding yi yu yan	1
+网络行销	wang luo xing xiao	1
+罗圣朋	luo sheng peng	1
+罗斯标准	luo si biao zhun	1
+罚款及赔偿收入	fa kuan ji pei chang shou ru	1
+美国一般俸表	mei guo yi ban feng biao	1
+美国人事协会	mei guo ren shi xie hui	1
+美国人事管理局	mei guo ren shi guan li ju	1
+美国企业研究所	mei guo qi ye yan jiu suo	1
+美国住宅与都市发展部	mei guo zhu zhai yu du shi fa zhan bu	1
+美国信息自由法	mei guo xin xi zi you fa	1
+美国全国绩效评估	mei guo quan guo ji xiao ping gu	1
+美国公共行政学会	mei guo gong gong xing zheng xue hui	1
+美国公平劳工标准法	mei guo gong ping lao gong biao zhun fa	1
+美国功绩制保护委员会	mei guo gong ji zhi bao hu wei yuan hui	1
+美国劳动统计局	mei guo lao dong tong ji ju	1
+美国医疗照护措施	mei guo yi liao zhao hu cuo shi	1
+美国医疗补助措施	mei guo yi liao bu zhu cuo shi	1
+美国卫生与人群服务部	mei guo wei sheng yu ren qun fu wu bu	1
+美国国会会计总署	mei guo guo hui kuai ji zong shu	1
+美国国会政府课责总署	mei guo guo hui zheng fu ke ze zong shu	1
+美国国会研究处	mei guo guo hui yan jiu chu	1
+美国国会预算局	mei guo guo hui yu suan ju	1
+美国国家公共行政学院	mei guo guo jia gong gong xing zheng xue yuan	1
+美国国情咨文	mei guo guo qing zi wen	1
+美国外交关系协会	mei guo wai jiao guan xi xie hui	1
+美国就业年龄歧视法	mei guo jiu ye nian ling qi shi fa	1
+美国州际商务委员会	mei guo zhou ji shang wu wei yuan hui	1
+美国平等就业机会法	mei guo ping deng jiu ye ji hui fa	1
+美国平等薪资法	mei guo ping deng xin zi fa	1
+美国平衡预算再加强法	mei guo ping heng yu suan zai jia qiang fa	1
+美国怀孕歧视法	mei guo huai yun qi shi fa	1
+美国总务署	mei guo zong wu shu	1
+美国技术评量局	mei guo ji shu ping liang ju	1
+美国揭弊者保护法	mei guo jie bi zhe bao hu fa	1
+美国政府伦理局	mei guo zheng fu lun li ju	1
+美国政府公务员联盟	mei guo zheng fu gong wu yuan lian meng	1
+美国政府绩效与成果法	mei guo zheng fu ji xiao yu cheng guo fa	1
+美国文官改革法	mei guo wen guan gai ge fa	1
+美国民权法	mei guo min quan fa	1
+美国等薪法	mei guo deng xin fa	1
+美国管理学会	mei guo guan li xue hui	1
+美国管理预算局	mei guo guan li yu suan ju	1
+美国紧急灾难管理署	mei guo jin ji zai nan guan li shu	1
+美国经济顾问委员会	mei guo jing ji gu wen wei yuan hui	1
+美国职业复置法	mei guo zhi ye fu zhi fa	1
+美国职业安全与健康局	mei guo zhi ye an quan yu jian kang ju	1
+美国联邦人事管理手册	mei guo lian bang ren shi guan li shou ce	1
+美国联邦公务员等薪法	mei guo lian bang gong wu yuan deng xin fa	1
+美国联邦公务员联盟	mei guo lian bang gong wu yuan lian meng	1
+美国联邦劳动关系署	mei guo lian bang lao dong guan xi shu	1
+美国联邦工资制	mei guo lian bang gong zi zhi	1
+美国联邦工资改革法	mei guo lian bang gong zi gai ge fa	1
+美国联邦政府公报	mei guo lian bang zheng fu gong bao	1
+美国联邦民航局	mei guo lian bang min hang ju	1
+美国联邦调解斡旋署	mei guo lian bang tiao jie wo xuan shu	1
+美国联邦贸易委员会	mei guo lian bang mao yi wei yuan hui	1
+美国胡佛委员会	mei guo hu fo wei yuan hui	1
+美国葛雷斯委员会	mei guo ge lei si wei yuan hui	1
+美国身心障碍法	mei guo shen xin zhang ai fa	1
+美国预算强制法	mei guo yu suan qiang zhi fa	1
+美国食品药物管理局	mei guo shi pin yao wu guan li ju	1
+美国高尔委员会	mei guo gao er wei yuan hui	1
+群众社会	qun zhong she hui	1
+群聚抽样法	qun ju chou yang fa	1
+群聚预测	qun ju yu ce	1
+老人社会	lao ren she hui	1
+老年照顾	lao nian zhao gu	1
+考福曼	kao fu man	1
+职业病态	zhi ye bing tai	1
+职位分类法	zhi wei fen lei fa	1
+职位制	zhi wei zhi	1
+职位取向	zhi wei qu xiang	1
+职位数据	zhi wei shu ju	1
+职位权力	zhi wei quan li	1
+职位编制表	zhi wei bian zhi biao	1
+职前筛检	zhi qian shai jian	1
+职外训练	zhi wai xun lian	1
+职等带	zhi deng dai	1
+职等爬升	zhi deng pa sheng	1
+职缺公告	zhi que gong gao	1
+职缺竞争	zhi que jing zheng	1
+职能分化	zhi neng fen hua	1
+职能落差	zhi neng luo cha	1
+职能说明书	zhi neng shuo ming shu	1
+职责配置	zhi ze pei zhi	1
+联合服务网络	lian he fu wu wang luo	1
+联盟策略	lian meng ce lve	1
+联邦主义	lian bang zhu yi	1
+联邦准备制度	lian bang zhun bei zhi du	1
+聚合型组织图	ju he xing zu zhi tu	1
+聚合论	ju he lun	1
+聚焦策略	ju jiao ce lve	1
+肉桶立法	rou tong li fa	1
+自主程度	zi zhu cheng du	1
+自动退休	zi dong tui xiu	1
+自变项	zi bian xiang	1
+自我创生	zi wo chuang sheng	1
+自我实现预言	zi wo shi xian yu yan	1
+自我毁灭预言	zi wo hui mie yu yan	1
+自我管制政策	zi wo guan zhi zheng ce	1
+自我组织团队	zi wo zu zhi tuan dui	1
+自我评估组织	zi wo ping gu zu zhi	1
+自治税捐收入	zi zhi shui juan shou ru	1
+自治规则	zi zhi gui ze	1
+自然主义观点	zi ran zhu yi guan dian	1
+自然独占	zi ran du zhan	1
+自由型组织	zi you xing zu zhi	1
+自由式民主	zi you shi min zhu	1
+自由派政策	zi you pai zheng ce	1
+自由财	zi you cai	1
+良好结构问题	liang hao jie gou wen ti	1
+艾尔莫	ai er mo	1
+节流共享	jie liu gong xiang	1
+芮普利	rui pu li	1
+英国伊布斯报告书	ying guo yi bu si bao gao shu	1
+英国公共服务及科学局	ying guo gong gong fu wu ji ke xue ju	1
+英国国家健保局	ying guo guo jia jian bao ju	1
+英国财务管理计划	ying guo cai wu guan li ji hua	1
+英国首相内阁办公室	ying guo shou xiang nei ge ban gong shi	1
+范米特	fan mi te	1
+草根运动	cao gen yun dong	1
+菁英主义	jing ying zhu yi	1
+菁英理论	jing ying li lun	1
+营运目标	ying yun mu biao	1
+萨瓦斯	sa wa si	1
+葛兰毕耶斯基	ge lan bi ye si ji	1
+葛拉汉	ge la han	1
+蒲莱斯	pu lai si	1
+薪资宽带	xin zi kuan dai	1
+薪资相比性	xin zi xiang bi xing	1
+薪资税	xin zi shui	1
+薪资衡平	xin zi heng ping	1
+虚伪诠释	xu wei quan shi	1
+虚假意识	xu jia yi shi	1
+虚拟团队组织	xu ni tuan dui zu zhi	1
+虚拟国家	xu ni guo jia	1
+虚拟网络组织	xu ni wang luo zu zhi	1
+虚拟顾客	xu ni gu ke	1
+蛛网图	zhu wang tu	1
+融合过程	rong he guo cheng	1
+行为学派	xing wei xue pai	1
+行为定锚评等量表法	xing wei ding mao ping deng liang biao fa	1
+行为意图	xing wei yi tu	1
+行为研究法	xing wei yan jiu fa	1
+行为研究途径	xing wei yan jiu tu jing	1
+行为观察量表法	xing wei guan cha liang biao fa	1
+行为途径	xing wei tu jing	1
+行动中反思	xing dong zhong fan si	1
+行动义务论	xing dong yi wu lun	1
+行动功利主义论	xing dong gong li zhu yi lun	1
+行动政府	xing dong zheng fu	1
+行动理论	xing dong li lun	1
+行动理论途径	xing dong li lun tu jing	1
+行动科学	xing dong ke xue	1
+行家影响评估	hang jia ying xiang ping gu	1
+行家评估	hang jia ping gu	1
+行政七项功能	xing zheng qi xiang gong neng	1
+行政中立	xing zheng zhong li	1
+行政伦理	xing zheng lun li	1
+行政傲慢	xing zheng ao man	1
+行政决策理论	xing zheng jue ce li lun	1
+行政创新	xing zheng chuang xin	1
+行政原则	xing zheng yuan ze	1
+行政发展	xing zheng fa zhan	1
+行政可行性	xing zheng ke xing xing	1
+行政国	xing zheng guo	1
+行政失灵	xing zheng shi ling	1
+行政官僚制	xing zheng guan liao zhi	1
+行政实务论者	xing zheng shi wu lun zhe	1
+行政性能	xing zheng xing neng	1
+行政惰性	xing zheng duo xing	1
+行政日志	xing zheng ri zhi	1
+行政机制	xing zheng ji zhi	1
+行政机器	xing zheng ji qi	1
+行政正义	xing zheng zheng yi	1
+行政法官	xing zheng fa guan	1
+行政法庭	xing zheng fa ting	1
+行政法规制订	xing zheng fa gui zhi ding	1
+行政王国主义	xing zheng wang guo zhu yi	1
+行政理性论者	xing zheng li xing lun zhe	1
+行政理想论者	xing zheng li xiang lun zhe	1
+行政生产力	xing zheng sheng chan li	1
+行政监察官	xing zheng jian cha guan	1
+行政神话	xing zheng shen hua	1
+行政科学	xing zheng ke xue	1
+行政科学季刊	xing zheng ke xue ji kan	1
+行政管理学派	xing zheng guan li xue pai	1
+行政统治	xing zheng tong zhi	1
+行政绩效	xing zheng ji xiao	1
+行政自我管制	xing zheng zi wo guan zhi	1
+行政裁量	xing zheng cai liang	1
+行政谚语	xing zheng yan yu	1
+行政距离	xing zheng ju li	1
+行政运作力	xing zheng yun zuo li	1
+行政迷思	xing zheng mi si	1
+行政通才	xing zheng tong cai	1
+行政逻辑	xing zheng luo ji	1
+行政重组	xing zheng chong zu	1
+行政陈报关系	xing zheng chen bao guan xi	1
+行政革新	xing zheng ge xin	1
+行贿指数	xing hui zhi shu	1
+衡平标准	heng ping biao zhun	1
+衡平理论	heng ping li lun	1
+补充性失业福利	bu chong xing shi ye fu li	1
+补充性薪资福利	bu chong xing xin zi fu li	1
+补助及协助收入	bu zhu ji xie zhu shou ru	1
+补贴措施	bu tie cuo shi	1
+表列法	biao lie fa	1
+衰退曲线	shuai tui qu xian	1
+袋中否决	dai zhong fou jue	1
+裁量性利益	cai liang xing li yi	1
+褓母国家	bao mu guo jia	1
+西敏式改革模式	xi min shi gai ge mo shi	1
+西敏式政治制度	xi min shi zheng zhi zhi du	1
+规范伦理	gui fan lun li	1
+规范力	gui fan li	1
+规范同形主义	gui fan tong xing zhu yi	1
+规范性政策分析	gui fan xing zheng ce fen xi	1
+规范性未来	gui fan xing wei lai	1
+规范性组织	gui fan xing zu zhi	1
+规范性需要	gui fan xing xu yao	1
+规范的最适模式	gui fan de zui shi mo shi	1
+规范的模式	gui fan de mo shi	1
+规范经济学	gui fan jing ji xue	1
+解冻文化	jie dong wen hua	1
+解放管理	jie fang guan li	1
+解释式论证	jie shi shi lun zheng	1
+触媒式领导	chu mei shi ling dao	1
+詹尼士	zhan ni shi	1
+警示绩效指针	jing shi ji xiao zhi zhen	1
+计划预算制度	ji hua yu suan zhi du	1
+认同危机	ren tong wei ji	1
+认知图	ren zhi tu	1
+认知型态多样性	ren zhi xing tai duo yang xing	1
+认知旨趣	ren zhi zhi qu	1
+认知途径	ren zhi tu jing	1
+训练与发展	xun lian yu fa zhan	1
+训练有素的无能	xun lian you su de wu neng	1
+训练策略模式	xun lian ce lve mo shi	1
+训练设计	xun lian she ji	1
+训练需求	xun lian xu qiu	1
+议价理论	yi jia li lun	1
+议会主权	yi hui zhu quan	1
+议会制政府	yi hui zhi zheng fu	1
+议会制民主	yi hui zhi min zhu	1
+议会经理人制	yi hui jing li ren zhi	1
+议程操纵	yi cheng cao zong	1
+议题倡导者	yi ti chang dao zhe	1
+议题管理	yi ti guan li	1
+议题网络	yi ti wang luo	1
+论件计酬制	lun jian ji chou zhi	1
+论证图像	lun zheng tu xiang	1
+访问法	fang wen fa	1
+评估性政策分析	ping gu xing zheng ce fen xi	1
+评等技术	ping deng ji shu	1
+评鉴中心法	ping jian zhong xin fa	1
+诊治性政策分析	zhen zhi xing zheng ce fen xi	1
+诠释理论	quan shi li lun	1
+诠释论	quan shi lun	1
+语意网	yu yi wang	1
+诱因体	you yin ti	1
+诱因制度	you yin zhi du	1
+诱因基础结构	you yin ji chu jie gou	1
+诱因契约	you yin qi yue	1
+诱因机制	you yin ji zhi	1
+诱因管制	you yin guan zhi	1
+课责管理	ke ze guan li	1
+谈论式民主	tan lun shi min zhu	1
+象征性政策	xiang zheng xing zheng ce	1
+负向回路	fu xiang hui lu	1
+负所得税	fu suo de shui	1
+负面标竿	fu mian biao gan	1
+财务揭露	cai wu jie lu	1
+财务行政	cai wu xing zheng	1
+财政幻觉	cai zheng huan jue	1
+财政特权	cai zheng te quan	1
+财政联邦主义	cai zheng lian bang zhu yi	1
+财阀政治	cai fa zheng zhi	1
+责任层次	ze ren ceng ci	1
+责任指派	ze ren zhi pai	1
+货币估价	huo bi gu jia	1
+质化方法	zhi hua fang fa	1
+质化研究途径	zhi hua yan jiu tu jing	1
+贪腐印象指数	tan fu yin xiang zhi shu	1
+购买力指数	gou mai li zhi shu	1
+资产阶级意识型态	zi chan jie ji yi shi xing tai	1
+资产风险分类	zi chan feng xian fen lei	1
+资本主义市场制度	zi ben zhu yi shi chang zhi du	1
+资本门预算编制	zi ben men yu suan bian zhi	1
+资源会计	zi yuan kuai ji	1
+资源基础理论	zi yuan ji chu li lun	1
+赋税改革	fu shui gai ge	1
+赋税政策	fu shui zheng ce	1
+赛局理论	sai ju li lun	1
+赞助效果	zan zhu xiao guo	1
+赡徇制	shan xun zhi	1
+走动式管理	zou dong shi guan li	1
+超国家结构	chao guo jia jie gou	1
+超越派阀党团	chao yue pai fa dang tuan	1
+超越自利	chao yue zi li	1
+超链接组织	chao lian jie zu zhi	1
+超额负担	chao e fu dan	1
+趋中倾向	qu zhong qing xiang	1
+趋势外推法	qu shi wai tui fa	1
+趋避冲突	qu bi chong tu	1
+跨功能团队	kua gong neng tuan dui	1
+跨域治理	kua yu zhi li	1
+跨域管理	kua yu guan li	1
+跨政府网络	kua zheng fu wang luo	1
+跨界管理	kua jie guan li	1
+路径分析法	lu jing fen xi fa	1
+身心障碍员工	shen xin zhang ai yuan gong	1
+转换型领导	zhuan huan xing ling dao	1
+转送函	zhuan song han	1
+软件再造工程	ruan jian zai zao gong cheng	1
+较佳开始项目	jiao jia kai shi xiang mu	1
+辅助机关	fu zhu ji guan	1
+辩证性对话	bian zheng xing dui hua	1
+辩证性思考	bian zheng xing si kao	1
+边尼斯	bian ni si	1
+边际效用理论	bian ji xiao yong li lun	1
+边际替代率	bian ji ti dai lv	1
+过失性推荐	guo shi xing tui jian	1
+过失性留用	guo shi xing liu yong	1
+过失性雇用	guo shi xing gu yong	1
+过度倡导陷阱	guo du chang dao xian jing	1
+过渡政权	guo du zheng quan	1
+过程导向评估	guo cheng dao xiang ping gu	1
+过程评估	guo cheng ping gu	1
+迈尔斯定律	mai er si ding lv	1
+运行力研究	yun xing li yan jiu	1
+运行性政署	yun xing xing zheng shu	1
+运行摘要	yun xing zhai yao	1
+运行机关	yun xing ji guan	1
+近期谬误	jin qi miu wu	1
+进度追踪系统	jin du zhui zong xi tong	1
+进步时期	jin bu shi qi	1
+进程性模式	jin cheng xing mo shi	1
+连续性增强	lian xu xing zeng qiang	1
+连针人	lian zhen ren	1
+迟滞策略	chi zhi ce lve	1
+迪里昂	di li ang	1
+迪隆法则	di long fa ze	1
+迷你政府	mi ni zheng fu	1
+退休抚恤基金	tui xiu fu xu ji jin	1
+退休效果	tui xiu xiao guo	1
+退休补偿金	tui xiu bu chang jin	1
+退休金基数	tui xiu jin ji shu	1
+适应与维持机制	shi ying yu wei chi ji zhi	1
+适当性标准	shi dang xing biao zhun	1
+选区关系	xuan qu guan xi	1
+选区划分	xuan qu hua fen	1
+选择的复杂模式	xuan ze de fu za mo shi	1
+选择题技术	xuan ze ti ji shu	1
+递减主义	di jian zhu yi	1
+递延现金	di yan xian jin	1
+递移选择	di yi xuan ze	1
+途径目标理论	tu jing mu biao li lun	1
+通则化	tong ze hua	1
+通则性	tong ze xing	1
+通路规划管理	tong lu gui hua guan li	1
+造假行为	zao jia xing wei	1
+逻辑实证论	luo ji shi zheng lun	1
+遇缺不补	yu que bu bu	1
+道德主义观点	dao de zhu yi guan dian	1
+道德惩罚	dao de cheng fa	1
+道德承诺	dao de cheng nuo	1
+道德相对主义	dao de xiang dui zhu yi	1
+道德领导	dao de ling dao	1
+遗产效果	yi chan xiao guo	1
+遗憾最少决策原则	yi han zui shao jue ce yuan ze	1
+那格尔	na ge er	1
+邦联制	bang lian zhi	1
+邻避情结	lin bi qing jie	1
+部分时间任用制	bu fen shi jian ren yong zhi	1
+部落主义	bu luo zhu yi	1
+部长课责	bu zhang ke ze	1
+部长责任	bu zhang ze ren	1
+部门主义	bu men zhu yi	1
+都市研究	du shi yan jiu	1
+配对比较法	pei dui bi jiao fa	1
+酢浆草组织	cu jiang cao zu zhi	1
+采购生命周期	cai gou sheng ming zhou qi	1
+采购规划	cai gou gui hua	1
+里约高峰会	li yue gao feng hui	1
+重分配利益	chong fen pei li yi	1
+重分配政策	chong fen pei zheng ce	1
+重构逻辑	chong gou luo ji	1
+量化研究途径	liang hua yan jiu tu jing	1
+钟摆理论	zhong bai li lun	1
+链接者	lian jie zhe	1
+长程规划	chang cheng gui hua	1
+门槛分析	men kan fen xi	1
+闭锁效果	bi suo xiao guo	1
+问题建构	wen ti jian gou	1
+问题建构方法	wen ti jian gou fang fa	1
+问题感知	wen ti gan zhi	1
+问题找寻	wen ti zhao xun	1
+问题搜索	wen ti sou suo	1
+问题界定	wen ti jie ding	1
+问题解决途径	wen ti jie jue tu jing	1
+问题认定	wen ti ren ding	1
+问题详述	wen ti xiang shu	1
+间接民主	jian jie min zhu	1
+间接补贴	jian jie bu tie	1
+阳光法律	yang guang fa lv	1
+阶级解体	jie ji jie ti	1
+阿吉瑞斯	a ji rui si	1
+附属单位预算	fu shu dan wei yu suan	1
+陈述性知识	chen shu xing zhi shi	1
+限制树	xian zhi shu	1
+随收随付制	sui shou sui fu zhi	1
+随机创新	sui ji chuang xin	1
+隐含性契约	yin han xing qi yue	1
+隐性政府	yin xing zheng fu	1
+雄辩式领导	xiong bian shi ling dao	1
+雄辩策略	xiong bian ce lve	1
+集中甄补	ji zhong zhen bu	1
+集中遴选	ji zhong lin xuan	1
+集体理性	ji ti li xing	1
+集体财	ji ti cai	1
+集合思考	ji he si kao	1
+集成型政府	ji cheng xing zheng fu	1
+集成式政府	ji cheng shi zheng fu	1
+集成式政策分析	ji cheng shi zheng ce fen xi	1
+集成运行模式	ji cheng yun xing mo shi	1
+集权式联邦主义	ji quan shi lian bang zhu yi	1
+雇用管理	gu yong guan li	1
+零和赛局型政策	ling he sai ju xing zheng ce	1
+零基预算制度	ling ji yu suan zhi du	1
+需求人口	xu qiu ren kou	1
+需求的价格弹性	xu qiu de jia ge tan xing	1
+需求面政策	xu qiu mian zheng ce	1
+需要人口	xu yao ren kou	1
+需要层级论	xu yao ceng ji lun	1
+需要评量	xu yao ping liang	1
+静坐运动	jing zuo yun dong	1
+非例行性技术	fei li xing xing ji shu	1
+非实质支出	fei shi zhi zhi chu	1
+非实质收入	fei shi zhi shou ru	1
+非排他性	fei pai ta xing	1
+非正式沟通	fei zheng shi gou tong	1
+非正式结构	fei zheng shi jie gou	1
+非正式谬误	fei zheng shi miu wu	1
+非目的性标准	fei mu di xing biao zhun	1
+非移转性支出	fei yi zhuan xing zhi chu	1
+非程序化决策	fei cheng xu hua jue ce	1
+非线性思考	fei xian xing si kao	1
+非部门的机制	fei bu men de ji zhi	1
+非零和赛局型政策	fei ling he sai ju xing zheng ce	1
+革新谚语	ge xin yan yu	1
+项目管理知识体系	xiang mu guan li zhi shi ti xi	1
+项目补助款	xiang mu bu zhu kuan	1
+顺服审计	shun fu shen ji	1
+顾客对企业	gu ke dui qi ye	1
+顾客对顾客	gu ke dui gu ke	1
+顾客导向政府	gu ke dao xiang zheng fu	1
+顾客导向组织	gu ke dao xiang zu zhi	1
+顾客效果	gu ke xiao guo	1
+顾客满意指针	gu ke man yi zhi zhen	1
+顾客留住	gu ke liu zhu	1
+顾客策略	gu ke ce lve	1
+顾客维系	gu ke wei xi	1
+顾客获取	gu ke huo qu	1
+顾赛尔	gu sai er	1
+顾问会议	gu wen hui yi	1
+预伙伴协力关系	yu huo ban xie li guan xi	1
+预应式安全回应	yu ying shi an quan hui ying	1
+预承诺	yu cheng nuo	1
+预期效用	yu qi xiao yong	1
+预期效用理论	yu qi xiao yong li lun	1
+预算保留基础	yu suan bao liu ji chu	1
+预算内赤字	yu suan nei chi zi	1
+预算周期	yu suan zhou qi	1
+预算外支出	yu suan wai zhi chu	1
+预算外赤字	yu suan wai chi zi	1
+预算底线	yu suan di xian	1
+预算截留	yu suan jie liu	1
+预算改革	yu suan gai ge	1
+预算政策	yu suan zheng ce	1
+预算极大化	yu suan ji da hua	1
+预算核准	yu suan he zhun	1
+预算滞延	yu suan zhi yan	1
+预算筹编	yu suan chou bian	1
+预算运行	yu suan yun xing	1
+预计性政策分析	yu ji xing zheng ce fen xi	1
+领先指针	ling xian zhi zhen	1
+领导型态	ling dao xing tai	1
+领导训练	ling dao xun lian	1
+领袖特质	ling xiu te zhi	1
+风险人口	feng xian ren kou	1
+风险趋避	feng xian qu bi	1
+马克斯主义	ma ke si zhu yi	1
+马克瑞	ma ke rui	1
+马斯娄	ma si lou	1
+驳斥理由	bo chi li you	1
+高架式组织	gao jia shi zu zhi	1
+高端官员影响评估	gao duan guan yuan ying xiang ping gu	1
+高端的自由主义	gao duan di zi you zhu yi	1
+高端管理	gao duan guan li	1
+高端管理团队	gao duan guan li tuan dui	1
+高端管理职位	gao duan guan li zhi wei	1
+高级主管制	gao ji zhu guan zhi	1
+高级文官	gao ji wen guan	1
+高级文官团	gao ji wen guan tuan	1
+高绩效组织	gao ji xiao zu zhi	1
+高龄化社会	gao ling hua she hui	1
+魅力型主导	mei li xing zhu dao	1
+魅力型权威	mei li xing quan wei	1
+魅力型领导	mei li xing ling dao	1
+麦克葛瑞格	mai ke ge rui ge	1
+黑箱技术	hei xiang ji shu	1

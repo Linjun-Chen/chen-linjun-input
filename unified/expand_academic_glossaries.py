@@ -1,6 +1,6 @@
 #!/usr/bin/env python3
 # SPDX-License-Identifier: GPL-3.0-or-later
-"""Generate additional science and engineering terms from pinned NAER open glossaries."""
+"""Generate additional academic terms from pinned NAER open glossaries."""
 
 from argparse import ArgumentParser
 from collections import Counter, defaultdict
@@ -70,11 +70,34 @@ ENGINEERING_SOURCES = (
 )
 
 
+REFERENCE_SOURCES = (
+    Glossary("management", 15440, "國家教育研究院-管理學學術名詞", "naer-management.csv",
+             "2f323ca6b4cf2a5a83dc01b1b044551c809e73f2f025858fd0b69c7b99e2bf4d", MAINLAND),
+    Glossary("geography", 15271, "國家教育研究院-兩岸對照名詞-地理學學術名詞", "naer-geography-cn.csv",
+             "951b7a5889cdeb9f7344db140c7f0aa44b119809d0241d639bcbadad65b29b8b", MAINLAND),
+    Glossary("geology", 15272, "國家教育研究院-兩岸對照名詞-地質學學術名詞", "naer-geology-cn.csv",
+             "08aeaa3fab3b8700013aa2d4bab1e0426c3c18f43c3dd892ded63bc90e57f1de", MAINLAND),
+    Glossary("accounting", 15404, "國家教育研究院-會計學學術名詞", "naer-accounting.csv",
+             "46eaea4143811919253f94cd86062dcd49a9376bbe8ee85ac8c514a5d00a9869", CHINESE),
+    Glossary("administration", 15262, "國家教育研究院-行政學學術名詞", "naer-administration.csv",
+             "8faf844b2393fbb27f432a8a5df8e4194c6e64c8a0c7754b0a6242a7b2e4f05b", CHINESE),
+    Glossary("astronomy", 15166, "國家教育研究院-天文學學術名詞", "naer-astronomy.csv",
+             "d25406ed93f8c8e9d07b7073904d882c87f5d833d62fd970e5c4faab7c6eebd7", CHINESE),
+    Glossary("geography", 15251, "國家教育研究院-地理學學術名詞", "naer-geography.csv",
+             "db6c3c22a2fe0547d35b4748b208d0889f8e8b2945a4b95738212c744192c51b", CHINESE),
+    Glossary("geology", 15255, "國家教育研究院-地質學學術名詞", "naer-geology.csv",
+             "46ec9b2b4540e4999a14a62a7e27fbadad4f9b65f4e8ae08b8076c26a0485dc2", CHINESE),
+    Glossary("scientists", 15216, "國家教育研究院-生命科學名詞-科學家譯名", "naer-scientists.csv",
+             "9031d2025e6212e3511034a48d6dc9cfaaccb8f3b48f47d1bd77f6c72ac569ea", CHINESE),
+)
+
+
 class Batch(NamedTuple):
     base_apk_sha: str
     manifest_name: str
     table_prefix: str
     glossaries: tuple[Glossary, ...]
+    snapshot: str = SNAPSHOT
 
 
 BATCHES = {
@@ -82,6 +105,8 @@ BATCHES = {
                      "science-supplement.json", "suishen_expansion_academic", SCIENCE_SOURCES),
     "engineering": Batch("d49a109476bf391abff80995ad30846ee73cf3dbb103867fef76caaf992a08b8",
                          "engineering.json", "suishen_expansion_engineering", ENGINEERING_SOURCES),
+    "reference": Batch("c3a9ec1bb4b89561ea8aad1e244b59707e39100f1505564a9a315ff415f3681d",
+                       "reference-terms.json", "suishen_expansion_reference", REFERENCE_SOURCES, "2026-12-07"),
 }
 
 
@@ -178,19 +203,19 @@ def build(apk, sources, output, exclusions_file, batch):
         header = ["# Rime dictionary", "# National Academy for Educational Research (國家教育研究院), 2015."]
         for source in batch.glossaries:
             if source.section == section:
-                header.append(f"# {source.title} ({source.url}, snapshot {SNAPSHOT}).")
+                header.append(f"# {source.title} ({source.url}, snapshot {batch.snapshot}).")
         header.extend((
             f"# Data released under {LICENSE}: https://data.gov.tw/license",
             "# Suishen Input derives simplified-script headwords and Pinyin from the open data.",
             f"# Script conversion uses OpenCC {OPENCC_VERSION}: https://github.com/BYVoid/OpenCC",
-            "---", f"name: {name}", f'version: "{SNAPSHOT}"',
+            "---", f"name: {name}", f'version: "{batch.snapshot}"',
             "sort: by_weight", "columns: [text, code, weight]", "...",
         ))
         rows = [f"{form}\t{code}\t1" for form, code in sorted(words.items())]
         save(table, "\n".join(header + rows) + "\n")
         entries.append(dict(name=name, words=len(words), sha256=digest(table), weight=1))
     manifest = dict(
-        version=SNAPSHOT, base_apk_sha256=batch.base_apk_sha, net_new_forms=sum(entry["words"] for entry in entries),
+        version=batch.snapshot, base_apk_sha256=batch.base_apk_sha, net_new_forms=sum(entry["words"] for entry in entries),
         conversion=dict(tool="OpenCC", version=OPENCC_VERSION,
                         mainland_forms="tw2s.json", regional_forms="tw2sp.json"),
         sources=[dict(source._asdict(), url=source.url, license=LICENSE, processing=counts[str(source.dataset)])

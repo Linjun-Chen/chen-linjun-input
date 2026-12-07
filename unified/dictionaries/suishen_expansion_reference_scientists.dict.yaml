@@ -1,0 +1,33 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-生命科學名詞-科學家譯名 (https://data.gov.tw/dataset/15216, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_scientists
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+伍德维尔	wu de wei er	1
+克瑞布斯	ke rui bu si	1
+克莱恩菲特	ke lai en fei te	1
+兰格汉	lan ge han	1
+史塔尔	shi ta er	1
+哈佛斯	ha fo si	1
+哈姆立克	ha mu li ke	1
+威尔肯	wei er ken	1
+寇亨斯	kou heng si	1
+庞尼特	pang ni te	1
+弗立斯	fu li si	1
+怀塔克	huai ta ke	1
+梅舍生	mei she sheng	1
+浦金耶	pu jin ye	1
+渥易斯	wo yi si	1
+穆勒斯	mu le si	1
+蓝施泰纳	lan shi tai na	1
+许来登	xu lai deng	1
+谢马克	xie ma ke	1
+贝特森	bei te sen	1
+雷文霍克	lei wen huo ke	1

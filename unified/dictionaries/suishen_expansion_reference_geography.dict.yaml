@@ -1,0 +1,2250 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-兩岸對照名詞-地理學學術名詞 (https://data.gov.tw/dataset/15271, snapshot 2026-12-07).
+# 國家教育研究院-地理學學術名詞 (https://data.gov.tw/dataset/15251, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_geography
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一般侵蚀基准面	yi ban qin shi ji zhun mian	1
+三角江	san jiao jiang	1
+三角洲海岸	san jiao zhou hai an	1
+上升翼	shang sheng yi	1
+下冲流	xia chong liu	1
+下坡风	xia po feng	1
+下降翼	xia jiang yi	1
+不均衡发展	bu jun heng fa zhan	1
+不对称河	bu dui chen he	1
+不稳定流	bu wen ding liu	1
+不稳定空气	bu wen ding kong qi	1
+不规则三角网	bu gui ze san jiao wang	1
+不连续冻土	bu lian xu dong tu	1
+不连续多年冻土	bu lian xu duo nian dong tu	1
+不集成	bu ji cheng	1
+不饱和带	bu bao he dai	1
+专业化农业	zhuan ye hua nong ye	1
+专业化农业区	zhuan ye hua nong ye qu	1
+世界体系理论	shi jie ti xi li lun	1
+世界公民总会	shi jie gong min zong hui	1
+世界发展报告	shi jie fa zhan bao gao	1
+世界发展指针	shi jie fa zhan zhi zhen	1
+世界地图集	shi jie di tu ji	1
+世界植物区系分区	shi jie zhi wu qu xi fen qu	1
+世界横麦卡托投影	shi jie heng mai ka tuo tou ying	1
+世界都市	shi jie du shi	1
+丘间洼地	qiu jian wa di	1
+东北信风	dong bei xin feng	1
+东协自由贸易协定	dong xie zi you mao yi xie ding	1
+东南亚公约组织	dong nan ya gong yue zu zhi	1
+东南亚国家协会	dong nan ya guo jia xie hui	1
+个人生命轨迹	ge ren sheng ming gui ji	1
+个殊性	ge shu xing	1
+个殊性取向	ge shu xing qu xiang	1
+中介机会	zhong jie ji hui	1
+中位沼泽	zhong wei zhao ze	1
+中国人文地理	zhong guo ren wen di li	1
+中国政区	zhong guo zheng qu	1
+中地理论	zhong di li lun	1
+中型都市	zhong xing du shi	1
+中央经线	zhong yang jing xian	1
+中尺度气候	zhong chi du qi hou	1
+中心商业强度指数	zhong xin shang ye qiang du zhi shu	1
+中心商业高度指数	zhong xin shang ye gao du zhi shu	1
+中心都市	zhong xin du shi	1
+中红外线	zhong hong wai xian	1
+中酸凝灰岩	zhong suan ning hui yan	1
+中间流	zhong jian liu	1
+中间障碍因素	zhong jian zhang ai yin su	1
+串珠湖	chuan zhu hu	1
+临时基准面	lin shi ji zhun mian	1
+临时河	lin shi he	1
+临时湖	lin shi hu	1
+主动式遥测	zhu dong shi yao ce	1
+主动散布	zhu dong san bu	1
+主要方向点	zhu yao fang xiang dian	1
+主要空气污染物	zhu yao kong qi wu ran wu	1
+主题制图仪	zhu ti zhi tu yi	1
+主题地图制图	zhu ti di tu zhi tu	1
+主题地图学	zhu ti di tu xue	1
+主题地图集	zhu ti di tu ji	1
+乡土地景	xiang tu di jing	1
+乡土爱	xiang tu ai	1
+乡村地理学	xiang cun di li xue	1
+乡镇计划	xiang zhen ji hua	1
+二级污染	er ji wu ran	1
+互联网地理信息系统	hu lian wang di li xin xi xi tong	1
+互补色立体地图	hu bu se li ti di tu	1
+亚北极区	ya bei ji qu	1
+亚南极区	ya nan ji qu	1
+亚太安全合作理事会	ya tai an quan he zuo li shi hui	1
+亚太经济合作	ya tai jing ji he zuo	1
+亚洲地理	ya zhou di li	1
+亚非语系	ya fei yu xi	1
+交互式地图	jiao hu shi di tu	1
+交切平夷面	jiao qie ping yi mian	1
+交通分派	jiao tong fen pai	1
+交通地理	jiao tong di li	1
+交通运输区划	jiao tong yun shu qu hua	1
+交错山嘴	jiao cuo shan zui	1
+产业垂直连锁	chan ye chui zhi lian suo	1
+产业水平连锁	chan ye shui ping lian suo	1
+产业空洞化	chan ye kong dong hua	1
+产业群聚	chan ye qun ju	1
+产业配置	chan ye pei zhi	1
+产品规格化	chan pin gui ge hua	1
+人与生物圈计划	ren yu sheng wu quan ji hua	1
+人为土壤	ren wei tu rang	1
+人为散布	ren wei san bu	1
+人口倍时	ren kou bei shi	1
+人口动量	ren kou dong liang	1
+人口地图集	ren kou di tu ji	1
+人口地理	ren kou di li	1
+人口惯力	ren kou guan li	1
+人口成长	ren kou cheng zhang	1
+人口成长率	ren kou cheng zhang lv	1
+人口替代率	ren kou ti dai lv	1
+人口潜力	ren kou qian li	1
+人口转型	ren kou zhuan xing	1
+人口过少	ren kou guo shao	1
+人口零成长	ren kou ling cheng zhang	1
+人工冻土	ren gong dong tu	1
+人工灌溉	ren gong guan gai	1
+人文投入	ren wen tou ru	1
+人文生态学	ren wen sheng tai xue	1
+人本主义地理学	ren ben zhu yi di li xue	1
+人类发展程度指针	ren lei fa zhan cheng du zhi zhen	1
+人类地理学	ren lei di li xue	1
+人造微气候	ren zao wei qi hou	1
+人造沙漠	ren zao sha mo	1
+仿古旅游	fang gu lv you	1
+仿真模式	fang zhen mo shi	1
+企业地理学	qi ye di li xue	1
+伏流水	fu liu shui	1
+优惠性贸易协定	you hui xing mao yi xie ding	1
+优良农产品标准	you liang nong chan pin biao zhun	1
+传染性寄生虫病分布	chuan ran xing ji sheng chong bing fen bu	1
+传染模式	chuan ran mo shi	1
+位相关系	wei xiang guan xi	1
+位相结构	wei xiang jie gou	1
+位相错误	wei xiang cuo wu	1
+位移扩散	wei yi kuo san	1
+位置导向服务	wei zhi dao xiang fu wu	1
+低位沼泽	di wei zhao ze	1
+低度发展	di du fa zhan	1
+低活性淋溶土	di huo xing lin rong tu	1
+低硒带	di xi dai	1
+低稳定阶段	di wen ding jie duan	1
+低速带	di su dai	1
+作物分派	zuo wu fen pai	1
+作物组合	zuo wu zu he	1
+例外论	li wai lun	1
+依赖人口	yi lai ren kou	1
+依赖带	yi lai dai	1
+侵入作用	qin ru zuo yong	1
+侵入冰	qin ru bing	1
+侵蚀基准面	qin shi ji zhun mian	1
+侵蚀循环	qin shi xun huan	1
+侵蚀轮回	qin shi lun hui	1
+侵蚀轮回理论	qin shi lun hui li lun	1
+侵蚀阶地	qin shi jie di	1
+侵蚀面	qin shi mian	1
+保育生物学	bao yu sheng wu xue	1
+信息都市	xin xi du shi	1
+倒转褶曲	dao zhuan zhe qu	1
+倾向滑移断层	qing xiang hua yi duan ceng	1
+倾移断层	qing yi duan ceng	1
+偃卧褶曲	yan wo zhe qu	1
+偃卧褶皱	yan wo zhe zhou	1
+假喀斯特	jia ka si te	1
+假性都市化	jia xing du shi hua	1
+假设演绎	jia she yan yi	1
+假集成	jia ji cheng	1
+储水容量	chu shui rong liang	1
+储油岩	chu you yan	1
+像片基本图	xiang pian ji ben tu	1
+允许侵蚀量	yun xu qin shi liang	1
+元素协同作用	yuan su xie tong zuo yong	1
+元素富集	yuan su fu ji	1
+元素拮抗作用	yuan su jie kang zuo yong	1
+元素迁移能力	yuan su qian yi neng li	1
+先成河	xian cheng he	1
+先成边界	xian cheng bian jie	1
+先进资本主义	xian jin zi ben zhu yi	1
+先驱植物	xian qu zhi wu	1
+克利金法	ke li jin fa	1
+克拉克值	ke la ke zhi	1
+克鲁格曼空间过程	ke lu ge man kong jian guo cheng	1
+入流河	ru liu he	1
+入渗容量	ru shen rong liang	1
+入渗河	ru shen he	1
+全像地理学	quan xiang di li xue	1
+全像拷贝	quan xiang kao bei	1
+全像摄影	quan xiang she ying	1
+全北界	quan bei jie	1
+全彩图像	quan cai tu xiang	1
+全球总辐射	quan qiu zong fu she	1
+全球水文	quan qiu shui wen	1
+全球环流模式	quan qiu huan liu mo shi	1
+全球自然地理学	quan qiu zi ran di li xue	1
+八大工业国家组织	ba da gong ye guo jia zu zhi	1
+公路网主枢纽	gong lu wang zhu shu niu	1
+公车捷运系统	gong che jie yun xi tong	1
+共伴效应	gong ban xiao ying	1
+共同农业政策	gong tong nong ye zheng ce	1
+共演化	gong yan hua	1
+关税暨贸易总协	guan shui ji mao yi zong xie	1
+典范转移	dian fan zhuan yi	1
+内含水	nei han shui	1
+内营力作用	nei ying li zuo yong	1
+内陆水系	nei lu shui xi	1
+内陆湿地	nei lu shi di	1
+内陆盆地	nei lu pen di	1
+再生产率	zai sheng chan lv	1
+再都市化	zai du shi hua	1
+军事地理学	jun shi di li xue	1
+农业专业化	nong ye zhuan ye hua	1
+农业企业化	nong ye qi ye hua	1
+农业分派	nong ye fen pai	1
+农业区位	nong ye qu wei	1
+农业区位模式	nong ye qu wei mo shi	1
+农业区位论	nong ye qu wei lun	1
+农业发源地	nong ye fa yuan di	1
+农业商品生产体系	nong ye shang pin sheng chan ti xi	1
+农业地图集	nong ye di tu ji	1
+农业地理学	nong ye di li xue	1
+农业密度	nong ye mi du	1
+农业工业化	nong ye gong ye hua	1
+农业市镇	nong ye shi zhen	1
+农业气候学	nong ye qi hou xue	1
+农业水文学	nong ye shui wen xue	1
+农业生产潜力	nong ye sheng chan qian li	1
+农业生态系	nong ye sheng tai xi	1
+农业科技产业	nong ye ke ji chan ye	1
+农企业	nong qi ye	1
+农作专业区	nong zuo zhuan ye qu	1
+农区畜牧业	nong qu xu mu ye	1
+农粮体系	nong liang ti xi	1
+冬季季风	dong ji ji feng	1
+冰下河道	bing xia he dao	1
+冰举力	bing ju li	1
+冰冠气候	bing guan qi hou	1
+冰冻土	bing dong tu	1
+冰冻岩带	bing dong yan dai	1
+冰冻平夷	bing dong ping yi	1
+冰冻构造	bing dong gou zao	1
+冰冻结构	bing dong jie gou	1
+冰冻质地	bing dong zhi di	1
+冰岛型喷发	bing dao xing pen fa	1
+冰拔作用	bing ba zuo yong	1
+冰斗冰河	bing dou bing he	1
+冰斗湖	bing dou hu	1
+冰楔多边形	bing xie duo bian xing	1
+冰楔铸型	bing xie zhu xing	1
+冰水扇	bing shui shan	1
+冰水沉积	bing shui chen ji	1
+冰河三角洲	bing he san jiao zhou	1
+冰河冰	bing he bing	1
+冰河分类	bing he fen lei	1
+冰河前进	bing he qian jin	1
+冰河化学	bing he hua xue	1
+冰河变动	bing he bian dong	1
+冰河后退	bing he hou tui	1
+冰河土石流	bing he tu shi liu	1
+冰河地形	bing he di xing	1
+冰河地质学	bing he di zhi xue	1
+冰河块体平衡	bing he kuai ti ping heng	1
+冰河堰塞湖	bing he yan se hu	1
+冰河学	bing he xue	1
+冰河带	bing he dai	1
+冰河年代学	bing he nian dai xue	1
+冰河擦痕	bing he ca hen	1
+冰河槽谷	bing he cao gu	1
+冰河气候学	bing he qi hou xue	1
+冰河水文学	bing he shui wen xue	1
+冰河河流沉积	bing he he liu chen ji	1
+冰河流动	bing he liu dong	1
+冰河消退	bing he xiao tui	1
+冰河涌流	bing he yong liu	1
+冰河目录	bing he mu lu	1
+冰河融水迳流	bing he rong shui jing liu	1
+冰河质量平衡	bing he zhi liang ping heng	1
+冰河运动	bing he yun dong	1
+冰河风	bing he feng	1
+冰沼土	bing zhao tu	1
+冰湖季泥	bing hu ji ni	1
+冰湖溃决洪水	bing hu kui jue hong shui	1
+冰砾阜	bing li fu	1
+冰碛丘	bing qi qiu	1
+冰碛土	bing qi tu	1
+冰碛堰塞湖	bing qi yan se hu	1
+冰碛平原	bing qi ping yuan	1
+冰积作用	bing ji zuo yong	1
+冰缘作用	bing yuan zuo yong	1
+冰缘地形	bing yuan di xing	1
+冰芯定年	bing xin ding nian	1
+冰芯记录	bing xin ji lu	1
+冰蚀平原	bing shi ping yuan	1
+冰蚀洼地湖	bing shi wa di hu	1
+冰透镜体	bing tou jing ti	1
+冲浪带	chong lang dai	1
+冲溅带	chong jian dai	1
+冷冰河	leng bing he	1
+冷囚锢	leng qiu gu	1
+冷洋流	leng yang liu	1
+冻原土	dong yuan tu	1
+冻原气候	dong yuan qi hou	1
+冻土动力学	dong tu dong li xue	1
+冻土学	dong tu xue	1
+冻结指数	dong jie zhi shu	1
+冻结速率	dong jie su lv	1
+冻结锋面	dong jie feng mian	1
+冻胀丘	dong zhang qiu	1
+冻胀力	dong zhang li	1
+冻胀穹丘	dong zhang qiong qiu	1
+冻融作用	dong rong zuo yong	1
+冻融扰动	dong rong rao dong	1
+冻融淘选	dong rong tao xuan	1
+冻融潜移	dong rong qian yi	1
+冻融裂隙	dong rong lie xi	1
+冻融风化	dong rong feng hua	1
+冻裂作用	dong lie zuo yong	1
+冻裂风化	dong lie feng hua	1
+净迁移	jing qian yi	1
+准平原作用	zhun ping yuan zuo yong	1
+准平原面	zhun ping yuan mian	1
+凋萎点	diao wei dian	1
+凋萎系数	diao wei xi shu	1
+凝灰角砾岩	ning hui jiao li yan	1
+凝结作用	ning jie zuo yong	1
+几何畸变	ji he ji bian	1
+几何边界	ji he bian jie	1
+几率抽样	ji lv chou yang	1
+几率模式	ji lv mo shi	1
+出口基础理论	chu kou ji chu li lun	1
+出口导向产业	chu kou dao xiang chan ye	1
+出流河	chu liu he	1
+分化结晶作用	fen hua jie jing zuo yong	1
+分层设色图	fen ceng she se tu	1
+分层设色法	fen ceng she se fa	1
+分布型态	fen bu xing tai	1
+分散元素	fen san yuan su	1
+分汊型河道	fen cha xing he dao	1
+分派性历程	fen pai xing li cheng	1
+分派性资源	fen pai xing zi yuan	1
+分离板块边界	fen li ban kuai bian jie	1
+分类与区划	fen lei yu qu hua	1
+切断山嘴	qie duan shan zui	1
+初始地形	chu shi di xing	1
+初生水	chu sheng shui	1
+初级产业	chu ji chan ye	1
+初级数据	chu ji shu ju	1
+初级植物演替	chu ji zhi wu yan ti	1
+初级演替	chu ji yan ti	1
+初级生产者	chu ji sheng chan zhe	1
+刻蚀作用	ke shi zuo yong	1
+刻蚀平原	ke shi ping yuan	1
+刻蚀平夷面	ke shi ping yi mian	1
+前工业化都市	qian gong ye hua du shi	1
+前工业社会	qian gong ye she hui	1
+剑桥现象	jian qiao xian xiang	1
+副北极区	fu bei ji qu	1
+副南极区	fu nan ji qu	1
+副极地低压带	fu ji di di ya dai	1
+副热带季风气候	fu re dai ji feng qi hou	1
+副热带无风带	fu re dai wu feng dai	1
+加宽作用	jia kuan zuo yong	1
+加深作用	jia shen zuo yong	1
+加积作用	jia ji zuo yong	1
+加速优养化	jia su you yang hua	1
+加速侵蚀	jia su qin shi	1
+动力地形学	dong li di xing xue	1
+动力气象学	dong li qi xiang xue	1
+动态地球系统	dong tai di qiu xi tong	1
+动热力变质作用	dong re li bian zhi zuo yong	1
+动物分布区	dong wu fen bu qu	1
+动物相	dong wu xiang	1
+动画地图	dong hua di tu	1
+动线图	dong xian tu	1
+劳力密集产业	lao li mi ji chan ye	1
+劳里模式	lao li mo shi	1
+化学剥蚀	hua xue bo shi	1
+化学地理学	hua xue di li xue	1
+化学抗性	hua xue kang xing	1
+化学迁移	hua xue qian yi	1
+化学迳流	hua xue jing liu	1
+北方带	bei fang dai	1
+北方淋淀土	bei fang lin dian tu	1
+北极霾	bei ji mai	1
+区位三角形	qu wei san jiao xing	1
+区位分析	qu wei fen xi	1
+区位分派模式	qu wei fen pai mo shi	1
+区位商数	qu wei shang shu	1
+区位扩散	qu wei kuo san	1
+区位混合	qu wei hun he	1
+区位理论	qu wei li lun	1
+区位租	qu wei zu	1
+区位系数	qu wei xi shu	1
+区位聚集	qu wei ju ji	1
+区域专业化	qu yu zhuan ye hua	1
+区域主义	qu yu zhu yi	1
+区域互补性	qu yu hu bu xing	1
+区域传统	qu yu chuan tong	1
+区域取向研究	qu yu qu xiang yan jiu	1
+区域复合体分析	qu yu fu he ti fen xi	1
+区域外溢	qu yu wai yi	1
+区域差异化	qu yu cha yi hua	1
+区域收敛	qu yu shou lian	1
+区域概念	qu yu gai nian	1
+区域水文	qu yu shui wen	1
+区域演化模式	qu yu yan hua mo shi	1
+区域科学	qu yu ke xue	1
+区域经济永续发展	qu yu jing ji yong xu fa zhan	1
+区域结盟	qu yu jie meng	1
+区域综合	qu yu zong he	1
+区域负载力	qu yu fu zai li	1
+区域贸易协定委员会	qu yu mao yi xie ding wei yuan hui	1
+区域辐散	qu yu fu san	1
+区隔点	qu ge dian	1
+区隔点理论	qu ge dian li lun	1
+医疗地理学	yi liao di li xue	1
+十六方位	shi liu fang wei	1
+半岛效应	ban dao xiao ying	1
+华沙公约组织	hua sha gong yue zu zhi	1
+华莱士线	hua lai shi xian	1
+协同演化	xie tong yan hua	1
+单位历线	dan wei li xian	1
+南亚语系	nan ya yu xi	1
+南方振荡	nan fang zhen dang	1
+南极洲界	nan ji zhou jie	1
+南极洲界测量	nan ji zhou jie ce liang	1
+南极界动物	nan ji jie dong wu	1
+卫星市镇	wei xing shi zhen	1
+卫生掩埋	wei sheng yan mai	1
+即时生产	ji shi sheng chan	1
+历史地理唯物论	li shi di li wei wu lun	1
+厌氧分解	yan yang fen jie	1
+原厂品牌制造	yuan chang pin pai zhi zao	1
+原厂委托制造	yuan chang wei tuo zhi zao	1
+原厂设计制造	yuan chang she ji zhi zao	1
+原始土壤	yuan shi tu rang	1
+原料导向	yuan liao dao xiang	1
+原料指向	yuan liao zhi xiang	1
+原料指数	yuan liao zhi shu	1
+原生海岸	yuan sheng hai an	1
+原积土	yuan ji tu	1
+去国家化	qu guo jia hua	1
+去森林化	qu sen lin hua	1
+去都市化	qu du shi hua	1
+去领域化	qu ling yu hua	1
+参与观察法	can yu guan cha fa	1
+反向河	fan xiang he	1
+反圣婴现象	fan sheng ying xian xiang	1
+反差增强	fan cha zeng qiang	1
+反应扩散模式	fan ying kuo san mo shi	1
+发展地理学	fa zhan di li xue	1
+受压地下水	shou ya di xia shui	1
+受风距离	shou feng ju li	1
+变形碛	bian xing qi	1
+变迁土	bian qian tu	1
+叠合分析	die he fen xi	1
+叠图分析	die tu fen xi	1
+叠置定律	die zhi ding lv	1
+叠置河	die zhi he	1
+叠置阶地	die zhi jie di	1
+古喀斯特	gu ka si te	1
+古土壤	gu tu rang	1
+古地中海	gu di zhong hai	1
+古地理知识	gu di li zhi shi	1
+古沙丘	gu sha qiu	1
+古特有种	gu te you zhong	1
+古风成土	gu feng cheng tu	1
+另类旅游	ling lei lv you	1
+可交换态	ke jiao huan tai	1
+可延伸标示语言	ke yan shen biao shi yu yan	1
+可开采蕴藏量	ke kai cai yun cang liang	1
+可感热	ke gan re	1
+可能蒸发散量	ke neng zheng fa san liang	1
+可能论	ke neng lun	1
+可见光遥测	ke jian guang yao ce	1
+可转移性	ke zhuan yi xing	1
+可达性指数	ke da xing zhi shu	1
+可运性	ke yun xing	1
+台状火山	tai zhuang huo shan	1
+右移断层	you yi duan ceng	1
+合成分辨率	he cheng fen bian lv	1
+合成地图	he cheng di tu	1
+同位素定年	tong wei su ding nian	1
+同位素水文学	tong wei su shui wen xue	1
+同化带	tong hua dai	1
+同向性	tong xiang xing	1
+同心圆模式	tong xin yuan mo shi	1
+同斜褶曲	tong xie zhe qu	1
+同斜褶皱	tong xie zhe zhou	1
+同质区域	tong zhi qu yu	1
+后向连锁	hou xiang lian suo	1
+后工业都市	hou gong ye du shi	1
+后成永冻土	hou cheng yong dong tu	1
+后现代地理学	hou xian dai di li xue	1
+后退碛	hou tui qi	1
+向斜盆地	xiang xie pen di	1
+向源侵蚀	xiang yuan qin shi	1
+含冰量	han bing liang	1
+吹蚀穴	chui shi xue	1
+咸水入侵	xian shui ru qin	1
+哈布风	ha bu feng	1
+哈德里胞	ha de li bao	1
+哈德雷环流	ha de lei huan liu	1
+哈德雷胞	ha de lei bao	1
+商业地理学	shang ye di li xue	1
+商业引力几率模式	shang ye yin li ji lv mo shi	1
+商业性农业	shang ye xing nong ye	1
+商业性生产基地	shang ye xing sheng chan ji di	1
+商业性谷物农业	shang ye xing gu wu nong ye	1
+商业网络分派	shang ye wang luo fen pai	1
+商业能源	shang ye neng yuan	1
+喀斯特地形学	ka si te di xing xue	1
+喀斯特平原	ka si te ping yuan	1
+喀斯特湖	ka si te hu	1
+喀斯特边缘平原	ka si te bian yuan ping yuan	1
+喀西尼地图	ka xi ni di tu	1
+喜马拉雅运动	xi ma la ya yun dong	1
+喷出作用	pen chu zuo yong	1
+喷射气流	pen she qi liu	1
+喷泥池	pen ni chi	1
+嗜温生物	shi wen sheng wu	1
+四十度咆哮风带	si shi du pao xiao feng dai	1
+回流迁徙	hui liu qian xi	1
+回流迁移	hui liu qian yi	1
+回馈分析	hui kui fen xi	1
+回馈机制	hui kui ji zhi	1
+因纽特语	yin niu te yu	1
+国土信息系统	guo tu xin xi xi tong	1
+国土发展	guo tu fa zhan	1
+国土综合发展计划	guo tu zong he fa zhan ji hua	1
+国家空间数据基础建设	guo jia kong jian shu ju ji chu jian she	1
+国族主义	guo zu zhu yi	1
+国民所得毛额	guo min suo de mao e	1
+国际地理联合会	guo ji di li lian he hui	1
+国际迁移	guo ji qian yi	1
+图型识别	tu xing shi bie	1
+图层元素	tu ceng yuan su	1
+图层更新	tu ceng geng xin	1
+图层范围	tu ceng fan wei	1
+图形比例尺	tu xing bi li chi	1
+图边接合	tu bian jie he	1
+图面自动注记	tu mian zi dong zhu ji	1
+圆柱投影	yuan zhu tou ying	1
+圆锥投影	yuan zhui tou ying	1
+圆饼图	yuan bing tu	1
+土体蠕动	tu ti ru dong	1
+土地使用分区管制	tu di shi yong fen qu guan zhi	1
+土地信息系统	tu di xin xi xi tong	1
+土地利用分区	tu di li yong fen qu	1
+土地垦植	tu di ken zhi	1
+土地生产力	tu di sheng chan li	1
+土地生态系统	tu di sheng tai xi tong	1
+土地评价	tu di ping jia	1
+土地负载力	tu di fu zai li	1
+土地边际报酬递减	tu di bian ji bao chou di jian	1
+土地适宜性	tu di shi yi xing	1
+土地适宜性分析	tu di shi yi xing fen xi	1
+土地面	tu di mian	1
+土壤亚单元	tu rang ya dan yuan	1
+土壤化育分类	tu rang hua yu fen lei	1
+土壤化育层	tu rang hua yu ceng	1
+土壤单元	tu rang dan yuan	1
+土壤图	tu rang tu	1
+土壤地带性	tu rang di dai xing	1
+土壤地理学	tu rang di li xue	1
+土壤属性	tu rang shu xing	1
+土壤普查	tu rang pu cha	1
+土壤有效含水量	tu rang you xiao han shui liang	1
+土壤概查	tu rang gai cha	1
+土壤水分常数	tu rang shui fen chang shu	1
+土壤水分特征曲线	tu rang shui fen te zheng qu xian	1
+土壤水平衡	tu rang shui ping heng	1
+土壤水文学	tu rang shui wen xue	1
+土壤液化	tu rang ye hua	1
+土壤潜移	tu rang qian yi	1
+土壤生态学	tu rang sheng tai xue	1
+土壤生成	tu rang sheng cheng	1
+土壤盐化	tu rang yan hua	1
+土壤种类	tu rang zhong lei	1
+土壤类别	tu rang lei bie	1
+土壤类群	tu rang lei qun	1
+土壤组合	tu rang zu he	1
+土壤绝对年龄	tu rang jue dui nian ling	1
+土壤蒸发	tu rang zheng fa	1
+土壤饱和含水量	tu rang bao he han shui liang	1
+土水势	tu shui shi	1
+土石缓滑	tu shi huan hua	1
+圣塔安那风	sheng ta an na feng	1
+在地化经济	zai di hua jing ji	1
+在地参与	zai di can yu	1
+地下冰	di xia bing	1
+地下水人工补注	di xia shui ren gong bu zhu	1
+地下水动力学	di xia shui dong li xue	1
+地下水坝	di xia shui ba	1
+地下水平衡	di xia shui ping heng	1
+地下水年代	di xia shui nian dai	1
+地下水蒸发	di xia shui zheng fa	1
+地下水补注	di xia shui bu zhu	1
+地下水补注河	di xia shui bu zhu he	1
+地中海型农业	di zhong hai xing nong ye	1
+地中海灌木林	di zhong hai guan mu lin	1
+地函运动	di han yun dong	1
+地力衰竭	di li shuai jie	1
+地区中心	di qu zhong xin	1
+地名录	di ming lu	1
+地图信息传输理论	di tu xin xi chuan shu li lun	1
+地图信息系统	di tu xin xi xi tong	1
+地图分析	di tu fen xi	1
+地图判读	di tu pan du	1
+地图利用	di tu li yong	1
+地图可视化	di tu ke shi hua	1
+地图学方法	di tu xue fang fa	1
+地图学者	di tu xue zhe	1
+地图展示	di tu zhan shi	1
+地图度量	di tu du liang	1
+地图归纳法	di tu gui na fa	1
+地图整饰	di tu zheng shi	1
+地图格网	di tu ge wang	1
+地图概括化	di tu gai kuo hua	1
+地图模式论	di tu mo shi lun	1
+地图比例尺	di tu bi li chi	1
+地图注记	di tu zhu ji	1
+地图演绎法	di tu yan yi fa	1
+地图符号	di tu fu hao	1
+地图符号学	di tu fu hao xue	1
+地图编码	di tu bian ma	1
+地图编辑系统	di tu bian ji xi tong	1
+地图规范	di tu gui fan	1
+地图解码	di tu jie ma	1
+地图认知	di tu ren zhi	1
+地图认知理论	di tu ren zhi li lun	1
+地图语言	di tu yu yan	1
+地址对位	di zhi dui wei	1
+地址编码	di zhi bian ma	1
+地域专业化	di yu zhuan ye hua	1
+地域分析传统	di yu fen xi chuan tong	1
+地域脉络	di yu mai luo	1
+地壳均衡型海准变动	di qiao jun heng xing hai zhun bian dong	1
+地学统计	di xue tong ji	1
+地学计算	di xue ji suan	1
+地形作用	di xing zuo yong	1
+地形倒置	di xing dao zhi	1
+地形分析	di xing fen xi	1
+地形变迁	di xing bian qian	1
+地形均衡	di xing jun heng	1
+地形平夷面	di xing ping yi mian	1
+地形年代学	di xing nian dai xue	1
+地形形成作用	di xing xing cheng zuo yong	1
+地形形成过程	di xing xing cheng guo cheng	1
+地形效应	di xing xiao ying	1
+地形模型	di xing mo xing	1
+地形等高线	di xing deng gao xian	1
+地形系统	di xing xi tong	1
+地形组合	di xing zu he	1
+地形阈值	di xing yu zhi	1
+地形降水	di xing jiang shui	1
+地形面	di xing mian	1
+地志学	di zhi xue	1
+地方化经济	di fang hua jing ji	1
+地方名	di fang ming	1
+地方感	di fang gan	1
+地方效用	di fang xiao yong	1
+地方模式	di fang mo shi	1
+地方气候	di fang qi hou	1
+地方生态基础	di fang sheng tai ji chu	1
+地方认同	di fang ren tong	1
+地方镶嵌	di fang xiang qian	1
+地方风	di fang feng	1
+地景评估	di jing ping gu	1
+地景预测	di jing yu ce	1
+地球与地理	di qiu yu di li	1
+地球仿真器	di qiu fang zhen qi	1
+地球化学景观	di qiu hua xue jing guan	1
+地球化学景观制图	di qiu hua xue jing guan zhi tu	1
+地球化学生态学	di qiu hua xue sheng tai xue	1
+地球科学传统	di qiu ke xue chuan tong	1
+地球网格	di qiu wang ge	1
+地球表层系统	di qiu biao ceng xi tong	1
+地球观测系统	di qiu guan ce xi tong	1
+地球资源卫星	di qiu zi yuan wei xing	1
+地球起源	di qiu qi yuan	1
+地球辐射	di qiu fu she	1
+地理专名	di li zhuan ming	1
+地理中心效应	di li zhong xin xiao ying	1
+地理仿真	di li fang zhen	1
+地理关联模型	di li guan lian mo xing	1
+地理关联系数	di li guan lian xi shu	1
+地理准确度	di li zhun que du	1
+地理加权回归	di li jia quan hui gui	1
+地理参照系统	di li can zhao xi tong	1
+地理可视化	di li ke shi hua	1
+地理同异互补论	di li tong yi hu bu lun	1
+地理回馈	di li hui kui	1
+地理学二元论	di li xue er yuan lun	1
+地理实察	di li shi cha	1
+地理座标	di li zuo biao	1
+地理循环	di li xun huan	1
+地理数据同化	di li shu ju tong hua	1
+地理数据处理	di li shu ju chu li	1
+地理数据库	di li shu ju ku	1
+地理数据库管理系统	di li shu ju ku guan li xi tong	1
+地理数据挖掘	di li shu ju wa jue	1
+地理数据采撷	di li shu ju cai xie	1
+地理数据集	di li shu ju ji	1
+地理查找语言	di li cha zhao yu yan	1
+地理模式	di li mo shi	1
+地理知识学	di li zhi shi xue	1
+地理系统	di li xi tong	1
+地理统计	di li tong ji	1
+地理网格	di li wang ge	1
+地理边界效应	di li bian jie xiao ying	1
+地理通名	di li tong ming	1
+地盘下陷	di pan xia xian	1
+地磁地层学	di ci di ceng xue	1
+地租梯度	di zu ti du	1
+地籍信息	di ji xin xi	1
+地表下侵蚀	di biao xia qin shi	1
+地表下水	di biao xia shui	1
+地表能量转换	di biao neng liang zhuan huan	1
+地表迳流	di biao jing liu	1
+地质年代学	di zhi nian dai xue	1
+地质循环	di zhi xun huan	1
+地质轮回	di zhi lun hui	1
+地面分辨率	di mian fen bian lv	1
+均匀流	jun yun liu	1
+均向性	jun xiang xing	1
+均夷作用	jun yi zuo yong	1
+均夷剖面	jun yi pou mian	1
+均夷河	jun yi he	1
+均衡剖面	jun heng pou mian	1
+均质区域	jun zhi qu yu	1
+均质地区	jun zhi di qu	1
+均质平原	jun zhi ping yuan	1
+均质空间	jun zhi kong jian	1
+块体崩坏	kuai ti beng huai	1
+块体崩移	kuai ti beng yi	1
+块体运动	kuai ti yun dong	1
+坡面冲刷	po mian chong shua	1
+垂直分带	chui zhi fen dai	1
+垂直成带性	chui zhi cheng dai xing	1
+垂直集成	chui zhi ji cheng	1
+垦殖指数	ken zhi zhi shu	1
+埋藏冰	mai cang bing	1
+埋藏土	mai cang tu	1
+埋藏层	mai cang ceng	1
+埋藏山	mai cang shan	1
+埋藏泥炭	mai cang ni tan	1
+埋藏洪积扇	mai cang hong ji shan	1
+埋藏阶地	mai cang jie di	1
+城乡交错带	cheng xiang jiao cuo dai	1
+城乡地理	cheng xiang di li	1
+城乡连续带	cheng xiang lian xu dai	1
+城乡集成	cheng xiang ji cheng	1
+基因流动	ji yin liu dong	1
+基岩阶地	ji yan jie di	1
+基本部门	ji ben bu men	1
+基蚀坡	ji shi po	1
+堆积性海岸	dui ji xing hai an	1
+境内迁移	jing nei qian yi	1
+境外金融中心	jing wai jin rong zhong xin	1
+士绅化	shi shen hua	1
+复原生态学	fu yuan sheng tai xue	1
+复合型沙丘	fu he xing sha qiu	1
+复合式海岸	fu he shi hai an	1
+复合沙丘	fu he sha qiu	1
+复合社会	fu he she hui	1
+复合种群	fu he zhong qun	1
+复合都市	fu he du shi	1
+复杂反应	fu za fan ying	1
+夏威夷型喷发	xia wei yi xing pen fa	1
+夏季季风	xia ji ji feng	1
+夏雨型暖温带气候	xia yu xing nuan wen dai qi hou	1
+外向型都市化	wai xiang xing du shi hua	1
+外国地理	wai guo di li	1
+外来名	wai lai ming	1
+外流湖	wai liu hu	1
+外营力作用	wai ying li zuo yong	1
+多光谱扫瞄器	duo guang pu sao miao qi	1
+多光谱数据	duo guang pu shu ju	1
+多光谱遥测	duo guang pu yao ce	1
+多内核模式	duo nei he mo shi	1
+多变量分析	duo bian liang fen xi	1
+多国企业	duo guo qi ye	1
+多样性中心	duo yang xing zhong xin	1
+大地卫星	da di wei xing	1
+大型动物群	da xing dong wu qun	1
+大气环流模式	da qi huan liu mo shi	1
+大气窗	da qi chuang	1
+大西洋三角贸易	da xi yang san jiao mao yi	1
+大都会带	da dou hui dai	1
+大陆冰河	da lu bing he	1
+大陆冰被	da lu bing bei	1
+大陆斜坡	da lu xie po	1
+大陆西岸海洋性气候	da lu xi an hai yang xing qi hou	1
+天文作用型海面变化	tian wen zuo yong xing hai mian bian hua	1
+天文地理学	tian wen di li xue	1
+天文气候	tian wen qi hou	1
+天然堤	tian ran di	1
+天然桥	tian ran qiao	1
+天然植生	tian ran zhi sheng	1
+天然步道	tian ran bu dao	1
+天然灾害	tian ran zai hai	1
+天然疆界	tian ran jiang jie	1
+天然疫源区	tian ran yi yuan qu	1
+天然补注量	tian ran bu zhu liang	1
+太空大地测量	tai kong da di ce liang	1
+太空导航图	tai kong dao hang tu	1
+太空遥感	tai kong yao gan	1
+女性主义地理学	nv xing zhu yi di li xue	1
+孔隙冰	kong xi bing	1
+孔隙水压	kong xi shui ya	1
+孢粉学	bao fen xue	1
+季节冻土	ji jie dong tu	1
+季节冻结层	ji jie dong jie ceng	1
+季节融化层	ji jie rong hua ceng	1
+季风亚洲	ji feng ya zhou	1
+季风指数	ji feng zhi shu	1
+季风爆发	ji feng bao fa	1
+季风雨林	ji feng yu lin	1
+孤立国	gu li guo	1
+学术地理学	xue shu di li xue	1
+安全出水量	an quan chu shui liang	1
+完全混合湖	wan quan hun he hu	1
+宏内核都市	hong nei he du shi	1
+宏观气候	hong guan qi hou	1
+宏观系统	hong guan xi tong	1
+定单生产	ding dan sheng chan	1
+定期市集体系	ding qi shi ji ti xi	1
+定积土	ding ji tu	1
+实体关系建模	shi ti guan xi jian mo	1
+实体关系模式	shi ti guan xi mo shi	1
+实体属性	shi ti shu xing	1
+实质规划	shi zhi gui hua	1
+实验地形学	shi yan di xing xue	1
+实验小区	shi yan xiao qu	1
+实验模式	shi yan mo shi	1
+实验流域	shi yan liu yu	1
+寄生火山	ji sheng huo shan	1
+密度梯度	mi du ti du	1
+富冰冻土	fu bing dong tu	1
+富冰永冻土	fu bing yong dong tu	1
+富磷钙质土	fu lin gai zhi tu	1
+富铁铝化作用	fu tie lv hua zuo yong	1
+寒带气候	han dai qi hou	1
+寒带针叶林	han dai zhen ye lin	1
+对流降水	dui liu jiang shui	1
+封闭式问卷	feng bi shi wen juan	1
+封闭盆地	feng bi pen di	1
+小峡湾	xiao xia wan	1
+小比例尺地图	xiao bi li chi di tu	1
+小波转换	xiao bo zhuan huan	1
+尺度辩证	chi du bian zheng	1
+局部侵蚀基准面	ju bu qin shi ji zhun mian	1
+局部分析	ju bu fen xi	1
+局部环流	ju bu huan liu	1
+局部风	ju bu feng	1
+层状火山	ceng zhuang huo shan	1
+层间流	ceng jian liu	1
+居住区位	ju zhu qu wei	1
+居住循环	ju zhu xun huan	1
+居住迁徙	ju zhu qian xi	1
+属性查找	shu xing cha zhao	1
+山地冰川	shan di bing chuan	1
+山地带	shan di dai	1
+山地水文	shan di shui wen	1
+山地草原土	shan di cao yuan tu	1
+山岳冰河	shan yue bing he	1
+山崩湖	shan beng hu	1
+山谷风	shan gu feng	1
+山足平原	shan zu ping yuan	1
+山足平夷	shan zu ping yi	1
+山足平夷作用	shan zu ping yi zuo yong	1
+山足面	shan zu mian	1
+山顶面	shan ding mian	1
+山麓冰河	shan lu bing he	1
+山麓平原	shan lu ping yuan	1
+岛屿殖民模式	dao yu zhi min mo shi	1
+岛屿生物地理学	dao yu sheng wu di li xue	1
+岩化作用	yan hua zuo yong	1
+岩屑流	yan xie liu	1
+岩浆分异作用	yan jiang fen yi zuo yong	1
+岩浆库	yan jiang ku	1
+岩浆水	yan jiang shui	1
+岩石河阶	yan shi he jie	1
+岩石滑动	yan shi hua dong	1
+峡湾海岸	xia wan hai an	1
+崩解作用	beng jie zuo yong	1
+嵌入曲流	qian ru qu liu	1
+巡回观光	xun hui guan guang	1
+工业内部连锁	gong ye nei bu lian suo	1
+工业分散	gong ye fen san	1
+工业区位	gong ye qu wei	1
+工业地理学	gong ye di li xue	1
+工业惯性	gong ye guan xing	1
+工业扩散	gong ye kuo san	1
+工业连锁	gong ye lian suo	1
+工业都市	gong ye du shi	1
+工厂化农业	gong chang hua nong ye	1
+左移断层	zuo yi duan ceng	1
+巨大都市	ju da du shi	1
+巨沙丘	ju sha qiu	1
+巨演化	ju yan hua	1
+差别侵蚀	cha bie qin shi	1
+差别风化	cha bie feng hua	1
+差异侵蚀	cha yi qin shi	1
+已开发经济体	yi kai fa jing ji ti	1
+巴东人	ba dong ren	1
+市场区位	shi chang qu wei	1
+市场指向产业	shi chang zhi xiang chan ye	1
+市场规模阈值	shi chang gui mo yu zhi	1
+市辖县体制	shi xia xian ti zhi	1
+市镇景观	shi zhen jing guan	1
+市镇聚落	shi zhen ju luo	1
+布希曼人	bu xi man ren	1
+带状发展	dai zhuang fa zhan	1
+带状种植	dai zhuang zhong zhi	1
+常流河	chang liu he	1
+干化作用	gan hua zuo yong	1
+干旱化	gan han hua	1
+干旱指数	gan han zhi shu	1
+干涸湖	gan he hu	1
+干盐湖	gan yan hu	1
+平原与盆地	ping yuan yu pen di	1
+平原海岸	ping yuan hai an	1
+平夷作用	ping yi zuo yong	1
+平夷面	ping yi mian	1
+平射投影	ping she tou ying	1
+平移断层	ping yi duan ceng	1
+平行演化	ping xing yan hua	1
+平衡邻里	ping heng lin li	1
+平面投影	ping mian tou ying	1
+年中人口	nian zhong ren kou	1
+年正常径流	nian zheng chang jing liu	1
+年温差	nian wen cha	1
+年鉴学派	nian jian xue pai	1
+年雨量	nian yu liang	1
+年龄与性别结构	nian ling yu xing bie jie gou	1
+广域分布	guang yu fen bu	1
+应用地图学	ying yong di tu xue	1
+应用地形学	ying yong di xing xue	1
+应用地理学	ying yong di li xue	1
+应用气候学	ying yong qi hou xue	1
+应用纲要	ying yong gang yao	1
+应用自然地理学	ying yong zi ran di li xue	1
+底土层	di tu ceng	1
+废水灌溉	fei shui guan gai	1
+座标几何	zuo biao ji he	1
+座标系统	zuo biao xi tong	1
+廉价商店	lian jia shang dian	1
+建制市	jian zhi shi	1
+建筑气候	jian zhu qi hou	1
+开放式空间信息联盟	kai fang shi kong jian xin xi lian meng	1
+开放式问卷	kai fang shi wen juan	1
+异地同名	yi di tong ming	1
+异质地志	yi zhi di zhi	1
+引力模式	yin li mo shi	1
+张裂板块边缘	zhang lie ban kuai bian yuan	1
+弧前槽	hu qian cao	1
+弧形地滑	hu xing di hua	1
+弹性专业化	tan xing zhuan ye hua	1
+弹性制造体系	tan xing zhi zao ti xi	1
+弹性生产	tan xing sheng chan	1
+强迫迁移	qiang po qian yi	1
+形式区域	xing shi qu yu	1
+形式效用	xing shi xiao yong	1
+形状分析	xing zhuang fen xi	1
+彩色合成	cai se he cheng	1
+彩色增强	cai se zeng qiang	1
+徐升多边形	xu sheng duo bian xing	1
+微大陆	wei da lu	1
+微栖地	wei qi di	1
+微波辐射计	wei bo fu she ji	1
+心土层	xin tu ceng	1
+念珠湖	nian zhu hu	1
+性别地理学	xing bie di li xue	1
+总光合作用	zong guang he zuo yong	1
+悬冰河	xuan bing he	1
+悬浮负荷	xuan fu fu he	1
+成像雷达	cheng xiang lei da	1
+成土作用	cheng tu zuo yong	1
+成本距离	cheng ben ju li	1
+成长极理论	cheng zhang ji li lun	1
+戴维斯循环	dai wei si xun huan	1
+扇形模式	shan xing mo shi	1
+扇形都市	shan xing du shi	1
+手提箱农民	shou ti xiang nong min	1
+扩张型扩散	kuo zhang xing kuo san	1
+扩散中心	kuo san zhong xin	1
+扩散曲线	kuo san qu xian	1
+扩散障碍	kuo san zhang ai	1
+扫动负荷	sao dong fu he	1
+承向河	cheng xiang he	1
+技术性失业	ji shu xing shi ye	1
+技术性贸易障碍协定	ji shu xing mao yi zhang ai xie ding	1
+抢水河	qiang shui he	1
+抢水湾	qiang shui wan	1
+拉丁美洲地理	la ding mei zhou di li	1
+指准化石	zhi zhun hua shi	1
+指准矿物	zhi zhun kuang wu	1
+指数变换	zhi shu bian huan	1
+指针化石	zhi zhen hua shi	1
+指针植物	zhi zhen zhi wu	1
+指针群落	zhi zhen qun luo	1
+换质作用	huan zhi zuo yong	1
+掘凿曲流	jue zao qu liu	1
+掠夺经济	lve duo jing ji	1
+探索性空间数据分析	tan suo xing kong jian shu ju fen xi	1
+接触场	jie chu chang	1
+接触式扩散	jie chu shi kuo san	1
+推压流	tui ya liu	1
+推拉因素	tui la yin su	1
+推拉理论	tui la li lun	1
+推移质	tui yi zhi	1
+推移载	tui yi zai	1
+描述性数据	miao shu xing shu ju	1
+摆荡型河道	bai dang xing he dao	1
+摩擦效应	mo ca xiao ying	1
+改向河	gai xiang he	1
+放射性废弃物	fang she xing fei qi wu	1
+放射性碳定年	fang she xing tan ding nian	1
+放牧业	fang mu ye	1
+政府间气候变迁委员会	zheng fu jian qi hou bian qian wei yuan hui	1
+救援效应	jiu yuan xiao ying	1
+教育地理学	jiao yu di li xue	1
+敞田制度	chang tian zhi du	1
+散射作用	san she zuo yong	1
+数值制图系统	shu zhi zhi tu xi tong	1
+数值图像处理	shu zhi tu xiang chu li	1
+数值地表模型	shu zhi di biao mo xing	1
+数值高程模型	shu zhi gao cheng mo xing	1
+数字落差	shu zi luo cha	1
+数字都市	shu zi du shi	1
+数据共用	shu ju gong yong	1
+数据压缩比	shu ju ya suo bi	1
+数据叠合	shu ju die he	1
+数据可及性	shu ju ke ji xing	1
+数据可操作性	shu ju ke cao zuo xing	1
+数据品质	shu ju pin zhi	1
+数据品质控制	shu ju pin zhi kong zhi	1
+数据品质模式	shu ju pin zhi mo shi	1
+数据截取	shu ju jie qu	1
+数据控制安全性	shu ju kong zhi an quan xing	1
+数据矢量化	shu ju shi liang hua	1
+数据细微性	shu ju xi wei xing	1
+数据结构转换	shu ju jie gou zhuan huan	1
+数据萃取	shu ju cui qu	1
+数据详尽性	shu ju xiang jin xing	1
+数据集系列	shu ju ji xi lie	1
+文化决定论	wen hua jue ding lun	1
+文化地景	wen hua di jing	1
+文化地理学	wen hua di li xue	1
+文化岛	wen hua dao	1
+文化接触	wen hua jie chu	1
+文化政治学	wen hua zheng zhi xue	1
+文化源地	wen hua yuan di	1
+文化演化	wen hua yan hua	1
+文化熔炉	wen hua rong lu	1
+文化生态学	wen hua sheng tai xue	1
+文化生物地理学	wen hua sheng wu di li xue	1
+文化结丛	wen hua jie cong	1
+文化趋同	wen hua qu tong	1
+文化趋异	wen hua qu yi	1
+文化转向	wen hua zhuan xiang	1
+文化转移	wen hua zhuan yi	1
+文化边界	wen hua bian jie	1
+文化过程	wen hua guo cheng	1
+文化适应	wen hua shi ying	1
+文化集成	wen hua ji cheng	1
+文明都市	wen ming du shi	1
+斜向河	xie xiang he	1
+斜移断层	xie yi duan ceng	1
+断头河	duan tou he	1
+断层崖	duan ceng ya	1
+断层泥	duan ceng ni	1
+断层海岸	duan ceng hai an	1
+断层线崖	duan ceng xian ya	1
+断错脊	duan cuo ji	1
+断面擦痕	duan mian ca hen	1
+斯通波利型喷发	si tong bo li xing pen fa	1
+新国际分工	xin guo ji fen gong	1
+新地理学	xin di li xue	1
+新实证主义	xin shi zheng zhu yi	1
+新实证主义认识论	xin shi zheng zhu yi ren shi lun	1
+新实证论	xin shi zheng lun	1
+新月丘	xin yue qiu	1
+新月丘链	xin yue qiu lian	1
+新月形沙垄	xin yue xing sha long	1
+新构造运动	xin gou zao yun dong	1
+新热带植物区	xin re dai zhi wu qu	1
+新特有种	xin te you zhong	1
+方位基点	fang wei ji dian	1
+方位投影	fang wei tou ying	1
+方位角法	fang wei jiao fa	1
+族群地理学	zu qun di li xue	1
+族群性	zu qun xing	1
+族群聚居区	zu qun ju ju qu	1
+族群观光	zu qun guan guang	1
+日均温	ri jun wen	1
+日昝投影	ri zan tou ying	1
+日本离岸市场	ri ben li an shi chang	1
+日照正午	ri zhao zheng wu	1
+日照风化	ri zhao feng hua	1
+旧省名	jiu sheng ming	1
+旱境土	han jing tu	1
+旱生化	han sheng hua	1
+旱生栖地	han sheng qi di	1
+旱生群落	han sheng qun luo	1
+时空分辨率	shi kong fen bian lv	1
+时空地理学	shi kong di li xue	1
+时空收敛	shi kong shou lian	1
+时空耦合	shi kong ou he	1
+时空路径	shi kong lu jing	1
+时空辐散	shi kong fu san	1
+时间地理学	shi jian di li xue	1
+时间延滞	shi jian yan zhi	1
+易达性	yi da xing	1
+易达性指数	yi da xing zhi shu	1
+显域土	xian yu tu	1
+晕渲法	yun xuan fa	1
+晕滃法	yun weng fa	1
+晚期扩张阶段	wan qi kuo zhang jie duan	1
+普林尼型喷发	pu lin ni xing pen fa	1
+普通冻土学	pu tong dong tu xue	1
+普通地理学	pu tong di li xue	1
+晶格形态	jing ge xing tai	1
+暂时性聚落	zan shi xing ju luo	1
+暂时性迁移	zan shi xing qian yi	1
+暂时湖	zan shi hu	1
+暖冰川	nuan bing chuan	1
+暖囚锢	nuan qiu gu	1
+暗棕壤	an zong rang	1
+暴雨迳流	bao yu jing liu	1
+曲流切断	qu liu qie duan	1
+曲流心	qu liu xin	1
+曲流河道	qu liu he dao	1
+曲线计	qu xian ji	1
+曼宁粗糙系数	man ning cu cao xi shu	1
+替代水准	ti dai shui zhun	1
+最低成本理论	zui di cheng ben li lun	1
+最近邻指数	zui jin lin zhi shu	1
+最适人口	zui shi ren kou	1
+最适都市规模	zui shi du shi gui mo	1
+月均温	yue jun wen	1
+有机耕作	you ji geng zuo	1
+有机质层	you ji zhi ceng	1
+有毒废弃物	you du fei qi wu	1
+未充分就业	wei chong fen jiu ye	1
+本吉拉洋流	ben ji la yang liu	1
+机械性风化	ji xie xing feng hua	1
+机能主义研究取向	ji neng zhu yi yan jiu qu xiang	1
+杂异化	za yi hua	1
+材积量	cai ji liang	1
+板块边缘	ban kuai bian yuan	1
+极化过程	ji hua guo cheng	1
+极圈气旋带	ji quan qi xuan dai	1
+极地东风	ji di dong feng	1
+极地冰原	ji di bing yuan	1
+极地动物群	ji di dong wu qun	1
+极地环流	ji di huan liu	1
+极地胞	ji di bao	1
+极地苔原	ji di tai yuan	1
+极地高压	ji di gao ya	1
+极地高压带	ji di gao ya dai	1
+极相群落	ji xiang qun luo	1
+极锋入侵	ji feng ru qin	1
+极锋喷流	ji feng pen liu	1
+构造力	gou zao li	1
+构造变动地形	gou zao bian dong di xing	1
+构造地形	gou zao di xing	1
+构造地形学	gou zao di xing xue	1
+构造地貌	gou zao di mao	1
+构造盆地	gou zao pen di	1
+构造阶地	gou zao jie di	1
+枢纽断层	shu niu duan ceng	1
+柏克莱学派	bai ke lai xue pai	1
+染色体地理学	ran se ti di li xue	1
+柯本气候分类	ke ben qi hou fen lei	1
+标准交换格式	biao zhun jiao huan ge shi	1
+标准化死亡率	biao zhun hua si wang lv	1
+标准时间系统	biao zhun shi jian xi tong	1
+标准纬线	biao zhun wei xian	1
+标准经线	biao zhun jing xian	1
+树干流	shu gan liu	1
+树枝状沙丘	shu zhi zhuang sha qiu	1
+树轮年代学	shu lun nian dai xue	1
+树轮气候学	shu lun qi hou xue	1
+栖地碎裂化	qi di sui lie hua	1
+核子冬天	he zi dong tian	1
+根系层	gen xi ceng	1
+格莱闽银行	ge lai min yin hang	1
+桌面型地理信息系统	zhuo mian xing di li xin xi xi tong	1
+棕漠土	zong mo tu	1
+棕红壤	zong hong rang	1
+棕色针叶林土	zong se zhen ye lin tu	1
+棕钙土	zong gai tu	1
+森林上限	sen lin shang xian	1
+森林动物群	sen lin dong wu qun	1
+森林气候	sen lin qi hou	1
+森林水文学	sen lin shui wen xue	1
+森林沼泽	sen lin zhao ze	1
+森林沼泽化	sen lin zhao ze hua	1
+森林线	sen lin xian	1
+植物地理学	zhi wu di li xue	1
+植物相	zhi wu xiang	1
+植物群丛	zhi wu qun cong	1
+植物群系	zhi wu qun xi	1
+植被区划	zhi bei qu hua	1
+植被垂直分带	zhi bei chui zhi fen dai	1
+植被型态	zhi bei xing tai	1
+植被演替	zhi bei yan ti	1
+模拟模式	mo ni mo shi	1
+模糊容许	mo hu rong xu	1
+横沙丘	heng sha qiu	1
+横移断层	heng yi duan ceng	1
+横麦卡托投影	heng mai ka tuo tou ying	1
+次像元	ci xiang yuan	1
+次生植物演替	ci sheng zhi wu yan ti	1
+次生海岸	ci sheng hai an	1
+次生演替	ci sheng yan ti	1
+次级数据	ci ji shu ju	1
+正回馈	zheng hui kui	1
+正地形	zheng di xing	1
+正射图像	zheng she tu xiang	1
+正射图像图	zheng she tu xiang tu	1
+正形投影	zheng xing tou ying	1
+残积土	can ji tu	1
+残积景观	can ji jing guan	1
+残积风化层	can ji feng hua ceng	1
+殖民地地理学	zhi min di di li xue	1
+毒害废弃物	du hai fei qi wu	1
+比较水文学	bi jiao shui wen xue	1
+民俗文化地理学	min su wen hua di li xue	1
+民族地理学	min zu di li xue	1
+民族志学者	min zu zhi xue zhe	1
+气候仿真	qi hou fang zhen	1
+气候区划	qi hou qu hua	1
+气候变化纲要公约	qi hou bian hua gang yao gong yue	1
+气候回馈机制	qi hou hui kui ji zhi	1
+气候地形学	qi hou di xing xue	1
+气候形成因子	qi hou xing cheng yin zi	1
+气候志	qi hou zhi	1
+气候指数	qi hou zhi shu	1
+气候振动	qi hou zhen dong	1
+气候演变	qi hou yan bian	1
+气候监测	qi hou jian ce	1
+气候观测	qi hou guan ce	1
+气候评估	qi hou ping gu	1
+气候诊断	qi hou zhen duan	1
+气候距平	qi hou ju ping	1
+气候重建	qi hou chong jian	1
+气压梯度力	qi ya ti du li	1
+气旋降水	qi xuan jiang shui	1
+气迁移元素	qi qian yi yuan su	1
+氧化土	yang hua tu	1
+氧循环	yang xun huan	1
+水下三角洲	shui xia san jiao zhou	1
+水下岸坡	shui xia an po	1
+水下沙洲	shui xia sha zhou	1
+水下阶地	shui xia jie di	1
+水位流量关系	shui wei liu liang guan xi	1
+水力作用	shui li zuo yong	1
+水力几何	shui li ji he	1
+水力半径	shui li ban jing	1
+水化学地理学	shui hua xue di li xue	1
+水半球	shui ban qiu	1
+水平降水	shui ping jiang shui	1
+水文作用	shui wen zuo yong	1
+水文制图	shui wen zhi tu	1
+水文区划	shui wen qu hua	1
+水文历线	shui wen li xian	1
+水文实验	shui wen shi yan	1
+水文年	shui wen nian	1
+水文年报	shui wen nian bao	1
+水文情势	shui wen qing shi	1
+水文效应	shui wen xiao ying	1
+水文模式	shui wen mo shi	1
+水文物理学	shui wen wu li xue	1
+水文系列	shui wen xi lie	1
+水文经济学	shui wen jing ji xue	1
+水生生态系	shui sheng sheng tai xi	1
+水系型态	shui xi xing tai	1
+水系密度	shui xi mi du	1
+水系断错	shui xi duan cuo	1
+水系结构定律	shui xi jie gou ding lv	1
+水系网	shui xi wang	1
+水系错动	shui xi cuo dong	1
+水迁移元素	shui qian yi yuan su	1
+永久性迁移	yong jiu xing qian yi	1
+永冻土下限	yong dong tu xia xian	1
+永冻土退化	yong dong tu tui hua	1
+永冻层面	yong dong ceng mian	1
+永冻气候	yong dong qi hou	1
+永续林业	yong xu lin ye	1
+永续生产	yong xu sheng chan	1
+污染负载	wu ran fu zai	1
+汽车宿营地	qi che su ying di	1
+沃罗诺伊图	wo luo nuo yi tu	1
+沃罗诺伊型态	wo luo nuo yi xing tai	1
+沉积物平衡	chen ji wu ping heng	1
+沉积物收支	chen ji wu shou zhi	1
+沉积物运动	chen ji wu yun dong	1
+沉积物通量	chen ji wu tong liang	1
+沙丘分类	sha qiu fen lei	1
+沙丘岩	sha qiu yan	1
+沙丘形态	sha qiu xing tai	1
+沙丘移动	sha qiu yi dong	1
+沙丘脊	sha qiu ji	1
+沙丘顶	sha qiu ding	1
+沙漠农业	sha mo nong ye	1
+沙漠动物群	sha mo dong wu qun	1
+沙漠土壤	sha mo tu rang	1
+沙漠地形学	sha mo di xing xue	1
+沙漠学	sha mo xue	1
+沙漠岩漆	sha mo yan qi	1
+沙漠滞面	sha mo zhi mian	1
+沙漠草原	sha mo cao yuan	1
+沙质沙漠	sha zhi sha mo	1
+河口沙洲	he kou sha zhou	1
+河岸生物相	he an sheng wu xiang	1
+河川数目定律	he chuan shu mu ding lv	1
+河川级序	he chuan ji xu	1
+河川袭夺	he chuan xi duo	1
+河床负荷	he chuang fu he	1
+河曲沙洲	he qu sha zhou	1
+河流作用	he liu zuo yong	1
+河流偏移	he liu pian yi	1
+河流剖面	he liu pou mian	1
+河流含沙量	he liu han sha liang	1
+河流喀斯特	he liu ka si te	1
+河流地形	he liu di xing	1
+河流地形学	he liu di xing xue	1
+河流搬运	he liu ban yun	1
+河流搬运作用	he liu ban yun zuo yong	1
+河流搬运力	he liu ban yun li	1
+河流水化学	he liu shui hua xue	1
+河流等级	he liu deng ji	1
+河流系统	he liu xi tong	1
+河流补注	he liu bu zhu	1
+河流袭夺	he liu xi duo	1
+河流负荷	he liu fu he	1
+河流输沙量	he liu shu sha liang	1
+河道沙洲	he dao sha zhou	1
+河道等级	he dao deng ji	1
+河阶崖	he jie ya	1
+河阶面	he jie mian	1
+油母质	you mu zhi	1
+沼泽土	zhao ze tu	1
+沼泽水文学	zhao ze shui wen xue	1
+沼泽演化	zhao ze yan hua	1
+沿岸带	yan an dai	1
+沿岸沙洲	yan an sha zhou	1
+沿岸漂沙	yan an piao sha	1
+泛北极植物区	fan bei ji zhi wu qu	1
+泛南极植物区	fan nan ji zhi wu qu	1
+泛域土	fan yu tu	1
+波建台地	bo jian tai di	1
+波成阶地	bo cheng jie di	1
+波斯湾合作会议	bo si wan he zuo hui yi	1
+波浪折射	bo lang zhe she	1
+波状气旋	bo zhuang qi xuan	1
+波蚀台	bo shi tai	1
+波蚀棚	bo shi peng	1
+泥沙运动	ni sha yun dong	1
+泥沙通量	ni sha tong liang	1
+泥炭丘	ni tan qiu	1
+泥炭导热系数	ni tan dao re xi shu	1
+泥炭形成	ni tan xing cheng	1
+泥炭形成作用	ni tan xing cheng zuo yong	1
+泥炭微生物	ni tan wei sheng wu	1
+泥炭收缩系数	ni tan shou suo xi shu	1
+泥炭腐殖酸	ni tan fu zhi suan	1
+泥质沙漠	ni zhi sha mo	1
+注出冰河	zhu chu bing he	1
+泰勒主义	tai le zhu yi	1
+泰勒化	tai le hua	1
+洋葱状风化	yang cong zhuang feng hua	1
+洗出层	xi chu ceng	1
+洛梅协定	luo mei xie ding	1
+洞穴冰	dong xue bing	1
+洞穴堆积	dong xue dui ji	1
+洞穴灰华	dong xue hui hua	1
+洞穴碎屑沉积	dong xue sui xie chen ji	1
+洪水调查	hong shui diao cha	1
+洪水重现期	hong shui chong xian qi	1
+洪积扇	hong ji shan	1
+洪积物	hong ji wu	1
+洲潟海岸	zhou xi hai an	1
+活动分派模式	huo dong fen pai mo shi	1
+活动构造	huo dong gou zao	1
+活动构造作用	huo dong gou zao zuo yong	1
+流域分水岭	liu yu fen shui ling	1
+流水作用	liu shui zuo yong	1
+流溅带	liu jian dai	1
+流线图	liu xian tu	1
+流量历线	liu liang li xian	1
+浊流岩	zhuo liu yan	1
+浪裂带	lang lie dai	1
+浪裂线	lang lie xian	1
+海准变动	hai zhun bian dong	1
+海准面	hai zhun mian	1
+海准面上升	hai zhun mian shang sheng	1
+海准面变化	hai zhun mian bian hua	1
+海岸后置带	hai an hou zhi dai	1
+海岸地形	hai an di xing	1
+海岸地形学	hai an di xing xue	1
+海岸基线	hai an ji xian	1
+海岸平原	hai an ping yuan	1
+海岸沙丘	hai an sha qiu	1
+海岸湿地	hai an shi di	1
+海岸缓冲带	hai an huan chong dai	1
+海平面变化	hai ping mian bian hua	1
+海底山	hai di shan	1
+海底岸坡	hai di an po	1
+海底阶地	hai di jie di	1
+海底隆起	hai di long qi	1
+海桌山	hai zhuo shan	1
+海洋功能区	hai yang gong neng qu	1
+海洋功能带	hai yang gong neng dai	1
+海洋动物群	hai yang dong wu qun	1
+海洋地壳	hai yang di qiao	1
+海洋地形	hai yang di xing	1
+海洋地理学	hai yang di li xue	1
+海洋性冰河	hai yang xing bing he	1
+海洋气候学	hai yang qi hou xue	1
+海洋水文学	hai yang shui wen xue	1
+海洋盆地	hai yang pen di	1
+海滨砂矿	hai bin sha kuang	1
+海滩养护	hai tan yang hu	1
+海积作用	hai ji zuo yong	1
+海积地形	hai ji di xing	1
+海积阶地	hai ji jie di	1
+海蚀作用	hai shi zuo yong	1
+海蚀地形	hai shi di xing	1
+海蚀崖	hai shi ya	1
+海蚀柱	hai shi zhu	1
+海蚀门	hai shi men	1
+海蚀阶地	hai shi jie di	1
+海龙卷	hai long juan	1
+消费地理学	xiao fei di li xue	1
+消费性服务	xiao fei xing fu wu	1
+涌泉带	yong quan dai	1
+涨水翼	zhang shui yi	1
+液性黏土	ye xing nian tu	1
+淀积作用	dian ji zuo yong	1
+淀积土	dian ji tu	1
+淋淀作用	lin dian zuo yong	1
+淋淀化作用	lin dian hua zuo yong	1
+淋淀化土	lin dian hua tu	1
+淋淀化淋溶土	lin dian hua lin rong tu	1
+淋淀土	lin dian tu	1
+淋淀层	lin dian ceng	1
+淘选作用	tao xuan zuo yong	1
+淡水沼泽	dan shui zhao ze	1
+深海平原	shen hai ping yuan	1
+深海热泉	shen hai re quan	1
+深潜流带溶洞	shen qian liu dai rong dong	1
+混合农业	hun he nong ye	1
+混合岩	hun he yan	1
+混合遗产	hun he yi chan	1
+混同层	hun tong ceng	1
+混杂认同	hun za ren tong	1
+混浊砂岩	hun zhuo sha yan	1
+渗水带	shen shui dai	1
+渗流带	shen liu dai	1
+渗流水	shen liu shui	1
+渗流溶洞	shen liu rong dong	1
+温冰川	wen bing chuan	1
+温带地中海型气候	wen dai di zhong hai xing qi hou	1
+温带常绿阔叶林	wen dai chang lv kuo ye lin	1
+温带沙漠气候	wen dai sha mo qi hou	1
+温带湿润气候	wen dai shi run qi hou	1
+温带草原	wen dai cao yuan	1
+温带落叶林	wen dai luo ye lin	1
+港口地域群体	gang kou di yu qun ti	1
+港口都市	gang kou du shi	1
+游憩商业区	you qi shang ye qu	1
+游憩承载量	you qi cheng zai liang	1
+游憩机会频谱	you qi ji hui pin pu	1
+游移湖	you yi hu	1
+湖水环流	hu shui huan liu	1
+湖泊优养化	hu po you yang hua	1
+湖泊地形	hu po di xing	1
+湖泊水平衡	hu po shui ping heng	1
+湖泊沼泽化	hu po zhao ze hua	1
+湖泊蓄水量	hu po xu shui liang	1
+湖积平原	hu ji ping yuan	1
+湖蚀崖	hu shi ya	1
+湾内沙洲	wan nei sha zhou	1
+湿地温室气体	shi di wen shi qi ti	1
+湿地生态系统劣化	shi di sheng tai xi tong lie hua	1
+湿地生态系统退化	shi di sheng tai xi tong tui hua	1
+湿寒土	shi han tu	1
+湿度指数	shi du zhi shu	1
+湿润副热带气候	shi run fu re dai qi hou	1
+湿润大陆性气候	shi run da lu xing qi hou	1
+湿草原	shi cao yuan	1
+溢出冰河	yi chu bing he	1
+溶蚀残丘	rong shi can qiu	1
+溶蚀洼地	rong shi wa di	1
+溶解负载	rong jie fu zai	1
+溶解质	rong jie zhi	1
+滑落面	hua luo mian	1
+滑走坡	hua zou po	1
+滨外区	bin wai qu	1
+滨外沙洲	bin wai sha zhou	1
+滩潭系列	tan tan xi lie	1
+滩脊平原	tan ji ping yuan	1
+演替阶段	yan ti jie duan	1
+漫射辐射	man she fu she	1
+潜冰针	qian bing zhen	1
+潜势溪流	qian shi xi liu	1
+潜在沙漠化土地	qian zai sha mo hua tu di	1
+潜流带	qian liu dai	1
+潭濑系列	tan lai xi lie	1
+潮下带	chao xia dai	1
+潮汐三角洲	chao xi san jiao zhou	1
+潮汐河口	chao xi he kou	1
+潮汐滩地	chao xi tan di	1
+潮流沙脊	chao liu sha ji	1
+澳大利亚植物区	ao da li ya zhi wu qu	1
+澳大利亚界	ao da li ya jie	1
+激光遥测	ji guang yao ce	1
+激浪带	ji lang dai	1
+激进地理学	ji jin di li xue	1
+灌丛沙丘	guan cong sha qiu	1
+灌丛湿地	guan cong shi di	1
+火山作用	huo shan zuo yong	1
+火山弧	huo shan hu	1
+火山泥流	huo shan ni liu	1
+火山海岸	huo shan hai an	1
+火山渣	huo shan zha	1
+火山碎屑	huo shan sui xie	1
+火山管	huo shan guan	1
+火山角砾岩	huo shan jiao li yan	1
+灰化作用	hui hua zuo yong	1
+灰化层	hui hua ceng	1
+灰化淋溶土	hui hua lin rong tu	1
+灰岩洼盆	hui yan wa pen	1
+灰岩盆地	hui yan pen di	1
+灰岩锥丘	hui yan zhui qiu	1
+灰棕漠土	hui zong mo tu	1
+灰漠土	hui mo tu	1
+灰色森林土	hui se sen lin tu	1
+灰褐土	hui he tu	1
+灰钙土	hui gai tu	1
+灰阶分辨率	hui jie fen bian lv	1
+灰黑土	hui hei tu	1
+灾害地图	zai hai di tu	1
+灾害地理学	zai hai di li xue	1
+点分布型态	dian fen bu xing tai	1
+点子图	dian zi tu	1
+点对多边形判别	dian dui duo bian xing pan bie	1
+点形态分析	dian xing tai fen xi	1
+点源污染	dian yuan wu ran	1
+点阵式绘图机	dian zhen shi hui tu ji	1
+热力喀斯特	re li ka si te	1
+热带东风	re dai dong feng	1
+热带地理学	re dai di li xue	1
+热带季风林	re dai ji feng lin	1
+热带栽培业	re dai zai pei ye	1
+热带气旋雨	re dai qi xuan yu	1
+热带湿润气候	re dai shi run qi hou	1
+热带疏林高草原	re dai shu lin gao cao yuan	1
+热带莽原气候	re dai mang yuan qi hou	1
+热泉喷口	re quan pen kou	1
+热液矿脉	re ye kuang mai	1
+熔岩台地	rong yan tai di	1
+熔岩平原	rong yan ping yuan	1
+熔岩高原	rong yan gao yuan	1
+熔接凝灰岩	rong jie ning hui yan	1
+熔结凝灰岩	rong jie ning hui yan	1
+爬升沙丘	pa sheng sha qiu	1
+物种库	wu zhong ku	1
+物种恒定性	wu zhong heng ding xing	1
+特化中心	te hua zhong xin	1
+犯罪地理学	fan zui di li xue	1
+独特论	du te lun	1
+狭温性生物	xia wen xing sheng wu	1
+猪背岭	zhu bei ling	1
+猪背脊	zhu bei ji	1
+环域分析	huan yu fen xi	1
+环境仿真	huan jing fang zhen	1
+环境伦理	huan jing lun li	1
+环境冲击分析	huan jing chong ji fen xi	1
+环境决定论	huan jing jue ding lun	1
+环境动力学	huan jing dong li xue	1
+环境品质指数	huan jing pin zhi zhi shu	1
+环境地球化学	huan jing di qiu hua xue	1
+环境地理学	huan jing di li xue	1
+环境基准	huan jing ji zhun	1
+环境建模	huan jing jian mo	1
+环境气候学	huan jing qi hou xue	1
+环境水文学	huan jing shui wen xue	1
+环境生态毒理学	huan jing sheng tai du li xue	1
+环境认知	huan jing ren zhi	1
+环境论	huan jing lun	1
+环境负载力	huan jing fu zai li	1
+环境遥测	huan jing yao ce	1
+环境阈值	huan jing yu zhi	1
+环太平洋带	huan tai ping yang dai	1
+环流丘	huan liu qiu	1
+环状都市	huan zhuang du shi	1
+现象地理学	xian xiang di li xue	1
+现象环境	xian xiang huan jing	1
+现金作物	xian jin zuo wu	1
+珊瑚礁海岸	shan hu jiao hai an	1
+理想都市	li xiang du shi	1
+生产力分派	sheng chan li fen pai	1
+生产者服务业	sheng chan zhe fu wu ye	1
+生态决定论	sheng tai jue ding lun	1
+生态分区	sheng tai fen qu	1
+生态分析	sheng tai fen xi	1
+生态地图	sheng tai di tu	1
+生态水文学	sheng tai shui wen xue	1
+生态演替	sheng tai yan ti	1
+生态热点	sheng tai re dian	1
+生态生物地理学	sheng tai sheng wu di li xue	1
+生态能量循环	sheng tai neng liang xun huan	1
+生态脆弱带	sheng tai cui ruo dai	1
+生态赤字	sheng tai chi zi	1
+生态过渡带	sheng tai guo du dai	1
+生态都市	sheng tai du shi	1
+生物保育	sheng wu bao yu	1
+生物分布学	sheng wu fen bu xue	1
+生物区系	sheng wu qu xi	1
+生物可利用性	sheng wu ke li yong xing	1
+生物喀斯特	sheng wu ka si te	1
+生物地球化学区	sheng wu di qiu hua xue qu	1
+生物地理学	sheng wu di li xue	1
+生物地理气候	sheng wu di li qi hou	1
+生物庇护所	sheng wu bi hu suo	1
+生物循环	sheng wu xun huan	1
+生物性海岸	sheng wu xing hai an	1
+生物指针	sheng wu zhi zhen	1
+生物放大作用	sheng wu fang da zuo yong	1
+生物气候	sheng wu qi hou	1
+生物气候学	sheng wu qi hou xue	1
+生物气候律	sheng wu qi hou lv	1
+生物浓缩	sheng wu nong suo	1
+生物浓缩系数	sheng wu nong suo xi shu	1
+生物生产力	sheng wu sheng chan li	1
+生物石灰岩地形	sheng wu shi hui yan di xing	1
+生物累积	sheng wu lei ji	1
+生物群聚	sheng wu qun ju	1
+生物迁移	sheng wu qian yi	1
+生物驯化	sheng wu xun hua	1
+生痕化石	sheng hen hua shi	1
+生质能	sheng zhi neng	1
+田园主义	tian yuan zhu yi	1
+田间含水量	tian jian han shui liang	1
+田间容量	tian jian rong liang	1
+田间微气候	tian jian wei qi hou	1
+申根公约	shen gen gong yue	1
+电脑图形数据标准规范	dian nao tu xing shu ju biao zhun gui fan	1
+电脑地图学	dian nao di tu xue	1
+疏松岩性土	shu song yan xing tu	1
+疏林高草原	shu lin gao cao yuan	1
+疾病管制中心	ji bing guan zhi zhong xin	1
+病媒传染疾病	bing mei chuan ran ji bing	1
+痛痛病	tong tong bing	1
+皇家地理学会	huang jia di li xue hui	1
+盆岭地形	pen ling di xing	1
+盐分平衡	yan fen ping heng	1
+盐化作用	yan hua zuo yong	1
+盐碱沼泽	yan jian zhao ze	1
+盐结晶作用	yan jie jing zuo yong	1
+监督式分类	jian du shi fen lei	1
+盛行西风	sheng xing xi feng	1
+直接环境梯度	zhi jie huan jing ti du	1
+相对区位	xiang dui qu wei	1
+相对地理空间	xiang dui di li kong jian	1
+盾状火山	dun zhuang huo shan	1
+矢量数据模式	shi liang shu ju mo shi	1
+矢量数据结构	shi liang shu ju jie gou	1
+矢量模式	shi liang mo shi	1
+石楠灌丛	shi nan guan cong	1
+石灰岩地形	shi hui yan di xing	1
+石灰阱	shi hui jing	1
+石膏土	shi gao tu	1
+矶波带	ji bo dai	1
+矿业都市	kuang ye du shi	1
+砂质沙漠	sha zhi sha mo	1
+研发区位	yan fa qu wei	1
+破浪带	po lang dai	1
+破裂带	po lie dai	1
+硅铝化	gui lv hua	1
+硅铝化作用	gui lv hua zuo yong	1
+碎浪带	sui lang dai	1
+碱化作用	jian hua zuo yong	1
+磁极倒转	ci ji dao zhuan	1
+磨蚀作用	mo shi zuo yong	1
+社会再制	she hui zai zhi	1
+社会地域分析	she hui di yu fen xi	1
+社会地理学	she hui di li xue	1
+社会安全体系	she hui an quan ti xi	1
+社会梯度	she hui ti du	1
+社会次系统	she hui ci xi tong	1
+社会物理学	she hui wu li xue	1
+社会紊乱	she hui wen luan	1
+社会集成	she hui ji cheng	1
+社区发展协会	she qu fa zhan xie hui	1
+社区发展计划	she qu fa zhan ji hua	1
+社区建筑	she qu jian zhu	1
+社区游憩	she qu you qi	1
+福利地理学	fu li di li xue	1
+福特主义	fu te zhu yi	1
+福特主义模式	fu te zhu yi mo shi	1
+福特主义生产方式	fu te zhu yi sheng chan fang shi	1
+离堆山	li dui shan	1
+离岸水域	li an shui yu	1
+离水海岸	li shui hai an	1
+种族净化	zhong zu jing hua	1
+稀性土石流	xi xing tu shi liu	1
+稳定入渗流	wen ding ru shen liu	1
+稳定流	wen ding liu	1
+稳定空气	wen ding kong qi	1
+稳态流	wen tai liu	1
+穹状沙丘	qiong zhuang sha qiu	1
+空气污染顶盖	kong qi wu ran ding gai	1
+空载遥测	kong zai yao ce	1
+空间交互	kong jian jiao hu	1
+空间交互作用	kong jian jiao hu zuo yong	1
+空间交互作用模式	kong jian jiao hu zuo yong mo shi	1
+空间信息科学	kong jian xin xi ke xue	1
+空间偏好	kong jian pian hao	1
+空间典范	kong jian dian fan	1
+空间分化	kong jian fen hua	1
+空间分工	kong jian fen gong	1
+空间区隔	kong jian qu ge	1
+空间参照	kong jian can zhao	1
+空间均质性	kong jian jun zhi xing	1
+空间定价	kong jian ding jia	1
+空间差距	kong jian cha ju	1
+空间建模	kong jian jian mo	1
+空间异质性	kong jian yi zhi xing	1
+空间惯性	kong jian guan xing	1
+空间成长模式	kong jian cheng zhang mo shi	1
+空间扩散	kong jian kuo san	1
+空间效应	kong jian xiao ying	1
+空间数据仓库	kong jian shu ju cang ku	1
+空间数据基础设施	kong jian shu ju ji chu she shi	1
+空间数据库引擎	kong jian shu ju ku yin qing	1
+空间数据挖掘	kong jian shu ju wa jue	1
+空间查找	kong jian cha zhao	1
+空间独占	kong jian du zhan	1
+空间移转	kong jian yi zhuan	1
+空间竞争	kong jian jing zheng	1
+空间经济学	kong jian jing ji xue	1
+空间经验	kong jian jing yan	1
+空间聚集	kong jian ju ji	1
+空间膜拜	kong jian mo bai	1
+空间行为	kong jian xing wei	1
+空间误差	kong jian wu cha	1
+空间调适	kong jian tiao shi	1
+穿入曲流	chuan ru qu liu	1
+穿入流	chuan ru liu	1
+穿透降水	chuan tou jiang shui	1
+突堤效应	tu di xiao ying	1
+竞争排斥	jing zheng pai chi	1
+竞租曲线	jing zu qu xian	1
+第一级产业	di yi ji chan ye	1
+第三意大利	di san yi da li	1
+第三级产业	di san ji chan ye	1
+第三级产业活动	di san ji chan ye huo dong	1
+第三级产业部门	di san ji chan ye bu men	1
+第二级产业活动	di er ji chan ye huo dong	1
+第二级产业部门	di er ji chan ye bu men	1
+第四级产业	di si ji chan ye	1
+第四级产业活动	di si ji chan ye huo dong	1
+第四级产业部门	di si ji chan ye bu men	1
+第四纪冰河作用	di si ji bing he zuo yong	1
+第四纪黄土	di si ji huang tu	1
+等积投影	deng ji tou ying	1
+等级大小法则	deng ji da xiao fa ze	1
+等角投影	deng jiao tou ying	1
+等费线	deng fei xian	1
+等距投影	deng ju tou ying	1
+等高线间距	deng gao xian jian ju	1
+简括化	jian kuo hua	1
+算术密度	suan shu mi du	1
+管制贸易	guan zhi mao yi	1
+米兰科维奇假说	mi lan ke wei qi jia shuo	1
+类别数据分析	lei bie shu ju fen xi	1
+粒状岩理	li zhuang yan li	1
+粒状崩解	li zhuang beng jie	1
+粒级层	li ji ceng	1
+粒雪盆	li xue pen	1
+粒雪线	li xue xian	1
+粗出生率	cu chu sheng lv	1
+粗密度	cu mi du	1
+粗成长率	cu cheng zhang lv	1
+粗放农业	cu fang nong ye	1
+粗放商业性农业	cu fang shang ye xing nong ye	1
+粗放自给性农业	cu fang zi ji xing nong ye	1
+精实生产	jing shi sheng chan	1
+系统地理学	xi tong di li xue	1
+絮聚作用	xu ju zuo yong	1
+红壤化作用	hong rang hua zuo yong	1
+红树林沼泽	hong shu lin zhao ze	1
+红树林海岸	hong shu lin hai an	1
+红沙土	hong sha tu	1
+纬向环流	wei xiang huan liu	1
+纵沙丘	zong sha qiu	1
+纹沟侵蚀	wen gou qin shi	1
+线型都市	xian xing du shi	1
+组装成本	zu zhuang cheng ben	1
+终极土壤	zhong ji tu rang	1
+终极基准面	zhong ji ji zhun mian	1
+经向传输	jing xiang chuan shu	1
+经向环流	jing xiang huan liu	1
+经济伙伴关系协定	jing ji huo ban guan xi xie ding	1
+经济区位	jing ji qu wei	1
+经济成长模式	jing ji cheng zhang mo shi	1
+经济距离	jing ji ju li	1
+经济零成长	jing ji ling cheng zhang	1
+经纬网格	jing wei wang ge	1
+结构化查找语言	jie gou hua cha zhao yu yan	1
+结节区域	jie jie qu yu	1
+绕极轨道卫星	rao ji gui dao wei xing	1
+绝对地理空间	jue dui di li kong jian	1
+绝对距离	jue dui ju li	1
+绝热冷却	jue re leng que	1
+统计地图	tong ji di tu	1
+统计模式	tong ji mo shi	1
+绳状熔岩	sheng zhuang rong yan	1
+综观气候学	zong guan qi hou xue	1
+绿岛效应	lv dao xiao ying	1
+网格分析	wang ge fen xi	1
+网格数据	wang ge shu ju	1
+网格数据结构	wang ge shu ju jie gou	1
+网络位相	wang luo wei xiang	1
+网络动力学	wang luo dong li xue	1
+网络密度	wang luo mi du	1
+网络指数	wang luo zhi shu	1
+网际空间	wang ji kong jian	1
+罗吉斯模式	luo ji si mo shi	1
+罗士比波	luo shi bi bo	1
+罗宾森投影	luo bin sen tou ying	1
+美国地理学会	mei guo di li xue hui	1
+美国地理学家协会	mei guo di li xue jia xie hui	1
+美墨边境加工出口区	mei mo bian jing jia gong chu kou qu	1
+美洲自由贸易区	mei zhou zi you mao yi qu	1
+群岛国	qun dao guo	1
+群聚分析	qun ju fen xi	1
+群聚都市	qun ju du shi	1
+耕作土壤	geng zuo tu rang	1
+耕作系统	geng zuo xi tong	1
+联合国世界旅游组织	lian he guo shi jie lv you zu zhi	1
+联合国粮食及农业组织	lian he guo liang shi ji nong ye zu zhi	1
+联合国贸易暨发展会议	lian he guo mao yi ji fa zhan hui yi	1
+聚合土体	ju he tu ti	1
+聚落地理学	ju luo di li xue	1
+聚铁网纹土	ju tie wang wen tu	1
+聚集作用	ju ji zuo yong	1
+聚集经济	ju ji jing ji	1
+肥沃月弯	fei wo yue wan	1
+背斜构造	bei xie gou zao	1
+脆弱物种	cui ruo wu zhong	1
+脱盐作用	tuo yan zuo yong	1
+脱硅作用	tuo gui zuo yong	1
+脱碱作用	tuo jian zuo yong	1
+脱钙作用	tuo gai zuo yong	1
+脱钙红土	tuo gai hong tu	1
+腐植质	fu zhi zhi	1
+腐殖质累积作用	fu zhi zhi lei ji zuo yong	1
+腐质化作用	fu zhi hua zuo yong	1
+膨转土	peng zhuan tu	1
+自动化制图	zi dong hua zhi tu	1
+自动数字化	zi dong shu zi hua	1
+自动特征识别	zi dong te zheng shi bie	1
+自动矢量化	zi dong shi liang hua	1
+自流井盆地	zi liu jing pen di	1
+自然侵蚀	zi ran qin shi	1
+自然保留区	zi ran bao liu qu	1
+自然保育	zi ran bao yu	1
+自然区划等级系统	zi ran qu hua deng ji xi tong	1
+自然堤	zi ran di	1
+自然增减	zi ran zeng jian	1
+自然增加率	zi ran zeng jia lv	1
+自然季节现象	zi ran ji jie xian xiang	1
+自然成长率	zi ran cheng zhang lv	1
+自然景观带	zi ran jing guan dai	1
+自然物候	zi ran wu hou	1
+自然资源保育	zi ran zi yuan bao yu	1
+自然资源品质评估	zi ran zi yuan pin zhi ping gu	1
+自然边界	zi ran bian jie	1
+自由水面蒸发	zi you shui mian zheng fa	1
+自由迁移	zi you qian yi	1
+自给性农业	zi ji xing nong ye	1
+自给性经济	zi ji xing jing ji	1
+臭氧层损耗	chou yang ceng sun hao	1
+臭氧层破洞	chou yang ceng po dong	1
+航天飞机成像雷达	hang tian fei ji cheng xiang lei da	1
+航空图像	hang kong tu xiang	1
+航空气候学	hang kong qi hou xue	1
+航空测量	hang kong ce liang	1
+航空照片	hang kong zhao pian	1
+节理组	jie li zu	1
+芮氏地震规模	rui shi di zhen gui mo	1
+花冈岩	hua gang yan	1
+花园都市	hua yuan du shi	1
+花粉分析	hua fen fen xi	1
+苔原气候	tai yuan qi hou	1
+茂草原	mao cao yuan	1
+草原土	cao yuan tu	1
+草原沼泽化	cao yuan zhao ze hua	1
+草地沼泽化	cao di zhao ze hua	1
+草泽湿地	cao ze shi di	1
+莫尔威投影	mo er wei tou ying	1
+莫尔威等积投影	mo er wei deng ji tou ying	1
+莫荷不连续	mo he bu lian xu	1
+莫荷面	mo he mian	1
+莽原气候	mang yuan qi hou	1
+营养层	ying yang ceng	1
+营养阶	ying yang jie	1
+落石堆	luo shi dui	1
+蒙地卡罗模式	meng di ka luo mo shi	1
+蒙特娄议定书	meng te lou yi ding shu	1
+蒸发作用	zheng fa zuo yong	1
+蒸发散作用	zheng fa san zuo yong	1
+蓝色产业	lan se chan ye	1
+蔓延式扩散	man yan shi kuo san	1
+藤田级数	teng tian ji shu	1
+虚拟地理环境	xu ni di li huan jing	1
+蜂窝岩	feng wo yan	1
+蜿蜒河道	wan yan he dao	1
+融合论	rong he lun	1
+融雪迳流	rong xue jing liu	1
+行为地理学	xing wei di li xue	1
+行为日志调查	xing wei ri zhi diao cha	1
+行为环境	xing wei huan jing	1
+行为矩阵	xing wei ju zhen	1
+行为研究取径	xing wei yan jiu qu jing	1
+行政地理学	xing zheng di li xue	1
+行政界线	xing zheng jie xian	1
+行星地理学	xing xing di li xue	1
+行星风	xing xing feng	1
+衍生性商品	yan sheng xing shang pin	1
+衍生数据	yan sheng shu ju	1
+街廓房地产炒作	jie kuo fang di chan chao zuo	1
+街道家具	jie dao jia ju	1
+袋形滩	dai xing tan	1
+被动大陆边缘	bei dong da lu bian yuan	1
+被动式遥测	bei dong shi yao ce	1
+被抢河	bei qiang he	1
+袭夺河	xi duo he	1
+袭夺湾	xi duo wan	1
+裂流道	lie liu dao	1
+裂隙喷发	lie xi pen fa	1
+装配成本	zhuang pei cheng ben	1
+西洛可风	xi luo ke feng	1
+西风距平	xi feng ju ping	1
+覆瓦型洪积扇	fu wa xing hong ji shan	1
+覆盖型喀斯特	fu gai xing ka si te	1
+观光地图	guan guang di tu	1
+观光资源	guan guang zi yuan	1
+规范性空间思维	gui fan xing kong jian si wei	1
+视域图	shi yu tu	1
+视觉立体地图	shi jue li ti di tu	1
+触觉地图	chu jue di tu	1
+计量革命	ji liang ge ming	1
+认知制图	ren zhi zhi tu	1
+认知空间	ren zhi kong jian	1
+认知行为主义	ren zhi xing wei zhu yi	1
+认知距离	ren zhi ju li	1
+设施区位	she shi qu wei	1
+诊断层	zhen duan ceng	1
+诊断特性	zhen duan te xing	1
+诠释数据	quan shi shu ju	1
+语言地理	yu yan di li	1
+豆腐岩	dou fu yan	1
+象征地景	xiang zheng di jing	1
+贝克曼都市体系模式	bei ke man du shi ti xi mo shi	1
+货柜运输	huo gui yun shu	1
+货柜革命	huo gui ge ming	1
+贫草原动物	pin cao yuan dong wu	1
+贫草原土壤	pin cao yuan tu rang	1
+贫草原气候	pin cao yuan qi hou	1
+资本密集产业	zi ben mi ji chan ye	1
+资源保育	zi yuan bao yu	1
+资源分派	zi yuan fen pai	1
+资源导向	zi yuan dao xiang	1
+资源最适化利用	zi yuan zui shi hua li yong	1
+资源生态系统	zi yuan sheng tai xi tong	1
+资源负载力	zi yuan fu zai li	1
+赤道东风	chi dao dong feng	1
+赤道低压带	chi dao di ya dai	1
+赤道带	chi dao dai	1
+赤道无风带	chi dao wu feng dai	1
+赤道槽	chi dao cao	1
+赤道洋流	chi dao yang liu	1
+赫胥黎模式	he xu li mo shi	1
+走向河	zou xiang he	1
+超渗地表迳流	chao shen di biao jing liu	1
+趋同演化	qu tong yan hua	1
+距离反比定律	ju li fan bi ding lv	1
+距离摩擦	ju li mo ca	1
+距离衰减	ju li shuai jian	1
+路径距离	lu jing ju li	1
+跳跃扩散	tiao yue kuo san	1
+转动地滑	zhuan dong di hua	1
+转形断层	zhuan xing duan ceng	1
+输沙平衡	shu sha ping heng	1
+辫状河	bian zhuang he	1
+边坡作用	bian po zuo yong	1
+边界弧	bian jie hu	1
+边疆都市	bian jiang du shi	1
+达西定律	da xi ding lv	1
+迁急点	qian ji dian	1
+迁移劳动力	qian yi lao dong li	1
+迁移劳工	qian yi lao gong	1
+过剩冰	guo sheng bing	1
+过度都市化	guo du du shi hua	1
+过渡沼地	guo du zhao di	1
+运积土	yun ji tu	1
+运输创新	yun shu chuang xin	1
+运输原则	yun shu yuan ze	1
+运输弹性系数	yun shu tan xing xi shu	1
+运输系数	yun shu xi shu	1
+运销地理学	yun xiao di li xue	1
+近岸洋	jin an yang	1
+近岸海	jin an hai	1
+近邻分析	jin lin fen xi	1
+进出口依存度	jin chu kou yi cun du	1
+进口替代产业	jin kou ti dai chan ye	1
+远红外光	yuan hong wai guang	1
+连岛沙洲	lian dao sha zhou	1
+连续性永冻土	lian xu xing yong dong tu	1
+连锁迁移	lian suo qian yi	1
+迳流年内分配	jing liu nian nei fen pei	1
+迳流年际变动	jing liu nian ji bian dong	1
+迳流深度	jing liu shen du	1
+迳流系数	jing liu xi shu	1
+退化带	tui hua dai	1
+退水曲线	tui shui qu xian	1
+退潮流	tui chao liu	1
+适应性扩张	shi ying xing kuo zhang	1
+逆势观光	ni shi guan guang	1
+逆向旅游	ni xiang lv you	1
+逆向河	ni xiang he	1
+逆极化	ni ji hua	1
+逆都市化	ni du shi hua	1
+选举地理学	xuan ju di li xue	1
+递补水准	di bu shui zhun	1
+通信与运输分派	tong xin yu yun shu fen pai	1
+通气带	tong qi dai	1
+造构地形	zao gou di xing	1
+造构盆地	zao gou pen di	1
+道德颓废	dao de tui fei	1
+遗产产业	yi chan chan ye	1
+避险基金	bi xian ji jin	1
+邱念模式	qiu nian mo shi	1
+邻里效应	lin li xiao ying	1
+部分融熔	bu fen rong rong	1
+部门理论	bu men li lun	1
+都市中心专业化指数	du shi zhong xin zhuan ye hua zhi shu	1
+都市体系	du shi ti xi	1
+都市内核	du shi nei he	1
+都市分散	du shi fen san	1
+都市化历程	du shi hua li cheng	1
+都市化曲线	du shi hua qu xian	1
+都市化程度	du shi hua cheng du	1
+都市化经济	du shi hua jing ji	1
+都市区域	du shi qu yu	1
+都市国家	du shi guo jia	1
+都市土地经济学	du shi tu di jing ji xue	1
+都市地域结构	du shi di yu jie gou	1
+都市地理信息系统	du shi di li xin xi xi tong	1
+都市大众运输系统	du shi da zhong yun shu xi tong	1
+都市密度梯度	du shi mi du ti du	1
+都市密度梯度法则	du shi mi du ti du fa ze	1
+都市形态	du shi xing tai	1
+都市影响带	du shi ying xiang dai	1
+都市意象	du shi yi xiang	1
+都市成长	du shi cheng zhang	1
+都市成长极	du shi cheng zhang ji	1
+都市成长阶段	du shi cheng zhang jie duan	1
+都市扩张	du shi kuo zhang	1
+都市机能	du shi ji neng	1
+都市机能分类	du shi ji neng fen lei	1
+都市气候	du shi qi hou	1
+都市水文学	du shi shui wen xue	1
+都市治理	du shi zhi li	1
+都市热岛	du shi re dao	1
+都市生态学	du shi sheng tai xue	1
+都市生态系统	du shi sheng tai xi tong	1
+都市生态经济学	du shi sheng tai jing ji xue	1
+都市社区	du shi she qu	1
+都市纲要计划	du shi gang yao ji hua	1
+都市经济基础理论	du shi jing ji ji chu li lun	1
+都市经济学	du shi jing ji xue	1
+都市结构	du shi jie gou	1
+都市聚落	du shi ju luo	1
+都市聚集	du shi ju ji	1
+都市腹地	du shi fu di	1
+都市蔓延	du shi man yan	1
+都市衰退	du shi shuai tui	1
+都市规模	du shi gui mo	1
+都市规模分布	du shi gui mo fen bu	1
+都市计划中轴线	du shi ji hua zhong zhou xian	1
+都市设计	du shi she ji	1
+都市边缘	du shi bian yuan	1
+都市阶层	du shi jie ceng	1
+酸性硫酸盐土	suan xing liu suan yan tu	1
+采用曲线	cai yong qu xian	1
+采集业	cai ji ye	1
+重力地形	zhong li di xing	1
+重力模式	zhong li mo shi	1
+重力水	zhong li shui	1
+重力滑移	zhong li hua yi	1
+重构区域地理	chong gou qu yu di li	1
+针阔叶混合林	zhen kuo ye hun he lin	1
+钙化作用	gai hua zuo yong	1
+钙层土	gai ceng tu	1
+钙积土	gai ji tu	1
+钦诺克风	qin nuo ke feng	1
+铁网纹	tie wang wen	1
+铁质化	tie zhi hua	1
+铁质化作用	tie zhi hua zuo yong	1
+铁铝化	tie lv hua	1
+铁铝化作用	tie lv hua zuo yong	1
+铁镁质矿物	tie mei zhi kuang wu	1
+铝铁土化	lv tie tu hua	1
+铰链断层	jiao lian duan ceng	1
+链接性	lian jie xing	1
+锋面降水	feng mian jiang shui	1
+错置河	cuo zhi he	1
+锥状火山	zhui zhuang huo shan	1
+镶嵌理论	xiang qian li lun	1
+长波幅射	chang bo fu she	1
+门户都市	men hu du shi	1
+门禁社区	men jin she qu	1
+间接环境梯度	jian jie huan jing ti du	1
+间热带辐合带	jian re dai fu he dai	1
+阴影带	yin ying dai	1
+阶层扩散	jie ceng kuo san	1
+阶层系统	jie ceng xi tong	1
+阶层聚集	jie ceng ju ji	1
+阻塞高压	zu se gao ya	1
+阿尔卑斯运动	a er bei si yun dong	1
+阿尔卑斯造山运动	a er bei si zao shan yun dong	1
+阿隆索模式	a long suo mo shi	1
+阿隆索竞租模式	a long suo jing zu mo shi	1
+陆地动物区划	lu di dong wu qu hua	1
+陆地沼泽化	lu di zhao ze hua	1
+陆生生态系	lu sheng sheng tai xi	1
+隐域土	yin yu tu	1
+隔离指数	ge li zhi shu	1
+隔离演化	ge li yan hua	1
+障碍效应	zhang ai xiao ying	1
+难透水层	nan tou shui ceng	1
+雅尔当	ya er dang	1
+集中指数	ji zhong zhi shu	1
+集块作用	ji kuai zuo yong	1
+集成地球观测技术	ji cheng di qiu guan ce ji shu	1
+集成性海岸管理	ji cheng xing hai an guan li	1
+集水区经营	ji shui qu jing ying	1
+集约农业	ji yue nong ye	1
+集约商业性农业	ji yue shang ye xing nong ye	1
+集约自给性农业	ji yue zi ji xing nong ye	1
+集结区域	ji jie qu yu	1
+雨滴侵蚀	yu di qin shi	1
+雪山水利计划	xue shan shui li ji hua	1
+雪蚀冰斗	xue shi bing dou	1
+零售业引力模式	ling shou ye yin li mo shi	1
+零售地理学	ling shou di li xue	1
+零售革命	ling shou ge ming	1
+雷利法则	lei li fa ze	1
+雷达卫星	lei da wei xing	1
+雹击界线	bao ji jie xian	1
+需求阈值	xu qiu yu zhi	1
+非地带性	fei di dai xing	1
+非基本部门	fei ji ben bu men	1
+非基础生产活动	fei ji chu sheng chan huo dong	1
+非法迁移	fei fa qian yi	1
+非生物景观	fei sheng wu jing guan	1
+非监督式分类	fei jian du shi fen lei	1
+非碎屑岩	fei sui xie yan	1
+非集成	fei ji cheng	1
+非饱和带	fei bao he dai	1
+面积高度比曲线	mian ji gao du bi qu xian	1
+面量图	mian liang tu	1
+韦伯模式	wei bo mo shi	1
+页状剥离	ye zhuang bo li	1
+顺向坡	shun xiang po	1
+顺向河	shun xiang he	1
+领土教义	ling tu jiao yi	1
+领土正义	ling tu zheng yi	1
+领域化	ling yu hua	1
+风化基面	feng hua ji mian	1
+风化窗	feng hua chuang	1
+风成作用	feng cheng zuo yong	1
+风成动力学	feng cheng dong li xue	1
+风成地形	feng cheng di xing	1
+风成堆积	feng cheng dui ji	1
+风成堆积物	feng cheng dui ji wu	1
+风成沙	feng cheng sha	1
+风暴沉积	feng bao chen ji	1
+风沙土	feng sha tu	1
+风积土	feng ji tu	1
+风积物	feng ji wu	1
+风蚀洼地	feng shi wa di	1
+食物金字塔	shi wu jin zi ta	1
+饱和地下水	bao he di xia shui	1
+饱和地表径流	bao he di biao jing liu	1
+饱和带	bao he dai	1
+饱和气带	bao he qi dai	1
+首曲线	shou qu xian	1
+首要型都市	shou yao xing du shi	1
+首要都市	shou yao du shi	1
+马克思主义地理学	ma ke si zhu yi di li xue	1
+马尔萨斯假说	ma er sa si jia shuo	1
+马尔萨斯模式	ma er sa si mo shi	1
+骨牌理论	gu pai li lun	1
+高位沼泽	gao wei zhao ze	1
+高原沼泽	gao yuan zhao ze	1
+高原玄武岩	gao yuan xuan wu yan	1
+高地气候	gao di qi hou	1
+高层西风带	gao ceng xi feng dai	1
+高山冰河	gao shan bing he	1
+高山冻土	gao shan dong tu	1
+高山冻漠土	gao shan dong mo tu	1
+高山动物群	gao shan dong wu qun	1
+高山土	gao shan tu	1
+高山带	gao shan dai	1
+高山永冻土	gao shan yong dong tu	1
+高山矮曲林	gao shan ai qu lin	1
+高山苔原	gao shan tai yuan	1
+高山草原土	gao shan cao yuan tu	1
+高放射性废弃物	gao fang she xing fei qi wu	1
+高活性强酸土	gao huo xing qiang suan tu	1
+高活性淋溶土	gao huo xing lin rong tu	1
+高稳定阶段	gao wen ding jie duan	1
+高空气候学	gao kong qi hou xue	1
+高纬度永冻土	gao wei du yong dong tu	1
+麦卡托圆柱投影	mai ka tuo yuan zhu tou ying	1
+麦卡托投影	mai ka tuo tou ying	1
+麦金德心脏地带模式	mai jin de xin zang di dai mo shi	1
+黄土丘	huang tu qiu	1
+黄土墚	huang tu liang	1
+黄土峁	huang tu mao	1
+黄土脊	huang tu ji	1
+黄棕壤	huang zong rang	1
+黄绵土	huang mian tu	1
+黄褐土	huang he tu	1
+黄褐色土	huang he se tu	1
+黄褐色红土	huang he se hong tu	1
+黏化作用	nian hua zuo yong	1
+黏盘土	nian pan tu	1
+黑暗旅游	hei an lv you	1
+黑沃土	hei wo tu	1
+黑色石灰土	hei se shi hui tu	1
