@@ -4,7 +4,7 @@
 
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from locale import getlocale
 from pathlib import Path
 from queue import Empty, SimpleQueue
@@ -15,7 +15,8 @@ import tkinter as tk
 from tkinter import filedialog, ttk
 
 from dictation_probe import (
-    MODELS, RATE, TranscriptFormatter, decode, letter_review_decoder, number_review_decoders, recognizer, recording,
+    MODELS, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder, number_review_decoders,
+    recognizer, recording,
 )
 
 
@@ -47,6 +48,7 @@ class TermReview:
     displayed: str
     suggestions: dict[int, str]
     accepted: frozenset[int] = frozenset()
+    alternate: str | None = None
 
     def remaining(self):
         return [index for index in self.suggestions if index not in self.accepted]
@@ -54,10 +56,12 @@ class TermReview:
 
 class DictationWindow:
     def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False,
-                 record_shortcut=False, number_review_dir=None, review_speech_model_dir=None):
+                 record_shortcut=False, number_review_dir=None, review_speech_model_dir=None, mandarin_review_dir=None):
         self.root = root
         self.chinese = chinese
         self.number_review_dir = number_review_dir
+        self.mandarin_review_dir = mandarin_review_dir
+        self.closing = Event()
         self.model_paths = {model: model_dir}
         if model == "x-asr" and review_speech_model_dir is not None:
             self.model_paths["sensevoice"] = review_speech_model_dir
@@ -321,7 +325,9 @@ class DictationWindow:
         ) if raw else (None, None)
         letter = letter_review_decoder(self.model_paths.get("x-asr"), self.model, pcm, rate,
                                        alternate_engine=self.alternate_recognizer) if raw else None
-        return raw, (*reviews, letter)
+        mandarin = mandarin_review_decoder(self.mandarin_review_dir, self.model, self.language, pcm, rate,
+                                           cancelled=self.closing.is_set) if raw else None
+        return raw, (*reviews, letter, mandarin)
 
     def draft(self, transcription):
         raw, rehear = transcription
@@ -362,11 +368,12 @@ class DictationWindow:
         if not value.strip():
             return
 
-        rehear = self.rehear if value == self.original else None
+        formula_rechecks = self.rehear[:3] if value == self.original and self.rehear is not None else ()
+        mandarin = self.rehear[3] if formula_rechecks else None
         self.clear_review()
 
         def show_formatted(review):
-            formatted, suggested, terms = review
+            formatted, suggested, terms, alternate, unavailable = review
             self.set_text(formatted)
             if suggested is not None:
                 self.pending_formula = (formatted, suggested)
@@ -374,7 +381,9 @@ class DictationWindow:
                 self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
                 self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
             elif terms:
-                self.show_terms(TermReview(value, formatted, terms))
+                self.show_terms(TermReview(value, formatted, terms, alternate=alternate))
+            elif unavailable:
+                self.status.set(self.t("已整理 · 普通话复听模型不可用", "Formatted · Mandarin review model unavailable"))
             else:
                 self.status.set(self.t("已整理 · 可换回原稿", "Formatted · Restore draft to undo"))
 
@@ -386,7 +395,17 @@ class DictationWindow:
                 except (OSError, CalledProcessError, TimeoutExpired):
                     # If JDK setup failed at startup, retry when the user explicitly formats.
                     pass
-            return self.formatter.preview_with_terms(value, *(rehear or ()))
+            formatted, suggested, terms = self.formatter.preview_with_terms(value, *formula_rechecks)
+            if mandarin is not None and suggested is None and not terms and self.formatter.can_review_mandarin(value):
+                try:
+                    alternate = mandarin()
+                except (ImportError, OSError, RuntimeError, ValueError):
+                    return formatted, None, {}, None, True
+                if alternate:
+                    _, choices = self.formatter.review_mandarin(value, alternate)
+                    if choices:
+                        return formatted, None, choices, alternate, False
+            return formatted, suggested, terms, None, False
 
         self.submit(self.t("正在整理", "Formatting"), format_draft, show_formatted)
 
@@ -399,14 +418,19 @@ class DictationWindow:
     def show_terms(self, review):
         remaining = review.remaining()
         if not remaining:
-            self.status.set(self.t("已采用术语 · 可换回原稿", "Term applied · Restore draft to undo"))
+            self.status.set(self.t("已采用建议 · 可换回原稿", "Suggestion applied · Restore draft to undo"))
             return
         self.term_review = review
         options = [f"{position}. {review.suggestions[index]}" for position, index in enumerate(remaining, 1)]
         self.term_picker.configure(values=options)
         self.term_picker.current(0)
         self.term_row.pack(fill="x", before=self.actions, pady=(0, 8))
-        self.status.set(self.t("请核对术语，再采用所选的一条。", "Review the selected term before applying it."))
+        if review.alternate is not None:
+            self.term_button.configure(text=self.t("采用所选改词", "Apply selected change"))
+            self.status.set(self.t("请核对复听建议，再采用所选的一条。", "Review the selected offline suggestion."))
+        else:
+            self.term_button.configure(text=self.t("采用此术语", "Apply term"))
+            self.status.set(self.t("请核对术语，再采用所选的一条。", "Review the selected term before applying it."))
 
     def apply_term(self):
         review = self.term_review
@@ -415,17 +439,21 @@ class DictationWindow:
             return
         if self.text() != review.displayed:
             self.clear_review()
-            self.status.set(self.t("文字已有改动，请重新整理。", "The text changed. Format it again to review the terms."))
+            self.status.set(self.t("文字已有改动，请重新整理。", "The text changed. Format it again to see suggestions."))
             self.update_controls()
             return
         accepted = review.accepted | {review.remaining()[choice]}
 
         def applied(value):
             self.set_text(value)
-            self.show_terms(TermReview(review.raw, value, review.suggestions, accepted))
+            self.show_terms(replace(review, displayed=value, accepted=accepted))
 
-        self.submit(self.t("正在采用术语", "Applying the term"),
-                    lambda: self.formatter.apply_terms(review.raw, accepted), applied)
+        def selected():
+            if review.alternate is not None:
+                return self.formatter.apply_mandarin(review.raw, review.alternate, accepted)
+            return self.formatter.apply_terms(review.raw, accepted)
+
+        self.submit(self.t("正在采用建议", "Applying the suggestion"), selected, applied)
 
     def apply_formula(self):
         if self.pending_formula is None:
@@ -452,6 +480,7 @@ class DictationWindow:
 
     def close(self):
         self.root.after_cancel(self.poll_id)
+        self.closing.set()
         self.rehear = None
         if self.stop is not None:
             self.stop.set()
@@ -469,6 +498,7 @@ def main():
     parser.add_argument("--model-dir", type=Path, required=True)
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
     parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice model folder for X-ASR review")
+    parser.add_argument("--mandarin-review-dir", type=Path, help="Optional pinned offline Mandarin review model")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto")
     default_locale = (getlocale()[0] or "").lower()
@@ -485,7 +515,7 @@ def main():
     root = tk.Tk()
     DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh",
                     args.wav, args.insert_shortcut, args.record_shortcut, args.number_review_dir,
-                    args.review_speech_model_dir)
+                    args.review_speech_model_dir, args.mandarin_review_dir)
     root.mainloop()
 
 

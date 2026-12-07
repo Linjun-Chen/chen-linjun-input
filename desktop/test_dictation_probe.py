@@ -1,14 +1,20 @@
 """Regression tests for Windows mixed-language dictation windows."""
 
 from array import array
+from hashlib import sha256
 from pathlib import Path
 from shutil import which
 from subprocess import CalledProcessError
+import sys
+from tempfile import TemporaryDirectory
 from types import SimpleNamespace
 import unittest
 from unittest.mock import Mock, patch
 
-from dictation_probe import RATE, TranscriptFormatter, decode, decode_window, number_review_decoder, number_review_decoders, pause_window_ends
+from dictation_probe import (
+    MANDARIN_REVIEW_MODEL, RATE, TranscriptFormatter, decode, decode_window, mandarin_review_decoder,
+    number_review_decoder, number_review_decoders, pause_window_ends,
+)
 
 
 class DictationWindowsTest(unittest.TestCase):
@@ -116,6 +122,44 @@ class DictationWindowsTest(unittest.TestCase):
             self.assertEqual(english(), "eight")
             self.assertEqual([call.args for call in alternate.call_args_list],
                              [("standard", "sensevoice", "auto"), ("standard", "sensevoice", "auto")])
+
+    def test_mandarin_review_uses_complete_short_windows_and_can_cancel(self):
+        pcm = array("h", [1800]) * (31 * RATE)
+        with patch("dictation_probe.decode_window", return_value="听写") as recognize:
+            reviewed = decode(object(), pcm.tobytes(), model=MANDARIN_REVIEW_MODEL)
+        parts = [call.args[1] for call in recognize.call_args_list]
+        self.assertEqual(reviewed, "听写" * len(parts))
+        self.assertTrue(all(0 < len(part) <= 15 * RATE for part in parts))
+        self.assertEqual(b"".join(part.tobytes() for part in parts), pcm.tobytes())
+        with patch("dictation_probe.decode_window", return_value="听写") as recognize:
+            cancel = Mock(side_effect=[False, False, True])
+            self.assertEqual(decode(object(), pcm.tobytes(), model=MANDARIN_REVIEW_MODEL, cancelled=cancel), "")
+        recognize.assert_called_once()
+
+    def test_mandarin_review_verifies_model_only_on_request_and_reuses_the_result(self):
+        with TemporaryDirectory() as path:
+            directory = Path(path)
+            model_file = directory / "encoder_adaptor.int8.onnx"
+            files = {model_file.name: sha256(b"fixture").hexdigest()}
+            engine = Mock(return_value="offline")
+            sherpa = SimpleNamespace(OfflineRecognizer=SimpleNamespace(from_funasr_nano=engine))
+            with (patch.dict(sys.modules, {"sherpa_onnx": sherpa}),
+                  patch("dictation_probe.MANDARIN_REVIEW_FILES", files),
+                  patch("dictation_probe.decode", return_value="复听测试") as recognize):
+                self.assertIsNone(mandarin_review_decoder(None, "sensevoice", "zh", b"data", cancelled=lambda: False))
+                self.assertIsNone(mandarin_review_decoder(directory, "sensevoice", "en", b"data",
+                                                          cancelled=lambda: False))
+                rehear = mandarin_review_decoder(directory, "sensevoice", "zh", b"data", cancelled=lambda: False)
+                engine.assert_not_called()
+                model_file.write_bytes(b"wrong")
+                with self.assertRaisesRegex(ValueError, "Unexpected Mandarin review model file"):
+                    rehear()
+                engine.assert_not_called()
+                model_file.write_bytes(b"fixture")
+                self.assertEqual(rehear(), "复听测试")
+                self.assertEqual(rehear(), "复听测试")
+                engine.assert_called_once()
+                recognize.assert_called_once()
 
 
 class DictationFormatterSessionTest(unittest.TestCase):

@@ -24,6 +24,7 @@ public final class DictationEditorTest {
             }
         }
         formulaSuggestions();
+        mandarinReview();
         letterScriptReview();
         reheardLetterIndex();
         formulaHeadings();
@@ -1401,6 +1402,50 @@ public final class DictationEditorTest {
             DictationEditor.draft("「21%乘4等于50分之1。」", null, "", true).canReviewNumbers());
         same("do not review when formatting is disabled", false,
             DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+    }
+
+    private static void mandarinReview() {
+        String original = "今天我们去图书管看书，下午去公圆散步。";
+        String spoken = "今天我们去图书馆看书，下午去公园散步。";
+        DictationEditor.Draft start = DictationEditor.draft(original, null, "", true);
+        DictationEditor.Draft proposal = start.withMandarinReview(spoken);
+        same("Mandarin review is explicitly marked", true, proposal.mandarinSuggestion);
+        same("a second read leaves the raw draft untouched", original, proposal.raw);
+        same("format alone does not apply reviewed words", original, proposal.withAcceptedTerms(new BitSet()));
+        same("two independently selectable spans", 2, proposal.suggestions().size());
+        same("the label includes the neighboring characters", "书管看 → 书馆看", proposal.suggestions().get(0).label());
+        same("first confirmation changes one word", "今天我们去图书馆看书，下午去公圆散步。", accept(proposal, 0));
+        same("second confirmation can be accepted alone", "今天我们去图书管看书，下午去公园散步。", accept(proposal, 1));
+        same("both choices are possible", spoken, acceptAll(proposal));
+        same("no alternate", start, start.withMandarinReview(""));
+        same("divergent transcript", start, start.withMandarinReview("外面原野上大风刮起来了，山坡脚下只有一间农舍。"));
+
+        String missing = "老师提醒大家检查书包。";
+        String present = "老师提醒大家仔细检查书包。";
+        DictationEditor.Draft insertion = DictationEditor.draft(missing, null, "", true).withMandarinReview(present);
+        same("recover a missed word with context", present, acceptAll(insertion));
+        same("review a deletion with context", missing,
+            acceptAll(DictationEditor.draft(present, null, "", true).withMandarinReview(missing)));
+
+        String numeric = "今天跑了三公里，然后去图书管借书。";
+        DictationEditor.Draft protectedNumber = DictationEditor.draft(numeric, null, "", true)
+            .withMandarinReview("今天跑了五公里，然后去图书馆借书。");
+        same("a different numeral is left intact", "今天跑了三公里，然后去图书馆借书。", acceptAll(protectedNumber));
+        String formula = "今天记公式是三的平方等于九。";
+        DictationEditor.Draft protectedFormula = DictationEditor.draft(formula, null, "", true);
+        same("keep formula review on the formula path", protectedFormula, protectedFormula.withMandarinReview(spoken));
+        String prose = "我们先去图书管借书，再复习本周，完成进度约有七成。";
+        DictationEditor.Draft proseReview = DictationEditor.draft(prose, null, "", true).withMandarinReview(
+            "我们先去图书馆借书，再复习本周，完成进度约有百分之七十。");
+        same("separate prose correction and percentage",
+            "我们先去图书馆借书，再复习本周，完成进度约有七成。", acceptAll(proseReview));
+        String risksFormula = "我们先计算例题三的平房再出门看看天气。";
+        DictationEditor.Draft conservative = DictationEditor.draft(risksFormula, null, "", true);
+        same("a prose suggestion cannot introduce formula wording", conservative,
+            conservative.withMandarinReview("我们先计算例题三的平方再出门看看天气。"));
+        String quoted = "她说「今天我们去图书管看书」。";
+        DictationEditor.Draft quote = DictationEditor.draft(quoted, null, "", true);
+        same("quotes stay verbatim", quote, quote.withMandarinReview("她说「今天我们去图书馆看书」。"));
     }
 
     private static String confirmed(String raw, String prefix) {

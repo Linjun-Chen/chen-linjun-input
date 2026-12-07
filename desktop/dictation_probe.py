@@ -5,6 +5,8 @@
 import argparse
 from array import array
 from base64 import b64decode
+from functools import cache
+from hashlib import file_digest
 import json
 from locale import getencoding
 from math import sqrt
@@ -24,6 +26,17 @@ MULTIPLIER_MODEL = "number-review"
 # complete-utterance path through the verified safe duration.
 X_ASR_DIRECT_SECONDS = 40
 WINDOW_SECONDS = 24
+MANDARIN_REVIEW_MODEL = "mandarin-review"
+MANDARIN_REVIEW_SECONDS = 15
+# csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30, revision 6f16bd378457e13f36ccf3910df9017f96c346fb.
+MANDARIN_REVIEW_FILES = {
+    "encoder_adaptor.int8.onnx": "f36dea2e30fbc33b5db1d7a7265cc976c5e5586c77b042d5adb1ad27c72db422",
+    "llm.int8.onnx": "dfbf9aa3be41bccc257587f151e15c63fbe1b549f2b517f5ccd5bdce3bf4322a",
+    "embedding.int8.onnx": "95e61cd0c9c3b9543339a4cf973c95c116815e745ccc1e0285cbd81f76d18644",
+    "Qwen3-0.6B/merges.txt": "8831e4f1a044471340f7c0a83d7bd71306a5b867e95fd870f74d0c5308a904d5",
+    "Qwen3-0.6B/vocab.json": "ca10d7e9fb3ed18575dd1e277a2579c16d108e32f27439684afa0e10b1440910",
+    "Qwen3-0.6B/tokenizer.json": "aeb13307a71acd8fe81861d94ad54ab689df773318809eed3cbe794b4492dae4",
+}
 MODELS = {
     "sensevoice": ("model.int8.onnx", "tokens.txt"),
     "x-asr": (
@@ -67,13 +80,13 @@ def decode_window(engine, samples, rate):
     return "" if text in (".", "。") else text
 
 
-def pause_window_ends(samples, rate):
+def pause_window_ends(samples, rate, *, window_seconds=WINDOW_SECONDS, search_seconds=9, target_seconds=15):
     """Prefer a sustained pause and keep each decoder window bounded."""
     start = 0
     step = rate // 50
-    while len(samples) - start > WINDOW_SECONDS * rate:
-        limit = min(start + WINDOW_SECONDS * rate, len(samples) - 5 * rate)
-        search_start = start + 9 * rate
+    while len(samples) - start > window_seconds * rate:
+        limit = min(start + window_seconds * rate, len(samples) - 5 * rate)
+        search_start = start + search_seconds * rate
         levels = [
             sqrt(sum(sample * sample for sample in samples[at:at + step]) / step) / 32768
             for at in range(search_start, limit - step + 1, step)
@@ -88,7 +101,7 @@ def pause_window_ends(samples, rate):
             pause_start = index + 1
 
         if pauses:
-            target = start + 15 * rate
+            target = start + target_seconds * rate
             start = min(pauses, key=lambda end: abs(end - target))
         else:
             # A fallback seam keeps the recognizer usable for uninterrupted speech.
@@ -99,23 +112,31 @@ def pause_window_ends(samples, rate):
     yield len(samples)
 
 
-def decode(engine, pcm, rate=RATE, *, model="sensevoice", language="auto"):
+def decode(engine, pcm, rate=RATE, *, model="sensevoice", language="auto", cancelled=None):
     samples = array("h")
     samples.frombytes(pcm)
     if sys.byteorder != "little":
         samples.byteswap()
-    if model == "x-asr":
+    windows = {}
+    if model == MANDARIN_REVIEW_MODEL:
+        direct_limit = MANDARIN_REVIEW_SECONDS * rate
+        windows = dict(window_seconds=MANDARIN_REVIEW_SECONDS, search_seconds=5, target_seconds=10)
+    elif model == "x-asr":
         direct_limit = X_ASR_DIRECT_SECONDS * rate
     elif model == "sensevoice" and language == "zh":
         direct_limit = WINDOW_SECONDS * rate
     else:
         direct_limit = len(samples)
+    if cancelled is not None and cancelled():
+        return ""
     if len(samples) <= direct_limit:
         return decode_window(engine, samples, rate)
 
     parts = []
     start = 0
-    for end in pause_window_ends(samples, rate):
+    for end in pause_window_ends(samples, rate, **windows):
+        if cancelled is not None and cancelled():
+            return ""
         part = decode_window(engine, samples[start:end], rate)
         start = end
         if not part:
@@ -186,6 +207,32 @@ def letter_review_decoder(directory, primary_model, pcm, rate=RATE, *, alternate
     return rehear
 
 
+def mandarin_review_decoder(directory, model, language, pcm, rate=RATE, *, cancelled):
+    if directory is None or model != "sensevoice" or language != "zh" or not pcm:
+        return None
+
+    def rehear():
+        from sherpa_onnx import OfflineRecognizer
+
+        for name, expected in MANDARIN_REVIEW_FILES.items():
+            if cancelled():
+                return ""
+            with (directory / name).open("rb") as source:
+                if file_digest(source, "sha256").hexdigest() != expected:
+                    raise ValueError(f"Unexpected Mandarin review model file: {name}")
+        if cancelled():
+            return ""
+        engine = OfflineRecognizer.from_funasr_nano(
+            encoder_adaptor=str(directory / "encoder_adaptor.int8.onnx"),
+            llm=str(directory / "llm.int8.onnx"), embedding=str(directory / "embedding.int8.onnx"),
+            tokenizer=str(directory / "Qwen3-0.6B"), num_threads=4, sample_rate=RATE, provider="cpu",
+            language="", itn=True, max_new_tokens=512, temperature=1e-6, seed=42, hotwords="",
+        )
+        return decode(engine, pcm, rate, model=MANDARIN_REVIEW_MODEL, cancelled=cancelled)
+
+    return cache(rehear)
+
+
 class TranscriptFormatter:
     """Compile the shared formatter once for one desktop session."""
 
@@ -209,7 +256,7 @@ class TranscriptFormatter:
             source = (root / "voice" / hints.name).read_text(encoding="utf-8")
             hints.write_text(source.replace("package local.rime.voice;", "package com.osfans.trime.unified;"),
                              encoding="utf-8")
-            sources = (hints, editor / "DictationEditor.java", editor / "SpokenFormula.java",
+            sources = (hints, editor / "DictationEditor.java", editor / "SpokenFormula.java", editor / "MandarinReview.java",
                        desktop / "DictationPreview.java")
             run([javac, "-encoding", "UTF-8", "-d", classes, *sources], check=True, capture_output=True, timeout=30)
         except BaseException:
@@ -262,6 +309,19 @@ class TranscriptFormatter:
     def apply_terms(self, text, accepted):
         self.prepare()
         return self._run_preview("--apply-terms", text, *map(str, sorted(accepted))).decode("utf-8")
+
+    def can_review_mandarin(self, text):
+        self.prepare()
+        return self._run_preview("--can-review-mandarin", text).strip() == b"true"
+
+    def review_mandarin(self, text, spoken):
+        self.prepare()
+        formatted, _, _, _, _, terms = self.review("--review-mandarin", text + "\0" + spoken)
+        return formatted, terms
+
+    def apply_mandarin(self, text, spoken, accepted):
+        self.prepare()
+        return self._run_preview("--apply-mandarin", text + "\0" + spoken, *map(str, sorted(accepted))).decode("utf-8")
 
     def close(self):
         if self.classes is not None:

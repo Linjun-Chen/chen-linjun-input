@@ -13,20 +13,29 @@ public final class DictationPreview {
         String operation = args.length == 0 ? "" : args[0];
         boolean reviewedNumber = operation.equals("--review-number");
         boolean reviewedLetter = operation.equals("--review-letter");
+        boolean reviewedMandarin = operation.equals("--review-mandarin");
+        boolean applyMandarin = operation.equals("--apply-mandarin");
+        boolean mandarinAvailable = operation.equals("--can-review-mandarin");
         boolean review = operation.equals("--review");
         boolean applyTerms = operation.equals("--apply-terms");
         String spoken = "";
-        if (reviewedNumber || reviewedLetter) {
+        if (reviewedNumber || reviewedLetter || reviewedMandarin || applyMandarin) {
             int separator = raw.indexOf('\0');
             if (separator < 0) throw new IOException("Expected original and alternate transcripts");
             spoken = raw.substring(separator + 1);
             raw = raw.substring(0, separator);
         }
-        VoicePhraseHints.Suggestion hint = review || applyTerms ? VoicePhraseHints.suggest(raw, "") : null;
+        VoicePhraseHints.Suggestion hint = review || applyTerms || reviewedMandarin || applyMandarin || mandarinAvailable
+            ? VoicePhraseHints.suggest(raw, "") : null;
         DictationEditor.Draft draft = DictationEditor.draft(raw, hint, "", true);
+        if (mandarinAvailable) {
+            System.out.println(draft.canReviewMandarin());
+            return;
+        }
         if (reviewedNumber) draft = draft.withNumberReview(spoken);
         if (reviewedLetter) draft = draft.withLetterScriptReview(spoken);
-        if (reviewedNumber || reviewedLetter || review) {
+        if (reviewedMandarin || applyMandarin) draft = draft.withMandarinReview(spoken);
+        if (reviewedNumber || reviewedLetter || reviewedMandarin || review) {
             Base64.Encoder encoder = Base64.getEncoder();
             System.out.println(encoder.encodeToString(draft.formatted.getBytes(StandardCharsets.UTF_8)));
             String suggested = "";
@@ -39,12 +48,15 @@ public final class DictationPreview {
             System.out.println(draft.canReviewNumbers());
             System.out.println(draft.canReviewMultiplier());
             System.out.println(draft.canReviewLetterScript());
-            if (review && !draft.formulaSuggestion) writeTermSuggestions(draft, encoder);
-        } else if (applyTerms) {
+            if (review && !draft.formulaSuggestion || reviewedMandarin && draft.mandarinSuggestion) {
+                writeTermSuggestions(draft, encoder);
+            }
+        } else if (applyTerms || applyMandarin) {
             BitSet accepted = new BitSet();
             for (int index = 1; index < args.length; index++) {
                 int choice = Integer.parseInt(args[index]);
-                if (draft.formulaSuggestion || choice < 0 || choice >= draft.suggestions().size()) {
+                if (draft.formulaSuggestion || applyMandarin && !draft.mandarinSuggestion
+                        || choice < 0 || choice >= draft.suggestions().size()) {
                     throw new IOException("Unknown term suggestion");
                 }
                 accepted.set(choice);

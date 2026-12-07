@@ -8,6 +8,7 @@ param(
     [string]$UiLanguage,
     [string]$NumberReviewDirectory,
     [string]$ReviewSpeechModelDirectory,
+    [string]$MandarinReviewDirectory,
     [switch]$Offline
 )
 
@@ -79,6 +80,13 @@ if ($ReviewSpeechModelDirectory) {
         throw 'Select the extracted SenseVoice folder containing model.int8.onnx and tokens.txt.'
     }
     $arguments += @('--review-speech-model-dir', $speech.FullName)
+}
+if ($MandarinReviewDirectory) {
+    $mandarin = Get-Item -LiteralPath $MandarinReviewDirectory
+    if (-not $mandarin.PSIsContainer) {
+        throw 'Select the extracted Fun-ASR-Nano Mandarin review folder.'
+    }
+    $arguments += @('--mandarin-review-dir', $mandarin.FullName)
 }
 
 & $uv.Source @arguments

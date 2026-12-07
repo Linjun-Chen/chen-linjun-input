@@ -460,6 +460,7 @@ final class DictationEditor {
         final boolean formulaSuggestion;
         final boolean numberSuggestion;
         final boolean letterSuggestion;
+        final boolean mandarinSuggestion;
         private final VoicePhraseHints.Suggestion hint;
         private final Map<String, String> aliases;
         private final boolean tidy;
@@ -468,12 +469,12 @@ final class DictationEditor {
 
         Draft(String raw, VoicePhraseHints.Suggestion hint, Map<String, String> aliases,
                 boolean tidy, boolean normalizeNumbers, boolean mixedSpacing) {
-            this(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, null, false);
+            this(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, null, false, false);
         }
 
         private Draft(String raw, VoicePhraseHints.Suggestion hint, Map<String, String> aliases,
                 boolean tidy, boolean normalizeNumbers, boolean mixedSpacing,
-                VoicePhraseHints.Change reviewed, boolean letterReview) {
+                VoicePhraseHints.Change reviewed, boolean letterReview, boolean mandarinReview) {
             this.raw = raw;
             this.aliases = aliases;
             this.tidy = tidy;
@@ -483,6 +484,7 @@ final class DictationEditor {
             boolean canSuggest = !formatted.isEmpty() && !preserveOriginal(raw);
             numberSuggestion = reviewed != null && !letterReview;
             letterSuggestion = reviewed != null && letterReview;
+            mandarinSuggestion = mandarinReview;
             VoicePhraseHints.Change correction = reviewed;
             if (correction == null && canSuggest && tidy && applyTerms(raw, aliases).equals(raw)) {
                 correction = SpokenFormula.suggestCorrection(raw);
@@ -526,7 +528,19 @@ final class DictationEditor {
 
         private Draft withFormulaReview(VoicePhraseHints.Change correction, boolean letterReview) {
             return correction == null ? this
-                : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, correction, letterReview);
+                : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, correction, letterReview, false);
+        }
+
+        boolean canReviewMandarin() {
+            return hint == null && !formatted.isEmpty() && canReviewFormula()
+                && MandarinReview.eligible(raw) && SpokenFormula.format(raw).equals(raw);
+        }
+
+        Draft withMandarinReview(String spoken) {
+            if (!canReviewMandarin()) return this;
+            VoicePhraseHints.Suggestion suggestions = MandarinReview.suggest(raw, spoken);
+            return suggestions == null ? this
+                : new Draft(raw, suggestions, aliases, tidy, normalizeNumbers, mixedSpacing, null, false, true);
         }
 
         boolean reheardFormula() {
