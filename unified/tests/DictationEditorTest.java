@@ -27,6 +27,7 @@ public final class DictationEditorTest {
         mandarinReview();
         letterScriptReview();
         coefficientAndBracketReview();
+        algebraOperandReview();
         reheardLetterIndex();
         formulaHeadings();
         formulaNotes();
@@ -358,6 +359,47 @@ public final class DictationEditorTest {
             DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
+        }
+    }
+
+    private static void algebraOperandReview() {
+        for (String[] sample : new String[][]{
+            {"十、大写字母 M，减二等于五。", "10M−2=5"},
+            {"二，小写字母 A 加三等于五。", "2a+3=5"},
+            {"For uppercase D plus nine equals eight.", "4D+9=8"},
+            {"For a lower case m minus three equals two.", "4m−3=2"},
+            {"9ine divided by opening parenthesis four lowercase t closing parenthesis equals ten.", "9÷(4t)=10"},
+            {"Eight divided by open parenthsesis2 x close parenthesis equals one.", "8÷(2x)=1"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("retain what was heard", sample[0], draft.raw);
+            same("show a formula suggestion", true, draft.formulaSuggestion);
+            same("decline leaves the draft alone", sample[0], draft.withAcceptedTerms(new BitSet()));
+            same("confirmation inserts the intact equation", sample[1], acceptAll(draft));
+        }
+        String abbreviated = "F lowercase R plus one equals six.";
+        DictationEditor.Draft draft = DictationEditor.draft(abbreviated, null, "", true);
+        same("wait for a second reading", true, draft.canReviewNumbers());
+        same("show the primary reading before confirmation", abbreviated, draft.formatted);
+        same("apply the confirmed coefficient", "4r+1=6",
+            acceptAll(draft.withNumberReview("four lowercase r plus one equals six")));
+        for (String conflict : new String[]{
+            "", "for lowercase R plus one equals six", "five lowercase r plus one equals six",
+            "four uppercase R plus one equals six", "four lowercase s plus one equals six",
+            "four lowercase R plus two equals six", "four lowercase R minus one equals six",
+            "four lowercase R plus one equals five",
+        }) {
+            same("do not guess with a conflicting second reading", abbreviated, acceptAll(draft.withNumberReview(conflict)));
+        }
+        for (String prose : new String[]{
+            "四、大写字母 J 要保留。", "四、大写字母 J。",
+            "For lowercase t, press two keys.", "For lowercase a plus two other options, see the example.",
+            "Type the words for lowercase r minus two equals one verbatim.",
+            "5l plus lowercase m equals two.", "9ine plus three more entries.",
+        }) {
+            DictationEditor.Draft unchanged = DictationEditor.draft(prose, null, "", true);
+            same("leave ordinary speech alone", unchanged.formatted, acceptAll(unchanged));
+            same("no extra decode for ordinary speech", false, unchanged.canReviewNumbers());
         }
     }
 

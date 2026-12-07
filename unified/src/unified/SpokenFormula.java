@@ -211,6 +211,15 @@ final class SpokenFormula {
     private static final String LOWERCASE_CUE = "(?:小[写寫]" + LETTER_LABEL + "|" + ENGLISH_LOWERCASE_CUE + ")";
     private static final String UPPERCASE_CUE = "(?:大[写寫]" + LETTER_LABEL + "|" + ENGLISH_UPPERCASE_CUE + ")";
     private static final String LATIN_CASE_CUE = "(?:" + LOWERCASE_CUE + "|" + UPPERCASE_CUE + ")";
+    private static final String EXPLICIT_COEFFICIENT_CASE = "[ \\t]+(?=" + LATIN_CASE_CUE + "[A-Za-z]" + LATIN_END + ")";
+    private static final Pattern HOMOPHONE_COEFFICIENT = Pattern.compile(
+        "^for(?:[ \\t]+a)?" + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
+    private static final Pattern ABBREVIATED_COEFFICIENT = Pattern.compile(
+        "^f" + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
+    private static final Pattern PAUSED_CASE_COEFFICIENT = Pattern.compile(
+        "^(" + INTEGER + ")[ \\t　]*[、，,][ \\t　]*(?=[小大][写寫]" + LETTER_LABEL + "[A-Za-z]" + LATIN_END + ")");
+    private static final Pattern ALGEBRA_EQUALITY = Pattern.compile(
+        "(?=[^=]*[A-Za-z])[0-9A-Za-z.()+−×÷/⁻" + SUPERSCRIPTS + "]+=" + REVIEW_VALUE);
     private static final Pattern LOWERCASE_LABEL = Pattern.compile(LOWERCASE_CUE, Pattern.CASE_INSENSITIVE);
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?:(?![A-Za-z])"
         + "|(?=(?-i:" + UNIT_SYMBOLS + ")" + UNIT_END + "))"
@@ -318,7 +327,7 @@ final class SpokenFormula {
     private static final Pattern CLOSE = Pattern.compile("右" + BRACKET_WORD
         + "|[）)]|" + ENGLISH_CLOSE + ENGLISH_BRACKET, Pattern.CASE_INSENSITIVE);
     private static final Pattern ENGLISH_BRACKET_TYPO = Pattern.compile(
-        "\\b(?:" + ENGLISH_OPEN + "|" + ENGLISH_CLOSE + ")[ \\t]+(parenthsesis)" + LATIN_END,
+        "\\b(?:" + ENGLISH_OPEN + "|" + ENGLISH_CLOSE + ")[ \\t]+(parenthsesis)(?![A-Za-z_])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern BARE_BRACKET = Pattern.compile("(?:" + PAUSE + ")?括[号號]");
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又" + BRACKET_WORD);
@@ -655,6 +664,7 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
+        if (reviewAbbreviatedCoefficient(raw) != null) return true;
         if (englishPowerReview(raw, formatted) != null || englishNumberReview(raw, formatted) != null) return true;
         // The Mandarin place-value fallback is broad. English formulas use only the
         // narrower check above, so already formatted numbers do not trigger a second decode.
@@ -680,6 +690,11 @@ final class SpokenFormula {
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String raw, String formatted, String spoken) {
         String original = spoken.trim();
+        String coefficient = reviewAbbreviatedCoefficient(raw);
+        if (coefficient != null) {
+            return coefficient.equals(reviewEquation(original))
+                ? new VoicePhraseHints.Change(0, formatted.length(), formatted, coefficient) : null;
+        }
         EnglishPowerReview power = englishPowerReview(raw, formatted);
         if (power != null) return power.confirm(formatted, original);
         EnglishNumberReview english = englishNumberReview(raw, formatted);
@@ -953,6 +968,13 @@ final class SpokenFormula {
     private static String recoverEnglishOperand(String body) {
         Matcher joined = JOINED_ENGLISH_OPERATOR.matcher(body);
         if (joined.find()) return body.substring(0, joined.end()) + " " + body.substring(joined.end());
+        String recovered = recoverPartialEnglishNumber(body);
+        if (recovered != null) return recovered;
+        Matcher extra = EXTRA_OPERAND_L.matcher(body);
+        return extra.find() ? extra.group(1) + body.substring(extra.end()) : null;
+    }
+
+    private static String recoverPartialEnglishNumber(String body) {
         Matcher partial = MIXED_DIGIT_WORD.matcher(body);
         if (partial.find()) {
             int digit = partial.group(1).charAt(0) - '0';
@@ -960,8 +982,33 @@ final class SpokenFormula {
                 return digit + body.substring(partial.end());
             }
         }
-        Matcher extra = EXTRA_OPERAND_L.matcher(body);
-        return extra.find() ? extra.group(1) + body.substring(extra.end()) : null;
+        return null;
+    }
+
+    private static String reviewAbbreviatedCoefficient(String raw) {
+        if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
+        Matcher suspect = ABBREVIATED_COEFFICIENT.matcher(raw.trim());
+        // F could be an intentional letter. Require a complete second reading
+        // with the same remaining variables, operators, and operands.
+        return suspect.find() ? algebraReading(suspect.replaceFirst("four ")) : null;
+    }
+
+    private static String algebraReading(String spoken) {
+        String formula = formatExpression(spoken);
+        return !formula.equals(spoken) && ALGEBRA_EQUALITY.matcher(formula).matches() ? formula : null;
+    }
+
+    private static VoicePhraseHints.Change suggestAlgebraOperand(String text) {
+        if (LITERAL_NOTE.matcher(text).find()) return null;
+        String original = text.trim();
+        Matcher pause = PAUSED_CASE_COEFFICIENT.matcher(original);
+        Matcher homophone = HOMOPHONE_COEFFICIENT.matcher(original);
+        String reading = pause.find() ? pause.replaceFirst("$1 ")
+            : homophone.find() ? homophone.replaceFirst("four ") : recoverPartialEnglishNumber(original);
+        String formula = reading == null ? null : algebraReading(reading);
+        if (formula == null) return null;
+        int start = text.indexOf(original);
+        return new VoicePhraseHints.Change(start, start + original.length(), original, formula);
     }
 
     private static String checkedOrdinalReading(String body, Matcher ordinal) {
@@ -1281,6 +1328,8 @@ final class SpokenFormula {
         VoicePhraseHints.Change mixed = suggestMixedFraction(text);
         if (mixed != null) return mixed;
         if (text.length() > 160) return null;
+        VoicePhraseHints.Change algebra = suggestAlgebraOperand(text);
+        if (algebra != null) return algebra;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
         if (change == null) change = suggestEnglishBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
