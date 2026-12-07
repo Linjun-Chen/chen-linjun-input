@@ -60,7 +60,7 @@ final class SpokenFormula {
     );
     private static final String ENGLISH_SPACE = "[ \\t]+";
     private static final String ENGLISH_TENS_SEPARATOR = ENGLISH_SPACE + "|[-‐‑]";
-    private static final String NUMERIC_ORDINAL_VALUE = "(?:0|[1-9][0-9]?)";
+    private static final String NUMERIC_ORDINAL_VALUE = "(?:0|[1-9][0-9]{0,3})";
     private static final List<String> ORDINAL_SUFFIXES = Arrays.asList("th", "st", "nd", "rd");
     private static final String ORDINAL_SUFFIX = String.join("|", ORDINAL_SUFFIXES);
     private static final Pattern NUMERIC_ORDINAL = Pattern.compile("(" + NUMERIC_ORDINAL_VALUE + ")(" + ORDINAL_SUFFIX + ")");
@@ -260,7 +260,7 @@ final class SpokenFormula {
     private static final Pattern VARIABLE = Pattern.compile("[A-Za-zΑ-Ωα-ω]");
     private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?(?:[" + SUBSCRIPTS + "]+|[" + INDEX_GLYPHS + "])");
     private static final String WORD_START = "(?<![A-Za-z0-9_])";
-    private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + INDEX_VALUE + ")";
+    private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + "(" + INDEX_VALUE + "))";
     private static final Pattern INDEXED_LETTER = Pattern.compile(WORD_START + "[A-Za-z]" + BEFORE_INDEX,
         Pattern.CASE_INSENSITIVE);
     private static final Pattern INDEXED_B_HOMOPHONE = Pattern.compile(WORD_START + "(?:bee|be)" + BEFORE_INDEX,
@@ -2149,6 +2149,9 @@ final class SpokenFormula {
     private static VoicePhraseHints.Change suggestIndexedLetter(String text) {
         Matcher mistaken = INDEXED_B_HOMOPHONE.matcher(text);
         if (!mistaken.find() || !INDEXED_LETTER.matcher(text).find()) return null;
+        // Keep the narrower range for a guessed letter after expanding explicit scripts.
+        String index = renderIndex(mistaken.group(1));
+        if (index == null || index.replace("₋", "").length() > 2) return null;
         int start = mistaken.start();
         int end = mistaken.end();
         String spoken = mistaken.group();
@@ -2399,7 +2402,7 @@ final class SpokenFormula {
         Matcher writtenSubscript = subscript == null ? take(WRITTEN_SUBSCRIPT) : null;
         if (subscript != null) {
             String index = renderIndex(subscript.group(1));
-            if (index == null || percent) return null;
+            if (index == null || percent || !explicitSubscript && index.length() > 2) return null;
             base = (fraction ? "(" + base + ")" : base) + index;
             fraction = false;
         } else if (writtenSubscript != null) {
@@ -2417,6 +2420,15 @@ final class SpokenFormula {
             String exponent = exponent(power);
             if (exponent == null) return null;
             base = (fraction || percent ? "(" + base + ")" : base) + exponent;
+            if (subscript == null && writtenSubscript == null) {
+                Matcher followingIndex = take(SUBSCRIPT);
+                if (followingIndex != null) {
+                    String index = renderIndex(followingIndex.group(1));
+                    if (index == null || percent) return null;
+                    base += index;
+                    mayHaveUnit = false;
+                }
+            }
         }
         boolean factorial = unit == null && take(FACTORIAL) != null;
         if (factorial) {
@@ -2569,7 +2581,8 @@ final class SpokenFormula {
             String digits = written.group(1);
             int ordinal = Integer.parseInt(digits);
             int ones = ordinal % 10;
-            String suffix = ones < ORDINAL_SUFFIXES.size() && (ordinal < 11 || ordinal > 13)
+            int lastTwo = ordinal % 100;
+            String suffix = ones < ORDINAL_SUFFIXES.size() && (lastTwo < 11 || lastTwo > 13)
                 ? ORDINAL_SUFFIXES.get(ones) : "th";
             return written.group(2).equals(suffix) ? digits : "";
         }
@@ -2603,7 +2616,7 @@ final class SpokenFormula {
     }
 
     private static String scriptDigits(String integer, String alphabet) {
-        if (!integer.matches("[0-9]{1,2}")) return null;
+        if (!integer.matches("[0-9]{1,4}")) return null;
         StringBuilder result = new StringBuilder(integer.length());
         for (int index = 0; index < integer.length(); index++) {
             result.append(alphabet.charAt(integer.charAt(index) - '0'));

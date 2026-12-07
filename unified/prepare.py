@@ -151,8 +151,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10162"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.162"'),
+        ("versionCode = 20261101", "versionCode = 10163"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.163"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -2031,6 +2031,7 @@ def sentence_variants_patch(scheme):
                   "    prism: double_pinyin_flypy\n")
     full_pinyin = '''  suishen_exact_pinyin_sentence:
     dictionary: rime_ice
+    prism: suishen_pinyin_exact
     packs:
       - suishen_collocations
     enable_user_dict: false
@@ -2162,7 +2163,8 @@ def numeric_mixed_patch(scheme):
 
 def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     keyboard = HERE / "keyboard"
-    for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml"):
+    for filename in ("suishen_collocations.dict.yaml", "suishen_input.custom.yaml",
+                     "suishen_pinyin_exact.schema.yaml"):
         shutil.copy2(keyboard / filename, profile / filename)
     install_mixed_table(keyboard / "suishen_mixed.txt", profile / "suishen_mixed.txt")
     install_reviewed_initials(keyboard / "suishen_reviewed_initials.tsv", profile)
@@ -2194,7 +2196,8 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
 '''
     save(profile / "suishen_grammar.custom.yaml", 'language: ""\n')
     save(chinese_patch, replace_pinned(existing, chinese_patch.name, [
-        ("patch:\n", 'patch:\n  __include: suishen_input.custom:/patch\n'),
+        ("patch:\n", 'patch:\n  __include: suishen_input.custom:/patch\n'
+                     '  "schema/dependencies/@after last": suishen_pinyin_exact\n'),
     ]) + '''  "translator/packs":
     - suishen_collocations
   "engine/translators/@before 0": table_translator@suishen_mixed

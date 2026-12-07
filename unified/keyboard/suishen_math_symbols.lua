@@ -258,6 +258,46 @@ local function read_integer(code, position, spelling)
     return tostring(high * 10000 + low), tail
 end
 
+local function read_extended_script(code, position, spelling)
+    local prefix, glyphs, minus = "de", superscript, "⁻"
+    if starts_with(code, position, spelling.subscript) then
+        prefix, glyphs, minus = spelling.subscript, subscript, "₋"
+    elseif starts_with(code, position, spelling.superscript) then
+        prefix = spelling.superscript
+    elseif not starts_with(code, position, prefix) then
+        return
+    end
+
+    position = position + #prefix
+    local negative = starts_with(code, position, "fu")
+    if negative then position = position + 2 end
+    local integer, after = read_integer(code, position, spelling)
+    if not integer or #integer < 3 or #integer > 4 then return end
+    if prefix == "de" then
+        local suffix_length = 0
+        for _, suffix in ipairs(spelling.powers) do
+            if starts_with(code, after, suffix) then
+                suffix_length = #suffix
+                break
+            end
+        end
+        if suffix_length == 0 then return end
+        after = after + suffix_length
+    end
+
+    local parts = {negative and minus or ""}
+    for digit in integer:gmatch(".") do
+        parts[#parts + 1] = glyphs[tonumber(digit) + 1]
+    end
+    return table.concat(parts), after
+end
+
+local function read_script(code, position, spelling)
+    local script, after = read_extended_script(code, position, spelling)
+    if script then return script, after end
+    return token(code, position, spelling.script_codes)
+end
+
 local function read_number(code, position, spelling)
     local whole, next_position = read_integer(code, position, spelling)
     if not whole or not starts_with(code, next_position, spelling.point) then return whole, next_position end
@@ -361,10 +401,10 @@ local function read_operand(code, position, spelling, depth)
         if sign ~= "" or kind == "function" or value:find(".", 1, true) and kind == "number" then return end
         return value .. "!", factorial_end, "factorial"
     end
-    local script, after = token(code, next_position, spelling.script_codes)
+    local script, after = read_script(code, next_position, spelling)
     if script then
         if sign ~= "" then return end
-        local following, finish = token(code, after, spelling.script_codes)
+        local following, finish = read_script(code, after, spelling)
         if following and starts_with(code, next_position, spelling.subscript)
             ~= starts_with(code, after, spelling.subscript) then
             return value .. script .. following, finish, "script"
@@ -433,10 +473,17 @@ local function suggest(input, env)
     local context = env.engine.context
     local code = context.input
     local symbol
+    local primary = env.primary_shortcuts[code]
     local optional_formula
     local formula_without_text
     if context.caret_pos == #code and not context:get_option("ascii_mode") then
         symbol = env.symbols[code]
+        if not symbol and env.spelling and #code <= 96 then
+            local extended, after = read_extended_script(code, 1, env.spelling)
+            if after == #code + 1 then
+                symbol, primary = extended, true
+            end
+        end
         if not symbol then
             local expression, explicit, bare_fraction = formula_input(context, code, env)
             if expression then
@@ -447,7 +494,6 @@ local function suggest(input, env)
             end
         end
     end
-    local primary = env.primary_shortcuts[code]
     for candidate in input:iter() do
         local literal
         if symbol and candidate.start == 0 and candidate._end == #code then
