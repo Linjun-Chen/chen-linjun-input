@@ -28,6 +28,8 @@
 
 说英语算式时可以读出字母的大小写。比如说 “seven divided by opening parenthesis two capital R closing parenthesis equals three”，如果原稿把 “capital R” 听成 “capital are”，点「整理」后可核对 `7÷(2R)=3` 并选「采用公式」。 [安卓键盘和英语口述](../unified/MATH-INPUT.md)
 
+在英语模式导入中英混说语音包后，点「整理」也可复听误写的大小写提示。说 “lowercase K squared plus ten equals fifty-nine”，看到 `k²+10=59` 建议后可核对并采用。
+
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
 口述「小写 X 的小写 N 次方」或「大写 A 下标小写 I」，点「整理」可得到 `xⁿ` 或 `Aᵢ`。如果原稿里的大小写有歧义，整理可能给出小写写法，核对后再点「采用公式」。 [字母上下标和手机按键](../unified/BETA-143.md)

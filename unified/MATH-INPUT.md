@@ -22,6 +22,8 @@
 
 如果同一句还把分子 “nine” 听成 “N”，整理会先复听。分子、括号内字母的大小写和其余算式一致时，再显示一条完整建议。若分子就是字母 N，请说 “capital N”。
 
+在英语模式导入中英混说语音包后，整理也能复听把 “lowercase” 写成 “lower K” 的短算式。比如说 “lowercase K squared plus ten equals fifty-nine”，核对 `k²+10=59` 后再采用。
+
 手机和 Windows 都在本机离线识别。隔离测试 APK 用 USB 交换雾凇中文和独立英文的选词记录，手机无需 Google 账号。Windows 已用私人 Google Drive 目录测试两种词频快照的收发。手机直接在后台同步 Drive 需联网、登录 Drive 并授权四份交换文件，仍待真机验收。 [Windows 和 USB 设置](../desktop/WINDOWS.md)
 
 ## English
@@ -31,5 +33,6 @@
 - Say “squared” to get `²`, or “uppercase H squared” for `H²`. For `7÷(2R)=3`, say “seven divided by opening parenthesis two capital R closing parenthesis equals three”.
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.
 - If the draft also writes the numerator “nine” as “N”, a short replay can check the whole formula before offering a suggestion. Say “capital N” if the numerator is the letter N.
+- With the mixed speech pack installed, **Format** can recheck a short English equation when “lowercase” appears as “lower K”. Say “lowercase K squared plus ten equals fifty-nine” and review `k²+10=59` before applying it.
 
 Each device processes audio offline. The isolated APK exchanges Chinese and English learning snapshots with Windows over USB. Windows has also been tested sending and receiving both snapshots in a private Google Drive folder. Direct Drive sync on the phone requires an internet connection, a Drive sign-in, and permission for the four exchange files. Background sync still needs a device test. [Windows and USB setup](../desktop/WINDOWS.en.md) · [Windows dictation and Drive settings](../desktop/DICTATION.md#phone-and-computer-learning-sync)

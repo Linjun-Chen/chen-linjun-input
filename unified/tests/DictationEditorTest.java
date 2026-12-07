@@ -31,6 +31,7 @@ public final class DictationEditorTest {
         englishLetterNameReview();
         reheardAlgebra();
         reheardGroupedDivision();
+        reheardCaseCues();
         reheardLetterIndex();
         formulaHeadings();
         formulaNotes();
@@ -635,6 +636,36 @@ public final class DictationEditorTest {
         }
         String literal = "Copy verbatim, eight divided by opening parenthesis 4 capital W closing parenthesis=s 2.";
         same("do not rehear a literal request", false, DictationEditor.draft(literal, null, "", true).canReviewLetterScript());
+    }
+
+    private static void reheardCaseCues() {
+        for (String[] sample : new String[][] {
+            {"For lower K R squared minus 5 equals 11.", "For lowercase r squared minus five equals eleven.", "4r²−5=11"},
+            {"Lower case case squared plus 10 equals 59.", "Lowercase k squared plus ten equals fifty nine.", "k²+10=59"},
+            {"Two upper K t plus six equals twelve.", "Two uppercase T plus six equals twelve.", "2T+6=12"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("a malformed case cue can request review", true, draft.canReviewLetterScript());
+            same("no suggestion before review", false, draft.formulaSuggestion);
+            DictationEditor.Draft reviewed = draft.withLetterScriptReview(sample[1]);
+            same("the verified case stays a suggestion", true, reviewed.letterSuggestion);
+            same("accept a complete agreeing formula", sample[2], accept(reviewed, 0));
+            same("decline keeps the first draft", draft.formatted, reviewed.withAcceptedTerms(new BitSet()));
+            same("keep the original transcript", sample[0], reviewed.raw);
+        }
+        DictationEditor.Draft draft = DictationEditor.draft("Lower K t squared plus three equals seven.", null, "", true);
+        for (String reading : new String[] {"t squared plus three equals seven.",
+                "Uppercase t squared plus three equals seven.", "Lowercase k squared plus three equals seven.",
+                "Lowercase t squared minus three equals seven.", "Lowercase t squared plus two equals seven.",
+                "Lower K t squared plus three equals seven."}) {
+            same("a disagreement or missing case cue cannot confirm the formula", draft, draft.withLetterScriptReview(reading));
+        }
+        for (String raw : new String[] {"Visit the lower K station on Friday.",
+                "Copy exactly: lower K t squared plus three equals seven.",
+                "Lowercase t squared plus three equals seven."}) {
+            same("a prose or already clear case cue does not request review", false,
+                DictationEditor.draft(raw, null, "", true).canReviewLetterScript());
+        }
     }
 
     private static void reheardLetterIndex() {

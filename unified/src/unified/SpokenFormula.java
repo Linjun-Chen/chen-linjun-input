@@ -360,6 +360,11 @@ final class SpokenFormula {
     private static final Pattern SINGLE_TERM_DIVISOR = Pattern.compile("(?:" + REVIEW_VALUE + ")?[A-Za-z]");
     private static final Pattern CASED_LETTER = Pattern.compile(
         "\\b" + LATIN_CASE_CUE + "[A-Za-z]" + LATIN_END, Pattern.CASE_INSENSITIVE);
+    private static final Pattern MISHEARD_CASE_CUE = Pattern.compile(
+        "\\b(lower|upper)[ \\t]+k[ \\t]+(?=[A-Za-z]" + LATIN_END + ")", Pattern.CASE_INSENSITIVE);
+    private static final Pattern REPEATED_CASE_NAME = Pattern.compile(
+        "(\\b" + LATIN_CASE_CUE + ")case(?=" + ENGLISH_SPACE + "(?:squared|cubed|to the)\\b)",
+        Pattern.CASE_INSENSITIVE);
     private static final Pattern HOMOPHONE_COEFFICIENT = Pattern.compile(
         "(^|\\b" + ENGLISH_OPEN + ENGLISH_BRACKET + ENGLISH_SPACE + ")for(?:[ \\t]+a)?"
             + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
@@ -715,7 +720,7 @@ final class SpokenFormula {
 
     static boolean canRecheckSpokenLetters(String raw) {
         return unresolvedLetterIndex(raw.trim()) != null || reviewAlgebraCoefficient(raw) != null
-            || reviewAlgebraDivision(raw) != null;
+            || reviewAlgebraDivision(raw) != null || reviewAlgebraCase(raw) != null;
     }
 
     static VoicePhraseHints.Change recheckedSpokenLetters(String raw, String formatted, String spoken) {
@@ -726,6 +731,11 @@ final class SpokenFormula {
         }
         String division = reviewAlgebraDivision(raw);
         if (division != null) return confirmAlgebraDivision(formatted, division, spoken);
+        String caseReading = reviewAlgebraCase(raw);
+        if (caseReading != null) {
+            return caseReading.equals(casedAlgebraReading(spoken)) && !caseReading.equals(formatted)
+                ? new VoicePhraseHints.Change(0, formatted.length(), formatted, caseReading) : null;
+        }
         Matcher original = unresolvedLetterIndex(raw.trim());
         if (original == null) return null;
         String reading = spoken.trim();
@@ -1111,10 +1121,30 @@ final class SpokenFormula {
         if (!SINGLE_TERM_DIVISOR.matcher(division.group(1)).matches()) {
             // Both recognizers can omit a spoken case cue. In a compound division,
             // require a cue for every variable before comparing the readings.
-            long variables = equation.chars().filter(c -> c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z').count();
-            if (CASED_LETTER.matcher(reading).results().count() != variables) return null;
+            if (!hasCaseForEveryVariable(reading, equation)) return null;
         }
         return equation;
+    }
+
+    private static String reviewAlgebraCase(String raw) {
+        if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
+        String original = raw.trim();
+        String repaired = MISHEARD_CASE_CUE.matcher(original).replaceAll("$1case ");
+        repaired = REPEATED_CASE_NAME.matcher(repaired).replaceAll("$1K");
+        return repaired.equals(original) ? null : casedAlgebraReading(repaired);
+    }
+
+    private static String casedAlgebraReading(String spoken) {
+        String reading = spellAlgebraLetters(spoken.trim());
+        reading = HOMOPHONE_COEFFICIENT.matcher(reading).replaceAll("$1four ");
+        String equation = reviewEquation(reading);
+        return ALGEBRA_EQUALITY.matcher(equation).matches() && hasCaseForEveryVariable(reading, equation)
+            ? equation : null;
+    }
+
+    private static boolean hasCaseForEveryVariable(String reading, String equation) {
+        long variables = equation.chars().filter(c -> c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z').count();
+        return CASED_LETTER.matcher(reading).results().count() == variables;
     }
 
     private static VoicePhraseHints.Change confirmAlgebraDivision(String formatted, String expected, String alternate) {
