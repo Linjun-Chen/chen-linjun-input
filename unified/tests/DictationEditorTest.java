@@ -24,6 +24,7 @@ public final class DictationEditorTest {
             }
         }
         formulaSuggestions();
+        letterScriptReview();
         formulaHeadings();
         formulaNotes();
         formulaNotesWithFollowingProse();
@@ -354,6 +355,53 @@ public final class DictationEditorTest {
             DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
+        }
+    }
+
+    private static void letterScriptReview() {
+        for (String[] sample : new String[][] {
+            {"小写字母X的小写字母N次方。", "xⁿ"},
+            {"大寫英文字母x的負小寫N次方。", "X⁻ⁿ"},
+            {"大写a下标小写I。", "Aᵢ"},
+            {"公式是，小写X下标小写N加大写y的平方。", "公式是 xₙ+Y²"},
+            {"Lower case X to the power of lowercase letter N.", "xⁿ"},
+            {"Capital x to the power of negative lower-case I.", "X⁻ⁱ"},
+            {"Upper case b subscript lowercase J.", "Bⱼ"},
+            {"下标小写 x。", "ₓ"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("preserve the recorded case command", sample[0], draft.raw);
+            same("apply the stated case during formatting / " + sample[0], sample[1], draft.formatted);
+            same("stated case needs no inference", false, draft.formulaSuggestion);
+        }
+        for (String[] sample : new String[][] {
+            {"X的N次方。", "xⁿ", "X的N → x的n"},
+            {"大写X的N次方。", "Xⁿ", "N → n"},
+            {"A下标I。", "aᵢ", "A下标I → a下标i"},
+            {"公式是 X 下标 N", "公式是 xₙ", "X 下标 N → x 下标 n"},
+            {"Capital X to the power of lowerercase N.", "Xⁿ", "lowerercase → lowercase"},
+            {"Capital B Subscript lowerercase J.", "Bⱼ", "lowerercase → lowercase"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("ambiguous letters leave the formatted draft unchanged", sample[0], draft.formatted);
+            same("decline a case suggestion", sample[0], draft.withAcceptedTerms(new BitSet()));
+            same("review the exact proposed case change", sample[2], draft.suggestions().get(0).label());
+            same("confirm the scripted term", sample[1], accept(draft, 0));
+            same("restore the original letters", sample[0], draft.raw);
+        }
+        for (String[] sample : new String[][] {
+            {"X to the power of n.", "Xⁿ"},
+            {"Capital X squared.", "X²"},
+            {"a subscript uppercase i.", "a subscript uppercase i."},
+            {"x 的大写 N 次方。", "x 的大写 N 次方。"},
+            {"a 下标小写 Q。", "a 下标小写 Q。"},
+            {"请写 X 的 N 次方在第二行。", "请写 X 的 N 次方在第二行。"},
+            {"X 的 N 次方等于 Y 的 N 次方。", "X 的 N 次方等于 Y 的 N 次方。"},
+            {"Please write lowerercase J.", "Please write lowerercase J."}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("preserve the supported or out-of-scope reading", sample[1], draft.formatted);
+            same("avoid suggesting out-of-scope case changes", false, draft.formulaSuggestion);
         }
     }
 
