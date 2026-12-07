@@ -26,7 +26,7 @@
 
 有时英语系数 four 会听成 F，分子 nine 会听成 N。点「整理」可以复听短算式，核对后点「采用公式」。经常说带字母的算式时，可以从「添加语音包」导入中英混说包，再切回常用的普通话或英语模式。 [口述算式示例](../unified/BETA-175.md)
 
-说英语算式时可以读出字母的大小写。比如说 “seven divided by opening parenthesis two capital R closing parenthesis equals three”，如果原稿把 “capital R” 听成 “capital are”，点「整理」后可核对 `7÷(2R)=3` 并选「采用公式」。 [安卓键盘和英语口述](../unified/BETA-176.md)
+说英语算式时可以读出字母的大小写。比如说 “seven divided by opening parenthesis two capital R closing parenthesis equals three”，如果原稿把 “capital R” 听成 “capital are”，点「整理」后可核对 `7÷(2R)=3` 并选「采用公式」。 [安卓键盘和英语口述](../unified/MATH-INPUT.md)
 
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
@@ -112,7 +112,7 @@ In Mandarin mode, say 「得平方」 to add an exponent after a number already 
 
 If the draft shows F for “four” or N for “nine” in a short equation, choose **Format** to check the recording again. Review the proposed equation before choosing **Apply formula**. For algebra with letter names, add the Chinese + English speech pack and switch back to your usual recognition mode. [More dictation examples](../unified/BETA-175.md#english)
 
-Say “capital R” or “lowercase R” to specify the case. If the draft spells the letter as a word, such as “capital are”, choose **Format**, check the suggested equation, and choose **Apply formula**. [Android typing and dictation examples](../unified/BETA-176.md#english)
+Say “capital R” or “lowercase R” to specify the case. If the draft spells the letter as a word, such as “capital are”, choose **Format**, check the suggested equation, and choose **Apply formula**. [Android typing and dictation examples](../unified/MATH-INPUT.md#english)
 
 “The cube root of eight equals two” formats as `∛8=2`. In Mandarin mode, say 「九的平方根等于三」 for `√9=3` or 「八的立方根等于二」 for `∛8=2`. Speak both parentheses to group a fraction or arithmetic under the root. [Math input on Android and Windows](../unified/BETA-170.md#english)
 

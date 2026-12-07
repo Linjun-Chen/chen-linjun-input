@@ -4,9 +4,9 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.172 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.172/suishen-input-test-beta172-arm64.apk)** · [Windows beta.172 offline dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.172/suishen-input-windows-beta172-dictation-preview.zip)
+**[Download the isolated beta.177 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/suishen-input-test-beta177-arm64.apk)** · [Windows beta.177 offline dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/suishen-input-windows-beta177-dictation-preview.zip)
 
-**Type maths on Android.** Type `2`, then enter `depingfang` in Full Pinyin or `depkfh` in Xiaohe and press Space for `2²`. You can also tap `²` on the **123** panel. Enter `sanxdepingfangjiaerxdengyujiu` in Full Pinyin and press Space for `3x²+2x=9`. To dictate an equation, hold Space and choose **Format** after the raw draft appears. [Math input on Android and Windows](unified/BETA-172.md#english) · [Keystrokes for radicals](unified/BETA-168.md#english) · [Functions and factorials](unified/BETA-156.md#english) · [Fractions and scripts](unified/BETA-152.md#english)
+**Type maths on Android.** Type `2`, then enter `depingfang` in Full Pinyin or `depkfh` in Xiaohe and press Space for `2²`. You can also tap `²` on the **123** panel. Enter `sanxdepingfangjiaerxdengyujiu` in Full Pinyin and press Space for `3x²+2x=9`. To dictate an equation, hold Space and choose **Format** after the raw draft appears. [Math input on Android and Windows](unified/MATH-INPUT.md#english) · [Keystrokes for radicals](unified/BETA-168.md#english) · [Functions and factorials](unified/BETA-156.md#english) · [Fractions and scripts](unified/BETA-152.md#english)
 
 **Short Full Pinyin sentences.** Type `tangmumaileliangche` and open **More** to select 汤姆买了辆车. On 240 held-out sentences, 204 targets reached the first seven candidates, up from 193. [Beta.162 examples and test results](unified/BETA-162.md#english)
 

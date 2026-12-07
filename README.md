@@ -4,9 +4,9 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.172 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.172/suishen-input-test-beta172-arm64.apk)** · [Windows beta.172 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.172/suishen-input-windows-beta172-dictation-preview.zip)
+**[下载 beta.177 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/suishen-input-test-beta177-arm64.apk)** · [Windows beta.177 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/suishen-input-windows-beta177-dictation-preview.zip)
 
-**手机打公式**　先输入 `2`，再用全拼打 `depingfang` 或小鹤打 `depkfh`，按空格上屏 `2²`。也可以在键盘「123」页点 `²`。全拼连打 `sanxdepingfangjiaerxdengyujiu`，按空格可上屏 `3x²+2x=9`。手机长按空格可口述算式，出原稿后点「整理」。 [手机和电脑数学输入](unified/BETA-172.md) · [根号键码](unified/BETA-168.md) · [函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
+**手机打公式**　先输入 `2`，再用全拼打 `depingfang` 或小鹤打 `depkfh`，按空格上屏 `2²`。也可以在键盘「123」页点 `²`。全拼连打 `sanxdepingfangjiaerxdengyujiu`，按空格可上屏 `3x²+2x=9`。手机长按空格可口述算式，出原稿后点「整理」。 [手机和电脑数学输入](unified/MATH-INPUT.md) · [根号键码](unified/BETA-168.md) · [函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
 
 **全拼短句**　连续输入 `tangmumaileliangche`，展开「更多」可选「汤姆买了辆车」。240 条独立短句的前七命中从 193 条增加到 204 条。 [beta.162 用法与自测](unified/BETA-162.md)
 

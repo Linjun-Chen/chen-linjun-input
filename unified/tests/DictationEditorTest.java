@@ -578,6 +578,21 @@ public final class DictationEditorTest {
             "N divided by open parenthesis 3 y minus 1 closing parenthesis equals 2.", null, "", true);
         same("do not confirm a numerator when a compound denominator can repeat a lost case cue",
             lostCase, lostCase.withNumberReview("Nine divided by open parenthesis three y minus one closing parenthesis equals two."));
+        String ambiguous = "N divided by opening parenthesis3 capital are closing parenthesis equals1.";
+        DictationEditor.Draft ambiguousFormula = DictationEditor.draft(ambiguous, null, "", true);
+        same("withhold a partial formula suggestion", false, ambiguousFormula.formulaSuggestion);
+        same("recheck the numerator and the explicitly named divisor", true, ambiguousFormula.canReviewNumbers());
+        DictationEditor.Draft combined = ambiguousFormula.withNumberReview(
+            "Nine divided by opening parenthesis three capital ar closing parenthesis equals one.");
+        same("apply both verified parts together", "9÷(3R)=1", accept(combined, 0));
+        same("keep the unchanged raw draft", ambiguous, combined.raw);
+        same("retain the draft on conflicting case", ambiguousFormula, ambiguousFormula.withNumberReview(
+            "Nine divided by opening parenthesis three lowercase are closing parenthesis equals one."));
+        same("retain the draft when the rehearing still reports N", ambiguousFormula, ambiguousFormula.withNumberReview(
+            "N divided by opening parenthesis three capital are closing parenthesis equals one."));
+        DictationEditor.Draft namedNumerator = DictationEditor.draft(
+            "Capital N divided by opening parenthesis three capital are closing parenthesis equals one.", null, "", true);
+        same("retain an explicitly named variable numerator", "N÷(3R)=1", accept(namedNumerator, 0));
         for (String prose : new String[] {"F lowercase letter b comes next.", "无小写字母也可以提交。",
                 "N divided by a large divisor.", "Copy verbatim: F lowercase b plus one equals five."}) {
             DictationEditor.Draft normal = DictationEditor.draft(prose, null, "", true);

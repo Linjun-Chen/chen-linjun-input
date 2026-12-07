@@ -1072,13 +1072,13 @@ final class SpokenFormula {
         if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
         Matcher numerator = MISHEARD_NUMERATOR.matcher(raw.trim());
         if (!numerator.find()) return null;
-        String equation = formatExpression(numerator.replaceFirst("nine "));
+        String equation = formatExpression(spellAlgebraLetters(numerator.replaceFirst("nine ")));
         // A second reading can repeat a lost case cue in a compound divisor.
         return SINGLE_TERM_DIVISION.matcher(equation).matches() ? equation : null;
     }
 
     private static VoicePhraseHints.Change confirmAlgebra(String formatted, String expected, String spoken) {
-        String hearing = PAUSED_CASE_COEFFICIENT.matcher(spoken.trim()).replaceAll("$1 ");
+        String hearing = PAUSED_CASE_COEFFICIENT.matcher(spellAlgebraLetters(spoken.trim())).replaceAll("$1 ");
         // A letter can be intentional. Require both readings to agree on the
         // entire expression after allowing for the suspected coefficient or numerator.
         return expected.equals(reviewEquation(hearing))
@@ -1101,12 +1101,18 @@ final class SpokenFormula {
         return matcher.appendTail(spelled).toString();
     }
 
+    private static String spellAlgebraLetters(String text) {
+        String reading = spellLetterNames(text, NAMED_MANDARIN_LETTER, MANDARIN_LETTER_NAMES);
+        return spellLetterNames(reading, NAMED_ENGLISH_LETTER, ENGLISH_LETTER_NAMES);
+    }
+
     private static VoicePhraseHints.Change suggestAlgebraOperand(String text) {
         if (LITERAL_NOTE.matcher(text).find()) return null;
         String original = text.trim();
-        String reading = spellLetterNames(original, NAMED_MANDARIN_LETTER, MANDARIN_LETTER_NAMES);
-        reading = spellLetterNames(reading, NAMED_ENGLISH_LETTER, ENGLISH_LETTER_NAMES);
+        String reading = spellAlgebraLetters(original);
         boolean namedLetter = !reading.equals(original);
+        // Let the number review settle an ambiguous numerator before proposing a complete formula.
+        if (namedLetter && MISHEARD_NUMERATOR.matcher(original).find()) return null;
         reading = PAUSED_CASE_COEFFICIENT.matcher(reading).replaceAll("$1 ");
         String recoveredNumber = recoverPartialEnglishNumber(reading, MIXED_DIGIT_WORD);
         if (recoveredNumber == null) recoveredNumber = recoverPartialEnglishNumber(reading, MIXED_COEFFICIENT_WORD);
