@@ -20,6 +20,8 @@
 
 「九的平方根等于三」可以整理成 `√9=3`，「八的立方根等于二」可以整理成 `∛8=2`。根号里有分数或加减时，读出「左括号」和「右括号」。在英语模式也可以说 “the cube root of eight equals two”。 [手机和电脑的数学输入](../unified/BETA-170.md)
 
+带系数也可以一起说。例如原稿「三 x 的平方加二 x 等于九」点「整理」得到 `3x²+2x=9`。根号包括整个 `2x+5` 时，说「根号下左括号，二 x 加五，右括号」。整理保留原稿中的字母大小写，插入前可编辑。 [系数算式与手机键码](../unified/BETA-171.md)
+
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
 口述「小写 X 的小写 N 次方」或「大写 A 下标小写 I」，点「整理」可得到 `xⁿ` 或 `Aᵢ`。如果原稿里的大小写有歧义，整理可能给出小写写法，核对后再点「采用公式」。 [字母上下标和手机按键](../unified/BETA-143.md)
@@ -103,6 +105,8 @@ Speak both parentheses around a function’s argument. Say “cosine open parent
 In Mandarin mode, say 「得平方」 to add an exponent after a number already in the editor. Choose **Format** for `²` and insert it at the caret. For a whole equation in English, “two squared equals four” formats as `2²=4`.
 
 “The cube root of eight equals two” formats as `∛8=2`. In Mandarin mode, say 「九的平方根等于三」 for `√9=3` or 「八的立方根等于二」 for `∛8=2`. Speak both parentheses to group a fraction or arithmetic under the root. [Math input on Android and Windows](../unified/BETA-170.md#english)
+
+Choose **Format** when your draft reads “three x squared plus two x equals nine” to get `3x²+2x=9`. For a radical covering all of `2x+5`, say “square root of open parenthesis two x plus five close parenthesis”. The formatter keeps the case of letters in the draft. You can edit the text before inserting it. [Equations with coefficients and Android keystrokes](../unified/BETA-171.md#english)
 
 Say “lowercase X to the power of lowercase N” or “capital A subscript lowercase I”, then choose **Format** for `xⁿ` or `Aᵢ`. If the draft leaves the case ambiguous, check the suggested formula before choosing **Apply formula**. [Letter scripts and Android keystrokes](../unified/BETA-143.md#english)
 

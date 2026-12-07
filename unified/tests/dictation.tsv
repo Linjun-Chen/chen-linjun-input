@@ -607,3 +607,10 @@ math	x superscript twenty-one plus one.	x²¹+1
 math-guard	定义 CPU，下标是一百零一。	定义 CPU，下标是一百零一。
 math-guard	Define p subscript 2.5.	Define p subscript 2.5.
 math-guard	请原样抄写：定义 X，下标是一百零一。	请原样抄写：定义 X，下标是一百零一。
+math	三 x 的平方加二 x 等于九。	3x²+2x=9
+math	公式是 two point five y minus three equals zero。	公式是 2.5y−3=0
+math	2Z下标三等于四。	2Z₃=4
+math	六除以左括号二x右括号等于一。	6÷(2x)=1
+math-guard	六除以二x等于一。	六除以二x等于一。
+math-guard	根号下二x等于四。	根号下二x等于四。
+math-guard	The 3D printer is ready.	The 3D printer is ready.

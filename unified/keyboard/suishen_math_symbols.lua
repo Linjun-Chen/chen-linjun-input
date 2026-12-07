@@ -298,6 +298,17 @@ local function read_script(code, position, spelling)
     return token(code, position, spelling.script_codes)
 end
 
+local function read_coefficient_letter(code, position, spelling)
+    local letter = code:sub(position, position):match("^[xXyYzZ]$")
+    if not letter then return end
+    local after = position + 1
+    -- A following syllable may start with x, y or z (e.g. 一下标二).
+    if after > #code or starts_with(code, after, spelling.close_group)
+        or token(code, after, spelling.operator_codes) or read_script(code, after, spelling) then
+        return letter
+    end
+end
+
 local function read_number(code, position, spelling)
     local whole, next_position = read_integer(code, position, spelling)
     if not whole or not starts_with(code, next_position, spelling.point) then return whole, next_position end
@@ -395,7 +406,12 @@ local function read_operand(code, position, spelling, depth)
         end
         return sign .. "√" .. value, next_position, "root"
     end
+    local variable = kind == "number" and read_coefficient_letter(code, next_position, spelling)
+    if variable then
+        value, next_position = value .. variable, next_position + 1
+    end
     if starts_with(code, next_position, spelling.fraction) then
+        if variable then return end
         local numerator_start = next_position + #spelling.fraction
         if starts_with(code, numerator_start, "fu") then
             if sign ~= "" then return end
@@ -407,12 +423,13 @@ local function read_operand(code, position, spelling, depth)
     end
     local radical, root_end = token(code, next_position, spelling.postfix_roots)
     if radical then
+        if variable then return end
         if sign ~= "" then value = "(" .. sign .. value .. ")" end
         return radical .. value, root_end, "root"
     end
     local factorial, factorial_end = token(code, next_position, spelling.factorial_codes)
     if factorial then
-        if sign ~= "" or kind == "function" or value:find(".", 1, true) and kind == "number" then return end
+        if variable or sign ~= "" or kind == "function" or value:find(".", 1, true) and kind == "number" then return end
         return value .. "!", factorial_end, "factorial"
     end
     local script, after = read_script(code, next_position, spelling)
@@ -421,22 +438,26 @@ local function read_operand(code, position, spelling, depth)
         local following, finish = read_script(code, after, spelling)
         if following and starts_with(code, next_position, spelling.subscript)
             ~= starts_with(code, after, spelling.subscript) then
-            return value .. script .. following, finish, "script"
+            return value .. script .. following, finish, "script", variable
         end
-        return value .. script, after, "script"
+        return value .. script, after, "script", variable
     end
     local explicit = (kind == "group" or kind == "function") and kind
         or (kind == "number" and sign == "±" and "signed" or nil)
-    return sign .. value, next_position, explicit
+    return sign .. value, next_position, explicit, variable
 end
 
 read_expression = function(code, position, spelling, depth)
     local pieces, previous = {}, nil
     local explicit = false
     repeat
-        local text, after, kind = read_operand(code, position, spelling, depth)
+        local text, after, kind, implicit_product = read_operand(code, position, spelling, depth)
         if not text then return end
         local operator, next_position = token(code, after, spelling.operator_codes)
+        -- Require a group around a term used as a factor or divisor, e.g. 六除以二x.
+        if implicit_product and (previous == "×" or previous == "÷" or operator == "×" or operator == "÷") then
+            return
+        end
         if depth > 0 and relations[operator] then return end
         if not operator and after <= #code
             and (depth == 0 or not starts_with(code, after, spelling.close_group)) then

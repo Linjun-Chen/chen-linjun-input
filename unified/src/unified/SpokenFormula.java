@@ -216,6 +216,9 @@ final class SpokenFormula {
         + "|(?=(?-i:" + UNIT_SYMBOLS + ")" + UNIT_END + "))"
         + "|" + GREEK_LETTER + "|(?:(" + LATIN_CASE_CUE + ")|" + CHINESE_LETTER_LABEL + ")?([A-Za-z])"
         + LATIN_END, Pattern.CASE_INSENSITIVE);
+    private static final Pattern COEFFICIENT_TERM = Pattern.compile(
+        "(" + NUMBER + ")(?:(?<![A-Za-z])[ \\t　]*|[ \\t　]+)([xyz])" + LATIN_END,
+        Pattern.CASE_INSENSITIVE);
     private static final Pattern FACTORIAL = Pattern.compile("(?:的)?[阶階]乘|factorial(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern FACTORIAL_OPERAND = Pattern.compile("[0-9]+|[A-Za-zΑ-Ωα-ω]");
@@ -2236,10 +2239,12 @@ final class SpokenFormula {
     private static final class Operand {
         final String text;
         final boolean fraction;
+        final boolean implicitProduct;
 
-        Operand(String text, boolean fraction) {
+        Operand(String text, boolean fraction, boolean implicitProduct) {
             this.text = text;
             this.fraction = fraction;
+            this.implicitProduct = implicitProduct;
         }
 
         String after(char operator) {
@@ -2252,6 +2257,7 @@ final class SpokenFormula {
     private String parse(boolean allowComparison, boolean inferGrouping) {
         Operand first = operand();
         if (first == null) return null;
+        boolean adjacentProduct = first.implicitProduct;
         StringBuilder result = new StringBuilder(first.text);
         char comparison = 0;
         boolean equalityChain = false;
@@ -2289,6 +2295,9 @@ final class SpokenFormula {
             }
             Operand next = operand();
             if (next == null) return null;
+            // Ask for a named group or parentheses to disambiguate e.g. 六除以二x.
+            if ((symbol == '×' || symbol == '÷') && (adjacentProduct || next.implicitProduct)) return null;
+            adjacentProduct = next.implicitProduct;
             if (symbol == '=' && result.charAt(result.length() - 1) == '!') {
                 // Keep factorial followed by equality distinct from the ASCII spelling of inequality.
                 result.append(" = ");
@@ -2321,6 +2330,7 @@ final class SpokenFormula {
                 groupOperator = 0;
                 operandStart = start;
                 proposedGroupStart = -1;
+                adjacentProduct = false;
             }
         }
         if (inferGrouping && !proposedGrouping) return null;
@@ -2364,6 +2374,7 @@ final class SpokenFormula {
         boolean mixedFraction = false;
         boolean percent = false;
         boolean quantity = false;
+        boolean implicitProduct = false;
         if (grouped) {
             if (function != null) take(FORMULA_PAUSE);
             String inside = parse(false, false);
@@ -2380,6 +2391,8 @@ final class SpokenFormula {
             Matcher percentage = mixed == null ? take(PERCENTAGE) : null;
             Matcher chinese = readSimpleFraction && mixed == null && percentage == null ? take(CHINESE_FRACTION) : null;
             Matcher english = mixed == null && percentage == null && chinese == null ? take(ENGLISH_FRACTION) : null;
+            Matcher coefficient = mixed == null && percentage == null && chinese == null && english == null
+                && radicalPrefix == null ? take(COEFFICIENT_TERM) : null;
             if (mixed != null) {
                 BigInteger whole = new BigInteger(number(mixed.group(1)));
                 BigInteger denominator = new BigInteger(number(mixed.group(2)));
@@ -2402,6 +2415,10 @@ final class SpokenFormula {
                 if (base == null) return null;
                 fraction = true;
                 quantity = true;
+            } else if (coefficient != null) {
+                base = number(coefficient.group(1)) + coefficient.group(2);
+                implicitProduct = true;
+                hasVariable = true;
             } else {
                 Matcher greek = take(SPOKEN_GREEK);
                 if (greek != null) {
@@ -2452,7 +2469,7 @@ final class SpokenFormula {
         Matcher radicalSuffix = unit == null ? take(POSTFIX_RADICAL) : null;
         if (radicalSuffix != null) {
             // Explicit parentheses can make the scope of a signed or fractional operand clear.
-            if (radicalPrefix != null || negative || fraction || mixedFraction || percent) return null;
+            if (radicalPrefix != null || negative || fraction || mixedFraction || percent || implicitProduct) return null;
             hasPostfixRadical = true;
         }
         boolean radical = radicalPrefix != null || radicalSuffix != null;
@@ -2499,7 +2516,7 @@ final class SpokenFormula {
             base = (cube ? "∛" : "√") + ((grouped && function == null) || base.length() == 1
                 ? base : "(" + base + ")");
         }
-        return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
+        return new Operand(negative ? "−" + base : base, fraction && !radical && power == null, implicitProduct);
     }
 
     private String unitExpression() {
