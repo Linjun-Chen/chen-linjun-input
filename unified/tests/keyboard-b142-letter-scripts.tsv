@@ -1,0 +1,38 @@
+# group	Pinyin syllables (|literal| for Latin keys)	Expected text
+touch-example	|x| de ping fang	x²
+touch-new	|x| de |n| ci fang	xⁿ
+touch-new	|e| de |i| ci mi	eⁱ
+touch-new	|a| xia biao |i|	aᵢ
+touch-new	|b| xia biao |j|	bⱼ
+touch-new	|a| xia biao |k| deng yu |b| xia biao |n|	aₖ=bₙ
+touch-new	|x| xia biao |m|	xₘ
+touch-guard	|a| xia biao |q|	-
+touch-guard	|x| de |N| ci fang	-
+touch-guard	xia biao zi ti	-
+touch-guard	shang biao gong shi	-
+touch-guard	xia biao jian pan	-
+touch-guard	ping fang mi	-
+formula	|c| de |n| ci mi	cⁿ
+formula	|z| shang biao |i|	zⁱ
+formula	|y| shang biao |n|	yⁿ
+formula	xi ta xia biao |t|	θₜ
+formula	la mu da xia biao |n|	λₙ
+formula	zuo kuo hao |a| jia |b| you kuo hao de |n| ci fang	(a+b)ⁿ
+formula	|x| de |n| ci fang deng yu |y| de |n| ci fang	xⁿ=yⁿ
+guard	|x| xia biao |a| jia |x| xia biao |b|	-
+formula	|u| xia biao |a| jia |v| xia biao |e|	uₐ+vₑ
+formula	|t| xia biao |h| jia |t| xia biao |l|	tₕ+tₗ
+formula	|u| xia biao |o| jia |v| xia biao |p|	uₒ+vₚ
+formula	|x| xia biao |r| jia |x| xia biao |s|	xᵣ+xₛ
+formula	|x| xia biao |u| jia |x| xia biao |v|	xᵤ+xᵥ
+formula	|a| xia biao |x|	aₓ
+guard	|x| de |ni| ci fang	-
+guard	|a| xia biao |Q|	-
+guard	|x| de |k| ci fang	-
+guard	|A| de |I| ci mi	-
+guard	|a| xia biao |i| shu ru	-
+guard	|x| de |n| ci fang shi shen me	-
+guard	|aa| xia biao |i|	-
+guard	|x| de |n|	-
+guard	shang biao jia gong	-
+guard	|a| xia biao qi ge yue	-

@@ -105,6 +105,11 @@ local number_codes = {
 
 local superscript = {"⁰", "¹", "²", "³", "⁴", "⁵", "⁶", "⁷", "⁸", "⁹"}
 local subscript = {"₀", "₁", "₂", "₃", "₄", "₅", "₆", "₇", "₈", "₉"}
+local superscript_letters = {i = "ⁱ", n = "ⁿ"}
+local subscript_letters = {
+    a = "ₐ", e = "ₑ", h = "ₕ", i = "ᵢ", j = "ⱼ", k = "ₖ", l = "ₗ",
+    m = "ₘ", n = "ₙ", o = "ₒ", p = "ₚ", r = "ᵣ", s = "ₛ", t = "ₜ", u = "ᵤ", v = "ᵥ", x = "ₓ",
+}
 local relations = {["="] = true, [">"] = true, ["<"] = true, ["≠"] = true, ["≥"] = true, ["≤"] = true, ["≈"] = true}
 
 local function token_table(values)
@@ -155,6 +160,15 @@ for schema, spelling in pairs(number_codes) do
         local negative_lower = spelling.subscript .. "fu" .. code
         endings[upper_index], endings[negative_upper] = upper, "⁻" .. upper
         endings[lower_index], endings[negative_lower] = lower, "₋" .. lower
+    end
+    for letter, superscript in pairs(superscript_letters) do
+        endings[spelling.superscript .. letter] = superscript
+        for _, suffix in ipairs(spelling.powers) do
+            endings["de" .. letter .. suffix] = superscript
+        end
+    end
+    for letter, subscript in pairs(subscript_letters) do
+        endings[spelling.subscript .. letter] = subscript
     end
     for spelling, script in pairs(endings) do
         commands[spelling] = script

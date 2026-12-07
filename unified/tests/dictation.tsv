@@ -500,3 +500,32 @@ math-guard	一又二分之三。	一又二分之三。
 math-guard	一又三分之零。	一又三分之零。
 math-guard	一又二分之一点五。	一又二分之一点五。
 math-guard	她买了一又二分之一斤苹果。	她买了一又二分之一斤苹果。
+math	x 的 n 次方。	xⁿ
+math	e 的 i 次幂。	eⁱ
+math	的 n 次方。	ⁿ
+math	x to the power of n.	xⁿ
+math	four to the power of negative n.	4⁻ⁿ
+math	左括号 x 加 y 右括号的 n 次方。	(x+y)ⁿ
+math	公式是 x 的 n 次方等于 y 的 n 次方。	公式是 xⁿ=yⁿ
+math	a 下标 i。	aᵢ
+math	b subscript j.	bⱼ
+math	下标 m。	ₘ
+math	α下标 n。	αₙ
+math	公式是西塔下标 t。	公式是 θₜ
+math	a 下标 k 的平方。	aₖ²
+math	u 下标 a 加 v 下标 e。	uₐ+vₑ
+math	t subscript h plus t subscript l.	tₕ+tₗ
+math	u 下标 o 加 v 下标 p。	uₒ+vₚ
+math	x 下标 r 加 x 下标 s 等于 x 下标 x。	xᵣ+xₛ=xₓ
+math	x subscript u plus x subscript v.	xᵤ+xᵥ
+math-guard	x 的 N 次方。	x 的 N 次方。
+math-guard	x 的 k 次方。	x 的 k 次方。
+math-guard	A sub i.	A sub i.
+math-guard	a 下标 I。	a 下标 I。
+math-guard	x to the power of i4.	x to the power of i4.
+math-guard	请把 x 的 n 次方写到第二行。	请把 x 的 n 次方写到第二行。
+math-guard	x subscript i_cloud.	x subscript i_cloud.
+math-guard	y 下标 iu。	y 下标 iu。
+math-guard	这里讨论的是面积单位。	这里讨论的是面积单位。
+math-guard	请保留原文，a 下标 i。	请保留原文，a 下标 i。
+math-guard	a 下标 q。	a 下标 q。

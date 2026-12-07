@@ -20,6 +20,10 @@ final class SpokenFormula {
     private static final String DIGITS = "零一二三四五六七八九";
     private static final String SUPERSCRIPTS = "⁰¹²³⁴⁵⁶⁷⁸⁹";
     private static final String SUBSCRIPTS = "₀₁₂₃₄₅₆₇₈₉";
+    private static final String POWER_LETTERS = "in";
+    private static final String POWER_GLYPHS = "ⁱⁿ";
+    private static final String INDEX_LETTERS = "aehijklmnoprstuvx";
+    private static final String INDEX_GLYPHS = "ₐₑₕᵢⱼₖₗₘₙₒₚᵣₛₜᵤᵥₓ";
     private static final String PLACE_UNITS = "十百千";
     private static final int[] PLACE_VALUES = {10, 100, 1000};
     private static final String POWER_PREFIX = "的得地";
@@ -186,7 +190,7 @@ final class SpokenFormula {
         "(?:(capital|uppercase|lowercase)[ \\t]+|([大小][写寫])[ \\t　]*)?("
         + String.join("|", GREEK_NAMES.keySet()) + ")(?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern GREEK_FORMULA_CUE =
-        Pattern.compile("[0-9" + SUPERSCRIPTS + SUBSCRIPTS + "=≈≠≥≤<>√!]");
+        Pattern.compile("[0-9" + SUPERSCRIPTS + SUBSCRIPTS + POWER_GLYPHS + INDEX_GLYPHS + "=≈≠≥≤<>√!]");
     private static final String UNIT_END = "(?![\\p{IsLatin}0-9_])";
     private static final Map<String, String> UNIT_NAMES = unitNames();
     private static final String UNIT_SYMBOLS = String.join("|", new LinkedHashSet<>(UNIT_NAMES.values()));
@@ -214,25 +218,29 @@ final class SpokenFormula {
         Pattern.compile("\\brays" + ENGLISH_SPACE + "(?=" + ENGLISH_TO_THE + ")", Pattern.CASE_INSENSITIVE);
     private static final Pattern HEARD_RAISED =
         Pattern.compile("\\braiseds?" + ENGLISH_SPACE + "(?=" + ENGLISH_TO_THE + ")", Pattern.CASE_INSENSITIVE);
-    private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*" + INTEGER + ")"
+    private static final String POWER_LETTER = "(?-i:[" + POWER_LETTERS + "])";
+    private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*(?:"
+        + INTEGER + "|" + POWER_LETTER + "))"
         + "[ \\t]*次[方幂冪])|squared(?![A-Za-z])|cubed(?![A-Za-z])"
         + "|" + ENGLISH_POWER_PREFIX + "power[ \\t]+of[ \\t]+((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + NUMBER
-        + "))(?![A-Za-z])"
+        + "|" + POWER_LETTER + "))(?![A-Za-z0-9_])"
         + "|" + ENGLISH_POWER_PREFIX + "((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + POWER_ORDINAL
         + "))[ \\t]+power(?![A-Za-z])"
-        + "|⁻?[" + SUPERSCRIPTS + "]+", Pattern.CASE_INSENSITIVE);
+        + "|⁻?(?:[" + SUPERSCRIPTS + "]+|[" + POWER_GLYPHS + "])", Pattern.CASE_INSENSITIVE);
     private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
         Pattern.CASE_INSENSITIVE);
     private static final String INDEX_MARKER = "(?:下[标標][ \\t]*|subscript[ \\t]+)";
-    private static final String INDEX_VALUE = "(?:" + INTEGER + "|" + ENGLISH_INTEGER + ")(?![A-Za-z0-9_])";
+    private static final String INDEX_NUMBER = INTEGER + "|" + ENGLISH_INTEGER;
+    private static final String INDEX_END = "(?![A-Za-z0-9_])";
+    private static final String INDEX_VALUE = "(?:" + INDEX_NUMBER + "|(?-i:[" + INDEX_LETTERS + "]))" + INDEX_END;
     private static final Pattern SUBSCRIPT = Pattern.compile(INDEX_MARKER + "(" + INDEX_VALUE + ")",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern SHORT_SUBSCRIPT = Pattern.compile("sub(?:[ \\t]+|(?=[0-9]))(" + INDEX_VALUE + ")",
+    private static final Pattern SHORT_SUBSCRIPT = Pattern.compile("sub(?:[ \\t]+|(?=[0-9]))(" + INDEX_NUMBER + ")" + INDEX_END,
         Pattern.CASE_INSENSITIVE);
     private static final Pattern VARIABLE = Pattern.compile("[A-Za-zΑ-Ωα-ω]");
-    private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?[" + SUBSCRIPTS + "]+");
+    private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?(?:[" + SUBSCRIPTS + "]+|[" + INDEX_GLYPHS + "])");
     private static final String WORD_START = "(?<![A-Za-z0-9_])";
     private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + INDEX_VALUE + ")";
     private static final Pattern INDEXED_LETTER = Pattern.compile(WORD_START + "[A-Za-z]" + BEFORE_INDEX,
@@ -493,7 +501,7 @@ final class SpokenFormula {
             if (CUBE_SYMBOL.matcher(input).matches()) return "³";
             Matcher subscript = SUBSCRIPT.matcher(input);
             if (subscript.matches()) {
-                String rendered = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
+                String rendered = renderIndex(subscript.group(1));
                 if (rendered != null) return rendered;
             }
             Matcher power = POWER.matcher(input);
@@ -2251,7 +2259,7 @@ final class SpokenFormula {
         if (!explicitSubscript && VARIABLE.matcher(base).matches()) subscript = take(SHORT_SUBSCRIPT);
         Matcher writtenSubscript = subscript == null ? take(WRITTEN_SUBSCRIPT) : null;
         if (subscript != null) {
-            String index = scriptDigits(number(subscript.group(1)), SUBSCRIPTS);
+            String index = renderIndex(subscript.group(1));
             if (index == null || percent) return null;
             base = (fraction ? "(" + base + ")" : base) + index;
             fraction = false;
@@ -2407,6 +2415,8 @@ final class SpokenFormula {
         Matcher sign = NEGATIVE.matcher(value);
         boolean negative = sign.lookingAt();
         String magnitude = negative ? value.substring(sign.end()).trim() : value;
+        int letter = magnitude.length() == 1 ? POWER_LETTERS.indexOf(magnitude.charAt(0)) : -1;
+        if (letter >= 0) return (negative ? "⁻" : "") + POWER_GLYPHS.charAt(letter);
         String integer = power.group(3) == null ? number(magnitude) : englishOrdinal(magnitude.toLowerCase(Locale.ROOT));
         String script = scriptDigits(integer, SUPERSCRIPTS);
         return script == null ? null : negative ? "⁻" + script : script;
@@ -2428,6 +2438,11 @@ final class SpokenFormula {
         if (tens >= 0) return Integer.toString((tens + 2) * 10);
         String[] parts = value.split(ENGLISH_TENS_SEPARATOR);
         return Integer.toString((ENGLISH_TENS.indexOf(parts[0]) + 2) * 10 + ENGLISH_ORDINALS.indexOf(parts[1]));
+    }
+
+    private static String renderIndex(String value) {
+        int letter = value.length() == 1 ? INDEX_LETTERS.indexOf(value.charAt(0)) : -1;
+        return letter >= 0 ? String.valueOf(INDEX_GLYPHS.charAt(letter)) : scriptDigits(number(value), SUBSCRIPTS);
     }
 
     private static String scriptDigits(String integer, String alphabet) {

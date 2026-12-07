@@ -16,6 +16,8 @@
 
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
+口述「x 的 n 次方」或「a 下标 i」后，先核对原稿里的字母和大小写。点「整理」可得到 `xⁿ` 或 `aᵢ`。 [字母上下标和手机按键](../unified/BETA-142.md)
+
 英语里可以直接说 “two plus two is four”，整理后得到 `2+2=4`。公式里也能读 million 和 billion。短英语算式里有数字或运算词黏在一起时，「整理」可用同一段录音复听整条等式。例如原稿里的 `OnePlus 7 equals 8` 可出现 `1+7=8` 的建议。核对后点「采用公式」，需要时可「换回原稿」。
 
 「一又三分之一」整理为 `(1+1/3)`。说「二加三的和分之七」时，可以核对建议里的 `7/(2+3)`，再点「采用公式」。也可以说「六加二的和加四加五的和等于十七」，再核对建议里的 `(6+2)+(4+5)=17`。可以说出「左括号」和「右括号」来明确范围。 两组分数各自说出「的和」，可以保留外层相除的括号。 [口述公式示例](../unified/BETA-122.md)
@@ -65,6 +67,8 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 3. Right-click `desktop/Start-Dictation.ps1`, choose **Run with PowerShell**, and select the extracted model folder. You can also run the first command above with your model path. The first run uses `uv` to prepare Python 3.12 and its dependencies. Use `-Offline` once those are cached. Wait until **Offline model ready** appears.
 
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
+
+Say “x to the power of n” or “a subscript i”. Check the letters and their capitalization in the raw draft, then choose **Format** for `xⁿ` or `aᵢ`. [Letter scripts and Android keystrokes](../unified/BETA-142.md#english)
 
 After choosing **Format**, pick a term from the dropdown and select **Apply term**. For example, check `gle drive → Google Drive` before accepting it. Apply suggestions one at a time. **Restore draft** brings back the original transcription.
 
