@@ -281,9 +281,9 @@ final class SpokenFormula {
         + "|" + UPPER_INDEX_MARKER
         + "(?<upperIndex>" + SIGNED_SCRIPT_NUMBER + "|" + POWER_LETTER + ")" + LATIN_END
         + "|⁻?(?:[" + SUPERSCRIPTS + "]+|[" + POWER_GLYPHS + "])", Pattern.CASE_INSENSITIVE);
-    private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
+    private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)|squared",
         Pattern.CASE_INSENSITIVE);
-    private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
+    private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)|cubed",
         Pattern.CASE_INSENSITIVE);
     private static final String INDEX_MARKER = "(?:" + SCRIPT_PREFIX + "下[标標]" + SCRIPT_PREDICATE
         + "|" + SCRIPT_PAUSE + "subscript[ \\t]+)";

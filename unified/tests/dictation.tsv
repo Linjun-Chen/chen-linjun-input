@@ -316,6 +316,10 @@ math	three‑quarters equals six eighths	3/4=6/8
 math-guard	two-thirds of the budget	two-thirds of the budget
 math	得平方	²
 math	地立方	³
+math	Squared.	²
+math	Cubed.	³
+math-guard	Squared?	Squared?
+math-guard	Cut the carrots into cubed pieces.	Cut the carrots into cubed pieces.
 math	二得平方	2²
 math	x地负三次方	x⁻³
 math	左括号二加三右括号得平方	(2+3)²
