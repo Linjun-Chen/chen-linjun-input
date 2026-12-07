@@ -30,6 +30,7 @@ public final class DictationEditorTest {
         algebraOperandReview();
         englishLetterNameReview();
         reheardAlgebra();
+        reheardGroupedDivision();
         reheardLetterIndex();
         formulaHeadings();
         formulaNotes();
@@ -599,6 +600,41 @@ public final class DictationEditorTest {
             same("do not rehear prose as algebra", false, normal.canReviewLetterScript());
             same("do not apply the algebra number correction to prose", normal, normal.withNumberReview(number));
         }
+    }
+
+    private static void reheardGroupedDivision() {
+        for (String[] sample : new String[][] {
+            {"N divided by opening parenthesis3 capital or closing parenthesis equals1.",
+                "Nine divided by opening parenthesis three capital are closing parenthesis equals one.", "9÷(3R)=1"},
+            {"N divided by open parenthesis 2 capital R plus one close parenthesis equals 3.",
+                "9 divided by open parenthesis two capital R plus one close parenthesis equals three.", "9÷(2R+1)=3"},
+            {"Capital and divided by opening parenthesis3 capital are closing parenthesis equals1.",
+                "Capital N divided by opening parentheses three capital R closing parenthesis equals one.", "N÷(3R)=1"},
+            {"12l divided by open parenthesis 3 uppercase L minus1 close parenthesis equals 2.",
+                "Twelve divided by open parenthesis three uppercase L minus one close parenthesis equals two.", "12÷(3L−1)=2"},
+            {"8 divided by opening parenthesis 4 capital W closing parenthesis=s 2.",
+                "Eight divided by opening parenthesis four capital W closing parenthesis equals two.", "8÷(4W)=2"},
+        }) {
+            DictationEditor.Draft plain = DictationEditor.draft(sample[0], null, "", true);
+            same("division waits for the other reading", false, plain.formulaSuggestion);
+            DictationEditor.Draft reviewed = plain.withLetterScriptReview(sample[1]);
+            same("either local decoder can confirm the division", sample[2], accept(reviewed, 0));
+            same("number review confirms the same equation", sample[2], accept(plain.withNumberReview(sample[1]), 0));
+            same("the original transcript remains available", sample[0], reviewed.raw);
+            same("decline preserves the organized transcript", plain.formatted, reviewed.withAcceptedTerms(new BitSet()));
+        }
+        DictationEditor.Draft division = DictationEditor.draft(
+            "N divided by opening parenthesis 2 capital R plus one closing parenthesis equals 3.", null, "", true);
+        for (String alternate : new String[] {
+            "Capital N divided by open parenthesis two capital R plus one close parenthesis equals three.",
+            "Nine divided by open parenthesis two capital R plus one close parenthesis equals four.",
+            "Nine divided by open parenthesis two R plus one close parenthesis equals three.",
+            "Nine divided by open parenthesis two capital R minus one close parenthesis equals three.",
+        }) {
+            same("the proposed numerator and every divisor term must agree", division, division.withLetterScriptReview(alternate));
+        }
+        String literal = "Copy verbatim, eight divided by opening parenthesis 4 capital W closing parenthesis=s 2.";
+        same("do not rehear a literal request", false, DictationEditor.draft(literal, null, "", true).canReviewLetterScript());
     }
 
     private static void reheardLetterIndex() {

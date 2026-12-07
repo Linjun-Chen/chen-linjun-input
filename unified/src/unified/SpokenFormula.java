@@ -220,8 +220,6 @@ final class SpokenFormula {
         + "[A-Za-z]" + LATIN_END + ")");
     private static final Pattern MISHEARD_NUMERATOR = Pattern.compile(
         "^n[ \\t]+(?=divided[ \\t]+by\\b)", Pattern.CASE_INSENSITIVE);
-    private static final Pattern SINGLE_TERM_DIVISION = Pattern.compile(
-        "9÷\\((?:" + REVIEW_VALUE + ")?[A-Za-z]\\)=" + REVIEW_VALUE);
     private static final Pattern MIXED_COEFFICIENT_WORD = Pattern.compile(
         "^([0-9])([a-z]{2,4})(?=" + EXPLICIT_COEFFICIENT_CASE + ")", Pattern.CASE_INSENSITIVE);
     private static final Map<String, String> MANDARIN_LETTER_NAMES = mandarinLetterNames();
@@ -347,6 +345,21 @@ final class SpokenFormula {
     private static final Pattern ENGLISH_BRACKET_TYPO = Pattern.compile(
         "\\b(?:" + ENGLISH_OPEN + "|" + ENGLISH_CLOSE + ")[ \\t]+(parenthsesis)(?![A-Za-z_])",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern SPOKEN_GROUPED_DIVISION = Pattern.compile(
+        "[ \\t]+divided[ \\t]+by[ \\t]*(?:[（(]|" + ENGLISH_OPEN + ENGLISH_BRACKET + ")",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern TWELVE_WITH_SPELLING_TAIL = Pattern.compile("12l(?:ve)?", Pattern.CASE_INSENSITIVE);
+    private static final Pattern MISHEARD_N_NAME = Pattern.compile(
+        "^(" + LATIN_CASE_CUE + ")and$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern DIVISION_R_NAME = Pattern.compile(
+        "(\\b" + LATIN_CASE_CUE + ")(?:or|our)" + LATIN_END, Pattern.CASE_INSENSITIVE);
+    private static final Pattern JOINED_EQUALS_AFTER_CLOSE = Pattern.compile(
+        "(" + ENGLISH_CLOSE + ENGLISH_BRACKET + ")[ \\t]*=s" + LATIN_END, Pattern.CASE_INSENSITIVE);
+    private static final Pattern GROUPED_ALGEBRA_DIVISION = Pattern.compile(
+        "(?:[0-9]+|[A-Za-z])÷\\(([^=]+)\\)=" + REVIEW_VALUE);
+    private static final Pattern SINGLE_TERM_DIVISOR = Pattern.compile("(?:" + REVIEW_VALUE + ")?[A-Za-z]");
+    private static final Pattern CASED_LETTER = Pattern.compile(
+        "\\b" + LATIN_CASE_CUE + "[A-Za-z]" + LATIN_END, Pattern.CASE_INSENSITIVE);
     private static final Pattern HOMOPHONE_COEFFICIENT = Pattern.compile(
         "(^|\\b" + ENGLISH_OPEN + ENGLISH_BRACKET + ENGLISH_SPACE + ")for(?:[ \\t]+a)?"
             + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
@@ -701,7 +714,8 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckSpokenLetters(String raw) {
-        return unresolvedLetterIndex(raw.trim()) != null || reviewAlgebraCoefficient(raw) != null;
+        return unresolvedLetterIndex(raw.trim()) != null || reviewAlgebraCoefficient(raw) != null
+            || reviewAlgebraDivision(raw) != null;
     }
 
     static VoicePhraseHints.Change recheckedSpokenLetters(String raw, String formatted, String spoken) {
@@ -710,6 +724,8 @@ final class SpokenFormula {
             String hearing = HOMOPHONE_COEFFICIENT.matcher(spoken.trim()).replaceAll("$1four ");
             return confirmAlgebra(formatted, coefficient, hearing);
         }
+        String division = reviewAlgebraDivision(raw);
+        if (division != null) return confirmAlgebraDivision(formatted, division, spoken);
         Matcher original = unresolvedLetterIndex(raw.trim());
         if (original == null) return null;
         String reading = spoken.trim();
@@ -737,7 +753,7 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
-        if (reviewAlgebraCoefficient(raw) != null || reviewAlgebraNumerator(raw) != null) return true;
+        if (reviewAlgebraCoefficient(raw) != null || reviewAlgebraDivision(raw) != null) return true;
         if (englishPowerReview(raw, formatted) != null || englishNumberReview(raw, formatted) != null) return true;
         // The Mandarin place-value fallback is broad. English formulas use only the
         // narrower check above, so already formatted numbers do not trigger a second decode.
@@ -764,8 +780,9 @@ final class SpokenFormula {
     static VoicePhraseHints.Change recheckedNumber(String raw, String formatted, String spoken) {
         String original = spoken.trim();
         String algebra = reviewAlgebraCoefficient(raw);
-        if (algebra == null) algebra = reviewAlgebraNumerator(raw);
         if (algebra != null) return confirmAlgebra(formatted, algebra, original);
+        String division = reviewAlgebraDivision(raw);
+        if (division != null) return confirmAlgebraDivision(formatted, division, original);
         EnglishPowerReview power = englishPowerReview(raw, formatted);
         if (power != null) return power.confirm(formatted, original);
         EnglishNumberReview english = englishNumberReview(raw, formatted);
@@ -1068,13 +1085,41 @@ final class SpokenFormula {
         return algebraReading(mandarin.replaceFirst(number));
     }
 
-    private static String reviewAlgebraNumerator(String raw) {
+    private static String reviewAlgebraDivision(String raw) {
         if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
-        Matcher numerator = MISHEARD_NUMERATOR.matcher(raw.trim());
-        if (!numerator.find()) return null;
-        String equation = formatExpression(spellAlgebraLetters(numerator.replaceFirst("nine ")));
-        // A second reading can repeat a lost case cue in a compound divisor.
-        return SINGLE_TERM_DIVISION.matcher(equation).matches() ? equation : null;
+        String original = raw.trim();
+        Matcher division = SPOKEN_GROUPED_DIVISION.matcher(original);
+        if (!division.find()) return null;
+        String numerator = original.substring(0, division.start());
+        String reading = numerator;
+        if (numerator.equalsIgnoreCase("n")) {
+            reading = "nine";
+        } else if (TWELVE_WITH_SPELLING_TAIL.matcher(numerator).matches()) {
+            reading = "twelve";
+        } else {
+            reading = MISHEARD_N_NAME.matcher(numerator).replaceFirst("$1N");
+        }
+        reading += JOINED_EQUALS_AFTER_CLOSE.matcher(original.substring(division.start())).replaceFirst("$1 equals ");
+        return reading.equals(original) ? null : algebraDivisionReading(reading);
+    }
+
+    private static String algebraDivisionReading(String reading) {
+        reading = spellAlgebraLetters(DIVISION_R_NAME.matcher(reading.trim()).replaceAll("$1R"));
+        String equation = reviewEquation(reading);
+        Matcher division = GROUPED_ALGEBRA_DIVISION.matcher(equation);
+        if (!ALGEBRA_EQUALITY.matcher(equation).matches() || !division.matches()) return null;
+        if (!SINGLE_TERM_DIVISOR.matcher(division.group(1)).matches()) {
+            // Both recognizers can omit a spoken case cue. In a compound division,
+            // require a cue for every variable before comparing the readings.
+            long variables = equation.chars().filter(c -> c >= 'a' && c <= 'z' || c >= 'A' && c <= 'Z').count();
+            if (CASED_LETTER.matcher(reading).results().count() != variables) return null;
+        }
+        return equation;
+    }
+
+    private static VoicePhraseHints.Change confirmAlgebraDivision(String formatted, String expected, String alternate) {
+        return expected.equals(algebraDivisionReading(alternate)) && !expected.equals(formatted)
+            ? new VoicePhraseHints.Change(0, formatted.length(), formatted, expected) : null;
     }
 
     private static VoicePhraseHints.Change confirmAlgebra(String formatted, String expected, String spoken) {
