@@ -18,6 +18,8 @@
 
 口述「小写 X 的小写 N 次方」或「大写 A 下标小写 I」，点「整理」可得到 `xⁿ` 或 `Aᵢ`。如果原稿里的大小写有歧义，整理可能给出小写写法，核对后再点「采用公式」。 [字母上下标和手机按键](../unified/BETA-143.md)
 
+普通话也可以完整说「小写的字母 A 的下标是二」或「小写字母 X 的上标为负四」。先看到听写原稿，再点「整理」，得到 `a₂` 或 `x⁻⁴`。也可以把上下标连着说，例如「大写字母 M 的下标为二，上标为四」整理为 `M₂⁴`。 [口述示例和 Android 用法](../unified/BETA-145.md)
+
 有些短英文口述会漏掉下标字母。先用「添加语音包」导入混说增强包，再选「英语」，说 “capital A subscript lowercase I”。点「整理」时可以本地复听。出现 `Aᵢ` 建议后，核对文字并点「采用公式」。首次复听需要加载另一份模型。 [下标复核与手机操作](../unified/BETA-144.md)
 
 英语里可以直接说 “two plus two is four”，整理后得到 `2+2=4`。公式里也能读 million 和 billion。短英语算式里有数字或运算词黏在一起时，「整理」可用同一段录音复听整条等式。例如原稿里的 `OnePlus 7 equals 8` 可出现 `1+7=8` 的建议。核对后点「采用公式」，需要时可「换回原稿」。
@@ -71,6 +73,8 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
 
 Say “lowercase X to the power of lowercase N” or “capital A subscript lowercase I”, then choose **Format** for `xⁿ` or `Aᵢ`. If the draft leaves the case ambiguous, check the suggested formula before choosing **Apply formula**. [Letter scripts and Android keystrokes](../unified/BETA-143.md#english)
+
+In Mandarin, you can say “小写的字母 A 的下标是二” or “小写字母 X 的上标为负四”. Read the draft first, then choose **Format** for `a₂` or `x⁻⁴`. Dictate both scripts together with “大写字母 M 的下标为二，上标为四” for `M₂⁴`. [Examples and Android instructions](../unified/BETA-145.md#english)
 
 To recheck a short English subscript, use **Add speech pack** to add the mixed speech pack, then switch to **English**. Say “capital A subscript lowercase I” and choose **Format**. If it suggests `Aᵢ`, check it before choosing **Apply formula**. The first recheck loads the second offline model. [Subscript review and Android instructions](../unified/BETA-144.md#english)
 

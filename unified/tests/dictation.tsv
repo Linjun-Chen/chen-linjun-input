@@ -518,6 +518,26 @@ math	t subscript h plus t subscript l.	tₕ+tₗ
 math	u 下标 o 加 v 下标 p。	uₒ+vₚ
 math	x 下标 r 加 x 下标 s 等于 x 下标 x。	xᵣ+xₛ=xₓ
 math	x subscript u plus x subscript v.	xᵤ+xᵥ
+math	小写的 A 的下标是二。	a₂
+math	大寫的英文字母 B 下標小寫的字母 I。	Bᵢ
+math	小写字母 M 的下标五加大写的 T 下标为十一。	m₅+T₁₁
+math	公式是，字母 A 的下标为二。	公式是 A₂
+math	公式是，大写字母 A 的下标为二。	公式是 A₂
+math	小写字母 K 的下标为负　十二。	k₋₁₂
+math	v subscript negative two.	v₋₂
+math	下标为负三。	₋₃
+math	小写字母 X 的上标是负四。	x⁻⁴
+math	上標為十一。	¹¹
+math	A 下标二，上标为四。	A₂⁴
+math	小写字母 A 上标小写的 N。	aⁿ
+math	左括号 a 加 b 右括号的上标为负二。	(a+b)⁻²
+math-guard	请检查小写的字母 A 的下标为二还是三。	请检查小写的字母 A 的下标为二还是三。
+math-guard	大写的字母 B 下标为大写的 I。	大写的字母 B 下标为大写的 I。
+math-guard	下标是多少？	下标是多少？
+math-guard	上标为二的单位。	上标为二的单位。
+math-guard	A 的上标是小写的 q。	A 的上标是小写的 q。
+math-guard	A 的下标为一百。	A 的下标为一百。
+math-guard	大写的字母 BC 下标为二。	大写的字母 BC 下标为二。
 math-guard	x 的 N 次方。	x 的 N 次方。
 math-guard	x 的 k 次方。	x 的 k 次方。
 math-guard	A sub i.	A sub i.
