@@ -220,10 +220,19 @@ final class SpokenFormula {
         + "[A-Za-z]" + LATIN_END + ")");
     private static final Pattern MISHEARD_NUMERATOR = Pattern.compile(
         "^n[ \\t]+(?=divided[ \\t]+by\\b)", Pattern.CASE_INSENSITIVE);
+    private static final Pattern SINGLE_TERM_DIVISION = Pattern.compile(
+        "9÷\\((?:" + REVIEW_VALUE + ")?[A-Za-z]\\)=" + REVIEW_VALUE);
+    private static final Pattern MIXED_COEFFICIENT_WORD = Pattern.compile(
+        "^([0-9])([a-z]{2,4})(?=" + EXPLICIT_COEFFICIENT_CASE + ")", Pattern.CASE_INSENSITIVE);
     private static final Map<String, String> MANDARIN_LETTER_NAMES = mandarinLetterNames();
     private static final Pattern NAMED_MANDARIN_LETTER = Pattern.compile(
         "([小大][写寫]" + LETTER_INTRO + CHINESE_LETTER_LABEL + ")("
             + String.join("|", MANDARIN_LETTER_NAMES.keySet()) + ")");
+    private static final Map<String, String> ENGLISH_LETTER_NAMES = englishLetterNames();
+    private static final Pattern NAMED_ENGLISH_LETTER = Pattern.compile(
+        "(\\b(?:" + ENGLISH_LOWERCASE_CUE + "|" + ENGLISH_UPPERCASE_CUE + "))("
+            + String.join("|", ENGLISH_LETTER_NAMES.keySet()).replace(" ", ENGLISH_SPACE) + ")" + LATIN_END,
+        Pattern.CASE_INSENSITIVE);
     private static final Pattern PAUSED_CASE_COEFFICIENT = Pattern.compile(
         "(" + INTEGER + ")[ \\t　]*[、，,][ \\t　]*(?=[小大][写寫]" + LETTER_LABEL + "[A-Za-z]" + LATIN_END + ")");
     private static final Pattern ALGEBRA_EQUALITY = Pattern.compile(
@@ -443,6 +452,36 @@ final class SpokenFormula {
         names.put("達不溜", "W");
         names.put("艾克斯", "X");
         names.put("歪", "Y");
+        return names;
+    }
+
+    private static Map<String, String> englishLetterNames() {
+        Map<String, String> names = new LinkedHashMap<>();
+        names.put("ar", "R");
+        names.put("are", "R");
+        names.put("aitch", "H");
+        names.put("bee", "B");
+        names.put("cue", "Q");
+        names.put("dee", "D");
+        names.put("double u", "W");
+        names.put("double you", "W");
+        names.put("el", "L");
+        names.put("em", "M");
+        names.put("en", "N");
+        names.put("ess", "S");
+        names.put("ex", "X");
+        names.put("eye", "I");
+        names.put("jay", "J");
+        names.put("kay", "K");
+        names.put("oh", "O");
+        names.put("queue", "Q");
+        names.put("see", "C");
+        names.put("tee", "T");
+        names.put("vee", "V");
+        names.put("why", "Y");
+        names.put("you", "U");
+        names.put("zed", "Z");
+        names.put("zee", "Z");
         return names;
     }
 
@@ -1000,14 +1039,14 @@ final class SpokenFormula {
     private static String recoverEnglishOperand(String body) {
         Matcher joined = JOINED_ENGLISH_OPERATOR.matcher(body);
         if (joined.find()) return body.substring(0, joined.end()) + " " + body.substring(joined.end());
-        String recovered = recoverPartialEnglishNumber(body);
+        String recovered = recoverPartialEnglishNumber(body, MIXED_DIGIT_WORD);
         if (recovered != null) return recovered;
         Matcher extra = EXTRA_OPERAND_L.matcher(body);
         return extra.find() ? extra.group(1) + body.substring(extra.end()) : null;
     }
 
-    private static String recoverPartialEnglishNumber(String body) {
-        Matcher partial = MIXED_DIGIT_WORD.matcher(body);
+    private static String recoverPartialEnglishNumber(String body, Pattern pattern) {
+        Matcher partial = pattern.matcher(body);
         if (partial.find()) {
             int digit = partial.group(1).charAt(0) - '0';
             if (ENGLISH_NUMBERS.get(digit).substring(1).equalsIgnoreCase(partial.group(2))) {
@@ -1032,7 +1071,10 @@ final class SpokenFormula {
     private static String reviewAlgebraNumerator(String raw) {
         if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
         Matcher numerator = MISHEARD_NUMERATOR.matcher(raw.trim());
-        return numerator.find() ? algebraReading(numerator.replaceFirst("nine ")) : null;
+        if (!numerator.find()) return null;
+        String equation = formatExpression(numerator.replaceFirst("nine "));
+        // A second reading can repeat a lost case cue in a compound divisor.
+        return SINGLE_TERM_DIVISION.matcher(equation).matches() ? equation : null;
     }
 
     private static VoicePhraseHints.Change confirmAlgebra(String formatted, String expected, String spoken) {
@@ -1048,21 +1090,26 @@ final class SpokenFormula {
         return !formula.equals(spoken) && ALGEBRA_EQUALITY.matcher(formula).matches() ? formula : null;
     }
 
+    private static String spellLetterNames(String reading, Pattern pattern, Map<String, String> names) {
+        Matcher matcher = pattern.matcher(reading);
+        if (!matcher.find()) return reading;
+        StringBuffer spelled = new StringBuffer(reading.length());
+        do {
+            String name = matcher.group(2).toLowerCase(Locale.ROOT).replaceAll(ENGLISH_SPACE, " ");
+            matcher.appendReplacement(spelled, matcher.group(1) + names.get(name));
+        } while (matcher.find());
+        return matcher.appendTail(spelled).toString();
+    }
+
     private static VoicePhraseHints.Change suggestAlgebraOperand(String text) {
         if (LITERAL_NOTE.matcher(text).find()) return null;
         String original = text.trim();
-        Matcher names = NAMED_MANDARIN_LETTER.matcher(original);
-        boolean namedLetter = names.find();
-        String reading = original;
-        if (namedLetter) {
-            StringBuffer spelled = new StringBuffer(original.length());
-            do {
-                names.appendReplacement(spelled, names.group(1) + MANDARIN_LETTER_NAMES.get(names.group(2)));
-            } while (names.find());
-            reading = names.appendTail(spelled).toString();
-        }
+        String reading = spellLetterNames(original, NAMED_MANDARIN_LETTER, MANDARIN_LETTER_NAMES);
+        reading = spellLetterNames(reading, NAMED_ENGLISH_LETTER, ENGLISH_LETTER_NAMES);
+        boolean namedLetter = !reading.equals(original);
         reading = PAUSED_CASE_COEFFICIENT.matcher(reading).replaceAll("$1 ");
-        String recoveredNumber = recoverPartialEnglishNumber(reading);
+        String recoveredNumber = recoverPartialEnglishNumber(reading, MIXED_DIGIT_WORD);
+        if (recoveredNumber == null) recoveredNumber = recoverPartialEnglishNumber(reading, MIXED_COEFFICIENT_WORD);
         if (recoveredNumber != null) reading = recoveredNumber;
 
         // A partial numeral and a misspelled bracket can occur in the same recording.

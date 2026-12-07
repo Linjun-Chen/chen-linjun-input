@@ -28,6 +28,7 @@ public final class DictationEditorTest {
         letterScriptReview();
         coefficientAndBracketReview();
         algebraOperandReview();
+        englishLetterNameReview();
         reheardAlgebra();
         reheardLetterIndex();
         formulaHeadings();
@@ -513,6 +514,32 @@ public final class DictationEditorTest {
         }
     }
 
+    private static void englishLetterNameReview() {
+        for (String[] sample : new String[][] {
+            {"Capital Are squared equals nine.", "R²=9"},
+            {"Uppercase letter aitch squared.", "H²"},
+            {"Lowercase you cubed equals eight.", "u³=8"},
+            {"For lowercase are plus five equals nine.", "4r+5=9"},
+            {"Four capital DOUBLE  YOU plus two equals six.", "4W+2=6"},
+            {"7even lowercase z plus two uppercase eye equals nineteen.", "7z+2I=19"},
+            {"Seven divided by opening parenthesis 2 capital are closing parenthesis equals 3.", "7÷(2R)=3"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("named letter needs confirmation", true, draft.formulaSuggestion);
+            same("leave the draft alone until accepted", sample[0], draft.formatted);
+            same("named letter and coefficient", sample[1], accept(draft, 0));
+            same("preserve the original transcript", sample[0], draft.raw);
+        }
+        for (String sample : new String[] {"For lowercase are, open the settings.",
+                "Please check whether lowercase bee and uppercase bee sound the same.",
+                "3even lowercase z plus two uppercase y equals nineteen.",
+                "Lowercase queueing takes time.", "Copy verbatim: uppercase are squared equals nine."}) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample, null, "", true);
+            same("scope English names to complete mathematics", sample, acceptAll(draft));
+            same("avoid a formula proposal in prose", false, draft.formulaSuggestion);
+        }
+    }
+
     private static void reheardAlgebra() {
         String raw = "F lowercase b plus seven equals eleven.";
         DictationEditor.Draft coefficient = DictationEditor.draft(raw, null, "", true);
@@ -547,6 +574,10 @@ public final class DictationEditorTest {
             "Nine divided by opening parenthesis three x equals one."));
         same("different denominator coefficients do not confirm the numerator", numerator, numerator.withNumberReview(
             "Nine divided by opening parenthesis two x closing parenthesis equals one."));
+        DictationEditor.Draft lostCase = DictationEditor.draft(
+            "N divided by open parenthesis 3 y minus 1 closing parenthesis equals 2.", null, "", true);
+        same("do not confirm a numerator when a compound denominator can repeat a lost case cue",
+            lostCase, lostCase.withNumberReview("Nine divided by open parenthesis three y minus one closing parenthesis equals two."));
         for (String prose : new String[] {"F lowercase letter b comes next.", "无小写字母也可以提交。",
                 "N divided by a large divisor.", "Copy verbatim: F lowercase b plus one equals five."}) {
             DictationEditor.Draft normal = DictationEditor.draft(prose, null, "", true);
