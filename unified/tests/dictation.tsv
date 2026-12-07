@@ -584,3 +584,11 @@ math-guard	正弦左括号 x 右括号再写一遍。	正弦左括号 x 右括�
 math-guard	正弦左括号二右括号的阶乘。	正弦左括号二右括号的阶乘。
 math-guard	abs settings are in the menu.	abs settings are in the menu.
 math-guard	请保留原文，正弦左括号 x 右括号。	请保留原文，正弦左括号 x 右括号。
+math-note	定义X，下标是一百零一。	定义 X₁₀₁。
+math-note	先写初值。设 b，上标为负三；然后再代入。	先写初值。设 b⁻³；然后再代入。
+math-note	First copy the title. DEFINE U superscript negative five.	First copy the title. DEFINE U⁻⁵.
+math-note	Let t, subscript negative four equal zero.	Let t₋₄=0.
+math	x superscript twenty-one plus one.	x²¹+1
+math-guard	定义 CPU，下标是一百零一。	定义 CPU，下标是一百零一。
+math-guard	Define p subscript 2.5.	Define p subscript 2.5.
+math-guard	请原样抄写：定义 X，下标是一百零一。	请原样抄写：定义 X，下标是一百零一。

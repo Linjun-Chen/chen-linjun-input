@@ -230,12 +230,15 @@ final class SpokenFormula {
     private static final Pattern HEARD_RAISED =
         Pattern.compile("\\braiseds?" + ENGLISH_SPACE + "(?=" + ENGLISH_TO_THE + ")", Pattern.CASE_INSENSITIVE);
     private static final String POWER_LETTER = lowerScriptLetter(POWER_LETTERS);
-    private static final String SCRIPT_PREFIX = "(?:[，,][ \\t　]*)?(?:的[ \\t　]*)?";
+    private static final String SCRIPT_PAUSE = "(?:[，,][ \\t　]*)?";
+    private static final String SCRIPT_PREFIX = SCRIPT_PAUSE + "(?:的[ \\t　]*)?";
     private static final String SCRIPT_PREDICATE = "[ \\t　]*(?:(?:是|[为為])[ \\t　]*)?";
     private static final String SCRIPT_SIGN = "(?:" + NEGATIVE.pattern() + ")[ \\t　]*";
     private static final Pattern SCRIPT_NEGATIVE = Pattern.compile(SCRIPT_SIGN, Pattern.CASE_INSENSITIVE);
     private static final String SCRIPT_NUMBER = INTEGER + "|" + ENGLISH_INTEGER;
     private static final String SIGNED_SCRIPT_NUMBER = "(?:" + SCRIPT_SIGN + ")?(?:" + SCRIPT_NUMBER + ")";
+    private static final String UPPER_INDEX_MARKER = "(?:" + SCRIPT_PREFIX + "上[标標]" + SCRIPT_PREDICATE
+        + "|" + SCRIPT_PAUSE + "superscript[ \\t]+)";
     private static final Pattern POWER = Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t]*)?(?:平方|立方|([负負−-]?[ \\t]*(?:"
         + INTEGER + "|" + POWER_LETTER + "))"
         + "[ \\t]*次[方幂冪])|squared(?![A-Za-z])|cubed(?![A-Za-z])"
@@ -243,14 +246,15 @@ final class SpokenFormula {
         + "|" + POWER_LETTER + "))(?![A-Za-z0-9_])"
         + "|" + ENGLISH_POWER_PREFIX + "((?:negative[ \\t]+|[−-][ \\t]*)?(?:" + POWER_ORDINAL
         + "))[ \\t]+power(?![A-Za-z])"
-        + "|" + SCRIPT_PREFIX + "上[标標]" + SCRIPT_PREDICATE
+        + "|" + UPPER_INDEX_MARKER
         + "(?<upperIndex>" + SIGNED_SCRIPT_NUMBER + "|" + POWER_LETTER + ")" + LATIN_END
         + "|⁻?(?:[" + SUPERSCRIPTS + "]+|[" + POWER_GLYPHS + "])", Pattern.CASE_INSENSITIVE);
     private static final Pattern SQUARE_SYMBOL = Pattern.compile("平方符[号號]|上[标標][ \\t]*[二2]|superscript[ \\t]+(?:two|2)",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern CUBE_SYMBOL = Pattern.compile("立方符[号號]|上[标標][ \\t]*[三3]|superscript[ \\t]+(?:three|3)",
         Pattern.CASE_INSENSITIVE);
-    private static final String INDEX_MARKER = "(?:" + SCRIPT_PREFIX + "下[标標]" + SCRIPT_PREDICATE + "|subscript[ \\t]+)";
+    private static final String INDEX_MARKER = "(?:" + SCRIPT_PREFIX + "下[标標]" + SCRIPT_PREDICATE
+        + "|" + SCRIPT_PAUSE + "subscript[ \\t]+)";
     private static final String INDEX_VALUE = "(?:" + SIGNED_SCRIPT_NUMBER + "|" + lowerScriptLetter(INDEX_LETTERS) + ")"
         + LATIN_END;
     private static final Pattern SUBSCRIPT = Pattern.compile(INDEX_MARKER + "(" + INDEX_VALUE + ")",
@@ -258,6 +262,13 @@ final class SpokenFormula {
     private static final Pattern SHORT_SUBSCRIPT = Pattern.compile("sub(?:[ \\t]+|(?=[0-9]))(" + SCRIPT_NUMBER + ")" + LATIN_END,
         Pattern.CASE_INSENSITIVE);
     private static final Pattern VARIABLE = Pattern.compile("[A-Za-zΑ-Ωα-ω]");
+    private static final Pattern SCRIPT_DECLARATION = Pattern.compile(
+        "(?:\\A|(?<=[。！？?!；;\\r\\n])|(?<=\\. ))"
+        + "(?<label>[ \\t　]*(?:定[义義]|[设設]|令|(?:define|let)(?=[ \\t])))"
+        + "[ \\t　]*(?=" + VARIABLE.pattern() + "[ \\t　]*(?:" + INDEX_MARKER + "|" + UPPER_INDEX_MARKER + "))",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern DECLARATION_BOUNDARY = Pattern.compile(
+        NOTE_BOUNDARY.pattern() + "|[.．](?=$|[ \\t　\\r\\n])");
     private static final Pattern WRITTEN_SUBSCRIPT = Pattern.compile("[₊₋]?(?:[" + SUBSCRIPTS + "]+|[" + INDEX_GLYPHS + "])");
     private static final String WORD_START = "(?<![A-Za-z0-9_])";
     private static final String BEFORE_INDEX = "(?=[ \\t　]*" + INDEX_MARKER + "(" + INDEX_VALUE + "))";
@@ -349,7 +360,7 @@ final class SpokenFormula {
         + "|" + DOES_NOT_EQUAL + ")(?![A-Za-z])|≠|!=)"
         + "|(大于(?:或)?等于|大於(?:或)?等於|不小于|不小於|" + GREATER_THAN + OR_EQUAL_TO + "(?![A-Za-z])|>=|≥)"
         + "|(小于(?:或)?等于|小於(?:或)?等於|不大于|不大於|" + LESS_THAN + OR_EQUAL_TO + "(?![A-Za-z])|<=|≤)"
-        + "|(等于|等於|(?:equals|" + OPTIONAL_IS + EQUAL_TO + ")(?![A-Za-z])|[=＝])"
+        + "|(等于|等於|(?:equals|" + OPTIONAL_IS + EQUAL_TO + "|equal)(?![A-Za-z])|[=＝])"
         + "|(大于|大於|" + GREATER_THAN + "(?![A-Za-z])|>)"
         + "|(小于|小於|" + LESS_THAN + "(?![A-Za-z])|<)"
         + "|((?:约|約|近似)等[于於]|(?:" + OPTIONAL_IS + "approximately" + ENGLISH_OPERATOR_JOIN
@@ -454,6 +465,26 @@ final class SpokenFormula {
             }
             if (rendered == null) rendered = new StringBuilder(text.length());
             rendered.append(text, copied, start).append(formula);
+            copied = end;
+        }
+        String note = rendered == null ? text : rendered.append(text, copied, text.length()).toString();
+        return formatScriptDeclarations(note);
+    }
+
+    private static String formatScriptDeclarations(String text) {
+        Matcher declaration = SCRIPT_DECLARATION.matcher(text);
+        Matcher boundary = DECLARATION_BOUNDARY.matcher(text);
+        StringBuilder rendered = null;
+        int copied = 0;
+        while (declaration.find()) {
+            int start = declaration.end();
+            int end = noteEnd(text, boundary, start);
+            String body = text.substring(start, end);
+            String formula = formatExpression(body);
+            if (formula.equals(body)) continue;
+            if (rendered == null) rendered = new StringBuilder(text.length());
+            rendered.append(text, copied, declaration.start()).append(declaration.group("label"))
+                .append(' ').append(formula);
             copied = end;
         }
         return rendered == null ? text : rendered.append(text, copied, text.length()).toString();
