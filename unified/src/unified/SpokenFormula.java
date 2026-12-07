@@ -233,8 +233,11 @@ final class SpokenFormula {
         Pattern.CASE_INSENSITIVE);
     private static final Pattern PAUSED_CASE_COEFFICIENT = Pattern.compile(
         "(" + INTEGER + ")[ \\t　]*[、，,][ \\t　]*(?=[小大][写寫]" + LETTER_LABEL + "[A-Za-z]" + LATIN_END + ")");
+    private static final String ALGEBRA_EXPRESSION = "[0-9A-Za-z.()+−×÷/⁻" + SUPERSCRIPTS + "]+";
     private static final Pattern ALGEBRA_EQUALITY = Pattern.compile(
-        "(?=[^=]*[A-Za-z])[0-9A-Za-z.()+−×÷/⁻" + SUPERSCRIPTS + "]+=" + REVIEW_VALUE);
+        "(?=[^=]*[A-Za-z])" + ALGEBRA_EXPRESSION + "=" + REVIEW_VALUE);
+    private static final Pattern CASED_ALGEBRA_EQUATION = Pattern.compile(
+        "(?=.*[A-Za-z])" + ALGEBRA_EXPRESSION + "=" + ALGEBRA_EXPRESSION);
     private static final Pattern NAMED_LETTER_POWER = Pattern.compile("[A-Za-z]⁻?[" + SUPERSCRIPTS + POWER_GLYPHS + "]+");
     private static final Pattern LOWERCASE_LABEL = Pattern.compile(LOWERCASE_CUE, Pattern.CASE_INSENSITIVE);
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?:(?![A-Za-z])"
@@ -351,7 +354,7 @@ final class SpokenFormula {
     private static final Pattern TWELVE_WITH_SPELLING_TAIL = Pattern.compile("12l(?:ve)?", Pattern.CASE_INSENSITIVE);
     private static final Pattern MISHEARD_N_NAME = Pattern.compile(
         "^(" + LATIN_CASE_CUE + ")and$", Pattern.CASE_INSENSITIVE);
-    private static final Pattern DIVISION_R_NAME = Pattern.compile(
+    private static final Pattern MISHEARD_R_NAME = Pattern.compile(
         "(\\b" + LATIN_CASE_CUE + ")(?:or|our)" + LATIN_END, Pattern.CASE_INSENSITIVE);
     private static final Pattern JOINED_EQUALS_AFTER_CLOSE = Pattern.compile(
         "(" + ENGLISH_CLOSE + ENGLISH_BRACKET + ")[ \\t]*=s" + LATIN_END, Pattern.CASE_INSENSITIVE);
@@ -361,9 +364,15 @@ final class SpokenFormula {
     private static final Pattern CASED_LETTER = Pattern.compile(
         "\\b" + LATIN_CASE_CUE + "[A-Za-z]" + LATIN_END, Pattern.CASE_INSENSITIVE);
     private static final Pattern MISHEARD_CASE_CUE = Pattern.compile(
-        "\\b(lower|upper)[ \\t]+k[ \\t]+(?=[A-Za-z]" + LATIN_END + ")", Pattern.CASE_INSENSITIVE);
+        "\\b(lower|upper)[ \\t]+k[ \\t]*(?=[A-Za-z]" + LATIN_END + ")", Pattern.CASE_INSENSITIVE);
     private static final Pattern REPEATED_CASE_NAME = Pattern.compile(
         "(\\b" + LATIN_CASE_CUE + ")case(?=" + ENGLISH_SPACE + "(?:squared|cubed|to the)\\b)",
+        Pattern.CASE_INSENSITIVE);
+    private static final Pattern AMBIGUOUS_TWO_COEFFICIENT = Pattern.compile(
+        "(\\bequals|^negative)" + ENGLISH_SPACE + "to" + ENGLISH_SPACE
+            + "(?=" + LATIN_CASE_CUE + ")", Pattern.CASE_INSENSITIVE);
+    private static final Pattern CASED_POWER_NOUN = Pattern.compile(
+        "(" + CASED_LETTER.pattern() + ENGLISH_SPACE + "(?:square|cube))" + LATIN_END,
         Pattern.CASE_INSENSITIVE);
     private static final Pattern HOMOPHONE_COEFFICIENT = Pattern.compile(
         "(^|\\b" + ENGLISH_OPEN + ENGLISH_BRACKET + ENGLISH_SPACE + ")for(?:[ \\t]+a)?"
@@ -1114,7 +1123,7 @@ final class SpokenFormula {
     }
 
     private static String algebraDivisionReading(String reading) {
-        reading = spellAlgebraLetters(DIVISION_R_NAME.matcher(reading.trim()).replaceAll("$1R"));
+        reading = spellAlgebraLetters(MISHEARD_R_NAME.matcher(reading.trim()).replaceAll("$1R"));
         String equation = reviewEquation(reading);
         Matcher division = GROUPED_ALGEBRA_DIVISION.matcher(equation);
         if (!ALGEBRA_EQUALITY.matcher(equation).matches() || !division.matches()) return null;
@@ -1131,14 +1140,20 @@ final class SpokenFormula {
         String original = raw.trim();
         String repaired = MISHEARD_CASE_CUE.matcher(original).replaceAll("$1case ");
         repaired = REPEATED_CASE_NAME.matcher(repaired).replaceAll("$1K");
+        // Only the first reading may interpret "to" as a proposed coefficient.
+        // The independent reading must supply the coefficient explicitly.
+        repaired = AMBIGUOUS_TWO_COEFFICIENT.matcher(repaired).replaceAll("$1 two ");
+        repaired = MISHEARD_R_NAME.matcher(repaired).replaceAll("$1R");
+        repaired = CASED_POWER_NOUN.matcher(repaired).replaceAll("$1d");
         return repaired.equals(original) ? null : casedAlgebraReading(repaired);
     }
 
     private static String casedAlgebraReading(String spoken) {
         String reading = spellAlgebraLetters(spoken.trim());
         reading = HOMOPHONE_COEFFICIENT.matcher(reading).replaceAll("$1four ");
+        reading = CASED_POWER_NOUN.matcher(reading).replaceAll("$1d");
         String equation = reviewEquation(reading);
-        return ALGEBRA_EQUALITY.matcher(equation).matches() && hasCaseForEveryVariable(reading, equation)
+        return CASED_ALGEBRA_EQUATION.matcher(equation).matches() && hasCaseForEveryVariable(reading, equation)
             ? equation : null;
     }
 

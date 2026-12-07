@@ -643,6 +643,16 @@ public final class DictationEditorTest {
             {"For lower K R squared minus 5 equals 11.", "For lowercase r squared minus five equals eleven.", "4r²−5=11"},
             {"Lower case case squared plus 10 equals 59.", "Lowercase k squared plus ten equals fifty nine.", "k²+10=59"},
             {"Two upper K t plus six equals twelve.", "Two uppercase T plus six equals twelve.", "2T+6=12"},
+            {"Lower Ku cubed minus5 equals 22.", "Lower case u cubed minus five equals twenty two.", "u³−5=22"},
+            {"17 equals to lowercase are+ 11.", "Seventeen equals two lowercase r plus eleven.", "17=2r+11"},
+            {"17 equals2 lowercase or+ 11.", "Seventeen equals two lowercase r plus eleven.", "17=2r+11"},
+            {"Lowercase t plus 3 equals to lowercase d.",
+                "Lowercase t plus three equals two lowercase d.", "t+3=2d"},
+            {"Negative to lowercase K+ 13 equals 19.",
+                "Negative two lowercase k plus thirteen equals nineteen.", "−2k+13=19"},
+            {"Lowercase P cube+ 3 equals 128.", "Lowercase p cube plus three equals one hundred twenty eight.",
+                "p³+3=128"},
+            {"25 equals lowercase v square plus 9.", "Twenty five equals lowercase v squared plus nine.", "25=v²+9"},
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
             same("a malformed case cue can request review", true, draft.canReviewLetterScript());
@@ -660,8 +670,20 @@ public final class DictationEditorTest {
                 "Lower K t squared plus three equals seven."}) {
             same("a disagreement or missing case cue cannot confirm the formula", draft, draft.withLetterScriptReview(reading));
         }
+        DictationEditor.Draft coefficient = DictationEditor.draft("17 equals to lowercase r plus eleven.", null, "", true);
+        for (String reading : new String[] {"Seventeen equals to lowercase r plus eleven.",
+                "Seventeen is equal to lowercase r plus eleven.", "Seventeen equals two r plus eleven.",
+                "Seventeen equals two uppercase r plus eleven.", "Seventeen equals two lowercase r minus eleven.",
+                "Seventeen equals too lowercase r plus eleven."}) {
+            same("a coefficient needs an explicit agreeing reading", coefficient,
+                coefficient.withLetterScriptReview(reading));
+        }
         for (String raw : new String[] {"Visit the lower K station on Friday.",
                 "Copy exactly: lower K t squared plus three equals seven.",
+                "Copy exactly: seventeen equals to lowercase r plus eleven.",
+                "The lowercase P cube is blue.", "The lower Ku station is closed.",
+                "The subtotal equals to lowercase r labels.",
+                "Twenty three is equal to lowercase r plus four.",
                 "Lowercase t squared plus three equals seven."}) {
             same("a prose or already clear case cue does not request review", false,
                 DictationEditor.draft(raw, null, "", true).canReviewLetterScript());

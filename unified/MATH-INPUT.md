@@ -24,6 +24,8 @@
 
 在英语模式导入中英混说语音包后，整理也能复听把 “lowercase” 写成 “lower K” 的短算式。比如说 “lowercase K squared plus ten equals fifty-nine”，核对 `k²+10=59` 后再采用。
 
+如果把 “seventeen equals two lowercase r plus eleven” 听成 “17 equals to lowercase r plus 11”，整理会复听整句。两次识别能对应到同一条公式，并且第二次明确听到系数 2，才会建议 `17=2r+11`。两端也能在复听后为完整等式中的 “square” 和 “cube” 建议 `²` 和 `³`。
+
 手机和 Windows 都在本机离线识别。隔离测试 APK 用 USB 交换雾凇中文和独立英文的选词记录，手机无需 Google 账号。Windows 已用私人 Google Drive 目录测试两种词频快照的收发。手机直接在后台同步 Drive 需联网、登录 Drive 并授权四份交换文件，仍待真机验收。 [Windows 和 USB 设置](../desktop/WINDOWS.md)
 
 ## English
@@ -34,5 +36,6 @@
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.
 - If the draft also writes the numerator “nine” as “N”, a short replay can check the whole formula before offering a suggestion. Say “capital N” if the numerator is the letter N.
 - With the mixed speech pack installed, **Format** can recheck a short English equation when “lowercase” appears as “lower K”. Say “lowercase K squared plus ten equals fifty-nine” and review `k²+10=59` before applying it.
+- If “equals two” appears as “equals to”, the recheck needs to hear the coefficient and verify the rest of the equation before it offers a suggestion. Try “seventeen equals two lowercase r plus eleven” for `17=2r+11`. You can also review superscript suggestions for “square” and “cube” in complete equations.
 
 Each device processes audio offline. The isolated APK exchanges Chinese and English learning snapshots with Windows over USB. Windows has also been tested sending and receiving both snapshots in a private Google Drive folder. Direct Drive sync on the phone requires an internet connection, a Drive sign-in, and permission for the four exchange files. Background sync still needs a device test. [Windows and USB setup](../desktop/WINDOWS.en.md) · [Windows dictation and Drive settings](../desktop/DICTATION.md#phone-and-computer-learning-sync)
