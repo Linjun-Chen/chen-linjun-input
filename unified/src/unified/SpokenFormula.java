@@ -94,7 +94,7 @@ final class SpokenFormula {
     private static final String FORMULA_LABEL = FORMULA_NAME + "[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])"
         + "|方程式(?:[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：]))?";
     private static final Pattern HEADING = Pattern.compile(FORMULA_LABEL);
-    private static final Pattern HEADING_PAUSE = Pattern.compile("[ \\t　]*[，,]");
+    private static final Pattern FORMULA_PAUSE = Pattern.compile("[ \\t　]*[，,]");
     private static final String MERGED_TEN = "1(?=[1-9](?![0-9]))|十(?=" + NONZERO + "(?![十百千万]))";
     private static final Pattern MISHEARD_HEADING = Pattern.compile("(" + FORMULA_NAME + ")[ \\t　]*"
         + "(?:(" + MERGED_TEN + ")|[式使失])");
@@ -284,6 +284,13 @@ final class SpokenFormula {
         "[A-Za-z][" + INDEX_GLYPHS + "]");
     private static final String PAUSE = "[,，][ \\t　]*";
     private static final String CHINESE_OPERATOR_JOIN = "[ \\t　]*(?:" + PAUSE + ")?";
+    private static final String[] FUNCTION_NAMES = {"sin", "cos", "tan", "arcsin", "arccos", "arctan", "ln", "lg", "abs"};
+    private static final Pattern FUNCTION = Pattern.compile(
+        "(?:(正弦|sine?)|([余餘]弦|cos(?:ine)?)|(正切|tan(?:gent)?)"
+            + "|(反正弦|arc[ \\t]*sine?)|(反[余餘]弦|arc[ \\t]*cos(?:ine)?)|(反正切|arc[ \\t]*tan(?:gent)?)"
+            + "|(自然[对對][数數]|natural[ \\t]+log(?:arithm)?|ln)|(常用[对對][数數]|common[ \\t]+log(?:arithm)?|lg)"
+            + "|([绝絕][对對]值|absolute[ \\t]+value|abs))" + LATIN_END + "(?:[ \\t]+of\\b)?",
+        Pattern.CASE_INSENSITIVE);
     private static final String BRACKET_WORD = CHINESE_OPERATOR_JOIN + "括[号號]";
     private static final Pattern OPEN = Pattern.compile("左" + BRACKET_WORD
         + "|[（(]|(?:open|left)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
@@ -376,6 +383,7 @@ final class SpokenFormula {
     private boolean spokenGreek;
     private boolean hasVariable;
     private boolean hasUnits;
+    private boolean hasFunction;
 
     private static Map<String, Character> greekNames() {
         Map<String, Character> names = new LinkedHashMap<>();
@@ -452,7 +460,7 @@ final class SpokenFormula {
     }
 
     private static int afterHeadingPause(String text, int labelEnd) {
-        Matcher pause = HEADING_PAUSE.matcher(text).region(labelEnd, text.length());
+        Matcher pause = FORMULA_PAUSE.matcher(text).region(labelEnd, text.length());
         return pause.lookingAt() ? pause.end() : labelEnd;
     }
 
@@ -553,7 +561,8 @@ final class SpokenFormula {
         String rendered = parser.parse(true, inferGrouping);
         if (rendered != null && parser.at == input.length()
                 && (parser.hasMath || parser.hasUnits && !label.isEmpty())) {
-            if (parser.spokenGreek && label.isEmpty() && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
+            if (parser.spokenGreek && label.isEmpty() && !parser.hasFunction
+                    && !GREEK_FORMULA_CUE.matcher(rendered).find()) return text;
             return label + rendered;
         }
         String shortEquality = englishShortEquality(input);
@@ -2295,6 +2304,12 @@ final class SpokenFormula {
         return OPERATORS.charAt(group - 1);
     }
 
+    private static String functionName(Matcher function) {
+        int group = 1;
+        while (function.group(group) == null) group++;
+        return FUNCTION_NAMES[group - 1];
+    }
+
     private Operand operand() {
         return operand(true);
     }
@@ -2302,16 +2317,25 @@ final class SpokenFormula {
     private Operand operand(boolean readSimpleFraction) {
         boolean negative = take(NEGATIVE) != null;
         boolean radical = take(RADICAL) != null;
-        boolean grouped = take(OPEN) != null || inferBrackets && take(BARE_BRACKET) != null;
+        Matcher function = take(FUNCTION);
+        boolean grouped = take(OPEN) != null || function == null && inferBrackets && take(BARE_BRACKET) != null;
+        if (function != null && !grouped) return null;
         String base;
         boolean fraction = false;
         boolean mixedFraction = false;
         boolean percent = false;
         boolean quantity = false;
         if (grouped) {
+            if (function != null) take(FORMULA_PAUSE);
             String inside = parse(false, false);
-            if (inside == null || (take(CLOSE) == null && (!inferBrackets || take(BARE_BRACKET) == null))) return null;
-            base = "(" + inside + ")";
+            if (inside == null) return null;
+            if (function != null) take(FORMULA_PAUSE);
+            if (take(CLOSE) == null
+                    && (function != null || !inferBrackets || take(BARE_BRACKET) == null)) return null;
+            String name = function == null ? "" : functionName(function);
+            // Use an explicit function for a nested absolute value so adjacent bars do not look like a norm.
+            base = name.equals("abs") && inside.indexOf('|') < 0 ? "|" + inside + "|" : name + "(" + inside + ")";
+            hasFunction |= function != null;
         } else {
             Matcher mixed = take(readSimpleFraction ? MIXED_FRACTION : PAUSED_MIXED_FRACTION);
             Matcher percentage = mixed == null ? take(PERCENTAGE) : null;
@@ -2397,7 +2421,8 @@ final class SpokenFormula {
         boolean factorial = unit == null && take(FACTORIAL) != null;
         if (factorial) {
             // Other operand shapes need a spoken pair of parentheses to make the scope clear.
-            if (negative || radical || power != null || (!grouped && !FACTORIAL_OPERAND.matcher(base).matches()))
+            if (negative || radical || power != null || function != null
+                    || !grouped && !FACTORIAL_OPERAND.matcher(base).matches())
                 return null;
             base += "!";
         }
@@ -2413,7 +2438,7 @@ final class SpokenFormula {
             base = (fraction && power == null ? "(" + base + ")" : base) + " " + unit;
             fraction = false;
         }
-        if (radical) base = "√" + (grouped || base.length() == 1 ? base : "(" + base + ")");
+        if (radical) base = "√" + ((grouped && function == null) || base.length() == 1 ? base : "(" + base + ")");
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
 

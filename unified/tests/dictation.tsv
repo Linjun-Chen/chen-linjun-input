@@ -549,3 +549,34 @@ math-guard	y 下标 iu。	y 下标 iu。
 math-guard	这里讨论的是面积单位。	这里讨论的是面积单位。
 math-guard	请保留原文，a 下标 i。	请保留原文，a 下标 i。
 math-guard	a 下标 q。	a 下标 q。
+math	正弦左括号 x 右括号。	sin(x)
+math	正弦（西塔）。	sin(θ)
+math	餘弦左括號零右括號等于一。	cos(0)=1
+math	正切左括号 x 加一右括号。	tan(x+1)
+math	反正弦左括号 x 右括号。	arcsin(x)
+math	反余弦左括号零右括号。	arccos(0)
+math	反正切左括号负二右括号。	arctan(−2)
+math	常用对数左括号一百右括号等于二。	lg(100)=2
+math	自然对数左括号一右括号等于零。	ln(1)=0
+math	余弦左括号 x 右括号的平方。	cos(x)²
+math	根号正弦左括号 x 右括号。	√(sin(x))
+math	绝对值左括号 x 减二右括号。	|x−2|
+math	绝对值左括号绝对值左括号 x 右括号右括号。	abs(|x|)
+math	sine of open parenthesis theta close parenthesis.	sin(θ)
+math	COS open parenthesis x close parenthesis plus two.	cos(x)+2
+math	natural log open parenthesis e close parenthesis equals one.	ln(e)=1
+math	absolute value open parenthesis negative four close parenthesis.	|−4|
+math	公式是，cosine 左括号西塔右括号等于一。	公式是 cos(θ)=1
+math	公式是正弦左括号， zero， 右括号等于零。	公式是 sin(0)=0
+math	arc sine of open parenthesis zero close parenthesis.	arcsin(0)
+math	common logarithm open parenthesis one hundred close parenthesis.	lg(100)
+math-guard	先记录函数（正弦和余弦）的名称。	先记录函数（正弦和余弦）的名称。
+math-guard	自然对数常见于这个公式。	自然对数常见于这个公式。
+math-guard	正切左括号 x。	正切左括号 x。
+math-guard	正弦左括号 x 等于二右括号。	正弦左括号 x 等于二右括号。
+math-guard	正弦左括号 x，y 右括号。	正弦左括号 x，y 右括号。
+math-guard	自然对数左括号移右括号等于0。	自然对数左括号移右括号等于0。
+math-guard	正弦左括号 x 右括号再写一遍。	正弦左括号 x 右括号再写一遍。
+math-guard	正弦左括号二右括号的阶乘。	正弦左括号二右括号的阶乘。
+math-guard	abs settings are in the menu.	abs settings are in the menu.
+math-guard	请保留原文，正弦左括号 x 右括号。	请保留原文，正弦左括号 x 右括号。
