@@ -55,7 +55,7 @@ function M.func(input, env)
     local ctx = env.engine.context
     local raw = ctx.input
     local segment = ctx.composition:back()
-    if not env.translator or #raw < 16 or #raw > 72 or not raw:match("^[a-z][a-z']*$")
+    if not env.translator or #raw < 10 or #raw > 72 or not raw:match("^[a-z][a-z']*$")
         or not segment or segment.start ~= 0 or segment._end ~= #raw
         or not segment:has_tag("abc") or ctx.caret_pos ~= #raw
         or ctx:get_option("ascii_mode") or ctx:get_option("_suishen_private")
@@ -68,7 +68,7 @@ function M.func(input, env)
     local first = next_candidate(stream)
     if not first then return end
     local length = full_sentence(first, #raw) and utf8.len(first.text)
-    if not length or length < 8 or length > 24 then
+    if not length or length < 5 or length > 24 or (length >= 8 and #raw < 16) then
         yield(first)
         for candidate in next_candidate, stream do yield(candidate) end
         return
@@ -94,7 +94,7 @@ function M.func(input, env)
     end
 
     for rank = 1, protected do yield(originals[rank]) end
-    local slots = math.min(2, 7 - protected)
+    local slots = math.min(length < 8 and 1 or 2, 7 - protected)
     local added = {}
     if slots > 0 then
         added = recover(env, segment, raw, length, seen, families, slots)
