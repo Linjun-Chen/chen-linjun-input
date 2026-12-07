@@ -184,3 +184,17 @@ Download the CSVs from the dataset pages, save them under the manifest’s filen
 ```sh
 python unified/expand_academic_glossaries.py --batch humanities --apk BETA158_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/names-and-humanities.json --output OUTPUT_DIRECTORY
 ```
+
+### 统计、新闻传播与外国地名 / Statistics, media and place names
+
+从國家教育研究院的三份公开词表补充统计学、新闻传播和外国地名译名。用 beta.164 已装词表去重，经 OpenCC 1.1.9 转为简体，再核对全拼和小鹤编码。各词初始权重为 1。用全码对照保留原有的完整编码首选，暂缓名单随词表保存。 [数据集、用列与校验清单](statistics-media-places.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+Three open glossaries from the National Academy for Educational Research add statistical terms, media terminology and Chinese renderings of foreign place names. OpenCC 1.1.9 converts the forms to Simplified Chinese. The generator checks encoded readings and deduplicates against the beta.164 APK. Each entry starts at weight 1. The manifest records forms held back after candidate checks. [Sources, columns and checksums](statistics-media-places.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从数据集页面下载 CSV 并核对清单中的 SHA-256。用列出的文件名保存，使用 Python 3.12 和 OpenCC 1.1.9 重建。
+
+Download the CSVs from the dataset pages. Save them under the filenames in the manifest, check their SHA-256 values, and rebuild with Python 3.12 and OpenCC 1.1.9.
+
+```sh
+python unified/expand_academic_glossaries.py --batch statistics-media-places --apk BETA164_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/statistics-media-places.json --output OUTPUT_DIRECTORY
+```

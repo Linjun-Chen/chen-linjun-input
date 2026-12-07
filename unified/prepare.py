@@ -1846,10 +1846,12 @@ def install_public_dictionary(assets):
     engineering = json.loads((source / "engineering.json").read_text(encoding="utf-8"))
     reference = json.loads((source / "reference-terms.json").read_text(encoding="utf-8"))
     mechanics = json.loads((source / "mechanics-terms.json").read_text(encoding="utf-8"))
+    statistics_media_places = json.loads((source / "statistics-media-places.json").read_text(encoding="utf-8"))
     humanities = json.loads((source / "names-and-humanities.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    tables = (humanities["tables"] + mechanics["tables"] + reference["tables"] + engineering["tables"] + supplement["tables"]
+    tables = (statistics_media_places["tables"] + humanities["tables"] + mechanics["tables"]
+              + reference["tables"] + engineering["tables"] + supplement["tables"]
               + science["tables"] + manifest["tables"] + expansion["tables"] + topics["tables"] + wanxiang["tables"])
     for table in tables:
         name = table["name"]
@@ -1875,7 +1877,7 @@ def install_public_dictionary(assets):
     notices.mkdir(parents=True, exist_ok=True)
     for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "wanxiang-reviewed.json",
                  "science.json", "science-supplement.json", "engineering.json", "reference-terms.json",
-                 "mechanics-terms.json", "names-and-humanities.json",
+                 "mechanics-terms.json", "names-and-humanities.json", "statistics-media-places.json",
                  "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt", "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
     mixed = expansion.get("include_mixed", True)

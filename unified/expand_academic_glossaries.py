@@ -113,6 +113,16 @@ HUMANITIES_SOURCES = (
 )
 
 
+STATISTICS_MEDIA_PLACES_SOURCES = (
+    Glossary("places", 15211, "國家教育研究院-外國地名譯名", "naer-places.csv",
+             "bd681cce187515e379ec591add4dbbdf0a097cfc1977c35550c0c68c3ca13081", CHINESE),
+    Glossary("media", 15403, "國家教育研究院-新聞傳播學學術名詞", "naer-media.csv",
+             "526b771cf0b1ef17b7e5a8a85bf7925fb7276b32765d8b7d2f79924c6eb24290", CHINESE),
+    Glossary("statistics", 15370, "國家教育研究院-統計學學術名詞", "naer-statistics.csv",
+             "5ea44726a32289b625df85d67efb1d15ee18f3abe50a228225e817d9ec871b9f", CHINESE),
+)
+
+
 class Batch(NamedTuple):
     base_apk_sha: str
     manifest_name: str
@@ -132,6 +142,10 @@ BATCHES = {
                        "mechanics-terms.json", "suishen_expansion_academic", MECHANICS_SOURCES, "2026-12-07"),
     "humanities": Batch("8d62afdf5cd77038a1f1a6ddaec5917a3e51539ced76feeca46747374162a748",
                         "names-and-humanities.json", "suishen_expansion_reference", HUMANITIES_SOURCES, "2026-12-07"),
+    "statistics-media-places": Batch(
+        "491014b3f3c24c560a8bde64a3d6dbb4f878573a8ef1afdb135488a3368179c2",
+        "statistics-media-places.json", "suishen_expansion_reference", STATISTICS_MEDIA_PLACES_SOURCES, "2026-12-07",
+    ),
 }
 
 
