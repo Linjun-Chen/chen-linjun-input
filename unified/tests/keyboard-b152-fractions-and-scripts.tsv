@@ -1,0 +1,49 @@
+# group	Pinyin syllables (|literal| for Latin keys)	Expected text
+touch-weak	|x| fen zhi |y|	y/x
+touch-new	er fen zhi |h|	h/2
+touch-new	er dian wu fen zhi yi dian er wu	1.25/2.5
+touch-new	zuo kuo hao |x| jia yi you kuo hao fen zhi zuo kuo hao |x| jian yi you kuo hao	(x−1)/(x+1)
+touch-new	|a| xia biao er de ping fang	a₂²
+touch-new	|q| shang biao san xia biao |i|	q³ᵢ
+touch-example	san fen zhi yi	1/3
+touch-example	|x| de ping fang	x²
+touch-guard	san fen zhi yi de shi jian	-
+touch-guard	|x| fen zhi	-
+touch-guard	shang biao xia biao	-
+formula	|n| fen zhi san	3/n
+formula	liang fen zhi |a|	a/2
+formula	bei ta fen zhi a er fa	α/β
+weak	|A| fen zhi |B|	B/A
+formula	|x'| fen zhi |'y|	y/x
+formula	|A'| fen zhi |'B|	B/A
+formula	|r| deng yu |x| fen zhi |y|	r=y/x
+formula	|s| fen zhi zuo kuo hao |x| jia yi you kuo hao	(x+1)/s
+formula	zuo kuo hao |x| jian er you kuo hao fen zhi qi	7/(x−2)
+formula	zuo kuo hao |x| fen zhi yi you kuo hao fen zhi er	2/(1/x)
+formula	zuo kuo hao |a| jian |b| you kuo hao fen zhi |c| jia |c|	(c/(a−b))+c
+formula	wu fen zhi fu yi dian qi	−1.7/5
+formula	fu |x| fen zhi san	−3/x
+formula	|t| xia biao |i| de |n| ci fang	tᵢⁿ
+formula	|A| shang biao fu jiu xia biao shi er	A⁻⁹₁₂
+formula	|y| shang biao er xia biao fu si deng yu yi	y²₋₄=1
+formula	zuo kuo hao |x| jia yi you kuo hao xia biao san de ping fang	(x+1)₃²
+formula	bei ta xia biao |j| shang biao wu	βⱼ⁵
+formula	san xia biao er shang biao yi	3₂¹
+guard	|a| fen zu	-
+guard	er dian wu fen	-
+guard	wu fen zhi yi de bi li	-
+guard	|x| fen zhi |y| fen zhi |z|	-
+guard	|q| shang biao san shang biao si	-
+guard	|a| xia biao er xia biao yi	-
+guard	|x| xia biao |i| shang biao	-
+guard	zuo kuo hao |x| jian yi fen zhi er	-
+guard	gen hao |x| de ping fang	-
+guard	bai fen zhi er dian wu	-
+guard	qian fen zhi san	-
+guard	|x| de ping fang gen	-
+guard	zheng fu gong zuo bao gao	-
+guard	a er fa ce shi	-
+guard	xia biao ming xi	-
+guard	er dian wu fen zhi yi dian	-
+guard	|a| fen zhi |b| shi yi ge	-
+guard	|w| xia biao san xing	-

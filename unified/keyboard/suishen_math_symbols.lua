@@ -263,6 +263,18 @@ local function read_group(code, position, spelling, depth)
     end
 end
 
+local function read_atom(code, position, spelling, depth)
+    if starts_with(code, position, spelling.open_group) then
+        local value, after = read_group(code, position, spelling, depth)
+        return value, after, "group"
+    end
+    local value, after = token(code, position, spelling.named_codes)
+    if value then return value, after end
+    value, after = read_number(code, position, spelling)
+    if value then return value, after, "number" end
+    return code:sub(position, position):match("^[A-Za-z]$"), position + 1
+end
+
 local function read_operand(code, position, spelling, depth)
     local sign, after_sign = token(code, position, spelling.sign_codes)
     sign, position = sign or "", after_sign
@@ -278,29 +290,19 @@ local function read_operand(code, position, spelling, depth)
     end
     local root = starts_with(code, position, spelling.root)
     if root then position = position + #spelling.root end
-    local grouped = starts_with(code, position, spelling.open_group)
-    local value, next_position, numeric
-    if grouped then
-        value, next_position = read_group(code, position, spelling, depth)
-        if not value then return end
-    else
-        value, next_position = token(code, position, spelling.named_codes)
-        if not value then
-            value, next_position = read_number(code, position, spelling)
-            numeric = value ~= nil
+    local value, next_position, kind = read_atom(code, position, spelling, depth)
+    if not value then return end
+    if root then return sign .. "√" .. value, next_position, "root" end
+    if starts_with(code, next_position, spelling.fraction) then
+        local numerator_start = next_position + #spelling.fraction
+        if starts_with(code, numerator_start, "fu") then
+            if sign ~= "" then return end
+            sign, numerator_start = "−", numerator_start + 2
         end
-    end
-    if not root and numeric and not value:find(".", 1, true)
-        and starts_with(code, next_position, spelling.fraction) then
-        local numerator, after = read_integer(code, next_position + #spelling.fraction, spelling)
+        local numerator, after = read_atom(code, numerator_start, spelling, depth)
         if numerator then return sign .. numerator .. "/" .. value, after, "fraction" end
         return
     end
-    if not value then
-        value, next_position = code:sub(position, position):match("^[A-Za-z]$"), position + 1
-        if not value then return end
-    end
-    if root then return sign .. "√" .. value, next_position, "root" end
     local radical, root_end = token(code, next_position, spelling.postfix_roots)
     if radical then
         if sign ~= "" then value = "(" .. sign .. value .. ")" end
@@ -308,11 +310,16 @@ local function read_operand(code, position, spelling, depth)
     end
     local script, after = token(code, next_position, spelling.script_codes)
     if script then
-        if sign == "" then return value .. script, after, "script" end
-        return
+        if sign ~= "" then return end
+        local following, finish = token(code, after, spelling.script_codes)
+        if following and starts_with(code, next_position, spelling.subscript)
+            ~= starts_with(code, after, spelling.subscript) then
+            return value .. script .. following, finish, "script"
+        end
+        return value .. script, after, "script"
     end
-    local kind = grouped and "group" or (numeric and sign == "±" and "signed" or nil)
-    return sign .. value, next_position, kind
+    local explicit = kind == "group" and "group" or (kind == "number" and sign == "±" and "signed" or nil)
+    return sign .. value, next_position, explicit
 end
 
 read_expression = function(code, position, spelling, depth)
@@ -349,7 +356,9 @@ local function typed_formula(code, spelling)
         return
     end
     local expression, _, explicit = read_expression(code:gsub("'", ""), 1, spelling, 0)
-    return expression, explicit
+    -- A single letter on each side can also be Pinyin initials (xfenzhiy, 兴奋之余).
+    local bare_fraction = code:match("^[A-Za-z]" .. spelling.fraction .. "[A-Za-z]$") ~= nil
+    return expression, explicit and not bare_fraction, bare_fraction
 end
 
 local function formula_input(context, code, env)
@@ -367,14 +376,16 @@ local function suggest(input, env)
     local code = context.input
     local symbol
     local optional_formula
+    local formula_without_text
     if context.caret_pos == #code and not context:get_option("ascii_mode") then
         symbol = env.symbols[code]
         if not symbol then
-            local expression, explicit = formula_input(context, code, env)
+            local expression, explicit, bare_fraction = formula_input(context, code, env)
             if expression then
                 local formula = Candidate("suishen_math", 0, #code, expression, "")
                 formula.preedit = code
                 if explicit then yield(formula) else optional_formula = formula end
+                formula_without_text = bare_fraction
             end
         end
     end
@@ -396,6 +407,7 @@ local function suggest(input, env)
             optional_formula = nil
         end
     end
+    if optional_formula and formula_without_text then yield(optional_formula) end
 end
 
 return {init = init, func = suggest}
