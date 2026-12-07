@@ -26,6 +26,7 @@ public final class DictationEditorTest {
         formulaSuggestions();
         mandarinReview();
         letterScriptReview();
+        coefficientAndBracketReview();
         reheardLetterIndex();
         formulaHeadings();
         formulaNotes();
@@ -357,6 +358,54 @@ public final class DictationEditorTest {
             DictationEditor.Draft draft = DictationEditor.draft(control, null, "", true);
             same("no formula suggestion / " + control, false, draft.formulaSuggestion);
             same("no accepted change / " + control, draft.formatted, acceptAll(draft));
+        }
+    }
+
+    private static void coefficientAndBracketReview() {
+        for (String[] sample : new String[][] {
+            {"四小写字母 A 加一等于五。", "4a+1=5"},
+            {"三大写字母 X 加二小写字母 X 等于七。", "3X+2x=7"},
+            {"五字母 y 减三等于七。", "5y−3=7"},
+            {"Four lower-case letter A minus two equals six.", "4a−2=6"},
+            {"Five capital Z plus one equals eleven.", "5Z+1=11"},
+            {"Eight divided by open parenthesis two y closed parenthesis equals two.", "8÷(2y)=2"},
+            {"Nine divided by opening parenthesis three x closing parentheses equals one.", "9÷(3x)=1"},
+            {"Seven divided by open parenthesis two x closes parenthesis equals one.", "7÷(2x)=1"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("retain the exact transcript", sample[0], draft.raw);
+            same("format explicit math speech / " + sample[0], sample[1], draft.formatted);
+            same("explicit cues do not need confirmation", false, draft.formulaSuggestion);
+        }
+
+        for (String[] sample : new String[][] {
+            {"2X加一等于5。", "2X+1=5", "2x+1=5", "X → x"},
+            {"公式是3X的平方加2X等于9。", "公式是 3X²+2X=9", "公式是 3x²+2x=9", "X的平方加2X → x的平方加2x"},
+            {"Five Y minus two Z equals six.", "5Y−2Z=6", "5y−2z=6", "Y minus two Z → y minus two z"},
+            {"6 divided by open parenthsesis 2 x closes parenthesis equals 1.",
+                "6 divided by open parenthsesis 2 x closes parenthesis equals 1.", "6÷(2x)=1", "parenthsesis → parenthesis"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("inference is a review / " + sample[0], true, draft.formulaSuggestion);
+            same("format without inference", sample[1], draft.formatted);
+            same("decline the suggestion", sample[1], draft.withAcceptedTerms(new BitSet()));
+            same("review the exact proposed span", sample[3], draft.suggestions().get(0).label());
+            same("accept the suggestion", sample[2], accept(draft, 0));
+            same("restore the exact transcript", sample[0], draft.raw);
+        }
+
+        for (String[] sample : new String[][] {
+            {"3X加2x等于7。", "3X+2x=7"},
+            {"2X加大写X等于7。", "2X+X=7"},
+            {"The 3D printer is ready.", "The 3D printer is ready."},
+            {"The notes say closed parenthesis and three X.", "The notes say closed parenthesis and three X."},
+            {"Six divided by open parenthsesis two x equals one.",
+                "Six divided by open parenthsesis two x equals one."},
+            {"原样照抄 2X加一等于5。", "原样照抄 2X加一等于5。"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("preserve distinct variables and nonformulas / " + sample[0], sample[1], draft.formatted);
+            same("skip unsupported case or bracket changes", false, draft.formulaSuggestion);
         }
     }
 

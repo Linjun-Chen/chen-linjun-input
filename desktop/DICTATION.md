@@ -20,7 +20,7 @@
 
 「九的平方根等于三」可以整理成 `√9=3`，「八的立方根等于二」可以整理成 `∛8=2`。根号里有分数或加减时，读出「左括号」和「右括号」。在英语模式也可以说 “the cube root of eight equals two”。 [手机和电脑的数学输入](../unified/BETA-170.md)
 
-带系数也可以一起说。例如原稿「三 x 的平方加二 x 等于九」点「整理」得到 `3x²+2x=9`。根号包括整个 `2x+5` 时，说「根号下左括号，二 x 加五，右括号」。整理保留原稿中的字母大小写，插入前可编辑。 [系数算式与手机键码](../unified/BETA-171.md)
+带系数也可以一起说。「四小写字母 A 加一等于五」点「整理」得到 `4a+1=5`。没说大小写时，整理沿用原稿的字母，若出现小写建议可以核对后点「采用公式」。根号包括整个 `2x+5` 时，说「根号下左括号，二 x 加五，右括号」。 [算式示例和手机键码](../unified/BETA-172.md)
 
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
@@ -106,7 +106,7 @@ In Mandarin mode, say 「得平方」 to add an exponent after a number already 
 
 “The cube root of eight equals two” formats as `∛8=2`. In Mandarin mode, say 「九的平方根等于三」 for `√9=3` or 「八的立方根等于二」 for `∛8=2`. Speak both parentheses to group a fraction or arithmetic under the root. [Math input on Android and Windows](../unified/BETA-170.md#english)
 
-Choose **Format** when your draft reads “three x squared plus two x equals nine” to get `3x²+2x=9`. For a radical covering all of `2x+5`, say “square root of open parenthesis two x plus five close parenthesis”. The formatter keeps the case of letters in the draft. You can edit the text before inserting it. [Equations with coefficients and Android keystrokes](../unified/BETA-171.md#english)
+Say “four lowercase A minus two equals six”, then choose **Format** for `4a−2=6`. If you leave the case unspecified, the formatter keeps the case shown in the draft. Review a lowercase suggestion before choosing **Apply formula**. For a radical covering all of `2x+5`, say “square root of opening parenthesis two x plus five closing parenthesis”. [Equation examples and Android keystrokes](../unified/BETA-172.md#english)
 
 Say “lowercase X to the power of lowercase N” or “capital A subscript lowercase I”, then choose **Format** for `xⁿ` or `Aᵢ`. If the draft leaves the case ambiguous, check the suggested formula before choosing **Apply formula**. [Letter scripts and Android keystrokes](../unified/BETA-143.md#english)
 

@@ -217,7 +217,9 @@ final class SpokenFormula {
         + "|" + GREEK_LETTER + "|(?:(" + LATIN_CASE_CUE + ")|" + CHINESE_LETTER_LABEL + ")?([A-Za-z])"
         + LATIN_END, Pattern.CASE_INSENSITIVE);
     private static final Pattern COEFFICIENT_TERM = Pattern.compile(
-        "(" + NUMBER + ")(?:(?<![A-Za-z])[ \\t　]*|[ \\t　]+)([xyz])" + LATIN_END,
+        "(?<value>" + NUMBER + ")(?:(?<![A-Za-z])[ \\t　]*|[ \\t　]+)"
+            + "(?:(?:(?<caseCue>" + LATIN_CASE_CUE + ")|" + CHINESE_LETTER_LABEL + ")(?<named>[A-Za-z])"
+            + "|(?<bare>[xyz]))" + LATIN_END,
         Pattern.CASE_INSENSITIVE);
     private static final Pattern FACTORIAL = Pattern.compile("(?:的)?[阶階]乘|factorial(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
@@ -308,11 +310,15 @@ final class SpokenFormula {
             + "|([绝絕][对對]值|absolute[ \\t]+value|abs))" + LATIN_END + "(?:[ \\t]+of\\b)?",
         Pattern.CASE_INSENSITIVE);
     private static final String BRACKET_WORD = CHINESE_OPERATOR_JOIN + "括[号號]";
+    private static final String ENGLISH_OPEN = "(?:open(?:ing)?|left)";
+    private static final String ENGLISH_CLOSE = "(?:clos(?:e[ds]?|ing)|right)";
+    private static final String ENGLISH_BRACKET = "[ \\t]+parenthes(?:is|es)(?![A-Za-z])";
     private static final Pattern OPEN = Pattern.compile("左" + BRACKET_WORD
-        + "|[（(]|(?:open|left)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
-        Pattern.CASE_INSENSITIVE);
+        + "|[（(]|" + ENGLISH_OPEN + ENGLISH_BRACKET, Pattern.CASE_INSENSITIVE);
     private static final Pattern CLOSE = Pattern.compile("右" + BRACKET_WORD
-        + "|[）)]|(?:close|right)[ \\t]+parenthes(?:is|es)(?![A-Za-z])",
+        + "|[）)]|" + ENGLISH_CLOSE + ENGLISH_BRACKET, Pattern.CASE_INSENSITIVE);
+    private static final Pattern ENGLISH_BRACKET_TYPO = Pattern.compile(
+        "\\b(?:" + ENGLISH_OPEN + "|" + ENGLISH_CLOSE + ")[ \\t]+(parenthsesis)" + LATIN_END,
         Pattern.CASE_INSENSITIVE);
     private static final Pattern BARE_BRACKET = Pattern.compile("(?:" + PAUSE + ")?括[号號]");
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又" + BRACKET_WORD);
@@ -1276,6 +1282,7 @@ final class SpokenFormula {
         if (mixed != null) return mixed;
         if (text.length() > 160) return null;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
+        if (change == null) change = suggestEnglishBracket(text);
         if (change == null) change = suggestIndexedLetter(text);
         if (change != null) {
             String original = text.trim();
@@ -1285,6 +1292,8 @@ final class SpokenFormula {
         }
         VoicePhraseHints.Change script = suggestLetterScript(text);
         if (script != null) return script;
+        VoicePhraseHints.Change coefficient = suggestCoefficientCase(text);
+        if (coefficient != null) return coefficient;
         GroupedMultiplication grouped = groupedMultiplication(text);
         if (grouped != null) return grouped.needsNumberReview() ? null : grouped.correction;
         String original = text.trim();
@@ -2183,6 +2192,15 @@ final class SpokenFormula {
         return new VoicePhraseHints.Change(start, end, spoken, "右" + spoken.substring(1));
     }
 
+    private static VoicePhraseHints.Change suggestEnglishBracket(String text) {
+        Matcher mistaken = ENGLISH_BRACKET_TYPO.matcher(text);
+        if (!mistaken.find()) return null;
+        int start = mistaken.start(1);
+        int end = mistaken.end(1);
+        if (mistaken.find()) return null;
+        return new VoicePhraseHints.Change(start, end, text.substring(start, end), "parenthesis");
+    }
+
     private static VoicePhraseHints.Change suggestIndexedLetter(String text) {
         Matcher mistaken = INDEXED_B_HOMOPHONE.matcher(text);
         if (!mistaken.find() || !INDEXED_LETTER.matcher(text).find()) return null;
@@ -2234,6 +2252,50 @@ final class SpokenFormula {
         return formatExpression(original).equals(original)
             ? new VoicePhraseHints.Change(start, end, text.substring(start, end), alternate.substring(start, end))
             : null;
+    }
+
+    private static VoicePhraseHints.Change suggestCoefficientCase(String text) {
+        Matcher terms = COEFFICIENT_TERM.matcher(text);
+        StringBuilder reading = null;
+        LinkedHashSet<Character> capitals = new LinkedHashSet<>();
+        int start = -1;
+        int end = -1;
+        while (terms.find()) {
+            String letter = terms.group("bare");
+            if (letter == null || !Character.isUpperCase(letter.charAt(0))) continue;
+            int position = terms.start("bare");
+            if (reading == null) {
+                reading = new StringBuilder(text);
+                start = position;
+            }
+            char capital = letter.charAt(0);
+            capitals.add(capital);
+            reading.setCharAt(position, Character.toLowerCase(capital));
+            end = position + 1;
+        }
+        if (reading == null) return null;
+        String original = text.trim();
+        String literal = formatExpression(original);
+        if (original.equals(literal)) return null;
+        String revised = reading.toString().trim();
+        String proposed = formatExpression(revised);
+        if (revised.equals(proposed)) return null;
+
+        // Keep distinct variables apart and require a consistent change throughout the formula.
+        String expected = literal;
+        for (char capital : capitals) {
+            char lowercase = Character.toLowerCase(capital);
+            if (literal.indexOf(lowercase) >= 0) return null;
+            expected = expected.replace(capital, lowercase);
+        }
+        return proposed.equals(expected)
+            ? new VoicePhraseHints.Change(start, end, text.substring(start, end), reading.substring(start, end))
+            : null;
+    }
+
+    private static String latinCase(String letter, String cue) {
+        if (cue == null) return letter;
+        return LOWERCASE_LABEL.matcher(cue).matches() ? letter.toLowerCase(Locale.ROOT) : letter.toUpperCase(Locale.ROOT);
     }
 
     private static final class Operand {
@@ -2416,7 +2478,9 @@ final class SpokenFormula {
                 fraction = true;
                 quantity = true;
             } else if (coefficient != null) {
-                base = number(coefficient.group(1)) + coefficient.group(2);
+                String named = coefficient.group("named");
+                String letter = named == null ? coefficient.group("bare") : latinCase(named, coefficient.group("caseCue"));
+                base = number(coefficient.group("value")) + letter;
                 implicitProduct = true;
                 hasVariable = true;
             } else {
@@ -2439,12 +2503,8 @@ final class SpokenFormula {
                     hasVariable |= !quantity;
                     if (quantity) {
                         base = number(atom.group(1));
-                    } else if (atom.group(2) != null) {
-                        char letter = atom.group(3).charAt(0);
-                        base = String.valueOf(LOWERCASE_LABEL.matcher(atom.group(2)).matches()
-                            ? Character.toLowerCase(letter) : Character.toUpperCase(letter));
                     } else {
-                        base = atom.group(3) != null ? atom.group(3) : atom.group();
+                        base = atom.group(3) != null ? latinCase(atom.group(3), atom.group(2)) : atom.group();
                     }
                 }
             }
