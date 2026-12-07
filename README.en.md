@@ -14,7 +14,7 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 **English predictions, spelling and completion.** In **Tools → Input mode → English suggestions**, type `What` in an empty field and press Space to see `do`, `is`, and `are`. Type `seperate` and press Space for `separate`, or type `analys` for `analysis`. Type `shouldve` and press Space for `should've`. [Contractions](unified/BETA-140.md#english) · [Prediction results](unified/BETA-110.md#english)
 
-**Windows dictation and learned words.** Dictate, format, and insert formulas locally. You can change the shortcuts for recording and inserting. A dedicated Google Drive folder exchanges Chinese and English learning snapshots with the phone. [Windows setup, shortcuts, and Drive](desktop/DICTATION.md#english)
+**Windows dictation and learned words.** Dictate, format, and insert formulas locally. You can change the shortcuts for recording and inserting. The isolated APK exchanges Chinese and English learning snapshots with Windows over USB. Windows can also use a private Google Drive exchange folder. [Windows setup, shortcuts, and Drive](desktop/DICTATION.md#english)
 
 [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
@@ -36,7 +36,7 @@ Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with
 
 ## Start typing in two steps
 
-1. Open `suishen-input-test-beta172-arm64.apk` from your phone’s file manager and choose **Install** or **Update**.
+1. Open `suishen-input-test-beta177-arm64.apk` from your phone’s file manager and choose **Install** or **Update**.
 2. Open Suishen Input and tap **Enable Suishen Input**. Switch it on in Android settings, return to the app, and select Suishen Input from the keyboard list. Once the dictionary is ready, type `nihao` in **Practice** and select 你好.
 
 ## Add offline packs
@@ -59,7 +59,7 @@ Allow about 3 GB of storage to import all packs. If a ZIP copied by USB is missi
 - **Language and dark mode**　Under **Advanced → App language and privacy → App language**, choose English, 简体中文, or Device language. The app follows the phone's light or dark mode. Tap **中/英** for direct English typing, or open **Tools → Input mode** for English suggestions.
 - **Switch back to your usual keyboard**　Tap **Switch keyboard** in the app or open Android’s keyboard picker.
 - **Update an existing installation**　Open the new APK and tap **Update** if its package name and signature match. Back up learned words, phrases and terms under **Sync** before updating. If Android reports a signature conflict, verify the source and signature before migrating.
-- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta172-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta172-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta172-arm64.apk`. [Beta.172 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.172/SHA256SUMS.txt) · [Other pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
-- **Sync learned words with a computer**　Windows supports USB exchange and Drive testing. Rime snapshots can also be exchanged manually on other desktop systems. [Windows USB setup](desktop/WINDOWS.en.md) · [Drive setup](desktop/DICTATION.md#english)
+- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-test-beta177-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-test-beta177-arm64.apk`. On Linux, use `sha256sum suishen-input-test-beta177-arm64.apk`. [Beta.177 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/SHA256SUMS.txt) · [Other pack checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
+- **Sync learned words with a computer**　Use USB to exchange learned words between the phone and Windows without a Google account on the phone. Direct background Drive sync on the phone requires a connection, a Drive sign-in, and permission for the four exchange files. Background sync still needs device testing. Other desktop systems can exchange Rime snapshots manually. [Windows USB setup](desktop/WINDOWS.en.md) · [Drive setup](desktop/DICTATION.md#english)
 
 [Build from source](unified/BUILD.md) · [Components and licenses](unified/THIRD_PARTY.md)
