@@ -69,7 +69,7 @@ local number_codes = {
         digits = {"ling", "yi", "er", "san", "si", "wu", "liu", "qi", "ba", "jiu"},
         ten = "shi", hundred = "bai", thousand = "qian", ten_thousand = "wan",
         powers = {"cifang", "cimi"}, superscript = "shangbiao", subscript = "xiabiao",
-        two = "liang", point = "dian", fraction = "fenzhi", root = "genhao",
+        two = "liang", point = "dian", fraction = "fenzhi", root = "genhao", scoped_root = "genhaoxia",
         plus_minus = "zhengfu", explicit_plus_minus = "zhengfuhao", symbol_suffix = "fuhao",
         named_operands = {
             aerfa = "α", beita = "β", gama = "γ", deerta = "δ", xita = "θ",
@@ -93,7 +93,7 @@ local number_codes = {
         digits = {"lk", "yi", "er", "sj", "si", "wu", "lq", "qi", "ba", "jq"},
         ten = "ui", hundred = "bd", thousand = "qm", ten_thousand = "wj",
         powers = {"cifh", "cimi"}, superscript = "uhbn", subscript = "xxbn",
-        two = "ll", point = "dm", fraction = "ffvi", root = "gfhc",
+        two = "ll", point = "dm", fraction = "ffvi", root = "gfhc", scoped_root = "gfhcxx",
         plus_minus = "vgfu", explicit_plus_minus = "vgfuhc", symbol_suffix = "fuhc",
         named_operands = {
             aaerfa = "α", bwta = "β", gama = "γ", deerta = "δ", xita = "θ",
@@ -370,8 +370,17 @@ local function read_operand(code, position, spelling, depth)
         if value then return sign .. value .. ratio, after, "ratio" end
         return
     end
-    local root = starts_with(code, position, spelling.root)
-    if root then position = position + #spelling.root end
+    local scoped_root = starts_with(code, position, spelling.scoped_root)
+    local root = scoped_root or starts_with(code, position, spelling.root)
+    if scoped_root then
+        position = position + #spelling.scoped_root
+        -- 的 can follow 根号下. Keep 德尔塔 intact when it is the argument itself.
+        if starts_with(code, position, "de") and not token(code, position, spelling.named_codes) then
+            position = position + 2
+        end
+    elseif root then
+        position = position + #spelling.root
+    end
     local value, next_position, kind = read_atom(code, position, spelling, depth)
     if not value then return end
     -- An ungrouped function argument may have its own powers or factorials.
@@ -380,7 +389,12 @@ local function read_operand(code, position, spelling, depth)
         if not root then return sign .. value, next_position, kind end
         return
     end
-    if root then return sign .. "√" .. value, next_position, "root" end
+    if root then
+        if scoped_root and (kind == "function" or kind == "number" and #value > 1) then
+            value = "(" .. value .. ")"
+        end
+        return sign .. "√" .. value, next_position, "root"
+    end
     if starts_with(code, next_position, spelling.fraction) then
         local numerator_start = next_position + #spelling.fraction
         if starts_with(code, numerator_start, "fu") then
