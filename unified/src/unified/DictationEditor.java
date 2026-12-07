@@ -459,6 +459,7 @@ final class DictationEditor {
         final String formatted;
         final boolean formulaSuggestion;
         final boolean numberSuggestion;
+        final boolean letterSuggestion;
         private final VoicePhraseHints.Suggestion hint;
         private final Map<String, String> aliases;
         private final boolean tidy;
@@ -467,11 +468,12 @@ final class DictationEditor {
 
         Draft(String raw, VoicePhraseHints.Suggestion hint, Map<String, String> aliases,
                 boolean tidy, boolean normalizeNumbers, boolean mixedSpacing) {
-            this(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, null);
+            this(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, null, false);
         }
 
         private Draft(String raw, VoicePhraseHints.Suggestion hint, Map<String, String> aliases,
-                boolean tidy, boolean normalizeNumbers, boolean mixedSpacing, VoicePhraseHints.Change reviewedNumber) {
+                boolean tidy, boolean normalizeNumbers, boolean mixedSpacing,
+                VoicePhraseHints.Change reviewed, boolean letterReview) {
             this.raw = raw;
             this.aliases = aliases;
             this.tidy = tidy;
@@ -479,20 +481,28 @@ final class DictationEditor {
             this.mixedSpacing = mixedSpacing;
             formatted = format(raw, aliases, tidy, normalizeNumbers, mixedSpacing);
             boolean canSuggest = !formatted.isEmpty() && !preserveOriginal(raw);
-            numberSuggestion = reviewedNumber != null;
-            VoicePhraseHints.Change correction = reviewedNumber;
+            numberSuggestion = reviewed != null && !letterReview;
+            letterSuggestion = reviewed != null && letterReview;
+            VoicePhraseHints.Change correction = reviewed;
             if (correction == null && canSuggest && tidy && applyTerms(raw, aliases).equals(raw)) {
                 correction = SpokenFormula.suggestCorrection(raw);
             }
             formulaSuggestion = correction != null;
             this.hint = formulaSuggestion
-                ? new VoicePhraseHints.Suggestion(numberSuggestion ? formatted : raw, Collections.singletonList(correction))
+                ? new VoicePhraseHints.Suggestion(reheardFormula() ? formatted : raw, Collections.singletonList(correction))
                 : canSuggest ? hint : null;
         }
 
+        private boolean canReviewFormula() {
+            return tidy && !formulaSuggestion && !preserveOriginal(raw) && applyTerms(raw, aliases).equals(raw);
+        }
+
         boolean canReviewNumbers() {
-            return tidy && !formulaSuggestion && !preserveOriginal(raw) && applyTerms(raw, aliases).equals(raw)
-                && SpokenFormula.canRecheckNumber(raw, formatted);
+            return canReviewFormula() && SpokenFormula.canRecheckNumber(raw, formatted);
+        }
+
+        boolean canReviewLetterScript() {
+            return canReviewFormula() && SpokenFormula.canRecheckLetterIndex(raw);
         }
 
         boolean canReviewMultiplier() {
@@ -506,7 +516,21 @@ final class DictationEditor {
         Draft withNumberReview(String spoken) {
             if (spoken.isEmpty() || !canReviewNumbers()) return this;
             VoicePhraseHints.Change correction = SpokenFormula.recheckedNumber(raw, formatted, spoken);
-            return correction == null ? this : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, correction);
+            return withFormulaReview(correction, false);
+        }
+
+        Draft withLetterScriptReview(String spoken) {
+            if (spoken.isEmpty() || !canReviewLetterScript()) return this;
+            return withFormulaReview(SpokenFormula.recheckedLetterIndex(raw, formatted, spoken), true);
+        }
+
+        private Draft withFormulaReview(VoicePhraseHints.Change correction, boolean letterReview) {
+            return correction == null ? this
+                : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, correction, letterReview);
+        }
+
+        boolean reheardFormula() {
+            return numberSuggestion || letterSuggestion;
         }
 
         List<VoicePhraseHints.Change> suggestions() {
@@ -515,7 +539,7 @@ final class DictationEditor {
 
         String withAcceptedTerms(BitSet selected) {
             if (hint == null || selected.isEmpty()) return formatted;
-            if (numberSuggestion) return hint.apply(formatted, selected::get);
+            if (reheardFormula()) return hint.apply(formatted, selected::get);
             return format(hint.apply(raw, selected::get), aliases, tidy, normalizeNumbers, mixedSpacing);
         }
     }

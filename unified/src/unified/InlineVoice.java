@@ -112,7 +112,7 @@ public final class InlineVoice {
     private long responseMs;
     private long firstMs;
     private float[] recording;
-    private float[] numberReviewAudio;
+    private float[] formulaReviewAudio;
     private AudioTrack playback;
     private int playbackToken;
     private long deadline;
@@ -438,10 +438,11 @@ public final class InlineVoice {
             ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
             if (!PrivacyControls.INSTANCE.getEnabled()) {
                 recording = samples;
-                if (personalEditor(editorInfo) && result.canReviewNumbers()
-                        && VoiceEngine.supportsNumberReview(VoiceOptions.numberReviewLanguage(language), samples.length)
-                        && VoiceOptions.numberReviewModel(service, modelDirectory, language) != null) {
-                    numberReviewAudio = samples;
+                if (personalEditor(editorInfo) && (VoiceOptions.letterReviewModel(service, language, result, samples.length) != null
+                        || (result.canReviewNumbers()
+                            && VoiceEngine.supportsNumberReview(VoiceOptions.numberReviewLanguage(language), samples.length)
+                            && VoiceOptions.numberReviewModel(service, modelDirectory, language) != null))) {
+                    formulaReviewAudio = samples;
                 }
                 preferences.edit().putLong("last_response_ms", responseMs).putLong("last_first_ms", firstMs)
                     .remove("last_insert_ms").apply();
@@ -467,7 +468,7 @@ public final class InlineVoice {
         capture = null;
         draft = null;
         recording = null;
-        numberReviewAudio = null;
+        formulaReviewAudio = null;
         stopPlayback();
         diagnosticTake = null;
         acceptedTerms.clear();
@@ -560,10 +561,10 @@ public final class InlineVoice {
 
     private void showActions() {
         if (written == null || !sameEditor()) return;
-        boolean canFormat = !formatted && (!draft.raw.equals(draft.formatted) || hasNumberReviewAudio());
+        boolean canFormat = !formatted && (!draft.raw.equals(draft.formatted) || hasFormulaReviewAudio());
         boolean canRestore = !written.equals(draft.raw);
         int nextTerm = acceptedTerms.nextClearBit(0);
-        boolean hasTerm = nextTerm < draft.suggestions().size() && !(formatted && draft.numberSuggestion);
+        boolean hasTerm = nextTerm < draft.suggestions().size() && !(formatted && draft.reheardFormula());
         boolean reviewFormula = hasTerm && draft.formulaSuggestion;
         if (!canFormat && !canRestore && !hasTerm) {
             close();
@@ -578,7 +579,7 @@ public final class InlineVoice {
             addAction(bar, style, t("整理", "Format"), () -> previewTerm(nextTerm));
         } else if (canFormat) {
             addAction(bar, style, canReplace ? t("整理", "Format") : t("整理稿", "Draft"), () ->
-                formatWithNumberReview(this::formatWritten));
+                formatWithFormulaReview(this::formatWritten));
         }
         if (canRestore) {
             addAction(bar, style, canReplace ? t("换回原文", "Restore original") : t("原文", "Original"), () ->
@@ -629,38 +630,44 @@ public final class InlineVoice {
         });
     }
 
-    private boolean hasNumberReviewAudio() {
-        return numberReviewAudio != null && personalEditor(editorInfo);
+    private boolean hasFormulaReviewAudio() {
+        return formulaReviewAudio != null && personalEditor(editorInfo);
     }
 
-    private void formatWithNumberReview(Runnable format) {
-        float[] samples = numberReviewAudio;
-        numberReviewAudio = null;
+    private void formatWithFormulaReview(Runnable format) {
+        float[] samples = formulaReviewAudio;
+        formulaReviewAudio = null;
         if (!sameEditor()) return;
         if (samples == null || !personalEditor(editorInfo)) {
             format.run();
             return;
         }
-        File reviewDirectory = VoiceOptions.numberReviewModel(service, modelDirectory, language);
+        DictationEditor.Draft utterance = draft;
+        File letterModel = VoiceOptions.letterReviewModel(service, language, utterance, samples.length);
+        boolean letterReview = letterModel != null;
+        File reviewDirectory = letterReview ? letterModel : utterance.canReviewNumbers()
+            ? VoiceOptions.numberReviewModel(service, modelDirectory, language) : null;
         if (reviewDirectory == null || !showPanel()) {
             format.run();
             return;
         }
-        DictationEditor.Draft utterance = draft;
         changing = true;
-        panel.waiting(t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
-        File multiplierModel = utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
-        runtime.reviewNumber(reviewDirectory, VoiceOptions.numberReviewLanguage(language), samples, multiplierModel,
-            utterance.canReviewWithShorterTail(),
-            heard -> utterance.withNumberReview(heard).numberSuggestion, heard -> main.post(() -> {
+        panel.waiting(letterReview ? t("正在复听下标", "Checking the subscript…")
+            : t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
+        File multiplierModel = !letterReview && utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
+        java.util.function.Function<String, DictationEditor.Draft> review = letterReview
+            ? utterance::withLetterScriptReview : utterance::withNumberReview;
+        runtime.reviewNumber(reviewDirectory, letterReview ? VoiceEngine.X_ASR : VoiceOptions.numberReviewLanguage(language),
+            samples, multiplierModel, !letterReview && utterance.canReviewWithShorterTail(),
+            heard -> review.apply(heard).reheardFormula(), heard -> main.post(() -> {
             if (draft != utterance) return;
             changing = false;
             if (!sameEditor()) {
                 close();
                 return;
             }
-            if (personalEditor(editorInfo)) draft = utterance.withNumberReview(heard);
-            if (draft.numberSuggestion) previewTerm(0);
+            if (personalEditor(editorInfo)) draft = review.apply(heard);
+            if (draft.reheardFormula()) previewTerm(0);
             else format.run();
         }));
     }
@@ -671,13 +678,13 @@ public final class InlineVoice {
 
     private void previewOriginal(boolean copyOnly) {
         String duration = String.format(java.util.Locale.ROOT, t("本次 %.2f 秒", "Ready in %.2f s"), responseMs / 1000.0);
-        boolean offerDraft = hasNumberReviewAudio() || (copyOnly && !draft.formatted.equals(draft.raw));
+        boolean offerDraft = hasFormulaReviewAudio() || (copyOnly && !draft.formatted.equals(draft.raw));
         boolean offerTerms = copyOnly && !offerDraft && !draft.suggestions().isEmpty();
         boolean offerFormula = copyOnly && draft.formulaSuggestion;
         String alternate = offerFormula ? t("整理", "Format") : offerDraft ? t("查看整理稿", "View draft")
             : offerTerms ? t("术语建议", "Term suggestions") : t("重说", "Retry");
         Runnable onAlternate = offerFormula ? () -> previewTerm(0)
-            : offerDraft ? () -> formatWithNumberReview(() -> showCopy(draft.formatted))
+            : offerDraft ? () -> formatWithFormulaReview(() -> showCopy(draft.formatted))
             : offerTerms ? () -> previewTerm(0) : this::startCapture;
         panel.review(t("听写原稿", "Original dictation"), draft.raw, copyOnly ? manualNote() : duration,
             recording == null ? null : this::playRecording, alternate, onAlternate,
@@ -697,9 +704,11 @@ public final class InlineVoice {
         state = State.REVIEW;
         String change = draft.suggestions().get(index).label();
         String title = draft.numberSuggestion ? t("核对数字", "Review number")
+            : draft.letterSuggestion ? t("核对下标", "Review subscript")
             : draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
-        String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number") : t("下一条", "Next");
-        Runnable onAlternate = draft.numberSuggestion ? () -> {
+        String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number")
+            : draft.letterSuggestion ? t("保留原稿", "Keep original") : t("下一条", "Next");
+        Runnable onAlternate = draft.reheardFormula() ? () -> {
             if (canReplace) formatWritten();
             else showCopy(draft.formatted);
         } : nextIndex == index ? null : () -> previewTerm(nextIndex);

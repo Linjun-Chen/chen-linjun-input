@@ -205,10 +205,10 @@ final class SpokenFormula {
     private static final String LATIN_END = "(?![A-Za-z0-9_])";
     private static final String LETTER_LABEL = "[ \\t　]*(?:(?:英文)?字母[ \\t　]*)?";
     private static final String ENGLISH_LETTER_LABEL = "[ \\t]+(?:letter[ \\t]+)?";
-    private static final String LOWERCASE_CUE = "(?:小[写寫]" + LETTER_LABEL
-        + "|lower[ \\t-]*case" + ENGLISH_LETTER_LABEL + ")";
-    private static final String UPPERCASE_CUE = "(?:大[写寫]" + LETTER_LABEL
-        + "|(?:upper[ \\t-]*case|capital)" + ENGLISH_LETTER_LABEL + ")";
+    private static final String ENGLISH_LOWERCASE_CUE = "lower[ \\t-]*case" + ENGLISH_LETTER_LABEL;
+    private static final String ENGLISH_UPPERCASE_CUE = "(?:upper[ \\t-]*case|capital)" + ENGLISH_LETTER_LABEL;
+    private static final String LOWERCASE_CUE = "(?:小[写寫]" + LETTER_LABEL + "|" + ENGLISH_LOWERCASE_CUE + ")";
+    private static final String UPPERCASE_CUE = "(?:大[写寫]" + LETTER_LABEL + "|" + ENGLISH_UPPERCASE_CUE + ")";
     private static final String LATIN_CASE_CUE = "(?:" + LOWERCASE_CUE + "|" + UPPERCASE_CUE + ")";
     private static final Pattern LOWERCASE_LABEL = Pattern.compile(LOWERCASE_CUE, Pattern.CASE_INSENSITIVE);
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?:(?![A-Za-z])"
@@ -262,6 +262,16 @@ final class SpokenFormula {
     private static final Pattern SINGLE_LETTER_SCRIPT = Pattern.compile("(?:(?:" + FORMULA_LABEL + ") )?"
         + "(?:[A-Za-z]|[0-9]+(?:\\.[0-9]+)?)"
         + "(?:⁻?[" + POWER_GLYPHS + "]|[" + INDEX_GLYPHS + "])");
+    private static final Pattern LETTER_REVIEW = Pattern.compile(
+        "(" + ENGLISH_LOWERCASE_CUE + "|" + ENGLISH_UPPERCASE_CUE
+        + "|(?:upper|lower)[ \\t]+ca[ \\t]*)([A-Za-z])[ \\t]+subscript[ \\t]+"
+        + "([A-Za-z \\t-]{1,30})[。.．]?", Pattern.CASE_INSENSITIVE);
+    private static final Pattern UNRESOLVED_INDEX = Pattern.compile(
+        "lower(?:er)?[ \\t-]+[A-Za-z \\t-]{1,16}", Pattern.CASE_INSENSITIVE);
+    private static final Pattern CLEAR_LATIN_INDEX = Pattern.compile(
+        ENGLISH_LOWERCASE_CUE + "[A-Za-z]", Pattern.CASE_INSENSITIVE);
+    private static final Pattern RENDERED_LETTER_INDEX = Pattern.compile(
+        "[A-Za-z][" + INDEX_GLYPHS + "]");
     private static final String PAUSE = "[,，][ \\t　]*";
     private static final String CHINESE_OPERATOR_JOIN = "[ \\t　]*(?:" + PAUSE + ")?";
     private static final String BRACKET_WORD = CHINESE_OPERATOR_JOIN + "括[号號]";
@@ -549,6 +559,37 @@ final class SpokenFormula {
         if (rendered == null || parser.at != explicit.length()) return null;
         Matcher equality = REVIEW_EQUALITY.matcher(rendered);
         return equality.matches() && (equality.group(2) != null || equality.group(3) != null) ? rendered : null;
+    }
+
+    static boolean canRecheckLetterIndex(String raw) {
+        return unresolvedLetterIndex(raw.trim()) != null;
+    }
+
+    static VoicePhraseHints.Change recheckedLetterIndex(String raw, String formatted, String spoken) {
+        Matcher original = unresolvedLetterIndex(raw.trim());
+        if (original == null) return null;
+        String reading = spoken.trim();
+        Matcher alternate = LETTER_REVIEW.matcher(reading);
+        String rendered = formatExpression(reading);
+        if (!alternate.matches() || !RENDERED_LETTER_INDEX.matcher(rendered).matches()
+                || reviewBase(original) != rendered.charAt(0)) return null;
+        return new VoicePhraseHints.Change(0, formatted.length(), formatted, rendered);
+    }
+
+    private static Matcher unresolvedLetterIndex(String raw) {
+        Matcher source = LETTER_REVIEW.matcher(raw);
+        // Restrict rehearing to a damaged English lowercase cue. Mandarin letter names
+        // can leave both recognizers agreeing on the wrong base even when the case is explicit.
+        if (!source.matches()) return null;
+        String tail = source.group(3).trim();
+        return UNRESOLVED_INDEX.matcher(tail).matches() && !CLEAR_LATIN_INDEX.matcher(tail).matches()
+            && formatExpression(raw).equals(raw) ? source : null;
+    }
+
+    private static char reviewBase(Matcher source) {
+        char base = source.group(2).charAt(0);
+        boolean lower = source.group(1).regionMatches(true, 0, "lower", 0, 5);
+        return lower ? Character.toLowerCase(base) : Character.toUpperCase(base);
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {

@@ -25,6 +25,7 @@ public final class DictationEditorTest {
         }
         formulaSuggestions();
         letterScriptReview();
+        reheardLetterIndex();
         formulaHeadings();
         formulaNotes();
         formulaNotesWithFollowingProse();
@@ -403,6 +404,39 @@ public final class DictationEditorTest {
             same("preserve the supported or out-of-scope reading", sample[1], draft.formatted);
             same("avoid suggesting out-of-scope case changes", false, draft.formulaSuggestion);
         }
+    }
+
+    private static void reheardLetterIndex() {
+        for (String[] sample : new String[][] {
+            {"Uppercase A Subscript lowerer K I.", "Uppercase a subscript lowercase i.", "Aᵢ"},
+            {"Upper CaA Subscript lower Kci.", "Uppercase a subscript lowercase i", "Aᵢ"},
+            {"Lowercase Q Subscript lowerer K I.", "Lowercase q subscript lowercase i.", "qᵢ"}
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("the isolated unresolved index can be reheard", true, draft.canReviewLetterScript());
+            DictationEditor.Draft checked = draft.withLetterScriptReview(sample[1]);
+            same("the second reading stays a suggestion", true, checked.letterSuggestion);
+            same("raw speech is retained", draft.raw, checked.raw);
+            same("declining the suggestion retains the format-only draft", draft.formatted,
+                checked.withAcceptedTerms(new BitSet()));
+            same("confirmation writes the formula", sample[2], accept(checked, 0));
+        }
+        for (String raw : new String[] {"V下标2。", "L下标啊。", "大写C下标小写字母啊。", "Capital A subscript uppercase I.",
+                "Capital G subscript lower case f.", "Uppercase G subscript lower case E.",
+                "请记录大写V下标啊。", "大写V下标小写R。",
+                "原样照抄：大写V下标啊。" }) {
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+            same("do not reread a settled or non-formula draft / " + raw, false, draft.canReviewLetterScript());
+        }
+        DictationEditor.Draft draft = DictationEditor.draft("Uppercase A Subscript lowerer K I.", null, "", true);
+        for (String alternate : new String[] {"Lowercase a subscript lowercase i.",
+                "Uppercase b subscript lowercase i.", "Uppercase a subscript 2.",
+                "Uppercase a to the power of i.", "Uppercase a subscript lowercase i plus b."}) {
+            same("a different formula cannot corroborate the subscript / " + alternate, draft,
+                draft.withLetterScriptReview(alternate));
+        }
+        same("with formatting disabled, keep the original", false,
+            DictationEditor.draft(draft.raw, null, "", false).canReviewLetterScript());
     }
 
     private static void compoundFormulaSuggestions() {

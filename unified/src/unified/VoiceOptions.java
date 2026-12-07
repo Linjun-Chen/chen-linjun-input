@@ -62,4 +62,9 @@ public final class VoiceOptions {
     static File numberReviewModel(Context context, File primaryModel, String language) {
         return VoiceEngine.X_ASR.equals(language) ? Enhancements.speechDirectory(context) : primaryModel;
     }
+
+    static File letterReviewModel(Context context, String language, DictationEditor.Draft draft, int frames) {
+        return !VoiceEngine.X_ASR.equals(language) && VoiceEngine.supportsLetterReview(frames)
+            && draft.canReviewLetterScript() ? Enhancements.mixedSpeechDirectory(context) : null;
+    }
 }

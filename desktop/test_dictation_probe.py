@@ -120,13 +120,28 @@ class DictationFormatterSessionTest(unittest.TestCase):
                 formatter = TranscriptFormatter()
                 offline_review = Mock(return_value=original)
                 multiplier_review = Mock(return_value="算式是十六乘一等于十六")
-                answers = [(original, None, eligible, multiplier, {}), (original, first_suggestion, False, False, {}),
-                           (original, expected, False, False, {})]
+                answers = [(original, None, eligible, multiplier, False, {}),
+                           (original, first_suggestion, False, False, False, {}),
+                           (original, expected, False, False, False, {})]
                 with patch.object(formatter, "prepare"), patch.object(formatter, "review", side_effect=answers):
                     _, suggestion = formatter.preview(original, offline_review, multiplier_review)
                 self.assertEqual(multiplier_review.call_count, int(multiplier and eligible))
                 self.assertEqual(offline_review.call_count, int(eligible and (not multiplier or first_suggestion is None)))
                 self.assertEqual(suggestion, expected if multiplier else None)
+
+    @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
+    def test_letter_review_is_lazy_and_stays_pending_confirmation(self):
+        formatter = TranscriptFormatter()
+        self.addCleanup(formatter.close)
+        rehear = Mock(return_value="Uppercase a subscript lowercase i.")
+        raw = "Uppercase A Subscript lowerer K I."
+        self.assertEqual(formatter.preview(raw, rehear_letter=rehear), (raw, "Aᵢ"))
+        rehear.assert_called_once_with()
+        rehear.reset_mock()
+        for raw in ("Capital A subscript two.", "Capital A subscript uppercase I.",
+                    "Capital G subscript lowercase f.", "Put the uppercase letter Alpha in the label."):
+            self.assertIsNone(formatter.preview(raw, rehear_letter=rehear)[1])
+        rehear.assert_not_called()
 
     @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
     def test_reviews_each_effective_term_separately_from_the_original(self):
@@ -157,7 +172,7 @@ class DictationFormatterSessionTest(unittest.TestCase):
 
     def test_compiles_once_and_removes_the_session_directory(self):
         formatter = TranscriptFormatter()
-        output = SimpleNamespace(stdout=b"MjM0KzU=\n\nfalse\nfalse\n")
+        output = SimpleNamespace(stdout=b"MjM0KzU=\n\nfalse\nfalse\nfalse\n")
         with (patch("dictation_probe.which", side_effect=lambda command: command),
               patch("dictation_probe.run", return_value=output) as command):
             try:

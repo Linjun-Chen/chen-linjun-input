@@ -14,7 +14,9 @@ import sys
 import tkinter as tk
 from tkinter import filedialog, ttk
 
-from dictation_probe import MODELS, RATE, TranscriptFormatter, decode, number_review_decoders, recognizer, recording
+from dictation_probe import (
+    MODELS, RATE, TranscriptFormatter, decode, letter_review_decoder, number_review_decoders, recognizer, recording,
+)
 
 
 RECORD_LIMIT_SECONDS = 180
@@ -317,7 +319,9 @@ class DictationWindow:
             self.model_dir, self.model, self.language, pcm, rate, multiplier_directory=self.number_review_dir,
             speech_review_directory=self.model_paths.get("sensevoice"), alternate_engine=self.alternate_recognizer,
         ) if raw else (None, None)
-        return raw, reviews
+        letter = letter_review_decoder(self.model_paths.get("x-asr"), self.model, pcm, rate,
+                                       alternate_engine=self.alternate_recognizer) if raw else None
+        return raw, (*reviews, letter)
 
     def draft(self, transcription):
         self.original, self.rehear = transcription

@@ -12,10 +12,11 @@ public final class DictationPreview {
         String raw = new String(System.in.readAllBytes(), StandardCharsets.UTF_8);
         String operation = args.length == 0 ? "" : args[0];
         boolean reviewedNumber = operation.equals("--review-number");
+        boolean reviewedLetter = operation.equals("--review-letter");
         boolean review = operation.equals("--review");
         boolean applyTerms = operation.equals("--apply-terms");
         String spoken = "";
-        if (reviewedNumber) {
+        if (reviewedNumber || reviewedLetter) {
             int separator = raw.indexOf('\0');
             if (separator < 0) throw new IOException("Expected original and alternate transcripts");
             spoken = raw.substring(separator + 1);
@@ -24,7 +25,8 @@ public final class DictationPreview {
         VoicePhraseHints.Suggestion hint = review || applyTerms ? VoicePhraseHints.suggest(raw, "") : null;
         DictationEditor.Draft draft = DictationEditor.draft(raw, hint, "", true);
         if (reviewedNumber) draft = draft.withNumberReview(spoken);
-        if (reviewedNumber || review) {
+        if (reviewedLetter) draft = draft.withLetterScriptReview(spoken);
+        if (reviewedNumber || reviewedLetter || review) {
             Base64.Encoder encoder = Base64.getEncoder();
             System.out.println(encoder.encodeToString(draft.formatted.getBytes(StandardCharsets.UTF_8)));
             String suggested = "";
@@ -36,6 +38,7 @@ public final class DictationPreview {
             System.out.println(encoder.encodeToString(suggested.getBytes(StandardCharsets.UTF_8)));
             System.out.println(draft.canReviewNumbers());
             System.out.println(draft.canReviewMultiplier());
+            System.out.println(draft.canReviewLetterScript());
             if (review && !draft.formulaSuggestion) writeTermSuggestions(draft, encoder);
         } else if (applyTerms) {
             BitSet accepted = new BitSet();

@@ -171,6 +171,21 @@ def number_review_decoders(directory, model, language, pcm, rate=RATE, *, multip
     return rehear, multiplier
 
 
+def letter_review_decoder(directory, primary_model, pcm, rate=RATE, *, alternate_engine=None):
+    if directory is None or primary_model != "sensevoice" or not 0 < len(pcm) <= 2 * rate * 8:
+        return None
+
+    def rehear():
+        try:
+            engine = (alternate_engine(directory, "x-asr", "auto") if alternate_engine is not None
+                      else recognizer(directory, "x-asr", "auto"))
+            return decode(engine, pcm, rate, model="x-asr")
+        except (OSError, RuntimeError, ValueError):
+            return ""
+
+    return rehear
+
+
 class TranscriptFormatter:
     """Compile the shared formatter once for one desktop session."""
 
@@ -210,7 +225,7 @@ class TranscriptFormatter:
         ).stdout
 
     def review(self, mode, transcripts):
-        formatted, suggested, eligible, multiplier, *choices = self._run_preview(mode, transcripts).splitlines()
+        formatted, suggested, eligible, multiplier, letter, *choices = self._run_preview(mode, transcripts).splitlines()
         terms = {}
         for choice in choices:
             index, label = choice.split(b"\t", 1)
@@ -220,22 +235,28 @@ class TranscriptFormatter:
             b64decode(suggested, validate=True).decode("utf-8") or None,
             eligible == b"true",
             multiplier == b"true",
+            letter == b"true",
             terms,
         )
 
-    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None):
+    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
         self.prepare()
-        formatted, suggested, eligible, multiplier, terms = self.review("--review", text)
-        for listen in (rehear_multiplier if multiplier else None, rehear):
-            if suggested is not None or not eligible:
-                break
-            spoken = listen() if listen is not None else ""
+        formatted, suggested, eligible, multiplier, letter, terms = self.review("--review", text)
+        if suggested is None and letter and rehear_letter is not None:
+            spoken = rehear_letter()
             if spoken:
-                formatted, suggested, _, _, _ = self.review("--review-number", text + "\0" + spoken)
+                formatted, suggested, _, _, _, _ = self.review("--review-letter", text + "\0" + spoken)
+        elif eligible:
+            for listen in (rehear_multiplier if multiplier else None, rehear):
+                if suggested is not None:
+                    break
+                spoken = listen() if listen is not None else ""
+                if spoken:
+                    formatted, suggested, _, _, _, _ = self.review("--review-number", text + "\0" + spoken)
         return formatted, suggested, terms if suggested is None else {}
 
-    def preview(self, text, rehear=None, rehear_multiplier=None):
-        formatted, suggested, _ = self.preview_with_terms(text, rehear, rehear_multiplier)
+    def preview(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
+        formatted, suggested, _ = self.preview_with_terms(text, rehear, rehear_multiplier, rehear_letter)
         return formatted, suggested
 
     def apply_terms(self, text, accepted):
@@ -249,10 +270,10 @@ class TranscriptFormatter:
             self.command = None
 
 
-def preview_transcript(text, rehear=None, rehear_multiplier=None):
+def preview_transcript(text, rehear=None, rehear_multiplier=None, rehear_letter=None):
     formatter = TranscriptFormatter()
     try:
-        return formatter.preview(text, rehear, rehear_multiplier)
+        return formatter.preview(text, rehear, rehear_multiplier, rehear_letter)
     finally:
         formatter.close()
 
@@ -262,6 +283,7 @@ def main():
     parser.add_argument("--model-dir", type=Path, required=True, help="Directory holding the extracted Android model files")
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
     parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice model folder for X-ASR review")
+    parser.add_argument("--letter-review-model-dir", type=Path, help="Optional X-ASR model folder for letter subscripts")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto", help="SenseVoice language")
     parser.add_argument("--format", action="store_true", help="Preview the original and formatted transcript with JDK 21")
@@ -274,7 +296,8 @@ def main():
             reviews = number_review_decoders(args.model_dir, args.model, args.language, pcm,
                                              multiplier_directory=args.number_review_dir,
                                              speech_review_directory=args.review_speech_model_dir)
-            formatted, suggested = preview_transcript(raw, *reviews)
+            letter = letter_review_decoder(args.letter_review_model_dir, args.model, pcm)
+            formatted, suggested = preview_transcript(raw, *reviews, letter)
             output = {"raw": raw, "formatted": formatted}
             if suggested is not None:
                 output["formula_suggestion"] = suggested

@@ -61,9 +61,15 @@ final class VoiceEngine {
             && frames > 0 && frames <= seconds * RATE;
     }
 
+    static boolean supportsLetterReview(int frames) {
+        return frames > 0 && frames <= 8 * RATE;
+    }
+
     static String decodeNumberReview(File directory, String language, float[] samples, boolean retryQuietTail,
             Predicate<String> corroborates) {
-        if (!supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length)) return "";
+        boolean supported = X_ASR.equals(language) ? supportsLetterReview(samples.length)
+            : supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length);
+        if (!supported) return "";
         VoiceEngine retry = new VoiceEngine();
         try {
             // An unconstrained second reading can recover numbers lost in English mode.
@@ -78,7 +84,7 @@ final class VoiceEngine {
             }
             return heard;
         } catch (IOException | RuntimeException | LinkageError unavailable) {
-            Log.w(VoiceRuntime.TAG, "Spoken-number review unavailable: " + unavailable.getClass().getSimpleName());
+            Log.w(VoiceRuntime.TAG, "Spoken formula review unavailable: " + unavailable.getClass().getSimpleName());
             return "";
         } finally {
             retry.close();
