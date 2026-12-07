@@ -1,0 +1,29 @@
+id	language	kind	spoken	expected
+zh-vowel-coeff	zh	formula	六小写字母优加三等于十五。	6u+3=15
+zh-round-coeff	zh	formula	九，大写字母欧加五等于二十三。	9O+5=23
+zh-full-letter	zh	formula	三大写字母艾克斯减二等于十三。	3X−2=13
+zh-power-letter	zh	formula	大写字母歪的平方等于二十五。	Y²=25
+zh-double-letter-power	zh	formula	大写字母达不溜的平方等于十六。	W²=16
+zh-coeff-power	zh	formula	六大写字母优的平方加二等于二十六。	6U²+2=26
+zh-dual-name	zh	formula	二小写字母杰加三大写字母欧等于九。	2j+3O=9
+zh-dual-pause	zh	formula	十，小写字母 Z 加三，大写字母 X 等于二十二。	10z+3X=22
+zh-plain-power	zh	formula	四的平方等于十六。	4²=16
+zh-standalone-name-power	zh	formula	小写字母艾克斯的平方。	x²
+en-group-case	en	formula	Six divided by opening parenthesis two lowercase V closing parenthesis equals three.	6÷(2v)=3
+en-group-eight	en	formula	Eight divided by open parenthesis four lowercase M closed parenthesis equals two.	8÷(4m)=2
+en-group-digit	en	formula	Seven divided by open parenthesis two Z close parenthesis equals three.	7÷(2Z)=3
+en-group-minus	en	formula	Nine divided by open parenthesis three Y minus one closing parenthesis equals two.	9÷(3Y−1)=2
+en-coeff-squared	en	formula	Four lowercase N squared minus six equals two.	4n²−6=2
+en-distinct-pause	en	formula	Four lowercase a plus seven uppercase a equals nine.	4a+7A=9
+zh-label-word	zh	guard	大写字母优先显示。	unchanged
+zh-label-followed-by-unit	zh	guard	大写字母欧是欧元缩写练习。	unchanged
+zh-literal-power	zh	guard	先原样照抄，大写字母歪的平方等于十三。	unchanged
+zh-product-name	zh	guard	材料名称是五号优选，大写字母请保留。	unchanged
+zh-academic-description	zh	guard	我们今天学了字母达不溜和歪，还要复习平方根。	unchanged
+zh-letter-in-sentence	zh	guard	小写字母杰老师写得很清楚。	unchanged
+en-prose-brackets	en	guard	For the next paragraph, say open parenthesis and then write the word eight.	unchanged
+en-verbatim-brackets	en	guard	Type the words open parenthesis without adding an actual bracket.	unchanged
+en-product-digit	en	guard	Our product code is seven even, all lowercase letters later.	unchanged
+en-prose-lowercase	en	guard	For lowercase t and uppercase M use a separate entry.	unchanged
+en-account-number	en	guard	Nine equals the number of accounts that need a password reset.	unchanged
+en-prose-count	en	guard	Seven people divided the work into open groups.	unchanged

@@ -22,7 +22,7 @@
 
 带系数也可以一起说。「四小写字母 A 加一等于五」点「整理」得到 `4a+1=5`。没说大小写时，整理沿用原稿的字母，若出现小写建议可以核对后点「采用公式」。根号包括整个 `2x+5` 时，说「根号下左括号，二 x 加五，右括号」。 [算式示例和手机键码](../unified/BETA-172.md)
 
-如果原稿把系数和「大写字母」拆开，例如「四、大写字母 J 加二等于十」，点「整理」后可以核对 `4J+2=10`，再点「采用公式」。英语里遇到 “for lowercase A minus two equals six” 时也可核对 `4a−2=6`。 [安卓和 Windows 用法](../unified/BETA-173.md)
+如果原稿把系数和「大写字母」拆开，例如「八、大写字母优减九等于七」，点「整理」后可以核对 `8U−9=7`，再点「采用公式」。说「小写字母艾克斯的平方」也可以核对 `x²`。 [安卓和 Windows 用法](../unified/BETA-174.md)
 
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
@@ -110,7 +110,7 @@ In Mandarin mode, say 「得平方」 to add an exponent after a number already 
 
 Say “four lowercase A minus two equals six”, then choose **Format** for `4a−2=6`. If you leave the case unspecified, the formatter keeps the case shown in the draft. Review a lowercase suggestion before choosing **Apply formula**. For a radical covering all of `2x+5`, say “square root of opening parenthesis two x plus five closing parenthesis”. [Equation examples and Android keystrokes](../unified/BETA-172.md#english)
 
-If a short draft reads “for lowercase A minus two equals six”, choose **Format** and check the proposed `4a−2=6` before choosing **Apply formula**. A pause between a Mandarin number and an explicit letter name can also produce a formula suggestion. [Android and Windows instructions](../unified/BETA-173.md#english)
+Choose **Format** to review formulas after dictation. For example, “8ight divided by open parenthsesis 2 y closed parenthesis equals 2” can produce a suggestion for `8÷(2y)=2`. Check the formula before choosing **Apply formula**. [Android and Windows instructions](../unified/BETA-174.md#english)
 
 Say “lowercase X to the power of lowercase N” or “capital A subscript lowercase I”, then choose **Format** for `xⁿ` or `Aᵢ`. If the draft leaves the case ambiguous, check the suggested formula before choosing **Apply formula**. [Letter scripts and Android keystrokes](../unified/BETA-143.md#english)
 

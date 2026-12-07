@@ -204,7 +204,8 @@ final class SpokenFormula {
     private static final Pattern UNIT_TIMES = Pattern.compile("[·⋅×]|乘(?:以)?|(?i:times)" + UNIT_END);
     private static final String LATIN_END = "(?![A-Za-z0-9_])";
     private static final String CHINESE_LETTER_LABEL = "(?:英文)?字母[ \\t　]*";
-    private static final String LETTER_LABEL = "[ \\t　]*(?:的[ \\t　]*)?(?:" + CHINESE_LETTER_LABEL + ")?";
+    private static final String LETTER_INTRO = "[ \\t　]*(?:的[ \\t　]*)?";
+    private static final String LETTER_LABEL = LETTER_INTRO + "(?:" + CHINESE_LETTER_LABEL + ")?";
     private static final String ENGLISH_LETTER_LABEL = "[ \\t]+(?:letter[ \\t]+)?";
     private static final String ENGLISH_LOWERCASE_CUE = "lower[ \\t-]*case" + ENGLISH_LETTER_LABEL;
     private static final String ENGLISH_UPPERCASE_CUE = "(?:upper[ \\t-]*case|capital)" + ENGLISH_LETTER_LABEL;
@@ -212,14 +213,17 @@ final class SpokenFormula {
     private static final String UPPERCASE_CUE = "(?:大[写寫]" + LETTER_LABEL + "|" + ENGLISH_UPPERCASE_CUE + ")";
     private static final String LATIN_CASE_CUE = "(?:" + LOWERCASE_CUE + "|" + UPPERCASE_CUE + ")";
     private static final String EXPLICIT_COEFFICIENT_CASE = "[ \\t]+(?=" + LATIN_CASE_CUE + "[A-Za-z]" + LATIN_END + ")";
-    private static final Pattern HOMOPHONE_COEFFICIENT = Pattern.compile(
-        "^for(?:[ \\t]+a)?" + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
     private static final Pattern ABBREVIATED_COEFFICIENT = Pattern.compile(
         "^f" + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
+    private static final Map<String, String> MANDARIN_LETTER_NAMES = mandarinLetterNames();
+    private static final Pattern NAMED_MANDARIN_LETTER = Pattern.compile(
+        "([小大][写寫]" + LETTER_INTRO + CHINESE_LETTER_LABEL + ")("
+            + String.join("|", MANDARIN_LETTER_NAMES.keySet()) + ")");
     private static final Pattern PAUSED_CASE_COEFFICIENT = Pattern.compile(
-        "^(" + INTEGER + ")[ \\t　]*[、，,][ \\t　]*(?=[小大][写寫]" + LETTER_LABEL + "[A-Za-z]" + LATIN_END + ")");
+        "(" + INTEGER + ")[ \\t　]*[、，,][ \\t　]*(?=[小大][写寫]" + LETTER_LABEL + "[A-Za-z]" + LATIN_END + ")");
     private static final Pattern ALGEBRA_EQUALITY = Pattern.compile(
         "(?=[^=]*[A-Za-z])[0-9A-Za-z.()+−×÷/⁻" + SUPERSCRIPTS + "]+=" + REVIEW_VALUE);
+    private static final Pattern NAMED_LETTER_POWER = Pattern.compile("[A-Za-z]⁻?[" + SUPERSCRIPTS + POWER_GLYPHS + "]+");
     private static final Pattern LOWERCASE_LABEL = Pattern.compile(LOWERCASE_CUE, Pattern.CASE_INSENSITIVE);
     private static final Pattern ATOM = Pattern.compile("(" + NUMBER + ")(?:(?![A-Za-z])"
         + "|(?=(?-i:" + UNIT_SYMBOLS + ")" + UNIT_END + "))"
@@ -329,6 +333,9 @@ final class SpokenFormula {
     private static final Pattern ENGLISH_BRACKET_TYPO = Pattern.compile(
         "\\b(?:" + ENGLISH_OPEN + "|" + ENGLISH_CLOSE + ")[ \\t]+(parenthsesis)(?![A-Za-z_])",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern HOMOPHONE_COEFFICIENT = Pattern.compile(
+        "(^|\\b" + ENGLISH_OPEN + ENGLISH_BRACKET + ENGLISH_SPACE + ")for(?:[ \\t]+a)?"
+            + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
     private static final Pattern BARE_BRACKET = Pattern.compile("(?:" + PAUSE + ")?括[号號]");
     private static final Pattern CLOSE_HOMOPHONE = Pattern.compile("又" + BRACKET_WORD);
     private static final Pattern GROUPED_MULTIPLY_HOMOPHONE =
@@ -416,6 +423,23 @@ final class SpokenFormula {
     private boolean hasVariable;
     private boolean hasUnits;
     private boolean hasFunction;
+
+    private static Map<String, String> mandarinLetterNames() {
+        Map<String, String> names = new LinkedHashMap<>();
+        names.put("杰", "J");
+        names.put("傑", "J");
+        names.put("节", "J");
+        names.put("節", "J");
+        names.put("欧", "O");
+        names.put("歐", "O");
+        names.put("优", "U");
+        names.put("優", "U");
+        names.put("达不溜", "W");
+        names.put("達不溜", "W");
+        names.put("艾克斯", "X");
+        names.put("歪", "Y");
+        return names;
+    }
 
     private static Map<String, Character> greekNames() {
         Map<String, Character> names = new LinkedHashMap<>();
@@ -1001,12 +1025,31 @@ final class SpokenFormula {
     private static VoicePhraseHints.Change suggestAlgebraOperand(String text) {
         if (LITERAL_NOTE.matcher(text).find()) return null;
         String original = text.trim();
-        Matcher pause = PAUSED_CASE_COEFFICIENT.matcher(original);
-        Matcher homophone = HOMOPHONE_COEFFICIENT.matcher(original);
-        String reading = pause.find() ? pause.replaceFirst("$1 ")
-            : homophone.find() ? homophone.replaceFirst("four ") : recoverPartialEnglishNumber(original);
-        String formula = reading == null ? null : algebraReading(reading);
-        if (formula == null) return null;
+        Matcher names = NAMED_MANDARIN_LETTER.matcher(original);
+        boolean namedLetter = names.find();
+        String reading = original;
+        if (namedLetter) {
+            StringBuffer spelled = new StringBuffer(original.length());
+            do {
+                names.appendReplacement(spelled, names.group(1) + MANDARIN_LETTER_NAMES.get(names.group(2)));
+            } while (names.find());
+            reading = names.appendTail(spelled).toString();
+        }
+        reading = PAUSED_CASE_COEFFICIENT.matcher(reading).replaceAll("$1 ");
+        String recoveredNumber = recoverPartialEnglishNumber(reading);
+        if (recoveredNumber != null) reading = recoveredNumber;
+
+        // A partial numeral and a misspelled bracket can occur in the same recording.
+        // Apply the spelling repairs together only when the entire expression parses.
+        VoicePhraseHints.Change bracket = suggestEnglishBracket(reading);
+        String brackets = bracket == null ? reading
+            : reading.substring(0, bracket.start) + bracket.spelling + reading.substring(bracket.end);
+        String repaired = HOMOPHONE_COEFFICIENT.matcher(brackets).replaceAll("$1four ");
+        // A bracket typo on its own still uses the existing localized suggestion.
+        if (reading.equals(original) && repaired.equals(brackets)) return null;
+        String formula = formatExpression(repaired);
+        if (formula.equals(repaired) || !(ALGEBRA_EQUALITY.matcher(formula).matches()
+                || namedLetter && NAMED_LETTER_POWER.matcher(formula).matches())) return null;
         int start = text.indexOf(original);
         return new VoicePhraseHints.Change(start, start + original.length(), original, formula);
     }

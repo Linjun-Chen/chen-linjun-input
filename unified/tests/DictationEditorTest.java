@@ -370,6 +370,16 @@ public final class DictationEditorTest {
             {"For a lower case m minus three equals two.", "4m−3=2"},
             {"9ine divided by opening parenthesis four lowercase t closing parenthesis equals ten.", "9÷(4t)=10"},
             {"Eight divided by open parenthsesis2 x close parenthesis equals one.", "8÷(2x)=1"},
+            {"8ight divided by open parenthsesis 2 y closed parenthesis equals 2.", "8÷(2y)=2"},
+            {"6ix divided by opening parenthsesis three lowercase v closing parenthesis equals four.", "6÷(3v)=4"},
+            {"8ight divided by open parenthesis for lowercase m closed parenthesis equals 2.", "8÷(4m)=2"},
+            {"Six divided by opening parenthsesis for uppercase Y closing parenthesis equals seven.", "6÷(4Y)=7"},
+            {"八、大写字母优减九等于七。", "8U−9=7"},
+            {"六小寫英文字母優加二大寫字母歐等於三十。", "6u+2O=30"},
+            {"二小写字母节加三大写字母O等于9。", "2j+3O=9"},
+            {"两，小写字母 J 加三，大写字母 X 等于九。", "2j+3X=9"},
+            {"大写字母达不溜的平方等于十六。", "W²=16"},
+            {"小写字母艾克斯的平方。", "x²"},
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
             same("retain what was heard", sample[0], draft.raw);
@@ -396,6 +406,10 @@ public final class DictationEditorTest {
             "For lowercase t, press two keys.", "For lowercase a plus two other options, see the example.",
             "Type the words for lowercase r minus two equals one verbatim.",
             "5l plus lowercase m equals two.", "9ine plus three more entries.",
+            "9ine divided by open parenthsesis three lowercase t equals ten.",
+            "8even divided by open parenthsesis two y closed parenthesis equals two.",
+            "大写字母优先显示。", "小写字母欧是示例。", "大写字母歪。", "小写字母节奏很好。",
+            "原样照抄，大写字母歪的平方等于二十五。",
         }) {
             DictationEditor.Draft unchanged = DictationEditor.draft(prose, null, "", true);
             same("leave ordinary speech alone", unchanged.formatted, acceptAll(unchanged));
