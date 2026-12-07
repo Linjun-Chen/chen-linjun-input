@@ -504,7 +504,7 @@ final class DictationEditor {
         }
 
         boolean canReviewLetterScript() {
-            return canReviewFormula() && SpokenFormula.canRecheckLetterIndex(raw);
+            return canReviewFormula() && SpokenFormula.canRecheckSpokenLetters(raw);
         }
 
         boolean canReviewMultiplier() {
@@ -523,7 +523,7 @@ final class DictationEditor {
 
         Draft withLetterScriptReview(String spoken) {
             if (spoken.isEmpty() || !canReviewLetterScript()) return this;
-            return withFormulaReview(SpokenFormula.recheckedLetterIndex(raw, formatted, spoken), true);
+            return withFormulaReview(SpokenFormula.recheckedSpokenLetters(raw, formatted, spoken), true);
         }
 
         private Draft withFormulaReview(VoicePhraseHints.Change correction, boolean letterReview) {

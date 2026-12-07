@@ -300,7 +300,7 @@ class TranscriptFormatter:
             spoken = rehear_letter()
             if spoken:
                 formatted, suggested, _, _, _, _ = self.review("--review-letter", text + "\0" + spoken)
-        elif eligible:
+        if suggested is None and eligible:
             for listen in (rehear_multiplier if multiplier else None, rehear):
                 if suggested is not None:
                     break

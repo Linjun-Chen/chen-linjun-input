@@ -638,26 +638,34 @@ public final class InlineVoice {
         float[] samples = formulaReviewAudio;
         formulaReviewAudio = null;
         if (!sameEditor()) return;
-        if (samples == null || !personalEditor(editorInfo)) {
+        if (samples == null || !personalEditor(editorInfo) || PrivacyControls.INSTANCE.getEnabled()) {
             format.run();
             return;
         }
+        reviewFormula(samples, true, format);
+    }
+
+    private void reviewFormula(float[] samples, boolean tryMixedModel, Runnable format) {
         DictationEditor.Draft utterance = draft;
-        File letterModel = VoiceOptions.letterReviewModel(service, language, utterance, samples.length);
+        File letterModel = tryMixedModel ? VoiceOptions.letterReviewModel(service, language, utterance, samples.length) : null;
         boolean letterReview = letterModel != null;
-        File reviewDirectory = letterReview ? letterModel : utterance.canReviewNumbers()
-            ? VoiceOptions.numberReviewModel(service, modelDirectory, language) : null;
+        String reviewLanguage = letterReview ? VoiceEngine.X_ASR : VoiceOptions.numberReviewLanguage(language);
+        File reviewDirectory = letterModel;
+        if (!letterReview && utterance.canReviewNumbers()
+                && VoiceEngine.supportsNumberReview(reviewLanguage, samples.length)) {
+            reviewDirectory = VoiceOptions.numberReviewModel(service, modelDirectory, language);
+        }
         if (reviewDirectory == null || !showPanel()) {
             format.run();
             return;
         }
         changing = true;
-        panel.waiting(letterReview ? t("正在复听下标", "Checking the subscript…")
+        panel.waiting(letterReview ? t("正在复听算式", "Checking the formula…")
             : t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
         File multiplierModel = !letterReview && utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
         java.util.function.Function<String, DictationEditor.Draft> review = letterReview
             ? utterance::withLetterScriptReview : utterance::withNumberReview;
-        runtime.reviewNumber(reviewDirectory, letterReview ? VoiceEngine.X_ASR : VoiceOptions.numberReviewLanguage(language),
+        runtime.reviewNumber(reviewDirectory, reviewLanguage,
             samples, multiplierModel, !letterReview && utterance.canReviewWithShorterTail(),
             heard -> review.apply(heard).reheardFormula(), heard -> main.post(() -> {
             if (draft != utterance) return;
@@ -666,8 +674,10 @@ public final class InlineVoice {
                 close();
                 return;
             }
-            if (personalEditor(editorInfo)) draft = review.apply(heard);
+            boolean reviewAllowed = personalEditor(editorInfo) && !PrivacyControls.INSTANCE.getEnabled();
+            if (reviewAllowed) draft = review.apply(heard);
             if (draft.reheardFormula()) previewTerm(0);
+            else if (reviewAllowed && letterReview && utterance.canReviewNumbers()) reviewFormula(samples, false, format);
             else format.run();
         }));
     }
@@ -704,7 +714,7 @@ public final class InlineVoice {
         state = State.REVIEW;
         String change = draft.suggestions().get(index).label();
         String title = draft.numberSuggestion ? t("核对数字", "Review number")
-            : draft.letterSuggestion ? t("核对下标", "Review subscript")
+            : draft.letterSuggestion ? t("核对算式", "Review formula")
             : draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
         String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number")
             : draft.letterSuggestion ? t("保留原稿", "Keep original") : t("下一条", "Next");

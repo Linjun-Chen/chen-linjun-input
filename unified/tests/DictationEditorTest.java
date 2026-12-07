@@ -28,6 +28,7 @@ public final class DictationEditorTest {
         letterScriptReview();
         coefficientAndBracketReview();
         algebraOperandReview();
+        reheardAlgebra();
         reheardLetterIndex();
         formulaHeadings();
         formulaNotes();
@@ -509,6 +510,48 @@ public final class DictationEditorTest {
             DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
             same("preserve the supported or out-of-scope reading", sample[1], draft.formatted);
             same("avoid suggesting out-of-scope case changes", false, draft.formulaSuggestion);
+        }
+    }
+
+    private static void reheardAlgebra() {
+        String raw = "F lowercase b plus seven equals eleven.";
+        DictationEditor.Draft coefficient = DictationEditor.draft(raw, null, "", true);
+        String number = "For lowercase b plus seven equals eleven.";
+        DictationEditor.Draft heard = coefficient.withLetterScriptReview(number);
+        same("review the coefficient only after the second reading", true, heard.letterSuggestion);
+        same("review stays off in direct mode", false, DictationEditor.draft(raw, null, "", false).canReviewLetterScript());
+        same("decline keeps the first draft", coefficient.formatted, heard.withAcceptedTerms(new BitSet()));
+        same("accept the confirmed English coefficient", "4b+7=11", accept(heard, 0));
+        same("preserve the exact recording transcript", raw, heard.raw);
+        same("numeric model can confirm a clear coefficient", "4b+7=11",
+            accept(coefficient.withNumberReview("Four lowercase b plus seven equals eleven."), 0));
+        for (String alternate : new String[] {"F lowercase b plus seven equals eleven.",
+                "Four uppercase b plus seven equals eleven.", "Four lowercase d plus seven equals eleven.",
+                "Four lowercase b minus seven equals eleven.", "For lowercase b plus seven equals twelve."}) {
+            same("other operands, syntax, and case must agree", coefficient, coefficient.withLetterScriptReview(alternate));
+        }
+
+        DictationEditor.Draft mandarin = DictationEditor.draft("无小写字母V加四大写字母W等于13。", null, "", true);
+        same("a Mandarin coefficient remains a suggestion", true, mandarin.canReviewLetterScript());
+        same("accept only with both other terms intact", "5v+4W=13",
+            accept(mandarin.withLetterScriptReview("五小写字母 V 加四大写字母 W 等于十三。"), 0));
+        same("a different Mandarin variable does not confirm the coefficient", mandarin,
+            mandarin.withLetterScriptReview("五小写字母 U 加四大写字母 W 等于十三。"));
+
+        DictationEditor.Draft numerator = DictationEditor.draft(
+            "N divided by opening parenthesis 3 x closing parenthesis equals 1.", null, "", true);
+        same("number review can check the numerator", true, numerator.canReviewNumbers());
+        same("a complete alternate division can be confirmed", "9÷(3x)=1", accept(numerator.withNumberReview(
+            "Nine divided by opening parenthesis three x closing parenthesis equals one."), 0));
+        same("an unbalanced denominator does not confirm the numerator", numerator, numerator.withNumberReview(
+            "Nine divided by opening parenthesis three x equals one."));
+        same("different denominator coefficients do not confirm the numerator", numerator, numerator.withNumberReview(
+            "Nine divided by opening parenthesis two x closing parenthesis equals one."));
+        for (String prose : new String[] {"F lowercase letter b comes next.", "无小写字母也可以提交。",
+                "N divided by a large divisor.", "Copy verbatim: F lowercase b plus one equals five."}) {
+            DictationEditor.Draft normal = DictationEditor.draft(prose, null, "", true);
+            same("do not rehear prose as algebra", false, normal.canReviewLetterScript());
+            same("do not apply the algebra number correction to prose", normal, normal.withNumberReview(number));
         }
     }
 

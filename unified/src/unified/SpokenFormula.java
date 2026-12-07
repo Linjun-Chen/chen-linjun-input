@@ -215,6 +215,11 @@ final class SpokenFormula {
     private static final String EXPLICIT_COEFFICIENT_CASE = "[ \\t]+(?=" + LATIN_CASE_CUE + "[A-Za-z]" + LATIN_END + ")";
     private static final Pattern ABBREVIATED_COEFFICIENT = Pattern.compile(
         "^f" + EXPLICIT_COEFFICIENT_CASE, Pattern.CASE_INSENSITIVE);
+    private static final Pattern MANDARIN_COEFFICIENT_HOMOPHONE = Pattern.compile(
+        "^[轻輕无無][ \\t　]*(?=[小大][写寫]" + LETTER_INTRO + CHINESE_LETTER_LABEL
+        + "[A-Za-z]" + LATIN_END + ")");
+    private static final Pattern MISHEARD_NUMERATOR = Pattern.compile(
+        "^n[ \\t]+(?=divided[ \\t]+by\\b)", Pattern.CASE_INSENSITIVE);
     private static final Map<String, String> MANDARIN_LETTER_NAMES = mandarinLetterNames();
     private static final Pattern NAMED_MANDARIN_LETTER = Pattern.compile(
         "([小大][写寫]" + LETTER_INTRO + CHINESE_LETTER_LABEL + ")("
@@ -656,11 +661,16 @@ final class SpokenFormula {
         return equality.matches() && (equality.group(2) != null || equality.group(3) != null) ? rendered : null;
     }
 
-    static boolean canRecheckLetterIndex(String raw) {
-        return unresolvedLetterIndex(raw.trim()) != null;
+    static boolean canRecheckSpokenLetters(String raw) {
+        return unresolvedLetterIndex(raw.trim()) != null || reviewAlgebraCoefficient(raw) != null;
     }
 
-    static VoicePhraseHints.Change recheckedLetterIndex(String raw, String formatted, String spoken) {
+    static VoicePhraseHints.Change recheckedSpokenLetters(String raw, String formatted, String spoken) {
+        String coefficient = reviewAlgebraCoefficient(raw);
+        if (coefficient != null) {
+            String hearing = HOMOPHONE_COEFFICIENT.matcher(spoken.trim()).replaceAll("$1four ");
+            return confirmAlgebra(formatted, coefficient, hearing);
+        }
         Matcher original = unresolvedLetterIndex(raw.trim());
         if (original == null) return null;
         String reading = spoken.trim();
@@ -688,7 +698,7 @@ final class SpokenFormula {
     }
 
     static boolean canRecheckNumber(String raw, String formatted) {
-        if (reviewAbbreviatedCoefficient(raw) != null) return true;
+        if (reviewAlgebraCoefficient(raw) != null || reviewAlgebraNumerator(raw) != null) return true;
         if (englishPowerReview(raw, formatted) != null || englishNumberReview(raw, formatted) != null) return true;
         // The Mandarin place-value fallback is broad. English formulas use only the
         // narrower check above, so already formatted numbers do not trigger a second decode.
@@ -714,11 +724,9 @@ final class SpokenFormula {
     /** Compares two readings of one utterance and proposes the span containing changed operands. */
     static VoicePhraseHints.Change recheckedNumber(String raw, String formatted, String spoken) {
         String original = spoken.trim();
-        String coefficient = reviewAbbreviatedCoefficient(raw);
-        if (coefficient != null) {
-            return coefficient.equals(reviewEquation(original))
-                ? new VoicePhraseHints.Change(0, formatted.length(), formatted, coefficient) : null;
-        }
+        String algebra = reviewAlgebraCoefficient(raw);
+        if (algebra == null) algebra = reviewAlgebraNumerator(raw);
+        if (algebra != null) return confirmAlgebra(formatted, algebra, original);
         EnglishPowerReview power = englishPowerReview(raw, formatted);
         if (power != null) return power.confirm(formatted, original);
         EnglishNumberReview english = englishNumberReview(raw, formatted);
@@ -1009,12 +1017,30 @@ final class SpokenFormula {
         return null;
     }
 
-    private static String reviewAbbreviatedCoefficient(String raw) {
+    private static String reviewAlgebraCoefficient(String raw) {
         if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
-        Matcher suspect = ABBREVIATED_COEFFICIENT.matcher(raw.trim());
-        // F could be an intentional letter. Require a complete second reading
-        // with the same remaining variables, operators, and operands.
-        return suspect.find() ? algebraReading(suspect.replaceFirst("four ")) : null;
+        String original = raw.trim();
+        Matcher english = ABBREVIATED_COEFFICIENT.matcher(original);
+        if (english.find()) return algebraReading(english.replaceFirst("four "));
+        Matcher mandarin = MANDARIN_COEFFICIENT_HOMOPHONE.matcher(original);
+        if (!mandarin.find()) return null;
+        char first = original.charAt(0);
+        String number = first == '轻' || first == '輕' ? "七" : "五";
+        return algebraReading(mandarin.replaceFirst(number));
+    }
+
+    private static String reviewAlgebraNumerator(String raw) {
+        if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
+        Matcher numerator = MISHEARD_NUMERATOR.matcher(raw.trim());
+        return numerator.find() ? algebraReading(numerator.replaceFirst("nine ")) : null;
+    }
+
+    private static VoicePhraseHints.Change confirmAlgebra(String formatted, String expected, String spoken) {
+        String hearing = PAUSED_CASE_COEFFICIENT.matcher(spoken.trim()).replaceAll("$1 ");
+        // A letter can be intentional. Require both readings to agree on the
+        // entire expression after allowing for the suspected coefficient or numerator.
+        return expected.equals(reviewEquation(hearing))
+            ? new VoicePhraseHints.Change(0, formatted.length(), formatted, expected) : null;
     }
 
     private static String algebraReading(String spoken) {

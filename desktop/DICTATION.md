@@ -24,6 +24,8 @@
 
 如果原稿把系数和「大写字母」拆开，例如「八、大写字母优减九等于七」，点「整理」后可以核对 `8U−9=7`，再点「采用公式」。说「小写字母艾克斯的平方」也可以核对 `x²`。 [安卓和 Windows 用法](../unified/BETA-174.md)
 
+有时英语系数 four 会听成 F，分子 nine 会听成 N。点「整理」可以复听短算式，核对后点「采用公式」。经常说带字母的算式时，可以从「添加语音包」导入中英混说包，再切回常用的普通话或英语模式。 [口述算式示例](../unified/BETA-175.md)
+
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
 口述「小写 X 的小写 N 次方」或「大写 A 下标小写 I」，点「整理」可得到 `xⁿ` 或 `Aᵢ`。如果原稿里的大小写有歧义，整理可能给出小写写法，核对后再点「采用公式」。 [字母上下标和手机按键](../unified/BETA-143.md)
@@ -105,6 +107,8 @@ In a supported editor, press **Ctrl+Alt+R** to record and press it again for a r
 Speak both parentheses around a function’s argument. Say “cosine open parenthesis zero close parenthesis equals one” and choose **Format** for `cos(0)=1`. You can also say “natural log open parenthesis one close parenthesis equals zero”. [Dictate functions on Android and Windows](../unified/BETA-158.md#english)
 
 In Mandarin mode, say 「得平方」 to add an exponent after a number already in the editor. Choose **Format** for `²` and insert it at the caret. For a whole equation in English, “two squared equals four” formats as `2²=4`.
+
+If the draft shows F for “four” or N for “nine” in a short equation, choose **Format** to check the recording again. Review the proposed equation before choosing **Apply formula**. For algebra with letter names, add the Chinese + English speech pack and switch back to your usual recognition mode. [More dictation examples](../unified/BETA-175.md#english)
 
 “The cube root of eight equals two” formats as `∛8=2`. In Mandarin mode, say 「九的平方根等于三」 for `√9=3` or 「八的立方根等于二」 for `∛8=2`. Speak both parentheses to group a fraction or arithmetic under the root. [Math input on Android and Windows](../unified/BETA-170.md#english)
 

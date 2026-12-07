@@ -225,6 +225,17 @@ class DictationFormatterSessionTest(unittest.TestCase):
         rehear.assert_not_called()
 
     @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
+    def test_rechecks_a_coefficient_with_numeric_model_when_mixed_model_disagrees(self):
+        formatter = TranscriptFormatter()
+        self.addCleanup(formatter.close)
+        raw = "F lowercase b plus seven equals eleven."
+        mixed = Mock(return_value="Four uppercase b plus seven equals eleven.")
+        number = Mock(return_value="Four lowercase b plus seven equals eleven.")
+        self.assertEqual(formatter.preview(raw, rehear=number, rehear_letter=mixed), (raw, "4b+7=11"))
+        mixed.assert_called_once_with()
+        number.assert_called_once_with()
+
+    @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
     def test_reviews_each_effective_term_separately_from_the_original(self):
         formatter = TranscriptFormatter()
         self.addCleanup(formatter.close)
