@@ -13,7 +13,7 @@ from dictation_probe import RATE, TranscriptFormatter, decode, decode_window, nu
 
 class DictationWindowsTest(unittest.TestCase):
     def test_drops_only_a_decoder_generated_standalone_full_stop(self):
-        samples = [204] * RATE
+        samples = [204, -204] * (RATE // 2)
         engine = Mock()
         stream = engine.create_stream.return_value
         for raw, expected in ((" . ", ""), ("<|zh|>。", ""), ("句号。", "句号。"),
@@ -21,6 +21,14 @@ class DictationWindowsTest(unittest.TestCase):
             with self.subTest(raw=raw):
                 stream.result.text = raw
                 self.assertEqual(decode_window(engine, samples, RATE), expected)
+
+    def test_drops_flat_pcm_even_with_a_nonzero_offset(self):
+        engine = Mock()
+        for level in (-32768, -1000, 0, 1200, 32767):
+            with self.subTest(level=level):
+                self.assertEqual(decode_window(engine, [level] * RATE, RATE), "")
+        self.assertEqual(decode_window(engine, [600, 599, 601, 600] * (RATE // 4), RATE), "")
+        engine.create_stream.assert_not_called()
 
     def test_prefers_a_phrase_pause_and_keeps_a_decodable_tail(self):
         samples = array("h", [1700]) * (30 * RATE)

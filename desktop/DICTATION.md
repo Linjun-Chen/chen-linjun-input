@@ -12,7 +12,7 @@
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh
 ```
 
-在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变成 `²`。在笔记里可以说「公式是三的平方等于九」，整理成「公式是 3²=9」。不超过 18 秒的普通话算式可在本地复听。出现数字复核建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-109.md)
+在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变成 `²`。在笔记里可以说「公式是三的平方等于九」，整理成「公式是 3²=9」。不超过 18 秒的普通话算式可在本地复听。出现数字复核建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。空录音或读取失败时，窗口保留已有稿件和待确认的建议。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-109.md)
 
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
@@ -70,7 +70,7 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 2. Extract the offline speech pack and locate the folder containing `model.int8.onnx` and `tokens.txt`. [Download the speech packs](../README.en.md#add-offline-packs)
 3. Right-click `desktop/Start-Dictation.ps1`, choose **Run with PowerShell**, and select the extracted model folder. You can also run the first command above with your model path. The first run uses `uv` to prepare Python 3.12 and its dependencies. Use `-Offline` once those are cached. Wait until **Offline model ready** appears.
 
-In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
+In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. An empty take or a read failure keeps your current draft and pending suggestions. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
 
 Say “lowercase X to the power of lowercase N” or “capital A subscript lowercase I”, then choose **Format** for `xⁿ` or `Aᵢ`. If the draft leaves the case ambiguous, check the suggested formula before choosing **Apply formula**. [Letter scripts and Android keystrokes](../unified/BETA-143.md#english)
 

@@ -12,13 +12,14 @@ public final class SpeechCaptureBufferTest {
         tapStopPreservesQuietTail();
         automaticPauseUsesItsOriginalBoundary();
         cancelAndSilenceDoNotTranscribe();
+        flatInputWithAnOffsetDoesNotTranscribe();
         manualLimitPreservesCapturedFrames();
         recoveryKeepsTheOriginalPcm();
         recoverySkipsEmptyCancelledAndAcceptedTakes();
         automaticTimeoutRecoversQuietSpeech();
         numberReviewKeepsPaddingAndOriginalAudio();
         numberReviewLeavesShortTailsAndSilenceAlone();
-        System.out.println("Ten capture-buffer scenarios passed");
+        System.out.println("Eleven capture-buffer scenarios passed");
     }
 
     private static void releasePreservesQuietTail() {
@@ -66,6 +67,27 @@ public final class SpeechCaptureBufferTest {
         var impulse = new SpeechCaptureBuffer(RATE, 24, 0);
         feed(impulse, 8, (short) 3000);
         check(impulse.finish(false, true).length == 0, "a short impulse is below the speech threshold");
+    }
+
+    private static void flatInputWithAnOffsetDoesNotTranscribe() {
+        var automatic = new SpeechCaptureBuffer(RATE, 24, 1700);
+        short[] frame = new short[FRAME];
+        Arrays.fill(frame, (short) 9000);
+        frame[0] = 8999;
+        frame[1] = 9001;
+        for (int index = 0; index < 399; index++) automatic.append(frame, frame.length);
+        check(!automatic.reachedPause(), "flat input stopped before the initial timeout");
+        automatic.append(frame, frame.length);
+        check(automatic.reachedPause(), "loud flat input missed the initial timeout");
+
+        SpeechCaptureBuffer.SpeechCheck unexpected = (pcm, length, peak) -> {
+            throw new AssertionError("flat input reached the speech detector");
+        };
+        check(automatic.finish(false, false, unexpected).length == 0, "flat input reached the decoder");
+        var manual = new SpeechCaptureBuffer(RATE, 24, 0);
+        feed(manual, 20, Short.MIN_VALUE);
+        check(!manual.reachedPause(), "manual input has no automatic timeout");
+        check(manual.finish(false, true, unexpected).length == 0, "clipped fixed level reached the decoder");
     }
 
     private static void manualLimitPreservesCapturedFrames() {

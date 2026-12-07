@@ -11,6 +11,8 @@ final class SpeechCaptureBuffer {
     private final int minimumSpeech;
     private final int automaticPadding;
     private int size;
+    private int minimumSample = Short.MAX_VALUE;
+    private int maximumSample = Short.MIN_VALUE;
     private int speechSamples;
     private int lastLoud;
     private double peakRms;
@@ -40,7 +42,10 @@ final class SpeechCaptureBuffer {
     double append(short[] frame, int length) {
         double square = 0;
         for (int index = 0; index < length; index++) {
-            float sample = frame[index] / 32768.0f;
+            int value = frame[index];
+            minimumSample = Math.min(minimumSample, value);
+            maximumSample = Math.max(maximumSample, value);
+            float sample = value / 32768.0f;
             audio[size + index] = sample;
             square += sample * sample;
         }
@@ -57,7 +62,8 @@ final class SpeechCaptureBuffer {
     }
 
     boolean reachedPause() {
-        return endPause > 0 && (speechSamples >= minimumSpeech ? size - lastLoud >= endPause : size >= waitForSpeech);
+        return endPause > 0 && (speechSamples >= minimumSpeech && hasChangingSamples()
+            ? size - lastLoud >= endPause : size >= waitForSpeech);
     }
 
     float[] finish(boolean cancelled, boolean userStopped) {
@@ -65,7 +71,7 @@ final class SpeechCaptureBuffer {
     }
 
     float[] finish(boolean cancelled, boolean userStopped, SpeechCheck quietSpeech) {
-        if (cancelled || size == 0) return new float[0];
+        if (cancelled || size == 0 || !hasChangingSamples()) return new float[0];
         if (speechSamples < minimumSpeech) {
             if (quietSpeech == null || !quietSpeech.containsSpeech(audio, size, peakRms)) {
                 return new float[0];
@@ -75,6 +81,11 @@ final class SpeechCaptureBuffer {
         // In manual mode the end of the recording also sets the end of the utterance.
         int end = userStopped || endPause == 0 ? size : Math.min(size, lastLoud + automaticPadding);
         return Arrays.copyOf(audio, end);
+    }
+
+    private boolean hasChangingSamples() {
+        // A stuck input can have a strong DC offset and two quantization steps of jitter.
+        return maximumSample - minimumSample > 2;
     }
 
     /** Shortens a long quiet tail for a second reading without changing the original audio. */

@@ -324,12 +324,14 @@ class DictationWindow:
         return raw, (*reviews, letter)
 
     def draft(self, transcription):
-        self.original, self.rehear = transcription
-        raw = self.original
+        raw, rehear = transcription
+        if not raw.strip():
+            self.status.set(self.t("这段录音中没有可识别的语音", "No speech detected"))
+            return
+        self.original, self.rehear = raw, rehear
         self.set_text(raw)
         self.editor.edit_reset()
-        self.status.set(self.t("已显示原稿", "Raw draft ready") if raw
-                        else self.t("这段录音中没有可识别的语音", "No speech detected"))
+        self.status.set(self.t("已显示原稿", "Raw draft ready"))
 
     def choose_file(self):
         value = filedialog.askopenfilename(parent=self.root, filetypes=[("PCM WAV", "*.wav")])
@@ -337,7 +339,6 @@ class DictationWindow:
             self.open_file(Path(value))
 
     def open_file(self, path):
-        self.rehear = None
         self.submit(self.t("正在识别文件", "Transcribing the file"),
                     lambda: self.transcribe(recording(path)), self.draft)
 
@@ -348,7 +349,6 @@ class DictationWindow:
             self.update_controls()
             return
 
-        self.rehear = None
         stop = self.stop = Event()
 
         def recognize_capture():
