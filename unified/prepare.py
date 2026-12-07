@@ -2220,6 +2220,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
                      "suishen_inline_mixed.lua", "suishen_numeric_mixed.lua",
                      "suishen_sentence_alternatives.lua", "suishen_exact_pinyin_sentence.lua",
                      "suishen_complete_sentence_alternatives.lua", "suishen_complete_pinyin_words.lua",
+                     "suishen_mixed_pinyin_words.lua",
                      "suishen_initials_sentences.lua",
                      "suishen_english_spelling.lua", "english_spelling.tsv",
                      "english_prefix.tsv"):
@@ -2261,6 +2262,7 @@ def write_input_overlays(profile, english, expanded_profile, bundled_mixed):
     - lua_filter@*suishen_exact_pinyin_sentence
     - lua_filter@*suishen_complete_sentence_alternatives
     - lua_filter@*suishen_complete_pinyin_words
+    - lua_filter@*suishen_mixed_pinyin_words
   suishen_mixed:
     dictionary: ""
     user_dict: suishen_mixed

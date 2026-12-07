@@ -190,7 +190,7 @@ final class SpokenFormula {
         "(?:(capital|uppercase|lowercase)[ \\t]+|([大小][写寫])[ \\t　]*)?("
         + String.join("|", GREEK_NAMES.keySet()) + ")(?![A-Za-z0-9_])", Pattern.CASE_INSENSITIVE);
     private static final Pattern GREEK_FORMULA_CUE =
-        Pattern.compile("[0-9" + SUPERSCRIPTS + SUBSCRIPTS + POWER_GLYPHS + INDEX_GLYPHS + "=≈≠≥≤<>√!]");
+        Pattern.compile("[0-9" + SUPERSCRIPTS + SUBSCRIPTS + POWER_GLYPHS + INDEX_GLYPHS + "=≈≠≥≤<>√∛!]");
     private static final String UNIT_END = "(?![\\p{IsLatin}0-9_])";
     private static final Map<String, String> UNIT_NAMES = unitNames();
     private static final String UNIT_SYMBOLS = String.join("|", new LinkedHashSet<>(UNIT_NAMES.values()));
@@ -221,8 +221,10 @@ final class SpokenFormula {
     private static final Pattern FACTORIAL_OPERAND = Pattern.compile("[0-9]+|[A-Za-zΑ-Ωα-ω]");
     private static final Pattern NEGATIVE = Pattern.compile("负|負|negative(?![A-Za-z])|[−-]", Pattern.CASE_INSENSITIVE);
     private static final Pattern RADICAL = Pattern.compile("根[号號](?:[ \\t　]*下的?)?"
-        + "|(?:the[ \\t]+)?square[ \\t]+root[ \\t]+of(?![A-Za-z])|√",
+        + "|(?:the[ \\t]+)?(square|cube)[ \\t]+root[ \\t]+of(?![A-Za-z])|[√∛]",
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern POSTFIX_RADICAL =
+        Pattern.compile("(?:[" + POWER_PREFIX + "][ \\t　]*)?(平|立)方根");
     private static final String ENGLISH_TO_THE = "to" + ENGLISH_SPACE + "the" + ENGLISH_SPACE;
     private static final String ENGLISH_POWER_PREFIX = "(?:raised" + ENGLISH_SPACE + ")?" + ENGLISH_TO_THE;
     private static final Pattern MISHEARD_RAISED =
@@ -391,6 +393,7 @@ final class SpokenFormula {
     private final boolean inferBrackets;
     private int at;
     private boolean hasMath;
+    private boolean hasPostfixRadical;
     private boolean spokenGreek;
     private boolean hasVariable;
     private boolean hasUnits;
@@ -2322,6 +2325,8 @@ final class SpokenFormula {
         }
         if (inferGrouping && !proposedGrouping) return null;
         if (equalityChain && hasVariable) return null;
+        // A phrase like “二的平方根” can be ordinary prose. Require an explicit comparison.
+        if (allowComparison && comparison == 0 && hasPostfixRadical) return null;
         String rendered = result.toString();
         if (comparison != 0 && hasUnits) {
             // A bare numerical side leaves the scope of a comparison with units unclear.
@@ -2350,7 +2355,7 @@ final class SpokenFormula {
 
     private Operand operand(boolean readSimpleFraction) {
         boolean negative = take(NEGATIVE) != null;
-        boolean radical = take(RADICAL) != null;
+        Matcher radicalPrefix = take(RADICAL);
         Matcher function = take(FUNCTION);
         boolean grouped = take(OPEN) != null || function == null && inferBrackets && take(BARE_BRACKET) != null;
         if (function != null && !grouped) return null;
@@ -2441,9 +2446,16 @@ final class SpokenFormula {
             base = (fraction ? "(" + base + ")" : base) + writtenSubscript.group();
             fraction = false;
         }
-        boolean mayHaveUnit = quantity && !radical && subscript == null && writtenSubscript == null;
+        boolean mayHaveUnit = quantity && radicalPrefix == null && subscript == null && writtenSubscript == null;
         // Read a unit such as “平方厘米” before interpreting “平方” as the value's power.
         String unit = mayHaveUnit ? unitExpression() : null;
+        Matcher radicalSuffix = unit == null ? take(POSTFIX_RADICAL) : null;
+        if (radicalSuffix != null) {
+            // Explicit parentheses can make the scope of a signed or fractional operand clear.
+            if (radicalPrefix != null || negative || fraction || mixedFraction || percent) return null;
+            hasPostfixRadical = true;
+        }
+        boolean radical = radicalPrefix != null || radicalSuffix != null;
         Matcher power = unit == null ? take(POWER) : null;
         if (power != null) {
             // A sign or radical combined with a power needs explicit grouping from the speaker.
@@ -2481,7 +2493,12 @@ final class SpokenFormula {
             base = (fraction && power == null ? "(" + base + ")" : base) + " " + unit;
             fraction = false;
         }
-        if (radical) base = "√" + ((grouped && function == null) || base.length() == 1 ? base : "(" + base + ")");
+        if (radical) {
+            boolean cube = radicalSuffix != null ? radicalSuffix.group(1).equals("立")
+                : radicalPrefix.group().equals("∛") || "cube".equalsIgnoreCase(radicalPrefix.group(1));
+            base = (cube ? "∛" : "√") + ((grouped && function == null) || base.length() == 1
+                ? base : "(" + base + ")");
+        }
         return new Operand(negative ? "−" + base : base, fraction && !radical && power == null);
     }
 
