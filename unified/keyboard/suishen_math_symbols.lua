@@ -77,6 +77,12 @@ local number_codes = {
         },
         ratios = {baifenzhi = "%", qianfenzhi = "‰"},
         open_group = "zuokuohao", close_group = "youkuohao",
+        functions = {
+            zhengxian = "sin", yuxian = "cos", zhengqie = "tan",
+            fanzhengxian = "arcsin", fanyuxian = "arccos", fanzhengqie = "arctan",
+            ziranduishu = "ln", changyongduishu = "lg", jueduizhi = "abs",
+        },
+        factorial = "jiecheng",
         postfix_roots = {depingfanggen = "√", delifanggen = "∛"},
         operators = {
             jia = "+", jian = "−", chengyi = "×", chuyi = "÷", dengyu = "=",
@@ -95,6 +101,12 @@ local number_codes = {
         },
         ratios = {bdffvi = "%", qmffvi = "‰"},
         open_group = "zokohc", close_group = "yzkohc",
+        functions = {
+            vgxm = "sin", yuxm = "cos", vgqp = "tan",
+            fjvgxm = "arcsin", fjyuxm = "arccos", fjvgqp = "arctan",
+            zirjdvuu = "ln", ihysdvuu = "lg", jtdvvi = "abs",
+        },
+        factorial = "jpig",
         postfix_roots = {depkfhgf = "√", delifhgf = "∛"},
         operators = {
             jx = "+", jm = "−", igyi = "×", iuyi = "÷", dgyu = "=",
@@ -117,6 +129,12 @@ local function token_table(values)
     for code in pairs(values) do width = math.max(width, #code) end
     return {values = values, width = width}
 end
+
+local compact_functions = token_table({
+    ["sin'"] = "sin", ["cos'"] = "cos", ["tan'"] = "tan",
+    ["arcsin'"] = "arcsin", ["arccos'"] = "arccos", ["arctan'"] = "arctan",
+    ["ln'"] = "ln", ["lg'"] = "lg", ["abs'"] = "abs",
+})
 
 local function token(code, position, dictionary)
     for last = math.min(#code, position + dictionary.width - 1), position, -1 do
@@ -186,6 +204,8 @@ for schema, spelling in pairs(number_codes) do
     spelling.script_codes = token_table(endings)
     spelling.operator_codes = token_table(spelling.operators)
     spelling.named_codes = token_table(spelling.named_operands)
+    spelling.function_codes = token_table(spelling.functions)
+    spelling.factorial_codes = token_table({[spelling.factorial] = true, ["de" .. spelling.factorial] = true})
     spelling.sign_codes = token_table({fu = "−", [spelling.plus_minus] = "±", [spelling.explicit_plus_minus] = "±"})
 end
 
@@ -263,16 +283,38 @@ local function read_group(code, position, spelling, depth)
     end
 end
 
-local function read_atom(code, position, spelling, depth)
-    if starts_with(code, position, spelling.open_group) then
-        local value, after = read_group(code, position, spelling, depth)
-        return value, after, "group"
-    end
+local function read_simple_atom(code, position, spelling)
     local value, after = token(code, position, spelling.named_codes)
     if value then return value, after end
     value, after = read_number(code, position, spelling)
     if value then return value, after, "number" end
     return code:sub(position, position):match("^[A-Za-z]$"), position + 1
+end
+
+local function render_function(name, group)
+    if name == "abs" then return "|" .. group:sub(2, -2) .. "|" end
+    return name .. group
+end
+
+local function read_atom(code, position, spelling, depth)
+    if starts_with(code, position, spelling.open_group) then
+        local value, after = read_group(code, position, spelling, depth)
+        return value, after, "group"
+    end
+
+    local name, argument = token(code, position, compact_functions)
+    if name then
+        local value, after = read_simple_atom(code, argument, spelling)
+        if value then return render_function(name, "(" .. value .. ")"), after, "compact_function" end
+        return
+    end
+    name, argument = token(code, position, spelling.function_codes)
+    if name and starts_with(code, argument, spelling.open_group) then
+        local group, after = read_group(code, argument, spelling, depth)
+        if group then return render_function(name, group), after, "function" end
+        return
+    end
+    return read_simple_atom(code, position, spelling)
 end
 
 local function read_operand(code, position, spelling, depth)
@@ -292,6 +334,12 @@ local function read_operand(code, position, spelling, depth)
     if root then position = position + #spelling.root end
     local value, next_position, kind = read_atom(code, position, spelling, depth)
     if not value then return end
+    -- An ungrouped function argument may have its own powers or factorials.
+    -- Require explicit brackets before attaching any postfix notation to the result.
+    if kind == "compact_function" then
+        if not root then return sign .. value, next_position, kind end
+        return
+    end
     if root then return sign .. "√" .. value, next_position, "root" end
     if starts_with(code, next_position, spelling.fraction) then
         local numerator_start = next_position + #spelling.fraction
@@ -308,6 +356,11 @@ local function read_operand(code, position, spelling, depth)
         if sign ~= "" then value = "(" .. sign .. value .. ")" end
         return radical .. value, root_end, "root"
     end
+    local factorial, factorial_end = token(code, next_position, spelling.factorial_codes)
+    if factorial then
+        if sign ~= "" or kind == "function" or value:find(".", 1, true) and kind == "number" then return end
+        return value .. "!", factorial_end, "factorial"
+    end
     local script, after = token(code, next_position, spelling.script_codes)
     if script then
         if sign ~= "" then return end
@@ -318,7 +371,8 @@ local function read_operand(code, position, spelling, depth)
         end
         return value .. script, after, "script"
     end
-    local explicit = kind == "group" and "group" or (kind == "number" and sign == "±" and "signed" or nil)
+    local explicit = (kind == "group" or kind == "function") and kind
+        or (kind == "number" and sign == "±" and "signed" or nil)
     return sign .. value, next_position, explicit
 end
 
@@ -354,6 +408,10 @@ end
 local function typed_formula(code, spelling)
     if #code < 4 or #code > 96 or not code:match("^[A-Za-z][A-Za-z']*[A-Za-z]$") or code:find("''", 1, true) then
         return
+    end
+    if code:find("'", 1, true) then
+        local expression, _, explicit = read_expression(code, 1, spelling, 0)
+        if expression then return expression, explicit end
     end
     local expression, _, explicit = read_expression(code:gsub("'", ""), 1, spelling, 0)
     -- A single letter on each side can also be Pinyin initials (xfenzhiy, 兴奋之余).
