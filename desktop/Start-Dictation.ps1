@@ -9,10 +9,18 @@ param(
     [string]$NumberReviewDirectory,
     [string]$ReviewSpeechModelDirectory,
     [string]$MandarinReviewDirectory,
+    [ValidatePattern('^(?:[A-Z]|F(?:[1-9]|1[01]))$')]
+    [string]$RecordKey = 'R',
+    [ValidatePattern('^(?:[A-Z]|F(?:[1-9]|1[01]))$')]
+    [string]$InsertKey = 'D',
     [switch]$Offline
 )
 
 $ErrorActionPreference = 'Stop'
+
+if ($RecordKey -eq $InsertKey) {
+    throw 'Recording and insertion need different keys.'
+}
 
 if (-not $ModelDirectory) {
     Add-Type -AssemblyName System.Windows.Forms
@@ -59,7 +67,7 @@ if ($Offline) {
 }
 $arguments += @('python', (Join-Path $PSScriptRoot 'dictation_window.py'),
     '--model-dir', $folder.FullName, '--model', $model, '--language', $Language,
-    '--record-shortcut', '--insert-shortcut')
+    '--record-shortcut', '--insert-shortcut', '--record-key', $RecordKey, '--insert-key', $InsertKey)
 if ($UiLanguage) {
     $arguments += @('--ui-language', $UiLanguage)
 }

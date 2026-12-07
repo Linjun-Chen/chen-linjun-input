@@ -16,6 +16,8 @@
 
 函数的参数要读出「左括号」和「右括号」。例如说「余弦左括号零右括号等于一」，点「整理」得到 `cos(0)=1`。也可以说「自然对数左括号一右括号等于零」。 [手机和 Windows 口述函数](../unified/BETA-158.md)
 
+如果底数已经写好，可以单独口述「得平方」。点「整理」得到 `²`，插入到数字或字母后面即可。整条算式可以直接说「二的平方等于四」，整理成 `2²=4`。
+
 点「整理」后，如果看到术语建议，可从下拉框选中一条，再点「采用此术语」。例如核对 `gle drive → Google Drive` 后再采用。每点一次采用一条，可继续核对剩下的建议。「换回原稿」可恢复听写原文。
 
 口述「小写 X 的小写 N 次方」或「大写 A 下标小写 I」，点「整理」可得到 `xⁿ` 或 `Aᵢ`。如果原稿里的大小写有歧义，整理可能给出小写写法，核对后再点「采用公式」。 [字母上下标和手机按键](../unified/BETA-143.md)
@@ -33,6 +35,12 @@
 「一又三分之一」整理为 `(1+1/3)`。说「二加三的和分之七」时，可以核对建议里的 `7/(2+3)`，再点「采用公式」。也可以说「六加二的和加四加五的和等于十七」，再核对建议里的 `(6+2)+(4+5)=17`。可以说出「左括号」和「右括号」来明确范围。 两组分数各自说出「的和」，可以保留外层相除的括号。 [口述公式示例](../unified/BETA-122.md)
 
 核对稿件后，在目标编辑框把光标放到要插入的位置，按 **Ctrl+Alt+D**。录音和插入快捷键分别由 `--record-shortcut` 和 `--insert-shortcut` 开启，听写窗口需保持运行。支持滚动且能容纳稿件的原生 Edit 和 RichEdit 可在光标处接收 Unicode 公式文本，并支持编辑框自己的撤销。浏览器、窄输入框或稿件超出字数限制时，可点「复制」再粘贴。 [Windows 编辑框插入接口](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [编辑框截断机制](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
+
+如果快捷键当前不可用，关闭听写窗口，用下方命令启动。这里把录音改成 **Ctrl+Alt+F9**，插入仍用 **Ctrl+Alt+D**。也可以加 `-InsertKey F10` 改插入键。两项分别选一个字母或 F1 至 F11，窗口会显示实际使用的组合。 [Windows 快捷键注册](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey)
+
+```powershell
+.\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh -RecordKey F9
+```
 
 在窗口顶部的「识别语言」切换自动、普通话或英语。点「添加语音包」，选择已解压的混说增强包，即可选「中英混说」。当前原稿和待确认的建议会保留，切换后的模式从下一段录音或 WAV 生效。重新启动时可用下面的双模型命令一次载入两个语音包的选项。窗口界面默认跟随系统语言，也可用 `-UiLanguage zh` 或 `-UiLanguage en`。
 
@@ -90,6 +98,8 @@ In a supported editor, press **Ctrl+Alt+R** to record and press it again for a r
 
 Speak both parentheses around a function’s argument. Say “cosine open parenthesis zero close parenthesis equals one” and choose **Format** for `cos(0)=1`. You can also say “natural log open parenthesis one close parenthesis equals zero”. [Dictate functions on Android and Windows](../unified/BETA-158.md#english)
 
+In Mandarin mode, say 「得平方」 to add an exponent after a number already in the editor. Choose **Format** for `²` and insert it at the caret. For a whole equation in English, “two squared equals four” formats as `2²=4`.
+
 Say “lowercase X to the power of lowercase N” or “capital A subscript lowercase I”, then choose **Format** for `xⁿ` or `Aᵢ`. If the draft leaves the case ambiguous, check the suggested formula before choosing **Apply formula**. [Letter scripts and Android keystrokes](../unified/BETA-143.md#english)
 
 In Mandarin, you can say “小写的字母 A 的下标是二” or “小写字母 X 的上标为负四”. Read the draft first, then choose **Format** for `a₂` or `x⁻⁴`. Dictate both scripts together with “大写字母 M 的下标为二，上标为四” for `M₂⁴`. [Examples and Android instructions](../unified/BETA-145.md#english)
@@ -107,6 +117,8 @@ Say “two plus two is four” and choose **Format** to get `2+2=4`. You can als
 In Mandarin, “一又三分之一” formats as `(1+1/3)`. Review the proposed `7/(2+3)` for “二加三的和分之七”, then select **Apply formula**. “六加二的和加四加五的和等于十七” can give `(6+2)+(4+5)=17`. Speak both parentheses when the grouping needs to be explicit. Name both sums with “的和” to keep their grouping when dividing one by the other. [Formula examples](../unified/BETA-122.md#english)
 
 Review the draft, place the caret in the receiving editor, and press **Ctrl+Alt+D**. Keep the dictation window running. The `--record-shortcut` and `--insert-shortcut` flags enable their respective shortcuts. Native Windows Edit and RichEdit controls that can scroll and fit the draft receive Unicode formulas and support their own undo command. Use **Copy** for browser editors or fields that cannot fit the draft. [Windows Edit control insertion](https://learn.microsoft.com/en-us/windows/win32/controls/em-replacesel) · [Windows text limits](https://learn.microsoft.com/en-us/windows/win32/controls/en-maxtext)
+
+If a shortcut is unavailable, close the dictation window and run the launch command with `-RecordKey F9` to record with **Ctrl+Alt+F9**. Add `-InsertKey F10` if you also want to change the insertion shortcut. Choose a different letter or F1 through F11 for each action. The window displays the active combinations. [Windows hotkey registration](https://learn.microsoft.com/en-us/windows/win32/api/winuser/nf-winuser-registerhotkey)
 
 Choose **Automatic**, **Mandarin**, or **English** from **Speech language**. Select **Add speech pack** and point it at the extracted mixed speech pack to enable **Chinese + English**. Switching modes preserves the draft and pending suggestions and applies to the next recording or WAV. The two-pack command below makes all modes available at launch. The interface follows the system language. Use `-UiLanguage en` or `-UiLanguage zh` to override it.
 

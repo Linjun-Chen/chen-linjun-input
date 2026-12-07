@@ -56,7 +56,8 @@ class TermReview:
 
 class DictationWindow:
     def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False,
-                 record_shortcut=False, number_review_dir=None, review_speech_model_dir=None, mandarin_review_dir=None):
+                 record_shortcut=False, number_review_dir=None, review_speech_model_dir=None, mandarin_review_dir=None,
+                 *, record_key="R", insert_key="D"):
         self.root = root
         self.chinese = chinese
         self.number_review_dir = number_review_dir
@@ -146,19 +147,22 @@ class DictationWindow:
         if insert_shortcut or record_shortcut:
             from windows_insert import DictationShortcuts
 
-            self.shortcut = DictationShortcuts(insert=insert_shortcut, record=record_shortcut)
+            self.shortcut = DictationShortcuts(insert=insert_shortcut, record=record_shortcut,
+                                               insert_key=insert_key, record_key=record_key)
         if record_shortcut:
-            tips.append(self.t("在支持的编辑框按 Ctrl+Alt+R 开始或停止录音。",
-                               "Press Ctrl+Alt+R in a supported editor to start or stop recording.")
+            record_combo = f"Ctrl+Alt+{record_key}"
+            tips.append(self.t(f"在支持的编辑框按 {record_combo} 开始或停止录音。",
+                               f"Press {record_combo} in a supported editor to start or stop recording.")
                         if self.shortcut.record_available else
-                        self.t("Ctrl+Alt+R 当前不可用。请点「开始录音」。",
-                               "Ctrl+Alt+R is unavailable. Use Record."))
+                        self.t(f"{record_combo} 当前不可用。请点「开始录音」。",
+                               f"{record_combo} is unavailable. Use Record."))
         if insert_shortcut:
-            tips.append(self.t("核对稿件后，回到编辑光标按 Ctrl+Alt+D 插入。",
-                               "Review the draft, then press Ctrl+Alt+D at the editor caret.")
+            insert_combo = f"Ctrl+Alt+{insert_key}"
+            tips.append(self.t(f"核对稿件后，回到编辑光标按 {insert_combo} 插入。",
+                               f"Review the draft, then press {insert_combo} at the editor caret.")
                         if self.shortcut.insert_available else
-                        self.t("Ctrl+Alt+D 当前不可用。请用「复制」。",
-                               "Ctrl+Alt+D is unavailable. Use Copy."))
+                        self.t(f"{insert_combo} 当前不可用。请用「复制」。",
+                               f"{insert_combo} is unavailable. Use Copy."))
         for tip in tips:
             ttk.Label(panel, text=tip, wraplength=570).pack(anchor="w", pady=(10, 0))
         ttk.Label(panel, textvariable=self.status, wraplength=420).pack(anchor="w", pady=(10, 0))
@@ -518,16 +522,30 @@ def main():
                         default="zh" if default_locale.startswith(("zh", "chinese")) else "en")
     parser.add_argument("--wav", type=Path, help="Open a 16 kHz mono PCM WAV at startup")
     parser.add_argument("--insert-shortcut", action="store_true",
-                        help="Enable Ctrl+Alt+D in supported native Windows edit controls")
+                        help="Enable the insertion shortcut in supported native Windows edit controls")
     parser.add_argument("--record-shortcut", action="store_true",
-                        help="Enable Ctrl+Alt+R to start or stop dictation from a supported Windows editor")
+                        help="Enable the shortcut to start or stop dictation from a supported Windows editor")
+    parser.add_argument("--record-key", type=str.upper, default="R", metavar="KEY",
+                        help="Key for the recording shortcut with Ctrl+Alt (A–Z or F1–F11)")
+    parser.add_argument("--insert-key", type=str.upper, default="D", metavar="KEY",
+                        help="Key for the insertion shortcut with Ctrl+Alt (A–Z or F1–F11)")
     args = parser.parse_args()
-    if (args.insert_shortcut or args.record_shortcut) and sys.platform != "win32":
-        parser.error("Dictation shortcuts require Windows")
+    if args.insert_shortcut or args.record_shortcut:
+        if sys.platform != "win32":
+            parser.error("Dictation shortcuts require Windows")
+        from windows_insert import SHORTCUT_KEYS
+
+        if args.record_shortcut and args.record_key not in SHORTCUT_KEYS:
+            parser.error("--record-key must be A–Z or F1–F11")
+        if args.insert_shortcut and args.insert_key not in SHORTCUT_KEYS:
+            parser.error("--insert-key must be A–Z or F1–F11")
+        if args.record_shortcut and args.insert_shortcut and args.record_key == args.insert_key:
+            parser.error("Recording and insertion need different keys")
     root = tk.Tk()
     DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh",
                     args.wav, args.insert_shortcut, args.record_shortcut, args.number_review_dir,
-                    args.review_speech_model_dir, args.mandarin_review_dir)
+                    args.review_speech_model_dir, args.mandarin_review_dir,
+                    record_key=args.record_key, insert_key=args.insert_key)
     root.mainloop()
 
 

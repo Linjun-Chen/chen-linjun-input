@@ -5,6 +5,7 @@ import ctypes as c
 from ctypes import wintypes as w
 from dataclasses import dataclass
 from queue import Queue, SimpleQueue
+from string import ascii_uppercase
 from threading import Thread
 
 
@@ -13,6 +14,8 @@ KERNEL = c.WinDLL("kernel32", use_last_error=True)
 MOD_ALT_CONTROL_NOREPEAT = 0x4003
 HOTKEY_ID = 1
 RECORD_HOTKEY_ID = 2
+SHORTCUT_KEYS = {letter: ord(letter) for letter in ascii_uppercase}
+SHORTCUT_KEYS.update({f"F{number}": 0x6F + number for number in range(1, 12)})
 WM_HOTKEY, WM_QUIT = 0x0312, 0x0012
 WM_GETTEXTLENGTH, EM_GETSEL, EM_GETLIMITTEXT, EM_REPLACESEL = 0x000E, 0x00B0, 0x00D5, 0x00C2
 ES_MULTILINE, ES_PASSWORD, ES_READONLY = 0x0004, 0x0020, 0x0800
@@ -128,14 +131,16 @@ def insert_draft(target, text):
 
 
 class DictationShortcuts:
-    def __init__(self, *, insert, record):
+    def __init__(self, *, insert, record, insert_key="D", record_key="R"):
         self.events = SimpleQueue()
         self.record_events = SimpleQueue()
         requested = {}
         if insert:
-            requested[HOTKEY_ID] = "D"
+            requested[HOTKEY_ID] = SHORTCUT_KEYS[insert_key]
         if record:
-            requested[RECORD_HOTKEY_ID] = "R"
+            requested[RECORD_HOTKEY_ID] = SHORTCUT_KEYS[record_key]
+        if insert and record and insert_key == record_key:
+            raise ValueError("Recording and insertion need different keys.")
         ready = Queue(maxsize=1)
         self.thread = Thread(target=self.listen, args=(requested, ready), daemon=True)
         self.thread.start()
@@ -147,7 +152,7 @@ class DictationShortcuts:
         message = w.MSG()
         peek(c.byref(message), None, 0, 0, 0)
         active = frozenset(hotkey for hotkey, key in requested.items()
-                           if register(None, hotkey, MOD_ALT_CONTROL_NOREPEAT, ord(key)))
+                           if register(None, hotkey, MOD_ALT_CONTROL_NOREPEAT, key))
         ready.put((current_thread() if active else None, active))
         try:
             while active and get_message(c.byref(message), None, 0, 0) > 0:

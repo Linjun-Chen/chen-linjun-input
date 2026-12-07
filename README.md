@@ -4,9 +4,9 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.166 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.166/suishen-input-test-beta166-arm64.apk)** · [Windows beta.164 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.164/suishen-input-windows-beta164-dictation-preview.zip)
+**[下载 beta.166 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.166/suishen-input-test-beta166-arm64.apk)** · [Windows beta.167 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.167/suishen-input-windows-beta167-dictation-preview.zip)
 
-**手机打公式**　底数已经上屏时，全拼输入 `depingfang` 再按空格加上 `²`，小鹤双拼用 `depkfh`。两种方案都可以用 `sin'x` 输入 `sin(x)`。长按空格说「余弦左括号零右括号等于一」，出原稿后点「整理」得到 `cos(0)=1`。 [手机和 Windows 口述函数](unified/BETA-158.md) · [键盘函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
+**手机打公式**　先输入 `2`，再用全拼打 `depingfang` 或小鹤打 `depkfh`，按空格上屏 `2²`。也可以在键盘「123」页点 `²`。长按空格说「二的平方等于四」，出原稿后点「整理」得到 `2²=4`。 [手机和 Windows 口述函数](unified/BETA-158.md) · [键盘函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
 
 **全拼短句**　连续输入 `tangmumaileliangche`，展开「更多」可选「汤姆买了辆车」。240 条独立短句的前七命中从 193 条增加到 204 条。 [beta.162 用法与自测](unified/BETA-162.md)
 
@@ -14,7 +14,7 @@
 
 **英文联想、纠错和补全**　在「工具 → 输入模式 → 英文联想」中，从空白输入框输入 `What` 后按空格，候选是 `do`、`is`、`are`。输入 `seperate` 后按空格得到 `separate`，输入 `analys` 可补全 `analysis`。输入 `shouldve` 后按空格可得到 `should've`。 [英文缩写](unified/BETA-140.md) · [联想对照结果](unified/BETA-110.md#对照结果)
 
-**电脑听写和词频**　Windows 听写窗口可切换普通话、英语和中英混说，术语和公式建议可以逐条核对，稿件可插入支持的编辑框。手机与电脑可通过专用 Drive 目录交换中英文词频。 [Windows 安装与 Drive 设置](desktop/DICTATION.md)
+**电脑听写和词频**　Windows 可在本地口述、整理和插入公式，录音与插入快捷键可以调整。手机和电脑可通过专用 Google Drive 目录交换中英文词频。 [Windows 安装、快捷键与 Drive 设置](desktop/DICTATION.md)
 
 [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 

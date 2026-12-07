@@ -4,9 +4,9 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Download the isolated beta.166 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.166/suishen-input-test-beta166-arm64.apk)** · [Windows beta.164 offline dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.164/suishen-input-windows-beta164-dictation-preview.zip)
+**[Download the isolated beta.166 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.166/suishen-input-test-beta166-arm64.apk)** · [Windows beta.167 offline dictation and learning sync preview](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.167/suishen-input-windows-beta167-dictation-preview.zip)
 
-**Type maths on Android.** To append `²` to a base you have already typed, enter `depingfang` in Full Pinyin or `depkfh` in Xiaohe, then press Space. Type `sin'x` in either layout for `sin(x)`. Hold Space, say “cosine open parenthesis zero close parenthesis equals one,” then choose **Format** for `cos(0)=1`. [Dictate functions on Android and Windows](unified/BETA-158.md#english) · [Type functions and factorials](unified/BETA-156.md#english) · [Fractions and scripts](unified/BETA-152.md#english)
+**Type maths on Android.** Type `2`, then enter `depingfang` in Full Pinyin or `depkfh` in Xiaohe and press Space for `2²`. You can also tap `²` on the **123** panel. Hold Space, say “two squared equals four,” and choose **Format** after the raw draft appears for `2²=4`. [Dictate functions on Android and Windows](unified/BETA-158.md#english) · [Type functions and factorials](unified/BETA-156.md#english) · [Fractions and scripts](unified/BETA-152.md#english)
 
 **Short Full Pinyin sentences.** Type `tangmumaileliangche` and open **More** to select 汤姆买了辆车. On 240 held-out sentences, 204 targets reached the first seven candidates, up from 193. [Beta.162 examples and test results](unified/BETA-162.md#english)
 
@@ -14,7 +14,7 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 **English predictions, spelling and completion.** In **Tools → Input mode → English suggestions**, type `What` in an empty field and press Space to see `do`, `is`, and `are`. Type `seperate` and press Space for `separate`, or type `analys` for `analysis`. Type `shouldve` and press Space for `should've`. [Contractions](unified/BETA-140.md#english) · [Prediction results](unified/BETA-110.md#english)
 
-**Windows dictation and learned words.** Switch between Mandarin, English and mixed speech in the dictation window. Review term and formula suggestions, then insert the draft into a supported editor. A dedicated Drive folder exchanges Chinese and English learning snapshots with a phone. [Windows setup and Drive](desktop/DICTATION.md#english)
+**Windows dictation and learned words.** Dictate, format, and insert formulas locally. You can change the shortcuts for recording and inserting. A dedicated Google Drive folder exchanges Chinese and English learning snapshots with the phone. [Windows setup, shortcuts, and Drive](desktop/DICTATION.md#english)
 
 [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
