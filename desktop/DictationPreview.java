@@ -5,6 +5,7 @@ import java.io.IOException;
 import java.nio.charset.StandardCharsets;
 import java.util.Base64;
 import java.util.BitSet;
+import java.util.StringJoiner;
 
 /** Applies the shared formatter without opening a microphone or editing another application. */
 public final class DictationPreview {
@@ -38,13 +39,16 @@ public final class DictationPreview {
         if (reviewedNumber || reviewedLetter || reviewedMandarin || review) {
             Base64.Encoder encoder = Base64.getEncoder();
             System.out.println(encoder.encodeToString(draft.formatted.getBytes(StandardCharsets.UTF_8)));
-            String suggested = "";
+            StringJoiner formulas = new StringJoiner(",");
             if (draft.formulaSuggestion) {
                 BitSet accepted = new BitSet();
-                accepted.set(0);
-                suggested = draft.withAcceptedTerms(accepted);
+                for (int index = 0; index < draft.suggestions().size(); index++) {
+                    accepted.set(index);
+                    formulas.add(encoder.encodeToString(draft.withAcceptedTerms(accepted).getBytes(StandardCharsets.UTF_8)));
+                    accepted.clear(index);
+                }
             }
-            System.out.println(encoder.encodeToString(suggested.getBytes(StandardCharsets.UTF_8)));
+            System.out.println(formulas);
             System.out.println(draft.canReviewNumbers());
             System.out.println(draft.canReviewMultiplier());
             System.out.println(draft.canReviewLetterScript());

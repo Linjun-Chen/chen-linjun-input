@@ -124,6 +124,8 @@ class DictationWindow:
         self.editor.pack(side="left", expand=True, fill="both")
 
         self.review_row = ttk.Frame(panel)
+        self.review_picker = ttk.Combobox(self.review_row, state="readonly", width=10)
+        self.review_picker.bind("<<ComboboxSelected>>", self.select_formula)
         self.review_label = ttk.Label(self.review_row, wraplength=315)
         self.review_label.pack(side="left", fill="x", expand=True)
         self.apply_button = ttk.Button(self.review_row, text=self.t("采用公式", "Apply formula"), command=self.apply_formula)
@@ -191,6 +193,7 @@ class DictationWindow:
                     (self.copy_button, ready), (self.apply_button, ready and self.pending_formula is not None),
                     (self.term_button, ready and self.term_review is not None))
         self.term_picker.configure(state="readonly" if ready else "disabled")
+        self.review_picker.configure(state="readonly" if ready else "disabled")
         for button, enabled in controls:
             button.state(["!disabled" if enabled else "disabled"])
         self.editor.configure(state="normal" if self.done is None else "disabled")
@@ -389,13 +392,10 @@ class DictationWindow:
         self.clear_review()
 
         def show_formatted(review):
-            formatted, suggested, terms, alternate, unavailable = review
+            formatted, formulas, terms, alternate, unavailable = review
             self.set_text(formatted)
-            if suggested is not None:
-                self.pending_formula = (formatted, suggested)
-                self.review_label.configure(text=suggested)
-                self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
-                self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
+            if formulas:
+                self.show_formulas(formatted, formulas)
             elif terms:
                 self.show_terms(TermReview(value, formatted, terms, alternate=alternate))
             elif unavailable:
@@ -411,25 +411,44 @@ class DictationWindow:
                 except (OSError, CalledProcessError, TimeoutExpired):
                     # If JDK setup failed at startup, retry when the user explicitly formats.
                     pass
-            formatted, suggested, terms = self.formatter.preview_with_terms(value, *formula_rechecks)
-            if mandarin is not None and suggested is None and not terms and self.formatter.can_review_mandarin(value):
+            formatted, formulas, terms = self.formatter.preview_choices(value, *formula_rechecks)
+            if mandarin is not None and not formulas and not terms and self.formatter.can_review_mandarin(value):
                 try:
                     alternate = mandarin()
                 except (ImportError, OSError, RuntimeError, ValueError):
-                    return formatted, None, {}, None, True
+                    return formatted, (), {}, None, True
                 if alternate:
                     _, choices = self.formatter.review_mandarin(value, alternate)
                     if choices:
-                        return formatted, None, choices, alternate, False
-            return formatted, suggested, terms, None, False
+                        return formatted, (), choices, alternate, False
+            return formatted, formulas, terms, None, False
 
         self.submit(self.t("正在整理", "Formatting"), format_draft, show_formatted)
 
     def clear_review(self):
         self.pending_formula = None
         self.term_review = None
+        self.review_picker.pack_forget()
         self.review_row.pack_forget()
         self.term_row.pack_forget()
+
+    def show_formulas(self, formatted, formulas):
+        self.pending_formula = (formatted, formulas)
+        self.review_label.configure(text=formulas[0])
+        self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
+        if len(formulas) > 1:
+            choices = [self.t(f"括法 {option}", f"Grouping {option}") for option in range(1, len(formulas) + 1)]
+            self.review_picker.configure(values=choices)
+            self.review_picker.current(0)
+            self.review_picker.pack(side="left", before=self.review_label, padx=(0, 8))
+            self.status.set(self.t("请核对括号范围，再采用所选公式。", "Check the parentheses and apply the grouping you want."))
+        else:
+            self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
+
+    def select_formula(self, _event):
+        index = self.review_picker.current()
+        if self.pending_formula is not None and index >= 0:
+            self.review_label.configure(text=self.pending_formula[1][index])
 
     def show_terms(self, review):
         remaining = review.remaining()
@@ -474,12 +493,15 @@ class DictationWindow:
     def apply_formula(self):
         if self.pending_formula is None:
             return
-        before, suggested = self.pending_formula
+        before, formulas = self.pending_formula
         if self.text() != before:
             self.clear_review()
             self.status.set(self.t("文字已有改动，请重新整理。", "The text changed. Format it again to review the formula."))
         else:
-            self.set_text(suggested)
+            choice = self.review_picker.current() if len(formulas) > 1 else 0
+            if choice < 0:
+                return
+            self.set_text(formulas[choice])
             self.status.set(self.t("已采用公式 · 可换回原稿", "Formula applied · Restore draft to undo"))
         self.update_controls()
 

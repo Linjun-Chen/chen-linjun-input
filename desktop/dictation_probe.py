@@ -279,35 +279,41 @@ class TranscriptFormatter:
         ).stdout
 
     def review(self, mode, transcripts):
-        formatted, suggested, eligible, multiplier, letter, *choices = self._run_preview(mode, transcripts).splitlines()
+        formatted, encoded_formulas, eligible, multiplier, letter, *choices = self._run_preview(mode, transcripts).splitlines()
         terms = {}
         for choice in choices:
             index, label = choice.split(b"\t", 1)
             terms[int(index)] = b64decode(label, validate=True).decode("utf-8")
+        formulas = tuple(b64decode(item, validate=True).decode("utf-8")
+                         for item in encoded_formulas.split(b",") if item)
         return (
             b64decode(formatted, validate=True).decode("utf-8"),
-            b64decode(suggested, validate=True).decode("utf-8") or None,
+            formulas,
             eligible == b"true",
             multiplier == b"true",
             letter == b"true",
             terms,
         )
 
-    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
+    def preview_choices(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
         self.prepare()
-        formatted, suggested, eligible, multiplier, letter, terms = self.review("--review", text)
-        if suggested is None and letter and rehear_letter is not None:
+        formatted, formulas, eligible, multiplier, letter, terms = self.review("--review", text)
+        if not formulas and letter and rehear_letter is not None:
             spoken = rehear_letter()
             if spoken:
-                formatted, suggested, _, _, _, _ = self.review("--review-letter", text + "\0" + spoken)
-        if suggested is None and eligible:
+                formatted, formulas, _, _, _, _ = self.review("--review-letter", text + "\0" + spoken)
+        if not formulas and eligible:
             for listen in (rehear_multiplier if multiplier else None, rehear):
-                if suggested is not None:
+                if formulas:
                     break
                 spoken = listen() if listen is not None else ""
                 if spoken:
-                    formatted, suggested, _, _, _, _ = self.review("--review-number", text + "\0" + spoken)
-        return formatted, suggested, terms if suggested is None else {}
+                    formatted, formulas, _, _, _, _ = self.review("--review-number", text + "\0" + spoken)
+        return formatted, formulas, {} if formulas else terms
+
+    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
+        formatted, formulas, terms = self.preview_choices(text, rehear, rehear_multiplier, rehear_letter)
+        return formatted, formulas[0] if formulas else None, terms
 
     def preview(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
         formatted, suggested, _ = self.preview_with_terms(text, rehear, rehear_multiplier, rehear_letter)

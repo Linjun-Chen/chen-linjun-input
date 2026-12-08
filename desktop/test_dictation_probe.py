@@ -201,9 +201,9 @@ class DictationFormatterSessionTest(unittest.TestCase):
                 formatter = TranscriptFormatter()
                 offline_review = Mock(return_value=original)
                 multiplier_review = Mock(return_value="算式是十六乘一等于十六")
-                answers = [(original, None, eligible, multiplier, False, {}),
-                           (original, first_suggestion, False, False, False, {}),
-                           (original, expected, False, False, False, {})]
+                answers = [(original, (), eligible, multiplier, False, {}),
+                           (original, (first_suggestion,) if first_suggestion else (), False, False, False, {}),
+                           (original, (expected,), False, False, False, {})]
                 with patch.object(formatter, "prepare"), patch.object(formatter, "review", side_effect=answers):
                     _, suggestion = formatter.preview(original, offline_review, multiplier_review)
                 self.assertEqual(multiplier_review.call_count, int(multiplier and eligible))
@@ -234,6 +234,17 @@ class DictationFormatterSessionTest(unittest.TestCase):
         self.assertEqual(formatter.preview(raw, rehear=number, rehear_letter=mixed), (raw, "4b+7=11"))
         mixed.assert_called_once_with()
         number.assert_called_once_with()
+
+    @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
+    def test_returns_each_grouping_as_a_separate_formula_choice(self):
+        formatter = TranscriptFormatter()
+        self.addCleanup(formatter.close)
+        raw = "50分之7乘16分之9加27分之5的和。"
+        original, formulas, terms = formatter.preview_choices(raw)
+        self.assertEqual(original, raw)
+        self.assertEqual(formulas, ("7/50×(9/16+5/27)", "(7/50×(9/16)+5/27)"))
+        self.assertFalse(terms)
+        self.assertEqual(formatter.preview(raw), (raw, formulas[0]))
 
     @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
     def test_reviews_each_effective_term_separately_from_the_original(self):

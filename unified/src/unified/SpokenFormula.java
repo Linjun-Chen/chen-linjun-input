@@ -396,6 +396,8 @@ final class SpokenFormula {
     private static final String FRACTION_PARTS = "(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
         + INTEGER + ")(?![0-9]|" + DECIMAL + ")";
     private static final Pattern CHINESE_FRACTION = Pattern.compile(FRACTION_PARTS);
+    private static final Pattern UNCLEAR_DENOMINATOR = Pattern.compile("几(?=[ \\t　]*分之)");
+    private static final Pattern FRACTION_TRAILING_FILLER = Pattern.compile("[ \\t　]*[，,]?[ \\t　]*[嗯哼呃]$");
     private static final Pattern MIXED_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*又[ \\t　]*"
         + FRACTION_PARTS);
     private static final Pattern PAUSED_MIXED_FRACTION = Pattern.compile("(" + INTEGER + ")"
@@ -787,6 +789,7 @@ final class SpokenFormula {
     static boolean canRecheckNumber(String raw, String formatted) {
         if (reviewAlgebraCoefficient(raw) != null || reviewAlgebraDivision(raw) != null) return true;
         if (englishPowerReview(raw, formatted) != null || englishNumberReview(raw, formatted) != null) return true;
+        if (unclearDenominatorTemplate(raw) != null) return true;
         // The Mandarin place-value fallback is broad. English formulas use only the
         // narrower check above, so already formatted numbers do not trigger a second decode.
         Matcher english = ENGLISH_MATH_WORD.matcher(raw);
@@ -819,6 +822,8 @@ final class SpokenFormula {
         if (power != null) return power.confirm(formatted, original);
         EnglishNumberReview english = englishNumberReview(raw, formatted);
         if (english != null) return english.confirm(formatted, original);
+        String fractionTemplate = unclearDenominatorTemplate(raw);
+        if (fractionTemplate != null) return confirmFractionDenominator(formatted, original, fractionTemplate);
         NumberReview number = reviewSpokenNumber(raw, formatted);
         if (number != null) {
             ExpressionSpan span = numberReviewSpan(original, number.labeled);
@@ -1538,8 +1543,22 @@ final class SpokenFormula {
         return from == before.length();
     }
 
-    /** Offers one localized correction when a complete expression supports it. */
-    static VoicePhraseHints.Change suggestCorrection(String text) {
+    /** Offers separate choices when the same spoken sum permits two complete groupings. */
+    static List<VoicePhraseHints.Change> suggestCorrections(String text) {
+        VoicePhraseHints.Change primary = suggestCorrection(text);
+        if (text.length() > 160 || LITERAL_NOTE.matcher(text).find() || !GROUP_SUFFIX.matcher(text).find()) {
+            return primary == null ? List.of() : List.of(primary);
+        }
+        String original = text.trim();
+        String reading = withoutFinalPeriod(original);
+        if (primary == null) return fractionProductScopes(text, original, reading);
+        if (!primary.before.equals(original) || !consistentArithmetic(primary.spelling)) return List.of(primary);
+        String wholeSum = checkedSumMultiplier(reading);
+        if (wholeSum == null || wholeSum.equals(primary.spelling)) return List.of(primary);
+        return List.of(primary, new VoicePhraseHints.Change(primary.start, primary.end, primary.before, wholeSum));
+    }
+
+    private static VoicePhraseHints.Change suggestCorrection(String text) {
         VoicePhraseHints.Change heading = suggestMisheardHeading(text);
         if (heading != null) return heading;
         VoicePhraseHints.Change scale = suggestMisheardScale(text);
@@ -1580,8 +1599,77 @@ final class SpokenFormula {
         }
         VoicePhraseHints.Change compound = suggestCompoundFormula(text);
         if (compound != null) return compound;
+        VoicePhraseHints.Change fraction = suggestFractionWithoutFiller(text);
+        if (fraction != null) return fraction;
         VoicePhraseHints.Change boundary = formulaBoundary(text);
         return boundary == null || INSERTED_ONE.matcher(boundary.before).find() ? null : boundary;
+    }
+
+    private static List<VoicePhraseHints.Change> fractionProductScopes(String text, String original, String reading) {
+        if (!FRACTION_BAR.matcher(reading).find() || FRACTION_PLACE_VALUE.matcher(reading).find()
+                || !formatExpression(original).equals(original)) return List.of();
+        SpokenFormula lexer = new SpokenFormula(reading);
+        Operand factor = lexer.operand();
+        Matcher times = lexer.take(OPERATOR);
+        if (factor == null || !factor.fraction || times == null || operatorSymbol(times) != '×') return List.of();
+        Operand left = lexer.operand();
+        Matcher plus = lexer.take(OPERATOR);
+        if (left == null || !left.fraction || plus == null || operatorSymbol(plus) != '+') return List.of();
+        Operand right = lexer.operand();
+        Matcher suffix = lexer.take(GROUP_SUFFIX);
+        if (right == null || !right.fraction || suffix == null || !suffix.group(1).equals("和")
+                || lexer.at != reading.length()) return List.of();
+        int start = text.indexOf(original);
+        int end = start + original.length();
+        String factorTimesSum = factor.text + "×(" + left.text + "+" + right.after('+') + ")";
+        String sumOfProduct = "(" + factor.text + "×" + left.after('×') + "+" + right.after('+') + ")";
+        return List.of(new VoicePhraseHints.Change(start, end, original, factorTimesSum),
+            new VoicePhraseHints.Change(start, end, original, sumOfProduct));
+    }
+
+    private static VoicePhraseHints.Change suggestFractionWithoutFiller(String text) {
+        if (LITERAL_NOTE.matcher(text).find()) return null;
+        String original = text.trim();
+        String reading = withoutFinalPeriod(original);
+        Matcher filler = FRACTION_TRAILING_FILLER.matcher(reading);
+        if (!filler.find()) return null;
+        String body = reading.substring(0, filler.start());
+        String formula = multiFractionFormula(body);
+        if (formula == null || !formatExpression(original).equals(original)) return null;
+        int start = text.indexOf(original);
+        return new VoicePhraseHints.Change(start, start + original.length(), original, formula);
+    }
+
+    private static String multiFractionFormula(String reading) {
+        Matcher fractions = CHINESE_FRACTION.matcher(reading);
+        if (!fractions.find() || !fractions.find()) return null;
+        String formula = formatExpression(reading);
+        return !formula.equals(reading) && completeArithmetic(formula) ? formula : null;
+    }
+
+    private static String unclearDenominatorTemplate(String raw) {
+        if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
+        String reading = withoutFinalPeriod(raw.trim());
+        Matcher placeholder = UNCLEAR_DENOMINATOR.matcher(reading);
+        if (!placeholder.find()) return null;
+        int index = placeholder.start();
+        if (placeholder.find()) return null;
+        return multiFractionFormula(reading.substring(0, index) + "1" + reading.substring(index + 1));
+    }
+
+    private static VoicePhraseHints.Change confirmFractionDenominator(String formatted, String spoken, String template) {
+        String reading = withoutFinalPeriod(spoken);
+        String formula = multiFractionFormula(reading);
+        if (formula == null || formula.equals(formatted)) return null;
+        Matcher fractions = CHINESE_FRACTION.matcher(reading);
+        while (fractions.find()) {
+            // Match the whole reading after masking only the denominator in question.
+            String masked = reading.substring(0, fractions.start(1)) + "1" + reading.substring(fractions.end(1));
+            if (template.equals(formatExpression(masked))) {
+                return new VoicePhraseHints.Change(0, formatted.length(), formatted, formula);
+            }
+        }
+        return null;
     }
 
     private static VoicePhraseHints.Change boundaryNumberReview(String text) {

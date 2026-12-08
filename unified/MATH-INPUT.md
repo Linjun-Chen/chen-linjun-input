@@ -24,6 +24,8 @@
 
 如果把「六十分之一」听成「610 分之 1」，点「整理」后会复听短算式。听清数位且其余部分一致时，才建议改成 1/60。说「三乘五加三乘五加三乘三的和乘二等于七十八」时，两边算值一致才建议把和括起来。确认后应用。
 
+如果把「七分之一」听成「几分之一」，一条含多个分数的短算式可以在整理时复听。只有其余数字和运算全部吻合，才会建议明确分母。两种括法都符合听到的算式时，手机点「下一种括法」，Windows 用「括法」下拉框。核对整条公式后再采用，也可以读出「左括号」「右括号」指定范围。
+
 如果同一句还把分子 “nine” 听成 “N”，整理会先复听。分子、括号内字母的大小写和其余算式一致时，再显示一条完整建议。若分子就是字母 N，请说 “capital N”。
 
 在英语模式导入中英混说语音包后，整理也能复听把 “lowercase” 写成 “lower K” 的短算式。比如说 “lowercase K squared plus ten equals fifty-nine”，核对 `k²+10=59` 后再采用。
@@ -40,6 +42,7 @@
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.
 - Use Chinese mode for a named product or quotient. Saying 六除以二乘三的积 can suggest 6÷(2×3). Check which operands belong inside the parentheses before applying the suggestion. Say the brackets aloud when using a power and a square root together.
 - In a short Chinese expression, **Format** can recheck a fraction such as 六十分之一 when the draft shows 610 分之 1. Review the number before applying it. For a spoken sum of products followed by multiplication, the proposed parentheses must satisfy the full equality.
+- If 七分之一 comes out as 几分之一 in a short calculation with several fractions, Format can recheck the denominator. The other numbers and operators must agree. When two groupings fit, use **Next grouping** on Android or **Grouping** on Windows, then apply the one you want. Say the parentheses aloud to specify the scope directly.
 - If the draft also writes the numerator “nine” as “N”, a short replay can check the whole formula before offering a suggestion. Say “capital N” if the numerator is the letter N.
 - With the mixed speech pack installed, **Format** can recheck a short English equation when “lowercase” appears as “lower K”. Say “lowercase K squared plus ten equals fifty-nine” and review `k²+10=59` before applying it.
 - If “equals two” appears as “equals to”, the recheck needs to hear the coefficient and verify the rest of the equation before it offers a suggestion. Try “seventeen equals two lowercase r plus eleven” for `17=2r+11`. You can also review superscript suggestions for “square” and “cube” in complete equations.

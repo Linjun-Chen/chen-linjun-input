@@ -461,6 +461,7 @@ final class DictationEditor {
         final boolean numberSuggestion;
         final boolean letterSuggestion;
         final boolean mandarinSuggestion;
+        private final List<VoicePhraseHints.Change> formulas;
         private final VoicePhraseHints.Suggestion hint;
         private final Map<String, String> aliases;
         private final boolean tidy;
@@ -485,14 +486,11 @@ final class DictationEditor {
             numberSuggestion = reviewed != null && !letterReview;
             letterSuggestion = reviewed != null && letterReview;
             mandarinSuggestion = mandarinReview;
-            VoicePhraseHints.Change correction = reviewed;
-            if (correction == null && canSuggest && tidy && applyTerms(raw, aliases).equals(raw)) {
-                correction = SpokenFormula.suggestCorrection(raw);
-            }
-            formulaSuggestion = correction != null;
-            this.hint = formulaSuggestion
-                ? new VoicePhraseHints.Suggestion(reheardFormula() ? formatted : raw, Collections.singletonList(correction))
-                : canSuggest ? hint : null;
+            formulas = reviewed != null ? List.of(reviewed)
+                : canSuggest && tidy && applyTerms(raw, aliases).equals(raw) ? SpokenFormula.suggestCorrections(raw)
+                : List.of();
+            formulaSuggestion = !formulas.isEmpty();
+            this.hint = canSuggest && !formulaSuggestion ? hint : null;
         }
 
         private boolean canReviewFormula() {
@@ -548,12 +546,21 @@ final class DictationEditor {
         }
 
         List<VoicePhraseHints.Change> suggestions() {
+            if (formulaSuggestion) return formulas;
             return hint == null ? Collections.emptyList() : hint.changes;
         }
 
         String withAcceptedTerms(BitSet selected) {
-            if (hint == null || selected.isEmpty()) return formatted;
-            if (reheardFormula()) return hint.apply(formatted, selected::get);
+            if (selected.isEmpty()) return formatted;
+            if (formulaSuggestion) {
+                int index = selected.nextSetBit(0);
+                if (index >= formulas.size() || formulas.size() > 1 && selected.cardinality() != 1) return formatted;
+                VoicePhraseHints.Change choice = formulas.get(index);
+                String base = reheardFormula() ? formatted : raw;
+                String accepted = base.substring(0, choice.start) + choice.spelling + base.substring(choice.end);
+                return reheardFormula() ? accepted : format(accepted, aliases, tidy, normalizeNumbers, mixedSpacing);
+            }
+            if (hint == null) return formatted;
             return format(hint.apply(raw, selected::get), aliases, tidy, normalizeNumbers, mixedSpacing);
         }
     }

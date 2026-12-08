@@ -564,7 +564,8 @@ public final class InlineVoice {
         boolean canFormat = !formatted && (!draft.raw.equals(draft.formatted) || hasFormulaReviewAudio());
         boolean canRestore = !written.equals(draft.raw);
         int nextTerm = acceptedTerms.nextClearBit(0);
-        boolean hasTerm = nextTerm < draft.suggestions().size() && !(formatted && draft.reheardFormula());
+        boolean hasTerm = nextTerm < draft.suggestions().size()
+            && !(formatted && draft.reheardFormula()) && !(draft.formulaSuggestion && !acceptedTerms.isEmpty());
         boolean reviewFormula = hasTerm && draft.formulaSuggestion;
         if (!canFormat && !canRestore && !hasTerm) {
             close();
@@ -704,7 +705,8 @@ public final class InlineVoice {
 
     private void previewTerm(int index) {
         if (!sameEditor() || !showPanel()) return;
-        BitSet selection = (BitSet) acceptedTerms.clone();
+        boolean scopeChoice = draft.formulaSuggestion && draft.suggestions().size() > 1;
+        BitSet selection = draft.formulaSuggestion ? new BitSet() : (BitSet) acceptedTerms.clone();
         selection.set(index);
         String revised = draft.withAcceptedTerms(selection);
         int next = acceptedTerms.nextClearBit(index + 1);
@@ -716,8 +718,14 @@ public final class InlineVoice {
         String title = draft.numberSuggestion ? t("核对数字", "Review number")
             : draft.letterSuggestion ? t("核对算式", "Review formula")
             : draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
+        if (scopeChoice) {
+            title = String.format(java.util.Locale.ROOT, t("括法 %d/%d", "Grouping %d/%d"),
+                index + 1, draft.suggestions().size());
+            change = t("核对括号范围后再采用。", "Check which terms belong in the parentheses.");
+        }
         String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number")
-            : draft.letterSuggestion ? t("保留原稿", "Keep original") : t("下一条", "Next");
+            : draft.letterSuggestion ? t("保留原稿", "Keep original")
+            : scopeChoice ? t("下一种括法", "Next grouping") : t("下一条", "Next");
         Runnable onAlternate = draft.reheardFormula() ? () -> {
             if (canReplace) formatWritten();
             else showCopy(draft.formatted);

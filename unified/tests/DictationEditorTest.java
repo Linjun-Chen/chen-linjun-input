@@ -47,6 +47,8 @@ public final class DictationEditorTest {
         compoundNumberReview();
         namedFractionPlaceValueReview();
         namedSumMultiplierReview();
+        alternativeFormulaScopes();
+        unclearFractionReview();
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
@@ -1004,6 +1006,60 @@ public final class DictationEditorTest {
         }) {
             same("a named sum needs support from the full equality", false,
                 DictationEditor.draft(raw, null, "", true).formulaSuggestion);
+        }
+    }
+
+    private static void alternativeFormulaScopes() {
+        for (String[] sample : new String[][] {
+            {"6乘6加4乘8加9的和乘4加1等于309。", "6×6+4×(8+9)×4+1=309", "(6×6+4×8+9)×4+1=309"},
+            {"309等于六乘六加四乘八加九的和乘四加一。", "309=6×6+4×(8+9)×4+1", "309=(6×6+4×8+9)×4+1"},
+            {"50分之7乘16分之9加27分之5的和。", "7/50×(9/16+5/27)", "(7/50×(9/16)+5/27)"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("ambiguous scope waits for confirmation", sample[0], draft.formatted);
+            same("exactly two valid groupings", 2, draft.suggestions().size());
+            same("select the first grouping", sample[1], accept(draft, 0));
+            same("select the second grouping", sample[2], accept(draft, 1));
+            same("the two groupings cannot be applied together", sample[0], acceptAll(draft));
+            same("raw mode has no inferred scope", false,
+                DictationEditor.draft(sample[0], null, "", false).formulaSuggestion);
+        }
+        for (String control : new String[] {
+            "6乘6加4乘8加9的和乘4加1等于308。",
+            "请照抄50分之7乘16分之9加27分之5的和。",
+            "50分之7千克乘16分之9加27分之5的和。",
+            "50分之7乘0分之9加27分之5的和。",
+            "50分之217乘16分之9加27分之5的和。",
+        }) {
+            same("do not guess the brackets", false, DictationEditor.draft(control, null, "", true).formulaSuggestion);
+        }
+    }
+
+    private static void unclearFractionReview() {
+        String raw = "几分之1乘34乘7乘17分之2。";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("unclear denominator can be reheard", true, draft.canReviewNumbers());
+        same("no denominator suggestion before rehearing", false, draft.formulaSuggestion);
+        DictationEditor.Draft heard = draft.withNumberReview("七分之一乘三十四乘七乘十七分之二");
+        same("only the alternate with unchanged operands supplies the denominator", "1/7×34×7×(2/17)", accept(heard, 0));
+        same("the original is recoverable", raw, heard.raw);
+        for (String mismatch : new String[]{raw, "七分之一乘三十四", "七分之一乘三十四乘六乘十七分之二",
+                "七分之一乘三十四除以七乘十七分之二", "零分之一乘三十四乘七乘十七分之二"}) {
+            same("reject the mismatching fraction reading", draft, draft.withNumberReview(mismatch));
+        }
+        for (String control : new String[]{"几分之一？", "我先算几分之一加七分之二。", "几分之一加几分之二。",
+                "照抄几分之一加七分之二。"}) {
+            same("leave intentionally unclear quantities intact", false,
+                DictationEditor.draft(control, null, "", true).canReviewNumbers());
+        }
+        String filler = "9分之5加8分之11加8分之5加9分之4哼。";
+        DictationEditor.Draft cleanup = DictationEditor.draft(filler, null, "", true);
+        same("the filler and fraction remain in the unconfirmed draft", filler, cleanup.formatted);
+        same("a complete fraction calculation can leave out trailing filler", "5/9+11/8+5/8+4/9", accept(cleanup, 0));
+        for (String control : new String[]{"八分之一嗯。", "你先把八分之一和九分之二记下来，嗯。",
+                "八分之一加九分之二嗯再看看。", "请照录八分之一加九分之二嗯。"}) {
+            same("retain the terminal word in prose or quotes", false,
+                DictationEditor.draft(control, null, "", true).formulaSuggestion);
         }
     }
 
