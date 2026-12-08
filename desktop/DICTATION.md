@@ -14,6 +14,8 @@
 
 在支持的编辑框按 **Ctrl+Alt+R** 开始录音，说完再按一次出原稿。也可以点听写窗口里的「开始录音」和「停止并识别」。每段录音最多三分钟。点「整理」可把「的平方」变成 `²`。在笔记里可以说「公式是三的平方等于九」，整理成「公式是 3²=9」。不超过 18 秒的普通话算式可在本地复听。出现数字复核建议时，核对后点「采用公式」。点「换回原稿」可恢复原稿。音频和识别都在电脑本地处理。「打开 WAV」支持 16 kHz、单声道、16 位 PCM 录音。空录音或读取失败时，窗口保留已有稿件和待确认的建议。 [Windows 音频输入接口](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [数学输入示例](../unified/BETA-109.md)
 
+普通话、英语和自动模式会先在本机检查录音。如果没有听到清晰的语音，窗口会保留上一份稿件。很轻或很短的录音被拦下时，可以点「仍然识别」重试刚才这一段。开始新录音、打开另一段 WAV 或切换语言后，按钮会收起。Windows 试用包已带语音检测模型。 [Silero 许可](../voice/licenses/Silero-MIT.txt)
+
 函数的参数要读出「左括号」和「右括号」。例如说「余弦左括号零右括号等于一」，点「整理」得到 `cos(0)=1`。也可以说「自然对数左括号一右括号等于零」。 [手机和 Windows 口述函数](../unified/BETA-158.md)
 
 如果底数已经写好，可以单独口述「得平方」。点「整理」得到 `²`，插入到数字或字母后面即可。整条算式可以直接说「二的平方等于四」，整理成 `2²=4`。
@@ -123,6 +125,8 @@ python desktop/exchange.py sync --exchange 'D:\RimeLab\exchange' --local-sync 'D
 3. Right-click `desktop/Start-Dictation.ps1`, choose **Run with PowerShell**, and select the extracted model folder. You can also run the first command above with your model path. The first run uses `uv` to prepare Python 3.12 and its dependencies. Use `-Offline` once those are cached. Wait until **Offline model ready** appears.
 
 In a supported editor, press **Ctrl+Alt+R** to record and press it again for a raw draft. You can also use **Record** and **Stop and transcribe** in the dictation window. Each recording can run for up to three minutes. Choose **Format** to turn “two to the third power equals eight” into `2³=8`. In Mandarin notes, use “公式是” to mark a formula such as `3²=9`. Mandarin recordings of up to 18 seconds are eligible for an offline recheck. Compare any proposed number change before choosing **Apply formula**. **Restore draft** brings back the original. Audio and recognition stay on the computer. **Open WAV** accepts 16 kHz mono 16-bit PCM files. An empty take or a read failure keeps your current draft and pending suggestions. [Audio input API](https://python-sounddevice.readthedocs.io/en/0.5.5/api/raw-streams.html) · [Math examples](../unified/BETA-109.md#english)
+
+Mandarin, English and Automatic use a local speech check before decoding. The window keeps the previous draft if it detects no clear speech. For a quiet or very short recording, choose **Transcribe anyway** to retry the same take. A new recording, another WAV file or a successful mode change clears this option. The Windows preview includes the speech detector. [Silero license](../voice/licenses/Silero-MIT.txt)
 
 Speak both parentheses around a function’s argument. Say “cosine open parenthesis zero close parenthesis equals one” and choose **Format** for `cos(0)=1`. You can also say “natural log open parenthesis one close parenthesis equals zero”. [Dictate functions on Android and Windows](../unified/BETA-158.md#english)
 

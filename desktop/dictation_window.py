@@ -18,6 +18,7 @@ from dictation_probe import (
     MODELS, PARAKEET_MODEL, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder,
     mandarin_review_recognizer, number_review_decoders, recognizer, recording,
 )
+from speech_detection import SpeechDecision, SpeechDetector
 
 
 RECORD_LIMIT_SECONDS = 180
@@ -43,6 +44,12 @@ def capture(stop):
             pcm.extend(block)
             remaining -= frames
     return bytes(pcm), rate
+
+
+@dataclass(frozen=True)
+class RecordingToReview:
+    pcm: bytes
+    rate: int
 
 
 @dataclass(frozen=True)
@@ -84,6 +91,8 @@ class DictationWindow:
         self.mandarin_engine = None
         self.original = ""
         self.rehear = None
+        self.speech_detector = SpeechDetector()
+        self.pending_recording = None
         self.pending_formula = None
         self.term_review = None
         self.done = None
@@ -120,6 +129,8 @@ class DictationWindow:
         self.record_button.pack(side="left")
         self.file_button = ttk.Button(controls, text=self.t("打开 WAV", "Open WAV"), command=self.choose_file)
         self.file_button.pack(side="left", padx=(8, 0))
+        self.retry_button = ttk.Button(controls, text=self.t("仍然识别", "Transcribe anyway"),
+                                       command=self.retry_recording)
 
         editor_frame = ttk.Frame(panel)
         editor_frame.pack(fill="both", expand=True, pady=12)
@@ -198,6 +209,11 @@ class DictationWindow:
                     (self.format_button, ready), (self.restore_button, ready and bool(self.original)),
                     (self.copy_button, ready), (self.apply_button, ready and self.pending_formula is not None),
                     (self.term_button, ready and self.term_review is not None))
+        if self.pending_recording is None:
+            self.retry_button.pack_forget()
+        else:
+            self.retry_button.pack(side="left", padx=(8, 0))
+            self.retry_button.state(["!disabled" if ready else "disabled"])
         self.term_picker.configure(state="readonly" if ready else "disabled")
         self.review_picker.configure(state="readonly" if ready else "disabled")
         for button, enabled in controls:
@@ -237,6 +253,7 @@ class DictationWindow:
         def loaded(engine):
             self.engine = engine
             self.number_engine = self.mandarin_engine = None
+            self.pending_recording = None
             self.model_dir, self.model, self.language = directory, model, language
             self.model_paths[model] = directory
             self.mode = mode
@@ -341,7 +358,13 @@ class DictationWindow:
             self.mandarin_engine = directory, engine
         return engine
 
-    def transcribe(self, pcm, rate=RATE):
+    def transcribe(self, pcm, rate=RATE, *, check_speech=True):
+        if check_speech and self.model == "sensevoice":
+            decision = self.speech_detector.check(pcm, rate, cancelled=self.closing.is_set)
+            if decision is SpeechDecision.EMPTY:
+                return "", (None, None, None, None)
+            if decision is SpeechDecision.REVIEW:
+                return RecordingToReview(pcm, rate)
         raw = decode(self.engine, pcm, rate, model=self.model, language=self.language, cancelled=self.closing.is_set)
         reviews = number_review_decoders(
             self.model_dir, self.model, self.language, pcm, rate, multiplier_directory=self.number_review_dir,
@@ -356,6 +379,11 @@ class DictationWindow:
         return raw, (*reviews, letter, mandarin)
 
     def draft(self, transcription):
+        if isinstance(transcription, RecordingToReview):
+            self.pending_recording = transcription
+            self.status.set(self.t("未听到清晰语音。轻声或很短时，可点「仍然识别」。",
+                                   "No clear speech detected. For a quiet or short take, choose Transcribe anyway."))
+            return
         raw, rehear = transcription
         if not raw.strip():
             self.status.set(self.t("这段录音中没有可识别的语音", "No speech detected"))
@@ -365,12 +393,21 @@ class DictationWindow:
         self.editor.edit_reset()
         self.status.set(self.t("已显示原稿", "Raw draft ready"))
 
+    def retry_recording(self):
+        take = self.pending_recording
+        if take is None or self.done is not None:
+            return
+        self.pending_recording = None
+        self.submit(self.t("正在识别", "Transcribing"),
+                    lambda: self.transcribe(take.pcm, take.rate, check_speech=False), self.draft)
+
     def choose_file(self):
         value = filedialog.askopenfilename(parent=self.root, filetypes=[("PCM WAV", "*.wav")])
         if value:
             self.open_file(Path(value))
 
     def open_file(self, path):
+        self.pending_recording = None
         self.submit(self.t("正在识别文件", "Transcribing the file"),
                     lambda: self.transcribe(recording(path)), self.draft)
 
@@ -381,6 +418,7 @@ class DictationWindow:
             self.update_controls()
             return
 
+        self.pending_recording = None
         stop = self.stop = Event()
 
         def recognize_capture():
@@ -527,6 +565,7 @@ class DictationWindow:
         self.root.after_cancel(self.poll_id)
         self.closing.set()
         self.rehear = None
+        self.pending_recording = None
         if self.stop is not None:
             self.stop.set()
         if self.shortcut is not None:
