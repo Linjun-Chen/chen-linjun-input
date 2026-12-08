@@ -4,7 +4,7 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[下载 beta.177 隔离测试 APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/suishen-input-test-beta177-arm64.apk)** · [Windows beta.177 离线听写与词频同步试用包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.177/suishen-input-windows-beta177-dictation-preview.zip)
+**[beta.201 安装与试用](unified/BETA-201.md)** · [GitHub 下载页](https://github.com/example.invalid/archived-input/releases)
 
 **手机打公式**　先输入 `2`，再用全拼打 `depingfang` 或小鹤打 `depkfh`，按空格上屏 `2²`。也可以在键盘「123」页点 `²`。全拼连打 `sanxdepingfangjiaerxdengyujiu`，按空格可上屏 `3x²+2x=9`。手机长按空格可口述算式，出原稿后点「整理」。 [手机和电脑数学输入](unified/MATH-INPUT.md) · [根号键码](unified/BETA-168.md) · [函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
 
@@ -36,7 +36,7 @@ beta.39 隔离测试版改进 5–8 字整句简拼，原本容易漏掉的句�
 
 ## 两步开始打字
 
-1. 用手机文件管理打开 `suishen-input-test-beta177-arm64.apk`，按系统提示安装或更新。
+1. 用手机文件管理打开 `suishen-input-test-beta201-arm64.apk`，按系统提示安装或更新。
 2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
 
 ## 按需下载增强包
