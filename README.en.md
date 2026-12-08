@@ -4,7 +4,7 @@
 
 Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
 
-**[Install and try beta.201](unified/BETA-201.md#english)** · [GitHub downloads](https://github.com/example.invalid/archived-input/releases)
+**[Install and try beta.202](unified/BETA-202.md#english)** · [GitHub downloads](https://github.com/example.invalid/archived-input/releases)
 
 **Type maths on Android.** Type `2`, then enter `depingfang` in Full Pinyin or `depkfh` in Xiaohe and press Space for `2²`. You can also tap `²` on the **123** panel. Enter `sanxdepingfangjiaerxdengyujiu` in Full Pinyin and press Space for `3x²+2x=9`. To dictate an equation, hold Space and choose **Format** after the raw draft appears. [Math input on Android and Windows](unified/MATH-INPUT.md#english) · [Keystrokes for radicals](unified/BETA-168.md#english) · [Functions and factorials](unified/BETA-156.md#english) · [Fractions and scripts](unified/BETA-152.md#english)
 
@@ -38,7 +38,7 @@ Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with
 
 ## Start typing in two steps
 
-1. Open `suishen-input-test-beta201-arm64.apk` from your phone's file manager and choose **Install** or **Update**.
+1. Open `suishen-input-test-beta202-arm64.apk` from your phone's file manager and choose **Install** or **Update**.
 2. Open Suishen Input and tap **Enable Suishen Input**. Switch it on in Android settings, return to the app, and select Suishen Input from the keyboard list. Once the dictionary is ready, type `nihao` in **Practice** and select 你好.
 
 ## Add offline packs
