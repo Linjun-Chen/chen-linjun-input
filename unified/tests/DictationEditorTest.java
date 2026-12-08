@@ -45,6 +45,8 @@ public final class DictationEditorTest {
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
+        namedFractionPlaceValueReview();
+        namedSumMultiplierReview();
         interruptedMultiplication();
         spokenNumberReview();
         englishNumberReview();
@@ -342,7 +344,6 @@ public final class DictationEditorTest {
             "二乘三加四的和。", "二乘三加四的和等于十。", "二乘三加X的和等于十四。",
             "二分之一除以五百一十分之一加七十五分之一的和等于十五。",
             "一除以二减二的差等于一。", "十乘零点一加零点二的和等于三等于四。",
-            "1加2乘3加4乘5加6的和乘7加8乘9等于303。",
             "四剩左，括号九减五右，括号。", "四剩左括号九减五又括号等于。",
             "「四剩左括号九减五又括号等于十六」", "纸上写着水还剩三升，左括号里还有说明。",
             "四剩左括号二剩左括号九减五右括号右括号等于三十二。",
@@ -948,6 +949,62 @@ public final class DictationEditorTest {
             DictationEditor.draft("把这两组的和和213页的积记录下来。", null, "", true).canReviewNumbers());
         same("compound number review stays off without a format request", false,
             DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+    }
+
+    private static void namedFractionPlaceValueReview() {
+        for (String[] example : new String[][] {
+            {"64分之315除以8分之1加4分之3的和。", "六十四分之三十五除以八分之一加四分之三的和",
+                "35/64÷((1/8)+3/4)", "三十五", "三百一十五", "315/64÷((1/8)+3/4)", "35"},
+            {"10分之9除以610分之1加75分之1的和。", "十分之九除以六十分之一加七十五分之一的和",
+                "9/10÷((1/60)+1/75)", "六十", "六百一十", "9/10÷((1/610)+1/75)", "60"}
+        }) {
+            String raw = example[0];
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+            same("a named fraction with uncertain place value waits for the reread", false, draft.formulaSuggestion);
+            same("a brief fraction reread can be requested on Format", true, draft.canReviewNumbers());
+            DictationEditor.Draft confirmed = draft.withNumberReview(example[1]);
+            same("drop the extra digit only in the confirmed fraction", example[2], accept(confirmed, 0));
+            same("declining keeps the original fraction text", raw, confirmed.withAcceptedTerms(new BitSet()));
+            same("the raw fraction is recoverable", raw, confirmed.raw);
+            same("an explicitly spoken three-digit operand remains intact", example[5],
+                accept(draft.withNumberReview(example[1].replace(example[3], example[4])), 0));
+            for (String alternate : new String[] {raw, "", example[3], "照抄" + example[1],
+                    example[1].replace(example[3], example[6]),
+                    example[1].replace("加", "减").replace("的和", "的差")}) {
+                same("an unconfirmed or conflicting reading gives no formula", draft, draft.withNumberReview(alternate));
+            }
+            same("raw dictation does not request formula review", false,
+                DictationEditor.draft(raw, null, "", false).canReviewNumbers());
+        }
+        DictationEditor.Draft duplicate = DictationEditor.draft("64分之315除以8分之1加4分之35的和。", null, "", true);
+        same("a number spelled in another fraction does not confirm the changed operand", duplicate,
+            duplicate.withNumberReview("六十四分之35除以八分之一加四分之三十五的和"));
+        same("multiple uncertain operands wait for explicit phrasing", false,
+            DictationEditor.draft("64分之315除以610分之1加4分之3的和。", null, "", true)
+                .withNumberReview("六十四分之三十五除以610分之一加四分之三的和").formulaSuggestion);
+    }
+
+    private static void namedSumMultiplierReview() {
+        for (String[] example : new String[][] {
+            {"12乘10加10乘10加12乘10的和乘2等于680。", "(12×10+10×10+12×10)×2=680"},
+            {"一加二乘三加四乘五加六的和乘七加八乘九等于三百零三。", "(1+2×3+4×5+6)×7+8×9=303"},
+            {"1加2乘3加4乘5加6的和乘7加8乘9等于303。", "(1+2×3+4×5+6)×7+8×9=303"},
+            {"七十八等于三乘五加三乘五加三乘三的和乘二。", "78=(3×5+3×5+3×3)×2"},
+        }) {
+            String raw = example[0];
+            DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+            same("the pending suggestion does not rewrite the raw sum", raw, draft.withAcceptedTerms(new BitSet()));
+            same("the named sum of products is one operand", example[1], accept(draft, 0));
+            same("raw dictation does not infer the parentheses", false,
+                DictationEditor.draft(raw, null, "", false).formulaSuggestion);
+        }
+        for (String raw : new String[] {
+            "12乘10加10乘10加12乘10的和乘2等于681。", "12乘10加10乘10加12乘10的和乘2。",
+            "照抄12乘10加10乘10加12乘10的和乘2等于680。", "12乘10加10乘10加12乘10的和乘2等于680等于679。"
+        }) {
+            same("a named sum needs support from the full equality", false,
+                DictationEditor.draft(raw, null, "", true).formulaSuggestion);
+        }
     }
 
     private static void misnormalizedTensReview() {

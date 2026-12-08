@@ -116,6 +116,14 @@ final class SpokenFormula {
         "(?<![" + REVIEW_NUMBER_CHARS + "])[二三四五六七八九]十[一二三四五六七八九](?![" + REVIEW_NUMBER_CHARS + "])");
     private static final Pattern SPOKEN_HUNDREDS = Pattern.compile(
         "(?<![" + REVIEW_NUMBER_CHARS + "])[二两三四五六七八九]百一?十[一二三四五六七八九](?![" + REVIEW_NUMBER_CHARS + "])");
+    private static final String POSSIBLE_HUNDREDS = "[2-9]1[0-9]";
+    private static final Pattern FRACTION_INSERTED_ONE = Pattern.compile(
+        "(?<=/)" + POSSIBLE_HUNDREDS + "(?![" + REVIEW_NUMBER_CHARS + "])"
+        + "|(?<![" + REVIEW_NUMBER_CHARS + "])" + POSSIBLE_HUNDREDS + "(?=/)");
+    private static final Pattern SPOKEN_FRACTION_TENS = Pattern.compile(
+        "(?<![" + REVIEW_NUMBER_CHARS + "])[二三四五六七八九]十[一二三四五六七八九]?(?![" + REVIEW_NUMBER_CHARS + "])");
+    private static final Pattern SPOKEN_FRACTION_HUNDREDS = Pattern.compile(
+        "(?<![" + REVIEW_NUMBER_CHARS + "])[二两三四五六七八九]百一?十[一二三四五六七八九]?(?![" + REVIEW_NUMBER_CHARS + "])");
     private static final Pattern MALFORMED_NUMBER = Pattern.compile("(?<![" + REVIEW_NUMBER_CHARS
         + "])(?:[时時]|十[0０]|([亿億]))(?![" + REVIEW_NUMBER_CHARS + "])"
         + "|(乘以)(?=[ \\t　]*(?:等[于於]|[=＝]))");
@@ -440,6 +448,11 @@ final class SpokenFormula {
     private static final Pattern GROUP_SUFFIX = Pattern.compile("[的之]([" + GROUP_SUFFIXES + "])");
     private static final Pattern FRACTION_BAR = Pattern.compile("(?:" + PAUSE + ")?分" + CHINESE_OPERATOR_JOIN
         + "之" + CHINESE_OPERATOR_JOIN);
+    private static final String FRACTION_OPERAND = "[" + REVIEW_NUMBER_CHARS + "]+";
+    private static final Pattern FRACTION_PLACE_VALUE = Pattern.compile(
+        "(?<![" + REVIEW_NUMBER_CHARS + "])(?:" + POSSIBLE_HUNDREDS + FRACTION_BAR.pattern() + FRACTION_OPERAND
+        + "|" + FRACTION_OPERAND + FRACTION_BAR.pattern() + POSSIBLE_HUNDREDS
+        + ")(?![" + REVIEW_NUMBER_CHARS + "])");
     private static final Pattern WHOLE_DIVISION = Pattern.compile("(?:" + PAUSE + ")?整[体體]除"
         + CHINESE_OPERATOR_JOIN + "以");
     private static final Pattern NEXT_OPERATION = Pattern.compile("(?:" + PAUSE + ")?再" + CHINESE_OPERATOR_JOIN);
@@ -1647,37 +1660,51 @@ final class SpokenFormula {
         VoicePhraseHints.Change alternate = suggestCompoundFormula(spoken);
         if (alternate == null) alternate = compoundFormula(spoken, true);
         if (alternate == null) return null;
-        if (primary.spelling.equals(alternate.spelling)) return primary;
-        return confirmHeardTens(primary, alternate, spoken, reading -> compoundFormula(reading, true));
+        if (hasParallelGroups(primary.before)) {
+            if (primary.spelling.equals(alternate.spelling)) return primary;
+            return confirmHeardTens(primary, alternate, spoken, reading -> compoundFormula(reading, true),
+                INSERTED_ONE, SPOKEN_TENS);
+        }
+        if (primary.spelling.equals(alternate.spelling)) {
+            return confirmHeardHundreds(primary, alternate, FRACTION_INSERTED_ONE, SPOKEN_FRACTION_HUNDREDS);
+        }
+        return confirmHeardTens(primary, alternate, spoken, reading -> compoundFormula(reading, true),
+            FRACTION_INSERTED_ONE, SPOKEN_FRACTION_TENS);
     }
 
     private static VoicePhraseHints.Change confirmBoundaryNumbers(VoicePhraseHints.Change primary, String spoken) {
         VoicePhraseHints.Change alternate = formulaBoundary(spoken);
         if (alternate == null) return null;
         if (primary.spelling.equals(alternate.spelling)) {
-            // Repeated Arabic digits are not independent evidence for their place value.
-            Matcher digits = INSERTED_ONE.matcher(primary.spelling);
-            if (!digits.find()) return null;
-            String suspect = digits.group();
-            if (digits.find()) return null;
-            Matcher spelled = SPOKEN_HUNDREDS.matcher(alternate.before);
-            while (spelled.find()) {
-                if (suspect.equals(number(spelled.group()))) return primary;
-            }
-            return null;
+            return confirmHeardHundreds(primary, alternate, INSERTED_ONE, SPOKEN_HUNDREDS);
         }
-        return confirmHeardTens(primary, alternate, spoken, SpokenFormula::formulaBoundary);
+        return confirmHeardTens(primary, alternate, spoken, SpokenFormula::formulaBoundary, INSERTED_ONE, SPOKEN_TENS);
+    }
+
+    private static VoicePhraseHints.Change confirmHeardHundreds(VoicePhraseHints.Change primary,
+            VoicePhraseHints.Change alternate, Pattern digitsPattern, Pattern placeValue) {
+        // Repeated Arabic digits are not independent evidence for their place value.
+        Matcher digits = digitsPattern.matcher(primary.spelling);
+        if (!digits.find()) return null;
+        String suspect = digits.group();
+        if (digits.find()) return null;
+        Matcher spelled = placeValue.matcher(alternate.before);
+        while (spelled.find()) {
+            if (suspect.equals(number(spelled.group()))) return primary;
+        }
+        return null;
     }
 
     private static VoicePhraseHints.Change confirmHeardTens(VoicePhraseHints.Change primary,
-            VoicePhraseHints.Change alternate, String spoken, Function<String, VoicePhraseHints.Change> parse) {
+            VoicePhraseHints.Change alternate, String spoken, Function<String, VoicePhraseHints.Change> parse,
+            Pattern digitsPattern, Pattern placeValue) {
         // The complete formula must agree, with at most one spurious 1 in a spoken tens value.
-        Matcher digits = INSERTED_ONE.matcher(primary.spelling);
+        Matcher digits = digitsPattern.matcher(primary.spelling);
         while (digits.find()) {
             int extraOne = digits.start() + 1;
             String repaired = primary.spelling.substring(0, extraOne) + primary.spelling.substring(extraOne + 1);
             if (repaired.equals(alternate.spelling) && confirmsTensOperand(primary.spelling, alternate,
-                    spoken, digits.group(), repaired.substring(digits.start(), digits.end() - 1), parse)) {
+                    spoken, digits.group(), repaired.substring(digits.start(), digits.end() - 1), parse, placeValue)) {
                 return new VoicePhraseHints.Change(primary.start, primary.end, primary.before, repaired);
             }
         }
@@ -1685,8 +1712,9 @@ final class SpokenFormula {
     }
 
     private static boolean confirmsTensOperand(String primary, VoicePhraseHints.Change alternate,
-            String spoken, String originalNumber, String heardNumber, Function<String, VoicePhraseHints.Change> parse) {
-        Matcher tens = SPOKEN_TENS.matcher(spoken).region(alternate.start, alternate.end);
+            String spoken, String originalNumber, String heardNumber, Function<String, VoicePhraseHints.Change> parse,
+            Pattern placeValue) {
+        Matcher tens = placeValue.matcher(spoken).region(alternate.start, alternate.end);
         while (tens.find()) {
             if (!number(tens.group()).equals(heardNumber)) continue;
             // Putting the suspect digit back must change the same operand, even with repeated values.
@@ -1712,16 +1740,26 @@ final class SpokenFormula {
         if ("。.．".indexOf(body.charAt(end - 1)) >= 0) end--;
         String reading = body.substring(0, end);
         boolean equation = SPELLED_EQUALITY.matcher(reading).find();
-        boolean uncertainNumber = !equation && hasParallelGroups(reading) && INSERTED_ONE.matcher(reading).find();
+        boolean parallelGroups = hasParallelGroups(reading);
+        boolean fractionPlaceValue = !equation && !parallelGroups && GROUP_SUFFIX.matcher(reading).find()
+            && FRACTION_PLACE_VALUE.matcher(reading).find();
+        boolean uncertainNumber = !equation && (fractionPlaceValue || parallelGroups && INSERTED_ONE.matcher(reading).find());
         if (uncertainNumber != needsNumberReview) return null;
         String existing = formatExpression(body);
         // A true equality can still have lost the boundaries of separately named groups.
         boolean existingIsConsistent = consistentArithmetic(existing);
         if ((!equation && !existing.equals(body))
-                || existingIsConsistent && !hasParallelGroups(reading)) return null;
+                || existingIsConsistent && !parallelGroups) return null;
         String proposal = compoundScope
             ? CompoundFormula.read(reading, !existingIsConsistent && hasExplicitFractionScope(reading)) : null;
-        if (proposal == null && !needsNumberReview && existing.equals(body)) proposal = namedOperandReading(reading);
+        if (proposal == null && (!needsNumberReview || fractionPlaceValue) && existing.equals(body)) {
+            proposal = namedOperandReading(reading);
+            if (proposal == null && equation) proposal = checkedSumMultiplier(reading);
+        }
+        if (fractionPlaceValue && proposal != null) {
+            Matcher digits = FRACTION_INSERTED_ONE.matcher(proposal);
+            if (!digits.find() || digits.find()) return null;
+        }
         if (proposal == null || proposal.equals(existing)) return null;
         if (labeled && heading.end() < span.start) {
             int start = heading.end();
@@ -1741,6 +1779,31 @@ final class SpokenFormula {
         if (equals < 0 || EXACT_DECIMAL.matcher(formula.substring(0, equals)).matches()
                 || EXACT_DECIMAL.matcher(formula.substring(equals + 1)).matches()) return null;
         return formula;
+    }
+
+    private static String checkedSumMultiplier(String reading) {
+        Matcher group = GROUP_SUFFIX.matcher(reading);
+        if (!group.find() || !group.group(1).equals("和")) return null;
+        int sumEnd = group.start();
+        int suffixEnd = group.end();
+        if (group.find()) return null;
+        Matcher equality = SPELLED_EQUALITY.matcher(reading);
+        if (!equality.find()) return null;
+        int equalsStart = equality.start();
+        int equalsEnd = equality.end();
+        if (equality.find() || sumEnd < equalsEnd && suffixEnd > equalsStart) return null;
+
+        // A named sum of products can be a full operand when the equation verifies its scope.
+        int sideStart = suffixEnd <= equalsStart ? 0 : equalsEnd;
+        int sideEnd = suffixEnd <= equalsStart ? equalsStart : reading.length();
+        Matcher operator = OPERATOR.matcher(reading).region(suffixEnd, sideEnd);
+        if (!operator.lookingAt() || operatorSymbol(operator) != '×') return null;
+        String sum = reading.substring(sideStart, sumEnd).trim();
+        String plain = formatExpression(sum);
+        if (plain.indexOf('+') < 0 || plain.indexOf('×') < 0) return null;
+        String bracketed = reading.substring(0, sideStart) + "左括号" + sum + "右括号" + reading.substring(suffixEnd);
+        String proposal = formatExpression(bracketed);
+        return consistentArithmetic(proposal) ? proposal : null;
     }
 
     private static boolean hasCompoundScope(String text) {

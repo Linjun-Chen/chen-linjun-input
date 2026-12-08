@@ -22,6 +22,8 @@
 
 说「六除以二乘三的积」时，整理会建议 6÷(2×3)。说「七分之五乘一除以二十一分之十的商」时，建议 5/7×(1÷(10/21))。核对括号范围后再采用。根号和幂次同时出现时，读出括号来标明先算哪一步。
 
+如果把「六十分之一」听成「610 分之 1」，点「整理」后会复听短算式。听清数位且其余部分一致时，才建议改成 1/60。说「三乘五加三乘五加三乘三的和乘二等于七十八」时，两边算值一致才建议把和括起来。确认后应用。
+
 如果同一句还把分子 “nine” 听成 “N”，整理会先复听。分子、括号内字母的大小写和其余算式一致时，再显示一条完整建议。若分子就是字母 N，请说 “capital N”。
 
 在英语模式导入中英混说语音包后，整理也能复听把 “lowercase” 写成 “lower K” 的短算式。比如说 “lowercase K squared plus ten equals fifty-nine”，核对 `k²+10=59` 后再采用。
@@ -37,6 +39,7 @@
 - Say “squared” to get `²`, or “uppercase H squared” for `H²`. For `7÷(2R)=3`, say “seven divided by opening parenthesis two capital R closing parenthesis equals three”.
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.
 - Use Chinese mode for a named product or quotient. Saying 六除以二乘三的积 can suggest 6÷(2×3). Check which operands belong inside the parentheses before applying the suggestion. Say the brackets aloud when using a power and a square root together.
+- In a short Chinese expression, **Format** can recheck a fraction such as 六十分之一 when the draft shows 610 分之 1. Review the number before applying it. For a spoken sum of products followed by multiplication, the proposed parentheses must satisfy the full equality.
 - If the draft also writes the numerator “nine” as “N”, a short replay can check the whole formula before offering a suggestion. Say “capital N” if the numerator is the letter N.
 - With the mixed speech pack installed, **Format** can recheck a short English equation when “lowercase” appears as “lower K”. Say “lowercase K squared plus ten equals fifty-nine” and review `k²+10=59` before applying it.
 - If “equals two” appears as “equals to”, the recheck needs to hear the coefficient and verify the rest of the equation before it offers a suggestion. Try “seventeen equals two lowercase r plus eleven” for `17=2r+11`. You can also review superscript suggestions for “square” and “cube” in complete equations.
