@@ -1074,6 +1074,7 @@ public final class DictationEditorTest {
         String second = "十一分之五小写字母 Z 加三分之二等于七。";
         DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
         same("an explicit variable in a fractional coefficient can be reviewed", true, draft.canReviewLetterScript());
+        same("an explicit fractional reading can try a short silent tail", true, draft.canReviewFractionWithPaddedTail());
         same("keep the first known formula before listening again", "(5/11)c+2/3=7", accept(draft, 0));
         DictationEditor.Draft heard = draft.withLetterScriptReview(second);
         same("retain the original dictated text", raw, heard.raw);
@@ -1081,6 +1082,7 @@ public final class DictationEditorTest {
         same("offer the second reading for confirmation", "(5/11)z+2/3=7", accept(heard, 1));
         same("the unconfirmed draft survives rehearing", draft.formatted, heard.withAcceptedTerms(new BitSet()));
         same("do not rehear a completed review", false, heard.canReviewLetterScript());
+        same("do not pad a review that already offers both readings", false, heard.canReviewFractionWithPaddedTail());
         for (String mismatch : new String[] {
             "", "小写字母 Z", second.replace("小写", "大写"), second.replace("小写字母 ", ""),
             second.replace("等于七", "等于八"), second.replace("加三", "减三"), "原样记录" + second,
@@ -1096,6 +1098,12 @@ public final class DictationEditorTest {
         same("never ask to infer a variable while copying prose", false,
             DictationEditor.draft("照抄" + raw, null, "", true).canReviewLetterScript());
         same("inference requires Format", false, DictationEditor.draft(raw, null, "", false).canReviewLetterScript());
+        for (String excluded : new String[] { "照抄" + raw, raw.replace("小写字母 ", ""), "小写字母 C 的平方" }) {
+            same("no padded retry outside a parsed explicit fraction / " + excluded, false,
+                DictationEditor.draft(excluded, null, "", true).canReviewFractionWithPaddedTail());
+        }
+        same("a padded retry also requires Format", false,
+            DictationEditor.draft(raw, null, "", false).canReviewFractionWithPaddedTail());
     }
 
     private static void repeatedTeenDenominatorReview() {

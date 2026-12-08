@@ -4,6 +4,7 @@ package local.rime.voice;
 import android.util.Log;
 import java.io.File;
 import java.io.IOException;
+import java.util.Arrays;
 import java.util.function.Predicate;
 import com.k2fsa.sherpa.onnx.OfflineModelConfig;
 import com.k2fsa.sherpa.onnx.OfflineRecognizer;
@@ -65,7 +66,7 @@ final class VoiceEngine {
         return frames > 0 && frames <= 8 * RATE;
     }
 
-    static String decodeNumberReview(File directory, String language, float[] samples, boolean retryQuietTail,
+    static String decodeNumberReview(File directory, String language, float[] samples, boolean retryWithAdjustedTail,
             Predicate<String> corroborates) {
         boolean supported = X_ASR.equals(language) ? supportsLetterReview(samples.length)
             : supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length);
@@ -75,10 +76,12 @@ final class VoiceEngine {
             // An unconstrained second reading can recover numbers lost in English mode.
             retry.prepare(directory, "en".equals(language) ? "auto" : language, false);
             String heard = retry.decode(samples);
-            if (retryQuietTail && !corroborates.test(heard)) {
-                float[] shorter = SpeechCaptureBuffer.shortenQuietTail(samples, RATE);
-                if (shorter != samples) {
-                    String alternative = retry.decode(shorter);
+            if (retryWithAdjustedTail && !corroborates.test(heard)) {
+                // A short silent tail can change how the transducer resolves a spoken letter.
+                float[] adjusted = X_ASR.equals(language) ? Arrays.copyOf(samples, samples.length + RATE * 80 / 1000)
+                    : SpeechCaptureBuffer.shortenQuietTail(samples, RATE);
+                if (adjusted != samples) {
+                    String alternative = retry.decode(adjusted);
                     if (corroborates.test(alternative)) return alternative;
                 }
             }

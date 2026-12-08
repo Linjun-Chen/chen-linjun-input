@@ -667,7 +667,8 @@ public final class InlineVoice {
         java.util.function.Function<String, DictationEditor.Draft> review = letterReview
             ? utterance::withLetterScriptReview : utterance::withNumberReview;
         runtime.reviewNumber(reviewDirectory, reviewLanguage,
-            samples, multiplierModel, !letterReview && utterance.canReviewWithShorterTail(),
+            samples, multiplierModel,
+            letterReview ? utterance.canReviewFractionWithPaddedTail() : utterance.canReviewWithShorterTail(),
             heard -> review.apply(heard).reheardFormula(), heard -> main.post(() -> {
             if (draft != utterance) return;
             changing = false;

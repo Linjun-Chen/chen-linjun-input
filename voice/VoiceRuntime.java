@@ -80,12 +80,12 @@ final class VoiceRuntime {
     }
 
     void reviewNumber(File directory, String language, float[] samples, File multiplierModel,
-            boolean retryQuietTail, Predicate<String> corroborates, Consumer<String> result) {
+            boolean retryWithAdjustedTail, Predicate<String> corroborates, Consumer<String> result) {
         worker.execute(() -> {
             String heard = multiplierModel == null ? ""
                 : VoiceEngine.decodeNumberReview(multiplierModel, VoiceEngine.NUMBER_REVIEW, samples, false, corroborates);
             if (multiplierModel == null || !corroborates.test(heard)) {
-                heard = VoiceEngine.decodeNumberReview(directory, language, samples, retryQuietTail, corroborates);
+                heard = VoiceEngine.decodeNumberReview(directory, language, samples, retryWithAdjustedTail, corroborates);
             }
             result.accept(heard);
         });

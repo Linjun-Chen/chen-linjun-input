@@ -511,6 +511,11 @@ final class DictationEditor {
                 || SpokenFormula.canRecheckFractionVariable(raw, formulaSuggestion ? formulas.get(0) : null);
         }
 
+        boolean canReviewFractionWithPaddedTail() {
+            return !reheardFormula() && formulaSuggestion && formulas.size() == 1 && canReviewText()
+                && SpokenFormula.canRecheckFractionVariable(raw, formulas.get(0));
+        }
+
         boolean canReviewMultiplier() {
             return canReviewNumbers() && SpokenFormula.canRecheckMultiplier(raw, formatted);
         }
