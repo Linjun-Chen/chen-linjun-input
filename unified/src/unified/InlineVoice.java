@@ -705,7 +705,7 @@ public final class InlineVoice {
 
     private void previewTerm(int index) {
         if (!sameEditor() || !showPanel()) return;
-        boolean scopeChoice = draft.formulaSuggestion && draft.suggestions().size() > 1;
+        boolean formulaChoice = draft.formulaSuggestion && draft.suggestions().size() > 1;
         BitSet selection = draft.formulaSuggestion ? new BitSet() : (BitSet) acceptedTerms.clone();
         selection.set(index);
         String revised = draft.withAcceptedTerms(selection);
@@ -718,14 +718,14 @@ public final class InlineVoice {
         String title = draft.numberSuggestion ? t("核对数字", "Review number")
             : draft.letterSuggestion ? t("核对算式", "Review formula")
             : draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
-        if (scopeChoice) {
-            title = String.format(java.util.Locale.ROOT, t("括法 %d/%d", "Grouping %d/%d"),
+        if (formulaChoice) {
+            title = String.format(java.util.Locale.ROOT, t("公式 %d/%d", "Formula %d/%d"),
                 index + 1, draft.suggestions().size());
-            change = t("核对括号范围后再采用。", "Check which terms belong in the parentheses.");
+            change = t("核对公式后再采用。", "Review the formula before applying.");
         }
         String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number")
             : draft.letterSuggestion ? t("保留原稿", "Keep original")
-            : scopeChoice ? t("下一种括法", "Next grouping") : t("下一条", "Next");
+            : formulaChoice ? t("下一条公式", "Next formula") : t("下一条", "Next");
         Runnable onAlternate = draft.reheardFormula() ? () -> {
             if (canReplace) formatWritten();
             else showCopy(draft.formatted);

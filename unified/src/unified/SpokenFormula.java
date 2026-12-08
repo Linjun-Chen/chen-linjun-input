@@ -252,11 +252,14 @@ final class SpokenFormula {
         + "|(?=(?-i:" + UNIT_SYMBOLS + ")" + UNIT_END + "))"
         + "|" + GREEK_LETTER + "|(?:(" + LATIN_CASE_CUE + ")|" + CHINESE_LETTER_LABEL + ")?([A-Za-z])"
         + LATIN_END, Pattern.CASE_INSENSITIVE);
+    private static final String COEFFICIENT_LETTER =
+        "(?:(?:(?<caseCue>" + LATIN_CASE_CUE + ")|" + CHINESE_LETTER_LABEL + ")(?<named>[A-Za-z])"
+            + "|(?<bare>[xyz]))" + LATIN_END;
     private static final Pattern COEFFICIENT_TERM = Pattern.compile(
-        "(?<value>" + NUMBER + ")(?:(?<![A-Za-z])[ \\t　]*|[ \\t　]+)"
-            + "(?:(?:(?<caseCue>" + LATIN_CASE_CUE + ")|" + CHINESE_LETTER_LABEL + ")(?<named>[A-Za-z])"
-            + "|(?<bare>[xyz]))" + LATIN_END,
+        "(?<value>" + NUMBER + ")(?:(?<![A-Za-z])[ \\t　]*|[ \\t　]+)" + COEFFICIENT_LETTER,
         Pattern.CASE_INSENSITIVE);
+    private static final Pattern FRACTION_COEFFICIENT = Pattern.compile(COEFFICIENT_LETTER, Pattern.CASE_INSENSITIVE);
+    private static final Pattern EXPLICIT_LETTER_CASE = Pattern.compile(LATIN_CASE_CUE, Pattern.CASE_INSENSITIVE);
     private static final Pattern FACTORIAL = Pattern.compile("(?:的)?[阶階]乘|factorial(?![A-Za-z0-9_])",
         Pattern.CASE_INSENSITIVE);
     private static final Pattern FACTORIAL_OPERAND = Pattern.compile("[0-9]+|[A-Za-zΑ-Ωα-ω]");
@@ -396,6 +399,10 @@ final class SpokenFormula {
     private static final String FRACTION_PARTS = "(" + INTEGER + ")[ \\t　]*分之[ \\t　]*("
         + INTEGER + ")(?![0-9]|" + DECIMAL + ")";
     private static final Pattern CHINESE_FRACTION = Pattern.compile(FRACTION_PARTS);
+    private static final String FRACTION_COMPONENT = INTEGER + "|(?:" + LATIN_CASE_CUE + "|"
+        + CHINESE_LETTER_LABEL + ")?[A-Za-z]" + LATIN_END;
+    private static final Pattern ALGEBRA_FRACTION = Pattern.compile("(" + FRACTION_COMPONENT + ")[ \\t　]*分之[ \\t　]*("
+        + FRACTION_COMPONENT + ")(?![0-9]|" + DECIMAL + ")", Pattern.CASE_INSENSITIVE);
     private static final Pattern UNCLEAR_DENOMINATOR = Pattern.compile("几(?=[ \\t　]*分之)");
     private static final Pattern FRACTION_TRAILING_FILLER = Pattern.compile("[ \\t　]*[，,]?[ \\t　]*[嗯哼呃]$");
     private static final Pattern MIXED_FRACTION = Pattern.compile("(" + INTEGER + ")[ \\t　]*又[ \\t　]*"
@@ -472,11 +479,13 @@ final class SpokenFormula {
 
     private final String expression;
     private final boolean inferBrackets;
+    private final boolean reviewAlgebraFractions;
     private int at;
     private boolean hasMath;
     private boolean hasPostfixRadical;
     private boolean spokenGreek;
     private boolean hasVariable;
+    private boolean hasAlgebraFraction;
     private boolean hasUnits;
     private boolean hasFunction;
 
@@ -565,8 +574,13 @@ final class SpokenFormula {
     }
 
     private SpokenFormula(String expression, boolean inferBrackets) {
+        this(expression, inferBrackets, false);
+    }
+
+    private SpokenFormula(String expression, boolean inferBrackets, boolean reviewAlgebraFractions) {
         this.expression = expression;
         this.inferBrackets = inferBrackets;
+        this.reviewAlgebraFractions = reviewAlgebraFractions;
     }
 
     static String format(String text) {
@@ -1543,19 +1557,58 @@ final class SpokenFormula {
         return from == before.length();
     }
 
-    /** Offers separate choices when the same spoken sum permits two complete groupings. */
+    /** Returns complete, mutually exclusive alternatives for the speaker to confirm. */
     static List<VoicePhraseHints.Change> suggestCorrections(String text) {
         VoicePhraseHints.Change primary = suggestCorrection(text);
-        if (text.length() > 160 || LITERAL_NOTE.matcher(text).find() || !GROUP_SUFFIX.matcher(text).find()) {
+        if (text.length() > 160 || LITERAL_NOTE.matcher(text).find()) {
             return primary == null ? List.of() : List.of(primary);
         }
         String original = text.trim();
         String reading = withoutFinalPeriod(original);
-        if (primary == null) return fractionProductScopes(text, original, reading);
-        if (!primary.before.equals(original) || !consistentArithmetic(primary.spelling)) return List.of(primary);
+        boolean namedGroup = GROUP_SUFFIX.matcher(text).find();
+        if (primary == null) {
+            if (namedGroup) {
+                List<VoicePhraseHints.Change> scopes = fractionProductScopes(text, original, reading);
+                if (!scopes.isEmpty()) return scopes;
+            }
+            return reading.contains("分之") ? algebraFractionChoices(text, original, reading) : List.of();
+        }
+        if (!namedGroup || !primary.before.equals(original) || !consistentArithmetic(primary.spelling)) {
+            return List.of(primary);
+        }
         String wholeSum = checkedSumMultiplier(reading);
         if (wholeSum == null || wholeSum.equals(primary.spelling)) return List.of(primary);
         return List.of(primary, new VoicePhraseHints.Change(primary.start, primary.end, primary.before, wholeSum));
+    }
+
+    private static List<VoicePhraseHints.Change> algebraFractionChoices(String text, String original, String reading) {
+        if (!formatExpression(original).equals(original)) return List.of();
+        String spelled = spellAlgebraLetters(reading);
+        SpokenFormula parser = new SpokenFormula(spelled, false, true);
+        String formula = parser.parse(true, Grouping.EXPLICIT);
+        if (formula == null || parser.at != spelled.length() || !parser.hasAlgebraFraction || parser.hasUnits) {
+            return List.of();
+        }
+        int start = text.indexOf(original);
+        int end = start + original.length();
+        VoicePhraseHints.Change first = new VoicePhraseHints.Change(start, end, original, formula);
+        if (EXPLICIT_LETTER_CASE.matcher(spelled).find()) return List.of(first);
+        String lowercase = inferredVariableCase(formula);
+        return lowercase.equals(formula) ? List.of(first)
+            : List.of(first, new VoicePhraseHints.Change(start, end, original, lowercase));
+    }
+
+    private static String inferredVariableCase(String formula) {
+        StringBuilder alternative = new StringBuilder(formula);
+        for (int i = 0; i < formula.length(); i++) {
+            char letter = formula.charAt(i);
+            if (letter < 'A' || letter > 'Z') continue;
+            char lowercase = Character.toLowerCase(letter);
+            // Preserve distinct variables if both spellings are present.
+            if (formula.indexOf(lowercase) >= 0) return formula;
+            alternative.setCharAt(i, lowercase);
+        }
+        return alternative.toString();
     }
 
     private static VoicePhraseHints.Change suggestCorrection(String text) {
@@ -2727,15 +2780,28 @@ final class SpokenFormula {
         return LOWERCASE_LABEL.matcher(cue).matches() ? letter.toLowerCase(Locale.ROOT) : letter.toUpperCase(Locale.ROOT);
     }
 
+    private static String coefficientLetter(Matcher term) {
+        String named = term.group("named");
+        return named == null ? term.group("bare") : latinCase(named, term.group("caseCue"));
+    }
+
+    private static String fractionComponent(String input) {
+        Matcher atom = ATOM.matcher(input);
+        if (atom.matches() && atom.group(3) != null) return latinCase(atom.group(3), atom.group(2));
+        return number(input);
+    }
+
     private static final class Operand {
         final String text;
         final boolean fraction;
         final boolean implicitProduct;
+        final boolean fractionalCoefficient;
 
-        Operand(String text, boolean fraction, boolean implicitProduct) {
+        Operand(String text, boolean fraction, boolean implicitProduct, boolean fractionalCoefficient) {
             this.text = text;
             this.fraction = fraction;
             this.implicitProduct = implicitProduct;
+            this.fractionalCoefficient = fractionalCoefficient;
         }
 
         String after(char operator) {
@@ -2750,7 +2816,7 @@ final class SpokenFormula {
     private String parse(boolean allowComparison, Grouping grouping) {
         Operand first = operand();
         if (first == null) return null;
-        boolean adjacentProduct = first.implicitProduct;
+        boolean adjacentProduct = first.implicitProduct && !first.fractionalCoefficient;
         StringBuilder result = new StringBuilder(first.text);
         char comparison = 0;
         boolean equalityChain = false;
@@ -2800,10 +2866,13 @@ final class SpokenFormula {
             }
             Operand next = operand();
             if (next == null) return null;
-            // Ask for a named group or parentheses to disambiguate e.g. 六除以二x.
+            // A reviewed fractional coefficient has explicit coefficient parentheses.
+            // Dividing by the whole product still needs parentheses around both factors.
             if ((symbol == '÷' || symbol == '×' && grouping != Grouping.NAMED_OPERAND)
-                    && (adjacentProduct || next.implicitProduct)) return null;
-            adjacentProduct = next.implicitProduct;
+                    && (adjacentProduct || next.implicitProduct && (!next.fractionalCoefficient || symbol == '÷'))) {
+                return null;
+            }
+            adjacentProduct = next.implicitProduct && !next.fractionalCoefficient;
             if (symbol == '=' && result.charAt(result.length() - 1) == '!') {
                 // Keep factorial followed by equality distinct from the ASCII spelling of inequality.
                 result.append(" = ");
@@ -2889,6 +2958,7 @@ final class SpokenFormula {
         boolean percent = false;
         boolean quantity = false;
         boolean implicitProduct = false;
+        boolean fractionalCoefficient = false;
         if (grouped) {
             if (function != null) take(FORMULA_PAUSE);
             String inside = parse(false, Grouping.EXPLICIT);
@@ -2903,7 +2973,8 @@ final class SpokenFormula {
         } else {
             Matcher mixed = take(readSimpleFraction ? MIXED_FRACTION : PAUSED_MIXED_FRACTION);
             Matcher percentage = mixed == null ? take(PERCENTAGE) : null;
-            Matcher chinese = readSimpleFraction && mixed == null && percentage == null ? take(CHINESE_FRACTION) : null;
+            Matcher chinese = readSimpleFraction && mixed == null && percentage == null
+                ? take(reviewAlgebraFractions ? ALGEBRA_FRACTION : CHINESE_FRACTION) : null;
             Matcher english = mixed == null && percentage == null && chinese == null ? take(ENGLISH_FRACTION) : null;
             Matcher coefficient = mixed == null && percentage == null && chinese == null && english == null
                 && radicalPrefix == null ? take(COEFFICIENT_TERM) : null;
@@ -2919,20 +2990,32 @@ final class SpokenFormula {
                 base = number(percentage.group(1) == null ? percentage.group(2) : percentage.group(1)) + "%";
                 percent = true;
             } else if (chinese != null) {
-                String denominator = number(chinese.group(1));
+                String denominator = reviewAlgebraFractions ? fractionComponent(chinese.group(1)) : number(chinese.group(1));
+                String numerator = reviewAlgebraFractions ? fractionComponent(chinese.group(2)) : number(chinese.group(2));
                 if (denominator.matches("0+")) return null;
-                base = number(chinese.group(2)) + "/" + denominator;
+                base = numerator + "/" + denominator;
+                boolean symbolic = reviewAlgebraFractions
+                    && (Character.isLetter(numerator.charAt(0)) || Character.isLetter(denominator.charAt(0)));
+                Matcher variable = reviewAlgebraFractions && !symbolic && radicalPrefix == null
+                    ? take(FRACTION_COEFFICIENT) : null;
+                hasAlgebraFraction |= symbolic || variable != null;
+                hasVariable |= symbolic || variable != null;
                 fraction = true;
-                quantity = true;
+                quantity = !symbolic;
+                if (variable != null) {
+                    base = "(" + base + ")" + coefficientLetter(variable);
+                    fraction = false;
+                    quantity = false;
+                    implicitProduct = true;
+                    fractionalCoefficient = true;
+                }
             } else if (english != null) {
                 base = englishFraction(english);
                 if (base == null) return null;
                 fraction = true;
                 quantity = true;
             } else if (coefficient != null) {
-                String named = coefficient.group("named");
-                String letter = named == null ? coefficient.group("bare") : latinCase(named, coefficient.group("caseCue"));
-                base = number(coefficient.group("value")) + letter;
+                base = number(coefficient.group("value")) + coefficientLetter(coefficient);
                 implicitProduct = true;
                 hasVariable = true;
             } else {
@@ -3028,7 +3111,8 @@ final class SpokenFormula {
             base = (cube ? "∛" : "√") + ((grouped && function == null) || base.length() == 1
                 ? base : "(" + base + ")");
         }
-        return new Operand(negative ? "−" + base : base, fraction && !radical && power == null, implicitProduct);
+        return new Operand(negative ? "−" + base : base, fraction && !radical && power == null,
+            implicitProduct, fractionalCoefficient);
     }
 
     private String unitExpression() {

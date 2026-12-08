@@ -437,7 +437,7 @@ class DictationWindow:
         self.review_label.configure(text=formulas[0])
         self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
         if len(formulas) > 1:
-            choices = [self.t(f"括法 {option}", f"Grouping {option}") for option in range(1, len(formulas) + 1)]
+            choices = [self.t(f"公式 {option}", f"Formula {option}") for option in range(1, len(formulas) + 1)]
             self.review_picker.configure(values=choices)
             self.review_picker.current(0)
             self.review_picker.pack(side="left", before=self.review_label, padx=(0, 8))

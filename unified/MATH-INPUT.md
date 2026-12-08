@@ -15,6 +15,8 @@
 | --- | --- |
 | 得平方 | ² |
 | 三 x 的平方加二 x 等于九 | 3x²+2x=9 |
+| 五分之二小写字母 X | (2/5)x |
+| 小写字母 B 分之小写字母 A | a/b |
 | Seven divided by opening parenthesis two capital R closing parenthesis equals three | 7÷(2R)=3 |
 | Uppercase H squared | H² |
 
@@ -24,7 +26,7 @@
 
 如果把「六十分之一」听成「610 分之 1」，点「整理」后会复听短算式。听清数位且其余部分一致时，才建议改成 1/60。说「三乘五加三乘五加三乘三的和乘二等于七十八」时，两边算值一致才建议把和括起来。确认后应用。
 
-如果把「七分之一」听成「几分之一」，一条含多个分数的短算式可以在整理时复听。只有其余数字和运算全部吻合，才会建议明确分母。两种括法都符合听到的算式时，手机点「下一种括法」，Windows 用「括法」下拉框。核对整条公式后再采用，也可以读出「左括号」「右括号」指定范围。
+如果把「七分之一」听成「几分之一」，一条含多个分数的短算式可以在整理时复听。只有其余数字和运算全部吻合，才会建议明确分母。有多条公式建议时，手机点「下一条公式」，Windows 用「公式」下拉框。核对整条公式后再采用。字母可以读出「小写」或「大写」，除数包含多个因子时可以读出「左括号」「右括号」指定范围。
 
 如果同一句还把分子 “nine” 听成 “N”，整理会先复听。分子、括号内字母的大小写和其余算式一致时，再显示一条完整建议。若分子就是字母 N，请说 “capital N”。
 
@@ -38,6 +40,7 @@
 
 - On Android, type `2` followed by `depingfang` in Rime full Pinyin or `depkfh` in Xiaohe. Select `²` to get `2²`. You can also tap the symbol on **123**. Formulas are inserted as Unicode text.
 - Hold Space to dictate on Android. On Windows, use the dictation window or enable the `Ctrl+Alt+R` recording shortcut. Choose **Format** once the raw draft appears.
+- Say 五分之二小写字母 X for `(2/5)x` or 小写字母 B 分之小写字母 A for `a/b`. Review the suggested formula. If two options appear, use **Next formula** on Android or the **Formula** dropdown on Windows.
 - Say “squared” to get `²`, or “uppercase H squared” for `H²`. For `7÷(2R)=3`, say “seven divided by opening parenthesis two capital R closing parenthesis equals three”.
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.
 - Use Chinese mode for a named product or quotient. Saying 六除以二乘三的积 can suggest 6÷(2×3). Check which operands belong inside the parentheses before applying the suggestion. Say the brackets aloud when using a power and a square root together.

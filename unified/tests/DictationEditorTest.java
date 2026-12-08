@@ -48,6 +48,7 @@ public final class DictationEditorTest {
         namedFractionPlaceValueReview();
         namedSumMultiplierReview();
         alternativeFormulaScopes();
+        algebraFractionSuggestions();
         unclearFractionReview();
         interruptedMultiplication();
         spokenNumberReview();
@@ -1032,6 +1033,37 @@ public final class DictationEditorTest {
             "50分之217乘16分之9加27分之5的和。",
         }) {
             same("do not guess the brackets", false, DictationEditor.draft(control, null, "", true).formulaSuggestion);
+        }
+    }
+
+    private static void algebraFractionSuggestions() {
+        for (String[] sample : new String[][] {
+            {"5分之2X除以5分之2等于5分之1除以5分之2。", "(2/5)X÷(2/5)=1/5÷(2/5)", "(2/5)x÷(2/5)=1/5÷(2/5)"},
+            {"540乘B分之A。", "540×(A/B)", "540×(a/b)"},
+            {"七分之六小写字母 X 乘六分之七等于四十二。", "(6/7)x×(7/6)=42"},
+            {"大写字母 B 分之小写字母 A 等于三。", "a/B=3"},
+            {"A分之a等于三。", "a/A=3"},
+            {"五分之二小写字母艾克斯的平方。", "(2/5)x²"},
+            {"六除以左括号五分之二 X 右括号等于三。", "6÷((2/5)X)=3", "6÷((2/5)x)=3"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(sample[0], null, "", true);
+            same("raw draft is recoverable / " + sample[0], sample[0], draft.raw);
+            same("algebra fraction waits for review / " + sample[0], sample[0], draft.formatted);
+            same("only complete alternative forms", sample.length - 1, draft.suggestions().size());
+            for (int i = 1; i < sample.length; i++) {
+                same("confirm algebra fraction", sample[i], accept(draft, i - 1));
+            }
+            if (sample.length > 2) same("choices cannot be combined", sample[0], acceptAll(draft));
+            same("formatting off disables review", false,
+                DictationEditor.draft(sample[0], null, "", false).formulaSuggestion);
+        }
+        for (String control : new String[] {
+            "0分之A等于三。", "B分之A等于。", "请照抄五分之二X。",
+            "少了五分之二X。", "二分之一下雨。", "六除以五分之二X等于三。",
+            "六除以二x加五分之二Y等于三。", "五分之二公斤乘 B 分之 A。",
+        }) {
+            same("leave ambiguous or incomplete fraction alone / " + control, false,
+                DictationEditor.draft(control, null, "", true).formulaSuggestion);
         }
     }
 
