@@ -479,6 +479,10 @@ final class SpokenFormula {
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern EXACT_DECIMAL = Pattern.compile("[0-9]+(?:\\.[0-9]+)?");
     private static final Pattern MEASURED_RESULT_VALUE = Pattern.compile(REVIEW_VALUE);
+    private static final Pattern JOINED_LENGTH_UNIT_POWER =
+        Pattern.compile("\\b((?i:square|cubic))(km|cm|dm|mm|[μµ]m|nm|m)$");
+    private static final Pattern DAMAGED_KILOMETERS_PER_HOUR =
+        Pattern.compile("(?i)\\bkilomet(?:er|re)s?(?:mph|m?\\h+perph|m\\h+per\\h+hours?)$");
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
     private static final Pattern EQUATION_NUMBER_PAUSE = Pattern.compile(
         "(?:(?<=[0-9])[，,][ \\t　]*(?=[0-9])|(?<=分)[，,][ \\t　]*(?=之))");
@@ -1781,6 +1785,7 @@ final class SpokenFormula {
             String left = input.substring(0, equality.start()).trim();
             String right = input.substring(equality.end()).trim();
             if (!simpleNamedScopes(left)) return null;
+            right = JOINED_LENGTH_UNIT_POWER.matcher(right).replaceFirst("$1 $2");
             SpokenFormula amount = new SpokenFormula(right);
             Operand result = amount.operand();
             if (result == null || amount.at != right.length() || !amount.hasUnits) return null;
@@ -1798,6 +1803,26 @@ final class SpokenFormula {
                 label + expression + "=" + result.text);
         }
         return null;
+    }
+
+    static boolean canRecheckMeasuredResult(String raw) {
+        return rateResultForReview(raw) != null;
+    }
+
+    static VoicePhraseHints.Change recheckedMeasuredResult(String raw, String formatted, String spoken) {
+        VoicePhraseHints.Change candidate = rateResultForReview(raw);
+        if (candidate == null || spoken.length() > 160) return null;
+        VoicePhraseHints.Change heard = suggestMeasuredResult(spoken);
+        if (heard == null || !candidate.spelling.equals(heard.spelling)) return null;
+        return new VoicePhraseHints.Change(0, formatted.length(), formatted, heard.spelling);
+    }
+
+    private static VoicePhraseHints.Change rateResultForReview(String text) {
+        if (text.length() > 160) return null;
+        String reading = withoutFinalPeriod(text.trim());
+        Matcher damagedUnit = DAMAGED_KILOMETERS_PER_HOUR.matcher(reading);
+        // Only the unit is in dispute. The original operands and result must already agree.
+        return damagedUnit.find() ? suggestMeasuredResult(damagedUnit.replaceFirst("km/h")) : null;
     }
 
     private static List<VoicePhraseHints.Change> fractionProductScopes(String text, String original, String reading) {

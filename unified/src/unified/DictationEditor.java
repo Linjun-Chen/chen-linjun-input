@@ -507,7 +507,8 @@ final class DictationEditor {
 
         boolean canReviewLetterScript() {
             if (reheardFormula() || formulas.size() > 1 || !canReviewText()) return false;
-            return !formulaSuggestion && SpokenFormula.canRecheckSpokenLetters(raw)
+            return !formulaSuggestion && (SpokenFormula.canRecheckSpokenLetters(raw)
+                    || SpokenFormula.canRecheckMeasuredResult(raw))
                 || SpokenFormula.canRecheckFractionVariable(raw, formulaSuggestion ? formulas.get(0) : null);
         }
 
@@ -537,7 +538,9 @@ final class DictationEditor {
                 return new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, choices, true, false);
             }
             if (formulaSuggestion) return this;
-            return withFormulaReview(SpokenFormula.recheckedSpokenLetters(raw, formatted, spoken), true);
+            VoicePhraseHints.Change correction = SpokenFormula.recheckedSpokenLetters(raw, formatted, spoken);
+            if (correction == null) correction = SpokenFormula.recheckedMeasuredResult(raw, formatted, spoken);
+            return withFormulaReview(correction, true);
         }
 
         private Draft withFormulaReview(VoicePhraseHints.Change correction, boolean letterReview) {

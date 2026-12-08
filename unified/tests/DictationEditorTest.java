@@ -44,6 +44,7 @@ public final class DictationEditorTest {
         namedFormulaOperands();
         namedCalculationsWithConjunctions();
         measuredResultSuggestions();
+        measuredResultReview();
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
@@ -797,6 +798,8 @@ public final class DictationEditorTest {
                 "0.4×2×3.14×1.5+0.4×0.4×3.14×2=4.7728 m²"},
             {"eight divided by two equals four kilograms per cubic meter.", "8÷2=4 kg/m³"},
             {"公式是，十 minus three 等于 seven 秒。", "公式是 10−3=7 s"},
+            {"Eleven times five equals fifty five squaremm.", "11×5=55 mm²"},
+            {"Twelve plus six equals eighteen cubickm.", "12+6=18 km³"},
         }) {
             String spoken = example[0];
             same("keep the raw measurement until Format", spoken, DictationEditor.draft(spoken, null, "", false).formatted);
@@ -810,9 +813,51 @@ public final class DictationEditorTest {
             "九除以二等于四米。", "三加二等于五米左右。", "三米加两米等于五米。",
             "一除以零等于三千克。", "请原样照抄，算式是三乘四等于十二平方米。",
             "2 to the third power equals eighth", "八减七小于二秒。",
+            "The room measures 20 squaremm.", "Seven times two equals fourteen squaremin.",
+            "Twelve plus six equals nineteen cubickm.",
         }) {
             same("do not infer a measured result for " + spoken, false,
                 DictationEditor.draft(spoken, null, "", true).formulaSuggestion);
+        }
+    }
+
+    private static void measuredResultReview() {
+        String alternate = "Ninety divided by two equals forty five kilometers per hour.";
+        for (String spoken : new String[] {
+            "90 divided by  two equals 45 kilometersm perph",
+            "Ninety divided by two equals forty five kilometersmph.",
+            "90 divided by two equals 45 kilometresm per hour.",
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(spoken, null, "", true);
+            same("wait for offline confirmation of the rate", true, draft.canReviewLetterScript());
+            same("only the original text is available before the review", false, draft.formulaSuggestion);
+            DictationEditor.Draft checked = draft.withLetterScriptReview(alternate);
+            same("preserve the exact raw transcript", spoken, checked.raw);
+            same("decline keeps the original wording", spoken, checked.withAcceptedTerms(new BitSet()));
+            same("confirm the units without changing the equation", "90÷2=45 km/h", accept(checked, 0));
+            same("one review is enough", false, checked.canReviewLetterScript());
+            same("formatting disabled skips the review", false,
+                DictationEditor.draft(spoken, null, "", false).canReviewLetterScript());
+            for (String mismatch : new String[] {
+                "Ninety divided by two equals forty five kilometers per second.",
+                "Ninety divided by two equals forty four kilometers per hour.",
+                "Forty plus five equals forty five kilometers per hour.",
+                "Ninety divided by two equals forty five miles per hour.",
+                "The train averages forty five kilometers per hour.",
+            }) {
+                same("a different equation or unit cannot confirm the result", draft, draft.withLetterScriptReview(mismatch));
+            }
+        }
+        for (String spoken : new String[] {
+            "The train averages 45 kilometersm perph.",
+            "F times five equals 45 kilometersm perph.",
+            "90 divided by two equals 45 jewels.",
+            "90 divided by two equals 44 kilometersm perph.",
+            "90 divided by two equals 45 kilometers per hour.",
+            "90 divided by two equals 45 kilometers per week.",
+        }) {
+            same("skip a recognized rate or an unrelated phrase", false,
+                DictationEditor.draft(spoken, null, "", true).canReviewLetterScript());
         }
     }
 
