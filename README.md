@@ -4,7 +4,7 @@
 
 随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
 
-**[beta.202 安装与试用](unified/BETA-202.md)** · [GitHub 下载页](https://github.com/example.invalid/archived-input/releases)
+**[beta.203 安装与试用](unified/BETA-203.md)** · [GitHub 下载页](https://github.com/example.invalid/archived-input/releases)
 
 **手机打公式**　先输入 `2`，再用全拼打 `depingfang` 或小鹤打 `depkfh`，按空格上屏 `2²`。也可以在键盘「123」页点 `²`。全拼连打 `sanxdepingfangjiaerxdengyujiu`，按空格可上屏 `3x²+2x=9`。手机长按空格可口述算式，出原稿后点「整理」。 [手机和电脑数学输入](unified/MATH-INPUT.md) · [根号键码](unified/BETA-168.md) · [函数和阶乘](unified/BETA-156.md) · [分式与上下标](unified/BETA-152.md)
 
