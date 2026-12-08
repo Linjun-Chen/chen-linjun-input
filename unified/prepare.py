@@ -1849,9 +1849,10 @@ def install_public_dictionary(assets):
     mechanics = json.loads((source / "mechanics-terms.json").read_text(encoding="utf-8"))
     statistics_media_places = json.loads((source / "statistics-media-places.json").read_text(encoding="utf-8"))
     humanities = json.loads((source / "names-and-humanities.json").read_text(encoding="utf-8"))
+    economics_electrical = json.loads((source / "economics-electrical.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    tables = (statistics_media_places["tables"] + humanities["tables"] + mechanics["tables"]
+    tables = (economics_electrical["tables"] + statistics_media_places["tables"] + humanities["tables"] + mechanics["tables"]
               + reference["tables"] + engineering["tables"] + supplement["tables"]
               + science["tables"] + manifest["tables"] + expansion["tables"] + topics["tables"] + wanxiang["tables"])
     for table in tables:
@@ -1879,6 +1880,7 @@ def install_public_dictionary(assets):
     for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "wanxiang-reviewed.json",
                  "science.json", "science-supplement.json", "engineering.json", "reference-terms.json",
                  "mechanics-terms.json", "names-and-humanities.json", "statistics-media-places.json",
+                 "economics-electrical.json",
                  "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt", "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
     mixed = expansion.get("include_mixed", True)

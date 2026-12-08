@@ -198,3 +198,17 @@ Download the CSVs from the dataset pages. Save them under the filenames in the m
 ```sh
 python unified/expand_academic_glossaries.py --batch statistics-media-places --apk BETA164_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/statistics-media-places.json --output OUTPUT_DIRECTORY
 ```
+
+### 经济学与电工学 / Economics and electrical engineering
+
+从國家教育研究院的两份公开词表补充经济学和电工学术语。经济学词条用 OpenCC 1.1.9 转为简体，电工学词条取两岸对照表中的大陆列。两表都与 beta.191 APK 内的词库去重，核对全拼和小鹤编码，词条初始权重为 1。复测后仍可保留原有完整编码首选的词条才加入安装包。 [来源、用列与校验清单](economics-electrical.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+The National Academy for Educational Research provides two open glossaries for economics and electrical engineering. OpenCC 1.1.9 converts the economics headwords, and the electrical engineering glossary supplies the Mainland Chinese terms. The generator deduplicates against beta.191 and checks full Pinyin and Xiaohe codes. Entries start at weight 1. The manifest records terms held back after candidate checks. [Sources, columns and checksums](economics-electrical.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从清单对应的数据集页面下载 CSV，按清单保存文件名并核对 SHA-256，再用 Python 3.12 和 OpenCC 1.1.9 重建。
+
+Download the CSVs from the linked dataset pages and verify their names and SHA-256 values against the manifest. Rebuild with Python 3.12 and OpenCC 1.1.9.
+
+```sh
+python unified/expand_academic_glossaries.py --batch economics-electrical --apk BETA191_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/economics-electrical.json --output OUTPUT_DIRECTORY
+```

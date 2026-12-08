@@ -122,6 +122,13 @@ STATISTICS_MEDIA_PLACES_SOURCES = (
              "5ea44726a32289b625df85d67efb1d15ee18f3abe50a228225e817d9ec871b9f", CHINESE),
 )
 
+ECONOMICS_ELECTRICAL_SOURCES = (
+    Glossary("electrical", 15417, "國家教育研究院-電工學名詞-兩岸電工學學術名詞",
+             "naer-electrical-cn.csv", "63d3be7f4096676e05331bf9f09a62329ebd26f8f10fe582b37c4cfc5e711b39", MAINLAND),
+    Glossary("economics", 15405, "國家教育研究院-經濟學學術名詞",
+             "naer-economics.csv", "6c6f605a05ed30c9c11dadd1df5a4de3d7ca621a49b70f64669a847fc6d1eea9", CHINESE),
+)
+
 
 class Batch(NamedTuple):
     base_apk_sha: str
@@ -145,6 +152,10 @@ BATCHES = {
     "statistics-media-places": Batch(
         "491014b3f3c24c560a8bde64a3d6dbb4f878573a8ef1afdb135488a3368179c2",
         "statistics-media-places.json", "suishen_expansion_reference", STATISTICS_MEDIA_PLACES_SOURCES, "2026-12-07",
+    ),
+    "economics-electrical": Batch(
+        "23a3f8f895f7ac53d39ce80084decce84dd3c53e3b59d8a1311766c0b92378d7",
+        "economics-electrical.json", "suishen_expansion_reference", ECONOMICS_ELECTRICAL_SOURCES, "2026-12-08",
     ),
 }
 

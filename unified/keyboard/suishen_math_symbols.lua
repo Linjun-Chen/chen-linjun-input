@@ -298,6 +298,17 @@ local function read_script(code, position, spelling)
     return token(code, position, spelling.script_codes)
 end
 
+local function append_scripts(value, code, position, spelling)
+    local script, after = read_script(code, position, spelling)
+    if not script then return value, position end
+    local following, finish = read_script(code, after, spelling)
+    if following and starts_with(code, position, spelling.subscript)
+        ~= starts_with(code, after, spelling.subscript) then
+        return value .. script .. following, finish
+    end
+    return value .. script, after
+end
+
 local function read_coefficient_letter(code, position, spelling)
     local letter = code:sub(position, position):match("^[xXyYzZ]$")
     if not letter then return end
@@ -417,9 +428,15 @@ local function read_operand(code, position, spelling, depth)
             if sign ~= "" then return end
             sign, numerator_start = "−", numerator_start + 2
         end
-        local numerator, after = read_atom(code, numerator_start, spelling, depth)
-        if numerator then return sign .. numerator .. "/" .. value, after, "fraction" end
-        return
+        local numerator, after, numerator_kind = read_atom(code, numerator_start, spelling, depth)
+        if not numerator then return end
+        local coefficient_letter = kind == "number" and tonumber(value) ~= 0
+            and numerator_kind == "number" and read_coefficient_letter(code, after, spelling)
+        if coefficient_letter then
+            local term, finish = append_scripts(coefficient_letter, code, after + 1, spelling)
+            return sign .. "(" .. numerator .. "/" .. value .. ")" .. term, finish, "fraction_coefficient", true
+        end
+        return sign .. numerator .. "/" .. value, after, "fraction"
     end
     local radical, root_end = token(code, next_position, spelling.postfix_roots)
     if radical then
@@ -432,15 +449,10 @@ local function read_operand(code, position, spelling, depth)
         if variable or sign ~= "" or kind == "function" or value:find(".", 1, true) and kind == "number" then return end
         return value .. "!", factorial_end, "factorial"
     end
-    local script, after = read_script(code, next_position, spelling)
-    if script then
+    local scripted, after = append_scripts(value, code, next_position, spelling)
+    if after ~= next_position then
         if sign ~= "" then return end
-        local following, finish = read_script(code, after, spelling)
-        if following and starts_with(code, next_position, spelling.subscript)
-            ~= starts_with(code, after, spelling.subscript) then
-            return value .. script .. following, finish, "script", variable
-        end
-        return value .. script, after, "script", variable
+        return scripted, after, "script", variable
     end
     local explicit = (kind == "group" or kind == "function") and kind
         or (kind == "number" and sign == "±" and "signed" or nil)
