@@ -130,6 +130,14 @@ ECONOMICS_ELECTRICAL_SOURCES = (
 )
 
 
+CIVIL_SOCIAL_SOURCES = (
+    Glossary("civil", 14709, "國家教育研究院-土木工程學術名詞", "naer-civil-engineering.csv",
+             "24e453f390b538623d83c712ee069e51e88396021463d9e1d46d483530f0dda6", CHINESE),
+    Glossary("sociology", 15321, "國家教育研究院-社會學學術名詞", "naer-sociology.csv",
+             "b46ea9eb41f2a48262b752027365d43cf5153fbfb3fa49c41a2e28744a4a5bd4", CHINESE),
+)
+
+
 class Batch(NamedTuple):
     base_apk_sha: str
     manifest_name: str
@@ -156,6 +164,10 @@ BATCHES = {
     "economics-electrical": Batch(
         "23a3f8f895f7ac53d39ce80084decce84dd3c53e3b59d8a1311766c0b92378d7",
         "economics-electrical.json", "suishen_expansion_reference", ECONOMICS_ELECTRICAL_SOURCES, "2026-12-08",
+    ),
+    "civil-social": Batch(
+        "6474deaecd6cadc311549740a971a7035d02838a1087f3c2c78b3e353b4f4466",
+        "civil-social.json", "suishen_expansion_reference", CIVIL_SOCIAL_SOURCES, "2026-12-08",
     ),
 }
 

@@ -170,8 +170,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10198"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.198"'),
+        ("versionCode = 20261101", "versionCode = 10199"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.199"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1870,7 +1870,9 @@ def install_public_dictionary(assets):
     economics_electrical = json.loads((source / "economics-electrical.json").read_text(encoding="utf-8"))
     profile = assets / "rime"
     imports = []
-    tables = (economics_electrical["tables"] + statistics_media_places["tables"] + humanities["tables"] + mechanics["tables"]
+    civil_social = json.loads((source / "civil-social.json").read_text(encoding="utf-8"))
+    tables = (civil_social["tables"] + economics_electrical["tables"] + statistics_media_places["tables"]
+              + humanities["tables"] + mechanics["tables"]
               + reference["tables"] + engineering["tables"] + supplement["tables"]
               + science["tables"] + manifest["tables"] + expansion["tables"] + topics["tables"] + wanxiang["tables"])
     for table in tables:
@@ -1898,7 +1900,7 @@ def install_public_dictionary(assets):
     for name in ("SOURCES.md", "index.json", "expansion.json", "topics.json", "wanxiang-reviewed.json",
                  "science.json", "science-supplement.json", "engineering.json", "reference-terms.json",
                  "mechanics-terms.json", "names-and-humanities.json", "statistics-media-places.json",
-                 "economics-electrical.json",
+                 "economics-electrical.json", "civil-social.json",
                  "THUOCL-MIT.txt", "Wanxiang-CC-BY-4.0.txt", "Cassotis-CC-BY-SA-4.0.txt"):
         shutil.copyfile(source / name, notices / name)
     mixed = expansion.get("include_mixed", True)

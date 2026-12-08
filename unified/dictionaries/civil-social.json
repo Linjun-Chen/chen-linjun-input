@@ -1,0 +1,112 @@
+{
+  "version": "2026-12-08",
+  "base_apk_sha256": "6474deaecd6cadc311549740a971a7035d02838a1087f3c2c78b3e353b4f4466",
+  "net_new_forms": 7299,
+  "conversion": {
+    "tool": "OpenCC",
+    "version": "1.1.9",
+    "mainland_forms": "tw2s.json",
+    "regional_forms": "tw2sp.json"
+  },
+  "sources": [
+    {
+      "section": "civil",
+      "dataset": 14709,
+      "title": "國家教育研究院-土木工程學術名詞",
+      "filename": "naer-civil-engineering.csv",
+      "sha256": "24e453f390b538623d83c712ee069e51e88396021463d9e1d46d483530f0dda6",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/14709",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 10439,
+        "retained": 5614,
+        "existing_or_in_batch": 2752,
+        "unresolved_reading": 520,
+        "unsupported_length_or_shape": 1477,
+        "unknown_character": 46,
+        "held_back_after_review": 30
+      }
+    },
+    {
+      "section": "sociology",
+      "dataset": 15321,
+      "title": "國家教育研究院-社會學學術名詞",
+      "filename": "naer-sociology.csv",
+      "sha256": "b46ea9eb41f2a48262b752027365d43cf5153fbfb3fa49c41a2e28744a4a5bd4",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15321",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 4543,
+        "unresolved_reading": 148,
+        "retained": 1685,
+        "unsupported_length_or_shape": 727,
+        "existing_or_in_batch": 1966,
+        "held_back_after_review": 16,
+        "unknown_character": 1
+      }
+    }
+  ],
+  "excluded_from_release": [
+    "二型性",
+    "介电损失",
+    "介电损失因数",
+    "仕绅化",
+    "双性向",
+    "合流系统",
+    "圆柱座标",
+    "基本地图",
+    "基进女性主义",
+    "外部归因",
+    "安特灵",
+    "实地实验",
+    "彗星像差",
+    "性身分",
+    "悬臂版",
+    "惯习行为",
+    "斐克扩散定律",
+    "施加力",
+    "有效孔隙率",
+    "权力精英",
+    "权力菁英",
+    "李克特量表",
+    "构型控制",
+    "柱曲线",
+    "浮筒吊索",
+    "消化室",
+    "滞流系数",
+    "滞留池",
+    "爆炸阀",
+    "生产要素秉赋",
+    "知识域",
+    "碳质页岩",
+    "端面积",
+    "精英理论",
+    "耦合函数",
+    "耦合问题",
+    "胶片佩章",
+    "胶质土",
+    "自流性",
+    "节点法",
+    "行列式值",
+    "计轴器",
+    "进港航道",
+    "钟型曲线",
+    "验证型因素分析"
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_reference_civil",
+      "words": 5614,
+      "sha256": "a51fe83e865b2e8fa6ff2518dbc741e1945e060f12465b03a1a91d8fd8b3aed3",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_sociology",
+      "words": 1685,
+      "sha256": "a4cdef1e370bd5279a32ed64d7ba28d0bc81634991625909d16f6aa3e86a7d0c",
+      "weight": 1
+    }
+  ]
+}

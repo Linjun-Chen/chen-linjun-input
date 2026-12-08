@@ -212,3 +212,17 @@ Download the CSVs from the linked dataset pages and verify their names and SHA-2
 ```sh
 python unified/expand_academic_glossaries.py --batch economics-electrical --apk BETA191_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/economics-electrical.json --output OUTPUT_DIRECTORY
 ```
+
+### 土木工程与社会学 / Civil engineering and sociology
+
+词条来自國家教育研究院的开放土木工程和社会学词表。先转为简体、与 beta.198 的已装词库去重，再核对全拼和小鹤编码。初始权重为 1。清单列出在候选对照后暂缓的词条。 [来源、用列与校验清单](civil-social.json) · [政府资料开放授权条款第 1 版](https://data.gov.tw/license)
+
+The National Academy for Educational Research provides both open glossaries. The generator converts headwords to Simplified Chinese, deduplicates against beta.198 and checks Full Pinyin and Xiaohe codes. Entries start at weight 1. The manifest records terms held back after candidate checks. [Sources, columns and checksums](civil-social.json) · [Taiwan Open Government Data License 1.0](https://data.gov.tw/license)
+
+从清单链接下载两份 CSV，按列出的文件名保存，核对 SHA-256。使用 Python 3.12 和 OpenCC 1.1.9 重建。
+
+Download both CSVs from the manifest links, save them under the specified filenames and check their SHA-256 values. Rebuild with Python 3.12 and OpenCC 1.1.9.
+
+```sh
+python unified/expand_academic_glossaries.py --batch civil-social --apk BETA198_APK --sources CSV_DIRECTORY --exclusions unified/dictionaries/civil-social.json --output OUTPUT_DIRECTORY
+```
