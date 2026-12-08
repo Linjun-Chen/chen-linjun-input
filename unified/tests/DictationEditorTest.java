@@ -45,6 +45,7 @@ public final class DictationEditorTest {
         namedCalculationsWithConjunctions();
         measuredResultSuggestions();
         measuredResultReview();
+        energyResultSuggestions();
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
@@ -858,6 +859,50 @@ public final class DictationEditorTest {
         }) {
             same("skip a recognized rate or an unrelated phrase", false,
                 DictationEditor.draft(spoken, null, "", true).canReviewLetterScript());
+        }
+    }
+
+    private static void energyResultSuggestions() {
+        for (String[] example : new String[][] {
+            {"Energy calculation. Four times nine equals thirty-six joules.", "Energy calculation. 4×9=36 J"},
+            {"Kinetic energy, fourteen plus eight equals twenty-two jewels.", "Kinetic energy, 14+8=22 J"},
+            {"Energy in joules. 1.5 plus 6.5 equals eight.", "Energy in joules. 1.5+6.5=8 J"},
+            {"Thermal energy in Js 59 minus 14 equals 45.", "Thermal energy in Js 59−14=45 J"},
+            {"Work done in kilojoules: 9 divided by 3 equals 3.", "Work done in kilojoules: 9÷3=3 kJ"},
+            {"Energy reading: 4 times 2 equals 8 kilojoules.", "Energy reading: 4×2=8 kJ"},
+            {"Jewelry inventory. Nine times 5 equals 45 joules.", "Jewelry inventory. Nine times 5 equals 45 jewels."},
+            {"Gem count, Eight times seven equals 56 joules.", "Gem count, Eight times seven equals 56 jewels."},
+            {"三乘七等于二十一焦耳。", "3×7=21 J"},
+        }) {
+            String spoken = example[0];
+            DictationEditor.Draft review = DictationEditor.draft(spoken, null, "", true);
+            same("show exactly one suggestion with the stated context", 1, review.suggestions().size());
+            same("keep the original draft until confirmation", spoken, review.formatted);
+            same("apply only the confirmed text", example[1], accept(review, 0));
+            same("restore the original draft", spoken, review.raw);
+            same("ordinary dictation stays raw", spoken, DictationEditor.draft(spoken, null, "", false).formatted);
+        }
+        String ambiguous = "Nine times two equals eighteen joules.";
+        DictationEditor.Draft review = DictationEditor.draft(ambiguous, null, "", true);
+        same("bare homophones have two separate choices", 2, review.suggestions().size());
+        same("the physics interpretation is available", "9×2=18 J", accept(review, 0));
+        same("the literal count interpretation is available", "Nine times two equals eighteen jewels.", accept(review, 1));
+        same("the two interpretations cannot be applied together", ambiguous, acceptAll(review));
+        for (String spoken : new String[] {
+            "Energy calculation. Twenty-one plus eighteen equals thirty-nine.",
+            "Energy calculation. Eight times nine equals seventy-one joules.",
+            "Energy in jos 7 plus 15 equals 22.", "Energy reading. 4 times two equals eight gels.",
+            "Energy in joules. Six times six equals thirty-six kilojoules.",
+            "Energy in J, 20 times 2 equals 40 watts.", "Energy in kilojoules, 20 times 2 equals 40 joules.",
+            "Energy in joules. Four times twelve equals forty-eight, give or take two.",
+            "Energy in joules. We first measured the temperature.",
+            "Jewelry inventory. Nine times five equals forty-five jewels.",
+            "Gem count. Nine times five equals forty-six joules.",
+            "Nine times two equals eighteen jewels.",
+        }) {
+            DictationEditor.Draft untouched = DictationEditor.draft(spoken, null, "", true);
+            same("ambiguous or invalid speech leaves no new suggestion / " + spoken, 0, untouched.suggestions().size());
+            same("keep the original draft", spoken, untouched.raw);
         }
     }
 

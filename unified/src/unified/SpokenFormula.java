@@ -94,6 +94,15 @@ final class SpokenFormula {
     private static final String FORMULA_LABEL = FORMULA_NAME + "[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：])"
         + "|方程式(?:[ \\t]*(?:[是为](?:[ \\t]*[:：])?|[:：]))?";
     private static final Pattern HEADING = Pattern.compile(FORMULA_LABEL);
+    private static final String MEASUREMENT_HEADING_END = "(?:[ \\t]*[:：,，.]|(?=[ \\t]))";
+    private static final Pattern ENERGY_RESULT_HEADING = Pattern.compile(
+        "(?:(?:(?:kinetic|potential|thermal|electrical)[ \\t]+)?energy"
+        + "(?:[ \\t]+(?:calculation|measurement|reading|result))?|work[ \\t]+done)"
+        + "(?:[ \\t]+in[ \\t]+((?:kilo)?joules?|kJ|Js?))?" + MEASUREMENT_HEADING_END, Pattern.CASE_INSENSITIVE);
+    private static final Pattern JEWEL_COUNT_HEADING = Pattern.compile(
+        "(?:jewel(?:ry|lery)[ \\t]+inventory|gem[ \\t]+count)" + MEASUREMENT_HEADING_END, Pattern.CASE_INSENSITIVE);
+    private static final Pattern JOULE_WORD = Pattern.compile("(?<![A-Za-z])joule(s?)$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern JEWEL_WORD = Pattern.compile("(?<![A-Za-z])jewel(s?)$", Pattern.CASE_INSENSITIVE);
     private static final Pattern FORMULA_PAUSE = Pattern.compile("[ \\t　]*[，,]");
     private static final String MERGED_TEN = "1(?=[1-9](?![0-9]))|十(?=" + NONZERO + "(?![十百千万]))";
     private static final Pattern MISHEARD_HEADING = Pattern.compile("(" + FORMULA_NAME + ")[ \\t　]*"
@@ -1621,6 +1630,13 @@ final class SpokenFormula {
             }
             return reading.contains("分之") ? algebraFractionChoices(text, original, reading) : List.of();
         }
+        Matcher joules = JOULE_WORD.matcher(reading);
+        if (primary.before.equals(original) && primary.spelling.endsWith(" J")
+                && !ENERGY_RESULT_HEADING.matcher(reading).lookingAt() && joules.find()) {
+            // Joules and jewels can sound alike. A bare equation does not identify the intended noun.
+            return List.of(primary, new VoicePhraseHints.Change(primary.start, primary.end, original,
+                replaceUnitWord(original, joules, "jewel")));
+        }
         if (!namedGroup || !primary.before.equals(original) || !consistentArithmetic(primary.spelling)) {
             return List.of(primary);
         }
@@ -1775,34 +1791,55 @@ final class SpokenFormula {
         String original = text.trim();
         // An ordinal such as "eighth" can otherwise look like a number followed by hours.
         if (BARE_RESULT_ORDINAL.matcher(original).find()) return null;
-        Matcher heading = HEADING.matcher(original);
+        Matcher energy = ENERGY_RESULT_HEADING.matcher(original);
+        Matcher inventory = JEWEL_COUNT_HEADING.matcher(original);
+        boolean energyResult = energy.lookingAt();
+        boolean jewelCount = inventory.lookingAt();
+        Matcher heading = energyResult ? energy : jewelCount ? inventory : HEADING.matcher(original);
         boolean labeled = heading.lookingAt();
         String label = labeled ? heading.group() + " " : "";
         String input = withoutFinalPeriod(original.substring(labeled ? afterHeadingPause(original, heading.end()) : 0));
+        String declaredUnit = null;
+        if (energyResult && energy.group(1) != null) {
+            declaredUnit = energy.group(1).toLowerCase(Locale.ROOT).startsWith("k") ? "kJ" : "J";
+        }
         Matcher equality = OPERATOR.matcher(input);
         while (equality.find()) {
             if (operatorSymbol(equality) != '=') continue;
             String left = input.substring(0, equality.start()).trim();
             String right = input.substring(equality.end()).trim();
             if (!simpleNamedScopes(left)) return null;
+            Matcher jewels = JEWEL_WORD.matcher(right);
+            if (energyResult && jewels.find()) right = replaceUnitWord(right, jewels, "joule");
             right = JOINED_LENGTH_UNIT_POWER.matcher(right).replaceFirst("$1 $2");
             SpokenFormula amount = new SpokenFormula(right);
             Operand result = amount.operand();
-            if (result == null || amount.at != right.length() || !amount.hasUnits) return null;
+            if (result == null || amount.at != right.length()) return null;
             int unitStart = result.text.indexOf(' ');
-            if (unitStart < 0) return null;
-            String value = result.text.substring(0, unitStart);
+            String value = unitStart < 0 ? result.text : result.text.substring(0, unitStart);
+            String unit = unitStart < 0 ? declaredUnit : result.text.substring(unitStart + 1);
+            if (unit == null || declaredUnit != null && !declaredUnit.equals(unit)) return null;
+            if (energyResult && !unit.equals("J") && !unit.equals("kJ")) return null;
             if (!MEASURED_RESULT_VALUE.matcher(value).matches()) return null;
             SpokenFormula calculation = new SpokenFormula(left);
             String expression = calculation.parse(false, Grouping.EXPLICIT);
-            // The result retains the unit the speaker gave. The exact check applies to the numbers only.
             if (expression == null || calculation.at != left.length() || !calculation.hasMath
                     || calculation.hasUnits || !consistentArithmetic(expression + "=" + value)) return null;
+            String suggestion = label + expression + "=" + value + " " + unit;
+            if (jewelCount) {
+                Matcher joules = JOULE_WORD.matcher(withoutFinalPeriod(original));
+                if (!unit.equals("J") || !joules.find()) return null;
+                suggestion = replaceUnitWord(original, joules, "jewel");
+            }
             int start = text.indexOf(original);
-            return new VoicePhraseHints.Change(start, start + original.length(), original,
-                label + expression + "=" + result.text);
+            return new VoicePhraseHints.Change(start, start + original.length(), original, suggestion);
         }
         return null;
+    }
+
+    private static String replaceUnitWord(String text, Matcher word, String noun) {
+        return text.substring(0, word.start()) + noun + word.group(1).toLowerCase(Locale.ROOT)
+            + text.substring(word.end());
     }
 
     static boolean canRecheckMeasuredResult(String raw) {

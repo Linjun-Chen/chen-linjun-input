@@ -482,13 +482,15 @@ class DictationWindow:
         self.review_label.configure(text=formulas[0])
         self.review_row.pack(fill="x", before=self.actions, pady=(0, 8))
         if len(formulas) > 1:
-            choices = [self.t(f"公式 {option}", f"Formula {option}") for option in range(1, len(formulas) + 1)]
+            self.apply_button.configure(text=self.t("采用所选建议", "Apply selected suggestion"))
+            choices = [self.t(f"建议 {option}", f"Suggestion {option}") for option in range(1, len(formulas) + 1)]
             self.review_picker.configure(values=choices)
             self.review_picker.current(0)
             self.review_picker.pack(side="left", before=self.review_label, padx=(0, 8))
-            self.status.set(self.t("请核对括号范围，再采用所选公式。", "Check the parentheses and apply the grouping you want."))
+            self.status.set(self.t("请核对预览，再采用所选建议。", "Check the preview before applying the selected suggestion."))
         else:
-            self.status.set(self.t("请核对公式建议", "Review the suggested formula"))
+            self.apply_button.configure(text=self.t("采用建议", "Apply suggestion"))
+            self.status.set(self.t("请核对建议稿", "Review the suggested text"))
 
     def select_formula(self, _event):
         index = self.review_picker.current()
@@ -547,7 +549,7 @@ class DictationWindow:
             if choice < 0:
                 return
             self.set_text(formulas[choice])
-            self.status.set(self.t("已采用公式 · 可换回原稿", "Formula applied · Restore draft to undo"))
+            self.status.set(self.t("已采用建议 · 可换回原稿", "Suggestion applied · Restore draft to undo"))
         self.update_controls()
 
     def restore(self):

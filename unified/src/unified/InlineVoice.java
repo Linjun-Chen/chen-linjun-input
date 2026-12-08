@@ -721,11 +721,11 @@ public final class InlineVoice {
             : draft.letterSuggestion ? t("核对算式", "Review formula")
             : draft.formulaSuggestion ? t("公式建议", "Formula suggestion") : t("术语建议", "Term suggestion");
         if (formulaChoice) {
-            title = String.format(java.util.Locale.ROOT, t("公式 %d/%d", "Formula %d/%d"),
+            title = String.format(java.util.Locale.ROOT, t("建议 %d/%d", "Suggestion %d/%d"),
                 index + 1, draft.suggestions().size());
-            change = t("核对公式后再采用。", "Review the formula before applying.");
+            change = t("看清建议稿后再采用。", "Check the preview before applying.");
         }
-        String alternate = formulaChoice ? t("下一条公式", "Next formula")
+        String alternate = formulaChoice ? t("下一条建议", "Next suggestion")
             : draft.numberSuggestion ? t("保留原数字", "Keep original number")
             : draft.letterSuggestion ? t("保留原稿", "Keep original")
             : t("下一条", "Next");
