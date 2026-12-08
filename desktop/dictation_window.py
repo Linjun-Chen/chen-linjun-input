@@ -15,13 +15,16 @@ import tkinter as tk
 from tkinter import filedialog, ttk
 
 from dictation_probe import (
-    MODELS, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder,
+    MODELS, PARAKEET_MODEL, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder,
     mandarin_review_recognizer, number_review_decoders, recognizer, recording,
 )
 
 
 RECORD_LIMIT_SECONDS = 180
-MODEL_BY_MODE = {"auto": "sensevoice", "zh": "sensevoice", "en": "sensevoice", "x-asr": "x-asr"}
+MODEL_BY_MODE = {
+    "auto": "sensevoice", "zh": "sensevoice", "en": "sensevoice",
+    "x-asr": "x-asr", PARAKEET_MODEL: PARAKEET_MODEL,
+}
 
 
 def capture(stop):
@@ -57,21 +60,24 @@ class TermReview:
 class DictationWindow:
     def __init__(self, root, model_dir, model, language, chinese, initial_file=None, insert_shortcut=False,
                  record_shortcut=False, number_review_dir=None, review_speech_model_dir=None, mandarin_review_dir=None,
-                 *, record_key="R", insert_key="D"):
+                 *, record_key="R", insert_key="D", english_accuracy_dir=None):
         self.root = root
         self.chinese = chinese
         self.number_review_dir = number_review_dir
         self.mandarin_review_dir = mandarin_review_dir
         self.closing = Event()
         self.model_paths = {model: model_dir}
-        if model == "x-asr" and review_speech_model_dir is not None:
+        if model != "sensevoice" and review_speech_model_dir is not None:
             self.model_paths["sensevoice"] = review_speech_model_dir
-        self.mode = "x-asr" if model == "x-asr" else language
+        if model != PARAKEET_MODEL and english_accuracy_dir is not None:
+            self.model_paths[PARAKEET_MODEL] = english_accuracy_dir
+        self.mode = language if model == "sensevoice" else model
         self.mode_labels = {
             "auto": self.t("自动", "Automatic"),
             "zh": self.t("普通话", "Mandarin"),
             "en": self.t("英语", "English"),
             "x-asr": self.t("中英混说", "Chinese + English"),
+            PARAKEET_MODEL: self.t("英语（精准）", "Precision English"),
         }
         self.engine = None
         self.number_engine = None
@@ -218,7 +224,7 @@ class DictationWindow:
             if all((directory / name).is_file() for name in files):
                 mode = self.mode
                 if MODEL_BY_MODE[mode] != model:
-                    mode = "x-asr" if model == "x-asr" else "auto"
+                    mode = model if model != "sensevoice" else "auto"
                 self.load_mode(mode, directory)
                 return
         self.status.set(self.t("该文件夹缺少语音包文件。请选择解压后含 tokens.txt 的文件夹。",
@@ -226,7 +232,7 @@ class DictationWindow:
 
     def load_mode(self, mode, directory, initial_file=None):
         model = MODEL_BY_MODE[mode]
-        language = mode if model == "sensevoice" else "auto"
+        language = {"x-asr": "auto", PARAKEET_MODEL: "en"}.get(mode, mode)
 
         def loaded(engine):
             self.engine = engine
@@ -238,8 +244,9 @@ class DictationWindow:
             if initial_file is not None:
                 self.open_file(initial_file)
 
-        self.submit(self.t("正在加载离线模型", "Loading the offline model"),
-                    lambda: recognizer(directory, model, language), loaded)
+        label = (self.t("正在校验并加载英语语音包", "Checking and loading the English speech pack")
+                 if model == PARAKEET_MODEL else self.t("正在加载离线模型", "Loading the offline model"))
+        self.submit(label, lambda: recognizer(directory, model, language), loaded)
 
     def submit(self, label, job, done):
         self.done = done
@@ -335,7 +342,7 @@ class DictationWindow:
         return engine
 
     def transcribe(self, pcm, rate=RATE):
-        raw = decode(self.engine, pcm, rate, model=self.model, language=self.language)
+        raw = decode(self.engine, pcm, rate, model=self.model, language=self.language, cancelled=self.closing.is_set)
         reviews = number_review_decoders(
             self.model_dir, self.model, self.language, pcm, rate, multiplier_directory=self.number_review_dir,
             speech_review_directory=self.model_paths.get("sensevoice"), alternate_engine=self.alternate_recognizer,
@@ -535,10 +542,11 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--model-dir", type=Path, required=True)
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
-    parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice model folder for X-ASR review")
+    parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice folder to review other models")
     parser.add_argument("--mandarin-review-dir", type=Path, help="Optional pinned offline Mandarin review model")
+    parser.add_argument("--english-accuracy-dir", type=Path, help="Optional pinned Parakeet v2 English speech pack")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
-    parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto")
+    parser.add_argument("--language", choices=("auto", "zh", "en"))
     default_locale = (getlocale()[0] or "").lower()
     parser.add_argument("--ui-language", choices=("zh", "en"),
                         default="zh" if default_locale.startswith(("zh", "chinese")) else "en")
@@ -552,6 +560,9 @@ def main():
     parser.add_argument("--insert-key", type=str.upper, default="D", metavar="KEY",
                         help="Key for the insertion shortcut with Ctrl+Alt (A–Z or F1–F11)")
     args = parser.parse_args()
+    if args.model == PARAKEET_MODEL and args.language not in (None, "en"):
+        parser.error("Parakeet v2 requires English recognition.")
+    language = args.language or ("en" if args.model == PARAKEET_MODEL else "auto")
     if args.insert_shortcut or args.record_shortcut:
         if sys.platform != "win32":
             parser.error("Dictation shortcuts require Windows")
@@ -564,10 +575,10 @@ def main():
         if args.record_shortcut and args.insert_shortcut and args.record_key == args.insert_key:
             parser.error("Recording and insertion need different keys")
     root = tk.Tk()
-    DictationWindow(root, args.model_dir, args.model, args.language, args.ui_language == "zh",
+    DictationWindow(root, args.model_dir, args.model, language, args.ui_language == "zh",
                     args.wav, args.insert_shortcut, args.record_shortcut, args.number_review_dir,
                     args.review_speech_model_dir, args.mandarin_review_dir,
-                    record_key=args.record_key, insert_key=args.insert_key)
+                    record_key=args.record_key, insert_key=args.insert_key, english_accuracy_dir=args.english_accuracy_dir)
     root.mainloop()
 
 

@@ -9,6 +9,7 @@ param(
     [string]$NumberReviewDirectory,
     [string]$ReviewSpeechModelDirectory,
     [string]$MandarinReviewDirectory,
+    [string]$EnglishAccuracyDirectory,
     [ValidatePattern('^(?:[A-Z]|F(?:[1-9]|1[01]))$')]
     [string]$RecordKey = 'R',
     [ValidatePattern('^(?:[A-Z]|F(?:[1-9]|1[01]))$')]
@@ -46,8 +47,14 @@ if (Test-Path -LiteralPath (Join-Path $folder.FullName 'model.int8.onnx') -PathT
     $model = 'sensevoice'
 } elseif (Test-Path -LiteralPath (Join-Path $folder.FullName 'encoder-epoch-99-avg-1.int8.onnx') -PathType Leaf) {
     $model = 'x-asr'
+} elseif (Test-Path -LiteralPath (Join-Path $folder.FullName 'encoder.int8.onnx') -PathType Leaf) {
+    $model = 'parakeet-v2'
+    if ($PSBoundParameters.ContainsKey('Language') -and $Language -ne 'en') {
+        throw 'This English speech pack uses -Language en. Select a SenseVoice model for other languages.'
+    }
+    $Language = 'en'
 } else {
-    throw 'The folder is missing the SenseVoice or X-ASR model files.'
+    throw 'Choose an extracted SenseVoice, X-ASR or Parakeet v2 speech pack.'
 }
 
 $uv = Get-Command uv -CommandType Application -ErrorAction SilentlyContinue | Select-Object -First 1
@@ -95,6 +102,13 @@ if ($MandarinReviewDirectory) {
         throw 'Select the extracted Fun-ASR-Nano Mandarin review folder.'
     }
     $arguments += @('--mandarin-review-dir', $mandarin.FullName)
+}
+if ($EnglishAccuracyDirectory) {
+    $english = Get-Item -LiteralPath $EnglishAccuracyDirectory
+    if (-not $english.PSIsContainer) {
+        throw 'Select the extracted Parakeet v2 English speech pack folder.'
+    }
+    $arguments += @('--english-accuracy-dir', $english.FullName)
 }
 
 & $uv.Source @arguments

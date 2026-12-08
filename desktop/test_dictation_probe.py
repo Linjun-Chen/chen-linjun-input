@@ -12,8 +12,9 @@ import unittest
 from unittest.mock import Mock, patch
 
 from dictation_probe import (
-    MANDARIN_REVIEW_MODEL, RATE, TranscriptFormatter, decode, decode_window, mandarin_review_decoder,
-    number_review_decoder, number_review_decoders, pause_window_ends,
+    MANDARIN_REVIEW_MODEL, MODELS, PARAKEET_MODEL, RATE, TranscriptFormatter, decode, decode_window,
+    letter_review_decoder, mandarin_review_decoder, number_review_decoder, number_review_decoders,
+    pause_window_ends, recognizer,
 )
 
 
@@ -88,6 +89,57 @@ class DictationWindowsTest(unittest.TestCase):
             self.assertLessEqual(len(call.args[1]), 24 * RATE)
             parts.extend(call.args[1])
         self.assertEqual(parts, just_over)
+
+    def test_precise_english_checks_model_and_rejects_other_languages(self):
+        load = Mock(return_value="English decoder")
+        sherpa = SimpleNamespace(OfflineRecognizer=SimpleNamespace(from_transducer=load))
+        with TemporaryDirectory() as path, patch.dict(sys.modules, {"sherpa_onnx": sherpa}):
+            directory = Path(path)
+            files = MODELS[PARAKEET_MODEL]
+            hashes = {}
+            for name in files:
+                (directory / name).write_bytes(name.encode())
+                hashes[name] = sha256(name.encode()).hexdigest()
+            with patch("dictation_probe.PARAKEET_FILES", hashes):
+                with self.assertRaisesRegex(ValueError, "requires English"):
+                    recognizer(directory, PARAKEET_MODEL, "zh")
+                load.assert_not_called()
+                self.assertEqual(recognizer(directory, PARAKEET_MODEL, "en"), "English decoder")
+                load.assert_called_once_with(
+                    encoder=str(directory / files[0]), decoder=str(directory / files[1]),
+                    joiner=str(directory / files[2]), tokens=str(directory / files[3]),
+                    num_threads=4, sample_rate=RATE, provider="cpu", model_type="nemo_transducer",
+                    decoding_method="greedy_search",
+                )
+                (directory / files[0]).write_bytes(b"wrong model")
+                with self.assertRaisesRegex(ValueError, "checksum mismatch: encoder.int8.onnx"):
+                    recognizer(directory, PARAKEET_MODEL, "en")
+                load.assert_called_once()
+
+    def test_precise_english_bounds_long_recordings(self):
+        samples = array("h", [1800]) * (2 * 24 * RATE + 1)
+        with patch("dictation_probe.decode_window", return_value="One.") as recognize:
+            output = decode(object(), samples.tobytes(), model=PARAKEET_MODEL, language="en")
+        parts = [call.args[1] for call in recognize.call_args_list]
+        self.assertEqual(output, " ".join(["One."] * len(parts)))
+        self.assertGreater(len(parts), 1)
+        self.assertTrue(all(0 < len(part) <= 24 * RATE for part in parts))
+        self.assertEqual(b"".join(part.tobytes() for part in parts), samples.tobytes())
+
+    def test_precise_english_can_reuse_existing_formula_recheck_packs(self):
+        pcm = bytes(RATE * 2)
+        self.assertEqual(number_review_decoders("English pack", PARAKEET_MODEL, "en", pcm), (None, None))
+        alternate = Mock(return_value="review decoder")
+        with patch("dictation_probe.decode", return_value="One plus one equals two."):
+            number, multiplier = number_review_decoders("English pack", PARAKEET_MODEL, "en", pcm,
+                                                        speech_review_directory="standard", alternate_engine=alternate)
+            letter = letter_review_decoder("mixed", PARAKEET_MODEL, pcm, alternate_engine=alternate)
+            alternate.assert_not_called()
+            self.assertIsNone(multiplier)
+            self.assertEqual(number(), "One plus one equals two.")
+            self.assertEqual(letter(), "One plus one equals two.")
+        self.assertEqual([call.args for call in alternate.call_args_list],
+                         [("standard", "sensevoice", "auto"), ("mixed", "x-asr", "auto")])
 
     def test_reviews_only_short_sensevoice_audio_when_requested(self):
         pcm = bytes(RATE * 2)

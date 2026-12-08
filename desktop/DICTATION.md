@@ -70,6 +70,18 @@
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\x-asr' -ReviewSpeechModelDirectory 'D:\RimeLab\sensevoice'
 ```
 
+### 英语精准模式
+
+下载 Parakeet v2 INT8 的 `encoder.int8.onnx`、`decoder.int8.onnx`、`joiner.int8.onnx` 和 `tokens.txt` 到同一个文件夹，约占 631 MiB。在听写窗口点「添加语音包」选这个文件夹，然后在「识别语言」选「英语（精准）」。说中英混合内容时，选「中英混说」。 [固定版本的四个文件](https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/tree/84b478d541cdbf0c296a7ab5f1e20a6f8f998114) · [模型与许可](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2)
+
+可以用下方命令同时提供常规语音包和精准英语选项。窗口先加载普通话模型，选「英语（精准）」时才校验并加载大模型。听写先出一份原稿，点「整理」后再核对公式或术语。切换语言时，当前原稿和建议会保留。
+
+```powershell
+.\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh -EnglishAccuracyDirectory 'D:\RimeLab\parakeet-v2'
+```
+
+日常只用精准英语时，可以直接把 `-ModelDirectory` 指向 Parakeet 文件夹。加 `-ReviewSpeechModelDirectory` 选常规 SenseVoice 文件夹，窗口也能切回普通话或常规英语。
+
 ### 可选的普通话复听
 
 把固定版本的 Fun-ASR-Nano INT8 模型文件放到 D 盘，保留 `Qwen3-0.6B` 子目录。另需约 1.01 GB 空间。启动时加 `-MandarinReviewDirectory`。Windows 先用平时的模型出原稿，点「整理」后才复听普通话录音。出现「采用所选改词」时，核对前后文字再逐条确认。点「换回原稿」可撤销这些修改。 [固定版本的模型文件](https://huggingface.co/csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30/tree/6f16bd378457e13f36ccf3910df9017f96c346fb) · [模型来源与许可](https://huggingface.co/FunAudioLLM/Fun-ASR-Nano-2512)
@@ -161,6 +173,18 @@ The command below starts in mixed mode and also makes Mandarin and English avail
 ```powershell
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\x-asr' -ReviewSpeechModelDirectory 'D:\RimeLab\sensevoice'
 ```
+
+### Precision English
+
+Save the Parakeet v2 INT8 files `encoder.int8.onnx`, `decoder.int8.onnx`, `joiner.int8.onnx`, and `tokens.txt` in one folder. They take about 631 MiB. In the dictation window, select **Add speech pack**, choose that folder, and select **Precision English** under **Speech language**. Use **Chinese + English** for mixed dictation. [Pinned model files](https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/tree/84b478d541cdbf0c296a7ab5f1e20a6f8f998114) · [Model and license](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2)
+
+This command starts with Mandarin and adds the English option. Selecting **Precision English** verifies and loads the additional model. Dictation starts with a raw draft. Choose **Format** to review possible formulas or terms. Switching modes preserves your current draft and suggestions.
+
+```powershell
+.\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh -EnglishAccuracyDirectory 'D:\RimeLab\parakeet-v2'
+```
+
+For an English-first launch, point `-ModelDirectory` directly at the Parakeet folder. Use `-ReviewSpeechModelDirectory` for a SenseVoice pack if you also want Mandarin and standard English available.
 
 ### Optional Mandarin review
 

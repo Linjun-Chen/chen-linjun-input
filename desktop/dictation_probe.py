@@ -28,6 +28,14 @@ X_ASR_DIRECT_SECONDS = 40
 WINDOW_SECONDS = 24
 MANDARIN_REVIEW_MODEL = "mandarin-review"
 MANDARIN_REVIEW_SECONDS = 15
+# csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8, revision 84b478d541cdbf0c296a7ab5f1e20a6f8f998114.
+PARAKEET_MODEL = "parakeet-v2"
+PARAKEET_FILES = {
+    "encoder.int8.onnx": "92a10bd9c23936ea0566c29f963bc57c2a5df4261b6a8921c39abea66557ca8b",
+    "decoder.int8.onnx": "4d097bae3bac5c96018d5293ba39f1b657296102b142affda40378f38b020f41",
+    "joiner.int8.onnx": "77a29f3e5ac7d37074e0af465391b80f314015d5b97f0f90c6c7767f1d56f428",
+    "tokens.txt": "ec182b70dd42113aff6c5372c75cac58c952443eb22322f57bbd7f53977d497d",
+}
 # csukuangfj/sherpa-onnx-funasr-nano-int8-2025-12-30, revision 6f16bd378457e13f36ccf3910df9017f96c346fb.
 MANDARIN_REVIEW_FILES = {
     "encoder_adaptor.int8.onnx": "f36dea2e30fbc33b5db1d7a7265cc976c5e5586c77b042d5adb1ad27c72db422",
@@ -45,6 +53,7 @@ MODELS = {
         "joiner-epoch-99-avg-1.int8.onnx",
         "tokens.txt",
     ),
+    PARAKEET_MODEL: tuple(PARAKEET_FILES),
 }
 
 
@@ -64,6 +73,17 @@ def recognizer(directory, model, language, *, use_itn=True):
             model=str(paths[0]), language=language, use_itn=use_itn, **common,
         )
     encoder, decoder, joiner = map(str, paths[:3])
+    if model == PARAKEET_MODEL:
+        if language != "en":
+            raise ValueError("Parakeet v2 requires English recognition.")
+        for path in paths:
+            with path.open("rb") as source:
+                if file_digest(source, "sha256").hexdigest() != PARAKEET_FILES[path.name]:
+                    raise ValueError(f"English speech pack checksum mismatch: {path.name}")
+        return OfflineRecognizer.from_transducer(
+            encoder=encoder, decoder=decoder, joiner=joiner, model_type="nemo_transducer",
+            decoding_method="greedy_search", **common,
+        )
     return OfflineRecognizer.from_transducer(
         encoder=encoder, decoder=decoder, joiner=joiner, decoding_method="modified_beam_search", **common,
     )
@@ -123,7 +143,7 @@ def decode(engine, pcm, rate=RATE, *, model="sensevoice", language="auto", cance
         windows = dict(window_seconds=MANDARIN_REVIEW_SECONDS, search_seconds=5, target_seconds=10)
     elif model == "x-asr":
         direct_limit = X_ASR_DIRECT_SECONDS * rate
-    elif model == "sensevoice" and language == "zh":
+    elif model == PARAKEET_MODEL or (model == "sensevoice" and language == "zh"):
         direct_limit = WINDOW_SECONDS * rate
     else:
         direct_limit = len(samples)
@@ -187,13 +207,15 @@ def number_review_decoders(directory, model, language, pcm, rate=RATE, *, multip
                            speech_review_directory=None, alternate_engine=None):
     if model == "x-asr":
         directory, model, language = speech_review_directory, "sensevoice", "auto"
+    elif model == PARAKEET_MODEL:
+        directory, model, language = speech_review_directory, "sensevoice", "en"
     rehear = number_review_decoder(directory, model, language, pcm, rate, alternate_engine=alternate_engine)
     multiplier = number_review_decoder(multiplier_directory, MULTIPLIER_MODEL, language, pcm, rate) if rehear else None
     return rehear, multiplier
 
 
 def letter_review_decoder(directory, primary_model, pcm, rate=RATE, *, alternate_engine=None):
-    if directory is None or primary_model != "sensevoice" or not 0 < len(pcm) <= 2 * rate * 8:
+    if directory is None or primary_model not in ("sensevoice", PARAKEET_MODEL) or not 0 < len(pcm) <= 2 * rate * 8:
         return None
 
     def rehear():
@@ -355,18 +377,19 @@ def main():
     parser.add_argument("wav", type=Path)
     parser.add_argument("--model-dir", type=Path, required=True, help="Directory holding the extracted Android model files")
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
-    parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice model folder for X-ASR review")
+    parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice folder to review other models")
     parser.add_argument("--letter-review-model-dir", type=Path, help="Optional X-ASR model folder for letter subscripts")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
-    parser.add_argument("--language", choices=("auto", "zh", "en"), default="auto", help="SenseVoice language")
+    parser.add_argument("--language", choices=("auto", "zh", "en"), help="Recognition language")
     parser.add_argument("--format", action="store_true", help="Preview the original and formatted transcript with JDK 21")
     args = parser.parse_args()
+    language = args.language or ("en" if args.model == PARAKEET_MODEL else "auto")
     try:
         pcm = recording(args.wav)
-        engine = recognizer(args.model_dir, args.model, args.language)
-        raw = decode(engine, pcm, model=args.model, language=args.language)
+        engine = recognizer(args.model_dir, args.model, language)
+        raw = decode(engine, pcm, model=args.model, language=language)
         if args.format:
-            reviews = number_review_decoders(args.model_dir, args.model, args.language, pcm,
+            reviews = number_review_decoders(args.model_dir, args.model, language, pcm,
                                              multiplier_directory=args.number_review_dir,
                                              speech_review_directory=args.review_speech_model_dir)
             letter = letter_review_decoder(args.letter_review_model_dir, args.model, pcm)
@@ -382,7 +405,7 @@ def main():
         parser.exit(1, f"Could not preview the transcript. {detail}\n")
     except TimeoutExpired:
         parser.exit(1, "The local formatter did not respond in time.\n")
-    except (ImportError, OSError, ValueError, wave.Error) as error:
+    except (ImportError, OSError, RuntimeError, ValueError, wave.Error) as error:
         parser.exit(1, f"{error}\n")
 
 
