@@ -577,7 +577,7 @@ public final class InlineVoice {
         bar.setGravity(Gravity.CENTER_VERTICAL);
         boolean canReplace = Build.VERSION.SDK_INT >= 34 && writtenRange != null;
         if (reviewFormula) {
-            addAction(bar, style, t("整理", "Format"), () -> previewTerm(nextTerm));
+            addAction(bar, style, t("整理", "Format"), () -> formatWithFormulaReview(() -> previewTerm(nextTerm)));
         } else if (canFormat) {
             addAction(bar, style, canReplace ? t("整理", "Format") : t("整理稿", "Draft"), () ->
                 formatWithFormulaReview(this::formatWritten));
@@ -694,7 +694,7 @@ public final class InlineVoice {
         boolean offerFormula = copyOnly && draft.formulaSuggestion;
         String alternate = offerFormula ? t("整理", "Format") : offerDraft ? t("查看整理稿", "View draft")
             : offerTerms ? t("术语建议", "Term suggestions") : t("重说", "Retry");
-        Runnable onAlternate = offerFormula ? () -> previewTerm(0)
+        Runnable onAlternate = offerFormula ? () -> formatWithFormulaReview(() -> previewTerm(0))
             : offerDraft ? () -> formatWithFormulaReview(() -> showCopy(draft.formatted))
             : offerTerms ? () -> previewTerm(0) : this::startCapture;
         panel.review(t("听写原稿", "Original dictation"), draft.raw, copyOnly ? manualNote() : duration,
@@ -723,10 +723,11 @@ public final class InlineVoice {
                 index + 1, draft.suggestions().size());
             change = t("核对公式后再采用。", "Review the formula before applying.");
         }
-        String alternate = draft.numberSuggestion ? t("保留原数字", "Keep original number")
+        String alternate = formulaChoice ? t("下一条公式", "Next formula")
+            : draft.numberSuggestion ? t("保留原数字", "Keep original number")
             : draft.letterSuggestion ? t("保留原稿", "Keep original")
-            : formulaChoice ? t("下一条公式", "Next formula") : t("下一条", "Next");
-        Runnable onAlternate = draft.reheardFormula() ? () -> {
+            : t("下一条", "Next");
+        Runnable onAlternate = draft.reheardFormula() && !formulaChoice ? () -> {
             if (canReplace) formatWritten();
             else showCopy(draft.formatted);
         } : nextIndex == index ? null : () -> previewTerm(nextIndex);

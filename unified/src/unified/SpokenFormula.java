@@ -462,6 +462,15 @@ final class SpokenFormula {
         "(?<![" + REVIEW_NUMBER_CHARS + "])(?:" + POSSIBLE_HUNDREDS + FRACTION_BAR.pattern() + FRACTION_OPERAND
         + "|" + FRACTION_OPERAND + FRACTION_BAR.pattern() + POSSIBLE_HUNDREDS
         + ")(?![" + REVIEW_NUMBER_CHARS + "])");
+    private static final String DENOMINATOR_BOUNDARY = "(?<![" + REVIEW_NUMBER_CHARS + "])";
+    private static final Pattern MERGED_TEEN_DENOMINATOR =
+        Pattern.compile(DENOMINATOR_BOUNDARY + "10[1-9]" + FRACTION_BAR.pattern());
+    private static final Pattern SPOKEN_TEEN_DENOMINATOR =
+        Pattern.compile(DENOMINATOR_BOUNDARY + "(十[一二三四五六七八九])" + FRACTION_BAR.pattern());
+    private static final Pattern FRACTION_LETTER_PAUSE = Pattern.compile("(" + FRACTION_BAR.pattern() + INTEGER
+        + ")[ \\t　]*[，,][ \\t　]*(?=[小大][写寫]" + LETTER_LABEL + "[A-Za-z]" + LATIN_END + ")");
+    private static final Pattern MANDARIN_CASED_VARIABLE =
+        Pattern.compile("([小大][写寫]" + LETTER_LABEL + ")([A-Za-z]|\\p{IsHan})" + LATIN_END);
     private static final Pattern WHOLE_DIVISION = Pattern.compile("(?:" + PAUSE + ")?整[体體]除"
         + CHINESE_OPERATOR_JOIN + "以");
     private static final Pattern NEXT_OPERATION = Pattern.compile("(?:" + PAUSE + ")?再" + CHINESE_OPERATOR_JOIN);
@@ -927,7 +936,8 @@ final class SpokenFormula {
         // A recognizer can insert a comma within a numeral or within 分之.
         String body = EQUATION_NUMBER_PAUSE.matcher(input.in(raw)).replaceAll("");
         Matcher equality = SPELLED_EQUALITY.matcher(body);
-        if (!equality.find() || !equality.find() && !INSERTED_ONE.matcher(body).find()) return null;
+        if (!equality.find() || !equality.find() && !INSERTED_ONE.matcher(body).find()
+                && !MERGED_TEEN_DENOMINATOR.matcher(body).find()) return null;
         List<List<String>> sides = numericEqualitySides(body);
         return sides.isEmpty() || consistentArithmetic(reviewEquation(body))
             ? null : new NumericEquationReview(target, labeled, sides);
@@ -975,7 +985,8 @@ final class SpokenFormula {
                 List<String> before = sides.get(i);
                 List<String> after = heard.get(i);
                 if (before.equals(after)) unchanged.add(before);
-                else if (++changed > 2 || !oneChangedOperand(before, after, body, single)) return null;
+                else if (++changed > 2 || !oneChangedOperand(before, after, body, single)
+                        && !(single && repeatedTeenDenominator(before, after, heard, body))) return null;
             }
             if (changed == 0 || unchanged.size() < (single ? 1 : 2)) return null;
             String reading = withoutFinalPeriod(body.trim());
@@ -1012,6 +1023,38 @@ final class SpokenFormula {
                 if (number(tens.group()).equals(after)) return true;
             }
             return false;
+        }
+
+        private static boolean repeatedTeenDenominator(List<String> before, List<String> after,
+                                                       List<List<String>> heardSides, String spoken) {
+            if (before.size() != after.size()) return false;
+            String denominator = "";
+            int changes = 0;
+            for (int i = 0; i < before.size(); i++) {
+                String merged = before.get(i);
+                String heard = after.get(i);
+                if (merged.equals(heard)) continue;
+                if (i + 1 == after.size() || !after.get(i + 1).equals("/") || heard.length() != 2
+                        || heard.charAt(0) != '1' || heard.charAt(1) < '1' || heard.charAt(1) > '9'
+                        || !merged.equals("10" + heard.charAt(1)) || ++changes > 3) return false;
+                if (!denominator.isEmpty() && !denominator.equals(heard)) return false;
+                denominator = heard;
+            }
+            if (changes < 2) return false;
+            // Count the written-out denominators as well as the matching values in the token stream.
+            // A digit-only reread cannot identify which occurrence was spoken as a teen.
+            int occurrences = 0;
+            for (List<String> side : heardSides) {
+                for (int i = 0; i + 1 < side.size(); i++) {
+                    if (side.get(i).equals(denominator) && side.get(i + 1).equals("/")) occurrences++;
+                }
+            }
+            int spelled = 0;
+            Matcher teens = SPOKEN_TEEN_DENOMINATOR.matcher(spoken);
+            while (teens.find()) {
+                if (denominator.equals(number(teens.group(1)))) spelled++;
+            }
+            return spelled == occurrences;
         }
     }
 
@@ -1583,19 +1626,81 @@ final class SpokenFormula {
 
     private static List<VoicePhraseHints.Change> algebraFractionChoices(String text, String original, String reading) {
         if (!formatExpression(original).equals(original)) return List.of();
-        String spelled = spellAlgebraLetters(reading);
-        SpokenFormula parser = new SpokenFormula(spelled, false, true);
-        String formula = parser.parse(true, Grouping.EXPLICIT);
-        if (formula == null || parser.at != spelled.length() || !parser.hasAlgebraFraction || parser.hasUnits) {
-            return List.of();
-        }
+        String formula = algebraFractionReading(reading);
+        if (formula == null) return List.of();
         int start = text.indexOf(original);
         int end = start + original.length();
         VoicePhraseHints.Change first = new VoicePhraseHints.Change(start, end, original, formula);
-        if (EXPLICIT_LETTER_CASE.matcher(spelled).find()) return List.of(first);
+        if (EXPLICIT_LETTER_CASE.matcher(reading).find()) return List.of(first);
         String lowercase = inferredVariableCase(formula);
         return lowercase.equals(formula) ? List.of(first)
             : List.of(first, new VoicePhraseHints.Change(start, end, original, lowercase));
+    }
+
+    private static String algebraFractionReading(String reading) {
+        String spelled = FRACTION_LETTER_PAUSE.matcher(spellAlgebraLetters(reading)).replaceAll("$1 ");
+        SpokenFormula parser = new SpokenFormula(spelled, false, true);
+        String formula = parser.parse(true, Grouping.EXPLICIT);
+        return parser.at == spelled.length() && parser.hasAlgebraFraction && !parser.hasUnits ? formula : null;
+    }
+
+    static boolean canRecheckFractionVariable(String raw, VoicePhraseHints.Change choice) {
+        FractionVariable reading = FractionVariable.read(raw);
+        return reading != null && (choice == null
+            || raw.trim().equals(choice.before) && choice.spelling.equals(reading.formula()));
+    }
+
+    static List<VoicePhraseHints.Change> recheckedFractionVariable(String raw, String formatted, String spoken) {
+        FractionVariable original = FractionVariable.read(raw);
+        FractionVariable alternate = FractionVariable.read(spoken);
+        if (original == null || alternate == null || !alternate.hasLetter() || original.letter == alternate.letter
+                || !original.template.equals(alternate.template)) return List.of();
+        VoicePhraseHints.Change proposed = new VoicePhraseHints.Change(0, formatted.length(), formatted, alternate.formula());
+        if (!original.hasLetter()) return List.of(proposed);
+        // A different recognizer can recover a letter, but agreement on the other
+        // operands does not prove which letter was said. Keep both readings.
+        VoicePhraseHints.Change given = new VoicePhraseHints.Change(0, formatted.length(), formatted, original.formula());
+        return List.of(given, proposed);
+    }
+
+    private static final class FractionVariable {
+        final String template;
+        final char letter;
+        final int position;
+
+        FractionVariable(String template, char letter, int position) {
+            this.template = template;
+            this.letter = letter;
+            this.position = position;
+        }
+
+        static FractionVariable read(String text) {
+            if (text.length() > 160 || !text.contains("分之") || LITERAL_NOTE.matcher(text).find()) return null;
+            String reading = withoutFinalPeriod(text.trim());
+            Matcher named = MANDARIN_CASED_VARIABLE.matcher(reading);
+            if (!named.find()) return null;
+            int start = named.start(2);
+            char letter = named.group(2).charAt(0);
+            boolean lower = LOWERCASE_LABEL.matcher(named.group(1)).matches();
+            char placeholder = lower ? 'q' : 'Q';
+            if (named.find()) return null;
+            String template = algebraFractionReading(reading.substring(0, start) + placeholder + reading.substring(start + 1));
+            if (template == null) return null;
+            int position = template.indexOf(placeholder);
+            String lowerTemplate = template.toLowerCase(Locale.ROOT);
+            if (position < 0 || lowerTemplate.indexOf('q') != position || lowerTemplate.lastIndexOf('q') != position)
+                return null;
+            return new FractionVariable(template, lower ? Character.toLowerCase(letter)
+                : Character.toUpperCase(letter), position);
+        }
+
+        boolean hasLetter() {
+            return letter >= 'a' && letter <= 'z' || letter >= 'A' && letter <= 'Z';
+        }
+
+        String formula() {
+            return template.substring(0, position) + letter + template.substring(position + 1);
+        }
     }
 
     private static String inferredVariableCase(String formula) {

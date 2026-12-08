@@ -18,6 +18,8 @@
 
 如果底数已经写好，可以单独口述「得平方」。点「整理」得到 `²`，插入到数字或字母后面即可。整条算式可以直接说「二的平方等于四」，整理成 `2²=4`。
 
+在 Word 中需要可编辑的分式时，按 `Alt+=` 打开公式框，选择 UnicodeMath，再填入如 `a/(b+c)` 的线性公式并转换为专业格式。 [Word 的线性公式用法](https://support.microsoft.com/en-us/word/linear-format-equations-using-unicodemath-and-latex-in-word)
+
 「九的平方根等于三」可以整理成 `√9=3`，「八的立方根等于二」可以整理成 `∛8=2`。根号里有分数或加减时，读出「左括号」和「右括号」。在英语模式也可以说 “the cube root of eight equals two”。 [手机和电脑的数学输入](../unified/BETA-170.md)
 
 带系数也可以一起说。「四小写字母 A 加一等于五」点「整理」得到 `4a+1=5`。没说大小写时，整理沿用原稿的字母，若出现小写建议可以核对后点「采用公式」。根号包括整个 `2x+5` 时，说「根号下左括号，二 x 加五，右括号」。 [算式示例和手机键码](../unified/BETA-172.md)
@@ -111,6 +113,8 @@ In a supported editor, press **Ctrl+Alt+R** to record and press it again for a r
 Speak both parentheses around a function’s argument. Say “cosine open parenthesis zero close parenthesis equals one” and choose **Format** for `cos(0)=1`. You can also say “natural log open parenthesis one close parenthesis equals zero”. [Dictate functions on Android and Windows](../unified/BETA-158.md#english)
 
 In Mandarin mode, say 「得平方」 to add an exponent after a number already in the editor. Choose **Format** for `²` and insert it at the caret. For a whole equation in English, “two squared equals four” formats as `2²=4`.
+
+For an editable fraction in Word, press `Alt+=`, select UnicodeMath, enter a linear equation such as `a/(b+c)`, and convert it to Professional format. [Linear equations in Word](https://support.microsoft.com/en-us/word/linear-format-equations-using-unicodemath-and-latex-in-word)
 
 If the draft shows F for “four” or N for “nine” in a short equation, choose **Format** to check the recording again. Review the proposed equation before choosing **Apply formula**. For algebra with letter names, add the Chinese + English speech pack and switch back to your usual recognition mode. [More dictation examples](../unified/BETA-175.md#english)
 

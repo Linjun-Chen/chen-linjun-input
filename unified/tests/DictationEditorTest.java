@@ -49,6 +49,8 @@ public final class DictationEditorTest {
         namedSumMultiplierReview();
         alternativeFormulaScopes();
         algebraFractionSuggestions();
+        fractionVariableReview();
+        repeatedTeenDenominatorReview();
         unclearFractionReview();
         interruptedMultiplication();
         spokenNumberReview();
@@ -1065,6 +1067,58 @@ public final class DictationEditorTest {
             same("leave ambiguous or incomplete fraction alone / " + control, false,
                 DictationEditor.draft(control, null, "", true).formulaSuggestion);
         }
+    }
+
+    private static void fractionVariableReview() {
+        String raw = "11分之5小写字母 C 加3分之2等于7。";
+        String second = "十一分之五小写字母 Z 加三分之二等于七。";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("an explicit variable in a fractional coefficient can be reviewed", true, draft.canReviewLetterScript());
+        same("keep the first known formula before listening again", "(5/11)c+2/3=7", accept(draft, 0));
+        DictationEditor.Draft heard = draft.withLetterScriptReview(second);
+        same("retain the original dictated text", raw, heard.raw);
+        same("the original letter stays an option", "(5/11)c+2/3=7", accept(heard, 0));
+        same("offer the second reading for confirmation", "(5/11)z+2/3=7", accept(heard, 1));
+        same("the unconfirmed draft survives rehearing", draft.formatted, heard.withAcceptedTerms(new BitSet()));
+        same("do not rehear a completed review", false, heard.canReviewLetterScript());
+        for (String mismatch : new String[] {
+            "", "小写字母 Z", second.replace("小写", "大写"), second.replace("小写字母 ", ""),
+            second.replace("等于七", "等于八"), second.replace("加三", "减三"), "原样记录" + second,
+            "十一分之五小写字母 C 加三分之二等于七。"
+        }) {
+            same("decline another reading without matching context", draft, draft.withLetterScriptReview(mismatch));
+        }
+        DictationEditor.Draft unclear = DictationEditor.draft("12分之5小写字母句乘9。", null, "", true);
+        same("offer a complete formula when the variable was unclear", "(5/12)g×9",
+            accept(unclear.withLetterScriptReview("十二分之五小写字母 G 乘九。"), 0));
+        same("a comma may interrupt an explicitly named fractional coefficient", "7÷((3/5)y)",
+            accept(DictationEditor.draft("7除以左括号5分之3，小写字母Y右括号。", null, "", true), 0));
+        same("never ask to infer a variable while copying prose", false,
+            DictationEditor.draft("照抄" + raw, null, "", true).canReviewLetterScript());
+        same("inference requires Format", false, DictationEditor.draft(raw, null, "", false).canReviewLetterScript());
+    }
+
+    private static void repeatedTeenDenominatorReview() {
+        String raw = "4分之1乘101分之2加3分之1乘101分之3加12分之5乘11分之4等于66分之19。";
+        String second = "四分之一乘十一分之二加三分之一乘十一分之三加十二分之五乘十一分之四等于六十六分之十九";
+        DictationEditor.Draft draft = DictationEditor.draft(raw, null, "", true);
+        same("request a literal second reading", true, draft.canReviewNumbers());
+        same("leave the recognized numbers before confirmation", false, draft.formulaSuggestion);
+        DictationEditor.Draft heard = draft.withNumberReview(second);
+        same("two matching spoken denominators restore the exact equality", "1/4×(2/11)+1/3×(3/11)+5/12×(4/11)=19/66",
+            accept(heard, 0));
+        same("unconfirmed numbers stay intact", draft.formatted, heard.withAcceptedTerms(new BitSet()));
+        same("raw numbers stay recoverable", raw, heard.raw);
+        for (String mismatch : new String[] {
+            "", "十一分之二", second.replace("十一", "11"), second.replaceFirst("十一", "11"),
+            second.replaceFirst("十一", "一百零一"), second.replace("十九", "十八"),
+            second.replace("加三分之", "减三分之"), "照抄" + second
+        }) {
+            same("a matching fraction spelling and equality are both required", draft, draft.withNumberReview(mismatch));
+        }
+        DictationEditor.Draft actual = DictationEditor.draft("101分之3加101分之5等于101分之8。", null, "", true);
+        same("valid hundreds cannot be replaced by a second equally valid equation", actual,
+            actual.withNumberReview("十一分之三加十一分之五等于十一分之八"));
     }
 
     private static void unclearFractionReview() {

@@ -298,7 +298,7 @@ class TranscriptFormatter:
     def preview_choices(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
         self.prepare()
         formatted, formulas, eligible, multiplier, letter, terms = self.review("--review", text)
-        if not formulas and letter and rehear_letter is not None:
+        if letter and rehear_letter is not None:
             spoken = rehear_letter()
             if spoken:
                 formatted, formulas, _, _, _, _ = self.review("--review-letter", text + "\0" + spoken)

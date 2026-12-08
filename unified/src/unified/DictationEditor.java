@@ -475,7 +475,7 @@ final class DictationEditor {
 
         private Draft(String raw, VoicePhraseHints.Suggestion hint, Map<String, String> aliases,
                 boolean tidy, boolean normalizeNumbers, boolean mixedSpacing,
-                VoicePhraseHints.Change reviewed, boolean letterReview, boolean mandarinReview) {
+                List<VoicePhraseHints.Change> reviewed, boolean letterReview, boolean mandarinReview) {
             this.raw = raw;
             this.aliases = aliases;
             this.tidy = tidy;
@@ -486,7 +486,7 @@ final class DictationEditor {
             numberSuggestion = reviewed != null && !letterReview;
             letterSuggestion = reviewed != null && letterReview;
             mandarinSuggestion = mandarinReview;
-            formulas = reviewed != null ? List.of(reviewed)
+            formulas = reviewed != null ? reviewed
                 : canSuggest && tidy && applyTerms(raw, aliases).equals(raw) ? SpokenFormula.suggestCorrections(raw)
                 : List.of();
             formulaSuggestion = !formulas.isEmpty();
@@ -494,7 +494,11 @@ final class DictationEditor {
         }
 
         private boolean canReviewFormula() {
-            return tidy && !formulaSuggestion && !preserveOriginal(raw) && applyTerms(raw, aliases).equals(raw);
+            return !formulaSuggestion && canReviewText();
+        }
+
+        private boolean canReviewText() {
+            return tidy && !preserveOriginal(raw) && applyTerms(raw, aliases).equals(raw);
         }
 
         boolean canReviewNumbers() {
@@ -502,7 +506,9 @@ final class DictationEditor {
         }
 
         boolean canReviewLetterScript() {
-            return canReviewFormula() && SpokenFormula.canRecheckSpokenLetters(raw);
+            if (reheardFormula() || formulas.size() > 1 || !canReviewText()) return false;
+            return !formulaSuggestion && SpokenFormula.canRecheckSpokenLetters(raw)
+                || SpokenFormula.canRecheckFractionVariable(raw, formulaSuggestion ? formulas.get(0) : null);
         }
 
         boolean canReviewMultiplier() {
@@ -521,12 +527,17 @@ final class DictationEditor {
 
         Draft withLetterScriptReview(String spoken) {
             if (spoken.isEmpty() || !canReviewLetterScript()) return this;
+            List<VoicePhraseHints.Change> choices = SpokenFormula.recheckedFractionVariable(raw, formatted, spoken);
+            if (!choices.isEmpty()) {
+                return new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, choices, true, false);
+            }
+            if (formulaSuggestion) return this;
             return withFormulaReview(SpokenFormula.recheckedSpokenLetters(raw, formatted, spoken), true);
         }
 
         private Draft withFormulaReview(VoicePhraseHints.Change correction, boolean letterReview) {
             return correction == null ? this
-                : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, correction, letterReview, false);
+                : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, List.of(correction), letterReview, false);
         }
 
         boolean canReviewMandarin() {
