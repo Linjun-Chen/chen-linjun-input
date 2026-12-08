@@ -16,6 +16,8 @@
 | --- | --- |
 | 得平方 | ² |
 | 三 x 的平方加二 x 等于九 | 3x²+2x=9 |
+| 十六与四的商的平方 | (16÷4)² |
+| 二十四除以三与四的积 | 24÷(3×4)（核对后采用） |
 | 五分之二小写字母 X | (2/5)x |
 | 小写字母 B 分之小写字母 A | a/b |
 | Seven divided by opening parenthesis two capital R closing parenthesis equals three | 7÷(2R)=3 |
@@ -44,6 +46,7 @@
 - On Android, type `2` followed by `depingfang` in Rime full Pinyin or `depkfh` in Xiaohe. Select `²` to get `2²`. You can also tap the symbol on **123**. Formulas are inserted as Unicode text.
 - To type `(2/5)x`, enter `wufenzhierx` in full Pinyin or `wuffvierx` in Xiaohe and select the formula. This supports `x`, `y`, and `z` in either case, with optional powers and subscripts. Use 左括号 and 右括号 around the term when the whole term is a factor or divisor.
 - Hold Space to dictate on Android. On Windows, use the dictation window or enable the `Ctrl+Alt+R` recording shortcut. Choose **Format** once the raw draft appears.
+- In Mandarin, 「十六与四的商的平方」 formats as `(16÷4)²`. For 「二十四除以三与四的积」, review the suggested `24÷(3×4)` before applying it.
 - Say 五分之二小写字母 X for `(2/5)x` or 小写字母 B 分之小写字母 A for `a/b`. Review the suggested formula. If two options appear, use **Next formula** on Android or the **Formula** dropdown on Windows.
 - Say “squared” to get `²`, or “uppercase H squared” for `H²`. For `7÷(2R)=3`, say “seven divided by opening parenthesis two capital R closing parenthesis equals three”.
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.

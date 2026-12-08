@@ -18,6 +18,8 @@
 
 如果底数已经写好，可以单独口述「得平方」。点「整理」得到 `²`，插入到数字或字母后面即可。整条算式可以直接说「二的平方等于四」，整理成 `2²=4`。
 
+口述「十六与四的商的平方」，点「整理」得到 `(16÷4)²`。「二十四除以三与四的积」会给出 `24÷(3×4)` 的建议。核对括号范围后点「采用公式」。
+
 在 Word 中需要可编辑的分式时，按 `Alt+=` 打开公式框，选择 UnicodeMath，再填入如 `a/(b+c)` 的线性公式并转换为专业格式。 [Word 的线性公式用法](https://support.microsoft.com/en-us/word/linear-format-equations-using-unicodemath-and-latex-in-word)
 
 「九的平方根等于三」可以整理成 `√9=3`，「八的立方根等于二」可以整理成 `∛8=2`。根号里有分数或加减时，读出「左括号」和「右括号」。在英语模式也可以说 “the cube root of eight equals two”。 [手机和电脑的数学输入](../unified/BETA-170.md)
@@ -113,6 +115,8 @@ In a supported editor, press **Ctrl+Alt+R** to record and press it again for a r
 Speak both parentheses around a function’s argument. Say “cosine open parenthesis zero close parenthesis equals one” and choose **Format** for `cos(0)=1`. You can also say “natural log open parenthesis one close parenthesis equals zero”. [Dictate functions on Android and Windows](../unified/BETA-158.md#english)
 
 In Mandarin mode, say 「得平方」 to add an exponent after a number already in the editor. Choose **Format** for `²` and insert it at the caret. For a whole equation in English, “two squared equals four” formats as `2²=4`.
+
+The Mandarin phrase 「十六与四的商的平方」 formats as `(16÷4)²`. For 「二十四除以三与四的积」, check the suggested grouping `24÷(3×4)` before choosing **Apply formula**.
 
 For an editable fraction in Word, press `Alt+=`, select UnicodeMath, enter a linear equation such as `a/(b+c)`, and convert it to Professional format. [Linear equations in Word](https://support.microsoft.com/en-us/word/linear-format-equations-using-unicodemath-and-latex-in-word)
 

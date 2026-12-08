@@ -474,7 +474,7 @@ final class SpokenFormula {
     private static final Pattern WHOLE_DIVISION = Pattern.compile("(?:" + PAUSE + ")?整[体體]除"
         + CHINESE_OPERATOR_JOIN + "以");
     private static final Pattern NEXT_OPERATION = Pattern.compile("(?:" + PAUSE + ")?再" + CHINESE_OPERATOR_JOIN);
-    private static final Pattern SUM_LINK = Pattern.compile("[与與和]");
+    private static final Pattern GROUP_LINK = Pattern.compile("[与與和]");
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern EXACT_DECIMAL = Pattern.compile("[0-9]+(?:\\.[0-9]+)?");
@@ -2936,12 +2936,18 @@ final class SpokenFormula {
         int proposedGroups = 0;
         while (true) {
             Matcher operator = take(OPERATOR);
-            boolean linkedSum = operator == null && take(SUM_LINK) != null;
-            if (operator == null && !linkedSum) break;
-            // A spoken conjunction must connect only the two operands of a named sum.
-            if (linkedSum && groupOperator != 0 && !(grouping == Grouping.NAMED_OPERAND
+            boolean linked = operator == null && take(GROUP_LINK) != null;
+            if (operator == null && !linked) break;
+            // A conjunction connects only the two operands of one named calculation.
+            if (linked && groupOperator != 0 && !(grouping == Grouping.NAMED_OPERAND
                     && (groupOperator == '×' || groupOperator == '÷'))) return null;
-            char symbol = linkedSum ? '+' : operatorSymbol(operator);
+            Operand next = operand();
+            if (next == null) return null;
+            Matcher suffix = take(GROUP_SUFFIX);
+            char namedOperator = suffix == null ? 0
+                : GROUP_OPERATORS.charAt(GROUP_SUFFIXES.indexOf(suffix.group(1).charAt(0)));
+            if (linked && namedOperator == 0) return null;
+            char symbol = linked ? namedOperator : operatorSymbol(operator);
             if ("+−×÷".indexOf(symbol) < 0) {
                 if (!allowComparison || (comparison != 0 && (comparison != '=' || symbol != '='))) return null;
                 equalityChain = comparison == '=';
@@ -2953,7 +2959,7 @@ final class SpokenFormula {
             } else {
                 if (grouping == Grouping.NAMED_OPERAND) {
                     // A named product, sum or quotient can start after a different multiplication or division.
-                    if (symbol != groupOperator) {
+                    if (linked || symbol != groupOperator) {
                         proposedGroupStart = groupOperator == '×' || groupOperator == '÷' ? operandStart : -1;
                         proposedGroupOuterOperator = groupOperator;
                         trailingOperators = 0;
@@ -2966,11 +2972,10 @@ final class SpokenFormula {
                         proposedGroupStart = -1;
                     }
                 }
-                ambiguousGroup |= groupOperator != 0 && (groupOperator != symbol || symbol == '−' || symbol == '÷');
+                ambiguousGroup |= groupOperator != 0
+                    && (linked || groupOperator != symbol || symbol == '−' || symbol == '÷');
                 groupOperator = symbol;
             }
-            Operand next = operand();
-            if (next == null) return null;
             // A reviewed fractional coefficient has explicit coefficient parentheses.
             // Dividing by the whole product still needs parentheses around both factors.
             if ((symbol == '÷' || symbol == '×' && grouping != Grouping.NAMED_OPERAND)
@@ -2987,11 +2992,8 @@ final class SpokenFormula {
             operandStart = result.length();
             result.append(next.after(symbol));
             hasMath = true;
-            Matcher suffix = take(GROUP_SUFFIX);
-            if (linkedSum && (suffix == null || !suffix.group(1).equals("和"))) return null;
             if (suffix != null) {
                 // A named group can wrap a homogeneous calculation on this side of the comparison.
-                char namedOperator = GROUP_OPERATORS.charAt(GROUP_SUFFIXES.indexOf(suffix.group(1).charAt(0)));
                 if (groupOperator != namedOperator) return null;
                 int start = groupStart;
                 if (ambiguousGroup) {

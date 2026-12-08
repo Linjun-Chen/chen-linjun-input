@@ -42,6 +42,7 @@ public final class DictationEditorTest {
         fractionSpeechReview();
         compoundFormulaSuggestions();
         namedFormulaOperands();
+        namedCalculationsWithConjunctions();
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
@@ -819,6 +820,28 @@ public final class DictationEditorTest {
         }) {
             DictationEditor.Draft draft = DictationEditor.draft(text, null, "", true);
             same("leave invalid or ambiguous scope intact / " + text, false, draft.formulaSuggestion);
+        }
+    }
+
+    private static void namedCalculationsWithConjunctions() {
+        same("product of two operands", "(7×8)", SpokenFormula.format("七与八的积"));
+        same("traditional product wording", "(9×4)", SpokenFormula.format("九與四之積"));
+        same("ordered difference", "(4−9)", SpokenFormula.format("四与九的差"));
+        same("power applies to the quotient", "(16÷4)²", SpokenFormula.format("十六与四的商的平方"));
+        for (String[] example : new String[][] {
+            {"二十四除以三与四的积。", "24÷(3×4)"},
+            {"二乘三与四的积的平方等于二百八十八。", "2×(3×4)²=288"},
+        }) {
+            DictationEditor.Draft draft = DictationEditor.draft(example[0], null, "", true);
+            same("scope remains open until confirmed", example[0], draft.formatted);
+            same("accept the named calculation", example[1], accept(draft, 0));
+            same("raw speech remains available", example[0], draft.raw);
+        }
+        for (String text : new String[] {"七与八的积分快过期了。", "请照抄公式是七与八的积。",
+                                         "二十除以三与四的积等于五。", "一百除以十与零的商等于二十。"}) {
+            DictationEditor.Draft draft = DictationEditor.draft(text, null, "", true);
+            same("retain source wording", text, draft.formatted);
+            same("no proposal when the scope is unjustified", false, draft.formulaSuggestion);
         }
     }
 
