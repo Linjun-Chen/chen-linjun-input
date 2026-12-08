@@ -478,6 +478,7 @@ final class SpokenFormula {
     private static final Pattern ARITHMETIC = Pattern.compile("[+−×÷=≠≥≤><]");
     private static final Pattern NUMERIC_VALUE = Pattern.compile("[0-9]+(?:\\.[0-9]+|/[0-9]+)?%?");
     private static final Pattern EXACT_DECIMAL = Pattern.compile("[0-9]+(?:\\.[0-9]+)?");
+    private static final Pattern MEASURED_RESULT_VALUE = Pattern.compile(REVIEW_VALUE);
     private static final Pattern NUMBER_RECHECK = Pattern.compile("[0-9]+[./%]|[0-9]{3,}");
     private static final Pattern EQUATION_NUMBER_PAUSE = Pattern.compile(
         "(?:(?<=[0-9])[，,][ \\t　]*(?=[0-9])|(?<=分)[，,][ \\t　]*(?=之))");
@@ -1730,6 +1731,8 @@ final class SpokenFormula {
         VoicePhraseHints.Change mixed = suggestMixedFraction(text);
         if (mixed != null) return mixed;
         if (text.length() > 160) return null;
+        VoicePhraseHints.Change measuredResult = suggestMeasuredResult(text);
+        if (measuredResult != null) return measuredResult;
         VoicePhraseHints.Change algebra = suggestAlgebraOperand(text);
         if (algebra != null) return algebra;
         VoicePhraseHints.Change change = suggestClosingBracket(text);
@@ -1761,6 +1764,40 @@ final class SpokenFormula {
         if (fraction != null) return fraction;
         VoicePhraseHints.Change boundary = formulaBoundary(text);
         return boundary == null || INSERTED_ONE.matcher(boundary.before).find() ? null : boundary;
+    }
+
+    private static VoicePhraseHints.Change suggestMeasuredResult(String text) {
+        if (LITERAL_NOTE.matcher(text).find()) return null;
+        String original = text.trim();
+        // An ordinal such as "eighth" can otherwise look like a number followed by hours.
+        if (BARE_RESULT_ORDINAL.matcher(original).find()) return null;
+        Matcher heading = HEADING.matcher(original);
+        boolean labeled = heading.lookingAt();
+        String label = labeled ? heading.group() + " " : "";
+        String input = withoutFinalPeriod(original.substring(labeled ? afterHeadingPause(original, heading.end()) : 0));
+        Matcher equality = OPERATOR.matcher(input);
+        while (equality.find()) {
+            if (operatorSymbol(equality) != '=') continue;
+            String left = input.substring(0, equality.start()).trim();
+            String right = input.substring(equality.end()).trim();
+            if (!simpleNamedScopes(left)) return null;
+            SpokenFormula amount = new SpokenFormula(right);
+            Operand result = amount.operand();
+            if (result == null || amount.at != right.length() || !amount.hasUnits) return null;
+            int unitStart = result.text.indexOf(' ');
+            if (unitStart < 0) return null;
+            String value = result.text.substring(0, unitStart);
+            if (!MEASURED_RESULT_VALUE.matcher(value).matches()) return null;
+            SpokenFormula calculation = new SpokenFormula(left);
+            String expression = calculation.parse(false, Grouping.EXPLICIT);
+            // The result retains the unit the speaker gave. The exact check applies to the numbers only.
+            if (expression == null || calculation.at != left.length() || !calculation.hasMath
+                    || calculation.hasUnits || !consistentArithmetic(expression + "=" + value)) return null;
+            int start = text.indexOf(original);
+            return new VoicePhraseHints.Change(start, start + original.length(), original,
+                label + expression + "=" + result.text);
+        }
+        return null;
     }
 
     private static List<VoicePhraseHints.Change> fractionProductScopes(String text, String original, String reading) {

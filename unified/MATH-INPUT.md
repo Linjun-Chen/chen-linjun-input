@@ -19,12 +19,15 @@
 | 三 x 的平方加二 x 等于九 | 3x²+2x=9 |
 | 十六与四的商的平方 | (16÷4)² |
 | 二十四除以三与四的积 | 24÷(3×4)（核对后采用） |
+| 四乘六等于二十四平方米 | 4×6=24 m²（核对后采用） |
 | 五分之二小写字母 X | (2/5)x |
 | 小写字母 B 分之小写字母 A | a/b |
 | Seven divided by opening parenthesis two capital R closing parenthesis equals three | 7÷(2R)=3 |
 | Uppercase H squared | H² |
 
 若原稿把 “capital R” 写成 “capital are”，完整算式能解析时会显示公式建议。核对后点「采用这条建议」或 Windows 的「采用公式」。可随时换回原稿。需要括住多项时读出「左括号」「右括号」。
+
+结果带单位时，整理会检查报出的数值是否与左边算式精确吻合。核对公式建议中的数值和单位后再采用。说「十五除以三等于五升每秒」可以得到 `15÷3=5 L/s`。约等的结果和普通数量描述会保留原有写法。
 
 说「六除以二乘三的积」时，整理会建议 6÷(2×3)。说「七分之五乘一除以二十一分之十的商」时，建议 5/7×(1÷(10/21))。核对括号范围后再采用。根号和幂次同时出现时，读出括号来标明先算哪一步。
 
@@ -49,6 +52,7 @@
 - To type `(2/5)x`, enter `wufenzhierx` in full Pinyin or `wuffvierx` in Xiaohe and select the formula. This supports `x`, `y`, and `z` in either case, with optional powers and subscripts. Use 左括号 and 右括号 around the term when the whole term is a factor or divisor.
 - Hold Space to dictate on Android. On Windows, use the dictation window or enable the `Ctrl+Alt+R` recording shortcut. Choose **Format** once the raw draft appears.
 - In Mandarin, 「十六与四的商的平方」 formats as `(16÷4)²`. For 「二十四除以三与四的积」, review the suggested `24÷(3×4)` before applying it.
+- When the result includes a unit, **Format** checks whether the stated value exactly matches the calculation. Say “three times six equals eighteen joules” to get the suggestion `3×6=18 J`. Check the value and unit before applying it. Approximate results and ordinary descriptions keep their original wording.
 - Say 五分之二小写字母 X for `(2/5)x` or 小写字母 B 分之小写字母 A for `a/b`. Review the suggested formula. If two options appear, use **Next formula** on Android or the **Formula** dropdown on Windows.
 - Say “squared” to get `²`, or “uppercase H squared” for `H²`. For `7÷(2R)=3`, say “seven divided by opening parenthesis two capital R closing parenthesis equals three”.
 - If “capital R” appears as “capital are”, check the formula after choosing **Format** and choose **Apply this suggestion** or **Apply formula**. **Restore original** brings back the raw draft.

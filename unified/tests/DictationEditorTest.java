@@ -43,6 +43,7 @@ public final class DictationEditorTest {
         compoundFormulaSuggestions();
         namedFormulaOperands();
         namedCalculationsWithConjunctions();
+        measuredResultSuggestions();
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
@@ -787,6 +788,31 @@ public final class DictationEditorTest {
             DictationEditor.Draft review = DictationEditor.draft(control, null, "", true);
             same("ambiguous, invalid or verbatim compound formula / " + control, false, review.formulaSuggestion);
             same("no inferred change / " + control, review.formatted, acceptAll(review));
+        }
+    }
+
+    private static void measuredResultSuggestions() {
+        for (String[] example : new String[][] {
+            {"0.4乘2乘3.14乘1.5加0.4乘0.4乘3.14乘2等于4.7728平方米。",
+                "0.4×2×3.14×1.5+0.4×0.4×3.14×2=4.7728 m²"},
+            {"eight divided by two equals four kilograms per cubic meter.", "8÷2=4 kg/m³"},
+            {"公式是，十 minus three 等于 seven 秒。", "公式是 10−3=7 s"},
+        }) {
+            String spoken = example[0];
+            same("keep the raw measurement until Format", spoken, DictationEditor.draft(spoken, null, "", false).formatted);
+            DictationEditor.Draft review = DictationEditor.draft(spoken, null, "", true);
+            same("retain the measurement before confirmation", spoken, review.withAcceptedTerms(new BitSet()));
+            same("preview the matching result with its unit", true, review.formulaSuggestion);
+            same("apply the confirmed result", example[1], accept(review, 0));
+            same("restore the original measurement", spoken, review.raw);
+        }
+        for (String spoken : new String[] {
+            "九除以二等于四米。", "三加二等于五米左右。", "三米加两米等于五米。",
+            "一除以零等于三千克。", "请原样照抄，算式是三乘四等于十二平方米。",
+            "2 to the third power equals eighth", "八减七小于二秒。",
+        }) {
+            same("do not infer a measured result for " + spoken, false,
+                DictationEditor.draft(spoken, null, "", true).formulaSuggestion);
         }
     }
 
