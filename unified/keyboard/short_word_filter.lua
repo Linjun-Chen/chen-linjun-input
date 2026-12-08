@@ -3,6 +3,7 @@ local M = {}
 
 function M.init(env)
     env.shards = {}
+    env.directory = "short_word_data"
     env.translator = Component.ScriptTranslator(env.engine, "suishen_mixed_span", "script_translator")
 end
 
@@ -13,7 +14,7 @@ end
 local function lookup(env, code)
     local first = code:sub(1, 1)
     if env.shards[first] == nil then
-        local path = rime_api.get_user_data_dir() .. "/lua/short_word_data/" .. first .. ".txt"
+        local path = rime_api.get_user_data_dir() .. "/lua/" .. env.directory .. "/" .. first .. ".txt"
         local file = io.open(path, "rb")
         env.shards[first] = file and ("\n" .. file:read("*a")) or ""
         if file then file:close() end
@@ -87,5 +88,53 @@ function M.func(input, env)
         if addition then yield(addition) end
     end
 end
+
+local glossary = {fini = M.fini}
+
+function glossary.init(env)
+    env.shards = {}
+    env.directory = "glossary_initials"
+    env.page_size = env.engine.schema.config:get_int("menu/page_size") or 7
+end
+
+function glossary.func(input, env)
+    local ctx = env.engine.context
+    local code = code_for_lookup(ctx)
+    local word, reading
+    if code and not ctx:get_option("traditionalization") then word, reading = lookup(env, code) end
+    local next_candidate, stream = input:iter()
+    if not word then
+        for candidate in next_candidate, stream do yield(candidate) end
+        return
+    end
+
+    local page = {}
+    for rank = 1, env.page_size do
+        local candidate = next_candidate(stream)
+        if not candidate then break end
+        page[rank] = candidate
+        if candidate.text == word or (rank == 1 and candidate.text:find("[%z\1-\127]")) then
+            word = nil
+            break
+        end
+    end
+
+    local addition
+    local tail = page[env.page_size]
+    -- The initials identify one checked reading. Keep earlier candidates and learned phrases.
+    if word and (not tail or (env.page_size > 1 and tail:get_genuine().type ~= "user_phrase")) then
+        env.translator = env.translator or Component.ScriptTranslator(env.engine, "suishen_mixed_span", "script_translator")
+        addition = expand(env, code, word, reading)
+    end
+    local preceding = addition and math.min(#page, env.page_size - 1) or #page
+    for rank = 1, preceding do yield(page[rank]) end
+    if addition then yield(addition) end
+    for rank = preceding + 1, #page do yield(page[rank]) end
+    for candidate in next_candidate, stream do
+        if not addition or candidate.text ~= word then yield(candidate) end
+    end
+end
+
+M.glossary = glossary
 
 return M

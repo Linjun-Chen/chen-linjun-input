@@ -42,6 +42,20 @@ class ExactPrefixTest(unittest.TestCase):
                 "威尼斯湾\tweinisiwa\t1",
             ])
 
+            write_exact_prefix_table(
+                catalog, target, glossary_tables=[glossary],
+                preserved_glossary={"qingshisha": "青石山", "shuilunjia": "水轮间"},
+            )
+            self.assertEqual([line for line in target.read_text(encoding="utf-8").splitlines()
+                              if not line.startswith("#")], [
+                "蓝石土\tlanshit\t1",
+                "青石山\tqingshisha\t1",
+                "威尼斯湾\tweinisiwa\t1",
+            ])
+            with self.assertRaisesRegex(ValueError, "Invalid preserved glossary prefix"):
+                write_exact_prefix_table(catalog, target, glossary_tables=[glossary],
+                                         preserved_glossary={"qingshisha": "不存在的词"})
+
     def test_requires_one_missing_key_and_a_unique_catalog_completion(self):
         # Give the writer unsorted input. Cap the cases at ordinary letter-code prefixes.
         rows = (

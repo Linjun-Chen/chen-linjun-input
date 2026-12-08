@@ -11,7 +11,7 @@ import shutil
 from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZipFile
 
-from build_initials import install_initials
+from build_initials import install_glossary_initials, install_initials
 from build_next_word_pack import MODEL as ENGLISH_MODEL
 
 
@@ -170,8 +170,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10199"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.199"'),
+        ("versionCode = 20261101", "versionCode = 10200"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.200"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -1962,10 +1962,13 @@ def dictionary_pinyin_codes(source):
                 yield fields[0], fields[1].replace(" ", "")
 
 
-def glossary_prefix_completions(profile, tables, occupied, catalog):
+def glossary_prefix_completions(profile, tables, occupied, catalog, preserved):
     words = dict(chain.from_iterable(dictionary_pinyin_codes(table) for table in tables))
     extra = {prefix: word for prefix, word in exact_prefix_completions(words).items()
              if prefix not in occupied and len(prefix) <= 48}
+    for prefix, word in preserved.items():
+        if extra.get(prefix) != word:
+            raise ValueError(f"Invalid preserved glossary prefix: {prefix} {word}")
     lengths = sorted({len(prefix) for prefix in extra})
     stock = [profile / "rime_ice.dict.yaml", profile / "suishen_collocations.dict.yaml",
              *sorted((profile / "cn_dicts").glob("*.dict.yaml"))]
@@ -1976,13 +1979,14 @@ def glossary_prefix_completions(profile, tables, occupied, catalog):
                 break
             prefix = code[:length]
             target = extra.get(prefix)
-            # Keep prefixes with one interpretation across the bundled full codes.
-            if target is not None and (target != word or words[target] != code):
+            # Previously shipped prefixes may share a longer reading, but never a complete code.
+            if (target is not None and (target != word or words[target] != code)
+                    and (prefix not in preserved or len(code) == length)):
                 del extra[prefix]
     return extra
 
 
-def write_exact_prefix_table(source, output, preserved=None, glossary_tables=()):
+def write_exact_prefix_table(source, output, preserved=None, glossary_tables=(), preserved_glossary=None):
     headers = []
     words = {}
     for line in source.read_text(encoding="utf-8").splitlines():
@@ -2003,7 +2007,7 @@ def write_exact_prefix_table(source, output, preserved=None, glossary_tables=())
         aliases.update(preserved)
     rows = [f"{word}\t{prefix}\t1" for prefix, word in sorted(aliases.items())]
     if glossary_tables:
-        extra = glossary_prefix_completions(output.parent, glossary_tables, aliases, words)
+        extra = glossary_prefix_completions(output.parent, glossary_tables, aliases, words, preserved_glossary or {})
         headers.append("# Additional completions from the bundled statistics, media and place-name glossaries.")
         rows.extend(f"{word}\t{prefix}\t1" for prefix, word in sorted(extra.items()))
     save(output, "\n".join(headers + rows) + "\n")
@@ -2014,8 +2018,11 @@ def install_exact_dictionary(assets):
     profile = assets / "rime"
     manifest = json.loads((source / "exact-words.json").read_text(encoding="utf-8"))
     glossary = json.loads((source / "statistics-media-places.json").read_text(encoding="utf-8"))
-    glossary_tables = [profile / "cn_dicts" / f"{table['name']}.dict.yaml"
-                       for table in glossary["tables"] if table.get("enabled", True)]
+    previous_prefixes = json.loads((source / "preserved-glossary-prefixes.json").read_text(encoding="utf-8"))["tables"]
+    enabled_glossaries = [table["name"] for table in glossary["tables"] if table.get("enabled", True)]
+    glossary_tables = [profile / "cn_dicts" / f"{name}.dict.yaml" for name in enabled_glossaries]
+    preserved_glossary = {prefix: word for name in enabled_glossaries
+                          for prefix, word in previous_prefixes.get(name, {}).items()}
     for scheme in ("full", "flypy"):
         filename = f"suishen_exact_words_{scheme}.txt"
         spec = manifest["tables"][scheme]
@@ -2025,7 +2032,8 @@ def install_exact_dictionary(assets):
         shutil.copyfile(source / filename, profile / filename)
         preserved = manifest.get("preserved_prefixes", {}).get(scheme)
         write_exact_prefix_table(source / filename, profile / f"suishen_exact_prefix_{scheme}.txt", preserved,
-                                 glossary_tables if scheme == "full" else ())
+                                 glossary_tables if scheme == "full" else (),
+                                 preserved_glossary if scheme == "full" else None)
     shutil.copyfile(source / "exact-words.json", assets / "licenses/suishen-dictionary/exact-words.json")
     initials = source / "township-initials.json"
     spec = json.loads(initials.read_text(encoding="utf-8"))
@@ -2404,6 +2412,12 @@ def package_assets(args, output):
     write_input_overlays(profile, english, bool(args.profile), bundled_mixed)
     if not args.profile:
         install_exact_dictionary(assets)
+        glossary_tables = []
+        for manifest in ("civil-social.json", "economics-electrical.json"):
+            glossary = json.loads((HERE / "dictionaries" / manifest).read_text(encoding="utf-8"))
+            glossary_tables.extend(profile / "cn_dicts" / f"{table['name']}.dict.yaml"
+                                   for table in glossary["tables"] if table.get("enabled", True))
+        install_glossary_initials(profile, glossary_tables)
         for scheme in ("full", "flypy"):
             add_exact_words(profile, scheme)
     save(profile / "default.custom.yaml", f"patch:\n  __include: suishen_menu.custom:/patch\n  schema_list:\n    - schema: rime_ice\n    - schema: {english}\n")

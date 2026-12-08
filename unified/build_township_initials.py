@@ -10,16 +10,13 @@ import re
 from zipfile import ZipFile
 
 from build_exact_dictionary import RIME, TOWNSHIP_SOURCE, existing_catalog, stock_dictionary, township_rows
+from build_initials import RESERVED_TABLES
 from prepare import digest, save
 
 
 TABLE = "suishen_township_initials.txt"
 MANIFEST = "township-initials.json"
 CODE = re.compile(r"[bpmfdtnlgkhjqxzcsryw]{4,8}")
-RESERVED_TABLES = {
-    "suishen_exact_words_full.txt", "suishen_exact_prefix_full.txt",
-    "suishen_reviewed_initials.txt", "suishen_mixed.txt", "suishen_expansion_mixed_full.txt",
-}
 
 
 def reserved_codes(apk):

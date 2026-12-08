@@ -1,0 +1,60 @@
+{
+  "baseline": "1.0.0-beta.199",
+  "baseline_apk_sha256": "e9cb16021109e847984985a2eeb42560b29dc26369e23f4ac3214eac207e012d",
+  "prefix_table_sha256": "c5bef5c1e712dd255b7bbd80d255c314235060b06b13bbdb039194b9e2a5b871",
+  "tables": {
+    "suishen_expansion_reference_media": {
+      "bufenfuda": "部分负担",
+      "daodequa": "道德权",
+      "dianzhuangt": "点状图",
+      "fangbianchouyan": "方便抽样",
+      "fushumosh": "附属模式",
+      "guojiliudon": "国际流动",
+      "huanxiangpia": "幻想片",
+      "jibingshengxin": "疾病盛行",
+      "kuaizhuangt": "块状图",
+      "sheyingjil": "摄影纪录",
+      "suiyiguyon": "随意雇佣",
+      "tianyef": "田野法",
+      "tidaixingzhengyijieju": "替代性争议解决",
+      "xiangzhengji": "象征界",
+      "xuanzexingguyon": "选择性雇用",
+      "yanjiulunl": "研究伦理",
+      "youhaifeiqiw": "有害废弃物",
+      "ziwoyunxin": "自我运行",
+      "zuishixia": "最适线"
+    },
+    "suishen_expansion_reference_places": {
+      "bidengden": "比登登",
+      "caifat": "采法特",
+      "duxida": "杜夕岛",
+      "hanmidunh": "汉米顿河",
+      "hulaib": "胡来巴",
+      "kelakeji": "克拉克岬",
+      "liantil": "连提拉",
+      "shengwangl": "生旺里",
+      "zuanshiya": "钻石岩"
+    },
+    "suishen_expansion_reference_statistics": {
+      "biaozhunhuacanch": "标准化残差",
+      "bilichouyan": "比例抽样",
+      "danyiguzhan": "单一故障",
+      "fuhedanwe": "复合单位",
+      "gerenjil": "个人几率",
+      "gongzijiangl": "工资奖励",
+      "guanjianlian": "关键量",
+      "jiandanhuigu": "简单回归",
+      "jiaochaxianggua": "交叉相关",
+      "jihejil": "几何几率",
+      "jizhongcansh": "集中参数",
+      "shezhiwuch": "设置误差",
+      "shichangmoxin": "市场模型",
+      "shousuof": "收缩法",
+      "wuchat": "误差图",
+      "yinguomoxin": "因果模型",
+      "yishibubia": "依时不变",
+      "zongxuanfuweil": "总悬浮微粒",
+      "zuixiaoyuqisunsh": "最小预期损失"
+    }
+  }
+}

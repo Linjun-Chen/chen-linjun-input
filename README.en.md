@@ -18,7 +18,7 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
-Android beta.199 adds 7,299 civil engineering and sociology terms in the APK. [Install, type maths, and sync](unified/BETA-199.md#english) · [Optional precision English pack](unified/BETA-198.md#english)
+Android beta.200 indexes Full Pinyin initials for 5,849 technical terms. [Installation and input](unified/BETA-200.md#english) · [Civil engineering and sociology glossaries in beta.199](unified/BETA-199.md#english) · [Optional precision English pack](unified/BETA-198.md#english)
 
 Full Pinyin and Xiaohe can compose Chinese with capitalized acronyms in phrases such as 重连 VPN 后再试. Digits can also stay inside acronyms like `SHA256`. [Full Pinyin and Xiaohe keystrokes](unified/BETA-128.md#mixed-input) · [Acronyms with digits](unified/BETA-48.md#english)
 
