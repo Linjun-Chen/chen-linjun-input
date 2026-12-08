@@ -1,7 +1,9 @@
 """Regression coverage for the Windows preflight check and same-take retry."""
 
 from array import array
+from math import pi, sin
 from pathlib import Path
+from random import Random
 from tempfile import TemporaryDirectory
 from threading import Event
 from types import SimpleNamespace
@@ -40,6 +42,22 @@ class SpeechDetectorTest(unittest.TestCase):
         self.assertIs(second, SpeechDecision.REVIEW)
         self.assertEqual(vad.reset.call_count, 2)
         load.assert_called_once()
+
+    def test_quiet_retry_requires_a_sustained_voiced_interval(self):
+        vad = Mock()
+        vad.empty.return_value = True
+        vad.is_speech_detected.side_effect = lambda: vad.reset.call_count == 2
+        rng = Random(102)
+        voiced = array("h", (round(55 * sin(2 * pi * 200 * i / RATE)) for i in range(RATE // 4)))
+        noise = array("h", (rng.randint(-55, 55) for _ in voiced))
+        lead_in = array("h", [0]) * (RATE // 5)
+        for signal, outcome in ((voiced, SpeechDecision.RECOGNIZE), (noise, SpeechDecision.REVIEW)):
+            vad.reset.reset_mock()
+            pcm = (lead_in + signal + lead_in).tobytes()
+            detector = SpeechDetector()
+            with patch.object(detector, "_load", return_value=vad):
+                self.assertIs(detector.check(pcm, RATE, cancelled=lambda: False), outcome)
+            self.assertEqual(vad.reset.call_count, 2)
 
     def test_modified_detector_is_rejected_before_native_load(self):
         fake_sherpa = SimpleNamespace(VadModelConfig=Mock(), VoiceActivityDetector=Mock())

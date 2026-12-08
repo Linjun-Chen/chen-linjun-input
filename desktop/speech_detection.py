@@ -12,6 +12,7 @@ import sys
 RATE = 16_000
 WINDOW = 512
 MIN_RMS = .00018
+RECOVERY_MAX_FRAMES = 2 * RATE
 MODEL = Path(__file__).with_name("silero_vad.onnx")
 MODEL_SHA256 = "9e2449e1087496d8d4caba907f23e0bd3f78d91fa552479bb9c23ac09cbb1fd6"
 
@@ -37,6 +38,48 @@ def detector_samples(samples, rate):
         output.append(round(sum(block) / len(block)))
         start = end
     return output
+
+
+def has_voiced_run(samples, cancelled):
+    """Look for sustained vocal periodicity before accepting extra gain."""
+    # Estimate pitch at 4 kHz in 30 ms windows with a 10 ms step.
+    reduced = [sum(samples[start:start + 4]) / 4 for start in range(0, len(samples), 4)]
+    frames = []
+    for start in range(0, len(reduced) - 119, 40):
+        block = reduced[start:start + 120]
+        mean = sum(block) / len(block)
+        centered = [sample - mean for sample in block]
+        frames.append((centered, sum(sample * sample for sample in centered)))
+    power_floor = max(120 * 4 ** 2, max((power for _, power in frames), default=0) / 36)
+
+    run = previous_lag = 0
+    for frame, power in frames:
+        if cancelled():
+            return False
+        lag = 0
+        if power > power_floor:
+            best = .70
+            # A lag of 9 to 57 samples covers roughly 70–440 Hz.
+            for candidate in range(9, 58):
+                lead, tail = frame[:-candidate], frame[candidate:]
+                dot = sum(before * after for before, after in zip(lead, tail))
+                if dot <= 0:
+                    continue
+                norm = sqrt(sum(value * value for value in lead) * sum(value * value for value in tail))
+                if norm:
+                    correlation = dot / norm
+                    if correlation >= best:
+                        best, lag = correlation, candidate
+        if not lag:
+            run = 0
+        elif previous_lag and abs(lag - previous_lag) <= previous_lag / 2:
+            run += 1
+        else:
+            run = 1
+        previous_lag = lag
+        if run >= 7:
+            return True
+    return False
 
 
 class SpeechDetector:
@@ -67,6 +110,7 @@ class SpeechDetector:
             return SpeechDecision.EMPTY
 
         samples = detector_samples(samples, rate)
+        short = len(samples) <= RECOVERY_MAX_FRAMES
         samples.extend([0] * (-len(samples) % WINDOW))
         starts = range(0, len(samples), WINDOW)
         powers = [sum(sample * sample for sample in samples[start:start + WINDOW]) for start in starts]
@@ -77,15 +121,28 @@ class SpeechDetector:
         # Recover quiet speech for the detector. The decoder still receives
         # the original waveform, including its pauses and recording level.
         quiet_frames = sum(power <= peak_power / 64 for power in powers)
-        if quiet_frames * 5 >= len(powers):
+        has_quiet_gaps = quiet_frames * 5 >= len(powers)
+        if has_quiet_gaps:
             gain = min(9, max(1, .029 / peak))
         else:
             gain = min(8, max(1, .022 / peak))
-        scale = gain / 32768
         support_power = WINDOW * (32768 * max(MIN_RMS, peak * .07)) ** 2
 
         if self._vad is None:
             self._vad = self._load()
+        decision = self._scan(samples, starts, powers, gain, support_power, cancelled)
+        # Give a very soft, short take a second pass with more gain. Require
+        # a sustained voiced interval as well as the detector's speech result.
+        recovery_gain = min(24, .029 / peak)
+        if decision is not SpeechDecision.REVIEW or not short or not has_quiet_gaps or recovery_gain <= gain:
+            return decision
+        second = self._scan(samples, starts, powers, recovery_gain, support_power, cancelled)
+        if second is SpeechDecision.RECOGNIZE and not has_voiced_run(samples, cancelled):
+            return SpeechDecision.EMPTY if cancelled() else SpeechDecision.REVIEW
+        return second
+
+    def _scan(self, samples, starts, powers, gain, support_power, cancelled):
+        scale = gain / 32768
         vad = self._vad
         vad.reset()
         recent = 0
