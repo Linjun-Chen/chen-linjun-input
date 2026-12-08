@@ -76,13 +76,15 @@
 
 下载 Parakeet v2 INT8 的 `encoder.int8.onnx`、`decoder.int8.onnx`、`joiner.int8.onnx` 和 `tokens.txt` 到同一个文件夹，约占 631 MiB。在听写窗口点「添加语音包」选这个文件夹，然后在「识别语言」选「英语（精准）」。说中英混合内容时，选「中英混说」。 [固定版本的四个文件](https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/tree/84b478d541cdbf0c296a7ab5f1e20a6f8f998114) · [模型与许可](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2)
 
-可以用下方命令同时提供常规语音包和精准英语选项。窗口先加载普通话模型，选「英语（精准）」时才校验并加载大模型。听写先出一份原稿，点「整理」后再核对公式或术语。切换语言时，当前原稿和建议会保留。
+可以用下方命令同时提供常规语音包和精准英语选项。窗口先加载普通话模型，之后可切到「英语（精准）」。听写先出一份原稿，点「整理」后再核对公式或术语。切换语言时，当前原稿和建议会保留。
 
 ```powershell
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh -EnglishAccuracyDirectory 'D:\RimeLab\parakeet-v2'
 ```
 
 日常只用精准英语时，可以直接把 `-ModelDirectory` 指向 Parakeet 文件夹。加 `-ReviewSpeechModelDirectory` 选常规 SenseVoice 文件夹，窗口也能切回普通话或常规英语。
+
+安装精准英语包后，也可以用常规英语说 “energy calculation, eight times seven equals fifty-six joules”。在某些不超过八秒的算式里，点「整理」会用同一份录音复听。如果两次识别的算式一致，可核对 `8×7=56 J` 后点「采用公式」。同音词建议可以在下拉框里切换，点「换回原稿」可恢复刚识别的文本。
 
 ### 可选的普通话复听
 
@@ -182,13 +184,15 @@ The command below starts in mixed mode and also makes Mandarin and English avail
 
 Save the Parakeet v2 INT8 files `encoder.int8.onnx`, `decoder.int8.onnx`, `joiner.int8.onnx`, and `tokens.txt` in one folder. They take about 631 MiB. In the dictation window, select **Add speech pack**, choose that folder, and select **Precision English** under **Speech language**. Use **Chinese + English** for mixed dictation. [Pinned model files](https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/tree/84b478d541cdbf0c296a7ab5f1e20a6f8f998114) · [Model and license](https://huggingface.co/nvidia/parakeet-tdt-0.6b-v2)
 
-This command starts with Mandarin and adds the English option. Selecting **Precision English** verifies and loads the additional model. Dictation starts with a raw draft. Choose **Format** to review possible formulas or terms. Switching modes preserves your current draft and suggestions.
+This command starts with Mandarin and adds the English option. You can then switch to **Precision English**. Dictation starts with a raw draft. Choose **Format** to review possible formulas or terms. Switching modes preserves your current draft and suggestions.
 
 ```powershell
 .\desktop\Start-Dictation.ps1 -ModelDirectory 'D:\RimeLab\sensevoice' -Language zh -EnglishAccuracyDirectory 'D:\RimeLab\parakeet-v2'
 ```
 
 For an English-first launch, point `-ModelDirectory` directly at the Parakeet folder. Use `-ReviewSpeechModelDirectory` for a SenseVoice pack if you also want Mandarin and standard English available.
+
+With the precision pack installed, try “energy calculation, eight times seven equals fifty-six joules” in standard English mode. For some equations up to eight seconds, **Format** rechecks the same recording. If the equation agrees in both readings, review a suggestion such as `8×7=56 J` and select **Apply formula**. The list shows any alternate homophone spelling. **Restore draft** recovers the initial transcript.
 
 ### Optional Mandarin review
 

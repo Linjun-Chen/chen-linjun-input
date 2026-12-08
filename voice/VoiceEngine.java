@@ -75,7 +75,7 @@ final class VoiceEngine {
 
     static String decodeNumberReview(File directory, String language, float[] samples, boolean retryWithAdjustedTail,
             Predicate<String> corroborates) {
-        boolean supported = X_ASR.equals(language) ? supportsLetterReview(samples.length)
+        boolean supported = X_ASR.equals(language) || PARAKEET.equals(language) ? supportsLetterReview(samples.length)
             : supportsNumberReview(NUMBER_REVIEW.equals(language) ? "zh" : language, samples.length);
         if (!supported) return "";
         VoiceEngine retry = new VoiceEngine();

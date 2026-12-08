@@ -215,14 +215,26 @@ def number_review_decoders(directory, model, language, pcm, rate=RATE, *, multip
 
 
 def letter_review_decoder(directory, primary_model, pcm, rate=RATE, *, alternate_engine=None):
-    if directory is None or primary_model not in ("sensevoice", PARAKEET_MODEL) or not 0 < len(pcm) <= 2 * rate * 8:
+    if primary_model not in ("sensevoice", PARAKEET_MODEL):
+        return None
+    return _formula_review_decoder(directory, "x-asr", "auto", pcm, rate, alternate_engine)
+
+
+def energy_review_decoder(directory, primary_model, language, pcm, rate=RATE, *, alternate_engine=None):
+    if primary_model == PARAKEET_MODEL or language == "zh":
+        return None
+    return _formula_review_decoder(directory, PARAKEET_MODEL, "en", pcm, rate, alternate_engine)
+
+
+def _formula_review_decoder(directory, model, language, pcm, rate, alternate_engine):
+    if directory is None or not 0 < len(pcm) <= 2 * rate * 8:
         return None
 
     def rehear():
         try:
-            engine = (alternate_engine(directory, "x-asr", "auto") if alternate_engine is not None
-                      else recognizer(directory, "x-asr", "auto"))
-            return decode(engine, pcm, rate, model="x-asr")
+            load = alternate_engine if alternate_engine is not None else recognizer
+            engine = load(directory, model, language)
+            return decode(engine, pcm, rate, model=model, language=language)
         except (OSError, RuntimeError, ValueError):
             return ""
 
@@ -317,13 +329,18 @@ class TranscriptFormatter:
             terms,
         )
 
-    def preview_choices(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
+    def preview_choices(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None, rehear_energy=None):
         self.prepare()
         formatted, formulas, eligible, multiplier, letter, terms = self.review("--review", text)
         if letter and rehear_letter is not None:
             spoken = rehear_letter()
             if spoken:
                 formatted, formulas, _, _, _, _ = self.review("--review-letter", text + "\0" + spoken)
+        if (not formulas and rehear_energy is not None
+                and self._run_preview("--can-review-energy", text).strip() == b"true"):
+            spoken = rehear_energy()
+            if spoken:
+                formatted, formulas, _, _, _, _ = self.review("--review-energy", text + "\0" + spoken)
         if not formulas and eligible:
             for listen in (rehear_multiplier if multiplier else None, rehear):
                 if formulas:
@@ -333,12 +350,12 @@ class TranscriptFormatter:
                     formatted, formulas, _, _, _, _ = self.review("--review-number", text + "\0" + spoken)
         return formatted, formulas, {} if formulas else terms
 
-    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
-        formatted, formulas, terms = self.preview_choices(text, rehear, rehear_multiplier, rehear_letter)
+    def preview_with_terms(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None, rehear_energy=None):
+        formatted, formulas, terms = self.preview_choices(text, rehear, rehear_multiplier, rehear_letter, rehear_energy)
         return formatted, formulas[0] if formulas else None, terms
 
-    def preview(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None):
-        formatted, suggested, _ = self.preview_with_terms(text, rehear, rehear_multiplier, rehear_letter)
+    def preview(self, text, rehear=None, rehear_multiplier=None, rehear_letter=None, rehear_energy=None):
+        formatted, suggested, _ = self.preview_with_terms(text, rehear, rehear_multiplier, rehear_letter, rehear_energy)
         return formatted, suggested
 
     def apply_terms(self, text, accepted):
@@ -365,10 +382,10 @@ class TranscriptFormatter:
             self.command = None
 
 
-def preview_transcript(text, rehear=None, rehear_multiplier=None, rehear_letter=None):
+def preview_transcript(text, rehear=None, rehear_multiplier=None, rehear_letter=None, rehear_energy=None):
     formatter = TranscriptFormatter()
     try:
-        return formatter.preview(text, rehear, rehear_multiplier, rehear_letter)
+        return formatter.preview(text, rehear, rehear_multiplier, rehear_letter, rehear_energy)
     finally:
         formatter.close()
 
@@ -379,6 +396,7 @@ def main():
     parser.add_argument("--number-review-dir", type=Path, help="Optional extracted Mandarin number review model")
     parser.add_argument("--review-speech-model-dir", type=Path, help="Optional SenseVoice folder to review other models")
     parser.add_argument("--letter-review-model-dir", type=Path, help="Optional X-ASR model folder for letter subscripts")
+    parser.add_argument("--energy-review-model-dir", type=Path, help="Optional precision English model for energy units")
     parser.add_argument("--model", choices=MODELS, default="sensevoice")
     parser.add_argument("--language", choices=("auto", "zh", "en"), help="Recognition language")
     parser.add_argument("--format", action="store_true", help="Preview the original and formatted transcript with JDK 21")
@@ -393,7 +411,8 @@ def main():
                                              multiplier_directory=args.number_review_dir,
                                              speech_review_directory=args.review_speech_model_dir)
             letter = letter_review_decoder(args.letter_review_model_dir, args.model, pcm)
-            formatted, suggested = preview_transcript(raw, *reviews, letter)
+            energy = energy_review_decoder(args.energy_review_model_dir, args.model, language, pcm)
+            formatted, suggested = preview_transcript(raw, *reviews, letter, energy)
             output = {"raw": raw, "formatted": formatted}
             if suggested is not None:
                 output["formula_suggestion"] = suggested

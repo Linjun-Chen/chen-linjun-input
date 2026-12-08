@@ -14,29 +14,37 @@ public final class DictationPreview {
         String operation = args.length == 0 ? "" : args[0];
         boolean reviewedNumber = operation.equals("--review-number");
         boolean reviewedLetter = operation.equals("--review-letter");
+        boolean reviewedEnergy = operation.equals("--review-energy");
+        boolean energyAvailable = operation.equals("--can-review-energy");
         boolean reviewedMandarin = operation.equals("--review-mandarin");
         boolean applyMandarin = operation.equals("--apply-mandarin");
         boolean mandarinAvailable = operation.equals("--can-review-mandarin");
         boolean review = operation.equals("--review");
         boolean applyTerms = operation.equals("--apply-terms");
         String spoken = "";
-        if (reviewedNumber || reviewedLetter || reviewedMandarin || applyMandarin) {
+        if (reviewedNumber || reviewedLetter || reviewedEnergy || reviewedMandarin || applyMandarin) {
             int separator = raw.indexOf('\0');
             if (separator < 0) throw new IOException("Expected original and alternate transcripts");
             spoken = raw.substring(separator + 1);
             raw = raw.substring(0, separator);
         }
-        VoicePhraseHints.Suggestion hint = review || applyTerms || reviewedMandarin || applyMandarin || mandarinAvailable
+        VoicePhraseHints.Suggestion hint = review || applyTerms || reviewedEnergy || energyAvailable
+            || reviewedMandarin || applyMandarin || mandarinAvailable
             ? VoicePhraseHints.suggest(raw, "") : null;
         DictationEditor.Draft draft = DictationEditor.draft(raw, hint, "", true);
+        if (energyAvailable) {
+            System.out.println(draft.canReviewEnergyUnit());
+            return;
+        }
         if (mandarinAvailable) {
             System.out.println(draft.canReviewMandarin());
             return;
         }
         if (reviewedNumber) draft = draft.withNumberReview(spoken);
         if (reviewedLetter) draft = draft.withLetterScriptReview(spoken);
+        if (reviewedEnergy) draft = draft.withEnergyUnitReview(spoken);
         if (reviewedMandarin || applyMandarin) draft = draft.withMandarinReview(spoken);
-        if (reviewedNumber || reviewedLetter || reviewedMandarin || review) {
+        if (reviewedNumber || reviewedLetter || reviewedEnergy || reviewedMandarin || review) {
             Base64.Encoder encoder = Base64.getEncoder();
             System.out.println(encoder.encodeToString(draft.formatted.getBytes(StandardCharsets.UTF_8)));
             StringJoiner formulas = new StringJoiner(",");

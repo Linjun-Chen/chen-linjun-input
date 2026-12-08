@@ -46,6 +46,7 @@ public final class DictationEditorTest {
         measuredResultSuggestions();
         measuredResultReview();
         energyResultSuggestions();
+        energyUnitReview();
         formulaBoundarySuggestions();
         formulaBoundaryNumberReview();
         compoundNumberReview();
@@ -864,7 +865,6 @@ public final class DictationEditorTest {
 
     private static void energyResultSuggestions() {
         for (String[] example : new String[][] {
-            {"Energy calculation. Four times nine equals thirty-six joules.", "Energy calculation. 4×9=36 J"},
             {"Kinetic energy, fourteen plus eight equals twenty-two jewels.", "Kinetic energy, 14+8=22 J"},
             {"Energy in joules. 1.5 plus 6.5 equals eight.", "Energy in joules. 1.5+6.5=8 J"},
             {"Thermal energy in Js 59 minus 14 equals 45.", "Thermal energy in Js 59−14=45 J"},
@@ -888,6 +888,13 @@ public final class DictationEditorTest {
         same("the physics interpretation is available", "9×2=18 J", accept(review, 0));
         same("the literal count interpretation is available", "Nine times two equals eighteen jewels.", accept(review, 1));
         same("the two interpretations cannot be applied together", ambiguous, acceptAll(review));
+        String named = "Energy calculation. Four times nine equals thirty-six joules.";
+        review = DictationEditor.draft(named, null, "", true);
+        same("an energy heading without a stated unit still has two choices", 2, review.suggestions().size());
+        same("keep the energy interpretation first", "Energy calculation. 4×9=36 J", accept(review, 0));
+        same("the count spelling stays selectable", "Energy calculation. Four times nine equals thirty-six jewels.",
+            accept(review, 1));
+        same("keep the spoken text available", named, review.raw);
         for (String spoken : new String[] {
             "Energy calculation. Twenty-one plus eighteen equals thirty-nine.",
             "Energy calculation. Eight times nine equals seventy-one joules.",
@@ -904,6 +911,44 @@ public final class DictationEditorTest {
             same("ambiguous or invalid speech leaves no new suggestion / " + spoken, 0, untouched.suggestions().size());
             same("keep the original draft", spoken, untouched.raw);
         }
+    }
+
+    private static void energyUnitReview() {
+        String original = "Energy calculation 8 times 7 equals 56 gels.";
+        String exact = "Energy calculation. Eight times seven equals fifty-six joules.";
+        DictationEditor.Draft draft = DictationEditor.draft(original, null, "", true);
+        same("a suspect unit in a complete energy formula is eligible", true, draft.canReviewEnergyUnit());
+        same("there is no guess before corroboration", 0, draft.suggestions().size());
+        DictationEditor.Draft reviewed = draft.withEnergyUnitReview(exact);
+        same("rehearing provides a suggestion", true, reviewed.reheardFormula());
+        same("the original is still the editable draft", original, reviewed.formatted);
+        same("confirm the matched result and unit", "Energy calculation 8×7=56 J", accept(reviewed, 0));
+        same("undo can recover the exact transcript", original, reviewed.raw);
+        for (String alternate : new String[] {
+            "", "Energy calculation. Eight times seven equals fifty-seven joules.",
+            "Energy calculation. Seven times eight equals fifty-six joules.",
+            "Energy calculation. Eight times seven equals fifty-six kilojoules.",
+            "Energy calculation. Eight times seven equals fifty-six jewels.",
+            "Energy in J. Eight times seven equals fifty-six joules.",
+            "Thermal energy. Eight times seven equals fifty-six joules.",
+            "Eight times seven equals fifty-six joules.",
+        }) {
+            same("disagreement leaves the draft untouched / " + alternate, draft, draft.withEnergyUnitReview(alternate));
+        }
+        for (String ineligible : new String[] {
+            "Energy calculation. Eight times seven equals fifty-seven gels.",
+            "Energy calculation. Eight times seven equals fifty-six watts.",
+            "Eight times seven equals fifty-six gels.",
+            "Gem count. Eight times seven equals fifty-six gels.",
+            "Energy in J. Eight times seven equals fifty-six gels.",
+            "Energy calculation. Eight times seven equals fifty-six gels for the sample.",
+        }) {
+            same("leave this reading untouched / " + ineligible, false,
+                DictationEditor.draft(ineligible, null, "", true).canReviewEnergyUnit());
+        }
+        DictationEditor.Draft plain = DictationEditor.draft(original, null, "", false);
+        same("raw-only mode has no recheck", false, plain.canReviewEnergyUnit());
+        same("raw-only text stays verbatim", original, plain.withEnergyUnitReview(exact).formatted);
     }
 
     private static void namedFormulaOperands() {

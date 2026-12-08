@@ -15,8 +15,8 @@ import tkinter as tk
 from tkinter import filedialog, ttk
 
 from dictation_probe import (
-    MODELS, PARAKEET_MODEL, RATE, TranscriptFormatter, decode, letter_review_decoder, mandarin_review_decoder,
-    mandarin_review_recognizer, number_review_decoders, recognizer, recording,
+    MODELS, PARAKEET_MODEL, RATE, TranscriptFormatter, decode, energy_review_decoder, letter_review_decoder,
+    mandarin_review_decoder, mandarin_review_recognizer, number_review_decoders, recognizer, recording,
 )
 from speech_detection import SpeechDecision, SpeechDetector
 
@@ -362,7 +362,7 @@ class DictationWindow:
         if check_speech and self.model == "sensevoice":
             decision = self.speech_detector.check(pcm, rate, cancelled=self.closing.is_set)
             if decision is SpeechDecision.EMPTY:
-                return "", (None, None, None, None)
+                return "", (None, None, None, None, None)
             if decision is SpeechDecision.REVIEW:
                 return RecordingToReview(pcm, rate)
         raw = decode(self.engine, pcm, rate, model=self.model, language=self.language, cancelled=self.closing.is_set)
@@ -372,11 +372,13 @@ class DictationWindow:
         ) if raw else (None, None)
         letter = letter_review_decoder(self.model_paths.get("x-asr"), self.model, pcm, rate,
                                        alternate_engine=self.alternate_recognizer) if raw else None
+        energy = energy_review_decoder(self.model_paths.get(PARAKEET_MODEL), self.model, self.language, pcm, rate,
+                                       alternate_engine=self.alternate_recognizer) if raw else None
         mandarin = mandarin_review_decoder(
             self.mandarin_review_dir, self.model, self.language, pcm, rate,
             cancelled=self.closing.is_set, load_engine=self.mandarin_recognizer,
         ) if raw else None
-        return raw, (*reviews, letter, mandarin)
+        return raw, (*reviews, letter, energy, mandarin)
 
     def draft(self, transcription):
         if isinstance(transcription, RecordingToReview):
@@ -432,8 +434,8 @@ class DictationWindow:
         if not value.strip():
             return
 
-        formula_rechecks = self.rehear[:3] if value == self.original and self.rehear is not None else ()
-        mandarin = self.rehear[3] if formula_rechecks else None
+        formula_rechecks = self.rehear[:-1] if value == self.original and self.rehear is not None else ()
+        mandarin = self.rehear[-1] if formula_rechecks else None
         self.clear_review()
 
         def show_formatted(review):

@@ -13,7 +13,7 @@ from unittest.mock import Mock, patch
 
 from dictation_probe import (
     MANDARIN_REVIEW_MODEL, MODELS, PARAKEET_MODEL, RATE, TranscriptFormatter, decode, decode_window,
-    letter_review_decoder, mandarin_review_decoder, number_review_decoder, number_review_decoders,
+    energy_review_decoder, letter_review_decoder, mandarin_review_decoder, number_review_decoder, number_review_decoders,
     pause_window_ends, recognizer,
 )
 
@@ -158,6 +158,21 @@ class DictationWindowsTest(unittest.TestCase):
             load.assert_called_once_with("models", "sensevoice", "zh", use_itn=False)
             recognize.assert_called_once_with("alternate", pcm, RATE, model="sensevoice")
 
+    def test_energy_review_uses_short_audio_and_an_independent_offline_model(self):
+        pcm = bytes(RATE * 2)
+        for directory, model, language, audio in (
+                (None, "sensevoice", "en", pcm), ("precision", PARAKEET_MODEL, "en", pcm),
+                ("precision", "sensevoice", "zh", pcm), ("precision", "sensevoice", "en", b""),
+                ("precision", "sensevoice", "en", pcm * 9)):
+            self.assertIsNone(energy_review_decoder(directory, model, language, audio))
+        load = Mock(return_value="alternate")
+        with patch("dictation_probe.decode", return_value="Energy measurement. One plus one equals two joules.") as recognize:
+            rehear = energy_review_decoder("precision", "sensevoice", "auto", pcm * 8, alternate_engine=load)
+            load.assert_not_called()
+            self.assertEqual(rehear(), "Energy measurement. One plus one equals two joules.")
+        load.assert_called_once_with("precision", PARAKEET_MODEL, "en")
+        recognize.assert_called_once_with("alternate", pcm * 8, RATE, model=PARAKEET_MODEL, language="en")
+
     def test_mixed_review_uses_the_optional_local_sensevoice_pack(self):
         pcm = bytes(RATE * 2)
         alternate = Mock(return_value="alternate")
@@ -275,6 +290,22 @@ class DictationFormatterSessionTest(unittest.TestCase):
                     "Capital G subscript lowercase f.", "Put the uppercase letter Alpha in the label."):
             self.assertIsNone(formatter.preview(raw, rehear_letter=rehear)[1])
         rehear.assert_not_called()
+
+    @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
+    def test_energy_review_keeps_the_transcript_until_confirmation(self):
+        formatter = TranscriptFormatter()
+        self.addCleanup(formatter.close)
+        raw = "Energy calculation. Eight times seven equals fifty-six gels."
+        rehear = Mock(return_value="Energy calculation 8 times 7 equals 56 joules.")
+        self.assertEqual(formatter.preview_choices(raw, rehear_energy=rehear),
+                         (raw, ("Energy calculation. 8×7=56 J",), {}))
+        rehear.assert_called_once_with()
+        rehear.reset_mock()
+        count = "Gem count. Eight times seven equals fifty-six gels."
+        self.assertEqual(formatter.preview_choices(count, rehear_energy=rehear), (count, (), {}))
+        rehear.assert_not_called()
+        rehear.return_value = "Energy calculation. Eight times seven equals fifty-seven joules."
+        self.assertEqual(formatter.preview_choices(raw, rehear_energy=rehear), (raw, (), {}))
 
     @unittest.skipUnless(which("java") and which("javac"), "Requires a JDK")
     def test_rechecks_a_coefficient_with_numeric_model_when_mixed_model_disagrees(self):

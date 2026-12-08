@@ -83,4 +83,9 @@ public final class VoiceOptions {
         return !VoiceEngine.X_ASR.equals(language) && VoiceEngine.supportsLetterReview(frames)
             && draft.canReviewLetterScript() ? Enhancements.mixedSpeechDirectory(context) : null;
     }
+
+    static File energyReviewModel(Context context, String language, DictationEditor.Draft draft, int frames) {
+        return !VoiceEngine.PARAKEET.equals(language) && !"zh".equals(language) && VoiceEngine.supportsLetterReview(frames)
+            && draft.canReviewEnergyUnit() ? Enhancements.precisionEnglishDirectory(context) : null;
+    }
 }

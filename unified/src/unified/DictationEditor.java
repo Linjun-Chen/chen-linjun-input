@@ -505,6 +505,15 @@ final class DictationEditor {
             return canReviewFormula() && SpokenFormula.canRecheckNumber(raw, formatted);
         }
 
+        boolean canReviewEnergyUnit() {
+            return canReviewFormula() && SpokenFormula.canRecheckEnergyUnit(raw);
+        }
+
+        Draft withEnergyUnitReview(String spoken) {
+            if (spoken.isEmpty() || !canReviewEnergyUnit()) return this;
+            return withFormulaReview(SpokenFormula.recheckedEnergyUnit(raw, formatted, spoken), true);
+        }
+
         boolean canReviewLetterScript() {
             if (reheardFormula() || formulas.size() > 1 || !canReviewText()) return false;
             return !formulaSuggestion && (SpokenFormula.canRecheckSpokenLetters(raw)

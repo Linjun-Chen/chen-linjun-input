@@ -103,6 +103,9 @@ final class SpokenFormula {
         "(?:jewel(?:ry|lery)[ \\t]+inventory|gem[ \\t]+count)" + MEASUREMENT_HEADING_END, Pattern.CASE_INSENSITIVE);
     private static final Pattern JOULE_WORD = Pattern.compile("(?<![A-Za-z])joule(s?)$", Pattern.CASE_INSENSITIVE);
     private static final Pattern JEWEL_WORD = Pattern.compile("(?<![A-Za-z])jewel(s?)$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern UNCLEAR_JOULE = Pattern.compile(
+        "(?<![A-Za-z])(?:gels|gals|jals|jars|jarls|jos|gerals|ges|jowls|chals)$", Pattern.CASE_INSENSITIVE);
+    private static final Pattern EXPLICIT_JOULE = Pattern.compile("(?<![A-Za-z])(?:(?i:joules?)|J)$");
     private static final Pattern FORMULA_PAUSE = Pattern.compile("[ \\t　]*[，,]");
     private static final String MERGED_TEN = "1(?=[1-9](?![0-9]))|十(?=" + NONZERO + "(?![十百千万]))";
     private static final Pattern MISHEARD_HEADING = Pattern.compile("(" + FORMULA_NAME + ")[ \\t　]*"
@@ -1631,9 +1634,11 @@ final class SpokenFormula {
             return reading.contains("分之") ? algebraFractionChoices(text, original, reading) : List.of();
         }
         Matcher joules = JOULE_WORD.matcher(reading);
+        Matcher energy = ENERGY_RESULT_HEADING.matcher(reading);
+        boolean declaredEnergyUnit = energy.lookingAt() && energy.group(1) != null;
         if (primary.before.equals(original) && primary.spelling.endsWith(" J")
-                && !ENERGY_RESULT_HEADING.matcher(reading).lookingAt() && joules.find()) {
-            // Joules and jewels can sound alike. A bare equation does not identify the intended noun.
+                && !declaredEnergyUnit && joules.find()) {
+            // The measured reading stays first. Also let the speaker recover the homophone.
             return List.of(primary, new VoicePhraseHints.Change(primary.start, primary.end, original,
                 replaceUnitWord(original, joules, "jewel")));
         }
@@ -1860,6 +1865,39 @@ final class SpokenFormula {
         Matcher damagedUnit = DAMAGED_KILOMETERS_PER_HOUR.matcher(reading);
         // Only the unit is in dispute. The original operands and result must already agree.
         return damagedUnit.find() ? suggestMeasuredResult(damagedUnit.replaceFirst("km/h")) : null;
+    }
+
+    static boolean canRecheckEnergyUnit(String raw) {
+        return energyUnitForReview(raw) != null;
+    }
+
+    static VoicePhraseHints.Change recheckedEnergyUnit(String raw, String formatted, String spoken) {
+        VoicePhraseHints.Change candidate = energyUnitForReview(raw);
+        if (candidate == null || spoken.length() > 160
+                || !EXPLICIT_JOULE.matcher(withoutFinalPeriod(spoken.trim())).find()) return null;
+        VoicePhraseHints.Change heard = suggestMeasuredResult(spoken);
+        String signature = energyResultSignature(candidate.spelling);
+        if (heard == null || signature.isEmpty() || !signature.equals(energyResultSignature(heard.spelling))) {
+            return null;
+        }
+        return new VoicePhraseHints.Change(0, formatted.length(), formatted, candidate.spelling);
+    }
+
+    private static VoicePhraseHints.Change energyUnitForReview(String raw) {
+        if (raw.length() > 160 || LITERAL_NOTE.matcher(raw).find()) return null;
+        String reading = withoutFinalPeriod(raw.trim());
+        Matcher heading = ENERGY_RESULT_HEADING.matcher(reading);
+        Matcher unclear = UNCLEAR_JOULE.matcher(reading);
+        if (!heading.lookingAt() || heading.group(1) != null || !unclear.find()) return null;
+        return suggestMeasuredResult(unclear.replaceFirst("joules"));
+    }
+
+    private static String energyResultSignature(String formatted) {
+        Matcher heading = ENERGY_RESULT_HEADING.matcher(formatted);
+        if (!heading.lookingAt() || heading.group(1) != null || !formatted.endsWith(" J")) return "";
+        String label = heading.group().replaceFirst("[.:：,，]$", "").trim()
+            .replaceAll("[ \t]+", " ").toLowerCase(Locale.ROOT);
+        return label + "\n" + formatted.substring(heading.end()).trim();
     }
 
     private static List<VoicePhraseHints.Change> fractionProductScopes(String text, String original, String reading) {

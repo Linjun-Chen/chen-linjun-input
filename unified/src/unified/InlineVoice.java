@@ -439,7 +439,8 @@ public final class InlineVoice {
             ImeDiagnostics.voiceResult(diagnosticTake, result.raw, result.formatted);
             if (!PrivacyControls.INSTANCE.getEnabled()) {
                 recording = samples;
-                if (personalEditor(editorInfo) && (VoiceOptions.letterReviewModel(service, language, result, samples.length) != null
+                if (personalEditor(editorInfo) && (VoiceOptions.energyReviewModel(service, language, result, samples.length) != null
+                        || VoiceOptions.letterReviewModel(service, language, result, samples.length) != null
                         || (result.canReviewNumbers()
                             && VoiceEngine.supportsNumberReview(VoiceOptions.numberReviewLanguage(language), samples.length)
                             && VoiceOptions.numberReviewModel(service, modelDirectory, language) != null))) {
@@ -647,13 +648,18 @@ public final class InlineVoice {
         reviewFormula(samples, true, format);
     }
 
-    private void reviewFormula(float[] samples, boolean tryMixedModel, Runnable format) {
+    private void reviewFormula(float[] samples, boolean tryAlternate, Runnable format) {
         DictationEditor.Draft utterance = draft;
-        File letterModel = tryMixedModel ? VoiceOptions.letterReviewModel(service, language, utterance, samples.length) : null;
-        boolean letterReview = letterModel != null;
-        String reviewLanguage = letterReview ? VoiceEngine.X_ASR : VoiceOptions.numberReviewLanguage(language);
-        File reviewDirectory = letterModel;
-        if (!letterReview && utterance.canReviewNumbers()
+        File energyModel = tryAlternate ? VoiceOptions.energyReviewModel(service, language, utterance, samples.length) : null;
+        File reviewDirectory = energyModel;
+        if (reviewDirectory == null && tryAlternate) {
+            reviewDirectory = VoiceOptions.letterReviewModel(service, language, utterance, samples.length);
+        }
+        boolean alternateReview = reviewDirectory != null;
+        String reviewLanguage = VoiceOptions.numberReviewLanguage(language);
+        if (alternateReview) {
+            reviewLanguage = energyModel != null ? VoiceEngine.PARAKEET : VoiceEngine.X_ASR;
+        } else if (utterance.canReviewNumbers()
                 && VoiceEngine.supportsNumberReview(reviewLanguage, samples.length)) {
             reviewDirectory = VoiceOptions.numberReviewModel(service, modelDirectory, language);
         }
@@ -662,14 +668,23 @@ public final class InlineVoice {
             return;
         }
         changing = true;
-        panel.waiting(letterReview ? t("正在复听算式", "Checking the formula…")
+        panel.waiting(alternateReview ? t("正在复听算式", "Checking the formula…")
             : t("正在复听数字", "Checking spoken numbers…"), "", this::dismissPanel);
-        File multiplierModel = !letterReview && utterance.canReviewMultiplier() ? Enhancements.numberReviewDirectory(service) : null;
-        java.util.function.Function<String, DictationEditor.Draft> review = letterReview
-            ? utterance::withLetterScriptReview : utterance::withNumberReview;
-        runtime.reviewNumber(reviewDirectory, reviewLanguage,
-            samples, multiplierModel,
-            letterReview ? utterance.canReviewFractionWithPaddedTail() : utterance.canReviewWithShorterTail(),
+        File multiplierModel = !alternateReview && utterance.canReviewMultiplier()
+            ? Enhancements.numberReviewDirectory(service) : null;
+        java.util.function.Function<String, DictationEditor.Draft> review;
+        boolean retryWithAdjustedTail;
+        if (energyModel != null) {
+            review = utterance::withEnergyUnitReview;
+            retryWithAdjustedTail = false;
+        } else if (alternateReview) {
+            review = utterance::withLetterScriptReview;
+            retryWithAdjustedTail = utterance.canReviewFractionWithPaddedTail();
+        } else {
+            review = utterance::withNumberReview;
+            retryWithAdjustedTail = utterance.canReviewWithShorterTail();
+        }
+        runtime.reviewNumber(reviewDirectory, reviewLanguage, samples, multiplierModel, retryWithAdjustedTail,
             heard -> review.apply(heard).reheardFormula(), heard -> main.post(() -> {
             if (draft != utterance) return;
             changing = false;
@@ -680,7 +695,7 @@ public final class InlineVoice {
             boolean reviewAllowed = personalEditor(editorInfo) && !PrivacyControls.INSTANCE.getEnabled();
             if (reviewAllowed) draft = review.apply(heard);
             if (draft.reheardFormula()) previewTerm(0);
-            else if (reviewAllowed && letterReview && utterance.canReviewNumbers()) reviewFormula(samples, false, format);
+            else if (reviewAllowed && alternateReview && utterance.canReviewNumbers()) reviewFormula(samples, false, format);
             else format.run();
         }));
     }
