@@ -15,6 +15,7 @@ import com.k2fsa.sherpa.onnx.OfflineStream;
 final class VoiceEngine {
     static final int RATE = 16000;
     static final String X_ASR = "x-asr";
+    static final String PARAKEET = "parakeet-v2";
     static final String NUMBER_REVIEW = "number-review";
     private OfflineRecognizer recognizer;
     private String language = "";
@@ -44,6 +45,12 @@ final class VoiceEngine {
             model.getTransducer().setDecoder(modelPath(directory, "decoder-epoch-99-avg-1.onnx"));
             model.getTransducer().setJoiner(modelPath(directory, "joiner-epoch-99-avg-1.int8.onnx"));
             config.setDecodingMethod("modified_beam_search");
+        } else if (PARAKEET.equals(requestedLanguage)) {
+            model.setModelType("nemo_transducer");
+            model.getTransducer().setEncoder(modelPath(directory, "encoder.int8.onnx"));
+            model.getTransducer().setDecoder(modelPath(directory, "decoder.int8.onnx"));
+            model.getTransducer().setJoiner(modelPath(directory, "joiner.int8.onnx"));
+            config.setDecodingMethod("greedy_search");
         } else if (NUMBER_REVIEW.equals(requestedLanguage)) {
             model.getZipformerCtc().setModel(modelPath(directory, "model.int8.onnx"));
         } else {

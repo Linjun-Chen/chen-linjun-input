@@ -666,6 +666,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             val purpose = when (kind) {
                 Enhancements.Kind.SPEECH -> t("听写普通话、英语和简单中英混说。", "Dictate in Mandarin, English or a simple mix of both.")
                 Enhancements.Kind.MIXED_SPEECH -> t("在一句话里交替说普通话和英语。", "Switch between Mandarin and English within a sentence.")
+                Enhancements.Kind.PRECISION_ENGLISH -> t("单独用于英语听写。占用空间和内存较多，首次开始时加载。",
+                    "For English-only dictation. Uses more storage and memory and loads when you first dictate.")
                 Enhancements.Kind.NUMBER_REVIEW -> t("整理普通话听写时复听可能漏掉的乘数。采用建议前可先核对。",
                     "Recheck a possibly missed multiplier when formatting Mandarin dictation. Review the suggestion before applying it.")
                 Enhancements.Kind.ENGLISH_MODEL -> t("词表缺少较长的英文前文时，用手机上的模型补充下一词候选。",
@@ -690,7 +692,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             }
             when (kind) {
                 Enhancements.Kind.SPEECH -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
-                Enhancements.Kind.MIXED_SPEECH -> action(pack, t("选择识别语言", "Choose speech language")) { open(Page.VOICE, Group.RECOGNITION) }
+                Enhancements.Kind.MIXED_SPEECH, Enhancements.Kind.PRECISION_ENGLISH ->
+                    action(pack, t("选择识别语言", "Choose speech language")) { open(Page.VOICE, Group.RECOGNITION) }
                 Enhancements.Kind.NUMBER_REVIEW -> action(pack, t("打开语音设置", "Open voice settings")) { open(Page.VOICE) }
                 Enhancements.Kind.ENGLISH_MODEL -> action(pack, t("输入与候选", "Typing and candidates")) { open(Page.KEYBOARD, Group.TYPING) }
                 Enhancements.Kind.GRAMMAR -> action(pack, t("语法模型", "Sentence model")) { grammarSettings() }
@@ -730,6 +733,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                         t("英文联想已安装。可在「键盘 → 输入与候选」调整开关。", "English context suggestions installed. Change this under Keyboard → Typing and candidates.")
                     Enhancements.Kind.MIXED_SPEECH ->
                         t("已安装。可在「语音 → 识别 → 识别语言」选择中英混说增强。", "Installed. Choose Enhanced Chinese and English under Voice → Recognition → Speech language.")
+                    Enhancements.Kind.PRECISION_ENGLISH ->
+                        t("已安装。可在「语音 → 识别 → 识别语言」选择英语（精准）。", "Installed. Choose Precision English under Voice → Recognition → Speech language.")
                     else -> t("${kind.label(this@UnifiedSettingsActivity)}已安装。", "${kind.label(this@UnifiedSettingsActivity)} installed.")
                 }
             } catch (error: CancellationException) {
@@ -1378,11 +1383,12 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val language = VoiceOptions.language(this)
         val mixedAvailable = Enhancements.installed(this, Enhancements.Kind.MIXED_SPEECH)
         val standardAvailable = Enhancements.installed(this, Enhancements.Kind.SPEECH)
+        val precisionAvailable = Enhancements.installed(this, Enhancements.Kind.PRECISION_ENGLISH)
         description(card, t("长按空格说短句，也可以点键盘上的麦克风开始听写。",
             "Hold the spacebar for short dictation, or tap the keyboard microphone."))
-        val voiceAvailable = standardAvailable || mixedAvailable
+        val voiceAvailable = standardAvailable || mixedAvailable || precisionAvailable
         if (voiceAvailable) {
-            val name = if (language == VoiceEngine.X_ASR) "X-ASR" else "SenseVoice"
+            val name = VoiceOptions.recognizerName(language)
             description(card, t("$name · 可离线使用", "$name · Available offline"))
         } else {
             action(card, t("获取离线语音包", "Get an offline dictation pack"), true) { open(Page.PACKS) }
@@ -1466,12 +1472,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
 
         val recognition = section(Group.RECOGNITION)
         val languages = buildList {
-            if (standardAvailable || !mixedAvailable) {
+            if (standardAvailable || !(mixedAvailable || precisionAvailable)) {
                 add("auto" to t("中英自动", "Chinese and English (auto)"))
                 add("zh" to t("普通话", "Mandarin"))
                 add("en" to "English")
             }
             if (mixedAvailable) add(VoiceEngine.X_ASR to t("中英混说增强", "Enhanced Chinese and English"))
+            if (precisionAvailable) add(VoiceEngine.PARAKEET to t("英语（精准）", "Precision English"))
         }
         option(recognition, t("识别语言", "Speech language"),
             languages.map { it.second }, languages.indexOfFirst { it.first == language }) { index ->
@@ -1480,18 +1487,23 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         if (standardAvailable && !mixedAvailable) {
             action(recognition, t("导入中英混说增强包", "Import enhanced dictation pack"), block = ::chooseEnhancement)
-        } else if (mixedAvailable && !standardAvailable) {
+        } else if (voiceAvailable && !standardAvailable) {
             action(recognition, t("导入标准语音包", "Import standard dictation pack"), block = ::chooseEnhancement)
         }
         if (language == VoiceEngine.X_ASR) {
             description(recognition, t("适合一句话里混说普通话和英文。", "For sentences that mix Mandarin and English."))
         }
-        toggle(recognition, t("提前准备语音模型", "Prepare the dictation model in advance"),
-            prefs.getBoolean(VoiceOptions.PREPARE_IN_ADVANCE, true)) {
-            prefs.edit().putBoolean(VoiceOptions.PREPARE_IN_ADVANCE, it).apply()
+        if (language == VoiceEngine.PARAKEET) {
+            description(recognition, t("适合全程说英语。模型在打开听写时加载，退出后空闲 20 秒释放。",
+                "For English-only speech. The model loads when dictation opens and releases after 20 seconds idle."))
+        } else {
+            toggle(recognition, t("提前准备语音模型", "Prepare the dictation model in advance"),
+                prefs.getBoolean(VoiceOptions.PREPARE_IN_ADVANCE, true)) {
+                prefs.edit().putBoolean(VoiceOptions.PREPARE_IN_ADVANCE, it).apply()
+            }
+            description(recognition, t("用过听写后，键盘首次打开时可在后台加载模型。点麦克风或长按空格才开始录音。",
+                "After you’ve used dictation, the keyboard can load the model when first opened. Recording starts when you tap the microphone or hold the spacebar."))
         }
-        description(recognition, t("用过听写后，键盘首次打开时可在后台加载模型。点麦克风或长按空格才开始录音。",
-            "After you’ve used dictation, the keyboard can load the model when first opened. Recording starts when you tap the microphone or hold the spacebar."))
         if (language == "auto" && standardAvailable) {
             toggle(recognition, t("混说二次识别", "Retry mixed speech"), prefs.getBoolean(VoiceOptions.MIXED_RECOVERY, false)) {
                 prefs.edit().putBoolean(VoiceOptions.MIXED_RECOVERY, it).apply()

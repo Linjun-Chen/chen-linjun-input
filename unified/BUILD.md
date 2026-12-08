@@ -14,6 +14,8 @@
 
 构建公式数字复核包时，解压上游 Zipformer CTC 归档，把含 `model.int8.onnx` 和 `tokens.txt` 的目录作为 `prepare.py --number-review-model-dir` 的参数，同时传入 `--enhancement-dir build/packs`。脚本核对两份文件后生成 `suishen-number-review-v1.zip`。 [模型下载与许可](NUMBER-REVIEW-NOTICE.md)
 
+用 `python unified/fetch_inputs.py --enhancement-dir build/packs --precision-english` 可生成 `suishen-precision-english-v1.zip`。已有四份固定版本文件时，用 `prepare.py --precision-english-dir MODEL_DIRECTORY` 代替下载，同时传入 `--enhancement-dir`。测试时导入 ZIP，选「英语（精准）」后运行语音自检。自检只回放英文和静音样本。 [模型来源及许可](PRECISION-ENGLISH-NOTICE.md)
+
 如果 Android 构建提示 AAR 在解压时意外结束，先检查源下载的 SHA-256。sherpa-onnx 2.0.3 的静态链接 AAR 应为 39,999,115 字节。下载中断时按发布方校验值核对完整文件，再重跑准备步骤。[运行库发行页](https://github.com/k2-fsa/sherpa-onnx/releases/tag/v2.0.3)
 
 英文上下文联想包可通过 `python unified/fetch_inputs.py --english-next --enhancement-dir build/packs` 生成。脚本核对量化模型和分词器的 SHA-256，在本地生成候选索引，打包为 `suishen-english-next-v1.zip`。对应 Android 运行库随 APK 构建。 [模型来源与安装](ENGLISH-NEXT-NOTICE.md)

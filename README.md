@@ -18,6 +18,8 @@
 
 [按需增强包](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
+安卓测试版 beta.198 增加可选的精准英语听写包。 [下载文件名与设置步骤](unified/BETA-198.md)
+
 全拼和小鹤都可连续输入中文和大写缩写，例如「重连 VPN 后再试」。含数字的缩写如 `SHA256` 也可以连续输入。 [全拼和小鹤混输按键](unified/BETA-128.md#中英混输) · [含数字的缩写](unified/BETA-48.md)
 
 英文联想模式可纠正部分邻键误触，例如 `docunent` 可选 `document`，也可点候选保留原拼写。 [试打邻键纠错](unified/BETA-129.md#试打邻键纠错)

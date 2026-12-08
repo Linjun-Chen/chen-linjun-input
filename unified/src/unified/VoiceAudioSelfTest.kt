@@ -25,15 +25,19 @@ internal object VoiceAudioSelfTest {
     }
 
     suspend fun run(context: Context, progress: (Long, Long) -> Unit): JSONObject {
+        if (VoiceOptions.language(context) == VoiceEngine.PARAKEET) {
+            val precision = Enhancements.precisionEnglishDirectory(context)
+            if (precision != null) return runModel(context, precision, VoiceEngine.PARAKEET, progress)
+        }
         val standard = Enhancements.speechDirectory(context)
         val mixed = Enhancements.mixedSpeechDirectory(context)
         if (standard == null && mixed == null) return JSONObject().put("status", "pack_missing").put("corpus", CORPUS)
         val compare = standard != null && mixed != null
-        val result = runModel(context, standard ?: checkNotNull(mixed), standard == null) { completed, count ->
+        val result = runModel(context, standard ?: checkNotNull(mixed), if (standard == null) VoiceEngine.X_ASR else "sensevoice") { completed, count ->
             progress(completed, if (compare) count * 2 else count)
         }
         if (standard != null && mixed != null) {
-            result.put("mixed_comparison", runModel(context, mixed, true) { completed, count ->
+            result.put("mixed_comparison", runModel(context, mixed, VoiceEngine.X_ASR) { completed, count ->
                 progress(count + completed, count * 2)
             })
         }
@@ -41,24 +45,26 @@ internal object VoiceAudioSelfTest {
     }
 
     private suspend fun runModel(
-        context: Context, directory: File, mixed: Boolean, progress: (Long, Long) -> Unit,
+        context: Context, directory: File, recognizer: String, progress: (Long, Long) -> Unit,
     ): JSONObject {
         val engine = VoiceEngine()
         return try {
             val bytes = context.assets.open("$CORPUS/index.json").use { it.readBytes() }
-            val clips = JSONObject(bytes.toString(Charsets.UTF_8)).getJSONArray("samples")
+            val index = JSONObject(bytes.toString(Charsets.UTF_8)).getJSONArray("samples")
+            val clips = List(index.length()) { index.getJSONObject(it) }.filter {
+                recognizer != VoiceEngine.PARAKEET || it.getString("language") == "en" || it.getString("condition") == "silence"
+            }
             val scores = linkedMapOf<String, Score>()
             val loads = JSONObject()
             val results = JSONArray()
             var silencePassed = false
             var originals = 0
-            progress(0, clips.length().toLong())
-            for (index in 0 until clips.length()) {
+            progress(0, clips.size.toLong())
+            for ((position, clip) in clips.withIndex()) {
                 currentCoroutineContext().ensureActive()
-                val clip = clips.getJSONObject(index)
                 val id = clip.getString("id")
                 val mode = clip.getString("language")
-                val modelLanguage = if (mixed) VoiceEngine.X_ASR else mode
+                val modelLanguage = if (recognizer == "sensevoice") mode else recognizer
                 val condition = clip.getString("condition")
                 val reference = clip.getString("reference")
                 val pcm = context.assets.open("$CORPUS/$id.pcm").use { it.readBytes() }
@@ -95,11 +101,11 @@ internal object VoiceAudioSelfTest {
                 results.put(JSONObject(clip.toString()).put("raw", raw).put("formatted", formatted)
                     .put("asr_edits", rawEdits).put("formatted_vs_literal_edits", formattedEdits)
                     .put("reference_tokens", expected.size).put("decode_ms", recognized).put("format_ms", formatting))
-                progress((index + 1).toLong(), clips.length().toLong())
+                progress((position + 1).toLong(), clips.size.toLong())
             }
             JSONObject().put("status", "complete").put("corpus", CORPUS).put("corpus_sha256", sha256(bytes))
-                .put("recognizer", if (mixed) "x-asr" else "sensevoice")
-                .put("human_recordings", originals).put("controls", clips.length() - originals)
+                .put("recognizer", recognizer)
+                .put("human_recordings", originals).put("controls", clips.size - originals)
                 .put("silence_pass", silencePassed).put("model_load_ms", loads)
                 .put("scores", JSONObject(scores.mapValues { it.value.toJson() })).put("samples", results)
         } catch (error: CancellationException) {

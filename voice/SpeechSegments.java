@@ -6,12 +6,12 @@ import java.util.Arrays;
 /** Finds a sustained pause near the middle of a long recognition window. */
 final class SpeechSegments {
     // The packaged X-ASR encoder has a finite positional context.
-    private static final int X_ASR_DIRECT_SECONDS = 40;
+    private static final int TRANSDUCER_DIRECT_SECONDS = 40;
 
     private SpeechSegments() {}
 
-    static boolean needsSegmentation(int frameCount, int rate, boolean continuous, boolean xAsr) {
-        return continuous || (xAsr && frameCount > X_ASR_DIRECT_SECONDS * rate);
+    static boolean needsSegmentation(int frameCount, int rate, boolean continuous, boolean transducer) {
+        return continuous || (transducer && frameCount > TRANSDUCER_DIRECT_SECONDS * rate);
     }
 
     static void appendPart(StringBuilder transcript, String part) {

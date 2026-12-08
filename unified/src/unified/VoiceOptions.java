@@ -44,23 +44,39 @@ public final class VoiceOptions {
 
     static String language(Context context) {
         String value = preferences(context).getString("recognition_language", "auto");
-        if ((VoiceEngine.X_ASR.equals(value) || Enhancements.speechDirectory(context) == null)
+        boolean precisionReady = Enhancements.precisionEnglishDirectory(context) != null;
+        if (VoiceEngine.PARAKEET.equals(value) && precisionReady) return VoiceEngine.PARAKEET;
+        boolean standardReady = Enhancements.speechDirectory(context) != null;
+        if ((VoiceEngine.X_ASR.equals(value) || !standardReady)
                 && Enhancements.mixedSpeechDirectory(context) != null) return VoiceEngine.X_ASR;
+        if (!standardReady && precisionReady) return VoiceEngine.PARAKEET;
+        if (VoiceEngine.PARAKEET.equals(value)) return "en";
         if ("zh".equals(value) || "en".equals(value)) return value;
         return "auto";
     }
 
     static File modelDirectory(Context context, String language) {
-        return VoiceEngine.X_ASR.equals(language)
-            ? Enhancements.mixedSpeechDirectory(context) : Enhancements.speechDirectory(context);
+        if (VoiceEngine.X_ASR.equals(language)) return Enhancements.mixedSpeechDirectory(context);
+        if (VoiceEngine.PARAKEET.equals(language)) return Enhancements.precisionEnglishDirectory(context);
+        return Enhancements.speechDirectory(context);
+    }
+
+    static String recognizerName(String language) {
+        if (VoiceEngine.X_ASR.equals(language)) return "X-ASR";
+        if (VoiceEngine.PARAKEET.equals(language)) return "Parakeet v2";
+        return "SenseVoice";
     }
 
     static String numberReviewLanguage(String language) {
+        if (VoiceEngine.PARAKEET.equals(language)) return "en";
         return VoiceEngine.X_ASR.equals(language) ? "auto" : language;
     }
 
     static File numberReviewModel(Context context, File primaryModel, String language) {
-        return VoiceEngine.X_ASR.equals(language) ? Enhancements.speechDirectory(context) : primaryModel;
+        if (VoiceEngine.X_ASR.equals(language) || VoiceEngine.PARAKEET.equals(language)) {
+            return Enhancements.speechDirectory(context);
+        }
+        return primaryModel;
     }
 
     static File letterReviewModel(Context context, String language, DictationEditor.Draft draft, int frames) {

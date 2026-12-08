@@ -18,6 +18,8 @@ Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pin
 
 [Optional packs](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
 
+The Android beta.198 test build adds an optional precision English dictation pack. [Pack name and setup](unified/BETA-198.md#english)
+
 Full Pinyin and Xiaohe can compose Chinese with capitalized acronyms in phrases such as 重连 VPN 后再试. Digits can also stay inside acronyms like `SHA256`. [Full Pinyin and Xiaohe keystrokes](unified/BETA-128.md#mixed-input) · [Acronyms with digits](unified/BETA-48.md#english)
 
 English suggestions can correct some neighboring-key slips. For example, type `docunent`, then select `document` or tap the typed spelling to keep it. [Try neighboring-key correction](unified/BETA-129.md#try-neighboring-key-spelling-correction)

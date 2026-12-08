@@ -16,6 +16,7 @@ import java.util.function.Predicate;
 final class VoiceRuntime {
     static final String TAG = "RimeOfflineVoice";
     private static final long IDLE_SECONDS = 90;
+    private static final long PRECISION_IDLE_SECONDS = 20;
     static final VoiceRuntime INSTANCE = new VoiceRuntime();
 
     private final ScheduledThreadPoolExecutor worker = new ScheduledThreadPoolExecutor(1);
@@ -35,6 +36,7 @@ final class VoiceRuntime {
     }
 
     synchronized boolean preload(File directory, String language) {
+        if (VoiceEngine.PARAKEET.equals(language)) return false;
         if (panels != 0 || unload != null || status == State.LOADING || status == State.READY) return false;
         Log.i(TAG, "Preparing idle model");
         warmModel(directory, language);
@@ -53,9 +55,10 @@ final class VoiceRuntime {
         });
     }
 
-    synchronized void detach() {
+    synchronized void detach(String language) {
         if (--panels != 0) return;
-        unload = worker.schedule(this::unloadWhenUnused, IDLE_SECONDS, TimeUnit.SECONDS);
+        long idleSeconds = VoiceEngine.PARAKEET.equals(language) ? PRECISION_IDLE_SECONDS : IDLE_SECONDS;
+        unload = worker.schedule(this::unloadWhenUnused, idleSeconds, TimeUnit.SECONDS);
     }
 
     synchronized void trimIdle() {
@@ -104,7 +107,8 @@ final class VoiceRuntime {
                 int segments = 0;
                 int from = 0;
                 boolean segmented = SpeechSegments.needsSegmentation(
-                    samples.length, VoiceEngine.RATE, continuous, VoiceEngine.X_ASR.equals(language));
+                    samples.length, VoiceEngine.RATE, continuous,
+                    VoiceEngine.X_ASR.equals(language) || VoiceEngine.PARAKEET.equals(language));
                 do {
                     if (take.cancel) return;
                     int to = segmented ? SpeechSegments.end(samples, from, VoiceEngine.RATE) : samples.length;

@@ -11,7 +11,10 @@ import tempfile
 from urllib.request import Request, urlopen
 
 from build_next_word_pack import TOKENIZER, UPSTREAM as ENGLISH_MODEL_UPSTREAM, build_index
-from prepare import ENGLISH_MODEL_FILES, HERE, ICE_REVISION, MIXED_SPEECH_FILES, TRANSLATION_MODELS, UPSTREAM, verify
+from prepare import (
+    ENGLISH_MODEL_FILES, HERE, ICE_REVISION, MIXED_SPEECH_FILES, PRECISION_ENGLISH_FILES,
+    TRANSLATION_MODELS, UPSTREAM, verify,
+)
 
 
 TRIME = "https://github.com/osfans/trime"
@@ -24,6 +27,10 @@ SENSEVOICE = (
 X_ASR = (
     "https://huggingface.co/csukuangfj/sherpa-onnx-x-asr-zipformer-transducer-zh-en-punct-int8-2026-06-03/"
     "resolve/ce812cc05d858539a68dd42e86f4fd7a9ce1acf0"
+)
+PARAKEET = (
+    "https://huggingface.co/csukuangfj/sherpa-onnx-nemo-parakeet-tdt-0.6b-v2-int8/"
+    "resolve/84b478d541cdbf0c296a7ab5f1e20a6f8f998114"
 )
 INPUTS = {
     "source": ("trime-source.zip", f"{TRIME}/archive/refs/tags/v3.3.13.zip"),
@@ -71,11 +78,14 @@ def main():
     parser.add_argument("--build-dir", type=Path, default=Path("build"))
     parser.add_argument("--enhancement-dir", type=Path, help="write optional offline enhancement ZIPs")
     parser.add_argument("--mixed-speech", action="store_true", help="also download and package X-ASR")
+    parser.add_argument("--precision-english", action="store_true", help="also download and package Parakeet v2 INT8")
     parser.add_argument("--english-next", action="store_true", help="also download and package English context suggestions")
     parser.add_argument("--grammar-model", type=Path, help="also package a verified Wanxiang .gram file")
     args = parser.parse_args()
     if args.mixed_speech and not args.enhancement_dir:
         parser.error("--mixed-speech requires --enhancement-dir")
+    if args.precision_english and not args.enhancement_dir:
+        parser.error("--precision-english requires --enhancement-dir")
     if args.english_next and not args.enhancement_dir:
         parser.error("--english-next requires --enhancement-dir")
     if args.grammar_model and not args.enhancement_dir:
@@ -104,6 +114,14 @@ def main():
             except (OSError, ValueError) as error:
                 parser.exit(1, f"{name}: {error}\n")
         enhancements += ["--mixed-model-dir", str(mixed)]
+    if args.precision_english:
+        folder = cache / "parakeet-v2"
+        for name, entry in PRECISION_ENGLISH_FILES.items():
+            try:
+                download(folder / name, f"{PARAKEET}/{name}", entry["sha256"])
+            except (OSError, ValueError) as error:
+                parser.exit(1, f"{name}: {error}\n")
+        enhancements += ["--precision-english-dir", str(folder)]
     if args.english_next:
         folder = cache / "english-next"
         tokenizer = folder / "tokenizer.json"

@@ -55,6 +55,24 @@ MIXED_SPEECH_FILES = {
         "sha256": "b818a60878b9aae978cbb8ad594acbd403d76d1af2e31ef4197c84e2dbdba27c",
     },
 }
+PRECISION_ENGLISH_FILES = {
+    "encoder.int8.onnx": {
+        "size": 652282309,
+        "sha256": "92a10bd9c23936ea0566c29f963bc57c2a5df4261b6a8921c39abea66557ca8b",
+    },
+    "decoder.int8.onnx": {
+        "size": 7257753,
+        "sha256": "4d097bae3bac5c96018d5293ba39f1b657296102b142affda40378f38b020f41",
+    },
+    "joiner.int8.onnx": {
+        "size": 1739080,
+        "sha256": "77a29f3e5ac7d37074e0af465391b80f314015d5b97f0f90c6c7767f1d56f428",
+    },
+    "tokens.txt": {
+        "size": 9384,
+        "sha256": "ec182b70dd42113aff6c5372c75cac58c952443eb22322f57bbd7f53977d497d",
+    },
+}
 NUMBER_REVIEW_FILES = {
     "model.int8.onnx": {
         "size": 367074356,
@@ -152,8 +170,8 @@ def apply_overlay(source, output):
         ('buildToolsVersion = "37.0.0"', 'buildToolsVersion = "36.1.0"'),
         ('applicationId = "com.osfans.trime"', 'applicationId = "local.rime.unified"'),
         ("minSdk = 21", "minSdk = 26"),
-        ("versionCode = 20261101", "versionCode = 10166"),
-        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.166"'),
+        ("versionCode = 20261101", "versionCode = 10198"),
+        ('versionName = "3.3.13"', 'versionName = "1.0.0-beta.198"'),
         ('resValue("string", "trime_app_name", "@string/app_name_release")',
          'resValue("string", "trime_app_name", "@string/unified_app_name")'),
         ('resValue("string", "trime_app_name", "@string/app_name_debug")',
@@ -2327,6 +2345,7 @@ def package_enhancements(args, assets, translation):
         optional_models = {
             "english-next": (args.english_model_dir, ENGLISH_MODEL_FILES),
             "mixed-speech": (args.mixed_model_dir, MIXED_SPEECH_FILES),
+            "precision-english": (args.precision_english_dir, PRECISION_ENGLISH_FILES),
             "number-review": (args.number_review_model_dir, NUMBER_REVIEW_FILES),
         }
         manifest.update({kind: entries for kind, (_, entries) in optional_models.items()})
@@ -2343,18 +2362,23 @@ def package_enhancements(args, assets, translation):
             "translate": [assets / "licenses/mozilla-translations/MPL-2.0.txt", assets / "licenses/mozilla-translations/models.json"],
             "grammar": [HERE / "ENHANCEMENT-NOTICE.md"],
             "mixed-speech": [HERE / "MIXED-SPEECH-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
+            "precision-english": [HERE / "PRECISION-ENGLISH-NOTICE.md"],
             "number-review": [HERE / "NUMBER-REVIEW-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
             "english-next": [HERE / "ENGLISH-NEXT-NOTICE.md", BRIDGE / "voice/licenses/Apache-2.0.txt"],
         }
         for kind, files in packs.items():
-            target = args.enhancement_dir / f"suishen-{kind}-v1.zip"
-            staged = target.with_suffix(".zip.tmp")
-            with ZipFile(staged, "w", compression=ZIP_DEFLATED, compresslevel=5) as archive:
-                for name, path in files.items():
-                    archive.write(path, f"{kind}/{name}")
-                for path in notices[kind]:
-                    archive.write(path, f"notices/{path.name}")
-            staged.replace(target)
+            write_enhancement_pack(args.enhancement_dir, kind, files, notices[kind])
+
+
+def write_enhancement_pack(directory, kind, files, notices):
+    target = directory / f"suishen-{kind}-v1.zip"
+    staged = target.with_suffix(".zip.tmp")
+    with ZipFile(staged, "w", compression=ZIP_DEFLATED, compresslevel=5) as archive:
+        for name, path in files.items():
+            archive.write(path, f"{kind}/{name}")
+        for path in notices:
+            archive.write(path, f"notices/{path.name}")
+    staged.replace(target)
 
 
 def package_assets(args, output):
@@ -2427,11 +2451,18 @@ def main():
     parser.add_argument("--profile", type=Path, help="pinned expanded profile archive")
     parser.add_argument("--enhancement-dir", type=Path, help="also write the optional offline enhancement ZIPs")
     parser.add_argument("--mixed-model-dir", type=Path, help="include verified X-ASR weights in the optional dictation ZIP")
+    parser.add_argument("--precision-english-dir", type=Path, help="include verified Parakeet v2 INT8 weights")
     parser.add_argument("--number-review-model-dir", type=Path, help="include verified Zipformer CTC weights in the optional number review ZIP")
     parser.add_argument("--english-model-dir", type=Path, help="include the verified English context model and index")
     parser.add_argument("--grammar-model", type=Path, help="verified Wanxiang .gram file to package with a public profile build")
     args = parser.parse_args()
-    if any((args.mixed_model_dir, args.number_review_model_dir, args.english_model_dir)) and not args.enhancement_dir:
+    optional_models = (
+        (args.mixed_model_dir, MIXED_SPEECH_FILES),
+        (args.precision_english_dir, PRECISION_ENGLISH_FILES),
+        (args.number_review_model_dir, NUMBER_REVIEW_FILES),
+        (args.english_model_dir, ENGLISH_MODEL_FILES),
+    )
+    if any(directory for directory, _ in optional_models) and not args.enhancement_dir:
         parser.error("Optional model directories require --enhancement-dir")
     if args.grammar_model:
         if not args.enhancement_dir or args.profile:
@@ -2454,9 +2485,7 @@ def main():
         verify(path, UPSTREAM[key])
     for name in ("model.int8.onnx", "tokens.txt"):
         verify(args.model_dir / name, UPSTREAM[name])
-    for directory, entries in ((args.mixed_model_dir, MIXED_SPEECH_FILES),
-                               (args.number_review_model_dir, NUMBER_REVIEW_FILES),
-                               (args.english_model_dir, ENGLISH_MODEL_FILES)):
+    for directory, entries in optional_models:
         if not directory:
             continue
         for name, entry in entries.items():

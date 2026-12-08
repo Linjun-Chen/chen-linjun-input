@@ -511,7 +511,7 @@ private fun replaySummary(context: android.content.Context, report: JSONObject):
                     val score = audio.getJSONObject("scores").getJSONObject("all")
                     val units = score.getInt("reference_tokens")
                     val error = String.format(Locale.getDefault(), "%.1f", score.getInt("asr_edits") * 100.0 / units)
-                    val name = if (audio.optString("recognizer") == VoiceEngine.X_ASR) "X-ASR" else "SenseVoice"
+                    val name = VoiceOptions.recognizerName(audio.optString("recognizer"))
                     append(t("$name · 真人录音 $count 条 · 识别错误率 $error%\n", "$name · $count human recordings · $error% recognition error\n"))
                 }
                 "pack_missing" -> append(t("安装语音增强包后可回放真人录音。\n", "Install the dictation pack to replay human recordings.\n"))

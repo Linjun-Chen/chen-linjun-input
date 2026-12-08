@@ -21,6 +21,7 @@ internal object Enhancements {
     enum class Kind(val prefix: String, private val zh: String, private val en: String) {
         SPEECH("speech", "离线语音", "Offline dictation"),
         MIXED_SPEECH("mixed-speech", "中英混说增强", "Enhanced Chinese and English"),
+        PRECISION_ENGLISH("precision-english", "英语精准听写", "Precision English dictation"),
         NUMBER_REVIEW("number-review", "公式数字复核", "Formula number review"),
         ENGLISH_MODEL("english-next", "英文上下文联想", "English context suggestions"),
         GRAMMAR("grammar", "万象长句排序", "Wanxiang sentence ranking"),
@@ -73,6 +74,9 @@ internal object Enhancements {
     @JvmStatic fun mixedSpeechDirectory(context: Context): File? = directory(context, Kind.MIXED_SPEECH)
         .takeIf { matches(context, Kind.MIXED_SPEECH, it) }
 
+    @JvmStatic fun precisionEnglishDirectory(context: Context): File? = directory(context, Kind.PRECISION_ENGLISH)
+        .takeIf { matches(context, Kind.PRECISION_ENGLISH, it) }
+
     @JvmStatic fun numberReviewDirectory(context: Context): File? = directory(context, Kind.NUMBER_REVIEW)
         .takeIf { matches(context, Kind.NUMBER_REVIEW, it) }
 
@@ -89,6 +93,7 @@ internal object Enhancements {
     fun installed(context: Context, kind: Kind) = when (kind) {
         Kind.SPEECH -> speechDirectory(context) != null
         Kind.MIXED_SPEECH -> mixedSpeechDirectory(context) != null
+        Kind.PRECISION_ENGLISH -> precisionEnglishDirectory(context) != null
         Kind.NUMBER_REVIEW -> numberReviewDirectory(context) != null
         Kind.ENGLISH_MODEL -> englishModelDirectory(context) != null
         Kind.GRAMMAR -> grammarFile(context) != null

@@ -165,7 +165,8 @@ public final class InlineVoice {
         }
         releaseToStop = hold && !sensitive && allowed;
         showPanel();
-        panel.language("en".equals(selectedLanguage) ? t("英语", "EN")
+        panel.language(VoiceEngine.PARAKEET.equals(selectedLanguage) ? t("精准英语", "EN+")
+            : "en".equals(selectedLanguage) ? t("英语", "EN")
             : "zh".equals(selectedLanguage) ? t("普通话", "ZH")
             : VoiceEngine.X_ASR.equals(selectedLanguage) ? t("中英增强", "Mixed+")
             : t("中英", "ZH/EN"));
@@ -277,7 +278,7 @@ public final class InlineVoice {
         recording = null;
         if (attached) {
             attached = false;
-            runtime.detach();
+            runtime.detach(language);
         }
         if (panel == null) return;
         ViewGroup parent = (ViewGroup) panel.getParent();

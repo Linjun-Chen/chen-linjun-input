@@ -4,7 +4,8 @@
 
 ## 安卓键盘
 
-- 先输入底数 `2`。用雾凇全拼输入 `depingfang`，或用小鹤双拼输入 `depkfh`，选候选 `²`。结果是 `2²`。
+- 先输入底数 `2`。用雾凇全拼输入 `depingfang`，或用小鹤双拼输入 `depkfh`，按空格上屏 `²`。结果是 `2²`。
+- 要整条打出 `3x²+2x=9`，在全拼中连打 `sanxdepingfangjiaerxdengyujiu`，按空格上屏。
 - 在「123」页也能直接点 `²`。公式按 Unicode 文本上屏，适用于支持这些字符的输入框。
 - 可把分数和变量一次打完。「五分之二 x」全拼打 `wufenzhierx`，小鹤打 `wuffvierx`，选 `(2/5)x`。支持 `x`、`y`、`z` 的大小写，也可以在字母后接「的平方」或上下标。分数系数项整体作乘数或除数时，用「左括号」「右括号」把它括起来。
 
@@ -43,7 +44,8 @@
 
 ## English
 
-- On Android, type `2` followed by `depingfang` in Rime full Pinyin or `depkfh` in Xiaohe. Select `²` to get `2²`. You can also tap the symbol on **123**. Formulas are inserted as Unicode text.
+- On Android, type `2` followed by `depingfang` in Rime Full Pinyin or `depkfh` in Xiaohe. Press Space to get `2²`. You can also tap the symbol on **123**. Formulas are inserted as Unicode text.
+- For the complete equation `3x²+2x=9`, type `sanxdepingfangjiaerxdengyujiu` in Full Pinyin and press Space.
 - To type `(2/5)x`, enter `wufenzhierx` in full Pinyin or `wuffvierx` in Xiaohe and select the formula. This supports `x`, `y`, and `z` in either case, with optional powers and subscripts. Use 左括号 and 右括号 around the term when the whole term is a factor or divisor.
 - Hold Space to dictate on Android. On Windows, use the dictation window or enable the `Ctrl+Alt+R` recording shortcut. Choose **Format** once the raw draft appears.
 - In Mandarin, 「十六与四的商的平方」 formats as `(16÷4)²`. For 「二十四除以三与四的积」, review the suggested `24÷(3×4)` before applying it.
