@@ -1,37 +1,34 @@
+<img src="downloads/mark.svg" width="60" height="60" align="right" alt="">
+
 # Suishen Input
 
-[简体中文](README.md) · English
+[简体中文](README.md) · English　|　Android 8+ · ARM64 · 12 GB RAM recommended
 
-Suishen Input is a Rime keyboard for Android. One APK includes Rime Ice Full Pinyin, Xiaohe Double Pinyin, English completion, numbers and symbols, clipboard, and editing tools.
+Type in Full Pinyin, Xiaohe Double Pinyin or English. Dictation, sentence ranking and translation can run entirely on the phone.
 
-**[Download the Android APK](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 release and all downloads](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+**[New phone · Install with speech](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-starter-arm64.apk)**　about 789 MB<br>
+**[Existing phone · Update Daily](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-arm64.apk)**　about 142 MB
 
-Use an ARM64 phone with Android 8 or newer. This beta was tested on a phone with 12 GB of RAM. Sign in to GitHub with repository access to download. You can also download on a computer and copy the APK and ZIP files you need to your phone’s Downloads folder over USB.
+Pick one. The smaller APK also works for a first keyboard-only install. This is a private repository. For a 404, [open the repository](https://github.com/example.invalid/archived-input/) in the same browser and sign in with an authorized GitHub account.
 
-## Start typing in two steps
+## First use
 
-1. Open `suishen-input-arm64.apk` from your phone’s file manager and follow Android’s installation prompts.
-2. Open Suishen Input and tap **Enable Suishen Input**. Switch it on in Android settings, return to the app, and select Suishen Input from the keyboard list. Once the dictionary is ready, type `nihao` in **Practice** and select 你好.
+1. Open the APK and confirm installation. Open Suishen Input. Follow the prompts to **enable** and **choose Suishen Input**. Type `nihao` in the practice field and select 你好.
+2. With the starter APK, tap **Set up speech and sentences**. All three packs are already in the file. Let setup finish, then apply any pending changes. Hold the space bar to dictate a quick phrase and release to finish. You can edit long dictation before inserting it.
 
-## Add offline packs
+## Next update
 
-In the app, open **Keyboard → Offline packs → Downloads and installed packs**. Tap **Import ZIP** and select the downloaded file. Keep the file zipped and import one pack at a time.
+Open **Advanced → Download daily update** and install the update over the existing app. Keep the current app installed to preserve your dictionaries, settings and installed packs. Finish **Set up speech and sentences** before replacing the starter APK. For later updates, use the smaller APK.
 
-| Add | Download | After importing |
-| --- | --- | --- |
-| Offline Mandarin and English dictation | [Dictation · 156 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-speech-v1.zip) | Allow microphone access in Voice, then hold the keyboard’s spacebar to speak |
-| Dictation that mixes Mandarin and English in a sentence | [Enhanced dictation · 131 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-mixed-speech-v1.zip) | Choose **Enhanced Chinese and English** under **Voice → Recognition → Speech language**. This pack can be used on its own |
-| Ranking for longer Full Pinyin and Xiaohe sentences | [Wanxiang sentence model · 360 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-grammar-v1.zip) | Open **Sentence model** beneath the pack, turn on Wanxiang, then tap **Save and deploy** |
-| Simplified Chinese–English translation | [Offline translation · 75 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-translate-v1.zip) | Tap **Open offline translation** beneath the pack. Requires Android 9 or newer |
+For periodic checks, choose **Advanced → Automatic update checks**. [Set up checks and downloads](downloads/updates.en.md) in Obtainium with separate authorization. Android may still prompt before installation. The keyboard has no Internet permission.
 
-Allow about 3 GB of storage to import all packs. If a ZIP copied by USB is missing from the Xiaomi or Redmi file picker’s Downloads list, open its sidebar, select the phone’s name, and open `Download`.
+| What you want to do | Where to start |
+| --- | --- |
+| Switch keyboards, save phrases or set up speech | [Daily guide](downloads/daily.en.md) |
+| Add a specific feature like translation or spoken number review | [All 8 optional packs](downloads/packs.en.md) |
+| Download on a computer with resume and verification | [Download assistant](downloads/assistant.en.md) |
+| Test on a separate phone | [Isolated test guide](downloads/test.en.md) |
 
-## Settings and updates
+[Latest release and checksums](https://github.com/example.invalid/archived-input/releases/latest) · [Matching Android build inputs and instructions](downloads/build.en.md) · [Earlier desktop tool sources](desktop/)
 
-- **Language and dark mode**　Under **Advanced → App language and privacy → App language**, choose English, 简体中文, or Device language. The app follows the phone’s light or dark mode. Use the keyboard’s **中/英** key to switch typing language.
-- **Switch back to your usual keyboard**　Tap **Switch keyboard** in the app or open Android’s keyboard picker.
-- **Update an existing installation**　Open the new APK and tap **Update** if its package name and signature match. Back up learned words, phrases and terms under **Sync** before updating. If Android reports a signature conflict, verify the source and signature before migrating. beta.27 is a debug-signed beta built from public dictionary sources.
-- **Verify a download**　Compare the SHA-256 value with the release’s checksum list. On Windows, use `Get-FileHash .\suishen-input-arm64.apk -Algorithm SHA256`. On macOS, use `shasum -a 256 suishen-input-arm64.apk`. On Linux, use `sha256sum suishen-input-arm64.apk`. Replace the filename to verify a ZIP. [SHA-256 checksums](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
-- **Sync learned words with a computer**　Windows supports automatic USB exchange. Rime snapshots can also be exchanged manually on other desktop systems. [Windows setup](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/desktop/WINDOWS.en.md) · [Manual exchange and Drive setup in Chinese](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md#用-usb-和电脑交换词频)
-
-[Build from source](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [Components and licenses](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
+The older folders in this repository document earlier work. Use the links above for current Android builds. The matching build inputs are attached to the release.

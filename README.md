@@ -1,37 +1,34 @@
+<img src="downloads/mark.svg" width="60" height="60" align="right" alt="">
+
 # 随身输入
 
-简体中文 · [English](README.en.md)
+简体中文 · [English](README.en.md)　｜　Android 8+ · ARM64 · 建议 12 GB 内存
 
-随身输入是 Android 上的 Rime 键盘。一个 APK 就能打雾凇全拼、小鹤双拼和英文，也带数字、符号、剪贴板和编辑工具。
+用雾凇全拼、小鹤双拼或英文打字。听写、长句排序和翻译都能在手机上离线运行。
 
-**[下载 Android 安装包](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-input-arm64.apk)** · [beta.27 发布页与全部附件](https://github.com/example.invalid/archived-input/releases/tag/v1.0.0-beta.27)
+**[新手机，下载带听写的安装包](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-starter-arm64.apk)**　约 789 MB<br>
+**[已安装，下载日用更新](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-arm64.apk)**　约 142 MB
 
-适用于 ARM64 手机和 Android 8 或更新版本。这版以 12 GB 内存设备为测试基准。下载时请登录有仓库访问权限的 GitHub 账号。手机也可以接 USB，从电脑复制 APK 和所需 ZIP 到「下载」。
+只选一个。只想打字也可以直接选小包。仓库为私有，遇到 404 时请在同一浏览器里用有权限的 GitHub 账号[登录并打开仓库](https://github.com/example.invalid/archived-input/)。
 
-## 两步开始打字
+## 第一次使用
 
-1. 用手机文件管理打开 `suishen-input-arm64.apk`，按系统提示安装。
-2. 打开随身输入，点**启用随身输入**。在系统设置打开开关，返回后从键盘列表选中随身输入。词库就绪后，在首页**试打**输入 `nihao`，试着选「你好」。
+1. 打开 APK 并确认安装。打开「随身输入」，按首页提示**启用**并**选择随身输入**。在「试打」里输 `nihao`，试选「你好」。
+2. 用了新机包，再点 **一键准备听写和长句**。这三项已经随包下载。等准备完成，看到「应用改动」就点一下。说短句时长按空格，松手结束。长段听写可以先改稿再插入。
 
-## 按需下载增强包
+## 下次更新
 
-在 App 的**键盘 → 离线增强包 → 下载与管理**打开增强包页。点**导入 ZIP**，选中下载的文件。直接导入 ZIP 即可，每次选一个。
+打开 **高级 → 下载最新日用版**，安装时选「更新」。保留原应用，词库、设置和已安装的增强包会沿用。第一次装大包，请先完成「一键准备听写和长句」。以后日常更新只用小包。
 
-| 想加什么 | 下载 | 导入后的操作 |
-| --- | --- | --- |
-| 普通话与英语离线听写 | [语音包 · 156 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-speech-v1.zip) | 在「语音」允许麦克风，按住键盘空格说话 |
-| 一句话里混说中文和英文 | [混说增强 · 131 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-mixed-speech-v1.zip) | 在「语音 → 识别 → 识别语言」选「中英混说增强」。这个包可以单独使用 |
-| 全拼和小鹤的长句排序 | [万象组句 · 360 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-grammar-v1.zip) | 点包下的「语法模型」，启用万象组句并点「保存并部署」 |
-| 简体中文和英文互译 | [离线翻译 · 75 MB](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/suishen-translate-v1.zip) | 点包下的「打开离线翻译」。需要 Android 9 或更新版本 |
+希望手机定期检查，选 **高级 → 自动检查新版本**。[设置自动检查和下载](downloads/updates.md)需要在 Obtainium 中单独授权，安卓可能仍会要求确认安装。键盘本身没有联网权限。
 
-导入全部增强包建议预留约 3 GB 空间。小米或 Redmi 文件选择器里找不到 USB 复制的 ZIP 时，打开侧边栏，点手机名称，再进 `Download`。
+| 想做什么 | 从这里开始 |
+| --- | --- |
+| 选键盘、加常用语、调语音或换回原键盘 | [日用指南](downloads/daily.md) |
+| 只加长句、英语、数字复核或翻译 | [8 个增强包和用途](downloads/packs.md) |
+| 用电脑自动下载、断点续传、校验后再复制 | [下载助手](downloads/assistant.md) |
+| 在另一台手机独立测试 | [测试版和隔离步骤](downloads/test.md) |
 
-## 常用设置和升级
+[最新版与校验文件](https://github.com/example.invalid/archived-input/releases/latest) · [对应的安卓源码和构建步骤](downloads/build.md) · [早期桌面工具源码](desktop/)
 
-- **中英文与深色模式**　在「高级 → 界面语言与隐私 → 界面语言」选简体中文、English 或跟随系统。App 默认跟随手机深浅色。打字语言用键盘上的「中/英」切换。
-- **换回原来的键盘**　打开 App 首页点「切换键盘」，或从安卓的键盘选择器切换。
-- **覆盖更新**　包名和签名一致时，打开新版 APK 后点「更新」即可保留应用数据。更新前可到「词频」备份词频、短语和术语。签名冲突时，先核对 APK 来源和签名，再决定怎么迁移。beta.27 是基于公开词库构建的调试签名测试版。
-- **检查下载文件**　对照发布页的 SHA-256 清单。Windows 用 `Get-FileHash .\suishen-input-arm64.apk -Algorithm SHA256`，macOS 用 `shasum -a 256 suishen-input-arm64.apk`，Linux 用 `sha256sum suishen-input-arm64.apk`。核对 ZIP 时换成相应文件名。 [SHA-256 清单](https://github.com/example.invalid/archived-input/releases/download/v1.0.0-beta.27/SHA256SUMS.txt)
-- **和电脑同步学习词频**　Windows 可通过 USB 自动交换。其他桌面平台可用 Rime 快照手动交换。 [Windows 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/desktop/WINDOWS.md) · [手动交换与 Drive 设置](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md#用-usb-和电脑交换词频)
-
-[完整使用说明](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/README.md) · [源码构建](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/BUILD.md) · [组件与许可](https://github.com/example.invalid/archived-input/blob/v1.0.0-beta.27/unified/THIRD_PARTY.md)
+仓库里的旧版目录用于查看早期实现。下载手机端请用本页上方入口，完整的本版应用构建材料在发布附件里。

@@ -1,0 +1,3 @@
+[
+  {"id":"local.rime.unified","url":"https://github.com/example.invalid/archived-input","author":"Linjun-Chen","name":"Suishen Input","additionalSettings":"{\"includePrereleases\":false,\"includeDrafts\":false,\"trackOnly\":false,\"apkFilterRegEx\":\"^suishen-input-arm64\\\\.apk$\",\"autoApkFilterByArch\":false,\"invertAPKFilter\":false,\"versionExtractionRegEx\":\"[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+$\"}","allowIdChange":false}
+]

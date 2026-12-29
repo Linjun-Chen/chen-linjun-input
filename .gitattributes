@@ -1,0 +1,10 @@
+/tools/*.cmd text eol=crlf
+/tools/*.command text eol=lf
+/tools/*.py text eol=lf
+/downloads/*.txt text eol=lf
+/downloads/*.md text eol=lf
+/downloads/*.html text eol=lf
+/downloads/*.json text eol=lf
+/downloads/*.svg text eol=lf
+/README*.md text eol=lf
+/LICENSE.MIT text eol=lf
