@@ -27,6 +27,13 @@ for (const [path, track] of [['', 'daily'], ['test/', 'test']]) {
     assert.equal(html.includes(index.starter.file), track === 'daily')
     assert(html.includes(release + current.file))
     assert(html.includes('id="install" hidden'))
+    assert(html.includes('<details id="practice"'))
+    assert(html.includes('class="demo" id="demo" hidden'))
+    for (const key of ['character','choice-one','choice-two','undo']) {
+      assert(html.includes('<button type="button" id="' + key + '"'))
+    }
+    assert(!/<(?:video|audio|form|iframe|textarea|input)\b/i.test(html))
+    assert(html.includes('/downloads/resume.md') && html.includes('/downloads/resume.en.md'))
     assert.equal(new Set([...html.matchAll(/\sid="([^"]+)"/g)].map(m => m[1])).size, [...html.matchAll(/\sid="/g)].length)
     for (const pack of Object.values(bundles.assets)) {
       assert.equal(html.split(releases + bundles.tag + '/' + pack.file).length, 2)

@@ -15,7 +15,7 @@ import android.widget.Button
 import android.widget.EditText
 import android.widget.LinearLayout
 import android.widget.ProgressBar
-import android.widget.Switch
+import androidx.appcompat.widget.SwitchCompat
 import android.widget.TextView
 import androidx.activity.addCallback
 import androidx.activity.result.contract.ActivityResultContracts
@@ -28,7 +28,7 @@ import kotlinx.coroutines.isActive
 import kotlinx.coroutines.launch
 import kotlinx.coroutines.withContext
 import local.rime.ui.UiStyle
-import org.json.JSONArray
+import kotlinx.coroutines.Job
 import org.json.JSONObject
 import java.io.IOException
 import java.text.DateFormat
@@ -43,11 +43,19 @@ class DiagnosticsActivity : LocalizedActivity() {
     private lateinit var warnings: Button
     private lateinit var exportStatus: TextView
     private lateinit var metrics: TextView
-    private lateinit var captureSwitch: Switch
+    private lateinit var captureSwitch: SwitchCompat
+    private lateinit var missedButton: Button
+    private lateinit var detailButton: Button
+    private var readJob: Job? = null
+    private var currentResult: Previous? = null
+    private var offerAfterTest = false
     private var refreshingSwitches = false
 
     private val selfTest = registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
-        if (result.resultCode == RESULT_OK) showMissedPhrases()
+        if (result.resultCode == RESULT_OK) {
+            offerAfterTest = true
+            if (lifecycle.currentState.isAtLeast(androidx.lifecycle.Lifecycle.State.RESUMED)) refreshPreviousResult()
+        }
     }
 
     private val exportDocument = registerForActivityResult(ActivityResultContracts.CreateDocument("application/json")) { uri ->
@@ -69,10 +77,7 @@ class DiagnosticsActivity : LocalizedActivity() {
         UiStyle.applyActivityTheme(this)
         super.onCreate(savedInstanceState)
         style = UiStyle(this)
-        val body = style.activityPage(this)
-        body.isFocusableInTouchMode = true
-        body.requestFocus()
-        style.add(body, style.label(t("诊断与自检", "Diagnostics and self-test"), 26, style.ink, true), 0)
+        val body = style.detailPage(this, t("诊断与自检", "Diagnostics and self-test"))
 
         val replay = style.card(body, t("拼音与语音自检", "Pinyin and dictation self-test"))
         metrics = note(replay, t("正在读取结果…", "Loading results…"))
@@ -82,13 +87,25 @@ class DiagnosticsActivity : LocalizedActivity() {
                 InputOptions.deployedSentenceModel()?.let { putExtra("grammar_mode", it.name) }
             })
         }
-        button(replay, t("从上次自检失败项添加短语", "Add a phrase from the last self-test")) { showMissedPhrases() }
+        missedButton = style.button("", false) { showMissedPhrases() }.apply { visibility = View.GONE }
+        style.add(replay, missedButton, 7)
+        detailButton = style.button(t("查看自检详情", "View test details"), false) {
+            currentResult?.details?.let { text ->
+                AlertDialog.Builder(this).setTitle(t("自检详情", "Test details")).setMessage(text)
+                    .setPositiveButton(t("关闭", "Close"), null).show()
+            }
+        }.apply { visibility = View.GONE }
+        style.add(replay, detailButton, 7)
 
         val live = style.card(body, t("试打统计", "Typing statistics"))
-        captureSwitch = toggle(live, t("临时统计输入表现", "Measure typing for this session")) { checked ->
-            ImeDiagnostics.configure(enabled = checked)
-            updateSwitches()
-            refresh()
+        captureSwitch = SettingsControls(this, style).toggle(
+            live, t("临时统计输入表现", "Measure typing for this session"), ImeDiagnostics.enabled,
+        ) { checked ->
+            if (!refreshingSwitches) {
+                ImeDiagnostics.configure(enabled = checked)
+                updateSwitches()
+                refresh()
+            }
         }
         note(live, t("只统计次数和响应时间，跳过密码框。关闭或重启即清空统计。统计期间如发生异常，仅在本机保留时间和类别，可在下方清除。",
             "Counts and timing only. Skips password fields. Counters reset when stopped or restarted. During measurement only, a crash leaves its time and category on this device. You can clear them below."))
@@ -119,41 +136,64 @@ class DiagnosticsActivity : LocalizedActivity() {
     }
 
     private fun showMissedPhrases() {
-        lifecycleScope.launch {
-            val previous = withContext(Dispatchers.IO) {
-                runCatching { DiagnosticFiles(this@DiagnosticsActivity).latestReport() }
+        val misses = currentResult?.overview?.phrases.orEmpty()
+        if (misses.isEmpty()) return
+        AlertDialog.Builder(this)
+            .setTitle(t("选择要添加的短语", "Choose a phrase to add"))
+            .setNegativeButton(t("关闭", "Close"), null)
+            .setItems(misses.map { (phrase, code) -> "$phrase · $code" }.toTypedArray()) { _, index ->
+                val (phrase, code) = misses[index]
+                PhrasesDialog(this, style, ::refresh).edit(suggestedText = phrase, suggestedCode = code)
+            }.show()
+    }
+
+    private data class Previous(
+        val message: String,
+        val overview: SelfTestOverview? = null,
+        val details: String? = null,
+    )
+
+    private fun previousResult(): Previous {
+        val unreadable = t("上次结果不完整。可以重新自检。", "The last result is incomplete. Run the test again.")
+        return try {
+            val files = DiagnosticFiles(this)
+            files.prune(System.currentTimeMillis())
+            val report = files.latestReport() ?: return Previous(t(
+                "最近 7 天没有自检结果。只用内置样本，不影响你常用的词。",
+                "No results in the past 7 days. Built-in samples leave your learned words unchanged.",
+            ))
+            val overview = SelfTestOverview.parse(report.toString()) ?: return Previous(unreadable)
+            val details = runCatching { replaySummary(this, report) }.getOrNull()
+            Previous(overview.describe(::t), overview, details)
+        } catch (cancel: CancellationException) {
+            throw cancel
+        } catch (_: org.json.JSONException) {
+            Previous(unreadable)
+        } catch (_: Exception) {
+            Previous(t("暂时读不到自检文件。请稍后重试。", "Could not read the self-test files. Try again later."))
+        }
+    }
+
+    private fun refreshPreviousResult() {
+        readJob?.cancel()
+        currentResult = null
+        missedButton.visibility = View.GONE
+        detailButton.visibility = View.GONE
+        readJob = lifecycleScope.launch {
+            val previous = withContext(Dispatchers.IO) { previousResult() }
+            if (!isActive) return@launch
+            currentResult = previous
+            metrics.text = previous.message
+            val count = previous.overview?.phrases?.size ?: 0
+            if (count > 0) {
+                missedButton.text = t("挑选短语添加（$count）", "Choose phrases to add ($count)")
+                missedButton.visibility = View.VISIBLE
             }
-            if (previous.isFailure) {
-                android.widget.Toast.makeText(this@DiagnosticsActivity,
-                    t("无法读取上次结果", "Could not read previous results"), android.widget.Toast.LENGTH_SHORT).show()
-                return@launch
+            if (previous.details != null) detailButton.visibility = View.VISIBLE
+            if (offerAfterTest) {
+                offerAfterTest = false
+                showMissedPhrases()
             }
-            val report = previous.getOrNull()
-            val misses = report?.let {
-                listOfNotNull(it.optJSONObject("holdout_v2"), it.optJSONObject("holdout"),
-                    it.optJSONObject("inline_mixed"), it)
-                    .flatMap { suite ->
-                        val rows = suite.optJSONArray("failures") ?: JSONArray()
-                        (0 until rows.length()).mapNotNull { index ->
-                            rows.optJSONObject(index)?.let { row ->
-                                row.optString("expect") to row.optString("input")
-                            }?.takeIf { (phrase, code) -> phrase.isNotBlank() && code.isNotBlank() }
-                        }
-                    }.distinct()
-            }.orEmpty()
-            val dialog = AlertDialog.Builder(this@DiagnosticsActivity)
-                .setTitle(t("从自检添加短语", "Add a phrase from the self-test"))
-                .setNegativeButton(t("关闭", "Close"), null)
-            if (misses.isEmpty()) {
-                dialog.setMessage(if (report == null) t("先跑一次自检。", "Run a self-test first.")
-                    else t("上次自检的所有词句均为首选。", "All phrases ranked first in the last self-test."))
-            } else {
-                dialog.setItems(misses.map { (phrase, code) -> "$phrase · $code" }.toTypedArray()) { _, index ->
-                    val (phrase, code) = misses[index]
-                    PhrasesDialog(this@DiagnosticsActivity, style, ::refresh).edit(suggestedText = phrase, suggestedCode = code)
-                }
-            }
-            dialog.show()
         }
     }
 
@@ -207,19 +247,7 @@ class DiagnosticsActivity : LocalizedActivity() {
                 ?: t("正在统计。试打几个字，再点下方按钮。", "Measuring. Type a few words, then tap below.")
             else -> t("未开启统计", "Measurements off")
         }
-        lifecycleScope.launch {
-            val summary = withContext(Dispatchers.IO) {
-                runCatching {
-                    val files = DiagnosticFiles(this@DiagnosticsActivity)
-                    files.prune(System.currentTimeMillis())
-                    val replay = files.latestReport()
-                    if (replay == null) t("只用内置样本，不影响已学词频。首次需要准备测试词库。",
-                        "Uses built-in samples and a separate dictionary. Your learned words stay unchanged.")
-                    else replaySummary(this@DiagnosticsActivity, replay)
-                }.getOrDefault(t("无法读取上次结果", "Could not read previous results"))
-            }
-            metrics.text = summary
-        }
+        refreshPreviousResult()
     }
 
     private fun confirmClear() {
@@ -254,15 +282,8 @@ class DiagnosticsActivity : LocalizedActivity() {
         refreshingSwitches = true
         captureSwitch.isChecked = ImeDiagnostics.enabled
         captureSwitch.isEnabled = !PrivacyControls.enabled
+        captureSwitch.alpha = if (captureSwitch.isEnabled) 1f else 0.6f
         refreshingSwitches = false
-    }
-
-    private fun toggle(parent: LinearLayout, label: String, update: (Boolean) -> Unit) = Switch(this).apply {
-        text = label
-        setTextColor(style.ink)
-        minHeight = style.dp(48)
-        setOnCheckedChangeListener { _, checked -> if (!refreshingSwitches) update(checked) }
-        style.add(parent, this, 4)
     }
 
     private fun note(parent: LinearLayout, line: String) = style.label(line, 14, style.muted, false)
@@ -330,9 +351,9 @@ class ImeSelfTestActivity : LocalizedActivity() {
         UiStyle.applyActivityTheme(this)
         super.onCreate(savedInstanceState)
         val style = UiStyle(this)
-        val body = style.activityPage(this)
+        val body = style.detailPage(this, t("拼音与语音自检", "Pinyin and dictation self-test"))
         body.keepScreenOn = true
-        style.add(body, style.label(t("${ImeSelfTest.TOTAL_CASES} 条拼音自检", "${ImeSelfTest.TOTAL_CASES} Pinyin test cases"), 26, style.ink, true), 0)
+        style.add(body, style.label(t("内置拼音样本 ${ImeSelfTest.TOTAL_CASES} 条。语音使用录音样本，不开麦克风。", "${ImeSelfTest.TOTAL_CASES} built-in typing samples. Dictation uses recordings, never the microphone."), 15, style.muted, false), 4)
         val card = style.card(body, "")
         val result = style.label(t("准备词库", "Preparing dictionary"), 16, style.ink, false).apply {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
@@ -397,11 +418,13 @@ class ImeSelfTestActivity : LocalizedActivity() {
                     t("固定回归样本", "Fixed regression samples") to output.report,
                 )
                 val missedSuites = suites.filter { (_, suite) -> suite.getJSONArray("failures").length() > 0 }
-                if (missedSuites.isNotEmpty()) {
-                    style.add(body, style.button(t("从失败项添加短语", "Add a phrase from missed cases"), false) {
+                if (SelfTestOverview.parse(output.report.toString())?.phrases?.isNotEmpty() == true) {
+                    style.add(body, style.button(t("挑选短语添加", "Choose phrases to add"), false) {
                         setResult(RESULT_OK)
                         finish()
                     }, 8)
+                }
+                if (missedSuites.isNotEmpty()) {
                     val details = style.card(body, t("候选详情", "Candidate details"))
                     for ((name, suite) in missedSuites) {
                         val misses = suite.getJSONArray("failures")

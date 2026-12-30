@@ -48,6 +48,43 @@ class SettingsMeasureTest : StringSpec({
         SettingsMeasure.compactDetail(700, 1f, true) shouldBe false
     }
 
+    "the picker stays beside the title only when there is room" {
+        SettingsMeasure.stackedPractice(393, 1f, false) shouldBe false
+        SettingsMeasure.stackedPractice(393, 1f, true) shouldBe false
+        SettingsMeasure.stackedPractice(360, 1f, true) shouldBe true
+        SettingsMeasure.stackedPractice(320, 1.5f, false) shouldBe true
+        SettingsMeasure.stackedPractice(480, 2f, true) shouldBe true
+    }
+
+    "practice requests fit above the keyboard without cutting off the field" {
+        for (viewport in listOf(0, 65, 90, 120, 168, 256, 480)) {
+            for (field in listOf(66, 100, 165)) for (clearance in listOf(0, 12, 32)) {
+                val pad = SettingsMeasure.practiceInsets(viewport, field, 40, 112, clearance)
+                (pad.above >= 0 && pad.below >= 0) shouldBe true
+                (pad.above + pad.below <= maxOf(0, viewport - field)) shouldBe true
+                if (field + clearance <= viewport) pad.below shouldBe clearance
+                if (field + clearance + 112 <= viewport) pad.above shouldBe 112
+            }
+        }
+    }
+
+    "practice shows the entire action row only if the exercise still fits" {
+        for (height in 0..460) for (scale in listOf(56, 80, 112)) {
+            val base = SettingsMeasure.practiceInsets(height, 66, 40, 112, 32)
+            val withRow = SettingsMeasure.practiceInsets(height, 66, 40, 112, 32, scale)
+            withRow.above shouldBe base.above
+            withRow.below shouldBe base.below + (if (height >= 210 + scale) scale else 0)
+            (withRow.above + withRow.below <= maxOf(0, height - 66)) shouldBe true
+        }
+    }
+
+    "practice gives a wrapped prompt priority over extra controls" {
+        SettingsMeasure.practiceInsets(294, 66, 144, 112, 32, 56) shouldBe
+            SettingsMeasure.PracticeInsets(144, 32)
+        SettingsMeasure.practiceInsets(298, 66, 144, 112, 32, 56) shouldBe
+            SettingsMeasure.PracticeInsets(144, 88)
+    }
+
     "an English label may require more width but never less" {
         for (width in 280..800 step 4) for (scale in listOf(.75f,1f,1.1f,1.25f,1.6f,2f)) {
             if (SettingsMeasure.singleColumn(width, scale, false)) {

@@ -89,15 +89,21 @@ final class ShortVoiceCheck {
             // Keep recovery and transcription independent of the decision to ask for review.
             possibleEvent = support >= 0 && event(scores);
             boolean borderline = needsTail(length, scores);
-            // A brief burst may score as confident speech in a whole patch. Ask for
-            // two independent halves only when the patch also lacks sustained voicing.
-            if (!possibleEvent && !stop.getAsBoolean() && (borderline
-                    || (support >= .90f && length >= 2 * MIN && irregular(frame)))) {
-                int span = Math.min(FRAME, length);
-                int offset = span / 2;
-                // Reuse the same 61 KiB scratch buffer. The recognizer's PCM is never modified.
-                if (normalize(pcm, start + offset, span - offset, frame) && !stop.getAsBoolean()) {
-                    possibleEvent = extraCheck(assets, frame, scores, pcm, start, offset, borderline, stop);
+            // A brief burst can sound like confident speech in a whole patch.
+            // Preserve the existing checks. The additional vocal check can ask for
+            // a preview only after corroboration in non-overlapping time spans.
+            boolean vocal = needsVocalCheck(length, scores);
+            if (!possibleEvent && !stop.getAsBoolean() && support >= CONFIRM_BELOW && length >= 2 * MIN) {
+                boolean irregular = support >= .90f && irregular(frame);
+                boolean compare = borderline || irregular || nonSpeech(scores) >= .0005f;
+                // Reuse a single cleared scratch buffer for every classifier window.
+                if (compare || vocal) {
+                    int span = Math.min(FRAME, length);
+                    int offset = span / 2;
+                    if (normalize(pcm, start + offset, span - offset, frame) && !stop.getAsBoolean()) {
+                        possibleEvent = extraCheck(assets, frame, scores, pcm, length, start, offset,
+                                borderline, vocal, irregular, compare, stop);
+                    }
                 }
             }
         } catch (Exception | LinkageError | OutOfMemoryError unavailable) {
@@ -263,16 +269,110 @@ final class ShortVoiceCheck {
             || (nonSpeech(whole) >= .01f && Math.max(a, b) >= .01f);
     }
 
+    // Laughter, giggle and sobbing sometimes acquire speech-like pitch.
+    // Low scores only qualify a patch for inspection. They never suppress the transcript.
+    private static float vocalCue(float[] scores) {
+        return Math.max(scores[13], Math.max(scores[15], scores[19]));
+    }
+
+    static boolean needsVocalCheck(int length, float[] whole) {
+        if (length < 2 * MIN || length > MAX) return false;
+        float voice = speech(whole);
+        if (voice < CONFIRM_BELOW || event(whole)) return false;
+        return whole[13] >= .003f || (voice < .95f && vocalCue(whole) >= .0002f);
+    }
+
+    static boolean repeatedVocalEvent(float[] whole, float[] head, float[] tail) {
+        float voice = speech(whole), left = speech(head), right = speech(tail);
+        if (voice < CONFIRM_BELOW || left < 0 || right < 0) return false;
+        // A strong, different event beside a spoken word (for example a
+        // breath before the word) cannot validate a weak laughter score.
+        if (Math.max(nonSpeech(head), nonSpeech(tail)) >= .50f &&
+                Math.max(vocalCue(head), vocalCue(tail)) < .10f) return false;
+        float low = Math.min(left, right), high = Math.max(left, right);
+        if (whole[13] >= .003f && Math.min(head[13], tail[13]) >= .001f
+                && Math.max(head[13], tail[13]) >= .003f
+                && (low < .45f || whole[13] >= .01f)) return true;
+        if (voice >= .95f || vocalCue(whole) < .0002f) return false;
+        float cue = Math.max(vocalCue(head), vocalCue(tail));
+        return cue >= .10f || (high < .65f && low < .30f && cue >= .01f);
+    }
+
+    // Inspect a burst at two offsets. Short recordings are aligned to the start and end.
+    // Longer ones shift the peak-energy window by one third. Only the classifier receives
+    // zero padding. Never modify the recognizer's input, even if a caller passes an alias.
+    static boolean edgeWindow(float[] pcm, int n, int start, boolean before, float[] frame) {
+        if (pcm == null || frame == null || pcm == frame || frame.length != FRAME
+                || n < 2 * MIN || n > MAX || n > pcm.length || start < 0 || start > Math.max(0, n - FRAME)) {
+            return false;
+        }
+        int first = n < FRAME ? (before ? 0 : n - FRAME) : start + (before ? -FRAME / 3 : FRAME / 3);
+        double sum = 0;
+        for (int i = 0; i < FRAME; i++) {
+            int j = first + i;
+            float sample = j >= 0 && j < n ? pcm[j] : 0f;
+            if (!Float.isFinite(sample)) return false;
+            frame[i] = sample;
+            sum += sample;
+        }
+        float mean = (float) (sum / FRAME), peak = 0;
+        for (float sample : frame) peak = Math.max(peak, Math.abs(sample - mean));
+        if (!(peak >= .0001f) || !Float.isFinite(peak)) return false;
+        float gain = Math.min(256f, .3f / peak);
+        for (int i = 0; i < FRAME; i++) frame[i] = (frame[i] - mean) * gain;
+        return true;
+    }
+
+    // A single breath next to a clearly spoken word must not count as laughter.
+    static boolean corroboratedHalves(float[] whole, float[] head, float[] tail) {
+        float left = speech(head), right = speech(tail);
+        if (speech(whole) < CONFIRM_BELOW || left < 0 || right < 0) return false;
+        float high = Math.max(nonSpeech(head), nonSpeech(tail));
+        if (Math.max(left, right) < .45f && high >= .05f && nonSpeech(whole) >= .001f) return true;
+        return high < .50f && vocalCue(whole) >= .0005f
+            && Math.min(vocalCue(head), vocalCue(tail)) >= .001f
+            && Math.max(vocalCue(head), vocalCue(tail)) >= .01f
+            && (Math.min(left, right) < .45f || vocalCue(whole) >= .002f);
+    }
+
+    static boolean acrossWindows(float[] head, float[] tail, float[] earlier, float[] later) {
+        float h = speech(head), t = speech(tail), a = speech(earlier), b = speech(later);
+        if (h < 0 || t < 0 || a < 0 || b < 0 || Math.min(a, b) >= .5f) return false;
+        int hits = 0;
+        float peak = 0;
+        for (float[] view : new float[][]{head, tail, earlier, later}) {
+            float event = nonSpeech(view);
+            if (event >= .01f) hits++;
+            peak = Math.max(peak, event);
+        }
+        return hits >= 2 && peak >= .025f;
+    }
+
     private static boolean extraCheck(AssetManager assets, float[] frame, float[] whole,
-            float[] pcm, int start, int offset, boolean borderline, BooleanSupplier stop) {
+            float[] pcm, int length, int start, int offset, boolean borderline, boolean vocal,
+            boolean irregular, boolean compare, BooleanSupplier stop) {
         try {
             float[] tail = Model.run(assets, frame);
             if (borderline && tailEvent(tail)) return true;
-            if (!needsHead(whole, tail) || stop.getAsBoolean()) return false;
-            // Only this scratch window is reused. No retained recording, string or editor context.
+            boolean original = (borderline || vocal || irregular) && needsHead(whole, tail);
+            if ((!original && !vocal && !compare) || stop.getAsBoolean() || speech(tail) < 0) return false;
             if (!normalize(pcm, start, offset, frame) || stop.getAsBoolean()) return false;
             float[] head = Model.run(assets, frame);
-            return (borderline && confirmedEvent(whole, head, tail)) || splitBurst(whole, head, tail);
+            if (original && ((borderline && confirmedEvent(whole, head, tail))
+                    || splitBurst(whole, head, tail))) return true;
+            if (vocal && repeatedVocalEvent(whole, head, tail)) return true;
+            if (!compare || stop.getAsBoolean() || speech(head) < 0) return false;
+            if (corroboratedHalves(whole, head, tail)) return true;
+            // Clear halves do not pay for two more model calls. Shifted windows overlap,
+            // so require both an uncertain speech score and repeated event evidence.
+            if (Math.min(speech(head), speech(tail)) >= .45f &&
+                    Math.max(nonSpeech(head), nonSpeech(tail)) < .01f) return false;
+            if (!edgeWindow(pcm, length, start, true, frame) || stop.getAsBoolean()) return false;
+            float[] earlier = Model.run(assets, frame);
+            if (stop.getAsBoolean() || !edgeWindow(pcm, length, start, false, frame)
+                    || stop.getAsBoolean()) return false;
+            float[] later = Model.run(assets, frame);
+            return !stop.getAsBoolean() && acrossWindows(head, tail, earlier, later);
         } catch (Exception | LinkageError | OutOfMemoryError unavailable) {
             // Extra checks may add a preview. They cannot cancel recovery of a quiet word.
             return false;

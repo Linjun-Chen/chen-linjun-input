@@ -2,21 +2,17 @@
 -- Keep the lookup data in a small number of strings. Each label has a
 -- fixed byte width per table, and '!' cannot occur in the packed alphabet.
 local function directory(mod,buckets)
-    -- Expand a public bucket once. Replace it in place. This index stores
-    -- only the original table, including rows never requested by a user.
+    -- The packaged buckets already have fixed-width keys and a delimiter
+    -- absent from every payload. Keep them packed while looking up a row.
     local size = mod == 257 and 3 or 6
     return setmetatable({}, {__index=function(t,key)
+        if type(key) ~= "string" or #key ~= size then return end
         local a,b,c,d,e,f = key:byte(1,6)
         local idx = (a*67+b)*67+c
         if f then idx = ((idx*67+d)*67+e)*67+f end
-        idx = 1+idx%mod
-        local block=buckets[idx]
-        if not block then return end
-        for entry in block:gmatch("!([^!]+)") do
-            t[entry:sub(1,size)] = entry:sub(size+1)
-        end
-        buckets[idx] = false
-        return rawget(t,key)
+        local block=buckets[1+idx%mod]
+        local _,last=block:find("!"..key,1,true)
+        if last then return block:sub(last+1,block:find("!",last+1,true)-1) end
     end})
 end
 return {

@@ -31,8 +31,18 @@ Check the system microphone switch, app permission and **Keyboard → On-device 
 
 Go to **Keyboard → My phrases** and save a phrase such as `Google Drive`. Add a shortcut such as `gd` and apply shortcuts when you have finished typing. You can also tap the saved phrase directly in the keyboard tools.
 
+## Practice before you type in a chat
+
+Go to **Keyboard → Try → Exercises**. If you have text you want to keep in the field, copy it somewhere safe first.
+
+- **Edit a draft**　Tap **Open sample**, then **Edit**. Tap 他 and pick 她. If you pick the wrong word, tap Undo. After you tap Insert, the practice field should read **她同意了。** This exercise never records audio.
+- **Words that sound alike**　Pick the 她们同意了 exercise and follow the typing cue. If 他们同意了 appears, hold the candidate and pick the form you want. If you already see 她们同意了, select it directly.
+
+**Missing an exercise?**　Select Chen Linjun Input and use Pinyin or Xiaohe. Private mode hides these two exercises. For the long-press exercise, turn on **More sentence choices**. It works with 5, 7 or 9 candidates per page. To keep your settings, try the [fixed example on the website](https://chenlinjun.com/input/?lang=en#practice).
+
 ## Troubleshooting
 
+- **Interrupted download**　[Resume on a computer](resume.en.md) and copy the verified file to your phone.
 - **Signature mismatch**　Keep your installed keyboard. Verify you chose the same edition and publisher. Local builds can have different signing certificates.
 - **Invalid APK**　Check your OS, processor and free space, then download again. Verify the file against SHA256SUMS.txt on the [current release](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest).
 - **Missing features after updating**　Check installed packs in **Keyboard → On-device features** and [add just the missing packs](packs.en.md).

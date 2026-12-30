@@ -39,13 +39,24 @@ final class InitialsChoice {
 
     int choose(float[] scores) {
         if (count == 0 || scores == null || scores.length != count) return 0;
-        float top = -4.05f;
+        // Longer runs of initials are ambiguous. Require both a strong phrase and
+        // a clear lead over other supported expansions. Never relax the short path.
+        boolean longer = words[0].length() > 10;
+        float top = Float.NEGATIVE_INFINITY, next = Float.NEGATIVE_INFINITY;
         int best = 0;
         for (int i = 0; i < count; i++) {
             if (!Float.isFinite(scores[i])) return 0;
             float adjusted = scores[i] - penalty[i];
-            if (adjusted > top) { best = indices[i]; top = adjusted; }
+            if (adjusted > top) {
+                next = top;
+                top = adjusted;
+                best = indices[i];
+            } else if (adjusted > next) {
+                next = adjusted;
+            }
         }
+        if (top <= (longer ? -3.6f : -4.05f)) return 0;
+        if (longer && top - next < 0.25f) return 0;
         return best;
     }
 }

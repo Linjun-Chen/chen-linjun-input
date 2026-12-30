@@ -23,14 +23,82 @@ class InitialsChoiceTest : StringSpec({
         paths[1].supported(7) shouldBe true
         decoder.decode("wmkyyql")[0].phrase() shouldBe "我们可以一起来"
     }
+    "short-lived search layers keep every tie and safety score on a seeded spelling set" {
+        // Digest computed with the original immutable-path implementation.
+        val alphabet = "bcdfghjklmnpqrstvwxyz"
+        val random = java.util.Random(32291L)
+        val digest = java.security.MessageDigest.getInstance("SHA-256")
+        var paths = 0
+        repeat(1024) { index ->
+            val code = buildString {
+                repeat(5 + index % 8) { append(alphabet[random.nextInt(alphabet.length)]) }
+            }
+            digest.update((code + "\n").toByteArray())
+            for (path in decoder.decode(code)) {
+                val record = listOf(path.text, path.score, path.weak, path.missing, path.unsafe).joinToString("/")
+                digest.update((record + "\n").toByteArray())
+                paths++
+            }
+        }
+        paths shouldBe 4014
+        digest.digest().joinToString("") { "%02x".format(it) } shouldBe
+            "7d28acf8974845317c2af17dbb7006c7c5f6e3eeb80a0fe9efc28b350c0e182a"
+    }
     "the spelling repair and address command prefixes do not trigger shorthand" {
-        listOf(null, "w", "wmjt", "nimenhaoma", "wmjtyqllhmm", "lvxgt", "nvjpx", "dmwqt",
+        listOf(null, "w", "wmjt", "nimenhaoma", "wmjtyqllhmmjt", "lvxgt", "nvjpx", "dmwqt",
             "pphsh", "wMjyq", "works", "wmjt1", "wmj'tyq", "明天见").forEach { raw ->
             InitialsChoice.valid("rime_ice", raw) shouldBe false
         }
         InitialsChoice.valid("double_pinyin_flypy", key) shouldBe false
         InitialsChoice.valid("melt_eng", key) shouldBe false
         InitialsChoice.valid("rime_ice", key) shouldBe true
+    }
+    "long initials use the same bounded scorer up to twelve syllables" {
+        val eleven = "nrwwyydjyyx"
+        for (keys in listOf(eleven, eleven + "m")) {
+            InitialsChoice.valid("rime_ice", keys) shouldBe true
+            InitialsChoice.valid("double_pinyin_flypy", keys) shouldBe false
+            InitialsChoice.valid("melt_eng", keys) shouldBe false
+            decoder.decode(keys).first().phrase().length shouldBe keys.length
+        }
+        val hint = InitialsChoice.propose(decoder, eleven)!!
+        hint.words[0] shouldBe "你认为我有用的建议有效"
+        hint.indices[0] shouldBe 1
+        InitialsChoice.valid("rime_ice", eleven + "mm") shouldBe false
+        listOf("pp", "dm", "lv", "nv", "a", "'").forEach {
+            InitialsChoice.valid("rime_ice", it + eleven.take(9)) shouldBe false
+        }
+    }
+    "long suggestions need both a good absolute score and a lead over competing readings" {
+        val hint = InitialsChoice.propose(decoder, "nrwwyydjyyx")!!
+        // Exercise the decision boundary independently of the number of paths.
+        hint.count = 2
+        hint.indices[0] = 1
+        hint.indices[1] = 3
+        hint.penalty[0] = 0f
+        hint.penalty[1] = 0f
+        hint.choose(floatArrayOf(-3.6f, -5f)) shouldBe 0
+        hint.choose(floatArrayOf(-3.2f, -3.1f)) shouldBe 0
+        hint.choose(floatArrayOf(-3.2f, -3.2f)) shouldBe 0
+        hint.choose(floatArrayOf(-3f, -3.25f)) shouldBe 1
+        hint.choose(floatArrayOf(-4f, -3.5f)) shouldBe 3
+        hint.penalty[1] = .4f
+        hint.choose(floatArrayOf(-4f, -3.5f)) shouldBe 0
+        hint.choose(floatArrayOf(-3f, Float.NaN)) shouldBe 0
+        hint.count = 1
+        hint.choose(floatArrayOf(-3.8f)) shouldBe 0
+        hint.choose(floatArrayOf(-3.4f)) shouldBe 1
+    }
+    "long hints remain opt-in at the Lua boundary and keep the original two leading slots" {
+        val predict = File(source.parentFile, "suishen_chat_predict.lua").readText()
+        predict.contains("mask and 9 or ranked and 12 or 10") shouldBe true
+        predict.contains("pathsFor(code,nil,true)") shouldBe true
+        val filter = File(source.parentFile, "suishen_whole_initials.lua").readText()
+        filter.contains("if i == 3 and length > 10 and not tonumber(ctx:get_property(hintName))") shouldBe true
+        filter.contains("length < n - joined or length > n") shouldBe true
+        filter.contains("utf8.len(text) ~= n") shouldBe true
+        filter.contains("length <= 10 and placement(page, length)") shouldBe true
+        filter.contains("if i < 3 then yield(item) end") shouldBe true
     }
     "preparing a shortlist needs no candidate fetch or text from an editor" {
         InitialsChoice.propose(null, key) shouldBe null

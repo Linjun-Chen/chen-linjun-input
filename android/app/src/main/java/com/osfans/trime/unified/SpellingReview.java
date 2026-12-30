@@ -43,6 +43,20 @@ final class SpellingReview {
         return new Span(prefix, suffix, word);
     }
 
+    // This option is independent of the audio length. An unmodified single
+    // run and the original spaces are required, even when no model is loaded.
+    static VoicePhraseHints.Change casing(String raw, String joined) {
+        Span before = parse(raw, joined);
+        if (before == null) return null;
+        String letters = raw.substring(before.prefix.length(), raw.length() - before.suffix.length());
+        if (!letters.equals(letters.toUpperCase(Locale.ROOT))
+                || VoiceFixes.protectedAt(raw, before.prefix.length(), raw.length() - before.suffix.length())) return null;
+        String value = SpellingCase.suggest(before.word, before.prefix + " " + before.suffix);
+        if (value == null || !value.equalsIgnoreCase(before.word) || value.equals(before.word)) return null;
+        int start = before.prefix.length();
+        return new VoicePhraseHints.Change(start, start + before.word.length(), before.word, value);
+    }
+
     static boolean eligible(String raw, String joined, int frames) {
         if (!VoiceEngine.supportsLetterReview(frames)) return false;
         Span before = parse(raw, joined);

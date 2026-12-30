@@ -6,3 +6,7 @@ We normalized, filtered and deduplicated the text, grouped by Pinyin initial, th
 Data under CC BY 2.0 FR https://creativecommons.org/licenses/by/2.0/fr/
 https://tatoeba.org/en/downloads
 https://tatoeba.org/en/terms_of_use#section-6
+
+suishen_frequent_starts.lua 使用相同来源，按首字母前缀统计常见句首，保留至少 10 次且平滑后占比不低于 70% 的读法，再筛去姓名和不完整的词。
+The optional short openings in suishen_frequent_starts.lua use the same material and attribution.
+We counted openings by initials, required at least 10 occurrences and 70% support after smoothing, then filtered names and incomplete words.

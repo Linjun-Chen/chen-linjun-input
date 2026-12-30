@@ -8,7 +8,9 @@ A Chinese and English keyboard for Android. Use full Pinyin, Xiaohe double Pinyi
 
 **[Get the full installer](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-starter-arm64.apk)** · [Update an existing install](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-arm64.apk)
 
-For ARM64 phones on Android 8.0 or newer. The full APK is about 789 MB and includes offline dictation, mixed Chinese and English speech and Wanxiang sentence ranking. The smaller APK is about 143 MB. Use it for updates or to start with typing alone. Both install the same daily keyboard. Pick one.
+For ARM64 phones on Android 8.0 or newer. The full APK is about 789 MB and includes offline dictation, mixed Chinese and English speech and Wanxiang sentence ranking. The smaller APK is about 142 MB. Use it for updates or to start with typing alone. Both install the same daily keyboard. Pick one.
+
+Unstable connection? [Resume on a computer and copy the verified file to Android](downloads/resume.en.md).
 
 ## First use
 
@@ -18,6 +20,7 @@ For ARM64 phones on Android 8.0 or newer. The full APK is about 789 MB and inclu
 
 | Goal | Action |
 | --- | --- |
+| Practice a correction | Go to **Try → Exercises → Edit a draft**, open the sample and tap **Edit**. Tap 他 and choose 她. No recording required. |
 | Say a short phrase | Hold Space, wait for the listening prompt, speak and release. Grant microphone access the first time you use voice. |
 | Dictate while reading | Tap the mic. Pause to think, tap Stop when done, review your draft and insert it. |
 | Use a preferred spelling | Save an entry and a short code in **Keyboard → My phrases**. Apply the shortcuts or tap the saved entry directly. |

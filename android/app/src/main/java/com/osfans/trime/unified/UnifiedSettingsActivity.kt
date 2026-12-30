@@ -264,6 +264,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         openRequestedSettings()
         prepareKeyboard()
         lifecycleScope.launch { ImeDiagnostics.trialStats.collect { updatePracticeHint() } }
+        lifecycleScope.launch { PracticeDraft.visible.collect { updatePracticeHint() } }
         lifecycleScope.launch { ImeDiagnostics.deploymentStage.collect { refreshDeployment() } }
     }
 
@@ -313,6 +314,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     override fun onStop() {
+        practiceReturn.clear()
         contentResolver.unregisterContentObserver(keyboardObserver)
         super.onStop()
     }
@@ -526,6 +528,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     private fun render(keepPosition: Boolean = true) {
+        practiceReturn.clear()
         val position = if (keepPosition && ::body.isInitialized) settingsScroll()?.scrollY ?: 0 else 0
         backInSettings.isEnabled = searching || searchVisit.active || page == Page.PACKS ||
             (page == Page.SYNC && syncPanels[InputOptions.fullToolbar(this)] != null) ||
@@ -738,6 +741,21 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         revealTypingArea(area)
     }
 
+    private val practiceReturn = PracticeReturn()
+
+    private fun tryFromHeader() {
+        val field = findViewById<EditText>(TEST_FIELD) ?: return
+        if (field.isEnabled) {
+            val shown = ViewCompat.getRootWindowInsets(field)?.isVisible(WindowInsetsCompat.Type.ime()) == true
+            val composing = android.view.inputmethod.BaseInputConnection.getComposingSpanStart(field.text) >= 0
+            if (PracticeCoach.startsTrial(field.text, composing, shown && field.hasFocus())) {
+                ImeDiagnostics.clearTrial()
+            }
+            practiceReturn.start(settingsScroll()?.scrollY ?: 0, shown)
+        }
+        tryTyping()
+    }
+
     private fun tryTyping() {
         val field = findViewById<EditText>(TEST_FIELD) ?: return
         if (!field.isEnabled) {
@@ -786,7 +804,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             minimumHeight = style.dp(48)
             setPadding(style.dp(12), 0, style.dp(12), 0)
         }, buttonLayout(8))
-        practiceButton = style.button(t("试打", "Try"), true, ::tryTyping).apply {
+        practiceButton = style.button(t("试打", "Try"), true, ::tryFromHeader).apply {
             textSize = 14f
             minimumWidth = style.dp(56)
             setPadding(style.dp(12), 0, style.dp(12), 0)
@@ -816,11 +834,12 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         style.add(setup, modes, 8)
         val english = !UiLanguage.usesChinese(this)
         val pin = InputOptions.toolbarPin(this, fullToolbar)
-        val toolbarTitle = if (fullToolbar) t("排列常用按钮", "Arrange shortcuts")
-            else t("快捷按钮", "Shortcut") + " · " + ToolbarChoices.simpleTitle(pin, english)
-        controls.link(setup, toolbarTitle, if (fullToolbar) t("选择键盘上方的按钮，调整先后顺序", "Pick buttons and change their order")
-            else t("只显示主键和一个可选快捷按钮", "Clean keys and one optional shortcut"),
-            R.drawable.su_layout_grid, ::pinnedTool)
+        val toolbarTitle = when {
+            fullToolbar -> t("排列常用按钮", "Arrange shortcuts")
+            pin == ToolbarChoices.DEFAULT -> t("选择快捷按钮", "Choose a shortcut")
+            else -> t("快捷按钮", "Shortcut") + " · " + ToolbarChoices.simpleTitle(pin, english)
+        }
+        controls.toolbar(setup, toolbarTitle, currentButtons(fullToolbar), english, ::pinnedTool)
         if (toolbarRevert.available(fullToolbar, currentButtons(fullToolbar))) {
             val undo = if (fullToolbar) t("撤销刚保存的排列", "Undo saved layout")
                 else t("撤销刚才的选择", "Undo button change")
@@ -861,14 +880,32 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         style.add(body, jump, 10)
         controls.link(body, t("本机增强", "On-device features"), performanceSummary(),
             R.drawable.su_cpu) { open(Page.PACKS) }
-        val card = section(t("试打", "Practice"))
+        val card = style.card(body, "")
         practiceCard = card
+        val stackedPractice = SettingsMeasure.stackedPractice(display.screenWidthDp, display.fontScale, english)
+        val switcher = LinearLayout(this)
+        val exerciseHeader = LinearLayout(this).apply {
+            orientation = if (stackedPractice) LinearLayout.VERTICAL else LinearLayout.HORIZONTAL
+            gravity = Gravity.CENTER_VERTICAL
+            val title = style.label(t("试打", "Practice"), 18, style.ink, true)
+            ViewCompat.setAccessibilityHeading(title, true)
+            addView(title, LinearLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT))
+            if (stackedPractice) {
+                style.add(this, switcher, 6)
+            } else {
+                addView(switcher, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply { marginStart = style.dp(14) })
+            }
+        }
+        style.add(card, exerciseHeader, 0)
+        val undoArea = style.column().also { style.add(card, it, 0) }
         val coach = practiceCoach()
         practicePrompt = coach.restore(practicePrompt)
         val promptView = style.label("", 16, style.ink, true).apply {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
             style.add(card, this, 6)
         }
+        val fieldHint = t("在这里试打中文或英文", "Try typing in Chinese or English")
+        val sampleHint = t("插入后，句子会出现在这里", "Your sentence will appear here")
         val test = EditText(this).apply {
             id = TEST_FIELD
             setText(testDraft)
@@ -880,7 +917,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             privateImeOptions = ImeDiagnostics.MAIN_PRACTICE
             minHeight = style.dp(66)
             maxLines = 3
-            hint = t("在这里试打中文或英文", "Try typing in Chinese or English")
+            hint = fieldHint
             val edge = style.dp(13)
             setPadding(edge, edge, edge, edge)
             background = style.fill(style.control, 13)
@@ -888,13 +925,47 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         style.add(card, test, 10)
         fun showPrompt() {
             if (!test.isAttachedToWindow || !test.hasFocus()) return
-            val room = if (promptView.visibility == View.VISIBLE) promptView.height + style.dp(10) else 0
-            val maxRoom = (settingsScroll()?.height ?: 0) - test.height
-            test.requestRectangleOnScreen(Rect(0, -room.coerceAtMost(maxRoom.coerceAtLeast(0)), test.width, test.height), true)
+            val prompt = if (promptView.visibility == View.VISIBLE) test.top - promptView.top else 0
+            // Allow the first row of actions to appear without shifting the
+            // field on every keystroke. Leave room before the row is inflated.
+            val nextRow = (card.indexOfChild(test) + 1 until card.childCount)
+                .map { card.getChildAt(it) }
+                .firstOrNull { it.visibility == View.VISIBLE && it.height > 0 }
+            val rowHeight = ((nextRow?.bottom ?: test.bottom) - test.bottom)
+                .coerceIn(style.dp(56), style.dp(112))
+            val space = SettingsMeasure.practiceInsets(
+                settingsScroll()?.height ?: 0, test.height, prompt, test.top - exerciseHeader.top,
+                style.dp(if (InputOptions.showPinyin(this)) 32 else 12), rowHeight,
+            )
+            val area = Rect()
+            test.getDrawingRect(area)
+            area.top -= space.above
+            area.bottom += space.below
+            test.requestRectangleOnScreen(area, true)
         }
         test.setOnFocusChangeListener { view, focused -> if (focused) view.post { showPrompt() } }
+        val practiceScroll = settingsScroll()
+        // Leave the user's position alone after an intentional scroll. Inset changes
+        // and EditText's automatic reveal are layout events, not touch gestures.
+        practiceScroll?.setOnTouchListener { _, event ->
+            if (event.actionMasked == android.view.MotionEvent.ACTION_MOVE) practiceReturn.clear()
+            false
+        }
+        practiceScroll?.setOnGenericMotionListener { _, event ->
+            if (event.actionMasked == android.view.MotionEvent.ACTION_SCROLL) practiceReturn.clear()
+            false
+        }
         ViewCompat.setOnApplyWindowInsetsListener(test) { view, insets ->
-            if (test.hasFocus() && insets.isVisible(WindowInsetsCompat.Type.ime())) view.post { showPrompt() }
+            val visible = insets.isVisible(WindowInsetsCompat.Type.ime())
+            if (test.hasFocus() && visible) view.post { showPrompt() }
+            if (practiceReturn.onIme(visible) && practiceScroll != null) {
+                view.postOnAnimation {
+                    if (!test.isAttachedToWindow || practiceScroll !== settingsScroll()) return@postOnAnimation
+                    val open = ViewCompat.getRootWindowInsets(test)?.isVisible(WindowInsetsCompat.Type.ime()) == true
+                    val position = practiceReturn.take(open) ?: return@postOnAnimation
+                    if (test.hasFocus() && test.hasWindowFocus()) practiceScroll.scrollTo(0, position)
+                }
+            }
             insets
         }
         // Leave long-press to Android so selection, Paste and Select all work.
@@ -930,12 +1001,11 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             description(card, t("长按选中几个字，就只用选中的部分。没选时用整段。保存前还能改。",
                 "Long-press to select part of the text, or use the whole draft. You can edit it before saving."))
         } else null
-        fun updatePracticeActions() {
+        fun updatePracticeActions(result: Boolean) {
             val state = if (test.text.isNullOrBlank()) View.GONE else View.VISIBLE
             selectedActions.visibility = state
-            selectionHint?.visibility = state
+            selectionHint?.visibility = if (result) View.GONE else state
         }
-        updatePracticeActions()
         typingPanels[fullToolbar]?.let { area ->
             action(card, TypingPanels.returnLabel(area, english)) { displayTypingArea(area) }.apply {
                 setSingleLine(false)
@@ -943,13 +1013,10 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             }
         }
         val undo = TypingTips.PracticeUndo()
-        val switcher = LinearLayout(this)
         val details = if (fullToolbar) description(card, "").apply { visibility = View.GONE } else null
         val edits = LinearLayout(this)
         fun clearPractice() {
-            undo.beforeClear(test.text, practicePrompt)
-            ImeDiagnostics.clearTrial()
-            test.text.clear()
+            undo.clear(test.text, practicePrompt, { test.text.clear() }, ImeDiagnostics::clearTrial)
             if (test.hasFocus()) getSystemService(InputMethodManager::class.java).restartInput(test)
         }
         fun resume() {
@@ -961,7 +1028,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 }
             }
         }
-        val restore = action(card, t("撤销清空", "Undo clear")) {
+        action(undoArea, t("撤销清空", "Undo clear")) {
             undo.take(test.text)?.let { (original, prompt) ->
                 practicePrompt = prompt
                 test.setText(original)
@@ -973,11 +1040,17 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             minHeight = style.dp(48)
         }
 
+        fun sampleOpen() = test.hasFocus() && practicePrompt == PracticeDraft.GOAL && PracticeDraft.visible.value
         fun choose(next: String) {
-            if (!test.isAttachedToWindow) return
+            if (!test.isAttachedToWindow || sampleOpen()) return
             fun applyLesson() {
                 if (!test.isAttachedToWindow) return
-                if (next != practicePrompt && next != PracticeCoach.FREE) clearPractice()
+                if (next != practicePrompt && next != PracticeCoach.FREE) {
+                    clearPractice()
+                } else if (PracticeCoach.startsTrial(test.text,
+                        android.view.inputmethod.BaseInputConnection.getComposingSpanStart(test.text) >= 0, false)) {
+                    ImeDiagnostics.clearTrial()
+                }
                 practicePrompt = next
                 updatePracticeHint()
                 resume()
@@ -995,16 +1068,17 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 .show()
         }
         fun pick() {
+            if (sampleOpen()) return
             val choices = coach.choices()
             AlertDialog.Builder(this)
                 .setTitle(t("想练什么？", "Choose an exercise"))
-                .setSingleChoiceItems(choices.map { it.second }.toTypedArray(),
+                .setSingleChoiceItems(PracticeRows(style, choices),
                     choices.indexOfFirst { it.first == practicePrompt }) { dialog, position ->
                     dialog.dismiss()
                     choose(choices[position].first)
                 }
                 .setNegativeButton(t("取消", "Cancel"), null)
-                .show()
+                .show().listView.showPracticeContext()
         }
         launchPractice = { prompt ->
             if (prompt == null) pick() else choose(coach.restore(prompt))
@@ -1013,9 +1087,42 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         gridButton(help, t("新手指南", "Quick start"), ::beginners)
         gridButton(help, t("练习存一句", "Try a reply")) { phrases().learnReply() }
         style.add(card, help, 8)
+        fun openSample() {
+            if (sampleOpen()) return
+            val manager = getSystemService(InputMethodManager::class.java)
+            fun tryHere(): Boolean = test.hasFocus() && test.isAttachedToWindow && test.hasWindowFocus() &&
+                test.text.isEmpty() && manager.isActive(test) && PracticeDraft.start(test.id)
+            if (tryHere()) return
+            resume()
+            // Wait for the practice editor to be served after the keyboard reopens.
+            test.postDelayed({
+                if (test.hasFocus() && test.hasWindowFocus() && test.isAttachedToWindow &&
+                    practicePrompt == PracticeDraft.GOAL && test.text.isEmpty() && !sampleOpen() && !tryHere()) {
+                    android.widget.Toast.makeText(this,
+                        t("点一下空白试打框，再打开例稿。已有的听写稿请先处理。",
+                            "Tap the empty practice box and try again. Finish any existing draft first."),
+                        android.widget.Toast.LENGTH_LONG).show()
+                }
+            }, 360)
+        }
         gridButton(switcher, t("选练习", "Exercises"), ::pick)
-        gridButton(switcher, t("换一句", "Next")) { choose(coach.next(practicePrompt)) }
-        style.add(card, switcher, 6)
+        gridButton(switcher, t("换一句", "Next")) {
+            val composing = android.view.inputmethod.BaseInputConnection.getComposingSpanStart(test.text) >= 0
+            if (practicePrompt == PracticeDraft.GOAL && test.text.isEmpty() && !composing) {
+                openSample()
+            } else if (coach.retry(practicePrompt, test.text, composing)) {
+                clearPractice()
+                resume()
+            } else {
+                choose(coach.next(practicePrompt))
+            }
+        }
+        val sampleStatus = style.label(t("听写改字 · 未录音", "Practice draft · Mic off"), 15, style.accent, true).apply {
+            minHeight = style.dp(48)
+            gravity = Gravity.END or Gravity.CENTER_VERTICAL
+            visibility = View.GONE
+        }
+        switcher.addView(sampleStatus, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
         gridButton(edits, t("清空", "Clear")) { clearPractice() }
         gridButton(edits, t("复制", "Copy")) {
             if (test.text.isNotEmpty()) getSystemService(android.content.ClipboardManager::class.java)
@@ -1025,17 +1132,37 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         refreshPractice = {
             val draft = test.text
             val composing = android.view.inputmethod.BaseInputConnection.getComposingSpanStart(draft) >= 0
-            val message = coach.message(practicePrompt, draft, composing)
+            val showingSample = sampleOpen()
+            val usual = if (showingSample) View.GONE else View.VISIBLE
+            switcher.getChildAt(0).visibility = usual
+            switcher.getChildAt(1).visibility = usual
+            sampleStatus.visibility = if (showingSample) View.VISIBLE else View.GONE
+            val hint = if (showingSample) sampleHint else fieldHint
+            if (test.hint != hint) test.hint = hint
+            val message = if (showingSample) {
+                t("在下方把「他」换成「她」，再点「插入」。", "Change 他 to 她 below, then tap Insert.")
+            } else coach.message(practicePrompt, draft, composing)
             if (promptView.text != message) promptView.text = message
             promptView.visibility = if (message.isEmpty()) View.GONE else View.VISIBLE
             val typed = draft.isNotEmpty()
             edits.visibility = if (typed) View.VISIBLE else View.GONE
             help.visibility = if (typed || practicePrompt.isNotEmpty()) View.GONE else View.VISIBLE
-            restore.visibility = if (undo.available(draft)) View.VISIBLE else View.GONE
+            val showRestore = undo.available(draft) && !showingSample
+            if (showRestore != (undoArea.visibility == View.VISIBLE)) {
+                undoArea.visibility = if (showRestore) View.VISIBLE else View.GONE
+                if (showRestore && test.hasFocus()) test.post { showPrompt() }
+            }
             val done = !composing && coach.complete(practicePrompt, draft)
+            val retry = coach.retry(practicePrompt, draft, composing)
+            // Keep both rows of actions together after feedback. Bring back
+            // the help and metrics if the user edits or returns to free typing.
+            val lessonResult = done || retry
+            updatePracticeActions(lessonResult)
             val next = switcher.getChildAt(1) as Button
             val label = when {
                 done -> t("下一句", "Next example")
+                practicePrompt == PracticeDraft.GOAL && !typed && !composing -> t("打开例稿", "Open sample")
+                retry -> t("重试", "Retry")
                 practicePrompt.isEmpty() -> t("开始练习", "Start")
                 else -> t("换一句", "Next")
             }
@@ -1043,14 +1170,13 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             if (details != null) {
                 val stats = ImeDiagnostics.trialStats.value
                 val count = Character.codePointCount(draft, 0, draft.length)
-                details.visibility = if (typed || stats.backspaces > 0) View.VISIBLE else View.GONE
+                details.visibility = if (!lessonResult && (typed || stats.backspaces > 0)) View.VISIBLE else View.GONE
                 details.text = t("${count} 字 · 选第一个词 ${stats.first} 次 · 退格 ${stats.backspaces} 次",
                     "$count characters · ${stats.first} first picks · ${stats.backspaces} backspaces")
             }
         }
         test.doAfterTextChanged {
             updatePracticeHint()
-            updatePracticeActions()
         }
         updatePracticeHint()
         if (packageName == "local.rime.unified.qa") {
@@ -1410,7 +1536,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 InputOptions.showWholeTerms(this), InputOptions.addressMode(this), InputOptions.subjectInitials(this),
                 InputOptions.sentenceAlternatives(this), InputOptions.count(this),
                 InputOptions.chineseSchema(this) == "double_pinyin_flypy",
-            ) == TypingTips.WordStep.READY)
+            ) == TypingTips.WordStep.READY,
+            canChangeReading = !PrivacyControls.enabled && InputOptions.sentenceAlternatives(this),
+            canEditDraft = !PrivacyControls.enabled && keyboardSetup() == KeyboardSetup.ACTIVE)
     }
 
     private fun updatePracticeHint() { refreshPractice?.invoke() }
@@ -3376,9 +3504,23 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val draft = ToolbarDraft(original)
         val box = settingsDialogBody()
         val scroll = android.widget.ScrollView(this).apply { addView(box) }
-        val preview = style.label("", 16, style.ink, true).apply {
+        val display = resources.configuration
+        val pinned = SettingsMeasure.pinPreview(display.screenHeightDp, display.fontScale)
+        val chooser = if (pinned) style.column() else null
+        val sample = if (pinned) settingsDialogBody().apply {
+            setPaddingRelative(style.dp(16), 0, style.dp(16), style.dp(6))
+        } else box
+        val preview = style.label("", 14, style.muted, true).apply {
+            setPaddingRelative(style.dp(6), style.dp(5), 0, 0)
+        }
+        val strip = ToolbarPreview(this, style, english).apply {
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
-            style.add(box, this, 0)
+        }
+        style.add(sample, preview, 0)
+        style.add(sample, strip, 6)
+        if (chooser != null) {
+            style.add(chooser, sample, 0)
+            chooser.addView(scroll, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT, 1f))
         }
         val overflow = description(box, "")
         val bringForward = action(box, "") {}
@@ -3408,8 +3550,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                     .show()
             }
         }.apply {
-            setTitle(t("放在键盘上方 · 完整", "Pin to the toolbar · Full"))
-            setView(scroll)
+            setTitle(t("键盘工具栏 · 完整", "Toolbar · Full"))
+            setView(chooser ?: scroll)
             setButton(AlertDialog.BUTTON_NEGATIVE, getString(android.R.string.cancel),
                 null as android.content.DialogInterface.OnClickListener?)
             setButton(AlertDialog.BUTTON_POSITIVE, t("保存", "Save"),
@@ -3434,8 +3576,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val checks = mutableMapOf<String, android.widget.CheckBox>()
         val arrows = mutableMapOf<String, Pair<Button, Button>>()
         fun refresh() {
-            preview.text = draft.preview(original, english)
             val fit = ToolbarChoices.placement(draft.order, resources.configuration.screenWidthDp, english)
+            preview.text = draft.preview(original, english).substringBefore('\n')
+            strip.show(fit)
             overflow.text = fit.note(english)
             overflow.visibility = if (fit.rest.isEmpty()) View.GONE else View.VISIBLE
             val promote = fit.promote
@@ -3478,7 +3621,10 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         }
         for (id in ToolbarChoices.options.drop(1)) {
             val title = ToolbarChoices.title(id, english)
-            val row = LinearLayout(this).apply { gravity = android.view.Gravity.CENTER_VERTICAL }
+            val row = LinearLayout(this).apply {
+                gravity = android.view.Gravity.CENTER_VERTICAL
+                setPaddingRelative(0, style.dp(3), 0, style.dp(3))
+            }
             val button = android.widget.CheckBox(this).apply {
                 textSize = 16f
                 setTextColor(style.ink)
@@ -3510,7 +3656,7 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                         }
                     }
                 }
-                row.addView(move, LinearLayout.LayoutParams(style.dp(48), WRAP_CONTENT).apply { marginStart = style.dp(4) })
+                row.addView(move, LinearLayout.LayoutParams(style.dp(48), WRAP_CONTENT).apply { marginStart = style.dp(6) })
                 return move
             }
             positions[id] = row
@@ -3571,11 +3717,11 @@ class UnifiedSettingsActivity : LocalizedActivity() {
         val windowDp = resources.configuration.screenWidthDp
         val box = settingsDialogBody()
         val dialog = AlertDialog.Builder(this)
-            .setTitle(t("放在键盘上方", "Pin to the toolbar") + " · " + mode)
+            .setTitle(t("键盘工具栏", "Toolbar") + " · " + mode)
             .setView(android.widget.ScrollView(this).apply { addView(box) })
             .setNegativeButton(android.R.string.cancel, null).create()
-        description(box, t("选一个最常用的，点一下就生效。选错了可以在上一页撤销。",
-            "Tap to apply. Undo on the previous screen. Find other buttons in Tools."))
+        description(box, t("点一下就生效。选错了可以在上一页撤销。",
+            "Tap to apply. Undo on the previous screen."))
         fun choose(id: String) {
             dialog.dismiss()
             if (id == selected) return
@@ -3589,30 +3735,12 @@ class UnifiedSettingsActivity : LocalizedActivity() {
             InputOptions.setToolbarPin(this, false, id)
             render()
         }
-        val rows = listOf(listOf(ToolbarChoices.DEFAULT)) + ToolbarChoices.options.drop(1).chunked(2)
-        for (ids in rows) {
-            val row = LinearLayout(this)
-            for (id in ids) {
-                val title = ToolbarChoices.simpleTitle(id, english)
-                val current = selected == id
-                val fit = ToolbarChoices.placement(ToolbarChoices.tools(false, id), windowDp, english)
-                val suffix = if (fit.rest.isEmpty()) "" else t(" · 见工具", " · In Tools")
-                val label = ToolbarChoices.pickLabel(id, current, english) + suffix
-                val pick = style.button(label, current) { choose(id) }.apply {
-                    isSelected = current
-                    contentDescription = title + ", " + ToolbarChoices.useHint(id, english) + suffix
-                    ViewCompat.setStateDescription(this, if (current) t("使用中", "In use") else t("未选中", "Not selected"))
-                    setSingleLine(false)
-                    setPadding(style.dp(4), style.dp(8), style.dp(4), style.dp(8))
-                    minimumHeight = style.dp(48)
-                }
-                row.addView(pick, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply {
-                    if (row.childCount > 0) marginStart = style.dp(8)
-                })
-            }
-            style.add(box, row, 8)
+        for (id in ToolbarChoices.options) {
+            val fit = ToolbarChoices.placement(ToolbarChoices.tools(false, id), windowDp, english)
+            val suffix = if (fit.rest.isEmpty()) "" else t(" · 见工具", " · In Tools")
+            controls.pinChoice(box, id, selected == id, english, suffix) { choose(id) }
         }
-        description(box, t("其他按钮在「工具」里。不会改动完整模式。", "Full keeps its own button order."))
+        description(box, t("其他按钮在「工具」里。不会改动完整模式。", "Other buttons stay in Tools. Full keeps its own layout."))
         dialog.show()
     }
 
@@ -4206,22 +4334,8 @@ class UnifiedSettingsActivity : LocalizedActivity() {
     }
 
     /** Collapse the text before it can squeeze the title. The tap target and accessible name stay. */
-    private fun android.widget.Button.showTitleIcon(drawable: Int, iconOnly: Boolean) {
-        val icon = getDrawable(drawable)?.mutate()
-        icon?.setTint(style.accent)
-        background = style.ripple(style.surface, 18)
-        setCompoundDrawablesRelativeWithIntrinsicBounds(icon, null, null, null)
-        setTextColor(style.accent)
-        minimumHeight = style.dp(48)
-        compoundDrawablePadding = if (iconOnly) 0 else style.dp(5)
-        if (iconOnly) {
-            contentDescription = text
-            text = ""
-            setPaddingRelative(style.dp(12), 0, style.dp(12), 0)
-            minimumWidth = style.dp(48)
-            minWidth = style.dp(48)
-        }
-    }
+    private fun android.widget.Button.showTitleIcon(drawable: Int, iconOnly: Boolean) =
+        headerAction(style, drawable, iconOnly)
 
     private fun searchPage() {
         val top = LinearLayout(this).apply { gravity = Gravity.CENTER_VERTICAL }
@@ -4579,9 +4693,9 @@ class UnifiedSettingsActivity : LocalizedActivity() {
                 prefs.edit().putBoolean(VoiceOptions.JOIN_LETTERS, it).apply()
             }
             description(card, if (language == VoiceEngine.X_ASR)
-                t("A P I 合成 API。整理时可复听，改前先确认。",
-                    "A P I becomes API. Format can suggest edits. You decide.")
-            else t("A P I 合成 API，可换回原文。", "A P I becomes API. You can restore the original."))
+                t("A P I 合成 API。点「整理」可核对拼写和大小写，建议由你确认。",
+                    "A P I becomes API. Tap Format to review spelling and capitalization. You choose what to change.")
+            else t("A P I 合成 API。点「整理」可核对大小写，也可以换回原文。", "A P I becomes API. Tap Format to review capitalization or restore the original."))
             if (voiceAvailable && checkSelfPermission(Manifest.permission.RECORD_AUDIO) != PackageManager.PERMISSION_GRANTED) {
                 action(card, t("允许麦克风", "Allow microphone access"), true) {
                     if (getPreferences(0).getBoolean("asked_mic", false) &&

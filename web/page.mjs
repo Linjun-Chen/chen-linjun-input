@@ -99,6 +99,33 @@ function installGuide(test) {
   </section>`
 }
 
+// A fixed example. Never request a recording, typed text or clipboard contents.
+function practicePanel() {
+  const copy = t('在手机上打开「键盘 → 试打 → 选练习 → 听写改字」，点「打开例稿」。在预览里点「编辑」后，就能点字替换。', 'In the app, open Keyboard → Try → Exercises → Edit a draft. Choose Open sample, then Edit in the preview. Tap a character to change it.')
+  return panel('听写的「他」怎么换成「她」？','How do I change 他 to 她?',
+    `<p>${copy}</p>
+     <div class="demo" id="demo" hidden>
+       <p>${t('在这里试试 · 不用开麦','Practice here · No mic needed')}</p>
+       <div class="sentence" lang="zh-Hans">
+         <button type="button" id="character" aria-controls="replace" aria-expanded="false">他</button>同意了。
+       </div>
+       <div id="choices">
+         <span id="try-it">${t('点蓝色的字','Tap the blue character')}</span>
+         <div id="replace" hidden>
+           <span>${t('换成','Change to')}</span>
+           <button type="button" id="choice-one" lang="zh-Hans">她</button>
+           <button type="button" id="choice-two" lang="zh-Hans">它</button>
+         </div>
+         <div id="revert" hidden>
+           <span id="change"></span>
+           <button type="button" id="undo">${t('撤销','Undo')}</button>
+         </div>
+       </div>
+       <span class="sr" role="status" id="feedback"></span>
+     </div>
+     <p>${t('真正听写时，先核对草稿，再点「插入」。由你决定何时发送。','When dictating, review the draft, make your changes and tap Insert. You decide when to send.')}</p>`, 'practice')
+}
+
 function extras(p, test, current) {
   const { meta, packs, repo, profiles, track, release } = p
   const packURL = repo + '/releases/download/' + meta.packTag + '/'
@@ -121,12 +148,18 @@ function extras(p, test, current) {
           <p>${t('打不开？下载下面的配置文件，在 Obtainium 的「导入 / 导出」里导入。请核对包名。','If the link fails, download this profile and use Import/Export in Obtainium. Check the package ID.')} <code>${esc(current.package)}</code></p>
           ${a(url + 'obtainium.json',t('下载更新配置','Download profile') + icon('get'), 'text')}
           <p>${t('手动更新时直接覆盖安装同一版本分支。请保留原应用，已安装的增强包和本机词频会继续使用。','For manual updates, install over the same edition. Keep the existing app to retain packs and learned words.')}</p>`,'updates')}
+      ${practicePanel()}
       ${panel('我还需要哪些增强包？','Which extra packs do I need?',
         `<p>${t('只下常用的。保留 ZIP 原样，在输入法的增强包页面选择文件，可一次导入多个。','Choose the features you use. Keep the ZIP files intact and select one or more on the keyboard’s packs screen.')}</p>
         <ul class="packs">${group}</ul>`,'packs', test)}
       ${panel('装不上，或键盘没出现？','Trouble installing or finding the keyboard?',
         `<p>${t('确认手机是 64 位 ARM 架构、系统至少为安卓 8，且有足够空间。若安卓提示限制来源，只对当前用于安装的浏览器或文件管理器临时放行，完成后关闭。','Use a 64-bit ARM phone with Android 8 or later and enough free space. If prompted, allow installation for this browser or file manager temporarily, then turn it off.')}</p>
           <p>${t('签名冲突时请保留原应用，先核对下载版本。键盘已启用但没出现时，在输入框点系统的键盘切换按钮，重新选择。','If signatures conflict, keep your installed app and check your edition. If the keyboard is enabled but missing, use the keyboard switcher in a text field.')}</p>
+          <p>${t('网络不稳定时，可在电脑上分段下载并校验，再用 USB 传到手机。','On a slow connection, resume and verify the download on a computer, then copy it to your phone over USB.')}</p>
+          <div class="links">
+             <span lang="zh-CN">${external(repo + '/blob/main/downloads/resume.md','断点续传指南')}</span>
+             <span lang="en">${external(repo + '/blob/main/downloads/resume.en.md','Resume a download')}</span>
+          </div>
           <div class="links">${a('/input/help/',t('核对日用版和测试版','Check edition') + icon('arrow'),'text')}${external(repo + '/releases/tag/' + meta.tag,t('查看版本说明','Release notes'))}</div>`,'help')}
       ${panel('隐私与文件校验','Privacy and verification',
         `<p>${t('这个网页不读取输入内容和个人词频。下载由 GitHub 提供。键盘本地处理输入，使用语音才需要麦克风权限。','This page cannot read your text or learned words. GitHub hosts the downloads. The keyboard processes input locally and only needs microphone access for speech.')}</p>

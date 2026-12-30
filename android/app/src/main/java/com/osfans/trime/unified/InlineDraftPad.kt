@@ -31,6 +31,7 @@ class InlineDraftPad(
     insertAllowed: Boolean,
     taps: DictationTaps,
     private val request: Consumer<Boolean>,
+    private val whenSettled: Consumer<Runnable>,
 ) {
     private fun t(zh: String, en: String) = UiLanguage.text(context, zh, en)
     private val style = UiStyle(context)
@@ -49,6 +50,7 @@ class InlineDraftPad(
         private var downY = 0f
         private var fromY = 0
         private var scrolled = false
+        private var ignoreGesture = false
 
         override fun onTouchEvent(event: MotionEvent): Boolean {
             if (!isEnabled || layout == null) return false
@@ -58,27 +60,45 @@ class InlineDraftPad(
                     downY = event.y
                     fromY = scrollY
                     scrolled = false
+                    ignoreGesture = false
                     parent?.requestDisallowInterceptTouchEvent(true)
                 }
+                MotionEvent.ACTION_POINTER_DOWN -> {
+                    ignoreGesture = true
+                    clearOptions()
+                }
                 MotionEvent.ACTION_MOVE -> {
-                    if (kotlin.math.abs(event.y - downY) > slop) scrolled = true
+                    if (ignoreGesture) return true
+                    if (!DraftChoices.isTap(event.x - downX, event.y - downY, slop)) scrolled = true
                     if (scrolled) {
+                        clearOptions()
                         val maxY = (layout.height - height + totalPaddingTop + totalPaddingBottom).coerceAtLeast(0)
                         scrollTo(0, (fromY + (downY - event.y).toInt()).coerceIn(0, maxY))
                     }
                 }
                 MotionEvent.ACTION_UP -> {
                     parent?.requestDisallowInterceptTouchEvent(false)
-                    if (!scrolled && kotlin.math.abs(event.x - downX) <= slop) {
+                    if (!ignoreGesture && !scrolled && DraftChoices.isTap(event.x - downX, event.y - downY, slop)) {
                         val offset = getOffsetForPosition(event.x, event.y)
                         if (offset >= 0 && BaseInputConnection.getComposingSpanStart(text) < 0) {
-                            setSelection(offset.coerceAtMost(length()))
+                            val caret = offset.coerceAtMost(length())
+                            val x = event.x + scrollX - totalPaddingLeft
+                            val y = event.y + scrollY - totalPaddingTop
+                            val hit = DraftChoices.locate(layout, caret, x, y, true)
+                            setSelection(DraftChoices.caretForHit(caret, hit, length()))
+                            showOptions(hit)
                             invalidate()
                         }
                         performClick()
+                    } else {
+                        clearOptions()
                     }
                 }
-                MotionEvent.ACTION_CANCEL -> parent?.requestDisallowInterceptTouchEvent(false)
+                MotionEvent.ACTION_CANCEL -> {
+                    ignoreGesture = true
+                    clearOptions()
+                    parent?.requestDisallowInterceptTouchEvent(false)
+                }
             }
             return true
         }
@@ -149,10 +169,9 @@ class InlineDraftPad(
         }
     }
 
-    private val title = style.label(t("编辑听写稿", "Edit draft"), 15, style.ink, true).apply {
-        gravity = Gravity.CENTER
-        maxLines = 2
-    }
+    private val wordBar = DraftWordBar(field, style, taps) { whenSettled.accept(it) }
+    private fun showOptions(index: Int) { wordBar.offer(index) }
+    private fun clearOptions() { wordBar.message() }
     private val finish = style.button(if (insertAllowed) t("插入", "Insert") else t("完成", "Done"), true) {
         request.accept(insertAllowed)
     }
@@ -161,7 +180,7 @@ class InlineDraftPad(
         isSaveFromParentEnabled = false
         setBackgroundColor(style.surface)
         setPadding(style.dp(10), style.dp(4), style.dp(10), style.dp(5))
-        addView(title, LinearLayout.LayoutParams(-1, -2))
+        addView(wordBar.view, LinearLayout.LayoutParams(-1, style.dp(48)))
         style.add(this, field, 4)
     }
 
@@ -182,6 +201,10 @@ class InlineDraftPad(
         if (insertAllowed) endAction(preview, 1.4f)
         fun move(label: String, description: String, step: Int) {
             val button = style.button(label, false) {
+                if (BaseInputConnection.getComposingSpanStart(field.text) >= 0) {
+                    waitForCandidate()
+                    return@button
+                }
                 val position = field.selectionEnd.coerceIn(0, field.length())
                 val target = when {
                     step < -1 -> 0
@@ -191,6 +214,7 @@ class InlineDraftPad(
                     else -> position
                 }
                 field.setSelection(target)
+                showOptions(DraftChoices.adjacent(field.text, target, step))
                 field.bringPointIntoView(target)
                 field.invalidate()
             }.apply {
@@ -214,7 +238,7 @@ class InlineDraftPad(
             override fun beforeTextChanged(s: CharSequence?, start: Int, count: Int, after: Int) = Unit
             override fun onTextChanged(s: CharSequence?, start: Int, before: Int, count: Int) = Unit
             override fun afterTextChanged(text: Editable?) {
-                title.text = t("编辑听写稿", "Edit draft")
+                wordBar.textChanged()
                 field.post { if (field.isAttachedToWindow) field.bringPointIntoView(field.selectionEnd.coerceAtLeast(0)) }
             }
         })
@@ -225,11 +249,11 @@ class InlineDraftPad(
     fun text(): String = field.text.toString()
 
     fun waitForCandidate() {
-        title.text = t("请先选词", "Pick a word first")
+        wordBar.message(t("请先选词", "Pick a word first"))
     }
 
     fun requireText() {
-        title.text = t("请先输入文字", "Type some text")
+        wordBar.message(t("请先输入文字", "Type some text"))
         field.requestFocus()
     }
 }

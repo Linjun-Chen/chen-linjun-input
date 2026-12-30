@@ -30,7 +30,7 @@ class PartialChoiceTest : StringSpec({
             val item = CandidateProto("词", note + "\u001fsentence", "2")
             item.needsAnotherPick shouldBe false
             item.displayComment shouldBe note
-            item.sourceLabel shouldBe "组句模型"
+            item.sourceLabel shouldBe "整句推荐"
         }
     }
     "The prompt works with source hints off" {

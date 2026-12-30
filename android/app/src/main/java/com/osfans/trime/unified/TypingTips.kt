@@ -233,6 +233,14 @@ internal object TypingTips {
         private var draft: String? = null
         private var prompt: String? = null
 
+        // Both callbacks can refresh the controls synchronously. A nonempty
+        // editor invalidates undo, so stats must see the field already empty.
+        fun clear(value: CharSequence, example: String, clearField: () -> Unit, resetStats: () -> Unit) {
+            beforeClear(value, example)
+            clearField()
+            resetStats()
+        }
+
         fun beforeClear(value: CharSequence, example: String) {
             if (value.isEmpty()) return
             draft = value.toString()

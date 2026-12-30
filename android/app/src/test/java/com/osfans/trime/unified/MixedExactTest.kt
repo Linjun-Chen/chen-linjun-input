@@ -45,8 +45,8 @@ class MixedExactTest : StringSpec({
             val filters = yaml.filter { "lua_filter@*" in it }.map { it.trim() }
             filters.count { it == "- lua_filter@*suishen_chat_initials" } shouldBe (if (schema == "rime_ice") 1 else 0)
             if (schema == "rime_ice") {
-                filters.takeLast(6) shouldBe listOf("- lua_filter@*suishen_mixed_exact", "- lua_filter@*suishen_abbreviation", "- lua_filter@*suishen_chat_initials", "- lua_filter@*suishen_single_mixed",
-                    "- lua_filter@*suishen_pinyin_repair", "- lua_filter@*suishen_lookup")
+                filters.takeLast(7) shouldBe listOf("- lua_filter@*suishen_mixed_exact", "- lua_filter@*suishen_abbreviation", "- lua_filter@*suishen_chat_initials", "- lua_filter@*suishen_single_mixed",
+                    "- lua_filter@*suishen_pinyin_repair", "- lua_filter@*suishen_lookup", "- lua_filter@*suishen_equal_readings")
             } else {
                 // An extra Lua iterator here can cause duplicate glyphs in the first six.
                 filters.count { it.endsWith("*suishen_mixed_exact") } shouldBe 0

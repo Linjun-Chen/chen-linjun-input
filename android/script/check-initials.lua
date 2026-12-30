@@ -1,10 +1,12 @@
 -- SPDX-License-Identifier: GPL-3.0-or-later
 -- Run from android/ with Lua 5.3+ using lua script/check-initials.lua
 -- Synthetic spans, no user history.
+if ... ~= "embed" then package.path = "app/src/main/assets/rime/lua/?.lua;" .. package.path end
 local function check(M)
     local options = {}
     local seg = {start=0, _end=6, selected_index=0, has_tag=function(_, tag) return tag=="abc" end}
     local ctx = {input="nkyhlm", caret_pos=6, composition={back=function() return seg end},
+        get_property=function() return "" end,
         get_option=function(_, k) return options[k] or false end}
     local env={engine={context=ctx}}
     local function item(kind, text, finish)

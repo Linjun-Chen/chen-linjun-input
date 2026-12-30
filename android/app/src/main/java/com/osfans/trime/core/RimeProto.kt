@@ -18,14 +18,25 @@ data class CandidateProto(
     val needsAnotherPick: Boolean get() = comment.startsWith("\u001emore\u001e")
     val displayComment: String get() = if (needsAnotherPick) "…" else comment.substringBefore('\u001f')
 
-    val sourceLabel: String?
-        get() {
-            return when (val source = comment.substringAfter('\u001f', "")) {
-                "sentence" -> "组句模型"
-                "dictionary" -> "基础词库"
-                "phrase" -> "自定义短语"
-                else -> source.removePrefix("user:").toIntOrNull()?.takeIf { source.startsWith("user:") }?.let {
-                    if (it > 0) "用户词 · 选过 ${it} 次" else "用户词"
+    // Tap-only variants consume the original spelling but never vote on its first choice.
+    val isReadingAlternative: Boolean
+        get() = comment == "\u001freading" || comment == "\u001freading-hidden"
+    val rankingText: String get() = if (isReadingAlternative) "" else text
+
+    val sourceLabel: String? get() = sourceLabel(true)
+
+    fun sourceLabel(chinese: Boolean): String? =
+        when (val source = comment.substringAfter('\u001f', "")) {
+            "reading" -> if (chinese) "同音备选" else "Same pronunciation"
+            "sentence" -> if (chinese) "整句推荐" else "Sentence suggestion"
+            "dictionary" -> if (chinese) "基础词库" else "Dictionary"
+            "phrase" -> if (chinese) "自定义短语" else "Personal phrase"
+            else -> source.removePrefix("user:").toIntOrNull()?.takeIf { source.startsWith("user:") }?.let {
+                when {
+                    chinese -> if (it > 0) "用户词 · 选过 $it 次" else "用户词"
+                    it == 1 -> "Learned word · picked once"
+                    it > 1 -> "Learned word · picked $it times"
+                    else -> "Learned word"
                 }
             }
         }

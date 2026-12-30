@@ -509,6 +509,12 @@ function M.fini(env)
     if env.set_translator then env.set_translator:disconnect() end
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return #raw >= 12 and #raw <= 82
+end
+
 function M.func(input, env)
     local ctx = env.engine.context
     local raw, segment = ctx.input, ctx.composition:back()

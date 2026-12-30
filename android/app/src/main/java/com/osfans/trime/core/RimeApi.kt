@@ -21,6 +21,11 @@ interface RimeApi {
 
     val hasMenu: Boolean
 
+    /** A delayed menu operation must still belong to the same composition and editor. */
+    val candidateRevision: CandidateRevision
+
+    suspend fun applyCandidateAction(idx: Int, global: Boolean, ticket: CandidateTicket, delete: Boolean): Boolean
+
     val paging: Boolean
 
     suspend fun isEmpty(): Boolean

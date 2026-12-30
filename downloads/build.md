@@ -10,9 +10,10 @@
 - 使用[对应发布](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest)的标签。要核对发布附件，请下载 `SHA256SUMS.txt`。在 PowerShell 用 `Get-FileHash 文件名 -Algorithm SHA256`，在 Linux 用 `sha256sum 文件名`，在 macOS 用 `shasum -a 256 文件名`，对照整行摘要。
 
 ```sh
-git clone --branch mobile-v1.0.0-beta.536 --single-branch --depth 1 https://github.com/Linjun-Chen/chen-linjun-input.git
+git clone --branch mobile-v1.0.0-beta.537 --single-branch --depth 1 https://github.com/Linjun-Chen/chen-linjun-input.git
 cd chen-linjun-input
 python -B tools/verify_inputs.py .
+python -B tools/test_get_input.py
 python -B tools/build.py
 ```
 

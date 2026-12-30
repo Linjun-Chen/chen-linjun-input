@@ -34,11 +34,22 @@ local function protected(c)
     local native=c:get_genuine()
     return not native or c.type:find("^user_") or native.type:find("^user_")
 end
+-- An option change would invalidate the entire page before the checks below.
+-- A property carries a rank alone. Only a validated move rebuilds the page.
+local channel="_suishen_sentence_slot"
+function M.send(ctx,slot)
+    local seg=ctx.composition:back()
+    if not eligible(ctx,seg) or seg.selected_index~=0 then return end
+    ctx:set_property(channel,tostring(slot))
+end
 function M.init(env)
     local ctx=env.engine.context
-    env.notice=ctx.option_update_notifier:connect(function(c, name)
-        local slot=tonumber(name:match("^_suishen_rank_([2-7])$"))
-        if not slot then return end
+    if not ctx.property_update_notifier then return end
+    env.notice=ctx.property_update_notifier:connect(function(c, name)
+        if name~=channel then return end
+        local pos=c:get_property(name)
+        if not pos or not pos:match("^[2-7]$") then return end
+        local slot=tonumber(pos)
         local seg=c.composition:back()
         local raw=eligible(c,seg)
         if not raw or seg.selected_index~=0 then return end
@@ -52,7 +63,7 @@ function M.init(env)
         local n=utf8.len(first.text)
         if n<4 or n>12 or n~=utf8.len(item.text) or first.text==item.text then return end
         env.request={raw=raw,first=first.text,slot=slot,text=item.text,public_slot=public_slot}
-        c:refresh_non_confirmed_composition()
+        if not c:refresh_non_confirmed_composition() then env.request=nil end
     end)
     env.clear=ctx.commit_notifier:connect(function()env.request=nil end)
 end

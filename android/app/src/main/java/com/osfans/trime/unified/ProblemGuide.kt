@@ -596,6 +596,16 @@ internal object ToolbarChoices {
     // Same width policy as ButtonsBarUi. This is a preview for the
     // packaged keyboard, not a measurement of another app's IME window.
     data class Placement(val shown: List<String>, val rest: List<String>, val promote: String?) {
+        fun description(english: Boolean): String {
+            val slots = mutableListOf(if (english) "Tools" else "工具")
+            slots += shown.map { title(it, english) }
+            slots += if (english) "Microphone" else "麦克风"
+            slots += if (english) "Hide keyboard" else "收起键盘"
+            val caption = (if (english) "Keyboard preview, " else "键盘预览，") +
+                slots.joinToString(if (english) ", " else "、")
+            return if (rest.isEmpty()) caption else caption + (if (english) ". " else "。") + note(english)
+        }
+
         fun note(english: Boolean): String {
             if (rest.isEmpty()) return ""
             val more = ToolbarChoices.preview(rest, english)

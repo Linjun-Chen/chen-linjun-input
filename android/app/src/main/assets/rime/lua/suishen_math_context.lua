@@ -48,6 +48,12 @@ local function preferred(env, raw, segment, candidate)
     end
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return env.math_code ~= nil and #raw <= 72 and raw:gsub("'", ""):find(env.math_code, 1, true) ~= nil
+end
+
 function M.func(input, env)
     local ctx = env.engine.context
     local raw, segment = ctx.input, ctx.composition:back()

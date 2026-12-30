@@ -11,8 +11,7 @@ import java.io.IOException
 import java.time.Instant
 import java.time.LocalDateTime
 import java.time.ZoneId
-import java.time.format.DateTimeFormatter
-import java.util.UUID
+import java.nio.file.Files
 
 /**
  * A self-test uses only the bundled sample sets. Its detailed results are kept
@@ -20,18 +19,16 @@ import java.util.UUID
  * Never read legacy journals, including those left in Downloads by older builds.
  */
 internal class DiagnosticFiles(private val context: Context) {
-    private val reports = File(context.noBackupFilesDir, "keyboard-checks")
-    private val format = DateTimeFormatter.ofPattern("uuuuMMdd-HHmmss", java.util.Locale.ROOT)
-    private val report = Regex("""report-[0-9]{8}-[0-9]{6}\.json""")
+    private val storage = SelfTestStorage(context.noBackupFilesDir)
     private val legacy = Regex("""(?:[0-9]{8}-[0-9]{6}\.jsonl|(?:report|diagnostics)-[0-9]{8}-[0-9]{6}\.json)""")
 
     internal fun saveReport(now: Long, data: JSONObject): String {
-        if (!reports.isDirectory && !reports.mkdirs()) throw IOException("Cannot open self-test storage")
+        val reports = storage.folder(create = true)
         val stamp = LocalDateTime.ofInstant(Instant.ofEpochMilli(now), ZoneId.systemDefault()).withNano(0)
         val target = generateSequence(stamp) { it.plusSeconds(1) }
-            .map { File(reports, "report-" + format.format(it) + ".json") }
-            .first { !it.exists() }
-        val temp = File(reports, ".pending-" + UUID.randomUUID())
+            .map { File(reports, "report-" + SelfTestStorage.format.format(it) + ".json") }
+            .first { !it.exists() && !Files.isSymbolicLink(it.toPath()) }
+        val temp = File.createTempFile(".pending-", ".tmp", reports)
         try {
             temp.outputStream().use {
                 it.write(data.toString().toByteArray(Charsets.UTF_8))
@@ -44,14 +41,7 @@ internal class DiagnosticFiles(private val context: Context) {
         return target.name
     }
 
-    private fun matching(dir: File, pattern: Regex): List<File> {
-        if (!dir.exists()) return emptyList()
-        if (dir.canonicalFile != dir.absoluteFile) throw IOException("Unexpected diagnostic folder")
-        val entries = dir.listFiles() ?: throw IOException("Cannot list diagnostic files")
-        return entries.filter { pattern.matches(it.name) && it.isFile && it.canonicalFile == it.absoluteFile }
-    }
-
-    fun latestReport(): JSONObject? = matching(reports, report).maxByOrNull { it.name }?.let {
+    fun latestReport(): JSONObject? = storage.reports().firstOrNull()?.first?.let {
         JSONObject(it.readText(Charsets.UTF_8))
     }
 
@@ -61,9 +51,7 @@ internal class DiagnosticFiles(private val context: Context) {
 
     fun prune(now: Long) {
         val oldest = Instant.ofEpochMilli(now).atZone(ZoneId.systemDefault()).toLocalDate().minusDays(6)
-        val newest = matching(reports, report).sortedByDescending { it.name }
-        newest.forEachIndexed { i, file ->
-            val time = LocalDateTime.parse(file.name.removePrefix("report-").removeSuffix(".json"), format)
+        storage.reports().forEachIndexed { i, (file, time) ->
             if (i >= 9 || time.toLocalDate() < oldest) remove(file)
         }
     }
@@ -71,8 +59,8 @@ internal class DiagnosticFiles(private val context: Context) {
     // Reached only after the explicit Clear confirmation. Never remove the user's
     // independently saved exports or files belonging to the other installation.
     fun clear() {
-        matching(reports, report).forEach(::remove)
-        matching(File(context.filesDir, "ime-selftest"), legacy).forEach(::remove)
+        storage.reports().forEach { remove(it.first) }
+        SelfTestStorage(context.filesDir, legacy = true).matching(legacy).forEach(::remove)
         if (Build.VERSION.SDK_INT < 29) return
         val resolver = context.contentResolver
         val collection = MediaStore.Downloads.EXTERNAL_CONTENT_URI

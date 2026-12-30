@@ -107,6 +107,12 @@ function M.init(env)
     env.page_size = env.engine.schema.config:get_int("menu/page_size") or 7
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return #raw >= 4 and #raw <= 24 and (raw:find("[zcs]") or raw:find("in", 1, true)) ~= nil
+end
+
 function M.func(input, env)
     local ctx = env.engine.context
     local raw = ctx.input

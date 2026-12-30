@@ -9,6 +9,8 @@ import android.content.Intent
 import androidx.core.app.NotificationCompat
 import com.osfans.trime.R
 import com.osfans.trime.TrimeApplication
+import com.osfans.trime.core.CandidateRevision
+import com.osfans.trime.core.CandidateTicket
 import com.osfans.trime.core.Rime
 import com.osfans.trime.core.RimeApi
 import com.osfans.trime.core.RimeLifecycle
@@ -30,6 +32,24 @@ import java.util.concurrent.locks.ReentrantLock
 import kotlin.concurrent.withLock
 
 /**
+ * Keep the session boundary explicit. Incremental builds must not reuse an
+ * older anonymous delegate that lacks a newly added engine method.
+ */
+internal class SessionRimeApi(private val engine: RimeApi) : RimeApi by engine {
+    override val candidateRevision: CandidateRevision get() = engine.candidateRevision
+
+    override suspend fun applyCandidateAction(
+        idx: Int,
+        global: Boolean,
+        ticket: CandidateTicket,
+        delete: Boolean,
+    ): Boolean = engine.applyCandidateAction(idx, global, ticket, delete)
+
+    override suspend fun <T> withIdleUserDictionaries(block: () -> T): T =
+        engine.withIdleUserDictionaries(block)
+}
+
+/**
  * Manage the singleton instance of [Rime]
  *
  * To use rime, client should call [createSession] to obtain a [RimeSession],
@@ -47,12 +67,7 @@ object RimeDaemon {
 
     private val realRime by lazy { Rime() }
 
-    private val rimeImpl by lazy {
-        object : RimeApi by realRime {
-            override suspend fun <T> withIdleUserDictionaries(block: () -> T): T =
-                realRime.withIdleUserDictionaries(block)
-        }
-    }
+    private val rimeImpl: RimeApi by lazy { SessionRimeApi(realRime) }
 
     private val sessions = mutableMapOf<String, RimeSession>()
 

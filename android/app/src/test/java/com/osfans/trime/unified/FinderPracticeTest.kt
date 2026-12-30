@@ -82,8 +82,13 @@ class FinderPracticeTest : StringSpec({
         val service = root.resolve("ime/core/TrimeInputMethodService.kt").readText()
         service.contains("attribute.packageName == packageName") shouldBe true
         service.contains("setRuntimeOption(\"_suishen_word_practice\", trialWords)") shouldBe true
-        service.substringAfter("setRuntimeOption(\"_suishen_private\"").substringBefore("setRuntimeOption(")
-            .contains("IME_FLAG_NO_PERSONALIZED_LEARNING") shouldBe true
+        service.contains("PrivacyControls.literalOnly(attribute.inputType, attribute.imeOptions, PrivacyControls.blocksHistory)") shouldBe true
+        service.contains("setRuntimeOption(\"_suishen_private\", privateKeys)") shouldBe true
+        PrivacyControls.literalOnly(
+            android.text.InputType.TYPE_CLASS_TEXT,
+            android.view.inputmethod.EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING,
+            false,
+        ) shouldBe true
         val saved = main.resolve("assets/rime/lua/suishen_shortcuts.lua").readText()
         saved.contains("not ctx:get_option(\"_suishen_private\")") shouldBe true
     }

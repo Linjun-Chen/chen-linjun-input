@@ -6,7 +6,6 @@ import java.nio.charset.StandardCharsets;
 import java.security.MessageDigest;
 import java.security.DigestInputStream;
 import java.security.NoSuchAlgorithmException;
-import java.util.Arrays;
 
 /**
  * Read the same immutable transition rows as suishen_chat_predict.lua.
@@ -16,7 +15,7 @@ import java.util.Arrays;
 final class InitialsBeam {
     static final String ASSET = "rime/lua/suishen_chat_costs.lua";
     static final int WIDTH = 24, SHORTLIST = 6;
-    private static final String CHECKSUM = "19ea71a67e3e9b2bf8a999d444f99da0a402e6a0ae17be92fb5d09b67175ceaa";
+    private static final String CHECKSUM = "2ff7677299b18d7f8e4d3bc8c9eb28a27086f034ad6482e96e71ecf8d751eddb";
     private final Rows follow, near, span;
 
     InitialsBeam(InputStream source) throws IOException {
@@ -101,7 +100,7 @@ final class InitialsBeam {
     }
 
     static boolean fits(String raw) {
-        if (raw == null || raw.length() < 5 || raw.length() > 10 || raw.startsWith("pp") || raw.startsWith("dm"))
+        if (raw == null || raw.length() < 5 || raw.length() > 12 || raw.startsWith("pp") || raw.startsWith("dm"))
             return false;
         for (int i = 0; i < raw.length(); ++i)
             if ("bcdfghjklmnpqrstvwxyz".indexOf(raw.charAt(i)) < 0) return false;
@@ -125,59 +124,104 @@ final class InitialsBeam {
         }
     }
 
-    private static int add(Path[] dst, int n, Path p) {
+    // Only two short layers exist for this call. Reuse the evicted branch,
+    // then materialize immutable strings solely for the returned shortlist.
+    // Neither this workspace nor the typed letters survive on the decoder.
+    private static final class Branch {
+        final char[] text;
+        int score, weak, missing;
+        boolean unsafe;
+
+        Branch(int length) { text = new char[length]; }
+
+        boolean sortsAfter(Branch other, int length, char next) {
+            for (int i = 0; i < length; ++i) {
+                int diff = text[i] - other.text[i];
+                if (diff != 0) return diff > 0;
+            }
+            return next > other.text[length];
+        }
+    }
+
+    private static int add(Branch[] dst, int n, Branch parent, int length, char glyph,
+            int score, int step, int miss, boolean unsafe) {
         int lo = 0, hi = n;
         while (lo < hi) {
             int i = (lo + hi) >>> 1;
-            Path old = dst[i];
-            if (p.score < old.score || (p.score == old.score && p.text.compareTo(old.text) > 0)) lo = i + 1;
+            Branch old = dst[i];
+            if (score < old.score || (score == old.score && parent.sortsAfter(old, length, glyph))) lo = i + 1;
             else hi = i;
         }
         if (lo == WIDTH) return n;
         int size = Math.min(n + 1, WIDTH);
-        System.arraycopy(dst, lo, dst, lo + 1, size - lo - 1);
-        dst[lo] = p;
+        Branch slot = dst[size - 1];
+        if (slot == null) slot = new Branch(parent.text.length);
+        System.arraycopy(parent.text, 0, slot.text, 0, length);
+        slot.text[length] = glyph;
+        slot.score = score;
+        slot.weak = Math.min(parent.weak, step);
+        slot.missing = parent.missing + miss;
+        slot.unsafe = unsafe;
+        if (lo < size - 1) System.arraycopy(dst, lo, dst, lo + 1, size - lo - 1);
+        dst[lo] = slot;
         return size;
+    }
+
+    // Match two adjacent Han characters without allocating a substring and a
+    // concatenation for every branch. Preserve the first occurrence and offset.
+    private static int pair(String row, char first, char second) {
+        for (int off = row.indexOf(first); off >= 0 && off + 1 < row.length();
+                off = row.indexOf(first, off + 1)) {
+            if (row.charAt(off + 1) == second) return off;
+        }
+        return -1;
     }
 
     Path[] decode(String code) {
         if (!fits(code)) return new Path[0];
-        Path[] paths = new Path[WIDTH];
-        paths[0] = new Path("〇", 0, 0, 0, false);
+        int length = code.length() + 2;
+        Branch[] paths = new Branch[WIDTH], next = new Branch[WIDTH];
+        paths[0] = new Branch(length);
+        paths[0].text[0] = '〇';
         int count = 1;
         for (int i = 0; i <= code.length(); ++i) {
             if (Thread.currentThread().isInterrupted()) return new Path[0];
             char letter = i == code.length() ? '~' : code.charAt(i);
             int n = 0;
-            Path[] next = new Path[WIDTH];
             for (int pos = 0; pos < count; ++pos) {
-                Path p = paths[pos];
-                String w = p.text;
-                String row = follow.find(w.charAt(i));
+                Branch p = paths[pos];
+                char[] w = p.text;
+                String row = follow.find(w[i]);
                 int j = row.indexOf(letter);
                 if (j < 0) continue;
-                int two = i > 0 ? (w.charAt(i - 1) << 16) | w.charAt(i) : 0;
+                int two = i > 0 ? (w[i - 1] << 16) | w[i] : 0;
                 String three = i > 0 ? near.find(two) : "";
                 String four = i > 1 ? span.find(two) : "";
-                String head = four.isEmpty() ? "" : w.substring(i - 2, i - 1);
+                char head = four.isEmpty() ? 0 : w[i - 2];
                 for (; j < row.length() && row.charAt(j) == letter; j += 4) {
                     char glyph = row.charAt(j + 1);
                     int cost = read(row, j + 2);
                     boolean unsafe = p.unsafe || cost >= 0;
                     if (cost >= 0) cost -= 500;
                     int a = three.indexOf(glyph);
-                    int b = four.isEmpty() ? -1 : four.indexOf(head + glyph);
+                    int b = four.isEmpty() ? -1 : pair(four, head, glyph);
                     int step = cost + (a < 0 ? 0 : read(three, a + 1)) + (b < 0 ? 0 : read(four, b + 2));
                     int score = p.score + step;
                     if (n == WIDTH && score < next[WIDTH - 1].score) continue;
-                    n = add(next, n, new Path(w + glyph, score, Math.min(p.weak, step),
-                            p.missing + (i > 0 && a < 0 ? 1 : 0), unsafe));
+                    n = add(next, n, p, i + 1, glyph, score, step, i > 0 && a < 0 ? 1 : 0, unsafe);
                 }
             }
             if (n == 0) return new Path[0];
+            Branch[] swap = paths;
             paths = next;
+            next = swap;
             count = n;
         }
-        return Arrays.copyOf(paths, Math.min(count, SHORTLIST));
+        Path[] result = new Path[Math.min(count, SHORTLIST)];
+        for (int i = 0; i < result.length; ++i) {
+            Branch p = paths[i];
+            result[i] = new Path(new String(p.text), p.score, p.weak, p.missing, p.unsafe);
+        }
+        return result;
     }
 }

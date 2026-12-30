@@ -50,6 +50,57 @@ export function setup(compare) {
     history.replaceState(null, '', location.pathname + '?lang=' + lang + tail)
     render()
   })
+  const demo = byId('demo')
+  if (demo) {
+    const character = byId('character')
+    const buttons = [byId('choice-one'), byId('choice-two')]
+    let before = ''
+    const isOpen = () => !byId('replace').hidden
+    const paint = selecting => {
+      const value = character.textContent
+      byId('try-it').hidden = selecting || !!before
+      byId('replace').hidden = !selecting
+      byId('revert').hidden = selecting || !before
+      byId('change').textContent = before ? before + ' → ' + value : ''
+      character.setAttribute('aria-expanded', String(selecting))
+      const options = '他她它'.replace(value, '')
+      buttons.forEach((button, index) => { button.textContent = options[index] })
+    }
+    character.addEventListener('click', () => {
+      paint(!isOpen())
+      byId('feedback').textContent = isOpen() ? (en ? 'Two choices available.' : '有两个字可选。') : ''
+    })
+    for (const button of buttons) button.addEventListener('click', () => {
+      before = character.textContent
+      character.textContent = button.textContent
+      paint(false)
+      byId('feedback').textContent = (en ? 'Changed to ' : '已改成') + character.textContent + '同意了。'
+      byId('undo').focus({ preventScroll: true })
+    })
+    byId('undo').addEventListener('click', () => {
+      character.textContent = before
+      before = ''
+      paint(true)
+      byId('feedback').textContent = (en ? 'Restored ' : '已恢复') + character.textContent + '同意了。'
+      character.focus({ preventScroll: true })
+    })
+    demo.addEventListener('keydown', event => {
+      if (event.key !== 'Escape' || !isOpen()) return
+      event.preventDefault()
+      paint(false)
+      byId('feedback').textContent = ''
+      character.focus({ preventScroll: true })
+    })
+    demo.hidden = false
+    const deepLink = () => {
+      if (location.hash !== '#practice') return
+      const practice = byId('practice')
+      practice.open = true
+      practice.scrollIntoView({ block: 'start' })
+    }
+    window.addEventListener('hashchange', deepLink)
+    deepLink()
+  }
   const updates = document.querySelector('a[href="#updates"]')
   if (updates) updates.addEventListener('click', e => {
     e.preventDefault()

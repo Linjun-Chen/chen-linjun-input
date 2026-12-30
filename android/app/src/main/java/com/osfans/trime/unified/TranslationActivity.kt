@@ -12,7 +12,8 @@ import android.view.View
 import android.view.inputmethod.EditorInfo
 import android.widget.EditText
 import android.widget.Toast
-import androidx.core.view.ViewCompat
+import androidx.core.widget.doAfterTextChanged
+import com.osfans.trime.R
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import io.github.yinvoker.foxlet.ExternalModel
@@ -40,99 +41,150 @@ class TranslationActivity : LocalizedActivity() {
             return
         }
         val ui = UiStyle(this)
-        val content = ui.column()
-        val edge = ui.dp(16)
-        val scroll = android.widget.ScrollView(this).apply {
-            addView(content)
-            setBackgroundColor(ui.page)
-        }
-        ViewCompat.setOnApplyWindowInsetsListener(content) { view, insets ->
-            val bars = insets.getInsets(WindowInsetsCompat.Type.systemBars())
-            val ime = insets.getInsets(WindowInsetsCompat.Type.ime())
-            view.setPadding(edge + bars.left, edge + bars.top, edge + bars.right, edge + maxOf(bars.bottom, ime.bottom))
-            insets
-        }
-        ui.add(content, ui.button(t("返回", "Back"), false) { finish() }, 0)
-        ui.add(content, ui.label(t("离线翻译", "Offline translation"), 25, ui.ink, true), 14)
-        ui.add(content, ui.label(t("简体中文和英文互译。译文可复制到当前应用。", "Translate Simplified Chinese and English. Copy the result to use it in any app."), 14, ui.muted, false), 6)
+        val content = ui.detailPage(this, t("离线翻译", "Offline translation"))
         if (Enhancements.translationDirectory(this) == null) {
-            ui.add(content, ui.label(t("请先安装离线翻译增强包。", "Install the offline translation pack to get started."), 14, ui.muted, false), 8)
-            ui.add(content, ui.button(t("安装增强包", "Install enhancement pack"), true) {
+            val start = ui.card(content, t("中文和英文互译", "Chinese and English"))
+            ui.add(start, ui.label(t("安装翻译包后，不联网也能翻译。", "Install the translation pack to translate offline."), 15, ui.muted, false), 6)
+            ui.add(start, ui.button(t("选择翻译包", "Find the translation pack"), true) {
                 startActivity(Enhancements.settings(this))
                 finish()
-            }, 10)
-            setContentView(scroll)
+            }, 12)
             return
         }
+
+        val state = TranslationRequest()
+        val entry = ui.card(content, "")
         var chinese = true
-        val mode = ui.button(t("中文 → 英文", "Chinese → English"), false) {}
-        mode.setOnClickListener {
-            chinese = !chinese
-            mode.text = if (chinese) t("中文 → 英文", "Chinese → English") else t("英文 → 中文", "English → Chinese")
+        val mode = ui.button("", false) {}.apply {
+            setCompoundDrawablesRelativeWithIntrinsicBounds(null, null, getDrawable(R.drawable.su_refresh_cw)?.mutate()?.also {
+                it.setTint(ui.accent)
+            }, null)
+            compoundDrawablePadding = ui.dp(8)
+            gravity = android.view.Gravity.START or android.view.Gravity.CENTER_VERTICAL
         }
-        ui.add(content, mode, 10)
+        fun direction() {
+            mode.text = if (chinese) t("中文 → 英文", "Chinese → English") else t("英文 → 中文", "English → Chinese")
+            mode.contentDescription = if (chinese) {
+                t("中文译成英文，点按切换方向", "Chinese to English. Tap to swap languages.")
+            } else {
+                t("英文译成中文，点按切换方向", "English to Chinese. Tap to swap languages.")
+            }
+        }
+        direction()
+        ui.add(entry, mode, 0)
         val input = EditText(this).apply {
-            hint = t("输入原文", "Enter source text")
+            hint = t("输入要翻译的文字", "Enter text to translate")
             textSize = 17f
             setTextColor(ui.ink)
             setHintTextColor(ui.muted)
             isSaveEnabled = false
+            importantForAutofill = View.IMPORTANT_FOR_AUTOFILL_NO
             imeOptions = EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING or EditorInfo.IME_FLAG_NO_EXTRACT_UI
             filters = arrayOf(InputFilter.LengthFilter(800))
-            minLines = 2
-            setPadding(ui.dp(12), ui.dp(10), ui.dp(12), ui.dp(10))
-            background = ui.fill(ui.surface, 12)
+            inputType = android.text.InputType.TYPE_CLASS_TEXT or android.text.InputType.TYPE_TEXT_FLAG_MULTI_LINE
+            minLines = 3
+            maxLines = 8
+            isVerticalScrollBarEnabled = true
+            gravity = android.view.Gravity.TOP or android.view.Gravity.START
+            setPadding(ui.dp(12), ui.dp(12), ui.dp(12), ui.dp(12))
+            background = ui.fill(ui.control, 14)
         }
-        ui.add(content, input, 8)
+        fun matchSource() {
+            val source = TranslationSource.marker(packageName, chinese)
+            input.privateImeOptions = source
+            input.imeHintLocales = android.os.LocaleList.forLanguageTags(if (chinese) "zh-Hans" else "en")
+            // No restartInput: interrupting a pending pinyin composition can discard letters.
+            if (input.hasFocus()) {
+                val manager = getSystemService(android.view.inputmethod.InputMethodManager::class.java)
+                if (manager?.isActive(input) == true) manager.sendAppPrivateCommand(input, source, null)
+            }
+        }
+        matchSource()
+        ui.add(entry, input, 10)
+        val counter = ui.label("", 13, ui.muted, false).apply {
+            gravity = android.view.Gravity.END
+            visibility = View.GONE
+        }
+        ui.add(entry, counter, 4)
+        val action = t("翻译", "Translate")
+        val translate = ui.button(action, true) {}
+        ui.add(entry, translate, 10)
+        val output = ui.card(content, t("译文", "Translation")).apply { visibility = View.GONE }
         val result = ui.label("", 18, ui.ink, false).apply {
             setTextIsSelectable(true)
             accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
             isSaveEnabled = false
         }
         val copy = ui.button(t("复制译文", "Copy translation"), false) {
-            val clip = ClipData.newPlainText("离线译文", result.text)
-            clip.description.extras = PersistableBundle().apply {
-                putBoolean(ClipDescription.EXTRA_IS_SENSITIVE, true)
+            if (state.canCopy && result.text.isNotBlank()) {
+                val clip = ClipData.newPlainText(t("离线译文", "Offline translation"), result.text)
+                clip.description.extras = PersistableBundle().apply {
+                    putBoolean(ClipDescription.EXTRA_IS_SENSITIVE, true)
+                }
+                getSystemService(ClipboardManager::class.java).setPrimaryClip(clip)
+                if (Build.VERSION.SDK_INT < 33) {
+                    Toast.makeText(this, t("已复制译文。", "Translation copied."), Toast.LENGTH_SHORT).show()
+                }
             }
-            getSystemService(ClipboardManager::class.java).setPrimaryClip(clip)
-            Toast.makeText(this, t("已复制译文。", "Translation copied."), Toast.LENGTH_SHORT).show()
         }.apply { visibility = View.GONE }
-        val translate = ui.button(t("翻译", "Translate"), true) {}
+        ui.add(output, result, 10)
+        ui.add(output, copy, 12)
+        fun clearResult() {
+            state.invalidate()
+            result.text = ""
+            output.visibility = View.GONE
+            copy.visibility = View.GONE
+        }
+        mode.setOnClickListener {
+            chinese = !chinese
+            matchSource()
+            direction()
+            clearResult()
+        }
+        input.doAfterTextChanged {
+            clearResult()
+            val used = it?.length ?: 0
+            counter.visibility = if (used >= 600) View.VISIBLE else View.GONE
+            counter.text = "$used / 800"
+        }
         translate.setOnClickListener {
             val text = input.text.toString().trim()
             if (text.isEmpty()) {
                 input.error = t("请先输入原文", "Enter text to translate")
+                input.requestFocus()
                 return@setOnClickListener
             }
+            val pair = if (chinese) LanguagePair("zh-Hans", "en") else LanguagePair("en", "zh-Hans")
+            val ticket = state.begin() ?: return@setOnClickListener
             input.clearFocus()
             androidx.core.view.WindowCompat.getInsetsController(window, content).hide(WindowInsetsCompat.Type.ime())
-            val direction = if (chinese) LanguagePair("zh-Hans", "en") else LanguagePair("en", "zh-Hans")
             translate.isEnabled = false
-            mode.isEnabled = false
+            translate.text = t("正在翻译…", "Translating…")
+            output.visibility = View.GONE
             copy.visibility = View.GONE
-            result.text = t("正在进行离线翻译…", "Translating on this device…")
+            result.text = ""
+            fun show(message: String, success: Boolean) {
+                if (!state.complete(ticket, success)) return
+                output.visibility = View.VISIBLE
+                copy.visibility = if (success) View.VISIBLE else View.GONE
+                result.text = message
+                result.post { result.requestRectangleOnScreen(android.graphics.Rect(0, 0, result.width, result.lineHeight * 2)) }
+            }
             lifecycleScope.launch {
                 try {
-                    result.text = translateText(direction, text)
-                    copy.visibility = View.VISIBLE
+                    show(translateText(pair, text), true)
                 } catch (error: CancellationException) {
                     throw error
                 } catch (error: Exception) {
-                    result.text = t("翻译失败（${error.javaClass.simpleName}）。可检查手机空间后重试。", "Translation failed (${error.javaClass.simpleName}). Check available storage and try again.")
+                    show(t("暂时无法翻译。检查手机剩余空间和翻译包后重试。", "Couldn’t translate. Check free space and the translation pack, then try again."), false)
                 } catch (error: LinkageError) {
-                    result.text = t("手机无法加载此离线翻译引擎。", "The phone could not load the offline translation engine.")
+                    show(t("这台手机无法加载离线翻译。", "Offline translation couldn’t start on this phone."), false)
                 } finally {
                     translate.isEnabled = true
-                    mode.isEnabled = true
+                    translate.text = action
                 }
             }
         }
-        ui.add(content, translate, 10)
-        ui.add(content, result, 14)
-        ui.add(content, copy, 8)
-        content.isFocusableInTouchMode = true
-        setContentView(scroll)
-        content.requestFocus()
     }
 
     private suspend fun translateText(pair: LanguagePair, text: String): String = withContext(Dispatchers.IO) {

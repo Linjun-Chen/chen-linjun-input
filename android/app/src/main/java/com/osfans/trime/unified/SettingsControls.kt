@@ -110,7 +110,7 @@ internal class SettingsControls(private val context: Context, private val style:
     }
 
     /** Keep standard swipe, focus and TalkBack behavior without vendor thumb offsets. */
-    fun toggle(parent: LinearLayout, title: String, value: Boolean, update: (Boolean) -> Unit) {
+    fun toggle(parent: LinearLayout, title: String, value: Boolean, update: (Boolean) -> Unit): SwitchCompat {
         val checked = intArrayOf(android.R.attr.state_checked)
         // Fixed-size slot. Drawable padding affects both thumb travel and track edges.
         fun knob(tone: Int, inset: Int) = object : Drawable() {
@@ -162,6 +162,7 @@ internal class SettingsControls(private val context: Context, private val style:
             setOnCheckedChangeListener { _, on -> update(on) }
         }
         style.add(parent, control, 0)
+        return control
     }
 
     fun modes() = LinearLayout(context).apply {
@@ -186,6 +187,68 @@ internal class SettingsControls(private val context: Context, private val style:
         }
         item.addView(style.label(title, 15, tone, selected))
         row.addView(item, LinearLayout.LayoutParams(0, -1, 1f))
+    }
+
+    fun toolbar(
+        parent: LinearLayout, title: String, order: List<String>, english: Boolean, action: () -> Unit,
+    ) {
+        val fit = ToolbarChoices.placement(order, context.resources.configuration.screenWidthDp, english)
+        val target = target(title + " · " + fit.description(english), true, action).apply {
+            background = style.ripple(style.surface, 14)
+            setPaddingRelative(0, style.dp(8), 0, style.dp(4))
+        }
+        val row = LinearLayout(context).apply {
+            gravity = Gravity.CENTER_VERTICAL
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS
+        }
+        row.addView(style.label(title, 15, style.ink, true), LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f))
+        row.addView(icon(R.drawable.su_chevron_right, style.muted),
+            LinearLayout.LayoutParams(style.dp(19), style.dp(19)))
+        style.add(target, row, 0)
+        style.add(target, ToolbarPreview(context, style, english).apply {
+            show(fit)
+            // The parent announces the entire preview as one button.
+            contentDescription = null
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS
+        }, 6)
+        if (fit.rest.isNotEmpty()) {
+            style.add(target, style.label(fit.note(english), 13, style.muted, false).apply {
+                importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO
+            }, 6)
+        }
+        style.add(parent, target, 4)
+    }
+
+    fun pinChoice(
+        parent: LinearLayout, id: String, selected: Boolean, english: Boolean, suffix: String,
+        action: () -> Unit,
+    ) {
+        val title = ToolbarChoices.simpleTitle(id, english)
+        val detail = ToolbarChoices.useHint(id, english) + suffix
+        val tone = if (selected) style.accent else style.ink
+        val item = target("$title · $detail", false, action).apply {
+            isSelected = selected
+            background = style.ripple(if (selected) style.control else style.surface, 14)
+            setPaddingRelative(style.dp(12), style.dp(10), style.dp(10), style.dp(10))
+            minimumHeight = style.dp(60)
+            ViewCompat.setStateDescription(this, if (selected) {
+                if (english) "In use" else "使用中"
+            } else if (english) "Not selected" else "未选中")
+        }
+        item.addView(icon(ToolbarIcons.shortcut(id) ?: R.drawable.su_keyboard, tone),
+            LinearLayout.LayoutParams(style.dp(21), style.dp(21)))
+        val labels = style.column().apply {
+            importantForAccessibility = View.IMPORTANT_FOR_ACCESSIBILITY_NO_HIDE_DESCENDANTS
+        }
+        labels.addView(style.label(title, 16, tone, true))
+        labels.addView(style.label(detail, 13, style.muted, false))
+        item.addView(labels, LinearLayout.LayoutParams(0, WRAP_CONTENT, 1f).apply {
+            marginStart = style.dp(12)
+            marginEnd = style.dp(6)
+        })
+        if (selected) item.addView(icon(R.drawable.su_check, style.accent),
+            LinearLayout.LayoutParams(style.dp(21), style.dp(21)))
+        style.add(parent, item, 4)
     }
 
     fun shortcut(row: LinearLayout, title: String, image: Int, action: () -> Unit) {

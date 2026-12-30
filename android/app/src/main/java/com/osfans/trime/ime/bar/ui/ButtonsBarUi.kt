@@ -6,11 +6,11 @@
 package com.osfans.trime.ime.bar.ui
 
 import android.content.Context
-import com.osfans.trime.R
 import androidx.annotation.DrawableRes
 import androidx.core.view.children
 import androidx.core.view.isVisible
 import com.osfans.trime.unified.ToolbarChoices
+import com.osfans.trime.unified.ToolbarIcons
 import com.osfans.trime.unified.UiLanguage
 import com.google.android.flexbox.AlignItems
 import com.google.android.flexbox.FlexDirection
@@ -103,13 +103,7 @@ class ButtonsBarUi(
                 action = if (id == ToolbarChoices.PHRASES) "unified_tools" else id,
                 foreground = config.foreground.copy(style = label),
             ), scope).apply {
-                val icon = when (id) {
-                    ToolbarChoices.PHRASES -> R.drawable.su_message_square_text
-                    ToolbarChoices.CLIP -> R.drawable.su_clipboard
-                    ToolbarChoices.EDIT -> R.drawable.su_text_cursor_input
-                    ToolbarChoices.EMOJI -> R.drawable.su_smile
-                    else -> null
-                }
+                val icon = ToolbarIcons.shortcut(id)
                 if (icon != null) setShortcut(icon, label, label) else contentDescription = label
                 setOnClickListener { if (isShown) onButtonClick?.invoke(id) }
             }

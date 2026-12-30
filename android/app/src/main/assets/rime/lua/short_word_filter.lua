@@ -105,6 +105,12 @@ local function selected_previously(env, code, word, reading, page)
     return ok and learned
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return #raw >= 4 and #raw <= 8 and raw:find("^[bcdfghjklmnpqrstvwxyz]+$") ~= nil
+end
+
 function M.func(input, env)
     local code = env.translator and code_for_lookup(env.engine.context)
     local word, reading
@@ -142,7 +148,7 @@ function M.func(input, env)
     end
 end
 
-local glossary = {fini = M.fini}
+local glossary = {fini = M.fini, tags_match = M.tags_match}
 
 function glossary.init(env)
     env.shards = {}

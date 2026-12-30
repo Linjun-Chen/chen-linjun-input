@@ -1,11 +1,11 @@
 {
   "file": "chen-linjun-input-arm64.apk",
-  "size": 142072347,
-  "sha256": "dda4415878779b2bb1ffed8f1d97ee2afe915dada8597ab408e9d364281e89ac",
+  "size": 142170963,
+  "sha256": "d05a426e3d1fbcfd23f2da774e76c0ca9869b6909a1d953fa6fcffdd938c64a5",
   "package": "local.rime.unified",
   "signer": "989121fa50b0ab0808c2138a9dfe37f71129aec67504846c3438d994222903c1",
-  "versionCode": 10536,
-  "versionName": "1.0.0-beta.536",
-  "notes": "陈林君输入法换上新图标。修复打开离线翻译和自检时可能闪退的问题，区分首次安装和小包更新。",
-  "notesEn": "New icon and download page. Fixes crashes when opening offline translation or diagnostics. Separate first installs and smaller updates."
+  "versionCode": 10537,
+  "versionName": "1.0.0-beta.537",
+  "notes": "长按候选换「他、她、它」。在试打里打开例稿，练习改字和撤销，不用录音。改善短声音的确认提示和英文拼读建议。",
+  "notesEn": "Hold a suggestion for 他, 她 or 它. Try replacing a character and undoing it in a sample draft with the mic off. Improved short dictation review and English spelling suggestions."
 }

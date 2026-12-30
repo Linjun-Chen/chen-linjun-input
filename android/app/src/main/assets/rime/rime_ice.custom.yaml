@@ -59,6 +59,7 @@ patch:
     # Preserve the existing mixed-language and personal ranking before extending the page.
     - lua_filter@*suishen_pinyin_repair
     - lua_filter@*suishen_lookup
+    - lua_filter@*suishen_equal_readings
   suishen_subject_initials:
     dictionary: ""
     user_dict: suishen_subject_initials

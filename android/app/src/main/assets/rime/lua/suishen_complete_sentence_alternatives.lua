@@ -52,6 +52,12 @@ function M.fini(env)
     if env.translator then env.translator:disconnect() end
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return env.translator ~= nil and #raw >= 10 and #raw <= 72
+end
+
 function M.func(input, env)
     local ctx = env.engine.context
     local raw = ctx.input

@@ -9,14 +9,14 @@ import android.annotation.SuppressLint
 import android.content.res.Resources
 import android.view.View
 import android.view.WindowInsets
-import android.widget.PopupMenu
 import androidx.constraintlayout.widget.ConstraintLayout
-import androidx.core.text.bold
-import androidx.core.text.buildSpannedString
-import androidx.core.text.color
 import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
-import com.osfans.trime.R
+import com.osfans.trime.core.CandidateActions
+import com.osfans.trime.core.CandidateTicket
+import com.osfans.trime.core.Candidates
+import com.osfans.trime.unified.PrivacyControls
+import com.osfans.trime.unified.UiLanguage
 import com.osfans.trime.core.RimeMessage
 import com.osfans.trime.daemon.RimeSession
 import com.osfans.trime.data.prefs.AppPrefs
@@ -68,45 +68,61 @@ abstract class BaseInputView(
 
     val themedContext = context.withTheme(android.R.style.Theme_DeviceDefault_Settings)
 
-    private var candidateActionMenu: PopupMenu? = null
+    private var candidateActionMenu: CandidatePanel? = null
+    private var openingMenu: Job? = null
+    private var activeTicket: CandidateTicket? = null
+
+    protected open fun actionPage(): Candidates.Paged? = null
 
     fun showCandidateActionMenu(idx: Int, text: String, view: View, global: Boolean) {
-        candidateActionMenu?.dismiss()
-        candidateActionMenu = null
-        val highlightColor = scope.colors.hilitedCandidateTextColor
-        val title = buildSpannedString {
-            bold {
-                color(highlightColor) { append(text) }
-            }
-        }
-        service.lifecycleScope.launch {
+        dismissCandidateActionMenu()
+        if (idx < 0 || text.isEmpty() || PrivacyControls.blocksHistory) return
+        val editor = service.currentInputEditorInfo ?: return
+        val noLearning = PrivacyControls.literalOnly(editor.inputType, editor.imeOptions, false)
+        val page = if (global) null else actionPage() ?: return
+        openingMenu = service.lifecycleScope.launch {
             InputFeedbackManager.keyPressVibrate(view, longPress = true)
-            val origin = if (com.osfans.trime.unified.PrivacyControls.blocksHistory ||
-                !com.osfans.trime.unified.InputOptions.explain(context)
-            ) null else candidateSource(idx, text, global)
-            if (!view.isAttachedToWindow || !view.isShown) return@launch
-            candidateActionMenu =
-                PopupMenu(themedContext, view).apply {
-                    menu.add(title).apply {
-                        isEnabled = false
+            val chinese = UiLanguage.usesChinese(context)
+            val count = if (idx == 0 && text.any { it in "他她它" }) {
+                com.osfans.trime.unified.InputOptions.count(context)
+            } else 1
+            val (ticket, items) = kotlinx.coroutines.withTimeoutOrNull(750) {
+                rime.runOnReady {
+                    val revision = candidateRevision
+                    val entries = when {
+                        page == null -> getCandidates(idx, count).asList()
+                        !revision.displays(page) -> return@runOnReady null
+                        else -> page.candidates.asList().drop(idx).take(count)
                     }
-                    if (origin != null) menu.add(origin).isEnabled = false
-                    menu.add(R.string.forget_this_word).setOnMenuItemClickListener {
-                        rime.runIfReady { deleteCandidate(idx, global) }
-                        true
-                    }
-                    setOnDismissListener {
-                        candidateActionMenu = null
-                    }
-                    show()
+                    if (revision !== candidateRevision || entries.firstOrNull()?.text != text) return@runOnReady null
+                    CandidateTicket(revision) to entries
                 }
-        }
-    }
-
-    protected open suspend fun candidateSource(idx: Int, text: String, global: Boolean): String? {
-        if (!global) return null
-        return kotlinx.coroutines.withTimeoutOrNull(750) {
-            rime.runOnReady { getCandidates(idx, 1).firstOrNull()?.takeIf { it.text == text }?.sourceLabel }
+            } ?: return@launch
+            if (!view.isAttachedToWindow || !view.isShown || PrivacyControls.blocksHistory ||
+                service.currentInputEditorInfo !== editor
+            ) return@launch
+            activeTicket = ticket
+            val panel = CandidateActions.Panel(
+                idx, items, chinese, com.osfans.trime.unified.InputOptions.explain(context), noLearning, pageSize = count,
+            )
+            val popup = CandidatePanel(
+                view, panel,
+                onDismiss = {
+                    if (ticket === activeTicket) candidateActionMenu = null
+                },
+                onAction = { index, delete ->
+                    if (ticket === activeTicket && view.isShown && !PrivacyControls.blocksHistory &&
+                        service.currentInputEditorInfo === editor && (!delete || panel.canForget)
+                    ) {
+                        rime.runIfReady { applyCandidateAction(index, global, ticket, delete) }
+                    }
+                },
+            )
+            candidateActionMenu = popup
+            if (!popup.show()) {
+                ticket.cancel()
+                if (ticket === activeTicket) candidateActionMenu = null
+            }
         }
     }
 
@@ -145,6 +161,10 @@ abstract class BaseInputView(
     }
 
     fun dismissCandidateActionMenu() {
+        openingMenu?.cancel()
+        openingMenu = null
+        activeTicket?.cancel()
+        activeTicket = null
         candidateActionMenu?.dismiss()
         candidateActionMenu = null
     }

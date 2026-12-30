@@ -20,6 +20,7 @@ patch:
     - lua_filter@*suishen_bilingual_keys
     - lua_filter@*suishen_discovery
     - lua_filter@*suishen_abbreviation
+    - lua_filter@*suishen_equal_readings
   grammar:
     language:
       __include: suishen_grammar.custom:/language

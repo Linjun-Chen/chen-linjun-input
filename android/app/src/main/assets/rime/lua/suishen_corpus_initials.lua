@@ -65,6 +65,13 @@ function M.fini(env)
     env.lookup:disconnect()
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return env.page_size == 7 and #raw >= 5 and #raw <= 8
+        and raw:find("^[bcdfghjklmnpqrstvwxyz]+$") ~= nil
+end
+
 function M.func(input, env)
     local addition = env.page_size == 7 and phrase(env)
     if not addition then

@@ -121,6 +121,7 @@ public final class InlineVoice {
     private volatile DictationEditor.Draft draft;
     private DictationDraftActivity.Session draftEdit;
     private InlineDraftPad draftPad;
+    private boolean sampleDraft;
     private String originalSpelling;
     private int writeAttempt;
     private boolean practiceReview;
@@ -165,6 +166,45 @@ public final class InlineVoice {
 
     public boolean open(View keyboardView, int visibleKeyboardHeight) {
         return open(keyboardView, visibleKeyboardHeight, false, false);
+    }
+
+    /** The built-in lesson starts with a fixed draft, not a recording. */
+    public boolean openPracticeDraft(View keyboardView, int visibleKeyboardHeight) {
+        EditorInfo info = service.getCurrentInputEditorInfo();
+        if (info == null || !service.getPackageName().equals(info.packageName)
+                || currentUid() != android.os.Process.myUid()
+                || !ImeDiagnostics.MAIN_PRACTICE.equals(info.privateImeOptions)
+                || PrivacyControls.INSTANCE.getEnabled() || passwordField(info)
+                || (info.imeOptions & EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING) == 0
+                || panel != null || draft != null || draftEdit != null || draftPad != null
+                || capture != null || attached || changing || composing.getAsBoolean()
+                || !(keyboardView.getParent() instanceof FrameLayout)) return false;
+        InputConnection input = service.getCurrentInputConnection();
+        if (input == null) return false;
+        DictationRange here = DictationConnection.read(input, DictationRange.CONTEXT);
+        if (here == null || !here.emptyField() || info != service.getCurrentInputEditorInfo()
+                || input != service.getCurrentInputConnection()) return false;
+        close();
+        sampleDraft = true;
+        keyboard = keyboardView;
+        keyboardHeight = visibleKeyboardHeight;
+        editorInfo = info;
+        editorConnection = input;
+        rememberSource(info);
+        origin = here;
+        releaseToStop = false;
+        shortUtterance = false;
+        language = "zh";
+        draft = DictationEditor.draft(PracticeDraft.EXAMPLE, null, "", false);
+        state = State.REVIEW;
+        if (!sameEditor() || !belongsToSource() || !showPanel()) {
+            close();
+            return false;
+        }
+        showLanguage(language);
+        previewOriginal(false);
+        if (sampleDraft) PracticeDraft.INSTANCE.setShown(service, true);
+        return sampleDraft;
     }
 
     public boolean openShort(View keyboardView, int visibleKeyboardHeight, boolean hold) {
@@ -338,6 +378,7 @@ public final class InlineVoice {
     }
 
     public void dismissPanel() {
+        if (sampleDraft) { close(); return; }
         if (reviewCheck.cancel()) {
             endSkippedCheck(false);
             return;
@@ -380,6 +421,7 @@ public final class InlineVoice {
     }
 
     public void editorHidden() {
+        if (sampleDraft) { close(); return; }
         detachDraftPad(true);
         writeAttempt++;
         if (draft != null) toolbar.accept(null);
@@ -594,6 +636,7 @@ public final class InlineVoice {
     }
 
     private void startCapture(VoiceCapture.Source source) {
+        if (sampleDraft) return;
         if (panel == null || capture != null || privateEditor() || !hasMic()) return;
         EditorInfo editor = service.getCurrentInputEditorInfo();
         boolean prose = proseEditor(editor);
@@ -906,6 +949,8 @@ public final class InlineVoice {
     }
 
     private void clearDraft() {
+        if (sampleDraft) PracticeDraft.INSTANCE.setShown(service, false);
+        sampleDraft = false;
         reviewShortSound = false;
         reviewCheck.cancel();
         dropSpellingPreparation();
@@ -1020,6 +1065,7 @@ public final class InlineVoice {
         verifyWrite(text, () -> {
             pendingOrigin = null;
             pendingText = null;
+            if (sampleDraft) return;
             if (!PrivacyControls.INSTANCE.getEnabled()) {
                 long inserted = SystemClock.elapsedRealtime() - finishAt;
                 preferences.edit().putLong("last_insert_ms", inserted).apply();
@@ -1095,6 +1141,7 @@ public final class InlineVoice {
             written = text;
             writtenRange = expected;
             onVerified.run();
+            if (sampleDraft) { close(); return; }
             hidePanel();
             showActions();
         } else if (retry < 2) {
@@ -1112,7 +1159,7 @@ public final class InlineVoice {
     private void showActions() {
         if (written == null || !sameEditor()) return;
         boolean canFormat = editedText == null && !formatted && (!written.equals(draft.formatted)
-            || hasFormulaReviewAudio() || hasMandarinReviewAudio() || hasSpellingReview());
+            || hasFormulaReviewAudio() || hasMandarinReviewAudio() || hasSpellingReview() || localSpelling() != null);
         String original = originalSpelling != null ? originalSpelling : draft.raw;
         boolean canRestore = !written.equals(original);
         int nextTerm = acceptedTerms.nextClearBit(0);
@@ -1147,7 +1194,8 @@ public final class InlineVoice {
                 }));
         }
         if (hasTerm && !canFormat && !reviewFormula) {
-            addAction(bar, style, draft.spellingSuggestion ? t("拼写建议", "Spelling")
+            addAction(bar, style, draft.caseSuggestion() ? t("大小写建议", "Capitalization")
+                : draft.spellingSuggestion ? t("拼写建议", "Spelling")
                 : draft.mandarinSuggestion ? t("改字建议", "Wording suggestion")
                 : t("改词建议", "Word suggestions"), () -> previewTerm(nextTerm));
         }
@@ -1278,13 +1326,35 @@ public final class InlineVoice {
         return false;
     }
 
+    // Suggestions about capitalization and spacing use the original letters only.
+    // They need no recording. Never override other reviews,
+    // edited text, user terms, private fields, or a disabled spelling option.
+    private DictationEditor.Draft localSpelling() {
+        if (spellingReviewed || reviewShortSound || editedText != null
+                || draft == null || formulaReviewAudio != null || mandarinReviewAudio != null
+                || PrivacyControls.INSTANCE.getBlocksHistory() || !mandarinReviewAllowed(editorInfo)
+                || !preferences.getBoolean(VoiceOptions.JOIN_LETTERS, true)) return null;
+        // A partial recognition such as "n tfs" may have been left untouched by
+        // the joiner. It can still be offered on Format, never on direct insertion.
+        DictationEditor.Draft result = draft.withLocalSpelling(originalSpelling != null ? originalSpelling : draft.raw);
+        return result == draft ? null : result;
+    }
+
+    private void finishSpelling(Runnable format, DictationEditor.Draft checked) {
+        if (!sameEditor()) { editorHidden(); return; }
+        DictationEditor.Draft result = checked == draft ? localSpelling() : checked;
+        spellingReviewed = true;
+        if (result != null) draft = result;
+        if (written != null && result != null) previewTerm(0);
+        else format.run();
+    }
+
     private void reviewSpelling(Runnable format) {
         if (!sameEditor()) return;
         File directory = Enhancements.mixedSpeechDirectory(service);
         if (directory == null || !modelMemoryAvailable() || !showPanel()) {
             dropSpellingPreparation();
-            spellingReviewed = true;
-            format.run();
+            finishSpelling(format, draft);
             return;
         }
         DictationEditor.Draft utterance = draft;
@@ -1297,19 +1367,21 @@ public final class InlineVoice {
                 if (!reviewCheck.finish(request) || draft != utterance) return;
                 letterPreparation = null;
                 changing = false;
-                spellingReviewed = true;
                 if (!sameEditor()) { editorHidden(); return; }
-                if (spellingAllowed() && editedText == null && recording == samples) {
-                    draft = utterance.withSpellingReview(original, samples.length, heard);
-                }
-                if (written != null && draft != utterance) previewTerm(0);
-                else format.run();
+                DictationEditor.Draft checked = spellingAllowed() && editedText == null && recording == samples
+                    ? utterance.withSpellingReview(original, samples.length, heard) : utterance;
+                finishSpelling(format, checked);
             }));
     }
 
     private void formatWithReview(Runnable format) {
         if (hasSpellingReview()) {
             reviewSpelling(format);
+            return;
+        }
+        DictationEditor.Draft casing = localSpelling();
+        if (casing != null) {
+            finishSpelling(format, casing);
             return;
         }
         VoiceReviewAudio audio = mandarinReviewAudio;
@@ -1486,10 +1558,19 @@ public final class InlineVoice {
         if (!sameEditor() || draft == null || written != null || changing || draftPad != null || !belongsToSource()) return;
         if (composing.getAsBoolean()) return;
         InlineDraftPad pad = new InlineDraftPad(UiLanguage.contextFor(service), previewText(),
-            !copyDraftOnly && !commitUnconfirmed, service.getDictationTaps(), this::finishDraftPad);
+            !copyDraftOnly && !commitUnconfirmed, service.getDictationTaps(), this::finishDraftPad,
+            this::changeDraftCharacter);
         if (!service.showDictationEditor(pad)) return;
         draftPad = pad;
         removePanel();
+    }
+
+    private void changeDraftCharacter(Runnable change) {
+        InlineDraftPad current = draftPad;
+        if (current == null || draft == null || changing || !belongsToSource()) return;
+        service.finishDictationEditor(current, () -> {
+            if (current == draftPad && draft != null && !changing && belongsToSource()) change.run();
+        });
     }
 
     public void returnToPreview() {
@@ -1618,7 +1699,7 @@ public final class InlineVoice {
 
     private boolean canFormatDraft() {
         return !draft.formatted.equals(draft.direct) || !draft.suggestions().isEmpty()
-            || hasFormulaReviewAudio() || hasMandarinReviewAudio() || hasSpellingReview();
+            || hasFormulaReviewAudio() || hasMandarinReviewAudio() || hasSpellingReview() || localSpelling() != null;
     }
 
     private void previewOriginal(boolean copyOnly) {
@@ -1635,6 +1716,9 @@ public final class InlineVoice {
         if (editedText != null) {
             alternate = t("恢复原稿", "Restore original");
             onAlternate = () -> stagePreview(draft.direct);
+        } else if (sampleDraft) {
+            alternate = "";
+            onAlternate = null;
         } else if (canFormatDraft()) {
             alternate = t("整理", "Format");
             onAlternate = this::formatPreview;
@@ -1657,6 +1741,12 @@ public final class InlineVoice {
         }
         if (commitUnconfirmed) note = t("请先查看输入框。如果没写进去，可复制稿件。", "Check the field first. Copy the draft if it is missing.");
         String title = editedText == null ? t("听写稿", "Draft") : t("听写稿 · 已编辑", "Edited draft");
+        if (sampleDraft && !copyOnly && !needsManualInsert) {
+            title = t("例稿 · 未录音", "Practice draft · Mic off");
+            note = editedText == null ? t("点「编辑」，再点「他」换成「她」。",
+                "Tap Edit, then tap 他 and choose 她.") :
+                t("插入后只会出现在试打框里。", "Insert places the text in the practice box only.");
+        }
         var preview = panel.review(title, text, note, fullToolbar && recording != null ? this::playRecording : null,
             t("编辑", "Edit"), this::editPreview,
             alternate, onAlternate,
@@ -1682,7 +1772,8 @@ public final class InlineVoice {
         boolean canReplace = Build.VERSION.SDK_INT >= 34 && matches(writtenRange);
         state = State.REVIEW;
         String change = draft.suggestions().get(index).label();
-        String title = draft.spellingSuggestion ? t("核对拼写", "Check spelling")
+        String title = draft.caseSuggestion() ? t("大小写建议", "Review capitalization")
+            : draft.spellingSuggestion ? t("核对拼写", "Check spelling")
             : draft.numberSuggestion ? t("核对数字", "Review number")
             : draft.letterSuggestion ? t("核对算式", "Review formula")
             : draft.formulaSuggestion ? t("公式建议", "Formula suggestion")

@@ -10,6 +10,7 @@ import android.text.InputType
 import android.view.Gravity
 import android.view.View
 import com.osfans.trime.unified.InputOptions
+import com.osfans.trime.unified.TranslationSource
 import android.view.WindowInsets
 import android.view.inputmethod.EditorInfo
 import android.widget.FrameLayout
@@ -348,9 +349,15 @@ class KeyboardWindow(di: DI) :
                     }
                 }
             }
-        switchKeyboard(targetKeyboard)
+        val source = TranslationSource.requestedAscii(
+            service.packageName, info.packageName, info.inputType, info.imeOptions, info.privateImeOptions,
+        )
+        switchKeyboard(if (source != null) ".default" else targetKeyboard)
         val isAsciiMode = rime.run { statusCached }.isAsciiMode
-        if (targetKeyboard == ".ascii" || targetKeyboard == "number") {
+        if (source != null) {
+            if (tempAsciiMode == null) tempAsciiMode = isAsciiMode
+            service.applyTranslationMode(info, source)
+        } else if (targetKeyboard == ".ascii" || targetKeyboard == "number") {
             if (tempAsciiMode == null) {
                 tempAsciiMode = isAsciiMode
             }

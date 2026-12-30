@@ -65,6 +65,7 @@ final class SpokenLetters {
     private static final Pattern BRAND_PREFIX = Pattern.compile("(?i)(?<![a-z0-9_@./-])(chat|open)[\\p{Zs}\\t]+$");
     private static final Pattern ARTICLE = Pattern.compile("(?i)[a-z]{2,}[\\p{Zs}\\t]+$");
 
+    private static final Pattern IGNORE_CASE = Pattern.compile("不分大小写|忽略大小写|不区分大小写|无论大小写|大小写不限");
     private static final Pattern LITERAL_CASE = Pattern.compile(
         "大写|小写|原样|区分大小写|(?i:\\b(?:lower[ -]?case|upper[ -]?case|all caps|case[ -]?sensitive|as is)\\b)");
 
@@ -79,12 +80,27 @@ final class SpokenLetters {
         "chatgpt","openai","github","gmail","deepseek","iphone","ipad","macos","ios",
         "youtube","microsoft","xiaomi","redmi");
     private static final Pattern COMPACT = Pattern.compile("[a-zA-Z]++");
+    // A request to preserve spaces can come after the spelling, including
+    // beyond the normal context window. Do not run even the case-only pass.
+    private static final Pattern KEEP_TEXT = Pattern.compile(
+        "原样|照抄|照写|分开写|分开输入|保留(?:所有|这些|中间的?|每个|全部)?空格|"
+        + "保留间隔|用空格|隔开|不要合并|别合并|逐个列|原封不动|"
+        + "用户名|用户名称|账号名?|帐号名?|口令|密钥|邀请码|验证码|密码|序列号|"
+        + "(?i:\\b(?:as[ -]is|verbatim|literal(?:ly)?|do not join|don['’]t join|"
+        + "(?:leave|keep|preserve|with|include)(?: the| all| original| these)? spac(?:es?|ing)|"
+        + "space separated|separate letters|user[ -]?name|password|passcode|secret key|"
+        + "one[ -]time code|verification code|serial number)\\b)");
+    // Do not join the prefix of a second fragment attached to an identifier,
+    // an address or an expression (for example, "A P id.txt" or "F O bar = 2").
+    private static final Pattern STRUCTURED_TAIL = Pattern.compile(
+        SPACE + "++[A-Za-z]{2,32}+(?:\\.[A-Za-z0-9]|" + SPACE + "*+[@_/\\\\=+<>×÷^*&#%\\-])");
     private static final Pattern EXACT_TEXT = Pattern.compile(
         "账号|用户名|邀请码|口令|密钥|文件名|域名|路径|网址|代码|邮箱|邮件地址|保持大小写|大小写敏感|"
         + "(?i:\\b(?:username|literal|filename|path|domain|email|code|verbatim|secret|token|identifier)\\b)");
 
     static boolean mayReview(String raw) {
         return !PROTECTED.matcher(raw).find() && !EXACT_TEXT.matcher(raw).find()
+            && !KEEP_TEXT.matcher(raw).find()
             && !LITERAL_CASE.matcher(raw).find() && !DictationEditor.preserveOriginal(raw)
             && !raw.matches("(?s).*[0-9_@/\\\\=+#<>].*");
     }
@@ -94,7 +110,7 @@ final class SpokenLetters {
     }
 
     static boolean knownReviewName(String key) {
-        return known(key) || SpokenNames.exact(key) != null;
+        return known(key) || SpokenNames.exact(key) != null || SpokenForms.distinct(key) != null;
     }
 
     static String join(String raw) {
@@ -102,9 +118,15 @@ final class SpokenLetters {
     }
 
     static String join(String raw, String terms) {
-        if (raw == null || raw.length() < 3 || DictationEditor.preserveOriginal(raw)) return raw;
+        if (raw == null || raw.length() < 3 || DictationEditor.preserveOriginal(raw)
+                || KEEP_TEXT.matcher(raw).find()) return raw;
         String joined = mayBeSpelled(raw) ? joinRuns(raw, terms) : raw;
         String cased = caseOnly(joined);
+        // A spelled first half + an unspaced suffix can become two known
+        // uppercase chunks here. Resolve those exact names in one stable pass.
+        if (!joined.equals(raw) && cased.contains(" ")) {
+            cased = join(cased, BLOCKS, false, terms);
+        }
         if (cased == joined || terms == null || terms.isEmpty()) return cased;
         // A personal alias owns its spelling, including an all-lowercase one.
         try {
@@ -157,7 +179,7 @@ final class SpokenLetters {
             String formatted = joinModels(raw);
             if (formatted.indexOf(',') >= 0 || formatted.indexOf('，') >= 0 || formatted.indexOf('、') >= 0) {
                 // A pause may be transcribed as a comma in just one gap of a spelling.
-                formatted = join(formatted, MIXED, true);
+                formatted = join(formatted, MIXED, true, terms);
             }
             if (!formatted.equals(raw)) {
                 try {
@@ -171,9 +193,9 @@ final class SpokenLetters {
         }
         // A comma can separate two different spellings. Resolve spaces first, and
         // only join comma lists when the result is known or spelling is requested.
-        String blocks = join(raw, BLOCKS, false);
-        String spaced = join(blocks, RUN, false);
-        return join(spaced, ENUMERATION, true);
+        String blocks = join(raw, BLOCKS, false, terms);
+        String spaced = join(blocks, RUN, false, terms);
+        return join(spaced, ENUMERATION, true, terms);
     }
 
     private static String joinModels(String raw) {
@@ -221,13 +243,14 @@ final class SpokenLetters {
         return false;
     }
 
-    private static String join(String raw, Pattern run, boolean comma) {
+    private static String join(String raw, Pattern run, boolean comma, String terms) {
         Matcher m = run.matcher(raw);
         StringBuilder result = null;
         int last = 0;
         while (m.find()) {
             int start = m.start(), end = m.end();
-            if (end - start > 128 || unsafeBoundary(raw, start, end)) continue;
+            if (end - start > 128 || unsafeBoundary(raw, start, end)
+                    || STRUCTURED_TAIL.matcher(raw).region(end, raw.length()).lookingAt()) continue;
             String letters = JOIN.matcher(m.group()).replaceAll("");
             if (letters.length() > 32) continue;
             String key = letters.toLowerCase(Locale.ROOT);
@@ -245,7 +268,7 @@ final class SpokenLetters {
             }
             if (!explicit && letters.length() == 2 && letters.charAt(0) == 'a'
                     && ARTICLE.matcher(before).find() && !key.equals("ai")) continue;
-            if (!explicit && !comma && !known(key) && letters.length() > 2 &&
+            if (!explicit && !comma && !known(key) && letters.length() > 2 && !SpellingCase.wordPrompt(before) &&
                     (letters.charAt(0) == 'a' || letters.charAt(0) == 'I' || letters.charAt(0) == 'A')) {
                 // "I need a U S B cable" must not turn into "I need aUSB cable".
                 if (known(key.substring(1)) || letters.charAt(0) == 'a' && ARTICLE.matcher(before).find()) {
@@ -257,18 +280,28 @@ final class SpokenLetters {
             }
             if (!known(key) && !explicit && (letters.length() < 3 || AMBIGUOUS.contains(key) || comma)) continue;
             if (key.equals("iam") || (letters.equals("It") && !explicit)) continue;
-            String word = NAMES.get(key);
-            if (word == null && ABBREVIATIONS.contains(key)) word = key.toUpperCase(Locale.ROOT);
+            String context = before + " " + after;
+            boolean literal = LITERAL_CASE.matcher(context).find()
+                && LITERAL_CASE.matcher(IGNORE_CASE.matcher(context).replaceAll("")).find();
+            String word = literal ? letters : NAMES.get(key);
+            if (word == null && ABBREVIATIONS.contains(key)) {
+                word = key.toUpperCase(Locale.ROOT);
+                if (run == RUN && raw.length() <= 192 && letters.equals(word) && SpokenLetters.mayReview(raw)
+                        && !SpellingCase.acronym(raw) && (terms == null || terms.isEmpty())) {
+                    String spelling = SpokenNames.exact(key);
+                    if (spelling != null && spelling.matches("[A-Z]{2,}[a-z]")) word = spelling;
+                }
+            }
             // Do not broaden known(): that would create new joins across word or comma boundaries.
             // This lookup is limited to runs we already join, with no changes to the letters.
             if (word == null && run == RUN && key.length() >= 4
                     && letters.equals(key.toUpperCase(Locale.ROOT))
                     && !LITERAL_CASE.matcher(before + " " + after).find()) {
-                word = SpokenNames.exact(key);
+                word = SpellingCase.name(raw, terms, key, SpokenNames.exact(key));
             }
             if (word == null) word = letters;
             Matcher brand = BRAND_PREFIX.matcher(before);
-            if (brand.find()) {
+            if (!literal && brand.find()) {
                 String name = NAMES.get(brand.group(1).toLowerCase(Locale.ROOT) + key);
                 int at = start - before.length() + brand.start();
                 if (name != null && at >= last) {
@@ -285,6 +318,10 @@ final class SpokenLetters {
 
     private static boolean known(String key) {
         return ABBREVIATIONS.contains(key) || NAMES.containsKey(key);
+    }
+
+    static boolean fragmentBoundary(String raw, int start, int end) {
+        return edge(raw, start, false) && edge(raw, end, true) && !unsafeBoundary(raw, start, end);
     }
 
     private static boolean unsafeBoundary(String raw, int start, int end) {

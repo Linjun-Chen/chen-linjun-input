@@ -25,7 +25,7 @@ h3 { font-size:1.12rem; margin:.25em 0 .55em; letter-spacing:-.015em }
 p { color:var(--copy); overflow-wrap:anywhere }
 svg { flex-shrink:0 }
 a { display:inline-flex; justify-content:center; color:inherit; gap:.4em; min-height:44px; text-decoration:none }
-a:focus-visible,summary:focus-visible { outline:3px solid var(--accent); outline-offset:5px; border-radius:8px }
+a:focus-visible,summary:focus-visible,.demo button:focus-visible { outline:3px solid var(--accent); outline-offset:5px; border-radius:8px }
 .text { color:var(--accent); font-weight:600; font-size:.945rem }
 .text svg { width:1.1em }
 .text:hover,footer a:hover { text-decoration:underline; text-underline-offset:.26em }
@@ -95,6 +95,18 @@ summary svg { color:var(--secondary) }
 details[open] summary svg { transform:rotate(180deg) }
 details { border-bottom:1px solid var(--line); scroll-margin:20px }
 .inside { padding-bottom:24px }
+.demo { margin:16px 0; background:var(--board); color:var(--text); border-radius:22px; padding:16px }
+.demo p { font-size:.92rem }
+.demo button { min-width:50px; min-height:50px; padding:4px 12px; cursor:pointer;
+  font:inherit; font-weight:650; background:var(--key); color:var(--accent);
+  border:1px solid var(--line); border-radius:14px; touch-action:manipulation; overflow-wrap:anywhere }
+.demo button:hover { border-color:var(--accent) }
+.demo .sentence { margin:12px 0; font-size:1.4rem; line-height:1.35; font-weight:600; overflow-wrap:anywhere }
+.demo #character { background:var(--blue); color:var(--on-blue); margin-right:.24em; border:0 }
+.demo #choices,.demo #choices>div { display:flex; align-items:center; gap:10px; flex-wrap:wrap; min-height:52px }
+.demo #choices span { overflow-wrap:anywhere }
+.demo #choice-one,.demo #choice-two { font-size:1.25rem }
+.demo .sr { position:absolute; width:1px; height:1px; overflow:hidden; clip-path:inset(50%); white-space:nowrap }
 .inside p + p,.inside a + p { margin-top:.8em }
 .links { flex-wrap:wrap; gap:0 24px }
 .inside p + .links { margin:10px 0 }

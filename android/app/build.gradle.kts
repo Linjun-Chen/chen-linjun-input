@@ -23,8 +23,8 @@ android {
         applicationId = "local.rime.unified"
         minSdk = 26
         targetSdk = 36
-        versionCode = 10536
-        versionName = "1.0.0-beta.536"
+        versionCode = 10537
+        versionName = "1.0.0-beta.537"
 
         multiDexEnabled = true
         buildConfigField("String", "BUILDER", "\"${project.builder}\"")

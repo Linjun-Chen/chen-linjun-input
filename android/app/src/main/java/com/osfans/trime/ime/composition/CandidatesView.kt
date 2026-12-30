@@ -119,10 +119,7 @@ class CandidatesView(
 
     private var bottomInsets = 0
 
-    override suspend fun candidateSource(idx: Int, text: String, global: Boolean): String? {
-        if (global) return super.candidateSource(idx, text, true)
-        return candidates.candidates.getOrNull(idx)?.takeIf { it.text == text }?.sourceLabel
-    }
+    override fun actionPage(): Candidates.Paged = candidates
 
     override fun handleRimeMessage(it: RimeMessage<*>) {
         when (it) {

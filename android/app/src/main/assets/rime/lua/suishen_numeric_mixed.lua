@@ -13,10 +13,15 @@ local function process(key, env)
     local digit = key.keycode
     -- Private, non-printing Rime release. No ordinary key or digit can enter here.
     -- The app never forwards this synthetic event to an input connection.
-    if digit == 0xffffff and key:release() and env.engine.schema.schema_id == "rime_ice" then
+    if digit == 0xffffff and key:release() then
         local rank = (key.modifier - 0x40000000) // 16
-        if rank >= 1 and rank <= 4 and key.modifier == (0x40000000 + rank * 16) then
+        local scheme = env.engine.schema.schema_id
+        if key.modifier ~= 0x40000000 + rank * 16 then return noop end
+        if rank >= 1 and rank <= 4 and scheme == "rime_ice" then
             require("suishen_whole_initials").send(env.engine.context, rank)
+            return accepted
+        elseif rank >= 10 and rank <= 15 and (scheme == "rime_ice" or scheme == "double_pinyin_flypy") then
+            require("suishen_local_choice").send(env.engine.context, rank - 8)
             return accepted
         end
     end

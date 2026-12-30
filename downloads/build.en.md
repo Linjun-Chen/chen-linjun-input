@@ -10,9 +10,10 @@ Run these commands from the project root. A short path is helpful. The release t
 - Check out the tag for the [release](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest). For release assets, compare each full digest against `SHA256SUMS.txt`. Use `Get-FileHash FILE -Algorithm SHA256` in PowerShell, `sha256sum FILE` on Linux or `shasum -a 256 FILE` on macOS.
 
 ```sh
-git clone --branch mobile-v1.0.0-beta.536 --single-branch --depth 1 https://github.com/Linjun-Chen/chen-linjun-input.git
+git clone --branch mobile-v1.0.0-beta.537 --single-branch --depth 1 https://github.com/Linjun-Chen/chen-linjun-input.git
 cd chen-linjun-input
 python -B tools/verify_inputs.py .
+python -B tools/test_get_input.py
 python -B tools/build.py
 ```
 

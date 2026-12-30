@@ -36,8 +36,8 @@ local function conversational(text)
         or starts[text:sub(1,12)] or ("呢吧呀啊啦吗了哦嘛"):find(text:sub(-3),1,true)
 end
 
-local function pathsFor(code,mask)
-    if #code < 5 or #code > (mask and 9 or 10) or not code:match("^[bcdfghjklmnpqrstvwxyz]+$") then return end
+local function pathsFor(code,mask,ranked)
+    if #code < 5 or #code > (mask and 9 or ranked and 12 or 10) or not code:match("^[bcdfghjklmnpqrstvwxyz]+$") then return end
     if not data then data=require("suishen_chat_costs") end
     local paths={{text="〇",score=0,weak=0,rich=0,missing=0,unsafe=false}}
     local letters=code.."~"
@@ -126,7 +126,7 @@ end
 -- independently before making an optional candidate in the active editor.
 function M.hint(code, index)
     if not index or index < 1 or index > 6 or code:find("[ln]v") then return end
-    local paths = pathsFor(code)
+    local paths = pathsFor(code,nil,true)
     local p = paths and paths[index]
     if not p or p.unsafe or p.weak < -255 or p.missing > 3 or p.score < -115 * (#code + 1) then return end
     return p.text:sub(4,-4)

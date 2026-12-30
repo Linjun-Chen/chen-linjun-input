@@ -22,10 +22,10 @@ object PrivacyControls {
 
     fun enter(info: EditorInfo?) { sensitiveEditor = password(info) }
 
-    fun password(info: EditorInfo?): Boolean {
-        if (info == null) return false
-        val type = info.inputType
-        return when (type and InputType.TYPE_MASK_CLASS) {
+    fun password(info: EditorInfo?): Boolean = info != null && passwordType(info.inputType)
+
+    internal fun passwordType(type: Int): Boolean =
+        when (type and InputType.TYPE_MASK_CLASS) {
             InputType.TYPE_CLASS_NUMBER -> type and InputType.TYPE_MASK_VARIATION == InputType.TYPE_NUMBER_VARIATION_PASSWORD
             InputType.TYPE_CLASS_TEXT -> when (type and InputType.TYPE_MASK_VARIATION) {
                 InputType.TYPE_TEXT_VARIATION_PASSWORD, InputType.TYPE_TEXT_VARIATION_WEB_PASSWORD,
@@ -34,7 +34,17 @@ object PrivacyControls {
             }
             else -> false
         }
-    }
+
+    internal fun literalOnly(type: Int, flags: Int, blocked: Boolean): Boolean =
+        blocked || passwordType(type) || flags and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0
+
+    // The local practice field can display literal alternatives, never change its learning policy.
+    internal fun practiceReadings(
+        own: Boolean, marker: String?, type: Int, flags: Int, blocked: Boolean,
+    ): Boolean = own && marker == ImeDiagnostics.MAIN_PRACTICE && !blocked &&
+        flags and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0 &&
+        flags and EditorInfo.IME_FLAG_FORCE_ASCII == 0 &&
+        type and (InputType.TYPE_MASK_CLASS or InputType.TYPE_MASK_VARIATION) == InputType.TYPE_CLASS_TEXT
 
     fun mayRemember(description: ClipDescription, text: String): Boolean {
         if (blocksHistory || text.length > 262_144 ||

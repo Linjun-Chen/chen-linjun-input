@@ -54,6 +54,10 @@ class Rime :
     override var compositionCached = CompositionProto()
         private set
 
+    @Volatile
+    override var candidateRevision = CandidateRevision()
+        private set
+
     override var hasMenu: Boolean = false
         private set
 
@@ -240,9 +244,14 @@ class Rime :
     }
 
     override suspend fun selectCandidate(idx: Int, global: Boolean, trace: ImeDiagnostics.Action?): Boolean = withRimeContext {
+        selectOnDispatcher(idx, global, trace)
+    }
+
+    // Both taps and the long-press panel preserve English abbreviation and spacing semantics.
+    private fun selectOnDispatcher(idx: Int, global: Boolean, trace: ImeDiagnostics.Action?): Boolean {
         val letters = if (statusCached.schemaId == "melt_eng" && !statusCached.isAsciiMode &&
             !com.osfans.trime.unified.PrivacyControls.blocksHistory) getRimeRawInput() else ""
-        selectRimeCandidate(idx, global).also { selected ->
+        return selectRimeCandidate(idx, global).also { selected ->
             if (selected && trace != null) {
                 trace.via = "candidate"
                 trace.index = idx.takeIf { global || trace.editor.page == 0 }
@@ -253,6 +262,24 @@ class Rime :
 
     override suspend fun deleteCandidate(idx: Int, global: Boolean): Boolean = withRimeContext {
         deleteRimeCandidate(idx, global).also { emitResponse() }
+    }
+
+    override suspend fun applyCandidateAction(
+        idx: Int,
+        global: Boolean,
+        ticket: CandidateTicket,
+        delete: Boolean,
+    ): Boolean = withRimeContext {
+        // Validate on the dispatcher that owns the menu. No suspension between
+        // validation and selection. The editor still receives the native response.
+        if (idx < 0 || !hasMenu || !ticket.matches(candidateRevision) ||
+            com.osfans.trime.unified.PrivacyControls.blocksHistory
+        ) return@withRimeContext false
+        if (delete) {
+            deleteRimeCandidate(idx, global).also { emitResponse() }
+        } else {
+            selectOnDispatcher(idx, global, null)
+        }
     }
 
     override suspend fun changeCandidatePage(backward: Boolean, trace: ImeDiagnostics.Action?): Boolean = withRimeContext {
@@ -447,11 +474,13 @@ class Rime :
     private fun handleRimeMessage(it: RimeMessage<*>) {
         when (it) {
             is RimeMessage.SchemaMessage -> {
+                candidateRevision = CandidateRevision()
                 statusCached = getRimeStatus()
                 schemaCached = RimeSchema(it.data.id)
             }
 
             is RimeMessage.OptionMessage -> {
+                candidateRevision = CandidateRevision()
                 // Option change won't trigger response update
                 val status = getRimeStatus()
                 statusCached = status
@@ -473,12 +502,14 @@ class Rime :
             }
 
             is RimeMessage.PagedCandidatesMessage -> {
+                candidateRevision = CandidateRevision(it.data)
                 val paged = it.data
                 paging = paged.hasPrevPage
                 hasMenu = paged.candidates.isNotEmpty()
             }
 
             is RimeMessage.BulkCandidatesMessage -> {
+                candidateRevision = CandidateRevision()
                 hasMenu = it.data.candidates.isNotEmpty()
             }
 
@@ -563,6 +594,7 @@ class Rime :
             }
         }
         lifecycleRegistry.emitEvent(RimeLifecycle.Event.ON_STOPPED)
+        candidateRevision = CandidateRevision()
         unregisterRimeMessageHandler(::handleRimeMessage)
     }
 

@@ -26,7 +26,18 @@ public final class LocalChoice {
     // Bounded even when the local runtime is busy. Late inferences never repaint a menu.
     private static final int BUDGET_MS=28;
 
+    // A full 9–12 character reading has a larger inference tree. The shorter
+    // layouts and initials keep the original limit. Never accept a late result.
+    static int inferenceBudget(int syllables) {
+        return syllables >= 9 && syllables <= 12 ? BUDGET_MS + 8 : BUDGET_MS;
+    }
+
     private LocalChoice() {}
+
+    static int sentenceEvent(int slot) {
+        if (slot < 2 || slot > 7) throw new IllegalArgumentException("Invalid sentence index");
+        return (1 << 30) | ((slot + 8) << 4);
+    }
 
     public static void startEditor(Context context,boolean enabled) {
         setActive(enabled);
@@ -131,7 +142,7 @@ public final class LocalChoice {
                 CandidateProto[] choices=Rime.getRimeCandidates(0,7);
                 if (choices.length < 2) return -3;
                 String[] page=new String[choices.length];
-                for(int i=0;i<choices.length;i++) page[i]=choices[i].getText();
+                for(int i=0;i<choices.length;i++) page[i]=choices[i].getRankingText();
                 m=current.prepare(schema,raw,page);
                 if (m == null) return -3;
                 limit = page.length;
@@ -159,7 +170,7 @@ public final class LocalChoice {
                 return -1;
             }
             int slot;
-            try { slot=task.get(BUDGET_MS,TimeUnit.MILLISECONDS); }
+            try { slot=task.get(inferenceBudget(m == null ? 0 : m.reading.length),TimeUnit.MILLISECONDS); }
             catch(TimeoutException expired) { return -1; }
             catch(InterruptedException stopped) { Thread.currentThread().interrupt(); return -1; }
             catch(ExecutionException e) { failed=true; return -4; }
@@ -176,9 +187,10 @@ public final class LocalChoice {
                 boolean accepted = Rime.processRimeKey(InitialsChoice.VOID, InitialsChoice.event(slot));
                 return accepted ? 0 : -3;
             }
-            String flag="_suishen_rank_"+slot;
-            Rime.setRimeOption(flag,!Rime.getRimeOption(flag));
-            return slot;
+            // A private release carries the ordinal only. The Lua filter checks the
+            // native page before requesting a single refresh. Unsupported schemas
+            // simply keep their existing candidates.
+            return Rime.processRimeKey(InitialsChoice.VOID, sentenceEvent(slot)) ? slot : -3;
         } catch(RuntimeException | LinkageError | OutOfMemoryError unavailable) { return -4; }
     }
 }

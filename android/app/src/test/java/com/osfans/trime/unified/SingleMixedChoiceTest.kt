@@ -13,8 +13,9 @@ class SingleMixedChoiceTest : StringSpec({
     "One mixed pass before correction and lookup in full Pinyin" {
         val full = rime.resolve("rime_ice.custom.yaml").readLines().map { it.trim() }
         full.count { it == marker } shouldBe 1
-        full.filter { it.startsWith("- lua_filter@") }.takeLast(3) shouldBe listOf(
+        full.filter { it.startsWith("- lua_filter@") }.takeLast(4) shouldBe listOf(
             marker, "- lua_filter@*suishen_pinyin_repair", "- lua_filter@*suishen_lookup",
+            "- lua_filter@*suishen_equal_readings",
         )
     }
     "Xiaohe already handles duplicates" { rime.resolve("double_pinyin_flypy.custom.yaml").readText().contains(marker) shouldBe false }

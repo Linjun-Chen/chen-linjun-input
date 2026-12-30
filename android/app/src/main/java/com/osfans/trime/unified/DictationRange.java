@@ -25,6 +25,9 @@ final class DictationRange {
     int start() { return start; }
     int end() { return end; }
     String before() { return before; }
+    boolean emptyField() {
+        return start == 0 && end == 0 && before.isEmpty() && selected.isEmpty() && after.isEmpty();
+    }
 
     @Override
     public boolean equals(Object other) {

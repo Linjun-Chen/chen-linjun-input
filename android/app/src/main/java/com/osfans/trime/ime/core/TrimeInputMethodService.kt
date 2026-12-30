@@ -31,6 +31,7 @@ import android.view.Window
 import android.view.WindowManager
 import android.view.inputmethod.CursorAnchorInfo
 import android.view.inputmethod.EditorInfo
+import com.osfans.trime.unified.TranslationSource
 import android.view.inputmethod.ExtractedTextRequest
 import android.view.inputmethod.InlineSuggestionsRequest
 import android.view.inputmethod.InlineSuggestionsResponse
@@ -59,6 +60,7 @@ import com.osfans.trime.ime.keyboard.InputFeedbackManager
 import com.osfans.trime.receiver.RimeIntentReceiver
 import com.osfans.trime.unified.FieldClearUndo
 import com.osfans.trime.unified.InlineDraftPad
+import com.osfans.trime.unified.PracticeDraft
 import com.osfans.trime.unified.PrivacyControls
 import com.osfans.trime.unified.afterComposition
 import com.osfans.trime.util.any
@@ -367,7 +369,10 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
         keyboard.chineseCommitted("")
         PrivacyControls.editingDraft = true
         draftPad = pad
-        postRimeJob { setRuntimeOption("_suishen_private", true) }
+        postRimeJob {
+            setRuntimeOption("_suishen_reading_practice", false)
+            setRuntimeOption("_suishen_private", true)
+        }
         keyboard.setDraftEditor(pad.view)
         keyboard.setDictationActions(pad.actions)
         keyboard.updateEnterKeyLabel(EditorInfo().apply {
@@ -410,13 +415,32 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
         PrivacyControls.editingDraft = false
         val editor = currentInputEditorInfo
         editor?.let { inputView?.updateEnterKeyLabel(it) }
-        val block = PrivacyControls.blocksHistory || editor == null ||
-            editor.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0
+        val block = editor == null || PrivacyControls.literalOnly(
+            editor.inputType, editor.imeOptions, PrivacyControls.blocksHistory,
+        )
+        val allowReadings = editor != null && PrivacyControls.practiceReadings(
+            editor.packageName == packageName, editor.privateImeOptions,
+            editor.inputType, editor.imeOptions, PrivacyControls.blocksHistory,
+        )
         postRimeJob {
             clearComposition()
             setRuntimeOption("_suishen_private", block)
+            setRuntimeOption("_suishen_reading_practice", allowReadings)
             android.os.Handler(mainLooper).post { if (drainingDraft === pad) drainingDraft = null }
         }
+    }
+
+    internal fun openPracticeDraft(wanted: Int): Boolean {
+        val keyboard = inputView ?: return false
+        val editor = currentInputEditorInfo ?: return false
+        if (!isInputViewShown || !keyboard.isShown || draftPad != null ||
+            composingText.isNotEmpty() || rime.run { statusCached.isComposing }) return false
+        if (!PracticeDraft.accepts(
+                editor.packageName == packageName, android.os.Process.myUid(),
+                currentInputBinding?.uid ?: return false, editor.privateImeOptions,
+                editor.inputType, editor.imeOptions, editor.fieldId, wanted, PrivacyControls.enabled,
+            )) return false
+        return inlineVoice.openPracticeDraft(keyboard, keyboard.keyboardView.height)
     }
 
     fun openUnifiedVoice() {
@@ -510,6 +534,7 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
     }
 
     override fun onDestroy() {
+        PracticeDraft.unbind(this)
         com.osfans.trime.unified.choice.LocalChoice.leaveEditor()
         ImeDiagnostics.hide()
         inlineVoice.dispose()
@@ -744,6 +769,24 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
         win.setLayout(ViewGroup.LayoutParams.MATCH_PARENT, ViewGroup.LayoutParams.MATCH_PARENT)
     }
 
+    internal fun applyTranslationMode(editor: EditorInfo, ascii: Boolean) {
+        postRimeJob {
+            if (currentInputEditorInfo !== editor || statusCached.isAsciiMode == ascii) return@postRimeJob
+            val pending = getRawInput().isNotEmpty()
+            if (TranslationSource.canApply(currentInputEditorInfo === editor, statusCached.isComposing, pending)) {
+                setRuntimeOption("ascii_mode", ascii)
+            }
+        }
+    }
+
+    override fun onAppPrivateCommand(action: String?, data: Bundle?) {
+        val editor = currentInputEditorInfo ?: return
+        val desired = TranslationSource.requestedAscii(
+            packageName, editor.packageName, editor.inputType, editor.imeOptions, editor.privateImeOptions, action,
+        ) ?: return super.onAppPrivateCommand(action, data)
+        applyTranslationMode(editor, desired)
+    }
+
     override fun onStartInput(
         attribute: EditorInfo,
         restarting: Boolean,
@@ -833,6 +876,13 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
             fly = com.osfans.trime.unified.InputOptions.flyShortcuts(this),
         )
         val flyFirst = shortcuts.preferFly(com.osfans.trime.unified.InputOptions.flySavedFirst(this))
+        // Snapshot the originating editor before dispatching. A password field
+        // may omit IME_FLAG_NO_PERSONALIZED_LEARNING entirely.
+        val privateKeys = PrivacyControls.literalOnly(attribute.inputType, attribute.imeOptions, PrivacyControls.blocksHistory)
+        val readingPractice = PrivacyControls.practiceReadings(
+            attribute.packageName == packageName, attribute.privateImeOptions,
+            attribute.inputType, attribute.imeOptions, PrivacyControls.blocksHistory,
+        )
         postRimeJob {
             if (restarting) {
                 // when input restarts in the same editor, clear previous composition
@@ -843,8 +893,8 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
             setRuntimeOption("_suishen_fly_shortcuts", shortcuts.fly)
             setRuntimeOption("_suishen_fly_saved_first", flyFirst)
             setRuntimeOption("_suishen_word_practice", trialWords)
-            setRuntimeOption("_suishen_private", com.osfans.trime.unified.PrivacyControls.enabled ||
-                attribute.imeOptions and EditorInfo.IME_FLAG_NO_PERSONALIZED_LEARNING != 0)
+            setRuntimeOption("_suishen_private", privateKeys)
+            setRuntimeOption("_suishen_reading_practice", readingPractice)
             setRuntimeOption("_suishen_disable_english_correction", !correction)
             setRuntimeOption("_suishen_keep_english_literal", !allowPriority)
             setRuntimeOption("_suishen_allow_repeat_completion", !keepRepeat)
@@ -896,6 +946,8 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
     ) {
         com.osfans.trime.unified.PrivacyControls.keyboardActive = true
         ImeDiagnostics.startView(attribute)
+        PracticeDraft.bind(this, attribute.packageName == packageName &&
+            attribute.privateImeOptions == ImeDiagnostics.MAIN_PRACTICE)
         Timber.d("onStartInputView: restarting=$restarting")
         InputFeedbackManager.startInput()
         postRimeJob {
@@ -945,6 +997,7 @@ open class TrimeInputMethodService : LifecycleInputMethodService() {
     }
 
     override fun onFinishInputView(finishingInput: Boolean) {
+        PracticeDraft.unbind(this)
         inputView?.showCorrection(null)
         clearEnglishAnchor()
         forgetFieldClear()

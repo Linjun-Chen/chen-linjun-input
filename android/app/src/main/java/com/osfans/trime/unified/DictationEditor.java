@@ -85,6 +85,15 @@ final class DictationEditor {
         "^[ \\t　]*(?:(?:请|請)?[ \\t　]*(?:(?:保持|保留)原文|按原文(?:记录|記錄|抄录|抄錄|复述|複述)"
         + "|逐字(?:记录|記錄|照录|照錄)|照[抄录錄])|(?i:(?:please[ \\t]+)?(?:keep the original wording|transcribe verbatim)))"
         + "(?=$|[ \\t　，,。.!！？?：:；;\\r\\n]|公式|算式|方程)");
+    // A short dictation can end with the request instead of beginning with it.
+    // Match a self-contained instruction, not arbitrary prose containing "原样".
+    private static final String LITERAL_SPELLING =
+        "(?:(?:请|請)?(?:保持原样|保留原样|原样(?:保留|输入|记录)|保留(?:所有|中间的?)?空格)"
+        + "|(?i:(?:please +)?(?:preserve (?:all )?spaces|keep (?:the )?(?:spaces|original spacing)|"
+        + "keep (?:it|this) as[ -]is|leave it as[ -]is)))";
+    private static final Pattern LITERAL_EDGE = Pattern.compile(
+        "(?:^ *" + LITERAL_SPELLING + "(?=$|[ ，。,.!！？?：:；;])"
+        + "|[ ，。,.!！？?：:；;]" + LITERAL_SPELLING + "[ 。.!！?？]*$)");
     private static final Pattern ASCII_TOKEN = Pattern.compile("[A-Za-z0-9_@./:\\\\+'%&=#?~!$*-]+");
     private static final Pattern ENGLISH_WORD = Pattern.compile("[A-Za-z]+(?:'[A-Za-z]+)*[.!?]?");
     // Some bilingual recognizers insert a Western word break after Chinese punctuation.
@@ -222,6 +231,7 @@ final class DictationEditor {
 
     static boolean preserveOriginal(String text) {
         if (VERBATIM_REQUEST.matcher(text).lookingAt()) return true;
+        if (text.length() <= 512 && LITERAL_EDGE.matcher(text).find()) return true;
         return text.codePoints().anyMatch(ch -> ch == 96 || "“”「」『』\"‘".indexOf(ch) >= 0);
     }
 
@@ -665,14 +675,41 @@ final class DictationEditor {
                 : new Draft(raw, hint, aliases, tidy, normalizeNumbers, mixedSpacing, List.of(correction), letterReview, false);
         }
 
-        boolean canReviewSpelling(String decoderText, int frames) {
+        private boolean acceptsSpellingReview(String decoderText, int frames) {
             return hint == null && !formulaSuggestion && !formatted.isEmpty() && canReviewText()
                 && SpellingReview.eligible(decoderText, raw, frames) && SpokenFormula.format(raw).equals(raw);
         }
 
+        // Both background preparation and Format take this path. A complete local
+        // case suggestion needs no second audio pass. Keep a supplied second
+        // transcript independently verifiable, including one-letter differences.
+        boolean canReviewSpelling(String decoderText, int frames) {
+            return acceptsSpellingReview(decoderText, frames) && withLocalSpelling(decoderText) == this;
+        }
+
         Draft withSpellingReview(String decoderText, int frames, String heard) {
-            if (!canReviewSpelling(decoderText, frames)) return this;
-            VoicePhraseHints.Change change = SpellingReview.compare(decoderText, raw, heard);
+            if (!acceptsSpellingReview(decoderText, frames)) return this;
+            return withCheckedSpelling(SpellingReview.compare(decoderText, raw, heard));
+        }
+
+        Draft withLocalSpelling(String decoderText) {
+            if (hint != null || formulaSuggestion || formatted.isEmpty() || !canReviewText()
+                    || !SpokenFormula.format(raw).equals(raw)) return this;
+            VoicePhraseHints.Change change = SpellingReview.casing(decoderText, raw);
+            if (change == null) change = SpellingFragments.suggest(decoderText, raw);
+            if (change == null || userSpelling(raw, change.start, change.end, aliases)) return this;
+            for (String target : aliases.values()) {
+                if (target.equalsIgnoreCase(change.before) || target.equalsIgnoreCase(change.spelling)) return this;
+            }
+            return withCheckedSpelling(change);
+        }
+
+        boolean caseSuggestion() {
+            return spellingSuggestion && hint != null && hint.changes.size() == 1
+                && hint.changes.get(0).before.equalsIgnoreCase(hint.changes.get(0).spelling);
+        }
+
+        private Draft withCheckedSpelling(VoicePhraseHints.Change change) {
             if (change == null) return this;
             VoicePhraseHints.Suggestion proposal = new VoicePhraseHints.Suggestion(raw, List.of(change));
             if (!applyTerms(proposal.text, aliases).equals(proposal.text)

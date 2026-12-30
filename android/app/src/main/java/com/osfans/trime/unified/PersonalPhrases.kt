@@ -24,6 +24,12 @@ internal object PersonalPhrases {
     const val MAX_BYTES = 1_048_576
     data class Entry(val text: String, val code: String, val weight: Int)
     private val codeForm = Regex("[a-zA-Z][a-zA-Z'0-9]{0,63}")
+    internal fun canSuggest(text: String, code: String): Boolean =
+        validText(text) && codeForm.matches(code)
+
+    private fun validText(text: String) = text.isNotBlank() && text.length <= 128 &&
+        text.none { Character.isISOControl(it.code) }
+
     private const val HEADER = "# Rime table\n# coding: utf-8\n#@/db_name\tsuishen_phrases.txt\n#@/db_type\ttabledb\n"
 
     private fun store(context: Context) = context.filesDir.resolve("personal-phrases.tsv")
@@ -34,8 +40,8 @@ internal object PersonalPhrases {
         val text = fields[0]
         val code = fields.getOrNull(1).orEmpty()
         val weight = if (fields.size == 2) 10 else fields.getOrNull(2)?.toIntOrNull()
-        require(fields.size in 2..3 && text.isNotBlank() && text.length <= 128 &&
-            text.none { Character.isISOControl(it.code) } && (codeForm.matches(code) || (fields.size == 3 && code.isEmpty())) && weight != null && weight in 1..100
+        require(fields.size in 2..3 && validText(text) &&
+            (codeForm.matches(code) || (fields.size == 3 && code.isEmpty())) && weight != null && weight in 1..100
         ) { "请检查第 ${index + 1} 行。第一列是内容，第二列是简写，第三列是 1 到 100 的排序数字。" }
         Entry(text, code, weight)
     }.toList().also { entries ->

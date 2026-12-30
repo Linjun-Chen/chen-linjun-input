@@ -45,8 +45,8 @@ public final class UiStyle {
 
     public static boolean applyActivityTheme(Activity activity) {
         boolean dark = isDark(activity);
-        activity.setTheme(dark ? android.R.style.Theme_Material_NoActionBar
-            : android.R.style.Theme_Material_Light_NoActionBar);
+        activity.setTheme(dark ? com.osfans.trime.R.style.InputPageDark
+            : com.osfans.trime.R.style.InputPageLight);
         return dark;
     }
 

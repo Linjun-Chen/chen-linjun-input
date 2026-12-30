@@ -11,6 +11,16 @@ class PracticeCoachTest : StringSpec({
     val ui = sequenceOf("src/main", "app/src/main").map(::File).first { it.isDirectory }
         .resolve("java/com/osfans/trime/unified/UnifiedSettingsActivity.kt").readText()
 
+    "a newly opened empty exercise drops previous picks and backspaces" {
+        PracticeCoach.startsTrial("", false, false) shouldBe true
+        for (draft in listOf("", " ", "还在写")) for (pending in listOf(false, true)) {
+            PracticeCoach.startsTrial(draft, pending, true) shouldBe false
+            if (pending || draft.isNotEmpty()) PracticeCoach.startsTrial(draft, pending, false) shouldBe false
+        }
+        ui.contains("PracticeCoach.startsTrial(field.text, composing, shown && field.hasFocus())") shouldBe true
+        ui.contains("PracticeCoach.startsTrial(test.text,") shouldBe true
+    }
+
     "Greetings and Metro always teach the active scheme" {
         for (en in listOf(false, true)) for (full in listOf(false, true)) {
             for ((goal, p, f) in listOf(Triple("你好","nihao","nihc"), Triple("地铁","ditie","ditp"), Triple("USB接口","usbjiek","usbjpk"))) {
@@ -52,6 +62,120 @@ class PracticeCoachTest : StringSpec({
             c.first shouldBe if (en) "hello" else "你好"
         }
     }
+    "the reading lesson matches verified full and Xiaohe spellings in both toolbar modes" {
+        val lesson = PracticeCoach.READING
+        for (fly in listOf(false, true)) for (english in listOf(false, true)) for (full in listOf(false, true)) {
+            val coach = PracticeCoach(if (fly) "double_pinyin_flypy" else "rime_ice",
+                english, full, true, true, canChangeReading = true)
+            coach.next(PracticeCoach.METRO) shouldBe lesson
+            coach.choices().single { it.first == lesson }.second.contains("她") shouldBe true
+            val instruction = coach.message(lesson, "")
+            instruction.contains(if (fly) "tamftsyile" else "tamentongyile") shouldBe true
+            instruction.contains(if (english) "hold" else "长按") shouldBe true
+            instruction.lines().size shouldBe if (full) 2 else 1
+            coach.complete(lesson, "他们同意了") shouldBe false
+            coach.complete(lesson, "她们同意了") shouldBe true
+            coach.message(lesson, lesson).contains(if (english) "Got it" else "打对了") shouldBe true
+            for (chosen in listOf("他们同意了", "它们同意了")) {
+                coach.retryReading(lesson, chosen, false) shouldBe true
+                coach.retryReading(lesson, chosen, true) shouldBe false
+                coach.retryReading("", chosen, false) shouldBe false
+                coach.message(lesson, chosen).contains(if (english) "Retry" else "重试") shouldBe true
+                coach.message(lesson, chosen, true) shouldBe instruction
+            }
+            for (typed in listOf("", "他们", "她们同意了", "他们同意了。", "他们同意了 ")) {
+                coach.retryReading(lesson, typed, false) shouldBe false
+            }
+        }
+    }
+    "unsupported schemes and disabled alternatives hide the lesson and its retry" {
+        val lesson = PracticeCoach.READING
+        for (model in listOf(deck(), PracticeCoach("other", false, true, true, true, canChangeReading = true))) {
+            model.restore(lesson) shouldBe ""
+            model.choices().none { it.first == lesson } shouldBe true
+            model.message(lesson, "") shouldBe ""
+            model.retryReading(lesson, "他们同意了", false) shouldBe false
+        }
+        val config = ui.substringAfter("private fun practiceCoach()").substringBefore("private fun updatePracticeHint()")
+        // The supported 5, 7 and 9 item menus have the same lesson. The
+        // keyboard still checks the configured boundary before offering it.
+        config.contains("canChangeReading = !PrivacyControls.enabled && InputOptions.sentenceAlternatives(this),") shouldBe true
+        config.substringAfter("canChangeReading = ").substringBefore("canEditDraft = ")
+            .trim() shouldBe "!PrivacyControls.enabled && InputOptions.sentenceAlternatives(this),"
+        (ui.indexOf("style.add(card, exerciseHeader, 0)") < ui.indexOf("style.add(card, test, 10)")) shouldBe true
+    }
+
+    "exercise rows have short examples and separate hints in both languages and layouts" {
+        for (en in listOf(false,true)) for (full in listOf(false,true)) for (fly in listOf(false,true)) {
+            val c = PracticeCoach(if (fly) "double_pinyin_flypy" else "rime_ice", en, full,
+                examples = true, mixed = true, canChangeReading = true)
+            val rows = c.choices()
+            rows.map { it.first }.distinct().size shouldBe rows.size
+            for ((target, text) in rows) {
+                val lines = text.lines()
+                lines.size shouldBe 2
+                lines.all { it.isNotBlank() && it.trim() == it } shouldBe true
+                if (target.isNotEmpty()) lines.first() shouldBe target
+                if (target == PracticeCoach.READING) lines.last().contains(if (en) "Hold" else "长按") shouldBe true
+                if (target == PracticeCoach.EXPAND) lines.last().contains(if (en) "More suggestions" else "展开") shouldBe false
+            }
+        }
+    }
+
+    "reopening the checked lesson also shows earlier choices without changing focus" {
+        ui.contains(".show().listView.showPracticeContext()") shouldBe true
+        practiceScroll(1860, 165, 0) shouldBe -847
+        practiceScroll(480, 260, 20) shouldBe -90
+        for (space in listOf(0, 150, 340, 701, 3021)) {
+            for (row in listOf(0, 98, 173, 385, 4000)) {
+                for (top in listOf(-1, 0, 12, 300, 800)) {
+                    val offset = practiceScroll(space, row, top)
+                    (offset <= 0) shouldBe true
+                    if (row == 0 || top < 0 || row + top >= space) offset shouldBe 0
+                    if (offset != 0) {
+                        (top - offset + row <= space) shouldBe true
+                        (top - offset == (space - row) / 2) shouldBe true
+                    }
+                }
+            }
+        }
+    }
+
+    "the undo is above the practice editor and appears only before the next edit" {
+        val header = ui.indexOf("style.add(card, exerciseHeader, 0)")
+        val undo = ui.indexOf("style.add(card, it, 0)", header)
+        val entry = ui.indexOf("style.add(card, test, 10)")
+        (header >= 0 && header < undo && undo < entry) shouldBe true
+        ui.contains("action(undoArea,") shouldBe true
+        ui.contains("val showRestore = undo.available(draft)") shouldBe true
+        ui.contains(".setSingleChoiceItems(PracticeRows(style, choices)") shouldBe true
+    }
+
+    "Retry can be undone when resetting the first pick counter refreshes the UI immediately" {
+        val undo = TypingTips.PracticeUndo()
+        val draft = StringBuilder("他们同意了")
+        val prompt = PracticeCoach.READING
+        val seen = mutableListOf<Boolean>()
+        undo.clear(draft, prompt, {
+            draft.clear()
+            seen += undo.available(draft)
+        }, { seen += undo.available(draft) })
+        seen shouldBe listOf(true, true)
+        undo.take(draft) shouldBe ("他们同意了" to prompt)
+        undo.take(draft) shouldBe null
+        ui.contains("undo.clear(test.text, practicePrompt, { test.text.clear() }, ImeDiagnostics::clearTrial)") shouldBe true
+    }
+
+    "Typing instead of restoring the last exercise prevents a delayed undo" {
+        val undo = TypingTips.PracticeUndo()
+        val draft = StringBuilder("他们同意了")
+        undo.clear(draft, PracticeCoach.READING, { draft.clear() }, { undo.available(draft) })
+        draft.append("她们")
+        undo.take(draft) shouldBe null
+        draft.clear()
+        undo.take(draft) shouldBe null
+    }
+
     "Free typing preserves input, makes no corrections, and has no score hint" {
         val c = deck()
         c.restore("") shouldBe ""

@@ -54,6 +54,13 @@ function M.fini(env)
     if env.recovery then env.recovery:disconnect() end
 end
 
+-- Skip the coroutine for unrelated keys. Recheck the live composition in func.
+function M.tags_match(_, env)
+    local raw = env.engine.context.input
+    return env.translator ~= nil and #raw >= 5 and #raw <= 8
+        and raw:find("^[bcdfghjklmnpqrstvwxyz]+$") ~= nil
+end
+
 function M.func(input, env)
     local ctx = env.engine.context
     local code = ctx.input

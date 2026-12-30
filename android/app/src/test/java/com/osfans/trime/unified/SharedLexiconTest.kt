@@ -33,15 +33,15 @@ class SharedLexiconTest : StringSpec({
             chain.count { it == "- lua_filter@*suishen_typo*finish" } shouldBe (if (schema == "melt_eng") 1 else 0)
             chain.count { it == "- lua_filter@*suishen_chat_initials" } shouldBe (if (schema == "rime_ice") 1 else 0)
             if (schema == "rime_ice") {
-                chain.takeLast(8) shouldBe listOf("- lua_filter@*suishen_discovery","- lua_filter@*suishen_addresses","- lua_filter@*suishen_mixed_exact","- lua_filter@*suishen_abbreviation", "- lua_filter@*suishen_chat_initials", "- lua_filter@*suishen_single_mixed",
-                    "- lua_filter@*suishen_pinyin_repair", "- lua_filter@*suishen_lookup")
+                chain.takeLast(9) shouldBe listOf("- lua_filter@*suishen_discovery","- lua_filter@*suishen_addresses","- lua_filter@*suishen_mixed_exact","- lua_filter@*suishen_abbreviation", "- lua_filter@*suishen_chat_initials", "- lua_filter@*suishen_single_mixed",
+                    "- lua_filter@*suishen_pinyin_repair", "- lua_filter@*suishen_lookup", "- lua_filter@*suishen_equal_readings")
             } else {
                 if (schema == "melt_eng") {
                     chain.takeLast(6) shouldBe listOf("- lua_filter@*suishen_discovery", "- lua_filter@*suishen_word_heads",
                         "- lua_filter@*suishen_english_supplement*surface", "- lua_filter@*suishen_lookup", "- lua_filter@*suishen_typo*finish",
                         "- lua_filter@*suishen_empty_english")
                 } else {
-                    chain.takeLast(2) shouldBe listOf("- lua_filter@*suishen_discovery", "- lua_filter@*suishen_abbreviation")
+                    chain.takeLast(3) shouldBe listOf("- lua_filter@*suishen_discovery", "- lua_filter@*suishen_abbreviation", "- lua_filter@*suishen_equal_readings")
                 }
             }
             s.none { it.contains("translator@*suishen_discovery") } shouldBe true
