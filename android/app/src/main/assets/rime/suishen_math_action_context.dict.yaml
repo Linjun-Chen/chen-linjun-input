@@ -1,0 +1,26 @@
+# Suishen Input reviewed technical constructions
+---
+name: suishen_math_action_context
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+两个圆心	liang ge yuan xin	12000
+代入原式	dai ru yuan shi	12000
+先约分	xian yue fen	12000
+先通分	xian tong fen	12000
+全体实数	quan ti shi shu	12000
+再通分	zai tong fen	12000
+写成乘积	xie cheng cheng ji	12000
+取交集	qu jiao ji	12000
+取并集	qu bing ji	12000
+取负数	qu fu shu	12000
+同除以	tong chu yi	12000
+圆外切时	yuan wai qie shi	12000
+圆相切时	yuan xiang qie shi	12000
+最高次项	zui gao ci xiang	12000
+求交集	qiu jiao ji	12000
+求出系数	qiu chu xi shu	12000
+求并集	qiu bing ji	12000
+角的平分线	jiao de ping fen xian	12000
+通项公式	tong xiang gong shi	12000

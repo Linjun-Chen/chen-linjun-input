@@ -1,0 +1,146 @@
+# Rime dictionary
+# encoding: utf-8
+
+---
+name: rime_ice
+version: "2026-12-16"
+import_tables:
+  - cn_dicts/8105     # 字表
+  # - cn_dicts/41448  # 大字表（按需启用）（启用时和 8105 同时启用并放在 8105 下面）
+  - cn_dicts/base     # 基础词库
+  - cn_dicts/ext      # 扩展词库
+  - cn_dicts/tencent  # 腾讯词向量（大词库，部署时间较长）
+  - cn_dicts/others   # 一些杂项
+  - cn_dicts/suishen_expansion_reference_math_readings
+  - cn_dicts/suishen_expansion_reference_econometrics
+  - cn_dicts/suishen_expansion_reference_chemistry
+  - cn_dicts/suishen_expansion_reference_earth_science
+  - cn_dicts/suishen_expansion_reference_ecology
+  - cn_dicts/suishen_expansion_cedpane_names
+  - cn_dicts/suishen_expansion_reference_graphics
+  - cn_dicts/suishen_expansion_reference_hydraulics
+  - cn_dicts/suishen_expansion_reference_marine
+  - cn_dicts/suishen_expansion_reference_civil
+  - cn_dicts/suishen_expansion_reference_sociology
+  - cn_dicts/suishen_expansion_reference_economics
+  - cn_dicts/suishen_expansion_reference_electrical
+  - cn_dicts/suishen_expansion_reference_media
+  - cn_dicts/suishen_expansion_reference_places
+  - cn_dicts/suishen_expansion_reference_statistics
+  - cn_dicts/suishen_expansion_reference_education
+  - cn_dicts/suishen_expansion_reference_library
+  - cn_dicts/suishen_expansion_reference_musicians
+  - cn_dicts/suishen_expansion_reference_physicists
+  - cn_dicts/suishen_expansion_reference_psychology
+  - cn_dicts/suishen_expansion_reference_sports
+  - cn_dicts/suishen_expansion_academic_mechanics
+  - cn_dicts/suishen_expansion_reference_accounting
+  - cn_dicts/suishen_expansion_reference_administration
+  - cn_dicts/suishen_expansion_reference_astronomy
+  - cn_dicts/suishen_expansion_reference_geography
+  - cn_dicts/suishen_expansion_reference_geology
+  - cn_dicts/suishen_expansion_reference_management
+  - cn_dicts/suishen_expansion_reference_scientists
+  - cn_dicts/suishen_expansion_engineering_communications
+  - cn_dicts/suishen_expansion_engineering_computing
+  - cn_dicts/suishen_expansion_engineering_materials
+  - cn_dicts/suishen_expansion_engineering_mechanisms
+  - cn_dicts/suishen_expansion_academic_math
+  - cn_dicts/suishen_expansion_academic_physics
+  - cn_dicts/suishen_expansion_science_math
+  - cn_dicts/suishen_expansion_science_physics
+  - cn_dicts/suishen_public_thuocl
+  - cn_dicts/suishen_public_cedict
+  - cn_dicts/suishen_public_wanxiang
+  - cn_dicts/suishen_expansion_cassotis_names
+  - cn_dicts/suishen_expansion_cassotis_idioms
+  - cn_dicts/suishen_expansion_cassotis_computing
+  - cn_dicts/suishen_expansion_cassotis_proper
+  - cn_dicts/suishen_expansion_cassotis_daily
+  - cn_dicts/suishen_expansion_thuocl_names
+  - cn_dicts/suishen_expansion_miaob_idioms
+  - cn_dicts/suishen_expansion_wanxiang_diming
+  - cn_dicts/suishen_expansion_wanxiang_yixue
+  - cn_dicts/suishen_expansion_wanxiang_yaopin
+  - cn_dicts/suishen_expansion_wanxiang_huaxue
+  - cn_dicts/suishen_expansion_wanxiang_wuzhong
+  - cn_dicts/suishen_expansion_cedict_recent
+  - cn_dicts/suishen_expansion_topics_diming
+  - cn_dicts/suishen_expansion_topics_yixue
+  - cn_dicts/suishen_expansion_topics_yaopin
+  - cn_dicts/suishen_expansion_topics_huaxue
+  - cn_dicts/suishen_expansion_topics_wuzhong
+  - cn_dicts/suishen_expansion_wanxiang_reviewed
+  - cn_dicts/suishen_reviewed_homophones
+  - cn_dicts/suishen_sentence_fragments
+  - cn_dicts/suishen_reviewed_readings
+  - cn_dicts/suishen_libremath
+  - cn_dicts/suishen_expansion_b256_cow
+  - cn_dicts/suishen_expansion_b256_indexing
+  - cn_dicts/suishen_expansion_b256_miaob
+  - cn_dicts/suishen_expansion_b256_thuocl
+  - cn_dicts/suishen_transit_zouzou
+
+  # 建议把扩展词库放到下面，有重复词条时，最上面的权重生效
+  # - mydict1           # 挂载配置目录下的 mydict1.dict.yaml 词库文件
+  # - cn_dicts/mydict2  # 挂载 cn_dicts 目录里的 mydict2.dict.yaml 词库文件
+...
+
+# 按需启用：
+
+# 大写字母
+# 可在拼音方案下直接输入大写字母（Shift + 字母），大写字母参与造句。
+# 示例：输入 `zuogeDNAjiance` 得到 `做个DNA检测`
+# （非雾凇方案的双拼如果要启用，需要参考双拼方案下的 speller/algebra 将大写字母搭桥改成一些特殊字符）
+A	A
+B	B
+C	C
+D	D
+E	E
+F	F
+G	G
+H	H
+I	I
+J	J
+K	K
+L	L
+M	M
+N	N
+O	O
+P	P
+Q	Q
+R	R
+S	S
+T	T
+U	U
+V	V
+W	W
+X	X
+Y	Y
+Z	Z
+
+# 数字参与中文造词，方便输入一些特殊的 ID。配合大写字母造词可以自动为 `5G网络`，`3D打印` 等词汇注音
+0	ling
+1	yi
+1	yao
+2	er
+3	san
+4	si
+5	wu
+6	liu
+7	qi
+8	ba
+9	jiu
+
+# 示例：输入 sanDdayin 得到 3D打印
+M1
+M2
+M3
+M4
+3G
+4G
+5G
+2D
+3D
+4D
+3D打印

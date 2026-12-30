@@ -1,0 +1,238 @@
+/*
+ * SPDX-FileCopyrightText: 2015 - 2025 Rime community
+ * SPDX-License-Identifier: GPL-3.0-or-later
+ */
+
+package com.osfans.trime.ime.bar.ui
+
+import android.content.Context
+import android.view.View
+import android.widget.FrameLayout
+import android.widget.ViewAnimator
+import androidx.annotation.DrawableRes
+import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.core.view.children
+import com.osfans.trime.R
+import com.osfans.trime.data.theme.Theme
+import com.osfans.trime.data.theme.ThemeScope
+import com.osfans.trime.data.theme.model.ToolBar
+import com.osfans.trime.unified.InputOptions
+import splitties.views.dsl.constraintlayout.after
+import splitties.views.dsl.constraintlayout.before
+import splitties.views.dsl.constraintlayout.centerVertically
+import splitties.views.dsl.constraintlayout.constraintLayout
+import splitties.views.dsl.constraintlayout.endOfParent
+import splitties.views.dsl.constraintlayout.lParams
+import splitties.views.dsl.constraintlayout.matchConstraints
+import splitties.views.dsl.constraintlayout.startOfParent
+import splitties.dimensions.dp
+import splitties.views.dsl.core.Ui
+import splitties.views.dsl.core.add
+import splitties.views.dsl.core.lParams
+import splitties.views.dsl.core.matchParent
+import timber.log.Timber
+
+class AlwaysUi(
+    override val ctx: Context,
+    private val scope: ThemeScope,
+    private val onButtonClick: ((String) -> Unit)? = null,
+) : Ui {
+    private val theme: Theme get() = scope.theme
+
+    enum class State {
+        Toolbar,
+        Clipboard,
+        InlineSuggestion,
+        Dictation,
+        EnglishContinuation,
+        FieldUndo,
+    }
+
+    var currentState = State.Toolbar
+        private set
+
+    private fun toolButton(
+        buttonConfig: ToolBar.Button?,
+        @DrawableRes icon: Int = 0,
+    ): ToolButton = if (buttonConfig != null) {
+        ToolButton(ctx, buttonConfig, scope).apply {
+            setOnClickListener { onButtonClick?.invoke(buttonConfig.action) }
+            val longPressAction = buttonConfig.longPressAction
+            if (longPressAction.isNotEmpty()) {
+                setOnLongClickListener {
+                    onButtonClick?.invoke(longPressAction)
+                    true
+                }
+            }
+        }
+    } else {
+        ToolButton(ctx, icon, scope).apply {
+            setOnClickListener { onButtonClick?.invoke("") }
+        }
+    }
+
+    val buttonsUi = ButtonsBarUi(ctx, scope, onButtonClick)
+
+    val clipboardUi = ClipboardSuggestionUi(ctx, scope)
+
+    val inlineSuggestionsUi = InlineSuggestionsUi(ctx)
+
+    val hideKeyboardButton = ToolButton(ctx, R.drawable.ic_baseline_arrow_drop_down_24, scope)
+    private val rightMostButton =
+        ViewAnimator(ctx).apply {
+            add(hideKeyboardButton, lParams(matchParent, matchParent))
+            buttonsUi.firstButton?.let { add(it, lParams(matchParent, matchParent)) }
+        }
+
+    private val leftMostButton = toolButton(
+        theme.toolBar.primaryButton,
+        R.drawable.ic_baseline_more_horiz_24,
+    )
+
+    private val continuations = FrameLayout(ctx)
+    fun setContinuations(view: View) {
+        continuations.addView(view, continuations.lParams(view.matchParent, view.matchParent))
+    }
+
+    private val dictation = FrameLayout(ctx)
+    val hasDictation get() = dictation.childCount > 0
+
+    fun setDictationActions(actions: View?) {
+        val editing = actions != null && com.osfans.trime.unified.PrivacyControls.editingDraft
+        voiceButton.visibility = if (editing) View.GONE else View.VISIBLE
+        leftMostButton.visibility = if (editing) View.GONE else View.VISIBLE
+        dictation.removeAllViews()
+        if (actions != null) dictation.addView(actions, FrameLayout.LayoutParams(
+            android.view.ViewGroup.LayoutParams.MATCH_PARENT, android.view.ViewGroup.LayoutParams.MATCH_PARENT))
+    }
+
+    private val fieldUndo = FrameLayout(ctx)
+    val hasFieldUndo get() = fieldUndo.childCount > 0
+
+    fun setFieldUndo(action: View?) {
+        fieldUndo.removeAllViews()
+        if (action != null) fieldUndo.add(action, fieldUndo.lParams(fieldUndo.matchParent, fieldUndo.matchParent))
+    }
+
+    private val voiceButton =
+        ToolButton(ctx, R.drawable.su_mic, scope).apply {
+            contentDescription = ctx.getString(R.string.unified_voice_button)
+            setOnClickListener { onButtonClick?.invoke("VOICE_ASSIST") }
+        }
+
+    private val animator =
+        ViewAnimator(ctx).apply {
+            add(buttonsUi.root, lParams(matchParent, matchParent))
+            add(clipboardUi.root, lParams(matchParent, matchParent))
+            add(inlineSuggestionsUi.root, lParams(matchParent, matchParent))
+            add(dictation, lParams(matchParent, matchParent))
+            add(continuations, lParams(matchParent, matchParent))
+            add(fieldUndo, lParams(matchParent, matchParent))
+        }
+
+    override val root: ConstraintLayout = constraintLayout {
+        val (leftWidth, leftHeight) = buttonsUi.getButtonSize(theme.toolBar.primaryButton)
+        val (configuredRight, rightHeight) = buttonsUi.getButtonSize(theme.toolBar.buttons.firstOrNull())
+        val rightWidth = if (theme.toolBar.primaryButton?.action == "unified_tools") {
+            maxOf(configuredRight, ctx.dp(48))
+        } else configuredRight
+
+        add(
+            leftMostButton,
+            lParams(leftWidth, leftHeight) {
+                startOfParent()
+                centerVertically()
+            },
+        )
+        add(
+            rightMostButton,
+            lParams(rightWidth, rightHeight) {
+                endOfParent()
+                centerVertically()
+            },
+        )
+        add(
+            voiceButton,
+            lParams(ctx.dp(48), rightHeight) {
+                before(rightMostButton)
+                centerVertically()
+            },
+        )
+        add(
+            animator,
+            lParams(matchConstraints, matchParent) {
+                after(leftMostButton)
+                before(voiceButton)
+                centerVertically()
+            },
+        )
+    }.apply {
+        updateRightMostButton(State.Toolbar)
+        refreshToolbarMode()
+    }
+
+    fun refreshToolbarMode() {
+        val full = InputOptions.fullToolbar(ctx)
+        buttonsUi.chooseMode(full, if (full) InputOptions.fullTools(ctx)
+            else com.osfans.trime.unified.ToolbarChoices.tools(false, InputOptions.toolbarPin(ctx, false)))
+        if (theme.toolBar.primaryButton?.action == "unified_tools") {
+            val tools = com.osfans.trime.unified.UiLanguage.text(ctx, "工具", "Tools")
+            leftMostButton.setShortcut(R.drawable.su_layout_grid, tools, tools)
+            val hide = com.osfans.trime.unified.UiLanguage.text(ctx, "收起键盘", "Hide keyboard")
+            hideKeyboardButton.setShortcut(R.drawable.su_chevron_down, null, hide)
+            if (theme.toolBar.buttons.firstOrNull()?.action == "Hide") {
+                buttonsUi.firstButton?.setShortcut(R.drawable.su_chevron_down, null, hide)
+            }
+        }
+    }
+
+    fun updateButtonsStyle(option: String, enabled: Boolean) {
+        leftMostButton.updateStyle(option, enabled)
+        buttonsUi.firstButton?.updateStyle(option, enabled)
+        buttonsUi.updateStyle(option, enabled)
+    }
+
+    fun toggleOptions(): Set<String> = buildSet {
+        leftMostButton.option?.let { add(it) }
+        buttonsUi.firstButton?.option?.let { add(it) }
+        buttonsUi.root.children.forEach { (it as ToolButton).option?.let { add(it) } }
+    }
+
+    fun updateState(state: State) {
+        Timber.d("Switch always ui to $state")
+        animator.displayedChild = state.ordinal
+        currentState = state
+        updateRightMostButton(state)
+        updateLeftMostButton(state)
+    }
+
+    /** Restyles the toolbar area after a scheme switch. */
+    fun refreshColors() {
+        leftMostButton.refreshColors()
+        hideKeyboardButton.refreshColors()
+        voiceButton.refreshColors()
+        buttonsUi.refreshColors()
+        clipboardUi.refreshColors()
+    }
+
+    private fun updateRightMostButton(state: State) {
+        val hasFirstButton = buttonsUi.firstButton != null
+        val showFirst = hasFirstButton && (theme.toolBar.buttons.isNotEmpty() || state != State.Toolbar)
+        rightMostButton.displayedChild = if (showFirst) 1 else 0
+    }
+
+    private fun updateLeftMostButton(state: State) {
+        val buttonConfig =
+            if (state == State.Toolbar || theme.toolBar.primaryButton?.action == "unified_tools") {
+                theme.toolBar.primaryButton
+            } else {
+                theme.toolBar.buttons.firstOrNull()
+            }
+
+        val (buttonWidth, buttonHeight) = buttonsUi.getButtonSize(buttonConfig)
+        leftMostButton.layoutParams = leftMostButton.layoutParams.apply {
+            width = buttonWidth
+            height = buttonHeight
+        }
+    }
+}

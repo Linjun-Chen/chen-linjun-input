@@ -1,0 +1,203 @@
+{
+  "version": "2026-12-06",
+  "base_apk_sha256": "58f3c69fe56a5ebf43191907c7d04237c8d499a09f500404df3cb5dc303cab57",
+  "net_new_forms": 19721,
+  "conversion": {
+    "tool": "OpenCC",
+    "version": "1.1.9",
+    "mainland_forms": "tw2s.json",
+    "regional_forms": "tw2sp.json"
+  },
+  "sources": [
+    {
+      "section": "math",
+      "dataset": 15445,
+      "title": "國家教育研究院-數學名詞-兩岸數學學術名詞",
+      "filename": "naer-math-cn.csv",
+      "sha256": "3618ae747f4e2fd071a9ca0ee825298d29eada1c347cdb8ffa5110ede3c99352",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15445",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 5910,
+        "existing_or_in_batch": 4697,
+        "unresolved_reading": 451,
+        "unsupported_length_or_shape": 729,
+        "retained": 33
+      }
+    },
+    {
+      "section": "math",
+      "dataset": 15444,
+      "title": "國家教育研究院-數學名詞-兩岸中小學教科書學術名詞",
+      "filename": "naer-math-schools-cn.csv",
+      "sha256": "eb064e1273ae37896b092bc6555aef1c9ee8d1ca5aa108ead27f6ecec3144dc4",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15444",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 732,
+        "existing_or_in_batch": 374,
+        "retained": 117,
+        "unsupported_length_or_shape": 226,
+        "unresolved_reading": 14,
+        "held_back_after_review": 1
+      }
+    },
+    {
+      "section": "physics",
+      "dataset": 15274,
+      "title": "國家教育研究院-兩岸對照名詞-物理學學術名詞",
+      "filename": "naer-physics-cn.csv",
+      "sha256": "fabe4c6b2917f2ba8a587b3c1a1e8eae907a6ed8ef477eac047a5af5a9f172f9",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15274",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 683,
+        "existing_or_in_batch": 492,
+        "unsupported_length_or_shape": 180,
+        "unresolved_reading": 11
+      }
+    },
+    {
+      "section": "physics",
+      "dataset": 15318,
+      "title": "國家教育研究院-物理學名詞-兩岸中小學教科書學術名詞",
+      "filename": "naer-physics-schools-cn.csv",
+      "sha256": "267d083919ddb8a005e2eaef2de3dbdfb6007c43f9d56557574999cb9c6430d1",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15318",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 691,
+        "retained": 77,
+        "existing_or_in_batch": 298,
+        "unsupported_length_or_shape": 305,
+        "unresolved_reading": 11
+      }
+    },
+    {
+      "section": "physics",
+      "dataset": 15320,
+      "title": "國家教育研究院-物理學名詞-高中含以下物理學學術名詞",
+      "filename": "naer-physics-highschool.csv",
+      "sha256": "f4b3b3f2667c5b5c52df18f2d714881efe0cac570e5447da6a18468783bd1de3",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15320",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 808,
+        "existing_or_in_batch": 298,
+        "alternate_with_mainland_form": 187,
+        "unsupported_length_or_shape": 276,
+        "retained": 37,
+        "unresolved_reading": 10
+      }
+    },
+    {
+      "section": "physics",
+      "dataset": 15317,
+      "title": "國家教育研究院-物理學學術名詞",
+      "filename": "naer-physics-all.csv",
+      "sha256": "deab126282e3ef5cd67274622049198af38f61cdb04a1e617aab850832c2b1c6",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15317",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 21606,
+        "retained": 12401,
+        "existing_or_in_batch": 4337,
+        "unresolved_reading": 1487,
+        "held_back_after_review": 27,
+        "unsupported_length_or_shape": 2983,
+        "alternate_with_mainland_form": 344,
+        "unknown_character": 27
+      }
+    },
+    {
+      "section": "math",
+      "dataset": 15443,
+      "title": "國家教育研究院-數學學術名詞",
+      "filename": "naer-math-all.csv",
+      "sha256": "7d87046b66433e4e9331065473b7b1d3f03cddfab4540e3b2315239ad47e802c",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15443",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 17130,
+        "retained": 7056,
+        "unsupported_length_or_shape": 1683,
+        "existing_or_in_batch": 4629,
+        "alternate_with_mainland_form": 2403,
+        "unresolved_reading": 1313,
+        "unknown_character": 25,
+        "held_back_after_review": 21
+      }
+    }
+  ],
+  "excluded_from_release": [
+    "三氧化二铀",
+    "不变线",
+    "亚可比椭圆函数",
+    "亚可比矩阵",
+    "亚可比行列式",
+    "代数积",
+    "低压级",
+    "共轭键",
+    "力矢量",
+    "单收敛",
+    "反射比",
+    "吸引域",
+    "商函数",
+    "奇异级数",
+    "子问题",
+    "实函数",
+    "幂指针",
+    "微分式",
+    "插值结点",
+    "摄影平面",
+    "散磁性",
+    "时间方向",
+    "曲率弦",
+    "极小阶",
+    "正交极",
+    "正函数",
+    "正规积",
+    "测径规",
+    "渐进级数",
+    "游离曲线",
+    "牛角线",
+    "独立实验",
+    "电花隙",
+    "相共振",
+    "矢量法",
+    "离子域",
+    "离子心",
+    "紧致性",
+    "累积频率分布",
+    "耦合电路",
+    "裂纹域",
+    "近晶相",
+    "逆垂趾线",
+    "透射中心",
+    "闭理想",
+    "阿贝耳群",
+    "零壹律",
+    "鬼粒子"
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_academic_math",
+      "words": 7206,
+      "sha256": "8efa474637f07d6391cf3f2a986b7b6074c0a34806f225192e4676e6a1205426",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_academic_physics",
+      "words": 12515,
+      "sha256": "fc26417df9947aed17c586545d366bbde2d4cc397910077c269542fd324d44c8",
+      "weight": 1
+    }
+  ]
+}

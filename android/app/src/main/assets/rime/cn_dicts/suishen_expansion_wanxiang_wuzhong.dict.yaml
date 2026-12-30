@@ -1,0 +1,6008 @@
+# Rime dictionary
+# Source: Wanxiang Pinyin. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_wanxiang_wuzhong
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+丁哥黑鱼	ding ge hei yu	1
+丁氏蕨	ding shi jue	1
+丁香蓼	ding xiang liao	1
+七叶莲酊	qi ye lian ding	1
+七叶薯蓣	qi ye shu yu	1
+七叶龙胆	qi ye long dan	1
+七彩火蜥	qi cai huo xi	1
+万叶麒麟	wan ye qi lin	1
+万寿果树	wan shou guo shu	1
+万年藓	wan nian xian	1
+三叶草形	san ye cao xing	1
+三叶薯蓣	san ye shu yu	1
+三宝木	san bao mu	1
+三尖杉碱	san jian shan jian	1
+三桠苦	san ya ku	1
+三棱草族	san leng cao zu	1
+三毛草	san mao cao	1
+三江藨草	san jiang biao cao	1
+三瘤虫	san liu chong	1
+三脉嵩草	san mai song cao	1
+丘蠊	qiu lian	1
+业平竹	ye ping zhu	1
+丛林素馨	cong lin su xin	1
+丛梗孢	cong geng bao	1
+东亚岩蕨	dong ya yan jue	1
+东俄芹	dong e qin	1
+东北狍	dong bei pao	1
+东北甜茅	dong bei tian mao	1
+东方叶䗛	dong fang ye xiu	1
+东方蜚蠊	dong fang fei lian	1
+东爪草	dong zhao cao	1
+丝叶山芹	si ye shan qin	1
+丝叶嵩草	si ye song cao	1
+丝叶毛茛	si ye mao gen	1
+丝叶芥	si ye jie	1
+丝叶芹	si ye qin	1
+丝叶苔草	si ye tai cao	1
+丝囊霉	si nang mei	1
+丝梗苔草	si geng tai cao	1
+丝梗茜草	si geng qian cao	1
+丝毛草根	si mao cao gen	1
+丝笔石	si bi shi	1
+丝粉藻	si fen zao	1
+丝缨花	si ying hua	1
+丝葵	si kui	1
+丝角亚	si jiao ya	1
+丝雀	si que	1
+丝鲹	si shen	1
+两型豆	liang xing dou	1
+两栖甲	liang qi jia	1
+两节豆	liang jie dou	1
+丫蕊花	ya rui hua	1
+丫蕊苔草	ya rui tai cao	1
+中亚北鲵	zhong ya bei ni	1
+中亚卫矛	zhong ya wei mao	1
+中亚旱蒿	zhong ya han hao	1
+中亚滨藜	zhong ya bin li	1
+中亚秦艽	zhong ya qin jiao	1
+中华仙茅	zhong hua xian mao	1
+中华冬青	zhong hua dong qing	1
+中华叶䗛	zhong hua ye xiu	1
+中华山蓼	zhong hua shan liao	1
+中华栝楼	zhong hua gua lou	1
+中华甜茅	zhong hua tian mao	1
+中华白蛉	zhong hua bai ling	1
+中华笔草	zhong hua bi cao	1
+中华茯蕨	zhong hua fu jue	1
+中华角石	zhong hua jiao shi	1
+中华负蝗	zhong hua fu huang	1
+中国石蒜	zhong guo shi suan	1
+中国繁缕	zhong guo fan lv	1
+中心德	zhong xin de	1
+中爪兽	zhong zhao shou	1
+中腹足	zhong fu zu	1
+中越石韦	zhong yue shi wei	1
+中间叉蕨	zhong jian cha jue	1
+丰花草	feng hua cao	1
+串果藤	chuan guo teng	1
+串珠藻	chuan zhu zao	1
+丹凤白鹭	dan feng bai lu	1
+丽叶薯蓣	li ye shu yu	1
+丽甲	li jia	1
+丽蘑	li mo	1
+丽蟹	li xie	1
+丽鳚	li wei	1
+乌头荠	wu tou ji	1
+乌蛤	wu ha	1
+乐东藤	le dong teng	1
+九星天牛	jiu xing tian niu	1
+乱子草	luan zi cao	1
+乳白石蒜	ru bai shi suan	1
+乳突果	ru tu guo	1
+乳突球	ru tu qiu	1
+乳酸菌君	ru suan jun jun	1
+二条叶甲	er tiao ye jia	1
+云南五加	yun nan wu jia	1
+云南亚菊	yun nan ya ju	1
+云南刺桐	yun nan ci tong	1
+云南升麻	yun nan sheng ma	1
+云南叉蕨	yun nan cha jue	1
+云南堇菜	yun nan jin cai	1
+云南姬蕨	yun nan ji jue	1
+云南实蕨	yun nan shi jue	1
+云南旱蕨	yun nan han jue	1
+云南木鳖	yun nan mu bie	1
+云南杓兰	yun nan biao lan	1
+云南枫杨	yun nan feng yang	1
+云南柊叶	yun nan zhong ye	1
+云南树参	yun nan shu can	1
+云南棘豆	yun nan ji dou	1
+云南橐吾	yun nan tuo wu	1
+云南毛茛	yun nan mao gen	1
+云南溲疏	yun nan sou shu	1
+云南瑞香	yun nan rui xiang	1
+云南紫珠	yun nan zi zhu	1
+云南紫菊	yun nan zi ju	1
+云南紫薇	yun nan zi wei	1
+云南络石	yun nan luo shi	1
+云南耳蕨	yun nan er jue	1
+云南芭蕉	yun nan ba jiao	1
+云南荚蒾	yun nan jia mi	1
+云南莠竹	yun nan you zhu	1
+云南蒲桃	yun nan pu tao	1
+云南蕊木	yun nan rui mu	1
+云南薯蓣	yun nan shu yu	1
+云南贯众	yun nan guan zhong	1
+云南银柴	yun nan yin chai	1
+云南香橼	yun nan xiang yuan	1
+云南马唐	yun nan ma tang	1
+云南马蓝	yun nan ma lan	1
+云南龙竹	yun nan long zhu	1
+云台南星	yun tai nan xing	1
+云叶兰	yun ye lan	1
+云实根	yun shi gen	1
+云桂暗罗	yun gui an luo	1
+云贵牙蕨	yun gui ya jue	1
+云间杜鹃	yun jian du juan	1
+五叶参	wu ye shen	1
+五叶薯蓣	wu ye shu yu	1
+五叶黄精	wu ye huang jing	1
+五叶龙胆	wu ye long dan	1
+五月茶	wu yue cha	1
+五棱藨草	wu leng biao cao	1
+五香鳜鱼	wu xiang gui yu	1
+亚澳苔草	ya ao tai cao	1
+亚球腔菌	ya qiu qiang jun	1
+亚隔孢壳	ya ge bao ke	1
+亚麻藤	ya ma teng	1
+产碱菌	chan jian jun	1
+亨利兜兰	heng li dou lan	1
+京风毛菊	jing feng mao ju	1
+亮叶冬青	liang ye dong qing	1
+亮叶月季	liang ye yue ji	1
+亮叶杨桐	liang ye yang tong	1
+亮叶栒子	liang ye xun zi	1
+亮叶素馨	liang ye su xin	1
+亮叶龙胆	liang ye long dan	1
+亮果苔草	liang guo tai cao	1
+亮毛蕨	liang mao jue	1
+亮绿苔草	liang lv tai cao	1
+亮蛇床	liang she chuang	1
+人字果	ren zi guo	1
+介蕨	jie jue	1
+从江鱼	cong jiang yu	1
+仔榄树	zai lan shu	1
+仙女短鲷	xian nv duan diao	1
+仙女鱼	xian nv yu	1
+仙灵脾片	xian ling pi pian	1
+仙灵脾酒	xian ling pi jiu	1
+仙鲹	xian shen	1
+仲氏苔草	zhong shi tai cao	1
+仿雪鱼	fang xue yu	1
+伊犁绢蒿	yi li juan hao	1
+伊犁花	yi li hua	1
+伊犁贝母	yi li bei mu	1
+伊螨	yi man	1
+伞松	san song	1
+伞花木	san hua mu	1
+伞菌松蕈	san jun song xun	1
+伪毛蚋	wei mao rui	1
+伪泥胡菜	wei ni hu cai	1
+伪针茅	wei zhen mao	1
+伴瓦鲁鱼	ban wa lu yu	1
+伴生苔草	ban sheng tai cao	1
+伸角石	shen jiao shi	1
+似莎苔草	si sha tai cao	1
+佩蜓	pei ting	1
+侏兔	zhu tu	1
+侏甲鲶	zhu jia nian	1
+侏鼠	zhu shu	1
+俅江花楸	qiu jiang hua qiu	1
+俊兽	jun shou	1
+保亭冬青	bao ting dong qing	1
+保亭卫矛	bao ting wei mao	1
+保亭树参	bao ting shu can	1
+保亭琼楠	bao ting qiong nan	1
+保亭耳草	bao ting er cao	1
+保亭花	bao ting hua	1
+保亭鳝藤	bao ting shan teng	1
+倒叶耳蕨	dao ye er jue	1
+倒垂柳	dao chui liu	1
+倒缨木	dao ying mu	1
+倭狐猴	wo hu hou	1
+假六棱菊	jia liu leng ju	1
+假升麻	jia sheng ma	1
+假单孢菌	jia dan bao jun	1
+假卫矛	jia wei mao	1
+假山萝	jia shan luo	1
+假报春	jia bao chun	1
+假斜叶榕	jia xie ye rong	1
+假木豆	jia mu dou	1
+假柳叶菜	jia liu ye cai	1
+假泽兰	jia ze lan	1
+假海桐	jia hai tong	1
+假狼毒	jia lang du	1
+假猫	jia mao	1
+假瘤蕨	jia liu jue	1
+假百合	jia bai he	1
+假矮苔草	jia ai tai cao	1
+假石南	jia shi nan	1
+假胄菊石	jia zhou ju shi	1
+假脉蕨	jia mai jue	1
+假芒萁	jia mang qi	1
+假蓝叶藤	jia lan ye teng	1
+假贝母	jia bei mu	1
+假轮叶	jia lun ye	1
+假野菰	jia ye gu	1
+假铰蚌	jia jiao bang	1
+假韶子	jia shao zi	1
+假马鞭	jia ma bian	1
+假龙胆	jia long dan	1
+偏穗姜	pian sui jiang	1
+偏脉耳草	pian mai er cao	1
+偷蛋龙	tou dan long	1
+元江山柑	yuan jiang shan gan	1
+元江毛蕨	yuan jiang mao jue	1
+元江田菁	yuan jiang tian jing	1
+元江素馨	yuan jiang su xin	1
+光叶党参	guang ye dang shen	1
+光叶白兰	guang ye bai lan	1
+光唇鱼族	guang chun yu zu	1
+光睾	guang gao	1
+光鳃鱼	guang sai yu	1
+克吕杆菌	ke lv gan jun	1
+克察尔	ke cha er	1
+兔儿风	tu er feng	1
+兔唇花	tu chun hua	1
+兖州卷柏	yan zhou juan bai	1
+兜蕊兰	dou rui lan	1
+兜被兰	dou bei lan	1
+全叶山芹	quan ye shan qin	1
+全叶青兰	quan ye qing lan	1
+全叶马兰	quan ye ma lan	1
+全唇兰	quan chun lan	1
+全唇花	quan chun hua	1
+全萼秦艽	quan e qin jiao	1
+全蝎全虫	quan xie quan chong	1
+全蠊	quan lian	1
+八角枫碱	ba jiao feng jian	1
+六叶龙胆	liu ye long dan	1
+六斑九棘	liu ban jiu ji	1
+六眼飞鱼	liu yan fei yu	1
+兰屿桫椤	lan yu suo luo	1
+兰花三七	lan hua san qi	1
+兴凯赤松	xing kai chi song	1
+兴叶荛花	xing ye rao hua	1
+兴安堇菜	xing an jin cai	1
+具芒苔草	ju mang tai cao	1
+兽羽虱	shou yu shi	1
+兽脚亚	shou jiao ya	1
+军配虫	jun pei chong	1
+冠毛草	guan mao cao	1
+冠盖藤	guan gai teng	1
+冬孢子堆	dong bao zi dui	1
+冬尺蠖蛾	dong chi huo e	1
+冬葵叶	dong kui ye	1
+冬葵根	dong kui gen	1
+冬青实	dong qing shi	1
+冬麻豆	dong ma dou	1
+冰岛蓼	bing dao liao	1
+冻原苔草	dong yuan tai cao	1
+凉粉藤	liang fen teng	1
+凋缨菊	diao ying ju	1
+凌霄藤	ling xiao teng	1
+几丁虫	ji ding chong	1
+凤头黍	feng tou shu	1
+凤尾丝兰	feng wei si lan	1
+凤氏彝兰	feng shi yi lan	1
+凸脉球兰	tu mai qiu lan	1
+凸脉耳蕨	tu mai er jue	1
+凹乳芹	ao ru qin	1
+凹叶厚朴	ao ye hou po	1
+凹叶景天	ao ye jing tian	1
+凹叶瑞香	ao ye rui xiang	1
+凹瓣苣苔	ao ban ju tai	1
+凹脉苔草	ao mai tai cao	1
+凹舌兰	ao she lan	1
+分药花	fen yao hua	1
+切叶蚁族	qie ye yi zu	1
+刘氏苔草	liu shi tai cao	1
+刺佳蛛	ci jia zhu	1
+刺叶冬青	ci ye dong qing	1
+刺叶柳	ci ye liu	1
+刺叶树	ci ye shu	1
+刺叶桂樱	ci ye gui ying	1
+刺叶石楠	ci ye shi nan	1
+刺叶耳蕨	ci ye er jue	1
+刺喙苔草	ci hui tai cao	1
+刺壳柯	ci ke ke	1
+刺壳虫	ci ke chong	1
+刺尾飞蜥	ci wei fei xi	1
+刺斗石栎	ci dou shi li	1
+刺木蓼	ci mu liao	1
+刺果卫矛	ci guo wei mao	1
+刺果甘草	ci guo gan cao	1
+刺果苏木	ci guo su mu	1
+刺梨叶	ci li ye	1
+刺梭鱼	ci suo yu	1
+刺椿象	ci chun xiang	1
+刺毛越桔	ci mao yue ju	1
+刺毛黧豆	ci mao li dou	1
+刺猛鱼	ci meng yu	1
+刺獾蛛	ci huan zhu	1
+刺玫蔷薇	ci mei qiang wei	1
+刺环曲蛛	ci huan qu zhu	1
+刺球果	ci qiu guo	1
+刺甲鲶	ci jia nian	1
+刺盖草	ci gai cao	1
+刺秆莎草	ci gan suo cao	1
+刺笔石	ci bi shi	1
+刺罂粟	ci ying su	1
+刺胞类	ci bao lei	1
+刺苞蓟	ci bao ji	1
+刺莲花	ci lian hua	1
+刺虎耳草	ci hu er cao	1
+刺蝽	ci chun	1
+刺螳	ci tang	1
+刺角蜂	ci jiao feng	1
+刺酸模	ci suan mo	1
+刺锚草	ci mao cao	1
+刺隅蛛	ci yu zhu	1
+刺黑珠	ci hei zhu	1
+剑叶冬青	jian ye dong qing	1
+剑叶叉蕨	jian ye cha jue	1
+剑叶暗罗	jian ye an luo	1
+剑叶盾蕨	jian ye dun jue	1
+剑叶莎	jian ye sha	1
+剑吻鲸	jian wen jing	1
+剑眉星	jian mei xing	1
+剑蛏	jian cheng	1
+剑齿	jian chi	1
+剪舌麻雀	jian she ma que	1
+副蝴蝶鱼	fu hu die yu	1
+副鳄	fu e	1
+割舌树	ge she shu	1
+割鸡芒	ge ji mang	1
+包公藤	bao gong teng	1
+包头棘豆	bao tou ji dou	1
+匍匐冰草	pu fu bing cao	1
+匍匐栒子	pu fu xun zi	1
+匍茎嵩草	pu jing song cao	1
+匍茎草	pu jing cao	1
+匍蜚蠊	pu fei lian	1
+匍蠊	pu lian	1
+北刺蕊草	bei ci rui cao	1
+北方黄蜂	bei fang huang feng	1
+北梭鱼	bei suo yu	1
+匙叶草	shi ye cao	1
+匙叶黄杨	shi ye huang yang	1
+匙叶龙胆	shi ye long dan	1
+匙唇兰	shi chun lan	1
+匙羹藤叶	shi geng teng ye	1
+匿鳞苔草	ni lin tai cao	1
+十万错	shi wan cuo	1
+十字苔草	shi zi tai cao	1
+十腕目	shi wan mu	1
+十裂葵	shi lie kui	1
+千里光片	qian li guang pian	1
+千里光蜜	qian li guang mi	1
+千金藤碱	qian jin teng jian	1
+半孔鱼	ban kong yu	1
+半知菌门	ban zhi jun men	1
+半翅鞘	ban chi qiao	1
+半身为鱼	ban shen wei yu	1
+华三芒草	hua san mang cao	1
+华东膜蕨	hua dong mo jue	1
+华南冬青	hua nan dong qing	1
+华南毛蕨	hua nan mao jue	1
+华南皂荚	hua nan zao jia	1
+华南素馨	hua nan su xin	1
+华扁豆	hua bian dou	1
+华箬竹	hua ruo zhu	1
+华裸柱草	hua luo zhu cao	1
+单叶吴萸	dan ye wu yu	1
+单吻鱼	dan wen yu	1
+单孢菌	dan bao jun	1
+南台草蜥	nan tai cao xi	1
+南尖粉蝶	nan jian fen die	1
+南山堇菜	nan shan jin cai	1
+南山花	nan shan hua	1
+南川冬青	nan chuan dong qing	1
+南川苔草	nan chuan tai cao	1
+南洋参	nan yang can	1
+南美裙鱼	nan mei qun yu	1
+南蝠	nan fu	1
+南鼠刺	nan shu ci	1
+博让二氏杆菌	bo rang er shi gan jun	1
+卡氏口腔杆菌	ka shi kou qiang gan jun	1
+卡氏枝孢霉	ka shi zhi bao mei	1
+卡氏甲胄海葵	ka shi jia zhou hai kui	1
+卡氏肺囊虫	ka shi fei nang chong	1
+卡郎苔草	ka lang tai cao	1
+印尼侏鳐	yin ni zhu yao	1
+印尼雀鲷	yin ni que diao	1
+印度橡胶树	yin du xiang jiao shu	1
+卵叶丁香蓼	luan ye ding xiang liao	1
+卵叶女贞	luan ye nv zhen	1
+卵叶盾蕨	luan ye dun jue	1
+卵叶羊蹄甲	luan ye yang ti jia	1
+卵叶辐花	luan ye fu hua	1
+卵叶野丁香	luan ye ye ding xiang	1
+卵叶钓樟	luan ye diao zhang	1
+卵叶青藓	luan ye qing xian	1
+卵孢虫疫霉	luan bao chong yi mei	1
+卵形大咽非鲫	luan xing da yan fei ji	1
+卵果苔草	luan guo tai cao	1
+卵果蕨	luan guo jue	1
+卵果鱼鳞云杉	luan guo yu lin yun shan	1
+卵盘鹤虱	luan pan he shi	1
+卵穗苔草	luan sui tai cao	1
+卵翅蛾	luan chi e	1
+卵翅锯角萤	luan chi ju jiao ying	1
+卵胎生鱼	luan tai sheng yu	1
+卷心莴苣	juan xin wo ju	1
+卷柏垫状卷柏	juan bai dian zhuang juan bai	1
+卷柏藓	juan bai xian	1
+卷毛比雄犬	juan mao bi xiong quan	1
+卷石蝇	juan shi ying	1
+卷萼兜兰	juan e dou lan	1
+厚叶卫矛	hou ye wei mao	1
+厚叶木莲	hou ye mu lian	1
+厚叶杜鹃	hou ye du juan	1
+厚叶栒子	hou ye xun zi	1
+厚叶石楠	hou ye shi nan	1
+厚叶素馨	hou ye su xin	1
+厚叶茶梨	hou ye cha li	1
+厚叶草	hou ye cao	1
+厚叶蕨	hou ye jue	1
+厚叶香草	hou ye xiang cao	1
+厚叶黄耆	hou ye huang qi	1
+厚叶龙胆	hou ye long dan	1
+厚唇大咽非鲫	hou chun da yan fei ji	1
+厚囊蕨纲	hou nang jue gang	1
+厚壁蕨	hou bi jue	1
+厚棱芹	hou leng qin	1
+厚皮树	hou pi shu	1
+厚翅荠	hou chi ji	1
+厚膜树	hou mo shu	1
+厚花球兰	hou hua qiu lan	1
+原仓鼠	yuan cang shu	1
+原口动物超门	yuan kou dong wu chao men	1
+原孢子囊	yuan bao zi nang	1
+原孢子堆	yuan bao zi dui	1
+原康修尔猿	yuan kang xiu er yuan	1
+原拉拉藤	yuan la la teng	1
+原猴亚	yuan hou ya	1
+原生动物门	yuan sheng dong wu men	1
+原甲藻	yuan jia zao	1
+原直翅	yuan zhi chi	1
+原羚	yuan ling	1
+原蜥脚亚目	yuan xi jiao ya mu	1
+原蝠蛾	yuan fu e	1
+原裸子植物	yuan luo zi zhi wu	1
+原裸子植物纲	yuan luo zi zhi wu gang	1
+原足	yuan zu	1
+原鞘亚	yuan qiao ya	1
+叉刺角水蚤	cha ci jiao shui zao	1
+叉叶蓝	cha ye lan	1
+叉唇万代兰	cha chun wan dai lan	1
+叉唇对叶兰	cha chun dui ye lan	1
+叉唇无喙兰	cha chun wu hui lan	1
+叉唇石斛	cha chun shi hu	1
+叉唇虾脊兰	cha chun xia ji lan	1
+叉唇角盘兰	cha chun jiao pan lan	1
+叉唇钗子股	cha chun chai zi gu	1
+叉喙兰	cha hui lan	1
+叉孢苏铁	cha bao su tie	1
+叉宽胸蝇虎	cha kuan xiong ying hu	1
+叉尾王霸鹟	cha wei wang ba weng	1
+叉尾麦氏鲈	cha wei mai shi lu	1
+叉带棉红蝽	cha dai mian hong chun	1
+叉带黄毒蛾	cha dai huang du e	1
+叉序草	cha xu cao	1
+叉斑锉鳞鲀	cha ban cuo lin tun	1
+叉斑鼠狐猴	cha ban shu hu hou	1
+叉枝干星珊瑚	cha zhi gan xing shan hu	1
+叉枝轴孔珊瑚	cha zhi zhou kong shan hu	1
+叉柱兰	cha zhu lan	1
+叉梗茅膏菜	cha geng mao gao cai	1
+叉歧繁缕	cha qi fan lv	1
+叉毛瓦韦蚜	cha mao wa wei ya	1
+叉毛蓬	cha mao peng	1
+叉瓣玉凤兰	cha ban yu feng lan	1
+叉笔石	cha bi shi	1
+叉羽藓	cha yu xian	1
+叉脉寄生藤	cha mai ji sheng teng	1
+叉花草	cha hua cao	1
+叉蕊毛毡苔	cha rui mao zhan tai	1
+叉额水生猛水蚤	cha e shui sheng meng shui zao	1
+叉齿苔草	cha chi tai cao	1
+及达尖犁头鳐	ji da jian li tou yao	1
+双参刺五加	shuang can ci wu jia	1
+双叉小花鳉	shuang cha xiao hua jiang	1
+双叉盘唇鲿	shuang cha pan chun chang	1
+双叉细柄茅	shuang cha xi bing mao	1
+双唇兰	shuang chun lan	1
+双喙耳乌贼	shuang hui er wu zei	1
+双囊齿唇兰	shuang nang chi chun lan	1
+双壁藻	shuang bi zao	1
+双头笔石	shuang tou bi shi	1
+双子素馨	shuang zi su xin	1
+双尾虫	shuang wei chong	1
+双嵴龙	shuang ji long	1
+双带异纹鸟蛤	shuang dai yi wen niao ha	1
+双带弄蝶	shuang dai nong die	1
+双带滑鸟蛤	shuang dai hua niao ha	1
+双房角石	shuang fang jiao shi	1
+双斑筒穴甲	shuang ban tong xue jia	1
+双果荠	shuang guo ji	1
+双枝窗翅叶蝉	shuang zhi chuang chi ye chan	1
+双柏苔草	shuang bai tai cao	1
+双核孢子	shuang he bao zi	1
+双棘龙	shuang ji long	1
+双球菌素	shuang qiu jun su	1
+双盾木	shuang dun mu	1
+双盾木叉丝壳	shuang dun mu cha si ke	1
+双眉藻	shuang mei zao	1
+双神经纲	shuang shen jing gang	1
+双稃草	shuang fu cao	1
+双线斯基法鳉	shuang xian si ji fa jiang	1
+双线鳚	shuang xian wei	1
+双翅单鳍电鳐	shuang chi dan qi dian yao	1
+双翅目瘿	shuang chi mu ying	1
+双翅舞花姜	shuang chi wu hua jiang	1
+双翅虫疠霉	shuang chi chong li mei	1
+双脊荠	shuang ji ji	1
+双色棱皮树蛙	shuang se leng pi shu wa	1
+双色硕黄吉丁	shuang se shuo huang ji ding	1
+双花华蟹甲	shuang hua hua xie jia	1
+双花木	shuang hua mu	1
+双花秋海棠	shuang hua qiu hai tang	1
+双花耳草	shuang hua er cao	1
+双花草	shuang hua cao	1
+双花草珊瑚	shuang hua cao shan hu	1
+双药芒	shuang yao mang	1
+双菱藻	shuang ling zao	1
+双袋兰	shuang dai lan	1
+双足蜥	shuang zu xi	1
+双钩叶	shuang gou ye	1
+双链球菌	shuang lian qiu jun	1
+双锯球胸虎甲	shuang ju qiu xiong hu jia	1
+双鞭毛生物	shuang bian mao sheng wu	1
+双鞭毛虫门	shuang bian mao chong men	1
+双鞭藻	shuang bian zao	1
+双须藻	shuang xu zao	1
+反刍亚	fan chu ya	1
+反刍月形单胞菌	fan chu yue xing dan bao jun	1
+反唇兰	fan chun lan	1
+反嘴鸻	fan zui heng	1
+反瓣石斛	fan ban shi hu	1
+发状念珠藻	fa zhuang nian zhu zao	1
+发状霞水母	fa zhuang xia shui mu	1
+发秆嵩草	fa gan song cao	1
+发秆苔草	fa gan tai cao	1
+发网菌	fa wang jun	1
+变叶寨线	bian ye zhai xian	1
+变叶海棠	bian ye hai tang	1
+变叶胡椒	bian ye hu jiao	1
+变叶葡萄	bian ye pu tao	1
+变异链球菌	bian yi lian qiu jun	1
+变形甲藻目	bian xing jia zao mu	1
+变色络石	bian se luo shi	1
+叠唇玺螺蛳	die chun xi luo si	1
+叠片羊蹄甲	die pian yang ti jia	1
+叠珠树	die zhu shu	1
+叠鞘兰	die qiao lan	1
+古代大懒兽	gu dai da lan shou	1
+古爪哇穿山甲	gu zhao wa chuan shan jia	1
+古猴	gu hou	1
+古盘虫亚目	gu pan chong ya mu	1
+古网翅总目	gu wang chi zong mu	1
+古老丹麦向导犬	gu lao dan mai xiang dao quan	1
+古老英国牧羊犬	gu lao ying guo mu yang quan	1
+古脚亚	gu jiao ya	1
+古腹足	gu fu zu	1
+古虫动物亚门	gu chong dong wu ya men	1
+古蝠蛾	gu fu e	1
+古鲸亚	gu jing ya	1
+叩头虫下目	kou tou chong xia mu	1
+叩甲	kou jia	1
+可丽牧羊犬	ke li mu yang quan	1
+可可球二孢菌	ke ke qiu er bao jun	1
+可因氏月橘	ke yin shi yue ju	1
+可爱的海豹	ke ai de hai bao	1
+可食用昆虫	ke shi yong kun chong	1
+可食用蜗牛	ke shi yong wo niu	1
+台东荚蒾	tai dong jia mi	1
+台岩紫菀	tai yan zi wan	1
+台茶十二号	tai cha shi er hao	1
+台钱草	tai qian cao	1
+台鳅	tai qiu	1
+史氏中喙鲸	shi shi zhong hui jing	1
+叶下珠片	ye xia zhu pian	1
+叶啮虫	ye nie chong	1
+叶缘焦枯病菌	ye yuan jiao ku bing jun	1
+叶花景天	ye hua jing tian	1
+叶苞紫菀	ye bao zi wan	1
+叶苣苔	ye ju tai	1
+叶菊石亚目	ye ju shi ya mu	1
+叶萼龙胆	ye e long dan	1
+叶鲈	ye lu	1
+合叶苔	he ye tai	1
+合头草	he tou cao	1
+合头菊	he tou ju	1
+合子草	he zi cao	1
+合柱兰	he zhu lan	1
+合萼兰	he e lan	1
+合趾猿	he zhi yuan	1
+合鳃鱼亚目	he sai yu ya mu	1
+吉帕口孵非鲫	ji pa kou fu fei ji	1
+吉氏叉鼻鲀	ji shi cha bi tun	1
+吉氏澳岩鲿	ji shi ao yan chang	1
+吉氏颤螺菌	ji shi chan luo jun	1
+吉氏鱼	ji shi yu	1
+吉氏鱼鿕	ji shi yu dan	1
+吉纳岩非鲫	ji na yan fei ji	1
+吉里口孵非鲫	ji li kou fu fei ji	1
+吉隆野丁香	ji long ye ding xiang	1
+同翅亚	tong chi ya	1
+后鞭毛生物	hou bian mao sheng wu	1
+吐鲁番沙虎	tu lu fan sha hu	1
+吸蜜蜂鸟族	xi mi feng niao zu	1
+吻兰	wen lan	1
+吻鳗	wen man	1
+周氏闭壳龟	zhou shi bi ke gui	1
+周鞭毛菌	zhou bian mao jun	1
+和社叉柱兰	he she cha zhu lan	1
+和蔼巴非蛤	he ai ba fei ha	1
+品他螺旋体	pin ta luo xuan ti	1
+哈氏锦鱼	ha shi jin yu	1
+哈萨克鲎虫目	ha sa ke hou chong mu	1
+哈贝尔虫目	ha bei er chong mu	1
+响盒子	xiang he zi	1
+唇形类植物	chun xing lei zhi wu	1
+唐古特乌头	tang gu te wu tou	1
+唐古特莨菪	tang gu te lang dang	1
+唐古特铁线莲	tang gu te tie xian lian	1
+唐古特青兰	tang gu te qing lan	1
+唐松叶弓翅芹	tang song ye gong chi qin	1
+唐棣属植物	tang di shu zhi wu	1
+唐菖蒲伯克氏菌	tang chang pu bo ke shi jun	1
+唐进苔草	tang jin tai cao	1
+啮螽	nie zhong	1
+喇扎萨	la zha sa	1
+喉毛花	hou mao hua	1
+喉盘鱼	hou pan yu	1
+喉盘鱼亚目	hou pan yu ya mu	1
+喉褶蜥	hou zhe xi	1
+喙核桃	hui he tao	1
+喙花姜	hui hua jiang	1
+喜冬草	xi dong cao	1
+喜山短翅鸫	xi shan duan chi dong	1
+喜湿螺总目	xi shi luo zong mu	1
+喜玛拉雅棕熊	xi ma la ya zong xiong	1
+喜穴大咽非鲫	xi xue da yan fei ji	1
+喜花草	xi hua cao	1
+喜荫草	xi yin cao	1
+喜雨草	xi yu cao	1
+喜马拉雅岩梅	xi ma la ya yan mei	1
+喜马拉雅棕熊	xi ma la ya zong xiong	1
+喜马拉雅雪松	xi ma la ya xue song	1
+嗜卤细菌	shi lu xi jun	1
+嗜水气单胞菌	shi shui qi dan bao jun	1
+嗜温细菌	shi wen xi jun	1
+嗜热性放线菌	shi re xing fang xian jun	1
+嗜碘阿米巴	shi dian a mi ba	1
+嗜高渗菌	shi gao shen jun	1
+嘉德丽亚兰	jia de li ya lan	1
+嘉德丽雅兰	jia de li ya lan	1
+噬几丁质菌目	shi ji ding zhi jun mu	1
+噬几丁质菌纲	shi ji ding zhi jun gang	1
+囊托羊蹄甲	nang tuo yang ti jia	1
+囊果碱蓬	nang guo jian peng	1
+囊果苔草	nang guo tai cao	1
+囊泡虫总门	nang pao chong zong men	1
+囊瓣木	nang ban mu	1
+囊稃竹	nang fu zhu	1
+囊舌兰	nang she lan	1
+囊菌地衣	nang jun di yi	1
+囊轴霉	nang zhou mei	1
+囊颖草	nang ying cao	1
+囊鳃鳗亚目	nang sai man ya mu	1
+四叶景天	si ye jing tian	1
+四叶金	si ye jin	1
+四叶龙胆	si ye long dan	1
+四季杜鹃	si ji du juan	1
+四川大金钱草	si chuan da jin qian cao	1
+四川短翅蝗莺	si chuan duan chi huang ying	1
+四旬期玫瑰	si xun qi mei gui	1
+四棱杆蒿	si leng gan hao	1
+四棱麻	si leng ma	1
+四楞筋骨草	si leng jin gu cao	1
+四点大咽非鲫	si dian da yan fei ji	1
+四眼斑水龟	si yan ban shui gui	1
+四籽野豌豆	si zi ye wan dou	1
+四纹长角石蛾	si wen chang jiao shi e	1
+四色篷锥海葵	si se peng zhui hai kui	1
+四趾岩象鼩	si zhi yan xiang qu	1
+四轮香	si lun xiang	1
+回欢草	hui huan cao	1
+回游性鱼	hui you xing yu	1
+团扇荠	tuan shan ji	1
+团扇藻	tuan shan zao	1
+团穗苔草	tuan sui tai cao	1
+固沙草	gu sha cao	1
+圆口铜鱼	yuan kou tong yu	1
+圆叶乌桕	yuan ye wu jiu	1
+圆叶刺轴榈	yuan ye ci zhou lv	1
+圆叶土丁桂	yuan ye tu ding gui	1
+圆叶堇菜	yuan ye jin cai	1
+圆叶报春	yuan ye bao chun	1
+圆叶景天	yuan ye jing tian	1
+圆叶杜鹃	yuan ye du juan	1
+圆叶椒草	yuan ye jiao cao	1
+圆叶樱桃	yuan ye ying tao	1
+圆叶牵牛	yuan ye qian niu	1
+圆叶绣球	yuan ye xiu qiu	1
+圆叶舞草	yuan ye wu cao	1
+圆叶菝葜	yuan ye ba qia	1
+圆叶薄荷	yuan ye bo he	1
+圆叶锦葵	yuan ye jin kui	1
+圆叶鼠李	yuan ye shu li	1
+圆囊苔草	yuan nang tai cao	1
+圆基木藜芦	yuan ji mu li lu	1
+圆基火麻树	yuan ji huo ma shu	1
+圆基长鬃蓼	yuan ji chang zong liao	1
+圆头杜鹃	yuan tou du juan	1
+圆尾兔袋鼠	yuan wei tu dai shu	1
+圆尾结耙非鲫	yuan wei jie ba fei ji	1
+圆形糠秕孢子菌	yuan xing kang bi bao zi jun	1
+圆形线虫	yuan xing xian chong	1
+圆果堇菜	yuan guo jin cai	1
+圆果花楸	yuan guo hua qiu	1
+圆柱叶鸟舌兰	yuan zhu ye niao she lan	1
+圆片耳蕨	yuan pian er jue	1
+圆球雀鱼	yuan qiu que yu	1
+圆盘玉	yuan pan yu	1
+圆穗苔草	yuan sui tai cao	1
+圆翅秋海棠	yuan chi qiu hai tang	1
+圆耳紫菀	yuan er zi wan	1
+圆腹奇非鲫	yuan fu qi fei ji	1
+圆花蚤	yuan hua zao	1
+圆苞紫菀	yuan bao zi wan	1
+圆萼繁缕	yuan e fan lv	1
+圆萼龙胆	yuan e long dan	1
+圆锥少穗竹	yuan zhui shao sui zhu	1
+圆锥山蚂蝗	yuan zhui shan ma huang	1
+圆锥果雪胆	yuan zhui guo xue dan	1
+圆锥花座球	yuan zhui hua zuo qiu	1
+圆锥花薯蓣	yuan zhui hua shu yu	1
+圆锥花远志	yuan zhui hua yuan zhi	1
+圆锥苘麻	yuan zhui qing ma	1
+圆锥茎阿魏	yuan zhui jing a wei	1
+圆锥荛花	yuan zhui rao hua	1
+圆顶蒲桃	yuan ding pu tao	1
+圆飞虱	yuan fei shi	1
+圆鳐	yuan yao	1
+圆齿刺蕨	yuan chi ci jue	1
+圆齿垫柳	yuan chi dian liu	1
+圆齿瓦韦	yuan chi wa wei	1
+圆齿荆芥	yuan chi jing jie	1
+圈杆菌素	quan gan jun su	1
+土拉弗朗西斯菌	tu la fu lang xi si jun	1
+土瓜狼毒	tu gua lang du	1
+土白蚁	tu bai yi	1
+土茵陈阴行草	tu yin chen yin xing cao	1
+土荆皮金钱松	tu jing pi jin qian song	1
+土荆芥油	tu jing jie you	1
+土鳖虫冀地鳖	tu bie chong ji di bie	1
+土鳖虫地鳖虫	tu bie chong di bie chong	1
+土黄芪	tu huang qi	1
+土黄鼹形田鼠	tu huang yan xing tian shu	1
+圣彼得鱼	sheng bi de yu	1
+地丁树	di ding shu	1
+地上芽植物	di shang ya zhi wu	1
+地下芽植物	di xia ya zhi wu	1
+地中海僧海豹	di zhong hai seng hai bao	1
+地中海柏木	di zhong hai bai mu	1
+地耳草田基黄	di er cao tian ji huang	1
+地蜘科新纪录种	di zhi ke xin ji lu zhong	1
+地衣植物门	di yi zhi wu men	1
+地衣芽胞	di yi ya bao	1
+地被石竹	di bei shi zhu	1
+地锦草片	di jin cao pian	1
+地黄花粥	di huang hua zhou	1
+坎培尔仓鼠	kan pei er cang shu	1
+坎德尔的海兔	kan de er de hai tu	1
+坎贝尔毛足鼠	kan bei er mao zu shu	1
+坏乳链球菌	huai ru lian qiu jun	1
+坏死梭杆菌	huai si suo gan jun	1
+块茎地下芽植物	kuai jing di xia ya zhi wu	1
+块茎芹	kuai jing qin	1
+坚叶毛蕨	jian ye mao jue	1
+坚喙苔草	jian hui tai cao	1
+坚轴草	jian zhou cao	1
+坛花兰	tan hua lan	1
+坡柳	po liu	1
+坡油甘	po you gan	1
+垂叶黄精	chui ye huang jing	1
+垂果苔草	chui guo tai cao	1
+垂枝大叶早樱	chui zhi da ye zao ying	1
+垂枝祁连圆柏	chui zhi qi lian yuan bai	1
+垂盆草片	chui pen cao pian	1
+垂盆草苷	chui pen cao gan	1
+垂穗石松	chui sui shi song	1
+垂穗苔草	chui sui tai cao	1
+垂穗莎草	chui sui suo cao	1
+垂笑君子兰	chui xiao jun zi lan	1
+型大肠杆菌	xing da chang gan jun	1
+垦丁沟眼介	ken ding gou yan jie	1
+垦丁爪哇介	ken ding zhao wa jie	1
+垫刃	dian ren	1
+垫状点地梅	dian zhuang dian di mei	1
+垫紫草	dian zi cao	1
+埃及电鳐	ai ji dian yao	1
+埃尔托弧菌	ai er tuo hu jun	1
+基因剔除鼠	ji yin ti chu shu	1
+基因改造鼠	ji yin gai zao shu	1
+基坦宗谷鳉	ji tan zong gu jiang	1
+基粒类囊体	ji li lei nang ti	1
+堆心菊素	dui xin ju su	1
+堆集噬虫霉	dui ji shi chong mei	1
+堇叶报春	jin ye bao chun	1
+堇叶芥	jin ye jie	1
+堇舌紫菀	jin she zi wan	1
+堪萨斯分枝杆菌	kan sa si fen zhi gan jun	1
+塞子木	sai zi mu	1
+增城挂绿荔枝	zeng cheng gua lv li zhi	1
+墨吉对虾	mo ji dui xia	1
+墨脱省藤	mo tuo sheng teng	1
+墨脱苔草	mo tuo tai cao	1
+壁虎亚	bi hu ya	1
+壁虎的尾巴	bi hu de wei ba	1
+壮丽细尾鹩莺	zhuang li xi wei liao ying	1
+壮裙鱼	zhuang qun yu	1
+壳状虫瘴霉	ke zhuang chong zhang mei	1
+壳菜果	qiao cai guo	1
+壶花荚蒾	hu hua jia mi	1
+壶菌亚界	hu jun ya jie	1
+复伞形花序	fu san xing hua xu	1
+复序苔草	fu xu tai cao	1
+复线铠甲虾	fu xian kai jia xia	1
+复羽叶栾树	fu yu ye luan shu	1
+复芒菊	fu mang ju	1
+夏帕裙鱼	xia pa qun yu	1
+夏河嵩草	xia he song cao	1
+夏河缬草	xia he xie cao	1
+夏须草	xia xu cao	1
+外肛动物门	wai gang dong wu men	1
+多丝叉丝壳	duo si cha si ke	1
+多丝鲚	duo si ji	1
+多刺仙人掌	duo ci xian ren zhang	1
+多刺仿刺铠虾	duo ci fang ci kai xia	1
+多刺似美花介	duo ci si mei hua jie	1
+多刺卷尾豪猪	duo ci juan wei hao zhu	1
+多刺可哥鲉	duo ci ke ge you	1
+多刺外剑水蚤	duo ci wai jian shui zao	1
+多刺天门冬	duo ci tian men dong	1
+多刺山刺玫	duo ci shan ci mei	1
+多刺山黄皮	duo ci shan huang pi	1
+多刺海菊蛤	duo ci hai ju ha	1
+多刺疣微菌	duo ci you wei jun	1
+多刺秀体溞	duo ci xiu ti sao	1
+多刺秀体蚤	duo ci xiu ti zao	1
+多刺粗毛蚤	duo ci cu mao zao	1
+多刺绿绒蒿	duo ci lv rong hao	1
+多刺耳孔蜈蚣	duo ci er kong wu gong	1
+多刺腔吻鳕	duo ci qiang wen xue	1
+多刺裸腹蚤	duo ci luo fu zao	1
+多刺锦鸡儿	duo ci jin ji er	1
+多刺鳂	duo ci wei	1
+多刺鳐	duo ci yao	1
+多叉鞭冠𩽾𩾌	duo cha bian guan an kang	1
+多头绒泡菌	duo tou rong pao jun	1
+多孔椎龙类	duo kong chui long lei	1
+多孔菌酸	duo kong jun suan	1
+多孔袋鼠介	duo kong dai shu jie	1
+多年生水稻	duo nian sheng shui dao	1
+多序岩黄耆	duo xu yan huang qi	1
+多序岩黄芪	duo xu yan huang qi	1
+多彩鳅	duo cai qiu	1
+多斑异纹鸟蛤	duo ban yi wen niao ha	1
+多斑斯基法鳉	duo ban si ji fa jiang	1
+多斑鳚	duo ban wei	1
+多果满江红	duo guo man jiang hong	1
+多果烟斗柯	duo guo yan dou ke	1
+多枝假鳃鳉	duo zhi jia sai jiang	1
+多枝婆婆纳	duo zhi po po na	1
+多枝玉山竹	duo zhi yu shan zhu	1
+多枝紫金牛	duo zhi zi jin niu	1
+多枝草合欢	duo zhi cao he huan	1
+多枝雾水葛	duo zhi wu shui ge	1
+多枝马先蒿	duo zhi ma xian hao	1
+多枝黑桫椤	duo zhi hei suo luo	1
+多棘尖牙鲈	duo ji jian ya lu	1
+多棘拟线鲈	duo ji ni xian lu	1
+多棘海盘车	duo ji hai pan che	1
+多棘深海鳐	duo ji shen hai yao	1
+多棘裂江珧	duo ji lie jiang yao	1
+多毛假水苏	duo mao jia shui su	1
+多毛假虾蛄	duo mao jia xia gu	1
+多毛华蜗牛	duo mao hua wo niu	1
+多毛叶薯蓣	duo mao ye shu yu	1
+多毛少穗竹	duo mao shao sui zhu	1
+多毛茜草树	duo mao qian cao shu	1
+多毛荆棘介	duo mao jing ji jie	1
+多毛蛙	duo mao wa	1
+多毛西风芹	duo mao xi feng qin	1
+多毛铃子香	duo mao ling zi xiang	1
+多毛鱼形介	duo mao yu xing jie	1
+多涡蛱蝶	duo wo jia die	1
+多疣偏蒴藓	duo you pian shuo xian	1
+多疣凤尾藓	duo you feng wei xian	1
+多疣海天牛	duo you hai tian niu	1
+多疣狭口蛙	duo you xia kou wa	1
+多疣猪屎豆	duo you zhu shi dou	1
+多瘤齿兽目	duo liu chi shou mu	1
+多瘤齿兽类	duo liu chi shou lei	1
+多穗姜	duo sui jiang	1
+多穗石松	duo sui shi song	1
+多纹泥炭藓	duo wen ni tan xian	1
+多纹花花介	duo wen hua hua jie	1
+多纹颌须𬶋	duo wen he xu ju	1
+多脉七叶树	duo mai qi ye shu	1
+多脉守宫木	duo mai shou gong mu	1
+多脉寄生藤	duo mai ji sheng teng	1
+多脉早熟禾	duo mai zao shu he	1
+多脉普洱茶	duo mai pu er cha	1
+多脉柳叶菜	duo mai liu ye cai	1
+多脉榕	duo mai rong	1
+多脉水东哥	duo mai shui dong ge	1
+多脉瓜馥木	duo mai gua fu mu	1
+多脉紫云菜	duo mai zi yun cai	1
+多脉紫金牛	duo mai zi jin niu	1
+多脉茜草	duo mai qian cao	1
+多脉藤山柳	duo mai teng shan liu	1
+多脉铁木	duo mai tie mu	1
+多脉高山桦	duo mai gao shan hua	1
+多脉鹅掌柴	duo mai e zhang chai	1
+多脉鹅耳枥	duo mai e er li	1
+多脉黑桫椤	duo mai hei suo luo	1
+多节墨角兰	duo jie mo jiao lan	1
+多节早熟禾	duo jie zao shu he	1
+多花五月茶	duo hua wu yue cha	1
+多花克拉莎	duo hua ke la sha	1
+多花剑叶莎	duo hua jian ye sha	1
+多花勾儿茶	duo hua gou er cha	1
+多花地宝兰	duo hua di bao lan	1
+多花小垫柳	duo hua xiao dian liu	1
+多花山壳骨	duo hua shan ke gu	1
+多花山蚂蝗	duo hua shan ma huang	1
+多花桉	duo hua an	1
+多花梣	duo hua chen	1
+多花楔翅藤	duo hua xie chi teng	1
+多花白头树	duo hua bai tou shu	1
+多花盾翅藤	duo hua dun chi teng	1
+多花茜草	duo hua qian cao	1
+多花蓬莱葛	duo hua peng lai ge	1
+多花距药姜	duo hua ju yao jiang	1
+多花附地菜	duo hua fu di cai	1
+多花青蛇藤	duo hua qing she teng	1
+多花马鞍树	duo hua ma an shu	1
+多茎委陵菜	duo jing wei ling cai	1
+多茎獐牙菜	duo jing zhang ya cai	1
+多茎野豌豆	duo jing ye wan dou	1
+多茎鼠曲舅	duo jing shu qu jiu	1
+多辐鳠	duo fu hu	1
+多齿任氏鳉	duo chi ren shi jiang	1
+多齿吊石苣苔	duo chi diao shi ju tai	1
+多齿异非鲫	duo chi yi fei ji	1
+多齿微柱麻	duo chi wei zhu ma	1
+多齿悬钩子	duo chi xuan gou zi	1
+多齿新米虾	duo chi xin mi xia	1
+多齿歧须𬶏	duo chi qi xu wei	1
+多齿猕猴桃	duo chi mi hou tao	1
+多齿瘦猛水蚤	duo chi shou meng shui zao	1
+多齿盘唇鲿	duo chi pan chun chang	1
+多齿红山茶	duo chi hong shan cha	1
+多齿钝齿冬青	duo chi dun chi dong qing	1
+多齿马先蒿	duo chi ma xian hao	1
+夜花藤	ye hua teng	1
+夜蛾虫疠霉	ye e chong li mei	1
+大一枝箭	da yi zhi jian	1
+大侧柏	da ce bai	1
+大别山冬青	da bie shan dong qing	1
+大刺儿菜	da ci er cai	1
+大卫长阎甲	da wei chang yan jia	1
+大叶冬青	da ye dong qing	1
+大叶吊兰	da ye diao lan	1
+大叶慈	da ye ci	1
+大叶报春	da ye bao chun	1
+大叶木槿	da ye mu jin	1
+大叶杜鹃	da ye du juan	1
+大叶杨桐	da ye yang tong	1
+大叶油草	da ye you cao	1
+大叶灰木	da ye hui mu	1
+大叶相思	da ye xiang si	1
+大叶筇竹	da ye qiong zhu	1
+大叶素馨	da ye su xin	1
+大叶肺炎	da ye fei yan	1
+大叶芥菜	da ye jie cai	1
+大叶薄荷	da ye bo he	1
+大叶黄芩	da ye huang qin	1
+大唇鳉	da chun jiang	1
+大嘴鸦	da zui ya	1
+大嘴鹭	da zui lu	1
+大囊岩蕨	da nang yan jue	1
+大型浮游生物	da xing fu you sheng wu	1
+大头槐龇甲	da tou huai zi jia	1
+大头蟋蟀	da tou xi shuai	1
+大山樱花	da shan ying hua	1
+大山蝠	da shan fu	1
+大岩桐花	da yan tong hua	1
+大弹涂鱼	da dan tu yu	1
+大戟族	da ji zu	1
+大托叶云实	da tuo ye yun shi	1
+大明竹	da ming zhu	1
+大杓蛤	da biao ha	1
+大果假水晶兰	da guo jia shui jing lan	1
+大果山楂	da guo shan zha	1
+大果青扦	da guo qing qian	1
+大株红景天	da zhu hong jing tian	1
+大桫椤	da suo luo	1
+大棕鸫	da zong dong	1
+大沿阶草	da yan jie cao	1
+大泉鳉	da quan jiang	1
+大焰藓	da yan xian	1
+大熊猫博博	da xiong mao bo bo	1
+大熊猫花花	da xiong mao hua hua	1
+大球藻	da qiu zao	1
+大理弓鱼	da li gong yu	1
+大理石纹螯虾	da li shi wen ao xia	1
+大琵鹭	da pi lu	1
+大田鹬	da tian yu	1
+大白藤	da bai teng	1
+大白蚁	da bai yi	1
+大白鼬	da bai you	1
+大皱蝽	da zhou chun	1
+大看麦娘	da kan mai niang	1
+大眼牛鱼	da yan niu yu	1
+大眼鲮	da yan ling	1
+大眼鲿	da yan chang	1
+大眼鳐	da yan yao	1
+大眼鳓	da yan le	1
+大眼鳜	da yan gui	1
+大眼鳠	da yan hu	1
+大神仙鱼	da shen xian yu	1
+大箭叶蓼	da jian ye liao	1
+大翼手亚目	da yi shou ya mu	1
+大肠埃希氏杆菌	da chang ai xi shi gan jun	1
+大胸鳉	da xiong jiang	1
+大臭鼩	da chou qu	1
+大节竹	da jie zhu	1
+大花万代兰	da hua wan dai lan	1
+大花假虎刺	da hua jia hu ci	1
+大花叉柱兰	da hua cha zhu lan	1
+大花可可树	da hua ke ke shu	1
+大花君子兰	da hua jun zi lan	1
+大花嵩草	da hua song cao	1
+大花捕虫堇	da hua bu chong jin	1
+大花无柱兰	da hua wu zhu lan	1
+大花白木香	da hua bai mu xiang	1
+大花红山茶	da hua hong shan cha	1
+大花薄叶铁线莲	da hua bao ye tie xian lian	1
+大花蚤	da hua zao	1
+大花蛇鞭柱	da hua she bian zhu	1
+大花铃兰	da hua ling lan	1
+大花韭	da hua jiu	1
+大花香水月季	da hua xiang shui yue ji	1
+大花马齿苋	da hua ma chi xian	1
+大花鸟巢兰	da hua niao chao lan	1
+大花鸽	da hua ge	1
+大花𬟁草	da hua yi cao	1
+大苞柳	da bao liu	1
+大苞石竹	da bao shi zhu	1
+大苞茶	da bao cha	1
+大苞蓝	da bao lan	1
+大茶藤	da cha teng	1
+大蓝蛛	da lan zhu	1
+大蔓樱草	da man ying cao	1
+大蛸	da shao	1
+大蝎子草	da xie zi cao	1
+大角山羊	da jiao shan yang	1
+大豆象	da dou xiang	1
+大金发藓	da jin fa xian	1
+大青叶子	da qing ye zi	1
+大青藤	da qing teng	1
+大须鲸	da xu jing	1
+大马鲹	da ma shen	1
+大鱼藤树	da yu teng shu	1
+大鲤子鱼	da li zi yu	1
+大鳍鳓	da qi le	1
+大鳞鲉	da lin you	1
+大鳞鲴	da lin gu	1
+大鳞鳉	da lin jiang	1
+大鹰鹃	da ying juan	1
+大麦马铃薯病毒	da mai ma ling shu bing du	1
+大黾蝽	da min chun	1
+大齿唇柱苣苔	da chi chun zhu ju tai	1
+大齿槭	da chi qi	1
+天山圆柏	tian shan yuan bai	1
+天山岩参	tian shan yan shen	1
+天目木姜子	tian mu mu jiang zi	1
+天空蓝魔虾	tian kong lan mo xia	1
+天行长臂猿	tian xing chang bi yuan	1
+天轮柱	tian lun zhu	1
+天锦章	tian jin zhang	1
+天麻蜜环菌	tian ma mi huan jun	1
+太平洋丽龟	tai ping yang li gui	1
+太平洋海荨麻	tai ping yang hai qian ma	1
+太平洋潜泥蛤	tai ping yang qian ni ha	1
+太平洋玳瑁	tai ping yang dai mao	1
+太平洋甲蠊	tai ping yang jia lian	1
+太平洋鲍曼氏菌	tai ping yang bao man shi jun	1
+太平洋鳗鳞鳕	tai ping yang man lin xue	1
+太湖白鱼	tai hu bai yu	1
+太田溪树蛙	tai tian xi shu wa	1
+太白乌头	tai bai wu tou	1
+太白山蒿	tai bai shan hao	1
+太白溲疏	tai bai sou shu	1
+太白花楸	tai bai hua qiu	1
+太行花	tai hang hua	1
+太行菊	tai hang ju	1
+太阳女神螺纲	tai yang nv shen luo gang	1
+太鲁阁栎	tai lu ge li	1
+头嘴苣	tou zui ju	1
+头甲鱼	tou jia yu	1
+头甲鱼亚纲	tou jia yu ya gang	1
+头穗莎草	tou sui suo cao	1
+头穗藨草	tou sui biao cao	1
+头索动物亚门	tou suo dong wu ya men	1
+头索动物门	tou suo dong wu men	1
+头花黄杨	tou hua huang yang	1
+奉化芋艿头	feng hua yu nai tou	1
+契安尼娜牛	qi an ni na niu	1
+套叶兰	tao ye lan	1
+套式病毒目	tao shi bing du mu	1
+套鞘苔草	tao qiao tai cao	1
+奥曼森线虫	ao man sen xian chong	1
+奶母草	nai mu cao	1
+好氧性生物	hao yang xing sheng wu	1
+始比目鱼	shi bi mu yu	1
+始龙鱼	shi long yu	1
+姜味草	jiang wei cao	1
+姣丽球	jiao li qiu	1
+姬石蛾	ji shi e	1
+姬红小松	ji hong xiao song	1
+姬缘蝽	ji yuan chun	1
+姬龙舌兰	ji long she lan	1
+威氏尖鞘叩甲	wei shi jian qiao kou jia	1
+娃儿藤	wa er teng	1
+婆罗洲云豹	po luo zhou yun bao	1
+婆罗洲猩猩	po luo zhou xing xing	1
+婆罗洲的鲶鱼	po luo zhou de nian yu	1
+婆罗门皂荚	po luo men zao jia	1
+子囊下层	zi nang xia ceng	1
+子囊菌亚门	zi nang jun ya men	1
+子囊顶孔	zi nang ding kong	1
+孔头舌虫目	kong tou she chong mu	1
+孔岩草	kong yan cao	1
+孔库雷非鲫	kong ku lei fei ji	1
+孔蟾鱼	kong chan yu	1
+孔锯鳞鱼	kong ju lin yu	1
+孔雀藓	kong que xian	1
+孔颖草	kong ying cao	1
+孢囊孢子	bao nang bao zi	1
+孢囊柄	bao nang bing	1
+季庄苔草	ji zhuang tai cao	1
+孤鸫	gu dong	1
+孩儿草	hai er cao	1
+孪叶羊蹄甲	luan ye yang ti jia	1
+安旱苋	an han xian	1
+安氏坑鱼	an shi keng yu	1
+安达刀锹甲	an da dao qiao jia	1
+安龙景天	an long jing tian	1
+安龙花	an long hua	1
+完全变态类	wan quan bian tai lei	1
+宜兰小鳖甲蜗牛	yi lan xiao bie jia wo niu	1
+宜昌木姜子	yi chang mu jiang zi	1
+宜昌苔草	yi chang tai cao	1
+宝兴报春	bao xing bao chun	1
+宝兴杜鹃	bao xing du juan	1
+宝兴百合	bao xing bai he	1
+宝兴苔草	bao xing tai cao	1
+宝石鲈	bao shi lu	1
+宫粉羊蹄甲	gong fen yang ti jia	1
+宽叶十万错	kuan ye shi wan cuo	1
+宽叶啉	kuan ye lin	1
+宽叶岩黄耆	kuan ye yan huang qi	1
+宽叶景天	kuan ye jing tian	1
+宽叶红门兰	kuan ye hong men lan	1
+宽叶费菜	kuan ye fei cai	1
+宽叶金鱼藻	kuan ye jin yu zao	1
+宽叶香蒲	kuan ye xiang pu	1
+宽叶黄耆	kuan ye huang qi	1
+宽吻凯门鳄	kuan wen kai men e	1
+宽尾獴	kuan wei meng	1
+宽纹北箭蜓	kuan wen bei jian ting	1
+宽翅弯蕊芥	kuan chi wan rui jie	1
+宽翅水玉簪	kuan chi shui yu zan	1
+宽肩黾	kuan jian min	1
+宽背虫亚目	kuan bei chong ya mu	1
+宽钳铠甲虾	kuan qian kai jia xia	1
+宽阔水拟小鲵	kuan kuo shui ni xiao ni	1
+宽鳞苔草	kuan lin tai cao	1
+宿苞兰	su bao lan	1
+宿苞豆	su bao dou	1
+宿萼木	su e mu	1
+寄树兰	ji shu lan	1
+寄生原生动物	ji sheng yuan sheng dong wu	1
+密丛苔草	mi cong tai cao	1
+密叶堇菜	mi ye jin cai	1
+密叶紫菀	mi ye zi wan	1
+密叶飞蓬	mi ye fei peng	1
+密毛苔草	mi mao tai cao	1
+密生苔草	mi sheng tai cao	1
+密穗苔草	mi sui tai cao	1
+密穗莎草	mi sui suo cao	1
+密脉木	mi mai mu	1
+密花兰	mi hua lan	1
+密花树	mi hua shu	1
+密花羊蹄甲	mi hua yang ti jia	1
+密花苎麻	mi hua zhu ma	1
+密花苔草	mi hua tai cao	1
+密褶红菇	mi zhe hong gu	1
+寒原荠	han yuan ji	1
+寒水鱼	han shui yu	1
+察隅遍地金	cha yu bian di jin	1
+寡毛菊	gua mao ju	1
+寡鳞飘鱼	gua lin piao yu	1
+对叶兰	dui ye lan	1
+对叶四块瓦	dui ye si kuai wa	1
+对叶大戟	dui ye da ji	1
+对叶红景天	dui ye hong jing tian	1
+对叶车前	dui ye che qian	1
+对称始海星介	dui chen shi hai xing jie	1
+寻常海绵纲	xun chang hai mian gang	1
+寻甸白鱼	xun dian bai yu	1
+射肋珠母贝	she lei zhu mu bei	1
+将装鱼	jiang zhuang yu	1
+小兰屿蝴蝶兰	xiao lan yu hu die lan	1
+小刺蕊草	xiao ci rui cao	1
+小叶丁香	xiao ye ding xiang	1
+小叶九重葛	xiao ye jiu chong ge	1
+小叶买麻藤	xiao ye mai ma teng	1
+小叶云南冬青	xiao ye yun nan dong qing	1
+小叶佛肚苣苔	xiao ye fo du ju tai	1
+小叶十大功劳	xiao ye shi da gong lao	1
+小叶台湾百合	xiao ye tai wan bai he	1
+小叶吊石苣苔	xiao ye diao shi ju tai	1
+小叶唇柱苣苔	xiao ye chun zhu ju tai	1
+小叶地不容	xiao ye di bu rong	1
+小叶委陵菜	xiao ye wei ling cai	1
+小叶密花远志	xiao ye mi hua yuan zhi	1
+小叶尼塞伊河	xiao ye ni sai yi he	1
+小叶川滇蔷薇	xiao ye chuan dian qiang wei	1
+小叶康定冬青	xiao ye kang ding dong qing	1
+小叶形软珊瑚	xiao ye xing ruan shan hu	1
+小叶性癌	xiao ye xing ai	1
+小叶捕鱼木	xiao ye bu yu mu	1
+小叶栀子	xiao ye zhi zi	1
+小叶桃花心木	xiao ye tao hua xin mu	1
+小叶梨果寄生	xiao ye li guo ji sheng	1
+小叶植物	xiao ye zhi wu	1
+小叶状物	xiao ye zhuang wu	1
+小叶球穗胡椒	xiao ye qiu sui hu jiao	1
+小叶疣点卫矛	xiao ye you dian wei mao	1
+小叶白蜡	xiao ye bai la	1
+小叶粗筒苣苔	xiao ye cu tong ju tai	1
+小叶紫薇	xiao ye zi wei	1
+小叶红叶藤	xiao ye hong ye teng	1
+小叶罗汉松	xiao ye luo han song	1
+小叶蓝丁香	xiao ye lan ding xiang	1
+小叶观音座莲	xiao ye guan yin zuo lian	1
+小叶赤楠	xiao ye chi nan	1
+小叶轴孔珊瑚	xiao ye zhou kong shan hu	1
+小叶钝果寄生	xiao ye dun guo ji sheng	1
+小叶铜钱白珠	xiao ye tong qian bai zhu	1
+小叶长花柳	xiao ye chang hua liu	1
+小叶马铃苣苔	xiao ye ma ling ju tai	1
+小叶黄白香薷	xiao ye huang bai xiang ru	1
+小叶黄鳝藤	xiao ye huang shan teng	1
+小啮虫亚目	xiao nie chong ya mu	1
+小型浮游生物	xiao xing fu you sheng wu	1
+小头鳗鳞鳕	xiao tou man lin xue	1
+小头鼠海豚	xiao tou shu hai tun	1
+小姥鱼	xiao lao yu	1
+小孢子母细胞	xiao bao zi mu xi bao	1
+小孢子虫	xiao bao zi chong	1
+小对叶草	xiao dui ye cao	1
+小尾奇非鲫	xiao wei qi fei ji	1
+小弓鱼	xiao gong yu	1
+小弧斑姬蛙	xiao hu ban ji wa	1
+小杆线虫目	xiao gan xian chong mu	1
+小果盾翅藤	xiao guo dun chi teng	1
+小檗叉丝壳	xiao bo cha si ke	1
+小檗叶石楠	xiao bo ye shi nan	1
+小泽蜓	xiao ze ting	1
+小海猪鱼	xiao hai zhu yu	1
+小灯心草	xiao deng xin cao	1
+小疣叉丝壳	xiao you cha si ke	1
+小白兔狸藻	xiao bai tu li zao	1
+小眼姬鱼	xiao yan ji yu	1
+小眼鳗鳞鳕	xiao yan man lin xue	1
+小石燕	xiao shi yan	1
+小石积	xiao shi ji	1
+小红胸黑翅萤	xiao hong xiong hei chi ying	1
+小美洲黑雁	xiao mei zhou hei yan	1
+小美牛肝菌	xiao mei niu gan jun	1
+小翅蛾亚目	xiao chi e ya mu	1
+小翠灰蝶	xiao cui hui die	1
+小翼手亚目	xiao yi shou ya mu	1
+小花水丁香	xiao hua shui ding xiang	1
+小苦荬	xiao ku mai	1
+小虾虎鱼族	xiao xia hu yu zu	1
+小螺旋菌	xiao luo xuan jun	1
+小蟾	xiao chan	1
+小钻灰蝶	xiao zuan hui die	1
+小铁线蕨	xiao tie xian jue	1
+小飞扬草	xiao fei yang cao	1
+小鲷	xiao diao	1
+小鳍脚企鹅	xiao qi jiao qi e	1
+小鳞南非鳎	xiao lin nan fei ta	1
+小鼻鱼	xiao bi yu	1
+少叶黄杞	shao ye huang qi	1
+少囊苔草	shao nang tai cao	1
+少女鱼	shao nv yu	1
+少对峨眉蔷薇	shao dui e mei qiang wei	1
+少穗竹	shao sui zhu	1
+少穗苔草	shao sui tai cao	1
+少脉羊蹄甲	shao mai yang ti jia	1
+少花苔草	shao hua tai cao	1
+尖叶卤蕨	jian ye lu jue	1
+尖叶堇菜	jian ye jin cai	1
+尖叶景天	jian ye jing tian	1
+尖叶木蓝	jian ye mu lan	1
+尖叶栒子	jian ye xun zi	1
+尖叶桂樱	jian ye gui ying	1
+尖叶的	jian ye de	1
+尖叶紫柳	jian ye zi liu	1
+尖叶耳蕨	jian ye er jue	1
+尖叶苔草	jian ye tai cao	1
+尖叶茴芹	jian ye hui qin	1
+尖叶藤黄	jian ye teng huang	1
+尖叶香青	jian ye xiang qing	1
+尖叶黄杨	jian ye huang yang	1
+尖吻蛇鳗	jian wen she man	1
+尖吻鲭鲨	jian wen qing sha	1
+尖唇鸟巢兰	jian chun niao chao lan	1
+尖囊兰	jian nang lan	1
+尖基木藜芦	jian ji mu li lu	1
+尖头窗翅叶蝉	jian tou chuang chi ye chan	1
+尖子木	jian zi mu	1
+尖子藤	jian zi teng	1
+尖尾尺蛾	jian wei chi e	1
+尖尾樱桃	jian wei ying tao	1
+尖帽草	jian mao cao	1
+尖板曦箭蜓	jian ban xi jian ting	1
+尖棘角鱼	jian ji jiao yu	1
+尖槐藤	jian huai teng	1
+尖稃草	jian fu cao	1
+尖端赛多孢子菌	jian duan sai duo bao zi jun	1
+尖翅燕鱼	jian chi yan yu	1
+尖翅白斑蚁蛉	jian chi bai ban yi ling	1
+尖苞树	jian bao shu	1
+尖苞苔草	jian bao tai cao	1
+尖药兰	jian yao lan	1
+尖药花	jian yao hua	1
+尖萼蒲桃	jian e pu tao	1
+尖顶滑鸟蛤	jian ding hua niao ha	1
+尘污灯蛾	chen wu deng e	1
+尘蛛	chen zhu	1
+尤伯球	you bo qiu	1
+尼科氏咽鳉	ni ke shi yan jiang	1
+尼罗鱼亚目	ni luo yu ya mu	1
+尾叶五加	wei ye wu jia	1
+尾叶冬青	wei ye dong qing	1
+尾叶刺桑	wei ye ci sang	1
+尾叶密花素馨	wei ye mi hua su xin	1
+尾叶樱桃	wei ye ying tao	1
+尾叶石韦	wei ye shi wei	1
+尾叶血桐	wei ye xue tong	1
+尾叶远志	wei ye yuan zhi	1
+尾叶鱼藤	wei ye yu teng	1
+尾囊草	wei nang cao	1
+尾稃草	wei fu cao	1
+尾穗嵩草	wei sui song cao	1
+尾穗苔草	wei sui tai cao	1
+尾索动物亚	wei suo dong wu ya	1
+尾纹奇非鲫	wei wen qi fei ji	1
+尾综骨鸟目	wei zong gu niao mu	1
+尾蟾	wei chan	1
+尾鳞口孵非鲫	wei lin kou fu fei ji	1
+层卧孔菌粉	ceng wo kong jun fen	1
+层孔虫	ceng kong chong	1
+居间灰岩黄芩	ju jian hui yan huang qin	1
+屈曲花	qu qu hua	1
+屏边叉柱兰	ping bian cha zhu lan	1
+展枝沙参	zhan zhi sha shen	1
+展毛含笑	zhan mao han xiao	1
+展苞飞蓬	zhan bao fei peng	1
+山东虫瘴霉	shan dong chong zhang mei	1
+山地岩黄耆	shan di yan huang qi	1
+山小橘	shan xiao ju	1
+山扁豆碱	shan bian dou jian	1
+山拐枣	shan guai zao	1
+山柚子	shan you zi	1
+山柳	shan liu	1
+山桃稠李	shan tao chou li	1
+山楂叶山里红	shan zha ye shan li hong	1
+山楂叶螨	shan zha ye man	1
+山楂核精	shan zha he jing	1
+山油柑碱	shan you gan jian	1
+山涧草	shan jian cao	1
+山牛蒡	shan niu bang	1
+山珊瑚	shan shan hu	1
+山稔叶	shan ren ye	1
+山稔根	shan ren gen	1
+山红树	shan hong shu	1
+山羊豆	shan yang dou	1
+山羚	shan ling	1
+山芫荽	shan yan sui	1
+山茉莉	shan mo li	1
+山莓草	shan mei cao	1
+山蒲桃	shan pu tao	1
+山蓼	shan liao	1
+山蚂蝗	shan ma huang	1
+山蛉	shan ling	1
+山蛩	shan qiong	1
+山蜡梅叶	shan la mei ye	1
+山螈	shan yuan	1
+山西岩蕨	shan xi yan jue	1
+山附子	shan fu zi	1
+山香圆叶	shan xiang yuan ye	1
+山鳉	shan jiang	1
+山麻树	shan ma shu	1
+山黄菊	shan huang ju	1
+山黑豆	shan hei dou	1
+岛雀	dao que	1
+岩地早熟禾	yan di zao shu he	1
+岩坡卫矛	yan po wei mao	1
+岩坡玉凤兰	yan po yu feng lan	1
+岩居点地梅	yan ju dian di mei	1
+岩居马先蒿	yan ju ma xian hao	1
+岩扇	yan shan	1
+岩本拟𩽾𩾌	yan ben ni an kang	1
+岩栖雅致海葵	yan qi ya zhi hai kui	1
+岩洞甲镖水蚤	yan dong jia biao shui zao	1
+岩生堇菜	yan sheng jin cai	1
+岩生报春	yan sheng bao chun	1
+岩生植物	yan sheng zhi wu	1
+岩生繁缕	yan sheng fan lv	1
+岩生苔草	yan sheng tai cao	1
+岩生远志	yan sheng yuan zhi	1
+岩生黄耆	yan sheng huang qi	1
+岩石甲虫	yan shi jia chong	1
+岩穴藤菊	yan xue teng ju	1
+岩荠	yan ji	1
+岩观音草	yan guan yin cao	1
+岩鹛	yan mei	1
+岩黄树	yan huang shu	1
+岩黄芪束丝壳	yan huang qi shu si ke	1
+岩黄蓍	yan huang shi	1
+岬石鲷	jia shi diao	1
+岳西苔草	yue xi tai cao	1
+岷江蓝雪花	min jiang lan xue hua	1
+岸滨交替单胞菌	an bin jiao ti dan bao jun	1
+峡湾冠企鹅	xia wan guan qi e	1
+峨屏草	e ping cao	1
+峨山草乌	e shan cao wu	1
+峨嵋大蚯蚓	e mei da qiu yin	1
+峨嵋山地盾	e mei shan di dun	1
+峨嵋无心菜	e mei wu xin cai	1
+峨嵋马先蒿	e mei ma xian hao	1
+峨眉勾儿茶	e mei gou er cha	1
+峨眉包果柯	e mei bao guo ke	1
+峨眉大蚯蚓	e mei da qiu yin	1
+峨眉岩白菜	e mei yan bai cai	1
+峨眉带唇兰	e mei dai chun lan	1
+峨眉无心菜	e mei wu xin cai	1
+峨眉泛树蛙	e mei fan shu wa	1
+峨眉牛皮消	e mei niu pi xiao	1
+峨眉竹茎兰	e mei zhu jing lan	1
+峨眉耳蕨	e mei er jue	1
+峨眉茜草	e mei qian cao	1
+峨眉轮环藤	e mei lun huan teng	1
+峨眉附地菜	e mei fu di cai	1
+峨眉黄肉楠	e mei huang rou nan	1
+崇明老毛蟹	chong ming lao mao xie	1
+崇澍蕨	chong shu jue	1
+崖县球兰	ya xian qiu lan	1
+崖姜蕨	ya jiang jue	1
+嵩县岩蕨	song xian yan jue	1
+川康栒子	chuan kang xun zi	1
+川明参	chuan ming shen	1
+川滇苔草	chuan dian tai cao	1
+川滇野丁香	chuan dian ye ding xiang	1
+川滇高山栎	chuan dian gao shan li	1
+川蔓藻	chuan man zao	1
+川青黄耆	chuan qing huang qi	1
+巢虾	chao xia	1
+巧家五针松	qiao jia wu zhen song	1
+巨叉深山锹甲	ju cha shen shan qiao jia	1
+巨口鱼亚群	ju kou yu ya qun	1
+巨口鱼总目	ju kou yu zong mu	1
+巨叶冬青	ju ye dong qing	1
+巨嘴短翅蝗莺	ju zui duan chi huang ying	1
+巨嘴鸟下目	ju zui niao xia mu	1
+巨型安哥拉兔	ju xing an ge la tu	1
+巨型短面熊	ju xing duan mian xiong	1
+巨型羽翅鲎	ju xing yu chi hou	1
+巨型雪纳瑞	ju xing xue na rui	1
+巨型鲨鱼	ju xing sha yu	1
+巨型鳄鱼	ju xing e yu	1
+巨大芽孢杆菌	ju da ya bao gan jun	1
+巨孢虫疫霉	ju bao chong yi mei	1
+巨尾鱼亚目	ju wei yu ya mu	1
+巨序剪股颖	ju xu jian gu ying	1
+巨棘鲈	ju ji lu	1
+巨泡五趾跳鼠	ju pao wu zhi tiao shu	1
+巨灯心草	ju deng xin cao	1
+巨瓣兜兰	ju ban dou lan	1
+巨盘木	ju pan mu	1
+巨石斑鱼	ju shi ban yu	1
+巨箭石	ju jian shi	1
+巨苞岩乌头	ju bao yan wu tou	1
+巨锥轴孔珊瑚	ju zhui zhou kong shan hu	1
+巫山大步甲	wu shan da bu jia	1
+巫山淫羊藿	wu shan yin yang huo	1
+巫山繁缕	wu shan fan lv	1
+差翅亚	cha chi ya	1
+巴天酸模	ba tian suan mo	1
+巴斯德氏菌	ba si de shi jun	1
+巴氏大熊猫	ba shi da xiong mao	1
+巴氏豆丁海马	ba shi dou ding hai ma	1
+巴蒲白蛉	ba pu bai ling	1
+巴西利士曼原虫	ba xi li shi man yuan chong	1
+巴西副球孢子菌	ba xi fu qiu bao zi jun	1
+巴西奴卡菌	ba xi nu ka jun	1
+巴西诺卡菌	ba xi nuo ka jun	1
+巴西锦鱼	ba xi jin yu	1
+巴鲵	ba ni	1
+巾唇兰	jin chun lan	1
+布拉氏酵母菌	bu la shi jiao mu jun	1
+布拉酵母菌	bu la jiao mu jun	1
+布氏二叉韧革菌	bu shi er cha ren ge jun	1
+布氏疏螺旋体	bu shi shu luo xuan ti	1
+布纹藻	bu wen zao	1
+布荆子	bu jing zi	1
+布袋兰	bu dai lan	1
+师氏剑齿象	shi shi jian chi xiang	1
+希陶苔草	xi tao tai cao	1
+帘子藤	lian zi teng	1
+帚枝乳菀	zhou zhi ru wan	1
+帚灯草	zhou deng cao	1
+帚状绢蒿	zhou zhuang juan hao	1
+帚状苔草	zhou zhuang tai cao	1
+帚状鸦葱	zhou zhuang ya cong	1
+帚虫动物门	zhou chong dong wu men	1
+帝国君子长臂猿	di guo jun zi chang bi yuan	1
+帝王鲑鱼	di wang gui yu	1
+帝鳄	di e	1
+带丽鱼	dai li yu	1
+带唇兰	dai chun lan	1
+带狸	dai li	1
+带羽毛的恐龙	dai yu mao de kong long	1
+带蛾	dai e	1
+帽柱木	mao zhu mu	1
+帽花木	mao hua mu	1
+帽苞薯藤	mao bao shu teng	1
+帽蕊草	mao rui cao	1
+干戈满	gan ge man	1
+干果木	gan guo mu	1
+干生苔草	gan sheng tai cao	1
+干花豆	gan hua dou	1
+平卧叉毛蓬	ping wo cha mao peng	1
+平卧菊三七	ping wo ju san qi	1
+平原巨蜥	ping yuan ju xi	1
+平叶景天	ping ye jing tian	1
+平唇水龟	ping chun shui gui	1
+平塔岛象龟	ping ta dao xiang gui	1
+平濑锦石鳖	ping lai jin shi bie	1
+平胸圆腹沙丁	ping xiong yuan fu sha ding	1
+平蜥	ping xi	1
+平鳍旗鱼	ping qi qi yu	1
+年佳苔草	nian jia tai cao	1
+并基角毛藻	bing ji jiao mao zao	1
+广东狼毒	guang dong lang du	1
+广东野丁香	guang dong ye ding xiang	1
+广叶橐吾	guang ye tuo wu	1
+广叶毛蕨	guang ye mao jue	1
+广叶荚蒾	guang ye jia mi	1
+广布芋兰	guang bu yu lan	1
+广布黄耆	guang bu huang qi	1
+广翅鲎亚目	guang chi hou ya mu	1
+广翅鲎亚纲	guang chi hou ya gang	1
+广腰亚	guang yao ya	1
+广西棱皮树蛙	guang xi leng pi shu wa	1
+广西盾翅藤	guang xi dun chi teng	1
+广西石蒜	guang xi shi suan	1
+广西素馨	guang xi su xin	1
+广防风	guang fang feng	1
+序叶苎麻	xu ye zhu ma	1
+库尤鱼	ku you yu	1
+库班大步甲	ku ban da bu jia	1
+度量草	du liang cao	1
+康氏矮海豚	kang shi ai hai tun	1
+康藏嵩草	kang zang song cao	1
+廓羽盗龙类	kuo yu dao long lei	1
+廓霍威二氏杆菌	kuo huo wei er shi gan jun	1
+延苞蓝	yan bao lan	1
+延长苔草	yan chang tai cao	1
+开唇兰	kai chun lan	1
+开花植物门	kai hua zhi wu men	1
+异刺鹤虱	yi ci he shi	1
+异叶云母	yi ye yun mu	1
+异叶前胡	yi ye qian hu	1
+异叶天南星	yi ye tian nan xing	1
+异叶海桐	yi ye hai tong	1
+异叶瓦韦	yi ye wa wei	1
+异叶花椒	yi ye hua jiao	1
+异叶苎麻	yi ye zhu ma	1
+异叶苣苔	yi ye ju tai	1
+异叶茴芹	yi ye hui qin	1
+异叶蒴莲	yi ye shuo lian	1
+异叶蔓荆	yi ye man jing	1
+异叶薯蓣	yi ye shu yu	1
+异叶轮草	yi ye lun cao	1
+异唇兰	yi chun lan	1
+异唇华甲腹茧蜂	yi chun hua jia fu jian feng	1
+异型兰	yi xing lan	1
+异型莎草	yi xing suo cao	1
+异型菊	yi xing ju	1
+异子蓬	yi zi peng	1
+异形木	yi xing mu	1
+异形鹤虱	yi xing he shi	1
+异担子菌亚纲	yi dan zi jun ya gang	1
+异木患	yi mu huan	1
+异株苔草	yi zhu tai cao	1
+异毛肤石鳖	yi mao fu shi bie	1
+异涡动物门	yi wo dong wu men	1
+异涡虫亚门	yi wo chong ya men	1
+异燕麦	yi yan mai	1
+异特龙属的种	yi te long shu de zhong	1
+异甲目	yi jia mu	1
+异皮	yi pi	1
+异穗苔草	yi sui tai cao	1
+异翅亚	yi chi ya	1
+异胸隔藻	yi xiong ge zao	1
+异腺草	yi xian cao	1
+异色角胸肖叶甲	yi se jiao xiong xiao ye jia	1
+异花授粉植物	yi hua shou fen zhi wu	1
+异药芥	yi yao jie	1
+异萼木	yi e mu	1
+异蕊芥	yi rui jie	1
+异蕊草	yi rui cao	1
+异虾	yi xia	1
+异裂吻鱼	yi lie wen yu	1
+异裂菊	yi lie ju	1
+异钟花	yi zhong hua	1
+异鞭藻	yi bian zao	1
+异颌光鱼	yi he guang yu	1
+异颖草	yi ying cao	1
+异鳞宽箬鳎	yi lin kuan ruo ta	1
+异鳞苔草	yi lin tai cao	1
+异齿大咽非鲫	yi chi da yan fei ji	1
+异齿目	yi chi mu	1
+弄蝶触角	nong die chu jiao	1
+弓喙苔草	gong hui tai cao	1
+弓果藤	gong guo teng	1
+弓果黍	gong guo shu	1
+弓笔石	gong bi shi	1
+弓翅芹	gong chi qin	1
+弗朗鼠李皮	fu lang shu li pi	1
+弗氏斯基法鳉	fu shi si ji fa jiang	1
+张氏五须岩鳕	zhang shi wu xu yan xue	1
+弧形前嵴蚌	hu xing qian ji bang	1
+弯叶龙胆	wan ye long dan	1
+弯喙苔草	wan hui tai cao	1
+弯喙黄耆	wan hui huang qi	1
+弯孢虫疫霉	wan bao chong yi mei	1
+弯尾骨鱼	wan wei gu yu	1
+弯曲菌	wan qu jun	1
+弯月距尾袋鼠	wan yue ju wei dai shu	1
+弯柄苔草	wan bing tai cao	1
+弯梗芥	wan geng jie	1
+弯脚虎	wan jiao hu	1
+弯花醉鱼木	wan hua zui yu mu	1
+弯药树	wan yao shu	1
+弯蕊芥	wan rui jie	1
+弯锥香茶菜	wan zhui xiang cha cai	1
+弯锦蛤	wan jin ha	1
+弱珍灯鱼	ruo zhen deng yu	1
+弹裂碎米荠	dan lie sui mi ji	1
+强刺球	qiang ci qiu	1
+形成层带	xing cheng ceng dai	1
+彩云兜兰	cai yun dou lan	1
+彩孔贝	cai kong bei	1
+彭纳盗龙类	peng na dao long lei	1
+微兽	wei shou	1
+微孔草	wei kong cao	1
+微孢子虫纲	wei bao zi chong gang	1
+微孢子虫门	wei bao zi chong men	1
+微小核糖病毒	wei xiao he tang bing du	1
+微果草	wei guo cao	1
+微柱麻	wei zhu ma	1
+微甘菊	wei gan ju	1
+微细棒状杆菌	wei xi bang zhuang gan jun	1
+微花藤	wei hua teng	1
+微虎耳草	wei hu er cao	1
+微鞘藻	wei qiao zao	1
+微颚动物门	wei e dong wu men	1
+微齿眼子菜	wei chi yan zi cai	1
+德氏乳杆菌	de shi ru gan jun	1
+德氏盔鱼	de shi kui yu	1
+德钦苔草	de qin tai cao	1
+心叶党参	xin ye dang shen	1
+心叶喜林芋	xin ye xi lin yu	1
+心叶堇菜	xin ye jin cai	1
+心叶报春	xin ye bao chun	1
+心叶球兰	xin ye qiu lan	1
+心叶香草	xin ye xiang cao	1
+心唇沼兰	xin chun zhao lan	1
+心基叶溲疏	xin ji ye sou shu	1
+心基大白杜鹃	xin ji da bai du juan	1
+心翼果	xin yi guo	1
+心萼薯	xin e shu	1
+忍冬科之藤	ren dong ke zhi teng	1
+忘忧草酱	wang you cao jiang	1
+快乐鼠尾草	kuai le shu wei cao	1
+念珠状链杆菌	nian zhu zhuang lian gan jun	1
+念珠芥	nian zhu jie	1
+念珠菌疹	nian zhu jun zhen	1
+思劳竹	si lao zhu	1
+思茅藤	si mao teng	1
+性孢子器	xing bao zi qi	1
+性孢子梗	xing bao zi geng	1
+总状丛菔	zong zhuang cong fu	1
+总状橐吾	zong zhuang tuo wu	1
+总状花羊蹄甲	zong zhuang hua yang ti jia	1
+总苞草	zong bao cao	1
+总苞葶苈	zong bao ting li	1
+恋岩花	lian yan hua	1
+恐角类	kong jiao lei	1
+恙虫东方体	yang chong dong fang ti	1
+恶臭假单胞菌	e chou jia dan bao jun	1
+悬岩棘豆	xuan yan ji dou	1
+悬岩马先蒿	xuan yan ma xian hao	1
+惊奇南方古猿	jing qi nan fang gu yuan	1
+感应草	gan ying cao	1
+慈姥竹	ci lao zhu	1
+戈壁藜	ge bi li	1
+成年鳄鱼	cheng nian e yu	1
+戟叶滨藜	ji ye bin li	1
+戟叶耳蕨	ji ye er jue	1
+戟叶苔草	ji ye tai cao	1
+截叶栝楼	jie ye gua lou	1
+截吻海蛇	jie wen hai she	1
+截吻黑线岩鲈	jie wen hei xian yan lu	1
+截基瓜叶乌头	jie ji gua ye wu tou	1
+截基鸭绿乌头	jie ji ya lv wu tou	1
+截形嵩草	jie xing song cao	1
+截裂翅子树	jie lie chi zi shu	1
+截趾虎	jie zhi hu	1
+截鳞苔草	jie lin tai cao	1
+戴星草	dai xing cao	1
+戴氏火背鹇	dai shi huo bei xian	1
+戾鳄	li e	1
+扁体鱼亚目	bian ti yu ya mu	1
+扁叶刺芹	bian ye ci qin	1
+扁囊苔草	bian nang tai cao	1
+扁担杆	bian dan gan	1
+扁果苔草	bian guo tai cao	1
+扁果草	bian guo cao	1
+扁果藤	bian guo teng	1
+扁枝槲寄生	bian zhi hu ji sheng	1
+扁泥虫	bian ni chong	1
+扁盘动物门	bian pan dong wu men	1
+扁石蝇	bian shi ying	1
+扁秆苔草	bian gan tai cao	1
+扁穗莎草	bian sui suo cao	1
+扁翅无心菜	bian chi wu xin cai	1
+扁芒草	bian mang cao	1
+扁茎苔草	bian jing tai cao	1
+扁蒴藤	bian shuo teng	1
+扁轴木	bian zhou mu	1
+扁鼻奇非鲫	bian bi qi fei ji	1
+扇叶垫柳	shan ye dian liu	1
+扇叶毛茛	shan ye mao gen	1
+扇叶苔草	shan ye tai cao	1
+扇唇指甲兰	shan chun zhi jia lan	1
+扇穗茅	shan sui mao	1
+手尾虫亚目	shou wei chong ya mu	1
+手撕鱿鱼	shou si you yu	1
+手盗龙形类	shou dao long xing lei	1
+托叶樱桃	tuo ye ying tao	1
+托氏波鱼	tuo shi bo yu	1
+扬眉瞬	yang mei shun	1
+扭喙苔草	niu hui tai cao	1
+扭柄花	niu bing hua	1
+扭藿香	niu huo xiang	1
+扯根菜	che gen cai	1
+扶桑绵粉蚧	fu sang mian fen jie	1
+抓纲带	zhua gang dai	1
+抗辐射奇异球菌	kang fu she qi yi qiu jun	1
+抗链霉素突变株	kang lian mei su tu bian zhu	1
+折多景天	zhe duo jing tian	1
+折柄茶	zhe bing cha	1
+抚仙湖虫目	fu xian hu chong mu	1
+抚仙金线鲃	fu xian jin xian ba	1
+护蒴苔	hu shuo tai	1
+报春茜	bao chun qian	1
+披针叶素馨	pi zhen ye su xin	1
+披针苔草	pi zhen tai cao	1
+抱球虫类	bao qiu chong lei	1
+抱茎小苦荬	bao jing xiao ku mai	1
+抱茎苦荬菜	bao jing ku mai cai	1
+担子菌亚门	dan zi jun ya men	1
+拉蒂迈鱼	la di mai yu	1
+拉贝希层孔虫目	la bei xi ceng kong chong mu	1
+拐轴鸦葱	guai zhou ya cong	1
+拟圆鳍鱼	ni yuan qi yu	1
+拟天牛	ni tian niu	1
+拟态弧菌	ni tai hu jun	1
+拟态章鱼	ni tai zhang yu	1
+拟木贼	ni mu zei	1
+拟杆菌素	ni gan jun su	1
+拟水龟	ni shui gui	1
+拟漆姑	ni qi gu	1
+拟甲色球藻目	ni jia se qiu zao mu	1
+拟砂户虫目	ni sha hu chong mu	1
+拟箭石	ni jian shi	1
+拟紫草	ni zi cao	1
+拟翅茎关木通	ni chi jing guan mu tong	1
+拟翅茎马兜铃	ni chi jing ma dou ling	1
+拟花萤	ni hua ying	1
+拟芸香	ni yun xiang	1
+拟苏铁纲	ni su tie gang	1
+拟蓑蛾	ni suo e	1
+拟蚕豆岩黄耆	ni can dou yan huang qi	1
+拟贯众	ni guan zhong	1
+拟赤刀鱼	ni chi dao yu	1
+拟赤稍鱼	ni chi shao yu	1
+拟金茅	ni jin mao	1
+拟锥石	ni zhui shi	1
+拟锥花黄堇	ni zhui hua huang jin	1
+拟驼	ni tuo	1
+拟鲔鼻鱼	ni wei bi yu	1
+拟鲤短塘鳢	ni li duan tang li	1
+拟鹑	ni chun	1
+拟鼻花马先蒿	ni bi hua ma xian hao	1
+拱形拟脊鸟蛤	gong xing ni ji niao ha	1
+拳蟹	quan xie	1
+指叶毛兰	zhi ye mao lan	1
+指叶苔	zhi ye tai	1
+指石蛾	zhi shi e	1
+指麻黄	zhi ma huang	1
+捷克苔草	jie ke tai cao	1
+掌叶半夏	zhang ye ban xia	1
+掌叶堇菜	zhang ye jin cai	1
+掌叶报春	zhang ye bao chun	1
+掌叶木	zhang ye mu	1
+掌叶树	zhang ye shu	1
+掌叶橐吾	zhang ye tuo wu	1
+掌叶毛茛	zhang ye mao gen	1
+掌叶覆盆子	zhang ye fu pen zi	1
+掌唇兰	zhang chun lan	1
+掌状叉蕨	zhang zhuang cha jue	1
+掌裂毛茛	zhang lie mao gen	1
+掌鳞杉	zhang lin shan	1
+排水草	pai shui cao	1
+排硫杆菌	pai liu gan jun	1
+排草香	pai cao xiang	1
+排钱树	pai qian shu	1
+排钱草	pai qian cao	1
+掠果蝠	lve guo fu	1
+接合菌亚门	jie he jun ya men	1
+接合菌类	jie he jun lei	1
+接连交替单胞菌	jie lian jiao ti dan bao jun	1
+提灯藓	ti deng xian	1
+提莫非维小麦	ti mo fei wei xiao mai	1
+摇蚊虫疫霉	yao wen chong yi mei	1
+撕裂野丁香	si lie ye ding xiang	1
+攀援始祖兽	pan yuan shi zu shou	1
+攀茎耳草	pan jing er cao	1
+放射层孔虫目	fang she ceng kong chong mu	1
+放射虫亚门	fang she chong ya men	1
+放线菌瘤	fang xian jun liu	1
+放线菌类	fang xian jun lei	1
+政和大白茶	zheng he da bai cha	1
+敏姜岩黄耆	min jiang yan huang qi	1
+散生栒子	san sheng xun zi	1
+散疣短头蛙	san you duan tou wa	1
+散白蚁	san bai yi	1
+散血丹	san xue dan	1
+散鳞镜鲤	san lin jing li	1
+斋桑棘豆	zhai sang ji dou	1
+斋桑黄耆	zhai sang huang qi	1
+斑叶品种	ban ye pin zhong	1
+斑叶堇菜	ban ye jin cai	1
+斑叶女贞	ban ye nv zhen	1
+斑叶珊瑚	ban ye shan hu	1
+斑叶稠李	ban ye chou li	1
+斑叶竹芋	ban ye zhu yu	1
+斑叶败酱	ban ye bai jiang	1
+斑唇马先蒿	ban chun ma xian hao	1
+斑啮虫	ban nie chong	1
+斑头秋沙鸭	ban tou qiu sha ya	1
+斑头绿翅鸭	ban tou lv chi ya	1
+斑子麻黄	ban zi ma huang	1
+斑条藻	ban tiao zao	1
+斑果藤	ban guo teng	1
+斑果黄耆	ban guo huang qi	1
+斑柄波鱼	ban bing bo yu	1
+斑点九棘鲈	ban dian jiu ji lu	1
+斑点毛虫	ban dian mao chong	1
+斑点钝口螈	ban dian dun kou yuan	1
+斑点雀鳝	ban dian que shan	1
+斑皮鲫鱼藤	ban pi ji yu teng	1
+斑箨酸竹	ban tuo suan zhu	1
+斑篮子鱼	ban lan zi yu	1
+斑籽	ban zi	1
+斑翅圆鳞鲉	ban chi yuan lin you	1
+斑翅蝗	ban chi huang	1
+斑背小羚羊	ban bei xiao ling yang	1
+斑胸短翅蝗莺	ban xiong duan chi huang ying	1
+斑胸鸦雀	ban xiong ya que	1
+斑膜芹	ban mo qin	1
+斑食蚊鱼	ban shi wen yu	1
+斑鳍奇非鲫	ban qi qi fei ji	1
+斑鼻鱼	ban bi yu	1
+斑龙芋	ban long yu	1
+斗蟀	dou shuai	1
+斜叶黄檀	xie ye huang tan	1
+斜基粗叶木	xie ji cu ye mu	1
+斜基绿赤车	xie ji lv chi che	1
+斜果菊	xie guo ju	1
+斜管虫病	xie guan chong bing	1
+斜纹藻	xie wen zao	1
+斜萼草	xie e cao	1
+斧突球	fu tu qiu	1
+断发毛癣菌	duan fa mao xuan jun	1
+斯氏放线棒菌	si shi fang xian bang jun	1
+斯科氏旗鳉	si ke shi qi jiang	1
+新乌檀	xin wu tan	1
+新几内亚鸟类	xin ji nei ya niao lei	1
+新华藨草	xin hua biao cao	1
+新塔花	xin ta hua	1
+新疆亚菊	xin jiang ya ju	1
+新疆天山雪豹	xin jiang tian shan xue bao	1
+新疆女蒿	xin jiang nv hao	1
+新疆庭荠	xin jiang ting ji	1
+新疆棘豆	xin jiang ji dou	1
+新疆毛茛	xin jiang mao gen	1
+新疆秦艽	xin jiang qin jiao	1
+新疆藜	xin jiang li	1
+新真骨鱼亚群	xin zhen gu yu ya qun	1
+新耳草	xin er cao	1
+新腹足	xin fu zu	1
+新都桥湍蛙	xin du qiao tuan wa	1
+新银鱼	xin yin yu	1
+新风轮	xin feng lun	1
+新鳐	xin yao	1
+新麦草	xin mai cao	1
+方格星虫亚纲	fang ge xing chong ya gang	1
+方格星虫目	fang ge xing chong mu	1
+方格星虫纲	fang ge xing chong gang	1
+方秆蕨	fang gan jue	1
+方锥石亚纲	fang zhui shi ya gang	1
+旋叶现象	xuan ye xian xiang	1
+旋叶香青	xuan ye xiang qing	1
+旋尾亚	xuan wei ya	1
+旋杜父鱼	xuan du fu yu	1
+旋毛线虫	xuan mao xian chong	1
+旋目夜蛾	xuan mu ye e	1
+旋蛛	xuan zhu	1
+旋螺	xuan luo	1
+旋衣	xuan yi	1
+旋覆花旋覆花	xuan fu hua xuan fu hua	1
+旋齿鲨	xuan chi sha	1
+旗口水母目	qi kou shui mu mu	1
+旗唇兰	qi chun lan	1
+无冠翅瓣黄堇	wu guan chi ban huang jin	1
+无子叶植物	wu zi ye zhi wu	1
+无斑叉棘䲢	wu ban cha ji teng	1
+无斑叉鼻鲀	wu ban cha bi tun	1
+无根单胞虫目	wu gen dan bao chong mu	1
+无毛饰岩报春	wu mao shi yan bao chun	1
+无类锥体纲	wu lei zhui ti gang	1
+无粉锥果栎	wu fen zhui guo li	1
+无翅兔儿风	wu chi tu er feng	1
+无翅山黧豆	wu chi shan li dou	1
+无翅猪毛菜	wu chi zhu mao cai	1
+无翅秋海棠	wu chi qiu hai tang	1
+无胸腺裸鼠	wu xiong xian luo shu	1
+无脊椎动物门	wu ji zhui dong wu men	1
+无颌纲	wu he gang	1
+无颌鱼	wu he yu	1
+日本带鱼	ri ben dai yu	1
+日本蚌	ri ben bang	1
+早花忍冬	zao hua ren dong	1
+早花苜蓿	zao hua mu xu	1
+旱莲草墨旱莲	han lian cao mo han lian	1
+旱雀豆	han que dou	1
+旱麦草	han mai cao	1
+昂天莲	ang tian lian	1
+明毛翅尺蛾	ming mao chi chi e	1
+昏白鱼	hun bai yu	1
+昔蠊	xi lian	1
+星型病毒	xing xing bing du	1
+星形奴卡菌	xing xing nu ka jun	1
+星形诺卡菌	xing xing nuo ka jun	1
+星斑叉鼻鲀	xing ban cha bi tun	1
+星斑叶兰	xing ban ye lan	1
+星斑梳龟甲	xing ban shu gui jia	1
+星新波鱼	xing xin bo yu	1
+星杆藻	xing gan zao	1
+星果草	xing guo cao	1
+星毛蕨	xing mao jue	1
+星状孢子	xing zhuang bao zi	1
+星状雪兔子	xing zhuang xue tu zi	1
+星眉剑	xing mei jian	1
+星穗苔草	xing sui tai cao	1
+星粟草	xing su cao	1
+星花凤梨	xing hua feng li	1
+星虫动物纲	xing chong dong wu gang	1
+星衣	xing yi	1
+星裂菌	xing lie jun	1
+昭苏乳菀	zhao su ru wan	1
+昭通鱼	zhao tong yu	1
+显子草	xian zi cao	1
+显异苔草	xian yi tai cao	1
+显脉羊蹄甲	xian mai yang ti jia	1
+显脉苔草	xian mai tai cao	1
+显齿蛇葡萄	xian chi she pu tao	1
+普氏产醋杆菌	pu shi chan cu gan jun	1
+普通岩鹪鹩	pu tong yan jiao liao	1
+普通念珠藻	pu tong nian zhu zao	1
+普通长耳蝠	pu tong chang er fu	1
+景东翅子树	jing dong chi zi shu	1
+景东香草	jing dong xiang cao	1
+景天叉丝壳	jing tian cha si ke	1
+晶白闪蝶	jing bai shan die	1
+暖地大叶藓	nuan di da ye xian	1
+暗灰叉齿龙䲢	an hui cha chi long teng	1
+暗灰细鳐	an hui xi yao	1
+暗紫脆蒴报春	an zi cui shuo bao chun	1
+暗红栒子	an hong xun zi	1
+暗色刺鼻单棘鲀	an se ci bi dan ji tun	1
+暗色拟拉格𬶐	an se ni la ge zhao	1
+暗色海滨沙鹀	an se hai bin sha wu	1
+暗色细角花蝽	an se xi jiao hua chun	1
+暗褐苔草	an he tai cao	1
+暗黑口孵非鲫	an hei kou fu fei ji	1
+暹罗斗鱼	xian luo dou yu	1
+曙光岩小海鲫	shu guang yan xiao hai ji	1
+曙南芥	shu nan jie	1
+曜变天	yao bian tian	1
+曲唇兰	qu chun lan	1
+曲果岩黄耆	qu guo yan huang qi	1
+曲枝假蓝	qu zhi jia lan	1
+曲柄报春	qu bing bao chun	1
+曲毛赤车	qu mao chi che	1
+曲氏苔草	qu shi tai cao	1
+曲氏藨草	qu shi biao cao	1
+曲波灰蝶	qu bo hui die	1
+曲港跳鱼	qu gang tiao yu	1
+曲籽芋	qu zi yu	1
+曲脉卫矛	qu mai wei mao	1
+曲腰鱼	qu yao yu	1
+曲轴毛蕨	qu zhou mao jue	1
+曲轴蕨	qu zhou jue	1
+曲顶心鸟蛤	qu ding xin niao ha	1
+曲颈龟亚目	qu jing gui ya mu	1
+曼蛙	man wa	1
+月尾大咽非鲫	yue wei da yan fei ji	1
+月桂叶哈克木	yue gui ye ha ke mu	1
+有孔虫壳	you kong chong ke	1
+有尾噬菌体	you wei shi jun ti	1
+有爪动物门	you zhao dong wu men	1
+有稃大麦	you fu da mai	1
+有翅工蚁	you chi gong yi	1
+有胚植物亚界	you pei zhi wu ya jie	1
+有脊椎动物	you ji zhui dong wu	1
+有色菌	you se jun	1
+有花植物门	you hua zhi wu men	1
+朝天委陵菜	chao tian wei ling cai	1
+木兰藤	mu lan teng	1
+木垒黄耆	mu lei huang qi	1
+木尾士	mu wei shi	1
+木帚栒子	mu zhou xun zi	1
+木材腐朽菌	mu cai fu xiu jun	1
+木果楝	mu guo lian	1
+木槿子	mu jin zi	1
+木橘	mu ju	1
+木灵藓	mu ling xian	1
+木猪毛菜	mu zhu mao cai	1
+木瓜贴梗海棠	mu gua tie geng hai tang	1
+木瓣树	mu ban shu	1
+木糖驹形杆菌	mu tang ju xing gan jun	1
+木绵鱼	mu mian yu	1
+木莲果	mu lian guo	1
+木藜芦	mu li lu	1
+木蹄层孔菌	mu ti ceng kong jun	1
+木通叉丝壳	mu tong cha si ke	1
+木通马兜铃	mu tong ma dou ling	1
+木里灰岩黄芩	mu li hui yan huang qin	1
+木里苔草	mu li tai cao	1
+木霉真菌	mu mei zhen jun	1
+木香蔷薇	mu xiang qiang wei	1
+木鱼坪淫羊藿	mu yu ping yin yang huo	1
+本盖特短翅莺	ben gai te duan chi ying	1
+札达黄耆	zha da huang qi	1
+朱氏飘鱼	zhu shi piao yu	1
+朱肩丽叩甲	zhu jian li kou jia	1
+杂早熟禾	za zao shu he	1
+杂种鱼鳔槐	za zhong yu biao huai	1
+杂色口孵非鲫	za se kou fu fei ji	1
+杂配轴藜	za pei zhou li	1
+杉叶藻	shan ye zao	1
+杉藻	shan zao	1
+杉螽	shan zhong	1
+李氏长足甲	li shi chang zu jia	1
+李逵劈鱼	li kui pi yu	1
+杏叶沙参	xing ye sha shen	1
+杏叶茴芹	xing ye hui qin	1
+杏叶防风	xing ye fang feng	1
+杏香兔儿风	xing xiang tu er feng	1
+杓壳背石鳖	biao ke bei shi bie	1
+杜克雷嗜血杆菌	du ke lei shi xue gan jun	1
+杜根藤	du gen teng	1
+杜楝	du lian	1
+杜父鱼下目	du fu yu xia mu	1
+杜茎山	du jing shan	1
+杜鹃兰	du juan lan	1
+杜鹃叶柳	du juan ye liu	1
+杜鹃醉鱼	du juan zui yu	1
+杞麓白鱼	qi lu bai yu	1
+束尾草	shu wei cao	1
+束毛藻	shu mao zao	1
+束状铁兰	shu zhuang tie lan	1
+束翅叉胸花蝽	shu chi cha xiong hua chun	1
+束腰扁趾铁甲	shu yao bian zhi tie jia	1
+束花粉报春	shu hua fen bao chun	1
+条叶唇柱苣苔	tiao ye chun zhu ju tai	1
+条叶岩风	tiao ye yan feng	1
+条叶庭荠	tiao ye ting ji	1
+条叶弓翅芹	tiao ye gong chi qin	1
+条叶百合	tiao ye bai he	1
+条叶龙胆	tiao ye long dan	1
+条果芥	tiao guo jie	1
+条穗苔草	tiao sui tai cao	1
+条窗钩翅天蛾	tiao chuang gou chi tian e	1
+条纹二须鲃	tiao wen er xu ba	1
+条纹原海豚	tiao wen yuan hai tun	1
+条纹姬象牙贝	tiao wen ji xiang ya bei	1
+条纹广翅蜡蝉	tiao wen guang chi la chan	1
+条纹拟四眼鳉	tiao wen ni si yan jiang	1
+条纹拟拉格𬶐	tiao wen ni la ge zhao	1
+条纹沙漠蜈蚣	tiao wen sha mo wu gong	1
+条纹状苔藓	tiao wen zhuang tai xian	1
+条纹裸鱼丹	tiao wen luo yu dan	1
+条纹辛普逊鳉	tiao wen xin pu xun jiang	1
+条纹长角石蛾	tiao wen chang jiao shi e	1
+条纹鸡笼鲳	tiao wen ji long chang	1
+条背长刺叶蚤	tiao bei chang ci ye zao	1
+条蜂缘蝽	tiao feng yuan chun	1
+条鳍鱼总纲	tiao qi yu zong gang	1
+来江藤	lai jiang teng	1
+杨桐	yang tong	1
+杨梅叶蚊母树	yang mei ye wen mu shu	1
+杨梢叶甲	yang shao ye jia	1
+杯冠木	bei guan mu	1
+杯石蛏	bei shi cheng	1
+杯翅鹤虱	bei chi he shi	1
+杯菊	bei ju	1
+杯萼忍冬	bei e ren dong	1
+杯萼黄耆	bei e huang qi	1
+杯鳞苔草	bei lin tai cao	1
+松叶毛茛	song ye mao gen	1
+松叶苔草	song ye tai cao	1
+松叶蜂	song ye feng	1
+松子桂鱼	song zi gui yu	1
+松柏钝果寄生	song bai dun guo ji sheng	1
+松毛翠	song mao cui	1
+松生拟层孔菌	song sheng ni ceng kong jun	1
+松节藻	song jie zao	1
+松萝铁兰	song luo tie lan	1
+松鲽	song die	1
+松鼠形亚目	song shu xing ya mu	1
+板凳果	ban deng guo	1
+板口线虫美洲	ban kou xian chong mei zhou	1
+板烧鱿鱼	ban shao you yu	1
+板足鲎	ban zu hou	1
+枇杷叶柯	pi pa ye ke	1
+枕叶静脉	zhen ye jing mai	1
+林氏苔草	lin shi tai cao	1
+林蛙粪霉菌	lin wa fen mei jun	1
+果孢子囊	guo bao zi nang	1
+果蛀蛾	guo zhu e	1
+枝翅珠子木	zhi chi zhu zi mu	1
+枝脉蕨	zhi mai jue	1
+枞树镰翅鸡	cong shu lian chi ji	1
+枣叶翅果麻	zao ye chi guo ma	1
+枪刀药	qiang dao yao	1
+枯球箩纹蛾	ku qiu luo wen e	1
+枳壳酸橙	zhi qiao suan cheng	1
+柃叶山矾	ling ye shan fan	1
+柄叶飞蓬	bing ye fei peng	1
+柄唇兰	bing chun lan	1
+柄囊苔草	bing nang tai cao	1
+柄斑奇非鲫	bing ban qi fei ji	1
+柄杆菌噬菌体	bing gan jun shi jun ti	1
+柄果木	bing guo mu	1
+柄果苔草	bing guo tai cao	1
+柄状苔草	bing zhuang tai cao	1
+柄球藻	bing qiu zao	1
+柄盖蕨	bing gai jue	1
+柄翅果	bing chi guo	1
+柄花茜草	bing hua qian cao	1
+柏拉木	bai la mu	1
+柏氏糙鸟蛤	bo shi cao niao ha	1
+柏蕾荠	bai lei ji	1
+染木树	ran mu shu	1
+柔口孵非鲫	rou kou fu fei ji	1
+柔叶真藓	rou ye zhen xian	1
+柔果苔草	rou guo tai cao	1
+柔枝野丁香	rou zhi ye ding xiang	1
+柔毛薯蓣	rou mao shu yu	1
+柔毛铠甲虾	rou mao kai jia xia	1
+柔螳	rou tang	1
+柠檬色短小杆菌	ning meng se duan xiao gan jun	1
+柯马提鱼	ke ma ti yu	1
+柱孢子囊	zhu bao zi nang	1
+柱形葶苈	zhu xing ting li	1
+柱穗山姜	zhu sui shan jiang	1
+柱穗苔草	zhu sui tai cao	1
+柳叶亚菊	liu ye ya ju	1
+柳叶刺蓼	liu ye ci liao	1
+柳叶木兰	liu ye mu lan	1
+柳叶栒子	liu ye xun zi	1
+柳叶椒草	liu ye jiao cao	1
+柳叶水麻	liu ye shui ma	1
+柳叶箬	liu ye ruo	1
+柳叶繁缕	liu ye fan lv	1
+柳叶茜草	liu ye qian cao	1
+柳叶蕨	liu ye jue	1
+柳叶薯茛	liu ye shu gen	1
+柳叶藓	liu ye xian	1
+柳叶蜡梅	liu ye la mei	1
+柴龙树	chai long shu	1
+栀花素馨	zhi hua su xin	1
+栅棘鱼	zha ji yu	1
+栅笔石	zha bi shi	1
+栉叶蒿	zhi ye hao	1
+栉壳虫	zhi ke chong	1
+栉羊齿	zhi yang chi	1
+栉虫亚	zhi chong ya	1
+栉角虫	zhi jiao chong	1
+栎叶亚菊	li ye ya ju	1
+栎叶杜鹃	li ye du juan	1
+栎叶枇杷	li ye pi pa	1
+栎叶罗伞	li ye luo san	1
+树上啄木鸟	shu shang zhuo mu niao	1
+树兰	shu lan	1
+树形杜鹃	shu xing du juan	1
+树熊猴	shu xiong hou	1
+树生藓	shu sheng xian	1
+树脂金鱼	shu zhi jin yu	1
+树蜂	shu feng	1
+树蝗	shu huang	1
+树蝰	shu kui	1
+树豪猪	shu hao zhu	1
+树雀	shu que	1
+栓果芹	shuan guo qin	1
+栓果菊	shuan guo ju	1
+栓翅爬山虎	shuan chi pa shan hu	1
+栖稻假单胞菌	qi dao jia dan bao jun	1
+栗寄生	li ji sheng	1
+栗山天牛	li shan tian niu	1
+栗螨	li man	1
+栗豆藤	li dou teng	1
+栝楼子	gua lou zi	1
+样冠状病毒	yang guan zhuang bing du	1
+核子木	he zi mu	1
+核心被子植物	he xin bei zi zhi wu	1
+核果茶	he guo cha	1
+核桃楸果	he tao qiu guo	1
+核盘菌	he pan jun	1
+根口水母目	gen kou shui mu mu	1
+根癌农杆菌	gen ai nong gan jun	1
+根花苔草	gen hua tai cao	1
+根足苔草	gen zu tai cao	1
+根足虫类	gen zu chong lei	1
+根金藻	gen jin zao	1
+格里普鱼龙目	ge li pu yu long mu	1
+桂北大步甲	gui bei da bu jia	1
+桂叶素馨	gui ye su xin	1
+桂海木	gui hai mu	1
+桂竹糖芥	gui zhu tang jie	1
+桂龄苔草	gui ling tai cao	1
+桃叶杜鹃	tao ye du juan	1
+桃叶桃根	tao ye tao gen	1
+桃叶石楠	tao ye shi nan	1
+桃叶鸦葱	tao ye ya cong	1
+桉树花	an shu hua	1
+桐叶封弟	tong ye feng di	1
+桐油树子	tong you shu zi	1
+桐油树根	tong you shu gen	1
+桑寄生丸	sang ji sheng wan	1
+桑寄生散	sang ji sheng san	1
+桔梗类植物	jie geng lei zhi wu	1
+桔红异纹鸟蛤	ju hong yi wen niao ha	1
+桔黄香水月季	ju huang xiang shui yue ji	1
+桤叶树	qi ye shu	1
+桥弯藻	qiao wan zao	1
+桦叶荚蒾	hua ye jia mi	1
+桧叶金发藓	gui ye jin fa xian	1
+桨鳍丽鱼	jiang qi li yu	1
+桨龙	jiang long	1
+梁王茶	liang wang cha	1
+梅氏利维坦	mei shi li wei tan	1
+梅猪笼草	mei zhu long cao	1
+梅甲龙	mei jia long	1
+梦岩丽鱼	meng yan li yu	1
+梨叶冬青	li ye dong qing	1
+梨叶山矾	li ye shan fan	1
+梨叶橐吾	li ye tuo wu	1
+梨藤竹	li teng zhu	1
+梭子草	suo zi cao	1
+梭状芽孢杆菌	suo zhuang ya bao gan jun	1
+梭菌	suo jun	1
+梯叶花楸	ti ye hua qiu	1
+梳状孢梗	shu zhuang bao geng	1
+梳藓	shu xian	1
+梵净山华甲茧蜂	fan jing shan hua jia jian feng	1
+棉口尾甲鲹	mian kou wei jia shen	1
+棉蝗	mian huang	1
+棋盘花	qi pan hua	1
+棒叶落地生根	bang ye luo di sheng gen	1
+棒头草	bang tou cao	1
+棒果木	bang guo mu	1
+棒果芥	bang guo jie	1
+棒柄花	bang bing hua	1
+棒穗苔草	bang sui tai cao	1
+棒花羊蹄甲	bang hua yang ti jia	1
+棒螅水母	bang xi shui mu	1
+棒锤瓜	bang chui gua	1
+棕叶苔草	zong ye tai cao	1
+棕尾火背鹇	zong wei huo bei xian	1
+棕拟雀鲷	zong ni que diao	1
+棕柄叉蕨	zong bing cha jue	1
+棕竹亚族	zong zhu ya zu	1
+棕翅歌百灵	zong chi ge bai ling	1
+棕背杜鹃	zong bei du juan	1
+棕背树蜥	zong bei shu xi	1
+棕脉花楸	zong mai hua qiu	1
+棕若丽鱼	zong ruo li yu	1
+棕褐短翅蝗莺	zong he duan chi huang ying	1
+棕鳞瓦韦	zong lin wa wei	1
+棘口吸虫亚目	ji kou xi chong ya mu	1
+棘头动物门	ji tou dong wu men	1
+棘头花	ji tou hua	1
+棘影熊虫目	ji ying xiong chong mu	1
+棘状外瓶霉	ji zhuang wai ping mei	1
+棘甲龙	ji jia long	1
+棘皮动物门	ji pi dong wu men	1
+棘翅夜蛾	ji chi ye e	1
+棘背鱼下目	ji bei yu xia mu	1
+棘背鱼亚目	ji bei yu ya mu	1
+棘节熊虫目	ji jie xiong chong mu	1
+棘茄鱼亚目	ji qie yu ya mu	1
+棘菊石	ji ju shi	1
+棘鳍	ji qi	1
+棘鳞海蛇	ji lin hai she	1
+棠垭笔石	tang ya bi shi	1
+森氏苔草	sen shi tai cao	1
+森莺	sen ying	1
+棱果海桐	leng guo hai tong	1
+棱果芥	leng guo jie	1
+棱枝冬青	leng zhi dong qing	1
+棱脉蕨	leng mai jue	1
+棱茎黄芩	leng jing huang qin	1
+棱螳	leng tang	1
+植绥螨	zhi sui man	1
+椎实螺	zhui shi luo	1
+椒榕	jiao rong	1
+椭圆叶石楠	tuo yuan ye shi nan	1
+椭圆叶蓼	tuo yuan ye liao	1
+楔瓣花	xie ban hua	1
+楔羊齿	xie yang chi	1
+楔翅藤	xie chi teng	1
+楔蚌	xie bang	1
+楔颖草	xie ying cao	1
+楚尔盖分枝杆菌	chu er gai fen zhi gan jun	1
+楝叶吴萸	lian ye wu yu	1
+楸叶泡桐	qiu ye pao tong	1
+榆绿毛萤叶甲	yu lv mao ying ye jia	1
+榆蓝叶甲	yu lan ye jia	1
+榆黄叶甲	yu huang ye jia	1
+榕叶冬青	rong ye dong qing	1
+榕透翅毒蛾	rong tou chi du e	1
+槌柱兰	chui zhu lan	1
+槐叶苹	huai ye ping	1
+槐花槐花米	huai hua huai hua mi	1
+槐蓝	huai lan	1
+槟榔青	bing lang qing	1
+槭叶刺楸	qi ye ci qiu	1
+槭叶石韦	qi ye shi wei	1
+槭叶茑萝	qi ye niao luo	1
+槭叶草	qi ye cao	1
+槲寄生植物	hu ji sheng zhi wu	1
+樗叶花椒	chu ye hua jiao	1
+樟叶梾木	zhang ye lai mu	1
+樟叶素馨	zhang ye su xin	1
+樟叶胡椒	zhang ye hu jiao	1
+樟叶苹婆	zhang ye ping po	1
+樟叶越桔	zhang ye yue ju	1
+樟味藜	zhang wei li	1
+樟木黄耆	zhang mu huang qi	1
+樟芝	zhang zhi	1
+樟萤叶甲	zhang ying ye jia	1
+横带犬齿非鲫	heng dai quan chi fei ji	1
+横带直口非鲫	heng dai zhi kou fei ji	1
+横带驼背非鲫	heng dai tuo bei fei ji	1
+横斑直口非鲫	heng ban zhi kou fei ji	1
+横板珊瑚亚纲	heng ban shan hu ya gang	1
+横果苔草	heng guo tai cao	1
+横纹刀扭纹柴	heng wen dao niu wen chai	1
+横纹瘤额叶蚤	heng wen liu e ye zao	1
+横纹艳拟守瓜	heng wen yan ni shou gua	1
+横纹苔草	heng wen tai cao	1
+横裂甲藻纲	heng lie jia zao gang	1
+橘红异纹鸟蛤	ju hong yi wen niao ha	1
+橙冠虫森莺	cheng guan chong sen ying	1
+橙翅斑柳莺	cheng chi ban liu ying	1
+橙胸口孵非鲫	cheng xiong kou fu fei ji	1
+橙额鸦雀	cheng e ya que	1
+橡树果子	xiang shu guo zi	1
+檀梨	tan li	1
+檬果樟	meng guo zhang	1
+欧洲七叶树	ou zhou qi ye shu	1
+欧洲夹竹桃	ou zhou jia zhu tao	1
+欧石南山	ou shi nan shan	1
+止泻木	zhi xie mu	1
+止血马唐	zhi xue ma tang	1
+正形贝	zheng xing bei	1
+正笔石	zheng bi shi	1
+武义苔草	wu yi tai cao	1
+武功山岩荠	wu gong shan yan ji	1
+武山苔草	wu shan tai cao	1
+武蟹	wu xie	1
+歧伞花	qi san hua	1
+歧伞菊	qi san ju	1
+歧笔菊	qi bi ju	1
+歪叶桉树	wai ye an shu	1
+残齿藓	can chi xian	1
+母牛分枝杆菌	mu niu fen zhi gan jun	1
+毒盔孢伞	du kui bao san	1
+毒芹根	du qin gen	1
+毒蝇鹅膏菌	du ying e gao jun	1
+毒麦	du mai	1
+毒鼠子	du shu zi	1
+比拉斯	bi la si	1
+毛俭草	mao jian cao	1
+毛冠黄耆	mao guan huang qi	1
+毛叶丁公藤	mao ye ding gong teng	1
+毛叶丁香罗勒	mao ye ding xiang luo le	1
+毛叶两面针	mao ye liang mian zhen	1
+毛叶五匹青	mao ye wu pi qing	1
+毛叶五味子	mao ye wu wei zi	1
+毛叶倒缨木	mao ye dao ying mu	1
+毛叶假鹰爪	mao ye jia ying zhao	1
+毛叶勾儿茶	mao ye gou er cha	1
+毛叶千金榆	mao ye qian jin yu	1
+毛叶华西蔷薇	mao ye hua xi qiang wei	1
+毛叶单室茱萸	mao ye dan shi zhu yu	1
+毛叶吊石苣苔	mao ye diao shi ju tai	1
+毛叶大叶水榕	mao ye da ye shui rong	1
+毛叶威灵仙	mao ye wei ling xian	1
+毛叶小芸木	mao ye xiao yun mu	1
+毛叶山木香	mao ye shan mu xiang	1
+毛叶山柑	mao ye shan gan	1
+毛叶山桐子	mao ye shan tong zi	1
+毛叶岭南花椒	mao ye ling nan hua jiao	1
+毛叶崖爬藤	mao ye ya pa teng	1
+毛叶川冬青	mao ye chuan dong qing	1
+毛叶川滇蔷薇	mao ye chuan dian qiang wei	1
+毛叶巴豆	mao ye ba dou	1
+毛叶广东蔷薇	mao ye guang dong qiang wei	1
+毛叶异木患	mao ye yi mu huan	1
+毛叶弯刺蔷薇	mao ye wan ci qiang wei	1
+毛叶悬钩子	mao ye xuan gou zi	1
+毛叶插田泡	mao ye cha tian pao	1
+毛叶新木姜子	mao ye xin mu jiang zi	1
+毛叶无心菜	mao ye wu xin cai	1
+毛叶木姜子	mao ye mu jiang zi	1
+毛叶杜鹃	mao ye du juan	1
+毛叶梳藓	mao ye shu xian	1
+毛叶欧李	mao ye ou li	1
+毛叶毛茛	mao ye mao gen	1
+毛叶水栒子	mao ye shui xun zi	1
+毛叶水锦树	mao ye shui jin shu	1
+毛叶牛蹄麻	mao ye niu ti ma	1
+毛叶猪腰豆	mao ye zhu yao dou	1
+毛叶猫尾木	mao ye mao wei mu	1
+毛叶獐毛	mao ye zhang mao	1
+毛叶番荔枝	mao ye fan li zhi	1
+毛叶疏花蔷薇	mao ye shu hua qiang wei	1
+毛叶白面杜鹃	mao ye bai mian du juan	1
+毛叶盾翅藤	mao ye dun chi teng	1
+毛叶石楠	mao ye shi nan	1
+毛叶破布木	mao ye po bu mu	1
+毛叶紫菀木	mao ye zi wan mu	1
+毛叶红毛五加	mao ye hong mao wu jia	1
+毛叶红珠七	mao ye hong zhu qi	1
+毛叶绣线梅	mao ye xiu xian mei	1
+毛叶羽叶楸	mao ye yu ye qiu	1
+毛叶翅果麻	mao ye chi guo ma	1
+毛叶老牛筋	mao ye lao niu jin	1
+毛叶老鸦糊	mao ye lao ya hu	1
+毛叶肾蕨	mao ye shen jue	1
+毛叶胡椒	mao ye hu jiao	1
+毛叶腰骨藤	mao ye yao gu teng	1
+毛叶芋兰	mao ye yu lan	1
+毛叶苔草	mao ye tai cao	1
+毛叶苕子	mao ye shao zi	1
+毛叶苦郎藤	mao ye ku lang teng	1
+毛叶草血竭	mao ye cao xue jie	1
+毛叶菊酯	mao ye ju zhi	1
+毛叶葶苈	mao ye ting li	1
+毛叶蒲公英	mao ye pu gong ying	1
+毛叶蔓龙胆	mao ye man long dan	1
+毛叶蔗茅	mao ye zhe mao	1
+毛叶蔷薇	mao ye qiang wei	1
+毛叶藜芦	mao ye li lu	1
+毛叶藤仲	mao ye teng zhong	1
+毛叶蛇葡萄	mao ye she pu tao	1
+毛叶豆瓣绿	mao ye dou ban lv	1
+毛叶轮环藤	mao ye lun huan teng	1
+毛叶鄂报春	mao ye e bao chun	1
+毛叶钝果寄生	mao ye dun guo ji sheng	1
+毛叶铁线莲	mao ye tie xian lian	1
+毛叶铁苋菜	mao ye tie xian cai	1
+毛叶链珠藤	mao ye lian zhu teng	1
+毛叶锥头麻	mao ye zhui tou ma	1
+毛叶陕西蔷薇	mao ye shan xi qiang wei	1
+毛叶雀梅藤	mao ye que mei teng	1
+毛叶雪下红	mao ye xue xia hong	1
+毛叶青冈	mao ye qing gang	1
+毛叶飞蛾藤	mao ye fei e teng	1
+毛叶香茶菜	mao ye xiang cha cai	1
+毛叶高粱泡	mao ye gao liang pao	1
+毛叶鸡树条	mao ye ji shu tiao	1
+毛叶鸭舌疝	mao ye ya she shan	1
+毛叶黄杞	mao ye huang qi	1
+毛叶黄耆	mao ye huang qi	1
+毛大果虫实	mao da guo chong shi	1
+毛形线虫目	mao xing xian chong mu	1
+毛束草	mao shu cao	1
+毛果兴安虫实	mao guo xing an chong shi	1
+毛果垫柳	mao guo dian liu	1
+毛果绳虫实	mao guo sheng chong shi	1
+毛果草	mao guo cao	1
+毛果辽西虫实	mao guo liao xi chong shi	1
+毛枝蕨	mao zhi jue	1
+毛柱铁线莲	mao zhu tie xian lian	1
+毛核木	mao he mu	1
+毛沙芦草	mao sha lu cao	1
+毛癣菌疹	mao xuan jun zhen	1
+毛稃冰草	mao fu bing cao	1
+毛线虫	mao xian chong	1
+毛缘苔草	mao yuan tai cao	1
+毛肤石鳖亚目	mao fu shi bie ya mu	1
+毛肤石鳖目	mao fu shi bie mu	1
+毛脉华岩扇	mao mai hua yan shan	1
+毛腿吸血蝠	mao tui xi xue fu	1
+毛舌兰	mao she lan	1
+毛花假水晶兰	mao hua jia shui jing lan	1
+毛花猕猴桃	mao hua mi hou tao	1
+毛花野丁香	mao hua ye ding xiang	1
+毛苇谷草	mao wei gu cao	1
+毛苞飞蓬	mao bao fei peng	1
+毛药花	mao yao hua	1
+毛药藤	mao yao teng	1
+毛萼云南丁香	mao e yun nan ding xiang	1
+毛萼素馨	mao e su xin	1
+毛蕊草	mao rui cao	1
+毛蕊菊	mao rui ju	1
+毛薄叶冬青	mao bao ye dong qing	1
+毛虫婆婆纳	mao chong po po na	1
+毛蛏	mao cheng	1
+毛角蝽	mao jiao chun	1
+毛车藤	mao che teng	1
+毛长梗黄堇	mao chang geng huang jin	1
+毛鞍叶羊蹄甲	mao an ye yang ti jia	1
+毛顶蛾	mao ding e	1
+毛颖草	mao ying cao	1
+毛颚动物门	mao e dong wu men	1
+毛鳞蕨	mao lin jue	1
+毛麝香	mao she xiang	1
+毛鼻鲇	mao bi nian	1
+毡毛栒子	zhan mao xun zi	1
+毡毛紫菀	zhan mao zi wan	1
+毡毛薯蓣	zhan mao shu yu	1
+毡毛雪莲	zhan mao xue lian	1
+毡毛鼠李	zhan mao shu li	1
+气步虫甲	qi bu chong jia	1
+气泡鸟尾蛤	qi pao niao wei ha	1
+气球藻	qi qiu zao	1
+水丝梨	shui si li	1
+水丝麻	shui si ma	1
+水双鱼	shui shuang yu	1
+水团花	shui tuan hua	1
+水城菊石	shui cheng ju shi	1
+水木坚蚧	shui mu jian jie	1
+水杨梅片	shui yang mei pian	1
+水柏枝	shui bai zhi	1
+水棘针	shui ji zhen	1
+水椿象	shui chun xiang	1
+水珍鱼亚目	shui zhen yu ya mu	1
+水瓶鲸鱼	shui ping jing yu	1
+水甘草	shui gan cao	1
+水生哺乳动物	shui sheng bu ru dong wu	1
+水生真菌类	shui sheng zhen jun lei	1
+水生酸模	shui sheng suan mo	1
+水社柳	shui she liu	1
+水禾	shui he	1
+水穗草	shui sui cao	1
+水网藻	shui wang zao	1
+水芋	shui yu	1
+水芫花	shui yuan hua	1
+水花生叶甲	shui hua sheng ye jia	1
+水茫草	shui mang cao	1
+水茴草	shui hui cao	1
+水蔓青	shui man qing	1
+水蔗草	shui zhe cao	1
+水针鱼	shui zhen yu	1
+水鸟虱	shui niao shi	1
+水麦冬	shui mai dong	1
+水黄皮素	shui huang pi su	1
+水鼩	shui qu	1
+水龟甲	shui gui jia	1
+永发蟾蜍	yong fa chan chu	1
+永瓣藤	yong ban teng	1
+求米草	qiu mi cao	1
+江口萝卜猪	jiang kou luo bo zhu	1
+江西巴蜗牛	jiang xi ba wo niu	1
+污翅白眼鲛	wu chi bai yan jiao	1
+污色无翅刺䗛	wu se wu chi ci xiu	1
+沈氏叉棘䲢	shen shi cha ji teng	1
+沉水性水生植物	chen shui xing shui sheng zhi wu	1
+沙梅	sha mei	1
+沙氏鹿茸草	sha shi lu rong cao	1
+沙生岩菀	sha sheng yan wan	1
+沙生苔草	sha sheng tai cao	1
+沙生蜡菊	sha sheng la ju	1
+沙生鹤虱	sha sheng he shi	1
+沙鹀	sha wu	1
+沙鼠亚	sha shu ya	1
+沙龟	sha gui	1
+沟叶苔草	gou ye tai cao	1
+沟囊苔草	gou nang tai cao	1
+沟子荠	gou zi ji	1
+沟繁缕	gou fan lv	1
+沟颖草	gou ying cao	1
+河北堇菜	he bei jin cai	1
+河口长梗茶	he kou chang geng cha	1
+河滩岩黄耆	he tan yan huang qi	1
+油彩蜡膜虾	you cai la mo xia	1
+油栉虫亚目	you zhi chong ya mu	1
+油点草	you dian cao	1
+油蜡树	you la shu	1
+油麦吊云杉	you mai diao yun shan	1
+治疝草	zhi shan cao	1
+沼生忍冬	zhao sheng ren dong	1
+沼生橐吾	zhao sheng tuo wu	1
+沼生田菁	zhao sheng tian jing	1
+沼生繁缕	zhao sheng fan lv	1
+沼石蛾	zhao shi e	1
+沼螺	zhao luo	1
+泉灰蝶	quan hui die	1
+泛甲壳动物	fan jia qiao dong wu	1
+泡囊草	pao nang cao	1
+泡果沙拐枣	pao guo sha guai zao	1
+波叶杜鹃	bo ye du juan	1
+波叶海桐	bo ye hai tong	1
+波希鼠李皮	bo xi shu li pi	1
+波棱瓜	bo leng gua	1
+波氏阿利什霉	bo shi a li shi mei	1
+波氏霉样真菌	bo shi mei yang zhen jun	1
+波瓣兜兰	bo ban dou lan	1
+波纹蛾	bo wen e	1
+波长颌鱼	bo chang he yu	1
+泥蛉	ni ling	1
+泥鳉	ni jiang	1
+泽生苔草	ze sheng tai cao	1
+泽番椒	ze fan jiao	1
+泽米铁	ze mi tie	1
+泽苔草	ze tai cao	1
+洄游性鱼类	hui you xing yu lei	1
+洋红风铃木	yang hong feng ling mu	1
+洋金花酊	yang jin hua ding	1
+洛伦氏甲鳎	luo lun shi jia ta	1
+洞蛭	dong zhi	1
+洪氏环企鹅	hong shi huan qi e	1
+活性粪肠球菌	huo xing fen chang qiu jun	1
+活蹦乱跳的鸡	huo beng luan tiao de ji	1
+洼瓣花	wa ban hua	1
+流丹盈	liu dan ying	1
+流感病毒属型	liu gan bing du shu xing	1
+流石苔草	liu shi tai cao	1
+流石蛾	liu shi e	1
+流苏子	liu su zi	1
+浅虫勾氏介	qian chong gou shi jie	1
+浅裂剪秋罗	qian lie jian qiu luo	1
+浆果楝	jiang guo lian	1
+浆果苋	jiang guo xian	1
+浆果苔草	jiang guo tai cao	1
+浆果鹃	jiang guo juan	1
+浙江冬青	zhe jiang dong qing	1
+浙江橐吾	zhe jiang tuo wu	1
+浙江溲疏	zhe jiang sou shu	1
+浙江黄芩	zhe jiang huang qin	1
+浙皖绣球	zhe wan xiu qiu	1
+浙皖荚蒾	zhe wan jia mi	1
+浮叶慈姑	fu ye ci gu	1
+海乳草	hai ru cao	1
+海公鱼	hai gong yu	1
+海分枝杆菌	hai fen zhi gan jun	1
+海南素馨	hai nan su xin	1
+海南耳草	hai nan er cao	1
+海口河	hai kou he	1
+海头红	hai tou hong	1
+海桐叶白英	hai tong ye bai ying	1
+海檀木	hai tan mu	1
+海毛藻	hai mao zao	1
+海洋分枝杆菌	hai yang fen zhi gan jun	1
+海洋浮游生物	hai yang fu you sheng wu	1
+海洋螺菌目	hai yang luo jun mu	1
+海滨雀稗	hai bin que bai	1
+海珠斯萤叶甲	hai zhu si ying ye jia	1
+海盗章鱼	hai dao zhang yu	1
+海神石	hai shen shi	1
+海科维尔氏菌	hai ke wei er shi jun	1
+海绵基荸荠	hai mian ji bi qi	1
+海绵生物门	hai mian sheng wu men	1
+海罂粟	hai ying su	1
+海羊齿科	hai yang chi ke	1
+海蜂水母	hai feng shui mu	1
+海豹隐秘杆菌	hai bao yin mi gan jun	1
+海金沙散	hai jin sha san	1
+海金沙根	hai jin sha gen	1
+海金沙草	hai jin sha cao	1
+海雷菌属	hai lei jun shu	1
+海马鱼	hai ma yu	1
+海龙鱼亚目	hai long yu ya mu	1
+涅斯特连科氏菌	nie si te lian ke shi jun	1
+涎腺病毒	xian xian bing du	1
+涝峪苔草	lao yu tai cao	1
+润肺草	run fei cao	1
+淡水苏眉	dan shui su mei	1
+淡水豚	dan shui tun	1
+淡灰海蛇	dan hui hai she	1
+淡紫拟青霉	dan zi ni qing mei	1
+淡红素馨	dan hong su xin	1
+淡翅角石蛾	dan chi jiao shi e	1
+淡色苔草	dan se tai cao	1
+淡黄花百合	dan huang hua bai he	1
+深山粉蝶	shen shan fen die	1
+深水浮游生物	shen shui fu you sheng wu	1
+深海鼬鱼亚目	shen hai you yu ya mu	1
+深红红螺菌	shen hong hong luo jun	1
+深蓝蝴蝶	shen lan hu die	1
+清原龙胆	qing yuan long dan	1
+清水石楠	qing shui shi nan	1
+清澜叉牙𬶟	qing lan cha ya la	1
+清香木姜子	qing xiang mu jiang zi	1
+清香铁观音	qing xiang tie guan yin	1
+渔游蛇	yu you she	1
+温和性噬菌体	wen he xing shi jun ti	1
+温州长蒴苣苔	wen zhou chang shuo ju tai	1
+温灰蝶	wen hui die	1
+港湾鼠海豚	gang wan shu hai tun	1
+游动合子	you dong he zi	1
+游动孢囊	you dong bao nang	1
+游离细菌	you li xi jun	1
+渺螳	miao tang	1
+湄公河食螺龟	mei gong he shi luo gui	1
+湄公食螺龟	mei gong shi luo gui	1
+湖北侧褶蛙	hu bei ce zhe wa	1
+湖北络石	hu bei luo shi	1
+湖南角石	hu nan jiao shi	1
+湛江蟾蜍	zhan jiang chan chu	1
+湿地岩黄耆	shi di yan huang qi	1
+湿旱生植物	shi han sheng zhi wu	1
+溜叶含笑	liu ye han xiao	1
+溪居直口非鲫	xi ju zhi kou fei ji	1
+溪泥甲	xi ni jia	1
+溪生苔草	xi sheng tai cao	1
+溪银汉鱼	xi yin han yu	1
+溶原细菌	rong yuan xi jun	1
+溶组织阿米巴	rong zu zhi a mi ba	1
+滇川大步甲	dian chuan da bu jia	1
+滇桂艾纳香	dian gui ai na xiang	1
+滇池金线鲃	dian chi jin xian ba	1
+滇池高背鲫	dian chi gao bei ji	1
+滇糙叶树	dian cao ye shu	1
+滇藏细叶芹	dian zang xi ye qin	1
+滇西堇菜	dian xi jin cai	1
+滇西耳草	dian xi er cao	1
+滇观音草	dian guan yin cao	1
+滇飘拂草	dian piao fu cao	1
+滇鸡血藤	dian ji xue teng	1
+滇黄芩	dian huang qin	1
+滇龙胆草	dian long dan cao	1
+滑叶山姜	hua ye shan jiang	1
+滑桃树	hua tao shu	1
+滑茎苔草	hua jing tai cao	1
+滑顶薄壳鸟蛤	hua ding bao ke niao ha	1
+滑鳖	hua bie	1
+滑鳞蛇	hua lin she	1
+滤食性动物	lv shi xing dong wu	1
+滤食性鱼类	lv shi xing yu lei	1
+滨木患	bin mu huan	1
+滨枣	bin zao	1
+漂筏苔草	piao fa tai cao	1
+漆树叶甲	qi shu ye jia	1
+漏芦祁州漏芦	lou lu qi zhou lou lu	1
+漠蟾	mo chan	1
+潮滩科维尔氏菌	chao tan ke wei er shi jun	1
+澄广花	cheng guang hua	1
+澳东蛇	ao dong she	1
+澳石蝇	ao shi ying	1
+澳蛇	ao she	1
+澳远志	ao yuan zhi	1
+澳韭兰	ao jiu lan	1
+澳龟	ao gui	1
+激龙	ji long	1
+火炬兰	huo ju lan	1
+火烈鸟舌蜗牛	huo lie niao she wo niu	1
+火烧兰	huo shao lan	1
+火腿许水蚤	huo tui xu shui zao	1
+火蚁	huo yi	1
+火足岩非鲫	huo zu yan fei ji	1
+火鱿	huo you	1
+火鳞鳝鱼	huo lin shan yu	1
+火鸡禽腺病毒	huo ji qin xian bing du	1
+灯台细辛	deng tai xi xin	1
+灯笼鱼亚派	deng long yu ya pai	1
+灯笼鱼总目	deng long yu zong mu	1
+灯蛾噬虫霉	deng e shi chong mei	1
+灰化苔草	hui hua tai cao	1
+灰叶冬青	hui ye dong qing	1
+灰叶堇菜	hui ye jin cai	1
+灰叶梾木	hui ye lai mu	1
+灰叶稠李	hui ye chou li	1
+灰叶花楸	hui ye hua qiu	1
+灰叶茴芹	hui ye hui qin	1
+灰叶黄耆	hui ye huang qi	1
+灰岩喜鹊苣苔	hui yan xi que ju tai	1
+灰岩皱叶报春	hui yan zhou ye bao chun	1
+灰岩粗毛藤	hui yan cu mao teng	1
+灰岩紫地榆	hui yan zi di yu	1
+灰岩紫堇	hui yan zi jin	1
+灰岩肖韶子	hui yan xiao shao zi	1
+灰岩葶苈	hui yan ting li	1
+灰岩香茶菜	hui yan xiang cha cai	1
+灰帽苔草	hui mao tai cao	1
+灰枝翅子藤	hui zhi chi zi teng	1
+灰株苔草	hui zhu tai cao	1
+灰毛岩豆藤	hui mao yan dou teng	1
+灰毛豆	hui mao dou	1
+灰毡毛忍冬	hui zhan mao ren dong	1
+灰石藓	hui shi xian	1
+灰石鲈	hui shi lu	1
+灰绿叉毛蓬	hui lv cha mao peng	1
+灰背叶柯	hui bei ye ke	1
+灰脉苔草	hui mai tai cao	1
+灰色的短毛猫	hui se de duan mao mao	1
+灰裸顶鲷	hui luo ding diao	1
+灰黄青霉素菌	hui huang qing mei su jun	1
+灵芝菌片	ling zhi jun pian	1
+灶鸟	zao niao	1
+炉眼鱼	lu yan yu	1
+炭兽	tan shou	1
+炭烤鱿鱼	tan kao you yu	1
+炭疽芽孢杆菌	tan ju ya bao gan jun	1
+炭疽芽胞杆菌	tan ju ya bao gan jun	1
+炭角菌	tan jiao jun	1
+炮弹果	pao dan guo	1
+点叶冬青	dian ye dong qing	1
+点叶琼楠	dian ye qiong nan	1
+点叶苔草	dian ye tai cao	1
+点囊苔草	dian nang tai cao	1
+点斑原海豚	dian ban yuan hai tun	1
+点斑澳岩鲿	dian ban ao yan chang	1
+烟曲霉酸	yan qu mei suan	1
+烟曲霉醌	yan qu mei kun	1
+烟杆藓	yan gan xian	1
+烟熏鲑鱼	yan xun gui yu	1
+热原体	re yuan ti	1
+热带利士曼原虫	re dai li shi man yuan chong	1
+热带点斑原海豚	re dai dian ban yuan hai tun	1
+热带鱼弧菌	re dai yu hu jun	1
+热棒菌	re bang jun	1
+热球菌	re qiu jun	1
+热蛭	re zhi	1
+熏倒牛	xun dao niu	1
+燕尾佛法僧	yan wei fo fa seng	1
+燕尾蕨	yan wei jue	1
+燕青博鱼	yan qing bo yu	1
+燥原荠	zao yuan ji	1
+爪兽亚	zhao shou ya	1
+爪哇姜黄	zhao wa jiang huang	1
+爪哇穿山甲	zhao wa chuan shan jia	1
+爪瓣山柑	zhao ban shan gan	1
+爪甲团囊菌目	zhao jia tuan nang jun mu	1
+爬虫动物纲	pa chong dong wu gang	1
+爱巴非洲鸟蛤	ai ba fei zhou niao ha	1
+爱巴鸟尾蛤	ai ba niao wei ha	1
+版纳甜龙竹	ban na tian long zhu	1
+牙甲	ya jia	1
+牛冠状病毒	niu guan zhuang bing du	1
+牛分枝杆菌	niu fen zhi gan jun	1
+牛型布鲁菌	niu xing bu lu jun	1
+牛型放线菌	niu xing fang xian jun	1
+牛大力藤	niu da li teng	1
+牛奶菜	niu nai cai	1
+牛栓藤	niu shuan teng	1
+牛毛藓	niu mao xian	1
+牛筋条	niu jin tiao	1
+牛筋果	niu jin guo	1
+牛筋藤	niu jin teng	1
+牛舌藓	niu she xian	1
+牛蒡子大力子	niu bang zi da li zi	1
+牛蒡子苷	niu bang zi gan	1
+牛角兰	niu jiao lan	1
+牡丹草	mu dan cao	1
+牡蛎隐鱼	mu li yin yu	1
+牧根草	mu gen cao	1
+牧草盲蝽	mu cao mang chun	1
+犁嘴管	li zui guan	1
+犁头霉	li tou mei	1
+犬型亚	quan xing ya	1
+犬小孢子菌	quan xiao bao zi jun	1
+犬小芽胞菌	quan xiao ya bao jun	1
+犬腺病毒	quan xian bing du	1
+犬蝠	quan fu	1
+狐狸苔草	hu li tai cao	1
+狗尾巴花儿	gou wei ba hua er	1
+狗枣猕猴桃	gou zao mi hou tao	1
+狗筋蔓	gou jin man	1
+狗舌紫菀	gou she zi wan	1
+狗骨柴	gou gu chai	1
+狗鲨	gou sha	1
+独体层孔虫目	du ti ceng kong chong mu	1
+独叶一支花	du ye yi zhi hua	1
+独活重齿毛当归	du huo zhong chi mao dang gui	1
+独角蜣螂	du jiao qiang lang	1
+独龙叶䗛	du long ye xiu	1
+狭叶倭竹	xia ye wo zhu	1
+狭叶冬青	xia ye dong qing	1
+狭叶十大功劳	xia ye shi da gong lao	1
+狭叶南星	xia ye nan xing	1
+狭叶卷柏	xia ye juan bai	1
+狭叶吊兰	xia ye diao lan	1
+狭叶咖啡	xia ye ka fei	1
+狭叶坡垒	xia ye po lei	1
+狭叶山兰	xia ye shan lan	1
+狭叶山榄	xia ye shan lan	1
+狭叶山胡椒	xia ye shan hu jiao	1
+狭叶山芹	xia ye shan qin	1
+狭叶柴胡	xia ye chai hu	1
+狭叶栀子	xia ye zhi zi	1
+狭叶油茶	xia ye you cha	1
+狭叶海桐	xia ye hai tong	1
+狭叶瓦韦	xia ye wa wei	1
+狭叶白蝶兰	xia ye bai die lan	1
+狭叶百部	xia ye bai bu	1
+狭叶石韦	xia ye shi wei	1
+狭叶紫萁	xia ye zi qi	1
+狭叶绣球	xia ye xiu qiu	1
+狭叶荨麻	xia ye qian ma	1
+狭叶葡萄	xia ye pu tao	1
+狭叶蒲桃	xia ye pu tao	1
+狭叶藜芦	xia ye li lu	1
+狭叶费菜	xia ye fei cai	1
+狭叶野丁香	xia ye ye ding xiang	1
+狭叶黄精	xia ye huang jing	1
+狭叶龙舌兰	xia ye long she lan	1
+狭囊苔草	xia nang tai cao	1
+狭瓣木	xia ban mu	1
+狭瓣贝母兰	xia ban bei mu lan	1
+狭甲目	xia jia mu	1
+狭盐性生物	xia yan xing sheng wu	1
+狭穗苔草	xia sui tai cao	1
+狭翅兔儿风	xia chi tu er feng	1
+狭翅兔耳风	xia chi tu er feng	1
+狭翅巢蕨	xia chi chao jue	1
+狭翅弄蝶	xia chi nong die	1
+狭翅羊耳蒜	xia chi yang er suan	1
+狭腔芹	xia qiang qin	1
+狭荚黄耆	xia jia huang qi	1
+狭食性动物	xia shi xing dong wu	1
+狮色叉鼻鲀	shi se cha bi tun	1
+狸尾豆	li wei dou	1
+狼把草根	lang ba cao gen	1
+狼紫草	lang zi cao	1
+猎杀鳄鱼	lie sha e yu	1
+猎狐梗犬	lie hu geng quan	1
+猩猩海菊蛤	xing xing hai ju ha	1
+猪笼南星	zhu long nan xing	1
+猪笼草属植物	zhu long cao shu zhi wu	1
+猪红斑丹毒丝菌	zhu hong ban dan du si jun	1
+猪腰豆	zhu yao dou	1
+猪菜藤	zhu cai teng	1
+猫儿山掌突蟾	mao er shan zhang tu chan	1
+猫型亚	mao xing ya	1
+猬刺棘豆	wei ci ji dou	1
+猴疟原虫	hou nve yuan chong	1
+猿人北京种	yuan ren bei jing zhong	1
+猿猴亚	yuan hou ya	1
+玄海铠甲虾	xuan hai kai jia xia	1
+玉山南芥	yu shan nan jie	1
+玉山卫矛	yu shan wei mao	1
+玉山沙参	yu shan sha shen	1
+玉树冬虫夏草	yu shu dong chong xia cao	1
+玉树龙蒿	yu shu long hao	1
+玉筋鱼	yu jin yu	1
+玉簪叶韭	yu zan ye jiu	1
+玉绣球	yu xiu qiu	1
+玉虾	yu xia	1
+玉门黄耆	yu men huang qi	1
+玉鲳	yu chang	1
+玉黍螺形类	yu shu luo xing lei	1
+玉黍螺次目	yu shu luo ci mu	1
+王冠草	wang guan cao	1
+王鹫	wang jiu	1
+玛丽大口非鲫	ma li da kou fei ji	1
+玛利安娜狐蝠	ma li an na hu fu	1
+玛氏长阎甲	ma shi chang yan jia	1
+玛瑙果	ma nao guo	1
+玫灰蝶	mei hui die	1
+环口动物门	huan kou dong wu men	1
+环吻犁头鳐	huan wen li tou yao	1
+环根芹	huan gen qin	1
+环角石	huan jiao shi	1
+珀南布科鸺鹠	po nan bu ke xiu liu	1
+珀氏长吻松鼠	po shi chang wen song shu	1
+珊瑚兰	shan hu lan	1
+珍涡虫动物门	zhen wo chong dong wu men	1
+珍珠皱纹冠蚌	zhen zhu zhou wen guan bang	1
+珍珠茅族	zhen zhu mao zu	1
+珍珠荚蒾	zhen zhu jia mi	1
+珍珠鲍鱼	zhen zhu bao yu	1
+珍珠龙鱼	zhen zhu long yu	1
+珠子木	zhu zi mu	1
+球子蕨	qiu zi jue	1
+球孢枝孢菌	qiu bao zhi bao jun	1
+球孢白僵菌	qiu bao bai jiang jun	1
+球果假水晶兰	qiu guo jia shui jing lan	1
+球果植物门	qiu guo zhi wu men	1
+球果荠	qiu guo ji	1
+球果藤	qiu guo teng	1
+球柄兰	qiu bing lan	1
+球柱苔草	qiu zhu tai cao	1
+球状分生孢子	qiu zhuang fen sheng bao zi	1
+球盖蕨	qiu gai jue	1
+球穗扁莎	qiu sui bian sha	1
+球穗苔草	qiu sui tai cao	1
+球穗草	qiu sui cao	1
+球结苔草	qiu jie tai cao	1
+球花豆	qiu hua dou	1
+球药隔重楼	qiu yao ge chong lou	1
+球趾虎	qiu zhi hu	1
+琉球叉柱兰	liu qiu cha zhu lan	1
+琉球鳖甲蜗牛	liu qiu bie jia wo niu	1
+琴叶喜林芋	qin ye xi lin yu	1
+琴叶球兰	qin ye qiu lan	1
+琴叶紫菀	qin ye zi wan	1
+琴脂鲤亚目	qin zhi li ya mu	1
+琵琶鼠鱼	pi pa shu yu	1
+琼岛岩黄树	qiong dao yan huang shu	1
+琼岛羊蹄甲	qiong dao yang ti jia	1
+琼斯氏共生菌	qiong si shi gong sheng jun	1
+琼梅	qiong mei	1
+瑞香缬草	rui xiang xie cao	1
+瑶山丁公藤	yao shan ding gong teng	1
+瓜叶帚菊	gua ye zhou ju	1
+瓜头鲸	gua tou jing	1
+瓜槌草	gua chui cao	1
+瓜蒌皮双边栝楼	gua lou pi shuang bian gua lou	1
+瓜蒌皮栝楼	gua lou pi gua lou	1
+瓜蝽	gua chun	1
+瓢蜡蝉	piao la chan	1
+瓣甲鱼	ban jia yu	1
+瓣蕊花	ban rui hua	1
+瓦氏蝰鱼	wa shi kui yu	1
+瓦理棕	wa li zong	1
+瓦鲽	wa die	1
+瓶头菊	ping tou ju	1
+瓶尔小草目	ping er xiao cao mu	1
+瓶梗孢子	ping geng bao zi	1
+瓶花木	ping hua mu	1
+瓷蟹	ci xie	1
+甄氏外瓶霉	zhen shi wai ping mei	1
+甘牛至叶	gan niu zhi ye	1
+甘肃野丁香	gan su ye ding xiang	1
+甘肃鼢鼠	gan su fen shu	1
+甘草胀果甘草	gan cao zhang guo gan cao	1
+甘薯象甲	gan shu xiang jia	1
+甘青瑞香	gan qing rui xiang	1
+甜果藤	tian guo teng	1
+甜菜象甲	tian cai xiang jia	1
+甜菜跳甲	tian cai tiao jia	1
+甜菜龟甲	tian cai gui jia	1
+田基麻	tian ji ma	1
+田林姜花	tian lin jiang hua	1
+田繁缕	tian fan lv	1
+田蓼草	tian liao cao	1
+甲仙烟管蜗牛	jia xian yan guan wo niu	1
+甲型冠状病毒	jia xing guan zhuang bing du	1
+甲壳动物亚门	jia qiao dong wu ya men	1
+甲拉马先蒿	jia la ma xian hao	1
+甲棘背鱼亚目	jia ji bei yu ya mu	1
+甲状丽鱼	jia zhuang li yu	1
+甲胁虱	jia xie shi	1
+甲胄鱼纲	jia zhou yu gang	1
+申克孢子丝菌	shen ke bao zi si jun	1
+电银光鱼	dian yin guang yu	1
+电鳗亚	dian man ya	1
+画眉口孵非鲫	hua mei kou fu fei ji	1
+画笔菊	hua bi ju	1
+留萼木	liu e mu	1
+畦畔莎草	qi pan suo cao	1
+番樱桃	fan ying tao	1
+番泻叶狭叶番泻	fan xie ye xia ye fan xie	1
+番茄斑萎病毒	fan qie ban wei bing du	1
+畸羊齿	ji yang chi	1
+疆南星	jiang nan xing	1
+疏叶卷柏	shu ye juan bai	1
+疏叶崖豆	shu ye ya dou	1
+疏叶杜鹃	shu ye du juan	1
+疏果石丁香	shu guo shi ding xiang	1
+疏果苔草	shu guo tai cao	1
+疏柔毛罗勒	shu rou mao luo le	1
+疏毛圆锥乌头	shu mao yuan zhui wu tou	1
+疏穗嵩草	shu sui song cao	1
+疏穗莎草	shu sui suo cao	1
+疏花丁公藤	shu hua ding gong teng	1
+疏花剪股颖	shu hua jian gu ying	1
+疏花岩黄耆	shu hua yan huang qi	1
+疏花水柏枝	shu hua shui bai zhi	1
+疏鳞莎草	shu lin suo cao	1
+疑螳	yi tang	1
+疗齿草	liao chi cao	1
+疣冠苔	you guan tai	1
+疣叶暗罗	you ye an luo	1
+疣囊苔草	you nang tai cao	1
+疣状毛癣菌	you zhuang mao xuan jun	1
+疣状瓶霉	you zhuang ping mei	1
+疣蜥	you xi	1
+疣足幼虫	you zu you chong	1
+疮痍满	chuang yi man	1
+瘤冠麻	liu guan ma	1
+瘤囊苔草	liu nang tai cao	1
+瘤子草	liu zi cao	1
+瘤果芹	liu guo qin	1
+瘤石蛾	liu shi e	1
+瘤突巨腹标本甲	liu tu ju fu biao ben jia	1
+瘤糖茶藨子	liu tang cha biao zi	1
+瘦房兰	shou fang lan	1
+瘿绵蚜	ying mian ya	1
+登革热型黄病毒	deng ge re xing huang bing du	1
+白令海平鲉	bai ling hai ping you	1
+白令海扁鸟蛤	bai ling hai bian niao ha	1
+白令海鳒鲽	bai ling hai jian die	1
+白假丝酵母	bai jia si jiao mu	1
+白假丝酵母菌	bai jia si jiao mu jun	1
+白僵蚕散	bai jiang can san	1
+白刺	bai ci	1
+白刺金琥	bai ci jin hu	1
+白前柳叶白前	bai qian liu ye bai qian	1
+白叉丝单囊壳	bai cha si dan nang ke	1
+白口尾甲鲹	bai kou wei jia shen	1
+白叶花楸	bai ye hua qiu	1
+白吻斑纹海豚	bai wen ban wen hai tun	1
+白土苓	bai tu ling	1
+白垩假木贼	bai e jia mu zei	1
+白垩刺皮耳	bai e ci pi er	1
+白垩奇异伪蕈甲	bai e qi yi wei xun jia	1
+白垩异特伪蕈甲	bai e yi te wei xun jia	1
+白垩掠兽目	bai e lve shou mu	1
+白垩纪蜥蜴	bai e ji xi yi	1
+白垩纪龟类	bai e ji gui lei	1
+白头翁草	bai tou weng cao	1
+白帝猪尾鼠	bai di zhu wei shu	1
+白扦云杉	bai qian yun shan	1
+白斑口孵非鲫	bai ban kou fu fei ji	1
+白斑孵非鲫	bai ban fu fei ji	1
+白方头鱼	bai fang tou yu	1
+白月镰翅绿尺蛾	bai yue lian chi lv chi e	1
+白果树街	bai guo shu jie	1
+白果槲寄生	bai guo hu ji sheng	1
+白果花楸	bai guo hua qiu	1
+白枝羊蹄甲	bai zhi yang ti jia	1
+白桐叶	bai tong ye	1
+白榄根	bai lan gen	1
+白毒鹅膏菌	bai du e gao jun	1
+白毛藤根	bai mao teng gen	1
+白浆藤	bai jiang teng	1
+白点兰	bai dian lan	1
+白点宽吻鲀	bai dian kuan wen tun	1
+白点细吻海豚	bai dian xi wen hai tun	1
+白环藤	bai huan teng	1
+白珠子草	bai zhu zi cao	1
+白珠树	bai zhu shu	1
+白皮素馨	bai pi su xin	1
+白眼雄果蝇	bai yan xiong guo ying	1
+白碟海扇蛤	bai die hai shan ha	1
+白簕根	bai le gen	1
+白翅海番鸭	bai chi hai fan ya	1
+白翅黑浮鸥	bai chi hei fu ou	1
+白翅黑海番鸭	bai chi hei hai fan ya	1
+白翅黑燕鸥	bai chi hei yan ou	1
+白翼吸血蝠	bai yi xi xue fu	1
+白背黄花稔	bai bei huang hua ren	1
+白芥子灸	bai jie zi jiu	1
+白花台东红门兰	bai hua tai dong hong men lan	1
+白花四川鹅绒藤	bai hua si chuan e rong teng	1
+白花夏枯草	bai hua xia ku cao	1
+白花多叶斑叶兰	bai hua duo ye ban ye lan	1
+白花小叶蓝丁香	bai hua xiao ye lan ding xiang	1
+白花小松	bai hua xiao song	1
+白花川滇米口袋	bai hua chuan dian mi kou dai	1
+白花毛蕊红山茶	bai hua mao rui hong shan cha	1
+白花珍珠草	bai hua zhen zhu cao	1
+白花球蕊五味子	bai hua qiu rui wu wei zi	1
+白花白头翁	bai hua bai tou weng	1
+白花益母草	bai hua yi mu cao	1
+白花矮陀陀	bai hua ai tuo tuo	1
+白花筋骨草	bai hua jin gu cao	1
+白花蛇丸	bai hua she wan	1
+白花蛇散	bai hua she san	1
+白花长瓣铁线莲	bai hua chang ban tie xian lian	1
+白花长距虾脊兰	bai hua chang ju xia ji lan	1
+白花风不动	bai hua feng bu dong	1
+白花鬼灯笼	bai hua gui deng long	1
+白苏梗	bai su geng	1
+白茅根汁	bai mao gen zhi	1
+白茅根汤	bai mao gen tang	1
+白萼素馨	bai e su xin	1
+白蒺藜散	bai ji li san	1
+白蔓草虫豆	bai man cao chong dou	1
+白蚁孢子杆菌	bai yi bao zi gan jun	1
+白蛾周氏啮小蜂	bai e zhou shi nie xiao feng	1
+白蝶珍珠蛤	bai die zhen zhu ha	1
+白豆蔻花	bai dou kou hua	1
+白足澳洲林鼠	bai zu ao zhou lin shu	1
+白边侧足海天牛	bai bian ce zu hai tian niu	1
+白雉鱼形介	bai zhi yu xing jie	1
+白顶刺铠虾	bai ding ci kai xia	1
+白顶峰尺蛾	bai ding feng chi e	1
+白顶早熟禾	bai ding zao shu he	1
+白顶玄燕鸥	bai ding xuan yan ou	1
+白鱼骨令箭	bai yu gu ling jian	1
+百步金钱豹	bai bu jin qian bao	1
+百簕花	bai le hua	1
+百色闭壳龟	bai se bi ke gui	1
+百花蒿	bai hua hao	1
+百部对叶百部	bai bu dui ye bai bu	1
+百骑大栗树	bai qi da li shu	1
+皂帽花	zao mao hua	1
+皮炎外瓶霉	pi yan wai ping mei	1
+皮蝇	pi ying	1
+皱叶忍冬	zhou ye ren dong	1
+皱叶木兰	zhou ye mu lan	1
+皱叶椒草	zhou ye jiao cao	1
+皱叶海桐	zhou ye hai tong	1
+皱叶留兰香	zhou ye liu lan xiang	1
+皱叶芥菜	zhou ye jie cai	1
+皱叶酸模	zhou ye suan mo	1
+皱叶鸦葱	zhou ye ya cong	1
+皱叶麒麟	zhou ye qi lin	1
+皱叶黄杨	zhou ye huang yang	1
+皱果苔草	zhou guo tai cao	1
+皱果蛇莓	zhou guo she mei	1
+皱柄冬青	zhou bing dong qing	1
+皱棱球	zhou leng qiu	1
+皱球蛇菰	zhou qiu she gu	1
+皱籽栝楼	zhou zi gua lou	1
+皱羊齿	zhou yang chi	1
+皱背叶甲	zhou bei ye jia	1
+皱萼栝楼	zhou e gua lou	1
+皱萼蒲桃	zhou e pu tao	1
+皱蒴藓	zhou shuo xian	1
+盆架树	pen jia shu	1
+盈江素馨	ying jiang su xin	1
+益生酵母菌	yi sheng jiao mu jun	1
+盐杆菌	yan gan jun	1
+盐爪爪	yan zhao zhao	1
+盐生杜氏藻	yan sheng du shi zao	1
+盐穗木	yan sui mu	1
+盐节木	yan jie mu	1
+盒果藤	he guo teng	1
+盔唇瓢虫族	kui chun piao chong zu	1
+盖刺鱼	gai ci yu	1
+盖普提鱼	gai pu ti yu	1
+盖裂果	gai lie guo	1
+盘叶忍冬	pan ye ren dong	1
+盘基网柄菌	pan ji wang bing jun	1
+盘果碱蓬	pan guo jian peng	1
+盘果草	pan guo cao	1
+盘果菊	pan guo ju	1
+盘鳖	pan bie	1
+盲蛇蛉	mang she ling	1
+直唇姜	zhi chun jiang	1
+直果草	zhi guo cao	1
+直泳动物门	zhi yong dong wu men	1
+直穗苔草	zhi sui tai cao	1
+直立婆婆纳	zhi li po po na	1
+直芒草	zhi mang cao	1
+直蒴苔	zhi shuo tai	1
+直角石	zhi jiao shi	1
+盾叶薯蓣	dun ye shu yu	1
+盾形毛肤石鳖	dun xing mao fu shi bie	1
+盾果草	dun guo cao	1
+盾柄兰	dun bing lan	1
+盾甲蜥	dun jia xi	1
+盾籽穗叶藤	dun zi sui ye teng	1
+盾翅藤	dun chi teng	1
+盾苞藤	dun bao teng	1
+盾蟾	dun chan	1
+眉县苔草	mei xian tai cao	1
+眉形毛肤石鳖	mei xing mao fu shi bie	1
+眉毛肤石鳖	mei mao fu shi bie	1
+真双子叶植物	zhen shuang zi ye zhi wu	1
+真手盗龙类	zhen shou dao long lei	1
+真曲巴非蛤	zhen qu ba fei ha	1
+真核生物域	zhen he sheng wu yu	1
+真水母纲	zhen shui mu gang	1
+真灵长大目	zhen ling zhang da mu	1
+真爬行动物	zhen pa xing dong wu	1
+真球虫	zhen qiu chong	1
+真盔甲鱼目	zhen kui jia yu mu	1
+真穗草	zhen sui cao	1
+真红树植物	zhen hong shu zhi wu	1
+真维管植物	zhen wei guan zhi wu	1
+真节肢动物	zhen jie zhi dong wu	1
+真菌竹黄	zhen jun zhu huang	1
+真蛇尾	zhen she wei	1
+真螈	zhen yuan	1
+真螯肢类	zhen ao zhi lei	1
+真软甲亚纲	zhen ruan jia ya gang	1
+真鸟掌翼龙类	zhen niao zhang yi long lei	1
+眼带直口非鲫	yan dai zhi kou fei ji	1
+眼形隐板石鳖	yan xing yin ban shi bie	1
+眼树莲	yan shu lian	1
+眼纹斑叩甲	yan wen ban kou jia	1
+眼纹直口非鲫	yan wen zhi kou fei ji	1
+眼镜凯门鳄	yan jing kai men e	1
+睛斑岩沙鲽	jing ban yan sha die	1
+睫螳	jie tang	1
+瞻星鱼	zhan xing yu	1
+矛叶瘤蕨	mao ye liu jue	1
+矛叶荩草	mao ye jin cao	1
+矛叶飞蓬	mao ye fei peng	1
+矛尾鱼亚目	mao wei yu ya mu	1
+矛齿鱼	mao chi yu	1
+矛齿鱼亚目	mao chi yu ya mu	1
+矢叶橐吾	shi ye tuo wu	1
+矩圆叶椴	ju yuan ye duan	1
+短体线虫	duan ti xian chong	1
+短冠草	duan guan cao	1
+短叶二柱苔	duan ye er zhu tai	1
+短叶假木贼	duan ye jia mu zei	1
+短叶假糙苏	duan ye jia cao su	1
+短叶柳叶菜	duan ye liu ye cai	1
+短叶核果茶	duan ye he guo cha	1
+短叶毛折柄茶	duan ye mao zhe bing cha	1
+短叶水石榕	duan ye shui shi rong	1
+短叶水蜈蚣	duan ye shui wu gong	1
+短叶江西小檗	duan ye jiang xi xiao bo	1
+短叶石楠	duan ye shi nan	1
+短叶秦岭藤	duan ye qin ling teng	1
+短叶紫晶报春	duan ye zi jing bao chun	1
+短叶红豆杉	duan ye hong dou shan	1
+短叶罗汉松	duan ye luo han song	1
+短叶胡枝子	duan ye hu zhi zi	1
+短叶茳芏	duan ye jiang du	1
+短叶荷包槲	duan ye he bao hu	1
+短叶虾脊兰	duan ye xia ji lan	1
+短叶赤车	duan ye chi che	1
+短叶锦鸡儿	duan ye jin ji er	1
+短叶香茶菜	duan ye xiang cha cai	1
+短叶马尾松	duan ye ma wei song	1
+短叶黄秦艽	duan ye huang qin jiao	1
+短吻鼻鱼	duan wen bi yu	1
+短唇鸟巢兰	duan chun niao chao lan	1
+短啄蒲公英	duan zhuo pu gong ying	1
+短嘴圆尾鹱	duan zui yuan wei hu	1
+短头抹香鲸	duan tou mo xiang jing	1
+短孔甲螨股	duan kong jia man gu	1
+短小棒状杆菌	duan xiao bang zhuang gan jun	1
+短尖苔草	duan jian tai cao	1
+短尾仓鼠	duan wei cang shu	1
+短序厚壳桂	duan xu hou ke gui	1
+短序唇苣苔	duan xu chun ju tai	1
+短序大野豌豆	duan xu da ye wan dou	1
+短序怀春檀	duan xu huai chun tan	1
+短序杜茎山	duan xu du jing shan	1
+短序杭子梢	duan xu hang zi shao	1
+短序润楠	duan xu run nan	1
+短序石豆兰	duan xu shi dou lan	1
+短序算珠豆	duan xu suan zhu dou	1
+短序落葵薯	duan xu luo kui shu	1
+短序蒲桃	duan xu pu tao	1
+短序蓝叶藤	duan xu lan ye teng	1
+短序野木瓜	duan xu ye mu gua	1
+短序铁苋菜	duan xu tie xian cai	1
+短序隔距兰	duan xu ge ju lan	1
+短序鹅掌柴	duan xu e zhang chai	1
+短序黑三棱	duan xu hei san leng	1
+短手桃花水母	duan shou tao hua shui mu	1
+短星菊	duan xing ju	1
+短枝假木贼	duan zhi jia mu zei	1
+短枝六道木	duan zhi liu dao mu	1
+短枝发草	duan zhi fa cao	1
+短枝小煤炱	duan zhi xiao mei tai	1
+短枝干星珊瑚	duan zhi gan xing shan hu	1
+短枝拟平藓	duan zhi ni ping xian	1
+短枝木麻黄	duan zhi mu ma huang	1
+短枝香草	duan zhi xiang cao	1
+短枝黄金竹	duan zhi huang jin zhu	1
+短柱对叶兰	duan zhu dui ye lan	1
+短柱弓果藤	duan zhu gong guo teng	1
+短柱朝鲜柳	duan zhu chao xian liu	1
+短柱滇刺榄	duan zhu dian ci lan	1
+短柱络石	duan zhu luo shi	1
+短柱肖菝葜	duan zhu xiao ba qia	1
+短梗华南桤叶树	duan geng hua nan qi ye shu	1
+短梗浙江铃子香	duan geng zhe jiang ling zi xiang	1
+短梗稠李	duan geng chou li	1
+短檐苣苔	duan yan ju tai	1
+短毛叶头过路黄	duan mao ye tou guo lu huang	1
+短毛唇柱苣苔	duan mao chun zhu ju tai	1
+短海蛾鱼	duan hai e yu	1
+短瓣兰	duan ban lan	1
+短痣蚜	duan zhi ya	1
+短穗多枝扁莎	duan sui duo zhi bian sha	1
+短穗竹	duan sui zhu	1
+短筒苣苔	duan tong ju tai	1
+短翅天牛	duan chi tian niu	1
+短翅拟蜢跳螳	duan chi ni meng tiao tang	1
+短翅细腹食蚜蝇	duan chi xi fu shi ya ying	1
+短翅菊虎	duan chi ju hu	1
+短翅迅足长蝽	duan chi xun zu chang chun	1
+短翼岩黄耆	duan yi yan huang qi	1
+短翼岩黄芪	duan yi yan huang qi	1
+短肠蕨	duan chang jue	1
+短肢攀蜥	duan zhi pan xi	1
+短肢领航鲸	duan zhi ling hang jing	1
+短肢龙蜥	duan zhi long xi	1
+短舌匹菊	duan she pi ju	1
+短舌紫菀	duan she zi wan	1
+短舌菊	duan she ju	1
+短节蜂	duan jie feng	1
+短芒苔草	duan mang tai cao	1
+短苞叉毛蓬	duan bao cha mao peng	1
+短药蒲桃	duan yao pu tao	1
+短萼素馨	duan e su xin	1
+短葶苔草	duan ting tai cao	1
+短蜴脂鲤	duan yi zhi li	1
+短裂苦苣菜	duan lie ku ju cai	1
+短角亚	duan jiao ya	1
+短足石豆兰	duan zu shi dou lan	1
+短跗虫	duan fu chong	1
+短距小红门兰	duan ju xiao hong men lan	1
+短轴臭黄堇	duan zhou chou huang jin	1
+短轴莠竹	duan zhou you zhu	1
+短锥果葶苈	duan zhui guo ting li	1
+短锥玉山竹	duan zhui yu shan zhu	1
+短锥花小檗	duan zhui hua xiao bo	1
+短锥花树萝卜	duan zhui hua shu luo bo	1
+短锥香茶菜	duan zhui xiang cha cai	1
+短须奈氏鳕	duan xu nai shi xue	1
+短须毛七星莲	duan xu mao qi xing lian	1
+短须盘唇鲿	duan xu pan chun chang	1
+短须突吻鳕	duan xu tu wen xue	1
+短须鳗鳞鳕	duan xu man lin xue	1
+短颈藓	duan jing xian	1
+短颖草	duan ying cao	1
+短鳄齿鱼	duan e chi yu	1
+短鳍茴鱼	duan qi hui yu	1
+短鳐	duan yao	1
+短鳞苔草	duan lin tai cao	1
+短齿白毛假糙苏	duan chi bai mao jia cao su	1
+矮丛光蒿	ai cong guang hao	1
+矮伞芹	ai san qin	1
+矮兔耳草	ai tu er cao	1
+矮垂头菊	ai chui tou ju	1
+矮天名精	ai tian ming jing	1
+矮孩儿草	ai hai er cao	1
+矮尖瓣芹	ai jian ban qin	1
+矮悬钩子	ai xuan gou zi	1
+矮星宿菜	ai xing xiu cai	1
+矮柱兰	ai zhu lan	1
+矮株龙葵	ai zhu long kui	1
+矮沙冬青	ai sha dong qing	1
+矮灯心草	ai deng xin cao	1
+矮灰毛豆	ai hui mao dou	1
+矮狐尾藻	ai hu wei zao	1
+矮生嵩草	ai sheng song cao	1
+矮生忍冬	ai sheng ren dong	1
+矮生杜鹃	ai sheng du juan	1
+矮生栒子	ai sheng xun zi	1
+矮眼子菜	ai yan zi cai	1
+矮紫苞鸢尾	ai zi bao yuan wei	1
+矮紫金牛	ai zi jin niu	1
+矮翠雀花	ai cui que hua	1
+矮胡麻草	ai hu ma cao	1
+矮草沙蚕	ai cao sha can	1
+矮蔺藨草	ai lin biao cao	1
+矮虎耳草	ai hu er cao	1
+矮蝇子草	ai ying zi cao	1
+矮螺旋狸藻	ai luo xuan li zao	1
+矮裸柱草	ai luo zhu cao	1
+矮陷繁缕	ai xian fan lv	1
+矮高原芥	ai gao yuan jie	1
+矮高山栎	ai gao shan li	1
+矮鳄鱼	ai e yu	1
+矮黑三棱	ai hei san leng	1
+矮齿缘草	ai chi yuan cao	1
+石丁香	shi ding xiang	1
+石决明汤	shi jue ming tang	1
+石卷柏	shi juan bai	1
+石台鳑鲏	shi tai pang pi	1
+石吊兰片	shi diao lan pian	1
+石吊兰素	shi diao lan su	1
+石基麻盖菌	shi ji ma gai jun	1
+石山棕	shi shan zong	1
+石峰杜鹃	shi feng du juan	1
+石斛属物种	shi hu shu wu zhong	1
+石木姜子	shi mu jiang zi	1
+石松植物门	shi song zhi wu men	1
+石枚冬青	shi mei dong qing	1
+石果鹤虱	shi guo he shi	1
+石柱珊瑚	shi zhu shan hu	1
+石核木	shi he mu	1
+石灰花楸	shi hui hua qiu	1
+石炭兽	shi tan shou	1
+石燕贝	shi yan bei	1
+石爬大咽非鲫	shi pa da yan fei ji	1
+石生紫菀	shi sheng zi wan	1
+石生耳蕨	shi sheng er jue	1
+石生蒲桃	shi sheng pu tao	1
+石生针茅	shi sheng zhen mao	1
+石生黄堇	shi sheng huang jin	1
+石生黄耆	shi sheng huang qi	1
+石胡莩	shi hu fu	1
+石花肺鱼	shi hua fei yu	1
+石苔花	shi tai hua	1
+石萝藦	shi luo mo	1
+石钟花	shi zhong hua	1
+石门毛蕨	shi men mao jue	1
+石隙紫堇	shi xi zi jin	1
+石鳖杆菌目	shi bie gan jun mu	1
+石龙刍	shi long chu	1
+石龙子下目	shi long zi xia mu	1
+石龙芽草	shi long ya cao	1
+矶甲鲶	ji jia nian	1
+矶蟹	ji xie	1
+砂引草	sha yin cao	1
+砂生槐子	sha sheng huai zi	1
+破故纸散	po gu zhi san	1
+破风藤	po feng teng	1
+砾石棘豆	li shi ji dou	1
+硅质海绵类	gui zhi hai mian lei	1
+硕蜚蠊	shuo fei lian	1
+硕蝽	shuo chun	1
+硝化螺旋菌目	xiao hua luo xuan jun mu	1
+硝化螺旋菌纲	xiao hua luo xuan jun gang	1
+硝化螺旋菌门	xiao hua luo xuan jun men	1
+硫磺鹀	liu huang wu	1
+硬叶丹桂	ying ye dan gui	1
+硬叶兜兰	ying ye dou lan	1
+硬叶木蓝	ying ye mu lan	1
+硬叶植物	ying ye zhi wu	1
+硬叶葱草	ying ye cong cao	1
+硬叶蒲桃	ying ye pu tao	1
+硬果苔草	ying guo tai cao	1
+硬柄皮伞	ying bing pi san	1
+硬皮豆	ying pi dou	1
+硬骨鱼亚纲	ying gu yu ya gang	1
+硬骨鱼总纲	ying gu yu zong gang	1
+硬骨鱼高纲	ying gu yu gao gang	1
+碎叶岩风	sui ye yan feng	1
+碧丝巨鸟企鹅	bi si ju niao qi e	1
+碧彩柱	bi cai zhu	1
+碱地肤	jian di fu	1
+碱毛茛	jian mao gen	1
+碳烤鱿鱼	tan kao you yu	1
+礁岩凤尾藓	jiao yan feng wei xian	1
+神火飞鸦	shen huo fei ya	1
+福寿草片	fu shou cao pian	1
+福木	fu mu	1
+福王草	fu wang cao	1
+福萨里	fu sa li	1
+禾叶兰	he ye lan	1
+禾叶嵩草	he ye song cao	1
+禾叶蕨	he ye jue	1
+禾本科作物	he ben ke zuo wu	1
+禾状扁莎	he zhuang bian sha	1
+禾状苔草	he zhuang tai cao	1
+禾秆苔草	he gan tai cao	1
+秀丽兜兰	xiu li dou lan	1
+秀丽缬草	xiu li xie cao	1
+秀丽苔草	xiu li tai cao	1
+秀柱花	xiu zhu hua	1
+秃疮花	tu chuang hua	1
+秆叶苔草	gan ye tai cao	1
+秋分草	qiu fen cao	1
+秋天的刀鱼	qiu tian de dao yu	1
+秋天的柿子	qiu tian de shi zi	1
+秋天的芦苇	qiu tian de lu wei	1
+秋生苔草	qiu sheng tai cao	1
+种子岛铠甲虾	zhong zi dao kai jia xia	1
+种子植物总门	zhong zi zhi wu zong men	1
+种子植物超门	zhong zi zhi wu chao men	1
+种子植物门	zhong zi zhi wu men	1
+种子蕨纲	zhong zi jue gang	1
+科克威克斯杆菌	ke ke wei ke si gan jun	1
+科学拟刺铠虾	ke xue ni ci kai xia	1
+科尔达黑粉菌	ke er da hei fen jun	1
+科恩氏假鳃鳉	ke en shi jia sai jiang	1
+科氏假鳃鳉	ke shi jia sai jiang	1
+秕糠马拉癣菌	bi kang ma la xuan jun	1
+秤钩风	cheng gou feng	1
+秦艽小秦艽	qin jiao xiao qin jiao	1
+秽蝇	hui ying	1
+稀花苔草	xi hua tai cao	1
+穗序鹅掌柴	sui xu e zhang chai	1
+穗花婆婆纳	sui hua po po na	1
+穗花棋盘脚	sui hua qi pan jiao	1
+穗花蛇菰	sui hua she gu	1
+穗花野丁香	sui hua ye ding xiang	1
+穗花韭	sui hua jiu	1
+穴子蕨	xue zi jue	1
+穴居毒蛛	xue ju du zhu	1
+穴果木	xue guo mu	1
+穴栖大咽非鲫	xue qi da yan fei ji	1
+穴蜚蠊	xue fei lian	1
+穴鼠	xue shu	1
+空棱芹	kong leng qin	1
+空球藻	kong qiu zao	1
+空肠弯曲杆菌	kong chang wan qu gan jun	1
+空肠结肠弯曲菌	kong chang jie chang wan qu jun	1
+空茎岩黄耆	kong jing yan huang qi	1
+空角石	kong jiao shi	1
+穿孔贝	chuan kong bei	1
+穿山甲木鼻白蚁	chuan shan jia mu bi bai yi	1
+穿心草	chuan xin cao	1
+穿鞘花	chuan qiao hua	1
+穿骨草	chuan gu cao	1
+突眼蝇	tu yan ying	1
+窄叶乳菀	zhai ye ru wan	1
+窄叶大戟	zhai ye da ji	1
+窄叶枇杷	zhai ye pi pa	1
+窄叶泽泻	zhai ye ze xie	1
+窄叶火棘	zhai ye huo ji	1
+窄叶石楠	zhai ye shi nan	1
+窄叶竹柏	zhai ye zhu bai	1
+窄叶芍药	zhai ye shao yao	1
+窄叶苔草	zhai ye tai cao	1
+窄叶荛花	zhai ye rao hua	1
+窄叶青冈	zhai ye qing gang	1
+窄基红褐柃	zhai ji hong he ling	1
+窄果脆兰	zhai guo cui lan	1
+窄穗莎草	zhai sui suo cao	1
+窄膜棘豆	zhai mo ji dou	1
+立克次氏体目	li ke ci shi ti mu	1
+立方水母纲	li fang shui mu gang	1
+端毛轮幼虫	duan mao lun you chong	1
+竹叶椒片	zhu ye jiao pian	1
+竹叶蒲桃	zhu ye pu tao	1
+竹叶蕉	zhu ye jiao	1
+竹叶青冈	zhu ye qing gang	1
+竹叶非攻	zhu ye fei gong	1
+竹叶黄酮	zhu ye huang tong	1
+竹枝毛兰	zhu zhi mao lan	1
+竹节树	zhu jie shu	1
+竹节蓼	zhu jie liao	1
+竹茎兰	zhu jing lan	1
+竹藓	zhu xian	1
+竹针鱼	zhu zhen yu	1
+笔仔草	bi zai cao	1
+笔筒草	bi tong cao	1
+笔花豆	bi hua dou	1
+等辐骨虫目	deng fu gu chong mu	1
+等辐骨虫纲	deng fu gu chong gang	1
+筋骨草片	jin gu cao pian	1
+筒瓣兰	tong ban lan	1
+筒穗草	tong sui cao	1
+算珠豆	suan zhu dou	1
+管口鱼	guan kou yu	1
+管氏肿腿蜂	guan shi zhong tui feng	1
+管笔石目	guan bi shi mu	1
+管花马兜铃	guan hua ma dou ling	1
+管萼野丁香	guan e ye ding xiang	1
+箭叶堇菜	jian ye jin cai	1
+箭叶橐吾	jian ye tuo wu	1
+箭叶苔草	jian ye tai cao	1
+箭舌豌豆	jian she wan dou	1
+箭药叉柱兰	jian yao cha zhu lan	1
+箭药藤	jian yao teng	1
+箱鲀亚	xiang tun ya	1
+篦子三尖杉	bi zi san jian shan	1
+篱莺	li ying	1
+簇序草	cu xu cao	1
+簇生黄韧伞	cu sheng huang ren san	1
+簇穗苔草	cu sui tai cao	1
+簇芥	cu jie	1
+簇花草	cu hua cao	1
+米克菊石	mi ke ju shi	1
+米努草	mi nu cao	1
+米口袋	mi kou dai	1
+米团花	mi tuan hua	1
+米柱苔草	mi zhu tai cao	1
+米草	mi cao	1
+米面蓊	mi mian weng	1
+类人猿下目	lei ren yuan xia mu	1
+类孢子虫	lei bao zi chong	1
+类寄生生物	lei ji sheng sheng wu	1
+类病毒界	lei bing du jie	1
+类白喉棒状杆菌	lei bai hou bang zhuang gan jun	1
+类稗苔草	lei bai tai cao	1
+类菌质体	lei jun zhi ti	1
+类象剑齿象	lei xiang jian chi xiang	1
+类雀稗	lei que bai	1
+类鼻疽伯克氏菌	lei bi ju bo ke shi jun	1
+籼型杂交水稻	xian xing za jiao shui dao	1
+粉口兰	fen kou lan	1
+粉叶决明	fen ye jue ming	1
+粉叶栒子	fen ye xun zi	1
+粉叶蕨	fen ye jue	1
+粉叶野桐	fen ye ye tong	1
+粉红动蕊花	fen hong dong rui hua	1
+粉红叉柱兰	fen hong cha zhu lan	1
+粉红枝瑚菌	fen hong zhi hu jun	1
+粉纹夜蛾	fen wen ye e	1
+粉绿丁公藤	fen lv ding gong teng	1
+粉绿狐尾藻	fen lv hu wei zao	1
+粉绿藤	fen lv teng	1
+粉绿野丁香	fen lv ye ding xiang	1
+粉苞苣	fen bao ju	1
+粉苞菊	fen bao ju	1
+粗基毛管蚜	cu ji mao guan ya	1
+粗大杆菌	cu da gan jun	1
+粗尾穿山甲	cu wei chuan shan jia	1
+粗枝云杉	cu zhi yun shan	1
+粗枝木麻黄	cu zhi mu ma huang	1
+粗毛无翅秋海棠	cu mao wu chi qiu hai tang	1
+粗毛柯利犬	cu mao ke li quan	1
+粗球孢子菌	cu qiu bao zi jun	1
+粗皮鱼	cu pi yu	1
+粗糙叉毛蓬	cu cao cha mao peng	1
+粗糙脉孢菌	cu cao mai bao jun	1
+粗茎早熟禾	cu jing zao shu he	1
+粗菊石	cu ju shi	1
+粘冠草	zhan guan cao	1
+粘孢子虫纲	zhan bao zi chong gang	1
+粘毛忍冬	zhan mao ren dong	1
+粘毛黄芩	zhan mao huang qin	1
+粘盲鳗素	nian mang man su	1
+粘腺果	zhan xian guo	1
+粘节孢子	zhan jie bao zi	1
+粘芽杜鹃	zhan ya du juan	1
+粘菌类	nian jun lei	1
+粘菌虫类	nian jun chong lei	1
+粘质沙雷氏菌	zhan zhi sha lei shi jun	1
+粘质沙雷菌	zhan zhi sha lei jun	1
+粟米虫亚目	su mi chong ya mu	1
+粟草	su cao	1
+粟酒裂殖酵母	su jiu lie zhi jiao mu	1
+粤桂冬青	yue gui dong qing	1
+粤赣荚蒾	yue gan jia mi	1
+粪大肠菌群	fen da chang jun qun	1
+粽叶芦	zong ye lu	1
+精子包囊	jing zi bao nang	1
+糖蜜草	tang mi cao	1
+糙三芒草	cao san mang cao	1
+糙叶杜鹃	cao ye du juan	1
+糙叶败酱	cao ye bai jiang	1
+糙叶野丁香	cao ye ye ding xiang	1
+糙叶黄耆	cao ye huang qi	1
+糙叶黄芪	cao ye huang qi	1
+糙喙苔草	cao hui tai cao	1
+糙囊苔草	cao nang tai cao	1
+糙果芹	cao guo qin	1
+糙烛光鱼	cao zhu guang yu	1
+糙芒苔草	cao mang tai cao	1
+糠秕孢子菌属	kang bi bao zi jun shu	1
+糠虾幼体	kang xia you ti	1
+糯稻根须	nuo dao gen xu	1
+素花党参	su hua dang shen	1
+素馨杜鹃	su xin du juan	1
+素黄含笑	su huang han xiao	1
+索光鱼	suo guang yu	1
+紫云菜	zi yun cai	1
+紫伞芹	zi san qin	1
+紫叶堇菜	zi ye jin cai	1
+紫叶山毛榉	zi ye shan mao ju	1
+紫叶生菜	zi ye sheng cai	1
+紫叶秋海棠	zi ye qiu hai tang	1
+紫叶稠李	zi ye chou li	1
+紫叶齿唇兰	zi ye chi chun lan	1
+紫喙苔草	zi hui tai cao	1
+紫堇叶岩荠	zi jin ye yan ji	1
+紫心黄芩	zi xin huang qin	1
+紫果猕猴桃	zi guo mi hou tao	1
+紫毛兜兰	zi mao dou lan	1
+紫毛龙胆	zi mao long dan	1
+紫沙蛇	zi sha she	1
+紫灯花	zi deng hua	1
+紫狼尾草	zi lang wei cao	1
+紫玉盘柯	zi yu pan ke	1
+紫球藻	zi qiu zao	1
+紫筒草	zi tong cao	1
+紫红小皮伞	zi hong xiao pi san	1
+紫纹海刺水母	zi wen hai ci shui mu	1
+紫缨乳菀	zi ying ru wan	1
+紫缨橐吾	zi ying tuo wu	1
+紫罗兰报春	zi luo lan bao chun	1
+紫翅猪毛菜	zi chi zhu mao cai	1
+紫胸凤冠鸠	zi xiong feng guan jiu	1
+紫色色杆菌	zi se se gan jun	1
+紫花亚菊	zi hua ya ju	1
+紫花党参	zi hua dang shen	1
+紫花凤仙花	zi hua feng xian hua	1
+紫花卫矛	zi hua wei mao	1
+紫花忍冬	zi hua ren dong	1
+紫花无距凤仙花	zi hua wu ju feng xian hua	1
+紫花欧丁香	zi hua ou ding xiang	1
+紫花溲疏	zi hua sou shu	1
+紫花猫薄荷	zi hua mao bo he	1
+紫花碎米荠	zi hua sui mi ji	1
+紫花红豆	zi hua hong dou	1
+紫花鱼灯草	zi hua yu deng cao	1
+紫花黄华	zi hua huang hua	1
+紫苏子黑苏子	zi su zi hei su zi	1
+紫苞石柑	zi bao shi gan	1
+紫苞雪莲	zi bao xue lian	1
+紫茎兰	zi jing lan	1
+紫茎前胡	zi jing qian hu	1
+紫茎锥果葶苈	zi jing zhui guo ting li	1
+紫茎飞蓬	zi jing fei peng	1
+紫荆叶羊蹄甲	zi jing ye yang ti jia	1
+紫菀木	zi wan mu	1
+紫萍	zi ping	1
+紫萼黄耆	zi e huang qi	1
+紫薇斑蚜	zi wei ban ya	1
+紫藤萝架	zi teng luo jia	1
+紫血杜鹃	zi xue du juan	1
+紫轩粉蝶	zi xuan fen die	1
+紫钟报春	zi zhong bao chun	1
+紫露草族	zi lu cao zu	1
+紫鳞苔草	zi lin tai cao	1
+絮菊	xu ju	1
+红原沙蜥	hong yuan sha xi	1
+红原苔草	hong yuan tai cao	1
+红双锯鱼	hong shuang ju yu	1
+红叶碧桃的花	hong ye bi tao de hua	1
+红叶藓	hong ye xian	1
+红叶野桐	hong ye ye tong	1
+红唇直口非鲫	hong chun zhi kou fei ji	1
+红唇薄鳅	hong chun bao qiu	1
+红嘴朱雀	hong zui zhu que	1
+红头山雀	hong tou shan que	1
+红头斑翅螽	hong tou ban chi zhong	1
+红头美洲鹫	hong tou mei zhou jiu	1
+红子木	hong zi mu	1
+红尾护头鲿	hong wei hu tou chang	1
+红尾科佩伊	hong wei ke pei yi	1
+红斑丹毒丝菌	hong ban dan du si jun	1
+红斑高山蝮	hong ban gao shan fu	1
+红星头鬼笔	hong xing tou gui bi	1
+红条毛肤石鳖	hong tiao mao fu shi bie	1
+红棕苔草	hong zong tai cao	1
+红槽鱼	hong cao yu	1
+红毛五加皮	hong mao wu jia pi	1
+红毛羊蹄甲	hong mao yang ti jia	1
+红毛草	hong mao cao	1
+红毛菜	hong mao cai	1
+红毛蓝	hong mao lan	1
+红泡刺藤	hong pao ci teng	1
+红淡比	hong dan bi	1
+红烟管鱼	hong yan guan yu	1
+红猎蝽	hong lie chun	1
+红珊藤	hong shan teng	1
+红皮藻	hong pi zao	1
+红皮酸橙	hong pi suan cheng	1
+红穗铁苋	hong sui tie xian	1
+红端趾铁甲	hong duan zhi tie jia	1
+红绒盖牛肝菌	hong rong gai niu gan jun	1
+红网纹草	hong wang wen cao	1
+红翅莎草	hong chi suo cao	1
+红翎毛翅燕	hong ling mao chi yan	1
+红背叶羊蹄甲	hong bei ye yang ti jia	1
+红胶木	hong jiao mu	1
+红胸黑翅萤	hong xiong hei chi ying	1
+红腺忍冬	hong xian ren dong	1
+红色细菌	hong se xi jun	1
+红色螺菌	hong se luo jun	1
+红花岩梅	hong hua yan mei	1
+红花栒子	hong hua xun zi	1
+红花缅栀	hong hua mian zhi	1
+红花锦鸡儿	hong hua jin ji er	1
+红花高盆樱桃	hong hua gao pen ying tao	1
+红螺菌	hong luo jun	1
+红钮子	hong niu zi	1
+红鞘苔草	hong qiao tai cao	1
+红项锦鱼	hong xiang jin yu	1
+红鳍结鱼	hong qi jie yu	1
+红鹦哥鱼	hong ying ge yu	1
+纤冠藤	xian guan teng	1
+纤枝野丁香	xian zhi ye ding xiang	1
+纤柄香草	xian bing xiang cao	1
+纤毛虫动物门	xian mao chong dong wu men	1
+纤笔石	xian bi shi	1
+纤细茨藻	xian xi ci zao	1
+约翰森氏菌	yue han sen shi jun	1
+约翰逊草	yue han xun cao	1
+纯蛛	chun zhu	1
+纳茜菜	na qian cai	1
+纵带盔鱼	zong dai kui yu	1
+纵棒头虫亚目	zong bang tou chong ya mu	1
+纵棒头虫目	zong bang tou chong mu	1
+纵纹短翅莺	zong wen duan chi ying	1
+纵翅碱蓬	zong chi jian peng	1
+纵裂甲藻纲	zong lie jia zao gang	1
+纸叶冬青	zhi ye dong qing	1
+纸叶琼楠	zhi ye qiong nan	1
+纹石蛾	wen shi e	1
+纹胸黑翅萤	wen xiong hei chi ying	1
+纹腹叉鼻鲀	wen fu cha bi tun	1
+纹苞菊	wen bao ju	1
+纹蓟马	wen ji ma	1
+纽奥良鹈鹕	niu ao liang ti hu	1
+纽子花	niu zi hua	1
+纽形动物类	niu xing dong wu lei	1
+纽蛛	niu zhu	1
+线叶丛菔	xian ye cong fu	1
+线叶唇柱苣苔	xian ye chun zhu ju tai	1
+线叶嵩草	xian ye song cao	1
+线叶旋花	xian ye xuan hua	1
+线叶春兰	xian ye chun lan	1
+线叶柴胡	xian ye chai hu	1
+线叶水芹	xian ye shui qin	1
+线叶球兰	xian ye qiu lan	1
+线叶石韦	xian ye shi wei	1
+线叶紫菀	xian ye zi wan	1
+线叶荛花	xian ye rao hua	1
+线叶菊	xian ye ju	1
+线叶蕗蕨	xian ye lu jue	1
+线叶黄杨	xian ye huang yang	1
+线叶黄耆	xian ye huang qi	1
+线叶龙胆	xian ye long dan	1
+线形动物类	xian xing dong wu lei	1
+线形嵩草	xian xing song cao	1
+线形虫动物门	xian xing chong dong wu men	1
+线果芥	xian guo jie	1
+线纹叉鼻鲀	xian wen cha bi tun	1
+线茎苔草	xian jing tai cao	1
+线虫动物门	xian chong dong wu men	1
+线虫捕食菌	xian chong bu shi jun	1
+线蛇	xian she	1
+线鳍电鳗亚目	xian qi dian man ya mu	1
+细刻饰线鸟蛤	xi ke shi xian niao ha	1
+细双光鱼	xi shuang guang yu	1
+细叶丛菔	xi ye cong fu	1
+细叶东俄芹	xi ye dong e qin	1
+细叶乌头	xi ye wu tou	1
+细叶南洋杉	xi ye nan yang shan	1
+细叶卷柏	xi ye juan bai	1
+细叶卷耳	xi ye juan er	1
+细叶变叶木	xi ye bian ye mu	1
+细叶大戟	xi ye da ji	1
+细叶山艾	xi ye shan ai	1
+细叶彩花	xi ye cai hua	1
+细叶旱芹	xi ye han qin	1
+细叶母草	xi ye mu cao	1
+细叶水丁香	xi ye shui ding xiang	1
+细叶沼柳	xi ye zhao liu	1
+细叶狸藻	xi ye li zao	1
+细叶白头翁	xi ye bai tou weng	1
+细叶百合	xi ye bai he	1
+细叶真藓	xi ye zhen xian	1
+细叶石斛	xi ye shi hu	1
+细叶紫薇	xi ye zi wei	1
+细叶繁缕	xi ye fan lv	1
+细叶荛花	xi ye rao hua	1
+细叶蒿柳	xi ye hao liu	1
+细叶蒿蕨	xi ye hao jue	1
+细叶谷木	xi ye gu mu	1
+细叶针茅	xi ye zhen mao	1
+细叶青冈	xi ye qing gang	1
+细叶香桂	xi ye xiang gui	1
+细叶香茶菜	xi ye xiang cha cai	1
+细叶鸦葱	xi ye ya cong	1
+细叶黄皮	xi ye huang pi	1
+细唐松草	xi tang song cao	1
+细圆藤	xi yuan teng	1
+细头飞鱼	xi tou fei yu	1
+细子龙	xi zi long	1
+细尖栒子	xi jian xun zi	1
+细序苔草	xi xu tai cao	1
+细弱翦股颖	xi ruo jian gu ying	1
+细形苔草	xi xing tai cao	1
+细果苔草	xi guo tai cao	1
+细枝岩黄耆	xi zhi yan huang qi	1
+细枝岩黄芪	xi zhi yan huang qi	1
+细柄芋	xi bing yu	1
+细柄茅	xi bing mao	1
+细柄草	xi bing cao	1
+细梗十大功劳	xi geng shi da gong lao	1
+细梗耳草	xi geng er cao	1
+细灯心草	xi deng xin cao	1
+细眶灯鱼	xi kuang deng yu	1
+细穗苔草	xi sui tai cao	1
+细穗草	xi sui cao	1
+细纹小鳖甲蜗牛	xi wen xiao bie jia wo niu	1
+细胞内分枝杆菌	xi bao nei fen zhi gan jun	1
+细胸大步甲	xi xiong da bu jia	1
+细腰亚	xi yao ya	1
+细花丁香蓼	xi hua ding xiang liao	1
+细花苔草	xi hua tai cao	1
+细茎母草	xi jing mu cao	1
+细茎石竹	xi jing shi zhu	1
+细莴苣	xi wo ju	1
+细蜂	xi feng	1
+细蜉蝣	xi fu you	1
+细裂芹	xi lie qin	1
+细角帕扁甲	xi jiao pa bian jia	1
+细钟花	xi zhong hua	1
+细锥香茶菜	xi zhui xiang cha cai	1
+细长刺刚毛状菌	xi chang ci gang mao zhuang jun	1
+细须螨	xi xu man	1
+细风轮菜	xi feng lun cai	1
+细鲿	xi chang	1
+细鳞华鳑鲏	xi lin hua pang pi	1
+细鳞斜颌鲴	xi lin xie he gu	1
+细鳞苔	xi lin tai	1
+织丝植物门	zhi si zhi wu men	1
+织锦巴非蛤	zhi jin ba fei ha	1
+绒果芹	rong guo qin	1
+绒毛猴	rong mao hou	1
+绒毛番龙眼	rong mao fan long yan	1
+绒毛素馨	rong mao su xin	1
+绒毛紫矿	rong mao zi kuang	1
+绒毛草	rong mao cao	1
+绒毛野丁香	rong mao ye ding xiang	1
+绒线藻	rong xian zao	1
+绒舌马先蒿	rong she ma xian hao	1
+绒苞藤	rong bao teng	1
+绒顶柽柳猴	rong ding cheng liu hou	1
+绒鸭	rong ya	1
+结缕草族	jie lv cao zu	1
+绛车轴草	jiang che zhou cao	1
+绞股兰	jiao gu lan	1
+绢毛苣	juan mao ju	1
+绣球茜	xiu qiu qian	1
+绣球草	xiu qiu cao	1
+绰斯甲乌头	chuo si jia wu tou	1
+绳苔	sheng tai	1
+绳蜥	sheng xi	1
+维氏气单胞菌	wei shi qi dan bao jun	1
+维灰蝶	wei hui die	1
+维隆气单胞菌	wei long qi dan bao jun	1
+绵头雪兔子	mian tou xue tu zi	1
+绵果芹	mian guo qin	1
+绵果荠	mian guo ji	1
+绵毛野丁香	mian mao ye ding xiang	1
+绵穗苏	mian sui su	1
+绵蚜	mian ya	1
+绵鳚亚	mian wei ya	1
+绿低线鱼	lv di xian yu	1
+绿叶甘蓝	lv ye gan lan	1
+绿叶绢藓	lv ye juan xian	1
+绿囊苔草	lv nang tai cao	1
+绿多鳍鱼	lv duo qi yu	1
+绿头苔草	lv tou tai cao	1
+绿宝丽鱼	lv bao li yu	1
+绿嵴皇冠鬣蜥	lv ji huang guan lie xi	1
+绿点椭圆吉丁	lv dian tuo yuan ji ding	1
+绿穗苔草	lv sui tai cao	1
+绿穗莎草	lv sui suo cao	1
+绿红东美螈	lv hong dong mei yuan	1
+绿翅茶斑尺蛾	lv chi cha ban chi e	1
+绿翼鹦鹉	lv yi ying wu	1
+绿腹丽叩甲	lv fu li kou jia	1
+绿色植物亚界	lv se zhi wu ya jie	1
+绿花羊蹄甲	lv hua yang ti jia	1
+绿蝇短膜虫	lv ying duan mo chong	1
+绿阿南鱼	lv a nan yu	1
+绿隆头鱼	lv long tou yu	1
+绿鳍马面鲀	lv qi ma mian tun	1
+缀叶丛螟	zhui ye cong ming	1
+缀黄毒蛾	zhui huang du e	1
+缓慢的蜗牛	huan man de wo niu	1
+缓步动物门	huan bu dong wu men	1
+缘丽步甲亚族	yuan li bu jia ya zu	1
+缘毛南星	yuan mao nan xing	1
+缘毛卷耳	yuan mao juan er	1
+缘毛橐吾	yuan mao tuo wu	1
+缘毛苔草	yuan mao tai cao	1
+缘毛鸟足兰	yuan mao niao zu lan	1
+缘翅拟漆姑	yuan chi ni qi gu	1
+缟飞虱	gao fei shi	1
+缠绕白毛乌头	chan rao bai mao wu tou	1
+缨光鱼	ying guang yu	1
+缩叶藓	suo ye xian	1
+缺甲鱼总纲	que jia yu zong gang	1
+缺窗瘤龟甲	que chuang liu gui jia	1
+罂粟子	ying su zi	1
+网叶木蓝	wang ye mu lan	1
+网巢病毒目	wang chao bing du mu	1
+网斑叉鼻鲀	wang ban cha bi tun	1
+网格笔石	wang ge bi shi	1
+网盖红褶伞	wang gai hong zhe san	1
+网籽草	wang zi cao	1
+网纹叉鼻鲀	wang wen cha bi tun	1
+网纹短刺鲀	wang wen duan ci tun	1
+网纹髦毛石鳖	wang wen mao mao shi bie	1
+网纹鬃毛石鳖	wang wen zong mao shi bie	1
+网纹鼻鱼	wang wen bi yu	1
+网翅蝗	wang chi huang	1
+网脉蕨	wang mai jue	1
+网藤蕨	wang teng jue	1
+罕石鲷	han shi diao	1
+罕罗灯鱼	han luo deng yu	1
+罗德西亚锥虫	luo de xi ya zhui chong	1
+罗汉柏	luo han bai	1
+羊型布鲁菌	yang xing bu lu jun	1
+羊背鱼形介	yang bei yu xing jie	1
+羊膜卵动物	yang mo luan dong wu	1
+羌活宽叶羌活	qiang huo kuan ye qiang huo	1
+美丽决明	mei li jue ming	1
+美丽口孵非鲫	mei li kou fu fei ji	1
+美丽马醉木	mei li ma zui mu	1
+美六鳍虫	mei liu qi chong	1
+美叶油麻藤	mei ye you ma teng	1
+美叶沼兰	mei ye zhao lan	1
+美叶青兰	mei ye qing lan	1
+美国红鱼	mei guo hong yu	1
+美国鳄鱼	mei guo e yu	1
+美壁藻	mei bi zao	1
+美拉蒂石鳖	mei la di shi bie	1
+美拉蒂锦石鳖	mei la di jin shi bie	1
+美柱兰	mei zhu lan	1
+美柱草	mei zhu cao	1
+美洲乳齿象	mei zhou ru chi xiang	1
+美洲剑齿虎	mei zhou jian chi hu	1
+美洲大角鹿	mei zhou da jiao lu	1
+美洲大赤鱿	mei zhou da chi you	1
+美洲巨蟾蜍	mei zhou ju chan chu	1
+美洲有袋类	mei zhou you dai lei	1
+美洲狗鱼蛙	mei zhou gou yu wa	1
+美洲绿鬣蜥	mei zhou lv lie xi	1
+美洲虫瘴霉	mei zhou chong zhang mei	1
+美洲螯龙虾	mei zhou ao long xia	1
+美洲鹫	mei zhou jiu	1
+美登木	mei deng mu	1
+美登木属柄荚	mei deng mu shu bing jia	1
+美石鳖	mei shi bie	1
+美花草	mei hua cao	1
+美蓝叶藤	mei lan ye teng	1
+美铁芋	mei tie yu	1
+群心菜	qun xin cai	1
+群蛇柱	qun she zhu	1
+羽冠大翅蓟	yu guan da chi ji	1
+羽叶丁香	yu ye ding xiang	1
+羽叶亚门	yu ye ya men	1
+羽叶报春	yu ye bao chun	1
+羽叶楸	yu ye qiu	1
+羽叶花	yu ye hua	1
+羽叶菊	yu ye ju	1
+羽唇兰	yu chun lan	1
+羽唇叉柱兰	yu chun cha zhu lan	1
+羽扇豆糖	yu shan dou tang	1
+羽枝青藓	yu zhi qing xian	1
+羽穗草	yu sui cao	1
+羽纹硅藻纲	yu wen gui zao gang	1
+羽纹纲	yu wen gang	1
+羽节蕨	yu jie jue	1
+羽芒菊	yu mang ju	1
+羽萼木	yu e mu	1
+羽裂堇菜	yu lie jin cai	1
+翅双褐弧卵沫蝉	chi shuang he hu luan mo chan	1
+翅叶掌叶树	chi ye zhang ye shu	1
+翅叶牛奶菜	chi ye niu nai cai	1
+翅喙马先蒿	chi hui ma xian hao	1
+翅子树	chi zi shu	1
+翅子瓜	chi zi gua	1
+翅子藤	chi zi teng	1
+翅实藤	chi shi teng	1
+翅托叶猪屎豆	chi tuo ye zhu shi dou	1
+翅果杯冠藤	chi guo bei guan teng	1
+翅果蓼	chi guo liao	1
+翅果藤	chi guo teng	1
+翅果藤生针壳炱	chi guo teng sheng zhen ke tai	1
+翅果麻	chi guo ma	1
+翅柄唇柱苣苔	chi bing chun zhu ju tai	1
+翅柄岩报春	chi bing yan bao chun	1
+翅柄马蓝	chi bing ma lan	1
+翅端黄歧脊沫蝉	chi duan huang qi ji mo chan	1
+翅缘褐条卵沫蝉	chi yuan he tiao luan mo chan	1
+翅苹婆	chi ping po	1
+翅茎关木通	chi jing guan mu tong	1
+翅茎半边莲	chi jing ban bian lian	1
+翅茎吊石苣苔	chi jing diao shi ju tai	1
+翅茎异形木	chi jing yi xing mu	1
+翅茎白粉藤	chi jing bai fen teng	1
+翅茎苔草	chi jing tai cao	1
+翅茎草	chi jing cao	1
+翅茎香青	chi jing xiang qing	1
+翅茎马兜铃	chi jing ma dou ling	1
+翅荚百脉根	chi jia bai mai gen	1
+翅萼树	chi e shu	1
+翅萼过路黄	chi e guo lu huang	1
+翅轴黄连木	chi zhou huang lian mu	1
+翅鹤虱	chi he shi	1
+翅黄缘尖胸沫蝉	chi huang yuan jian xiong mo chan	1
+翘鳞肉齿菌	qiao lin rou chi jun	1
+翠丽苔草	cui li tai cao	1
+翠叶藏莺	cui ye cang ying	1
+翡翠椒草	fei cui jiao cao	1
+翻唇兰	fan chun lan	1
+翻白叶树	fan bai ye shu	1
+翼喉盘鱼	yi hou pan yu	1
+翼果苔草	yi guo tai cao	1
+翼核木	yi he mu	1
+翼核果	yi he guo	1
+翼茎丁香蓼	yi jing ding xiang liao	1
+翼茎水丁香	yi jing shui ding xiang	1
+翼药花	yi yao hua	1
+翼蚌	yi bang	1
+翼首花	yi shou hua	1
+耀花豆	yao hua dou	1
+老君须云雾草	lao jun xu yun wu cao	1
+老氏鼻鱼	lao shi bi yu	1
+考华二氏毛癣菌	kao hua er shi mao xuan jun	1
+耐辐射奇球菌	nai fu she qi qiu jun	1
+耳叶杜鹃	er ye du juan	1
+耳叶水苋	er ye shui xian	1
+耳叶紫菀	er ye zi wan	1
+耳叶苔	er ye tai	1
+耳叶马蓝	er ye ma lan	1
+耳唇兰	er chun lan	1
+耳唇鸟巢兰	er chun niao chao lan	1
+耳基叶杨桐	er ji ye yang tong	1
+耳基柏拉木	er ji bai la mu	1
+耳平藓	er ping xian	1
+耳药花	er yao hua	1
+耶尔森氏菌	ye er sen shi jun	1
+耶尔辛氏菌	ye er xin shi jun	1
+耸棒头虫亚目	song bang tou chong ya mu	1
+耸棒头虫目	song bang tou chong mu	1
+聚伞圆锥花序	ju san yuan zhui hua xu	1
+聚叶沙参	ju ye sha shen	1
+聚花草	ju hua cao	1
+聚花过路黄	ju hua guo lu huang	1
+聚花野丁香	ju hua ye ding xiang	1
+聚锥水东哥	ju zhui shui dong ge	1
+肉叶植物	rou ye zhi wu	1
+肉实树	rou shi shu	1
+肉座菌	rou zuo jun	1
+肉果兰	rou guo lan	1
+肉果草	rou guo cao	1
+肉珊瑚	rou shan hu	1
+肉穗果	rou sui guo	1
+肉穗草	rou sui cao	1
+肉药兰	rou yao lan	1
+肉鳍鱼亚纲	rou qi yu ya gang	1
+肉鳍鱼总纲	rou qi yu zong gang	1
+肋果茶	lei guo cha	1
+肋果蓟	lei guo ji	1
+肋毛蕨	lei mao jue	1
+肋突螈	lei tu yuan	1
+肋缝藻	lei feng zao	1
+肋脉苔草	lei mai tai cao	1
+肌蛤	ji ha	1
+肖乳香	xiao ru xiang	1
+肖尼鱼龙	xiao ni yu long	1
+肖竹芋	xiao zhu yu	1
+肖菝葜	xiao ba qia	1
+肖蒲桃	xiao pu tao	1
+肠杆菌噬菌体	chang gan jun shi jun ti	1
+肠沙门氏菌	chang sha men shi jun	1
+肠膜状明串珠菌	chang mo zhuang ming chuan zhu jun	1
+肠道沙门氏菌	chang dao sha men shi jun	1
+肠须草	chang xu cao	1
+肢鳐	zhi yao	1
+肤蝇	fu ying	1
+肥叶碱蓬	fei ye jian peng	1
+肥牛木	fei niu mu	1
+肥皂草	fei zao cao	1
+肺鱼四足类	fei yu si zu lei	1
+肺鱼四足纲	fei yu si zu gang	1
+肺鱼形亚纲	fei yu xing ya gang	1
+肾叶堇菜	shen ye jin cai	1
+肾叶报春	shen ye bao chun	1
+肾叶白头翁	shen ye bai tou weng	1
+肾叶茴芹	shen ye hui qin	1
+肾叶野桐	shen ye ye tong	1
+肾子藤	shen zi teng	1
+肾苞草	shen bao cao	1
+肿喙苔草	zhong hui tai cao	1
+肿荚豆	zhong jia dou	1
+胀囊苔草	zhang nang tai cao	1
+胀果棘豆	zhang guo ji dou	1
+胀果芹	zhang guo qin	1
+胀萼黄耆	zhang e huang qi	1
+胄甲鲶	zhou jia nian	1
+背斑盔鱼	bei ban kui yu	1
+背棘鱼下目	bei ji yu xia mu	1
+背棘鱼亚目	bei ji yu ya mu	1
+背角无齿蚌	bei jiao wu chi bang	1
+胎鼬鳚	tai you wei	1
+胚叶动物门	pei ye dong wu men	1
+胡卢巴	hu lu ba	1
+胡姬蔓	hu ji man	1
+胡麻草	hu ma cao	1
+胡黄连苷	hu huang lian gan	1
+胶孢虫瘴霉	jiao bao chong zhang mei	1
+胶核木	jiao he mu	1
+胶毛藻	jiao mao zao	1
+胶角耳	jiao jiao er	1
+胶韧革菌	jiao ren ge jun	1
+胶须藻	jiao xu zao	1
+胸肛鱼亚目	xiong gang yu ya mu	1
+胸隔藻	xiong ge zao	1
+脂鲤亚	zhi li ya	1
+脆壳滑鸟蛤	cui ke hua niao ha	1
+脆皮银鱼	cui pi yin yu	1
+脆蛇蜥	cui she xi	1
+脉叶木蓝	mai ye mu lan	1
+脉叶翅棱芹	mai ye chi leng qin	1
+脉孢菌	mai bao jun	1
+脉翅拟守瓜	mai chi ni shou gua	1
+脉花党参	mai hua dang shen	1
+脊旋螺	ji xuan luo	1
+脑膜炎奈瑟球菌	nao mo yan nai se qiu jun	1
+脓疮草	nong chuang cao	1
+脚骨脆	jiao gu cui	1
+脱喙荠	tuo hui ji	1
+脱氮旱土杆菌	tuo dan han tu gan jun	1
+脱氮鲍曼氏菌	tuo dan bao man shi jun	1
+腋花芥	ye hua jie	1
+腐生原生物	fu sheng yuan sheng wu	1
+腐生植物类	fu sheng zhi wu lei	1
+腐败螺旋菌目	fu bai luo xuan jun mu	1
+腐败螺旋菌纲	fu bai luo xuan jun gang	1
+腔棘鱼亚纲	qiang ji yu ya gang	1
+腔肠动物门	qiang chang dong wu men	1
+腔齿犀	qiang chi xi	1
+腕鳍鱼亚纲	wan qi yu ya gang	1
+腭竺鱼	e zhu yu	1
+腰骨藤	yao gu teng	1
+腹大眼非鲫	fu da yan fei ji	1
+腹带叉鼻鲀	fu dai cha bi tun	1
+腹毛动物门	fu mao dong wu men	1
+腹蛤	fu ha	1
+腹足纲基群	fu zu gang ji qun	1
+腹链蛇	fu lian she	1
+腺叶暗罗	xian ye an luo	1
+腺叶桂樱	xian ye gui ying	1
+腺叶素馨	xian ye su xin	1
+腺叶蔷薇	xian ye qiang wei	1
+腺叶藤	xian ye teng	1
+腺果杜鹃	xian guo du juan	1
+腺果蔷薇	xian guo qiang wei	1
+腺果藤	xian guo teng	1
+腺柄山矾	xian bing shan fan	1
+腺梗菜	xian geng cai	1
+腺梗豨莶	xian geng xi xian	1
+腺灰岩紫地榆	xian hui yan zi di yu	1
+腺背蓝	xian bei lan	1
+腺蛙	xian wa	1
+膜叶卷柏	mo ye juan bai	1
+膜叶星蕨	mo ye xing jue	1
+膜叶贯众	mo ye guan zhong	1
+膜稃草	mo fu cao	1
+膜萼花	mo e hua	1
+膝柄木	xi bing mu	1
+膨囊嵩草	peng nang song cao	1
+膨囊苔草	peng nang tai cao	1
+膨结线虫目	peng jie xian chong mu	1
+臀斑楔翅蜻	tun ban xie chi qing	1
+自戳双	zi chuo shuang	1
+自生谷类植物	zi sheng gu lei zhi wu	1
+自花授粉植物	zi hua shou fen zhi wu	1
+臭松	chou song	1
+臭梧桐子	chou wu tong zi	1
+臭梧桐根	chou wu tong gen	1
+臭梧桐花	chou wu tong hua	1
+臭椿子	chou chun zi	1
+致命刃齿虎	zhi ming ren chi hu	1
+舌唇鱼	she chun yu	1
+舌形动物门	she xing dong wu men	1
+舌形虫病	she xing chong bing	1
+舌形贝亚门	she xing bei ya men	1
+舌柱麻	she zhu ma	1
+舌笔石	she bi shi	1
+舌羊齿科	she yang chi ke	1
+舌虫	she chong	1
+舒城苔草	shu cheng tai cao	1
+舞鹤草	wu he cao	1
+舟叶橐吾	zhou ye tuo wu	1
+舟山新木姜子	zhou shan xin mu jiang zi	1
+舟形贝	zhou xing bei	1
+舟果荠	zhou guo ji	1
+舟瓣芹	zhou ban qin	1
+船叶藓	chuan ye xian	1
+船唇兰	chuan chun lan	1
+色矛线虫目	se mao xian chong mu	1
+色萼花	se e hua	1
+艳丽齿唇兰	yan li chi chun lan	1
+艳叶夜蛾	yan ye ye e	1
+艾纳香根	ai na xiang gen	1
+节毛蕨	jie mao jue	1
+节肢类动物	jie zhi lei dong wu	1
+节节木	jie jie mu	1
+节节菜	jie jie cai	1
+节荚藻	jie jia zao	1
+节蒴木	jie shuo mu	1
+节蕨纲	jie jue gang	1
+节裂小茴香	jie lie xiao hui xiang	1
+节足动物门	jie zu dong wu men	1
+芒柄花	mang bing hua	1
+芒苞草	mang bao cao	1
+芒鳞苔草	mang lin tai cao	1
+芒麦草	mang mai cao	1
+芝麻鬼脸天蛾	zhi ma gui lian tian e	1
+芥叶缬草	jie ye xie cao	1
+芥菜类蔬菜	jie cai lei shu cai	1
+芦山苔草	lu shan tai cao	1
+芦沟龙	lu gou long	1
+芦莉草	lu li cao	1
+芦蛙	lu wa	1
+芦鳚	lu wei	1
+芫花条	yuan hua tiao	1
+芬尼猴面包树	fen ni hou mian bao shu	1
+芬普二氏杆菌	fen pu er shi gan jun	1
+芬普二氏螺菌	fen pu er shi luo jun	1
+花佩菊	hua pei ju	1
+花叶藓	hua ye xian	1
+花座球	hua zuo qiu	1
+花斑喙头海豚	hua ban hui tou hai tun	1
+花斑蛱蝶	hua ban jia die	1
+花斑锉石鳖	hua ban cuo shi bie	1
+花旗杆	hua qi gan	1
+花柱草	hua zhu cao	1
+花水藓	hua shui xian	1
+花江盾翅藤	hua jiang dun chi teng	1
+花点草	hua dian cao	1
+花石鲈	hua shi lu	1
+花纹棘石鳖	hua wen ji shi bie	1
+花罗汉鱼	hua luo han yu	1
+花花柴	hua hua chai	1
+花蚬	hua xian	1
+花锥瘠塘鳢	hua zhui ji tang li	1
+芳香鸟尾蛤	fang xiang niao wei ha	1
+芸香草油	yun xiang cao you	1
+芹叶铁线莲	qin ye tie xian lian	1
+芽枝霉	ya zhi mei	1
+芽殖细菌	ya zhi xi jun	1
+苇谷草	wei gu cao	1
+苍山石杉	cang shan shi shan	1
+苍岩山层腹菌	cang yan shan ceng fu jun	1
+苏卡达象龟	su ka da xiang gui	1
+苏我稻	su wo dao	1
+苏拉威西鹿豚	su la wei xi lu tun	1
+苏芸金杆菌	su yun jin gan jun	1
+苏铁杉	su tie shan	1
+苔类植物门	tai lei zhi wu men	1
+苔草沼泽	tai cao zhao ze	1
+苔藓植物门	tai xian zhi wu men	1
+苔藓涂鸦	tai xian tu ya	1
+苞叶乳苣	bao ye ru ju	1
+苞叶木	bao ye mu	1
+苞叶藤	bao ye teng	1
+苞叶雪莲	bao ye xue lian	1
+苞护豆	bao hu dou	1
+苞片苔	bao pian tai	1
+苞裂芹	bao lie qin	1
+苣英菜	ju ying cai	1
+苦木叉丝壳	ku mu cha si ke	1
+苦槛蓝	ku jian lan	1
+苦石莲	ku shi lian	1
+苦豆子片	ku dou zi pian	1
+英德羊蹄甲	ying de yang ti jia	1
+范基炭黑粉菌	fan ji tan hei fen jun	1
+范迪克小头鳖	fan di ke xiao tou bie	1
+茅坪荩草	mao ping jin cao	1
+茅栗叉丝壳	mao li cha si ke	1
+茅香	mao xiang	1
+茉莉果	mo li guo	1
+茎蝇	jing ying	1
+茎鳚	jing wei	1
+茜树	qian shu	1
+茜草叶紫檀	qian cao ye zi tan	1
+茜草血茜草	qian cao xue qian cao	1
+茨康诺司基叶	ci kang nuo si ji ye	1
+茵陈滨蒿	yin chen bin hao	1
+茶叶卫矛	cha ye wei mao	1
+茶叶象甲	cha ye xiang jia	1
+茶小黑象甲	cha xiao hei xiang jia	1
+茶条木	cha tiao mu	1
+茶秆竹	cha gan zhu	1
+茶绿叶蝉	cha lv ye chan	1
+茶茱萸	cha zhu yu	1
+荆棘叉鼻鲀	jing ji cha bi tun	1
+荆门藨草	jing men biao cao	1
+草分枝杆菌	cao fen zhi gan jun	1
+草原前胡	cao yuan qian hu	1
+草原沙蜥	cao yuan sha xi	1
+草原糙苏	cao yuan cao su	1
+草原绢蒿	cao yuan juan hao	1
+草原黄耆	cao yuan huang qi	1
+草叶耳蕨	cao ye er jue	1
+草地滨藜	cao di bin li	1
+草地白珠	cao di bai zhu	1
+草地越桔	cao di yue ju	1
+草地鹤虱	cao di he shi	1
+草木虫鱼	cao mu chong yu	1
+草珠黄耆	cao zhu huang qi	1
+草瑞香	cao rui xiang	1
+草豆蔻酊	cao dou kou ding	1
+草鹛	cao mei	1
+草黄苔草	cao huang tai cao	1
+荒漠锦鸡儿	huang mo jin ji er	1
+荔枝蝽象	li zhi chun xiang	1
+荚囊蕨	jia nang jue	1
+荚果蕨贯众	jia guo jue guan zhong	1
+荟蔓藤	hui man teng	1
+荡心旷	dang xin kuang	1
+药囊花	yao nang hua	1
+药水苏	yao shui su	1
+药用蒲公英	yao yong pu gong ying	1
+荷包鲫鱼	he bao ji yu	1
+荷莲豆	he lian dou	1
+荷青花	he qing hua	1
+荸荠苗	bi qi miao	1
+莓叶委陵菜	mei ye wei ling cai	1
+莓实脊鸟蛤	mei shi ji niao ha	1
+莛子藨	ting zi biao	1
+莱得利基虫目	lai de li ji chong mu	1
+莲生桂子花	lian sheng gui zi hua	1
+莲生桂子草	lian sheng gui zi cao	1
+莲草直胸跳甲	lian cao zhi xiong tiao jia	1
+莽山原矛头蝮	mang shan yuan mao tou fu	1
+莽山烙铁头	mang shan lao tie tou	1
+菊叶三七	ju ye san qi	1
+菊科内丝白粉菌	ju ke nei si bai fen jun	1
+菊科白粉菌	ju ke bai fen jun	1
+菊苣毛菊苣	ju ju mao ju ju	1
+菌丝体素	jun si ti su	1
+菌丝球体	jun si qiu ti	1
+菌异营植物	jun yi ying zhi wu	1
+菌核体	jun he ti	1
+菌胶团块	jun jiao tuan kuai	1
+菘蝽	song chun	1
+菜叶蜂虫疠霉	cai ye feng chong li mei	1
+菝葜藤	ba qia teng	1
+菝葜金刚藤	ba qia jin gang teng	1
+菰叶苔草	gu ye tai cao	1
+菱叶乌头	ling ye wu tou	1
+菱叶卫矛	ling ye wei mao	1
+菱叶捕鱼木	ling ye bu yu mu	1
+菱叶茴芹	ling ye hui qin	1
+菱叶钓樟	ling ye diao zhang	1
+菱叶鹿藿	ling ye lu huo	1
+菱果羊蹄甲	ling guo yang ti jia	1
+菱蝗	ling huang	1
+萍蓬草胺	ping peng cao an	1
+萝芙木片	luo fu mu pian	1
+萤光假单胞菌	ying guang jia dan bao jun	1
+萼脊兰	e ji lan	1
+落尾木	luo wei mu	1
+落芒草	luo mang cao	1
+落鳞苔草	luo lin tai cao	1
+著生捕虫堇	zhu sheng bu chong jin	1
+葛叶牵牛	ge ye qian niu	1
+葛枣猕猴桃	ge zao mi hou tao	1
+葛氏鲈塘鳢	ge shi lu tang li	1
+葡萄嗜木杆菌	pu tao shi mu gan jun	1
+葡萄孢盘	pu tao bao pan	1
+葫芦草	hu lu cao	1
+葱叶兰	cong ye lan	1
+葱状苔草	cong zhuang tai cao	1
+葵叶茑萝	kui ye niao luo	1
+蒙蒿子	meng hao zi	1
+蒟蒻薯	ju ruo shu	1
+蒲儿根	pu er gen	1
+蒴蛤	shuo ha	1
+蒺藜白蒺藜	ji li bai ji li	1
+蒿叶猪毛菜	hao ye zhu mao cai	1
+蓍状亚菊	shi zhuang ya ju	1
+蓝丸灰蝶	lan wan hui die	1
+蓝刺尻鱼	lan ci kao yu	1
+蓝堇草	lan jin cao	1
+蓝姜	lan jiang	1
+蓝宝石鱼	lan bao shi yu	1
+蓝枝藻	lan zhi zao	1
+蓝猪齿鱼	lan zhu chi yu	1
+蓝白细吻海豚	lan bai xi wen hai tun	1
+蓝盆花	lan pen hua	1
+蓝石蝴蝶	lan shi hu die	1
+蓝绸介鱼	lan chou jie yu	1
+蓝翅八色鸫	lan chi ba se dong	1
+蓝翅蛾蜡蝉	lan chi e la chan	1
+蓝翅西番莲	lan chi xi fan lian	1
+蓝翅黄森莺	lan chi huang sen ying	1
+蓝耳草	lan er cao	1
+蓝舵鱼	lan duo yu	1
+蓝花欧丁香	lan hua ou ding xiang	1
+蓝角胸肖叶甲	lan jiao xiong xiao ye jia	1
+蓝赫勒犬	lan he le quan	1
+蓝针花	lan zhen hua	1
+蓝鞘大步甲	lan qiao da bu jia	1
+蓝骨尾鱼	lan gu wei yu	1
+蓬莱葛	peng lai ge	1
+蓬莱长扁朽木甲	peng lai chang bian xiu mu jia	1
+蓼科内丝白粉菌	liao ke nei si bai fen jun	1
+蔓虎刺	man hu ci	1
+蔓龙胆	man long dan	1
+蔷薇绿长管蚜	qiang wei lv chang guan ya	1
+蔷薇长管蚜	qiang wei chang guan ya	1
+蔺藨草族	lin biao cao zu	1
+蕃薯	fan shu	1
+蕨叶花楸	jue ye hua qiu	1
+蕨状嵩草	jue zhuang song cao	1
+蕨状苔草	jue zhuang tai cao	1
+蕺叶秋海棠	ji ye qiu hai tang	1
+薄光鱼	bao guang yu	1
+薄叶乌头	bao ye wu tou	1
+薄叶卷柏	bao ye juan bai	1
+薄叶山橙	bao ye shan cheng	1
+薄叶崖豆	bao ye ya dou	1
+薄叶灰木	bao ye hui mu	1
+薄叶牙蕨	bao ye ya jue	1
+薄叶球兰	bao ye qiu lan	1
+薄叶翠蕨	bao ye cui jue	1
+薄叶蕈树	bao ye xun shu	1
+薄唇蕨	bao chun jue	1
+薄果草	bao guo cao	1
+薄果荠	bao guo ji	1
+薄柱草	bao zhu cao	1
+薄片海桐	bao pian hai tong	1
+薄皮鲕	bao pi er	1
+薄稃草	bao fu cao	1
+薄罗藓	bao luo xian	1
+薄翅猪毛菜	bao chi zhu mao cai	1
+薄荚羊蹄甲	bao jia yang ti jia	1
+薄蒴草	bao shuo cao	1
+薄鳞蕨	bao lin jue	1
+薤叶芸香	xie ye yun xiang	1
+薮莺	sou ying	1
+薮鹛	sou mei	1
+藁本辽藁本	gao ben liao gao ben	1
+藏东瑞香	zang dong rui xiang	1
+藏南栒子	zang nan xun zi	1
+藏南繁缕	zang nan fan lv	1
+藏玄参	cang xuan can	1
+藏苔草	zang tai cao	1
+藏药木	zang yao mu	1
+藏西岩黄耆	zang xi yan huang qi	1
+藏西忍冬	zang xi ren dong	1
+藏西黄耆	zang xi huang qi	1
+藓状雪灵芝	xian zhuang xue ling zhi	1
+藓生马先蒿	xian sheng ma xian hao	1
+藓类植物门	xian lei zhi wu men	1
+藓类泥炭	xian lei ni tan	1
+藜科内丝白粉菌	li ke nei si bai fen jun	1
+藤牡丹	teng mu dan	1
+藤芋	teng yu	1
+藤露兜	teng lu dou	1
+藻殖孢子	zao zhi bao zi	1
+藻状菌类	zao zhuang jun lei	1
+藻百年	zao bai nian	1
+藻食亚	zao shi ya	1
+虎榛子	hu zhen zi	1
+虎纹凤梨	hu wen feng li	1
+虎舌兰	hu she lan	1
+虫实附地菜	chong shi fu di cai	1
+虫宿温剑水蚤	chong su wen jian shui zao	1
+虫斑多纪鲀	chong ban duo ji tun	1
+虫斑栉孔扇贝	chong ban zhi kong shan bei	1
+虫纹东方鲀	chong wen dong fang tun	1
+虫纹双鳍电鳐	chong wen shuang qi dian yao	1
+虫纹多纪鲀	chong wen duo ji tun	1
+虫纹歧须𬶏	chong wen qi xu wei	1
+虫纹麦鳕鲈	chong wen mai xue lu	1
+虫草胶雷菌	chong cao jiao lei jun	1
+虫草被孢菌	chong cao bei bao jun	1
+虫草钩蝠蛾	chong cao gou fu e	1
+虹光亮樱蛤	hong guang liang ying ha	1
+虹色萤火虫	hong se ying huo chong	1
+虾子花	xia zi hua	1
+虾子草	xia zi cao	1
+虾海藻	xia hai zao	1
+虾虎鱼亚目	xia hu yu ya mu	1
+虾衣花	xia yi hua	1
+虾须草	xia xu cao	1
+蚁巢蛾	yi chao e	1
+蚁形蜂	yi xing feng	1
+蚁蜡蝉	yi la chan	1
+蚁蟋	yi xi	1
+蚊子草	wen zi cao	1
+蚊蝎蛉	wen xie ling	1
+蚜虫巴克纳氏菌	ya chong ba ke na shi jun	1
+蚤草	zao cao	1
+蛀木水虱	zhu mu shui shi	1
+蛇卷螺	she juan luo	1
+蛇头荠	she tou ji	1
+蛇婆子	she po zi	1
+蛇尾草	she wei cao	1
+蛇舌兰	she she lan	1
+蛇蜥亚	she xi ya	1
+蛇鳚	she wei	1
+蛇鳚亚	she wei ya	1
+蛋白核小球藻	dan bai he xiao qiu zao	1
+蛋龙	dan long	1
+蛏蚌	cheng bang	1
+蛙蟹	wa xie	1
+蛛缘蝽	zhu yuan chun	1
+蛛网珊瑚	zhu wang shan hu	1
+蛛蜂	zhu feng	1
+蛭态轮虫目	zhi tai lun chong mu	1
+蛮羊	man yang	1
+蛾蜡蝉	e la chan	1
+蜀铁线蕨	shu tie xian jue	1
+蜂巢奇露尾甲	feng chao qi lu wei jia	1
+蜂腰兰	feng yao lan	1
+蜘蛛岩蕨	zhi zhu yan jue	1
+蜘蛛花	zhi zhu hua	1
+蜜囊花	mi nang hua	1
+蜜熊	mi xiong	1
+蜜环菌粉	mi huan jun fen	1
+蜜茱萸	mi zhu yu	1
+蜜马兜铃	mi ma dou ling	1
+蜡叶标本	la ye biao ben	1
+蜡样芽胞杆菌粉	la yang ya bao gan jun fen	1
+蜡烛木	la zhu mu	1
+蜡蚧轮枝菌	la jie lun zhi jun	1
+蜥狗母鱼	xi gou mu yu	1
+蜷丝球虫纲	quan si qiu chong gang	1
+蜻蜓兰	qing ting lan	1
+蝇类幼虫	ying lei you chong	1
+蝈蝈或蛐蛐	guo guo huo qu qu	1
+蝉形齿指虾蛄	chan xing chi zhi xia gu	1
+蝉翼藤	chan yi teng	1
+蝎尾菊	xie wei ju	1
+蝙蛾	bian e	1
+蝙蝠娥拟青霉菌	bian fu e ni qing mei jun	1
+蝙蝠蝇	bian fu ying	1
+蝴蝶果	hu die guo	1
+蝶参	die can	1
+蝶状毛蕨	die zhuang mao jue	1
+蝶花荚蒾	die hua jia mi	1
+蝼蛄虫	lou gu chong	1
+螫毛果	shi mao guo	1
+螺喙荠	luo hui ji	1
+螺旋杉叶藻	luo xuan shan ye zao	1
+螺旋海绵目	luo xuan hai mian mu	1
+螺旋状狸藻	luo xuan zhuang li zao	1
+螺旋状菌	luo xuan zhuang jun	1
+螺旋笔石	luo xuan bi shi	1
+螺旋鳞荸荠	luo xuan lin bi qi	1
+螺髻山绒鼠	luo ji shan rong shu	1
+蟹体鲎	xie ti hou	1
+蠕虫大脐蜗牛	ru chong da qi wo niu	1
+血孢子虫	xue bao zi chong	1
+血孢子虫目	xue bao zi chong mu	1
+血居吸虫	xue ju xi chong	1
+血水草	xue shui cao	1
+血皮草	xue pi cao	1
+血红扇头蜱	xue hong shan tou pi	1
+衣氏放线菌	yi shi fang xian jun	1
+袋剑虎	dai jian hu	1
+袋唇兰	dai chun lan	1
+袋果草	dai guo cao	1
+袖蜡蝉	xiu la chan	1
+被囊动物亚门	bei nang dong wu ya men	1
+被子植物亚门	bei zi zhi wu ya men	1
+被子植物分支	bei zi zhi wu fen zhi	1
+被子植物时代	bei zi zhi wu shi dai	1
+裂叶荆芥	lie ye jing jie	1
+裂叶莴苣	lie ye wo ju	1
+裂唇虎舌兰	lie chun hu she lan	1
+裂头绦虫目	lie tou tao chong mu	1
+裂果薯	lie guo shu	1
+裂殖真菌	lie zhi zhen jun	1
+裂殖菌类	lie zhi jun lei	1
+裂殖菌门	lie zhi jun men	1
+裂毛雪山杜鹃	lie mao xue shan du juan	1
+裂稃茅	lie fu mao	1
+裂稃草	lie fu cao	1
+裂线贝	lie xian bei	1
+裂肋虫	lie lei chong	1
+裂颖茅	lie ying mao	1
+裂鲸口鱼	lie jing kou yu	1
+裴氏着色霉	pei shi zhuo se mei	1
+裸子植物亚门	luo zi zhi wu ya men	1
+裸子蕨	luo zi jue	1
+裸巨口鱼	luo ju kou yu	1
+裸果嵩草	luo guo song cao	1
+裸果木	luo guo mu	1
+裸柱菊	luo zhu ju	1
+裸甲藻	luo jia zao	1
+裸盖鱼下目	luo gai yu xia mu	1
+裸盖鱼亚目	luo gai yu ya mu	1
+裸眼蜥	luo yan xi	1
+裸背电鳗亚目	luo bei dian man ya mu	1
+裸背蝠	luo bei fu	1
+裸背鱼亚目	luo bei yu ya mu	1
+裸芸香	luo yun xiang	1
+裸蒴苔	luo shuo tai	1
+裸藻	luo zao	1
+裸蜥鱼	luo xi yu	1
+裸颊鲷	luo jia diao	1
+裸鼻雀	luo bi que	1
+褐叶杜鹃	he ye du juan	1
+褐叶线蕨	he ye xian jue	1
+褐叶青冈	he ye qing gang	1
+褐喉三趾树懒	he hou san zhi shu lan	1
+褐条窗翅叶蝉	he tiao chuang chi ye chan	1
+褐果苔草	he guo tai cao	1
+褐毛橐吾	he mao tuo wu	1
+褐毛羊蹄甲	he mao yang ti jia	1
+褐毛风毛菊	he mao feng mao ju	1
+褐红背岩鹨	he hong bei yan liu	1
+褐翅基大蚜	he chi ji da ya	1
+褐翅猪毛菜	he chi zhu mao cai	1
+褐蓝子鱼	he lan zi yu	1
+褐边绿刺蛾	he bian lv ci e	1
+褐鳞木	he lin mu	1
+褶盾虫	zhe dun chong	1
+褶缘蜉	zhe yuan fu	1
+褶颊虫	zhe jia chong	1
+褶鳐	zhe yao	1
+西伯鼻孢子菌	xi bo bi bao zi jun	1
+西北栒子	xi bei xun zi	1
+西北绢蒿	xi bei juan hao	1
+西南荩草	xi nan jin cao	1
+西印度石鳖	xi yin du shi bie	1
+西印度醋栗	xi yin du cu li	1
+西康花楸	xi kang hua qiu	1
+西洋接骨木	xi yang jie gu mu	1
+西洋樱草	xi yang ying cao	1
+西洋蒲公英	xi yang pu gong ying	1
+西畴石斛	xi chou shi hu	1
+西畴苔草	xi chou tai cao	1
+西藏岩参	xi zang yan shen	1
+西藏岩梅	xi cang yan mei	1
+西藏素馨	xi zang su xin	1
+西藏茜草	xi zang qian cao	1
+西藏野丁香	xi zang ye ding xiang	1
+西非孔灯鳉	xi fei kong deng jiang	1
+西风芹	xi feng qin	1
+角原矛头蝮	jiao yuan mao tou fu	1
+角叶蚤	jiao ye zao	1
+角果木	jiao guo mu	1
+角果藜	jiao guo li	1
+角果藻	jiao guo zao	1
+角柱花	jiao zhu hua	1
+角甲藻	jiao jia zao	1
+角石蛾	jiao shi e	1
+角胡麻	jiao hu ma	1
+角齿肺鱼目	jiao chi fei yu mu	1
+角齿藓	jiao chi xian	1
+角齿鱼	jiao chi yu	1
+角龙亚	jiao long ya	1
+许兰毛癣菌	xu lan mao xuan jun	1
+许氏棕榈蝮	xu shi zong lv fu	1
+许氏犁头鳐	xu shi li tou yao	1
+许氏短刺鲀	xu shi duan ci tun	1
+诺曼鱼亚目	nuo man yu ya mu	1
+诺氏古菱齿象	nuo shi gu ling chi xiang	1
+诺氏帚齿非鲫	nuo shi zhou chi fei ji	1
+谟氏滑鸟蛤	mo shi hua niao ha	1
+谢叶佳桐	xie ye jia tong	1
+豆卷叶螟	dou juan ye ming	1
+豆科内丝白粉菌	dou ke nei si bai fen jun	1
+豆粉蝶	dou fen die	1
+象耳豆	xiang er dou	1
+象腿蕉	xiang tui jiao	1
+象蜡蝉	xiang la chan	1
+豪猪型亚目	hao zhu xing ya mu	1
+豹子花	bao zi hua	1
+豹纹斑叩甲	bao wen ban kou jia	1
+贝加尔湖海豹	bei jia er hu hai bao	1
+贝叶多孔菌	bei ye duo kong jun	1
+贝母甲鱼	bei mu jia yu	1
+贡氏结耙非鲫	gong shi jie ba fei ji	1
+质体基粒	zhi ti ji li	1
+贫骨鱼亚目	pin gu yu ya mu	1
+贯叶金丝桃	guan ye jin si tao	1
+贵州盾翅藤	gui zhou dun chi teng	1
+贵州荩草	gui zhou jin cao	1
+费佛氏杆菌	fei fo shi gan jun	1
+贻贝科维尔氏菌	yi bei ke wei er shi jun	1
+赛山蓝	sai shan lan	1
+赠台大猫熊	zeng tai da mao xiong	1
+赤云芝	chi yun zhi	1
+赤刀鱼	chi dao yu	1
+赤猴	chi hou	1
+赤箭	chi jian	1
+赤箭嵩草	chi jian song cao	1
+赤翅甲	chi chi jia	1
+赤色岩蕨	chi se yan jue	1
+赤苍藤	chi cang teng	1
+赤豆鲤鱼	chi dou li yu	1
+走茎苔草	zou jing tai cao	1
+超嗜热生物	chao shi re sheng wu	1
+超基茅膏菜	chao ji mao gao cai	1
+超菊类植物	chao ju lei zhi wu	1
+超高萤叶甲	chao gao ying ye jia	1
+越北毛蕨	yue bei mao jue	1
+越南红花羊蹄甲	yue nan hong hua yang ti jia	1
+越南飘鱼	yue nan piao yu	1
+越洋公鱼	yue yang gong yu	1
+足叶草脂	zu ye cao zhi	1
+足柱兰	zu zhu lan	1
+足甲总目	zu jia zong mu	1
+足螳	zu tang	1
+跗线螨	fu xian man	1
+路邓葡萄球菌	lu deng pu tao qiu jun	1
+蹄叶橐吾	ti ye tuo wu	1
+车轱辘草子	che gu lu cao zi	1
+转板藻	zhuan ban zao	1
+轮叶景天	lun ye jing tian	1
+轮叶蒲桃	lun ye pu tao	1
+轮形动物门	lun xing dong wu men	1
+轮枝孢	lun zhi bao	1
+轮状聚伞花序	lun zhuang ju san hua xu	1
+轮环藤	lun huan teng	1
+轮藻化石	lun zao hua shi	1
+软口鱼	ruan kou yu	1
+软紫草	ruan zi cao	1
+软舌螺动物	ruan she luo dong wu	1
+软舌螺动物门	ruan she luo dong wu men	1
+软骨硬鳞鱼类	ruan gu ying lin yu lei	1
+软骨草	ruan gu cao	1
+软骨鱼亚纲	ruan gu yu ya gang	1
+轴果蕨	zhou guo jue	1
+轴榈	zhou lv	1
+轴管珊瑚	zhou guan shan hu	1
+轴脉蕨	zhou mai jue	1
+辉叶紫菀	hui ye zi wan	1
+辉蓝细尾鹩莺	hui lan xi wei liao ying	1
+辐叶鹅掌柴	fu ye e zhang chai	1
+辐杆藻	fu gan zao	1
+辐节藻	fu jie zao	1
+辐花	fu hua	1
+辐鳍鱼下纲	fu qi yu xia gang	1
+辐鳍鱼亚纲	fu qi yu ya gang	1
+辐鳍鱼总纲	fu qi yu zong gang	1
+辐鳍鱼纲各目	fu qi yu gang ge mu	1
+辛夷望春花	xin yi wang chun hua	1
+辛果漆	xin guo qi	1
+辣子瓜	la zi gua	1
+辣椒疫霉	la jiao yi mei	1
+边境柯利牧羊犬	bian jing ke li mu yang quan	1
+达氏姬鱼	da shi ji yu	1
+迁徙的大雁	qian xi de da yan	1
+运动发酵单胞菌	yun dong fa jiao dan bao jun	1
+近交小鼠	jin jiao xiao shu	1
+近交爱尔兰大鼠	jin jiao ai er lan da shu	1
+近平滑念珠菌	jin ping hua nian zhu jun	1
+近缘巨首蚁	jin yuan ju shou yi	1
+近藤虫疠霉	jin teng chong li mei	1
+近长角条果芥	jin chang jiao tiao guo jie	1
+远志木蓝	yuan zhi mu lan	1
+连缨丽鱼	lian ying li yu	1
+迟眼蕈蚊	chi yan xun wen	1
+迟花郁金香	chi hua yu jin xiang	1
+迪斯科藻目	di si ke zao mu	1
+迷你雪纳瑞犬	mi ni xue na rui quan	1
+迷果芹	mi guo qin	1
+逆先夏	ni xian xia	1
+逆转录病毒目	ni zhuan lu bing du mu	1
+逍遥蛛	xiao yao zhu	1
+透骨风丸	tou gu feng wan	1
+逑氏小沙丁	qiu shi xiao sha ding	1
+遥岑远	yao cen yuan	1
+邓肯哈特利豚鼠	deng ken ha te li tun shu	1
+邛海白鱼	qiong hai bai yu	1
+郁金香罂粟	yu jin xiang ying su	1
+郎德木	lang de mu	1
+鄂西佛肚苣苔	e xi fo du ju tai	1
+鄂西十大功劳	e xi shi da gong lao	1
+鄂西天胡荽	e xi tian hu sui	1
+鄂西清风藤	e xi qing feng teng	1
+鄂西獐牙菜	e xi zhang ya cai	1
+鄂西玉山竹	e xi yu shan zhu	1
+鄂西粗筒苣苔	e xi cu tong ju tai	1
+鄂西绵果悬钩子	e xi mian guo xuan gou zi	1
+鄂西苔草	e xi tai cao	1
+鄂西茶藨子	e xi cha biao zi	1
+鄂西蒲儿根	e xi pu er gen	1
+鄂西香茶菜	e xi xiang cha cai	1
+鄂西香草	e xi xiang cao	1
+配子孢子	pei zi bao zi	1
+酒乌梢蛇	jiu wu shao she	1
+酒仙茅	jiu xian mao	1
+酒饼簕	jiu bing le	1
+酒香酵母菌	jiu xiang jiao mu jun	1
+酱焖鲫鱼	jiang men ji yu	1
+酱爆鱿鱼	jiang bao you yu	1
+酸模叶蓼	suan mo ye liao	1
+酸脚杆	suan jiao gan	1
+酸藤子酚	suan teng zi fen	1
+酸藤子醌	suan teng zi kun	1
+醉香含笑	zui xiang han xiao	1
+醉鱼草状忍冬	zui yu cao zhuang ren dong	1
+醉鱼草状荚蒾	zui yu cao zhuang jia mi	1
+重瓣什锦丁香	chong ban shi jin ding xiang	1
+重瓣木芙蓉	chong ban mu fu rong	1
+重瓣欧丁香	chong ban ou ding xiang	1
+重瓣空心泡	chong ban kong xin pao	1
+重羽菊	zhong yu ju	1
+重齿毛当归	zhong chi mao dang gui	1
+野地百合	ye di bai he	1
+野滥缕菊	ye lan lv ju	1
+野珠兰	ye zhu lan	1
+野生的鲟鱼	ye sheng de xun yu	1
+野生福岛樱	ye sheng fu dao ying	1
+野笠苔草	ye li tai cao	1
+野胡麻	ye hu ma	1
+野鸦椿	ye ya chun	1
+野麻草	ye ma cao	1
+野黍	ye shu	1
+金佛山方竹	jin fo shan fang zhu	1
+金刚背泥龟	jin gang bei ni gui	1
+金发草	jin fa cao	1
+金口蛙螺	jin kou wa luo	1
+金叶含笑	jin ye han xiao	1
+金叶树	jin ye shu	1
+金囊藻	jin nang zao	1
+金属球菌属	jin shu qiu jun shu	1
+金山葵	jin shan kui	1
+金平杜鹃	jin ping du juan	1
+金平藤	jin ping teng	1
+金平藤春	jin ping teng chun	1
+金梅草	jin mei cao	1
+金毛耳草	jin mao er cao	1
+金毛藓	jin mao xian	1
+金球藻	jin qiu zao	1
+金盏子	jin zhan zi	1
+金篦刮	jin bi gua	1
+金线草	jin xian cao	1
+金罂粟	jin ying su	1
+金胞藻	jin bao zao	1
+金腰箭	jin yao jian	1
+金英	jin ying	1
+金荞麦野荞麦根	jin qiao mai ye qiao mai gen	1
+金莲木	jin lian mu	1
+金褐链丝菌	jin he lian si jun	1
+金钩花	jin gou hua	1
+金钱草对坐草	jin qian cao dui zuo cao	1
+金链花	jin lian hua	1
+金锦香	jin jin xiang	1
+金雀根	jin que gen	1
+金露花素	jin lu hua su	1
+金须茅	jin xu mao	1
+金鳞鱼亚目	jin lin yu ya mu	1
+金鸡纳树属	jin ji na shu shu	1
+针叶树材	zhen ye shu cai	1
+针叶藻	zhen ye zao	1
+针杆藻	zhen gan zao	1
+针果芹	zhen guo qin	1
+针毛蕨	zhen mao jue	1
+针苔草	zhen tai cao	1
+针鳞䲠鲹	zhen lin chun shen	1
+针齿铁仔	zhen chi tie zai	1
+钉头果	ding tou guo	1
+钓鱼台细辛	diao yu tai xi xin	1
+钓鱼台鼹鼠	diao yu tai yan shu	1
+钓鱼岛细辛	diao yu dao xi xin	1
+钓鱼杆柴胡	diao yu gan chai hu	1
+钙生灰藓	gai sheng hui xian	1
+钝叶杜鹃	dun ye du juan	1
+钝叶栒子	dun ye xun zi	1
+钝叶瓦松	dun ye wa song	1
+钝叶草	dun ye cao	1
+钝叶蔷薇	dun ye qiang wei	1
+钝叶鱼木	dun ye yu mu	1
+钝叶黄檀	dun ye huang tan	1
+钝叶黄芩	dun ye huang qin	1
+钝吻黄盖鲽	dun wen huang gai die	1
+钝头奇非鲫	dun tou qi fei ji	1
+钝缘蜱	dun yuan pi	1
+钝药野木瓜	dun yao ye mu gua	1
+钝鳞苔草	dun lin tai cao	1
+钝齿凤尾藓	dun chi feng wei xian	1
+钝齿四川碎米荠	dun chi si chuan sui mi ji	1
+钝齿悬钩子	dun chi xuan gou zi	1
+钝齿红紫珠	dun chi hong zi zhu	1
+钝齿铁线莲	dun chi tie xian lian	1
+钝齿青荚叶	dun chi qing jia ye	1
+钟山草	zhong shan cao	1
+钟纤毛虫亚目	zhong xian mao chong ya mu	1
+钟花草	zhong hua cao	1
+钟花龙胆	zhong hua long dan	1
+钟萼草	zhong e cao	1
+钢吻甲虫	gang wen jia chong	1
+钩头鱼亚目	gou tou yu ya mu	1
+钩子木	gou zi mu	1
+钩枝藤	gou zhi teng	1
+钩毛树	gou mao shu	1
+钩毛草	gou mao cao	1
+钩毛蕨	gou mao jue	1
+钩粉草	gou fen cao	1
+钩翅弄蝶族	gou chi nong die zu	1
+钩茎窗翅叶蝉	gou jing chuang chi ye chan	1
+钩药茶	gou yao cha	1
+钩萼	gou e	1
+钩萼草	gou e cao	1
+钩蛾	gou e	1
+钻丝溲疏	zuan si sou shu	1
+钻喙兰	zuan hui lan	1
+钻地风	zuan di feng	1
+钻孔动物	zuan kong dong wu	1
+钻柱兰	zuan zhu lan	1
+钻毛蕨	zuan mao jue	1
+钻鳞耳蕨	zuan lin er jue	1
+钻齿报春	zuan chi bao chun	1
+钻齿溲疏	zuan chi sou shu	1
+铁仔冬青	tie zai dong qing	1
+铁扫把子	tie sao ba zi	1
+铁杉灵芝	tie shan ling zhi	1
+铁爪山魈	tie zhua shan xiao	1
+铁皮石斛兰	tie pi shi hu lan	1
+铁破锣	tie po luo	1
+铁线子	tie xian zi	1
+铁脚蜈蚣根	tie jiao wu gong gen	1
+铁苋菜血见愁	tie xian cai xue jian chou	1
+铁达尼盐单胞菌	tie da ni yan dan bao jun	1
+铁钉菜	tie ding cai	1
+铁锈色小孢子菌	tie xiu se xiao bao zi jun	1
+铃子香	ling zi xiang	1
+铃蛤	ling ha	1
+铗蠓属物种	jia meng shu wu zhong	1
+铜矿指示植物	tong kuang zhi shi zhi wu	1
+铜绿微囊菌	tong lv wei nang jun	1
+铜绿微囊藻	tong lv wei nang zao	1
+铜绿狭甲蝇	tong lv xia jia ying	1
+铜绿狭须甲蝇	tong lv xia xu jia ying	1
+铠甲动物门	kai jia dong wu men	1
+铰剪藤	jiao jian teng	1
+银光雀鲷	yin guang que diao	1
+银南乳鱼	yin nan ru yu	1
+银毛果柳	yin mao guo liu	1
+银波锦	yin bo jin	1
+银白鱼	yin bai yu	1
+银石鲈	yin shi lu	1
+银砂槐	yin sha huai	1
+银穗草	yin sui cao	1
+银萼龙胆	yin e long dan	1
+银身大咽非鲫	yin shen da yan fei ji	1
+银钩花	yin gou hua	1
+银锦蛤	yin jin ha	1
+银须草	yin xu cao	1
+银马头鱼	yin ma tou yu	1
+铺叶沼兰	pu ye zhao lan	1
+链形植物门	lian xing zhi wu men	1
+链束植物门	lian shu zhi wu men	1
+链格孢	lian ge bao	1
+链荚木	lian jia mu	1
+链荚豆	lian jia dou	1
+锈叶杜鹃	xiu ye du juan	1
+锈孢子器	xiu bao zi qi	1
+锈毛丁公藤	xiu mao ding gong teng	1
+锈毛苏铁	xiu mao su tie	1
+锈毛鱼藤	xiu mao yu teng	1
+锈毛鲫鱼藤	xiu mao ji yu teng	1
+锈点苔草	xiu dian tai cao	1
+锈赤扁谷盗	xiu chi bian gu dao	1
+锉蛇	cuo she	1
+锋芒草	feng mang cao	1
+锐叶木犀	rui ye mu xi	1
+锐叶香青	rui ye xiang qing	1
+锐果苔草	rui guo tai cao	1
+锐棱岩荠	rui leng yan ji	1
+锐缘蜱	rui yuan pi	1
+锚刺果	mao ci guo	1
+锚柱兰	mao zhu lan	1
+锡兰莲	xi lan lian	1
+锡兰高地红茶	xi lan gao di hong cha	1
+锡利哈姆梗	xi li ha mu geng	1
+锡叶藤	xi ye teng	1
+锡基西克鳄	xi ji xi ke e	1
+锡生藤	xi sheng teng	1
+锡蝇	xi ying	1
+锡金松田鼠	xi jin song tian shu	1
+锤氏小沙丁	chui shi xiao sha ding	1
+锤角蝽	chui jiao chun	1
+锥叶柴胡	zhui ye chai hu	1
+锥吻凹腹鳕	zhui wen ao fu xue	1
+锥吻纹胸𬶐	zhui wen wen xiong zhao	1
+锥唇吻沙蚕	zhui chun wen sha can	1
+锥囊坛花兰	zhui nang tan hua lan	1
+锥囊苔草	zhui nang tai cao	1
+锥尾亚	zhui wei ya	1
+锥序丁公藤	zhui xu ding gong teng	1
+锥序千斤拔	zhui xu qian jin ba	1
+锥序清风藤	zhui xu qing feng teng	1
+锥序荚蒾	zhui xu jia mi	1
+锥序飞蛾藤	zhui xu fei e teng	1
+锥果厚皮香	zhui guo hou pi xiang	1
+锥果石笔木	zhui guo shi bi mu	1
+锥片盘首蚕	zhui pian pan shou can	1
+锥石亚纲	zhui shi ya gang	1
+锥肢蒙镖水蚤	zhui zhi meng biao shui zao	1
+锥腺樱桃	zhui xian ying tao	1
+锥花丝石竹	zhui hua si shi zhu	1
+锥花繁缕	zhui hua fan lv	1
+锥花绿绒蒿	zhui hua lv rong hao	1
+锥花鼠刺	zhui hua shu ci	1
+锥茎石豆兰	zhui jing shi dou lan	1
+锥螅水母亚目	zhui xi shui mu ya mu	1
+锥鼻突吻鳕	zhui bi tu wen xue	1
+锦葵沟基叶蚤	jin kui gou ji ye zao	1
+锯笔石	ju bi shi	1
+锯角毛食骸甲	ju jiao mao shi hai jia	1
+锯谷盗	ju gu dao	1
+锯齿巴非蛤	ju chi ba fei ha	1
+镇康栒子	zhen kang xun zi	1
+镇康罗伞	zhen kang luo san	1
+镇康耳蕨	zhen kang er jue	1
+镜子苔草	jing zi tai cao	1
+镜炬灯鱼	jing ju deng yu	1
+镜眼三叶虫目	jing yan san ye chong mu	1
+镰叶紫菀	lian ye zi wan	1
+镰叶耳蕨	lian ye er jue	1
+镰叶茜草	lian ye qian cao	1
+镰叶越桔	lian ye yue ju	1
+镰喙苔草	lian hui tai cao	1
+镰孢菌	lian bao jun	1
+镰序竹	lian xu zhu	1
+镰扁豆	lian bian dou	1
+镰稃草	lian fu cao	1
+镰翅绿尺蛾	lian chi lv chi e	1
+镰翅羊耳蒜	lian chi yang er suan	1
+镰萼虾脊兰	lian e xia ji lan	1
+镰龙	lian long	1
+长丝叉丝壳	chang si cha si ke	1
+长体结耙非鲫	chang ti jie ba fei ji	1
+长冠羊舌鲆	chang guan yang she ping	1
+长刺似骨𬶐	chang ci si gu zhao	1
+长刺奇非鲫	chang ci qi fei ji	1
+长刺泰氏鲀	chang ci tai shi tun	1
+长刺猪毛菜	chang ci zhu mao cai	1
+长刺茶藨子	chang ci cha biao zi	1
+长匐茎植物类	chang fu jing zhi wu lei	1
+长叉三宅虾蛄	chang cha san zhai xia gu	1
+长双歧杆菌	chang shuang qi gan jun	1
+长叶世界爷	chang ye shi jie ye	1
+长叶云杉	chang ye yun shan	1
+长叶女贞	chang ye nv zhen	1
+长叶巢蕨	chang ye chao jue	1
+长叶暗罗	chang ye an luo	1
+长叶木犀	chang ye mu xi	1
+长叶柞木	chang ye zuo mu	1
+长叶桂樱	chang ye gui ying	1
+长叶沙参	chang ye sha shen	1
+长叶点地梅	chang ye dian di mei	1
+长叶球兰	chang ye qiu lan	1
+长叶竹柏	chang ye zhu bai	1
+长叶紫珠	chang ye zi zhu	1
+长叶紫菀	chang ye zi wan	1
+长叶紫菊	chang ye zi ju	1
+长叶繁缕	chang ye fan lv	1
+长叶绣球	chang ye xiu qiu	1
+长叶绿绒蒿	chang ye lv rong hao	1
+长叶肾蕨	chang ye shen jue	1
+长叶苎麻	chang ye zhu ma	1
+长叶苔草	chang ye tai cao	1
+长叶莴苣	chang ye wo ju	1
+长叶豇豆	chang ye jiang dou	1
+长叶车前	chang ye che qian	1
+长叶雀稗	chang ye que bai	1
+长叶雪莲	chang ye xue lian	1
+长吻原海豚	chang wen yuan hai tun	1
+长吻飞旋原海豚	chang wen fei xuan yuan hai tun	1
+长唇羊耳蒜	chang chun yang er suan	1
+长喙兰	chang hui lan	1
+长喙藓	chang hui xian	1
+长囊苔草	chang nang tai cao	1
+长圆叶艾纳香	chang yuan ye ai na xiang	1
+长基蜉蝣目	chang ji fu you mu	1
+长安苔草	chang an tai cao	1
+长尖莎草	chang jian suo cao	1
+长尾冬青	chang wei dong qing	1
+长尾南蜥	chang wei nan xi	1
+长尾旱獭	chang wei han ta	1
+长尾灰蝶	chang wei hui die	1
+长尾白鱼	chang wei bai yu	1
+长尾豪猪	chang wei hao zhu	1
+长尾黄鼠	chang wei huang shu	1
+长序缬草	chang xu xie cao	1
+长序黄耆	chang xu huang qi	1
+长戟叶蓼	chang ji ye liao	1
+长指鳗鳞鳕	chang zhi man lin xue	1
+长方裂花介	chang fang lie hua jie	1
+长杆角𩽾𩾌	chang gan jiao an kang	1
+长板冠网蝽	chang ban guan wang chun	1
+长果大头茶	chang guo da tou cha	1
+长果姜	chang guo jiang	1
+长果婆婆纳	chang guo po po na	1
+长果山桐子	chang guo shan tong zi	1
+长果巴西樱桃	chang guo ba xi ying tao	1
+长果念珠芥	chang guo nian zhu jie	1
+长果悬钩子	chang guo xuan gou zi	1
+长果抱茎葶苈	chang guo bao jing ting li	1
+长果柄椅杨	chang guo bing yi yang	1
+长果柄滇杨	chang guo bing dian yang	1
+长果水苦荬	chang guo shui ku mai	1
+长果猪屎豆	chang guo zhu shi dou	1
+长果秤锤树	chang guo cheng chui shu	1
+长果红淡比	chang guo hong dan bi	1
+长果绿绒蒿	chang guo lv rong hao	1
+长果茶藨子	chang guo cha biao zi	1
+长果落新妇	chang guo luo xin fu	1
+长果西北蔷薇	chang guo xi bei qiang wei	1
+长果连蕊茶	chang guo lian rui cha	1
+长果锣锅底	chang guo luo guo di	1
+长果颈黄耆	chang guo jing huang qi	1
+长果驼蹄瓣	chang guo tuo ti ban	1
+长枝杉	chang zhi shan	1
+长柄石柑	chang bing shi gan	1
+长柄芥	chang bing jie	1
+长柄荚	chang bing jia	1
+长柄蕗蕨	chang bing lu jue	1
+长根小奥德蘑	chang gen xiao ao de mo	1
+长根马先蒿	chang gen ma xian hao	1
+长梗石柑	chang geng shi gan	1
+长梗苔草	chang geng tai cao	1
+长椿象	chang chun xiang	1
+长毛橐吾	zhang mao tuo wu	1
+长毛窗翅叶蝉	zhang mao chuang chi ye chan	1
+长毛黄葵	zhang mao huang kui	1
+长汀河田鸡	chang ting he tian ji	1
+长片蕨	chang pian jue	1
+长瓣兜兰	chang ban dou lan	1
+长瓣耳草	chang ban er cao	1
+长生草籽	chang sheng cao zi	1
+长白婆婆纳	chang bai po po na	1
+长白山橐吾	chang bai shan tuo wu	1
+长白山罂粟	chang bai shan ying su	1
+长白山羊茅	chang bai shan yang mao	1
+长白山鼠兔	chang bai shan shu tu	1
+长白岩菖蒲	chang bai yan chang pu	1
+长白红景天	chang bai hong jing tian	1
+长白茶藨子	chang bai cha biao zi	1
+长白蜂斗菜	chang bai feng dou cai	1
+长白高山芹	chang bai gao shan qin	1
+长白鱼鳞云杉	chang bai yu lin yun shan	1
+长秆擂鼓簕	chang gan lei gu le	1
+长穗花	chang sui hua	1
+长穗荠苎	chang sui ji zhu	1
+长筒蕨	chang tong jue	1
+长羽毛的恐龙	zhang yu mao de kong long	1
+长耳直角长角羚	chang er zhi jiao chang jiao ling	1
+长肢领航鲸	chang zhi ling hang jing	1
+长肺鱼	chang fei yu	1
+长背小鳔𬶋	chang bei xiao biao ju	1
+长腺樱桃	chang xian ying tao	1
+长节珠	chang jie zhu	1
+长芒嵩草	chang mang song cao	1
+长芒苔草	chang mang tai cao	1
+长花蚤	chang hua zao	1
+长苞荠苎	chang bao ji zhu	1
+长茎囊瓣芹	chang jing nang ban qin	1
+长茎小舌石蛾	chang jing xiao she shi e	1
+长茎无心菜	chang jing wu xin cai	1
+长茎歧脊沫蝉	chang jing qi ji mo chan	1
+长茎粗筒苣苔	chang jing cu tong ju tai	1
+长茎羊耳蒜	chang jing yang er suan	1
+长茎芒毛苣苔	chang jing mang mao ju tai	1
+长茎苔草	chang jing tai cao	1
+长茎金耳环	chang jing jin er huan	1
+长茎飞蓬	chang jing fei peng	1
+长茎马先蒿	chang jing ma xian hao	1
+长茎鹤顶兰	chang jing he ding lan	1
+长药隔重楼	chang yao ge chong lou	1
+长菱形藻	chang ling xing zao	1
+长萼香草	chang e xiang cao	1
+长蒴母草	chang shuo mu cao	1
+长蠕孢	chang ru bao	1
+长蠹虫	chang du chong	1
+长蠹虫下目	chang du chong xia mu	1
+长裂胡颓子	chang lie hu tui zi	1
+长裂苦苣菜	chang lie ku ju cai	1
+长裂鸢尾兰	chang lie yuan wei lan	1
+长裂黄鹌菜	chang lie huang an cai	1
+长裸蜥鱼	chang luo xi yu	1
+长角亚	chang jiao ya	1
+长角小宽角水蚤	chang jiao xiao kuan jiao shui zao	1
+长角异柱水蚤	chang jiao yi zhu shui zao	1
+长角海羽水蚤	chang jiao hai yu shui zao	1
+长角窄胸红萤	chang jiao zhai xiong hong ying	1
+长角立毛蚁	chang jiao li mao yi	1
+长角纹唇盲蝽	chang jiao wen chun mang chun	1
+长角肉叶荠	chang jiao rou ye ji	1
+长角蒲公英	chang jiao pu gong ying	1
+长角蛾	chang jiao e	1
+长角跳虫目	chang jiao tiao chong mu	1
+长足兰	chang zu lan	1
+长足叉额猛水蚤	chang zu cha e meng shui zao	1
+长足虻	chang zu meng	1
+长距无柱兰	chang ju wu zhu lan	1
+长距根节兰	chang ju gen jie lan	1
+长距白鹤兰	chang ju bai he lan	1
+长距粉蝶兰	chang ju fen die lan	1
+长距美冠兰	chang ju mei guan lan	1
+长距舌唇兰	chang ju she chun lan	1
+长距舌喙兰	chang ju she hui lan	1
+长距虾脊兰	chang ju xia ji lan	1
+长锥蒲公英	chang zhui pu gong ying	1
+长隔木	chang ge mu	1
+长青罗汉杉	chang qing luo han shan	1
+长鞭红景天	chang bian hong jing tian	1
+长须卷蛾	chang xu juan e	1
+长颈苔草	chang jing tai cao	1
+长鳍领航鲸	chang qi ling hang jing	1
+长鳞苔草	chang lin tai cao	1
+长鼻梅氏鳊	chang bi mei shi bian	1
+长鼻腔吻鳕	chang bi qiang wen xue	1
+闭花木	bi hua mu	1
+闭花耳草	bi hua er cao	1
+间穗苔草	jian sui tai cao	1
+间翅亚	jian chi ya	1
+间银鱼	jian yin yu	1
+阔口罐病毒	kuo kou guan bing du	1
+阔叶景天	kuo ye jing tian	1
+阔叶树材	kuo ye shu cai	1
+阔叶混	kuo ye hun	1
+阔叶竹桃	kuo ye zhu tao	1
+阔叶蒲桃	kuo ye pu tao	1
+阔片乌蕨	kuo pian wu jue	1
+阔紫叶堇菜	kuo zi ye jin cai	1
+阔翘	kuo qiao	1
+阔荚苜蓿	kuo jia mu xu	1
+阔裂叶羊蹄甲	kuo lie ye yang ti jia	1
+阔鼻小	kuo bi xiao	1
+防己叉丝壳	fang ji cha si ke	1
+防己马兜铃	fang ji ma dou ling	1
+阳宗海玺螺蛳	yang zong hai xi luo si	1
+阳宗白鱼	yang zong bai yu	1
+阴地堇菜	yin di jin cai	1
+阴山荠	yin shan ji	1
+阴生桫椤	yin sheng suo luo	1
+阿氏翼龙	a shi yi long	1
+阿沙瓦犬	a sha wa quan	1
+阿西棘豆	a xi ji dou	1
+陀螺大脐蜗牛	tuo luo da qi wo niu	1
+陀螺果	tuo luo guo	1
+陀螺果栒子	tuo luo guo xun zi	1
+陆地哺乳动物	lu di bu ru dong wu	1
+陆蛙	lu wa	1
+陈氏西蛩蠊	chen shi xi qiong lian	1
+陕甘花楸	shan gan hua qiu	1
+陕西猕猴桃	shan xi mi hou tao	1
+陕西石蒜	shan xi shi suan	1
+陕西羽叶报春	shan xi yu ye bao chun	1
+陕西苔草	shan xi tai cao	1
+陕西虫疠霉	shan xi chong li mei	1
+隆背小沙丁	long bei xiao sha ding	1
+隆额直口非鲫	long e zhi kou fei ji	1
+隐匿苔草	yin ni tai cao	1
+隐囊蕨	yin nang jue	1
+隐头果植物	yin tou guo zhi wu	1
+隐头虫亚目	yin tou chong ya mu	1
+隐子芥	yin zi jie	1
+隐子草	yin zi cao	1
+隐尾蠊	yin wei lian	1
+隐带丽鱼	yin dai li yu	1
+隐序南星	yin xu nan xing	1
+隐果苔草	yin guo tai cao	1
+隐柱兰	yin zhu lan	1
+隐棒花	yin bang hua	1
+隐棱芹	yin leng qin	1
+隐盘芹	yin pan qin	1
+隐穗苔草	yin sui tai cao	1
+隐纹花松鼠	yin wen hua song shu	1
+隐翅虫下目	yin chi chong xia mu	1
+隐脉琼楠	yin mai qiong nan	1
+隐花草	yin hua cao	1
+隐蒴苔	yin shuo tai	1
+隐蒴藓	yin shuo xian	1
+隐鳃鲵亚目	yin sai ni ya mu	1
+隔蒴苘	ge shuo qing	1
+隔距兰	ge ju lan	1
+雀儿豆	que er dou	1
+雀舌木	que she mu	1
+雄性哺乳动物	xiong xing bu ru dong wu	1
+雄蚕蛾家蚕	xiong can e jia can	1
+雅各巴虫目	ya ge ba chong mu	1
+雅各巴虫纲	ya ge ba chong gang	1
+雅江苔草	ya jiang tai cao	1
+雅江野丁香	ya jiang ye ding xiang	1
+雅砻白鱼	ya long bai yu	1
+雅负鼠	ya fu shu	1
+集星藻	ji xing zao	1
+雉子斑	zhi zi ban	1
+雌性哺乳动物	ci xing bu ru dong wu	1
+雌性柞蚕蛾	ci xing zuo can e	1
+雌雄异株植物	ci xiong yi zhu zhi wu	1
+雕笔石	diao bi shi	1
+雪叶棘豆	xue ye ji dou	1
+雪地真菌	xue di zhen jun	1
+雪山堇菜	xue shan jin cai	1
+雪斑鱼	xue ban yu	1
+雪片莲	xue pian lian	1
+雪花莲胺	xue hua lian an	1
+雪蝎蛉	xue xie ling	1
+雪香兰	xue xiang lan	1
+雾冰藜	wu bing li	1
+雾水葛	wu shui ge	1
+雾灵沙参	wu ling sha shen	1
+震旦云龙	zhen dan yun long	1
+霍兰三棘	huo lan san ji	1
+霍城黄耆	huo cheng huang qi	1
+霍氏粉褶菌	huo shi fen zhe jun	1
+霜背大鼯鼠	shuang bei da wu shu	1
+霞红灯台报春	xia hong deng tai bao chun	1
+露叶毛毡苔	lu ye mao zhan tai	1
+露珠草	lu zhu cao	1
+露籽草	lu zi cao	1
+露萤叶甲族	lu ying ye jia zu	1
+霸鹟亚	ba weng ya	1
+青叶胆片	qing ye dan pian	1
+青岛藨草	qing dao biao cao	1
+青心乌龙茶	qing xin wu long cha	1
+青斑叉鼻鲀	qing ban cha bi tun	1
+青灰海蛇	qing hui hai she	1
+青皮木	qing pi mu	1
+青眼鱼亚目	qing yan yu ya mu	1
+青石斑鱼	qing shi ban yu	1
+青篱柴	qing li chai	1
+青绿苔草	qing lv tai cao	1
+青阳苔草	qing yang tai cao	1
+青鳖甲蜗牛	qing bie jia wo niu	1
+非压缩半尾花介	fei ya suo ban wei hua jie	1
+非本海葵亚目	fei ben hai kui ya mu	1
+非洲小豹子	fei zhou xiao bao zi	1
+非洲平鳍𬶏	fei zhou ping qi wei	1
+非洲猪瘟病毒目	fei zhou zhu wen bing du mu	1
+非洲直翅目	fei zhou zhi chi mu	1
+非洲食虫上目	fei zhou shi chong shang mu	1
+非细胞生物	fei xi bao sheng wu	1
+非细胞生物域	fei xi bao sheng wu yu	1
+非维管束植物	fei wei guan shu zhi wu	1
+非维管植物	fei wei guan zhi wu	1
+非脱羧勒克氏菌	fei tuo suo le ke shi jun	1
+非造礁珊瑚	fei zao jiao shan hu	1
+面蛸	mian shao	1
+革叶卫矛	ge ye wei mao	1
+革叶山姜	ge ye shan jiang	1
+革叶杜鹃	ge ye du juan	1
+革叶荠	ge ye ji	1
+革叶飞蓬	ge ye fei peng	1
+革叶龙胆	ge ye long dan	1
+革囊星虫目	ge nang xing chong mu	1
+革囊星虫纲	ge nang xing chong gang	1
+革舌蕨	ge she jue	1
+革苞菊	ge bao ju	1
+鞍叶羊蹄甲	an ye yang ti jia	1
+鞘丝藻	qiao si zao	1
+鞘单胞虫纲	qiao dan bao chong gang	1
+鞘喙蝽	qiao hui chun	1
+鞘柄木	qiao bing mu	1
+鞘状菌托	qiao zhuang jun tuo	1
+鞘苞花	qiao bao hua	1
+鞘蕊花	qiao rui hua	1
+鞭叶蕨	bian ye jue	1
+鞭檐犁头尖	bian yan li tou jian	1
+韧皮络石	ren pi luo shi	1
+韭菜和大蒜	jiu cai he da suan	1
+顶果树	ding guo shu	1
+顶羽菊	ding yu ju	1
+顶苞苔	ding bao tai	1
+项链线虫目	xiang lian xian chong mu	1
+项鲿	xiang chang	1
+须仿鲸	xu fang jing	1
+须叶藤	xu ye teng	1
+须癣毛癣菌	xu xuan mao xuan jun	1
+须腕	xu wan	1
+须腕动物门	xu wan dong wu men	1
+须花无心菜	xu hua wu xin cai	1
+须花藤	xu hua teng	1
+须苞石竹	xu bao shi zhu	1
+须药藤	xu yao teng	1
+须蛇鳗	xu she man	1
+须鲛	xu jiao	1
+须鳎	xu ta	1
+颅果草	lu guo cao	1
+领狐猴	ling hu hou	1
+领蚊	ling wen	1
+领鞭毛虫类	ling bian mao chong lei	1
+领鞭毛虫纲	ling bian mao chong gang	1
+领鞭毛虫门	ling bian mao chong men	1
+颈斑蛇	jing ban she	1
+颈果草	jing guo cao	1
+颈棱蛇	jing leng she	1
+颈沟基合蚤	jing gou ji he zao	1
+颗石藻类	ke shi zao lei	1
+额瘤盔鱼	e liu kui yu	1
+颞叶前支	nie ye qian zhi	1
+颞叶后支	nie ye hou zhi	1
+风兰	feng lan	1
+风筝果	feng zheng guo	1
+风箱果	feng xiang guo	1
+风箱树	feng xiang shu	1
+风车子	feng che zi	1
+风轮桐	feng lun tong	1
+风魔屉	feng mo ti	1
+飘鱼	piao yu	1
+飞旋原海豚	fei xuan yuan hai tun	1
+飞角鱼亚目	fei jiao yu ya mu	1
+飞龙掌血叶	fei long zhang xue ye	1
+食用仙人掌	shi yong xian ren zhang	1
+食线虫真菌	shi xian chong zhen jun	1
+食羧假单胞菌	shi suo jia dan bao jun	1
+食蚜蝇科分类	shi ya ying ke fen lei	1
+饰鳍奇非鲫	shi qi qi fei ji	1
+香二翅豆木	xiang er chi dou mu	1
+香叶月桂	xiang ye yue gui	1
+香根芹	xiang gen qin	1
+香港鳄鱼	xiang gang e yu	1
+香烤鳕鱼	xiang kao xue yu	1
+香皮茶	xiang pi cha	1
+香简草	xiang jian cao	1
+香肉果	xiang rou guo	1
+香芥	xiang jie	1
+香花崖豆藤	xiang hua ya dou teng	1
+香花指甲兰	xiang hua zhi jia lan	1
+香花芥	xiang hua jie	1
+香花藤	xiang hua teng	1
+香蕉交脉蚜	xiang jiao jiao mai ya	1
+香辣鱿鱼	xiang la you yu	1
+馥郁滇丁香	fu yu dian ding xiang	1
+马尔尼菲青霉	ma er ni fei qing mei	1
+马尾树	ma wei shu	1
+马库苔草	ma ku tai cao	1
+马松子	ma song zi	1
+马桑树皮	ma sang shu pi	1
+马桑根	ma sang gen	1
+马氏卵鸟蛤	ma shi luan niao ha	1
+马氏螺	ma shi luo	1
+马甲子	ma jia zi	1
+马莲鞍	ma lian an	1
+马蛋果	ma dan guo	1
+马蹄果	ma ti guo	1
+马蹄芹	ma ti qin	1
+马蹄荷	ma ti he	1
+马蹄黄	ma ti huang	1
+马阴道隐秘杆菌	ma yin dao yin mi gan jun	1
+马鞍树	ma an shu	1
+马鞍藻	ma an zao	1
+驴食草	lv shi cao	1
+驼峰喜马赤翅甲	tuo feng xi ma chi chi jia	1
+驼形线虫目	tuo xing xian chong mu	1
+驼舌草	tuo she cao	1
+骇龙	hai long	1
+骨甲鱼	gu jia yu	1
+骨舌鱼总目	gu she yu zong mu	1
+骨舌鱼总群	gu she yu zong qun	1
+骨舌鱼高群	gu she yu gao qun	1
+骨鳔	gu biao	1
+高体小沙丁	gao ti xiao sha ding	1
+高原毛莨	gao yuan mao lang	1
+高原芥	gao yuan jie	1
+高大一枝黄花	gao da yi zhi huang hua	1
+高山捕虫堇	gao shan bu chong jin	1
+高山短翅蝗莺	gao shan duan chi huang ying	1
+高山藨草	gao shan biao cao	1
+高山豆	gao shan dou	1
+高山野丁香	gao shan ye ding xiang	1
+高檐蒲桃	gao yan pu tao	1
+高氏苔草	gao shi tai cao	1
+高秆苔草	gao gan tai cao	1
+高穗花报春	gao sui hua bao chun	1
+高翅副项鲿	gao chi fu xiang chang	1
+高脚鼠耳草	gao jiao shu er cao	1
+高良姜汤	gao liang jiang tang	1
+高节苔草	gao jie tai cao	1
+高雅海神蛤	gao ya hai shen ha	1
+高鞘苔草	gao qiao tai cao	1
+高领藓	gao ling xian	1
+高鳉	gao jiang	1
+高黎贡羚牛	gao li gong ling niu	1
+髭鲷	zi diao	1
+髯毛缬草	ran mao xie cao	1
+鬃毛利齿狐蝠	zong mao li chi hu fu	1
+鬣羊	lie yang	1
+鬣蜥亚	lie xi ya	1
+鬼吹箫	gui chui xiao	1
+鬼箭锦鸡儿	gui jian jin ji er	1
+魁札尔	kui zha er	1
+鱼叉海扇蛤	yu cha hai shan ha	1
+鱼尾葵族	yu wei kui zu	1
+鱼池竖琴蛙	yu chi shu qin wa	1
+鱼眼草	yu yan cao	1
+鱼蛉	yu ling	1
+鱼骨仙人掌	yu gu xian ren zhang	1
+鱼骨木	yu gu mu	1
+鱼鳔槐	yu biao huai	1
+鱼鳞海菊蛤	yu lin hai ju ha	1
+鲁氏锦鱼	lu shi jin yu	1
+鲍氏不动杆菌	bao shi bu dong gan jun	1
+鲍鱼侧耳	bao yu ce er	1
+鲜卑花	xian bei hua	1
+鲣节虫	jian jie chong	1
+鲤亚	li ya	1
+鲨鱼剑仙人掌	sha yu jian xian ren zhang	1
+鲫鱼藤	ji yu teng	1
+鲬状鱼亚目	yong zhuang yu ya mu	1
+鲱头鱼总群	fei tou yu zong qun	1
+鲸偶蹄	jing ou ti	1
+鳃斑叉鼻鲀	sai ban cha bi tun	1
+鳃鳚	sai wei	1
+鳄嘴花	e zui hua	1
+鳔冠花	biao guan hua	1
+鳞侧石鳖亚目	lin ce shi bie ya mu	1
+鳞侧石鳖目	lin ce shi bie mu	1
+鳞南乳鱼亚群	lin nan ru yu ya qun	1
+鳞南乳鱼目	lin nan ru yu mu	1
+鳞南乳鱼超目	lin nan ru yu chao mu	1
+鳞叶龙胆	lin ye long dan	1
+鳞啮虫	lin nie chong	1
+鳞果草	lin guo cao	1
+鳞烟管鱼	lin yan guan yu	1
+鳞片白腹穿山甲	lin pian bai fu chuan shan jia	1
+鳞籽莎	lin zi sha	1
+鳞脚蜥	lin jiao xi	1
+鳞花木	lin hua mu	1
+鳞花草	lin hua cao	1
+鳞苞苔草	lin bao tai cao	1
+鳞蕊藤	lin rui teng	1
+鳞角腹足蜗牛	lin jiao fu zu wo niu	1
+鳞趾虎	lin zhi hu	1
+鳞龙形下纲	lin long xing xia gang	1
+鸟喙小脆蛤	niao hui xiao cui ha	1
+鸟喙明镖水蚤	niao hui ming biao shui zao	1
+鸟头叶豇豆	niao tou ye jiang dou	1
+鸟巢兰狸藻	niao chao lan li zao	1
+鸟巢状雪莲	niao chao zhuang xue lian	1
+鸟羽蛾	niao yu e	1
+鸟脚下	niao jiao xia	1
+鸟脚亚	niao jiao ya	1
+鸟舌兰	niao she lan	1
+鸟足乌蔹莓	niao zu wu lian mei	1
+鸟足兰	niao zu lan	1
+鸡冠滇丁香	ji guan dian ding xiang	1
+鸡娃草	ji wa cao	1
+鸡爪簕	ji zhua le	1
+鸡脚参	ji jiao can	1
+鸡血藤片	ji xue teng pian	1
+鸥灰蝶	ou hui die	1
+鸦翅电光蛤	ya chi dian guang ha	1
+鸦跖花	ya zhi hua	1
+鸭儿芹根	ya er qin gen	1
+鸭咀花	ya ju hua	1
+鸭绿苔草	ya lv tai cao	1
+鸭胆子	ya dan zi	1
+鸭脚木叶	ya jiao mu ye	1
+鸭脚木皮	ya jiao mu pi	1
+鸭脚艾	ya jiao ai	1
+鸭脚草	ya jiao cao	1
+鸭跖草亚纲	ya zhi cao ya gang	1
+鹃三宝鸟目	juan san bao niao mu	1
+鹅膏菌素	e gao jun su	1
+鹊肾树	que shen shu	1
+鹗头贝	e tou bei	1
+鹗形吸虫目	e xing xi chong mu	1
+鹞落苔草	yao luo tai cao	1
+鹤果苔草	he guo tai cao	1
+鹧鸪花	zhe gu hua	1
+鹧鸪草	zhe gu cao	1
+鹧鸪麻	zhe gu ma	1
+鹬头骨螺	yu tou gu luo	1
+鹰爪豆	ying zhao dou	1
+鹿皮斑木姜子	lu pi ban mu jiang zi	1
+鹿茸草	lu rong cao	1
+鹿药	lu yao	1
+鹿角兰	lu jiao lan	1
+鹿角马鹿	lu jiao ma lu	1
+麒麟尾	qi lin wei	1
+麝草报春	she cao bao chun	1
+麝香草根	she xiang cao gen	1
+麝香草脑	she xiang cao nao	1
+麦杆虫亚目	mai gan chong ya mu	1
+麦氏交替单胞菌	mai shi jiao ti dan bao jun	1
+麦珠子	mai zhu zi	1
+麻叶栒子	ma ye xun zi	1
+麻叶花楸	ma ye hua qiu	1
+麻核栒子	ma he xun zi	1
+麻核藤	ma he teng	1
+麻根苔草	ma gen tai cao	1
+麻毒攻	ma du gong	1
+麻花头	ma hua tou	1
+黄刺金琥	huang ci jin hu	1
+黄叉刺网蝽	huang cha ci wang chun	1
+黄唐松草	huang tang song cao	1
+黄嘴垂耳鸦	huang zui chui er ya	1
+黄囊苔草	huang nang tai cao	1
+黄头侧颈龟	huang tou ce jing gui	1
+黄山梅	huang shan mei	1
+黄山马蹄鳖	huang shan ma ti bie	1
+黄曲条菜跳甲	huang qu tiao cai tiao jia	1
+黄曲条跳甲	huang qu tiao tiao jia	1
+黄杨叶野丁香	huang yang ye ye ding xiang	1
+黄柏黄皮树	huang bo huang pi shu	1
+黄梨木	huang li mu	1
+黄水枝	huang shui zhi	1
+黄河虫实	huang he chong shi	1
+黄油鲑鱼	huang you gui yu	1
+黄点弄蝶	huang dian nong die	1
+黄皮酸橙	huang pi suan cheng	1
+黄筒花	huang tong hua	1
+黄纹盔鱼	huang wen kui yu	1
+黄缨菊	huang ying ju	1
+黄翅奇非鲫	huang chi qi fei ji	1
+黄肉楠	huang rou nan	1
+黄脂木	huang zhi mu	1
+黄脉刺桐	huang mai ci tong	1
+黄腹土拨鼠	huang fu tu bo shu	1
+黄腹岩非鲫	huang fu yan fei ji	1
+黄腺香青	huang xian xiang qing	1
+黄芪属植物	huang qi shu zhi wu	1
+黄花吊石苣苔	huang hua diao shi ju tai	1
+黄花岩报春	huang hua yan bao chun	1
+黄花水芭蕉	huang hua shui ba jiao	1
+黄花茅	huang hua mao	1
+黄花蔺	huang hua lin	1
+黄花过长沙舅	huang hua guo chang sha jiu	1
+黄花远志	huang hua yuan zhi	1
+黄花鸭跖柴胡	huang hua ya zhi chai hu	1
+黄蝴蝶鱼	huang hu die yu	1
+黄褐毛忍冬	huang he mao ren dong	1
+黄车轴草	huang che zhou cao	1
+黄边口孵非鲫	huang bian kou fu fei ji	1
+黄边糙鸟蛤	huang bian cao niao ha	1
+黄边鸟尾蛤	huang bian niao wei ha	1
+黄颈亚马逊	huang jing ya ma xun	1
+黄鳍东方鲀	huang qi dong fang tun	1
+黄鳍大眼非鲫	huang qi da yan fei ji	1
+黄鳍马面鲀	huang qi ma mian tun	1
+黍斑眼球贝	shu ban yan qiu bei	1
+黏孢子虫亚纲	nian bao zi chong ya gang	1
+黏朴丽鱼	nian pu li yu	1
+黏质沙雷菌	nian zhi sha lei jun	1
+黑丁蛎	hei ding li	1
+黑刺粉虱	hei ci fen shi	1
+黑叶山柑	hei ye shan gan	1
+黑叶木蓝	hei ye mu lan	1
+黑叶菝葜	hei ye ba qia	1
+黑叶蒲桃	hei ye pu tao	1
+黑叶角蕨	hei ye jiao jue	1
+黑叶谷木	hei ye gu mu	1
+黑唇奇非鲫	hei chun qi fei ji	1
+黑圆帆鱼	hei yuan fan yu	1
+黑头剑蛇	hei tou jian she	1
+黑头叉胸花蝽	hei tou cha xiong hua chun	1
+黑小灰蝶	hei xiao hui die	1
+黑尾铁朗	hei wei tie lang	1
+黑弧奥美	hei hu ao mei	1
+黑斑叉鼻鲀	hei ban cha bi tun	1
+黑斑异短刺鲀	hei ban yi duan ci tun	1
+黑斑窗翅叶蝉	hei ban chuang chi ye chan	1
+黑星杉鱼	hei xing shan yu	1
+黑星灰蝶	hei xing hui die	1
+黑果冬青	hei guo dong qing	1
+黑果栒子	hei guo xun zi	1
+黑果越橘	hei guo yue ju	1
+黑毛石斛	hei mao shi hu	1
+黑毛野狼	hei mao ye lang	1
+黑水岩茴香	hei shui yan hui xiang	1
+黑水镇燕	hei shui zhen yan	1
+黑珍珠莲雾	hei zhen zhu lian wu	1
+黑眉信天翁	hei mei xin tian weng	1
+黑眼纹虫森莺	hei yan wen chong sen ying	1
+黑穗苔草	hei sui tai cao	1
+黑穗莎草	hei sui suo cao	1
+黑端扁趾铁甲	hei duan bian zhi tie jia	1
+黑粉菌孢子	hei fen jun bao zi	1
+黑线飞狐	hei xian fei hu	1
+黑细辛	hei xi xin	1
+黑翅圆尾鹱	hei chi yuan wei hu	1
+黑翅帚齿非鲫	hei chi zhou chi fei ji	1
+黑背丛雀	hei bei cong que	1
+黑背波鱼	hei bei bo yu	1
+黑腹绒鼠	hei fu rong shu	1
+黑色水母	hei se shui mu	1
+黑花苔草	hei hua tai cao	1
+黑莎草	hei suo cao	1
+黑蝰鱼	hei kui yu	1
+黑蝶真珠蛤	hei die zhen zhu ha	1
+黑长臂猿	hei chang bi yuan	1
+黑青斑河鲀	hei qing ban he tun	1
+黑顶藻	hei ding zao	1
+黑颈乌龟	hei jing wu gui	1
+黑颏帚齿非鲫	hei ke zhou chi fei ji	1
+黑鳄鱼	hei e yu	1
+黑鳗藤	hei man teng	1
+黑鳞耳蕨	hei lin er jue	1
+黑鳞苔草	hei lin tai cao	1
+黑鹑	hei chun	1
+黑齿法螺	hei chi fa luo	1
+黯翅散纹夜蛾	an chi san wen ye e	1
+鼓涨铠甲虾	gu zhang kai jia xia	1
+鼠冠状病毒	shu guan zhuang bing du	1
+鼠尾苔草	shu wei tai cao	1
+鼠尾蚤草	shu wei zao cao	1
+鼠李生叉丝壳	shu li sheng cha si ke	1
+鼠毛菊	shu mao ju	1
+鼠牙半枝莲	shu ya ban zhi lian	1
+鼠狐猴	shu hu hou	1
+鼠疫菌素	shu yi jun su	1
+鼠皮树	shu pi shu	1
+鼠鞭草	shu bian cao	1
+鼠鸟	shu niao	1
+鼬五须岩鳕	you wu xu yan xue	1
+鼬瓣花	you ban hua	1
+鼹形鼠	yan xing shu	1
+鼻疽伯克氏菌	bi ju bo ke shi jun	1
+鼻硬结克雷伯菌	bi ying jie ke lei bo jun	1
+鼻蝇	bi ying	1
+齿叶冬青	chi ye dong qing	1
+齿叶南芥	chi ye nan jie	1
+齿叶木犀	chi ye mu xi	1
+齿叶枇杷	chi ye pi pa	1
+齿叶溲疏	chi ye sou shu	1
+齿叶菥蓂	chi ye xi ming	1
+齿叶黄杞	chi ye huang qi	1
+齿唇羊耳蒜	chi chun yang er suan	1
+齿唇铃子香	chi chun ling zi xiang	1
+齿唇马先蒿	chi chun ma xian hao	1
+齿果草	chi guo cao	1
+齿稃草	chi fu cao	1
+齿翅岩黄耆	chi chi yan huang qi	1
+齿翼鸟形目	chi yi niao xing mu	1
+齿肋虫	chi lei chong	1
+齿菊石	chi ju shi	1
+齿萼苔	chi e tai	1
+齿蝶鱼亚目	chi die yu ya mu	1
+齿鳞草	chi lin cao	1
+龙兔鱼	long tu yu	1
+龙利鱼片	long li yu pian	1
+龙占鱼	long zhan yu	1
+龙头草	long tou cao	1
+龙州石柑	long zhou shi gan	1
+龙滩珍珠李	long tan zhen zhu li	1
+龙爪球	long zhao qiu	1
+龙爪茅	long zhao mao	1
+龙线虫下目	long xian chong xia mu	1
+龙胆坚龙胆	long dan jian long dan	1
+龙胆木	long dan mu	1
+龙胆白薇	long dan bai wei	1
+龙胆花黄花龙胆	long dan hua huang hua long dan	1
+龙船花根	long chuan hua gen	1
+龙芽草根	long ya cao gen	1
+龙骨藻	long gu zao	1
+龟分枝杆菌	gui fen zhi gan jun	1
+龟甲冬青	gui jia dong qing	1
+𬶏冠孢虫	wei guan bao chong	1

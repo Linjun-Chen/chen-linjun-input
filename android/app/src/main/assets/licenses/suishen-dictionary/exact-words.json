@@ -1,0 +1,130 @@
+{
+  "source": {
+    "jichu": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/92b32292f36285a8ddf98efcfb8b371fddc0b225/dicts/jichu.dict.yaml",
+      "sha256": "f135f743e26f5fc1bba788eae89de0137ccfdbdb4aaebb6579d7c71f77745cf2",
+      "license": "CC BY 4.0"
+    },
+    "diming": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/diming.dict.yaml",
+      "sha256": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
+      "license": "CC BY 4.0"
+    },
+    "wuzhong": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/wuzhong.dict.yaml",
+      "sha256": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552",
+      "license": "CC BY 4.0"
+    },
+    "yixue": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yixue.dict.yaml",
+      "sha256": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
+      "license": "CC BY 4.0"
+    },
+    "huaxue": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/huaxue.dict.yaml",
+      "sha256": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
+      "license": "CC BY 4.0"
+    },
+    "townships": {
+      "source": "https://raw.githubusercontent.com/modood/Administrative-divisions-of-China/c49d495b40ac73eb1a66f6eeae5f8fd10696f035/dist/streets.csv",
+      "sha256": "831dc1c483079cee166717118e57f4b69ef6212c699dbd4bff868b59513ac14b",
+      "license": "WTFPL-2.0",
+      "as_of": "2023-06-30"
+    },
+    "yaopin": {
+      "source": "https://github.com/amzxyz/rime-wanxiang-data/blob/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yaopin.dict.yaml",
+      "sha256": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
+      "license": "CC BY 4.0"
+    }
+  },
+  "baseline_apk_sha256": "76f7eb9827a91fbd8795590a132b17dedbf847c79366c45b5847298c67f923ce",
+  "counts": {
+    "reviewed": 156,
+    "places": 638,
+    "species": 640,
+    "transport_and_places": 705,
+    "plants_and_trees": 215,
+    "parks_and_landmarks": 230,
+    "clinical_terms": 100,
+    "chemistry_terms": 340,
+    "wildlife_and_wildflowers": 340,
+    "places_and_transport": 340,
+    "medical_expression": 42,
+    "chemical_names": 109,
+    "additional_species": 339,
+    "landmarks_and_regions": 171,
+    "diagnosis_and_treatment": 10,
+    "additional_flora_and_fauna": 344,
+    "local_sites_and_transport": 80,
+    "clinical_and_lab_terms": 18,
+    "laboratory_materials": 136,
+    "additional_birds_and_plants": 460,
+    "editorial_phrases": 859,
+    "transport_and_local_landmarks": 53,
+    "additional_local_species": 240,
+    "imaging_and_clinical_terms": 5,
+    "polymer_and_imaging_materials": 28,
+    "townships_and_subdistricts": 4992,
+    "taxonomy_and_species": 720,
+    "chemistry_and_reagents": 500,
+    "anatomy_and_medical_terms": 14,
+    "drug_formulations": 128,
+    "public_services_and_transport": 18,
+    "additional_wildlife_and_crops": 487,
+    "rehabilitation_and_examinations": 1,
+    "additional_waterbirds_and_plants": 85,
+    "public_buildings_and_landmarks": 11,
+    "materials_and_analytical_chemistry": 61,
+    "additional_trees_insects_and_fish": 210,
+    "city_services_and_neighborhoods": 45,
+    "clinical_tests_and_rehabilitation": 5,
+    "analytical_and_materials_terms": 146,
+    "cultural_sites_and_public_spaces": 5,
+    "wetland_and_marine_species": 140
+  },
+  "net_new_forms": 14166,
+  "tables": {
+    "full": {
+      "file": "suishen_exact_words_full.txt",
+      "sha256": "8ad29da5ce0a10ade09f559bb02f83f878889989e5bf2276450dcaf80c3846a3"
+    },
+    "flypy": {
+      "file": "suishen_exact_words_flypy.txt",
+      "sha256": "3ace65cc19e59303352f090fa5ad1a67b427dbdbd1ddd862609f561e85170eb0"
+    }
+  },
+  "exclusions": {},
+  "editorial_words_sha256": "c577682261f3a0a367c6dfcba3dd7441ec60b0ecd25fef31c59f5ee5d7aecf51",
+  "preserved_prefixes": {
+    "full": {
+      "baoliu": "豹瘤蛾",
+      "dianchi": "点尺蛾",
+      "gouchi": "钩翅蛾",
+      "huangguanj": "黄冠菊",
+      "jindai": "金带蛾",
+      "lanchi": "蓝尺蛾",
+      "lintai": "鳞苔蛾",
+      "wangfujieda": "王府街道",
+      "weichi": "尾尺蛾",
+      "yanchi": "岩尺蛾",
+      "yizhil": "异脂鲤",
+      "zhanye": "展夜蛾"
+    },
+    "flypy": {
+      "dayemul": "大叶木兰",
+      "jkhegsy": "荆河公园",
+      "sjyryic": "三元一村",
+      "whfujpd": "王府街道"
+    }
+  },
+  "extension": {
+    "prior_manifest_sha256": "c42efc47b6a72fc397f9f23cfffd6dc9d5ad0055c04e821fbc5e5705083dfd28",
+    "counts": {
+      "editorial_phrases": 185,
+      "cultural_sites_and_public_spaces": 5,
+      "wetland_and_marine_species": 140
+    },
+    "net_new_forms": 330,
+    "batch": "beta63"
+  }
+}

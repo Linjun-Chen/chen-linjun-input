@@ -1,0 +1,1803 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-工程圖學學術名詞 (https://data.gov.tw/dataset/14838, snapshot 2026-12-09).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_graphics
+version: "2026-12-09"
+sort: by_weight
+columns: [text, code, weight]
+...
+一般图文学	yi ban tu wen xue	1
+一般注解	yi ban zhu jie	1
+一般配合类别	yi ban pei he lei bie	1
+丁字尺头部	ding zi chi tou bu	1
+万向鸭嘴笔	wan xiang ya zui bi	1
+万能绘图仪	wan neng hui tu yi	1
+三交线法	san jiao xian fa	1
+三度空间尺寸	san du kong jian chi cun	1
+三攻螺丝攻	san gong luo si gong	1
+三纹螺纹	san wen luo wen	1
+三线坐标图	san xian zuo biao tu	1
+三角形展开法	san jiao xing zhan kai fa	1
+三轴线图	san zhou xian tu	1
+上偏差	shang pian cha	1
+上墨图	shang mo tu	1
+上墨弹簧圆规	shang mo tan huang yuan gui	1
+上墨顺序	shang mo shun xu	1
+上邻辅助视图	shang lin fu zhu shi tu	1
+下倾角	xia qing jiao	1
+下偏差	xia pian cha	1
+下面加画横线	xia mian jia hua heng xian	1
+不切削表面	bu qie xiao biao mian	1
+不切削部分	bu qie xiao bu fen	1
+不加工螺栓	bu jia gong luo shuan	1
+不可展开的面	bu ke zhan kai de mian	1
+不合比例尺寸	bu he bi li chi cun	1
+不同材料剖面线画法	bu tong cai liao pou mian xian hua fa	1
+不对称形	bu dui chen xing	1
+不必按比例	bu bi an bi li	1
+不必要尺寸	bu bi yao chi cun	1
+不必要视图	bu bi yao shi tu	1
+不整齐折断线	bu zheng qi zhe duan xian	1
+不用箭头注尺寸	bu yong jian tou zhu chi cun	1
+不等角图	bu deng jiao tu	1
+不等角投影	bu deng jiao tou ying	1
+不等边直角三角形	bu deng bian zhi jiao san jiao xing	1
+不等边钝角三角形	bu deng bian dun jiao san jiao xing	1
+不考虑型态尺寸	bu kao lv xing tai chi cun	1
+不考虑形态尺寸	bu kao lv xing tai chi cun	1
+不能展开曲面	bu neng zhan kai qu mian	1
+不规则多角形	bu gui ze duo jiao xing	1
+不规则曲线	bu gui ze qu xian	1
+不规则线	bu gui ze xian	1
+不规则角锥	bu gui ze jiao zhui	1
+不规则面	bu gui ze mian	1
+不足面积	bu zu mian ji	1
+不透明平面	bu tou ming ping mian	1
+不需指明的基准	bu xu zhi ming de ji zhun	1
+两对面	liang dui mian	1
+两端细分刻度尺	liang duan xi fen ke du chi	1
+个别图	ge bie tu	1
+个别曲线	ge bie qu xian	1
+个别零件图	ge bie ling jian tu	1
+中位直径	zhong wei zhi jing	1
+中华民国国家标准	zhong hua min guo guo jia biao zhun	1
+中央轴线	zhong yang zhou xian	1
+中心冲	zhong xin chong	1
+中心孔钻	zhong xin kong zuan	1
+中心平面	zhong xin ping mian	1
+中心角等分线	zhong xin jiao deng fen xian	1
+中心距量规	zhong xin ju liang gui	1
+中心重合	zhong xin chong he	1
+中断视图	zhong duan shi tu	1
+中级压紧配合	zhong ji ya jin pei he	1
+中级打入配合	zhong ji da ru pei he	1
+中级转动配合	zhong ji zhuan dong pei he	1
+中间螺钉弹簧圆规	zhong jian luo ding tan huang yuan gui	1
+中间面	zhong jian mian	1
+临时支架	lin shi zhi jia	1
+主基准	zhu ji zhun	1
+主基线	zhu ji xian	1
+主平线	zhu ping xian	1
+主平线法	zhu ping xian fa	1
+主要制造方位	zhu yao zhi zao fang wei	1
+主要曲线	zhu yao qu xian	1
+主要特征视图	zhu yao te zheng shi tu	1
+主要细节	zhu yao xi jie	1
+习用交线	xi yong jiao xian	1
+习用位置	xi yong wei zhi	1
+习用剖切法	xi yong pou qie fa	1
+习用剖面线	xi yong pou mian xian	1
+习用方法	xi yong fang fa	1
+习用比例	xi yong bi li	1
+习用画法	xi yong hua fa	1
+习用符号	xi yong fu hao	1
+习用表示法	xi yong biao shi fa	1
+二次辅助视图	er ci fu zhu shi tu	1
+二点透视	er dian tou shi	1
+二笔箭头	er bi jian tou	1
+二等角	er deng jiao	1
+二等角图	er deng jiao tu	1
+二等角投影	er deng jiao tou ying	1
+二等角椭圆模板	er deng jiao tuo yuan mu ban	1
+二等角比例尺	er deng jiao bi li chi	1
+二视图法	er shi tu fa	1
+二道螺丝攻	er dao luo si gong	1
+互垂直平面	hu chui zhi ping mian	1
+互垂直线	hu chui zhi xian	1
+互垂直轴线	hu chui zhi zhou xian	1
+互垂直边	hu chui zhi bian	1
+互相关连几何性质	hu xiang guan lian ji he xing zhi	1
+交互排列	jiao hu pai lie	1
+交变剖面线	jiao bian pou mian xian	1
+交流电动机控制器	jiao liu dian dong ji kong zhi qi	1
+交错尺寸	jiao cuo chi cun	1
+交错排列数字	jiao cuo pai lie shu zi	1
+交错熔接道	jiao cuo rong jie dao	1
+交错角	jiao cuo jiao	1
+产品号码	chan pin hao ma	1
+产品说明图	chan pin shuo ming tu	1
+人字齿	ren zi chi	1
+代表性大小	dai biao xing da xiao	1
+代表性形态	dai biao xing xing tai	1
+代表性形状	dai biao xing xing zhuang	1
+代表性照相图	dai biao xing zhao xiang tu	1
+以直线分隔	yi zhi xian fen ge	1
+件号圆圈	jian hao yuan quan	1
+任意平面	ren yi ping mian	1
+任意曲面	ren yi qu mian	1
+任意直线	ren yi zhi xian	1
+估价图	gu jia tu	1
+位置尺寸	wei zhi chi cun	1
+位置平面图	wei zhi ping mian tu	1
+位置模式	wei zhi mo shi	1
+位置配合	wei zhi pei he	1
+体对角线	ti dui jiao xian	1
+余角法	yu jiao fa	1
+余隙配合	yu xi pei he	1
+余面圆	yu mian yuan	1
+作图法	zuo tu fa	1
+侧坐标面	ce zuo biao mian	1
+侧视图之第二位置	ce shi tu zhi di er wei zhi	1
+侧视图的变换位置	ce shi tu de bian huan wei zhi	1
+侧面投影	ce mian tou ying	1
+侧面投影法	ce mian tou ying fa	1
+侧面螺钉弹簧规	ce mian luo ding tan huang gui	1
+侧面迹	ce mian ji	1
+保养说明书	bao yang shuo ming shu	1
+修护图表	xiu hu tu biao	1
+修正尺寸	xiu zheng chi cun	1
+倒喇叭接合	dao la ba jie he	1
+倒数蜗线	dao shu wo xian	1
+倒转法	dao zhuan fa	1
+倾斜位置	qing xie wei zhi	1
+倾斜笔划	qing xie bi hua	1
+倾斜透视	qing xie tou shi	1
+假定原点	jia ding yuan dian	1
+假定标度	jia ding biao du	1
+假想剖面	jia xiang pou mian	1
+偏位尺寸	pian wei chi cun	1
+偏向角度	pian xiang jiao du	1
+偶数元	ou shu yuan	1
+储墨水笔尖	chu mo shui bi jian	1
+光制度	guang zhi du	1
+光制螺帽	guang zhi luo mao	1
+光制螺栓	guang zhi luo shuan	1
+光面钢	guang mian gang	1
+全刻度尺	quan ke du chi	1
+全刻度部分	quan ke du bu fen	1
+全剖面	quan pou mian	1
+全剖面视图	quan pou mian shi tu	1
+全周熔接	quan zhou rong jie	1
+全周熔接符号	quan zhou rong jie fu hao	1
+全字地位	quan zi di wei	1
+全承面螺钉头	quan cheng mian luo ding tou	1
+全等平面图形	quan deng ping mian tu xing	1
+全视图	quan shi tu	1
+全辅助视图	quan fu zhu shi tu	1
+全部光制	quan bu guang zhi	1
+全部累积	quan bu lei ji	1
+八圆心近似椭圆	ba yuan xin jin si tuo yuan	1
+公制尺寸	gong zhi chi cun	1
+公制比例尺	gong zhi bi li chi	1
+公制结件	gong zhi jie jian	1
+公制锥度	gong zhi zhui du	1
+公差等位	gong cha deng wei	1
+公有中心线	gong you zhong xin xian	1
+公有元线	gong you yuan xian	1
+公有基准面	gong you ji zhun mian	1
+公母三通	gong mu san tong	1
+公母弯头	gong mu wan tou	1
+六角锥	liu jiao zhui	1
+共点法	gong dian fa	1
+共轭弓形	gong e gong xing	1
+共轭径	gong e jing	1
+共轭轴线	gong e zhou xian	1
+关系尺寸	guan xi chi cun	1
+典型线	dian xing xian	1
+典型面	dian xing mian	1
+内径分厘卡	nei jing fen li ka	1
+内接触	nei jie chu	1
+内螺纹件	nei luo wen jian	1
+内螺纹简化符号	nei luo wen jian hua fu hao	1
+内螺纹让切	nei luo wen rang qie	1
+内螺纹预钻孔	nei luo wen yu zuan kong	1
+内部形态	nei bu xing tai	1
+内部形状	nei bu xing zhuang	1
+内面向上	nei mian xiang shang	1
+再次衍生元线	zai ci yan sheng yuan xian	1
+写字用具	xie zi yong ju	1
+写字笔尖	xie zi bi jian	1
+写字辅助器	xie zi fu zhu qi	1
+写生地图	xie sheng di tu	1
+农场测量图	nong chang ce liang tu	1
+冲点记号	chong dian ji hao	1
+准平面	zhun ping mian	1
+准确线	zhun que xian	1
+准锥面	zhun zhui mian	1
+几何中心线	ji he zhong xin xian	1
+几何式样	ji he shi yang	1
+几何形状准确性	ji he xing zhuang zhun que xing	1
+几何性质	ji he xing zhi	1
+几何投影	ji he tou ying	1
+几何曲线	ji he qu xian	1
+几何曲面	ji he qu mian	1
+几何构图	ji he gou tu	1
+几何装饰	ji he zhuang shi	1
+几何轴线	ji he zhou xian	1
+凸曲率	tu qu lv	1
+凸立体	tu li ti	1
+凹凸板	ao tu ban	1
+函数尺	han shu chi	1
+刀纹方向	dao wen fang xiang	1
+刀纹符号	dao wen fu hao	1
+分数之小数当量	fen shu zhi xiao shu dang liang	1
+分数分划线	fen shu fen hua xian	1
+分数制	fen shu zhi	1
+分数小数并用制	fen shu xiao shu bing yong zhi	1
+分数尺寸	fen shu chi cun	1
+分数斜线	fen shu xie xian	1
+分析线图	fen xi xian tu	1
+分段尺寸	fen duan chi cun	1
+分段距离	fen duan ju li	1
+分电中心	fen dian zhong xin	1
+分类图表	fen lei tu biao	1
+分节图表	fen jie tu biao	1
+分规针脚	fen gui zhen jiao	1
+分部地图	fen bu di tu	1
+切削加工符号	qie xiao jia gong fu hao	1
+切削品质	qie xiao pin zhi	1
+切削符号	qie xiao fu hao	1
+切削裕度	qie xiao yu du	1
+切球面	qie qiu mian	1
+划线台	hua xian tai	1
+划线器	hua xian qi	1
+列表图	lie biao tu	1
+列表注尺寸法	lie biao zhu chi cun fa	1
+列表组合图	lie biao zu he tu	1
+列表零件图	lie biao ling jian tu	1
+初步图样	chu bu tu yang	1
+初步设计图	chu bu she ji tu	1
+初步辅助视图	chu bu fu zhu shi tu	1
+刮屑板螺栓	gua xie ban luo shuan	1
+刮线小刀	gua xian xiao dao	1
+制图主任	zhi tu zhu ren	1
+制图仪器	zhi tu yi qi	1
+制图刮刀	zhi tu gua dao	1
+制图圆规	zhi tu yuan gui	1
+制图墨水	zhi tu mo shui	1
+制图室标准	zhi tu shi biao zhun	1
+制图室记录	zhi tu shi ji lu	1
+制图布	zhi tu bu	1
+制图技术	zhi tu ji shu	1
+制图材料	zhi tu cai liao	1
+制图比例	zhi tu bi li	1
+制图法	zhi tu fa	1
+制图用尺寸比例	zhi tu yong chi cun bi li	1
+制图笔尖	zhi tu bi jian	1
+制图符号	zhi tu fu hao	1
+制图胶带	zhi tu jiao dai	1
+制图胶片	zhi tu jiao pian	1
+制图规则	zhi tu gui ze	1
+制图铅笔	zhi tu qian bi	1
+制图顺序	zhi tu shun xu	1
+制模工	zhi mu gong	1
+制程中途图	zhi cheng zhong tu tu	1
+制造用图	zhi zao yong tu	1
+制造说明书	zhi zao shuo ming shu	1
+制造进程	zhi zao jin cheng	1
+前基准面	qian ji zhun mian	1
+前平线	qian ping xian	1
+前平面	qian ping mian	1
+前横线	qian heng xian	1
+前横轴线	qian heng zhou xian	1
+前视图为一直线之平面	qian shi tu wei yi zhi xian zhi ping mian	1
+前辅助投影面	qian fu zhu tou ying mian	1
+前辅助视图	qian fu zhu shi tu	1
+前邻辅助视图	qian lin fu zhu shi tu	1
+剖面法种类	pou mian fa zhong lei	1
+剖面种类	pou mian zhong lei	1
+剖面详图	pou mian xiang tu	1
+剪贴图	jian tie tu	1
+副基线	fu ji xian	1
+割面符号	ge mian fu hao	1
+功能尺寸	gong neng chi cun	1
+加倍特强管	jia bei te qiang guan	1
+加函电容器	jia han dian rong qi	1
+加劲条	jia jin tiao	1
+加工符号	jia gong fu hao	1
+加工级别	jia gong ji bie	1
+加工裕度	jia gong yu du	1
+加注件号圆圈	jia zhu jian hao yuan quan	1
+加注箭头	jia zhu jian tou	1
+加粗之线	jia cu zhi xian	1
+加铆站缝	jia mao zhan feng	1
+加阴影线	jia yin ying xian	1
+动力分电盘	dong li fen dian pan	1
+动力起子	dong li qi zi	1
+动力锤	dong li chui	1
+包线边	bao xian bian	1
+北极圆	bei ji yuan	1
+十字穴头	shi zi xue tou	1
+半六角形槽	ban liu jiao xing cao	1
+半写实画法	ban xie shi hua fa	1
+半剖面	ban pou mian	1
+半剖面视图	ban pou mian shi tu	1
+半圆周	ban yuan zhou	1
+半圆拱	ban yuan gong	1
+半圆键座	ban yuan jian zuo	1
+半对数图表	ban dui shu tu biao	1
+半对数曲线	ban dui shu qu xian	1
+半导体符号	ban dao ti fu hao	1
+半展开图	ban zhan kai tu	1
+半径标注尺寸法	ban jing biao zhu chi cun fa	1
+半径标注曲线尺寸法	ban jing biao zhu qu xian chi cun fa	1
+半径规	ban jing gui	1
+半斜图	ban xie tu	1
+半斜投影	ban xie tou ying	1
+半立方抛物线	ban li fang pao wu xian	1
+半箱法	ban xiang fa	1
+半自动铅笔	ban zi dong qian bi	1
+单一尺寸	dan yi chi cun	1
+单件图	dan jian tu	1
+单元组合图	dan yuan zu he tu	1
+单向制	dan xiang zhi	1
+单向注尺寸制	dan xiang zhu chi cun zhi	1
+单图制	dan tu zhi	1
+单张零件图	dan zhang ling jian tu	1
+单斜法	dan xie fa	1
+单斜面	dan xie mian	1
+单斜面辅助视图	dan xie mian fu zhu shi tu	1
+单曲线	dan qu xian	1
+单曲面	dan qu mian	1
+单曲面件	dan qu mian jian	1
+单条形图表	dan tiao xing tu biao	1
+单笔字	dan bi zi	1
+单笔箭头	dan bi jian tou	1
+单线图	dan xian tu	1
+单线表示法	dan xian biao shi fa	1
+单面投影	dan mian tou ying	1
+单面投影法	dan mian tou ying fa	1
+卫生器材	wei sheng qi cai	1
+卫生设备配件	wei sheng she bei pei jian	1
+压入收缩配合类	ya ru shou suo pei he lei	1
+压入配合	ya ru pei he	1
+压痕接缝	ya hen jie feng	1
+厚图纸	hou tu zhi	1
+厚板金	hou ban jin	1
+厚螺帽	hou luo mao	1
+原图表	yuan tu biao	1
+原始粗糙铸形	yuan shi cu cao zhu xing	1
+去角大小	qu jiao da xiao	1
+参考基准点	can kao ji zhun dian	1
+参考基准面	can kao ji zhun mian	1
+参考规范	can kao gui fan	1
+参考视图	can kao shi tu	1
+双倍比例尺	shuang bei bi li chi	1
+双列对接	shuang lie dui jie	1
+双列铆钉对接	shuang lie mao ding dui jie	1
+双列铆钉搭接	shuang lie mao ding da jie	1
+双叶盘旋面	shuang ye pan xuan mian	1
+双基准制	shuang ji zhun zhi	1
+双极双投开关	shuang ji shuang tou kai guan	1
+双直线翘曲面	shuang zhi xian qiao qu mian	1
+双纹螺纹	shuang wen luo wen	1
+双线笔	shuang xian bi	1
+反向曲线	fan xiang qu xian	1
+反向等角图	fan xiang deng jiao tu	1
+反向轴线	fan xiang zhou xian	1
+发热体符号	fa re ti fu hao	1
+变位复曲面	bian wei fu qu mian	1
+变口体	bian kou ti	1
+变形单曲面	bian xing dan qu mian	1
+变换位置线	bian huan wei zhi xian	1
+变换位置视图	bian huan wei zhi shi tu	1
+变换法	bian huan fa	1
+变量图表	bian liang tu biao	1
+古罗马字体	gu luo ma zi ti	1
+另一型	ling yi xing	1
+另一法	ling yi fa	1
+可展开者	ke zhan kai zhe	1
+可弯性	ke wan xing	1
+可挠性材料	ke nao xing cai liao	1
+可挠曲线规	ke nao qu xian gui	1
+可见外形线	ke jian wai xing xian	1
+可见线	ke jian xian	1
+可调三角板	ke tiao san jiao ban	1
+可调三角规	ke tiao san jiao gui	1
+可达尺寸	ke da chi cun	1
+可达情况	ke da qing kuang	1
+右上象限	you shang xiang xian	1
+右侧投影面	you ce tou ying mian	1
+右侧视图	you ce shi tu	1
+右手件	you shou jian	1
+右辅助视图	you fu zhu shi tu	1
+各种方向	ge zhong fang xiang	1
+各视图排列位置	ge shi tu pai lie wei zhi	1
+合成钢	he cheng gang	1
+同平面	tong ping mian	1
+同心圆法	tong xin yuan fa	1
+同心椭圆	tong xin tuo yuan	1
+同轴圆柱体	tong zhou yuan zhu ti	1
+名号牌	ming hao pai	1
+后倾角	hou qing jiao	1
+后辅助视图	hou fu zhu shi tu	1
+吸墨粉	xi mo fen	1
+周围长度	zhou wei chang du	1
+哥德体字母	ge de ti zi mu	1
+商用哥德体字母	shang yong ge de ti zi mu	1
+商用图	shang yong tu	1
+喇叭口接合	la ba kou jie he	1
+四分之一圆	si fen zhi yi yuan	1
+四圆心近似椭圆	si yuan xin jin si tuo yuan	1
+四坡屋顶	si po wu ding	1
+四纹螺杆	si wen luo gan	1
+四纹螺纹	si wen luo wen	1
+固定图纸	gu ding tu zhi	1
+固定螺椿	gu ding luo chun	1
+固定螺钉端	gu ding luo ding duan	1
+国际公制标准	guo ji gong zhi biao zhun	1
+国际标准组织规范	guo ji biao zhun zu zhi gui fan	1
+图上表示法	tu shang biao shi fa	1
+图之分区法	tu zhi fen qu fa	1
+图之拷贝	tu zhi kao bei	1
+图之贮存	tu zhi zhu cun	1
+图学理论	tu xue li lun	1
+图学逻辑	tu xue luo ji	1
+图文工	tu wen gong	1
+图的大小	tu de da xiao	1
+图的归档	tu de gui dang	1
+图纸外圆心	tu zhi wai yuan xin	1
+图纸大小	tu zhi da xiao	1
+图纸无光泽面	tu zhi wu guang ze mian	1
+图解力学	tu jie li xue	1
+图说线	tu shuo xian	1
+图面分区	tu mian fen qu	1
+图面尺寸	tu mian chi cun	1
+圆准线	yuan zhun xian	1
+圆周偏转	yuan zhou pian zhuan	1
+圆头平键	yuan tou ping jian	1
+圆头螺栓	yuan tou luo shuan	1
+圆头螺钉	yuan tou luo ding	1
+圆弧三角形	yuan hu san jiao xing	1
+圆弧曲线	yuan hu qu xian	1
+圆形中心线	yuan xing zhong xin xian	1
+圆形元线	yuan xing yuan xian	1
+圆形双曲面体	yuan xing shuang qu mian ti	1
+圆形视图	yuan xing shi tu	1
+圆形部分	yuan xing bu fen	1
+圆心板	yuan xin ban	1
+圆心片	yuan xin pian	1
+圆柱体配合	yuan zhu ti pei he	1
+圆柱性面	yuan zhu xing mian	1
+圆柱轴线	yuan zhu zhou xian	1
+圆滑曲线	yuan hua qu xian	1
+圆环形字母	yuan huan xing zi mu	1
+圆的尺寸标注法	yuan de chi cun biao zhu fa	1
+圆的渐开线	yuan de jian kai xian	1
+圆盘图表	yuan pan tu biao	1
+圆规接长杆	yuan gui jie chang gan	1
+圆规架	yuan gui jia	1
+圆规用上墨笔头	yuan gui yong shang mo bi tou	1
+圆规用起子	yuan gui yong qi zi	1
+圆规用铅笔尖	yuan gui yong qian bi jian	1
+圆规用鸭嘴笔尖	yuan gui yong ya zui bi jian	1
+圆规细笔心附件	yuan gui xi bi xin fu jian	1
+圆规附件	yuan gui fu jian	1
+圆锥形体	yuan zhui xing ti	1
+圆锥形投影	yuan zhui xing tou ying	1
+圆锥形斜螺旋体	yuan zhui xing xie luo xuan ti	1
+圆锥形盘旋面	yuan zhui xing pan xuan mian	1
+圆锥形直螺旋体	yuan zhui xing zhi luo xuan ti	1
+圆锥形螺旋线	yuan zhui xing luo xuan xian	1
+圆锥锥度	yuan zhui zhui du	1
+圆顶螺纹	yuan ding luo wen	1
+土木制图	tu mu zhi tu	1
+土木工程师用比例尺	tu mu gong cheng shi yong bi li chi	1
+地下主线管	di xia zhu xian guan	1
+地下室平面图	di xia shi ping mian tu	1
+地下系统	di xia xi tong	1
+地图方位	di tu fang wei	1
+地图方向	di tu fang xiang	1
+地形符号	di xing fu hao	1
+地形高低符号	di xing gao di fu hao	1
+地景图	di jing tu	1
+地板构造平面图	di ban gou zao ping mian tu	1
+地板高度	di ban gao du	1
+地理地图	di li di tu	1
+地面照相	di mian zhao xiang	1
+均匀阴线	jun yun yin xian	1
+均曲面	jun qu mian	1
+坐标标注尺寸法	zuo biao biao zhu chi cun fa	1
+坐标标注曲线尺寸法	zuo biao biao zhu qu xian chi cun fa	1
+坐标格线	zuo biao ge xian	1
+坐标法绘图	zuo biao fa hui tu	1
+坐标注尺寸法	zuo biao zhu chi cun fa	1
+坐标点法	zuo biao dian fa	1
+坐标面	zuo biao mian	1
+坡水板	po shui ban	1
+坡水板截面图	po shui ban jie mian tu	1
+垂直剖面	chui zhi pou mian	1
+垂直坐标面	chui zhi zuo biao mian	1
+垂直控制	chui zhi kong zhi	1
+垂直标度	chui zhi biao du	1
+垂直标度数值	chui zhi biao du shu zhi	1
+垂直笔画	chui zhi bi hua	1
+垫圈承面	dian quan cheng mian	1
+埋头螺帽	mai tou luo mao	1
+埋头螺栓	mai tou luo shuan	1
+城市分区图	cheng shi fen qu tu	1
+基准圆柱	ji zhun yuan zhu	1
+基准尺寸注法	ji zhun chi cun zhu fa	1
+基准式尺寸法	ji zhun shi chi cun fa	1
+基准形态	ji zhun xing tai	1
+基准标识符	ji zhun biao shi fu	1
+基准直径法	ji zhun zhi jing fa	1
+基准轴线	ji zhun zhou xian	1
+基准边	ji zhun bian	1
+基准面注尺寸法	ji zhun mian zhu chi cun fa	1
+基孔制	ji kong zhi	1
+基本几何形体	ji ben ji he xing ti	1
+基本图学	ji ben tu xue	1
+基本计算尺寸	ji ben ji suan chi cun	1
+基础图表	ji chu tu biao	1
+基础平面图	ji chu ping mian tu	1
+基线注尺寸法	ji xian zhu chi cun fa	1
+基轴制	ji zhou zhi	1
+堆熔接	dui rong jie	1
+塑料面制图板	su liao mian zhi tu ban	1
+填实式箭头	tian shi shi jian tou	1
+填实式箭头画法	tian shi shi jian tou hua fa	1
+填心铅笔	tian xin qian bi	1
+增列数据	zeng lie shu ju	1
+墨水描图	mo shui miao tu	1
+墨水瓶座	mo shui ping zuo	1
+备件盒	bei jian he	1
+备接线	bei jie xian	1
+复印法	fu yin fa	1
+复双曲面	fu shuang qu mian	1
+复合条图表	fu he tiao tu biao	1
+复合符号	fu he fu hao	1
+复图制	fu tu zhi	1
+复基准	fu ji zhun	1
+复投影面投影	fu tou ying mian tou ying	1
+复斜割面法	fu xie ge mian fa	1
+复斜平面	fu xie ping mian	1
+复斜线	fu xie xian	1
+复斜面	fu xie mian	1
+复斜面的正垂视图	fu xie mian di zheng chui shi tu	1
+复杂细部	fu za xi bu	1
+复游标	fu you biao	1
+复纹螺蚊	fu wen luo wen	1
+复辅助视图	fu fu zhu shi tu	1
+外切正方形	wai qie zheng fang xing	1
+外切矩形	wai qie ju xing	1
+外割线	wai ge xian	1
+外圆角	wai yuan jiao	1
+外套件	wai tao jian	1
+外形视图	wai xing shi tu	1
+外推拔	wai tui ba	1
+外螺纹机件	wai luo wen ji jian	1
+外螺纹简化符号	wai luo wen jian hua fu hao	1
+多余尺寸	duo yu chi cun	1
+多变线	duo bian xian	1
+多条形图表	duo tiao xing tu biao	1
+多角柱	duo jiao zhu	1
+大曲率曲线	da qu lv qu xian	1
+大楷字体	da kai zi ti	1
+大楷字母	da kai zi mu	1
+大楷字母高度线	da kai zi mu gao du xian	1
+大量生产制度	da liang sheng chan zhi du	1
+大量生产工作	da liang sheng chan gong zuo	1
+大量生产方法	da liang sheng chan fang fa	1
+头道螺丝攻	tou dao luo si gong	1
+头部固定的丁字尺	tou bu gu ding de ding zi chi	1
+夹层材料	jia ceng cai liao	1
+夹持角钢	jia chi jiao gang	1
+套节接合	tao jie jie he	1
+孔之中心	kong zhi zhong xin	1
+孔位圆	kong wei yuan	1
+孔排列模式	kong pai lie mo shi	1
+字之中高	zi zhi zhong gao	1
+字格三角板	zi ge san jiao ban	1
+字格板	zi ge ban	1
+字母宽度	zi mu kuan du	1
+字母底线	zi mu di xian	1
+字母间空白	zi mu jian kong bai	1
+孤立位置部分	gu li wei zhi bu fen	1
+安全负荷	an quan fu he	1
+安装简图	an zhuang jian tu	1
+完全小数制	wan quan xiao shu zhi	1
+完全螺纹	wan quan luo wen	1
+完工切削	wan gong qie xiao	1
+完整螺纹	wan zheng luo wen	1
+定位余隙配合	ding wei yu xi pei he	1
+定位头	ding wei tou	1
+定位干涉配合	ding wei gan she pei he	1
+定位形态	ding wei xing tai	1
+定位过渡配合	ding wei guo du pei he	1
+定时器线路	ding shi qi xian lu	1
+实体镜仪器	shi ti jing yi qi	1
+实测图	shi ce tu	1
+实测尺寸	shi ce chi cun	1
+实长图	shi chang tu	1
+实际内径	shi ji nei jing	1
+实际半径	shi ji ban jing	1
+实际画法	shi ji hua fa	1
+实际配合	shi ji pei he	1
+实际量度	shi ji liang du	1
+实际零件	shi ji ling jian	1
+室内设计图	shi nei she ji tu	1
+容积图表	rong ji tu biao	1
+容许变量	rong xu bian liang	1
+容许承压	rong xu cheng ya	1
+宽体字	kuan ti zi	1
+密吻合面	mi wen he mian	1
+富兰克林螺纹	fu lan ke lin luo wen	1
+对准中心	dui zhun zhong xin	1
+对口熔接	dui kou rong jie	1
+对口熔接接头	dui kou rong jie jie tou	1
+对头纹链	dui tou wen lian	1
+对应投影	dui ying tou ying	1
+对应迹	dui ying ji	1
+对数尺标	dui shu chi biao	1
+对数尺标图表	dui shu chi biao tu biao	1
+对数方格纸	dui shu fang ge zhi	1
+对数间隔	dui shu jian ge	1
+对称体	dui chen ti	1
+对称元线	dui chen yuan xian	1
+对称外形	dui chen wai xing	1
+对称形	dui chen xing	1
+对称视图	dui chen shi tu	1
+对角分割	dui jiao fen ge	1
+对角宽度	dui jiao kuan du	1
+对角视图	dui jiao shi tu	1
+对角面	dui jiao mian	1
+对边视图	dui bian shi tu	1
+对边距离	dui bian ju li	1
+对错角	dui cuo jiao	1
+对面宽度	dui mian kuan du	1
+对面锥坑	dui mian zhui keng	1
+对齐制	dui qi zhi	1
+对齐制注尺寸法	dui qi zhi zhu chi cun fa	1
+对齐尺寸线	dui qi chi cun xian	1
+封口胶带	feng kou jiao dai	1
+射线锥	she xian zhui	1
+小图纸	xiao tu zhi	1
+小尺寸注法	xiao chi cun zhu fa	1
+小数分数并用注尺寸法	xiao shu fen shu bing yong zhu chi cun fa	1
+小数制	xiao shu zhi	1
+小数刻度	xiao shu ke du	1
+小数字数	xiao shu zi shu	1
+小数尺寸	xiao shu chi cun	1
+小数当量	xiao shu dang liang	1
+小楷字母	xiao kai zi mu	1
+小螺帽	xiao luo mao	1
+小螺栓	xiao luo shuan	1
+小螺钉	xiao luo ding	1
+小量生产工作	xiao liang sheng chan gong zuo	1
+尖棱角	jian leng jiao	1
+尖顶拱	jian ding gong	1
+尺寸之单向极限	chi cun zhi dan xiang ji xian	1
+尺寸安置	chi cun an zhi	1
+尺寸弧长注法	chi cun hu chang zhu fa	1
+尺寸形式	chi cun xing shi	1
+尺寸数字	chi cun shu zi	1
+尺寸更改	chi cun geng gai	1
+尺寸线之延长线	chi cun xian zhi yan chang xian	1
+尺寸过多	chi cun guo duo	1
+尺寸限界	chi cun xian jie	1
+层积图表	ceng ji tu biao	1
+展开图基线	zhan kai tu ji xian	1
+展开立面图	zhan kai li mian tu	1
+展性铸件	zhan xing zhu jian	1
+展性铸铁	zhan xing zhu tie	1
+展览图表	zhan lan tu biao	1
+山坡线	shan po xian	1
+嵌接头	qian jie tou	1
+工业制图	gong ye zhi tu	1
+工业徒手画	gong ye tu shou hua	1
+工业电子图	gong ye dian zi tu	1
+工作草图	gong zuo cao tu	1
+工作量规	gong zuo liang gui	1
+工具工程师	gong ju gong cheng shi	1
+工厂布置图	gong chang bu zhi tu	1
+工厂配置图	gong chang pei zhi tu	1
+工地工程师	gong di gong cheng shi	1
+工字铁	gong zi tie	1
+工程俗语	gong cheng su yu	1
+工程地图	gong cheng di tu	1
+工程用比例尺	gong cheng yong bi li chi	1
+工程画	gong cheng hua	1
+工程示意图	gong cheng shi yi tu	1
+工程设计制图	gong cheng she ji zhi tu	1
+工程说明图	gong cheng shuo ming tu	1
+左侧视图	zuo ce shi tu	1
+左手件	zuo shou jian	1
+左辅助视图	zuo fu zhu shi tu	1
+已切削表面	yi qie xiao biao mian	1
+已切削部分	yi qie xiao bu fen	1
+已开发地	yi kai fa di	1
+已知大小	yi zhi da xiao	1
+已知尺寸	yi zhi chi cun	1
+已知线	yi zhi xian	1
+已裁标准大小	yi cai biao zhun da xiao	1
+市区图	shi qu tu	1
+布朗沙普线规	bu lang sha pu xian gui	1
+带头斜键	dai tou xie jian	1
+带头键	dai tou jian	1
+带钩字母	dai gou zi mu	1
+常用分数	chang yong fen shu	1
+常用比例	chang yong bi li	1
+幂方程序	mi fang cheng xu	1
+幅射光线	fu she guang xian	1
+干涉配合	gan she pei he	1
+平均曲率	ping jun qu lv	1
+平承面	ping cheng mian	1
+平版印刷法	ping ban yin shua fa	1
+平行圆规	ping xing yuan gui	1
+平行尺寸	ping xing chi cun	1
+平行斜线	ping xing xie xian	1
+平行边	ping xing bian	1
+平行透视	ping xing tou shi	1
+平行面法	ping xing mian fa	1
+平表面	ping biao mian	1
+平面坐标系	ping mian zuo biao xi	1
+平面截口	ping mian jie kou	1
+平面方向	ping mian fang xiang	1
+平面组成之几何体	ping mian zu cheng zhi ji he ti	1
+平面组成之几何形状	ping mian zu cheng zhi ji he xing zhuang	1
+平面规	ping mian gui	1
+平面迹	ping mian ji	1
+并列位置	bing lie wei zhi	1
+并紧螺帽	bing jin luo mao	1
+应力图	ying li tu	1
+应用几何	ying yong ji he	1
+底面边视图	di mian bian shi tu	1
+度数符号	du shu fu hao	1
+延性铸铁	yan xing zhu tie	1
+建筑制图员	jian zhu zhi tu yuan	1
+建筑图字体	jian zhu tu zi ti	1
+建筑师用比例尺	jian zhu shi yong bi li chi	1
+建筑草图	jian zhu cao tu	1
+建筑计划	jian zhu ji hua	1
+建筑透视图	jian zhu tou shi tu	1
+开关符号	kai guan fu hao	1
+开口曲线	kai kou qu xian	1
+开口螺栓	kai kou luo shuan	1
+弓形剖面	gong xing pou mian	1
+弓形拱	gong xing gong	1
+弦线量角度尺	xian xian liang jiao du chi	1
+弧面曲线	hu mian qu xian	1
+弯折图	wan zhe tu	1
+弯曲离隙	wan qu li xi	1
+弯曲裕度	wan qu yu du	1
+弹簧分规	tan huang fen gui	1
+弹簧圆规	tan huang yuan gui	1
+弹簧圆规或分规	tan huang yuan gui huo fen gui	1
+弹簧笔舌鸭嘴笔	tan huang bi she ya zui bi	1
+弹簧销	tan huang xiao	1
+形体分解法	xing ti fen jie fa	1
+形状中心	xing zhuang zhong xin	1
+形状误差	xing zhuang wu cha	1
+影界线	ying jie xian	1
+径向偏转	jing xiang pian zhuan	1
+径向元线	jing xiang yuan xian	1
+径向剖面	jing xiang pou mian	1
+径向孔模式	jing xiang kong mo shi	1
+径向尺寸	jing xiang chi cun	1
+径向轴承	jing xiang zhou cheng	1
+徒手线	tu shou xian	1
+徒手草图	tu shou cao tu	1
+德国工业标准	de guo gong ye biao zhun	1
+徽调分规	hui diao fen gui	1
+徽调型	hui diao xing	1
+心型座	xin xing zuo	1
+总保险丝	zong bao xian si	1
+总线图	zong xian tu	1
+成品形状	cheng pin xing zhuang	1
+成套曲线板	cheng tao qu xian ban	1
+成套绘图仪器	cheng tao hui tu yi qi	1
+截圆柱	jie yuan zhu	1
+截短半径尺寸线	jie duan ban jing chi cun xian	1
+截角锥	jie jiao zhui	1
+房屋地区图	fang wu di qu tu	1
+扁圆埋头	bian yuan mai tou	1
+扁圆头	bian yuan tou	1
+扁圆头螺栓	bian yuan tou luo shuan	1
+扁圆形剖面	bian yuan xing pou mian	1
+扳头螺栓	ban tou luo shuan	1
+扳开式鸭嘴笔	ban kai shi ya zui bi	1
+扳手开口	ban shou kai kou	1
+扳手扭矩	ban shou niu ju	1
+投射面	tou she mian	1
+投影误差	tou ying wu cha	1
+折叠记号	zhe die ji hao	1
+折断习用画法	zhe duan xi yong hua fa	1
+折断线	zhe duan xian	1
+折角管	zhe jiao guan	1
+抛物线半余面	pao wu xian ban yu mian	1
+抛物线宽	pao wu xian kuan	1
+抛物线弓形面	pao wu xian gong xing mian	1
+抛物线形包络线	pao wu xian xing bao luo xian	1
+抛物线深度	pao wu xian shen du	1
+抛物线纵距	pao wu xian zong ju	1
+抛物线蜗线	pao wu xian wo xian	1
+拉伸试验图	la shen shi yan tu	1
+拓印法	ta yin fa	1
+拔模斜度	ba mo xie du	1
+拟圆柱曲面	ni yuan zhu qu mian	1
+拟圆锥曲面	ni yuan zhui qu mian	1
+拭尘布	shi chen bu	1
+拭笔器	shi bi qi	1
+拭笔布	shi bi bu	1
+拷贝图表	kao bei tu biao	1
+拷贝底图	kao bei di tu	1
+拷贝方法	kao bei fang fa	1
+指定事项	zhi ding shi xiang	1
+指定长度	zhi ding chang du	1
+指捻螺帽	zhi nian luo mao	1
+指捻螺钉	zhi nian luo ding	1
+挤压接合	ji ya jie he	1
+捩四边形	lie si bian xing	1
+探海深度	tan hai shen du	1
+接合形式	jie he xing shi	1
+接线夹	jie xian jia	1
+接线端点	jie xian duan dian	1
+接缝线	jie feng xian	1
+接触开关	jie chu kai guan	1
+接长杆	jie chang gan	1
+推入配合	tui ru pei he	1
+描写图	miao xie tu	1
+描图布	miao tu bu	1
+描图者	miao tu zhe	1
+描图胶片	miao tu jiao pian	1
+描图顺序	miao tu shun xu	1
+描述图	miao shu tu	1
+描阴片	miao yin pian	1
+插口接头	cha kou jie tou	1
+插承接合	cha cheng jie he	1
+搁栅结构	ge zha jie gou	1
+搭铆接合	da mao jie he	1
+摆动止回阀	bai dong zhi hui fa	1
+操作图表	cao zuo tu biao	1
+操作进程	cao zuo jin cheng	1
+擦墨橡皮	ca mo xiang pi	1
+擦线器具	ca xian qi ju	1
+擦线板	ca xian ban	1
+支距标注尺寸法	zhi ju biao zhu chi cun fa	1
+支距标注曲线尺寸法	zhi ju biao zhu qu xian chi cun fa	1
+支距法	zhi ju fa	1
+支距法作图	zhi ju fa zuo tu	1
+收缩配合	shou suo pei he	1
+放大尺寸	fang da chi cun	1
+放大比例尺	fang da bi li chi	1
+放大视图	fang da shi tu	1
+数字下有划线之尺寸	shu zi xia you hua xian zhi chi cun	1
+数字中高	shu zi zhong gao	1
+数字之中高	shu zi zhi zhong gao	1
+数字底线	shu zi di xian	1
+数学图	shu xue tu	1
+数学曲线	shu xue qu xian	1
+数控制图	shu kong zhi tu	1
+文本语言	wen ben yu yan	1
+斜五角柱	xie wu jiao zhu	1
+斜交接合	xie jiao jie he	1
+斜体大楷字母	xie ti da kai zi mu	1
+斜体字母	xie ti zi mu	1
+斜体小楷字母	xie ti xiao kai zi mu	1
+斜倾直线	xie qing zhi xian	1
+斜内螺纹	xie nei luo wen	1
+斜剖面	xie pou mian	1
+斜劈锥体	xie pi zhui ti	1
+斜圆柱体	xie yuan zhu ti	1
+斜外螺纹	xie wai luo wen	1
+斜平面	xie ping mian	1
+斜接合	xie jie he	1
+斜方六面体	xie fang liu mian ti	1
+斜方角柱	xie fang jiao zhu	1
+斜方角锥	xie fang jiao zhui	1
+斜椭圆柱	xie tuo yuan zhu	1
+斜照明法	xie zhao ming fa	1
+斜矩形柱	xie ju xing zhu	1
+斜短线	xie duan xian	1
+斜管螺纹	xie guan luo wen	1
+斜线螺旋面	xie xian luo xuan mian	1
+斜螺纹	xie luo wen	1
+斜视图	xie shi tu	1
+斜视图法	xie shi tu fa	1
+斜角柱	xie jiao zhu	1
+斜角面	xie jiao mian	1
+斜面倾斜	xie mian qing xie	1
+新生沼泽	xin sheng zhao ze	1
+方位及坡度	fang wei ji po du	1
+方位等距图表	fang wei deng ju tu biao	1
+方向突变	fang xiang tu bian	1
+方块型	fang kuai xing	1
+方头固定螺钉	fang tou gu ding luo ding	1
+方杆圆规	fang gan yuan gui	1
+方格法	fang ge fa	1
+方眼方位角	fang yan fang wei jiao	1
+方箱法	fang xiang fa	1
+方螺纹	fang luo wen	1
+施力线	shi li xian	1
+旋压成形	xuan ya cheng xing	1
+旋转剖面	xuan zhuan pou mian	1
+旋转单曲面	xuan zhuan dan qu mian	1
+旋转复曲面	xuan zhuan fu qu mian	1
+旋转抛物线面	xuan zhuan pao wu xian mian	1
+旋转电钮	xuan zhuan dian niu	1
+旋转面	xuan zhuan mian	1
+无线电罗盘站	wu xian dian luo pan zhan	1
+无缝金属软管	wu feng jin shu ruan guan	1
+无限平面	wu xian ping mian	1
+日本工业标准	ri ben gong ye biao zhun	1
+明暗画	ming an hua	1
+显著形体	xian zhu xing ti	1
+晒图架	shai tu jia	1
+晒蓝图器	shai lan tu qi	1
+普通分规	pu tong fen gui	1
+普通圆规	pu tong yuan gui	1
+普通识别法	pu tong shi bie fa	1
+普通铅笔	pu tong qian bi	1
+晶体管符号	jing ti guan fu hao	1
+晶体管线路	jing ti guan xian lu	1
+曲元线	qu yuan xian	1
+曲准线	qu zhun xian	1
+曲动线	qu dong xian	1
+曲弧度	qu hu du	1
+曲线规	qu xian gui	1
+曲线轮廓	qu xian lun kuo	1
+曲线长	qu xian chang	1
+曲面体	qu mian ti	1
+曲面轮廓	qu mian lun kuo	1
+更改后尺寸	geng gai hou chi cun	1
+更改表	geng gai biao	1
+最初构想	zui chu gou xiang	1
+最后图样	zui hou tu yang	1
+最后模型	zui hou mo xing	1
+最外尺寸	zui wai chi cun	1
+最多留料情况	zui duo liu liao qing kuang	1
+最多留料极限	zui duo liu liao ji xian	1
+最大余隙	zui da yu xi	1
+最大倾斜线	zui da qing xie xian	1
+最大喉径	zui da hou jing	1
+最大容许余隙	zui da rong xu yu xi	1
+最大容许尺寸	zui da rong xu chi cun	1
+最大干涉	zui da gan she	1
+最大极限尺寸	zui da ji xian chi cun	1
+最大跨距	zui da kua ju	1
+最大限界	zui da xian jie	1
+最小余隙	zui xiao yu xi	1
+最小容许余隙	zui xiao rong xu yu xi	1
+最小极限尺寸	zui xiao ji xian chi cun	1
+最小螺纹根弧半径	zui xiao luo wen gen hu ban jing	1
+最小限界	zui xiao xian jie	1
+最少留料情况	zui shao liu liao qing kuang	1
+最少留料极限	zui shao liu liao ji xian	1
+最粗线	zui cu xian	1
+有关地方	you guan di fang	1
+有头螺帽	you tou luo mao	1
+有头螺钉	you tou luo ding	1
+有效螺纹长度	you xiao luo wen chang du	1
+有机表面处理	you ji biao mian chu li	1
+有格纸	you ge zhi	1
+有槽螺帽	you cao luo mao	1
+有限平面	you xian ping mian	1
+服务图	fu wu tu	1
+木料结件	mu liao jie jian	1
+木构造	mu gou zao	1
+木模图	mu mo tu	1
+木模工场	mu mo gong chang	1
+未剖切之一半	wei pou qie zhi yi ban	1
+未按比例绘制	wei an bi li hui zhi	1
+未订标准之零件	wei ding biao zhun zhi ling jian	1
+机制进程	ji zhi jin cheng	1
+机械工程师用比例尺	ji xie gong cheng shi yong bi li chi	1
+机用锥度	ji yong zhui du	1
+机能图	ji neng tu	1
+材料剖面线的区别	cai liao pou mian xian de qu bie	1
+材料尺寸	cai liao chi cun	1
+材料极限	cai liao ji xian	1
+材料符号	cai liao fu hao	1
+条形图表	tiao xing tu biao	1
+杯状接头	bei zhuang jie tou	1
+松紧螺悬扣	song jin luo xuan kou	1
+松转动配合	song zhuan dong pei he	1
+松配合	song pei he	1
+板片弹簧	ban pian tan huang	1
+板金件	ban jin jian	1
+板金号规	ban jin hao gui	1
+极坐标纸	ji zuo biao zhi	1
+极投影	ji tou ying	1
+极线图	ji xian tu	1
+极轴线	ji zhou xian	1
+极限割面	ji xian ge mian	1
+构思草图	gou si cao tu	1
+构想草图	gou xiang cao tu	1
+构架墙	gou jia qiang	1
+构架平面图	gou jia ping mian tu	1
+柄直径	bing zhi jing	1
+柱坑孔	zhu keng kong	1
+柱形斜螺旋体	zhu xing xie luo xuan ti	1
+柱形直螺旋体	zhu xing zhi luo xuan ti	1
+柱形螺旋体	zhu xing luo xuan ti	1
+柱条图表	zhu tiao tu biao	1
+柱面螺旋体	zhu mian luo xuan ti	1
+标准加工符号	biao zhun jia gong fu hao	1
+标准图纸	biao zhun tu zhi	1
+标准工型梁	biao zhun gong xing liang	1
+标准形体注尺寸法	biao zhun xing ti zhu chi cun fa	1
+标准料	biao zhun liao	1
+标准注解	biao zhun zhu jie	1
+标准直径	biao zhun zhi jing	1
+标准管	biao zhun guan	1
+标准缩写	biao zhun suo xie	1
+标准锥度	biao zhun zhui du	1
+标准零件	biao zhun ling jian	1
+标度范围	biao du fan wei	1
+标注连续尺寸	biao zhu lian xu chi cun	1
+标称位置	biao cheng wei zhi	1
+标称内迳	biao cheng nei jing	1
+标称圆柱	biao cheng yuan zhu	1
+标称圆锥	biao cheng yuan zhui	1
+标称尺寸	biao cheng chi cun	1
+标称管径	biao cheng guan jing	1
+标称长度	biao cheng chang du	1
+标记字母	biao ji zi mu	1
+标题栏格式	biao ti lan ge shi	1
+栓槽轴	shuan cao zhou	1
+校阅者	jiao yue zhe	1
+格线空间	ge xian kong jian	1
+椭圆体坐标	tuo yuan ti zuo biao	1
+椭圆形字母	tuo yuan xing zi mu	1
+椭圆模板	tuo yuan mu ban	1
+椭性双曲面	tuo xing shuang qu mian	1
+椭性抛物面	tuo xing pao wu mian	1
+椿配置图	chun pei zhi tu	1
+楔形笔尖	xie xing bi jian	1
+榫头榫孔接合	sun tou sun kong jie he	1
+槽口直径	cao kou zhi jing	1
+模型打样	mo xing da yang	1
+模型照像图	mo xing zhao xiang tu	1
+横剖面形状	heng pou mian xing zhuang	1
+横断木纹	heng duan mu wen	1
+横笔划	heng bi hua	1
+横轴线	heng zhou xian	1
+橡皮印章	xiang pi yin zhang	1
+正交轴线	zheng jiao zhou xian	1
+正位平面	zheng wei ping mian	1
+正位轴线	zheng wei zhou xian	1
+正位透视	zheng wei tou shi	1
+正圆度	zheng yuan du	1
+正垂视图	zheng chui shi tu	1
+正垂面	zheng chui mian	1
+正投影图	zheng tou ying tu	1
+正投影草图	zheng tou ying cao tu	1
+正投影视图	zheng tou ying shi tu	1
+正方棱柱	zheng fang leng zhu	1
+正楷书写	zheng kai shu xie	1
+正立体	zheng li ti	1
+正负复合符号	zheng fu fu he fu hao	1
+每秒钟转数	mei miao zhong zhuan shu	1
+比例分规	bi li fen gui	1
+比例尺标释	bi li chi biao shi	1
+比例数值	bi li shu zhi	1
+比例方格法	bi li fang ge fa	1
+比率图表	bi lv tu biao	1
+毫米尺寸	hao mi chi cun	1
+气体熔接	qi ti rong jie	1
+气密直管螺纹	qi mi zhi guan luo wen	1
+氨干式晒图法	an gan shi shai tu fa	1
+水平主线	shui ping zhu xian	1
+水平剖面	shui ping pou mian	1
+水平基准面	shui ping ji zhun mian	1
+水平投影面	shui ping tou ying mian	1
+水平标度	shui ping biao du	1
+水平辅助投影面	shui ping fu zhu tou ying mian	1
+水文地图	shui wen di tu	1
+求作线	qiu zuo xian	1
+求圆心规	qiu yuan xin gui	1
+汇集数据	hui ji shu ju	1
+沙黏土	sha nian tu	1
+油光锉	you guang cuo	1
+油路线	you lu xian	1
+沿子午线之剖面	yan zi wu xian zhi pou mian	1
+沿边剖面线	yan bian pou mian xian	1
+波形线	bo xing xian	1
+注尺寸顺序	zhu chi cun shun xu	1
+注解尺寸	zhu jie chi cun	1
+注限界尺寸法	zhu xian jie chi cun fa	1
+洒点阴影法	sa dian yin ying fa	1
+活动丁字尺	huo dong ding zi chi	1
+活负荷	huo fu he	1
+流线形面	liu xian xing mian	1
+测口熔接	ce kou rong jie	1
+测图器	ce tu qi	1
+测深分厘卡	ce shen fen li ka	1
+测深规	ce shen gui	1
+测表面计	ce biao mian ji	1
+测隙规	ce xi gui	1
+测高学	ce gao xue	1
+浮凸熔接	fu tu rong jie	1
+海底等高线	hai di deng gao xian	1
+涂墨阴影法	tu mo yin ying fa	1
+消字膏	xiao zi gao	1
+消防水笼	xiao fang shui long	1
+深度分厘卡	shen du fen li ka	1
+深度方向	shen du fang xiang	1
+深度缩小比例尺	shen du suo xiao bi li chi	1
+深度轴线	shen du zhou xian	1
+淹没沼泽	yan mo zhao ze	1
+清楚尺寸	qing chu chi cun	1
+清洁图面	qing jie tu mian	1
+渐变阴线	jian bian yin xian	1
+渗碳硬化	shen tan ying hua	1
+游标深度规	you biao shen du gui	1
+游标高度规	you biao gao du gui	1
+滑动配合	hua dong pei he	1
+滚球轴承	gun qiu zhou cheng	1
+滚筒打磨	gun tong da mo	1
+滚筒磨光	gun tong mo guang	1
+点圆规	dian yuan gui	1
+点熔接	dian rong jie	1
+点线字母	dian xian zi mu	1
+点绘交线	dian hui jiao xian	1
+点绘器	dian hui qi	1
+点间距离	dian jian ju li	1
+热铁板	re tie ban	1
+照明法	zhao ming fa	1
+照比例绘制	zhao bi li hui zhi	1
+照相图	zhao xiang tu	1
+照相测量地图	zhao xiang ce liang di tu	1
+熔接图	rong jie tu	1
+熔接基本符号	rong jie ji ben fu hao	1
+熔接尺寸标注	rong jie chi cun biao zhu	1
+熔接接合	rong jie jie he	1
+熔接接头	rong jie jie tou	1
+熔接槽深度	rong jie cao shen du	1
+熔接符号	rong jie fu hao	1
+熔接道喉深	rong jie dao hou shen	1
+熔接道夹角	rong jie dao jia jiao	1
+熔接道形式	rong jie dao xing shi	1
+熔接道有效长度	rong jie dao you xiao chang du	1
+熔接道每段长度	rong jie dao mei duan chang du	1
+熔接道符号	rong jie dao fu hao	1
+熔接道节距	rong jie dao jie ju	1
+熔接道表面	rong jie dao biao mian	1
+熔接道表面形状符号	rong jie dao biao mian xing zhuang fu hao	1
+熔接道辅助符号	rong jie dao fu zhu fu hao	1
+熔透量	rong tou liang	1
+燕尾缝	yan wei feng	1
+牛角体	niu jiao ti	1
+牛角面	niu jiao mian	1
+特强管	te qiang guan	1
+特性形状	te xing xing zhuang	1
+特殊螺纹	te shu luo wen	1
+特殊视图	te shu shi tu	1
+特殊阴影法	te shu yin ying fa	1
+特种三角板	te zhong san jiao ban	1
+特种图	te zhong tu	1
+特细螺纹	te xi luo wen	1
+特细螺纹级	te xi luo wen ji	1
+特软橡皮	te ruan xiang pi	1
+狭体字	xia ti zi	1
+狭窄部位	xia zhai bu wei	1
+环头弹簧圆规	huan tou tan huang yuan gui	1
+环形圆	huan xing yuan	1
+环状带	huan zhuang dai	1
+环首螺钉	huan shou luo ding	1
+现场全周熔接	xian chang quan zhou rong jie	1
+现场测绘	xian chang ce hui	1
+现场熔接	xian chang rong jie	1
+现场熔接符号	xian chang rong jie fu hao	1
+现场铆接	xian chang mao jie	1
+玻璃图板	bo li tu ban	1
+球切法	qiu qie fa	1
+球窝关节	qiu wo guan jie	1
+球面纬线展开法	qiu mian wei xian zhan kai fa	1
+球面经线展开法	qiu mian jing xian zhan kai fa	1
+理想余隙	li xiang yu xi	1
+理想几何形状	li xiang ji he xing zhuang	1
+理想尺寸	li xiang chi cun	1
+理论曲线	li lun qu xian	1
+琴纲丝	qin gang si	1
+生产图表	sheng chan tu biao	1
+用仪器画的线	yong yi qi hua de xian	1
+用器画	yong qi hua	1
+用铅笔描图	yong qian bi miao tu	1
+电动削铅笔机	dian dong xiao qian bi ji	1
+电动机控制器	dian dong ji kong zhi qi	1
+电动机控制线路	dian dong ji kong zhi xian lu	1
+电动橡皮擦	dian dong xiang pi ca	1
+电子管外壳	dian zi guan wai ke	1
+电子管接合	dian zi guan jie he	1
+电子管组件	dian zi guan zu jian	1
+电子系统图	dian zi xi tong tu	1
+电子线路图	dian zi xian lu tu	1
+电工图	dian gong tu	1
+电工符号	dian gong fu hao	1
+电弧熔接	dian hu rong jie	1
+电枢槽	dian shu cao	1
+电灯分电盘	dian deng fen dian pan	1
+电磁控制电路	dian ci kong zhi dian lu	1
+电脑图学	dian nao tu xue	1
+电脑立体投影	dian nao li ti tou ying	1
+电路布置图	dian lu bu zhi tu	1
+电阻件	dian zu jian	1
+电阻熔接	dian zu rong jie	1
+画出完整外形	hua chu wan zheng wai xing	1
+画剖面线器	hua pou mian xian qi	1
+画轮廊	hua lun lang	1
+百分法圆形图表	bai fen fa yuan xing tu biao	1
+百分法条形图表	bai fen fa tiao xing tu biao	1
+百分率减少	bai fen lv jian shao	1
+百分率增加	bai fen lv zeng jia	1
+盘旋变口体	pan xuan bian kou ti	1
+盘旋面	pan xuan mian	1
+盘曲管	pan qu guan	1
+盘曲线	pan qu xian	1
+直三角柱	zhi san jiao zhu	1
+直体字	zhi ti zi	1
+直体字母	zhi ti zi mu	1
+直元线	zhi yuan xian	1
+直六角柱	zhi liu jiao zhu	1
+直内螺纹	zhi nei luo wen	1
+直准线	zhi zhun xian	1
+直劈锥面	zhi pi zhui mian	1
+直圆柱	zhi yuan zhu	1
+直外螺纹	zhi wai luo wen	1
+直式大楷字母	zhi shi da kai zi mu	1
+直式字母	zhi shi zi mu	1
+直式小楷字母	zhi shi xiao kai zi mu	1
+直接注入尺寸	zhi jie zhu ru chi cun	1
+直流电动机控制器	zhi liu dian dong ji kong zhi qi	1
+直演生线	zhi yan sheng xian	1
+直立主线	zhi li zhu xian	1
+直立剖面	zhi li pou mian	1
+直立割面	zhi li ge mian	1
+直立投影	zhi li tou ying	1
+直立投影面	zhi li tou ying mian	1
+直立方向	zhi li fang xiang	1
+直立迹	zhi li ji	1
+直管螺纹	zhi guan luo wen	1
+直纹面	zhi wen mian	1
+直线字母	zhi xian zi mu	1
+直角坐标图表	zhi jiao zuo biao tu biao	1
+直角坐标注尺寸法	zhi jiao zuo biao zhu chi cun fa	1
+直角坐标点绘	zhi jiao zuo biao dian hui	1
+直角弯管	zhi jiao wan guan	1
+直角柱	zhi jiao zhu	1
+直角锥	zhi jiao zhui	1
+相交线原则	xiang jiao xian yuan ze	1
+相似形态	xiang si xing tai	1
+相切元线	xiang qie yuan xian	1
+相同面积	xiang tong mian ji	1
+相当值	xiang dang zhi	1
+相等尺寸	xiang deng chi cun	1
+相贯体	xiang guan ti	1
+相邻视图	xiang lin shi tu	1
+相错线	xiang cuo xian	1
+真圆度	zhen yuan du	1
+真实中心	zhen shi zhong xin	1
+真实投影	zhen shi tou ying	1
+真实椭圆	zhen shi tuo yuan	1
+真平度	zhen ping du	1
+着色硬化	zhuo se ying hua	1
+矩形物	ju xing wu	1
+矩形锥	ju xing zhui	1
+短外摆线	duan wai bai xian	1
+短折断线	duan zhe duan xian	1
+短插口接头	duan cha kou jie tou	1
+短爱克姆螺纹	duan ai ke mu luo wen	1
+短链线	duan lian xian	1
+石工结构	shi gong jie gou	1
+石棉浪板	shi mian lang ban	1
+矿业图学	kuang ye tu xue	1
+矿区图	kuang qu tu	1
+砂模铸造	sha mo zhu zao	1
+砂纸板	sha zhi ban	1
+研心器	yan xin qi	1
+磁场继电器	ci chang ji dian qi	1
+示意草图	shi yi cao tu	1
+移转剖面	yi zhuan pou mian	1
+空白范围	kong bai fan wei	1
+空间方向	kong jian fang xiang	1
+空间锥面	kong jian zhui mian	1
+穿通孔	chuan tong kong	1
+立体分解系统图	li ti fen jie xi tong tu	1
+立体图法	li ti tu fa	1
+立体图表	li ti tu biao	1
+立体正投影图	li ti zheng tou ying tu	1
+立体正投影草图	li ti zheng tou ying cao tu	1
+立体物	li ti wu	1
+立体草图	li ti cao tu	1
+立体表示法	li ti biao shi fa	1
+立体视图	li ti shi tu	1
+立体说明图	li ti shuo ming tu	1
+立面斜视图	li mian xie shi tu	1
+立面辅助视图	li mian fu zhu shi tu	1
+端压熔接	duan ya rong jie	1
+端视图	duan shi tu	1
+笔划顺序	bi hua shun xu	1
+笔尖清洁剂	bi jian qing jie ji	1
+笔附研心器	bi fu yan xin qi	1
+符号区别	fu hao qu bie	1
+符号图	fu hao tu	1
+符号大小	fu hao da xiao	1
+符号表示法	fu hao biao shi fa	1
+第一次辅助视图	di yi ci fu zhu shi tu	1
+第一角投影	di yi jiao tou ying	1
+第一角法	di yi jiao fa	1
+第三尺寸	di san chi cun	1
+第三角法	di san jiao fa	1
+第二原图	di er yuan tu	1
+等斜图	deng xie tu	1
+等斜投影	deng xie tou ying	1
+等粗线	deng cu xian	1
+等股角钢	deng gu jiao gang	1
+等角剖面	deng jiao pou mian	1
+等角图	deng jiao tu	1
+等角图法	deng jiao tu fa	1
+等角圆	deng jiao yuan	1
+等角圆弧	deng jiao yuan hu	1
+等角坐标	deng jiao zuo biao	1
+等角格子纸	deng jiao ge zi zhi	1
+等角椭圆模板	deng jiao tuo yuan mu ban	1
+等角立方体	deng jiao li fang ti	1
+等角蜗线	deng jiao wo xian	1
+等角视图	deng jiao shi tu	1
+等角轴	deng jiao zhou	1
+等角轴上线长	deng jiao zhou shang xian chang	1
+等角面	deng jiao mian	1
+等距分布	deng ju fen bu	1
+等距水平线	deng ju shui ping xian	1
+等距离形体	deng ju li xing ti	1
+等距蜗线	deng ju wo xian	1
+等距铅垂线	deng ju qian chui xian	1
+等高线区间	deng gao xian qu jian	1
+简化符号	jian hua fu hao	1
+算术内插法	suan shu nei cha fa	1
+算术分度图	suan shu fen du tu	1
+算术分度水平坐标	suan shu fen du shui ping zuo biao	1
+算术标度	suan shu biao du	1
+管内输送物代号	guan nei shu song wu dai hao	1
+管吊架	guan diao jia	1
+管式梁规	guan shi liang gui	1
+管形图表	guan xing tu biao	1
+管托架	guan tuo jia	1
+管扣环	guan kou huan	1
+管接合	guan jie he	1
+管支架	guan zhi jia	1
+管线图	guan xian tu	1
+管路图	guan lu tu	1
+管钳工	guan qian gong	1
+管附件	guan fu jian	1
+箭头的转折	jian tou de zhuan zhe	1
+粉红色软橡皮	fen hong se ruan xiang pi	1
+粗分刻度	cu fen ke du	1
+粗折断线	cu zhe duan xian	1
+粗糙度值	cu cao du zhi	1
+粗糙度宽	cu cao du kuan	1
+粗糙度截取长度	cu cao du jie qu chang du	1
+粗糙度等级	cu cao du deng ji	1
+粗糙度高	cu cao du gao	1
+粗线鸭嘴笔	cu xian ya zui bi	1
+粗螺纹级	cu luo wen ji	1
+精密水平仪	jing mi shui ping yi	1
+精密直尺	jing mi zhi chi	1
+精密转动配合	jing mi zhuan dong pei he	1
+精致绘图纸	jing zhi hui tu zhi	1
+索引号码	suo yin hao ma	1
+索引图	suo yin tu	1
+索引字母	suo yin zi mu	1
+紧密插口接头	jin mi cha kou jie tou	1
+紧密滑动配合	jin mi hua dong pei he	1
+紧密转动配合	jin mi zhuan dong pei he	1
+紧配合	jin pei he	1
+纵剖木纹	zong pou mu wen	1
+纵向尺寸	zong xiang chi cun	1
+纵坐标轴	zong zuo biao zhou	1
+纵视图	zong shi tu	1
+纸面光度	zhi mian guang du	1
+线之粗细	xian zhi cu xi	1
+线及板金号规	xian ji ban jin hao gui	1
+线号规	xian hao gui	1
+线图图表	xian tu tu biao	1
+线图形式	xian tu xing shi	1
+线条优先级	xian tiao you xian ji	1
+线条种类	xian tiao zhong lei	1
+线条阴影	xian tiao yin ying	1
+线条阴影法	xian tiao yin ying fa	1
+线段之端点	xian duan zhi duan dian	1
+线的属性	xian de shu xing	1
+线的粗细	xian de cu xi	1
+线的规格	xian de gui ge	1
+线路略图	xian lu lve tu	1
+线透视	xian tou shi	1
+线透视图	xian tou shi tu	1
+线间距离	xian jian ju li	1
+组合剖面	zu he pou mian	1
+组合工作图	zu he gong zuo tu	1
+组合角尺	zu he jiao chi	1
+组织系统表	zu zhi xi tong biao	1
+细分刻度	xi fen ke du	1
+细笔心自动铅笔	xi bi xin zi dong qian bi	1
+细节省略线	xi jie sheng lve xian	1
+细螺纹级	xi luo wen ji	1
+细部剖面	xi bu pou mian	1
+细铅笔心	xi qian bi xin	1
+细铅笔线	xi qian bi xian	1
+经验规则	jing yan gui ze	1
+结件类别	jie jian lei bie	1
+结件级别	jie jian ji bie	1
+结构制图	jie gou zhi tu	1
+结构制图员	jie gou zhi tu yuan	1
+结构平面图	jie gou ping mian tu	1
+结构用型钢	jie gou yong xing gang	1
+结构详图	jie gou xiang tu	1
+绘图进程	hui tu jin cheng	1
+绘轮廓图	hui lun kuo tu	1
+绝对尺寸	jue dui chi cun	1
+绞光孔	jiao guang kong	1
+统一标准特殊螺纹级	tong yi biao zhun te shu luo wen ji	1
+统一标准特细螺纹级	tong yi biao zhun te xi luo wen ji	1
+统一标准粗螺纹级	tong yi biao zhun cu luo wen ji	1
+统一标准细螺纹级	tong yi biao zhun xi luo wen ji	1
+统一螺纹	tong yi luo wen	1
+统一螺纹配合等级	tong yi luo wen pei he deng ji	1
+维氏硬度数	wei shi ying du shu	1
+维氏硬度试验	wei shi ying du shi yan	1
+缓曲线	huan qu xian	1
+缝熔接	feng rong jie	1
+缩小直径	suo xiao zhi jing	1
+缩小视图	suo xiao shi tu	1
+缩略图器	suo lve tu qi	1
+罕用比例	han yong bi li	1
+罗盘方位	luo pan fang wei	1
+罗马体字法	luo ma ti zi fa	1
+美国压力管规号码	mei guo ya li guan gui hao ma	1
+美国机械工程学会	mei guo ji xie gong cheng xue hui	1
+美国标准学会	mei guo biao zhun xue hui	1
+美国标准特殊螺纹级	mei guo biao zhun te shu luo wen ji	1
+美国标准特细螺纹级	mei guo biao zhun te xi luo wen ji	1
+美国标准的配合种类	mei guo biao zhun de pei he zhong lei	1
+美国标准符号	mei guo biao zhun fu hao	1
+美国标准粗螺纹级	mei guo biao zhun cu luo wen ji	1
+美国标准细螺纹级	mei guo biao zhun xi luo wen ji	1
+美国标准螺纹	mei guo biao zhun luo wen	1
+美国标准螺纹符号	mei guo biao zhun luo wen fu hao	1
+美国标准螺纹配合等级	mei guo biao zhun luo wen pei he deng ji	1
+美国汽车工程师学会	mei guo qi che gong cheng shi xue hui	1
+美国线号规	mei guo xian hao gui	1
+美国螺纹	mei guo luo wen	1
+美英加海军规格	mei ying jia hai jun gui ge	1
+美英加陆军规格	mei ying jia lu jun gui ge	1
+翘曲锥面	qiao qu zhui mian	1
+翘曲面	qiao qu mian	1
+翼形螺帽	yi xing luo mao	1
+联珠熔接	lian zhu rong jie	1
+肘接头	zhou jie tou	1
+肩螺钉	jian luo ding	1
+背后熔接	bei hou rong jie	1
+胶面绘图板	jiao mian hui tu ban	1
+自动绘图机	zi dong hui tu ji	1
+自动铅笔按钮	zi dong qian bi an niu	1
+自由曲线规	zi you qu xian gui	1
+自由转动配合	zi you zhuan dong pei he	1
+航测图	hang ce tu	1
+航海符号	hang hai fu hao	1
+航空照相	hang kong zhao xiang	1
+船体水面线	chuan ti shui mian xian	1
+船舶制图员	chuan bo zhi tu yuan	1
+色彩墨水	se cai mo shui	1
+节圆喉径	jie yuan hou jing	1
+节距分布	jie ju fen bu	1
+英制比例尺	ying zhi bi li chi	1
+英制线号规	ying zhi xian hao gui	1
+英国标准局	ying guo biao zhun ju	1
+英国标准管螺纹	ying guo biao zhun guan luo wen	1
+英国铜匠螺纹	ying guo tong jiang luo wen	1
+英寸尺寸标注	ying cun chi cun biao zhu	1
+范代克晒图法	fan dai ke shai tu fa	1
+范代克晒图纸	fan dai ke shai tu zhi	1
+草体字母	cao ti zi mu	1
+草图板	cao tu ban	1
+草图簿	cao tu bu	1
+草图纸	cao tu zhi	1
+草稿模型	cao gao mo xing	1
+蒙奇法	meng qi fa	1
+蓝图分析	lan tu fen xi	1
+虚拟视图	xu ni shi tu	1
+虚拟轮廓线	xu ni lun kuo xian	1
+虚线剖面线	xu xian pou mian xian	1
+虚线圆	xu xian yuan	1
+虚线笔	xu xian bi	1
+虫瞻图	chong zhan tu	1
+蜗杆与蜗轮	wo gan yu wo lun	1
+蜗线斜齿轮	wo xian xie chi lun	1
+螺孔深度	luo kong shen du	1
+螺旋盘旋面	luo xuan pan xuan mian	1
+螺纹全深	luo wen quan shen	1
+螺纹半写实画法	luo wen ban xie shi hua fa	1
+螺纹基本大迳	luo wen ji ben da jing	1
+螺纹基本形式	luo wen ji ben xing shi	1
+螺纹外形	luo wen wai xing	1
+螺纹大小径间隔	luo wen da xiao jing jian ge	1
+螺纹大径	luo wen da jing	1
+螺纹峰线	luo wen feng xian	1
+螺纹形式	luo wen xing shi	1
+螺纹形状	luo wen xing zhuang	1
+螺纹深度	luo wen shen du	1
+螺纹理论深度	luo wen li lun shen du	1
+螺纹真实表示法	luo wen zhen shi biao shi fa	1
+螺纹级别	luo wen ji bie	1
+螺纹线	luo wen xian	1
+螺纹结件	luo wen jie jian	1
+螺纹节径	luo wen jie jing	1
+螺纹轮廊	luo wen lun lang	1
+螺纹部分	luo wen bu fen	1
+螺纹配合等级	luo wen pei he deng ji	1
+螺钉凸缘接头	luo ding tu yuan jie tou	1
+补充视图	bu chong shi tu	1
+补缀螺钉	bu zhui luo ding	1
+表之索引	biao zhi suo yin	1
+表面品质	biao mian pin zhi	1
+表面描阴法	biao mian miao yin fa	1
+表面符号	biao mian fu hao	1
+表面粗糙度符号	biao mian cu cao du fu hao	1
+裁切线	cai qie xian	1
+装妥零件	zhuang tuo ling jian	1
+装配螺栓	zhuang pei luo shuan	1
+装配表	zhuang pei biao	1
+装配进程图	zhuang pei jin cheng tu	1
+装饰性笔划	zhuang shi xing bi hua	1
+视中心	shi zhong xin	1
+视向线	shi xiang xian	1
+视图之一部分	shi tu zhi yi bu fen	1
+视图术语	shi tu shu yu	1
+视图的排列	shi tu de pai lie	1
+角尺寸	jiao chi cun	1
+角度关系	jiao du guan xi	1
+角度定位制	jiao du ding wei zhi	1
+角度定位法	jiao du ding wei fa	1
+角度规	jiao du gui	1
+角度转换	jiao du zhuan huan	1
+计划图表	ji hua tu biao	1
+计算图表	ji suan tu biao	1
+计算草图	ji suan cao tu	1
+设计图表	she ji tu biao	1
+识图方向	shi tu fang xiang	1
+试验线图	shi yan xian tu	1
+详细草图	xiang xi cao tu	1
+说明表	shuo ming biao	1
+调整点	tiao zheng dian	1
+象形表示法	xiang xing biao shi fa	1
+负变异	fu bian yi	1
+贯穿点法	guan chuan dian fa	1
+起槽熔接	qi cao rong jie	1
+起止开关	qi zhi kai guan	1
+起画面	qi hua mian	1
+超光制	chao guang zhi	1
+越出线	yue chu xian	1
+轧制型材	zha zhi xing cai	1
+轧制钢	zha zhi gang	1
+转动滑动配合	zhuan dong hua dong pei he	1
+转动配合	zhuan dong pei he	1
+转折切割平面	zhuan zhe qie ge ping mian	1
+转折割面	zhuan zhe ge mian	1
+转正剖面	zhuan zheng pou mian	1
+转角接合	zhuan jiao jie he	1
+转量线	zhuan liang xian	1
+轭螺栓	e luo shuan	1
+轮廓元线	lun kuo yuan xian	1
+轮廓组合图	lun kuo zu he tu	1
+轮廓草图	lun kuo cao tu	1
+软橡皮	ruan xiang pi	1
+软焊接合	ruan han jie he	1
+软焊接头	ruan han jie tou	1
+软焊搭缝	ruan han da feng	1
+轴向剖面	zhou xiang pou mian	1
+轴的上偏差	zhou de shang pian cha	1
+轴线的平面	zhou xian de ping mian	1
+轻便型制图板	qing bian xing zhi tu ban	1
+轻型厚螺帽	qing xing hou luo mao	1
+轻打入配合	qing da ru pei he	1
+轻细铅笔线	qing xi qian bi xian	1
+轻铅笔线	qing qian bi xian	1
+辅助俯视图	fu zhu fu shi tu	1
+辅助刻度	fu zhu ke du	1
+辅助割面	fu zhu ge mian	1
+辅助图	fu zhu tu	1
+辅助投影	fu zhu tou ying	1
+辅助投影面	fu zhu tou ying mian	1
+辅助面	fu zhu mian	1
+辐射投影	fu she tou ying	1
+边缘接合	bian yuan jie he	1
+边视图	bian shi tu	1
+边视图法	bian shi tu fa	1
+过半斜图	guo ban xie tu	1
+运行草图	yun xing cao tu	1
+近似曲线	jin si qu xian	1
+连字短划	lian zi duan hua	1
+连柱坑钻头	lian zhu keng zuan tou	1
+连续二等分法	lian xu er deng fen fa	1
+连续元线	lian xu yuan xian	1
+连续剖面	lian xu pou mian	1
+连续尺寸	lian xu chi cun	1
+连续注尺寸	lian xu zhu chi cun	1
+逆求法	ni qiu fa	1
+选择装配	xuan ze zhuang pei	1
+透明平面	tou ming ping mian	1
+透明投影箱	tou ming tou ying xiang	1
+透明绘图胶片	tou ming hui tu jiao pian	1
+透明面	tou ming mian	1
+透视图中心	tou shi tu zhong xin	1
+透视平面图法	tou shi ping mian tu fa	1
+通俗图表	tong su tu biao	1
+速调弹簧圆规	su tiao tan huang yuan gui	1
+避免区域	bi mian qu yu	1
+邻接件	lin jie jian	1
+邻接件线	lin jie jian xian	1
+邻接地图	lin jie di tu	1
+邻接组件	lin jie zu jian	1
+部分配管图	bu fen pei guan tu	1
+配合件	pei he jian	1
+配合制	pei he zhi	1
+配合种类	pei he zhong lei	1
+配合等级	pei he deng ji	1
+配合长度	pei he chang du	1
+配管图	pei guan tu	1
+配线图	pei xian tu	1
+配色法	pei se fa	1
+酒精复印机	jiu jing fu yin ji	1
+重压缩紧配合	zhong ya suo jin pei he	1
+重叠面	chong die mian	1
+重合线	chong he xian	1
+重复尺寸	chong fu chi cun	1
+量度单位	liang du dan wei	1
+量度点	liang du dian	1
+量度线	liang du xian	1
+量度面	liang du mian	1
+量度面法	liang du mian fa	1
+金属材料剖面线的区别	jin shu cai liao pou mian xian de qu bie	1
+针盘比测器	zhen pan bi ce qi	1
+针笔写字接头	zhen bi xie zi jie tou	1
+针笔笔尖	zhen bi bi jian	1
+钉接合	ding jie he	1
+钉线椭圆画法	ding xian tuo yuan hua fa	1
+钢筋截面积	gang jin jie mian ji	1
+钢铸件	gang zhu jian	1
+钻鱼眼孔	zuan yu yan kong	1
+铅笔图	qian bi tu	1
+铅笔图布	qian bi tu bu	1
+铅笔圆规	qian bi yuan gui	1
+铅笔尖斜面	qian bi jian xie mian	1
+铅笔弹簧圆规	qian bi tan huang yuan gui	1
+铅笔心	qian bi xin	1
+铅笔杆	qian bi gan	1
+铅笔线	qian bi xian	1
+铅笔绘图	qian bi hui tu	1
+铅笔绘图顺序	qian bi hui tu shun xu	1
+铅笔记号	qian bi ji hao	1
+铆钉扣距	mao ding kou ju	1
+铆钉符号	mao ding fu hao	1
+铸件图	zhu jian tu	1
+铸造图	zhu zao tu	1
+铸铁接头	zhu tie jie tou	1
+锁紧螺帽	suo jin luo mao	1
+锐曲线	rui qu xian	1
+锤头圆端	chui tou yuan duan	1
+锥体尺寸注法	zhui ti chi cun zhu fa	1
+锥坑孔	zhui keng kong	1
+锥度方向	zhui du fang xiang	1
+锥度标注	zhui du biao zhu	1
+锥形投影	zhui xing tou ying	1
+锥形铅笔尖	zhui xing qian bi jian	1
+锥曲面	zhui qu mian	1
+锯齿形螺纹	ju chi xing luo wen	1
+锻造图	duan zao tu	1
+镀锌铁板	du xin tie ban	1
+长方形纸	chang fang xing zhi	1
+长的短划	chang de duan hua	1
+长短幅内摆线	chang duan fu nei bai xian	1
+门窗表	men chuang biao	1
+闪光熔接	shan guang rong jie	1
+闭合接触器	bi he jie chu qi	1
+闭合环	bi he huan	1
+间断螺纹	jian duan luo wen	1
+间歇河流	jian xie he liu	1
+间隔熔接	jian ge rong jie	1
+闸流晶体管	zha liu jing ti guan	1
+防松螺帽	fang song luo mao	1
+防松螺栓	fang song luo shuan	1
+防松设备	fang song she bei	1
+防松铆钉螺栓	fang song mao ding luo shuan	1
+阴影法	yin ying fa	1
+阴影画	yin ying hua	1
+阴暗效果	yin an xiao guo	1
+阴界线	yin jie xian	1
+阴线区域	yin xian qu yu	1
+阴面粗线	yin mian cu xian	1
+阶梯线	jie ti xian	1
+阿基米德曲线	a ji mi de qu xian	1
+阿基米德蜗线	a ji mi de wo xian	1
+附加表	fu jia biao	1
+附录表	fu lu biao	1
+附箭头的线	fu jian tou de xian	1
+限界量规	xian jie liang gui	1
+除另有规定外	chu ling you gui ding wai	1
+除另有说明外	chu ling you shuo ming wai	1
+隐蔽外形线	yin bi wai xing xian	1
+隐蔽形体	yin bi xing ti	1
+隐蔽线	yin bi xian	1
+隐蔽细部	yin bi xi bu	1
+隐蔽部分	yin bi bu fen	1
+隔间墙	ge jian qiang	1
+隘椭圆	ai tuo yuan	1
+零件图号	ling jian tu hao	1
+零件编号法	ling jian bian hao fa	1
+零件蓝图	ling jian lan tu	1
+零件装配集合图	ling jian zhuang pei ji he tu	1
+零位坐标	ling wei zuo biao	1
+零裕度	ling yu du	1
+非几何曲线	fei ji he qu xian	1
+非功能尺寸	fei gong neng chi cun	1
+非加工面	fei jia gong mian	1
+非加工面尺寸	fei jia gong mian chi cun	1
+非同平面线	fei tong ping mian xian	1
+非圆弧曲线	fei yuan hu qu xian	1
+非垂直线	fei chui zhi xian	1
+非对称形体	fei dui chen xing ti	1
+非平行线	fei ping xing xian	1
+非接触面	fei jie chu mian	1
+非相交线	fei xiang jiao xian	1
+非等角线	fei deng jiao xian	1
+非透视立体表示法	fei tou shi li ti biao shi fa	1
+非金属管	fei jin shu guan	1
+面的交线	mian di jiao xian	1
+面的分类	mian di fen lei	1
+面的极限	mian di ji xian	1
+面的极限线	mian di ji xian xian	1
+面的边	mian di bian	1
+面积条图	mian ji tiao tu	1
+面至面	mian zhi mian	1
+鞍形键	an xing jian	1
+鞍形面	an xing mian	1
+顶心轴	ding xin zhou	1
+顺光标	shun guang biao	1
+顺序字母	shun xu zi mu	1
+颜色冲淡	yan se chong dan	1
+颜色铅笔	yan se qian bi	1
+风争形	feng zheng xing	1
+风压负荷	feng ya fu he	1
+飞机接线图	fei ji jie xian tu	1
+飞檐与屋面斜度	fei yan yu wu mian xie du	1
+首次衍生元线	shou ci yan sheng yuan xian	1
+马口铁皮	ma kou tie pi	1
+马尼拉硬纸板	ma ni la ying zhi ban	1
+驻场工程师	zhu chang gong cheng shi	1
+高度方向	gao du fang xiang	1
+高级绘图纸	gao ji hui tu zhi	1
+鱼眼坑	yu yan keng	1
+鱼眼孔	yu yan kong	1
+鳄齿连接器	e chi lian jie qi	1
+鸭嘴笔叶片	ya zui bi ye pian	1
+鸭嘴笔尖	ya zui bi jian	1
+鸭嘴笔杆	ya zui bi gan	1
+黑体数字	hei ti shu zi	1
+黑白复印	hei bai fu yin	1
+黑白晒图	hei bai shai tu	1
+黑线图	hei xian tu	1
+黑色发蓝	hei se fa lan	1
+鼠笼型电动机	shu long xing dian dong ji	1
+齿冠图	chi guan tu	1
+齿冠线	chi guan xian	1
+齿冠距离	chi guan ju li	1
+齿底面	chi di mian	1
+齿廓表	chi kuo biao	1
+齿形近似画法	chi xing jin si hua fa	1
+齿迹方向	chi ji fang xiang	1

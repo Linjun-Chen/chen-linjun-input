@@ -1,0 +1,108 @@
+# Rime dictionary
+# 國家教育研究院 / National Academy for Educational Research, 2015. 國家教育研究院-兩岸對照名詞-物理學學術名詞.
+# https://data.gov.tw/dataset/15274
+# Source data available under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input adapted the Mainland Chinese headwords as Pinyin entries.
+---
+name: suishen_expansion_science_physics
+version: "2026-12-06"
+sort: by_weight
+columns: [text, code, weight]
+...
+不确定原理	bu que ding yuan li	1
+临界态	lin jie tai	1
+伽利略变换	jia li lve bian huan	1
+体膨胀系数	ti peng zhang xi shu	1
+保守力	bao shou li	1
+偶合电路	ou he dian lu	1
+光学录声	guang xue lu sheng	1
+光敏电阻器	guang min dian zu qi	1
+光的吸收	guang de xi shou	1
+光的多普勒效应	guang de duo pu le xiao ying	1
+光路可逆性	guang lu ke ni xing	1
+共振态	gong zhen tai	1
+内光电效应	nei guang dian xiao ying	1
+减反射膜	jian fan she mo	1
+分子间力	fen zi jian li	1
+劳埃德镜	lao ai de jing	1
+半波损失	ban bo sun shi	1
+厚透镜	hou tou jing	1
+原子磁矩	yuan zi ci ju	1
+双耳定位	shuang er ding wei	1
+反应截面	fan ying jie mian	1
+反应能	fan ying neng	1
+变频空调器	bian pin kong tiao qi	1
+同位旋	tong wei xuan	1
+同步轨道通信卫星	tong bu gui dao tong xin wei xing	1
+哥白尼体系	ge bai ni ti xi	1
+地球静止卫星轨道	di qiu jing zhi wei xing gui dao	1
+坡印廷矢量	po yin ting shi liang	1
+基尔霍夫方程组	ji er huo fu fang cheng zu	1
+增殖堆	zeng zhi dui	1
+夫琅禾费衍射	fu lang he fei yan she	1
+夸克模型	kua ke mo xing	1
+奇异粒子	qi yi li zi	1
+安培环路定理	an pei huan lu ding li	1
+完全弹性碰撞	wan quan tan xing peng zhuang	1
+完全非弹性碰撞	wan quan fei tan xing peng zhuang	1
+定常流动	ding chang liu dong	1
+平行轴定理	ping xing zhou ding li	1
+引力质量	yin li zhi liang	1
+微波中继通信	wei bo zhong ji tong xin	1
+惯性参考系	guan xing can kao xi	1
+惯性离心力	guan xing li xin li	1
+抗磁质	kang ci zhi	1
+接触电势差	jie chu dian shi cha	1
+放射性年代测定	fang she xing nian dai ce ding	1
+放射性示踪法	fang she xing shi zong fa	1
+旋涡场	xuan wo chang	1
+星型接法	xing xing jie fa	1
+普适气体常量	pu shi qi ti chang liang	1
+晶体管放大器	jing ti guan fang da qi	1
+有效电阻	you xiao dian zu	1
+本征半导体	ben zheng ban dao ti	1
+杂质半导体	za zhi ban dao ti	1
+正比计数器	zheng bi ji shu qi	1
+气体动理论	qi ti dong li lun	1
+气体激光器	qi ti ji guang qi	1
+法拉第电磁感应定律	fa la di dian ci gan ying ding lv	1
+法拉第电解定律	fa la di dian jie ding lv	1
+涡旋电场	wo xuan dian chang	1
+液体激光器	ye ti ji guang qi	1
+液滴模型	ye di mo xing	1
+温差电效应	wen cha dian xiao ying	1
+滚动摩擦因数	gun dong mo ca yin shu	1
+激光放大器	ji guang fang da qi	1
+玻耳兹曼常量	bo er zi man chang liang	1
+理想流体	li xiang liu ti	1
+电位移	dian wei yi	1
+电势梯度	dian shi ti du	1
+电磁体	dian ci ti	1
+电磁阻尼	dian ci zu ni	1
+电通量	dian tong liang	1
+直线电动机	zhi xian dian dong ji	1
+真空规	zhen kong gui	1
+硬磁材料	ying ci cai liao	1
+磁流体发电机	ci liu ti fa dian ji	1
+磁纪录	ci ji lu	1
+磁聚焦	ci ju jiao	1
+磁能密度	ci neng mi du	1
+自由振动	zi you zhen dong	1
+莱顿瓶	lai dun ping	1
+菲涅耳双镜	fei nie er shuang jing	1
+表面张力系数	biao mian zhang li xi shu	1
+角动量守恒定律	jiao dong liang shou heng ding lv	1
+质能关系	zhi neng guan xi	1
+过冷液体	guo leng ye ti	1
+过热液体	guo re ye ti	1
+迈克耳孙干涉仪	mai ke er sun gan she yi	1
+运流电流	yun liu dian liu	1
+连续性方程	lian xu xing fang cheng	1
+铁磁质	tie ci zhi	1
+闪烁计数器	shan shuo ji shu qi	1
+集体模型	ji ti mo xing	1
+非保守力	fei bao shou li	1
+非晶态固体	fei jing tai gu ti	1
+顺磁质	shun ci zhi	1
+频闪摄影	pin shan she ying	1
+麦克斯韦速度分布	mai ke si wei su du fen bu	1

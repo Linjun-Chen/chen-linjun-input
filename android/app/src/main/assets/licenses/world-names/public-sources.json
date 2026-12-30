@@ -1,0 +1,62 @@
+{
+  "admin1CodesASCII.txt": {
+    "url": "https://download.geonames.org/export/dump/admin1CodesASCII.txt",
+    "source_date": "Fri, 25 Dec 2026 02:48:59 GMT",
+    "size": 149456,
+    "sha256": "f8f097f17c62ce2d751a235be3cae5ca5d099c5794d8eab3afb0385f08f05813"
+  },
+  "airports.csv": {
+    "url": "https://ourairports.com/data/airports.csv",
+    "source_date": "Fri, 25 Dec 2026 02:54:05 GMT",
+    "size": 12793195,
+    "sha256": "6580b6598505f8965c96f48dd2409a5891d18250860ab2b519ca6466d7b2dc5b"
+  },
+  "alternateNamesV2.zip": {
+    "url": "https://download.geonames.org/export/dump/alternateNamesV2.zip",
+    "source_date": "Fri, 25 Dec 2026 02:54:05 GMT",
+    "size": 205240403,
+    "sha256": "2625723b3948030f1aba05bbf5af1ec7135a8f0ed4f4f42db271a7bcba7cdd90"
+  },
+  "cities500.zip": {
+    "url": "https://download.geonames.org/export/dump/cities500.zip",
+    "source_date": "Fri, 25 Dec 2026 02:48:59 GMT",
+    "size": 13969539,
+    "sha256": "1c249916bb3d42258bf80d03ac6812a7727e0666e58f1260403fa36c5df6d0b7"
+  },
+  "countries-en.json": {
+    "url": "https://raw.githubusercontent.com/umpirsky/country-list/master/data/en/country.json",
+    "source_date": "",
+    "size": 4452,
+    "sha256": "4d10fa1423cc6119e3caf1d53e7f51182e0d3a6caad074f3385aafcf1ffb47a5"
+  },
+  "countries-zh.json": {
+    "url": "https://raw.githubusercontent.com/umpirsky/country-list/master/data/zh_CN/country.json",
+    "source_date": "",
+    "size": 7747,
+    "sha256": "5cfc725c172ceb89bbdef50eda5986c299c228d7d7713c7720de1b7505688ca1"
+  },
+  "countryInfo.txt": {
+    "url": "https://download.geonames.org/export/dump/countryInfo.txt",
+    "source_date": "Fri, 25 Dec 2026 02:54:23 GMT",
+    "size": 32112,
+    "sha256": "79f8f59ea01cbb40438bf1856dd6c2ff201f03f8fc72d0530b2646aaf603ef04"
+  },
+  "necities.geojson": {
+    "url": "https://raw.githubusercontent.com/nvkelso/natural-earth-vector/master/geojson/ne_10m_populated_places.geojson",
+    "source_date": "",
+    "size": 19359003,
+    "sha256": "9b8e3de09048ef00dfc70357dbb9fa324493f214b5e0ae4daf1aa79a8d10116b"
+  },
+  "nsi-info.json": {
+    "url": "https://registry.npmjs.org/name-suggestion-index/latest",
+    "source_date": "",
+    "size": 6730,
+    "sha256": "0039aa4539d96f126ca22c2d921456cd382e419de117dcee283679e96cffb50d"
+  },
+  "readme.txt": {
+    "url": "https://download.geonames.org/export/dump/readme.txt",
+    "source_date": "Fri, 25 Dec 2026 02:39:42 GMT",
+    "size": 8843,
+    "sha256": "b1957379b6c1242c700c98ac9a8aa0a09f56c3c0a50ee72175527005f48ef2c5"
+  }
+}

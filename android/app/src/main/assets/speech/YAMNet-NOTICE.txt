@@ -1,0 +1,10 @@
+Short-clip speech check · voice-start.onnx
+Copyright Google LLC. YAMNet is licensed under the Apache License, Version 2.0.
+The accompanying YAMNet-LICENSE.txt contains a copy.
+https://github.com/tensorflow/models/tree/master/research/audioset/yamnet
+Original model google/yamnet v1, exported to ONNX by mydubber-org
+https://huggingface.co/mydubber-org/yamnet-onnx/tree/fc1697c7001385c7aead5a7411cf0474a4812a5d
+Original ONNX SHA-256 844ee869ca5426d12c6aa1876280c40099487bda74827da1ccbeeaffbe7143dd
+Modified in 随身输入. Fixed 15,600-sample mono patch, retained first 46 output classes only, removed extra outputs, compressed FFT constants to float16 and quantized selected weights to signed 8-bit per channel.
+Modified SHA-256 9b4a0a74b1bfc849ba9364825e2a8f01965a5f2fd14a2df6569451d78653756a
+Class indices from Google's AudioSet ontology, https://research.google.com/audioset/ontology/ under Creative Commons Attribution 4.0, https://creativecommons.org/licenses/by/4.0/. Only a subset is used.

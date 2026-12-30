@@ -1,0 +1,1039 @@
+# LibreMath (CC BY 4.0) adapted for Suishen Input
+# https://libremath.cn/license/
+# Original pages are listed by entry in licenses/suishen-dictionary/libremath-sources.json
+---
+name: suishen_libremath
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+阿波罗尼斯圆	a bo luo ni si yuan	1
+按比分配	an bi fen pei	1
+按比分配问题	an bi fen pei wen ti	1
+按比例放大	an bi li fang da	1
+八字模型	ba zi mo xing	1
+百分数的互化	bai fen shu de hu hua	1
+百分数的意义	bai fen shu de yi yi	1
+百分数化分数	bai fen shu hua fen shu	1
+百分数化小数	bai fen shu hua xiao shu	1
+百分数应用	bai fen shu ying yong	1
+百分数应用题	bai fen shu ying yong ti	1
+百分数折扣与利息公式	bai fen shu zhe kou yu li xi gong shi	1
+百数表	bai shu biao	1
+半角旋转模型	ban jiao xuan zhuan mo xing	1
+半径与直径	ban jing yu zhi jing	1
+半圆的周长	ban yuan de zhou chang	1
+半圆与扇形	ban yuan yu shan xing	1
+倍的认识	bei de ren shi	1
+倍角模型	bei jiao mo xing	1
+倍角三角形	bei jiao san jiao xing	1
+本息问题	ben xi wen ti	1
+比的意义	bi de yi yi	1
+比多比少问题	bi duo bi shao wen ti	1
+比多问题	bi duo wen ti	1
+比较多少	bi jiao duo shao	1
+比较数的大小	bi jiao shu de da xiao	1
+比较有理数的大小	bi jiao you li shu de da xiao	1
+逼近思想	bi jin si xiang	1
+比例的基本性质	bi li de ji ben xing zhi	1
+比例的性质	bi li de xing zhi	1
+比例分配问题	bi li fen pei wen ti	1
+比例基本性质	bi li ji ben xing zhi	1
+比少问题	bi shao wen ti	1
+笔算加法	bi suan jia fa	1
+笔算减法	bi suan jian fa	1
+边边边判定	bian bian bian pan ding	1
+边角边判定	bian jiao bian pan ding	1
+标准差公式	biao zhun cha gong shi	1
+不等式的性质	bu deng shi de xing zhi	1
+不等式思想	bu deng shi si xiang	1
+不等式性质	bu deng shi xing zhi	1
+不等式组方案设计	bu deng shi zu fang an she ji	1
+不等式组应用题	bu deng shi zu ying yong ti	1
+不规则图形的面积	bu gui ze tu xing de mian ji	1
+不空不满问题	bu kong bu man wen ti	1
+不同函数增长的差异	bu tong han shu zeng zhang de cha yi	1
+测高问题	ce gao wen ti	1
+拆十法	chai shi fa	1
+长度单位的换算	chang du dan wei de huan suan	1
+长度单位换算	chang du dan wei huan suan	1
+长度单位厘米米	chang du dan wei li mi mi	1
+长方形和正方形的面积	chang fang xing he zheng fang xing de mian ji	1
+长方形面积公式	chang fang xing mian ji gong shi	1
+长方形一半模型	chang fang xing yi ban mo xing	1
+长方形周长	chang fang xing zhou chang	1
+常见百分率	chang jian bai fen lv	1
+常见的数量关系	chang jian de shu liang guan xi	1
+常量与变量	chang liang yu bian liang	1
+常用单位换算表	chang yong dan wei huan suan biao	1
+常用导数公式	chang yong dao shu gong shi	1
+超几何分布期望	chao ji he fen bu qi wang	1
+成对数据的统计相关性	cheng dui shu ju de tong ji xiang guan xing	1
+乘法的意义	cheng fa de yi yi	1
+乘法估算	cheng fa gu suan	1
+乘法模型	cheng fa mo xing	1
+乘法引入	cheng fa yin ru	1
+乘法运算定律	cheng fa yun suan ding lv	1
+乘数与积	cheng shu yu ji	1
+成中心对称	cheng zhong xin dui chen	1
+抽屉问题	chou ti wen ti	1
+除法的意义	chu fa de yi yi	1
+除法法则	chu fa fa ze	1
+除法商的变化规律	chu fa shang de bian hua gui lv	1
+出入相补	chu ru xiang bu	1
+除数是小数的除法	chu shu shi xiao shu de chu fa	1
+除数是一位数的除法	chu shu shi yi wei shu de chu fa	1
+储蓄问题	chu xu wen ti	1
+除以一个分数	chu yi yi ge fen shu	1
+传播问题	chuan bo wen ti	1
+垂径定理	chui jing ding li	1
+垂径定理及其推论	chui jing ding li ji qi tui lun	1
+垂径定理模型	chui jing ding li mo xing	1
+垂线的画法	chui xian de hua fa	1
+垂线段的长度	chui xian duan de chang du	1
+垂线段性质	chui xian duan xing zhi	1
+垂线段最短	chui xian duan zui duan	1
+垂线段最短公理	chui xian duan zui duan gong li	1
+垂直半径判定切线	chui zhi ban jing pan ding qie xian	1
+垂直平分线的判定	chui zhi ping fen xian de pan ding	1
+瓷砖问题	ci zhuan wen ti	1
+从不同方向观察	cong bu tong fang xiang guan cha	1
+从圆外一点引两条切线	cong yuan wai yi dian yin liang tiao qie xian	1
+存款问题	cun kuan wen ti	1
+存在量词命题	cun zai liang ci ming ti	1
+错车问题	cuo che wen ti	1
+大数的认识	da shu de ren shi	1
+打折销售问题	da zhe xiao shou wen ti	1
+单调性与导数	dan diao xing yu dao shu	1
+单式条形统计图	dan shi tiao xing tong ji tu	1
+单式折线统计图	dan shi zhe xian tong ji tu	1
+导数的概念及其意义	dao shu de gai nian ji qi yi yi	1
+倒数的认识	dao shu de ren shi	1
+导数判断单调性	dao shu pan duan dan diao xing	1
+导数切线公式	dao shu qie xian gong shi	1
+导数求极值	dao shu qiu ji zhi	1
+导数求最值模型	dao shu qiu zui zhi mo xing	1
+导数与函数的单调性	dao shu yu han shu de dan diao xing	1
+导数运算法则	dao shu yun suan fa ze	1
+等比数列求和	deng bi shu lie qiu he	1
+等比数列求和公式	deng bi shu lie qiu he gong shi	1
+等比数列求和应用	deng bi shu lie qiu he ying yong	1
+等比数列实际问题	deng bi shu lie shi ji wen ti	1
+等比数列通项	deng bi shu lie tong xiang	1
+等比数列通项公式	deng bi shu lie tong xiang gong shi	1
+等比数列应用	deng bi shu lie ying yong	1
+等比性质	deng bi xing zhi	1
+等边对等角	deng bian dui deng jiao	1
+等边三角形性质	deng bian san jiao xing xing zhi	1
+等差数列求和	deng cha shu lie qiu he	1
+等差数列求和公式	deng cha shu lie qiu he gong shi	1
+等差数列求和应用	deng cha shu lie qiu he ying yong	1
+等差数列实际问题	deng cha shu lie shi ji wen ti	1
+等差数列通项	deng cha shu lie tong xiang	1
+等差数列通项公式	deng cha shu lie tong xiang gong shi	1
+等差数列应用	deng cha shu lie ying yong	1
+等对等定理	deng dui deng ding li	1
+等分线段定理	deng fen xian duan ding li	1
+等高模型	deng gao mo xing	1
+等积变形	deng ji bian xing	1
+等可能事件概率	deng ke neng shi jian gai lv	1
+等腰梯形的性质与判定	deng yao ti xing de xing zhi yu pan ding	1
+等腰梯形判定	deng yao ti xing pan ding	1
+点到直线的距离	dian dao zhi xian de ju li	1
+点到直线的距离公式	dian dao zhi xian de ju li gong shi	1
+点到直线的距离怎么求	dian dao zhi xian de ju li zen me qiu	1
+点线距离公式	dian xian ju li gong shi	1
+点线面体	dian xian mian ti	1
+点斜式方程	dian xie shi fang cheng	1
+点与圆的位置关系	dian yu yuan de wei zhi guan xi	1
+点圆位置	dian yuan wei zhi	1
+点在圆内	dian zai yuan nei	1
+点在圆上	dian zai yuan shang	1
+点在圆外	dian zai yuan wai	1
+调运问题	diao yun wen ti	1
+顶点坐标公式	ding dian zuo biao gong shi	1
+独立性检验模型	du li xing jian yan mo xing	1
+对顶角定理	dui ding jiao ding li	1
+对顶角相等	dui ding jiao xiang deng	1
+对顶三角形模型	dui ding san jiao xing mo xing	1
+对角互补	dui jiao hu bu	1
+对角互补判定	dui jiao hu bu pan ding	1
+对立事件与互斥事件	dui li shi jian yu hu chi shi jian	1
+对数的运算法则	dui shu de yun suan fa ze	1
+对数函数图象与性质	dui shu han shu tu xiang yu xing zhi	1
+对数运算	dui shu yun suan	1
+对数运算公式	dui shu yun suan gong shi	1
+多边形的面积公式	duo bian xing de mian ji gong shi	1
+多边形内角和	duo bian xing nei jiao he	1
+多边形内角和定理	duo bian xing nei jiao he ding li	1
+多拐点折线	duo guai dian zhe xian	1
+多项式乘法	duo xiang shi cheng fa	1
+二倍角模型	er bei jiao mo xing	1
+二次方程根的判别式	er ci fang cheng gen de pan bie shi	1
+二次根式的性质	er ci gen shi de xing zhi	1
+二次根式定义	er ci gen shi ding yi	1
+二次根式性质	er ci gen shi xing zhi	1
+二次根式运算	er ci gen shi yun suan	1
+二次根式运算性质	er ci gen shi yun suan xing zhi	1
+二次函数的图象	er ci han shu de tu xiang	1
+二次函数的性质	er ci han shu de xing zhi	1
+二次函数顶点式	er ci han shu ding dian shi	1
+二次函数一般式	er ci han shu yi ban shi	1
+二次函数应用模型	er ci han shu ying yong mo xing	1
+二次函数与利润最大化	er ci han shu yu li run zui da hua	1
+二次函数最值	er ci han shu zui zhi	1
+二次函数最值应用	er ci han shu zui zhi ying yong	1
+二等分点	er deng fen dian	1
+二年级上册易错	er nian ji shang ce yi cuo	1
+二年级数学易错清单	er nian ji shu xue yi cuo qing dan	1
+二年级下册易错	er nian ji xia ce yi cuo	1
+二年级易错题	er nian ji yi cuo ti	1
+二项分布期望	er xiang fen bu qi wang	1
+二元一次方程组的应用	er yuan yi ci fang cheng zu de ying yong	1
+反比例关系	fan bi li guan xi	1
+反比例关系式	fan bi li guan xi shi	1
+反比例函数的实际应用	fan bi li han shu de shi ji ying yong	1
+反比例函数的图象	fan bi li han shu de tu xiang	1
+反比例函数的性质	fan bi li han shu de xing zhi	1
+反比例函数的应用	fan bi li han shu de ying yong	1
+反比例函数实际问题	fan bi li han shu shi ji wen ti	1
+反比例函数图象与性质	fan bi li han shu tu xiang yu xing zhi	1
+反比例函数应用	fan bi li han shu ying yong	1
+反比例问题	fan bi li wen ti	1
+反证法及其应用	fan zheng fa ji qi ying yong	1
+方案问题	fang an wen ti	1
+方案选择问题	fang an xuan ze wen ti	1
+方差的非负性	fang cha de fei fu xing	1
+方差公式	fang cha gong shi	1
+方差问题	fang cha wen ti	1
+方差应用	fang cha ying yong	1
+方差与标准差公式	fang cha yu biao zhun cha gong shi	1
+方程的意义	fang cheng de yi yi	1
+方程思想	fang cheng si xiang	1
+方格纸定位	fang ge zhi ding wei	1
+方向距离定位	fang xiang ju li ding wei	1
+方向与位置	fang xiang yu wei zhi	1
+方阵问题	fang zhen wen ti	1
+费马点	fei ma dian	1
+分步乘法计数原理	fen bu cheng fa ji shu yuan li	1
+分布列	fen bu lie	1
+分类加法计数原理	fen lei jia fa ji shu yuan li	1
+分类思想	fen lei si xiang	1
+分类讨论法	fen lei tao lun fa	1
+分类讨论思想	fen lei tao lun si xiang	1
+分式乘除	fen shi cheng chu	1
+分式定义	fen shi ding yi	1
+分式方程工程问题	fen shi fang cheng gong cheng wen ti	1
+分式方程解法	fen shi fang cheng jie fa	1
+分式方程行程问题	fen shi fang cheng xing cheng wen ti	1
+分式方程应用	fen shi fang cheng ying yong	1
+分式方程应用题	fen shi fang cheng ying yong ti	1
+分式加减	fen shi jia jian	1
+分式有意义条件	fen shi you yi yi tiao jian	1
+分数乘除法解决问题	fen shu cheng chu fa jie jue wen ti	1
+分数除以分数	fen shu chu yi fen shu	1
+分数的初步认识	fen shu de chu bu ren shi	1
+分数的定义	fen shu de ding yi	1
+分数的意义和性质	fen shu de yi yi he xing zhi	1
+分数化小数	fen shu hua xiao shu	1
+分数混合运算	fen shu hun he yun suan	1
+分数混合运算顺序	fen shu hun he yun suan shun xu	1
+分数基本性质	fen shu ji ben xing zhi	1
+分数加法简便计算	fen shu jia fa jian bian ji suan	1
+分数加减法	fen shu jia jian fa	1
+分数加减混合	fen shu jia jian hun he	1
+分数加减混合运算	fen shu jia jian hun he yun suan	1
+分数简便计算	fen shu jian bian ji suan	1
+分数四则混合运算	fen shu si ze hun he yun suan	1
+分数四则运算法则	fen shu si ze yun suan fa ze	1
+分数应用题	fen shu ying yong ti	1
+分数运算法则	fen shu yun suan fa ze	1
+分数指数幂运算	fen shu zhi shu mi yun suan	1
+分田模型	fen tian mo xing	1
+分析条形统计图	fen xi tiao xing tong ji tu	1
+封闭图形植树	feng bi tu xing zhi shu	1
+风筝模型	feng zheng mo xing	1
+复式条形统计图	fu shi tiao xing tong ji tu	1
+复式折线统计图	fu shi zhe xian tong ji tu	1
+复式折线图	fu shi zhe xian tu	1
+复数的概念与运算	fu shu de gai nian yu yun suan	1
+复数的几何意义	fu shu de ji he yi yi	1
+复数的三角形式	fu shu de san jiao xing shi	1
+负数的意义	fu shu de yi yi	1
+复数运算公式速查	fu shu yun suan gong shi su cha	1
+复数运算速查	fu shu yun suan su cha	1
+辅助角公式	fu zhu jiao gong shi	1
+辅助角公式推导	fu zhu jiao gong shi tui dao	1
+辅助圆模型	fu zhu yuan mo xing	1
+概率初步	gai lv chu bu	1
+概率公式	gai lv gong shi	1
+概率统计思想	gai lv tong ji si xiang	1
+割补法	ge bu fa	1
+割补平移	ge bu ping yi	1
+鸽巢问题	ge chao wen ti	1
+鸽巢问题与抽屉原理	ge chao wen ti yu chou ti yuan li	1
+格点多边形面积	ge dian duo bian xing mian ji	1
+割线定理	ge xian ding li	1
+根的判别式	gen de pan bie shi	1
+根据三视图还原几何体	gen ju san shi tu huan yuan ji he ti	1
+根据视图摆几何体	gen ju shi tu bai ji he ti	1
+根式运算	gen shi yun suan	1
+更比性质	geng bi xing zhi	1
+工程合作问题	gong cheng he zuo wen ti	1
+共点旋转相似	gong dian xuan zhuan xiang si	1
+共顶点等腰模型	gong ding dian deng yao mo xing	1
+共顶点双直角模型	gong ding dian shuang zhi jiao mo xing	1
+共顶点旋转模型	gong ding dian xuan zhuan mo xing	1
+共高模型	gong gao mo xing	1
+公共点个数	gong gong dian ge shu	1
+拱桥问题	gong qiao wen ti	1
+弓形面积	gong xing mian ji	1
+公因数与公倍数	gong yin shu yu gong bei shu	1
+共圆模型	gong yuan mo xing	1
+共圆判定	gong yuan pan ding	1
+共圆四边形判定	gong yuan si bian xing pan ding	1
+勾股逆定理	gou gu ni ding li	1
+勾股圆方图	gou gu yuan fang tu	1
+购物找零	gou wu zhao ling	1
+构造法	gou zao fa	1
+构造思想	gou zao si xiang	1
+构造性思想	gou zao xing si xiang	1
+估算面积	gu suan mian ji	1
+瓜豆原理	gua dou yuan li	1
+关于原点对称	guan yu yuan dian dui chen	1
+关于中心对称的性质	guan yu zhong xin dui chen de xing zhi	1
+归纳法证明	gui na fa zheng ming	1
+归纳思想	gui na si xiang	1
+归一法	gui yi fa	1
+归一问题	gui yi wen ti	1
+归总问题	gui zong wen ti	1
+过直线上一点画垂线	guo zhi xian shang yi dian hua chui xian	1
+过直线外一点画垂线	guo zhi xian wai yi dian hua chui xian	1
+海伦公式	hai lun gong shi	1
+函数的概念与性质	han shu de gai nian yu xing zhi	1
+函数的零点与方程的根	han shu de ling dian yu fang cheng de gen	1
+函数的应用	han shu de ying yong	1
+函数观点看方程	han shu guan dian kan fang cheng	1
+函数奇偶性	han shu ji ou xing	1
+函数零点	han shu ling dian	1
+函数模型及其应用	han shu mo xing ji qi ying yong	1
+函数思想	han shu si xiang	1
+函数图象	han shu tu xiang	1
+函数最值	han shu zui zhi	1
+行列定位	hang lie ding wei	1
+和差倍问题	he cha bei wen ti	1
+和差问题	he cha wen ti	1
+合一变形	he yi bian xing	1
+胡不归问题	hu bu gui wen ti	1
+弧长公式	hu chang gong shi	1
+弧长与扇形面积公式	hu chang yu shan xing mian ji gong shi	1
+互斥事件与对立事件	hu chi shi jian yu dui li shi jian	1
+互斥与对立	hu chi yu dui li	1
+蝴蝶定理	hu die ding li	1
+蝴蝶模型	hu die mo xing	1
+蝴蝶相似模型	hu die xiang si mo xing	1
+弧弦圆心角关系	hu xian yuan xin jiao guan xi	1
+互相平行与互相垂直	hu xiang ping xing yu hu xiang chui zhi	1
+花瓣模型	hua ban mo xing	1
+花瓣四圆	hua ban si yuan	1
+画垂线	hua chui xian	1
+化归思想	hua gui si xiang	1
+化归与转化	hua gui yu zhuan hua	1
+画函数图象	hua han shu tu xiang	1
+化简比	hua jian bi	1
+换底公式速查	huan di gong shi su cha	1
+环形相遇	huan xing xiang yu	1
+环形植树	huan xing zhi shu	1
+环形追及	huan xing zhui ji	1
+换元思想	huan yuan si xiang	1
+还原问题	huan yuan wen ti	1
+回归方程模型	hui gui fang cheng mo xing	1
+回归分析与独立性检验	hui gui fen xi yu du li xing jian yan	1
+绘制路线图	hui zhi lu xian tu	1
+绘制条形统计图	hui zhi tiao xing tong ji tu	1
+混合加减	hun he jia jian	1
+火车过桥	huo che guo qiao	1
+火车过隧道	huo che guo sui dao	1
+基本不等式公式	ji ben bu deng shi gong shi	1
+基本作图	ji ben zuo tu	1
+集合定义	ji he ding yi	1
+集合计数	ji he ji shu	1
+几何直观	ji he zhi guan	1
+计算工具的认识	ji suan gong ju de ren shi	1
+计算器探索	ji suan qi tan suo	1
+计算顺序	ji suan shun xu	1
+鸡兔同笼模型	ji tu tong long mo xing	1
+积为定值	ji wei ding zhi	1
+极限思想	ji xian si xiang	1
+极值判定方法	ji zhi pan ding fang fa	1
+极值与导数	ji zhi yu dao shu	1
+极值最值模型	ji zhi zui zhi mo xing	1
+极坐标思想	ji zuo biao si xiang	1
+加法模型	jia fa mo xing	1
+加法运算定律	jia fa yun suan ding lv	1
+加减混合	jia jian hun he	1
+加减混合运算	jia jian hun he yun suan	1
+加减两步计算	jia jian liang bu ji suan	1
+加权平均数公式	jia quan ping jun shu gong shi	1
+加权平均数问题	jia quan ping jun shu wen ti	1
+加权最短路径	jia quan zui duan lu jing	1
+假设法解题	jia she fa jie ti	1
+假设法解题策略	jia she fa jie ti ce lve	1
+假设法模型	jia she fa mo xing	1
+加整十数	jia zheng shi shu	1
+煎饼问题	jian bing wen ti	1
+检查加减法	jian cha jia jian fa	1
+简单统计表	jian dan tong ji biao	1
+减法法则	jian fa fa ze	1
+间隔问题	jian ge wen ti	1
+检验增根	jian yan zeng gen	1
+减整十数	jian zheng shi shu	1
+降低百分之几	jiang di bai fen zhi ji	1
+角度制	jiao du zhi	1
+角平分线的性质	jiao ping fen xian de xing zhi	1
+角平分线分对边成比例	jiao ping fen xian fen dui bian cheng bi li	1
+角平分线辅助线	jiao ping fen xian fu zhu xian	1
+角平分线模型	jiao ping fen xian mo xing	1
+角平分线性质定理	jiao ping fen xian xing zhi ding li	1
+截长补短法	jie chang bu duan fa	1
+截距式方程	jie ju shi fang cheng	1
+解三角形公式集	jie san jiao xing gong shi ji	1
+阶梯计费问题	jie ti ji fei wen ti	1
+阶梯水价问题	jie ti shui jia wen ti	1
+近似根	jin si gen	1
+进位加法	jin wei jia fa	1
+经验回归方程	jing yan hui gui fang cheng	1
+锯齿模型	ju chi mo xing	1
+举反例	ju fan li	1
+锯木头问题	ju mu tou wen ti	1
+矩形的性质	ju xing de xing zhi	1
+矩形的性质与判定	ju xing de xing zhi yu pan ding	1
+矩形判定	ju xing pan ding	1
+矩形一半模型	ju xing yi ban mo xing	1
+绝对值定义	jue dui zhi ding yi	1
+卡方检验模型	ka fang jian yan mo xing	1
+可能性的大小	ke neng xing de da xiao	1
+柯西不等式分式形态	ke xi bu deng shi fen shi xing tai	1
+柯西不等式公式	ke xi bu deng shi gong shi	1
+空间点线面位置关系	kong jian dian xian mian wei zhi guan xi	1
+空间几何体	kong jian ji he ti	1
+空间向量与立体几何	kong jian xiang liang yu li ti ji he	1
+空间向量运算	kong jian xiang liang yun suan	1
+拉窗帘模型	la chuang lian mo xing	1
+拉手相似模型	la shou xiang si mo xing	1
+烙饼策略	lao bing ce lve	1
+烙饼问题	lao bing wen ti	1
+棱柱棱锥	leng zhu leng zhui	1
+立方根的概念与性质	li fang gen de gai nian yu xing zhi	1
+立方根定义	li fang gen ding yi	1
+利润最大问题	li run zui da wen ti	1
+立体几何初步	li ti ji he chu bu	1
+立体几何向量法	li ti ji he xiang liang fa	1
+利息公式	li xi gong shi	1
+利用相似测高	li yong xiang si ce gao	1
+两边之和大于第三边	liang bian zhi he da yu di san bian	1
+两步混合运算	liang bu hun he yun suan	1
+量词的否定	liang ci de fou ding	1
+两点间距离公式	liang dian jian ju li gong shi	1
+两点确定一条直线	liang dian que ding yi tiao zhi xian	1
+两点之间线段最短	liang dian zhi jian xian duan zui duan	1
+两端不栽	liang duan bu zai	1
+两个图形成轴对称	liang ge tu xing cheng zhou dui chen	1
+两角平分线夹角模型	liang jiao ping fen xian jia jiao mo xing	1
+两切线相等	liang qie xian xiang deng	1
+两位数加两位数的笔算	liang wei shu jia liang wei shu de bi suan	1
+两位数加两位数竖式	liang wei shu jia liang wei shu shu shi	1
+两位数加一位数	liang wei shu jia yi wei shu	1
+两位数加一位数进位	liang wei shu jia yi wei shu jin wei	1
+两位数加整十数	liang wei shu jia zheng shi shu	1
+两位数减两位数的笔算	liang wei shu jian liang wei shu de bi suan	1
+两位数减两位数竖式	liang wei shu jian liang wei shu shu shi	1
+两位数减一位数	liang wei shu jian yi wei shu	1
+两位数减一位数退位	liang wei shu jian yi wei shu tui wei	1
+两位数减整十数	liang wei shu jian zheng shi shu	1
+两圆位置关系	liang yuan wei zhi guan xi	1
+列表法求概率	lie biao fa qiu gai lv	1
+列代数式	lie dai shu shi	1
+列方程解应用题	lie fang cheng jie ying yong ti	1
+列方程组	lie fang cheng zu	1
+零的读法	ling de du fa	1
+零的认识	ling de ren shi	1
+零点存在定理	ling dian cun zai ding li	1
+零点存在性定理	ling dian cun zai xing ding li	1
+菱形的性质	ling xing de xing zhi	1
+菱形的性质与判定	ling xing de xing zhi yu pan ding	1
+菱形面积	ling xing mian ji	1
+菱形判定	ling xing pan ding	1
+六个图形面积	liu ge tu xing mian ji	1
+流水行船	liu shui xing chuan	1
+楼梯模型	lou ti mo xing	1
+楼梯巧求周长	lou ti qiao qiu zhou chang	1
+矛盾证明法	mao dun zheng ming fa	1
+梅涅劳斯定理	mei nie lao si ding li	1
+幂的乘方法则	mi de cheng fang fa ze	1
+幂的运算法则	mi de yun suan fa ze	1
+幂函数及其性质	mi han shu ji qi xing zhi	1
+米勒定理	mi le ding li	1
+米勒模型	mi le mo xing	1
+面积公式体系	mian ji gong shi ti xi	1
+面积最值问题	mian ji zui zhi wen ti	1
+面面位置关系	mian mian wei zhi guan xi	1
+描述路线图	miao shu lu xian tu	1
+描述路线图的方法	miao shu lu xian tu de fang fa	1
+模型法	mo xing fa	1
+模型思想	mo xing si xiang	1
+木棍下滑模型	mu gun xia hua mo xing	1
+母子相似	mu zi xiang si	1
+内角和定理	nei jiao he ding li	1
+内角和公式	nei jiao he gong shi	1
+内切圆半径	nei qie yuan ban jing	1
+内切圆模型	nei qie yuan mo xing	1
+内切圆圆心	nei qie yuan yuan xin	1
+内项外项	nei xiang wai xiang	1
+逆向推理	ni xiang tui li	1
+年龄应用题	nian ling ying yong ti	1
+鸟头模型	niao tou mo xing	1
+牛吃草问题	niu chi cao wen ti	1
+牛顿问题	niu dun wen ti	1
+欧几里得定理	ou ji li de ding li	1
+爬楼梯问题	pa lou ti wen ti	1
+排列数	pai lie shu	1
+判别式法	pan bie shi fa	1
+抛球问题	pao qiu wen ti	1
+抛物线标准方程	pao wu xian biao zhun fang cheng	1
+抛物线的焦点	pao wu xian de jiao dian	1
+抛物线的准线	pao wu xian de zhun xian	1
+抛物线函数	pao wu xian han shu	1
+抛物线建模	pao wu xian jian mo	1
+配方法推导	pei fang fa tui dao	1
+喷水池问题	pen shui chi wen ti	1
+皮克公式	pi ke gong shi	1
+频率估计概率	pin lv gu ji gai lv	1
+频率与概率	pin lv yu gai lv	1
+平均数公式	ping jun shu gong shi	1
+平均数计算	ping jun shu ji suan	1
+平均增长率问题	ping jun zeng zhang lv wen ti	1
+平面的基本性质	ping mian di ji ben xing zhi	1
+平面图形的面积公式	ping mian tu xing de mian ji gong shi	1
+平面图形面积	ping mian tu xing mian ji	1
+平面向量的数量积	ping mian xiang liang de shu liang ji	1
+平行截割模型	ping xing jie ge mo xing	1
+平行四边形的性质	ping xing si bian xing de xing zhi	1
+平行四边形对角线	ping xing si bian xing dui jiao xian	1
+平行四边形面积公式	ping xing si bian xing mian ji gong shi	1
+平行四边形模型	ping xing si bian xing mo xing	1
+平行四边形性质	ping xing si bian xing xing zhi	1
+平行四边形性质判定	ping xing si bian xing xing zhi pan ding	1
+平行线的概念	ping xing xian de gai nian	1
+平行线的判定	ping xing xian de pan ding	1
+平行线的判定与性质	ping xing xian de pan ding yu xing zhi	1
+平行线的性质	ping xing xian de xing zhi	1
+平行线等分线段	ping xing xian deng fen xian duan	1
+平行线等分线段定理	ping xing xian deng fen xian duan ding li	1
+平行线分线段成比例	ping xing xian fen xian duan cheng bi li	1
+平行线拐点模型	ping xing xian guai dian mo xing	1
+平行线折线	ping xing xian zhe xian	1
+平行与垂直	ping xing yu chui zhi	1
+平行与垂直的认识	ping xing yu chui zhi de ren shi	1
+平移的性质	ping yi de xing zhi	1
+平移现象	ping yi xian xiang	1
+破十法	po shi fa	1
+沏茶问题	qi cha wen ti	1
+齐次化	qi ci hua	1
+齐次化思想	qi ci hua si xiang	1
+铅笔头模型	qian bi tou mo xing	1
+切线长	qie xian chang	1
+切线长定理	qie xian chang ding li	1
+切线长定理模型	qie xian chang ding li mo xing	1
+切线长公式	qie xian chang gong shi	1
+切线垂直于半径	qie xian chui zhi yu ban jing	1
+切线的判定	qie xian de pan ding	1
+切线的判定与性质	qie xian de pan ding yu xing zhi	1
+切线的性质	qie xian de xing zhi	1
+切线方程与极值判定	qie xian fang cheng yu ji zhi pan ding	1
+切线判定模型	qie xian pan ding mo xing	1
+秦九韶公式	qin jiu shao gong shi	1
+倾斜角范围	qing xie jiao fan wei	1
+倾斜角与斜率	qing xie jiao yu xie lv	1
+求单位一	qiu dan wei yi	1
+求导公式表	qiu dao gong shi biao	1
+求倒数	qiu dao shu	1
+求和方法	qiu he fang fa	1
+求平均数	qiu ping jun shu	1
+求一个数的百分之几	qiu yi ge shu de bai fen zhi ji	1
+求一个数的几分之几	qiu yi ge shu de ji fen zhi ji	1
+去括号法则	qu kuo hao fa ze	1
+全称量词命题	quan cheng liang ci ming ti	1
+全称量词与存在量词	quan cheng liang ci yu cun zai liang ci	1
+全称命题与存在命题	quan cheng ming ti yu cun zai ming ti	1
+全等判定	quan deng pan ding	1
+全等形的认识	quan deng xing de ren shi	1
+权重问题	quan zhong wen ti	1
+确定事件与随机事件	que ding shi jian yu sui ji shi jian	1
+确定圆的条件	que ding yuan de tiao jian	1
+认读钟面	ren du zhong mian	1
+人民币单位换算	ren min bi dan wei huan suan	1
+人民币的认识	ren min bi de ren shi	1
+认识钱币	ren shi qian bi	1
+认识条形统计图	ren shi tiao xing tong ji tu	1
+容斥问题	rong chi wen ti	1
+容积的意义与容积单位	rong ji de yi yi yu rong ji dan wei	1
+溶液混合问题	rong ye hun he wen ti	1
+锐角三角函数	rui jiao san jiao han shu	1
+锐角三角函数大小比较	rui jiao san jiao han shu da xiao bi jiao	1
+锐角三角函数的增减性	rui jiao san jiao han shu de zeng jian xing	1
+锐角三角函数定义	rui jiao san jiao han shu ding yi	1
+锐角三角函数定义公式	rui jiao san jiao han shu ding yi gong shi	1
+三边不等式	san bian bu deng shi	1
+三边求面积	san bian qiu mian ji	1
+三垂直全等模型	san chui zhi quan deng mo xing	1
+三等分点	san deng fen dian	1
+三点定圆	san dian ding yuan	1
+三点共线判定	san dian gong xian pan ding	1
+三个数相加减	san ge shu xiang jia jian	1
+三角代换	san jiao dai huan	1
+三角函数的图象与性质	san jiao han shu de tu xiang yu xing zhi	1
+三角函数图象变换	san jiao han shu tu xiang bian huan	1
+三角函数增减性	san jiao han shu zeng jian xing	1
+三角化简	san jiao hua jian	1
+三角形边角关系	san jiao xing bian jiao guan xi	1
+三角形不等式	san jiao xing bu deng shi	1
+三角形的认识	san jiao xing de ren shi	1
+三角形的特性	san jiao xing de te xing	1
+三角形面积公式	san jiao xing mian ji gong shi	1
+三角形面积公式速查	san jiao xing mian ji gong shi su cha	1
+三角形面积公式推导	san jiao xing mian ji gong shi tui dao	1
+三角形面积与等积变换	san jiao xing mian ji yu deng ji bian huan	1
+三角形内角和定理	san jiao xing nei jiao he ding li	1
+三角形内切圆	san jiao xing nei qie yuan	1
+三角形内心	san jiao xing nei xin	1
+三角形三边关系	san jiao xing san bian guan xi	1
+三角形外接圆	san jiao xing wai jie yuan	1
+三角形外心	san jiao xing wai xin	1
+三角形稳定	san jiao xing wen ding	1
+三角形稳定性	san jiao xing wen ding xing	1
+三角形相似判定	san jiao xing xiang si pan ding	1
+三角形一边平行线	san jiao xing yi bian ping xing xian	1
+三角形中位线	san jiao xing zhong wei xian	1
+三角形中位线定理	san jiao xing zhong wei xian ding li	1
+三角形重心定理	san jiao xing zhong xin ding li	1
+三年级上册易错	san nian ji shang ce yi cuo	1
+三年级数学易错清单	san nian ji shu xue yi cuo qing dan	1
+三年级下册易错	san nian ji xia ce yi cuo	1
+三年级易错题	san nian ji yi cuo ti	1
+三视图还原	san shi tu huan yuan	1
+三西格玛原则	san xi ge ma yuan ze	1
+三线八角	san xian ba jiao	1
+三线共点判定	san xian gong dian pan ding	1
+三元一次方程组的解法	san yuan yi ci fang cheng zu de jie fa	1
+三种线	san zhong xian	1
+沙漏模型	sha lou mo xing	1
+扇形面积公式	shan xing mian ji gong shi	1
+商大于被除数	shang da yu bei chu shu	1
+商一定积一定	shang yi ding ji yi ding	1
+商与被除数的大小关系	shang yu bei chu shu de da xiao guan xi	1
+设而不求	she er bu qiu	1
+射影定理模型	she ying ding li mo xing	1
+什么是函数	shen me shi han shu	1
+十几的认识	shi ji de ren shi	1
+十几减几	shi ji jian ji	1
+十几减九	shi ji jian jiu	1
+实际问题与二次函数	shi ji wen ti yu er ci han shu	1
+实际问题与方程	shi ji wen ti yu fang cheng	1
+十加几与相应减法	shi jia ji yu xiang ying jian fa	1
+时间的记录	shi jian de ji lu	1
+时刻的记录	shi ke de ji lu	1
+实数定义	shi shu ding yi	1
+实数分类	shi shu fen lei	1
+实数与无理数	shi shu yu wu li shu	1
+视图还原	shi tu huan yuan	1
+十字架全等模型	shi zi jia quan deng mo xing	1
+手拉手全等	shou la shou quan deng	1
+数的分成	shu de fen cheng	1
+数的分合	shu de fen he	1
+数的分级	shu de fen ji	1
+数的分与合	shu de fen yu he	1
+数的顺序	shu de shun xu	1
+数的组成	shu de zu cheng	1
+数据波动分析	shu ju bo dong fen xi	1
+数据的波动程度	shu ju de bo dong cheng du	1
+数据的简单整理	shu ju de jian dan zheng li	1
+数据的收集与整理	shu ju de shou ji yu zheng li	1
+数据思想	shu ju si xiang	1
+数列定义	shu lie ding yi	1
+数位顺序表	shu wei shun xu biao	1
+数形结合应用	shu xing jie he ying yong	1
+数学故事画	shu xue gu shi hua	1
+数学好玩	shu xue hao wan	1
+数学建模思想	shu xue jian mo si xiang	1
+数学连环画	shu xue lian huan hua	1
+数学连环画创作	shu xue lian huan hua chuang zuo	1
+数轴三要素	shu zhou san yao su	1
+数轴上的负数	shu zhou shang de fu shu	1
+树状图法求概率	shu zhuang tu fa qiu gai lv	1
+数字问题	shu zi wen ti	1
+双重符号化简	shuang chong fu hao hua jian	1
+双角平分线	shuang jiao ping fen xian	1
+双曲线标准方程	shuang qu xian biao zhun fang cheng	1
+双曲线的渐近线	shuang qu xian de jian jin xian	1
+双曲线的焦点	shuang qu xian de jiao dian	1
+双中点连线	shuang zhong dian lian xian	1
+四边形不稳定性	si bian xing bu wen ding xing	1
+四边形及其内角和	si bian xing ji qi nei jiao he	1
+四边形内角和	si bian xing nei jiao he	1
+四点共圆	si dian gong yuan	1
+四点共圆的判定	si dian gong yuan de pan ding	1
+四分位数与四分位距	si fen wei shu yu si fen wei ju	1
+四圆花瓣	si yuan hua ban	1
+四则运算顺序	si ze yun suan shun xu	1
+隧道问题	sui dao wen ti	1
+随机变量的分布列	sui ji bian liang de fen bu lie	1
+随机变量的均值	sui ji bian liang de jun zhi	1
+随机模拟	sui ji mo ni	1
+随机事件概率	sui ji shi jian gai lv	1
+随机事件与概率	sui ji shi jian yu gai lv	1
+台阶周长模型	tai jie zhou chang mo xing	1
+特殊三角函数值表	te shu san jiao han shu zhi biao	1
+体积单位换算	ti ji dan wei huan suan	1
+题设与结论	ti she yu jie lun	1
+梯形的面积公式与推导	ti xing de mian ji gong shi yu tui dao	1
+梯形的特征	ti xing de te zheng	1
+梯形面积公式	ti xing mian ji gong shi	1
+梯形沙漏	ti xing sha lou	1
+梯形中位线定理	ti xing zhong wei xian ding li	1
+梯子问题	ti zi wen ti	1
+梯子中点轨迹	ti zi zhong dian gui ji	1
+天平称重	tian ping cheng zhong	1
+条件概率与二项分布	tiao jian gai lv yu er xiang fen bu	1
+条件最值	tiao jian zui zhi	1
+条形统计图怎么看	tiao xing tong ji tu zen me kan	1
+同底数幂相乘	tong di shu mi xiang cheng	1
+同底数幂相除	tong di shu mi xiang chu	1
+通分的方法	tong fen de fang fa	1
+同分母分数加减法	tong fen mu fen shu jia jian fa	1
+同分母加减	tong fen mu jia jian	1
+通分约分	tong fen yue fen	1
+同高面积比	tong gao mian ji bi	1
+同弧等角	tong hu deng jiao	1
+统计思想	tong ji si xiang	1
+统计图的选择	tong ji tu de xuan ze	1
+同名三角函数比较	tong ming san jiao han shu bi jiao	1
+同时做事问题	tong shi zuo shi wen ti	1
+同圆或等圆	tong yuan huo deng yuan	1
+投影与视图	tou ying yu shi tu	1
+图象法解方程	tu xiang fa jie fang cheng	1
+图象法求根	tu xiang fa qiu gen	1
+图形变换	tu xing bian huan	1
+图形中的数列	tu xing zhong de shu lie	1
+退位减法	tui wei jian fa	1
+退位减法的方法	tui wei jian fa de fang fa	1
+托勒密定理	tuo le mi ding li	1
+托里拆利点	tuo li chai li dian	1
+椭圆标准方程	tuo yuan biao zhun fang cheng	1
+椭圆参数方程	tuo yuan can shu fang cheng	1
+椭圆参数换元	tuo yuan can shu huan yuan	1
+椭圆的参数方程	tuo yuan de can shu fang cheng	1
+椭圆的定义与标准方程	tuo yuan de ding yi yu biao zhun fang cheng	1
+椭圆的焦点	tuo yuan de jiao dian	1
+椭圆的焦距	tuo yuan de jiao ju	1
+椭圆双曲线对照表	tuo yuan shuang qu xian dui zhao biao	1
+瓦里尼翁平行四边形	wa li ni weng ping xing si bian xing	1
+外角定理	wai jiao ding li	1
+外接圆圆心	wai jie yuan yuan xin	1
+韦达定理模型	wei da ding li mo xing	1
+握手问题	wo shou wen ti	1
+五大运算律	wu da yun suan lv	1
+无理数定义	wu li shu ding yi	1
+物理中的反比例	wu li zhong de fan bi li	1
+五种基本作图	wu zhong ji ben zuo tu	1
+稀释问题	xi shi wen ti	1
+线的认识	xian de ren shi	1
+线段比例尺	xian duan bi li chi	1
+线段垂直平分线的性质	xian duan chui zhi ping fen xian de xing zhi	1
+线段公理	xian duan gong li	1
+线段和差模型	xian duan he cha mo xing	1
+线段射线直线	xian duan she xian zhi xian	1
+线段中点	xian duan zhong dian	1
+线面位置关系	xian mian wei zhi guan xi	1
+先平移后伸缩	xian ping yi hou shen suo	1
+弦切角定理	xian qie jiao ding li	1
+先伸缩后平移	xian shen suo hou ping yi	1
+弦图模型	xian tu mo xing	1
+弦心距	xian xin ju	1
+相差问题	xiang cha wen ti	1
+相反数定义	xiang fan shu ding yi	1
+相反数与绝对值	xiang fan shu yu jue dui zhi	1
+相互独立事件	xiang hu du li shi jian	1
+相交弦定理	xiang jiao xian ding li	1
+相交线与垂线	xiang jiao xian yu chui xian	1
+向量的点积	xiang liang de dian ji	1
+向量的内积	xiang liang de nei ji	1
+向量三角不等式	xiang liang san jiao bu deng shi	1
+向量线性运算	xiang liang xian xing yun suan	1
+向量坐标表示	xiang liang zuo biao biao shi	1
+相似比性质	xiang si bi xing zhi	1
+相似测高	xiang si ce gao	1
+相似测距	xiang si ce ju	1
+相似多边形的性质	xiang si duo bian xing de xing zhi	1
+相似多边形面积比	xiang si duo bian xing mian ji bi	1
+相似三角形的性质	xiang si san jiao xing de xing zhi	1
+相似三角形面积比	xiang si san jiao xing mian ji bi	1
+相似三角形判定定理	xiang si san jiao xing pan ding ding li	1
+相似三角形周长比	xiang si san jiao xing zhou chang bi	1
+相向而行问题	xiang xiang er xing wen ti	1
+箱形图	xiang xing tu	1
+箱须图	xiang xu tu	1
+相应的减法	xiang ying de jian fa	1
+相遇追及	xiang yu zhui ji	1
+小九九口诀	xiao jiu jiu kou jue	1
+小数比较	xiao shu bi jiao	1
+小数乘除法	xiao shu cheng chu fa	1
+小数乘法简便计算	xiao shu cheng fa jian bian ji suan	1
+小数乘法算理	xiao shu cheng fa suan li	1
+小数除法算理	xiao shu chu fa suan li	1
+小数除以整数	xiao shu chu yi zheng shu	1
+小数的产生与意义	xiao shu de chan sheng yu yi yi	1
+小数的大小比较	xiao shu de da xiao bi jiao	1
+小数的定义	xiao shu de ding yi	1
+小数的基本性质	xiao shu de ji ben xing zhi	1
+小数的性质	xiao shu de xing zhi	1
+小数的意义	xiao shu de yi yi	1
+小数的意义和性质	xiao shu de yi yi he xing zhi	1
+小数点位置移动	xiao shu dian wei zhi yi dong	1
+小数点移动	xiao shu dian yi dong	1
+小数点移动规律	xiao shu dian yi dong gui lv	1
+小数化百分数	xiao shu hua bai fen shu	1
+小数化分数	xiao shu hua fen shu	1
+小数基本性质	xiao shu ji ben xing zhi	1
+小数加减法	xiao shu jia jian fa	1
+消长问题	xiao zhang wen ti	1
+斜边与直角边成比例	xie bian yu zhi jiao bian cheng bi li	1
+斜边中线	xie bian zhong xian	1
+斜边中线等于斜边一半	xie bian zhong xian deng yu xie bian yi ban	1
+斜率公式	xie lv gong shi	1
+欣赏与设计	xin shang yu she ji	1
+行程与工程问题	xing cheng yu gong cheng wen ti	1
+行船问题	xing chuan wen ti	1
+选择合适的统计图	xuan ze he shi de tong ji tu	1
+旋转的性质	xuan zhuan de xing zhi	1
+旋转的意义与三要素	xuan zhuan de yi yi yu san yao su	1
+旋转三要素	xuan zhuan san yao su	1
+旋转缩放模型	xuan zhuan suo fang mo xing	1
+旋转相似	xuan zhuan xiang si	1
+压强与体积	ya qiang yu ti ji	1
+燕尾定理	yan wei ding li	1
+燕尾模型	yan wei mo xing	1
+燕子尾巴模型	yan zi wei ba mo xing	1
+样本估计总体	yang ben gu ji zong ti	1
+一半模型	yi ban mo xing	1
+一次函数的实际应用	yi ci han shu de shi ji ying yong	1
+一次函数的图象	yi ci han shu de tu xiang	1
+一次函数的性质	yi ci han shu de xing zhi	1
+一次函数的应用	yi ci han shu de ying yong	1
+一次函数定义	yi ci han shu ding yi	1
+一次函数实际问题	yi ci han shu shi ji wen ti	1
+一次函数应用	yi ci han shu ying yong	1
+一次函数与不等式	yi ci han shu yu bu deng shi	1
+一次函数与方程	yi ci han shu yu fang cheng	1
+异分母分数加法	yi fen mu fen shu jia fa	1
+异分母分数加减法	yi fen mu fen shu jia jian fa	1
+异分母分数减法	yi fen mu fen shu jian fa	1
+一格表示几个单位	yi ge biao shi ji ge dan wei	1
+一个数除以小数	yi ge shu chu yi xiao shu	1
+一个一个数	yi ge yi ge shu	1
+一年级上册易错	yi nian ji shang ce yi cuo	1
+一年级数学易错清单	yi nian ji shu xue yi cuo qing dan	1
+一年级下册易错	yi nian ji xia ce yi cuo	1
+一年级易错题	yi nian ji yi cuo ti	1
+一图四式	yi tu si shi	1
+一线三垂直	yi xian san chui zhi	1
+一线三等角模型	yi xian san deng jiao mo xing	1
+亿以内数的认识	yi yi nei shu de ren shi	1
+亿以上数的认识	yi yi shang shu de ren shi	1
+一元二次不等式解法	yi yuan er ci bu deng shi jie fa	1
+一元二次方程求根公式	yi yuan er ci fang cheng qiu gen gong shi	1
+一元二次方程应用题	yi yuan er ci fang cheng ying yong ti	1
+一元线性回归	yi yuan xian xing hui gui	1
+一元线性回归模型	yi yuan xian xing hui gui mo xing	1
+一元一次不等式解法	yi yuan yi ci bu deng shi jie fa	1
+一元一次不等式组	yi yuan yi ci bu deng shi zu	1
+一元一次不等式组解法	yi yuan yi ci bu deng shi zu jie fa	1
+一元一次方程定义	yi yuan yi ci fang cheng ding yi	1
+一元一次方程行程问题	yi yuan yi ci fang cheng xing cheng wen ti	1
+饮马问题	yin ma wen ti	1
+因式分解方法	yin shi fen jie fang fa	1
+因数与倍数	yin shu yu bei shu	1
+隐形圆模型	yin xing yuan mo xing	1
+盈亏问题	ying kui wen ti	1
+盈亏应用题	ying kui ying yong ti	1
+用百分数解决问题	yong bai fen shu jie jue wen ti	1
+用尺量长度	yong chi liang chang du	1
+用导数求极值	yong dao shu qiu ji zhi	1
+用分数乘法解决问题	yong fen shu cheng fa jie jue wen ti	1
+用计算器计算	yong ji suan qi ji suan	1
+用计算器探索规律	yong ji suan qi tan suo gui lv	1
+用口诀求商	yong kou jue qiu shang	1
+用列举法求概率	yong lie ju fa qiu gai lv	1
+用频率估计概率	yong pin lv gu ji gai lv	1
+用样本估计总体	yong yang ben gu ji zong ti	1
+用坐标表示平移与对称	yong zuo biao biao shi ping yi yu dui chen	1
+诱导公式表	you dao gong shi biao	1
+有理数的乘法	you li shu de cheng fa	1
+有理数的乘法与除法	you li shu de cheng fa yu chu fa	1
+有理数的乘方	you li shu de cheng fang	1
+有理数的除法	you li shu de chu fa	1
+有理数的大小比较	you li shu de da xiao bi jiao	1
+有理数的概念与分类	you li shu de gai nian yu fen lei	1
+有理数的混合运算	you li shu de hun he yun suan	1
+有理数的加法	you li shu de jia fa	1
+有理数的加法与减法	you li shu de jia fa yu jian fa	1
+有理数的减法	you li shu de jian fa	1
+有理数分类	you li shu fen lei	1
+有理数混合运算	you li shu hun he yun suan	1
+有理数加减混合运算	you li shu jia jian hun he yun suan	1
+有理数四则混合运算	you li shu si ze hun he yun suan	1
+游戏中的数学	you xi zhong de shu xue	1
+余数定位	yu shu ding wei	1
+余弦定理公式	yu xian ding li gong shi	1
+余弦定理速查	yu xian ding li su cha	1
+余弦定理推论	yu xian ding li tui lun	1
+圆的标准方程	yuan de biao zhun fang cheng	1
+圆的定义	yuan de ding yi	1
+圆的概念与性质	yuan de gai nian yu xing zhi	1
+圆的一般方程	yuan de yi ban fang cheng	1
+圆的有关概念	yuan de you guan gai nian	1
+圆的周长与面积公式	yuan de zhou chang yu mian ji gong shi	1
+圆方程	yuan fang cheng	1
+圆方程速查	yuan fang cheng su cha	1
+圆面积公式	yuan mian ji gong shi	1
+圆内接四边形的性质	yuan nei jie si bian xing de xing zhi	1
+圆内接四边形模型	yuan nei jie si bian xing mo xing	1
+圆内接四边形判定	yuan nei jie si bian xing pan ding	1
+圆心角定理	yuan xin jiao ding li	1
+圆形植树	yuan xing zhi shu	1
+圆与圆的位置关系	yuan yu yuan de wei zhi guan xi	1
+圆周长公式	yuan zhou chang gong shi	1
+圆周角等于圆心角一半	yuan zhou jiao deng yu yuan xin jiao yi ban	1
+圆周角定理	yuan zhou jiao ding li	1
+圆周角定理模型	yuan zhou jiao ding li mo xing	1
+圆柱表面积公式	yuan zhu biao mian ji gong shi	1
+圆柱的认识	yuan zhu de ren shi	1
+圆柱体积公式	yuan zhu ti ji gong shi	1
+圆柱展开图	yuan zhu zhan kai tu	1
+圆锥侧面积	yuan zhui ce mian ji	1
+圆锥的认识	yuan zhui de ren shi	1
+圆锥曲线的综合应用	yuan zhui qu xian de zong he ying yong	1
+圆锥曲线方程	yuan zhui qu xian fang cheng	1
+圆锥曲线速查	yuan zhui qu xian su cha	1
+圆锥体积公式	yuan zhui ti ji gong shi	1
+约分的方法	yue fen de fang fa	1
+约分与通分	yue fen yu tong fen	1
+约束最值	yue shu zui zhi	1
+运算律速查表	yun suan lv su cha biao	1
+怎样画垂线	zen yang hua chui xian	1
+增加到百分之几	zeng jia dao bai fen zhi ji	1
+增加了百分之几	zeng jia le bai fen zhi ji	1
+增长率问题	zeng zhang lv wen ti	1
+找次品	zhao ci pin	1
+找次品问题	zhao ci pin wen ti	1
+赵爽弦图	zhao shuang xian tu	1
+折叠变换	zhe die bian huan	1
+折叠模型	zhe die mo xing	1
+折扣公式	zhe kou gong shi	1
+振幅变换	zhen fu bian huan	1
+正比例关系式	zheng bi li guan xi shi	1
+正比例与反比例判断	zheng bi li yu fan bi li pan duan	1
+正多边形外接圆	zheng duo bian xing wai jie yuan	1
+正多边形与圆	zheng duo bian xing yu yuan	1
+正多边形中心角	zheng duo bian xing zhong xin jiao	1
+正反比例判断	zheng fan bi li pan duan	1
+正方体展开图	zheng fang ti zhan kai tu	1
+正方形半角模型	zheng fang xing ban jiao mo xing	1
+正方形的性质	zheng fang xing de xing zhi	1
+正方形的性质与判定	zheng fang xing de xing zhi yu pan ding	1
+正方形面积公式	zheng fang xing mian ji gong shi	1
+正方形内最大圆	zheng fang xing nei zui da yuan	1
+正方形判定	zheng fang xing pan ding	1
+正方形十字架	zheng fang xing shi zi jia	1
+正方形性质	zheng fang xing xing zhi	1
+正方形周长	zheng fang xing zhou chang	1
+整式乘法法则	zheng shi cheng fa fa ze	1
+整式加减	zheng shi jia jian	1
+整十数加一位数	zheng shi shu jia yi wei shu	1
+整数乘法	zheng shu cheng fa	1
+整数除法计算	zheng shu chu fa ji suan	1
+整数的认识	zheng shu de ren shi	1
+整数加法	zheng shu jia fa	1
+正数与负数	zheng shu yu fu shu	1
+正态分布决策模型	zheng tai fen bu jue ce mo xing	1
+正态分布速查	zheng tai fen bu su cha	1
+整体代换	zheng ti dai huan	1
+整体代入	zheng ti dai ru	1
+正弦定理公式	zheng xian ding li gong shi	1
+正弦定理速查	zheng xian ding li su cha	1
+正弦余弦正切定义	zheng xian yu xian zheng qie ding yi	1
+直观想象	zhi guan xiang xiang	1
+直角锐角钝角平角周角	zhi jiao rui jiao dun jiao ping jiao zhou jiao	1
+直角三角形射影定理	zhi jiao san jiao xing she ying ding li	1
+直角三角形相似	zhi jiao san jiao xing xiang si	1
+直角三角形相似的判定	zhi jiao san jiao xing xiang si de pan ding	1
+直径垂直弦	zhi jing chui zhi xian	1
+直径所对圆周角为直角	zhi jing suo dui yuan zhou jiao wei zhi jiao	1
+指数函数图象与性质	zhi shu han shu tu xiang yu xing zhi	1
+指数幂运算	zhi shu mi yun suan	1
+植树问题的基本模型	zhi shu wen ti de ji ben mo xing	1
+植树问题模型	zhi shu wen ti mo xing	1
+质数与合数	zhi shu yu he shu	1
+指数运算公式	zhi shu yun suan gong shi	1
+直线的倾斜角	zhi xian de qing xie jiao	1
+直线方程速查	zhi xian fang cheng su cha	1
+直线与方程	zhi xian yu fang cheng	1
+直线与圆的位置关系	zhi xian yu yuan de wei zhi guan xi	1
+直线与圆位置关系	zhi xian yu yuan wei zhi guan xi	1
+掷一掷	zhi yi zhi	1
+中点模型	zhong dian mo xing	1
+中点四边形	zhong dian si bian xing	1
+中点坐标公式	zhong dian zuo biao gong shi	1
+众数求法	zhong shu qiu fa	1
+中位数求法	zhong wei shu qiu fa	1
+中位数与众数	zhong wei shu yu zhong shu	1
+中位线定理	zhong wei xian ding li	1
+中位线模型	zhong wei xian mo xing	1
+中位线四边形	zhong wei xian si bian xing	1
+重心定理	zhong xin ding li	1
+中心对称的性质	zhong xin dui chen de xing zhi	1
+中心对称的性质定理	zhong xin dui chen de xing zhi ding li	1
+重心分中线二比一	zhong xin fen zhong xian er bi yi	1
+周长公式	zhou chang gong shi	1
+周长和面积	zhou chang huo mian ji	1
+周长面积易错	zhou chang mian ji yi cuo	1
+周长与面积	zhou chang yu mian ji	1
+轴对称变换	zhou dui chen bian huan	1
+轴对称的性质	zhou dui chen de xing zhi	1
+轴对称的性质定理	zhou dui chen de xing zhi ding li	1
+轴对称图形与轴对称	zhou dui chen tu xing yu zhou dui chen	1
+轴对称与轴对称图形	zhou dui chen yu zhou dui chen tu xing	1
+主从联动模型	zhu cong lian dong mo xing	1
+转轴变换	zhuan zhou bian huan	1
+追赶问题	zhui gan wen ti	1
+子集与补集	zi ji yu bu ji	1
+自然数都是整数	zi ran shu dou shi zheng shu	1
+综合算式	zong he suan shi	1
+租车问题	zu che wen ti	1
+组合图形的面积	zu he tu xing de mian ji	1
+组合图形面积计算	zu he tu xing mian ji ji suan	1
+最不利原则	zui bu li yuan ze	1
+最大视角问题	zui da shi jiao wen ti	1
+最短路径模型	zui duan lu jing mo xing	1
+最省方案	zui sheng fang an	1
+最小二乘模型	zui xiao er cheng mo xing	1
+最优方案问题	zui you fang an wen ti	1
+最值与导数	zui zhi yu dao shu	1
+坐标对称规律	zuo biao dui chen gui lv	1
+坐标距离公式	zuo biao ju li gong shi	1
+坐标平移规律	zuo biao ping yi gui lv	1
+坐标旋转变换	zuo biao xuan zhuan bian huan	1
+坐标中点公式	zuo biao zhong dian gong shi	1
+坐标轴旋转	zuo biao zhou xuan zhuan	1
+作垂直平分线	zuo chui zhi ping fen xian	1
+作角平分线	zuo jiao ping fen xian	1

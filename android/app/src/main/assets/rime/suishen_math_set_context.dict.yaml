@@ -1,0 +1,49 @@
+# Scoped mathematical set phrases
+---
+name: suishen_math_set_context
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+交集	jiao ji	18000
+并集	bing ji	18000
+空集	kong ji	18000
+解集	jie ji	18000
+闭区间	bi qu jian	18000
+开区间	kai qu jian	18000
+无解	wu jie	18000
+不等式的解集	bu deng shi de jie ji	18000
+方程的解集	fang cheng de jie ji	18000
+不等式组的解集	bu deng shi zu de jie ji	18000
+解集的交集	jie ji de jiao ji	18000
+解集的并集	jie ji de bing ji	18000
+解集为空集	jie ji wei kong ji	18000
+集合元素	ji he yuan su	18000
+方程组无解	fang cheng zu wu jie	18000
+公共解集	gong gong jie ji	18000
+定义域取交集	ding yi yu qu jiao ji	18000
+解集的公共部分	jie ji de gong gong bu fen	18000
+区间的并集	qu jian de bing ji	18000
+无穷区间	wu qiong qu jian	18000
+解集写成	jie ji xie cheng	18000
+两个解集	liang ge jie ji	18000
+集合的交集	ji he de jiao ji	18000
+集合的并集	ji he de bing ji	18000
+区间的交集	qu jian de jiao ji	18000
+交集为空集	jiao ji wei kong ji	18000
+交集是空集	jiao ji shi kong ji	18000
+交集和并集	jiao ji he bing ji	18000
+半开区间	ban kai qu jian	18000
+闭区间的交集	bi qu jian de jiao ji	18000
+开区间的交集	kai qu jian de jiao ji	18000
+开区间的并集	kai qu jian de bing ji	18000
+闭区间的并集	bi qu jian de bing ji	18000
+区间取并集	qu jian qu bing ji	18000
+区间取交集	qu jian qu jiao ji	18000
+解集取交集	jie ji qu jiao ji	18000
+解集取并集	jie ji qu bing ji	18000
+所以无解	suo yi wu jie	18000
+的解集	de jie ji	18000
+求解集	qiu jie ji	18000
+解集的端点	jie ji de duan dian	18000
+解集与交集	jie ji yu jiao ji	18000

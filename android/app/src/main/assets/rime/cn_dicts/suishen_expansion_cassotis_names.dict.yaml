@@ -1,0 +1,10 @@
+# Rime dictionary
+# Source: Cassotis Lexicon. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_cassotis_names
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+咻咻满	xiu xiu man	100
+赵晴	zhao qing	100

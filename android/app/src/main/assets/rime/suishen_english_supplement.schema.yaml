@@ -1,0 +1,8 @@
+schema:
+  schema_id: suishen_english_supplement
+  name: Additional English words
+  version: "1"
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+translator:
+  dictionary: suishen_english_supplement

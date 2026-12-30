@@ -1,0 +1,95 @@
+{
+  "version": "2026-12-08",
+  "base_apk_sha256": "23a3f8f895f7ac53d39ce80084decce84dd3c53e3b59d8a1311766c0b92378d7",
+  "net_new_forms": 5658,
+  "conversion": {
+    "tool": "OpenCC",
+    "version": "1.1.9",
+    "mainland_forms": "tw2s.json",
+    "regional_forms": "tw2sp.json"
+  },
+  "sources": [
+    {
+      "section": "electrical",
+      "dataset": 15417,
+      "title": "國家教育研究院-電工學名詞-兩岸電工學學術名詞",
+      "filename": "naer-electrical-cn.csv",
+      "sha256": "63d3be7f4096676e05331bf9f09a62329ebd26f8f10fe582b37c4cfc5e711b39",
+      "column": "中國大陸譯名",
+      "url": "https://data.gov.tw/dataset/15417",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 4096,
+        "retained": 1743,
+        "existing_or_in_batch": 1461,
+        "unresolved_reading": 139,
+        "unsupported_length_or_shape": 739,
+        "held_back_after_review": 14
+      }
+    },
+    {
+      "section": "economics",
+      "dataset": 15405,
+      "title": "國家教育研究院-經濟學學術名詞",
+      "filename": "naer-economics.csv",
+      "sha256": "6c6f605a05ed30c9c11dadd1df5a4de3d7ca621a49b70f64669a847fc6d1eea9",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15405",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 7254,
+        "unresolved_reading": 464,
+        "retained": 3915,
+        "existing_or_in_batch": 2124,
+        "unsupported_length_or_shape": 734,
+        "unknown_character": 2,
+        "held_back_after_review": 15
+      }
+    }
+  ],
+  "excluded_from_release": [
+    "串联绕组",
+    "信息集合",
+    "冲击响应",
+    "分枝过程",
+    "反射比",
+    "反托拉斯政策",
+    "坡印亭矢量",
+    "多边形联结",
+    "失触发",
+    "威那过程",
+    "存活模型",
+    "平衡试验",
+    "总和模型",
+    "恢复力矩",
+    "恢复电压",
+    "抽样试验",
+    "换向片",
+    "整数规画",
+    "旋转座标",
+    "渐进不偏估计量",
+    "磁场绕组",
+    "磁阻尼",
+    "离散规画",
+    "算数几何平均不等式",
+    "纤维素纸",
+    "表易自由",
+    "计分函数",
+    "风险袪避",
+    "风险趋避喊价"
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_reference_economics",
+      "words": 3915,
+      "sha256": "4b9d5b1f29fe65b2c200b1fca371c3333a46426e8a1fe7ca930d0a6faa5a5051",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_electrical",
+      "words": 1743,
+      "sha256": "2ffe2e2c5f148a3e8a9cdeeb2ddc60d3ffb0d94a63ed80d4f94bbb2cef8cb478",
+      "weight": 1
+    }
+  ]
+}

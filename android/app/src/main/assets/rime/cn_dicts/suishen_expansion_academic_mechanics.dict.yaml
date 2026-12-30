@@ -1,0 +1,3983 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-力學學術名詞 (https://data.gov.tw/dataset/14708, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_academic_mechanics
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一对一映射	yi dui yi ying she	1
+一次矩	yi ci ju	1
+一点测速法	yi dian ce su fa	1
+一维分析	yi wei fen xi	1
+一维单元	yi wei dan yuan	1
+一维单纯单元	yi wei dan chun dan yuan	1
+一维流	yi wei liu	1
+一维系统	yi wei xi tong	1
+一维线单元	yi wei xian dan yuan	1
+一维运动	yi wei yun dong	1
+一致变形	yi zhi bian xing	1
+三元碰撞	san yuan peng zhuang	1
+三冲轨道转移	san chong gui dao zhuan yi	1
+三力体	san li ti	1
+三力构件	san li gou jian	1
+三力矩方程序	san li ju fang cheng xu	1
+三参数固体	san can shu gu ti	1
+三参数流体	san can shu liu ti	1
+三次四边形单元	san ci si bian xing dan yuan	1
+三次样条函数	san ci yang tiao han shu	1
+三相模式	san xiang mo shi	1
+三粒二杆模式	san li er gan mo shi	1
+三维扰动	san wei rao dong	1
+三维流函数	san wei liu han shu	1
+三维流型	san wei liu xing	1
+三维边界层	san wei bian jie ceng	1
+三维频谱	san wei pin pu	1
+三节点单元	san jie dian dan yuan	1
+三角堰	san jiao yan	1
+三角形单元	san jiao xing dan yuan	1
+三角形坐标	san jiao xing zuo biao	1
+三角形规则	san jiao xing gui ze	1
+三角形配置	san jiao xing pei zhi	1
+三轴应力	san zhou ying li	1
+三轴试验	san zhou shi yan	1
+三重相关	san chong xiang guan	1
+三铰拱	san jiao gong	1
+上举力	shang ju li	1
+上升弹道	shang sheng dan dao	1
+上向流混凝	shang xiang liu hun ning	1
+上顶系数	shang ding xi shu	1
+下切河道	xia qie he dao	1
+下渗指数	xia shen zhi shu	1
+下降弹道	xia jiang dan dao	1
+不兼容模态	bu jian rong mo tai	1
+不冷凝气体	bu leng ning qi ti	1
+不受力杆件	bu shou li gan jian	1
+不变次群	bu bian ci qun	1
+不可区分质点	bu ke qu fen zhi dian	1
+不可压缩流	bu ke ya suo liu	1
+不可逆功	bu ke ni gong	1
+不完全平衡	bu wan quan ping heng	1
+不完全收缩	bu wan quan shou suo	1
+不完全膨胀	bu wan quan peng zhang	1
+不对称弯曲	bu dui chen wan qu	1
+不对称振动	bu dui chen zhen dong	1
+不对称梁	bu dui chen liang	1
+不对称运动	bu dui chen yun dong	1
+不当束制	bu dang shu zhi	1
+不当约制	bu dang yue zhi	1
+不滑移条件	bu hua yi tiao jian	1
+不确定反作用	bu que ding fan zuo yong	1
+不碎波	bu sui bo	1
+不稳分离流	bu wen fen li liu	1
+不稳定振动	bu wen ding zhen dong	1
+不稳定燃烧	bu wen ding ran shao	1
+不稳定裂缝成长	bu wen ding lie feng cheng zhang	1
+不稳态	bu wen tai	1
+不稳旋转	bu wen xuan zhuan	1
+不稳边界层	bu wen bian jie ceng	1
+不稳进动	bu wen jin dong	1
+不等比模型	bu deng bi mo xing	1
+不连续线	bu lian xu xian	1
+不连续裂缝	bu lian xu lie feng	1
+两极性扩散	liang ji xing kuo san	1
+两点边界问题	liang dian bian jie wen ti	1
+个体性质	ge ti xing zhi	1
+个别热传递系数	ge bie re chuan di xi shu	1
+个别膜系数	ge bie mo xi shu	1
+个别质量传递系数	ge bie zhi liang chuan di xi shu	1
+中值水深	zhong zhi shui shen	1
+中和压力	zhong he ya li	1
+中和层化	zhong he ceng hua	1
+中央差分公式	zhong yang cha fen gong shi	1
+中心力轨道	zhong xin li gui dao	1
+中心至焦点距离	zhong xin zhi jiao dian ju li	1
+中性稳定曲线	zhong xing wen ding qu xian	1
+中性负载	zhong xing fu zai	1
+中立平衡	zhong li ping heng	1
+中间点法则	zhong jian dian fa ze	1
+临界倾角	lin jie qing jiao	1
+临界压力比	lin jie ya li bi	1
+临界含水量	lin jie han shui liang	1
+临界坡度	lin jie po du	1
+临界应力	lin jie ying li	1
+临界断面	lin jie duan mian	1
+临界松弛时间	lin jie song chi shi jian	1
+临界梯度	lin jie ti du	1
+临界水位	lin jie shui wei	1
+临界水力梯度	lin jie shui li ti du	1
+临界水头	lin jie shui tou	1
+临界水深	lin jie shui shen	1
+临界流	lin jie liu	1
+临界浓度	lin jie nong du	1
+临界深度法	lin jie shen du fa	1
+临界热通量	lin jie re tong liang	1
+临界磁场	lin jie ci chang	1
+临界阻力系数	lin jie zu li xi shu	1
+临界雷诺数	lin jie lei nuo shu	1
+临界高度	lin jie gao du	1
+主动输送	zhu dong shu song	1
+主向波	zhu xiang bo	1
+主坐标	zhu zuo biao	1
+主应力轨迹	zhu ying li gui ji	1
+主应变	zhu ying bian	1
+主模态	zhu mo tai	1
+主要压密	zhu yao ya mi	1
+乘方法	cheng fang fa	1
+乱流剪力	luan liu jian li	1
+乱流尺度	luan liu chi du	1
+乱流尾流	luan liu wei liu	1
+乱流应力	luan liu ying li	1
+乱流应力张量	luan liu ying li zhang liang	1
+乱流强度	luan liu qiang du	1
+乱流微观尺度	luan liu wei guan chi du	1
+乱流扩散	luan liu kuo san	1
+乱流扩散系数	luan liu kuo san xi shu	1
+乱流时间尺度	luan liu shi jian chi du	1
+乱流火焰	luan liu huo yan	1
+乱流特性长度	luan liu te xing chang du	1
+乱流理论	luan liu li lun	1
+乱流生成	luan liu sheng cheng	1
+乱流程度	luan liu cheng du	1
+乱流结构	luan liu jie gou	1
+乱流统计理论	luan liu tong ji li lun	1
+乱流能量	luan liu neng liang	1
+乱流能量频谱	luan liu neng liang pin pu	1
+乱流衰减	luan liu shuai jian	1
+乱流边界层	luan liu bian jie ceng	1
+乱流运动	luan liu yun dong	1
+乱流速度尺度	luan liu su du chi du	1
+乳化变形	ru hua bian xing	1
+二元扩散系数	er yuan kuo san xi shu	1
+二分潮	er fen chao	1
+二力构件	er li gou jian	1
+二式模式	er shi mo shi	1
+二次单元	er ci dan yuan	1
+二次反应	er ci fan ying	1
+二次应变	er ci ying bian	1
+二次应变之三角形单元	er ci ying bian zhi san jiao xing dan yuan	1
+二次泛函数	er ci fan han shu	1
+二次流	er ci liu	1
+二次矩	er ci ju	1
+二次阻尼	er ci zu ni	1
+二点测速法	er dian ce su fa	1
+二相态	er xiang tai	1
+二相摩擦因数	er xiang mo ca yin shu	1
+二相材料	er xiang cai liao	1
+二相流	er xiang liu	1
+二级转移	er ji zhuan yi	1
+二维三角形单元	er wei san jiao xing dan yuan	1
+二维单元	er wei dan yuan	1
+二维压密	er wei ya mi	1
+二维回流	er wei hui liu	1
+二维模式	er wei mo shi	1
+二维波动	er wei bo dong	1
+二维流	er wei liu	1
+二维流型	er wei liu xing	1
+二维涡流	er wei wo liu	1
+二维结构	er wei jie gou	1
+二维边界层	er wei bian jie ceng	1
+二重态自旋	er chong tai zi xuan	1
+二铰拱	er jiao gong	1
+云纹型式	yun wen xing shi	1
+云纹法	yun wen fa	1
+互制作用	hu zhi zuo yong	1
+互制张量	hu zhi zhang liang	1
+互换不平衡	hu huan bu ping heng	1
+互换功定理	hu huan gong ding li	1
+互换变位定理	hu huan bian wei ding li	1
+互绝态集	hu jue tai ji	1
+亚基米德原理	ya ji mi de yuan li	1
+亚当斯公式	ya dang si gong shi	1
+亚稳度	ya wen du	1
+亚稳状态	ya wen zhuang tai	1
+亚稳能阶	ya wen neng jie	1
+亚里维公式	ya li wei gong shi	1
+交互相依函数	jiao hu xiang yi han shu	1
+交互相关	jiao hu xiang guan	1
+交互相关函数	jiao hu xiang guan han shu	1
+交叉频谱	jiao cha pin pu	1
+交叠层	jiao die ceng	1
+交换关系式	jiao huan guan xi shi	1
+交换力	jiao huan li	1
+交换因数	jiao huan yin shu	1
+交换效应	jiao huan xiao ying	1
+交换能量	jiao huan neng liang	1
+交替水深	jiao ti shui shen	1
+交点法	jiao dian fa	1
+交点矢量	jiao dian shi liang	1
+亨利定律	heng li ding lv	1
+人工水道	ren gong shui dao	1
+人工补注	ren gong bu zhu	1
+人工裂缝	ren gong lie feng	1
+人工通风	ren gong tong feng	1
+人工黏性	ren gong nian xing	1
+介稳度	jie wen du	1
+介稳状态	jie wen zhuang tai	1
+介稳能阶	jie wen neng jie	1
+介质反作用	jie zhi fan zuo yong	1
+仿射转换	fang she zhuan huan	1
+仿样函数	fang yang han shu	1
+仿真裂缝	fang zhen lie feng	1
+优选设计	you xuan she ji	1
+传导形状因数	chuan dao xing zhuang yin shu	1
+传递力矩	chuan di li ju	1
+传递因数	chuan di yin shu	1
+传递现象	chuan di xian xiang	1
+传递系数	chuan di xi shu	1
+伴随变分原理	ban sui bian fen yuan li	1
+伴随变分法	ban sui bian fen fa	1
+伴随边界条件	ban sui bian jie tiao jian	1
+伸张波	shen zhang bo	1
+伸张黏度	shen zhang nian du	1
+伸长应力成长	shen chang ying li cheng zhang	1
+伸长流动	shen chang liu dong	1
+伸长黏度	shen chang nian du	1
+位变加速度	wei bian jia su du	1
+位移势	wei yi shi	1
+位移厚度	wei yi hou du	1
+位移回应谱	wei yi hui ying pu	1
+位移梯度	wei yi ti du	1
+位移矢量	wei yi shi liang	1
+位置水头	wei zhi shui tou	1
+位置能	wei zhi neng	1
+位能之最小化	wei neng zhi zui xiao hua	1
+位能线	wei neng xian	1
+位能面	wei neng mian	1
+位阻因数	wei zu yin shu	1
+低周次疲劳	di zhou ci pi lao	1
+低弹道	di dan dao	1
+低爆药	di bao yao	1
+低限应力强度因素	di xian ying li qiang du yin su	1
+体俯仰力矩	ti fu yang li ju	1
+体积一次矩	ti ji yi ci ju	1
+体积坐标	ti ji zuo biao	1
+体积形心	ti ji xing xin	1
+体积波	ti ji bo	1
+余弦转换	yu xian zhuan huan	1
+作用量子	zuo yong liang zi	1
+依附震波	yi fu zhen bo	1
+侧向地压力	ce xiang di ya li	1
+侧向射程	ce xiang she cheng	1
+侧向屈曲	ce xiang qu qu	1
+侧向应力	ce xiang ying li	1
+侧向应变	ce xiang ying bian	1
+侧向惯性效应评估	ce xiang guan xing xiao ying ping gu	1
+侧向振动	ce xiang zhen dong	1
+侧向稳定性	ce xiang wen ding xing	1
+保守力场	bao shou li chang	1
+保守系统	bao shou xi tong	1
+保水曲线	bao shui qu xian	1
+保水能量	bao shui neng liang	1
+保角映射法	bao jiao ying she fa	1
+修正压力	xiu zheng ya li	1
+俯仰力	fu yang li	1
+倍叠条纹	bei die tiao wen	1
+倍比定律	bei bi ding lv	1
+倒虹吸管	dao hong xi guan	1
+倒转恒等式	dao zhuan heng deng shi	1
+倒退进给	dao tui jin ji	1
+倾角测定法	qing jiao ce ding fa	1
+假想自由面	jia xiang zi you mian	1
+偏向应力	pian xiang ying li	1
+偏向应变	pian xiang ying bian	1
+偏向流	pian xiang liu	1
+偏差应变	pian cha ying bian	1
+偏心轮杆	pian xin lun gan	1
+偏心轴向负载	pian xin zhou xiang fu zai	1
+偏振性	pian zhen xing	1
+偏斜螺旋浆	pian xie luo xuan jiang	1
+偏斜角	pian xie jiao	1
+偏极仪	pian ji yi	1
+偏极子	pian ji zi	1
+偏极应力	pian ji ying li	1
+偏极效应	pian ji xiao ying	1
+偏极片	pian ji pian	1
+偏极矢量	pian ji shi liang	1
+偏极辐射	pian ji fu she	1
+偏航力矩	pian hang li ju	1
+偏航锥	pian hang zhui	1
+停止阀	ting zhi fa	1
+偶合函数	ou he han shu	1
+偶合应力	ou he ying li	1
+偶合效应	ou he xiao ying	1
+偶合问题	ou he wen ti	1
+傅瑞柰反射定律	fu rui nai fan she ding lv	1
+傅里叶定律	fu li ye ding lv	1
+储蓄系数	chu xu xi shu	1
+充气器	chong qi qi	1
+充气室	chong qi shi	1
+光之应力	guang zhi ying li	1
+光之微粒说	guang zhi wei li shuo	1
+光化学过程	guang hua xue guo cheng	1
+光压力	guang ya li	1
+光厚度	guang hou du	1
+光子辐射	guang zi fu she	1
+光学干扰	guang xue gan rao	1
+光学校准	guang xue jiao zhun	1
+光学法	guang xue fa	1
+光应变计	guang ying bian ji	1
+光弹性像图	guang tan xing xiang tu	1
+光弹性力学	guang tan xing li xue	1
+光弹性材料	guang tan xing cai liao	1
+光弹性法应力分析	guang tan xing fa ying li fen xi	1
+光敏作用	guang min zuo yong	1
+光滑管	guang hua guan	1
+光滑管流	guang hua guan liu	1
+克劳秀士不等式	ke lao xiu shi bu deng shi	1
+克卜勒单元	ke bu le dan yuan	1
+克卜勒弹道	ke bu le dan dao	1
+克卜勒方程序	ke bu le fang cheng xu	1
+克卜勒椭圆	ke bu le tuo yuan	1
+克卜勒行星运动定律	ke bu le xing xing yun dong ding lv	1
+克卜勒轨道	ke bu le gui dao	1
+克卜勒锥线	ke bu le zhui xian	1
+克卜勒问题	ke bu le wen ti	1
+克希何夫假说	ke xi he fu jia shuo	1
+克希何夫动态模拟性	ke xi he fu dong tai mo ni xing	1
+克希何夫原理	ke xi he fu yuan li	1
+克希何夫方程序	ke xi he fu fang cheng xu	1
+克希何夫法	ke xi he fu fa	1
+克希何夫自由边条件	ke xi he fu zi you bian tiao jian	1
+克希何夫转换	ke xi he fu zhuan huan	1
+克拉马方程序	ke la ma fang cheng xu	1
+克耳文原理	ke er wen yuan li	1
+克耳文定理	ke er wen ding li	1
+克耳文弹簧	ke er wen tan huang	1
+克耳文材料	ke er wen cai liao	1
+克耳文模型	ke er wen mo xing	1
+克耳文温标	ke er wen wen biao	1
+克耳文黏弹性模型	ke er wen nian tan xing mo xing	1
+克耳文黑云	ke er wen hei yun	1
+克莱波隆方程序	ke lai bo long fang cheng xu	1
+克雷姆法则	ke lei mu fa ze	1
+免支撑时间	mian zhi cheng shi jian	1
+入侵速度	ru qin su du	1
+入射光瞳	ru she guang tong	1
+入射面	ru she mian	1
+入流出流法	ru liu chu liu fa	1
+入流累积量	ru liu lei ji liang	1
+入流速度	ru liu su du	1
+入流障物	ru liu zhang wu	1
+入渗容量曲线	ru shen rong liang qu xian	1
+入渗系数	ru shen xi shu	1
+入陷空气	ru xian kong qi	1
+全偏极化	quan pian ji hua	1
+全像主图像	quan xiang zhu tu xiang	1
+全像主条纹	quan xiang zhu tiao wen	1
+全像摄影重建波	quan xiang she ying chong jian bo	1
+全像片显影	quan xiang pian xian ying	1
+全割线弹性模数	quan ge xian tan xing mo shu	1
+全加速度	quan jia su du	1
+全反射室	quan fan she shi	1
+全反射时间	quan fan she shi jian	1
+全域外插	quan yu wai cha	1
+全宽堰	quan kuan yan	1
+全日潮	quan ri chao	1
+全束制	quan shu zhi	1
+全约制	quan yue zhi	1
+全静水压力	quan jing shui ya li	1
+八面体剪应力	ba mian ti jian ying li	1
+八面体剪应变	ba mian ti jian ying bian	1
+八面体表面	ba mian ti biao mian	1
+共变形基准矢量	gong bian xing ji zhun shi liang	1
+共变形应力张量	gong bian xing ying li zhang liang	1
+共变形应变张量	gong bian xing ying bian zhang liang	1
+共存连续介质模式	gong cun lian xu jie zhi mo shi	1
+共振几率	gong zhen ji lv	1
+共振势	gong zhen shi	1
+共振振动	gong zhen zhen dong	1
+共振条件	gong zhen tiao jian	1
+共振管	gong zhen guan	1
+共振线	gong zhen xian	1
+共线力	gong xian li	1
+共线平衡点	gong xian ping heng dian	1
+共线裂缝	gong xian lie feng	1
+共轭图像	gong e tu xiang	1
+共轭应力法	gong e ying li fa	1
+共轭梁	gong e liang	1
+共轭梁法	gong e liang fa	1
+共轭水深	gong e shui shen	1
+共轭波	gong e bo	1
+共轭结构	gong e jie gou	1
+共轭近似理论	gong e jin si li lun	1
+共轴弹道	gong zhou dan dao	1
+共面弹道	gong mian dan dao	1
+共面轨道	gong mian gui dao	1
+养护应力膜	yang hu ying li mo	1
+养护法	yang hu fa	1
+兼容法	jian rong fa	1
+内在剪力强度	nei zai jian li qiang du	1
+内在动力黏度	nei zai dong li nian du	1
+内在压力	nei zai ya li	1
+内在方程序	nei zai fang cheng xu	1
+内在渗透曲线	nei zai shen tou qu xian	1
+内在渗透率	nei zai shen tou lv	1
+内在韧性	nei zai ren xing	1
+内弹道学	nei dan dao xue	1
+内扭距	nei niu ju	1
+内摩擦力	nei mo ca li	1
+内摩擦理论	nei mo ca li lun	1
+内核单元	nei he dan yuan	1
+内核域	nei he yu	1
+内模态	nei mo tai	1
+内流轮机	nei liu lun ji	1
+内部节点	nei bu jie dian	1
+内黏性	nei nian xing	1
+再演性	zai yan xing	1
+再锐化	zai rui hua	1
+冰体力学	bing ti li xue	1
+冰冲蚀	bing chong shi	1
+冰冻作用	bing dong zuo yong	1
+冰冻法	bing dong fa	1
+冲击参数	chong ji can shu	1
+冲击喷嘴	chong ji pen zui	1
+冲击喷流	chong ji pen liu	1
+冲击式轮机	chong ji shi lun ji	1
+冲击模数	chong ji mo shu	1
+冲击水轮	chong ji shui lun	1
+冲击线	chong ji xian	1
+冲击负载	chong ji fu zai	1
+冲刷池	chong shua chi	1
+冲刷速度	chong shua su du	1
+冲剪应力	chong jian ying li	1
+冲力式轨道操作	chong li shi gui dao cao zuo	1
+冲力式轨道转移	chong li shi gui dao zhuan yi	1
+冲压喷射	chong ya pen she	1
+冲压喷射燃烧器	chong ya pen she ran shao qi	1
+冲压引擎	chong ya yin qing	1
+冲压阻力	chong ya zu li	1
+冲射挡板	chong she dang ban	1
+冲积河川	chong ji he chuan	1
+冲积河槽	chong ji he cao	1
+冲缓河川	chong huan he chuan	1
+冲量函数	chong liang han shu	1
+冲量动量原理	chong liang dong liang yuan li	1
+冲量动量方程序	chong liang dong liang fang cheng xu	1
+冲量回应	chong liang hui ying	1
+冷凝液量计	leng ning ye liang ji	1
+冷凝系数	leng ning xi shu	1
+冷凝速率	leng ning su lv	1
+冷却律	leng que lv	1
+冻结应力	dong jie ying li	1
+冻结流	dong jie liu	1
+净承载能力	jing cheng zai neng li	1
+净水头	jing shui tou	1
+准一维流	zhun yi wei liu	1
+准定态过程	zhun ding tai guo cheng	1
+准直光波	zhun zhi guang bo	1
+准调和方程序	zhun tiao he fang cheng xu	1
+准静场问题	zhun jing chang wen ti	1
+准静态应力应变曲线	zhun jing tai ying li ying bian qu xian	1
+准静态过程	zhun jing tai guo cheng	1
+准静态问题	zhun jing tai wen ti	1
+减洪河槽	jian hong he cao	1
+减速波	jian su bo	1
+减速流	jian su liu	1
+减速系数	jian su xi shu	1
+减面燃烧	jian mian ran shao	1
+凝结液	ning jie ye	1
+凝结震波	ning jie zhen bo	1
+凝集限度	ning ji xian du	1
+几何相似	ji he xiang si	1
+几何相似律	ji he xiang si lv	1
+几何等向性	ji he deng xiang xing	1
+几何非稳定性	ji he fei wen ding xing	1
+几何非线性	ji he fei xian xing	1
+几率分布	ji lv fen bu	1
+几率密度分布	ji lv mi du fen bu	1
+几率流量	ji lv liu liang	1
+几率理论	ji lv li lun	1
+几率系数	ji lv xi shu	1
+几率限	ji lv xian	1
+凯勒尔盒子法	kai le er he zi fa	1
+凹入管	ao ru guan	1
+凹形孔口	ao xing kong kou	1
+出口损失	chu kou sun shi	1
+出口速度	chu kou su du	1
+出水高	chu shui gao	1
+函数之自变量	han shu zhi zi bian liang	1
+凿点破裂	zao dian po lie	1
+分体积	fen ti ji	1
+分子动力学理论	fen zi dong li xue li lun	1
+分子吸引	fen zi xi yin	1
+分子平均自由路径	fen zi ping jun zi you lu jing	1
+分子扩散度	fen zi kuo san du	1
+分子扩散性	fen zi kuo san xing	1
+分子泻流	fen zi xie liu	1
+分子热松弛	fen zi re song chi	1
+分子结合	fen zi jie he	1
+分子转移	fen zi zhuan yi	1
+分密度	fen mi du	1
+分岐流	fen qi liu	1
+分岐设备	fen qi she bei	1
+分布力	fen bu li	1
+分布系数	fen bu xi shu	1
+分歧不稳定	fen qi bu wen ding	1
+分矢量	fen shi liang	1
+分离体	fen li ti	1
+分离体图	fen li ti tu	1
+分离应力	fen li ying li	1
+分离流	fen li liu	1
+分离流理论	fen li liu li lun	1
+分贝量度	fen bei liang du	1
+切向分量	qie xiang fen liang	1
+切向波	qie xiang bo	1
+切向流	qie xiang liu	1
+切向适应系数	qie xiang shi ying xi shu	1
+切线力	qie xian li	1
+切面波	qie mian bo	1
+刚体振动	gang ti zhen dong	1
+刚体模态	gang ti mo tai	1
+刚体运动学	gang ti yun dong xue	1
+刚性含物	gang xing han wu	1
+初始压力	chu shi ya li	1
+初始应力	chu shi ying li	1
+初始应变	chu shi ying bian	1
+初始弹性不稳定	chu shi tan xing bu wen ding	1
+初始运动	chu shi yun dong	1
+初损失	chu sun shi	1
+初期衰减	chu qi shuai jian	1
+判认差值	pan ren cha zhi	1
+刻痕试件	ke hen shi jian	1
+前向差分	qian xiang cha fen	1
+前期土壤水分	qian qi tu rang shui fen	1
+前期降水指数	qian qi jiang shui zhi shu	1
+剖面模数	pou mian mo shu	1
+剖面系数	pou mian xi shu	1
+剥离破裂	bo li po lie	1
+剥落块	bo luo kuai	1
+剥蚀燃烧	bo shi ran shao	1
+剩余疲劳寿命	sheng yu pi lao shou ming	1
+剪刚度	jian gang du	1
+剪力乱流	jian li luan liu	1
+剪力图	jian li tu	1
+剪力层	jian li ceng	1
+剪力效应	jian li xiao ying	1
+剪力模态	jian li mo tai	1
+剪力潜变顺从性	jian li qian bian shun cong xing	1
+剪力系数	jian li xi shu	1
+剪力节理	jian li jie li	1
+剪力迟延	jian li chi yan	1
+剪力顺从性	jian li shun cong xing	1
+剪变形理论	jian bian xing li lun	1
+剪应力分布	jian ying li fen bu	1
+剪应力松弛模数	jian ying li song chi mo shu	1
+剪弹性模数	jian tan xing mo shu	1
+副尺度	fu chi du	1
+割面法	ge mian fa	1
+劈裂刻面	pi lie ke mian	1
+劈裂步骤	pi lie bu zhou	1
+劈裂破坏	pi lie po huai	1
+劈裂缝传播	pi lie feng chuan bo	1
+劈裂面	pi lie mian	1
+劈裂韧性	pi lie ren xing	1
+力与力偶系	li yu li ou xi	1
+力之合成	li zhi he cheng	1
+力偶矢量	li ou shi liang	1
+力势函数	li shi han shu	1
+力矩分配法	li ju fen pei fa	1
+力矩图	li ju tu	1
+力矩重分配	li ju chong fen pei	1
+力矩面积法	li ju mian ji fa	1
+力移比	li yi bi	1
+力转换矩阵	li zhuan huan ju zhen	1
+办状河川	ban zhuang he chuan	1
+功率频谱	gong lv pin pu	1
+功率频谱密度	gong lv pin pu mi du	1
+加功硬化	jia gong ying hua	1
+加劲土壤	jia jin tu rang	1
+加强板材	jia qiang ban cai	1
+加权因数	jia quan yin shu	1
+加权留数	jia quan liu shu	1
+加权留数法	jia quan liu shu fa	1
+加权移动平均	jia quan yi dong ping jun	1
+加速仪	jia su yi	1
+加速度之时变量	jia su du zhi shi bian liang	1
+加速度回应谱	jia su du hui ying pu	1
+加速波	jia su bo	1
+加速流	jia su liu	1
+加速表	jia su biao	1
+动力喷嘴	dong li pen zui	1
+动力水头	dong li shui tou	1
+动力相似律	dong li xiang si lv	1
+动力相似性	dong li xiang si xing	1
+动力系数	dong li xi shu	1
+动力飞行弹道	dong li fei xing dan dao	1
+动力飞行阶段	dong li fei xing jie duan	1
+动力黏性系数	dong li nian xing xi shu	1
+动定性	dong ding xing	1
+动床模型	dong chuang mo xing	1
+动态光弹性力学	dong tai guang tan xing li xue	1
+动态力	dong tai li	1
+动态升力	dong tai sheng li	1
+动态吸振器	dong tai xi zhen qi	1
+动态天文学	dong tai tian wen xue	1
+动态应力	dong tai ying li	1
+动态应力强度因数	dong tai ying li qiang du yin shu	1
+动态应变	dong tai ying bian	1
+动态推力	dong tai tui li	1
+动态模数	dong tai mo shu	1
+动态水文学	dong tai shui wen xue	1
+动态破裂韧性	dong tai po lie ren xing	1
+动态裂缝成长	dong tai lie feng cheng zhang	1
+动性不稳定性	dong xing bu wen ding xing	1
+动性动量厚度	dong xing dong liang hou du	1
+动性未知量	dong xing wei zhi liang	1
+动性硬化	dong xing ying hua	1
+动性稳定性	dong xing wen ding xing	1
+动摩擦角	dong ma ca jiao	1
+动水压力	dong shui ya li	1
+动能厚度	dong neng hou du	1
+动轮叶片	dong lun ye pian	1
+动量传递	dong liang chuan di	1
+动量传递理论	dong liang chuan di li lun	1
+动量传递系数	dong liang chuan di xi shu	1
+动量偶	dong liang ou	1
+动量厚度	dong liang hou du	1
+动量守恒律	dong liang shou heng lv	1
+动量扩散度	dong liang kuo san du	1
+动量扩散性	dong liang kuo san xing	1
+动量方程序	dong liang fang cheng xu	1
+动量源	dong liang yuan	1
+动量矢量	dong liang shi liang	1
+动量矩守恒	dong liang ju shou heng	1
+动量积分式	dong liang ji fen shi	1
+动量算子	dong liang suan zi	1
+动量通量	dong liang tong liang	1
+动量阱	dong liang jing	1
+动量面积	dong liang mian ji	1
+动阻力	dong zu li	1
+劳仑兹方程序	lao lun zi fang cheng xu	1
+劳仑兹转换	lao lun zi zhuan huan	1
+劳伦特力	lao lun te li	1
+劳伦特展开式	lao lun te zhan kai shi	1
+劳散斯肯积分	lao san si ken ji fen	1
+势梯度	shi ti du	1
+势流心	shi liu xin	1
+势流理论	shi liu li lun	1
+势能定理	shi neng ding li	1
+包奈定理	bao nai ding li	1
+包恩几率诠释	bao en ji lv quan shi	1
+包恩近似法	bao en jin si fa	1
+包辛尼斯克近似	bao xin ni si ke jin si	1
+包量全集	bao liang quan ji	1
+化学动力学	hua xue dong li xue	1
+匹列数	pi lie shu	1
+匹列模数	pi lie mo shu	1
+升交距角	sheng jiao ju jiao	1
+升力线理论	sheng li xian li lun	1
+升力面理论	sheng li mian li lun	1
+升阻力曲线	sheng zu li qu xian	1
+半共轭径	ban gong e jing	1
+半功率点	ban gong lv dian	1
+半反射镜	ban fan she jing	1
+半喷射	ban pen she	1
+半定系统	ban ding xi tong	1
+半带宽	ban dai kuan	1
+半无限介质	ban wu xian jie zhi	1
+半无限空间	ban wu xian kong jian	1
+半明确系统模态	ban ming que xi tong mo tai	1
+半横径	ban heng jing	1
+半潮港池	ban chao gang chi	1
+半球辐射	ban qiu fu she	1
+半空间轨迹	ban kong jian gui ji	1
+协变性	xie bian xing	1
+协张量	xie zhang liang	1
+单一延散液雾	dan yi yan san ye wu	1
+单一推进剂	dan yi tui jin ji	1
+单一表示	dan yi biao shi	1
+单位涡管	dan wei wo guan	1
+单位脉冲	dan wei mai chong	1
+单位负载方法	dan wei fu zai fang fa	1
+单位阶函数	dan wei jie han shu	1
+单元进程	dan yuan jin cheng	1
+单分子分解火焰	dan fen zi fen jie huo yan	1
+单向剪力流	dan xiang jian li liu	1
+单向复合材料	dan xiang fu he cai liao	1
+单方程乱流模式	dan fang cheng luan liu mo shi	1
+单管测压计	dan guan ce ya ji	1
+单纯单元	dan chun dan yuan	1
+单调收敛	dan diao shou lian	1
+单调数列	dan diao shu lie	1
+单轴向应力	dan zhou xiang ying li	1
+单轴向张力	dan zhou xiang zhang li	1
+卡普兰水轮机	ka pu lan shui lun ji	1
+卡门内插公式	ka men nei cha gong shi	1
+卡门相似性假说	ka men xiang si xing jia shuo	1
+卫星寿命	wei xing shou ming	1
+即时仿真	ji shi fang zhen	1
+卷增极限	juan zeng ji xian	1
+卷增系数	juan zeng xi shu	1
+卷增速度	juan zeng su du	1
+压力势	ya li shi	1
+压力升距	ya li sheng ju	1
+压力梯度功	ya li ti du gong	1
+压力水头	ya li shui tou	1
+压力紊变	ya li wen bian	1
+压力输水道	ya li shu shui dao	1
+压力面	ya li mian	1
+压密比	ya mi bi	1
+压密系数	ya mi xi shu	1
+压抗应变计	ya kang ying bian ji	1
+压抗比例常数	ya kang bi li chang shu	1
+压板测速仪	ya ban ce su yi	1
+压电式转换器	ya dian shi zhuan huan qi	1
+压碎能量	ya sui neng liang	1
+压程曲线	ya cheng qu xian	1
+压管测速仪	ya guan ce su yi	1
+压缩性系数	ya suo xing xi shu	1
+压缩指数	ya suo zhi shu	1
+压缩渗透实验	ya suo shen tou shi yan	1
+压缩百分比	ya suo bai fen bi	1
+压缩震波	ya suo zhen bo	1
+压阻力	ya zu li	1
+压面图	ya mian tu	1
+厚壁圆筒	hou bi yuan tong	1
+厚度比	hou du bi	1
+厚度阻力	hou du zu li	1
+厚弦比	hou xian bi	1
+原子轨函数	yuan zi gui han shu	1
+原时间	yuan shi jian	1
+原生地质构造	yuan sheng di zhi gou zao	1
+原质量	yuan zhi liang	1
+原长度	yuan chang du	1
+参数方程序	can shu fang cheng xu	1
+参考光波	can kao guang bo	1
+参考弹道	can kao dan dao	1
+参考条纹	can kao tiao wen	1
+参考轨道	can kao gui dao	1
+双冲轨道转移	shuang chong gui dao zhuan yi	1
+双凸翼剖面	shuang tu yi pou mian	1
+双套管式热交换器	shuang tao guan shi re jiao huan qi	1
+双悬臂梁	shuang xuan bi liang	1
+双折射皮膜	shuang zhe she pi mo	1
+双方程乱流模式	shuang fang cheng luan liu mo shi	1
+双曲率	shuang qu lv	1
+双曲线弹道	shuang qu xian dan dao	1
+双曲线速度	shuang qu xian su du	1
+双曲轨道残留速率	shuang qu gui dao can liu su lv	1
+双曲轨道超额速度	shuang qu gui dao chao e su du	1
+双曲轨道超额速率	shuang qu gui dao chao e su lv	1
+双椭圆转移轨道	shuang tuo yuan zhuan yi gui dao	1
+双楔翼剖面	shuang xie yi pou mian	1
+双流不稳定性	shuang liu bu wen ding xing	1
+双端点弹道	shuang duan dian dan dao	1
+双谐函数	shuang xie han shu	1
+双谐方程序	shuang xie fang cheng xu	1
+双轴向应变	shuang zhou xiang ying bian	1
+双重波	shuang chong bo	1
+双重相关	shuang chong xiang guan	1
+反作用力矩	fan zuo yong li ju	1
+反凝集作用	fan ning ji zuo yong	1
+反动式水轮	fan dong shi shui lun	1
+反动式轮机	fan dong shi lun ji	1
+反向沙丘	fan xiang sha qiu	1
+反基底矢量	fan ji di shi liang	1
+反对称位移	fan dui chen wei yi	1
+反对称括量	fan dui chen kuo liang	1
+反对称模态	fan dui chen mo tai	1
+反对称矩阵	fan dui chen ju zhen	1
+反对称负载	fan dui chen fu zai	1
+反射式偏极仪	fan she shi pian ji yi	1
+反射算子	fan she suan zi	1
+反常扩散	fan chang kuo san	1
+反常水	fan chang shui	1
+反常表皮效应	fan chang biao pi xiao ying	1
+反平面剪力运动	fan ping mian jian li yun dong	1
+反平面剪变破裂	fan ping mian jian bian po lie	1
+反应机构	fan ying ji gou	1
+反应次数	fan ying ci shu	1
+反应速率常数	fan ying su lv chang shu	1
+反气旋风	fan qi xuan feng	1
+反相转换	fan xiang zhuan huan	1
+反磁性熵	fan ci xing shang	1
+反线性	fan xian xing	1
+反线性算子	fan xian xing suan zi	1
+发声机构	fa sheng ji gou	1
+发声线圈	fa sheng xian quan	1
+发射几率	fa she ji lv	1
+发射坪	fa she ping	1
+发射座	fa she zuo	1
+发射阶段	fa she jie duan	1
+发散波	fa san bo	1
+受制收缩	shou zhi shou suo	1
+受压水舌	shou ya shui she	1
+受束制结构	shou shu zhi jie gou	1
+受激能阶	shou ji neng jie	1
+受约束结构	shou yue shu jie gou	1
+受限地下水	shou xian di xia shui	1
+受限流	shou xian liu	1
+受限资水层	shou xian zi shui ceng	1
+变异值	bian yi zhi	1
+变形周期	bian xing zhou qi	1
+变形张量	bian xing zhang liang	1
+变形梯度	bian xing ti du	1
+变形梯度矩阵	bian xing ti du ju zhen	1
+变形模数	bian xing mo shu	1
+变形边界条件	bian xing bian jie tiao jian	1
+变形阻力	bian xing zu li	1
+变断面梁	bian duan mian liang	1
+变量流	bian liang liu	1
+叠加流体不稳定性	die jia liu ti bu wen ding xing	1
+叠纹模拟全像图	die wen mo ni quan xiang tu	1
+古典动力学	gu dian dong li xue	1
+古典统计力学	gu dian tong ji li xue	1
+可变加速度	ke bian jia su du	1
+可变节矩	ke bian jie ju	1
+可变负载	ke bian fu zai	1
+可变黏度	ke bian nian du	1
+可容性	ke rong xing	1
+可对易算子	ke dui yi suan zi	1
+可对易观察量	ke dui yi guan cha liang	1
+可对易观察量全集	ke dui yi guan cha liang quan ji	1
+可忽略坐标	ke hu lve zuo biao	1
+可挠轴	ke nao zhou	1
+可操纵性	ke cao zong xing	1
+可燃极限	ke ran ji xian	1
+可用水头	ke yong shui tou	1
+可用能量	ke yong neng liang	1
+可移性原理	ke yi xing yuan li	1
+可蚀河槽	ke shi he cao	1
+可见光辐射	ke jian guang fu she	1
+可逆功	ke ni gong	1
+可逆式轮机	ke ni shi lun ji	1
+史东尼波	shi dong ni bo	1
+史丹顿数	shi dan dun shu	1
+史丹顿理论	shi dan dun li lun	1
+史威特阻力公式	shi wei te zu li gong shi	1
+史密特硬度锤	shi mi te ying du chui	1
+史托克斯定律	shi tuo ke si ding lv	1
+史托克斯定理	shi tuo ke si ding li	1
+史托克斯流体	shi tuo ke si liu ti	1
+史托克斯流函数	shi tuo ke si liu han shu	1
+史托克斯阻力定律	shi tuo ke si zu li ding lv	1
+右导函数	you dao han shu	1
+司乃耳折射定律	si nai er zhe she ding lv	1
+司特劳克数	si te lao ke shu	1
+合成应力	he cheng ying li	1
+合成梁	he cheng liang	1
+合成潮	he cheng chao	1
+合成负载	he cheng fu zai	1
+合成量	he cheng liang	1
+合集参数	he ji can shu	1
+吉布士假说	ji bu shi jia shuo	1
+吉布士函数	ji bu shi han shu	1
+吉布士现象	ji bu shi xian xiang	1
+吉布士相位法则	ji bu shi xiang wei fa ze	1
+吉布士自由能	ji bu shi zi you neng	1
+吉拉德轮机	ji la de lun ji	1
+吉殴吉系统	ji ou ji xi tong	1
+同位旋算子	tong wei xuan suan zi	1
+同平面轨道	tong ping mian gui dao	1
+同平面轨道转移	tong ping mian gui dao zhuan yi	1
+同相频谱	tong xiang pin pu	1
+同调射线	tong diao she xian	1
+同转定律	tong zhuan ding lv	1
+同轴全像片	tong zhou quan xiang pian	1
+同量旋	tong liang xuan	1
+同面共点力	tong mian gong dian li	1
+后向差分	hou xiang cha fen	1
+后掠前缘	hou lve qian yuan	1
+后飞分析	hou fei fen xi	1
+向上力	xiang shang li	1
+向心运动	xiang xin yun dong	1
+吕维耳定理	lv wei er ding li	1
+吕维耳方程序	lv wei er fang cheng xu	1
+含水压力曲线	han shui ya li qu xian	1
+含水当量	han shui dang liang	1
+含水指数	han shui zhi shu	1
+含泥水流	han ni shui liu	1
+含泥浓度	han ni nong du	1
+含能涡流	han neng wo liu	1
+吸入速度	xi ru su du	1
+吸取泵	xi qu beng	1
+吸取轮	xi qu lun	1
+吸收发射介质	xi shou fa she jie zhi	1
+吸湿水分	xi shi shui fen	1
+吸着水分	xi zhe shui fen	1
+吸进水头	xi jin shui tou	1
+吹泄速度	chui xie su du	1
+周向应力	zhou xiang ying li	1
+周期力	zhou qi li	1
+周期性介质	zhou qi xing jie zhi	1
+周期性扰动	zhou qi xing rao dong	1
+周期性激荡	zhou qi xing ji dang	1
+周期性轨道	zhou qi xing gui dao	1
+周期流	zhou qi liu	1
+周期涡流	zhou qi wo liu	1
+周次应力	zhou ci ying li	1
+周次应力应变曲线	zhou ci ying li ying bian qu xian	1
+周次应变	zhou ci ying bian	1
+周次比	zhou ci bi	1
+周次硬化	zhou ci ying hua	1
+周次负载	zhou ci fu zai	1
+周次软化	zhou ci ruan hua	1
+周边应力	zhou bian ying li	1
+周边速率	zhou bian su lv	1
+命中点	ming zhong dian	1
+唐尼耳方程序	tang ni er fang cheng xu	1
+唯一性原理	wei yi xing yuan li	1
+商末菲德绕射	shang mo fei de rao she	1
+商末菲德绕射问题	shang mo fei de rao she wen ti	1
+商末菲德辐射条件	shang mo fei de fu she tiao jian	1
+喉面积	hou mian ji	1
+喷嘴出口压力	pen zui chu kou ya li	1
+喷嘴出口速度	pen zui chu kou su du	1
+喷嘴喉	pen zui hou	1
+喷嘴外形	pen zui wai xing	1
+喷嘴水轮	pen zui shui lun	1
+喷嘴系数	pen zui xi shu	1
+喷嘴角度修正因数	pen zui jiao du xiu zheng yin shu	1
+喷射体	pen she ti	1
+喷射力	pen she li	1
+喷射推力	pen she tui li	1
+喷射阻尼	pen she zu ni	1
+喷射阻尼系数	pen she zu ni xi shu	1
+喷水速度	pen shui su du	1
+喷流床	pen liu chuang	1
+喷流形成	pen liu xing cheng	1
+喷雾嘴	pen wu zui	1
+喷雾室	pen wu shi	1
+喷雾流	pen wu liu	1
+喷雾燃烧	pen wu ran shao	1
+囚砂效率	qiu sha xiao lv	1
+四度空间力	si du kong jian li	1
+四边形单元	si bian xing dan yuan	1
+四面体单元	si mian ti dan yuan	1
+回复周期	hui fu zhou qi	1
+回复因数	hui fu yin shu	1
+回应谱	hui ying pu	1
+回旋速度	hui xuan su du	1
+回水函数	hui shui han shu	1
+回水效应	hui shui xiao ying	1
+回水曲线	hui shui qu xian	1
+回水负载	hui shui fu zai	1
+回流连接	hui liu lian jie	1
+回磁共振	hui ci gong zhen	1
+回磁阻尼	hui ci zu ni	1
+回船池	hui chuan chi	1
+回转力偶	hui zhuan li ou	1
+回转周期	hui zhuan zhou qi	1
+回转系统	hui zhuan xi tong	1
+回转罗盘仪	hui zhuan luo pan yi	1
+回转项	hui zhuan xiang	1
+因次推论	yin ci tui lun	1
+因次理论	yin ci li lun	1
+因次齐一性	yin ci qi yi xing	1
+固体摩擦	gu ti mo ca	1
+固体阻尼	gu ti zu ni	1
+固定梁	gu ding liang	1
+固定水分	gu ding shui fen	1
+固定矢量	gu ding shi liang	1
+固定端弯矩	gu ding duan wan ju	1
+固定端梁	gu ding duan liang	1
+固定边	gu ding bian	1
+固态燃料火箭	gu tai ran liao huo jian	1
+固有稳定性	gu you wen ding xing	1
+固端拱	gu duan gong	1
+图像方程序	tu xiang fang cheng xu	1
+圆偏振仪	yuan pian zhen yi	1
+圆偏极化	yuan pian ji hua	1
+圆周裂缝	yuan zhou lie feng	1
+圆周轨道	yuan zhou gui dao	1
+圆周速率	yuan zhou su lv	1
+圆弧剖面	yuan hu pou mian	1
+圆弧曲度	yuan hu qu du	1
+圆形孔口	yuan xing kong kou	1
+圆形梁	yuan xing liang	1
+圆盘摩擦	yuan pan mo ca	1
+圆肘管	yuan zhou guan	1
+圆轨迹	yuan gui ji	1
+圆锥线轨道	yuan zhui xian gui dao	1
+圆锥顶	yuan zhui ding	1
+圆频率	yuan pin lv	1
+土壤力学	tu rang li xue	1
+土壤夯实	tu rang hang shi	1
+土壤孔隙率	tu rang kong xi lv	1
+土壤构造	tu rang gou zao	1
+土壤湿润带	tu rang shi run dai	1
+土壤稳定	tu rang wen ding	1
+土壤试验	tu rang shi yan	1
+土层位	tu ceng wei	1
+土石缓流	tu shi huan liu	1
+土粒架构	tu li jia gou	1
+地下水位图	di xia shui wei tu	1
+地下水位计	di xia shui wei ji	1
+地下水入渗	di xia shui ru shen	1
+地下水压力	di xia shui ya li	1
+地下水增量	di xia shui zeng liang	1
+地下水脊	di xia shui ji	1
+地压力	di ya li	1
+地基反力	di ji fan li	1
+地心坐标系	di xin zuo biao xi	1
+地心惯性坐标系	di xin guan xing zuo biao xi	1
+地球势	di qiu shi	1
+地球惯性坐标系	di qiu guan xing zuo biao xi	1
+地球极半径	di qiu ji ban jing	1
+地球赤道	di qiu chi dao	1
+地球转动	di qiu zhuan dong	1
+地理坐标系	di li zuo biao xi	1
+地质情况	di zhi qing kuang	1
+地质材料	di zhi cai liao	1
+地震加速度	di zhen jia su du	1
+地面下水	di mian xia shui	1
+地面坐标系	di mian zuo biao xi	1
+地面风	di mian feng	1
+场方程序	chang fang cheng xu	1
+均值定理	jun zhi ding li	1
+均分定律	jun fen ding lv	1
+均匀乱流强度	jun yun luan liu qiang du	1
+均匀剪力流	jun yun jian li liu	1
+均匀势流	jun yun shi liu	1
+均匀压力	jun yun ya li	1
+均匀坡度	jun yun po du	1
+均匀壁温	jun yun bi wen	1
+均匀性乱流	jun yun xing luan liu	1
+均匀热通量	jun yun re tong liang	1
+均匀运动	jun yun yun dong	1
+均匀速度	jun yun su du	1
+均方偏差	jun fang pian cha	1
+均方根速率	jun fang gen su lv	1
+均方留数	jun fang liu shu	1
+均熵流	jun shang liu	1
+均能流	jun neng liu	1
+均衡学	jun heng xue	1
+均质流体	jun zhi liu ti	1
+坍陷土流	tan xian tu liu	1
+坐标系基点	zuo biao xi ji dian	1
+块状流	kuai zhuang liu	1
+坠落试验	zhui luo shi yan	1
+坠重试验	zhui chong shi yan	1
+垂直剪力	chui zhi jian li	1
+垂直力	chui zhi li	1
+垂链线曲面锥	chui lian xian qu mian zhui	1
+基曼效应	ji man xiao ying	1
+基本包量	ji ben bao liang	1
+基本因次	ji ben yin ci	1
+基本平面	ji ben ping mian	1
+基本括量	ji ben kuo liang	1
+基本模态	ji ben mo tai	1
+基点坐标系	ji dian zuo biao xi	1
+堆栈顺序	dui zhan shun xu	1
+堰水头	yan shui tou	1
+堰流系数	yan liu xi shu	1
+堰缺口	yan que kou	1
+塑性冲击	su xing chong ji	1
+塑性分析	su xing fen xi	1
+塑性力学	su xing li xue	1
+塑性功	su xing gong	1
+塑性势	su xing shi	1
+塑性崩坏负载	su xing beng huai fu zai	1
+塑性平衡	su xing ping heng	1
+塑性弯曲	su xing wan qu	1
+塑性断面模数	su xing duan mian mo shu	1
+塑性模数	su xing mo shu	1
+塑性波	su xing bo	1
+塑性矩阵	su xing ju zhen	1
+塑性稳定	su xing wen ding	1
+塑性范围	su xing fan wei	1
+塑性设计	su xing she ji	1
+塑性铰	su xing jiao	1
+塑流应力	su liu ying li	1
+塑流法则	su liu fa ze	1
+塑流理论	su liu li lun	1
+墙剪力	qiang jian li	1
+墙边乱流	qiang bian luan liu	1
+增体系数	zeng ti xi shu	1
+增广泛函	zeng guang fan han	1
+增益函数	zeng yi han shu	1
+增量理论	zeng liang li lun	1
+增面燃烧	zeng mian ran shao	1
+墨斐体	mo fei ti	1
+壁摩擦	bi mo ca	1
+壁摩阻系数	bi mo zu xi shu	1
+壁流律	bi liu lv	1
+声反射	sheng fan she	1
+声学互换定理	sheng xue hu huan ding li	1
+声学比抗	sheng xue bi kang	1
+声学比阻	sheng xue bi zu	1
+声学比阻抗	sheng xue bi zu kang	1
+声波传播	sheng bo chuan bo	1
+声波发射	sheng bo fa she	1
+声波吸收	sheng bo xi shou	1
+声波应变计	sheng bo ying bian ji	1
+声波强度	sheng bo qiang du	1
+声波模拟	sheng bo mo ni	1
+声波激发	sheng bo ji fa	1
+声波相滞	sheng bo xiang zhi	1
+声波衰减	sheng bo shuai jian	1
+声波道	sheng bo dao	1
+声波阻尼	sheng bo zu ni	1
+声波阻抗	sheng bo zu kang	1
+声波频散	sheng bo pin san	1
+声波频谱	sheng bo pin pu	1
+声源偶	sheng yuan ou	1
+声源准	sheng yuan zhun	1
+声电模拟	sheng dian mo ni	1
+声纳转换器	sheng na zhuan huan qi	1
+声音学	sheng yin xue	1
+声音强度	sheng yin qiang du	1
+复原力矩	fu yuan li ju	1
+复变剪力模数	fu bian jian li mo shu	1
+复变张力模数	fu bian zhang li mo shu	1
+复变张力潜变模数	fu bian zhang li qian bian mo shu	1
+复变振幅	fu bian zhen fu	1
+复变波数	fu bian bo shu	1
+复变逆转定理	fu bian ni zhuan ding li	1
+复变阻力	fu bian zu li	1
+复合介质	fu he jie zhi	1
+复合区	fu he qu	1
+复合应力	fu he ying li	1
+复合推进剂	fu he tui jin ji	1
+复合断面	fu he duan mian	1
+复合有限单元	fu he you xian dan yuan	1
+复合材料力学	fu he cai liao li xue	1
+复合桁架	fu he heng jia	1
+复合梁	fu he liang	1
+复合面积	fu he mian ji	1
+复域形心	fu yu xing xin	1
+复式截面	fu shi jie mian	1
+复式断面	fu shi duan mian	1
+复式测压计	fu shi ce ya ji	1
+复式管线	fu shi guan xian	1
+复杂桁架	fu za heng jia	1
+复相介质	fu xiang jie zhi	1
+复相燃烧	fu xiang ran shao	1
+外伸梁	wai shen liang	1
+外力场	wai li chang	1
+外压力	wai ya li	1
+外在稳定性	wai zai wen ding xing	1
+外弹道学	wai dan dao xue	1
+外形阻力	wai xing zu li	1
+外插法	wai cha fa	1
+外洋潮	wai yang chao	1
+外流轮机	wai liu lun ji	1
+多冲式轨道转移	duo chong shi gui dao zhuan yi	1
+多原子分子	duo yuan zi fen zi	1
+多变变化	duo bian bian hua	1
+多孔固体	duo kong gu ti	1
+多孔墙	duo kong qiang	1
+多孔管	duo kong guan	1
+多晶体骨材	duo jing ti gu cai	1
+多流道	duo liu dao	1
+多相复合材料	duo xiang fu he cai liao	1
+多转子系统	duo zhuan zi xi tong	1
+多轴应力	duo zhou ying li	1
+多重振动模式	duo chong zhen dong mo shi	1
+大地力	da di li	1
+大地力学	da di li xue	1
+大地应力	da di ying li	1
+大地纬度	da di wei du	1
+大尺度乱流	da chi du luan liu	1
+大气压公式	da qi ya gong shi	1
+大气模式	da qi mo shi	1
+大气表压力	da qi biao ya li	1
+天文坐标系	tian wen zuo biao xi	1
+天文导引	tian wen dao yin	1
+天然河槽	tian ran he cao	1
+太空会合	tai kong hui he	1
+太空力学	tai kong li xue	1
+太空航行器	tai kong hang xing qi	1
+头水位	tou shui wei	1
+夹层全像摄影术	jia ceng quan xiang she ying shu	1
+夹层式单元	jia ceng shi dan yuan	1
+夹紧边缘	jia jin bian yuan	1
+奇异性消除	qi yi xing xiao chu	1
+奇点平衡	qi dian ping heng	1
+孔内变形仪	kong nei bian xing yi	1
+孔口板	kong kou ban	1
+孔口流	kong kou liu	1
+孔口流量计	kong kou liu liang ji	1
+孔口溢洪道	kong kou yi hong dao	1
+孔口系数	kong kou xi shu	1
+孔隙压力	kong xi ya li	1
+孔隙空间	kong xi kong jian	1
+宁静区	ning jing qu	1
+宇称性	yu chen xing	1
+守恒力	shou heng li	1
+守恒性质	shou heng xing zhi	1
+守恒方程序	shou heng fang cheng xu	1
+安全界限	an quan jie xian	1
+完全发展之乱流	wan quan fa zhan zhi luan liu	1
+完全发展流	wan quan fa zhan liu	1
+完全塑性材料	wan quan su xing cai liao	1
+完全收缩	wan quan shou suo	1
+完全气体	wan quan qi ti	1
+完全气体定律	wan quan qi ti ding lv	1
+完全流体	wan quan liu ti	1
+完全液体	wan quan ye ti	1
+完全离子流	wan quan li zi liu	1
+完全运动束制	wan quan yun dong shu zhi	1
+完全运动约束	wan quan yun dong yue shu	1
+定义区域	ding yi qu yu	1
+定压过程	ding ya guo cheng	1
+定容过程	ding rong guo cheng	1
+定床模型	ding chuang mo xing	1
+定波比	ding bo bi	1
+定规反射	ding gui fan she	1
+定规反射面	ding gui fan she mian	1
+定量流	ding liang liu	1
+实质导数	shi zhi dao shu	1
+实际应力	shi ji ying li	1
+实际弹道	shi ji dan dao	1
+实际流体	shi ji liu ti	1
+实验力学	shi yan li xue	1
+容积应力	rong ji ying li	1
+容积应变	rong ji ying bian	1
+容积弹性模数	rong ji tan xing mo shu	1
+容积法	rong ji fa	1
+容积黏性系数	rong ji nian xing xi shu	1
+容许应力	rong xu ying li	1
+容许承载能力	rong xu cheng zai neng li	1
+容许负载	rong xu fu zai	1
+宽缘断面	kuan yuan duan mian	1
+宽缘标	kuan yuan biao	1
+宽顶堰	kuan ding yan	1
+宾汉塑料	bin han su liao	1
+寄生阻力	ji sheng zu li	1
+密切单元	mi qie dan yuan	1
+对地速率	dui di su lv	1
+对应压力	dui ying ya li	1
+对应状态	dui ying zhuang tai	1
+对心撞击	dui xin zhuang ji	1
+对数速度分布	dui shu su du fen bu	1
+对比方程序	dui bi fang cheng xu	1
+对流热传递	dui liu re chuan di	1
+对流热传递系数	dui liu re chuan di xi shu	1
+对流质量传递	dui liu zhi liang chuan di	1
+对流质量传递系数	dui liu zhi liang chuan di xi shu	1
+对流速度	dui liu su du	1
+对称化算子	dui chen hua suan zi	1
+对称模态	dui chen mo tai	1
+对称线	dui chen xian	1
+对称转换	dui chen zhuan huan	1
+对称运动	dui chen yun dong	1
+导引中心	dao yin zhong xin	1
+导引控制系统	dao yin kong zhi xi tong	1
+导引飞弹	dao yin fei dan	1
+导热度	dao re du	1
+封闭体	feng bi ti	1
+封闭型弹簧	feng bi xing tan huang	1
+射流转向器	she liu zhuan xiang qi	1
+射线方程序	she xian fang cheng xu	1
+尖峰压力	jian feng ya li	1
+尖峰强度	jian feng qiang du	1
+尖峰热通量	jian feng re tong liang	1
+尼奎斯特图	ni kui si te tu	1
+尾水头	wei shui tou	1
+尾水平压室	wei shui ping ya shi	1
+尾水管	wei shui guan	1
+尾流律	wei liu lv	1
+尾流扩张	wei liu kuo zhang	1
+尾流损失	wei liu sun shi	1
+局部加速度	ju bu jia su du	1
+局部均匀收敛	ju bu jun yun shou lian	1
+局部外插	ju bu wai cha	1
+局部屈曲	ju bu qu qu	1
+局部极值	ju bu ji zhi	1
+局部相似	ju bu xiang si	1
+局部等向性	ju bu deng xiang xing	1
+局部轴	ju bu zhou	1
+局部速度	ju bu su du	1
+层变流	ceng bian liu	1
+层变流体	ceng bian liu ti	1
+层流化参数	ceng liu hua can shu	1
+层流层	ceng liu ceng	1
+层流底层	ceng liu di ceng	1
+层流扩散火焰	ceng liu kuo san huo yan	1
+层流火焰	ceng liu huo yan	1
+层流薄膜冷凝	ceng liu bo mo leng ning	1
+层流运动	ceng liu yun dong	1
+层间应力	ceng jian ying li	1
+屈曲后形状	qu qu hou xing zhuang	1
+岩内噪音	yan nei zao yin	1
+岩坡破坏	yan po po huai	1
+岩坡稳定	yan po wen ding	1
+岩石品质指针	yan shi pin zhi zhi zhen	1
+峰量时间	feng liang shi jian	1
+崖锥堆积	ya zhui dui ji	1
+嵌套流	qian tao liu	1
+巡航速率	xun hang su lv	1
+工作媒体	gong zuo mei ti	1
+工作应力	gong zuo ying li	1
+工作水头	gong zuo shui tou	1
+工作流体	gong zuo liu ti	1
+工程应力	gong cheng ying li	1
+工程应变	gong cheng ying bian	1
+巨观均质性	ju guan jun zhi xing	1
+巨观组织	ju guan zu zhi	1
+巨规正则分布	ju gui zheng ze fen bu	1
+巨规正则配分函数	ju gui zheng ze pei fen han shu	1
+巨逆断层	ju ni duan ceng	1
+巴歇耳水槽	ba xie er shui cao	1
+巴西瓦耳定理	ba xi wa er ding li	1
+布列特公式	bu lie te gong shi	1
+布拉格折射	bu la ge zhe she	1
+布斯曼双翼机	bu si man shuang yi ji	1
+布朗运动力	bu lang yun dong li	1
+布格耳公式	bu ge er gong shi	1
+布耳矩阵	bu er ju zhen	1
+希耳球状涡流	xi er qiu zhuang wo liu	1
+希耳量水计	xi er liang shui ji	1
+希耳问题	xi er wen ti	1
+帕斯卡三角矩阵	pa si ka san jiao ju zhen	1
+帕斯卡四面体	pa si ka si mian ti	1
+帕桑反曲	pa sang fan qu	1
+帕桑方程序	pa sang fang cheng xu	1
+帕桑比	pa sang bi	1
+帕桑积分	pa sang ji fen	1
+带煞车	dai sha che	1
+带矩阵	dai ju zhen	1
+幂次律流速分布	mi ci lv liu su fen bu	1
+幅结构段	fu jie gou duan	1
+干扰线	gan rao xian	1
+干摩擦模式	gan mo ca mo shi	1
+干水蒸气	gan shui zheng qi	1
+干涉因数	gan she yin shu	1
+干湿球计	gan shi qiu ji	1
+平压井	ping ya jing	1
+平压塔	ping ya ta	1
+平压室	ping ya shi	1
+平压槽	ping ya cao	1
+平均太阳年	ping jun tai yang nian	1
+平均太阳时间	ping jun tai yang shi jian	1
+平均应变	ping jun ying bian	1
+平均应变率	ping jun ying bian lv	1
+平均恒星年	ping jun heng xing nian	1
+平均恒星日	ping jun heng xing ri	1
+平均恒星时	ping jun heng xing shi	1
+平均恒星时间	ping jun heng xing shi jian	1
+平均方位角	ping jun fang wei jiao	1
+平均有效压力	ping jun you xiao ya li	1
+平均法则	ping jun fa ze	1
+平均流	ping jun liu	1
+平均热传系数	ping jun re chuan xi shu	1
+平均速度分布	ping jun su du fen bu	1
+平坦因数	ping tan yin shu	1
+平形线	ping xing xian	1
+平方反比力场	ping fang fan bi li chang	1
+平板负载试验	ping ban fu zai shi yan	1
+平移定理	ping yi ding li	1
+平移能	ping yi neng	1
+平衡之分歧	ping heng zhi fen qi	1
+平衡之稳定度	ping heng zhi wen ding du	1
+平衡坡度	ping heng po du	1
+平衡膨胀	ping heng peng zhang	1
+平面刚架	ping mian gang jia	1
+平面应力破裂	ping mian ying li po lie	1
+平面应变破裂	ping mian ying bian po lie	1
+平面弹性波	ping mian tan xing bo	1
+平面桁架	ping mian heng jia	1
+平面流	ping mian liu	1
+并协原理	bing xie yuan li	1
+幺正转换	yao zheng zhuan huan	1
+广义势能	guang yi shi neng	1
+广义压力	guang yi ya li	1
+广义参数	guang yi can shu	1
+广义应力坐标	guang yi ying li zuo biao	1
+广度性质	guang du xing zhi	1
+序水深	xu shui shen	1
+库仑碰撞	ku lun peng zhuang	1
+库仑磨擦	ku lun mo ca	1
+库仑阻尼	ku lun zu ni	1
+库仑降伏准则	ku lun xiang fu zhun ze	1
+库塔条件	ku ta tiao jian	1
+库密度	ku mi du	1
+库特耳公式	ku te er gong shi	1
+库特耳系数	ku te er xi shu	1
+库页特流	ku ye te liu	1
+应力不变量	ying li bu bian liang	1
+应力修正因数	ying li xiu zheng yin shu	1
+应力偏差	ying li pian cha	1
+应力偏差张量	ying li pian cha zhang liang	1
+应力光学律	ying li guang xue lv	1
+应力光学效应	ying li guang xue xiao ying	1
+应力再分布	ying li zai fen bu	1
+应力冻结	ying li dong jie	1
+应力函数	ying li han shu	1
+应力历程	ying li li cheng	1
+应力周次曲线	ying li zhou ci qu xian	1
+应力奇异性	ying li qi yi xing	1
+应力幅度	ying li fu du	1
+应力应变图	ying li ying bian tu	1
+应力应变曲线	ying li ying bian qu xian	1
+应力应变迟滞环	ying li ying bian chi zhi huan	1
+应力强度	ying li qiang du	1
+应力强度因数	ying li qiang du yin shu	1
+应力强度比	ying li qiang du bi	1
+应力控制	ying li kong zhi	1
+应力放松	ying li fang song	1
+应力梯度	ying li ti du	1
+应力椭球体	ying li tuo qiu ti	1
+应力比	ying li bi	1
+应力流	ying li liu	1
+应力皮膜之动态负载	ying li pi mo zhi dong tai fu zai	1
+应力矢量	ying li shi liang	1
+应力矩阵	ying li ju zhen	1
+应力空间	ying li kong jian	1
+应力缩减因数	ying li suo jian yin shu	1
+应力腐蚀破裂	ying li fu shi po lie	1
+应力范围	ying li fan wei	1
+应力计	ying li ji	1
+应力路径	ying li lu jing	1
+应力轨迹	ying li gui ji	1
+应力转换	ying li zhuan huan	1
+应力集中因数	ying li ji zhong yin shu	1
+应变不变量	ying bian bu bian liang	1
+应变二次方程序	ying bian er ci fang cheng xu	1
+应变位移关系	ying bian wei yi guan xi	1
+应变修正因数	ying bian xiu zheng yin shu	1
+应变光学律	ying bian guang xue lv	1
+应变兼容性	ying bian jian rong xing	1
+应变分布	ying bian fen bu	1
+应变历程	ying bian li cheng	1
+应变周次曲线	ying bian zhou ci qu xian	1
+应变幅度	ying bian fu du	1
+应变控制	ying bian kong zhi	1
+应变梯度	ying bian ti du	1
+应变椭球体	ying bian tuo qiu ti	1
+应变比	ying bian bi	1
+应变灵敏度	ying bian ling min du	1
+应变率历程	ying bian lv li cheng	1
+应变率张量	ying bian lv zhang liang	1
+应变矩阵	ying bian ju zhen	1
+应变硬化假说	ying bian ying hua jia shuo	1
+应变硬化参数	ying bian ying hua can shu	1
+应变硬化指数	ying bian ying hua zhi shu	1
+应变空间	ying bian kong jian	1
+应变老化	ying bian lao hua	1
+应变能密度	ying bian neng mi du	1
+应变能法	ying bian neng fa	1
+应变范围	ying bian fan wei	1
+应变计因数	ying bian ji yin shu	1
+应变路径	ying bian lu jing	1
+应变转换	ying bian zhuan huan	1
+应变集中	ying bian ji zhong	1
+应变集中因数	ying bian ji zhong yin shu	1
+底部曳力	di bu ye li	1
+底面压力	di mian ya li	1
+庖立原理	pao li yuan li	1
+庖立矩阵	pao li ju zhen	1
+庖立空位	pao li kong wei	1
+废阻力	fei zu li	1
+延伸力	yan shen li	1
+延性破坏	yan xing po huai	1
+延性脆性转换	yan xing cui xing zhuan huan	1
+延散曲线	yan san qu xian	1
+延散比	yan san bi	1
+延散系数	yan san xi shu	1
+延时曲线	yan shi qu xian	1
+延迟作用	yan chi zuo yong	1
+延迟弹性	yan chi tan xing	1
+开放型弹簧	kai fang xing tan huang	1
+开管测压计	kai guan ce ya ji	1
+异常潮	yi chang chao	1
+异面弹道	yi mian dan dao	1
+异面轨道	yi mian gui dao	1
+异面轨道转移	yi mian gui dao zhuan yi	1
+引发发射	yin fa fa she	1
+引发流	yin fa liu	1
+引发阻力	yin fa zu li	1
+引发阻力系数	yin fa zu li xi shu	1
+引水槽	yin shui cao	1
+引致流	yin zhi liu	1
+引致速度	yin zhi su du	1
+张力平整破坏	zhang li ping zheng po huai	1
+张力节理	zhang li jie li	1
+张开节理	zhang kai jie li	1
+张量分量	zhang liang fen liang	1
+张量算子	zhang liang suan zi	1
+弧度比	hu du bi	1
+弯曲应变能	wan qu ying bian neng	1
+弯曲损失	wan qu sun shi	1
+弯曲方程序	wan qu fang cheng xu	1
+弯矩图	wan ju tu	1
+弯矩平面	wan ju ping mian	1
+弱交互作用	ruo jiao hu zuo yong	1
+弱水跃	ruo shui yue	1
+弱震波	ruo zhen bo	1
+弹塑性接口	tan su xing jie kou	1
+弹塑性材料	tan su xing cai liao	1
+弹塑性行为	tan su xing xing wei	1
+弹性与黏弹性对应原理	tan xing yu nian tan xing dui ying yuan li	1
+弹性与黏弹性模拟	tan xing yu nian tan xing mo ni	1
+弹性中心	tan xing zhong xin	1
+弹性应力集中因数	tan xing ying li ji zhong yin shu	1
+弹性应变能	tan xing ying bian neng	1
+弹性折合模数	tan xing zhe he mo shu	1
+弹性断面模数	tan xing duan mian mo shu	1
+弹性曲线	tan xing qu xian	1
+弹性模拟	tan xing mo ni	1
+弹性破坏	tan xing po huai	1
+弹性稳定	tan xing wen ding	1
+弹性能模数	tan xing neng mo shu	1
+弹性质	tan xing zhi	1
+弹着角度	tan zhe jiao du	1
+弹着速度	tan zhe su du	1
+弹簧位能	tan huang wei neng	1
+弹簧质量系统	tan huang zhi liang xi tong	1
+弹簧黏性阻尼器模式	tan huang nian xing zu ni qi mo shi	1
+弹道族	dan dao zu	1
+弹道风	dan dao feng	1
+弹道飞弹轨迹	dan dao fei dan gui ji	1
+弹道飞行	dan dao fei xing	1
+强制波	qiang zhi bo	1
+强制涡流	qiang zhi wo liu	1
+强制频率	qiang zhi pin lv	1
+强度性质	qiang du xing zhi	1
+强度缩减因数	qiang du suo jian yin shu	1
+强迫摆动	qiang po bai dong	1
+当地水平	dang di shui ping	1
+当地水平面坐标	dang di shui ping mian zuo biao	1
+当量原理	dang liang yuan li	1
+形心主轴	xing xin zhu zhou	1
+形状因数	xing zhuang yin shu	1
+形状效应	xing zhuang xiao ying	1
+形状系数	xing zhuang xi shu	1
+影响值	ying xiang zhi	1
+影响域	ying xiang yu	1
+彻体力	che ti li	1
+彻体力矩	che ti li ju	1
+往复式引擎	wang fu shi yin qing	1
+径向分量	jing xiang fen liang	1
+径向流	jing xiang liu	1
+径向矩	jing xiang ju	1
+径量子数	jing liang zi shu	1
+循回公式	xun hui gong shi	1
+循环负载	xun huan fu zai	1
+微变形	wei bian xing	1
+微小振幅波	wei xiao zhen fu bo	1
+微尺度乱流	wei chi du luan liu	1
+微振荡	wei zhen dang	1
+微测压计	wei ce ya ji	1
+微粒性	wei li xing	1
+微粒理论	wei li li lun	1
+微结构效应	wei jie gou xiao ying	1
+微裂缝密度	wei lie feng mi du	1
+微裂缝成长	wei lie feng cheng zhang	1
+微观力学	wei guan li xue	1
+微观破裂准则	wei guan po lie zhun ze	1
+微起伏	wei qi fu	1
+微量转动	wei liang zhuan dong	1
+德布罗依波数	de bu luo yi bo shu	1
+心空间	xin kong jian	1
+心脏动力学	xin zang dong li xue	1
+心腔狭容	xin qiang xia rong	1
+快波速	kuai bo su	1
+急变流	ji bian liu	1
+急骤蒸发	ji zhou zheng fa	1
+总冲量	zong chong liang	1
+总动态水头	zong dong tai shui tou	1
+总包热传系数	zong bao re chuan xi shu	1
+总应变	zong ying bian	1
+总曳力	zong ye li	1
+总水头	zong shui tou	1
+总能状况	zong neng zhuang kuang	1
+总阻力	zong zu li	1
+恒定轴	heng ding zhou	1
+恒星际弹道	heng xing ji dan dao	1
+恒比热完全气体	heng bi re wan quan qi ti	1
+悬浮质	xuan fu zhi	1
+悬浮载	xuan fu zai	1
+悬移载	xuan yi zai	1
+悬移载采样器	xuan yi zai cai yang qi	1
+悬臂板	xuan bi ban	1
+惠斯同电桥	hui si tong dian qiao	1
+惠更士原理	hui geng shi yuan li	1
+惯性加速度	guan xing jia su du	1
+惯性动态偶合	guan xing dong tai ou he	1
+惯性压力	guan xing ya li	1
+惯性参数	guan xing can shu	1
+惯性参考坐标系	guan xing can kao zuo biao xi	1
+惯性参考架构	guan xing can kao jia gou	1
+惯性导引系统	guan xing dao yin xi tong	1
+惯性扭矩	guan xing niu ju	1
+惯性效应	guan xing xiao ying	1
+惯性架构	guan xing jia gou	1
+惯性椭球体	guan xing tuo qiu ti	1
+惯性水头	guan xing shui tou	1
+惯性矢量	guan xing shi liang	1
+惯性轴	guan xing zhou	1
+惯性释放	guan xing shi fang	1
+惯性量测组	guan xing liang ce zu	1
+感光乳剂	gan guang ru ji	1
+感光惰性	gan guang duo xing	1
+感应偶极	gan ying ou ji	1
+感应法	gan ying fa	1
+感应电场	gan ying dian chang	1
+感应电阻	gan ying dian zu	1
+感潮河段	gan chao he duan	1
+感潮河道	gan chao he dao	1
+慢波速	man bo su	1
+慢速裂缝成长	man su lie feng cheng zhang	1
+戴隆耐单元	dai long nai dan yuan	1
+戽斗水轮	hu dou shui lun	1
+打击中心	da ji zhong xin	1
+打击角锥	da ji jiao zhui	1
+扩张喷嘴	kuo zhang pen zui	1
+扩张流	kuo zhang liu	1
+扩散势	kuo san shi	1
+扩散火焰	kuo san huo yan	1
+扩散管	kuo san guan	1
+扭偏因数	niu pian yin shu	1
+扭力弯曲运动	niu li wan qu yun dong	1
+扭曲中心	niu qu zhong xin	1
+扭曲应力张量	niu qu ying li zhang liang	1
+扭曲模态	niu qu mo tai	1
+扭曲波	niu qu bo	1
+扭曲能	niu qu neng	1
+扭矩计	niu ju ji	1
+扭转剪力试验	niu zhuan jian li shi yan	1
+扭转屈曲	niu zhuan qu qu	1
+扭转应力	niu zhuan ying li	1
+扭转模数	niu zhuan mo shu	1
+扭转波	niu zhuan bo	1
+扭转流	niu zhuan liu	1
+扭转系统	niu zhuan xi tong	1
+扰动函数	rao dong han shu	1
+扰动力	rao dong li	1
+扰动势能	rao dong shi neng	1
+扰动速度	rao dong su du	1
+承继函数	cheng ji han shu	1
+承继积分	cheng ji ji fen	1
+承载应力	cheng zai ying li	1
+投射算子	tou she suan zi	1
+投射系统	tou she xi tong	1
+抗滑安全系数	kang hua an quan xi shu	1
+折合质量	zhe he zhi liang	1
+抛射体弹道	pao she ti dan dao	1
+抛射体运动	pao she ti yun dong	1
+抛物速率	pao wu su lv	1
+拉力松弛模数	la li song chi mo shu	1
+拉力模态破裂	la li mo tai po lie	1
+拉力模数	la li mo shu	1
+拉姆应力	la mu ying li	1
+拉应变	la ying bian	1
+拉格朗其力学	la ge lang qi li xue	1
+拉梅常数	la mei chang shu	1
+拉梅模态	la mei mo tai	1
+拉瓦喷嘴	la wa pen zui	1
+拟稳态	ni wen tai	1
+拟等向性	ni deng xiang xing	1
+拟线性形式	ni xian xing xing shi	1
+拟速度回应谱	ni su du hui ying pu	1
+拦截点	lan jie dian	1
+拦污栅损失	lan wu zha sun shi	1
+括量全集	kuo liang quan ji	1
+指挥导引	zhi hui dao yin	1
+指数配合法	zhi shu pei he fa	1
+指示平均有效压力	zhi shi ping jun you xiao ya li	1
+指示马力	zhi shi ma li	1
+挑水墩	tiao shui dun	1
+挠度互换定理	nao du hu huan ding li	1
+挠曲函数	nao qu han shu	1
+挠曲刚度	nao qu gang du	1
+挠曲刚度模数	nao qu gang du mo shu	1
+挠曲模态	nao qu mo tai	1
+挠曲波	nao qu bo	1
+振动吸收	zhen dong xi shou	1
+振动平面	zhen dong ping mian	1
+振动配分函数	zhen dong pei fen han shu	1
+振动量子数	zhen dong liang zi shu	1
+振动隔离	zhen dong ge li	1
+振幅比	zhen fu bi	1
+振幅系数	zhen fu xi shu	1
+振荡中心	zhen dang zhong xin	1
+振荡之能量	zhen dang zhi neng liang	1
+振荡时间	zhen dang shi jian	1
+振荡模态	zhen dang mo tai	1
+振荡燃烧	zhen dang ran shao	1
+振荡负载	zhen dang fu zai	1
+振荡量子数	zhen dang liang zi shu	1
+捕获过程	bu huo guo cheng	1
+损失水头	sun shi shui tou	1
+损失系数	sun shi xi shu	1
+损耗顺应模数	sun hao shun ying mo shu	1
+排放速度	pai fang su du	1
+排水吨位	pai shui dun wei	1
+排水系数	pai shui xi shu	1
+排量式泵	pai liang shi beng	1
+接口剪力	jie kou jian li	1
+接触之不连续性	jie chu zhi bu lian xu xing	1
+接触传导性	jie chu chuan dao xing	1
+接触热阻	jie chu re zu	1
+接触系数	jie chu xi shu	1
+接触阻力	jie chu zu li	1
+控制方程序	kong zhi fang cheng xu	1
+推力中心	tui li zhong xin	1
+推力偏位	tui li pian wei	1
+推力效率	tui li xiao lv	1
+推力矢量控制	tui li shi liang kong zhi	1
+推力系数	tui li xi shu	1
+推力线	tui li xian	1
+推力终止	tui li zhong zhi	1
+摄动法	she dong fa	1
+摩擦加热	mo ca jia re	1
+摩擦定律	mo ca ding lv	1
+摩擦水头	mo ca shui tou	1
+摩擦负载	mo ca fu zai	1
+摩擦阻力系数	mo ca zu li xi shu	1
+撕破裂韧性	si po lie ren xing	1
+撕裂模态	si lie mo tai	1
+撕裂能	si lie neng	1
+擎靶系数	qing ba xi shu	1
+支配流量	zhi pei liu liang	1
+支键爆炸	zhi jian bao zha	1
+收敛河槽	shou lian he cao	1
+收敛波	shou lian bo	1
+收缩喷嘴	shou suo pen zui	1
+收缩应变	shou suo ying bian	1
+收缩效应	shou suo xiao ying	1
+收缩极限	shou suo ji xian	1
+收缩流	shou suo liu	1
+收缩程序	shou suo cheng xu	1
+收缩过程	shou suo guo cheng	1
+改向喷嘴	gai xiang pen zui	1
+改向针形喷嘴	gai xiang zhen xing pen zui	1
+放大误差函数	fang da wu cha han shu	1
+放松结构	fang song jie gou	1
+散射因数	san she yin shu	1
+散度算子	san du suan zi	1
+数学模式	shu xue mo shi	1
+数目平均分子量	shu mu ping jun fen zi liang	1
+整体反应次数	zheng ti fan ying ci shu	1
+整体性质	zheng ti xing zhi	1
+整体模数	zheng ti mo shu	1
+整体比重	zheng ti bi zhong	1
+整体流量	zheng ti liu liang	1
+整体温度	zheng ti wen du	1
+文托利喷嘴	wen tuo li pen zui	1
+文托利孔口	wen tuo li kong kou	1
+文托利流量计	wen tuo li liu liang ji	1
+文托利管	wen tuo li guan	1
+文狄势	wen di shi	1
+斑点参考光	ban dian can kao guang	1
+斑点宽度	ban dian kuan du	1
+斑点干涉图像	ban dian gan she tu xiang	1
+斜入射波	xie ru she bo	1
+斜变坐标	xie bian zuo biao	1
+斜向中心冲击	xie xiang zhong xin chong ji	1
+斜向照相法	xie xiang zhao xiang fa	1
+斜唇形入口	xie chun xing ru kou	1
+斜率挠度法	xie lv nao du fa	1
+斜破裂	xie po lie	1
+斜管测压计	xie guan ce ya ji	1
+斜锥体	xie zhui ti	1
+斜面坡	xie mian po	1
+斜面波	xie mian bo	1
+斜面跌水	xie mian die shui	1
+断裂应力	duan lie ying li	1
+断面内核	duan mian nei he	1
+断面因数	duan mian yin shu	1
+断面模数	duan mian mo shu	1
+断面法	duan mian fa	1
+断面积	duan mian ji	1
+方向固定轴	fang xiang gu ding zhou	1
+方向性因数	fang xiang xing yin shu	1
+方向性指数	fang xiang xing zhi shu	1
+方形破裂	fang xing po lie	1
+方形穴流	fang xing xue liu	1
+方缘孔口	fang yuan kong kou	1
+旁通水道	pang tong shui dao	1
+旋叶轮机	xuan ye lun ji	1
+旋杯式流速计	xuan bei shi liu su ji	1
+旋流水道	xuan liu shui dao	1
+旋转不平衡	xuan zhuan bu ping heng	1
+旋转剪力运动	xuan zhuan jian li yun dong	1
+旋转圆盘	xuan zhuan yuan pan	1
+旋转坐标系	xuan zhuan zuo biao xi	1
+旋转张量	xuan zhuan zhang liang	1
+旋转椭球体	xuan zhuan tuo qiu ti	1
+旋转涡流	xuan zhuan wo liu	1
+旋转能	xuan zhuan neng	1
+旋转配分函数	xuan zhuan pei fen han shu	1
+旋风器	xuan feng qi	1
+无效水分	wu xiao shui fen	1
+无线电波导引	wu xian dian bo dao yin	1
+无阻尼吸振器	wu zu ni xi zhen qi	1
+无阻尼强迫振动	wu zu ni qiang po zhen dong	1
+无阻尼振动	wu zu ni zhen dong	1
+无阻尼自由振动	wu zu ni zi you zhen dong	1
+无限小应变	wu xian xiao ying bian	1
+无限小应变分量	wu xian xiao ying bian fen liang	1
+无限小扰动	wu xian xiao rao dong	1
+无限小转换	wu xian xiao zhuan huan	1
+日内瓦间歇运动机构	ri nei wa jian xie yun dong ji gou	1
+旦倍耳分子模式	dan bei er fen zi mo shi	1
+时均运动	shi jun yun dong	1
+时均速度分布	shi jun su du fen bu	1
+时差窗	shi cha chuang	1
+时移算子	shi yi suan zi	1
+时空相关	shi kong xiang guan	1
+时间平均值	shi jian ping jun zhi	1
+时间温度对应	shi jian wen du dui ying	1
+时间相关系数	shi jian xiang guan xi shu	1
+时间硬化定律	shi jian ying hua ding lv	1
+时间频谱	shi jian pin pu	1
+明渠流	ming qu liu	1
+星形齿轮	xing xing chi lun	1
+春分点退转	chun fen dian tui zhuan	1
+显像内核	xian xiang nei he	1
+晶体形成	jing ti xing cheng	1
+晶界破裂	jing jie po lie	1
+暂态传播	zan tai chuan bo	1
+暂态压	zan tai ya	1
+暂态回应	zan tai hui ying	1
+暂态波	zan tai bo	1
+暂态潜变	zan tai qian bian	1
+暂态激荡	zan tai ji dang	1
+暂态热传导	zan tai re chuan dao	1
+暂态热流	zan tai re liu	1
+暂态系统	zan tai xi tong	1
+暂态自由振动	zan tai zi you zhen dong	1
+暂态衰减	zan tai shuai jian	1
+暂态运动	zan tai yun dong	1
+暂态震波谱	zan tai zhen bo pu	1
+暂时轴线	zan shi zhou xian	1
+暂驻轨道	zan zhu gui dao	1
+曲折因数	qu zhe yin shu	1
+曲率面积法	qu lv mian ji fa	1
+曲线之方形法	qu xian zhi fang xing fa	1
+曲线坐标系	qu xian zuo biao xi	1
+曲震波	qu zhen bo	1
+曳力系数	ye li xi shu	1
+曳引力	ye yin li	1
+曼宁公式	man ning gong shi	1
+曼宁系数	man ning xi shu	1
+最佳水力断面	zui jia shui li duan mian	1
+最大主应力	zui da zhu ying li	1
+最大主应变	zui da zhu ying bian	1
+最大剪力理论	zui da jian li li lun	1
+最大剪应力	zui da jian ying li	1
+最大剪应力理论	zui da jian ying li li lun	1
+最大射程弹道	zui da she cheng dan dao	1
+最大应力理论	zui da ying li li lun	1
+最大应变理论	zui da ying bian li lun	1
+最大应变能理论	zui da ying bian neng li lun	1
+最大弯度	zui da wan du	1
+最大法向应力理论	zui da fa xiang ying li li lun	1
+最大畸变能理论	zui da ji bian neng li lun	1
+最大航程弹道	zui da hang cheng dan dao	1
+最小功原理	zui xiao gong yuan li	1
+最小势能理论	zui xiao shi neng li lun	1
+最小平方原理	zui xiao ping fang yuan li	1
+最小应变能	zui xiao ying bian neng	1
+最小点燃能	zui xiao dian ran neng	1
+最小能量弹道	zui xiao neng liang dan dao	1
+最小能量理论	zui xiao neng liang li lun	1
+最小补能	zui xiao bu neng	1
+最小轨道能	zui xiao gui dao neng	1
+最小重量设计	zui xiao zhong liang she ji	1
+最小面	zui xiao mian	1
+最省燃料飞行路径	zui sheng ran liao fei xing lu jing	1
+最短时间弹道	zui duan shi jian dan dao	1
+最短时间飞行路径	zui duan shi jian fei xing lu jing	1
+最短飞行路径	zui duan fei xing lu jing	1
+月心坐标系	yue xin zuo biao xi	1
+月球理论	yue qiu li lun	1
+月球航行	yue qiu hang xing	1
+月轨内空间	yue gui nei kong jian	1
+月面坐标系	yue mian zuo biao xi	1
+有心场法	you xin chang fa	1
+有效势	you xiao shi	1
+有效土壤含水量	you xiao tu rang han shui liang	1
+有效均匀性	you xiao jun yun xing	1
+有效容量	you xiao rong liang	1
+有效应力	you xiao ying li	1
+有效模数	you xiao mo shu	1
+有效比重	you xiao bi zhong	1
+有效水头	you xiao shui tou	1
+有效流量	you xiao liu liang	1
+有效速度	you xiao su du	1
+有效马力	you xiao ma li	1
+有理力学	you li li xue	1
+有理相关模式	you li xiang guan mo shi	1
+有限体积法	you xian ti ji fa	1
+有限单元法	you xian dan yuan fa	1
+有限带板法	you xian dai ban fa	1
+有限幅度波	you xian fu du bo	1
+有限应变	you xian ying bian	1
+有领轴承	you ling zhou cheng	1
+未扰动样本	wei rao dong yang ben	1
+未饱和土壤	wei bao he tu rang	1
+未饱和水蒸汽	wei bao he shui zheng qi	1
+末期衰减	mo qi shuai jian	1
+机械共振	ji xie gong zhen	1
+机械应变计	ji xie ying bian ji	1
+机械抗力	ji xie kang li	1
+机械阻力	ji xie zu li	1
+机械阻抗	ji xie zu kang	1
+机械黏性	ji xie nian xing	1
+机电模拟	ji dian mo ni	1
+杆单元	gan dan yuan	1
+杆振动	gan zhen dong	1
+杆浮标	gan fu biao	1
+李亚波诺夫函数	li ya bo nuo fu han shu	1
+李亚波诺夫定理	li ya bo nuo fu ding li	1
+李亚波诺夫稳定	li ya bo nuo fu wen ding	1
+材料动力性质	cai liao dong li xing zhi	1
+材料母体	cai liao mu ti	1
+材料等向性	cai liao deng xiang xing	1
+杜格代耳裂缝	du ge dai er lie feng	1
+杜福耳效应	du fu er xiao ying	1
+束制力	shu zhi li	1
+束制度	shu zhi du	1
+束口堰	shu kou yan	1
+束缚结构	shu fu jie gou	1
+条纹偏移	tiao wen pian yi	1
+条纹定位法	tiao wen ding wei fa	1
+条纹层	tiao wen ceng	1
+条纹常数	tiao wen chang shu	1
+条纹序	tiao wen xu	1
+条纹投影技术	tiao wen tou ying ji shu	1
+条纹投影面	tiao wen tou ying mian	1
+条纹控制	tiao wen kong zhi	1
+条纹矢量	tiao wen shi liang	1
+条纹视差	tiao wen shi cha	1
+条纹轨迹函数	tiao wen gui ji han shu	1
+条纹锐化	tiao wen rui hua	1
+条纹面	tiao wen mian	1
+来流速度	lai liu su du	1
+杨格条纹	yang ge tiao wen	1
+杨格模数	yang ge mo shu	1
+杨氏条纹	yang shi tiao wen	1
+杨氏模数	yang shi mo shu	1
+杰瑞特音响应变计	jie rui te yin xiang ying bian ji	1
+松弛函数	song chi han shu	1
+松弛因数	song chi yin shu	1
+松弛时间分布	song chi shi jian fen bu	1
+松弛模数	song chi mo shu	1
+松弛特性	song chi te xing	1
+松弛谱	song chi pu	1
+极值法	ji zhi fa	1
+极惯性矩	ji guan xing ju	1
+极挤压	ji ji ya	1
+极限力矩	ji xian li ju	1
+极限应变	ji xian ying bian	1
+极限循环	ji xian xun huan	1
+极限承载能力	ji xian cheng zai neng li	1
+极限设计	ji xian she ji	1
+极限负载	ji xian fu zai	1
+极限负载设计	ji xian fu zai she ji	1
+极限轨迹	ji xian gui ji	1
+极限阻力	ji xian zu li	1
+构形熵	gou xing shang	1
+析光板	xi guang ban	1
+林氏稳定理论	lin shi wen ding li lun	1
+枯竭曲线	ku jie qu xian	1
+柔软能	rou ruan neng	1
+柔软链理论	rou ruan lian li lun	1
+柯瑞来力	ke rui lai li	1
+柯瑞来加速度	ke rui lai jia su du	1
+柯莫戈洛夫假说	ke mo ge luo fu jia shuo	1
+柯莫戈洛夫局部尺度	ke mo ge luo fu ju bu chi du	1
+柯西初值问题	ke xi chu zhi wen ti	1
+柯西动量方程序	ke xi dong liang fang cheng xu	1
+柯西组成方程序	ke xi zu cheng fang cheng xu	1
+柯西问题	ke xi wen ti	1
+柱形弯曲	zhu xing wan qu	1
+柱形槽	zhu xing cao	1
+柱形波	zhu xing bo	1
+柱形缺陷	zhu xing que xian	1
+栅极扭曲	shan ji niu qu	1
+栅极法	shan ji fa	1
+标准大气水头	biao zhun da qi shui tou	1
+标准步推法	biao zhun bu tui fa	1
+标称应力	biao cheng ying li	1
+标称弹道	biao cheng dan dao	1
+标称直径	biao cheng zhi jing	1
+栓状流	shuan zhuang liu	1
+样本频谱	yang ben pin pu	1
+核子结构	he zi jie gou	1
+格子梁系统	ge zi liang xi tong	1
+格林威治太阳时	ge lin wei zhi tai yang shi	1
+格林威治平均时间	ge lin wei zhi ping jun shi jian	1
+格林定理	ge lin ding li	1
+格林应变张量	ge lin ying bian zhang liang	1
+格林组合方程序	ge lin zu he fang cheng xu	1
+格点系统	ge dian xi tong	1
+梁之侧向不稳定性	liang zhi ce xiang bu wen ding xing	1
+梁之侧向振动	liang zhi ce xiang zhen dong	1
+梁之反力	liang zhi fan li	1
+梁之塑性分析	liang zhi su xing fen xi	1
+梁之塑性断面模数	liang zhi su xing duan mian mo shu	1
+梁之弹性曲线	liang zhi tan xing qu xian	1
+梁之扭曲中心	liang zhi niu qu zhong xin	1
+梁之挠曲公式	liang zhi nao qu gong shi	1
+梁之支承	liang zhi zhi cheng	1
+梁之曲率	liang zhi qu lv	1
+梁之模态	liang zhi mo tai	1
+梁之模态分析	liang zhi mo tai fen xi	1
+梁之跨度	liang zhi kua du	1
+梁单元	liang dan yuan	1
+梅林转换	mei lin zhuan huan	1
+梯度矩阵	ti du ju zhen	1
+梯形堰	ti xing yan	1
+梯状近似法	ti zhuang jin si fa	1
+检潮室	jian chao shi	1
+棱柱形梁	leng zhu xing liang	1
+棱柱形河槽	leng zhu xing he cao	1
+椭圆偏极化	tuo yuan pian ji hua	1
+椭圆弹道	tuo yuan dan dao	1
+椭圆方程序	tuo yuan fang cheng xu	1
+槽形钢	cao xing gang	1
+模态之正交式	mo tai zhi zheng jiao shi	1
+模态形状	mo tai xing zhuang	1
+模态转换	mo tai zhuan huan	1
+模态重叠法	mo tai chong die fa	1
+模态阻尼比	mo tai zu ni bi	1
+模数比	mo shu bi	1
+横向剪力	heng xiang jian li	1
+横向剪应力	heng xiang jian ying li	1
+横向坡度	heng xiang po du	1
+横向射程	heng xiang she cheng	1
+横向应变效应	heng xiang ying bian xiao ying	1
+横向弹性模数	heng xiang tan xing mo shu	1
+横向流	heng xiang liu	1
+横向等向性	heng xiang deng xiang xing	1
+横向等向性材料	heng xiang deng xiang xing cai liao	1
+横向负载	heng xiang fu zai	1
+横向风	heng xiang feng	1
+横断面等向性纤维	heng duan mian deng xiang xing xian wei	1
+次临界流	ci lin jie liu	1
+次临界裂隙成长	ci lin jie lie xi cheng zhang	1
+次临界速度	ci lin jie su du	1
+次大气压	ci da qi ya	1
+次正常压力	ci zheng chang ya li	1
+次生地质构造	ci sheng di zhi gou zao	1
+次级主应力	ci ji zhu ying li	1
+次级条纹	ci ji tiao wen	1
+次级松弛	ci ji song chi	1
+次结构法	ci jie gou fa	1
+次谐和函数	ci xie he han shu	1
+次谐和振荡	ci xie he zhen dang	1
+次阻尼振动	ci zu ni zhen dong	1
+次音速	ci yin su	1
+次音速流	ci yin su liu	1
+次音速流场	ci yin su liu chang	1
+次音速空气动力学	ci yin su kong qi dong li xue	1
+次音速风洞	ci yin su feng dong	1
+欧拉导函数	ou la dao han shu	1
+欧拉平均尺度	ou la ping jun chi du	1
+欧拉应变张量	ou la ying bian zhang liang	1
+欧拉微尺度	ou la wei chi du	1
+欧拉微时间尺度	ou la wei shi jian chi du	1
+欧拉方程序	ou la fang cheng xu	1
+欧拉时间相关	ou la shi jian xiang guan	1
+欧拉时间积分尺度	ou la shi jian ji fen chi du	1
+欧拉曲线	ou la qu xian	1
+欧拉相关系数	ou la xiang guan xi shu	1
+欧拉积分尺度	ou la ji fen chi du	1
+欧拉积分法	ou la ji fen fa	1
+欧拉空间相关	ou la kong jian xiang guan	1
+欧拉能谱	ou la neng pu	1
+欧拉负载	ou la fu zai	1
+欧辛张量	ou xin zhang liang	1
+正交包量	zheng jiao bao liang	1
+正交定理	zheng jiao ding li	1
+正交异向性板	zheng jiao yi xiang xing ban	1
+正交括量	zheng jiao kuo liang	1
+正交条件	zheng jiao tiao jian	1
+正交正规函数	zheng jiao zheng gui han shu	1
+正交正规矢量	zheng jiao zheng gui shi liang	1
+正交系统	zheng jiao xi tong	1
+正交线	zheng jiao xian	1
+正交轴向同性材料	zheng jiao zhou xiang tong xing cai liao	1
+正交选点法	zheng jiao xuan dian fa	1
+正准动量	zheng zhun dong liang	1
+正准形式	zheng zhun xing shi	1
+正准转换	zheng zhun zhuan huan	1
+正切性气体	zheng qie xing qi ti	1
+正切损失	zheng qie sun shi	1
+正切模数	zheng qie mo shu	1
+正则分布函数	zheng ze fen bu han shu	1
+正割模数	zheng ge mo shu	1
+正半焦距	zheng ban jiao ju	1
+正压流体	zheng ya liu ti	1
+正向中心冲击	zheng xiang zhong xin chong ji	1
+正常剖面	zheng chang pou mian	1
+正常压密土壤	zheng chang ya mi tu rang	1
+正常模态	zheng chang mo tai	1
+正常水头	zheng chang shui tou	1
+正常水深	zheng chang shui shen	1
+正常流	zheng chang liu	1
+正弦回应	zheng xian hui ying	1
+正排量式泵	zheng pai liang shi beng	1
+正比阻尼	zheng bi zu ni	1
+正规坐标	zheng gui zuo biao	1
+正规奇异点	zheng gui qi yi dian	1
+正规点	zheng gui dian	1
+正震波	zheng zhen bo	1
+死断层	si duan ceng	1
+死水区	si shui qu	1
+残留下渗	can liu xia shen	1
+残留应变	can liu ying bian	1
+残留环流	can liu huan liu	1
+残留表土	can liu biao tu	1
+残留速度	can liu su du	1
+残留速率	can liu su lv	1
+比例因数	bi li yin shu	1
+比例导航	bi li dao hang	1
+比例效应	bi li xiao ying	1
+比例限	bi li xian	1
+比冲量	bi chong liang	1
+比反应速率常数	bi fan ying su lv chang shu	1
+比推力	bi tui li	1
+比水头	bi shui tou	1
+比水深	bi shui shen	1
+比渗透率	bi shen tou lv	1
+比热比	bi re bi	1
+比率试验	bi lv shi yan	1
+比速率	bi su lv	1
+比重计法	bi zhong ji fa	1
+比重量	bi zhong liang	1
+毛细移动	mao xi yi dong	1
+毛细管下降	mao xi guan xia jiang	1
+毛细管力	mao xi guan li	1
+毛细管升距	mao xi guan sheng ju	1
+毛细管升高度	mao xi guan sheng gao du	1
+毛细管张力	mao xi guan zhang li	1
+毛细管抽送	mao xi guan chou song	1
+毛细管效应	mao xi guan xiao ying	1
+毛细管水分	mao xi guan shui fen	1
+毛细管水头	mao xi guan shui tou	1
+毛细管水容量	mao xi guan shui rong liang	1
+毛细管流	mao xi guan liu	1
+毛细管现象	mao xi guan xian xiang	1
+毛细管边缘	mao xi guan bian yuan	1
+气体应变计	qi ti ying bian ji	1
+气体弹性力学	qi ti tan xing li xue	1
+气体性质	qi ti xing zhi	1
+气力控制	qi li kong zhi	1
+气力运送	qi li yun song	1
+气动力负载	qi dong li fu zai	1
+气动模拟	qi dong mo ni	1
+气泡流动	qi pao liu dong	1
+气相分散	qi xiang fen san	1
+水下浮标	shui xia fu biao	1
+水中噪音	shui zhong zao yin	1
+水中声学	shui zhong sheng xue	1
+水中感音器	shui zhong gan yin qi	1
+水中通信	shui zhong tong xin	1
+水中音测	shui zhong yin ce	1
+水井函数	shui jing han shu	1
+水位回升法	shui wei hui sheng fa	1
+水位比	shui wei bi	1
+水冲蚀	shui chong shi	1
+水力光滑管	shui li guang hua guan	1
+水力发动机	shui li fa dong ji	1
+水力发电学	shui li fa dian xue	1
+水力坡线	shui li po xian	1
+水力工程	shui li gong cheng	1
+水力弹性力学	shui li tan xing li xue	1
+水力效率	shui li xiao lv	1
+水力泵	shui li beng	1
+水力测功器	shui li ce gong qi	1
+水力测功机	shui li ce gong ji	1
+水力深度	shui li shen du	1
+水力直径	shui li zhi jing	1
+水力粗糙管	shui li cu cao guan	1
+水动力模拟	shui dong li mo ni	1
+水压瞬变	shui ya shun bian	1
+水压计面	shui ya ji mian	1
+水工模型	shui gong mo xing	1
+水平河槽	shui ping he cao	1
+水库滞留	shui ku zhi liu	1
+水库演算	shui ku yan suan	1
+水文演算	shui wen yan suan	1
+水流断面深度	shui liu duan mian shen du	1
+水流深度	shui liu shen du	1
+水理学	shui li xue	1
+水理演算	shui li yan suan	1
+水电模拟	shui dian mo ni	1
+水线断面	shui xian duan mian	1
+水蒸汽图表	shui zheng qi tu biao	1
+水锤作用	shui chui zuo yong	1
+水震波	shui zhen bo	1
+水面曲线	shui mian qu xian	1
+水面浮标	shui mian fu biao	1
+水风洞	shui feng dong	1
+永久凋萎点	yong jiu diao wei dian	1
+永久凋萎系数	yong jiu diao wei xi shu	1
+汉克耳转换	han ke er zhuan huan	1
+池式沸腾	chi shi fei teng	1
+汽液接口	qi ye jie kou	1
+沙丘模拟法	sha qiu mo ni fa	1
+沙宾方程序	sha bin fang cheng xu	1
+沙瑞特效应	sha rui te xiao ying	1
+河川力学	he chuan li xue	1
+河床升高	he chuang sheng gao	1
+河床质	he chuang zhi	1
+河床载	he chuang zai	1
+河床载采样器	he chuang zai cai yang qi	1
+河槽线	he cao xian	1
+沸水反应器	fei shui fan ying qi	1
+沸腾曲线	fei teng qu xian	1
+沸腾极限	fei teng ji xian	1
+沸腾热传系数	fei teng re chuan xi shu	1
+治理水深	zhi li shui shen	1
+沿岸流速	yan an liu su	1
+泄压圆锥	xie ya yuan zhui	1
+法兰西斯轮机	fa lan xi si lun ji	1
+法向升力	fa xiang sheng li	1
+法向压力	fa xiang ya li	1
+法向坐标	fa xiang zuo biao	1
+法向应力	fa xiang ying li	1
+法向应变	fa xiang ying bian	1
+法向负载	fa xiang fu zai	1
+法向轴	fa xiang zhou	1
+法向适应系数	fa xiang shi ying xi shu	1
+泛函数	fan han shu	1
+泡沫流	pao mo liu	1
+泡状模态	pao zhuang mo tai	1
+波传播	bo chuan bo	1
+波前区分	bo qian qu fen	1
+波前法	bo qian fa	1
+波力计	bo li ji	1
+波动函数	bo dong han shu	1
+波动方程序	bo dong fang cheng xu	1
+波动衰减	bo dong shuai jian	1
+波变形	bo bian xing	1
+波司气体统计法	bo si qi ti tong ji fa	1
+波姆扩散	bo mu kuo san	1
+波子曼分布	bo zi man fen bu	1
+波子曼定律	bo zi man ding lv	1
+波子曼方程序	bo zi man fang cheng xu	1
+波子曼条件	bo zi man tiao jian	1
+波尖锐度	bo jian rui du	1
+波峰水位指示计	bo feng shui wei zhi shi ji	1
+波引漂流	bo yin piao liu	1
+波形圆板	bo xing yuan ban	1
+波形壁管	bo xing bi guan	1
+波折射图	bo zhe she tu	1
+波推力	bo tui li	1
+波搅和	bo jiao huo	1
+波散射	bo san she	1
+波曳力	bo ye li	1
+波水线	bo shui xian	1
+波浪水槽	bo lang shui cao	1
+波浪浅化	bo lang qian hua	1
+波浪涌升	bo lang yong sheng	1
+波浪涌高	bo lang yong gao	1
+波浪能量	bo lang neng liang	1
+波浪衰减	bo lang shuai jian	1
+波浪衰减距离	bo lang shuai jian ju li	1
+波浪轨迹	bo lang gui ji	1
+波浪风升	bo lang feng sheng	1
+波消减	bo xiao jian	1
+波状水跃	bo zhuang shui yue	1
+波状流	bo zhuang liu	1
+波状面	bo zhuang mian	1
+波粒子速度	bo li zi su du	1
+波绕射	bo rao she	1
+波绕射图	bo rao she tu	1
+波绕射系数	bo rao she xi shu	1
+波群调制	bo qun tiao zhi	1
+波能传播	bo neng chuan bo	1
+波能损失	bo neng sun shi	1
+波能系数	bo neng xi shu	1
+波谱分析仪	bo pu fen xi yi	1
+波辐射	bo fu she	1
+波达管口	bo da guan kou	1
+波速比	bo su bi	1
+波长带	bo chang dai	1
+波长常数	bo chang chang shu	1
+波阻力	bo zu li	1
+波阻力系数	bo zu li xi shu	1
+波频率	bo pin lv	1
+波高系数	bo gao xi shu	1
+泥沙输送系数	ni sha shu song xi shu	1
+注入速度	zhu ru su du	1
+泰勒不稳定性	tai le bu wen ding xing	1
+泰勒假说	tai le jia shuo	1
+泰勒涡流输送理论	tai le wo liu shu song li lun	1
+泰迪法	tai di fa	1
+洋流分布图	yang liu fen bu tu	1
+洛士比数	luo shi bi shu	1
+洪峰水位指示计	hong feng shui wei zhi shi ji	1
+洪水位剖面	hong shui wei pou mian	1
+洪水水文学	hong shui shui wen xue	1
+洪水波	hong shui bo	1
+活化复合体	huo hua fu he ti	1
+活塞方向函数	huo sai fang xiang han shu	1
+活塞质量负载	huo sai zhi liang fu zai	1
+活塞阻抗函数	huo sai zu kang han shu	1
+活负载	huo fu zai	1
+流之分离	liu zhi fen li	1
+流体化床	liu ti hua chuang	1
+流体团	liu ti tuan	1
+流体弹性力学	liu ti tan xing li xue	1
+流体性质	liu ti xing zhi	1
+流体球	liu ti qiu	1
+流体粒子	liu ti li zi	1
+流体行为	liu ti xing wei	1
+流体质点	liu ti zhi dian	1
+流体运动学	liu ti yun dong xue	1
+流况发展	liu kuang fa zhan	1
+流况形成	liu kuang xing cheng	1
+流况试验	liu kuang shi yan	1
+流况量测	liu kuang liang ce	1
+流动不稳定性	liu dong bu wen ding xing	1
+流动减黏性	liu dong jian nian xing	1
+流动减黏流体	liu dong jian nian liu ti	1
+流动可视化	liu dong ke shi hua	1
+流动稳定性	liu dong wen ding xing	1
+流变简化流体	liu bian jian hua liu ti	1
+流域模式	liu yu mo shi	1
+流水口	liu shui kou	1
+流沙状况	liu sha zhuang kuang	1
+流片法	liu pian fa	1
+流砂条件	liu sha tiao jian	1
+流线型体	liu xian xing ti	1
+流线流	liu xian liu	1
+流线运动	liu xian yun dong	1
+流通系数	liu tong xi shu	1
+流速分布曲线	liu su fen bu qu xian	1
+流速检定曲线	liu su jian ding qu xian	1
+流速系数	liu su xi shu	1
+流速面积法	liu su mian ji fa	1
+流量水位曲线	liu liang shui wei qu xian	1
+流量连续性	liu liang lian xu xing	1
+流黏土	liu nian tu	1
+浅化系数	qian hua xi shu	1
+浅水波	qian shui bo	1
+测不准关系	ce bu zhun guan xi	1
+测功计	ce gong ji	1
+测压管压力梯度	ce ya guan ya li ti du	1
+测压管水头	ce ya guan shui tou	1
+测压计	ce ya ji	1
+测向仪	ce xiang yi	1
+测渗仪	ce shen yi	1
+测透定理	ce tou ding li	1
+浓度效应	nong du xiao ying	1
+浪潮冲洗	lang chao chong xi	1
+浪花线	lang hua xian	1
+浮力负载	fu li fu zai	1
+浮控门	fu kong men	1
+浮桶吊索	fu tong diao suo	1
+浮面曲线	fu mian qu xian	1
+海勒斯图	hai le si tu	1
+海岸流	hai an liu	1
+海岸流速	hai an liu su	1
+海岸漂沙	hai an piao sha	1
+海森堡不确定原理	hai sen bao bu que ding yuan li	1
+海森堡假说	hai sen bao jia shuo	1
+海森堡力	hai sen bao li	1
+海森堡动态变量	hai sen bao dong tai bian liang	1
+海森堡表示	hai sen bao biao shi	1
+海洋水位	hai yang shui wei	1
+海洋流速	hai yang liu su	1
+浸蚀常数	jin shi chang shu	1
+涂膜应力	tu mo ying li	1
+消失性模态	xiao shi xing mo tai	1
+消散耐久性	xiao san nai jiu xing	1
+消耗函数	xiao hao han shu	1
+消耗尺度	xiao hao chi du	1
+消耗性力	xiao hao xing li	1
+消能尺度	xiao neng chi du	1
+涌泉地层	yong quan di ceng	1
+涌泉性	yong quan xing	1
+涌泉流	yong quan liu	1
+涡旋形成	wo xuan xing cheng	1
+涡流室	wo liu shi	1
+涡流扩散系数	wo liu kuo san xi shu	1
+涡轮喷射推进	wo lun pen she tui jin	1
+涡轮扇推进	wo lun shan tui jin	1
+涡轮机械	wo lun ji xie	1
+涡轮鼓风机	wo lun gu feng ji	1
+润湿度	run shi du	1
+润湿面	run shi mian	1
+涨潮流	zhang chao liu	1
+液体动力稳定性	ye ti dong li wen ding xing	1
+液体推进火箭	ye ti tui jin huo jian	1
+液体运动学	ye ti yun dong xue	1
+液压煞车	ye ya sha che	1
+液压韧	ye ya ren	1
+液态推进剂	ye tai tui jin ji	1
+液性指数	ye xing zhi shu	1
+液雾分布函数	ye wu fen bu han shu	1
+液雾密度	ye wu mi du	1
+液雾爆燃	ye wu bao ran	1
+液雾爆震	ye wu bao zhen	1
+液雾统计学	ye wu tong ji xue	1
+淤陡河川	yu dou he chuan	1
+深层渗流	shen ceng shen liu	1
+深度延时曲线	shen du yan shi qu xian	1
+深度面积曲线	shen du mian ji qu xian	1
+深水波	shen shui bo	1
+深水线	shen shui xian	1
+深泓线	shen hong xian	1
+混合仿真	hun he fang zhen	1
+混合场	hun he chang	1
+混合平均温度	hun he ping jun wen du	1
+混合式单元	hun he shi dan yuan	1
+混合式破裂	hun he shi po lie	1
+混合式计算机	hun he shi ji suan ji	1
+混合性复合材料	hun he xing fu he cai liao	1
+混合模态	hun he mo tai	1
+混合流轮机	hun he liu lun ji	1
+混合火箭燃烧	hun he huo jian ran shao	1
+混合物理论	hun he wu li lun	1
+渐变流	jian bian liu	1
+渐变流方程序	jian bian liu fang cheng xu	1
+渐扩喷嘴	jian kuo pen zui	1
+渐扩管	jian kuo guan	1
+渐近弹性行为	jian jin tan xing xing wei	1
+渐近方向角	jian jin fang xiang jiao	1
+渐近模数	jian jin mo shu	1
+渐近稳定	jian jin wen ding	1
+渐近近似	jian jin jin si	1
+渐近速率	jian jin su lv	1
+渐进破坏	jian jin po huai	1
+渗流压力	shen liu ya li	1
+渗流损失	shen liu sun shi	1
+渗流速度	shen liu su du	1
+渗漏比	shen lou bi	1
+渗漏资水层	shen lou zi shui ceng	1
+渗透线	shen tou xian	1
+渗透距离	shen tou ju li	1
+渗量法	shen liang fa	1
+温度回复因数	wen du hui fu yin shu	1
+温度熵图	wen du shang tu	1
+温度边界层	wen du bian jie ceng	1
+港位计	gang wei ji	1
+湿度效应	shi du xiao ying	1
+湿度梯度	shi du ti du	1
+湿水蒸汽	shi shui zheng qi	1
+湿面积	shi mian ji	1
+源强度	yuan qiang du	1
+溢洪渠道	yi hong qu dao	1
+溢流水深	yi liu shui shen	1
+溢流系数	yi liu xi shu	1
+滑动力	hua dong li	1
+滑动模态	hua dong mo tai	1
+滑动阻力	hua dong zu li	1
+滑移线	hua yi xian	1
+滑移线理论	hua yi xian li lun	1
+滑翔航器	hua xiang hang qi	1
+滚动阻力系数	gun dong zu li xi shu	1
+滚转力矩	gun zhuan li ju	1
+滚转控制	gun zhuan kong zhi	1
+滚转波	gun zhuan bo	1
+滚转角	gun zhuan jiao	1
+滞压测管	zhi ya ce guan	1
+滞洪池	zhi hong chi	1
+滞流池	zhi liu chi	1
+满载应力设计	man zai ying li she ji	1
+滤波效应	lv bo xiao ying	1
+滩化系数	tan hua xi shu	1
+滴式冷凝	di shi leng ning	1
+漂沙障物	piao sha zhang wu	1
+漂浮中心	piao fu zhong xin	1
+漂移误差	piao yi wu cha	1
+漏水损失	lou shui sun shi	1
+漏电损失	lou dian sun shi	1
+演算时段	yan suan shi duan	1
+漩涡尺寸	xuan wo chi cun	1
+漩涡尺度	xuan wo chi du	1
+漩涡损失	xuan wo sun shi	1
+漩涡星云	xuan wo xing yun	1
+漩潮流	xuan chao liu	1
+漫向性分布纤维	man xiang xing fen bu xian wei	1
+漫射偏极仪	man she pian ji yi	1
+潘罗斯准则	pan luo si zhun ze	1
+潜变函数	qian bian han shu	1
+潜变回复	qian bian hui fu	1
+潜变屈曲	qian bian qu qu	1
+潜变崩溃	qian bian beng kui	1
+潜变模数	qian bian mo shu	1
+潜变法	qian bian fa	1
+潜变特性	qian bian te xing	1
+潜变疲劳	qian bian pi lao	1
+潜变破裂	qian bian po lie	1
+潜变顺应模数	qian bian shun ying mo shu	1
+潜喷射流	qian pen she liu	1
+潜应变	qian ying bian	1
+潜没体	qian mo ti	1
+潜没孔口	qian mo kong kou	1
+潜没比	qian mo bi	1
+潜流量	qian liu liang	1
+潜蒸发	qian zheng fa	1
+潮位曲线	chao wei qu xian	1
+潮汐应力	chao xi ying li	1
+潮汐残移	chao xi can yi	1
+潮汐波线	chao xi bo xian	1
+潮汐流速	chao xi liu su	1
+潮汐港池	chao xi gang chi	1
+潮汐生成速度	chao xi sheng cheng su du	1
+潮汐系数	chao xi xi shu	1
+潮波峰	chao bo feng	1
+潴蓄函数	zhu xu han shu	1
+潴蓄演算	zhu xu yan suan	1
+激光斑点	ji guang ban dian	1
+激发函数	ji fa han shu	1
+激发损失	ji fa sun shi	1
+激荡力	ji dang li	1
+火焰前缘	huo yan qian yuan	1
+火焰厚度	huo yan hou du	1
+火焰抑制物	huo yan yi zhi wu	1
+火焰稳定	huo yan wen ding	1
+火焰结构	huo yan jie gou	1
+火焰维持器	huo yan wei chi qi	1
+火焰速率	huo yan su lv	1
+火焰附着准则	huo yan fu zhuo zhun ze	1
+火箭喷嘴	huo jian pen zui	1
+火箭式喷射	huo jian shi pen she	1
+火箭推力	huo jian tui li	1
+火花源	huo hua yuan	1
+火药装填密度	huo yao zhuang tian mi du	1
+点火温度	dian huo wen du	1
+点负载指数	dian fu zai zhi shu	1
+点负载试验	dian fu zai shi yan	1
+烟雾技术	yan wu ji shu	1
+热传递面	re chuan di mian	1
+热入口长度	re ru kou chang du	1
+热分离	re fen li	1
+热力学零次定律	re li xue ling ci ding lv	1
+热力性质	re li xing zhi	1
+热力效率	re li xiao lv	1
+热力状态	re li zhuang tai	1
+热单位	re dan wei	1
+热压缩	re ya suo	1
+热完全气体	re wan quan qi ti	1
+热容比	re rong bi	1
+热导性	re dao xing	1
+热尾流	re wei liu	1
+热尾迹	re wei ji	1
+热弹性力学	re tan xing li xue	1
+热扩散度	re kuo san du	1
+热扩散性	re kuo san xing	1
+热收支法	re shou zhi fa	1
+热流束	re liu shu	1
+热爆风	re bao feng	1
+热破裂	re po lie	1
+热离子放射	re li zi fang she	1
+热线测速仪	re xian ce su yi	1
+热结构	re jie gou	1
+热绝缘	re jue yuan	1
+热膜测速仪	re mo ce su yi	1
+热膨胀不稳定性	re peng zhang bu wen ding xing	1
+热解速率	re jie su lv	1
+热输入量	re shu ru liang	1
+热适应系数	re shi ying xi shu	1
+热阻流	re zu liu	1
+热黏弹力学	re nian tan li xue	1
+焦可斯基剖面	jiao ke si ji pou mian	1
+焦可斯基翼形	jiao ke si ji yi xing	1
+熵常数	shang chang shu	1
+燃毕位置	ran bi wei zhi	1
+燃毕点	ran bi dian	1
+燃毕质量	ran bi zhi liang	1
+燃毕速度	ran bi su du	1
+燃烧不稳定	ran shao bu wen ding	1
+燃烧时滞	ran shao shi zhi	1
+燃烧比	ran shao bi	1
+爆炸反应	bao zha fan ying	1
+爆炸限	bao zha xian	1
+爆裂压力	bao lie ya li	1
+爆震极限	bao zhen ji xian	1
+爬行线	pa xing xian	1
+爱因斯坦光电方程序	ai yin si tan guang dian fang cheng xu	1
+爱因斯坦公式	ai yin si tan gong shi	1
+爱因斯坦固体模式	ai yin si tan gu ti mo shi	1
+爱因斯坦方程序	ai yin si tan fang cheng xu	1
+爱里应力函数	ai li ying li han shu	1
+爱门史应力张量	ai men shi ying li zhang liang	1
+牛顿万有引力定律	niu dun wan you yin li ding lv	1
+牛顿前向插值公式	niu dun qian xiang cha zhi gong shi	1
+牛顿参考架构	niu dun can kao jia gou	1
+牛顿反射定律	niu dun fan she ding lv	1
+牛顿后向插值公式	niu dun hou xiang cha zhi gong shi	1
+牛顿重力场	niu dun zhong li chang	1
+牛顿重力定律	niu dun zhong li ding lv	1
+牛顿黏滞定律	niu dun nian zhi ding lv	1
+物体固定轴	wu ti gu ding zhou	1
+物体运动补偿	wu ti yun dong bu chang	1
+物化流体动力学	wu hua liu ti dong li xue	1
+物性关系	wu xing guan xi	1
+物性方程序	wu xing fang cheng xu	1
+特征方程序	te zheng fang cheng xu	1
+特征法	te zheng fa	1
+特征速率	te zheng su lv	1
+特征长度	te zheng chang du	1
+特征面	te zheng mian	1
+特性时间	te xing shi jian	1
+特性温度	te xing wen du	1
+特性线	te xing xian	1
+特性速度尺度	te xing su du chi du	1
+特性黏弹性参数	te xing nian tan xing can shu	1
+状态全集	zhuang tai quan ji	1
+状态方程序	zhuang tai fang cheng xu	1
+狄拉克函数	di la ke han shu	1
+狄拉克电洞理论	di la ke dian dong li lun	1
+狄拜修正	di bai xiu zheng	1
+狄拜内插公式	di bai nei cha gong shi	1
+狄拜函数	di bai han shu	1
+狄拜固体模式	di bai gu ti mo shi	1
+狄拜温度	di bai wen du	1
+狄拜球	di bai qiu	1
+狄拜遮矩	di bai zhe ju	1
+狄拜长度	di bai chang du	1
+狄瑞克雷特问题	di rui ke lei te wen ti	1
+狄瑞尔斯轮机	di rui er si lun ji	1
+狭义三体问题	xia yi san ti wen ti	1
+环应力	huan ying li	1
+环应变	huan ying bian	1
+环月弹道	huan yue dan dao	1
+环状流	huan zhuang liu	1
+环状管路	huan zhuang guan lu	1
+玻璃质区域	bo li zhi qu yu	1
+玻璃质模数	bo li zhi mo shu	1
+玻璃转换温度	bo li zhuan huan wen du	1
+球形喷嘴	qiu xing pen zui	1
+球面波方程序	qiu mian bo fang cheng xu	1
+理想刚性纤维	li xiang gang xing xian wei	1
+理想循环	li xiang xun huan	1
+理想柱	li xiang zhu	1
+理想水深	li xiang shui shen	1
+理想液体	li xiang ye ti	1
+理想混合物	li xiang hun he wu	1
+理想离子流	li xiang li zi liu	1
+理想能量线	li xiang neng liang xian	1
+理论功率	li lun gong lv	1
+理论效率	li lun xiao lv	1
+瑞圣纳泛函数	rui sheng na fan han shu	1
+甘乃迪定理	gan nai di ding li	1
+生化需氧量负载	sheng hua xu yang liang fu zai	1
+生物吸收作用	sheng wu xi shou zuo yong	1
+电冰速度	dian bing su du	1
+电啸波	dian xiao bo	1
+电喷射流	dian pen she liu	1
+电场参数	dian chang can shu	1
+电场矢量	dian chang shi liang	1
+电子价键	dian zi jia jian	1
+电子声速	dian zi sheng su	1
+电子激发	dian zi ji fa	1
+电子碰撞	dian zi peng zhuang	1
+电子结构因数	dian zi jie gou yin shu	1
+电子轨域	dian zi gui yu	1
+电子配分函数	dian zi pei fen han shu	1
+电子量子态	dian zi liang zi tai	1
+电式声学互易定理	dian shi sheng xue hu yi ding li	1
+电感应变计	dian gan ying bian ji	1
+电感电容量	dian gan dian rong liang	1
+电报方程序	dian bao fang cheng xu	1
+电模拟	dian mo ni	1
+电浆围束	dian jiang wei shu	1
+电浆探针	dian jiang tan zhen	1
+电浆枪	dian jiang qiang	1
+电浆波	dian jiang bo	1
+电磁势	dian ci shi	1
+电磁方程序	dian ci fang cheng xu	1
+电磁气体动力学	dian ci qi ti dong li xue	1
+电磁流体动力学	dian ci liu ti dong li xue	1
+电网络模拟	dian wang luo mo ni	1
+电衰减频率	dian shuai jian pin lv	1
+电量子	dian liang zi	1
+电阻控制系统	dian zu kong zhi xi tong	1
+界限之格栅	jie xian zhi ge zha	1
+界面波	jie mian bo	1
+畸变波	ji bian bo	1
+畸变能	ji bian neng	1
+疏偶合	shu ou he	1
+疏矩阵	shu ju zhen	1
+疏矩阵解法	shu ju zhen jie fa	1
+疲劳后裂	pi lao hou lie	1
+疲劳潜变	pi lao qian bian	1
+疲劳裂缝	pi lao lie feng	1
+疲劳裂缝传播	pi lao lie feng chuan bo	1
+疲劳裂缝形成	pi lao lie feng xing cheng	1
+疲劳裂缝成长	pi lao lie feng cheng zhang	1
+疲劳限	pi lao xian	1
+疲劳预裂	pi lao yu lie	1
+百分史	bai fen shi	1
+皮带摩擦	pi dai mo ca	1
+皱褶层流火焰	zhou zhe ceng liu huo yan	1
+盐速法	yan su fa	1
+盖板梁	gai ban liang	1
+目标强度	mu biao qiang du	1
+直接作用	zhi jie zuo yong	1
+直接剪力试验	zhi jie jian li shi yan	1
+直接步推法	zhi jie bu tui fa	1
+直接能量最小化	zhi jie neng liang zui xiao hua	1
+直线流动	zhi xian liu dong	1
+直线移动	zhi xian yi dong	1
+直角坐标分量	zhi jiao zuo biao fen liang	1
+相交谱	xiang jiao pu	1
+相似性准则	xiang si xing zhun ze	1
+相似转换	xiang si zhuan huan	1
+相位化受体	xiang wei hua shou ti	1
+相位面	xiang wei mian	1
+相依区域	xiang yi qu yu	1
+相依运动	xiang yi yun dong	1
+相关因数	xiang guan yin shu	1
+相关密度	xiang guan mi du	1
+相关能量	xiang guan neng liang	1
+相切转换	xiang qie zhuan huan	1
+相同粒子	xiang tong li zi	1
+相对于地球之运动	xiang dui yu di qiu zhi yun dong	1
+相对于质心之运动	xiang dui yu zhi xin zhi yun dong	1
+相对参考坐标系	xiang dui can kao zuo biao xi	1
+相对参考架构	xiang dui can kao jia gou	1
+相对扩散张量	xiang dui kuo san zhang liang	1
+相对振幅	xiang dui zhen fu	1
+相对论不变性	xiang dui lun bu bian xing	1
+相对论力学	xiang dui lun li xue	1
+相对论协变性	xiang dui lun xie bian xing	1
+相对论原理	xiang dui lun yuan li	1
+相对论性效应	xiang dui lun xing xiao ying	1
+相对论性膨胀	xiang dui lun xing peng zhang	1
+相对论抗变性	xiang dui lun kang bian xing	1
+相对论波动方程序	xiang dui lun bo dong fang cheng xu	1
+相对转动	xiang dui zhuan dong	1
+相对速率	xiang dui su lv	1
+相对黏度	xiang dui nian du	1
+相当流体	xiang dang liu ti	1
+相法则	xiang fa ze	1
+相轨道	xiang gui dao	1
+真临界流速	zhen lin jie liu su	1
+真内聚力	zhen nei ju li	1
+真实液体	zhen shi ye ti	1
+真实频谱	zhen shi pin pu	1
+真应力	zhen ying li	1
+真比重	zhen bi zhong	1
+真球因数	zhen qiu yin shu	1
+真破裂应变	zhen po lie ying bian	1
+真空弹道	zhen kong dan dao	1
+真近角点	zhen jin jiao dian	1
+瞬变不稳定性	shun bian bu wen ding xing	1
+瞬变乱流团	shun bian luan liu tuan	1
+瞬变传播	shun bian chuan bo	1
+瞬变扰动	shun bian rao dong	1
+瞬变流	shun bian liu	1
+瞬变源	shun bian yuan	1
+瞬变漩涡	shun bian xuan wo	1
+瞬变特性	shun bian te xing	1
+瞬变行为	shun bian xing wei	1
+瞬变衰减	shun bian shuai jian	1
+瞬变负载	shun bian fu zai	1
+瞬变震波	shun bian zhen bo	1
+瞬时力	shun shi li	1
+瞬时屈曲	shun shi qu qu	1
+瞬时弹性	shun shi tan xing	1
+瞬时脉冲输入	shun shi mai chong shu ru	1
+瞬时轨道单元	shun shi gui dao dan yuan	1
+瞬时轨道参数	shun shi gui dao can shu	1
+矢量势函数	shi liang shi han shu	1
+矢量合成量	shi liang he cheng liang	1
+矢量外积	shi liang wai ji	1
+矩形单元	ju xing dan yuan	1
+矩形堰	ju xing yan	1
+矩形板	ju xing ban	1
+矩形柱	ju xing zhu	1
+矩形梁	ju xing liang	1
+矩形薄膜	ju xing bo mo	1
+矩椭圆体	ju tuo yuan ti	1
+矩阵积分	ju zhen ji fen	1
+短波长极限	duan bo chang ji xian	1
+短管孔口	duan guan kong kou	1
+石英晶体振动	shi ying jing ti zhen dong	1
+砂砾锥	sha li zhui	1
+砂粒跃动	sha li yue dong	1
+破坏准则	po huai zhun ze	1
+破坏分析	po huai fen xi	1
+破坏后状况	po huai hou zhuang kuang	1
+破坏后行为	po huai hou xing wei	1
+破坏机构	po huai ji gou	1
+破坏构因	po huai gou yin	1
+破坏理论	po huai li lun	1
+破浪器	po lang qi	1
+破裂不稳定性	po lie bu wen ding xing	1
+破裂准则	po lie zhun ze	1
+破裂分析	po lie fen xi	1
+破裂分析图	po lie fen xi tu	1
+破裂力学	po lie li xue	1
+破裂安全设计	po lie an quan she ji	1
+破裂应力	po lie ying li	1
+破裂应变	po lie ying bian	1
+破裂方式	po lie fang shi	1
+破裂构因	po lie gou yin	1
+破裂模态	po lie mo tai	1
+破裂试验	po lie shi yan	1
+破裂过程	po lie guo cheng	1
+破裂阻抗曲线	po lie zu kang qu xian	1
+破裂面	po lie mian	1
+破裂韧度	po lie ren du	1
+硬化法则	ying hua fa ze	1
+硬弹簧	ying tan huang	1
+碎波器	sui bo qi	1
+碎波带	sui bo dai	1
+碎波推升	sui bo tui sheng	1
+碎波水深	sui bo shui shen	1
+碎浪高差	sui lang gao cha	1
+碎砂丘	sui sha qiu	1
+碰撞反应速率	peng zhuang fan ying su lv	1
+碰撞因数	peng zhuang yin shu	1
+碰撞弹道	peng zhuang dan dao	1
+碰撞直径	peng zhuang zhi jing	1
+碰撞积分	peng zhuang ji fen	1
+碰撞轨道	peng zhuang gui dao	1
+磁参数	ci can shu	1
+磁吸引力	ci xi yin li	1
+磁应力	ci ying li	1
+磁束镜不稳定性	ci shu jing bu wen ding xing	1
+磁气体动态关系	ci qi ti dong tai guan xi	1
+磁流体静力学	ci liu ti jing li xue	1
+磁致伸缩效应	ci zhi shen suo xiao ying	1
+磁通量密度	ci tong liang mi du	1
+磁雷诺数	ci lei nuo shu	1
+磁黏度	ci nian du	1
+示功器	shi gong qi	1
+示功图	shi gong tu	1
+示态变量	shi tai bian liang	1
+示态矢量	shi tai shi liang	1
+福禄水力测功器	fu lu shui li ce gong qi	1
+离子化平衡	li zi hua ping heng	1
+离子电位	li zi dian wei	1
+离岸流速	li an liu su	1
+离心应力	li xin ying li	1
+离心摆	li xin bai	1
+离心摆吸振器	li xin bai xi zhen qi	1
+离心水头	li xin shui tou	1
+积分关系	ji fen guan xi	1
+积分尺度	ji fen chi du	1
+积分表示	ji fen biao shi	1
+积分转换	ji fen zhuan huan	1
+积垢因数	ji gou yin shu	1
+移位因数	yi wei yin shu	1
+移位定理	yi wei ding li	1
+移动坐标	yi dong zuo biao	1
+移动坐标系	yi dong zuo biao xi	1
+移动平均法	yi dong ping jun fa	1
+移动水跃	yi dong shui yue	1
+移动算子	yi dong suan zi	1
+移动负载	yi dong fu zai	1
+移动限制	yi dong xian zhi	1
+移动震波	yi dong zhen bo	1
+稳定参数	wen ding can shu	1
+稳定因数	wen ding yin shu	1
+稳定数	wen ding shu	1
+稳定裂缝成长	wen ding lie feng cheng zhang	1
+稳定负载	wen ding fu zai	1
+稳态回应	wen tai hui ying	1
+稳态潜变	wen tai qian bian	1
+稳态运动	wen tai yun dong	1
+穴室流	xue shi liu	1
+空气动力中心	kong qi dong li zhong xin	1
+空气动力加热	kong qi dong li jia re	1
+空气动力外型	kong qi dong li wai xing	1
+空气动力导数	kong qi dong li dao shu	1
+空气动力矩	kong qi dong li ju	1
+空气动力系数	kong qi dong li xi shu	1
+空气喷嘴	kong qi pen zui	1
+空气喷流	kong qi pen liu	1
+空气声学	kong qi sheng xue	1
+空气负载	kong qi fu zai	1
+空焦点	kong jiao dian	1
+空间导数	kong jian dao shu	1
+空间平均值	kong jian ping jun zhi	1
+空间格子	kong jian ge zi	1
+空间滤波	kong jian lv bo	1
+空间相关系数	kong jian xiang guan xi shu	1
+穿晶破裂	chuan jing po lie	1
+穿音速流	chuan yin su liu	1
+穿音速空气动力学	chuan yin su kong qi dong li xue	1
+突出管	tu chu guan	1
+突变负载	tu bian fu zai	1
+窄带脉动	zhai dai mai dong	1
+立体机构	li ti ji gou	1
+立体构架	li ti gou jia	1
+立体桁架	li ti heng jia	1
+立方体排列	li fang ti pai lie	1
+立方法	li fang fa	1
+端收缩	duan shou suo	1
+端点共振	duan dian gong zhen	1
+笛型不稳定性	di xing bu wen ding xing	1
+第二黏性系数	di er nian xing xi shu	1
+等主应力条纹	deng zhu ying li tiao wen	1
+等体积扰动	deng ti ji rao dong	1
+等体积波	deng ti ji bo	1
+等值激励	deng zhi ji li	1
+等倾线条纹	deng qing xian tiao wen	1
+等剪力层	deng jian li ceng	1
+等参数单元	deng can shu dan yuan	1
+等向不变量	deng xiang bu bian liang	1
+等向应力态	deng xiang ying li tai	1
+等向性乱流	deng xiang xing luan liu	1
+等向性介质	deng xiang xing jie zhi	1
+等向性张量	deng xiang xing zhang liang	1
+等向性扬声器	deng xiang xing yang sheng qi	1
+等向性材料	deng xiang xing cai liao	1
+等向性流体	deng xiang xing liu ti	1
+等向性点	deng xiang xing dian	1
+等向性物体	deng xiang xing wu ti	1
+等向硬化	deng xiang ying hua	1
+等应力层	deng ying li ceng	1
+等应力线	deng ying li xian	1
+等应变三角形	deng ying bian san jiao xing	1
+等应变四面体	deng ying bian si mian ti	1
+等应变条件	deng ying bian tiao jian	1
+等效均质性	deng xiao jun zhi xing	1
+等效塑性应变	deng xiao su xing ying bian	1
+等效弹簧	deng xiao tan huang	1
+等效活塞	deng xiao huo sai	1
+等效管	deng xiao guan	1
+等效长度	deng xiao chang du	1
+等效阻尼	deng xiao zu ni	1
+等时弹道	deng shi dan dao	1
+等时轨道原理	deng shi gui dao yuan li	1
+等比模型	deng bi mo xing	1
+等温室	deng wen shi	1
+等温流	deng wen liu	1
+等温过程	deng wen guo cheng	1
+等温面	deng wen mian	1
+等积模态	deng ji mo tai	1
+等能弹道	deng neng dan dao	1
+等能流	deng neng liu	1
+等能线	deng neng xian	1
+等能轨道	deng neng gui dao	1
+等能量轨道	deng neng liang gui dao	1
+等莫耳相对扩散	deng mo er xiang dui kuo san	1
+等角速运动	deng jiao su yun dong	1
+等速曲线	deng su qu xian	1
+等速流	deng su liu	1
+等速率	deng su lv	1
+等速率线	deng su lv xian	1
+等速线	deng su xian	1
+等面燃烧	deng mian ran shao	1
+等音速流场	deng yin su liu chang	1
+简化方程序	jian hua fang cheng xu	1
+简单桁架	jian dan heng jia	1
+简并频率	jian bing pin lv	1
+简式平压塔	jian shi ping ya ta	1
+简支边	jian zhi bian	1
+管喉速度	guan hou su du	1
+管涌作用	guan yong zuo yong	1
+管谐音	guan xie yin	1
+管路扩大	guan lu kuo da	1
+米勒指针	mi le zhi zhen	1
+类时矢量	lei shi shi liang	1
+类时间距	lei shi jian ju	1
+类空间距	lei kong jian ju	1
+粉红色噪音	fen hong se zao yin	1
+粒子流束	li zi liu shu	1
+粒子滑动参数	li zi hua dong can shu	1
+粒子配分函数	li zi pei fen han shu	1
+粒柱弹簧模式	li zhu tan huang mo shi	1
+粒柱模式实验	li zhu mo shi shi yan	1
+粒间作用力	li jian zuo yong li	1
+粒间破裂	li jian po lie	1
+粗糙因数	cu cao yin shu	1
+粗糙壁	cu cao bi	1
+粗糙管	cu cao guan	1
+粗糙边界	cu cao bian jie	1
+紊变应变率	wen bian ying bian lv	1
+紊变速度	wen bian su du	1
+累积曲线	lei ji qu xian	1
+累积离子化	lei ji li zi hua	1
+累积谱	lei ji pu	1
+纤维加强复合材料	xian wei jia qiang fu he cai liao	1
+约旦引理	yue dan yin li	1
+约束运动	yue shu yun dong	1
+纬量子数	wei liang zi shu	1
+纯剪力流	chun jian li liu	1
+纯剪应力	chun jian ying li	1
+纯弯曲	chun wan qu	1
+纯扭矩	chun niu ju	1
+纯滚动	chun gun dong	1
+纯量函数	chun liang han shu	1
+纵向射程	zong xiang she cheng	1
+纵向射程误差	zong xiang she cheng wu cha	1
+纵向应力	zong xiang ying li	1
+纵向模态	zong xiang mo tai	1
+纵向稳定性	zong xiang wen ding xing	1
+纽曼问题	niu man wen ti	1
+线动量守恒	xian dong liang shou heng	1
+线动量平衡	xian dong liang ping heng	1
+线型分子	xian xing fen zi	1
+线弹性破裂力学	xian tan xing po lie li xue	1
+线性三角单元	xian xing san jiao dan yuan	1
+线性代数方程序	xian xing dai shu fang cheng xu	1
+线性偏极	xian xing pian ji	1
+线性冲量	xian xing chong liang	1
+线性化之势能方程序	xian xing hua zhi shi neng fang cheng xu	1
+线性变形	xian xing bian xing	1
+线性差分算子	xian xing cha fen suan zi	1
+线性应变	xian xing ying bian	1
+线性弹性	xian xing tan xing	1
+线性弹性材料	xian xing tan xing cai liao	1
+线性微分算子	xian xing wei fen suan zi	1
+线性放大率	xian xing fang da lv	1
+线性方程序	xian xing fang cheng xu	1
+线性束制	xian xing shu zhi	1
+线性破裂力学	xian xing po lie li xue	1
+线性稳定	xian xing wen ding	1
+线性翼剖面理论	xian xing yi pou mian li lun	1
+线性阻尼	xian xing zu ni	1
+线性齐次方程序	xian xing qi ci fang cheng xu	1
+线滤网	xian lv wang	1
+组态配分函数	zu tai pei fen han shu	1
+组成关系	zu cheng guan xi	1
+组成方程序	zu cheng fang cheng xu	1
+组法不稳定性	zu fa bu wen ding xing	1
+细缝光圈	xi feng guang quan	1
+细腰喷嘴	xi yao pen zui	1
+细长体理论	xi chang ti li lun	1
+细长比	xi chang bi	1
+终端弹道学	zhong duan dan dao xue	1
+终端速率	zhong duan su lv	1
+经常流	jing chang liu	1
+结构动力学	jie gou dong li xue	1
+结构可靠度	jie gou ke kao du	1
+结构离散化	jie gou li san hua	1
+结构阻尼	jie gou zu ni	1
+绕中心轴转动	rao zhong xin zhou zhuan dong	1
+绕射波	rao she bo	1
+绕射理论	rao she li lun	1
+绝对反应率	jue dui fan ying lv	1
+绝对孔隙率	jue dui kong xi lv	1
+绝对水头	jue dui shui tou	1
+绝对运滞性	jue dui yun zhi xing	1
+绝对速率	jue dui su lv	1
+绝对黏度	jue dui nian du	1
+绝水层	jue shui ceng	1
+绝热不变量	jue re bu bian liang	1
+绝热动量变化	jue re dong liang bian hua	1
+绝热变化	jue re bian hua	1
+绝热椭圆	jue re tuo yuan	1
+绝热流	jue re liu	1
+绝热温度	jue re wen du	1
+绝热火焰温度	jue re huo yan wen du	1
+绝热饱和温度	jue re bao he wen du	1
+统计均匀性	tong ji jun yun xing	1
+续航器	xu hang qi	1
+维因限度	wei yin xian du	1
+维度分析	wei du fen xi	1
+缓慢运动	huan man yun dong	1
+缩减子结构法	suo jian zi jie gou fa	1
+缩减比	suo jian bi	1
+缺口堰	que kou yan	1
+缺口跌水	que kou die shui	1
+网格细分	wang ge xi fen	1
+罗史密特常数	luo shi mi te chang shu	1
+置换过程	zhi huan guo cheng	1
+翘曲函数	qiao qu han shu	1
+翘曲应力	qiao qu ying li	1
+翼剖面理论	yi pou mian li lun	1
+翼尖小翅	yi jian xiao chi	1
+翼尖帆	yi jian fan	1
+翼平面形	yi ping mian xing	1
+联心引力场	lian xin yin li chang	1
+联心斥力场	lian xin chi li chang	1
+聚结作用	ju jie zuo yong	1
+聚集波	ju ji bo	1
+胥来仑式法	xu lai lun shi fa	1
+胥来仑摄影	xu lai lun she ying	1
+胥来仑纹影技术	xu lai lun wen ying ji shu	1
+能之量子化	neng zhi liang zi hua	1
+能动断层	neng dong duan ceng	1
+能士特定理	neng shi te ding li	1
+能谱密度函数	neng pu mi du han shu	1
+能量之产生	neng liang zhi chan sheng	1
+能量交互作用	neng liang jiao hu zuo yong	1
+能量准则	neng liang zhun ze	1
+能量动量关系	neng liang dong liang guan xi	1
+能量坡线	neng liang po xian	1
+能量基准	neng liang ji zhun	1
+能量守恒律	neng liang shou heng lv	1
+能量收支法	neng liang shou zhi fa	1
+能量散逸	neng liang san yi	1
+能量方程序	neng liang fang cheng xu	1
+能量梯度	neng liang ti du	1
+能量水头	neng liang shui tou	1
+能量界限	neng liang jie xian	1
+能量离散化	neng liang li san hua	1
+能量积分式	neng liang ji fen shi	1
+能量积分方程序	neng liang ji fen fang cheng xu	1
+能量表示	neng liang biao shi	1
+能量间隙	neng liang jian xi	1
+能阶间隔	neng jie jian ge	1
+脆性劈裂	cui xing pi lie	1
+脆性延性过渡	cui xing yan xing guo du	1
+脆性指数	cui xing zhi shu	1
+脆性涂层法	cui xing tu ceng fa	1
+脆性状态	cui xing zhuang tai	1
+脆性破裂	cui xing po lie	1
+脆性破裂准则	cui xing po lie zhun ze	1
+脉冲喷射	mai chong pen she	1
+脉冲回应	mai chong hui ying	1
+脉冲畸变	mai chong ji bian	1
+脉冲运动	mai chong yun dong	1
+脉动球体	mai dong qiu ti	1
+脱裂应力	tuo lie ying li	1
+脱轨弹道	tuo gui dan dao	1
+腐蚀效应	fu shi xiao ying	1
+膛口压力	tang kou ya li	1
+膛口速度	tang kou su du	1
+膜片运动	mo pian yun dong	1
+膨胀不足喷嘴	peng zhang bu zu pen zui	1
+膨胀不足喷流	peng zhang bu zu pen liu	1
+膨胀仪	peng zhang yi	1
+膨胀应力	peng zhang ying li	1
+膨胀应力张量	peng zhang ying li zhang liang	1
+膨胀应变	peng zhang ying bian	1
+膨胀扇	peng zhang shan	1
+膨胀效应	peng zhang xiao ying	1
+膨胀模态	peng zhang mo tai	1
+膨胀流体	peng zhang liu ti	1
+膨胀过程	peng zhang guo cheng	1
+膨胀量度	peng zhang liang du	1
+膨胀黏度	peng zhang nian du	1
+自保原理	zi bao yuan li	1
+自旋与轨道交互作用	zi xuan yu gui dao jiao hu zuo yong	1
+自旋张量	zi xuan zhang liang	1
+自旋波函数	zi xuan bo han shu	1
+自旋轴	zi xuan zhou	1
+自有能量	zi you neng liang	1
+自有质量	zi you zhi liang	1
+自束效应	zi shu xiao ying	1
+自洽场	zi qia chang	1
+自流水头	zi liu shui tou	1
+自流资水层	zi liu zi shui ceng	1
+自激发	zi ji fa	1
+自然坐标	zi ran zuo biao	1
+自然模态	zi ran mo tai	1
+自然频率	zi ran pin lv	1
+自由乱流	zi you luan liu	1
+自由位间键	zi you wei jian jian	1
+自由体图	zi you ti tu	1
+自由分子流	zi you fen zi liu	1
+自由剪力	zi you jian li	1
+自由喷射流	zi you pen she liu	1
+自由喷束	zi you pen shu	1
+自由回转聚合物键	zi you hui zhuan ju he wu jian	1
+自由声场回应	zi you sheng chang hui ying	1
+自由对流	zi you dui liu	1
+自由振动模态	zi you zhen dong mo tai	1
+自由梁	zi you liang	1
+自由水分	zi you shui fen	1
+自由水舌	zi you shui she	1
+自由水面	zi you shui mian	1
+自由波	zi you bo	1
+自由流之乱流	zi you liu zhi luan liu	1
+自由流线	zi you liu xian	1
+自由流线理论	zi you liu xian li lun	1
+自由流量	zi you liu liang	1
+自由涡流	zi you wo liu	1
+自由热膨胀	zi you re peng zhang	1
+自由落差	zi you luo cha	1
+自由表面不稳定性	zi you biao mian bu wen ding xing	1
+自由资水层	zi you zi shui ceng	1
+自由边界层	zi you bian jie ceng	1
+自由陀螺仪	zi you tuo luo yi	1
+自由面条件	zi you mian tiao jian	1
+自由飞行弹道	zi you fei xing dan dao	1
+自相依函数	zi xiang yi han shu	1
+自身保存	zi shen bao cun	1
+船模试验槽	chuan mo shi yan cao	1
+船线坐标	chuan xian zuo biao	1
+艾林模式	ai lin mo shi	1
+艾里斯模式	ai li si mo shi	1
+节圆直径	jie yuan zhi jing	1
+节点条件	jie dian tiao jian	1
+节点自由度	jie dian zi you du	1
+节点轴	jie dian zhou	1
+节理方位	jie li fang wei	1
+芮德伍德黏度	rui de wu de nian du	1
+芮德伍德黏度计	rui de wu de nian du ji	1
+花瓣应变计	hua ban ying bian ji	1
+范宁摩擦因数	fan ning mo ca yin shu	1
+范式分布函数	fan shi fen bu han shu	1
+范式因数	fan shi yin shu	1
+范式矢量	fan shi shi liang	1
+范式配分函数	fan shi pei fen han shu	1
+范诺线	fan nuo xian	1
+莫耳图	mo er tu	1
+莫耳理论	mo er li lun	1
+莫耳破坏理论	mo er po huai li lun	1
+蒲朗克分布	pu lang ke fen bu	1
+蒸发常数	zheng fa chang shu	1
+蒸发效率	zheng fa xiao lv	1
+蒸发散势	zheng fa san shi	1
+蒸发散量	zheng fa san liang	1
+蒸发皿系数	zheng fa min xi shu	1
+蒸发蒸散比	zheng fa zheng san bi	1
+蒸散冷却	zheng san leng que	1
+蒸散比	zheng san bi	1
+蒸汽张力	zheng qi zhang li	1
+蒸汽袋	zheng qi dai	1
+蒸馏动力学	zheng liu dong li xue	1
+蓄水比	xu shui bi	1
+蓄水量标高曲线	xu shui liang biao gao qu xian	1
+蓝姆移动	lan mu yi dong	1
+蓝姆问题	lan mu wen ti	1
+蓝道方程序	lan dao fang cheng xu	1
+蓝金体	lan jin ti	1
+蓝金图	lan jin tu	1
+蓝金温度	lan jin wen du	1
+蓝金维度	lan jin wei du	1
+蔡希公式	cai xi gong shi	1
+蔡希系数	cai xi xi shu	1
+薄膜共振	bo mo gong zhen	1
+薄膜冷凝	bo mo leng ning	1
+薄膜力	bo mo li	1
+薄膜平面波	bo mo ping mian bo	1
+薄膜应力	bo mo ying li	1
+薄膜模拟	bo mo mo ni	1
+薄膜水分	bo mo shui fen	1
+薄膜沸腾	bo mo fei teng	1
+薄膜温度	bo mo wen du	1
+薄膜系数	bo mo xi shu	1
+虎克弹性固体	hu ke tan xing gu ti	1
+虚像波	xu xiang bo	1
+虚功法	xu gong fa	1
+虚拟质量	xu ni zhi liang	1
+虚波数	xu bo shu	1
+虚表力	xu biao li	1
+虹吸溢洪道	hong xi yi hong dao	1
+蜿蜒比	wan yan bi	1
+融化热	rong hua re	1
+螺旋不稳定性	luo xuan bu wen ding xing	1
+螺旋流	luo xuan liu	1
+螺旋涡流	luo xuan wo liu	1
+螺旋爆震	luo xuan bao zhen	1
+螺旋轨道	luo xuan gui dao	1
+螺桨式水轮	luo jiang shi shui lun	1
+螺距角	luo ju jiao	1
+蠕动流	ru dong liu	1
+蠕动输送	ru dong shu song	1
+行星中心坐标系	xing xing zhong xin zuo biao xi	1
+行星际轨道	xing xing ji gui dao	1
+补偿计	bu chang ji	1
+补应变能	bu ying bian neng	1
+补注井	bu zhu jing	1
+表现定理	biao xian ding li	1
+表象空间	biao xiang kong jian	1
+表面平衡	biao mian ping heng	1
+表面张力波	biao mian zhang li bo	1
+表面摩擦曳力	biao mian mo ca ye li	1
+表面摩擦系数	biao mian mo ca xi shu	1
+表面摩擦阻力	biao mian mo ca zu li	1
+表面收缩	biao mian shou suo	1
+表面曳力	biao mian ye li	1
+表面漂流速度	biao mian piao liu su du	1
+表面膜片	biao mian mo pian	1
+表面速度	biao mian su du	1
+表面风	biao mian feng	1
+衰减域	shuai jian yu	1
+裂缝传播	lie feng chuan bo	1
+裂缝传播率	lie feng chuan bo lv	1
+裂缝分歧	lie feng fen qi	1
+裂缝尖端位移	lie feng jian duan wei yi	1
+裂缝尖端奇异性	lie feng jian duan qi yi xing	1
+裂缝尖端应力	lie feng jian duan ying li	1
+裂缝尖端应变	lie feng jian duan ying bian	1
+裂缝尖端开口位移	lie feng jian duan kai kou wei yi	1
+裂缝尖端开口角度	lie feng jian duan kai kou jiao du	1
+裂缝尖端钝化	lie feng jian duan dun hua	1
+裂缝尖端闭合	lie feng jian duan bi he	1
+裂缝屈曲	lie feng qu qu	1
+裂缝延伸	lie feng yan shen	1
+裂缝延伸力	lie feng yan shen li	1
+裂缝开口移位	lie feng kai kou yi wei	1
+裂缝形成	lie feng xing cheng	1
+裂缝愈合	lie feng yu he	1
+裂缝样式	lie feng yang shi	1
+裂缝检测	lie feng jian ce	1
+裂缝深度	lie feng shen du	1
+裂缝闭合	lie feng bi he	1
+裂缝闭合应力	lie feng bi he ying li	1
+裂缝阻抗	lie feng zu kang	1
+裂缝阻滞	lie feng zu zhi	1
+裂缝阻滞温度	lie feng zu zhi wen du	1
+裂缝驱动力	lie feng qu dong li	1
+裂解网状物	lie jie wang zhuang wu	1
+裂隙形状参数	lie xi xing zhuang can shu	1
+裂隙检测	lie xi jian ce	1
+装填密度	zhuang tian mi du	1
+视乱流应力张量	shi luan liu ying li zhang liang	1
+视内聚力	shi nei ju li	1
+视密度	shi mi du	1
+视射线交叉	shi she xian jiao cha	1
+视应力强度	shi ying li qiang du	1
+视比重	shi bi zhong	1
+视波数	shi bo shu	1
+视热传导系数	shi re chuan dao xi shu	1
+视界因数	shi jie yin shu	1
+视质量	shi zhi liang	1
+视韧性	shi ren xing	1
+视黏度	shi nian du	1
+角动量平衡	jiao dong liang ping heng	1
+角动量积分式	jiao dong liang ji fen shi	1
+角动量量子数	jiao dong liang liang zi shu	1
+解压阀	jie ya fa	1
+解析力学	jie xi li xue	1
+计量不变量	ji liang bu bian liang	1
+计量张量	ji liang zhang liang	1
+计量时段	ji liang shi duan	1
+记忆函数	ji yi han shu	1
+试算法	shi suan fa	1
+试验应力	shi yan ying li	1
+误差圆径	wu cha yuan jing	1
+误差距	wu cha ju	1
+诱导水头	you dao shui tou	1
+诱导阻力	you dao zu li	1
+诱导阻力系数	you dao zu li xi shu	1
+调优算子	tiao you suan zi	1
+调制转换函数	tiao zhi zhuan huan han shu	1
+调制速度	tiao zhi su du	1
+谐和函数	xie he han shu	1
+谐和回应	xie he hui ying	1
+谐和平衡法	xie he ping heng fa	1
+谐和彻体力	xie he che ti li	1
+谐和振动	xie he zhen dong	1
+谐和振荡	xie he zhen dang	1
+谐和波	xie he bo	1
+谐和激发	xie he ji fa	1
+谢必西夫多项式	xie bi xi fu duo xiang shi	1
+贝耳屈密流动	bei er qu mi liu dong	1
+负载分布	fu zai fen bu	1
+负载因数	fu zai yin shu	1
+质体积	zhi ti ji	1
+质心参考坐标系	zhi xin can kao zuo biao xi	1
+质心参考架构	zhi xin can kao jia gou	1
+质心坐标系	zhi xin zuo biao xi	1
+质点动力学	zhi dian dong li xue	1
+质点弹道	zhi dian dan dao	1
+质点系运动	zhi dian xi yun dong	1
+质点运动	zhi dian yun dong	1
+质点运动学	zhi dian yun dong xue	1
+质通量	zhi tong liang	1
+质量传递	zhi liang chuan di	1
+质量传递系数	zhi liang chuan di xi shu	1
+质量传递驱动力	zhi liang chuan di qu dong li	1
+质量守恒律	zhi liang shou heng lv	1
+质量惯性矩	zhi liang guan xing ju	1
+质量扩散系数	zhi liang kuo san xi shu	1
+质量源	zhi liang yuan	1
+质量矩阵	zhi liang ju zhen	1
+质量输送	zhi liang shu song	1
+贴面水舌	tie mian shui she	1
+费乙爆震分析	fei yi bao zhen fen xi	1
+费克扩散定律	fei ke kuo san ding lv	1
+费米气	fei mi qi	1
+费米统计	fei mi tong ji	1
+费米边界条件	fei mi bian jie tiao jian	1
+资水层	zi shui ceng	1
+赛博通用黏度计	sai bo tong yong nian du ji	1
+赫兹接触理论	he zi jie chu li lun	1
+赫士定律	he shi ding lv	1
+赫士矩阵	he shi ju zhen	1
+赫曼轨道转移	he man gui dao zhuan yi	1
+赫曼转移弹道	he man zhuan yi dan dao	1
+赫曼转移轨道	he man zhuan yi gui dao	1
+赫米特共轭矩阵	he mi te gong e ju zhen	1
+赫米特共轭算子	he mi te gong e suan zi	1
+赫米特函数	he mi te han shu	1
+赫米特多项式	he mi te duo xiang shi	1
+赫米特矩阵	he mi te ju zhen	1
+赫耳曼泛函数	he er man fan han shu	1
+赫耳电流	he er dian liu	1
+起始应力	qi shi ying li	1
+起始曲率	qi shi qu lv	1
+起始条件	qi shi tiao jian	1
+起始涡流	qi shi wo liu	1
+起始缺口	qi shi que kou	1
+起始节点	qi shi jie dian	1
+起泡点	qi pao dian	1
+起爆极限	qi bao ji xian	1
+起震波	qi zhen bo	1
+超临界压	chao lin jie ya	1
+超临界流	chao lin jie liu	1
+超临界速度	chao lin jie su du	1
+超谐和函数	chao xie he han shu	1
+超载破裂	chao zai po lie	1
+超重力波	chao zhong li bo	1
+超音波学	chao yin bo xue	1
+超音波振动	chao yin bo zhen dong	1
+超音速前缘	chao yin su qian yuan	1
+超音速后缘	chao yin su hou yuan	1
+超音速喷嘴	chao yin su pen zui	1
+超音速扩散器	chao yin su kuo san qi	1
+超音速流	chao yin su liu	1
+超音速流场	chao yin su liu chang	1
+超音速源	chao yin su yuan	1
+超音速燃烧冲压引擎	chao yin su ran shao chong ya yin qing	1
+超音速空气动力学	chao yin su kong qi dong li xue	1
+超音速进口	chao yin su jin kou	1
+超音速风洞	chao yin su feng dong	1
+超额电荷	chao e dian he	1
+超额速度	chao e su du	1
+超额静水压力	chao e jing shui ya li	1
+超额黏度	chao e nian du	1
+超高音速流	chao gao yin su liu	1
+超高音速流场	chao gao yin su liu chang	1
+超高音速空气动力学	chao gao yin su kong qi dong li xue	1
+轨道力学	gui dao li xue	1
+轨道单元	gui dao dan yuan	1
+轨道摄动	gui dao she dong	1
+轨道操作	gui dao cao zuo	1
+轨道正圆化	gui dao zheng yuan hua	1
+轨道能量	gui dao neng liang	1
+轨道转移	gui dao zhuan yi	1
+轨道速率	gui dao su lv	1
+轨道间飞行	gui dao jian fei xing	1
+轨道面坐标系	gui dao mian zuo biao xi	1
+转动中心	zhuan dong zhong xin	1
+转动动力平衡	zhuan dong dong li ping heng	1
+转动动能	zhuan dong dong neng	1
+转动动量	zhuan dong dong liang	1
+转动因数	zhuan dong yin shu	1
+转动有效力	zhuan dong you xiao li	1
+转动算子	zhuan dong suan zi	1
+转动能阶	zhuan dong neng jie	1
+转动运动学	zhuan dong yun dong xue	1
+转化潜热	zhuan hua qian re	1
+转换断面	zhuan huan duan mian	1
+转换理论	zhuan huan li lun	1
+转换矩阵	zhuan huan ju zhen	1
+转换算子	zhuan huan suan zi	1
+转捩点距离	zhuan lie dian ju li	1
+转移几率	zhuan yi ji lv	1
+转移弹道	zhuan yi dan dao	1
+转移热	zhuan yi re	1
+轮摩擦	lun mo ca	1
+轮机效率	lun ji xiao lv	1
+软弱夹心	ruan ruo jia xin	1
+软弹簧	ruan tan huang	1
+轴向刚度	zhou xiang gang du	1
+轴向力单元	zhou xiang li dan yuan	1
+轴向应力	zhou xiang ying li	1
+轴向应变	zhou xiang ying bian	1
+轴向构件	zhou xiang gou jian	1
+轴向移动速率	zhou xiang yi dong su lv	1
+轴向负载	zhou xiang fu zai	1
+轴对称三角环单元	zhou dui chen san jiao huan dan yuan	1
+轴对称体	zhou dui chen ti	1
+轴对称体单元	zhou dui chen ti dan yuan	1
+轴对称应力	zhou dui chen ying li	1
+轴对称应变	zhou dui chen ying bian	1
+轴对称扰动	zhou dui chen rao dong	1
+轴对称流	zhou dui chen liu	1
+轴对称运动	zhou dui chen yun dong	1
+轴摩擦	zhou mo ca	1
+轴旋动	zhou xuan dong	1
+载重变位图	zai zhong bian wei tu	1
+辅助加速度	fu zhu jia su du	1
+辐射压力	fu she ya li	1
+辐射声阻	fu she sheng zu	1
+辐射定律	fu she ding lv	1
+辐射泻流	fu she xie liu	1
+辐射能交换	fu she neng jiao huan	1
+辐流井	fu liu jing	1
+辐流泵	fu liu beng	1
+辐流轮机	fu liu lun ji	1
+输入力	shu ru li	1
+输入功	shu ru gong	1
+输入水头	shu ru shui tou	1
+输出功	shu chu gong	1
+输水因数	shu shui yin shu	1
+输水损失	shu shui sun shi	1
+输水河槽	shu shui he cao	1
+输水道	shu shui dao	1
+输泥量	shu ni liang	1
+输电损失	shu dian sun shi	1
+输砂力学	shu sha li xue	1
+输送性质	shu song xing zhi	1
+输送损失	shu song sun shi	1
+输送模式	shu song mo shi	1
+输送现象	shu song xian xiang	1
+辛普生法则	xin pu sheng fa ze	1
+边坡破坏	bian po po huai	1
+边界体积法	bian jie ti ji fa	1
+边界函数	bian jie han shu	1
+边界单元法	bian jie dan yuan fa	1
+边界层分离	bian jie ceng fen li	1
+边界层动量厚度	bian jie ceng dong liang hou du	1
+边界层控制	bian jie ceng kong zhi	1
+边界层推移厚度	bian jie ceng tui yi hou du	1
+边界层方程序	bian jie ceng fang cheng xu	1
+边界层消能厚度	bian jie ceng xiao neng hou du	1
+边界层稳定	bian jie ceng wen ding	1
+边界层能量厚度	bian jie ceng neng liang hou du	1
+边界时间效应	bian jie shi jian xiao ying	1
+边界润滑	bian jie run hua	1
+边界选点法	bian jie xuan dian fa	1
+达姆科拉第一相似组合	da mu ke la di yi xiang si zu he	1
+达西公式	da xi gong shi	1
+达西方程序	da xi fang cheng xu	1
+过分压密土壤	guo fen ya mi tu rang	1
+过分压密比	guo fen ya mi bi	1
+过分夯实	guo fen hang shi	1
+过境轨道	guo jing gui dao	1
+过松弛因数	guo song chi yin shu	1
+过渡弹道	guo du dan dao	1
+过渡时阻尼	guo du shi zu ni	1
+过渡期衰减	guo du qi shuai jian	1
+过渡温度	guo du wen du	1
+过渡轨道	guo du gui dao	1
+过滤子	guo lv zi	1
+过滤效应	guo lv xiao ying	1
+过膨胀喷流	guo peng zhang pen liu	1
+过阻尼系统	guo zu ni xi tong	1
+过阻尼震动	guo zu ni zhen dong	1
+运动不定性	yun dong bu ding xing	1
+运动常数	yun dong chang shu	1
+运动方程序	yun dong fang cheng xu	1
+运动模态	yun dong mo tai	1
+运动波	yun dong bo	1
+运动相似律	yun dong xiang si lv	1
+运动相似性	yun dong xiang si xing	1
+运动阻抗	yun dong zu kang	1
+运动黏性系数	yun dong nian xing xi shu	1
+近似分布曲线	jin si fen bu qu xian	1
+近似剖面	jin si pou mian	1
+近似理论	jin si li lun	1
+近似积分	jin si ji fen	1
+近冻结流准则	jin dong jie liu zhun ze	1
+近平衡流准则	jin ping heng liu zhun ze	1
+近心距	jin xin ju	1
+近港航道	jin gang hang dao	1
+近角点	jin jiao dian	1
+进入速度	jin ru su du	1
+进入量	jin ru liang	1
+进动轴	jin dong zhou	1
+进口损失	jin kou sun shi	1
+进口水头	jin kou shui tou	1
+远心距	yuan xin ju	1
+远程碰撞	yuan cheng peng zhuang	1
+远近点轴线	yuan jin dian zhou xian	1
+连续平板	lian xu ping ban	1
+迟滞性	chi zhi xing	1
+迟滞损失	chi zhi sun shi	1
+迟滞环	chi zhi huan	1
+迟滞阻尼	chi zhi zu ni	1
+迳流函数	jing liu han shu	1
+迳流因数	jing liu yin shu	1
+追踪剂	zhui zong ji	1
+退水系数	tui shui xi shu	1
+适应系数	shi ying xi shu	1
+逃遁弹道	tao dun dan dao	1
+逃遁速度	tao dun su du	1
+逆向代入法	ni xiang dai ru fa	1
+逆向扩散	ni xiang kuo san	1
+逆向插法	ni xiang cha fa	1
+逆向有效力	ni xiang you xiao li	1
+逆向波之传递	ni xiang bo zhi chuan di	1
+逆砂丘	ni sha qiu	1
+逆行凝结	ni xing ning jie	1
+逆行波	ni xing bo	1
+逆转换	ni zhuan huan	1
+逆转法	ni zhuan fa	1
+逆迭代法	ni die dai fa	1
+选点法	xuan dian fa	1
+透射振幅	tou she zhen fu	1
+透镜公式	tou jing gong shi	1
+通气槽	tong qi cao	1
+通用均衡论	tong yong jun heng lun	1
+通用气体常数	tong yong qi ti chang shu	1
+通用速度分布	tong yong su du fen bu	1
+通用速度剖面	tong yong su du pou mian	1
+通量守恒	tong liang shou heng	1
+通量放大	tong liang fang da	1
+速度减小函数	su du jian xiao han shu	1
+速度分布图	su du fen bu tu	1
+速度势	su du shi	1
+速度势函数	su du shi han shu	1
+速度压力	su du ya li	1
+速度增大函数	su du zeng da han shu	1
+速度尺度	su du chi du	1
+速度平面	su du ping mian	1
+速度扬声器	su du yang sheng qi	1
+速度时间曲线	su du shi jian qu xian	1
+速度梯度	su du ti du	1
+速度梯度张量	su du ti du zhang liang	1
+速度水头	su du shui tou	1
+速度相似	su du xiang si	1
+速度紊变	su du wen bian	1
+速度量测	su du liang ce	1
+速率比	su lv bi	1
+速率积分陀螺仪	su lv ji fen tuo luo yi	1
+速率陀螺仪	su lv tuo luo yi	1
+速矢分析	su shi fen xi	1
+速矢图	su shi tu	1
+速矢图特征线	su shi tu te zheng xian	1
+速矢坐标	su shi zuo biao	1
+速矢平面	su shi ping mian	1
+速矢映射法	su shi ying she fa	1
+速矢空间	su shi kong jian	1
+速矢转换法	su shi zhuan huan fa	1
+造波阻力	zao bo zu li	1
+逸损锥	yi sun zhui	1
+遍历性假说	bian li xing jia shuo	1
+遍历状态	bian li zhuang tai	1
+道耳吞定律	dao er tun ding lv	1
+遗传工程学	yi chuan gong cheng xue	1
+部分冷凝	bu fen leng ning	1
+部分束制	bu fen shu zhi	1
+部分潜没孔口	bu fen qian mo kong kou	1
+部分约制	bu fen yue zhi	1
+部分贯穿性裂缝	bu fen guan chuan xing lie feng	1
+配件损失	pei jian sun shi	1
+采样区段	cai yang qu duan	1
+采样可靠性	cai yang ke kao xing	1
+释放效应	shi fang xiao ying	1
+里曼回旋	li man hui xuan	1
+里曼积分	li man ji fen	1
+重力冲蚀	zhong li chong shi	1
+重力扭矩	zhong li niu ju	1
+重力水头	zhong li shui tou	1
+重力沉积	zhong li chen ji	1
+重力系统	zhong li xi tong	1
+重力论	zhong li lun	1
+重力转向	zhong li zhuan xiang	1
+重力量子	zhong li liang zi	1
+重叠波	chong die bo	1
+重塑土	chong su tu	1
+重塑指数	chong su zhi shu	1
+重塑灵敏度	chong su ling min du	1
+重复应力	chong fu ying li	1
+重复负载	chong fu fu zai	1
+量子产额	liang zi chan e	1
+量子统计力学	liang zi tong ji li xue	1
+量子统计法	liang zi tong ji fa	1
+量水箱	liang shui xiang	1
+金属丝应变计	jin shu si ying bian ji	1
+金属箔应变计	jin shu bo ying bian ji	1
+钝化线	dun hua xian	1
+钝化裂缝	dun hua lie feng	1
+钝鼻锥体	dun bi zhui ti	1
+钟形入口	zhong xing ru kou	1
+钟形孔口	zhong xing kong kou	1
+钳制梁	qian zhi liang	1
+铅直力	qian zhi li	1
+铰移断层	jiao yi duan ceng	1
+链锁法则	lian suo fa ze	1
+销结合	xiao jie he	1
+销舆垫圈支撑	xiao yu dian quan zhi cheng	1
+锋前速度	feng qian su du	1
+锐缘堰	rui yuan yan	1
+锐缘孔口	rui yuan kong kou	1
+锥分离器	zhui fen li qi	1
+锥形喷嘴	zhui xing pen zui	1
+锥形流	zhui xing liu	1
+锥杯形破裂	zhui bei xing po lie	1
+锥空间	zhui kong jian	1
+锥线补缀法	zhui xian bu zhui fa	1
+镜像原理	jing xiang yuan li	1
+镯环磁场	zhuo huan ci chang	1
+长度尺度	chang du chi du	1
+长方形排列	chang fang xing pai lie	1
+长期变动	chang qi bian dong	1
+长期性扰动	chang qi xing rao dong	1
+闭口循环	bi kou xun huan	1
+闭口曲线	bi kou qu xian	1
+闭合多边形	bi he duo bian xing	1
+间断谱	jian duan pu	1
+间歇性因数	jian xie xing yin shu	1
+间歇流	jian xie liu	1
+间隔排列管束	jian ge pai lie guan shu	1
+阀损失	fa sun shi	1
+防坡堤	fang po di	1
+阴影显像	yin ying xian xiang	1
+阻力之突增	zu li zhi tu zeng	1
+阻尼吸振器	zu ni xi zhen qi	1
+阻尼平面波	zu ni ping mian bo	1
+阻尼强迫振动	zu ni qiang po zhen dong	1
+阻尼损失系数	zu ni sun shi xi shu	1
+阻尼自然频率	zu ni zi ran pin lv	1
+阻尼自由振动	zu ni zi you zhen dong	1
+阻抗曲线	zu kang qu xian	1
+阻流现象	zu liu xian xiang	1
+阻滞力	zu zhi li	1
+阻滞势	zu zhi shi	1
+阻滞时间	zu zhi shi jian	1
+阻滞流	zu zhi liu	1
+阻滞谱	zu zhi pu	1
+阻滞运动	zu zhi yun dong	1
+阿贝耳积分方程序	a bei er ji fen fang cheng xu	1
+阿贝耳转换	a bei er zhuan huan	1
+附体坐标系	fu ti zuo biao xi	1
+附加质量	fu jia zhi liang	1
+降伏准则	xiang fu zhun ze	1
+降伏函数	xiang fu han shu	1
+降伏前破裂	xiang fu qian po lie	1
+降伏后破坏	xiang fu hou po huai	1
+降伏后破裂	xiang fu hou po lie	1
+降伏应力	xiang fu ying li	1
+降伏强度	xiang fu qiang du	1
+降伏扭矩	xiang fu niu ju	1
+降伏曲率	xiang fu qu lv	1
+降伏点	xiang fu dian	1
+降伏负载	xiang fu fu zai	1
+降伏面	xiang fu mian	1
+降水指数	jiang shui zhi shu	1
+降水蒸发指数	jiang shui zheng fa zhi shu	1
+限制力	xian zhi li	1
+限制方程序	xian zhi fang cheng xu	1
+陡槽溢洪道	dou cao yi hong dao	1
+除过热	chu guo re	1
+随机法	sui ji fa	1
+随机紊变	sui ji wen bian	1
+随机负载	sui ji fu zai	1
+随质点导数	sui zhi dian dao shu	1
+随质点描述法	sui zhi dian miao shu fa	1
+随遇稳定	sui yu wen ding	1
+隔膜孔口	ge mo kong kou	1
+集中负载	ji zhong fu zai	1
+集块参数	ji kuai can shu	1
+集流时间	ji liu shi jian	1
+集结输入	ji jie shu ru	1
+雨果尼厄方程序	yu guo ni e fang cheng xu	1
+雨果尼厄曲线	yu guo ni e qu xian	1
+雨量冲蚀指数	yu liang chong shi zhi shu	1
+雪佛龙刻痕	xue fo long ke hen	1
+零倾斜	ling qing xie	1
+零升力线	ling sheng li xian	1
+零升力阻力	ling sheng li zu li	1
+零升力阻力系数	ling sheng li zu li xi shu	1
+零压力点	ling ya li dian	1
+零方程乱流模式	ling fang cheng luan liu mo shi	1
+零运动条纹	ling yun dong tiao wen	1
+零速卵形线	ling su luan xing xian	1
+零速线	ling su xian	1
+零速面	ling su mian	1
+雷诺兹剪应力	lei nuo zi jian ying li	1
+雷诺兹应力	lei nuo zi ying li	1
+雷诺兹模拟法	lei nuo zi mo ni fa	1
+雷达导引	lei da dao yin	1
+雷里函数	lei li han shu	1
+雷里波	lei li bo	1
+雷里流	lei li liu	1
+雷里皮托管公式	lei li pi tuo guan gong shi	1
+雷里线	lei li xian	1
+雾化及喷雾	wu hua ji pen wu	1
+震波前	zhen bo qian	1
+震波压力	zhen bo ya li	1
+震波厚度	zhen bo hou du	1
+震波失速	zhen bo shi su	1
+震波强度	zhen bo qiang du	1
+震波形成	zhen bo xing cheng	1
+震波极图	zhen bo ji tu	1
+震波特性理论	zhen bo te xing li lun	1
+震波结构	zhen bo jie gou	1
+震波谱	zhen bo pu	1
+震波边界层交互作用	zhen bo bian jie ceng jiao hu zuo yong	1
+震波锋	zhen bo feng	1
+霍尔德条件	huo er de tiao jian	1
+霍普金生杆	huo pu jin sheng gan	1
+静不定反力	jing bu ding fan li	1
+静不定性	jing bu ding xing	1
+静不定桁架	jing bu ding heng jia	1
+静不定梁	jing bu ding liang	1
+静不定结构	jing bu ding jie gou	1
+静力偶合	jing li ou he	1
+静压水头	jing ya shui tou	1
+静土应力	jing tu ying li	1
+静定性	jing ding xing	1
+静定桁架	jing ding heng jia	1
+静定梁	jing ding liang	1
+静定结构	jing ding jie gou	1
+静态床	jing tai chuang	1
+静态稳定性	jing tai wen ding xing	1
+静态缩减	jing tai suo jian	1
+静水上扬力	jing shui shang yang li	1
+静水举力	jing shui ju li	1
+静水力	jing shui li	1
+静水压平衡	jing shui ya ping heng	1
+静水压比	jing shui ya bi	1
+静水压缩	jing shui ya suo	1
+静水应力	jing shui ying li	1
+静水应变	jing shui ying bian	1
+静水曲线	jing shui qu xian	1
+静液力	jing ye li	1
+静液压潜变	jing ye ya qian bian	1
+静电分散	jing dian fen san	1
+静电类析	jing dian lei xi	1
+静稳定裕度	jing wen ding yu du	1
+静赘力	jing zhui li	1
+非乱流	fei luan liu	1
+非传播性裂变	fei chuan bo xing lie bian	1
+非冲力	fei chong li	1
+非刚性桁架	fei gang xing heng jia	1
+非受限流	fei shou xian liu	1
+非周期激荡	fei zhou qi ji dang	1
+非均匀运动	fei jun yun yun dong	1
+非均匀速度	fei jun yun su du	1
+非均性介质	fei jun xing jie zhi	1
+非均相燃烧	fei jun xiang ran shao	1
+非均质介质	fei jun zhi jie zhi	1
+非完全气体	fei wan quan qi ti	1
+非完全运动束制	fei wan quan yun dong shu zhi	1
+非完全运动约束	fei wan quan yun dong yue shu	1
+非对称流	fei dui chen liu	1
+非弹性屈曲	fei tan xing qu qu	1
+非弹性应变	fei tan xing ying bian	1
+非弹性弯曲	fei tan xing wan qu	1
+非弹性扭曲	fei tan xing niu qu	1
+非弹性材料	fei tan xing cai liao	1
+非弹性梁	fei tan xing liang	1
+非弹性波	fei tan xing bo	1
+非形心旋转	fei xing xin xuan zhuan	1
+非惯性坐标	fei guan xing zuo biao	1
+非旋性涡流	fei xuan xing wo liu	1
+非时依	fei shi yi	1
+非棱柱形杆件	fei leng zhu xing gan jian	1
+非棱柱形梁	fei leng zhu xing liang	1
+非正交坐标	fei zheng jiao zuo biao	1
+非正弦振动	fei zheng xian zhen dong	1
+非牛顿黏度	fei niu dun nian du	1
+非相对论性运动	fei xiang dui lun xing yun dong	1
+非破坏检测	fei po huai jian ce	1
+非稳态运动	fei wen tai yun dong	1
+非等向性	fei deng xiang xing	1
+非等向性乱流	fei deng xiang xing luan liu	1
+非等向性材料	fei deng xiang xing cai liao	1
+非等向性硬化	fei deng xiang xing ying hua	1
+非等向特性	fei deng xiang te xing	1
+非等向黏性	fei deng xiang nian xing	1
+非等速流	fei deng su liu	1
+非线性力学	fei xian xing li xue	1
+非线性扭转	fei xian xing niu zhuan	1
+非线性材料	fei xian xing cai liao	1
+非线性梁	fei xian xing liang	1
+非线性潜变	fei xian xing qian bian	1
+非线性破裂力学	fei xian xing po lie li xue	1
+非线性稳定	fei xian xing wen ding	1
+非线性阻尼	fei xian xing zu ni	1
+非线性黏性阻尼器	fei xian xing nian xing zu ni qi	1
+非自伴方程序	fei zi ban fang cheng xu	1
+非谐振体	fei xie zhen ti	1
+非资水层	fei zi shui ceng	1
+非轴对称流	fei zhou dui chen liu	1
+非轴对称负载	fei zhou dui chen fu zai	1
+非连体问题	fei lian ti wen ti	1
+非黏性流体	fei nian xing liu ti	1
+面扭曲	mian niu qu	1
+面积一次矩	mian ji yi ci ju	1
+面积分数	mian ji fen shu	1
+面积惯性矩	mian ji guan xing ju	1
+面积法	mian ji fa	1
+韦拉图	wei la tu	1
+音响模拟	yin xiang mo ni	1
+音速点	yin su dian	1
+音速线	yin su xian	1
+音速限	yin su xian	1
+顶收缩	ding shou suo	1
+顺向航程	shun xiang hang cheng	1
+顺向航程误差	shun xiang hang cheng wu cha	1
+顺坡输水道	shun po shu shui dao	1
+顺轴磁场	shun zhou ci chang	1
+预力混凝土结构	yu li hun ning tu jie gou	1
+预压密压力	yu ya mi ya li	1
+预应变	yu ying bian	1
+频率回应	pin lv hui ying	1
+频率回应函数	pin lv hui ying han shu	1
+频率回应谱	pin lv hui ying pu	1
+频率因数	pin lv yin shu	1
+频率域	pin lv yu	1
+频率宽	pin lv kuan	1
+频率转换全像摄影术	pin lv zhuan huan quan xiang she ying shu	1
+频谱分布	pin pu fen bu	1
+频谱分支线	pin pu fen zhi xian	1
+频谱分解法	pin pu fen jie fa	1
+频谱密度函数	pin pu mi du han shu	1
+频谱推估	pin pu tui gu	1
+频谱窗	pin pu chuang	1
+颗粒力学	ke li li xue	1
+颗粒加强复合材料	ke li jia qiang fu he cai liao	1
+额定水头	e ding shui tou	1
+额定速率	e ding su lv	1
+风作用	feng zuo yong	1
+风剪应力	feng jian ying li	1
+风向计	feng xiang ji	1
+风吹升	feng chui sheng	1
+风吹蚀	feng chui shi	1
+风摩擦速度	feng mo ca su du	1
+风曳力	feng ye li	1
+风波交互作用	feng bo jiao hu zuo yong	1
+风波破碎	feng bo po sui	1
+风浪水槽	feng lang shui cao	1
+风积流	feng ji liu	1
+风边界层	feng bian jie ceng	1
+风速剖面	feng su pou mian	1
+风阻力	feng zu li	1
+风驱动环流	feng qu dong huan liu	1
+飞前分析	fei qian fen xi	1
+飞脱速度	fei tuo su du	1
+飞行力学	fei xing li xue	1
+饱和层	bao he ceng	1
+饱和流	bao he liu	1
+饱和百分率	bao he bai fen lv	1
+饱和线	bao he xian	1
+马克士威互换定理	ma ke shi wei hu huan ding li	1
+马克士威关系	ma ke shi wei guan xi	1
+马克士威分布	ma ke shi wei fen bu	1
+马克士威固体	ma ke shi wei gu ti	1
+马克士威图	ma ke shi wei tu	1
+马克士威弹簧	ma ke shi wei tan huang	1
+马克士威方程序	ma ke shi wei fang cheng xu	1
+马克士威材料	ma ke shi wei cai liao	1
+马克士威模式	ma ke shi wei mo shi	1
+马克士威流体	ma ke shi wei liu ti	1
+马可夫链模式	ma ke fu lian mo shi	1
+马赫反射	ma he fan she	1
+马赫线	ma he xian	1
+马赫锥	ma he zhui	1
+马赫面	ma he mian	1
+驻态位能	zhu tai wei neng	1
+驻态相位法	zhu tai xiang wei fa	1
+驻态相位近似	zhu tai xiang wei jin si	1
+驻态运动	zhu tai yun dong	1
+驻留值	zhu liu zhi	1
+驻留点	zhu liu dian	1
+驻震波	zhu zhen bo	1
+高周次疲劳	gao zhou ci pi lao	1
+高弹道	gao dan dao	1
+高德斯坦扩散方程序	gao de si tan kuo san fang cheng xu	1
+高斯分布函数	gao si fen bu han shu	1
+高斯单位	gao si dan wei	1
+高斯形式	gao si xing shi	1
+高斯求积法	gao si qiu ji fa	1
+高斯积分	gao si ji fen	1
+高斯误差曲线	gao si wu cha qu xian	1
+高斯迭代法	gao si die dai fa	1
+高爆药	gao bao yao	1
+高速空气动力学	gao su kong qi dong li xue	1
+麦克风回应	mai ke feng hui ying	1
+黏塑应变	nian su ying bian	1
+黏塑性流体	nian su xing liu ti	1
+黏应力	nian ying li	1
+黏度效应	nian du xiao ying	1
+黏弹性定律	nian tan xing ding lv	1
+黏弹性弹簧	nian tan xing tan huang	1
+黏弹性效应	nian tan xing xiao ying	1
+黏弹性材料	nian tan xing cai liao	1
+黏弹性模式	nian tan xing mo shi	1
+黏弹性波	nian tan xing bo	1
+黏弹性算子	nian tan xing suan zi	1
+黏性变形	nian xing bian xing	1
+黏性吸收	nian xing xi shou	1
+黏性底层	nian xing di ceng	1
+黏性扩散	nian xing kuo san	1
+黏性扰动	nian xing rao dong	1
+黏性指数	nian xing zhi shu	1
+黏性曳力	nian xing ye li	1
+黏性流体	nian xing liu ti	1
+黏性相似率	nian xing xiang si lv	1
+黏性阻力	nian xing zu li	1
+黏性阻力系数	nian xing zu li xi shu	1
+黏性阻尼器	nian xing zu ni qi	1
+黏流理论	nian liu li lun	1
+黏滞力	nian zhi li	1
+黏滞流	nian zhi liu	1
+黏聚作用	nian ju zuo yong	1
+黏聚现象	nian ju xian xiang	1
+黑体发射率	hei ti fa she lv	1
+黑热室	hei re shi	1
+齐格勒法则	qi ge le fa ze	1

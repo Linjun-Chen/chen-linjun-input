@@ -1,0 +1,18 @@
+# Sources: licenses/suishen-dictionary/SOURCES.md
+---
+name: suishen_expansion_b256_indexing
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+零基索引	ling ji suo yin	1
+上标索引	shang biao suo yin	1
+数组下标	shu zu xia biao	1
+索引偏移	suo yin pian yi	1
+索引越界	suo yin yue jie	1
+下标索引	xia biao suo yin	10
+下表索引	xia biao suo yin	1
+一基索引	yi ji suo yin	1
+右上标	you shang biao	1
+右下标	you xia biao	1
+左下标	zuo xia biao	1

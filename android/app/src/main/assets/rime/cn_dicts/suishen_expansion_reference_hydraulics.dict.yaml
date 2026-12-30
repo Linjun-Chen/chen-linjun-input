@@ -1,0 +1,1972 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-水利工程學學術名詞 (https://data.gov.tw/dataset/15210, snapshot 2026-12-09).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_hydraulics
+version: "2026-12-09"
+sort: by_weight
+columns: [text, code, weight]
+...
+一元流	yi yuan liu	1
+一点法	yi dian fa	1
+一级电力	yi ji dian li	1
+丁坝头	ding ba tou	1
+丁坝室	ding ba shi	1
+丁坝端坡	ding ba duan po	1
+丁坝间距	ding ba jian ju	1
+七次根定律	qi ci gen ding lv	1
+万用试验机	wan yong shi yan ji	1
+三元流	san yuan liu	1
+三心拱坝	san xin gong ba	1
+三拱坝	san gong ba	1
+三角形堰	san jiao xing yan	1
+三角形孔口	san jiao xing kong kou	1
+三角形缺口	san jiao xing que kou	1
+上举压力	shang ju ya li	1
+上塘水位	shang tang shui wei	1
+上射水轮	shang she shui lun	1
+上涨水位	shang zhang shui wei	1
+上游池	shang you chi	1
+上游河段	shang you he duan	1
+上游船闸门	shang you chuan zha men	1
+上溢式进水闸	shang yi shi jin shui zha	1
+上溢闸门	shang yi zha men	1
+下射式进水闸	xia she shi jin shui zha	1
+下射水轮	xia she shui lun	1
+下射闸门	xia she zha men	1
+下层土壤	xia ceng tu rang	1
+下抽力	xia chou li	1
+下渗容量法	xia shen rong liang fa	1
+下渗理论	xia shen li lun	1
+下游船闸门	xia you chuan zha men	1
+不全约束	bu quan yue shu	1
+不均质	bu jun zhi	1
+不对称拱坝	bu dui chen gong ba	1
+不平衡公式	bu ping heng gong shi	1
+不流水渗透计	bu liu shui shen tou ji	1
+不等流速	bu deng liu su	1
+不等量沉陷	bu deng liang chen xian	1
+不规则堰	bu gui ze yan	1
+不足流	bu zu liu	1
+两河间地下水脊	liang he jian di xia shui ji	1
+两点法	liang dian fa	1
+中射水轮	zhong she shui lun	1
+中水河床	zhong shui he chuang	1
+中水治理	zhong shui zhi li	1
+中流量	zhong liu liang	1
+中稠度	zhong chou du	1
+中间水层带	zhong jian shui ceng dai	1
+中黏土	zhong nian tu	1
+临岸线	lin an xian	1
+临界圆面	lin jie yuan mian	1
+临界深度量水计	lin jie shen du liang shui ji	1
+临界降雨延时	lin jie jiang yu yan shi	1
+临界雷诺指数	lin jie lei nuo zhi shu	1
+主动压力系数	zhu dong ya li xi shu	1
+主动土压力因数	zhu dong tu ya li yin shu	1
+主动水轮	zhu dong shui lun	1
+主动管	zhu dong guan	1
+主河床	zhu he chuang	1
+主要损失	zhu yao sun shi	1
+主要暴风雨	zhu yao bao feng yu	1
+举力方程序	ju li fang cheng xu	1
+举力曳力比	ju li ye li bi	1
+乱流界限层	luan liu jie xian ceng	1
+乱流能	luan liu neng	1
+乱砌石工	luan qi shi gong	1
+二元流	er yuan liu	1
+二级电力	er ji dian li	1
+井孔地层记录	jing kong di ceng ji lu	1
+井式船闸	jing shi chuan zha	1
+井管堰	jing guan yan	1
+亚临界流	ya lin jie liu	1
+亚临界流速	ya lin jie liu su	1
+亚毛管孔隙	ya mao guan kong xi	1
+交会力	jiao hui li	1
+人字门侧墙	ren zi men ce qiang	1
+人字门柱	ren zi men zhu	1
+人字门槛	ren zi men kan	1
+人字闸门	ren zi zha men	1
+人工排水	ren gong pai shui	1
+人工火山灰	ren gong huo shan hui	1
+人工蓄水	ren gong xu shui	1
+人工钻孔	ren gong zuan kong	1
+传声速度	chuan sheng su du	1
+传导常数	chuan dao chang shu	1
+伸张限度	shen zhang xian du	1
+位相差	wei xiang cha	1
+低扬抽水机	di yang chou shui ji	1
+低水控制	di shui kong zhi	1
+低水河床	di shui he chuang	1
+低水治理	di shui zhi li	1
+低水流量	di shui liu liang	1
+低速涡轮	di su wo lun	1
+体减系数	ti jian xi shu	1
+体增系数	ti zeng xi shu	1
+体积比重	ti ji bi zhong	1
+何本闸门	he ben zha men	1
+何本阀	he ben fa	1
+供水渠	gong shui qu	1
+侵入浪	qin ru lang	1
+保水容量	bao shui rong liang	1
+保险堤段	bao xian di duan	1
+修德公式	xiu de gong shi	1
+修船架	xiu chuan jia	1
+倒式压力管	dao shi ya li guan	1
+倒滤层	dao lv ceng	1
+倒虹吸涵	dao hong xi han	1
+倾动闸门	qing dong zha men	1
+倾卸车	qing xie che	1
+倾卸车起重机	qing xie che qi zhong ji	1
+倾心高	qing xin gao	1
+倾斜丁坝	qing xie ding ba	1
+倾杯式自记雨量计	qing bei shi zi ji yu liang ji	1
+倾背堰	qing bei yan	1
+倾销电力	qing xiao dian li	1
+假密度	jia mi du	1
+假拟洪水过程线	jia ni hong shui guo cheng xian	1
+偏厢船闸	pian xiang chuan zha	1
+偏向管嘴	pian xiang guan zui	1
+偏向针形管嘴	pian xiang zhen xing guan zui	1
+偏差几率曲线	pian cha ji lv qu xian	1
+偏差系数	pian cha xi shu	1
+偏心推力	pian xin tui li	1
+停止水位	ting zhi shui wei	1
+停滞点	ting zhi dian	1
+傅希海默公式	fu xi hai mo gong shi	1
+光电分析	guang dian fen xi	1
+克莱法	ke lai fa	1
+克赖宁渗透计	ke lai ning shen tou ji	1
+免费运距	mian fei yun ju	1
+入口构造	ru kou gou zao	1
+入口闸门	ru kou zha men	1
+入量水头	ru liang shui tou	1
+入阱空气	ru jing kong qi	1
+全滞流	quan zhi liu	1
+全真空	quan zhen kong	1
+全约束	quan yue shu	1
+全面乱流	quan mian luan liu	1
+六次方定律	liu ci fang ding lv	1
+内向流	nei xiang liu	1
+内在水	nei zai shui	1
+内摩擦角	nei ma ca jiao	1
+内流涡轮	nei liu wo lun	1
+内突管	nei tu guan	1
+内陆水道	nei lu shui dao	1
+内陆港端口	nei lu gang duan kou	1
+再结冰	zai jie bing	1
+冒水孔	mao shui kong	1
+冰冻层	bing dong ceng	1
+冰分凝作用	bing fen ning zuo yong	1
+冰压力	bing ya li	1
+冰川上残雪	bing chuan shang can xue	1
+冰川振漾	bing chuan zhen yang	1
+冰川淤积层	bing chuan yu ji ceng	1
+冰川退缩	bing chuan tui suo	1
+冰川雪冠线	bing chuan xue guan xian	1
+冰折门	bing zhe men	1
+冰推力	bing tui li	1
+冰晶体	bing jing ti	1
+冰雪学	bing xue xue	1
+冲击式凿井机具	chong ji shi zao jing ji ju	1
+冲击涡轮	chong ji wo lun	1
+冲击钻孔	chong ji zuan kong	1
+冲击钻探	chong ji zuan tan	1
+冲刷区域	chong shua qu yu	1
+冲刷流速	chong shua liu su	1
+冲力衡量	chong li heng liang	1
+冲蚀急流	chong shi ji liu	1
+冲蚀控制	chong shi kong zhi	1
+冲量一动量方程序	chong liang yi dong liang fang cheng xu	1
+冷锋面	leng feng mian	1
+净需水量	jing xu shui liang	1
+减压锥	jian ya zhui	1
+减水阀	jian shui fa	1
+几何相似性	ji he xiang si xing	1
+几率分配曲线	ji lv fen pei qu xian	1
+几率定律	ji lv ding lv	1
+几率格纸	ji lv ge zhi	1
+几率法	ji lv fa	1
+凸缘接	tu yuan jie	1
+出力效率曲线	chu li xiao lv qu xian	1
+出口构造	chu kou gou zao	1
+出水塘	chu shui tang	1
+出水过程线	chu shui guo cheng xian	1
+出水高度	chu shui gao du	1
+出水高蓄水	chu shui gao xu shui	1
+出流曲线	chu liu qu xian	1
+出流蓄水因数曲线	chu liu xu shui yin shu qu xian	1
+出量因数	chu liang yin shu	1
+分区灌溉法	fen qu guan gai fa	1
+分子吸力	fen zi xi li	1
+分岐因数	fen qi yin shu	1
+分岐管路	fen qi guan lu	1
+分差式	fen cha shi	1
+分水井	fen shui jing	1
+分水闸门	fen shui zha men	1
+分泌式滞性计	fen mi shi zhi xing ji	1
+分潮点	fen chao dian	1
+分级开发	fen ji kai fa	1
+分级灌浆	fen ji guan jiang	1
+分配因数	fen pei yin shu	1
+切吸挖泥机	qie xi wa ni ji	1
+切土头	qie tu tou	1
+切土挖泥机	qie tu wa ni ji	1
+切线速度	qie xian su du	1
+刚贵苦泰公式	gang gui ku tai gong shi	1
+初期孔蚀	chu qi kong shi	1
+初期阻滞	chu qi zu zhi	1
+利用水头	li yong shui tou	1
+刮土挖泥机	gua tu wa ni ji	1
+制水门	zhi shui men	1
+前期雨指数	qian qi yu zhi shu	1
+前港池	qian gang chi	1
+前进平均值	qian jin ping jun zhi	1
+剩余电力	sheng yu dian li	1
+剩余电能	sheng yu dian neng	1
+剩余阻力	sheng yu zu li	1
+剪力弹性模数	jian li tan xing mo shu	1
+剪力强度	jian li qiang du	1
+副转子	fu zhuan zi	1
+加压抽水机	jia ya chou shui ji	1
+加尼福尼亚法	jia ni fu ni ya fa	1
+加尼福尼亚载重比率	jia ni fu ni ya zai zhong bi lv	1
+加权平均流	jia quan ping jun liu	1
+加权水流因数	jia quan shui liu yin shu	1
+加权累积平均值	jia quan lei ji ping jun zhi	1
+动力作用	dong li zuo yong	1
+动力堰	dong li yan	1
+动力推力	dong li tui li	1
+动力方程序	dong li fang cheng xu	1
+动力滞性	dong li zhi xing	1
+动力管嘴	dong li guan zui	1
+动力钻	dong li zuan	1
+动流因数	dong liu yin shu	1
+动滞性	dong zhi xing	1
+动转系船柱	dong zhuan xi chuan zhu	1
+动量曲线	dong liang qu xian	1
+动量理论	dong liang li lun	1
+化学测流法	hua xue ce liu fa	1
+化学测验流速	hua xue ce yan liu su	1
+化学湿度计	hua xue shi du ji	1
+匣式推移质采样器	xia shi tui yi zhi cai yang qi	1
+十分之六水深法	shi fen zhi liu shui shen fa	1
+升船斜面	sheng chuan xie mian	1
+半人工港	ban ren gong gang	1
+半图解法	ban tu jie fa	1
+半圆堰	ban yuan yan	1
+半圆形缺口	ban yuan xing que kou	1
+半日周潮	ban ri zhou chao	1
+半淤填土坝	ban yu tian tu ba	1
+半渗透计	ban shen tou ji	1
+半潮港	ban chao gang	1
+半潮港塘	ban chao gang tang	1
+半真空	ban zhen kong	1
+半轴流抽水机	ban zhou liu chou shui ji	1
+单位过程线	dan wei guo cheng xian	1
+单位过程线法	dan wei guo cheng xian fa	1
+单位速率	dan wei su lv	1
+单元洪水演算	dan yuan hong shui yan suan	1
+单向船闸	dan xiang chuan zha	1
+单独暴风雨	dan du bao feng yu	1
+单门船闸	dan men chuan zha	1
+单面排水土层	dan mian pai shui tu ceng	1
+卡车起重机	ka che qi zhong ji	1
+卧式涡轮	wo shi wo lun	1
+卧箕坝	wo ji ba	1
+卫生工程	wei sheng gong cheng	1
+印度式堆石坝	yin du shi dui shi ba	1
+印度式渠首堰	yin du shi qu shou yan	1
+危险水位	wei xian shui wei	1
+卷帘坝	juan lian ba	1
+卷帘堰	juan lian yan	1
+厂用电机	chang yong dian ji	1
+压力容积图	ya li rong ji tu	1
+压力抽水机	ya li chou shui ji	1
+压力水管	ya li shui guan	1
+压力水道	ya li shui dao	1
+压力涡轮	ya li wo lun	1
+压力漩涡	ya li xuan wo	1
+压力降落	ya li jiang luo	1
+压力隙比曲线	ya li xi bi qu xian	1
+压力隧道	ya li sui dao	1
+压实系数	ya shi xi shu	1
+压差式推移质采样器	ya cha shi tui yi zhi cai yang qi	1
+压气抽水机	ya qi chou shui ji	1
+压气系统	ya qi xi tong	1
+压气钻	ya qi zuan	1
+压版风力计	ya ban feng li ji	1
+压管风力计	ya guan feng li ji	1
+原始压缩曲线	yuan shi ya suo qu xian	1
+原始电力	yuan shi dian li	1
+原始能	yuan shi neng	1
+原状土样	yuan zhuang tu yang	1
+原生孔	yuan sheng kong	1
+原生孔隙	yuan sheng kong xi	1
+原生黄土	yuan sheng huang tu	1
+叉船闸	cha chuan zha	1
+双剪力	shuang jian li	1
+双动抽水机	shuang dong chou shui ji	1
+双动桩锤	shuang dong zhuang chui	1
+双反向曲线	shuang fan xiang qu xian	1
+双向流水闸	shuang xiang liu shui zha	1
+双向船闸	shuang xiang chuan zha	1
+双吸抽水机	shuang xi chou shui ji	1
+双层上提闸门	shuang ceng shang ti zha men	1
+双层排淤堰	shuang ceng pai yu yan	1
+双支渠分水闸	shuang zhi qu fen shui zha	1
+双积曲线	shuang ji qu xian	1
+双肢起重杆	shuang zhi qi zhong gan	1
+双船道	shuang chuan dao	1
+双进水式	shuang jin shui shi	1
+双进水式驱轮	shuang jin shui shi qu lun	1
+双门船闸	shuang men chuan zha	1
+双面排水土层	shuang mian pai shui tu ceng	1
+反力涡轮	fan li wo lun	1
+反动水轮	fan dong shui lun	1
+反常冲蚀	fan chang chong shi	1
+反应系数	fan ying xi shu	1
+发电机效率	fa dian ji xiao lv	1
+取土壕	qu tu hao	1
+取心钻孔	qu xin zuan kong	1
+取心钻探	qu xin zuan tan	1
+受压水帘	shou ya shui lian	1
+受潮港塘	shou chao gang tang	1
+变位加速度	bian wei jia su du	1
+变位式水表	bian wei shi shui biao	1
+变动水位	bian dong shui wei	1
+变化层	bian hua ceng	1
+变化流速	bian hua liu su	1
+变换光	bian huan guang	1
+变水头渗透计	bian shui tou shen tou ji	1
+变质岩水	bian zhi yan shui	1
+变速流	bian su liu	1
+可压缩流体射出	ke ya suo liu ti she chu	1
+可有水头	ke you shui tou	1
+可沉抽水机	ke chen chou shui ji	1
+可灌溉面积	ke guan gai mian ji	1
+可用流量	ke yong liu liang	1
+可移水栓	ke yi shui shuan	1
+可航性	ke hang xing	1
+可降水量	ke jiang shui liang	1
+可隆方程序	ke long fang cheng xu	1
+可靠出水量	ke kao chu shui liang	1
+可靠容量	ke kao rong liang	1
+可靠电力	ke kao dian li	1
+史东纳闸门	shi dong na zha men	1
+史坦登图	shi tan deng tu	1
+司克培公式	si ke pei gong shi	1
+司坦斯堰公式	si tan si yan gong shi	1
+司托克定律	si tuo ke ding lv	1
+司蒂文法	si di wen fa	1
+合成单位过程线	he cheng dan wei guo cheng xian	1
+合理公式	he li gong shi	1
+合理法	he li fa	1
+吊砂桶	diao sha tong	1
+同百分率理论	tong bai fen lv li lun	1
+后支粒	hou zhi li	1
+后生孔隙	hou sheng kong xi	1
+向上压力	xiang shang ya li	1
+向度分析	xiang du fen xi	1
+向轴同性	xiang zhou tong xing	1
+向风距离	xiang feng ju li	1
+含气层	han qi ceng	1
+含气度	han qi du	1
+含水物质	han shui wu zhi	1
+含泥流	han ni liu	1
+含盐水	han yan shui	1
+含砂量测验	han sha liang ce yan	1
+吸出水头	xi chu shui tou	1
+吸力漩涡	xi li xuan wo	1
+吸升水头	xi sheng shui tou	1
+吸取抽水机	xi qu chou shui ji	1
+吸取转轮	xi qu zhuan lun	1
+吸着系数	xi zhe xi shu	1
+吸管挖泥机	xi guan wa ni ji	1
+吸能器	xi neng qi	1
+周剪力	zhou jian li	1
+周期漩涡	zhou qi xuan wo	1
+周缘系数	zhou yuan xi shu	1
+哨浮标	shao fu biao	1
+啧水速度	ze shui su du	1
+喇叭形入口	la ba xing ru kou	1
+喇叭形尾水管	la ba xing wei shui guan	1
+喇叭形溢道	la ba xing yi dao	1
+喇叭形管	la ba xing guan	1
+喇叭河口	la ba he kou	1
+喷射抽水机	pen she chou shui ji	1
+喷射流冲击	pen she liu chong ji	1
+喷射流变化	pen she liu bian hua	1
+喷射流推进	pen she liu tui jin	1
+喷射流收缩	pen she liu shou suo	1
+喷气防浪	pen qi fang lang	1
+喷流形状	pen liu xing zhuang	1
+喷灌法	pen guan fa	1
+四分直径	si fen zhi jing	1
+四面体块护岸	si mian ti kuai hu an	1
+固体丁坝	gu ti ding ba	1
+固化水	gu hua shui	1
+固定坝	gu ding ba	1
+固定堰	gu ding yan	1
+固定河床模型	gu ding he chuang mo xing	1
+固有压力	gu you ya li	1
+固结仪	gu jie yi	1
+固结坝	gu jie ba	1
+固结灌浆	gu jie guan jiang	1
+固结百分数	gu jie bai fen shu	1
+圆头撑墙坝	yuan tou cheng qiang ba	1
+圆木堰	yuan mu yan	1
+圆柱接头	yuan zhu jie tou	1
+圆盘式水表	yuan pan shi shui biao	1
+圆筒堰	yuan tong yan	1
+圆筒拱坝	yuan tong gong ba	1
+圆筒法	yuan tong fa	1
+圆筒漩涡	yuan tong xuan wo	1
+圆筒闸门	yuan tong zha men	1
+圆缘孔口	yuan yuan kong kou	1
+圆锥接	yuan zhui jie	1
+土内水坡线	tu nei shui po xian	1
+土壤层理	tu rang ceng li	1
+土壤工程	tu rang gong cheng	1
+土壤成份	tu rang cheng fen	1
+土壤排水能力	tu rang pai shui neng li	1
+土壤水层中间带	tu rang shui ceng zhong jian dai	1
+土壤润湿度	tu rang run shi du	1
+土壤渗透量	tu rang shen tou liang	1
+土壤湿带	tu rang shi dai	1
+土壤纵断面	tu rang zong duan mian	1
+土壤组织指数	tu rang zu zhi zhi shu	1
+土壤通气	tu rang tong qi	1
+土工实验室	tu gong shi yan shi	1
+土心墙堆石坝	tu xin qiang dui shi ba	1
+土方运距	tu fang yun ju	1
+土灰砂浆	tu hui sha jiang	1
+土石崩	tu shi beng	1
+土石崩滑	tu shi beng hua	1
+土石混合坝	tu shi hun he ba	1
+土石礁	tu shi jiao	1
+土阻力	tu zu li	1
+地下分水线	di xia fen shui xian	1
+地下干管	di xia gan guan	1
+地下栖止水流	di xia qi zhi shui liu	1
+地下水丘	di xia shui qiu	1
+地下水保持	di xia shui bao chi	1
+地下水区域	di xia shui qu yu	1
+地下水坑	di xia shui keng	1
+地下水增加	di xia shui zeng jia	1
+地下水损失	di xia shui sun shi	1
+地下水文学	di xia shui wen xue	1
+地下水水位	di xia shui shui wei	1
+地下水沟	di xia shui gou	1
+地下水蕴藏量目录	di xia shui yun cang liang mu lu	1
+地下水补充井	di xia shui bu chong jing	1
+地下水跌流	di xia shui die liu	1
+地下水通路	di xia shui tong lu	1
+地下水面升降	di xia shui mian sheng jiang	1
+地下水面降落锥	di xia shui mian jiang luo zhui	1
+地下水面露头	di xia shui mian lou tou	1
+地下渗漏	di xia shen lou	1
+地下渗灌法	di xia shen guan fa	1
+地下灌溉	di xia guan gai	1
+地下迳流	di xia jing liu	1
+地下阻滞	di xia zu zhi	1
+地基动性反力系数	di ji dong xing fan li xi shu	1
+地基反力系数	di ji fan li xi shu	1
+地层常数	di ceng chang shu	1
+地形分水线	di xing fen shui xian	1
+地权线	di quan xian	1
+地沥青沉排	di li qing chen pai	1
+地沥青蓐护岸	di li qing ru hu an	1
+地球物理试验	di qiu wu li shi yan	1
+地球物理调查	di qiu wu li diao cha	1
+地表下溪流	di biao xia xi liu	1
+地震力	di zhen li	1
+地震法探测	di zhen fa tan ce	1
+地面下水流	di mian xia shui liu	1
+地面凹陷蓄水	di mian ao xian xu shui	1
+地面水流	di mian shui liu	1
+地面蒸发	di mian zheng fa	1
+地面阻滞	di mian zu zhi	1
+均匀质	jun yun zhi	1
+均重升船机	jun chong sheng chuan ji	1
+坍陷试验	tan xian shi yan	1
+块状构造	kuai zhuang gou zao	1
+坡面坍塌	po mian tan ta	1
+垂球水尺	chui qiu shui chi	1
+垂直升船机	chui zhi sheng chuan ji	1
+垂直孔口	chui zhi kong kou	1
+垂直流速曲线	chui zhi liu su qu xian	1
+垂直约束	chui zhi yue shu	1
+型式常数	xing shi chang shu	1
+埂间灌溉法	geng jian guan gai fa	1
+埋置蒸发皿	mai zhi zheng fa min	1
+基本水位法	ji ben shui wei fa	1
+基本过程线	ji ben guo cheng xian	1
+基础底版	ji chu di ban	1
+基础探测	ji chu tan ce	1
+堆木坝	dui mu ba	1
+堆石防波堤	dui shi fang bo di	1
+堤基沟	di ji gou	1
+堤防坍陷	di fang tan xian	1
+堤防崩坍	di fang beng tan	1
+堤防护岸	di fang hu an	1
+堤防沉陷	di fang chen xian	1
+堤防淘空	di fang tao kong	1
+堤防用地	di fang yong di	1
+堤防间距	di fang jian ju	1
+堤顶纵坡	di ding zong po	1
+堰口测量	yan kou ce liang	1
+堰系数	yan xi shu	1
+堰顶门	yan ding men	1
+塑性固体	su xing gu ti	1
+塑性系数	su xing xi shu	1
+塑性限度	su xing xian du	1
+塘形船闸	tang xing chuan zha	1
+填料涵	tian liao han	1
+墙式防波堤	qiang shi fang bo di	1
+壅水版	yong shui ban	1
+备用机件	bei yong ji jian	1
+复原公式	fu yuan gong shi	1
+复厢船闸	fu xiang chuan zha	1
+复合洪水演算	fu he hong shui yan suan	1
+复合漩涡	fu he xuan wo	1
+复式压力计	fu shi ya li ji	1
+复现周期	fu xian zhou qi	1
+复联系	fu lian xi	1
+复门船闸	fu men chuan zha	1
+夏诺安坝	xia nuo an ba	1
+夏诺安堰	xia nuo an yan	1
+夏诺安闸门	xia nuo an zha men	1
+外向流	wai xiang liu	1
+外流涡轮	wai liu wo lun	1
+多支系统	duo zhi xi tong	1
+多目标水库	duo mu biao shui ku	1
+多级抽水机	duo ji chou shui ji	1
+夜间标志	ye jian biao zhi	1
+大头撑墙坝	da tou cheng qiang ba	1
+大平台升降机	da ping tai sheng jiang ji	1
+大气凝结	da qi ning jie	1
+大气循环	da qi xun huan	1
+大气水	da qi shui	1
+大气热度	da qi re du	1
+大气要素	da qi yao su	1
+大潮高	da chao gao	1
+天然排水道	tian ran pai shui dao	1
+天然水道	tian ran shui dao	1
+天然港	tian ran gang	1
+天然火山灰	tian ran huo shan hui	1
+天然纵断面	tian ran zong duan mian	1
+天然裁湾	tian ran cai wan	1
+太阴二周潮	tai yin er zhou chao	1
+套筒管	tao tong guan	1
+威斯巴公式	wei si ba gong shi	1
+子虹吸管	zi hong xi guan	1
+季节分布	ji jie fen bu	1
+季节变化层	ji jie bian hua ceng	1
+季节用水	ji jie yong shui	1
+季节蓄水量	ji jie xu shui liang	1
+季节降水量	ji jie jiang shui liang	1
+宇宙水	yu zhou shui	1
+安全闸门	an quan zha men	1
+定坡河川	ding po he chuan	1
+定形槽	ding xing cao	1
+定肢起重杆	ding zhi qi zhong gan	1
+定轮闸门	ding lun zha men	1
+定辊闸门	ding gun zha men	1
+定量变速流	ding liang bian su liu	1
+定量等速流	ding liang deng su liu	1
+实有流量	shi you liu liang	1
+实际流速	shi ji liu su	1
+室式平压塔	shi shi ping ya ta	1
+家用电负荷	jia yong dian fu he	1
+家用给水	jia yong ji shui	1
+容积测流法	rong ji ce liu fa	1
+容许限度	rong xu xian du	1
+容量因数	rong liang yin shu	1
+密实构造	mi shi gou zao	1
+富勒公式	fu le gong shi	1
+富黏土	fu nian tu	1
+对接头	dui jie tou	1
+对数几率格纸	dui shu ji lv ge zhi	1
+对数螺旋线法	dui shu luo xuan xian fa	1
+对称拱坝	dui chen gong ba	1
+对航运河	dui hang yun he	1
+封口港塘	feng kou gang tang	1
+封水环	feng shui huan	1
+封闭坞	feng bi wu	1
+封闭容纳	feng bi rong na	1
+射流变向器	she liu bian xiang qi	1
+射流速	she liu su	1
+小潮高	xiao chao gao	1
+尖头水尺	jian tou shui chi	1
+尖峰流量	jian feng liu liang	1
+尖峰负荷	jian feng fu he	1
+尖峰负荷电厂	jian feng fu he dian chang	1
+尖锐度	jian rui du	1
+尾水道	wei shui dao	1
+局部潜孔口	ju bu qian kong kou	1
+局部联系	ju bu lian xi	1
+局部进水量	ju bu jin shui liang	1
+层管井	ceng guan jing	1
+山麓冲积层	shan lu chong ji ceng	1
+岛形防波堤	dao xing fang bo di	1
+岩滨港	yan bin gang	1
+岳际汇流冰川	yue ji hui liu bing chuan	1
+崩溃压力	beng kui ya li	1
+川流式电厂	chuan liu shi dian chang	1
+巡视廊道	xun shi lang dao	1
+工业用电负荷	gong ye yong dian fu he	1
+工业给水	gong ye ji shui	1
+工作桥	gong zuo qiao	1
+工作缝	gong zuo feng	1
+工程水文学	gong cheng shui wen xue	1
+巨石圬工	ju shi wu gong	1
+巨石混凝土	ju shi hun ning tu	1
+巨积构造	ju ji gou zao	1
+已知最大流量	yi zhi zui da liu liang	1
+已知最小流量	yi zhi zui xiao liu liang	1
+巴奈斯公式	ba nai si gong shi	1
+巴森堰	ba sen yan	1
+巴歇尔水糟	ba xie er shui zao	1
+巴皮特水箱	ba pi te shui xiang	1
+布达管口	bu da guan kou	1
+布雷坝	bu lei ba	1
+布雷堰	bu lei yan	1
+帆布坝	fan bu ba	1
+常水位	chang shui wei	1
+常流曲线	chang liu qu xian	1
+常流灌溉法	chang liu guan gai fa	1
+幅流式水力机械	fu liu shi shui li ji xie	1
+干砌石工	gan qi shi gong	1
+干稠度	gan chou du	1
+平伸起重机	ping shen qi zhong ji	1
+平准翼板	ping zhun yi ban	1
+平压管	ping ya guan	1
+平地渡槽	ping di du cao	1
+平均出量	ping jun chu liang	1
+平均平方误差	ping jun ping fang wu cha	1
+平均年雨量	ping jun nian yu liang	1
+平均最大流量	ping jun zui da liu liang	1
+平均最小流量	ping jun zui xiao liu liang	1
+平均水头	ping jun shui tou	1
+平均点	ping jun dian	1
+平均降水	ping jun jiang shui	1
+平岸水位	ping an shui wei	1
+平岸蓄水	ping an xu shui	1
+平底水道	ping di shui dao	1
+平板撑墙坝	ping ban cheng qiang ba	1
+平行船闸	ping xing chuan zha	1
+平行轴理论	ping xing zhou li lun	1
+平衡公式	ping heng gong shi	1
+平衡吸水式驱轮	ping heng xi shui shi qu lun	1
+平衡室	ping heng shi	1
+平衡排水管	ping heng pai shui guan	1
+平衡水库	ping heng shui ku	1
+平衡河川	ping heng he chuan	1
+平顶堰	ping ding yan	1
+年代因数	nian dai yin shu	1
+年洪水	nian hong shui	1
+年蒸发量	nian zheng fa liang	1
+年蓄水量	nian xu shui liang	1
+并流涡轮	bing liu wo lun	1
+应用水文学	ying yong shui wen xue	1
+底部排泥	di bu pai ni	1
+底部约束	di bu yue shu	1
+废水阀	fei shui fa	1
+延时原则	yan shi yuan ze	1
+开关场	kai guan chang	1
+开关室	kai guan shi	1
+开口沉箱	kai kou chen xiang	1
+开式测压计	kai shi ce ya ji	1
+开渠控制	kai qu kong zhi	1
+弃土堆	qi tu dui	1
+弓形堰	gong xing yan	1
+弓形闸门	gong xing zha men	1
+引导光	yin dao guang	1
+弛松法	chi song fa	1
+张维尔涡轮	zhang wei er wo lun	1
+弧形堰	hu xing yan	1
+弯口接头	wan kou jie tou	1
+弯曲管	wan qu guan	1
+弹回系数	tan hui xi shu	1
+弹性平衡	tan xing ping heng	1
+弹性护栏	tan xing hu lan	1
+弹性透视法	tan xing tou shi fa	1
+强制圆筒漩涡	qiang zhi yuan tong xuan wo	1
+强制漩涡	qiang zhi xuan wo	1
+强制螺形漩涡	qiang zhi luo xing xuan wo	1
+强烈暴风雨	qiang lie bao feng yu	1
+强迫和谐振动	qiang po he xie zhen dong	1
+强风图	qiang feng tu	1
+当量水位	dang liang shui wei	1
+当量水分	dang liang shui fen	1
+当量流量	dang liang liu liang	1
+当量长度	dang liang chang du	1
+形式特性	xing shi te xing	1
+形状曳力	xing zhuang ye li	1
+彭修测速管	peng xiu ce su guan	1
+影响半径	ying xiang ban jing	1
+影响线图	ying xiang xian tu	1
+往复抽水机	wang fu chou shui ji	1
+往复活塞式水表	wang fu huo sai shi shui biao	1
+徐升法	xu sheng fa	1
+微圆入口	wei yuan ru kou	1
+微管测压计	wei guan ce ya ji	1
+心墙堆石坝	xin qiang dui shi ba	1
+快滤池	kuai lv chi	1
+总压力管	zong ya li guan	1
+总气管	zong qi guan	1
+总水力管	zong shui li guan	1
+总能量方程序	zong neng liang fang cheng xu	1
+总蒸发比	zong zheng fa bi	1
+总蒸发量	zong zheng fa liang	1
+总需水量	zong xu shui liang	1
+恩格勒级数	en ge le ji shu	1
+悬臂钢坝	xuan bi gang ba	1
+慢滤池	man lv chi	1
+截取制	jie qu zhi	1
+截水壕	jie shui hao	1
+截水桩	jie shui zhuang	1
+截流沟	jie liu gou	1
+截留损失	jie liu sun shi	1
+截留测验	jie liu ce yan	1
+户外电厂	hu wai dian chang	1
+戽形坦	hu xing tan	1
+戽斗升降机	hu dou sheng jiang ji	1
+戽斗抽水机	hu dou chou shui ji	1
+戽梯挖泥机	hu ti wa ni ji	1
+扇形堰	shan xing yan	1
+扇形闸门	shan xing zha men	1
+打桩试验	da zhuang shi yan	1
+托底工程	tuo di gong cheng	1
+托里西里定理	tuo li xi li ding li	1
+扩展压力	kuo zhan ya li	1
+扩散比	kuo san bi	1
+扩散流	kuo san liu	1
+扩散道	kuo san dao	1
+扬扉堰	yang fei yan	1
+扭转力矩	niu zhuan li ju	1
+扶壁挡土墙	fu bi dang tu qiang	1
+承重因数	cheng zhong yin shu	1
+抓斗挖泥机	zhua dou wa ni ji	1
+投射体	tou she ti	1
+抛物线形堰	pao wu xian xing yan	1
+抽制无缝管	chou zhi wu feng guan	1
+抽水水位	chou shui shui wei	1
+抽水试验	chou shui shi yan	1
+拖吸挖泥机	tuo xi wa ni ji	1
+拖斗开挖机	tuo dou kai wa ji	1
+拖索开挖机	tuo suo kai wa ji	1
+拱重力坝	gong zhong li ba	1
+拱钢坝	gong gang ba	1
+指针式量表	zhi zhen shi liang biao	1
+挖壕机	wa hao ji	1
+挠曲模数	nao qu mo shu	1
+振摆周期	zhen bai zhou qi	1
+损失能量	sun shi neng liang	1
+捣实机	dao shi ji	1
+排水区	pai shui qu	1
+排水容量	pai shui rong liang	1
+排水密度	pai shui mi du	1
+排水抽水机	pai shui chou shui ji	1
+排水瓦管	pai shui wa guan	1
+排泄阀	pai xie fa	1
+排淤堰	pai yu yan	1
+排砂道	pai sha dao	1
+排砂门	pai sha men	1
+排针堰	pai zhen yan	1
+探勘壕	tan kan hao	1
+探向仪	tan xiang yi	1
+接近流速	jie jin liu su	1
+推移波	tui yi bo	1
+推移质采样器	tui yi zhi cai yang qi	1
+推进式流速仪	tui jin shi liu su yi	1
+推进抽水机	tui jin chou shui ji	1
+推进波	tui jin bo	1
+推进转轮	tui jin zhuan lun	1
+插口接	cha kou jie	1
+插版槽	cha ban cao	1
+揽动机	lan dong ji	1
+搭叠接	da die jie	1
+摆动周期	bai dong zhou qi	1
+摆动浮箱	bai dong fu xiang	1
+摆臂起重机	bai bi qi zhong ji	1
+摇筛机	yao shai ji	1
+摩擦圆	mo ca yuan	1
+摩擦指数	mo ca zhi shu	1
+撇清器	pie qing qi	1
+撇除法	pie chu fa	1
+撑墙坝	cheng qiang ba	1
+支流形状因数	zhi liu xing zhuang yin shu	1
+支渠分水闸	zhi qu fen shui zha	1
+支渠进水闸	zhi qu jin shui zha	1
+支运河	zhi yun he	1
+支配曲线	zhi pei qu xian	1
+收束水道	shou shu shui dao	1
+收束流	shou shu liu	1
+收束管	shou shu guan	1
+收束管嘴	shou shu guan zui	1
+收电站	shou dian zhan	1
+改正测深法	gai zheng ce shen fa	1
+改流隧道	gai liu sui dao	1
+放射管嘴	fang she guan zui	1
+放水井	fang shui jing	1
+放水及量水箱	fang shui ji liang shui xiang	1
+放水口	fang shui kou	1
+放水沟	fang shui gou	1
+效率曲线	xiao lv qu xian	1
+散发计	san fa ji	1
+散播机	san bo ji	1
+散播相	san bo xiang	1
+散絮作用	san xu zuo yong	1
+整治宽度	zheng zhi kuan du	1
+整治深度	zheng zhi shen du	1
+整理岸坡	zheng li an po	1
+文托利水糟	wen tuo li shui zao	1
+文托利流量计系数	wen tuo li liu liang ji xi shu	1
+斜交堰	xie jiao yan	1
+斜劈桩	xie pi zhuang	1
+斜孔口	xie kong kou	1
+斜摆动	xie bai dong	1
+断热压缩	duan re ya suo	1
+断热膨胀	duan re peng zhang	1
+断面曳力	duan mian ye li	1
+断面项目	duan mian xiang mu	1
+断面骤大损失	duan mian zhou da sun shi	1
+断面骤小损失	duan mian zhou xiao sun shi	1
+新垦地	xin ken di	1
+新生水	xin sheng shui	1
+方体构造	fang ti gou zao	1
+方内郎涡轮	fang nei lang wo lun	1
+方向光	fang xiang guang	1
+方孔口	fang kong kou	1
+方形主钻杆	fang xing zhu zuan gan	1
+方形孔口	fang xing kong kou	1
+旁进水式驱轮	pang jin shui shi qu lun	1
+旋转开挖机	xuan zhuan kai wa ji	1
+旋转式水表	xuan zhuan shi shui biao	1
+旋转抽水机	xuan zhuan chou shui ji	1
+旋转水道	xuan zhuan shui dao	1
+旋转活塞式水表	xuan zhuan huo sai shi shui biao	1
+旋转温度计	xuan zhuan wen du ji	1
+旋转钻	xuan zhuan zuan	1
+旋转钻探	xuan zhuan zuan tan	1
+无用水分	wu yong shui fen	1
+日周潮	ri zhou chao	1
+日照计	ri zhao ji	1
+日间标志	ri jian biao zhi	1
+日降水量	ri jiang shui liang	1
+旱季流	han ji liu	1
+时变加速度	shi bian jia su du	1
+时间因数	shi jian yin shu	1
+时间强度曲线	shi jian qiang du qu xian	1
+时间沉陷曲线	shi jian chen xian qu xian	1
+明渠式支渠进水闸	ming qu shi zhi qu jin shui zha	1
+明灭光	ming mie guang	1
+易蚀水道	yi shi shui dao	1
+显微镜法	xian wei jing fa	1
+暂时凋萎	zan shi diao wei	1
+暖锋面	nuan feng mian	1
+暴雨流	bao yu liu	1
+暴雨频率	bao yu pin lv	1
+曲度半径	qu du ban jing	1
+曲线水量曲线	qu xian shui liang qu xian	1
+曲线配制	qu xian pei zhi	1
+曳阻力	ye zu li	1
+更迭水位	geng die shui wei	1
+最低低水位	zui di di shui wei	1
+最低潮位	zui di chao wei	1
+最佳坝高	zui jia ba gao	1
+最佳开发	zui jia kai fa	1
+最大出量	zui da chu liang	1
+最大可能暴风雨	zui da ke neng bao feng yu	1
+最大洪水	zui da hong shui	1
+最大洪水流量	zui da hong shui liu liang	1
+最大雪量	zui da xue liang	1
+最小出量	zui xiao chu liang	1
+最经济断面	zui jing ji duan mian	1
+最高水汽压力	zui gao shui qi ya li	1
+最高通航水位	zui gao tong hang shui wei	1
+最高高水位	zui gao gao shui wei	1
+月蓄水量	yue xu shui liang	1
+有孔井管	you kong jing guan	1
+有效动力	you xiao dong li	1
+有效流速	you xiao liu su	1
+有效蓄水	you xiao xu shui	1
+有效蓄水量	you xiao xu shui liang	1
+有效雨量	you xiao yu liang	1
+有效雨量过程线	you xiao yu liang guo cheng xian	1
+有潮河口	you chao he kou	1
+有潮河川	you chao he chuan	1
+木栅浮坝	mu zha fu ba	1
+木筏港	mu fa gang	1
+木箱式支渠进水闸	mu xiang shi zhi qu jin shui zha	1
+木箱暗沟	mu xiang an gou	1
+木肢起重杆	mu zhi qi zhong gan	1
+未饱和阶段	wei bao he jie duan	1
+机械摩擦系数	ji xie mo ca xi shu	1
+机械滞性	ji xie zhi xing	1
+杂质土壤	za zhi tu rang	1
+李氏公式	li shi gong shi	1
+杜比公式	du bi gong shi	1
+杯状风力计	bei zhuang feng li ji	1
+极限开发	ji xian kai fa	1
+极面带	ji mian dai	1
+架空起重机	jia kong qi zhong ji	1
+架缆开挖机	jia lan kai wa ji	1
+查理士定律	cha li shi ding lv	1
+柯尔曼法	ke er man fa	1
+柳枝工	liu zhi gong	1
+柳枝浮坝	liu zhi fu ba	1
+柳枝网	liu zhi wang	1
+柳枝蓐	liu zhi ru	1
+栅栏透水坝	zha lan tou shui ba	1
+标准几何偏差	biao zhun ji he pian cha	1
+标准孔口	biao zhun kong kou	1
+标准气压水头	biao zhun qi ya shui tou	1
+标准锐缘堰	biao zhun rui yuan yan	1
+标杆式水尺	biao gan shi shui chi	1
+栏截蓄水	lan jie xu shui	1
+栏洪区域	lan hong qu yu	1
+栏淤坝	lan yu ba	1
+栏门砂	lan men sha	1
+栓塞流	shuan se liu	1
+校准试验	jiao zhun shi yan	1
+格墙沉箱	ge qiang chen xiang	1
+框架护岸	kuang jia hu an	1
+框架沉排	kuang jia chen pai	1
+桩竖向反力系数	zhuang shu xiang fan li xi shu	1
+梅友公式	mei you gong shi	1
+梢蓐护岸	shao ru hu an	1
+梯形缺口	ti xing que kou	1
+梯级频率图	ti ji pin lv tu	1
+检定曲线	jian ding qu xian	1
+检定表	jian ding biao	1
+检查坑	jian cha keng	1
+棱柱公式	leng zhu gong shi	1
+植物截留	zhi wu jie liu	1
+植物控制	zhi wu kong zhi	1
+椭圆孔口	tuo yuan kong kou	1
+楔形蓄水	xie xing xu shui	1
+槽孔式推移质采样器	cao kong shi tui yi zhi cai yang qi	1
+模型定律	mo xing ding lv	1
+横动起重机	heng dong qi zhong ji	1
+横断面积	heng duan mian ji	1
+横栈桥	heng zhan qiao	1
+横码头	heng ma tou	1
+横约束	heng yue shu	1
+次正常气压	ci zheng chang qi ya	1
+次气压	ci qi ya	1
+次河床	ci he chuang	1
+次生孔	ci sheng kong	1
+次生黄土	ci sheng huang tu	1
+次级出水量	ci ji chu shui liang	1
+次要损失	ci yao sun shi	1
+欧罗指数	ou luo zhi shu	1
+欧罗流体平衡方程序	ou luo liu ti ping heng fang cheng xu	1
+正常出量	zheng chang chu liang	1
+正常断面	zheng chang duan mian	1
+正常直径	zheng chang zhi jing	1
+正常纵断面	zheng chang zong duan mian	1
+正常落差	zheng chang luo cha	1
+正常负荷	zheng chang fu he	1
+正比堰	zheng bi yan	1
+正移式水力机械	zheng yi shi shui li ji xie	1
+残余下渗	can yu xia shen	1
+比例尺因数	bi li chi yin shu	1
+比滞性	bi zhi xing	1
+比能图	bi neng tu	1
+比较布置	bi jiao bu zhi	1
+比迳流	bi jing liu	1
+比速涡轮	bi su wo lun	1
+比重计试验	bi zhong ji shi yan	1
+毛管作用	mao guan zuo yong	1
+毛管势	mao guan shi	1
+毛管孔隙	mao guan kong xi	1
+毛管孔隙率	mao guan kong xi lv	1
+毛管常数	mao guan chang shu	1
+毛管拉力	mao guan la li	1
+毛管水	mao guan shui	1
+毛管水上升	mao guan shui shang sheng	1
+毛管水上升高	mao guan shui shang sheng gao	1
+毛管水位	mao guan shui wei	1
+毛管水分	mao guan shui fen	1
+毛管水升高度	mao guan shui sheng gao du	1
+毛管水头	mao guan shui tou	1
+毛管水容量	mao guan shui rong liang	1
+毛管水计	mao guan shui ji	1
+毛管水边缘	mao guan shui bian yuan	1
+毛管水高	mao guan shui gao	1
+毛管流	mao guan liu	1
+毛管滞性计	mao guan zhi xing ji	1
+毛细管虹吸	mao xi guan hong xi	1
+毛细裂缝	mao xi lie feng	1
+气体静力学	qi ti jing li xue	1
+气力吊车	qi li diao che	1
+气压水位计	qi ya shui wei ji	1
+气压沉箱	qi ya chen xiang	1
+气压测深仪	qi ya ce shen yi	1
+气压计压力	qi ya ji ya li	1
+气压计示高	qi ya ji shi gao	1
+气压钻	qi ya zuan	1
+气团分析	qi tuan fen xi	1
+气象均等	qi xiang jun deng	1
+水上工场	shui shang gong chang	1
+水下标志	shui xia biao zhi	1
+水井有效半径	shui jing you xiao ban jing	1
+水井植物	shui jing zhi wu	1
+水位减低	shui wei jian di	1
+水位函数	shui wei han shu	1
+水位回升	shui wei hui sheng	1
+水位流量曲线	shui wei liu liang qu xian	1
+水位等高线	shui wei deng gao xian	1
+水位过程线	shui wei guo cheng xian	1
+水位降落法	shui wei jiang luo fa	1
+水冲钻探	shui chong zuan tan	1
+水力压气机	shui li ya qi ji	1
+水力发电工程	shui li fa dian gong cheng	1
+水力填土	shui li tian tu	1
+水力抽水机	shui li chou shui ji	1
+水力挖泥机	shui li wa ni ji	1
+水力旋转式凿井机具	shui li xuan zhuan shi zao jing ji ju	1
+水力水栓	shui li shui shuan	1
+水力测量	shui li ce liang	1
+水力测验机	shui li ce yan ji	1
+水力涡轮	shui li wo lun	1
+水力淤填坝	shui li yu tian ba	1
+水力电	shui li dian	1
+水力电动机	shui li dian dong ji	1
+水力电厂	shui li dian chang	1
+水力相似性	shui li xiang si xing	1
+水力绞盘	shui li jiao pan	1
+水力绞车	shui li jiao che	1
+水力起重机	shui li qi zhong ji	1
+水力连接器	shui li lian jie qi	1
+水压凿岩机	shui ya zao yan ji	1
+水压力线图	shui ya li xian tu	1
+水压比	shui ya bi	1
+水压计示高	shui ya ji shi gao	1
+水喷射	shui pen she	1
+水头容量曲线	shui tou rong liang qu xian	1
+水头损耗	shui tou sun hao	1
+水密接	shui mi jie	1
+水封接	shui feng jie	1
+水尺基点	shui chi ji dian	1
+水工实验	shui gong shi yan	1
+水工实验室	shui gong shi yan shi	1
+水工构造	shui gong gou zao	1
+水工模型试验	shui gong mo xing shi yan	1
+水平接	shui ping jie	1
+水库容量	shui ku rong liang	1
+水库流出量	shui ku liu chu liang	1
+水库淤积	shui ku yu ji	1
+水库运用	shui ku yun yong	1
+水库进水	shui ku jin shui	1
+水库阻滞	shui ku zu zhi	1
+水形学	shui xing xue	1
+水形测量	shui xing ce liang	1
+水散布	shui san bu	1
+水文实验室	shui wen shi yan shi	1
+水文性质	shui wen xing zhi	1
+水文气象学	shui wen qi xiang xue	1
+水栓坑	shui shuan keng	1
+水气混合液	shui qi hun he ye	1
+水汽压力	shui qi ya li	1
+水汽容量	shui qi rong liang	1
+水汽张力	shui qi zhang li	1
+水泥灌浆	shui ni guan jiang	1
+水流控制	shui liu kong zhi	1
+水流路线	shui liu lu xian	1
+水流轴线	shui liu zhou xian	1
+水源控制	shui yuan kong zhi	1
+水源标高	shui yuan biao gao	1
+水灾救济	shui zai jiu ji	1
+水电类似	shui dian lei si	1
+水盘灌溉法	shui pan guan gai fa	1
+水管分布系统	shui guan fen bu xi tong	1
+水船坞	shui chuan wu	1
+水轮坑	shui lun keng	1
+水轮效率	shui lun xiao lv	1
+水轮设备	shui lun she bei	1
+水边线	shui bian xian	1
+水道定线	shui dao ding xian	1
+水道工程	shui dao gong cheng	1
+水道改善	shui dao gai shan	1
+水量损失	shui liang sun shi	1
+水面供水层	shui mian gong shui ceng	1
+水面约束	shui mian yue shu	1
+水马力	shui ma li	1
+永久运动	yong jiu yun dong	1
+永存惯性力	yong cun guan xing li	1
+求供灌溉法	qiu gong guan gai fa	1
+汇流条	hui liu tiao	1
+汽膨胀	qi peng zhang	1
+沉泥黏土	chen ni nian tu	1
+沉淀分析法	chen dian fen xi fa	1
+沉砂效率	chen sha xiao lv	1
+沉积黏土	chen ji nian tu	1
+沉箱式闸门	chen xiang shi zha men	1
+沉降直径	chen jiang zhi jing	1
+沟壑冲蚀	gou he chong shi	1
+沟渠会合处	gou qu hui he chu	1
+沟蚀控制	gou shi kong zhi	1
+河岸坍塌	he an tan ta	1
+河岸稳定	he an wen ding	1
+河川区域	he chuan qu yu	1
+河川学	he chuan xue	1
+河川密度	he chuan mi du	1
+河川工程	he chuan gong cheng	1
+河川控制	he chuan kong zhi	1
+河川水位	he chuan shui wei	1
+河川水位测量	he chuan shui wei ce liang	1
+河川水面	he chuan shui mian	1
+河川流域	he chuan liu yu	1
+河川流量	he chuan liu liang	1
+河川测深	he chuan ce shen	1
+河川涨水	he chuan zhang shui	1
+河川渗入	he chuan shen ru	1
+河川等级	he chuan deng ji	1
+河川裁直	he chuan cai zhi	1
+河川顺导	he chuan shun dao	1
+河床质采样器	he chuang zhi cai yang qi	1
+河槽约束	he cao yue shu	1
+河槽蓄水	he cao xu shui	1
+河槽降水量	he cao jiang shui liang	1
+河滩蓄水	he tan xu shui	1
+河船闸	he chuan zha	1
+河谷蓄水	he gu xu shui	1
+河道改善	he dao gai shan	1
+沸点测高计	fei dian ce gao ji	1
+油压力	you ya li	1
+油润系统	you run xi tong	1
+沿岸水权	yan an shui quan	1
+沿岸漂流物	yan an piao liu wu	1
+沿海港	yan hai gang	1
+泄水时间	xie shui shi jian	1
+泄水构造	xie shui gou zao	1
+泊船处	bo chuan chu	1
+法兰西斯堰公式	fa lan xi si yan gong shi	1
+法兰西斯轮法	fa lan xi si lun fa	1
+法格定律	fa ge ding lv	1
+波义耳定律	bo yi er ding lv	1
+波前面	bo qian mian	1
+波力测验机	bo li ce yan ji	1
+波状管	bo zhuang guan	1
+泥土心墙	ni tu xin qiang	1
+泥滓滤层	ni zi lv ceng	1
+泥砂土	ni sha tu	1
+泥砂采样器	ni sha cai yang qi	1
+泥质壤土	ni zhi rang tu	1
+泥质黏壤土	ni zhi nian rang tu	1
+注水时间	zhu shui shi jian	1
+泻水入口	xie shui ru kou	1
+洪水位纵断面	hong shui wei zong duan mian	1
+洪水公式	hong shui gong shi	1
+洪水季节	hong shui ji jie	1
+洪水峰	hong shui feng	1
+洪水损失	hong shui sun shi	1
+洪水河槽	hong shui he cao	1
+洪水流量	hong shui liu liang	1
+洪水演算	hong shui yan suan	1
+洪水炎害	hong shui yan hai	1
+洪水综合法	hong shui zong he fa	1
+洪水记录	hong shui ji lu	1
+洪水过程线	hong shui guo cheng xian	1
+洪水迳流	hong shui jing liu	1
+洪水频率	hong shui pin lv	1
+洪水高	hong shui gao	1
+洪泛区域	hong fan qu yu	1
+洪积土壤	hong ji tu rang	1
+活动双肢起重机	huo dong shuang zhi qi zhong ji	1
+活动坝	huo dong ba	1
+活动河床模型	huo dong he chuang mo xing	1
+活动渠首堰	huo dong qu shou yan	1
+活塞式水表	huo sai shi shui biao	1
+活塞抽水机	huo sai chou shui ji	1
+活栓阀	huo shuan fa	1
+活辊闸门	huo gun zha men	1
+流体流	liu ti liu	1
+流入河川	liu ru he chuan	1
+流动浮力	liu dong fu li	1
+流域方向	liu yu fang xiang	1
+流性指数	liu xing zhi shu	1
+流性限度	liu xing xian du	1
+流木道	liu mu dao	1
+流线网	liu xian wang	1
+流速仪检定	liu su yi jian ding	1
+流速仪检定曲线	liu su yi jian ding qu xian	1
+流速仪测量	liu su yi ce liang	1
+流速势	liu su shi	1
+流速水头	liu su shui tou	1
+流量因数	liu liang yin shu	1
+流量延时曲线	liu liang yan shi qu xian	1
+流量检定	liu liang jian ding	1
+流量积算器	liu liang ji suan qi	1
+流量记录	liu liang ji lu	1
+流量过程线	liu liang guo cheng xian	1
+流限仪	liu xian yi	1
+浆砌石工	jiang qi shi gong	1
+测力机	ce li ji	1
+测压计法	ce ya ji fa	1
+测深杆	ce shen gan	1
+测深线水上改正	ce shen xian shui shang gai zheng	1
+测深线水下改正	ce shen xian shui xia gai zheng	1
+测深绳	ce shen sheng	1
+测深锤	ce shen chui	1
+测渗计	ce shen ji	1
+测潮计	ce chao ji	1
+测蒸仪	ce zheng yi	1
+测量水位	ce liang shui wei	1
+测震器	ce zhen qi	1
+浮式沉箱	fu shi chen xiang	1
+浮式起重机	fu shi qi zhong ji	1
+浮性限度	fu xing xian du	1
+浮标水尺	fu biao shui chi	1
+浮标法	fu biao fa	1
+浮标测量	fu biao ce liang	1
+浮栈桥	fu zhan qiao	1
+浮筑工程	fu zhu gong cheng	1
+浮蒸发皿	fu zheng fa min	1
+海军港	hai jun gang	1
+海棉状构造	hai mian zhuang gou zao	1
+海洋测量	hai yang ce liang	1
+海港入口	hai gang ru kou	1
+海船闸	hai chuan zha	1
+浸没比	jin mo bi	1
+涂釉管	tu you guan	1
+消耗用水	xiao hao yong shui	1
+消能器	xiao neng qi	1
+消防水栓	xiao fang shui shuan	1
+涡轮式水表	wo lun shi shui biao	1
+涡轮抽水机	wo lun chou shui ji	1
+涨水肢	zhang shui zhi	1
+涨潮闸门	zhang chao zha men	1
+液体动力类似	ye ti dong li lei si	1
+液体测压计	ye ti ce ya ji	1
+液压效率	ye ya xiao lv	1
+液面弯曲改正	ye mian wan qu gai zheng	1
+涵洞式支渠进水闸	han dong shi zhi qu jin shui zha	1
+淤泥压力	yu ni ya li	1
+淤泥运输	yu ni yun shu	1
+淤积作用	yu ji zuo yong	1
+淤积层	yu ji ceng	1
+深井抽水机	shen jing chou shui ji	1
+深井活塞抽水机	shen jing huo sai chou shui ji	1
+深井涡轮抽水机	shen jing wo lun chou shui ji	1
+深层渗漏	shen ceng shen lou	1
+深度因数	shen du yin shu	1
+混凝土护岸	hun ning tu hu an	1
+混凝土沉排	hun ning tu chen pai	1
+混凝土蓐护岸	hun ning tu ru hu an	1
+混凝土袋护岸	hun ning tu dai hu an	1
+混合体防波堤	hun he ti fang bo di	1
+混合压力水栓	hun he ya li shui shuan	1
+混合堆石坝	hun he dui shi ba	1
+混流式水力机械	hun liu shi shui li ji xie	1
+混流抽水机	hun liu chou shui ji	1
+混流涡轮	hun liu wo lun	1
+淹没损害	yan mo sun hai	1
+淹没水帘	yan mo shui lian	1
+渐减速流	jian jian su liu	1
+渐加速流	jian jia su liu	1
+渐变曲线	jian bian qu xian	1
+渐变槽	jian bian cao	1
+渐变速流	jian bian su liu	1
+渐粗管	jian cu guan	1
+渐细管	jian xi guan	1
+渔码头	yu ma tou	1
+渗容量	shen rong liang	1
+渗流面积	shen liu mian ji	1
+渗漏水路	shen lou shui lu	1
+渗透压力	shen tou ya li	1
+渗透图	shen tou tu	1
+渗透比	shen tou bi	1
+渗量曲线	shen liang qu xian	1
+渗量理论	shen liang li lun	1
+渠化河川	qu hua he chuan	1
+渠槽蓄水	qu cao xu shui	1
+渠槽衬砌	qu cao chen qi	1
+渠道入口	qu dao ru kou	1
+渠道工程	qu dao gong cheng	1
+渠道渗流	qu dao shen liu	1
+渠道渗漏损失	qu dao shen lou sun shi	1
+渠道衬砌	qu dao chen qi	1
+渠首工程	qu shou gong cheng	1
+渠首闸门	qu shou zha men	1
+渡槽进口建筑物	du cao jin kou jian zhu wu	1
+港区铁路	gang qu tie lu	1
+港湾工程	gang wan gong cheng	1
+港端口	gang duan kou	1
+湖泊学	hu po xue	1
+湖泊水位	hu po shui wei	1
+湮没水帘	yan mo shui lian	1
+湾管式水表	wan guan shi shui biao	1
+湿度测定学	shi du ce ding xue	1
+湿稠度	shi chou du	1
+溉灌工程	gai guan gong cheng	1
+溢水坝	yi shui ba	1
+溢流水道	yi liu shui dao	1
+溢液水损失	yi ye shui sun shi	1
+溢道顶	yi dao ding	1
+滑动闸门	hua dong zha men	1
+滑动阀	hua dong fa	1
+滑泻冲蚀	hua xie chong shi	1
+滑裂曲线	hua lie qu xian	1
+滚动门	gun dong men	1
+滚转负荷	gun zhuan fu he	1
+滞性力	zhi xing li	1
+滞性流	zhi xing liu	1
+滞性流体	zhi xing liu ti	1
+滞性系数	zhi xing xi shu	1
+滞性计	zhi xing ji	1
+滞性阻力	zhi xing zu li	1
+滞洪区域	zhi hong qu yu	1
+满槽水位	man cao shui wei	1
+滤水孔刀	lv shui kong dao	1
+滤水暗管	lv shui an guan	1
+滤管井	lv guan jing	1
+滨海运河	bin hai yun he	1
+滴管法	di guan fa	1
+漂浮稳度	piao fu wen du	1
+漩涡滞性	xuan wo zhi xing	1
+漩涡运动	xuan wo yun dong	1
+漩涡道	xuan wo dao	1
+漫溢水位	man yi shui wei	1
+漫灌法	man guan fa	1
+潜丁坝	qian ding ba	1
+潜三角洲	qian san jiao zhou	1
+潜变限度	qian bian xian du	1
+潜孔口	qian kong kou	1
+潜射流	qian she liu	1
+潟槽溢道	xi cao yi dao	1
+潮区界限	chao qu jie xian	1
+潮汐动力	chao xi dong li	1
+潮波线	chao bo xian	1
+潮波谷	chao bo gu	1
+潮流界限	chao liu jie xian	1
+潮积法	chao ji fa	1
+灌溉季节	guan gai ji jie	1
+灌溉水头	guan gai shui tou	1
+灌溉法	guan gai fa	1
+灌溉用水量	guan gai yong shui liang	1
+灌溉计划	guan gai ji hua	1
+火山水	huo shan shui	1
+火电辅助	huo dian fu zhu	1
+热力类似	re li lei si	1
+照明用电负荷	zhao ming yong dian fu he	1
+熊阱坝	xiong jing ba	1
+熊阱堰	xiong jing yan	1
+熊阱闸门	xiong jing zha men	1
+爆炸能	bao zha neng	1
+牛顿式流体	niu dun shi liu ti	1
+牛顿相似性定律	niu dun xiang si xing ding lv	1
+特性速率	te xing su lv	1
+狄隆勃原理	di long bo yuan li	1
+独块体	du kuai ti	1
+环作用	huan zuo yong	1
+环形管路	huan xing guan lu	1
+环形闸门	huan xing zha men	1
+环轮闸门	huan lun zha men	1
+玻璃水槽	bo li shui cao	1
+球形管嘴	qiu xing guan zui	1
+球形阀	qiu xing fa	1
+球承轴	qiu cheng zhou	1
+理想坡度	li xiang po du	1
+理想流量	li xiang liu liang	1
+理想自由面	li xiang zi you mian	1
+理论容量	li lun rong liang	1
+理论流	li lun liu	1
+理论流速	li lun liu su	1
+理论流量	li lun liu liang	1
+瓦管会合处	wa guan hui he chu	1
+瓦管出口胸墙	wa guan chu kou xiong qiang	1
+瓦管截水系统排水	wa guan jie shui xi tong pai shui	1
+瓦管接	wa guan jie	1
+生铁管	sheng tie guan	1
+电位降落	dian wei jiang luo	1
+电力吊车	dian li diao che	1
+电力干线	dian li gan xian	1
+电力计划	dian li ji hua	1
+电动机空转	dian dong ji kong zhuan	1
+电厂容量	dian chang rong liang	1
+电性类似	dian xing lei si	1
+电爆雷管	dian bao lei guan	1
+电示水尺	dian shi shui chi	1
+电线地道	dian xian di dao	1
+电阻探测	dian zu tan ce	1
+电阻探测法	dian zu tan ce fa	1
+界限力	jie xian li	1
+界限层	jie xian ceng	1
+畦灌法	qi guan fa	1
+登记吨位	deng ji dun wei	1
+登陆码头	deng lu ma tou	1
+百叶坝	bai ye ba	1
+皮托计	pi tuo ji	1
+盐水侵入锥	yan shui qin ru zhui	1
+盐水浸入	yan shui jin ru	1
+盐液法	yan ye fa	1
+盐液测流法	yan ye ce liu fa	1
+盐速测流法	yan su ce liu fa	1
+盘基桩	pan ji zhuang	1
+盘式推移质采样器	pan shi tui yi zhi cai yang qi	1
+盘旋摩擦	pan xuan mo ca	1
+直井形溢道	zhi jing xing yi dao	1
+直形立堰	zhi xing li yan	1
+直接水跃	zhi jie shui yue	1
+直接河口	zhi jie he kou	1
+直立防波堤	zhi li fang bo di	1
+直线加速度	zhi xian jia su du	1
+直线流	zhi xian liu	1
+相似性规律	xiang si xing gui lv	1
+相关系列数值	xiang guan xi lie shu zhi	1
+相对流速	xiang dui liu su	1
+相对滞性	xiang dui zhi xing	1
+相当速率	xiang dang su lv	1
+真倾心	zhen qing xin	1
+真凝聚力	zhen ning ju li	1
+真实流体	zhen shi liu ti	1
+真平均值	zhen ping jun zhi	1
+真液体	zhen ye ti	1
+真空压力计	zhen kong ya li ji	1
+瞬时垂直悬移质采样器	shun shi chui zhi xuan yi zhi cai yang qi	1
+瞬爆雷管	shun bao lei guan	1
+矢量道	shi liang dao	1
+矩形孔口	ju xing kong kou	1
+矩形田制	ju xing tian zhi	1
+矩形缺口	ju xing que kou	1
+矩形锐缘缺口	ju xing rui yuan que kou	1
+石工坝	shi gong ba	1
+石棉水泥管	shi mian shui ni guan	1
+石炭岩地形	shi tan yan di xing	1
+矿师测流单位	kuang shi ce liu dan wei	1
+矿师量水箱	kuang shi liang shui xiang	1
+砂样分析曲线	sha yang fen xi qu xian	1
+砂石河川	sha shi he chuan	1
+砂黏土	sha nian tu	1
+破裂圆面	po lie yuan mian	1
+砾心沉梢	li xin chen shao	1
+砾石坝	li shi ba	1
+砾石处理	li shi chu li	1
+砾石滩	li shi tan	1
+砾石笼	li shi long	1
+砾石衬垫	li shi chen dian	1
+硝甘炸药	xiao gan zha yao	1
+硬盘泥	ying pan ni	1
+碎浪波	sui lang bo	1
+碎浪流	sui lang liu	1
+碾压土坝	nian ya tu ba	1
+磁力探测	ci li tan ce	1
+礁湖河口	jiao hu he kou	1
+示险浮标	shi xian fu biao	1
+福禄定律	fu lu ding lv	1
+福禄指数	fu lu zhi shu	1
+离峰负荷	li feng fu he	1
+离心抽水机	li xin chou shui ji	1
+离心撇除法	li xin pie chu fa	1
+离河水库	li he shui ku	1
+积累曲线	ji lei qu xian	1
+移动起重机	yi dong qi zhong ji	1
+移置法	yi zhi fa	1
+稍料工程	shao liao gong cheng	1
+稠性指数	chou xing zhi shu	1
+稳定土壤	wen ding tu rang	1
+稳定电能	wen ding dian neng	1
+稳水头流量	wen shui tou liu liang	1
+穆迪尾水管	mu di wei shui guan	1
+穴蚀系数	xue shi xi shu	1
+空中水分	kong zhong shui fen	1
+空中水气	kong zhong shui qi	1
+空心堰	kong xin yan	1
+空气含汽量测验	kong qi han qi liang ce yan	1
+空注阀	kong zhu fa	1
+空盒气压计	kong he qi ya ji	1
+穿孔排水管	chuan kong pai shui guan	1
+突阻水跃	tu zu shui yue	1
+窝尔夫浮坝	wo er fu fu ba	1
+立体系数	li ti xi shu	1
+立式涡轮	li shi wo lun	1
+竖喇叭管	shu la ba guan	1
+站年法	zhan nian fa	1
+端帽式孔口	duan mao shi kong kou	1
+竹管井	zhu guan jing	1
+等压图	deng ya tu	1
+等径拱坝	deng jing gong ba	1
+等比例模型	deng bi li mo xing	1
+等流管路	deng liu guan lu	1
+等流速	deng liu su	1
+等角拱坝	deng jiao gong ba	1
+等距平曲线	deng ju ping qu xian	1
+等量沉陷	deng liang chen xian	1
+等量流	deng liang liu	1
+等雨量累积频率图	deng yu liang lei ji pin lv tu	1
+等雨量线图	deng yu liang xian tu	1
+等雨量线法	deng yu liang xian fa	1
+等马力曲线	deng ma li qu xian	1
+等高沟	deng gao gou	1
+等高线延长法	deng gao xian yan chang fa	1
+等高耕作	deng gao geng zuo	1
+筐笼坝	kuang long ba	1
+筐笼工	kuang long gong	1
+筑坝工程	zhu ba gong cheng	1
+筛孔直径	shai kong zhi jing	1
+简易压力计	jian yi ya li ji	1
+箍拉力	gu la li	1
+管井排水	guan jing pai shui	1
+管件损失	guan jian sun shi	1
+管冷却	guan leng que	1
+管喉流速	guan hou liu su	1
+管嘴式水涡轮	guan zui shi shui wo lun	1
+管嘴水轮	guan zui shui lun	1
+管嘴流	guan zui liu	1
+管式斗门	guan shi dou men	1
+管式沉箱	guan shi chen xiang	1
+管形孔口	guan xing kong kou	1
+管流图	guan liu tu	1
+管流摩擦	guan liu mo ca	1
+管锚座	guan mao zuo	1
+箱式沉箱	xiang shi chen xiang	1
+箱式船闸	xiang shi chuan zha	1
+箱形船闸	xiang xing chuan zha	1
+篮式推移质采样器	lan shi tui yi zhi cai yang qi	1
+粉状构造	fen zhuang gou zao	1
+粒度模数	li du mo shu	1
+粗管层	cu guan ceng	1
+粗细特性	cu xi te xing	1
+索道起重机	suo dao qi zhong ji	1
+累积流出量	lei ji liu chu liang	1
+累积自记雨量计	lei ji zi ji yu liang ji	1
+累积蓄水	lei ji xu shui	1
+累积进水量	lei ji jin shui liang	1
+红壤土	hong rang tu	1
+约束供水层	yue shu gong shui ceng	1
+约束堤	yue shu di	1
+约束工程	yue shu gong cheng	1
+约束性能	yue shu xing neng	1
+约束系数	yue shu xi shu	1
+级配因数	ji pei yin shu	1
+级配土壤	ji pei tu rang	1
+级配试验	ji pei shi yan	1
+纵向涵	zong xiang han	1
+线向速度	xian xiang su du	1
+线流界限层	xian liu jie xian ceng	1
+组合曲线	zu he qu xian	1
+组合特性	zu he te xing	1
+细度比	xi du bi	1
+细方石工	xi fang shi gong	1
+细流冲蚀	xi liu chong shi	1
+细胞状构造	xi bao zhuang gou zao	1
+终点港端口	zhong dian gang duan kou	1
+绉纹管	zhou wen guan	1
+经常洪水损失	jing chang hong shui sun shi	1
+经常海流	jing chang hai liu	1
+经常添配	jing chang tian pei	1
+经济断面	jing ji duan mian	1
+经济直径	jing ji zhi jing	1
+绕过水道	rao guo shui dao	1
+绝对流速	jue dui liu su	1
+绝对滞性	jue dui zhi xing	1
+绝缘蒸发皿	jue yuan zheng fa min	1
+绳锤水尺	sheng chui shui chi	1
+维可太水轮	wei ke tai shui lun	1
+综合水文过程线	zong he shui wen guo cheng xian	1
+缓冲钻杆	huan chong zuan gan	1
+编织蓐	bian zhi ru	1
+耐地震	nai di zhen	1
+联拱坝	lian gong ba	1
+联斗开挖机	lian dou kai wa ji	1
+联斗挖泥机	lian dou wa ni ji	1
+联穹坝	lian qiong ba	1
+肘形尾水管	zhou xing wei shui guan	1
+肯纳第出水孔量水计	ken na di chu shui kong liang shui ji	1
+胀力压力	zhang li ya li	1
+胡立德卸货机	hu li de xie huo ji	1
+胶凝浮性比	jiao ning fu xing bi	1
+胶泥墙	jiao ni qiang	1
+胶结体	jiao jie ti	1
+胶质负荷	jiao zhi fu he	1
+能见距离	neng jian ju li	1
+腐蚀土壤	fu shi tu rang	1
+膜接头	mo jie tou	1
+膨胀因数	peng zhang yin shu	1
+膨胀土壤	peng zhang tu rang	1
+膨胀指数	peng zhang zhi shu	1
+膨胀曲线	peng zhang qu xian	1
+自倒盾门	zi dao dun men	1
+自动双叠门堰	zi dong shuang die men yan	1
+自动溢道	zi dong yi dao	1
+自动风力计	zi dong feng li ji	1
+自流供水层	zi liu gong shui ceng	1
+自流水区	zi liu shui qu	1
+自流水地层	zi liu shui di ceng	1
+自流法	zi liu fa	1
+自然含水量	zi ran han shui liang	1
+自由供水层	zi you gong shui ceng	1
+自由和谐振动	zi you he xie zhen dong	1
+自由圆筒漩涡	zi you yuan tong xuan wo	1
+自由水帘	zi you shui lian	1
+自由淹灌	zi you yan guan	1
+自由淹灌法	zi you yan guan fa	1
+自由螺形漩涡	zi you luo xing xuan wo	1
+自行充水	zi xing chong shui	1
+自记水位计	zi ji shui wei ji	1
+自记计	zi ji ji	1
+自记雨量计	zi ji yu liang ji	1
+航道标志	hang dao biao zhi	1
+舱口起货杆	cang kou qi huo gan	1
+船坞入口	chuan wu ru kou	1
+船坞墙	chuan wu qiang	1
+船坞工程	chuan wu gong cheng	1
+船坞水头	chuan wu shui tou	1
+船坞门	chuan wu men	1
+船式沉箱	chuan shi chen xiang	1
+船架滑道	chuan jia hua dao	1
+船闸入口	chuan zha ru kou	1
+船闸厢	chuan zha xiang	1
+船闸通行税	chuan zha tong xing shui	1
+船闸门	chuan zha men	1
+节水池	jie shui chi	1
+节水船闸	jie shui chuan zha	1
+节水阀	jie shui fa	1
+花萼钻探	hua e zuan tan	1
+苦泰公式	ku tai gong shi	1
+草皮护岸	cao pi hu an	1
+莫尔包络线	mo er bao luo xian	1
+莫尔应力圆	mo er ying li yuan	1
+蒸发机会	zheng fa ji hui	1
+蒸发蒸散总量	zheng fa zheng san zong liang	1
+蒸散效率	zheng san xiao lv	1
+蒸气起重机	zheng qi qi zhong ji	1
+蒸汽喷射器	zheng qi pen she qi	1
+蒸汽打桩机	zheng qi da zhuang ji	1
+蓄水坝	xu shui ba	1
+蓄水库	xu shui ku	1
+蓄水高度曲线	xu shui gao du qu xian	1
+蓄泄曲线	xu xie qu xian	1
+蓄能曲线	xu neng qu xian	1
+蓄量方程序	xu liang fang cheng xu	1
+蕴蓄水头	yun xu shui tou	1
+蕴蓄电力	yun xu dian li	1
+虹吸式雨量计	hong xi shi yu liang ji	1
+虹吸溢道	hong xi yi dao	1
+虹吸管进口建筑物	hong xi guan jin kou jian zhu wu	1
+虹吸隧道	hong xi sui dao	1
+蛀船虫	zhu chuan chong	1
+蛤壳挖泥机	ge ke wa ni ji	1
+蝴蝶阀	hu die fa	1
+螺式抽水机	luo shi chou shui ji	1
+螺式离心抽水机	luo shi li xin chou shui ji	1
+螺形漩涡	luo xing xuan wo	1
+螺形管	luo xing guan	1
+螺旋抽水机	luo xuan chou shui ji	1
+螺旋桨作用	luo xuan jiang zuo yong	1
+补偿气压计	bu chang qi ya ji	1
+补充井	bu chong jing	1
+补注池	bu zhu chi	1
+表层冲蚀	biao ceng chong shi	1
+表皮摩擦	biao pi mo ca	1
+表面冲蚀	biao mian chong shi	1
+表面曲度	biao mian qu du	1
+表面曲线	biao mian qu xian	1
+表面流速	biao mian liu su	1
+表面管灌法	biao mian guan guan fa	1
+表面落差	biao mian luo cha	1
+表面进口	biao mian jin kou	1
+被动土压力	bei dong tu ya li	1
+被动土压力系数	bei dong tu ya li xi shu	1
+裁湾堤	cai wan di	1
+裴布坝	pei bu ba	1
+裴布堰	pei bu yan	1
+西蒙公式	xi meng gong shi	1
+西诗公式	xi shi gong shi	1
+西饼式灌溉	xi bing shi guan gai	1
+视凝聚力	shi ning ju li	1
+视弹性限度	shi tan xing xian du	1
+视流速	shi liu su	1
+计划洪水	ji hua hong shui	1
+记录水位	ji lu shui wei	1
+设计水头	she ji shui tou	1
+试钻孔	shi zuan kong	1
+试验沉箱	shi yan chen xiang	1
+诱导曳力	you dao ye li	1
+调整流	tiao zheng liu	1
+调节损失	tiao jie sun shi	1
+调节水库	tiao jie shui ku	1
+调节闸门	tiao jie zha men	1
+调速比	tiao su bi	1
+谭太堰	tan tai yan	1
+谭太闸门	tan tai zha men	1
+谭太阀	tan tai fa	1
+贝尔法	bei er fa	1
+负表示压力	fu biao shi ya li	1
+质量因数	zhi liang yin shu	1
+贫黏土	pin nian tu	1
+贮蓄热量	zhu xu re liang	1
+贯入仪	guan ru yi	1
+贯入性	guan ru xing	1
+贯入指数	guan ru zhi shu	1
+贴面水帘	tie mian shui lian	1
+费子格公式	fei zi ge gong shi	1
+起重机钩	qi zhong ji gou	1
+起重杆	qi zhong gan	1
+超临界流速	chao lin jie liu su	1
+超冷空气	chao leng kong qi	1
+超压力	chao ya li	1
+超毛管孔隙	chao mao guan kong xi	1
+超水压力	chao shui ya li	1
+超级电力系统	chao ji dian li xi tong	1
+超运距	chao yun ju	1
+超饱和空气	chao bao he kong qi	1
+超黏土	chao nian tu	1
+越岭运河	yue ling yun he	1
+越渠泻槽	yue qu xie cao	1
+越灌法	yue guan fa	1
+跃水斗	yue shui dou	1
+跨式起重机	kua shi qi zhong ji	1
+跨越起重机	kua yue qi zhong ji	1
+转动式水表	zhuan dong shi shui biao	1
+转动阀	zhuan dong fa	1
+轮灌法	lun guan fa	1
+轴向曲度	zhou xiang qu du	1
+轴流式水力机械	zhou liu shi shui li ji xie	1
+轴流抽水机	zhou liu chou shui ji	1
+轴流涡轮	zhou liu wo lun	1
+载重因数	zai zhong yin shu	1
+载重限度	zai zhong xian du	1
+辐射井	fu she jing	1
+辐形流域	fu xing liu yu	1
+辐流涡轮	fu liu wo lun	1
+输泥系数	shu ni xi shu	1
+边缘变形条件	bian yuan bian xing tiao jian	1
+边缘应力条件	bian yuan ying li tiao jian	1
+边缘水力条件	bian yuan shui li tiao jian	1
+边际作用	bian ji zuo yong	1
+达基公式	da ji gong shi	1
+达基定律	da ji ding lv	1
+达尔顿定律	da er dun ding lv	1
+过滤作用	guo lv zuo yong	1
+过筛机	guo shai ji	1
+过重抽水	guo zhong chou shui	1
+过闸时间	guo zha shi jian	1
+过闸用水量	guo zha yong shui liang	1
+运动弹性	yun dong tan xing	1
+运河斜道	yun he xie dao	1
+运河水级	yun he shui ji	1
+运河港	yun he gang	1
+运河港端口	yun he gang duan kou	1
+运河通行税	yun he tong xing shui	1
+近月点潮	jin yue dian chao	1
+进口条件	jin kou tiao jian	1
+进口构造	jin kou gou zao	1
+进水塘	jin shui tang	1
+进水损失	jin shui sun shi	1
+进水过程线	jin shui guo cheng xian	1
+进水闸格墙	jin shui zha ge qiang	1
+进水闸翼墙	jin shui zha yi qiang	1
+进水闸门	jin shui zha men	1
+进流曲线	jin liu qu xian	1
+远月点潮	yuan yue dian chao	1
+远海渔港	yuan hai yu gang	1
+远距温度计	yuan ju wen du ji	1
+连升水级	lian sheng shui ji	1
+连接版	lian jie ban	1
+连接齿轨	lian jie chi gui	1
+连级船闸	lian ji chuan zha	1
+连续动力	lian xu dong li	1
+连续流性	lian xu liu xing	1
+迳流累积曲线	jing liu lei ji qu xian	1
+迳流雨	jing liu yu	1
+退水肢	tui shui zhi	1
+退水路	tui shui lu	1
+退水道	tui shui dao	1
+退水闸门	tui shui zha men	1
+退潮闸门	tui chao zha men	1
+送水管	song shui guan	1
+送电站	song dian zhan	1
+透水坝	tou shui ba	1
+递进制	di jin zhi	1
+通航水位	tong hang shui wei	1
+通航水道	tong hang shui dao	1
+通船道	tong chuan dao	1
+造浪阻力	zao lang zu li	1
+造船场	zao chuan chang	1
+逾年蓄水	yu nian xu shui	1
+郝匠威廉公式	hao jiang wei lian gong shi	1
+郝根普司洛定律	hao gen pu si luo ding lv	1
+部份约束	bu fen yue shu	1
+采样调查法	cai yang diao cha fa	1
+重力探测	zhong li tan ce	1
+重力水轮	zhong li shui lun	1
+重生水	chong sheng shui	1
+量水堰	liang shui yan	1
+量雪计	liang xue ji	1
+金氏公式	jin shi gong shi	1
+针形冰	zhen xing bing	1
+针形水尺	zhen xing shui chi	1
+针形管嘴	zhen xing guan zui	1
+钓捞工具	diao lao gong ju	1
+钟形涡轮	zhong xing wo lun	1
+钢珠钻探	gang zhu zuan tan	1
+钢筋混凝土沉排	gang jin hun ning tu chen pai	1
+钣梁坝	ban liang ba	1
+钩形丁坝	gou xing ding ba	1
+钩形水尺	gou xing shui chi	1
+钩绳器	gou sheng qi	1
+钻凿法	zuan zao fa	1
+钻孔地层记录	zuan kong di ceng ji lu	1
+钻探效率	zuan tan xiao lv	1
+钻机工作架	zuan ji gong zuo jia	1
+钻石机	zuan shi ji	1
+钻石钻探	zuan shi zuan tan	1
+铁格式配管制	tie ge shi pei guan zhi	1
+铲式挖泥机	chan shi wa ni ji	1
+链式水尺	lian shi shui chi	1
+锐缘缺口	rui yuan que kou	1
+锐缘隔膜孔口	rui yuan ge mo kong kou	1
+锐角入口	rui jiao ru kou	1
+锤式凿岩机	chui shi zao yan ji	1
+锤测法	chui ce fa	1
+锥形管嘴	zhui xing guan zui	1
+闩式起重机	shuan shi qi zhong ji	1
+闭口凸缘滑车	bi kou tu yuan hua che	1
+闭塞流域	bi se liu yu	1
+间接排水	jian jie pai shui	1
+间接河口	jian jie he kou	1
+间歇灌溉法	jian xie guan gai fa	1
+间隙作物	jian xi zuo wu	1
+闸室地板	zha shi di ban	1
+闸式溢道	zha shi yi dao	1
+闸门室	zha men shi	1
+闸门杆	zha men gan	1
+闸门阀	zha men fa	1
+阈下冲砂道	yu xia chong sha dao	1
+防凝作用	fang ning zuo yong	1
+防洪蓄水量	fang hong xu shui liang	1
+防洪闸门	fang hong zha men	1
+防浪堤弹性隔舷木	fang lang di tan xing ge xian mu	1
+防潮门	fang chao men	1
+防险坝	fang xian ba	1
+防险堰	fang xian yan	1
+防险闸门	fang xian zha men	1
+防震因数	fang zhen yin shu	1
+阻水闸门	zu shui zha men	1
+阿伯拉罕虹吸闸	a bo la han hong xi zha	1
+附着地下水	fu zhuo di xia shui	1
+附着锋面	fu zhuo feng mian	1
+降水周期	jiang shui zhou qi	1
+降水量站	jiang shui liang zhan	1
+降水量记录	jiang shui liang ji lu	1
+降落水位	jiang luo shui wei	1
+降雨延时	jiang yu yan shi	1
+降雨模仿器	jiang yu mo fang qi	1
+降雨特性	jiang yu te xing	1
+降雨频率指数	jiang yu pin lv zhi shu	1
+除草控制	chu cao kong zhi	1
+除障木	chu zhang mu	1
+隔膜抽水机	ge mo chou shui ji	1
+隔膜渗透	ge mo shen tou	1
+隧道开凿	sui dao kai zao	1
+隧道溢道	sui dao yi dao	1
+集中因数	ji zhong yin shu	1
+集水区域	ji shui qu yu	1
+集水暗渠	ji shui an qu	1
+集水肢	ji shui zhi	1
+集流点	ji liu dian	1
+集结作用	ji jie zuo yong	1
+集结密度	ji jie mi du	1
+雨量中途截留	yu liang zhong tu jie liu	1
+雨量延时曲线	yu liang yan shi qu xian	1
+雨量延时面积曲线	yu liang yan shi mian ji qu xian	1
+雨量强度	yu liang qiang du	1
+雨量强度延时曲线	yu liang qiang du yan shi qu xian	1
+雨量强度曲线	yu liang qiang du qu xian	1
+雨量站网	yu liang zhan wang	1
+雨量累积曲线	yu liang lei ji qu xian	1
+雨量记录	yu liang ji lu	1
+雨量迳流系数	yu liang jing liu xi shu	1
+雪比深	xue bi shen	1
+雪踏勘	xue ta kan	1
+雪量测量	xue liang ce liang	1
+零点进流曲线	ling dian jin liu qu xian	1
+雷保克堰公式	lei bao ke yan gong shi	1
+雷诺定律	lei nuo ding lv	1
+雷诺指数	lei nuo zhi shu	1
+雾标志	wu biao zhi	1
+需求因数	xu qiu yin shu	1
+需求累积曲线	xu qiu lei ji qu xian	1
+震动压力	zhen dong ya li	1
+震动损失	zhen dong sun shi	1
+震波探测法	zhen bo tan ce fa	1
+霍克定律	huo ke ding lv	1
+霍尔量水计	huo er liang shui ji	1
+霍特相似性	huo te xiang si xing	1
+静力效率	jing li xiao lv	1
+静止土压力	jing zhi tu ya li	1
+静止土压力系数	jing zhi tu ya li xi shu	1
+静止浮力	jing zhi fu li	1
+静止稳度	jing zhi wen du	1
+静水上压力	jing shui shang ya li	1
+静水井	jing shui jing	1
+静水位	jing shui wei	1
+静水力平衡	jing shui li ping heng	1
+静水加速仪	jing shui jia su yi	1
+静水箱	jing shui xiang	1
+非原状土样	fei yuan zhuang tu yang	1
+非常洪水	fei chang hong shui	1
+非拘限流	fei ju xian liu	1
+非热带性气旋	fei re dai xing qi xuan	1
+非自记水尺	fei zi ji shui chi	1
+面积因数	mian ji yin shu	1
+面积曲线	mian ji qu xian	1
+面积水量曲线	mian ji shui liang qu xian	1
+面积深度曲线	mian ji shen du qu xian	1
+韧性指数	ren xing zhi shu	1
+顶沉床	ding chen chuang	1
+顶索起重杆	ding suo qi zhong gan	1
+顶约束	ding yue shu	1
+颗粉分析曲线	ke fen fen xi qu xian	1
+颗粒分析	ke li fen xi	1
+颜色测速法	yan se ce su fa	1
+颠覆力矩	dian fu li ju	1
+风力图	feng li tu	1
+风力损失	feng li sun shi	1
+风压力	feng ya li	1
+风向图	feng xiang tu	1
+风载重	feng zai zhong	1
+饱和土壤	bao he tu rang	1
+饱和水汽压力	bao he shui qi ya li	1
+饱和汽膨胀	bao he qi peng zhang	1
+饱和线坡度	bao he xian po du	1
+马力出量	ma li chu liang	1
+马力进量	ma li jin liang	1
+马赫指数	ma he zhi shu	1
+骚动点	sao dong dian	1
+高压抽水机	gao ya chou shui ji	1
+高圆筒阀	gao yuan tong fa	1
+高塔起重机	gao ta qi zhong ji	1
+高峰单位流	gao feng dan wei liu	1
+高扬抽水机	gao yang chou shui ji	1
+高架渡槽	gao jia du cao	1
+高架索道	gao jia suo dao	1
+高水位护岸	gao shui wei hu an	1
+高水河床	gao shui he chuang	1
+高空气象学	gao kong qi xiang xue	1
+高速水轮	gao su shui lun	1
+高速涡轮	gao su wo lun	1
+鱼脊式瓦管排水制	yu ji shi wa guan pai shui zhi	1
+鱼脊式码头布置	yu ji shi ma tou bu zhi	1
+鲍沁内斯克堰流理论	bao qin nei si ke yan liu li lun	1
+鲍腾压力计	bao teng ya li ji	1
+鲍腾管	bao teng guan	1
+鹅颈式起重机	e jing shi qi zhong ji	1
+黏土混合浆	nian tu hun he jiang	1
+黏性土壤	nian xing tu rang	1
+黏液体	nian ye ti	1
+黏砂土	nian sha tu	1
+黏质壤土	nian zhi rang tu	1
+鼓形闸门	gu xing zha men	1
+鼓轮堰	gu lun yan	1
+齿轮抽水机	chi lun chou shui ji	1
+龙骨垫木	long gu dian mu	1

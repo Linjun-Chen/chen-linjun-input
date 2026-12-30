@@ -1,0 +1,80 @@
+{
+  "version": "2026-12-09",
+  "base_apk_sha256": "1592e753baac924924eaba9cf6e6f9d0fe19b2914a546dd298952358cadefcd4",
+  "net_new_forms": 30981,
+  "source": {
+    "author": "Silas S. Brown",
+    "license": "Public domain (Unlicense)",
+    "url": "https://raw.githubusercontent.com/ssb22/CedPane/2fb75d6857f913d88acf637095b89c3cb094b8c7/cedpane.tsv",
+    "sha256": "9b57fd2b6741ef7f86055eb5b9f9893a78490d5a44b2237084c5f6d047be7d58",
+    "license_url": "https://raw.githubusercontent.com/ssb22/CedPane/2fb75d6857f913d88acf637095b89c3cb094b8c7/LICENSE",
+    "license_sha256": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd"
+  },
+  "processing": {
+    "source": 84333,
+    "proper_shaped": 54258,
+    "unique_spellings": 54191
+  },
+  "held_back": {
+    "帕拉姆": [
+      "plmu"
+    ],
+    "帕勒姆": [
+      "plmu"
+    ],
+    "洛卡特": [
+      "lkte"
+    ],
+    "赖克特": [
+      "lkte"
+    ],
+    "勒卡特": [
+      "lkte"
+    ],
+    "卢卡特": [
+      "lkte"
+    ],
+    "拉康特": [
+      "lkte"
+    ],
+    "洛克特": [
+      "lkte"
+    ],
+    "罗奎特": [
+      "lkte"
+    ],
+    "赖卡特": [
+      "lkte"
+    ],
+    "里卡特": [
+      "lkte"
+    ],
+    "迪格斯": [
+      "digesi"
+    ],
+    "博因河": [
+      "boyinhe",
+      "boybhe"
+    ],
+    "网上聊天室": [
+      "wslts"
+    ],
+    "巴斯加": [
+      "basijia"
+    ],
+    "赫里福德郡": [
+      "hlfdj"
+    ],
+    "扬科夫斯基": [
+      "ykfsj"
+    ]
+  },
+  "tables": [
+    {
+      "name": "suishen_expansion_cedpane_names",
+      "sha256": "3e745d0a74d632ece9b3f629332ae03a2a1e8312bab12100c8cd4558caaadc81",
+      "weight": 1,
+      "words": 30981
+    }
+  ]
+}

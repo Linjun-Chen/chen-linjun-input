@@ -8,3 +8,20 @@
 /downloads/*.svg text eol=lf
 /README*.md text eol=lf
 /LICENSE.MIT text eol=lf
+
+# The exact bytes of Rime data and release inputs are verified at build time.
+/android/** -text
+/SOURCE.json text eol=lf
+/web/** text eol=lf
+/docs/** text eol=lf
+*.aar binary
+*.jar binary
+*.png binary
+*.ort binary
+*.pcm binary
+*.onnx binary
+*.so binary
+*.ssb binary
+*.ssx binary
+*.syp binary
+*.syh binary

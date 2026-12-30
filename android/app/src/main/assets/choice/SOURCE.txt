@@ -1,0 +1,5 @@
+Offline Chinese candidate scorer.
+https://huggingface.co/msime/pinyin-ime-keystroke-reranker-8M/tree/ea91fcbc94ab8d801faab250ee02d78ed0de5b77
+Apache License 2.0 (LICENSE.txt, NOTICE.txt, model.json). Unchanged ORT graph.
+chars.bin derives from vocab.json: a dense table for Han characters only.
+spellings.bin derives from the shipped Rime Ice 8105 and base dictionaries and the Flypy spelling rules.

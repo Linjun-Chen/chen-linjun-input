@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<!--
+SPDX-FileCopyrightText: 2015 - 2024 Rime community
+
+SPDX-License-Identifier: GPL-3.0-or-later
+-->
+
+<resources>
+    <color name="colorPrimary">#1B2432</color>
+    <color name="colorPrimaryDark">#111721</color>
+    <color name="colorAccent">#B4CCFB</color>
+    <color name="colorAccentDark">#93B3EC</color>
+</resources>

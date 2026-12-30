@@ -1,0 +1,14 @@
+# category	input	expected first candidate
+mixed	jidelianjieusbtiaoshi	记得连接 USB 调试
+mixed	zongjielogwenjian	总结 log 文件
+mixed	jintianxianxiufubughouzaifabu	今天先修复 bug 后再发布
+mixed	basqljiaobentijiao	把 SQL 脚本提交
+mixed	zhongqiDockerfuwu	重启 Docker 服务
+mixed	qingfuzhiurldaowendang	请复制 URL 到文档
+mixed	yonggithubguanlicangku	用 github 管理仓库
+mixed	cunchengpdfwenjian	存成 PDF 文件
+mixed	xiazaiapkhouanzhuang	下载 APK 后安装
+mixed	jianchacpuwenduhegpuwendu	检查 CPU 温度和 GPU 温度
+mixed	bajsonzhuanchengcsv	把 JSON 转成 CSV
+mixed	woxuyaotijiaoPR	我需要提交 PR
+boundary	zhege'api'cuowu	这个 API 错误

@@ -1,0 +1,30 @@
+patch:
+  "schema/name": "英文"
+  "translator/enable_completion": true
+  "translator/enable_user_dict": true
+  "translator/user_dict": personal_english
+  "engine/translators/@before 0": lua_translator@*suishen_english_spelling*contractions
+  "engine/translators/+":
+    - lua_translator@*suishen_typo*seed
+  "engine/filters/+":
+    - lua_filter@*suishen_english_spelling
+    - lua_filter@*suishen_typo
+    - lua_filter@*suishen_english_supplement*append
+    - lua_filter@*suishen_typo*priority
+    - lua_filter@*suishen_candidate_origin
+    - lua_filter@*suishen_privacy
+    - lua_filter@*suishen_discovery
+    - lua_filter@*suishen_word_heads
+    - lua_filter@*suishen_english_supplement*surface
+    - lua_filter@*suishen_lookup
+    - lua_filter@*suishen_typo*finish
+    - lua_filter@*suishen_empty_english
+  "schema/dependencies/@next": suishen_english_supplement
+  "engine/translators/@next": lua_translator@*suishen_english_supplement
+  suishen_more:
+    dictionary: suishen_english_supplement
+    prism: suishen_english_supplement
+    enable_sentence: false
+    enable_completion: true
+    enable_user_dict: false
+    initial_quality: -25

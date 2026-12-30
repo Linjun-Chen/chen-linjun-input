@@ -1,0 +1,8 @@
+路名简拼与首字全拼 · Street initials and first-syllable keys
+© OpenStreetMap contributors, ODbL 1.0. Geofabrik China extract.
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/asia/china/china-261212.osm.pbf
+https://opendatacommons.org/licenses/odbl/1-0/
+This derived lookup is made available under ODbL 1.0. The 32 suishen_road_keys_N.lua files contain the readable table. Each entry is bounded by vertical bars. The field before = is the code and the names after it are separated by ~. Use the attribution above if you share it.
+去掉城市前缀，使用 3 至 6 个字的路名，按每字拼音的首个字母或首字的完整拼音加后续首字母检索。按公开路网和随附 Rime 词典中的信息排序，保留至多两个建议。未使用定位、私人记录或用户输入。
+Ranked with aggregate street evidence and vocabulary from the bundled Rime dictionaries. Dictionary licenses remain in effect. No location, learning data, or conversation text used.

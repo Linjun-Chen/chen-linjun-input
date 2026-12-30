@@ -1,55 +1,40 @@
-# Daily phone
+# Install or update on Android
 
-[Download](../README.en.md) · [简体中文](daily.md) · [Using a test phone?](test.en.md)
+[简体中文](daily.md) · [Home](../README.en.md) · [Mobile downloads](https://chenlinjun.com/input/?lang=en)
 
-**[Small APK for an update or keyboard only](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-arm64.apk)**　|　**[First install with offline speech](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-starter-arm64.apk)**
+The daily edition is named Chen Linjun Input, formerly Suishen Input. If your app name includes “Test”, follow the [test guide](test.en.md).
 
-Both install the same Daily keyboard. Choose one. Sign in to GitHub with an authorized account. If mobile downloads are slow, [download on a computer](assistant.en.md) and copy the APK to the phone’s Download folder over USB.
+## First installation
 
-## Start typing
+1. Use an ARM64 phone on Android 8.0 or newer. [Download the full APK](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-starter-arm64.apk). Wi-Fi and room for both installation and unpacking are recommended.
+2. Open the APK and confirm installation. If Android asks for permission, verify the source and allow this browser or file manager to install apps temporarily. You can turn this off afterwards.
+3. Open Chen Linjun Input. Let the offline packs finish preparing. Follow the prompt to enable the keyboard in Android. Return, tap the keyboard switcher and select **Chen Linjun Input**.
+4. Open **Keyboard → Try**. Type `nihao` and tap 你好. If another keyboard appears, switch using the system keyboard picker.
 
-1. Open the APK in your file manager and confirm installation. Open the app, tap **Enable Suishen Input** and turn on the keyboard in Android. Return and tap **Choose Suishen Input**. Use **Switch** on the home screen to return to your previous keyboard.
-2. When the dictionary is ready, tap **Try**. In Full Pinyin, type `nihao` and select 你好. Use the Chinese/English key to change input language. Adjust the interface separately under **Advanced → App language**.
-3. If you installed the starter, tap **Set up speech and sentences**. Leave room for the unpacked models as shown on the screen. If interrupted, use **Resume setup**. Installed packs are skipped. Apply pending changes if prompted. If you previously switched sentence ranking off, check its toggle under On-device features.
+Prefer to try typing alone? [Install the smaller APK](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-arm64.apk) and [add offline features](packs.en.md) later.
 
-## Make it yours
+## Existing installation
 
-- **Fewer controls**　Choose Simple under Keyboard for one optional shortcut. Full has a separate order. Turn off “Show Pinyin above the keyboard” to hide the hint line.
-- **Names and replies**　Add a name in Keyboard → My dictionary. Use My phrases for longer replies. Apply shortcuts after assigning letters.
-- **Quick speech**　Set up speech and allow microphone access on first use. Hold the space bar, wait for recording to start, then release when done. For both languages in one sentence, select mixed speech under Voice → Speech language.
-- **Long dictation**　Open long dictation from the keyboard. You can pause to think, finish, edit the draft, then insert it. Use Format and confirm suggested word changes. You can return to your draft or skip a second check and continue formatting.
-- **Find a setting**　Tap Search settings on the home screen and try “Pinyin”, “microphone”, “phrases” or “updates”.
+Go to **Advanced → Check for updates**. If a newer build is available, download it and open it from the download notification. You can also [get the update directly](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-arm64.apk). Install over your current app. Uninstalling or clearing its data may erase learned words.
 
-## Pick a speech language
+[Set up background update checks](updates.en.md).
 
-Go to **Voice → Speech language**. If you see just one option, add the [speech packs](packs.en.md) you need.
+## Try dictation
 
-| What you say | Try |
-| --- | --- |
-| “打开 Google Drive” in a single sentence | **Mixed speech**, especially for brands or initials |
-| Mandarin in one sentence and English in the next | **Auto**, usually quicker |
-| One language throughout | **Mandarin** or **English**. Try **Precision English** if installed. |
+- **Short phrase**　Hold Space, wait for the listening prompt, speak and release. Clear speech is inserted directly by default. Suspected noise may require review.
+- **Longer text**　Tap the mic. Take time to think. Stop manually, edit your draft and confirm insertion. If the editor disappears, return to the original app and select the intended text field.
+- **Personal settings**　Under Voice, set **Confirm short dictation** and **Confirm long dictation** independently. Search settings for “Hold the spacebar” or “Long dictation”.
 
-<details>
-<summary>What changed in an offline comparison?</summary>
+Check the system microphone switch, app permission and **Keyboard → On-device features** if speech is unavailable. For mixed speech try the enhanced Chinese and English pack. Review important numbers, names and formulas.
 
-On one Android test phone, both modes received the same 81 code-switched clips. Mixed speech preserved all English letters in 54 clips, compared with 36 for Auto. The full sentence matched in 26 and 17 clips respectively. Auto kept the English in three clips where Mixed speech missed it. In the repeat run, median decoding took 453 ms for Mixed speech and 193 ms for Auto.
+## Save your own words
 
-This test used offline audio and the unedited output of a beta.535 development build, ignoring spaces, punctuation and case. Times exclude microphone startup, cold model loading and insertion. Results vary by voice, device and recording.
+Go to **Keyboard → My phrases** and save a phrase such as `Google Drive`. Add a shortcut such as `gd` and apply shortcuts when you have finished typing. You can also tap the saved phrase directly in the keyboard tools.
 
-</details>
+## Troubleshooting
 
-<details>
-<summary>Will I spend less time looking for a candidate?</summary>
+- **Signature mismatch**　Keep your installed keyboard. Verify you chose the same edition and publisher. Local builds can have different signing certificates.
+- **Invalid APK**　Check your OS, processor and free space, then download again. Verify the file against SHA256SUMS.txt on the [current release](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest).
+- **Missing features after updating**　Check installed packs in **Keyboard → On-device features** and [add just the missing packs](packs.en.md).
 
-We compared test builds of beta.532 and beta.535 on one phone with the same dictionaries and a fresh start. Across 690 distinct sentences in two sets, the intended sentence appeared in the top three for 423 and 522 Full Pinyin entries respectively. Xiaohe Double Pinyin went from 474 to 517. Five Full Pinyin results moved from first to second or third. Sentence ranking also adds some latency. These counts describe candidate positions. Tap savings depend on your keyboard width and how you choose words.
-
-In a separate replay of 720 non-speech clips, unintended direct insertions fell from 41 to 27. The keyboard holds some uncertain results for review. Recognition can still produce incorrect text.
-
-</details>
-
-## Update in place
-
-Choose Advanced → Download daily update. Use the small APK. Previously installed packs stay in place. Finish setting up any included packs first, or [add them later as ZIPs](packs.en.md). For periodic checks, use the [automatic update guide](updates.en.md).
-
-**Stop if Android reports a signature conflict or downgrade**. Keep the existing app installed. Check the Daily label, download source and version. A very early debug build may have a different signer. Before any migration, back up your learning data, phrases and speech terms and check that they can be restored. Installing an APK does not connect your account or enable cloud sync.
+[Privacy and sync](privacy.en.md) · [Reporting a problem](../CONTRIBUTING.md)

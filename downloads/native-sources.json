@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "snapshots": {
+    "foxlet": {
+      "source": "https://github.com/yinvoke/foxlet-translate/tree/0eff2a15032362115848a496ce1df8ed9fc68650",
+      "commit": "0eff2a15032362115848a496ce1df8ed9fc68650",
+      "files": 1548
+    },
+    "trime": {
+      "source": "https://github.com/osfans/trime/tree/b5cad1a49095a3652e9188982de400ca3a653f37",
+      "commit": "b5cad1a49095a3652e9188982de400ca3a653f37",
+      "files": 471
+    },
+    "trime/app/data/rime/essay": {
+      "source": "https://github.com/rime/rime-essay/tree/0766c929ec3e578c2c80861e988decd3703a1c3d",
+      "commit": "0766c929ec3e578c2c80861e988decd3703a1c3d",
+      "files": 5
+    },
+    "trime/app/data/rime/luna-pinyin": {
+      "source": "https://github.com/rime/rime-luna-pinyin/tree/46acf03142c12b5aeed7002675046bf7255eed35",
+      "commit": "46acf03142c12b5aeed7002675046bf7255eed35",
+      "files": 10
+    },
+    "trime/app/data/rime/prelude": {
+      "source": "https://github.com/rime/rime-prelude/tree/3803f09458072e03b9ed396692ce7e1d35c88c95",
+      "commit": "3803f09458072e03b9ed396692ce7e1d35c88c95",
+      "files": 7
+    },
+    "trime/app/data/rime/stroke": {
+      "source": "https://github.com/rime/rime-stroke/tree/7c9874c6b2e0b94947653e9a7de6f99623ff27e4",
+      "commit": "7c9874c6b2e0b94947653e9a7de6f99623ff27e4",
+      "files": 7
+    },
+    "trime/app/src/main/jni/librime": {
+      "source": "https://github.com/rime/librime/tree/56737cd29a4d393a104a2098ece3697aa2810465",
+      "commit": "56737cd29a4d393a104a2098ece3697aa2810465",
+      "files": 370
+    },
+    "trime/app/src/main/jni/librime-lua": {
+      "source": "https://github.com/hchunhui/librime-lua/tree/6da5d6cedb853380ed1b5b9b6979cb1a9c028353",
+      "commit": "6da5d6cedb853380ed1b5b9b6979cb1a9c028353",
+      "files": 45
+    },
+    "trime/app/src/main/jni/librime-lua-deps": {
+      "source": "https://github.com/hchunhui/librime-lua/tree/9e5bb71db1544913f8005dadc3df8439c00d08b7",
+      "commit": "9e5bb71db1544913f8005dadc3df8439c00d08b7",
+      "files": 179
+    },
+    "trime/app/src/main/jni/librime-octagram": {
+      "source": "https://github.com/lotem/librime-octagram/tree/bd12863f45fbbd5c7db06d5ec8be8987b10253bf",
+      "commit": "bd12863f45fbbd5c7db06d5ec8be8987b10253bf",
+      "files": 11
+    },
+    "trime/app/src/main/jni/librime-predict": {
+      "source": "https://github.com/rime/librime-predict/tree/67c2881914a0242fc14ec7d6877782771b75800c",
+      "commit": "67c2881914a0242fc14ec7d6877782771b75800c",
+      "files": 20
+    },
+    "trime/app/src/main/jni/librime/deps/glog": {
+      "source": "https://github.com/google/glog/tree/7b134a5c82c0c0b5698bb6bf7a835b230c5638e4",
+      "commit": "7b134a5c82c0c0b5698bb6bf7a835b230c5638e4",
+      "files": 103
+    },
+    "trime/app/src/main/jni/librime/deps/googletest": {
+      "source": "https://github.com/google/googletest/tree/063de7e9578f82b369302001269680b4b1553359",
+      "commit": "063de7e9578f82b369302001269680b4b1553359",
+      "files": 252
+    },
+    "trime/app/src/main/jni/librime/deps/leveldb": {
+      "source": "https://github.com/google/leveldb/tree/bb74ef739973a70ca9f0d90788a1da89b788c0ad",
+      "commit": "bb74ef739973a70ca9f0d90788a1da89b788c0ad",
+      "files": 152
+    },
+    "trime/app/src/main/jni/librime/deps/leveldb/third_party/benchmark": {
+      "source": "https://github.com/google/benchmark/tree/1a54956777ba672764db09a51960056ea042af7e",
+      "commit": "1a54956777ba672764db09a51960056ea042af7e",
+      "files": 209
+    },
+    "trime/app/src/main/jni/librime/deps/leveldb/third_party/googletest": {
+      "source": "https://github.com/google/googletest/tree/a35bc7693c117a048152beeb34f6aac354b9423f",
+      "commit": "a35bc7693c117a048152beeb34f6aac354b9423f",
+      "files": 251
+    },
+    "trime/app/src/main/jni/librime/deps/marisa-trie": {
+      "source": "https://github.com/s-yata/marisa-trie/tree/3e87d53b78e15f2f43783d5e376561a8c9722051",
+      "commit": "3e87d53b78e15f2f43783d5e376561a8c9722051",
+      "files": 110
+    },
+    "trime/app/src/main/jni/librime/deps/opencc": {
+      "source": "https://github.com/BYVoid/OpenCC/tree/025f371dc76b598d77384fbdab90c937471844d8",
+      "commit": "025f371dc76b598d77384fbdab90c937471844d8",
+      "files": 1341
+    },
+    "trime/app/src/main/jni/librime/deps/yaml-cpp": {
+      "source": "https://github.com/jbeder/yaml-cpp/tree/56e3bb550c91fd7005566f19c079cb7a503223cf",
+      "commit": "56e3bb550c91fd7005566f19c079cb7a503223cf",
+      "files": 394
+    },
+    "trime/app/src/main/jni/snappy": {
+      "source": "https://github.com/google/snappy/tree/9c28114a38866f6deeaa826db918293bc28ae410",
+      "commit": "9c28114a38866f6deeaa826db918293bc28ae410",
+      "files": 53
+    },
+    "trime/app/src/main/jni/snappy/third_party/benchmark": {
+      "source": "https://github.com/google/benchmark/tree/b20cea674170b2ba45da0dfaf03953cdea473d0d",
+      "commit": "b20cea674170b2ba45da0dfaf03953cdea473d0d",
+      "files": 192
+    },
+    "trime/app/src/main/jni/snappy/third_party/googletest": {
+      "source": "https://github.com/google/googletest/tree/b796f7d44681514f58a683a3a71ff17c94edb0c1",
+      "commit": "b796f7d44681514f58a683a3a71ff17c94edb0c1",
+      "files": 244
+    }
+  },
+  "trime": {
+    "repo": "osfans/trime",
+    "tag": "v3.3.13",
+    "commit": "b5cad1a49095a3652e9188982de400ca3a653f37",
+    "package": "com.osfans.trime-v3.3.13-0-gb5cad1a4-arm64-v8a-release.apk",
+    "packageSha256": "e7535ea421a25962eb2ea37c46ff867838e69d33ba6d935876ab84d108de5020",
+    "libraries": {
+      "lib/arm64-v8a/librime_jni.so": {
+        "sha256": "46d348441416a6cc51a7a3ed2f123d68af358d761df28d70ba9bbac407e015a2",
+        "files": [
+          "app/prebuilt/arm64-v8a/librime_jni.so"
+        ]
+      }
+    },
+    "submodules": {
+      "app/data/rime/essay": "0766c929ec3e578c2c80861e988decd3703a1c3d",
+      "app/data/rime/luna-pinyin": "46acf03142c12b5aeed7002675046bf7255eed35",
+      "app/data/rime/prelude": "3803f09458072e03b9ed396692ce7e1d35c88c95",
+      "app/data/rime/stroke": "7c9874c6b2e0b94947653e9a7de6f99623ff27e4",
+      "app/src/main/jni/librime": "56737cd29a4d393a104a2098ece3697aa2810465",
+      "app/src/main/jni/librime-lua": "6da5d6cedb853380ed1b5b9b6979cb1a9c028353",
+      "app/src/main/jni/librime-lua-deps": "9e5bb71db1544913f8005dadc3df8439c00d08b7",
+      "app/src/main/jni/librime-octagram": "bd12863f45fbbd5c7db06d5ec8be8987b10253bf",
+      "app/src/main/jni/librime-predict": "67c2881914a0242fc14ec7d6877782771b75800c",
+      "app/src/main/jni/snappy": "9c28114a38866f6deeaa826db918293bc28ae410"
+    }
+  },
+  "description": "Upstream files at exact revisions including all recorded Git submodules. The Foxlet benchmark/data directory and *.log samples are omitted, along with the Trime contributor form. Source files are unmodified. No Git history, accounts, API tokens or signing material. For origin and license information see each source directory. Builds can still require external dependencies.",
+  "archive": {
+    "name": "chen-linjun-input-native-sources.tar.gz",
+    "size": 42095682,
+    "sha256": "d043d55d18a4c937986df3fede37d8fa6ef12cb6f7208cdff441d7ec81879063"
+  }
+}

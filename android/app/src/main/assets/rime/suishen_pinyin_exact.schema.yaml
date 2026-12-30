@@ -1,0 +1,22 @@
+schema:
+  schema_id: suishen_pinyin_exact
+  name: Exact Pinyin
+  version: "1"
+
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  delimiter: " '"
+  algebra:
+    - derive/^([nl])ve$/$1ue/
+    - derive/^([jqxy])u/$1v/
+    - derive/^([nl])ue$/$1ve/
+    - derive/^([jqxy])v/$1u/
+
+translator:
+  dictionary: rime_ice
+  prism: suishen_pinyin_exact
+  packs:
+    - suishen_catalog_readings
+    - suishen_public_wanxiang_1824
+    - suishen_public_cedict_20261212
+    - suishen_phrase_support_1824

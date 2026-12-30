@@ -1,0 +1,504 @@
+{
+  "base_apk_sha256": "bdbe13e21d400fc3ba194848c86f7dda2174d13934337a04bff64067c9e0fd55",
+  "net_new_forms": 94,
+  "readings_sha256": "9b27c5a203a07611c4fd51a5b48731aa893b76d361d769670930805e5cbcb89d",
+  "source": "https://data.gov.tw/dataset/15445",
+  "source_sha256": "3618ae747f4e2fd071a9ca0ee825298d29eada1c347cdb8ffa5110ede3c99352",
+  "license": "https://data.gov.tw/license",
+  "source_forms": 5006,
+  "missing_before_review": 438,
+  "subjects": {
+    "代数": 32,
+    "数论": 6,
+    "概率统计": 13,
+    "几何": 5,
+    "分析": 27,
+    "信息论": 5,
+    "图论": 3,
+    "数值计算": 3
+  },
+  "curated": [
+    {
+      "word": "一元多项式的分裂域",
+      "pinyin": "yi yuan duo xiang shi de fen lie yu",
+      "subject": "代数"
+    },
+    {
+      "word": "上同调平凡模",
+      "pinyin": "shang tong diao ping fan mo",
+      "subject": "代数"
+    },
+    {
+      "word": "不可分解模",
+      "pinyin": "bu ke fen jie mo",
+      "subject": "代数"
+    },
+    {
+      "word": "不可分解模表示",
+      "pinyin": "bu ke fen jie mo biao shi",
+      "subject": "代数"
+    },
+    {
+      "word": "主不可分解模",
+      "pinyin": "zhu bu ke fen jie mo",
+      "subject": "代数"
+    },
+    {
+      "word": "乘性二次型",
+      "pinyin": "cheng xing er ci xing",
+      "subject": "代数"
+    },
+    {
+      "word": "乘性函数",
+      "pinyin": "cheng xing han shu",
+      "subject": "数论"
+    },
+    {
+      "word": "乘性同余",
+      "pinyin": "cheng xing tong yu",
+      "subject": "数论"
+    },
+    {
+      "word": "乘性数论",
+      "pinyin": "cheng xing shu lun",
+      "subject": "数论"
+    },
+    {
+      "word": "事件的交",
+      "pinyin": "shi jian de jiao",
+      "subject": "概率统计"
+    },
+    {
+      "word": "事件的对称差",
+      "pinyin": "shi jian de dui chen cha",
+      "subject": "概率统计"
+    },
+    {
+      "word": "事件的差",
+      "pinyin": "shi jian de cha",
+      "subject": "概率统计"
+    },
+    {
+      "word": "事件的并",
+      "pinyin": "shi jian de bing",
+      "subject": "概率统计"
+    },
+    {
+      "word": "二次型的判别式",
+      "pinyin": "er ci xing de pan bie shi",
+      "subject": "代数"
+    },
+    {
+      "word": "二次型的矩阵",
+      "pinyin": "er ci xing de ju zhen",
+      "subject": "代数"
+    },
+    {
+      "word": "二次型的秩",
+      "pinyin": "er ci xing de zhi",
+      "subject": "代数"
+    },
+    {
+      "word": "仿射簇的维数",
+      "pinyin": "fang she cu de wei shu",
+      "subject": "几何"
+    },
+    {
+      "word": "伯努利多项式",
+      "pinyin": "bo nu li duo xiang shi",
+      "subject": "分析"
+    },
+    {
+      "word": "伯努利微分方程",
+      "pinyin": "bo nu li wei fen fang cheng",
+      "subject": "分析"
+    },
+    {
+      "word": "伴随核",
+      "pinyin": "ban sui he",
+      "subject": "分析"
+    },
+    {
+      "word": "内射模",
+      "pinyin": "nei she mo",
+      "subject": "代数"
+    },
+    {
+      "word": "凹函数",
+      "pinyin": "ao han shu",
+      "subject": "分析"
+    },
+    {
+      "word": "凹多面体",
+      "pinyin": "ao duo mian ti",
+      "subject": "几何"
+    },
+    {
+      "word": "凹算子",
+      "pinyin": "ao suan zi",
+      "subject": "分析"
+    },
+    {
+      "word": "函子的复合",
+      "pinyin": "han zi de fu he",
+      "subject": "代数"
+    },
+    {
+      "word": "分割的熵",
+      "pinyin": "fen ge de shang",
+      "subject": "信息论"
+    },
+    {
+      "word": "半单代数",
+      "pinyin": "ban dan dai shu",
+      "subject": "代数"
+    },
+    {
+      "word": "单值分支",
+      "pinyin": "dan zhi fen zhi",
+      "subject": "分析"
+    },
+    {
+      "word": "单参数子群",
+      "pinyin": "dan can shu zi qun",
+      "subject": "代数"
+    },
+    {
+      "word": "单周期函数",
+      "pinyin": "dan zhou qi han shu",
+      "subject": "分析"
+    },
+    {
+      "word": "单态射",
+      "pinyin": "dan tai she",
+      "subject": "代数"
+    },
+    {
+      "word": "单零点",
+      "pinyin": "dan ling dian",
+      "subject": "分析"
+    },
+    {
+      "word": "卷绕数",
+      "pinyin": "juan rao shu",
+      "subject": "几何"
+    },
+    {
+      "word": "反称矩阵",
+      "pinyin": "fan cheng ju zhen",
+      "subject": "代数"
+    },
+    {
+      "word": "可分核",
+      "pinyin": "ke fen he",
+      "subject": "分析"
+    },
+    {
+      "word": "可缩空间",
+      "pinyin": "ke suo kong jian",
+      "subject": "几何"
+    },
+    {
+      "word": "同态的核",
+      "pinyin": "tong tai de he",
+      "subject": "代数"
+    },
+    {
+      "word": "哈密顿圈",
+      "pinyin": "ha mi dun quan",
+      "subject": "图论"
+    },
+    {
+      "word": "圈矩阵",
+      "pinyin": "quan ju zhen",
+      "subject": "图论"
+    },
+    {
+      "word": "多重傅里叶级数",
+      "pinyin": "duo chong fu li ye ji shu",
+      "subject": "分析"
+    },
+    {
+      "word": "多重共线性",
+      "pinyin": "duo chong gong xian xing",
+      "subject": "概率统计"
+    },
+    {
+      "word": "多重幂级数",
+      "pinyin": "duo chong mi ji shu",
+      "subject": "分析"
+    },
+    {
+      "word": "多重线性代数",
+      "pinyin": "duo chong xian xing dai shu",
+      "subject": "代数"
+    },
+    {
+      "word": "多重线性型",
+      "pinyin": "duo chong xian xing xing",
+      "subject": "代数"
+    },
+    {
+      "word": "多重线性泛函",
+      "pinyin": "duo chong xian xing fan han",
+      "subject": "分析"
+    },
+    {
+      "word": "多重网格",
+      "pinyin": "duo chong wang ge",
+      "subject": "数值计算"
+    },
+    {
+      "word": "多项式的次数",
+      "pinyin": "duo xiang shi de ci shu",
+      "subject": "代数"
+    },
+    {
+      "word": "奇异解",
+      "pinyin": "qi yi jie",
+      "subject": "分析"
+    },
+    {
+      "word": "奇点的分解",
+      "pinyin": "qi dian de fen jie",
+      "subject": "分析"
+    },
+    {
+      "word": "完全乘性函数",
+      "pinyin": "wan quan cheng xing han shu",
+      "subject": "数论"
+    },
+    {
+      "word": "完全剩余系",
+      "pinyin": "wan quan sheng yu xi",
+      "subject": "数论"
+    },
+    {
+      "word": "对称区组设计",
+      "pinyin": "dui chen qu zu she ji",
+      "subject": "概率统计"
+    },
+    {
+      "word": "对称核",
+      "pinyin": "dui chen he",
+      "subject": "分析"
+    },
+    {
+      "word": "左乘环",
+      "pinyin": "zuo cheng huan",
+      "subject": "代数"
+    },
+    {
+      "word": "平坦模",
+      "pinyin": "ping tan mo",
+      "subject": "代数"
+    },
+    {
+      "word": "幺模矩阵",
+      "pinyin": "yao mo ju zhen",
+      "subject": "代数"
+    },
+    {
+      "word": "广义幂级数解",
+      "pinyin": "guang yi mi ji shu jie",
+      "subject": "分析"
+    },
+    {
+      "word": "张量的缩并",
+      "pinyin": "zhang liang de suo bing",
+      "subject": "代数"
+    },
+    {
+      "word": "强大数律",
+      "pinyin": "qiang da shu lv",
+      "subject": "概率统计"
+    },
+    {
+      "word": "强对偶定理",
+      "pinyin": "qiang dui ou ding li",
+      "subject": "分析"
+    },
+    {
+      "word": "强平稳过程",
+      "pinyin": "qiang ping wen guo cheng",
+      "subject": "概率统计"
+    },
+    {
+      "word": "强最大值原理",
+      "pinyin": "qiang zui da zhi yuan li",
+      "subject": "分析"
+    },
+    {
+      "word": "强混合条件",
+      "pinyin": "qiang hun he tiao jian",
+      "subject": "概率统计"
+    },
+    {
+      "word": "强耦合系统",
+      "pinyin": "qiang ou he xi tong",
+      "subject": "分析"
+    },
+    {
+      "word": "投射模",
+      "pinyin": "tou she mo",
+      "subject": "代数"
+    },
+    {
+      "word": "拟凹函数",
+      "pinyin": "ni ao han shu",
+      "subject": "分析"
+    },
+    {
+      "word": "拟合优度",
+      "pinyin": "ni he you du",
+      "subject": "概率统计"
+    },
+    {
+      "word": "无偏检验",
+      "pinyin": "wu pian jian yan",
+      "subject": "概率统计"
+    },
+    {
+      "word": "无偏置信区间",
+      "pinyin": "wu pian zhi xin qu jian",
+      "subject": "概率统计"
+    },
+    {
+      "word": "无噪信道",
+      "pinyin": "wu zao xin dao",
+      "subject": "信息论"
+    },
+    {
+      "word": "无记忆信道",
+      "pinyin": "wu ji yi xin dao",
+      "subject": "信息论"
+    },
+    {
+      "word": "最小二乘解",
+      "pinyin": "zui xiao er cheng jie",
+      "subject": "数值计算"
+    },
+    {
+      "word": "模型降阶法",
+      "pinyin": "mo xing jiang jie fa",
+      "subject": "数值计算"
+    },
+    {
+      "word": "欧拉示性数",
+      "pinyin": "ou la shi xing shu",
+      "subject": "几何"
+    },
+    {
+      "word": "正半定核",
+      "pinyin": "zheng ban ding he",
+      "subject": "分析"
+    },
+    {
+      "word": "泊松核",
+      "pinyin": "bo song he",
+      "subject": "分析"
+    },
+    {
+      "word": "洛伦兹群",
+      "pinyin": "luo lun zi qun",
+      "subject": "代数"
+    },
+    {
+      "word": "率失真函数",
+      "pinyin": "lv shi zhen han shu",
+      "subject": "信息论"
+    },
+    {
+      "word": "率失真理论",
+      "pinyin": "lv shi zhen li lun",
+      "subject": "信息论"
+    },
+    {
+      "word": "矩阵的行列式",
+      "pinyin": "ju zhen de hang lie shi",
+      "subject": "代数"
+    },
+    {
+      "word": "矩阵的谱",
+      "pinyin": "ju zhen de pu",
+      "subject": "代数"
+    },
+    {
+      "word": "矩阵的迹",
+      "pinyin": "ju zhen de ji",
+      "subject": "代数"
+    },
+    {
+      "word": "积分方程核",
+      "pinyin": "ji fen fang cheng he",
+      "subject": "分析"
+    },
+    {
+      "word": "索伯列夫空间",
+      "pinyin": "suo bo lie fu kong jian",
+      "subject": "分析"
+    },
+    {
+      "word": "自由模",
+      "pinyin": "zi you mo",
+      "subject": "代数"
+    },
+    {
+      "word": "自由模的秩",
+      "pinyin": "zi you mo de zhi",
+      "subject": "代数"
+    },
+    {
+      "word": "色多项式",
+      "pinyin": "se duo xiang shi",
+      "subject": "图论"
+    },
+    {
+      "word": "行矩阵",
+      "pinyin": "hang ju zhen",
+      "subject": "代数"
+    },
+    {
+      "word": "规范正交系",
+      "pinyin": "gui fan zheng jiao xi",
+      "subject": "代数"
+    },
+    {
+      "word": "超奇椭圆曲线",
+      "pinyin": "chao qi tuo yuan qu xian",
+      "subject": "数论"
+    },
+    {
+      "word": "适定问题",
+      "pinyin": "shi ding wen ti",
+      "subject": "分析"
+    },
+    {
+      "word": "里卡蒂微分方程",
+      "pinyin": "li ka di wei fen fang cheng",
+      "subject": "分析"
+    },
+    {
+      "word": "随机区组设计",
+      "pinyin": "sui ji qu zu she ji",
+      "subject": "概率统计"
+    },
+    {
+      "word": "黎曼和",
+      "pinyin": "li man he",
+      "subject": "分析"
+    }
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_reference_math_readings",
+      "words": 94,
+      "sha256": "abd73e437fb349c83f4e628d3994e22963991bc2859fb2777bd6a9710566bc31"
+    }
+  ],
+  "held_back": [
+    "尾事件"
+  ],
+  "proposed_manifest": "ea9cb54b0f200f59eb32227297ac6d3273f5b39f76448718a3c8f2b44ece55a5",
+  "collision_report": "89809c01d7b09b99992445973d171f8df7989b05bb55c86b63ed574da26bef0b"
+}

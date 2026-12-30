@@ -1,0 +1,41 @@
+# category	input	expect
+daily	womingtianzaoshangbadianchumen	我明天早上八点出门
+daily	jidebamensuoshang	记得把门锁上
+daily	wanshangyiqikandianyingba	晚上一起看电影吧
+daily	bangwobakuaidifangdaomenkou	帮我把快递放到门口
+daily	zhegezhoumoyoukongma	这个周末有空吗
+daily	wozailouxiadengni	我在楼下等你
+daily	mingtianjidedaishenfenzheng	明天记得带身份证
+daily	xianchifanzaishuo	先吃饭再说
+daily	shoujimeidianlezenmeban	手机没电了怎么办
+daily	bachuanghuguanyixia	把窗户关一下
+term	moxingtuiliyanchi	模型推理延迟
+term	shujubiaozhuguifan	数据标注规范
+term	huidufabujihua	灰度发布计划
+term	huancunjichuan	缓存击穿
+term	jiekouxianliu	接口限流
+term	fenbushishiwu	分布式事务
+term	xiangliangjiansuo	向量检索
+term	yacebaogao	压测报告
+name	zhaoyiming	赵一鸣
+name	xuzhiyuan	许知远
+name	nanjingdonglu	南京东路
+name	xihuwenhuaguangchang	西湖文化广场
+name	linhuiyin	林徽因
+name	suzhougongyeyuanqu	苏州工业园区
+abbreviation	wfwjg	微服务架构
+abbreviation	sjkc	数据库操作
+abbreviation	ybp	仪表盘
+abbreviation	jrzx	金融中心
+mixed	bazhegebugxiuyixia	把这个 bug 修一下
+mixed	dakaivpnzailian	打开 VPN 再连
+mixed	zhegeapiyaogaiyixia	这个 API 要改一下
+mixed	yongdockerpaoqilai	用 docker 跑起来
+mixed	shangchuandaogithub	上传到 github
+mixed	kanyixialog	看一下 log
+sentence	woxiawusandianbandaogongsi	我下午三点半到公司
+sentence	mingtianxianbafanganfageiwozaitaolun	明天先把方案发给我再讨论
+sentence	zhegebanbenshangxianzhiqianyaozaiceyilun	这个版本上线之前要再测一轮
+sentence	tashuodeyisishixiazhouzaishuo	他说的意思是下周再说
+sentence	bawenjianhejietuyiqifaguolai	把文件和截图一起发过来
+sentence	zhegedongxiniyaoxianquerenzaishangxian	这个东西你要先确认再上线

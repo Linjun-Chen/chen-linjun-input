@@ -1,0 +1,3509 @@
+# Rime dictionary
+# Wanxiang Pinyin contributors. Adapted under CC BY 4.0.
+# Source and license: assets/licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_topics_yixue
+version: "2026-12-01"
+sort: by_weight
+columns: [text, code, weight]
+...
+一侧手截断	yi ce shou jie duan	1
+一侧足截断	yi ce zu jie duan	1
+一型干扰素	yi xing gan rao su	1
+一期耳廓成形术	yi qi er kuo cheng xing shu	1
+一次性口镜	yi ci xing kou jing	1
+一次性喉罩	yi ci xing hou zhao	1
+一次性导丝	yi ci xing dao si	1
+一次性方盘	yi ci xing fang pan	1
+一次性根充	yi ci xing gen chong	1
+一次性肛管	yi ci xing gang guan	1
+一次性腹带	yi ci xing fu dai	1
+一般适应综合征	yi ban shi ying zong he zheng	1
+丁型流感病毒	ding xing liu gan bing du	1
+丁型肝炎抗体	ding xing gan yan kang ti	1
+丁型肝炎病毒	ding xing gan yan bing du	1
+三体性易位	san ti xing yi wei	1
+三关节固定术	san guan jie gu ding shu	1
+三关节融合术	san guan jie rong he shu	1
+三叉神经减压术	san cha shen jing jian ya shu	1
+三叉神经压迹	san cha shen jing ya ji	1
+三叉神经定位	san cha shen jing ding wei	1
+三叉神经撕脱术	san cha shen jing si tuo shu	1
+三叉神经支	san cha shen jing zhi	1
+三叉神经核	san cha shen jing he	1
+三叉神经炎	san cha shen jing yan	1
+三叉神经疾患	san cha shen jing ji huan	1
+三叉神经脊束	san cha shen jing ji shu	1
+三叉神经腔	san cha shen jing qiang	1
+三叉神经节	san cha shen jing jie	1
+三叉神经麻痹	san cha shen jing ma bi	1
+三头肌缩短术	san tou ji suo duan shu	1
+三尖瓣下移	san jian ban xia yi	1
+三尖瓣前尖	san jian ban qian jian	1
+三尖瓣反流	san jian ban fan liu	1
+三尖瓣成形术	san jian ban cheng xing shu	1
+三尖瓣替换术	san jian ban ti huan shu	1
+三尖瓣环缩术	san jian ban huan suo shu	1
+三尖瓣畸形	san jian ban ji xing	1
+三尖瓣置换术	san jian ban zhi huan shu	1
+三尖瓣闭锁	san jian ban bi suo	1
+三心房修补术	san xin fang xiu bu shu	1
+三房心矫治术	san fang xin jiao zhi shu	1
+三指节畸形	san zhi jie ji xing	1
+三焦壅塞证	san jiao yong se zheng	1
+三突触回路	san tu chu hui lu	1
+三维超声检查	san wei chao sheng jian cha	1
+三联修补术	san lian xiu bu shu	1
+三联密码子	san lian mi ma zi	1
+三胎儿妊娠	san tai er ren shen	1
+三腔双囊管	san qiang shuang nang guan	1
+三腔管安置术	san qiang guan an zhi shu	1
+三腔起搏器	san qiang qi bo qi	1
+三角区脑膜瘤	san jiao qu nao mo liu	1
+三角帽手术	san jiao mao shou shu	1
+三角肌松解术	san jiao ji song jie shu	1
+三角肌粗隆	san jiao ji cu long	1
+三角肌重建术	san jiao ji chong jian shu	1
+三角韧带松解术	san jiao ren dai song jie shu	1
+三重感染性肝炎	san chong gan ran xing gan yan	1
+三阳合病证	san yang he bing zheng	1
+上下牙前凸	shang xia ya qian tu	1
+上下颌前突	shang xia he qian tu	1
+上丘灰质层	shang qiu hui zhi ceng	1
+上丘白质层	shang qiu bai zhi ceng	1
+上前牙太突	shang qian ya tai tu	1
+上半口缺失	shang ban kou que shi	1
+上半月小叶	shang ban yue xiao ye	1
+上吻合静脉	shang wen he jing mai	1
+上唇正中裂	shang chun zheng zhong lie	1
+上唇系带区	shang chun ji dai qu	1
+上尿路感染	shang niao lu gan ran	1
+上尿路结石	shang niao lu jie shi	1
+上支持筋膜	shang zhi chi jin mo	1
+上斜肌折叠术	shang xie ji zhe die shu	1
+上斜肌腱鞘	shang xie ji jian qiao	1
+上段支气管	shang duan zhi qi guan	1
+上气不足证	shang qi bu zu zheng	1
+上气面浮肿	shang qi mian fu zhong	1
+上热下寒证	shang re xia han zheng	1
+上焦燥热证	shang jiao zao re zheng	1
+上牙槽中支	shang ya cao zhong zhi	1
+上牙槽前支	shang ya cao qian zhi	1
+上牙槽前突	shang ya cao qian tu	1
+上牙槽后支	shang ya cao hou zhi	1
+上牙槽神经	shang ya cao shen jing	1
+上牙龈恶性肿瘤	shang ya yin e xing zhong liu	1
+上甲状旁腺	shang jia zhuang pang xian	1
+上皮片移植	shang pi pian yi zhi	1
+上皮肌上皮癌	shang pi ji shang pi ai	1
+上盛下虚证	shang sheng xia xu zheng	1
+上睑退缩症	shang jian tui suo zheng	1
+上矢状窦沟	shang shi zhuang dou gou	1
+上肢伤口缝合术	shang zhi shang kou feng he shu	1
+上肢动脉造影术	shang zhi dong mai zao ying shu	1
+上肢单神经病	shang zhi dan shen jing bing	1
+上肢带连结	shang zhi dai lian jie	1
+上肢微循环障碍	shang zhi wei xun huan zhang ai	1
+上肢截断术	shang zhi jie duan shu	1
+上肢淋巴水肿	shang zhi lin ba shui zhong	1
+上肢的肌肉	shang zhi de ji rou	1
+上肢皮肤原位癌	shang zhi pi fu yuan wei ai	1
+上肢肌腱松解术	shang zhi ji jian song jie shu	1
+上肢肌腱转移术	shang zhi ji jian zhuan yi shu	1
+上肢血管探查术	shang zhi xue guan tan cha shu	1
+上肢血管畸形	shang zhi xue guan ji xing	1
+上肢静脉剥脱术	shang zhi jing mai bao tuo shu	1
+上肢韧带修补术	shang zhi ren dai xiu bu shu	1
+上肢骨植骨术	shang zhi gu zhi gu shu	1
+上肢骨骨髓炎	shang zhi gu gu sui yan	1
+上胃肠造影术	shang wei chang zao ying shu	1
+上胞下垂病	shang bao xia chui bing	1
+上胫腓关节	shang jing fei guan jie	1
+上腔静脉口	shang qiang jing mai kou	1
+上腔静脉损伤	shang qiang jing mai sun shang	1
+上腔静脉梗阻	shang qiang jing mai geng zu	1
+上腔静脉畸形	shang qiang jing mai ji xing	1
+上臂再植术	shang bi zai zhi shu	1
+上臂截断术	shang bi jie duan shu	1
+上行性脊髓炎	shang xing xing ji sui yan	1
+上部胆管癌	shang bu dan guan ai	1
+上颌后缘区	shang he hou yuan qu	1
+上颌恶性肿瘤	shang he e xing zhong liu	1
+上颌牙槽突	shang he ya cao tu	1
+上颌窦开窗术	shang he dou kai chuang shu	1
+上颌窦探查术	shang he dou tan cha shu	1
+上颌窦曲菌病	shang he dou qu jun bing	1
+上颌窦根治术	shang he dou gen zhi shu	1
+上颌窦穿刺术	shang he dou chuan ci shu	1
+上颌窦肿物	shang he dou zhong wu	1
+上颌窦裂孔	shang he dou lie kong	1
+上颌重建术	shang he chong jian shu	1
+上颌隆突区	shang he long tu qu	1
+上颌骨全切术	shang he gu quan qie shu	1
+上颌骨切除术	shang he gu qie chu shu	1
+上颌骨成形术	shang he gu cheng xing shu	1
+上颌骨额突	shang he gu e tu	1
+上颚穿刺术	shang e chuan ci shu	1
+上鼓室冲洗术	shang gu shi chong xi shu	1
+下丘脑前区	xia qiu nao qian qu	1
+下丘脑前核	xia qiu nao qian he	1
+下丘脑后核	xia qiu nao hou he	1
+下丘脑后部	xia qiu nao hou bu	1
+下丘脑核支	xia qiu nao he zhi	1
+下丘脑腺体	xia qiu nao xian ti	1
+下元虚寒证	xia yuan xu han zheng	1
+下凳神经封闭术	xia deng shen jing feng bi shu	1
+下前段动脉	xia qian duan dong mai	1
+下半口缺失	xia ban kou que shi	1
+下吻合静脉	xia wen he jing mai	1
+下呼吸道疾病	xia hu xi dao ji bing	1
+下咽恶性肿瘤	xia yan e xing zhong liu	1
+下咽癌切除术	xia yan ai qie chu shu	1
+下咽重建术	xia yan chong jian shu	1
+下唇正中裂	xia chun zheng zhong lie	1
+下唇系带区	xia chun ji dai qu	1
+下唇肿物切除术	xia chun zhong wu qie chu shu	1
+下斜肌折叠术	xia xie ji zhe die shu	1
+下橄榄核门	xia gan lan he men	1
+下泪小点切开术	xia lei xiao dian qie kai shu	1
+下焦湿热证	xia jiao shi re zheng	1
+下焦滑脱证	xia jiao hua tuo zheng	1
+下焦热盛证	xia jiao re sheng zheng	1
+下焦瘀滞证	xia jiao yu zhi zheng	1
+下焦蓄血证	xia jiao xu xue zheng	1
+下焦虚冷证	xia jiao xu leng zheng	1
+下牙槽前突	xia ya cao qian tu	1
+下牙槽动脉	xia ya cao dong mai	1
+下牙槽神经	xia ya cao shen jing	1
+下牙龈恶性肿瘤	xia ya yin e xing zhong liu	1
+下班沉默症	xia ban chen mo zheng	1
+下甲状旁腺	xia jia zhuang pang xian	1
+下疳样脓皮病	xia gan yang nong pi bing	1
+下睑紧缩术	xia jian jin suo shu	1
+下睑袋修复术	xia jian dai xiu fu shu	1
+下肢下截骨术	xia zhi xia jie gu shu	1
+下肢伤口缝合术	xia zhi shang kou feng he shu	1
+下肢动脉取栓术	xia zhi dong mai qu shuan shu	1
+下肢动脉扩张术	xia zhi dong mai kuo zhang shu	1
+下肢动脉探查术	xia zhi dong mai tan cha shu	1
+下肢动脉结扎术	xia zhi dong mai jie za shu	1
+下肢动脉造影术	xia zhi dong mai zao ying shu	1
+下肢单神经病	xia zhi dan shen jing bing	1
+下肢带连结	xia zhi dai lian jie	1
+下肢截断术	xia zhi jie duan shu	1
+下肢残端修整术	xia zhi can duan xiu zheng shu	1
+下肢淋巴造影术	xia zhi lin ba zao ying shu	1
+下肢深静脉炎	xia zhi shen jing mai yan	1
+下肢皮肤原位癌	xia zhi pi fu yuan wei ai	1
+下肢肌疝修补术	xia zhi ji shan xiu bu shu	1
+下肢肌肉修补术	xia zhi ji rou xiu bu shu	1
+下肢肌肉前移术	xia zhi ji rou qian yi shu	1
+下肢肌肉移位术	xia zhi ji rou yi wei shu	1
+下肢肌腱松解术	xia zhi ji jian song jie shu	1
+下肢肌腱移位术	xia zhi ji jian yi wei shu	1
+下肢肌腱端病	xia zhi ji jian duan bing	1
+下肢表浅静脉炎	xia zhi biao qian jing mai yan	1
+下肢软组织感染	xia zhi ruan zu zhi gan ran	1
+下肢静脉取拴术	xia zhi jing mai qu shuan shu	1
+下肢静脉取栓术	xia zhi jing mai qu shuan shu	1
+下肢静脉探查术	xia zhi jing mai tan cha shu	1
+下肢静脉梗阻	xia zhi jing mai geng zu	1
+下肢静脉移植术	xia zhi jing mai yi zhi shu	1
+下肢静脉结扎术	xia zhi jing mai jie za shu	1
+下肢静脉转流术	xia zhi jing mai zhuan liu shu	1
+下肢骨植骨术	xia zhi gu zhi gu shu	1
+下肢骨良性肿瘤	xia zhi gu liang xing zhong liu	1
+下背肌筋膜炎	xia bei ji jin mo yan	1
+下胫腓关节	xia jing fei guan jie	1
+下腔静脉切除术	xia qiang jing mai qie chu shu	1
+下腔静脉取栓术	xia qiang jing mai qu shuan shu	1
+下腔静脉口	xia qiang jing mai kou	1
+下腔静脉成形术	xia qiang jing mai cheng xing shu	1
+下腔静脉支架术	xia qiang jing mai zhi jia shu	1
+下腔静脉滤器	xia qiang jing mai lv qi	1
+下腔静脉缝合术	xia qiang jing mai feng he shu	1
+下腔静脉造影术	xia qiang jing mai zao ying shu	1
+下腔静脉阻隔术	xia qiang jing mai zu ge shu	1
+下腹动静脉损伤	xia fu dong jing mai sun shang	1
+下舌段支气管	xia she duan zhi qi guan	1
+下行传导束	xia xing chuan dao shu	1
+下颌下淋巴结	xia he xia lin ba jie	1
+下颌下腺凹	xia he xia xian ao	1
+下颌下腺管	xia he xia xian guan	1
+下颌体部截骨术	xia he ti bu jie gu shu	1
+下颌关节成形术	xia he guan jie cheng xing shu	1
+下颌前庭加深术	xia he qian ting jia shen shu	1
+下颌前徙术	xia he qian xi shu	1
+下颌升支截骨术	xia he sheng zhi jie gu shu	1
+下颌后退术	xia he hou tui shu	1
+下颌后静脉	xia he hou jing mai	1
+下颌开窗引流术	xia he kai chuang yin liu shu	1
+下颌息止位	xia he xi zhi wei	1
+下颌截骨整形术	xia he jie gu zheng xing shu	1
+下颌支截骨术	xia he zhi jie gu shu	1
+下颌正中囊肿	xia he zheng zhong nang zhong	1
+下颌瞬目综合征	xia he shun mu zong he zheng	1
+下颌矢状劈开术	xia he shi zhuang pi kai shu	1
+下颌舌骨沟	xia he she gu gou	1
+下颌舌骨线	xia he she gu xian	1
+下颌舌骨肌	xia he she gu ji	1
+下颌角截骨	xia he jiao jie gu	1
+下颌隆突区	xia he long tu qu	1
+下颌骨修复术	xia he gu xiu fu shu	1
+下颌骨内固定术	xia he gu nei gu ding shu	1
+下颌骨切除术	xia he gu qie chu shu	1
+下颌骨恶性肿瘤	xia he gu e xing zhong liu	1
+下颌骨成形术	xia he gu cheng xing shu	1
+下颌骨植骨术	xia he gu zhi gu shu	1
+下颌骨正畸术	xia he gu zheng ji shu	1
+下颌骨肿物	xia he gu zhong wu	1
+下颌骨良性肿瘤	xia he gu liang xing zhong liu	1
+下颌骨角切骨术	xia he gu jiao qie gu shu	1
+下颌骨重建术	xia he gu chong jian shu	1
+下颌髁突切除术	xia he ke tu qie chu shu	1
+下颔骨骨折	xia han gu gu zhe	1
+下鼻甲封闭术	xia bi jia feng bi shu	1
+下鼻道开窗术	xia bi dao kai chuang shu	1
+下齿槽撕脱术	xia chi cao si tuo shu	1
+不典型孤独症	bu dian xing gu du zheng	1
+不动杆菌性肺炎	bu dong gan jun xing fei yan	1
+不动杆菌肺炎	bu dong gan jun fei yan	1
+不可复性牙髓炎	bu ke fu xing ya sui yan	1
+不吸收缝线	bu xi shou feng xian	1
+不孕不育检查	bu yun bu yu jian cha	1
+不孕及不育	bu yun ji bu yu	1
+不宁腿症候群	bu ning tui zheng hou qun	1
+不平衡易位	bu ping heng yi wei	1
+不成对脏器	bu cheng dui zang qi	1
+不洁性龈炎	bu jie xing yin yan	1
+不用患侧咀嚼	bu yong huan ce ju jue	1
+不稳定型冠心病	bu wen ding xing guan xin bing	1
+不育大孢子菌病	bu yu da bao zi jun bing	1
+不规则牙本质病	bu gui ze ya ben zhi bing	1
+丘斯综合征	qiu si zong he zheng	1
+丘疹性粘蛋白病	qiu zhen xing zhan dan bai bing	1
+丘疹性红皮病	qiu zhen xing hong pi bing	1
+丘疹性肢端皮炎	qiu zhen xing zhi duan pi yan	1
+丘纹上静脉	qiu wen shang jing mai	1
+丘纹下静脉	qiu wen xia jing mai	1
+丘脑上辐射	qiu nao shang fu she	1
+丘脑前辐射	qiu nao qian fu she	1
+丘脑后辐射	qiu nao hou fu she	1
+丘脑囊虫摘除术	qiu nao nang chong zhai chu shu	1
+丘脑外侧核	qiu nao wai ce he	1
+丘脑核破坏术	qiu nao he po huai shu	1
+丘脑红核综合征	qiu nao hong he zong he zheng	1
+丘脑网状核	qiu nao wang zhuang he	1
+丘脑肿瘤切除术	qiu nao zhong liu qie chu shu	1
+丘脑间粘合	qiu nao jian nian he	1
+丘脑间黏合	qiu nao jian nian he	1
+丙型副伤寒	bing xing fu shang han	1
+丙型肝炎疫苗	bing xing gan yan yi miao	1
+丛状血管瘤	cong zhuang xue guan liu	1
+东方马型脑炎	dong fang ma xing nao yan	1
+丝状角膜炎	si zhuang jiao mo yan	1
+丝聚合蛋白	si ju he dan bai	1
+丝虫性腹水	si chong xing fu shui	1
+丝虫性象皮病	si chong xing xiang pi bing	1
+两性生殖腺	liang xing sheng zhi xian	1
+两性畸形整形术	liang xing ji xing zheng xing shu	1
+两点辨距觉	liang dian bian ju jue	1
+个性排牙法	ge xing pai ya fa	1
+中二的神经病	zhong er de shen jing bing	1
+中亚出血热	zhong ya chu xie re	1
+中位产钳术	zhong wei chan qian shu	1
+中值细胞数	zhong zhi xi bao shu	1
+中华肝吸虫病	zhong hua gan xi chong bing	1
+中央内侧核	zhong yang nei ce he	1
+中央外侧核	zhong yang wai ce he	1
+中央小叶翼	zhong yang xiao ye yi	1
+中央旁小叶	zhong yang pang xiao ye	1
+中央腱囊修补术	zhong yang jian nang xiu bu shu	1
+中幼粒细胞	zhong you li xi bao	1
+中度妊娠中毒症	zhong du ren shen zhong du zheng	1
+中度高血压	zhong du gao xue ya	1
+中心型肺癌	zhong xin xing fei ai	1
+中心性发绀	zhong xin xing fa gan	1
+中指再植术	zhong zhi zai zhi shu	1
+中暑和日射病	zhong shu he ri she bing	1
+中枢神经系	zhong shu shen jing xi	1
+中毒性卟啉症	zhong du xing bu lin zheng	1
+中毒性口炎	zhong du xing kou yan	1
+中毒性多神经病	zhong du xing duo shen jing bing	1
+中毒性心内膜炎	zhong du xing xin nei mo yan	1
+中毒性水肿	zhong du xing shui zhong	1
+中毒性滑膜炎	zhong du xing hua mo yan	1
+中毒性神经炎	zhong du xing shen jing yan	1
+中毒性神经病	zhong du xing shen jing bing	1
+中毒性紫癜	zhong du xing zi dian	1
+中毒性结肠炎	zhong du xing jie chang yan	1
+中毒性肌病	zhong du xing ji bing	1
+中毒性胃肠炎	zhong du xing wei chang yan	1
+中毒性胆管炎	zhong du xing dan guan yan	1
+中毒性脊髓病	zhong du xing ji sui bing	1
+中毒性脑膜炎	zhong du xing nao mo yan	1
+中毒性脓皮病	zhong du xing nong pi bing	1
+中毒性黄斑病	zhong du xing huang ban bing	1
+中气不足证	zhong qi bu zu zheng	1
+中气亏虚证	zhong qi kui xu zheng	1
+中气虚寒证	zhong qi xu han zheng	1
+中浓度氧疗	zhong nong du yang liao	1
+中清创缝合	zhong qing chuang feng he	1
+中焦湿热证	zhong jiao shi re zheng	1
+中焦虚寒证	zhong jiao xu han zheng	1
+中环层肌肉	zhong huan ceng ji rou	1
+中结肠动脉	zhong jie chang dong mai	1
+中结肠淋巴结	zhong jie chang lin ba jie	1
+中结肠静脉	zhong jie chang jing mai	1
+中缝苍白核	zhong feng cang bai he	1
+中耳原位癌	zhong er yuan wei ai	1
+中耳恶性肿瘤	zhong er e xing zhong liu	1
+中耳成形术	zhong er cheng xing shu	1
+中耳探查术	zhong er tan cha shu	1
+中耳病损切除术	zhong er bing sun qie chu shu	1
+中耳病灶清除术	zhong er bing zao qing chu shu	1
+中耳癌切除术	zhong er ai qie chu shu	1
+中耳继发性肿瘤	zhong er ji fa xing zhong liu	1
+中耳肉芽肿	zhong er rou ya zhong	1
+中耳良性肿瘤	zhong er liang xing zhong liu	1
+中肾性肿瘤	zhong shen xing zhong liu	1
+中胚叶肾瘤	zhong pei ye shen liu	1
+中胚层性肾瘤	zhong pei ceng xing shen liu	1
+中脑被盖区	zhong nao bei gai qu	1
+中药化腐清创术	zhong yao hua fu qing chuang shu	1
+中虚脏寒证	zhong xu zang han zheng	1
+中蜂囊状幼虫病	zhong feng nang zhuang you chong bing	1
+中距关节面	zhong ju guan jie mian	1
+中跟关节面	zhong gen guan jie mian	1
+中轴骨连结	zhong zhou gu lian jie	1
+中重度返流	zhong zhong du fan liu	1
+中间内侧核	zhong jian nei ce he	1
+中间型贫血	zhong jian xing pin xue	1
+中间型麻风	zhong jian xing ma feng	1
+中间外侧核	zhong jian wai ce he	1
+中间线形核	zhong jian xian xing he	1
+中间腰淋巴结	zhong jian yao lin ba jie	1
+中间葡萄膜炎	zhong jian pu tao mo yan	1
+中鼻道前房	zhong bi dao qian fang	1
+丰班二氏手术	feng ban er shi shou shu	1
+丹布二氏神经病	dan bu er shi shen jing bing	1
+丹毒菌丝败血病	dan du jun si bai xue bing	1
+丹沃二氏畸形	dan wo er shi ji xing	1
+丹沃二氏综合征	dan wo er shi zong he zheng	1
+丹累二氏现象	dan lei er shi xian xiang	1
+丹西二氏试验	dan xi er shi shi yan	1
+丹边沃克综合征	dan bian wo ke zong he zheng	1
+丹迪沃克囊肿	dan di wo ke nang zhong	1
+丹迪沃克综合征	dan di wo ke zong he zheng	1
+丹马二氏综合征	dan ma er shi zong he zheng	1
+主动瓣膜置换术	zhu dong ban mo zhi huan shu	1
+主动脉体瘤	zhu dong mai ti liu	1
+主动脉前庭	zhu dong mai qian ting	1
+主动脉剥离	zhu dong mai bo li	1
+主动脉右位	zhu dong mai you wei	1
+主动脉固定术	zhu dong mai gu ding shu	1
+主动脉插管	zhu dong mai cha guan	1
+主动脉旁体	zhu dong mai pang ti	1
+主动脉窦瘤	zhu dong mai dou liu	1
+主动脉置换术	zhu dong mai zhi huan shu	1
+主动脉脓肿	zhu dong mai nong zhong	1
+主动脉补片术	zhu dong mai bu pian shu	1
+主动脉裂孔	zhu dong mai lie kong	1
+主动脉造影术	zhu dong mai zao ying shu	1
+主动脉闭锁	zhu dong mai bi suo	1
+主动脉骑跨	zhu dong mai qi kua	1
+主导眼检查	zhu dao yan jian cha	1
+主支气管吻合术	zhu zhi qi guan wen he shu	1
+主支气管断裂	zhu zhi qi guan duan lie	1
+主细胞腺瘤	zhu xi bao xian liu	1
+主韧带悬吊术	zhu ren dai xuan diao shu	1
+主韧带缩短术	zhu ren dai suo duan shu	1
+义眼台打孔术	yi yan tai da kong shu	1
+义眼座修补术	yi yan zuo xiu bu shu	1
+义眼胎植入术	yi yan tai zhi ru shu	1
+义齿坚固网	yi chi jian gu wang	1
+义齿承托区	yi chi cheng tuo qu	1
+义齿热处理	yi chi re chu li	1
+义齿粘附剂	yi chi nian fu ji	1
+乌纳塔恩综合征	wu na ta en zong he zheng	1
+乏特氏壶腹	fa te shi hu fu	1
+乙型副伤寒	yi xing fu shang han	1
+乙状窦后入路	yi zhuang dou hou ru lu	1
+乙状结肠修补术	yi zhuang jie chang xiu bu shu	1
+乙状结肠切除术	yi zhuang jie chang qie chu shu	1
+乙状结肠动脉	yi zhuang jie chang dong mai	1
+乙状结肠悬吊术	yi zhuang jie chang xuan diao shu	1
+乙状结肠炎	yi zhuang jie chang yan	1
+乙状结肠狭窄	yi zhuang jie chang xia zhai	1
+乙状结肠癌	yi zhuang jie chang ai	1
+乙状结肠造口术	yi zhuang jie chang zao kou shu	1
+乙状结肠镜	yi zhuang jie chang jing	1
+乙状镜检查	yi zhuang jing jian cha	1
+乙醛综合征	yi quan zong he zheng	1
+书写痉挛症	shu xie jing luan zheng	1
+乳儿肝炎综合征	ru er gan yan zong he zheng	1
+乳光牙本质	ru guang ya ben zhi	1
+乳头乳晕再造术	ru tou ru yun zai zao shu	1
+乳头乳晕整形术	ru tou ru yun zheng xing shu	1
+乳头体前核	ru tou ti qian he	1
+乳头切开刀	ru tou qie kai dao	1
+乳头晕皮裂	ru tou yun pi lie	1
+乳头湿疹样癌	ru tou shi zhen yang ai	1
+乳头状原位癌	ru tou zhuang yuan wei ai	1
+乳头状囊性瘤	ru tou zhuang nang xing liu	1
+乳头状汗腺瘤	ru tou zhuang han xian liu	1
+乳头状瘤病	ru tou zhuang liu bing	1
+乳头状腺癌	ru tou zhuang xian ai	1
+乳头破碎病	ru tou po sui bing	1
+乳头移位术	ru tou yi wei shu	1
+乳头肌劈开术	ru tou ji pi kai shu	1
+乳头被盖束	ru tou bei gai shu	1
+乳头象限切除术	ru tou xiang xian qie chu shu	1
+乳导管扩张术	ru dao guan kuo zhang shu	1
+乳房下皱襞	ru fang xia zhou bi	1
+乳房全切除术	ru fang quan qie chu shu	1
+乳房其他原位癌	ru fang qi ta yuan wei ai	1
+乳房分泌性癌	ru fang fen mi xing ai	1
+乳房切开引流术	ru fang qie kai yin liu shu	1
+乳房增大成形术	ru fang zeng da cheng xing shu	1
+乳房外佩吉特病	ru fang wai pei ji te bing	1
+乳房外湿疹样癌	ru fang wai shi zhen yang ai	1
+乳房导管原位癌	ru fang dao guan yuan wei ai	1
+乳房小叶切除术	ru fang xiao ye qie chu shu	1
+乳房幼年性癌	ru fang you nian xing ai	1
+乳房手术植皮术	ru fang shou shu zhi pi shu	1
+乳房扩大根治术	ru fang kuo da gen zhi shu	1
+乳房抽吸术	ru fang chou xi shu	1
+乳房改良根治术	ru fang gai liang gen zhi shu	1
+乳房旁淋巴结	ru fang pang lin ba jie	1
+乳房次全切除术	ru fang ci quan qie chu shu	1
+乳房活检术	ru fang huo jian shu	1
+乳房瘘道切除术	ru fang lou dao qie chu shu	1
+乳房皮下切除术	ru fang pi xia qie chu shu	1
+乳房皮肤原位癌	ru fang pi fu yuan wei ai	1
+乳房纤维硬化症	ru fang xian wei ying hua zheng	1
+乳房缩小成形术	ru fang suo xiao cheng xing shu	1
+乳房肌瓣移植术	ru fang ji ban yi zhi shu	1
+乳房肿块切除术	ru fang zhong kuai qie chu shu	1
+乳房肿物切除术	ru fang zhong wu qie chu shu	1
+乳房腺脂肪瘤	ru fang xian zhi fang liu	1
+乳房裂伤缝合术	ru fang lie shang feng he shu	1
+乳房象限切除术	ru fang xiang xian qie chu shu	1
+乳房部分切除术	ru fang bu fen qie chu shu	1
+乳房部漏证	ru fang bu lou zheng	1
+乳房重建术	ru fang chong jian shu	1
+乳晕缘切口	ru yun yuan qie kou	1
+乳晕部漏证	ru yun bu lou zheng	1
+乳牙拔除术	ru ya ba chu shu	1
+乳环状试验	ru huan zhuang shi yan	1
+乳突修整术	ru tu xiu zheng shu	1
+乳突内膜炎	ru tu nei mo yan	1
+乳突凿开术	ru tu zao kai shu	1
+乳突切开术	ru tu qie kai shu	1
+乳突切除术	ru tu qie chu shu	1
+乳突前庭窝感染	ru tu qian ting wo gan ran	1
+乳突后入路	ru tu hou ru lu	1
+乳突导静脉	ru tu dao jing mai	1
+乳突恶性肿瘤	ru tu e xing zhong liu	1
+乳突扩大根治术	ru tu kuo da gen zhi shu	1
+乳突探查术	ru tu tan cha shu	1
+乳突改良根治术	ru tu gai liang gen zhi shu	1
+乳突根治术	ru tu gen zhi shu	1
+乳突植皮术	ru tu zhi pi shu	1
+乳突淋巴结	ru tu lin ba jie	1
+乳突病害切除术	ru tu bing hai qie chu shu	1
+乳突病损切除术	ru tu bing sun qie chu shu	1
+乳突病损清除术	ru tu bing sun qing chu shu	1
+乳突瘘管关闭术	ru tu lou guan guan bi shu	1
+乳突瘢痕清除术	ru tu ban hen qing chu shu	1
+乳突窦入口	ru tu dou ru kou	1
+乳突窦切开术	ru tu dou qie kai shu	1
+乳突窦引流术	ru tu dou yin liu shu	1
+乳突肿瘤切除术	ru tu zhong liu qie chu shu	1
+乳突胆脂瘤	ru tu dan zhi liu	1
+乳突脓肿引流术	ru tu nong zhong yin liu shu	1
+乳突腔内植皮术	ru tu qiang nei zhi pi shu	1
+乳突骨良性肿瘤	ru tu gu liang xing zhong liu	1
+乳管扩张症	ru guan kuo zhang zheng	1
+乳糜心包引流术	ru mi xin bao yin liu shu	1
+乳糜性渗出	ru mi xing shen chu	1
+乳糜性胸水	ru mi xing xiong shui	1
+乳糜性腹水	ru mi xing fu shui	1
+乳糜泻脂泻病	ru mi xie zhi xie bing	1
+乳糜胸引流术	ru mi xiong yin liu shu	1
+乳腺佩吉特氏病	ru xian pei ji te shi bing	1
+乳腺佩吉特病	ru xian pei ji te bing	1
+乳腺假体取出术	ru xian jia ti qu chu shu	1
+乳腺区段切除术	ru xian qu duan qie chu shu	1
+乳腺单纯切除术	ru xian dan chun qie chu shu	1
+乳腺后脓肿	ru xian hou nong zhong	1
+乳腺囊性增生症	ru xian nang xing zeng sheng zheng	1
+乳腺囊性病	ru xian nang xing bing	1
+乳腺导管瘘	ru xian dao guan lou	1
+乳腺导管造影术	ru xian dao guan zao ying shu	1
+乳腺小叶切除术	ru xian xiao ye qie chu shu	1
+乳腺小叶增生症	ru xian xiao ye zeng sheng zheng	1
+乳腺房原位癌	ru xian fang yuan wei ai	1
+乳腺房恶性肿瘤	ru xian fang e xing zhong liu	1
+乳腺放线菌病	ru xian fang xian jun bing	1
+乳腺病损切除术	ru xian bing sun qie chu shu	1
+乳腺肿物切除术	ru xian zhong wu qie chu shu	1
+乳腺肿物穿刺术	ru xian zhong wu chuan ci shu	1
+乳腺肿瘤切除术	ru xian zhong liu qie chu shu	1
+乳腺象限切除术	ru xian xiang xian qie chu shu	1
+乳腺部分切除术	ru xian bu fen qie chu shu	1
+乳食伤胃证	ru shi shang wei zheng	1
+乳食内积证	ru shi nei ji zheng	1
+乳食壅积证	ru shi yong ji zheng	1
+乳食积滞证	ru shi ji zhi zheng	1
+二关节固定术	er guan jie gu ding shu	1
+二分脊椎症	er fen ji zhui zheng	1
+二十五味肺病	er shi wu wei fei bing	1
+二叠体旁核	er die ti pang he	1
+二头肌缩短术	er tou ji suo duan shu	1
+二尖瓣修补术	er jian ban xiu bu shu	1
+二尖瓣切开术	er jian ban qie kai shu	1
+二尖瓣半月瓣	er jian ban ban yue ban	1
+二尖瓣替换术	er jian ban ti huan shu	1
+二尖瓣环缩术	er jian ban huan suo shu	1
+二尖瓣衰竭	er jian ban shuai jie	1
+二尖瓣赘生物	er jian ban zhui sheng wu	1
+二尖瓣闭锁	er jian ban bi suo	1
+二期小肠移植	er qi xiao chang yi zhi	1
+二期梅毒性眼病	er qi mei du xing yan bing	1
+二期梅毒性肌炎	er qi mei du xing ji yan	1
+二期梅毒性肝炎	er qi mei du xing gan yan	1
+二根分叉部	er gen fen cha bu	1
+二次剖宫产术	er ci pou gong chan shu	1
+二次溶酶体	er ci rong mei ti	1
+二氏综合征	er shi zong he zheng	1
+二类洞制备	er lei dong zhi bei	1
+二肽基羧肽酶	er tai ji suo tai mei	1
+二鳃弓综合征	er sai gong zong he zheng	1
+云纹仪检查	yun wen yi jian cha	1
+云雾移睛病	yun wu yi jing bing	1
+互补决定区	hu bu jue ding qu	1
+五瓣成形术	wu ban cheng xing shu	1
+五迟五软病	wu chi wu ruan bing	1
+亚临床性糖尿病	ya lin chuang xing tang niao bing	1
+亚历山大症	ya li shan da zheng	1
+亚声波眩晕	ya sheng bo xuan yun	1
+亚急性中毒	ya ji xing zhong du	1
+亚急性咳嗽	ya ji xing ke sou	1
+亚急性外阴炎	ya ji xing wai yin yan	1
+亚急性白血病	ya ji xing bai xue bing	1
+亚急性肝炎	ya ji xing gan yan	1
+亚急性胰腺炎	ya ji xing yi xian yan	1
+亚急性膀胱炎	ya ji xing pang guang yan	1
+亚急性阑尾炎	ya ji xing lan wei yan	1
+亚急性骨髓炎	ya ji xing gu sui yan	1
+亚斯伯格症	ya si bo ge zheng	1
+亚斯柏格症	ya si bai ge zheng	1
+亚显微结构	ya xian wei jie gou	1
+亚氏保加症	ya shi bao jia zheng	1
+亚细胞结构	ya xi bao jie gou	1
+亚细胞部分	ya xi bao bu fen	1
+亚致死损伤	ya zhi si sun shang	1
+亚视保加症	ya shi bao jia zheng	1
+交互性突触	jiao hu xing tu chu	1
+交叉性偏瘫	jiao cha xing pian tan	1
+交感干神经节	jiao gan gan shen jing jie	1
+交感性色素膜炎	jiao gan xing se su mo yan	1
+交感神经切断术	jiao gan shen jing qie duan shu	1
+交感神经手术	jiao gan shen jing shou shu	1
+交感神经炎	jiao gan shen jing yan	1
+交感神经系	jiao gan shen jing xi	1
+交感神经节	jiao gan shen jing jie	1
+交感神经阻滞术	jiao gan shen jing zu zhi shu	1
+交替性人格	jiao ti xing ren ge	1
+交替性斜视	jiao ti xing xie shi	1
+交替遮盖法	jiao ti zhe gai fa	1
+交界恶性肿瘤	jiao jie e xing zhong liu	1
+产前子痫症	chan qian zi xian zheng	1
+产后下利虚极	chan hou xia li xu ji	1
+产后乳汁自出病	chan hou ru zhi zi chu bing	1
+产后发热病	chan hou fa re bing	1
+产后大便难病	chan hou da bian nan bing	1
+产后小便不通病	chan hou xiao bian bu tong bing	1
+产后小便淋沥病	chan hou xiao bian lin li bing	1
+产后小便频数病	chan hou xiao bian pin shu bing	1
+产后恶露不下病	chan hou e lu bu xia bing	1
+产后恶露不绝	chan hou e lu bu jue	1
+产后恶露不绝病	chan hou e lu bu jue bing	1
+产后感染发热病	chan hou gan ran fa re bing	1
+产后缺乳病	chan hou que ru bing	1
+产后腹痛病	chan hou fu tong bing	1
+产后自汗盗汗病	chan hou zi han dao han bing	1
+产后血崩病	chan hou xue beng bing	1
+产后血晕病	chan hou xue yun bing	1
+产后身痛病	chan hou shen tong bing	1
+产后遗粪病	chan hou yi fen bing	1
+产气杆菌性肺炎	chan qi gan jun xing fei yan	1
+产气杆菌肠炎	chan qi gan jun chang yan	1
+产气荚膜杆菌	chan qi jia mo gan jun	1
+产褥期乳腺炎	chan ru qi ru xian yan	1
+产褥期抑郁	chan ru qi yi yu	1
+产褥期肾衰竭	chan ru qi shen shuai jie	1
+产褥期腹膜炎	chan ru qi fu mo yan	1
+产褥期菌血症	chan ru qi jun xie zheng	1
+产褥期败血症	chan ru qi bai xue zheng	1
+产褥期阴道炎	chan ru qi yin dao yan	1
+产褥期静脉炎	chan ru qi jing mai yan	1
+产褥热的病原	chan ru re de bing yuan	1
+产间尿潴留	chan jian niao zhu liu	1
+亨丁顿氏舞蹈症	heng ding dun shi wu dao zheng	1
+亨廷顿氏舞蹈症	heng ting dun shi wu dao zheng	1
+亨施二氏带	heng shi er shi dai	1
+亨琼二氏病	heng qiong er shi bing	1
+亨索二氏法	heng suo er shi fa	1
+亨胡二氏病	heng hu er shi bing	1
+亨舍二氏综合征	heng she er shi zong he zheng	1
+亨贝二氏病	heng bei er shi bing	1
+享乐适应症	xiang le shi ying zheng	1
+亲细胞抗体	qin xi bao kang ti	1
+人为性荨麻疹	ren wei xing xun ma zhen	1
+人为甲状腺毒症	ren wei jia zhuang xian du zheng	1
+人为脂膜炎	ren wei zhi mo yan	1
+人乙型肝炎	ren yi xing gan yan	1
+人体热感觉	ren ti re gan jue	1
+人体的体毛	ren ti de ti mao	1
+人偏肺病毒	ren pian fei bing du	1
+人偏肺病毒感染	ren pian fei bing du gan ran	1
+人兽共患传染病	ren shou gong huan chuan ran bing	1
+人冠状病毒	ren guan zhuang bing du	1
+人凝血因子	ren ning xue yin zi	1
+人及其象征	ren ji qi xiang zheng	1
+人妻的伪术	ren qi de wei shu	1
+人工下巴植入术	ren gong xia ba zhi ru shu	1
+人工关节取出术	ren gong guan jie qu chu shu	1
+人工喉装置术	ren gong hou zhuang zhi shu	1
+人工性脂膜炎	ren gong xing zhi mo yan	1
+人工授精管	ren gong shou jing guan	1
+人工晶体取出术	ren gong jing ti qu chu shu	1
+人工晶体复位术	ren gong jing ti fu wei shu	1
+人工晶体置换术	ren gong jing ti zhi huan shu	1
+人工椎体置换术	ren gong zhui ti zhi huan shu	1
+人工气管置换术	ren gong qi guan zhi huan shu	1
+人工气胸术	ren gong qi xiong shu	1
+人工气腹术	ren gong qi fu shu	1
+人工泪管植入术	ren gong lei guan zhi ru shu	1
+人工流产刮宫术	ren gong liu chan gua gong shu	1
+人工终止妊娠术	ren gong zhong zhi ren shen shu	1
+人工翻修膝	ren gong fan xiu xi	1
+人工耳蜗去除术	ren gong er wo qu chu shu	1
+人工耳蜗植入术	ren gong er wo zhi ru shu	1
+人工股骨柄	ren gong gu gu bing	1
+人工血管置换术	ren gong xue guan zhi huan shu	1
+人工镫骨植入术	ren gong deng gu zhi ru shu	1
+人工阴道成形术	ren gong yin dao cheng xing shu	1
+人工食管重建术	ren gong shi guan chong jian shu	1
+人工髌骨置换术	ren gong bin gu zhi huan shu	1
+人格解体症	ren ge jie ti zheng	1
+人畜共同传染病	ren chu gong tong chuan ran bing	1
+人畜共患疾病	ren chu gong huan ji bing	1
+人畜共通传染病	ren chu gong tong chuan ran bing	1
+人畜共通感染症	ren chu gong tong gan ran zheng	1
+人畜共通病	ren chu gong tong bing	1
+人痘接种术	ren dou jie zhong shu	1
+人痘接种法	ren dou jie zhong fa	1
+人种药理学	ren zhong yao li xue	1
+人质症候群	ren zhi zheng hou qun	1
+人质综合征	ren zhi zong he zheng	1
+人造血管切除术	ren zao xue guan qie chu shu	1
+人面失认症	ren mian shi ren zheng	1
+介水传染病	jie shui chuan ran bing	1
+他人之手症	ta ren zhi shou zheng	1
+他觉性耳鸣	ta jue xing er ming	1
+付耳切除术	fu er qie chu shu	1
+付舟骨切除术	fu zhou gu qie chu shu	1
+代克二氏综合征	dai ke er shi zong he zheng	1
+代兰二氏型	dai lan er shi xing	1
+代利二氏现象	dai li er shi xian xiang	1
+代托二氏综合征	dai tuo er shi zong he zheng	1
+代托二氏萎缩	dai tuo er shi wei suo	1
+代理性佯病症	dai li xing yang bing zheng	1
+代索二氏病	dai suo er shi bing	1
+代索二氏综合征	dai suo er shi zong he zheng	1
+代罗二氏综合征	dai luo er shi zong he zheng	1
+代谢性心肌病	dai xie xing xin ji bing	1
+代谢性脊髓病	dai xie xing ji sui bing	1
+代麦二氏综合征	dai mai er shi zong he zheng	1
+代麦综合征	dai mai zong he zheng	1
+仰趾内翻足	yang zhi nei fan zu	1
+仰趾外翻足	yang zhi wai fan zu	1
+任意皮瓣形成术	ren yi pi ban xing cheng shu	1
+伊族棘口吸虫病	yi zu ji kou xi chong bing	1
+伊比力斯症	yi bi li si zheng	1
+伏小柳二氏病	fu xiao liu er shi bing	1
+伏文二氏征	fu wen er shi zheng	1
+伏施二氏病	fu shi er shi bing	1
+伏施斯三氏病	fu shi si san shi bing	1
+伏许二氏点	fu xu er shi dian	1
+伏赫二氏征	fu he er shi zheng	1
+会厌切除术	hui yan qie chu shu	1
+会厌囊肿切除术	hui yan nang zhong qie chu shu	1
+会厌恶性肿瘤	hui yan e xing zhong liu	1
+会厌游离缘	hui yan you li yuan	1
+会厌病变切除术	hui yan bing bian qie chu shu	1
+会厌病害切除术	hui yan bing hai qie chu shu	1
+会厌肿物切除术	hui yan zhong wu qie chu shu	1
+会厌脓肿切开术	hui yan nong zhong qie kai shu	1
+会厌脓肿切除术	hui yan nong zhong qie chu shu	1
+会厌良性肿瘤	hui yan liang xing zhong liu	1
+会厌谷恶性肿瘤	hui yan gu e xing zhong liu	1
+会厌软骨切除术	hui yan ruan gu qie chu shu	1
+会厌软骨茎	hui yan ruan gu jing	1
+会厌部肉芽肿	hui yan bu rou ya zhong	1
+会咽谷良性肿瘤	hui yan gu liang xing zhong liu	1
+会阴下降综合征	hui yin xia jiang zong he zheng	1
+会阴中心腱	hui yin zhong xin jian	1
+会阴侧切缝合术	hui yin ce qie feng he shu	1
+会阴修补术	hui yin xiu bu shu	1
+会阴包块切除术	hui yin bao kuai qie chu shu	1
+会阴后侧切开术	hui yin hou ce qie kai shu	1
+会阴成形术	hui yin cheng xing shu	1
+会阴抹洗包	hui yin mo xi bao	1
+会阴横韧带	hui yin heng ren dai	1
+会阴浅横肌	hui yin qian heng ji	1
+会阴浅深隙	hui yin qian shen xi	1
+会阴浅筋膜	hui yin qian jin mo	1
+会阴浅间隙	hui yin qian jian xi	1
+会阴海绵体	hui yin hai mian ti	1
+会阴深横肌	hui yin shen heng ji	1
+会阴深间隙	hui yin shen jian xi	1
+会阴疝修补术	hui yin shan xiu bu shu	1
+会阴病损切除术	hui yin bing sun qie chu shu	1
+会阴瘘管修补术	hui yin lou guan xiu bu shu	1
+会阴瘘管切除术	hui yin lou guan qie chu shu	1
+会阴直切缝合术	hui yin zhi qie feng he shu	1
+会阴美容术	hui yin mei rong shu	1
+会阴肛门成形术	hui yin gang men cheng xing shu	1
+会阴肿物切除术	hui yin zhong wu qie chu shu	1
+会阴血肿清除术	hui yin xue zhong qing chu shu	1
+会阴裂伤度	hui yin lie shang du	1
+会阴裂伤缝合术	hui yin lie shang feng he shu	1
+会阴部恶性肿瘤	hui yin bu e xing zhong liu	1
+会阴部脓肿	hui yin bu nong zhong	1
+会阴部良性肿瘤	hui yin bu liang xing zhong liu	1
+传导性失语症	chuan dao xing shi yu zheng	1
+传导热疗法	chuan dao re liao fa	1
+传染性乙型肝炎	chuan ran xing yi xing gan yan	1
+传染性单核症	chuan ran xing dan he zheng	1
+传染性口角炎	chuan ran xing kou jue yan	1
+传染性水疱病	chuan ran xing shui pao bing	1
+传染性法氏囊病	chuan ran xing fa shi nang bing	1
+传染性甲型肝炎	chuan ran xing jia xing gan yan	1
+传染性紫癜	chuan ran xing zi dian	1
+传染性肉芽肿	chuan ran xing rou ya zhong	1
+传染性脊椎病	chuan ran xing ji zhui bing	1
+传染性脓胞皮病	chuan ran xing nong bao pi bing	1
+传染病漏报	chuan ran bing lou bao	1
+传染病漏报率	chuan ran bing lou bao lv	1
+传染病访视	chuan ran bing fang shi	1
+伤口去除腐肉术	shang kou qu chu fu rou shu	1
+伤口裂开缝合术	shang kou lie kai feng he shu	1
+伤后发热病	shang hou fa re bing	1
+伤害感受器	shang hai gan shou qi	1
+伤寒性脑膜炎	shang han xing nao mo yan	1
+伤寒样小肠炎	shang han yang xiao chang yan	1
+伤络便血证	shang luo bian xie zheng	1
+伤风鼻塞病	shang feng bi se bing	1
+伪膜性结肠炎	wei mo xing jie chang yan	1
+伯克哈特脓疱病	bo ke ha te nong pao bing	1
+伯克结节病	bo ke jie jie bing	1
+伯加二氏综合征	bo jia er shi zong he zheng	1
+伯塞二氏综合征	bo sai er shi zong he zheng	1
+伯恩哈特罗特病	bo en ha te luo te bing	1
+伯文二氏综合征	bo wen er shi zong he zheng	1
+伯格二氏病	bo ge er shi bing	1
+伯格二氏综合征	bo ge er shi zong he zheng	1
+伯格吕茨二氏病	bo ge lv ci er shi bing	1
+伯格格二氏病	bo ge ge er shi bing	1
+伯索二氏病	bo suo er shi bing	1
+伯罗二氏病	bo luo er shi bing	1
+伯罗二氏综合征	bo luo er shi zong he zheng	1
+伯苏二氏综合征	bo su er shi zong he zheng	1
+伯赛二氏综合征	bo sai er shi zong he zheng	1
+伯迪二氏法	bo di er shi fa	1
+伯霍二氏综合征	bo huo er shi zong he zheng	1
+伯鲁里溃疡	bo lu li kui yang	1
+伴性遗传病	ban xing yi chuan bing	1
+伴随负变化	ban sui fu bian hua	1
+伸拇肌上移术	shen mu ji shang yi shu	1
+伸指功能重建术	shen zhi gong neng chong jian shu	1
+伸指间关节	shen zhi jian guan jie	1
+伸肌支持带	shen ji zhi chi dai	1
+伸腕功能重建术	shen wan gong neng chong jian shu	1
+伸舌性痴呆	shen she xing chi dai	1
+伸趾长肌切取术	shen zhi chang ji qie qu shu	1
+伸顶通气管	shen ding tong qi guan	1
+但一回醉一回病	dan yi hui zui yi hui bing	1
+位听神经炎	wei ting shen jing yan	1
+位置性头痛	wei zhi xing tou tong	1
+位置性眩晕	wei zhi xing xuan yun	1
+低位产钳术	di wei chan qian shu	1
+低位肛瘘切除术	di wei gang lou qie chu shu	1
+低凝血酶原血症	di ning xue mei yuan xue zheng	1
+低分化腺癌	di fen hua xian ai	1
+低前转变素血症	di qian zhuan bian su xue zheng	1
+低功能自闭症	di gong neng zi bi zheng	1
+低压吸引器	di ya xi yin qi	1
+低压性缺氧	di ya xing que yang	1
+低和综合征	di he zong he zheng	1
+低增生性白血病	di zeng sheng xing bai xue bing	1
+低头试验阳性	di tou shi yan yang xing	1
+低应答个体	di ying da ge ti	1
+低张性缺氧	di zhang xing que yang	1
+低心排综合征	di xin pai zong he zheng	1
+低氧脱习服	di yang tuo xi fu	1
+低流量氧疗	di liu liang yang liao	1
+低浓度氧疗	di nong du yang liao	1
+低渗性脱水	di shen xing tuo shui	1
+低球蛋白血	di qiu dan bai xue	1
+低球蛋白血症	di qiu dan bai xue zheng	1
+低脂蛋白血症	di zhi dan bai xue zheng	1
+低血容量症	di xue rong liang zheng	1
+低血糖症病	di xue tang zheng bing	1
+低钾低镁血症	di jia di mei xue zheng	1
+低钾性抽搐	di jia xing chou chu	1
+低颅压综合征	di lu ya zong he zheng	1
+低频率聋症	di pin lv long zheng	1
+低频电疗美容术	di pin dian liao mei rong shu	1
+佐藤吉氏综合征	zuo teng ji shi zong he zheng	1
+体外反搏法	ti wai fan bo fa	1
+体外射精法	ti wai she jing fa	1
+体外循环术	ti wai xun huan shu	1
+体外排精法	ti wai pai jing fa	1
+体外肝辅助	ti wai gan fu zhu	1
+体外膜氧合	ti wai mo yang he	1
+体征和症状	ti zheng he zheng zhuang	1
+体格检查表	ti ge jian cha biao	1
+体温上升期	ti wen shang sheng qi	1
+体温下降期	ti wen xia jiang qi	1
+体积描记仪	ti ji miao ji yi	1
+体积描记法	ti ji miao ji fa	1
+体脂百分比	ti zhi bai fen bi	1
+体虚毒恋证	ti xu du lian zheng	1
+体表异物取出术	ti biao yi wu qu chu shu	1
+体表面积法	ti biao mian ji fa	1
+体被系统手术	ti bei xi tong shou shu	1
+体质性痒疹	ti zhi xing yang zhen	1
+何杰金淋巴瘤	he jie jin lin ba liu	1
+余毒伤阴证	yu du shang yin zheng	1
+余毒凝滞证	yu du ning zhi zheng	1
+余毒攻窜证	yu du gong cuan zheng	1
+余毒未清证	yu du wei qing zheng	1
+余热未尽证	yu re wei jin zheng	1
+余热未清证	yu re wei qing zheng	1
+余牙无不适	yu ya wu bu shi	1
+余牙有倾斜	yu ya you qing xie	1
+余牙有松动	yu ya you song dong	1
+余邪扰目证	yu xie rao mu zheng	1
+余邪未尽证	yu xie wei jin zheng	1
+佛尼尔氏症	fo ni er shi zheng	1
+作业治疗士	zuo ye zhi liao shi	1
+作业治疗师	zuo ye zhi liao shi	1
+佝偻病后遗症	gou lou bing hou yi zheng	1
+侏儒综合征	zhu ru zong he zheng	1
+供体受体对	gong ti shou ti dui	1
+供体肾修复术	gong ti shen xiu fu shu	1
+供者预处理	gong zhe yu chu li	1
+供肺切除术	gong fei qie chu shu	1
+供血动脉夹闭术	gong xue dong mai jia bi shu	1
+依伏神经核	yi fu shen jing he	1
+依赖性佝偻病	yi lai xing gou lou bing	1
+依赖性水肿	yi lai xing shui zhong	1
+侧位肺功能	ce wei fei gong neng	1
+侧向髁导斜度	ce xiang ke dao xie du	1
+侧窦周围脓肿	ce dou zhou wei nong zhong	1
+侧索联合变性病	ce suo lian he bian xing bing	1
+侧脑室分流术	ce nao shi fen liu shu	1
+侧脑室前角	ce nao shi qian jiao	1
+侧脑室后角	ce nao shi hou jiao	1
+侧脑室穿刺术	ce nao shi chuan ci shu	1
+侧脑室脉络丛	ce nao shi mai luo cong	1
+侧脑室造瘘术	ce nao shi zao lou shu	1
+侧貌描记器	ce mao miao ji qi	1
+侧颅底切除术	ce lu di qie chu shu	1
+侵入性肺曲霉病	qin ru xing fei qu mei bing	1
+侵蚀性纤维瘤病	qin shi xing xian wei liu bing	1
+侵蚀性骨关节病	qin shi xing gu guan jie bing	1
+侵袭性纤维瘤病	qin xi xing xian wei liu bing	1
+促成熟因子	cu cheng shu yin zi	1
+促细胞因子	cu xi bao yin zi	1
+促脂解激素	cu zhi jie ji su	1
+促进精子成熟	cu jin jing zi cheng shu	1
+保护性抑制	bao hu xing yi zhi	1
+俯卧复位法	fu wo fu wei fa	1
+俸俸伲购美病	feng feng ni gou mei bing	1
+倒睫卷毛病	dao jie juan mao bing	1
+倒睫赤烂症	dao jie chi lan zheng	1
+倾斜牙调整	qing xie ya tiao zheng	1
+倾食症候群	qing shi zheng hou qun	1
+假体插入术	jia ti cha ru shu	1
+假关节切除术	jia guan jie qie chu shu	1
+假关节形成	jia guan jie xing cheng	1
+假关节探查术	jia guan jie tan cha shu	1
+假关节融合术	jia guan jie rong he shu	1
+假单极神经元	jia dan ji shen jing yuan	1
+假声带恶性肿瘤	jia sheng dai e xing zhong liu	1
+假性低钠血症	jia xing di na xue zheng	1
+假性尿失禁	jia xing niao shi jin	1
+假性淋巴瘤	jia xing lin ba liu	1
+假性白内障	jia xing bai nei zhang	1
+假性翼状胬肉	jia xing yi zhuang nu rou	1
+假性肠梗阻	jia xing chang geng zu	1
+假性脑膜炎	jia xing nao mo yan	1
+假性高血压	jia xing gao xue ya	1
+假性黑棘皮病	jia xing hei ji pi bing	1
+假特纳综合征	jia te na zong he zheng	1
+假结核结节	jia jie he jie jie	1
+假肉瘤性癌	jia rou liu xing ai	1
+假肉瘤性肌膜炎	jia rou liu xing ji mo yan	1
+假膜性支气管炎	jia mo xing zhi qi guan yan	1
+假膜性结肠炎	jia mo xing jie chang yan	1
+假膜性肠炎	jia mo xing chang yan	1
+假记忆体综合征	jia ji yi ti zong he zheng	1
+假黑棘皮病	jia hei ji pi bing	1
+偏头痛加重	pian tou tong jia zhong	1
+偏头神经痛	pian tou shen jing tong	1
+偏执性精神病	pian zhi xing jing shen bing	1
+偏瘫后舞蹈病	pian tan hou wu dao bing	1
+偏身舞蹈病	pian shen wu dao bing	1
+做作性障碍	zuo zuo xing zhang ai	1
+健忘谵妄综合征	jian wang zhan wang zong he zheng	1
+偶然治瘥一病	ou ran zhi chai yi bing	1
+储血滤血器	chu xue lv xue qi	1
+催乳素受体	cui ru su shou ti	1
+儿内分泌科	er nei fen mi ke	1
+儿童崩解症	er tong beng jie zheng	1
+儿童心智科	er tong xin zhi ke	1
+儿童心理科	er tong xin li ke	1
+儿童心理障碍	er tong xin li zhang ai	1
+儿童期崩解症	er tong qi beng jie zheng	1
+儿童期脑萎缩	er tong qi nao wei suo	1
+儿童期蜕变性病	er tong qi tui bian xing bing	1
+儿童泌尿系感染	er tong mi niao xi gan ran	1
+儿童牙周组织病	er tong ya zhou zu zhi bing	1
+儿童皮神经炎	er tong pi shen jing yan	1
+儿童精神分裂症	er tong jing shen fen lie zheng	1
+儿童颅部筋膜炎	er tong lu bu jin mo yan	1
+元气不足证	yuan qi bu zu zheng	1
+元气亏虚证	yuan qi kui xu zheng	1
+元气衰败证	yuan qi shuai bai zheng	1
+元气败脱证	yuan qi bai tuo zheng	1
+元神外脱证	yuan shen wai tuo zheng	1
+元神神圣战甲术	yuan shen shen sheng zhan jia shu	1
+元阳外脱证	yuan yang wai tuo zheng	1
+充填体抛光术	chong tian ti pao guang shu	1
+充气止血带	chong qi zhi xue dai	1
+充血性心肌病	chong xue xing xin ji bing	1
+充血性心脏病	chong xue xing xin zang bing	1
+先天不足证	xian tian bu zu zheng	1
+先天性单指	xian tian xing dan zhi	1
+先天性单趾	xian tian xing dan zhi	1
+先天性厚甲	xian tian xing hou jia	1
+先天性反甲	xian tian xing fan jia	1
+先天性唇瘘	xian tian xing chun lou	1
+先天性喉囊肿	xian tian xing hou nang zhong	1
+先天性失明	xian tian xing shi ming	1
+先天性小耳	xian tian xing xiao er	1
+先天性巨胃	xian tian xing ju wei	1
+先天性并指	xian tian xing bing zhi	1
+先天性并趾	xian tian xing bing zhi	1
+先天性心肌病	xian tian xing xin ji bing	1
+先天性手畸形	xian tian xing shou ji xing	1
+先天性指畸形	xian tian xing zhi ji xing	1
+先天性无指	xian tian xing wu zhi	1
+先天性无耳	xian tian xing wu er	1
+先天性无肢	xian tian xing wu zhi	1
+先天性无臂	xian tian xing wu bi	1
+先天性无趾	xian tian xing wu zhi	1
+先天性水痘	xian tian xing shui dou	1
+先天性甲病	xian tian xing jia bing	1
+先天性结核病	xian tian xing jie he bing	1
+先天性缺指	xian tian xing que zhi	1
+先天性缺肢	xian tian xing que zhi	1
+先天性缺趾	xian tian xing que zhi	1
+先天性脐疝	xian tian xing qi shan	1
+先天性脐瘘	xian tian xing qi lou	1
+先天性脑囊肿	xian tian xing nao nang zhong	1
+先天性脾大	xian tian xing pi da	1
+先天性腋蹼	xian tian xing ye pu	1
+先天性膈畸形	xian tian xing ge ji xing	1
+先天性长鼻	xian tian xing chang bi	1
+先天性鞍鼻	xian tian xing an bi	1
+先天性风疹	xian tian xing feng zhen	1
+先天性鳞癣	xian tian xing lin xuan	1
+先天性黑变病	xian tian xing hei bian bing	1
+先天性鼻畸形	xian tian xing bi ji xing	1
+先天成骨不全症	xian tian cheng gu bu quan zheng	1
+先天遗毒证	xian tian yi du zheng	1
+光化性眼炎	guang hua xing yan yan	1
+光化性紫癜	guang hua xing zi dian	1
+光化性肉芽肿	guang hua xing rou ya zhong	1
+光变应性皮炎	guang bian ying xing pi yan	1
+光变应性药疹	guang bian ying xing yao zhen	1
+光固化充填	guang gu hua chong tian	1
+光性角膜炎	guang xing jiao mo yan	1
+光敏性癫痫	guang min xing dian xian	1
+光斑贴试验	guang ban tie shi yan	1
+光毒性焦油皮炎	guang du xing jiao you pi yan	1
+光毒性药疹	guang du xing yao zhen	1
+光照性唇炎	guang zhao xing chun yan	1
+光线性痒疹	guang xian xing yang zhen	1
+光线性肉芽肿	guang xian xing rou ya zhong	1
+光线性药疹	guang xian xing yao zhen	1
+克二氏手术	ke er shi shou shu	1
+克亚综合征	ke ya zong he zheng	1
+克代二氏综合征	ke dai er shi zong he zheng	1
+克克二氏综合征	ke ke er shi zong he zheng	1
+克兰斯二氏手术	ke lan si er shi shou shu	1
+克列二氏综合征	ke lie er shi zong he zheng	1
+克利佩尔费尔病	ke li pei er fei er bing	1
+克包二氏综合征	ke bao er shi zong he zheng	1
+克卡二氏综合征	ke ka er shi zong he zheng	1
+克吉二氏法	ke ji er shi fa	1
+克哈二氏综合征	ke ha er shi zong he zheng	1
+克坎二氏综合征	ke kan er shi zong he zheng	1
+克威二氏病	ke wei er shi bing	1
+克富二氏综合征	ke fu er shi zong he zheng	1
+克巴二氏手术	ke ba er shi shou shu	1
+克布二氏征	ke bu er shi zheng	1
+克布二氏综合征	ke bu er shi zong he zheng	1
+克布朗二氏征	ke bu lang er shi zheng	1
+克律歇氏病	ke lv xie shi bing	1
+克律韦利埃氏病	ke lv wei li ai shi bing	1
+克恰二氏病	ke qia er shi bing	1
+克果纳杰氏症	ke guo na jie shi zheng	1
+克格二氏手术	ke ge er shi shou shu	1
+克比二氏综合征	ke bi er shi zong he zheng	1
+克氏牵引钳	ke shi qian yin qian	1
+克氏症候群	ke shi zheng hou qun	1
+克洛德综合征	ke luo de zong he zheng	1
+克特二氏综合征	ke te er shi zong he zheng	1
+克特巴二氏手术	ke te ba er shi shou shu	1
+克特综合征	ke te zong he zheng	1
+克瓦二氏综合征	ke wa er shi zong he zheng	1
+克瓦综合征	ke wa zong he zheng	1
+克福二氏舌炎	ke fu er shi she yan	1
+克科二氏法	ke ke er shi fa	1
+克纳二氏病	ke na er shi bing	1
+克纳二氏综合征	ke na er shi zong he zheng	1
+克罗斯综合征	ke luo si zong he zheng	1
+克莱二氏综合征	ke lai er shi zong he zheng	1
+克蔡二氏征	ke cai er shi zheng	1
+克西二氏综合征	ke xi er shi zong he zheng	1
+克西威奇综合征	ke xi wei qi zong he zheng	1
+克西威综合征	ke xi wei zong he zheng	1
+克许二氏病	ke xu er shi bing	1
+克费二氏病	ke fei er shi bing	1
+克费二氏综合征	ke fei er shi zong he zheng	1
+克赖顿布二氏征	ke lai dun bu er shi zheng	1
+克里二氏综合征	ke li er shi zong he zheng	1
+克里斯琴脂膜炎	ke li si qin zhi mo yan	1
+克里斯马斯病	ke li si ma si bing	1
+克雅二氏症	ke ya er shi zheng	1
+克雅二氏综合征	ke ya er shi zong he zheng	1
+克韦二氏病	ke wei er shi bing	1
+克韦二氏脂膜炎	ke wei er shi zhi mo yan	1
+克马二氏手术	ke ma er shi shou shu	1
+克魏二氏征	ke wei er shi zheng	1
+克鲁宗综合征	ke lu zong zong he zheng	1
+克鲍综合征	ke bao zong he zheng	1
+免疫增生性疾病	mian yi zeng sheng xing ji bing	1
+免疫性血管炎	mian yi xing xue guan yan	1
+免疫特惠区	mian yi te hui qu	1
+免疫电吸附	mian yi dian xi fu	1
+免疫电镜法	mian yi dian jing fa	1
+免疫胶固素	mian yi jiao gu su	1
+免疫调变剂	mian yi diao bian ji	1
+免疫金染色	mian yi jin ran se	1
+免疫隔离室	mian yi ge li shi	1
+入球小动脉	ru qiu xiao dong mai	1
+全口咬合器	quan kou yao he qi	1
+全口牙拔除术	quan kou ya ba chu shu	1
+全口龈上洁治术	quan kou ken shang jie zhi shu	1
+全口龈下刮治术	quan kou ken xia gua zhi shu	1
+全叶性肺气肿	quan ye xing fei qi zhong	1
+全头皮撕脱	quan tou pi si tuo	1
+全子宫切除术	quan zi gong qie chu shu	1
+全小肠移植	quan xiao chang yi zhi	1
+全尿道切除术	quan niao dao qie chu shu	1
+全层角膜移植术	quan ceng jiao mo yi zhi shu	1
+全有全无律	quan you quan wu lv	1
+全液体通气	quan ye ti tong qi	1
+全牙列垫固定术	quan ya lie dian gu ding shu	1
+全瓷牙制备	quan ci ya zhi bei	1
+全病毒疫苗	quan bing du yi miao	1
+全筛窦切除术	quan shai dou qie chu shu	1
+全纵隔清扫术	quan zong ge qing sao shu	1
+全结肠切除术	quan jie chang qie chu shu	1
+全肠外营养	quan chang wai ying yang	1
+全股骨截除术	quan gu gu jie chu shu	1
+全肱骨切除术	quan gong gu qie chu shu	1
+全肺恶性肿瘤	quan fei e xing zhong liu	1
+全胃肠造影术	quan wei chang zao ying shu	1
+全胰腺切除术	quan yi xian qie chu shu	1
+全胰腺移植	quan yi xian yi zhi	1
+全脊椎麻醉	quan ji zhui ma zui	1
+全脾切除术	quan pi qie chu shu	1
+全色素层炎	quan se su ceng yan	1
+全色素膜炎	quan se su mo yan	1
+全血细胞减少症	quan xue xi bao jian shao zheng	1
+全血质控物	quan xue zhi kong wu	1
+全血铅测定	quan xue qian ce ding	1
+全身性土拉菌病	quan shen xing tu la jun bing	1
+全身性多汗症	quan shen xing duo han zheng	1
+全身性惊厥	quan shen xing jing jue	1
+全身性曲霉病	quan shen xing qu mei bing	1
+全身性毛霉菌病	quan shen xing mao mei jun bing	1
+全身性水肿	quan shen xing shui zhong	1
+全身性瘙痒病	quan shen xing sao yang bing	1
+全身性硬皮病	quan shen xing ying pi bing	1
+全身性芽生菌病	quan shen xing ya sheng jun bing	1
+全身性隐球菌病	quan shen xing yin qiu jun bing	1
+全身惊厥性疾病	quan shen jing jue xing ji bing	1
+全身线照射	quan shen xian zhao she	1
+全部泪腺切除术	quan bu lei xian qie chu shu	1
+全颌种植体	quan he zhong zhi ti	1
+全食管切除术	quan shi guan qie chu shu	1
+全髋股骨柄	quan kuan gu gu bing	1
+全髋臼内衬	quan kuan jiu nei chen	1
+全髋臼外帽	quan kuan jiu wai mao	1
+全鼻再造术	quan bi zai zao shu	1
+八项尿试纸	ba xiang niao shi zhi	1
+公厕恐惧症	gong ce kong ju zheng	1
+六脉俱不足	liu mai ju bu zu	1
+兰伯鞭毛虫病	lan bo bian mao chong bing	1
+兰唐二氏病	lan tang er shi bing	1
+兰格顿唐二氏病	lan ge dun tang er shi bing	1
+兰谢二氏征	lan xie er shi zheng	1
+共同心房干	gong tong xin fang gan	1
+共同房室管	gong tong fang shi guan	1
+共济失调综合征	gong ji shi tiao zong he zheng	1
+共生性精神病	gong sheng xing jing shen bing	1
+共转性斜视	gong zhuan xing xie shi	1
+关节冲洗术	guan jie chong xi shu	1
+关节切开复位术	guan jie qie kai fu wei shu	1
+关节切开引流术	guan jie qie kai yin liu shu	1
+关节周围炎	guan jie zhou wei yan	1
+关节囊切开术	guan jie nang qie kai shu	1
+关节囊切除术	guan jie nang qie chu shu	1
+关节囊成形术	guan jie nang cheng xing shu	1
+关节囊紧缩	guan jie nang jin suo	1
+关节囊缝合术	guan jie nang feng he shu	1
+关节外强直	guan jie wai qiang zhi	1
+关节滑膜切除术	guan jie hua mo qie chu shu	1
+关节炎加重	guan jie yan jia zhong	1
+关节病害切除术	guan jie bing hai qie chu shu	1
+关节病性银屑病	guan jie bing xing yin xie bing	1
+关节病损切除术	guan jie bing sun qie chu shu	1
+关节病灶清除术	guan jie bing zao qing chu shu	1
+关节穿刺术	guan jie chuan ci shu	1
+关节腱鞘囊肿	guan jie jian qiao nang zhong	1
+关节错缝术	guan jie cuo feng shu	1
+关节镜活检	guan jie jing huo jian	1
+关节黄瘤病	guan jie huang liu bing	1
+兴奋型精神病	xing fen xing jing shen bing	1
+其他多关节病	qi ta duo guan jie bing	1
+其他指再造术	qi ta zhi zai zao shu	1
+其他牙面畸形	qi ta ya mian ji xing	1
+其他耳硬化症	qi ta er ying hua zheng	1
+其他肩损害	qi ta jian sun hai	1
+其他肺曲菌病	qi ta fei qu jun bing	1
+其他胆石病	qi ta dan shi bing	1
+其脉沉弦者	qi mai chen xian zhe	1
+其脉沉绝者	qi mai chen jue zhe	1
+兼向性病毒	jian xiang xing bing du	1
+内伤发热病	nei shang fa re bing	1
+内侧前脑束	nei ce qian nao shu	1
+内侧段支气管	nei ce duan zhi qi guan	1
+内侧膝状体	nei ce xi zhuang ti	1
+内侧苍白球	nei ce cang bai qiu	1
+内侧软骨板	nei ce ruan gu ban	1
+内侧髁上嵴	nei ce ke shang ji	1
+内分泌性肌病	nei fen mi xing ji bing	1
+内分泌瘤病	nei fen mi liu bing	1
+内分泌系统手术	nei fen mi xi tong shou shu	1
+内分泌腺病	nei fen mi xian bing	1
+内分泌腺肿瘤	nei fen mi xian zhong liu	1
+内前基底段	nei qian ji di duan	1
+内听道肿物	nei ting dao zhong wu	1
+内喉恶性肿瘤	nei hou e xing zhong liu	1
+内固定器取出术	nei gu ding qi qu chu shu	1
+内外眦成形术	nei wai zi cheng xing shu	1
+内宫颈口修补术	nei gong jing kou xiu bu shu	1
+内弓状纤维	nei gong zhuang xian wei	1
+内拉东综合征	nei la dong zong he zheng	1
+内括约肌后切术	nei kuo yue ji hou qie shu	1
+内括约肌重建术	nei kuo yue ji chong jian shu	1
+内支架植入术	nei zhi jia zhi ru shu	1
+内收肌切断术	nei shou ji qie duan shu	1
+内旋转隐斜	nei xuan zhuan yin xie	1
+内气囊反搏术	nei qi nang fan bo shu	1
+内淋巴减压术	nei lin ba jian ya shu	1
+内淋巴分流术	nei lin ba fen liu shu	1
+内淋巴囊减压术	nei lin ba nang jian ya shu	1
+内源性时钟	nei yuan xing shi zhong	1
+内照射放射病	nei zhao she fang she bing	1
+内特耳希普氏病	nei te er xi pu shi bing	1
+内生软骨瘤病	nei sheng ruan gu liu bing	1
+内痔伴并发症	nei zhi ban bing fa zheng	1
+内痔环切术	nei zhi huan qie shu	1
+内瘘穿刺针	nei lou chuan ci zhen	1
+内眦修补术	nei zi xiu bu shu	1
+内眦成形术	nei zi cheng xing shu	1
+内眦矫形术	nei zi jiao xing shu	1
+内眦肿物切除术	nei zi zhong wu qie chu shu	1
+内眦赘皮矫治术	nei zi zhui pi jiao zhi shu	1
+内眦距过宽	nei zi ju guo kuan	1
+内眼病冷凝术	nei yan bing leng ning shu	1
+内眼肌麻痹	nei yan ji ma bi	1
+内耳淋巴分流术	nei er lin ba fen liu shu	1
+内耳球囊切开术	nei er qiu nang qie kai shu	1
+内耳病损切除术	nei er bing sun qie chu shu	1
+内耳窗修补术	nei er chuang xiu bu shu	1
+内胚层体型	nei pei ceng ti xing	1
+内脏大神经	nei zang da shen jing	1
+内脏带状疱疹	nei zang dai zhuang pao zhen	1
+内脏幼虫移行症	nei zang you chong yi xing zheng	1
+内脏性癫痫	nei zang xing dian xian	1
+内脏神经切断术	nei zang shen jing qie duan shu	1
+内脏神经切除术	nei zang shen jing qie chu shu	1
+内踝韧带重建术	nei huai ren dai chong jian shu	1
+内部水蛭病	nei bu shui zhi bing	1
+内镜下肺减容术	nei jing xia fei jian rong shu	1
+内闭外脱证	nei bi wai tuo zheng	1
+内陷厥阴证	nei xian jue yin zheng	1
+内陷外脱证	nei xian wai tuo zheng	1
+冈上肌腱断裂	gang shang ji jian duan lie	1
+冈下肌腱下囊	gang xia ji jian xia nang	1
+冈李二氏试验	gang li er shi shi yan	1
+冈萨二氏复征	gang sa er shi fu zheng	1
+冈萨二氏杆菌	gang sa er shi gan jun	1
+冉雪峰医案	ran xue feng yi an	1
+再剖腹探查术	zai pou fu tan cha shu	1
+再植肢体切除术	zai zhi zhi ti qie chu shu	1
+再植肢体并发症	zai zhi zhi ti bing fa zheng	1
+再灌注疗法	zai guan zhu liao fa	1
+再生期脱发	zai sheng qi tuo fa	1
+冗余缩写综合征	rong yu suo xie zong he zheng	1
+冠内固位体	guan nei gu wei ti	1
+冠向复位瓣	guan xiang fu wei ban	1
+冠心病介入	guan xin bing jie ru	1
+冠状动脉成形术	guan zhuang dong mai cheng xing shu	1
+冠状动脉术	guan zhuang dong mai shu	1
+冠状动脉架桥术	guan zhuang dong mai jia qiao shu	1
+冠状动脉溶栓术	guan zhuang dong mai rong shuan shu	1
+冠状动脉炎	guan zhuang dong mai yan	1
+冠状动脉病	guan zhuang dong mai bing	1
+冠状动脉瘤	guan zhuang dong mai liu	1
+冠状动脉结扎术	guan zhuang dong mai jie za shu	1
+冠状动脉造影术	guan zhuang dong mai zao ying shu	1
+冠状病毒症	guan zhuang bing du zheng	1
+冠状窦电极	guan zhuang dou dian ji	1
+冠脉造影支架术	guan mai zao ying zhi jia shu	1
+冠腔分流术	guan qiang fen liu shu	1
+冬季型银屑病	dong ji xing yin xie bing	1
+冯吉尔氏病	feng ji er shi bing	1
+冯维勒布兰氏病	feng wei le bu lan shi bing	1
+冯雷克林豪森病	feng lei ke lin hao sen bing	1
+冲任不固证	chong ren bu gu zheng	1
+冲任失调证	chong ren shi tiao zheng	1
+冲任瘀阻证	chong ren yu zu zheng	1
+冲任虚衰证	chong ren xu shuai zheng	1
+冲击伤综合征	chong ji shang zong he zheng	1
+冲动购物症	chong dong gou wu zheng	1
+冷冻切片术	leng dong qie pian shu	1
+冷冻治疗器	leng dong zhi liao qi	1
+冷冻胎肝移植术	leng dong tai gan yi zhi shu	1
+冷冻超薄切片术	leng dong chao bao qie pian shu	1
+冷凝球蛋白血症	leng ning qiu dan bai xue zheng	1
+冷凝集素病	leng ning ji su bing	1
+冷凝集素综合征	leng ning ji su zong he zheng	1
+冷凝集试验	leng ning ji shi yan	1
+冷加压试验	leng jia ya shi yan	1
+冷心脏停搏	leng xin zang ting bo	1
+冷敏神经元	leng min shen jing yuan	1
+冷沉球蛋白	leng chen qiu dan bai	1
+冷溶血试验	leng rong xue shi yan	1
+冷热交替浴	leng re jiao ti yu	1
+冷空气过敏	leng kong qi guo min	1
+冷缺血时间	leng que xue shi jian	1
+冷超敏性皮肤病	leng chao min xing pi fu bing	1
+冻卵巢组织	dong luan chao zu zhi	1
+冻干人用狂犬病	dong gan ren yong kuang quan bing	1
+冻疮样狼疮	dong chuang yang lang chuang	1
+凉燥袭肺证	liang zao xi fei zheng	1
+凋亡诱导因子	diao wang you dao yin zi	1
+减数分裂期	jian shu fen lie qi	1
+减毒病原体	jian du bing yuan ti	1
+凝溶胶蛋白	ning rong jiao dan bai	1
+几内亚线虫病	ji nei ya xian chong bing	1
+凡大医治病	fan da yi zhi bing	1
+凯尔尼格征	kai er ni ge zheng	1
+凯弗二氏征	kai fu er shi zheng	1
+凯弗二氏环	kai fu er shi huan	1
+凯格尔练习	kai ge er lian xi	1
+凯梅二氏手术	kai mei er shi shou shu	1
+凯派二氏综合征	kai pai er shi zong he zheng	1
+凯穆二氏征	kai mu er shi zheng	1
+凹甲匙状甲	ao jia shi zhuang jia	1
+出凝血时间	chu ning xue shi jian	1
+出球小动脉	chu qiu xiao dong mai	1
+出血坏死性肠炎	chu xie huai si xing chang yan	1
+出血性内痔	chu xue xing nei zhi	1
+出血性外痔	chu xue xing wai zhi	1
+出血性外耳炎	chu xue xing wai er yan	1
+出血性紫癜	chu xue xing zi dian	1
+出血性结肠炎	chu xue xing jie chang yan	1
+出血性肠梗塞	chu xue xing chang geng se	1
+出血性胰腺炎	chu xue xing yi xian yan	1
+出血性胸膜炎	chu xue xing xiong mo yan	1
+出血性腹膜炎	chu xue xing fu mo yan	1
+出血性输卵管炎	chu xue xing shu luan guan yan	1
+出血性青光眼	chu xue xing qing guang yan	1
+出血性食管炎	chu xue xing shi guan yan	1
+出血热肾综合征	chu xie re shen zong he zheng	1
+分侧肺功能	fen ce fei gong neng	1
+分侧肺通气	fen ce fei tong qi	1
+分光摄影术	fen guang she ying shu	1
+分化群抗原	fen hua qun kang yuan	1
+分叉型肾盂	fen cha xing shen yu	1
+分娩后刮宫术	fen mian hou gua gong shu	1
+分娩和产褥期	fen mian he chan ru qi	1
+分娩期中败血症	fen mian qi zhong bai xue zheng	1
+分娩胎盘变性	fen mian tai pan bian xing	1
+分子束磁共振	fen zi shu ci gong zhen	1
+分期性手术	fen qi xing shou shu	1
+分期耳廓成形术	fen qi er kuo cheng xing shu	1
+分枝杆菌感染	fen zhi gan jun gan ran	1
+分枝杆菌溃疡	fen zhi gan jun kui yang	1
+分枝杆菌病	fen zhi gan jun bing	1
+分次肺活量	fen ci fei huo liang	1
+分泌不当综合征	fen mi bu dang zong he zheng	1
+分离性抽搐	fen li xing chou chu	1
+分离性木僵	fen li xing mu jiang	1
+分离性神游症	fen li xing shen you zheng	1
+分离性遗忘	fen li xing yi wang	1
+分离性骨软骨炎	fen li xing gu ruan gu yan	1
+分级运动试验	fen ji yun dong shi yan	1
+分节基因组	fen jie ji yin zu	1
+分裂型障碍	fen lie xing zhang ai	1
+分裂样人格	fen lie yang ren ge	1
+分裂样人格障碍	fen lie yang ren ge zhang ai	1
+分裂状头痛	fen lie zhuang tou tong	1
+切口疝修补术	qie kou shan xiu bu shu	1
+切口血肿清除术	qie kou xue zhong qing chu shu	1
+切片检查法	qie pian jian cha fa	1
+切端外展隙	qie duan wai zhan xi	1
+切端楔状隙	qie duan xie zhuang xi	1
+切迹状畸形	qie ji zhuang ji xing	1
+切除性清创术	qie chu xing qing chuang shu	1
+列杜二氏体	lie du er shi ti	1
+列科利小体	lie ke li xiao ti	1
+刘氏染色法	liu shi ran se fa	1
+创伤免疫学	chuang shang mian yi xue	1
+创伤后关节病	chuang shang hou guan jie bing	1
+创伤后压力症	chuang shang hou ya li zheng	1
+创伤后多关节病	chuang shang hou duo guan jie bing	1
+创伤后癫痫	chuang shang hou dian xian	1
+创伤后脑综合征	chuang shang hou nao zong he zheng	1
+创伤后骨萎缩	chuang shang hou gu wei suo	1
+创伤外科学	chuang shang wai ke xue	1
+创伤性关节炎病	chuang shang xing guan jie yan bing	1
+创伤性口炎	chuang shang xing kou yan	1
+创伤性失明	chuang shang xing shi ming	1
+创伤性指畸形	chuang shang xing zhi ji xing	1
+创伤性文身	chuang shang xing wen shen	1
+创伤性无尿症	chuang shang xing wu niao zheng	1
+创伤性根尖周炎	chuang shang xing gen jian zhou yan	1
+创伤性水肿	chuang shang xing shui zhong	1
+创伤性眼剜出术	chuang shang xing yan wan chu shu	1
+创伤性神经症	chuang shang xing shen jing zheng	1
+创伤性神经瘤	chuang shang xing shen jing liu	1
+创伤性精神病	chuang shang xing jing shen bing	1
+创伤性脊椎病	chuang shang xing ji zhui bing	1
+创伤性脑膜炎	chuang shang xing nao mo yan	1
+创伤性脑血肿	chuang shang xing nao xue zhong	1
+创伤性膈疝	chuang shang xing ge shan	1
+创伤性蝇蛆病	chuang shang xing ying qu bing	1
+创伤性血肿	chuang shang xing xue zhong	1
+创伤性面瘫	chuang shang xing mian tan	1
+创伤性食管炎	chuang shang xing shi guan yan	1
+创伤病理学	chuang shang bing li xue	1
+创伤细菌学	chuang shang xi jun xue	1
+创面切开减压术	chuang mian qie kai jian ya shu	1
+初级视皮层	chu ji shi pi ceng	1
+初级骨化中心	chu ji gu hua zhong xin	1
+利什曼原虫症	li shi man yuan chong zheng	1
+利什曼痢疾	li shi man li ji	1
+利利二氏综合征	li li er shi zong he zheng	1
+利哥菲德氏病	li ge fei de shi bing	1
+利塞二氏综合征	li sai er shi zong he zheng	1
+利德乐氏综合征	li de le shi zong he zheng	1
+利斯特菌病	li si te jun bing	1
+利斯特菌败血病	li si te jun bai xue bing	1
+利杜二氏体	li du er shi ti	1
+利氏病或综合征	li shi bing huo zong he zheng	1
+利特雷腺脓肿	li te lei xian nong zhong	1
+利盖二氏法	li gai er shi fa	1
+利罗二氏综合征	li luo er shi zong he zheng	1
+利范二氏综合征	li fan er shi zong he zheng	1
+利萨二氏病	li sa er shi bing	1
+利萨二氏综合征	li sa er shi zong he zheng	1
+利雅二氏综合征	li ya er shi zong he zheng	1
+别德尔综合征	bie de er zong he zheng	1
+别施二氏病	bie shi er shi bing	1
+别施二氏综合征	bie shi er shi zong he zheng	1
+别赫捷列夫氏病	bie he jie lie fu shi bing	1
+别门二氏征	bie men er shi zheng	1
+刺激分泌偶联	ci ji fen mi ou lian	1
+刺突糖蛋白	ci tu tang dan bai	1
+剂量反应线	ji liang fan ying xian	1
+前交通动脉	qian jiao tong dong mai	1
+前列泌尿栓	qian lie mi niao shuan	1
+前列腺体积	qian lie xian ti ji	1
+前列腺修补术	qian lie xian xiu bu shu	1
+前列腺冷冻术	qian lie xian leng dong shu	1
+前列腺原位癌	qian lie xian yuan wei ai	1
+前列腺小管	qian lie xian xiao guan	1
+前列腺提肌	qian lie xian ti ji	1
+前列腺梅毒	qian lie xian mei du	1
+前列腺梗阻	qian lie xian geng zu	1
+前列腺活检术	qian lie xian huo jian shu	1
+前列腺液溢	qian lie xian ye yi	1
+前列腺滴虫病	qian lie xian di chong bing	1
+前列腺疾患	qian lie xian ji huan	1
+前列腺精囊炎	qian lie xian jing nang yan	1
+前列腺素类	qian lie xian su lei	1
+前列腺缺如	qian lie xian que ru	1
+前列腺腺瘤	qian lie xian xian liu	1
+前列腺腺癌	qian lie xian xian ai	1
+前列腺膀胱炎	qian lie xian pang guang yan	1
+前列腺酰胺	qian lie xian xian an	1
+前囟测压计	qian xin ce ya ji	1
+前囟穿刺术	qian xin chuan ci shu	1
+前壶腹神经	qian hu fu shen jing	1
+前外侧开胸术	qian wai ce kai xiong shu	1
+前奔性癫痫	qian ben xing dian xian	1
+前孔成形术	qian kong cheng xing shu	1
+前室间静脉	qian shi jian jing mai	1
+前尿道吻合术	qian niao dao wen he shu	1
+前尿道瓣膜	qian niao dao ban mo	1
+前底段支气管	qian di duan zhi qi guan	1
+前庭内侧核	qian ting nei ce he	1
+前庭切除术	qian ting qie chu shu	1
+前庭外侧核	qian ting wai ce he	1
+前庭大腺切除术	qian ting da xian qie chu shu	1
+前庭大腺引流术	qian ting da xian yin liu shu	1
+前庭大腺炎	qian ting da xian yan	1
+前庭小脑束	qian ting xiao nao shu	1
+前庭性眩晕	qian ting xing xuan yun	1
+前庭成形术	qian ting cheng xing shu	1
+前庭水管静脉	qian ting shui guan jing mai	1
+前庭沟加深术	qian ting gou jia shen shu	1
+前庭沟扩展术	qian ting gou kuo zhan shu	1
+前庭病害切除术	qian ting bing hai qie chu shu	1
+前庭神经元炎	qian ting shen jing yuan yan	1
+前庭神经切断术	qian ting shen jing qie duan shu	1
+前庭神经原炎	qian ting shen jing yuan yan	1
+前庭神经核	qian ting shen jing he	1
+前庭神经脊束	qian ting shen jing ji shu	1
+前庭神经节	qian ting shen jing jie	1
+前庭窗小窝	qian ting chuang xiao wo	1
+前庭脊髓束	qian ting ji sui shu	1
+前庭链球菌	qian ting lian qiu jun	1
+前成红细胞	qian cheng hong xi bao	1
+前房冲洗术	qian fang chong xi shu	1
+前房导管术	qian fang dao guan shu	1
+前房异物取出术	qian fang yi wu qu chu shu	1
+前房成形术	qian fang cheng xing shu	1
+前房抽吸术	qian fang chou xi shu	1
+前房注气术	qian fang zhu qi shu	1
+前房穿刺术	qian fang chuan ci shu	1
+前房角切开术	qian fang jiao qie kai shu	1
+前房角后壁	qian fang jiao hou bi	1
+前房角异物	qian fang jiao yi wu	1
+前斜角肌切断术	qian xie jiao ji qie duan shu	1
+前斜角肌切除术	qian xie jiao ji qie chu shu	1
+前斜角肌松解术	qian xie jiao ji song jie shu	1
+前斜角肌综合征	qian xie jiao ji zong he zheng	1
+前极白内障	qian ji bai nei zhang	1
+前段支气管	qian duan zhi qi guan	1
+前牙反咬合	qian ya fan yao he	1
+前牙反牙合	qian ya fan ya he	1
+前牙拔除术	qian ya ba chu shu	1
+前牙暗间隙	qian ya an jian xi	1
+前牙根管桩	qian ya gen guan zhuang	1
+前牙美容修复术	qian ya mei rong xiu fu shu	1
+前牙覆盖大	qian ya fu gai da	1
+前磨牙拔除术	qian mo ya ba chu shu	1
+前纵隔恶性肿瘤	qian zong ge e xing zhong liu	1
+前纵隔良性肿瘤	qian zong ge liang xing zhong liu	1
+前肢截断术	qian zhi jie duan shu	1
+前胼胝体切除术	qian pian zhi ti qie chu shu	1
+前脑无裂畸形	qian nao wu lie ji xing	1
+前膜切除术	qian mo qie chu shu	1
+前膜半规管	qian mo ban gui guan	1
+前臂内侧缘	qian bi nei ce yuan	1
+前臂再植术	qian bi zai zhi shu	1
+前臂减张术	qian bi jian zhang shu	1
+前臂分叉术	qian bi fen cha shu	1
+前臂动静脉瘘术	qian bi dong jing mai lou shu	1
+前臂后皮神经	qian bi hou pi shen jing	1
+前臂外侧缘	qian bi wai ce yuan	1
+前臂屈肌上移术	qian bi qu ji shang yi shu	1
+前臂截断术	qian bi jie duan shu	1
+前臂截肢术	qian bi jie zhi shu	1
+前臂挤压伤	qian bi ji ya shang	1
+前臂旋后肌	qian bi xuan hou ji	1
+前臂正中静脉	qian bi zheng zhong jing mai	1
+前臂残端修整术	qian bi can duan xiu zheng shu	1
+前臂肌缝合术	qian bi ji feng he shu	1
+前臂肌腱切断术	qian bi ji jian qie duan shu	1
+前臂肌腱缝合术	qian bi ji jian feng he shu	1
+前臂裂伤伴感染	qian bi lie shang ban gan ran	1
+前臂骨夹板	qian bi gu jia ban	1
+前臂骨间膜	qian bi gu jian mo	1
+前葡萄膜炎	qian pu tao mo yan	1
+前蜕膜细胞	qian tui mo xi bao	1
+前诞功能检查	qian dan gong neng jian cha	1
+前足截断术	qian zu jie duan shu	1
+前距关节面	qian ju guan jie mian	1
+前跟关节面	qian gen guan jie mian	1
+前部眶骨膜炎	qian bu kuang gu mo yan	1
+前部睫状体炎	qian bu jie zhuang ti yan	1
+前部葡萄膜炎	qian bu pu tao mo yan	1
+前锯肌粗隆	qian ju ji cu long	1
+前额叶切断术	qian e ye qie duan shu	1
+前颞叶切除术	qian nie ye qie chu shu	1
+前骨半规管	qian gu ban gui guan	1
+前鼻孔填塞	qian bi kong tian se	1
+前鼻孔成形术	qian bi kong cheng xing shu	1
+前鼻镜检查	qian bi jing jian cha	1
+剑突切除术	jian tu qie chu shu	1
+剑突脐联体	jian tu qi lian ti	1
+剖宫取胎术	pou gong qu tai shu	1
+剖腰探查术	pou yao tan cha shu	1
+剖腹生产术	pou fu sheng chan shu	1
+剖腹腹腔引流术	pou fu fu qiang yin liu shu	1
+剥离性骨折	bo li xing gu zhe	1
+剥脱性唇炎	bao tuo xing chun yan	1
+剥脱性龈炎	bao tuo xing yin yan	1
+剩余组织瘤	sheng yu zu zhi liu	1
+副中肾管综合征	fu zhong shen guan zong he zheng	1
+副乳头切除术	fu ru tou qie chu shu	1
+副乳腺切除术	fu ru xian qie chu shu	1
+副乳腺恶性肿瘤	fu ru xian e xing zhong liu	1
+副乳腺腺病	fu ru xian xian bing	1
+副半奇静脉	fu ban qi jing mai	1
+副卵巢囊肿	fu luan chao nang zhong	1
+副左肾动脉	fu zuo shen dong mai	1
+副溶血孤菌肠炎	fu rong xue gu jun chang yan	1
+副猪嗜血杆菌病	fu zhu shi xue gan jun bing	1
+副球孢子菌病	fu qiu bao zi jun bing	1
+副甲状激素	fu jia zhuang ji su	1
+副睾恶性肿瘤	fu gao e xing zhong liu	1
+副神经吻合术	fu shen jing wen he shu	1
+副神经疾患	fu shen jing ji huan	1
+副粘病毒型	fu zhan bing du xing	1
+副耳切除术	fu er qie chu shu	1
+副耳摘除术	fu er zhai chu shu	1
+副肾切除术	fu shen qie chu shu	1
+副肿瘤天疱疮	fu zhong liu tian pao chuang	1
+副肿瘤综合征	fu zhong liu zong he zheng	1
+副脾切除术	fu pi qie chu shu	1
+副舟骨切除术	fu zhou gu qie chu shu	1
+副距骨切除术	fu ju gu qie chu shu	1
+副闭孔动脉	fu bi kong dong mai	1
+副闭孔神经	fu bi kong shen jing	1
+副面神经吻合术	fu mian shen jing wen he shu	1
+副鼻窦原位癌	fu bi dou yuan wei ai	1
+副鼻窦恶性肿瘤	fu bi dou e xing zhong liu	1
+副鼻窦良性肿瘤	fu bi dou liang xing zhong liu	1
+劈裂乳房瓣	pi lie ru fang ban	1
+劈裂牙治疗	pi lie ya zhi liao	1
+功能性低热	gong neng xing di re	1
+功能性遗尿症	gong neng xing yi niao zheng	1
+功能紊乱综合征	gong neng wen luan zong he zheng	1
+加压包扎法	jia ya bao za fa	1
+加压空心钉	jia ya kong xin ding	1
+加德纳综合征	jia de na zong he zheng	1
+加戴二氏综合征	jia dai er shi zong he zheng	1
+加氏综合征	jia shi zong he zheng	1
+加特纳管囊肿	jia te na guan nang zhong	1
+加穆二氏综合征	jia mu er shi zong he zheng	1
+加萨二氏病	jia sa er shi bing	1
+加迪二氏综合征	jia di er shi zong he zheng	1
+动力加压钢板	dong li jia ya gang ban	1
+动力性皱纹	dong li xing zhou wen	1
+动力性运动	dong li xing yun dong	1
+动力蛋白臂	dong li dan bai bi	1
+动力髁加压板	dong li ke jia ya ban	1
+动力髁螺钉	dong li ke luo ding	1
+动力髋螺钉	dong li kuan luo ding	1
+动态肺顺应性	dong tai fei shun ying xing	1
+动物人移植术	dong wu ren yi zhi shu	1
+动物生殖系统	dong wu sheng zhi xi tong	1
+动眼神经副核	dong yan shen jing fu he	1
+动眼神经危象	dong yan shen jing wei xiang	1
+动眼神经支	dong yan shen jing zhi	1
+动眼神经沟	dong yan shen jing gou	1
+动磁场疗法	dong ci chang liao fa	1
+动磁型电疗	dong ci xing dian liao	1
+动脉与静脉	dong mai yu jing mai	1
+动脉介入诊疗	dong mai jie ru zhen liao	1
+动脉内化疗	dong mai nei hua liao	1
+动脉内注射	dong mai nei zhu she	1
+动脉内膜切除术	dong mai nei mo qie chu shu	1
+动脉切开取栓术	dong mai qie kai qu shuan shu	1
+动脉切开探查术	dong mai qie kai tan cha shu	1
+动脉剥脱术	dong mai bao tuo shu	1
+动脉加压注射	dong mai jia ya zhu she	1
+动脉动脉反搏	dong mai dong mai fan bo	1
+动脉压监测	dong mai ya jian ce	1
+动脉周围丛	dong mai zhou wei cong	1
+动脉圆锥支	dong mai yuan zhui zhi	1
+动脉导管扩张术	dong mai dao guan kuo zhang shu	1
+动脉导管栓塞术	dong mai dao guan shuan se shu	1
+动脉导管结扎术	dong mai dao guan jie za shu	1
+动脉导管闭合术	dong mai dao guan bi he shu	1
+动脉性充血	dong mai xing chong xue	1
+动脉性蜘蛛痣	dong mai xing zhi zhu zhi	1
+动脉支架置入术	dong mai zhi jia zhi ru shu	1
+动脉旁路术	dong mai pang lu shu	1
+动脉灌注管路	dong mai guan zhu guan lu	1
+动脉球囊扩张术	dong mai qiu nang kuo zhang shu	1
+动脉瘤切开术	dong mai liu qie kai shu	1
+动脉瘤切除术	dong mai liu qie chu shu	1
+动脉瘤夹闭术	dong mai liu jia bi shu	1
+动脉瘤成形术	dong mai liu cheng xing shu	1
+动脉瘤结扎术	dong mai liu jie za shu	1
+动脉瘤缝闭术	dong mai liu feng bi shu	1
+动脉硬化性肾炎	dong mai ying hua xing shen yan	1
+动脉硬化性肾病	dong mai ying hua xing shen bing	1
+动脉硬化级	dong mai ying hua ji	1
+动脉穿刺置管术	dong mai chuan ci zhi guan shu	1
+动脉管路滤器	dong mai guan lu lv qi	1
+动脉粥样斑	dong mai zhou yang ban	1
+动脉粥样硬化症	dong mai zhou yang ying hua zheng	1
+动脉粥状硬化	dong mai zhou zhuang ying hua	1
+动脉胆道瘘	dong mai dan dao lou	1
+动脉血栓切除术	dong mai xue shuan qie chu shu	1
+动脉血管长鞘	dong mai xue guan chang qiao	1
+动脉血管鞘管	dong mai xue guan qiao guan	1
+动脉调转术术	dong mai diao zhuan shu shu	1
+动脉贮血室	dong mai zhu xue shi	1
+动脉转位术	dong mai zhuan wei shu	1
+动脉转流术	dong mai zhuan liu shu	1
+动脉闭塞性疾病	dong mai bi se xing ji bing	1
+动脉阻塞性疾病	dong mai zu se xing ji bing	1
+动静脉分流术	dong jing mai fen liu shu	1
+动静脉吻合	dong jing mai wen he	1
+动静脉吻合症	dong jing mai wen he zheng	1
+动静脉外瘘术	dong jing mai wai lou shu	1
+动静脉留置针	dong jing mai liu zhi zhen	1
+动静脉瘘切除术	dong jing mai lou qie chu shu	1
+动静脉移植术	dong jing mai yi zhi shu	1
+动静脉穿刺针	dong jing mai chuan ci zhen	1
+动静脉血氧合	dong jing mai xue yang he	1
+动静脉造影术	dong jing mai zao ying shu	1
+努克管囊肿	nu ke guan nang zhong	1
+努南综合征	nu nan zong he zheng	1
+劳伤心脾证	lao shang xin pi zheng	1
+劳伤筋脉证	lao shang jin mai zheng	1
+劳塞二氏综合征	lao sai er shi zong he zheng	1
+劳比二氏综合征	lao bi er shi zong he zheng	1
+劳穆二氏综合征	lao mu er shi zong he zheng	1
+劳索二氏综合征	lao suo er shi zong he zheng	1
+劳蒙皮综合征	lao meng pi zong he zheng	1
+劳赛二氏综合征	lao sai er shi zong he zheng	1
+劳里症候群	lao li zheng hou qun	1
+劳鲁范三氏征	lao lu fan san shi zheng	1
+勃安脐带牵引术	bo an qi dai qian yin shu	1
+勒夫勒心内膜炎	le fu le xin nei mo yan	1
+勒夫勒氏综合征	le fu le shi zong he zheng	1
+勒奥二氏综合征	le ao er shi zong he zheng	1
+勒普二氏征	le pu er shi zheng	1
+勒比二氏综合征	le bi er shi zong he zheng	1
+勒福型截骨术	le fu xing jie gu shu	1
+勒福型骨折	le fu xing gu zhe	1
+勒福特型截骨术	le fu te xing jie gu shu	1
+勒菲弗综合征	le fei fu zong he zheng	1
+勒诺二氏手术	le nuo er shi shou shu	1
+勒赛综合征	le sai zong he zheng	1
+勒里什氏综合征	le li shi shi zong he zheng	1
+包皮环割手术	bao pi huan ge shou shu	1
+包皮背侧切开术	bao pi bei ce qie kai shu	1
+包膜下肾切除术	bao mo xia shen qie chu shu	1
+包膜蛋白质	bao mo dan bai zhi	1
+包虫病棘球蚴病	bao chong bing ji qiu you bing	1
+包裹性胸膜炎	bao guo xing xiong mo yan	1
+匐行性溃疡	fu xing xing kui yang	1
+匐行性皮炎	fu xing xing pi yan	1
+匐行性脱发	fu xing xing tuo fa	1
+匐行蝇蛆病	fu xing ying qu bing	1
+化妆品皮肤病	hua zhuang pin pi fu bing	1
+化学剥脱除皱术	hua xue bao tuo chu zhou shu	1
+化学性多神经病	hua xue xing duo shen jing bing	1
+化学性糖尿病	hua xue xing tang niao bing	1
+化学性肺水肿	hua xue xing fei shui zhong	1
+化学性胸浆膜炎	hua xue xing xiong jiang mo yan	1
+化学性脑膜炎	hua xue xing nao mo yan	1
+化学性腹膜炎	hua xue xing fu mo yan	1
+化学性膀胱炎	hua xue xing pang guang yan	1
+化学性阉割	hua xue xing yan ge	1
+化学性食管炎	hua xue xing shi guan yan	1
+化学换肤术	hua xue huan fu shu	1
+化纤接触性皮炎	hua xian jie chu xing pi yan	1
+化脓性上巩膜炎	hua nong xing shang gong mo yan	1
+化脓性上颌窦炎	hua nong xing shang he dou yan	1
+化脓性前列腺炎	hua nong xing qian lie xian yan	1
+化脓性根尖周炎	hua nong xing gen jian zhou yan	1
+化脓性淋巴结炎	hua nong xing lin ba jie yan	1
+化脓性甲状腺炎	hua nong xing jia zhuang xian yan	1
+化脓性肌炎	hua nong xing ji yan	1
+化脓性胆总管炎	hua nong xing dan zong guan yan	1
+化脓性输卵管炎	hua nong xing shu luan guan yan	1
+化脓性门静脉炎	hua nong xing men jing mai yan	1
+匹克威克综合征	pi ke wei ke zong he zheng	1
+区域性脑血流	qu yu xing nao xue liu	1
+区相关抗原	qu xiang guan kang yuan	1
+医原性垂体障碍	yi yuan xing chui ti zhang ai	1
+医源性多毛症	yi yuan xing duo mao zheng	1
+医源性毛增多症	yi yuan xing mao zeng duo zheng	1
+医源性气胸	yi yuan xing qi xiong	1
+医源性疾病	yi yuan xing ji bing	1
+医源性糖尿病	yi yuan xing tang niao bing	1
+医源性阳萎	yi yuan xing yang wei	1
+医院获得性肺炎	yi yuan huo de xing fei yan	1
+十二指肠周炎	shi er zhi chang zhou yan	1
+十二指肠支	shi er zhi chang zhi	1
+十二指肠球炎	shi er zhi chang qiu yan	1
+十二指肠疾病	shi er zhi chang ji bing	1
+十二指肠肿瘤	shi er zhi chang zhong liu	1
+十二指肠腺	shi er zhi chang xian	1
+十二指肠郁滞症	shi er zhi chang yu zhi zheng	1
+十字绷带法	shi zi beng dai fa	1
+十项尿试纸	shi xiang niao shi zhi	1
+升主动脉造影	sheng zhu dong mai zao ying	1
+升结肠恶性肿瘤	sheng jie chang e xing zhong liu	1
+升结肠系膜	sheng jie chang xi mo	1
+升结肠良性肿瘤	sheng jie chang liang xing zhong liu	1
+升结肠造口术	sheng jie chang zao kou shu	1
+升结肠造瘘术	sheng jie chang zao lou shu	1
+午饭同伴综合征	wu fan tong ban zong he zheng	1
+半乳糖耐量	ban ru tang nai liang	1
+半乳糖胺酶	ban ru tang an mei	1
+半产下血不止	ban chan xia xue bu zhi	1
+半产恶露不下	ban chan e lu bu xia	1
+半关节成形术	ban guan jie cheng xing shu	1
+半固定齿桥	ban gu ding chi qiao	1
+半床落月蛩声病	ban chuang luo yue qiong sheng bing	1
+半暴露疗法	ban bao lu liao fa	1
+半月扳切除术	ban yue ban qie chu shu	1
+半月板切除术	ban yue ban qie chu shu	1
+半月板正中	ban yue ban zheng zhong	1
+半月板疾患	ban yue ban ji huan	1
+半月瓣小结	ban yue ban xiao jie	1
+半月瓣弧缘	ban yue ban hu yuan	1
+半桥粒内斑块	ban qiao li nei ban kuai	1
+半椎体切除术	ban zhui ti qie chu shu	1
+半牙切除术	ban ya qie chu shu	1
+半球后注射	ban qiu hou zhu she	1
+半球形视野计	ban qiu xing shi ye ji	1
+半结肠切除术	ban jie chang qie chu shu	1
+半肝切除术	ban gan qie chu shu	1
+半胱天冬酶	ban guang tian dong mei	1
+半腱肌代跟腱术	ban jian ji dai gen jian shu	1
+半致死剂量	ban zhi si ji liang	1
+半致死基因	ban zhi si ji yin	1
+半舌切除术	ban she qie chu shu	1
+半表半里证	ban biao ban li zheng	1
+半规管填塞术	ban gui guan tian se shu	1
+半规管轻瘫	ban gui guan qing tan	1
+半身不遂痧	ban shen bu sui sha	1
+半透明虹膜	ban tou ming hong mo	1
+半骨盆假体	ban gu pen jia ti	1
+半骨盆切除术	ban gu pen qie chu shu	1
+半髋单动头	ban kuan dan dong tou	1
+半髋双动头	ban kuan shuang dong tou	1
+半鼻再造术	ban bi zai zao shu	1
+华佛氏综合征	hua fo shi zong he zheng	1
+华弗二氏综合征	hua fu er shi zong he zheng	1
+华弗综合征	hua fu zong he zheng	1
+华翁二氏综合征	hua weng er shi zong he zheng	1
+协同癌形成	xie tong ai xing cheng	1
+单乳糖酶缺乏症	dan ru tang mei que fa zheng	1
+单人舱治疗	dan ren cang zhi liao	1
+单侧乳腺根治术	dan ce ru xian gen zhi shu	1
+单侧卵巢切除术	dan ce luan chao qie chu shu	1
+单侧外阴切除术	dan ce wai yin qie chu shu	1
+单侧睾丸切除术	dan ce gao wan qie chu shu	1
+单侧硬腭裂	dan ce ying e lie	1
+单侧股疝修补术	dan ce gu shan xiu bu shu	1
+单侧肥大畸形	dan ce fei da ji xing	1
+单侧肺移植术	dan ce fei yi zhi shu	1
+单侧肾切除术	dan ce shen qie chu shu	1
+单侧膈肌瘫痪	dan ce ge ji tan huan	1
+单侧膝关节病	dan ce xi guan jie bing	1
+单侧软腭裂	dan ce ruan e lie	1
+单侧透明肺	dan ce tou ming fei	1
+单侧附件切除术	dan ce fu jian qie chu shu	1
+单侧隐睾切除术	dan ce yin gao qie chu shu	1
+单侧面萎缩	dan ce mian wei suo	1
+单侧髋关节病	dan ce kuan guan jie bing	1
+单克隆球蛋白病	dan ke long qiu dan bai bing	1
+单卵双胎活婴	dan luan shuang tai huo ying	1
+单向扩散试验	dan xiang kuo san shi yan	1
+单形性腺瘤	dan xing xing xian liu	1
+单心室分隔术	dan xin shi fen ge shu	1
+单极左室电极	dan ji zuo shi dian ji	1
+单极心房导线	dan ji xin fang dao xian	1
+单极心房电极	dan ji xin fang dian ji	1
+单极电灼术	dan ji dian zhuo shu	1
+单极神经元	dan ji shen jing yuan	1
+单极股骨头	dan ji gu gu tou	1
+单核巨噬细胞	dan he ju shi xi bao	1
+单眼固定综合征	dan yan gu ding zong he zheng	1
+单眼性斜视	dan yan xing xie shi	1
+单眼遮盖法	dan yan zhe gai fa	1
+单纤维肌电图	dan xian wei ji dian tu	1
+单纯乳房切除术	dan chun ru fang qie chu shu	1
+单纯乳突凿开术	dan chun ru tu zao kai shu	1
+单纯型腺性唇炎	dan chun xing xian xing chun yan	1
+单纯庖疹病毒	dan chun pao zhen bing du	1
+单纯性疱疹感染	dan chun xing pao zhen gan ran	1
+单纯性紫癜	dan chun xing zi dian	1
+单纯性肾变病	dan chun xing shen bian bing	1
+单纯性苔癣	dan chun xing tai xuan	1
+单纯性雀斑痣	dan chun xing que ban zhi	1
+单纯性鱼鳞病	dan chun xing yu lin bing	1
+单纯甲状腺肿	dan chun jia zhuang xian zhong	1
+单纯疱疹性脑炎	dan chun pao zhen xing nao yan	1
+单纯远视散光	dan chun yuan shi san guang	1
+单绒毛膜双胎	dan rong mao mo shuang tai	1
+单肢骨膜炎	dan zhi gu mo yan	1
+单胎顺产接生	dan tai shun chan jie sheng	1
+单胺神经递质	dan an shen jing di zhi	1
+单胺释放剂	dan an shi fang ji	1
+单脏器超检查	dan zang qi chao jian cha	1
+单腔取卵针	dan qiang qu luan zhen	1
+单腔导尿管	dan qiang dao niao guan	1
+单输卵管结扎术	dan shu luan guan jie za shu	1
+单项补体测定	dan xiang bu ti ce ding	1
+单髁置换型	dan ke zhi huan xing	1
+博别二氏综合征	bo bie er shi zong he zheng	1
+博哈二氏综合征	bo ha er shi zong he zheng	1
+博塞二氏综合征	bo sai er shi zong he zheng	1
+博尼耶综合征	bo ni ye zong he zheng	1
+博巴二氏综合征	bo ba er shi zong he zheng	1
+博本二氏法	bo ben er shi fa	1
+博杜二氏杆菌	bo du er shi gan jun	1
+博让二氏反应	bo rang er shi fan ying	1
+博让二氏技术	bo rang er shi ji shu	1
+博霍纳综合征	bo huo na zong he zheng	1
+卡他性炎症	ka ta xing yan zheng	1
+卡他性角膜炎	ka ta xing jiao mo yan	1
+卡佩二氏病	ka pei er shi bing	1
+卡克二氏综合征	ka ke er shi zong he zheng	1
+卡别二氏层	ka bie er shi ceng	1
+卡别二氏纹	ka bie er shi wen	1
+卡吉二氏法	ka ji er shi fa	1
+卡塔格内三联征	ka ta ge nei san lian zheng	1
+卡塔格内综合征	ka ta ge nei zong he zheng	1
+卡塔格纳三联征	ka ta ge na san lian zheng	1
+卡塞二氏综合征	ka sai er shi zong he zheng	1
+卡它性龈炎	ka ta xing yin yan	1
+卡富二氏桥	ka fu er shi qiao	1
+卡尔庞捷环	ka er pang jie huan	1
+卡尔曼氏综合征	ka er man shi zong he zheng	1
+卡巴苏病毒	ka ba su bing du	1
+卡恩二氏病	ka en er shi bing	1
+卡恩二氏综合征	ka en er shi zong he zheng	1
+卡斯尔曼症	ka si er man zheng	1
+卡斯钦贝克病	ka si qin bei ke bing	1
+卡普兰综合征	ka pu lan zong he zheng	1
+卡林二氏泵	ka lin er shi beng	1
+卡梅二氏综合征	ka mei er shi zong he zheng	1
+卡梅综合征	ka mei zong he zheng	1
+卡森二氏手术	ka sen er shi shou shu	1
+卡氏肺囊虫肺炎	ka shi fei nang chong fei yan	1
+卡波二氏综合征	ka bo er shi zong he zheng	1
+卡波济肉瘤	ka bo ji rou liu	1
+卡泽内夫氏病	ka ze nei fu shi bing	1
+卡爱二氏瓣	ka ai er shi ban	1
+卡皮斯三氏病	ka pi si san shi bing	1
+卡索尼试验	ka suo ni shi yan	1
+卡范贝三氏病	ka fan bei san shi bing	1
+卡西二氏综合征	ka xi er shi zong he zheng	1
+卡贝二氏病	ka bei er shi bing	1
+卡贝二氏综合征	ka bei er shi zong he zheng	1
+卡迪二氏病	ka di er shi bing	1
+卡道二氏法	ka dao er shi fa	1
+卡里二氏病	ka li er shi bing	1
+卡雷佩三氏病	ka lei pei san shi bing	1
+卡马二氏综合征	ka ma er shi zong he zheng	1
+卡马综合征	ka ma zong he zheng	1
+卡鲍二氏病	ka bao er shi bing	1
+卢伽雷氏症	lu ga lei shi zheng	1
+卢山铃木综合征	lu shan ling mu zong he zheng	1
+卫气同病证	wei qi tong bing zheng	1
+卫营同病证	wei ying tong bing zheng	1
+印地安纳热	yin di an na re	1
+卵园孔修补术	luan yuan kong xiu bu shu	1
+卵圆孔闭合术	luan yuan kong bi he shu	1
+卵圆孔静脉丛	luan yuan kong jing mai cong	1
+卵圆窗耳硬化症	luan yuan chuang er ying hua zheng	1
+卵圆窝开窗术	luan yuan wo kai chuang shu	1
+卵子不植入	luan zi bu zhi ru	1
+卵巢再植入	luan chao zai zhi ru	1
+卵巢冠囊肿	luan chao guan nang zhong	1
+卵巢冠恶性肿瘤	luan chao guan e xing zhong liu	1
+卵巢冠纵管	luan chao guan zong guan	1
+卵巢冠良性肿瘤	luan chao guan liang xing zhong liu	1
+卵巢切开探查术	luan chao qie kai tan cha shu	1
+卵巢切开活检术	luan chao qie kai huo jian shu	1
+卵巢剖探术	luan chao pou tan shu	1
+卵巢剖视术	luan chao pou shi shu	1
+卵巢动静脉损伤	luan chao dong jing mai sun shang	1
+卵巢单纯缝合术	luan chao dan chun feng he shu	1
+卵巢去神经术	luan chao qu shen jing shu	1
+卵巢同种移植术	luan chao tong zhong yi zhi shu	1
+卵巢囊肿切除术	luan chao nang zhong qie chu shu	1
+卵巢囊肿剥除术	luan chao nang zhong bao chu shu	1
+卵巢囊肿破裂术	luan chao nang zhong po lie shu	1
+卵巢妊娠清除术	luan chao ren shen qing chu shu	1
+卵巢子宫索	luan chao zi gong suo	1
+卵巢局部切除术	luan chao ju bu qie chu shu	1
+卵巢性侏儒	luan chao xing zhu ru	1
+卵巢性闭经	luan chao xing bi jing	1
+卵巢扭转松解术	luan chao niu zhuan song jie shu	1
+卵巢抽吸术	luan chao chou xi shu	1
+卵巢抽吸活检术	luan chao chou xi huo jian shu	1
+卵巢旁囊肿	luan chao pang nang zhong	1
+卵巢楔形切除术	luan chao xie xing qie chu shu	1
+卵巢楔状切除术	luan chao xie zhuang qie chu shu	1
+卵巢活检术	luan chao huo jian shu	1
+卵巢潴留囊肿	luan chao zhu liu nang zhong	1
+卵巢病损切除术	luan chao bing sun qie chu shu	1
+卵巢癌探查术	luan chao ai tan cha shu	1
+卵巢癌根治术	luan chao ai gen zhi shu	1
+卵巢移位术	luan chao yi wei shu	1
+卵巢移植术	luan chao yi zhi shu	1
+卵巢穿刺抽液术	luan chao chuan ci chou ye shu	1
+卵巢粘连松解术	luan chao zhan lian song jie shu	1
+卵巢系膜缘	luan chao xi mo yuan	1
+卵巢结节切除术	luan chao jie jie qie chu shu	1
+卵巢肿瘤切除术	luan chao zhong liu qie chu shu	1
+卵巢透明细胞癌	luan chao tou ming xi bao ai	1
+卵巢部分切除术	luan chao bu fen qie chu shu	1
+卵巢门细胞瘤	luan chao men xi bao liu	1
+卵巢静脉综合征	luan chao jing mai zong he zheng	1
+卵巢黄体切除术	luan chao huang ti qie chu shu	1
+卵巢黄体血肿	luan chao huang ti xue zhong	1
+卵泡细胞瘤	luan pao xi bao liu	1
+卵泡黄素化	luan pao huang su hua	1
+卵管妊娠刮除术	luan guan ren shen gua chu shu	1
+卵管绝育术	luan guan jue yu shu	1
+卵黄管切除	luan huang guan qie chu	1
+卵黄管切除术	luan huang guan qie chu shu	1
+卵黄管囊肿	luan huang guan nang zhong	1
+卵黄管未闭	luan huang guan wei bi	1
+卷发耳聋综合征	juan fa er long zong he zheng	1
+厄尔布麻痹	e er bu ma bi	1
+厄谢尔赛尼尔病	e xie er sai ni er bing	1
+压凹性水肿	ya ao xing shui zhong	1
+压力性脂膜炎	ya li xing zhi mo yan	1
+压痛点糜烂	ya tong dian mi lan	1
+压缩空气管	ya suo kong qi guan	1
+压缩空气管网	ya suo kong qi guan wang	1
+压迫性神经病	ya po xing shen jing bing	1
+压迫性萎缩	ya po xing wei suo	1
+压迫绷带法	ya po beng dai fa	1
+厌氧菌性肺炎	yan yang jun xing fei yan	1
+厌氧菌性败血病	yan yang jun xing bai xue bing	1
+原位肝移植	yuan wei gan yi zhi	1
+原位黑色素瘤	yuan wei hei se su liu	1
+原发复合征	yuan fa fu he zheng	1
+原发性关节病	yuan fa xing guan jie bing	1
+原发性巨舌	yuan fa xing ju she	1
+原发性无乳	yuan fa xing wu ru	1
+原发性汗腺癌	yuan fa xing han xian ai	1
+原发性痛风	yuan fa xing tong feng	1
+原因不明心脏病	yuan yin bu ming xin zang bing	1
+原基性侏儒	yuan ji xing zhu ru	1
+原始血细胞	yuan shi xue xi bao	1
+原植物鉴定	yuan zhi wu jian ding	1
+原淋巴细胞	yuan lin ba xi bao	1
+原生动物性疾病	yuan sheng dong wu xing ji bing	1
+原络配穴法	yuan luo pei xue fa	1
+原肌凝蛋白	yuan ji ning dan bai	1
+原肠胚形成	yuan chang pei xing cheng	1
+原致癌基因	yuan zhi ai ji yin	1
+厥阴下利证	jue yin xia li zheng	1
+厥阴呕哕证	jue yin ou hui zheng	1
+厥阴寒格证	jue yin han ge zheng	1
+去上皮皮瓣	qu shang pi pi ban	1
+去同步化波	qu tong bu hua bo	1
+去大脑僵直	qu da nao jiang zhi	1
+去大脑状态	qu da nao zhuang tai	1
+去皮层僵直	qu pi ceng jiang zhi	1
+去眼袋手术	qu yan dai shou shu	1
+去骨板减压术	qu gu ban jian ya shu	1
+参蛇花痔疮	can she hua zhi chuang	1
+双主动脉弓	shuang zhu dong mai gong	1
+双侧乳腺根治术	shuang ce ru xian gen zhi shu	1
+双侧卵巢切除术	shuang ce luan chao qie chu shu	1
+双侧外阴切除术	shuang ce wai yin qie chu shu	1
+双侧睾丸切除术	shuang ce gao wan qie chu shu	1
+双侧睾丸复位术	shuang ce gao wan fu wei shu	1
+双侧硬腭裂	shuang ce ying e lie	1
+双侧股疝修补术	shuang ce gu shan xiu bu shu	1
+双侧肺移植术	shuang ce fei yi zhi shu	1
+双侧肾切除术	shuang ce shen qie chu shu	1
+双侧肾缺如	shuang ce shen que ru	1
+双侧膝关节病	shuang ce xi guan jie bing	1
+双侧软腭裂	shuang ce ruan e lie	1
+双侧附件切除术	shuang ce fu jian qie chu shu	1
+双侧髋关节病	shuang ce kuan guan jie bing	1
+双入口心室	shuang ru kou xin shi	1
+双分子脂膜	shuang fen zi zhi mo	1
+双动股骨头	shuang dong gu gu tou	1
+双口吸虫症	shuang kou xi chong zheng	1
+双子宫畸形	shuang zi gong ji xing	1
+双导丝球囊	shuang dao si qiu nang	1
+双手托颌法	shuang shou tuo he fa	1
+双杆菌结膜炎	shuang gan jun jie mo yan	1
+双极半髋帽	shuang ji ban kuan mao	1
+双极半髋杯	shuang ji ban kuan bei	1
+双极半髋臼	shuang ji ban kuan jiu	1
+双极性疾患	shuang ji xing ji huan	1
+双极电凝器	shuang ji dian ning qi	1
+双极电灼术	shuang ji dian zhuo shu	1
+双极神经元	shuang ji shen jing yuan	1
+双极股骨头	shuang ji gu gu tou	1
+双球菌性脑膜炎	shuang qiu jun xing nao mo yan	1
+双瓣置换术	shuang ban zhi huan shu	1
+双瓣膜置换术	shuang ban mo zhi huan shu	1
+双相型障碍	shuang xiang xing zhang ai	1
+双相情绪障碍症	shuang xiang qing xu zhang ai zheng	1
+双眼绷带法	shuang yan beng dai fa	1
+双管结肠造口术	shuang guan jie chang zao kou shu	1
+双耳垂瘢痕	shuang er chui ban hen	1
+双肺叶切除术	shuang fei ye qie chu shu	1
+双胆囊畸形	shuang dan nang ji xing	1
+双胎儿妊娠	shuang tai er ren shen	1
+双腔取卵针	shuang qiang qu luan zhen	1
+双腔右心室	shuang qiang you xin shi	1
+双菱形皮瓣	shuang ling xing pi ban	1
+双虾标风湿	shuang xia biao feng shi	1
+双蛋白血症	shuang dan bai xue zheng	1
+双行睫矫正术	shuang hang jie jiao zheng shu	1
+双辛鼻窦炎	shuang xin bi dou yan	1
+双重异装症	shuang chong yi zhuang zheng	1
+双阴茎畸形	shuang yin jing ji xing	1
+双颌截骨术	shuang he jie gu shu	1
+双额减压术	shuang e jian ya shu	1
+双髁状关节	shuang ke zhuang guan jie	1
+双鼻侧偏盲	shuang bi ce pian mang	1
+反典型抑郁症	fan dian xing yi yu zheng	1
+反刍症候群	fan chu zheng hou qun	1
+反刍综合征	fan chu zong he zheng	1
+反向蚀斑试验	fan xiang shi ban shi yan	1
+反复腹痛综合征	fan fu fu tong zong he zheng	1
+反密码子臂	fan mi ma zi bi	1
+反射性抑制	fan she xing yi zhi	1
+反射性膈痉挛	fan she xing ge jing luan	1
+反射描记器	fan she miao ji qi	1
+反应性关节病	fan ying xing guan jie bing	1
+反应性淋巴结炎	fan ying xing lin ba jie yan	1
+反应性脑膜炎	fan ying xing nao mo yan	1
+反应性角膜炎	fan ying xing jiao mo yan	1
+反流性咽喉炎	fan liu xing yan hou yan	1
+反流性肾病	fan liu xing shen bing	1
+反胃和反刍	fan wei he fan chu	1
+反象型青光眼	fan xiang xing qing guang yan	1
+发作无时疟	fa zuo wu shi nve	1
+发烧性抽搐	fa shao xing chou chu	1
+发热不止者	fa re bu zhi zhe	1
+发热伴有强直	fa re ban you qiang zhi	1
+发热色和者	fa re se he zhe	1
+发热身汗者	fa re shen han zhe	1
+发疹性黄瘤	fa zhen xing huang liu	1
+发疹性黑子病	fa zhen xing hei zi bing	1
+发育性失认症	fa yu xing shi ren zheng	1
+发育性失语	fa yu xing shi yu	1
+发育迟缓综合征	fa yu chi huan zong he zheng	1
+发育迟缓者	fa yu chi huan zhe	1
+发脑综合征	fa nao zong he zheng	1
+发部皮脂溢	fa bu pi zhi yi	1
+发霉干草病	fa mei gan cao bing	1
+发音钮置入术	fa yin niu zhi ru shu	1
+取出内固定器术	qu chu nei gu ding qi shu	1
+取结膜结石	qu jie mo jie shi	1
+取血栓导管	qu xie shuan dao guan	1
+受体复合物	shou ti fu he wu	1
+受体调节剂	shou ti tiao jie ji	1
+受体过敏综合征	shou ti guo min zong he zheng	1
+受体阻断剂	shou ti zu duan ji	1
+受者预处理	shou zhe yu chu li	1
+受虐配偶综合征	shou nve pei ou zong he zheng	1
+变声期假声	bian sheng qi jia sheng	1
+变应性中耳炎	bian ying xing zhong er yan	1
+变应性亚败血症	bian ying xing ya bai xue zheng	1
+变应性关节炎	bian ying xing guan jie yan	1
+变应性前列腺病	bian ying xing qian lie xian bing	1
+变应性紫癜	bian ying xing zi dian	1
+变应性结膜炎	bian ying xing jie mo yan	1
+变应性肉芽肿病	bian ying xing rou ya zhong bing	1
+变应性肺泡炎	bian ying xing fei pao yan	1
+变应性脉管炎	bian ying xing mai guan yan	1
+变应性膀胱炎	bian ying xing pang guang yan	1
+变应性荨麻疹	bian ying xing xun ma zhen	1
+变应性药疹	bian ying xing yao zhen	1
+变异性卟啉症	bian yi xing bu lin zheng	1
+变形序列征	bian xing xu lie zheng	1
+变形性背部病	bian xing xing bei bu bing	1
+变形性脊柱炎	bian xing xing ji zhu yan	1
+变形杆菌性肠炎	bian xing gan jun xing chang yan	1
+变形杆菌性肺炎	bian xing gan jun xing fei yan	1
+变态反应加重	bian tai fan ying jia zhong	1
+变态反应性脑炎	bian tai fan ying xing nao yan	1
+变态反应性鼻炎	bian tai fan ying xing bi yan	1
+变性性近视	bian xing xing jin shi	1
+变性蛋白质	bian xing dan bai zhi	1
+变狼妄想症	bian lang wang xiang zheng	1
+变色性皮癣	bian se xing pi xuan	1
+口下颌耳综合征	kou xia he er zong he zheng	1
+口内描记器	kou nei miao ji qi	1
+口前庭恶性肿瘤	kou qian ting e xing zhong liu	1
+口变形矫形术	kou bian xing jiao xing shu	1
+口变形矫治术	kou bian xing jiao zhi shu	1
+口吃拙手综合征	kou chi zhuo shou zong he zheng	1
+口后天畸形	kou hou tian ji xing	1
+口和咽烧伤	kou he yan shao shang	1
+口咽恶性肿瘤	kou yan e xing zhong liu	1
+口咽通气管	kou yan tong qi guan	1
+口唇无紫绀	kou chun wu zi gan	1
+口对鼻呼气	kou dui bi hu qi	1
+口干不欲饮	kou gan bu yu yin	1
+口底恶性肿瘤	kou di e xing zhong liu	1
+口底病损切除术	kou di bing sun qie chu shu	1
+口底肿块切除术	kou di zhong kuai qie chu shu	1
+口底良性肿瘤	kou di liang xing zhong liu	1
+口恶性肿瘤	kou e xing zhong liu	1
+口炎性腹泻	kou yan xing fu xie	1
+口疮性口炎	kou chuang xing kou yan	1
+口疮性咽峡炎	kou chuang xing yan xia yan	1
+口眼颜面裂	kou yan yan mian lie	1
+口罩依懒症	kou zhao yi lan zheng	1
+口腔内活检术	kou qiang nei huo jian shu	1
+口腔内脓肿	kou qiang nei nong zhong	1
+口腔创伤手术	kou qiang chuang shang shou shu	1
+口腔前庭成形术	kou qiang qian ting cheng xing shu	1
+口腔包块切除术	kou qiang bao kuai qie chu shu	1
+口腔厚上症	kou qiang hou shang zheng	1
+口腔囊肿摘除术	kou qiang nang zhong zhai chu shu	1
+口腔异物取出术	kou qiang yi wu qu chu shu	1
+口腔急诊学	kou qiang ji zhen xue	1
+口腔成形手术	kou qiang cheng xing shou shu	1
+口腔技工学	kou qiang ji gong xue	1
+口腔检查包	kou qiang jian cha bao	1
+口腔检查盘	kou qiang jian cha pan	1
+口腔正颌手术	kou qiang zheng he shou shu	1
+口腔病害切除术	kou qiang bing hai qie chu shu	1
+口腔病损切除术	kou qiang bing sun qie chu shu	1
+口腔白色角化病	kou qiang bai se jiao hua bing	1
+口腔红斑病	kou qiang hong ban bing	1
+口腔黏膜癌	kou qiang nian mo ai	1
+口腔黏膜白斑症	kou qiang nian mo bai ban zheng	1
+口腔黏膜移植术	kou qiang nian mo yi zhi shu	1
+口腔黏膜血肿	kou qiang nian mo xue zhong	1
+口腔黑斑症	kou qiang hei ban zheng	1
+口腔鼻瘘修补术	kou qiang bi lou xiu bu shu	1
+口角开大术	kou jue kai da shu	1
+口角成形术	kou jue cheng xing shu	1
+口角病损切除术	kou jue bing sun qie chu shu	1
+口面指型综合征	kou mian zhi xing zong he zheng	1
+口面指综合征	kou mian zhi zong he zheng	1
+口面指趾综合征	kou mian zhi zhi zong he zheng	1
+口面趾型综合征	kou mian zhi xing zong he zheng	1
+口面趾综合征	kou mian zhi zong he zheng	1
+口鼻漏形成术	kou bi lou xing cheng shu	1
+口鼻瘘修补术	kou bi lou xiu bu shu	1
+口鼻瘘成形术	kou bi lou cheng xing shu	1
+口鼻腔瘘修补术	kou bi qiang lou xiu bu shu	1
+口鼻通道成形术	kou bi tong dao cheng xing shu	1
+口齿病龋齿病	kou chi bing qu chi bing	1
+古典式剖宫产术	gu dian shi pou gong chan shu	1
+古加二氏综合征	gu jia er shi zong he zheng	1
+古布二氏综合征	gu bu er shi zong he zheng	1
+古文尚书疏证	gu wen shang shu shu zheng	1
+古斯二氏综合征	gu si er shi zong he zheng	1
+古舍二氏综合征	gu she er shi zong he zheng	1
+古豪二氏综合征	gu hao er shi zong he zheng	1
+可乐宁试验	ke le ning shi yan	1
+可凝青光眼	ke ning qing guang yan	1
+可吸收螺钉	ke xi shou luo ding	1
+可控回肠膀胱术	ke kong hui chang pang guang shu	1
+可疑致癌物	ke yi zhi ai wu	1
+史密斯分流术	shi mi si fen liu shu	1
+右三角韧带	you san jiao ren dai	1
+右下口底区	you xia kou di qu	1
+右下颊沟区	you xia jia gou qu	1
+右主支气管	you zhu zhi qi guan	1
+右侧卵巢区	you ce luan chao qu	1
+右侧盆腔区	you ce pen qiang qu	1
+右侧睾丸区	you ce gao wan qu	1
+右半结肠根治术	you ban jie chang gen zhi shu	1
+右卵巢静脉	you luan chao jing mai	1
+右后外侧支	you hou wai ce zhi	1
+右头臂静脉	you tou bi jing mai	1
+右室刺伤修补术	you shi ci shang xiu bu shu	1
+右室前静脉	you shi qian jing mai	1
+右心室肥大	you xin shi fei da	1
+右心室造影	you xin shi zao ying	1
+右心导管术	you xin dao guan shu	1
+右心导管检查	you xin dao guan jian cha	1
+右心导管检查术	you xin dao guan jian cha shu	1
+右心心肌病	you xin xin ji bing	1
+右心耳破膜术	you xin er po mo shu	1
+右心肌梗死	you xin ji geng si	1
+右心转流术	you xin zhuan liu shu	1
+右房刺伤修补术	you fang ci shang xiu bu shu	1
+右支气管肺癌	you zhi qi guan fei ai	1
+右旋甲状腺素	you xuan jia zhuang xian su	1
+右淋巴导管	you lin ba dao guan	1
+右甲状腺素	you jia zhuang xian su	1
+右睾丸静脉	you gao wan jing mai	1
+右纤维三角	you xian wei san jiao	1
+右结肠动脉	you jie chang dong mai	1
+右结肠静脉	you jie chang jing mai	1
+右肺上静脉	you fei shang jing mai	1
+右肺下静脉	you fei xia jing mai	1
+右肺恶性肿瘤	you fei e xing zhong liu	1
+右肺水平裂	you fei shui ping lie	1
+右肺除斜裂	you fei chu xie lie	1
+右肺静脉口	you fei jing mai kou	1
+右肾上腺静脉	you shen shang xian jing mai	1
+右腰淋巴结	you yao lin ba jie	1
+右腹下神经	you fu xia shen jing	1
+右锁骨下干	you suo gu xia gan	1
+右锁骨下静脉	you suo gu xia jing mai	1
+右面神经减压术	you mian shen jing jian ya shu	1
+右颈总动脉	you jing zong dong mai	1
+叶内型肺隔离症	ye nei xing fei ge li zheng	1
+叶外型肺隔离症	ye wai xing fei ge li zheng	1
+叶天士医案	ye tian shi yi an	1
+叶性肺气肿	ye xing fei qi zhong	1
+叶状乳头炎	ye zhuang ru tou yan	1
+叶状囊肉瘤	ye zhuang nang rou liu	1
+叶绿体基粒	ye lv ti ji li	1
+叶绿体被膜	ye lv ti bei mo	1
+叹气样呼吸	tan qi yang hu xi	1
+叹气样通气	tan qi yang tong qi	1
+各种死胎分解术	ge zhong si tai fen jie shu	1
+合成树脂皮炎	he cheng shu zhi pi yan	1
+吉亚利综合征	ji ya li zong he zheng	1
+吉伯特氏病	ji bo te shi bing	1
+吉兰巴雷综合征	ji lan ba lei zong he zheng	1
+吉姆萨显带	ji mu sa xian dai	1
+吉姆萨染色	ji mu sa ran se	1
+吉巴氏综合征	ji ba shi zong he zheng	1
+吉德二氏综合征	ji de er shi zong he zheng	1
+吉德综合征	ji de zong he zheng	1
+吉特曼氏综合征	ji te man shi zong he zheng	1
+吉黑二氏式	ji hei er shi shi	1
+同向性病毒	tong xiang xing bing du	1
+同基因移植	tong ji yin yi zhi	1
+同基因移植物	tong ji yin yi zhi wu	1
+同心性硬化	tong xin xing ying hua	1
+同族凝集素	tong zu ning ji su	1
+同祖染色体	tong zu ran se ti	1
+同种型变异	tong zhong xing bian yi	1
+同种牙移植术	tong zhong ya yi zhi shu	1
+同种肺氧合	tong zhong fei yang he	1
+同系移植物	tong xi yi zhi wu	1
+同胞肾移植	tong bao shen yi zhi	1
+名曰女劳疸	ming yue nv lao dan	1
+后交通动脉瘤	hou jiao tong dong mai liu	1
+后圆线虫病	hou yuan xian chong bing	1
+后壶腹神经	hou hu fu shen jing	1
+后外侧后核	hou wai ce hou he	1
+后外侧开胸术	hou wai ce kai xiong shu	1
+后天性并指	hou tian xing bing zhi	1
+后天性并趾	hou tian xing bing zhi	1
+后天性手畸形	hou tian xing shou ji xing	1
+后天性指畸形	hou tian xing zhi ji xing	1
+后天性肾囊肿	hou tian xing shen nang zhong	1
+后天性足畸形	hou tian xing zu ji xing	1
+后天性趾畸形	hou tian xing zhi ji xing	1
+后天性颊畸形	hou tian xing jia ji xing	1
+后室间静脉	hou shi jian jing mai	1
+后尿道切除术	hou niao dao qie chu shu	1
+后尿道电切术	hou niao dao dian qie shu	1
+后尿道电烧术	hou niao dao dian shao shu	1
+后巩膜支撑术	hou gong mo zhi cheng shu	1
+后巩膜葡萄肿	hou gong mo pu tao zhong	1
+后扣带皮层	hou kou dai pi ceng	1
+后旁正中核	hou pang zheng zhong he	1
+后殖吸虫病	hou zhi xi chong bing	1
+后段支气管	hou duan zhi qi guan	1
+后牙反咬合	hou ya fan yao he	1
+后牙根管桩	hou ya gen guan zhuang	1
+后牙根管钉	hou ya gen guan ding	1
+后牙纵折固定术	hou ya zong zhe gu ding shu	1
+后睫状体炎	hou jie zhuang ti yan	1
+后睾吸虫病	hou gao xi chong bing	1
+后穹窿切开术	hou qiong long qie kai shu	1
+后穹窿穿刺术	hou qiong long chuan ci shu	1
+后穹窿缝合术	hou qiong long feng he shu	1
+后纵隔恶性肿瘤	hou zong ge e xing zhong liu	1
+后纵隔良性肿瘤	hou zong ge liang xing zhong liu	1
+后肢截断术	hou zhi jie duan shu	1
+后膜半规管	hou mo ban gui guan	1
+后角固有核	hou jiao gu you he	1
+后角边缘核	hou jiao bian yuan he	1
+后距关节面	hou ju guan jie mian	1
+后退接触位	hou tui jie chu wei	1
+后部眶骨膜炎	hou bu kuang gu mo yan	1
+后部葡萄膜炎	hou bu pu tao mo yan	1
+后骨半规管	hou gu ban gui guan	1
+后鼻孔填塞	hou bi kong tian se	1
+后鼻孔成形术	hou bi kong cheng xing shu	1
+后鼻孔闭锁	hou bi kong bi suo	1
+吐清涎冷沫	tu qing xian leng mo	1
+吕弗勒综合征	lv fu le zong he zheng	1
+君相火动证	jun xiang huo dong zheng	1
+君相火旺证	jun xiang huo wang zheng	1
+吞噬溶酶体	tun shi rong mei ti	1
+吞噬障碍病	tun shi zhang ai bing	1
+吡哆醛激酶	bi duo quan ji mei	1
+吡邻单胞菌肠炎	bi lin dan bao jun chang yan	1
+听功能障碍	ting gong neng zhang ai	1
+听探子检查	ting tan zi jian cha	1
+听觉传导路	ting jue chuan dao lu	1
+听觉位置说	ting jue wei zhi shuo	1
+听觉失认症	ting jue shi ren zheng	1
+听骨链中断	ting gu lian zhong duan	1
+听骨链探查术	ting gu lian tan cha shu	1
+听骨链撼动术	ting gu lian han dong shu	1
+听骨链松解术	ting gu lian song jie shu	1
+听骨链重建术	ting gu lian chong jian shu	1
+吸入性肺脓肿	xi ru xing fei nong zhong	1
+吸入氧比例	xi ru yang bi li	1
+吸呼气转换	xi hu qi zhuan huan	1
+吸收不良综合征	xi shou bu liang zong he zheng	1
+吸气峰流量	xi qi feng liu liang	1
+吸气性喘鸣	xi qi xing chuan ming	1
+吸气末屏气	xi qi mo bing qi	1
+吸气末暂停	xi qi mo zan ting	1
+吸气末正压	xi qi mo zheng ya	1
+吸烟性黑斑	xi yan xing hei ban	1
+吸烟性黑斑症	xi yan xing hei ban zheng	1
+吸烟者角化病	xi yan zhe jiao hua bing	1
+吸脂减肥术	xi zhi jian fei shu	1
+吻合术并发症	wen he shu bing fa zheng	1
+呆小聋哑症	dai xiao long ya zheng	1
+呕不能饮食	ou bu neng yin shi	1
+周产期死亡	zhou chan qi si wang	1
+周围性发绀	zhou wei xing fa gan	1
+周围性癫痫	zhou wei xing dian xian	1
+周昭王南征	zhou zhao wang nan zheng	1
+周期性嗜睡	zhou qi xing shi shui	1
+周期性水肿	zhou qi xing shui zhong	1
+周脉膜切除术	zhou mai mo qie chu shu	1
+味觉性多汗症	wei jue xing duo han zheng	1
+呼吸复苏囊	hu xi fu su nang	1
+呼吸复苏囊袋	hu xi fu su nang dai	1
+呼吸机相关肺炎	hu xi ji xiang guan fei yan	1
+呼吸窘道综合征	hu xi jiong dao zong he zheng	1
+呼吸细支气管	hu xi xi zhi qi guan	1
+呼吸运动计	hu xi yun dong ji	1
+呼吸道异物	hu xi dao yi wu	1
+呼吸道梗阻	hu xi dao geng zu	1
+呼吸道畸形	hu xi dao ji xing	1
+呼吸道硬结病	hu xi dao ying jie bing	1
+呼气峰流速	hu qi feng liu su	1
+呼气末屏气	hu qi mo bing qi	1
+呼气末正压	hu qi mo zheng ya	1
+呼气末负压	hu qi mo fu ya	1
+呼肠孤病毒	hu chang gu bing du	1
+呼肠孤病毒型	hu chang gu bing du xing	1
+命名不能症	ming ming bu neng zheng	1
+命门火衰证	ming men huo shuai zheng	1
+咀嚼功能检查	ju jue gong neng jian cha	1
+咀嚼生理学	ju jue sheng li xue	1
+咀嚼肌剥离术	ju jue ji bo li shu	1
+咀嚼肌结核	ju jue ji jie he	1
+和咽囊综合征	he yan nang zong he zheng	1
+咖啡牛奶斑	ka fei niu nai ban	1
+咬颌不平衡	yao he bu ping heng	1
+咳嗽晕厥综合征	ke sou yun jue zong he zheng	1
+咽下部囊肿	yan xia bu nang zhong	1
+咽下部狭窄	yan xia bu xia zhai	1
+咽下部良性肿瘤	yan xia bu liang xing zhong liu	1
+咽后壁恶性肿瘤	yan hou bi e xing zhong liu	1
+咽后嵴成形术	yan hou ji cheng xing shu	1
+咽后淋巴结	yan hou lin ba jie	1
+咽喉逆流症	yan hou ni liu zheng	1
+咽囊肿综合征	yan nang zhong zong he zheng	1
+咽壁恶性肿瘤	yan bi e xing zhong liu	1
+咽外侧间隙	yan wai ce jian xi	1
+咽开放性伤口	yan kai fang xing shang kou	1
+咽异物取出术	yan yi wu qu chu shu	1
+咽恶性肿瘤	yan e xing zhong liu	1
+咽憩室切除术	yan qi shi qie chu shu	1
+咽扁桃体炎	yan bian tao ti yan	1
+咽旁脓肿引流术	yan pang nong zhong yin liu shu	1
+咽旁隙感染	yan pang xi gan ran	1
+咽淀粉样变	yan dian fen yang bian	1
+咽淀粉样变性	yan dian fen yang bian xing	1
+咽淋巴肉瘤	yan lin ba rou liu	1
+咽病损切除术	yan bing sun qie chu shu	1
+咽瘘修补术	yan lou xiu bu shu	1
+咽瘘切开引流术	yan lou qie kai yin liu shu	1
+咽瘘皮瓣修复术	yan lou pi ban xiu fu shu	1
+咽瘘缝合术	yan lou feng he shu	1
+咽神经官能症	yan shen jing guan neng zheng	1
+咽粘连松解术	yan zhan lian song jie shu	1
+咽继发恶性肿瘤	yan ji fa e xing zhong liu	1
+咽肿物切除术	yan zhong wu qie chu shu	1
+咽肿瘤切除术	yan zhong liu qie chu shu	1
+咽良性肿瘤	yan liang xing zhong liu	1
+咽蜂窝织炎	yan feng wo zhi yan	1
+咽血综合征	yan xue zong he zheng	1
+咽软鄂成形术	yan ruan e cheng xing shu	1
+咽部分切除术	yan bu fen qie chu shu	1
+咽部切开探查术	yan bu qie kai tan cha shu	1
+咽部扩张术	yan bu kuo zhang shu	1
+咽部撕裂修补术	yan bu si lie xiu bu shu	1
+咽部活检术	yan bu huo jian shu	1
+咽部病损切除术	yan bu bing sun qie chu shu	1
+咽部肿物切除术	yan bu zhong wu qie chu shu	1
+咽部肿瘤切除术	yan bu zhong liu qie chu shu	1
+咽部脓肿引流术	yan bu nong zhong yin liu shu	1
+咽部血管瘤	yan bu xue guan liu	1
+咽镜检查术	yan jing jian cha shu	1
+咽颅底筋膜	yan lu di jin mo	1
+咽食管瘘切除术	yan shi guan lou qie chu shu	1
+咽黏液囊炎	yan nian ye nang yan	1
+咽鼓管再造术	yan gu guan zai zao shu	1
+咽鼓管半管	yan gu guan ban guan	1
+咽鼓管咽肌	yan gu guan yan ji	1
+咽鼓管咽襞	yan gu guan yan bi	1
+咽鼓管圆枕	yan gu guan yuan zhen	1
+咽鼓管开放症	yan gu guan kai fang zheng	1
+咽鼓管恶性肿瘤	yan gu guan e xing zhong liu	1
+咽鼓管扩张术	yan gu guan kuo zhang shu	1
+咽鼓管梗阻	yan gu guan geng zu	1
+咽鼓管疾患	yan gu guan ji huan	1
+咽鼓管腭襞	yan gu guan e bi	1
+咽鼓管通气术	yan gu guan tong qi shu	1
+咽鼓管骨部	yan gu guan gu bu	1
+哆开性脱位	duo kai xing tuo wei	1
+哈亨二氏体	ha heng er shi ti	1
+哈亨二氏疣	ha heng er shi you	1
+哈伯二氏病	ha bo er shi bing	1
+哈伯二氏综合征	ha bo er shi zong he zheng	1
+哈伯克二氏病	ha bo ke er shi bing	1
+哈佛希尔热	ha fo xi er re	1
+哈佛氏系统	ha fo shi xi tong	1
+哈佛氏骨板	ha fo shi gu ban	1
+哈克二氏手术	ha ke er shi shou shu	1
+哈吉二氏病	ha ji er shi bing	1
+哈斯二氏病	ha si er shi bing	1
+哈斯克三氏病	ha si ke san shi bing	1
+哈氏棒手术	ha shi bang shou shu	1
+哈汉二氏体	ha han er shi ti	1
+哈汉二氏疣	ha han er shi you	1
+哈特纳普病	ha te na pu bing	1
+哈特那普氏病	ha te na pu shi bing	1
+哈贝二氏综合征	ha bei er shi zong he zheng	1
+哈迪二氏综合征	ha di er shi zong he zheng	1
+哈钦森三联症	ha qin sen san lian zheng	1
+哈钦森夏季疹	ha qin sen xia ji zhen	1
+哺乳动物阴茎	bu ru dong wu yin jing	1
+唇交界恶性肿瘤	chun jiao jie e xing zhong liu	1
+唇内面良性肿瘤	chun nei mian liang xing zhong liu	1
+唇单纯疱疹	chun dan chun pao zhen	1
+唇后天畸形	chun hou tian ji xing	1
+唇基底细胞癌	chun ji di xi bao ai	1
+唇外伤修补术	chun wai shang xiu bu shu	1
+唇外翻矫正术	chun wai fan jiao zheng shu	1
+唇恶性肿瘤	chun e xing zhong liu	1
+唇手术活检术	chun shou shu huo jian shu	1
+唇撕裂缝合术	chun si lie feng he shu	1
+唇沟恶性肿瘤	chun gou e xing zhong liu	1
+唇浅表损伤	chun qian biao sun shang	1
+唇溃疡形成	chun kui yang xing cheng	1
+唇瓣带蒂移植术	chun ban dai di yi zhi shu	1
+唇畸形矫正术	chun ji xing jiao zheng shu	1
+唇病害切除术	chun bing hai qie chu shu	1
+唇病损切除术	chun bing sun qie chu shu	1
+唇瘘切除术	chun lou qie chu shu	1
+唇皮肤恶性肿瘤	chun pi fu e xing zhong liu	1
+唇皮肤良性肿瘤	chun pi fu liang xing zhong liu	1
+唇粉膜移植术	chun fen mo yi zhi shu	1
+唇系带切断术	chun ji dai qie duan shu	1
+唇系带切除术	chun ji dai qie chu shu	1
+唇系带恶性肿瘤	chun ji dai e xing zhong liu	1
+唇系带良性肿瘤	chun ji dai liang xing zhong liu	1
+唇缺损修复术	chun que sun xiu fu shu	1
+唇联合恶性肿瘤	chun lian he e xing zhong liu	1
+唇肿块冷冻术	chun zhong kuai leng dong shu	1
+唇肿物切除术	chun zhong wu qie chu shu	1
+唇肿瘤切除术	chun zhong liu qie chu shu	1
+唇舌系带修整术	chun she ji dai xiu zheng shu	1
+唇良性肿瘤	chun liang xing zhong liu	1
+唇蜂窝织炎	chun feng wo zhi yan	1
+唇血管瘤切除术	chun xue guan liu qie chu shu	1
+唇裂二次修复术	chun lie er ci xiu fu shu	1
+唇裂序列征	chun lie xu lie zheng	1
+唇部疤痕修整术	chun bu ba hen xiu zheng shu	1
+唇部黏液腺炎	chun bu nian ye xian yan	1
+唇颊沟加深术	chun jia gou jia shen shu	1
+唇颊沟成形术	chun jia gou cheng xing shu	1
+唇颊系带延长术	chun jia ji dai yan chang shu	1
+唇黏液囊肿	chun nian ye nang zhong	1
+唇黏膜良性肿瘤	chun nian mo liang xing zhong liu	1
+唇黑色素痣	chun hei se su zhi	1
+唐式症候群	tang shi zheng hou qun	1
+唐氏症候群	tang shi zheng hou qun	1
+唾液管成形术	tuo ye guan cheng xing shu	1
+唾液管梗阻	tuo ye guan geng zu	1
+唾液管狭窄	tuo ye guan xia zhai	1
+唾液腺切除术	tuo ye xian qie chu shu	1
+唾液腺化生	tuo ye xian hua sheng	1
+唾液腺导管癌	tuo ye xian dao guan ai	1
+唾液腺瘘闭合术	tuo ye xian lou bi he shu	1
+唾液腺管探通术	tuo ye xian guan tan tong shu	1
+唾液腺缺失	tuo ye xian que shi	1
+唾液腺胀大	tuo ye xian zhang da	1
+唾液腺造影术	tuo ye xian zao ying shu	1
+唾液酸沉积病	tuo ye suan chen ji bing	1
+唾液酸贮积症	tuo ye suan zhu ji zheng	1
+唾腺染色体	tuo xian ran se ti	1
+喉上皮角化症	hou shang pi jiao hua zheng	1
+喉上神经封闭术	hou shang shen jing feng bi shu	1
+喉乳头状瘤	hou ru tou zhuang liu	1
+喉先天性畸形	hou xian tian xing ji xing	1
+喉全切除术	hou quan qie chu shu	1
+喉前淋巴结	hou qian lin ba jie	1
+喉功能重建术	hou gong neng chong jian shu	1
+喉动态镜检查	hou dong tai jing jian cha	1
+喉半切除术	hou ban qie chu shu	1
+喉及气管手术	hou ji qi guan shou shu	1
+喉发育不全	hou fa yu bu quan	1
+喉发音重建术	hou fa yin chong jian shu	1
+喉咽切除术	hou yan qie chu shu	1
+喉咽恶性肿瘤	hou yan e xing zhong liu	1
+喉囊肿切除术	hou nang zhong qie chu shu	1
+喉囊肿摘除术	hou nang zhong zhai chu shu	1
+喉室带囊肿	hou shi dai nang zhong	1
+喉室带恶性肿瘤	hou shi dai e xing zhong liu	1
+喉恶性肿瘤	hou e xing zhong liu	1
+喉支架成形术	hou zhi jia cheng xing shu	1
+喉收肌麻痹	hou shou ji ma bi	1
+喉板片取除术	hou ban pian qu chu shu	1
+喉根治性切除术	hou gen zhi xing qie chu shu	1
+喉模取出术	hou mo qu chu shu	1
+喉模置换术	hou mo zhi huan shu	1
+喉次全切除术	hou ci quan qie chu shu	1
+喉气管切除术	hou qi guan qie chu shu	1
+喉气管憩室	hou qi guan qi shi	1
+喉气管瘘切除术	hou qi guan lou qie chu shu	1
+喉淋巴肉瘤	hou lin ba rou liu	1
+喉电图测试	hou dian tu ce shi	1
+喉病害切除术	hou bing hai qie chu shu	1
+喉瘘修补术	hou lou xiu bu shu	1
+喉瘘管闭合术	hou lou guan bi he shu	1
+喉瘘闭合术	hou lou bi he shu	1
+喉瘢痕狭窄	hou ban hen xia zhai	1
+喉癌术后止血术	hou ai shu hou zhi xue shu	1
+喉结皮下囊	hou jie pi xia nang	1
+喉肿瘤切除术	hou zhong liu qie chu shu	1
+喉腔粘连松解术	hou qiang zhan lian song jie shu	1
+喉良性肿瘤	hou liang xing zhong liu	1
+喉蜂窝织炎	hou feng wo zhi yan	1
+喉裂伤缝合术	hou lie shang feng he shu	1
+喉角化不全症	hou jiao hua bu quan zheng	1
+喉蹼切除术	hou pu qie chu shu	1
+喉蹼置换术	hou pu zhi huan shu	1
+喉软骨恶性肿瘤	hou ruan gu e xing zhong liu	1
+喉软骨软化病	hou ruan gu ruan hua bing	1
+喉返神经探查术	hou fan shen jing tan cha shu	1
+喉返神经炎	hou fan shen jing yan	1
+喉造口修正术	hou zao kou xiu zheng shu	1
+喉部分切除术	hou bu fen qie chu shu	1
+喉镜下喉扩张术	hou jing xia hou kuo zhang shu	1
+喉频谱仪检查	hou pin pu yi jian cha	1
+喉骨折修补术	hou gu zhe xiu bu shu	1
+喘息性哮喘肺炎	chuan xi xing xiao chuan fei yan	1
+喘息性气管炎	chuan xi xing qi guan yan	1
+嗅神经恶性肿瘤	xiu shen jing e xing zhong liu	1
+嗅神经源性瘤	xiu shen jing yuan xing liu	1
+嗅觉参照综合征	xiu jue can zhao zong he zheng	1
+嗜中性细胞	shi zhong xing xi bao	1
+嗜同种抗体	shi tong zhong kang ti	1
+嗜异性抗体	shi yi xing kang ti	1
+嗜异性抗原	shi yi xing kang yuan	1
+嗜睡性脑炎	shi shui xing nao yan	1
+嗜碱细胞白血病	shi jian xi bao bai xue bing	1
+嗜神经病毒	shi shen jing bing du	1
+嗜肺军团菌肺炎	shi fei jun tuan jun fei yan	1
+嗜酸性细胞肺炎	shi suan xing xi bao fei yan	1
+嗜酸性蜂窝织炎	shi suan xing feng wo zhi yan	1
+嗜酸细胞增多症	shi suan xi bao zeng duo zheng	1
+嗜酸细胞性肺炎	shi suan xi bao xing fei yan	1
+嗜酸细胞性胃炎	shi suan xi bao xing wei yan	1
+嗜酸细胞白血病	shi suan xi bao bai xue bing	1
+嗜铬黑色素	shi ge hei se su	1
+嘴侧线形核	zui ce xian xing he	1
+器官型培养	qi guan xing pei yang	1
+器官捐赠卡	qi guan juan zeng ka	1
+器官簇移植	qi guan cu yi zhi	1
+器官联合移植术	qi guan lian he yi zhi shu	1
+器质性便秘	qi zhi xing bian mi	1
+器质性大脑障碍	qi zhi xing da nao zhang ai	1
+器质性幻觉症	qi zhi xing huan jue zheng	1
+器质性损害	qi zhi xing sun hai	1
+器质性焦虑障碍	qi zhi xing jiao lv zhang ai	1
+器质性痴呆	qi zhi xing chi dai	1
+器质性脑综合征	qi zhi xing nao zong he zheng	1
+囊性增生病	nang xing zeng sheng bing	1
+囊性淋巴管瘤	nang xing lin ba guan liu	1
+囊性甲状腺肿	nang xing jia zhuang xian zhong	1
+囊性纤维化病	nang xing xian wei hua bing	1
+囊性纤维性骨炎	nang xing xian wei xing gu yan	1
+囊性纤维病	nang xing xian wei bing	1
+囊性纤维症	nang xing xian wei zheng	1
+囊性肾盂炎	nang xing shen yu yan	1
+囊性输尿管炎	nang xing shu niao guan yan	1
+囊样强荧光	nang yang qiang ying guang	1
+囊样斑点水肿	nang yang ban dian shui zhong	1
+囊状幼虫病	nang zhuang you chong bing	1
+囊状附炎囊肿	nang zhuang fu yan nang zhong	1
+囊纤维变性	nang xian wei bian xing	1
+囊肿剥除术	nang zhong bao chu shu	1
+囊肿型痤疮	nang zhong xing cuo chuang	1
+囊肿纤维症	nang zhong xian wei zheng	1
+囊胞性纤维症	nang bao xing xian wei zheng	1
+囊虫侵脑证	nang chong qin nao zheng	1
+囊袋支持环	nang dai zhi chi huan	1
+四价染色体	si jia ran se ti	1
+四碘甲状腺素	si dian jia zhuang xian su	1
+四类洞制备	si lei dong zhi bei	1
+四肢不全瘫	si zhi bu quan tan	1
+四肢历节痛	si zhi li jie tong	1
+四肢头面肿	si zhi tou mian zhong	1
+四肢骨截骨术	si zhi gu jie gu shu	1
+回状银屑病	hui zhuang yin xie bing	1
+回盲上隐窝	hui mang shang yin wo	1
+回盲下隐窝	hui mang xia yin wo	1
+回盲瓣系带	hui mang ban ji dai	1
+回盲瓣良性肿瘤	hui mang ban liang xing zhong liu	1
+回盲部切除术	hui mang bu qie chu shu	1
+回盲部恶性肿瘤	hui mang bu e xing zhong liu	1
+回盲部憩室	hui mang bu qi shi	1
+回盲部结核	hui mang bu jie he	1
+回盲部肿物	hui mang bu zhong wu	1
+回结肠动脉	hui jie chang dong mai	1
+回结肠淋巴结	hui jie chang lin ba jie	1
+回结肠静脉	hui jie chang jing mai	1
+回肠代膀胱术	hui chang dai pang guang shu	1
+回肠代输尿管术	hui chang dai shu niao guan shu	1
+回肠侧侧吻合术	hui chang ce ce wen he shu	1
+回肠修补术	hui chang xiu bu shu	1
+回肠切除术	hui chang qie chu shu	1
+回肠动脉结扎术	hui chang dong mai jie za shu	1
+回肠吻合术	hui chang wen he shu	1
+回肠恶性肿瘤	hui chang e xing zhong liu	1
+回肠扩大膀胱术	hui chang kuo da pang guang shu	1
+回肠旷置术	hui chang kuang zhi shu	1
+回肠炎加重	hui chang yan jia zhong	1
+回肠盲肠吻合术	hui chang mang chang wen he shu	1
+回肠直肠吻合术	hui chang zhi chang wen he shu	1
+回肠破裂修补术	hui chang po lie xiu bu shu	1
+回肠结肠吻合术	hui chang jie chang wen he shu	1
+回肠肛管吻合术	hui chang gang guan wen he shu	1
+回肠肛门吻合术	hui chang gang men wen he shu	1
+回肠膀胱成型术	hui chang pang guang cheng xing shu	1
+回肠膀胱成形术	hui chang pang guang cheng xing shu	1
+回肠膀胱扩大术	hui chang pang guang kuo da shu	1
+回肠膀胱术	hui chang pang guang shu	1
+回肠造口术	hui chang zao kou shu	1
+回肠造口闭合术	hui chang zao kou bi he shu	1
+回肠造瘘术	hui chang zao lou shu	1
+回肠部分切除术	hui chang bu fen qie chu shu	1
+回返性抑制	hui fan xing yi zhi	1
+囟门穿刺术	xin men chuan ci shu	1
+园韧带悬吊术	yuan ren dai xuan diao shu	1
+围产儿死亡	wei chan er si wang	1
+围生期死亡	wei sheng qi si wang	1
+固定型皮疹	gu ding xing pi zhen	1
+国朝耆献类征	guo chao qi xian lei zheng	1
+国际贸易单证	guo ji mao yi dan zheng	1
+图案状白皮病	tu an zhuang bai pi bing	1
+图状银屑病	tu zhuang yin xie bing	1
+图象增强显微术	tu xiang zeng qiang xian wei shu	1
+图雷特氏综合征	tu lei te shi zong he zheng	1
+图雷特综合征	tu lei te zong he zheng	1
+图顿巨细胞	tu dun ju xi bao	1
+圆丝弓带环	yuan si gong dai huan	1
+圆丝弓颊管	yuan si gong jia guan	1
+圆翳内障病	yuan yi nei zhang bing	1
+圆韧带恶性肿瘤	yuan ren dai e xing zhong liu	1
+圆韧带悬吊术	yuan ren dai xuan diao shu	1
+圆韧带缩短术	yuan ren dai suo duan shu	1
+圈套烧灼术	quan tao shao zhuo shu	1
+地丝菌口炎	di si jun kou yan	1
+地中海型贫血	di zhong hai xing pin xue	1
+地图状角膜炎	di tu zhuang jiao mo yan	1
+地图状银屑病	di tu zhuang yin xie bing	1
+地方性回归热	di fang xing hui gui re	1
+地方性心肌病	di fang xing xin ji bing	1
+地方性心脏病	di fang xing xin zang bing	1
+地方性梅毒	di fang xing mei du	1
+地贫基因型	di pin ji yin xing	1
+均质性白斑	jun zhi xing bai ban	1
+坎德二氏综合征	kan de er shi zong he zheng	1
+坎梅耳氏病	kan mei er shi bing	1
+坎纳综合征	kan na zong he zheng	1
+坎韦二氏病	kan wei er shi bing	1
+坏死性上颌窦炎	huai si xing shang he dou yan	1
+坏死性口炎	huai si xing kou yan	1
+坏死性巩膜炎	huai si xing gong mo yan	1
+坏死性杆菌病	huai si xing gan jun bing	1
+坏死性淋巴结炎	huai si xing lin ba jie yan	1
+坏死性紫癜	huai si xing zi dian	1
+坏死性肌炎	huai si xing ji yan	1
+坏死性肾乳头炎	huai si xing shen ru tou yan	1
+坏死性胰腺炎	huai si xing yi xian yan	1
+坏死性血管炎	huai si xing xue guan yan	1
+坏死性血管病	huai si xing xue guan bing	1
+坏死性龈口炎	huai si xing ken kou yan	1
+坏死杆菌病	huai si gan jun bing	1
+坏疽性口炎	huai ju xing kou yan	1
+坏疽性口腔炎	huai ju xing kou qiang yan	1
+坏疽性牛痘	huai ju xing niu dou	1
+坏疽性白喉	huai ju xing bai hou	1
+坏疽性紫癜	huai ju xing zi dian	1
+坏疽性肉芽肿	huai ju xing rou ya zhong	1
+坏疽性胰腺炎	huai ju xing yi xian yan	1
+坏疽性脐疝	huai ju xing qi shan	1
+坏疽性脓皮症	huai ju xing nong pi zheng	1
+坏疽性腹疝	huai ju xing fu shan	1
+坏疽性膀胱炎	huai ju xing pang guang yan	1
+坏疽性膈疝	huai ju xing ge shan	1
+坏疽性蜂窝织炎	huai ju xing feng wo zhi yan	1
+坏疽性败血病	huai ju xing bai xue bing	1
+坏疽性阑尾炎	huai ju xing lan wei yan	1
+坏疽性龟头炎	huai ju xing gui tou yan	1
+坐骨大切迹	zuo gu da qie ji	1
+坐骨大孔疝	zuo gu da kong shan	1
+坐骨孔疝修补术	zuo gu kong shan xiu bu shu	1
+坐骨小切迹	zuo gu xiao qie ji	1
+坐骨直肠疝	zuo gu zhi chang shan	1
+坐骨直肠窝	zuo gu zhi chang wo	1
+坐骨神经切断术	zuo gu shen jing qie duan shu	1
+坐骨神经探查术	zuo gu shen jing tan cha shu	1
+坐骨神经松解术	zuo gu shen jing song jie shu	1
+坐骨神经移植术	zuo gu shen jing yi zhi shu	1
+坐骨结节囊肿	zuo gu jie jie nang zhong	1
+坐骨肛门窝	zuo gu gang men wo	1
+坐骨黏液囊炎	zuo gu nian ye nang yan	1
+坚硬皮肤综合征	jian ying pi fu zong he zheng	1
+坠积性皮炎	zhui ji xing pi yan	1
+垂体上动脉	chui ti shang dong mai	1
+垂体下动脉	chui ti xia dong mai	1
+垂体前叶反应	chui ti qian ye fan ying	1
+垂体功能减退症	chui ti gong neng jian tui zheng	1
+垂体囊肿切除术	chui ti nang zhong qie chu shu	1
+垂体性侏儒症	chui ti xing zhu ru zheng	1
+垂体抑制试验	chui ti yi zhi shi yan	1
+垂体机能不良	chui ti ji neng bu liang	1
+垂体机能障碍	chui ti ji neng zhang ai	1
+垂体活检术	chui ti huo jian shu	1
+垂体疤痕形成	chui ti ba hen xing cheng	1
+垂体瘤切除术	chui ti liu qie chu shu	1
+垂体移植术	chui ti yi zhi shu	1
+垂体管囊肿	chui ti guan nang zhong	1
+垂体细胞移植术	chui ti xi bao yi zhi shu	1
+垂体肾上腺轴	chui ti shen shang xian zhou	1
+垂体脓肿切除术	chui ti nong zhong qie chu shu	1
+垂体腺瘤切除术	chui ti xian liu qie chu shu	1
+垂体腺癌切除术	chui ti xian ai qie chu shu	1
+垂体蝶骨综合征	chui ti die gu zong he zheng	1
+垂体轴激素	chui ti zhou ji su	1
+垂体部分切除术	chui ti bu fen qie chu shu	1
+垂体霉菌感染	chui ti mei jun gan ran	1
+垂直位阻生	chui zhi wei zu sheng	1
+垂直半喉切除术	chui zhi ban hou qie chu shu	1
+垂直性斜视	chui zhi xing xie shi	1
+型变态反应	xing bian tai fan ying	1
+型子宫内膜癌	xing zi gong nei mo ai	1
+型尼曼匹克症	xing ni man pi ke zheng	1
+型淋巴细胞	xing lin ba xi bao	1
+型皮肤松弛症	xing pi fu song chi zheng	1
+型管放置术	xing guan fang zhi shu	1
+型超敏反应	xing chao min fan ying	1
+型过敏反应	xing guo min fan ying	1
+型高脂血症	xing gao zhi xue zheng	1
+型鼓膜成形术	xing gu mo cheng xing shu	1
+埃丹二氏病	ai dan er shi bing	1
+埃丹二氏综合征	ai dan er shi zong he zheng	1
+埃克病毒疹	ai ke bing du zhen	1
+埃利森综合征	ai li sen zong he zheng	1
+埃勒斯当综合征	ai le si dang zong he zheng	1
+埃卢二氏综合征	ai lu er shi zong he zheng	1
+埃尔托小肠炎	ai er tuo xiao chang yan	1
+埃尔托霍乱	ai er tuo huo luan	1
+埃当二氏综合征	ai dang er shi zong he zheng	1
+埃当洛综合征	ai dang luo zong he zheng	1
+埃当综合征	ai dang zong he zheng	1
+埃戈二氏笛	ai ge er shi di	1
+埃文斯综合征	ai wen si zong he zheng	1
+埃格色盲学说	ai ge se mang xue shuo	1
+埃格近视学说	ai ge jin shi xue shuo	1
+埃洛二氏综合征	ai luo er shi zong he zheng	1
+埃科若莫氏病	ai ke ruo mo shi bing	1
+埃范二氏综合征	ai fan er shi zong he zheng	1
+埃韦二氏核	ai wei er shi he	1
+埋伏牙拔除术	mai fu ya ba chu shu	1
+埋藏牙根切除术	mai cang ya gen qie chu shu	1
+基内二氏综合征	ji nei er shi zong he zheng	1
+基因多效性	ji yin duo xiao xing	1
+基因组作图	ji yin zu zuo tu	1
+基因组印迹	ji yin zu yin ji	1
+基因组铭印	ji yin zu ming yin	1
+基因连锁群	ji yin lian suo qun	1
+基因酶假说	ji yin mei jia shuo	1
+基因靶效应	ji yin ba xiao ying	1
+基塞二氏综合征	ji sai er shi zong he zheng	1
+基威二氏综合征	ji wei er shi zong he zheng	1
+基威综合征	ji wei zong he zheng	1
+基希二氏瓣	ji xi er shi ban	1
+基底动脉瘤	ji di dong mai liu	1
+基底动脉综合征	ji di dong mai zong he zheng	1
+基底压迹综合征	ji di ya ji zong he zheng	1
+基底外侧部	ji di wai ce bu	1
+基底细胞上皮癌	ji di xi bao shang pi ai	1
+基底细胞层	ji di xi bao ceng	1
+基底细胞样癌	ji di xi bao yang ai	1
+基底细胞痣	ji di xi bao zhi	1
+基底细胞腺瘤	ji di xi bao xian liu	1
+基底细胞腺癌	ji di xi bao xian ai	1
+基底蛛网膜炎	ji di zhu wang mo yan	1
+基底静脉丛	ji di jing mai cong	1
+基底鳞状细胞癌	ji di lin zhuang xi bao ai	1
+基弗二氏手术	ji fu er shi shou shu	1
+基弗二氏结	ji fu er shi jie	1
+基弗二氏综合征	ji fu er shi zong he zheng	1
+基本电节律	ji ben dian jie lv	1
+基质性角膜炎	ji zhi xing jiao mo yan	1
+基阿二氏综合征	ji a er shi zong he zheng	1
+基阿利手术	ji a li shou shu	1
+基雷二氏孔	ji lei er shi kong	1
+塔二氏综合征	ta er shi zong he zheng	1
+塔尔玛氏病	ta er ma shi bing	1
+塞克尔综合征	sai ke er zong he zheng	1
+塞尔托利细胞癌	sai er tuo li xi bao ai	1
+塞扎瑞氏病	sai zha rui shi bing	1
+塞扎里综合征	sai zha li zong he zheng	1
+塞托利细胞	sai tuo li xi bao	1
+增殖体切除术	zeng zhi ti qie chu shu	1
+增殖体刮除术	zeng zhi ti gua chu shu	1
+增殖性心内膜炎	zeng zhi xing xin nei mo yan	1
+增殖性皮炎	zeng zhi xing pi yan	1
+增殖性红斑	zeng zhi xing hong ban	1
+增殖性脓性口炎	zeng zhi xing nong xing kou yan	1
+增殖性脓皮病	zeng zhi xing nong pi bing	1
+增殖性膀胱炎	zeng zhi xing pang guang yan	1
+增殖性视网膜炎	zeng zhi xing shi wang mo yan	1
+增殖性视网膜病	zeng zhi xing shi wang mo bing	1
+增殖腺肥大	zeng zhi xian fei da	1
+增生型天疱疮	zeng sheng xing tian pao chuang	1
+增生性牙龈炎	zeng sheng xing ya yin yan	1
+增生性胆囊炎	zeng sheng xing dan nang yan	1
+增生性脓皮病	zeng sheng xing nong pi bing	1
+声导抗测听	sheng dao kang ce ting	1
+声带内移术	sheng dai nei yi shu	1
+声带剥离术	sheng dai bo li shu	1
+声带外展固定术	sheng dai wai zhan gu ding shu	1
+声带外移固定术	sheng dai wai yi gu ding shu	1
+声带外移术	sheng dai wai yi shu	1
+声带息肉切除术	sheng dai xi rou qie chu shu	1
+声带松弛术	sheng dai song chi shu	1
+声带注射术	sheng dai zhu she shu	1
+声带病损切除术	sheng dai bing sun qie chu shu	1
+声带结节切除术	sheng dai jie jie qie chu shu	1
+声带肿物切除术	sheng dai zhong wu qie chu shu	1
+声带肿物摘除术	sheng dai zhong wu zhai chu shu	1
+声带肿瘤切除术	sheng dai zhong liu qie chu shu	1
+声带转位术	sheng dai zhuan wei shu	1
+声带部分切除术	sheng dai bu fen qie chu shu	1
+声核磁共振	sheng he ci gong zhen	1
+声襞前庭裂	sheng bi qian ting lie	1
+声门上恶性肿瘤	sheng men shang e xing zhong liu	1
+声门下恶性肿瘤	sheng men xia e xing zhong liu	1
+声门下水肿	sheng men xia shui zhong	1
+声门下狭窄	sheng men xia xia zhai	1
+声门下良性肿瘤	sheng men xia liang xing zhong liu	1
+声门恶性肿瘤	sheng men e xing zhong liu	1
+声门闭塞音	sheng men bi se yin	1
+声顺磁共振	sheng shun ci gong zhen	1
+壳内囊出血	ke nei nang chu xie	1
+壳甲综合征	ke jia zong he zheng	1
+处女膜切开术	chu nv mo qie kai shu	1
+处女膜成形术	chu nv mo cheng xing shu	1
+处女膜撕裂伤	chu nv mo si lie shang	1
+处女膜环紧缩	chu nv mo huan jin suo	1
+处女膜缝合术	chu nv mo feng he shu	1
+备解素因子	bei jie su yin zi	1
+复发性口炎	fu fa xing kou yan	1
+复发性抑郁	fu fa xing yi yu	1
+复发性抑郁障碍	fu fa xing yi yu zhang ai	1
+复发性甲状腺癌	fu fa xing jia zhuang xian ai	1
+复发性肝绞痛	fu fa xing gan jiao tong	1
+复发性胆管炎	fu fa xing dan guan yan	1
+复发性胰腺炎	fu fa xing yi xian yan	1
+复发性脂膜炎	fu fa xing zhi mo yan	1
+复发性脑血管病	fu fa xing nao xue guan bing	1
+复发性葡萄膜炎	fu fa xing pu tao mo yan	1
+复发性阑尾炎	fu fa xing lan wei yan	1
+复发性风湿病	fu fa xing feng shi bing	1
+复合凝血因子	fu he ning xue yin zi	1
+复合半抗原	fu he ban kang yuan	1
+复合固定桥	fu he gu ding qiao	1
+复合性类癌	fu he xing lei ai	1
+复合杂合子	fu he za he zi	1
+复合树脂充填	fu he shu zhi chong tian	1
+复合树酯充填	fu he shu zhi chong tian	1
+复合组织移植	fu he zu zhi yi zhi	1
+复合组织移植术	fu he zu zhi yi zhi shu	1
+复型小趾甲	fu xing xiao zhi jia	1
+复孔绦虫病	fu kong tao chong bing	1
+复律器除颤器	fu lv qi chu chan qi	1
+复性近视散光	fu xing jin shi san guang	1
+复性远视散光	fu xing yuan shi san guang	1
+复杂牙拔除术	fu za ya ba chu shu	1
+复极综合征	fu ji zong he zheng	1
+复盖龈红肿	fu gai ken hong zhong	1
+复苏后综合征	fu su hou zong he zheng	1
+复食症候群	fu shi zheng hou qun	1
+夏季型银屑病	xia ji xing yin xie bing	1
+夏日沸烂疮	xia ri fei lan chuang	1
+夏秋节腹泻	xia qiu jie fu xie	1
+夏科氏关节病	xia ke shi guan jie bing	1
+外伤后阳萎	wai shang hou yang wei	1
+外伤性喉蹼	wai shang xing hou pu	1
+外伤损络证	wai shang sun luo zheng	1
+外伤目络证	wai shang mu luo zheng	1
+外侧丘系核	wai ce qiu xi he	1
+外侧固有束	wai ce gu you shu	1
+外侧开眶术	wai ce kai kuang shu	1
+外侧开眶法	wai ce kai kuang fa	1
+外侧直静脉	wai ce zhi jing mai	1
+外侧网状核	wai ce wang zhuang he	1
+外侧软骨板	wai ce ruan gu ban	1
+外侧髁上嵴	wai ce ke shang ji	1
+外半规管凸	wai ban gui guan tu	1
+外唇恶性肿瘤	wai chun e xing zhong liu	1
+外喉恶性肿瘤	wai hou e xing zhong liu	1
+外固定架取除术	wai gu ding jia qu chu shu	1
+外固定架固定术	wai gu ding jia gu ding shu	1
+外固定架调整术	wai gu ding jia tiao zheng shu	1
+外国口音综合征	wai guo kou yin zong he zheng	1
+外壶腹神经	wai hu fu shen jing	1
+外寒内热证	wai han nei re zheng	1
+外寒里饮证	wai han li yin zheng	1
+外尿流改道术	wai niao liu gai dao shu	1
+外嵌植皮术	wai qian zhi pi shu	1
+外感中暑泻	wai gan zhong shu xie	1
+外感中热泻	wai gan zhong re xie	1
+外感中风症	wai gan zhong feng zheng	1
+外感休息痢	wai gan xiu xi li	1
+外感凉燥证	wai gan liang zao zheng	1
+外感寒邪泻	wai gan han xie xie	1
+外感热病疟疾病	wai gan re bing nve ji bing	1
+外感热病痢疾病	wai gan re bing li ji bing	1
+外感热病霍乱病	wai gan re bing huo luan bing	1
+外括约肌成形术	wai kuo yue ji cheng xing shu	1
+外旋转隐斜	wai xuan zhuan yin xie	1
+外星人手症	wai xing ren shou zheng	1
+外显子遗漏	wai xian zi yi lou	1
+外源性肺泡炎	wai yuan xing fei pao yan	1
+外照射剂量	wai zhao she ji liang	1
+外痔血栓剥离术	wai zhi xue shuan bo li shu	1
+外瘘外瘘闭合术	wai lou wai lou bi he shu	1
+外直肌腱膜	wai zhi ji jian mo	1
+外眦成形术	wai zi cheng xing shu	1
+外眦部成形术	wai zi bu cheng xing shu	1
+外科图形脉证	wai ke tu xing mai zheng	1
+外耳撕裂缝合术	wai er si lie feng he shu	1
+外耳病变切除术	wai er bing bian qie chu shu	1
+外耳病变刮除术	wai er bing bian gua chu shu	1
+外耳肿瘤切除术	wai er zhong liu qie chu shu	1
+外耳道再造术	wai er dao zai zao shu	1
+外耳道原位癌	wai er dao yuan wei ai	1
+外耳道恶性肿瘤	wai er dao e xing zhong liu	1
+外耳道成形术	wai er dao cheng xing shu	1
+外耳道探查术	wai er dao tan cha shu	1
+外耳道湿疹	wai er dao shi zhen	1
+外耳道疖肿	wai er dao jie zhong	1
+外耳道癌切除术	wai er dao ai qie chu shu	1
+外耳道结核	wai er dao jie he	1
+外耳道缺如	wai er dao que ru	1
+外耳道肉芽肿	wai er dao rou ya zhong	1
+外耳道良性肿瘤	wai er dao liang xing zhong liu	1
+外耳道萎缩	wai er dao wei suo	1
+外耳道萎陷	wai er dao wei xian	1
+外耳道重建术	wai er dao chong jian shu	1
+外耳道骨疣	wai er dao gu you	1
+外胚层综合征	wai pei ceng zong he zheng	1
+外路小梁切开术	wai lu xiao liang qie kai shu	1
+外踝前动脉	wai huai qian dong mai	1
+外踝韧带修复术	wai huai ren dai xiu fu shu	1
+外通道手术	wai tong dao shou shu	1
+外邪侵入证	wai xie qin ru zheng	1
+外邪犯胃证	wai xie fan wei zheng	1
+外部尿道切开术	wai bu niao dao qie kai shu	1
+外阴上皮内肿瘤	wai yin shang pi nei zhong liu	1
+外阴佩杰特氏病	wai yin pei jie te shi bing	1
+外阴切除术	wai yin qie chu shu	1
+外阴单纯切除术	wai yin dan chun qie chu shu	1
+外阴博温氏病	wai yin bo wen shi bing	1
+外阴原位癌	wai yin yuan wei ai	1
+外阴干枯症	wai yin gan ku zheng	1
+外阴干皱症	wai yin gan zhou zheng	1
+外阴广泛切除术	wai yin guang fan qie chu shu	1
+外阴恶性肿瘤	wai yin e xing zhong liu	1
+外阴成形术	wai yin cheng xing shu	1
+外阴损伤缝合术	wai yin sun shang feng he shu	1
+外阴搔痒症	wai yin sao yang zheng	1
+外阴整形术	wai yin zheng xing shu	1
+外阴根治切除术	wai yin gen zhi qie chu shu	1
+外阴毛囊炎	wai yin mao nang yan	1
+外阴活检术	wai yin huo jian shu	1
+外阴滴虫病	wai yin di chong bing	1
+外阴病损切除术	wai yin bing sun qie chu shu	1
+外阴瘘管修补术	wai yin lou guan xiu bu shu	1
+外阴瘙痒症	wai yin sao yang zheng	1
+外阴白癜风	wai yin bai dian feng	1
+外阴皮赘切除术	wai yin pi zhui qie chu shu	1
+外阴窦道切除术	wai yin dou dao qie chu shu	1
+外阴粘连松解术	wai yin zhan lian song jie shu	1
+外阴肿物切除术	wai yin zhong wu qie chu shu	1
+外阴脓肿切除术	wai yin nong zhong qie chu shu	1
+外阴良性肿瘤	wai yin liang xing zhong liu	1
+外阴蜂窝织炎	wai yin feng wo zhi yan	1
+外阴血管瘤	wai yin xue guan liu	1
+外阴血肿切开术	wai yin xue zhong qie kai shu	1
+外阴裂伤缝合术	wai yin lie shang feng he shu	1
+外阴角化症	wai yin jiao hua zheng	1
+外阴象皮病	wai yin xiang pi bing	1
+外阴部分切除术	wai yin bu fen qie chu shu	1
+外阴阴道成形术	wai yin yin dao cheng xing shu	1
+外阴鳞状细胞癌	wai yin lin zhuang xi bao ai	1
+外骨半规管	wai gu ban gui guan	1
+外鼻切除术	wai bi qie chu shu	1
+多个心瓣膜疾病	duo ge xin ban mo ji bing	1
+多中心试验	duo zhong xin shi yan	1
+多价抗血清	duo jia kang xue qing	1
+多余指切除术	duo yu zhi qie chu shu	1
+多余脚趾切除术	duo yu jiao zhi qie chu shu	1
+多克隆位点	duo ke long wei dian	1
+多克隆发育区	duo ke long fa yu qu	1
+多克隆球蛋白	duo ke long qiu dan bai	1
+多兰二氏综合征	duo lan er shi zong he zheng	1
+多剂量给药	duo ji liang gei yao	1
+多动秽语综合征	duo dong hui yu zong he zheng	1
+多动腿综合征	duo dong tui zong he zheng	1
+多单位平滑肌	duo dan wei ping hua ji	1
+多发性桨膜炎	duo fa xing jiang mo yan	1
+多发性畸形	duo fa xing ji xing	1
+多发性疖肿	duo fa xing jie zhong	1
+多发性神经瘤	duo fa xing shen jing liu	1
+多发性结核病	duo fa xing jie he bing	1
+多发性脓肿	duo fa xing nong zhong	1
+多头绦虫蚴病	duo tou tao chong you bing	1
+多头绷带法	duo tou beng dai fa	1
+多导睡眠图	duo dao shui mian tu	1
+多尔心室成形术	duo er xin shi cheng xing shu	1
+多层色复色牙	duo ceng se fu se ya	1
+多巴脱羧酶	duo ba tuo suo mei	1
+多形性脂肪瘤	duo xing xing zhi fang liu	1
+多形性腺瘤	duo xing xing xian liu	1
+多形细胞层	duo xing xi bao ceng	1
+多指趾畸形	duo zhi zhi ji xing	1
+多核巨细胞	duo he ju xi bao	1
+多模式神经元	duo mo shi shen jing yuan	1
+多毛症加重	duo mao zheng jia zhong	1
+多毛细胞白血病	duo mao xi bao bai xue bing	1
+多泡肺综合征	duo pao fei zong he zheng	1
+多瘤病毒脑炎	duo liu bing du nao yan	1
+多系统变性	duo xi tong bian xing	1
+多系统结核	duo xi tong jie he	1
+多胎其他分娩	duo tai qi ta fen mian	1
+多腺体缺乏	duo xian ti que fa	1
+多腺性综合征	duo xian xing zong he zheng	1
+多角细胞癌	duo jiao xi bao ai	1
+多谱照像术	duo pu zhao xiang shu	1
+多重人格疾患	duo chong ren ge ji huan	1
+多重器官衰竭	duo chong qi guan shuai jie	1
+多项标准血清	duo xiang biao zhun xue qing	1
+多鼻窦切开术	duo bi dou qie kai shu	1
+夜食症候群	ye shi zheng hou qun	1
+大便隐血试验	da bian yin xue shi yan	1
+大块溶骨病	da kuai rong gu bing	1
+大块骨溶解	da kuai gu rong jie	1
+大多角骨结节	da duo jiao gu jie jie	1
+大孔脑膜瘤	da kong nao mo liu	1
+大寒犯肺证	da han fan fei zheng	1
+大寒肺热证	da han fei re zheng	1
+大小便未解	da xiao bian wei jie	1
+大张皮移植术	da zhang pi yi zhi shu	1
+大斑块副银屑病	da ban kuai fu yin xie bing	1
+大气性缺氧	da qi xing que yang	1
+大气道狭窄	da qi dao xia zhai	1
+大气道陷闭	da qi dao xian bi	1
+大汗腺囊瘤	da han xian nang liu	1
+大泡性皮炎	da pao xing pi yan	1
+大泡性角膜炎	da pao xing jiao mo yan	1
+大泡性角膜病	da pao xing jiao mo bing	1
+大涎腺良性肿瘤	da xian xian liang xing zhong liu	1
+大清创缝合	da qing chuang feng he	1
+大疱性荨麻疹	da pao xing xun ma zhen	1
+大疱性鱼鳞病	da pao xing yu lin bing	1
+大直径股骨头	da zhi jing gu gu tou	1
+大细胞棘皮瘤	da xi bao ji pi liu	1
+大网膜切除术	da wang mo qie chu shu	1
+大网膜包肝术	da wang mo bao gan shu	1
+大网膜包肾术	da wang mo bao shen shu	1
+大网膜恶性肿瘤	da wang mo e xing zhong liu	1
+大网膜机化	da wang mo ji hua	1
+大网膜活检术	da wang mo huo jian shu	1
+大网膜移植术	da wang mo yi zhi shu	1
+大网膜良性肿瘤	da wang mo liang xing zhong liu	1
+大肠克隆氏病	da chang ke long shi bing	1
+大肠切开术	da chang qie kai shu	1
+大肠切开活检术	da chang qie kai huo jian shu	1
+大肠吻合修正术	da chang wen he xiu zheng shu	1
+大肠大肠吻合术	da chang da chang wen he shu	1
+大肠局部灌注	da chang ju bu guan zhu	1
+大肠急躁症	da chang ji zao zheng	1
+大肠杆菌性肺炎	da chang gan jun xing fei yan	1
+大肠杆菌感染	da chang gan jun gan ran	1
+大肠杆菌肠炎	da chang gan jun chang yan	1
+大肠段分离术	da chang duan fen li shu	1
+大肠津亏证	da chang jin kui zheng	1
+大肠活检术	da chang huo jian shu	1
+大肠湿热证	da chang shi re zheng	1
+大肠炎性息肉	da chang yan xing xi rou	1
+大肠直肠吻合术	da chang zhi chang wen he shu	1
+大肠直肠癌	da chang zhi chang ai	1
+大肠结热证	da chang jie re zheng	1
+大肠肿瘤切除术	da chang zhong liu qie chu shu	1
+大肠良性肿瘤	da chang liang xing zhong liu	1
+大肠节段性肠炎	da chang jie duan xing chang yan	1
+大肠虚寒证	da chang xu han zheng	1
+大肠血管瘤	da chang xue guan liu	1
+大肠造口修正术	da chang zao kou xiu zheng shu	1
+大肠部分切除术	da chang bu fen qie chu shu	1
+大肠镜检查	da chang jing jian cha	1
+大脑下静脉	da nao xia jing mai	1
+大脑中浅静脉	da nao zhong qian jing mai	1
+大脑中深静脉	da nao zhong shen jing mai	1
+大脑前静脉	da nao qian jing mai	1
+大脑半球切除术	da nao ban qiu qie chu shu	1
+大脑外侧窝	da nao wai ce wo	1
+大脑大静脉池	da nao da jing mai chi	1
+大脑封闭术	da nao feng bi shu	1
+大脑性瘫痪	da nao xing tan huan	1
+大脑性麻痹	da nao xing ma bi	1
+大脑浅静脉	da nao qian jing mai	1
+大脑着色真菌病	da nao zhuo se zhen jun bing	1
+大脑纵裂池	da nao zong lie chi	1
+大脑脚综合征	da nao jiao zong he zheng	1
+大脑视皮层	da nao shi pi ceng	1
+大腿截断术	da tui jie duan shu	1
+大腿断肢再植术	da tui duan zhi zai zhi shu	1
+大腿游离植皮术	da tui you li zhi pi shu	1
+大腿肌后群	da tui ji hou qun	1
+大自然不足症	da zi ran bu zu zheng	1
+大血管移位	da xue guan yi wei	1
+大血管转位	da xue guan zhuan wei	1
+大阴唇恶性肿瘤	da yin chun e xing zhong liu	1
+大隐静脉切除术	da yin jing mai qie chu shu	1
+大隐静脉剥脱术	da yin jing mai bao tuo shu	1
+大隐静脉结扎术	da yin jing mai jie za shu	1
+大麻使用障碍	da ma shi yong zhang ai	1
+大麻剧吐症	da ma ju tu zheng	1
+天使人综合征	tian shi ren zong he zheng	1
+天生臭脸综合征	tian sheng chou lian zong he zheng	1
+天行赤眼暴翳病	tian xing chi yan bao yi bing	1
+天行赤眼病	tian xing chi yan bing	1
+太阳水痞证	tai yang shui pi zheng	1
+太阳火逆证	tai yang huo ni zheng	1
+太阳痰气痞证	tai yang tan qi pi zheng	1
+太阳结胸证	tai yang jie xiong zheng	1
+太阳脏结证	tai yang zang jie zheng	1
+太阳蓄水证	tai yang xu shui zheng	1
+太阳蓄血证	tai yang xu xue zheng	1
+太阳表实证	tai yang biao shi zheng	1
+太阳表虚证	tai yang biao xu zheng	1
+太阴兼表证	tai yin jian biao zheng	1
+太阴腹痛证	tai yin fu tong zheng	1
+太阴虚寒证	tai yin xu han zheng	1
+失匹配负波	shi pi pei fu bo	1
+失张力发作	shi zhang li fa zuo	1
+失用性萎缩	shi yong xing wei suo	1
+失盐性肾炎	shi yan xing shen yan	1
+失盐综合征	shi yan zong he zheng	1
+失神经支配	shi shen jing zhi pei	1
+失钾性肾病	shi jia xing shen bing	1
+头低脚高位	tou di jiao gao wei	1
+头发移植术	tou fa yi zhi shu	1
+头发移植物	tou fa yi zhi wu	1
+头后大直肌	tou hou da zhi ji	1
+头后小直肌	tou hou xiao zhi ji	1
+头外侧直肌	tou wai ce zhi ji	1
+头影描绘图	tou ying miao hui tu	1
+头影测量学	tou ying ce liang xue	1
+头正中静脉	tou zheng zhong jing mai	1
+头皮再植术	tou pi zai zhi shu	1
+头皮取皮术	tou pi qu pi shu	1
+头皮外伤清创术	tou pi wai shang qing chuang shu	1
+头皮病损切除术	tou pi bing sun qie chu shu	1
+头皮缺损修复术	tou pi que sun xiu fu shu	1
+头皮肿块切除术	tou pi zhong kuai qie chu shu	1
+头皮肿物切除术	tou pi zhong wu qie chu shu	1
+头皮肿瘤切除术	tou pi zhong liu qie chu shu	1
+头皮血肿抽吸术	tou pi xue zhong chou xi shu	1
+头皮部痒疹	tou pi bu yang zhen	1
+头皮钳助产术	tou pi qian zhu chan shu	1
+头目不清利	tou mu bu qing li	1
+头眩偏痛痧	tou xuan pian tong sha	1
+头胸石膏固定术	tou xiong shi gao gu ding shu	1
+头部乳头状皮炎	tou bu ru tou zhuang pi yan	1
+头部伤口清创术	tou bu shang kou qing chuang shu	1
+头部内伤病	tou bu nei shang bing	1
+头部多发性损伤	tou bu duo fa xing sun shang	1
+头部断层造影术	tou bu duan ceng zao ying shu	1
+头部毛囊周围炎	tou bu mao nang zhou wei yan	1
+头部的肌肉	tou bu de ji rou	1
+头部窦道切除术	tou bu dou dao qie chu shu	1
+头部绷带法	tou bu beng dai fa	1
+头部蜂窝织炎	tou bu feng wo zhi yan	1
+头面颈植皮术	tou mian jing zhi pi shu	1
+头面颈血管瘤	tou mian jing xue guan liu	1
+头颅定位器	tou lu ding wei qi	1
+头颈面烧伤	tou jing mian shao shang	1
+夸希奥科病	kua xi ao ke bing	1
+夸赛纳森林病	kua sai na sen lin bing	1
+奇异果过敏	qi yi guo guo min	1
+奈恩综合征	nai en zong he zheng	1
+奈泽洛夫综合征	nai ze luo fu zong he zheng	1
+奈瑟氏球菌	nai se shi qiu jun	1
+奎纳缪尔特征	kui na mou er te zheng	1
+套叠性脆发病	tao die xing cui fa bing	1
+套状撕脱伤	tao zhuang si tuo shang	1
+套环绝育术	tao huan jue yu shu	1
+套管胆囊造口术	tao guan dan nang zao kou shu	1
+套管进针法	tao guan jin zhen fa	1
+奥乌二氏病	ao wu er shi bing	1
+奥克二氏线锯	ao ke er shi xian ju	1
+奥克二氏综合征	ao ke er shi zong he zheng	1
+奥利埃氏病	ao li ai shi bing	1
+奥博二氏杆菌	ao bo er shi gan jun	1
+奥卡二氏征	ao ka er shi zheng	1
+奥史密斯综合征	ao shi mi si zong he zheng	1
+奥史综合征	ao shi zong he zheng	1
+奥哈二氏试验	ao ha er shi shi yan	1
+奥富二氏技术	ao fu er shi ji shu	1
+奥富二氏试验	ao fu er shi shi yan	1
+奥尔布赖综合征	ao er bu lai zong he zheng	1
+奥尔德氏综合征	ao er de shi zong he zheng	1
+奥尔泊氏综合征	ao er po shi zong he zheng	1
+奥尼昂尼昂热	ao ni ang ni ang re	1
+奥尼翁尼翁热	ao ni weng ni weng re	1
+奥尼翁尼翁病	ao ni weng ni weng bing	1
+奥弗二氏综合征	ao fu er shi zong he zheng	1
+奥弗综合征	ao fu zong he zheng	1
+奥德二氏综合征	ao de er shi zong he zheng	1
+奥捷二氏试验	ao jie er shi shi yan	1
+奥斯二氏线锯	ao si er shi xian ju	1
+奥斯勒瓦凯氏病	ao si le wa kai shi bing	1
+奥斯勒结节	ao si le jie jie	1
+奥斯皮茨征	ao si pi ci zheng	1
+奥斯科格综合征	ao si ke ge zong he zheng	1
+奥施二氏病	ao shi er shi bing	1
+奥施拉特二氏病	ao shi la te er shi bing	1
+奥朗二氏病	ao lang er shi bing	1
+奥本海姆氏病	ao ben hai mu shi bing	1
+奥特二氏修复术	ao te er shi xiu fu shu	1
+奥特修复术	ao te xiu fu shu	1
+奥特髋修复术	ao te kuan xiu fu shu	1
+奥狄氏括约肌炎	ao di shi kuo yue ji yan	1
+奥瑟史综合征	ao se shi zong he zheng	1
+奥瓦二氏现象	ao wa er shi xian xiang	1
+奥科二氏综合征	ao ke er shi zong he zheng	1
+奥罗普什热	ao luo pu shi re	1
+奥考二氏病	ao kao er shi bing	1
+奥路二氏手术	ao lu er shi shou shu	1
+奥路克二氏手术	ao lu ke er shi shou shu	1
+奥迪二氏综合征	ao di er shi zong he zheng	1
+奥雷二氏区	ao lei er shi qu	1
+奥雷二氏带	ao lei er shi dai	1
+奥雷二氏间隙	ao lei er shi jian xi	1
+奥韦二氏病	ao wei er shi bing	1
+奥韦郎三氏病	ao wei lang san shi bing	1
+奥齐二氏病	ao qi er shi bing	1
+女人的阴道	nv ren de yin dao	1
+女假两性畸形	nv jia liang xing ji xing	1
+女性乳房瘤	nv xing ru fang liu	1
+女性会阴痛	nv xing hui yin tong	1
+女性前列腺病	nv xing qian lie xian bing	1
+女性化综合征	nv xing hua zong he zheng	1
+女性去势术	nv xing qu shi shu	1
+女性急性盆腔炎	nv xing ji xing pen qiang yan	1
+女性性唤起障碍	nv xing xing huan qi zhang ai	1
+女性性腺切除术	nv xing xing xian qie chu shu	1
+女性携带者	nv xing xie dai zhe	1
+女性生殖器病	nv xing sheng zhi qi bing	1
+女性盆腔廓清术	nv xing pen qiang kuo qing shu	1
+女性盆腔腹膜炎	nv xing pen qiang fu mo yan	1
+女性盆腔血肿	nv xing pen qiang xue zhong	1
+女阴干枯病	nv yin gan ku bing	1
+女阴干枯症	nv yin gan ku zheng	1
+女阴萎缩性皮炎	nv yin wei suo xing pi yan	1
+如虫行皮中	ru chong xing pi zhong	1
+妇人月经不调	fu ren yue jing bu tiao	1
+妇女月经不调	fu nv yue jing bu tiao	1
+妇科内分泌学	fu ke nei fen mi xue	1
+妇科内分泌疾病	fu ke nei fen mi ji bing	1
+妇科疑难杂症	fu ke yi nan za zheng	1
+妇科肿瘤组	fu ke zhong liu zu	1
+妊娠丘疹性皮炎	ren shen qiu zhen xing pi yan	1
+妊娠合并肝病	ren shen he bing gan bing	1
+妊娠合并肾病	ren shen he bing shen bing	1
+妊娠多形疹	ren shen duo xing zhen	1
+妊娠性痒疹	ren shen xing yang zhen	1
+妊娠恶阻病	ren shen e zu bing	1
+妊娠期宫腔感染	ren shen qi gong qiang gan ran	1
+妊娠期尿道感染	ren shen qi niao dao gan ran	1
+妊娠期阑尾炎	ren shen qi lan wei yan	1
+妊娠期静脉炎	ren shen qi jing mai yan	1
+妊娠毒血疹	ren shen du xue zhen	1
+妊娠清除术	ren shen qing chu shu	1
+妊娠胆汁淤积症	ren shen dan zhi yu ji zheng	1
+妊娠腹痛病	ren shen fu tong bing	1
+妊娠葡萄胎	ren shen pu tao tai	1
+妊娠诊断剂	ren shen zhen duan ji	1
+妊辰期龈炎	ren chen qi yin yan	1
+威利综合征	wei li zong he zheng	1
+威尔森氏症	wei er sen shi zheng	1
+威策尔胃造口术	wei ce er wei zao kou shu	1
+婴儿丘疹性皮炎	ying er qiu zhen xing pi yan	1
+婴儿假性白血病	ying er jia xing bai xue bing	1
+婴儿型肾多囊病	ying er xing shen duo nang bing	1
+婴儿性偏瘫	ying er xing pian tan	1
+婴儿性痉挛	ying er xing jing luan	1
+婴儿手足搐搦症	ying er shou zu chu nuo zheng	1
+婴儿支气管炎	ying er zhi qi guan yan	1
+婴儿支气管肺炎	ying er zhi qi guan fei yan	1
+婴儿期创伤	ying er qi chuang shang	1
+婴儿松软综合征	ying er song ruan zong he zheng	1
+婴儿猝死症	ying er cu si zheng	1
+婴儿瘁死综合征	ying er cui si zong he zheng	1
+婴儿肌纤维瘤病	ying er ji xian wei liu bing	1
+婴儿肢痛症	ying er zhi tong zheng	1
+婴儿肢端脓疱病	ying er zhi duan nong pao bing	1
+婴儿脂溢性皮炎	ying er zhi yi xing pi yan	1
+婴儿闷热综合征	ying er men re zong he zheng	1
+婴儿鞘膜积液	ying er qiao mo ji ye	1
+媒体狂热症	mei ti kuang re zheng	1
+嫉妒妄想型	ji du wang xiang xing	1
+嫉妒妄想症	ji du wang xiang zheng	1
+嫌色细胞腺瘤	xian se xi bao xian liu	1
+子宫主韧带	zi gong zhu ren dai	1
+子宫体恶性肿瘤	zi gong ti e xing zhong liu	1
+子宫体良性肿瘤	zi gong ti liang xing zhong liu	1
+子宫全切术	zi gong quan qie shu	1
+子宫全切除术	zi gong quan qie chu shu	1
+子宫内低氧症	zi gong nei di yang zheng	1
+子宫内翻复位术	zi gong nei fan fu wei shu	1
+子宫内膜切除术	zi gong nei mo qie chu shu	1
+子宫内膜原位癌	zi gong nei mo yuan wei ai	1
+子宫内膜样腺癌	zi gong nei mo yang xian ai	1
+子宫内膜活检术	zi gong nei mo huo jian shu	1
+子宫内膜病	zi gong nei mo bing	1
+子宫内膜瘤	zi gong nei mo liu	1
+子宫内输血	zi gong nei shu xue	1
+子宫切开取胎术	zi gong qie kai qu tai shu	1
+子宫切开探查术	zi gong qie kai tan cha shu	1
+子宫动脉栓塞术	zi gong dong mai shuan se shu	1
+子宫动脉结扎术	zi gong dong mai jie za shu	1
+子宫动脉造影术	zi gong dong mai zao ying shu	1
+子宫动静脉损伤	zi gong dong jing mai sun shang	1
+子宫后倾整复术	zi gong hou qing zheng fu shu	1
+子宫壁妊娠	zi gong bi ren shen	1
+子宫套扎线	zi gong tao zha xian	1
+子宫宫颈修补术	zi gong gong jing xiu bu shu	1
+子宫宫颈切开术	zi gong gong jing qie kai shu	1
+子宫峡恶性肿瘤	zi gong xia e xing zhong liu	1
+子宫底恶性肿瘤	zi gong di e xing zhong liu	1
+子宫性闭经	zi gong xing bi jing	1
+子宫托嵌顿	zi gong tuo qian dun	1
+子宫扩张器	zi gong kuo zhang qi	1
+子宫抽吸刮宫术	zi gong chou xi gua gong shu	1
+子宫旁组织	zi gong pang zu zhi	1
+子宫旁组织炎	zi gong pang zu zhi yan	1
+子宫次全切除术	zi gong ci quan qie chu shu	1
+子宫活检术	zi gong huo jian shu	1
+子宫病害切除术	zi gong bing hai qie chu shu	1
+子宫病损切除术	zi gong bing sun qie chu shu	1
+子宫瘘管闭合术	zi gong lou guan bi he shu	1
+子宫直肠窝	zi gong zhi chang wo	1
+子宫破裂修补术	zi gong po lie xiu bu shu	1
+子宫粘连分离术	zi gong zhan lian fen li shu	1
+子宫粘连松解术	zi gong zhan lian song jie shu	1
+子宫纤维肌瘤	zi gong xian wei ji liu	1
+子宫纵隔切除术	zi gong zong ge qie chu shu	1
+子宫肌瘤切除术	zi gong ji liu qie chu shu	1
+子宫肌瘤剔除术	zi gong ji liu ti chu shu	1
+子宫肌腺瘤	zi gong ji xian liu	1
+子宫肿瘤切除术	zi gong zhong liu qie chu shu	1
+子宫腹壁瘘	zi gong fu bi lou	1
+子宫膀胱瘘	zi gong pang guang lou	1
+子宫角妊娠	zi gong jiao ren shen	1
+子宫还纳术	zi gong hai na shu	1
+子宫避孕器	zi gong bi yun qi	1
+子宫部分切除术	zi gong bu fen qie chu shu	1
+子宫镜检查	zi gong jing jian cha	1
+子宫阴道丛	zi gong yin dao cong	1
+子宫韧带修补术	zi gong ren dai xiu bu shu	1
+子宫颈修补术	zi gong jing xiu bu shu	1
+子宫颈内口	zi gong jing nei kou	1
+子宫颈内膜炎	zi gong jing nei mo yan	1
+子宫颈切除术	zi gong jing qie chu shu	1
+子宫颈妊娠	zi gong jing ren shen	1
+子宫颈延长	zi gong jing yan chang	1
+子宫颈恶性肿瘤	zi gong jing e xing zhong liu	1
+子宫颈悬吊术	zi gong jing xuan diao shu	1
+子宫颈截除术	zi gong jing jie chu shu	1
+子宫颈扩张术	zi gong jing kuo zhang shu	1
+子宫颈水肿	zi gong jing shui zhong	1
+子宫颈活检术	zi gong jing huo jian shu	1
+子宫颈环扎术	zi gong jing huan zha shu	1
+子宫颈畸形	zi gong jing ji xing	1
+子宫颈白斑病	zi gong jing bai ban bing	1
+子宫颈管环扎术	zi gong jing guan huan zha shu	1
+子宫颈糜烂	zi gong jing mi lan	1
+子宫颈结核	zi gong jing jie he	1
+子宫颈缺失	zi gong jing que shi	1
+子宫颈腺囊肿	zi gong jing xian nang zhong	1

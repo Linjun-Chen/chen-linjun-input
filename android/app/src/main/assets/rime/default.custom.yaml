@@ -1,0 +1,5 @@
+patch:
+  __include: suishen_menu.custom:/patch
+  schema_list:
+    - schema: rime_ice
+    - schema: melt_eng

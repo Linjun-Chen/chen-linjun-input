@@ -1,0 +1,1755 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-電工學名詞-兩岸電工學學術名詞 (https://data.gov.tw/dataset/15417, snapshot 2026-12-08).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_electrical
+version: "2026-12-08"
+sort: by_weight
+columns: [text, code, weight]
+...
+一次光源	yi ci guang yuan	1
+一次电压	yi ci dian ya	1
+一次电流	yi ci dian liu	1
+一端口	yi duan kou	1
+一般漫射照明	yi ban man she zhao ming	1
+三叉型可动刀片	san cha xing ke dong dao pian	1
+三次绕组	san ci rao zu	1
+三相中性点电抗器	san xiang zhong xing dian dian kang qi	1
+三色系统	san se xi tong	1
+三角形联结	san jiao xing lian jie	1
+上升特性	shang sheng te xing	1
+下降特性	xia jiang te xing	1
+不利因子	bu li yin zi	1
+不动作值	bu dong zuo zhi	1
+不变光信号	bu bian guang xin hao	1
+不可控联结	bu ke kong lian jie	1
+不接地电压互感器	bu jie di dian ya hu gan qi	1
+不正确动作	bu zheng que dong zuo	1
+不能工作时间	bu neng gong zuo shi jian	1
+不舒适眩光	bu shu shi xuan guang	1
+不规则整步	bu gui ze zheng bu	1
+不透明媒质	bu tou ming mei zhi	1
+不释放值	bu shi fang zhi	1
+专用电动机	zhuan yong dian dong ji	1
+两相运行	liang xiang yun xing	1
+个人剂量当量	ge ren ji liang dang liang	1
+中压绕组	zhong ya rao zu	1
+中子反照率	zhong zi fan zhao lv	1
+中子发生器	zhong zi fa sheng qi	1
+中子增殖	zhong zi zeng zhi	1
+中子密度	zhong zi mi du	1
+中子循环	zhong zi xun huan	1
+中子束	zhong zi shu	1
+中子灵敏材料	zhong zi ling min cai liao	1
+中子转换器	zhong zi zhuan huan qi	1
+中性光楔	zhong xing guang xie	1
+中性导体	zhong xing dao ti	1
+中性点绝缘系统	zhong xing dian jue yuan xi tong	1
+中性阶梯光楔	zhong xing jie ti guang xie	1
+中间视觉	zhong jian shi jue	1
+串励电动机	chuan li dian dong ji	1
+串励绕组	chuan li rao zu	1
+串级控制	chuan ji kong zhi	1
+串联放电间隙	chuan lian fang dian jian xi	1
+串联灯	chuan lian deng	1
+串联电容器	chuan lian dian rong qi	1
+串联电感	chuan lian dian gan	1
+串联谐振试验设备	chuan lian xie zhen shi yan she bei	1
+串联运行	chuan lian yun xing	1
+临界反应堆	lin jie fan ying dui	1
+临界实验	lin jie shi yan	1
+临界尺寸	lin jie chi cun	1
+临界扭力转速	lin jie niu li zhuan su	1
+临界方程	lin jie fang cheng	1
+临界电压	lin jie dian ya	1
+临界电阻	lin jie dian zu	1
+主令开关	zhu ling kai guan	1
+主保护	zhu bao hu	1
+主分接	zhu fen jie	1
+主励磁机	zhu li ci ji	1
+主反馈通道	zhu fan kui tong dao	1
+主标志	zhu biao zhi	1
+主灯光	zhu deng guang	1
+主电极	zhu dian ji	1
+主电路控制器	zhu dian lu kong zhi qi	1
+主磁通	zhu ci tong	1
+主端子	zhu duan zi	1
+主绕组	zhu rao zu	1
+主触点	zhu chu dian	1
+乏时计	fa shi ji	1
+事故危险	shi gu wei xian	1
+事故监测仪	shi gu jian ce yi	1
+二元色调	er yuan se diao	1
+二次光源	er ci guang yuan	1
+二次继电器	er ci ji dian qi	1
+二端元件	er duan yuan jian	1
+二进制信号	er jin zhi xin hao	1
+二进制变量	er jin zhi bian liang	1
+二进制逻辑元件	er jin zhi luo ji yuan jian	1
+云母厚片	yun mu hou pian	1
+互易性	hu yi xing	1
+互补色刺激	hu bu se ci ji	1
+互连三角形联结	hu lian san jiao xing lian jie	1
+互连接线图	hu lian jie xian tu	1
+交变场	jiao bian chang	1
+交变梯度聚焦	jiao bian ti du ju jiao	1
+交变灯光	jiao bian deng guang	1
+交流偏磁记录技术	jiao liu pian ci ji lu ji shu	1
+交流分量	jiao liu fen liang	1
+交流变流器	jiao liu bian liu qi	1
+交流变流因数	jiao liu bian liu yin shu	1
+交流换向器电动机	jiao liu huan xiang qi dian dong ji	1
+交流换向器电机	jiao liu huan xiang qi dian ji	1
+交流滤波器	jiao liu lv bo qi	1
+交流电压变换器	jiao liu dian ya bian huan qi	1
+交流电压变流器	jiao liu dian ya bian liu qi	1
+交直流两用电动机	jiao zhi liu liang yong dian dong ji	1
+交联绝缘	jiao lian jue yuan	1
+交轴同步电抗	jiao zhou tong bu dian kang	1
+交轴瞬态开路时间常数	jiao zhou shun tai kai lu shi jian chang shu	1
+交轴瞬态电压	jiao zhou shun tai dian ya	1
+交轴瞬态电抗	jiao zhou shun tai dian kang	1
+交轴瞬态短路时间常数	jiao zhou shun tai duan lu shi jian chang shu	1
+亮度因数	liang du yin shu	1
+人力储能操作	ren li chu neng cao zuo	1
+人力控制	ren li kong zhi	1
+人力操作机构	ren li cao zuo ji gou	1
+介质击穿	jie zhi ji chuan	1
+介质加热	jie zhi jia re	1
+介质极化	jie zhi ji hua	1
+介质耗损	jie zhi hao sun	1
+介质试验	jie zhi shi yan	1
+他冷式电机	ta leng shi dian ji	1
+他励电动机	ta li dian dong ji	1
+代时间	dai shi jian	1
+价值函数	jia zhi han shu	1
+份额比	fen e bi	1
+伊尔格纳系统	yi er ge na xi tong	1
+传导噪声	chuan dao zao sheng	1
+传播常数	chuan bo chang shu	1
+伴热垫	ban re dian	1
+伺服电机执行器	si fu dian ji zhi xing qi	1
+伽伐尼电池	ga fa ni dian chi	1
+位移因数	wei yi yin shu	1
+作用连线	zuo yong lian xian	1
+使用极限	shi yong ji xian	1
+使能信号	shi neng xin hao	1
+侧向弯度	ce xiang wan du	1
+侧向放电	ce xiang fang dian	1
+便携式矿井用灯具	bian xie shi kuang jing yong deng ju	1
+俄歇效应	e xie xiao ying	1
+保护导体	bao hu dao ti	1
+保护比	bao hu bi	1
+保护电压互感器	bao hu dian ya hu gan qi	1
+保护电流互感器	bao hu dian liu hu gan qi	1
+保护电阻器	bao hu dian zu qi	1
+保持作用	bao chi zuo yong	1
+保梯电抗	bao ti dian kang	1
+信号复示器	xin hao fu shi qi	1
+信号指示器	xin hao zhi shi qi	1
+信号电路	xin hao dian lu	1
+信息损失	xin xi sun shi	1
+修正因数	xiu zheng yin shu	1
+修理单位	xiu li dan wei	1
+倍增极	bei zeng ji	1
+倒向开关	dao xiang kai guan	1
+倒扳开关	dao ban kai guan	1
+倾斜端头	qing xie duan tou	1
+假设始发事件	jia she shi fa shi jian	1
+偏置放大器	pian zhi fang da qi	1
+偏置继电器	pian zhi ji dian qi	1
+偏转器	pian zhuan qi	1
+偏转电压	pian zhuan dian ya	1
+偏转电极	pian zhuan dian ji	1
+偏转磁铁	pian zhuan ci tie	1
+停闪频率	ting shan pin lv	1
+偶然失效	ou ran shi xiao	1
+偶然失效期	ou ran shi xiao qi	1
+偶然符合	ou ran fu he	1
+储能操作机构	chu neng cao zuo ji gou	1
+储能电容器	chu neng dian rong qi	1
+允许式保护	yun xu shi bao hu	1
+元件表	yuan jian biao	1
+充油套管	chong you tao guan	1
+充电电阻器	chong dian dian zu qi	1
+光中子	guang zhong zi	1
+光亮度阈值	guang liang du yu zhi	1
+光亮的	guang liang de	1
+光化学剂量	guang hua xue ji liang	1
+光化性	guang hua xing	1
+光反射比	guang fan she bi	1
+光学辐射	guang xue fu she	1
+光度测量	guang du ce liang	1
+光损失因数	guang sun shi yin shu	1
+光效应	guang xiao ying	1
+光核反应	guang he fan ying	1
+光照疗法	guang zhao liao fa	1
+光电发射器件	guang dian fa she qi jian	1
+光电峰	guang dian feng	1
+光纤软线	guang xian ruan xian	1
+光致发光的辐射产额	guang zhi fa guang de fu she chan e	1
+光致发光的量子产额	guang zhi fa guang de liang zi chan e	1
+光视效率	guang shi xiao lv	1
+光谱光度计	guang pu guang du ji	1
+光谱辐射计	guang pu fu she ji	1
+光退敏作用	guang tui min zuo yong	1
+光透射比	guang tou she bi	1
+光通量维护系数	guang tong liang wei hu xi shu	1
+光阴极	guang yin ji	1
+克雷默系统	ke lei mo xi tong	1
+全控联结	quan kong lian jie	1
+全球照度	quan qiu zhao du	1
+全身计数器	quan shen ji shu qi	1
+全辐射体	quan fu she ti	1
+公众照射	gong zhong zhao she	1
+公称输出功率	gong cheng shu chu gong lv	1
+共线的	gong xian de	1
+共面的	gong mian di	1
+关断时间	guan duan shi jian	1
+兴奋纯度	xing fen chun du	1
+内反射比	nei fan she bi	1
+内绝缘	nei jue yuan	1
+内转换系数	nei zhuan huan xi shu	1
+内部放电	nei bu fang dian	1
+冲击惯性	chong ji guan xing	1
+冲击放电电压	chong ji fang dian dian ya	1
+冲击方波	chong ji fang bo	1
+冲击检流计	chong ji jian liu ji	1
+冲击电压试验	chong ji dian ya shi yan	1
+冲击电流发生器	chong ji dian liu fa sheng qi	1
+冲击电流试验	chong ji dian liu shi yan	1
+冲击耐受电压	chong ji nai shou dian ya	1
+冲击脉冲	chong ji mai chong	1
+冲洗组件	chong xi zu jian	1
+冷停堆	leng ting dui	1
+冷却剂总活度监测仪	leng que ji zong huo du jian ce yi	1
+冷却媒质	leng que mei zhi	1
+冷等离子体	leng deng li zi ti	1
+冷阴极灯	leng yin ji deng	1
+净容积	jing rong ji	1
+净空间	jing kong jian	1
+减光因数	jian guang yin shu	1
+减负荷	jian fu he	1
+几何曲率	ji he qu lv	1
+几何衰减	ji he shuai jian	1
+凸极电机	tu ji dian ji	1
+出线盒	chu xian he	1
+分励脱扣器	fen li tuo kou qi	1
+分压比	fen ya bi	1
+分布光度计	fen bu guang du ji	1
+分布参数电路	fen bu can shu dian lu	1
+分布温度	fen bu wen du	1
+分布电阻	fen bu dian zu	1
+分布绕组	fen bu rao zu	1
+分布辐射计	fen bu fu she ji	1
+分支回路	fen zhi hui lu	1
+分支接头	fen zhi jie tou	1
+分断时间	fen duan shi jian	1
+分断电流	fen duan dian liu	1
+分断能力试验	fen duan neng li shi yan	1
+分析磁铁	fen xi ci tie	1
+分段器	fen duan qi	1
+分段绝缘器	fen duan jue yuan qi	1
+分流电阻器	fen liu dian zu qi	1
+分路转换	fen lu zhuan huan	1
+分辨时间	fen bian shi jian	1
+分隔电容器	fen ge dian rong qi	1
+切伦科夫探测器	qie lun ke fu tan ce qi	1
+切换函数	qie huan han shu	1
+初充电	chu chong dian	1
+初始电压	chu shi dian ya	1
+初始瞬态电抗	chu shi shun tai dian kang	1
+初始裂变产额	chu shi lie bian chan e	1
+初相位	chu xiang wei	1
+初级冷却介质	chu ji leng que jie zhi	1
+初级电路	chu ji dian lu	1
+初级辐射	chu ji fu she	1
+判别元件	pan bie yuan jian	1
+利用因数	li yong yin shu	1
+制动电动机	zhi dong dian dong ji	1
+刷形放电	shua xing fang dian	1
+刻度因数	ke du yin shu	1
+前向波	qian xiang bo	1
+前节距	qian jie ju	1
+剩余压力	sheng yu ya li	1
+剩余电压	sheng yu dian ya	1
+剩余电极化	sheng yu dian ji hua	1
+剩余电极化强度	sheng yu dian ji hua qiang du	1
+剩余释热	sheng yu shi re	1
+副励磁机	fu li ci ji	1
+功率区段	gong lv qu duan	1
+功率增益	gong lv zeng yi	1
+功率方向继电器	gong lv fang xiang ji dian qi	1
+功能性绝缘	gong neng xing jue yuan	1
+功能性试验	gong neng xing shi yan	1
+功能框	gong neng kuang	1
+功能适度劣化	gong neng shi du lie hua	1
+功能链	gong neng lian	1
+加伸轴	jia shen zhou	1
+加强馈电线	jia qiang kui dian xian	1
+加热电阻器	jia re dian zu qi	1
+加速器控制系统	jia su qi kong zhi xi tong	1
+加速器驱动系统	jia su qi qu dong xi tong	1
+加速场	jia su chang	1
+加速场频率	jia su chang pin lv	1
+加速度试验	jia su du shi yan	1
+加速梯度	jia su ti du	1
+加速电子	jia su dian zi	1
+加速电极	jia su dian ji	1
+加速相位	jia su xiang wei	1
+加速管	jia su guan	1
+加速腔	jia su qiang	1
+加速转矩	jia su zhuan ju	1
+加速长度	jia su chang du	1
+加速间隙	jia su jian xi	1
+动作剩余电流	dong zuo sheng yu dian liu	1
+动作指示器	dong zuo zhi shi qi	1
+动作计数器	dong zuo ji shu qi	1
+动力操作机构	dong li cao zuo ji gou	1
+动态力学试验	dong tai li xue shi yan	1
+动断触头	dong duan chu tou	1
+动断触点	dong duan chu dian	1
+动稳定电流	dong wen ding dian liu	1
+动触点	dong chu dian	1
+动量压缩	dong liang ya suo	1
+励弧管	li hu guan	1
+励磁变阻器	li ci bian zu qi	1
+励磁响应	li ci xiang ying	1
+励磁响应比	li ci xiang ying bi	1
+励磁机响应	li ci ji xiang ying	1
+励磁调节器	li ci tiao jie qi	1
+勒布朗克联结	le bu lang ke lian jie	1
+匹配用电压互感器	pi pei yong dian ya hu gan qi	1
+升压机	sheng ya ji	1
+升降式悬挂灯具	sheng jiang shi xuan gua deng ju	1
+半导电漆	ban dao dian qi	1
+半自动操作	ban zi dong cao zuo	1
+半间接照明	ban jian jie zhao ming	1
+单一故障准则	dan yi gu zhang zhun ze	1
+单层绕组	dan ceng rao zu	1
+单机运行	dan ji yun xing	1
+单极电机	dan ji dian ji	1
+单独驱动	dan du qu dong	1
+单相系统	dan xiang xi tong	1
+单稳态多谐振荡器	dan wen tai duo xie zhen dang qi	1
+单线电路	dan xian dian lu	1
+单色刺激	dan se ci ji	1
+卡口销钉	ka kou xiao ding	1
+压制玻璃灯	ya zhi bo li deng	1
+压纸板	ya zhi ban	1
+压缩空气断路器	ya suo kong qi duan lu qi	1
+压缩零位仪表	ya suo ling wei yi biao	1
+压降特性	ya jiang te xing	1
+原发性失效	yuan fa xing shi xiao	1
+原电池腐蚀	yuan dian chi fu shi	1
+原级光度标准器	yuan ji guang du biao zhun qi	1
+去污因数	qu wu yin shu	1
+参照照明体	can zhao zhao ming ti	1
+双功能电压互感器	shuang gong neng dian ya hu gan qi	1
+双叠绕组	shuang die rao zu	1
+双向晶体管	shuang xiang jing ti guan	1
+双换向器电动机	shuang huan xiang qi dian dong ji	1
+双接触导线系统	shuang jie chu dao xian xi tong	1
+双波绕组	shuang bo rao zu	1
+双稳态元件	shuang wen tai yuan jian	1
+双线绕组	shuang xian rao zu	1
+双绕组变压器	shuang rao zu bian ya qi	1
+双绕组同步发电机	shuang rao zu tong bu fa dian ji	1
+双金属导体	shuang jin shu dao ti	1
+反向击穿	fan xiang ji chuan	1
+反向工作峰值电压	fan xiang gong zuo feng zhi dian ya	1
+反向恢复时间	fan xiang hui fu shi jian	1
+反向转移导纳	fan xiang zhuan yi dao na	1
+反向转移阻抗	fan xiang zhuan yi zu kang	1
+反向重复峰值电压	fan xiang chong fu feng zhi dian ya	1
+反向阻断状态	fan xiang zu duan zhuang tai	1
+反向阻断间隔	fan xiang zu duan jian ge	1
+反型层	fan xing ceng	1
+反射层控制	fan she ceng kong zhi	1
+反射式聚光灯	fan she shi ju guang deng	1
+反射投影仪	fan she tou ying yi	1
+反射眩光	fan she xuan guang	1
+反射计测量值	fan she ji ce liang zhi	1
+反应堆冷却剂	fan ying dui leng que ji	1
+反应堆安全壳	fan ying dui an quan ke	1
+反应堆容器	fan ying dui rong qi	1
+反应性仪	fan ying xing yi	1
+反时限继电器	fan shi xian ji dian qi	1
+反激变流器	fan ji bian liu qi	1
+反馈控制系统	fan kui kong zhi xi tong	1
+反馈通道	fan kui tong dao	1
+发光中心	fa guang zhong xin	1
+发光范围	fa guang fan wei	1
+发光顶棚	fa guang ding peng	1
+发夹式线圈	fa jia shi xian quan	1
+发射极端	fa she ji duan	1
+发射物质	fa she wu zhi	1
+发射频谱	fa she pin pu	1
+发电机变压器	fa dian ji bian ya qi	1
+取样示波器	qu yang shi bo qi	1
+受控源	shou kong yuan	1
+受控电压源	shou kong dian ya yuan	1
+受控电流源	shou kong dian liu yuan	1
+受控系统	shou kong xi tong	1
+受过培训的人员	shou guo pei xun de ren yuan	1
+受过培训的电气人员	shou guo pei xun de dian qi ren yuan	1
+变换系数	bian huan xi shu	1
+变极调速	bian ji tiao su	1
+变流因数	bian liu yin shu	1
+变速电动机	bian su dian dong ji	1
+变阻起动器	bian zu qi dong qi	1
+叠加定理	die jia ding li	1
+叠片机座	die pian ji zuo	1
+可互换的	ke hu huan de	1
+可动元件	ke dong yuan jian	1
+可动电接触	ke dong dian jie chu	1
+可及面	ke ji mian	1
+可控整流器	ke kong zheng liu qi	1
+可燃毒物	ke ran du wu	1
+可移式灯具	ke yi shi deng ju	1
+可调式灯具	ke tiao shi deng ju	1
+可转换材料	ke zhuan huan cai liao	1
+可转换核素	ke zhuan huan he su	1
+可逆起动器	ke ni qi dong qi	1
+可靠性与维修性保证	ke kao xing yu wei xiu xing bao zheng	1
+可靠性测定试验	ke kao xing ce ding shi yan	1
+可靠性管理	ke kao xing guan li	1
+可靠性计划	ke kao xing ji hua	1
+可靠性预计	ke kao xing yu ji	1
+可靠性验证试验	ke kao xing yan zheng shi yan	1
+各向同性漫反射	ge xiang tong xing man fan she	1
+各向同性漫透射	ge xiang tong xing man tou she	1
+合金结	he jin jie	1
+吊线夹	diao xian jia	1
+同心式线圈	tong xin shi xian quan	1
+同心绕组	tong xin rao zu	1
+同极电机	tong ji dian ji	1
+同步加速器振荡	tong bu jia su qi zhen dang	1
+同步指示器	tong bu zhi shi qi	1
+同步电抗	tong bu dian kang	1
+同步调相机	tong bu tiao xiang ji	1
+同步阻抗	tong bu zu kang	1
+后向波	hou xiang bo	1
+吸收剂量率仪	xi shou ji liang lv yi	1
+吸收式冰箱	xi shou shi bing xiang	1
+吸收式制冷器具	xi shou shi zhi leng qi ju	1
+吸收电流	xi shou dian liu	1
+吸收钳	xi shou qian	1
+吹弧线圈	chui hu xian quan	1
+周期工作制	zhou qi gong zuo zhi	1
+呼吸装置	hu xi zhuang zhi	1
+喀呖声	ka li sheng	1
+喷墨记录仪	pen mo ji lu yi	1
+喷射式熔断器	pen she shi rong duan qi	1
+噪声试验	zao sheng shi yan	1
+囊封式绕组	nang feng shi rao zu	1
+四端环流器	si duan huan liu qi	1
+回流电缆	hui liu dian lan	1
+回流电路	hui liu dian lu	1
+回馈制动	hui kui zhi dong	1
+固定电接触	gu ding dian jie chu	1
+固有安全	gu you an quan	1
+固有电压调整率	gu you dian ya tiao zheng lv	1
+固有能力	gu you neng li	1
+固有衰减	gu you shuai jian	1
+圆盘形记录仪	yuan pan xing ji lu yi	1
+地道灯具	di dao deng ju	1
+场强计	chang qiang ji	1
+场致发光光源	chang zhi fa guang guang yuan	1
+场致发光板	chang zhi fa guang ban	1
+均压线	jun ya xian	1
+均压罩	jun ya zhao	1
+均衡速度	jun heng su du	1
+坎德拉每平方米	kan de la mei ping fang mi	1
+基准灯	ji zhun deng	1
+基准照明	ji zhun zhao ming	1
+基准镇流器	ji zhun zhen liu qi	1
+基波功率	ji bo gong lv	1
+基波频率	ji bo pin lv	1
+基点速度	ji dian su du	1
+堵转试验	du zhuan shi yan	1
+增压变压器	zeng ya bian ya qi	1
+增殖增益	zeng zhi zeng yi	1
+增殖比	zeng zhi bi	1
+增益裕度	zeng yi yu du	1
+增量剂	zeng liang ji	1
+增量磁滞回线	zeng liang ci zhi hui xian	1
+壁灯灯具	bi deng deng ju	1
+复位机构	fu wei ji gou	1
+复共轭矩阵	fu gong e ju zhen	1
+复功率	fu gong lv	1
+复励绕组	fu li rao zu	1
+复合套管	fu he tao guan	1
+复合灯	fu he deng	1
+复合误差	fu he wu cha	1
+复合速率	fu he su lv	1
+复对四线组	fu dui si xian zu	1
+复导纳	fu dao na	1
+复归值	fu gui zhi	1
+复归时间	fu gui shi jian	1
+复归比	fu gui bi	1
+复磁导率	fu ci dao lv	1
+复示器	fu shi qi	1
+复辉点	fu hui dian	1
+复阻抗	fu zu kang	1
+外推电离室	wai tui dian li shi	1
+外推边界	wai tui bian jie	1
+外施电压	wai shi dian ya	1
+外特性	wai te xing	1
+外连导线	wai lian dao xian	1
+外部熄断	wai bu xi duan	1
+外阴极计数管	wai yin ji ji shu guan	1
+多导体电缆	duo dao ti dian lan	1
+多相换向器电动机	duo xiang huan xiang qi dian dong ji	1
+多路传输系统	duo lu chuan shu xi tong	1
+多重联结	duo chong lian jie	1
+大半波	da ban bo	1
+大气暴露试验	da qi bao lu shi yan	1
+大气条件修正因数	da qi tiao jian xiu zheng yin shu	1
+天文日照时间	tian wen ri zhao shi jian	1
+太平门照明	tai ping men zhao ming	1
+失效判据	shi xiao pan ju	1
+失效率加速因子	shi xiao lv jia su yin zi	1
+失能眩光	shi neng xuan guang	1
+夹持机构	jia chi ji gou	1
+套筒轴承	tao tong zhou cheng	1
+套管式电流互感器	tao guan shi dian liu hu gan qi	1
+套管试验分接	tao guan shi yan fen jie	1
+子体产物	zi ti chan wu	1
+安全动作	an quan dong zuo	1
+安全因数	an quan yin shu	1
+安全对地工作电压	an quan dui di gong zuo dian ya	1
+安全照明	an quan zhao ming	1
+安全电路	an quan dian lu	1
+安全阻抗	an quan zu kang	1
+安培导体	an pei dao ti	1
+安时计	an shi ji	1
+完全漫反射体	wan quan man fan she ti	1
+完全漫透射体	wan quan man tou she ti	1
+宏观截面	hong guan jie mian	1
+定值器	ding zhi qi	1
+定向灯光	ding xiang deng guang	1
+定向照明	ding xiang zhao ming	1
+定时限继电器	ding shi xian ji dian qi	1
+实体单元	shi ti dan yuan	1
+实心导线	shi xin dao xian	1
+室形指数	shi xing zhi shu	1
+容许泄漏	rong xu xie lou	1
+容许液体泄漏	rong xu ye ti xie lou	1
+密封式变压器	mi feng shi bian ya qi	1
+密封式电抗器	mi feng shi dian kang qi	1
+密封源	mi feng yuan	1
+富尔极板	fu er ji ban	1
+富集因数	fu ji yin shu	1
+富集材料	fu ji cai liao	1
+富集程度	fu ji cheng du	1
+寒冷试验	han leng shi yan	1
+对偶网络	dui ou wang luo	1
+对地泄漏电流	dui di xie lou dian liu	1
+对径电压	dui jing dian ya	1
+对接接触	dui jie jie chu	1
+对接触头	dui jie chu tou	1
+对数增益	dui shu zeng yi	1
+对比灵敏度	dui bi ling min du	1
+对流系数	dui liu xi shu	1
+对称偏转	dui chen pian zhuan	1
+对称相控	dui chen xiang kong	1
+导体屏蔽	dao ti ping bi	1
+导体绝缘	dao ti jue yuan	1
+导引电缆	dao yin dian lan	1
+导电漆	dao dian qi	1
+导电的	dao dian de	1
+导电轨	dao dian gui	1
+导管系统	dao guan xi tong	1
+导航标灯	dao hang biao deng	1
+导轴承	dao zhou cheng	1
+导通方向	dao tong fang xiang	1
+导通间隔	dao tong jian ge	1
+封闭式开关板	feng bi shi kai guan ban	1
+小半波	xiao ban bo	1
+尖峰信号	jian feng xin hao	1
+局部放电熄灭电压	ju bu fang dian xi mie dian ya	1
+局部放电起始电压	ju bu fang dian qi shi dian ya	1
+层间绝缘	ceng jian jue yuan	1
+屏蔽接头	ping bi jie tou	1
+峰值电压表	feng zhi dian ya biao	1
+嵌入安装式	qian ru an zhuang shi	1
+嵌入式灯具	qian ru shi deng ju	1
+工作制类型	gong zuo zhi lei xing	1
+工作标准灯	gong zuo biao zhun deng	1
+工厂装备	gong chang zhuang bei	1
+工频耐受电压	gong pin nai shou dian ya	1
+差分电离室	cha fen dian li shi	1
+差动继电器	cha dong ji dian qi	1
+已识别泄漏	yi shi bie xie lou	1
+已识别液体泄漏	yi shi bie ye ti xie lou	1
+带形纸记录仪	dai xing zhi ji lu yi	1
+带形绝缘	dai xing jue yuan	1
+带极性插头	dai ji xing cha tou	1
+带电的	dai dian de	1
+带绝缘电缆	dai jue yuan dian lan	1
+常规试验	chang gui shi yan	1
+幅值控制	fu zhi kong zhi	1
+干扰功率	gan rao gong lv	1
+干扰电压	gan rao dian ya	1
+平均不可用度	ping jun bu ke yong du	1
+平均修复率	ping jun xiu fu lv	1
+平均柱面照度	ping jun zhu mian zhao du	1
+平均自由程	ping jun zi you cheng	1
+平均误差的变差	ping jun wu cha de bian cha	1
+平行的	ping xing de	1
+平衡多相系统	ping heng duo xiang xi tong	1
+平衡电抗器	ping heng dian kang qi	1
+平衡继电器	ping heng ji dian qi	1
+平衡负载	ping heng fu zai	1
+平衡轨道	ping heng gui dao	1
+平面工艺	ping mian gong yi	1
+并励电动机	bing li dian dong ji	1
+并励绕组	bing li rao zu	1
+库仑表	ku lun biao	1
+座式轴承	zuo shi zhou cheng	1
+延长三角形联结	yan chang san jiao xing lian jie	1
+开口三角形联结	kai kou san jiao xing lian jie	1
+开口绕组	kai kou rao zu	1
+开启式电机	kai qi shi dian ji	1
+开尔文电桥	kai er wen dian qiao	1
+开槽触头	kai cao chu tou	1
+开环频率响应	kai huan pin lv xiang ying	1
+开路冷却	kai lu leng que	1
+开路特性	kai lu te xing	1
+开路试验	kai lu shi yan	1
+异常辉光放电	yi chang hui guang fang dian	1
+异常阴极电压降	yi chang yin ji dian ya jiang	1
+异形导线	yi xing dao xian	1
+异步电抗	yi bu dian kang	1
+异步电阻	yi bu dian zu	1
+异步运行	yi bu yun xing	1
+异步阻抗	yi bu zu kang	1
+弓形受电器	gong xing shou dian qi	1
+引弧环	yin hu huan	1
+引燃管	yin ran guan	1
+弦线检流计	xian xian jian liu ji	1
+弧后电流	hu hou dian liu	1
+弧等离子体	hu deng li zi ti	1
+弧触头	hu chu tou	1
+弹性传动装置	tan xing chuan dong zhuang zhi	1
+弹性固定	tan xing gu ding	1
+弹性触头	tan xing chu tou	1
+强迫停运	qiang po ting yun	1
+强迫冷却	qiang po leng que	1
+强迫响应	qiang po xiang ying	1
+强迫循环	qiang po xun huan	1
+强迫换相	qiang po huan xiang	1
+强迫通风	qiang po tong feng	1
+录波器	lu bo qi	1
+彩色刺激	cai se ci ji	1
+影像阻抗	ying xiang zu kang	1
+影条式仪表	ying tiao shi yi biao	1
+径向式电刷	jing xiang shi dian shua	1
+径向通风	jing xiang tong feng	1
+径电压	jing dian ya	1
+徙动长度	xi dong chang du	1
+徙动面积	xi dong mian ji	1
+循环电流	xun huan dian liu	1
+微伏表	wei fu biao	1
+微分作用	wei fen zuo yong	1
+微分电阻	wei fen dian zu	1
+微分磁导率	wei fen ci dao lv	1
+微型灯	wei xing deng	1
+微波发生器	wei bo fa sheng qi	1
+微波回转器	wei bo hui zhuan qi	1
+微波谐振腔	wei bo xie zhen qiang	1
+微观截面	wei guan jie mian	1
+微调控制	wei tiao kong zhi	1
+心式变压器	xin shi bian ya qi	1
+快断开关	kuai duan kai guan	1
+快裂变	kuai lie bian	1
+快裂变因数	kuai lie bian yin shu	1
+快速断路器	kuai su duan lu qi	1
+急充电	ji chong dian	1
+总线耦合器	zong xian ou he qi	1
+恒压发电机	heng ya fa dian ji	1
+恒压变压器	heng ya bian ya qi	1
+恒流制输出电压	heng liu zhi shu chu dian ya	1
+恒流发电机	heng liu fa dian ji	1
+恒流变压器	heng liu bian ya qi	1
+恒速电动机	heng su dian dong ji	1
+惯性常数	guan xing chang shu	1
+感应分流器	gan ying fen liu qi	1
+感应同步器	gan ying tong bu qi	1
+感应器线圈	gan ying qi xian quan	1
+感应子发电机	gan ying zi fa dian ji	1
+感应子电机	gan ying zi dian ji	1
+感应式灯具	gan ying shi deng ju	1
+感应电压试验	gan ying dian ya shi yan	1
+感应耦合器	gan ying ou he qi	1
+感应调压器	gan ying tiao ya qi	1
+感性电路	gan xing dian lu	1
+感生放射性	gan sheng fang she xing	1
+慢化剂控制	man hua ji kong zhi	1
+慢化能力	man hua neng li	1
+慢化长度	man hua chang du	1
+慢化面积	man hua mian ji	1
+成套触点	cheng tao chu dian	1
+戴维南定理	dai wei nan ding li	1
+扇形叶片	shan xing ye pian	1
+扇形灯光	shan xing deng guang	1
+手动复归继电器	shou dong fu gui ji dian qi	1
+扩散工艺	kuo san gong yi	1
+扩散面积	kuo san mian ji	1
+扩散风嘴	kuo san feng zui	1
+投光照明	tou guang zhao ming	1
+投影式聚光灯	tou ying shi ju guang deng	1
+投运试验	tou yun shi yan	1
+拉紧绝缘子	la jin jue yuan zi	1
+拉线绝缘子	la xian jue yuan zi	1
+拐点电压	guai dian dian ya	1
+持续定额	chi xu ding e	1
+持续输出功率	chi xu shu chu gong lv	1
+指套形电离室	zhi tao xing dian li shi	1
+指数实验	zhi shu shi yan	1
+指数装置	zhi shu zhuang zhi	1
+指数运算	zhi shu yun suan	1
+指示熔断器	zhi shi rong duan qi	1
+指示电池	zhi shi dian chi	1
+挡风圈	dang feng quan	1
+振动检流计	zhen dong jian liu ji	1
+振幅磁导率	zhen fu ci dao lv	1
+振荡量	zhen dang liang	1
+损耗比	sun hao bi	1
+换向器节距	huan xiang qi jie ju	1
+换向曲线	huan xiang qu xian	1
+换向极	huan xiang ji	1
+换向片升高片	huan xiang pian sheng gao pian	1
+换向绕组	huan xiang rao zu	1
+换相周期	huan xiang zhou qi	1
+换相失败	huan xiang shi bai	1
+换相电抗	huan xiang dian kang	1
+换相电抗器	huan xiang dian kang qi	1
+换相电路	huan xiang dian lu	1
+换相电阻	huan xiang dian zu	1
+换相组	huan xiang zu	1
+换相阻抗	huan xiang zu kang	1
+排料槽	pai liao cao	1
+排气元件	pai qi yuan jian	1
+排气式避雷器	pai qi shi bi lei qi	1
+排液装置	pai ye zhuang zhi	1
+接地屏蔽	jie di ping bi	1
+接地指示	jie di zhi shi	1
+接地探测器	jie di tan ce qi	1
+接地故障电流	jie di gu zhang dian liu	1
+接地电压互感器	jie di dian ya hu gan qi	1
+接地电抗器	jie di dian kang qi	1
+接地继电器	jie di ji dian qi	1
+接线端子标记	jie xian duan zi biao ji	1
+接触压降	jie chu ya jiang	1
+接触导线	jie chu dao xian	1
+接触电位差	jie chu dian wei cha	1
+接触电动势	jie chu dian dong shi	1
+接通电流	jie tong dian liu	1
+接通能力	jie tong neng li	1
+控制作用	kong zhi zuo yong	1
+控制准确度	kong zhi zhun que du	1
+控制励磁机	kong zhi li ci ji	1
+控制式自整角机	kong zhi shi zi zheng jiao ji	1
+控制极	kong zhi ji	1
+控制组合开关	kong zhi zu he kai guan	1
+控制绕组	kong zhi rao zu	1
+插入单元	cha ru dan yuan	1
+操作线圈	cao zuo xian quan	1
+操作计数器	cao zuo ji shu qi	1
+操动件	cao dong jian	1
+擎住电流	qing zhu dian liu	1
+支柱式电流互感器	zhi zhu shi dian liu hu gan qi	1
+收缩电阻	shou suo dian zu	1
+收集电极	shou ji dian ji	1
+放射性半衰期	fang she xing ban shuai qi	1
+放射性去污	fang she xing qu wu	1
+放射性平衡	fang she xing ping heng	1
+放射性示踪剂	fang she xing shi zong ji	1
+放映灯	fang ying deng	1
+放电电阻器	fang dian dian zu qi	1
+放电能量试验	fang dian neng liang shi yan	1
+放电试验	fang dian shi yan	1
+放电起始试验	fang dian qi shi shi yan	1
+故障树	gu zhang shu	1
+故障防护	gu zhang fang hu	1
+效果散光灯	xiao guo san guang deng	1
+散光灯	san guang deng	1
+散嵌绕组	san qian rao zu	1
+散热件	san re jian	1
+散热体	san re ti	1
+数字器件	shu zi qi jian	1
+数字电阻表	shu zi dian zu biao	1
+数字继电器	shu zi ji dian qi	1
+数字记录仪	shu zi ji lu yi	1
+数字遥测	shu zi yao ce	1
+整定准确度	zheng ding zhun que du	1
+整定时间	zheng ding shi jian	1
+整定范围	zheng ding fan wei	1
+整步继电器	zheng bu ji dian qi	1
+整流因数	zheng liu yin shu	1
+整流式仪表	zheng liu shi yi biao	1
+整流式继电器	zheng liu shi ji dian qi	1
+整距绕组	zheng ju rao zu	1
+斜坡响应	xie po xiang ying	1
+断开位置	duan kai wei zhi	1
+断开电路	duan kai dian lu	1
+断相保护	duan xiang bao hu	1
+断续周期工作制	duan xu zhou qi gong zuo zhi	1
+断续定额	duan xu ding e	1
+断续工作制	duan xu gong zuo zhi	1
+断续控制	duan xu kong zhi	1
+断续流通	duan xu liu tong	1
+方向继电器	fang xiang ji dian qi	1
+方均根纹波因数	fang jun gen wen bo yin shu	1
+施控元件	shi kong yuan jian	1
+旋磁效应	xuan ci xiao ying	1
+旋转悬臂	xuan zhuan xuan bi	1
+无功因数	wu gong yin shu	1
+无定向仪表	wu ding xiang yi biao	1
+无故障工作时间	wu gu zhang gong zuo shi jian	1
+无限介质增殖因数	wu xian jie zhi zeng zhi yin shu	1
+日光照明体	ri guang zhao ming ti	1
+日光轨迹	ri guang gui ji	1
+早期失效期	zao qi shi xiao qi	1
+时间常量区段	shi jian chang liang qu duan	1
+明视觉	ming shi jue	1
+星形联结	xing xing lian jie	1
+星绞对	xing jiao dui	1
+昼光因数	zhou guang yin shu	1
+昼光灯	zhou guang deng	1
+昼光系数的天空分量	zhou guang xi shu de tian kong fen liang	1
+昼光进口	zhou guang jin kou	1
+普朗克定律	pu lang ke ding lv	1
+普朗克轨迹	pu lang ke gui ji	1
+普朗克辐射体	pu lang ke fu she ti	1
+普通灯具	pu tong deng ju	1
+晾干漆	liang gan qi	1
+暂态过电压	zan tai guo dian ya	1
+最佳色刺激	zui jia se ci ji	1
+最初起动电流	zui chu qi dong dian liu	1
+最初起动转矩	zui chu qi dong zhuan ju	1
+最大允许剂量	zui da yun xu ji liang	1
+最大磁导率	zui da ci dao lv	1
+最大连续定额	zui da lian xu ding e	1
+最大需量计	zui da xu liang ji	1
+最小红斑剂量	zui xiao hong ban ji liang	1
+最热点温度	zui re dian wen du	1
+最高允许温度	zui gao yun xu wen du	1
+有功质量	you gong zhi liang	1
+有效剂量当量	you xiao ji liang dang liang	1
+有效原子序数	you xiao yuan zi xu shu	1
+有效增殖因数	you xiao zeng zhi yin shu	1
+有效电抗	you xiao dian kang	1
+有效量程	you xiao liang cheng	1
+有轨电车运输方式	you gui dian che yun shu fang shi	1
+有限互换附件	you xian hu huan fu jian	1
+未带电的	wei dai dian de	1
+未识别泄漏	wei shi bie xie lou	1
+未识别液体泄漏	wei shi bie ye ti xie lou	1
+本征导电	ben zheng dao dian	1
+机场标志灯	ji chang biao zhi deng	1
+机座磁轭	ji zuo ci e	1
+机械耐久性试验	ji xie nai jiu xing shi yan	1
+机电器件	ji dian qi jian	1
+机电的	ji dian de	1
+杀菌辐射	sha jun fu she	1
+杂质带	za zhi dai	1
+杆形受电器	gan xing shou dian qi	1
+杆状导体	gan zhuang dao ti	1
+材料曲率	cai liao qu lv	1
+束流孔	shu liu kong	1
+束流强度	shu liu qiang du	1
+束流能量	shu liu neng liang	1
+束负载	shu fu zai	1
+条件处理	tiao jian chu li	1
+极化电流	ji hua dian liu	1
+极化继电器	ji hua ji dian qi	1
+极性指示器	ji xing zhi shi qi	1
+极性试验	ji xing shi yan	1
+极限电压	ji xian dian ya	1
+极限电流	ji xian dian liu	1
+极零相消	ji ling xiang xiao	1
+构形控制	gou xing kong zhi	1
+架空线网交叉器	jia kong xian wang jiao cha qi	1
+柔性导管	rou xing dao guan	1
+柱状细胞	zhu zhuang xi bao	1
+标准操作冲击	biao zhun cao zuo chong ji	1
+标准电容	biao zhun dian rong	1
+标准绝缘水平	biao zhun jue yuan shui ping	1
+标准试验频率	biao zhun shi yan pin lv	1
+标准雷电冲击截波	biao zhun lei dian chong ji jie bo	1
+标称范围	biao cheng fan wei	1
+标量量	biao liang liang	1
+树脂黏合剂	shu zhi nian he ji	1
+核保安	he bao an	1
+格拉斯曼定律	ge la si man ding lv	1
+格栅灯具	ge zha deng ju	1
+桅杆顶灯	wei gan ding deng	1
+框式绕组	kuang shi rao zu	1
+桥式联结	qiao shi lian jie	1
+桥式转换	qiao shi zhuan huan	1
+桥接时间	qiao jie shi jian	1
+桥接网络	qiao jie wang luo	1
+梯形网络	ti xing wang luo	1
+梳形衬垫	shu xing chen dian	1
+检查源	jian cha yuan	1
+棒式电流互感器	bang shi dian liu hu gan qi	1
+横向标志	heng xiang biao zhi	1
+横向灯光	heng xiang deng guang	1
+檐板照明	yan ban zhao ming	1
+欠电压保护	qian dian ya bao hu	1
+欠电压继电器	qian dian ya ji dian qi	1
+欠电压脱扣器	qian dian ya tuo kou qi	1
+欠电流继电器	qian dian liu ji dian qi	1
+次临界反应	ci lin jie fan ying	1
+次临界反应堆	ci lin jie fan ying dui	1
+次级光度标准器	ci ji guang du biao zhun qi	1
+次级冷却介质	ci ji leng que jie zhi	1
+次级电子倍增	ci ji dian zi bei zeng	1
+正向击穿	zheng xiang ji chuan	1
+正向恢复电压	zheng xiang hui fu dian ya	1
+正向转折	zheng xiang zhuan zhe	1
+正向通道	zheng xiang tong dao	1
+正常磁导率	zheng chang ci dao lv	1
+正常磁感应	zheng chang ci gan ying	1
+正常磁滞回线	zheng chang ci zhi hui xian	1
+正常载荷	zheng chang zai he	1
+正常阴极电压降	zheng chang yin ji dian ya jiang	1
+正序分量	zheng xu fen liang	1
+正序继电器	zheng xu ji dian qi	1
+正弦量	zheng xian liang	1
+正比计数管	zheng bi ji shu guan	1
+正激变流器	zheng ji bian liu qi	1
+步进应力试验	bu jin ying li shi yan	1
+死线圈	si xian quan	1
+母线导纳矩阵	mu xian dao na ju zhen	1
+母线式电流互感器	mu xian shi dian liu hu gan qi	1
+母线阻抗矩阵	mu xian zu kang ju zhen	1
+每次吸收的中子产额	mei ci xi shou de zhong zi chan e	1
+比例作用	bi li zuo yong	1
+比值控制	bi zhi kong zhi	1
+比燃耗	bi ran hao	1
+比电压	bi dian ya	1
+比较元件	bi jiao yuan jian	1
+比较单元	bi jiao dan yuan	1
+比较灯	bi jiao deng	1
+比释动能	bi shi dong neng	1
+气体放大	qi ti fang da	1
+气体放大因子	qi ti fang da yin zi	1
+氢氧燃料电池	qing yang ran liao dian chi	1
+氢电极	qing dian ji	1
+氦计数管	hai ji shu guan	1
+氧化性气氛	yang hua xing qi fen	1
+氯代联苯	lv dai lian ben	1
+汇流线	hui liu xian	1
+汤姆孙效应	tang mu sun xiao ying	1
+油浸纸套管	you jin zhi tao guan	1
+波动功率	bo dong gong lv	1
+波形因数	bo xing yin shu	1
+波绕组	bo rao zu	1
+泽贝克系数	ze bei ke xi shu	1
+活度测量仪	huo du ce liang yi	1
+活时间	huo shi jian	1
+流体毒物控制	liu ti du wu kong zhi	1
+流气式电离室	liu qi shi dian li shi	1
+测功机试验	ce gong ji shi yan	1
+测温接点	ce wen jie dian	1
+测试线圈	ce shi xian quan	1
+测量电桥	ce liang dian qiao	1
+测量的准确度	ce liang de zhun que du	1
+测量通道	ce liang tong dao	1
+浮体船	fu ti chuan	1
+浮充电	fu chong dian	1
+浮动控制	fu dong kong zhi	1
+浸入式计数管	jin ru shi ji shu guan	1
+浸渍树脂	jin zi shu zhi	1
+浸渍漆	jin zi qi	1
+涂层电极	tu ceng dian ji	1
+消弧电抗器	xiao hu dian kang qi	1
+消电离	xiao dian li	1
+消电离速率	xiao dian li su lv	1
+涡流制动	wo liu zhi dong	1
+液体壁电离室	ye ti bi dian li shi	1
+液体计数管	ye ti ji shu guan	1
+淬冷器	cui leng qi	1
+混合透射	hun he tou she	1
+清洁解控水平	qing jie jie kong shui ping	1
+渐变失效	jian bian shi xiao	1
+渐开线铁心	jian kai xian tie xin	1
+温度控制装置	wen du kong zhi zhuang zhi	1
+湮没辐射	yan mo fu she	1
+湿度修正因数	shi du xiu zheng yin shu	1
+湿试验	shi shi yan	1
+源区段	yuan qu duan	1
+滑动触头	hua dong chu tou	1
+滚动触头	gun dong chu tou	1
+满磁场	man ci chang	1
+滤波元件	lv bo yuan jian	1
+漂移管	piao yi guan	1
+漆包绝缘	qi bao jue yuan	1
+漏磁导	lou ci dao	1
+漏磁通	lou ci tong	1
+漏辐射率	lou fu she lv	1
+漫反射比	man fan she bi	1
+漫射因数	man she yin shu	1
+漫射格网	man she ge wang	1
+漫射照明	man she zhao ming	1
+漫射特性曲线	man she te xing qu xian	1
+漫透射比	man tou she bi	1
+激励量	ji li liang	1
+激发带	ji fa dai	1
+火焰弧光灯	huo yan hu guang deng	1
+火花室	huo hua shi	1
+火花计数管	huo hua ji shu guan	1
+火花间隙	huo hua jian xi	1
+灭弧腔	mie hu qiang	1
+灭弧装置	mie hu zhuang zhi	1
+灭菌辐射	mie jun fu she	1
+灯具效率	deng ju xiao lv	1
+灯具防护罩	deng ju fang hu zhao	1
+灯浮标	deng fu biao	1
+点火电线	dian huo dian xian	1
+点视觉	dian shi jue	1
+烛形灯	zhu xing deng	1
+烟尘探测器	yan chen tan ce qi	1
+热停堆	re ting dui	1
+热击穿	re ji chuan	1
+热功率测量装置	re gong lv ce liang zhuang zhi	1
+热崩溃	re beng kui	1
+热态电阻	re tai dian zu	1
+热探测器	re tan ce qi	1
+热电中子探测器	re dian zhong zi tan ce qi	1
+热裂变	re lie bian	1
+热量试验	re liang shi yan	1
+热阴极灯	re yin ji deng	1
+热降额因数	re jiang e yin shu	1
+焊接烙铁	han jie lao tie	1
+焊接轨隙连接器	han jie gui xi lian jie qi	1
+照射量计	zhao she liang ji	1
+照明体色度位移	zhao ming ti se du wei yi	1
+照明品质	zhao ming pin zhi	1
+熔断时间	rong duan shi jian	1
+熔融盐电解	rong rong yan dian jie	1
+燃弧时间	ran hu shi jian	1
+燃料控制	ran liao kong zhi	1
+燃料烧毁	ran liao shao hui	1
+燃料电池组	ran liao dian chi zu	1
+燃耗份额	ran hao fen e	1
+片云母	pian yun mu	1
+片间绝缘	pian jian jue yuan	1
+物理光度学	wu li guang du xue	1
+物理色度学	wu li se du xue	1
+牵入转矩	qian ru zhuan ju	1
+牵引式炉	qian yin shi lu	1
+特征标志光信号	te zheng biao zhi guang xin hao	1
+特征辐射	te zheng fu she	1
+特性量	te xing liang	1
+独立源	du li yuan	1
+独立绕组变压器	du li rao zu bian ya qi	1
+猝灭电路	cu mie dian lu	1
+环境防护	huan jing fang hu	1
+环行器	huan xing qi	1
+现场可靠性试验	xian chang ke kao xing shi yan	1
+玻璃套管	bo li tao guan	1
+球形罩	qiu xing zhao	1
+理想变压器	li xiang bian ya qi	1
+理想并联	li xiang bing lian	1
+理想整步	li xiang zheng bu	1
+理想电压源	li xiang dian ya yuan	1
+理想电感器	li xiang dian gan qi	1
+理想电流源	li xiang dian liu yuan	1
+瓷夹板	ci jia ban	1
+甄别器	zhen bie qi	1
+生物光学	sheng wu guang xue	1
+生物组织等效电离室	sheng wu zu zhi deng xiao dian li shi	1
+生长结	sheng zhang jie	1
+甩油器	shuai you qi	1
+电偶极子	dian ou ji zi	1
+电击电流	dian ji dian liu	1
+电击致死	dian ji zhi si	1
+电力熔断器	dian li rong duan qi	1
+电力电子电容器	dian li dian zi dian rong qi	1
+电力系统的恢复过程	dian li xi tong de hui fu guo cheng	1
+电动咖啡碾	dian dong ka fei nian	1
+电动咖啡磨	dian dong ka fei mo	1
+电动式电能表	dian dong shi dian neng biao	1
+电动机定时器	dian dong ji ding shi qi	1
+电动行李车	dian dong xing li che	1
+电化石墨电刷	dian hua shi mo dian shua	1
+电压敏感性	dian ya min gan xing	1
+电压浪涌	dian ya lang yong	1
+电压调整率	dian ya tiao zheng lv	1
+电压骤降	dian ya zhou jiang	1
+电子对产生	dian zi dui chan sheng	1
+电子感应加速器振荡	dian zi gan ying jia su qi zhen dang	1
+电子收集时间	dian zi shou ji shi jian	1
+电子电流	dian zi dian liu	1
+电子稳速器	dian zi wen su qi	1
+电子空穴对	dian zi kong xue dui	1
+电容器制动	dian rong qi zhi dong	1
+电容式电压互感器	dian rong shi dian ya hu gan qi	1
+电弧加热	dian hu jia re	1
+电弧炉变压器	dian hu lu bian ya qi	1
+电弧电流	dian hu dian liu	1
+电弧距离	dian hu ju li	1
+电感性耦合	dian gan xing ou he	1
+电感表	dian gan biao	1
+电抗电压	dian kang dian ya	1
+电抗继电器	dian kang ji dian qi	1
+电晕屏蔽	dian yun ping bi	1
+电晕环	dian yun huan	1
+电机扩大机	dian ji kuo da ji	1
+电极化	dian ji hua	1
+电极化强度	dian ji hua qiang du	1
+电极化曲线	dian ji hua qu xian	1
+电极台板	dian ji tai ban	1
+电极炉	dian ji lu	1
+电枢反应	dian shu fan ying	1
+电枢控制	dian shu kong zhi	1
+电枢电路	dian shu dian lu	1
+电气分隔	dian qi fen ge	1
+电气噪声	dian qi zao sheng	1
+电气的	dian qi de	1
+电气绝缘件	dian qi jue yuan jian	1
+电气骚扰	dian qi sao rao	1
+电池组架	dian chi zu jia	1
+电流元	dian liu yuan	1
+电流平衡继电器	dian liu ping heng ji dian qi	1
+电流引入	dian liu yin ru	1
+电流截断	dian liu jie duan	1
+电流整定值	dian liu zheng ding zhi	1
+电流方向保护	dian liu fang xiang bao hu	1
+电流电离室	dian liu dian li shi	1
+电流脉动	dian liu mai dong	1
+电流零点	dian liu ling dian	1
+电灼伤	dian zhuo shang	1
+电热学	dian re xue	1
+电热效率	dian re xiao lv	1
+电热的	dian re de	1
+电热被	dian re bei	1
+电热褥	dian re ru	1
+电磁单元	dian ci dan yuan	1
+电磁场伤害	dian ci chang shang hai	1
+电磁接触器	dian ci jie chu qi	1
+电离事件	dian li shi jian	1
+电离径迹	dian li jing ji	1
+电离探测器	dian li tan ce qi	1
+电离电压	dian li dian ya	1
+电离电流	dian li dian liu	1
+电离速率	dian li su lv	1
+电站变压器	dian zhan bian ya qi	1
+电缆互连	dian lan hu lian	1
+电缆密封盒	dian lan mi feng he	1
+电缆引入装置	dian lan yin ru zhuang zhi	1
+电网络	dian wang luo	1
+电耐久性试验	dian nai jiu xing shi yan	1
+电耦合器	dian ou he qi	1
+电致发光灯	dian zhi fa guang deng	1
+电解清洗	dian jie qing xi	1
+电解电池	dian jie dian chi	1
+电解精炼	dian jie jing lian	1
+电解腐蚀	dian jie fu shi	1
+电负性气体	dian fu xing qi ti	1
+电通密度	dian tong mi du	1
+电遥测仪	dian yao ce yi	1
+电铃变压器	dian ling bian ya qi	1
+电阻法测温	dian zu fa ce wen	1
+电阻继电器	dian zu ji dian qi	1
+电阻调节	dian zu tiao jie	1
+电零位	dian ling wei	1
+畸变功率	ji bian gong lv	1
+病理光学	bing li guang xue	1
+盐雾法	yan wu fa	1
+监视灯	jian shi deng	1
+盒式滚动轴承	he shi gun dong zhou cheng	1
+直接光化学效应	zhi jie guang hua xue xiao ying	1
+直接冷却	zhi jie leng que	1
+直接太阳辐射	zhi jie tai yang fu she	1
+直接眩光	zhi jie xuan guang	1
+直接透射	zhi jie tou she	1
+直流变流器	zhi liu bian liu qi	1
+直流波形因数	zhi liu bo xing yin shu	1
+直流滤波器	zhi liu lv bo qi	1
+直流电动发电机	zhi liu dian dong fa dian ji	1
+直线磁阻电动机	zhi xian ci zu dian dong ji	1
+直轴分量	zhi zhou fen liang	1
+直轴瞬态电抗	zhi zhou shun tai dian kang	1
+相位比较保护	xiang wei bi jiao bao hu	1
+相关色温	xiang guan se wen	1
+相加点	xiang jia dian	1
+相对光学大气质量	xiang dui guang xue da qi zhi liang	1
+相对光谱响应度	xiang dui guang pu xiang ying du	1
+相对响应度	xiang dui xiang ying du	1
+相对日照时间	xiang dui ri zhao shi jian	1
+相对磁导率	xiang dui ci dao lv	1
+相干辐射	xiang gan fu she	1
+相序导纳	xiang xu dao na	1
+相序电抗	xiang xu dian kang	1
+相序继电器	xiang xu ji dian qi	1
+相序阻抗	xiang xu zu kang	1
+相绕组	xiang rao zu	1
+相间变压器	xiang jian bian ya qi	1
+真空制动	zhen kong zhi dong	1
+真空抽气系统	zhen kong chou qi xi tong	1
+真空绝对磁导率	zhen kong jue dui ci dao lv	1
+真符合	zhen fu he	1
+着火危险	zhao huo wei xian	1
+着陆指示照明系统	zhuo lu zhi shi zhao ming xi tong	1
+着陆灯	zhuo lu deng	1
+瞬态偏差	shun tai pian cha	1
+瞬态电抗	shun tai dian kang	1
+瞬态电流	shun tai dian liu	1
+瞬时不可用度	shun shi bu ke yong du	1
+瞬时可用度	shun shi ke yong du	1
+瞬时脱扣器	shun shi tuo kou qi	1
+矩阵标志	ju zhen biao zhi	1
+矫顽场强度	jiao wan chang qiang du	1
+矫顽性	jiao wan xing	1
+短弧灯	duan hu deng	1
+短路特性	duan lu te xing	1
+短路装置	duan lu zhuang zhi	1
+矿井安全灯	kuang jing an quan deng	1
+矿井用灯具	kuang jing yong deng ju	1
+矿井营救灯具	kuang jing ying jiu deng ju	1
+破坏性放电	po huai xing fang dian	1
+硬钎焊	ying qian han	1
+碗形罩	wan xing zhao	1
+碟形元件	die xing yuan jian	1
+磁位差	ci wei cha	1
+磁位计	ci wei ji	1
+磁倍频器	ci bei pin qi	1
+磁偏转器	ci pian zhuan qi	1
+磁偶极子	ci ou ji zi	1
+磁分路	ci fen lu	1
+磁刚度	ci gang du	1
+磁化场	ci hua chang	1
+磁变异性	ci bian yi xing	1
+磁各向异性	ci ge xiang yi xing	1
+磁后效	ci hou xiao	1
+磁场减弱	ci chang jian ruo	1
+磁场分流	ci chang fen liu	1
+磁场控制	ci chang kong zhi	1
+磁拉力	ci la li	1
+磁极化强度	ci ji hua qiang du	1
+磁极线圈	ci ji xian quan	1
+磁极线圈框架	ci ji xian quan kuang jia	1
+磁滞同步电动机	ci zhi tong bu dian dong ji	1
+磁滞常数	ci zhi chang shu	1
+磁滞材料	ci zhi cai liao	1
+磁滞电动机	ci zhi dian dong ji	1
+磁老化	ci lao hua	1
+磁记录介质	ci ji lu jie zhi	1
+磁负荷	ci fu he	1
+磁通表	ci tong biao	1
+磁阻整步	ci zu zheng bu	1
+磁阻电动机	ci zu dian dong ji	1
+磁阻转矩	ci zu zhuan ju	1
+磁黏滞性	ci nian zhi xing	1
+磨擦发光	mo ca fa guang	1
+离合器电动机	li he qi dian dong ji	1
+离子导电	li zi dao dian	1
+离子收集时间	li zi shou ji shi jian	1
+离子活度	li zi huo du	1
+离子电流	li zi dian liu	1
+离心扇	li xin shan	1
+离心稳速器	li xin wen su qi	1
+积分作用	ji fen zuo yong	1
+积分电离室	ji fen dian li shi	1
+积蓄热	ji xu re	1
+移相变压器	yi xiang bian ya qi	1
+程序装置	cheng xu zhuang zhi	1
+稳定绕组	wen ding rao zu	1
+稳态不可用度	wen tai bu ke yong du	1
+稳态偏差	wen tai pian cha	1
+稳态短路电流	wen tai duan lu dian liu	1
+稳谱器	wen pu qi	1
+穆斯堡尔效应	mu si bao er xiao ying	1
+穹顶照明	qiong ding zhao ming	1
+空心导线	kong xin dao xian	1
+空心轴驱动	kong xin zhou qu dong	1
+空气密度修正因数	kong qi mi du xiu zheng yin shu	1
+空气等效电离室	kong qi deng xiao dian li shi	1
+空穴导电	kong xue dao dian	1
+突变失效	tu bian shi xiao	1
+突变结	tu bian jie	1
+窗计数管	chuang ji shu guan	1
+端接导抗	duan jie dao kang	1
+端接盒	duan jie he	1
+端箍绝缘	duan gu jue yuan	1
+端部效应	duan bu xiao ying	1
+端部衬垫	duan bu chen dian	1
+等值附盐密度	deng zhi fu yan mi du	1
+等剂量曲线	deng ji liang qu xian	1
+等剂量的	deng ji liang de	1
+等对比度光度计	deng dui bi du guang du ji	1
+等效串联电阻	deng xiao chuan lian dian zu	1
+等效峰荷停电持续时间	deng xiao feng he ting dian chi xu shi jian	1
+等效电导	deng xiao dian dao	1
+等效电路图	deng xiao dian lu tu	1
+等相灯光	deng xiang deng guang	1
+等离子体反应器	deng li zi ti fan ying qi	1
+等离子加热	deng li zi jia re	1
+等离子枪	deng li zi qiang	1
+等离子流	deng li zi liu	1
+等离子焊枪	deng li zi han qiang	1
+等离子焊炬	deng li zi han ju	1
+等视亮度光度计	deng shi liang du guang du ji	1
+策动点阻抗	ce dong dian zu kang	1
+简单分隔	jian dan fen ge	1
+箔式线圈	bo shi xian quan	1
+管式熔断器	guan shi rong duan qi	1
+管式电缆	guan shi dian lan	1
+箱式机座	xiang shi ji zuo	1
+粉云母纸	fen yun mu zhi	1
+粉末涂敷	fen mo tu fu	1
+粉末粒度	fen mo li du	1
+粗整步	cu zheng bu	1
+系统偏差	xi tong pian cha	1
+紧急停堆	jin ji ting dui	1
+紧急分闸	jin ji fen zha	1
+紫色刺激	zi se ci ji	1
+紫色边界	zi se bian jie	1
+累接阻抗	lei jie zu kang	1
+纠结线圈	jiu jie xian quan	1
+红外加热器	hong wai jia re qi	1
+红外干燥	hong wai gan zao	1
+红外炉	hong wai lu	1
+红斑辐射	hong ban fu she	1
+级电压	ji dian ya	1
+纯时滞	chun shi zhi	1
+纸介电容器	zhi jie dian rong qi	1
+纸绝缘电缆	zhi jue yuan dian lan	1
+纹波电压	wen bo dian ya	1
+线圈单元	xian quan dan yuan	1
+线圈涨形机	xian quan zhang xing ji	1
+线圈端部	xian quan duan bu	1
+线圈绝缘	xian quan jue yuan	1
+线圈边	xian quan bian	1
+线性探测器	xian xing tan ce qi	1
+线性衰减系数	xian xing shuai jian xi shu	1
+线棒绝缘	xian bang jue yuan	1
+线电离	xian dian li	1
+线离子密度	xian li zi mi du	1
+线路压降补偿器	xian lu ya jiang bu chang qi	1
+线路柱式绝缘子	xian lu zhu shi jue yuan zi	1
+线路端子	xian lu duan zi	1
+线轴式绝缘子	xian zhou shi jue yuan zi	1
+绕组因数	rao zu yin shu	1
+绕组节距	rao zu jie ju	1
+给定误差	gei ding wu cha	1
+绝对时间误差	jue dui shi jian wu cha	1
+绝对热探测器	jue dui re tan ce qi	1
+绝缘功率因数	jue yuan gong lv yin shu	1
+绝缘回流系统	jue yuan hui liu xi tong	1
+绝缘子组	jue yuan zi zu	1
+绝缘式轨隙连接	jue yuan shi gui xi lian jie	1
+绝缘气体	jue yuan qi ti	1
+绝缘液体	jue yuan ye ti	1
+绝缘轴承座	jue yuan zhou cheng zuo	1
+绝缘配合	jue yuan pei he	1
+绝缘配合统计法	jue yuan pei he tong ji fa	1
+继发性失效	ji fa xing shi xiao	1
+维护试验	wei hu shi yan	1
+维持因数	wei chi yin shu	1
+维持电流	wei chi dian liu	1
+维格纳效应	wei ge na xiao ying	1
+网孔电流	wang kong dian liu	1
+网络平面图	wang luo ping mian tu	1
+罗贝尔换位	luo bei er huan wei	1
+罩极电动机	zhao ji dian dong ji	1
+罩极线圈	zhao ji xian quan	1
+翻斗提升装置	fan dou ti sheng zhuang zhi	1
+老化失效	lao hua shi xiao	1
+耐久能力	nai jiu neng li	1
+耐漏液性	nai lou ye xing	1
+耐电弧性	nai dian hu xing	1
+耐震灯	nai zhen deng	1
+耦合电容器	ou he dian rong qi	1
+联络变压器	lian luo bian ya qi	1
+联锁机构	lian suo ji gou	1
+联锁电路	lian suo dian lu	1
+联锁继电器	lian suo ji dian qi	1
+聚束器	ju shu qi	1
+胶粘漆	jiao zhan qi	1
+能工作时间	neng gong zuo shi jian	1
+能注量	neng zhu liang	1
+脉冲上升时间	mai chong shang sheng shi jian	1
+脉冲成形器	mai chong cheng xing qi	1
+脉冲电离室	mai chong dian li shi	1
+脉冲符合	mai chong fu he	1
+脉冲调制器	mai chong tiao zhi qi	1
+脉冲选择器	mai chong xuan ze qi	1
+脉动因数	mai dong yin shu	1
+脱扣机构	tuo kou ji gou	1
+膜击穿	mo ji chuan	1
+膜态沸腾	mo tai fei teng	1
+膨胀器	peng zhang qi	1
+自传递系数	zi chuan di xi shu	1
+自冷式电机	zi leng shi dian ji	1
+自减速试验	zi jian su shi yan	1
+自动张力调整器	zi dong zhang li tiao zheng qi	1
+自动磁场减弱	zi dong ci chang jian ruo	1
+自动转接设备	zi dong zhuan jie she bei	1
+自发裂变	zi fa lie bian	1
+自然光化学效应	zi ran guang hua xue xiao ying	1
+自然噪声	zi ran zao sheng	1
+自猝灭计数管	zi cu mie ji shu guan	1
+自由空气电离室	zi you kong qi dian li shi	1
+自由脱扣	zi you tuo kou	1
+自由载流子	zi you zai liu zi	1
+自耗电极	zi hao dian ji	1
+自耦减压起动器	zi ou jian ya qi dong qi	1
+自适应控制系统	zi shi ying kong zhi xi tong	1
+自通风	zi tong feng	1
+自通风式电动机	zi tong feng shi dian dong ji	1
+致命失效	zhi ming shi xiao	1
+致命状态	zhi ming zhuang tai	1
+舌簧触点	she huang chu dian	1
+舍比乌斯电机	she bi wu si dian ji	1
+色度测量	se du ce liang	1
+色散媒质	se san mei zhi	1
+节径比	jie jing bi	1
+节律光信号	jie lv guang xin hao	1
+节距因数	jie ju yin shu	1
+菲涅尔透镜聚光灯	fei nie er tou jing ju guang deng	1
+营业载荷	ying ye zai he	1
+虚假功率	xu jia gong lv	1
+蚀刻斑痕	shi ke ban hen	1
+蛙绕组	wa rao zu	1
+蜂音检验棒	feng yin jian yan bang	1
+蝶式绝缘子	die shi jue yuan zi	1
+螺旋线圈	luo xuan xian quan	1
+螺旋送料器	luo xuan song liao qi	1
+螺钉端子	luo ding duan zi	1
+补偿定理	bu chang ding li	1
+补偿式推斥电动机	bu chang shi tui chi dian dong ji	1
+补偿电动机	bu chang dian dong ji	1
+补偿电感	bu chang dian gan	1
+补偿电阻	bu chang dian zu	1
+补偿绕组	bu chang rao zu	1
+表定速度	biao ding su du	1
+表观功率	biao guan gong lv	1
+表面势垒探测器	biao mian shi lei tan ce qi	1
+衬硼电离室	chen peng dian li shi	1
+衰减因数	shuai jian yin shu	1
+衰减正弦量	shuai jian zheng xian liang	1
+衰变常量	shuai bian chang liang	1
+裂变中子	lie bian zhong zi	1
+裂变产额	lie bian chan e	1
+裂变能	lie bian neng	1
+裂变计数管	lie bian ji shu guan	1
+裂变谱	lie bian pu	1
+装料时间	zhuang liao shi jian	1
+裸导体	luo dao ti	1
+规则反射	gui ze fan she	1
+规则反射比	gui ze fan she bi	1
+规则透射	gui ze tou she	1
+规则透射比	gui ze tou she bi	1
+规范正交的	gui fan zheng jiao de	1
+视在原点	shi zai yuan dian	1
+视在阻抗	shi zai zu kang	1
+触发时基	chu fa shi ji	1
+触头开距	chu tou kai ju	1
+触头机械磨损	chu tou ji xie mo sun	1
+触点噪声	chu dian zao sheng	1
+触点抖动	chu dian dou dong	1
+触点滑动	chu dian hua dong	1
+触点电压	chu dian dian ya	1
+触点电流	chu dian dian liu	1
+触点行程	chu dian xing cheng	1
+触点负载	chu dian fu zai	1
+触点跟随	chu dian gen sui	1
+触点间隙	chu dian jian xi	1
+计数机构	ji shu ji gou	1
+计数管区段	ji shu guan qu duan	1
+记录图表	ji lu tu biao	1
+记录媒质	ji lu mei zhi	1
+许可灯具	xu ke deng ju	1
+设计基准事故	she ji ji zhun shi gu	1
+识别标志灯	shi bie biao zhi deng	1
+试验室可靠性试验	shi yan shi ke kao xing shi yan	1
+试验持续时间	shi yan chi xu shi jian	1
+误用失效	wu yong shi xiao	1
+调压绕组	tiao ya rao zu	1
+调压范围	tiao ya fan wei	1
+调幅因数	tiao fu yin shu	1
+调节电阻器	tiao jie dian zu qi	1
+调节继电器	tiao jie ji dian qi	1
+调速变阻器	tiao su bian zu qi	1
+调速电动机	tiao su dian dong ji	1
+谐振接地系统	xie zhen jie di xi tong	1
+谐波因数	xie bo yin shu	1
+谐波试验	xie bo shi yan	1
+谐波频率	xie bo pin lv	1
+豁免废物	huo mian fei wu	1
+负分接	fu fen jie	1
+负反应性	fu fan ying xing	1
+负序分量	fu xu fen liang	1
+负序继电器	fu xu ji dian qi	1
+负序阻抗	fu xu zu kang	1
+负极柱	fu ji zhu	1
+负离子束	fu li zi shu	1
+负载导纳	fu zai dao na	1
+负载转速	fu zai zhuan su	1
+负辉光灯	fu hui guang deng	1
+质谱摄谱仪	zhi pu she pu yi	1
+质量吸能系数	zhi liang xi neng xi shu	1
+质量摩尔浓度	zhi liang mo er nong du	1
+质量电阻率	zhi liang dian zu lv	1
+质量衰减系数	zhi liang shuai jian xi shu	1
+贮热式房间电暖器	zhu re shi fang jian dian nuan qi	1
+起动电流	qi dong dian liu	1
+起动电阻器	qi dong dian zu qi	1
+起动绕组	qi dong rao zu	1
+起动转矩	qi dong zhuan ju	1
+起始磁化曲线	qi shi ci hua qu xian	1
+起始磁化率	qi shi ci hua lv	1
+起始磁导率	qi shi ci dao lv	1
+起步阻力	qi bu zu li	1
+超临界反应	chao lin jie fan ying	1
+超临界反应堆	chao lin jie fan ying dui	1
+超速试验	chao su shi yan	1
+跑道光信号	pao dao guang xin hao	1
+距离继电器	ju li ji dian qi	1
+跨接电缆	kua jie dian lan	1
+跨越线圈	kua yue xian quan	1
+车轴电路	che zhou dian lu	1
+轫致辐射	ren zhi fu she	1
+转向试验	zhuan xiang shi yan	1
+转子支架	zhuan zi zhi jia	1
+转子磁轭	zhuan zi ci e	1
+转折电压	zhuan zhe dian ya	1
+转折电流	zhuan zhe dian liu	1
+转换电子	zhuan huan dian zi	1
+转换触头	zhuan huan chu tou	1
+转换触点	zhuan huan chu dian	1
+转速周期性波动	zhuan su zhou qi xing bo dong	1
+转速调整率	zhuan su tiao zheng lv	1
+软导线	ruan dao xian	1
+软线开关	ruan xian kai guan	1
+软联结	ruan lian jie	1
+轴向通风	zhou xiang tong feng	1
+轴向量	zhou xiang liang	1
+轴挂电动机	zhou gua dian dong ji	1
+载熔件	zai rong jian	1
+辅助发电机组	fu zhu fa dian ji zu	1
+辅助导线	fu zhu dao xian	1
+辅助起动绕组	fu zhu qi dong rao zu	1
+辅助阴极	fu zhu yin ji	1
+辐射俘获	fu she fu huo	1
+辐射保存	fu she bao cun	1
+辐射危险	fu she wei xian	1
+辐射发光	fu she fa guang	1
+辐射吸收剂量	fu she xi shou ji liang	1
+辐射噪声	fu she zao sheng	1
+辐射度测量	fu she du ce liang	1
+辐射式加热器	fu she shi jia re qi	1
+辐射报警系统	fu she bao jing xi tong	1
+辐射指示器	fu she zhi shi qi	1
+辐射控制	fu she kong zhi	1
+辐射曝光量	fu she bao guang liang	1
+辐射灭菌	fu she mie jun	1
+辐射热测量计	fu she re ce liang ji	1
+辐射物理学	fu she wu li xue	1
+辐射的光视效能	fu she de guang shi xiao neng	1
+辐射监测仪	fu she jian ce yi	1
+辐射能密度	fu she neng mi du	1
+辐射谱仪	fu she pu yi	1
+辐射非弹性散射	fu she fei tan xing san she	1
+辐照孔道	fu zhao kong dao	1
+输入导纳	shu ru dao na	1
+输出热	shu chu re	1
+输出矩阵	shu chu ju zhen	1
+过剩载流子	guo sheng zai liu zi	1
+过滤式空气净化器	guo lv shi kong qi jing hua qi	1
+过电压继电器	guo dian ya ji dian qi	1
+过电流继电器	guo dian liu ji dian qi	1
+过程控制计算机	guo cheng kong zhi ji suan ji	1
+过程流程图	guo cheng liu cheng tu	1
+过程计算机	guo cheng ji suan ji	1
+过载特性	guo zai te xing	1
+过载脱扣器	guo zai tuo kou qi	1
+过载试验	guo zai shi yan	1
+近端串音	jin duan chuan yin	1
+还原性气氛	huan yuan xing qi fen	1
+进相机	jin xiang ji	1
+远距离指令	yuan ju li zhi ling	1
+远距离指示	yuan ju li zhi shi	1
+远距离调节	yuan ju li tiao jie	1
+连杆驱动	lian gan qu dong	1
+连续功率	lian xu gong lv	1
+连续工作制	lian xu gong zuo zhi	1
+连续放电	lian xu fang dian	1
+连续流通	lian xu liu tong	1
+连续电极	lian xu dian ji	1
+连续线圈	lian xu xian quan	1
+迭代裂变期望值	die dai lie bian qi wang zhi	1
+退化失效	tui hua shi xiao	1
+退磁磁场	tui ci ci chang	1
+送丝管	song si guan	1
+适应色度位移	shi ying se du wei yi	1
+逃脱共振俘获概率	tao tuo gong zhen fu huo gai lv	1
+逆反射器	ni fan she qi	1
+逆电流继电器	ni dian liu ji dian qi	1
+逆电流脱扣器	ni dian liu tuo kou qi	1
+选择性辐射体	xuan ze xing fu she ti	1
+选频电压表	xuan pin dian ya biao	1
+透入深度	tou ru shen du	1
+透镜式聚光灯	tou jing shi ju guang deng	1
+通断元件	tong duan yuan jian	1
+通断时间	tong duan shi jian	1
+通流容量	tong liu rong liang	1
+通用电动机	tong yong dian dong ji	1
+通电的	tong dian de	1
+通频带	tong pin dai	1
+通风槽片	tong feng cao pian	1
+遥控站	yao kong zhan	1
+遥控维修	yao kong wei xiu	1
+遮光物	zhe guang wu	1
+避雷器脱离装置	bi lei qi tuo li zhuang zhi	1
+邻频道选择性	lin pin dao xuan ze xing	1
+部分占有带	bu fen zhan you dai	1
+部分失效	bu fen shi xiao	1
+配电回路	pei dian hui lu	1
+配电开关板	pei dian kai guan ban	1
+采掘面灯具	cai jue mian deng ju	1
+采样作用	cai yang zuo yong	1
+采样信号	cai yang xin hao	1
+采样元件	cai yang yuan jian	1
+释放值	shi fang zhi	1
+释放状态	shi fang zhuang tai	1
+释放电压	shi fang dian ya	1
+释放电流	shi fang dian liu	1
+重击穿	zhong ji chuan	1
+重叠绕包	chong die rao bao	1
+重合器	chong he qi	1
+重合熔断器	chong he rong duan qi	1
+重水含量仪	zhong shui han liang yi	1
+量化信号	liang hua xin hao	1
+量度继电器	liang du ji dian qi	1
+金属丝灯	jin shu si deng	1
+金属氧化物避雷器	jin shu yang hua wu bi lei qi	1
+金属石墨电刷	jin shu shi mo dian shua	1
+金属箔电容器	jin shu bo dian rong qi	1
+金属铠装开关设备	jin shu kai zhuang kai guan she bei	1
+针式绝缘子	zhen shi jue yuan zi	1
+铁心损耗试验	tie xin sun hao shi yan	1
+铁心柱	tie xin zhu	1
+铁心试验	tie xin shi yan	1
+铜触头	tong chu tou	1
+链式核反应	lian shi he fan ying	1
+链式绕组	lian shi rao zu	1
+链条输送装置	lian tiao shu song zhuang zhi	1
+镀锡导线	du xi dao xian	1
+镇流器流明系数	zhen liu qi liu ming xi shu	1
+镜面表面	jing mian biao mian	1
+门极电压	men ji dian ya	1
+门极电流	men ji dian liu	1
+门极触发电压	men ji chu fa dian ya	1
+门极触发电流	men ji chu fa dian liu	1
+闪光信号	shan guang xin hao	1
+闪光继电器	shan guang ji dian qi	1
+闪烁上升时间	shan shuo shang sheng shi jian	1
+闪烁光度计	shan shuo guang du ji	1
+闪烁持续时间	shan shuo chi xu shi jian	1
+闪烁探测器	shan shuo tan ce qi	1
+闪烁物质	shan shuo wu zhi	1
+闭合时间	bi he shi jian	1
+闭锁继电器	bi suo ji dian qi	1
+间接光化学效应	jian jie guang hua xue xiao ying	1
+间接受控系统	jian jie shou kong xi tong	1
+间歇失效	jian xie shi xiao	1
+间歇放电	jian xie fang dian	1
+间谐波分量	jian xie bo fen liang	1
+阈电压	yu dian ya	1
+防护灯具	fang hu deng ju	1
+防撞灯	fang zhuang deng	1
+阳极极化	yang ji ji hua	1
+阴极发光	yin ji fa guang	1
+阴极电压降	yin ji dian ya jiang	1
+阻化油	zu hua you	1
+阻尼力矩	zu ni li ju	1
+阻尼电阻器	zu ni dian zu qi	1
+阻尼绕组	zu ni rao zu	1
+阻尼装置	zu ni zhuang zhi	1
+阻抗压降	zu kang ya jiang	1
+阻抗继电器	zu kang ji dian qi	1
+阻滞转矩	zu zhi zhuan ju	1
+阿布尼定律	a bu ni ding lv	1
+阿布尼现象	a bu ni xian xiang	1
+附加绕组	fu jia rao zu	1
+附加绝缘	fu jia jue yuan	1
+降低容量的分接	jiang di rong liang de fen jie	1
+限幅时间	xian fu shi jian	1
+限弧件	xian hu jian	1
+限流电抗器	xian liu dian kang qi	1
+限额状态	xian e zhuang tai	1
+除水器	chu shui qi	1
+隐显灯光	yin xian deng guang	1
+隔离物	ge li wu	1
+隔离间隙	ge li jian xi	1
+隧道二极管	sui dao er ji guan	1
+集中参数电路	ji zhong can shu dian lu	1
+集中绕组	ji zhong rao zu	1
+集废器	ji fei qi	1
+集总的	ji zong de	1
+集电结	ji dian jie	1
+雪崩击穿	xue beng ji chuan	1
+雪崩电压	xue beng dian ya	1
+零亮度面	ling liang du mian	1
+零序分量	ling xu fen liang	1
+零序继电器	ling xu ji dian qi	1
+零电压继电器	ling dian ya ji dian qi	1
+雷电冲击截波试验	lei dian chong ji jie bo shi yan	1
+雷电浪涌	lei dian lang yong	1
+静态继电器	jing tai ji dian qi	1
+静电电压表	jing dian dian ya biao	1
+静电继电器	jing dian ji dian qi	1
+静触点	jing chu dian	1
+非周期分量	fei zhou qi fen liang	1
+非周期时间常数	fei zhou qi shi jian chang shu	1
+非周期电路	fei zhou qi dian lu	1
+非对称导电性	fei dui chen dao dian xing	1
+非对称灯具	fei dui chen deng ju	1
+非对称电流	fei dui chen dian liu	1
+非导电环境	fei dao dian huan jing	1
+非彩色刺激	fei cai se ci ji	1
+非正常工作试验	fei zheng chang gong zuo shi yan	1
+非相干散射	fei xiang gan san she	1
+非线性的	fei xian xing de	1
+非选择性辐射体	fei xuan ze xing fu she ti	1
+顶值电压	ding zhi dian ya	1
+顶棚采光	ding peng cai guang	1
+顺序相控	shun xu xiang kong	1
+顺序程序	shun xu cheng xu	1
+顺时针方向旋转	shun shi zhen fang xiang xuan zhuan	1
+预调时间	yu tiao shi jian	1
+频率响应特性	pin lv xiang ying te xing	1
+频率敏感性	pin lv min gan xing	1
+频率继电器	pin lv ji dian qi	1
+颜色温度	yan se wen du	1
+额定工作制	e ding gong zuo zhi	1
+额定数据	e ding shu ju	1
+额定频率范围	e ding pin lv fan wei	1
+飞车转速	fei che zhuan su	1
+饱和因数	bao he yin shu	1
+饱和特性	bao he te xing	1
+饱和磁化	bao he ci hua	1
+饼式线圈	bing shi xian quan	1
+馈电电缆	kui dian dian lan	1
+驱动力矩	qu dong li ju	1
+高功率因数变压器	gao gong lv yin shu bian ya qi	1
+高压开关装置	gao ya kai guan zhuang zhi	1
+高压标准电容器	gao ya biao zhun dian rong qi	1
+高电压试验设备	gao dian ya shi yan she bei	1
+高速继电器	gao su ji dian qi	1
+高频电容	gao pin dian rong	1
+黏着系数	nian zhuo xi shu	1
+鼓形控制器	gu xing kong zhi qi	1
+鼓形绝缘子	gu xing jue yuan zi	1
+齿槽转矩	chi cao zhuan ju	1

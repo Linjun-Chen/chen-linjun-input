@@ -1,0 +1,22 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Editorial spellings for useful sentences displaced by exact dictionary matches.
+# Use weights 0 or 2 next to the imported phrase weight 1. Both spellings
+# remain selectable while the preferred everyday choice comes first.
+---
+name: suishen_reviewed_homophones
+version: "2026-12-01"
+columns:
+  - text
+  - code
+  - weight
+...
+一面是	yi mian shi	2
+上一派	shang yi pai	0
+下一派	xia yi pai	0
+全家上	quan jia shang	2
+喝茶过	he cha guo	0
+敲击下	qiao ji xia	0
+有加上	you jia shang	2
+没一批	mei yi pi	2
+没一根	mei yi gen	2
+高两个	gao liang ge	2

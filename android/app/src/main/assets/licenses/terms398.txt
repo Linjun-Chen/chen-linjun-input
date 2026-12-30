@@ -1,0 +1,12 @@
+随身输入 · 工程词汇和品牌拼法 / Suishen Input · Technical terms and product names
+
+英文专业词条来自国家教育研究院。对英文栏按词形、歧义和现有词库进行筛选，只保留连续的完整英文单词组合。未引入个人词频。品牌、产品与工具名称由本项目整理，仅用于文本输入，商标归各自所有。
+Engineering phrases from the National Academy for Educational Research (NAER). Filtered for complete words and to avoid spelling conflicts. Brand and tool names are editorial examples, with no endorsement implied.
+
+政府資料開放授權條款第 1 版 / Open Government Data License 1.0
+https://data.gov.tw/license
+
+國家教育研究院-生產自動化學術名詞 https://data.gov.tw/dataset/15218 SHA256 c776dc68d91e65809376c2e9ac3b4f7180028c0945dc1329eef0f0caffbc92b9
+國家教育研究院-兩岸對照名詞-計算機學術名詞 https://data.gov.tw/dataset/15275 SHA256 d8d65ba4097d45dd1c5d6b737fc942a1bd92d74d76ce6d6fb5348001b11b75bd
+國家教育研究院-電力學名詞-兩岸電力學學術名詞 https://data.gov.tw/dataset/15414 SHA256 6de997c5926fc745ff78c770b249af35bfbeffebe040d1584f3637ccf4c2e9ff
+國家教育研究院-電機工程學術名詞 https://data.gov.tw/dataset/15418 SHA256 a4ed1fb6bbe7f06a2959c69bfbc7eba3d9a5151c752da77da9b2c73553bc87a7

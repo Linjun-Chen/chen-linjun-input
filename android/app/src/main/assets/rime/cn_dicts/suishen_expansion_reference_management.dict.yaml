@@ -1,0 +1,4990 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-管理學學術名詞 (https://data.gov.tw/dataset/15440, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_management
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一价定律	yi jia ding lv	1
+一体化审核	yi ti hua shen he	1
+一元式中央银行制度	yi yuan shi zhong yang yin hang zhi du	1
+一对一营销	yi dui yi ying xiao	1
+一年期债券	yi nian qi zhai quan	1
+一揽子价格	yi lan zi jia ge	1
+一揽子协议发布书	yi lan zi xie yi fa bu shu	1
+一揽子合同	yi lan zi he tong	1
+一揽子期权	yi lan zi qi quan	1
+一整套技术	yi zheng tao ji shu	1
+一次性偿还贷款	yi ci xing chang huan dai kuan	1
+一次总付税	yi ci zong fu shui	1
+一次抽样	yi ci chou yang	1
+一次文献	yi ci wen xian	1
+一级银行票据	yi ji yin hang piao ju	1
+一致性质量	yi zhi xing zhi liang	1
+一般交货条件	yi ban jiao huo tiao jian	1
+一般心理能力	yi ban xin li neng li	1
+一般性信用控制	yi ban xing xin yong kong zhi	1
+一般税率	yi ban shui lv	1
+一般背书	yi ban bei shu	1
+一般要素	yi ban yao su	1
+一般许可证	yi ban xu ke zheng	1
+一阶随机占优	yi jie sui ji zhan you	1
+三明治技术	san ming zhi ji shu	1
+三次文献	san ci wen xian	1
+三次设计	san ci she ji	1
+三角套利	san jiao tao li	1
+三角易货贸易	san jiao yi huo mao yi	1
+三角汇兑	san jiao hui dui	1
+三边治理	san bian zhi li	1
+三边贸易	san bian mao yi	1
+三重税则	san chong shui ze	1
+三需求理论	san xu qiu li lun	1
+三需要理论	san xu yao li lun	1
+上级影响	shang ji ying xiang	1
+上线服务提供商	shang xian fu wu ti gong shang	1
+上行沟通	shang xing gou tong	1
+下侧风险	xia ce feng xian	1
+下行沟通	xia xing gou tong	1
+不付条件交易	bu fu tiao jian jiao yi	1
+不保兑信用证	bu bao dui xin yong zheng	1
+不兑换债券	bu dui huan zhai quan	1
+不兑现纸币	bu dui xian zhi bi	1
+不兑现银行券	bu dui xian yin hang quan	1
+不公开招股投资公司	bu gong kai zhao gu tou zi gong si	1
+不动产信托投资	bu dong chan xin tuo tou zi	1
+不动产市场	bu dong chan shi chang	1
+不动产抵押信贷	bu dong chan di ya xin dai	1
+不动产抵押贷款	bu dong chan di ya dai kuan	1
+不动产融资	bu dong chan rong zi	1
+不动产重估价	bu dong chan chong gu jia	1
+不变动性	bu bian dong xing	1
+不变美元价值	bu bian mei yuan jia zhi	1
+不可兑换债券	bu ke dui huan zhai quan	1
+不可兑换的货币	bu ke dui huan de huo bi	1
+不可分割信用证	bu ke fen ge xin yong zheng	1
+不可控系统	bu ke kong xi tong	1
+不可撤销保兑信用证	bu ke che xiao bao dui xin yong zheng	1
+不可撤销信托	bu ke che xiao xin tuo	1
+不可撤销的信用证	bu ke che xiao de xin yong zheng	1
+不可撤销的承兑	bu ke che xiao de cheng dui	1
+不可撤销的期票	bu ke che xiao de qi piao	1
+不可撤销的跟单信用证	bu ke che xiao de gen dan xin yong zheng	1
+不可撤销的转让	bu ke che xiao de zhuan rang	1
+不可移动性	bu ke yi dong xing	1
+不可赎回债券	bu ke shu hui zhai quan	1
+不可转让提单	bu ke zhuan rang ti dan	1
+不可转让的技术	bu ke zhuan rang de ji shu	1
+不可避免的离职	bu ke bi mian de li zhi	1
+不合格判定数	bu he ge pan ding shu	1
+不合格商业票据	bu he ge shang ye piao ju	1
+不合格实体控制图	bu he ge shi ti kong zhi tu	1
+不完全契约	bu wan quan qi yue	1
+不完全市场假说	bu wan quan shi chang jia shuo	1
+不完全票据	bu wan quan piao ju	1
+不定期特许	bu ding qi te xu	1
+不定额保险单	bu ding e bao xian dan	1
+不带保留条件的承兑	bu dai bao liu tiao jian de cheng dui	1
+不平衡贸易	bu ping heng mao yi	1
+不正当的政治行为	bu zheng dang de zheng zhi xing wei	1
+不知情交易者	bu zhi qing jiao yi zhe	1
+不确定信息	bu que ding xin xi	1
+不良品浪费	bu liang pin lang fei	1
+不记名债券	bu ji ming zhai quan	1
+不记名提单	bu ji ming ti dan	1
+不记名票据	bu ji ming piao ju	1
+不附带条件的贷款	bu fu dai tiao jian de dai kuan	1
+不附条件的贷款	bu fu tiao jian de dai kuan	1
+与供方互利关系	yu gong fang hu li guan xi	1
+专业银行制度	zhuan ye yin hang zhi du	1
+专利地图	zhuan li di tu	1
+专利库	zhuan li ku	1
+专利权使用费	zhuan li quan shi yong fei	1
+专利权所有人	zhuan li quan suo you ren	1
+专利税率	zhuan li shui lv	1
+专家权	zhuan jia quan	1
+专属金融公司	zhuan shu jin rong gong si	1
+专项投资组合	zhuan xiang tou zi zu he	1
+世界储备额	shi jie chu bei e	1
+世界贸易中心联合会	shi jie mao yi zhong xin lian he hui	1
+世界通行信用证	shi jie tong xing xin yong zheng	1
+业内训练	ye nei xun lian	1
+业务层战略	ye wu ceng zhan lve	1
+业务知识测试	ye wu zhi shi ce shi	1
+东南亚中央银行	dong nan ya zhong yang yin hang	1
+东西贸易	dong xi mao yi	1
+两基金的货币分离	liang ji jin de huo bi fen li	1
+两平状态	liang ping zhuang tai	1
+两点套利	liang dian tao li	1
+两缺口模式	liang que kou mo shi	1
+两阶段股利贴现模型	liang jie duan gu li tie xian mo xing	1
+严格误差	yan ge wu cha	1
+个人信贷机构	ge ren xin dai ji gou	1
+个人可支配收入	ge ren ke zhi pei shou ru	1
+个人可支配的实际收入	ge ren ke zhi pei de shi ji shou ru	1
+个人对企业	ge ren dui qi ye	1
+个人担保贷款	ge ren dan bao dai kuan	1
+个人退休账户	ge ren tui xiu zhang hu	1
+个体决策	ge ti jue ce	1
+个体时变变量	ge ti shi bian bian liang	1
+个体时间恒量	ge ti shi jian heng liang	1
+个体知识	ge ti zhi shi	1
+个体营销	ge ti ying xiao	1
+个性化策略	ge xing hua ce lve	1
+个性层次模型	ge xing ceng ci mo xing	1
+个性测验	ge xing ce yan	1
+个案研究法	ge an yan jiu fa	1
+中介变量	zhong jie bian liang	1
+中介贸易	zhong jie mao yi	1
+中位时间	zhong wei shi jian	1
+中国人个性测量表	zhong guo ren ge xing ce liang biao	1
+中央银行贴现率	zhong yang yin hang tie xian lv	1
+中央银行贷款政策	zhong yang yin hang dai kuan zheng ce	1
+中美洲支付同盟	zhong mei zhou zhi fu tong meng	1
+中美洲清算所	zhong mei zhou qing suan suo	1
+中美洲经济一体化银行	zhong mei zhou jing ji yi ti hua yin hang	1
+中美洲自由贸易区	zhong mei zhou zi you mao yi qu	1
+中观组织行为	zhong guan zu zhi xing wei	1
+中软件	zhong ruan jian	1
+中间银行	zhong jian yin hang	1
+临时保险	lin shi bao xian	1
+临时出口	lin shi chu kou	1
+临时发票	lin shi fa piao	1
+临时批准免税进口	lin shi pi zhun mian shui jin kou	1
+临时报关	lin shi bao guan	1
+临时波动性	lin shi bo dong xing	1
+临时融通	lin shi rong tong	1
+临时进口	lin shi jin kou	1
+临时雇佣安排	lin shi gu yong an pai	1
+临界量	lin jie liang	1
+主从结构	zhu cong jie gou	1
+主信用证	zhu xin yong zheng	1
+主储存器	zhu chu cun qi	1
+主动体验	zhu dong ti yan	1
+主动信息服务	zhu dong xin xi fu wu	1
+主动型客户驱动质量	zhu dong xing ke hu qu dong zhi liang	1
+主动报价	zhu dong bao jia	1
+主时间数据法	zhu shi jian shu ju fa	1
+主权豁免	zhu quan huo mian	1
+主权风险	zhu quan feng xian	1
+主租约	zhu zu yue	1
+主要信息源	zhu yao xin xi yuan	1
+主要银行票据	zhu yao yin hang piao ju	1
+主观期望效用理论	zhu guan qi wang xiao yong li lun	1
+主观规范	zhu guan gui fan	1
+主题地图	zhu ti di tu	1
+主题组织法	zhu ti zu zhi fa	1
+乔哈里窗	qiao ha li chuang	1
+习惯型购买行为	xi guan xing gou mai xing wei	1
+书目数据库	shu mu shu ju ku	1
+书面契约	shu mian qi yue	1
+买入汇率	mai ru hui lv	1
+买入电汇	mai ru dian hui	1
+买卖清单	mai mai qing dan	1
+买方仓库交货价	mai fang cang ku jiao huo jia	1
+买方发盘	mai fang fa pan	1
+买方远期信用证	mai fang yuan qi xin yong zheng	1
+事业关联营销	shi ye guan lian ying xiao	1
+事业部结构	shi ye bu jie gou	1
+事前成本	shi qian cheng ben	1
+事后取向	shi hou qu xiang	1
+事后成本	shi hou cheng ben	1
+事后诸葛偏差	shi hou zhu ge pian cha	1
+事实知识	shi shi zhi shi	1
+事故倾向	shi gu qing xiang	1
+二元式中央银行制度	er yuan shi zhong yang yin hang zhi du	1
+二元性组织	er yuan xing zu zhi	1
+二十四国集团	er shi si guo ji tuan	1
+二次抽样	er ci chou yang	1
+二次文献	er ci wen xian	1
+二级债券市场	er ji zhai quan shi chang	1
+二级准备金	er ji zhun bei jin	1
+二级抵押市场	er ji di ya shi chang	1
+二级现金储备	er ji xian jin chu bei	1
+二级银行	er ji yin hang	1
+二阶单调随机占优	er jie dan diao sui ji zhan you	1
+二阶随机占优	er jie sui ji zhan you	1
+二项式模型	er xiang shi mo xing	1
+亏损表	kui sun biao	1
+互动公平	hu dong gong ping	1
+互助保险公司	hu zhu bao xian gong si	1
+互助银行	hu zhu yin hang	1
+互惠信用	hu hui xin yong	1
+互惠信贷	hu hui xin dai	1
+互惠信贷业务	hu hui xin dai ye wu	1
+互惠信贷协定	hu hui xin dai xie ding	1
+互惠信贷成本	hu hui xin dai cheng ben	1
+互惠关税	hu hui guan shui	1
+互惠关税条约	hu hui guan shui tiao yue	1
+互惠合同	hu hui he tong	1
+互惠外汇头寸	hu hui wai hui tou cun	1
+互惠待遇原则	hu hui dai yu yuan ze	1
+互换合约	hu huan he yue	1
+互换外汇限额	hu huan wai hui xian e	1
+互换市场	hu huan shi chang	1
+互换期权	hu huan qi quan	1
+互换货币协定	hu huan huo bi xie ding	1
+互换货币协议	hu huan huo bi xie yi	1
+互补型战略联盟	hu bu xing zhan lve lian meng	1
+互补性资产	hu bu xing zi chan	1
+五阶段团队发展模式	wu jie duan tuan dui fa zhan mo shi	1
+亚实时模拟	ya shi shi mo ni	1
+亚式期权	ya shi qi quan	1
+亚洲美元市场	ya zhou mei yuan shi chang	1
+亚非经济合作组织	ya fei jing ji he zuo zu zhi	1
+交互式创新	jiao hu shi chuang xin	1
+交互记忆系统	jiao hu ji yi xi tong	1
+交付外币	jiao fu wai bi	1
+交付提单	jiao fu ti dan	1
+交割价格	jiao ge jia ge	1
+交割延期费	jiao ge yan qi fei	1
+交叉发盘	jiao cha fa pan	1
+交叉套期保值	jiao cha tao qi bao zhi	1
+交叉汇率	jiao cha hui lv	1
+交叉职能培训	jiao cha zhi neng pei xun	1
+交换网络理论	jiao huan wang luo li lun	1
+交换行为主义	jiao huan xing wei zhu yi	1
+交易成本理论	jiao yi cheng ben li lun	1
+交易所会员管理制度	jiao yi suo hui yuan guan li zhi du	1
+交替排序法	jiao ti pai xu fa	1
+交货价格	jiao huo jia ge	1
+交货安排	jiao huo an pai	1
+交货通知	jiao huo tong zhi	1
+交钥匙合同方式出口	jiao yao shi he tong fang shi chu kou	1
+交钥匙工程合同	jiao yao shi gong cheng he tong	1
+交钥匙投资	jiao yao shi tou zi	1
+交钥匙方式出口	jiao yao shi fang shi chu kou	1
+产业共性技术	chan ye gong xing ji shu	1
+产业共性技术创新	chan ye gong xing ji shu chuang xin	1
+产业内交易	chan ye nei jiao yi	1
+产业创新体系	chan ye chuang xin ti xi	1
+产业技术轨道	chan ye ji shu gui dao	1
+产业组织理论	chan ye zu zhi li lun	1
+产出投资比	chan chu tou zi bi	1
+产品出产计划	chan pin chu chan ji hua	1
+产品创新平台	chan pin chuang xin ping tai	1
+产品层次结构	chan pin ceng ci jie gou	1
+产品捆绑定价	chan pin kun bang ding jia	1
+产品模块化	chan pin mo kuai hua	1
+产品流分析	chan pin liu fen xi	1
+产品线填充	chan pin xian tian chong	1
+产品线定价	chan pin xian ding jia	1
+产品线延伸	chan pin xian yan shen	1
+产品线长度	chan pin xian chang du	1
+产品组合宽度	chan pin zu he kuan du	1
+产品组合深度	chan pin zu he shen du	1
+产品组合长度	chan pin zu he chang du	1
+产品结构文件	chan pin jie gou wen jian	1
+产品结构树	chan pin jie gou shu	1
+产品负荷图	chan pin fu he tu	1
+产品配置器	chan pin pei zhi qi	1
+产品间噪声	chan pin jian zao sheng	1
+产品间干扰	chan pin jian gan rao	1
+产地检验证书	chan di jian yan zheng shu	1
+产学研战略联盟	chan xue yan zhan lve lian meng	1
+产能清单	chan neng qing dan	1
+产能管理	chan neng guan li	1
+产能约束资源	chan neng yue shu zi yuan	1
+产量因子	chan liang yin zi	1
+产量定额	chan liang ding e	1
+亲和图	qin he tu	1
+人为贸易壁垒	ren wei mao yi bi lei	1
+人事变迁矩阵	ren shi bian qian ju zhen	1
+人事接替图	ren shi jie ti tu	1
+人事测验	ren shi ce yan	1
+人事管控	ren shi guan kong	1
+人力政策	ren li zheng ce	1
+人力盘点	ren li pan dian	1
+人力知识	ren li zhi shi	1
+人力素质	ren li su zhi	1
+人力质量	ren li zhi liang	1
+人力资本贸易理论	ren li zi ben mao yi li lun	1
+人力资源专业能力	ren li zi yuan zhuan ye neng li	1
+人力资源会计	ren li zi yuan kuai ji	1
+人力资源供给	ren li zi yuan gong ji	1
+人力资源信息系统	ren li zi yuan xin xi xi tong	1
+人力资源内部环境	ren li zi yuan nei bu huan jing	1
+人力资源外部环境	ren li zi yuan wai bu huan jing	1
+人力资源实践	ren li zi yuan shi jian	1
+人力资源审计	ren li zi yuan shen ji	1
+人力资源客户服务	ren li zi yuan ke hu fu wu	1
+人力资源战略矩阵	ren li zi yuan zhan lve ju zhen	1
+人力资源服务提供商	ren li zi yuan fu wu ti gong shang	1
+人力资源本地化	ren li zi yuan ben di hua	1
+人力资源法律体系	ren li zi yuan fa lv ti xi	1
+人力资源盘点法	ren li zi yuan pan dian fa	1
+人力资源管理战略	ren li zi yuan guan li zhan lve	1
+人力资源管理法规	ren li zi yuan guan li fa gui	1
+人力资源职能	ren li zi yuan zhi neng	1
+人力资源计分卡	ren li zi yuan ji fen ka	1
+人力资源通才	ren li zi yuan tong cai	1
+人力资源预测	ren li zi yuan yu ce	1
+人员传播渠道	ren yuan chuan bo qu dao	1
+人员录用	ren yuan lu yong	1
+人员比较法	ren yuan bi jiao fa	1
+人员沟通渠道	ren yuan gou tong qu dao	1
+人员流分析	ren yuan liu fen xi	1
+人员零基预测	ren yuan ling ji yu ce	1
+人员需求表	ren yuan xu qiu biao	1
+人因方法	ren yin fang fa	1
+人工标准	ren gong biao zhun	1
+人工空闲能力	ren gong kong xian neng li	1
+人工股票市场	ren gong gu piao shi chang	1
+人工金融市场	ren gong jin rong shi chang	1
+人才储备制度	ren cai chu bei zhi du	1
+人机对话系统	ren ji dui hua xi tong	1
+人造系统	ren zao xi tong	1
+人际关系学派	ren ji guan xi xue pai	1
+人际技能	ren ji ji neng	1
+人际敏感	ren ji min gan	1
+人际比较	ren ji bi jiao	1
+从价关税	cong jia guan shui	1
+从属信用证	cong shu xin yong zheng	1
+从属型数据集市	cong shu xing shu ju ji shi	1
+从量关税	cong liang guan shui	1
+仓储俱乐部	cang chu ju le bu	1
+仓库交货条件	cang ku jiao huo tiao jian	1
+付息债券	fu xi zhai quan	1
+付款交货	fu kuan jiao huo	1
+付款保证	fu kuan bao zheng	1
+付款凭单	fu kuan ping dan	1
+付款手续费	fu kuan shou xu fei	1
+付现价格	fu xian jia ge	1
+付酬因素	fu chou yin su	1
+代客买卖业务	dai ke mai mai ye wu	1
+代理手续费	dai li shou xu fei	1
+代理收款委托书	dai li shou kuan wei tuo shu	1
+代理期票	dai li qi piao	1
+代理权背书	dai li quan bei shu	1
+代理背书	dai li bei shu	1
+代理行制度体系	dai li hang zhi du ti xi	1
+代用货币	dai yong huo bi	1
+代表性偏差	dai biao xing pian cha	1
+代表性偏误	dai biao xing pian wu	1
+代表货币	dai biao huo bi	1
+以旧换新折让	yi jiu huan xin zhe rang	1
+以未出售为有效的发盘	yi wei chu shou wei you xiao de fa pan	1
+以获取配额为条件	yi huo qu pei e wei tiao jian	1
+价值一致性	jia zhi yi zhi xing	1
+价值导向定价	jia zhi dao xiang ding jia	1
+价值状态	jia zhi zhuang tai	1
+价值领导	jia zhi ling dao	1
+价差交易	jia cha jiao yi	1
+价差套利	jia cha tao li	1
+价格公开制	jia ge gong kai zhi	1
+价格协定	jia ge xie ding	1
+价格反转	jia ge fan zhuan	1
+价格变动保证金	jia ge bian dong bao zheng jin	1
+价格折让	jia ge zhe rang	1
+价格自动调整功能	jia ge zi dong tiao zheng gong neng	1
+任务冲突	ren wu chong tu	1
+任务分割	ren wu fen ge	1
+任务困难度	ren wu kun nan du	1
+任务环境	ren wu huan jing	1
+任务相依性	ren wu xiang yi xing	1
+任务结构	ren wu jie gou	1
+任务绩效	ren wu ji xiao	1
+任务群体	ren wu qun ti	1
+任务重要性	ren wu zhong yao xing	1
+任意港货物	ren yi gang huo wu	1
+任选港交易	ren xuan gang jiao yi	1
+任选股权	ren xuan gu quan	1
+任选要求	ren xuan yao qiu	1
+企业内部电子商务	qi ye nei bu dian zi shang wu	1
+企业创新体系	qi ye chuang xin ti xi	1
+企业创新网络	qi ye chuang xin wang luo	1
+企业对企业电子商务	qi ye dui qi ye dian zi shang wu	1
+企业对政府电子商务	qi ye dui zheng fu dian zi shang wu	1
+企业对消费者电子商务	qi ye dui xiao fei zhe dian zi shang wu	1
+企业购买过程	qi ye gou mai guo cheng	1
+伊藤定理	yi teng ding li	1
+优先债权人	you xian zhai quan ren	1
+优先抵押	you xian di ya	1
+优先权益	you xian quan yi	1
+优先留置权	you xian liu zhi quan	1
+优先股发行	you xian gu fa xing	1
+优先股票	you xian gu piao	1
+优先资本	you xian zi ben	1
+优序融资理论	you xu rong zi li lun	1
+优惠价零售店	you hui jia ling shou dian	1
+优惠国待遇	you hui guo dai yu	1
+优惠放款利率	you hui fang kuan li lv	1
+优惠贷款净额	you hui dai kuan jing e	1
+优等信贷	you deng xin dai	1
+优等商业票据	you deng shang ye piao ju	1
+优等汇票	you deng hui piao	1
+优等银行承兑	you deng yin hang cheng dui	1
+伙伴关系管理	huo ban guan xi guan li	1
+会聚技术	hui ju ji shu	1
+会计原则说明书	kuai ji yuan ze shuo ming shu	1
+传统分销渠道	chuan tong fen xiao qu dao	1
+传统职业路径	chuan tong zhi ye lu jing	1
+传统薪资设计	chuan tong xin zi she ji	1
+传送看板	chuan song kan ban	1
+伦敦到岸价格条件	lun dun dao an jia ge tiao jian	1
+伦敦同业拆出利息率	lun dun tong ye chai chu li xi lv	1
+伦敦商品交易所	lun dun shang pin jiao yi suo	1
+伦敦商品销售处	lun dun shang pin xiao shou chu	1
+伦敦国际金融期货	lun dun guo ji jin rong qi huo	1
+伦敦期权市场	lun dun qi quan shi chang	1
+伦敦期货期权交易所	lun dun qi huo qi quan jiao yi suo	1
+伦敦清算所	lun dun qing suan suo	1
+伦敦清算银行	lun dun qing suan yin hang	1
+伦敦股票交易所	lun dun gu piao jiao yi suo	1
+伦敦谷物期货市场	lun dun gu wu qi huo shi chang	1
+伦敦货币经济会议	lun dun huo bi jing ji hui yi	1
+伦敦贸易保护协会	lun dun mao yi bao hu xie hui	1
+伦敦金银市场	lun dun jin yin shi chang	1
+伦敦银行同业优惠利率	lun dun yin hang tong ye you hui li lv	1
+伦敦银行同业拆借利率	lun dun yin hang tong ye chai jie li lv	1
+伦敦银行票据交换所	lun dun yin hang piao ju jiao huan suo	1
+伦敦银行贴现率	lun dun yin hang tie xian lv	1
+伦敦黄金市场	lun dun huang jin shi chang	1
+伦理决策	lun li jue ce	1
+伦理型领导	lun li xing ling dao	1
+伦理守则	lun li shou ze	1
+伦理氛围	lun li fen wei	1
+伦理相对主义	lun li xiang dui zhu yi	1
+伦理绝对主义	lun li jue dui zhu yi	1
+伦理行为	lun li xing wei	1
+伪关系	wei guan xi	1
+伯尔尼同盟	bo er ni tong meng	1
+伸缩关税	shen suo guan shui	1
+伸缩汇率	shen suo hui lv	1
+伸缩汇率制度	shen suo hui lv zhi du	1
+位置检索	wei zhi jian suo	1
+低于票面价值	di yu piao mian jia zhi	1
+低层码	di ceng ma	1
+低语境文化	di yu jing wen hua	1
+低风险资本	di feng xian zi ben	1
+住宅抵押贷款	zhu zhai di ya dai kuan	1
+住宅金融	zhu zhai jin rong	1
+住房抵押贷款支持证券	zhu fang di ya dai kuan zhi chi zheng quan	1
+体制论	ti zhi lun	1
+体系分类法	ti xi fen lei fa	1
+余额包销	yu e bao xiao	1
+余额包销配股	yu e bao xiao pei gu	1
+余额平衡	yu e ping heng	1
+余额收益人	yu e shou yi ren	1
+作业优先权	zuo ye you xian quan	1
+作业决策	zuo ye jue ce	1
+作业分析	zuo ye fen xi	1
+作业分解	zuo ye fen jie	1
+作业相关图法	zuo ye xiang guan tu fa	1
+作业绩效评定	zuo ye ji xiao ping ding	1
+作业计划图	zuo ye ji hua tu	1
+作业转换时间	zuo ye zhuan huan shi jian	1
+佣金办法	yong jin ban fa	1
+佣金计划	yong jin ji hua	1
+使用与满足理论	shi yong yu man zu li lun	1
+供应商信贷	gong ying shang xin dai	1
+供应商融资	gong ying shang rong zi	1
+供应商议价能力	gong ying shang yi jia neng li	1
+供款计划	gong kuan ji hua	1
+供货商参与创新	gong huo shang can yu chuang xin	1
+供货商发票	gong huo shang fa piao	1
+依从动机	yi cong dong ji	1
+依法提请仲裁	yi fa ti qing zhong cai	1
+依附现象	yi fu xian xiang	1
+便利品	bian li pin	1
+促进贸易的技术援助	cu jin mao yi de ji shu yuan zhu	1
+促销定价	cu xiao ding jia	1
+促销折让	cu xiao zhe rang	1
+俄亥俄领导理论	e hai e ling dao li lun	1
+俗称代工	su cheng dai gong	1
+保付书	bao fu shu	1
+保付商行	bao fu shang hang	1
+保健因子	bao jian yin zi	1
+保健计划	bao jian ji hua	1
+保兑信用证	bao dui xin yong zheng	1
+保兑支票	bao dui zhi piao	1
+保兑银行	bao dui yin hang	1
+保守性偏差	bao shou xing pian cha	1
+保息股票	bao xi gu piao	1
+保护性产能	bao hu xing chan neng	1
+保护贸易手段	bao hu mao yi shou duan	1
+保护贸易政策	bao hu mao yi zheng ce	1
+保理费	bao li fei	1
+保税仓库交货价	bao shui cang ku jiao huo jia	1
+保税制度	bao shui zhi du	1
+保税加工贸易	bao shui jia gong mao yi	1
+保税码头	bao shui ma tou	1
+保证付款合同	bao zheng fu kuan he tong	1
+保险信托	bao xian xin tuo	1
+保险项目表	bao xian xiang mu biao	1
+信号因素	xin hao yin su	1
+信念体系	xin nian ti xi	1
+信念强化模式	xin nian qiang hua mo shi	1
+信息不对称模型	xin xi bu dui chen mo xing	1
+信息内涵效应	xin xi nei han xiao ying	1
+信息动机	xin xi dong ji	1
+信息取样模型	xin xi qu yang mo xing	1
+信息含量效应	xin xi han liang xiao ying	1
+信息哲学	xin xi zhe xue	1
+信息回馈	xin xi hui kui	1
+信息悖论	xin xi bei lun	1
+信息揭示	xin xi jie shi	1
+信息搜寻成本	xin xi sou xun cheng ben	1
+信息有效性	xin xi you xiao xing	1
+信息服务模式	xin xi fu wu mo shi	1
+信息构建	xin xi gou jian	1
+信息检索模型	xin xi jian suo mo xing	1
+信息检索系统	xin xi jian suo xi tong	1
+信息流程图	xin xi liu cheng tu	1
+信息瀑布	xin xi pu bu	1
+信息用户	xin xi yong hu	1
+信息系统委外	xin xi xi tong wei wai	1
+信息系统模型	xin xi xi tong mo xing	1
+信息系统软件质量	xin xi xi tong ruan jian zhi liang	1
+信息组织方法	xin xi zu zhi fang fa	1
+信息计量学	xin xi ji liang xue	1
+信息资源保障体系	xin xi zi yuan bao zhang ti xi	1
+信息资源分配	xin xi zi yuan fen pei	1
+信息资源布局	xin xi zi yuan bu ju	1
+信息超载	xin xi chao zai	1
+信托书	xin tuo shu	1
+信托受托人	xin tuo shou tuo ren	1
+信托受益人	xin tuo shou yi ren	1
+信托契据	xin tuo qi ju	1
+信托委托人	xin tuo wei tuo ren	1
+信托存款	xin tuo cun kuan	1
+信用价差	xin yong jia cha	1
+信用体制	xin yong ti zhi	1
+信用保证书	xin yong bao zheng shu	1
+信用保险单	xin yong bao xian dan	1
+信用分配	xin yong fen pei	1
+信用受让人	xin yong shou rang ren	1
+信用承兑人	xin yong cheng dui ren	1
+信用担保贷款	xin yong dan bao dai kuan	1
+信用期限	xin yong qi xian	1
+信用汇票	xin yong hui piao	1
+信用票据	xin yong piao ju	1
+信用衍生工具	xin yong yan sheng gong ju	1
+信用认证网站	xin yong ren zheng wang zhan	1
+信用证业务	xin yong zheng ye wu	1
+信用证买方	xin yong zheng mai fang	1
+信用证开立方	xin yong zheng kai li fang	1
+信用证开证申请书	xin yong zheng kai zheng shen qing shu	1
+信用证开证银行	xin yong zheng kai zheng yin hang	1
+信用证当事人	xin yong zheng dang shi ren	1
+信用证申请人	xin yong zheng shen qing ren	1
+信用证转让申请书	xin yong zheng zhuan rang shen qing shu	1
+信贷担保债券	xin dai dan bao zhai quan	1
+信贷配给	xin dai pei ji	1
+信贷限额	xin dai xian e	1
+修复性维修	xiu fu xing wei xiu	1
+修理物料清单	xiu li wu liao qing dan	1
+借贷价值比率	jie dai jia zhi bi lv	1
+借贷套利	jie dai tao li	1
+借贷股票	jie dai gu piao	1
+借项通知单	jie xiang tong zhi dan	1
+债券信托	zhai quan xin tuo	1
+债券平价	zhai quan ping jia	1
+债券担保贷款	zhai quan dan bao dai kuan	1
+债券溢价	zhai quan yi jia	1
+债券等值收益率	zhai quan deng zhi shou yi lv	1
+债券经纪人	zhai quan jing ji ren	1
+债券账户	zhai quan zhang hu	1
+债券资本	zhai quan zi ben	1
+债务优先权	zhai wu you xian quan	1
+债务承担并购	zhai wu cheng dan bing gou	1
+债权抵押	zhai quan di ya	1
+债权类金融产品	zhai quan lei jin rong chan pin	1
+倾销关税	qing xiao guan shui	1
+偏向输入的技术进步	pian xiang shu ru de ji shu jin bu	1
+偏离许可	pian li xu ke	1
+停止支付通知	ting zhi zhi fu tong zhi	1
+停止美元与黄金兑换	ting zhi mei yuan yu huang jin dui huan	1
+停止销售条款	ting zhi xiao shou tiao kuan	1
+偶发宽放	ou fa kuan fang	1
+偶发性倾销	ou fa xing qing xiao	1
+偶发性创新	ou fa xing chuang xin	1
+偿付信用证	chang fu xin yong zheng	1
+偿债基金债券	chang zhai ji jin zhai quan	1
+偿债基金投资	chang zhai ji jin tou zi	1
+偿债收益	chang zhai shou yi	1
+偿还信用证	chang huan xin yong zheng	1
+储备净额	chu bei jing e	1
+储蓄倾向	chu xu qing xiang	1
+储蓄存单	chu xu cun dan	1
+僵化价格	jiang hua jia ge	1
+元学习	yuan xue xi	1
+先买权利	xian mai quan li	1
+先到先服务规则	xian dao xian fu wu gui ze	1
+先发的缺点	xian fa de que dian	1
+先期交税债券	xian qi jiao shui zhai quan	1
+先期付税票据	xian qi fu shui piao ju	1
+先期贷款	xian qi dai kuan	1
+先组式标引	xian zu shi biao yin	1
+光票信用证	guang piao xin yong zheng	1
+免债公债	mian zhai gong zhai	1
+免税交易	mian shui jiao yi	1
+免税信贷	mian shui xin dai	1
+免税出口货物	mian shui chu kou huo wu	1
+免税制度	mian shui zhi du	1
+免税品转运进口报关单	mian shui pin zhuan yun jin kou bao guan dan	1
+免税品进口报关单	mian shui pin jin kou bao guan dan	1
+免税工业园区	mian shui gong ye yuan qu	1
+免税投资	mian shui tou zi	1
+免税期限	mian shui qi xian	1
+免税港	mian shui gang	1
+免税贸易区	mian shui mao yi qu	1
+免税进口货物	mian shui jin kou huo wu	1
+兑换平价	dui huan ping jia	1
+入库保税品	ru ku bao shui pin	1
+入港税	ru gang shui	1
+入职前培训	ru zhi qian pei xun	1
+全名背书	quan ming bei shu	1
+全员参与	quan yuan can yu	1
+全员质量管理	quan yuan zhi liang guan li	1
+全因子实验	quan yin zi shi yan	1
+全式提单	quan shi ti dan	1
+全数检验	quan shu jian yan	1
+全新购买	quan xin gou mai	1
+全时空创新	quan shi kong chuang xin	1
+全球中心型	quan qiu zhong xin xing	1
+全球中心式	quan qiu zhong xin shi	1
+全球创新体系	quan qiu chuang xin ti xi	1
+全球创新系统	quan qiu chuang xin xi tong	1
+全球化人力资源管理	quan qiu hua ren li zi yuan guan li	1
+全球性储备	quan qiu xing chu bei	1
+全球性补偿贸易	quan qiu xing bu chang mao yi	1
+全球性进口配额	quan qiu xing jin kou pei e	1
+全球虚拟团队	quan qiu xu ni tuan dui	1
+全能型银行	quan neng xing yin hang	1
+全薪劳动力	quan xin lao dong li	1
+全衔背书	quan xian bei shu	1
+全要素创新	quan yao su chuang xin	1
+全赔保险	quan pei bao xian	1
+全过程质量管理	quan guo cheng zhi liang guan li	1
+全面创新管理	quan mian chuang xin guan li	1
+全面库存法	quan mian ku cun fa	1
+全面最惠国条款	quan mian zui hui guo tiao kuan	1
+全面标准化	quan mian biao zhun hua	1
+全面生产维护	quan mian sheng chan wei hu	1
+全面质量环境管理	quan mian zhi liang huan jing guan li	1
+公仆型领导	gong pu xing ling dao	1
+公债基金	gong zhai ji jin	1
+公共信托	gong gong xin tuo	1
+公共投资支出	gong gong tou zi zhi chu	1
+公共机构市场	gong gong ji gou shi chang	1
+公共档案馆	gong gong dang an guan	1
+公共科技管理	gong gong ke ji guan li	1
+公共科研机构	gong gong ke yan ji gou	1
+公司债券溢价	gong si zhai quan yi jia	1
+公司内部汇票	gong si nei bu hui piao	1
+公司层战略	gong si ceng zhan lve	1
+公司式垂直营销系统	gong si shi chui zhi ying xiao xi tong	1
+公司风险投资	gong si feng xian tou zi	1
+公平交易价格	gong ping jiao yi jia ge	1
+公平交易惯例	gong ping jiao yi guan li	1
+公平劳动标准法	gong ping lao dong biao zhun fa	1
+公平就业机会	gong ping jiu ye ji hui	1
+公平工资目标	gong ping gong zi mu biao	1
+公平理论	gong ping li lun	1
+公开一般许可证	gong kai yi ban xu ke zheng	1
+公开创新	gong kai chuang xin	1
+公开喊价	gong kai han jia	1
+公开市场回购	gong kai shi chang hui gou	1
+公开市场汇价	gong kai shi chang hui jia	1
+公开市场票据	gong kai shi chang piao ju	1
+公开市场票据利率	gong kai shi chang piao ju li lv	1
+公开投标	gong kai tou biao	1
+公民权利法案	gong min quan li fa an	1
+公用事业债券	gong yong shi ye zhai quan	1
+公用事业基金	gong yong shi ye ji jin	1
+公用事业融资	gong yong shi ye rong zi	1
+公认的国际惯例	gong ren de guo ji guan li	1
+六西格玛质量	liu xi ge ma zhi liang	1
+共同保险	gong tong bao xian	1
+共同关税	gong tong guan shui	1
+共同决策制	gong tong jue ce zhi	1
+共同对外关税	gong tong dui wai guan shui	1
+共同承保人	gong tong cheng bao ren	1
+共同承保商	gong tong cheng bao shang	1
+共同承兑人	gong tong cheng dui ren	1
+共同投资基金	gong tong tou zi ji jin	1
+共同担保人	gong tong dan bao ren	1
+共同方法变异偏差	gong tong fang fa bian yi pian cha	1
+共同海损担保	gong tong hai sun dan bao	1
+共同海损条款	gong tong hai sun tiao kuan	1
+共同海损理算	gong tong hai sun li suan	1
+共同海损理算书	gong tong hai sun li suan shu	1
+共同海损索赔	gong tong hai sun suo pei	1
+共同账户	gong tong zhang hu	1
+共生相依	gong sheng xiang yi	1
+关税减让表	guan shui jian rang biao	1
+关税协定	guan shui xie ding	1
+关税定额	guan shui ding e	1
+关税工厂	guan shui gong chang	1
+关税效应	guan shui xiao ying	1
+关税特定减免	guan shui te ding jian mian	1
+关税结构	guan shui jie gou	1
+关税负担者	guan shui fu dan zhe	1
+关税费用	guan shui fei yong	1
+关税转嫁	guan shui zhuan jia	1
+关系冲突	guan xi chong tu	1
+关系导向	guan xi dao xiang	1
+关系的陈述	guan xi de chen shu	1
+关系行为	guan xi xing wei	1
+关联图	guan lian tu	1
+关键事件评价	guan jian shi jian ping jia	1
+关键故障	guan jian gu zhang	1
+关键比	guan jian bi	1
+关键词法	guan jian ci fa	1
+关键通货	guan jian tong huo	1
+兴趣测验	xing qu ce yan	1
+养老金给付担保公司	yang lao jin ji fu dan bao gong si	1
+兼并方	jian bing fang	1
+内企业	nei qi ye	1
+内噪声	nei zao sheng	1
+内在奖励	nei zai jiang li	1
+内在归因	nei zai gui yin	1
+内在控制信念	nei zai kong zhi xin nian	1
+内在激励	nei zai ji li	1
+内容检索	nei rong jian suo	1
+内容理论	nei rong li lun	1
+内干扰	nei gan rao	1
+内控质量标准	nei kong zhi liang biao zhun	1
+内生性技术突破	nei sheng xing ji shu tu po	1
+内设计	nei she ji	1
+内部一致性	nei bu yi zhi xing	1
+内部人力来源	nei bu ren li lai yuan	1
+内部储备	nei bu chu bei	1
+内部公平	nei bu gong ping	1
+内部半价差	nei bu ban jia cha	1
+内部失效成本	nei bu shi xiao cheng ben	1
+内部开发中心	nei bu kai fa zhong xin	1
+内部影响模型	nei bu ying xiang mo xing	1
+内部扩散模式	nei bu kuo san mo shi	1
+内部时间	nei bu shi jian	1
+内部调整准备时间	nei bu tiao zheng zhun bei shi jian	1
+内隐知识	nei yin zhi shi	1
+再制造件	zai zhi zao jian	1
+再制造资源计划	zai zhi zao zi yuan ji hua	1
+再回购协议	zai hui gou xie yi	1
+再就业援助	zai jiu ye yuan zhu	1
+再投资风险	zai tou zi feng xian	1
+再排程	zai pai cheng	1
+再现型人才	zai xian xing ren cai	1
+再生信息	zai sheng xin xi	1
+再订货点	zai ding huo dian	1
+再进口许可证	zai jin kou xu ke zheng	1
+冗余证券	rong yu zheng quan	1
+冲突管理风格	chong tu guan li feng ge	1
+冲销帐户按揭	chong xiao zhang hu an jie	1
+决策不确定性	jue ce bu que ding xing	1
+决策支持系统工具	jue ce zhi chi xi tong gong ju	1
+决策支持系统生成器	jue ce zhi chi xi tong sheng cheng qi	1
+决策支援	jue ce zhi yuan	1
+决策框架	jue ce kuang jia	1
+决策环境	jue ce huan jing	1
+决策目标	jue ce mu biao	1
+决策门模型	jue ce men mo xing	1
+决策风格	jue ce feng ge	1
+净作业时间	jing zuo ye shi jian	1
+净值获利率	jing zhi huo li lv	1
+净改变系统	jing gai bian xi tong	1
+净资本支出	jing zi ben zhi chu	1
+净需要量	jing xu yao liang	1
+准时生产	zhun shi sheng chan	1
+准确动机	zhun que dong ji	1
+减税债券	jian shui zhai quan	1
+减速措施	jian su cuo shi	1
+凭交货收据付款	ping jiao huo shou ju fu kuan	1
+凭信托收据交单	ping xin tuo shou ju jiao dan	1
+凭单交货	ping dan jiao huo	1
+凭单付款信用证	ping dan fu kuan xin yong zheng	1
+凭单付现	ping dan fu xian	1
+凭单支票	ping dan zhi piao	1
+凭发票付款	ping fa piao fu kuan	1
+凭商标销售	ping shang biao xiao shou	1
+凭国际标准销售	ping guo ji biao zhun xiao shou	1
+凭收据付款信用证	ping shou ju fu kuan xin yong zheng	1
+凭样品销售	ping yang pin xiao shou	1
+凭汇票付款	ping hui piao fu kuan	1
+凭汇票付款信用证	ping hui piao fu kuan xin yong zheng	1
+凭账单付款	ping zhang dan fu kuan	1
+凯恩斯效应	kai en si xiao ying	1
+凯恩斯消费规律	kai en si xiao fei gui lv	1
+凯恩斯计划	kai en si ji hua	1
+出口代理协议	chu kou dai li xie yi	1
+出口代理商	chu kou dai li shang	1
+出口供给弹性	chu kou gong ji tan xing	1
+出口保险	chu kou bao xian	1
+出口信用证	chu kou xin yong zheng	1
+出口信贷保险	chu kou xin dai bao xian	1
+出口倾向	chu kou qing xiang	1
+出口免税证书	chu kou mian shui zheng shu	1
+出口加工贸易	chu kou jia gong mao yi	1
+出口单据	chu kou dan ju	1
+出口商品质量证明制度	chu kou shang pin zhi liang zheng ming zhi du	1
+出口外汇	chu kou wai hui	1
+出口外汇分红制	chu kou wai hui fen hong zhi	1
+出口托收	chu kou tuo shou	1
+出口报关手续	chu kou bao guan shou xu	1
+出口押汇汇票	chu kou ya hui hui piao	1
+出口押汇申请书	chu kou ya hui shen qing shu	1
+出口提单	chu kou ti dan	1
+出口支出账户	chu kou zhi chu zhang hu	1
+出口收入弹性	chu kou shou ru tan xing	1
+出口收入稳定	chu kou shou ru wen ding	1
+出口数量管制	chu kou shu liang guan zhi	1
+出口检验证	chu kou jian yan zheng	1
+出口检验证书	chu kou jian yan zheng shu	1
+出口汇票	chu kou hui piao	1
+出口申报单	chu kou shen bao dan	1
+出口盈余	chu kou ying yu	1
+出口税额减免	chu kou shui e jian mian	1
+出口管制法案	chu kou guan zhi fa an	1
+出口管制统筹委员会	chu kou guan zhi tong chou wei yuan hui	1
+出口融资	chu kou rong zi	1
+出口补贴证明	chu kou bu tie zheng ming	1
+出口账户	chu kou zhang hu	1
+出口货单	chu kou huo dan	1
+出口贷款	chu kou dai kuan	1
+出口跟单汇票	chu kou gen dan hui piao	1
+出口销售额	chu kou xiao shou e	1
+出向存货点	chu xiang cun huo dian	1
+出差津贴	chu chai jin tie	1
+出示许可证条款	chu shi xu ke zheng tiao kuan	1
+出票后定期付款	chu piao hou ding qi fu kuan	1
+出货分销	chu huo fen xiao	1
+出货检验	chu huo jian yan	1
+分地区定价	fen di qu ding jia	1
+分布式决策	fen bu shi jue ce	1
+分布式决策支持系统	fen bu shi jue ce zhi chi xi tong	1
+分布式学习	fen bu shi xue xi	1
+分布式谈判	fen bu shi tan pan	1
+分布误差	fen bu wu cha	1
+分散型研发组织	fen san xing yan fa zu zhi	1
+分散库存控制	fen san ku cun kong zhi	1
+分期付款信贷	fen qi fu kuan xin dai	1
+分期付款汇票	fen qi fu kuan hui piao	1
+分期付款购买契约	fen qi fu kuan gou mai qi yue	1
+分期付款贷款	fen qi fu kuan dai kuan	1
+分期付款销售公司	fen qi fu kuan xiao shou gong si	1
+分期偿还抵押贷款	fen qi chang huan di ya dai kuan	1
+分期分批交货	fen qi fen pi jiao huo	1
+分期分批出售	fen qi fen pi chu shou	1
+分期支付的保险费	fen qi zhi fu de bao xian fei	1
+分期缴费保险	fen qi jiao fei bao xian	1
+分期还款融资	fen qi huan kuan rong zi	1
+分析型理论	fen xi xing li lun	1
+分析着录	fen xi zhe lu	1
+分次交货	fen ci jiao huo	1
+分离型商业银行	fen li xing shang ye yin hang	1
+分类法电子版	fen lei fa dian zi ban	1
+分类组织法	fen lei zu zhi fa	1
+分类账余额	fen lei zhang yu e	1
+分股投资公司	fen gu tou zi gong si	1
+分解与协调原则	fen jie yu xie tiao yuan ze	1
+分配偏差	fen pei pian cha	1
+分配配额	fen pei pei e	1
+分阶段支付	fen jie duan zhi fu	1
+切片分析	qie pian fen xi	1
+划一定价法	hua yi ding jia fa	1
+创业绩效	chuang ye ji xiao	1
+创意产生	chuang yi chan sheng	1
+创意筛选	chuang yi shai xuan	1
+创新兼容性	chuang xin jian rong xing	1
+创新前端	chuang xin qian duan	1
+创新可分性	chuang xin ke fen xing	1
+创新可沟通性	chuang xin ke gou tong xing	1
+创新型企业文化	chuang xin xing qi ye wen hua	1
+创新型组织	chuang xin xing zu zhi	1
+创新应用过程	chuang xin ying yong guo cheng	1
+创新扩散	chuang xin kuo san	1
+创新扩散理论	chuang xin kuo san li lun	1
+创新极	chuang xin ji	1
+创新流程	chuang xin liu cheng	1
+创新源	chuang xin yuan	1
+创新簇	chuang xin cu	1
+创新经济学	chuang xin jing ji xue	1
+创新者困境	chuang xin zhe kun jing	1
+创新项目小组	chuang xin xiang mu xiao zu	1
+创造力三要素模型	chuang zao li san yao su mo xing	1
+创造力三要素模式	chuang zao li san yao su mo shi	1
+创造型人才	chuang zao xing ren cai	1
+创造性张力	chuang zao xing zhang li	1
+创造性毁灭	chuang zao xing hui mie	1
+初始库存	chu shi ku cun	1
+利克特量表	li ke te liang biao	1
+利基战略	li ji zhan lve	1
+利己主义观点	li ji zhu yi guan dian	1
+利息平价	li xi ping jia	1
+利息税盾	li xi shui dun	1
+利润分享计划	li run fen xiang ji hua	1
+利特尔法则	li te er fa ze	1
+利率对冲	li lv dui chong	1
+利率差幅	li lv cha fu	1
+利率差距	li lv cha ju	1
+利率平价理论	li lv ping jia li lun	1
+利率平价论	li lv ping jia lun	1
+利率期权	li lv qi quan	1
+利率期货市场	li lv qi huo shi chang	1
+利率期限结构	li lv qi xian jie gou	1
+利率结构	li lv jie gou	1
+利率预测互换	li lv yu ce hu huan	1
+利率风险定价	li lv feng xian ding jia	1
+到岸价格净价	dao an jia ge jing jia	1
+到期汇票	dao qi hui piao	1
+到港提单	dao gang ti dan	1
+到货后稍售	dao huo hou shao shou	1
+到达港海关区交货条件	dao da gang hai guan qu jiao huo tiao jian	1
+制程创新	zhi cheng chuang xin	1
+制造单元	zhi zao dan yuan	1
+制造商品牌	zhi zao shang pin pai	1
+制造日历	zhi zao ri li	1
+制造策略	zhi zao ce lve	1
+削减时间	xue jian shi jian	1
+剩余工序松弛时间规则	sheng yu gong xu song chi shi jian gui ze	1
+剩余股利模型	sheng yu gu li mo xing	1
+副产品定价	fu chan pin ding jia	1
+副本未兑付	fu ben wei dui fu	1
+力场分析	li chang fen xi	1
+功利主义观点	gong li zhu yi guan dian	1
+功能折扣	gong neng zhe kou	1
+加勒比共同市场	jia le bi gong tong shi chang	1
+加勒比开发银行	jia le bi kai fa yin hang	1
+加勒比自由贸易协会	jia le bi zi you mao yi xie hui	1
+加工出口贸易	jia gong chu kou mao yi	1
+加工废料	jia gong fei liao	1
+加工浪费	jia gong lang fei	1
+加工装配式生产	jia gong zhuang pei shi sheng chan	1
+加工进口贸易	jia gong jin kou mao yi	1
+加权平均总市值	jia quan ping jun zong shi zhi	1
+加权平均资本成本	jia quan ping jun zi ben cheng ben	1
+加权检索	jia quan jian suo	1
+加权点方案	jia quan dian fang an	1
+加班成本	jia ban cheng ben	1
+动作分界点	dong zuo fen jie dian	1
+动作时间研究	dong zuo shi jian yan jiu	1
+动作浪费	dong zuo lang fei	1
+动作研究	dong zuo yan jiu	1
+动作经济原则	dong zuo jing ji yuan ze	1
+动作经济性	dong zuo jing ji xing	1
+动作要素分析法	dong zuo yao su fen xi fa	1
+动态决策	dong tai jue ce	1
+动态套期保值	dong tai tao qi bao zhi	1
+动态对冲	dong tai dui chong	1
+动态批量规划	dong tai pi liang gui hua	1
+动态瓶颈	dong tai ping jing	1
+动机性生产率水平	dong ji xing sheng chan lv shui ping	1
+动素分析	dong su fen xi	1
+动素分解图	dong su fen jie tu	1
+动素符号	dong su fu hao	1
+动量效应	dong liang xiao ying	1
+劳务进口	lao wu jin kou	1
+劳动三权	lao dong san quan	1
+劳动关系顾问	lao dong guan xi gu wen	1
+劳动力多样化	lao dong li duo yang hua	1
+劳动力灵活性	lao dong li ling huo xing	1
+劳动卫生法规	lao dong wei sheng fa gui	1
+劳动安全法规	lao dong an quan fa gui	1
+劳动歧视	lao dong qi shi	1
+劳动监察员	lao dong jian cha yuan	1
+劳动监督检查	lao dong jian du jian cha	1
+劳工关系	lao gong guan xi	1
+包含的错误	bao han de cuo wu	1
+区位经济	qu wei jing ji	1
+区域中心导向	qu yu zhong xin dao xiang	1
+区域创新系统	qu yu chuang xin xi tong	1
+区域创新网络	qu yu chuang xin wang luo	1
+区域合作开发组织	qu yu he zuo kai fa zu zhi	1
+区域性贸易	qu yu xing mao yi	1
+区域拣货	qu yu jian huo	1
+升水货币	sheng shui huo bi	1
+半年期保险费	ban nian qi bao xian fei	1
+半年期股息	ban nian qi gu xi	1
+半程序化决策	ban cheng xu hua jue ce	1
+半结构化问题	ban jie gou hua wen ti	1
+协同推荐	xie tong tui jian	1
+协定价格	xie ding jia ge	1
+协定关税	xie ding guan shui	1
+协定税则制	xie ding shui ze zhi	1
+协调型购买行为	xie tiao xing gou mai xing wei	1
+协调标准	xie tiao biao zhun	1
+单一关税	dan yi guan shui	1
+单一到货价	dan yi dao huo jia	1
+单一制银行	dan yi zhi yin hang	1
+单一汇率	dan yi hui lv	1
+单一税率	dan yi shui lv	1
+单一薪资	dan yi xin zi	1
+单一薪资计划	dan yi xin zi ji hua	1
+单一裁定汇兑	dan yi cai ding hui dui	1
+单一银行制度	dan yi yin hang zhi du	1
+单件作业排程	dan jian zuo ye pai cheng	1
+单件移动	dan jian yi dong	1
+单位实体不符合数	dan wei shi ti bu fu he shu	1
+单位缺陷率	dan wei que xian lv	1
+单元制造	dan yuan zhi zao	1
+单元词	dan yuan ci	1
+单元词法	dan yuan ci fa	1
+单卡看板系统	dan ka kan ban xi tong	1
+单名票据	dan ming piao ju	1
+单向贸易	dan xiang mao yi	1
+单张支票	dan zhang zhi piao	1
+单循环学习	dan xun huan xue xi	1
+单方优惠关税	dan fang you hui guan shui	1
+单方面最惠国条款	dan fang mian zui hui guo tiao kuan	1
+单次抽样	dan ci chou yang	1
+单独头脑风暴	dan du tou nao feng bao	1
+单纯出口补贴	dan chun chu kou bu tie	1
+单纯承兑	dan chun cheng dui	1
+单纯远期汇率	dan chun yuan qi hui lv	1
+单边出口	dan bian chu kou	1
+单边支付	dan bian zhi fu	1
+单边贸易	dan bian mao yi	1
+单边进口	dan bian jin kou	1
+单边进口限额	dan bian jin kou xian e	1
+卖出选择权	mai chu xuan ze quan	1
+卖方仓库交货价	mai fang cang ku jiao huo jia	1
+卖方加倍权	mai fang jia bei quan	1
+卖方发货人	mai fang fa huo ren	1
+卖方开价	mai fang kai jia	1
+卖方留置权	mai fang liu zhi quan	1
+卖方选择权	mai fang xuan ze quan	1
+南北贸易	nan bei mao yi	1
+南海泡沫	nan hai pao mo	1
+卡文迪什实验室	ka wen di shi shi yan shi	1
+卡车交货价	ka che jiao huo jia	1
+印刷型信息	yin shua xing xin xi	1
+印象动机	yin xiang dong ji	1
+危险函数	wei xian han shu	1
+危险条款	wei xian tiao kuan	1
+即时清算	ji shi qing suan	1
+即时顾客化定制生产	ji shi gu ke hua ding zhi sheng chan	1
+即期付款交单	ji qi fu kuan jiao dan	1
+即期付现	ji qi fu xian	1
+即期信用证	ji qi xin yong zheng	1
+即期信用额度	ji qi xin yong e du	1
+即期债务	ji qi zhai wu	1
+即期利率	ji qi li lv	1
+即期外汇市场	ji qi wai hui shi chang	1
+即期存款	ji qi cun kuan	1
+即期本票	ji qi ben piao	1
+即期条款	ji qi tiao kuan	1
+即期汇票买入价	ji qi hui piao mai ru jia	1
+即期现金交易	ji qi xian jin jiao yi	1
+即期票据	ji qi piao ju	1
+即期贷款	ji qi dai kuan	1
+卸货价格	xie huo jia ge	1
+卸货港费用变更	xie huo gang fei yong bian geng	1
+历史模拟法	li shi mo ni fa	1
+历史独特性	li shi du te xing	1
+压缩标准	ya suo biao zhun	1
+原产国标志	yuan chan guo biao zhi	1
+原产地标志	yuan chan di biao zhi	1
+原产地申报	yuan chan di shen bao	1
+原型方法	yuan xing fang fa	1
+原始信用证	yuan shi xin yong zheng	1
+原始编目	yuan shi bian mu	1
+原始设备制造	yuan shi she bei zhi zao	1
+参与再保险	can yu zai bao xian	1
+参与式咨询	can yu shi zi xun	1
+参与式工作日记	can yu shi gong zuo ri ji	1
+参与式激励计划	can yu shi ji li ji hua	1
+参与式设计	can yu shi she ji	1
+参与式领导	can yu shi ling dao	1
+参照权	can zhao quan	1
+参照群体	can zhao qun ti	1
+双仓库存系统	shuang cang ku cun xi tong	1
+双卡看板系统	shuang ka kan ban xi tong	1
+双向公开竞价	shuang xiang gong kai jing jia	1
+双向适应	shuang xiang shi ying	1
+双因子实验设计	shuang yin zi shi yan she ji	1
+双因素模型	shuang yin su mo xing	1
+双手作业分析	shuang shou zuo ye fen xi	1
+双手作业程序图	shuang shou zuo ye cheng xu tu	1
+双箱库存系统	shuang xiang ku cun xi tong	1
+双规职涯通道	shuang gui zhi ya tong dao	1
+双记名票据	shuang ji ming piao ju	1
+双轨晋升制度	shuang gui jin sheng zhi du	1
+双轨模式	shuang gui mo shi	1
+双边保护条款	shuang bian bao hu tiao kuan	1
+双边协调标准	shuang bian xie tiao biao zhun	1
+双边垄断	shuang bian long duan	1
+双边套利	shuang bian tao li	1
+双边治理	shuang bian zhi li	1
+双边清算	shuang bian qing suan	1
+双边进口配额	shuang bian jin kou pei e	1
+双重外汇市场	shuang chong wai hui shi chang	1
+双重汇率	shuang chong hui lv	1
+双重汇率制	shuang chong hui lv zhi	1
+双重法定汇率制度	shuang chong fa ding hui lv zhi du	1
+双重背书	shuang chong bei shu	1
+双重课税	shuang chong ke shui	1
+双重银行制度	shuang chong yin hang zhi du	1
+反倾销关税税则	fan qing xiao guan shui shui ze	1
+反倾销补贴	fan qing xiao bu tie	1
+反击广告	fan ji guang gao	1
+反向优惠	fan xiang you hui	1
+反向技术转让	fan xiang ji shu zhuan rang	1
+反向教导	fan xiang jiao dao	1
+反复测时法	fan fu ce shi fa	1
+反应不足	fan ying bu zu	1
+反应水平	fan ying shui ping	1
+反求法	fan qiu fa	1
+反生产行为	fan sheng chan xing wei	1
+反营销	fan ying xiao	1
+发明问题解决理论	fa ming wen ti jie jue li lun	1
+发现型人才	fa xian xing ren cai	1
+发行钞票准备金	fa xing chao piao zhun bei jin	1
+发货人背书	fa huo ren bei shu	1
+发货港	fa huo gang	1
+发运点	fa yun dian	1
+取才管理	qu cai guan li	1
+取消订单费用	qu xiao ding dan fei yong	1
+受保护贸易	shou bao hu mao yi	1
+受信买方	shou xin mai fang	1
+受委付人	shou wei fu ren	1
+受审核方	shou shen he fang	1
+受托储蓄银行	shou tuo chu xu yin hang	1
+受托公司	shou tuo gong si	1
+受限制浮动	shou xian zhi fu dong	1
+受限工作	shou xian gong zuo	1
+变动期间制	bian dong qi jian zhi	1
+变动比率制	bian dong bi lv zhi	1
+变幻型购买行为	bian huan xing gou mai xing wei	1
+变异性理论	bian yi xing li lun	1
+变更卸货港	bian geng xie huo gang	1
+变更订单	bian geng ding dan	1
+变革阻力	bian ge zu li	1
+叙词法	xu ci fa	1
+叙述评价法	xu shu ping jia fa	1
+口头报盘	kou tou bao pan	1
+可互换件	ke hu huan jian	1
+可交易票据	ke jiao yi piao ju	1
+可交易证券	ke jiao yi zheng quan	1
+可付进口汇票账户	ke fu jin kou hui piao zhang hu	1
+可分散风险	ke fen san feng xian	1
+可变利率	ke bian li lv	1
+可变投资税	ke bian tou zi shui	1
+可变汇率	ke bian hui lv	1
+可变现价值	ke bian xian jia zhi	1
+可变现资产	ke bian xian zi chan	1
+可变薪酬	ke bian xin chou	1
+可否证性	ke fou zheng xing	1
+可实现的收入	ke shi xian de shou ru	1
+可展期信用证	ke zhan qi xin yong zheng	1
+可接受工序水平	ke jie shou gong xu shui ping	1
+可接受质量水平	ke jie shou zhi liang shui ping	1
+可控系统	ke kong xi tong	1
+可撤销信用证	ke che xiao xin yong zheng	1
+可撤销的不保兑信用证	ke che xiao de bu bao dui xin yong zheng	1
+可撤销的报价	ke che xiao de bao jia	1
+可比较标准	ke bi jiao biao zhun	1
+可测量性	ke ce liang xing	1
+可用产能	ke yong chan neng	1
+可用库存	ke yong ku cun	1
+可直接入库库存	ke zhi jie ru ku ku cun	1
+可维修件	ke wei xiu jian	1
+可能性模式	ke neng xing mo shi	1
+可自由兑换通货	ke zi you dui huan tong huo	1
+可观察的性质	ke guan cha de xing zhi	1
+可视管理	ke shi guan li	1
+可调整产能	ke tiao zheng chan neng	1
+可调整的保险费	ke tiao zheng de bao xian fei	1
+可调整的钉住汇率	ke tiao zheng de ding zhu hui lv	1
+可调整的钉住汇率制度	ke tiao zheng de ding zhu hui lv zhi du	1
+可贷资金	ke dai zi jin	1
+可赎回债券	ke shu hui zhai quan	1
+可赎回股票	ke shu hui gu piao	1
+可转换性理论	ke zhuan huan xing li lun	1
+可转让债券	ke zhuan rang zhai quan	1
+可转让定期存款单	ke zhuan rang ding qi cun kuan dan	1
+可转让库单	ke zhuan rang ku dan	1
+可转让提单	ke zhuan rang ti dan	1
+可转让提款单	ke zhuan rang ti kuan dan	1
+可转让支付命令账户	ke zhuan rang zhi fu ming ling zhang hu	1
+可转让支票	ke zhuan rang zhi piao	1
+可转让账户	ke zhuan rang zhang hu	1
+可转让资产	ke zhuan rang zi chan	1
+可选择方案评价	ke xuan ze fang an ping jia	1
+可选要素	ke xuan yao su	1
+史密森币值调整	shi mi sen bi zhi tiao zheng	1
+史密森汇率幅度	shi mi sen hui lv fu du	1
+史密森货币制度	shi mi sen huo bi zhi du	1
+合伙契约	he huo qi yue	1
+合伙账户	he huo zhang hu	1
+合作商务	he zuo shang wu	1
+合作式图书馆服务	he zuo shi tu shu guan fu wu	1
+合作编目	he zuo bian mu	1
+合同协定优惠待遇	he tong xie ding you hui dai yu	1
+合成时间标准	he cheng shi jian biao zhun	1
+合成评比法	he cheng ping bi fa	1
+合格判定数	he ge pan ding shu	1
+合格工人	he ge gong ren	1
+合格监督	he ge jian du	1
+合约储蓄机构	he yue chu xu ji gou	1
+合股银行	he gu yin hang	1
+合规性稽核	he gui xing ji he	1
+合资扩散模式	he zi kuo san mo shi	1
+同事考核	tong shi kao he	1
+同侪影响	tong chai ying xiang	1
+同向重复	tong xiang chong fu	1
+同步作业分析图	tong bu zuo ye fen xi tu	1
+同步工程	tong bu gong cheng	1
+同步排程	tong bu pai cheng	1
+同步生产	tong bu sheng chan	1
+同质性群体	tong zhi xing qun ti	1
+同质预期	tong zhi yu qi	1
+名义关税	ming yi guan shui	1
+名义利息	ming yi li xi	1
+名义群体技术	ming yi qun ti ji shu	1
+名义货币	ming yi huo bi	1
+名义货币余额	ming yi huo bi yu e	1
+名义资产	ming yi zi chan	1
+名义资本	ming yi zi ben	1
+后保管模式	hou bao guan mo shi	1
+后到先服务规则	hou dao xian fu wu gui ze	1
+后学院科学	hou xue yuan ke xue	1
+后悔厌恶	hou hui yan wu	1
+后悔理论	hou hui li lun	1
+后期行动者	hou qi xing dong zhe	1
+后组式标引	hou zu shi biao yin	1
+后继背书人	hou ji bei shu ren	1
+后续背书	hou xu bei shu	1
+后进市场	hou jin shi chang	1
+向上影响	xiang shang ying xiang	1
+向上销售	xiang shang xiao shou	1
+向量自回归模型	xiang liang zi hui gui mo xing	1
+向量误差修正模型	xiang liang wu cha xiu zheng mo xing	1
+含佣金价格	han yong jin jia ge	1
+启动贷款	qi dong dai kuan	1
+启发式决策	qi fa shi jue ce	1
+启运港	qi yun gang	1
+呆滞贷款	dai zhi dai kuan	1
+呆账准备金	dai zhang zhun bei jin	1
+呆账准备金制度	dai zhang zhun bei jin zhi du	1
+告知式领导	gao zhi shi ling dao	1
+员工健康计划	yuan gong jian kang ji hua	1
+员工参与	yuan gong can yu	1
+员工多样化	yuan gong duo yang hua	1
+员工安全措施	yuan gong an quan cuo shi	1
+员工开发	yuan gong kai fa	1
+员工态度调查	yuan gong tai du diao cha	1
+员工援助计划	yuan gong yuan zhu ji hua	1
+员工敬业	yuan gong jing ye	1
+员工服务福利	yuan gong fu wu fu li	1
+员工自助服务	yuan gong zi zhu fu wu	1
+员工退缩	yuan gong tui suo	1
+周期减缩库存	zhou qi jian suo ku cun	1
+周期图示法	zhou qi tu shi fa	1
+周转库存	zhou zhuan ku cun	1
+周边线索	zhou bian xian suo	1
+周边绩效	zhou bian ji xiao	1
+呼叫期权	hu jiao qi quan	1
+命令统一	ming ling tong yi	1
+命令链	ming ling lian	1
+品牌估价	pin pai gu jia	1
+品牌发展指数	pin pai fa zhan zhi shu	1
+品牌渗透	pin pai shen tou	1
+品牌稀释	pin pai xi shi	1
+品类发展指数	pin lei fa zhan zhi shu	1
+品类杀手	pin lei sha shou	1
+品质检验证书	pin zhi jian yan zheng shu	1
+哈尔赛奖励工资制	ha er sai jiang li gong zi zhi	1
+售后回租型租赁	shou hou hui zu xing zu lin	1
+售后租回合约	shou hou zu hui he yue	1
+唯一性引用标准	wei yi xing yin yong biao zhun	1
+商业习惯法	shang ye xi guan fa	1
+商业信用证	shang ye xin yong zheng	1
+商业所得税	shang ye suo de shui	1
+商业承兑信用证	shang ye cheng dui xin yong zheng	1
+商业按揭支持证券	shang ye an jie zhi chi zheng quan	1
+商业票据利率	shang ye piao ju li lv	1
+商业票据市场	shang ye piao ju shi chang	1
+商业经纪人	shang ye jing ji ren	1
+商业评级网站	shang ye ping ji wang zhan	1
+商业购买过程	shang ye gou mai guo cheng	1
+商业跟单信用证	shang ye gen dan xin yong zheng	1
+商人信用证	shang ren xin yong zheng	1
+商品套利	shang pin tao li	1
+商品检验合格证书	shang pin jian yan he ge zheng shu	1
+商品检验证	shang pin jian yan zheng	1
+商品货币理论	shang pin huo bi li lun	1
+商品贸易条件	shang pin mao yi tiao jian	1
+商品贸易顺差	shang pin mao yi shun cha	1
+商店品牌	shang dian pin pai	1
+器具检验	qi ju jian yan	1
+噪音交易者	zao yin jiao yi zhe	1
+回扣促销	hui kou cu xiao	1
+回望期权	hui wang qi quan	1
+回溯创新	hui su chuang xin	1
+因子风险	yin zi feng xian	1
+因特网自我效能	yin te wang zi wo xiao neng	1
+因素模型	yin su mo xing	1
+因素比较法	yin su bi jiao fa	1
+因素比较系统	yin su bi jiao xi tong	1
+因素点分评价法	yin su dian fen ping jia fa	1
+因素贝塔	yin su bei ta	1
+团体人寿保险	tuan ti ren shou bao xian	1
+团体偏移	tuan ti pian yi	1
+团队型研发组织	tuan dui xing yan fa zu zhi	1
+团队多样性	tuan dui duo yang xing	1
+团队导师制	tuan dui dao shi zhi	1
+团队建设法	tuan dui jian she fa	1
+团队式结构	tuan dui shi jie gou	1
+团队过程	tuan dui guo cheng	1
+团队透镜模型	tuan dui tou jing mo xing	1
+团队领导训练	tuan dui ling dao xun lian	1
+固定产能	gu ding chan neng	1
+固定价位招标	gu ding jia wei zhao biao	1
+固定价加提成合同	gu ding jia jia ti cheng he tong	1
+固定价格合同	gu ding jia ge he tong	1
+固定位置布置	gu ding wei zhi bu zhi	1
+固定债券	gu ding zhai quan	1
+固定关税	gu ding guan shui	1
+固定利息证券	gu ding li xi zheng quan	1
+固定利率贷款	gu ding li lv dai kuan	1
+固定年金	gu ding nian jin	1
+固定性投资信托	gu ding xing tou zi xin tuo	1
+固定收益计划	gu ding shou yi ji hua	1
+固定检验	gu ding jian yan	1
+固定比例的强化	gu ding bi li de qiang hua	1
+固定缴款计划	gu ding jiao kuan ji hua	1
+固定薪资	gu ding xin zi	1
+固定计划订单	gu ding ji hua ding dan	1
+固定订货点模型	gu ding ding huo dian mo xing	1
+固定订货量模型	gu ding ding huo liang mo xing	1
+固定资产再估价	gu ding zi chan zai gu jia	1
+固定资本形成	gu ding zi ben xing cheng	1
+固定资本投资	gu ding zi ben tou zi	1
+固定间隔期模型	gu ding jian ge qi mo xing	1
+固有延迟	gu you yan chi	1
+国内净投资	guo nei jing tou zi	1
+国内提货单	guo nei ti huo dan	1
+国内期票	guo nei qi piao	1
+国内汇票	guo nei hui piao	1
+国内消费进口	guo nei xiao fei jin kou	1
+国内私人资本形成	guo nei si ren zi ben xing cheng	1
+国别配额	guo bie pei e	1
+国外代理商	guo wai dai li shang	1
+国外债权	guo wai zhai quan	1
+国外存款	guo wai cun kuan	1
+国外并购	guo wai bing gou	1
+国外投资净额	guo wai tou zi jing e	1
+国外有价证券投资	guo wai you jia zheng quan tou zi	1
+国外汇兑票据	guo wai hui dui piao ju	1
+国外汇票	guo wai hui piao	1
+国外税收优惠	guo wai shui shou you hui	1
+国外要素收入净值	guo wai yao su shou ru jing zhi	1
+国外贷款	guo wai dai kuan	1
+国外资产净额	guo wai zi chan jing e	1
+国家信息基础结构	guo jia xin xi ji chu jie gou	1
+国家农业科技创新体系	guo jia nong ye ke ji chuang xin ti xi	1
+国家创新系统	guo jia chuang xin xi tong	1
+国家创新能力	guo jia chuang xin neng li	1
+国家和地方政府债券	guo jia he di fang zheng fu zhai quan	1
+国家情报系统	guo jia qing bao xi tong	1
+国家最高科学技术奖	guo jia zui gao ke xue ji shu jiang	1
+国家标准化组织	guo jia biao zhun hua zu zhi	1
+国家档案全宗	guo jia dang an quan zong	1
+国家科学基金	guo jia ke xue ji jin	1
+国家科学技术进步奖	guo jia ke xue ji shu jin bu jiang	1
+国家竞争优势理论	guo jia jing zheng you shi li lun	1
+国家货币主权	guo jia huo bi zhu quan	1
+国库债务	guo ku zhai wu	1
+国库存款	guo ku cun kuan	1
+国民会计	guo min kuai ji	1
+国际专利公约	guo ji zhuan li gong yue	1
+国际专利条约	guo ji zhuan li tiao yue	1
+国际人力资源管理	guo ji ren li zi yuan guan li	1
+国际仲裁联盟	guo ji zhong cai lian meng	1
+国际保护工业产权公约	guo ji bao hu gong ye chan quan gong yue	1
+国际债务	guo ji zhai wu	1
+国际偷税	guo ji tou shui	1
+国际储备对进口的比率	guo ji chu bei dui jin kou de bi lv	1
+国际储备资产	guo ji chu bei zi chan	1
+国际公司法	guo ji gong si fa	1
+国际公开招标	guo ji gong kai zhao biao	1
+国际分包	guo ji fen bao	1
+国际划拨价格	guo ji hua bo jia ge	1
+国际协调标准	guo ji xie tiao biao zhun	1
+国际卡特尔	guo ji ka te er	1
+国际合作总署	guo ji he zuo zong shu	1
+国际同业拆放市场	guo ji tong ye chai fang shi chang	1
+国际商业惯例	guo ji shang ye guan li	1
+国际商品交易委员会	guo ji shang pin jiao yi wei yuan hui	1
+国际商品交易清算所	guo ji shang pin jiao yi qing suan suo	1
+国际商品协议	guo ji shang pin xie yi	1
+国际复本位制	guo ji fu ben wei zhi	1
+国际多边贷款	guo ji duo bian dai kuan	1
+国际批发贸易中心	guo ji pi fa mao yi zhong xin	1
+国际技术贸易	guo ji ji shu mao yi	1
+国际技术转让	guo ji ji shu zhuan rang	1
+国际技术转让周期	guo ji ji shu zhuan rang zhou qi	1
+国际技术转让守则	guo ji ji shu zhuan rang shou ze	1
+国际投资信托	guo ji tou zi xin tuo	1
+国际投资银行	guo ji tou zi yin hang	1
+国际招聘	guo ji zhao pin	1
+国际支付制度	guo ji zhi fu zhi du	1
+国际支付危机	guo ji zhi fu wei ji	1
+国际收支盈余	guo ji shou zhi ying yu	1
+国际收支调整机制	guo ji shou zhi tiao zheng ji zhi	1
+国际收支调整理论	guo ji shou zhi tiao zheng li lun	1
+国际收支赤字	guo ji shou zhi chi zi	1
+国际收支逆差	guo ji shou zhi ni cha	1
+国际收支顺差	guo ji shou zhi shun cha	1
+国际期货市场	guo ji qi huo shi chang	1
+国际汇兑清算	guo ji hui dui qing suan	1
+国际汇票	guo ji hui piao	1
+国际测量标准	guo ji ce liang biao zhun	1
+国际海上保险联合会	guo ji hai shang bao xian lian he hui	1
+国际海事仲裁规则	guo ji hai shi zhong cai gui ze	1
+国际清算平衡表	guo ji qing suan ping heng biao	1
+国际清算联盟	guo ji qing suan lian meng	1
+国际石油卡特尔	guo ji shi you ka te er	1
+国际票据法	guo ji piao ju fa	1
+国际私人银行协会	guo ji si ren yin hang xie hui	1
+国际租赁市场	guo ji zu lin shi chang	1
+国际经济合作会议	guo ji jing ji he zuo hui yi	1
+国际经济合作银行	guo ji jing ji he zuo yin hang	1
+国际经纪人	guo ji jing ji ren	1
+国际结算货币	guo ji jie suan huo bi	1
+国际股票市场	guo ji gu piao shi chang	1
+国际许可证交易制度	guo ji xu ke zheng jiao yi zhi du	1
+国际证券交易所	guo ji zheng quan jiao yi suo	1
+国际证券交易所联合会	guo ji zheng quan jiao yi suo lian he hui	1
+国际证券存单	guo ji zheng quan cun dan	1
+国际证券管理组织	guo ji zheng quan guan li zu zhi	1
+国际财团银行	guo ji cai tuan yin hang	1
+国际货币储备	guo ji huo bi chu bei	1
+国际货币基金信贷	guo ji huo bi ji jin xin dai	1
+国际货币基金平价	guo ji huo bi ji jin ping jia	1
+国际货币市场	guo ji huo bi shi chang	1
+国际贸易一般均衡	guo ji mao yi yi ban jun heng	1
+国际贸易交易会	guo ji mao yi jiao yi hui	1
+国际贸易仲裁制度	guo ji mao yi zhong cai zhi du	1
+国际贸易供给分析	guo ji mao yi gong ji fen xi	1
+国际贸易供给曲线	guo ji mao yi gong ji qu xian	1
+国际贸易发展协会	guo ji mao yi fa zhan xie hui	1
+国际贸易宪章	guo ji mao yi xian zhang	1
+国际贸易局部均衡	guo ji mao yi ju bu jun heng	1
+国际贸易术语通则	guo ji mao yi shu yu tong ze	1
+国际贸易管理局	guo ji mao yi guan li ju	1
+国际贸易纯粹理论	guo ji mao yi chun cui li lun	1
+国际贸易组织	guo ji mao yi zu zhi	1
+国际贸易组织宪章	guo ji mao yi zu zhi xian zhang	1
+国际贸易自由化	guo ji mao yi zi you hua	1
+国际贸易证书	guo ji mao yi zheng shu	1
+国际资本市场一体化	guo ji zi ben shi chang yi ti hua	1
+国际赔偿基金	guo ji pei chang ji jin	1
+国际逃税	guo ji tao shui	1
+国际通货	guo ji tong huo	1
+国际通货平准基金	guo ji tong huo ping zhun ji jin	1
+国际避税	guo ji bi shui	1
+国际金融理论	guo ji jin rong li lun	1
+国际金银复本位制	guo ji jin yin fu ben wei zhi	1
+国际银团贷款	guo ji yin tuan dai kuan	1
+国际银行业务设施	guo ji yin hang ye wu she shi	1
+国际银行法	guo ji yin hang fa	1
+国际长期资本流动	guo ji chang qi zi ben liu dong	1
+国际间易货贸易	guo ji jian yi huo mao yi	1
+图书馆参考咨询服务	tu shu guan can kao zi xun fu wu	1
+图书馆合作	tu shu guan he zuo	1
+图书馆法	tu shu guan fa	1
+图书馆用户	tu shu guan yong hu	1
+图书馆研究	tu shu guan yan jiu	1
+图书馆联盟	tu shu guan lian meng	1
+图书馆自动化	tu shu guan zi dong hua	1
+图书馆读者	tu shu guan du zhe	1
+图形评价法	tu xing ping jia fa	1
+图标模型	tu biao mo xing	1
+土地密集型产业	tu di mi ji xing chan ye	1
+土地密集型产品	tu di mi ji xing chan pin	1
+在线交易处理	zai xian jiao yi chu li	1
+在线分析处理	zai xian fen xi chu li	1
+在订存货	zai ding cun huo	1
+在途库存	zai tu ku cun	1
+在险价值压力测试	zai xian jia zhi ya li ce shi	1
+在险资本	zai xian zi ben	1
+地主国导向	di zhu guo dao xiang	1
+地位特征理论	di wei te zheng li lun	1
+地区特惠税	di qu te hui shui	1
+地域工资差别	di yu gong zi cha bie	1
+地理定价	di li ding jia	1
+场内交易人	chang nei jiao yi ren	1
+场内经纪人	chang nei jing ji ren	1
+场外经纪人	chang wai jing ji ren	1
+场外证券买卖	chang wai zheng quan mai mai	1
+场外证券经纪人	chang wai zheng quan jing ji ren	1
+均值控制图	jun zhi kong zhi tu	1
+均衡利率	jun heng li lv	1
+均衡汇率	jun heng hui lv	1
+均衡生产法	jun heng sheng chan fa	1
+均衡运动模式	jun heng yun dong mo shi	1
+坎培把手册	kan pei ba shou ce	1
+块状需求	kuai zhuang xu qiu	1
+坚挺货币	jian ting huo bi	1
+垂直工作负荷	chui zhi gong zuo fu he	1
+垂直营销系统	chui zhi ying xiao xi tong	1
+垄断关税	long duan guan shui	1
+埋伏营销	mai fu ying xiao	1
+培训准备	pei xun zhun bei	1
+培训评估模式	pei xun ping gu mo shi	1
+基于主体建模	ji yu zhu ti jian mo	1
+基于事实的决策方法	ji yu shi shi de jue ce fang fa	1
+基于技术的创新	ji yu ji shu de chuang xin	1
+基于时间的竞争	ji yu shi jian de jing zheng	1
+基于案例推理	ji yu an li tui li	1
+基于状态维护	ji yu zhuang tai wei hu	1
+基于现场的服务	ji yu xian chang de fu wu	1
+基于科学的创新	ji yu ke xue de chuang xin	1
+基于经验的创新模式	ji yu jing yan de chuang xin mo shi	1
+基于设施的服务	ji yu she shi de fu wu	1
+基准工作	ji zhun gong zuo	1
+基准投资组合	ji zhun tou zi zu he	1
+基准职位	ji zhun zhi wei	1
+基本动作分解	ji ben dong zuo fen jie	1
+基本动作时间	ji ben dong zuo shi jian	1
+基本动作时间研究法	ji ben dong zuo shi jian yan jiu fa	1
+基本均衡汇率	ji ben jun heng hui lv	1
+基本工资政策	ji ben gong zi zheng ce	1
+基本库存量	ji ben ku cun liang	1
+基本归因误差	ji ben gui yin wu cha	1
+基点定价	ji dian ding jia	1
+基础会计理论说明书	ji chu kuai ji li lun shuo ming shu	1
+基础库存系统	ji chu ku cun xi tong	1
+基础波动性	ji chu bo dong xing	1
+基金中的基金	ji jin zhong de ji jin	1
+境外债券市场	jing wai zhai quan shi chang	1
+境外货币市场	jing wai huo bi shi chang	1
+境外银行中心	jing wai yin hang zhong xin	1
+境外银行账户	jing wai yin hang zhang hu	1
+增值债券	zeng zhi zhai quan	1
+增发股息	zeng fa gu xi	1
+增强物	zeng qiang wu	1
+增长期权	zeng zhang qi quan	1
+增长机会现值	zeng zhang ji hui xian zhi	1
+声望定价	sheng wang ding jia	1
+处置效应	chu zhi xiao ying	1
+备忘账户	bei wang zhang hu	1
+备查账户	bei cha zhang hu	1
+备用信贷	bei yong xin dai	1
+备用时间	bei yong shi jian	1
+备货型生产	bei huo xing sheng chan	1
+复利贴现	fu li tie xian	1
+复合中央银行制度	fu he zhong yang yin hang zhi du	1
+复合关税	fu he guan shui	1
+复合关税税率	fu he guan shui shui lv	1
+复合图书馆	fu he tu shu guan	1
+复合套汇	fu he tao hui	1
+复合收益率	fu he shou yi lv	1
+复合期权	fu he qi quan	1
+复合汇率	fu he hui lv	1
+复合税	fu he shui	1
+复合税率	fu he shui lv	1
+复式期权	fu shi qi quan	1
+复杂产品创新	fu za chan pin chuang xin	1
+复杂产品系统	fu za chan pin xi tong	1
+复杂型购买行为	fu za xing gou mai xing wei	1
+复杂适应系统	fu za shi ying xi tong	1
+复税制	fu shui zhi	1
+外噪声	wai zao sheng	1
+外国委托人	wai guo wei tuo ren	1
+外国子公司	wai guo zi gong si	1
+外国汇票	wai guo hui piao	1
+外在奖励	wai zai jiang li	1
+外在控制信念	wai zai kong zhi xin nian	1
+外在激励	wai zai ji li	1
+外埠付款票据	wai bu fu kuan piao ju	1
+外币信用证	wai bi xin yong zheng	1
+外币兑换券	wai bi dui huan quan	1
+外币管制	wai bi guan zhi	1
+外来文件	wai lai wen jian	1
+外来货币	wai lai huo bi	1
+外汇专业银行	wai hui zhuan ye yin hang	1
+外汇互换	wai hui hu huan	1
+外汇保值协定	wai hui bao zhi xie ding	1
+外汇倾销	wai hui qing xiao	1
+外汇储备条款	wai hui chu bei tiao kuan	1
+外汇储备规模	wai hui chu bei gui mo	1
+外汇兑换交易	wai hui dui huan jiao yi	1
+外汇兑换水单	wai hui dui huan shui dan	1
+外汇准备	wai hui zhun bei	1
+外汇分配制度	wai hui fen pei zhi du	1
+外汇升水	wai hui sheng shui	1
+外汇合同	wai hui he tong	1
+外汇头寸	wai hui tou cun	1
+外汇套汇汇率	wai hui tao hui hui lv	1
+外汇平价	wai hui ping jia	1
+外汇平准基金	wai hui ping zhun ji jin	1
+外汇平衡基金	wai hui ping heng ji jin	1
+外汇平衡账户	wai hui ping heng zhang hu	1
+外汇承兑行	wai hui cheng dui xing	1
+外汇投机	wai hui tou ji	1
+外汇拍卖	wai hui pai mai	1
+外汇持有限额制	wai hui chi you xian e zhi	1
+外汇持有额	wai hui chi you e	1
+外汇损益	wai hui sun yi	1
+外汇收入与支出	wai hui shou ru yu zhi chu	1
+外汇期权市场	wai hui qi quan shi chang	1
+外汇期货市场	wai hui qi huo shi chang	1
+外汇条款	wai hui tiao kuan	1
+外汇汇率波动	wai hui hui lv bo dong	1
+外汇清算制	wai hui qing suan zhi	1
+外汇清算协定	wai hui qing suan xie ding	1
+外汇理论	wai hui li lun	1
+外汇稳定	wai hui wen ding	1
+外汇稳定基金	wai hui wen ding ji jin	1
+外汇稳定账户	wai hui wen ding zhang hu	1
+外汇管制规定	wai hui guan zhi gui ding	1
+外汇结存	wai hui jie cun	1
+外汇许可证	wai hui xu ke zheng	1
+外汇负债	wai hui fu zhai	1
+外汇贴水	wai hui tie shui	1
+外汇资金自动分配制	wai hui zi jin zi dong fen pei zhi	1
+外汇转账	wai hui zhuan zhang	1
+外汇配额	wai hui pei e	1
+外汇配额制度	wai hui pei e zhi du	1
+外汇限制	wai hui xian zhi	1
+外汇集中制度	wai hui ji zhong zhi du	1
+外汇预算	wai hui yu suan	1
+外汇风险升水	wai hui feng xian sheng shui	1
+外派人员管理	wai pai ren yuan guan li	1
+外派经理人	wai pai jing li ren	1
+外贸单位价值	wai mao dan wei jia zhi	1
+外贸单位价值指数	wai mao dan wei jia zhi zhi shu	1
+外运提单	wai yun ti dan	1
+外逃资金	wai tao zi jin	1
+外部公平	wai bu gong ping	1
+外部失效成本	wai bu shi xiao cheng ben	1
+外部归隐	wai bu gui yin	1
+外部影响模型	wai bu ying xiang mo xing	1
+外部时间	wai bu shi jian	1
+外部行业环境	wai bu hang ye huan jing	1
+外部调整准备时间	wai bu tiao zheng zhun bei shi jian	1
+多代产品扩散	duo dai chan pin kuo san	1
+多代理仿真	duo dai li fang zhen	1
+多供源采购	duo gong yuan cai gou	1
+多元程序	duo yuan cheng xu	1
+多变生涯	duo bian sheng ya	1
+多向沟通模式	duo xiang gou tong mo shi	1
+多国中心导向	duo guo zhong xin dao xiang	1
+多国国内战略	duo guo guo nei zhan lve	1
+多媒体培训	duo mei ti pei xun	1
+多层次团队决策理论	duo ceng ci tuan dui jue ce li lun	1
+多层用处表	duo ceng yong chu biao	1
+多数股东	duo shu gu dong	1
+多样性培训	duo yang xing pei xun	1
+多样性管理	duo yang xing guan li	1
+多次抽样	duo ci chou yang	1
+多水平理论	duo shui ping li lun	1
+多渠道分销系统	duo qu dao fen xiao xi tong	1
+多渠道商店	duo qu dao shang dian	1
+多点市场竞争	duo dian shi chang jing zheng	1
+多物品批量模型	duo wu pin pi liang mo xing	1
+多特征决策	duo te zheng jue ce	1
+多特征多方法矩阵	duo te zheng duo fang fa ju zhen	1
+多用途调动	duo yong tu diao dong	1
+多种动作程序图	duo zhong dong zuo cheng xu tu	1
+多种货币干预	duo zhong huo bi gan yu	1
+多种货币货款	duo zhong huo bi huo kuan	1
+多维数据模型	duo wei shu ju mo xing	1
+多边关税协定	duo bian guan shui xie ding	1
+多边协调标准	duo bian xie tiao biao zhun	1
+多边清算	duo bian qing suan	1
+多边结算	duo bian jie suan	1
+多边贸易承诺制度	duo bian mao yi cheng nuo zhi du	1
+多阶段贴现模型	duo jie duan tie xian mo xing	1
+大五个性模型	da wu ge xing mo xing	1
+大批量订单	da pi liang ding dan	1
+大西洋自由贸易区	da xi yang zi you mao yi qu	1
+大量作业测定法	da liang zuo ye ce ding fa	1
+大黑带	da hei dai	1
+太平洋经济共同体	tai ping yang jing ji gong tong ti	1
+失业补偿	shi ye bu chang	1
+失效成本	shi xiao cheng ben	1
+失效模式与影响分析	shi xiao mo shi yu ying xiang fen xi	1
+头寸短缺	tou cun duan que	1
+头寸限额	tou cun xian e	1
+夹层融资	jia ceng rong zi	1
+夹层贷款证券化	jia ceng dai kuan zheng quan hua	1
+奇异期权	qi yi qi quan	1
+奉献策略	feng xian ce lve	1
+契据抵押贷款	qi ju di ya dai kuan	1
+契约执行成本	qi yue zhi xing cheng ben	1
+契约抵押	qi yue di ya	1
+奖励出口制	jiang li chu kou zhi	1
+套利定价理论	tao li ding jia li lun	1
+套录编目	tao lu bian mu	1
+套汇业务	tao hui ye wu	1
+套汇交易	tao hui jiao yi	1
+套购保值	tao gou bao zhi	1
+套购套售交易	tao gou tao shou jiao yi	1
+套购选择权	tao gou xuan ze quan	1
+奥斯陆手册	ao si lu shou ce	1
+委付人	wei fu ren	1
+委付条款	wei fu tiao kuan	1
+委付通知	wei fu tong zhi	1
+委托信用证	wei tuo xin yong zheng	1
+媒体丰富性理论	mei ti feng fu xing li lun	1
+媒体频度折扣	mei ti pin du zhe kou	1
+子系统测试	zi xi tong ce shi	1
+存款保护制度	cun kuan bao hu zhi du	1
+存款准备金政策	cun kuan zhun bei jin zheng ce	1
+存款抵押贷款	cun kuan di ya dai kuan	1
+存款货币流通速度	cun kuan huo bi liu tong su du	1
+存货单位	cun huo dan wei	1
+存货校准	cun huo jiao zhun	1
+存货模型	cun huo mo xing	1
+季节性关税	ji jie xing guan shui	1
+季节性库存	ji jie xing ku cun	1
+季节折扣	ji jie zhe kou	1
+孤立批	gu li pi	1
+学习型期权	xue xi xing qi quan	1
+学习型机构	xue xi xing ji gou	1
+学习型经济	xue xi xing jing ji	1
+学习循环模型	xue xi xun huan mo xing	1
+学习性组织	xue xi xing zu zhi	1
+学习的经济效果	xue xi de jing ji xiao guo	1
+学习目标导向	xue xi mu biao dao xiang	1
+学科会聚	xue ke hui ju	1
+学科信息门户	xue ke xin xi men hu	1
+学科导航库	xue ke dao hang ku	1
+学科知识库	xue ke zhi shi ku	1
+学院科学	xue yuan ke xue	1
+守时性	shou shi xing	1
+安全库存量	an quan ku cun liang	1
+安全插槽层	an quan cha cao ceng	1
+安全电子交易协议	an quan dian zi jiao yi xie yi	1
+安索夫矩阵	an suo fu ju zhen	1
+安置图	an zhi tu	1
+完全分散化资产组合	wan quan fen san hua zi chan zu he	1
+完全应税等价收益率	wan quan ying shui deng jia shou yi lv	1
+完全性契约	wan quan xing qi yue	1
+完全歧视	wan quan qi shi	1
+完全统合	wan quan tong he	1
+完全背书	wan quan bei shu	1
+完全自由贸易区	wan quan zi you mao yi qu	1
+完全资产组合	wan quan zi chan zu he	1
+完全跟踪	wan quan gen zong	1
+完全金本位制	wan quan jin ben wei zhi	1
+完工检验	wan gong jian yan	1
+完整基金	wan zheng ji jin	1
+完税后交货	wan shui hou jiao huo	1
+完美资本市场假设	wan mei zi ben shi chang jia she	1
+宏观组织行为	hong guan zu zhi xing wei	1
+官产学研联盟	guan chan xue yan lian meng	1
+官僚控制	guan liao kong zhi	1
+官方储备	guan fang chu bei	1
+官方外汇市场	guan fang wai hui shi chang	1
+官方外汇资产	guan fang wai hui zi chan	1
+官方持有的外汇	guan fang chi you de wai hui	1
+官方美元储备	guan fang mei yuan chu bei	1
+官能检验	guan neng jian yan	1
+定价算子	ding jia suan zi	1
+定位存储	ding wei cun chu	1
+定位申明	ding wei shen ming	1
+定位陈述	ding wei chen shu	1
+定制化营销	ding zhi hua ying xiao	1
+定性决策	ding xing jue ce	1
+定性推理	ding xing tui li	1
+定性模型	ding xing mo xing	1
+定性模拟	ding xing mo ni	1
+定性法	ding xing fa	1
+定息债券	ding xi zhai quan	1
+定息股票	ding xi gu piao	1
+定期保险单	ding qi bao xian dan	1
+定期信托	ding qi xin tuo	1
+定期信用证	ding qi xin yong zheng	1
+定期信贷	ding qi xin dai	1
+定期债券	ding qi zhai quan	1
+定期抵押	ding qi di ya	1
+定期担保贷款	ding qi dan bao dai kuan	1
+定期支付期票	ding qi zhi fu qi piao	1
+定期汇票	ding qi hui piao	1
+定期票据	ding qi piao ju	1
+定期租赁	ding qi zu lin	1
+定期系统	ding qi xi tong	1
+定期联邦资金	ding qi lian bang zi jin	1
+定期补货	ding qi bu huo	1
+定牌生产	ding pai sheng chan	1
+定量决策	ding liang jue ce	1
+定量模型	ding liang mo xing	1
+定量法	ding liang fa	1
+定顶式期权	ding ding shi qi quan	1
+定题情报服务	ding ti qing bao fu wu	1
+实体关系模型	shi ti guan xi mo xing	1
+实体系统	shi ti xi tong	1
+实值状态	shi zhi zhuang tai	1
+实地实验法	shi di shi yan fa	1
+实地调查法	shi di diao cha fa	1
+实时模拟	shi shi mo ni	1
+实物信息	shi wu xin xi	1
+实物信贷	shi wu xin dai	1
+实物库存	shi wu ku cun	1
+实物支付	shi wu zhi fu	1
+实物期权	shi wu qi quan	1
+实物资本	shi wu zi ben	1
+实现价差	shi xian jia cha	1
+实用工程战略	shi yong gong cheng zhan lve	1
+实证基础管理	shi zheng ji chu guan li	1
+实证性理论	shi zheng xing li lun	1
+实践场	shi jian chang	1
+实践智力	shi jian zhi li	1
+实践社群	shi jian she qun	1
+实际个人收入	shi ji ge ren shou ru	1
+实际商业周期	shi ji shang ye zhou qi	1
+实际国民净收入	shi ji guo min jing shou ru	1
+实际国民支出总值	shi ji guo min zhi chu zong zhi	1
+实际国民生产净值	shi ji guo min sheng chan jing zhi	1
+实际国民生产总值	shi ji guo min sheng chan zong zhi	1
+实际国民财富	shi ji guo min cai fu	1
+实际平价	shi ji ping jia	1
+实际汇兑平价	shi ji hui dui ping jia	1
+实际行为控制	shi ji xing wei kong zhi	1
+实际货币	shi ji huo bi	1
+实际资本收益率	shi ji zi ben shou yi lv	1
+审核准则	shen he zhun ze	1
+审核原则	shen he yuan ze	1
+审核员资格认可	shen he yuan zi ge ren ke	1
+审核方案	shen he fang an	1
+审核机构认可	shen he ji gou ren ke	1
+审核证据	shen he zheng ju	1
+审计程序公报	shen ji cheng xu gong bao	1
+客户知识	ke hu zhi shi	1
+客户议价能力	ke hu yi jia neng li	1
+客户追随者效应	ke hu zhui sui zhe xiao ying	1
+客户驱动质量	ke hu qu dong zhi liang	1
+客观性测验	ke guan xing ce yan	1
+客观评定法	ke guan ping ding fa	1
+家庭工作室	jia ting gong zuo shi	1
+家庭生命周期	jia ting sheng ming zhou qi	1
+家庭金融公司	jia ting jin rong gong si	1
+家族合伙	jia zu he huo	1
+家长社会阶段	jia zhang she hui jie duan	1
+容差设计	rong cha she ji	1
+容许限	rong xu xian	1
+宽大误差	kuan da wu cha	1
+宽带薪资结构	kuan dai xin zi jie gou	1
+宽跨式期权	kuan kua shi qi quan	1
+寄售业	ji shou ye	1
+寄售库存	ji shou ku cun	1
+密西根领导理论	mi xi gen ling dao li lun	1
+寡占售价	gua zhan shou jia	1
+对优惠进口的限制	dui you hui jin kou de xian zhi	1
+对外投资与外国投资	dui wai tou zi yu wai guo tou zi	1
+对外汇款单	dui wai hui kuan dan	1
+对外贸易仲裁	dui wai mao yi zhong cai	1
+对外贸易价格指数	dui wai mao yi jia ge zhi shu	1
+对外贸易国家垄断	dui wai mao yi guo jia long duan	1
+对外贸易指数	dui wai mao yi zhi shu	1
+对外贸易收支	dui wai mao yi shou zhi	1
+对外贸易管制	dui wai mao yi guan zhi	1
+对外贸易结构	dui wai mao yi jie gou	1
+对外贸易资金融通	dui wai mao yi zi jin rong tong	1
+对外贸易逆差	dui wai mao yi ni cha	1
+对外贸易顺差	dui wai mao yi shun cha	1
+对应广告	dui ying guang gao	1
+对开信用证	dui kai xin yong zheng	1
+对开信用证贸易	dui kai xin yong zheng mao yi	1
+对比效应	dui bi xiao ying	1
+对比组	dui bi zu	1
+对比误差	dui bi wu cha	1
+对等基金	dui deng ji jin	1
+对等税收减免	dui deng shui shou jian mian	1
+对话场	dui hua chang	1
+对象专业化原则	dui xiang zhuan ye hua yuan ze	1
+对销信用证	dui xiao xin yong zheng	1
+封闭制度	feng bi zhi du	1
+封闭式共同基金	feng bi shi gong tong ji jin	1
+封闭式基金之谜	feng bi shi ji jin zhi mi	1
+封闭式抵押	feng bi shi di ya	1
+封闭式系统	feng bi shi xi tong	1
+封顶保底期权	feng ding bao di qi quan	1
+尊重全宗原则	zun zhong quan zong yuan ze	1
+小岛模式	xiao dao mo shi	1
+少数交易	shao shu jiao yi	1
+尖端研究	jian duan yan jiu	1
+就业安全	jiu ye an quan	1
+局部搜寻	ju bu sou xun	1
+局部预期理论	ju bu yu qi li lun	1
+居间贸易	ju jian mao yi	1
+展望理论	zhan wang li lun	1
+展期信用	zhan qi xin yong	1
+展期信用证	zhan qi xin yong zheng	1
+展期票据	zhan qi piao ju	1
+展期贷款	zhan qi dai kuan	1
+履约保证书	lv yue bao zheng shu	1
+履约证明书	lv yue zheng ming shu	1
+岗位工资制	gang wei gong zi zhi	1
+嵌套实验	qian tao shi yan	1
+州际银行业	zhou ji yin hang ye	1
+巡回检验	xun hui jian yan	1
+工业保护论	gong ye bao hu lun	1
+工业品出口	gong ye pin chu kou	1
+工业自由贸易区	gong ye zi you mao yi qu	1
+工业设施管理	gong ye she shi guan li	1
+工业购买过程	gong ye gou mai guo cheng	1
+工作不安全感	gong zuo bu an quan gan	1
+工作丰富化	gong zuo feng fu hua	1
+工作价值观	gong zuo jia zhi guan	1
+工作价值观量表	gong zuo jia zhi guan liang biao	1
+工作任职要求	gong zuo ren zhi yao qiu	1
+工作伦理	gong zuo lun li	1
+工作再设计	gong zuo zai she ji	1
+工作分类法	gong zuo fen lei fa	1
+工作动机	gong zuo dong ji	1
+工作卷入	gong zuo juan ru	1
+工作团体	gong zuo tuan ti	1
+工作场所创伤	gong zuo chang suo chuang shang	1
+工作场所学习	gong zuo chang suo xue xi	1
+工作士气	gong zuo shi qi	1
+工作家庭冲突	gong zuo jia ting chong tu	1
+工作张榜	gong zuo zhang bang	1
+工作扩大化	gong zuo kuo da hua	1
+工作技能测验	gong zuo ji neng ce yan	1
+工作指导培训	gong zuo zhi dao pei xun	1
+工作日志法	gong zuo ri zhi fa	1
+工作标准法	gong zuo biao zhun fa	1
+工作样本测验	gong zuo yang ben ce yan	1
+工作次级要素	gong zuo ci ji yao su	1
+工作流程再造	gong zuo liu cheng zai zao	1
+工作满意度调查	gong zuo man yi du diao cha	1
+工作生活平衡计划	gong zuo sheng huo ping heng ji hua	1
+工作知觉	gong zuo zhi jue	1
+工作等级	gong zuo deng ji	1
+工作简化	gong zuo jian hua	1
+工作结构	gong zuo jie gou	1
+工作要素法	gong zuo yao su fa	1
+工作认定	gong zuo ren ding	1
+工具性价值	gong ju xing jia zhi	1
+工厂交货价	gong chang jiao huo jia	1
+工厂交货价格	gong chang jiao huo jia ge	1
+工序同期化	gong xu tong qi hua	1
+工序检验	gong xu jian yan	1
+工序能力指数	gong xu neng li zhi shu	1
+工时与动作研究	gong shi yu dong zuo yan jiu	1
+工时清单	gong shi qing dan	1
+工艺专业化原则	gong yi zhuan ye hua yuan ze	1
+工艺柔性	gong yi rou xing	1
+工艺流分析	gong yi liu fen xi	1
+工艺流程分析	gong yi liu cheng fen xi	1
+工资分析	gong zi fen xi	1
+工资压缩	gong zi ya suo	1
+工资基金	gong zi ji jin	1
+工资审计	gong zi shen ji	1
+工资带	gong zi dai	1
+工资所得税	gong zi suo de shui	1
+工资指数化	gong zi zhi shu hua	1
+工资控制	gong zi kong zhi	1
+工资支票	gong zi zhi piao	1
+工资政策	gong zi zheng ce	1
+工资政策线	gong zi zheng ce xian	1
+工资线	gong zi xian	1
+工资调查	gong zi diao cha	1
+巨灾保险公司	ju zai bao xian gong si	1
+差分测时法	cha fen ce shi fa	1
+差别价格	cha bie jia ge	1
+差别关税	cha bie guan shui	1
+差别化战略	cha bie hua zhan lve	1
+差别影响	cha bie ying xiang	1
+差异理论	cha yi li lun	1
+差错预防	cha cuo yu fang	1
+差额计件工资	cha e ji jian gong zi	1
+已付支票	yi fu zhi piao	1
+已兑回债券	yi dui hui zhai quan	1
+已发出订单	yi fa chu ding dan	1
+已实现收益率	yi shi xian shou yi lv	1
+已投入资本	yi tou ru zi ben	1
+已用提单	yi yong ti dan	1
+已缴清股票	yi jiao qing gu piao	1
+已背书担保债券	yi bei shu dan bao zhai quan	1
+已装船提单	yi zhuang chuan ti dan	1
+已装船背书	yi zhuang chuan bei shu	1
+已贴现应收票据	yi tie xian ying shou piao ju	1
+已贴现票据	yi tie xian piao ju	1
+已赎回汇票	yi shu hui hui piao	1
+巴塞尔银行监管委员会	ba sai er yin hang jian guan wei yuan hui	1
+巴斯德象限	ba si de xiang xian	1
+巴林危机	ba lin wei ji	1
+市价收入比率模型	shi jia shou ru bi lv mo xing	1
+市净率估值法	shi jing lv gu zhi fa	1
+市场供给物	shi chang gong ji wu	1
+市场内利率价差	shi chang nei li lv jia cha	1
+市场分割理论	shi chang fen ge li lun	1
+市场基准薪资制	shi chang ji zhun xin zi zhi	1
+市场增加值	shi chang zeng jia zhi	1
+市场宽度	shi chang kuan du	1
+市场弹性	shi chang tan xing	1
+市场影响成本	shi chang ying xiang cheng ben	1
+市场微观结构	shi chang wei guan jie gou	1
+市场投资组合	shi chang tou zi zu he	1
+市场挑战者	shi chang tiao zhan zhe	1
+市场提供物	shi chang ti gong wu	1
+市场撇脂定价	shi chang pie zhi ding jia	1
+市场渗透定价	shi chang shen tou ding jia	1
+市场篮子	shi chang lan zi	1
+市场索赔	shi chang suo pei	1
+市场累加法	shi chang lei jia fa	1
+市场纪律	shi chang ji lv	1
+市场缝隙战略	shi chang feng xi zhan lve	1
+市场营销观念	shi chang ying xiao guan nian	1
+市场薪资信息	shi chang xin zi xin xi	1
+市场薪资曲线	shi chang xin zi qu xian	1
+市场补缺者	shi chang bu que zhe	1
+市场追随者	shi chang zhui sui zhe	1
+市场间利率价差	shi chang jian li lv jia cha	1
+市盈率估值法	shi ying lv gu zhi fa	1
+市面价值	shi mian jia zhi	1
+布尔逻辑检索	bu er luo ji jian suo	1
+布拉德福定律	bu la de fu ding lv	1
+布置策略	bu zhi ce lve	1
+布雷迪债券	bu lei di zhai quan	1
+帕累托图	pa lei tuo tu	1
+帕维特分类	pa wei te fen lei	1
+带电汇信用证	dai dian hui xin yong zheng	1
+常客计划	chang ke ji hua	1
+常态单元时间	chang tai dan yuan shi jian	1
+常用贷款	chang yong dai kuan	1
+常规努力	chang gui nu li	1
+干扰容限	gan rao rong xian	1
+干扰宽放	gan rao kuan fang	1
+平价交换	ping jia jiao huan	1
+平价债券	ping jia zhai quan	1
+平价汇率	ping jia hui lv	1
+平准化作业计划	ping zhun hua zuo ye ji hua	1
+平准化法	ping zhun hua fa	1
+平均保留成本	ping jun bao liu cheng ben	1
+平均总检验量	ping jun zong jian yan liang	1
+平均招募成本	ping jun zhao mu cheng ben	1
+平均检出质量	ping jun jian chu zhi liang	1
+平均检出质量界	ping jun jian chu zhi liang jie	1
+平均链长	ping jun lian chang	1
+平均顾客保留成本	ping jun gu ke bao liu cheng ben	1
+平行本位制度	ping xing ben wei zhi du	1
+平行汇率	ping xing hui lv	1
+平行融资	ping xing rong zi	1
+平行货币市场	ping xing huo bi shi chang	1
+平行贷款	ping xing dai kuan	1
+平行顺序移动	ping xing shun xu yi dong	1
+平衡关税	ping heng guan shui	1
+平衡延误	ping heng yan wu	1
+平衡计分卡	ping heng ji fen ka	1
+平衡面板数据	ping heng mian ban shu ju	1
+年度合同	nian du he tong	1
+年度实际利率	nian du shi ji li lv	1
+并行与交叉研发组织	bing xing yu jiao cha yan fa zu zhi	1
+并行式产品设计方法	bing xing shi chan pin she ji fang fa	1
+并表监管	bing biao jian guan	1
+幸存者综合症	xing cun zhe zong he zheng	1
+幼稚产业保护论	you zhi chan ye bao hu lun	1
+广告版面	guang gao ban mian	1
+广告费率	guang gao fei lv	1
+广告运动	guang gao yun dong	1
+序贯交易模型	xu guan jiao yi mo xing	1
+序贯实验	xu guan shi yan	1
+库存周转次数	ku cun zhou zhuan ci shu	1
+库存投资	ku cun tou zi	1
+库存损耗	ku cun sun hao	1
+库存收据	ku cun shou ju	1
+库存浪费	ku cun lang fei	1
+库存缩水	ku cun suo shui	1
+库存订货系统	ku cun ding huo xi tong	1
+库存记录文件	ku cun ji lu wen jian	1
+库存费用	ku cun fei yong	1
+库德职业兴趣量表	ku de zhi ye xing qu liang biao	1
+应一次总付	ying yi ci zong fu	1
+应付债券息票	ying fu zhai quan xi piao	1
+应付息票	ying fu xi piao	1
+应付承兑票据	ying fu cheng dui piao ju	1
+应付款凭单	ying fu kuan ping dan	1
+应付电汇	ying fu dian hui	1
+应付税金	ying fu shui jin	1
+应付贷款	ying fu dai kuan	1
+应付贸易账款	ying fu mao yi zhang kuan	1
+应付银行款	ying fu yin hang kuan	1
+应收出口汇票	ying shou chu kou hui piao	1
+应收外国汇票	ying shou wai guo hui piao	1
+应收承兑票据	ying shou cheng dui piao ju	1
+应收电汇	ying shou dian hui	1
+应收账款担保贷款	ying shou zhang kuan dan bao dai kuan	1
+应收贷款	ying shou dai kuan	1
+应收贸易账款	ying shou mao yi zhang kuan	1
+应收银行本票款	ying shou yin hang ben piao kuan	1
+应用档案学	ying yong dang an xue	1
+应税货物	ying shui huo wu	1
+康德拉杰耶夫周期	kang de la jie ye fu zhou qi	1
+延付即期信用证	yan fu ji qi xin yong zheng	1
+延期互换	yan qi hu huan	1
+延期付款方式出口	yan qi fu kuan fang shi chu kou	1
+延期期限	yan qi qi xian	1
+延期薪酬计划	yan qi xin chou ji hua	1
+延期装运	yan qi zhuang yun	1
+延迟交货费用	yan chi jiao huo fei yong	1
+延迟容差	yan chi rong cha	1
+延迟接受报盘	yan chi jie shou bao pan	1
+延迟期权	yan chi qi quan	1
+建议制度	jian yi zhi du	1
+建设性冲突	jian she xing chong tu	1
+开发信贷报表	kai fa xin dai bao biao	1
+开发者接口	kai fa zhe jie kou	1
+开放式共同基金	kai fang shi gong tong ji jin	1
+开放档案	kai fang dang an	1
+开放系统互联	kai fang xi tong hu lian	1
+开证押金	kai zheng ya jin	1
+异质性群体	yi zhi xing qun ti	1
+引文分析	yin wen fen xi	1
+引进消化吸收再创新	yin jin xiao hua xi shou zai chuang xin	1
+弗朗霍夫模式	fu lang huo fu mo shi	1
+弱势货币	ruo shi huo bi	1
+弱有效	ruo you xiao	1
+弹性信用发行制度	tan xing xin yong fa xing zhi du	1
+弹性关税	tan xing guan shui	1
+弹性工时	tan xing gong shi	1
+弹性政策	tan xing zheng ce	1
+弹性汇率	tan xing hui lv	1
+弹性福利方案	tan xing fu li fang an	1
+弹性福利计划	tan xing fu li ji hua	1
+弹性薪酬	tan xing xin chou	1
+强制仲裁	qiang zhi zhong cai	1
+强制信托	qiang zhi xin tuo	1
+强制性清算	qiang zhi xing qing suan	1
+强制性许可证制度	qiang zhi xing xu ke zheng zhi du	1
+强制销售	qiang zhi xiao shou	1
+强迫分配法	qiang po fen pei fa	1
+强迫排序法	qiang po pai xu fa	1
+强迫清算	qiang po qing suan	1
+强迫退休	qiang po tui xiu	1
+强迫选择法	qiang po xuan ze fa	1
+归因误差	gui yin wu cha	1
+归属需要	gui shu xu yao	1
+归零测时法	gui ling ce shi fa	1
+当地交货价格	dang di jiao huo jia ge	1
+当地交货单	dang di jiao huo dan	1
+当地交货条件	dang di jiao huo tiao jian	1
+当地响应	dang di xiang ying	1
+当地承兑	dang di cheng dui	1
+当地提单	dang di ti dan	1
+当地营销	dang di ying xiao	1
+当地运价	dang di yun jia	1
+当日汇率	dang ri hui lv	1
+当期收益率	dang qi shou yi lv	1
+形式产品	xing shi chan pin	1
+形成系列型新产品	xing cheng xi lie xing xin chan pin	1
+形象差异化	xing xiang cha yi hua	1
+彩虹期权	cai hong qi quan	1
+影子汇率	ying zi hui lv	1
+征税单	zheng shui dan	1
+待运提单	dai yun ti dan	1
+徘徊其间	pai huai qi jian	1
+循环信用证	xun huan xin yong zheng	1
+循环信贷账户	xun huan xin dai zhang hu	1
+循环信贷额度	xun huan xin dai e du	1
+循环测时法	xun huan ce shi fa	1
+循证管理	xun zheng guan li	1
+微动作分析	wei dong zuo fen xi	1
+微观组织行为	wei guan zu zhi xing wei	1
+微观营销	wei guan ying xiao	1
+德国联邦银行	de guo lian bang yin hang	1
+德尔塔中性	de er ta zhong xing	1
+德尔菲技术	de er fei ji shu	1
+德意志期货交易所	de yi zhi qi huo jiao yi suo	1
+心理份额	xin li fen e	1
+心理依恋	xin li yi lian	1
+心理动作测验	xin li dong zuo ce yan	1
+心理定价	xin li ding jia	1
+心理所有权	xin li suo you quan	1
+心理类型理论	xin li lei xing li lun	1
+心理能力测验	xin li neng li ce yan	1
+必备树	bi bei shu	1
+忘却学习	wang que xue xi	1
+快速换模法	kuai su huan mu fa	1
+性别细分	xing bie xi fen	1
+性别角色刻版印象	xing bie jue se ke ban yin xiang	1
+性别雇佣平等法	xing bie gu yong ping deng fa	1
+总体环境	zong ti huan jing	1
+总保险单	zong bao xian dan	1
+总公司控制账户	zong gong si kong zhi zhang hu	1
+总分行制度	zong fen hang zhi du	1
+总括保险单	zong kuo bao xian dan	1
+总括信贷	zong kuo xin dai	1
+总括订货单	zong kuo ding huo dan	1
+总稽核负责制	zong ji he fu ze zhi	1
+总装配计划	zong zhuang pei ji hua	1
+总需要量	zong xu yao liang	1
+总顾客价值	zong gu ke jia zhi	1
+总顾客成本	zong gu ke cheng ben	1
+恐惧诉求	kong ju su qiu	1
+情境依存效应	qing jing yi cun xiao ying	1
+情境分析	qing jing fen xi	1
+情境嵌入研究	qing jing qian ru yan jiu	1
+情境归因	qing jing gui yin	1
+情境行为	qing jing xing wei	1
+情感事件理论	qing gan shi jian li lun	1
+情感承诺	qing gan cheng nuo	1
+情感要素	qing gan yao su	1
+情报交换小组	qing bao jiao huan xiao zu	1
+情报传递模式	qing bao chuan di mo shi	1
+情报爆炸	qing bao bao zha	1
+情报现象	qing bao xian xiang	1
+情报语言学	qing bao yu yan xue	1
+情绪测验	qing xu ce yan	1
+情绪稳定度	qing xu wen ding du	1
+惟一供源	wei yi gong yuan	1
+惩罚性利率	cheng fa xing li lv	1
+惩罚性贷款利率	cheng fa xing dai kuan li lv	1
+愉悦产品	yu yue chan pin	1
+意会知识	yi hui zhi shi	1
+感官检验	gan guan jian yan	1
+感官记忆	gan guan ji yi	1
+感知图	gan zhi tu	1
+感知属性	gan zhi shu xing	1
+愿景型领导	yuan jing xing ling dao	1
+慢速摄影分析	man su she ying fen xi	1
+戈登增长模型	ge deng zeng zhang mo xing	1
+成份品牌化	cheng fen pin pai hua	1
+成套汇票	cheng tao hui piao	1
+成批报价	cheng pi bao jia	1
+成批物料清单	cheng pi wu liao qing dan	1
+成批移动	cheng pi yi dong	1
+成本加固定费用合同	cheng ben jia gu ding fei yong he tong	1
+成本加成合同	cheng ben jia cheng he tong	1
+成本加提成合同	cheng ben jia ti cheng he tong	1
+成本导向定价	cheng ben dao xiang ding jia	1
+成本率方案	cheng ben lv fang an	1
+成本相关产出法	cheng ben xiang guan chan chu fa	1
+成长需要	cheng zhang xu yao	1
+或有免疫	huo you mian yi	1
+或有期权	huo you qi quan	1
+或有证券	huo you zheng quan	1
+战术信息	zhan shu xin xi	1
+战略信息系统	zhan lve xin xi xi tong	1
+战略性人力资源管理	zhan lve xing ren li zi yuan guan li	1
+战略性行为	zhan lve xing xing wei	1
+战略性资产	zhan lve xing zi chan	1
+战略权变理论	zhan lve quan bian li lun	1
+战略窗口	zhan lve chuang kou	1
+战略薪酬计划	zhan lve xin chou ji hua	1
+截词检索	jie ci jian suo	1
+戴明奖	dai ming jiang	1
+戴明环	dai ming huan	1
+所罗门四群组设计	suo luo men si qun zu she ji	1
+扁平化组织	bian ping hua zu zhi	1
+手控元素	shou kong yuan su	1
+手控时间	shou kong shi jian	1
+打包期权	da bao qi quan	1
+托售发票	tuo shou fa piao	1
+托基回合	tuo ji hui he	1
+托收代理行	tuo shou dai li hang	1
+托收汇票	tuo shou hui piao	1
+托收票据	tuo shou piao ju	1
+托收银行	tuo shou yin hang	1
+托收项下的凭单付款	tuo shou xiang xia de ping dan fu kuan	1
+托运人出口报关清单	tuo yun ren chu kou bao guan qing dan	1
+扣押财产	kou ya cai chan	1
+扩展式置标语言	kuo zhan shi zhi biao yu yan	1
+扩张紧缩期权	kuo zhang jin suo qi quan	1
+扬基债券	yang ji zhai quan	1
+批不合格率	pi bu he ge lv	1
+批允许不合格率	pi yun xu bu he ge lv	1
+批发价格指数	pi fa jia ge zhi shu	1
+批发银行	pi fa yin hang	1
+批量拣货	pi liang jian huo	1
+批间波动	pi jian bo dong	1
+承保限额	cheng bao xian e	1
+承兑交单	cheng dui jiao dan	1
+承兑交货	cheng dui jiao huo	1
+承兑佣金	cheng dui yong jin	1
+承兑保证	cheng dui bao zheng	1
+承兑信用	cheng dui xin yong	1
+承兑函	cheng dui han	1
+承兑市场	cheng dui shi chang	1
+承兑手续费	cheng dui shou xu fei	1
+承兑结算	cheng dui jie suan	1
+承兑费	cheng dui fei	1
+承兑通知	cheng dui tong zhi	1
+承诺不可撤销的拨付额	cheng nuo bu ke che xiao de bo fu e	1
+承诺到期收益率	cheng nuo dao qi shou yi lv	1
+承诺升级	cheng nuo sheng ji	1
+承购权	cheng gou quan	1
+技术交换	ji shu jiao huan	1
+技术依存度	ji shu yi cun du	1
+技术共同体	ji shu gong tong ti	1
+技术内化	ji shu nei hua	1
+技术创新产权	ji shu chuang xin chan quan	1
+技术创新审计	ji shu chuang xin shen ji	1
+技术创新战略	ji shu chuang xin zhan lve	1
+技术创新效率	ji shu chuang xin xiao lv	1
+技术创新激励	ji shu chuang xin ji li	1
+技术创新的动态模型	ji shu chuang xin de dong tai mo xing	1
+技术创新管理	ji shu chuang xin guan li	1
+技术创新绩效	ji shu chuang xin ji xiao	1
+技术创新网络	ji shu chuang xin wang luo	1
+技术创新风险	ji shu chuang xin feng xian	1
+技术协助状态	ji shu xie zhu zhuang tai	1
+技术单元模型	ji shu dan yuan mo xing	1
+技术发想	ji shu fa xiang	1
+技术变迁	ji shu bian qian	1
+技术合作投入	ji shu he zuo tou ru	1
+技术合理化战略	ji shu he li hua zhan lve	1
+技术同化能力	ji shu tong hua neng li	1
+技术困境	ji shu kun jing	1
+技术垄断优势	ji shu long duan you shi	1
+技术型组织	ji shu xing zu zhi	1
+技术基础结构	ji shu ji chu jie gou	1
+技术多样化	ji shu duo yang hua	1
+技术审计	ji shu shen ji	1
+技术密集产业	ji shu mi ji chan ye	1
+技术密集公司	ji shu mi ji gong si	1
+技术并购	ji shu bing gou	1
+技术异化	ji shu yi hua	1
+技术引进和发展	ji shu yin jin he fa zhan	1
+技术引进能力	ji shu yin jin neng li	1
+技术性仲裁	ji shu xing zhong cai	1
+技术性支出	ji shu xing zhi chu	1
+技术接受行为	ji shu jie shou xing wei	1
+技术援助基金	ji shu yuan zhu ji jin	1
+技术援助契约	ji shu yuan zhu qi yue	1
+技术景观	ji shu jing guan	1
+技术机会	ji shu ji hui	1
+技术标准联盟	ji shu biao zhun lian meng	1
+技术核心能力	ji shu he xin neng li	1
+技术桥梁人物	ji shu qiao liang ren wu	1
+技术梯度	ji shu ti du	1
+技术模仿	ji shu mo fang	1
+技术溢出	ji shu yi chu	1
+技术特许	ji shu te xu	1
+技术状态审核	ji shu zhuang tai shen he	1
+技术生命周期	ji shu sheng ming zhou qi	1
+技术监测能力	ji shu jian ce neng li	1
+技术看门人	ji shu kan men ren	1
+技术移植	ji shu yi zhi	1
+技术签证	ji shu qian zheng	1
+技术管理体系	ji shu guan li ti xi	1
+技术组合分析	ji shu zu he fen xi	1
+技术范式	ji shu fan shi	1
+技术质量鉴定	ji shu zhi liang jian ding	1
+技术贸易同盟	ji shu mao yi tong meng	1
+技术费用	ji shu fei yong	1
+技术资产	ji shu zi chan	1
+技术赶超	ji shu gan chao	1
+技术趋同	ji shu qu tong	1
+技术跃迁	ji shu yue qian	1
+技术跟随	ji shu gen sui	1
+技术路径图	ji shu lu jing tu	1
+技术轨迹	ji shu gui ji	1
+技术轨道	ji shu gui dao	1
+技术转让专利权	ji shu zhuan rang zhuan li quan	1
+技术迁移	ji shu qian yi	1
+技术追赶	ji shu zhui gan	1
+技术追随	ji shu zhui sui	1
+技术集群	ji shu ji qun	1
+技术预见	ji shu yu jian	1
+技术领先战略	ji shu ling xian zhan lve	1
+技科学	ji ke xue	1
+技能多样性	ji neng duo yang xing	1
+技能工资	ji neng gong zi	1
+技能档案	ji neng dang an	1
+投保申请书	tou bao shen qing shu	1
+投射测验	tou she ce yan	1
+投机买进	tou ji mai jin	1
+投机套利	tou ji tao li	1
+投机性泡沫	tou ji xing pao mo	1
+投机收益	tou ji shou yi	1
+投机进口	tou ji jin kou	1
+投标债券	tou biao zhai quan	1
+投标出价	tou biao chu jia	1
+投标的有效性	tou biao di you xiao xing	1
+投资中的分享外币期权	tou zi zhong de fen xiang wai bi qi quan	1
+投资乘数	tou zi cheng shu	1
+投资保证	tou zi bao zheng	1
+投资保证协定	tou zi bao zheng xie ding	1
+投资倾向	tou zi qing xiang	1
+投资净额	tou zi jing e	1
+投资减税额	tou zi jian shui e	1
+投资可行性研究	tou zi ke xing xing yan jiu	1
+投资周转	tou zi zhou zhuan	1
+投资回收期法	tou zi hui shou qi fa	1
+投资收入附加税	tou zi shou ru fu jia shui	1
+投资方案比较法	tou zi fang an bi jiao fa	1
+投资溢价	tou zi yi jia	1
+投资激励	tou zi ji li	1
+投资组合在险价值	tou zi zu he zai xian jia zhi	1
+投资经纪人	tou zi jing ji ren	1
+投资缩减	tou zi suo jian	1
+投资补助金	tou zi bu zhu jin	1
+投资补贴	tou zi bu tie	1
+投资评价	tou zi ping jia	1
+投资货物	tou zi huo wu	1
+投资边际生产率	tou zi bian ji sheng chan lv	1
+抗拒点	kang ju dian	1
+折价债券	zhe jia zhai quan	1
+折价发行债券	zhe jia fa xing zhai quan	1
+折扣偏好倾向性	zhe kou pian hao qing xiang xing	1
+折现值	zhe xian zhi	1
+报价驱动	bao jia qu dong	1
+报价驱动市场	bao jia qu dong shi chang	1
+报关代理行	bao guan dai li hang	1
+报关结算代理商	bao guan jie suan dai li shang	1
+报关退税凭单	bao guan tui shui ping dan	1
+报实盘	bao shi pan	1
+报酬与波动性比率	bao chou yu bo dong xing bi lv	1
+报酬区间	bao chou qu jian	1
+报酬率调整	bao chou lv tiao zheng	1
+抵岸价格	di an jia ge	1
+抵岸成本	di an cheng ben	1
+抵押信贷	di ya xin dai	1
+抵押债券	di ya zhai quan	1
+抵押公司债券	di ya gong si zhai quan	1
+抵押协议	di ya xie yi	1
+抵押品备忘录	di ya pin bei wang lu	1
+抵押支持证券	di ya zhi chi zheng quan	1
+抵押有价证券	di ya you jia zheng quan	1
+抵押条款	di ya tiao kuan	1
+抵押背书	di ya bei shu	1
+抵押证书	di ya zheng shu	1
+抵押证券	di ya zheng quan	1
+抵押资产价值比	di ya zi chan jia zhi bi	1
+抵押透支	di ya tou zhi	1
+抵消权	di xiao quan	1
+抵销关税	di xiao guan shui	1
+押汇信用证	ya hui xin yong zheng	1
+押船契约	ya chuan qi yue	1
+抽奖促销	chou jiang cu xiao	1
+抽象概念化	chou xiang gai nian hua	1
+抽象系统	chou xiang xi tong	1
+担保信用证	dan bao xin yong zheng	1
+担保信贷	dan bao xin dai	1
+担保债权人	dan bao zhai quan ren	1
+担保公司债券	dan bao gong si zhai quan	1
+担保契据	dan bao qi ju	1
+担保押金	dan bao ya jin	1
+担保票据	dan bao piao ju	1
+担保账户	dan bao zhang hu	1
+拆借市场	chai jie shi chang	1
+拉丁美洲经济体系	la ding mei zhou jing ji ti xi	1
+拉丁美洲自由贸易市场	la ding mei zhou zi you mao yi shi chang	1
+拉美共同市场	la mei gong tong shi chang	1
+拍卖利率优先股	pai mai li lv you xian gu	1
+拒付应收票据	ju fu ying shou piao ju	1
+拒付支票	ju fu zhi piao	1
+拒付票据	ju fu piao ju	1
+拒付通知书	ju fu tong zhi shu	1
+拒收批	ju shou pi	1
+拒绝付款证书	ju jue fu kuan zheng shu	1
+拒绝承兑通知书	ju jue cheng dui tong zhi shu	1
+拒绝质量水平	ju jue zhi liang shui ping	1
+招募产出率	zhao mu chan chu lv	1
+招募程序	zhao mu cheng xu	1
+招募规模	zhao mu gui mo	1
+招聘与选拔	zhao pin yu xuan ba	1
+持续创新过程	chi xu chuang xin guo cheng	1
+持续性承诺	chi xu xing cheng nuo	1
+持股比率	chi gu bi lv	1
+指令驱动市场	zhi ling qu dong shi chang	1
+指定保税地区	zhi ding bao shui di qu	1
+指定信用证	zhi ding xin yong zheng	1
+指定外汇银行	zhi ding wai hui yin hang	1
+指定通货	zhi ding tong huo	1
+指导人计划	zhi dao ren ji hua	1
+指导式咨询	zhi dao shi zi xun	1
+指数加权移动平均模型	zhi shu jia quan yi dong ping jun mo xing	1
+指示性引用标准	zhi shi xing yin yong biao zhun	1
+按产品布置	an chan pin bu zhi	1
+按功能布置	an gong neng bu zhi	1
+按订单制造	an ding dan zhi zao	1
+按订单加工	an ding dan jia gong	1
+按订单研发	an ding dan yan fa	1
+按订单装配	an ding dan zhuang pei	1
+按订单设计	an ding dan she ji	1
+按订单采购	an ding dan cai gou	1
+按订单销售	an ding dan xiao shou	1
+挑战性压力	tiao zhan xing ya li	1
+挑选型抽样	tiao xuan xing chou yang	1
+挖掘性学习	wa jue xing xue xi	1
+挫折倒退假说	cuo zhe dao tui jia shuo	1
+损失时间	sun shi shi jian	1
+换汇套利	huan hui tao li	1
+换汇汇率	huan hui hui lv	1
+授权式领导	shou quan shi ling dao	1
+授权股份	shou quan gu fen	1
+排他许可证	pai ta xu ke zheng	1
+排斥性创新	pai chi xing chuang xin	1
+排程规则	pai cheng gui ze	1
+掠夺性价格	lve duo xing jia ge	1
+掠夺性倾销	lve duo xing qing xiao	1
+掠夺性定价政策	lve duo xing ding jia zheng ce	1
+探索性学习	tan suo xing xue xi	1
+探索性营销研究	tan suo xing ying xiao yan jiu	1
+探险学习法	tan xian xue xi fa	1
+接收报告	jie shou bao gao	1
+接班计划	jie ban ji hua	1
+接近误差	jie jin wu cha	1
+控制变量技术	kong zhi bian liang ji shu	1
+控制图因子	kong zhi tu yin zi	1
+控制战略	kong zhi zhan lve	1
+控股银行制度	kong gu yin hang zhi du	1
+推式系统	tui shi xi tong	1
+推销观念	tui xiao guan nian	1
+掺水股票	chan shui gu piao	1
+描述性决策理论	miao shu xing jue ce li lun	1
+描述性条款	miao shu xing tiao kuan	1
+描述性模型	miao shu xing mo xing	1
+描述性营销研究	miao shu xing ying xiao yan jiu	1
+提前期内库存	ti qian qi nei ku cun	1
+提前期内需求	ti qian qi nei xu qiu	1
+提前赎回承诺收益率	ti qian shu hui cheng nuo shou yi lv	1
+提前退休方案	ti qian tui xiu fang an	1
+提单副本	ti dan fu ben	1
+提单抵押	ti dan di ya	1
+提款货单	ti kuan huo dan	1
+提示银行	ti shi yin hang	1
+提示附录	ti shi fu lu	1
+提货单副本	ti huo dan fu ben	1
+提货单正本	ti huo dan zheng ben	1
+提醒型广告	ti xing xing guang gao	1
+搬运时间	ban yun shi jian	1
+搭便车者	da bian che zhe	1
+摩尔法则	mo er fa ze	1
+摩尔第二定律	mo er di er ding lv	1
+撤回前有效发盘	che hui qian you xiao fa pan	1
+操作宽放	cao zuo kuan fang	1
+支付代理人	zhi fu dai li ren	1
+支付凭单	zhi fu ping dan	1
+支付协定	zhi fu xie ding	1
+支付差额	zhi fu cha e	1
+支付条件管制	zhi fu tiao jian guan zhi	1
+支付汇票	zhi fu hui piao	1
+支付调整	zhi fu tiao zheng	1
+支持陷阱	zhi chi xian jing	1
+支票出票人	zhi piao chu piao ren	1
+支票受票人	zhi piao shou piao ren	1
+支票存款	zhi piao cun kuan	1
+收入受益人	shou ru shou yi ren	1
+收入贸易条件	shou ru mao yi tiao jian	1
+收到支付金额	shou dao zhi fu jin e	1
+收支对照表	shou zhi dui zhao biao	1
+收益及保留盈余表	shou yi ji bao liu ying yu biao	1
+收益曲线追踪	shou yi qu xian zhui zong	1
+收益率模型	shou yi lv mo xing	1
+收益留存率	shou yi liu cun lv	1
+收货检验	shou huo jian yan	1
+收货点	shou huo dian	1
+收购收购者	shou gou shou gou zhe	1
+收费凭单	shou fei ping dan	1
+改组债券	gai zu zhai quan	1
+改进型产品	gai jin xing chan pin	1
+攻击性沟通	gong ji xing gou tong	1
+放宽进口限制	fang kuan jin kou xian zhi	1
+放宽非关税壁垒	fang kuan fei guan shui bi lei	1
+放弃期权	fang qi qi quan	1
+放行提单	fang xing ti dan	1
+政府担保债券	zheng fu dan bao zhai quan	1
+政府贸易	zheng fu mao yi	1
+政府间贸易	zheng fu jian mao yi	1
+政策宽放	zheng ce kuan fang	1
+效标预测因子	xiao biao yu ce yin zi	1
+效率型企业	xiao lv xing qi ye	1
+效率工资理论	xiao lv gong zi li lun	1
+效率工资目标	xiao lv gong zi mu biao	1
+效用分析	xiao yong fen xi	1
+效用贸易条件	xiao yong mao yi tiao jian	1
+敏感性训练	min gan xing xun lian	1
+教练计划	jiao lian ji hua	1
+散布图	san bu tu	1
+散装出口	san zhuang chu kou	1
+数字化图书	shu zi hua tu shu	1
+数字化图书馆信息服务	shu zi hua tu shu guan xin xi fu wu	1
+数字化文献	shu zi hua wen xian	1
+数字化资料	shu zi hua zi liao	1
+数字摘要	shu zi zhai yao	1
+数字时间戳	shu zi shi jian chuo	1
+数字馆藏	shu zi guan cang	1
+数据仓库系统	shu ju cang ku xi tong	1
+数据分层法	shu ju fen ceng fa	1
+数据存储结构	shu ju cun chu jie gou	1
+数据存储设计	shu ju cun chu she ji	1
+数据流程图	shu ju liu cheng tu	1
+数量能力	shu liang neng li	1
+整体标准化	zheng ti biao zhun hua	1
+整合式协商	zheng he shi xie shang	1
+整合式谈判	zheng he shi tan pan	1
+整合直接营销	zheng he zhi jie ying xiao	1
+整合营销沟通	zheng he ying xiao gou tong	1
+整套提单	zheng tao ti dan	1
+整批出售	zheng pi chu shou	1
+整批采购	zheng pi cai gou	1
+文件保护技术学	wen jian bao hu ji shu xue	1
+文化审计	wen hua shen ji	1
+文化智力	wen hua zhi li	1
+文化解构	wen hua jie gou	1
+文化震惊	wen hua zhen jing	1
+文文件信息检索	wen wen jian xin xi jian suo	1
+文献传递服务	wen xian chuan di fu wu	1
+文献信息编目	wen xian xin xi bian mu	1
+文献分类标准	wen xian fen lei biao zhun	1
+文献半衰期	wen xian ban shuai qi	1
+文献增长定律	wen xian zeng zhang ding lv	1
+文献引用规律	wen xian yin yong gui lv	1
+文献改编	wen xian gai bian	1
+文献老化	wen xian lao hua	1
+文献采访	wen xian cai fang	1
+斗牛士债券	dou niu shi zhai quan	1
+斡旋者	wo xuan zhe	1
+斯坎伦计划	si kan lun ji hua	1
+新产品开发时间	xin chan pin kai fa shi jian	1
+新产品扩散	xin chan pin kuo san	1
+新产品扩散曲线	xin chan pin kuo san qu xian	1
+新巴塞尔协议	xin ba sai er xie yi	1
+方格组织发展技术	fang ge zu zhi fa zhan ji shu	1
+方格组织发展方法	fang ge zu zhi fa zhan fang fa	1
+方法库管理系统	fang fa ku guan li xi tong	1
+方法库系统	fang fa ku xi tong	1
+方法时间衡量	fang fa shi jian heng liang	1
+旋摆运动	xuan bai yun dong	1
+旋转分析	xuan zhuan fen xi	1
+无偿出口	wu chang chu kou	1
+无偿契约	wu chang qi yue	1
+无国籍货币	wu guo ji huo bi	1
+无套利均衡	wu tao li jun heng	1
+无差别质量水平	wu cha bie zhi liang shui ping	1
+无差异带	wu cha yi dai	1
+无差异曲线	wu cha yi qu xian	1
+无差异营销	wu cha yi ying xiao	1
+无形财产权	wu xing cai chan quan	1
+无形贸易差额	wu xing mao yi cha e	1
+无形资源	wu xing zi yuan	1
+无息债券	wu xi zhai quan	1
+无担保信用证	wu dan bao xin yong zheng	1
+无担保信贷	wu dan bao xin dai	1
+无担保公司债券	wu dan bao gong si zhai quan	1
+无担保合同	wu dan bao he tong	1
+无担保契约	wu dan bao qi yue	1
+无担保票据	wu dan bao piao ju	1
+无担保股票	wu dan bao gu piao	1
+无担保背书	wu dan bao bei shu	1
+无效动素	wu xiao dong su	1
+无条件合同	wu tiao jian he tong	1
+无条件承兑	wu tiao jian cheng dui	1
+无条件担保	wu tiao jian dan bao	1
+无条件最惠国待遇	wu tiao jian zui hui guo dai yu	1
+无条件最惠国条款	wu tiao jian zui hui guo tiao kuan	1
+无条件背书	wu tiao jian bei shu	1
+无法完全模仿性	wu fa wan quan mo fang xing	1
+无补偿性	wu bu chang xing	1
+无记名划线支票	wu ji ming hua xian zhi piao	1
+无记名提单	wu ji ming ti dan	1
+无记名股票	wu ji ming gu piao	1
+无记名背书	wu ji ming bei shu	1
+无边界组织	wu bian jie zu zhi	1
+无追索权信用证	wu zhui suo quan xin yong zheng	1
+无追索权背书	wu zhui suo quan bei shu	1
+无追索权贷款	wu zhui suo quan dai kuan	1
+无限产能排程	wu xian chan neng pai cheng	1
+无限制进口	wu xian zhi jin kou	1
+无限定条件信用证	wu xian ding tiao jian xin yong zheng	1
+无限期进口许可证	wu xian qi jin kou xu ke zheng	1
+无限负荷排程	wu xian fu he pai cheng	1
+日元汇票	ri yuan hui piao	1
+日内瓦回合	ri nei wa hui he	1
+日历差价期权	ri li cha jia qi quan	1
+日本京股票交易所	ri ben jing gu piao jiao yi suo	1
+日本国际贸易促进协会	ri ben guo ji mao yi cu jin xie hui	1
+日本开发银行	ri ben kai fa yin hang	1
+日本进出口银行	ri ben jin chu kou yin hang	1
+时变性	shi bian xing	1
+时机细分	shi ji xi fen	1
+时段排程	shi duan pai cheng	1
+时段法	shi duan fa	1
+时段订货点法	shi duan ding huo dian fa	1
+时间加权回报率	shi jian jia quan hui bao lv	1
+时间定价	shi jian ding jia	1
+时间定额	shi jian ding e	1
+时间序列研究	shi jian xu lie yan jiu	1
+时间折现系数	shi jian zhe xian xi shu	1
+时间研究观测表	shi jian yan jiu guan ce biao	1
+时间缓冲	shi jian huan chong	1
+时间衡量单位	shi jian heng liang dan wei	1
+明尼苏达多相个性问卷	ming ni su da duo xiang ge xing wen juan	1
+明尼苏达满意问卷	ming ni su da man yi wen juan	1
+明确勾结	ming que gou jie	1
+星型模式	xing xing mo shi	1
+星座模型	xing zuo mo xing	1
+显性创新效益	xian xing chuang xin xiao yi	1
+显性知识管理	xian xing zhi shi guan li	1
+普通信用证	pu tong xin yong zheng	1
+普通利息	pu tong li xi	1
+普通承兑	pu tong cheng dui	1
+普通抵押	pu tong di ya	1
+普通提款权	pu tong ti kuan quan	1
+普通许可证	pu tong xu ke zheng	1
+普通贷款	pu tong dai kuan	1
+普遍优惠关税制度	pu bian you hui guan shui zhi du	1
+普遍优惠征税制	pu bian you hui zheng shui zhi	1
+普遍税率	pu bian shui lv	1
+智力成果权	zhi li cheng guo quan	1
+智力转让	zhi li zhuan rang	1
+智能决策支持系统	zhi neng jue ce zhi chi xi tong	1
+智能化检索	zhi neng hua jian suo	1
+暂定配额	zan ding pei e	1
+暂时停止交易	zan shi ting zhi jiao yi	1
+更新价值	geng xin jia zhi	1
+更新价格	geng xin jia ge	1
+替代互换	ti dai hu huan	1
+替代公债	ti dai gong zhai	1
+替代学习	ti dai xue xi	1
+替代担保	ti dai dan bao	1
+替换调动	ti huan diao dong	1
+最不喜欢同事问卷	zui bu xi huan tong shi wen juan	1
+最优关税	zui you guan shui	1
+最优关税论	zui you guan shui lun	1
+最优成本供应商战略	zui you cheng ben gong ying shang zhan lve	1
+最优生产技术	zui you sheng chan ji shu	1
+最优税收	zui you shui shou	1
+最优资产组合	zui you zi chan zu he	1
+最优资本结构	zui you zi ben jie gou	1
+最低储备率	zui di chu bei lv	1
+最低汇率	zui di hui lv	1
+最低筹资额	zui di chou zi e	1
+最低运费	zui di yun fei	1
+最后交货日期	zui hou jiao huo ri qi	1
+最后背书人	zui hou bei shu ren	1
+最坏情景分析	zui huai qing jing fen xi	1
+最大工作区域	zui da gong zuo qu yu	1
+最大库存量	zui da ku cun liang	1
+最大订货量	zui da ding huo liang	1
+最小冗余度	zui xiao rong yu du	1
+最小报价单位	zui xiao bao jia dan wei	1
+最小方差资产组合	zui xiao fang cha zi chan zu he	1
+最小时间	zui xiao shi jian	1
+最小订货量	zui xiao ding huo liang	1
+最惠国关税率	zui hui guo guan shui lv	1
+最惠国待遇原则	zui hui guo dai yu yuan ze	1
+最新技术水平	zui xin ji shu shui ping	1
+最早完工期限规则	zui zao wan gong qi xian gui ze	1
+最短加工时间规则	zui duan jia gong shi jian gui ze	1
+最终产出率	zui zhong chan chu lv	1
+最终价格法	zui zhong jia ge fa	1
+最长加工时间法则	zui chang jia gong shi jian fa ze	1
+最高最低税则制	zui gao zui di shui ze zhi	1
+有价证券担保贷款	you jia zheng quan dan bao dai kuan	1
+有利产品	you li chan pin	1
+有形出口	you xing chu kou	1
+有形商品贸易	you xing shang pin mao yi	1
+有形性	you xing xing	1
+有形贸易	you xing mao yi	1
+有形贸易差额	you xing mao yi cha e	1
+有形贸易赤字	you xing mao yi chi zi	1
+有形进口	you xing jin kou	1
+有担保信用证	you dan bao xin yong zheng	1
+有担保抵押债务	you dan bao di ya zhai wu	1
+有担值的看涨期权	you dan zhi de kan zhang qi quan	1
+有担护的看跌期权	you dan hu de kan die qi quan	1
+有损检验	you sun jian yan	1
+有效价差	you xiao jia cha	1
+有效动素	you xiao dong su	1
+有效工时	you xiao gong shi	1
+有效资产组合管理	you xiao zi chan zu he guan li	1
+有效边界	you xiao bian jie	1
+有机式结构	you ji shi jie gou	1
+有条件提单	you tiao jian ti dan	1
+有条件提款权	you tiao jian ti kuan quan	1
+有条件背书	you tiao jian bei shu	1
+有约束力发盘	you yue shu li fa pan	1
+有组织的倾销	you zu zhi de qing xiao	1
+有连锁反应的价格	you lian suo fan ying de jia ge	1
+有追索权信用证	you zhui suo quan xin yong zheng	1
+有限兑换	you xian dui huan	1
+有限合法清偿	you xian he fa qing chang	1
+有限委托销售	you xian wei tuo xiao shou	1
+有限竞争性招标	you xian jing zheng xing zhao biao	1
+有限让与	you xian rang yu	1
+有限负荷	you xian fu he	1
+有限追索权融资	you xian zhui suo quan rong zi	1
+服务可靠性	fu wu ke kao xing	1
+服务失误	fu wu shi wu	1
+服务失败	fu wu shi bai	1
+服务安全性	fu wu an quan xing	1
+服务差异化	fu wu cha yi hua	1
+服务性租赁	fu wu xing zu lin	1
+服务支持性	fu wu zhi chi xing	1
+服务蓝图	fu wu lan tu	1
+服务补救	fu wu bu jiu	1
+服务质量量表	fu wu zhi liang liang biao	1
+期望不确认理论	qi wang bu que ren li lun	1
+期望效用	qi wang xiao yong	1
+期望理论	qi wang li lun	1
+期望确认理论	qi wang que ren li lun	1
+期权交易合同	qi quan jiao yi he tong	1
+期权交易所	qi quan jiao yi suo	1
+期权到期日	qi quan dao qi ri	1
+期权定价理论	qi quan ding jia li lun	1
+期汇合约升水	qi hui he yue sheng shui	1
+期汇合约贴水	qi hui he yue tie shui	1
+期票买入价	qi piao mai ru jia	1
+期货市场清算所	qi huo shi chang qing suan suo	1
+期货清算所	qi huo qing suan suo	1
+期限匹配策略	qi xian pi pei ce lve	1
+未付利息	wei fu li xi	1
+未保险利率平价	wei bao xian li lv ping jia	1
+未偿付债券	wei chang fu zhai quan	1
+未偿贷款	wei chang dai kuan	1
+未兑现支票	wei dui xian zhi piao	1
+未兑现票据	wei dui xian piao ju	1
+未列限额许可证	wei lie xian e xu ke zheng	1
+未发行股票	wei fa xing gu piao	1
+未来导向评价系统	wei lai dao xiang ping jia xi tong	1
+未来现实树	wei lai xian shi shu	1
+未注日期证券	wei zhu ri qi zheng quan	1
+未登记股票	wei deng ji gu piao	1
+未经背书的支票	wei jing bei shu de zhi piao	1
+本位美元	ben wei mei yuan	1
+本位金属	ben wei jin shu	1
+本国技术能力	ben guo ji shu neng li	1
+本国货币信用证	ben guo huo bi xin yong zheng	1
+本国货币汇票	ben guo huo bi hui piao	1
+本地信用证	ben di xin yong zheng	1
+本尼斯组织发展理论	ben ni si zu zhi fa zhan li lun	1
+本息剥离	ben xi bo li	1
+机上交货价	ji shang jiao huo jia	1
+机会缺陷率	ji hui que xian lv	1
+机器掌控时间	ji qi zhang kong shi jian	1
+机器空闲能力分析	ji qi kong xian neng li fen xi	1
+机器辅助时间	ji qi fu zhu shi jian	1
+机器运转时间	ji qi yun zhuan shi jian	1
+机场交货价	ji chang jiao huo jia	1
+机械式结构	ji xie shi jie gou	1
+机读目录格式	ji du mu lu ge shi	1
+权利转让证书	quan li zhuan rang zheng shu	1
+权力技巧	quan li ji qiao	1
+权力距离	quan li ju li	1
+权力需要	quan li xu yao	1
+权变估值法	quan bian gu zhi fa	1
+权变学派	quan bian xue pai	1
+权威性格	quan wei xing ge	1
+权威性资源	quan wei xing zi yuan	1
+权益成本	quan yi cheng ben	1
+权益报酬率	quan yi bao chou lv	1
+权衡理论	quan heng li lun	1
+李约瑟命题	li yue se ming ti	1
+条件在险价值	tiao jian zai xian jia zhi	1
+来源原则	lai yuan yuan ze	1
+极值理论	ji zhi li lun	1
+极差控制图	ji cha kong zhi tu	1
+林特纳模型	lin te na mo xing	1
+架构与概念模型	jia gou yu gai nian mo xing	1
+架构式创新	jia gou shi chuang xin	1
+柔性按揭	rou xing an jie	1
+查询扩展	cha xun kuo zhan	1
+标准仲裁条款	biao zhun zhong cai tiao kuan	1
+标准作业流程	biao zhun zuo ye liu cheng	1
+标准保赔提单	biao zhun bao pei ti dan	1
+标准保险单	biao zhun bao xian dan	1
+标准信用证格式	biao zhun xin yong zheng ge shi	1
+标准利率	biao zhun li lv	1
+标准动作时间	biao zhun dong zuo shi jian	1
+标准容器	biao zhun rong qi	1
+标准工作时间	biao zhun gong zuo shi jian	1
+标准工作条件	biao zhun gong zuo tiao jian	1
+标准工资率	biao zhun gong zi lv	1
+标准成色黄金	biao zhun cheng se huang jin	1
+标准战略	biao zhun zhan lve	1
+标准提单	biao zhun ti dan	1
+标准时间数据	biao zhun shi jian shu ju	1
+标准普尔综合指数	biao zhun pu er zong he zhi shu	1
+标准普尔股价指数	biao zhun pu er gu jia zhi shu	1
+标准的附录	biao zhun de fu lu	1
+标准竞争	biao zhun jing zheng	1
+标准级别	biao zhun ji bie	1
+标准纯金	biao zhun chun jin	1
+标准绩效	biao zhun ji xiao	1
+标准货币	biao zhun huo bi	1
+标准货币制度	biao zhun huo bi zhi du	1
+标准货币单位	biao zhun huo bi dan wei	1
+标准进度	biao zhun jin du	1
+标准银元	biao zhun yin yuan	1
+标准银块	biao zhun yin kuai	1
+标目参照法	biao mu can zhao fa	1
+标示因素	biao shi yin su	1
+标题词	biao ti ci	1
+标题词法	biao ti ci fa	1
+校园招募	xiao yuan zhao mu	1
+样品出口	yang pin chu kou	1
+样品赠送促销	yang pin zeng song cu xiao	1
+样品进口	yang pin jin kou	1
+样本大小	yang ben da xiao	1
+核准的外汇银行	he zhun de wai hui yin hang	1
+核定产能	he ding chan neng	1
+核定税款	he ding shui kuan	1
+核心加选择计划	he xin jia xuan ze ji hua	1
+核心部件创新	he xin bu jian chuang xin	1
+根本性创新	gen ben xing chuang xin	1
+案例存储	an li cun chu	1
+案例推理	an li tui li	1
+案例检索	an li jian suo	1
+案例研究培训	an li yan jiu pei xun	1
+案例表示	an li biao shi	1
+档案价值	dang an jia zhi	1
+档案保管期限	dang an bao guan qi xian	1
+档案修裱技术	dang an xiu biao ji shu	1
+档案史料学	dang an shi liao xue	1
+档案展览	dang an zhan lan	1
+档案工作标准化	dang an gong zuo biao zhun hua	1
+档案教育	dang an jiao yu	1
+档案文献编纂学	dang an wen xian bian zuan xue	1
+档案文献遗产	dang an wen xian yi chan	1
+档案检索	dang an jian suo	1
+档案法规学	dang an fa gui xue	1
+档案管理学	dang an guan li xue	1
+档案编研	dang an bian yan	1
+档案职能鉴定理论	dang an zhi neng jian ding li lun	1
+档案鉴定	dang an jian ding	1
+梅隆银行	mei long yin hang	1
+检查水平	jian cha shui ping	1
+检疫港口	jian yi gang kou	1
+检疫规定	jian yi gui ding	1
+检索点	jian suo dian	1
+检验成本	jian yan cheng ben	1
+检验机构认可	jian yan ji gou ren ke	1
+棘轮期权	ji lun qi quan	1
+概念性架构	gai nian xing jia gou	1
+概念树	gai nian shu	1
+概念测试	gai nian ce shi	1
+概念系统	gai nian xi tong	1
+概述要素	gai shu yao su	1
+模仿产品	mo fang chan pin	1
+模仿创新模型	mo fang chuang xin mo xing	1
+模仿策略	mo fang ce lve	1
+模块创新	mo kuai chuang xin	1
+模块化创新	mo kuai hua chuang xin	1
+模块物料清单	mo kuai wu liao qing dan	1
+模块独立	mo kuai du li	1
+模型库管理系统	mo xing ku guan li xi tong	1
+模型库系统	mo xing ku xi tong	1
+模型群	mo xing qun	1
+模拟倾销	mo ni qing xiao	1
+模特法	mo te fa	1
+模糊前端	mo hu qian duan	1
+横切面研究	heng qie mian yan jiu	1
+横向国际专业化	heng xiang guo ji zhuan ye hua	1
+横向多元化	heng xiang duo yuan hua	1
+横向技能路径	heng xiang ji neng lu jing	1
+横向贸易	heng xiang mao yi	1
+横截面回归	heng jie mian hui gui	1
+次级按揭贷款	ci ji an jie dai kuan	1
+次级流动资产	ci ji liu dong zi chan	1
+欧元利率	ou yuan li lv	1
+欧元市场	ou yuan shi chang	1
+欧元面额支票	ou yuan mian e zhi piao	1
+欧元面额贷款	ou yuan mian e dai kuan	1
+欧洲专利条约	ou zhou zhuan li tiao yue	1
+欧洲债券市场	ou zhou zhai quan shi chang	1
+欧洲共同体单一市场法	ou zhou gong tong ti dan yi shi chang fa	1
+欧洲发展基金	ou zhou fa zhan ji jin	1
+欧洲商业票据	ou zhou shang ye piao ju	1
+欧洲复兴和发展银行	ou zhou fu xing he fa zhan yin hang	1
+欧洲大陆收据存单	ou zhou da lu shou ju cun dan	1
+欧洲支付联盟	ou zhou zhi fu lian meng	1
+欧洲支票	ou zhou zhi piao	1
+欧洲期权交易所	ou zhou qi quan jiao yi suo	1
+欧洲经济与货币联盟	ou zhou jing ji yu huo bi lian meng	1
+欧洲经济合作委员会	ou zhou jing ji he zuo wei yuan hui	1
+欧洲结算	ou zhou jie suan	1
+欧洲美元债券	ou zhou mei yuan zhai quan	1
+欧洲美元利率	ou zhou mei yuan li lv	1
+欧洲美元市场	ou zhou mei yuan shi chang	1
+欧洲美元期货合约	ou zhou mei yuan qi huo he yue	1
+欧洲美元贷款	ou zhou mei yuan dai kuan	1
+欧洲货币信贷	ou zhou huo bi xin dai	1
+欧洲货币市场	ou zhou huo bi shi chang	1
+欧洲货币浮动幅度	ou zhou huo bi fu dong fu du	1
+欧洲货币联盟	ou zhou huo bi lian meng	1
+欧洲质量基金组织	ou zhou zhi liang ji jin zu zhi	1
+欧洲质量组织	ou zhou zhi liang zu zhi	1
+欧洲金融期货交易所	ou zhou jin rong qi huo jiao yi suo	1
+止付命令或通知	zhi fu ming ling huo tong zhi	1
+止付通知	zhi fu tong zhi	1
+正交实验设计	zheng jiao shi yan she ji	1
+正反馈交易	zheng fan kui jiao yi	1
+正反馈交易模型	zheng fan kui jiao yi mo xing	1
+正向市场	zheng xiang shi chang	1
+正增强	zheng zeng qiang	1
+正常产出率	zheng chang chan chu lv	1
+正常原因	zheng chang yuan yin	1
+正常工作区域	zheng chang gong zuo qu yu	1
+正常绩效	zheng chang ji xiao	1
+正式债券	zheng shi zhai quan	1
+正式渠道	zheng shi qu dao	1
+正式群体	zheng shi qun ti	1
+正当持票人	zheng dang chi piao ren	1
+正当的政治行为	zheng dang de zheng zhi xing wei	1
+正性情感	zheng xing qing gan	1
+正本信用证	zheng ben xin yong zheng	1
+武士债券	wu shi zhai quan	1
+歧视性关税	qi shi xing guan shui	1
+歧视性壁垒	qi shi xing bi lei	1
+母国中心导向	mu guo zhong xin dao xiang	1
+每日价格波动限额	mei ri jia ge bo dong xian e	1
+比较优势论	bi jiao you shi lun	1
+比较型广告	bi jiao xing guang gao	1
+比较成本理论	bi jiao cheng ben li lun	1
+比较评估法	bi jiao ping gu fa	1
+毕马龙效应	bi ma long xiao ying	1
+民主化创新	min zhu hua chuang xin	1
+气球型期权	qi qiu xing qi quan	1
+水平一体化	shui ping yi ti hua	1
+水平分工	shui ping fen gong	1
+水平多元化	shui ping duo yuan hua	1
+水平工作负荷	shui ping gong zuo fu he	1
+水平技能路径	shui ping ji neng lu jing	1
+水平营销系统	shui ping ying xiao xi tong	1
+永久性融资	yong jiu xing rong zi	1
+永久性资产	yong jiu xing zi chan	1
+永续盘存	yong xu pan cun	1
+永续盘存系统	yong xu pan cun xi tong	1
+汇兑平价	hui dui ping jia	1
+汇兑自由化	hui dui zi you hua	1
+汇兑银行	hui dui yin hang	1
+汇入款	hui ru kuan	1
+汇拨支付	hui bo zhi fu	1
+汇款书	hui kuan shu	1
+汇款通知书	hui kuan tong zhi shu	1
+汇票债务人	hui piao zhai wu ren	1
+汇票副本	hui piao fu ben	1
+汇票当事人	hui piao dang shi ren	1
+汇票执票人	hui piao zhi piao ren	1
+汇票样本	hui piao yang ben	1
+沟通恐惧	gou tong kong ju	1
+没有约定的发盘	mei you yue ding de fa pan	1
+法兰克福指数	fa lan ke fu zhi shu	1
+法定仲裁	fa ding zhong cai	1
+法定债权人	fa ding zhai quan ren	1
+法定关税税率	fa ding guan shui shui lv	1
+法定准备	fa ding zhun bei	1
+法定外币储备	fa ding wai bi chu bei	1
+法定存款准备率	fa ding cun kuan zhun bei lv	1
+法定平价	fa ding ping jia	1
+法定抵押	fa ding di ya	1
+法定最低准备金	fa ding zui di zhun bei jin	1
+法定最高利率	fa ding zui gao li lv	1
+法定最高限额	fa ding zui gao xian e	1
+法定权	fa ding quan	1
+法定汇兑平价	fa ding hui dui ping jia	1
+法定汇率	fa ding hui lv	1
+法定清算	fa ding qing suan	1
+法定福利	fa ding fu li	1
+法定营业公积金	fa ding ying ye gong ji jin	1
+法律仲裁	fa lv zhong cai	1
+法院仲裁	fa yuan zhong cai	1
+泛美投资公司	fan mei tou zi gong si	1
+波动性风险	bo dong xing feng xian	1
+波多里奇奖	bo duo li qi jiang	1
+波尔象限	bo er xiang xian	1
+注册商标条约	zhu ce shang biao tiao yue	1
+注册股东	zhu ce gu dong	1
+注销支票	zhu xiao zhi piao	1
+泰勒差别计件制	tai le cha bie ji jian zhi	1
+活期放款市场	huo qi fang kuan shi chang	1
+活期贷款利率	huo qi dai kuan li lv	1
+派遣工作	pai qian gong zuo	1
+流动公司债券	liu dong gong si zhai quan	1
+流动准备金	liu dong zhun bei jin	1
+流动头寸	liu dong tou cun	1
+流动性交易者	liu dong xing jiao yi zhe	1
+流动性偏好假设	liu dong xing pian hao jia she	1
+流动性比率	liu dong xing bi lv	1
+流动性监管	liu dong xing jian guan	1
+流动检查	liu dong jian cha	1
+流动检验	liu dong jian yan	1
+流动资本变动表	liu dong zi ben bian dong biao	1
+流水作业排程	liu shui zuo ye pai cheng	1
+流程式生产	liu cheng shi sheng chan	1
+流程路径	liu cheng lu jing	1
+流通债券	liu tong zhai quan	1
+流通支票	liu tong zhi piao	1
+流通票据	liu tong piao ju	1
+测谎测验	ce huang ce yan	1
+测量控制体系	ce liang kong zhi ti xi	1
+浮动关税	fu dong guan shui	1
+浮动汇率制度	fu dong hui lv zhi du	1
+浮动股利优先股	fu dong gu li you xian gu	1
+浮动订货点	fu dong ding huo dian	1
+浮息票据	fu xi piao ju	1
+海上优先受偿权	hai shang you xian shou chang quan	1
+海上保险商	hai shang bao xian shang	1
+海上抵押	hai shang di ya	1
+海关免税仓库	hai guan mian shui cang ku	1
+海关发票	hai guan fa piao	1
+海关担保制度	hai guan dan bao zhi du	1
+海关提供的特惠措施	hai guan ti gong de te hui cuo shi	1
+海关检查人员	hai guan jian cha ren yuan	1
+海关检疫条例	hai guan jian yi tiao li	1
+海关许可证	hai guan xu ke zheng	1
+海关过境保证	hai guan guo jing bao zheng	1
+海关进口税则	hai guan jin kou shui ze	1
+海关退税	hai guan tui shui	1
+海外提单	hai wai ti dan	1
+海外津贴	hai wai jin tie	1
+海外私人投资公司	hai wai si ren tou zi gong si	1
+海外经济合作基金	hai wai jing ji he zuo ji jin	1
+海损条款	hai sun tiao kuan	1
+海港公约	hai gang gong yue	1
+海运保险公司	hai yun bao xian gong si	1
+海运保险单	hai yun bao xian dan	1
+海运保险辛迪加	hai yun bao xian xin di jia	1
+海运法	hai yun fa	1
+消极信托	xiao ji xin tuo	1
+消极债券管理	xiao ji zhai quan guan li	1
+消极资产组合	xiao ji zi chan zu he	1
+消费者个性	xiao fei zhe ge xing	1
+消费者促销	xiao fei zhe cu xiao	1
+消费者信用控制	xiao fei zhe xin yong kong zhi	1
+消费者动机研究	xiao fei zhe dong ji yan jiu	1
+消费者卷入	xiao fei zhe juan ru	1
+消费者涉入	xiao fei zhe she ru	1
+消费者风险	xiao fei zhe feng xian	1
+消费资本资产定价模型	xiao fei zi ben zi chan ding jia mo xing	1
+涉入理论	she ru li lun	1
+涌现性	yong xian xing	1
+深圳成分指数	shen zhen cheng fen zhi shu	1
+深层演出	shen ceng yan chu	1
+深度标引	shen du biao yin	1
+混合保险单	hun he bao xian dan	1
+混合关税	hun he guan shui	1
+混合影响模型	hun he ying xiang mo xing	1
+混合标准法	hun he biao zhun fa	1
+混合营销渠道	hun he ying xiao qu dao	1
+混合订单	hun he ding dan	1
+混合账户	hun he zhang hu	1
+混合配额	hun he pei e	1
+混流排程	hun liu pai cheng	1
+混流生产	hun liu sheng chan	1
+混流装配线	hun liu zhuang pei xian	1
+清偿危机	qing chang wei ji	1
+清偿基础	qing chang ji chu	1
+清洁收据	qing jie shou ju	1
+清算价格	qing suan jia ge	1
+清算制度	qing suan zhi du	1
+清算协定	qing suan xie ding	1
+清算股利	qing suan gu li	1
+清算账户	qing suan zhang hu	1
+渐进式变革	jian jin shi bian ge	1
+渠道冲突	qu dao chong tu	1
+渠道宽度	qu dao kuan du	1
+渠道层次	qu dao ceng ci	1
+渠道长度	qu dao chang du	1
+渠道领袖	qu dao ling xiu	1
+港口结关	gang kou jie guan	1
+港口费	gang kou fei	1
+港口附加费	gang kou fu jia fei	1
+渴求产品	ke qiu chan pin	1
+湿租赁	shi zu lin	1
+源头质量	yuan tou zhi liang	1
+溢价债券	yi jia zhai quan	1
+溢价发行债券	yi jia fa xing zhai quan	1
+滑动关税	hua dong guan shui	1
+滑动钉住汇率	hua dong ding zhu hui lv	1
+滚动套期保值	gun dong tao qi bao zhi	1
+滚动通过产出率	gun dong tong guo chan chu lv	1
+滞后工资水平政策	zhi hou gong zi shui ping zheng ce	1
+满意决策模型	man yi jue ce mo xing	1
+滴流效应	di liu xiao ying	1
+演化经济学	yan hua jing ji xue	1
+演讲法	yan jiang fa	1
+潜科学	qian ke xue	1
+激励代理	ji li dai li	1
+激励型职位设计法	ji li xing zhi wei she ji fa	1
+激励工资制	ji li gong zi zhi	1
+灰箱方法	hui xiang fang fa	1
+灵活期权	ling huo qi quan	1
+点分系统	dian fen xi tong	1
+烫炉法则	tang lu fa ze	1
+热炉法则	re lu fa ze	1
+焦点小组访谈	jiao dian xiao zu fang tan	1
+爱迪生实验研究所	ai di sheng shi yan yan jiu suo	1
+爱迪生象限	ai di sheng xiang xian	1
+父权主义	fu quan zhu yi	1
+牛市或熊市差价期权	niu shi huo xiong shi cha jia qi quan	1
+物价冻结	wu jia dong jie	1
+物价折算指数	wu jia zhe suan zhi shu	1
+物品主文件	wu pin zhu wen jian	1
+物品抵押贷款	wu pin di ya dai kuan	1
+物品记录	wu pin ji lu	1
+物料主导排程	wu liao zhu dao pai cheng	1
+物料搬运时间	wu liao ban yun shi jian	1
+牵头保险公司	qian tou bao xian gong si	1
+牵头银行	qian tou yin hang	1
+特价品搜寻者	te jia pin sou xun zhe	1
+特别优惠待遇	te bie you hui dai yu	1
+特别信用证	te bie xin yong zheng	1
+特别信贷	te bie xin dai	1
+特别关税率	te bie guan shui lv	1
+特别减税债券	te bie jian shui zhai quan	1
+特别报价	te bie bao jia	1
+特别提款权估值	te bie ti kuan quan gu zhi	1
+特别税捐公债	te bie shui juan gong zhai	1
+特别背书	te bie bei shu	1
+特别许可证	te bie xu ke zheng	1
+特别资本	te bie zi ben	1
+特别通知信用证	te bie tong zhi xin yong zheng	1
+特定保险	te ding bao xian	1
+特定减免税	te ding jian mian shui	1
+特定留置权	te ding liu zhi quan	1
+特定许可证	te ding xu ke zheng	1
+特性评价	te xing ping jia	1
+特惠区域	te hui qu yu	1
+特惠条款	te hui tiao kuan	1
+特惠汇率	te hui hui lv	1
+特惠贸易	te hui mao yi	1
+特殊保单	te shu bao dan	1
+特殊承兑	te shu cheng dui	1
+特殊绩效认可计划	te shu ji xiao ren ke ji hua	1
+特种保险单	te zhong bao xian dan	1
+特种关税减让	te zhong guan shui jian rang	1
+特色数据库	te se shu ju ku	1
+特许出口	te xu chu kou	1
+特许原因	te xu yuan yin	1
+特许经纪人	te xu jing ji ren	1
+特质理论	te zhi li lun	1
+特质考评指标体系	te zhi kao ping zhi biao ti xi	1
+特质风险	te zhi feng xian	1
+特里芬两难	te li fen liang nan	1
+牺牲品定价	xi sheng pin ding jia	1
+狄龙回合	di long hui he	1
+独家经营许可证	du jia jing ying xu ke zheng	1
+独家许可证	du jia xu ke zheng	1
+独立型数据集市	du li xing shu ju ji shi	1
+独立检验证明书	du li jian yan zheng ming shu	1
+独立需求	du li xu qiu	1
+独立需求库存	du li xu qiu ku cun	1
+狭窄汇率浮动幅度	xia zhai hui lv fu dong fu du	1
+猛犬债券	meng quan zhai quan	1
+猪背运输	zhu bei yun shu	1
+环境不确定性	huan jing bu que ding xing	1
+环境可持续性战略	huan jing ke chi xu xing zhan lve	1
+环境复杂性	huan jing fu za xing	1
+环境审计	huan jing shen ji	1
+环境营销	huan jing ying xiao	1
+环境论者	huan jing lun zhe	1
+环球债券	huan qiu zhai quan	1
+现付押汇票	xian fu ya hui piao	1
+现代资产组合理论	xian dai zi chan zu he li lun	1
+现值模型	xian zhi mo xing	1
+现场交货价	xian chang jiao huo jia	1
+现场存货	xian chang cun huo	1
+现实冲击	xian shi chong ji	1
+现实工作预览	xian shi gong zuo yu lan	1
+现实查核	xian shi cha he	1
+现汇市场	xian hui shi chang	1
+现货契约	xian huo qi yue	1
+现金头寸	xian jin tou cun	1
+现金收支表	xian jin shou zhi biao	1
+现金流匹配	xian jin liu pi pei	1
+现金流折现模型	xian jin liu zhe xian mo xing	1
+现金管理服务	xian jin guan li fu wu	1
+理性决策模型	li xing jue ce mo xing	1
+理想质量	li xiang zhi liang	1
+理赔代理人	li pei dai li ren	1
+瑞文标准推理测验	rui wen biao zhun tui li ce yan	1
+甘特奖励制	gan te jiang li zhi	1
+生产作业计划	sheng chan zuo ye ji hua	1
+生产力衡量与评估系统	sheng chan li heng liang yu ping gu xi tong	1
+生产国际化	sheng chan guo ji hua	1
+生产均衡化	sheng chan jun heng hua	1
+生产型服务业	sheng chan xing fu wu ye	1
+生产大纲	sheng chan da gang	1
+生产性物料	sheng chan xing wu liao	1
+生产批	sheng chan pi	1
+生产看板	sheng chan kan ban	1
+生产维护	sheng chan wei hu	1
+生产缺陷	sheng chan que xian	1
+生产者风险	sheng chan zhe feng xian	1
+生产要素禀赋	sheng chan yao su bing fu	1
+生产观念	sheng chan guan nian	1
+生产计划与控制策略	sheng chan ji hua yu kong zhi ce lve	1
+生产调动	sheng chan diao dong	1
+生产速率	sheng chan su lv	1
+生命周期分析	sheng ming zhou qi fen xi	1
+生命周期法	sheng ming zhou qi fa	1
+生态消费者	sheng tai xiao fei zhe	1
+生活特性问卷	sheng huo te xing wen juan	1
+生活费用调整	sheng huo fei yong tiao zheng	1
+生涯支持	sheng ya zhi chi	1
+生涯自我管理	sheng ya zi wo guan li	1
+生理宽放	sheng li kuan fang	1
+用中学	yong zhong xue	1
+用户创新	yong hu chuang xin	1
+用户创新工具箱	yong hu chuang xin gong ju xiang	1
+申诉制度	shen su zhi du	1
+电子商务信息安全	dian zi shang wu xin xi an quan	1
+电子商务信用	dian zi shang wu xin yong	1
+电子商务安全	dian zi shang wu an quan	1
+电子商务架构	dian zi shang wu jia gou	1
+电子商务标准	dian zi shang wu biao zhun	1
+电子商务谈判	dian zi shang wu tan pan	1
+电子商务过程	dian zi shang wu guo cheng	1
+电子支票	dian zi zhi piao	1
+电子货币包	dian zi huo bi bao	1
+电子资金转账	dian zi zi jin zhuan zhang	1
+电报信用证	dian bao xin yong zheng	1
+电汇买进汇率	dian hui mai jin hui lv	1
+电汇卖出汇率	dian hui mai chu hui lv	1
+电汇汇率	dian hui hui lv	1
+电汇汇票	dian hui hui piao	1
+电视营销	dian shi ying xiao	1
+男性化倾向	nan xing hua qing xiang	1
+留存利润	liu cun li run	1
+留存比率	liu cun bi lv	1
+留存盈余表	liu cun ying yu biao	1
+留置权证	liu zhi quan zheng	1
+留置权证书	liu zhi quan zheng shu	1
+疲劳宽放	pi lao kuan fang	1
+症状管理策略	zheng zhuang guan li ce lve	1
+白银平价	bai yin ping jia	1
+百慕大期权	bai mu da qi quan	1
+皮下注射理论	pi xia zhu she li lun	1
+盈亏平衡定价	ying kui ping heng ding jia	1
+盈余分析表	ying yu fen xi biao	1
+监测抽样检验	jian ce chou yang jian yan	1
+监督成本	jian du cheng ben	1
+盘购方	pan gou fang	1
+目录价格	mu lu jia ge	1
+目录营销	mu lu ying xiao	1
+目标任务法	mu biao ren wu fa	1
+目标利润定价	mu biao li run ding jia	1
+目标市场选择	mu biao shi chang xuan ze	1
+目标库存量	mu biao ku cun liang	1
+目标成本定价	mu biao cheng ben ding jia	1
+目标股利政策	mu biao gu li zheng ce	1
+目标设置理论	mu biao she zhi li lun	1
+目的地交货价	mu di di jiao huo jia	1
+目的性价值	mu di xing jia zhi	1
+目的港码头交货价	mu di gang ma tou jiao huo jia	1
+目视控制	mu shi kong zhi	1
+直接产品延伸	zhi jie chan pin yan shen	1
+直接信用控制	zhi jie xin yong kong zhi	1
+直接信用证	zhi jie xin yong zheng	1
+直接信贷	zhi jie xin dai	1
+直接入库	zhi jie ru ku	1
+直接劳动标准	zhi jie lao dong biao zhun	1
+直接参与保证合同	zhi jie can yu bao zheng he tong	1
+直接套利	zhi jie tao li	1
+直接对外投资	zhi jie dui wai tou zi	1
+直接汇兑	zhi jie hui dui	1
+直接汇票	zhi jie hui piao	1
+直接结汇	zhi jie jie hui	1
+直接薪酬	zhi jie xin chou	1
+直接财务报酬	zhi jie cai wu bao chou	1
+直接转运	zhi jie zhuan yun	1
+直接邮寄营销	zhi jie you ji ying xiao	1
+直线职能结构	zhi xian zhi neng jie gou	1
+直观订货系统	zhi guan ding huo xi tong	1
+直觉决策	zhi jue jue ce	1
+直觉模式	zhi jue mo shi	1
+直达汇票	zhi da hui piao	1
+相互往来账户	xiang hu wang lai zhang hu	1
+相互持股	xiang hu chi gu	1
+相互控股	xiang hu kong gu	1
+相互需求原理	xiang hu xu qiu yuan li	1
+相似吸引理论	xiang si xi yin li lun	1
+相关回馈	xiang guan hui kui	1
+相关需求库存	xiang guan xu qiu ku cun	1
+相对价值法	xiang dui jia zhi fa	1
+相对技术优势	xiang dui ji shu you shi	1
+相对比较法	xiang dui bi jiao fa	1
+看不见的学院	kan bu jian de xue yuan	1
+看板控制系统	kan ban kong zhi xi tong	1
+看涨买进	kan zhang mai jin	1
+真实出售	zhen shi chu shou	1
+真实票据论	zhen shi piao ju lun	1
+真实经济周期观点	zhen shi jing ji zhou qi guan dian	1
+真诚领导	zhen cheng ling dao	1
+瞬时动作分析	shun shi dong zuo fen xi	1
+知情交易概率	zhi qing jiao yi gai lv	1
+知情交易者	zhi qing jiao yi zhe	1
+知觉偏差	zhi jue pian cha	1
+知觉愉悦性	zhi jue yu yue xing	1
+知觉易用性	zhi jue yi yong xing	1
+知觉有用性	zhi jue you yong xing	1
+知觉行为控制	zhi jue xing wei kong zhi	1
+知觉运动型职位设计	zhi jue yun dong xing zhi wei she ji	1
+知觉防御	zhi jue fang yu	1
+知识交流平台	zhi shi jiao liu ping tai	1
+知识使用	zhi shi shi yong	1
+知识供应者	zhi shi gong ying zhe	1
+知识供应链	zhi shi gong ying lian	1
+知识保护	zhi shi bao hu	1
+知识共享平台	zhi shi gong xiang ping tai	1
+知识分析师	zhi shi fen xi shi	1
+知识创新能力	zhi shi chuang xin neng li	1
+知识发掘	zhi shi fa jue	1
+知识型企业核心能力	zhi shi xing qi ye he xin neng li	1
+知识型企业的观点	zhi shi xing qi ye de guan dian	1
+知识型组织	zhi shi xing zu zhi	1
+知识增值	zhi shi zeng zhi	1
+知识存储	zhi shi cun chu	1
+知识存量	zhi shi cun liang	1
+知识密集型产业	zhi shi mi ji xing chan ye	1
+知识密集型服务	zhi shi mi ji xing fu wu	1
+知识密集型服务业	zhi shi mi ji xing fu wu ye	1
+知识工资制度	zhi shi gong zi zhi du	1
+知识度量	zhi shi du liang	1
+知识循环	zhi shi xun huan	1
+知识扩散	zhi shi kuo san	1
+知识检索	zhi shi jian suo	1
+知识流	zhi shi liu	1
+知识生态系统	zhi shi sheng tai xi tong	1
+知识相关	zhi shi xiang guan	1
+知识社群	zhi shi she qun	1
+知识管理体系	zhi shi guan li ti xi	1
+知识管理战略	zhi shi guan li zhan lve	1
+知识管理策略	zhi shi guan li ce lve	1
+知识系统工程	zhi shi xi tong gong cheng	1
+知识组织系统	zhi shi zu zhi xi tong	1
+知识经营	zhi shi jing ying	1
+知识联盟	zhi shi lian meng	1
+知识自我效能	zhi shi zi wo xiao neng	1
+知识评价	zhi shi ping jia	1
+知识资本化	zhi shi zi ben hua	1
+知识资本运营	zhi shi zi ben yun ying	1
+知识转化模型	zhi shi zhuan hua mo xing	1
+知识采集	zhi shi cai ji	1
+知识门户	zhi shi men hu	1
+知识集成平台	zhi shi ji cheng ping tai	1
+知识需求模型	zhi shi xu qiu mo xing	1
+矩匹配技术	ju pi pei ji shu	1
+矩阵数据分析法	ju zhen shu ju fen xi fa	1
+短期债权	duan qi zhai quan	1
+短期倾销	duan qi qing xiao	1
+短期公债	duan qi gong zhai	1
+短期国债市场	duan qi guo zhai shi chang	1
+短期国库券期货	duan qi guo ku quan qi huo	1
+短期导向	duan qi dao xiang	1
+短期息票	duan qi xi piao	1
+短期放款	duan qi fang kuan	1
+短期有价证券	duan qi you jia zheng quan	1
+短期汇票	duan qi hui piao	1
+短期生产计划	duan qi sheng chan ji hua	1
+短期货币利率	duan qi huo bi li lv	1
+短期货款市场	duan qi huo kuan shi chang	1
+短期资产	duan qi zi chan	1
+短期资本市场	duan qi zi ben shi chang	1
+短期资本损益	duan qi zi ben sun yi	1
+短期通知贷款	duan qi tong zhi dai kuan	1
+短语检索	duan yu jian suo	1
+石油通货	shi you tong huo	1
+码头交货价	ma tou jiao huo jia	1
+研发国际化	yan fa guo ji hua	1
+研发政策	yan fa zheng ce	1
+研发文化	yan fa wen hua	1
+研发联合体	yan fa lian he ti	1
+研发规模	yan fa gui mo	1
+研发评价	yan fa ping jia	1
+研发项目战略	yan fa xiang mu zhan lve	1
+研发项目绩效评价	yan fa xiang mu ji xiao ping jia	1
+研发项目规划	yan fa xiang mu gui hua	1
+研发项目风险管理	yan fa xiang mu feng xian guan li	1
+研究典范	yan jiu dian fan	1
+研究性大学	yan jiu xing da xue	1
+研究的质量	yan jiu de zhi liang	1
+破产成本	po chan cheng ben	1
+破坏性检验	po huai xing jian yan	1
+硬币价格流通机制	ying bi jia ge liu tong ji zhi	1
+硬币准备	ying bi zhun bei	1
+硬币流通价格调整机制	ying bi liu tong jia ge tiao zheng ji zhi	1
+硬币流通机制	ying bi liu tong ji zhi	1
+确定性理论	que ding xing li lun	1
+确认性偏差	que ren xing pian cha	1
+确认议付信用证	que ren yi fu xin yong zheng	1
+碟式差价期权	die shi cha jia qi quan	1
+磁性墨水文字识别	ci xing mo shui wen zi shi bie	1
+社会临场感	she hui lin chang gan	1
+社会促进效应	she hui cu jin xiao ying	1
+社会信息加工模型	she hui xin xi jia gong mo xing	1
+社会倾销	she hui qing xiao	1
+社会决策图式	she hui jue ce tu shi	1
+社会化魅力领导	she hui hua mei li ling dao	1
+社会基础建设	she hui ji chu jian she	1
+社会复杂性	she hui fu za xing	1
+社会心理支持	she hui xin li zhi chi	1
+社会技术系统理论	she hui ji shu xi tong li lun	1
+社会机会成本	she hui ji hui cheng ben	1
+社会比较理论	she hui bi jiao li lun	1
+社会称许性	she hui cheng xu xing	1
+社会认知理论	she hui ren zhi li lun	1
+社会闲散效应	she hui xian san xiao ying	1
+神经质倾向	shen jing zhi qing xiang	1
+票据当事人	piao ju dang shi ren	1
+票据托收	piao ju tuo shou	1
+票据承兑市场	piao ju cheng dui shi chang	1
+票据承兑行	piao ju cheng dui xing	1
+票据承兑账户	piao ju cheng dui zhang hu	1
+票据投资	piao ju tou zi	1
+票据抵押贷款	piao ju di ya dai kuan	1
+票据期限	piao ju qi xian	1
+票据贴现市场	piao ju tie xian shi chang	1
+禁止性关税	jin zhi xing guan shui	1
+福祉管理	fu zhi guan li	1
+离散事件系统	li san shi jian xi tong	1
+离散型生产	li san xing sheng chan	1
+离散拣货	li san jian huo	1
+离散订货量	li san ding huo liang	1
+私人支票	si ren zhi piao	1
+私有品牌	si you pin pai	1
+种族优越感	zhong zu you yue gan	1
+科学基金制	ke xue ji jin zhi	1
+科学的科学	ke xue de ke xue	1
+科学知识图谱	ke xue zhi shi tu pu	1
+科技中介	ke ji zhong jie	1
+科技中介服务机构	ke ji zhong jie fu wu ji gou	1
+科技产业集聚	ke ji chan ye ji ju	1
+科技接受模式	ke ji jie shou mo shi	1
+科技的双重性	ke ji de shuang chong xing	1
+科技管理学	ke ji guan li xue	1
+科技进步法	ke ji jin bu fa	1
+科斯定理	ke si ding li	1
+科特变革模型	ke te bian ge mo xing	1
+秒表时间研究	miao biao shi jian yan jiu	1
+秘密准备金	mi mi zhun bei jin	1
+租购价格	zu gou jia ge	1
+租赁信贷	zu lin xin dai	1
+租赁筹资	zu lin chou zi	1
+租赁经纪人	zu lin jing ji ren	1
+租赁财务公司	zu lin cai wu gong si	1
+积分奖励计划	ji fen jiang li ji hua	1
+积木分析法	ji mu fen xi fa	1
+积极债券管理	ji ji zhai quan guan li	1
+积极组织行为	ji ji zu zhi xing wei	1
+积极资产组合	ji ji zi chan zu he	1
+移动看板	yi dong kan ban	1
+移情性	yi qing xing	1
+程序公平	cheng xu gong ping	1
+程序性决策	cheng xu xing jue ce	1
+程序性学习	cheng xu xing xue xi	1
+税则目录	shui ze mu lu	1
+税前损失	shui qian sun shi	1
+税前账面收益	shui qian zhang mian shou yi	1
+税收互换	shui shou hu huan	1
+税收减免证券	shui shou jian mian zheng quan	1
+税收规避	shui shou gui bi	1
+税收豁免	shui shou huo mian	1
+税款滞纳金	shui kuan zhi na jin	1
+税负能力	shui fu neng li	1
+税额减免	shui e jian mian	1
+稳健设计	wen jian she ji	1
+稳定债券	wen ding zhai quan	1
+稳定存货	wen ding cun huo	1
+稳定性系数	wen ding xing xi shu	1
+稳定战略	wen ding zhan lve	1
+稳定的但可调整的平价	wen ding de dan ke tiao zheng de ping jia	1
+稳定股利政策	wen ding gu li zheng ce	1
+空头套期保值	kong tou tao qi bao zhi	1
+空头票据	kong tou piao ju	1
+空运进口提单	kong yun jin kou ti dan	1
+空闲能力分析	kong xian neng li fen xi	1
+空间缓冲	kong jian huan chong	1
+突进型创新	tu jin xing chuang xin	1
+竞争前技术	jing zheng qian ji shu	1
+竞争定位	jing zheng ding wei	1
+竞争对等法	jing zheng dui deng fa	1
+竞争性关税	jing zheng xing guan shui	1
+竞争性商品	jing zheng xing shang pin	1
+竞争相依	jing zheng xiang yi	1
+竞价承销	jing jia cheng xiao	1
+笔迹分析法	bi ji fen xi fa	1
+符号代号标准	fu hao dai hao biao zhun	1
+第一代研发管理	di yi dai yan fa guan li	1
+第一抵押	di yi di ya	1
+第一抵押债券	di yi di ya zhai quan	1
+第一方审核	di yi fang shen he	1
+第三代研发管理	di san dai yan fa guan li	1
+第三国贸易	di san guo mao yi	1
+第三方信用证	di san fang xin yong zheng	1
+第三方提单	di san fang ti dan	1
+第三方支票	di san fang zhi piao	1
+第三方物流提供者	di san fang wu liu ti gong zhe	1
+第三者条款	di san zhe tiao kuan	1
+第二代研发管理	di er dai yan fa guan li	1
+第二方审核	di er fang shen he	1
+第二联汇票	di er lian hui piao	1
+第五代研发管理	di wu dai yan fa guan li	1
+第五级领导者	di wu ji ling dao zhe	1
+第五项修炼理论	di wu xiang xiu lian li lun	1
+第六代研发管理	di liu dai yan fa guan li	1
+第四代研发管理	di si dai yan fa guan li	1
+第四市场	di si shi chang	1
+等价贸易	deng jia mao yi	1
+等供应时间订购法	deng gong ying shi jian ding gou fa	1
+等待浪费	deng dai lang fei	1
+等级宽度	deng ji kuan du	1
+等级量表	deng ji liang biao	1
+等量关税	deng liang guan shui	1
+策略僵固性	ce lve jiang gu xing	1
+策略捕捉	ce lve bu zhuo	1
+筛选实验	shai xuan shi yan	1
+签约成本	qian yue cheng ben	1
+简单债券	jian dan zhai quan	1
+简单排序法	jian dan pai xu fa	1
+简单线性的技术推动型	jian dan xian xing de ji shu tui dong xing	1
+管制价格	guan zhi jia ge	1
+管制利率	guan zhi li lv	1
+管制浮动汇率	guan zhi fu dong hui lv	1
+管理事务流分析	guan li shi wu liu fen xi	1
+管理事务流程图	guan li shi wu liu cheng tu	1
+管理人才储备	guan li ren cai chu bei	1
+管理层洗牌	guan li ceng xi pai	1
+管理式垂直营销系统	guan li shi chui zhi ying xiao xi tong	1
+管理方格	guan li fang ge	1
+管理汇率	guan li hui lv	1
+管理的系统方法	guan li de xi tong fang fa	1
+管理系统分析	guan li xi tong fen xi	1
+管理系统工程	guan li xi tong gong cheng	1
+管理职位描述问卷	guan li zhi wei miao shu wen juan	1
+管理训练课程	guan li xun lian ke cheng	1
+管理跨度	guan li kua du	1
+箭线图	jian xian tu	1
+箱式价差期权	xiang shi jia cha qi quan	1
+类目仿分	lei mu fang fen	1
+粗产能计划	cu chan neng ji hua	1
+精细生产	jing xi sheng chan	1
+系列债券	xi lie zhai quan	1
+系统仿真模型	xi tong fang zhen mo xing	1
+系统元素	xi tong yuan su	1
+系统功能分析	xi tong gong neng fen xi	1
+系统功能模型	xi tong gong neng mo xing	1
+系统动力学分析	xi tong dong li xue fen xi	1
+系统动力学模型	xi tong dong li xue mo xing	1
+系统化压力测试	xi tong hua ya li ce shi	1
+系统化研究	xi tong hua yan jiu	1
+系统建构	xi tong jian gou	1
+系统方法论	xi tong fang fa lun	1
+系统演化	xi tong yan hua	1
+系统演化分析	xi tong yan hua fen xi	1
+系统演化模型	xi tong yan hua mo xing	1
+系统生命周期	xi tong sheng ming zhou qi	1
+系统约束	xi tong yue shu	1
+系统结构分析	xi tong jie gou fen xi	1
+系统结构图	xi tong jie gou tu	1
+系统结构模型	xi tong jie gou mo xing	1
+系统集成与网络化	xi tong ji cheng yu wang luo hua	1
+索款即付	suo kuan ji fu	1
+索赔代理人	suo pei dai li ren	1
+索赔报告	suo pei bao gao	1
+索赔条款	suo pei tiao kuan	1
+索赔通知	suo pei tong zhi	1
+紧急关税	jin ji guan shui	1
+紧缩信用政策	jin suo xin yong zheng ce	1
+紧随领先者战略	jin sui ling xian zhe zhan lve	1
+累计净收益计算书	lei ji jing shou yi ji suan shu	1
+累计提前期	lei ji ti qian qi	1
+累计测时法	lei ji ce shi fa	1
+纠正行动	jiu zheng xing dong	1
+红利之谜	hong li zhi mi	1
+红利自动转投计划	hong li zi dong zhuan tou ji hua	1
+红海战略	hong hai zhan lve	1
+约定损失价值	yue ding sun shi jia zhi	1
+约翰逊法则	yue han xun fa ze	1
+纯利息	chun li xi	1
+纯易货贸易条件	chun yi huo mao yi tiao jian	1
+纯粹预期理论	chun cui yu qi li lun	1
+纯网上零售商	chun wang shang ling shou shang	1
+纳税储蓄债券	na shui chu xu zhai quan	1
+纳税通知书	na shui tong zhi shu	1
+纵向交易	zong xiang jiao yi	1
+纵向国际专业化分工	zong xiang guo ji zhuan ye hua fen gong	1
+纵向贸易	zong xiang mao yi	1
+纵向转让	zong xiang zhuan rang	1
+纸币本位制	zhi bi ben wei zhi	1
+纽约承兑信用证	niu yue cheng dui xin yong zheng	1
+纽约投资市场	niu yue tou zi shi chang	1
+纽约期货交易所	niu yue qi huo jiao yi suo	1
+纽约股票交易所	niu yue gu piao jiao yi suo	1
+纽约银行同业拆放利率	niu yue yin hang tong ye chai fang li lv	1
+线性的市场拉动型	xian xing de shi chang la dong xing	1
+组件图	zu jian tu	1
+组控制	zu kong zhi	1
+组织人口结构	zu zhi ren kou jie gou	1
+组织伦理	zu zhi lun li	1
+组织公正	zu zhi gong zheng	1
+组织公民行为	zu zhi gong min xing wei	1
+组织内谈判	zu zhi nei tan pan	1
+组织发展技术	zu zhi fa zhan ji shu	1
+组织变革与创新	zu zhi bian ge yu chuang xin	1
+组织吸引	zu zhi xi yin	1
+组织声誉	zu zhi sheng yu	1
+组织奖励	zu zhi jiang li	1
+组织惯例	zu zhi guan li	1
+组织惯性	zu zhi guan xing	1
+组织承诺	zu zhi cheng nuo	1
+组织支持感	zu zhi zhi chi gan	1
+组织政治行为	zu zhi zheng zhi xing wei	1
+组织正义	zu zhi zheng yi	1
+组织气氛	zu zhi qi fen	1
+组织活力指数	zu zhi huo li zhi shu	1
+组织生态学	zu zhi sheng tai xue	1
+组织电子商务	zu zhi dian zi shang wu	1
+组织知识管理	zu zhi zhi shi guan li	1
+组织社会化	zu zhi she hui hua	1
+组织职位接替图	zu zhi zhi wei jie ti tu	1
+组织营销	zu zhi ying xiao	1
+组织行为矫正	zu zhi xing wei jiao zheng	1
+组织认同	zu zhi ren tong	1
+组织记忆	zu zhi ji yi	1
+组织遗忘	zu zhi yi wang	1
+组织间冲突	zu zhi jian chong tu	1
+组配分类法	zu pei fen lei fa	1
+细分定价	xi fen ding jia	1
+经典条件反射	jing dian tiao jian fan she	1
+经典测量模型	jing dian ce liang mo xing	1
+经济依赖度	jing ji yi lai du	1
+经济合作发展组织	jing ji he zuo fa zhan zu zhi	1
+经济合作条约	jing ji he zuo tiao yue	1
+经济生产批量	jing ji sheng chan pi liang	1
+经济相互依存度	jing ji xiang hu yi cun du	1
+经纪人兼代理人	jing ji ren jian dai li ren	1
+经纪人手续费	jing ji ren shou xu fei	1
+经营交钥匙工程项目	jing ying jiao yao shi gong cheng xiang mu	1
+经营单位战略	jing ying dan wei zhan lve	1
+经营情况表	jing ying qing kuang biao	1
+经验系统模式	jing yan xi tong mo shi	1
+经验费率	jing yan fei lv	1
+结关手续费	jie guan shou xu fei	1
+结关费	jie guan fei	1
+结合审核	jie he shen he	1
+结构交换主义	jie gou jiao huan zhu yi	1
+结构化决策	jie gou hua jue ce	1
+结构化理论	jie gou hua li lun	1
+结构化金融产品	jie gou hua jin rong chan pin	1
+结构化问题	jie gou hua wen ti	1
+结构属性	jie gou shu xing	1
+结构惯性	jie gou guan xing	1
+结构等同性	jie gou deng tong xing	1
+结构重设计	jie gou zhong she ji	1
+结清余额	jie qing yu e	1
+绝对优先规则	jue dui you xian gui ze	1
+绝对配额	jue dui pei e	1
+统一债券	tong yi zhai quan	1
+统一公债	tong yi gong zhai	1
+统一治理	tong yi zhi li	1
+统一税负	tong yi shui fu	1
+统括价格	tong kuo jia ge	1
+统计库存控制	tong ji ku cun kong zhi	1
+统计控制状态	tong ji kong zhi zhuang tai	1
+绩优报酬	ji you bao chou	1
+绩效分享计划	ji xiao fen xiang ji hua	1
+绩效取样	ji xiao qu yang	1
+绩效测量方法	ji xiao ce liang fang fa	1
+绩效监测	ji xiao jian ce	1
+绩效目标导向	ji xiao mu biao dao xiang	1
+绩效评定因子	ji xiao ping ding yin zi	1
+维修预防	wei xiu yu fang	1
+维加值	wei jia zhi	1
+维基经济学	wei ji jing ji xue	1
+维层次	wei ceng ci	1
+维成员	wei cheng yuan	1
+维纳过程	wei na guo cheng	1
+综合库存	zong he ku cun	1
+综合提货单	zong he ti huo dan	1
+综合模式	zong he mo shi	1
+综合经济指标	zong he jing ji zhi biao	1
+综合避险	zong he bi xian	1
+综合险保单	zong he xian bao dan	1
+绿条款信用证	lv tiao kuan xin yong zheng	1
+绿色货币	lv se huo bi	1
+绿鞋期权	lv xie qi quan	1
+缓交订单	huan jiao ding dan	1
+缓冲变量	huan chong bian liang	1
+缓冲库存	huan chong ku cun	1
+编作业计划	bian zuo ye ji hua	1
+编日程表	bian ri cheng biao	1
+编码化策略	bian ma hua ce lve	1
+缺点控制图	que dian kong zhi tu	1
+缺货损失	que huo sun shi	1
+缺货订单	que huo ding dan	1
+缺陷数控制图	que xian shu kong zhi tu	1
+网上主机	wang shang zhu ji	1
+网上现场直播服务	wang shang xian chang zhi bo fu wu	1
+网上谈判	wang shang tan pan	1
+网状模型	wang zhuang mo xing	1
+网状职业路径	wang zhuang zhi ye lu jing	1
+网络与实体混合公司	wang luo yu shi ti hun he gong si	1
+网络会计	wang luo kuai ji	1
+网络图书馆	wang luo tu shu guan	1
+网络场	wang luo chang	1
+网络外部性	wang luo wai bu xing	1
+网络数据模型	wang luo shu ju mo xing	1
+网络计量学	wang luo ji liang xue	1
+羊群行为	yang qun xing wei	1
+美中贸易全国委员会	mei zhong mao yi quan guo wei yuan hui	1
+美元存单	mei yuan cun dan	1
+美元平价	mei yuan ping jia	1
+美元溢价	mei yuan yi jia	1
+美国联邦储备系统	mei guo lian bang chu bei xi tong	1
+美国股票交易所	mei guo gu piao jiao yi suo	1
+美国进口商协会	mei guo jin kou shang xie hui	1
+美学性	mei xue xing	1
+群体偏移	qun ti pian yi	1
+群体动力	qun ti dong li	1
+群体归因误差	qun ti gui yin wu cha	1
+群体支持系统	qun ti zhi chi xi tong	1
+群体效能感	qun ti xiao neng gan	1
+群体极化	qun ti ji hua	1
+群体盲思	qun ti mang si	1
+群体知识	qun ti zhi shi	1
+群体规范	qun ti gui fan	1
+群体计件制	qun ti ji jian zhi	1
+群体面试	qun ti mian shi	1
+群际冲突解决	qun ji chong tu jie jue	1
+职业倾向测试	zhi ye qing xiang ce shi	1
+职业兴趣测验	zhi ye xing qu ce yan	1
+职业发展计划	zhi ye fa zhan ji hua	1
+职业培训协作法案	zhi ye pei xun xie zuo fa an	1
+职业声望	zhi ye sheng wang	1
+职业安全卫生培训	zhi ye an quan wei sheng pei xun	1
+职业期望	zhi ye qi wang	1
+职业流动	zhi ye liu dong	1
+职业生涯决策	zhi ye sheng ya jue ce	1
+职业生涯周期	zhi ye sheng ya zhou qi	1
+职业生涯咨询	zhi ye sheng ya zi xun	1
+职业生涯培训	zhi ye sheng ya pei xun	1
+职业生涯曲线	zhi ye sheng ya qu xian	1
+职业生涯路径	zhi ye sheng ya lu jing	1
+职业生涯选择	zhi ye sheng ya xuan ze	1
+职业生涯高原	zhi ye sheng ya gao yuan	1
+职业锚	zhi ye mao	1
+职位分析问卷	zhi wei fen xi wen juan	1
+职位分类系统	zhi wei fen lei xi tong	1
+职位排序系统	zhi wei pai xu xi tong	1
+职位族	zhi wei zu	1
+职位晋升制	zhi wei jin sheng zhi	1
+职位权	zhi wei quan	1
+职位积分累计模型	zhi wei ji fen lei ji mo xing	1
+职位程序化	zhi wei cheng xu hua	1
+职位等级	zhi wei deng ji	1
+职位群	zhi wei qun	1
+职位要素	zhi wei yao su	1
+职位设计	zhi wei she ji	1
+职位评价	zhi wei ping jia	1
+职位轮换	zhi wei lun huan	1
+职场灵性	zhi chang ling xing	1
+职涯中期危机阶段	zhi ya zhong qi wei ji jie duan	1
+职等描述系统	zhi deng miao shu xi tong	1
+职能层战略	zhi neng ceng zhan lve	1
+职能式职位分析法	zhi neng shi zhi wei fen xi fa	1
+职能战略	zhi neng zhan lve	1
+职能经理	zhi neng jing li	1
+职能部门战略	zhi neng bu men zhan lve	1
+联合仲裁条款	lian he zhong cai tiao kuan	1
+联合作业分析	lian he zuo ye fen xi	1
+联合分保	lian he fen bao	1
+联合操作程序图	lian he cao zuo cheng xu tu	1
+联合背书	lian he bei shu	1
+联合补货系统	lian he bu huo xi tong	1
+联合订货	lian he ding huo	1
+联合账户	lian he zhang hu	1
+联系与开发	lian xi yu kai fa	1
+联结管理	lian jie guan li	1
+股东权益与资产比率	gu dong quan yi yu zi chan bi lv	1
+股份交易并购	gu fen jiao yi bing gou	1
+股份信托证券	gu fen xin tuo zheng quan	1
+股份资本	gu fen zi ben	1
+股份赎回	gu fen shu hui	1
+股利宣布日	gu li xuan bu ri	1
+股利所得	gu li suo de	1
+股利收益率	gu li shou yi lv	1
+股利无关论	gu li wu guan lun	1
+股利率	gu li lv	1
+股利贴现模型	gu li tie xian mo xing	1
+股本溢价之谜	gu ben yi jia zhi mi	1
+股本衍生工具	gu ben yan sheng gong ju	1
+股权互换	gu quan hu huan	1
+股权再融资	gu quan zai rong zi	1
+股权凭证	gu quan ping zheng	1
+股权收益率	gu quan shou yi lv	1
+股权比例规定	gu quan bi li gui ding	1
+股权类金融产品	gu quan lei jin rong chan pin	1
+股票交易指数	gu piao jiao yi zhi shu	1
+股票交易税	gu piao jiao yi shui	1
+股票代理交易所	gu piao dai li jiao yi suo	1
+股票偿还盈余	gu piao chang huan ying yu	1
+股票内在价值法	gu piao nei zai jia zhi fa	1
+股票升值收益	gu piao sheng zhi shou yi	1
+股票升水	gu piao sheng shui	1
+股票发行溢价	gu piao fa xing yi jia	1
+股票回购协议	gu piao hui gou xie yi	1
+股票套利	gu piao tao li	1
+股票市场信用	gu piao shi chang xin yong	1
+股票市场泡沫	gu piao shi chang pao mo	1
+股票投资信托	gu piao tou zi xin tuo	1
+股票抵押贷款	gu piao di ya dai kuan	1
+股票指数套利	gu piao zhi shu tao li	1
+股票指数期货市场	gu piao zhi shu qi huo shi chang	1
+股票支票	gu piao zhi piao	1
+股票汇票	gu piao hui piao	1
+股票流通量	gu piao liu tong liang	1
+股票牌价	gu piao pai jia	1
+股票留置权	gu piao liu zhi quan	1
+股票贷款	gu piao dai kuan	1
+股票转让税	gu piao zhuan rang shui	1
+肮脏浮动	ang zang fu dong	1
+肯尼迪回合	ken ni di hui he	1
+背书债券	bei shu zhai quan	1
+背书票据	bei shu piao ju	1
+背对背信用证	bei dui bei xin yong zheng	1
+背对背贷款	bei dui bei dai kuan	1
+背景资料调查	bei jing zi liao diao cha	1
+能力工资	neng li gong zi	1
+能力工资制度	neng li gong zi zhi du	1
+能力需求计划	neng li xu qiu ji hua	1
+自主创新战略	zi zhu chuang xin zhan lve	1
+自偿性融资	zi chang xing rong zi	1
+自制股利政策	zi zhi gu li zheng ce	1
+自动仓储系统	zi dong cang chu xi tong	1
+自动停工	zi dong ting gong	1
+自动出口配额	zi dong chu kou pei e	1
+自动平衡分类账	zi dong ping heng fen lei zhang	1
+自动清偿性票据	zi dong qing chang xing piao ju	1
+自动清偿性融资	zi dong qing chang xing rong zi	1
+自动清偿性证券	zi dong qing chang xing zheng quan	1
+自动清偿性贷款	zi dong qing chang xing dai kuan	1
+自动清算	zi dong qing suan	1
+自动谈判系统	zi dong tan pan xi tong	1
+自动进口配额制	zi dong jin kou pei e zhi	1
+自动限制措施	zi dong xian zhi cuo shi	1
+自助福利计划	zi zhu fu li ji hua	1
+自回归条件异方差模型	zi hui gui tiao jian yi fang cha mo xing	1
+自回归条件持续期模型	zi hui gui tiao jian chi xu qi mo xing	1
+自尊需求	zi zun xu qiu	1
+自尊需要	zi zun xu yao	1
+自愿仲裁	zi yuan zhong cai	1
+自愿兑换	zi yuan dui huan	1
+自愿性标准	zi yuan xing biao zhun	1
+自愿离职展开模型	zi yuan li zhi zhan kai mo xing	1
+自愿连锁店	zi yuan lian suo dian	1
+自我图式	zi wo tu shi	1
+自我增强	zi wo zeng qiang	1
+自我实现需要	zi wo shi xian xu yao	1
+自我导向搜寻量表	zi wo dao xiang sou xun liang biao	1
+自我归因	zi wo gui yin	1
+自我揭露	zi wo jie lu	1
+自我知觉理论	zi wo zhi jue li lun	1
+自我管理团队	zi wo guan li tuan dui	1
+自我评估法	zi wo ping gu fa	1
+自我评核法	zi wo ping he fa	1
+自我调整性	zi wo tiao zheng xing	1
+自我领导	zi wo ling dao	1
+自然研究派	zi ran yan jiu pai	1
+自然科学体系	zi ran ke xue ti xi	1
+自由储备金	zi you chu bei jin	1
+自由兑换货币	zi you dui huan huo bi	1
+自由关税区	zi you guan shui qu	1
+自由浮动汇率制度	zi you fu dong hui lv zhi du	1
+自由港区	zi you gang qu	1
+自由货单	zi you huo dan	1
+自由货币政策	zi you huo bi zheng ce	1
+自筹资金项目	zi chou zi jin xiang mu	1
+自营银行	zi ying yin hang	1
+自行估税制	zi xing gu shui zhi	1
+自选式员工福利措施	zi xuan shi yuan gong fu li cuo shi	1
+自选式员工福利方案	zi xuan shi yuan gong fu li fang an	1
+自验成真的预言	zi yan cheng zhen de yu yan	1
+致残伤害	zhi can shang hai	1
+船边交货	chuan bian jiao huo	1
+船边交货提单	chuan bian jiao huo ti dan	1
+艾森克个性问卷	ai sen ke ge xing wen juan	1
+芝加哥交易所	zhi jia ge jiao yi suo	1
+苏黎世黄金总库	su li shi huang jin zong ku	1
+英国产业联合会	ying guo chan ye lian he hui	1
+英国商会联合会	ying guo shang hui lian he hui	1
+英联邦特惠税制	ying lian bang te hui shui zhi	1
+英镑公债	ying bang gong zhai	1
+英镑危机	ying bang wei ji	1
+英镑存款单	ying bang cun kuan dan	1
+英镑平价	ying bang ping jia	1
+英镑汇兑本位制	ying bang hui dui ben wei zhi	1
+英镑汇票	ying bang hui piao	1
+英镑远期价格	ying bang yuan qi jia ge	1
+英镑集团	ying bang ji tuan	1
+荷兰式拍卖招标	he lan shi pai mai zhao biao	1
+获得性偏差	huo de xing pian cha	1
+营业保险	ying ye bao xian	1
+营业推广	ying ye tui guang	1
+营业收益表	ying ye shou yi biao	1
+营运资金表	ying yun zi jin biao	1
+营销中介	ying xiao zhong jie	1
+营销信息系统	ying xiao xin xi xi tong	1
+营销审计	ying xiao shen ji	1
+营销情报	ying xiao qing bao	1
+营销控制	ying xiao kong zhi	1
+营销智能	ying xiao zhi neng	1
+营销组合策略	ying xiao zu he ce lve	1
+营销计量	ying xiao ji liang	1
+薪资佣金计划	xin zi yong jin ji hua	1
+薪资均衡指标	xin zi jun heng zhi biao	1
+薪资差别	xin zi cha bie	1
+薪资曲线	xin zi qu xian	1
+薪资等级	xin zi deng ji	1
+薪资职等重迭	xin zi zhi deng zhong die	1
+薪金持续方案	xin jin chi xu fang an	1
+虚值状态	xu zhi zhuang tai	1
+虚拟创新组织	xu ni chuang xin zu zhi	1
+虚拟商务	xu ni shang wu	1
+虚拟学习	xu ni xue xi	1
+虚拟技术创新联盟	xu ni ji shu chuang xin lian meng	1
+虚拟物料清单	xu ni wu liao qing dan	1
+虚拟研发联盟	xu ni yan fa lian meng	1
+虚拟组织	xu ni zu zhi	1
+蛇形浮动	she xing fu dong	1
+蛇行浮动	she xing fu dong	1
+蜂鸣营销	feng ming ying xiao	1
+蝶形套购	die xing tao gou	1
+融通票据	rong tong piao ju	1
+螺旋沟通模型	luo xuan gou tong mo xing	1
+蠕动钉住汇率	ru dong ding zhu hui lv	1
+行业吸引力	hang ye xi yin li	1
+行为事件访谈法	xing wei shi jian fang tan fa	1
+行为信念	xing wei xin nian	1
+行为塑造	xing wei su zao	1
+行为奖励计划	xing wei jiang li ji hua	1
+行为意向	xing wei yi xiang	1
+行为描述面试	xing wei miao shu mian shi	1
+行为模仿	xing wei mo fang	1
+行为组合理论	xing wei zu he li lun	1
+行为细分	xing wei xi fen	1
+行为职业生涯路径	xing wei zhi ye sheng ya lu jing	1
+行为观察量表	xing wei guan cha liang biao	1
+行为评价法	xing wei ping jia fa	1
+行为资产定价模型	xing wei zi chan ding jia mo xing	1
+行为退化	xing wei tui hua	1
+行为锚定法	xing wei mao ding fa	1
+行为面试	xing wei mian shi	1
+行动研究法	xing dong yan jiu fa	1
+行动者网络理论	xing dong zhe wang luo li lun	1
+行政管理专家	xing zheng guan li zhuan jia	1
+行政管理理论	xing zheng guan li li lun	1
+衍生类金融产品	yan sheng lei jin rong chan pin	1
+衍生需求	yan sheng xu qiu	1
+衡量模式	heng liang mo shi	1
+补偿关税	bu chang guan shui	1
+补偿性进口	bu chang xing jin kou	1
+补偿策略	bu chang ce lve	1
+补充服务	bu chong fu wu	1
+补充要素	bu chong yao su	1
+补救维护	bu jiu wei hu	1
+补救调动	bu jiu diao dong	1
+补缺市场	bu que shi chang	1
+补货周期	bu huo zhou qi	1
+表层掩饰	biao ceng yan shi	1
+被保险的债券	bei bao xian de zhai quan	1
+被兼并方	bei jian bing fang	1
+被动受托人	bei dong shou tuo ren	1
+被动型客户驱动质量	bei dong xing ke hu qu dong zhi liang	1
+被动数据分析	bei dong shu ju fen xi	1
+被动贸易	bei dong mao yi	1
+被担保贷款	bei dan bao dai kuan	1
+被担保银行	bei dan bao yin hang	1
+被指导人	bei zhi dao ren	1
+被操纵市场	bei cao zong shi chang	1
+被盘购方	bei pan gou fang	1
+装卸证明书	zhuang xie zheng ming shu	1
+装货费	zhuang huo fei	1
+装配订单	zhuang pei ding dan	1
+西德马克	xi de ma ke	1
+西格玛水平	xi ge ma shui ping	1
+西非关税同盟	xi fei guan shui tong meng	1
+西非货币联盟	xi fei huo bi lian meng	1
+要素价格均等化	yao su jia ge jun deng hua	1
+要素所得贸易条件	yao su suo de mao yi tiao jian	1
+要素比例	yao su bi li	1
+要素资产组合	yao su zi chan zu he	1
+要素资本比率	yao su zi ben bi lv	1
+见习计划	jian xi ji hua	1
+见票即付支票	jian piao ji fu zhi piao	1
+见票即付汇票	jian piao ji fu hui piao	1
+见票即付票据	jian piao ji fu piao ju	1
+规定信息源	gui ding xin xi yuan	1
+规格上限	gui ge shang xian	1
+规格下限	gui ge xia xian	1
+规模恰当	gui mo qia dang	1
+规范信念	gui fan xin nian	1
+规范性决策理论	gui fan xing jue ce li lun	1
+规范性承诺	gui fan xing cheng nuo	1
+规范性模型	gui fan xing mo xing	1
+规范性模式	gui fan xing mo shi	1
+规范性理论	gui fan xing li lun	1
+规范性要素	gui fan xing yao su	1
+视听教学法	shi ting jiao xue fa	1
+角色行为观点	jue se xing wei guan dian	1
+解耦库存	jie ou ku cun	1
+解释与预测型理论	jie shi yu yu ce xing li lun	1
+解释型理论	jie shi xing li lun	1
+解释机制	jie shi ji zhi	1
+解释潜力	jie shi qian li	1
+触发价格	chu fa jia ge	1
+计件值	ji jian zhi	1
+计划优先权	ji hua you xian quan	1
+计划停工期	ji hua ting gong qi	1
+计划到货量	ji hua dao huo liang	1
+计划发出订货量	ji hua fa chu ding huo liang	1
+计划型变革	ji hua xing bian ge	1
+计划性冲突	ji hua xing chong tu	1
+计划行为理论	ji hua xing wei li lun	1
+计划订单	ji hua ding dan	1
+计划负荷	ji hua fu he	1
+计数值控制图	ji shu zhi kong zhi tu	1
+计数抽样	ji shu chou yang	1
+计数检验	ji shu jian yan	1
+计时制	ji shi zhi	1
+计时工作	ji shi gong zuo	1
+计点值	ji dian zhi	1
+计算机编目	ji suan ji bian mu	1
+计算机编目系统	ji suan ji bian mu xi tong	1
+计算机自我效能	ji suan ji zi wo xiao neng	1
+计算机辅助培训	ji suan ji fu zhu pei xun	1
+计算机辅助设计系统	ji suan ji fu zhu she ji xi tong	1
+计算机集成制造系统	ji suan ji ji cheng zhi zao xi tong	1
+计算金融学	ji suan jin rong xue	1
+计量值	ji liang zhi	1
+计量值控制图	ji liang zhi kong zhi tu	1
+计量抽样	ji liang chou yang	1
+计量检验	ji liang jian yan	1
+计量特性	ji liang te xing	1
+计量确认	ji liang que ren	1
+计量职能	ji liang zhi neng	1
+订单切入点	ding dan qie ru dian	1
+订单发出	ding dan fa chu	1
+订单控制	ding dan kong zhi	1
+订单确认书	ding dan que ren shu	1
+订单资格要素	ding dan zi ge yao su	1
+订单赢得要素	ding dan ying de yao su	1
+订单输入	ding dan shu ru	1
+订单间隔期	ding dan jian ge qi	1
+订单驱动	ding dan qu dong	1
+订单驱动式生产	ding dan qu dong shi sheng chan	1
+订货型生产	ding huo xing sheng chan	1
+订货点系统	ding huo dian xi tong	1
+订货策略	ding huo ce lve	1
+订货费用	ding huo fei yong	1
+认知制度	ren zhi zhi du	1
+认知失调理论	ren zhi shi tiao li lun	1
+认知成分	ren zhi cheng fen	1
+认知捷径	ren zhi jie jing	1
+认知测验	ren zhi ce yan	1
+认知能力测验	ren zhi neng li ce yan	1
+认知要素	ren zhi yao su	1
+认知评价理论	ren zhi ping jia li lun	1
+认知过程模型	ren zhi guo cheng mo xing	1
+认知适配理论	ren zhi shi pei li lun	1
+认缴份额	ren jiao fen e	1
+认证撤销	ren zheng che xiao	1
+认证机构认可	ren zheng ji gou ren ke	1
+认证注销	ren zheng zhu xiao	1
+认购政府债券	ren gou zheng fu zhai quan	1
+议价成本	yi jia cheng ben	1
+议定黄金价格	yi ding huang jin jia ge	1
+记名付款	ji ming fu kuan	1
+记名债券	ji ming zhai quan	1
+记名提单	ji ming ti dan	1
+记名票据	ji ming piao ju	1
+记名背书	ji ming bei shu	1
+记名证券	ji ming zheng quan	1
+记录入	ji lu ru	1
+记数信用证	ji shu xin yong zheng	1
+记数点	ji shu dian	1
+记账易货贸易	ji zhang yi huo mao yi	1
+记账货币	ji zhang huo bi	1
+许可证费用	xu ke zheng fei yong	1
+设备主导排程	she bei zhu dao pai cheng	1
+设备停歇时间	she bei ting xie shi jian	1
+设备分配	she bei fen pei	1
+设备综合工程学	she bei zong he gong cheng xue	1
+设计与行动型理论	she ji yu xing dong xing li lun	1
+设计变更通知	she ji bian geng tong zhi	1
+证书暂停	zheng shu zan ting	1
+证券交易所交易	zheng quan jiao yi suo jiao yi	1
+证券交易所报价单	zheng quan jiao yi suo bao jia dan	1
+证券交易所每日牌价	zheng quan jiao yi suo mei ri pai jia	1
+证券交易所牌价	zheng quan jiao yi suo pai jia	1
+证券交易所补偿基金	zheng quan jiao yi suo bu chang ji jin	1
+证券交易清算公司	zheng quan jiao yi qing suan gong si	1
+证券信用交易	zheng quan xin yong jiao yi	1
+证券发行上市保荐制	zheng quan fa xing shang shi bao jian zhi	1
+证券发行审批制	zheng quan fa xing shen pi zhi	1
+证券发行核准制	zheng quan fa xing he zhun zhi	1
+证券市场指数	zheng quan shi chang zhi shu	1
+证券投资选择理论	zheng quan tou zi xuan ze li lun	1
+证券投资风险	zheng quan tou zi feng xian	1
+证券指数基金	zheng quan zhi shu ji jin	1
+证券清算	zheng quan qing suan	1
+证券特征线	zheng quan te zheng xian	1
+评估比率	ping gu bi lv	1
+词典式策略	ci dian shi ce lve	1
+试产订单	shi chan ding dan	1
+试验中技术	shi yan zhong ji shu	1
+试验工厂	shi yan gong chang	1
+询价函件	xun jia han jian	1
+详式提单	xiang shi ti dan	1
+误差因素	wu cha yin su	1
+误解相依	wu jie xiang yi	1
+误解需求	wu jie xu qiu	1
+诱发投资	you fa tou zi	1
+课堂训练	ke tang xun lian	1
+课税公平	ke shui gong ping	1
+课税标准	ke shui biao zhun	1
+调整与定锚	tiao zheng yu ding mao	1
+调整准备时间	tiao zheng zhun bei shi jian	1
+调整因素	tiao zheng yin su	1
+调整型抽样	tiao zheng xing chou yang	1
+调查回馈	diao cha hui kui	1
+调适变革	tiao shi bian ge	1
+调适性结构化理论	tiao shi xing jie gou hua li lun	1
+谈判支持系统	tan pan zhi chi xi tong	1
+豁免员工	huo mian yuan gong	1
+负债管理理论	fu zhai guan li li lun	1
+负利息	fu li xi	1
+负增强	fu zeng qiang	1
+负性情感	fu xing qing gan	1
+负投资	fu tou zi	1
+负荷图	fu he tu	1
+负荷报告	fu he bao gao	1
+财务会计概念公报	cai wu kuai ji gai nian gong bao	1
+财务状况变动表	cai wu zhuang kuang bian dong biao	1
+财政关税	cai zheng guan shui	1
+责任型营销	ze ren xing ying xiao	1
+责任扩散	ze ren kuo san	1
+责任限制条款	ze ren xian zhi tiao kuan	1
+账外资产	zhang wai zi chan	1
+账面库存	zhang mian ku cun	1
+货到付款价格	huo dao fu kuan jia ge	1
+货到付款手续费	huo dao fu kuan shou xu fei	1
+货到付款证	huo dao fu kuan zheng	1
+货到付款账单	huo dao fu kuan zhang dan	1
+货到付款销售	huo dao fu kuan xiao shou	1
+货币互惠信贷网	huo bi hu hui xin dai wang	1
+货币传导机制	huo bi chuan dao ji zhi	1
+货币债券通货债券	huo bi zhai quan tong huo zhai quan	1
+货币债务	huo bi zhai wu	1
+货币准备金	huo bi zhun bei jin	1
+货币协定	huo bi xie ding	1
+货币套利	huo bi tao li	1
+货币存量	huo bi cun liang	1
+货币市场共同基金	huo bi shi chang gong tong ji jin	1
+货币市场操作	huo bi shi chang cao zuo	1
+货币平价	huo bi ping jia	1
+货币幻觉	huo bi huan jue	1
+货币批发市场	huo bi pi fa shi chang	1
+货币投机	huo bi tou ji	1
+货币期权	huo bi qi quan	1
+货币本位制	huo bi ben wei zhi	1
+货币补偿额	huo bi bu chang e	1
+货币金融危机	huo bi jin rong wei ji	1
+货币集团	huo bi ji tuan	1
+货币面纱	huo bi mian sha	1
+货架份额	huo jia fen e	1
+货物到达	huo wu dao da	1
+质化法	zhi hua fa	1
+质量关键树	zhi liang guan jian shu	1
+质量关键点	zhi liang guan jian dian	1
+质量功能展开	zhi liang gong neng zhan kai	1
+质量型企业	zhi liang xing qi ye	1
+质量屋	zhi liang wu	1
+质量成本特性曲线	zhi liang cheng ben te xing qu xian	1
+质量损失函数	zhi liang sun shi han shu	1
+质量波动	zhi liang bo dong	1
+质量环	zhi liang huan	1
+质量策划	zhi liang ce hua	1
+质量管理基本原则	zhi liang guan li ji ben yuan ze	1
+质量维度	zhi liang wei du	1
+质量职能	zhi liang zhi neng	1
+质量认证标志	zhi liang ren zheng biao zhi	1
+购买力平价理论	gou mai li ping jia li lun	1
+购买外汇申请书	gou mai wai hui shen qing shu	1
+购买期货	gou mai qi huo	1
+购买要约	gou mai yao yue	1
+购后行为	gou hou xing wei	1
+购并递盘	gou bing di pan	1
+购物代理	gou wu dai li	1
+购置能力	gou zhi neng li	1
+购货佣金	gou huo yong jin	1
+购货确认书	gou huo que ren shu	1
+贴现市场	tie xian shi chang	1
+贴现点	tie xian dian	1
+贴现窗口	tie xian chuang kou	1
+贴现经纪人	tie xian jing ji ren	1
+贴现贷款	tie xian dai kuan	1
+贴现费用	tie xian fei yong	1
+贴现额度	tie xian e du	1
+贷款息差	dai kuan xi cha	1
+贷款本金偿还额	dai kuan ben jin chang huan e	1
+贷款限制条件	dai kuan xian zhi tiao jian	1
+贷款限制规则	dai kuan xian zhi gui ze	1
+贸易优先权	mao yi you xian quan	1
+贸易促销	mao yi cu xiao	1
+贸易值指数	mao yi zhi zhi shu	1
+贸易净差额	mao yi jing cha e	1
+贸易协定书	mao yi xie ding shu	1
+贸易同盟	mao yi tong meng	1
+贸易开拓效果	mao yi kai tuo xiao guo	1
+贸易总收益	mao yi zong shou yi	1
+贸易扩展效果	mao yi kuo zhan xiao guo	1
+贸易数量配额	mao yi shu liang pei e	1
+贸易数量限额	mao yi shu liang xian e	1
+贸易条件指数	mao yi tiao jian zhi shu	1
+贸易歧视	mao yi qi shi	1
+贸易补贴	mao yi bu tie	1
+贸易货币	mao yi huo bi	1
+贸易转移效果	mao yi zhuan yi xiao guo	1
+费率差别区别对待	fei lv cha bie qu bie dui dai	1
+资产专用性	zi chan zhuan yong xing	1
+资产定价理论	zi chan ding jia li lun	1
+资产管理理论	zi chan guan li li lun	1
+资产组合保险	zi chan zu he bao xian	1
+资产组合管理	zi chan zu he guan li	1
+资产负债表外融资	zi chan fu zhai biao wai rong zi	1
+资产质量监管	zi chan zhi liang jian guan	1
+资历工资	zi li gong zi	1
+资历组表	zi li zu biao	1
+资料性要素	zi liao xing yao su	1
+资本偿还准备基金	zi ben chang huan zhun bei ji jin	1
+资本净值	zi ben jing zhi	1
+资本净值表	zi ben jing zhi biao	1
+资本化收益法	zi ben hua shou yi fa	1
+资本密集型商品	zi ben mi ji xing shang pin	1
+资本密集型技术	zi ben mi ji xing ji shu	1
+资本密集型经济	zi ben mi ji xing jing ji	1
+资本市场工具	zi ben shi chang gong ju	1
+资本市场线	zi ben shi chang xian	1
+资本所得比率	zi ben suo de bi lv	1
+资本损益	zi ben sun yi	1
+资本收益净额	zi ben shou yi jing e	1
+资本明细表	zi ben ming xi biao	1
+资本税	zi ben shui	1
+资本结构决策	zi ben jie gou jue ce	1
+资本结构权重	zi ben jie gou quan zhong	1
+资本自由化	zi ben zi you hua	1
+资本融通	zi ben rong tong	1
+资本负债比率	zi ben fu zhai bi lv	1
+资本输入	zi ben shu ru	1
+资本输出净额	zi ben shu chu jing e	1
+资本边际生产率	zi ben bian ji sheng chan lv	1
+资本配置决策	zi ben pei zhi jue ce	1
+资本项目收支差额	zi ben xiang mu shou zhi cha e	1
+资源依赖理论	zi yuan yi lai li lun	1
+资源协助状态	zi yuan xie zhu zhuang tai	1
+资源受限排程	zi yuan shou xian pai cheng	1
+资源密集型技术	zi yuan mi ji xing ji shu	1
+资源描述框架	zi yuan miao shu kuang jia	1
+资源活化	zi yuan huo hua	1
+资源相似性	zi yuan xiang si xing	1
+资源负荷表	zi yuan fu he biao	1
+资源需求计划	zi yuan xu qiu ji hua	1
+资金运用表	zi jin yun yong biao	1
+赊账交易	she zhang jiao yi	1
+赊账支付	she zhang zhi fu	1
+赌徒谬误	du tu miu wu	1
+赔偿条约	pei chang tiao yue	1
+赢者诅咒假说	ying zhe zu zhou jia shuo	1
+起源场	qi yuan chang	1
+超实时模拟	chao shi shi mo ni	1
+超文本检索	chao wen ben jian suo	1
+超时成本	chao shi cheng ben	1
+超级商店	chao ji shang dian	1
+超级股利	chao ji gu li	1
+超级股票	chao ji gu piao	1
+超额储备金	chao e chu bei jin	1
+超额利差	chao e li cha	1
+超额担保	chao e dan bao	1
+趋中误差	qu zhong wu cha	1
+跟单光票	gen dan guang piao	1
+跟单托收	gen dan tuo shou	1
+跟单汇兑	gen dan hui dui	1
+跟单汇票	gen dan hui piao	1
+跨团体冲突解决	kua tuan ti chong tu jie jue	1
+跨国中央银行制度	kua guo zhong yang yin hang zhi du	1
+跨国人力资源系统	kua guo ren li zi yuan xi tong	1
+跨国组织	kua guo zu zhi	1
+跨国联合制	kua guo lian he zhi	1
+跨市套利	kua shi tao li	1
+跨文化冲突	kua wen hua chong tu	1
+跨文化培训	kua wen hua pei xun	1
+跨文化差异	kua wen hua cha yi	1
+跨文化意识	kua wen hua yi shi	1
+跨文化组织行为	kua wen hua zu zhi xing wei	1
+跨水平研究	kua shui ping yan jiu	1
+跨组织系统	kua zu zhi xi tong	1
+跨群体冲突解决	kua qun ti chong tu jie jue	1
+跨语言信息检索	kua yu yan xin xi jian suo	1
+路径依赖型期权	lu jing yi lai xing qi quan	1
+路线变更柔性	lu xian bian geng rou xing	1
+身体辅助动作	shen ti fu zhu dong zuo	1
+车厢内交货价格	che xiang nei jiao huo jia ge	1
+转分保合同	zhuan fen bao he tong	1
+转变型领导	zhuan bian xing ling dao	1
+转口信用证	zhuan kou xin yong zheng	1
+转口海关手续	zhuan kou hai guan shou xu	1
+转口税	zhuan kou shui	1
+转售合同	zhuan shou he tong	1
+转开信用证	zhuan kai xin yong zheng	1
+转手贸易	zhuan shou mao yi	1
+转承履约	zhuan cheng lv yue	1
+转换因子	zhuan huan yin zi	1
+转换期权	zhuan huan qi quan	1
+转换树	zhuan huan shu	1
+转换溢价	zhuan huan yi jia	1
+转移账户	zhuan yi zhang hu	1
+转移贸易关税	zhuan yi mao yi guan shui	1
+转税制	zhuan shui zhi	1
+转让契据	zhuan rang qi ju	1
+转让扩散模式	zhuan rang kuo san mo shi	1
+转让汇票	zhuan rang hui piao	1
+转运批量	zhuan yun pi liang	1
+转运许可证	zhuan yun xu ke zheng	1
+转递银行	zhuan di yin hang	1
+轮岗培训	lun gang pei xun	1
+轮状沟通	lun zhuang gou tong	1
+轮班调动	lun ban diao dong	1
+软债权结构	ruan zhai quan jie gou	1
+软贷款	ruan dai kuan	1
+较低层次需求	jiao di ceng ci xu qiu	1
+辅助加工时间	fu zhu jia gong shi jian	1
+输入设计	shu ru she ji	1
+输出倾销	shu chu qing xiao	1
+辛迪加协议	xin di jia xie yi	1
+辛迪加贷款	xin di jia dai kuan	1
+辩证探询法	bian zheng tan xun fa	1
+边境交货价	bian jing jiao huo jia	1
+边境税	bian jing shui	1
+边际储蓄倾向	bian ji chu xu qing xiang	1
+边际出口倾向	bian ji chu kou qing xiang	1
+边际投资倾向	bian ji tou zi qing xiang	1
+边际进口倾向	bian ji jin kou qing xiang	1
+过剩库存	guo sheng ku cun	1
+过境加工贸易	guo jing jia gong mao yi	1
+过境税	guo jing shui	1
+过期应收票据	guo qi ying shou piao ju	1
+过期提单	guo qi ti dan	1
+过期支票	guo qi zhi piao	1
+过期汇票	guo qi hui piao	1
+过期票据	guo qi piao ju	1
+过期订单	guo qi ding dan	1
+过程决策程序图	guo cheng jue ce cheng xu tu	1
+过程分布	guo cheng fen bu	1
+过程型组织	guo cheng xing zu zhi	1
+过程平均不合格率	guo cheng ping jun bu he ge lv	1
+过程柔性	guo cheng rou xing	1
+过程能力指数	guo cheng neng li zhi shu	1
+过程西格玛	guo cheng xi ge ma	1
+过量生产浪费	guo liang sheng chan lang fei	1
+运作策略	yun zuo ce lve	1
+运动神经能力测试	yun dong shen jing neng li ce shi	1
+运行绩效	yun xing ji xiao	1
+运输浪费	yun shu lang fei	1
+返回测试	fan hui ce shi	1
+还款保证	huan kuan bao zheng	1
+进入威胁	jin ru wei xie	1
+进关栈报单	jin guan zhan bao dan	1
+进出口价格弹性	jin chu kou jia ge tan xing	1
+进出口单位价格指数	jin chu kou dan wei jia ge zhi shu	1
+进出口商品分类统计表	jin chu kou shang pin fen lei tong ji biao	1
+进出口弹性	jin chu kou tan xing	1
+进出口指数	jin chu kou zhi shu	1
+进出口联合代办处	jin chu kou lian he dai ban chu	1
+进出口贸易量指数	jin chu kou mao yi liang zhi shu	1
+进出口贸易额指数	jin chu kou mao yi e zhi shu	1
+进口代理商	jin kou dai li shang	1
+进口优先权	jin kou you xian quan	1
+进口佣金	jin kou yong jin	1
+进口保证金	jin kou bao zheng jin	1
+进口信用证	jin kou xin yong zheng	1
+进口倾向	jin kou qing xiang	1
+进口停止	jin kou ting zhi	1
+进口发票	jin kou fa piao	1
+进口商行	jin kou shang hang	1
+进口垄断	jin kou long duan	1
+进口壁垒	jin kou bi lei	1
+进口外汇	jin kou wai hui	1
+进口手续费	jin kou shou xu fei	1
+进口报单	jin kou bao dan	1
+进口押金	jin kou ya jin	1
+进口提单	jin kou ti dan	1
+进口收入弹性	jin kou shou ru tan xing	1
+进口替代政策	jin kou ti dai zheng ce	1
+进口最低限价制	jin kou zui di xian jia zhi	1
+进口检验	jin kou jian yan	1
+进口汇票	jin kou hui piao	1
+进口申报单	jin kou shen bao dan	1
+进口程序	jin kou cheng xu	1
+进口税减免	jin kou shui jian mian	1
+进口管制	jin kou guan zhi	1
+进口经纪人	jin kou jing ji ren	1
+进口结汇	jin kou jie hui	1
+进口自由化	jin kou zi you hua	1
+进口补贴	jin kou bu tie	1
+进口许可证制	jin kou xu ke zheng zhi	1
+进口货单	jin kou huo dan	1
+进口资金融通	jin kou zi jin rong tong	1
+进口跟单汇票	jin kou gen dan hui piao	1
+进口远期汇票	jin kou yuan qi hui piao	1
+进口配额制	jin kou pei e zhi	1
+进口附加税	jin kou fu jia shui	1
+进口限额	jin kou xian e	1
+进口需求弹性	jin kou xu qiu tan xing	1
+进向存货点	jin xiang cun huo dian	1
+进谏行为	jin jian xing wei	1
+进货分销	jin huo fen xiao	1
+远期交货	yuan qi jiao huo	1
+远期付款	yuan qi fu kuan	1
+远期付款交单	yuan qi fu kuan jiao dan	1
+远期信贷	yuan qi xin dai	1
+远期利率	yuan qi li lv	1
+远期利率协议	yuan qi li lv xie yi	1
+远期升水	yuan qi sheng shui	1
+远期外汇市场	yuan qi wai hui shi chang	1
+远期外汇操作	yuan qi wai hui cao zuo	1
+远期套利	yuan qi tao li	1
+远期套头交易	yuan qi tao tou jiao yi	1
+远期报价	yuan qi bao jia	1
+远期汇兑	yuan qi hui dui	1
+远期汇兑合约	yuan qi hui dui he yue	1
+远期汇票	yuan qi hui piao	1
+远期汇票买入价	yuan qi hui piao mai ru jia	1
+远期汇票价	yuan qi hui piao jia	1
+远期生效期权	yuan qi sheng xiao qi quan	1
+远期票据	yuan qi piao ju	1
+远期购买	yuan qi gou mai	1
+违约溢价	wei yue yi jia	1
+违背协议	wei bei xie yi	1
+连续型生产	lian xu xing sheng chan	1
+连续复利	lian xu fu li	1
+连续性强化	lian xu xing qiang hua	1
+连续测时法	lian xu ce shi fa	1
+连续补货	lian xu bu huo	1
+连锁银行制度	lian suo yin hang zhi du	1
+迷你电子计算器	mi ni dian zi ji suan qi	1
+追加信贷	zhui jia xin dai	1
+追加关税税率表	zhui jia guan shui shui lv biao	1
+追加投入	zhui jia tou ru	1
+追加投标	zhui jia tou biao	1
+追加融资	zhui jia rong zi	1
+追踪证券组合	zhui zong zheng quan zu he	1
+退关货物	tui guan huo wu	1
+退出壁垒	tui chu bi lei	1
+退票通知单	tui piao tong zhi dan	1
+适应性决策	shi ying xing jue ce	1
+适应性绩效	shi ying xing ji xiao	1
+适应性营销组合	shi ying xing ying xiao zu he	1
+适销证券	shi xiao zheng quan	1
+逆向倾销	ni xiang qing xiao	1
+逆向分销	ni xiang fen xiao	1
+逆向发明法	ni xiang fa ming fa	1
+逆向拆分	ni xiang chai fen	1
+逆向排程	ni xiang pai cheng	1
+逆向竞拍	ni xiang jing pai	1
+逆向营销	ni xiang ying xiao	1
+选址因素评分法	xuan zhi yin su ping fen fa	1
+选址策略	xuan zhi ce lve	1
+选拔决策	xuan ba jue ce	1
+选择性信用控制	xuan ze xing xin yong kong zhi	1
+选择性聘用	xuan ze xing pin yong	1
+选择性配额	xuan ze xing pei e	1
+选择提单	xuan ze ti dan	1
+选港费	xuan gang fei	1
+透视分析	tou shi fen xi	1
+逐批检验	zhu pi jian yan	1
+逐批订货	zhu pi ding huo	1
+逐日盯市	zhu ri ding shi	1
+逐步淘汰策略	zhu bu tao tai ce lve	1
+递延债券	di yan zhai quan	1
+递延期限	di yan qi xian	1
+途中报关进口	tu zhong bao guan jin kou	1
+通商友好条约	tong shang you hao tiao yue	1
+通用职位分析法	tong yong zhi wei fen xi fa	1
+通知型广告	tong zhi xing guang gao	1
+通知放款	tong zhi fang kuan	1
+通货稳定	tong huo wen ding	1
+通货膨胀的对冲工具	tong huo peng zhang de dui chong gong ju	1
+通货膨胀输入	tong huo peng zhang shu ru	1
+通路安排模式	tong lu an pai mo shi	1
+通路目标理论	tong lu mu biao li lun	1
+通过投标发盘	tong guo tou biao fa pan	1
+通过投标的销售发盘	tong guo tou biao di xiao shou fa pan	1
+速度评定	su du ping ding	1
+道义劝告	dao yi quan gao	1
+道琼斯股价指数	dao qiong si gu jia zhi shu	1
+邮购信贷	you gou xin dai	1
+邮递拍卖	you di pai mai	1
+部分储备银行制度	bu fen chu bei yin hang zhi du	1
+部分市场战略	bu fen shi chang zhan lve	1
+部分承兑	bu fen cheng dui	1
+部分结清	bu fen jie qing	1
+部门创新体系	bu men chuang xin ti xi	1
+部门审计	bu men shen ji	1
+都柏林核心集	du bo lin he xin ji	1
+配置性资源	pei zhi xing zi yuan	1
+配送库存	pei song ku cun	1
+配送需求计划	pei song xu qiu ji hua	1
+采购价格波动	cai gou jia ge bo dong	1
+采购计量单位	cai gou ji liang dan wei	1
+里昂惕夫悖论	li ang ti fu bei lun	1
+重复发盘	chong fu fa pan	1
+重复性生产	chong fu xing sheng chan	1
+重心法	zhong xin fa	1
+重新估价盈余	chong xin gu jia ying yu	1
+重新发盘	chong xin fa pan	1
+重新定位型新产品	chong xin ding wei xing xin chan pin	1
+重新就业安置	chong xin jiu ye an zhi	1
+重新生成系统	chong xin sheng cheng xi tong	1
+重置价值	chong zhi jia zhi	1
+重置成本法	chong zhi cheng ben fa	1
+重要商品交易	zhong yao shang pin jiao yi	1
+重要性抽样技术	zhong yao xing chou yang ji shu	1
+重量级团队	zhong liang ji tuan dui	1
+量力而行法	liang li er xing fa	1
+量化法	liang hua fa	1
+金块本位制	jin kuai ben wei zhi	1
+金属本位制	jin shu ben wei zhi	1
+金属货币制度	jin shu huo bi zhi du	1
+金融中介机构理论	jin rong zhong jie ji gou li lun	1
+金融传染	jin rong chuan ran	1
+金融信托投资公司	jin rong xin tuo tou zi gong si	1
+金融压制	jin rong ya zhi	1
+金融安全网	jin rong an quan wang	1
+金融市场自由化	jin rong shi chang zi you hua	1
+金融性资本净流出	jin rong xing zi ben jing liu chu	1
+金融数量控制	jin rong shu liang kong zhi	1
+金融数量管制	jin rong shu liang guan zhi	1
+金融期权市场	jin rong qi quan shi chang	1
+金融期货合约	jin rong qi huo he yue	1
+金融深化理论	jin rong shen hua li lun	1
+金融票据市场	jin rong piao ju shi chang	1
+金融计量经济学	jin rong ji liang jing ji xue	1
+金融货币危机	jin rong huo bi wei ji	1
+金融超级市场	jin rong chao ji shi chang	1
+金融领域的博弈论	jin rong ling yu de bo yi lun	1
+金银复本位制	jin yin fu ben wei zhi	1
+金银混合本位制	jin yin hun he ben wei zhi	1
+金铸币本位制	jin zhu bi ben wei zhi	1
+鉴定成本	jian ding cheng ben	1
+钉住价格	ding zhu jia ge	1
+钉住汇率	ding zhu hui lv	1
+钉住汇率制度	ding zhu hui lv zhi du	1
+钻石模型	zuan shi mo xing	1
+铁路旁交货价	tie lu pang jiao huo jia	1
+银团信贷	yin tuan xin dai	1
+银块市场	yin kuai shi chang	1
+银块本位制	yin kuai ben wei zhi	1
+银行信用证	yin hang xin yong zheng	1
+银行光票	yin hang guang piao	1
+银行即期汇票	yin hang ji qi hui piao	1
+银行同业外汇交易	yin hang tong ye wai hui jiao yi	1
+银行同业市场	yin hang tong ye shi chang	1
+银行同业拆借	yin hang tong ye chai jie	1
+银行同业拆放贷款	yin hang tong ye chai fang dai kuan	1
+银行批发业务	yin hang pi fa ye wu	1
+银行承兑票据	yin hang cheng dui piao ju	1
+银行担保书	yin hang dan bao shu	1
+银行控股公司	yin hang kong gu gong si	1
+银行融通	yin hang rong tong	1
+银行负债业务	yin hang fu zhai ye wu	1
+银行资产业务	yin hang zi chan ye wu	1
+铸币平价	zhu bi ping jia	1
+销售定额	xiao shou ding e	1
+销售导向	xiao shou dao xiang	1
+销售融资公司	xiao shou rong zi gong si	1
+销售融资机构	xiao shou rong zi ji gou	1
+销售要约	xiao shou yao yue	1
+销售辛迪加	xiao shou xin di jia	1
+销售队伍管理	xiao shou dui wu guan li	1
+销货账户	xiao huo zhang hu	1
+锁定效应	suo ding xiao ying	1
+锚定偏差	mao ding pian cha	1
+锦标赛理论	jin biao sai li lun	1
+长期信托	chang qi xin tuo	1
+长期债券收益	chang qi zhai quan shou yi	1
+长期导向	chang qi dao xiang	1
+长期汇票	chang qi hui piao	1
+长期融资	chang qi rong zi	1
+闭口保险单	bi kou bao xian dan	1
+闭环物料需求计划系统	bi huan wu liao xu qiu ji hua xi tong	1
+问卷调查研究	wen juan diao cha yan jiu	1
+问题识别	wen ti shi bie	1
+闲置库存	xian zhi ku cun	1
+间接买卖	jian jie mai mai	1
+间接劳动标准	jian jie lao dong biao zhun	1
+间接发行	jian jie fa xing	1
+间接套利	jian jie tao li	1
+间接平价	jian jie ping jia	1
+间接应用国际标准	jian jie ying yong guo ji biao zhun	1
+间接征税	jian jie zheng shui	1
+间接抵押贷款	jian jie di ya dai kuan	1
+间接时间研究	jian jie shi jian yan jiu	1
+间接汇价	jian jie hui jia	1
+间接汇兑	jian jie hui dui	1
+间接汇率	jian jie hui lv	1
+间接汇票	jian jie hui piao	1
+间接薪酬	jian jie xin chou	1
+间接财务报酬	jian jie cai wu bao chou	1
+间接贸易	jian jie mao yi	1
+间接进口	jian jie jin kou	1
+间接进口附加关税	jian jie jin kou fu jia guan shui	1
+间断均衡模型	jian duan jun heng mo xing	1
+间断测量	jian duan ce liang	1
+间歇性增强	jian xie xing zeng qiang	1
+间歇性强化	jian xie xing qiang hua	1
+防御型推理	fang yu xing tui li	1
+阶段理论	jie duan li lun	1
+阻塞作业	zu se zuo ye	1
+阻碍型压力源	zu ai xing ya li yuan	1
+阿姆斯特丹股票交易所	a mu si te dan gu piao jiao yi suo	1
+阿特金森成就动机理论	a te jin sen cheng jiu dong ji li lun	1
+阿罗证券	a luo zheng quan	1
+附加价值定价	fu jia jia zhi ding jia	1
+附加股息	fu jia gu xi	1
+附属产品定价	fu shu chan pin ding jia	1
+附属出口公司	fu shu chu kou gong si	1
+附息票据	fu xi piao ju	1
+附条件交付契约	fu tiao jian jiao fu qi yue	1
+附条件债券	fu tiao jian zhai quan	1
+附条件发盘	fu tiao jian fa pan	1
+附条件承兑票据	fu tiao jian cheng dui piao ju	1
+附条件最惠国待遇	fu tiao jian zui hui guo dai yu	1
+附条件背书	fu tiao jian bei shu	1
+附条件销售	fu tiao jian xiao shou	1
+附条款信用证	fu tiao kuan xin yong zheng	1
+附条款提货单	fu tiao kuan ti huo dan	1
+附条款票据	fu tiao kuan piao ju	1
+附样报盘	fu yang bao pan	1
+陆上检疫	lu shang jian yi	1
+陆上贸易	lu shang mao yi	1
+降低成本型新产品	jiang di cheng ben xing xin chan pin	1
+限价止损	xian jia zhi sun	1
+限制信用证	xian zhi xin yong zheng	1
+限制型股票计划	xian zhi xing gu piao ji hua	1
+限制性信贷政策	xian zhi xing xin dai zheng ce	1
+限制性关税	xian zhi xing guan shui	1
+限制性投标	xian zhi xing tou biao	1
+限制性背书	xian zhi xing bei shu	1
+限制性许可证	xian zhi xing xu ke zheng	1
+限制性贷款	xian zhi xing dai kuan	1
+限制股	xian zhi gu	1
+限制议付信用证	xian zhi yi fu xin yong zheng	1
+限制进口商品货单	xian zhi jin kou shang pin huo dan	1
+限定订货单	xian ding ding huo dan	1
+限额出口	xian e chu kou	1
+限额基金	xian e ji jin	1
+限额抵押	xian e di ya	1
+限额支票	xian e zhi piao	1
+随机波动率模型	sui ji bo dong lv mo xing	1
+隐含期权	yin han qi quan	1
+隐性创新效益	yin xing chuang xin xiao yi	1
+隐性就业	yin xing jiu ye	1
+隐性知识管理	yin xing zhi shi guan li	1
+隐蔽倾销	yin bi qing xiao	1
+隐蔽税	yin bi shui	1
+隐藏性管理成本	yin cang xing guan li cheng ben	1
+隔离效应	ge li xiao ying	1
+障碍期权	zhang ai qi quan	1
+集中化营销	ji zhong hua ying xiao	1
+集中型研发组织	ji zhong xing yan fa zu zhi	1
+集中库存控制	ji zhong ku cun kong zhi	1
+集中派工	ji zhong pai gong	1
+集体奖金	ji ti jiang jin	1
+集群创新	ji qun chuang xin	1
+集群创新系统	ji qun chuang xin xi tong	1
+雪花模式	xue hua mo shi	1
+零件代码	ling jian dai ma	1
+零件族	ling jian zu	1
+零件族采购合同	ling jian zu cai gou he tong	1
+零件标准化	ling jian biao zhun hua	1
+零件通用化	ling jian tong yong hua	1
+零售商网络	ling shou shang wang luo	1
+零售目录	ling shou mu lu	1
+零售银行业务创新	ling shou yin hang ye wu chuang xin	1
+零息债券	ling xi zhai quan	1
+零投资资产组合	ling tou zi zi chan zu he	1
+零次文献	ling ci wen xian	1
+零缺陷管理	ling que xian guan li	1
+需求冲突	xu qiu chong tu	1
+需求展开	xu qiu zhan kai	1
+需求跟踪	xu qiu gen zong	1
+需求速率	xu qiu su lv	1
+需用产能	xu yong chan neng	1
+需要层次理论	xu yao ceng ci li lun	1
+霍桑实验	huo sang shi yan	1
+霍桑研究	huo sang yan jiu	1
+静态决策	jing tai jue ce	1
+静态系统	jing tai xi tong	1
+静态资本结构理论	jing tai zi ben jie gou li lun	1
+非中介化	fei zhong jie hua	1
+非互惠原则	fei hu hui yuan ze	1
+非互惠性优惠待遇	fei hu hui xing you hui dai yu	1
+非产权战略联盟	fei chan quan zhan lve lian meng	1
+非人员传播渠道	fei ren yuan chuan bo qu dao	1
+非人员沟通渠道	fei ren yuan gou tong qu dao	1
+非付费退休金计划	fei fu fei tui xiu jin ji hua	1
+非倾销证明书	fei qing xiao zheng ming shu	1
+非共同提取退休金计划	fei gong tong ti qu tui xiu jin ji hua	1
+非关税减让	fei guan shui jian rang	1
+非关税壁垒商品清单	fei guan shui bi lei shang pin qing dan	1
+非关税干扰	fei guan shui gan rao	1
+非关税措施	fei guan shui cuo shi	1
+非典型雇用	fei dian xing gu yong	1
+非受限工作	fei shou xian gong zuo	1
+非商品贸易	fei shang pin mao yi	1
+非固定奖金	fei gu ding jiang jin	1
+非固定进口税	fei gu ding jin kou shui	1
+非实物货币	fei shi wu huo bi	1
+非平衡面板数据	fei ping heng mian ban shu ju	1
+非循环元素	fei xun huan yuan su	1
+非必要动作浪费	fei bi yao dong zuo lang fei	1
+非指导式咨询	fei zhi dao shi zi xun	1
+非控时间	fei kong shi jian	1
+非本地发明	fei ben di fa ming	1
+非正式创新网络	fei zheng shi chuang xin wang luo	1
+非正式渠道	fei zheng shi qu dao	1
+非歧视性原则	fei qi shi xing yuan ze	1
+非歧视性待遇	fei qi shi xing dai yu	1
+非歧视性贸易	fei qi shi xing mao yi	1
+非独占性许可证	fei du zhan xing xu ke zheng	1
+非生产性物料	fei sheng chan xing wu liao	1
+非相关多元化	fei xiang guan duo yuan hua	1
+非研发创新	fei yan fa chuang xin	1
+非程序化	fei cheng xu hua	1
+非竞争性招标	fei jing zheng xing zhao biao	1
+非累积信用证	fei lei ji xin yong zheng	1
+非结构化决策	fei jie gou hua jue ce	1
+非结构化问题	fei jie gou hua wen ti	1
+非统计控制状态	fei tong ji kong zhi zhuang tai	1
+非自由兑换的货币	fei zi you dui huan de huo bi	1
+非自由兑换纸币	fei zi you dui huan zhi bi	1
+非补偿策略	fei bu chang ce lve	1
+非课税品	fei ke shui pin	1
+非财务性报酬	fei cai wu xing bao chou	1
+非货币性黄金	fei huo bi xing huang jin	1
+非货币成本	fei huo bi cheng ben	1
+非逻辑思维	fei luo ji si wei	1
+非银行银行	fei yin hang yin hang	1
+靠岸条款	kao an tiao kuan	1
+面值股票	mian zhi gu piao	1
+面向主题	mian xiang zhu ti	1
+面向制造与装配设计	mian xiang zhi zao yu zhuang pei she ji	1
+面向制造设计	mian xiang zhi zao she ji	1
+面向循环设计	mian xiang xun huan she ji	1
+面向拆卸设计	mian xiang chai xie she ji	1
+面向服务的设计	mian xiang fu wu de she ji	1
+面向环保设计	mian xiang huan bao she ji	1
+面向用户的原则	mian xiang yong hu de yuan ze	1
+面向装配设计	mian xiang zhuang pei she ji	1
+面向质量的设计	mian xiang zhi liang de she ji	1
+面谈法	mian tan fa	1
+面谈评价	mian tan ping jia	1
+韦克斯勒成人智力量表	wei ke si le cheng ren zhi li liang biao	1
+音像档案	yin xiang dang an	1
+项目变更控制	xiang mu bian geng kong zhi	1
+项目定义	xiang mu ding yi	1
+项目计划管理	xiang mu ji hua guan li	1
+项目资金筹措	xiang mu zi jin chou cuo	1
+顺向排程	shun xiang pai cheng	1
+顺序排列法	shun xu pai lie fa	1
+顺序文件组织	shun xu wen jian zu zhi	1
+顺序移动	shun xu yi dong	1
+顾客保留	gu ke bao liu	1
+顾客关系管理	gu ke guan xi guan li	1
+顾客化定制	gu ke hua ding zhi	1
+顾客对企业在线营销	gu ke dui qi ye zai xian ying xiao	1
+顾客对顾客在线营销	gu ke dui gu ke zai xian ying xiao	1
+顾客对顾客电子商务	gu ke dui gu ke dian zi shang wu	1
+顾客感知价值	gu ke gan zhi jia zhi	1
+顾客服务水平	gu ke fu wu shui ping	1
+顾客盈利性分析	gu ke ying li xing fen xi	1
+顾客维持	gu ke wei chi	1
+顾客订单	gu ke ding dan	1
+顾客订单分离点	gu ke ding dan fen li dian	1
+顾客订单确认	gu ke ding dan que ren	1
+顾客订货服务系统	gu ke ding huo fu wu xi tong	1
+预交外汇证明书	yu jiao wai hui zheng ming shu	1
+预交进口保证金	yu jiao jin kou bao zheng jin	1
+预付款经济	yu fu kuan jing ji	1
+预付现金	yu fu xian jin	1
+预先付款	yu xian fu kuan	1
+预分奖金	yu fen jiang jin	1
+预定动作时间	yu ding dong zuo shi jian	1
+预定动作时间标准法	yu ding dong zuo shi jian biao zhun fa	1
+预定动作时间系统	yu ding dong zuo shi jian xi tong	1
+预定标准	yu ding biao zhun	1
+预期库存	yu qi ku cun	1
+预期收入理论	yu qi shou ru li lun	1
+预期理论	yu qi li lun	1
+预测型理论	yu ce xing li lun	1
+预测的充分性	yu ce de chong fen xing	1
+预测驱动式生产	yu ce qu dong shi sheng chan	1
+预知维护	yu zhi wei hu	1
+预算资金运用表	yu suan zi jin yun yong biao	1
+预约销售	yu yue xiao shou	1
+预防性抽样检验	yu fang xing chou yang jian yan	1
+预防成本	yu fang cheng ben	1
+预防维护	yu fang wei hu	1
+领先工资水平政策	ling xian gong zi shui ping zheng ce	1
+领先用户	ling xian yong hu	1
+领先者战略	ling xian zhe zhan lve	1
+领域本体	ling yu ben ti	1
+领子期权	ling zi qi quan	1
+领导归因理论	ling dao gui yin li lun	1
+领导替代	ling dao ti dai	1
+领导替代理论	ling dao ti dai li lun	1
+领导特质理论	ling dao te zhi li lun	1
+领导生命周期理论	ling dao sheng ming zhou qi li lun	1
+领导者匹配训练	ling dao zhe pi pei xun lian	1
+领导行为模型	ling dao xing wei mo xing	1
+领导行为模式	ling dao xing wei mo shi	1
+领导行为理论	ling dao xing wei li lun	1
+领导行为评价	ling dao xing wei ping jia	1
+额定保证金	e ding bao zheng jin	1
+风险工资	feng xian gong zi	1
+风险性稽核	feng xian xing ji he	1
+风险调整回报率	feng xian tiao zheng hui bao lv	1
+风险调整贴现率	feng xian tiao zheng tie xian lv	1
+风险资产比率	feng xian zi chan bi lv	1
+风险转移效应	feng xian zhuan yi xiao ying	1
+风险防范体系	feng xian fang fan ti xi	1
+飞机场交货价格	fei ji chang jiao huo jia ge	1
+馆际互借服务	guan ji hu jie fu wu	1
+首次公开发行溢价	shou ci gong kai fa xing yi jia	1
+香港股票交易所	xiang gang gu piao jiao yi suo	1
+马尔可夫预测模型	ma er ke fu yu ce mo xing	1
+马来西亚吉隆坡指数	ma lai xi ya ji long po zhi shu	1
+驳船交货条件	bo chuan jiao huo tiao jian	1
+骆驼评级	luo tuo ping ji	1
+验收抽样检验	yan shou chou yang jian yan	1
+验收检验	yan shou jian yan	1
+高于票面价值	gao yu piao mian jia zhi	1
+高参与工作系统	gao can yu gong zuo xi tong	1
+高承诺工作系统	gao cheng nuo gong zuo xi tong	1
+高技术产业集群	gao ji shu chan ye ji qun	1
+高新技术创业服务中心	gao xin ji shu chuang ye fu wu zhong xin	1
+高科技创业	gao ke ji chuang ye	1
+高管发展计划	gao guan fa zhan ji hua	1
+高管薪酬水平	gao guan xin chou shui ping	1
+高绩效工作系统	gao ji xiao gong zuo xi tong	1
+高能货币	gao neng huo bi	1
+高语境文化	gao yu jing wen hua	1
+高阶管理团队	gao jie guan li tuan dui	1
+魅力型领导理论	mei li xing ling dao li lun	1
+魅力型领导者	mei li xing ling dao zhe	1
+魔鬼拥护法	mo gui yong hu fa	1
+鱼背运输	yu bei yun shu	1
+麦克利兰需要理论	mai ke li lan xu yao li lun	1
+麦克杜格尔模式	mai ke du ge er mo shi	1
+黄金份额	huang jin fen e	1
+黄金债券	huang jin zhai quan	1
+黄金及外汇储备	huang jin ji wai hui chu bei	1
+黄金及美元储备	huang jin ji mei yuan chu bei	1
+黄金双轨制	huang jin shuang gui zhi	1
+黄金套利	huang jin tao li	1
+黄金平价	huang jin ping jia	1
+黄金证券	huang jin zheng quan	1
+黄金输出入点	huang jin shu chu ru dian	1
+黄金输出点	huang jin shu chu dian	1
+黑市外汇汇率	hei shi wai hui hui lv	1
+黑带主管	hei dai zhu guan	1
+黑带大师	hei dai da shi	1
+默认契约	mo ren qi yue	1

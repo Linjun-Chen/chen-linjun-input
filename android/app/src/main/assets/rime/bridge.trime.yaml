@@ -1,0 +1,110 @@
+# SPDX-License-Identifier: MIT
+__include: tongwenfeng.trime:/
+__patch: bridge.custom:/patch?
+config_version: "3.0"
+name: 简约
+author: 陈林君输入法
+
+style:
+  round_corner: 9
+  keyboard_padding_bottom: 18
+  keyboard_padding_land_bottom: 12
+
+preedit:
+  alpha: 1.0
+  top_start_radius: 9
+  top_end_radius: 9
+
+preset_color_schemes:
+  default:
+    name: 浅色
+    light_scheme: default
+    dark_scheme: dark
+    text_color: 0x315b96
+    text_back_color: 0xf3f6fb
+    back_color: 0xf3f6fb
+    border_color: 0xd6e0ee
+    root_background: 0xe5ecf6
+    keyboard_background: 0xe5ecf6
+    candidate_background: 0xf3f6fb
+    candidate_text_color: 0x18263a
+    comment_text_color: 0x465871
+    hilited_candidate_back_color: 0xdceaff
+    hilited_candidate_text_color: 0x234778
+    hilited_back_color: 0xdceaff
+    keyboard_back_color: 0xe5ecf6
+    key_back_color: &light_key 0xffffff
+    key_text_color: &light_ink 0x18263a
+    key_symbol_color: 0x465871
+    off_key_back_color: &light_control 0xd4e0f0
+    off_key_text_color: &light_control_ink 0x234778
+    on_key_back_color: 0xdceaff
+    on_key_text_color: 0x234778
+    hilited_key_back_color: 0xc4d9f8
+    hilited_key_text_color: 0x18263a
+    preview_back_color: 0xffffff
+    preview_text_color: 0x234778
+    bh1: *light_key
+    bh2: *light_key
+    bh3: *light_key
+    bh4: *light_key
+    bkg: *light_key
+    th1: *light_ink
+    th2: *light_ink
+    th3: *light_ink
+    th4: *light_ink
+    tkg: *light_ink
+    bgn: *light_control
+    bbs: *light_control
+    tgn: *light_control_ink
+    tbs: *light_control_ink
+    benter: 0x315b96
+    tenter: 0xffffff
+    baoe: *light_key
+    taoe: *light_ink
+  dark:
+    name: 深色
+    dark_scheme: dark
+    light_scheme: default
+    text_color: 0xa9c8ff
+    text_back_color: 0x1b2432
+    back_color: 0x1b2432
+    border_color: 0x3b4b63
+    root_background: 0x111721
+    keyboard_background: 0x111721
+    candidate_background: 0x1b2432
+    candidate_text_color: 0xedf3ff
+    comment_text_color: 0xb9c6d9
+    hilited_candidate_back_color: 0x294776
+    hilited_candidate_text_color: 0xedf3ff
+    hilited_back_color: 0x294776
+    keyboard_back_color: 0x111721
+    key_back_color: &dark_key 0x283446
+    key_text_color: &dark_ink 0xedf3ff
+    key_symbol_color: 0xb9c6d9
+    off_key_back_color: &dark_control 0x344862
+    off_key_text_color: *dark_ink
+    on_key_back_color: 0x294776
+    on_key_text_color: 0xedf3ff
+    hilited_key_back_color: 0x39598a
+    hilited_key_text_color: 0xedf3ff
+    preview_back_color: 0x344862
+    preview_text_color: 0xedf3ff
+    bh1: *dark_key
+    bh2: *dark_key
+    bh3: *dark_key
+    bh4: *dark_key
+    bkg: *dark_key
+    th1: *dark_ink
+    th2: *dark_ink
+    th3: *dark_ink
+    th4: *dark_ink
+    tkg: *dark_ink
+    bgn: *dark_control
+    bbs: *dark_control
+    tgn: *dark_ink
+    tbs: *dark_ink
+    benter: 0xb4ccfb
+    tenter: 0x182b48
+    baoe: *dark_key
+    taoe: *dark_ink

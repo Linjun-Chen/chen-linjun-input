@@ -1,0 +1,11 @@
+{
+  "file": "chen-linjun-input-arm64.apk",
+  "size": 142072347,
+  "sha256": "dda4415878779b2bb1ffed8f1d97ee2afe915dada8597ab408e9d364281e89ac",
+  "package": "local.rime.unified",
+  "signer": "989121fa50b0ab0808c2138a9dfe37f71129aec67504846c3438d994222903c1",
+  "versionCode": 10536,
+  "versionName": "1.0.0-beta.536",
+  "notes": "陈林君输入法换上新图标。修复打开离线翻译和自检时可能闪退的问题，区分首次安装和小包更新。",
+  "notesEn": "New icon and download page. Fixes crashes when opening offline translation or diagnostics. Separate first installs and smaller updates."
+}

@@ -1,0 +1,10 @@
+# Rime dictionary
+# Source: Cassotis Lexicon. See licenses/suishen-dictionary/SOURCES.md.
+---
+name: suishen_expansion_cassotis_idioms
+version: "2026-11-30"
+sort: by_weight
+columns: [text, code, weight]
+...
+啰啰嗦嗦	luo luo suo suo	200
+闪烁其辞	shan shuo qi ci	200

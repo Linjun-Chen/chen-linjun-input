@@ -1,0 +1,357 @@
+patch:
+  __include: suishen_input.custom:/patch
+  "schema/dependencies/+":
+    - suishen_pinyin_exact
+    - suishen_pinyin_prefix
+  grammar:
+    language:
+      __include: suishen_grammar.custom:/language
+    collocation_max_length: 6
+    collocation_min_length: 3
+    collocation_penalty: -14
+    non_collocation_penalty: -6
+    weak_collocation_penalty: -100
+    rear_penalty: -20
+  "translator/packs":
+    - suishen_collocations
+    - suishen_math_context
+  # Exact saved replies must enter the merge before ordinary and mixed words.
+  # Keep the previous order of all other translators, including numeric input.
+  "engine/translators/@before 0": lua_translator@*suishen_shortcuts
+  "engine/translators/@before 1": table_translator@suishen_mixed
+  "engine/filters/+":
+    - lua_filter@*suishen_inline_mixed
+    - lua_filter@*suishen_math_context
+    - lua_filter@*suishen_math_actions
+    - lua_filter@*suishen_sentence_alternatives
+    - lua_filter@*suishen_sentence_assist
+    - lua_filter@*short_word_filter
+    - lua_filter@*suishen_initials_sentences
+    - lua_filter@*suishen_exact_words
+    - lua_filter@*suishen_candidate_origin
+    - lua_filter@*suishen_math_symbols
+    - lua_filter@*suishen_calendar
+    - lua_filter@*suishen_privacy
+    - uniquifier
+    - lua_filter@*suishen_exact_pinyin_sentence
+    - lua_filter@*suishen_complete_sentence_alternatives
+    - lua_filter@*suishen_complete_pinyin_words
+    - lua_filter@*suishen_mixed_pinyin_words
+    - lua_filter@*short_word_filter*glossary
+    - lua_filter@*suishen_corpus_initials
+    - lua_filter@*suishen_transit_candidates
+    - lua_filter@*suishen_catalog_assist
+    - lua_filter@*suishen_public_exact
+    - lua_filter@*suishen_public_initials
+    - lua_filter@*suishen_prefix_sentences
+    - lua_filter@*suishen_tail_homophones
+    - lua_filter@*suishen_local_choice
+    - lua_filter@*suishen_frame_initials
+    - lua_filter@*suishen_third_hint
+    - lua_filter@*suishen_bilingual_keys
+    - lua_filter@*suishen_pairs
+    - lua_filter@*suishen_discovery
+    - lua_filter@*suishen_addresses
+    - lua_filter@*suishen_mixed_exact
+    - lua_filter@*suishen_abbreviation
+    - lua_filter@*suishen_chat_initials
+    - lua_filter@*suishen_single_mixed
+    # Preserve the existing mixed-language and personal ranking before extending the page.
+    - lua_filter@*suishen_pinyin_repair
+    - lua_filter@*suishen_lookup
+  suishen_subject_initials:
+    dictionary: ""
+    user_dict: suishen_subject_initials
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+  suishen_frame_initials:
+    dictionary: ""
+    user_dict: suishen_frame_initials
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+  suishen_prefix_sentences:
+    dictionary: rime_ice
+    prism: suishen_pinyin_prefix
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    spelling_hints: 64
+    always_show_comments: true
+    max_sentences: 6
+    max_homophones: 8
+    sentence_cutoff_threshold: 1.0
+  suishen_mixed:
+    dictionary: ""
+    user_dict: suishen_mixed
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 5
+  suishen_phrases:
+    dictionary: ""
+    user_dict: suishen_phrases
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 100
+  suishen_initials_sentences:
+    dictionary: rime_ice
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    max_sentences: 8
+    max_homophones: 24
+    sentence_cutoff_threshold: 0.3
+  suishen_corpus_initials:
+    dictionary: ""
+    user_dict: suishen_corpus_initials
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+  suishen_initials_recovery:
+    dictionary: ""
+    user_dict: suishen_reviewed_initials
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+  "engine/processors/@before 4": lua_processor@*suishen_numeric_mixed*processor
+  "engine/segmentors/@before 2": lua_segmentor@*suishen_numeric_mixed*segmentor
+  "engine/translators/@before 3": lua_translator@*suishen_numeric_mixed*translator
+  suishen_mixed_span:
+    dictionary: rime_ice
+    prism: rime_ice
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    strict_spelling: true
+    contextual_suggestions: false
+    spelling_hints: 64
+    always_show_comments: true
+  suishen_sentence_variants:
+    dictionary: rime_ice
+    enable_user_dict: false
+    enable_word_completion: true
+    max_sentences: 3
+    max_homophones: 4
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+  suishen_homophone_variants:
+    dictionary: rime_ice
+    enable_user_dict: false
+    enable_word_completion: true
+    max_sentences: 12
+    max_homophones: 20
+    sentence_cutoff_threshold: 1.0
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+  # Read-only, exact syllables only. No abbreviation, personal dictionary or unfinished final word.
+  suishen_recovery:
+    dictionary: rime_ice
+    prism: suishen_pinyin_exact
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    spelling_hints: 64
+    always_show_comments: true
+    max_sentences: 2
+    max_homophones: 12
+    sentence_cutoff_threshold: 1.0
+  suishen_exact_pinyin_sentence:
+    dictionary: rime_ice
+    prism: suishen_pinyin_exact
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+    enable_user_dict: false
+    enable_word_completion: true
+    spelling_hints: 64
+    always_show_comments: true
+    max_sentences: 12
+    max_homophones: 20
+    sentence_cutoff_threshold: 1.0
+  "engine/translators/@after last": table_translator@suishen_expansion_mixed
+  suishen_expansion_mixed:
+    dictionary: ""
+    user_dict: suishen_expansion_mixed_full
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    initial_quality: 0.5
+  suishen_exact_catalog:
+    dictionary: ""
+    user_dict: suishen_exact_words_full
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    enable_encoder: false
+  suishen_exact_prefix:
+    dictionary: ""
+    user_dict: suishen_exact_prefix_full
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    enable_encoder: false
+  suishen_township_initials:
+    dictionary: ""
+    user_dict: suishen_township_initials
+    db_class: stabledb
+    enable_completion: false
+    enable_sentence: false
+    enable_encoder: false
+
+  suishen_model_alternatives:
+    language:
+      __include: suishen_sentence_assist.custom:/language
+    dictionary: rime_ice
+    enable_user_dict: false
+    enable_word_completion: false
+    max_sentences: 3
+    max_homophones: 4
+    spelling_hints: 64
+    always_show_comments: true
+    prism: suishen_pinyin_exact
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+
+  suishen_math_context_variants:
+    dictionary: rime_ice
+    prism: rime_ice
+    packs:
+      - suishen_math_context
+      - suishen_math_numeric_context
+    enable_user_dict: false
+    enable_completion: false
+    max_sentences: 12
+    max_homophones: 20
+    sentence_cutoff_threshold: 1.0
+
+  suishen_math_action_variants:
+    dictionary: rime_ice
+    prism: rime_ice
+    packs:
+      - suishen_math_context
+      - suishen_math_action_context
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    strict_spelling: true
+    max_sentences: 16
+    max_homophones: 24
+    sentence_cutoff_threshold: 0.75
+
+  suishen_math_set_variants:
+    dictionary: rime_ice
+    prism: rime_ice
+    packs:
+      - suishen_math_context
+      - suishen_math_action_context
+      - suishen_math_set_context
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    strict_spelling: true
+    max_sentences: 64
+    max_homophones: 50
+    sentence_cutoff_threshold: 0.55
+    dictionary_exclude:
+      - 交寄
+      - 交机
+      - 交际
+      - 借机
+      - 借记
+      - 兵即
+      - 并及
+      - 并机
+      - 并级
+      - 并记
+      - 开区见
+      - 开去见
+      - 必区间
+      - 必去见
+      - 必去间
+      - 接机
+      - 控剂
+      - 比区间
+      - 病急
+      - 空寂
+      - 空急
+      - 空机
+      - 空级
+      - 结计
+      - 结集
+      - 胶剂
+      - 街机
+      - 解寄
+      - 解机
+      - 解级
+      - 误解
+      - 闭区见
+      - 闭去见
+      - 阶极
+      - 阶级
+  suishen_catalog_assist:
+    dictionary: rime_ice
+    prism: suishen_pinyin_exact
+    packs:
+      - suishen_collocations
+      - suishen_math_context
+      - suishen_catalog_readings
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    strict_spelling: true
+    contextual_suggestions: false
+    spelling_hints: 64
+    always_show_comments: true
+    max_sentences: 16
+    max_homophones: 24
+    sentence_cutoff_threshold: 0.85
+  suishen_public_exact:
+    dictionary: rime_ice
+    prism: suishen_pinyin_exact
+    packs:
+      - suishen_public_wanxiang_1824
+      - suishen_public_cedict_20261212
+      - suishen_phrase_support_1824
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    enable_sentence: false
+    strict_spelling: true
+    contextual_suggestions: false
+    always_show_comments: true
+    spelling_hints: 64
+    max_homophones: 48
+  suishen_public_initials:
+    dictionary: rime_ice
+    prism: rime_ice
+    packs:
+      - suishen_public_wanxiang_1824
+      - suishen_public_cedict_20261212
+      - suishen_phrase_support_1824
+    enable_user_dict: false
+    enable_completion: false
+    enable_word_completion: false
+    enable_sentence: false
+    strict_spelling: false
+    contextual_suggestions: false
+    always_show_comments: true
+    spelling_hints: 64
+    max_homophones: 48

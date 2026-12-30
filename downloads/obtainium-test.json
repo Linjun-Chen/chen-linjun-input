@@ -1,3 +1,10 @@
 [
-  {"id":"local.rime.unified.qa","url":"https://github.com/example.invalid/archived-input","author":"Linjun-Chen","name":"Suishen Input Test","additionalSettings":"{\"includePrereleases\":false,\"includeDrafts\":false,\"trackOnly\":false,\"apkFilterRegEx\":\"^suishen-input-test-arm64\\\\.apk$\",\"autoApkFilterByArch\":false,\"invertAPKFilter\":false,\"versionExtractionRegEx\":\"[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+$\"}","allowIdChange":false}
+  {
+    "id": "local.rime.unified.qa",
+    "url": "https://github.com/Linjun-Chen/chen-linjun-input",
+    "author": "Linjun-Chen",
+    "name": "Chen Linjun Input Test",
+    "additionalSettings": "{\"includePrereleases\":false,\"includeDrafts\":false,\"trackOnly\":false,\"apkFilterRegEx\":\"^chen-linjun-input-test-arm64\\\\.apk$\",\"autoApkFilterByArch\":false,\"invertAPKFilter\":false,\"versionExtractionRegEx\":\"[0-9]+\\\\.[0-9]+\\\\.[0-9]+-beta\\\\.[0-9]+$\"}",
+    "allowIdChange": false
+  }
 ]

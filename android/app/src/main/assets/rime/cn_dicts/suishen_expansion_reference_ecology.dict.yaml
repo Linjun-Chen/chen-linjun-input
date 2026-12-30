@@ -1,0 +1,3377 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-生態學學術名詞 (https://data.gov.tw/dataset/15246, snapshot 2026-12-09).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_ecology
+version: "2026-12-09"
+sort: by_weight
+columns: [text, code, weight]
+...
+一兆分之一	yi zhao fen zhi yi	1
+一岁动物	yi sui dong wu	1
+一年一代	yi nian yi dai	1
+一年二产	yi nian er chan	1
+一年多代	yi nian duo dai	1
+一年多代性	yi nian duo dai xing	1
+一报还一报式合作	yi bao huan yi bao shi he zuo	1
+一条命一顿饭法则	yi tiao ming yi dun fan fa ze	1
+一次产卵性	yi ci chan luan xing	1
+一般联结法	yi ban lian jie fa	1
+一雄多雌	yi xiong duo ci	1
+一雄多雌阈值	yi xiong duo ci yu zhi	1
+一雌多雄制	yi ci duo xiong zhi	1
+三碳光合作用	san tan guang he zuo yong	1
+三碳植物	san tan zhi wu	1
+三重捕捉法	san chong bu zhuo fa	1
+上临界温度	shang lin jie wen du	1
+上层带	shang ceng dai	1
+上层木	shang ceng mu	1
+上潮间带	shang chao jian dai	1
+上脚环	shang jiao huan	1
+上行控制	shang xing kong zhi	1
+下临界温度	xia lin jie wen du	1
+下层木	xia ceng mu	1
+下层植被	xia ceng zhi bei	1
+下层疏伐	xia ceng shu fa	1
+不出现百分率	bu chu xian bai fen lv	1
+不妊性	bu ren xing	1
+不完全对流湖	bu wan quan dui liu hu	1
+不平衡模型	bu ping heng mo xing	1
+不恒有的	bu heng you de	1
+不混土腐植质	bu hun tu fu zhi zhi	1
+不稔性	bu ren xing	1
+不稳定微生物群系	bu wen ding wei sheng wu qun xi	1
+不育品级	bu yu pin ji	1
+不连续年轮	bu lian xu nian lun	1
+不适口性	bu shi kou xing	1
+专处性动物	zhuan chu xing dong wu	1
+专属经济水域	zhuan shu jing ji shui yu	1
+专属经济海域	zhuan shu jing ji hai yu	1
+专性互利共生	zhuan xing hu li gong sheng	1
+专性需氧菌	zhuan xing xu yang jun	1
+世代时间	shi dai shi jian	1
+世界保育监测中心	shi jie bao yu jian ce zhong xin	1
+世界保育联盟	shi jie bao yu lian meng	1
+世界遗产公约	shi jie yi chan gong yue	1
+丘陵沼泽	qiu ling zhao ze	1
+丛生的	cong sheng de	1
+丛生禾草	cong sheng he cao	1
+丛草草原	cong cao cao yuan	1
+两性冲突	liang xing chong tu	1
+两性异型	liang xing yi xing	1
+两期作	liang qi zuo	1
+两生爬行类学	liang sheng pa xing lei xue	1
+个体变异	ge ti bian yi	1
+个体增加率	ge ti zeng jia lv	1
+个体密度	ge ti mi du	1
+个体生物学	ge ti sheng wu xue	1
+个体论学派	ge ti lun xue pai	1
+个体论概念	ge ti lun gai nian	1
+个体辨识法	ge ti bian shi fa	1
+个体间模仿行为	ge ti jian mo fang xing wei	1
+中型底栖生物	zhong xing di qi sheng wu	1
+中型生物相	zhong xing sheng wu xiang	1
+中度扰动假说	zhong du rao dong jia shuo	1
+中性共生	zhong xing gong sheng	1
+中性等位基因	zhong xing deng wei ji yin	1
+中水层	zhong shui ceng	1
+中污水性	zhong wu shui xing	1
+中污生物	zhong wu sheng wu	1
+中深海区	zhong shen hai qu	1
+中温植物	zhong wen zhi wu	1
+中湿演替系列	zhong shi yan ti xi lie	1
+中生林	zhong sheng lin	1
+中生演替系列	zhong sheng yan ti xi lie	1
+中腐水性	zhong fu shui xing	1
+中腐水性生物	zhong fu shui xing sheng wu	1
+中营养性	zhong ying yang xing	1
+中间寄主	zhong jian ji zhu	1
+丰度等级曲线	feng du deng ji qu xian	1
+丰果年	feng guo nian	1
+临水面生物群	lin shui mian sheng wu qun	1
+临界体长	lin jie ti chang	1
+临界光周期	lin jie guang zhou qi	1
+临界日照	lin jie ri zhao	1
+临界溶氧	lin jie rong yang	1
+临界热增量	lin jie re zeng liang	1
+主动衰退	zhu dong shuai tui	1
+乐透途径	le tou tu jing	1
+乡村林业	xiang cun lin ye	1
+二次循环湖	er ci xun huan hu	1
+二氧化碳失汇	er yang hua tan shi hui	1
+二氧化碳富化	er yang hua tan fu hua	1
+二氧化碳施肥	er yang hua tan shi fei	1
+二氧化碳补偿点	er yang hua tan bu chang dian	1
+二级河流	er ji he liu	1
+二重标识水法	er chong biao shi shui fa	1
+二项分布表	er xiang fen bu biao	1
+云雾林	yun wu lin	1
+云雾林区	yun wu lin qu	1
+云雾林带	yun wu lin dai	1
+云雾植物	yun wu zhi wu	1
+云雾沙漠	yun wu sha mo	1
+互利素	hu li su	1
+互补色适应	hu bu se shi ying	1
+井泉水层	jing quan shui ceng	1
+亚优势木	ya you shi mu	1
+亚优势种	ya you shi zhong	1
+亚化石	ya hua shi	1
+亚北极带	ya bei ji dai	1
+亚变群丛	ya bian qun cong	1
+亚地中海性	ya di zhong hai xing	1
+亚恒雪带	ya heng xue dai	1
+亚族群	ya zu qun	1
+亚极区	ya ji qu	1
+亚极地聚合	ya ji di ju he	1
+亚极峰	ya ji feng	1
+亚极带	ya ji dai	1
+亚沿岸带	ya yan an dai	1
+亚滨岸带	ya bin an dai	1
+亚潮带群聚	ya chao dai qun ju	1
+亚热带性聚合	ya re dai xing ju he	1
+亚热带雨林	ya re dai yu lin	1
+亚热带雨林带	ya re dai yu lin dai	1
+亚硝酸盐氧化细菌	ya xiao suan yan yang hua xi jun	1
+亚硫气群系	ya liu qi qun xi	1
+亚社会性	ya she hui xing	1
+亚群丛	ya qun cong	1
+亚群相	ya qun xiang	1
+亚群系	ya qun xi	1
+亚致死剂量	ya zhi si ji liang	1
+亚致死浓度	ya zhi si nong du	1
+亚致死热紧迫	ya zhi si re jin po	1
+亚集团	ya ji tuan	1
+亚高山植物相	ya gao shan zhi wu xiang	1
+交互抗性	jiao hu kang xing	1
+交互演化	jiao hu yan hua	1
+交合行为	jiao he xing wei	1
+交哺现象	jiao bu xian xiang	1
+交尾行为	jiao wei xing wei	1
+交感作用	jiao gan zuo yong	1
+交替寄主	jiao ti ji zhu	1
+交配亚族群	jiao pei ya zu qun	1
+交配前行为	jiao pei qian xing wei	1
+交配型	jiao pei xing	1
+交配季	jiao pei ji	1
+交配干扰	jiao pei gan rao	1
+产业代谢评估	chan ye dai xie ping gu	1
+产业生态学	chan ye sheng tai xue	1
+产业生态系	chan ye sheng tai xi	1
+产两性孤雌生殖	chan liang xing gu ci sheng zhi	1
+产卵前期	chan luan qian qi	1
+产卵回游	chan luan hui you	1
+产卵绝食	chan luan jue shi	1
+产卵迁移	chan luan qian yi	1
+产双性孤雌生殖	chan shuang xing gu ci sheng zhi	1
+产幼生殖	chan you sheng zhi	1
+产幼虫	chan you chong	1
+产热临界温度	chan re lin jie wen du	1
+产量图	chan liang tu	1
+产量曲线	chan liang qu xian	1
+产量生物量比	chan liang sheng wu liang bi	1
+产量系数	chan liang xi shu	1
+产量表	chan liang biao	1
+产雄单性生殖	chan xiong dan xing sheng zhi	1
+产雄孤雌生殖	chan xiong gu ci sheng zhi	1
+产雌孤雌生殖	chan ci gu ci sheng zhi	1
+亲代投资	qin dai tou zi	1
+亲代抚育	qin dai fu yu	1
+亲代操纵	qin dai cao zong	1
+亲代行为	qin dai xing wei	1
+亲族关系	qin zu guan xi	1
+亲缘关系学	qin yuan guan xi xue	1
+亲缘关系树	qin yuan guan xi shu	1
+亲缘命名规约	qin yuan ming ming gui yue	1
+亲缘植物地理学	qin yuan zhi wu di li xue	1
+亲缘种概念	qin yuan zhong gai nian	1
+亲缘系数	qin yuan xi shu	1
+亲缘辨别	qin yuan bian bie	1
+人与生物圈保护区	ren yu sheng wu quan bao hu qu	1
+人为优养湖	ren wei you yang hu	1
+人为引进植物	ren wei yin jin zhi wu	1
+人工放养	ren gong fang yang	1
+人工植栽	ren gong zhi zai	1
+人工牧草地	ren gong mu cao di	1
+人工生长箱	ren gong sheng zhang xiang	1
+人造气候	ren zao qi hou	1
+从属位	cong shu wei	1
+仓库害虫	cang ku hai chong	1
+仔鱼网	zi yu wang	1
+代谢作用体重	dai xie zuo yong ti zhong	1
+伐木周期	fa mu zhou qi	1
+伐采地	fa cai di	1
+伐采林	fa cai lin	1
+休眠型	xiu mian xing	1
+优养环境	you yang huan jing	1
+优势年级	you shi nian ji	1
+优势序位	you shi xu wei	1
+优势木	you shi mu	1
+优势木层	you shi mu ceng	1
+优势阶	you shi jie	1
+优势顺位	you shi shun wei	1
+传输作用	chuan shu zuo yong	1
+伦敦黏土层植物区系	lun dun nian tu ceng zhi wu qu xi	1
+伪工蚁	wei gong yi	1
+伪年轮	wei nian lun	1
+伪排遗	wei pai yi	1
+伪马基灌丛	wei ma ji guan cong	1
+伪马雅基灌丛	wei ma ya ji guan cong	1
+伴植播种	ban zhi bo zhong	1
+伴生动物	ban sheng dong wu	1
+位蒸发作用	wei zheng fa zuo yong	1
+位蒸发散作用	wei zheng fa san zuo yong	1
+低位沼泽泥炭	di wei zhao ze ni tan	1
+低位矮丛沼	di wei ai cong zhao	1
+低分布	di fen bu	1
+低密度族群	di mi du zu qun	1
+低沼湿原	di zhao shi yuan	1
+低流带	di liu dai	1
+低渗压调节	di shen ya tiao jie	1
+低温植物	di wen zhi wu	1
+低级位	di ji wei	1
+低频杂讯	di pin za xun	1
+体内共生	ti nei gong sheng	1
+体内钟	ti nei zhong	1
+体型选择捕食	ti xing xuan ze bu shi	1
+体外代谢产物	ti wai dai xie chan wu	1
+体表共生	ti biao gong sheng	1
+体表面积律	ti biao mian ji lv	1
+作物生长率	zuo wu sheng zhang lv	1
+供猎牧场	gong lie mu chang	1
+供食者	gong shi zhe	1
+供饵法	gong er fa	1
+依赖群落	yi lai qun luo	1
+侯恩重复度量度	hou en chong fu du liang du	1
+侵蚀周期	qin shi zhou qi	1
+侵蚀阶段	qin shi jie duan	1
+促火禾草类	cu huo he cao lei	1
+促进模式	cu jin mo shi	1
+促食物质	cu shi wu zhi	1
+保卫配偶	bao wei pei ou	1
+保幼激素	bao you ji su	1
+保幼激素类似物	bao you ji su lei si wu	1
+保护伞效应	bao hu san xiao ying	1
+保护行为	bao hu xing wei	1
+保留林	bao liu lin	1
+保育生态学	bao yu sheng tai xue	1
+保育类动物	bao yu lei dong wu	1
+信号刺激	xin hao ci ji	1
+倒转式采水瓶	dao zhuan shi cai shui ping	1
+假梳理	jia shu li	1
+假设模型	jia she mo xing	1
+偏心材	pian xin cai	1
+偏途极相	pian tu ji xiang	1
+偏途演替系列	pian tu yan ti xi lie	1
+偏途颠峰	pian tu dian feng	1
+偶发因数	ou fa yin shu	1
+偶发性浮游生物	ou fa xing fu you sheng wu	1
+偶见寄主	ou jian ji zhu	1
+偶见寄生物	ou jian ji sheng wu	1
+偶见植物	ou jian zhi wu	1
+偶见者	ou jian zhe	1
+偷窃寄生现象	tou qie ji sheng xian xiang	1
+储藏物质	chu cang wu zhi	1
+储藏组织	chu cang zu zhi	1
+元素循环	yuan su xun huan	1
+先占效应	xian zhan xiao ying	1
+先驱群集	xian qu qun ji	1
+光化学污染	guang hua xue wu ran	1
+光合作用速率	guang he zuo yong su lv	1
+光合商	guang he shang	1
+光合带	guang he dai	1
+光合根	guang he gen	1
+光合水利用效率	guang he shui li yong xiao lv	1
+光合系统	guang he xi tong	1
+光合菌	guang he jun	1
+光周期性	guang zhou qi xing	1
+光周期诱导	guang zhou qi you dao	1
+光呼吸作用	guang hu xi zuo yong	1
+光定位反应	guang ding wei fan ying	1
+光异营生物	guang yi ying sheng wu	1
+光抑制	guang yi zhi	1
+光损害效应	guang sun hai xiao ying	1
+光曳剂	guang ye ji	1
+光罗盘定位	guang luo pan ding wei	1
+光能有机营养生物	guang neng you ji ying yang sheng wu	1
+光自营	guang zi ying	1
+光自营现象	guang zi ying xian xiang	1
+光自营生物	guang zi ying sheng wu	1
+光衰减系数	guang shuai jian xi shu	1
+光裂解	guang lie jie	1
+光裂解作用	guang lie jie zuo yong	1
+光趋动性	guang qu dong xing	1
+克兰茨构造	ke lan ci gou zao	1
+克兰茨解剖构造	ke lan ci jie pou gou zao	1
+免疫测定法	mian yi ce ding fa	1
+入添量	ru tian liang	1
+入渗作用	ru shen zuo yong	1
+入渗量	ru shen liang	1
+全北极植物区系界	quan bei ji zhi wu qu xi jie	1
+全寄生物	quan ji sheng wu	1
+全循环湖	quan xun huan hu	1
+全或无律	quan huo wu lv	1
+全死亡率	quan si wang lv	1
+全浮游生物	quan fu you sheng wu	1
+全球性植物	quan qiu xing zhi wu	1
+全球环境机构	quan qiu huan jing ji gou	1
+全球生态学	quan qiu sheng tai xue	1
+全球稳定性	quan qiu wen ding xing	1
+共代谢过程	gong dai xie guo cheng	1
+共同拟态	gong tong ni tai	1
+共园实验	gong yuan shi yan	1
+共生的腐生植物	gong sheng de fu sheng zhi wu	1
+共生的腐生菌	gong sheng de fu sheng jun	1
+共生营养的	gong sheng ying yang de	1
+共轭生态规则	gong e sheng tai gui ze	1
+共适应	gong shi ying	1
+关联族群	guan lian zu qun	1
+关联群聚	guan lian qun ju	1
+关联群落	guan lian qun luo	1
+关连表	guan lian biao	1
+关键因数	guan jian yin shu	1
+关键因数分析	guan jian yin shu fen xi	1
+具冠毛种子	ju guan mao zhong zi	1
+养分利用效率	yang fen li yong xiao lv	1
+养分均衡	yang fen jun heng	1
+养分收支	yang fen shou zhi	1
+养分有效性	yang fen you xiao xing	1
+养分流	yang fen liu	1
+养分转移	yang fen zhuan yi	1
+养分转运	yang fen zhuan yun	1
+兼性互利共生	jian xing hu li gong sheng	1
+兼性厌氧生物	jian xing yan yang sheng wu	1
+兼性因数	jian xing yin shu	1
+内动性消长	nei dong xing xiao zhang	1
+内动性演替	nei dong xing yan ti	1
+内因演替	nei yin yan ti	1
+内在自然增殖率	nei zai zi ran zeng zhi lv	1
+内寄生性	nei ji sheng xing	1
+内寄生物	nei ji sheng wu	1
+内寄生的	nei ji sheng de	1
+内渗透	nei shen tou	1
+内温性	nei wen xing	1
+内生堆积物	nei sheng dui ji wu	1
+内生底栖生物	nei sheng di qi sheng wu	1
+内生律动	nei sheng lv dong	1
+内生生物	nei sheng sheng wu	1
+内生生物群集	nei sheng sheng wu qun ji	1
+内生菌	nei sheng jun	1
+内聚力学说	nei ju li xue shuo	1
+内陆水	nei lu shui	1
+冈波茨曲线	gang bo ci qu xian	1
+再引进	zai yin jin	1
+再捕获	zai bu huo	1
+再生生产力	zai sheng sheng chan li	1
+冒纳罗亚观测站	mao na luo ya guan ce zhan	1
+冗余种假说	rong yu zhong jia shuo	1
+农业微生物业	nong ye wei sheng wu ye	1
+农地指针生物	nong di zhi zhen sheng wu	1
+冠层疏伐	guan ceng shu fa	1
+冠层覆盖度	guan ceng fu gai du	1
+冠毛传播	guan mao chuan bo	1
+冰前冰原	bing qian bing yuan	1
+冰原孤峰	bing yuan gu feng	1
+冰期之时段	bing qi zhi shi duan	1
+冰期孑遗	bing qi jie yi	1
+冰期孑遗植物相	bing qi jie yi zhi wu xiang	1
+冰河侵蚀	bing he qin shi	1
+冰河地貌	bing he di mao	1
+冰河植物相	bing he zhi wu xiang	1
+冰蚀高原	bing shi gao yuan	1
+冰雪植物	bing xue zhi wu	1
+冰雪植物相	bing xue zhi wu xiang	1
+冰雪浮游生物	bing xue fu you sheng wu	1
+冷诱导产热	leng you dao chan re	1
+冷适应	leng shi ying	1
+冻原带	dong yuan dai	1
+冻敏感植物	dong min gan zhi wu	1
+净光合	jing guang he	1
+净光合作用	jing guang he zuo yong	1
+净初级生产比率	jing chu ji sheng chan bi lv	1
+净同化	jing tong hua	1
+净同化作用	jing tong hua zuo yong	1
+净增值率	jing zeng zhi lv	1
+净增加量	jing zeng jia liang	1
+净次级生产量	jing ci ji sheng chan liang	1
+净生产效率	jing sheng chan xiao lv	1
+净生产比率	jing sheng chan bi lv	1
+净生产率	jing sheng chan lv	1
+净生殖值	jing sheng zhi zhi	1
+净生物群系生产力	jing sheng wu qun xi sheng chan li	1
+净生长量	jing sheng zhang liang	1
+净辐射	jing fu she	1
+凋萎湿度	diao wei shi du	1
+凋落物分解袋	diao luo wu fen jie dai	1
+凌晨水势	ling chen shui shi	1
+减少者	jian shao zhe	1
+减犁系统	jian li xi tong	1
+减缩现象	jian suo xian xiang	1
+减耗环	jian hao huan	1
+凝聚潜能	ning ju qian neng	1
+凝视时间假说	ning shi shi jian jia shuo	1
+几何型族群增长	ji he xing zu qun zeng zhang	1
+几何增加率	ji he zeng jia lv	1
+几何增长率	ji he zeng zhang lv	1
+几何族群成长	ji he zu qun cheng zhang	1
+几率纸	ji lv zhi	1
+出生播迁	chu sheng bo qian	1
+出生散布	chu sheng san bu	1
+出生死亡比	chu sheng si wang bi	1
+刀耕火种农业	dao geng huo zhong nong ye	1
+分化系数	fen hua xi shu	1
+分区现象	fen qu xian xiang	1
+分娩季	fen mian ji	1
+分子微生物生态学	fen zi wei sheng wu sheng tai xue	1
+分子生态学	fen zi sheng tai xue	1
+分室化	fen shi hua	1
+分室模型	fen shi mo xing	1
+分室系统方法	fen shi xi tong fang fa	1
+分层逢机采样	fen ceng feng ji cai yang	1
+分布周缘	fen bu zhou yuan	1
+分布屏障	fen bu ping zhang	1
+分布样式	fen bu yang shi	1
+分布边缘地域	fen bu bian yuan di yu	1
+分支群	fen zhi qun	1
+分散储藏	fen san chu cang	1
+分散度指数	fen san du zhi shu	1
+分数对数转换	fen shu dui shu zhuan huan	1
+分枝演化	fen zhi yan hua	1
+分立世代	fen li shi dai	1
+分立随机变量	fen li sui ji bian liang	1
+分类单元	fen lei dan yuan	1
+分节现象	fen jie xian xiang	1
+分解速率	fen jie su lv	1
+刈后再生草	yi hou zai sheng cao	1
+刈后放牧	yi hou fang mu	1
+初级处理	chu ji chu li	1
+初级寄生物	chu ji ji sheng wu	1
+利亚诺植被	li ya nuo zhi bei	1
+利他性	li ta xing	1
+利他现象	li ta xian xiang	1
+利他素	li ta su	1
+利己传讯素	li ji chuan xun su	1
+利比希律	li bi xi lv	1
+利比希最低量定律	li bi xi zui di liang ding lv	1
+刮食者	gua shi zhe	1
+制约过程	zhi yue guo cheng	1
+刺激反应连锁	ci ji fan ying lian suo	1
+前冰期	qian bing qi	1
+前合子障碍	qian he zi zhang ai	1
+前巅峰	qian dian feng	1
+前巅峰群落	qian dian feng qun luo	1
+前极相	qian ji xiang	1
+前极相植被	qian ji xiang zhi bei	1
+前社会性	qian she hui xing	1
+前费洛蒙	qian fei luo meng	1
+前进演化	qian jin yan hua	1
+前进演替	qian jin yan ti	1
+前适应	qian shi ying	1
+剥蚀地景	bo shi di jing	1
+剩余生产量	sheng yu sheng chan liang	1
+剩余生产量模型	sheng yu sheng chan liang mo xing	1
+剪趾法	jian zhi fa	1
+副热带辐合	fu re dai fu he	1
+功能分化	gong neng fen hua	1
+功能性食物网	gong neng xing shi wu wang	1
+功能收敛假说	gong neng shou lian jia shuo	1
+功能生态位	gong neng sheng tai wei	1
+加里格灌丛	jia li ge guan cong	1
+动小球藻	dong xiao qiu zao	1
+动态生态学	dong tai sheng tai xue	1
+动态群集	dong tai qun ji	1
+动物体内生的	dong wu ti nei sheng de	1
+动物共生原球藻	dong wu gong sheng yuan qiu zao	1
+动物内散布	dong wu nei san bu	1
+动物区系演替	dong wu qu xi yan ti	1
+动物性浮游生物	dong wu xing fu you sheng wu	1
+动物散播	dong wu san bo	1
+动物流行病学	dong wu liu xing bing xue	1
+动物相相关因素	dong wu xiang xiang guan yin su	1
+动物社区系	dong wu she qu xi	1
+动物群聚	dong wu qun ju	1
+动物群集	dong wu qun ji	1
+动物顶极	dong wu ding ji	1
+势蒸发散量	shi zheng fa san liang	1
+势蒸发量	shi zheng fa liang	1
+匍匐地面芽植物	pu fu di mian ya zhi wu	1
+匍匐性植物	pu fu xing zhi wu	1
+匍匐性灌木	pu fu xing guan mu	1
+匍匐枝	pu fu zhi	1
+化合作用生物	hua he zuo yong sheng wu	1
+化合自营生物	hua he zi ying sheng wu	1
+化学不育剂	hua xue bu yu ji	1
+化学修复	hua xue xiu fu	1
+化学化石	hua xue hua shi	1
+化学营养的	hua xue ying yang de	1
+化学通信	hua xue tong xin	1
+化学防卫	hua xue fang wei	1
+化石化作用	hua shi hua zuo yong	1
+化石土壤	hua shi tu rang	1
+化石最盛层	hua shi zui sheng ceng	1
+化石生痕学	hua shi sheng hen xue	1
+化石相图	hua shi xiang tu	1
+化石碳	hua shi tan	1
+化石群聚	hua shi qun ju	1
+化石群集	hua shi qun ji	1
+化石遗骸群集	hua shi yi hai qun ji	1
+化粪池系统	hua fen chi xi tong	1
+化约模型	hua yue mo xing	1
+北大西洋震荡	bei da xi yang zhen dang	1
+北寒针叶林	bei han zhen ye lin	1
+北寒针叶林带	bei han zhen ye lin dai	1
+北方针叶林	bei fang zhen ye lin	1
+北方针叶林生物群系	bei fang zhen ye lin sheng wu qun xi	1
+北极地第三纪植物相	bei ji di di san ji zhi wu xiang	1
+北美草原	bei mei cao yuan	1
+北美高草草原	bei mei gao cao cao yuan	1
+北陆界	bei lu jie	1
+区位宽度	qu wei kuan du	1
+区位重叠	qu wei chong die	1
+区块停留时间	qu kuai ting liu shi jian	1
+区块动态理论	qu kuai dong tai li lun	1
+区块形状指数	qu kuai xing zhuang zhi shu	1
+区块性	qu kuai xing	1
+区域群丛	qu yu qun cong	1
+区外生物	qu wai sheng wu	1
+区系植物地理学	qu xi zhi wu di li xue	1
+十分之一定律	shi fen zhi yi ding lv	1
+十度商数	shi du shang shu	1
+千禧年生态系评估	qian xi nian sheng tai xi ping gu	1
+半内底生生物	ban nei di sheng sheng wu	1
+半地下植物	ban di xia zhi wu	1
+半寄生物	ban ji sheng wu	1
+半干旱性	ban gan han xing	1
+半月龄生殖周期	ban yue ling sheng zhi zhou qi	1
+半淡咸水	ban dan xian shui	1
+半腐生植物	ban fu sheng zhi wu	1
+半自然生态系	ban zi ran sheng tai xi	1
+半自然群集	ban zi ran qun ji	1
+半落叶林	ban luo ye lin	1
+半附生植物	ban fu sheng zhi wu	1
+协力作用	xie li zuo yong	1
+协同交互作用	xie tong jiao hu zuo yong	1
+协同狩猎	xie tong shou lie	1
+单位努力捕获量	dan wei nu li bu huo liang	1
+单位努力渔获量	dan wei nu li yu huo liang	1
+单位化	dan wei hua	1
+单位系统方法	dan wei xi tong fang fa	1
+单位补充渔获量	dan wei bu chong yu huo liang	1
+单体生物	dan ti sheng wu	1
+单元寄生	dan yuan ji sheng	1
+单循环性	dan xun huan xing	1
+单循环湖	dan xun huan hu	1
+单极峰假说	dan ji feng jia shuo	1
+单极峰理论	dan ji feng li lun	1
+单极峰群落	dan ji feng qun luo	1
+单极相	dan ji xiang	1
+单次繁殖	dan ci fan zhi	1
+单比特模型	dan bi te mo xing	1
+卡波艾拉林	ka bo ai la lin	1
+卵寄生者	luan ji sheng zhe	1
+卵生雌性	luan sheng ci xing	1
+卵黄营养的	luan huang ying yang de	1
+历史植物地理学	li shi zhi wu di li xue	1
+压力学说	ya li xue shuo	1
+压缩假说	ya suo jia shuo	1
+厌酸性	yan suan xing	1
+原位密度	yuan wei mi du	1
+原地生物修复	yuan di sheng wu xiu fu	1
+原始型合作	yuan shi xing he zuo	1
+原始林地	yuan shi lin di	1
+原生植物相	yuan sheng zhi wu xiang	1
+原生植物群落	yuan sheng zhi wu qun luo	1
+原生演替系列	yuan sheng yan ti xi lie	1
+原生病源菌	yuan sheng bing yuan jun	1
+去羧基作用	qu suo ji zuo yong	1
+友善行为	you shan xing wei	1
+双性群	shuang xing qun	1
+双感器趋向性	shuang gan qi qu xiang xing	1
+双极分布	shuang ji fen bu	1
+双足步行	shuang zu bu xing	1
+双足步行方式	shuang zu bu xing fang shi	1
+双重寄生	shuang chong ji sheng	1
+反向河口	fan xiang he kou	1
+反应时滞	fan ying shi zhi	1
+反荫蔽	fan yin bi	1
+发散共同演化	fa san gong tong yan hua	1
+发育低限	fa yu di xian	1
+发育低限温度	fa yu di xian wen du	1
+发育单位	fa yu dan wei	1
+发育反应	fa yu fan ying	1
+发育阈值	fa yu yu zhi	1
+发育零点	fa yu ling dian	1
+发芽力	fa ya li	1
+发酵层	fa jiao ceng	1
+取代行为	qu dai xing wei	1
+取食水流	qu shi shui liu	1
+取食部位	qu shi bu wei	1
+受动者	shou dong zhe	1
+受压木	shou ya mu	1
+变态类	bian tai lei	1
+变方分析	bian fang fen xi	1
+变温性	bian wen xing	1
+古代变迁植物相	gu dai bian qian zhi wu xiang	1
+古代水温	gu dai shui wen	1
+古代演替系列	gu dai yan ti xi lie	1
+古地磁现象	gu di ci xian xiang	1
+古湖沼学	gu hu zhao xue	1
+古演替系列	gu yan ti xi lie	1
+古生植物代	gu sheng zhi wu dai	1
+古生物群落	gu sheng wu qun luo	1
+古病理学	gu bing li xue	1
+古粪石学	gu fen shi xue	1
+古老植物	gu lao zhi wu	1
+古老特有性	gu lao te you xing	1
+古老特有种	gu lao te you zhong	1
+古趋性学	gu qu xing xue	1
+可利用度	ke li yong du	1
+可利用粮草面积	ke li yong liang cao mian ji	1
+可换置阳离子	ke huan zhi yang li zi	1
+可放养量	ke fang yang liang	1
+可测性状	ke ce xing zhuang	1
+可置换盐基	ke zhi huan yan ji	1
+可诱发反应	ke you fa fan ying	1
+史前归化植物	shi qian gui hua zhi wu	1
+叶面吸收	ye mian xi shou	1
+叶面积密度	ye mian ji mi du	1
+叶面积比	ye mian ji bi	1
+合适性假说	he shi xing jia shuo	1
+同主寄生	tong zhu ji sheng	1
+同义码	tong yi ma	1
+同功性	tong gong xing	1
+同功群	tong gong qun	1
+同化代谢	tong hua dai xie	1
+同化根	tong hua gen	1
+同化系统	tong hua xi tong	1
+同地越冬型	tong di yue dong xing	1
+同型同境群落	tong xing tong jing qun luo	1
+同型配子结合	tong xing pei zi jie he	1
+同域性	tong yu xing	1
+同塑性	tong su xing	1
+同性交配	tong xing jiao pei	1
+同性竞争	tong xing jing zheng	1
+同性间选汰	tong xing jian xuan tai	1
+同族群	tong zu qun	1
+同步作用	tong bu zuo yong	1
+同步大量结实	tong bu da liang jie shi	1
+同源性状	tong yuan xing zhuang	1
+同生消长系列	tong sheng xiao zhang xi lie	1
+同生演替系列	tong sheng yan ti xi lie	1
+同种同源基因	tong zhong tong yuan ji yin	1
+同类交配	tong lei jiao pei	1
+同类育种	tong lei yu zhong	1
+同胞关系	tong bao guan xi	1
+同龄林分	tong ling lin fen	1
+同龄群世代期间	tong ling qun shi dai qi jian	1
+同龄群生命表	tong ling qun sheng ming biao	1
+后冰期	hou bing qi	1
+后合子障碍	hou he zi zhang ai	1
+后天抗性	hou tian kang xing	1
+后幼虫期	hou you chong qi	1
+后继适应	hou ji shi ying	1
+后续年龄群	hou xu nian ling qun	1
+后续龄级	hou xu ling ji	1
+后蜂物质	hou feng wu zhi	1
+后蜂费洛蒙	hou feng fei luo meng	1
+向上效应	xiang shang xiao ying	1
+向下效应	xiang xia xiao ying	1
+向气性	xiang qi xing	1
+向氧性	xiang yang xing	1
+向水性	xiang shui xing	1
+含水土层	han shui tu ceng	1
+含磷岩	han lin yan	1
+吸光测定法	xi guang ce ding fa	1
+吸收根	xi shou gen	1
+吸汁液者	xi zhi ye zhe	1
+吸虫器	xi chong qi	1
+吸虫管	xi chong guan	1
+周年放牧	zhou nian fang mu	1
+周期性变动	zhou qi xing bian dong	1
+周期性增长量	zhou qi xing zeng zhang liang	1
+周期性浮游生物	zhou qi xing fu you sheng wu	1
+周期性消长	zhou qi xing xiao zhang	1
+周期性演替	zhou qi xing yan ti	1
+周期性现象	zhou qi xing xian xiang	1
+呼出气流	hu chu qi liu	1
+呼吸商数	hu xi shang shu	1
+呼吸损失	hu xi sun shi	1
+呼吸流	hu xi liu	1
+呼吸消耗量	hu xi xiao hao liang	1
+呼吸生物量比	hu xi sheng wu liang bi	1
+咸水浮游生物	xian shui fu you sheng wu	1
+哈温原则	ha wen yuan ze	1
+哈温平衡模式	ha wen ping heng mo shi	1
+哈莫克林	ha mo ke lin	1
+哥劳杰规则	ge lao jie gui ze	1
+啃养量	ken yang liang	1
+啃植者	ken zhi zhe	1
+啃食促进	ken shi cu jin	1
+啃食偏好性	ken shi pian hao xing	1
+啃食性草食动物	ken shi xing cao shi dong wu	1
+啃食系统	ken shi xi tong	1
+啃食食物链	ken shi shi wu lian	1
+啄击权	zhuo ji quan	1
+商用渔业	shang yong yu ye	1
+喙状沙洲	hui zhuang sha zhou	1
+喜土的	xi tu de	1
+喜湿的	xi shi de	1
+嗅觉仪	xiu jue yi	1
+嗅觉指数	xiu jue zhi shu	1
+嗜光的	shi guang de	1
+嗜冷性	shi leng xing	1
+嗜压性	shi ya xing	1
+嗜寒性	shi han xing	1
+嗜寒生物	shi han sheng wu	1
+嗜捕性	shi bu xing	1
+嗜氮植物	shi dan zhi wu	1
+嗜氮植被	shi dan zhi bei	1
+嗜流性植被	shi liu xing zhi bei	1
+嗜深性	shi shen xing	1
+嗜灰烬真菌	shi hui jin zhen jun	1
+嗜热性	shi re xing	1
+嗜热生物	shi re sheng wu	1
+嗜热的	shi re de	1
+嗜盐菌纲	shi yan jun gang	1
+嗜石灰性	shi shi hui xing	1
+嗜石灰植物	shi shi hui zhi wu	1
+嗜碱性植被	shi jian xing zhi bei	1
+嗜腐生物	shi fu sheng wu	1
+嗜酸性植被	shi suan xing zhi bei	1
+嗜酸的	shi suan de	1
+嗜钙植物	shi gai zhi wu	1
+嗜雨植物	shi yu zhi wu	1
+嗜雪植物	shi xue zhi wu	1
+嘴状沙洲	zui zhuang sha zhou	1
+四碳光合作用	si tan guang he zuo yong	1
+四碳植物	si tan zhi wu	1
+回音定位	hui yin ding wei	1
+回馈环	hui kui huan	1
+团体狩猎	tuan ti shou lie	1
+固定行为模式	gu ding xing wei mo shi	1
+固有种	gu you zhong	1
+固有防御	gu you fang yu	1
+固氮生物	gu dan sheng wu	1
+固着性动物	gu zhuo xing dong wu	1
+固碳作用	gu tan zuo yong	1
+国际水文发展十年计划	guo ji shui wen fa zhan shi nian ji hua	1
+国际环境科学委员会	guo ji huan jing ke xue wei yuan hui	1
+国际生态学协会	guo ji sheng tai xue xie hui	1
+国际生物学计划	guo ji sheng wu xue ji hua	1
+国际生物科学联合会	guo ji sheng wu ke xue lian he hui	1
+国际科学联合会总会	guo ji ke xue lian he hui zong hui	1
+国际科学联合会理事会	guo ji ke xue lian he hui li shi hui	1
+国际野生水禽研究局	guo ji ye sheng shui qin yan jiu ju	1
+国际长期生态研究	guo ji chang qi sheng tai yan jiu	1
+国际鸟类保护协会	guo ji niao lei bao hu xie hui	1
+图标样方	tu biao yang fang	1
+图点采样	tu dian cai yang	1
+圆锥树型	yuan zhui shu xing	1
+圆顶状沼泽	yuan ding zhuang zhao ze	1
+圈养繁殖	juan yang fan zhi	1
+土冰丘	tu bing qiu	1
+土地使用规划	tu di shi yong gui hua	1
+土地再造	tu di zai zao	1
+土块密度	tu kuai mi du	1
+土壤凋萎系数	tu rang diao wei xi shu	1
+土壤剖面标本	tu rang pou mian biao ben	1
+土壤劣化	tu rang lie hua	1
+土壤化育	tu rang hua yu	1
+土壤化育作用	tu rang hua yu zuo yong	1
+土壤化育过程	tu rang hua yu guo cheng	1
+土壤反应	tu rang fan ying	1
+土壤发生演替	tu rang fa sheng yan ti	1
+土壤因数	tu rang yin shu	1
+土壤地层学	tu rang di ceng xue	1
+土壤容重	tu rang rong zhong	1
+土壤密实度	tu rang mi shi du	1
+土壤形态	tu rang xing tai	1
+土壤形态学	tu rang xing tai xue	1
+土壤性极峰相	tu rang xing ji feng xiang	1
+土壤性极峰相群集	tu rang xing ji feng xiang qun ji	1
+土壤性群集	tu rang xing qun ji	1
+土壤成带性	tu rang cheng dai xing	1
+土壤有效水	tu rang you xiao shui	1
+土壤杀菌	tu rang sha jun	1
+土壤极峰相	tu rang ji feng xiang	1
+土壤检验	tu rang jian yan	1
+土壤毛管水	tu rang mao guan shui	1
+土壤水分张力度	tu rang shui fen zhang li du	1
+土壤水常数	tu rang shui chang shu	1
+土壤水枯竭	tu rang shui ku jie	1
+土壤水特性曲线	tu rang shui te xing qu xian	1
+土壤污染指数	tu rang wu ran zhi shu	1
+土壤生产力	tu rang sheng chan li	1
+土壤碱化作用	tu rang jian hua zuo yong	1
+土壤联域	tu rang lian yu	1
+土壤自由水	tu rang zi you shui	1
+土壤蠕动	tu rang ru dong	1
+土壤诊断	tu rang zhen duan	1
+土层风化物	tu ceng feng hua wu	1
+地上部净生产力	di shang bu jing sheng chan li	1
+地下动物	di xia dong wu	1
+地下水动物相	di xia shui dong wu xiang	1
+地下生的	di xia sheng de	1
+地中海果实蝇性诱剂	di zhong hai guo shi ying xing you ji	1
+地力级	di li ji	1
+地壳外围部	di qiao wai wei bu	1
+地带性气候	di dai xing qi hou	1
+地形因数	di xing yin shu	1
+地形土壤极相	di xing tu rang ji xiang	1
+地形性极相	di xing xing ji xiang	1
+地形性雪线	di xing xing xue xian	1
+地形渐变群	di xing jian bian qun	1
+地形障碍	di xing zhang ai	1
+地方性密度	di fang xing mi du	1
+地景生态学	di jing sheng tai xue	1
+地景过程	di jing guo cheng	1
+地理分布范围	di li fen bu fan wei	1
+地理分隔	di li fen ge	1
+地理分隔作用	di li fen ge zuo yong	1
+地理分隔模式	di li fen ge mo shi	1
+地理分隔现象	di li fen ge xian xiang	1
+地理取向过程分析	di li qu xiang guo cheng fen xi	1
+地理性变异	di li xing bian yi	1
+地理性梯度变异	di li xing ti du bian yi	1
+地理性消长	di li xing xiao zhang	1
+地理性渐变群	di li xing jian bian qun	1
+地理性演替	di li xing yan ti	1
+地理生态型	di li sheng tai xing	1
+地理生态学	di li sheng tai xue	1
+地表有机层	di biao you ji ceng	1
+地表植被	di biao zhi bei	1
+地表流	di biao liu	1
+地质化学	di zhi hua xue	1
+地面植被层	di mian zhi bei ceng	1
+地面芽植物	di mian ya zhi wu	1
+均方距离	jun fang ju li	1
+均等性	jun deng xing	1
+均衡假说	jun heng jia shuo	1
+均衡多态性	jun heng duo tai xing	1
+均质系数	jun zhi xi shu	1
+坎波草原	kan bo cao yuan	1
+块礁群	kuai jiao qun	1
+块茎地下植物	kuai jing di xia zhi wu	1
+垂直分层	chui zhi fen ceng	1
+垂直气候带	chui zhi qi hou dai	1
+垂直生命表	chui zhi sheng ming biao	1
+垫状藓苔	dian zhuang xian tai	1
+埃尔顿金字塔	ai er dun jin zi ta	1
+埋葬化石群	mai zang hua shi qun	1
+埋葬堆积学	mai zang dui ji xue	1
+域外保育	yu wai bao yu	1
+域外生物修复	yu wai sheng wu xiu fu	1
+培养皿培养	pei yang min pei yang	1
+培养皿计数法	pei yang min ji shu fa	1
+基因亚族群	ji yin ya zu qun	1
+基因多样性指数	ji yin duo yang xing zhi shu	1
+基因扩散	ji yin kuo san	1
+基因水平转移	ji yin shui ping zhuan yi	1
+基因漂变	ji yin piao bian	1
+基因生态同类群	ji yin sheng tai tong lei qun	1
+基因生态学	ji yin sheng tai xue	1
+基塘系统	ji tang xi tong	1
+基塘系统地景	ji tang xi tong di jing	1
+基底力	ji di li	1
+基底势能	ji di shi neng	1
+基改生物	ji gai sheng wu	1
+基本温度	ji ben wen du	1
+基本生态位	ji ben sheng tai wei	1
+基流量	ji liu liang	1
+基盖度	ji gai du	1
+基础生产力	ji chu sheng chan li	1
+基础生产量	ji chu sheng chan liang	1
+基群丛	ji qun cong	1
+基质摄食者	ji zhi she shi zhe	1
+堆积物外生的	dui ji wu wai sheng de	1
+堤后林泽	di hou lin ze	1
+堤后泥沼	di hou ni zhao	1
+堤后草泽	di hou cao ze	1
+增益作物	zeng yi zuo wu	1
+声音沟通	sheng yin gou tong	1
+壶状坑	hu zhuang keng	1
+复周期性	fu zhou qi xing	1
+复层林	fu ceng lin	1
+复式火山	fu shi huo shan	1
+复返迁移	fu fan qian yi	1
+夏季休耕地	xia ji xiu geng di	1
+夏滞育	xia zhi yu	1
+夏绿林	xia lu lin	1
+外内生菌根	wai nei sheng jun gen	1
+外动性土壤	wai dong xing tu rang	1
+外动性演替	wai dong xing yan ti	1
+外发性周期	wai fa xing zhou qi	1
+外因动力演替	wai yin dong li yan ti	1
+外寄生物	wai ji sheng wu	1
+外显竞争	wai xian jing zheng	1
+外来土壤动物	wai lai tu rang dong wu	1
+外来植物相	wai lai zhi wu xiang	1
+外渗透	wai shen tou	1
+外温动物	wai wen dong wu	1
+外源化合物	wai yuan hua he wu	1
+外源适应	wai yuan shi ying	1
+外生菌根	wai sheng jun gen	1
+外花蜜线	wai hua mi xian	1
+外营养的	wai ying yang de	1
+外表寄生	wai biao ji sheng	1
+外附生的	wai fu sheng de	1
+多分叉	duo fen cha	1
+多境起源现象	duo jing qi yuan xian xiang	1
+多寄生	duo ji sheng	1
+多年生型	duo nian sheng xing	1
+多年生禾草	duo nian sheng he cao	1
+多循环湖	duo xun huan hu	1
+多态性基因座	duo tai xing ji yin zuo	1
+多态演化	duo tai yan hua	1
+多期起源	duo qi qi yuan	1
+多树热带草原	duo shu re dai cao yuan	1
+多样性梯度	duo yang xing ti du	1
+多样性比	duo yang xing bi	1
+多次寄生	duo ci ji sheng	1
+多父源性	duo fu yuan xing	1
+多盐的	duo yan de	1
+多磷盐细菌	duo lin yan xi jun	1
+多边形泥块	duo bian xing ni kuai	1
+多配偶制	duo pei ou zhi	1
+多配的	duo pei de	1
+多雌创巢	duo ci chuang chao	1
+多雌性	duo ci xing	1
+多食者	duo shi zhe	1
+夜间迁移	ye jian qian yi	1
+大发生	da fa sheng	1
+大块漂浮植物	da kuai piao fu zhi wu	1
+大型浮游性植物	da xing fu you xing zhi wu	1
+大型消费者	da xing xiao fei zhe	1
+大气动力法	da qi dong li fa	1
+大气库	da qi ku	1
+大洋性浮游生物	da yang xing fu you sheng wu	1
+大洋表层	da yang biao ceng	1
+大海洋生态系	da hai yang sheng tai xi	1
+大肠产气菌类	da chang chan qi jun lei	1
+大陆性冰川	da lu xing bing chuan	1
+大陆性岛屿	da lu xing dao yu	1
+大陆漂移假说	da lu piao yi jia shuo	1
+大陆隆起	da lu long qi	1
+天然下种	tian ran xia zhong	1
+天然杂种	tian ran za zhong	1
+天然林更新	tian ran lin geng xin	1
+天然疏伐	tian ran shu fa	1
+天然防治	tian ran fang zhi	1
+天狗巢病	tian gou chao bing	1
+太平洋两岸分布	tai ping yang liang an fen bu	1
+太阳紫外辐射	tai yang zi wai fu she	1
+太阳能值	tai yang neng zhi	1
+太阳赤道	tai yang chi dao	1
+太阳跟踪	tai yang gen zong	1
+太阳辐射曲线	tai yang fu she qu xian	1
+套袋法	tao dai fa	1
+奠基族群	dian ji zu qun	1
+奠基者事件	dian ji zhe shi jian	1
+奠基者原理	dian ji zhe yuan li	1
+奠基者效应	dian ji zhe xiao ying	1
+奠基者族群	dian ji zhe zu qun	1
+奢侈吸收	she chi xi shou	1
+奴役现象	nu yi xian xiang	1
+好动种类	hao dong zhong lei	1
+好氧性植物	hao yang xing zhi wu	1
+妥协行为	tuo xie xing wei	1
+妻妾群	qi qie qun	1
+威吓姿势	wei he zi shi	1
+婚后飞行	hun hou fei xing	1
+媒介昆虫	mei jie kun chong	1
+媒介者防治	mei jie zhe fang zhi	1
+嫌压性	xian ya xing	1
+嫌城市植物	xian cheng shi zhi wu	1
+嫌湿的	xian shi de	1
+嫌石灰性	xian shi hui xing	1
+嫌石灰植物	xian shi hui zhi wu	1
+嫌酸的	xian suan de	1
+嫌钙植物	xian gai zhi wu	1
+嫌雪植物	xian xue zhi wu	1
+孑遗分布区	jie yi fen bu qu	1
+孑遗植物相	jie yi zhi wu xiang	1
+孑遗特有种	jie yi te you zhong	1
+孑遗群集	jie yi qun ji	1
+存证标本	cun zheng biao ben	1
+季相变迁	ji xiang bian qian	1
+季节周期性	ji jie zhou qi xing	1
+季节性律动	ji jie xing lv dong	1
+季节性洄游	ji jie xing hui you	1
+季节性迁徙	ji jie xing qian xi	1
+季节性迁移	ji jie xing qian yi	1
+季节移牧	ji jie yi mu	1
+季风林	ji feng lin	1
+季风林丛	ji feng lin cong	1
+孤立栖地	gu li qi di	1
+孤雌生无翅雌虫	gu ci sheng wu chi ci chong	1
+定向天择	ding xiang tian ze	1
+定向选汰	ding xiang xuan tai	1
+定型群体	ding xing qun ti	1
+定性特征	ding xing te zheng	1
+定性评估	ding xing ping gu	1
+定量遗传	ding liang yi chuan	1
+实测密度	shi ce mi du	1
+实用土壤学	shi yong tu rang xue	1
+实际出生率	shi ji chu sheng lv	1
+实际死亡率	shi ji si wang lv	1
+实际蒸散	shi ji zheng san	1
+客居现象	ke ju xian xiang	1
+客居生物	ke ju sheng wu	1
+害虫压力假说	hai chong ya li jia shuo	1
+害虫综合防治	hai chong zong he fang zhi	1
+家蝇性诱剂	jia ying xing you ji	1
+家计型渔业	jia ji xing yu ye	1
+容积计数法	rong ji ji shu fa	1
+容许日摄取量	rong xu ri she qu liang	1
+容许量	rong xu liang	1
+宾主共栖	bin zhu gong qi	1
+宿主种类范围	su zhu zhong lei fan wei	1
+宿主范围	su zhu fan wei	1
+寄主专一性	ji zhu zhuan yi xing	1
+寄主适合性	ji zhu shi he xing	1
+寄主选择	ji zhu xuan ze	1
+寄生性昆虫	ji sheng xing kun chong	1
+寄生链	ji sheng lian	1
+寄生食物链	ji sheng shi wu lian	1
+密度依变	mi du yi bian	1
+密度依变因数	mi du yi bian yin shu	1
+密度依存	mi du yi cun	1
+密度关联过程	mi du guan lian guo cheng	1
+密度扰动因数	mi du rao dong yin shu	1
+密度效应	mi du xiao ying	1
+密度无关因数	mi du wu guan yin shu	1
+密度无关控制	mi du wu guan kong zhi	1
+密度比例因数	mi du bi li yin shu	1
+密度比率	mi du bi lv	1
+密度相关因数	mi du xiang guan yin shu	1
+密度管制反应	mi du guan zhi fan ying	1
+密度管制因数	mi du guan zhi yin shu	1
+富盐水	fu yan shui	1
+富矿物深泥沼	fu kuang wu shen ni zhao	1
+富集培养	fu ji pei yang	1
+寒冷系数	han leng xi shu	1
+寒地植物	han di zhi wu	1
+寒带浮游生物	han dai fu you sheng wu	1
+寒漠群落	han mo qun luo	1
+寡养的	gua yang de	1
+寡循环湖	gua xun huan hu	1
+寡污水带	gua wu shui dai	1
+寡污水的	gua wu shui de	1
+寡污生物	gua wu sheng wu	1
+寡盐的	gua yan de	1
+寡食性动物	gua shi xing dong wu	1
+寡食者	gua shi zhe	1
+对抗竞争	dui kang jing zheng	1
+对流循环	dui liu xun huan	1
+对流性气流	dui liu xing qi liu	1
+对照值	dui zhao zhi	1
+对照点	dui zhao dian	1
+封闭生态系统	feng bi sheng tai xi tong	1
+封闭群集	feng bi qun ji	1
+小围场	xiao wei chang	1
+小型地上植物	xiao xing di shang zhi wu	1
+小林区	xiao lin qu	1
+小球茎	xiao qiu jing	1
+小社群	xiao she qun	1
+就地保育	jiu di bao yu	1
+就地生物修复	jiu di sheng wu xiu fu	1
+尸养寄生物	shi yang ji sheng wu	1
+尸食性	shi shi xing	1
+尺寸等级	chi cun deng ji	1
+局部循环湖	ju bu xun huan hu	1
+层化作用	ceng hua zuo yong	1
+层序采样	ceng xu cai yang	1
+居留种	ju liu zhong	1
+屋顶庭园	wu ding ting yuan	1
+屏障效应	ping zhang xiao ying	1
+屏障沙滩	ping zhang sha tan	1
+屑粒化	xie li hua	1
+展延复利律	zhan yan fu li lv	1
+山地生物区系	shan di sheng wu qu xi	1
+山麓地带	shan lu di dai	1
+山麓带	shan lu dai	1
+岛屿生物地理学说	dao yu sheng wu di li xue shuo	1
+岩生植被	yan sheng zhi bei	1
+岩生演替系列	yan sheng yan ti xi lie	1
+岩生的	yan sheng de	1
+岩石附生生物相	yan shi fu sheng sheng wu xiang	1
+岩石附生的	yan shi fu sheng de	1
+岩隙植物	yan xi zhi wu	1
+岩隙生物相	yan xi sheng wu xiang	1
+岸前沙丘	an qian sha qiu	1
+崩石堆	beng shi dui	1
+嵌块体	qian kuai ti	1
+嵌块体停留时间	qian kuai ti ting liu shi jian	1
+嵌块体动态理论	qian kuai ti dong tai li lun	1
+嵌块体形状指数	qian kuai ti xing zhuang zhi shu	1
+嵌块体性	qian kuai ti xing	1
+嵌镶型群集	qian xiang xing qun ji	1
+巅峰群落	dian feng qun luo	1
+州有林	zhou you lin	1
+巢寄生者	chao ji sheng zhe	1
+巢式样方法	chao shi yang fang fa	1
+工业代谢评估	gong ye dai xie ping gu	1
+工业生态学	gong ye sheng tai xue	1
+工业生态系	gong ye sheng tai xi	1
+工业黑化	gong ye hei hua	1
+工业黑化现象	gong ye hei hua xian xiang	1
+巨藻床	ju zao chuang	1
+巨量养分	ju liang yang fen	1
+己诱剂	ji you ji	1
+巴西干草原	ba xi gan cao yuan	1
+巴西旱生草原	ba xi han sheng cao yuan	1
+巴西稀树草原	ba xi xi shu cao yuan	1
+帕尔莫高原	pa er mo gao yuan	1
+带状植被	dai zhuang zhi bei	1
+带状耕作	dai zhuang geng zuo	1
+席位宽度	xi wei kuan du	1
+席位重叠	xi wei chong die	1
+常绿季节林	chang lv ji jie lin	1
+常绿群落	chang lv qun luo	1
+常绿草本群落	chang lv cao ben qun luo	1
+常绿针叶林	chang lv zhen ye lin	1
+常绿针叶林带	chang lv zhen ye lin dai	1
+常绿阔叶林带	chang lv kuo ye lin dai	1
+常绿阔叶林群落	chang lv kuo ye lin qun luo	1
+常雨乔木群落	chang yu qiao mu qun luo	1
+常雨木本群落	chang yu mu ben qun luo	1
+常雨灌木群落	chang yu guan mu qun luo	1
+幅射性同位素	fu she xing tong wei su	1
+干性草甸	gan xing cao dian	1
+干扰性极峰相	gan rao xing ji feng xiang	1
+干扰性竞争	gan rao xing jing zheng	1
+干沉降	gan chen jiang	1
+干热的	gan re de	1
+干燥散热	gan zao san re	1
+干燥热风	gan zao re feng	1
+干物产量	gan wu chan liang	1
+干生动物	gan sheng dong wu	1
+干生演替	gan sheng yan ti	1
+干生花	gan sheng hua	1
+干生花现象	gan sheng hua xian xiang	1
+干花现象	gan hua xian xiang	1
+干草地	gan cao di	1
+干荒地植物	gan huang di zhi wu	1
+干荒漠	gan huang mo	1
+平准点	ping zhun dian	1
+平均世代时间	ping jun shi dai shi jian	1
+平均拥挤度	ping jun yong ji du	1
+平均最近邻距	ping jun zui jin lin ju	1
+平均联结法	ping jun lian jie fa	1
+平均龄期	ping jun ling qi	1
+平板测量法	ping ban ce liang fa	1
+平行群集	ping xing qun ji	1
+平衡多态现象	ping heng duo tai xian xiang	1
+平衡密度	ping heng mi du	1
+平衡渔获量	ping heng yu huo liang	1
+平衡等值线	ping heng deng zhi xian	1
+平衡细胞	ping heng xi bao	1
+平面成层构造	ping mian cheng ceng gou zao	1
+平面相对光度	ping mian xiang dui guang du	1
+平面降水量	ping mian jiang shui liang	1
+年代面积假说	nian dai mian ji jia shuo	1
+年周期变动	nian zhou qi bian dong	1
+年平均吸收量	nian ping jun xi shou liang	1
+年平均摄取量	nian ping jun she qu liang	1
+年收支	nian shou zhi	1
+年热收支	nian re shou zhi	1
+年级群	nian ji qun	1
+年级群分析	nian ji qun fen xi	1
+年轮学	nian lun xue	1
+年龄别出生率	nian ling bie chu sheng lv	1
+年龄别存活率	nian ling bie cun huo lv	1
+年龄别生命表	nian ling bie sheng ming biao	1
+年龄别生殖力	nian ling bie sheng zhi li	1
+年龄别繁殖力	nian ling bie fan zhi li	1
+年龄塔	nian ling ta	1
+年龄结构模式	nian ling jie gou mo shi	1
+年龄鉴定	nian ling jian ding	1
+年龄鉴定形质	nian ling jian ding xing zhi	1
+幼体发育	you ti fa yu	1
+幼体生殖	you ti sheng zhi	1
+幼虫龄期	you chong ling qi	1
+幼龄期	you ling qi	1
+幼龄林分	you ling lin fen	1
+幼龄林生长	you ling lin sheng zhang	1
+广泛流行病	guang fan liu xing bing	1
+应用生态学	ying yong sheng tai xue	1
+底层卵	di ceng luan	1
+底栖动物相	di qi dong wu xiang	1
+底质摄食者	di zhi she shi zhe	1
+废弃物再循环	fei qi wu zai xun huan	1
+延迟性密度依变因数	yan chi xing mi du yi bian yin shu	1
+开放群落概念	kai fang qun luo gai nian	1
+开阔沼泽地	kai kuo zhao ze di	1
+异位化石	yi wei hua shi	1
+异体受精	yi ti shou jing	1
+异养层	yi yang ceng	1
+异养湖	yi yang hu	1
+异养演替	yi yang yan ti	1
+异化代谢	yi hua dai xie	1
+异发性	yi fa xing	1
+异域性	yi yu xing	1
+异性间选汰	yi xing jian xuan tai	1
+异时发生	yi shi fa sheng	1
+异株异花受粉	yi zhu yi hua shou fen	1
+异生物质	yi sheng wu zhi	1
+异相动态发育	yi xiang dong tai fa yu	1
+异花受粉	yi hua shou fen	1
+异营型湖泊	yi ying xing hu po	1
+异营层	yi ying ceng	1
+异营性消长	yi ying xing xiao zhang	1
+异营性演替	yi ying xing yan ti	1
+异营生物	yi ying sheng wu	1
+异质性指数	yi zhi xing zhi shu	1
+弹夹器	dan jia qi	1
+强森昆虫吸集器	qiang sen kun chong xi ji qi	1
+归化植物	gui hua zhi wu	1
+当地原生有害生物	dang di yuan sheng you hai sheng wu	1
+当年吸收量	dang nian xi shou liang	1
+形态测量形质	xing tai ce liang xing zhi	1
+形态浮游生物	xing tai fu you sheng wu	1
+形态演化	xing tai yan hua	1
+形质置换	xing zhi zhi huan	1
+彩票学说	cai piao xue shuo	1
+彩票式竞争	cai piao shi jing zheng	1
+彭巴草原	peng ba cao yuan	1
+循环库	xun huan ku	1
+循环极相	xun huan ji xiang	1
+微动物相	wei dong wu xiang	1
+微栖地带	wei qi di dai	1
+微植物相	wei zhi wu xiang	1
+微消长	wei xiao zhang	1
+微消长系列	wei xiao zhang xi lie	1
+微游泳生物	wei you yong sheng wu	1
+微演替	wei yan ti	1
+微演替系列	wei yan ti xi lie	1
+微生态学	wei sheng tai xue	1
+微生态系	wei sheng tai xi	1
+微生物混凝剂	wei sheng wu hun ning ji	1
+微生物环	wei sheng wu huan	1
+微生物相	wei sheng wu xiang	1
+微生物食物环	wei sheng wu shi wu huan	1
+微生物食物网	wei sheng wu shi wu wang	1
+微管水	wei guan shui	1
+微管法	wei guan fa	1
+微藻类	wei zao lei	1
+微量养分	wei liang yang fen	1
+德索叙尔效应	de suo xu er xiao ying	1
+必要养分	bi yao yang fen	1
+怀胎次数	huai tai ci shu	1
+急性剂量	ji xing ji liang	1
+急性毒作用	ji xing du zuo yong	1
+急性毒性试验	ji xing du xing shi yan	1
+急流动物相	ji liu dong wu xiang	1
+急流环境	ji liu huan jing	1
+急转演替	ji zhuan yan ti	1
+性别间选汰	xing bie jian xuan tai	1
+性状释放	xing zhuang shi fang	1
+性皮肿胀	xing pi zhong zhang	1
+性腺体重指数	xing xian ti zhong zhi shu	1
+性费洛蒙	xing fei luo meng	1
+怯捕性	qie bu xing	1
+总体密度	zong ti mi du	1
+总体论	zong ti lun	1
+总光合作用量	zong guang he zuo yong liang	1
+总分层群落	zong fen ceng qun luo	1
+总基础生产力	zong ji chu sheng chan li	1
+总容许渔获量	zong rong xu yu huo liang	1
+总有机物	zong you ji wu	1
+总生产率	zong sheng chan lv	1
+总辐射量	zong fu she liang	1
+总适存度	zong shi cun du	1
+恋家性	lian jia xing	1
+恒定角度趋向性	heng ding jiao du qu xiang xing	1
+恒有种	heng you zhong	1
+恒水性植物	heng shui xing zhi wu	1
+恒渗透压动物	heng shen tou ya dong wu	1
+恒渗透压的	heng shen tou ya de	1
+恒雪带	heng xue dai	1
+恳求展示	ken qiu zhan shi	1
+悬浮沉积物	xuan fu chen ji wu	1
+悬浮物摄食	xuan fu wu she shi	1
+惊吓效应	jing xia xiao ying	1
+惠特克指数	hui te ke zhi shu	1
+意图动作	yi tu dong zuo	1
+感受性模型	gan shou xing mo xing	1
+感受指数	gan shou zhi shu	1
+慢性毒	man xing du	1
+成土演替	cheng tu yan ti	1
+成土过程	cheng tu guo cheng	1
+成带现象	cheng dai xian xiang	1
+成虫羽化节律	cheng chong yu hua jie lv	1
+成铵作用	cheng an zuo yong	1
+成长性过渔	cheng zhang xing guo yu	1
+截断分布	jie duan fen bu	1
+戴马通尼干燥指数	dai ma tong ni gan zao zhi shu	1
+托卵寄生	tuo luan ji sheng	1
+托卵寄生者	tuo luan ji sheng zhe	1
+扩大异速生长	kuo da yi su sheng zhang	1
+扩张族群	kuo zhang zu qun	1
+扩散费洛蒙	kuo san fei luo meng	1
+扫网面积	sao wang mian ji	1
+扰动嵌块	rao dong qian kuai	1
+批量培养法	pi liang pei yang fa	1
+技能性渔业	ji neng xing yu ye	1
+技艺型渔业	ji yi xing yu ye	1
+抑食物质	yi shi wu zhi	1
+抗代谢物质	kang dai xie wu zhi	1
+抗性适应	kang xing shi ying	1
+抗生现象	kang sheng xian xiang	1
+抗虫性	kang chong xing	1
+抗霜性	kang shuang xing	1
+抗食物质	kang shi wu zhi	1
+报偿不对称	bao chang bu dui chen	1
+报偿反馈	bao chang fan kui	1
+拉马克主义	la ma ke zhu yi	1
+拓殖循环	tuo zhi xun huan	1
+拓殖曲线	tuo zhi qu xian	1
+拓殖速率	tuo zhi su lv	1
+拟人主义	ni ren zhu yi	1
+拟寄生物	ni ji sheng wu	1
+拟寄生物群	ni ji sheng wu qun	1
+拟尺蠖性诱引剂	ni chi huo xing you yin ji	1
+拟态集团	ni tai ji tuan	1
+拥挤效应	yong ji xiao ying	1
+拦砂坝	lan sha ba	1
+拮抗现象	jie kang xian xiang	1
+拷贝生长	kao bei sheng zhang	1
+持续渔获量	chi xu yu huo liang	1
+持续稳定性群集	chi xu wen ding xing qun ji	1
+指向植物	zhi xiang zhi wu	1
+指数因数	zhi shu yin shu	1
+指数型成长	zhi shu xing cheng zhang	1
+指数型族群成长	zhi shu xing zu qun cheng zhang	1
+指数性分布	zhi shu xing fen bu	1
+指数性分散	zhi shu xing fen san	1
+指针群聚	zhi zhen qun ju	1
+按龄分群	an ling fen qun	1
+挖蚀盆地	wa shi pen di	1
+捉放法	zhuo fang fa	1
+捕食假说	bu shi jia shuo	1
+捕食压力	bu shi ya li	1
+捕食庇护所	bu shi bi hu suo	1
+捕食性昆虫	bu shi xing kun chong	1
+捕食性鸟类之巢	bu shi xing niao lei zhi chao	1
+捕食效率	bu shi xiao lv	1
+捕食者转换	bu shi zhe zhuan huan	1
+捕食者饱食效应	bu shi zhe bao shi xiao ying	1
+捕食补偿	bu shi bu chang	1
+捕食风险	bu shi feng xian	1
+损害容许水准	sun hai rong xu shui zhun	1
+损耗环	sun hao huan	1
+掉落式陷阱	diao luo shi xian jing	1
+排泄作用	pai xie zuo yong	1
+掠夺费洛蒙	lve duo fei luo meng	1
+接触性化学物质	jie chu xing hua xue wu zhi	1
+接触性性费洛蒙	jie chu xing xing fei luo meng	1
+控制焚烧	kong zhi fen shao	1
+控制论系统	kong zhi lun xi tong	1
+推理成长	tui li cheng zhang	1
+推理方程序	tui li fang cheng xu	1
+推理曲线	tui li qu xian	1
+推理曲线式族群成长	tui li qu xian shi zu qun cheng zhang	1
+推理曲线成长方程序	tui li qu xian cheng zhang fang cheng xu	1
+掩盖效应	yan gai xiao ying	1
+搜索形象	sou suo xing xiang	1
+摄食习性	she shi xi xing	1
+摄食关系	she shi guan xi	1
+摄食垂直移动	she shi chui zhi yi dong	1
+摄食学说	she shi xue shuo	1
+摄食底栖生物者	she shi di qi sheng wu zhe	1
+摄食生态位	she shi sheng tai wei	1
+摄食生物学	she shi sheng wu xue	1
+摄食行为	she shi xing wei	1
+摆荡行为	bai dang xing wei	1
+摩擦发音	mo ca fa yin	1
+撒勃尔群落	sa bo er qun luo	1
+播散体	bo san ti	1
+播散体类型	bo san ti lei xing	1
+播种床	bo zhong chuang	1
+播种草地	bo zhong cao di	1
+播迁前死亡率	bo qian qian si wang lv	1
+播迁前种子被捕食	bo qian qian zhong zi bei bu shi	1
+播迁前种子被捕食现象	bo qian qian zhong zi bei bu shi xian xiang	1
+支序学	zhi xu xue	1
+支序群	zhi xu qun	1
+支柱气根	zhi zhu qi gen	1
+支系内适应	zhi xi nei shi ying	1
+支系发生	zhi xi fa sheng	1
+收割法	shou ge fa	1
+收获法	shou huo fa	1
+攻击交互	gong ji jiao hu	1
+放射定年法	fang she ding nian fa	1
+放射性估年法	fang she xing gu nian fa	1
+放射性显影	fang she xing xian ying	1
+放射性示踪物测定法	fang she xing shi zong wu ce ding fa	1
+放射核种	fang she he zhong	1
+放射生态学	fang she sheng tai xue	1
+放牧地指针生物	fang mu di zhi zhen sheng wu	1
+效率因数	xiao lv yin shu	1
+敌对作用	di dui zuo yong	1
+敌对展示	di dui zhan shi	1
+散居型	san ju xing	1
+散布力	san bu li	1
+散布繁殖体	san bu fan zhi ti	1
+散播多态性	san bo duo tai xing	1
+数值分类	shu zhi fen lei	1
+数值反应	shu zhi fan ying	1
+数学生态学	shu xue sheng tai xue	1
+数量反应	shu liang fan ying	1
+数量金字塔	shu liang jin zi ta	1
+整体性模型	zheng ti xing mo xing	1
+斑块停留时间	ban kuai ting liu shi jian	1
+斑块动态理论	ban kuai dong tai li lun	1
+斑块形状指数	ban kuai xing zhuang zhi shu	1
+斑块性	ban kuai xing	1
+斜度计	xie du ji	1
+斜温层	xie wen ceng	1
+断续演化	duan xu yan hua	1
+斯金纳箱	si jin na xiang	1
+新月沙丘	xin yue sha qiu	1
+新洛蒙	xin luo meng	1
+新热带植物域	xin re dai zhi wu yu	1
+新特有的	xin te you de	1
+新生代植物消长系列	xin sheng dai zhi wu xiao zhang xi lie	1
+新生代植物演替系列	xin sheng dai zhi wu yan ti xi lie	1
+新生型发生	xin sheng xing fa sheng	1
+方格采样	fang ge cai yang	1
+族群交互作用	zu qun jiao hu zuo yong	1
+族群介量	zu qun jie liang	1
+族群压力	zu qun ya li	1
+族群参数	zu qun can shu	1
+族群大小	zu qun da xiao	1
+族群密度	zu qun mi du	1
+族群循环	zu qun xun huan	1
+族群成长	zu qun cheng zhang	1
+族群成长曲线	zu qun cheng zhang qu xian	1
+族群成长率	zu qun cheng zhang lv	1
+族群暴增	zu qun bao zeng	1
+族群模式	zu qun mo shi	1
+族群波动	zu qun bo dong	1
+族群爆发	zu qun bao fa	1
+族群生存力分析	zu qun sheng cun li fen xi	1
+族群生态学	zu qun sheng tai xue	1
+族群生物学	zu qun sheng wu xue	1
+族群稳定性	zu qun wen ding xing	1
+族群结构	zu qun jie gou	1
+族群统计参数	zu qun tong ji can shu	1
+族群统计学	zu qun tong ji xue	1
+族群衰退	zu qun shuai tui	1
+族群调节	zu qun tiao jie	1
+族群趋势指数	zu qun qu shi zhi shu	1
+族群轨迹	zu qun gui ji	1
+族群零成长	zu qun ling cheng zhang	1
+无性繁殖族群	wu xing fan zhi zu qun	1
+无机营养生物	wu ji ying yang sheng wu	1
+无氧生物	wu yang sheng wu	1
+无相互作用的放牧系统	wu xiang hu zuo yong de fang mu xi tong	1
+无翅雌蚁	wu chi ci yi	1
+无限族群	wu xian zu qun	1
+无霜带	wu shuang dai	1
+日变异	ri bian yi	1
+日周律	ri zhou lv	1
+日周性律动	ri zhou xing lv dong	1
+日周性迁移	ri zhou xing qian yi	1
+日周期	ri zhou qi	1
+日周活动律	ri zhou huo dong lv	1
+日消长	ri xiao zhang	1
+日演替	ri yan ti	1
+日照辐射常数	ri zhao fu she chang shu	1
+日积温	ri ji wen	1
+日行性	ri xing xing	1
+日补偿点	ri bu chang dian	1
+日辐射计	ri fu she ji	1
+早春的	zao chun de	1
+旱生动物	han sheng dong wu	1
+旱生常绿灌丛	han sheng chang lv guan cong	1
+旱生形态	han sheng xing tai	1
+旱生形态性	han sheng xing tai xing	1
+旱生植物群落	han sheng zhi wu qun luo	1
+旱生植被	han sheng zhi bei	1
+旱生消长	han sheng xiao zhang	1
+旱生演替	han sheng yan ti	1
+旱生演替系列	han sheng yan ti xi lie	1
+旱生演替阶段	han sheng yan ti jie duan	1
+旱生盐土植物	han sheng yan tu zhi wu	1
+时空模式	shi kong mo shi	1
+时间区位	shi jian qu wei	1
+时间席位	shi jian xi wei	1
+时间样式	shi jian yang shi	1
+时间格局	shi jian ge ju	1
+时间生态区位	shi jian sheng tai qu wei	1
+时间生态席位	shi jian sheng tai xi wei	1
+昆虫聚集费洛蒙	kun chong ju ji fei luo meng	1
+易火生态系	yi huo sheng tai xi	1
+春化作用	chun hua zuo yong	1
+春季混合	chun ji hun he	1
+昼夜垂直迁移	zhou ye chui zhi qian yi	1
+昼活动型	zhou huo dong xing	1
+昼长处理	zhou chang chu li	1
+显性标记	xian xing biao ji	1
+显潜热比	xian qian re bi	1
+晨昏活动型	chen hun huo dong xing	1
+晨昏迁移	chen hun qian yi	1
+普纳草原	pu na cao yuan	1
+景天酸代谢	jing tian suan dai xie	1
+景天酸代谢光合作用	jing tian suan dai xie guang he zuo yong	1
+景天酸代谢植物	jing tian suan dai xie zhi wu	1
+景观形状指数	jing guan xing zhuang zhi shu	1
+景观碎形维度	jing guan sui xing wei du	1
+景观过程	jing guan guo cheng	1
+景观镶嵌体	jing guan xiang qian ti	1
+暂时寄生	zan shi ji sheng	1
+暂时性浮游生物	zan shi xing fu you sheng wu	1
+暖温带落叶林	nuan wen dai luo ye lin	1
+暖温带雨林	nuan wen dai yu lin	1
+暗呼吸	an hu xi	1
+暗层浮游生物	an ceng fu you sheng wu	1
+暗层生物	an ceng sheng wu	1
+暗性发芽	an xing fa ya	1
+更新伐	geng xin fa	1
+更新概率模型	geng xin gai lv mo xing	1
+替代农业	ti dai nong ye	1
+替代寄主	ti dai ji zhu	1
+最低因数律	zui di yin shu lv	1
+最低有效温度	zui di you xiao wen du	1
+最低死亡率	zui di si wang lv	1
+最大出生率	zui da chu sheng lv	1
+最大容水量	zui da rong shui liang	1
+最大容许剂量	zui da rong xu ji liang	1
+最大平衡渔获量	zui da ping heng yu huo liang	1
+最大持续生产量	zui da chi xu sheng chan liang	1
+最大经济产量	zui da jing ji chan liang	1
+最小因数	zui xiao yin shu	1
+最小需光量	zui xiao xu guang liang	1
+最小面积样方	zui xiao mian ji yang fang	1
+最小风险原理	zui xiao feng xian yuan li	1
+最终寄主	zui zhong ji zhu	1
+最适密度	zui shi mi du	1
+最适度	zui shi du	1
+最适捕获量	zui shi bu huo liang	1
+最适曲线	zui shi qu xian	1
+最适模型	zui shi mo xing	1
+最适模式	zui shi mo shi	1
+最适渔获量	zui shi yu huo liang	1
+最适生态条件	zui shi sheng tai tiao jian	1
+最适觅食理论	zui shi mi shi li lun	1
+最适领域大小	zui shi ling yu da xiao	1
+月周律动	yue zhou lv dong	1
+月周期	yue zhou qi	1
+月生殖周期	yue sheng zhi zhou qi	1
+月积温	yue ji wen	1
+有利竞争	you li jing zheng	1
+有害生物容许密度	you hai sheng wu rong xu mi du	1
+有害生物密度预测	you hai sheng wu mi du yu ce	1
+有害生物管理	you hai sheng wu guan li	1
+有害生物综合管理	you hai sheng wu zong he guan li	1
+有效因数	you xiao yin shu	1
+有效土壤深度	you xiao tu rang shen du	1
+有效族群大小	you xiao zu qun da xiao	1
+有效日照量	you xiao ri zhao liang	1
+有效渔获量	you xiao yu huo liang	1
+有效温度范围	you xiao wen du fan wei	1
+有效种数	you xiao zhong shu	1
+有效降水量比值	you xiao jiang shui liang bi zhi	1
+有机体概念	you ji ti gai nian	1
+有机沉积物	you ji chen ji wu	1
+有机演化	you ji yan hua	1
+有机碳库	you ji tan ku	1
+有机粒状物	you ji li zhuang wu	1
+有机适合度	you ji shi he du	1
+有树干草原	you shu gan cao yuan	1
+有限增长率	you xian zeng zhang lv	1
+有限自然增长率	you xian zi ran zeng zhang lv	1
+木材比重计	mu cai bi zhong ji	1
+木质纤维素降解	mu zhi xian wei su jiang jie	1
+木食性	mu shi xing	1
+未定分类单元	wei ding fen lei dan yuan	1
+未腐植物	wei fu zhi wu	1
+未达拥挤	wei da yong ji	1
+末期相	mo qi xiang	1
+本特兰斐公式	ben te lan fei gong shi	1
+朴门农艺	pu men nong yi	1
+机能反应	ji neng fan ying	1
+杀卵剂	sha luan ji	1
+杀细菌剂	sha xi jun ji	1
+杀虫剂抗性	sha chong ji kang xing	1
+杂交带	za jiao dai	1
+杂交配合	za jiao pei he	1
+杂合优势	za he you shi	1
+杂合体	za he ti	1
+杂合基因型	za he ji yin xing	1
+杂合现象	za he xian xiang	1
+杂性花的	za xing hua de	1
+杂种群集	za zhong qun ji	1
+杂种衰败	za zhong shuai bai	1
+杂种衰退	za zhong shuai tui	1
+杂草干草原	za cao gan cao yuan	1
+杂食者	za shi zhe	1
+杆状菌群	gan zhuang jun qun	1
+李氏现象	li shi xian xiang	1
+材积增长量	cai ji zeng zhang liang	1
+材积级	cai ji ji	1
+村落林	cun luo lin	1
+束状草类	shu zhuang cao lei	1
+极地高原	ji di gao yuan	1
+极盛相复合体	ji sheng xiang fu he ti	1
+极盛相适应序数	ji sheng xiang shi ying xu shu	1
+极相样式学说	ji xiang yang shi xue shuo	1
+极相格局学说	ji xiang ge ju xue shuo	1
+极相群系	ji xiang qun xi	1
+极相群集	ji xiang qun ji	1
+极移动	ji yi dong	1
+极限体重	ji xian ti zhong	1
+极限体长	ji xian ti chang	1
+构件生物体	gou jian sheng wu ti	1
+构造湿地系统	gou zao shi di xi tong	1
+林下植物	lin xia zhi wu	1
+林内放牧	lin nei fang mu	1
+林冠密度	lin guan mi du	1
+林分密度	lin fen mi du	1
+林分构造	lin fen gou zao	1
+林地再造林	lin di zai zao lin	1
+林地施肥作业	lin di shi fei zuo ye	1
+林地气候	lin di qi hou	1
+林型学	lin xing xue	1
+林奈命名种	lin nai ming ming zhong	1
+林德曼效率	lin de man xiao lv	1
+林木普查	lin mu pu cha	1
+林肯指数	lin ken zhi shu	1
+果食性	guo shi xing	1
+果食性动物	guo shi xing dong wu	1
+枝叶包	zhi ye bao	1
+枝叶层高度	zhi ye ceng gao du	1
+枝状地衣	zhi zhuang di yi	1
+柳叶幼生	liu ye you sheng	1
+柽柳丛	cheng liu cong	1
+标准代谢率	biao zhun dai xie lv	1
+标放法	biao fang fa	1
+标识再捕法	biao shi zai bu fa	1
+标识放流法	biao shi fang liu fa	1
+标识法	biao shi fa	1
+标识行为	biao shi xing wei	1
+标识费洛蒙	biao shi fei luo meng	1
+树冠厚度	shu guan hou du	1
+树冠层	shu guan ceng	1
+树冠投影图	shu guan tou ying tu	1
+树冠比	shu guan bi	1
+树冠级	shu guan ji	1
+树冠面	shu guan mian	1
+树干分析	shu gan fen xi	1
+树径测量	shu jing ce liang	1
+树木测定学	shu mu ce ding xue	1
+树木附生植物	shu mu fu sheng zhi wu	1
+树皮厚度计	shu pi hou du ji	1
+树皮苔藓	shu pi tai xian	1
+树脂木	shu zhi mu	1
+树高曲线	shu gao qu xian	1
+树高比	shu gao bi	1
+树龄学	shu ling xue	1
+栖地偏好	qi di pian hao	1
+栖地分离	qi di fen li	1
+栖地区块	qi di qu kuai	1
+栖地基底	qi di ji di	1
+栖地基质	qi di ji zhi	1
+栖地多样性	qi di duo yang xing	1
+栖地岛	qi di dao	1
+栖地嵌块	qi di qian kuai	1
+栖地碎裂	qi di sui lie	1
+栖地适宜性指数	qi di shi yi xing zhi shu	1
+栖地选择	qi di xuan ze	1
+栖地隔离	qi di ge li	1
+栖息群	qi xi qun	1
+栖所共利共生	qi suo gong li gong sheng	1
+株系生长	zhu xi sheng zhang	1
+样带法	yang dai fa	1
+样带调查法	yang dai diao cha fa	1
+样方法	yang fang fa	1
+样点截取法	yang dian jie qu fa	1
+样点接触法	yang dian jie chu fa	1
+样点样方分析	yang dian yang fang fen xi	1
+根系竞争	gen xi jing zheng	1
+根茎地下芽植物	gen jing di xia ya zhi wu	1
+格娄杰定则	ge lou jie ding ze	1
+格陵兰冰芯	ge ling lan bing xin	1
+栽培渔业	zai pei yu ye	1
+栽植草原	zai zhi cao yuan	1
+桡足类幼生	rao zu lei you sheng	1
+棉象甲性诱剂	mian xiang jia xing you ji	1
+棕灰钙壤	zong hui gai rang	1
+森林带	sen lin dai	1
+森林影响学	sen lin ying xiang xue	1
+森林指针植物	sen lin zhi zhen zhi wu	1
+森林气象学	sen lin qi xiang xue	1
+森林游乐	sen lin you le	1
+森林生态学	sen lin sheng tai xue	1
+森林立地型	sen lin li di xing	1
+森林结构	sen lin jie gou	1
+森林限界	sen lin xian jie	1
+植物化学生态学	zhi wu hua xue sheng tai xue	1
+植物区系区划	zhi wu qu xi qu hua	1
+植物区系成分	zhi wu qu xi cheng fen	1
+植物地理带	zhi wu di li dai	1
+植物引进	zhi wu yin jin	1
+植物性土壤微生物	zhi wu xing tu rang wei sheng wu	1
+植物性挥发物	zhi wu xing hui fa wu	1
+植物性浮游生物	zhi wu xing fu you sheng wu	1
+植物性蜕皮激素	zhi wu xing tui pi ji su	1
+植物标本馆	zhi wu biao ben guan	1
+植物次级代谢物	zhi wu ci ji dai xie wu	1
+植物毒性	zhi wu du xing	1
+植物物候学	zhi wu wu hou xue	1
+植物生态学	zhi wu sheng tai xue	1
+植物生活型	zhi wu sheng huo xing	1
+植物生理生态学	zhi wu sheng li sheng tai xue	1
+植物相组成	zhi wu xiang zu cheng	1
+植物碎屑	zhi wu sui xie	1
+植物社会学	zhi wu she hui xue	1
+植物稳定	zhi wu wen ding	1
+植物群落学	zhi wu qun luo xue	1
+植物行为生态学	zhi wu xing wei sheng tai xue	1
+植物表面生物	zhi wu biao mian sheng wu	1
+植物覆盖物	zhi wu fu gai wu	1
+植物酚类物质	zhi wu fen lei wu zhi	1
+植被分类	zhi bei fen lei	1
+植被分类单位	zhi bei fen lei dan wei	1
+植被制图	zhi bei zhi tu	1
+植被剖面图	zhi bei pou mian tu	1
+植被地理学	zhi bei di li xue	1
+植被学	zhi bei xue	1
+植被异质性	zhi bei yi zhi xing	1
+植被格局	zhi bei ge ju	1
+植被覆盖百分率	zhi bei fu gai bai fen lv	1
+植被连续体	zhi bei lian xu ti	1
+植被连续指数	zhi bei lian xu zhi shu	1
+植被连续观	zhi bei lian xu guan	1
+植被连续说	zhi bei lian xu shuo	1
+植被镶嵌	zhi bei xiang qian	1
+椰子林	ye zi lin	1
+模式标本产地	mo shi biao ben chan di	1
+次大陆性气候	ci da lu xing qi hou	1
+次湿润	ci shi run	1
+次生化石	ci sheng hua shi	1
+次生演替系列	ci sheng yan ti xi lie	1
+次生病原生物	ci sheng bing yuan sheng wu	1
+次级代谢物	ci ji dai xie wu	1
+次级内共生	ci ji nei gong sheng	1
+次级生长	ci ji sheng zhang	1
+次群族	ci qun zu	1
+正常谱	zheng chang pu	1
+正性河口	zheng xing he kou	1
+正选型交配	zheng xuan xing jiao pei	1
+死亡因数	si wang yin shu	1
+死浮游生物	si fu you sheng wu	1
+残存植物相	can cun zhi wu xiang	1
+残留区块	can liu qu kuai	1
+残留斑块	can liu ban kuai	1
+毁林作业	hui lin zuo ye	1
+母方栖居	mu fang qi ju	1
+每年世代数	mei nian shi dai shu	1
+毒性指数	du xing zhi shu	1
+毒性阈值	du xing yu zhi	1
+比叶面积	bi ye mian ji	1
+比较判断法	bi jiao pan duan fa	1
+比较排序法	bi jiao pai xu fa	1
+毛皮纪录	mao pi ji lu	1
+毛管势能	mao guan shi neng	1
+毛细管位能	mao xi guan wei neng	1
+毛细管法	mao xi guan fa	1
+民族植物学	min zu zhi wu xue	1
+气候产生的	qi hou chan sheng de	1
+气候变迁政府间委员会	qi hou bian qian zheng fu jian wei yuan hui	1
+气候因数	qi hou yin shu	1
+气候性品种	qi hou xing pin zhong	1
+气候性演替	qi hou xing yan ti	1
+气候性覆盖	qi hou xing fu gai	1
+气候极盛相	qi hou ji sheng xiang	1
+气候演替系列	qi hou yan ti xi lie	1
+气候特性图	qi hou te xing tu	1
+气候稳定学说	qi hou wen ding xue shuo	1
+气候稳定性	qi hou wen ding xing	1
+气候雪线	qi hou xue xian	1
+气味强度指数	qi wei qiang du zhi shu	1
+气味标识	qi wei biao shi	1
+气孔蒸散	qi kong zheng san	1
+气孔阻力	qi kong zu li	1
+气干重	qi gan zhong	1
+气态型循环	qi tai xing xun huan	1
+气生植物	qi sheng zhi wu	1
+氟年代测定法	fu nian dai ce ding fa	1
+氟年代测定法化石	fu nian dai ce ding fa hua shi	1
+氧呼吸商数	yang hu xi shang shu	1
+氧张力	yang zhang li	1
+氧有效度	yang you xiao du	1
+氧脉冲	yang mai chong	1
+氧跃层	yang yue ceng	1
+氮利用效率	dan li yong xiao lv	1
+氮收支	dan shou zhi	1
+氮沉降	dan chen jiang	1
+氯盐细胞	lv yan xi bao	1
+水下照度计	shui xia zhao du ji	1
+水中腐植骸泥	shui zhong fu zhi hai ni	1
+水中通信器	shui zhong tong xin qi	1
+水关系	shui guan xi	1
+水准分布	shui zhun fen bu	1
+水准生命表	shui zhun sheng ming biao	1
+水分可利用度	shui fen ke li yong du	1
+水分可利用性	shui fen ke li yong xing	1
+水分恒定	shui fen heng ding	1
+水分收支	shui fen shou zhi	1
+水分短缺	shui fen duan que	1
+水分饱和亏缺	shui fen bao he kui que	1
+水利经济	shui li jing ji	1
+水势梯度	shui shi ti du	1
+水势能	shui shi neng	1
+水势能梯度	shui shi neng ti du	1
+水媒植物	shui mei zhi wu	1
+水层卵	shui ceng luan	1
+水层生活期	shui ceng sheng huo qi	1
+水层生物	shui ceng sheng wu	1
+水流场域	shui liu chang yu	1
+水渗透率	shui shen tou lv	1
+水生根	shui sheng gen	1
+水生消长系列	shui sheng xiao zhang xi lie	1
+水生演替	shui sheng yan ti	1
+水生演替系列	shui sheng yan ti xi lie	1
+水生草本群落	shui sheng cao ben qun luo	1
+水管系统	shui guan xi tong	1
+水紧迫	shui jin po	1
+水耕栽培	shui geng zai pei	1
+水蒸气压差	shui zheng qi ya cha	1
+水质评估	shui zhi ping gu	1
+水资源保育	shui zi yuan bao yu	1
+水雾林	shui wu lin	1
+永久凋萎	yong jiu diao wei	1
+永久凋萎百分率	yong jiu diao wei bai fen lv	1
+永久样方	yong jiu yang fang	1
+永久牧场	yong jiu mu chang	1
+永续利用	yong xu li yong	1
+永续栽培	yong xu zai pei	1
+永续管理	yong xu guan li	1
+汁食性者	zhi shi xing zhe	1
+求偶喂食	qiu ou wei shi	1
+求偶展示	qiu ou zhan shi	1
+求偶赠礼	qiu ou zeng li	1
+汇区块	hui qu kuai	1
+汇族群	hui zu qun	1
+江古田植物相	jiang gu tian zhi wu xiang	1
+池塘消长	chi tang xiao zhang	1
+池塘演替	chi tang yan ti	1
+池塘群聚	chi tang qun ju	1
+池塘群落	chi tang qun luo	1
+池状涌泉	chi zhuang yong quan	1
+污染指针生物	wu ran zhi zhen sheng wu	1
+污水生物	wu shui sheng wu	1
+污泥蓬松	wu ni peng song	1
+污泥蓬松现象	wu ni peng song xian xiang	1
+沉积物摄食	chen ji wu she shi	1
+沉积物摄食动物	chen ji wu she shi dong wu	1
+沉积物污染	chen ji wu wu ran	1
+沉降区块	chen jiang qu kuai	1
+沙丘凹地植物	sha qiu ao di zhi wu	1
+沙丘固定作用	sha qiu gu ding zuo yong	1
+沙丘植物	sha qiu zhi wu	1
+沙丘植被	sha qiu zhi bei	1
+沙地植物	sha di zhi wu	1
+沙地植被	sha di zhi bei	1
+沙地演替系列	sha di yan ti xi lie	1
+沙地生物群集	sha di sheng wu qun ji	1
+沙漠土	sha mo tu	1
+沙漠堆积	sha mo dui ji	1
+沙漠灌丛	sha mo guan cong	1
+沙漠生态系	sha mo sheng tai xi	1
+沙漠群落	sha mo qun luo	1
+沙漠群集	sha mo qun ji	1
+沙生的	sha sheng de	1
+沙粒间生物	sha li jian sheng wu	1
+河口沙地	he kou sha di	1
+河口浮游生物	he kou fu you sheng wu	1
+河口生态系	he kou sheng tai xi	1
+河岸阶丘	he an jie qiu	1
+河川浮游生物	he chuan fu you sheng wu	1
+河流作用的	he liu zuo yong de	1
+河流漂浮生物	he liu piao fu sheng wu	1
+河流群落	he liu qun luo	1
+河流连续体概念	he liu lian xu ti gai nian	1
+河流阶地	he liu jie di	1
+沼泽草本群落	zhao ze cao ben qun luo	1
+沼生湿地	zhao sheng shi di	1
+沿岸动物相	yan an dong wu xiang	1
+沿岸林泽	yan an lin ze	1
+沿岸植被	yan an zhi bei	1
+沿岸沙漠	yan an sha mo	1
+沿岸浮游生物	yan an fu you sheng wu	1
+沿岸群集	yan an qun ji	1
+泉水群落	quan shui qun luo	1
+泉面层	quan mian ceng	1
+泛地层	fan di ceng	1
+泛成湖	fan cheng hu	1
+泛极锋相	fan ji feng xiang	1
+泛热带的	fan re dai de	1
+泛群系	fan qun xi	1
+泛适应症候群	fan shi ying zheng hou qun	1
+波昂公约	bo ang gong yue	1
+波纹小蠹聚诱剂	bo wen xiao du ju you ji	1
+泥流泻	ni liu xie	1
+泥炭黏土	ni tan nian tu	1
+泥食者	ni shi zhe	1
+泰加林带	tai jia lin dai	1
+洄游群	hui you qun	1
+洗出作用	xi chu zuo yong	1
+洗出物	xi chu wu	1
+洞穴生物群聚	dong xue sheng wu qun ju	1
+洪水残留湖	hong shui can liu hu	1
+洪水脉冲概念	hong shui mai chong gai nian	1
+洪泛平原林	hong fan ping yuan lin	1
+洪泛草原	hong fan cao yuan	1
+洪积台地	hong ji tai di	1
+活体内	huo ti nei	1
+活体外	huo ti wai	1
+活性腐植质	huo xing fu zhi zhi	1
+活性酸度	huo xing suan du	1
+活捕器	huo bu qi	1
+活捕陷阱	huo bu xian jing	1
+活菌计数	huo jun ji shu	1
+活食者	huo shi zhe	1
+流动生物	liu dong sheng wu	1
+流域生态学	liu yu sheng tai xue	1
+流水学	liu shui xue	1
+流水植物	liu shui zhi wu	1
+流水环境	liu shui huan jing	1
+流水的	liu shui de	1
+流水系群集	liu shui xi qun ji	1
+流水营养生物	liu shui ying yang sheng wu	1
+流沙荒漠	liu sha huang mo	1
+流藻群落	liu zao qun luo	1
+测树仪	ce shu yi	1
+测树图	ce shu tu	1
+测树计	ce shu ji	1
+测氧计	ce yang ji	1
+浮叶植物群系	fu ye zhi wu qun xi	1
+浮游个体	fu you ge ti	1
+浮游性幼生	fu you xing you sheng	1
+浮游生物个体	fu you sheng wu ge ti	1
+浮游病毒	fu you bing du	1
+海侵时期	hai qin shi qi	1
+海克诱剂	hai ke you ji	1
+海岩群落	hai yan qun luo	1
+海岸林	hai an lin	1
+海岸植被	hai an zhi bei	1
+海底浮游生物	hai di fu you sheng wu	1
+海底热泉生态系	hai di re quan sheng tai xi	1
+海底绿洲	hai di lv zhou	1
+海拔计	hai ba ji	1
+海水面运动	hai shui mian yun dong	1
+海洋堆积物	hai yang dui ji wu	1
+海洋带状分布	hai yang dai zhuang fen bu	1
+海洋性岛屿	hai yang xing dao yu	1
+海洋性浮游生物	hai yang xing fu you sheng wu	1
+海洋洄游	hai yang hui you	1
+海洋温盐环流输送带	hai yang wen yan huan liu shu song dai	1
+海洋环流	hai yang huan liu	1
+海洋生态消长	hai yang sheng tai xiao zhang	1
+海洋生态演替	hai yang sheng tai yan ti	1
+海洋生物生产力	hai yang sheng wu sheng chan li	1
+海洋研究科学委员会	hai yang yan jiu ke xue wei yuan hui	1
+海洋等深线	hai yang deng shen xian	1
+海洋雪花	hai yang xue hua	1
+海潮林	hai chao lin	1
+海潮林地	hai chao lin di	1
+海潮间带	hai chao jian dai	1
+海藻植被	hai zao zhi bei	1
+海进时期	hai jin shi qi	1
+浸水带	jin shui dai	1
+消化抑制物质	xiao hua yi zhi wu zhi	1
+消化效率	xiao hua xiao lv	1
+消化池	xiao hua chi	1
+消息化合物	xiao xi hua he wu	1
+消长度	xiao chang du	1
+涌升流生态系	yong sheng liu sheng tai xi	1
+涡流性相关法	wo liu xing xiang guan fa	1
+润草甸	run cao dian	1
+淀粉胶电泳	dian fen jiao dian yong	1
+淋急设备	lin ji she bei	1
+淡水生态学	dan shui sheng tai xue	1
+深泥沼	shen ni zhao	1
+深泥沼植被	shen ni zhao zhi bei	1
+深海动物相	shen hai dong wu xiang	1
+深海山丘	shen hai shan qiu	1
+深海底栖生物	shen hai di qi sheng wu	1
+深海散乱层	shen hai san luan ceng	1
+深海散射层	shen hai san she ceng	1
+深海渔业	shen hai yu ye	1
+深海细菌	shen hai xi jun	1
+深海群聚	shen hai qun ju	1
+混交制	hun jiao zhi	1
+混农林业	hun nong lin ye	1
+混土腐植质	hun tu fu zhi zhi	1
+混战竞争	hun zhan jing zheng	1
+混生林分	hun sheng lin fen	1
+淹水灌溉	yan shui guan gai	1
+清晨水势	qing chen shui shi	1
+清理动作	qing li dong zuo	1
+清除共生	qing chu gong sheng	1
+渐变亚族群	jian bian ya zu qun	1
+渐深洋带	jian shen yang dai	1
+渔具饱和	yu ju bao he	1
+渔捞对象	yu lao dui xiang	1
+渔获强度	yu huo qiang du	1
+渔获曲线	yu huo qu xian	1
+渔获能力	yu huo neng li	1
+渗养者	shen yang zhe	1
+渗流湖	shen liu hu	1
+渗漏作用	shen lou zuo yong	1
+渗透临界值	shen tou lin jie zhi	1
+渗透压调节作用	shen tou ya tiao jie zuo yong	1
+渗透压调节者	shen tou ya tiao jie zhe	1
+渗透压顺应者	shen tou ya shun ying zhe	1
+渗透性系数	shen tou xing xi shu	1
+渗透调节	shen tou tiao jie	1
+渗透调节作用	shen tou tiao jie zuo yong	1
+渗透阈值	shen tou yu zhi	1
+温室生态系	wen shi sheng tai xi	1
+温带针叶林	wen dai zhen ye lin	1
+温度偏好	wen du pian hao	1
+温度剖面	wen du pou mian	1
+温度受器	wen du shou qi	1
+温度性迁移	wen du xing qian yi	1
+温度纪录仪	wen du ji lu yi	1
+温度调节者	wen du tiao jie zhe	1
+温度调适	wen du tiao shi	1
+温度适中范围	wen du shi zhong fan wei	1
+温度适应	wen du shi ying	1
+温度雨量图	wen du yu liang tu	1
+温度顺应者	wen du shun ying zhe	1
+温度驯化	wen du xun hua	1
+温暖指数	wen nuan zhi shu	1
+温泉群落	wen quan qun luo	1
+温湿图	wen shi tu	1
+温湿度图	wen shi du tu	1
+游垦农业	you ken nong ye	1
+游憩生态学	you qi sheng tai xue	1
+游标尺	you biao chi	1
+游泳动物	you yong dong wu	1
+游泳性浮游生物	you yong xing fu you sheng wu	1
+游走动物	you zou dong wu	1
+湖水浮游生物	hu shui fu you sheng wu	1
+湖沼群落	hu zhao qun luo	1
+湖泊沉积	hu po chen ji	1
+湖积湿地	hu ji shi di	1
+湿度系数	shi du xi shu	1
+湿沉降	shi chen jiang	1
+湿润林	shi run lin	1
+湿温图	shi wen tu	1
+源区块	yuan qu kuai	1
+源族群	yuan zu qun	1
+溪流植物群落	xi liu zhi wu qun luo	1
+溪流群集	xi liu qun ji	1
+溯河繁殖	su he fan zhi	1
+滋扰性动物防治	zi rao xing dong wu fang zhi	1
+滞水灰黏土	zhi shui hui nian tu	1
+滞育卵	zhi yu luan	1
+滞育后发育	zhi yu hou fa yu	1
+满潮线	man chao xian	1
+滤食动物	lv shi dong wu	1
+滤食者	lv shi zhe	1
+滨岸带	bin an dai	1
+滨岸林	bin an lin	1
+滨岸栖地管理	bin an qi di guan li	1
+滨岸植被	bin an zhi bei	1
+漂流性生物	piao liu xing sheng wu	1
+漂浮岛屿	piao fu dao yu	1
+漂浮性植物群落	piao fu xing zhi wu qun luo	1
+漂浮草甸	piao fu cao dian	1
+演化时间	yan hua shi jian	1
+演化生物学	yan hua sheng wu xue	1
+演化迟滞现象	yan hua chi zhi xian xiang	1
+演化逆行现象	yan hua ni xing xian xiang	1
+演替系列亚变群丛	yan ti xi lie ya bian qun cong	1
+演替系列群落	yan ti xi lie qun luo	1
+演替系列顶极群落	yan ti xi lie ding ji qun luo	1
+演替趋同	yan ti qu tong	1
+演替过渡极峰	yan ti guo du ji feng	1
+演替过渡阶段	yan ti guo du jie duan	1
+潘塔纳尔大湿地	pan ta na er da shi di	1
+潜在酸度	qian zai suan du	1
+潜水灰壤	qian shui hui rang	1
+潜育土层	qian yu tu ceng	1
+潜近者	qian jin zhe	1
+潮头卷浪	chao tou juan lang	1
+潮汐律动	chao xi lv dong	1
+潮汐移动	chao xi yi dong	1
+澳洲界	ao zhou jie	1
+激勃素	ji bo su	1
+激流群集	ji liu qun ji	1
+激食物质	ji shi wu zhi	1
+濒危危物种等级标准	bin wei wei wu zhong deng ji biao zhun	1
+瀑布模式	pu bu mo shi	1
+灌丛沙漠	guan cong sha mo	1
+灌丛群落	guan cong qun luo	1
+灌木植被	guan mu zhi bei	1
+灌木的	guan mu de	1
+火后演替	huo hou yan ti	1
+火场范式	huo chang fan shi	1
+火山口源	huo shan kou yuan	1
+火山物堆积	huo shan wu dui ji	1
+火山碎屑定年法	huo shan sui xie ding nian fa	1
+火成因数	huo cheng yin shu	1
+火成岩系列	huo cheng yan xi lie	1
+火成极盛相	huo cheng ji sheng xiang	1
+火成极盛相群集	huo cheng ji sheng xiang qun ji	1
+火成极相	huo cheng ji xiang	1
+火成演替	huo cheng yan ti	1
+火灾范式	huo zai fan shi	1
+火烧极相	huo shao ji xiang	1
+火烧演替	huo shao yan ti	1
+灭火线	mie huo xian	1
+灰黏化作用	hui nian hua zuo yong	1
+灰黏化土层	hui nian hua tu ceng	1
+灼热丧失量	zhuo re sang shi liang	1
+灾变理论	zai bian li lun	1
+点污染源	dian wu ran yuan	1
+热分层	re fen ceng	1
+热带旱林	re dai han lin	1
+热带红土	re dai hong tu	1
+热带雨林生物群系	re dai yu lin sheng wu qun xi	1
+热带高草草原	re dai gao cao cao yuan	1
+热紧迫	re jin po	1
+热能辐射	re neng fu she	1
+热逆境	re ni jing	1
+照顾行为	zhao gu xing wei	1
+爆发式生殖	bao fa shi sheng zhi	1
+爆发性演化	bao fa xing yan hua	1
+爱墨瑞定则	ai mo rui ding ze	1
+片害交感作用	pian hai jiao gan zuo yong	1
+片害共栖	pian hai gong qi	1
+牧养量	mu yang liang	1
+牧野条件	mu ye tiao jian	1
+物理因数	wu li yin shu	1
+物理生态学	wu li sheng tai xue	1
+物种不变论	wu zhong bu bian lun	1
+物种丰量曲线	wu zhong feng liang qu xian	1
+物种原始	wu zhong yuan shi	1
+物种周转	wu zhong zhou zhuan	1
+物种多样性指数	wu zhong duo yang xing zhi shu	1
+物种星系图	wu zhong xing xi tu	1
+物种相似度	wu zhong xiang si du	1
+物种组合	wu zhong zu he	1
+物种辨识	wu zhong bian shi	1
+物种饱和度	wu zhong bao he du	1
+物质收支	wu zhi shou zhi	1
+物质流分析	wu zhi liu fen xi	1
+特化消失	te hua xiao shi	1
+特定出生率	te ding chu sheng lv	1
+特定时间生命表	te ding shi jian sheng ming biao	1
+特定死亡率	te ding si wang lv	1
+特异反映假说	te yi fan ying jia shuo	1
+特有性密度	te you xing mi du	1
+特有有害生物	te you you hai sheng wu	1
+特殊环境学	te shu huan jing xue	1
+狩猎动物	shou lie dong wu	1
+狩猎牧场	shou lie mu chang	1
+狩猎用鸟兽	shou lie yong niao shou	1
+狩猎管理	shou lie guan li	1
+狩猎经营	shou lie jing ying	1
+独占领域	du zhan ling yu	1
+独居蜜蜂	du ju mi feng	1
+狭低温性	xia di wen xing	1
+狭处交尾	xia chu jiao wei	1
+狭水性	xia shui xing	1
+狭食性	xia shi xing	1
+狭首幼生	xia shou you sheng	1
+环境反应	huan jing fan ying	1
+环境取向	huan jing qu xiang	1
+环境因数	huan jing yin shu	1
+环境复合体	huan jing fu he ti	1
+环境异质性假说	huan jing yi zhi xing jia shuo	1
+环境指针	huan jing zhi zhen	1
+环境淘汰	huan jing tao tai	1
+环境生理学	huan jing sheng li xue	1
+环境素质	huan jing su zhi	1
+环境素质标准	huan jing su zhi biao zhun	1
+环境绩效指针	huan jing ji xiao zhi zhen	1
+环境问题科学委员会	huan jing wen ti ke xue wei yuan hui	1
+环岸带	huan an dai	1
+环热带的	huan re dai de	1
+现在大气浓度	xian zai da qi nong du	1
+现存族群	xian cun zu qun	1
+现存植被图	xian cun zhi bei tu	1
+现存生物量	xian cun sheng wu liang	1
+现实植被图	xian shi zhi bei tu	1
+理想自由分布	li xiang zi you fen bu	1
+理论生态学	li lun sheng tai xue	1
+理论育林学	li lun yu lin xue	1
+生产力假说	sheng chan li jia shuo	1
+生产力塔	sheng chan li ta	1
+生产水分利用效率	sheng chan shui fen li yong xiao lv	1
+生产量塔	sheng chan liang ta	1
+生命网	sheng ming wang	1
+生地化循环	sheng di hua xun huan	1
+生境多样性	sheng jing duo yang xing	1
+生存最低温度	sheng cun zui di wen du	1
+生态一致性	sheng tai yi zhi xing	1
+生态位互补性	sheng tai wei hu bu xing	1
+生态位优先占有假说	sheng tai wei you xian zhan you jia shuo	1
+生态位分离	sheng tai wei fen li	1
+生态位变异假说	sheng tai wei bian yi jia shuo	1
+生态位维度	sheng tai wei wei du	1
+生态位转移	sheng tai wei zhuan yi	1
+生态低限	sheng tai di xian	1
+生态出生率	sheng tai chu sheng lv	1
+生态动物地理学	sheng tai dong wu di li xue	1
+生态化合物	sheng tai hua he wu	1
+生态化学品	sheng tai hua xue pin	1
+生态反冲	sheng tai fan chong	1
+生态发生	sheng tai fa sheng	1
+生态变异	sheng tai bian yi	1
+生态变种反应	sheng tai bian zhong fan ying	1
+生态品种	sheng tai pin zhong	1
+生态因数	sheng tai yin shu	1
+生态地形学	sheng tai di xing xue	1
+生态地景	sheng tai di jing	1
+生态场	sheng tai chang	1
+生态基因体学	sheng tai ji yin ti xue	1
+生态塔	sheng tai ta	1
+生态复合体	sheng tai fu he ti	1
+生态密度	sheng tai mi du	1
+生态对策	sheng tai dui ce	1
+生态寿命	sheng tai shou ming	1
+生态席位压缩	sheng tai xi wei ya suo	1
+生态席位宽度	sheng tai xi wei kuan du	1
+生态常数	sheng tai chang shu	1
+生态幅度	sheng tai fu du	1
+生态平衡表	sheng tai ping heng biao	1
+生态年龄	sheng tai nian ling	1
+生态报复	sheng tai bao fu	1
+生态指针	sheng tai zhi zhen	1
+生态数目估计	sheng tai shu mu gu ji	1
+生态时间	sheng tai shi jian	1
+生态极峰相	sheng tai ji feng xiang	1
+生态标章	sheng tai biao zhang	1
+生态梯度变异	sheng tai ti du bian yi	1
+生态植物地理学	sheng tai zhi wu di li xue	1
+生态死亡率	sheng tai si wang lv	1
+生态流	sheng tai liu	1
+生态消长	sheng tai xiao zhang	1
+生态渐变群	sheng tai jian bian qun	1
+生态渡假村	sheng tai du jia cun	1
+生态生理学	sheng tai sheng li xue	1
+生态等位	sheng tai deng wei	1
+生态系净交换	sheng tai xi jing jiao huan	1
+生态系净生产力	sheng tai xi jing sheng chan li	1
+生态系分室模型	sheng tai xi fen shi mo xing	1
+生态系力能学	sheng tai xi li neng xue	1
+生态系功能	sheng tai xi gong neng	1
+生态系单比特模型	sheng tai xi dan bi te mo xing	1
+生态系多样性	sheng tai xi duo yang xing	1
+生态系承载力	sheng tai xi cheng zai li	1
+生态系效率	sheng tai xi xiao lv	1
+生态系服务	sheng tai xi fu wu	1
+生态系生态学	sheng tai xi sheng tai xue	1
+生态系组成因数	sheng tai xi zu cheng yin shu	1
+生态系统稳定性	sheng tai xi tong wen ding xing	1
+生态繁殖亚族群	sheng tai fan zhi ya zu qun	1
+生态能量论	sheng tai neng liang lun	1
+生态过渡区	sheng tai guo du qu	1
+生态途径模式	sheng tai tu jing mo shi	1
+生态释放	sheng tai shi fang	1
+生态重叠	sheng tai chong die	1
+生态阈值	sheng tai yu zhi	1
+生态零点	sheng tai ling dian	1
+生殖产出	sheng zhi chan chu	1
+生殖努力	sheng zhi nu li	1
+生殖周期	sheng zhi zhou qi	1
+生殖失败	sheng zhi shi bai	1
+生殖成本	sheng zhi cheng ben	1
+生殖曲线	sheng zhi qu xian	1
+生殖策略	sheng zhi ce lve	1
+生殖腺指针	sheng zhi xian zhi zhen	1
+生殖补充曲线	sheng zhi bu chong qu xian	1
+生活史对策	sheng huo shi dui ce	1
+生活型谱	sheng huo xing pu	1
+生物体系	sheng wu ti xi	1
+生物分离漏斗	sheng wu fen li lou dou	1
+生物制约	sheng wu zhi yue	1
+生物化石分布学	sheng wu hua shi fen bu xue	1
+生物化石层序学	sheng wu hua shi ceng xu xue	1
+生物压力	sheng wu ya li	1
+生物吸附作用	sheng wu xi fu zuo yong	1
+生物周期性	sheng wu zhou qi xing	1
+生物因数	sheng wu yin shu	1
+生物地层	sheng wu di ceng	1
+生物地理化学	sheng wu di li hua xue	1
+生物地理群集	sheng wu di li qun ji	1
+生物塔	sheng wu ta	1
+生物多样性信息学	sheng wu duo yang xing xin xi xue	1
+生物巅峰相	sheng wu dian feng xiang	1
+生物律动	sheng wu lv dong	1
+生物志	sheng wu zhi	1
+生物性过渔	sheng wu xing guo yu	1
+生物悬浮物	sheng wu xuan fu wu	1
+生物指数	sheng wu zhi shu	1
+生物接触氧化槽	sheng wu jie chu yang hua cao	1
+生物控制论	sheng wu kong zhi lun	1
+生物放大效应	sheng wu fang da xiao ying	1
+生物族	sheng wu zu	1
+生物极盛相	sheng wu ji sheng xiang	1
+生物检验	sheng wu jian yan	1
+生物残体群	sheng wu can ti qun	1
+生物气体注入法	sheng wu qi ti zhu ru fa	1
+生物注气法	sheng wu zhu qi fa	1
+生物洗涤塔	sheng wu xi di ta	1
+生物活动区	sheng wu huo dong qu	1
+生物浓缩作用	sheng wu nong suo zuo yong	1
+生物涤气器	sheng wu di qi qi	1
+生物演替	sheng wu yan ti	1
+生物潜能	sheng wu qian neng	1
+生物系效率	sheng wu xi xiao lv	1
+生物系统分类学	sheng wu xi tong fen lei xue	1
+生物经济学	sheng wu jing ji xue	1
+生物群集	sheng wu qun ji	1
+生物表面活性剂	sheng wu biao mian huo xing ji	1
+生物衰退	sheng wu shuai tui	1
+生物谱	sheng wu pu	1
+生物转化作用	sheng wu zhuan hua zuo yong	1
+生物还原作用	sheng wu huan yuan zuo yong	1
+生物通气法	sheng wu tong qi fa	1
+生物遥测法	sheng wu yao ce fa	1
+生物量呼吸比	sheng wu liang hu xi bi	1
+生物量增量	sheng wu liang zeng liang	1
+生物降解作用	sheng wu jiang jie zuo yong	1
+生物降解力	sheng wu jiang jie li	1
+生物集成性指数	sheng wu ji cheng xing zhi shu	1
+生理出生率	sheng li chu sheng lv	1
+生理多态型	sheng li duo tai xing	1
+生理寿命	sheng li shou ming	1
+生理小种	sheng li xiao zhong	1
+生理干旱	sheng li gan han	1
+生理干燥	sheng li gan zao	1
+生理时间	sheng li shi jian	1
+生理死亡率	sheng li si wang lv	1
+生理生态学	sheng li sheng tai xue	1
+生理能量学	sheng li neng liang xue	1
+生理隔离	sheng li ge li	1
+生理零点	sheng li ling dian	1
+生痕化石足迹化石	sheng hen hua shi zu ji hua shi	1
+生育力表	sheng yu li biao	1
+生计水准	sheng ji shui zhun	1
+生计活动	sheng ji huo dong	1
+生计牧养	sheng ji mu yang	1
+生计狩猎	sheng ji shou lie	1
+生计经济学	sheng ji jing ji xue	1
+生长分析	sheng zhang fen xi	1
+生长因数	sheng zhang yin shu	1
+生长系数	sheng zhang xi shu	1
+田间验证	tian jian yan zheng	1
+由下而上的控制	you xia er shang de kong zhi	1
+电脑体长频度分析系统	dian nao ti chang pin du fen xi xi tong	1
+留巢性	liu chao xing	1
+畸型学	ji xing xue	1
+畸胎形成	ji tai xing cheng	1
+疏分布	shu fen bu	1
+疏林草原	shu lin cao yuan	1
+病毒浮游生物	bing du fu you sheng wu	1
+痕迹形质	hen ji xing zhi	1
+痕迹性状	hen ji xing zhuang	1
+痕迹特征	hen ji te zheng	1
+痛痛症	tong tong zheng	1
+白云岩化作用	bai yun yan hua zuo yong	1
+白湍水	bai tuan shui	1
+白碱土	bai jian tu	1
+白箱模式	bai xiang mo shi	1
+白腐菌	bai fu jun	1
+白蚁丘	bai yi qiu	1
+白蚁冢	bai yi zhong	1
+白蚁巢内共生物	bai yi chao nei gong sheng wu	1
+百分之十定律	bai fen zhi shi ding lv	1
+皮级浮游动物	pi ji fu you dong wu	1
+皮级浮游植物	pi ji fu you zhi wu	1
+皮级浮游生物	pi ji fu you sheng wu	1
+益他素	yi ta su	1
+盐基置换量	yan ji zhi huan liang	1
+盐基饱和度	yan ji bao he du	1
+盐度范围	yan du fan wei	1
+盐度障碍	yan du zhang ai	1
+盐性灌木	yan xing guan mu	1
+盐生消长系列	yan sheng xiao zhang xi lie	1
+盐生演替系列	yan sheng yan ti xi lie	1
+盐生生物相	yan sheng sheng wu xiang	1
+盐生群落	yan sheng qun luo	1
+盐紧迫	yan jin po	1
+盐肉质化	yan rou zhi hua	1
+盐调节	yan tiao jie	1
+盐逆压	yan ni ya	1
+盘古板块	pan gu ban kuai	1
+目视估计	mu shi gu ji	1
+直向驱动性	zhi xiang qu dong xing	1
+直径分布	zhi jing fen bu	1
+直径带	zhi jing dai	1
+直径级	zhi jing ji	1
+直接计数	zhi jie ji shu	1
+相似商数	xiang si shang shu	1
+相似度指数	xiang si du zhi shu	1
+相害作用	xiang hai zuo yong	1
+相害性竞争	xiang hai xing jing zheng	1
+相对光照强度	xiang dui guang zhao qiang du	1
+相对干旱指数	xiang dui gan han zhi shu	1
+相对显性	xiang dui xian xing	1
+相对生长	xiang dui sheng zhang	1
+相对生长测定法	xiang dui sheng zhang ce ding fa	1
+相对生长率	xiang dui sheng zhang lv	1
+相对生长系数	xiang dui sheng zhang xi shu	1
+相对需光度	xiang dui xu guang du	1
+相辅作用	xiang fu zuo yong	1
+相辅者	xiang fu zhe	1
+相邻族群大小	xiang lin zu qun da xiao	1
+真底栖生物	zhen di qi sheng wu	1
+真沿岸带	zhen yan an dai	1
+真社会制度	zhen she hui zhi du	1
+真菌界	zhen jun jie	1
+眼幼虫	yan you chong	1
+瞬时生长速率	shun shi sheng zhang su lv	1
+瞬间全死亡率	shun jian quan si wang lv	1
+瞬间出生率	shun jian chu sheng lv	1
+瞬间剩余生产率	shun jian sheng yu sheng chan lv	1
+瞬间成长率	shun jian cheng zhang lv	1
+瞬间死亡率	shun jian si wang lv	1
+瞬间渔获死亡率	shun jian yu huo si wang lv	1
+瞬间自然死亡率	shun jian zi ran si wang lv	1
+短匍枝	duan pu zhi	1
+短匍茎	duan pu jing	1
+短命植物	duan ming zhi wu	1
+短暂型植被	duan zan xing zhi bei	1
+短茎禾草	duan jing he cao	1
+矮丛沼	ai cong zhao	1
+矮丛沼地	ai cong zhao di	1
+矮小发育	ai xiao fa yu	1
+矮林作业	ai lin zuo ye	1
+矮棘灌丛	ai ji guan cong	1
+矮生体	ai sheng ti	1
+矮生林	ai sheng lin	1
+矮生椰子群落	ai sheng ye zi qun luo	1
+矮生灌木	ai sheng guan mu	1
+矮生灌木沼泽	ai sheng guan mu zhao ze	1
+矮生石楠丛	ai sheng shi nan cong	1
+矮茎干草原	ai jing gan cao yuan	1
+石化林	shi hua lin	1
+石灰岩性植物群落	shi hui yan xing zhi wu qun luo	1
+石灰藻	shi hui zao	1
+石质土	shi zhi tu	1
+矿物质循环	kuang wu zhi xun huan	1
+矿质泥炭沼泽	kuang zhi ni tan zhao ze	1
+砂隙生物	sha xi sheng wu	1
+砖红体	zhuan hong ti	1
+砖红化作用	zhuan hong hua zuo yong	1
+砖红壤化	zhuan hong rang hua	1
+砖红壤化作用	zhuan hong rang hua zuo yong	1
+破坏性砍伐	po huai xing kan fa	1
+破碎化指数	po sui hua zhi shu	1
+砾石土	li shi tu	1
+砾耕栽培	li geng zai pei	1
+硝酸盐还原细菌	xiao suan yan huan yuan xi jun	1
+硫化物群聚	liu hua wu qun ju	1
+硫化菌	liu hua jun	1
+硫酸盐还原菌	liu suan yan huan yuan jun	1
+硬垫群系	ying dian qun xi	1
+硬式野放	ying shi ye fang	1
+硬性禾本科植物	ying xing he ben ke zhi wu	1
+硬木林	ying mu lin	1
+硬释放	ying shi fang	1
+碎屑摄食	sui xie she shi	1
+碎屑途径	sui xie tu jing	1
+碎屑食物链	sui xie shi wu lian	1
+碎形几何学	sui xing ji he xue	1
+碎食者	sui shi zhe	1
+碟状构造	die zhuang gou zao	1
+碱储量	jian chu liang	1
+碳信用	tan xin yong	1
+碳封存	tan feng cun	1
+碳获取	tan huo qu	1
+示征动物	shi zheng dong wu	1
+示相化石	shi xiang hua shi	1
+示相指针	shi xiang zhi zhen	1
+社会优势	she hui you shi	1
+社会促进	she hui cu jin	1
+社会寄生	she hui ji sheng	1
+社会昆虫	she hui kun chong	1
+社会费洛蒙	she hui fei luo meng	1
+社会键	she hui jian	1
+社区林	she qu lin	1
+社群图	she qun tu	1
+社阶距离	she jie ju li	1
+离巢小动物	li chao xiao dong wu	1
+离巢性	li chao xing	1
+离巢雏鸟	li chao chu niao	1
+禾草冻原	he cao dong yuan	1
+禾草学	he cao xue	1
+禾草沼	he cao zhao	1
+禾草类	he cao lei	1
+禾草类指数	he cao lei zhi shu	1
+禾草草原	he cao cao yuan	1
+秋季翻流	qiu ji fan liu	1
+秋季藻华	qiu ji zao hua	1
+种子播迁	zhong zi bo qian	1
+种子散布	zhong zi san bu	1
+种子活力	zhong zi huo li	1
+种子苗	zhong zi miao	1
+种数平衡	zhong shu ping heng	1
+种系发生树	zhong xi fa sheng shu	1
+种系发生种概念	zhong xi fa sheng zhong gai nian	1
+种群调节	zhong qun tiao jie	1
+积水土壤	ji shui tu rang	1
+积算温度	ji suan wen du	1
+移动性沙丘	yi dong xing sha qiu	1
+移植栽培	yi zhi zai pei	1
+移除法	yi chu fa	1
+移除调查法	yi chu diao cha fa	1
+移除采样法	yi chu cai yang fa	1
+稀疏植被	xi shu zhi bei	1
+稀释计数	xi shi ji shu	1
+稳定同位素分析	wen ding tong wei su fen xi	1
+稳定周期性振动	wen ding zhou qi xing zhen dong	1
+稳定族群	wen ding zu qun	1
+稳定极限周期	wen ding ji xian zhou qi	1
+稳定植物群落	wen ding zhi wu qun luo	1
+稳定演化策略	wen ding yan hua ce lve	1
+穴蚀现象	xue shi xian xiang	1
+空中传播	kong zhong chuan bo	1
+空中族群	kong zhong zu qun	1
+空中浮游植物	kong zhong fu you zhi wu	1
+空中浮游生物	kong zhong fu you sheng wu	1
+空中漂浮生物	kong zhong piao fu sheng wu	1
+空气容量	kong qi rong liang	1
+空气质量分级	kong qi zhi liang fen ji	1
+空白试验值	kong bai shi yan zhi	1
+空间地景模型	kong jian di jing mo xing	1
+空间异质性学说	kong jian yi zhi xing xue shuo	1
+空间景观模型	kong jian jing guan mo xing	1
+空间梯度	kong jian ti du	1
+空间生态位	kong jian sheng tai wei	1
+空间自相关分析	kong jian zi xiang guan fen xi	1
+穿孔动物	chuan kong dong wu	1
+穿落水	chuan luo shui	1
+突出型陷阱	tu chu xing xian jing	1
+突出层	tu chu ceng	1
+突出木	tu chu mu	1
+突发性演化	tu fa xing yan hua	1
+突现性质	tu xian xing zhi	1
+突生演化	tu sheng yan hua	1
+窄域分布	zhai yu fen bu	1
+窄硬叶植物	zhai ying ye zhi wu	1
+立木价格	li mu jia ge	1
+立木蓄积	li mu xu ji	1
+立木蓄积价格	li mu xu ji jia ge	1
+立足定居	li zu ding ju	1
+竞争互斥	jing zheng hu chi	1
+竞争互斥原理	jing zheng hu chi yuan li	1
+竞争交互作用	jing zheng jiao hu zuo yong	1
+竞争假说	jing zheng jia shuo	1
+竞争共存	jing zheng gong cun	1
+竞争学说	jing zheng xue shuo	1
+竞争密度效应	jing zheng mi du xiao ying	1
+竞争平衡	jing zheng ping heng	1
+竞争序	jing zheng xu	1
+竞争排斥原则	jing zheng pai chi yuan ze	1
+竞争排斥原理	jing zheng pai chi yuan li	1
+竞争曲线	jing zheng qu xian	1
+竞争置换	jing zheng zhi huan	1
+竞争置换原理	jing zheng zhi huan yuan li	1
+竞争释放	jing zheng shi fang	1
+竞偶场	jing ou chang	1
+竞赛竞争	jing sai jing zheng	1
+端冰碛物	duan bing qi wu	1
+笠贝酮	li bei tong	1
+等压线图	deng ya xian tu	1
+等待赛局	deng dai sai ju	1
+等渗透	deng shen tou	1
+等高条作	deng gao tiao zuo	1
+等高耕种	deng gao geng zhong	1
+筛分法	shai fen fa	1
+简化论	jian hua lun	1
+简单链接法	jian dan lian jie fa	1
+管状模式学说	guan zhuang mo shi xue shuo	1
+箱网养殖	xiang wang yang zhi	1
+簇叶病	cu ye bing	1
+簇顶乔木	cu ding qiao mu	1
+类费洛蒙	lei fei luo meng	1
+粗放放牧	cu fang fang mu	1
+粗放放牧地	cu fang fang mu di	1
+粗粒地景	cu li di jing	1
+粗粒有机物	cu li you ji wu	1
+粗粒环境	cu li huan jing	1
+粪便分析法	fen bian fen xi fa	1
+粪便学	fen bian xue	1
+粪堆计数	fen dui ji shu	1
+粪生植被	fen sheng zhi bei	1
+粪量测定器	fen liang ce ding qi	1
+粮草系数	liang cao xi shu	1
+精子取代机制	jing zi qu dai ji zhi	1
+精明捕食假说	jing ming bu shi jia shuo	1
+精明捕食者	jing ming bu shi zhe	1
+精英树	jing ying shu	1
+系列相关系数	xi lie xiang guan xi shu	1
+系统动物学	xi tong dong wu xue	1
+系统取向	xi tong qu xiang	1
+系统性杀虫剂	xi tong xing sha chong ji	1
+系统植物学	xi tong zhi wu xue	1
+系统植物社会学	xi tong zhi wu she hui xue	1
+系统生态学	xi tong sheng tai xue	1
+系统观点取向	xi tong guan dian qu xiang	1
+紧急假说	jin ji jia shuo	1
+累积性毒性	lei ji xing du xing	1
+繁殖产出	fan zhi chan chu	1
+繁殖努力	fan zhi nu li	1
+繁殖周期	fan zhi zhou qi	1
+繁殖处	fan zhi chu	1
+繁殖失败	fan zhi shi bai	1
+繁殖成功率	fan zhi cheng gong lv	1
+繁殖成本	fan zhi cheng ben	1
+繁殖时程	fan zhi shi cheng	1
+繁殖曲线	fan zhi qu xian	1
+繁殖潜能	fan zhi qian neng	1
+繁殖策略	fan zhi ce lve	1
+繁殖系统	fan zhi xi tong	1
+繁殖过度	fan zhi guo du	1
+红外线光	hong wai xian guang	1
+红外线气体分析仪	hong wai xian qi ti fen xi yi	1
+纬度分带	wei du fen dai	1
+纯林分	chun lin fen	1
+纵横式播种	zong heng shi bo zhong	1
+线性因数	xian xing yin shu	1
+线虫学	xian chong xue	1
+组成酵素	zu cheng jiao su	1
+细微性	xi wei xing	1
+细流侵蚀	xi liu qin shi	1
+细粒地景	xi li di jing	1
+细粒有机物	xi li you ji wu	1
+细粒环境	xi li huan jing	1
+终极因数	zhong ji yin shu	1
+终结行为	zhong jie xing wei	1
+终结行动	zhong jie xing dong	1
+经卵巢传染	jing luan chao chuan ran	1
+经济为害水准	jing ji wei hai shui zhun	1
+经济性灭绝	jing ji xing mie jue	1
+经济性过渔	jing ji xing guo yu	1
+经济限界	jing ji xian jie	1
+结构区块	jie gou qu kuai	1
+结构嵌块体	jie gou qian kuai ti	1
+结构斑块	jie gou ban kuai	1
+绝对好气性微生物	jue dui hao qi xing wei sheng wu	1
+绝对嫌气性微生物	jue dui xian qi xing wei sheng wu	1
+绝对族群估值	jue dui zu qun gu zhi	1
+绝对最低致死温度	jue dui zui di zhi si wen du	1
+绝对最高致死温度	jue dui zui gao zhi si wen du	1
+绝对补充量	jue dui bu chong liang	1
+绝对需氧菌	jue dui xu yang jun	1
+绝灭曲线	jue mie qu xian	1
+绝热式热量计	jue re shi re liang ji	1
+综合优势比	zong he you shi bi	1
+绿色化工产业	lv se hua gong chan ye	1
+绿色国内生产毛额	lv se guo nei sheng chan mao e	1
+缓和物质	huan he wu zhi	1
+缔约国大会	di yue guo da hui	1
+编枝坝	bian zhi ba	1
+缺陷原则	que xian yuan ze	1
+网格单位	wang ge dan wei	1
+网络之配指数	wang luo zhi pei zhi shu	1
+置换容量	zhi huan rong liang	1
+置换酸度	zhi huan suan du	1
+美学受损水准	mei xue shou sun shui zhun	1
+群丛地理变异	qun cong di li bian yi	1
+群体反击	qun ti fan ji	1
+群体生态学	qun ti sheng tai xue	1
+群居相	qun ju xiang	1
+群聚寄生	qun ju ji sheng	1
+群聚结构	qun ju jie gou	1
+群落分布学	qun luo fen bu xue	1
+群落动态学	qun luo dong tai xue	1
+群落复合体	qun luo fu he ti	1
+群落演替学	qun luo yan ti xue	1
+群落确限度	qun luo que xian du	1
+群落系统发生	qun luo xi tong fa sheng	1
+群集代谢	qun ji dai xie	1
+群集净生产力	qun ji jing sheng chan li	1
+群集功能	qun ji gong neng	1
+群集呼吸	qun ji hu xi	1
+群集型	qun ji xing	1
+群集学	qun ji xue	1
+群集平衡	qun ji ping heng	1
+群集总生产率	qun ji zong sheng chan lv	1
+群集指针	qun ji zhi zhen	1
+群集消长	qun ji xiao zhang	1
+群集渐变群	qun ji jian bian qun	1
+群集演替	qun ji yan ti	1
+群集环	qun ji huan	1
+群集生态学	qun ji sheng tai xue	1
+群集生活	qun ji sheng huo	1
+群集相似系数	qun ji xiang si xi shu	1
+群集稳定性	qun ji wen ding xing	1
+群集系数	qun ji xi shu	1
+群集组成	qun ji zu cheng	1
+群集组织	qun ji zu zhi	1
+群集结构	qun ji jie gou	1
+群集能量论	qun ji neng liang lun	1
+群集表	qun ji biao	1
+群集调节	qun ji tiao jie	1
+群集连续	qun ji lian xu	1
+群集连续指数	qun ji lian xu zhi shu	1
+群集集成性	qun ji ji cheng xing	1
+群集面	qun ji mian	1
+翼足虫	yi zu chong	1
+老生林	lao sheng lin	1
+耐冷细菌	nai leng xi jun	1
+耐冻性	nai dong xing	1
+耐冻植物	nai dong zhi wu	1
+耐受中量	nai shou zhong liang	1
+耐受律	nai shou lv	1
+耐受极限	nai shou ji xian	1
+耐受模型	nai shou mo xing	1
+耐旱形态性	nai han xing tai xing	1
+耐毒性	nai du xing	1
+耐气性	nai qi xing	1
+耐火植物	nai huo zhi wu	1
+耐逆性	nai ni xing	1
+耐酸的	nai suan de	1
+耕作土	geng zuo tu	1
+耕作防治	geng zuo fang zhi	1
+耕层土	geng ceng tu	1
+耗散结构理论	hao san jie gou li lun	1
+联合国发展计划署	lian he guo fa zhan ji hua shu	1
+聚落昆虫	ju luo kun chong	1
+聚落气味	ju luo qi wei	1
+聚钙土	ju gai tu	1
+聚铝铁土	ju lv tie tu	1
+聚附信息素	ju fu xin xi su	1
+聚集分布	ju ji fen bu	1
+聚集反应	ju ji fan ying	1
+聚集指数	ju ji zhi shu	1
+聚集费洛蒙	ju ji fei luo meng	1
+肉茎植物	rou jing zhi wu	1
+肥沃牧场	fei wo mu chang	1
+肥沃草甸	fei wo cao dian	1
+育林学	yu lin xue	1
+胃含物分析	wei han wu fen xi	1
+背斜面	bei xie mian	1
+背板腺费洛蒙	bei ban xian fei luo meng	1
+胚期后发育	pei qi hou fa yu	1
+胞噬作用	bao shi zuo yong	1
+胸高直径	xiong gao zhi jing	1
+能值功率	neng zhi gong lv	1
+能配群	neng pei qun	1
+能量枯竭	neng liang ku jie	1
+能量流程图	neng liang liu cheng tu	1
+能量流通	neng liang liu tong	1
+能量流食物网	neng liang liu shi wu wang	1
+能量补助	neng liang bu zhu	1
+能量转换者	neng liang zhuan huan zhe	1
+能量预算	neng liang yu suan	1
+脱氮细菌	tuo dan xi jun	1
+脱皮壳	tuo pi qiao	1
+脱碱土	tuo jian tu	1
+脱碱土作用	tuo jian tu zuo yong	1
+腐养生物	fu yang sheng wu	1
+腐植营养水	fu zhi ying yang shui	1
+腐植营养湖	fu zhi ying yang hu	1
+腐植质层	fu zhi zhi ceng	1
+腐植质形成	fu zhi zhi xing cheng	1
+腐植质湖	fu zhi zhi hu	1
+腐植质灰黏土	fu zhi zhi hui nian tu	1
+腐植质酸	fu zhi zhi suan	1
+腐植食者	fu zhi shi zhe	1
+腐殖质分解者	fu zhi zhi fen jie zhe	1
+腐泥土	fu ni tu	1
+腐泥质	fu ni zhi	1
+腐物激素	fu wu ji su	1
+腐生植物群落	fu sheng zhi wu qun luo	1
+腐生浮游生物	fu sheng fu you sheng wu	1
+腐生生物	fu sheng sheng wu	1
+腐生生物群落	fu sheng sheng wu qun luo	1
+腐生菌群集	fu sheng jun qun ji	1
+腐营生物	fu ying sheng wu	1
+臣服姿势	chen fu zi shi	1
+臣服展示	chen fu zhan shi	1
+自体繁殖	zi ti fan zhi	1
+自动减密	zi dong jian mi	1
+自动散布	zi dong san bu	1
+自动雨量计	zi dong yu liang ji	1
+自动驯化	zi dong xun hua	1
+自发性消长	zi fa xing xiao zhang	1
+自发性演替	zi fa xing yan ti	1
+自噬作用	zi shi zuo yong	1
+自然族群	zi ran zu qun	1
+自然服务	zi ran fu wu	1
+自然死亡率	zi ran si wang lv	1
+自然疏伐	zi ran shu fa	1
+自然防治	zi ran fang zhi	1
+自生性	zi sheng xing	1
+自由漂浮水生植物	zi you piao fu shui sheng zhi wu	1
+自由飘浮水生植物群落	zi you piao fu shui sheng zhi wu qun luo	1
+自相关图分析	zi xiang guan tu fen xi	1
+自给自足系统	zi ji zi zu xi tong	1
+自营性型	zi ying xing xing	1
+自营植物	zi ying zhi wu	1
+自解作用	zi jie zuo yong	1
+自计温度仪	zi ji wen du yi	1
+自运节律	zi yun jie lv	1
+自选营养的	zi xuan ying yang de	1
+臭氧屏障	chou yang ping zhang	1
+臭氧损耗	chou yang sun hao	1
+致命寄生物	zhi ming ji sheng wu	1
+致命寄生物群	zhi ming ji sheng wu qun	1
+致死高温	zhi si gao wen	1
+致畸因数	zhi ji yin shu	1
+舞毒蛾性诱剂	wu du e xing you ji	1
+航空摄影术	hang kong she ying shu	1
+艾伦曲线	ai lun qu xian	1
+芦苇沼	lu wei zhao	1
+苏斯效应	su si xiao ying	1
+苏铁蜕皮酮	su tie tui pi tong	1
+苔灌丛沼	tai guan cong zhao	1
+茎花现象	jing hua xian xiang	1
+荆棘林地	jing ji lin di	1
+荆棘灌丛	jing ji guan cong	1
+草原性动物	cao yuan xing dong wu	1
+草原指针植物	cao yuan zhi zhen zhi wu	1
+草原改良	cao yuan gai liang	1
+草原生态学	cao yuan sheng tai xue	1
+草原生态系	cao yuan sheng tai xi	1
+草原疏林	cao yuan shu lin	1
+草原管理	cao yuan guan li	1
+草原经营	cao yuan jing ying	1
+草本层	cao ben ceng	1
+草本植被	cao ben zhi bei	1
+草本沼泽	cao ben zhao ze	1
+草根层	cao gen ceng	1
+草甸植物	cao dian zhi wu	1
+菌环群落	jun huan qun luo	1
+菌食性	jun shi xing	1
+萌生条	meng sheng tiao	1
+萌芽更新	meng ya geng xin	1
+萌芽繁殖体	meng ya fan zhi ti	1
+营养共生关系	ying yang gong sheng guan xi	1
+营养分解带	ying yang fen jie dai	1
+营养动态	ying yang dong tai	1
+营养卵	ying yang luan	1
+营养周转率	ying yang zhou zhuan lv	1
+营养基	ying yang ji	1
+营养塔	ying yang ta	1
+营养循环	ying yang xun huan	1
+营养流	ying yang liu	1
+营养潟流	ying yang xi liu	1
+营养瀑布	ying yang pu bu	1
+营养生成带	ying yang sheng cheng dai	1
+营养生长的	ying yang sheng chang de	1
+营养跃层	ying yang yue ceng	1
+营养阶层	ying yang jie ceng	1
+营巢植物密度	ying chao zhi wu mi du	1
+营巢领域	ying chao ling yu	1
+落叶木本群落	luo ye mu ben qun luo	1
+落叶枯枝层	luo ye ku zhi ceng	1
+落叶采收器	luo ye cai shou qi	1
+落叶针叶林	luo ye zhen ye lin	1
+落叶阔叶林带	luo ye kuo ye lin dai	1
+落马植被	luo ma zhi bei	1
+蒙骗色	meng pian se	1
+蒸发散热临界温度	zheng fa san re lin jie wen du	1
+蒸发散计	zheng fa san ji	1
+蓄水体	xu shui ti	1
+蓝绿藻类浮游生物	lan lv zao lei fu you sheng wu	1
+蓝鳃鲷	lan sai diao	1
+蔓延单位	man yan dan wei	1
+蔓延族群	man yan zu qun	1
+蔓延过程	man yan guo cheng	1
+薰蒸剂	xun zheng ji	1
+藓苔地衣植被	xian tai di yi zhi bei	1
+藓苔类	xian tai lei	1
+藓苔群落学	xian tai qun luo xue	1
+藻被生态系	zao bei sheng tai xi	1
+藻食性动物	zao shi xing dong wu	1
+虚拟假说	xu ni jia shuo	1
+虚拟鱼群	xu ni yu qun	1
+虫媒授粉	chong mei shou fen	1
+虫媒疾病	chong mei ji bing	1
+蚁媒种子播迁	yi mei zhong zi bo qian	1
+蚁巢共生物	yi chao gong sheng wu	1
+蚁巢食客	yi chao shi ke	1
+蛇纹石植被	she wen shi zhi bei	1
+融冰流水侵蚀	rong bing liu shui qin shi	1
+螨植共生	man zhi gong sheng	1
+螫释费洛蒙	shi shi fei luo meng	1
+蠹聚集费洛蒙	du ju ji fei luo meng	1
+行为双型性	xing wei shuang xing xing	1
+行为多态型	xing wei duo tai xing	1
+行为多态性	xing wei duo tai xing	1
+行为学说	xing wei xue shuo	1
+行为的隔离	xing wei de ge li	1
+补偿光照强度	bu chang guang zhao qiang du	1
+补偿因数	bu chang yin shu	1
+补偿强度	bu chang qiang du	1
+补偿性生长	bu chang xing sheng zhang	1
+补偿性致死因数	bu chang xing zhi si yin shu	1
+补偿水准	bu chang shui zhun	1
+补充性过渔	bu chong xing guo yu	1
+补充曲线	bu chong qu xian	1
+补助热量	bu zhu re liang	1
+表型匹配	biao xing pi pei	1
+表型可塑性	biao xing ke su xing	1
+表型多态性	biao xing duo tai xing	1
+表型适应	biao xing shi ying	1
+表层性浮游生物	biao ceng xing fu you sheng wu	1
+表层洋带	biao ceng yang dai	1
+表层浮游生物	biao ceng fu you sheng wu	1
+表层漂浮生物	biao ceng piao fu sheng wu	1
+表生动物相	biao sheng dong wu xiang	1
+表生植物相	biao sheng zhi wu xiang	1
+表生生物	biao sheng sheng wu	1
+表生生物群集	biao sheng sheng wu qun ji	1
+表生的	biao sheng de	1
+表皮费洛蒙	biao pi fei luo meng	1
+表观光合作用	biao guan guang he zuo yong	1
+表观竞争	biao guan jing zheng	1
+衰减效应	shuai jian xiao ying	1
+衰退林	shuai tui lin	1
+被动播迁	bei dong bo qian	1
+被动散布	bei dong san bu	1
+被压木	bei ya mu	1
+被掠者	bei lve zhe	1
+裂开散布	lie kai san bu	1
+裂解作用	lie jie zuo yong	1
+裸地样方	luo di yang fang	1
+褐色脂肪	he se zhi fang	1
+覆盖作物	fu gai zuo wu	1
+覆盖植被	fu gai zhi bei	1
+覆盖级	fu gai ji	1
+规则波动	gui ze bo dong	1
+规律性波动	gui lv xing bo dong	1
+觅食迁移	mi shi qian yi	1
+视觉沟通	shi jue gou tong	1
+解离系数	jie li xi shu	1
+触温动物	chu wen dong wu	1
+触觉沟通	chu jue gou tong	1
+警戒传讯素	jing jie chuan xun su	1
+警戒作用	jing jie zuo yong	1
+警戒声	jing jie sheng	1
+警戒费洛蒙	jing jie fei luo meng	1
+计数形质	ji shu xing zhi	1
+让步行为	rang bu xing wei	1
+记名样方	ji ming yang fang	1
+记名样方法	ji ming yang fang fa	1
+证据标本	zheng ju biao ben	1
+试误学习	shi wu xue xi	1
+试验族群	shi yan zu qun	1
+试验植被	shi yan zhi bei	1
+诱发防卫	you fa fang wei	1
+诱引物质	you yin wu zhi	1
+调和型生物相	tiao he xing sheng wu xiang	1
+调和湖沼型	tiao he hu zhao xing	1
+调节学说	tiao jie xue shuo	1
+调转趋性	diao zhuan qu xing	1
+调适型渔业	tiao shi xing yu ye	1
+贝利三次标记重捕法	bei li san ci biao ji chong bu fa	1
+贝利三次重捕法	bei li san ci chong bu fa	1
+贝格曼律	bei ge man lv	1
+负相互作用	fu xiang hu zuo yong	1
+负趋光性	fu qu guang xing	1
+负选型交配	fu xuan xing jiao pei	1
+质化特征	zhi hua te zheng	1
+质化评估	zhi hua ping gu	1
+质外体	zhi wai ti	1
+质性特征	zhi xing te zheng	1
+质性评估	zhi xing ping gu	1
+贫光带	pin guang dai	1
+贫养化	pin yang hua	1
+贫养植物	pin yang zhi wu	1
+贫养湖	pin yang hu	1
+贫养的	pin yang de	1
+贫腐水带	pin fu shui dai	1
+贮存库	zhu cun ku	1
+贮精囊	zhu jing nang	1
+贮藏养分	zhu cang yang fen	1
+贮藏所	zhu cang suo	1
+贮藏物质	zhu cang wu zhi	1
+贮藏组织	zhu cang zu zhi	1
+费洛蒙诱捕器	fei luo meng you bu qi	1
+费洛蒙释放器	fei luo meng shi fang qi	1
+费雪对数级数	fei xue dui shu ji shu	1
+资源利用曲线	zi yuan li yong qu xian	1
+资源占有潜力不对称性	zi yuan zhan you qian li bu dui chen xing	1
+资源盘点	zi yuan pan dian	1
+资源谱	zi yuan pu	1
+资源量指数	zi yuan liang zhi shu	1
+赛西板	sai xi ban	1
+走茎植物	zou jing zhi wu	1
+超优养湖	chao you yang hu	1
+超分布	chao fen bu	1
+超微微浮游生物	chao wei wei fu you sheng wu	1
+超深渊动物相	chao shen yuan dong wu xiang	1
+超深渊水层带	chao shen yuan shui ceng dai	1
+超生物体	chao sheng wu ti	1
+超盐水	chao yan shui	1
+超级杂草	chao ji za cao	1
+超音波发讯器	chao yin bo fa xun qi	1
+越冬性一年生植物	yue dong xing yi nian sheng zhi wu	1
+越冬栖所	yue dong qi suo	1
+越冬迁徙	yue dong qian xi	1
+趋冷性	qu leng xing	1
+趋密性	qu mi xing	1
+趋异演化	qu yi yan hua	1
+趋异适应	qu yi shi ying	1
+趋气性	qu qi xing	1
+趋水性	qu shui xing	1
+趋热性	qu re xing	1
+趋碱性	qu jian xing	1
+趋营养性	qu ying yang xing	1
+趋风性	qu feng xing	1
+跃温层	yue wen ceng	1
+距离指数	ju li zhi shu	1
+跳跃式物种形成	tiao yue shi wu zhong xing cheng	1
+踪迹费洛蒙	zong ji fei luo meng	1
+转动趋动性	zhuan dong qu dong xing	1
+转形作用	zhuan xing zuo yong	1
+轮作系统	lun zuo xi tong	1
+软释放	ruan shi fang	1
+轻度沼泽化低地	qing du zhao ze hua di di	1
+载运共生	zai yun gong sheng	1
+辐射生态学	fu she sheng tai xue	1
+辛普森多样性指数	xin pu sen duo yang xing zhi shu	1
+辨别学习	bian bie xue xi	1
+边套部	bian tao bu	1
+边缘族群	bian yuan zu qun	1
+边缘林	bian yuan lin	1
+边缘栖所	bian yuan qi suo	1
+边缘湿地	bian yuan shi di	1
+边缘种群	bian yuan zhong qun	1
+边缘群聚	bian yuan qun ju	1
+边缘群落	bian yuan qun luo	1
+边缘群集	bian yuan qun ji	1
+达尔文地雀	da er wen di que	1
+达尔文适合度	da er wen shi he du	1
+迁入者	qian ru zhe	1
+迁出者	qian chu zhe	1
+迁徙生物	qian xi sheng wu	1
+迁飞路线	qian fei lu xian	1
+过度利用	guo du li yong	1
+过氧化乙酰硝酸盐	guo yang hua yi xian xiao suan yan	1
+过渡极相	guo du ji xiang	1
+过量征候	guo liang zheng hou	1
+运动律动	yun dong lv dong	1
+运动适应	yun dong shi ying	1
+运输作用	yun shu zuo yong	1
+还原物	huan yuan wu	1
+进化军备竞赛	jin hua jun bei jing sai	1
+进展演替	jin zhan yan ti	1
+连续啃食	lian xu ken shi	1
+连续性群集	lian xu xing qun ji	1
+连续性随机变量	lian xu xing sui ji bian liang	1
+连续放牧	lian xu fang mu	1
+连通性食物网	lian tong xing shi wu wang	1
+迷向法	mi xiang fa	1
+追迹剂	zhui ji ji	1
+退化生态系	tui hua sheng tai xi	1
+退行性消长	tui xing xing xiao zhang	1
+退行性演化	tui xing xing yan hua	1
+退行性演替	tui xing xing yan ti	1
+适合度系数	shi he du xi shu	1
+适应度系数	shi ying du xi shu	1
+适应性生态系管理	shi ying xing sheng tai xi guan li	1
+适应特性	shi ying te xing	1
+适应耐性	shi ying nai xing	1
+适应补偿	shi ying bu chang	1
+适应退化	shi ying tui hua	1
+适应选择	shi ying xuan ze	1
+适当粮草量	shi dang liang cao liang	1
+逃命共存	tao ming gong cun	1
+逃避机能	tao bi ji neng	1
+选择啃食	xuan ze ken shi	1
+选择性交配	xuan ze xing jiao pei	1
+选择性吸收作用	xuan ze xing xi shou zuo yong	1
+选择性杀草剂	xuan ze xing sha cao ji	1
+选择性杀虫剂	xuan ze xing sha chong ji	1
+选择性毒性	xuan ze xing du xing	1
+选择性除草剂	xuan ze xing chu cao ji	1
+透明度测定板	tou ming du ce ding ban	1
+通气组织	tong qi zu zhi	1
+造瘿生物	zao ying sheng wu	1
+逢机交配	feng ji jiao pei	1
+逢机交配族群	feng ji jiao pei zu qun	1
+逢机变量	feng ji bian liang	1
+逢机样本	feng ji yang ben	1
+逢机毗邻法	feng ji pi lin fa	1
+逢机采样	feng ji cai yang	1
+逻辑斯谛式族群成长	luo ji si di shi zu qun cheng zhang	1
+逻辑斯谛成长	luo ji si di cheng zhang	1
+逻辑斯谛成长方程序	luo ji si di cheng zhang fang cheng xu	1
+逻辑斯谛方程序	luo ji si di fang cheng xu	1
+逻辑斯谛曲线	luo ji si di qu xian	1
+遗传亚族群	yi chuan ya zu qun	1
+遗传传递	yi chuan chuan di	1
+遗传侵蚀	yi chuan qin shi	1
+遗传双型	yi chuan shuang xing	1
+遗传回馈机制	yi chuan hui kui ji zhi	1
+遗传多样性指数	yi chuan duo yang xing zhi shu	1
+遗传律	yi chuan lv	1
+遗传恒定	yi chuan heng ding	1
+遗传控制	yi chuan kong zhi	1
+遗传淹没	yi chuan yan mo	1
+遗传生态学	yi chuan sheng tai xue	1
+遗传相似系数	yi chuan xiang si xi shu	1
+遗传负载	yi chuan fu zai	1
+遗传资源的获取与共用	yi chuan zi yuan de huo qu yu gong yong	1
+遗传距离系数	yi chuan ju li xi shu	1
+遗传身份	yi chuan shen fen	1
+遗传镶嵌	yi chuan xiang qian	1
+遗存固有种	yi cun gu you zhong	1
+遗骸群	yi hai qun	1
+避忌剂	bi ji ji	1
+避酸的	bi suan de	1
+避钙植物	bi gai zhi wu	1
+邻域分布	lin yu fen bu	1
+邻居规模	lin ju gui mo	1
+郁闭冠层	yu bi guan ceng	1
+郁闭林	yu bi lin	1
+郁闭林分	yu bi lin fen	1
+郁闭植被	yu bi zhi bei	1
+都市大气环流	du shi da qi huan liu	1
+都市峡谷效应	du shi xia gu xiao ying	1
+都市承载力	du shi cheng zai li	1
+都市昆虫学	du shi kun chong xue	1
+都市林业	du shi lin ye	1
+都市植物学	du shi zhi wu xue	1
+都市热岛效应	du shi re dao xiao ying	1
+都市生态系	du shi sheng tai xi	1
+都市生态规划	du shi sheng tai gui hua	1
+都市社会生态学	du shi she hui sheng tai xue	1
+都市逆温层	du shi ni wen ceng	1
+配偶外交配	pei ou wai jiao pei	1
+配对系统	pei dui xi tong	1
+配膳学	pei shan xue	1
+酚化物	fen hua wu	1
+酸土植物	suan tu zhi wu	1
+酸性地指针植物	suan xing di zhi zhen zhi wu	1
+酸性指针植物	suan xing zhi zhen zhi wu	1
+酸性演替系列	suan xing yan ti xi lie	1
+酸性腐植层	suan xing fu zhi ceng	1
+酸性腐泥	suan xing fu ni	1
+采枝果园	cai zhi guo yuan	1
+采样变异	cai yang bian yi	1
+采集民族	cai ji min zu	1
+释放再捕法	shi fang zai bu fa	1
+释放因数	shi fang yin shu	1
+重力散布	zhong li san bu	1
+重叠世代	chong die shi dai	1
+重复寄生	chong fu ji sheng	1
+重复寄生者	chong fu ji sheng zhe	1
+重寄生物	chong ji sheng wu	1
+重水法	zhong shui fa	1
+重演律	chong yan lv	1
+重演性发生	chong yan xing fa sheng	1
+野化族群	ye hua zu qun	1
+野化植物	ye hua zhi wu	1
+量子式演化	liang zi shi yan hua	1
+针叶乔木林	zhen ye qiao mu lin	1
+针叶灌丛	zhen ye guan cong	1
+钙土植物	gai tu zhi wu	1
+钙聚层	gai ju ceng	1
+钻孔者	zuan kong zhe	1
+钾氩定年	jia ya ding nian	1
+铆钉假说	mao ding jia shuo	1
+银汤匙效应	yin tang chi xiao ying	1
+链接性食物网	lian jie xing shi wu wang	1
+镰状沙丘	lian zhuang sha qiu	1
+镶嵌复合体	xiang qian fu he ti	1
+镶嵌植被	xiang qian zhi bei	1
+长头型	chang tou xing	1
+长头状的	chang tou zhuang de	1
+长日照处理	chang ri zhao chu li	1
+长短日照植物	chang duan ri zhao zhi wu	1
+间作作物	jian zuo zuo wu	1
+间断层	jian duan ceng	1
+间歇性河流	jian xie xing he liu	1
+间距分布	jian ju fen bu	1
+间距性变动	jian ju xing bian dong	1
+间距效应	jian ju xiao ying	1
+阉雄法	yan xiong fa	1
+阉雄释放技术	yan xiong shi fang ji shu	1
+阔叶硬叶植物	kuo ye ying ye zhi wu	1
+阔叶草类	kuo ye cao lei	1
+防御性互利共生	fang yu xing hu li gong sheng	1
+防御物质	fang yu wu zhi	1
+防护林丛	fang hu lin cong	1
+防止阈值密度	fang zhi yu zhi mi du	1
+防治低限	fang zhi di xian	1
+防治阈值	fang zhi yu zhi	1
+防火树	fang huo shu	1
+防灾林	fang zai lin	1
+防雪林	fang xue lin	1
+阳离子置换量	yang li zi zhi huan liang	1
+阴地植物群落	yin di zhi wu qun luo	1
+阴极示波器	yin ji shi bo qi	1
+阻碍剂	zu ai ji	1
+阻碍性费洛蒙	zu ai xing fei luo meng	1
+阻食物	zu shi wu	1
+附加消长系列	fu jia xiao zhang xi lie	1
+附加演替系列	fu jia yan ti xi lie	1
+附生植物商数	fu sheng zhi wu shang shu	1
+附生浮游生物	fu sheng fu you sheng wu	1
+附生生物	fu sheng sheng wu	1
+附生藻	fu sheng zao	1
+附生藻类	fu sheng zao lei	1
+附着动物	fu zhuo dong wu	1
+附着根	fu zhuo gen	1
+陆桥假说	lu qiao jia shuo	1
+限制因数	xian zhi yin shu	1
+限制浓度	xian zhi nong du	1
+限制片段	xian zhi pian duan	1
+限制相似度	xian zhi xiang si du	1
+限制酵素	xian zhi jiao su	1
+限向发展	xian xiang fa zhan	1
+限向发育	xian xiang fa yu	1
+限外区	xian wai qu	1
+陡坡碎石	dou po sui shi	1
+陷捕法	xian bu fa	1
+随机地景模型	sui ji di jing mo xing	1
+随机学	sui ji xue	1
+随机景观模型	sui ji jing guan mo xing	1
+随机灭绝	sui ji mie jue	1
+随机生态位边界假说	sui ji sheng tai wei bian jie jia shuo	1
+随机骈对法	sui ji pian dui fa	1
+隐花植物群落	yin hua zhi wu qun luo	1
+隐芽山区干草原	yin ya shan qu gan cao yuan	1
+隐芽植物	yin ya zhi wu	1
+隐蔽生物	yin bi sheng wu	1
+隔年结实	ge nian jie shi	1
+雄性投资	xiong xing tou zi	1
+集体求偶	ji ti qiu ou	1
+集体生殖	ji ti sheng zhi	1
+集体采样	ji ti cai yang	1
+集成分析	ji cheng fen xi	1
+集水区管理	ji shui qu guan li	1
+集水湖	ji shui hu	1
+集约放牧地	ji yue fang mu di	1
+集群分散	ji qun fen san	1
+集鱼设备	ji yu she bei	1
+雌蚕蛾性费洛蒙	ci can e xing fei luo meng	1
+雌雄双型	ci xiong shuang xing	1
+雌雄同型	ci xiong tong xing	1
+雨养农业	yu yang nong ye	1
+雨养沼泽	yu yang zhao ze	1
+雨滋沼泽	yu zi zhao ze	1
+雨绿林	yu lu lin	1
+零净生长等值线	ling jing sheng zhang deng zhi xian	1
+需光量	xu guang liang	1
+需氧性生物	xu yang xing sheng wu	1
+需氧生活	xu yang sheng huo	1
+霍尔德里奇生命地带	huo er de li qi sheng ming di dai	1
+霍普夫分岔	huo pu fu fen cha	1
+霍林圆盘方程序	huo lin yuan pan fang cheng xu	1
+霍浦金分布集中度系数	huo pu jin fen bu ji zhong du xi shu	1
+霍浦金寄主选择原理	huo pu jin ji zhu xuan ze yuan li	1
+霍浦金生物气候律	huo pu jin sheng wu qi hou lv	1
+青秣料	qing mo liao	1
+静态模式	jing tai mo shi	1
+静态生命表	jing tai sheng ming biao	1
+静止代谢率	jing zhi dai xie lv	1
+静水性浮游生物	jing shui xing fu you sheng wu	1
+非密度依变	fei mi du yi bian	1
+非密度依存	fei mi du yi cun	1
+非巢式层级系统	fei chao shi ceng ji xi tong	1
+非平衡理论	fei ping heng li lun	1
+非生物悬浮物	fei sheng wu xuan fu wu	1
+非生物成份栖地	fei sheng wu cheng fen qi di	1
+非生物成份生境	fei sheng wu cheng fen sheng jing	1
+非生物漂浮物	fei sheng wu piao fu wu	1
+非调和性湖沼	fei tiao he xing hu zhao	1
+非调和生物相	fei tiao he sheng wu xiang	1
+非运动性浮游生物	fei yun dong xing fu you sheng wu	1
+非透水层	fei tou shui ceng	1
+非酸沼	fei suan zhao	1
+非颤抖性生热	fei chan dou xing sheng re	1
+非颤抖性生热作用	fei chan dou xing sheng re zuo yong	1
+靠动物散布之繁殖体	kao dong wu san bu zhi fan zhi ti	1
+面积效应	mian ji xiao ying	1
+音响定位	yin xiang ding wei	1
+音波探测	yin bo tan ce	1
+顶潮缘	ding chao yuan	1
+顶芽优势	ding ya you shi	1
+顺序喂食	shun xu wei shi	1
+顺序雌雄同体	shun xu ci xiong tong ti	1
+须根系	xu gen xi	1
+预期寿命中量值	yu qi shou ming zhong liang zhi	1
+频率依存	pin lv yi cun	1
+频率图谱	pin lv tu pu	1
+频率指数	pin lv zhi shu	1
+频率百分比	pin lv bai fen bi	1
+颤抖性产热	chan dou xing chan re	1
+风成层	feng cheng ceng	1
+风积碎层岩	feng ji sui ceng yan	1
+风蚀地形	feng shi di xing	1
+风蚀沉积物	feng shi chen ji wu	1
+食物净值	shi wu jing zhi	1
+食物可利用性假说	shi wu ke li yong xing jia shuo	1
+食物环	shi wu huan	1
+食物环节	shi wu huan jie	1
+食物诱引剂	shi wu you yin ji	1
+食物转换效率	shi wu zhuan huan xiao lv	1
+食物链效率	shi wu lian xiao lv	1
+食物阶层	shi wu jie ceng	1
+食粪性	shi fen xing	1
+食腐动物的	shi fu dong wu de	1
+食虫动物	shi chong dong wu	1
+食虫性	shi chong xing	1
+饱和密度	bao he mi du	1
+饱和差	bao he cha	1
+首次渔获年龄	shou ci yu huo nian ling	1
+香浦沼泽地	xiang pu zhao ze di	1
+香浦草泽	xiang pu cao ze	1
+马克亚植被	ma ke ya zhi bei	1
+马加莱夫演替模式	ma jia lai fu yan ti mo shi	1
+马基斯植被	ma ji si zhi bei	1
+马尔萨斯模型	ma er sa si mo xing	1
+马歇尔性过渔	ma xie er xing guo yu	1
+高位沼	gao wei zhao	1
+高位沼土	gao wei zhao tu	1
+高地湿原洼地	gao di shi yuan wa di	1
+高地湿原盆地	gao di shi yuan pen di	1
+高地荒原	gao di huang yuan	1
+高堑沼泽	gao qian zhao ze	1
+高山家畜	gao shan jia chu	1
+高山植物群落	gao shan zhi wu qun luo	1
+高斯互斥原理	gao si hu chi yuan li	1
+高斯假说	gao si jia shuo	1
+高斯法则	gao si fa ze	1
+高狭温的	gao xia wen de	1
+高茎草	gao jing cao	1
+高茎草原	gao jing cao yuan	1
+高茎草型	gao jing cao xing	1
+高茎草本植被	gao jing cao ben zhi bei	1
+高草原	gao cao yuan	1
+高草稀树草原	gao cao xi shu cao yuan	1
+鱼食动物	yu shi dong wu	1
+鱼食性	yu shi xing	1
+鲍文比	bao wen bi	1
+鳍形肢	qi xing zhi	1
+鳞茎地下芽植物	lin jing di xia ya zhi wu	1
+鸟媒植物	niao mei zhi wu	1
+鸟类方言	niao lei fang yan	1
+鸟类标志法	niao lei biao zhi fa	1
+鸟类相	niao lei xiang	1
+鸣叫计数	ming jiao ji shu	1
+鹰鸽模式	ying ge mo shi	1
+麦克诺顿优势指数	mai ke nuo dun you shi zhi shu	1
+黄棕森林土	huang zong sen lin tu	1
+黏捕器	nian bu qi	1
+黏捕法	nian bu fa	1
+黏着卵	nian zhuo luan	1
+黑化作用	hei hua zuo yong	1
+黑化现象	hei hua xian xiang	1
+黑曜石水层定年法	hei yao shi shui ceng ding nian fa	1
+黑棉土	hei mian tu	1
+黑碱土	hei jian tu	1
+黑箱模型	hei xiang mo xing	1
+龄别繁殖力	ling bie fan zhi li	1
+龄期分布	ling qi fen bu	1
+龄期间隔	ling qi jian ge	1
+龄级结构	ling ji jie gou	1

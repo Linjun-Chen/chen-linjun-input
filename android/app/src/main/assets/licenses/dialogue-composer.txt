@@ -1,0 +1,22 @@
+Mandarin initials composer for Suishen (offline).
+This model uses quantized character transitions aggregated from the public
+training portions listed below. We normalize complete clauses, deduplicate
+within a dialogue, align initials, count suffixes of up to three characters,
+prune low-frequency histories and encode smoothed log costs.
+No test conversations, original dialogue files or user histories are shipped.
+
+RiSAWOZ (2020), Jun Quan, Shian Zhang, Qian Cao, Zizhong Li and Deyi Xiong.
+https://aclanthology.org/2020.emnlp-main.67/
+https://huggingface.co/datasets/GEM/RiSAWOZ
+Revision d9287b21928a811281a349655655ee4be964292a, train split, fixed fit subset.
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+CrossWOZ (2020), Qi Zhu, Kaili Huang, Zheng Zhang, Xiaoyan Zhu and Minlie Huang.
+https://github.com/thu-coai/CrossWOZ
+Revision df82c9fdff91b9b130f2d6b89110d3870ba6260e, Chinese user turns from train.
+Adapted under Apache License 2.0. See crosswoz-LICENSE.txt.
+
+Model data is in rime/lua/suishen_char_context.lua. Runtime changes are
+in suishen_compose.lua and suishen_frame_initials.lua. The authors of the
+datasets do not endorse this product.

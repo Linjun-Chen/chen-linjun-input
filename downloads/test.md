@@ -1,16 +1,14 @@
-# 在另一台手机上试用
+# 独立测试版
 
-[返回首页](../README.md) · [English](test.en.md) · **[下载独立测试版 APK](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-test-arm64.apk)**
+[English](test.en.md) · [日常使用请到这里](daily.md)
 
-测试版与日用版可以并存。请只在测试机安装这一版，日常使用请去[日用版](daily.md)。下载提示 404 时，先在当前浏览器登录有仓库权限的 GitHub 账号。
+**[下载测试版 APK](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-test-arm64.apk)** · [测试版检查更新](https://chenlinjun.com/input/test/?lang=zh)
 
-1. 在测试机打开 APK。安装后打开随身输入，确认首页显示 **测试版**。已有测试版请选择「更新」。出现签名冲突或降级提示就停下，保留原应用。
-2. 启用并选择这个键盘，打开 **试打**。先打 `nihao`，选「你好」。切到英文试输 `hello`，再切回中文。需要测试简洁版或完整版，在「键盘」里切换。
-3. 需要听写时，[单独下载普通话和中英混说](packs.md)，在「本机增强」里点「导入 ZIP」。如果电脑已备好这两个 ZIP，可以直接复制。新机大包是日用版，不能拿来更新测试版。
-4. 本轮保持本机独立。不要选择日用手机或电脑的同步目录，不导入真实词频，不用真实聊天内容做测试。查看「高级」里的版本应显示 **独立测试版**。
+用于单独试用。名称带「测试版」，可与日用版并排安装。学习记录分开，测试版关闭词频同步。请勿导入日用备份或在测试样本中填入私人内容。
 
-## 下次怎么更新
+1. 安装后启用带「测试版」的键盘，在输入法选择器里明确选中它。
+2. 在「键盘 → 试打」输入 `nihao`。语音和长句模型请从[增强包](packs.md)中单独下载并导入。
+3. 需要检查输入效果时，进入「高级 → 诊断与自检 → 开始自检」。应用用自带样本复测，报告留在本机。它无法代替麦克风实录或跨应用插入测试。
+4. 结束后，使用系统键盘切换按钮回到原键盘。
 
-**高级 → 下载最新独立测试版**。也可以[添加测试版到 Obtainium](updates.md)，或在[电脑下载助手](assistant.md)中选 **4**。检查更新只针对当前版本类型。系统确认安装时要看到更新现有测试应用。要切回原键盘，请用首页的「切换键盘」。
-
-[测试版信息与 SHA-256](https://github.com/example.invalid/archived-input/releases/latest/download/test-version.json) · [构建和验证](build.md)
+[自动检查测试版更新](updates.md)时务必确认名称包含测试版，包名末尾为 `.qa`。测试版有自己的测试签名。若开发环境中的旧版签名不同，请保留原安装，先核对发行来源。

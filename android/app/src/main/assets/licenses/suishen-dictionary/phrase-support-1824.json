@@ -1,0 +1,27 @@
+{
+  "usage_check": {
+    "tag_lexicon": "jieba 0.42.1",
+    "tag_license": "https://github.com/fxsjy/jieba/blob/master/LICENSE",
+    "context": "Tatoeba Mandarin, training split only, whole clause occurrence only",
+    "url": "https://tatoeba.org/en/downloads",
+    "source_sha256": "d56414639f7fc3fd4a8e13e70f0785202bb03cd3e470967e7612ac758edbdf36"
+  },
+  "source": {
+    "url": "https://github.com/amzxyz/rime-wanxiang/releases/tag/v18.2.4",
+    "data_authors": "amzxyz and Rime Wanxiang Data contributors",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "member_sha256": {
+      "dicts/jichu.dict.yaml": "39abc25280a375a6cb099e67722dd548158b0584871386803babbb2c85a35810"
+    },
+    "sha256": "a62c2c580d343c679a0871c841fe7febae2caa612cdebe8efb553afe0dd0058d"
+  },
+  "table": "suishen_phrase_support_1824",
+  "words": 20834,
+  "selected": {
+    "spoken": 34,
+    "domain": 4186,
+    "four": 12500,
+    "long": 4114
+  },
+  "edits": "Filtered for attested component readings, normalized to toneless pinyin. Removed pre-existing words, ambiguous keys and collisions. Selected with public Rime lexical statistics. Uniform weight and no personal data or learning."
+}

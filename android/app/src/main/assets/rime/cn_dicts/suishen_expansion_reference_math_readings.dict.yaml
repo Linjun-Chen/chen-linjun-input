@@ -1,0 +1,107 @@
+# National Academy for Educational Research, 2015
+# https://data.gov.tw/dataset/15445 | https://data.gov.tw/license
+# Mainland Chinese forms adapted with reviewed pinyin by Suishen Input
+---
+name: suishen_expansion_reference_math_readings
+version: "2026.12.09"
+sort: by_weight
+columns:
+  - text
+  - code
+  - weight
+...
+
+一元多项式的分裂域	yi yuan duo xiang shi de fen lie yu	1
+上同调平凡模	shang tong diao ping fan mo	1
+不可分解模	bu ke fen jie mo	1
+不可分解模表示	bu ke fen jie mo biao shi	1
+主不可分解模	zhu bu ke fen jie mo	1
+乘性二次型	cheng xing er ci xing	1
+乘性函数	cheng xing han shu	1
+乘性同余	cheng xing tong yu	1
+乘性数论	cheng xing shu lun	1
+事件的交	shi jian de jiao	1
+事件的对称差	shi jian de dui chen cha	1
+事件的差	shi jian de cha	1
+事件的并	shi jian de bing	1
+二次型的判别式	er ci xing de pan bie shi	1
+二次型的矩阵	er ci xing de ju zhen	1
+二次型的秩	er ci xing de zhi	1
+仿射簇的维数	fang she cu de wei shu	1
+伯努利多项式	bo nu li duo xiang shi	1
+伯努利微分方程	bo nu li wei fen fang cheng	1
+伴随核	ban sui he	1
+内射模	nei she mo	1
+凹函数	ao han shu	1
+凹多面体	ao duo mian ti	1
+凹算子	ao suan zi	1
+函子的复合	han zi de fu he	1
+分割的熵	fen ge de shang	1
+半单代数	ban dan dai shu	1
+单值分支	dan zhi fen zhi	1
+单参数子群	dan can shu zi qun	1
+单周期函数	dan zhou qi han shu	1
+单态射	dan tai she	1
+单零点	dan ling dian	1
+卷绕数	juan rao shu	1
+反称矩阵	fan cheng ju zhen	1
+可分核	ke fen he	1
+可缩空间	ke suo kong jian	1
+同态的核	tong tai de he	1
+哈密顿圈	ha mi dun quan	1
+圈矩阵	quan ju zhen	1
+多重傅里叶级数	duo chong fu li ye ji shu	1
+多重共线性	duo chong gong xian xing	1
+多重幂级数	duo chong mi ji shu	1
+多重线性代数	duo chong xian xing dai shu	1
+多重线性型	duo chong xian xing xing	1
+多重线性泛函	duo chong xian xing fan han	1
+多重网格	duo chong wang ge	1
+多项式的次数	duo xiang shi de ci shu	1
+奇异解	qi yi jie	1
+奇点的分解	qi dian de fen jie	1
+完全乘性函数	wan quan cheng xing han shu	1
+完全剩余系	wan quan sheng yu xi	1
+对称区组设计	dui chen qu zu she ji	1
+对称核	dui chen he	1
+左乘环	zuo cheng huan	1
+平坦模	ping tan mo	1
+幺模矩阵	yao mo ju zhen	1
+广义幂级数解	guang yi mi ji shu jie	1
+张量的缩并	zhang liang de suo bing	1
+强大数律	qiang da shu lv	1
+强对偶定理	qiang dui ou ding li	1
+强平稳过程	qiang ping wen guo cheng	1
+强最大值原理	qiang zui da zhi yuan li	1
+强混合条件	qiang hun he tiao jian	1
+强耦合系统	qiang ou he xi tong	1
+投射模	tou she mo	1
+拟凹函数	ni ao han shu	1
+拟合优度	ni he you du	1
+无偏检验	wu pian jian yan	1
+无偏置信区间	wu pian zhi xin qu jian	1
+无噪信道	wu zao xin dao	1
+无记忆信道	wu ji yi xin dao	1
+最小二乘解	zui xiao er cheng jie	1
+模型降阶法	mo xing jiang jie fa	1
+欧拉示性数	ou la shi xing shu	1
+正半定核	zheng ban ding he	1
+泊松核	bo song he	1
+洛伦兹群	luo lun zi qun	1
+率失真函数	lv shi zhen han shu	1
+率失真理论	lv shi zhen li lun	1
+矩阵的行列式	ju zhen de hang lie shi	1
+矩阵的谱	ju zhen de pu	1
+矩阵的迹	ju zhen de ji	1
+积分方程核	ji fen fang cheng he	1
+索伯列夫空间	suo bo lie fu kong jian	1
+自由模	zi you mo	1
+自由模的秩	zi you mo de zhi	1
+色多项式	se duo xiang shi	1
+行矩阵	hang ju zhen	1
+规范正交系	gui fan zheng jiao xi	1
+超奇椭圆曲线	chao qi tuo yuan qu xian	1
+适定问题	shi ding wen ti	1
+里卡蒂微分方程	li ka di wei fen fang cheng	1
+随机区组设计	sui ji qu zu she ji	1
+黎曼和	li man he	1

@@ -1,34 +1,34 @@
-<img src="downloads/mark.svg" width="60" height="60" align="right" alt="">
+<img src="downloads/mark.svg" width="76" alt="">
 
-# 随身输入
+# 陈林君输入法
 
-简体中文 · [English](README.en.md)　｜　Android 8+ · ARM64 · 建议 12 GB 内存
+[English](README.en.md) · [安装和更新](https://chenlinjun.com/input/?lang=zh) · [增强包](downloads/packs.md) · [隐私](downloads/privacy.md) · [从源码构建](downloads/build.md)
 
-用雾凇全拼、小鹤双拼或英文打字。听写、长句排序和翻译都能在手机上离线运行。
+安卓手机上的中英文键盘。支持全拼、小鹤双拼、英语补全和离线听写。打字和听写在手机上完成，无需注册。
 
-**[新手机，下载带听写的安装包](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-starter-arm64.apk)**　约 789 MB<br>
-**[已安装，下载日用更新](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-arm64.apk)**　约 142 MB
+**[第一次安装，下载完整 APK](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-starter-arm64.apk)**　·　[已经装过，只下载更新包](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-arm64.apk)
 
-只选一个。只想打字也可以直接选小包。仓库为私有，遇到 404 时请在同一浏览器里用有权限的 GitHub 账号[登录并打开仓库](https://github.com/example.invalid/archived-input/)。
+适用 Android 8.0 及以上的 ARM64 手机。完整包约 789 MB，已带离线语音、中英混说和万象长句排序。更新包约 143 MB，适合已经装过的人，也可以先用它体验纯打字。两个包是同一款日用键盘，选一个就好。
 
-## 第一次使用
+## 装好后试一次
 
-1. 打开 APK 并确认安装。打开「随身输入」，按首页提示**启用**并**选择随身输入**。在「试打」里输 `nihao`，试选「你好」。
-2. 用了新机包，再点 **一键准备听写和长句**。这三项已经随包下载。等准备完成，看到「应用改动」就点一下。说短句时长按空格，松手结束。长段听写可以先改稿再插入。
+1. 打开下载的 APK，确认安装。首次打开完整包时，等它准备好离线功能。
+2. 跟着引导在系统里启用「陈林君输入法」，再将它选成当前键盘。
+3. 在「键盘 → 试打」输入 `nihao`，点「你好」。先在这里试，不会把消息发出去。
 
-## 下次更新
-
-打开 **高级 → 下载最新日用版**，安装时选「更新」。保留原应用，词库、设置和已安装的增强包会沿用。第一次装大包，请先完成「一键准备听写和长句」。以后日常更新只用小包。
-
-希望手机定期检查，选 **高级 → 自动检查新版本**。[设置自动检查和下载](downloads/updates.md)需要在 Obtainium 中单独授权，安卓可能仍会要求确认安装。键盘本身没有联网权限。
-
-| 想做什么 | 从这里开始 |
+| 想做什么 | 怎么用 |
 | --- | --- |
-| 选键盘、加常用语、调语音或换回原键盘 | [日用指南](downloads/daily.md) |
-| 只加长句、英语、数字复核或翻译 | [8 个增强包和用途](downloads/packs.md) |
-| 用电脑自动下载、断点续传、校验后再复制 | [下载助手](downloads/assistant.md) |
-| 在另一台手机独立测试 | [测试版和隔离步骤](downloads/test.md) |
+| 说一句话 | 长按空格，看到正在听再说，松开结束。首次使用才需要麦克风权限。 |
+| 边看边说 | 点麦克风开始长段听写。停顿时可以继续想，点停止后核对草稿，再插入。 |
+| 固定人名或品牌写法 | 在「键盘 → 常用语」保存内容和简写，点「应用简写」。也能直接在键盘上点选。 |
+| 调整键盘 | 选「简洁」或「完整」。拼音显示在「键盘」里开关，深浅色在「外观」里选。 |
+| 自动检查更新 | [按步骤添加到 Obtainium](downloads/updates.md)。保留现有键盘，系统提示时确认安装。 |
 
-[最新版与校验文件](https://github.com/example.invalid/archived-input/releases/latest) · [对应的安卓源码和构建步骤](downloads/build.md) · [早期桌面工具源码](desktop/)
+从旧版「随身输入」升级时，请**直接覆盖安装同一版本类型**。遇到签名冲突先停下，保留已有的词频。[打不开键盘或升级失败](downloads/daily.md) · [独立测试版](downloads/test.md)
 
-仓库里的旧版目录用于查看早期实现。下载手机端请用本页上方入口，完整的本版应用构建材料在发布附件里。
+## 给开发者
+
+- [当前发布记录](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest) 提供签名 APK、文件校验值、安卓源码和原生依赖源码。普通用户无需下载 GitHub 的 Source code。
+- [编译和测试](downloads/build.md) 包括不连手机的单元测试、真实增强包导入检查和本地下载页检查。[反馈问题](CONTRIBUTING.md) 前请去掉个人文字、账号和设备信息。
+- Android 客户端基于 [同文](https://github.com/osfans/trime) 和 [Rime](https://rime.im/)，沿用 GPL-3.0 协议。脚本、词库、模型和图标各有授权，详见 [来源与许可](NOTICE.md)。
+- 旧版本的历史记录供追溯改动，早期文档中的下载地址可能已停用。安装和编译请使用当前发布页或对应版本标签。

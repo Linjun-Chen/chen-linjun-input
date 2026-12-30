@@ -1,0 +1,5626 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-土木工程學術名詞 (https://data.gov.tw/dataset/14709, snapshot 2026-12-08).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_civil
+version: "2026-12-08"
+sort: by_weight
+columns: [text, code, weight]
+...
+一日生活圈	yi ri sheng huo quan	1
+一次浇置范围	yi ci jiao zhi fan wei	1
+一般混凝土加铺	yi ban hun ning tu jia pu	1
+一阶范数距离	yi jie fan shu ju li	1
+丁基羟基甲氧苯	ding ji qiang ji jia yang ben	1
+三向轴架	san xiang zhou jia	1
+三次弧函数	san ci hu han shu	1
+三维光达测量	san wei guang da ce liang	1
+三维动态视图	san wei dong tai shi tu	1
+三维城市建模	san wei cheng shi jian mo	1
+三维城市模型	san wei cheng shi mo xing	1
+三维大地模型	san wei da di mo xing	1
+三维大地模式	san wei da di mo shi	1
+三维对象	san wei dui xiang	1
+三维视点	san wei shi dian	1
+三维轨道	san wei gui dao	1
+三车组	san che zu	1
+上下双推窗	shang xia shuang tui chuang	1
+上升轨迹	shang sheng gui ji	1
+上开桥	shang kai qiao	1
+上涂料	shang tu liao	1
+上车月台	shang che yue tai	1
+下冲作用	xia chong zuo yong	1
+下引作用	xia yin zuo yong	1
+下折点	xia zhe dian	1
+下拉式菜单	xia la shi cai dan	1
+下游效益	xia you xiao yi	1
+下滤过程	xia lv guo cheng	1
+下翼板	xia yi ban	1
+下降下水道	xia jiang xia shui dao	1
+不动产开发	bu dong chan kai fa	1
+不动产经纪人	bu dong chan jing ji ren	1
+不含水滴蒸汽	bu han shui di zheng qi	1
+不均匀收缩	bu jun yun shou suo	1
+不完备契约文档	bu wan bei qi yue wen dang	1
+不等向压密	bu deng xiang ya mi	1
+专业伦理准则	zhuan ye lun li zhun ze	1
+专用船席	zhuan yong chuan xi	1
+专用路权	zhuan yong lu quan	1
+专用铁道	zhuan yong tie dao	1
+世代生存法	shi dai sheng cun fa	1
+丙烯基塑料	bing xi ji su liao	1
+丙烯除虫菊	bing xi chu chong ju	1
+业主代理人	ye zhu dai li ren	1
+业主信息要求	ye zhu xin xi yao qiu	1
+业主契约代表	ye zhu qi yue dai biao	1
+业主指定承包商	ye zhu zhi ding cheng bao shang	1
+业主需求文档	ye zhu xu qiu wen dang	1
+业主项目经理	ye zhu xiang mu jing li	1
+业产征用权	ye chan zheng yong quan	1
+业产征用行为	ye chan zheng yong xing wei	1
+业务代理人	ye wu dai li ren	1
+丛桩船席	cong zhuang chuan xi	1
+东经距	dong jing ju	1
+东距角	dong ju jiao	1
+丝状微生物	si zhuang wei sheng wu	1
+丝状污泥	si zhuang wu ni	1
+两侧倾卸车	liang ce qing xie che	1
+两头尖钉	liang tou jian ding	1
+两性清洁剂	liang xing qing jie ji	1
+两次混凝	liang ci hun ning	1
+两段压缩	liang duan ya suo	1
+两段斜接头	liang duan xie jie tou	1
+两用渠道	liang yong qu dao	1
+中央保留区	zhong yang bao liu qu	1
+中央停车	zhong yang ting che	1
+中央分隔设施	zhong yang fen ge she shi	1
+中央子午线	zhong yang zi wu xian	1
+中央岛	zhong yang dao	1
+中央带	zhong yang dai	1
+中央拌和机	zhong yang ban huo ji	1
+中央拌和混凝土	zhong yang ban huo hun ning tu	1
+中央控制系统	zhong yang kong zhi xi tong	1
+中央电力监控设备	zhong yang dian li jian kong she bei	1
+中央纬圈	zhong yang wei quan	1
+中央行车控制	zhong yang xing che kong zhi	1
+中央行车控制系统	zhong yang xing che kong zhi xi tong	1
+中央跨	zhong yang kua	1
+中央车道	zhong yang che dao	1
+中央配料场	zhong yang pei liao chang	1
+中心冲孔	zhong xin chong kong	1
+中心受压柱	zhong xin shou ya zhu	1
+中心商业地区	zhong xin shang ye di qu	1
+中心桩	zhong xin zhuang	1
+中心点标记	zhong xin dian biao ji	1
+中线标线	zhong xian biao xian	1
+临前含水条件	lin qian han shui tiao jian	1
+临前降雨	lin qian jiang yu	1
+临断半径	lin duan ban jing	1
+临时车次	lin shi che ci	1
+临界体积比	lin jie ti ji bi	1
+临界剪应力	lin jie jian ying li	1
+临界应变	lin jie ying bian	1
+临界摩擦速度	lin jie mo ca su du	1
+临界水深管制仪	lin jie shui shen guan zhi yi	1
+临界流速	lin jie liu su	1
+临界流量	lin jie liu liang	1
+临界湿度	lin jie shi du	1
+临界空隙比	lin jie kong xi bi	1
+临界纤维纵横比	lin jie xian wei zong heng bi	1
+临界纤维长径比	lin jie xian wei chang jing bi	1
+临界纵向应力	lin jie zong xiang ying li	1
+临界统计值	lin jie tong ji zhi	1
+临界缺氧量	lin jie que yang liang	1
+临界表面张力	lin jie biao mian zhang li	1
+临界车道	lin jie che dao	1
+临界载重	lin jie zai zhong	1
+临界阻尼系数	lin jie zu ni xi shu	1
+临界面	lin jie mian	1
+临界风速	lin jie feng su	1
+临界饱和	lin jie bao he	1
+主动土压力	zhu dong tu ya li	1
+主动式传感器	zhu dong shi chuan gan qi	1
+主动式倾斜列车	zhu dong shi qing xie lie che	1
+主动式太阳能系统	zhu dong shi tai yang neng xi tong	1
+主动式数据搜集	zhu dong shi shu ju sou ji	1
+主动式系统	zhu dong shi xi tong	1
+主动式通风	zhu dong shi tong feng	1
+主动轮廓模式	zhu dong lun kuo mo shi	1
+主航道浮标	zhu hang dao fu biao	1
+主要流量	zhu yao liu liang	1
+主要造床流量	zhu yao zao chuang liu liang	1
+义务船	yi wu chuan	1
+乙炔熔接设备	yi que rong jie she bei	1
+乙酰基胆碱酯酶	yi xian ji dan jian zhi mei	1
+九成灭菌时间	jiu cheng mie jun shi jian	1
+乡街计划	xiang jie ji hua	1
+乳化地沥青	ru hua di li qing	1
+乳化沥青离析	ru hua li qing li xi	1
+乳化沥青稀浆封层	ru hua li qing xi jiang feng ceng	1
+乳化砂浆	ru hua sha jiang	1
+乳胶注入	ru jiao zhu ru	1
+争议陈情	zheng yi chen qing	1
+事业废水	shi ye fei shui	1
+事件树	shi jian shu	1
+事件树分析	shi jian shu fen xi	1
+事故现场重建	shi gu xian chang chong jian	1
+二元偏移载波	er yuan pian yi zai bo	1
+二元分离	er yuan fen li	1
+二分大潮	er fen da chao	1
+二分雨	er fen yu	1
+二次差分相对定位	er ci cha fen xiang dui ding wei	1
+二氧化碳吸收管	er yang hua tan xi shou guan	1
+二氧化碳灭火	er yang hua tan mie huo	1
+二氧化碳释放器	er yang hua tan shi fang qi	1
+二维实体	er wei shi ti	1
+二维线框	er wei xian kuang	1
+二道抹灰	er dao mo hui	1
+互补色立体对	hu bu se li ti dui	1
+互补色色阶	hu bu se se jie	1
+五天生化需氧量	wu tian sheng hua xu yang liang	1
+亚伯姆定律	ya bo mu ding lv	1
+亚伯等积投影	ya bo deng ji tou ying	1
+交付后服务	jiao fu hou fu wu	1
+交付标的	jiao fu biao di	1
+交付运行团队	jiao fu yun xing tuan dui	1
+交会摄影	jiao hui she ying	1
+交叉双连格条	jiao cha shuang lian ge tiao	1
+交叉支撑	jiao cha zhi cheng	1
+交叉斜撑	jiao cha xie cheng	1
+交叉斜线	jiao cha xie xian	1
+交叉横渡线	jiao cha heng du xian	1
+交叉积层	jiao cha ji ceng	1
+交叉站	jiao cha zhan	1
+交叉角度	jiao cha jiao du	1
+交换信息需求	jiao huan xin xi xu qiu	1
+交换速度	jiao huan su du	1
+交替式车道施工	jiao ti shi che dao shi gong	1
+交替柱	jiao ti zhu	1
+交替设备	jiao ti she bei	1
+交替设施	jiao ti she shi	1
+交织河川	jiao zhi he chuan	1
+交联化	jiao lian hua	1
+交货收据	jiao huo shou ju	1
+交通延滞	jiao tong yan zhi	1
+交链反应	jiao lian fan ying	1
+交错砂洲	jiao cuo sha zhou	1
+交错纹理木材	jiao cuo wen li mu cai	1
+产业分散化	chan ye fen san hua	1
+产品纲要声明	chan pin gang yao sheng ming	1
+产品识别码	chan pin shi bie ma	1
+产气大肠菌群	chan qi da chang jun qun	1
+产气杆菌	chan qi gan jun	1
+人为风化	ren wei feng hua	1
+人口分散化	ren kou fen san hua	1
+人口变迁	ren kou bian qian	1
+人口指数	ren kou zhi shu	1
+人员舱口	ren yuan cang kou	1
+人员调度与指派	ren yuan diao du yu zhi pai	1
+人工干燥木材	ren gong gan zao mu cai	1
+人工桥台	ren gong qiao tai	1
+人工港	ren gong gang	1
+人工环境适应性	ren gong huan jing shi ying xing	1
+人本环境伦理学	ren ben huan jing lun li xue	1
+人类学结构主义	ren lei xue jie gou zhu yi	1
+人类集居学	ren lei ji ju xue	1
+人造坝座	ren zao ba zuo	1
+人造粒料	ren zao li liao	1
+人造黏滞度	ren zao nian zhi du	1
+介电固化	jie dian gu hua	1
+介电强度试验	jie dian qiang du shi yan	1
+介电性质	jie dian xing zhi	1
+介电损耗因数	jie dian sun hao yin shu	1
+介电损耗正切	jie dian sun hao zheng qie	1
+介电破坏强度	jie dian po huai qiang du	1
+介电破坏电压	jie dian po huai dian ya	1
+介电破坏试验	jie dian po huai shi yan	1
+介电硬化	jie dian ying hua	1
+从动尺寸	cong dong chi cun	1
+仓库交货价	cang ku jiao huo jia	1
+代收货价	dai shou huo jia	1
+代管帐户	dai guan zhang hu	1
+仰视图	yang shi tu	1
+仰角限制	yang jiao xian zhi	1
+仿场铸预铸设计	fang chang zhu yu zhu she ji	1
+仿射坐标转换	fang she zuo biao zhuan huan	1
+仿生的最捷路径	fang sheng de zui jie lu jing	1
+仿生的生活空间	fang sheng de sheng huo kong jian	1
+企业失败	qi ye shi bai	1
+优养湖泊	you yang hu po	1
+优势阶层	you shi jie ceng	1
+会计科目表	kuai ji ke mu biao	1
+传导热传	chuan dao re chuan	1
+传播速率	chuan bo su lv	1
+传统力法	chuan tong li fa	1
+传统变位法	chuan tong bian wei fa	1
+传统铁路	chuan tong tie lu	1
+伪层理	wei ceng li	1
+伪装侦察	wei zhuang zhen cha	1
+估验计价付款	gu yan ji jia fu kuan	1
+伸展握裹应力	shen zhan wo guo ying li	1
+伸展长度	shen zhan chang du	1
+伸张力	shen zhang li	1
+伸张黏滞度	shen zhang nian zhi du	1
+伸缩缝盖板	shen suo feng gai ban	1
+伸缩调整轨	shen suo tiao zheng gui	1
+伸缩间距	shen suo jian ju	1
+伸长比	shen chang bi	1
+伸长黏滞度	shen chang nian zhi du	1
+位态控制	wei tai kong zhi	1
+位移一致扭矩	wei yi yi zhi niu ju	1
+位移反应谱	wei yi fan ying pu	1
+位移契合扭矩	wei yi qi he niu ju	1
+位移振谱	wei yi zhen pu	1
+体积变化系数	ti ji bian hua xi shu	1
+体积膨胀量	ti ji peng zhang liang	1
+余赤纬	yu chi wei	1
+余额递减折旧	yu e di jian zhe jiu	1
+作业基础成本法	zuo ye ji chu cheng ben fa	1
+作业基础管理	zuo ye ji chu guan li	1
+作业定义	zuo ye ding yi	1
+作业导向进度表	zuo ye dao xiang jin du biao	1
+作业属性	zuo ye shu xing	1
+作业工期	zuo ye gong qi	1
+作业工期估算	zuo ye gong qi gu suan	1
+作业时机	zuo ye shi ji	1
+作业清单	zuo ye qing dan	1
+作业箭线网图	zuo ye jian xian wang tu	1
+作业节点网图	zuo ye jie dian wang tu	1
+作业行事历	zuo ye xing shi li	1
+作业识别码	zuo ye shi bie ma	1
+作业详述	zuo ye xiang shu	1
+使连续化接头细部	shi lian xu hua jie tou xi bu	1
+例外报告	li wai bao gao	1
+供料设备	gong liao she bei	1
+供水槽	gong shui cao	1
+侦测锁定	zhen ce suo ding	1
+侧向位移受限制柱	ce xiang wei yi shou xian zhi zhu	1
+侧风力	ce feng li	1
+侵蚀控制	qin shi kong zhi	1
+侵蚀控制工作	qin shi kong zhi gong zuo	1
+侵蚀控制工程	qin shi kong zhi gong cheng	1
+侵蚀腐蚀	qin shi fu shi	1
+保护层垫块	bao hu ceng dian kuai	1
+保育蓄水	bao yu xu shui	1
+保藏室	bao cang shi	1
+保角性	bao jiao xing	1
+保角表示	bao jiao biao shi	1
+保证金机构	bao zheng jin ji gou	1
+修圆角	xiu yuan jiao	1
+修平用具	xiu ping yong ju	1
+修贴效果	xiu tie xiao guo	1
+修车线	xiu che xian	1
+倍横距法	bei heng ju fa	1
+倍纬距法	bei wei ju fa	1
+倍纵距法	bei zong ju fa	1
+倍经距法	bei jing ju fa	1
+倒流错接	dao liu cuo jie	1
+倒角压条	dao jiao ya tiao	1
+借土区	jie tu qu	1
+借土场	jie tu chang	1
+借土坑	jie tu keng	1
+借坑法	jie keng fa	1
+倾卸式卡车	qing xie shi ka che	1
+倾卸槽	qing xie cao	1
+倾斜角试验器	qing xie jiao shi yan qi	1
+倾析试验	qing xi shi yan	1
+假定方位角	jia ding fang wei jiao	1
+假定方向角	jia ding fang xiang jiao	1
+假端块	jia duan kuai	1
+假设工程	jia she gong cheng	1
+偏差容许值	pian cha rong xu zhi	1
+偏差应力	pian cha ying li	1
+偏开道岔	pian kai dao cha	1
+偏心压力柱	pian xin ya li zhu	1
+偏心杆	pian xin gan	1
+偏心柱	pian xin zhu	1
+偏心载重基脚	pian xin zai zhong ji jiao	1
+偏心钢腱	pian xin gang jian	1
+偏心预力	pian xin yu li	1
+偏移补偿	pian yi bu chang	1
+偏角法	pian jiao fa	1
+停机坪标线	ting ji ping biao xian	1
+停留费	ting liu fei	1
+停站时间	ting zhan shi jian	1
+停车塔	ting che ta	1
+偶力分量	ou li fen liang	1
+偶力臂	ou li bi	1
+偶合剪力墙	ou he jian li qiang	1
+偶应力	ou ying li	1
+偶极离子	ou ji li zi	1
+催化剂担体	cui hua ji dan ti	1
+催化剂选择性	cui hua ji xuan ze xing	1
+允收函	yun shou han	1
+允收基准	yun shou ji zhun	1
+允收标准	yun shou biao zhun	1
+元素模型	yuan su mo xing	1
+充填剂	chong tian ji	1
+先拉法构件预铸床	xian la fa gou jian yu zhu chuang	1
+先期交付管理	xian qi jiao fu guan li	1
+先期材料请领	xian qi cai liao qing ling	1
+先进超高分辨率辐射仪	xian jin chao gao fen bian lv fu she yi	1
+先验位置准确度	xian yan wei zhi zhun que du	1
+先验位置精确度	xian yan wei zhi jing que du	1
+先验单位权变方	xian yan dan wei quan bian fang	1
+先验单位权方差	xian yan dan wei quan fang cha	1
+光二元性	guang er yuan xing	1
+光束法平差	guang shu fa ping cha	1
+光标功能表	guang biao gong neng biao	1
+光秃点	guang tu dian	1
+光面钢线	guang mian gang xian	1
+克罗梭曲线	ke luo suo qu xian	1
+克莱罗常数	ke lai luo chang shu	1
+入口滑行道	ru kou hua xing dao	1
+入口船闸	ru kou chuan zha	1
+入口转向	ru kou zhuan xiang	1
+入坞设备	ru wu she bei	1
+全套管基桩	quan tao guan ji zhuang	1
+全收缩	quan shou suo	1
+全日服务	quan ri fu wu	1
+全日运输服务	quan ri yun shu fu wu	1
+全有或全无着墨原理	quan you huo quan wu zhuo mo yuan li	1
+全灾害	quan zai hai	1
+全球数字航图	quan qiu shu zi hang tu	1
+八字形试体	ba zi xing shi ti	1
+公众失序	gong zhong shi xu	1
+公共建设投资计划	gong gong jian she tou zi ji hua	1
+公告地图准确度标准	gong gao di tu zhun que du biao zhun	1
+公用下水道	gong yong xia shui dao	1
+公路基本容量	gong lu ji ben rong liang	1
+公车专用街道	gong che zhuan yong jie dao	1
+公车专用道路	gong che zhuan yong dao lu	1
+公车终站	gong che zhong zhan	1
+公车运输	gong che yun shu	1
+共同保证人	gong tong bao zheng ren	1
+共同处置	gong tong chu zhi	1
+共同天线设备	gong tong tian xian she bei	1
+共同延迟	gong tong yan chi	1
+共同投标协议书	gong tong tou biao xie yi shu	1
+共同演化	gong tong yan hua	1
+共同特性	gong tong te xing	1
+共同识别码	gong tong shi bie ma	1
+共振振幅	gong zhen zhen fu	1
+共晶合金	gong jing he jin	1
+共沉降作用	gong chen jiang zuo yong	1
+共用数据环境	gong yong shu ju huan jing	1
+共用服务	gong yong fu wu	1
+共线式	gong xian shi	1
+共线方程序	gong xian fang cheng xu	1
+共识创建	gong shi chuang jian	1
+共轭像主点	gong e xiang zhu dian	1
+共轭压力	gong e ya li	1
+共轴相关	gong zhou xiang guan	1
+共轴轨迹	gong zhou gui ji	1
+共通数据	gong tong shu ju	1
+共面力系统	gong mian li xi tong	1
+共面轨道转移	gong mian gui dao zhuan yi	1
+关注化学物质	guan zhu hua xue wu zhi	1
+关连损失	guan lian sun shi	1
+关键日期进度表	guan jian ri qi jin du biao	1
+关键链法	guan jian lian fa	1
+兴建营运移转	xing jian ying yun yi zhuan	1
+兴建营运移转契约	xing jian ying yun yi zhuan qi yue	1
+具斜撑构架	ju xie cheng gou jia	1
+典型递色法	dian xing di se fa	1
+养护循环	yang hu xun huan	1
+养护机	yang hu ji	1
+养护槽	yang hu cao	1
+养护毯	yang hu tan	1
+养护程度	yang hu cheng du	1
+养护窑	yang hu yao	1
+养护薄膜	yang hu bo mo	1
+养护起始延时	yang hu qi shi yan shi	1
+兼容矩阵	jian rong ju zhen	1
+兼性塘	jian xing tang	1
+兼性细菌	jian xing xi jun	1
+兼性菌	jian xing jun	1
+兽力拉运	shou li la yun	1
+内共生演化理论	nei gong sheng yan hua li lun	1
+内含耗能	nei han hao neng	1
+内外链接中空圬工墙	nei wai lian jie zhong kong wu gong qiang	1
+内撑挡土墙	nei cheng dang tu qiang	1
+内核力矩	nei he li ju	1
+内核系统	nei he xi tong	1
+内焦准式望远镜	nei jiao zhun shi wang yuan jing	1
+内聚结构	nei ju jie gou	1
+内营力地质作用	nei ying li di zhi zuo yong	1
+内部遮阳性能	nei bu zhe yang xing neng	1
+农业区位理论	nong ye qu wei li lun	1
+农业区迳流	nong ye qu jing liu	1
+农业地带	nong ye di dai	1
+农业废污	nong ye fei wu	1
+农业环带	nong ye huan dai	1
+农业用地转换	nong ye yong di zhuan huan	1
+农地垦殖	nong di ken zhi	1
+农地改革	nong di gai ge	1
+农地灌溉	nong di guan gai	1
+农场观光	nong chang guan guang	1
+农用埤塘	nong yong pi tang	1
+农田用水量	nong tian yong shui liang	1
+冠部裂隙	guan bu lie xi	1
+冲出液	chong chu ye	1
+冲击凿井	chong ji zao jing	1
+冲击力中心	chong ji li zhong xin	1
+冲击图	chong ji tu	1
+冲刷控制	chong shua kong zhi	1
+冲刷河川	chong shua he chuan	1
+冲积土壤	chong ji tu rang	1
+冲积坡泉	chong ji po quan	1
+冲突调试诠释	chong tu tiao shi quan shi	1
+冲突进路	chong tu jin lu	1
+决标阶段	jue biao jie duan	1
+决策树分析	jue ce shu fen xi	1
+冷不适	leng bu shi	1
+冷作竹节钢筋	leng zuo zhu jie gang jin	1
+冷作钢筋	leng zuo gang jin	1
+冷却回管	leng que hui guan	1
+冷却塘	leng que tang	1
+冷却夹具	leng que jia ju	1
+冷却工厂	leng que gong chang	1
+冷却水供给系统	leng que shui gong ji xi tong	1
+冷却螺形管	leng que luo xing guan	1
+冷却负荷	leng que fu he	1
+冷压法	leng ya fa	1
+冷固化	leng gu hua	1
+冷固型黏合剂	leng gu xing nian he ji	1
+冷固型黏着剂	leng gu xing nian zhuo ji	1
+冷定型	leng ding xing	1
+冷拉钢线	leng la gang xian	1
+冷拌乳化沥青	leng ban ru hua li qing	1
+冷拌沥青混凝土	leng ban li qing hun ning tu	1
+冷灌沥青碎石面层	leng guan li qing sui shi mian ceng	1
+冷石灰苏打法	leng shi hui su da fa	1
+冷缝线	leng feng xian	1
+冷藏码头	leng cang ma tou	1
+冷轧成型金属	leng zha cheng xing jin shu	1
+冷轧构材	leng zha gou cai	1
+冷铺混合料	leng pu hun he liao	1
+冷铺路面柏油	leng pu lu mian bai you	1
+冷锋降水	leng feng jiang shui	1
+冻结深度	dong jie shen du	1
+净空界线	jing kong jie xian	1
+净空道	jing kong dao	1
+净空高	jing kong gao	1
+净端距	jing duan ju	1
+净边距	jing bian ju	1
+准许滑行	zhun xu hua xing	1
+准许落地	zhun xu luo di	1
+减价收受	jian jia shou shou	1
+减值回收	jian zhi hui shou	1
+减式刻划卷尺	jian shi ke hua juan chi	1
+凝结核种	ning jie he zhong	1
+凝缩测速法	ning suo ce su fa	1
+凝聚力因子	ning ju li yin zi	1
+凝聚力损失	ning ju li sun shi	1
+凝聚及摩擦因数	ning ju ji mo ca yin shu	1
+凝聚性土壤	ning ju xing tu rang	1
+凭单据付款	ping dan ju fu kuan	1
+凸形线	tu xing xian	1
+凹下下水道	ao xia xia shui dao	1
+凹凸断面	ao tu duan mian	1
+凹凸质感图	ao tu zhi gan tu	1
+出入口坡道	chu ru kou po dao	1
+出入口管制	chu ru kou guan zhi	1
+出入道路	chu ru dao lu	1
+出发号志	chu fa hao zhi	1
+出发月台	chu fa yue tai	1
+出发线	chu fa xian	1
+出口滑行道	chu kou hua xing dao	1
+出口码头	chu kou ma tou	1
+出口转向	chu kou zhuan xiang	1
+出口闸门	chu kou zha men	1
+出口验票闸门	chu kou yan piao zha men	1
+出水堰	chu shui yan	1
+出轨系数	chu gui xi shu	1
+出错警示声	chu cuo jing shi sheng	1
+凿点开裂	zao dian kai lie	1
+凿石锤	zao shi chui	1
+凿面锤	zao mian chui	1
+凿饰槌	zao shi chui	1
+分割符号	fen ge fu hao	1
+分动量	fen dong liang	1
+分化选汰	fen hua xuan tai	1
+分区密度制图	fen qu mi du zhi tu	1
+分区着色图	fen qu zhuo se tu	1
+分向别运转	fen xiang bie yun zhuan	1
+分向摄影	fen xiang she ying	1
+分向标钮	fen xiang biao niu	1
+分室干燥窑	fen shi gan zao yao	1
+分层设色	fen ceng she se	1
+分岐式配管系统	fen qi shi pei guan xi tong	1
+分岔分析	fen cha fen xi	1
+分岔水阀	fen cha shui fa	1
+分布力矩	fen bu li ju	1
+分布加劲材	fen bu jia jin cai	1
+分布质量系统	fen bu zhi liang xi tong	1
+分布载重	fen bu zai zhong	1
+分布钢筋	fen bu gang jin	1
+分户共管式公寓	fen hu gong guan shi gong yu	1
+分户共管式大厦	fen hu gong guan shi da sha	1
+分户墙	fen hu qiang	1
+分摊任务	fen tan ren wu	1
+分支渠道	fen zhi qu dao	1
+分支系统	fen zhi xi tong	1
+分散材	fen san cai	1
+分散比	fen san bi	1
+分权化	fen quan hua	1
+分枝聚合物	fen zhi ju he wu	1
+分标计划	fen biao ji hua	1
+分水栓	fen shui shuan	1
+分水比	fen shui bi	1
+分水渠	fen shui qu	1
+分水道	fen shui dao	1
+分注器	fen zhu qi	1
+分洪比	fen hong bi	1
+分流交通	fen liu jiao tong	1
+分流道路	fen liu dao lu	1
+分盘式拌和机	fen pan shi ban huo ji	1
+分离烟流	fen li yan liu	1
+分等运价	fen deng yun jia	1
+分类关联	fen lei guan lian	1
+分线公路	fen xian gong lu	1
+分线道路	fen xian dao lu	1
+分衡量	fen heng liang	1
+分裂天择	fen lie tian ze	1
+分解代谢物抑制作用	fen jie dai xie wu yi zhi zuo yong	1
+分解花岗岩	fen jie hua gang yan	1
+分解花岗石	fen jie hua gang shi	1
+分道通气机	fen dao tong qi ji	1
+分配力矩	fen pei li ju	1
+分配历线	fen pei li xian	1
+分配基线	fen pei ji xian	1
+分配需求	fen pei xu qiu	1
+分阶式冲击采样器	fen jie shi chong ji cai yang qi	1
+分项百分比	fen xiang bai fen bi	1
+分项计价百分比	fen xiang ji jia bai fen bi	1
+切碎筛	qie sui shai	1
+切股毡	qie gu zhan	1
+列柱廊	lie zhu lang	1
+列车接近铃	lie che jie jin ling	1
+列车编组线	lie che bian zu xian	1
+列车自动保护	lie che zi dong bao hu	1
+列车自动停止设备	lie che zi dong ting zhi she bei	1
+列车自动停车	lie che zi dong ting che	1
+列车自动控制	lie che zi dong kong zhi	1
+列车自动控制设备	lie che zi dong kong zhi she bei	1
+列车车种	lie che che zhong	1
+列车驾驶	lie che jia shi	1
+创造性批判	chuang zao xing pi pan	1
+初期干切锯	chu qi gan qie ju	1
+初期强度	chu qi qiang du	1
+初期锯切	chu qi ju qie	1
+刨光木材	bao guang mu cai	1
+刨光材	bao guang cai	1
+刨光材尺寸	bao guang cai chi cun	1
+利用性竞争	li yong xing jing zheng	1
+刮刀片	gua dao pian	1
+刮刀辊	gua dao gun	1
+刮纹镘平设备	gua wen man ping she bei	1
+到开线	dao kai xian	1
+到达月台	dao da yue tai	1
+到达站台	dao da zhan tai	1
+到达线	dao da xian	1
+制动反应时间	zhi dong fan ying shi jian	1
+制动反应距离	zhi dong fan ying ju li	1
+制动效率	zhi dong xiao lv	1
+制图仪	zhi tu yi	1
+制图比例尺	zhi tu bi li chi	1
+制约平衡	zhi yue ping heng	1
+制轫系统	zhi ren xi tong	1
+刷毛表层	shua mao biao ceng	1
+前卫派	qian wei pai	1
+前后双锚泊	qian hou shuang mao bo	1
+前后通风	qian hou tong feng	1
+前后重叠	qian hou chong die	1
+前期温度指数	qian qi wen du zhi shu	1
+前置方向标志	qian zhi fang xiang biao zhi	1
+前进轴	qian jin zhou	1
+剧院包厢	ju yuan bao xiang	1
+剪破强度	jian po qiang du	1
+割木法	ge mu fa	1
+割线模数	ge xian mo shu	1
+割面线	ge mian xian	1
+劈裂抗拉试验	pi lie kang la shi yan	1
+劈裂梯阶	pi lie ti jie	1
+劈裂缝延伸	pi lie feng yan shen	1
+力偶力	li ou li	1
+力高改正	li gao gai zheng	1
+功能测试者	gong neng ce shi zhe	1
+加保利	jia bao li	1
+加力挡	jia li dang	1
+加劲材有效面积	jia jin cai you xiao mian ji	1
+加州承载比	jia zhou cheng zai bi	1
+加工后木材	jia gong hou mu cai	1
+加工木材	jia gong mu cai	1
+加式刻划卷尺	jia shi ke hua juan chi	1
+加性原色	jia xing yuan se	1
+加成聚合反应	jia cheng ju he fan ying	1
+加氯器	jia lv qi	1
+加氯室	jia lv shi	1
+加氯机	jia lv ji	1
+加氯槽	jia lv cao	1
+加氯消毒副产物	jia lv xiao du fu chan wu	1
+加班车次	jia ban che ci	1
+加盖滴滤池	jia gai di lv chi	1
+加色法原色	jia se fa yuan se	1
+加速力曲线	jia su li qu xian	1
+加速噪音	jia su zao yin	1
+加速坐标图	jia su zuo biao tu	1
+加速度分量	jia su du fen liang	1
+加速度反应谱	jia su du fan ying pu	1
+加速度振动谱	jia su du zhen dong pu	1
+加速度系数	jia su du xi shu	1
+加速度阻力	jia su du zu li	1
+加速曝露试验	jia su pu lu shi yan	1
+加速矢图	jia su shi tu	1
+加速矢量图	jia su shi liang tu	1
+加速系数	jia su xi shu	1
+加速距离	jia su ju li	1
+加速阻力	jia su zu li	1
+动力强度	dong li qiang du	1
+动力形状因数	dong li xing zhuang yin shu	1
+动力打桩公式	dong li da zhuang gong shi	1
+动力效应	dong li xiao ying	1
+动力贯入试验	dong li guan ru shi yan	1
+动力黏滞度	dong li nian zhi du	1
+动升力	dong sheng li	1
+动弹性模数	dong tan xing mo shu	1
+动态光弹力学	dong tai guang tan li xue	1
+动态冷却	dong tai leng que	1
+动态加热	dong tai jia re	1
+动态图视	dong tai tu shi	1
+动态声测	dong tai sheng ce	1
+动态属性	dong tai shu xing	1
+动态性质	dong tai xing zhi	1
+动态拖曳	dong tai tuo ye	1
+动态游憩	dong tai you qi	1
+动态煞车	dong tai sha che	1
+动态电阻	dong tai dian zu	1
+动态缩放	dong tai suo fang	1
+动态轨距	dong tai gui ju	1
+动态轮廓模式	dong tai lun kuo mo shi	1
+动态载重	dong tai zai zhong	1
+动态风险	dong tai feng xian	1
+动态验收测试	dong tai yan shou ce shi	1
+动物区系	dong wu qu xi	1
+助燃设备	zhu ran she bei	1
+助航设备	zhu hang she bei	1
+包封法	bao feng fa	1
+包租船席	bao zu chuan xi	1
+包覆混凝土之钢构造	bao fu hun ning tu zhi gang gou zao	1
+包车合约	bao che he yue	1
+包车租赁业	bao che zu lin ye	1
+化合细菌	hua he xi jun	1
+化学制浆	hua xue zhi jiang	1
+化学加药器	hua xue jia yao qi	1
+化学加药设备	hua xue jia yao she bei	1
+化学反应器	hua xue fan ying qi	1
+化学固结	hua xue gu jie	1
+化学异营生物	hua xue yi ying sheng wu	1
+化学恒定器	hua xue heng ding qi	1
+化学抑制剂	hua xue yi zhi ji	1
+化学掺料	hua xue chan liao	1
+化学污泥	hua xue wu ni	1
+化学测速法	hua xue ce su fa	1
+化学液加药用塑料管	hua xue ye jia yao yong su liao guan	1
+化学混凝	hua xue hun ning	1
+化学溶液槽	hua xue rong ye cao	1
+化学灾害	hua xue zai hai	1
+化学纯化	hua xue chun hua	1
+化学置换反应	hua xue zhi huan fan ying	1
+化学置换法	hua xue zhi huan fa	1
+化学自营生物	hua xue zi ying sheng wu	1
+化学透析	hua xue tou xi	1
+化学配药器	hua xue pei yao qi	1
+化学预力水泥	hua xue yu li shui ni	1
+化学预力法	hua xue yu li fa	1
+化学预力混凝土	hua xue yu li hun ning tu	1
+化学黏结	hua xue nian jie	1
+匣限法	xia xian fa	1
+区域平差	qu yu ping cha	1
+区域式匹配	qu yu shi pi pei	1
+区域强调符号	qu yu qiang diao fu hao	1
+区域法	qu yu fa	1
+区域符号化	qu yu fu hao hua	1
+区域费率制	qu yu fei lv zhi	1
+区域辐射侦测器	qu yu fu she zhen ce qi	1
+区域飞航系统	qu yu fei hang xi tong	1
+区外交通研究	qu wai jiao tong yan jiu	1
+区间票	qu jian piao	1
+匿名图块	ni ming tu kuai	1
+十字丝照明设备	shi zi si zhao ming she bei	1
+十字平面教堂	shi zi ping mian jiao tang	1
+十字测天仪	shi zi ce tian yi	1
+十进位标注	shi jin wei biao zhu	1
+升降机车厢	sheng jiang ji che xiang	1
+升降起重	sheng jiang qi zhong	1
+半像符合水准器	ban xiang fu he shui zhun qi	1
+半半改正法	ban ban gai zheng fa	1
+半半施工	ban ban shi gong	1
+半圆形后殿	ban yuan xing hou dian	1
+半宽接口	ban kuan jie kou	1
+半透水层	ban tou shui ceng	1
+协力式能源利用	xie li shi neng yuan li yong	1
+协变方	xie bian fang	1
+协变方矩阵	xie bian fang ju zhen	1
+协议参考极	xie yi can kao ji	1
+协议地球北极	xie yi di qiu bei ji	1
+协议地球参考框架	xie yi di qiu can kao kuang jia	1
+协议地球参考系统	xie yi di qiu can kao xi tong	1
+协议日期	xie yi ri qi	1
+协进控制号志	xie jin kong zhi hao zhi	1
+单位历线延时	dan wei li xian yan shi	1
+单位应力体积比	dan wei ying li ti ji bi	1
+卡尔森优养指数	ka er sen you yang zhi shu	1
+卡方测试	ka fang ce shi	1
+危险半圆	wei xian ban yuan	1
+危险品码头	wei xian pin ma tou	1
+危险圆柱	wei xian yuan zhu	1
+危险残骸	wei xian can hai	1
+危险沉船	wei xian chen chuan	1
+危险界线	wei xian jie xian	1
+危险警告标志	wei xian jing gao biao zhi	1
+危险配置	wei xian pei zhi	1
+卵形克罗梭曲线	luan xing ke luo suo qu xian	1
+卵形缓和曲线	luan xing huan he qu xian	1
+卵形螺旋曲线	luan xing luo xuan qu xian	1
+卵石饰面	luan shi shi mian	1
+卵砾石	luan li shi	1
+卷曲纹理木材	juan qu wen li mu cai	1
+卸货站	xie huo zhan	1
+卸货船席	xie huo chuan xi	1
+压价投标	ya jia tou biao	1
+压克力树脂	ya ke li shu zhi	1
+压克力纤维	ya ke li xian wei	1
+压力变位	ya li bian wei	1
+压力场理论	ya li chang li lun	1
+压力填缝材	ya li tian feng cai	1
+压力控制之应变极限	ya li kong zhi zhi ying bian ji xian	1
+压力控制断面	ya li kong zhi duan mian	1
+压力控制极限	ya li kong zhi ji xian	1
+压力控制柱	ya li kong zhi zhu	1
+压力控制破坏	ya li kong zhi po huai	1
+压力构材	ya li gou cai	1
+压力载重	ya li zai zhong	1
+压力釜成型法	ya li fu cheng xing fa	1
+压力钢筋	ya li gang jin	1
+压力阻抗	ya li zu kang	1
+压实材料	ya shi cai liao	1
+压密不排水剪力试验	ya mi bu pai shui jian li shi yan	1
+压密不排水试验	ya mi bu pai shui shi yan	1
+压密即时剪力试验	ya mi ji shi jian li shi yan	1
+压密快剪试验	ya mi kuai jian shi yan	1
+压密快速试验	ya mi kuai su shi yan	1
+压密慢压试验	ya mi man ya shi yan	1
+压密慢速试验	ya mi man su shi yan	1
+压密机	ya mi ji	1
+压气式隧道工法	ya qi shi sui dao gong fa	1
+压泳现象	ya yong xian xiang	1
+压缩性土壤	ya suo xing tu rang	1
+压缩材	ya suo cai	1
+压缩沉陷	ya suo chen xian	1
+压缩空气储槽	ya suo kong qi chu cao	1
+压缩空气机车	ya suo kong qi ji che	1
+压缩空气症	ya suo kong qi zheng	1
+压缩空气管路	ya suo kong qi guan lu	1
+压缩缺陷	ya suo que xian	1
+压花钢板	ya hua gang ban	1
+压送式拌和机	ya song shi ban huo ji	1
+厌氧卫生掩埋	yan yang wei sheng yan mai	1
+厌氧呼吸	yan yang hu xi	1
+厌氧塘	yan yang tang	1
+厌氧废污处理	yan yang fei wu chu li	1
+厌氧接触法	yan yang jie chu fa	1
+厌氧接触消化槽	yan yang jie chu xiao hua cao	1
+厌氧掩埋	yan yang yan mai	1
+厌氧污泥消化	yan yang wu ni xiao hua	1
+厌氧流体化床	yan yang liu ti hua chuang	1
+厌氧消化处理	yan yang xiao hua chu li	1
+厌氧酦酵作用	yan yang po jiao zuo yong	1
+厌氧附着膜膨胀床	yan yang fu zhuo mo peng zhang chuang	1
+原住民保留地	yuan zhu min bao liu di	1
+原子吸收分析法	yuan zi xi shou fen xi fa	1
+原子游离	yuan zi you li	1
+原子电池	yuan zi dian chi	1
+原子衰减系数	yuan zi shuai jian xi shu	1
+原废水	yuan fei shui	1
+原拉钢线	yuan la gang xian	1
+去二氧化碳	qu er yang hua tan	1
+去木质素	qu mu zhi su	1
+去木质素作用	qu mu zhi su zuo yong	1
+去极性	qu ji xing	1
+去极性作用	qu ji xing zuo yong	1
+去毒作用	qu du zuo yong	1
+去氯剂	qu lv ji	1
+去污系数	qu wu xi shu	1
+去活化理论	qu huo hua li lun	1
+去活性	qu huo xing	1
+去烃作用	qu ting zuo yong	1
+去酸作用	qu suan zuo yong	1
+参考卫星	can kao wei xing	1
+及业人口	ji ye ren kou	1
+及门服务	ji men fu wu	1
+双交叉腹材桁架	shuang jiao cha fu cai heng jia	1
+双像线性约制	shuang xiang xian xing yue zhi	1
+双动千斤顶	shuang dong qian jin ding	1
+双动式压缩机	shuang dong shi ya suo ji	1
+双动式打桩机	shuang dong shi da zhuang ji	1
+双动式蒸汽锤	shuang dong shi zheng qi chui	1
+双动蒸汽打椿机	shuang dong zheng qi da chun ji	1
+双动转辙器	shuang dong zhuan zhe qi	1
+双动锤	shuang dong chui	1
+双变量均值	shuang bian liang jun zhi	1
+双变量色彩渐层	shuang bian liang se cai jian ceng	1
+双向分隔道路	shuang xiang fen ge dao lu	1
+双向反射分布函数	shuang xiang fan she fen bu han shu	1
+双向流过滤	shuang xiang liu guo lv	1
+双向积层	shuang xiang ji ceng	1
+双向运转	shuang xiang yun zhuan	1
+双向通风	shuang xiang tong feng	1
+双向齿锉刀	shuang xiang chi cuo dao	1
+双头轨条	shuang tou gui tiao	1
+双头钉	shuang tou ding	1
+双对氯苯基三氯乙烷	shuang dui lv ben ji san lv yi wan	1
+双对氯苯基二氯乙烷	shuang dui lv ben ji er lv yi wan	1
+双层式公路	shuang ceng shi gong lu	1
+双层扩散	shuang ceng kuo san	1
+双层栈桥	shuang ceng zhan qiao	1
+双层滤料池	shuang ceng lv liao chi	1
+双层滤池	shuang ceng lv chi	1
+双层货柜列车	shuang ceng huo gui lie che	1
+双层道路	shuang ceng dao lu	1
+双层铁路车厢	shuang ceng tie lu che xiang	1
+双峰直方图	shuang feng zhi fang tu	1
+双干管系统	shuang gan guan xi tong	1
+双开道岔	shuang kai dao cha	1
+双心定直线法	shuang xin ding zhi xian fa	1
+双折射涂层	shuang zhe she tu ceng	1
+双拉杆	shuang la gan	1
+双排柱围廊式神庙	shuang pai zhu wei lang shi shen miao	1
+双支索	shuang zhi suo	1
+双斜凹槽	shuang xie ao cao	1
+双极波源	shuang ji bo yuan	1
+双极色相色阶	shuang ji se xiang se jie	1
+双标尺水准测量	shuang biao chi shui zhun ce liang	1
+双横渡线	shuang heng du xian	1
+双池交替滤池	shuang chi jiao ti lv chi	1
+双泵混凝土机	shuang beng hun ning tu ji	1
+双流螺旋式水涡轮	shuang liu luo xuan shi shui wo lun	1
+双浮标寄船碇	shuang fu biao ji chuan ding	1
+双班制	shuang ban zhi	1
+双用公车	shuang yong gong che	1
+双目基线	shuang mu ji xian	1
+双目标渠道	shuang mu biao qu dao	1
+双直角镜	shuang zhi jiao jing	1
+双筋梁	shuang jin liang	1
+双索抓斗	shuang suo zhua dou	1
+双线吊架式供电系统	shuang xian diao jia shi gong dian xi tong	1
+双线索道	shuang xian suo dao	1
+双缸式泵	shuang gang shi beng	1
+双缸抽水机	shuang gang chou shui ji	1
+双肘碎石机	shuang zhou sui shi ji	1
+双肢吊索	shuang zhi diao suo	1
+双胶结料混凝土	shuang jiao jie liao hun ning tu	1
+双船干坞	shuang chuan gan wu	1
+双角度网屏法	shuang jiao du wang ping fa	1
+双调和方程序	shuang tiao he fang cheng xu	1
+双路口迭亮系统	shuang lu kou die liang xi tong	1
+双轨桥	shuang gui qiao	1
+双轴向缠丝法	shuang zhou xiang chan si fa	1
+双轴向载重	shuang zhou xiang zai zhong	1
+双轴弯矩柱	shuang zhou wan ju zhu	1
+双轴挠曲	shuang zhou nao qu	1
+双轴经纬仪	shuang zhou jing wei yi	1
+双边出入走道	shuang bian chu ru zou dao	1
+双重态	shuang chong tai	1
+双重投影	shuang chong tou ying	1
+双重线	shuang chong xian	1
+双金属束带	shuang jin shu shu dai	1
+双防波堤	shuang fang bo di	1
+双面嵌接	shuang mian qian jie	1
+双面涂布	shuang mian tu bu	1
+双面铝挤型面板结构	shuang mian lv ji xing mian ban jie gou	1
+双频接收仪	shuang pin jie shou yi	1
+双鼓起重机	shuang gu qi zhong ji	1
+反光导标	fan guang dao biao	1
+反历史性	fan li shi xing	1
+反历史符码	fan li shi fu ma	1
+反向流	fan xiang liu	1
+反向送料	fan xiang song liao	1
+反对称梁跨	fan dui chen liang kua	1
+反差扩展	fan cha kuo zhan	1
+反平面剪应变破裂	fan ping mian jian ying bian po lie	1
+反应炉混凝土压力槽	fan ying lu hun ning tu ya li cao	1
+反愚效应	fan yu xiao ying	1
+反构成主义	fan gou cheng zhu yi	1
+反气旋生成	fan qi xuan sheng cheng	1
+反水压	fan shui ya	1
+反波纹线脚	fan bo wen xian jiao	1
+反洗排水槽	fan xi pai shui cao	1
+反洗速率	fan xi su lv	1
+反滴定	fan di ding	1
+反磁性磁化率	fan ci xing ci hua lv	1
+反铲挖土机	fan chan wa tu ji	1
+反铲装载机	fan chan zhuang zai ji	1
+发射火焰光度法	fa she huo yan guang du fa	1
+发展管制局	fa zhan guan zhi ju	1
+发散摄影	fa san she ying	1
+发泡膨胀塑料	fa pao peng zhang su liao	1
+发胀塑料	fa zhang su liao	1
+发色团	fa se tuan	1
+发酵管	fa jiao guan	1
+受压剥落	shou ya bo luo	1
+受压含水地层	shou ya han shui di ceng	1
+受压含水层	shou ya han shui ceng	1
+受压构材	shou ya gou cai	1
+受压稳定	shou ya wen ding	1
+受压翼板	shou ya yi ban	1
+受压翼缘	shou ya yi yuan	1
+受压翼缘挠曲阻抗	shou ya yi yuan nao qu zu kang	1
+受压钢筋	shou ya gang jin	1
+受委任方	shou wei ren fang	1
+受影响者	shou ying xiang zhe	1
+受污染土地	shou wu ran tu di	1
+受益评估	shou yi ping gu	1
+受限含水层	shou xian han shui ceng	1
+变位图	bian wei tu	1
+变位地震仪	bian wei di zhen yi	1
+变位曲面	bian wei qu mian	1
+变位法	bian wei fa	1
+变形一致	bian xing yi zhi	1
+变形测定器	bian xing ce ding qi	1
+变形转换方程序	bian xing zhuan huan fang cheng xu	1
+变更指示	bian geng zhi shi	1
+变更指示提议	bian geng zhi shi ti yi	1
+变更指示请求	bian geng zhi shi qing qiu	1
+变更指示通知	bian geng zhi shi tong zhi	1
+变更控制系统	bian geng kong zhi xi tong	1
+变更设计提议	bian geng she ji ti yi	1
+变更设计请求	bian geng she ji qing qiu	1
+变更设计通知	bian geng she ji tong zhi	1
+变更请求	bian geng qing qiu	1
+变迁侦测	bian qian zhen ce	1
+叙述性研究	xu shu xing yan jiu	1
+叙述性调查	xu shu xing diao cha	1
+叙述用诠释数据	xu shu yong quan shi shu ju	1
+叠涩圆顶	die se yuan ding	1
+叠装时间	die zhuang shi jian	1
+古代都市	gu dai du shi	1
+古典区位理论	gu dian qu wei li lun	1
+古典梁理论	gu dian liang li lun	1
+古罗马遗迹	gu luo ma yi ji	1
+古菌类	gu jun lei	1
+可交换离子	ke jiao huan li zi	1
+可估计参数	ke gu ji can shu	1
+可压缩嵌入物	ke ya suo qian ru wu	1
+可变形物体力学	ke bian xing wu ti li xue	1
+可图像性	ke tu xiang xing	1
+可塑式耐火材	ke su shi nai huo cai	1
+可延伸式标记语言	ke yan shen shi biao ji yu yan	1
+可投标性	ke tou biao xing	1
+可投标性审查	ke tou biao xing shen cha	1
+可投标性评估	ke tou biao xing ping gu	1
+可拆式充气结构	ke chai shi chong qi jie gou	1
+可拆式钻头	ke chai shi zuan tou	1
+可接受之日摄取量	ke jie shou zhi ri she qu liang	1
+可施工性	ke shi gong xing	1
+可施工性审查	ke shi gong xing shen cha	1
+可检出钻头	ke jian chu zuan tou	1
+可氯丹	ke lv dan	1
+可浇铸耐火料	ke jiao zhu nai huo liao	1
+可浮材料	ke fu cai liao	1
+可燃性垃圾	ke ran xing la ji	1
+可用含水量	ke yong han shui liang	1
+可用度展示	ke yong du zhan shi	1
+可用水分	ke yong shui fen	1
+可用水深	ke yong shui shen	1
+可用湿气	ke yong shi qi	1
+可用站台长度	ke yong zhan tai chang du	1
+可移动式吊车	ke yi dong shi diao che	1
+可能损失金额	ke neng sun shi jin e	1
+可蒸发水分	ke zheng fa shui fen	1
+可行性估价	ke xing xing gu jia	1
+可行性评估顾问	ke xing xing ping gu gu wen	1
+可行性阶段	ke xing xing jie duan	1
+可行性阶段估价	ke xing xing jie duan gu jia	1
+可运行架构	ke yun xing jia gou	1
+可选择的变更指示	ke xuan ze de bian geng zhi shi	1
+可黏着性	ke nian zhuo xing	1
+可黏结性	ke nian jie xing	1
+台湾绿建筑评估系统	tai wan lv jian zhu ping gu xi tong	1
+台阶式开挖	tai jie shi kai wa	1
+台阶式钻孔	tai jie shi zuan kong	1
+合作住宅	he zuo zhu zhai	1
+合并复丈	he bing fu zhang	1
+合成式桩	he cheng shi zhuang	1
+合成式箱梁	he cheng shi xiang liang	1
+合成断面	he cheng duan mian	1
+合成柱	he cheng zhu	1
+合成梁桥	he cheng liang qiao	1
+合成混凝土受挠构材	he cheng hun ning tu shou nao gou cai	1
+合成结构施工	he cheng jie gou shi gong	1
+合成色调	he cheng se diao	1
+合成轨枕	he cheng gui zhen	1
+合格要求	he ge yao qiu	1
+合流式下水道	he liu shi xia shui dao	1
+合流式下水道系统	he liu shi xia shui dao xi tong	1
+合约管理者	he yue guan li zhe	1
+合约管理计划	he yue guan li ji hua	1
+合约行政管理	he yue xing zheng guan li	1
+合约超支	he yue chao zhi	1
+吊挖机	diao wa ji	1
+吊货杆	diao huo gan	1
+吊车轨道	diao che gui dao	1
+吊锚杆	diao mao gan	1
+同位基因	tong wei ji yin	1
+同化能力	tong hua neng li	1
+同名点	tong ming dian	1
+同向流	tong xiang liu	1
+同基因生物群	tong ji yin sheng wu qun	1
+同平面运动	tong ping mian yun dong	1
+同心圆带	tong xin yuan dai	1
+同心钢腱	tong xin gang jian	1
+同心预力	tong xin yu li	1
+同时用水量	tong shi yong shui liang	1
+同极化	tong ji hua	1
+同步设计施工	tong bu she ji shi gong	1
+同源物种	tong yuan wu zhong	1
+同种个体	tong zhong ge ti	1
+同种的	tong zhong de	1
+同质二像	tong zhi er xiang	1
+同龄群	tong ling qun	1
+后冷却器	hou leng que qi	1
+后推定价	hou tui ding jia	1
+后期腐朽	hou qi fu xiu	1
+后期腐朽阶段	hou qi fu xiu jie duan	1
+后期钙矾石形成	hou qi gai fan shi xing cheng	1
+后燃系统	hou ran xi tong	1
+后牵伸	hou qian shen	1
+后视读数	hou shi du shu	1
+后验单位权变方	hou yan dan wei quan bian fang	1
+后验单位权方差	hou yan dan wei quan fang cha	1
+含灰量	han hui liang	1
+含硼高密度混凝土	han peng gao mi du hun ning tu	1
+听力防护具	ting li fang hu ju	1
+听觉号志	ting jue hao zhi	1
+吸光分析	xi guang fen xi	1
+吸收光谱法	xi shou guang pu fa	1
+吸收曲线	xi shou qu xian	1
+吸收水	xi shou shui	1
+吸收水气	xi shou shui qi	1
+吸收设备	xi shou she bei	1
+吸附材	xi fu cai	1
+吸附离子	xi fu li zi	1
+吸音墙板	xi yin qiang ban	1
+吸音墙面装修	xi yin qiang mian zhuang xiu	1
+吸音筒类隔音设施	xi yin tong lei ge yin she shi	1
+吹制沥青	chui zhi li qing	1
+吹风换气	chui feng huan qi	1
+吹风距脱机	chui feng ju tuo ji	1
+周向力	zhou xiang li	1
+周围光	zhou wei guang	1
+周围色彩	zhou wei se cai	1
+周期型班表	zhou qi xing ban biao	1
+周期性复原	zhou qi xing fu yuan	1
+周期性消退	zhou qi xing xiao tui	1
+周波自动控制	zhou bo zi dong kong zhi	1
+周界交通调查	zhou jie jiao tong diao cha	1
+周界交通量分析	zhou jie jiao tong liang fen xi	1
+周界标准	zhou jie biao zhun	1
+周界环境标准	zhou jie huan jing biao zhun	1
+周界线	zhou jie xian	1
+命令及控制条例	ming ling ji kong zhi tiao li	1
+商业地区	shang ye di qu	1
+商业流程图标标记法	shang ye liu cheng tu biao biao ji fa	1
+商业空间结构	shang ye kong jian jie gou	1
+商业综合责任险	shang ye zong he ze ren xian	1
+商业阶层	shang ye jie ceng	1
+商办营建	shang ban ying jian	1
+商务不符实际性	shang wu bu fu shi ji xing	1
+商务契约不符实际性	shang wu qi yue bu fu shi ji xing	1
+喇叭进水口	la ba jin shui kou	1
+喷凝土	pen ning tu	1
+喷凝土施工缝	pen ning tu shi gong feng	1
+喷凝土裁切	pen ning tu cai qie	1
+喷式浚渫机	pen shi jun xie ji	1
+喷气清理管	pen qi qing li guan	1
+喷气防护坪	pen qi fang hu ping	1
+嗜碱微生物	shi jian wei sheng wu	1
+嗜酸微生物	shi suan wei sheng wu	1
+噬大肠菌体	shi da chang jun ti	1
+四叶形交叉	si ye xing jiao cha	1
+四叶形交流道	si ye xing jiao liu dao	1
+回代法	hui dai fa	1
+回呼函数	hui hu han shu	1
+回填保护	hui tian bao hu	1
+回填夯实	hui tian hang shi	1
+回填夯实机	hui tian hang shi ji	1
+回填混凝土	hui tian hun ning tu	1
+回填灌浆	hui tian guan jiang	1
+回波散射	hui bo san she	1
+回流防止器	hui liu fang zhi qi	1
+回流防止设施	hui liu fang zhi she shi	1
+回转盲道	hui zhuan mang dao	1
+回馈移位寄存器	hui kui yi wei ji cun qi	1
+因数化剪力	yin shu hua jian li	1
+因数化力	yin shu hua li	1
+因数化抗力矩能力	yin shu hua kang li ju neng li	1
+因数化载重	yin shu hua zai zhong	1
+因次齐次性	yin ci qi ci xing	1
+团体协商	tuan ti xie shang	1
+团聚结构	tuan ju jie gou	1
+围堰工	wei yan gong	1
+围束混凝土	wei shu hun ning tu	1
+围束灌浆	wei shu guan jiang	1
+固化加速剂	gu hua jia su ji	1
+固化时间硬化时间	gu hua shi jian ying hua shi jian	1
+固定含水量法则	gu ding han shui liang fa ze	1
+固定端锚定	gu ding duan mao ding	1
+固定边缘	gu ding bian yuan	1
+固定锚座	gu ding mao zuo	1
+固液两态变化	gu ye liang tai bian hua	1
+国内所得	guo nei suo de	1
+国内港	guo nei gang	1
+国防废弃物	guo fang fei qi wu	1
+国际时间局	guo ji shi jian ju	1
+图像畸变	tu xiang ji bian	1
+图像符码	tu xiang fu ma	1
+图像象征主义	tu xiang xiang zheng zhu yi	1
+图名框	tu ming kuang	1
+图形条件	tu xing tiao jian	1
+图形概括化	tu xing gai kuo hua	1
+图料表	tu liao biao	1
+图资来源说明	tu zi lai yuan shuo ming	1
+圆周频率	yuan zhou pin lv	1
+圆弧分析法	yuan hu fen xi fa	1
+圆弧法	yuan hu fa	1
+圆弧跨度	yuan hu kua du	1
+圆形基础	yuan xing ji chu	1
+圆形屋顶	yuan xing wu ding	1
+圆形滑行道	yuan xing hua xing dao	1
+圆曲线终点	yuan qu xian zhong dian	1
+圆板型榫钉	yuan ban xing sun ding	1
+圆柱收分线	yuan zhu shou fen xian	1
+圆柱试体抗压强度	yuan zhu shi ti kang ya qiang du	1
+圆柱试体抗压试验	yuan zhu shi ti kang ya shi yan	1
+圆盒水准器	yuan he shui zhun qi	1
+圆盘式刹车	yuan pan shi sha che	1
+圆盘比色计	yuan pan bi se ji	1
+圆筒式围堰	yuan tong shi wei yan	1
+圆角抹子	yuan jiao mo zi	1
+圆角镘刀	yuan jiao man dao	1
+圆锥贯入器	yuan zhui guan ru qi	1
+圆锥贯入试验	yuan zhui guan ru shi yan	1
+圆锥阻抗	yuan zhui zu kang	1
+圆顶构造	yuan ding gou zao	1
+圆顶结构	yuan ding jie gou	1
+土丁坝	tu ding ba	1
+土压系数	tu ya xi shu	1
+土压计	tu ya ji	1
+土地公告现值	tu di gong gao xian zhi	1
+土埆砖	tu que zhuan	1
+土壤凝聚力	tu rang ning ju li	1
+土壤沸动	tu rang fei dong	1
+土壤膨胀压力仪	tu rang peng zhang ya li yi	1
+土建速限	tu jian su xian	1
+土方测沉板	tu fang ce chen ban	1
+土资场	tu zi chang	1
+地上感应器	di shang gan ying qi	1
+地下水平均流速	di xia shui ping jun liu su	1
+地区铁路	di qu tie lu	1
+地形气候效应	di xing qi hou xiao ying	1
+地球椭球体	di qiu tuo qiu ti	1
+地球自转偏向力	di qiu zi zhuan pian xiang li	1
+地盘灌浆处理	di pan guan jiang chu li	1
+地表流速	di biao liu su	1
+地震应力	di zhen ying li	1
+地震损害	di zhen sun hai	1
+地震载重	di zhen zai zhong	1
+场制混凝土	chang zhi hun ning tu	1
+场拌浆	chang ban jiang	1
+场铸桩	chang zhu zhuang	1
+场铸混凝土	chang zhu hun ning tu	1
+场铸混凝土模板	chang zhu hun ning tu mu ban	1
+场铸箱梁	chang zhu xiang liang	1
+场铸节块	chang zhu jie kuai	1
+均匀张力	jun yun zhang li	1
+均匀拉力	jun yun la li	1
+均匀支承	jun yun zhi cheng	1
+均能噪音量	jun neng zao yin liang	1
+均能音量	jun neng yin liang	1
+均衡保存	jun heng bao cun	1
+均衡弹簧	jun heng tan huang	1
+均衡水温	jun heng shui wen	1
+均衡速率	jun heng su lv	1
+坐标参考系统	zuo biao can kao xi tong	1
+坐标法面积计算	zuo biao fa mian ji ji suan	1
+坐标筛选器	zuo biao shai xuan qi	1
+坐标读取仪	zuo biao du qu yi	1
+坐标过滤器	zuo biao guo lv qi	1
+坐标量测仪	zuo biao liang ce yi	1
+坑洞处置	keng dong chu zhi	1
+块料路面	kuai liao lu mian	1
+块状剪力破裂	kuai zhuang jian li po lie	1
+块状剪力破裂阻抗	kuai zhuang jian li po lie zu kang	1
+块状土样	kuai zhuang tu yang	1
+坝体填方借土料	ba ti tian fang jie tu liao	1
+坝体填筑	ba ti tian zhu	1
+坝基处理	ba ji chu li	1
+坝基开挖	ba ji kai wa	1
+坝式发电厂	ba shi fa dian chang	1
+坝顶长度	ba ding chang du	1
+垂曲拱	chui qu gong	1
+垂直交错接合	chui zhi jiao cuo jie he	1
+垂索线	chui suo xian	1
+垃圾驳船	la ji bo chuan	1
+型态控制	xing tai kong zhi	1
+型态状况明细	xing tai zhuang kuang ming xi	1
+型态管理	xing tai guan li	1
+型态项目	xing tai xiang mu	1
+垫管底料	dian guan di liao	1
+垫舱物	dian cang wu	1
+埋入式结构	mai ru shi jie gou	1
+埋头凿平铆钉	mai tou zao ping mao ding	1
+埋头铆钉	mai tou mao ding	1
+埋置物	mai zhi wu	1
+埋置长度	mai zhi chang du	1
+城堡主楼	cheng bao zhu lou	1
+城堡市镇	cheng bao shi zhen	1
+城市意象	cheng shi yi xiang	1
+城市美化运动	cheng shi mei hua yun dong	1
+培养剂	pei yang ji	1
+基准不足	ji zhun bu zu	1
+基准参考框架	ji zhun can kao kuang jia	1
+基准尺寸标注	ji zhun chi cun biao zhu	1
+基准掣点	ji zhun che dian	1
+基准缺失	ji zhun que shi	1
+基准识别代号	ji zhun shi bie dai hao	1
+基准识别字	ji zhun shi bie zi	1
+基准资安规定	ji zhun zi an gui ding	1
+基准轴	ji zhun zhou	1
+基准高度	ji zhun gao du	1
+基地及路幅开挖	ji di ji lu fu kai wa	1
+基地进深	ji di jin shen	1
+基本产品要求	ji ben chan pin yao qiu	1
+基本图形单元	ji ben tu xing dan yuan	1
+基本容量	ji ben rong liang	1
+基本服务集状态属性	ji ben fu wu ji zhuang tai shu xing	1
+基本潜变	ji ben qian bian	1
+基本电机规则	ji ben dian ji gui ze	1
+基本电机规范	ji ben dian ji gui fan	1
+基本积层构成	ji ben ji ceng gou cheng	1
+基本等级	ji ben deng ji	1
+基本负载发电站	ji ben fu zai fa dian zhan	1
+基本运价	ji ben yun jia	1
+基本运费	ji ben yun fei	1
+基本运输计划	ji ben yun shu ji hua	1
+基本迳流	ji ben jing liu	1
+基本里程	ji ben li cheng	1
+基线分量	ji xian fen liang	1
+基线完成日	ji xian wan cheng ri	1
+基线开始日	ji xian kai shi ri	1
+基线方程序	ji xian fang cheng xu	1
+基线测量	ji xian ce liang	1
+基线物距比	ji xian wu ju bi	1
+基线矢量	ji xian shi liang	1
+基线网	ji xian wang	1
+基线航高比	ji xian hang gao bi	1
+基脚深度比	ji jiao shen du bi	1
+基高比	ji gao bi	1
+堆积海滩	dui ji hai tan	1
+堆肥化	dui fei hua	1
+堆肥式厕所	dui fei shi ce suo	1
+堤基深度	di ji shen du	1
+堤岸冲蚀	di an chong shi	1
+堤岸衬墙	di an chen qiang	1
+堵口堤	du kou di	1
+填充因数	tian chong yin shu	1
+填土式围堰	tian tu shi wei yan	1
+填方材料	tian fang cai liao	1
+填缝工具	tian feng gong ju	1
+填缝条	tian feng tiao	1
+填缝锤	tian feng chui	1
+墙角石	qiang jiao shi	1
+增建工程	zeng jian gong cheng	1
+增殖培养	zeng zhi pei yang	1
+增涤剂	zeng di ji	1
+声响私密性	sheng xiang si mi xing	1
+声学流速计	sheng xue liu su ji	1
+声电互易定理	sheng dian hu yi ding li	1
+声疲劳	sheng pi lao	1
+备标错误	bei biao cuo wu	1
+备用材料	bei yong cai liao	1
+复变剪力顺应模数	fu bian jian li shun ying mo shu	1
+复变顺应模数	fu bian shun ying mo shu	1
+复合井	fu he jing	1
+复合克罗梭曲线	fu he ke luo suo qu xian	1
+复合单位曲线表图	fu he dan wei qu xian biao tu	1
+复合历线	fu he li xian	1
+复合型河口	fu he xing he kou	1
+复合培养基	fu he pei yang ji	1
+复合墙面板	fu he qiang mian ban	1
+复合屋顶板	fu he wu ding ban	1
+复合式小梁组装	fu he shi xiao liang zu zhuang	1
+复合式护栏	fu he shi hu lan	1
+复合式栏杆	fu he shi lan gan	1
+复合式桩	fu he shi zhuang	1
+复合式箱梁	fu he shi xiang liang	1
+复合性灾害	fu he xing zai hai	1
+复合悬垂式供电系统	fu he xuan chui shi gong dian xi tong	1
+复合材料窗	fu he cai liao chuang	1
+复合材料门	fu he cai liao men	1
+复合材板	fu he cai ban	1
+复合材组装	fu he cai zu zhuang	1
+复合柱式	fu he zhu shi	1
+复合桥墩	fu he qiao dun	1
+复合梁桥	fu he liang qiao	1
+复合缓和曲线	fu he huan he qu xian	1
+复合螺旋曲线	fu he luo xuan qu xian	1
+复合采样	fu he cai yang	1
+复墙式围堰	fu qiang shi wei yan	1
+复式人孔封盖	fu shi ren kong feng gai	1
+复式挖泥机	fu shi wa ni ji	1
+复式桁架	fu shi heng jia	1
+复式水表	fu shi shui biao	1
+复式船闸	fu shi chuan zha	1
+复式货车调车场	fu shi huo che diao che chang	1
+复式转辙器	fu shi zhuan zhe qi	1
+复式道岔	fu shi dao cha	1
+复式配水系统	fu shi pei shui xi tong	1
+复式铺面	fu shi pu mian	1
+复数字势	fu shu zi shi	1
+复数弹性模数	fu shu tan xing mo shu	1
+复数模数	fu shu mo shu	1
+复晒图法	fu shai tu fa	1
+复曲率	fu qu lv	1
+复杂实体	fu za shi ti	1
+复测经纬仪	fu ce jing wei yi	1
+复线桥	fu xian qiao	1
+复线运转	fu xian yun zhuan	1
+复轴经纬仪	fu zhou jing wei yi	1
+夏皮冲击试验	xia pi chong ji shi yan	1
+外业纪录	wai ye ji lu	1
+外业观测量化算	wai ye guan ce liang hua suan	1
+外业观测量归算	wai ye guan ce liang gui suan	1
+外加作用力	wai jia zuo yong li	1
+外加力	wai jia li	1
+外加力矩	wai jia li ju	1
+外加服务费	wai jia fu wu fei	1
+外压试验	wai ya shi yan	1
+外可靠度	wai ke kao du	1
+外墙组装构件	wai qiang zu zhuang gou jian	1
+外大气层	wai da qi ceng	1
+外定位信标台	wai ding wei xin biao tai	1
+外层隔热	wai ceng ge re	1
+外应力	wai ying li	1
+外延性质	wai yan xing zhi	1
+外方位	wai fang wei	1
+外来车流	wai lai che liu	1
+外来限制因子	wai lai xian zhi yin zi	1
+外格版	wai ge ban	1
+外环干线公路	wai huan gan xian gong lu	1
+外置预力钢腱	wai zhi yu li gang jian	1
+外营力地质作用	wai ying li di zhi zuo yong	1
+外表损伤	wai biao sun shang	1
+外表涂层	wai biao tu ceng	1
+外表面温度	wai biao mian wen du	1
+外表面系数	wai biao mian xi shu	1
+外观测试	wai guan ce shi	1
+外部不稳定性	wai bu bu wen ding xing	1
+外部参考	wai bu can kao	1
+外部振动	wai bu zhen dong	1
+外部振动机	wai bu zhen dong ji	1
+外部稳定	wai bu wen ding	1
+外部遮阳性能	wai bu zhe yang xing neng	1
+外隔热	wai ge re	1
+外饰材	wai shi cai	1
+多体质心	duo ti zhi xin	1
+多体质心参考坐标系	duo ti zhi xin can kao zuo biao xi	1
+多体质心参考架构	duo ti zhi xin can kao jia gou	1
+多体质心坐标系	duo ti zhi xin zuo biao xi	1
+多体质心系	duo ti zhi xin xi	1
+多余热量	duo yu re liang	1
+多变量制图	duo bian liang zhi tu	1
+多层升建法	duo ceng sheng jian fa	1
+多立克柱式	duo li ke zhu shi	1
+多箱室桥梁	duo xiang shi qiao liang	1
+多股式基本锚定设备	duo gu shi ji ben mao ding she bei	1
+多路交叉口	duo lu jiao cha kou	1
+大地正算问题	da di zheng suan wen ti	1
+大型垃圾箱	da xing la ji xiang	1
+大型垃圾装卸车	da xing la ji zhuang xie che	1
+大型废弃物	da xing fei qi wu	1
+大型螺钉	da xing luo ding	1
+大气净化进程	da qi jing hua jin cheng	1
+大气延散	da qi yan san	1
+大气改正	da qi gai zheng	1
+大气水分	da qi shui fen	1
+大气涵容量标准	da qi han rong liang biao zhun	1
+大气潮	da qi chao	1
+大气稳定度	da qi wen ding du	1
+大气穿透	da qi chuan tou	1
+大气组成	da qi zu cheng	1
+大肠菌群密度	da chang jun qun mi du	1
+天体摄影	tian ti she ying	1
+天体观测	tian ti guan ce	1
+天文北	tian wen bei	1
+天文坐标	tian wen zuo biao	1
+天文定位三角形	tian wen ding wei san jiao xing	1
+天文方位角	tian wen fang wei jiao	1
+天文星历	tian wen xing li	1
+天文潮	tian wen chao	1
+天然氢氧化镁	tian ran qing yang hua mei	1
+天球纬度	tian qiu wei du	1
+天球经度	tian qiu jing du	1
+天线交换	tian xian jiao huan	1
+天线参考点	tian xian can kao dian	1
+天花板吊架	tian hua ban diao jia	1
+太阳方位角	tai yang fang wei jiao	1
+太阳漫射辐射	tai yang man she fu she	1
+太阳能光电板集成建材	tai yang neng guang dian ban ji cheng jian cai	1
+夯土结构	hang tu jie gou	1
+夯实压力	hang shi ya li	1
+夯实因数	hang shi yin shu	1
+夯实填土	hang shi tian tu	1
+夯实性	hang shi xing	1
+夯实机具	hang shi ji ju	1
+夯实桩	hang shi zhuang	1
+夯实灌浆	hang shi guan jiang	1
+夯实用具	hang shi yong ju	1
+夯实能量	hang shi neng liang	1
+夯实设备	hang shi she bei	1
+夯实试验	hang shi shi yan	1
+失效自趋安全	shi xiao zi qu an quan	1
+夹紧螺丝	jia jin luo si	1
+契约书主文	qi yue shu zhu wen	1
+契约价格	qi yue jia ge	1
+契约价格内完工	qi yue jia ge nei wan gong	1
+契约保证金	qi yue bao zheng jin	1
+契约修订进程	qi yue xiu ding jin cheng	1
+契约变更指示	qi yue bian geng zhi shi	1
+契约可运行性	qi yue ke yun xing xing	1
+契约同意书附加文档	qi yue tong yi shu fu jia wen dang	1
+契约图说	qi yue tu shuo	1
+契约定义	qi yue ding yi	1
+契约履约保证金	qi yue lv yue bao zheng jin	1
+契约工作	qi yue gong zuo	1
+契约总金额	qi yue zong jin e	1
+契约支付保证金	qi yue zhi fu bao zheng jin	1
+契约文档	qi yue wen dang	1
+契约文档审查	qi yue wen dang shen cha	1
+契约日期	qi yue ri qi	1
+契约期间	qi yue qi jian	1
+契约条件	qi yue tiao jian	1
+契约管理人	qi yue guan li ren	1
+契约管理系统	qi yue guan li xi tong	1
+契约管理者	qi yue guan li zhe	1
+契约管理计划	qi yue guan li ji hua	1
+契约系统	qi yue xi tong	1
+契约行政管理	qi yue xing zheng guan li	1
+奖惩条款	jiang cheng tiao kuan	1
+套环轴承	tao huan zhou cheng	1
+套管式轴承	tao guan shi zhou cheng	1
+套管钻孔	tao guan zuan kong	1
+好氧塘	hao yang tang	1
+好氧性废污处理	hao yang xing fei wu chu li	1
+好氧性掩埋	hao yang xing yan mai	1
+好氧性细菌	hao yang xing xi jun	1
+好氧污泥消化	hao yang wu ni xiao hua	1
+好氧消化	hao yang xiao hua	1
+委任方	wei ren fang	1
+子标注型式	zi biao zhu xing shi	1
+存煤量	cun mei liang	1
+宇宙背景温度	yu zhou bei jing wen du	1
+守恒保守系统	shou heng bao shou xi tong	1
+守恒性污染物	shou heng xing wu ran wu	1
+守恒性追踪剂	shou heng xing zhui zong ji	1
+守恒系统	shou heng xi tong	1
+守车侧线	shou che ce xian	1
+守车线	shou che xian	1
+安全舱口	an quan cang kou	1
+完全洪水控制	wan quan hong shui kong zhi	1
+完全混合反应槽	wan quan hun he fan ying cao	1
+完全混合曝气氧化塘	wan quan hun he pu qi yang hua tang	1
+完全试验	wan quan shi yan	1
+完全防洪	wan quan fang hong	1
+完工待支成本	wan gong dai zhi cheng ben	1
+完工时程表分析	wan gong shi cheng biao fen xi	1
+完工测量	wan gong ce liang	1
+完工移交	wan gong yi jiao	1
+完工进度表	wan gong jin du biao	1
+完成工作受损	wan cheng gong zuo shou sun	1
+完成工作实际成本	wan cheng gong zuo shi ji cheng ben	1
+完成工作预算成本	wan cheng gong zuo yu suan cheng ben	1
+完成金额估算	wan cheng jin e gu suan	1
+宗座圣殿	zong zuo sheng dian	1
+官僚概念	guan liao gai nian	1
+定义关联	ding yi guan lian	1
+定位垫块	ding wei dian kuai	1
+定向固化	ding xiang gu hua	1
+定心器	ding xin qi	1
+定心误差	ding xin wu cha	1
+定点平均速率	ding dian ping jun su lv	1
+定线测量	ding xian ce liang	1
+定线绳	ding xian sheng	1
+定距套筒	ding ju tao tong	1
+定镜水准仪	ding jing shui zhun yi	1
+实体关联图	shi ti guan lian tu	1
+实作数量	shi zuo shu liang	1
+实用前测试	shi yong qian ce shi	1
+实置超高	shi zhi chao gao	1
+实获值	shi huo zhi	1
+实获值分析	shi huo zhi fen xi	1
+实获值管理	shi huo zhi guan li	1
+实获工时	shi huo gong shi	1
+实质完工	shi zhi wan gong	1
+实质完工后	shi zhi wan gong hou	1
+实质完工后施工	shi zhi wan gong hou shi gong	1
+实质完工后阶段	shi zhi wan gong hou jie duan	1
+实质完工日期	shi zhi wan gong ri qi	1
+实际完成日	shi ji wan cheng ri	1
+实际岔尖	shi ji cha jian	1
+实际工期	shi ji gong qi	1
+实际开始	shi ji kai shi	1
+实际开始日	shi ji kai shi ri	1
+实际成像点	shi ji cheng xiang dian	1
+实际成本数据	shi ji cheng ben shu ju	1
+实际日期	shi ji ri qi	1
+实际氧需量	shi ji yang xu liang	1
+实际直接成本	shi ji zhi jie cheng ben	1
+实际群折射率	shi ji qun zhe she lv	1
+实际进度表	shi ji jin du biao	1
+实验反应器	shi yan fan ying qi	1
+客车场	ke che chang	1
+客车等级	ke che deng ji	1
+客车调车场	ke che diao che chang	1
+室内风速期望值	shi nei feng su qi wang zhi	1
+室外植物	shi wai zhi wu	1
+家庭固体废弃物	jia ting gu ti fei qi wu	1
+家庭废弃物	jia ting fei qi wu	1
+家庭污水处理	jia ting wu shui chu li	1
+家用滤水器	jia yong lv shui qi	1
+容积分区	rong ji fen qu	1
+容积分散系数	rong ji fen san xi shu	1
+容积因数	rong ji yin shu	1
+容积奖励	rong ji jiang li	1
+容积密度	rong ji mi du	1
+容积模数	rong ji mo shu	1
+容积比重	rong ji bi zhong	1
+容积管制分区	rong ji guan zhi fen qu	1
+容许侧向风速	rong xu ce xiang feng su	1
+容许性质	rong xu xing zhi	1
+容许成本	rong xu cheng ben	1
+容许承载力	rong xu cheng zai li	1
+容许承载强度	rong xu cheng zai qiang du	1
+容许支承压应力	rong xu zhi cheng ya ying li	1
+容许支承容量	rong xu zhi cheng rong liang	1
+容许淹水深度	rong xu yan shui shen du	1
+容许货物载重	rong xu huo wu zai zhong	1
+容许载重	rong xu zai zhong	1
+容量曲线	rong liang qu xian	1
+容量载	rong liang zai	1
+寄存品	ji cun pin	1
+寄宿舍	ji su she	1
+密实系数试验	mi shi xi shu shi yan	1
+密度分层	mi du fen ceng	1
+密度分层作用	mi du fen ceng zuo yong	1
+密度无关因子	mi du wu guan yin zi	1
+密点云	mi dian yun	1
+密碰撞	mi peng zhuang	1
+密级配改质沥青混凝土	mi ji pei gai zhi li qing hun ning tu	1
+密级配沥青混凝土	mi ji pei li qing hun ning tu	1
+密级配粒料	mi ji pei li liao	1
+密纹木材	mi wen mu cai	1
+密闭式暖房	mi bi shi nuan fang	1
+密闭式通风冷却塔	mi bi shi tong feng leng que ta	1
+密集毛管带	mi ji mao guan dai	1
+对偶四元数	dui ou si yuan shu	1
+对应水位	dui ying shui wei	1
+对应流量	dui ying liu liang	1
+对接缠卷	dui jie chan juan	1
+对流云	dui liu yun	1
+对流式冷却	dui liu shi leng que	1
+对流式吸热	dui liu shi xi re	1
+对流式散热	dui liu shi san re	1
+对流过程	dui liu guo cheng	1
+对流降雨	dui liu jiang yu	1
+对称拱	dui chen gong	1
+对角纹理木材	dui jiao wen li mu cai	1
+对齐式标注	dui qi shi biao zhu	1
+导向岛	dao xiang dao	1
+导引设施	dao yin she shi	1
+导水坝	dao shui ba	1
+导水渠道	dao shui qu dao	1
+导电度计	dao dian du ji	1
+导电滴定法	dao dian di ding fa	1
+导电磨石子	dao dian mo shi zi	1
+导电轨包络线	dao dian gui bao luo xian	1
+导管式灌浆	dao guan shi guan jiang	1
+导线路线	dao xian lu xian	1
+封底管椿	feng di guan chun	1
+封锁船	feng suo chuan	1
+封闭井	feng bi jing	1
+封闭式开关	feng bi shi kai guan	1
+封闭式循环	feng bi shi xun huan	1
+封闭式总线	feng bi shi zong xian	1
+封闭式控制器	feng bi shi kong zhi qi	1
+封闭式断路器	feng bi shi duan lu qi	1
+封闭流域	feng bi liu yu	1
+封闭湖泊	feng bi hu po	1
+就业活动	jiu ye huo dong	1
+尺寸驱动几何图形	chi cun qu dong ji he tu xing	1
+尺度稳定性	chi du wen ding xing	1
+局部空气监测系统	ju bu kong qi jian ce xi tong	1
+局限井	ju xian jing	1
+局限地层	ju xian di ceng	1
+局限层	ju xian ceng	1
+局限涡流	ju xian wo liu	1
+层状分离	ceng zhuang fen li	1
+层状剥离	ceng zhuang bo li	1
+层状剥离强度	ceng zhuang bo li qiang du	1
+层砌圬工	ceng qi wu gong	1
+居住分散化	ju zhu fen san hua	1
+居住型市镇	ju zhu xing shi zhen	1
+居住标准	ju zhu biao zhun	1
+居住状态	ju zhu zhuang tai	1
+屋檐线脚	wu yan xian jiao	1
+屋顶用异型金属板	wu ding yong yi xing jin shu ban	1
+屏蔽保护	ping bi bao hu	1
+屏蔽型仪表电缆	ping bi xing yi biao dian lan	1
+展延剂	zhan yan ji	1
+属性提示	shu xing ti shi	1
+属性显示	shu xing xian shi	1
+属性萃取	shu xing cui qu	1
+履带传动	lv dai chuan dong	1
+履带式牵引机	lv dai shi qian yin ji	1
+履带磨擦	lv dai mo ca	1
+履带驱动	lv dai qu dong	1
+履约完成	lv yue wan cheng	1
+履约计划	lv yue ji hua	1
+岔心实际交点	cha xin shi ji jiao dian	1
+岛式月台	dao shi yue tai	1
+岩心标本	yan xin biao ben	1
+岩心箱	yan xin xiang	1
+岩心采取器	yan xin cai qu qi	1
+峭壁泉	qiao bi quan	1
+崩塌法	beng ta fa	1
+崩塌载重	beng ta zai zhong	1
+崩积土壤	beng ji tu rang	1
+嵌入式轨道	qian ru shi gui dao	1
+嵌缝工具	qian feng gong ju	1
+嵌缝法	qian feng fa	1
+嵌缝锤	qian feng chui	1
+嵌门百叶	qian men bai ye	1
+巅峰群聚	dian feng qun ju	1
+工会与非工会制并行	gong hui yu fei gong hui zhi bing xing	1
+工会制事业单位	gong hui zhi shi ye dan wei	1
+工作分项	gong zuo fen xiang	1
+工作划分之共通安排	gong zuo hua fen zhi gong tong an pai	1
+工地主任	gong di zhu ren	1
+工地养护试体	gong di yang hu shi ti	1
+工地密度试验	gong di mi du shi yan	1
+工地情况差异	gong di qing kuang cha yi	1
+工地湿当量	gong di shi dang liang	1
+工地现场报告	gong di xian chang bao gao	1
+工地现场指示	gong di xian chang zhi shi	1
+工地现场管理	gong di xian chang guan li	1
+工地经理人	gong di jing li ren	1
+工地迳流	gong di jing liu	1
+工地配置规划	gong di pei zhi gui hua	1
+工地配置计划	gong di pei zhi ji hua	1
+工地铆钉	gong di mao ding	1
+工班更替	gong ban geng ti	1
+工程保险条款	gong cheng bao xian tiao kuan	1
+工程告示牌	gong cheng gao shi pai	1
+工程建筑师	gong cheng jian zhu shi	1
+工程承揽商	gong cheng cheng lan shang	1
+工程新闻周报	gong cheng xin wen zhou bao	1
+工程经纬仪	gong cheng jing wei yi	1
+巨石爆破	ju shi bao po	1
+差分定位	cha fen ding wei	1
+差分干涉合成孔径雷达	cha fen gan she he cheng kong jing lei da	1
+差分电码偏差	cha fen dian ma pian cha	1
+差分群延迟	cha fen qun yan chi	1
+差别运价	cha bie yun jia	1
+差动式泵	cha dong shi beng	1
+差动抽水机	cha dong chou shui ji	1
+差动桩锤	cha dong zhuang chui	1
+差动滑轮组	cha dong hua lun zu	1
+差动锤	cha dong chui	1
+差异收缩	cha yi shou suo	1
+差异沉陷	cha yi chen xian	1
+差异视觉变量	cha yi shi jue bian liang	1
+差额保证金证明书	cha e bao zheng jin zheng ming shu	1
+已发展地区	yi fa zhan di qu	1
+已开发地区	yi kai fa di qu	1
+已投入成本	yi tou ru cheng ben	1
+已核定计划	yi he ding ji hua	1
+已用直接成本	yi yong zhi jie cheng ben	1
+巴氏硬度	ba shi ying du	1
+巴沙木	ba sha mu	1
+巴耳萨木棉纤维	ba er sa mu mian xian wei	1
+市区公车	shi qu gong che	1
+市区运人系统	shi qu yun ren xi tong	1
+市郊迁移	shi jiao qian yi	1
+布卷尺	bu juan chi	1
+布朗水质指数	bu lang shui zhi zhi shu	1
+帆布护舷	fan bu hu xian	1
+希腊剧场横向走道	xi la ju chang heng xiang zou dao	1
+帘幕式涂布	lian mu shi tu bu	1
+带压法	dai ya fa	1
+带式制动器	dai shi zhi dong qi	1
+带式煞车	dai shi sha che	1
+带式筛	dai shi shai	1
+带式装载机	dai shi zhuang zai ji	1
+带运设备	dai yun she bei	1
+常压蒸气养护	chang ya zheng qi yang hu	1
+帽形轨条	mao xing gui tiao	1
+干体积量测	gan ti ji liang ce	1
+干压舱物	gan ya cang wu	1
+干式冷却塔	gan shi leng que ta	1
+干式制程	gan shi zhi cheng	1
+干式加料机	gan shi jia liao ji	1
+干式加药机	gan shi jia yao ji	1
+干式墙板	gan shi qiang ban	1
+干式接合	gan shi jie he	1
+干式施工法	gan shi shi gong fa	1
+干式水表	gan shi shui biao	1
+干式洗涤	gan shi xi di	1
+干式电镀锌法	gan shi dian du xin fa	1
+干式积层法	gan shi ji ceng fa	1
+干式缠丝成型	gan shi chan si cheng xing	1
+干拌喷凝土	gan ban pen ning tu	1
+干拌料	gan ban liao	1
+干拍混凝土	gan pai hun ning tu	1
+干捣实粒料体积	gan dao shi li liao ti ji	1
+干捣实粒料重量	gan dao shi li liao zhong liang	1
+干捣粒料密度	gan dao li liao mi du	1
+干旱延时	gan han yan shi	1
+干旱损害	gan han sun hai	1
+干旱频率	gan han pin lv	1
+干木材	gan mu cai	1
+干燥床	gan zao chuang	1
+干燥强度	gan zao qiang du	1
+干燥潜变	gan zao qian bian	1
+干燥热损失	gan zao re sun shi	1
+干稠度混凝土	gan chou du hun ning tu	1
+干粉灭火	gan fen mie huo	1
+干结碎石底层	gan jie sui shi di ceng	1
+干绝热过程	gan jue re guo cheng	1
+干缩缝	gan suo feng	1
+干船坞吃水	gan chuan wu chi shui	1
+干船坞抽水房	gan chuan wu chou shui fang	1
+干船坞放水设施	gan chuan wu fang shui she shi	1
+干船坞长度	gan chuan wu chang du	1
+干蒸汽	gan zheng qi	1
+干铸造进程	gan zhu zao jin cheng	1
+干铺撒	gan pu sa	1
+平交道遮栏	ping jiao dao zhe lan	1
+平交道铺版	ping jiao dao pu ban	1
+平交道障碍物侦测器	ping jiao dao zhang ai wu zhen ce qi	1
+平土机括刀	ping tu ji kuo dao	1
+平均公路速率	ping jun gong lu su lv	1
+平均出厂品质限制	ping jun chu chang pin zhi xian zhi	1
+平均室内气流速率	ping jun shi nei qi liu su lv	1
+平均室内风速	ping jun shi nei feng su	1
+平均年投资法	ping jun nian tou zi fa	1
+平均抗压强度	ping jun kang ya qiang du	1
+平均握裹应力	ping jun wo guo ying li	1
+平均断面法	ping jun duan mian fa	1
+平均日交通量	ping jun ri jiao tong liang	1
+平均结合应力	ping jun jie he ying li	1
+平均运程	ping jun yun cheng	1
+平均运距	ping jun yun ju	1
+平头铆钉	ping tou mao ding	1
+平权行动	ping quan xing dong	1
+平衡力矩	ping heng li ju	1
+平衡含水量	ping heng han shui liang	1
+平衡土方工程	ping heng tu fang gong cheng	1
+平衡应变状态	ping heng ying bian zhuang tai	1
+平衡开阖桥	ping heng kai he qiao	1
+平衡式施作	ping heng shi shi zuo	1
+平衡式浮船坞	ping heng shi fu chuan wu	1
+平衡弯矩	ping heng wan ju	1
+平衡方程序	ping heng fang cheng xu	1
+平衡溶液	ping heng rong ye	1
+平衡矩阵	ping heng ju zhen	1
+平衡等倾线	ping heng deng qing xian	1
+平衡箱	ping heng xiang	1
+平衡贮水池	ping heng zhu shui chi	1
+平衡超高	ping heng chao gao	1
+平衡跑道长度	ping heng pao dao chang du	1
+平衡载重	ping heng zai zhong	1
+平衡速率	ping heng su lv	1
+平衡钢筋	ping heng gang jin	1
+平衡钢筋比	ping heng gang jin bi	1
+平衡门	ping heng men	1
+平面交叉口	ping mian jiao cha kou	1
+年耗损率	nian hao sun lv	1
+年迳流量	nian jing liu liang	1
+年通过吨数	nian tong guo dun shu	1
+年龄及性别组成	nian ling ji xing bie zu cheng	1
+年龄及性别结构	nian ling ji xing bie jie gou	1
+并排停车	bing pai ting che	1
+广告及招牌管制	guang gao ji zhao pai guan zhi	1
+广告塔	guang gao ta	1
+广延性质	guang yan xing zhi	1
+广播传讯及接收设备	guang bo chuan xun ji jie shou she bei	1
+广播星历	guang bo xing li	1
+库伦土压力理论	ku lun tu ya li li lun	1
+应力椭圆	ying li tuo yuan	1
+应用程序键	ying yong cheng xu jian	1
+应用软件发展进程	ying yong ruan jian fa zhan jin cheng	1
+应答旗	ying da qi	1
+底层宽	di ceng kuan	1
+底层材料	di ceng cai liao	1
+底层浆	di ceng jiang	1
+底层浆施作	di ceng jiang shi zuo	1
+底层灰泥	di ceng hui ni	1
+底层道碴	di ceng dao cha	1
+底盘式椿	di pan shi chun	1
+底部排放信道	di bu pai fang xin dao	1
+底部沉积	di bu chen ji	1
+底部泄水管	di bu xie shui guan	1
+底部涌浪水位	di bu yong lang shui wei	1
+废弃河道	fei qi he dao	1
+废气催化反应器	fei qi cui hua fan ying qi	1
+废水生物处理	fei shui sheng wu chu li	1
+废轮胎挡土墙	fei lun tai dang tu qiang	1
+度日因数	du ri yin shu	1
+度日法	du ri fa	1
+庭院喷雾冷却	ting yuan pen wu leng que	1
+延伸之安全地带	yan shen zhi an quan di dai	1
+延性材料	yan xing cai liao	1
+延性破裂	yan xing po lie	1
+延性系数	yan xing xi shu	1
+延性行为	yan xing xing wei	1
+延性钢构件	yan xing gang gou jian	1
+延性铸铁管	yan xing zhu tie guan	1
+延时雷管	yan shi lei guan	1
+延误行车	yan wu xing che	1
+延迟成本	yan chi cheng ben	1
+延长曝气法	yan chang pu qi fa	1
+建堤河段	jian di he duan	1
+建构环境	jian gou huan jing	1
+建物保护	jian wu bao hu	1
+建物信息模型	jian wu xin xi mo xing	1
+建物区分所有权测量	jian wu qu fen suo you quan ce liang	1
+建物地下排水	jian wu di xia pai shui	1
+建物基线性能	jian wu ji xian xing neng	1
+建物存水弯	jian wu cun shui wan	1
+建物污水管	jian wu wu shui guan	1
+建物能源基线性能	jian wu neng yuan ji xian xing neng	1
+建物萃取	jian wu cui qu	1
+建物营建	jian wu ying jian	1
+建物隔热	jian wu ge re	1
+建物雨水管	jian wu yu shui guan	1
+建筑使用执照	jian zhu shi yong zhi zhao	1
+建筑信息建模	jian zhu xin xi jian mo	1
+建筑信息建模指引	jian zhu xin xi jian mo zhi yin	1
+建筑信息建模软件	jian zhu xin xi jian mo ruan jian	1
+建筑信息模型浏览器	jian zhu xin xi mo xing liu lan qi	1
+建筑信息管理	jian zhu xin xi guan li	1
+建筑基地	jian zhu ji di	1
+建筑外壳	jian zhu wai ke	1
+建筑容积	jian zhu rong ji	1
+建筑容积分区管制	jian zhu rong ji fen qu guan zhi	1
+建筑容积密度	jian zhu rong ji mi du	1
+建筑容积管制	jian zhu rong ji guan zhi	1
+建筑容积管制地区	jian zhu rong ji guan zhi di qu	1
+建筑容积限制	jian zhu rong ji xian zhi	1
+建筑师现勘报告	jian zhu shi xian kan bao gao	1
+建筑师补充说明	jian zhu shi bu chong shuo ming	1
+建筑平面配置	jian zhu ping mian pei zhi	1
+建筑形状	jian zhu xing zhuang	1
+建筑批判	jian zhu pi pan	1
+建筑承揽商	jian zhu cheng lan shang	1
+建筑技术规则	jian zhu ji shu gui ze	1
+建筑排水系统	jian zhu pai shui xi tong	1
+建筑标记	jian zhu biao ji	1
+建筑检查人员	jian zhu jian cha ren yuan	1
+建筑模块	jian zhu mo kuai	1
+建筑气候学	jian zhu qi hou xue	1
+建筑流程	jian zhu liu cheng	1
+建筑深度	jian zhu shen du	1
+建筑热性能	jian zhu re xing neng	1
+建筑物散热系数	jian zhu wu san re xi shu	1
+建筑物每日散热系数	jian zhu wu mei ri san re xi shu	1
+建筑物电信光缆	jian zhu wu dian xin guang lan	1
+建筑物电信电缆	jian zhu wu dian xin dian lan	1
+建筑物系统控制	jian zhu wu xi tong kong zhi	1
+建筑生物气候图	jian zhu sheng wu qi hou tu	1
+建筑用花岗石	jian zhu yong hua gang shi	1
+建筑用金属制品	jian zhu yong jin shu zhi pin	1
+建筑电讯	jian zhu dian xun	1
+建筑相关疾病	jian zhu xiang guan ji bing	1
+建筑管制	jian zhu guan zhi	1
+建筑线	jian zhu xian	1
+建筑能耗分析	jian zhu neng hao fen xi	1
+建筑能耗模型	jian zhu neng hao mo xing	1
+建筑自动化系统	jian zhu zi dong hua xi tong	1
+建筑覆盖面	jian zhu fu gai mian	1
+建筑设备与设施	jian zhu she bei yu she shi	1
+建筑设备与设施工程	jian zhu she bei yu she shi gong cheng	1
+建筑设备与设施系统	jian zhu she bei yu she shi xi tong	1
+建筑评论	jian zhu ping lun	1
+建筑资产	jian zhu zi chan	1
+建筑配置	jian zhu pei zhi	1
+建筑量体	jian zhu liang ti	1
+建筑集成工程师	jian zhu ji cheng gong cheng shi	1
+建筑面积比	jian zhu mian ji bi	1
+建筑音响学	jian zhu yin xiang xue	1
+建筑高度分区管制	jian zhu gao du fen qu guan zhi	1
+建筑高度比	jian zhu gao du bi	1
+建管人员	jian guan ren yuan	1
+建管单位	jian guan dan wei	1
+建设资产	jian she zi chan	1
+建设资产保全经理	jian she zi chan bao quan jing li	1
+建造单元	jian zao dan yuan	1
+建造单元构件	jian zao dan yuan gou jian	1
+建造单元组件	jian zao dan yuan zu jian	1
+建造单元组合	jian zao dan yuan zu he	1
+建造执照	jian zao zhi zhao	1
+建造构件	jian zao gou jian	1
+建造组件	jian zao zu jian	1
+建造者风险保险	jian zao zhe feng xian bao xian	1
+开发中国家公害	kai fa zhong guo jia gong hai	1
+开发冲击费	kai fa chong ji fei	1
+开发商经理	kai fa shang jing li	1
+开发尺度	kai fa chi du	1
+开发影响费	kai fa ying xiang fei	1
+开发提案	kai fa ti an	1
+开发许可	kai fa xu ke	1
+开挖及回填	kai wa ji hui tian	1
+开挖支撑	kai wa zhi cheng	1
+开挖支撑及保护	kai wa zhi cheng ji bao hu	1
+开挖用索道	kai wa yong suo dao	1
+开炸保险丝	kai zha bao xian si	1
+开炸振动	kai zha zhen dong	1
+开船旗	kai chuan qi	1
+开裂与变形	kai lie yu bian xing	1
+开裂断面	kai lie duan mian	1
+开裂缓和层	kai lie huan he ceng	1
+开裂载重	kai lie zai zhong	1
+开阖桥	kai he qiao	1
+异向性板	yi xiang xing ban	1
+异常潮位	yi chang chao wei	1
+异常高潮位	yi chang gao chao wei	1
+异形钢纤维	yi xing gang xian wei	1
+异形钢轨	yi xing gang gui	1
+异形鱼尾钣	yi xing yu wei ban	1
+异阶道路	yi jie dao lu	1
+引擎效率	yin qing xiao lv	1
+引擎散热器	yin qing san re qi	1
+引擎煞车	yin qing sha che	1
+引水坝	yin shui ba	1
+引水渠道	yin shui qu dao	1
+引爆药包	yin bao yao bao	1
+引道护栏	yin dao hu lan	1
+引道栏杆	yin dao lan gan	1
+弦切模数	xian qie mo shu	1
+弦定义	xian ding yi	1
+弦接续	xian jie xu	1
+弦月拱	xian yue gong	1
+弧定义	hu ding yi	1
+弧线作业网图	hu xian zuo ye wang tu	1
+弯折钢筋	wan zhe gang jin	1
+弯折钢纤维	wan zhe gang xian wei	1
+弯折钢线	wan zhe gang xian	1
+弯折钢腱	wan zhe gang jian	1
+弯曲应变	wan qu ying bian	1
+弯曲木	wan qu mu	1
+弯曲稳定度	wan qu wen ding du	1
+弯曲轴	wan qu zhou	1
+弯梁器	wan liang qi	1
+弯水栓	wan shui shuan	1
+弯矩包络线	wan ju bao luo xian	1
+弯筋机	wan jin ji	1
+弯道阻力	wan dao zu li	1
+弱势企业	ruo shi qi ye	1
+弹力中心	tan li zhong xin	1
+弹塑性弯曲	tan su xing wan qu	1
+弹塑性系统	tan su xing xi tong	1
+弹性余效	tan xing yu xiao	1
+弹性回复	tan xing hui fu	1
+弹性回复理论	tan xing hui fu li lun	1
+弹性固着端	tan xing gu zhuo duan	1
+弹性固着缘	tan xing gu zhuo yuan	1
+弹性基础	tan xing ji chu	1
+弹性密封闸阀	tan xing mi feng zha fa	1
+弹性弯曲	tan xing wan qu	1
+弹性损失	tan xing sun shi	1
+弹性接合设备	tan xing jie he she bei	1
+弹性支承垫	tan xing zhi cheng dian	1
+弹性支承梁	tan xing zhi cheng liang	1
+弹性支承缘	tan xing zhi cheng yuan	1
+弹性收缩	tan xing shou suo	1
+弹性方程序	tan xing fang cheng xu	1
+弹性沉陷	tan xing chen xian	1
+弹性破裂	tan xing po lie	1
+弹性线法	tan xing xian fa	1
+弹性缩短	tan xing suo duan	1
+弹性膜屋顶铺面	tan xing mo wu ding pu mian	1
+弹性载重	tan xing zai zhong	1
+弹簧道钉	tan huang dao ding	1
+弹药驳船	dan yao bo chuan	1
+强制加入工会之劳工	qiang zhi jia ru gong hui zhi lao gong	1
+强化纤维杆	qiang hua xian wei gan	1
+强化纤维水泥板	qiang hua xian wei shui ni ban	1
+归档计划	gui dang ji hua	1
+形心空间	xing xin kong jian	1
+形心轴	xing xin zhou	1
+形心面	xing xin mian	1
+彩色感光乳剂	cai se gan guang ru ji	1
+彩色注记	cai se zhu ji	1
+往复应力	wang fu ying li	1
+往复应力振幅	wang fu ying li zhen fu	1
+往复载重	wang fu zai zhong	1
+征收权	zheng shou quan	1
+径断面木材	jing duan mian mu cai	1
+径面木纹	jing mian mu wen	1
+待完成金额估算	dai wan cheng jin e gu suan	1
+循环外部参考	xun huan wai bu can kao	1
+微分纠正	wei fen jiu zheng	1
+微缩底片电脑输出	wei suo di pian dian nao shu chu	1
+快捷施工	kuai jie shi gong	1
+快速公车	kuai su gong che	1
+快速硬化型树脂	kuai su ying hua xing shu zhi	1
+快速缩放模式	kuai su suo fang mo shi	1
+快速运输服务	kuai su yun shu fu wu	1
+急性暴露	ji xing bao lu	1
+急性辐射伤害	ji xing fu she shang hai	1
+急性辐射症候群	ji xing fu she zheng hou qun	1
+急毒性	ji du xing	1
+急流海峡	ji liu hai xia	1
+性状分歧	xing zhuang fen qi	1
+性状置换	xing zhuang zhi huan	1
+性状趋同	xing zhuang qu tong	1
+性能系数	xing neng xi shu	1
+总量管制与排放交易	zong liang guan zhi yu pai fang jiao yi	1
+悬出构件	xuan chu gou jian	1
+悬吊音效板	xuan diao yin xiao ban	1
+悬垂作用	xuan chui zuo yong	1
+悬臂墙	xuan bi qiang	1
+悬臂大梁	xuan bi da liang	1
+悬臂工法	xuan bi gong fa	1
+悬臂平衡工法	xuan bi ping heng gong fa	1
+悬臂式桥台	xuan bi shi qiao tai	1
+悬臂式桥墩	xuan bi shi qiao dun	1
+悬臂挡土墙	xuan bi dang tu qiang	1
+悬臂断面减缩端	xuan bi duan mian jian suo duan	1
+悬臂梁桥	xuan bi liang qiao	1
+悬链线拱	xuan lian xian gong	1
+情事变更	qing shi bian geng	1
+惯性矩椭圆	guan xing ju tuo yuan	1
+惯用标准	guan yong biao zhun	1
+惯用笛卡尔座标	guan yong di ka er zuo biao	1
+惯用色	guan yong se	1
+惰力运行	duo li yun xing	1
+成型填缝材	cheng xing tian feng cai	1
+成本估算指引	cheng ben gu suan zhi yin	1
+成本估算验证流程	cheng ben gu suan yan zheng liu cheng	1
+成本利益	cheng ben li yi	1
+成本加公费契约	cheng ben jia gong fei qi yue	1
+成本加固定公费契约	cheng ben jia gu ding gong fei qi yue	1
+成本加固定百分比契约	cheng ben jia gu ding bai fen bi qi yue	1
+成本加奖励公费契约	cheng ben jia jiang li gong fei qi yue	1
+成本加百分比契约	cheng ben jia bai fen bi qi yue	1
+成本加酬契约	cheng ben jia chou qi yue	1
+成本变异	cheng ben bian yi	1
+成本基线	cheng ben ji xian	1
+成本归垫契约	cheng ben gui dian qi yue	1
+成本拆解	cheng ben chai jie	1
+成本效果	cheng ben xiao guo	1
+成本效益策略	cheng ben xiao yi ce lve	1
+成本更新	cheng ben geng xin	1
+成本码	cheng ben ma	1
+成本科目	cheng ben ke mu	1
+成本管理计划	cheng ben guan li ji hua	1
+成本结构分析	cheng ben jie gou fen xi	1
+成本绩效指数	cheng ben ji xiao zhi shu	1
+成本规划	cheng ben gui hua	1
+成本负载进度表	cheng ben fu zai jin du biao	1
+成本负载配置	cheng ben fu zai pei zhi	1
+成本顾问	cheng ben gu wen	1
+成本风险评估	cheng ben feng xian ping gu	1
+成束强度	cheng shu qiang du	1
+成束钢腱	cheng shu gang jian	1
+成果规定	cheng guo gui ding	1
+成果规范	cheng guo gui fan	1
+战马车竞赛场	zhan ma che jing sai chang	1
+截取平面	jie qu ping mian	1
+截取河川	jie qu he chuan	1
+截取边界	jie qu bian jie	1
+截弯比	jie wan bi	1
+截标日期	jie biao ri qi	1
+截标时间	jie biao shi jian	1
+截水墙	jie shui qiang	1
+截水板	jie shui ban	1
+截角钢棒	jie jiao gang bang	1
+戴克里先窗	dai ke li xian chuang	1
+户外指针	hu wai zhi zhen	1
+扇形排水系统	shan xing pai shui xi tong	1
+扇形系统	shan xing xi tong	1
+扇形锚碇	shan xing mao ding	1
+手控联动闭塞制	shou kong lian dong bi se zhi	1
+打击桩	da ji zhuang	1
+打底层	da di ceng	1
+打桩帽	da zhuang mao	1
+打桩砧	da zhuang zhen	1
+打桩记录	da zhuang ji lu	1
+扩充不确定度	kuo chong bu que ding du	1
+扩头基础桥墩	kuo tou ji chu qiao dun	1
+扩座基础桥墩	kuo zuo ji chu qiao dun	1
+扩张型金属加强网	kuo zhang xing jin shu jia qiang wang	1
+扩张型金属网	kuo zhang xing jin shu wang	1
+扩散反应法	kuo san fan ying fa	1
+扩散度	kuo san du	1
+扩散式火焰燃烧	kuo san shi huo yan ran shao	1
+扩散空气	kuo san kong qi	1
+扩散结合	kuo san jie he	1
+扩散车流	kuo san che liu	1
+扩散转印	kuo san zhuan yin	1
+扭转沉陷	niu zhuan chen xian	1
+扰乱程度	rao luan cheng du	1
+扰动位	rao dong wei	1
+扰动土	rao dong tu	1
+扰动样本	rao dong yang ben	1
+扶壁式挡土墙	fu bi shi dang tu qiang	1
+扶壁式桥台	fu bi shi qiao tai	1
+批判实验主义	pi pan shi yan zhu yi	1
+批判性建筑	pi pan xing jian zhu	1
+批判折衷主义	pi pan zhe zhong zhu yi	1
+批式培养	pi shi pei yang	1
+批量作业	pi liang zuo ye	1
+批量出图	pi liang chu tu	1
+批量反应器	pi liang fan ying qi	1
+批量进料焚化炉	pi liang jin liao fen hua lu	1
+承包商主要人员名册	cheng bao shang zhu yao ren yuan ming ce	1
+承包商初步计划	cheng bao shang chu bu ji hua	1
+承包商机具设备表	cheng bao shang ji ju she bei biao	1
+承包商资格声明	cheng bao shang zi ge sheng ming	1
+承包商选择权	cheng bao shang xuan ze quan	1
+承包商风险保险	cheng bao shang feng xian bao xian	1
+承压加劲材	cheng ya jia jin cai	1
+承压应力	cheng ya ying li	1
+承压强度	cheng ya qiang du	1
+承压板	cheng ya ban	1
+承压面	cheng ya mian	1
+承压面积	cheng ya mian ji	1
+承板系统	cheng ban xi tong	1
+承载值	cheng zai zhi	1
+承载力容量系数	cheng zai li rong liang xi shu	1
+承载力破坏	cheng zai li po huai	1
+承载强度	cheng zai qiang du	1
+承载比试验	cheng zai bi shi yan	1
+承重墙系统	cheng zhong qiang xi tong	1
+投标企划书	tou biao qi hua shu	1
+投标伦理	tou biao lun li	1
+投标准确度	tou biao zhun que du	1
+投标厂商	tou biao chang shang	1
+投标文档	tou biao wen dang	1
+投标氛围	tou biao fen wei	1
+投标环境	tou biao huan jing	1
+投标策略	tou biao ce lve	1
+投标能量	tou biao neng liang	1
+投标范围	tou biao fan wei	1
+投标补充文档	tou biao bu chong wen dang	1
+投标规定	tou biao gui ding	1
+抗倾倒安全因数	kang qing dao an quan yin shu	1
+抗催化剂	kang cui hua ji	1
+抗冲蚀剂	kang chong shi ji	1
+抗凝集	kang ning ji	1
+抗化学变化涂饰	kang hua xue bian hua tu shi	1
+抗压安全因数	kang ya an quan yin shu	1
+抗压构材	kang ya gou cai	1
+抗压翼板	kang ya yi ban	1
+抗压翼缘	kang ya yi yuan	1
+抗压钢筋	kang ya gang jin	1
+抗反磁性	kang fan ci xing	1
+抗弯挫屈强度	kang wan cuo qu qiang du	1
+抗振剂	kang zhen ji	1
+抗灾社区	kang zai she qu	1
+抗生作用	kang sheng zuo yong	1
+抗磨耗力	kang mo hao li	1
+折回复读光标	zhe hui fu du guang biao	1
+折点加氯处理	zhe dian jia lv chu li	1
+护舷弹簧盒	hu xian tan huang he	1
+押标金	ya biao jin	1
+抽泥泵	chou ni beng	1
+抽象资源	chou xiang zi yuan	1
+抽风设备	chou feng she bei	1
+拉力修正	la li xiu zheng	1
+拉式闸门	la shi zha men	1
+拉杆牵引力	la gan qian yin li	1
+拉破强度	la po qiang du	1
+拉线板	la xian ban	1
+拌和成分重量	ban huo cheng fen zhong liang	1
+拌和水	ban huo shui	1
+拌和计量	ban huo ji liang	1
+拌和过程	ban huo guo cheng	1
+拖式括土机	tuo shi kuo tu ji	1
+拖式铲机	tuo shi chan ji	1
+拖杆拉力	tuo gan la li	1
+拖索挖机	tuo suo wa ji	1
+拘限含水层	ju xian han shui ceng	1
+拘限地下水	ju xian di xia shui	1
+招标文档完成阶段	zhao biao wen dang wan cheng jie duan	1
+拟人装饰主义	ni ren zhuang shi zhu yi	1
+拟制变更	ni zhi bian geng	1
+拟制赶工	ni zhi gan gong	1
+拟制通知	ni zhi tong zhi	1
+拟古主义	ni gu zhu yi	1
+拥塞调查	yong se diao cha	1
+择要主义	ze yao zhu yi	1
+拱作用	gong zuo yong	1
+拱形体	gong xing ti	1
+拱形重力坝	gong xing zhong li ba	1
+拱结构	gong jie gou	1
+持续性噪音	chi xu xing zao yin	1
+指令式闭塞制	zhi ling shi bi se zhi	1
+指向线	zhi xiang xian	1
+指定航路	zhi ding hang lu	1
+指引设施	zhi yin she shi	1
+指数拟合	zhi shu ni he	1
+指数生长	zhi shu sheng zhang	1
+指数衰减	zhi shu shuai jian	1
+按站分类	an zhan fen lei	1
+按钮功能表	an niu gong neng biao	1
+挑水坝	tiao shui ba	1
+挖泥起重机	wa ni qi zhong ji	1
+挠度传感器	nao du chuan gan qi	1
+挡土壁	dang tu bi	1
+挡土壁码头	dang tu bi ma tou	1
+挡土柱工法	dang tu zhu gong fa	1
+挡板曝气机	dang ban pu qi ji	1
+挤型形状	ji xing xing zhuang	1
+挤型断面	ji xing duan mian	1
+挫曲系数	cuo qu xi shu	1
+挫曲载重	cuo qu zai zhong	1
+振幅透射率	zhen fu tou she lv	1
+损害潜势	sun hai qian shi	1
+损害调查	sun hai diao cha	1
+损害阈值	sun hai yu zhi	1
+换票证	huan piao zheng	1
+换色定闪灯光	huan se ding shan deng guang	1
+换色灯光	huan se deng guang	1
+换色群定闪灯光	huan se qun ding shan deng guang	1
+换色群闪灯光	huan se qun shan deng guang	1
+换色闪灯光	huan se shan deng guang	1
+捣实因数	dao shi yin shu	1
+授权工作	shou quan gong zuo	1
+授权申请码	shou quan shen qing ma	1
+排放抵换	pai fang di huan	1
+排放税	pai fang shui	1
+排放补贴	pai fang bu tie	1
+排放许可证	pai fang xu ke zheng	1
+排水剪力试验	pai shui jian li shi yan	1
+排水区域	pai shui qu yu	1
+排水型态	pai shui xing tai	1
+排水平衡	pai shui ping heng	1
+排水性铺面	pai shui xing pu mian	1
+排水抽水站	pai shui chou shui zhan	1
+排水栓	pai shui shuan	1
+排水状态	pai shui zhuang tai	1
+排水试验	pai shui shi yan	1
+排水路	pai shui lu	1
+排水隧道	pai shui sui dao	1
+排烟闸门	pai yan zha men	1
+掘沟机	jue gou ji	1
+探测井	tan ce jing	1
+探索船	tan suo chuan	1
+接受函	jie shou han	1
+接合件	jie he jian	1
+接合块	jie he kuai	1
+接合藻类	jie he zao lei	1
+接地漏电断路器	jie di lou dian duan lu qi	1
+接坪滑行道	jie ping hua xing dao	1
+接点支块	jie dian zhi kuai	1
+接点设备	jie dian she bei	1
+接缝嵌条	jie feng qian tiao	1
+接缝边缘裂缝	jie feng bian yuan lie feng	1
+接缝高差	jie feng gao cha	1
+接触半色调网版	jie chu ban se diao wang ban	1
+接触变质作用	jie chu bian zhi zuo yong	1
+接触吸附	jie chu xi fu	1
+接触床	jie chu chuang	1
+接触性杀虫剂	jie chu xing sha chong ji	1
+接触成型	jie chu cheng xing	1
+接触搭接	jie chu da jie	1
+接触晒印	jie chu shai yin	1
+接触曝气	jie chu pu qi	1
+接触期间	jie chu qi jian	1
+接触槽	jie chu cao	1
+接触模制	jie chu mo zhi	1
+接触沉陷	jie chu chen xian	1
+接触滤池	jie chu lv chi	1
+接触稳定法	jie chu wen ding fa	1
+接触粗滤池	jie chu cu lv chi	1
+接触面灌浆	jie chu mian guan jiang	1
+接触黏着剂	jie chu nian zhuo ji	1
+接驳公车	jie bo gong che	1
+接驳运具	jie bo yun ju	1
+接驳道路	jie bo dao lu	1
+控制图像镶嵌	kong zhi tu xiang xiang qian	1
+控制性低强度材料	kong zhi xing di qiang du cai liao	1
+控制槽	kong zhi cao	1
+控制流段	kong zhi liu duan	1
+控制点测量	kong zhi dian ce liang	1
+控制点点之记	kong zhi dian dian zhi ji	1
+控制用电缆	kong zhi yong dian lan	1
+控制科目	kong zhi ke mu	1
+控制索	kong zhi suo	1
+控制缝	kong zhi feng	1
+控制缝灌浆	kong zhi feng guan jiang	1
+控制试验	kong zhi shi yan	1
+控气式焚化炉	kong qi shi fen hua lu	1
+推进倾斜式工法	tui jin qing xie shi gong fa	1
+推进倾斜式灌浆	tui jin qing xie shi guan jiang	1
+推进式架设	tui jin shi jia she	1
+掺料沥青	chan liao li qing	1
+描述对象	miao shu dui xiang	1
+描述性调查	miao shu xing diao cha	1
+提早完工	ti zao wan gong	1
+握裹劈裂	wo guo pi lie	1
+握裹力解除	wo guo li jie chu	1
+握裹后拉预力	wo guo hou la yu li	1
+握裹应力	wo guo ying li	1
+握裹强度	wo guo qiang du	1
+握裹构件	wo guo gou jian	1
+握裹构材	wo guo gou cai	1
+握裹裂纹	wo guo lie wen	1
+握裹裂缝	wo guo lie feng	1
+握裹钢筋	wo guo gang jin	1
+握裹钢绞线	wo guo gang jiao xian	1
+握裹钢腱	wo guo gang jian	1
+握裹长度	wo guo chang du	1
+握裹面积	wo guo mian ji	1
+握裹预力钢筋	wo guo yu li gang jin	1
+搅拌速率	jiao ban su lv	1
+摄影几率定	she ying ji lv ding	1
+摄影机机身	she ying ji ji shen	1
+摄影机片匣	she ying ji pian xia	1
+摄影机镜筒	she ying ji jing tong	1
+摄影轴	she ying zhou	1
+摄影轴向	she ying zhou xiang	1
+摆动中心	bai dong zhong xin	1
+摆动轴	bai dong zhou	1
+撞击保护	zhuang ji bao hu	1
+撤回标价	che hui biao jia	1
+支出授权	zhi chu shou quan	1
+支出申请	zhi chu shen qing	1
+支承压应力	zhi cheng ya ying li	1
+支承垫	zhi cheng dian	1
+支承垫形状系数	zhi cheng dian xing zhuang xi shu	1
+支承接头	zhi cheng jie tou	1
+支承材	zhi cheng cai	1
+支承钣	zhi cheng ban	1
+支拱木	zhi gong mu	1
+支撑式围堰	zhi cheng shi wei yan	1
+支架式架设	zhi jia shi jia she	1
+支柱式桥墩	zhi zhu shi qiao dun	1
+支石墓	zhi shi mu	1
+支线连接线	zhi xian lian jie xian	1
+支航道	zhi hang dao	1
+支距法面积计算	zhi ju fa mian ji ji suan	1
+收敛摄影	shou lian she ying	1
+收缩堰	shou suo yan	1
+收缩缝	shou suo feng	1
+收缩缝灌浆	shou suo feng guan jiang	1
+收费区段	shou fei qu duan	1
+收集干管	shou ji gan guan	1
+收集路线	shou ji lu xian	1
+收集频率	shou ji pin lv	1
+改道运输	gai dao yun shu	1
+放射核种累积排放量	fang she he zhong lei ji pai fang liang	1
+放射菌	fang she jun	1
+放流口	fang liu kou	1
+放流水	fang liu shui	1
+放流水水质	fang liu shui shui zhi	1
+放流污水	fang liu wu shui	1
+放流许可证	fang liu xu ke zheng	1
+放电劣化	fang dian lie hua	1
+放领地	fang ling di	1
+政府作为	zheng fu zuo wei	1
+故障列车	gu zhang lie che	1
+故障安全设计	gu zhang an quan she ji	1
+救护艇	jiu hu ting	1
+教堂艺术品	jiao tang yi shu pin	1
+散布指数	san bu zhi shu	1
+散气式曝气	san qi shi pu qi	1
+散气式曝气器	san qi shi pu qi qi	1
+散气板	san qi ban	1
+散气设备	san qi she bei	1
+散胶色料	san jiao se liao	1
+散舱货码头	san cang huo ma tou	1
+散装仓库	san zhuang cang ku	1
+散装码头	san zhuang ma tou	1
+散装货物港	san zhuang huo wu gang	1
+散装货运	san zhuang huo yun	1
+数值制图学	shu zhi zhi tu xue	1
+数值原图	shu zhi yuan tu	1
+数值图像处理系统	shu zhi tu xiang chu li xi tong	1
+数值地形模型	shu zhi di xing mo xing	1
+数值地形模型产制	shu zhi di xing mo xing chan zhi	1
+数值摄影测量	shu zhi she ying ce liang	1
+数值摄影测量工作站	shu zhi she ying ce liang gong zuo zhan	1
+数值文件	shu zhi wen jian	1
+数值正射图像	shu zhi zheng she tu xiang	1
+数值滤波器	shu zhi lv bo qi	1
+数值表面模型	shu zhi biao mian mo xing	1
+数值表面模型产制	shu zhi biao mian mo xing chan zhi	1
+数值覆盖面模型	shu zhi fu gai mian mo xing	1
+数值覆盖面模型产制	shu zhi fu gai mian mo xing chan zhi	1
+数值高程模型产制	shu zhi gao cheng mo xing chan zhi	1
+数字保存设备匣	shu zi bao cun she bei xia	1
+数字分身	shu zi fen shen	1
+数字分身城市	shu zi fen shen cheng shi	1
+数字制图学	shu zi zhi tu xue	1
+数字半色调	shu zi ban se diao	1
+数字原图	shu zi yuan tu	1
+数字图像处理系统	shu zi tu xiang chu li xi tong	1
+数字地图数据	shu zi di tu shu ju	1
+数字工作计划	shu zi gong zuo ji hua	1
+数字摄影测量	shu zi she ying ce liang	1
+数字摄影测量工作站	shu zi she ying ce liang gong zuo zhan	1
+数字数据库	shu zi shu ju ku	1
+数字正射图像	shu zi zheng she tu xiang	1
+数字相机机背	shu zi xiang ji ji bei	1
+数字线程	shu zi xian cheng	1
+数字绘图板	shu zi hui tu ban	1
+数字编纂底稿	shu zi bian zuan di gao	1
+数字网屏色调	shu zi wang ping se diao	1
+数据丰富度	shu ju feng fu du	1
+数据保存器	shu ju bao cun qi	1
+数据典	shu ju dian	1
+数据可取得性	shu ju ke qu de xing	1
+数据品质报告	shu ju pin zhi bao gao	1
+数据品质目标	shu ju pin zhi mu biao	1
+数据型态	shu ju xing tai	1
+数据库管理功能	shu ju ku guan li gong neng	1
+数据库管理者	shu ju ku guan li zhe	1
+数据收集器	shu ju shou ji qi	1
+数据环境分析	shu ju huan jing fen xi	1
+数据登录功能	shu ju deng lu gong neng	1
+数据管理员	shu ju guan li yuan	1
+数据编辑功能	shu ju bian ji gong neng	1
+数据网络交换处理设备	shu ju wang luo jiao huan chu li she bei	1
+数据验证功能	shu ju yan zheng gong neng	1
+数量价目表	shu liang jia mu biao	1
+数量清单	shu liang qing dan	1
+整备能力评估	zheng bei neng li ping gu	1
+整平层	zheng ping ceng	1
+文件格式登录	wen jian ge shi deng lu	1
+文教分区	wen jiao fen qu	1
+文档交换格式	wen dang jiao huan ge shi	1
+文档整理	wen dang zheng li	1
+文档计划	wen dang ji hua	1
+斗式装料机	dou shi zhuang liao ji	1
+斜交格子板	xie jiao ge zi ban	1
+斜交街道	xie jiao jie dao	1
+斜切对象	xie qie dui xiang	1
+斜压力	xie ya li	1
+斜向开裂	xie xiang kai lie	1
+斜向张力	xie xiang zhang li	1
+斜向支撑	xie xiang zhi cheng	1
+斜向裂缝	xie xiang lie feng	1
+斜向钢筋	xie xiang gang jin	1
+斜垫圈	xie dian quan	1
+斜张开裂	xie zhang kai lie	1
+斜张裂缝	xie zhang lie feng	1
+斜拉力	xie la li	1
+斜拉应力	xie la ying li	1
+斜接头	xie jie tou	1
+斜撑板	xie cheng ban	1
+斜撑构材	xie cheng gou cai	1
+斜流水涡轮	xie liu shui wo lun	1
+斜角停车	xie jiao ting che	1
+斩石子	zhan shi zi	1
+断层水	duan ceng shui	1
+断层阻塞泉	duan ceng zu se quan	1
+断背曲线	duan bei qu xian	1
+断裂因数	duan lie yin shu	1
+断裂延伸	duan lie yan shen	1
+断面形状系数	duan mian xing zhuang xi shu	1
+断面有效深度	duan mian you xiao shen du	1
+新建筑师协会	xin jian zhu shi xie hui	1
+新拌混凝土成分分析法	xin ban hun ning tu cheng fen fen xi fa	1
+新拌混凝土表层隆起	xin ban hun ning tu biao ceng long qi	1
+方位等距投影	fang wei deng ju tou ying	1
+方位角化算	fang wei jiao hua suan	1
+方位角归算	fang wei jiao gui suan	1
+方位角方向分辨率	fang wei jiao fang xiang fen bian lv	1
+方位角观测方程序	fang wei jiao guan ce fang cheng xu	1
+方向分布	fang xiang fen bu	1
+方向别运转	fang xiang bie yun zhuan	1
+方向变形	fang xiang bian xing	1
+方向指示器	fang xiang zhi shi qi	1
+方向指示标志	fang xiang zhi shi biao zhi	1
+方向树	fang xiang shu	1
+方向测量	fang xiang ce liang	1
+方向浮标	fang xiang fu biao	1
+方向组法	fang xiang zu fa	1
+方向经纬仪	fang xiang jing wei yi	1
+方块立体透视图	fang kuai li ti tou shi tu	1
+方块试体强度	fang kuai shi ti qiang du	1
+方桶拌和机	fang tong ban huo ji	1
+施工临时设施	shi gong lin shi she shi	1
+施工代理人	shi gong dai li ren	1
+施工信息交换	shi gong xin xi jiao huan	1
+施工协调	shi gong xie tiao	1
+施工变更指令	shi gong bian geng zhi ling	1
+施工围篱	shi gong wei li	1
+施工图表	shi gong tu biao	1
+施工图说	shi gong tu shuo	1
+施工契约文档	shi gong qi yue wen dang	1
+施工安全卫生管理	shi gong an quan wei sheng guan li	1
+施工摄录像纪录	shi gong she lu xiang ji lu	1
+施工支持项目	shi gong zhi chi xiang mu	1
+施工文档	shi gong wen dang	1
+施工文档准备阶段	shi gong wen dang zhun bei jie duan	1
+施工文档审查	shi gong wen dang shen cha	1
+施工日志及纪录	shi gong ri zhi ji ji lu	1
+施工日报	shi gong ri bao	1
+施工标志	shi gong biao zhi	1
+施工标的	shi gong biao di	1
+施工检查人员	shi gong jian cha ren yuan	1
+施工水污染防治	shi gong shui wu ran fang zhi	1
+施工流程生命周期	shi gong liu cheng sheng ming zhou qi	1
+施工监督者	shi gong jian du zhe	1
+施工系统	shi gong xi tong	1
+施工缝清理	shi gong feng qing li	1
+施工规划者	shi gong gui hua zhe	1
+施工警告标示	shi gong jing gao biao shi	1
+施工设施	shi gong she shi	1
+施工设计与管理协调者	shi gong she ji yu guan li xie tiao zhe	1
+施工说明书	shi gong shuo ming shu	1
+施工载重	shi gong zai zhong	1
+施工辅助	shi gong fu zhu	1
+施工辅助资源	shi gong fu zhu zi yuan	1
+施工过程记录	shi gong guo cheng ji lu	1
+施工进度表	shi gong jin du biao	1
+施工错误	shi gong cuo wu	1
+施工面	shi gong mian	1
+旁越滑行道	pang yue hua xing dao	1
+旁通水表	pang tong shui biao	1
+旁通水阀	pang tong shui fa	1
+旁通表	pang tong biao	1
+旋杯式流速仪	xuan bei shi liu su yi	1
+无人飞行载具	wu ren fei xing zai ju	1
+无意识知觉	wu yi shi zhi jue	1
+无意识阅读	wu yi shi yue du	1
+无框玻璃出入口	wu kuang bo li chu ru kou	1
+无框玻璃橱窗	wu kuang bo li chu chuang	1
+无生命因子	wu sheng ming yin zi	1
+无维度单位图	wu wei du dan wei tu	1
+无维度变量	wu wei du bian liang	1
+无道碴轨道	wu dao cha gui dao	1
+无道碴道床	wu dao cha dao chuang	1
+无道碴道床钢轨扣件	wu dao cha dao chuang gang gui kou jian	1
+无限发展论者	wu xian fa zhan lun zhe	1
+无障碍设备	wu zhang ai she bei	1
+既有零星构造物拆除	ji you ling xing gou zao wu chai chu	1
+日交通量型态	ri jiao tong liang xing tai	1
+日变幅	ri bian fu	1
+日夜均权音量	ri ye jun quan yin liang	1
+日平均用水量	ri ping jun yong shui liang	1
+日晒砖	ri shai zhuan	1
+日最大用水量	ri zui da yong shui liang	1
+日照采光	ri zhao cai guang	1
+日生活圈	ri sheng huo quan	1
+日覆土	ri fu tu	1
+日间人口	ri jian ren kou	1
+时效取得	shi xiao qu de	1
+明挖覆盖法	ming wa fu gai fa	1
+明挖覆盖隧道	ming wa fu gai sui dao	1
+明挖覆盖隧道工法	ming wa fu gai sui dao gong fa	1
+明显最低标者	ming xian zui di biao zhe	1
+明暗对照法	ming an dui zhao fa	1
+明矾污泥	ming fan wu ni	1
+明视范围	ming shi fan wei	1
+明视距	ming shi ju	1
+易潮解物质	yi chao jie wu zhi	1
+春分大潮	chun fen da chao	1
+暗视野照明	an shi ye zhao ming	1
+暴露种类	bao lu zhong lei	1
+暴露等级	bao lu deng ji	1
+暴露类别	bao lu lei bie	1
+暴露级别	bao lu ji bie	1
+曝气塘	pu qi tang	1
+曝气接触床	pu qi jie chu chuang	1
+曝气时间	pu qi shi jian	1
+曝气氧化塘	pu qi yang hua tang	1
+曝露时间	pu lu shi jian	1
+曝露粒料	pu lu li liao	1
+曝露锚地	pu lu mao di	1
+曲形重力坝	qu xing zhong li ba	1
+曲柄鱼尾板	qu bing yu wei ban	1
+曲率摩擦	qu lv mo ca	1
+曲率摩擦系数	qu lv mo ca xi shu	1
+曲率改正	qu lv gai zheng	1
+曲线中心角	qu xian zhong xin jiao	1
+曲线方格法	qu xian fang ge fa	1
+曲线标识	qu xian biao shi	1
+曲线测设	qu xian ce she	1
+曲线终点	qu xian zhong dian	1
+曲线绞索	qu xian jiao suo	1
+曲线起点	qu xian qi dian	1
+曲线道岔	qu xian dao cha	1
+曲线钢腱	qu xian gang jian	1
+曳力公式	ye li gong shi	1
+替代分析	ti dai fen xi	1
+替代工法	ti dai gong fa	1
+替代性争议解决机制	ti dai xing zheng yi jie jue ji zhi	1
+替代方案分析	ti dai fang an fen xi	1
+替代用水	ti dai yong shui	1
+替代纤维	ti dai xian wei	1
+替代资源	ti dai zi yuan	1
+最佳作法	zui jia zuo fa	1
+最佳可用技术	zui jia ke yong ji shu	1
+最佳可用控制技术	zui jia ke yong kong zhi ji shu	1
+最佳实用控制技术	zui jia shi yong kong zhi ji shu	1
+最佳管理作业	zui jia guan li zuo ye	1
+最外受压纤维	zui wai shou ya xian wei	1
+最外受拉钢材	zui wai shou la gang cai	1
+最外受拉钢筋	zui wai shou la gang jin	1
+最大拉应变	zui da la ying bian	1
+最大浓度基准	zui da nong du ji zhun	1
+最早完成日期	zui zao wan cheng ri qi	1
+最早开始日期	zui zao kai shi ri qi	1
+最有利标采购	zui you li biao cai gou	1
+有序分散点递色法	you xu fen san dian di se fa	1
+有控制像片镶嵌图	you kong zhi xiang pian xiang qian tu	1
+有效余氯	you xiao yu lv	1
+有效吸收	you xiao xi shou	1
+有效土压力	you xiao tu ya li	1
+有效埋置深度	you xiao mai zhi shen du	1
+有效声压	you xiao sheng ya	1
+有效尺寸	you xiao chi cun	1
+有效应力参数	you xiao ying li can shu	1
+有效惯性矩	you xiao guan xing ju	1
+有效断面积	you xiao duan mian ji	1
+有效氧	you xiao yang	1
+有效测定日数	you xiao ce ding ri shu	1
+有效深度	you xiao shen du	1
+有效渗透性	you xiao shen tou xing	1
+有效温度指数	you xiao wen du zhi shu	1
+有效版宽	you xiao ban kuan	1
+有效的太阳热能吸收	you xiao de tai yang re neng xi shou	1
+有效的太阳辐射	you xiao de tai yang fu she	1
+有效监测站	you xiao jian ce zhan	1
+有效稀释	you xiao xi shi	1
+有效翼宽	you xiao yi kuan	1
+有效覆土压力	you xiao fu tu ya li	1
+有效跑道纵坡度	you xiao pao dao zong po du	1
+有效跨度	you xiao kua du	1
+有效长度系数	you xiao chang du xi shu	1
+有效降落区域	you xiao jiang luo qu yu	1
+有效雪融	you xiao xue rong	1
+有效预力	you xiao yu li	1
+有条件投标	you tiao jian tou biao	1
+有线传讯及接收设备	you xian chuan xun ji jie shou she bei	1
+期望线	qi wang xian	1
+木作工作	mu zuo gong zuo	1
+木作工程	mu zuo gong cheng	1
+木工曲尺	mu gong qu chi	1
+木材年轮密度分级	mu cai nian lun mi du fen ji	1
+木材死节	mu cai si jie	1
+木板挡墙	mu ban dang qiang	1
+木横撑	mu heng cheng	1
+木质磺酸钙	mu zhi huang suan gai	1
+未筛碎石粒料	wei shai sui shi li liao	1
+末轨式月台	mo gui shi yue tai	1
+本构关系	ben gou guan xi	1
+本构方程序	ben gou fang cheng xu	1
+本质矩阵	ben zhi ju zhen	1
+机具保险	ji ju bao xian	1
+机具单位成本	ji ju dan wei cheng ben	1
+机具成本	ji ju cheng ben	1
+机回线	ji hui xian	1
+机场信标灯	ji chang xin biao deng	1
+机场参考点	ji chang can kao dian	1
+机场地面搜索设备	ji chang di mian sou suo she bei	1
+机场搜索雷达	ji chang sou suo lei da	1
+机场管制业务	ji chang guan zhi ye wu	1
+机场管制塔台	ji chang guan zhi ta tai	1
+机场铺面	ji chang pu mian	1
+机械作业指挥员	ji xie zuo ye zhi hui yuan	1
+机械噪音控制	ji xie zao yin kong zhi	1
+机械建筑	ji xie jian zhu	1
+机械振动控制	ji xie zhen dong kong zhi	1
+机电系统测试	ji dian xi tong ce shi	1
+机能分散化	ji neng fen san hua	1
+机车故障	ji che gu zhang	1
+杀生物剂	sha sheng wu ji	1
+杀草丹	sha cao dan	1
+杀草全	sha cao quan	1
+杀藻剂	sha zao ji	1
+杀藻铵	sha zao an	1
+杀虫丹	sha chong dan	1
+权责机构	quan ze ji gou	1
+材料总表	cai liao zong biao	1
+杜夫棱镜	du fu leng jing	1
+束制梁	shu zhi liang	1
+束制结构	shu zhi jie gou	1
+束制运动	shu zhi yun dong	1
+束筒结构	shu tong jie gou	1
+束管结构	shu guan jie gou	1
+束缚水	shu fu shui	1
+条件变更	tiao jian bian geng	1
+条件平差	tiao jian ping cha	1
+条件平差法	tiao jian ping cha fa	1
+板组装	ban zu zhuang	1
+板英尺	ban ying chi	1
+板配件	ban pei jian	1
+极大熵模型	ji da shang mo xing	1
+极大熵模式	ji da shang mo shi	1
+极限吃水	ji xian chi shui	1
+构想计划	gou xiang ji hua	1
+构成主义古典派	gou cheng zhu yi gu dian pai	1
+构造用胶合剂	gou zao yong jiao he ji	1
+构造用黏着剂	gou zao yong nian zhuo ji	1
+析出液	xi chu ye	1
+枯水季	ku shui ji	1
+架桥作用	jia qiao zuo yong	1
+架桥反应	jia qiao fan ying	1
+架空缆车	jia kong lan che	1
+架设图	jia she tu	1
+染色渗透检查法	ran se shen tou jian cha fa	1
+查核表	cha he biao	1
+查证监测井	cha zheng jian ce jing	1
+柱之有效长度系数图	zhu zhi you xiao chang du xi shu tu	1
+柱侧面	zhu ce mian	1
+柱列带	zhu lie dai	1
+柱剪力	zhu jian li	1
+柱喻法	zhu yu fa	1
+柱基脚	zhu ji jiao	1
+柱头版	zhu tou ban	1
+柱接头	zhu jie tou	1
+柱有效长度	zhu you xiao chang du	1
+柴油加油设施	chai you jia you she shi	1
+柴油动力锤	chai you dong li chui	1
+柴油引擎发电机	chai you yin qing fa dian ji	1
+柴油打桩机	chai you da zhuang ji	1
+柴油桩锤	chai you zhuang chui	1
+柴油电动铲土机	chai you dian dong chan tu ji	1
+柴油起重机	chai you qi zhong ji	1
+柴油铲土机	chai you chan tu ji	1
+柴液式机车	chai ye shi ji che	1
+栅栏式切碎器	zha lan shi qie sui qi	1
+栅栏线	zha lan xian	1
+标书投递	biao shu tou di	1
+标价一览表	biao jia yi lan biao	1
+标准作业规范	biao zhun zuo ye gui fan	1
+标志附牌	biao zhi fu pai	1
+标案询价	biao an xun jia	1
+标注变量	biao zhu bian liang	1
+标注定义点	biao zhu ding yi dian	1
+标注尺度	biao zhu chi du	1
+标注属性	biao zhu shu xing	1
+标注样式取代	biao zhu yang shi qu dai	1
+标注样式名	biao zhu yang shi ming	1
+标注格式	biao zhu ge shi	1
+标灯塔	biao deng ta	1
+标竿测试	biao gan ce shi	1
+标线钮	biao xian niu	1
+校准环	jiao zhun huan	1
+样板契约	yang ban qi yue	1
+核准延迟	he zhun yan chi	1
+核可之变更	he ke zhi bian geng	1
+核可之变更请求	he ke zhi bian geng qing qiu	1
+格子梁曲桥	ge zi liang qu qiao	1
+格栅卷门	ge zha juan men	1
+格栅式遮阳设施	ge zha shi zhe yang she shi	1
+格纹钢板	ge wen gang ban	1
+桁梁式系统家具	heng liang shi xi tong jia ju	1
+框式墙	kuang shi qiang	1
+框架式墩柱	kuang jia shi dun zhu	1
+框架式桥墩	kuang jia shi qiao dun	1
+框架式桥墩帽梁	kuang jia shi qiao dun mao liang	1
+框标坐标系	kuang biao zuo biao xi	1
+桌柜式系统家具	zhuo gui shi xi tong jia ju	1
+桥下水道	qiao xia shui dao	1
+桥台节块	qiao tai jie kuai	1
+桥台节块端横膈梁	qiao tai jie kuai duan heng ge liang	1
+桥台节块端横膈版	qiao tai jie kuai duan heng ge ban	1
+桥址规划	qiao zhi gui hua	1
+桥基础	qiao ji chu	1
+桥式吊车	qiao shi diao che	1
+桥式码头	qiao shi ma tou	1
+桥接板	qiao jie ban	1
+桥支承	qiao zhi cheng	1
+桥柱框架	qiao zhu kuang jia	1
+桥梁净宽	qiao liang jing kuan	1
+桥梁引道护栏	qiao liang yin dao hu lan	1
+桥梁引道栏杆	qiao liang yin dao lan gan	1
+桥梁枕木	qiao liang zhen mu	1
+桥梁测试	qiao liang ce shi	1
+桥梁美学	qiao liang mei xue	1
+桥梁钢绞线	qiao liang gang jiao xian	1
+桥梁顶盖	qiao liang ding gai	1
+桥面排水	qiao mian pai shui	1
+桥面版	qiao mian ban	1
+桥面结构	qiao mian jie gou	1
+桩击抗力中心	zhuang ji kang li zhong xin	1
+桶形拌和机	tong xing ban huo ji	1
+桶形拱顶	tong xing gong ding	1
+桶装处置	tong zhuang chu zhi	1
+桶装水泥	tong zhuang shui ni	1
+梁侧面	liang ce mian	1
+梁元素	liang yuan su	1
+梁变位	liang bian wei	1
+梁变位公式	liang bian wei gong shi	1
+梁式圆规	liang shi yuan gui	1
+梁影响线	liang ying xiang xian	1
+梁构件	liang gou jian	1
+梁高跨径比	liang gao kua jing bi	1
+梯式挖泥机	ti shi wa ni ji	1
+检修信道	jian xiu xin dao	1
+检修车棚	jian xiu che peng	1
+检定培养基	jian ding pei yang ji	1
+棉质保湿席	mian zhi bao shi xi	1
+棋盘式街道系统	qi pan shi jie dao xi tong	1
+棋盘式载重	qi pan shi zai zhong	1
+棘齿钣	ji chi ban	1
+棱角修饰	leng jiao xiu shi	1
+棱角粒料	leng jiao li liao	1
+椭圆余摆线波	tuo yuan yu bai xian bo	1
+椭圆弧	tuo yuan hu	1
+椭圆潮流	tuo yuan chao liu	1
+椭球体模式	tuo qiu ti mo shi	1
+椭球曲率半径	tuo qiu qu lv ban jing	1
+椭球高	tuo qiu gao	1
+楼梯止滑条	lou ti zhi hua tiao	1
+概念关联	gai nian guan lian	1
+概念外延	gai nian wai yan	1
+概念构成	gai nian gou cheng	1
+概念设计审查	gai nian she ji shen cha	1
+概念设计摘要	gai nian she ji zhai yao	1
+榫钉变位	sun ding bian wei	1
+榫钉杆	sun ding gan	1
+榫钉润滑油	sun ding run hua you	1
+槽化交叉口	cao hua jiao cha kou	1
+槽化岛	cao hua dao	1
+槽化线	cao hua xian	1
+槽形杆材	cao xing gan cai	1
+模拟柱法	mo ni zhu fa	1
+模拟立体制图仪	mo ni li ti zhi tu yi	1
+模拟立体测图仪	mo ni li ti ce tu yi	1
+模糊函数	mo hu han shu	1
+模糊客体	mo hu ke ti	1
+模铸型干式变压器	mo zhu xing gan shi bian ya qi	1
+模铸式变压器	mo zhu shi bian ya qi	1
+模锻斜度	mu duan xie du	1
+模锻角度	mu duan jiao du	1
+横切巴沙木	heng qie ba sha mu	1
+横向开裂	heng xiang kai lie	1
+横向排水	heng xiang pai shui	1
+横向船台	heng xiang chuan tai	1
+横担木	heng dan mu	1
+横摇幅	heng yao fu	1
+横支材	heng zhi cai	1
+横断面木材	heng duan mian mu cai	1
+横断面水准测量	heng duan mian shui zhun ce liang	1
+横断面测量	heng duan mian ce liang	1
+横断面视图	heng duan mian shi tu	1
+横梁吊装工法	heng liang diao zhuang gong fa	1
+横膈板	heng ge ban	1
+横膈梁	heng ge liang	1
+横连通路	heng lian tong lu	1
+橡胶改质沥青	xiang jiao gai zhi li qing	1
+橡胶黏剂乳液	xiang jiao nian ji ru ye	1
+檐饰线脚	yan shi xian jiao	1
+欧拉载重	ou la zai zhong	1
+止冲挡	zhi chong dang	1
+正准分布函数	zheng zhun fen bu han shu	1
+正常绞股索	zheng chang jiao gu suo	1
+正形性	zheng xing xing	1
+正形映射	zheng xing ying she	1
+正形模式	zheng xing mo shi	1
+正形表示	zheng xing biao shi	1
+正砷酸钙	zheng shen suan gai	1
+正算问题	zheng suan wen ti	1
+正铲堆土机	zheng chan dui tu ji	1
+死伤事故	si shang shi gu	1
+每小时换气次数	mei xiao shi huan qi ci shu	1
+每日尖峰	mei ri jian feng	1
+每日气温波动	mei ri qi wen bo dong	1
+每日热容量	mei ri re rong liang	1
+每日能量波动	mei ri neng liang bo dong	1
+比特平面	bi te ping mian	1
+比特映射图像	bi te ying she tu xiang	1
+比特映射图型	bi te ying she tu xing	1
+比特映射字体	bi te ying she zi ti	1
+比特检核	bi te jian he	1
+毛管水层	mao guan shui ceng	1
+毛细上升高度	mao xi shang sheng gao du	1
+毛细吸引	mao xi xi yin	1
+毛细张力	mao xi zhang li	1
+毛细空间	mao xi kong jian	1
+毛细管柱气相层析法	mao xi guan zhu qi xiang ceng xi fa	1
+毛细虹吸现象	mao xi hong xi xian xiang	1
+气体流体化床	qi ti liu ti hua chuang	1
+气候参数	qi hou can shu	1
+气候周期	qi hou zhou qi	1
+气候年	qi hou nian	1
+气候循环	qi hou xun huan	1
+气候数据分析	qi hou shu ju fen xi	1
+气冷式冷凝器	qi leng shi leng ning qi	1
+气冷货	qi leng huo	1
+气冷高炉炉碴	qi leng gao lu lu cha	1
+气动式钻掘机	qi dong shi zuan jue ji	1
+气动弹性不稳定	qi dong tan xing bu wen ding	1
+气动弹性力学	qi dong tan xing li xue	1
+气动弹性振动	qi dong tan xing zhen dong	1
+气动弹性现象	qi dong tan xing xian xiang	1
+气动直径	qi dong zhi jing	1
+气动粒径	qi dong li jing	1
+气压倾卸车	qi ya qing xie che	1
+气压测高计	qi ya ce gao ji	1
+气压输送器	qi ya shu song qi	1
+气压高程测量	qi ya gao cheng ce liang	1
+气媒微粒	qi mei wei li	1
+气干木材	qi gan mu cai	1
+气干状态	qi gan zhuang tai	1
+气提法	qi ti fa	1
+气旋消散	qi xuan xiao san	1
+气旋生成	qi xuan sheng cheng	1
+气析计	qi xi ji	1
+气泡式冲击吸收瓶	qi pao shi chong ji xi shou ping	1
+气泡成形	qi pao cheng xing	1
+气泡扩散器	qi pao kuo san qi	1
+气泡泉	qi pao quan	1
+气泡混凝土	qi pao hun ning tu	1
+气泡空隙	qi pao kong xi	1
+气流速率	qi liu su lv	1
+气源式热泵	qi yuan shi re beng	1
+气硬化剂	qi ying hua ji	1
+气硬化树脂	qi ying hua shu zhi	1
+气隙比	qi xi bi	1
+氟氯碳化物	fu lv tan hua wu	1
+氢氧基磷灰石	qing yang ji lin hui shi	1
+氧化铁矿物	yang hua tie kuang wu	1
+氧化铝纤维	yang hua lv xian wei	1
+氧垂曲线	yang chui qu xian	1
+氨化作用	an hua zuo yong	1
+氨去除	an qu chu	1
+氨配位子	an pei wei zi	1
+氯三氟甲烷	lv san fu jia wan	1
+氯中和设备	lv zhong he she bei	1
+氯剂量	lv ji liang	1
+氯化硫酸亚铁	lv hua liu suan ya tie	1
+氯化碳氢化合物	lv hua tan qing hua he wu	1
+氯化苄烷铵	lv hua bian wan an	1
+氯接触室	lv jie chu shi	1
+氯接触槽	lv jie chu cao	1
+氯接触池	lv jie chu chi	1
+氯桥酸	lv qiao suan	1
+氯毒性	lv du xing	1
+氯氨处理	lv an chu li	1
+氯氨法	lv an fa	1
+氯水合物	lv shui he wu	1
+氯烃化合物	lv ting hua he wu	1
+氯烃类杀虫剂	lv ting lei sha chong ji	1
+氯胺铜	lv an tong	1
+氰胺基化钙	qing an ji hua gai	1
+水位控制阀	shui wei kong zhi fa	1
+水准管轴	shui zhun guan zhou	1
+水准轴	shui zhun zhou	1
+水幕式灭火撒水头	shui mu shi mie huo sa shui tou	1
+水平凿岩机	shui ping zao yan ji	1
+水平地基反力系数	shui ping di ji fan li xi shu	1
+水平外推窗	shui ping wai tui chuang	1
+水库变温层	shui ku bian wen ceng	1
+水库跃层	shui ku yue ceng	1
+水栖息环境	shui qi xi huan jing	1
+水污费	shui wu fei	1
+水泥凝胶	shui ni ning jiao	1
+水泥分散剂	shui ni fen san ji	1
+水泥制屋顶板	shui ni zhi wu ding ban	1
+水泥含量	shui ni han liang	1
+水泥喷枪	shui ni pen qiang	1
+水泥因数	shui ni yin shu	1
+水泥固化	shui ni gu hua	1
+水泥固化法	shui ni gu hua fa	1
+水泥基反应性防水	shui ni ji fan ying xing fang shui	1
+水泥拌和碎石	shui ni ban huo sui shi	1
+水泥改良土壤	shui ni gai liang tu rang	1
+水泥散装筒仓	shui ni san zhuang tong cang	1
+水泥旋窑焚化	shui ni xuan yao fen hua	1
+水泥混凝土路肩	shui ni hun ning tu lu jian	1
+水泥混凝土铺面	shui ni hun ning tu pu mian	1
+水泥灰浆	shui ni hui jiang	1
+水泥矿石	shui ni kuang shi	1
+水泥砂浆榫块	shui ni sha jiang sun kuai	1
+水泥碎石拌和料	shui ni sui shi ban huo liao	1
+水泥稳定处理	shui ni wen ding chu li	1
+水泥粒料比	shui ni li liao bi	1
+水泥结碎石面层	shui ni jie sui shi mian ceng	1
+水泥胶结过程	shui ni jiao jie guo cheng	1
+水泥衬板	shui ni chen ban	1
+水泥衬里管	shui ni chen li guan	1
+水泥贮存槽	shui ni zhu cun cao	1
+水泥饼	shui ni bing	1
+水深图	shui shen tu	1
+水生植物植栽	shui sheng zhi wu zhi zai	1
+水生系统	shui sheng xi tong	1
+水积层	shui ji ceng	1
+水陆两用车	shui lu liang yong che	1
+污染泡政策	wu ran pao zheng ce	1
+污水收集管	wu shui shou ji guan	1
+污水放流河川	wu shui fang liu he chuan	1
+汽电共生电厂	qi dian gong sheng dian chang	1
+汽车共乘	qi che gong cheng	1
+汽车持有	qi che chi you	1
+汽车持有率	qi che chi you lv	1
+汽车租赁业	qi che zu lin ye	1
+汽车行车执照	qi che xing che zhi zhao	1
+汽车轮渡	qi che lun du	1
+沉球试验	chen qiu shi yan	1
+沉箱基础	chen xiang ji chu	1
+沉箱平台	chen xiang ping tai	1
+沉箱式场铸桩	chen xiang shi chang zhu zhuang	1
+沉箱式防波堤	chen xiang shi fang bo di	1
+沉箱滑道	chen xiang hua dao	1
+沉箱船坞	chen xiang chuan wu	1
+沉降作用	chen jiang zuo yong	1
+沉陷海岸	chen xian hai an	1
+沉陷锥	chen xian zhui	1
+沙丘固定	sha qiu gu ding	1
+沙尘潮	sha chen chao	1
+沙洲型海滩	sha zhou xing hai tan	1
+沙滩浮标	sha tan fu biao	1
+沙滩港	sha tan gang	1
+沟边界	gou bian jie	1
+沟通管理计划	gou tong guan li ji hua	1
+沥青保存槽	li qing bao cun cao	1
+沥青加热器	li qing jia re qi	1
+沥青含量	li qing han liang	1
+沥青固化	li qing gu hua	1
+沥青封层	li qing feng ceng	1
+沥青底层	li qing di ceng	1
+沥青撒布机	li qing sa bu ji	1
+沥青改良底层	li qing gai liang di ceng	1
+沥青整平层	li qing zheng ping ceng	1
+沥青油脂	li qing you zhi	1
+沥青洒布机	li qing sa bu ji	1
+沥青涂层屋顶铺面	li qing tu ceng wu ding pu mian	1
+沥青涂层防水	li qing tu ceng fang shui	1
+沥青混凝土整平机	li qing hun ning tu zheng ping ji	1
+沥青混凝土道碴底层	li qing hun ning tu dao cha di ceng	1
+沥青混凝土铺筑机	li qing hun ning tu pu zhu ji	1
+沥青混凝土铺面	li qing hun ning tu pu mian	1
+沥青混合料抽油器	li qing hun he liao chou you qi	1
+沥青混合料添加剂	li qing hun he liao tian jia ji	1
+沥青灌注	li qing guan zhu	1
+沥青熔化罐	li qing rong hua guan	1
+沥青砂浆	li qing sha jiang	1
+沥青砂胶	li qing sha jiao	1
+沥青碎石拌和法	li qing sui shi ban huo fa	1
+沥青碎石路	li qing sui shi lu	1
+沥青碎石路面	li qing sui shi lu mian	1
+沥青稳定处理	li qing wen ding chu li	1
+沥青精	li qing jing	1
+沥青糊	li qing hu	1
+沥青罐车	li qing guan che	1
+沥青胶结料	li qing jiao jie liao	1
+沥青表面加热器	li qing biao mian jia re qi	1
+沥青表面处理	li qing biao mian chu li	1
+沥青试验用烘箱	li qing shi yan yong hong xiang	1
+沥青边沟	li qing bian gou	1
+沥青透层	li qing tou ceng	1
+沥青透层材料	li qing tou ceng cai liao	1
+沥青铺筑机	li qing pu zhu ji	1
+沥青铺面	li qing pu mian	1
+沥青铺面结构	li qing pu mian jie gou	1
+沥青锅	li qing guo	1
+沥青防水膜	li qing fang shui mo	1
+沥青黏层	li qing nian ceng	1
+沥青黏结剂	li qing nian jie ji	1
+河制系数	he zhi xi shu	1
+河口地带	he kou di dai	1
+河口污染	he kou wu ran	1
+河岸保护	he an bao hu	1
+河岸砾石	he an li shi	1
+河川治理	he chuan zhi li	1
+河床填料	he chuang tian liao	1
+河床波	he chuang bo	1
+河床淤高	he chuang yu gao	1
+河床质载	he chuang zhi zai	1
+河床载函敷	he chuang zai han fu	1
+河床载运移	he chuang zai yun yi	1
+河流出口	he liu chu kou	1
+油毛纸	you mao zhi	1
+油溶沥青	you rong li qing	1
+沼泽淤泥	zhao ze yu ni	1
+沼积土	zhao ji tu	1
+沼积层	zhao ji ceng	1
+沿层崩溃电压	yan ceng beng kui dian ya	1
+沿层方向	yan ceng fang xiang	1
+沿海堤	yan hai di	1
+沿海定期船舶	yan hai ding qi chuan bo	1
+沿海封锁	yan hai feng suo	1
+沿海灯塔	yan hai deng ta	1
+沿海码头	yan hai ma tou	1
+沿海航路	yan hai hang lu	1
+沿海船舶	yan hai chuan bo	1
+泄压井	xie ya jing	1
+泄降水头	xie jiang shui tou	1
+泡沫式涂层屋顶铺面	pao mo shi tu ceng wu ding pu mian	1
+波浪绕射系数	bo lang rao she xi shu	1
+波状磨耗	bo zhuang mo hao	1
+波纹及推挤	bo wen ji tui ji	1
+波纹线脚	bo wen xian jiao	1
+波耳效应	bo er xiao ying	1
+波腹点	bo fu dian	1
+波衰减	bo shuai jian	1
+泥作圬工	ni zuo wu gong	1
+泥结碎石底层	ni jie sui shi di ceng	1
+泥驳船	ni bo chuan	1
+注记项目	zhu ji xiang mu	1
+注防腐油	zhu fang fu you	1
+洗车线	xi che xian	1
+洞窟水	dong ku shui	1
+洞顶爆孔	dong ding bao kong	1
+洪峰段	hong feng duan	1
+洪积土	hong ji tu	1
+活动吊车	huo dong diao che	1
+活动断层	huo dong duan ceng	1
+活性常数	huo xing chang shu	1
+活性木炭	huo xing mu tan	1
+活性氧含量	huo xing yang han liang	1
+活性污泥系统	huo xing wu ni xi tong	1
+活性污泥进程	huo xing wu ni jin cheng	1
+活性生物滤床法	huo xing sheng wu lv chuang fa	1
+活性生物滤床进程	huo xing sheng wu lv chuang jin cheng	1
+活性生物胶羽	huo xing sheng wu jiao yu	1
+活性硅土	huo xing gui tu	1
+活性碳	huo xing tan	1
+活性碳吸附	huo xing tan xi fu	1
+活性碳处理	huo xing tan chu li	1
+洼地泉	wa di quan	1
+流出河川	liu chu he chuan	1
+流出通量	liu chu tong liang	1
+流动冲力	liu dong chong li	1
+流动化剂	liu dong hua ji	1
+流域出水量	liu yu chu shui liang	1
+流域坡向	liu yu po xiang	1
+流域指数	liu yu zhi shu	1
+流域系统	liu yu xi tong	1
+流域补注	liu yu bu zhu	1
+流速杆	liu su gan	1
+流速线	liu su xian	1
+流速计测定法	liu su ji ce ding fa	1
+流量图	liu liang tu	1
+流量断面线	liu liang duan mian xian	1
+流量条件	liu liang tiao jian	1
+流量水头	liu liang shui tou	1
+流量站址	liu liang zhan zhi	1
+流量累积曲线	liu liang lei ji qu xian	1
+浅海波	qian hai bo	1
+测流瓶	ce liu ping	1
+测站水平角闭合	ce zhan shui ping jiao bi he	1
+测试激活	ce shi ji huo	1
+浓度极化效应	nong du ji hua xiao ying	1
+浓度管制	nong du guan zhi	1
+浓缩因数	nong suo yin shu	1
+浓缩槽	nong suo cao	1
+浓缩燃料	nong suo ran liao	1
+浓缩硅灰	nong suo gui hui	1
+浪型钢板	lang xing gang ban	1
+浮力载	fu li zai	1
+浮式基础	fu shi ji chu	1
+浮标站	fu biao zhan	1
+浮标系数	fu biao xi shu	1
+浮标补给者	fu biao bu ji zhe	1
+浮标补给船	fu biao bu ji chuan	1
+浮球水栓	fu qiu shui shuan	1
+浮筒号数	fu tong hao shu	1
+浮筒索	fu tong suo	1
+浮筒船席	fu tong chuan xi	1
+浮船式架设	fu chuan shi jia she	1
+浴盆效应	yu pen xiao ying	1
+海图基准	hai tu ji zhun	1
+海岸保护工	hai an bao hu gong	1
+海岸养滩	hai an yang tan	1
+海岸冲蚀	hai an chong shi	1
+海岸图	hai an tu	1
+海岸堤防	hai an di fang	1
+海岸工程学	hai an gong cheng xue	1
+海岸水域污染	hai an shui yu wu ran	1
+海岸湖泊	hai an hu po	1
+海岸防沙林	hai an fang sha lin	1
+海平面升降	hai ping mian sheng jiang	1
+海淡混合水	hai dan hun he shui	1
+海湾港	hai wan gang	1
+海滩砾石	hai tan li shi	1
+海潮延时	hai chao yan shi	1
+涂布型粒料	tu bu xing li liao	1
+涂布钢筋	tu bu gang jin	1
+涂沥青金属管	tu li qing jin shu guan	1
+消化槽	xiao hua cao	1
+消化槽回管	xiao hua cao hui guan	1
+消化槽气	xiao hua cao qi	1
+消化污泥	xiao hua wu ni	1
+消絮凝剂	xiao xu ning ji	1
+消能海滩	xiao neng hai tan	1
+消能设备	xiao neng she bei	1
+消音金属承板	xiao yin jin shu cheng ban	1
+涌泉压力	yong quan ya li	1
+涌泉地下水	yong quan di xia shui	1
+涌泉容量	yong quan rong liang	1
+涌泉水	yong quan shui	1
+涌泉流量	yong quan liu liang	1
+涡流分离	wo liu fen li	1
+涡流运动黏滞系数	wo liu yun dong nian zhi xi shu	1
+涡流黏滞系数	wo liu nian zhi xi shu	1
+涡电流煞车	wo dian liu sha che	1
+涨潮延时	zhang chao yan shi	1
+涨落周期	zhang luo zhou qi	1
+涨落带	zhang luo dai	1
+涵盖因子	han gai yin zi	1
+淡化作用	dan hua zuo yong	1
+淤积河川	yu ji he chuan	1
+深井处置	shen jing chu zhi	1
+深井注入	shen jing zhu ru	1
+深入电极棒	shen ru dian ji bang	1
+深处震动	shen chu zhen dong	1
+深层夯实	shen ceng hang shi	1
+深层崩塌	shen ceng beng ta	1
+深层风化	shen ceng feng hua	1
+深度地图	shen du di tu	1
+深度比	shen du bi	1
+深度比率	shen du bi lv	1
+深度防御	shen du fang yu	1
+深水船坞	shen shui chuan wu	1
+混凝作用	hun ning zuo yong	1
+混凝土侧边爆出强度	hun ning tu ce bian bao chu qiang du	1
+混凝土修复	hun ning tu xiu fu	1
+混凝土入陷空气	hun ning tu ru xian kong qi	1
+混凝土养护材料	hun ning tu yang hu cai liao	1
+混凝土再利用	hun ning tu zai li yong	1
+混凝土包覆梁	hun ning tu bao fu liang	1
+混凝土化学侵蚀	hun ning tu hua xue qin shi	1
+混凝土围阻体结构	hun ning tu wei zu ti jie gou	1
+混凝土块场	hun ning tu kuai chang	1
+混凝土块砌圬工	hun ning tu kuai qi wu gong	1
+混凝土块防波堤	hun ning tu kuai fang bo di	1
+混凝土填缝机	hun ning tu tian feng ji	1
+混凝土底版	hun ning tu di ban	1
+混凝土拉破强度	hun ning tu la po qiang du	1
+混凝土拉破破坏	hun ning tu la po po huai	1
+混凝土拌成物	hun ning tu ban cheng wu	1
+混凝土振动机	hun ning tu zhen dong ji	1
+混凝土接缝	hun ning tu jie feng	1
+混凝土接缝填料	hun ning tu jie feng tian liao	1
+混凝土掺剂	hun ning tu chan ji	1
+混凝土掺料	hun ning tu chan liao	1
+混凝土撬破强度	hun ning tu qiao po qiang du	1
+混凝土敲除	hun ning tu qiao chu	1
+混凝土整体防波堤	hun ning tu zheng ti fang bo di	1
+混凝土整平板	hun ning tu zheng ping ban	1
+混凝土有效面积	hun ning tu you xiao mian ji	1
+混凝土桥	hun ning tu qiao	1
+混凝土梁试验机	hun ning tu liang shi yan ji	1
+混凝土植草砖	hun ning tu zhi cao zhuan	1
+混凝土泵送机	hun ning tu beng song ji	1
+混凝土浇置机	hun ning tu jiao zhi ji	1
+混凝土浇置面整平器	hun ning tu jiao zhi mian zheng ping qi	1
+混凝土用钢筋网	hun ning tu yong gang jin wang	1
+混凝土砌作	hun ning tu qi zuo	1
+混凝土破碎机	hun ning tu po sui ji	1
+混凝土磨缝机	hun ning tu mo feng ji	1
+混凝土粉光机	hun ning tu fen guang ji	1
+混凝土船	hun ning tu chuan	1
+混凝土表面仿木纹处理	hun ning tu biao mian fang mu wen chu li	1
+混凝土表面仿石材处理	hun ning tu biao mian fang shi cai chu li	1
+混凝土表面修饰	hun ning tu biao mian xiu shi	1
+混凝土表面再修饰	hun ning tu biao mian zai xiu shi	1
+混凝土表面喷砂处理	hun ning tu biao mian pen sha chu li	1
+混凝土表面斩石子处理	hun ning tu biao mian zhan shi zi chu li	1
+混凝土表面洗石子处理	hun ning tu biao mian xi shi zi chu li	1
+混凝土表面清理	hun ning tu biao mian qing li	1
+混凝土设计强度	hun ning tu she ji qiang du	1
+混凝土试锤	hun ning tu shi chui	1
+混凝土路床	hun ning tu lu chuang	1
+混凝土轨枕	hun ning tu gui zhen	1
+混凝土输气剂	hun ning tu shu qi ji	1
+混凝土输送车	hun ning tu shu song che	1
+混凝土运送车	hun ning tu yun song che	1
+混凝土连锁地砖	hun ning tu lian suo di zhuan	1
+混凝土速凝剂	hun ning tu su ning ji	1
+混凝土道床	hun ning tu dao chuang	1
+混凝土铺筑机	hun ning tu pu zhu ji	1
+混凝土铺装机	hun ning tu pu zhuang ji	1
+混凝土铺面	hun ning tu pu mian	1
+混凝土铺面修复	hun ning tu pu mian xiu fu	1
+混凝土铺面版	hun ning tu pu mian ban	1
+混凝土锚定块	hun ning tu mao ding kuai	1
+混凝土锯	hun ning tu ju	1
+混凝土镘平	hun ning tu man ping	1
+混凝土面整平机	hun ning tu mian zheng ping ji	1
+混凝土面粉光机	hun ning tu mian fen guang ji	1
+混凝土预铸块	hun ning tu yu zhu kuai	1
+混凝池	hun ning chi	1
+混合废水	hun he fei shui	1
+混合样品	hun he yang pin	1
+混合水泥	hun he shui ni	1
+混合水硬性水泥	hun he shui ying xing shui ni	1
+混合煞车	hun he sha che	1
+混合粒料级配	hun he li liao ji pei	1
+混合色调渐层	hun he se diao jian ceng	1
+混合路权	hun he lu quan	1
+混合防波堤	hun he fang bo di	1
+混和总量	hun huo zong liang	1
+混淆技术	hun xiao ji shu	1
+淹水比	yan shui bi	1
+淹水深度	yan shui shen du	1
+淹灌法	yan guan fa	1
+清净空气	qing jing kong qi	1
+清净空气法	qing jing kong qi fa	1
+清洁溶剂	qing jie rong ji	1
+渐变群	jian bian qun	1
+渐近坡度	jian jin po du	1
+渐近流速	jian jin liu su	1
+渐近流速水头	jian jin liu su shui tou	1
+渔业浮标	yu ye fu biao	1
+渗出河川	shen chu he chuan	1
+渗水压力	shen shui ya li	1
+渗流系数	shen liu xi shu	1
+渠流式发电站	qu liu shi fa dian zhan	1
+渠道侵蚀	qu dao qin shi	1
+渠道冲蚀	qu dao chong shi	1
+渠道分布系统	qu dao fen bu xi tong	1
+渠道化	qu dao hua	1
+渠道开挖	qu dao kai wa	1
+渠道式发电站	qu dao shi fa dian zhan	1
+渠道曝气	qu dao pu qi	1
+渠道渐变段	qu dao jian bian duan	1
+渡槽桥	du cao qiao	1
+渡船总站	du chuan zong zhan	1
+温度修正	wen du xiu zheng	1
+温度钢筋	wen du gang jin	1
+港内拖船	gang nei tuo chuan	1
+游离常数	you li chang shu	1
+溢流段长度	yi liu duan chang du	1
+溢流顶	yi liu ding	1
+溶散容器	rong san rong qi	1
+溶解固体	rong jie gu ti	1
+溶解气体浮除法	rong jie qi ti fu chu fa	1
+滋养培养基	zi yang pei yang ji	1
+滚动抵抗系数	gun dong di kang xi shu	1
+滚动摩擦系数	gun dong mo ca xi shu	1
+滚动条架	gun dong tiao jia	1
+滞洪系数	zhi hong xi shu	1
+滞留周期	zhi liu zhou qi	1
+滞留深度	zhi liu shen du	1
+满槽流量	man cao liu liang	1
+满载吃水	man zai chi shui	1
+滤管堵塞	lv guan du se	1
+滤饼过滤	lv bing guo lv	1
+漂流杆	piao liu gan	1
+演化反应	yan hua fan ying	1
+演化消长	yan hua xiao zhang	1
+演化逢机法则	yan hua feng ji fa ze	1
+漫射色彩	man she se cai	1
+潜伏溪流	qian fu xi liu	1
+潜变曲线	qian bian qu xian	1
+潜变系数	qian bian xi shu	1
+潜变试验	qian bian shi yan	1
+潜水信号	qian shui xin hao	1
+潜水工具	qian shui gong ju	1
+潜水机	qian shui ji	1
+潜水电话	qian shui dian hua	1
+潜水病	qian shui bing	1
+潮位偏差	chao wei pian cha	1
+潮汐平衡原理	chao xi ping heng yuan li	1
+潮流图	chao liu tu	1
+潮流曲线	chao liu qu xian	1
+潮流表	chao liu biao	1
+激发剂	ji fa ji	1
+激发力	ji fa li	1
+濒危水域栖地	bin wei shui yu qi di	1
+瀑流作用	pu liu zuo yong	1
+灌合式栏栅构造	guan he shi lan zha gou zao	1
+灌溉水道	guan gai shui dao	1
+灭菌釜	mie jun fu	1
+灯光式号志	deng guang shi hao zhi	1
+灯标船	deng biao chuan	1
+灰度分割	hui du fen ge	1
+灾害保险	zai hai bao xian	1
+灾害前进指挥所	zai hai qian jin zhi hui suo	1
+灾害回复力	zai hai hui fu li	1
+灾害复杂性	zai hai fu za xing	1
+灾害阶段	zai hai jie duan	1
+灾害韧性	zai hai ren xing	1
+灾害风险管理	zai hai feng xian guan li	1
+炸心钻孔	zha xin zuan kong	1
+炸药密度	zha yao mi du	1
+点承摩擦混合桩	dian cheng mo ca hun he zhuang	1
+点承桩	dian cheng zhuang	1
+点状图型	dian zhuang tu xing	1
+点状图案	dian zhuang tu an	1
+点线笔	dian xian bi	1
+炼式道口拦挡	lian shi dao kou lan dang	1
+烛焰浊度计	zhu yan zhuo du ji	1
+烟尘系数	yan chen xi shu	1
+烤漆复合铝板	kao qi fu he lv ban	1
+烧结粒料	shao jie li liao	1
+烧蚀冷却	shao shi leng que	1
+烧蚀塑料	shao shi su liao	1
+热传导吸热	re chuan dao xi re	1
+热传导散热	re chuan dao san re	1
+热差分析	re cha fen xi	1
+热自生式废弃物	re zi sheng shi fei qi wu	1
+烯烃基	xi ting ji	1
+烷基汞化合物	wan ji gong hua he wu	1
+烷基苯磺酸盐清洁剂	wan ji ben huang suan yan qing jie ji	1
+烷芬基磺酸钠	wan fen ji huang suan na	1
+焦炭屑	jiao tan xie	1
+焦炭盘曝气器	jiao tan pan pu qi qi	1
+煞车力	sha che li	1
+煞车性能曲线	sha che xing neng qu xian	1
+煞车效率	sha che xiao lv	1
+煞车时间	sha che shi jian	1
+煞车模式	sha che mo shi	1
+煞车测试设备	sha che ce shi she bei	1
+煞车灯	sha che deng	1
+煞车片	sha che pian	1
+煞车系统	sha che xi tong	1
+煞车距离	sha che ju li	1
+煞车载重	sha che zai zhong	1
+煞车钳	sha che qian	1
+煤屑面层	mei xie mian ceng	1
+煤炭港	mei tan gang	1
+煤驳船	mei bo chuan	1
+照准仪组件	zhao zhun yi zu jian	1
+照准仪视距法	zhao zhun yi shi ju fa	1
+照准器	zhao zhun qi	1
+照准线	zhao zhun xian	1
+照准线法	zhao zhun xian fa	1
+煮沸试验	zhu fei shi yan	1
+熔损点	rong sun dian	1
+燃尽点	ran jin dian	1
+燃烧室热负荷	ran shao shi re fu he	1
+燃烧室衬砌	ran shao shi chen qi	1
+爆孔钻	bao kong zuan	1
+爆破保险丝	bao po bao xian si	1
+爆裂力	bao lie li	1
+爆裂应力	bao lie ying li	1
+爆裂强度	bao lie qiang du	1
+爱门史应变张量	ai men shi ying bian zhang liang	1
+片利共生	pian li gong sheng	1
+版平衡法	ban ping heng fa	1
+版面防水	ban mian fang shui	1
+物体力矩	wu ti li ju	1
+牵引系数	qian yin xi shu	1
+牵引马力	qian yin ma li	1
+特定年龄死亡率	te ding nian ling si wang lv	1
+特定年龄繁殖力	te ding nian ling fan zhi li	1
+特密管	te mi guan	1
+特征值问题	te zheng zhi wen ti	1
+特征式匹配	te zheng shi pi pei	1
+特征速度尺度	te zheng su du chi du	1
+特征黏弹性参数	te zheng nian tan xing can shu	1
+特性牵引力	te xing qian yin li	1
+特殊场所照明	te shu chang suo zhao ming	1
+环保标章	huan bao biao zhang	1
+环周加劲材	huan zhou jia jin cai	1
+环周钢筋	huan zhou gang jin	1
+环境优选商品	huan jing you xuan shang pin	1
+环境优选采购	huan jing you xuan cai gou	1
+环境保护指引	huan jing bao hu zhi yin	1
+环境冲击	huan jing chong ji	1
+环境冲击报告	huan jing chong ji bao gao	1
+环境冲击评估	huan jing chong ji ping gu	1
+环境决策分析	huan jing jue ce fen xi	1
+环境卫生官员	huan jing wei sheng guan yuan	1
+环境品质委员会	huan jing pin zhi wei yuan hui	1
+环境影响研究	huan jing ying xiang yan jiu	1
+环境影响说明	huan jing ying xiang shuo ming	1
+环境性烟烟	huan jing xing yan yan	1
+环境敏感地区	huan jing min gan di qu	1
+环境梯度	huan jing ti du	1
+环境监测井	huan jing jian ce jing	1
+环境空气品质标准	huan jing kong qi pin zhi biao zhun	1
+环境空气品质监测站	huan jing kong qi pin zhi jian ce zhan	1
+环境管理系统	huan jing guan li xi tong	1
+环境纠纷调解	huan jing jiu fen tiao jie	1
+环境蓄积	huan jing xu ji	1
+环境调解	huan jing tiao jie	1
+环境资本	huan jing zi ben	1
+环境足迹	huan jing zu ji	1
+环境辐射	huan jing fu she	1
+环境量测	huan jing liang ce	1
+环境阻力	huan jing zu li	1
+环境难民	huan jing nan min	1
+环境非政府组织	huan jing fei zheng fu zu zhi	1
+环境音量标准	huan jing yin liang biao zhun	1
+环形殿	huan xing dian	1
+环斗挖泥机	huan dou wa ni ji	1
+环氧化物当量	huan yang hua wu dang liang	1
+环氧压克力树脂	huan yang ya ke li shu zhi	1
+环氧塑料	huan yang su liao	1
+环氧当量	huan yang dang liang	1
+环氧树脂涂布钢筋	huan yang shu zhi tu bu gang jin	1
+环氧树脂混凝土	huan yang shu zhi hun ning tu	1
+环氧树脂灌浆	huan yang shu zhi guan jiang	1
+环氧树脂砂浆地坪	huan yang shu zhi sha jiang di ping	1
+环状公路	huan zhuang gong lu	1
+环状扭矩	huan zhuang niu ju	1
+环状线	huan zhuang xian	1
+环状道路	huan zhuang dao lu	1
+现况条件	xian kuang tiao jian	1
+现场浇铸	xian chang jiao zhu	1
+现场监工人员	xian chang jian gong ren yuan	1
+现场纪录簿	xian chang ji lu bu	1
+现场组装式冷却水塔	xian chang zu zhuang shi leng que shui ta	1
+现场说明	xian chang shuo ming	1
+现金盒	xian jin he	1
+玻璃纤维卷尺	bo li xian wei juan chi	1
+玻璃纤维裁切场	bo li xian wei cai qie chang	1
+玻璃纤维风管	bo li xian wei feng guan	1
+球心电场法	qiu xin dian chang fa	1
+球支承	qiu zhi cheng	1
+球根桩	qiu gen zhuang	1
+球磨碎石机	qiu mo sui shi ji	1
+球窝轴承	qiu wo zhou cheng	1
+球结联接	qiu jie lian jie	1
+球辊轴承	qiu gun zhou cheng	1
+琢石作法	zhuo shi zuo fa	1
+瑕疵契约文档	xia ci qi yue wen dang	1
+瓶式淤泥采样器	ping shi yu ni cai yang qi	1
+瓶式粉土采样器	ping shi fen tu cai yang qi	1
+瓶状压杆	ping zhuang ya gan	1
+生化作用	sheng hua zuo yong	1
+生化屏蔽	sheng hua ping bi	1
+生化氧化	sheng hua yang hua	1
+生化甲烷产能	sheng hua jia wan chan neng	1
+生化进程	sheng hua jin cheng	1
+生化需氧量负荷	sheng hua xu yang liang fu he	1
+生态城市模式	sheng tai cheng shi mo shi	1
+生态永续发展	sheng tai yong xu fa zhan	1
+生态组织	sheng tai zu zhi	1
+生污泥	sheng wu ni	1
+生活用供水设备	sheng huo yong gong shui she bei	1
+生活用水加热器	sheng huo yong shui jia re qi	1
+生活用水管路	sheng huo yong shui guan lu	1
+生活用水过滤设备	sheng huo yong shui guo lv she bei	1
+生活用水量	sheng huo yong shui liang	1
+生物分解性	sheng wu fen jie xing	1
+生物吸附	sheng wu xi fu	1
+生物吸附进程	sheng wu xi fu jin cheng	1
+生物圈保留区	sheng wu quan bao liu qu	1
+生物地质化学循环	sheng wu di zhi hua xue xun huan	1
+生物增多作用	sheng wu zeng duo zuo yong	1
+生物性杀虫剂	sheng wu xing sha chong ji	1
+生物性甲烷化	sheng wu xing jia wan hua	1
+生物性甲烷化作用	sheng wu xing jia wan hua zuo yong	1
+生物性第二代农药	sheng wu xing di er dai nong yao	1
+生物扰动	sheng wu rao dong	1
+生物接触器	sheng wu jie chu qi	1
+生物检定	sheng wu jian ding	1
+生物气候分区	sheng wu qi hou fen qu	1
+生物气候图	sheng wu qi hou tu	1
+生物氧化作用	sheng wu yang hua zuo yong	1
+生物水文学	sheng wu shui wen xue	1
+生物活化	sheng wu huo hua	1
+生物活性胶羽	sheng wu huo xing jiao yu	1
+生物流体化床	sheng wu liu ti hua chuang	1
+生物流动床	sheng wu liu dong chuang	1
+生物浓缩因子	sheng wu nong suo yin zi	1
+生物滤床	sheng wu lv chuang	1
+生物潜势	sheng wu qian shi	1
+生物物理脆弱性	sheng wu wu li cui ruo xing	1
+生物电讯	sheng wu dian xun	1
+生物累积因子	sheng wu lei ji yin zi	1
+生物萤光	sheng wu ying guang	1
+生物解毒	sheng wu jie du	1
+生物转换	sheng wu zhuan huan	1
+生物进程	sheng wu jin cheng	1
+生物遥测	sheng wu yao ce	1
+生物量金字塔	sheng wu liang jin zi ta	1
+生物难分解化合物	sheng wu nan fen jie hua he wu	1
+生物黏膜	sheng wu nian mo	1
+生质气体	sheng zhi qi ti	1
+生质能源	sheng zhi neng yuan	1
+用水管制	yong shui guan zhi	1
+田间保水量	tian jian bao shui liang	1
+田间容量带	tian jian rong liang dai	1
+田间排水路	tian jian pai shui lu	1
+由下而上估算	you xia er shang gu suan	1
+甲基三硝基苯	jia ji san xiao ji ben	1
+甲方供给材料	jia fang gong ji cai liao	1
+甲方供给设备	jia fang gong ji she bei	1
+电中性原理	dian zhong xing yuan li	1
+电井测	dian jing ce	1
+电传导系数	dian chuan dao xi shu	1
+电位滴定	dian wei di ding	1
+电力及电信构造物	dian li ji dian xin gou zao wu	1
+电力接触器	dian li jie chu qi	1
+电力控制器	dian li kong zhi qi	1
+电力断电器	dian li duan dian qi	1
+电力煞车	dian li sha che	1
+电动小型送货升降机	dian dong xiao xing song huo sheng jiang ji	1
+电动滑道	dian dong hua dao	1
+电动牵引式升降机	dian dong qian yin shi sheng jiang ji	1
+电动索吊系统	dian dong suo diao xi tong	1
+电动铲	dian dong chan	1
+电化区间	dian hua qu jian	1
+电化学测流法	dian hua xue ce liu fa	1
+电化铁路	dian hua tie lu	1
+电双层	dian shuang ceng	1
+电子供给者	dian zi gong ji zhe	1
+电子复照仪	dian zi fu zhao yi	1
+电子平板仪	dian zi ping ban yi	1
+电子捕集侦测器	dian zi bu ji zhen ce qi	1
+电子接受者	dian zi jie shou zhe	1
+电子文档管理系统	dian zi wen dang guan li xi tong	1
+电子活性	dian zi huo xing	1
+电子测距	dian zi ce ju	1
+电子测距仪	dian zi ce ju yi	1
+电子激光水平仪	dian zi ji guang shui ping yi	1
+电子联锁系统	dian zi lian suo xi tong	1
+电子道路收费	dian zi dao lu shou fei	1
+电弧切割	dian hu qie ge	1
+电弧长度	dian hu chang du	1
+电弧阻抗	dian hu zu kang	1
+电当量	dian dang liang	1
+电性中和	dian xing zhong he	1
+电机接线盒	dian ji jie xian he	1
+电机测试	dian ji ce shi	1
+电机识别标志	dian ji shi bie biao zhi	1
+电气化工作	dian qi hua gong zuo	1
+电气悬吊及支撑	dian qi xuan diao ji zhi cheng	1
+电气成型模具	dian qi cheng xing mu ju	1
+电气损耗因数	dian qi sun hao yin shu	1
+电气煞车	dian qi sha che	1
+电气绝缘基台	dian qi jue yuan ji tai	1
+电气腐蚀	dian qi fu shi	1
+电池常数	dian chi chang shu	1
+电波输送	dian bo shu song	1
+电泳速度	dian yong su du	1
+电流断路器	dian liu duan lu qi	1
+电流滴定	dian liu di ding	1
+电混凝法	dian hun ning fa	1
+电渗处理	dian shen chu li	1
+电渗透力	dian shen tou li	1
+电热养护	dian re yang hu	1
+电热量计	dian re liang ji	1
+电码延迟	dian ma yan chi	1
+电磁波能量	dian ci bo neng liang	1
+电缆架	dian lan jia	1
+电脑图形接口	dian nao tu xing jie kou	1
+电脑蠕虫	dian nao ru chong	1
+电脑辅助建筑设计	dian nao fu zhu jian zhu she ji	1
+电脑辅助置放	dian nao fu zhu zhi fang	1
+电脑辅助设施管理	dian nao fu zhu she shi guan li	1
+电脑辅助设计与制图	dian nao fu zhu she ji yu zhi tu	1
+电脑辅助设计及绘图	dian nao fu zhu she ji ji hui tu	1
+电荷耦合设备	dian he ou he she bei	1
+电解作用	dian jie zuo yong	1
+电解分析	dian jie fen xi	1
+电解氯	dian jie lv	1
+电车线故障	dian che xian gu zhang	1
+界线测量	jie xian ce liang	1
+畜舍废水	chu she fei shui	1
+疏散地区	shu san di qu	1
+疏浚排泥管	shu jun pai ni guan	1
+疲劳切口因数	pi lao qie kou yin shu	1
+疲劳寿龄	pi lao shou ling	1
+疲劳年限	pi lao nian xian	1
+疲劳比	pi lao bi	1
+疲劳腐蚀	pi lao fu shi	1
+疲劳范围	pi lao fan wei	1
+瘤根椿	liu gen chun	1
+白垩化	bai e hua	1
+白天通风	bai tian tong feng	1
+百分度系统	bai fen du xi tong	1
+皂土处理	zao tu chu li	1
+皂土复合防水	zao tu fu he fang shui	1
+皂土防水	zao tu fang shui	1
+皮带马力	pi dai ma li	1
+皱纹金属管	zhou wen jin shu guan	1
+益本分析	yi ben fen xi	1
+盘式犁	pan shi li	1
+目前进度检核线	mu qian jin du jian he xian	1
+目录诠释数据	mu lu quan shi shu ju	1
+直井式溢水道	zhi jing shi yi shui dao	1
+直动式帮浦	zhi dong shi bang pu	1
+直动式泵	zhi dong shi beng	1
+直式滑道	zhi shi hua dao	1
+直接倾卸	zhi jie qing xie	1
+直接光解	zhi jie guang jie	1
+直接出力抽水机	zhi jie chu li chou shui ji	1
+直接出力泵	zhi jie chu li beng	1
+直接制版合成	zhi jie zhi ban he cheng	1
+直接剪力仪	zhi jie jian li yi	1
+直接卸料	zhi jie xie liao	1
+直接嗅觉	zhi jie xiu jue	1
+直接地理定位	zhi jie di li ding wei	1
+直接地表迳流	zhi jie di biao jing liu	1
+直接太阳能供暖建筑	zhi jie tai yang neng gong nuan jian zhu	1
+直接太阳能供暖系统	zhi jie tai yang neng gong nuan xi tong	1
+直接式交流道	zhi jie shi jiao liu dao	1
+直接承揽商	zhi jie cheng lan shang	1
+直接数字控制	zhi jie shu zi kong zhi	1
+直接数据转换	zhi jie shu ju zhuan huan	1
+直接水准测量	zhi jie shui zhun ce liang	1
+直接熔融	zhi jie rong rong	1
+直接积分	zhi jie ji fen	1
+直接线性转换	zhi jie xian xing zhuan huan	1
+直接蒸发冷却	zhi jie zheng fa leng que	1
+直接补偿	zhi jie bu chang	1
+直接观测量	zhi jie guan ce liang	1
+直接距离测量	zhi jie ju li ce liang	1
+直接转换	zhi jie zhuan huan	1
+直接载重	zhi jie zai zhong	1
+直接过滤法	zhi jie guo lv fa	1
+直流电源设备	zhi liu dian yuan she bei	1
+直流耐电压试验	zhi liu nai dian ya shi yan	1
+直流轨道电路	zhi liu gui dao dian lu	1
+直立号志	zhi li hao zhi	1
+直读视距仪	zhi du shi ju yi	1
+直通电话系统	zhi tong dian hua xi tong	1
+相依基线	xiang yi ji xian	1
+相依符号	xiang yi fu hao	1
+相关方程序	xiang guan fang cheng xu	1
+相几率定	xiang ji lv ding	1
+相切变换	xiang qie bian huan	1
+相机角度	xiang ji jiao du	1
+省力门	sheng li men	1
+真内摩擦角	zhen nei ma ca jiao	1
+真社会性	zhen she hui xing	1
+眼动摄影测量	yan dong she ying ce liang	1
+眼杆垫板	yan gan dian ban	1
+着色路面	zhuo se lu mian	1
+瞬间变动	shun jian bian dong	1
+瞳孔间距	tong kong jian ju	1
+矫正措施	jiao zheng cuo shi	1
+短木条	duan mu tiao	1
+短纤复合毡	duan xian fu he zhan	1
+矮架拖车	ai jia tuo che	1
+石块炸孔	shi kuai zha kong	1
+石块铺底	shi kuai pu di	1
+石棉水泥制品	shi mian shui ni zhi pin	1
+石油精	shi you jing	1
+石浆封层	shi jiang feng ceng	1
+石膏结晶	shi gao jie jing	1
+石英长石	shi ying chang shi	1
+码头仓库区	ma tou cang ku qu	1
+码头附属设施	ma tou fu shu she shi	1
+砌作工作	qi zuo gong zuo	1
+砌作工程	qi zuo gong cheng	1
+砌块圬工	qi kuai wu gong	1
+砌砖圬工	qi zhuan wu gong	1
+砑光机	ya guang ji	1
+研磨锯片	yan mo ju pian	1
+砖构造	zhuan gou zao	1
+砖铺路面	zhuan pu lu mian	1
+破坏包络线	po huai bao luo xian	1
+破坏机制	po huai ji zhi	1
+破坏条件	po huai tiao jian	1
+破碎稳定工法	po sui wen ding gong fa	1
+破缝山墙	po feng shan qiang	1
+砷酸铁	shen suan tie	1
+硅摇变剂	gui yao bian ji	1
+硅炉钢	gui lu gang	1
+硅藻土过滤	gui zao tu guo lv	1
+硅酸钙砖	gui suan gai zhuan	1
+硅酸钙镁	gui suan gai mei	1
+硝基盐酸	xiao ji yan suan	1
+硫铝酸钙化合物	liu lv suan gai hua he wu	1
+硬化加速剂	ying hua jia su ji	1
+硬化时间	ying hua shi jian	1
+硬化条件	ying hua tiao jian	1
+硬化程度	ying hua cheng du	1
+确定分析	que ding fen xi	1
+确定性进程	que ding xing jin cheng	1
+确定模式	que ding mo shi	1
+确定模式分析	que ding mo shi fen xi	1
+确定试验	que ding shi yan	1
+确认标志	que ren biao zhi	1
+硼玻璃融块	peng bo li rong kuai	1
+硼纤维	peng xian wei	1
+碇泊灯	ding bo deng	1
+碎木片板	sui mu pian ban	1
+碎波力	sui bo li	1
+碎波水深指数	sui bo shui shen zhi shu	1
+碎波波高	sui bo bo gao	1
+碎波波高指数	sui bo bo gao zhi shu	1
+碎波线	sui bo xian	1
+碎石分级	sui shi fen ji	1
+碎石封层	sui shi feng ceng	1
+碎石料表层铺筑	sui shi liao biao ceng pu zhu	1
+碎石机具	sui shi ji ju	1
+碎石砂	sui shi sha	1
+碎石粉	sui shi fen	1
+碎砾石	sui li shi	1
+碎裂粒料粉尘	sui lie li liao fen chen	1
+碎部测量	sui bu ce liang	1
+碗式分级机	wan shi fen ji ji	1
+碗式刮土机	wan shi gua tu ji	1
+碗式拌和机	wan shi ban huo ji	1
+碗形支承	wan xing zhi cheng	1
+碰撞墙	peng zhuang qiang	1
+碰撞理论	peng zhuang li lun	1
+碱二氧化硅反应	jian er yang hua gui fan ying	1
+碱交换容量	jian jiao huan rong liang	1
+碱交换软化	jian jiao huan ruan hua	1
+碱交换软化法	jian jiao huan ruan hua fa	1
+碱基交换	jian ji jiao huan	1
+碱基交换进程	jian ji jiao huan jin cheng	1
+碱性萃取剂	jian xing cui qu ji	1
+碱碳酸盐反应	jian tan suan yan fan ying	1
+碱离子交换软化法	jian li zi jiao huan ruan hua fa	1
+碱粒料反应	jian li liao fan ying	1
+碱质粒料反应	jian zhi li liao fan ying	1
+碱骨材反应	jian gu cai fan ying	1
+碳化收缩	tan hua shou suo	1
+碳吸附	tan xi fu	1
+碳氯仿萃取	tan lv fang cui qu	1
+碳酸氢碱度	tan suan qing jian du	1
+碳酸盐硬度	tan suan yan ying du	1
+碳酸盐碱度	tan suan yan jian du	1
+碳酸钙当量	tan suan gai dang liang	1
+碳酸钙泉	tan suan gai quan	1
+碳醇萃取	tan chun cui qu	1
+碳钢轨条	tan gang gui tiao	1
+碳需氧量	tan xu yang liang	1
+碴床系统	cha chuang xi tong	1
+磨碎机	mo sui ji	1
+磨碎筛	mo sui shai	1
+示标信号	shi biao xin hao	1
+示范试验	shi fan shi yan	1
+社区地区	she qu di qu	1
+社区教育设施	she qu jiao yu she shi	1
+社区游憩设施	she qu you qi she shi	1
+社区设施标准	she qu she shi biao zhun	1
+社区设施规划	she qu she shi gui hua	1
+社区设施计划	she qu she shi ji hua	1
+社区评等系统	she qu ping deng xi tong	1
+社区防灾	she qu fang zai	1
+祛氧常数	qu yang chang shu	1
+票价图	piao jia tu	1
+离子电析	li zi dian xi	1
+离心位	li xin wei	1
+离心制作铸铁管	li xin zhi zuo zhu tie guan	1
+离心制程	li xin zhi cheng	1
+离心制钢筋混凝土管	li xin zhi gang jin hun ning tu guan	1
+离心含水当量	li xin han shui dang liang	1
+离心干燥	li xin gan zao	1
+离心式帮浦	li xin shi bang pu	1
+离心式混凝土桩	li xin shi hun ning tu zhuang	1
+离心法制铸铁管	li xin fa zhi zhu tie guan	1
+离心浇铸混凝土	li xin jiao zhu hun ning tu	1
+离心畸变差	li xin ji bian cha	1
+离心过滤	li xin guo lv	1
+离心铸造法	li xin zhu zao fa	1
+离船旗	li chuan qi	1
+离船灯	li chuan deng	1
+私人产业道路	si ren chan ye dao lu	1
+秋季翻混	qiu ji fan hun	1
+科林斯柱式	ke lin si zhu shi	1
+租车合约	zu che he yue	1
+积层喷凝土	ji ceng pen ning tu	1
+积层防撞垫块	ji ceng fang zhuang dian kuai	1
+积深采样法	ji shen cai yang fa	1
+移出者	yi chu zhe	1
+移动沉滓	yi dong chen zi	1
+稀疏聚落	xi shu ju luo	1
+稀疏集居	xi shu ji ju	1
+稀释处置	xi shi chu zhi	1
+稀释处置法	xi shi chu zhi fa	1
+稀释测流法	xi shi ce liu fa	1
+稀释监督	xi shi jian du	1
+稀释量测法	xi shi liang ce fa	1
+稠度系数	chou du xi shu	1
+稠度计	chou du ji	1
+稳定裂缝	wen ding lie feng	1
+穴蚀损害	xue shi sun hai	1
+空中三角测量	kong zhong san jiao ce liang	1
+空压式打桩机	kong ya shi da zhuang ji	1
+空压振动器	kong ya zhen dong qi	1
+空压煞车	kong ya sha che	1
+空心梁	kong xin liang	1
+空桥连接的建筑	kong qiao lian jie de jian zhu	1
+空气养护	kong qi yang hu	1
+空气出口	kong qi chu kou	1
+空气分离器	kong qi fen li qi	1
+空气动力不稳定	kong qi dong li bu wen ding	1
+空气动力粗糙度	kong qi dong li cu cao du	1
+空气品质准则	kong qi pin zhi zhun ze	1
+空气品质指引	kong qi pin zhi zhi yin	1
+空气品质指数	kong qi pin zhi zhi shu	1
+空气品质标准	kong qi pin zhi biao zhun	1
+空气品质监测站	kong qi pin zhi jian ce zhan	1
+空气品质监测网	kong qi pin zhi jian ce wang	1
+空气品质管理策略	kong qi pin zhi guan li ce lve	1
+空气品质预报	kong qi pin zhi yu bao	1
+空气喷射水柱	kong qi pen she shui zhu	1
+空气固体比	kong qi gu ti bi	1
+空气导流板	kong qi dao liu ban	1
+空气导管	kong qi dao guan	1
+空气尘埃测定仪	kong qi chen ai ce ding yi	1
+空气毒物	kong qi du wu	1
+空气水分	kong qi shui fen	1
+空气污染事件	kong qi wu ran shi jian	1
+空气污染控制策略	kong qi wu ran kong zhi ce lve	1
+空气污染控制设备	kong qi wu ran kong zhi she bei	1
+空气污染潜势	kong qi wu ran qian shi	1
+空气污染防制	kong qi wu ran fang zhi	1
+空气污染防制法	kong qi wu ran fang zhi fa	1
+空气污染防制费	kong qi wu ran fang zhi fei	1
+空气浮除单元	kong qi fu chu dan yuan	1
+空气清净设备	kong qi qing jing she bei	1
+空气的蒸发能力	kong qi de zheng fa neng li	1
+空气终端箱	kong qi zhong duan xiang	1
+空气绝缘开关设备	kong qi jue yuan kai guan she bei	1
+空气脱硫醇	kong qi tuo liu chun	1
+空气调节客车	kong qi tiao jie ke che	1
+空气调节箱	kong qi tiao jie xiang	1
+空气资源	kong qi zi yuan	1
+空气进口	kong qi jin kou	1
+空气闭塞	kong qi bi se	1
+空气阻绝隔热材	kong qi zu jue ge re cai	1
+空气隔层	kong qi ge ceng	1
+空浮微粒	kong fu wei li	1
+空浮辐射性	kong fu fu she xing	1
+空浮辐射物质	kong fu fu she wu zhi	1
+空照图	kong zhao tu	1
+空白分析	kong bai fen xi	1
+空细胞法	kong xi bao fa	1
+空车重量	kong che zhong liang	1
+空载光达	kong zai guang da	1
+空载激光制图系统	kong zai ji guang zhi tu xi tong	1
+穿堂层	chuan tang ceng	1
+窃盗险	qie dao xian	1
+窳陋地区	yu lou di qu	1
+立体圆环道	li ti yuan huan dao	1
+立体构成主义	li ti gou cheng zhu yi	1
+立方单位	li fang dan wei	1
+立方块抗压强度试验	li fang kuai kang ya qiang du shi yan	1
+立方码	li fang ma	1
+立方积	li fang ji	1
+立方量测	li fang liang ce	1
+竖曲线终点	shu qu xian zhong dian	1
+竖曲线起点	shu qu xian qi dian	1
+站间最高运行速率	zhan jian zui gao yun xing su lv	1
+站间距离	zhan jian ju li	1
+站间飞航时间	zhan jian fei hang shi jian	1
+站间飞航速率	zhan jian fei hang su lv	1
+竞争型招标	jing zheng xing zhao biao	1
+竞争淘汰	jing zheng tao tai	1
+竣工文档	jun gong wen dang	1
+竣工文档建档	jun gong wen dang jian dang	1
+竣工测量	jun gong ce liang	1
+竣工纪录	jun gong ji lu	1
+竣工设计	jun gong she ji	1
+竣工设计方案	jun gong she ji fang an	1
+竣工进度表	jun gong jin du biao	1
+端承续接	duan cheng xu jie	1
+端末月台	duan mo yue tai	1
+端格网	duan ge wang	1
+端格间版	duan ge jian ban	1
+端缘接合	duan yuan jie he	1
+端缘接头	duan yuan jie tou	1
+端部加劲材	duan bu jia jin cai	1
+端部固定	duan bu gu ding	1
+端部抗摇斜撑	duan bu kang yao xie cheng	1
+端部接合	duan bu jie he	1
+端部接头	duan bu jie tou	1
+端闭管	duan bi guan	1
+端隔墙	duan ge qiang	1
+竹构造	zhu gou zao	1
+竹管排水	zhu guan pai shui	1
+竹节加劲材	zhu jie jia jin cai	1
+竹节加强筋	zhu jie jia qiang jin	1
+竹节钢筋	zhu jie gang jin	1
+竹节钢线	zhu jie gang xian	1
+笛卡尔座标系统	di ka er zuo biao xi tong	1
+等值区域制图	deng zhi qu yu zhi tu	1
+等值埋置长度	deng zhi mai zhi chang du	1
+等值断面积	deng zhi duan mian ji	1
+等值横向力	deng zhi heng xiang li	1
+等值矩形应力分布	deng zhi ju xing ying li fen bu	1
+等值纤维直径	deng zhi xian wei zhi jing	1
+等值超载	deng zhi chao zai	1
+等切线性质	deng qie xian xing zhi	1
+等切线竖曲线	deng qie xian shu qu xian	1
+等压吸附线	deng ya xi fu xian	1
+等坡式	deng po shi	1
+等当量点	deng dang liang dian	1
+等效吹风距离	deng xiao chui feng ju li	1
+等效噪音量	deng xiao zao yin liang	1
+等效坡度	deng xiao po du	1
+等效架构法	deng xiao jia gou fa	1
+等效柱	deng xiao zhu	1
+等效激化	deng xiao ji hua	1
+等效激发	deng xiao ji fa	1
+等效稳定风速	deng xiao wen ding feng su	1
+等效管路	deng xiao guan lu	1
+等效音量	deng xiao yin liang	1
+等时隔控制	deng shi ge kong zhi	1
+等温吸附线	deng wen xi fu xian	1
+等潮图	deng chao tu	1
+等积圆柱投影	deng ji yuan zhu tou ying	1
+等积纬度	deng ji wei du	1
+等距圆柱投影	deng ju yuan zhu tou ying	1
+等量法	deng liang fa	1
+等长搓线	deng chang cuo xian	1
+等面积球	deng mian ji qiu	1
+等高线制图	deng gao xian zhi tu	1
+等高线间隔	deng gao xian jian ge	1
+等高线面积法	deng gao xian mian ji fa	1
+筒形拱顶	tong xing gong ding	1
+筒状锚栓	tong zhuang mao shuan	1
+筛网堵塞	shai wang du se	1
+简易环水准平差	jian yi huan shui zhun ping cha	1
+简缩投影	jian suo tou ying	1
+管制机场	guan zhi ji chang	1
+管理对话框	guan li dui hua kuang	1
+管理用诠释数据	guan li yong quan shi shu ju	1
+管路式发电厂	guan lu shi fa dian chang	1
+管路式发电站	guan lu shi fa dian zhan	1
+箭线图法	jian xian tu fa	1
+箭线法	jian xian fa	1
+箱型堰	xiang xing yan	1
+箱型桩	xiang xing zhuang	1
+箱型石笼	xiang xing shi long	1
+箱式桥台	xiang shi qiao tai	1
+箱式系统	xiang shi xi tong	1
+箱形断面	xiang xing duan mian	1
+箱形断面翼板	xiang xing duan mian yi ban	1
+箱形构材	xiang xing gou cai	1
+箱形梁	xiang xing liang	1
+箱形梁桥	xiang xing liang qiao	1
+箱形梁箱室	xiang xing liang xiang shi	1
+箱形模式	xiang xing mo shi	1
+箱形预留孔	xiang xing yu liu kong	1
+箱框构架	xiang kuang gou jia	1
+箱框构造	xiang kuang gou zao	1
+箱梁曲桥	xiang liang qu qiao	1
+簇群式住宅	cu qun shi zhu zhai	1
+类目分析法	lei mu fen xi fa	1
+类黏滞度	lei nian zhi du	1
+粉状物铺洒	fen zhuang wu pu sa	1
+粒料之吸水性	li liao zhi xi shui xing	1
+粒料之耐磨性	li liao zhi nai mo xing	1
+粒料互锁	li liao hu suo	1
+粒料保存槽	li liao bao cun cao	1
+粒料堆置	li liao dui zhi	1
+粒料处理设备	li liao chu li she bei	1
+粒料开挖设备	li liao kai wa she bei	1
+粒料摊铺机	li liao tan pu ji	1
+粒料水泥比	li liao shui ni bi	1
+粒料混和	li liao hun huo	1
+粒料筛分	li liao shai fen	1
+粒料筛分机	li liao shai fen ji	1
+粒料级配	li liao ji pei	1
+粒料车	li liao che	1
+粒料透影	li liao tou ying	1
+粒料配料器	li liao pei liao qi	1
+粒柱模式	li zhu mo shi	1
+粗截取码	cu jie qu ma	1
+粗料撒铺机	cu liao sa pu ji	1
+粗料滤池	cu liao lv chi	1
+粗粒土壤	cu li tu rang	1
+粗粒料	cu li liao	1
+粗粒料基层	cu li liao ji ceng	1
+粗粒料底层	cu li liao di ceng	1
+粗级配沥青混凝土	cu ji pei li qing hun ning tu	1
+粗纹木材	cu wen mu cai	1
+粗线图案	cu xian tu an	1
+粗线直线笔	cu xian zhi xian bi	1
+粗线笔	cu xian bi	1
+粗细粒料	cu xi li liao	1
+粗细粒料混合级配	cu xi li liao hun he ji pei	1
+粗胚砂浆	cu pei sha jiang	1
+粗面石工	cu mian shi gong	1
+粗麻布刷面	cu ma bu shua mian	1
+粪便性大肠菌群	fen bian xing da chang jun qun	1
+粪便性污染	fen bian xing wu ran	1
+粪便性链球菌	fen bian xing lian qiu jun	1
+粪便污染指针	fen bian wu ran zhi zhen	1
+粪便链球菌	fen bian lian qiu jun	1
+精密时计	jing mi shi ji	1
+精度稀释	jing du xi shi	1
+精度稀释因子	jing du xi shi yin zi	1
+索头承口	suo tou cheng kou	1
+索缚浮标	suo fu fu biao	1
+索道式挖土机	suo dao shi wa tu ji	1
+索道载具	suo dao zai ju	1
+紧密发展	jin mi fa zhan	1
+紧密城市	jin mi cheng shi	1
+紧密聚落	jin mi ju luo	1
+紧密间隔锚定	jin mi jian ge mao ding	1
+紧急停车按钮	jin ji ting che an niu	1
+紧急医疗系统	jin ji yi liao xi tong	1
+紧急发电机	jin ji fa dian ji	1
+紧急复轨车辆	jin ji fu gui che liang	1
+紧急广播设备	jin ji guang bo she bei	1
+紧急应变中心	jin ji ying bian zhong xin	1
+紧急应变小组	jin ji ying bian xiao zu	1
+紧急应变管理	jin ji ying bian guan li	1
+紧急应变系统	jin ji ying bian xi tong	1
+紧急应变计划	jin ji ying bian ji hua	1
+紧急应变设施	jin ji ying bian she shi	1
+紧急操作进程	jin ji cao zuo jin cheng	1
+紧急支持小组	jin ji zhi chi xiao zu	1
+紧急横渡线	jin ji heng du xian	1
+紧急殡葬服务	jin ji bin zang fu wu	1
+紧急煞车	jin ji sha che	1
+紧急照明	jin ji zhao ming	1
+紧急照明设备	jin ji zhao ming she bei	1
+紧急电话系统	jin ji dian hua xi tong	1
+紧急给水	jin ji ji shui	1
+紧急警报系统	jin ji jing bao xi tong	1
+累积性冲击	lei ji xing chong ji	1
+累积计量	lei ji ji liang	1
+累积雨量计	lei ji yu liang ji	1
+纠纷陈情	jiu fen chen qing	1
+纤维加劲	xian wei jia jin	1
+纤维加劲土壤	xian wei jia jin tu rang	1
+纤维加劲混凝土	xian wei jia jin hun ning tu	1
+纤维加劲黏土	xian wei jia jin nian tu	1
+纤维强化土壤	xian wei qiang hua tu rang	1
+纤维强化塑料	xian wei qiang hua su liao	1
+纤维强化塑料内衬	xian wei qiang hua su liao nei chen	1
+纤维强化塑料模具	xian wei qiang hua su liao mu ju	1
+纤维强化复合材料	xian wei qiang hua fu he cai liao	1
+纤维强化橡胶	xian wei qiang hua xiang jiao	1
+纤维强化金属	xian wei qiang hua jin shu	1
+纤维强化钛	xian wei qiang hua tai	1
+纤维强化黏土	xian wei qiang hua nian tu	1
+纤维挠曲应力	xian wei nao qu ying li	1
+纤维挠曲应变	xian wei nao qu ying bian	1
+纤维用量	xian wei yong liang	1
+纤维石膏板	xian wei shi gao ban	1
+纤维等值直径	xian wei deng zhi zhi jing	1
+纤维索	xian wei suo	1
+纤维质沥青排水管	xian wei zhi li qing pai shui guan	1
+纤维质泥炭	xian wei zhi ni tan	1
+纤维长径比	xian wei chang jing bi	1
+约制平差	yue zhi ping cha	1
+约制方程序	yue zhi fang cheng xu	1
+约定剂量	yue ding ji liang	1
+纵摇幅	zong yao fu	1
+纵断面木材	zong duan mian mu cai	1
+纸板管法	zhi ban guan fa	1
+线性效率系数	xian xing xiao lv xi shu	1
+组合大梁	zu he da liang	1
+组合应力	zu he ying li	1
+组合应变	zu he ying bian	1
+组合断面	zu he duan mian	1
+组合时间	zu he shi jian	1
+组合木料	zu he mu liao	1
+组合机构	zu he ji gou	1
+组合杆件	zu he gan jian	1
+组合构件	zu he gou jian	1
+组合构材	zu he gou cai	1
+组合样品	zu he yang pin	1
+组合桁架	zu he heng jia	1
+组合管线	zu he guan xian	1
+组合载重	zu he zai zhong	1
+组合采样	zu he cai yang	1
+组态状况明细	zu tai zhuang kuang ming xi	1
+组态管理	zu tai guan li	1
+组态设置权责机构	zu tai she zhi quan ze ji gou	1
+组态项目	zu tai xiang mu	1
+组成关联	zu cheng guan lian	1
+组立修正	zu li xiu zheng	1
+组立分析	zu li fen xi	1
+组立图	zu li tu	1
+组立支撑	zu li zhi cheng	1
+组装应力	zu zhuang ying li	1
+组装式螺旋梯	zu zhuang shi luo xuan ti	1
+组装接合	zu zhuang jie he	1
+组装接头	zu zhuang jie tou	1
+组装时间	zu zhuang shi jian	1
+组装构造	zu zhuang gou zao	1
+组装用螺栓	zu zhuang yong luo shuan	1
+组装线法制程	zu zhuang xian fa zhi cheng	1
+组装胶合剂	zu zhuang jiao he ji	1
+组装黏着剂	zu zhuang nian zhuo ji	1
+细丝连续性因数	xi si lian xu xing yin shu	1
+细丝重量比	xi si zhong liang bi	1
+细胞内酵素	xi bao nei jiao su	1
+细胞外酵素	xi bao wai jiao su	1
+细胞水	xi bao shui	1
+细菌床	xi jun chuang	1
+细菌腐蚀	xi jun fu shi	1
+细菌驯化	xi jun xun hua	1
+细部提案	xi bu ti an	1
+细部测量	xi bu ce liang	1
+细部规划	xi bu gui hua	1
+细部计划	xi bu ji hua	1
+细部计划图	xi bu ji hua tu	1
+细部计划规范	xi bu ji hua gui fan	1
+细部项目时程	xi bu xiang mu shi cheng	1
+细长粒料	xi chang li liao	1
+织品滤器	zhi pin lv qi	1
+经常肇事地点	jing chang zhao shi di dian	1
+经济发展方案	jing ji fa zhan fang an	1
+经济发展计划	jing ji fa zhan ji hua	1
+经济发展预测	jing ji fa zhan yu ce	1
+经济基础理论	jing ji ji chu li lun	1
+经济混凝土	jing ji hun ning tu	1
+经济规划师	jing ji gui hua shi	1
+经济诱因	jing ji you yin	1
+经济速率	jing ji su lv	1
+经界测量	jing jie ce liang	1
+经验批判主义	jing yan pi pan zhu yi	1
+结合余氯	jie he yu lv	1
+结合余氯法	jie he yu lv fa	1
+结合有效余氯	jie he you xiao yu lv	1
+结合有效氯	jie he you xiao lv	1
+结合氮	jie he dan	1
+结合藻纲	jie he zao gang	1
+结实断面	jie shi duan mian	1
+结实翼板	jie shi yi ban	1
+结实腹板	jie shi fu ban	1
+结晶结构	jie jing jie gou	1
+结案进程	jie an jin cheng	1
+绕射系数	rao she xi shu	1
+绕形心轴旋转	rao xing xin zhou xuan zhuan	1
+绕流水表	rao liu shui biao	1
+绕流表	rao liu biao	1
+绕越交通	rao yue jiao tong	1
+绕越道路	rao yue dao lu	1
+绕道行车	rao dao xing che	1
+绘图尺度	hui tu chi du	1
+绘图界限	hui tu jie xian	1
+绘图范围	hui tu fan wei	1
+绘图辅助工具	hui tu fu zhu gong ju	1
+绘画论	hui hua lun	1
+给水船	ji shui chuan	1
+绝对体积	jue dui ti ji	1
+绝对停止号志	jue dui ting zhi hao zhi	1
+绝对号志	jue dui hao zhi	1
+绝对地租	jue dui di zu	1
+绝对干燥	jue dui gan zao	1
+绝对方位	jue dui fang wei	1
+绝对最大弯矩	jue dui zui da wan ju	1
+绝对月变幅	jue dui yue bian fu	1
+绝对月温差	jue dui yue wen cha	1
+绝对比重	jue dui bi zhong	1
+绝对温差	jue dui wen cha	1
+绝对范围	jue dui fan wei	1
+绝对阻滞性	jue dui zu zhi xing	1
+绝对飞行高度	jue dui fei xing gao du	1
+绝热养护	jue re yang hu	1
+绝热状态	jue re zhuang tai	1
+统体因数	tong ti yin shu	1
+统体密度	tong ti mi du	1
+统体模数	tong ti mo shu	1
+统体比重	tong ti bi zhong	1
+统包厂商	tong bao chang shang	1
+统包订约	tong bao ding yue	1
+续接器	xu jie qi	1
+续接器套筒	xu jie qi tao tong	1
+续接器接合	xu jie qi jie he	1
+续接套筒	xu jie tao tong	1
+综合调度所	zong he diao du suo	1
+缀缝加劲材	zhui feng jia jin cai	1
+缀缝筋	zhui feng jin	1
+缀缝筋变位	zhui feng jin bian wei	1
+缀缝筋固定设施	zhui feng jin gu ding she shi	1
+缀缝筋套管	zhui feng jin tao guan	1
+缀缝筋插入器	zhui feng jin cha ru qi	1
+缆柱头	lan zhu tou	1
+缆索结构	lan suo jie gou	1
+缓冲材	huan chong cai	1
+编码测标	bian ma ce biao	1
+编纂图	bian zuan tu	1
+编纂底图	bian zuan di tu	1
+缘距比	yuan ju bi	1
+缠绕成型法	chan rao cheng xing fa	1
+缠绕成型间隙	chan rao cheng xing jian xi	1
+缩减损失	suo jian sun shi	1
+缩合剂	suo he ji	1
+缩合树脂	suo he shu zhi	1
+缩合系数	suo he xi shu	1
+缩合聚合	suo he ju he	1
+缩合聚合作用	suo he ju he zuo yong	1
+缩合聚合物	suo he ju he wu	1
+缩聚作用	suo ju zuo yong	1
+缺失改正责任期	que shi gai zheng ze ren qi	1
+缺氧反应器	que yang fan ying qi	1
+缺氧培养	que yang pei yang	1
+缺氧进程	que yang jin cheng	1
+罐形浮标	guan xing fu biao	1
+网络卫生	wang luo wei sheng	1
+网络实体系统	wang luo shi ti xi tong	1
+罗向定位台	luo xiang ding wei tai	1
+罗盘仪	luo pan yi	1
+罗盘仪法则	luo pan yi fa ze	1
+罢工现场劝阻上工	ba gong xian chang quan zu shang gong	1
+罢工现场纠察	ba gong xian chang jiu cha	1
+置换基础	zhi huan ji chu	1
+置换效率	zhi huan xiao lv	1
+置梁预留孔	zhi liang yu liu kong	1
+美化运动	mei hua yun dong	1
+美国分包商协会	mei guo fen bao shang xie hui	1
+美国总承包商协会	mei guo zong cheng bao shang xie hui	1
+美国施工规范协会	mei guo shi gong gui fan xie hui	1
+美国木材标准	mei guo mu cai biao zhun	1
+美国材料试验协会	mei guo cai liao shi yan xie hui	1
+美国混凝土学会	mei guo hun ning tu xue hui	1
+美国混凝土铺面协会	mei guo hun ning tu pu mian xie hui	1
+美国联邦公路总署	mei guo lian bang gong lu zong shu	1
+美国联邦援助公路法	mei guo lian bang yuan zhu gong lu fa	1
+美国联邦援助道路法	mei guo lian bang yuan zhu dao lu fa	1
+美国联邦航空署	mei guo lian bang hang kong shu	1
+美国营建产业学会	mei guo ying jian chan ye xue hui	1
+美国营造业同业公会	mei guo ying zao ye tong ye gong hui	1
+美国设计加施工协会	mei guo she ji jia shi gong xie hui	1
+美国钢构造学会	mei guo gang gou zao xue hui	1
+美学主义	mei xue zhu yi	1
+美工贴图	mei gong tie tu	1
+群众外包	qun zhong wai bao	1
+群聚发展	qun ju fa zhan	1
+群落多样性	qun luo duo yang xing	1
+耐久性因子	nai jiu xing yin zi	1
+耐冲撞设计	nai chong zhuang she ji	1
+耐化学性砖	nai hua xue xing zhuan	1
+耐火混凝土强度	nai huo hun ning tu qiang du	1
+耐灾社区	nai zai she qu	1
+耐电晕性	nai dian yun xing	1
+耐碱玻璃	nai jian bo li	1
+耐磨混凝土	nai mo hun ning tu	1
+耐震基础	nai zhen ji chu	1
+耐震接头	nai zhen jie tou	1
+耐震结构	nai zhen jie gou	1
+耗竭点	hao jie dian	1
+耦合插梢	ou he cha shao	1
+耦合梁	ou he liang	1
+耳用防护具	er yong fang hu ju	1
+联合因子	lian he yin zi	1
+联合基脚	lian he ji jiao	1
+联合挖泥机	lian he wa ni ji	1
+联合模型	lian he mo xing	1
+联结层	lian jie ceng	1
+联运票价	lian yun piao jia	1
+聚合都市	ju he du shi	1
+肇事位置文件	zhao shi wei zhi wen jian	1
+肇事地点图	zhao shi di dian tu	1
+背光透射复印	bei guang tou she fu yin	1
+背向散射	bei xiang san she	1
+背填保护	bei tian bao hu	1
+背填灌浆	bei tian guan jiang	1
+背撑混凝土	bei cheng hun ning tu	1
+背景空气品质	bei jing kong qi pin zhi	1
+背景空气品质监测站	bei jing kong qi pin zhi jian ce zhan	1
+背景音量	bei jing yin liang	1
+背电晕	bei dian yun	1
+背胶遮光底片	bei jiao zhe guang di pian	1
+背胶遮光软片	bei jiao zhe guang ruan pian	1
+胶体拌和机	jiao ti ban huo ji	1
+胶体混和机	jiao ti hun huo ji	1
+胶体灌浆	jiao ti guan jiang	1
+胶压木材	jiao ya mu cai	1
+胶合夹板	jiao he jia ban	1
+胶结式底层	jiao jie shi di ceng	1
+胶结材	jiao jie cai	1
+胶结梁	jiao jie liang	1
+胶结混合料	jiao jie hun he liao	1
+胶质氧化硅	jiao zhi yang hua gui	1
+胶质混凝土	jiao zhi hun ning tu	1
+胶质炸药	jiao zhi zha yao	1
+胶质粒	jiao zhi li	1
+胺基树脂	an ji shu zhi	1
+胺基甲酸盐杀虫剂	an ji jia suan yan sha chong ji	1
+能源品质	neng yuan pin zhi	1
+能源回收设备	neng yuan hui shou she bei	1
+能源密集度	neng yuan mi ji du	1
+能量函数	neng liang han shu	1
+能量平衡法	neng liang ping heng fa	1
+能量梯度线	neng liang ti du xian	1
+能量锋面	neng liang feng mian	1
+脆性钢材构件	cui xing gang cai gou jian	1
+脱卤作用	tuo lu zuo yong	1
+脱层应力	tuo ceng ying li	1
+脱气作用	tuo qi zuo yong	1
+脱氧作用	tuo yang zuo yong	1
+脱氮作用	tuo dan zuo yong	1
+脱水渠	tuo shui qu	1
+脱矿作用	tuo kuang zuo yong	1
+脱硫作用	tuo liu zuo yong	1
+脱硫菌	tuo liu jun	1
+脱碳酸作用	tuo tan suan zuo yong	1
+脱结应力	tuo jie ying li	1
+脱轨器	tuo gui qi	1
+脱轨系数	tuo gui xi shu	1
+脱轨转辙器	tuo gui zhuan zhe qi	1
+脱锰作用	tuo meng zuo yong	1
+脱附作用	tuo fu zuo yong	1
+腐化槽	fu hua cao	1
+腐朽木节	fu xiu mu jie	1
+腐熟槽	fu shu cao	1
+腐蚀性事业废弃物	fu shi xing shi ye fei qi wu	1
+腐蚀性二氧化碳	fu shi xing er yang hua tan	1
+腔体辐射	qiang ti fu she	1
+膈板作用	ge ban zuo yong	1
+膈版作用	ge ban zuo yong	1
+膜片式抽水机	mo pian shi chou shui ji	1
+膜状黏着剂	mo zhuang nian zhuo ji	1
+膨化污泥	peng hua wu ni	1
+膨胀埋入物	peng zhang mai ru wu	1
+膨胀套管	peng zhang tao guan	1
+膨胀床	peng zhang chuang	1
+膨胀性成分	peng zhang xing cheng fen	1
+膨胀性页岩	peng zhang xing ye yan	1
+膨胀性黏土	peng zhang xing nian tu	1
+膨胀水泥混凝土	peng zhang shui ni hun ning tu	1
+膨胀水泥灰浆	peng zhang shui ni hui jiang	1
+膨胀水泥砂浆	peng zhang shui ni sha jiang	1
+膨胀混凝土	peng zhang hun ning tu	1
+膨胀炉碴	peng zhang lu cha	1
+膨胀锚栓	peng zhang mao shuan	1
+膨胀高炉炉碴	peng zhang gao lu lu cha	1
+膨胀黏土粒料	peng zhang nian tu li liao	1
+自体体积变化	zi ti ti ji bian hua	1
+自体收缩	zi ti shou suo	1
+自体长度变化	zi ti chang du bian hua	1
+自共变异函数	zi gong bian yi han shu	1
+自动交换机电话系统	zi dong jiao huan ji dian hua xi tong	1
+自动切换开关	zi dong qie huan kai guan	1
+自动列车监督	zi dong lie che jian du	1
+自动列车调整	zi dong lie che tiao zheng	1
+自动列车运转设备	zi dong lie che yun zhuan she bei	1
+自动制图	zi dong zhi tu	1
+自动加压供水系统	zi dong jia ya gong shui xi tong	1
+自动压机	zi dong ya ji	1
+自动发声浮标	zi dong fa sheng fu biao	1
+自动号志	zi dong hao zhi	1
+自动喷雾机	zi dong pen wu ji	1
+自动导引捷运	zi dong dao yin jie yun	1
+自动导航设备	zi dong dao hang she bei	1
+自动循环控制	zi dong xun huan kong zhi	1
+自动撒水系统	zi dong sa shui xi tong	1
+自动收费系统	zi dong shou fei xi tong	1
+自动旋转陡槽	zi dong xuan zhuan dou cao	1
+自动气焰截割	zi dong qi yan jie ge	1
+自动水位计	zi dong shui wei ji	1
+自动水准仪	zi dong shui zhun yi	1
+自动滴定器	zi dong di ding qi	1
+自动烘干控制	zi dong hong gan kong zhi	1
+自动监测仪器	zi dong jian ce yi qi	1
+自动监测站	zi dong jian ce zhan	1
+自动确认提交	zi dong que ren ti jiao	1
+自动补偿器	zi dong bu chang qi	1
+自动计时开关	zi dong ji shi kai guan	1
+自动计量器	zi dong ji liang qi	1
+自动路线设置系统	zi dong lu xian she zhi xi tong	1
+自动运人系统	zi dong yun ren xi tong	1
+自动连接器	zi dong lian jie qi	1
+自动追踪功能	zi dong zhui zong gong neng	1
+自动配料机	zi dong pei liao ji	1
+自动配比控制	zi dong pei bi kong zhi	1
+自动配色	zi dong pei se	1
+自动闭塞制	zi dong bi se zhi	1
+自动马达起重机	zi dong ma da qi zhong ji	1
+自动验票闸门	zi dong yan piao zha men	1
+自流含水层	zi liu han shui ceng	1
+自营性生物	zi ying xing sheng wu	1
+自营生物	zi ying sheng wu	1
+自行车补给站	zi xing che bu ji zhan	1
+自行车转乘	zi xing che zhuan cheng	1
+自行车道护栏	zi xing che dao hu lan	1
+自行车道栏杆	zi xing che dao lan gan	1
+自行车骑士休息区	zi xing che qi shi xiu xi qu	1
+自订功能表	zi ding gong neng biao	1
+自订安装	zi ding an zhuang	1
+自记潮位站	zi ji chao wei zhan	1
+自转圈	zi zhuan quan	1
+自适性采样	zi shi xing cai yang	1
+自选分包商	zi xuan fen bao shang	1
+至圣室	zhi sheng shi	1
+致密混凝土	zhi mi hun ning tu	1
+致癌有机物	zhi ai you ji wu	1
+舒适度范围	shu shi du fan wei	1
+舒适指数	shu shi zhi shu	1
+舒适方程序	shu shi fang cheng xu	1
+舒适期望值	shu shi qi wang zhi	1
+舒适期望值的影响因素	shu shi qi wang zhi de ying xiang yin su	1
+舒适通风	shu shi tong feng	1
+航向灯	hang xiang deng	1
+航向隔离	hang xiang ge li	1
+航照判读	hang zhao pan du	1
+航空像片	hang kong xiang pian	1
+航空制图摄影机	hang kong zhi tu she ying ji	1
+航空制图相机	hang kong zhi tu xiang ji	1
+航空器噪音	hang kong qi zao yin	1
+航空地面标灯	hang kong di mian biao deng	1
+航空地面灯光	hang kong di mian deng guang	1
+航空控制设施	hang kong kong zhi she shi	1
+航空摄影机	hang kong she ying ji	1
+航空数字摄影机	hang kong shu zi she ying ji	1
+航空数字相机	hang kong shu zi xiang ji	1
+航空无线电助航服务	hang kong wu xian dian zhu hang fu wu	1
+航空无线电设施	hang kong wu xian dian she shi	1
+航空标志	hang kong biao zhi	1
+航空水准测量	hang kong shui zhun ce liang	1
+航空相机	hang kong xiang ji	1
+航空站标点	hang kong zhan biao dian	1
+航空运输机场	hang kong yun shu ji chang	1
+航空进口站	hang kong jin kou zhan	1
+航空遥感探测	hang kong yao gan tan ce	1
+航管业务	hang guan ye wu	1
+航行最低水深	hang xing zui di shui shen	1
+航行辅助设备	hang xing fu zhu she bei	1
+航路图表	hang lu tu biao	1
+航路搜索雷达	hang lu sou suo lei da	1
+航路灯标	hang lu deng biao	1
+航路管制中心	hang lu guan zhi zhong xin	1
+航路管制雷达	hang lu guan zhi lei da	1
+航道浮标	hang dao fu biao	1
+舱位装载图	cang wei zhuang zai tu	1
+舱式岸壁	cang shi an bi	1
+舱式隔墙	cang shi ge qiang	1
+船坞排水涵洞	chuan wu pai shui han dong	1
+船头护垫	chuan tou hu dian	1
+船底卸泥门	chuan di xie ni men	1
+船形尾部	chuan xing wei bu	1
+色度值	se du zhi	1
+色彩图	se cai tu	1
+色彩恒定	se cai heng ding	1
+色彩梯度	se cai ti du	1
+色彩模型	se cai mo xing	1
+色彩渐层	se cai jian ceng	1
+色彩真实度	se cai zhen shi du	1
+色彩维度	se cai wei du	1
+色彩轮	se cai lun	1
+色素测速法	se su ce su fa	1
+色觉不足	se jue bu zu	1
+艺术石材制品	yi shu shi cai zhi pin	1
+艺术装修	yi shu zhuang xiu	1
+艺术贴图	yi shu tie tu	1
+芯板材	xin ban cai	1
+苄烷铵	bian wan an	1
+苏利菌	su li jun	1
+苛性碱度	ke xing jian du	1
+苛性腐蚀	ke xing fu shi	1
+苛求性菌	ke qiu xing jun	1
+英制热量单位	ying zhi re liang dan wei	1
+英式砌砖法	ying shi qi zhuan fa	1
+范格公式	fan ge gong shi	1
+范格热舒适方程序	fan ge re shu shi fang cheng xu	1
+范畴变更	fan chou bian geng	1
+荚膜染色	jia mo ran se	1
+获取协商	huo qu xie shang	1
+获取流程	huo qu liu cheng	1
+获取策略	huo qu ce lve	1
+获取规划	huo qu gui hua	1
+获取计划	huo qu ji hua	1
+获取计划审查	huo qu ji hua shen cha	1
+菱形交流道	ling xing jiao liu dao	1
+萃取柱	cui qu zhu	1
+萃取试验	cui qu shi yan	1
+营业线	ying ye xian	1
+营业车辆	ying ye che liang	1
+营养缺陷型微生物	ying yang que xian xing wei sheng wu	1
+营建产品	ying jian chan pin	1
+营建废弃物回填	ying jian fei qi wu hui tian	1
+营建废弃物回收	ying jian fei qi wu hui shou	1
+营建废弃物管理	ying jian fei qi wu guan li	1
+营建成本	ying jian cheng ben	1
+营建抵押	ying jian di ya	1
+营建抵押贷款	ying jian di ya dai kuan	1
+营建法规	ying jian fa gui	1
+营建物价指数	ying jian wu jia zhi shu	1
+营建生命周期	ying jian sheng ming zhou qi	1
+营建管理	ying jian guan li	1
+营建管理代理业主	ying jian guan li dai li ye zhu	1
+营建管理契约	ying jian guan li qi yue	1
+营建管理者	ying jian guan li zhe	1
+营建管理计划	ying jian guan li ji hua	1
+营建管理费加可补偿费	ying jian guan li fei jia ke bu chang fei	1
+营建管理费用	ying jian guan li fei yong	1
+营建管理顾问	ying jian guan li gu wen	1
+营建系统	ying jian xi tong	1
+营建编码系统	ying jian bian ma xi tong	1
+营建财产	ying jian cai chan	1
+营建资产	ying jian zi chan	1
+营建资源	ying jian zi yuan	1
+营建项目	ying jian xiang mu	1
+营建项目生命周期	ying jian xiang mu sheng ming zhou qi	1
+营建项目管理	ying jian xiang mu guan li	1
+营造综合险	ying zao zong he xian	1
+落水头渗透计	luo shui tou shen tou ji	1
+落潮滩	luo chao tan	1
+蒸发冷却水塔	zheng fa leng que shui ta	1
+蒸发势	zheng fa shi	1
+蒸发延缓剂	zheng fa yan huan ji	1
+蒸木油	zheng mu you	1
+蒸汽冷凝器	zheng qi leng ning qi	1
+蒸汽反应器	zheng qi fan ying qi	1
+蒸馏瓶	zheng liu ping	1
+蓄电式起重机	xu dian shi qi zhong ji	1
+蓝婴症	lan ying zheng	1
+藻类收成	zao lei shou cheng	1
+藻类氧化池	zao lei yang hua chi	1
+藻类生长潜势	zao lei sheng zhang qian shi	1
+虚作业	xu zuo ye	1
+虚实集成系统	xu shi ji cheng xi tong	1
+虚比重	xu bi zhong	1
+蚌壳式吊挖机	bang ke shi diao wa ji	1
+蚌壳式抓斗	bang ke shi zhua dou	1
+蚌壳式抓斗机	bang ke shi zhua dou ji	1
+蚌壳式挖泥机	bang ke shi wa ni ji	1
+蛋形下水道	dan xing xia shui dao	1
+蛮横主义	man heng zhu yi	1
+蜂巢型钢承板	feng chao xing gang cheng ban	1
+蜂巢式圆顶	feng chao shi yuan ding	1
+螯合作用	ao he zuo yong	1
+螺丝梢	luo si shao	1
+螺杆套管	luo gan tao guan	1
+螺栓套管	luo shuan tao guan	1
+螺栓接合	luo shuan jie he	1
+螺栓接头	luo shuan jie tou	1
+螺栓组	luo shuan zu	1
+螺栓续接	luo shuan xu jie	1
+螺栓锁固把手	luo shuan suo gu ba shou	1
+行动建筑	xing dong jian zhu	1
+行动绘画	xing dong hui hua	1
+行动项标记	xing dong xiang biao ji	1
+行动项目	xing dong xiang mu	1
+行政区界	xing zheng qu jie	1
+行政变更	xing zheng bian geng	1
+行政管理费	xing zheng guan li fei	1
+行政结案	xing zheng jie an	1
+行李体积限制	xing li ti ji xian zhi	1
+行李输送及分送系统	xing li shu song ji fen song xi tong	1
+行李重量限制	xing li zhong liang xian zhi	1
+行车命令	xing che ming ling	1
+行车型态	xing che xing tai	1
+行车型态测定	xing che xing tai ce ding	1
+衣着量	yi zhuo liang	1
+补付款	bu fu kuan	1
+补偿放水	bu chang fang shui	1
+补偿洋流	bu chang yang liu	1
+补充文档	bu chong wen dang	1
+表水层	biao shui ceng	1
+表皮蒸散	biao pi zheng san	1
+表观内聚力	biao guan nei ju li	1
+表观力	biao guan li	1
+表观色	biao guan se	1
+表面吸音涂层	biao mian xi yin tu ceng	1
+表面气孔	biao mian qi kong	1
+衰减因子	shuai jian yin zi	1
+衰变系列	shuai bian xi lie	1
+衰退区域	shuai tui qu yu	1
+衰退地区	shuai tui di qu	1
+袋滤式集尘器	dai lv shi ji chen qi	1
+袪水系统	qu shui xi tong	1
+裂缝延伸率	lie feng yan shen lv	1
+裂缝开口位移准则	lie feng kai kou wei yi zhun ze	1
+裂缝开口位移试验	lie feng kai kou wei yi shi yan	1
+裂缝挫屈	lie feng cuo qu	1
+裂缝控制钢筋	lie feng kong zhi gang jin	1
+裂缝检查器	lie feng jian cha qi	1
+裂缝计	lie feng ji	1
+裂解触媒	lie jie chu mei	1
+装修线脚	zhuang xiu xian jiao	1
+装土机	zhuang tu ji	1
+装配标记	zhuang pei biao ji	1
+装配示意图	zhuang pei shi yi tu	1
+装饰性弧形托座	zhuang shi xing hu xing tuo zuo	1
+装饰用树脂地坪	zhuang shi yong shu zhi di ping	1
+裸玻璃	luo bo li	1
+裸装货物	luo zhuang huo wu	1
+褐气都市	he qi du shi	1
+褐色变	he se bian	1
+褶形钢板	zhe xing gang ban	1
+要径作业	yao jing zuo ye	1
+要径进度表	yao jing jin du biao	1
+覆被因子	fu bei yin zi	1
+覆被因数	fu bei yin shu	1
+观众座位	guan zhong zuo wei	1
+观测手簿	guan ce shou bu	1
+观测纪录表	guan ce ji lu biao	1
+规格尺寸木材	gui ge chi cun mu cai	1
+规格木材	gui ge mu cai	1
+规格材	gui ge cai	1
+规格裁切料	gui ge cai qie liao	1
+视准线法	shi zhun xian fa	1
+视准轴校正因子	shi zhun zhou jiao zheng yin zi	1
+视准轴误差	shi zhun zhou wu cha	1
+视图上的交点	shi tu shang de jiao dian	1
+视太阳时	shi tai yang shi	1
+视差差值	shi cha cha zhi	1
+视平均自由径	shi ping jun zi you jing	1
+视弹性模数	shi tan xing mo shu	1
+角度化算	jiao du hua suan	1
+角度单位	jiao du dan wei	1
+角度因数	jiao du yin shu	1
+角度归算	jiao du gui suan	1
+角度标注	jiao du biao zhu	1
+角度观测方程序	jiao du guan ce fang cheng xu	1
+角点侦测	jiao dian zhen ce	1
+角质层蒸散	jiao zhi ceng zheng san	1
+角钢重量	jiao gang zhong liang	1
+解析制图仪	jie xi zhi tu yi	1
+解析摄影测量	jie xi she ying ce liang	1
+解析测图仪	jie xi ce tu yi	1
+解析立体制图仪	jie xi li ti zhi tu yi	1
+解析立体测图仪	jie xi li ti ce tu yi	1
+解离常数	jie li chang shu	1
+解除动员	jie chu dong yuan	1
+触压成型	chu ya cheng xing	1
+触压黏合剂	chu ya nian he ji	1
+触媒毒化	chu mei du hua	1
+触媒氧化	chu mei yang hua	1
+触媒焚化炉	chu mei fen hua lu	1
+触媒燃烧	chu mei ran shao	1
+触媒转化器	chu mei zhuan hua qi	1
+计价规定	ji jia gui ding	1
+计程费率制	ji cheng fei lv zhi	1
+计量槽	ji liang cao	1
+认证木材	ren zheng mu cai	1
+认识论的隐喻	ren shi lun de yin yu	1
+议程项目	yi cheng xiang mu	1
+许可起飞总重	xu ke qi fei zong zhong	1
+设备供应中心	she bei gong ying zhong xin	1
+设备保险	she bei bao xian	1
+设备单位成本	she bei dan wei cheng ben	1
+设备因子估价法	she bei yin zi gu jia fa	1
+设备租用成本	she bei zu yong cheng ben	1
+设施上位计划	she shi shang wei ji hua	1
+设施声明	she shi sheng ming	1
+设施手册	she shi shou ce	1
+设施数据声明	she shi shu ju sheng ming	1
+设施现况调查	she shi xian kuang diao cha	1
+设施相关服务	she shi xiang guan fu wu	1
+设计位移	she ji wei yi	1
+设计剪力	she ji jian li	1
+设计力矩	she ji li ju	1
+设计加施工	she ji jia shi gong	1
+设计加施工厂商	she ji jia shi gong chang shang	1
+设计加施工契约	she ji jia shi gong qi yue	1
+设计加施工订约	she ji jia shi gong ding yue	1
+设计区段	she ji qu duan	1
+设计反应谱	she ji fan ying pu	1
+设计发展阶段	she ji fa zhan jie duan	1
+设计可行性	she ji ke xing xing	1
+设计后施工	she ji hou shi gong	1
+设计回归期	she ji hui gui qi	1
+设计审查协定	she ji shen cha xie ding	1
+设计寿龄	she ji shou ling	1
+设计层间变位比	she ji ceng jian bian wei bi	1
+设计建造之统包契约	she ji jian zao zhi tong bao qi yue	1
+设计承揽商	she ji cheng lan shang	1
+设计文档套组	she ji wen dang tao zu	1
+设计施工契约	she ji shi gong qi yue	1
+设计暴雨	she ji bao yu	1
+设计替代方案研究	she ji ti dai fang an yan jiu	1
+设计沥青含量	she ji li qing han liang	1
+设计波	she ji bo	1
+设计洪水历线	she ji hong shui li xian	1
+设计洪水流量	she ji hong shui liu liang	1
+设计潮位	she ji chao wei	1
+设计用水量	she ji yong shui liang	1
+设计目标年	she ji mu biao nian	1
+设计等效温差	she ji deng xiao wen cha	1
+设计车型	she ji che xing	1
+设计车道	she ji che dao	1
+设计载重	she ji zai zhong	1
+设计载重组合	she ji zai zhong zu he	1
+设计进程	she ji jin cheng	1
+设计速率	she ji su lv	1
+设计采购建造	she ji cai gou jian zao	1
+设计采购建造之统包	she ji cai gou jian zao zhi tong bao	1
+设计采购施工管理契约	she ji cai gou shi gong guan li qi yue	1
+设计重现期	she ji chong xian qi	1
+设计集成师	she ji ji cheng shi	1
+设计高水位	she ji gao shui wei	1
+证照过期	zheng zhao guo qi	1
+试运转测试者	shi yun zhuan ce shi zhe	1
+询标者	xun biao zhe	1
+详细估价	xiang xi gu jia	1
+详细施工进度表	xiang xi shi gong jin du biao	1
+误差椭圆	wu cha tuo yuan	1
+误差配赋	wu cha pei fu	1
+诱惑性危害	you huo xing wei hai	1
+调光控制系统	tiao guang kong zhi xi tong	1
+调剂槽	tiao ji cao	1
+调剂设备	tiao ji she bei	1
+调匀槽	tiao yun cao	1
+调匀池	tiao yun chi	1
+调整板	tiao zheng ban	1
+调节水池	tiao jie shui chi	1
+调节配水池	tiao jie pei shui chi	1
+调适策略	tiao shi ce lve	1
+调适能力	tiao shi neng li	1
+贝莱土	bei lai tu	1
+负弯矩预力索	fu wan ju yu li suo	1
+负弯矩预力腱	fu wan ju yu li jian	1
+货柜化	huo gui hua	1
+货物港端口	huo wu gang duan kou	1
+货物装卸机	huo wu zhuang xie ji	1
+货运航空器	huo yun hang kong qi	1
+质量中心轴	zhi liang zhong xin zhou	1
+质量集中系统	zhi liang ji zhong xi tong	1
+购票证明单	gou piao zheng ming dan	1
+贮留槽	zhu liu cao	1
+贯穿容量	guan chuan rong liang	1
+贯穿指数	guan chuan zhi shu	1
+贯穿曲线	guan chuan qu xian	1
+贯穿点	guan chuan dian	1
+贴顶天花板	tie ding tian hua ban	1
+资产信息模型	zi chan xin xi mo xing	1
+资产信息管理	zi chan xin xi guan li	1
+资产信息需求	zi chan xin xi xu qiu	1
+资产所有权人	zi chan suo you quan ren	1
+资本门改善方案	zi ben men gai shan fang an	1
+赘余数	zhui yu shu	1
+赤纬不等	chi wei bu deng	1
+赤道平射投影	chi dao ping she tou ying	1
+赤道潮	chi dao chao	1
+赤道球面投影	chi dao qiu mian tou ying	1
+赤道麦卡托	chi dao mai ka tuo	1
+起爆信号	qi bao xin hao	1
+起爆炸药	qi bao zha yao	1
+起重机结构	qi zhong ji jie gou	1
+起重索	qi zhong suo	1
+起锚绞盘	qi mao jiao pan	1
+超敏黏土	chao min nian tu	1
+超渗降水	chao shen jiang shui	1
+超渗降雨	chao shen jiang yu	1
+超越期间	chao yue qi jian	1
+超静水压力	chao jing shui ya li	1
+超额双曲轨道速度	chao e shuang qu gui dao su du	1
+超高递减	chao gao di jian	1
+跌水人孔	die shui ren kong	1
+跌水段	die shui duan	1
+跌落曲线	die luo qu xian	1
+距离化算	ju li hua suan	1
+距离变形	ju li bian xing	1
+距离归算	ju li gui suan	1
+距离标记	ju li biao ji	1
+跨接联轨线	kua jie lian gui xian	1
+跨文化研究法	kua wen hua yan jiu fa	1
+跨月台转乘	kua yue tai zhuan cheng	1
+路产地役权	lu chan di yi quan	1
+路基反应系数	lu ji fan ying xi shu	1
+路基回弹模数设计值	lu ji hui tan mo shu she ji zhi	1
+路基建造	lu ji jian zao	1
+路基摩擦系数	lu ji mo ca xi shu	1
+路堑排水沟	lu qian pai shui gou	1
+路廊研究	lu lang yan jiu	1
+路拌密级配沥青面层	lu ban mi ji pei li qing mian ceng	1
+路拌粗级配沥青面层	lu ban cu ji pei li qing mian ceng	1
+路权废弃	lu quan fei qi	1
+路权征收	lu quan zheng shou	1
+路权征购	lu quan zheng gou	1
+路缘进水口	lu yuan jin shui kou	1
+路面边线	lu mian bian xian	1
+路面高突	lu mian gao tu	1
+身障保险	shen zhang bao xian	1
+车厢检修线群	che xiang jian xiu xian qun	1
+车厢驳船	che xiang bo chuan	1
+车用电话	che yong dian hua	1
+车轴单元	che zhou dan yuan	1
+车轴钢制钢筋	che zhou gang zhi gang jin	1
+车载号志	che zai hao zhi	1
+车载号志闭塞制	che zai hao zhi bi se zhi	1
+车辆公里	che liang gong li	1
+车辆减速器	che liang jian su qi	1
+车辆或财物受损之事故	che liang huo cai wu shou sun zhi shi gu	1
+车辆渡轮	che liang du lun	1
+车辆行驶净重	che liang xing shi jing zhong	1
+轨道不整容许度	gui dao bu zheng rong xu du	1
+轨道中心距离	gui dao zhong xin ju li	1
+轨道速限	gui dao su xian	1
+转向架中心盘	zhuan xiang jia zhong xin pan	1
+转向架框	zhuan xiang jia kuang	1
+转向架转盘	zhuan xiang jia zhuan pan	1
+转角圆滑镘刀	zhuan jiao yuan hua man dao	1
+转角镘刀	zhuan jiao man dao	1
+轮作用水	lun zuo yong shui	1
+轮流投标	lun liu tou biao	1
+轮背距测规	lun bei ju ce gui	1
+轴力图	zhou li tu	1
+轴力杆件	zhou li gan jian	1
+轴压应力	zhou ya ying li	1
+轴向变形	zhou xiang bian xing	1
+轴向强度	zhou xiang qiang du	1
+轴向杆件力	zhou xiang gan jian li	1
+轴向缠丝法	zhou xiang chan si fa	1
+轴向阻抗	zhou xiang zu kang	1
+轴流式叶片	zhou liu shi ye pian	1
+轴系统	zhou xi tong	1
+轻框架结构	qing kuang jia jie gou	1
+载波相位观测量	zai bo xiang wei guan ce liang	1
+载物限制	zai wu xian zhi	1
+辅助传感器	fu zhu chuan gan qi	1
+辅助修船坞	fu zhu xiu chuan wu	1
+辅助坡	fu zhu po	1
+辅助基线	fu zhu ji xian	1
+辅助浮船坞	fu zhu fu chuan wu	1
+辅助视图	fu zhu shi tu	1
+辅助路线	fu zhu lu xian	1
+辅助车道	fu zhu che dao	1
+辅助道路	fu zhu dao lu	1
+辅助钢筋	fu zhu gang jin	1
+辐射直接效应	fu she zhi jie xiao ying	1
+辐散流	fu san liu	1
+输气剂	shu qi ji	1
+输气水泥	shu qi shui ni	1
+输气水硬性水泥	shu qi shui ying xing shui ni	1
+输气混凝土	shu qi hun ning tu	1
+输水系数	shu shui xi shu	1
+输泥管	shu ni guan	1
+输送带装载机	shu song dai zhuang zai ji	1
+输送设施	shu song she shi	1
+输送软管	shu song ruan guan	1
+辞源学	ci yuan xue	1
+辫状河川	bian zhuang he chuan	1
+边界层位移厚度	bian jie ceng wei yi hou du	1
+边界泉	bian jie quan	1
+边界灯	bian jie deng	1
+边界配置法	bian jie pei zhi fa	1
+边缘侦测	bian yuan zhen ce	1
+边缘波	bian yuan bo	1
+边缘线元	bian yuan xian yuan	1
+边缘萃取	bian yuan cui qu	1
+边缘链接	bian yuan lian jie	1
+边距比	bian ju bi	1
+迄克定律	qi ke ding lv	1
+过剩活性污泥	guo sheng huo xing wu ni	1
+过早硬化	guo zao ying hua	1
+过氧化二苯甲酰糊	guo yang hua er ben jia xian hu	1
+过滤敷料	guo lv fu liao	1
+过烧砖	guo shao zhuan	1
+过热降温	guo re jiang wen	1
+过超高	guo chao gao	1
+过量抽水	guo liang chou shui	1
+过量挠曲钢筋	guo liang nao qu gang jin	1
+过量水	guo liang shui	1
+过量泵送	guo liang beng song	1
+过量石灰法	guo liang shi hui fa	1
+过量石灰软化法	guo liang shi hui ruan hua fa	1
+过量空气	guo liang kong qi	1
+运土列车	yun tu lie che	1
+运土机具	yun tu ji ju	1
+运土设备	yun tu she bei	1
+运河船闸	yun he chuan zha	1
+运煤码头	yun mei ma tou	1
+运煤船舶	yun mei chuan bo	1
+运行报告摘要	yun xing bao gao zhai yao	1
+近似点	jin si dian	1
+近地点参数	jin di dian can shu	1
+近场面	jin chang mian	1
+近景摄影测量	jin jing she ying ce liang	1
+近碰撞	jin peng zhuang	1
+近铁道平交道标线	jin tie dao ping jiao dao biao xian	1
+近障碍物标线	jin zhang ai wu biao xian	1
+返原望远镜	fan yuan wang yuan jing	1
+返原透镜	fan yuan tou jing	1
+返向馈电	fan xiang kui dian	1
+进口压损	jin kou ya sun	1
+进口闸门	jin kou zha men	1
+进口验票闸门	jin kou yan piao zha men	1
+进场灯光系统	jin chang deng guang xi tong	1
+进场路线	jin chang lu xian	1
+进度超前	jin du chao qian	1
+进排交替活性污泥系统	jin pai jiao ti huo xing wu ni xi tong	1
+进料漏斗	jin liao lou dou	1
+进离场航线	jin li chang hang xian	1
+进路锁定	jin lu suo ding	1
+进路锁定自动解除	jin lu suo ding zi dong jie chu	1
+进近灯光	jin jin deng guang	1
+进近管制地带	jin jin guan zhi di dai	1
+进近管制进程	jin jin guan zhi jin cheng	1
+进近管制雷达	jin jin guan zhi lei da	1
+远距号志	yuan ju hao zhi	1
+远距碰撞	yuan ju peng zhuang	1
+远近点	yuan jin dian	1
+连体力学	lian ti li xue	1
+连接梁	lian jie liang	1
+连旱日数	lian han ri shu	1
+连续加劲铺面	lian xu jia jin pu mian	1
+连续喷涂法	lian xu pen tu fa	1
+连续基脚	lian xu ji jiao	1
+连续堤	lian xu di	1
+连续式培养	lian xu shi pei yang	1
+连续式污泥清除槽	lian xu shi wu ni qing chu cao	1
+连续式污泥清除池	lian xu shi wu ni qing chu chi	1
+连续式焚化炉	lian xu shi fen hua lu	1
+连续式空气监测计划	lian xu shi kong qi jian ce ji hua	1
+连续式输送带浓缩机	lian xu shi shu song dai nong suo ji	1
+连续式输送带脱水机	lian xu shi shu song dai tuo shui ji	1
+连续式钢筋混凝土铺面	lian xu shi gang jin hun ning tu pu mian	1
+连续式预铸混凝土排桩	lian xu shi yu zhu hun ning tu pai zhuang	1
+连续性仿真模式	lian xu xing fang zhen mo shi	1
+连续性纱	lian xu xing sha	1
+连续拉挤成型法	lian xu la ji cheng xing fa	1
+连续拱廊	lian xu gong lang	1
+连续排气监测系统	lian xu pai qi jian ce xi tong	1
+连续桁架	lian xu heng jia	1
+连续检查	lian xu jian cha	1
+连续流水槽	lian xu liu shui cao	1
+连续流沉淀池	lian xu liu chen dian chi	1
+连续浓度基准	lian xu nong du ji zhun	1
+连续消化	lian xu xiao hua	1
+连续溪流	lian xu xi liu	1
+连续灌溉	lian xu guan gai	1
+连续玻璃纤维	lian xu bo li xian wei	1
+连续监测站	lian xu jian ce zhan	1
+连续积层	lian xu ji ceng	1
+连续积层法	lian xu ji ceng fa	1
+连续索道	lian xu suo dao	1
+连续纤维丝毡	lian xu xian wei si zhan	1
+连续纤维股毡	lian xu xian wei gu zhan	1
+连续级配	lian xu ji pei	1
+连续色调	lian xu se diao	1
+连续萃取	lian xu cui qu	1
+连续输出	lian xu shu chu	1
+连续运行参考站	lian xu yun xing can kao zhan	1
+连续采样	lian xu cai yang	1
+连通廊道	lian tong lang dao	1
+迫近流	po jin liu	1
+迭亮式	die liang shi	1
+迭换回转灯	die huan hui zhuan deng	1
+退浆剂	tui jiang ji	1
+退潮延时	tui chao yan shi	1
+退潮渠道	tui chao qu dao	1
+退行运转	tui xing yun zhuan	1
+适应性再利用	shi ying xing zai li yong	1
+适应性建筑	shi ying xing jian zhu	1
+适应扩张	shi ying kuo zhang	1
+适应演变	shi ying yan bian	1
+适应酵素	shi ying jiao su	1
+适航证明书	shi hang zheng ming shu	1
+逃生滑道	tao sheng hua dao	1
+逃生舱口	tao sheng cang kou	1
+逃生路径	tao sheng lu jing	1
+逆代法	ni dai fa	1
+逆向公车专用道	ni xiang gong che zhuan yong dao	1
+逆向流	ni xiang liu	1
+逆流接触	ni liu jie chu	1
+选用超高	xuan yong chao gao	1
+透光层	tou guang ceng	1
+透气作用	tou qi zuo yong	1
+透气试验	tou qi shi yan	1
+透水系数	tou shui xi shu	1
+逐像元编修	zhu xiang yuan bian xiu	1
+逐像素编修	zhu xiang su bian xiu	1
+逐户收集系统	zhu hu shou ji xi tong	1
+递延维修	di yan wei xiu	1
+通信与号志设备室	tong xin yu hao zhi she bei shi	1
+通信及数据处理设备	tong xin ji shu ju chu li she bei	1
+通信回路	tong xin hui lu	1
+通信式列车控制系统	tong xin shi lie che kong zhi xi tong	1
+通信闭塞制	tong xin bi se zhi	1
+通勤路线	tong qin lu xian	1
+通勤运输服务	tong qin yun shu fu wu	1
+通气层	tong qi ceng	1
+通用色	tong yong se	1
+通电养护	tong dian yang hu	1
+通盘检讨	tong pan jian tao	1
+通风落差	tong feng luo cha	1
+速度系数	su du xi shu	1
+速限终点	su xian zhong dian	1
+速限解除	su xian jie chu	1
+造型石材	zao xing shi cai	1
+造型砖	zao xing zhuan	1
+造床水位	zao chuang shui wei	1
+造船码头	zao chuan ma tou	1
+造船船渠	zao chuan chuan qu	1
+逾期车票	yu qi che piao	1
+遇险信号枪	yu xian xin hao qiang	1
+遇险呼救信号	yu xian hu jiu xin hao	1
+道口拦挡	dao kou lan dang	1
+道碴作业	dao cha zuo ye	1
+道碴厚度	dao cha hou du	1
+道碴垫	dao cha dian	1
+道碴撒布机	dao cha sa bu ji	1
+道碴清筛机	dao cha qing shai ji	1
+道碴系数	dao cha xi shu	1
+道碴装载机	dao cha zhuang zai ji	1
+道碴轨道	dao cha gui dao	1
+道碴道床	dao cha dao chuang	1
+遵行方向	zun xing fang xiang	1
+避让船	bi rang chuan	1
+邻栋间隔	lin dong jian ge	1
+邻苯二甲酸二烯丙酯	lin ben er jia suan er xi bing zhi	1
+郊区迁移	jiao qu qian yi	1
+部分专用路权	bu fen zhuan yong lu quan	1
+都市再生	du shi zai sheng	1
+都市美化	du shi mei hua	1
+都市美化运动	du shi mei hua yun dong	1
+都市计划委员会	du shi ji hua wei yuan hui	1
+都市重建	du shi chong jian	1
+配比设计	pei bi she ji	1
+配水主管	pei shui zhu guan	1
+配水区	pei shui qu	1
+配水库	pei shui ku	1
+配水支管	pei shui zhi guan	1
+配水比	pei shui bi	1
+配水池	pei shui chi	1
+配水设备	pei shui she bei	1
+配水面积	pei shui mian ji	1
+配管工程	pei guan gong cheng	1
+配量比	pei liang bi	1
+酰胺纤维	xian an xian wei	1
+酵素活性	jiao su huo xing	1
+酸化作用	suan hua zuo yong	1
+酸回收	suan hui shou	1
+酸性废污	suan xing fei wu	1
+酸性烟柱	suan xing yan zhu	1
+酸性萃取剂	suan xing cui qu ji	1
+酸性降水	suan xing jiang shui	1
+酸沉降	suan chen jiang	1
+酸液滴	suan ye di	1
+酸生成	suan sheng cheng	1
+酸生成菌	suan sheng cheng jun	1
+酸矿排水	suan kuang pai shui	1
+酸碱催化	suan jian cui hua	1
+酸薄雾	suan bo wu	1
+酸蚀刻	suan shi ke	1
+醇酸塑料	chun suan su liao	1
+里程标	li cheng biao	1
+重划指定	chong hua zhi ding	1
+重划设计	chong hua she ji	1
+重力修正	zhong li xiu zheng	1
+重铬酸盐值	chong ge suan yan zhi	1
+重铬酸盐需氧量	chong ge suan yan xu yang liang	1
+野外空白	ye wai kong bai	1
+野外鉴定	ye wai jian ding	1
+金钢砂	jin gang sha	1
+鉴界测量	jian jie ce liang	1
+针盘量规	zhen pan liang gui	1
+钉孔隙	ding kong xi	1
+钙硬度	gai ying du	1
+钟浮标	zhong fu biao	1
+钢浪板	gang lang ban	1
+钢球磨石机	gang qiu mo shi ji	1
+钢筋伸展	gang jin shen zhan	1
+钢筋位置因数	gang jin wei zhi yin shu	1
+钢筋切断点	gang jin qie duan dian	1
+钢筋加工者	gang jin jia gong zhe	1
+钢筋垫架	gang jin dian jia	1
+钢筋尺寸因数	gang jin chi cun yin shu	1
+钢筋尺度因数	gang jin chi du yin shu	1
+钢筋支座	gang jin zhi zuo	1
+钢筋支架	gang jin zhi jia	1
+钢筋断面积	gang jin duan mian ji	1
+钢筋有效面积	gang jin you xiao mian ji	1
+钢筋端部对接续接套	gang jin duan bu dui jie xu jie tao	1
+钢筋网幕	gang jin wang mu	1
+钢筋表	gang jin biao	1
+钢筋间隔器	gang jin jian ge qi	1
+钢索吊车	gang suo diao che	1
+钢索同位性	gang suo tong wei xing	1
+钢索架设	gang suo jia she	1
+钢线网水泥	gang xian wang shui ni	1
+钢绳冲钻机	gang sheng chong zuan ji	1
+钢缆架设	gang lan jia she	1
+钢腱伸长	gang jian shen chang	1
+钱德勒周期	qian de le zhou qi	1
+钱德拉塞卡方程序	qian de la sai ka fang cheng xu	1
+钳支承	qian zhi cheng	1
+钻土器	zuan tu qi	1
+钻头取出器	zuan tou qu chu qi	1
+钻头打捞器	zuan tou da lao qi	1
+钻头索	zuan tou suo	1
+钻头量规	zuan tou liang gui	1
+钻孔性能	zuan kong xing neng	1
+钻孔架	zuan kong jia	1
+钻孔样品	zuan kong yang pin	1
+钻孔样本	zuan kong yang ben	1
+钻孔测量	zuan kong ce liang	1
+钻孔配置	zuan kong pei zhi	1
+钻岩机	zuan yan ji	1
+钻心试体	zuan xin shi ti	1
+钻心试验	zuan xin shi yan	1
+钻心采样	zuan xin cai yang	1
+钻心采样梁	zuan xin cai yang liang	1
+钻掘墩柱	zuan jue dun zhu	1
+钻掘推进导管	zuan jue tui jin dao guan	1
+钻掘桩	zuan jue zhuang	1
+钻掘沉箱	zuan jue chen xiang	1
+钻掘隧道	zuan jue sui dao	1
+钻掘隧道工法	zuan jue sui dao gong fa	1
+钻探船	zuan tan chuan	1
+钻探采样	zuan tan cai yang	1
+钻机架	zuan ji jia	1
+钻炸工法	zuan zha gong fa	1
+钻石形交流道	zuan shi xing jiao liu dao	1
+钻石形金属网格	zuan shi xing jin shu wang ge	1
+钻石研磨	zuan shi yan mo	1
+钻石钻头	zuan shi zuan tou	1
+钻石锥头硬度试验	zuan shi zhui tou ying du shi yan	1
+钻石锯	zuan shi ju	1
+钻石锯片	zuan shi ju pian	1
+钻进速	zuan jin su	1
+铁制铸件	tie zhi zhu jian	1
+铁铝酸四钙	tie lv suan si gai	1
+铁铝钙化合物	tie lv gai hua he wu	1
+铆钉头	mao ding tou	1
+铆钉头型模具	mao ding tou xing mo ju	1
+铆钉边距	mao ding bian ju	1
+铝制条状天花板	lv zhi tiao zhuang tian hua ban	1
+铝制框格天花板	lv zhi kuang ge tian hua ban	1
+铝制正交异向性面板	lv zhi zheng jiao yi xiang xing mian ban	1
+铝制铸件	lv zhi zhu jian	1
+铝承板	lv cheng ban	1
+铝板天花板	lv ban tian hua ban	1
+铝氧纤维	lv yang xian wei	1
+铝矾土处理	lv fan tu chu li	1
+铝质异型嵌板	lv zhi yi xing qian ban	1
+铝质顶缘	lv zhi ding yuan	1
+铝酸盐混凝土	lv suan yan hun ning tu	1
+铝酸钙水泥	lv suan gai shui ni	1
+铝锻造	lv duan zao	1
+铬污染	ge wu ran	1
+铲面机	chan mian ji	1
+铸制台	zhu zhi tai	1
+铸制场	zhu zhi chang	1
+铸模树脂	zhu mu shu zhi	1
+铸模树脂特性	zhu mu shu zhi te xing	1
+铸造金属	zhu zao jin shu	1
+铸铝盖板	zhu lv gai ban	1
+链切断	lian qie duan	1
+链接公车	lian jie gong che	1
+链接座椅	lian jie zuo yi	1
+链接物	lian jie wu	1
+链接用角钢	lian jie yong jiao gang	1
+链接设备	lian jie she bei	1
+链斗式挖泥机	lian dou shi wa ni ji	1
+链斗式挖泥船	lian dou shi wa ni chuan	1
+错化作用	cuo hua zuo yong	1
+错合作用	cuo he zuo yong	1
+错合剂	cuo he ji	1
+错开式接头	cuo kai shi jie tou	1
+错离子	cuo li zi	1
+错离子滴定法	cuo li zi di ding fa	1
+锚位浮标	mao wei fu biao	1
+锚定变形	mao ding bian xing	1
+锚定块	mao ding kuai	1
+锚定大梁	mao ding da liang	1
+锚定套	mao ding tao	1
+锚定套件	mao ding tao jian	1
+锚定式板桩岸壁	mao ding shi ban zhuang an bi	1
+锚定损失	mao ding sun shi	1
+锚定握裹应力	mao ding wo guo ying li	1
+锚定板	mao ding ban	1
+锚定板桩	mao ding ban zhuang	1
+锚定滑动	mao ding hua dong	1
+锚定滑动损失	mao ding hua dong sun shi	1
+锚定滑移	mao ding hua yi	1
+锚定用混凝土块	mao ding yong hun ning tu kuai	1
+锚定组件	mao ding zu jian	1
+锚定螺帽	mao ding luo mao	1
+锚定螺栓	mao ding luo shuan	1
+锚定设备	mao ding she bei	1
+锚定设施	mao ding she shi	1
+锚定长度	mao ding chang du	1
+锚栓受应力	mao shuan shou ying li	1
+锚栓抗拉拔强度	mao shuan kang la ba qiang du	1
+锚栓拔出强度	mao shuan ba chu qiang du	1
+锚栓群	mao shuan qun	1
+锚栓试验	mao shuan shi yan	1
+锚栓锚定钢筋	mao shuan mao ding gang jin	1
+锚泊距离	mao bo ju li	1
+锚炼固定浮船坞	mao lian gu ding fu chuan wu	1
+锚碇钢腱	mao ding gang jian	1
+锚碇防护	mao ding fang hu	1
+锤入阻抗	chui ru zu kang	1
+锤击式场铸桩	chui ji shi chang zhu zhuang	1
+锤击桩	chui ji zhuang	1
+锤击椿	chui ji chun	1
+锥式碎石机	zhui shi sui shi ji	1
+锥形拌和机	zhui xing ban huo ji	1
+锥形梢	zhui xing shao	1
+锥状堆积	zhui zhuang dui ji	1
+锥状螺栓	zhui zhuang luo shuan	1
+锯缝机	ju feng ji	1
+镀铝钢	du lv gang	1
+镀面钢	du mian gang	1
+镉中毒	ge zhong du	1
+镶边地垫	xiang bian di dian	1
+长方形会堂	chang fang xing hui tang	1
+长方形教堂	chang fang xing jiao tang	1
+长期曝露	chang qi pu lu	1
+长期辐射效应	chang qi fu she xiao ying	1
+门修复	men xiu fu	1
+门开指示灯	men kai zhi shi deng	1
+门扇及门樘	men shan ji men tang	1
+闭口港	bi kou gang	1
+闭口港船闸	bi kou gang chuan zha	1
+闭合块	bi he kuai	1
+闭合导线	bi he dao xian	1
+闭合式肋条	bi he shi lei tiao	1
+闭合循环	bi he xun huan	1
+闭合循环灌浆	bi he xun huan guan jiang	1
+闭合接头	bi he jie tou	1
+闭合曲线	bi he qu xian	1
+闭合环榫	bi he huan sun	1
+闭合箱形断面	bi he xiang xing duan mian	1
+闭合索	bi he suo	1
+闭塞代用法	bi se dai yong fa	1
+闭塞号志	bi se hao zhi	1
+闭路电视设备	bi lu dian shi she bei	1
+间歇溪流	jian xie xi liu	1
+间隔零件	jian ge ling jian	1
+防损成本	fang sun cheng ben	1
+防握裹物质	fang wo guo wu zhi	1
+防水的建筑物	fang shui de jian zhu wu	1
+防洪阀	fang hong fa	1
+防滑加固木条	fang hua jia gu mu tiao	1
+防潜变桩	fang qian bian zhuang	1
+防潮涂布	fang chao tu bu	1
+防火被覆施作	fang huo bei fu shi zuo	1
+防爆设施	fang bao she shi	1
+防爬器	fang pa qi	1
+防脱护轨	fang tuo hu gui	1
+防蚀处理	fang shi chu li	1
+防蚀涂装	fang shi tu zhuang	1
+防裂钢筋	fang lie gang jin	1
+防雪崩林	fang xue beng lin	1
+防黏结	fang nian jie	1
+防黏结物质	fang nian jie wu zhi	1
+阳离子交换能力	yang li zi jiao huan neng li	1
+阳离子分析	yang li zi fen xi	1
+阳离子界面活性剂	yang li zi jie mian huo xing ji	1
+阳离子聚电解质	yang li zi ju dian jie zhi	1
+阳离子胶凝剂	yang li zi jiao ning ji	1
+阳离子高分子电解质	yang li zi gao fen zi dian jie zhi	1
+阴极抑制剂	yin ji yi zhi ji	1
+阴极防蚀	yin ji fang shi	1
+阴极防蚀法	yin ji fang shi fa	1
+阴离子胶凝剂	yin li zi jiao ning ji	1
+阶梯式曝气器	jie ti shi pu qi qi	1
+阻力公式	zu li gong shi	1
+阻力发散	zu li fa san	1
+阻塞工法	zu se gong fa	1
+阻尼谐和运动	zu ni xie he yun dong	1
+阻水层	zu shui ceng	1
+阻流板	zu liu ban	1
+阿隆索区位理论	a long suo qu wei li lun	1
+附加参数	fu jia can shu	1
+附加常数	fu jia chang shu	1
+附属配件组成架构	fu shu pei jian zu cheng jia gou	1
+附带利益	fu dai li yi	1
+降低活性	jiang di huo xing	1
+降级回收	jiang ji hui shou	1
+限制层	xian zhi ceng	1
+限制性调度	xian zhi xing diao du	1
+限制标志	xian zhi biao zhi	1
+限制结构	xian zhi jie gou	1
+限制运动	xian zhi yun dong	1
+除害威	chu hai wei	1
+除盐作用	chu yan zuo yong	1
+除草定	chu cao ding	1
+陶瓷固化	tao ci gu hua	1
+陶瓷材料结合键	tao ci cai liao jie he jian	1
+陶瓷过滤器	tao ci guo lv qi	1
+陶瓷黏着剂	tao ci nian zhuo ji	1
+陷入空气	xian ru kong qi	1
+隆起海岸	long qi hai an	1
+隐含能源	yin han neng yuan	1
+隐藏式桥墩	yin cang shi qiao dun	1
+隐藏配线	yin cang pei xian	1
+隔幕灌浆	ge mu guan jiang	1
+隔板式曝气器	ge ban shi pu qi qi	1
+隔热混凝土墙	ge re hun ning tu qiang	1
+隔膜式定量泵	ge mo shi ding liang beng	1
+隔膜式曝气设备	ge mo shi pu qi she bei	1
+隔音地板	ge yin di ban	1
+隔音材	ge yin cai	1
+障碍反光杆	zhang ai fan guang gan	1
+隧道式船坞	sui dao shi chuan wu	1
+集中力矩	ji zhong li ju	1
+集中式车辆控制	ji zhong shi che liang kong zhi	1
+集中载重	ji zhong zai zhong	1
+集会堂	ji hui tang	1
+集体等效剂量	ji ti deng xiao ji liang	1
+集力构件	ji li gou jian	1
+集尘雾器	ji chen wu qi	1
+集成防撞垫块	ji cheng fang zhuang dian kuai	1
+集散街道	ji san jie dao	1
+集散道路	ji san dao lu	1
+集水渠道	ji shui qu dao	1
+集水管	ji shui guan	1
+集水系统	ji shui xi tong	1
+集汇道路系统	ji hui dao lu xi tong	1
+集电设备	ji dian she bei	1
+集电靴	ji dian xue	1
+集约城市	ji yue cheng shi	1
+集运系统	ji yun xi tong	1
+雇主代理人	gu zhu dai li ren	1
+雇主代表	gu zhu dai biao	1
+雇佣倡议契约	gu yong chang yi qi yue	1
+雇用协议	gu yong xie yi	1
+雏型测试	chu xing ce shi	1
+雨水流量	yu shui liu liang	1
+零加速度轴	ling jia su du zhou	1
+零担货合并运送	ling dan huo he bing yun song	1
+零担货装车运送法	ling dan huo zhuang che yun song fa	1
+零磁偏线	ling ci pian xian	1
+零速度轴	ling su du zhou	1
+雷管夹	lei guan jia	1
+雾化悬浮技术	wu hua xuan fu ji shu	1
+雾霾系数	wu mai xi shu	1
+需氧性细菌	xu yang xing xi jun	1
+需氯量	xu lv liang	1
+需求反应式客运系统	xu qiu fan ying shi ke yun xi tong	1
+需求负载	xu qiu fu zai	1
+需求门槛	xu qiu men kan	1
+震央距离	zhen yang ju li	1
+青铜支承	qing tong zhi cheng	1
+静电分级	jing dian fen ji	1
+静电打印机	jing dian da yin ji	1
+静载重	jing zai zhong	1
+静载重应力	jing zai zhong ying li	1
+非生物因子	fei sheng wu yin zi	1
+非等向乱流	fei deng xiang luan liu	1
+非等向紊流	fei deng xiang wen liu	1
+非结晶金属	fei jie jing jin shu	1
+非螺丝高度调整设备	fei luo si gao du tiao zheng she bei	1
+非通商港	fei tong shang gang	1
+靠泊冲击力	kao bo chong ji li	1
+靠泊船席	kao bo chuan xi	1
+面向岔尖行驶	mian xiang cha jian xing shi	1
+面图案	mian tu an	1
+面尺度因子	mian chi du yin zi	1
+面层吸音材	mian ceng xi yin cai	1
+面层缺陷	mian ceng que xian	1
+面积水准测量	mian ji shui zhun ce liang	1
+面积缩减	mian ji suo jian	1
+面载重	mian zai zhong	1
+韧性接头	ren xing jie tou	1
+音响共振	yin xiang gong zhen	1
+音响功率	yin xiang gong lv	1
+音响号志	yin xiang hao zhi	1
+音响测距法	yin xiang ce ju fa	1
+音响阻隔	yin xiang zu ge	1
+音响顾问	yin xiang gu wen	1
+音频轨道电路	yin pin gui dao dian lu	1
+顶出板	ding chu ban	1
+顶出活塞	ding chu huo sai	1
+顺向流	shun xiang liu	1
+顺打工法	shun da gong fa	1
+预付款保证	yu fu kuan bao zheng	1
+预付款保证书	yu fu kuan bao zheng shu	1
+预估后续成本	yu gu hou xu cheng ben	1
+预估完工预算	yu gu wan gong yu suan	1
+预估总成本	yu gu zong cheng ben	1
+预力旋楞套管	yu li xuan leng tao guan	1
+预告号志	yu gao hao zhi	1
+预埋锚栓	yu mai mao shuan	1
+预备时间储备	yu bei shi jian chu bei	1
+预备金储备	yu bei jin chu bei	1
+预定进度	yu ding jin du	1
+预定进度表	yu ding jin du biao	1
+预审通过投标者	yu shen tong guo tou biao zhe	1
+预弯钢筋	yu wan gang jin	1
+预拌混凝土运送车	yu ban hun ning tu yun song che	1
+预拱量	yu gong liang	1
+预期决标价	yu qi jue biao jia	1
+预算估价	yu suan gu jia	1
+预算值	yu suan zhi	1
+预算当局	yu suan dang ju	1
+预算总表	yu suan zong biao	1
+预算权限	yu suan quan xian	1
+预算编列	yu suan bian lie	1
+预组式屋顶	yu zu shi wu ding	1
+预计工作预算成本	yu ji gong zuo yu suan cheng ben	1
+预铸吊放梁	yu zhu diao fang liang	1
+预铸节块组合梁	yu zhu jie kuai zu he liang	1
+风向指示器	feng xiang zhi shi qi	1
+风干状态	feng gan zhuang tai	1
+风廊道	feng lang dao	1
+风析机	feng xi ji	1
+风积层	feng ji ceng	1
+风管机组	feng guan ji zu	1
+风选法	feng xuan fa	1
+风速记录器	feng su ji lu qi	1
+风速记录图	feng su ji lu tu	1
+风速风压计	feng su feng ya ji	1
+风险承担式营建管理	feng xian cheng dan shi ying jian guan li	1
+风险承担式营建管理者	feng xian cheng dan shi ying jian guan li zhe	1
+风险损失金额	feng xian sun shi jin e	1
+飞机装备	fei ji zhuang bei	1
+飞机飞航手册	fei ji fei hang shou ce	1
+飞航信息显示系统	fei hang xin xi xian shi xi tong	1
+飞航指南	fei hang zhi nan	1
+饮用水供水系统	yin yong shui gong shui xi tong	1
+饮用水水库	yin yong shui shui ku	1
+饮用水给水系统	yin yong shui ji shui xi tong	1
+饮用水质标准	yin yong shui zhi biao zhun	1
+饮用泉	yin yong quan	1
+饰面墙	shi mian qiang	1
+饲水处理	si shui chu li	1
+馈电线	kui dian xian	1
+首都区域	shou du qu yu	1
+驯化反应	xun hua fan ying	1
+驱动尺寸	qu dong chi cun	1
+驳船小港	bo chuan xiao gang	1
+驳船岸壁	bo chuan an bi	1
+驳船撞击力	bo chuan zhuang ji li	1
+驾驶人判断时间	jia shi ren pan duan shi jian	1
+驾驶人反应时间	jia shi ren fan ying shi jian	1
+驾驶人年龄限制	jia shi ren nian ling xian zhi	1
+驾驶人最低年龄限制	jia shi ren zui di nian ling xian zhi	1
+驾驶人认识反应时间	jia shi ren ren shi fan ying shi jian	1
+驾驶人认识反应距离	jia shi ren ren shi fan ying ju li	1
+驾驶安全设备	jia shi an quan she bei	1
+驾驶安全防睡设备	jia shi an quan fang shui she bei	1
+驾驶室动力车	jia shi shi dong li che	1
+驾驶室警示	jia shi shi jing shi	1
+验收准则	yan shou zhun ze	1
+验收基准	yan shou ji zhun	1
+验收审查	yan shou shen cha	1
+髓心材	sui xin cai	1
+高位水槽	gao wei shui cao	1
+高压混凝土地砖	gao ya hun ning tu di zhuan	1
+高压空气水柱	gao ya kong qi shui zhu	1
+高度效应	gao du xiao ying	1
+高度水头	gao du shui tou	1
+高架水塔	gao jia shui ta	1
+高架水槽	gao jia shui cao	1
+高架蓄水	gao jia xu shui	1
+高温高压蒸气灭菌器	gao wen gao ya zheng qi mie jun qi	1
+高温高压蒸汽养护	gao wen gao ya zheng qi yang hu	1
+高温高压蒸汽养护周期	gao wen gao ya zheng qi yang hu zhou qi	1
+高温高压蒸汽处理	gao wen gao ya zheng qi chu li	1
+高温高压蒸汽容器	gao wen gao ya zheng qi rong qi	1
+高炉水泥	gao lu shui ni	1
+高炉炉碴	gao lu lu cha	1
+高端测试激活	gao duan ce shi ji huo	1
+高级处理	gao ji chu li	1
+鳄皮状裂纹	e pi zhuang lie wen	1
+鸟啄痕	niao zhuo hen	1
+鸟类撞击试验	niao lei zhuang ji shi yan	1
+鸠尾接头	jiu wei jie tou	1
+鸠尾榫	jiu wei sun	1
+麻面钢线	ma mian gang xian	1
+麻面钢线网	ma mian gang xian wang	1
+黄道倾角	huang dao qing jiao	1
+黏合体	nian he ti	1
+黏土含量	nian tu han liang	1
+黏土填塞	nian tu tian se	1
+黏土成分	nian tu cheng fen	1
+黏土灌浆	nian tu guan jiang	1
+黏土质土壤	nian tu zhi tu rang	1
+黏土质壤土	nian tu zhi rang tu	1
+黏土采样器	nian tu cai yang qi	1
+黏土黏结料	nian tu nian jie liao	1
+黏层滑动	nian ceng hua dong	1
+黏滞阻尼系数	nian zhi zu ni xi shu	1
+黏着体	nian zhuo ti	1
+黏着力损失	nian zhuo li sun shi	1
+黏着失败	nian zhuo shi bai	1
+黏着应力	nian zhuo ying li	1
+黏着接合强度	nian zhuo jie he qiang du	1
+黏着接头	nian zhuo jie tou	1
+黏着牵引力	nian zhuo qian yin li	1
+黏着缝	nian zhuo feng	1
+黏着膜	nian zhuo mo	1
+黏着高度	nian zhuo gao du	1
+黏结失败	nian jie shi bai	1
+黏结应力	nian jie ying li	1
+黏结式锚栓	nian jie shi mao shuan	1
+黏结接合处	nian jie jie he chu	1
+黏结接头	nian jie jie tou	1
+黏结混凝土加铺	nian jie hun ning tu jia pu	1
+黏结面积	nian jie mian ji	1
+黏裹钢腱	nian guo gang jian	1
+黑体表面辐射	hei ti biao mian fu she	1
+黑暗区间	hei an qu jian	1
+黑浮标	hei fu biao	1
+黑白红外底片	hei bai hong wai di pian	1
+鼓型清洗机	gu xing qing xi ji	1
+鼓形拌和机	gu xing ban huo ji	1
+鼓形浮标	gu xing fu biao	1
+鼓形闸	gu xing zha	1
+鼓风换气	gu feng huan qi	1
+齿状挡板	chi zhuang dang ban	1
+龙骨坐垫	long gu zuo dian	1
+龙骨垫块	long gu dian kuai	1

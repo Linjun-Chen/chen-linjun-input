@@ -1,0 +1,20 @@
+RiSAWOZ · Dialogue additions for the Mandarin initials menu
+Source: Jun Quan, Shian Zhang, Qian Cao, Zizhong Li and Deyi Xiong (2020).
+RiSAWOZ: A Large-Scale Multi-Domain Wizard-of-Oz Dataset with Rich Semantic Annotations for Task-Oriented Dialogue Modeling.
+https://aclanthology.org/2020.emnlp-main.67/
+GEM/RiSAWOZ, train.json, revision d9287b21928a811281a349655655ee4be964292a
+https://huggingface.co/datasets/GEM/RiSAWOZ
+Dataset license: Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+Suishen QA uses a fixed subset of the public training dialogues. Adaptations include
+clause extraction, normalized punctuation, Mandarin initial codes, question variants,
+authored subject and predicate combinations, and aggregated adjacent-character evidence.
+Files affected are suishen_frame_initials.txt, suishen_dialogue_heads.lua and
+suishen_dialogue_evidence.lua. Only some unambiguous codes qualify for early display.
+The original authors do not endorse these modifications.
+
+中文说明
+随身输入测试版从公开训练对话中筛选短句，整理标点，补充问法，组合语义相符的
+主语和谓语，生成简拼索引。相邻汉字搭配用于保留原有的合理首选。部分无重码的
+候选有机会提前显示。未引入个人输入记录。来源、作者及许可见上方链接。

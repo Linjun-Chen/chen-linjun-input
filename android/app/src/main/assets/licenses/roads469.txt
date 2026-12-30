@@ -1,0 +1,8 @@
+路名补拼 · Narrowing down a street name
+© OpenStreetMap contributors, ODbL 1.0. Geofabrik China extract.
+https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/asia/china/china-261212.osm.pbf
+https://opendatacommons.org/licenses/odbl/1-0/
+This derived lookup is made available under ODbL 1.0. See roads456.txt for the original selection, ranking and credits. Original dictionary licenses remain in effect.
+The 32 readable suishen_road_focus_N.lua files store |key=prefixName~prefixName|. The key contains the first initial, the second syllable and all remaining initials. Each lowercase prefix before a Chinese name completes the first syllable. Full or abbreviated first syllables share one entry. Repeated readings use at most two suggestions. The keyboard gives earlier short keys precedence. No location or personal data.
+该检索表沿用 roads456.txt 中的来源与排序。第一个字可以打首字母或完整拼音，第二个字打全，余下各字用首字母。原有简拼优先，不使用定位或个人记录。

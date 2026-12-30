@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: GPL-3.0-or-later -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp" android:viewportWidth="108" android:viewportHeight="108">
+    <path android:pathData="M32 4 H76 C94.2 4 104 13.8 104 32 V76 C104 94.2 94.2 104 76 104 H32 C13.8 104 4 94.2 4 76 V32 C4 13.8 13.8 4 32 4Z">
+        <aapt:attr name="android:fillColor" xmlns:aapt="http://schemas.android.com/aapt">
+            <gradient android:startX="4" android:startY="4" android:endX="104" android:endY="104"
+                android:startColor="#134ee9" android:endColor="#3c32bd" android:type="linear" />
+        </aapt:attr>
+    </path>
+    <group android:pivotX="54" android:pivotY="54" android:scaleX="1.28" android:scaleY="1.28">
+        <path android:strokeColor="#ffffff" android:strokeWidth="7.2"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M70 35C64 31 59 30 52 30C39 30 29 39.5 29 52C29 58 31.4 62.8 36.5 67L35.5 74Q35 77 38 75.6L47 72Q49 72.5 52 72.5C59.8 72.5 65.1 70.8 70 66.8" />
+        <path android:strokeColor="#c1f7ff" android:strokeWidth="6"
+            android:strokeLineCap="round" android:strokeLineJoin="round"
+            android:pathData="M46 48V55 M56 43V60 M66 49V54 M76 44V59" />
+    </group>
+</vector>

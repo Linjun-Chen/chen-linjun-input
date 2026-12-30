@@ -1,0 +1,1697 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-社會學學術名詞 (https://data.gov.tw/dataset/15321, snapshot 2026-12-08).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_sociology
+version: "2026-12-08"
+sort: by_weight
+columns: [text, code, weight]
+...
+一党国家	yi dang guo jia	1
+一夫一妻家庭	yi fu yi qi jia ting	1
+一胎化政策	yi tai hua zheng ce	1
+一致系数	yi zhi xi shu	1
+一般化信念	yi ban hua xin nian	1
+一般对称要求	yi ban dui chen yao qiu	1
+一般最小平方法	yi ban zui xiao ping fang fa	1
+一般死亡率	yi ban si wang lv	1
+一般离婚率	yi ban li hun lv	1
+三元体	san yuan ti	1
+三级产业	san ji chan ye	1
+三角检验	san jiao jian yan	1
+三阶段定律	san jie duan ding lv	1
+上层文化	shang ceng wen hua	1
+下层建筑	xia ceng jian zhu	1
+下限效果	xia xian xiao guo	1
+不在地主所有权	bu zai di zhu suo you quan	1
+不在地地主	bu zai di di zhu	1
+不在地地主制	bu zai di di zhu zhi	1
+不在地投票	bu zai di tou piao	1
+不涉人情关系	bu she ren qing guan xi	1
+不记名问卷	bu ji ming wen juan	1
+专业伦理守则	zhuan ye lun li shou ze	1
+专业阶级	zhuan ye jie ji	1
+专制君主政体	zhuan zhi jun zhu zheng ti	1
+世代单位	shi dai dan wei	1
+世代流动	shi dai liu dong	1
+世俗宗教	shi su zong jiao	1
+东方专制	dong fang zhuan zhi	1
+严肃休闲	yan su xiu xian	1
+个人现代性	ge ren xian dai xing	1
+个人认同	ge ren ren tong	1
+个体化理论	ge ti hua li lun	1
+个体崇拜	ge ti chong bai	1
+个例式科学	ge li shi ke xue	1
+个别化理论	ge bie hua li lun	1
+个案历史	ge an li shi	1
+个案研究方法	ge an yan jiu fang fa	1
+中介阶级	zhong jie jie ji	1
+中层结构	zhong ceng jie gou	1
+中心蔓延理论	zhong xin man yan li lun	1
+中心边陲理论	zhong xin bian chui li lun	1
+中等阶级	zhong deng jie ji	1
+中距理论	zhong ju li lun	1
+丰裕社会	feng yu she hui	1
+临床社会学	lin chuang she hui xue	1
+临界人数	lin jie ren shu	1
+临近性	lin jin xing	1
+为了动机	wei le dong ji	1
+为资本家服务的工会	wei zi ben jia fu wu de gong hui	1
+主体文化	zhu ti wen hua	1
+主动休闲	zhu dong xiu xian	1
+主因素分析	zhu yin su fen xi	1
+主导意识形态论旨	zhu dao yi shi xing tai lun zhi	1
+主流收编	zhu liu shou bian	1
+主要劳动市场	zhu yao lao dong shi chang	1
+主观文化	zhu guan wen hua	1
+主观社会阶级	zhu guan she hui jie ji	1
+主观贫穷	zhu guan pin qiong	1
+主轴因素分析	zhu zhou yin su fen xi	1
+举荐流动	ju jian liu dong	1
+习俗道德层次	xi su dao de ceng ci	1
+习得的无助	xi de de wu zhu	1
+习惯法婚姻	xi guan fa hun yin	1
+习染性格	xi ran xing ge	1
+乡村社会学	xiang cun she hui xue	1
+买办政府	mai ban zheng fu	1
+买卖婚	mai mai hun	1
+乱伦禁忌	luan lun jin ji	1
+事例分析	shi li fen xi	1
+二元体	er yuan ti	1
+二元体系	er yuan ti xi	1
+二元劳动市场	er yuan lao dong shi chang	1
+二元回归	er yuan hui gui	1
+二元意识	er yuan yi shi	1
+二元社会	er yuan she hui	1
+二项变量	er xiang bian liang	1
+二项变项	er xiang bian xiang	1
+二项式抽样分配	er xiang shi chou yang fen pei	1
+二项曲线	er xiang qu xian	1
+互惠规范	hu hui gui fan	1
+互补论	hu bu lun	1
+互赖变量	hu lai bian liang	1
+互赖变项	hu lai bian xiang	1
+亚裔美国人研究	ya yi mei guo ren yan jiu	1
+交互作用效应	jiao hu zuo yong xiao ying	1
+交互过程分析	jiao hu guo cheng fen xi	1
+交往密度	jiao wang mi du	1
+交换婚	jiao huan hun	1
+交换论	jiao huan lun	1
+交谈分析	jiao tan fen xi	1
+产业冲突	chan ye chong tu	1
+产业工会主义	chan ye gong hui zhu yi	1
+产业民主	chan ye min zhu	1
+享乐道德	xiang le dao de	1
+亲属体系	qin shu ti xi	1
+亲属团体	qin shu tuan ti	1
+亲族婚姻	qin zu hun yin	1
+亲族家庭	qin zu jia ting	1
+人为淘汰	ren wei tao tai	1
+人为选择	ren wei xuan ze	1
+人口内爆	ren kou nei bao	1
+人口动态	ren kou dong tai	1
+人口外移	ren kou wai yi	1
+人口学分析	ren kou xue fen xi	1
+人口指针	ren kou zhi zhen	1
+人口演化论	ren kou yan hua lun	1
+人口移入	ren kou yi ru	1
+人口组合	ren kou zu he	1
+人口计量学	ren kou ji liang xue	1
+人口静态	ren kou jing tai	1
+人口革命	ren kou ge ming	1
+人地比	ren di bi	1
+人文区位学	ren wen qu wei xue	1
+人格体系	ren ge ti xi	1
+人格系统	ren ge xi tong	1
+人民主义	ren min zhu yi	1
+人种多元论	ren zhong duo yuan lun	1
+人类中心理论	ren lei zhong xin li lun	1
+人类关系区域文件	ren lei guan xi qu yu wen jian	1
+人类基因计划	ren lei ji yin ji hua	1
+人类环境生态学	ren lei huan jing sheng tai xue	1
+人类生态学	ren lei sheng tai xue	1
+人类群居学	ren lei qun ju xue	1
+人群关系理论	ren qun guan xi li lun	1
+人职失调	ren zhi shi tiao	1
+人造环境	ren zao huan jing	1
+人际吸引	ren ji xi yin	1
+从夫方居	cong fu fang ju	1
+从妻居	cong qi ju	1
+从属团体	cong shu tuan ti	1
+从属式阳刚气质	cong shu shi yang gang qi zhi	1
+从属式阳刚特质	cong shu shi yang gang te zhi	1
+代内流动	dai nei liu dong	1
+令禁方法	ling jin fang fa	1
+以言成事	yi yan cheng shi	1
+以言指事	yi yan zhi shi	1
+以言行事	yi yan xing shi	1
+仪式主义	yi shi zhu yi	1
+企业寻才	qi ye xun cai	1
+企业犯罪	qi ye fan zui	1
+众趋人格	zhong qu ren ge	1
+优势文化	you shi wen hua	1
+优民学	you min xue	1
+伙伴婚	huo ban hun	1
+会心运动	hui xin yun dong	1
+会谈分析	hui tan fen xi	1
+会面交互	hui mian jiao hu	1
+伟人史观	wei ren shi guan	1
+伟人理论	wei ren li lun	1
+传统型支配	chuan tong xing zhi pei	1
+传统导向	chuan tong dao xiang	1
+传记数据	zhuan ji shu ju	1
+传记方法	zhuan ji fang fa	1
+伪事件	wei shi jian	1
+估计人口	gu ji ren kou	1
+伴侣式家庭	ban lv shi jia ting	1
+伴侣式爱情	ban lv shi ai qing	1
+低推论描述	di tui lun miao shu	1
+住宅问题	zhu zhai wen ti	1
+住宅阶级	zhu zhai jie ji	1
+体力劳工	ti li lao gong	1
+例聚群众	li ju qun zhong	1
+例行事务	li xing shi wu	1
+依变量	yi bian liang	1
+依赖性发展	yi lai xing fa zhan	1
+依赖比	yi lai bi	1
+便利样本	bian li yang ben	1
+俗民分类学	su min fen lei xue	1
+俗民方法论	su min fang fa lun	1
+俗民社会	su min she hui	1
+保守意识形态	bao shou yi shi xing tai	1
+信仰系统	xin yang xi tong	1
+信念伦理	xin nian lun li	1
+信息方式	xin xi fang shi	1
+信息短缺	xin xi duan que	1
+信息超荷	xin xi chao he	1
+倦乏感	juan fa gan	1
+假都市化	jia du shi hua	1
+假释制	jia shi zhi	1
+偏于感觉的文化	pian yu gan jue de wen hua	1
+偏于理想的文化	pian yu li xiang de wen hua	1
+偏好汇总	pian hao hui zong	1
+偏好汇集	pian hao hui ji	1
+偏差行为医疗化	pian cha xing wei yi liao hua	1
+偏误估计	pian wu gu ji	1
+做性别	zuo xing bie	1
+健康与疾病社会学	jian kang yu ji bing she hui xue	1
+健康社会学	jian kang she hui xue	1
+偶合群众	ou he qun zhong	1
+催化因素	cui hua yin su	1
+儿童安置	er tong an zhi	1
+儿童色情业	er tong se qing ye	1
+先前理解	xian qian li jie	1
+先天几率	xian tian ji lv	1
+先天分配	xian tian fen pei	1
+先天后天争论	xian tian hou tian zheng lun	1
+先天失能	xian tian shi neng	1
+先天障碍	xian tian zhang ai	1
+先赋地位	xian fu di wei	1
+党机器政治	dang ji qi zheng zhi	1
+入世制欲主义	ru shi zhi yu zhu yi	1
+全人休闲	quan ren xiu xian	1
+全控制度	quan kong zhi du	1
+全控机构	quan kong ji gou	1
+全景敞视主义	quan jing chang shi zhu yi	1
+全景敞视空间	quan jing chang shi kong jian	1
+全球保母链	quan qiu bao mu lian	1
+全球公民社会	quan qiu gong min she hui	1
+全球现代性	quan qiu xian dai xing	1
+全社会的	quan she hui de	1
+公共社会学	gong gong she hui xue	1
+公司市镇	gong si shi zhen	1
+公有企业	gong you qi ye	1
+公有权	gong you quan	1
+公民国族主义	gong min guo zu zhu yi	1
+公民宗教	gong min zong jiao	1
+公民民族主义	gong min min zu zhu yi	1
+公民身分属地主义	gong min shen fen shu di zhu yi	1
+共力作用	gong li zuo yong	1
+共变项分析	gong bian xiang fen xi	1
+共识动员	gong shi dong yuan	1
+共谋型男性特质	gong mou xing nan xing te zhi	1
+共谋式阳刚特质	gong mou shi yang gang te zhi	1
+关系性的方法	guan xi xing de fang fa	1
+关系性的方法学	guan xi xing de fang fa xue	1
+关系性社会学	guan xi xing she hui xue	1
+具体错置谬误	ju ti cuo zhi miu wu	1
+具身化	ju shen hua	1
+内发变迁	nei fa bian qian	1
+内在出生率	nei zai chu sheng lv	1
+内在时间	nei zai shi jian	1
+内在死亡率	nei zai si wang lv	1
+内在稳态	nei zai wen tai	1
+内婚制	nei hun zhi	1
+内核地带	nei he di dai	1
+内核课程	nei he ke cheng	1
+内生变项	nei sheng bian xiang	1
+内部劳动市场	nei bu lao dong shi chang	1
+内部归因	nei bu gui yin	1
+内部殖民	nei bu zhi min	1
+内部殖民主义	nei bu zhi min zhu yi	1
+再生家庭	zai sheng jia ting	1
+再社会化	zai she hui hua	1
+军事社会	jun shi she hui	1
+军事社会学	jun shi she hui xue	1
+冰河时间	bing he shi jian	1
+准宗教	zhun zong jiao	1
+准社会交互	zhun she hui jiao hu	1
+凭婚流动	ping hun liu dong	1
+凯因斯福利国家	kai yin si fu li guo jia	1
+出口导向工业化	chu kou dao xiang gong ye hua	1
+出生时平均余命	chu sheng shi ping jun yu ming	1
+出生时平均寿命	chu sheng shi ping jun shou ming	1
+出生间隔	chu sheng jian ge	1
+分层回归分析	fen ceng hui gui fen xi	1
+分层系统抽样	fen ceng xi tong chou yang	1
+分插问题	fen cha wen ti	1
+分支分化	fen zhi fen hua	1
+分析式马克思主义	fen xi shi ma ke si zhu yi	1
+分析架构	fen xi jia gou	1
+分田主义	fen tian zhu yi	1
+分类误差	fen lei wu cha	1
+刑罚学	xing fa xue	1
+列宁式政党	lie ning shi zheng dang	1
+创建关系	chuang jian guan xi	1
+创意阶级	chuang yi jie ji	1
+创生的制度	chuang sheng de zhi du	1
+初始行动	chu shi xing dong	1
+初生产业	chu sheng chan ye	1
+初生婴儿死亡率	chu sheng ying er si wang lv	1
+初级偏差	chu ji pian cha	1
+初级贫穷	chu ji pin qiong	1
+利国学	li guo xue	1
+利比多	li bi duo	1
+利润制	li run zhi	1
+利益汇总	li yi hui zong	1
+利益汇集	li yi hui ji	1
+制度性偏差	zhi du xing pian cha	1
+制度性宗教	zhi du xing zong jiao	1
+制度性种族主义	zhi du xing zhong zu zhu yi	1
+制欲主义	zhi yu zhu yi	1
+制欲基督新教	zhi yu ji du xin jiao	1
+制约理论	zhi yue li lun	1
+前习俗道德层次	qian xi su dao de ceng ci	1
+前台行为	qian tai xing wei	1
+前后对照实验	qian hou dui zhao shi yan	1
+前操作阶段	qian cao zuo jie duan	1
+前理解	qian li jie	1
+前置变量	qian zhi bian liang	1
+前置变项	qian zhi bian xiang	1
+前资本主义生产方式	qian zi ben zhu yi sheng chan fang shi	1
+剧场偶像	ju chang ou xiang	1
+剧场论	ju chang lun	1
+剩余压抑	sheng yu ya yi	1
+副文化	fu wen hua	1
+功能性说明	gong neng xing shuo ming	1
+功能替代	gong neng ti dai	1
+功能的必要前提	gong neng de bi yao qian ti	1
+功能等同	gong neng deng tong	1
+功能要件	gong neng yao jian	1
+动力因子	dong li yin zi	1
+动员网络	dong yuan wang luo	1
+动态休闲	dong tai xiu xian	1
+动态社会冲击理论	dong tai she hui chong ji li lun	1
+动机语汇	dong ji yu hui	1
+动物保护运动	dong wu bao hu yun dong	1
+动物崇拜	dong wu chong bai	1
+动物权运动	dong wu quan yun dong	1
+劳作本能	lao zuo ben neng	1
+劳力密集工业	lao li mi ji gong ye	1
+劳力工作	lao li gong zuo	1
+劳动女性化	lao dong nv xing hua	1
+劳动市场区隔	lao dong shi chang qu ge	1
+劳工流动率	lao gong liu dong lv	1
+劳工贵族	lao gong gui zu	1
+劳役偿债	lao yi chang zhai	1
+劳心工作	lao xin gong zuo	1
+劳资共同决定	lao zi gong tong jue ding	1
+劳资冲突	lao zi chong tu	1
+北欧人种至上主义	bei ou ren zhong zhi shang zhu yi	1
+区位单位	qu wei dan wei	1
+区位组织	qu wei zu zhi	1
+区位结构	qu wei jie gou	1
+区位过程	qu wei guo cheng	1
+区位隔离	qu wei ge li	1
+区块模型	qu kuai mo xing	1
+区块模型分析	qu kuai mo xing fen xi	1
+区域六角形层级	qu yu liu jiao xing ceng ji	1
+区段抽样	qu duan chou yang	1
+区间估计值	qu jian gu ji zhi	1
+医疗凝视	yi liao ning shi	1
+医疗社会学	yi liao she hui xue	1
+匿名戒酒会	ni ming jie jiu hui	1
+千禧年运动	qian xi nian yun dong	1
+半休闲	ban xiu xian	1
+半技术劳动	ban ji shu lao dong	1
+半技术工人	ban ji shu gong ren	1
+半结构式访谈	ban jie gou shi fang tan	1
+半结构访问	ban jie gou fang wen	1
+半边陲	ban bian chui	1
+协商力量	xie shang li liang	1
+协商空间	xie shang kong jian	1
+单位社会	dan wei she hui	1
+单偶婚制	dan ou hun zhi	1
+单元决定	dan yuan jue ding	1
+单向度人	dan xiang du ren	1
+单线演化主义	dan xian yan hua zhu yi	1
+南非种族隔离政策	nan fei zhong zu ge li zheng ce	1
+印度下层保留阶级	yin du xia ceng bao liu jie ji	1
+即时系统	ji shi xi tong	1
+历史与比较方法	li shi yu bi jiao fang fa	1
+历史人口学	li shi ren kou xue	1
+历史探究法	li shi tan jiu fa	1
+历史方法	li shi fang fa	1
+历程社会学	li cheng she hui xue	1
+压制型国家机器	ya zhi xing guo jia ji qi	1
+压制型法律	ya zhi xing fa lv	1
+压制性国家机器	ya zhi xing guo jia ji qi	1
+原始共产主义	yuan shi gong chan zhu yi	1
+原始共同体	yuan shi gong tong ti	1
+原始心态	yuan shi xin tai	1
+原始社区	yuan shi she qu	1
+原子论式理论	yuan zi lun shi li lun	1
+原生论	yuan sheng lun	1
+去专业化	qu zhuan ye hua	1
+去传统化	qu chuan tong hua	1
+去国族化	qu guo zu hua	1
+去学校化	qu xue xiao hua	1
+去技术化	qu ji shu hua	1
+去技能化	qu ji neng hua	1
+去文化	qu wen hua	1
+去机构化	qu ji gou hua	1
+去殖民	qu zhi min	1
+去社会化	qu she hui hua	1
+去神秘化	qu shen mi hua	1
+去神话化	qu shen hua hua	1
+去科层化	qu ke ceng hua	1
+去镶嵌	qu xiang qian	1
+去阶层化	qu jie ceng hua	1
+参与客体化	can yu ke ti hua	1
+参与客观化	can yu ke guan hua	1
+参考图式	can kao tu shi	1
+友谊爱	you yi ai	1
+双元体系	shuang yuan ti xi	1
+双变项回归	shuang bian xiang hui gui	1
+双变项统计学	shuang bian xiang tong ji xue	1
+双向运动	shuang xiang yun dong	1
+双性倾向	shuang xing qing xiang	1
+双性特质	shuang xing te zhi	1
+双盲方法	shuang mang fang fa	1
+双职家庭	shuang zhi jia ting	1
+双重运动	shuang chong yun dong	1
+双面受缚	shuang mian shou fu	1
+反世俗化理论	fan shi su hua li lun	1
+反事实的	fan shi shi de	1
+反内省	fan nei xing	1
+反军事主义	fan jun shi zhu yi	1
+反军国主义	fan jun guo zhu yi	1
+反制运动	fan zhi yun dong	1
+反名牌运动	fan ming pai yun dong	1
+反品牌运动	fan pin pai yun dong	1
+反学校化教育	fan xue xiao hua jiao yu	1
+反对人工流产	fan dui ren gong liu chan	1
+反心理主义	fan xin li zhu yi	1
+反思型现代化	fan si xing xian dai hua	1
+反思型现代性	fan si xing xian dai xing	1
+反性别歧视	fan xing bie qi shi	1
+反战和平运动	fan zhan he ping yun dong	1
+反托辣斯	fan tuo la si	1
+反有神论	fan you shen lun	1
+反淘汰	fan tao tai	1
+反犹太人量表	fan you tai ren liang biao	1
+反精神医学运动	fan jing shen yi xue yun dong	1
+反身现代化	fan shen xian dai hua	1
+反身现代性	fan shen xian dai xing	1
+反隔离	fan ge li	1
+反革命份子	fan ge ming fen zi	1
+发展社会学	fa zhan she hui xue	1
+发散理论	fa san li lun	1
+发达资本主义	fa da zi ben zhu yi	1
+受虐癖	shou nve pi	1
+变异数不等性	bian yi shu bu deng xing	1
+叙事分身	xu shi fen shen	1
+叙事认同	xu shi ren tong	1
+叙事身分	xu shi shen fen	1
+叙情群众	xu qing qun zhong	1
+叙情认同	xu qing ren tong	1
+口说传统	kou shuo chuan tong	1
+古代生产方式	gu dai sheng chan fang shi	1
+古典实验设计	gu dian shi yan she ji	1
+古典政治经济学	gu dian zheng zhi jing ji xue	1
+古典社会演化主义	gu dian she hui yan hua zhu yi	1
+古特曼量表	gu te man liang biao	1
+另类医学	ling lei yi xue	1
+可拷贝性系数	ke kao bei xing xi shu	1
+可检证性	ke jian zheng xing	1
+可辨认性	ke bian ren xing	1
+可量度性系数	ke liang du xing xi shu	1
+同侪团体压力	tong chai tuan ti ya li	1
+同志权运动	tong zhi quan yun dong	1
+同志认同	tong zhi ren tong	1
+同志身分	tong zhi shen fen	1
+同志运动	tong zhi yun dong	1
+同情罢工	tong qing ba gong	1
+同情辐射	tong qing fu she	1
+同类交往	tong lei jiao wang	1
+同辈团体	tong bei tuan ti	1
+名义尺度	ming yi chi du	1
+名牌文化	ming pai wen hua	1
+后习俗道德层次	hou xi su dao de ceng ci	1
+后台行为	hou tai xing wei	1
+后向剔除模型	hou xiang ti chu mo xing	1
+后向联结	hou xiang lian jie	1
+后天几率	hou tian ji lv	1
+后殖民论	hou zhi min lun	1
+后民族主义	hou min zu zhu yi	1
+后现代女性主义	hou xian dai nv xing zhu yi	1
+后现代性	hou xian dai xing	1
+后现代理论	hou xian dai li lun	1
+后进优势	hou jin you shi	1
+向下社会流动	xiang xia she hui liu dong	1
+向前选择模型	xiang qian xuan ze mo xing	1
+告知同意	gao zhi tong yi	1
+和谐系数	he xie xi shu	1
+唯智论	wei zhi lun	1
+唯物主义女性主义	wei wu zhu yi nv xing zhu yi	1
+唯社会学主义	wei she hui xue zhu yi	1
+商业资产阶级	shang ye zi chan jie ji	1
+商品拜物教	shang pin bai wu jiao	1
+商品链	shang pin lian	1
+喀尔文主义	ka er wen zhu yi	1
+喀斯特体系	ka si te ti xi	1
+四功能典范	si gong neng dian fan	1
+因为动机	yin wei dong ji	1
+因径分析	yin jing fen xi	1
+因果模型化	yin guo mo xing hua	1
+因素区位学	yin su qu wei xue	1
+因素负荷	yin su fu he	1
+团体优位	tuan ti you wei	1
+团体农场	tuan ti nong chang	1
+团体利益	tuan ti li yi	1
+团体动力	tuan ti dong li	1
+团体影响	tuan ti ying xiang	1
+团体心智	tuan ti xin zhi	1
+团体心灵	tuan ti xin ling	1
+团体思维	tuan ti si wei	1
+团体接触	tuan ti jie chu	1
+团体控制	tuan ti kong zhi	1
+团体敌意	tuan ti di yi	1
+团体距离	tuan ti ju li	1
+团体连带	tuan ti lian dai	1
+园艺社会	yuan yi she hui	1
+固定效果模型	gu ding xiao guo mo xing	1
+固定样本连续访谈法	gu ding yang ben lian xu fang tan fa	1
+国家中心理论	guo jia zhong xin li lun	1
+国家中心论	guo jia zhong xin lun	1
+国家创建	guo jia chuang jian	1
+国家垄断型资本主义	guo jia long duan xing zi ben zhu yi	1
+国家女性主义	guo jia nv xing zhu yi	1
+国家打造	guo jia da zao	1
+国家犯罪	guo jia fan zui	1
+国族主义的女性主义	guo zu zhu yi de nv xing zhu yi	1
+国族化	guo zu hua	1
+国民身分	guo min shen fen	1
+国际阶层化	guo ji jie ceng hua	1
+图像式符号	tu xiang shi fu hao	1
+图腾主义	tu teng zhu yi	1
+圆形监狱	yuan xing jian yu	1
+在家工作者	zai jia gong zuo zhe	1
+地位不一致	di wei bu yi zhi	1
+地位取得	di wei qu de	1
+地位团体	di wei tuan ti	1
+地位建构理论	di wei jian gou li lun	1
+地位组	di wei zu	1
+地位象征	di wei xiang zheng	1
+地区文件	di qu wen jian	1
+地方共同体	di fang gong tong ti	1
+地方分权化	di fang fen quan hua	1
+地方政治	di fang zheng zhi	1
+地方社群	di fang she qun	1
+地理决定论	di li jue ding lun	1
+地理社区	di li she qu	1
+均方误	jun fang wu	1
+均衡理论	jun heng li lun	1
+垂直团体	chui zhi tuan ti	1
+垂直流动	chui zhi liu dong	1
+垂直隔离	chui zhi ge li	1
+型态发生	xing tai fa sheng	1
+型态发生学	xing tai fa sheng xue	1
+城乡汇流	cheng xiang hui liu	1
+城乡类型	cheng xiang lei xing	1
+城乡连续体	cheng xiang lian xu ti	1
+基因化	ji yin hua	1
+基因池	ji yin chi	1
+基因流向	ji yin liu xiang	1
+基本抽样单位	ji ben chou yang dan wei	1
+基本现实	ji ben xian shi	1
+基盘结构	ji pan jie gou	1
+基督新教伦理	ji du xin jiao lun li	1
+基础假设	ji chu jia she	1
+墨裔美国人研究	mo yi mei guo ren yan jiu	1
+声望量表	sheng wang liang biao	1
+处境性	chu jing xing	1
+处境知识	chu jing zhi shi	1
+复回归分析	fu hui gui fen xi	1
+复式检验	fu shi jian yan	1
+复本运动	fu ben yun dong	1
+复杂理论	fu za li lun	1
+复杂组织	fu za zu zhi	1
+外婚制	wai hun zhi	1
+外来劳工	wai lai lao gong	1
+外溢效益	wai yi xiao yi	1
+外生变项	wai sheng bian xiang	1
+外诱变迁	wai you bian qian	1
+外部劳动市场	wai bu lao dong shi chang	1
+外部观察	wai bu guan cha	1
+多人行为	duo ren xing wei	1
+多偶婚制	duo ou hun zhi	1
+多元共变量分析	duo yuan gong bian liang fen xi	1
+多元决定	duo yuan jue ding	1
+多元变异数分析	duo yuan bian yi shu fen xi	1
+多元回归分析	duo yuan hui gui fen xi	1
+多元政治	duo yuan zheng zhi	1
+多元现代性	duo yuan xian dai xing	1
+多克萨	duo ke sa	1
+多变量共变量分析	duo bian liang gong bian liang fen xi	1
+多变项分析	duo bian xiang fen xi	1
+多变项统计	duo bian xiang tong ji	1
+多层回归模型	duo ceng hui gui mo xing	1
+多层级分析	duo ceng ji fen xi	1
+多数主义	duo shu zhu yi	1
+多线演化	duo xian yan hua	1
+多线演化主义	duo xian yan hua zhu yi	1
+多维尺度	duo wei chi du	1
+多面向概念	duo mian xiang gai nian	1
+大众歇斯底里	da zhong xie si di li	1
+大众民主	da zhong min zhu	1
+夫妻家庭	fu qi jia ting	1
+夸大阴柔特质	kua da yin rou te zhi	1
+夸富宴	kua fu yan	1
+契合系数	qi he xi shu	1
+契约租金	qi yue zu jin	1
+契约苦劳	qi yue ku lao	1
+奖赏制度	jiang shang zhi du	1
+女人主义	nv ren zhu yi	1
+女同性恋研究	nv tong xing lian yan jiu	1
+女性主义方法论	nv xing zhu yi fang fa lun	1
+女性主义立足点理论	nv xing zhu yi li zu dian li lun	1
+女性运动量表	nv xing yun dong liang biao	1
+女性阉割	nv xing yan ge	1
+女阴残割	nv yin can ge	1
+奴隶解放	nu li jie fang	1
+妇女参政运动	fu nv can zheng yun dong	1
+妾侍制	qie shi zhi	1
+始入仪式	shi ru yi shi	1
+威权政体	wei quan zheng ti	1
+威权社会	wei quan she hui	1
+婚姻出生率	hun yin chu sheng lv	1
+婚姻斜率	hun yin xie lv	1
+媒介事件	mei jie shi jian	1
+媒介文化	mei jie wen hua	1
+媒体帝国主义	mei ti di guo zhu yi	1
+嬉皮运动	xi pi yun dong	1
+子弹论	zi dan lun	1
+存有上的安全感	cun you shang de an quan gan	1
+存活子女	cun huo zi nv	1
+孟什维克主义	meng shi wei ke zhu yi	1
+学徒身分	xue tu shen fen	1
+学术偏差	xue shu pian cha	1
+学术大男人主义	xue shu da nan ren zhu yi	1
+学校社会学	xue xiao she hui xue	1
+守成主义	shou cheng zhu yi	1
+安排式婚姻	an pai shi hun yin	1
+完整生命表	wan zheng sheng ming biao	1
+宗教复兴	zong jiao fu xing	1
+宗教社会学	zong jiao she hui xue	1
+定事回想	ding shi hui xiang	1
+定言令式	ding yan ling shi	1
+实习制	shi xi zhi	1
+实作推理	shi zuo tui li	1
+实作理论	shi zuo li lun	1
+实作知识	shi zuo zhi shi	1
+实作转向	shi zuo zhuan xiang	1
+实征科学	shi zheng ke xue	1
+实效主义	shi xiao zhu yi	1
+实用爱	shi yong ai	1
+实证哲学	shi zheng zhe xue	1
+实践意识	shi jian yi shi	1
+审议民主	shen yi min zhu	1
+客体性	ke ti xing	1
+客体文化	ke ti wen hua	1
+客观文化	ke guan wen hua	1
+客观贫穷	ke guan pin qiong	1
+宫廷爱	gong ting ai	1
+宰制文化	zai zhi wen hua	1
+宰制矩阵	zai zhi ju zhen	1
+家务分工	jia wu fen gong	1
+家庭主义	jia ting zhu yi	1
+家庭式产业	jia ting shi chan ye	1
+家庭津贴	jia ting jin tie	1
+家族主义	jia zu zhu yi	1
+宽心剂效应	kuan xin ji xiao ying	1
+宿命型自杀	su ming xing zi sha	1
+寂寞的群众	ji mo de qun zhong	1
+寡头统治	gua tou tong zhi	1
+对女性主义的态度量表	dui nv xing zhu yi de tai du liang biao	1
+对抗主流文化	dui kang zhu liu wen hua	1
+对数线性分析	dui shu xian xing fen xi	1
+导引因子	dao yin yin zi	1
+导引式访谈	dao yin shi fang tan	1
+封建生产方式	feng jian sheng chan fang shi	1
+封建绝对国家	feng jian jue dui guo jia	1
+封闭社会	feng bi she hui	1
+少数族群文化	shao shu zu qun wen hua	1
+就业弹性	jiu ye tan xing	1
+层级回归分析	ceng ji hui gui fen xi	1
+层级线性模型	ceng ji xian xing mo xing	1
+工业人	gong ye ren	1
+工业伤害	gong ye shang hai	1
+工业灾害	gong ye zai hai	1
+工业疾病	gong ye ji bing	1
+工业科层组织	gong ye ke ceng zu zhi	1
+工业秩序	gong ye zhi xu	1
+工业资本主义	gong ye zi ben zhu yi	1
+工人采取的集体行动	gong ren cai qu de ji ti xing dong	1
+工会密度	gong hui mi du	1
+工作社会学	gong zuo she hui xue	1
+工具变项	gong ju bian xiang	1
+巨型理论	ju xing li lun	1
+巨观社会学	ju guan she hui xue	1
+巫术信仰	wu shu xin yang	1
+差别交往理论	cha bie jiao wang li lun	1
+差别交往论	cha bie jiao wang lun	1
+差别出生率	cha bie chu sheng lv	1
+差别迁移	cha bie qian yi	1
+差异结合理论	cha yi jie he li lun	1
+已组织的复杂性	yi zu zhi de fu za xing	1
+市场偶像	shi chang ou xiang	1
+市场社会	shi chang she hui	1
+市民权	shi min quan	1
+布尔乔亚社会	bu er qiao ya she hui	1
+布尔什维克主义	bu er shi wei ke zhu yi	1
+布朗特兰报告书	bu lang te lan bao gao shu	1
+帝国资本主义	di guo zi ben zhu yi	1
+常态科学	chang tai ke xue	1
+常识信念	chang shi xin nian	1
+平均初婚年龄	ping jun chu hun nian ling	1
+平均社会劳动	ping jun she hui lao dong	1
+平均社会工时	ping jun she hui gong shi	1
+平权家庭	ping quan jia ting	1
+平民人口	ping min ren kou	1
+平民劳动力	ping min lao dong li	1
+年龄分化	nian ling fen hua	1
+年龄组成	nian ling zu cheng	1
+幼子继承权	you zi ji cheng quan	1
+广告工业	guang gao gong ye	1
+庄园制	zhuang yuan zhi	1
+庇荫型社会流动	bi yin xing she hui liu dong	1
+应用社会学	ying yong she hui xue	1
+底层研究	di ceng yan jiu	1
+底边研究	di bian yan jiu	1
+废除种族隔离	fei chu zhong zu ge li	1
+延长青少年期	yan chang qing shao nian qi	1
+建构论	jian gou lun	1
+开发主义	kai fa zhu yi	1
+异己观察	yi ji guan cha	1
+异常阶级	yi chang jie ji	1
+异性恋中心主义	yi xing lian zhong xin zhu yi	1
+异派电影	yi pai dian ying	1
+异类交往	yi lei jiao wang	1
+异类婚	yi lei hun	1
+异质团体	yi zhi tuan ti	1
+异质群集	yi zhi qun ji	1
+引导式问题	yin dao shi wen ti	1
+弱连带	ruo lian dai	1
+弹性分殊化	tan xing fen shu hua	1
+强制入学	qiang zhi ru xue	1
+强制协调结社	qiang zhi xie tiao jie she	1
+强制异性恋	qiang zhi yi xing lian	1
+强势纲领	qiang shi gang ling	1
+强迫分工	qiang po fen gong	1
+强迫异性恋	qiang po yi xing lian	1
+强迫白种女人卖春	qiang po bai zhong nv ren mai chun	1
+归纳方法	gui na fang fa	1
+形式人口学	xing shi ren kou xue	1
+形式理性	xing shi li xing	1
+形式社会学	xing shi she hui xue	1
+形态社会学	xing tai she hui xue	1
+彼世导向	bi shi dao xiang	1
+彼得原则	bi de yuan ze	1
+循环移民	xun huan yi min	1
+循环阶序	xun huan jie xu	1
+微观政治	wei guan zheng zhi	1
+微观权力	wei guan quan li	1
+微观社会学	wei guan she hui xue	1
+心志伦理	xin zhi lun li	1
+心智劳动	xin zhi lao dong	1
+心智工作	xin zhi gong zuo	1
+心智年龄	xin zhi nian ling	1
+心理化约论	xin li hua yue lun	1
+志愿结社	zhi yuan jie she	1
+态度变迁	tai du bian qian	1
+性公民权	xing gong min quan	1
+性别不平等	xing bie bu ping deng	1
+性别体制	xing bie ti zhi	1
+性别社会学	xing bie she hui xue	1
+性别结婚率	xing bie jie hun lv	1
+性别身分	xing bie shen fen	1
+性叙事	xing xu shi	1
+性政治	xing zheng zhi	1
+性脚本	xing jiao ben	1
+性观光	xing guan guang	1
+总意志	zong yi zhi	1
+总生子女	zong sheng zi nv	1
+恐双性恋症	kong shuang xing lian zheng	1
+恢复型制裁	hui fu xing zhi cai	1
+恢复型正义	hui fu xing zheng yi	1
+恢复型法律	hui fu xing fa lv	1
+恩庇侍从主义	en bi shi cong zhu yi	1
+恩庇侍从关系	en bi shi cong guan xi	1
+恩庇扈从关系	en bi hu cong guan xi	1
+情境定义	qing jing ding yi	1
+情境式认同	qing jing shi ren tong	1
+情境式身份	qing jing shi shen fen	1
+情境知识	qing jing zhi shi	1
+情境释意	qing jing shi yi	1
+情感个人主义	qing gan ge ren zhu yi	1
+情感中立	qing gan zhong li	1
+情感导向	qing gan dao xiang	1
+情感控制理论	qing gan kong zhi li lun	1
+情感行动	qing gan xing dong	1
+情感规则	qing gan gui ze	1
+情欲爱	qing yu ai	1
+情绪动员	qing xu dong yuan	1
+情色物	qing se wu	1
+惯例主义	guan li zhu yi	1
+惯例化	guan li hua	1
+想像的共同体	xiang xiang de gong tong ti	1
+意义制造	yi yi zhi zao	1
+意义建构理论	yi yi jian gou li lun	1
+意识形态史观	yi shi xing tai shi guan	1
+意识形态支配	yi shi xing tai zhi pei	1
+感性能力	gan xing neng li	1
+感染论	gan ran lun	1
+戏谑关系	xi xue guan xi	1
+成人社会化	cheng ren she hui hua	1
+成功命题	cheng gong ming ti	1
+成员公会	cheng yuan gong hui	1
+成员团体	cheng yuan tuan ti	1
+成员学会	cheng yuan xue hui	1
+成批删除	cheng pi shan chu	1
+成长机器	cheng zhang ji qi	1
+战争社会学	zhan zheng she hui xue	1
+所得维持	suo de wei chi	1
+扇状模型	shan zhuang mo xing	1
+手工艺工会	shou gong yi gong hui	1
+手工艺职业工会	shou gong yi zhi ye gong hui	1
+手艺本能	shou yi ben neng	1
+手边的知识	shou bian de zhi shi	1
+执业过失	zhi ye guo shi	1
+扩大家庭	kuo da jia ting	1
+扩展式家庭	kuo zhan shi jia ting	1
+扩散式宗教	kuo san shi zong jiao	1
+扩散论	kuo san lun	1
+批判实在论	pi pan shi zai lun	1
+批判社会学	pi pan she hui xue	1
+批判诠释学	pi pan quan shi xue	1
+承认政治	cheng ren zheng zhi	1
+技术官僚统治	ji shu guan liao tong zhi	1
+技术统治	ji shu tong zhi	1
+抑制生育政策	yi zhi sheng yu zheng ce	1
+抗争循环	kang zheng xun huan	1
+抗忧郁药物	kang you yu yao wu	1
+抗议政治	kang yi zheng zhi	1
+报导人	bao dao ren	1
+抵债劳动	di zhai lao dong	1
+抵债奴工	di zhai nu gong	1
+抽象实征主义	chou xiang shi zheng zhu yi	1
+抽象经验论	chou xiang jing yan lun	1
+拒斥域	ju chi yu	1
+拟人观	ni ren guan	1
+拟仿物	ni fang wu	1
+指令型经济	zhi ling xing jing ji	1
+指导式民主	zhi dao shi min zhu	1
+指挥线	zhi hui xian	1
+指示表达	zhi shi biao da	1
+按个案删除	an ge an shan chu	1
+按个案排除	an ge an pai chu	1
+按配对删除	an pei dui shan chu	1
+探索型研究	tan suo xing yan jiu	1
+推估人口	tui gu ren kou	1
+描述社会学	miao shu she hui xue	1
+提早入学方案	ti zao ru xue fang an	1
+摇椅社会主义	yao yi she hui zhu yi	1
+支持人工流产	zhi chi ren gong liu chan	1
+支配团体	zhi pei tuan ti	1
+支配层级	zhi pei ceng ji	1
+支配文化	zhi pei wen hua	1
+支配的意识形态	zhi pei de yi shi xing tai	1
+支配矩阵	zhi pei ju zhen	1
+改宗者	gai zong zhe	1
+改革主义	gai ge zhu yi	1
+放入括弧	fang ru kuo hu	1
+政府犯罪	zheng fu fan zui	1
+政治景气循环	zheng zhi jing qi xun huan	1
+政治社会学	zheng zhi she hui xue	1
+政治自由主义	zheng zhi zi you zhu yi	1
+政治过程论	zheng zhi guo cheng lun	1
+故旧网络	gu jiu wang luo	1
+敌对合作	di dui he zuo	1
+敏感概念	min gan gai nian	1
+教学社会学	jiao xue she hui xue	1
+教室社会学	jiao shi she hui xue	1
+教派主义	jiao pai zhu yi	1
+教育不平等	jiao yu bu ping deng	1
+教育取得	jiao yu qu de	1
+教育扩张	jiao yu kuo zhang	1
+教育抱负	jiao yu bao fu	1
+教育评鉴	jiao yu ping jian	1
+数值尺度	shu zhi chi du	1
+数值测量	shu zhi ce liang	1
+数理社会学	shu li she hui xue	1
+文凭贬值	wen ping bian zhi	1
+文化丛	wen hua cong	1
+文化中介者	wen hua zhong jie zhe	1
+文化互融	wen hua hu rong	1
+文化借取	wen hua jie qu	1
+文化偏见	wen hua pian jian	1
+文化傀儡	wen hua kui lei	1
+文化全貌	wen hua quan mao	1
+文化内落差	wen hua nei luo cha	1
+文化再生产	wen hua zai sheng chan	1
+文化剥夺	wen hua bo duo	1
+文化即刻性	wen hua ji ke xing	1
+文化唯物论	wen hua wei wu lun	1
+文化国族主义	wen hua guo zu zhu yi	1
+文化多元主义	wen hua duo yuan zhu yi	1
+文化多元论	wen hua duo yuan lun	1
+文化平行论	wen hua ping xing lun	1
+文化指针	wen hua zhi zhen	1
+文化束缚症候群	wen hua shu fu zheng hou qun	1
+文化民族主义	wen hua min zu zhu yi	1
+文化相对主义	wen hua xiang dui zhu yi	1
+文化相对论	wen hua xiang dui lun	1
+文化社会学	wen hua she hui xue	1
+文化立即性	wen hua li ji xing	1
+文化落差	wen hua luo cha	1
+文化财货	wen hua cai huo	1
+文学社会学	wen xue she hui xue	1
+文明化历程	wen ming hua li cheng	1
+文档研究	wen dang yan jiu	1
+文献检阅	wen xian jian yue	1
+文艺社会学	wen yi she hui xue	1
+斡尔朵	wo er duo	1
+断裂法	duan lie fa	1
+新中等阶级	xin zhong deng jie ji	1
+新佛洛伊德主义	xin fo luo yi de zhu yi	1
+新兴宗教运动	xin xing zong jiao yun dong	1
+新兴工业经济体	xin xing gong ye jing ji ti	1
+新兴特质	xin xing te zhi	1
+新兴规范	xin xing gui fan	1
+新制度论	xin zhi du lun	1
+新功能论	xin gong neng lun	1
+新家庭主义	xin jia ting zhu yi	1
+新富阶级	xin fu jie ji	1
+新工人阶级	xin gong ren jie ji	1
+新帝国主义	xin di guo zhu yi	1
+新康德主义	xin kang de zhu yi	1
+新教伦理命题	xin jiao lun li ming ti	1
+新教伦理论旨	xin jiao lun li lun zhi	1
+新演化主义	xin yan hua zhu yi	1
+新演化论	xin yan hua lun	1
+新社会运动	xin she hui yun dong	1
+新福特主义	xin fu te zhu yi	1
+新达尔文主义	xin da er wen zhu yi	1
+新都市主义	xin du shi zhu yi	1
+新都市社会学	xin du shi she hui xue	1
+新阶级	xin jie ji	1
+新阶级理论	xin jie ji li lun	1
+方法学上的关系主义	fang fa xue shang de guan xi zhu yi	1
+方法学上的唯名论	fang fa xue shang de wei ming lun	1
+方法学的个体主义	fang fa xue de ge ti zhu yi	1
+方法学的国族主义	fang fa xue de guo zu zhu yi	1
+方法学的寰宇主义	fang fa xue de huan yu zhu yi	1
+方法学的整体主义	fang fa xue de zheng ti zhu yi	1
+方法学的集体主义	fang fa xue de ji ti zhu yi	1
+方法学论战	fang fa xue lun zhan	1
+方法论上的关系主义	fang fa lun shang de guan xi zhu yi	1
+方法论上的唯名论	fang fa lun shang de wei ming lun	1
+施为者	shi wei zhe	1
+施虐受虐癖	shi nve shou nve pi	1
+族群分裂	zu qun fen lie	1
+族群国族主义	zu qun guo zu zhu yi	1
+族群多元性	zu qun duo yuan xing	1
+族群多样性	zu qun duo yang xing	1
+族群屠杀	zu qun tu sha	1
+族群拼盘	zu qun pin pan	1
+族群拼贴	zu qun pin tie	1
+族群民族主义	zu qun min zu zhu yi	1
+族群混处	zu qun hun chu	1
+族群清洗	zu qun qing xi	1
+族群熔炉	zu qun rong lu	1
+族群特性	zu qun te xing	1
+族群结合	zu qun jie he	1
+族群阶层化	zu qun jie ceng hua	1
+族群隔离	zu qun ge li	1
+族群马赛克	zu qun ma sai ke	1
+族裔团体	zu yi tuan ti	1
+族裔特性	zu yi te xing	1
+族裔隔离	zu yi ge li	1
+族谱图	zu pu tu	1
+无关历史性	wu guan li shi xing	1
+无关宗教性	wu guan zong jiao xing	1
+无形宗教	wu xing zong jiao	1
+无领工人	wu ling gong ren	1
+日常生活的美学化	ri chang sheng huo de mei xue hua	1
+日常生活社会学	ri chang sheng huo she hui xue	1
+日本人论	ri ben ren lun	1
+旧中产阶级	jiu zhong chan jie ji	1
+旧中等阶级	jiu zhong deng jie ji	1
+时尚周期	shi shang zhou qi	1
+时空延伸	shi kong yan shen	1
+时空距离化	shi kong ju li hua	1
+时空远距化	shi kong yuan ju hua	1
+晚期资本主义	wan qi zi ben zhu yi	1
+普化宗教	pu hua zong jiao	1
+普查访员	pu cha fang yuan	1
+普罗化	pu luo hua	1
+普遍意志	pu bian yi zhi	1
+普遍意识形态	pu bian yi shi xing tai	1
+智识界	zhi shi jie	1
+暴民心理	bao min xin li	1
+替换水准	ti huan shui zhun	1
+最初民族	zui chu min zu	1
+最小平方估计式	zui xiao ping fang gu ji shi	1
+最少利益原则	zui shao li yi yuan ze	1
+最适线性不偏估计	zui shi xian xing bu pian gu ji	1
+有意义的姿势	you yi yi de zi shi	1
+有意义的符号	you yi yi de fu hao	1
+有机团结	you ji tuan jie	1
+有机模拟	you ji mo ni	1
+有机知识分子	you ji zhi shi fen zi	1
+有机连带	you ji lian dai	1
+有限理性模型	you xian li xing mo xing	1
+服务阶级	fu wu jie ji	1
+未经工会同意的罢工	wei jing gong hui tong yi de ba gong	1
+本体论的安全感	ben ti lun de an quan gan	1
+本土医疗	ben tu yi liao	1
+本土科技能力	ben tu ke ji neng li	1
+本土资产阶级	ben tu zi chan jie ji	1
+本地劳动市场	ben di lao dong shi chang	1
+机会结构	ji hui jie gou	1
+机械连带	ji xie lian dai	1
+权力均衡	quan li jun heng	1
+权威人格	quan wei ren ge	1
+村庄社区	cun zhuang she qu	1
+村落社区	cun luo she qu	1
+来世导向	lai shi dao xiang	1
+来回翻译	lai hui fan yi	1
+极端案例抽样	ji duan an li chou yang	1
+柴比雪夫定理	chai bi xue fu ding li	1
+样本估计式	yang ben gu ji shi	1
+样本估计量	yang ben gu ji liang	1
+样本规模分配	yang ben gui mo fen pei	1
+根基论	gen ji lun	1
+概化交换	gai hua jiao huan	1
+概化他人	gai hua ta ren	1
+模式变项	mo shi bian xiang	1
+模式维持	mo shi wei chi	1
+横向团体	heng xiang tuan ti	1
+横向职业流动	heng xiang zhi ye liu dong	1
+次体系	ci ti xi	1
+次序变项	ci xu bian xiang	1
+次级关系	ci ji guan xi	1
+次级劳动市场	ci ji lao dong shi chang	1
+次级接触	ci ji jie chu	1
+次级贫穷	ci ji pin qiong	1
+欧文社会主义	ou wen she hui zhu yi	1
+正向差别待遇	zheng xiang cha bie dai yu	1
+正当权力	zheng dang quan li	1
+正当育乐运动	zheng dang yu le yun dong	1
+死亡本能	si wang ben neng	1
+残差值	can cha zhi	1
+殖民资本主义	zhi min zi ben zhu yi	1
+母主家庭	mu zhu jia ting	1
+母亲产龄	mu qin chan ling	1
+母亲剥夺	mu qin bo duo	1
+母亲权	mu qin quan	1
+母姓关系	mu xing guan xi	1
+母姓制	mu xing zhi	1
+母姓家庭	mu xing jia ting	1
+母姓部落	mu xing bu luo	1
+母性剥夺	mu xing bo duo	1
+母性帝国主义	mu xing di guo zhu yi	1
+母持家庭	mu chi jia ting	1
+母权家庭	mu quan jia ting	1
+母权论	mu quan lun	1
+母职基金	mu zhi ji jin	1
+母职津贴	mu zhi jin tie	1
+比较历史方法	bi jiao li shi fang fa	1
+比较历史社会学	bi jiao li shi she hui xue	1
+比较死亡率指数	bi jiao si wang lv zhi shu	1
+比较水平	bi jiao shui ping	1
+比较社会学	bi jiao she hui xue	1
+比较统计地图	bi jiao tong ji di tu	1
+民族中心主义	min zu zhong xin zhu yi	1
+民族大熔炉	min zu da rong lu	1
+气候决定论	qi hou jue ding lun	1
+水利社会	shui li she hui	1
+水力社会	shui li she hui	1
+水平团体	shui ping tuan ti	1
+水平社会流动	shui ping she hui liu dong	1
+水平职业流动	shui ping zhi ye liu dong	1
+水平隔离	shui ping ge li	1
+求同法	qiu tong fa	1
+求异法	qiu yi fa	1
+汇流爱	hui liu ai	1
+沉默的多数	chen mo de duo shu	1
+沟通理性	gou tong li xing	1
+法人行动者	fa ren xing dong zhe	1
+法定应得权利	fa ding ying de quan li	1
+法律声明婚姻无效	fa lv sheng ming hun yin wu xiao	1
+法理型支配	fa li xing zhi pei	1
+法理型权威	fa li xing quan wei	1
+法理社会	fa li she hui	1
+泛灵信仰	fan ling xin yang	1
+波松分配	bo song fen pei	1
+注意力幅度	zhu yi li fu du	1
+洞穴偶像	dong xue ou xiang	1
+活产子女	huo chan zi nv	1
+活生生的经验	huo sheng sheng de jing yan	1
+派系分析	pai xi fen xi	1
+流氓无产阶级	liu mang wu chan jie ji	1
+流行病转型	liu xing bing zhuan xing	1
+浅层表演	qian ceng biao yan	1
+浪漫保守主义	lang man bao shou zhu yi	1
+浮游者	fu you zhe	1
+消费圣堂	xiao fei sheng tang	1
+消费殿堂	xiao fei dian tang	1
+液态性	ye tai xing	1
+深层表演	shen ceng biao yan	1
+混种化	hun zhong hua	1
+渔猎时期	yu lie shi qi	1
+游戏爱	you xi ai	1
+游戏阶段	you xi jie duan	1
+游步者	you bu zhe	1
+游猎民族	you lie min zu	1
+满足剥夺	man zu bo duo	1
+演绎方法	yan yi fang fa	1
+潜在课程	qian zai ke cheng	1
+灵活专业化	ling huo zhuan ye hua	1
+灾难症侯群	zai nan zheng hou qun	1
+点估计值	dian gu ji zhi	1
+热媒介	re mei jie	1
+焦虑型依附	jiao lv xing yi fu	1
+父主家庭	fu zhu jia ting	1
+父亲产龄	fu qin chan ling	1
+父亲权	fu qin quan	1
+父姓关系	fu xing guan xi	1
+父姓制	fu xing zhi	1
+父姓家庭	fu xing jia ting	1
+父姓部落	fu xing bu luo	1
+父性剥夺	fu xing bo duo	1
+父权论	fu quan lun	1
+父系家庭	fu xi jia ting	1
+物物交易	wu wu jiao yi	1
+物质劳动	wu zhi lao dong	1
+物质自我	wu zhi zi wo	1
+特殊主义	te shu zhu yi	1
+特殊意识型态	te shu yi shi xing tai	1
+犯罪次文化	fan zui ci wen hua	1
+犯罪的破窗理论	fan zui de po chuang li lun	1
+狩猎采集社会	shou lie cai ji she hui	1
+独尊穆罕默德	du zun mu han mo de	1
+独裁政体	du cai zheng ti	1
+狭隘地方主义	xia ai di fang zhu yi	1
+玄学阶段	xuan xue jie duan	1
+玩笑关系	wan xiao guan xi	1
+玩耍阶段	wan shua jie duan	1
+环境社会学	huan jing she hui xue	1
+环形沟通网络	huan xing gou tong wang luo	1
+环状系统抽样	huan zhuang xi tong chou yang	1
+环节社会	huan jie she hui	1
+现世制欲主义	xian shi zhi yu zhu yi	1
+现在主义	xian zai zhu yi	1
+现在取向	xian zai qu xiang	1
+现象学的社会学	xian xiang xue de she hui xue	1
+现金给付	xian jin ji fu	1
+理念型	li nian xing	1
+理性共识	li xing gong shi	1
+理性化休闲	li xing hua xiu xian	1
+理性行动	li xing xing dong	1
+理论理性	li lun li xing	1
+理论社会学	li lun she hui xue	1
+生命事件	sheng ming shi jian	1
+生命拷贝	sheng ming kao bei	1
+生命政治	sheng ming zheng zhi	1
+生命机会	sheng ming ji hui	1
+生命权力	sheng ming quan li	1
+生命统计学	sheng ming tong ji xue	1
+生命统计数	sheng ming tong ji shu	1
+生女偏好	sheng nv pian hao	1
+生存工资	sheng cun gong zi	1
+生存民德	sheng cun min de	1
+生平数据	sheng ping shu ju	1
+生态三角形	sheng tai san jiao xing	1
+生态单位	sheng tai dan wei	1
+生态社会学	sheng tai she hui xue	1
+生态隔离	sheng tai ge li	1
+生态马克思主义	sheng tai ma ke si zhu yi	1
+生成文法	sheng cheng wen fa	1
+生成结构主义	sheng cheng jie gou zhu yi	1
+生活工资	sheng huo gong zi	1
+生活样式	sheng huo yang shi	1
+生物决定论	sheng wu jue ding lun	1
+生物化约论	sheng wu hua yue lun	1
+生物学取向	sheng wu xue qu xiang	1
+生物性利他论	sheng wu xing li ta lun	1
+生物性别	sheng wu xing bie	1
+生物社会学	sheng wu she hui xue	1
+生育家庭	sheng yu jia ting	1
+生育年龄组	sheng yu nian ling zu	1
+生育率分配	sheng yu lv fen pei	1
+生育目标	sheng yu mu biao	1
+生长家庭	sheng zhang jia ting	1
+田野方法	tian ye fang fa	1
+田野观察	tian ye guan cha	1
+电脑乌托邦	dian nao wu tuo bang	1
+电脑辅助电话访谈	dian nao fu zhu dian hua fang tan	1
+电视传教	dian shi chuan jiao	1
+电视实境秀	dian shi shi jing xiu	1
+电视布道	dian shi bu dao	1
+男性沙文主义	nan xing sha wen zhu yi	1
+男流社会学	nan liu she hui xue	1
+界限维持	jie xian wei chi	1
+疏离系数	shu li xi shu	1
+疾病盛行率	ji bing sheng xing lv	1
+痕迹效应	hen ji xiao ying	1
+登门效应	deng men xiao ying	1
+皮尔逊相关	pi er xun xiang guan	1
+监控社会	jian kong she hui	1
+监禁社会	jian jin she hui	1
+监禁组织	jian jin zu zhi	1
+目标替代	mu biao ti dai	1
+目的理性行动	mu di li xing xing dong	1
+目的论解释	mu di lun jie shi	1
+直接义	zhi jie yi	1
+相对流动	xiang dui liu dong	1
+相异指数	xiang yi zhi shu	1
+相异系数	xiang yi xi shu	1
+看不见的宗教	kan bu jian de zong jiao	1
+睦邻运动	mu lin yun dong	1
+矛盾阶级位置	mao dun jie ji wei zhi	1
+知识构成旨趣	zhi shi gou cheng zhi qu	1
+知识的考掘	zhi shi de kao jue	1
+知识社会学	zhi shi she hui xue	1
+知识考古学	zhi shi kao gu xue	1
+知识落差	zhi shi luo cha	1
+知识论断裂	zhi shi lun duan lie	1
+矫治教育	jiao zhi jiao yu	1
+研究伦理审查会	yan jiu lun li shen cha hui	1
+破坏机械	po huai ji xie	1
+礼俗社会	li su she hui	1
+礼物交换	li wu jiao huan	1
+礼物关系	li wu guan xi	1
+礼貌性忽视	li mao xing hu shi	1
+社交测量法	she jiao ce liang fa	1
+社交病	she jiao bing	1
+社会不流动	she hui bu liu dong	1
+社会主义同盟	she hui zhu yi tong meng	1
+社会主义的女性主义	she hui zhu yi de nv xing zhu yi	1
+社会主义经济体制	she hui zhu yi jing ji ti zhi	1
+社会人口学	she hui ren kou xue	1
+社会传染	she hui chuan ran	1
+社会体	she hui ti	1
+社会体系理论	she hui ti xi li lun	1
+社会公民权	she hui gong min quan	1
+社会凝聚	she hui ning ju	1
+社会几何学	she hui ji he xue	1
+社会分歧	she hui fen qi	1
+社会制约	she hui zhi yue	1
+社会力	she hui li	1
+社会动学	she hui dong xue	1
+社会化历程	she hui hua li cheng	1
+社会化机构	she hui hua ji gou	1
+社会历程	she hui li cheng	1
+社会反应理论	she hui fan ying li lun	1
+社会图	she hui tu	1
+社会均衡	she hui jun heng	1
+社会基图	she hui ji tu	1
+社会学学院	she hui xue xue yuan	1
+社会学的芝加哥学派	she hui xue de zhi jia ge xue pai	1
+社会安全法案	she hui an quan fa an	1
+社会实体	she hui shi ti	1
+社会实在	she hui shi zai	1
+社会密度	she hui mi du	1
+社会导进	she hui dao jin	1
+社会封闭	she hui feng bi	1
+社会强制	she hui qiang zhi	1
+社会形态学	she hui xing tai xue	1
+社会形构	she hui xing gou	1
+社会抵抗	she hui di kang	1
+社会指针运动	she hui zhi zhen yun dong	1
+社会排除	she hui pai chu	1
+社会改组	she hui gai zu	1
+社会文化演化主义	she hui wen hua yan hua zhu yi	1
+社会有机体	she hui you ji ti	1
+社会本能	she hui ben neng	1
+社会民主体制	she hui min zhu ti zhi	1
+社会演化	she hui yan hua	1
+社会演化主义	she hui yan hua zhu yi	1
+社会生理学	she hui sheng li xue	1
+社会病态性格	she hui bing tai xing ge	1
+社会科学哲学	she hui ke xue zhe xue	1
+社会类型	she hui lei xing	1
+社会系统理论	she hui xi tong li lun	1
+社会纳入	she hui na ru	1
+社会纽带	she hui niu dai	1
+社会统计学	she hui tong ji xue	1
+社会行为论	she hui xing wei lun	1
+社会解体	she hui jie ti	1
+社会认同理论	she hui ren tong li lun	1
+社会认识论	she hui ren shi lun	1
+社会赞同	she hui zan tong	1
+社会起源	she hui qi yuan	1
+社会距离量表	she hui ju li liang biao	1
+社会身分	she hui shen fen	1
+社会连带	she hui lian dai	1
+社会退化	she hui tui hua	1
+社会静学	she hui jing xue	1
+社区权力	she qu quan li	1
+社经地位指针	she jing di wei zhi zhen	1
+社网图	she wang tu	1
+神义论	shen yi lun	1
+神正论	shen zheng lun	1
+福利依赖	fu li yi lai	1
+种族与族群社会学	zhong zu yu zu qun she hui xue	1
+种族决定论	zhong zu jue ding lun	1
+种族卫生	zhong zu wei sheng	1
+种族反隔离	zhong zu fan ge li	1
+种族态度	zhong zu tai du	1
+种族混杂	zhong zu hun za	1
+种族界限	zhong zu jie xian	1
+种族自杀	zhong zu zi sha	1
+科学层级	ke xue ceng ji	1
+科学的社会主义	ke xue de she hui zhu yi	1
+科学社会学	ke xue she hui xue	1
+科技物	ke ji wu	1
+秘密社会	mi mi she hui	1
+积极公民	ji ji gong min	1
+积极性差别待遇	ji ji xing cha bie dai yu	1
+积极抑制	ji ji yi zhi	1
+积极社会	ji ji she hui	1
+移入民	yi ru min	1
+移出民	yi chu min	1
+移动的能动性	yi dong de neng dong xing	1
+移民差额	yi min cha e	1
+程序化社会	cheng xu hua she hui	1
+稳定出生率	wen ding chu sheng lv	1
+稳定死亡率	wen ding si wang lv	1
+空位链	kong wei lian	1
+空间不平等	kong jian bu ping deng	1
+空间转向	kong jian zhuan xiang	1
+穿国研究	chuan guo yan jiu	1
+立足点理论	li zu dian li lun	1
+竞争型社会流动	jing zheng xing she hui liu dong	1
+竞赛流动	jing sai liu dong	1
+童年社会化	tong nian she hui hua	1
+笛卡尔主义	di ka er zhu yi	1
+笛卡尔思想	di ka er si xiang	1
+符号交换	fu hao jiao huan	1
+符应论	fu ying lun	1
+符象交换	fu xiang jiao huan	1
+第二次人口转型	di er ci ren kou zhuan xing	1
+等级相关系数	deng ji xiang guan xi shu	1
+等级顺序	deng ji shun xu	1
+策略性本质主义	ce lve xing ben zhi zhu yi	1
+管理阶级	guan li jie ji	1
+篷车效应	peng che xiao ying	1
+类别化	lei bie hua	1
+类存在	lei cun zai	1
+类存有	lei cun you	1
+类属化	lei shu hua	1
+类属数据	lei shu shu ju	1
+类推假定	lei tui jia ding	1
+粉领工人	fen ling gong ren	1
+精神病态人格	jing shen bing tai ren ge	1
+精神病社会学	jing shen bing she hui xue	1
+精神自我	jing shen zi wo	1
+精致文化	jing zhi wen hua	1
+精英循环	jing ying xun huan	1
+索引性符号	suo yin xing fu hao	1
+紧张论	jin zhang lun	1
+累积分配	lei ji fen pei	1
+累积常态分配回归	lei ji chang tai fen pei hui gui	1
+纯粹社会学	chun cui she hui xue	1
+纯粹类型	chun cui lei xing	1
+纯粹自我	chun cui zi wo	1
+纳妾制	na qie zhi	1
+组内均和	zu nei jun he	1
+组合主义	zu he zhu yi	1
+组织复杂性	zu zhi fu za xing	1
+组织范式	zu zhi fan shi	1
+组织阶层化	zu zhi jie ceng hua	1
+组织集权化	zu zhi ji quan hua	1
+细格次数	xi ge ci shu	1
+经济人模型	jing ji ren mo xing	1
+经济史观	jing ji shi guan	1
+经营权与所有权分离	jing ying quan yu suo you quan fen li	1
+经验社会学	jing yan she hui xue	1
+结构二元性	jie gou er yuan xing	1
+结构功能论	jie gou gong neng lun	1
+结构双重性	jie gou shuang chong xing	1
+结构式访谈	jie gou shi fang tan	1
+结构式问卷	jie gou shi wen juan	1
+结构性紧张	jie gou xing jin zhang	1
+结构性诱因	jie gou xing you yin	1
+结构效果	jie gou xiao guo	1
+结构行动并重论	jie gou xing dong bing zhong lun	1
+结构马克思主义	jie gou ma ke si zhu yi	1
+绝对剥夺	jue dui bo duo	1
+绝对剩余价值	jue dui sheng yu jia zhi	1
+绝对流动	jue dui liu dong	1
+绝对流动率	jue dui liu dong lv	1
+绝对王权	jue dui wang quan	1
+绝对王权国家	jue dui wang quan guo jia	1
+统制经济	tong zhi jing ji	1
+继家庭	ji jia ting	1
+维生经济	wei sheng jing ji	1
+综合照护	zong he zhao hu	1
+编码误差	bian ma wu cha	1
+缙绅化	jin shen hua	1
+网络交换理论	wang luo jiao huan li lun	1
+罪感文化	zui gan wen hua	1
+罪犯类型	zui fan lei xing	1
+群体医疗执业	qun ti yi liao zhi ye	1
+群聚抽样	qun ju chou yang	1
+群集本能	qun ji ben neng	1
+老年扶养比	lao nian fu yang bi	1
+老年社会学	lao nian she hui xue	1
+耻感文化	chi gan wen hua	1
+职业声望等级	zhi ye sheng wang deng ji	1
+职业声望量表	zhi ye sheng wang liang biao	1
+职业抱负	zhi ye bao fu	1
+职业文化	zhi ye wen hua	1
+职业社会学	zhi ye she hui xue	1
+职业阶层化	zhi ye jie ceng hua	1
+职业阶级	zhi ye jie ji	1
+联合家庭	lian he jia ting	1
+肯认政治	ken ren zheng zhi	1
+育儿模式	yu er mo shi	1
+育龄妇女幼妇比	yu ling fu nv you fu bi	1
+育龄末家庭规模	yu ling mo jia ting gui mo	1
+育龄末生育率	yu ling mo sheng yu lv	1
+胎次比	tai ci bi	1
+能动社会	neng dong she hui	1
+能趋疲	neng qu pi	1
+脉络效应	mai luo xiao ying	1
+脱序休闲	tuo xu xiu xian	1
+脱序型分工	tuo xu xing fen gong	1
+脸面工作	lian mian gong zuo	1
+自体恒定力	zi ti heng ding li	1
+自体民族志	zi ti min zu zhi	1
+自利偏误	zi li pian wu	1
+自动操控系统	zi dong cao kong xi tong	1
+自卫机转	zi wei ji zhuan	1
+自愿结社	zi yuan jie she	1
+自我保存	zi wo bao cun	1
+自我再生系统理论	zi wo zai sheng xi tong li lun	1
+自我加权	zi wo jia quan	1
+自我延续	zi wo yan xu	1
+自我异化	zi wo yi hua	1
+自我的技术	zi wo de ji shu	1
+自我的技艺	zi wo de ji yi	1
+自我贴标签	zi wo tie biao qian	1
+自我雇用	zi wo gu yong	1
+自治都市	zi zhi du shi	1
+自由放任学说	zi you fang ren xue shuo	1
+自营作业	zi ying zuo ye	1
+自雇者	zi gu zhe	1
+至高性	zhi gao xing	1
+船货崇拜	chuan huo chong bai	1
+良心伦理	liang xin lun li	1
+艺术社会学	yi shu she hui xue	1
+苦乐原理	ku le yuan li	1
+范畴假设	fan chou jia she	1
+范畴化	fan chou hua	1
+菁英循环	jing ying xun huan	1
+萌生的制度	meng sheng de zhi du	1
+董监跨座	dong jian kua zuo	1
+虐待癖	nve dai pi	1
+虚拟身分	xu ni shen fen	1
+行会社会主义	hang hui she hui zhu yi	1
+行动体系	xing dong ti xi	1
+行动动员	xing dong dong yuan	1
+行动参考架构	xing dong can kao jia gou	1
+行动系统	xing dong xi tong	1
+行动群众	xing dong qun zhong	1
+衣柜隐喻	yi gui yin yu	1
+表亲婚	biao qin hun	1
+表列删除	biao lie shan chu	1
+被动休闲	bei dong xiu xian	1
+被扶养人口	bei fu yang ren kou	1
+被收容人	bei shou rong ren	1
+西伐利亚主权	xi fa li ya zhu quan	1
+西方主义	xi fang zhu yi	1
+西瓜效应	xi gua xiao ying	1
+观光的凝视	guan guang de ning shi	1
+观察者效应	guan cha zhe xiao ying	1
+观察者误差	guan cha zhe wu cha	1
+观念文化	guan nian wen hua	1
+观念系统	guan nian xi tong	1
+规范知识	gui fan zhi shi	1
+视为当然	shi wei dang ran	1
+视域融合	shi yu rong he	1
+解放旨趣	jie fang zhi qu	1
+解放神学	jie fang shen xue	1
+解释型研究	jie shi xing yan jiu	1
+解释性研究	jie shi xing yan jiu	1
+认同化	ren tong hua	1
+认真休闲	ren zhen xiu xian	1
+认知不一致	ren zhi bu yi zhi	1
+认知理性	ren zhi li xing	1
+讲坛社会主义	jiang tan she hui zhu yi	1
+论述伦理	lun shu lun li	1
+访员误差	fang yuan wu cha	1
+访谈效应	fang tan xiao ying	1
+访谈者效应	fang tan zhe xiao ying	1
+证照贬值	zheng zhao bian zhi	1
+评分量表	ping fen liang biao	1
+诠释循环	quan shi xun huan	1
+诠释社会学	quan shi she hui xue	1
+语族类似	yu zu lei si	1
+语言学取向	yu yan xue qu xiang	1
+语言学转向	yu yan xue zhuan xiang	1
+语言少数团体	yu yan shao shu tuan ti	1
+语言相对性	yu yan xiang dui xing	1
+语言相对性假设	yu yan xiang dui xing jia she	1
+误差结构	wu cha jie gou	1
+诱发式现代化	you fa shi xian dai hua	1
+诱因结构	you yin jie gou	1
+调节学派	tiao jie xue pai	1
+调节理论	tiao jie li lun	1
+象征交换	xiang zheng jiao huan	1
+象征性符号	xiang zheng xing fu hao	1
+象征财货	xiang zheng cai huo	1
+财阀统治	cai fa tong zhi	1
+责备受害人	ze bei shou hai ren	1
+质化分析	zhi hua fen xi	1
+质化研究	zhi hua yan jiu	1
+质性比较分析	zhi xing bi jiao fen xi	1
+贪求冲动	tan qiu chong dong	1
+贪求社会	tan qiu she hui	1
+贫民习艺所	pin min xi yi suo	1
+贫穷化	pin qiong hua	1
+贫穷女性化	pin qiong nv xing hua	1
+贫穷循环	pin qiong xun huan	1
+贫穷救济	pin qiong jiu ji	1
+贫穷文化	pin qiong wen hua	1
+购买丈夫	gou mai zhang fu	1
+购买新娘	gou mai xin niang	1
+贯时分析	guan shi fen xi	1
+贯时性	guan shi xing	1
+贯时性研究	guan shi xing yan jiu	1
+贯时性调查	guan shi xing diao cha	1
+费边社会主义	fei bian she hui zhu yi	1
+资产阶级化	zi chan jie ji hua	1
+资本主义世界经济	zi ben zhu yi shi jie jing ji	1
+资本主义农业	zi ben zhu yi nong ye	1
+资本主义精神	zi ben zhu yi jing shen	1
+资本主义经济世界	zi ben zhu yi jing ji shi jie	1
+资本部门分化	zi ben bu men fen hua	1
+资源动员	zi yuan dong yuan	1
+资源动员论	zi yuan dong yuan lun	1
+赛博社群	sai bo she qun	1
+超然的知识份子	chao ran de zhi shi fen zi	1
+趋同论	qu tong lun	1
+跨国研究	kua guo yan jiu	1
+跨文化比较	kua wen hua bi jiao	1
+跨族通学	kua zu tong xue	1
+身体化	shen ti hua	1
+身体技术	shen ti ji shu	1
+身体技艺	shen ti ji yi	1
+身分团体	shen fen tuan ti	1
+身分证	shen fen zheng	1
+身心灵休闲	shen xin ling xiu xian	1
+转移效应	zhuan yi xiao ying	1
+轴心文明	zhou xin wen ming	1
+轴状发展	zhou zhuang fa zhan	1
+轶事性的证据	yi shi xing de zheng ju	1
+边缘型男性特质	bian yuan xing nan xing te zhi	1
+边缘型阳刚气质	bian yuan xing yang gang qi zhi	1
+边陲化	bian chui hua	1
+边陲资本主义	bian chui zi ben zhu yi	1
+迁移的选择性	qian yi de xuan ze xing	1
+迁移转型	qian yi zhuan xing	1
+过度决定	guo du jue ding	1
+过度生产	guo du sheng chan	1
+过度确认	guo du que ren	1
+过度社会化	guo du she hui hua	1
+过滤问题	guo lv wen ti	1
+过程社会学	guo cheng she hui xue	1
+近亲交媾	jin qin jiao gou	1
+近代性	jin dai xing	1
+进位误差	jin wei wu cha	1
+进口替代工业化	jin kou ti dai gong ye hua	1
+远距化	yuan ju hua	1
+连带主义	lian dai zhu yi	1
+连锁移民	lian suo yi min	1
+迷行为	mi xing wei	1
+退缩主义	tui suo zhu yi	1
+适应提升	shi ying ti sheng	1
+逆向歧视	ni xiang qi shi	1
+选择性亲近	xuan ze xing qin jin	1
+通则式解释	tong ze shi jie shi	1
+通则科学	tong ze ke xue	1
+通勤带	tong qin dai	1
+通用系统理论	tong yong xi tong li lun	1
+逻辑曲线	luo ji qu xian	1
+道义经济	dao yi jing ji	1
+道德发展阶段	dao de fa zhan jie duan	1
+道德密度	dao de mi du	1
+道德社会学	dao de she hui xue	1
+道德经济	dao de jing ji	1
+避免型依附	bi mian xing yi fu	1
+邓氏多距检定	deng shi duo ju jian ding	1
+邮寄问卷	you ji wen juan	1
+部落偶像	bu luo ou xiang	1
+都市主义	du shi zhu yi	1
+都市偏差	du shi pian cha	1
+都市同心圆模型	du shi tong xin yuan mo xing	1
+都市多内核模型	du shi duo nei he mo xing	1
+都市性格	du shi xing ge	1
+都市扇形模型	du shi shan xing mo xing	1
+都市政体	du shi zheng ti	1
+都市政权	du shi zheng quan	1
+都市社会学	du shi she hui xue	1
+都市经理主义	du shi jing li zhu yi	1
+都市经理人	du shi jing li ren	1
+配偶婚	pei ou hun	1
+配偶家庭	pei ou jia ting	1
+采邑制	cai yi zhi	1
+重访研究	chong fang yan jiu	1
+野蛮状态	ye man zhuang tai	1
+金融资本主义	jin rong zi ben zhu yi	1
+错误意识	cuo wu yi shi	1
+锦上添花效应	jin shang tian hua xiao ying	1
+长子继承权	zhang zi ji cheng quan	1
+长期数据分析	chang qi shu ju fen xi	1
+长期追踪研究	chang qi zhui zong yan jiu	1
+问卷方法	wen juan fang fa	1
+问卷重复练习效应	wen juan chong fu lian xi xiao ying	1
+阅听人分析	yue ting ren fen xi	1
+防卫机转	fang wei ji zhuan	1
+阳具羡慕	yang ju xian mu	1
+阴性阳刚特质	yin xing yang gang te zhi	1
+阴柔气质	yin rou qi zhi	1
+阴蒂割除	yin di ge chu	1
+阶层式回归分析	jie ceng shi hui gui fen xi	1
+阶层线性模型	jie ceng xian xing mo xing	1
+阶级两极化	jie ji liang ji hua	1
+阶级仇恨	jie ji chou hen	1
+阶级偏见	jie ji pian jian	1
+阶级僵化	jie ji jiang hua	1
+阶级冲突	jie ji chong tu	1
+阶级凝聚	jie ji ning ju	1
+阶级区块化	jie ji qu kuai hua	1
+阶级团结	jie ji tuan jie	1
+阶级对抗	jie ji dui kang	1
+阶级层级	jie ji ceng ji	1
+阶级崩解	jie ji beng jie	1
+阶级形成	jie ji xing cheng	1
+阶级形构	jie ji xing gou	1
+阶级支配论	jie ji zhi pei lun	1
+阶级文化	jie ji wen hua	1
+阶级流动	jie ji liu dong	1
+阶级知觉	jie ji zhi jue	1
+阶级社区	jie ji she qu	1
+阶级结构	jie ji jie gou	1
+阶级认同	jie ji ren tong	1
+阶级身分	jie ji shen fen	1
+阶级辨认	jie ji bian ren	1
+院内照护	yuan nei zhao hu	1
+除魅化	chu mei hua	1
+随机效果	sui ji xiao guo	1
+随机核对	sui ji he dui	1
+隐形宗教	yin xing zong jiao	1
+隐性变项	yin xing bian xiang	1
+隐性课程	yin xing ke cheng	1
+隔离程度指数	ge li cheng du zhi shu	1
+隶属团体	li shu tuan ti	1
+难度指针	nan du zhi zhen	1
+雄性本位理论	xiong xing ben wei li lun	1
+雅利安主义	ya li an zhu yi	1
+集体亢奋	ji ti kang fen	1
+集体情感	ji ti qing gan	1
+集体情操	ji ti qing cao	1
+集体模式	ji ti mo shi	1
+集体消费	ji ti xiao fei	1
+集体表征	ji ti biao zheng	1
+集团特质	ji tuan te zhi	1
+集权科层制	ji quan ke ceng zhi	1
+雇主阶级	gu zhu jie ji	1
+雌雄异形	ci xiong yi xing	1
+零和关系	ling he guan xi	1
+青少年不良行为	qing shao nian bu liang xing wei	1
+青少年次文化	qing shao nian ci wen hua	1
+青少年法庭	qing shao nian fa ting	1
+青春期仪式	qing chun qi yi shi	1
+静态休闲	jing tai xiu xian	1
+静态社会学	jing tai she hui xue	1
+非志愿团体	fei zhi yuan tuan ti	1
+非暴力抵抗	fei bao li di kang	1
+非正式社会控制	fei zheng shi she hui kong zhi	1
+非物质劳动	fei wu zhi lao dong	1
+非私人关系	fei si ren guan xi	1
+非经济活动人口	fei jing ji huo dong ren kou	1
+非结构式访谈	fei jie gou shi fang tan	1
+非自愿性失业	fei zi yuan xing shi ye	1
+非自愿绝育	fei zi yuan jue yu	1
+非自愿隔离	fei zi yuan ge li	1
+非裔美国人研究	fei yi mei guo ren yan jiu	1
+非逻辑行动	fei luo ji xing dong	1
+面子工夫	mian zi gong fu	1
+面对面团体	mian dui mian tuan ti	1
+顺序变项	shun xu bian xiang	1
+预期后果	yu qi hou guo	1
+预期社会化	yu qi she hui hua	1
+题项组	ti xiang zu	1
+飞地发展	fei di fa zhan	1
+食人习俗	shi ren xi su	1
+马克思主义女性主义	ma ke si zhu yi nv xing zhu yi	1
+马克思主义社会学	ma ke si zhu yi she hui xue	1
+马尔萨斯理论	ma er sa si li lun	1
+高代价利他主义	gao dai jia li ta zhu yi	1
+高尚文化	gao shang wen hua	1
+高成本利他主义	gao cheng ben li ta zhu yi	1
+高级文化	gao ji wen hua	1
+魅力型支配	mei li xing zhi pei	1
+魅力型领袖	mei li xing ling xiu	1
+麦当劳化	mai dang lao hua	1
+黑人语言	hei ren yu yan	1
+黑领工人	hei ling gong ren	1
+黩武主义	du wu zhu yi	1

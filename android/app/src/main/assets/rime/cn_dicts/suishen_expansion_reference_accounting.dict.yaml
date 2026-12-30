@@ -1,0 +1,2537 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-會計學學術名詞 (https://data.gov.tw/dataset/15404, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_accounting
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一元复利终值	yi yuan fu li zhong zhi	1
+一元本利和	yi yuan ben li he	1
+一元现值	yi yuan xian zhi	1
+一元现值每期付款	yi yuan xian zhi mei qi fu kuan	1
+一次到期债券	yi ci dao qi zhai quan	1
+一般意外准备	yi ban yi wai zhun bei	1
+一般成本效益模式	yi ban cheng ben xiao yi mo shi	1
+一般营业费用	yi ban ying ye fei yong	1
+一般间接费	yi ban jian jie fei	1
+一贯主义	yi guan zhu yi	1
+丁字帐	ding zi zhang	1
+三名汇票	san ming hui piao	1
+上年结转余额	shang nian jie zhuan yu e	1
+上期余额	shang qi yu e	1
+不丧失价值	bu sang shi jia zhi	1
+不利差异	bu li cha yi	1
+不可免成本	bu ke mian cheng ben	1
+不可控成本	bu ke kong cheng ben	1
+不可控费用	bu ke kong fei yong	1
+不可撤销的信托	bu ke che xiao de xin tuo	1
+不够标准之方法	bu gou biao zhun zhi fang fa	1
+不够标准之材料	bu gou biao zhun zhi cai liao	1
+不定期报告	bu ding qi bao gao	1
+不提基金之退休办法	bu ti ji jin zhi tui xiu ban fa	1
+不敷用准备	bu fu yong zhun bei	1
+不敷能量	bu fu neng liang	1
+不生产人工	bu sheng chan ren gong	1
+不生产工资	bu sheng chan gong zi	1
+不生产资本	bu sheng chan zi ben	1
+不等方程序	bu deng fang cheng xu	1
+不自营母公司	bu zi ying mu gong si	1
+不转让提单	bu zhuan rang ti dan	1
+专任会计人员	zhuan ren kuai ji ren yuan	1
+专利权消逝准备	zhuan li quan xiao shi zhun bei	1
+专用报表	zhuan yong bao biao	1
+专用财务报表	zhuan yong cai wu bao biao	1
+专绌帐户	zhuan chu zhang hu	1
+业主帐户	ye zhu zhang hu	1
+业主资本	ye zhu zi ben	1
+业外营业	ye wai ying ye	1
+两平分析	liang ping fen xi	1
+两表比率	liang biao bi lv	1
+两部式损益表	liang bu shi sun yi biao	1
+个体会计	ge ti kuai ji	1
+个别折旧法	ge bie zhe jiu fa	1
+个别责任	ge bie ze ren	1
+个别连带责任	ge bie lian dai ze ren	1
+中性预算	zhong xing yu suan	1
+中栏分类帐	zhong lan fen lei zhang	1
+中级会计员	zhong ji kuai ji yuan	1
+中级分类帐	zhong ji fen lei zhang	1
+中间帐户	zhong jian zhang hu	1
+中间日	zhong jian ri	1
+临工部费用	lin gong bu fei yong	1
+临时基金	lin shi ji jin	1
+临时审计	lin shi shen ji	1
+临时支出	lin shi zhi chu	1
+临时收据	lin shi shou ju	1
+主权凭证	zhu quan ping zheng	1
+主要帐簿	zhu yao zhang bu	1
+主要收益	zhu yao shou yi	1
+主要比率	zhu yao bi lv	1
+主要统制帐户	zhu yao tong zhi zhang hu	1
+主要预算	zhu yao yu suan	1
+书面信托	shu mian xin tuo	1
+事件与情况	shi jian yu qing kuang	1
+事前审计	shi qian shen ji	1
+事务员薪金	shi wu yuan xin jin	1
+事务用品	shi wu yong pin	1
+事务费用	shi wu fei yong	1
+事后审计	shi hou shen ji	1
+亏绌帐户	kui chu zhang hu	1
+互助公司	hu zhu gong si	1
+互斥投资	hu chi tou zi	1
+五成折旧法	wu cheng zhe jiu fa	1
+交代清结证明书	jiao dai qing jie zheng ming shu	1
+交叉加算	jiao cha jia suan	1
+交叉结总	jiao cha jie zong	1
+交换支票	jiao huan zhi piao	1
+交替成本	jiao ti cheng ben	1
+交替赋税计算	jiao ti fu shui ji suan	1
+交运单	jiao yun dan	1
+产业估价	chan ye gu jia	1
+产业分类帐	chan ye fen lei zhang	1
+产业单位	chan ye dan wei	1
+产业涨价	chan ye zhang jia	1
+产前成本	chan qian cheng ben	1
+产品损益两平图	chan pin sun yi liang ping tu	1
+产地作价法	chan di zuo jia fa	1
+产权保证	chan quan bao zheng	1
+产权减损	chan quan jian sun	1
+产能成本	chan neng cheng ben	1
+产能考虑	chan neng kao lv	1
+产量折旧法	chan liang zhe jiu fa	1
+人口税	ren kou shui	1
+人名帐户	ren ming zhang hu	1
+人寿保险费	ren shou bao xian fei	1
+人工周转率	ren gong zhou zhuan lv	1
+人工差异	ren gong cha yi	1
+人工成本单	ren gong cheng ben dan	1
+人工日报单	ren gong ri bao dan	1
+人工时法	ren gong shi fa	1
+人工表	ren gong biao	1
+人工预算	ren gong yu suan	1
+付款承诺	fu kuan cheng nuo	1
+付现成本	fu xian cheng ben	1
+付现费用	fu xian fei yong	1
+付讫支票	fu qi zhi piao	1
+代征他级政府赋税	dai zheng ta ji zheng fu fu shui	1
+代收票据费	dai shou piao ju fei	1
+代理债务	dai li zhai wu	1
+代理基金	dai li ji jin	1
+代理帐目	dai li zhang mu	1
+代表样品	dai biao yang pin	1
+以前年度税课	yi qian nian du shui ke	1
+以应收票据担保	yi ying shou piao ju dan bao	1
+价格与获利比	jia ge yu huo li bi	1
+价格制度	jia ge zhi du	1
+价格合约	jia ge he yue	1
+价格歧异	jia ge qi yi	1
+价格积数	jia ge ji shu	1
+任意公积	ren yi gong ji	1
+任意准备	ren yi zhun bei	1
+任意成本	ren yi cheng ben	1
+任意折旧法	ren yi zhe jiu fa	1
+任选股利	ren xuan gu li	1
+优先债务	you xian zhai wu	1
+优先股利	you xian gu li	1
+优先股收回基金	you xian gu shou hui ji jin	1
+优先股本	you xian gu ben	1
+优先证券	you xian zheng quan	1
+优先负债	you xian fu zhai	1
+会计个体	kuai ji ge ti	1
+会计单位	kuai ji dan wei	1
+会计名词	kuai ji ming ci	1
+会计师职业	kuai ji shi zhi ye	1
+会计师职业道德规范	kuai ji shi zhi ye dao de gui fan	1
+会计手册	kuai ji shou ce	1
+会计控制	kuai ji kong zhi	1
+会计方程序	kuai ji fang cheng xu	1
+会计机器	kuai ji ji qi	1
+会计簿籍	kuai ji bu ji	1
+会计道德	kuai ji dao de	1
+传票制度	chuan piao zhi du	1
+伤亡保险	shang wang bao xian	1
+估价公司	gu jia gong si	1
+估价折旧法	gu jia zhe jiu fa	1
+估定价值	gu ding jia zhi	1
+估计使用寿年	gu ji shi yong shou nian	1
+估计实际寿年	gu ji shi ji shou nian	1
+估计寿年	gu ji shou nian	1
+估计市价	gu ji shi jia	1
+估计成本价值	gu ji cheng ben jia zhi	1
+估计成本制	gu ji cheng ben zhi	1
+估计标准误	gu ji biao zhun wu	1
+估计表	gu ji biao	1
+估计负债	gu ji fu zhai	1
+位数移动	wei shu yi dong	1
+位数移调	wei shu yi diao	1
+低度折旧	di du zhe jiu	1
+余款停止支用通知	yu kuan ting zhi zhi yong tong zhi	1
+余股包购	yu gu bao gou	1
+余额倍减加速折旧法	yu e bei jian jia su zhe jiu fa	1
+余额式分类帐	yu e shi fen lei zhang	1
+余额承前	yu e cheng qian	1
+余额移后	yu e yi hou	1
+余额试算表	yu e shi suan biao	1
+余额递减折旧法	yu e di jian zhe jiu fa	1
+作业会计分析制	zuo ye kuai ji fen xi zhi	1
+作业成本制	zuo ye cheng ben zhi	1
+作物权益	zuo wu quan yi	1
+使用寿年	shi yong shou nian	1
+例外管理	li wai guan li	1
+例行化	li xing hua	1
+依制造成本分配	yi zhi zao cheng ben fen pei	1
+依售价分配	yi shou jia fen pei	1
+依数量分配	yi shu liang fen pei	1
+依毛利分配	yi mao li fen pei	1
+保付支票	bao fu zhi piao	1
+保付货价代理人	bao fu huo jia dai li ren	1
+保留数准备	bao liu shu zhun bei	1
+保管款	bao guan kuan	1
+保证债券	bao zheng zhai quan	1
+保证股利	bao zheng gu li	1
+保证金基金	bao zheng jin ji jin	1
+保证金基金余额	bao zheng jin ji jin yu e	1
+保险准备	bao xian zhun bei	1
+保险基金准备	bao xian ji jin zhun bei	1
+保险折旧法	bao xian zhe jiu fa	1
+保险登记簿	bao xian deng ji bu	1
+保障价格	bao zhang jia ge	1
+信托与代理基金	xin tuo yu dai li ji jin	1
+信托会计	xin tuo kuai ji	1
+信托收据	xin tuo shou ju	1
+信托证书	xin tuo zheng shu	1
+信用限额	xin yong xian e	1
+修理准备	xiu li zhun bei	1
+修理工作通知单	xiu li gong zuo tong zhi dan	1
+修理费平衡准备	xiu li fei ping heng zhun bei	1
+修理通知单	xiu li tong zhi dan	1
+倒闭银行存款	dao bi yin hang cun kuan	1
+借抵坏帐	jie di huai zhang	1
+借抵坏税	jie di huai shui	1
+借抵折旧	jie di zhe jiu	1
+借抵摊销	jie di tan xiao	1
+借用人工	jie yong ren gong	1
+债主权益	zhai zhu quan yi	1
+债券信托契约	zhai quan xin tuo qi yue	1
+债券债务	zhai quan zhai wu	1
+债券债务净额	zhai quan zhai wu jing e	1
+债券债务准备	zhai quan zhai wu zhun bei	1
+债券债务总额	zhai quan zhai wu zong e	1
+债券式票据	zhai quan shi piao ju	1
+债券息票	zhai quan xi piao	1
+债券折价	zhai quan zhe jia	1
+债券法案	zhai quan fa an	1
+债券登记簿	zhai quan deng ji bu	1
+债券认购书	zhai quan ren gou shu	1
+债务人分户帐	zhai wu ren fen hu zhang	1
+债务和解	zhai wu he jie	1
+债务基金	zhai wu ji jin	1
+债务折扣	zhai wu zhe kou	1
+债务掉期费用	zhai wu diao qi fei yong	1
+债务费	zhai wu fei	1
+债务边际	zhai wu bian ji	1
+债务长期化	zhai wu chang qi hua	1
+债权人分户帐	zhai quan ren fen hu zhang	1
+债权人指数	zhai quan ren zhi shu	1
+债权移转	zhai quan yi zhuan	1
+假定利息	jia ding li xi	1
+假定成本	jia ding cheng ben	1
+假定起息日	jia ding qi xi ri	1
+假想基金	jia xiang ji jin	1
+假记录	jia ji lu	1
+假预算	jia yu suan	1
+停业保险	ting ye bao xian	1
+停工时间补充分配率	ting gong shi jian bu chong fen pei lv	1
+停止出售证券	ting zhi chu shou zheng quan	1
+偶然利益	ou ran li yi	1
+偶生利益	ou sheng li yi	1
+偶生成本	ou sheng cheng ben	1
+偶生损益	ou sheng sun yi	1
+偶生收益	ou sheng shou yi	1
+偿付债务	chang fu zhai wu	1
+偿债信托契约	chang zhai xin tuo qi yue	1
+偿债准备	chang zhai zhun bei	1
+偿债基金债券偿还准备	chang zhai ji jin zhai quan chang huan zhun bei	1
+偿债基金准备	chang zhai ji jin zhun bei	1
+偿债基金受托人	chang zhai ji jin shou tuo ren	1
+偿债基金折旧法	chang zhai ji jin zhe jiu fa	1
+偿债基金收益	chang zhai ji jin shou yi	1
+偿债基金费用	chang zhai ji jin fei yong	1
+偿债基金资产	chang zhai ji jin zi chan	1
+偿债基金需要	chang zhai ji jin xu yao	1
+催缴股款	cui jiao gu kuan	1
+催缴股款通知书	cui jiao gu kuan tong zhi shu	1
+催缴逾期股款	cui jiao yu qi gu kuan	1
+允差总额	yun cha zong e	1
+先期偿还债券溢价	xian qi chang huan zhai quan yi jia	1
+免税利益	mian shui li yi	1
+免税资产	mian shui zi chan	1
+免计所得	mian ji suo de	1
+全标准间接费	quan biao zhun jian jie fei	1
+全部基金综合平衡表	quan bu ji jin zong he ping heng biao	1
+全部审计	quan bu shen ji	1
+全部详细审计	quan bu xiang xi shen ji	1
+公允表达	gong yun biao da	1
+公共信托基金	gong gong xin tuo ji jin	1
+公务财物	gong wu cai wu	1
+公司登记执照	gong si deng ji zhi zhao	1
+公司章程细则	gong si zhang cheng xi ze	1
+公司间利益	gong si jian li yi	1
+公司间往来	gong si jian wang lai	1
+公司间费用	gong si jian fei yong	1
+公司间销除	gong si jian xiao chu	1
+公售证券	gong shou zheng quan	1
+公平价值	gong ping jia zhi	1
+公平市价	gong ping shi jia	1
+公库帐	gong ku zhang	1
+公库支票	gong ku zhi piao	1
+公库法	gong ku fa	1
+公开主义	gong kai zhu yi	1
+公开准备	gong kai zhun bei	1
+公开审计	gong kai shen ji	1
+公式成本制	gong shi cheng ben zhi	1
+公式控制	gong shi kong zhi	1
+公有事业	gong you shi ye	1
+公有营业	gong you ying ye	1
+公有财物	gong you cai wu	1
+公用事业偿债基金	gong yong shi ye chang zhai ji jin	1
+公益事业会计	gong yi shi ye kuai ji	1
+公益机关	gong yi ji guan	1
+公益机关债券	gong yi ji guan zhai quan	1
+公积调节表	gong ji tiao jie biao	1
+共分税	gong fen shui	1
+共同保险条款	gong tong bao xian tiao kuan	1
+共同劳务	gong tong lao wu	1
+共同成本	gong tong cheng ben	1
+共同所有权	gong tong suo you quan	1
+共同收益	gong tong shou yi	1
+共同比报表	gong tong bi bao biao	1
+共同生命年金	gong tong sheng ming nian jin	1
+共同设备收益	gong tong she bei shou yi	1
+共同财产所有者	gong tong cai chan suo you zhe	1
+关联事由	guan lian shi you	1
+关联基金	guan lian ji jin	1
+其他减项	qi ta jian xiang	1
+其他基金欠付	qi ta ji jin qian fu	1
+内含利息	nei han li xi	1
+内含利息开支	nei han li xi kai zhi	1
+内含利息所入	nei han li xi suo ru	1
+内在付现成本	nei zai fu xian cheng ben	1
+内部会计事项	nei bu kuai ji shi xiang	1
+内部审核员	nei bu shen he yuan	1
+内部比率	nei bu bi lv	1
+内部牵制	nei bu qian zhi	1
+内部自动审核制度	nei bu zi dong shen he zhi du	1
+再分配成本	zai fen pei cheng ben	1
+再生产价值	zai sheng chan jia zhi	1
+再生产成本	zai sheng chan cheng ben	1
+冰山原理	bing shan yuan li	1
+冲转公积	chong zhuan gong ji	1
+决策会计	jue ce kuai ji	1
+决策用成本	jue ce yong cheng ben	1
+决算帐目	jue suan zhang mu	1
+净亏绌	jing kui chu	1
+净利对利息之倍数	jing li dui li xi zhi bei shu	1
+净盈余	jing ying yu	1
+净盈余学说	jing ying yu xue shuo	1
+净益对业主权益比率	jing yi dui ye zhu quan yi bi lv	1
+净益对净发股本比率	jing yi dui jing fa gu ben bi lv	1
+净益对资产总额比率	jing yi dui zi chan zong e bi lv	1
+净益对销货净额比率	jing yi dui xiao huo jing e bi lv	1
+准公营公司	zhun gong ying gong si	1
+准备成本	zhun bei cheng ben	1
+准备期间	zhun bei qi jian	1
+准备金投资	zhun bei jin tou zi	1
+准租金	zhun zu jin	1
+减价取消	jian jia qu xiao	1
+减税准备	jian shui zhun bei	1
+减股盈余	jian gu ying yu	1
+几率选样	ji lv xuan yang	1
+凭单制度	ping dan zhi du	1
+凭单审核	ping dan shen he	1
+凭单封套	ping dan feng tao	1
+凭单登记簿	ping dan deng ji bu	1
+凭单索引	ping dan suo yin	1
+凭证记录	ping zheng ji lu	1
+出名合伙人	chu ming he huo ren	1
+分仓存量法	fen cang cun liang fa	1
+分余遗产	fen yu yi chan	1
+分区定价制度	fen qu ding jia zhi du	1
+分层选样法	fen ceng xuan yang fa	1
+分录日记簿	fen lu ri ji bu	1
+分录汇总分析表	fen lu hui zong fen xi biao	1
+分批制	fen pi zhi	1
+分批工作通知单	fen pi gong zuo tong zhi dan	1
+分批成本	fen pi cheng ben	1
+分批成本制	fen pi cheng ben zhi	1
+分批成本单	fen pi cheng ben dan	1
+分批成本计算	fen pi cheng ben ji suan	1
+分批折旧法	fen pi zhe jiu fa	1
+分支店会计	fen zhi dian kuai ji	1
+分支店分类帐	fen zhi dian fen lei zhang	1
+分支店帐目	fen zhi dian zhang mu	1
+分支店往来帐	fen zhi dian wang lai zhang	1
+分支店报告	fen zhi dian bao gao	1
+分支店现金帐户	fen zhi dian xian jin zhang hu	1
+分支店统制帐户	fen zhi dian tong zhi zhang hu	1
+分期付款会计	fen qi fu kuan kuai ji	1
+分期付款收据簿	fen qi fu kuan shou ju bu	1
+分期付款销货	fen qi fu kuan xiao huo	1
+分期偿还债券	fen qi chang huan zhai quan	1
+分期偿还年金债券	fen qi chang huan nian jin zhai quan	1
+分期到期	fen qi dao qi	1
+分期定额折旧法	fen qi ding e zhe jiu fa	1
+分期定额法	fen qi ding e fa	1
+分期递减折旧法	fen qi di jian zhe jiu fa	1
+分析栏	fen xi lan	1
+分析记录	fen xi ji lu	1
+分步成本制	fen bu cheng ben zhi	1
+分步成本单	fen bu cheng ben dan	1
+分步成本法	fen bu cheng ben fa	1
+分步成本计算法	fen bu cheng ben ji suan fa	1
+分步生产	fen bu sheng chan	1
+分段式平衡表	fen duan shi ping heng biao	1
+分段统制帐法	fen duan tong zhi zhang fa	1
+分类帐结转法	fen lei zhang jie zhuan fa	1
+分类帐统制	fen lei zhang tong zhi	1
+分类帐页	fen lei zhang ye	1
+分类成本制	fen lei cheng ben zhi	1
+分类日记帐	fen lei ri ji zhang	1
+分类试算表	fen lei shi suan biao	1
+分类费率	fen lei fei lv	1
+分组分类帐	fen zu fen lei zhang	1
+分组合并报表	fen zu he bing bao biao	1
+分组折旧	fen zu zhe jiu	1
+分职式组织	fen zhi shi zu zhi	1
+分裂改组	fen lie gai zu	1
+分解顺序	fen jie shun xu	1
+分部会计	fen bu kuai ji	1
+分部利益	fen bu li yi	1
+分部帐户	fen bu zhang hu	1
+分部开支	fen bu kai zhi	1
+分部成本	fen bu cheng ben	1
+分部时间法	fen bu shi jian fa	1
+分部标准	fen bu biao zhun	1
+分部组织	fen bu zu zhi	1
+分部费用	fen bu fei yong	1
+分部资本	fen bu zi ben	1
+分配分录	fen pei fen lu	1
+分配基础	fen pei ji chu	1
+分配期间	fen pei qi jian	1
+分配计算表	fen pei ji suan biao	1
+分项经费	fen xiang jing fei	1
+列入细数	lie ru xi shu	1
+列册日期	lie ce ri qi	1
+创立合并	chuang li he bing	1
+初级会计员	chu ji kuai ji yuan	1
+判决债券	pan jue zhai quan	1
+判决应付款	pan jue ying fu kuan	1
+判定选样	pan ding xuan yang	1
+利息准备	li xi zhun bei	1
+利息基金	li xi ji jin	1
+利息暂记	li xi zan ji	1
+利润比率	li run bi lv	1
+利益分配准备	li yi fen pei zhun bei	1
+利益分配法	li yi fen pei fa	1
+利益实现	li yi shi xian	1
+利量分析	li liang fen xi	1
+到期基础	dao qi ji chu	1
+到期负债	dao qi fu zhai	1
+制度设计人	zhi du she ji ren	1
+制成品成本	zhi cheng pin cheng ben	1
+制成品成本汇总表	zhi cheng pin cheng ben hui zong biao	1
+制成零件	zhi cheng ling jian	1
+制造与工厂设备	zhi zao yu gong chang she bei	1
+制造与销货成本表	zhi zao yu xiao huo cheng ben biao	1
+制造帐户	zhi zao zhang hu	1
+制造成本单	zhi zao cheng ben dan	1
+制造成本表	zhi zao cheng ben biao	1
+制造统计	zhi zao tong ji	1
+制造费用中心	zhi zao fei yong zhong xin	1
+制造费用分析	zhi zao fei yong fen xi	1
+制造费用分类帐	zhi zao fei yong fen lei zhang	1
+制造费用分配	zhi zao fei yong fen pei	1
+制造费用分配率	zhi zao fei yong fen pei lv	1
+制造费用成本	zhi zao fei yong cheng ben	1
+制造费用率	zhi zao fei yong lv	1
+制造间接费	zhi zao jian jie fei	1
+制销成本	zhi xiao cheng ben	1
+前期损益调整	qian qi sun yi tiao zheng	1
+剩余支出	sheng yu zhi chu	1
+剩余遗产承受人	sheng yu yi chan cheng shou ren	1
+剩余遗产继承人	sheng yu yi chan ji cheng ren	1
+办认法	ban ren fa	1
+功能折旧	gong neng zhe jiu	1
+加价取消	jia jia qu xiao	1
+动态比率	dong tai bi lv	1
+助忆编号法	zhu yi bian hao fa	1
+助忆记号	zhu yi ji hao	1
+勘定折旧	kan ding zhe jiu	1
+勘定耐用年限表	kan ding nai yong nian xian biao	1
+募股书	mu gu shu	1
+匀期股利	yun qi gu li	1
+包括保险与运费的价格	bao kuo bao xian yu yun fei de jia ge	1
+包括后产	bao kuo hou chan	1
+包括运费价格	bao kuo yun fei jia ge	1
+化年计算	hua nian ji suan	1
+十足信用	shi zu xin yong	1
+十进数字法	shi jin shu zi fa	1
+十进计时法	shi jin ji shi fa	1
+半变动成本	ban bian dong cheng ben	1
+半变动费用	ban bian dong fei yong	1
+单一成本制	dan yi cheng ben zhi	1
+单一预算	dan yi yu suan	1
+单位利益	dan wei li yi	1
+单位成本折旧法	dan wei cheng ben zhe jiu fa	1
+单纯信托	dan chun xin tuo	1
+单纯顺序	dan chun shun xu	1
+卖主帐	mai zhu zhang	1
+卡片式分类帐	ka pian shi fen lei zhang	1
+卡片式簿记制	ka pian shi bu ji zhi	1
+卸责条款	xie ze tiao kuan	1
+厂房扩充准备	chang fang kuo chong zhun bei	1
+厂房维持费	chang fang wei chi fei	1
+原始凭单	yuan shi ping dan	1
+原始分录	yuan shi fen lu	1
+原始加价	yuan shi jia jia	1
+原始币值会计	yuan shi bi zhi kuai ji	1
+原始帐簿	yuan shi zhang bu	1
+原始成本价值	yuan shi cheng ben jia zhi	1
+原投资本	yuan tou zi ben	1
+原料分类帐	yuan liao fen lei zhang	1
+原料成本法	yuan liao cheng ben fa	1
+原理错误	yuan li cuo wu	1
+参加债券	can jia zhai quan	1
+参加分配股利	can jia fen pei gu li	1
+参见帐页	can jian zhang ye	1
+双列表达法	shuang lie biao da fa	1
+双名汇票	shuang ming hui piao	1
+双帐制	shuang zhang zhi	1
+双帐式平衡表	shuang zhang shi ping heng biao	1
+双栏帐户	shuang lan zhang hu	1
+双重选样	shuang chong xuan yang	1
+双重顺序	shuang chong shun xu	1
+反面证实	fan mian zheng shi	1
+发交分支店货品	fa jiao fen zhi dian huo pin	1
+发展费用	fa zhan fei yong	1
+发料簿	fa liao bu	1
+发现期限	fa xian qi xian	1
+发现错漏如数改正	fa xian cuo lou ru shu gai zheng	1
+发票人	fa piao ren	1
+发票成本	fa piao cheng ben	1
+发票登记簿	fa piao deng ji bu	1
+发票调整	fa piao tiao zheng	1
+发行在外股本	fa xing zai wai gu ben	1
+发行费用	fa xing fei yong	1
+取得日期	qu de ri qi	1
+取得额调整数	qu de e tiao zheng shu	1
+取消股利	qu xiao gu li	1
+受寄托人	shou ji tuo ren	1
+受扶养眷属	shou fu yang juan shu	1
+受抵押人	shou di ya ren	1
+受款人	shou kuan ren	1
+受益人权利	shou yi ren quan li	1
+变产利益	bian chan li yi	1
+变产损益帐户	bian chan sun yi zhang hu	1
+变动年金	bian dong nian jin	1
+变动成本比率	bian dong cheng ben bi lv	1
+变动费用	bian dong fei yong	1
+变动间接费差异	bian dong jian jie fei cha yi	1
+变动间接费率	bian dong jian jie fei lv	1
+变现与清算	bian xian yu qing suan	1
+变现帐户	bian xian zhang hu	1
+变现清算损益帐户	bian xian qing suan sun yi zhang hu	1
+变现清算表	bian xian qing suan biao	1
+叙述式	xu shu shi	1
+叙述式报表	xu shu shi bao biao	1
+叠式工作法	die shi gong zuo fa	1
+可何价值	ke he jia zhi	1
+可保权益	ke bao quan yi	1
+可催缴股本	ke cui jiao gu ben	1
+可免成本	ke mian cheng ben	1
+可减损失	ke jian sun shi	1
+可分成本	ke fen cheng ben	1
+可分配利益	ke fen pei li yi	1
+可分配间接开支	ke fen pei jian jie kai zhi	1
+可取消信托	ke qu xiao xin tuo	1
+可变动标准	ke bian dong biao zhun	1
+可换债券	ke huan zhai quan	1
+可换股份	ke huan gu fen	1
+可接受的品质水准	ke jie shou de pin zhi shui zhun	1
+可控制成本	ke kong zhi cheng ben	1
+可收回价值	ke shou hui jia zhi	1
+可收回成本	ke shou hui cheng ben	1
+可收回支出	ke shou hui zhi chu	1
+可替换零件	ke ti huan ling jian	1
+可用年限	ke yong nian xian	1
+可用年限曲线	ke yong nian xian qu xian	1
+可用收益	ke yong shou yi	1
+可疑债务	ke yi zhai wu	1
+可疑资产	ke yi zi chan	1
+可税财产分类帐	ke shui cai chan fen lei zhang	1
+可能债务	ke neng zhai wu	1
+可补偿损失	ke bu chang sun shi	1
+可转让性	ke zhuan rang xing	1
+合伙人借款	he huo ren jie kuan	1
+合伙人提款	he huo ren ti kuan	1
+合伙人薪金	he huo ren xin jin	1
+合伙人间的责任	he huo ren jian de ze ren	1
+合伙寄销	he huo ji xiao	1
+合伙解散	he huo jie san	1
+合作社会计	he zuo she kuai ji	1
+合作社股利	he zuo she gu li	1
+合并前利益	he bing qian li yi	1
+合并周转基金	he bing zhou zhuan ji jin	1
+合并商誉	he bing shang yu	1
+合并平衡表	he bing ping heng biao	1
+合并损益表	he bing sun yi biao	1
+合并收益	he bing shou yi	1
+合并政策	he bing zheng ce	1
+合并溢额	he bing yi e	1
+合并盈余	he bing ying yu	1
+合并集团	he bing ji tuan	1
+合成产品	he cheng chan pin	1
+合法个体	he fa ge ti	1
+合法债务边际	he fa zhai wu bian ji	1
+合法投资	he fa tou zi	1
+合法认定	he fa ren ding	1
+同业成本制度	tong ye cheng ben zhi du	1
+同时检证	tong shi jian zheng	1
+名义作价	ming yi zuo jia	1
+名义成本	ming yi cheng ben	1
+名义约定价格	ming yi yue ding jia ge	1
+名义要素	ming yi yao su	1
+吸引价格	xi yin jia ge	1
+呆存材料报告单	dai cun cai liao bao gao dan	1
+呆滞资产	dai zhi zi chan	1
+员工分红方案	yuan gong fen hong fang an	1
+员工购股办法	yuan gong gou gu ban fa	1
+售产利益	shou chan li yi	1
+售出租回合约	shou chu zu hui he yue	1
+商业信托	shang ye xin tuo	1
+商业信用状	shang ye xin yong zhuang	1
+商业循环	shang ye xun huan	1
+商业承兑票据	shang ye cheng dui piao ju	1
+商人还款办法	shang ren huan kuan ban fa	1
+商品取得成本	shang pin qu de cheng ben	1
+商品周转率	shang pin zhou zhuan lv	1
+商品帐户	shang pin zhang hu	1
+商品盘存	shang pin pan cun	1
+商誉合伙人	shang yu he huo ren	1
+善意执票人	shan yi zhi piao ren	1
+器具设备	qi ju she bei	1
+回归方程序	hui gui fang cheng xu	1
+固定信托组织	gu ding xin tuo zu zhi	1
+固定债务	gu ding zhai wu	1
+固定币值会计	gu ding bi zhi kuai ji	1
+固定开支明细表	gu ding kai zhi ming xi biao	1
+固定效益	gu ding xiao yi	1
+固定无形资产	gu ding wu xing zi chan	1
+固定有形资产	gu ding you xing zi chan	1
+固定正常运用资本	gu ding zheng chang yun yong zi ben	1
+固定百分率法	gu ding bai fen lv fa	1
+固定负债	gu ding fu zhai	1
+固定资产单位	gu ding zi chan dan wei	1
+固定资产对资本比率	gu ding zi chan dui zi ben bi lv	1
+固定资产涨价盈余	gu ding zi chan zhang jia ying yu	1
+固定间接费	gu ding jian jie fei	1
+固定间接费差异	gu ding jian jie fei cha yi	1
+固定间接费率	gu ding jian jie fei lv	1
+固定项目分开原则	gu ding xiang mu fen kai yuan ze	1
+固定预算	gu ding yu suan	1
+国外套汇帐	guo wai tao hui zhang	1
+国库帐	guo ku zhang	1
+国民生产净额	guo min sheng chan jing e	1
+国民预算	guo min yu suan	1
+国际贸易差额	guo ji mao yi cha e	1
+国际贸易收支差额	guo ji mao yi shou zhi cha e	1
+国际贸易财务调度	guo ji mao yi cai wu diao du	1
+图形表	tu xing biao	1
+在制人工	zai zhi ren gong	1
+在制制造费用	zai zhi zhi zao fei yong	1
+在制原料	zai zhi yuan liao	1
+在程工作	zai cheng gong zuo	1
+在程改良工程	zai cheng gai liang gong cheng	1
+在程股东	zai cheng gu dong	1
+在运品	zai yun pin	1
+地位费用	di wei fei yong	1
+地坪成本	di ping cheng ben	1
+地方公库	di fang gong ku	1
+地方公营公司	di fang gong ying gong si	1
+地方改良信用证	di fang gai liang xin yong zheng	1
+地方附加税	di fang fu jia shui	1
+坏帐准备	huai zhang zhun bei	1
+坏帐损失	huai zhang sun shi	1
+坏帐损失准备	huai zhang sun shi zhun bei	1
+坏料报单	huai liao bao dan	1
+坏税准备	huai shui zhun bei	1
+坏资产	huai zi chan	1
+垫舱隔舱费	dian cang ge cang fei	1
+基准价值	ji zhun jia zhi	1
+基准尺度	ji zhun chi du	1
+基本存量法	ji ben cun liang fa	1
+基本差异	ji ben cha yi	1
+基金会计结构	ji jin kuai ji jie gou	1
+基金余额	ji jin yu e	1
+基金余额收入	ji jin yu e shou ru	1
+基金准备	ji jin zhun bei	1
+基金帐目	ji jin zhang mu	1
+基金平衡表	ji jin ping heng biao	1
+基金所入	ji jin suo ru	1
+基金程序	ji jin cheng xu	1
+基金联营投资	ji jin lian ying tou zi	1
+基金负债	ji jin fu zhai	1
+基金负担	ji jin fu dan	1
+基金间帐目	ji jin jian zhang mu	1
+基金间应收应付项目	ji jin jian ying shou ying fu xiang mu	1
+基金间清帐	ji jin jian qing zhang	1
+基金间移转	ji jin jian yi zhuan	1
+基金间贷款	ji jin jian dai kuan	1
+基额成本	ji e cheng ben	1
+增加保险范围	zeng jia bao xian fan wei	1
+增添与改良	zeng tian yu gai liang	1
+备付所得税	bei fu suo de shui	1
+备忘记录	bei wang ji lu	1
+备抵坏帐	bei di huai zhang	1
+备抵耗竭	bei di hao jie	1
+备查分类帐	bei cha fen lei zhang	1
+备查簿	bei cha bu	1
+备用基金	bei yong ji jin	1
+备用材料帐	bei yong cai liao zhang	1
+复利折旧法	fu li zhe jiu fa	1
+复利折现	fu li zhe xian	1
+复利期间	fu li qi jian	1
+复合信托	fu he xin tuo	1
+复式成本制	fu shi cheng ben zhi	1
+复素数	fu su shu	1
+外在折旧	wai zai zhe jiu	1
+外币折算	wai bi zhe suan	1
+外现利息	wai xian li xi	1
+外界分析	wai jie fen xi	1
+外界审计	wai jie shen ji	1
+外界审计员	wai jie shen ji yuan	1
+多分配	duo fen pei	1
+多分配成本	duo fen pei cheng ben	1
+多分配费用	duo fen pei fei yong	1
+多头帐户	duo tou zhang hu	1
+多层营业	duo ceng ying ye	1
+多年计划	duo nian ji hua	1
+多栏式	duo lan shi	1
+多栏式分析表	duo lan shi fen xi biao	1
+多栏式帐簿	duo lan shi zhang bu	1
+多栏式特种日记帐	duo lan shi te zhong ri ji zhang	1
+多栏式计算表	duo lan shi ji suan biao	1
+多栏日记帐	duo lan ri ji zhang	1
+多栏日记簿	duo lan ri ji bu	1
+多栏记录	duo lan ji lu	1
+多次选样法	duo ci xuan yang fa	1
+多种产品定价法	duo zhong chan pin ding jia fa	1
+多站式损益表	duo zhan shi sun yi biao	1
+多角经营公司	duo jiao jing ying gong si	1
+多计总额	duo ji zong e	1
+多面选样法	duo mian xuan yang fa	1
+多项分录	duo xiang fen lu	1
+契约登记簿	qi yue deng ji bu	1
+契约责任	qi yue ze ren	1
+契约责任余额	qi yue ze ren yu e	1
+委托人分户帐	wei tuo ren fen hu zhang	1
+委托代理书	wei tuo dai li shu	1
+委托购买证	wei tuo gou mai zheng	1
+存储基金	cun chu ji jin	1
+存料余额记录	cun liao yu e ji lu	1
+存置资产费用	cun zhi zi chan fei yong	1
+存货准备	cun huo zhun bei	1
+存货对应收款项比率	cun huo dui ying shou kuan xiang bi lv	1
+存货报告	cun huo bao gao	1
+存货控制卡	cun huo kong zhi ka	1
+存货暂记帐户	cun huo zan ji zhang hu	1
+存货簿	cun huo bu	1
+存货缺溢	cun huo que yi	1
+存货表	cun huo biao	1
+存货计价	cun huo ji jia	1
+存货记录	cun huo ji lu	1
+存货评价	cun huo ping jia	1
+存货调整	cun huo tiao zheng	1
+存货过多	cun huo guo duo	1
+存货过少	cun huo guo shao	1
+完全成本法	wan quan cheng ben fa	1
+完善标准成本	wan shan biao zhun cheng ben	1
+完工成本	wan gong cheng ben	1
+完工报告	wan gong bao gao	1
+完工程度	wan gong cheng du	1
+完成百分率基础	wan cheng bai fen lv ji chu	1
+完整会计事项	wan zheng kuai ji shi xiang	1
+定值保险单	ding zhi bao xian dan	1
+定期信用放款	ding qi xin yong fang kuan	1
+定期年金	ding qi nian jin	1
+定期担保放款	ding qi dan bao fang kuan	1
+定期放款	ding qi fang kuan	1
+定期查帐	ding qi cha zhang	1
+定货与收货登记簿	ding huo yu shou huo deng ji bu	1
+定购材料分类帐	ding gou cai liao fen lei zhang	1
+定购点	ding gou dian	1
+定额比例折旧法	ding e bi li zhe jiu fa	1
+定额零用金	ding e ling yong jin	1
+定额预付制	ding e yu fu zhi	1
+实业债券	shi ye zhai quan	1
+实值项目	shi zhi xiang mu	1
+实在准备	shi zai zhun bei	1
+实在贴现	shi zai tie xian	1
+实地盘存	shi di pan cun	1
+实地盘存簿	shi di pan cun bu	1
+实支成本	shi zhi cheng ben	1
+实物股利	shi wu gu li	1
+实物预算	shi wu yu suan	1
+实现利益	shi xian li yi	1
+实计利息	shi ji li xi	1
+实质寿年	shi zhi shou nian	1
+实质工资	shi zhi gong zi	1
+实质成本	shi zhi cheng ben	1
+实质折旧	shi zhi zhe jiu	1
+实质负债	shi zhi fu zhai	1
+实质资产	shi zhi zi chan	1
+实际折旧	shi ji zhe jiu	1
+实际数量分配法	shi ji shu liang fen pei fa	1
+实际比率	shi ji bi lv	1
+实际能量	shi ji neng liang	1
+实际负债	shi ji fu zhai	1
+审定财务报表	shen ding cai wu bao biao	1
+客帐结单	ke zhang jie dan	1
+客帐贷余	ke zhang dai yu	1
+客户分类帐	ke hu fen lei zhang	1
+客户帐	ke hu zhang	1
+客户结单	ke hu jie dan	1
+家庭合伙	jia ting he huo	1
+宽限日	kuan xian ri	1
+寄交分支店货物	ji jiao fen zhi dian huo wu	1
+寄托人	ji tuo ren	1
+寄销人	ji xiao ren	1
+寄销损益	ji xiao sun yi	1
+寄销费用	ji xiao fei yong	1
+寄销通知	ji xiao tong zhi	1
+对内负债	dui nei fu zhai	1
+对外负债	dui wai fu zhai	1
+对照索引	dui zhao suo yin	1
+对销分录	dui xiao fen lu	1
+寻常年金	xun chang nian jin	1
+寿年折旧法	shou nian zhe jiu fa	1
+寿年曲线	shou nian qu xian	1
+封销计价帐户	feng xiao ji jia zhang hu	1
+封销记录	feng xiao ji lu	1
+将到期负债	jiang dao qi fu zhai	1
+少分配制造费用	shao fen pei zhi zao fei yong	1
+少分配费用	shao fen pei fei yong	1
+少计总额	shao ji zong e	1
+就地审计	jiu di shen ji	1
+局部生产通知单	ju bu sheng chan tong zhi dan	1
+居住费用	ju zhu fei yong	1
+岁入概算	sui ru gai suan	1
+岁出概算	sui chu gai suan	1
+岁定经费	sui ding jing fei	1
+巡回审核员	xun hui shen he yuan	1
+工业成本制度	gong ye cheng ben zhi du	1
+工人伤害抚养基金	gong ren shang hai fu yang ji jin	1
+工人余额抚养基金准备	gong ren yu e fu yang ji jin zhun bei	1
+工人恤养金	gong ren xu yang jin	1
+工作地点存料	gong zuo di dian cun liao	1
+工作帐户	gong zuo zhang hu	1
+工作日报单	gong zuo ri bao dan	1
+工作时间分配表	gong zuo shi jian fen pei biao	1
+工作时间折旧法	gong zuo shi jian zhe jiu fa	1
+工作时间报告	gong zuo shi jian bao gao	1
+工作时间日报单	gong zuo shi jian ri bao dan	1
+工作时间研究	gong zuo shi jian yan jiu	1
+工作步序期间	gong zuo bu xu qi jian	1
+工作通知单	gong zuo tong zhi dan	1
+工作通知单分类帐	gong zuo tong zhi dan fen lei zhang	1
+工务处	gong wu chu	1
+工厂事务费	gong chang shi wu fei	1
+工厂交货	gong chang jiao huo	1
+工厂分类帐	gong chang fen lei zhang	1
+工厂分类帐统制帐户	gong chang fen lei zhang tong zhi zhang hu	1
+工厂帐簿	gong chang zhang bu	1
+工厂日记帐	gong chang ri ji zhang	1
+工厂时间	gong chang shi jian	1
+工厂服务成本	gong chang fu wu cheng ben	1
+工厂用品	gong chang yong pin	1
+工厂间接费	gong chang jian jie fei	1
+工厂间接费成本	gong chang jian jie fei cheng ben	1
+工资分配表	gong zi fen pei biao	1
+工资汇总表	gong zi hui zong biao	1
+工资率差异	gong zi lv cha yi	1
+工资簿	gong zi bu	1
+差别利润率	cha bie li run lv	1
+差别利益	cha bie li yi	1
+差别收益	cha bie shou yi	1
+已催缴股本	yi cui jiao gu ben	1
+已公靠股利	yi gong kao gu li	1
+已分配利益	yi fen pei li yi	1
+已分配制造费用	yi fen pei zhi zao fei yong	1
+已分配制造费用帐户	yi fen pei zhi zao fei yong zhang hu	1
+已分配制造费用汇总表	yi fen pei zhi zao fei yong hui zong biao	1
+已分配制造间接费帐户	yi fen pei zhi zao jian jie fei zhang hu	1
+已分配成本	yi fen pei cheng ben	1
+已分配推销与管理费用	yi fen pei tui xiao yu guan li fei yong	1
+已分配材料管理费用	yi fen pei cai liao guan li fei yong	1
+已分配费用	yi fen pei fei yong	1
+已加工原料	yi jia gong yuan liao	1
+已发生负担	yi fa sheng fu dan	1
+已发股本	yi fa gu ben	1
+已吸收成本	yi xi shou cheng ben	1
+已完工作	yi wan gong zuo	1
+已实现利益	yi shi xian li yi	1
+已实现涨价	yi shi xian zhang jia	1
+已实现盈余	yi shi xian ying yu	1
+已承兑汇票	yi cheng dui hui piao	1
+已收回债券	yi shou hui zhai quan	1
+已收回股份	yi shou hui gu fen	1
+已用经费	yi yong jing fei	1
+已登记支付书	yi deng ji zhi fu shu	1
+已知损失	yi zhi sun shi	1
+已知负债	yi zhi fu zhai	1
+已结帐户	yi jie zhang hu	1
+已缴资本	yi jiao zi ben	1
+已耗专利权价值	yi hao zhuan li quan jia zhi	1
+已耗成本	yi hao cheng ben	1
+已耗效用	yi hao xiao yong	1
+已耗费用	yi hao fei yong	1
+已获利益	yi huo li yi	1
+已认股本	yi ren gu ben	1
+已记录成本	yi ji lu cheng ben	1
+币值稳定单位	bi zhi wen ding dan wei	1
+市价变动准备	shi jia bian dong zhun bei	1
+帐户余额	zhang hu yu e	1
+帐户式	zhang hu shi	1
+帐户式损益表	zhang hu shi sun yi biao	1
+帐款抵销	zhang kuan di xiao	1
+帐目分类手册	zhang mu fen lei shou ce	1
+帐目标号	zhang mu biao hao	1
+帐目窜改	zhang mu cuan gai	1
+帐面价值	zhang mian jia zhi	1
+帐面债务	zhang mian zhai wu	1
+帐面净值	zhang mian jing zhi	1
+帐面利益	zhang mian li yi	1
+帐面成本	zhang mian cheng ben	1
+帐面损失	zhang mian sun shi	1
+帐面盈余	zhang mian ying yu	1
+帐面记录	zhang mian ji lu	1
+帐面负债	zhang mian fu zhai	1
+帐面资产	zhang mian zi chan	1
+带息股价	dai xi gu jia	1
+常年委托人	chang nian wei tuo ren	1
+平均价格法	ping jun jia ge fa	1
+平均分期偿付债券	ping jun fen qi chang fu zhai quan	1
+平均到期日	ping jun dao qi ri	1
+平均单位成本	ping jun dan wei cheng ben	1
+平均寿年	ping jun shou nian	1
+平均寿年折旧法	ping jun shou nian zhe jiu fa	1
+平均营业收益	ping jun ying ye shou yi	1
+平均资本比率法	ping jun zi ben bi lv fa	1
+平均选样数量	ping jun xuan yang shu liang	1
+平均通过品质	ping jun tong guo pin zhi	1
+平均通过品质限度	ping jun tong guo pin zhi xian du	1
+平衡准备	ping heng zhun bei	1
+平衡帐户	ping heng zhang hu	1
+平衡股利准备	ping heng gu li zhun bei	1
+平衡表分析	ping heng biao fen xi	1
+平衡表变动汇总表	ping heng biao bian dong hui zong biao	1
+平衡表研究法	ping heng biao yan jiu fa	1
+年度总报告	nian du zong bao gao	1
+年数加总折旧法	nian shu jia zong zhe jiu fa	1
+年终平衡表	nian zhong ping heng biao	1
+年终股利	nian zhong gu li	1
+年终调整	nian zhong tiao zheng	1
+年终资金	nian zhong zi jin	1
+年金信托帐	nian jin xin tuo zhang	1
+年金受领人	nian jin shou ling ren	1
+年金契约	nian jin qi yue	1
+年金成本	nian jin cheng ben	1
+年金折旧法	nian jin zhe jiu fa	1
+年金期间	nian jin qi jian	1
+年金金额	nian jin jin e	1
+序时帐簿	xu shi zhang bu	1
+序时记录	xu shi ji lu	1
+库存债券	ku cun zhai quan	1
+库藏股份	ku cang gu fen	1
+库藏股份盈余	ku cang gu fen ying yu	1
+应付一次到期债券	ying fu yi ci dao qi zhai quan	1
+应付借款	ying fu jie kuan	1
+应付凭单	ying fu ping dan	1
+应付凭单登记簿	ying fu ping dan deng ji bu	1
+应付利息准备	ying fu li xi zhun bei	1
+应付到期债券	ying fu dao qi zhai quan	1
+应付到期利息	ying fu dao qi li xi	1
+应付客帐	ying fu ke zhang	1
+应付寄销帐款	ying fu ji xiao zhang kuan	1
+应付帐款	ying fu zhang kuan	1
+应付帐款分类帐	ying fu zhang kuan fen lei zhang	1
+应付帐款清单	ying fu zhang kuan qing dan	1
+应付帐款登记簿	ying fu zhang kuan deng ji bu	1
+应付年金	ying fu nian jin	1
+应付承兑汇票	ying fu cheng dui hui piao	1
+应付抵押债券	ying fu di ya zhai quan	1
+应付押款	ying fu ya kuan	1
+应付支付书	ying fu zhi fu shu	1
+应付核定债务	ying fu he ding zhai wu	1
+应付款项对购货比率	ying fu kuan xiang dui gou huo bi lv	1
+应付租金	ying fu zu jin	1
+应付费用	ying fu fei yong	1
+应付长期飘扬	ying fu chang qi piao yang	1
+应对合伙人票据	ying dui he huo ren piao ju	1
+应扣代付运费	ying kou dai fu yun fei	1
+应折旧成本	ying zhe jiu cheng ben	1
+应折旧资产	ying zhe jiu zi chan	1
+应收东伙票据	ying shou dong huo piao ju	1
+应收分期帐款	ying shou fen qi zhang kuan	1
+应收商业承兑票据	ying shou shang ye cheng dui piao ju	1
+应收商业票据	ying shou shang ye piao ju	1
+应收客帐	ying shou ke zhang	1
+应收帐款	ying shou zhang kuan	1
+应收帐款净额	ying shou zhang kuan jing e	1
+应收帐款分类帐	ying shou zhang kuan fen lei zhang	1
+应收帐款期间分析表	ying shou zhang kuan qi jian fen xi biao	1
+应收帐款登记簿	ying shou zhang kuan deng ji bu	1
+应收帐款贴现	ying shou zhang kuan tie xian	1
+应收当期赋税	ying shou dang qi fu shui	1
+应收承兑汇票	ying shou cheng dui hui piao	1
+应收投资利息	ying shou tou zi li xi	1
+应收押款	ying shou ya kuan	1
+应收欠税利息与罚款	ying shou qian shui li xi yu fa kuan	1
+应收特赋	ying shou te fu	1
+应收特赋利息	ying shou te fu li xi	1
+应收特赋留置权	ying shou te fu liu zhi quan	1
+应收租金	ying shou zu jin	1
+应收赋税留置权	ying shou fu shui liu zhi quan	1
+应收过期赋税	ying shou guo qi fu shui	1
+应税利润	ying shui li run	1
+应计制会计	ying ji zhi kuai ji	1
+应计售出债券利息	ying ji shou chu zhai quan li xi	1
+应计工资	ying ji gong zi	1
+应计所入与支出制	ying ji suo ru yu zhi chu zhi	1
+应计所入与费用制	ying ji suo ru yu fei yong zhi	1
+应计投资利息	ying ji tou zi li xi	1
+应计折旧	ying ji zhe jiu	1
+应计支出制	ying ji zhi chu zhi	1
+应计数	ying ji shu	1
+应计税捐	ying ji shui juan	1
+应计薪资	ying ji xin zi	1
+应计负债	ying ji fu zhai	1
+应计费用	ying ji fei yong	1
+应计资产	ying ji zi chan	1
+应负财务责任人员	ying fu cai wu ze ren ren yuan	1
+废弃财产	fei qi cai chan	1
+废弃费用	fei qi fei yong	1
+废料价值	fei liao jia zhi	1
+废料坏料汇总表	fei liao huai liao hui zong biao	1
+废料报单	fei liao bao dan	1
+座标制度	zuo biao zhi du	1
+廉价价格	lian jia jia ge	1
+延期交割费	yan qi jiao ge fei	1
+延期交货通知	yan qi jiao huo tong zhi	1
+建筑信用合作社	jian zhu xin yong he zuo she	1
+建筑帐	jian zhu zhang	1
+建筑期间利息	jian zhu qi jian li xi	1
+建筑物外其他改良物	jian zhu wu wai qi ta gai liang wu	1
+建设期间折旧	jian she qi jian zhe jiu	1
+开发票机	kai fa piao ji	1
+开口抵押债券	kai kou di ya zhai quan	1
+开立新帐	kai li xin zhang	1
+开采权益	kai cai quan yi	1
+弹性低面值股份	tan xing di mian zhi gu fen	1
+弹性标准预算	tan xing biao zhun yu suan	1
+弹性预算	tan xing yu suan	1
+强制准备	qiang zhi zhun bei	1
+强迫变换	qiang po bian huan	1
+强迫基金	qiang po ji jin	1
+当年报酬率	dang nian bao chou lv	1
+当年税课	dang nian shui ke	1
+当期特赋	dang qi te fu	1
+当期营业损益表	dang qi ying ye sun yi biao	1
+当期赋税	dang qi fu shui	1
+往来帐	wang lai zhang	1
+征信机关	zheng xin ji guan	1
+循环变动	xun huan bian dong	1
+循环盘点	xun huan pan dian	1
+循环资本	xun huan zi ben	1
+快卸获益	kuai xie huo yi	1
+性质别成本	xing zhi bie cheng ben	1
+性质别费用帐户	xing zhi bie fei yong zhang hu	1
+总分类帐	zong fen lei zhang	1
+总务及管理费用	zong wu ji guan li fei yong	1
+总店往来	zong dian wang lai	1
+总店统制帐户	zong dian tong zhi zhang hu	1
+总所入	zong suo ru	1
+总括式损益表	zong kuo shi sun yi biao	1
+总收益提成折旧法	zong shou yi ti cheng zhe jiu fa	1
+总预算草案	zong yu suan cao an	1
+总额折扣	zong e zhe kou	1
+总额试算表	zong e shi suan biao	1
+恤养准备	xu yang zhun bei	1
+恤养基金准备	xu yang ji jin zhun bei	1
+恤养基金减项	xu yang ji jin jian xiang	1
+恤养金准备	xu yang jin zhun bei	1
+恤养金方案	xu yang jin fang an	1
+息票利率	xi piao li lv	1
+息票登记簿	xi piao deng ji bu	1
+意外事故准备	yi wai shi gu zhun bei	1
+意外事故分析	yi wai shi gu fen xi	1
+意外事故基金	yi wai shi gu ji jin	1
+意外准备	yi wai zhun bei	1
+意外利益	yi wai li yi	1
+成本与产量表	cheng ben yu chan liang biao	1
+成本与市价孰低	cheng ben yu shi jia shu di	1
+成本与所入配合	cheng ben yu suo ru pei he	1
+成本与普通联合分类帐	cheng ben yu pu tong lian he fen lei zhang	1
+成本习性	cheng ben xi xing	1
+成本产销利润关系	cheng ben chan xiao li run guan xi	1
+成本产销利润分析	cheng ben chan xiao li run fen xi	1
+成本价值	cheng ben jia zhi	1
+成本优惠及例外	cheng ben you hui ji li wai	1
+成本会计员	cheng ben kuai ji yuan	1
+成本会计手册	cheng ben kuai ji shou ce	1
+成本公式	cheng ben gong shi	1
+成本减折旧	cheng ben jian zhe jiu	1
+成本分数	cheng ben fen shu	1
+成本分类	cheng ben fen lei	1
+成本分类帐	cheng ben fen lei zhang	1
+成本制度	cheng ben zhi du	1
+成本加利润	cheng ben jia li run	1
+成本加利润定价	cheng ben jia li run ding jia	1
+成本变动	cheng ben bian dong	1
+成本审核	cheng ben shen he	1
+成本对证	cheng ben dui zheng	1
+成本差异分析	cheng ben cha yi fen xi	1
+成本或较低原则	cheng ben huo jiao di yuan ze	1
+成本抑减	cheng ben yi jian	1
+成本报告	cheng ben bao gao	1
+成本控制的心理影响	cheng ben kong zhi de xin li ying xiang	1
+成本撙节	cheng ben zun jie	1
+成本收回	cheng ben shou hui	1
+成本收回制	cheng ben shou hui zhi	1
+成本收回法	cheng ben shou hui fa	1
+成本效用分析	cheng ben xiao yong fen xi	1
+成本日记帐	cheng ben ri ji zhang	1
+成本标准	cheng ben biao zhun	1
+成本标签	cheng ben biao qian	1
+成本检核	cheng ben jian he	1
+成本汇总记录	cheng ben hui zong ji lu	1
+成本流程	cheng ben liu cheng	1
+成本积聚制度	cheng ben ji ju zhi du	1
+成本补偿均等原则	cheng ben bu chang jun deng yuan ze	1
+成本表	cheng ben biao	1
+成本计算术	cheng ben ji suan shu	1
+成本记录	cheng ben ji lu	1
+成本记录制度	cheng ben ji lu zhi du	1
+成本调整	cheng ben tiao zheng	1
+成本通知单	cheng ben tong zhi dan	1
+或有准备	huo you zhun bei	1
+或有利益	huo you li yi	1
+或有年金	huo you nian jin	1
+或有折旧	huo you zhe jiu	1
+或有资产	huo you zi chan	1
+战后准备	zhan hou zhun bei	1
+截结报单	jie jie bao dan	1
+截结日期	jie jie ri qi	1
+房屋费用	fang wu fei yong	1
+所入债券	suo ru zhai quan	1
+所入债券债务准备	suo ru zhai quan zhai wu zhun bei	1
+所入债券偿还准备	suo ru zhai quan chang huan zhun bei	1
+所入债券意外准备	suo ru zhai quan yi wai zhun bei	1
+所入减项	suo ru jian xiang	1
+所入分类帐	suo ru fen lei zhang	1
+所入基金	suo ru ji jin	1
+所入控制	suo ru kong zhi	1
+所入收入	suo ru shou ru	1
+所得来源数据	suo de lai yuan shu ju	1
+所得税准备	suo de shui zhun bei	1
+所得税当期归属	suo de shui dang qi gui shu	1
+所得税期间归属	suo de shui qi jian gui shu	1
+手存现金	shou cun xian jin	1
+打包放款	da bao fang kuan	1
+托收中存款	tuo shou zhong cun kuan	1
+扩充准备	kuo chong zhun bei	1
+找换金	zhao huan jin	1
+承兑汇票登记簿	cheng dui hui piao deng ji bu	1
+承兑责任	cheng dui ze ren	1
+承受客帐保留额	cheng shou ke zhang bao liu e	1
+承担负债	cheng dan fu zhai	1
+承收客帐手续费	cheng shou ke zhang shou xu fei	1
+承收应收帐款	cheng shou ying shou zhang kuan	1
+承替公司	cheng ti gong si	1
+技术合约	ji shu he yue	1
+技术寿命	ji shu shou ming	1
+投机买卖帐	tou ji mai mai zhang	1
+投标人名单	tou biao ren ming dan	1
+投资信托公司	tou zi xin tuo gong si	1
+投资分类帐	tou zi fen lei zhang	1
+投资利息	tou zi li xi	1
+投资银行业	tou zi yin hang ye	1
+折扣丧失	zhe kou sang shi	1
+折扣准备	zhe kou zhun bei	1
+折扣收入	zhe kou shou ru	1
+折旧与保养合并法	zhe jiu yu bao yang he bing fa	1
+折旧专款	zhe jiu zhuan kuan	1
+折旧准备	zhe jiu zhun bei	1
+折旧前净益	zhe jiu qian jing yi	1
+折旧单位	zhe jiu dan wei	1
+折旧及保养合并计算法	zhe jiu ji bao yang he bing ji suan fa	1
+折旧后净益	zhe jiu hou jing yi	1
+折旧基价	zhe jiu ji jia	1
+折旧总额	zhe jiu zong e	1
+折让与回扣	zhe rang yu hui kou	1
+折让准备	zhe rang zhun bei	1
+报告式	bao gao shi	1
+报告式平衡表	bao gao shi ping heng biao	1
+报告式损益表	bao gao shi sun yi biao	1
+报废单位	bao fei dan wei	1
+报废折旧法	bao fei zhe jiu fa	1
+报废政策	bao fei zheng ce	1
+报废费用	bao fei fei yong	1
+报表之分组合并	bao biao zhi fen zu he bing	1
+报酬率定价法	bao chou lv ding jia fa	1
+抵减税额	di jian shui e	1
+抵押信托债券	di ya xin tuo zhai quan	1
+抵押负债	di ya fu zhai	1
+抵销帐户	di xiao zhang hu	1
+抵销错误	di xiao cuo wu	1
+抽查验证	chou cha yan zheng	1
+担保充分的债权人	dan bao chong fen de zhai quan ren	1
+担保充分的负债	dan bao chong fen de fu zhai	1
+担保帐款	dan bao zhang kuan	1
+担保负债	dan bao fu zhai	1
+担保还款	dan bao huan kuan	1
+拒收材料簿	ju shou cai liao bu	1
+拖欠分期款项	tuo qian fen qi kuan xiang	1
+拖欠的投资	tuo qian de tou zi	1
+拟人说	ni ren shuo	1
+指定人提单	zhi ding ren ti dan	1
+指定用途公积	zhi ding yong tu gong ji	1
+指拨公积	zhi bo gong ji	1
+指拨利益	zhi bo li yi	1
+指拨材料	zhi bo cai liao	1
+按售价估计存货损失	an shou jia gu ji cun huo sun shi	1
+按期分类	an qi fen lei	1
+按期排列法	an qi pai lie fa	1
+捐赠公积	juan zeng gong ji	1
+捐赠土地	juan zeng tu di	1
+捐赠土地准备	juan zeng tu di zhun bei	1
+捐赠股份	juan zeng gu fen	1
+捐赠运用资本	juan zeng yun yong zi ben	1
+损坏在制品	sun huai zai zhi pin	1
+损坏工作	sun huai gong zuo	1
+损坏工作报单	sun huai gong zuo bao dan	1
+损坏工作汇总表	sun huai gong zuo hui zong biao	1
+损坏材料	sun huai cai liao	1
+损坏货物	sun huai huo wu	1
+损益两平图	sun yi liang ping tu	1
+损益之部	sun yi zhi bu	1
+损益分配帐户	sun yi fen pei zhang hu	1
+损益帐户	sun yi zhang hu	1
+损益比率	sun yi bi lv	1
+损益汇总表	sun yi hui zong biao	1
+损益汇总表帐户	sun yi hui zong biao zhang hu	1
+损益法	sun yi fa	1
+损益表调整	sun yi biao tiao zheng	1
+损益调整帐户	sun yi tiao zheng zhang hu	1
+换新与重置准备	huan xin yu chong zhi zhun bei	1
+换新基金	huan xin ji jin	1
+换新成本	huan xin cheng ben	1
+换新或重置基金	huan xin huo chong zhi ji jin	1
+掉换债券	diao huan zhai quan	1
+推计价格	tui ji jia ge	1
+推销与管理成本	tui xiao yu guan li cheng ben	1
+推销与管理费用	tui xiao yu guan li fei yong	1
+推销与管理费用分析表	tui xiao yu guan li fei yong fen xi biao	1
+推销与管理费用表	tui xiao yu guan li fei yong biao	1
+推销佣金	tui xiao yong jin	1
+推销员旅费与交际费	tui xiao yuan lv fei yu jiao ji fei	1
+推销员薪金与佣金	tui xiao yuan xin jin yu yong jin	1
+推销成本	tui xiao cheng ben	1
+推销成本预算	tui xiao cheng ben yu suan	1
+推销费用	tui xiao fei yong	1
+提前日期	ti qian ri qi	1
+提存基金准备	ti cun ji jin zhun bei	1
+插补法	cha bu fa	1
+搜集成本数据	sou ji cheng ben shu ju	1
+摊算表	tan suan biao	1
+摊销准备	tan xiao zhun bei	1
+摘录簿	zhai lu bu	1
+摘要表	zhai yao biao	1
+支付书	zhi fu shu	1
+支付凭证簿	zhi fu ping zheng bu	1
+支付官	zhi fu guan	1
+支付表	zhi fu biao	1
+支出付出	zhi chu fu chu	1
+支出控制	zhi chu kong zhi	1
+支出核准书	zhi chu he zhun shu	1
+支出消逝	zhi chu xiao shi	1
+支出用途	zhi chu yong tu	1
+支出用途别预算	zhi chu yong tu bie yu suan	1
+支出限度	zhi chu xian du	1
+支票存根	zhi piao cun gen	1
+支票登记簿	zhi piao deng ji bu	1
+收付凭证	shou fu ping zheng	1
+收入与支出汇总表	shou ru yu zhi chu hui zong biao	1
+收入传票	shou ru chuan piao	1
+收入凭证簿	shou ru ping zheng bu	1
+收入分类帐	shou ru fen lei zhang	1
+收入款	shou ru kuan	1
+收入表	shou ru biao	1
+收回价值	shou hui jia zhi	1
+收回优先股准备	shou hui you xian gu zhun bei	1
+收回期间	shou hui qi jian	1
+收回货品	shou hui huo pin	1
+收帐佣金	shou zhang yong jin	1
+收帐期间	shou zhang qi jian	1
+收帐费用	shou zhang fei yong	1
+收支摘要簿	shou zhi zhai yao bu	1
+收料汇总表	shou liao hui zong biao	1
+收料簿	shou liao bu	1
+收益与费用	shou yi yu fei yong	1
+收益减项	shou yi jian xiang	1
+收益化本价值	shou yi hua ben jia zhi	1
+收益实现	shou yi shi xian	1
+收益开支	shou yi kai zhi	1
+收益能力价值	shou yi neng li jia zhi	1
+收货报单	shou huo bao dan	1
+收货费用	shou huo fei yong	1
+收货部	shou huo bu	1
+收货部费用	shou huo bu fei yong	1
+攸关成本	you guan cheng ben	1
+攸关成本法	you guan cheng ben fa	1
+改正分录	gai zheng fen lu	1
+改良与扩充	gai liang yu kuo chong	1
+改良费用	gai liang fei yong	1
+放弃折扣	fang qi zhe kou	1
+政事费用	zheng shi fei yong	1
+政府所入	zheng fu suo ru	1
+政府评价清册	zheng fu ping jia qing ce	1
+政府评定价值	zheng fu ping ding jia zhi	1
+政府间所入	zheng fu jian suo ru	1
+效率差异	xiao lv cha yi	1
+效用消失	xiao yong xiao shi	1
+救助基金准备	jiu zhu ji jin zhun bei	1
+数字倒置	shu zi dao zhi	1
+整元会计	zheng yuan kuai ji	1
+整套习题	zheng tao xi ti	1
+整套帐目	zheng tao zhang mu	1
+整批成本	zheng pi cheng ben	1
+整批成本计算法	zheng pi cheng ben ji suan fa	1
+整批购买	zheng pi gou mai	1
+整数经费	zheng shu jing fei	1
+整数经费分配	zheng shu jing fei fen pei	1
+文具印刷	wen ju yin shua	1
+文本数字元混合编号法	wen ben shu zi yuan hun he bian hao fa	1
+文本标号	wen ben biao hao	1
+新盈余	xin ying yu	1
+无偿债能力	wu chang zhai neng li	1
+无关成本	wu guan cheng ben	1
+无形价值	wu xing jia zhi	1
+无形利益	wu xing li yi	1
+无息债务	wu xi zhai wu	1
+无担保帐项	wu dan bao zhang xiang	1
+无担保负债	wu dan bao fu zhai	1
+无条件证明书	wu tiao jian zheng ming shu	1
+无用资产	wu yong zi chan	1
+无记名债券	wu ji ming zhai quan	1
+无记名股份	wu ji ming gu fen	1
+无遗嘱处分	wu yi zhu chu fen	1
+无遗嘱死者	wu yi zhu si zhe	1
+无限经费	wu xian jing fei	1
+日常费用	ri chang fei yong	1
+日支费	ri zhi fei	1
+日计表	ri ji biao	1
+日记分类帐	ri ji fen lei zhang	1
+日记帐	ri ji zhang	1
+旧盈余	jiu ying yu	1
+时成本	shi cheng ben	1
+时期归属	shi qi gui shu	1
+时间报告单	shi jian bao gao dan	1
+时间数列	shi jian shu lie	1
+时间数列分析	shi jian shu lie fen xi	1
+明细分类帐	ming xi fen lei zhang	1
+明细分类帐目	ming xi fen lei zhang mu	1
+明细帐目	ming xi zhang mu	1
+明细附表	ming xi fu biao	1
+普通会计人员	pu tong kuai ji ren yuan	1
+普通会计制度	pu tong kuai ji zhi du	1
+普通会计报告	pu tong kuai ji bao gao	1
+普通会计部	pu tong kuai ji bu	1
+普通债券债务基金	pu tong zhai quan zhai wu ji jin	1
+普通债券本息帐类	pu tong zhai quan ben xi zhang lei	1
+普通决算表	pu tong jue suan biao	1
+普通准备	pu tong zhun bei	1
+普通固定资产	pu tong gu ding zi chan	1
+普通固定资产基金	pu tong gu ding zi chan ji jin	1
+普通固定资产帐类	pu tong gu ding zi chan zhang lei	1
+普通固定资产投资	pu tong gu ding zi chan tou zi	1
+普通审计	pu tong shen ji	1
+普通平衡表	pu tong ping heng biao	1
+普通所入	pu tong suo ru	1
+普通支票	pu tong zhi piao	1
+普通日记帐	pu tong ri ji zhang	1
+普通现金	pu tong xian jin	1
+普通管理费用	pu tong guan li fei yong	1
+普通记录	pu tong ji lu	1
+普通负担债券	pu tong fu dan zhai quan	1
+普通负担特赋债券	pu tong fu dan te fu zhai quan	1
+普通长期债务	pu tong chang qi zhai wu	1
+普通长期债务帐类	pu tong chang qi zhai wu zhang lei	1
+普通长期债务本息帐类	pu tong chang qi zhai wu ben xi zhang lei	1
+普通间接人工	pu tong jian jie ren gong	1
+暂付款项	zan fu kuan xiang	1
+暂借款准备	zan jie kuan zhun bei	1
+暂收款项	zan shou kuan xiang	1
+暂时借款	zan shi jie kuan	1
+暂时投资	zan shi tou zi	1
+暂编平衡表	zan bian ping heng biao	1
+暂记业主权益帐户	zan ji ye zhu quan yi zhang hu	1
+暂记基金	zan ji ji jin	1
+暂记帐	zan ji zhang	1
+暂记预支	zan ji yu zhi	1
+曲线配合	qu xian pei he	1
+最低与最高存量法	zui di yu zui gao cun liang fa	1
+最低准备	zui di zhun bei	1
+最低存料量	zui di cun liao liang	1
+最低存量法	zui di cun liang fa	1
+最低存额	zui di cun e	1
+最佳生产量	zui jia sheng chan liang	1
+最后成本	zui hou cheng ben	1
+最高存料量	zui gao cun liao liang	1
+最高能量	zui gao neng liang	1
+月份汇总表	yue fen hui zong biao	1
+月份经费分配	yue fen jing fei fen pei	1
+月份结算报告	yue fen jie suan bao gao	1
+月份财务报表	yue fen cai wu bao biao	1
+月终结帐分录	yue zhong jie zhang fen lu	1
+有偿债能力	you chang zhai neng li	1
+有利差异	you li cha yi	1
+有形资产价值	you xing zi chan jia zhi	1
+有形资产净额	you xing zi chan jing e	1
+有限审核	you xian shen he	1
+有限寿年资产	you xian shou nian zi chan	1
+服务产出折旧法	fu wu chan chu zhe jiu fa	1
+服务成本分配表	fu wu cheng ben fen pei biao	1
+服务潜力	fu wu qian li	1
+服务登记人	fu wu deng ji ren	1
+服务能量	fu wu neng liang	1
+服务能量折旧法	fu wu neng liang zhe jiu fa	1
+服务部成本	fu wu bu cheng ben	1
+期中余额	qi zhong yu e	1
+期中借赊	qi zhong jie she	1
+期中审核	qi zhong shen he	1
+期中平衡表	qi zhong ping heng biao	1
+期中报告	qi zhong bao gao	1
+期中报表	qi zhong bao biao	1
+期中结算	qi zhong jie suan	1
+期中股利	qi zhong gu li	1
+期初商品盘存	qi chu shang pin pan cun	1
+期初年金	qi chu nian jin	1
+期末商品盘存	qi mo shang pin pan cun	1
+期终余额	qi zhong yu e	1
+期间开支	qi jian kai zhi	1
+期间成本	qi jian cheng ben	1
+期间收益	qi jian shou yi	1
+未了诉讼责任	wei liao su song ze ren	1
+未交定货	wei jiao ding huo	1
+未付到期负债	wei fu dao qi fu zhai	1
+未付股利	wei fu gu li	1
+未付费用	wei fu fei yong	1
+未保留余额	wei bao liu yu e	1
+未保留分配经费	wei bao liu fen pei jing fei	1
+未保留盈余	wei bao liu ying yu	1
+未保留经费	wei bao liu jing fei	1
+未偿债权	wei chang zhai quan	1
+未催缴股本	wei cui jiao gu ben	1
+未催缴股款	wei cui jiao gu kuan	1
+未分派利益	wei fen pai li yi	1
+未分配净利	wei fen pei jing li	1
+未分配利息收益准备	wei fen pei li xi shou yi zhun bei	1
+未分配制造费用	wei fen pei zhi zao fei yong	1
+未分配盈余税	wei fen pei ying yu shui	1
+未分配经费	wei fen pei jing fei	1
+未分配经费余额	wei fen pei jing fei yu e	1
+未分配费用	wei fen pei fei yong	1
+未分配运费	wei fen pei yun fei	1
+未到期债务	wei dao qi zhai wu	1
+未发债券	wei fa zhai quan	1
+未发单应收帐款	wei fa dan ying shou zhang kuan	1
+未发抵押债券	wei fa di ya zhai quan	1
+未发股本	wei fa gu ben	1
+未发额定债券	wei fa e ding zhai quan	1
+未完工作	wei wan gong zuo	1
+未完成事项	wei wan cheng shi xiang	1
+未完成契约	wei wan cheng qi yue	1
+未完成建筑	wei wan cheng jian zhu	1
+未定限额之抵押	wei ding xian e zhi di ya	1
+未实现利益	wei shi xian li yi	1
+未实现增值	wei shi xian zeng zhi	1
+未开发财产	wei kai fa cai chan	1
+未折旧价值	wei zhe jiu jia zhi	1
+未抵押资产	wei di ya zi chan	1
+未提取利益	wei ti qu li yi	1
+未摊销债券折价	wei tan xiao zhai quan zhe jia	1
+未摊销债务折价	wei tan xiao zhai wu zhe jia	1
+未摊销出售债券折价	wei tan xiao chu shou zhai quan zhe jia	1
+未摊销出售债券溢价	wei tan xiao chu shou zhai quan yi jia	1
+未摊销投资折价	wei tan xiao tou zi zhe jia	1
+未摊销投资溢价	wei tan xiao tou zi yi jia	1
+未摊销费用	wei tan xiao fei yong	1
+未支用余额	wei zhi yong yu e	1
+未支用分配经费	wei zhi yong fen pei jing fei	1
+未支用经费	wei zhi yong jing fei	1
+未支配余额	wei zhi pei yu e	1
+未支配剩余	wei zhi pei sheng yu	1
+未支配剩余变动分析表	wei zhi pei sheng yu bian dong fen xi biao	1
+未支配现金	wei zhi pei xian jin	1
+未支配盈余	wei zhi pei ying yu	1
+未收回成本	wei shou hui cheng ben	1
+未改良不动产	wei gai liang bu dong chan	1
+未核定凭单	wei he ding ping dan	1
+未消减债款折扣	wei xiao jian zhai kuan zhe kou	1
+未清帐款	wei qing zhang kuan	1
+未清结保留数	wei qing jie bao liu shu	1
+未清结契约责任	wei qing jie qi yue ze ren	1
+未立案公司	wei li an gong si	1
+未结帐款	wei jie zhang kuan	1
+未缴股本	wei jiao gu ben	1
+未耗保险费	wei hao bao xian fei	1
+未耗成本	wei hao cheng ben	1
+未耗费用	wei hao fei yong	1
+未获利益	wei huo li yi	1
+未获收入	wei huo shou ru	1
+未认股本	wei ren gu ben	1
+未证明平衡表	wei zheng ming ping heng biao	1
+未调整借项	wei tiao zheng jie xiang	1
+未调整贷项	wei tiao zheng dai xiang	1
+未质押资产	wei zhi ya zi chan	1
+未限定随机选样法	wei xian ding sui ji xuan yang fa	1
+未领工资	wei ling gong zi	1
+未领股利	wei ling gu li	1
+本年到期之长期债务	ben nian dao qi zhi chang qi zhai wu	1
+本年盈余	ben nian ying yu	1
+本期利益	ben qi li yi	1
+本期盈余	ben qi ying yu	1
+朵线图	duo xian tu	1
+机作工具	ji zuo gong ju	1
+机关会计个体	ji guan kuai ji ge ti	1
+机器与工具	ji qi yu gong ju	1
+机器与设备	ji qi yu she bei	1
+机器位置图	ji qi wei zhi tu	1
+机器停转时工作	ji qi ting zhuan shi gong zuo	1
+机器工作报告	ji qi gong zuo bao gao	1
+机器拆散装运	ji qi chai san zhuang yun	1
+机器时法	ji qi shi fa	1
+机器运转时工作	ji qi yun zhuan shi gong zuo	1
+机密分类帐	ji mi fen lei zhang	1
+杂项债务人	za xiang zhai wu ren	1
+杂项债权人	za xiang zhai quan ren	1
+杂项帐户	za xiang zhang hu	1
+杂项支付	za xiang zhi fu	1
+杂项资产	za xiang zi chan	1
+权益比率	quan yi bi lv	1
+材料与劳务	cai liao yu lao wu	1
+材料与坏料日报单	cai liao yu huai liao ri bao dan	1
+材料分类帐	cai liao fen lei zhang	1
+材料基金	cai liao ji jin	1
+材料差异	cai liao cha yi	1
+材料控制	cai liao kong zhi	1
+材料收发簿	cai liao shou fa bu	1
+材料盘存	cai liao pan cun	1
+材料盘存报单	cai liao pan cun bao dan	1
+材料管理员	cai liao guan li yuan	1
+材料管理费用	cai liao guan li fei yong	1
+材料簿记员	cai liao bu ji yuan	1
+材料耗用	cai liao hao yong	1
+材料调整	cai liao tiao zheng	1
+束缚性契约	shu fu xing qi yue	1
+条件背书	tiao jian bei shu	1
+某地船上交货价格	mou di chuan shang jiao huo jia ge	1
+某地船上交货定价	mou di chuan shang jiao huo ding jia	1
+查帐佐理员	cha zhang zuo li yuan	1
+查帐公费	cha zhang gong fei	1
+查帐工作底稿	cha zhang gong zuo di gao	1
+查帐年度	cha zhang nian du	1
+查帐意见	cha zhang yi jian	1
+查帐报告	cha zhang bao gao	1
+查帐日记	cha zhang ri ji	1
+查帐期间	cha zhang qi jian	1
+查帐标准	cha zhang biao zhun	1
+查帐计划	cha zhang ji hua	1
+查帐证明书	cha zhang zheng ming shu	1
+查帐评论	cha zhang ping lun	1
+查帐调整	cha zhang tiao zheng	1
+查帐责任	cha zhang ze ren	1
+查帐费用	cha zhang fei yong	1
+标准人工	biao zhun ren gong	1
+标准人工时间	biao zhun ren gong shi jian	1
+标准保险费率	biao zhun bao xian fei lv	1
+标准减项	biao zhun jian xiang	1
+标准分批成本单	biao zhun fen pi cheng ben dan	1
+标准分步成本单	biao zhun fen bu cheng ben dan	1
+标准利益	biao zhun li yi	1
+标准化会计	biao zhun hua kuai ji	1
+标准化间接费率	biao zhun hua jian jie fei lv	1
+标准寿年	biao zhun shou nian	1
+标准成本制	biao zhun cheng ben zhi	1
+标准成本单	biao zhun cheng ben dan	1
+标准成本差异	biao zhun cheng ben cha yi	1
+标准机器时间	biao zhun ji qi shi jian	1
+标准比率	biao zhun bi lv	1
+标准购价	biao zhun gou jia	1
+标号制度	biao hao zhi du	1
+核准改良	he zhun gai liang	1
+核定预算	he ding yu suan	1
+核对帐目	he dui zhang mu	1
+模型与图样	mo xing yu tu yang	1
+横式综合	heng shi zong he	1
+横的分析	heng de fen xi	1
+横线支票	heng xian zhi piao	1
+欠付其他基金	qian fu qi ta ji jin	1
+欠付财务代理人	qian fu cai wu dai li ren	1
+欠款通函询证	qian kuan tong han xun zheng	1
+欠税财产契据交付证	qian shui cai chan qi ju jiao fu zheng	1
+欠税财产承受证	qian shui cai chan cheng shou zheng	1
+次数分配	ci shu fen pei	1
+次数图	ci shu tu	1
+次数曲线	ci shu qu xian	1
+次级业务	ci ji ye wu	1
+次级公司债	ci ji gong si zhai	1
+次级帐户	ci ji zhang hu	1
+次级职能	ci ji zhi neng	1
+次级证券	ci ji zheng quan	1
+次要债务	ci yao zhai wu	1
+正商誉	zheng shang yu	1
+正常分配率	zheng chang fen pei lv	1
+正常存量法	zheng chang cun liang fa	1
+正常工时	zheng chang gong shi	1
+正常折旧	zheng chang zhe jiu	1
+正常报酬	zheng chang bao chou	1
+正常收益率	zheng chang shou yi lv	1
+正常标准成本	zheng chang biao zhun cheng ben	1
+正常税	zheng chang shui	1
+正常能量	zheng chang neng liang	1
+正资本	zheng zi ben	1
+死亡恤金	si wang xu jin	1
+残余业主权益	can yu ye zhu quan yi	1
+每期一元本利和	mei qi yi yuan ben li he	1
+每期一元现值	mei qi yi yuan xian zhi	1
+比率分析	bi lv fen xi	1
+比较损益表	bi jiao sun yi biao	1
+毛利估计盘存法	mao li gu ji pan cun fa	1
+毛利分析	mao li fen xi	1
+毛利测验法	mao li ce yan fa	1
+永久性财产	yong jiu xing cai chan	1
+永久文件	yong jiu wen jian	1
+永久资产	yong jiu zi chan	1
+永久资本	yong jiu zi ben	1
+永续年金	yong xu nian jin	1
+永续盘存制	yong xu pan cun zhi	1
+汇总帐户	hui zong zhang hu	1
+汇款通知单	hui kuan tong zhi dan	1
+汇票承兑人	hui piao cheng dui ren	1
+法令限制	fa ling xian zhi	1
+法定价值	fa ding jia zhi	1
+法定债务限额	fa ding zhai wu xian e	1
+法定盈余	fa ding ying yu	1
+法定股本	fa ding gu ben	1
+法定预算	fa ding yu suan	1
+波士顿式分类帐	bo shi dun shi fen lei zhang	1
+注册前利益	zhu ce qian li yi	1
+注销法	zhu xiao fa	1
+活页分类帐	huo ye fen lei zhang	1
+流动地位表	liu dong di wei biao	1
+流动帐目平衡表	liu dong zhang mu ping heng biao	1
+流动财务状况	liu dong cai wu zhuang kuang	1
+流动资源	liu dong zi yuan	1
+流滚预算	liu gun yu suan	1
+海运契约	hai yun qi yue	1
+涨价准备	zhang jia zhun bei	1
+涨价毛额	zhang jia mao e	1
+混合公积	hun he gong ji	1
+混合准备	hun he zhun bei	1
+混合存货	hun he cun huo	1
+混合差异	hun he cha yi	1
+混合部	hun he bu	1
+清偿力	qing chang li	1
+清算人借款证	qing suan ren jie kuan zheng	1
+清算人现金帐	qing suan ren xian jin zhang	1
+清算变产帐目	qing suan bian chan zhang mu	1
+清算损益	qing suan sun yi	1
+港端口费用	gang duan kou fei yong	1
+溢价摊销	yi jia tan xiao	1
+满意的控制	man yi de kong zhi	1
+漏失折扣	lou shi zhe kou	1
+潜在资产	qian zai zi chan	1
+火灾损失调整	huo zai sun shi tiao zheng	1
+火险损失比率	huo xian sun shi bi lv	1
+火险风险表	huo xian feng xian biao	1
+热光与动力费	re guang yu dong li fei	1
+版税收益	ban shui shou yi	1
+物价利益	wu jia li yi	1
+物价水准	wu jia shui zhun	1
+物价水准变动	wu jia shui zhun bian dong	1
+物价水准变动损益	wu jia shui zhun bian dong sun yi	1
+物价水准变动财务报表	wu jia shui zhun bian dong cai wu bao biao	1
+牲畜计价法	sheng chu ji jia fa	1
+特别合伙人	te bie he huo ren	1
+特别意外准备	te bie yi wai zhun bei	1
+特别所入基金	te bie suo ru ji jin	1
+特定成本	te ding cheng ben	1
+特定特赋债券	te ding te fu zhai quan	1
+特殊折扣	te shu zhe kou	1
+特殊支出	te shu zhi chu	1
+特殊收入	te shu shou ru	1
+特种基金存款	te zhong ji jin cun kuan	1
+特种日记帐	te zhong ri ji zhang	1
+特赋债券	te fu zhai quan	1
+特赋基金	te fu ji jin	1
+特赋清册	te fu qing ce	1
+特赋留置权	te fu liu zhi quan	1
+独立会计师	du li kuai ji shi	1
+现付成本	xian fu cheng ben	1
+现金付出日记簿	xian jin fu chu ri ji bu	1
+现金付出簿	xian jin fu chu bu	1
+现金付出记录	xian jin fu chu ji lu	1
+现金审核	xian jin shen he	1
+现金对流动负债比率	xian jin dui liu dong fu zhai bi lv	1
+现金收付汇总表	xian jin shou fu hui zong biao	1
+现金收付结存表	xian jin shou fu jie cun biao	1
+现金收付表	xian jin shou fu biao	1
+现金收入日记簿	xian jin shou ru ri ji bu	1
+现金收入记录	xian jin shou ru ji lu	1
+现金日计表	xian jin ri ji biao	1
+现金日记簿	xian jin ri ji bu	1
+现金流程	xian jin liu cheng	1
+现金流程时间模型	xian jin liu cheng shi jian mo xing	1
+现金簿	xian jin bu	1
+现金缺溢	xian jin que yi	1
+现金记录	xian jin ji lu	1
+现金资金	xian jin zi jin	1
+现金预算	xian jin yu suan	1
+现销发票	xian xiao fa piao	1
+现销票	xian xiao piao	1
+现销簿	xian xiao bu	1
+理想标准成本	li xiang biao zhun cheng ben	1
+理论折旧	li lun zhe jiu	1
+瑕疵工作	xia ci gong zuo	1
+生产准备时间	sheng chan zhun bei shi jian	1
+生产力比率	sheng chan li bi lv	1
+生产力衡量	sheng chan li heng liang	1
+生产差异	sheng chan cha yi	1
+生产成本表	sheng chan cheng ben biao	1
+生产数量与成本表	sheng chan shu liang yu cheng ben biao	1
+生产能量	sheng chan neng liang	1
+生产能量成本	sheng chan neng liang cheng ben	1
+生产资财	sheng chan zi cai	1
+生产通知单	sheng chan tong zhi dan	1
+生产通知成本单	sheng chan tong zhi cheng ben dan	1
+生产部成本	sheng chan bu cheng ben	1
+生产部费用	sheng chan bu fei yong	1
+生产预计额	sheng chan yu ji e	1
+生存信托	sheng cun xin tuo	1
+用品存货准备	yong pin cun huo zhun bei	1
+用品盘存	yong pin pan cun	1
+用户成本	yong hu cheng ben	1
+用料汇总表	yong liao hui zong biao	1
+用途分类	yong tu fen lei	1
+用途别报表	yong tu bie bao biao	1
+电子数据处理	dian zi shu ju chu li	1
+留存公积	liu cun gong ji	1
+留本基金	liu ben ji jin	1
+留本收益基金余额	liu ben shou yi ji jin yu e	1
+留本本金基金余额	liu ben ben jin ji jin yu e	1
+登记资本额	deng ji zi ben e	1
+百分率分析	bai fen lv fen xi	1
+百分率比较	bai fen lv bi jiao	1
+百分率耗竭法	bai fen lv hao jie fa	1
+百分率表	bai fen lv biao	1
+盈余分派折旧法	ying yu fen pai zhe jiu fa	1
+盈余分配之部	ying yu fen pei zhi bu	1
+盈余分配帐	ying yu fen pei zhang	1
+盈余分配表	ying yu fen pei biao	1
+盈余变动表	ying yu bian dong biao	1
+盈余对资本净值比率	ying yu dui zi ben jing zhi bi lv	1
+盈余表	ying yu biao	1
+盈余调整帐	ying yu tiao zheng zhang	1
+盈余调节表	ying yu tiao jie biao	1
+盈余资金	ying yu zi jin	1
+盘存折旧法	pan cun zhe jiu fa	1
+盘存盈余	pan cun ying yu	1
+盘点存货	pan dian cun huo	1
+目的地交货	mu di di jiao huo	1
+目的地付运费	mu di di fu yun fei	1
+直接人工成本	zhi jie ren gong cheng ben	1
+直接人工预算	zhi jie ren gong yu suan	1
+直接债务	zhi jie zhai wu	1
+直接分配	zhi jie fen pei	1
+直接性或有负债	zhi jie xing huo you fu zhai	1
+直接成本法	zhi jie cheng ben fa	1
+直接材料成本	zhi jie cai liao cheng ben	1
+直接材料耗用	zhi jie cai liao hao yong	1
+直接材料预算	zhi jie cai liao yu suan	1
+直接结算法	zhi jie jie suan fa	1
+直接装运	zhi jie zhuang yun	1
+直接负债	zhi jie fu zhai	1
+直接部门	zhi jie bu men	1
+直接部门费用	zhi jie bu men fei yong	1
+直线折旧法	zhi xian zhe jiu fa	1
+直线趋势	zhi xian qu shi	1
+相对价值比例表	xiang dui jia zhi bi li biao	1
+相对帐户	xiang dui zhang hu	1
+相对性能	xiang dui xing neng	1
+相抵减项	xiang di jian xiang	1
+相抵错误	xiang di cuo wu	1
+相符核对	xiang fu he dui	1
+相销价值	xiang xiao jia zhi	1
+省工法	sheng gong fa	1
+短期信用债券	duan qi xin yong zhai quan	1
+短期合营	duan qi he ying	1
+短期合营投资	duan qi he ying tou zi	1
+短期票据	duan qi piao ju	1
+研究预算	yan jiu yu suan	1
+破产帐	po chan zhang	1
+确定产权	que ding chan quan	1
+确定年金	que ding nian jin	1
+确定的政策	que ding de zheng ce	1
+确定销售契约	que ding xiao shou qi yue	1
+票据交换所报表	piao ju jiao huan suo bao biao	1
+票据日记帐	piao ju ri ji zhang	1
+票据登记簿	piao ju deng ji bu	1
+票据股利	piao ju gu li	1
+福利基金准备	fu li ji jin zhun bei	1
+私人控股公司	si ren kong gu gong si	1
+私人负债	si ren fu zhai	1
+私有信托基金	si you xin tuo ji jin	1
+科学摊销法	ke xue tan xiao fa	1
+租船契约	zu chuan qi yue	1
+租赁合并	zu lin he bing	1
+租赁权益	zu lin quan yi	1
+租赁财产改良	zu lin cai chan gai liang	1
+租赁财产权益	zu lin cai chan quan yi	1
+租金费用	zu jin fei yong	1
+税前净益	shui qian jing yi	1
+税前帐面纯益	shui qian zhang mian chun yi	1
+税后净益	shui hou jing yi	1
+税捐准备	shui juan zhun bei	1
+税率限度	shui lv xian du	1
+稳健主义	wen jian zhu yi	1
+稳妥价值	wen tuo jia zhi	1
+稳定币值会计	wen ding bi zhi kuai ji	1
+稳定衡量单位	wen ding heng liang dan wei	1
+空闲能量	kong xian neng liang	1
+空闲能量差异	kong xian neng liang cha yi	1
+空闲能量成本	kong xian neng liang cheng ben	1
+立案公司	li an gong si	1
+第一抵押权	di yi di ya quan	1
+第一抵押权债券	di yi di ya quan zhai quan	1
+第二抵押	di er di ya	1
+第二抵押债券	di er di ya zhai quan	1
+等值货币	deng zhi huo bi	1
+等待期间	deng dai qi jian	1
+筹箅支出	chou bi zhi chu	1
+简单平均数	jian dan ping jun shu	1
+简式查帐报告	jian shi cha zhang bao gao	1
+简明损益表	jian ming sun yi biao	1
+简易分录簿	jian yi fen lu bu	1
+算术图表	suan shu tu biao	1
+管制通货	guan zhi tong huo	1
+管理人现金帐	guan li ren xian jin zhang	1
+管理投资公司	guan li tou zi gong si	1
+管理股份	guan li gu fen	1
+管理行动报告制	guan li xing dong bao gao zhi	1
+簿记事项	bu ji shi xiang	1
+簿记制度	bu ji zhi du	1
+精算臆测差异准备	jing suan yi ce cha yi zhun bei	1
+系统选样法	xi tong xuan yang fa	1
+紧急设备	jin ji she bei	1
+累积一元每期付款	lei ji yi yuan mei qi fu kuan	1
+累积优先股	lei ji you xian gu	1
+累积偿债基金	lei ji chang zhai ji jin	1
+累积投票法	lei ji tou piao fa	1
+累积未发股利	lei ji wei fa gu li	1
+累积盈余	lei ji ying yu	1
+累积股利	lei ji gu li	1
+累计表	lei ji biao	1
+累进平均数	lei jin ping jun shu	1
+累退税	lei tui shui	1
+约定准备	yue ding zhun bei	1
+约定劳务	yue ding lao wu	1
+约定应付款	yue ding ying fu kuan	1
+约定股利	yue ding gu li	1
+约定转售价格	yue ding zhuan shou jia ge	1
+约定销售	yue ding xiao shou	1
+纯股权公司	chun gu quan gong si	1
+纵式联合	zong shi lian he	1
+纵的分析	zong de fen xi	1
+线型责任图	xian xing ze ren tu	1
+线路生产法	xian lu sheng chan fa	1
+组织法案	zu zhi fa an	1
+组织预算会计三位一体	zu zhi yu suan kuai ji san wei yi ti	1
+终结股利	zhong jie gu li	1
+终身受益人	zhong shen shou yi ren	1
+经常所入	jing chang suo ru	1
+经常标准成本	jing chang biao zhun cheng ben	1
+经常费	jing chang fei	1
+经济寿年	jing ji shou nian	1
+经济批购量	jing ji pi gou liang	1
+经济效用减低	jing ji xiao yong jian di	1
+经济财	jing ji cai	1
+经管财产收支表	jing guan cai chan shou zhi biao	1
+经纪人贷款	jing ji ren dai kuan	1
+经营性能	jing ying xing neng	1
+经费余绌	jing fei yu chu	1
+经费余额	jing fei yu e	1
+经费分类帐	jing fei fen lei zhang	1
+经费分配分类帐	jing fei fen pei fen lei zhang	1
+经费支出分类帐	jing fei zhi chu fen lei zhang	1
+经费收入	jing fei shou ru	1
+经费收回	jing fei shou hui	1
+经费明细分类帐	jing fei ming xi fen lei zhang	1
+经费期间	jing fei qi jian	1
+经费法案	jing fei fa an	1
+经费流用	jing fei liu yong	1
+经费申请书	jing fei shen qing shu	1
+经费补偿	jing fei bu chang	1
+结帐后试算表	jie zhang hou shi suan biao	1
+结平的帐户	jie ping de zhang hu	1
+结总与过帐验证	jie zong yu guo zhang yan zheng	1
+结算帐户	jie suan zhang hu	1
+结算日期	jie suan ri qi	1
+统一成本制度	tong yi cheng ben zhi du	1
+统制公司	tong zhi gong si	1
+统制公司会计	tong zhi gong si kuai ji	1
+统制分类帐	tong zhi fen lei zhang	1
+统制帐户	tong zhi zhang hu	1
+统制记录	tong zhi ji lu	1
+统计品质控制	tong ji pin zhi kong zhi	1
+统计帐户	tong ji zhang hu	1
+统计推论	tong ji tui lun	1
+统计数列	tong ji shu lie	1
+继续审计	ji xu shen ji	1
+继续年金	ji xu nian jin	1
+继续成本	ji xu cheng ben	1
+继续经营价值	ji xu jing ying jia zhi	1
+继续经费	ji xu jing fei	1
+绩效会计	ji xiao kuai ji	1
+绩效分类	ji xiao fen lei	1
+绩效图解报告	ji xiao tu jie bao gao	1
+绩效报告	ji xiao bao gao	1
+绩效衡量	ji xiao heng liang	1
+绩效预算	ji xiao yu suan	1
+续生成本	xu sheng cheng ben	1
+续生损益	xu sheng sun yi	1
+续生收益	xu sheng shou yi	1
+维护部费用	wei hu bu fei yong	1
+维持与修理	wei chi yu xiu li	1
+维持准备	wei chi zhun bei	1
+维持折旧法	wei chi zhe jiu fa	1
+综合周转数	zong he zhou zhuan shu	1
+综合审计	zong he shen ji	1
+综合寿年折旧法	zong he shou nian zhe jiu fa	1
+综合平均寿年	zong he ping jun shou nian	1
+综合折旧	zong he zhe jiu	1
+综合损益表	zong he sun yi biao	1
+编号号数	bian hao hao shu	1
+缴入公积	jiao ru gong ji	1
+缴入资本	jiao ru zi ben	1
+置产债务	zhi chan zhai wu	1
+美国会计学会	mei guo kuai ji xue hui	1
+美国会计师协会	mei guo kuai ji shi xie hui	1
+美国联邦政府审计长	mei guo lian bang zheng fu shen ji zhang	1
+耐用年限表	nai yong nian xian biao	1
+耗余成本	hao yu cheng ben	1
+耗损准备	hao sun zhun bei	1
+耗用基础	hao yong ji chu	1
+耗用零件成本汇总表	hao yong ling jian cheng ben hui zong biao	1
+耗竭准备	hao jie zhun bei	1
+耗竭费用	hao jie fei yong	1
+职员薪金	zhi yuan xin jin	1
+职工保险基金	zhi gong bao xian ji jin	1
+职工借支	zhi gong jie zhi	1
+职工储金	zhi gong chu jin	1
+职工分担额准备	zhi gong fen dan e zhun bei	1
+职工恤养基金	zhi gong xu yang ji jin	1
+职工赔偿保险	zhi gong pei chang bao xian	1
+职能别费用	zhi neng bie fei yong	1
+联产品法	lian chan pin fa	1
+联合债券	lian he zhai quan	1
+联合式制造业	lian he shi zhi zao ye	1
+联合日记分类帐	lian he ri ji fen lei zhang	1
+联立帐户	lian li zhang hu	1
+联系帐户	lian xi zhang hu	1
+联系股权	lian xi gu quan	1
+股东分户帐	gu dong fen hu zhang	1
+股东权益表	gu dong quan yi biao	1
+股份不公开公司	gu fen bu gong kai gong si	1
+股份公开公司	gu fen gong kai gong si	1
+股份分割	gu fen fen ge	1
+股份红利	gu fen hong li	1
+股份认购及分配簿	gu fen ren gou ji fen pei bu	1
+股份转让簿	gu fen zhuan rang bu	1
+股利准备	gu li zhun bei	1
+股利平衡准备	gu li ping heng zhun bei	1
+股利平衡基金	gu li ping heng ji jin	1
+股利支付簿	gu li zhi fu bu	1
+股利支付表	gu li zhi fu biao	1
+股利收益	gu li shou yi	1
+股利簿	gu li bu	1
+股利股票	gu li gu piao	1
+股本折价	gu ben zhe jia	1
+股权信托	gu quan xin tuo	1
+股权委托书	gu quan wei tuo shu	1
+股票登记簿	gu piao deng ji bu	1
+股票簿	gu piao bu	1
+股票红利	gu piao hong li	1
+肯定收入	ken ding shou ru	1
+肯定询证	ken ding xun zheng	1
+背书责任	bei shu ze ren	1
+自佣所得	zi yong suo de	1
+自偿债务	zi chang zhai wu	1
+自办保险	zi ban bao xian	1
+自办工程法	zi ban gong cheng fa	1
+自动加价契约价格	zi dong jia jia qi yue jia ge	1
+自动续保	zi dong xu bao	1
+自售证券	zi shou zheng quan	1
+自然营业年度	zi ran ying ye nian du	1
+自由汇率	zi you hui lv	1
+自由职业事务所	zi you zhi ye shi wu suo	1
+自由资产	zi you zi chan	1
+自由通货	zi you tong huo	1
+自给自足基金	zi ji zi zu ji jin	1
+船边交货价格	chuan bian jiao huo jia ge	1
+获利力	huo li li	1
+获得折扣	huo de zhe kou	1
+营业亏绌	ying ye kui chu	1
+营业公积	ying ye gong ji	1
+营业净利	ying ye jing li	1
+营业准备	ying ye zhun bei	1
+营业外收益	ying ye wai shou yi	1
+营业外费用	ying ye wai fei yong	1
+营业循环	ying ye xun huan	1
+营业成绩	ying ye cheng ji	1
+营业报告	ying ye bao gao	1
+营业收入折旧法	ying ye shou ru zhe jiu fa	1
+营业收支分类帐	ying ye shou zhi fen lei zhang	1
+营业收益	ying ye shou yi	1
+营业比率	ying ye bi lv	1
+营业用品	ying ye yong pin	1
+营业盈余	ying ye ying yu	1
+营业绩效损益表	ying ye ji xiao sun yi biao	1
+营业股权公司	ying ye gu quan gong si	1
+营业费用表	ying ye fei yong biao	1
+营业资产	ying ye zi chan	1
+营缮用品	ying shan yong pin	1
+营运报告	ying yun bao gao	1
+营运能量	ying yun neng liang	1
+营运负债	ying yun fu zhai	1
+营运资产	ying yun zi chan	1
+营运资金亏绌	ying yun zi jin kui chu	1
+蒸汽成本	zheng qi cheng ben	1
+薪俸册	xin feng ce	1
+薪资分析表	xin zi fen xi biao	1
+薪资分配表	xin zi fen pei biao	1
+薪资周转金	xin zi zhou zhuan jin	1
+薪资审核	xin zi shen he	1
+薪资汇总表	xin zi hui zong biao	1
+薪资记录	xin zi ji lu	1
+虚伪递延借项	xu wei di yan jie xiang	1
+虚帐户	xu zhang hu	1
+虚构应收帐款	xu gou ying shou zhang kuan	1
+虚构资产	xu gou zi chan	1
+虚构资本	xu gou zi ben	1
+虚耗人工	xu hao ren gong	1
+虚耗时间	xu hao shi jian	1
+融通背书	rong tong bei shu	1
+行政审计	xing zheng shen ji	1
+行政预算	xing zheng yu suan	1
+行销成本	xing xiao cheng ben	1
+补充成本	bu chong cheng ben	1
+补充比率	bu chong bi lv	1
+补助帐户	bu zhu zhang hu	1
+补助帐簿	bu zhu zhang bu	1
+补助记录	bu zhu ji lu	1
+表式簿	biao shi bu	1
+被接管公司	bei jie guan gong si	1
+装卸延误费	zhuang xie yan wu fei	1
+装配式工业	zhuang pei shi gong ye	1
+装配成本制度	zhuang pei cheng ben zhi du	1
+装配顺序	zhuang pei shun xu	1
+规则变动折旧法	gui ze bian dong zhe jiu fa	1
+计件工资率	ji jian gong zi lv	1
+计价帐户	ji jia zhang hu	1
+计价过低	ji jia guo di	1
+计价过高	ji jia guo gao	1
+计入成本利息	ji ru cheng ben li xi	1
+计划不定性	ji hua bu ding xing	1
+计划抉择	ji hua jue ze	1
+计划设计图	ji hua she ji tu	1
+计息前净益	ji xi qian jing yi	1
+计息后净益	ji xi hou jing yi	1
+计时簿	ji shi bu	1
+计时船租费	ji shi chuan zu fei	1
+订定价格	ding ding jia ge	1
+订本式分类帐	ding ben shi fen lei zhang	1
+订约授权	ding yue shou quan	1
+认可资产	ren ke zi chan	1
+认可选样	ren ke xuan yang	1
+认缴股款	ren jiao gu kuan	1
+记名股东	ji ming gu dong	1
+记帐错误	ji zhang cuo wu	1
+记录价值	ji lu jia zhi	1
+论时租赁	lun shi zu lin	1
+设备信托债券	she bei xin tuo zhai quan	1
+设备信托证	she bei xin tuo zheng	1
+设备周转率	she bei zhou zhuan lv	1
+设算租金	she suan zu jin	1
+设置价值	she zhi jia zhi	1
+设置股值	she zhi gu zhi	1
+设置资本	she zhi zi ben	1
+设计计划预算制度	she ji ji hua yu suan zhi du	1
+证券上市公司报表	zheng quan shang shi gong si bao biao	1
+证券价格稳定所需时间	zheng quan jia ge wen ding suo xu shi jian	1
+证券停止交易通知单	zheng quan ting zhi jiao yi tong zhi dan	1
+证券包销契约	zheng quan bao xiao qi yue	1
+证券包销银团	zheng quan bao xiao yin tuan	1
+证券担保债款	zheng quan dan bao zhai kuan	1
+证券收益与费用	zheng quan shou yi yu fei yong	1
+证明日期	zheng ming ri qi	1
+评价准备	ping jia zhun bei	1
+评估人	ping gu ren	1
+试验人工	shi yan ren gong	1
+试验成本	shi yan cheng ben	1
+试验费用	shi yan fei yong	1
+详细审计	xiang xi shen ji	1
+详细查帐报告	xiang xi cha zhang bao gao	1
+请款说明	qing kuan shuo ming	1
+课税年度	ke shui nian du	1
+课税所得	ke shui suo de	1
+调整分录	tiao zheng fen lu	1
+调整后损益表	tiao zheng hou sun yi biao	1
+调整帐户	tiao zheng zhang hu	1
+调节存货	tiao jie cun huo	1
+调节银行存款帐户	tiao jie yin hang cun kuan zhang hu	1
+负债准备	fu zhai zhun bei	1
+负债帐户	fu zhai zhang hu	1
+负债股利	fu zhai gu li	1
+负债证明书	fu zhai zheng ming shu	1
+负商誉	fu shang yu	1
+负荷因素	fu he yin su	1
+负荷因素定价	fu he yin su ding jia	1
+负荷因素比率	fu he yin su bi lv	1
+负资本	fu zi ben	1
+财产受托人	cai chan shou tuo ren	1
+财产平衡表	cai chan ping heng biao	1
+财产扣押	cai chan kou ya	1
+财产明细分类帐	cai chan ming xi fen lei zhang	1
+财产统制帐	cai chan tong zhi zhang	1
+财产股利	cai chan gu li	1
+财产重估价盈余	cai chan chong gu jia ying yu	1
+财务代理人	cai wu dai li ren	1
+财务帐目	cai wu zhang mu	1
+财务情况表	cai wu qing kuang biao	1
+财务收益与费用表	cai wu shou yi yu fei yong biao	1
+财务管理费用	cai wu guan li fei yong	1
+财务经营	cai wu jing ying	1
+财务结构比率	cai wu jie gou bi lv	1
+财务调查	cai wu diao cha	1
+责任会计	ze ren kuai ji	1
+责任利润	ze ren li run	1
+责任成本法	ze ren cheng ben fa	1
+责任支出的支付书	ze ren zhi chu de zhi fu shu	1
+责任预算	ze ren yu suan	1
+货价包括保险与运费	huo jia bao kuo bao xian yu yun fei	1
+货到凭付汇票	huo dao ping fu hui piao	1
+货品收入凭单	huo pin shou ru ping dan	1
+货币责任	huo bi ze ren	1
+货栈费用	huo zhan fei yong	1
+货物及劳务	huo wu ji lao wu	1
+购买净额	gou mai jing e	1
+购买合并	gou mai he bing	1
+购买费用	gou mai fei yong	1
+购入债券折价	gou ru zhai quan zhe jia	1
+购入法	gou ru fa	1
+购股权利证书	gou gu quan li zheng shu	1
+购货发票簿	gou huo fa piao bu	1
+购货回扣与让价	gou huo hui kou yu rang jia	1
+购货客户	gou huo ke hu	1
+购货客户余额表	gou huo ke hu yu e biao	1
+购货客户结单	gou huo ke hu jie dan	1
+购货负债	gou huo fu zhai	1
+购货车力	gou huo che li	1
+购货退出	gou huo tui chu	1
+购货退出与让价日记帐	gou huo tui chu yu rang jia ri ji zhang	1
+购量折扣	gou liang zhe kou	1
+购销帐户	gou xiao zhang hu	1
+购销表	gou xiao biao	1
+贴现净得	tie xian jing de	1
+贴现应收帐款	tie xian ying shou zhang kuan	1
+贷款基金	dai kuan ji jin	1
+费率基础	fei lv ji chu	1
+费用中心	fei yong zhong xin	1
+费用分类帐	fei yong fen lei zhang	1
+资产变动分析表	zi chan bian dong fen xi biao	1
+资产帐面毛额	zi chan zhang mian mao e	1
+资产折旧限距	zi chan zhe jiu xian ju	1
+资产报废损失	zi chan bao fei sun shi	1
+资产收益比率	zi chan shou yi bi lv	1
+资产消逝	zi chan xiao shi	1
+资产负债与损益比率	zi chan fu zhai yu sun yi bi lv	1
+资力负担汇总表	zi li fu dan hui zong biao	1
+资力负担表	zi li fu dan biao	1
+资本亏绌	zi ben kui chu	1
+资本准备	zi ben zhun bei	1
+资本利得选择	zi ben li de xuan ze	1
+资本利息	zi ben li xi	1
+资本化价值	zi ben hua jia zhi	1
+资本化公积	zi ben hua gong ji	1
+资本化利益	zi ben hua li yi	1
+资本化单位	zi ben hua dan wei	1
+资本化的费用	zi ben hua de fei yong	1
+资本变动分析表	zi ben bian dong fen xi biao	1
+资本周转率	zi ben zhou zhuan lv	1
+资本基金	zi ben ji jin	1
+资本对流动负债比率	zi ben dui liu dong fu zhai bi lv	1
+资本对负债比率	zi ben dui fu zhai bi lv	1
+资本帐户	zi ben zhang hu	1
+资本性投资	zi ben xing tou zi	1
+资本损失	zi ben sun shi	1
+资本支出预算	zi ben zhi chu yu suan	1
+资本收入	zi ben shou ru	1
+资本结构比率	zi ben jie gou bi lv	1
+资本股利	zi ben gu li	1
+资本调整帐户	zi ben tiao zheng zhang hu	1
+资本过多	zi ben guo duo	1
+资本过少	zi ben guo shao	1
+资本重整	zi ben chong zheng	1
+资源处分	zi yuan chu fen	1
+资源流程	zi yuan liu cheng	1
+资源的核定	zi yuan de he ding	1
+资负对冲	zi fu dui chong	1
+资金来源运用表	zi jin lai yuan yun yong biao	1
+资金流程分析	zi jin liu cheng fen xi	1
+资金流程表	zi jin liu cheng biao	1
+赊销发票	she xiao fa piao	1
+赋税代理基金	fu shui dai li ji jin	1
+赋税征收清册	fu shui zheng shou qing ce	1
+赋税清册	fu shui qing ce	1
+赋税留置权	fu shui liu zhi quan	1
+赠股盈余	zeng gu ying yu	1
+赤字记录	chi zi ji lu	1
+起算利息日期	qi suan li xi ri qi	1
+超付价值	chao fu jia zhi	1
+超过能量	chao guo neng liang	1
+超额盈余	chao e ying yu	1
+趸售成本	dun shou cheng ben	1
+趸售物价指数	dun shou wu jia zhi shu	1
+跌价毛额	die jia mao e	1
+车后运输	che hou yun shu	1
+转回分录	zhuan hui fen lu	1
+转帐通知单	zhuan zhang tong zhi dan	1
+转换利息日期	zhuan huan li xi ri qi	1
+转期票据	zhuan qi piao ju	1
+转移责任契约	zhuan yi ze ren qi yue	1
+转让手续费	zhuan rang shou xu fei	1
+转让登记代理人	zhuan rang deng ji dai li ren	1
+转记帐簿	zhuan ji zhang bu	1
+轮次租赁	lun ci zu lin	1
+边际产用分析	bian ji chan yong fen xi	1
+边际余额	bian ji yu e	1
+边际分析	bian ji fen xi	1
+边际单位成本	bian ji dan wei cheng ben	1
+边际成本法	bian ji cheng ben fa	1
+边际收益比率	bian ji shou yi bi lv	1
+边际生产力	bian ji sheng chan li	1
+过分利得点	guo fen li de dian	1
+过分利得税	guo fen li de shui	1
+过去成本	guo qu cheng ben	1
+过帐日页	guo zhang ri ye	1
+过帐根据	guo zhang gen ju	1
+过帐检查	guo zhang jian cha	1
+过帐错误	guo zhang cuo wu	1
+过度扩充	guo du kuo chong	1
+过期客帐	guo qi ke zhang	1
+过期帐款	guo qi zhang kuan	1
+过期特赋	guo qi te fu	1
+过期赋税	guo qi fu shui	1
+运入运费	yun ru yun fei	1
+运出运费	yun chu yun fei	1
+运用资产净额	yun yong zi chan jing e	1
+运用资本准备	yun yong zi ben zhun bei	1
+运用资本变动表	yun yong zi ben bian dong biao	1
+运用资本比率	yun yong zi ben bi lv	1
+运费免收	yun fei mian shou	1
+运费通知单	yun fei tong zhi dan	1
+运输用品	yun shu yong pin	1
+运送成本	yun song cheng ben	1
+进度衡量	jin du heng liang	1
+进行中工作	jin xing zhong gong zuo	1
+远期支票	yuan qi zhi piao	1
+连续实地盘存制	lian xu shi di pan cun zhi	1
+连续式产业	lian xu shi chan ye	1
+连锁折扣	lian suo zhe kou	1
+连锁董事	lian suo dong shi	1
+追加经费	zhui jia jing fei	1
+退休人员年金准备	tui xiu ren yuan nian jin zhun bei	1
+退回发票	tui hui fa piao	1
+退回材料	tui hui cai liao	1
+退料汇总表	tui liao hui zong biao	1
+退货交运单	tui huo jiao yun dan	1
+退货减帐	tui huo jian zhang	1
+退货凭单	tui huo ping dan	1
+选定遗产管理人命令	xuan ding yi chan guan li ren ming ling	1
+选样分配	xuan yang fen pei	1
+选样单位	xuan yang dan wei	1
+选样误差	xuan yang wu cha	1
+透支帐户	tou zhi zhang hu	1
+递减付息	di jian fu xi	1
+递减成本	di jian cheng ben	1
+递延修理费	di yan xiu li fei	1
+递延分期偿付债券	di yan fen qi chang fu zhai quan	1
+递延未分配费用	di yan wei fen pei fei yong	1
+递延特赋	di yan te fu	1
+递延生命年金	di yan sheng ming nian jin	1
+递延维持费	di yan wei chi fei	1
+递延股份	di yan gu fen	1
+递延股利	di yan gu li	1
+递延负债	di yan fu zhai	1
+递延贷项	di yan dai xiang	1
+递延费用	di yan fei yong	1
+递延间接费	di yan jian jie fei	1
+递延项目	di yan xiang mu	1
+递耗资产	di hao zi chan	1
+通俗报告	tong su bao gao	1
+通函询证	tong han xun zheng	1
+通常利息	tong chang li xi	1
+通常折旧	tong chang zhe jiu	1
+通用平衡表	tong yong ping heng biao	1
+通用财务报告	tong yong cai wu bao gao	1
+通知偿还价格	tong zhi chang huan jia ge	1
+通知偿还债券	tong zhi chang huan zhai quan	1
+速动负债	su dong fu zhai	1
+速率测验	su lv ce yan	1
+逾期未声明股利	yu qi wei sheng ming gu li	1
+遗产会计	yi chan kuai ji	1
+遗产会计报告	yi chan kuai ji bao gao	1
+遗产受赠人	yi chan shou zeng ren	1
+遗产收益	yi chan shou yi	1
+遗产本值	yi chan ben zhi	1
+遗产清册	yi chan qing ce	1
+遗嘱运行人	yi zhu yun xing ren	1
+遗漏错误	yi lou cuo wu	1
+部分变动成本	bu fen bian dong cheng ben	1
+部分审计	bu fen shen ji	1
+部分担保债权人	bu fen dan bao zhai quan ren	1
+部分担保负债	bu fen dan bao fu zhai	1
+部门间利益	bu men jian li yi	1
+部门间收益	bu men jian shou yi	1
+酸性测验	suan xing ce yan	1
+采购契约	cai gou qi yue	1
+采购承诺	cai gou cheng nuo	1
+采购方法	cai gou fang fa	1
+采购记录	cai gou ji lu	1
+重估价公积	chong gu jia gong ji	1
+重归类	chong gui lei	1
+重投资	chong tou zi	1
+重点主义	zhong dian zhu yi	1
+重编报表	chong bian bao biao	1
+重置单位	chong zhi dan wei	1
+重置基金	chong zhi ji jin	1
+重置成本折旧法	chong zhi cheng ben zhe jiu fa	1
+重置折旧法	chong zhi zhe jiu fa	1
+重贴现	chong tie xian	1
+量入为出法	liang ru wei chu fa	1
+金银价值	jin yin jia zhi	1
+银行往来余额	yin hang wang lai yu e	1
+银行往来帐	yin hang wang lai zhang	1
+银行往来登记簿	yin hang wang lai deng ji bu	1
+银行往来调节表	yin hang wang lai tiao jie biao	1
+银行结单	yin hang jie dan	1
+银行贴现息	yin hang tie xian xi	1
+银行透支	yin hang tou zhi	1
+销售主要成本	xiao shou zhu yao cheng ben	1
+销售净利	xiao shou jing li	1
+销售利益	xiao shou li yi	1
+销毁证明书	xiao hui zheng ming shu	1
+销货价值	xiao huo jia zhi	1
+销货净利	xiao huo jing li	1
+销货净额	xiao huo jing e	1
+销货分类帐	xiao huo fen lei zhang	1
+销货发票	xiao huo fa piao	1
+销货发票簿	xiao huo fa piao bu	1
+销货合同	xiao huo he tong	1
+销货回扣与让价	xiao huo hui kou yu rang jia	1
+销货基础	xiao huo ji chu	1
+销货客户	xiao huo ke hu	1
+销货客户余额表	xiao huo ke hu yu e biao	1
+销货总成本	xiao huo zong cheng ben	1
+销货成本汇总表	xiao huo cheng ben hui zong biao	1
+销货折扣准备	xiao huo zhe kou zhun bei	1
+销货损益	xiao huo sun yi	1
+销货收益	xiao huo shou yi	1
+销货政策	xiao huo zheng ce	1
+销货日记帐	xiao huo ri ji zhang	1
+销货派额	xiao huo pai e	1
+销货点	xiao huo dian	1
+销货登记簿	xiao huo deng ji bu	1
+销货管理部薪金与费用	xiao huo guan li bu xin jin yu fei yong	1
+销货簿	xiao huo bu	1
+销货薪金	xiao huo xin jin	1
+销货让价	xiao huo rang jia	1
+销货记录	xiao huo ji lu	1
+销货车力	xiao huo che li	1
+销货退回与让价日记帐	xiao huo tui hui yu rang jia ri ji zhang	1
+销货退回簿	xiao huo tui hui bu	1
+销货退回通知单	xiao huo tui hui tong zhi dan	1
+销货部	xiao huo bu	1
+销货预算	xiao huo yu suan	1
+销除债务准备	xiao chu zhai wu zhun bei	1
+销除分类帐	xiao chu fen lei zhang	1
+销除法	xiao chu fa	1
+错误的侦察	cuo wu de zhen cha	1
+错误表示	cuo wu biao shi	1
+长期亏绌	chang qi kui chu	1
+长期债权人	chang qi zhai quan ren	1
+长期报酬	chang qi bao chou	1
+闭口投资公司	bi kou tou zi gong si	1
+间接制造成本	jian jie zhi zao cheng ben	1
+间接性或有负债	jian jie xing huo you fu zhai	1
+间接负债	jian jie fu zhai	1
+间接费准备	jian jie fei zhun bei	1
+间接费分配率	jian jie fei fen pei lv	1
+间接费差异	jian jie fei cha yi	1
+间接费成本	jian jie fei cheng ben	1
+间接费预算	jian jie fei yu suan	1
+间接部门	jian jie bu men	1
+防止不当支出	fang zhi bu dang zhi chu	1
+防止不法支出	fang zhi bu fa zhi chu	1
+防止基金滥用	fang zhi ji jin lan yong	1
+防止经费超支	fang zhi jing fei chao zhi	1
+防止舞弊	fang zhi wu bi	1
+防止错误	fang zhi cuo wu	1
+阶乘积	jie cheng ji	1
+附加帐户	fu jia zhang hu	1
+附属业务	fu shu ye wu	1
+附属事业	fu shu shi ye	1
+附属公司会计	fu shu gong si kuai ji	1
+附属公司证券	fu shu gong si zheng quan	1
+附属机关放款	fu shu ji guan fang kuan	1
+附属记录	fu shu ji lu	1
+附属预算	fu shu yu suan	1
+附带权益	fu dai quan yi	1
+附息票债券	fu xi piao zhai quan	1
+附条件承兑	fu tiao jian cheng dui	1
+附股合伙人	fu gu he huo ren	1
+附说明财务报表	fu shuo ming cai wu bao biao	1
+陈废准备	chen fei zhun bei	1
+陈废存货	chen fei cun huo	1
+限制股票承购权	xian zhi gu piao cheng gou quan	1
+限制背书	xian zhi bei shu	1
+限定用途基金	xian ding yong tu ji jin	1
+限定用途收入	xian ding yong tu shou ru	1
+限定用途现金	xian ding yong tu xian jin	1
+限定随机选机法	xian ding sui ji xuan ji fa	1
+随机离势	sui ji li shi	1
+随机选样	sui ji xuan yang	1
+随机选样法	sui ji xuan yang fa	1
+隐名合伙人	yin ming he huo ren	1
+隶属帐目	li shu zhang mu	1
+集体产品	ji ti chan pin	1
+雇主分担额准备	gu zhu fen dan e zhun bei	1
+雇主责任保险	gu zhu ze ren bao xian	1
+零售价盘存法	ling shou jia pan cun fa	1
+零售会计	ling shou kuai ji	1
+零售存货	ling shou cun huo	1
+零售成本	ling shou cheng ben	1
+零星交易	ling xing jiao yi	1
+零用现金簿	ling yong xian jin bu	1
+零用金准备	ling yong jin zhun bei	1
+零用金凭单	ling yong jin ping dan	1
+零股认股证	ling gu ren gu zheng	1
+静态报表	jing tai bao biao	1
+静态比率	jing tai bi lv	1
+非人个体	fei ren ge ti	1
+非人名帐户	fei ren ming zhang hu	1
+非价格竞争	fei jia ge jing zheng	1
+非参加优先股	fei can jia you xian gu	1
+非实物资产	fei shi wu zi chan	1
+非常利益	fei chang li yi	1
+非常成本	fei chang cheng ben	1
+非常折旧	fei chang zhe jiu	1
+非常损失	fei chang sun shi	1
+非常预处	fei chang yu chu	1
+非支出付出	fei zhi chu fu chu	1
+非正式记录	fei zheng shi ji lu	1
+非派股利之盈余	fei pai gu li zhi ying yu	1
+非现金开支	fei xian jin kai zhi	1
+非现金项目	fei xian jin xiang mu	1
+非生产人工	fei sheng chan ren gong	1
+非生产资产	fei sheng chan zi chan	1
+非累积优先股	fei lei ji you xian gu	1
+非累积偿债基金	fei lei ji chang zhai ji jin	1
+非累积股利	fei lei ji gu li	1
+非经营增值	fei jing ying zeng zhi	1
+非股份公司	fei gu fen gong si	1
+非营业公司	fei ying ye gong si	1
+非营业盈余	fei ying ye ying yu	1
+非营业财产	fei ying ye cai chan	1
+非营利会计方程序	fei ying li kuai ji fang cheng xu	1
+非营利公司	fei ying li gong si	1
+非长期债务	fei chang qi zhai wu	1
+靠岸日数	kao an ri shu	1
+面值股份	mian zhi gu fen	1
+面值证书	mian zhi zheng shu	1
+页数栏	ye shu lan	1
+项目归类	xiang mu gui lei	1
+预付税捐	yu fu shui juan	1
+预付资产	yu fu zi chan	1
+预付赋税	yu fu fu shui	1
+预付运费	yu fu yun fei	1
+预付项目	yu fu xiang mu	1
+预定分批成本制	yu ding fen pi cheng ben zhi	1
+预定成本	yu ding cheng ben	1
+预定成本制	yu ding cheng ben zhi	1
+预收收入	yu shou shou ru	1
+预收赋税	yu shou fu shui	1
+预收项目	yu shou xiang mu	1
+预期币值	yu qi bi zhi	1
+预期应付支付书	yu qi ying fu zhi fu shu	1
+预期成本	yu qi cheng ben	1
+预期报表	yu qi bao biao	1
+预算咨文	yu suan zi wen	1
+预算手册	yu suan shou ce	1
+预算期间	yu suan qi jian	1
+预算程序	yu suan cheng xu	1
+预算说明书	yu suan shuo ming shu	1
+预编平衡表	yu bian ping heng biao	1
+预编报表	yu bian bao biao	1
+预计利益点	yu ji li yi dian	1
+预计坏帐	yu ji huai zhang	1
+预计年限总数折旧法	yu ji nian xian zong shu zhe jiu fa	1
+预计当期坏税	yu ji dang qi huai shui	1
+预计所入收入	yu ji suo ru shou ru	1
+预计损益表	yu ji sun yi biao	1
+预计欠税留置权损失	yu ji qian shui liu zhi quan sun shi	1
+预计财务报表	yu ji cai wu bao biao	1
+预计过期坏税	yu ji guo qi huai shui	1
+预计销售利益	yu ji xiao shou li yi	1
+预计销售损失	yu ji xiao shou sun shi	1
+领导价格	ling dao jia ge	1
+领料簿	ling liao bu	1
+额外损失	e wai sun shi	1
+额外盈余	e wai ying yu	1
+额外股利	e wai gu li	1
+额定价值	e ding jia zhi	1
+额定抵押债券	e ding di ya zhai quan	1
+额定股本	e ding gu ben	1
+额定资本	e ding zi ben	1
+高低点法	gao di dian fa	1
+高帐程序图	gao zhang cheng xu tu	1
+高级会计员	gao ji kuai ji yuan	1
+高速后历史成本	gao su hou li shi cheng ben	1
+默认信托	mo ren xin tuo	1

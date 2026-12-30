@@ -1,0 +1,205 @@
+{
+  "version": "2026-12-07",
+  "base_apk_sha256": "8d62afdf5cd77038a1f1a6ddaec5917a3e51539ced76feeca46747374162a748",
+  "net_new_forms": 11844,
+  "conversion": {
+    "tool": "OpenCC",
+    "version": "1.1.9",
+    "mainland_forms": "tw2s.json",
+    "regional_forms": "tw2sp.json"
+  },
+  "sources": [
+    {
+      "section": "education",
+      "dataset": 15367,
+      "title": "國家教育研究院-教育學學術名詞",
+      "filename": "naer-education.csv",
+      "sha256": "6a72f8970c4e86999f53063866625df6852b93158b4a425b2a4bd0cab3b87d45",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15367",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 2707,
+        "retained": 1106,
+        "unsupported_length_or_shape": 478,
+        "existing_or_in_batch": 1066,
+        "unresolved_reading": 56,
+        "held_back_after_review": 1
+      }
+    },
+    {
+      "section": "library",
+      "dataset": 15419,
+      "title": "國家教育研究院-圖書館學與資訊科學學術名詞",
+      "filename": "naer-library.csv",
+      "sha256": "0306e6b40dd61ee40fa3eb968702c491e9cde8203ab5efeb4d3bf609ab212838",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15419",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 2085,
+        "retained": 1115,
+        "unsupported_length_or_shape": 241,
+        "unresolved_reading": 50,
+        "existing_or_in_batch": 676,
+        "held_back_after_review": 2,
+        "unknown_character": 1
+      }
+    },
+    {
+      "section": "musicians",
+      "dataset": 15335,
+      "title": "國家教育研究院-音樂名詞-音樂家",
+      "filename": "naer-musicians.csv",
+      "sha256": "b5347eb3f8f6ae1e4dcfebfdde105e7ea9b9b68140d89b1e3edbe5d27ea0b077",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15335",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 4465,
+        "unresolved_reading": 679,
+        "retained": 2423,
+        "existing_or_in_batch": 418,
+        "unsupported_length_or_shape": 920,
+        "held_back_after_review": 21,
+        "unknown_character": 4
+      }
+    },
+    {
+      "section": "physicists",
+      "dataset": 15319,
+      "title": "國家教育研究院-物理學名詞-物理相關科學家",
+      "filename": "naer-physicists.csv",
+      "sha256": "53beaa43682e43b6942f0750c570d58d292206c04202cb04815343f5bfe5871d",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15319",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 977,
+        "unsupported_length_or_shape": 369,
+        "retained": 311,
+        "existing_or_in_batch": 147,
+        "unresolved_reading": 140,
+        "held_back_after_review": 8,
+        "unknown_character": 2
+      }
+    },
+    {
+      "section": "psychology",
+      "dataset": 15167,
+      "title": "國家教育研究院-心理學學術名詞",
+      "filename": "naer-psychology.csv",
+      "sha256": "d603fce3628389aa849c73f1af4104653357e715fb82946e35b67507d992f166",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15167",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 8372,
+        "unsupported_length_or_shape": 805,
+        "retained": 4837,
+        "existing_or_in_batch": 2250,
+        "unresolved_reading": 463,
+        "held_back_after_review": 10,
+        "unknown_character": 7
+      }
+    },
+    {
+      "section": "sports",
+      "dataset": 15466,
+      "title": "國家教育研究院-體育學術名詞",
+      "filename": "naer-sports.csv",
+      "sha256": "25c53d01d8fc20ce9929f78889dd6484956c7f74e0c0bfef9a316aa537e0674b",
+      "column": "中文名稱",
+      "url": "https://data.gov.tw/dataset/15466",
+      "license": "Taiwan Open Government Data License 1.0",
+      "processing": {
+        "source_forms": 3912,
+        "retained": 2052,
+        "unsupported_length_or_shape": 835,
+        "unresolved_reading": 191,
+        "existing_or_in_batch": 831,
+        "unknown_character": 3
+      }
+    }
+  ],
+  "excluded_from_release": [
+    "乍得维克",
+    "书目识别",
+    "亨珮儿",
+    "以太网路",
+    "仲介变项",
+    "休克耳",
+    "克瑞加",
+    "凡霍夫",
+    "加基夫",
+    "史威特",
+    "启动电位",
+    "哥美姿",
+    "多拉第",
+    "夫里德耳",
+    "布拉德雷",
+    "弗莉德",
+    "弗隆斯",
+    "心理订价",
+    "性别角色刻板印象",
+    "探针项",
+    "斯徒华",
+    "斯特末",
+    "李平斯基",
+    "格劳勃",
+    "桑托洛",
+    "比较性广告",
+    "毕安吉",
+    "沃洛诺夫",
+    "玻耶利",
+    "米拉诺芙",
+    "纳格尔",
+    "聚合酶链锁反应",
+    "自然惩罚",
+    "葛利斯",
+    "视网膜像差",
+    "计划性变革",
+    "谢洛夫",
+    "贝尔冈札",
+    "霍玻肯",
+    "黄玉清"
+  ],
+  "tables": [
+    {
+      "name": "suishen_expansion_reference_education",
+      "words": 1106,
+      "sha256": "498340dd3d6007bc61df84f8e0df8a92de64e2c23f47127a577fed7e43fde5c3",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_library",
+      "words": 1115,
+      "sha256": "b002fd9c9c990960fa9f9d9fa87129b59885315c0b1a545b8574c050478a7174",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_musicians",
+      "words": 2423,
+      "sha256": "b1b1a8b5275a7dfd124cd3be07e43c5e60567c46c457c645b1939154e3ffea5e",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_physicists",
+      "words": 311,
+      "sha256": "e3fdb0350151e1ceab505ed98afb9ed709dc9b98e02e941896d38e441a7a22f0",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_psychology",
+      "words": 4837,
+      "sha256": "cd8ab2a48d524770a209413b5476d79f6d8416a35e28329315aa813aa5ed79d1",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_reference_sports",
+      "words": 2052,
+      "sha256": "8199b00ed3fe84a4d71fe85c56830811154532c21a7d82dc5501123d2b1ad591",
+      "weight": 1
+    }
+  ]
+}

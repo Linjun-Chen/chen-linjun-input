@@ -50,7 +50,7 @@ def verify(root, catalog):
     expect(source["schema"] == 1 and source["root"] == "android"
            and source["versionCode"] == catalog["channels"]["test"]["versionCode"]
            and source["versionName"] == "1.0.0-beta." + str(catalog["beta"])
-           and source["qaSha256"] == catalog["channels"]["test"]["sha256"],
+           and digest(root / "SOURCE.json") == catalog["source"]["manifestSha256"],
            "Source and catalog differ. Use the matching release tag.")
     files = source["files"]
     expect(isinstance(files, dict) and "app/src/main/assets/enhancements-v1.json" in files

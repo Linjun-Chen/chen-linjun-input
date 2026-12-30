@@ -1,0 +1,4 @@
+# Rime table
+# coding: utf-8
+#@/db_name	suishen_phrases.txt
+#@/db_type	tabledb

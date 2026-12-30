@@ -1,0 +1,1118 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-教育學學術名詞 (https://data.gov.tw/dataset/15367, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_education
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一至九年级课程	yi zhi jiu nian ji ke cheng	1
+一至九年级课程纲要	yi zhi jiu nian ji ke cheng gang yao	1
+一般型计划	yi ban xing ji hua	1
+一般教育补助	yi ban jiao yu bu zhu	1
+一般陶冶	yi ban tao ye	1
+三明治课程	san ming zhi ke cheng	1
+三段教学法	san duan jiao xue fa	1
+下愚者	xia yu zhe	1
+不分级学校	bu fen ji xue xiao	1
+不分级教室	bu fen ji jiao shi	1
+不合格之学校	bu he ge zhi xue xiao	1
+不对称分配	bu dui chen fen pei	1
+不用律	bu yong lv	1
+不适任教师	bu shi ren jiao shi	1
+专业自主权	zhuan ye zi zhu quan	1
+专业道德	zhuan ye dao de	1
+专业预备教育	zhuan ye yu bei jiao yu	1
+专门著作	zhuan men zhu zuo	1
+专题研究科目	zhuan ti yan jiu ke mu	1
+严重情绪障碍	yan zhong qing xu zhang ai	1
+个人创动	ge ren chuang dong	1
+个人心理学	ge ren xin li xue	1
+个别化教育计划	ge bie hua jiao yu ji hua	1
+个别化转衔计划	ge bie hua zhuan xian ji hua	1
+个别智力测验	ge bie zhi li ce yan	1
+个别阅读	ge bie yue du	1
+个性调查	ge xing diao cha	1
+个案历史研究法	ge an li shi yan jiu fa	1
+中世纪教育	zhong shi ji jiao yu	1
+中介安置教育措施	zhong jie an zhi jiao yu cuo shi	1
+中华文化奖学金	zhong hua wen hua jiang xue jin	1
+中古教育	zhong gu jiao yu	1
+中学区	zhong xue qu	1
+中学推广教育	zhong xue tui guang jiao yu	1
+中小学女校长	zhong xiao xue nv xiao zhang	1
+中小学男校长	zhong xiao xue nan xiao zhang	1
+中愚者	zhong yu zhe	1
+中文点字法	zhong wen dian zi fa	1
+中辍生	zhong chuo sheng	1
+中辍生学校	zhong chuo sheng xue xiao	1
+中途学校	zhong tu xue xiao	1
+中长程校务发展计划	zhong chang cheng xiao wu fa zhan ji hua	1
+中间学校	zhong jian xue xiao	1
+主任督学	zhu ren du xue	1
+主动原则	zhu dong yuan ze	1
+主动回忆	zhu dong hui yi	1
+主动注意	zhu dong zhu yi	1
+主学习	zhu xue xi	1
+主意教育	zhu yi jiao yu	1
+主教学校	zhu jiao xue xiao	1
+主教座堂学校	zhu jiao zuo tang xue xiao	1
+主智教育	zhu zhi jiao yu	1
+主智论	zhu zhi lun	1
+主知教育	zhu zhi jiao yu	1
+主知论	zhu zhi lun	1
+主管教育行政机关	zhu guan jiao yu xing zheng ji guan	1
+举重测验	ju zhong ce yan	1
+义教年龄	yi jiao nian ling	1
+九年一贯课程	jiu nian yi guan ke cheng	1
+九年一贯课程纲要	jiu nian yi guan ke cheng gang yao	1
+习得本能	xi de ben neng	1
+习得的倾向	xi de de qing xiang	1
+习得的特性	xi de de te xing	1
+乡土语言	xiang tu yu yan	1
+争斗本能	zheng dou ben neng	1
+事故伤害防制	shi gu shang hai fang zhi	1
+五段教学法	wu duan jiao xue fa	1
+交互式展示	jiao hu shi zhan shi	1
+交换教授	jiao huan jiao shou	1
+产学合作事务员	chan xue he zuo shi wu yuan	1
+人为环境	ren wei huan jing	1
+人体测验	ren ti ce yan	1
+人口基本数据库	ren kou ji ben shu ju ku	1
+人本教育	ren ben jiao yu	1
+人权教育	ren quan jiao yu	1
+人格主义	ren ge zhu yi	1
+人格教育学	ren ge jiao yu xue	1
+人民学院	ren min xue yuan	1
+人民高中	ren min gao zhong	1
+从生活中学习	cong sheng huo zhong xue xi	1
+任教未中断证明	ren jiao wei zhong duan zheng ming	1
+伊斯兰教育	yi si lan jiao yu	1
+休假研究	xiu jia yan jiu	1
+休闲教育	xiu xian jiao yu	1
+优异儿童	you yi er tong	1
+会话法	hui hua fa	1
+传记法	zhuan ji fa	1
+伦敦大学教育学院	lun dun da xue jiao yu xue yuan	1
+低能儿童	di neng er tong	1
+体格训练	ti ge xun lian	1
+作业指定	zuo ye zhi ding	1
+使用律	shi yong lv	1
+侨教政策	qiao jiao zheng ce	1
+侨生及外籍生辅导室	qiao sheng ji wai ji sheng fu dao shi	1
+侨生急难救助	qiao sheng ji nan jiu zhu	1
+侨生校外工作证	qiao sheng xiao wai gong zuo zheng	1
+保健教育	bao jian jiao yu	1
+信息教育	xin xi jiao yu	1
+俭约教育	jian yue jiao yu	1
+修女学校	xiu nv xue xiao	1
+修辞学校	xiu ci xue xiao	1
+修道院学校	xiu dao yuan xue xiao	1
+修道院教育	xiu dao yuan jiao yu	1
+假定中位数	jia ding zhong wei shu	1
+假日班	jia ri ban	1
+假日课程	jia ri ke cheng	1
+假期学校	jia qi xue xiao	1
+偏远或特殊地区	pian yuan huo te shu di qu	1
+健康与体育	jian kang yu ti yu	1
+儿童中心教育	er tong zhong xin jiao yu	1
+儿童博物院	er tong bo wu yuan	1
+儿童字汇	er tong zi hui	1
+儿童指导	er tong zhi dao	1
+儿童指导所	er tong zhi dao suo	1
+儿童法庭	er tong fa ting	1
+先天观念	xian tian guan nian	1
+先天说	xian tian shuo	1
+免费入学员额	mian fei ru xue yuan e	1
+免费学校	mian fei xue xiao	1
+全时生	quan shi sheng	1
+全职生	quan zhi sheng	1
+公共游乐场	gong gong you le chang	1
+公共游戏场	gong gong you xi chang	1
+公务人员考试	gong wu ren yuan kao shi	1
+公民德行	gong min de xing	1
+公民训练	gong min xun lian	1
+公益服务教育	gong yi fu wu jiao yu	1
+公费奖学金	gong fei jiang xue jin	1
+公费待遇	gong fei dai yu	1
+公费留学奖学金	gong fei liu xue jiang xue jin	1
+公费留学考试	gong fei liu xue kao shi	1
+公费留考	gong fei liu kao	1
+六年制中学	liu nian zhi zhong xue	1
+共同内核课程	gong tong nei he ke cheng	1
+共通入学考试	gong tong ru xue kao shi	1
+关系性霸凌	guan xi xing ba ling	1
+兴趣中心	xing qu zhong xin	1
+其他显著障碍	qi ta xian zhu zhang ai	1
+其他特殊才能	qi ta te shu cai neng	1
+兼课钟点费	jian ke zhong dian fei	1
+内核科目	nei he ke mu	1
+内部评鉴	nei bu ping jian	1
+再发现法	zai fa xian fa	1
+再认测验	zai ren ce yan	1
+写作学校	xie zuo xue xiao	1
+军国民主义	jun guo min zhu yi	1
+农场学校	nong chang xue xiao	1
+农民学校	nong min xue xiao	1
+冬季学校	dong ji xue xiao	1
+出席簿	chu xi bu	1
+分发入学	fen fa ru xue	1
+分析教学	fen xi jiao xue	1
+分科教学	fen ke jiao xue	1
+分科视导	fen ke shi dao	1
+分等法	fen deng fa	1
+分等量表	fen deng liang biao	1
+分组制	fen zu zhi	1
+分组实验法	fen zu shi yan fa	1
+创造力国度	chuang zao li guo du	1
+创造力教育白皮书	chuang zao li jiao yu bai pi shu	1
+初任教师培训	chu ren jiao shi pei xun	1
+初民教育	chu min jiao yu	1
+初级教义问答学校	chu ji jiao yi wen da xue xiao	1
+删涂测验	shan tu ce yan	1
+利他本能	li ta ben neng	1
+制约反射	zhi yue fan she	1
+刺激反应公式	ci ji fan ying gong shi	1
+前青春期	qian qing chun qi	1
+剑桥制	jian qiao zhi	1
+副学习	fu xue xi	1
+劄记法	zha ji fa	1
+劝学官员	quan xue guan yuan	1
+加速学习的儿童	jia su xue xi de er tong	1
+加速学习的学生	jia su xue xi de xue sheng	1
+劣等学校	lie deng xue xiao	1
+助理教师	zhu li jiao shi	1
+劳动学院	lao dong xue yuan	1
+劳工大学	lao gong da xue	1
+北爱尔兰教育部	bei ai er lan jiao yu bu	1
+北达文制	bei da wen zhi	1
+十二年国民义务教育	shi er nian guo min yi wu jiao yu	1
+升学考试优待	sheng xue kao shi you dai	1
+华侨教育	hua qiao jiao yu	1
+华侨教育团体	hua qiao jiao yu tuan ti	1
+华语文测验	hua yu wen ce yan	1
+华语文研习	hua yu wen yan xi	1
+协同教学	xie tong jiao xue	1
+单组法	dan zu fa	1
+博士学位候选人	bo shi xue wei hou xuan ren	1
+博艺学科	bo yi xue ke	1
+博览法	bo lan fa	1
+危机管理辅导机制	wei ji guan li fu dao ji zhi	1
+原住民中小学	yuan zhu min zhong xiao xue	1
+原住民地区学校	yuan zhu min di qu xue xiao	1
+原住民推广教育机构	yuan zhu min tui guang jiao yu ji gou	1
+原住民教育权	yuan zhu min jiao yu quan	1
+原住民教育法	yuan zhu min jiao yu fa	1
+原住民教育班	yuan zhu min jiao yu ban	1
+原住民民族教育	yuan zhu min min zu jiao yu	1
+原住民聚居地区	yuan zhu min ju ju di qu	1
+县市教师复检委员会	xian shi jiao shi fu jian wei yuan hui	1
+参考名册	can kao ming ce	1
+参考著作	can kao zhu zuo	1
+参观教学	can guan jiao xue	1
+双联学制	shuang lian xue zhi	1
+双重学籍	shuang chong xue ji	1
+反复律	fan fu lv	1
+反应假说	fan ying jia shuo	1
+反应法	fan ying fa	1
+反教育	fan jiao yu	1
+反省思考	fan xing si kao	1
+反省性行为	fan xing xing xing wei	1
+发展指针	fa zhan zhi zhen	1
+发生心理学	fa sheng xin li xue	1
+发表学科	fa biao xue ke	1
+发表教学	fa biao jiao xue	1
+受刑人教育	shou xing ren jiao yu	1
+受教权	shou jiao quan	1
+变异量表	bian yi liang biao	1
+口头报告法	kou tou bao gao fa	1
+口述作文	kou shu zuo wen	1
+古典学校	gu dian xue xiao	1
+古典学科	gu dian xue ke	1
+古典语文	gu dian yu wen	1
+可教性	ke jiao xing	1
+可激性	ke ji xing	1
+可调式座椅	ke tiao shi zuo yi	1
+可调式课桌	ke tiao shi ke zhuo	1
+可陶冶性	ke tao ye xing	1
+各国学制	ge guo xue zhi	1
+合作式中途学校	he zuo shi zhong tu xue xiao	1
+合作式中途班	he zuo shi zhong tu ban	1
+合格师资	he ge shi zi	1
+合格证照教师	he ge zheng zhao jiao shi	1
+同侪指导员	tong chai zhi dao yuan	1
+同侪教练	tong chai jiao lian	1
+同化学习	tong hua xue xi	1
+同心圆方法	tong xin yuan fang fa	1
+同时学习	tong shi xue xi	1
+同时教学法	tong shi jiao xue fa	1
+后期中等教育	hou qi zhong deng jiao yu	1
+周日学校	zhou ri xue xiao	1
+咨议委员会	zi yi wei yuan hui	1
+咨询辅导团	zi xun fu dao tuan	1
+品性诊断	pin xing zhen duan	1
+品格培养	pin ge pei yang	1
+品格测验	pin ge ce yan	1
+品格评比	pin ge ping bi	1
+品格诊断	pin ge zhen duan	1
+品质测验	pin zhi ce yan	1
+哲学的教育学	zhe xue de jiao yu xue	1
+唯实主义教育	wei shi zhu yi jiao yu	1
+唱诗学校	chang shi xue xiao	1
+商船学校	shang chuan xue xiao	1
+回归基础学科	hui gui ji chu xue ke	1
+回忆式考试	hui yi shi kao shi	1
+回忆法	hui yi fa	1
+回教教育	hui jiao jiao yu	1
+团体督导	tuan ti du dao	1
+团体视导	tuan ti shi dao	1
+园艺学校	yuan yi xue xiao	1
+国定教科书	guo ding jiao ke shu	1
+国家讲座	guo jia jiang zuo	1
+国小英语教学	guo xiao ying yu jiao xue	1
+国民中小学	guo min zhong xiao xue	1
+国民教育法	guo min jiao yu fa	1
+国际学术合作	guo ji xue shu he zuo	1
+国际研究生学程	guo ji yan jiu sheng xue cheng	1
+图书馆教育	tu shu guan jiao yu	1
+图像画廊	tu xiang hua lang	1
+图标教学法	tu biao jiao xue fa	1
+图画完成测验	tu hua wan cheng ce yan	1
+圣公会学校	sheng gong hui xue xiao	1
+圣巴巴拉制	sheng ba ba la zhi	1
+圣经学校	sheng jing xue xiao	1
+在职专班	zai zhi zhuan ban	1
+地方政府协会	di fang zheng fu xie hui	1
+地方教育发展基金	di fang jiao yu fa zhan ji jin	1
+地方教育委员会	di fang jiao yu wei yuan hui	1
+地方教育审议委员会	di fang jiao yu shen yi wei yuan hui	1
+基本学习	ji ben xue xi	1
+基本学力测验	ji ben xue li ce yan	1
+基本科目	ji ben ke mu	1
+基本课业辅导	ji ben ke ye fu dao	1
+基督宗教教育	ji du zong jiao jiao yu	1
+基础学校	ji chu xue xiao	1
+基础读本	ji chu du ben	1
+填充法	tian chong fa	1
+士林哲学	shi lin zhe xue	1
+士林哲学家	shi lin zhe xue jia	1
+处罚学生放学后留校	chu fa xue sheng fang xue hou liu xiao	1
+复合反应	fu he fan ying	1
+复选式	fu xuan shi	1
+外籍英语教师	wai ji ying yu jiao shi	1
+外籍配偶子女教育	wai ji pei ou zi nv jiao yu	1
+外部学位	wai bu xue wei	1
+外部毕业生	wai bu bi ye sheng	1
+外部考试	wai bu kao shi	1
+外部评鉴	wai bu ping jian	1
+多元入学方案	duo yuan ru xue fang an	1
+多元技术学校	duo yuan ji shu xue xiao	1
+多元文化教育	duo yuan wen hua jiao yu	1
+多方兴趣	duo fang xing qu	1
+多级制	duo ji zhi	1
+大修道院学校	da xiu dao yuan xue xiao	1
+大学入学许可证明	da xue ru xue xu ke zheng ming	1
+大学分部	da xue fen bu	1
+大学名誉校长	da xue ming yu xiao zhang	1
+大学推广教育	da xue tui guang jiao yu	1
+大学推广课程	da xue tui guang ke cheng	1
+大学暑期学校	da xue shu qi xue xiao	1
+大学法	da xue fa	1
+大学管理部门	da xue guan li bu men	1
+大学自治	da xue zi zhi	1
+大学评议会	da xue ping yi hui	1
+大学评鉴	da xue ping jian	1
+大学附设中学	da xue fu she zhong xue	1
+大学附设小学	da xue fu she xiao xue	1
+天主教教学法	tian zhu jiao jiao xue fa	1
+天主教望教友要理班	tian zhu jiao wang jiao you yao li ban	1
+天主教高端要理班	tian zhu jiao gao duan yao li ban	1
+天赋特征	tian fu te zheng	1
+失学离校	shi xue li xiao	1
+奖学金竞试	jiang xue jin jing shi	1
+女姓训导主管	nv xing xun dao zhu guan	1
+女童子军	nv tong zi jun	1
+好奇本能	hao qi ben neng	1
+妇女学校	fu nv xue xiao	1
+婴儿班	ying er ban	1
+媒体素养教育	mei ti su yang jiao yu	1
+媒体资源主管	mei ti zi yuan zhu guan	1
+字句主义	zi ju zhu yi	1
+孤儿教育	gu er jiao yu	1
+学业成绩商数	xue ye cheng ji shang shu	1
+学业成绩比率	xue ye cheng ji bi lv	1
+学业成绩测验	xue ye cheng ji ce yan	1
+学业能力竞赛	xue ye neng li jing sai	1
+学习律	xue xi lv	1
+学习迁移	xue xi qian yi	1
+学习高原	xue xi gao yuan	1
+学位审查	xue wei shen cha	1
+学位巾	xue wei jin	1
+学位帽	xue wei mao	1
+学位袍	xue wei pao	1
+学分抵免	xue fen di mian	1
+学前特殊教育设施	xue qian te shu jiao yu she shi	1
+学力指针	xue li zhi zhen	1
+学力测验	xue li ce yan	1
+学务工作	xue wu gong zuo	1
+学历甄试	xue li zhen shi	1
+学士后教育学分班	xue shi hou jiao yu xue fen ban	1
+学季制	xue ji zhi	1
+学年会议	xue nian hui yi	1
+学年学分	xue nian xue fen	1
+学年学分制	xue nian xue fen zhi	1
+学徒学校	xue tu xue xiao	1
+学徒教育	xue tu jiao yu	1
+学术专业团体	xue shu zhuan ye tuan ti	1
+学术性向	xue shu xing xiang	1
+学术性质之会社	xue shu xing zhi zhi hui she	1
+学术研究费	xue shu yan jiu fei	1
+学校人口	xue xiao ren kou	1
+学校仪式	xue xiao yi shi	1
+学校供膳	xue xiao gong shan	1
+学校公债	xue xiao gong zhai	1
+学校公告栏	xue xiao gong gao lan	1
+学校典礼	xue xiao dian li	1
+学校博物馆	xue xiao bo wu guan	1
+学校博览会	xue xiao bo lan hui	1
+学校因素	xue xiao yin su	1
+学校园圃	xue xiao yuan pu	1
+学校园游会	xue xiao yuan you hui	1
+学校图表	xue xiao tu biao	1
+学校基金	xue xiao ji jin	1
+学校学习活动	xue xiao xue xi huo dong	1
+学校展览会	xue xiao zhan lan hui	1
+学校志	xue xiao zhi	1
+学校手册	xue xiao shou ce	1
+学校推广教育	xue xiao tui guang jiao yu	1
+学校教职员组织	xue xiao jiao zhi yuan zu zhi	1
+学校普查	xue xiao pu cha	1
+学校本位课程发展	xue xiao ben wei ke cheng fa zhan	1
+学校法	xue xiao fa	1
+学校法庭	xue xiao fa ting	1
+学校游戏中心	xue xiao you xi zhong xin	1
+学校游戏场	xue xiao you xi chang	1
+学校用具	xue xiao yong ju	1
+学校科目	xue xiao ke mu	1
+学校管理委员会	xue xiao guan li wei yuan hui	1
+学校管理委员会委员	xue xiao guan li wei yuan hui wei yuan	1
+学校统计	xue xiao tong ji	1
+学校节庆	xue xiao jie qing	1
+学校花园	xue xiao hua yuan	1
+学校行政人员	xue xiao xing zheng ren yuan	1
+学校视察	xue xiao shi cha	1
+学校视导	xue xiao shi dao	1
+学校设备基准	xue xiao she bei ji zhun	1
+学校证书	xue xiao zheng shu	1
+学校证照	xue xiao zheng zhao	1
+学校诊疗所	xue xiao zhen liao suo	1
+学校课程发展委员会	xue xiao ke cheng fa zhan wei yuan hui	1
+学校财政	xue xiao cai zheng	1
+学校辅导工作	xue xiao fu dao gong zuo	1
+学校门诊部	xue xiao men zhen bu	1
+学校预算	xue xiao yu suan	1
+学生受教权	xue sheng shou jiao quan	1
+学生学习权	xue sheng xue xi quan	1
+学生联会	xue sheng lian hui	1
+学生自治团体	xue sheng zi zhi tuan ti	1
+学生补助	xue sheng bu zhu	1
+学生贷款基金	xue sheng dai kuan ji jin	1
+学生辅导工作	xue sheng fu dao gong zuo	1
+学科心理学	xue ke xin li xue	1
+学科测验	xue ke ce yan	1
+学科能力分组教学	xue ke neng li fen zu jiao xue	1
+学科能力测验	xue ke neng li ce yan	1
+学科轮替制	xue ke lun ti zhi	1
+学级学校	xue ji xue xiao	1
+学门评鉴	xue men ping jian	1
+安全校园空间	an quan xiao yuan kong jian	1
+安置考试	an zhi kao shi	1
+官能心理学	guan neng xin li xue	1
+实业学校	shi ye xue xiao	1
+实业教育	shi ye jiao yu	1
+实习牧师	shi xi mu shi	1
+实作测验	shi zuo ce yan	1
+实地学习课	shi di xue xi ke	1
+实地实习	shi di shi xi	1
+实地工作	shi di gong zuo	1
+实征心理学	shi zheng xin li xue	1
+实科学校	shi ke xue xiao	1
+实质训练	shi zhi xun lian	1
+实质陶冶	shi zhi tao ye	1
+实验室助理	shi yan shi zhu li	1
+实验室技师	shi yan shi ji shi	1
+实验教学法	shi yan jiao xue fa	1
+实验教学论	shi yan jiao xue lun	1
+实验教育	shi yan jiao yu	1
+实验教育学	shi yan jiao yu xue	1
+审查意见表	shen cha yi jian biao	1
+客观测验	ke guan ce yan	1
+宫廷学校	gong ting xue xiao	1
+家事教育	jia shi jiao yu	1
+家庭与学校联谊社	jia ting yu xue xiao lian yi she	1
+家庭联系卡	jia ting lian xi ka	1
+家庭背景不利的学生	jia ting bei jing bu li de xue sheng	1
+家庭课业	jia ting ke ye	1
+家政学校	jia zheng xue xiao	1
+家政教育	jia zheng jiao yu	1
+家长参与学校事务权利	jia zhang can yu xue xiao shi wu quan li	1
+家长参与教育事务	jia zhang can yu jiao yu shi wu	1
+对比律	dui bi lv	1
+对比测验	dui bi ce yan	1
+对话法	dui hua fa	1
+导入课程	dao ru ke cheng	1
+导生分组制	dao sheng fen zu zhi	1
+导生学校	dao sheng xue xiao	1
+小学学科	xiao xue xue ke	1
+小学实习教师	xiao xue shi xi jiao shi	1
+少年监狱	shao nian jian yu	1
+尝试错误法	chang shi cuo wu fa	1
+就业考试	jiu ye kao shi	1
+就业证照	jiu ye zheng zhao	1
+就学贷款	jiu xue dai kuan	1
+州考试制度	zhou kao shi zhi du	1
+巡回博物馆	xun hui bo wu guan	1
+巡回教师	xun hui jiao shi	1
+巡回教育展览会	xun hui jiao yu zhan lan hui	1
+工业心理学	gong ye xin li xue	1
+工人教育	gong ren jiao yu	1
+工作教育学	gong zuo jiao yu xue	1
+工作运行小组	gong zuo yun xing xiao zu	1
+工作限制	gong zuo xian zhi	1
+工厂艺徒学校	gong chang yi tu xue xiao	1
+工场学校	gong chang xue xiao	1
+巴达维亚制	ba da wei ya zhi	1
+师资培育	shi zi pei yu	1
+师资培育审议委员会	shi zi pei yu shen yi wei yuan hui	1
+师资培育法	shi zi pei yu fa	1
+常态儿童	chang tai er tong	1
+常态曲线	chang tai qu xian	1
+常态编班	chang tai bian ban	1
+常态面积分配	chang tai mian ji fen pei	1
+年级分组制	nian ji fen zu zhi	1
+年级分配	nian ji fen pei	1
+年级常模	nian ji chang mo	1
+年级量表	nian ji liang biao	1
+年资起计	nian zi qi ji	1
+年龄分配	nian ling fen pei	1
+年龄学级表	nian ling xue ji biao	1
+年龄常模	nian ling chang mo	1
+年龄表	nian ling biao	1
+年龄量表	nian ling liang biao	1
+幼托集成	you tuo ji cheng	1
+幼稚园教师	you zhi yuan jiao shi	1
+幼稚园教育	you zhi yuan jiao yu	1
+庆典补助	qing dian bu zhu	1
+应用艺术学校	ying yong yi shu xue xiao	1
+延宕反应	yan dang fan ying	1
+建教制度	jian jiao zhi du	1
+建教方案	jian jiao fang an	1
+建教计划	jian jiao ji hua	1
+建造本能	jian zao ben neng	1
+弹性分组制	tan xing fen zu zhi	1
+弹性升级	tan xing sheng ji	1
+弹性学习节数	tan xing xue xi jie shu	1
+强迫入学局	qiang po ru xue ju	1
+强迫就学	qiang po jiu xue	1
+形式训练	xing shi xun lian	1
+形式陶冶	xing shi tao ye	1
+心智容量	xin zhi rong liang	1
+心智缺陷	xin zhi que xian	1
+心智缺陷者	xin zhi que xian zhe	1
+心智训练	xin zhi xun lian	1
+心理卫生中心	xin li wei sheng zhong xin	1
+心理复健计划	xin li fu jian ji hua	1
+心理定向	xin li ding xiang	1
+心理检查	xin li jian cha	1
+心理次序	xin li ci xu	1
+心理诊断	xin li zhen duan	1
+必修学科	bi xiu xue ke	1
+忧郁质	you yu zhi	1
+性别倾向	xing bie qing xiang	1
+性别特质	xing bie te zhi	1
+总统教育奖	zong tong jiao yu jiang	1
+总能力	zong neng li	1
+惩戒班	cheng jie ban	1
+意志教育	yi zhi jiao yu	1
+意识阈限	yi shi yu xian	1
+感化学校	gan hua xue xiao	1
+感官唯实论	gan guan wei shi lun	1
+感官教育	gan guan jiao yu	1
+感官训练	gan guan xun lian	1
+感官陶冶	gan guan tao ye	1
+感觉论	gan jue lun	1
+慈辉学校	ci hui xue xiao	1
+慈辉班	ci hui ban	1
+戏剧表演法	xi ju biao yan fa	1
+成就商数	cheng jiu shang shu	1
+成绩优异提前毕业	cheng ji you yi ti qian bi ye	1
+成绩考查	cheng ji kao cha	1
+成绩进步表	cheng ji jin bu biao	1
+战事教育	zhan shi jiao yu	1
+战时教育	zhan shi jiao yu	1
+手工教室	shou gong jiao shi	1
+手工艺学校	shou gong yi xue xiao	1
+手工训练	shou gong xun lian	1
+手语法	shou yu fa	1
+扣减奖补助款	kou jian jiang bu zhu kuan	1
+批判分数	pi pan fen shu	1
+批判教育学	pi pan jiao yu xue	1
+批评课	pi ping ke	1
+技职体系	ji zhi ti xi	1
+技职教育	ji zhi jiao yu	1
+技职校院	ji zhi xiao yuan	1
+护理教师	hu li jiao shi	1
+抽象智力	chou xiang zhi li	1
+拉丁文法学校	la ding wen fa xue xiao	1
+招生策进总会	zhao sheng ce jin zong hui	1
+持久测验	chi jiu ce yan	1
+指定科目	zhi ding ke mu	1
+指定科目考试	zhi ding ke mu kao shi	1
+指定读物	zhi ding du wu	1
+指导练习	zhi dao lian xi	1
+指语字母	zhi yu zi mu	1
+指读法	zhi du fa	1
+捐资学校	juan zi xue xiao	1
+捷思法	jie si fa	1
+接近律	jie jin lv	1
+推广班	tui guang ban	1
+推广科目	tui guang ke mu	1
+搜集本能	sou ji ben neng	1
+携手计划	xie shou ji hua	1
+摘要法	zhai yao fa	1
+效益指针	xiao yi zhi zhen	1
+教会教育	jiao hui jiao yu	1
+教区学校	jiao qu xue xiao	1
+教员工作负担	jiao yuan gong zuo fu dan	1
+教员检定	jiao yuan jian ding	1
+教孝月	jiao xiao yue	1
+教学单元	jiao xue dan yuan	1
+教学性能	jiao xue xing neng	1
+教学日志	jiao xue ri zhi	1
+教学设备经费	jiao xue she bei jing fei	1
+教学评量	jiao xue ping liang	1
+教学费用	jiao xue fei yong	1
+教学辅导教师	jiao xue fu dao jiao shi	1
+教室参观	jiao shi can guan	1
+教室讨论	jiao shi tao lun	1
+教室课表	jiao shi ke biao	1
+教师专业自主权	jiao shi zhuan ye zi zhu quan	1
+教师专业评鉴	jiao shi zhuan ye ping jian	1
+教师介聘	jiao shi jie pin	1
+教师公会	jiao shi gong hui	1
+教师在职教育	jiao shi zai zhi jiao yu	1
+教师常聘制	jiao shi chang pin zhi	1
+教师申诉	jiao shi shen su	1
+教师申诉评议委员会	jiao shi shen su ping yi wei yuan hui	1
+教师职前培训	jiao shi zhi qian pei xun	1
+教师职务加给	jiao shi zhi wu jia gei	1
+教师聘约	jiao shi pin yue	1
+教师证书	jiao shi zheng shu	1
+教师证照	jiao shi zheng zhao	1
+教师评审委员会	jiao shi ping shen wei yuan hui	1
+教师评等制	jiao shi ping deng zhi	1
+教师评量	jiao shi ping liang	1
+教师资格审查履历表	jiao shi zi ge shen cha lv li biao	1
+教授休假	jiao shou xiu jia	1
+教材选择	jiao cai xuan ze	1
+教派学校	jiao pai xue xiao	1
+教育上的平等主义	jiao yu shang de ping deng zhu yi	1
+教育上的隔离状态	jiao yu shang de ge li zhuang tai	1
+教育中立原则	jiao yu zhong li yuan ze	1
+教育促进方案	jiao yu cu jin fang an	1
+教育决定论	jiao yu jue ding lun	1
+教育决策支持系统	jiao yu jue ce zhi chi xi tong	1
+教育博物馆	jiao yu bo wu guan	1
+教育历程	jiao yu li cheng	1
+教育可能性	jiao yu ke neng xing	1
+教育品质指针	jiao yu pin zhi zhi zhen	1
+教育商数	jiao yu shang shu	1
+教育图书馆	jiao yu tu shu guan	1
+教育基本法	jiao yu ji ben fa	1
+教育学士学位	jiao yu xue shi xue wei	1
+教育学程	jiao yu xue cheng	1
+教育宣导	jiao yu xuan dao	1
+教育年刊	jiao yu nian kan	1
+教育年鉴	jiao yu nian jian	1
+教育年龄	jiao yu nian ling	1
+教育建议	jiao yu jian yi	1
+教育心理师	jiao yu xin li shi	1
+教育指南	jiao yu zhi nan	1
+教育捐款	jiao yu juan kuan	1
+教育改革推动委员会	jiao yu gai ge tui dong wei yuan hui	1
+教育政策白皮书	jiao yu zheng ce bai pi shu	1
+教育效率	jiao yu xiao lv	1
+教育数据服务处	jiao yu shu ju fu wu chu	1
+教育文献	jiao yu wen xian	1
+教育时期	jiao yu shi qi	1
+教育机会平等	jiao yu ji hui ping deng	1
+教育杂志	jiao yu za zhi	1
+教育法令	jiao yu fa ling	1
+教育法草案	jiao yu fa cao an	1
+教育测量	jiao yu ce liang	1
+教育病理学	jiao yu bing li xue	1
+教育百科全书	jiao yu bai ke quan shu	1
+教育的惩罚	jiao yu de cheng fa	1
+教育研究局	jiao yu yan jiu ju	1
+教育研讨室	jiao yu yan tao shi	1
+教育税	jiao yu shui	1
+教育管理信息系统	jiao yu guan li xin xi xi tong	1
+教育精英主义	jiao yu jing ying zhu yi	1
+教育经费基本需求	jiao yu jing fei ji ben xu qiu	1
+教育经费支出	jiao yu jing fei zhi chu	1
+教育经费计算基准	jiao yu jing fei ji suan ji zhun	1
+教育董事会	jiao yu dong shi hui	1
+教育行政人员	jiao yu xing zheng ren yuan	1
+教育行政入口网	jiao yu xing zheng ru kou wang	1
+教育行政职务	jiao yu xing zheng zhi wu	1
+教育诊断	jiao yu zhen duan	1
+教育辞典	jiao yu ci dian	1
+教育部公费生	jiao yu bu gong fei sheng	1
+教育部学术奖	jiao yu bu xue shu jiang	1
+教育阶梯	jiao yu jie ti	1
+教育预算	jiao yu yu suan	1
+教训辅三合一方案	jiao xun fu san he yi fang an	1
+数字式订户线	shu zi shi ding hu xian	1
+数理学科	shu li xue ke	1
+整体学习法	zheng ti xue xi fa	1
+整句教学法	zheng ju jiao xue fa	1
+整笔补助款	zheng bi bu zhu kuan	1
+文书工作测验	wen shu gong zuo ce yan	1
+文化学科	wen hua xue ke	1
+文化教育学	wen hua jiao yu xue	1
+文教交流	wen jiao jiao liu	1
+文本主义	wen ben zhu yi	1
+文法课程	wen fa ke cheng	1
+文艺竞赛	wen yi jing sai	1
+文艺课程	wen yi ke cheng	1
+新人文主义	xin ren wen zhu yi	1
+新人本主义	xin ren ben zhu yi	1
+新公民大学	xin gong min da xue	1
+新教学校	xin jiao xue xiao	1
+新生周	xin sheng zhou	1
+新闻学教育	xin wen xue jiao yu	1
+方案课程	fang an ke cheng	1
+旅行学校	lv xing xue xiao	1
+无意义音节	wu yi yi yin jie	1
+无意像之思想	wu yi xiang zhi si xiang	1
+无限任期	wu xian ren qi	1
+日志法	ri zhi fa	1
+日课表	ri ke biao	1
+时事教学	shi shi jiao xue	1
+普通教学法	pu tong jiao xue fa	1
+普通教授学	pu tong jiao shou xue	1
+智力商数	zhi li shang shu	1
+智能障碍教育	zhi neng zhang ai jiao yu	1
+暑期修课	shu qi xiu ke	1
+暗示感受性	an shi gan shou xing	1
+暗示诘问	an shi jie wen	1
+未检定教师	wei jian ding jiao shi	1
+本土知识	ben tu zhi shi	1
+机制论	ji zhi lun	1
+机械教学	ji xie jiao xue	1
+机能心理学	ji neng xin li xue	1
+机遇学习	ji yu xue xi	1
+条件式升级	tiao jian shi sheng ji	1
+来台外籍生	lai tai wai ji sheng	1
+林业教育	lin ye jiao yu	1
+林间学校	lin jian xue xiao	1
+柔性教育	rou xing jiao yu	1
+查证进程	cha zheng jin cheng	1
+校内体育竞赛	xiao nei ti yu jing sai	1
+校务发展基金	xiao wu fa zhan ji jin	1
+校务报告	xiao wu bao gao	1
+校务评鉴	xiao wu ping jian	1
+校园内部信息互联网	xiao yuan nei bu xin xi hu lian wang	1
+校园环境设施	xiao yuan huan jing she shi	1
+校园设备	xiao yuan she bei	1
+校园设施整建	xiao yuan she shi zheng jian	1
+校外学习成就	xiao wai xue xi cheng jiu	1
+校舍管理主任	xiao she guan li zhu ren	1
+校舍调查	xiao she diao cha	1
+校长联席会议	xiao zhang lian xi hui yi	1
+校际体育竞赛	xiao ji ti yu jing sai	1
+校际合作交流	xiao ji he zuo jiao liu	1
+校际选课	xiao ji xuan ke	1
+案例分组法	an li fen zu fa	1
+案例历史研究法	an li li shi yan jiu fa	1
+楼地板面积	lou di ban mian ji	1
+模范学校	mo fan xue xiao	1
+模范课	mo fan ke	1
+次数表	ci shu biao	1
+次数面	ci shu mian	1
+欧洲艺术文凭	ou zhou yi shu wen ping	1
+歌咏团	ge yong tuan	1
+正反例证法	zheng fan li zheng fa	1
+正式学科	zheng shi xue ke	1
+正式文化	zheng shi wen hua	1
+正规学制时间	zheng gui xue zhi shi jian	1
+正误例证法	zheng wu li zheng fa	1
+残障学校	can zhang xue xiao	1
+残障教育	can zhang jiao yu	1
+殖民地教育	zhi min di jiao yu	1
+每生单位成本	mei sheng dan wei cheng ben	1
+毕业应修学分数	bi ye ying xiu xue fen shu	1
+毕业式	bi ye shi	1
+毕业生集会	bi ye sheng ji hui	1
+毕业要求标准	bi ye yao qiu biao zhun	1
+民主教育	min zhu jiao yu	1
+民族主义教育	min zu zhu yi jiao yu	1
+民族心理学	min zu xin li xue	1
+民族教育权	min zu jiao yu quan	1
+民本教育	min ben jiao yu	1
+民间中学	min jian zhong xue	1
+民间非营利文教团体	min jian fei ying li wen jiao tuan ti	1
+水产教育	shui chan jiao yu	1
+治疗体操	zhi liao ti cao	1
+泛爱主义	fan ai zhu yi	1
+泛爱主义教育	fan ai zhu yi jiao yu	1
+泛爱学校	fan ai xue xiao	1
+泰晤士教育周报	tai wu shi jiao yu zhou bao	1
+活动学校	huo dong xue xiao	1
+活动电影	huo dong dian ying	1
+测验编制	ce yan bian zhi	1
+测验题库	ce yan ti ku	1
+海事教育	hai shi jiao yu	1
+海军教育	hai jun jiao yu	1
+海外台北学校	hai wai tai bei xue xiao	1
+海外教育服务	hai wai jiao yu fu wu	1
+海外联合招生	hai wai lian he zhao sheng	1
+消极教育	xiao ji jiao yu	1
+消极训练	xiao ji xun lian	1
+消极适应	xiao ji shi ying	1
+消遣阅读	xiao qian yue du	1
+混合能力编班	hun he neng li bian ban	1
+清寒学生	qing han xue sheng	1
+渡假打工计划	du jia da gong ji hua	1
+溯因考察	su yin kao cha	1
+演示课	yan shi ke	1
+演说竞赛	yan shuo jing sai	1
+点字法	dian zi fa	1
+烹调学校	peng tiao xue xiao	1
+照片廊	zhao pian lang	1
+牙医学系	ya yi xue xi	1
+特定教育补助	te ding jiao yu bu zhu	1
+特殊幼稚园	te shu you zhi yuan	1
+特殊教学法	te shu jiao xue fa	1
+特殊教室	te shu jiao shi	1
+特殊教育咨询委员会	te shu jiao yu zi xun wei yuan hui	1
+特殊教育资源中心	te shu jiao yu zi yuan zhong xin	1
+现代外语	xian dai wai yu	1
+班级经营	ban ji jing ying	1
+理性教育	li xing jiao yu	1
+理性论	li xing lun	1
+理论教育学	li lun jiao yu xue	1
+甄选入学	zhen xuan ru xue	1
+生活伦理道德教育	sheng huo lun li dao de jiao yu	1
+生活课程	sheng huo ke cheng	1
+生活辅导	sheng huo fu dao	1
+生活重建计划	sheng huo chong jian ji hua	1
+生涯发展教育	sheng ya fa zhan jiao yu	1
+申论方式测验	shen lun fang shi ce yan	1
+男女混合教育	nan nv hun he jiao yu	1
+男姓训导主管	nan xing xun dao zhu guan	1
+男舍监	nan she jian	1
+留游学服务业	liu you xue fu wu ye	1
+留置惩罚	liu zhi cheng fa	1
+疗养学校	liao yang xue xiao	1
+病弱儿童	bing ruo er tong	1
+登记分发入学	deng ji fen fa ru xue	1
+百分量表	bai fen liang biao	1
+监狱学校	jian yu xue xiao	1
+监督生	jian du sheng	1
+盲人用凸体文本	mang ren yong tu ti wen ben	1
+盲聋哑教育	mang long ya jiao yu	1
+直接兴趣	zhi jie xing qu	1
+直接动作律	zhi jie dong zuo lv	1
+直接教学法	zhi jie jiao xue fa	1
+直接训练	zhi jie xun lian	1
+直观法	zhi guan fa	1
+相互教学制	xiang hu jiao xue zhi	1
+督促就学员	du cu jiu xue yuan	1
+督促就学委员会	du cu jiu xue wei yuan hui	1
+知识科目	zhi shi ke mu	1
+知识青年士兵	zhi shi qing nian shi bing	1
+矫正教育	jiao zheng jiao yu	1
+矫正院	jiao zheng yuan	1
+矿业教育	kuang ye jiao yu	1
+研究与田野调查	yan jiu yu tian ye diao cha	1
+研究学程	yan jiu xue cheng	1
+研究生学位考试	yan jiu sheng xue wei kao shi	1
+研究科目	yan jiu ke mu	1
+硕士班研究生	shuo shi ban yan jiu sheng	1
+社交本能	she jiao ben neng	1
+社会化教学	she hui hua jiao xue	1
+社会导引	she hui dao yin	1
+社会教育学	she hui jiao yu xue	1
+社会教育机构专业人员	she hui jiao yu ji gou zhuan ye ren yuan	1
+社会服务训练	she hui fu wu xun lian	1
+社会艺术教育	she hui yi shu jiao yu	1
+社会遗传	she hui yi chuan	1
+社教工作站	she jiao gong zuo zhan	1
+神学校	shen xue xiao	1
+神经原	shen jing yuan	1
+神经病理学	shen jing bing li xue	1
+神经键	shen jing jian	1
+福利助理	fu li zhu li	1
+离校年龄	li xiao nian ling	1
+秘书教育	mi shu jiao yu	1
+移民教育	yi min jiao yu	1
+立即经验	li ji jing yan	1
+竞争考试	jing zheng kao shi	1
+童军教育	tong jun jiao yu	1
+等第法	deng di fa	1
+等级分配	deng ji fen pei	1
+等级尺度	deng ji chi du	1
+等组法	deng zu fa	1
+简明教科书	jian ming jiao ke shu	1
+简述大意	jian shu da yi	1
+管制考核	guan zhi kao he	1
+类似律	lei si lv	1
+精神动员	jing shen dong yuan	1
+精神扰乱	jing shen rao luan	1
+系所总量	xi suo zong liang	1
+系统教育学	xi tong jiao yu xue	1
+紧张律	jin zhang lv	1
+纯粹科学	chun cui ke xue	1
+练习分配律	lian xi fen pei lv	1
+练习律	lian xi lv	1
+练习曲线	lian xi qu xian	1
+练习极限	lian xi ji xian	1
+组织再造	zu zhi zai zao	1
+组织图表	zu zhi tu biao	1
+终身任期	zhong shen ren qi	1
+终身学习网络教材	zhong shen xue xi wang luo jiao cai	1
+终身证书	zhong shen zheng shu	1
+经济合作暨开发组织	jing ji he zuo ji kai fa zu zhi	1
+经认可之大学	jing ren ke zhi da xue	1
+经认可之学校	jing ren ke zhi xue xiao	1
+经认可之学院	jing ren ke zhi xue yuan	1
+经认可之教师	jing ren ke zhi jiao shi	1
+经费奖助	jing fei jiang zhu	1
+经院主义	jing yuan zhu yi	1
+经院学者	jing yuan xue zhe	1
+经验教育学	jing yan jiao yu xue	1
+经验法	jing yan fa	1
+结构心理学	jie gou xin li xue	1
+统一入学考试	tong yi ru xue kao shi	1
+统整教学	tong zheng jiao xue	1
+统整课程	tong zheng ke cheng	1
+继续学校	ji xu xue xiao	1
+绩点制	ji dian zhi	1
+绩点量表	ji dian liang biao	1
+续学运动	xu xue yun dong	1
+网络环境整备	wang luo huan jing zheng bei	1
+美感判断	mei gan pan duan	1
+群众心理学	qun zhong xin li xue	1
+群聚本能	qun ju ben neng	1
+翻译专业人才	fan yi zhuan ye ren cai	1
+老人教育	lao ren jiao yu	1
+考招分离	kao zhao fen li	1
+考试与检核	kao shi yu jian he	1
+考试分发入学	kao shi fen fa ru xue	1
+耐力测验	nai li ce yan	1
+聋哑教育	long ya jiao yu	1
+职业测验	zhi ye ce yan	1
+职业科	zhi ye ke	1
+职业科目	zhi ye ke mu	1
+职业证照	zhi ye zheng zhao	1
+职业辅导员	zhi ye fu dao yuan	1
+职业陶冶	zhi ye tao ye	1
+职务等级表	zhi wu deng ji biao	1
+联合入学测验中心	lian he ru xue ce yan zhong xin	1
+联合入学考试中心	lian he ru xue kao shi zhong xin	1
+联想字	lian xiang zi	1
+联结反应	lian jie fan ying	1
+联结律	lian jie lv	1
+联结心理学	lian jie xin li xue	1
+育儿室	yu er shi	1
+育儿课程	yu er ke cheng	1
+育婴院	yu ying yuan	1
+能力分班	neng li fen ban	1
+能力指针	neng li zhi zhen	1
+自动遗忘	zi dong yi wang	1
+自发注意	zi fa zhu yi	1
+自学进修	zi xue jin xiu	1
+自愿性退学	zi yuan xing tui xue	1
+自我向导	zi wo xiang dao	1
+自我评鉴	zi wo ping jian	1
+自然与生活科技	zi ran yu sheng huo ke ji	1
+自然主义教育	zi ran zhu yi jiao yu	1
+自然发音法	zi ran fa yin fa	1
+自然科学通论	zi ran ke xue tong lun	1
+自然趋势	zi ran qu shi	1
+自行活动教学法	zi xing huo dong jiao xue fa	1
+色彩混合	se cai hun he	1
+苏格兰教育厅	su ge lan jiao yu ting	1
+苏格兰资格认证局	su ge lan zi ge ren zheng ju	1
+英国国家广播公司	ying guo guo jia guang bo gong si	1
+英国图书馆	ying guo tu shu guan	1
+英国教育研究学会	ying guo jiao yu yan jiu xue hui	1
+英国教育训练科技展览	ying guo jiao yu xun lian ke ji zhan lan	1
+荣誉制	rong yu zhi	1
+药学教育	yao xue jiao yu	1
+药物教育	yao wu jiao yu	1
+营养班	ying yang ban	1
+著作审查	zhu zuo shen cha	1
+蒙藏语甄试	meng zang yu zhen shi	1
+薪级表	xin ji biao	1
+虔敬主义	qian jing zhu yi	1
+融入式教学	rong ru shi jiao xue	1
+螺旋法	luo xuan fa	1
+行会学校	hang hui xue xiao	1
+行政业务电脑化	xing zheng ye wu dian nao hua	1
+补习课程	bu xi ke cheng	1
+补充读物	bu chong du wu	1
+补救教学	bu jiu jiao xue	1
+被动注意	bei dong zhu yi	1
+观念联合	guan nian lian he	1
+观念论	guan nian lun	1
+视阈测量	shi yu ce liang	1
+警察教育	jing cha jiao yu	1
+认可名册	ren ke ming ce	1
+认辅制度	ren fu zhi du	1
+训练学院	xun lian xue yuan	1
+训练迁移	xun lian qian yi	1
+训育学	xun yu xue	1
+训辅工作	xun fu gong zuo	1
+记分卡片	ji fen ka pian	1
+记分量表	ji fen liang biao	1
+记忆工作	ji yi gong zuo	1
+记忆画	ji yi hua	1
+讲演示范法	jiang yan shi fan fa	1
+论文式考试	lun wen shi kao shi	1
+论理次序	lun li ci xu	1
+设计教学法	she ji jiao xue fa	1
+设计问题法	she ji wen ti fa	1
+访问学者交换计划	fang wen xue zhe jiao huan ji hua	1
+访问教师	fang wen jiao shi	1
+证明法	zheng ming fa	1
+评定等第	ping ding deng di	1
+评鉴公告	ping jian gong gao	1
+评鉴刊物	ping jian kan wu	1
+评鉴成果	ping jian cheng guo	1
+评鉴标准	ping jian biao zhun	1
+诊断测验	zhen duan ce yan	1
+试探科目	shi tan ke mu	1
+试用年	shi yong nian	1
+试用教师	shi yong jiao shi	1
+试用证明	shi yong zheng ming	1
+诘问考试	jie wen kao shi	1
+语言矫正班	yu yan jiao zheng ban	1
+语言能力证明	yu yan neng li zheng ming	1
+诱导教育	you dao jiao yu	1
+说话教学	shuo hua jiao xue	1
+诵读学校	song du xue xiao	1
+读写算能力	du xie suan neng li	1
+课桌椅规格	ke zhuo yi gui ge	1
+课程分化	ke cheng fen hua	1
+课程建构	ke cheng jian gou	1
+课程统整	ke cheng tong zheng	1
+课程评鉴	ke cheng ping jian	1
+课辅学院	ke fu xue yuan	1
+课间自习	ke jian zi xi	1
+贸易教育	mao yi jiao yu	1
+资产调查	zi chan diao cha	1
+资格检定	zi ge jian ding	1
+资源式中途班	zi yuan shi zhong tu ban	1
+资赋优异	zi fu you yi	1
+超支钟点费	chao zhi zhong dian fei	1
+身体病弱	shen ti bing ruo	1
+身心障碍教育专业团队	shen xin zhang ai jiao yu zhuan ye tuan dui	1
+身高体重表	shen gao ti zhong biao	1
+转衔服务	zhuan xian fu wu	1
+辅助学校	fu zhu xue xiao	1
+辅助班级	fu zhu ban ji	1
+辅助课程	fu zhu ke cheng	1
+辅导学习法	fu dao xue xi fa	1
+辅导算术	fu dao suan shu	1
+辍学原因分析	chuo xue yuan yin fen xi	1
+辨色测验	bian se ce yan	1
+边疆教育	bian jiang jiao yu	1
+过度生长儿童	guo du sheng zhang er tong	1
+运动员风度	yun dong yuan feng du	1
+运动家精神	yun dong jia jing shen	1
+运行成效	yun xing cheng xiao	1
+近因律	jin yin lv	1
+进修学士班	jin xiu xue shi ban	1
+进化论派教育学	jin hua lun pai jiao yu xue	1
+进步主义教育	jin bu zhu yi jiao yu	1
+进步曲线	jin bu qu xian	1
+进步测验	jin bu ce yan	1
+远距教学	yuan ju jiao xue	1
+迟缓儿童	chi huan er tong	1
+迟钝学生	chi dun xue sheng	1
+追求学校卓越	zhui qiu xue xiao zhuo yue	1
+追踪视导	zhui zong shi dao	1
+追踪访视	zhui zong fang shi	1
+追踪评鉴	zhui zong ping jian	1
+选习科	xuan xi ke	1
+选修制	xuan xiu zhi	1
+选择组	xuan ze zu	1
+通俗讲演	tong su jiang yan	1
+通艺学科	tong yi xue ke	1
+速度测验	su du ce yan	1
+逻辑次序	luo ji ci xu	1
+逾龄儿童	yu ling er tong	1
+道尔顿计划	dao er dun ji hua	1
+道德教学	dao de jiao xue	1
+部分学习法	bu fen xue xi fa	1
+部分时制教育	bu fen shi zhi jiao yu	1
+部编本教科书	bu bian ben jiao ke shu	1
+配对测验	pei dui ce yan	1
+重述要旨	chong shu yao zhi	1
+量表簿	liang biao bu	1
+错误曲线	cuo wu qu xian	1
+问题征答	wen ti zheng da	1
+问题法	wen ti fa	1
+间代遗传	jian dai yi chuan	1
+间接兴趣	jian jie xing qu	1
+间接学习	jian jie xue xi	1
+间接教学法	jian jie jiao xue fa	1
+间接训练	jian jie xun lian	1
+阅读学校	yue du xue xiao	1
+防治准则	fang zhi zhun ze	1
+防灾教育白皮书	fang zai jiao yu bai pi shu	1
+附学习	fu xue xi	1
+陆军学校	lu jun xue xiao	1
+院际体育竞赛	yuan ji ti yu jing sai	1
+随堂小考	sui tang xiao kao	1
+随机学习	sui ji xue xi	1
+随机教学法	sui ji jiao xue fa	1
+随机教育	sui ji jiao yu	1
+随机组	sui ji zu	1
+难题箱	nan ti xiang	1
+集成型服务数字网络	ji cheng xing fu wu shu zi wang luo	1
+集成型计划	ji cheng xing ji hua	1
+集成实验方案	ji cheng shi yan fang an	1
+集成教学	ji cheng jiao xue	1
+露天学校	lu tian xue xiao	1
+露天教学班	lu tian jiao xue ban	1
+青少年辅导计划	qing shao nian fu dao ji hua	1
+非典型儿童	fei dian xing er tong	1
+非宗教教育	fei zong jiao jiao yu	1
+非教派学校	fei jiao pai xue xiao	1
+非有意的注意	fei you yi de zhu yi	1
+非正式教育	fei zheng shi jiao yu	1
+非正规学制时间	fei zheng gui xue zhi shi jian	1
+非正规教育	fei zheng gui jiao yu	1
+非语文测验	fei yu wen ce yan	1
+项目督导小组	xiang mu du dao xiao zu	1
+顿悟学习	dun wu xue xi	1
+预备教育	yu bei jiao yu	1
+预期注意	yu qi zhu yi	1
+频因律	pin yin lv	1
+额外指定作业	e wai zhi ding zuo ye	1
+餐饮督导人员	can yin du dao ren yuan	1
+首因律	shou yin lv	1
+验证进程	yan zheng jin cheng	1
+骑士教育	qi shi jiao yu	1
+高中职	gao zhong zhi	1
+高中职社区化	gao zhong zhi she qu hua	1
+高危险群学生	gao wei xian qun xue sheng	1
+高级教义问答学校	gao ji jiao yi wen da xue xiao	1
+黩武思想	du wu si xiang	1

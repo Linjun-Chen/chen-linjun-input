@@ -1,0 +1,89 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Editorial entries for everyday homophones. Use complete syllables so the
+# same entries work inside sentences and as stand-alone words.
+---
+name: suishen_collocations
+version: "2026-11-28"
+columns:
+  - text
+  - code
+  - weight
+...
+下午见	xia wu jian	18000
+午饭后见	wu fan hou jian	2500
+取一下	qu yi xia	28000
+去一下	qu yi xia	5400
+帮忙取	bang mang qu	3200
+先取	xian qu	1200
+取件码	qu jian ma	5700
+保存后	bao cun hou	5200
+保存再	bao cun zai	22000
+再发给	zai fa gei	24000
+再转发	zai zhuan fa	7400
+星期五下午	xing qi wu xia wu	12000
+取快递	qu kuai di	13000
+取一下快递	qu yi xia kuai di	12000
+保存再发给	bao cun zai fa gei	6000
+再发给同事	zai fa gei tong shi	16000
+重复校验	chong fu jiao yan	5500
+江州南站	jiang zhou nan zhan	2000
+把文件	ba wen jian	11000
+保存再发	bao cun zai fa	9000
+发给同事	fa gei tong shi	10000
+留言提示	liu yan ti shi	13500
+晚点再	wan dian zai	17000
+量子纠错	liang zi jiu cuo	6500
+上下文窗口	shang xia wen chuang kou	11000
+买点东西吧	mai dian dong xi ba	7000
+取一下包裹	qu yi xia bao guo	6500
+先去一下	xian qu yi xia	17000
+改下	gai xia	12000
+这个草稿	zhe ge cao gao	9000
+保存好	bao cun hao	22000
+压缩完	ya suo wan	13000
+压缩完成	ya suo wan cheng	12000
+回电话	hui dian hua	10000
+给我回电话	gei wo hui dian hua	8000
+确定后	que ding hou	16000
+再发送	zai fa song	14000
+困难的	kun nan de	11000
+文件校验	wen jian jiao yan	9500
+分区校验	fen qu jiao yan	5500
+数据校验	shu ju jiao yan	9500
+校验失败	jiao yan shi bai	7500
+
+# Technical terms with full transcriptions for standalone lookup and sentences.
+限流策略	xian liu ce lve	2600
+令牌桶	ling pai tong	1800
+滑动窗口限流	hua dong chuang kou xian liu	1100
+请求限速	qing qiu xian su	1600
+接口签名	jie kou qian ming	2200
+接口限流	jie kou xian liu	2800
+向量检索	xiang liang jian suo	3200
+语义检索	yu yi jian suo	2700
+混合检索	hun he jian suo	2200
+稀疏检索	xi shu jian suo	1800
+文档切片	wen dang qie pian	2000
+向量索引	xiang liang suo yin	2600
+向量召回	xiang liang zhao hui	2200
+查询改写	cha xun gai xie	1900
+检索重排	jian suo chong pai	2200
+内容重排	nei rong chong pai	1800
+索引预热	suo yin yu re	1800
+缓存击穿	huan cun ji chuan	2400
+
+# Preserve the sequential reading of zai in common action phrases.
+再连	zai lian	1800
+再试一次	zai shi yi ci	3100
+再试一遍	zai shi yi bian	2800
+再讨论	zai tao lun	1400
+再上线	zai shang xian	1700
+再测	zai ce	2200
+再测一轮	zai ce yi lun	2200
+确认再	que ren zai	1800
+再发布	zai fa bu	2400
+后再发	hou zai fa	3700
+后再发布	hou zai fa bu	5500
+存成	cun cheng	2300
+另存成	ling cun cheng	2200
+转成	zhuan cheng	2900

@@ -1,0 +1,1297 @@
+{
+  "context_only": [
+    "两个圆心"
+  ],
+  "context_rules": {
+    "contribution": "Suishen Input",
+    "groups": {
+      "algebra": [
+        [
+          "方程",
+          "两根",
+          "根的和",
+          "多项式",
+          "一次项",
+          "二次项",
+          "同类项",
+          "数列",
+          "等式"
+        ],
+        {
+          "代入原式": "dai ru yuan shi",
+          "最高次项": "zui gao ci xiang",
+          "求出系数": "qiu chu xi shu",
+          "通项公式": "tong xiang gong shi"
+        }
+      ],
+      "fractions": [
+        [
+          "分母",
+          "分子",
+          "分数",
+          "通分",
+          "约分",
+          "最简分数"
+        ],
+        {
+          "代入原式": "dai ru yuan shi",
+          "先约分": "xian yue fen",
+          "先通分": "xian tong fen",
+          "再通分": "zai tong fen",
+          "写成乘积": "xie cheng cheng ji",
+          "取负数": "qu fu shu",
+          "同除以": "tong chu yi"
+        }
+      ],
+      "geometry": [
+        [
+          "圆心距",
+          "两个圆的",
+          "两圆相",
+          "半径",
+          "切点",
+          "平分线",
+          "辅助线",
+          "公共点",
+          "公切线",
+          "公共切线",
+          "圆的交点"
+        ],
+        {
+          "两个圆心": "liang ge yuan xin",
+          "圆外切时": "yuan wai qie shi",
+          "圆相切时": "yuan xiang qie shi",
+          "角的平分线": "jiao de ping fen xian"
+        }
+      ],
+      "sets": [
+        [
+          "集合",
+          "区间",
+          "不等式",
+          "定义域",
+          "值域",
+          "解集"
+        ],
+        {
+          "全体实数": "quan ti shi shu",
+          "取交集": "qu jiao ji",
+          "取并集": "qu bing ji",
+          "求交集": "qiu jiao ji",
+          "求并集": "qiu bing ji"
+        }
+      ]
+    }
+  },
+  "contribution": "phrase selection, Pinyin and weights",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
+  "notice": "https://libremath.cn/license/",
+  "project": "LibreMath",
+  "selection": {
+    "apk": "a6b71c7508b5f48ed016d3b8d6a4c24c738165f332fbb06585ddbaef8b29acdd",
+    "extension": "a41566ea0f0ce20c9e0bcfcf9356c7661e0268a38d79cf6893fdda1d9370f274",
+    "fixture": "08872dfa446acde4400624e5e056d2826ca0ed72aa52e4b1fecf2ee1f3c00aba",
+    "reference": "61b3d7559dc8857a92db720a4fee3eb70fc4427d49cb67817168b50550c55483",
+    "reviewed_single": [
+      "两圆外切",
+      "互为充要条件",
+      "公共弦",
+      "切点之间",
+      "区间的并集",
+      "圆内切",
+      "圆外切",
+      "最高次幂",
+      "最高次项",
+      "求出系数",
+      "解集的交集"
+    ],
+    "selected": [
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "xiantongfen",
+          "xiaohe": "xmtsff"
+        },
+        "new": true,
+        "reading": "xian tong fen",
+        "urls": [
+          "https://libremath.cn/def/fen-shi-yunsuan",
+          "https://libremath.cn/def/fen-shu",
+          "https://libremath.cn/def/fen-shu-chu-fa-de-suan-li",
+          "https://libremath.cn/def/yi-fen-mu-fen-shu-jia-jian-fa",
+          "https://libremath.cn/formula/fen-shu-si-ze-yun-suan-fa-ze",
+          "https://libremath.cn/textbook/beijing-bashang-fen-shi",
+          "https://libremath.cn/textbook/lujiao-bashang-fen-shi-yu-fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/renjiao-wuxia-fen-shu-de-jia-fa-he-jian-fa",
+          "https://libremath.cn/textbook/xiangjiao-bashang-fen-shi",
+          "https://libremath.cn/textbook/zhejiao-qixia-fen-shi"
+        ],
+        "word": "先通分"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "xianyuefen",
+          "xiaohe": "xmytff"
+        },
+        "new": true,
+        "reading": "xian yue fen",
+        "urls": [
+          "https://libremath.cn/formula/fen-shu-si-ze-yun-suan-fa-ze",
+          "https://libremath.cn/textbook/beijing-bashang-fen-shi",
+          "https://libremath.cn/textbook/renjiao-liushang-fen-shu-cheng-fa"
+        ],
+        "word": "先约分"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "yuefenhou",
+          "xiaohe": "ytffhz"
+        },
+        "new": true,
+        "reading": "yue fen hou",
+        "urls": [
+          "https://libremath.cn/def/fen-shi",
+          "https://libremath.cn/textbook/beijing-bashang-fen-shi",
+          "https://libremath.cn/textbook/qingdao-bashang-fen-shi"
+        ],
+        "word": "约分后"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "yifenmufenshu",
+          "xiaohe": "yiffmuffuu"
+        },
+        "new": true,
+        "reading": "yi fen mu fen shu",
+        "urls": [
+          "https://libremath.cn/def/gong-yin-shu-yu-gong-bei-shu",
+          "https://libremath.cn/def/tong-fen",
+          "https://libremath.cn/def/yi-fen-mu-fen-shu-jia-jian-fa",
+          "https://libremath.cn/textbook/renjiao-wuxia-fen-shu-de-jia-fa-he-jian-fa",
+          "https://libremath.cn/textbook/renjiao-wuxia-fen-shu-de-yi-yi-he-xing-zhi"
+        ],
+        "word": "异分母分数"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "tongfenmufenshu",
+          "xiaohe": "tsffmuffuu"
+        },
+        "new": false,
+        "reading": "tong fen mu fen shu",
+        "urls": [
+          "https://libremath.cn/def/tong-fen",
+          "https://libremath.cn/def/tong-fen-mu-fen-shu-jia-jian-fa",
+          "https://libremath.cn/textbook/renjiao-sanshang-fen-shu-de-chu-bu-ren-shi",
+          "https://libremath.cn/textbook/renjiao-wuxia-fen-shu-de-jia-fa-he-jian-fa"
+        ],
+        "word": "同分母分数"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "gongfenmuwei",
+          "xiaohe": "gsffmuww"
+        },
+        "new": true,
+        "reading": "gong fen mu wei",
+        "urls": [
+          "https://libremath.cn/def/fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/beishida-baxia-fen-shi-yu-fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/huashida-baxia-fen-shi",
+          "https://libremath.cn/textbook/lujiao-bashang-fen-shi-yu-fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-qixia-fen-shi"
+        ],
+        "word": "公分母为"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "zuogongfenmu",
+          "xiaohe": "zogsffmu"
+        },
+        "new": true,
+        "reading": "zuo gong fen mu",
+        "urls": [
+          "https://libremath.cn/def/fen-shu-jia-jian-hun-he-yun-suan",
+          "https://libremath.cn/def/tong-fen"
+        ],
+        "word": "作公分母"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "qufuzhi",
+          "xiaohe": "qufuvi"
+        },
+        "new": true,
+        "reading": "qu fu zhi",
+        "urls": [
+          "https://libremath.cn/def/wei-si-yu-xiang-si",
+          "https://libremath.cn/textbook/zhejiao-baxia-yi-yuan-er-ci-fang-cheng"
+        ],
+        "word": "取负值"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "qufushu",
+          "xiaohe": "qufuuu"
+        },
+        "new": true,
+        "reading": "qu fu shu",
+        "urls": [
+          "https://libremath.cn/def/dai-shu-shi",
+          "https://libremath.cn/def/deng-bi-shu-lie"
+        ],
+        "word": "取负数"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "tongchuyi",
+          "xiaohe": "tsiuyi"
+        },
+        "new": true,
+        "reading": "tong chu yi",
+        "urls": [
+          "https://libremath.cn/def/bi-he-bi-li",
+          "https://libremath.cn/def/bu-deng-shi-ji-qi-xing-zhi",
+          "https://libremath.cn/def/fang-cheng-de-jie-yu-jie-fang-cheng",
+          "https://libremath.cn/def/fen-shi",
+          "https://libremath.cn/def/fen-shu",
+          "https://libremath.cn/def/tong-fen",
+          "https://libremath.cn/def/yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/problem/yuan-zhui-qu-xian-li-xin-lv-qiu-fa",
+          "https://libremath.cn/textbook/beijing-bashang-fen-shi",
+          "https://libremath.cn/textbook/beijing-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/beishida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/beishida-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/huashida-baxia-fen-shi",
+          "https://libremath.cn/textbook/jijiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/qingdao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/suke-baxia-fen-shi",
+          "https://libremath.cn/textbook/suke-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/xiangjiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/xiangjiao-qishang-yi-ci-fang-cheng-zu",
+          "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/zhejiao-baxia-yi-yuan-er-ci-fang-cheng"
+        ],
+        "word": "同除以"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "fenzihefenmu",
+          "xiaohe": "ffziheffmu"
+        },
+        "new": true,
+        "reading": "fen zi he fen mu",
+        "urls": [
+          "https://libremath.cn/def/yue-fen",
+          "https://libremath.cn/model/nian-ling-mo-xing",
+          "https://libremath.cn/textbook/renjiao-wuxia-fen-shu-de-yi-yi-he-xing-zhi"
+        ],
+        "word": "分子和分母"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "zuijianfenshu",
+          "xiaohe": "zvjmffuu"
+        },
+        "new": false,
+        "reading": "zui jian fen shu",
+        "urls": [
+          "https://libremath.cn/def/bai-fen-shu-de-hu-hua",
+          "https://libremath.cn/def/fen-shu-he-xiao-shu-de-hu-hua",
+          "https://libremath.cn/def/gong-yin-shu-yu-gong-bei-shu",
+          "https://libremath.cn/def/tong-fen-mu-fen-shu-jia-jian-fa",
+          "https://libremath.cn/def/xun-huan-xiao-shu",
+          "https://libremath.cn/def/yi-fen-mu-fen-shu-jia-jian-fa",
+          "https://libremath.cn/def/yue-fen",
+          "https://libremath.cn/textbook/beishida-liushang-fen-shu-chu-fa",
+          "https://libremath.cn/textbook/renjiao-liushang-fen-shu-cheng-fa"
+        ],
+        "word": "最简分数"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "yuequgongyinshi",
+          "xiaohe": "ytqugsybui"
+        },
+        "new": true,
+        "reading": "yue qu gong yin shi",
+        "urls": [
+          "https://libremath.cn/textbook/beishida-baxia-fen-shi-yu-fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/huashida-baxia-fen-shi",
+          "https://libremath.cn/textbook/jijiao-bashang-fen-shi-he-fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-qixia-fen-shi"
+        ],
+        "word": "约去公因式"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "fenzifenmutongshi",
+          "xiaohe": "ffziffmutsui"
+        },
+        "new": true,
+        "reading": "fen zi fen mu tong shi",
+        "urls": [
+          "https://libremath.cn/def/gong-yin-shu-yu-gong-bei-shu",
+          "https://libremath.cn/story/fen-shu-shi-zen-me-lai-de",
+          "https://libremath.cn/textbook/renjiao-wuxia-fen-shu-de-yi-yi-he-xing-zhi"
+        ],
+        "word": "分子分母同时"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "zuigaocixiang",
+          "xiaohe": "zvgccixl"
+        },
+        "new": true,
+        "reading": "zui gao ci xiang",
+        "urls": [
+          "https://libremath.cn/def/zheng-shi"
+        ],
+        "word": "最高次项"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "tongleixianghebing",
+          "xiaohe": "tslwxlhebk"
+        },
+        "new": false,
+        "reading": "tong lei xiang he bing",
+        "urls": [
+          "https://libremath.cn/def/zheng-shi-de-jia-jian",
+          "https://libremath.cn/def/zhengshi-chengfa",
+          "https://libremath.cn/textbook/lujiao-liushang-zheng-shi-ji-qi-jia-jian"
+        ],
+        "word": "同类项合并"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "hebingtongleixiang",
+          "xiaohe": "hebktslwxl"
+        },
+        "new": false,
+        "reading": "he bing tong lei xiang",
+        "urls": [
+          "https://libremath.cn/def/cheng-fa-yun-suan-ding-lv",
+          "https://libremath.cn/def/er-ci-gen-shi-de-yun-suan",
+          "https://libremath.cn/def/zheng-shi-de-jia-jian",
+          "https://libremath.cn/def/zhengshi-chengfa",
+          "https://libremath.cn/story/yi-yuan-er-ci-fang-cheng-de-you-lai",
+          "https://libremath.cn/textbook/beijing-bashang-shi-shu-he-er-ci-gen-shi",
+          "https://libremath.cn/textbook/beijing-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/beishida-qishang-zheng-shi-ji-qi-jia-jian",
+          "https://libremath.cn/textbook/beishida-qixia-zheng-shi-de-cheng-chu",
+          "https://libremath.cn/textbook/huashida-qishang-zheng-shi-ji-qi-jia-jian",
+          "https://libremath.cn/textbook/huashida-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/huashida-qixia-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/jijiao-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/jijiao-qishang-zheng-shi-de-jia-jian",
+          "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/jijiao-qixia-zheng-shi-de-cheng-fa",
+          "https://libremath.cn/textbook/lujiao-liushang-zheng-shi-ji-qi-jia-jian",
+          "https://libremath.cn/textbook/lujiao-liuxia-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/lujiao-liuxia-zheng-shi-de-cheng-chu",
+          "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/qingdao-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/qingdao-qishang-zheng-shi-de-jia-fa-yu-jian-fa",
+          "https://libremath.cn/textbook/qingdao-qixia-zheng-shi-de-cheng-fa-yu-chu-fa",
+          "https://libremath.cn/textbook/renjiao-qishang-zheng-shi-de-jia-jian",
+          "https://libremath.cn/textbook/suke-qishang-dai-shu-shi",
+          "https://libremath.cn/textbook/suke-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/suke-qixia-mi-de-yun-suan",
+          "https://libremath.cn/textbook/xiangjiao-qishang-dai-shu-shi",
+          "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/zhejiao-qishang-dai-shu-shi",
+          "https://libremath.cn/textbook/zhejiao-qishang-yi-yuan-yi-ci-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+        ],
+        "word": "合并同类项"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "zaidairu",
+          "xiaohe": "zdddru"
+        },
+        "new": true,
+        "reading": "zai dai ru",
+        "urls": [
+          "https://libremath.cn/def/han-shu-de-ying-yong",
+          "https://libremath.cn/formula/yuan-de-zhou-chang-yu-mian-ji-gong-shi",
+          "https://libremath.cn/problem/fen-duan-ji-fei-fang-an-mu-ti",
+          "https://libremath.cn/textbook/beishida-wushang-zong-fu-xi",
+          "https://libremath.cn/textbook/huashida-jiushang-er-ci-gen-shi",
+          "https://libremath.cn/textbook/huashida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+        ],
+        "word": "再代入"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "dairuyuanfangcheng",
+          "xiaohe": "ddruyrfhig"
+        },
+        "new": true,
+        "reading": "dai ru yuan fang cheng",
+        "urls": [
+          "https://libremath.cn/def/fang-cheng-de-jie-yu-jie-fang-cheng",
+          "https://libremath.cn/def/fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/huashida-qixia-yi-ci-fang-cheng-zu"
+        ],
+        "word": "代入原方程"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "genyuxishu",
+          "xiaohe": "gfyuxiuu"
+        },
+        "new": true,
+        "reading": "gen yu xi shu",
+        "urls": [
+          "https://libremath.cn/formula/qiu-gen-gong-shi",
+          "https://libremath.cn/model/yuan-zhui-qu-xian-she-bu-qiu-mo-xing",
+          "https://libremath.cn/story/wei-da-yu-dai-shu-fu-hao",
+          "https://libremath.cn/textbook/beijing-baxia-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/beishida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/huashida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/jijiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/qingdao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/renjiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/suke-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/xiangjiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-baxia-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/theorem/gen-de-pan-bie-shi",
+          "https://libremath.cn/theorem/wei-da-dingli"
+        ],
+        "word": "根与系数"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "gendehe",
+          "xiaohe": "gfdehe"
+        },
+        "new": true,
+        "reading": "gen de he",
+        "urls": [
+          "https://libremath.cn/story/wei-da-yu-dai-shu-fu-hao",
+          "https://libremath.cn/textbook/qingdao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/theorem/gen-de-pan-bie-shi"
+        ],
+        "word": "根的和"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "qiuchuxishu",
+          "xiaohe": "qqiuxiuu"
+        },
+        "new": true,
+        "reading": "qiu chu xi shu",
+        "urls": [
+          "https://libremath.cn/theorem/wei-da-dingli"
+        ],
+        "word": "求出系数"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "yicixiangxishu",
+          "xiaohe": "yicixlxiuu"
+        },
+        "new": false,
+        "reading": "yi ci xiang xi shu",
+        "urls": [
+          "https://libremath.cn/def/yuan-de-fang-cheng",
+          "https://libremath.cn/idea/pei-fang-fa",
+          "https://libremath.cn/textbook/beijing-baxia-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/beijing-qixia-yin-shi-fen-jie",
+          "https://libremath.cn/textbook/huashida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/suke-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/xiangjiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-baxia-yi-yuan-er-ci-fang-cheng"
+        ],
+        "word": "一次项系数"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "ercixiangxishu",
+          "xiaohe": "ercixlxiuu"
+        },
+        "new": false,
+        "reading": "er ci xiang xi shu",
+        "urls": [
+          "https://libremath.cn/def/er-ci-han-shu",
+          "https://libremath.cn/def/er-ci-han-shu-yu-li-run-zui-da-hua",
+          "https://libremath.cn/def/yi-yuan-er-ci-bu-deng-shi",
+          "https://libremath.cn/def/yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/idea/pei-fang-fa",
+          "https://libremath.cn/story/wei-da-yu-dai-shu-fu-hao",
+          "https://libremath.cn/textbook/beijing-baxia-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/beijing-jiushang-er-ci-han-shu-he-fan-bi-li-han-shu",
+          "https://libremath.cn/textbook/beishida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/huashida-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/huashida-jiuxia-er-ci-han-shu",
+          "https://libremath.cn/textbook/jijiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/qingdao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/qingdao-jiuxia-er-ci-han-shu",
+          "https://libremath.cn/textbook/renjiao-jiushang-er-ci-han-shu",
+          "https://libremath.cn/textbook/renjiao-xuanbi-yi-yuan-zhui-qu-xian-de-fang-cheng",
+          "https://libremath.cn/textbook/suke-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/suke-jiuxia-er-ci-han-shu",
+          "https://libremath.cn/textbook/xiangjiao-jiushang-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/textbook/zhejiao-baxia-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/theorem/gen-de-pan-bie-shi",
+          "https://libremath.cn/theorem/wei-da-dingli"
+        ],
+        "word": "二次项系数"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "xishuxiangtong",
+          "xiaohe": "xiuuxlts"
+        },
+        "new": true,
+        "reading": "xi shu xiang tong",
+        "urls": [
+          "https://libremath.cn/formula/dian-dao-zhi-xian-de-ju-li-gong-shi",
+          "https://libremath.cn/textbook/beijing-qixia-er-yuan-yi-ci-fang-cheng-zu",
+          "https://libremath.cn/textbook/huashida-qixia-yi-ci-fang-cheng-zu",
+          "https://libremath.cn/textbook/jijiao-qixia-er-yuan-yi-ci-fang-cheng-zu",
+          "https://libremath.cn/textbook/qingdao-qixia-er-yuan-yi-ci-fang-cheng-zu"
+        ],
+        "word": "系数相同"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "huweichongyaotiaojian",
+          "xiaohe": "huwwisyctnjm"
+        },
+        "new": true,
+        "reading": "hu wei chong yao tiao jian",
+        "urls": [
+          "https://libremath.cn/def/chong-yao-tiao-jian"
+        ],
+        "word": "互为充要条件"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "shulietongxiang",
+          "xiaohe": "uulptsxl"
+        },
+        "new": true,
+        "reading": "shu lie tong xiang",
+        "urls": [
+          "https://libremath.cn/formula/deng-bi-shu-lie-tong-xiang-yu-qian-n-xiang-he",
+          "https://libremath.cn/formula/deng-cha-shu-lie-tong-xiang-yu-qian-n-xiang-he"
+        ],
+        "word": "数列通项"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "fenduanhanshu",
+          "xiaohe": "ffdrhjuu"
+        },
+        "new": false,
+        "reading": "fen duan han shu",
+        "urls": [
+          "https://libremath.cn/application/fen-duan-ji-fei",
+          "https://libremath.cn/application/shou-ji-tao-can",
+          "https://libremath.cn/def/han-shu-de-ying-yong",
+          "https://libremath.cn/def/yi-ci-han-shu-de-ying-yong",
+          "https://libremath.cn/model/fen-duan-ji-fei-mo-xing"
+        ],
+        "word": "分段函数"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "qujiandebingji",
+          "xiaohe": "qujmdebkji"
+        },
+        "new": true,
+        "reading": "qu jian de bing ji",
+        "urls": [
+          "https://libremath.cn/def/dao-shu-yu-han-shu-de-dan-diao-xing"
+        ],
+        "word": "区间的并集"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "jiejiweikongji",
+          "xiaohe": "jpjiwwksji"
+        },
+        "new": true,
+        "reading": "jie ji wei kong ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu",
+          "https://libremath.cn/def/yi-yuan-yi-ci-bu-deng-shi"
+        ],
+        "word": "解集为空集"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "quantishishu",
+          "xiaohe": "qrtiuiuu"
+        },
+        "new": false,
+        "reading": "quan ti shi shu",
+        "urls": [
+          "https://libremath.cn/def/dao-shu-gao-zhong",
+          "https://libremath.cn/problem/qinghua-qiangji-x-y-zui-zhi",
+          "https://libremath.cn/textbook/beishida-jiushang-fan-bi-li-han-shu",
+          "https://libremath.cn/textbook/huashida-jiuxia-er-ci-han-shu",
+          "https://libremath.cn/textbook/jijiao-baxia-han-shu",
+          "https://libremath.cn/textbook/jijiao-jiushang-fan-bi-li-han-shu",
+          "https://libremath.cn/textbook/renjiao-bixiu-yi-yi-yuan-er-ci-han-shu-fang-cheng-he-bu-deng-shi",
+          "https://libremath.cn/textbook/renjiao-xuanbi-er-dao-shu-ji-qi-ying-yong"
+        ],
+        "word": "全体实数"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "jiejidejiaoji",
+          "xiaohe": "jpjidejnji"
+        },
+        "new": true,
+        "reading": "jie ji de jiao ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu"
+        ],
+        "word": "解集的交集"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "jiejidebingji",
+          "xiaohe": "jpjidebkji"
+        },
+        "new": true,
+        "reading": "jie ji de bing ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+        ],
+        "word": "解集的并集"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "lianggejihe",
+          "xiaohe": "llgejihe"
+        },
+        "new": true,
+        "reading": "liang ge ji he",
+        "urls": [
+          "https://libremath.cn/story/kang-tuo-yu-wu-qiong",
+          "https://libremath.cn/textbook/renjiao-bixiu-yi-ji-he-yu-chang-yong-luo-ji-yong-yu"
+        ],
+        "word": "两个集合"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "yuanxiangqie",
+          "xiaohe": "yrxlqp"
+        },
+        "new": true,
+        "reading": "yuan xiang qie",
+        "urls": [
+          "https://libremath.cn/def/zhi-xian-yu-yuan-de-wei-zhi-guan-xi",
+          "https://libremath.cn/idea/shu-xing-jie-he",
+          "https://libremath.cn/model/qie-xian-pan-ding-moxing",
+          "https://libremath.cn/textbook/jijiao-jiuxia-zhi-xian-yu-yuan-de-wei-zhi-guan-xi",
+          "https://libremath.cn/textbook/renjiao-jiushang-zhi-xian-yu-yuan",
+          "https://libremath.cn/theorem/xian-qie-jiao-ding-li"
+        ],
+        "word": "圆相切"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "yuanwaiqie",
+          "xiaohe": "yrwdqp"
+        },
+        "new": true,
+        "reading": "yuan wai qie",
+        "urls": [
+          "https://libremath.cn/theorem/yuan-yu-yuan-de-wei-zhi-guan-xi"
+        ],
+        "word": "圆外切"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "yuanneiqie",
+          "xiaohe": "yrnwqp"
+        },
+        "new": true,
+        "reading": "yuan nei qie",
+        "urls": [
+          "https://libremath.cn/theorem/yuan-yu-yuan-de-wei-zhi-guan-xi"
+        ],
+        "word": "圆内切"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "xiangqieshi",
+          "xiaohe": "xlqpui"
+        },
+        "new": true,
+        "reading": "xiang qie shi",
+        "urls": [
+          "https://libremath.cn/def/zhi-xian-yu-yuan-de-wei-zhi-guan-xi",
+          "https://libremath.cn/theorem/yuan-yu-yuan-de-wei-zhi-guan-xi"
+        ],
+        "word": "相切时"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "zhiyouyigegonggongdian",
+          "xiaohe": "viyzyigegsgsdm"
+        },
+        "new": true,
+        "reading": "zhi you yi ge gong gong dian",
+        "urls": [
+          "https://libremath.cn/def/er-ci-han-shu-yu-yi-yuan-er-ci-fang-cheng",
+          "https://libremath.cn/model/qie-xian-pan-ding-moxing",
+          "https://libremath.cn/textbook/qingdao-jiushang-yuan-de-zai-ren-shi",
+          "https://libremath.cn/theorem/qie-xian-pan-ding-yu-xing-zhi"
+        ],
+        "word": "只有一个公共点"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "zuojiaopingfenxian",
+          "xiaohe": "zojnpkffxm"
+        },
+        "new": false,
+        "reading": "zuo jiao ping fen xian",
+        "urls": [
+          "https://libremath.cn/def/chi-gui-zuo-tu",
+          "https://libremath.cn/model/bei-jiao-mo-xing",
+          "https://libremath.cn/theorem/jiao-ping-fen-xian",
+          "https://libremath.cn/theorem/jiao-ping-fen-xian-ding-li"
+        ],
+        "word": "作角平分线"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "jiaodepingfenxian",
+          "xiaohe": "jndepkffxm"
+        },
+        "new": true,
+        "reading": "jiao de ping fen xian",
+        "urls": [
+          "https://libremath.cn/def/san-jiao-xing-de-gao-zhong-xian-yu-jiao-ping-fen-xian",
+          "https://libremath.cn/model/shuang-jiao-pingfen",
+          "https://libremath.cn/textbook/jijiao-bashang-te-shu-san-jiao-xing",
+          "https://libremath.cn/textbook/jijiao-bashang-zhou-dui-chen-he-zhong-xin-dui-chen",
+          "https://libremath.cn/textbook/qingdao-bashang-quan-deng-san-jiao-xing",
+          "https://libremath.cn/textbook/qingdao-bashang-tu-xing-de-zhou-dui-chen",
+          "https://libremath.cn/textbook/renjiao-bashang-quan-deng-san-jiao-xing",
+          "https://libremath.cn/textbook/suke-bashang-san-jiao-xing",
+          "https://libremath.cn/textbook/xiangjiao-bashang-zhi-jiao-san-jiao-xing",
+          "https://libremath.cn/theorem/jiao-ping-fen-xian-ding-li"
+        ],
+        "word": "角的平分线"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "lianggeyuanxin",
+          "xiaohe": "llgeyrxb"
+        },
+        "new": true,
+        "reading": "liang ge yuan xin",
+        "urls": [
+          "https://libremath.cn/model/hua-ban-si-yuan",
+          "https://libremath.cn/theorem/yuan-xin-jiao-hu-xian"
+        ],
+        "word": "两个圆心"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "yuanxinlianxian",
+          "xiaohe": "yrxblmxm"
+        },
+        "new": true,
+        "reading": "yuan xin lian xian",
+        "urls": [
+          "https://libremath.cn/model/qie-xian-chang-ding-li-moxing",
+          "https://libremath.cn/textbook/renjiao-jiushang-zhi-xian-yu-yuan"
+        ],
+        "word": "圆心连线"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "zuoduibian",
+          "xiaohe": "zodvbm"
+        },
+        "new": true,
+        "reading": "zuo dui bian",
+        "urls": [
+          "https://libremath.cn/textbook/huashida-qixia-san-jiao-xing",
+          "https://libremath.cn/textbook/jijiao-qixia-san-jiao-xing",
+          "https://libremath.cn/textbook/suke-qixia-ding-yi-ming-ti-zheng-ming"
+        ],
+        "word": "作对边"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "yanchangxian",
+          "xiaohe": "yjihxm"
+        },
+        "new": false,
+        "reading": "yan chang xian",
+        "urls": [
+          "https://libremath.cn/def/leng-zhui-yu-leng-tai",
+          "https://libremath.cn/def/san-jiao-xing-de-gao-zhong-xian-yu-jiao-ping-fen-xian",
+          "https://libremath.cn/def/san-jiao-xing-de-mian-ji",
+          "https://libremath.cn/def/xian-duan-de-zhong-dian",
+          "https://libremath.cn/def/xiang-jiao-xian",
+          "https://libremath.cn/model/a-shi-yuan-moxing",
+          "https://libremath.cn/model/ban-jiao-moxing",
+          "https://libremath.cn/model/fan-a-moxing",
+          "https://libremath.cn/model/jie-chang-duan-duan-moxing",
+          "https://libremath.cn/model/mei-nie-lao-si",
+          "https://libremath.cn/textbook/beishida-qishang-ji-ben-ping-mian-tu-xing",
+          "https://libremath.cn/textbook/huashida-qishang-xiang-jiao-xian-he-ping-xing-xian",
+          "https://libremath.cn/textbook/jijiao-qishang-ji-he-tu-xing-de-chu-bu-ren-shi",
+          "https://libremath.cn/textbook/jijiao-qixia-xiang-jiao-xian-yu-ping-xing-xian",
+          "https://libremath.cn/textbook/lujiao-liuxia-xiang-jiao-xian-yu-ping-xing-xian",
+          "https://libremath.cn/textbook/qingdao-qixia-xiang-jiao-xian-yu-ping-xing-xian",
+          "https://libremath.cn/textbook/zhejiao-jiushang-xiang-si-san-jiao-xing",
+          "https://libremath.cn/textbook/zhejiao-qishang-tu-xing-de-chu-bu-zhi-shi",
+          "https://libremath.cn/textbook/zhejiao-qixia-xiang-jiao-xian-yu-ping-xing-xian",
+          "https://libremath.cn/theorem/chui-zhi-ping-fen-xian",
+          "https://libremath.cn/theorem/dui-ding-jiao-xiang-deng",
+          "https://libremath.cn/theorem/jiao-ping-fen-xian-ding-li",
+          "https://libremath.cn/theorem/zhou-dui-chen-de-xing-zhi"
+        ],
+        "word": "延长线"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "chuizhipingfenxian",
+          "xiaohe": "ivvipkffxm"
+        },
+        "new": false,
+        "reading": "chui zhi ping fen xian",
+        "urls": [
+          "https://libremath.cn/def/chi-gui-zuo-tu",
+          "https://libremath.cn/def/fan-zheng-fa",
+          "https://libremath.cn/def/xian-duan-de-zhong-dian",
+          "https://libremath.cn/model/wai-xin-mo-xing",
+          "https://libremath.cn/model/yin-yuan-moxing",
+          "https://libremath.cn/model/zui-da-zhang-jiao-moxing",
+          "https://libremath.cn/textbook/beishida-baxia-san-jiao-xing-de-zheng-ming",
+          "https://libremath.cn/textbook/beishida-qixia-tu-xing-de-zhou-dui-chen",
+          "https://libremath.cn/textbook/huashida-bashang-quan-deng-san-jiao-xing",
+          "https://libremath.cn/textbook/jijiao-bashang-zhou-dui-chen-he-zhong-xin-dui-chen",
+          "https://libremath.cn/textbook/jijiao-jiushang-yuan",
+          "https://libremath.cn/textbook/lujiao-qishang-san-jiao-xing",
+          "https://libremath.cn/textbook/lujiao-qixia-san-jiao-xing-de-zheng-ming-ji-qi-ying-yong",
+          "https://libremath.cn/textbook/qingdao-bashang-tu-xing-de-zhou-dui-chen",
+          "https://libremath.cn/textbook/qingdao-jiushang-yuan-de-zai-ren-shi",
+          "https://libremath.cn/textbook/renjiao-bashang-zhou-dui-chen",
+          "https://libremath.cn/textbook/suke-bashang-san-jiao-xing",
+          "https://libremath.cn/textbook/xiangjiao-bashang-san-jiao-xing",
+          "https://libremath.cn/textbook/zhejiao-bashang-san-jiao-xing-de-chu-bu-zhi-shi",
+          "https://libremath.cn/textbook/zhejiao-jiuxia-zhi-xian-yu-yuan-de-wei-zhi-guan-xi",
+          "https://libremath.cn/theorem/chui-zhi-ping-fen-xian",
+          "https://libremath.cn/theorem/que-ding-yuan-de-tiao-jian",
+          "https://libremath.cn/theorem/san-jiao-xing-nei-qie-yuan",
+          "https://libremath.cn/theorem/xuan-zhuan-de-xing-zhi",
+          "https://libremath.cn/theorem/zhou-dui-chen-de-xing-zhi"
+        ],
+        "word": "垂直平分线"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "qiedianzhijian",
+          "xiaohe": "qpdmvijm"
+        },
+        "new": true,
+        "reading": "qie dian zhi jian",
+        "urls": [
+          "https://libremath.cn/textbook/jijiao-jiuxia-zhi-xian-yu-yuan-de-wei-zhi-guan-xi"
+        ],
+        "word": "切点之间"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "gonggongxian",
+          "xiaohe": "gsgsxm"
+        },
+        "new": true,
+        "reading": "gong gong xian",
+        "urls": [
+          "https://libremath.cn/theorem/yuan-yu-yuan-de-wei-zhi-guan-xi"
+        ],
+        "word": "公共弦"
+      },
+      {
+        "group": "fraction",
+        "keys": {
+          "full": "xianyuefenzai",
+          "xiaohe": "xmytffzd"
+        },
+        "new": true,
+        "reading": "xian yue fen zai",
+        "urls": [
+          "https://libremath.cn/formula/fen-shu-si-ze-yun-suan-fa-ze",
+          "https://libremath.cn/textbook/beijing-bashang-fen-shi",
+          "https://libremath.cn/textbook/renjiao-liushang-fen-shu-cheng-fa"
+        ],
+        "word": "先约分再"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "qiubingji",
+          "xiaohe": "qqbkji"
+        },
+        "new": false,
+        "reading": "qiu bing ji",
+        "urls": [
+          "https://libremath.cn/def/ji-he",
+          "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+        ],
+        "word": "求并集"
+      },
+      {
+        "group": "set",
+        "keys": {
+          "full": "fangchengdejieji",
+          "xiaohe": "fhigdejpji"
+        },
+        "new": true,
+        "reading": "fang cheng de jie ji",
+        "urls": [
+          "https://libremath.cn/def/fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/qingdao-bashang-fen-shi"
+        ],
+        "word": "方程的解集"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "gexiangxishu",
+          "xiaohe": "gexlxiuu"
+        },
+        "new": true,
+        "reading": "ge xiang xi shu",
+        "urls": [
+          "https://libremath.cn/def/yin-shi-fen-jie",
+          "https://libremath.cn/textbook/jijiao-qixia-yin-shi-fen-jie",
+          "https://libremath.cn/textbook/lujiao-bashang-yin-shi-fen-jie",
+          "https://libremath.cn/textbook/qingdao-qixia-yin-shi-fen-jie",
+          "https://libremath.cn/textbook/suke-baxia-yin-shi-fen-jie",
+          "https://libremath.cn/textbook/xiangjiao-bashang-yin-shi-fen-jie",
+          "https://libremath.cn/textbook/zhejiao-qixia-yin-shi-fen-jie"
+        ],
+        "word": "各项系数"
+      },
+      {
+        "group": "algebra",
+        "keys": {
+          "full": "zuigaocimi",
+          "xiaohe": "zvgccimi"
+        },
+        "new": true,
+        "reading": "zui gao ci mi",
+        "urls": [
+          "https://libremath.cn/textbook/qingdao-bashang-fen-shi"
+        ],
+        "word": "最高次幂"
+      },
+      {
+        "group": "geometry",
+        "keys": {
+          "full": "liangyuanwaiqie",
+          "xiaohe": "llyrwdqp"
+        },
+        "new": true,
+        "reading": "liang yuan wai qie",
+        "urls": [
+          "https://libremath.cn/theorem/yuan-yu-yuan-de-wei-zhi-guan-xi"
+        ],
+        "word": "两圆外切"
+      }
+    ],
+    "skipped": [
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "通分以后"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "再通分"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "约分之后"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "约分得到"
+      },
+      {
+        "pages": 1,
+        "reason": "too few reviewed source pages",
+        "word": "约分化简"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "通分比较"
+      },
+      {
+        "pages": 1,
+        "reason": "too few reviewed source pages",
+        "word": "作分母"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "分母的取值"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "改写成乘积"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "分母因式分解"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "提出公因子"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "乘积分解"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "因子的乘积"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "分母互质"
+      },
+      {
+        "pages": 1,
+        "reason": "too few reviewed source pages",
+        "word": "最高次数"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "系数之和"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "比较系数"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "互为充分必要条件"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "通项公式为"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "数列的通项"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "求通项公式"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "写出通项公式"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "分段形式"
+      },
+      {
+        "pages": 22,
+        "reason": "existing collocation",
+        "word": "互为相反数"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "区间取并集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "区间取交集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "区间的交集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "集合的并集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "集合的交集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "取交集得到"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "所得交集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "没有交集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "解集为全体实数"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "为全体实数"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "实数解集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "有公共解"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "交集是空集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "相同的解集"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "两圆相切"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "相切的两个圆"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "外切时"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "圆心距等于"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "角平分线相交"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "同一条公切线"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "公切线条数"
+      },
+      {
+        "pages": 0,
+        "reason": "too few reviewed source pages",
+        "word": "公共切线"
+      }
+    ],
+    "source": "be016d2f4f806d7abd183922cf5c1b229b5dc29782052d610380ac0995e380f2"
+  },
+  "url": "https://libremath.cn/libremath.json",
+  "weight": 4800
+}

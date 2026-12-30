@@ -1,0 +1,202 @@
+{
+  "base_apk_sha256": "5eb7989bba5156bed6a924d606519b68ac4528b2c336284006ce5a6c39741b05",
+  "net_new_forms": 34,
+  "source_sha256": "0dc2d15fb4938e3d92009712dac1914b3072c82d40fd899d66cd8acb6bb3b8bf",
+  "sources": {
+    "GS": "https://space.zjgsu.edu.cn/mspace/searchDetailLocal/mb6dda2cc6000ba98a91124c0d2067a0e",
+    "SD": "https://ggwsyglxy.sdmpu.edu.cn/2024/0616/c1750a122213/page.htm",
+    "XM": "https://wise.xmu.edu.cn/info/3621/176171.htm",
+    "SN": "https://jjxy.suse.edu.cn/_upload/article/files/3e/61/5db19b2042a9b2ec19b2eaadb6dc/5f7aefa7-25dd-44c8-9450-618711e77ca7.pdf#page=64",
+    "UC": "https://jw.ucass.edu.cn/kcdg/zyk/yyjj/jiliangjingjixue.pdf#page=6",
+    "TH": "https://www.tup.tsinghua.edu.cn/bookscenter/bookpreface?id=08510002",
+    "TA": "https://www.tup.tsinghua.edu.cn/booksCenter/bookcatalog?id=04369001",
+    "EC": "https://aps.ecnu.edu.cn/cn/article/id/1e49f338-b367-4002-aaec-152db32daa00?viewType=HTML"
+  },
+  "curated": [
+    {
+      "word": "异方差",
+      "pinyin": "yi fang cha",
+      "source": "GS"
+    },
+    {
+      "word": "同方差",
+      "pinyin": "tong fang cha",
+      "source": "GS"
+    },
+    {
+      "word": "同方差假定",
+      "pinyin": "tong fang cha jia ding",
+      "source": "GS"
+    },
+    {
+      "word": "异方差检验",
+      "pinyin": "yi fang cha jian yan",
+      "source": "GS"
+    },
+    {
+      "word": "异方差性检验",
+      "pinyin": "yi fang cha xing jian yan",
+      "source": "SD"
+    },
+    {
+      "word": "残差的方差",
+      "pinyin": "can cha de fang cha",
+      "source": "GS"
+    },
+    {
+      "word": "多重可决系数",
+      "pinyin": "duo chong ke jue xi shu",
+      "source": "GS"
+    },
+    {
+      "word": "非自相关假定",
+      "pinyin": "fei zi xiang guan jia ding",
+      "source": "GS"
+    },
+    {
+      "word": "自相关系数估计",
+      "pinyin": "zi xiang guan xi shu gu ji",
+      "source": "GS"
+    },
+    {
+      "word": "回归系数显著性检验",
+      "pinyin": "hui gui xi shu xian zhu xing jian yan",
+      "source": "GS"
+    },
+    {
+      "word": "格兰杰因果性检验",
+      "pinyin": "ge lan jie yin guo xing jian yan",
+      "source": "GS"
+    },
+    {
+      "word": "赤池信息准则",
+      "pinyin": "chi chi xin xi zhun ze",
+      "source": "GS"
+    },
+    {
+      "word": "汉南奎因准则",
+      "pinyin": "han nan kui yin zhun ze",
+      "source": "GS"
+    },
+    {
+      "word": "单整性的检验",
+      "pinyin": "dan zheng xing de jian yan",
+      "source": "GS"
+    },
+    {
+      "word": "沃尔德统计量",
+      "pinyin": "wo er de tong ji liang",
+      "source": "GS"
+    },
+    {
+      "word": "条件同方差",
+      "pinyin": "tiao jian tong fang cha",
+      "source": "XM"
+    },
+    {
+      "word": "条件异方差",
+      "pinyin": "tiao jian yi fang cha",
+      "source": "XM"
+    },
+    {
+      "word": "条件异方差检验",
+      "pinyin": "tiao jian yi fang cha jian yan",
+      "source": "XM"
+    },
+    {
+      "word": "条件方差",
+      "pinyin": "tiao jian fang cha",
+      "source": "XM"
+    },
+    {
+      "word": "无条件方差",
+      "pinyin": "wu tiao jian fang cha",
+      "source": "XM"
+    },
+    {
+      "word": "条件均值模型",
+      "pinyin": "tiao jian jun zhi mo xing",
+      "source": "XM"
+    },
+    {
+      "word": "随机误差项",
+      "pinyin": "sui ji wu cha xiang",
+      "source": "SN"
+    },
+    {
+      "word": "帕克检验",
+      "pinyin": "pa ke jian yan",
+      "source": "UC"
+    },
+    {
+      "word": "戈里瑟检验",
+      "pinyin": "ge li se jian yan",
+      "source": "UC"
+    },
+    {
+      "word": "加权最小二乘估计",
+      "pinyin": "jia quan zui xiao er cheng gu ji",
+      "source": "SN"
+    },
+    {
+      "word": "广义自回归条件异方差模型",
+      "pinyin": "guang yi zi hui gui tiao jian yi fang cha mo xing",
+      "source": "TH"
+    },
+    {
+      "word": "条件异方差模型",
+      "pinyin": "tiao jian yi fang cha mo xing",
+      "source": "TH"
+    },
+    {
+      "word": "混频数据抽样",
+      "pinyin": "hun pin shu ju chou yang",
+      "source": "TH"
+    },
+    {
+      "word": "稳健最小二乘法",
+      "pinyin": "wen jian zui xiao er cheng fa",
+      "source": "TH"
+    },
+    {
+      "word": "有限信息极大似然估计",
+      "pinyin": "you xian xin xi ji da si ran gu ji",
+      "source": "TH"
+    },
+    {
+      "word": "协方差矩阵检验",
+      "pinyin": "xie fang cha ju zhen jian yan",
+      "source": "TA"
+    },
+    {
+      "word": "多元异方差",
+      "pinyin": "duo yuan yi fang cha",
+      "source": "EC"
+    },
+    {
+      "word": "线性随机效应模型",
+      "pinyin": "xian xing sui ji xiao ying mo xing",
+      "source": "EC"
+    },
+    {
+      "word": "方差齐性假设",
+      "pinyin": "fang cha qi xing jia she",
+      "source": "EC"
+    }
+  ],
+  "previously_present": [
+    "残差平方和",
+    "加权最小二乘法",
+    "自回归条件异方差模型",
+    "方差齐性检验"
+  ],
+  "rejected_by_reading_validator": [],
+  "author": "随身输入",
+  "tables": [
+    {
+      "name": "suishen_expansion_reference_econometrics",
+      "sha256": "9f010e342f233b1374f6d35421768524ffd8dc42bf192cb96041fb1a4bc26e0b",
+      "words": 34
+    }
+  ]
+}

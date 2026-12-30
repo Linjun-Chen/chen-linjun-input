@@ -1,0 +1,6 @@
+街巷拼音缩写 / Street-name abbreviations
+© OpenStreetMap contributors, ODbL 1.0. Geofabrik China extract. https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/asia/china/china-261212.osm.pbf
+https://opendatacommons.org/licenses/odbl/1-0/
+此批来自公开路名的拼音缩写数据采用 ODbL 1.0。去掉城市前缀，末字仅保留声母的第一个字母。排除多种写法、重码和已有提示。
+Derived street data under ODbL 1.0. Omit the city, retain the first letter of the final syllable and exclude collisions and occupied keys. No coordinates or device locations.

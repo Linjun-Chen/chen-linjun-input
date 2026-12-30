@@ -1,0 +1,2435 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-音樂名詞-音樂家 (https://data.gov.tw/dataset/15335, snapshot 2026-12-07).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_musicians
+version: "2026-12-07"
+sort: by_weight
+columns: [text, code, weight]
+...
+一柳慧	yi liu hui	1
+三善晃	san shan huang	1
+三宅榛名	san zhai zhen ming	1
+三木稔	san mu ren	1
+三枝成彰	san zhi cheng zhang	1
+三浦环	san pu huan	1
+下野龙也	xia ye long ye	1
+丘维卡	qiu wei ka	1
+中山晋平	zhong shan jin ping	1
+中村宽	zhong cun kuan	1
+中村摄	zhong cun she	1
+中野坚	zhong ye jian	1
+中野振一郎	zhong ye zhen yi lang	1
+丹克拉	dan ke la	1
+丹克斯	dan ke si	1
+丹尼普尔	dan ni pu er	1
+丹尼索夫	dan ni suo fu	1
+丹德洛	dan de luo	1
+丹悌切	dan ti qie	1
+丹格勒贝尔	dan ge le bei er	1
+丹路瑟	dan lu se	1
+久保义一	jiu bao yi yi	1
+乌加尔德	wu jia er de	1
+乌易撒尔	wu yi sa er	1
+乌苏莉克	wu su li ke	1
+乌萨切夫斯基	wu sa qie fu si ji	1
+乔伊丝	qiao yi si	1
+乔瑟夫斯	qiao se fu si	1
+乔瓦内利	qiao wa nei li	1
+井上道义	jing shang dao yi	1
+亚纳科内	ya na ke nei	1
+亨克曼斯	heng ke man si	1
+亨内曼	heng nei man	1
+亨内贝格	heng nei bei ge	1
+亨斯利	heng si li	1
+亨格维尔德	heng ge wei er de	1
+亨歇尔	heng xie er	1
+亨泽尔	heng ze er	1
+亨泽尔特	heng ze er te	1
+亨瑞克斯	heng rui ke si	1
+亨黛尔	heng dai er	1
+仓本高弘	cang ben gao hong	1
+伊士伍德	yi shi wu de	1
+伊姆丝	yi mu si	1
+伊托克	yi tuo ke	1
+伊撒意	yi sa yi	1
+伊斯代尔	yi si dai er	1
+伊斯托敏	yi si tuo min	1
+伊普特	yi pu te	1
+伊札克	yi zha ke	1
+伊杰普	yi jie pu	1
+伊林斯基	yi lin si ji	1
+伊格洛伊	yi ge luo yi	1
+伊沃京	yi wo jing	1
+伊瓦诺夫斯	yi wa nuo fu si	1
+伊祖阿尔	yi zu a er	1
+伊福部昭	yi fu bu zhao	1
+伊萨多尔	yi sa duo er	1
+伊贝尔	yi bei er	1
+伍尔德里吉	wu er de li ji	1
+伍尔斯坦	wu er si tan	1
+休贝特	xiu bei te	1
+休费尔德	xiu fei er de	1
+伦特根	lun te gen	1
+伯尔德	bo er de	1
+佐朵夫斯基	zuo duo fu si ji	1
+佐藤允彦	zuo teng yun yan	1
+佐藤忍	zuo teng ren	1
+佐藤敏直	zuo teng min zhi	1
+佐藤聪明	zuo teng cong ming	1
+何仲实	he zhong shi	1
+何兰德	he lan de	1
+何忍斯基	he ren si ji	1
+佘德斯特蓉	she de si te rong	1
+佘德曼	she de man	1
+佩佐特	pei zuo te	1
+佩加门特	pei jia men te	1
+佩奇斯凯	pei qi si kai	1
+佩撒尔	pei sa er	1
+佩普许	pei pu xu	1
+佩法尔	pei fa er	1
+佩洛斯	pei luo si	1
+佩特斯	pei te si	1
+佩珀孔恩	pei po kong en	1
+佩罗坦	pei luo tan	1
+佩辛格	pei xin ge	1
+佩金斯	pei jin si	1
+傅克斯欧娃	fu ke si ou wa	1
+傅勒梅特兰德	fu le mei te lan de	1
+傅尔内	fu er nei	1
+傅梅吉	fu mei ji	1
+傅莱汉	fu lai han	1
+傅雷尔	fu lei er	1
+克伊珀	ke yi po	1
+克伦姆	ke lun mu	1
+克利札诺夫斯基	ke li zha nuo fu si ji	1
+克利福特	ke li fu te	1
+克利里	ke li li	1
+克努森	ke nu sen	1
+克劳丝	ke lao si	1
+克劳丝莉	ke lao si li	1
+克劳斯利	ke lao si li	1
+克劳斯曼	ke lao si man	1
+克吕坦	ke lv tan	1
+克吕斯布尔克	ke lv si bu er ke	1
+克吕普菲尔	ke lv pu fei er	1
+克吕格	ke lv ge	1
+克奈弗	ke nai fu	1
+克奈泽	ke nai ze	1
+克尼佩	ke ni pei	1
+克拉斯纳	ke la si na	1
+克拉比颂	ke la bi song	1
+克拉芙丝基	ke la fu si ji	1
+克拉莫	ke la mo	1
+克拉萨	ke la sa	1
+克拉辰	ke la chen	1
+克朗莫	ke lang mo	1
+克林沃特	ke lin wo te	1
+克洛瑟	ke luo se	1
+克瑞斯威尔	ke rui si wei er	1
+克瓦皮尔	ke wa pi er	1
+克纳佩次布许	ke na pei ci bu xu	1
+克维奇	ke wei qi	1
+克罗切	ke luo qie	1
+克莉达	ke li da	1
+克莱普	ke lai pu	1
+克莱茵	ke lai yin	1
+克蕾丝潘	ke lei si pan	1
+克诺特	ke nuo te	1
+克里克布姆	ke li ke bu mu	1
+克里威利	ke li wei li	1
+克里杰尔	ke li jie er	1
+克里桑德	ke li sang de	1
+克隆姆霍尔茨	ke long mu huo er ci	1
+克隆莫	ke long mo	1
+克雷克	ke lei ke	1
+克雷内克	ke lei nei ke	1
+克雷威	ke lei wei	1
+克雷次基	ke lei ci ji	1
+克雷欧伯利	ke lei ou bo li	1
+克雷比尔	ke lei bi er	1
+克雷瑙	ke lei nao	1
+克雷瓦	ke lei wa	1
+克雷茨基	ke lei ci ji	1
+克雷诺夫斯基	ke lei nuo fu si ji	1
+克雷贝	ke lei bei	1
+克雷门次	ke lei men ci	1
+克雷门特	ke lei men te	1
+克鲁瑟尔	ke lu se er	1
+入野义朗	ru ye yi lang	1
+内乌曼	nei wu man	1
+内加尔德	nei jia er de	1
+内尔希伯尔	nei er xi bo er	1
+内尔索娃	nei er suo wa	1
+内德巴尔	nei de ba er	1
+内斯特伦科	nei si te lun ke	1
+内格利	nei ge li	1
+内瓦克	nei wa ke	1
+内田光子	nei tian guang zi	1
+内茹妲	nei ru da	1
+内诺夫	nei nuo fu	1
+内里亚	nei li ya	1
+冈野贞一	gang ye zhen yi	1
+冉德隆	ran de long	1
+凡根海姆	fan gen hai mu	1
+凯勒门	kai le men	1
+凯尔威	kai er wei	1
+凯尔泰斯	kai er tai si	1
+凯尔莱	kai er lai	1
+凯尔贝特	kai er bei te	1
+凯德曼	kai de man	1
+凯德维路瓦	kai de wei lu wa	1
+凯斯坦斯	kai si tan si	1
+凯斯特宁	kai si te ning	1
+凯斯肯	kai si ken	1
+凯特伯恩	kai te bo en	1
+凯特比	kai te bi	1
+凯特罗	kai te luo	1
+凯西利	kai xi li	1
+凯西瑞	kai xi rui	1
+凯里尔	kai li er	1
+凯鲁碧尼	kai lu bi ni	1
+切兰斯基	qie lan si ji	1
+切鲁悌	qie lu ti	1
+刘朗斯	liu lang si	1
+别宫贞雄	bie gong zhen xiong	1
+前田芳彰	qian tian fang zhang	1
+加亚瑞	jia ya rui	1
+加伊多	jia yi duo	1
+加内班	jia nei ban	1
+加利亚德	jia li ya de	1
+加利亚诺	jia li ya nuo	1
+加利耶拉	jia li ye la	1
+加古隆	jia gu long	1
+加尔代利	jia er dai li	1
+加尔代拉	jia er dai la	1
+加尔兰德	jia er lan de	1
+加尔多尼	jia er duo ni	1
+加尔旺	jia er wang	1
+加德丝基	jia de si ji	1
+加拉古利	jia la gu li	1
+加斯图耶	jia si tu ye	1
+加斯帕利尼	jia si pa li ni	1
+加杰尔	jia jie er	1
+加林多	jia lin duo	1
+加瑞森	jia rui sen	1
+加瓦策尼	jia wa ce ni	1
+加西亚曼西亚	jia xi ya man xi ya	1
+加西亚莫里悠	jia xi ya mo li you	1
+加谢尔	jia xie er	1
+加迪米	jia di mi	1
+加里洛维奇	jia li luo wei qi	1
+加里玻第	jia li bo di	1
+加鲁斯	jia lu si	1
+加鲁比	jia lu bi	1
+劳伦丝	lao lun si	1
+劳伦悌	lao lun ti	1
+劳利德森	lao li de sen	1
+劳塔瓦拉	lao ta wa la	1
+劳梭恩	lao suo en	1
+劳济尼	lao ji ni	1
+包姆加特纳	bao mu jia te na	1
+包尔德	bao er de	1
+包德温	bao de wen	1
+包路斯	bao lu si	1
+包迪斯达	bao di si da	1
+华尔费许	hua er fei xu	1
+华许本	hua xu ben	1
+华雷克	hua lei ke	1
+博斯朵夫	bo si duo fu	1
+卡内斯	ka nei si	1
+卡内洛	ka nei luo	1
+卡利希斯坦	ka li xi si tan	1
+卡利悠	ka li you	1
+卡利沃达	ka li wo da	1
+卡塔尔拉	ka ta er la	1
+卡尔威	ka er wei	1
+卡尔斯特纽斯	ka er si te niu si	1
+卡尔沃特	ka er wo te	1
+卡尔科夫	ka er ke fu	1
+卡尔隆	ka er long	1
+卡尼利亚	ka ni li ya	1
+卡尼诺	ka ni nuo	1
+卡拉丝	ka la si	1
+卡拉切	ka la qie	1
+卡拉毕斯	ka la bi si	1
+卡拉沛天	ka la pei tian	1
+卡拉玛诺夫	ka la ma nuo fu	1
+卡拉瓦希里斯	ka la wa xi li si	1
+卡拉耶夫	ka la ye fu	1
+卡拉达悠	ka la da you	1
+卡斯特洛	ka si te luo	1
+卡斯特纳	ka si te na	1
+卡普利科努斯	ka pu li ke nu si	1
+卡普拉洛娃	ka pu la luo wa	1
+卡普济	ka pu ji	1
+卡普莱	ka pu lai	1
+卡罗西欧	ka luo xi ou	1
+卡萨多	ka sa duo	1
+卡萨沃拉	ka sa wo la	1
+卡迪尤	ka di you	1
+卡里西密	ka li xi mi	1
+卢克森	lu ke sen	1
+卢厄琳	lu e lin	1
+卢塔姆	lu ta mu	1
+卢布拉	lu bu la	1
+卢托斯瓦夫斯基	lu tuo si wa fu si ji	1
+卢普斯	lu pu si	1
+卢梭洛	lu suo luo	1
+卢耶尔	lu ye er	1
+卢萨格	lu sa ge	1
+卢萨迪	lu sa di	1
+卢西尔	lu xi er	1
+卢里耶	lu li ye	1
+厄斯特维希	e si te wei xi	1
+原田幸一郎	yuan tian xing yi lang	1
+古利迪	gu li di	1
+古德尼安	gu de ni an	1
+古思利	gu si li	1
+古斯塔弗森	gu si ta fu sen	1
+古特贺	gu te he	1
+古萨科夫斯基	gu sa ke fu si ji	1
+古鲁士梅纳	gu lu shi mei na	1
+史丹德福特	shi dan de fu te	1
+史丹福特	shi dan fu te	1
+史坦夫利	shi tan fu li	1
+史坦威	shi tan wei	1
+史坦贝格	shi tan bei ge	1
+史塔德伦	shi ta de lun	1
+史塔瑞	shi ta rui	1
+史塔黛	shi ta dai	1
+史徒肯施密特	shi tu ken shi mi te	1
+史托澈	shi tuo che	1
+史托科夫斯基	shi tuo ke fu si ji	1
+史托蔻玛尔	shi tuo kou ma er	1
+史托霍夫斯基	shi tuo huo fu si ji	1
+史旺宏	shi wang hong	1
+史温森	shi wen sen	1
+史特澈	shi te che	1
+史特瑞登	shi te rui deng	1
+史特莱希	shi te lai xi	1
+史特雷瑟	shi te lei se	1
+史瓦洛夫斯基	shi wa luo fu si ji	1
+史登哈玛	shi deng ha ma	1
+史维林克	shi wei lin ke	1
+吉利尔斯	ji li er si	1
+吉姆佩尔	ji mu pei er	1
+吉布拉	ji bu la	1
+吉普拉	ji pu la	1
+吉松隆	ji song long	1
+吉欧曼	ji ou man	1
+吉迪德雷	ji di de lei	1
+吕兰德特	lv lan de te	1
+吕希洪	lv xi hong	1
+吴尔姆	wu er mu	1
+哈丝姬尔	ha si ji er	1
+哈伊耶夫	ha yi ye fu	1
+哈伯比尔	ha bo bi er	1
+哈克洛	ha ke luo	1
+哈农库特	ha nong ku te	1
+哈凯特	ha kai te	1
+哈利斯	ha li si	1
+哈勒夫	ha le fu	1
+哈吉贝祐夫	ha ji bei you fu	1
+哈奎纽斯	ha kui niu si	1
+哈察图量	ha cha tu liang	1
+哈尔姆	ha er mu	1
+哈尔特	ha er te	1
+哈尚尼	ha shang ni	1
+哈悌希	ha ti xi	1
+哈斯替德	ha si ti de	1
+哈斯洛	ha si luo	1
+哈朗特	ha lang te	1
+哈杰西耶夫	ha jie xi ye fu	1
+哈格曼	ha ge man	1
+哈格雷维斯	ha ge lei wei si	1
+哈比森	ha bi sen	1
+哈沃森	ha wo sen	1
+哈济斯	ha ji si	1
+哈特克	ha te ke	1
+哈特维森	ha te wei sen	1
+哈特雷	ha te lei	1
+哈玛悌	ha ma ti	1
+哈瑞尔	ha rui er	1
+哈维斯	ha wei si	1
+哈肯贝尔格	ha ken bei er ge	1
+哈萨诺娃	ha sa nuo wa	1
+哈里托诺夫	ha li tuo nuo fu	1
+哥利霍夫	ge li huo fu	1
+哥塔尔斯	ge ta er si	1
+哥尔德	ge er de	1
+哥尔次	ge er ci	1
+哥希曼	ge xi man	1
+哥德史密斯	ge de shi mi si	1
+哥德斯东	ge de si dong	1
+哥德金德	ge de jin de	1
+哥托瓦兹	ge tuo wa zi	1
+哥梅斯	ge mei si	1
+哥特夏克	ge te xia ke	1
+哥特曼	ge te man	1
+哥特科芙斯基	ge te ke fu si ji	1
+哥谢克	ge xie ke	1
+哥贝尔斯	ge bei er si	1
+哥赖特里	ge lai te li	1
+哥雷茨基	ge lei ci ji	1
+团伊玖磨	tuan yi jiu mo	1
+图克森	tu ke sen	1
+圆光寺雅彦	yuan guang si ya yan	1
+圣哲曼	sheng zhe man	1
+圣桑斯	sheng sang si	1
+坎切利	kan qie li	1
+坎杰米	kan jie mi	1
+埃玛纽耶尔	ai ma niu ye er	1
+培尔特	pei er te	1
+基尔皮能	ji er pi neng	1
+塔切维克	ta qie wei ke	1
+塔利亚布埃	ta li ya bu ai	1
+塔利亚维尼	ta li ya wei ni	1
+塔利希	ta li xi	1
+塔威拉	ta wei la	1
+塔尔贝尔格	ta er bei er ge	1
+塔巴赫尼克	ta ba he ni ke	1
+塔布拉	ta bu la	1
+塔布洛	ta bu luo	1
+塔悌尼	ta ti ni	1
+塔斯康	ta si kang	1
+塔特慕丝霍娃	ta te mu si huo wa	1
+塔玛科夫	ta ma ke fu	1
+塔玛纽	ta ma niu	1
+塔维尔纳	ta wei er na	1
+夏伊德曼	xia yi de man	1
+夏伊恩	xia yi en	1
+夏伊特	xia yi te	1
+夏培若	xia pei ruo	1
+夏尔克	xia er ke	1
+夏布里耶	xia bu li ye	1
+夏弗拉特	xia fu la te	1
+夏普利	xia pu li	1
+夏格林	xia ge lin	1
+夏波林	xia bo lin	1
+夏瑞尔	xia rui er	1
+夏米娜德	xia mi na de	1
+夏芙尔	xia fu er	1
+夏里亚平	xia li ya ping	1
+夏里诺	xia li nuo	1
+夏马雷雅	xia ma lei ya	1
+外山雄三	wai shan xiong san	1
+多华德	duo hua de	1
+多尔弗	duo er fu	1
+多布丝	duo bu si	1
+多布洛沃斯基	duo bu luo wo si ji	1
+多布罗文	duo bu luo wen	1
+多德拉	duo de la	1
+多斯桑多斯	duo si sang duo si	1
+多曹儿	duo cao er	1
+多梅尼柯尼	duo mei ni ke ni	1
+多洛巴	duo luo ba	1
+多纳托	duo na tuo	1
+多萨伊	duo sa yi	1
+多赫悌	duo he ti	1
+大卫朵夫	da wei duo fu	1
+大卫朵夫斯基	da wei duo fu si ji	1
+大友直人	da you zhi ren	1
+大木正夫	da mu zheng fu	1
+大江光	da jiang guang	1
+奇特尔	qi te er	1
+奈德林格	nai de lin ge	1
+奎尔特	kui er te	1
+奥丝楚	ao si chu	1
+奥古斯突丝	ao gu si tu si	1
+奥库早诺夫	ao ku zao nuo fu	1
+奥斯利	ao si li	1
+奥曼第	ao man di	1
+奥格尔	ao ge er	1
+奥泰尔	ao tai er	1
+奥雷费切	ao lei fei qie	1
+姚梅利	yao mei li	1
+姚瑟菲	yao se fei	1
+姜尼尼	jiang ni ni	1
+威劳赫	wei lao he	1
+威哥德	wei ge de	1
+威夏特	wei xia te	1
+威尔彻	wei er che	1
+威尔比	wei er bi	1
+威尔纳	wei er na	1
+威尔考克斯	wei er kao ke si	1
+威廉密	wei lian mi	1
+威德曼	wei de man	1
+威拉尔特	wei la er te	1
+威斯涅夫斯基	wei si nie fu si ji	1
+威斯莫	wei si mo	1
+威梅尔斯	wei mei er si	1
+威特科夫斯基	wei te ke fu si ji	1
+威科密斯基	wei ke mi si ji	1
+威莉琪	wei li qi	1
+威雷斯	wei lei si	1
+威雷第	wei lei di	1
+威鲁斯佐夫斯基	wei lu si zuo fu si ji	1
+孔姆斯	kong mu si	1
+孔德拉辛	kong de la xin	1
+孔拉迪	kong la di	1
+孔斯坦特	kong si tan te	1
+孔札克	kong zha ke	1
+孔科内	kong ke nei	1
+孔维奇尼	kong wei qi ni	1
+孟德莉	meng de li	1
+孟辛格	meng xin ge	1
+季先科	ji xian ke	1
+安尼瓦斯	an ni wa si	1
+安德列	an de lie	1
+安替尔	an ti er	1
+安杜内斯	an du nei si	1
+安杰利斯	an jie li si	1
+安格勒	an ge le	1
+安格布列希特	an ge bu lie xi te	1
+安瑟美	an se mei	1
+安索格	an suo ge	1
+安谢尔	an xie er	1
+安赛尔	an sai er	1
+安赫特	an he te	1
+安部圭子	an bu gui zi	1
+安部幸明	an bu xing ming	1
+宋塔格	song ta ge	1
+宋能毕克	song neng bi ke	1
+宾克德	bin ke de	1
+宾吉克利	bin ji ke li	1
+密尔内斯	mi er nei si	1
+密尔斯坦	mi er si tan	1
+密尔梅斯塔特	mi er mei si ta te	1
+密尔纳	mi er na	1
+密特奈	mi te nai	1
+寇克斯	kou ke si	1
+寇尔茨	kou er ci	1
+寇悌丝	kou ti si	1
+富恩亚纳	fu en ya na	1
+富鲁梅利	fu lu mei li	1
+小仓朗	xiao cang lang	1
+小山清茂	xiao shan qing mao	1
+小菅优	xiao jian you	1
+尚博尼耶尔	shang bo ni ye er	1
+尤曼斯	you man si	1
+尤贝特	you bei te	1
+尹伊桑	yin yi sang	1
+尼可劳	ni ke lao	1
+尼可拉	ni ke la	1
+尼可莱	ni ke lai	1
+尼基许	ni ji xu	1
+尼威尔	ni wei er	1
+尼德梅耶	ni de mei ye	1
+尼德贝尔格	ni de bei er ge	1
+尼斯泰特	ni si tai te	1
+尼斯特伦	ni si te lun	1
+尼果劳	ni guo lao	1
+尼科列	ni ke lie	1
+尼科德	ni ke de	1
+尼蔻尔丝	ni kou er si	1
+居斯麦耶	ju si mai ye	1
+山下洋辅	shan xia yang fu	1
+岩城宏之	yan cheng hong zhi	1
+崔哈恩	cui ha en	1
+崔普尼斯	cui pu ni si	1
+崔维尔斯	cui wei er si	1
+崔迪西	cui di xi	1
+川本统修	chuan ben tong xiu	1
+左伊盖尔	zuo yi gai er	1
+左利安	zuo li an	1
+左尔希	zuo er xi	1
+巫斯廷	wu si ting	1
+巴丝桃	ba si tao	1
+巴伦波因	ba lun bo yin	1
+巴伯特	ba bo te	1
+巴克威尔	ba ke wei er	1
+巴克萨	ba ke sa	1
+巴克豪斯	ba ke hao si	1
+巴利夫	ba li fu	1
+巴基耶	ba ji ye	1
+巴多斯	ba duo si	1
+巴定思	ba ding si	1
+巴尔列达	ba er lie da	1
+巴尔基	ba er ji	1
+巴尔托雷第	ba er tuo lei di	1
+巴尔桑悌	ba er sang ti	1
+巴尔梅	ba er mei	1
+巴尔瓦瑟	ba er wa se	1
+巴尔索娃	ba er suo wa	1
+巴尔莫里斯	ba er mo li si	1
+巴尔萨姆	ba er sa mu	1
+巴尔迪瑟拉	ba er di se la	1
+巴巴斯特尔	ba ba si te er	1
+巴布鲁斯	ba bu lu si	1
+巴德威尔	ba de wei er	1
+巴悌斯特	ba ti si te	1
+巴拉凯	ba la kai	1
+巴拉悌	ba la ti	1
+巴拉达	ba la da	1
+巴替希尔	ba ti xi er	1
+巴格耶斯基	ba ge ye si ji	1
+巴特力	ba te li	1
+巴特勒蒙	ba te le meng	1
+巴特罕	ba te han	1
+巴特莉特	ba te li te	1
+巴瑞内	ba rui nei	1
+巴瑞利	ba rui li	1
+巴瑞尔	ba rui er	1
+巴科芬	ba ke fen	1
+巴纳贝	ba na bei	1
+巴考尔	ba kao er	1
+巴耶尔	ba ye er	1
+巴莲多丝	ba lian duo si	1
+巴萨尼	ba sa ni	1
+巴许列	ba xu lie	1
+巴采维琪	ba cai wei qi	1
+布亚斯基	bu ya si ji	1
+布伦塔	bu lun ta	1
+布伦比	bu lun bi	1
+布克斯泰乌德	bu ke si tai wu de	1
+布兰丝康	bu lan si kang	1
+布兰宁	bu lan ning	1
+布兰尼根	bu lan ni gen	1
+布兰德兰	bu lan de lan	1
+布兰比拉	bu lan bi la	1
+布兰泽尔	bu lan ze er	1
+布列兹	bu lie zi	1
+布列维尔	bu lie wei er	1
+布利姆	bu li mu	1
+布利次斯坦	bu li ci si tan	1
+布劳恩菲斯	bu lao en fei si	1
+布劳芙特	bu lao fu te	1
+布却瓦	bu que wa	1
+布吉农	bu ji nong	1
+布吕尔	bu lv er	1
+布吕恩	bu lv en	1
+布吕根	bu lv gen	1
+布吕诺	bu lv nuo	1
+布多斯	bu duo si	1
+布尔德尔	bu er de er	1
+布尔梅斯特	bu er mei si te	1
+布库雷希列夫	bu ku lei xi lie fu	1
+布律梅尔	bu lv mei er	1
+布拉多尼	bu la duo ni	1
+布拉汉	bu la han	1
+布拉维	bu la wei	1
+布拉胡特	bu la hu te	1
+布拉赫尔	bu la he er	1
+布斯多	bu si duo	1
+布朗利	bu lang li	1
+布梭尼	bu suo ni	1
+布洛依克尔	bu luo yi ke er	1
+布洛克斯	bu luo ke si	1
+布洛吉希	bu luo ji xi	1
+布洛撒	bu luo sa	1
+布洛曼	bu luo man	1
+布洛瓜	bu luo gua	1
+布瑞丝劳	bu rui si lao	1
+布瑞克西	bu rui ke xi	1
+布瑞克诺克	bu rui ke nuo ke	1
+布瑞内	bu rui nei	1
+布瑞基丝	bu rui ji si	1
+布瑞基瓦特	bu rui ji wa te	1
+布瑞安	bu rui an	1
+布瑞斯尼克	bu rui si ni ke	1
+布瑞森	bu rui sen	1
+布略德	bu lve de	1
+布科夫	bu ke fu	1
+布科夫泽	bu ke fu ze	1
+布索第	bu suo di	1
+布罗克威	bu luo ke wei	1
+布罗威尔	bu luo wei er	1
+布罗德克	bu luo de ke	1
+布莱亚斯	bu lai ya si	1
+布莱克涵	bu lai ke han	1
+布莱克福特	bu lai ke fu te	1
+布莱克萧	bu lai ke xiao	1
+布莱宁	bu lai ning	1
+布莱希	bu lai xi	1
+布莱洛夫斯基	bu lai luo fu si ji	1
+布莱葛洛夫	bu lai ge luo fu	1
+布蕾根	bu lei gen	1
+布里利奥特	bu li li ao te	1
+布里安	bu li an	1
+布里默	bu li mo	1
+布金斯	bu jin si	1
+布隆撒特	bu long sa te	1
+布隆达尔	bu long da er	1
+布隆默德森	bu long mo de sen	1
+布雷希尔	bu lei xi er	1
+布雷得福特	bu lei de fu te	1
+布雷梅	bu lei mei	1
+布雷玛	bu lei ma	1
+布雷萧	bu lei xiao	1
+布鲁内第	bu lu nei di	1
+布鲁因斯	bu lu yin si	1
+布鲁恩斯	bu lu en si	1
+布鲁文丝婷	bu lu wen si ting	1
+布鲁斯坎悌尼	bu lu si kan ti ni	1
+布鲁斯塔德	bu lu si ta de	1
+布鲁西洛夫斯基	bu lu xi luo fu si ji	1
+布鲁贝克	bu lu bei ke	1
+布鲁门塔勒	bu lu men ta le	1
+布鲁门菲德	bu lu men fei de	1
+希亚哥贝	xi ya ge bei	1
+希内斯贝雷斯	xi nei si bei lei si	1
+希华德	xi hua de	1
+希姆梅尔	xi mu mei er	1
+希拉迪	xi la di	1
+希斯贝尔格	xi si bei er ge	1
+希昂内欧	xi ang nei ou	1
+希普金斯	xi pu jin si	1
+希纳斯特拉	xi na si te la	1
+帕丝塔	pa si ta	1
+帕内拉伊	pa nei la yi	1
+帕利基安	pa li ji an	1
+帕匹尼	pa pi ni	1
+帕卡尼尼	pa ka ni ni	1
+帕埃尔	pa ai er	1
+帕多维奇	pa duo wei qi	1
+帕尔姆	pa er mu	1
+帕尔托斯	pa er tuo si	1
+帕尔玛	pa er ma	1
+帕尔第尼	pa er di ni	1
+帕尼撒	pa ni sa	1
+帕希钦科	pa xi qin ke	1
+帕帕夫	pa pa fu	1
+帕帕犹安努	pa pa you an nu	1
+帕德瑞夫斯基	pa de rui fu si ji	1
+帕德路	pa de lu	1
+帕拉蒂丝	pa la di si	1
+帕拉迪耶斯	pa la di ye si	1
+帕斯奎尼	pa si kui ni	1
+帕札克	pa zha ke	1
+帕洛第	pa luo di	1
+帕洛迪	pa luo di	1
+帕瓦洛第	pa wa luo di	1
+帕碧儿	pa bi er	1
+帕科夫斯基	pa ke fu si ji	1
+帕纳泰罗	pa na tai luo	1
+帕诺夫	pa nuo fu	1
+帕赫曼	pa he man	1
+帕雷拉	pa lei la	1
+帕雷斯科	pa lei si ke	1
+席克勒	xi ke le	1
+席夫凌	xi fu ling	1
+席威利	xi wei li	1
+席威尔斯坦	xi wei er si tan	1
+席威斯特洛夫	xi wei si te luo fu	1
+席尔丝	xi er si	1
+席尔利	xi er li	1
+席尔可	xi er ke	1
+席尔宾	xi er bin	1
+席尔德	xi er de	1
+席尔特	xi er te	1
+席尔默	xi er mo	1
+席尼加利亚	xi ni jia li ya	1
+席尼沙罗	xi ni sha luo	1
+席弗林	xi fu lin	1
+席德洛夫斯基	xi de luo fu si ji	1
+席拉斯	xi la si	1
+席斯克	xi si ke	1
+席朵夫	xi duo fu	1
+席林斯	xi lin si	1
+席林格	xi lin ge	1
+席格悌	xi ge ti	1
+席沃瑞	xi wo rui	1
+席洛悌	xi luo ti	1
+席珀斯	xi po si	1
+席登霍斯特梅耶	xi deng huo si te mei ye	1
+席维斯特利	xi wei si te li	1
+席萨斯克	xi sa si ke	1
+平义久	ping yi jiu	1
+平克罕	ping ke han	1
+平吉毅州	ping ji yi zhou	1
+平尾贵四男	ping wei gui si nan	1
+平素悌	ping su ti	1
+库伦康普夫	ku lun kang pu fu	1
+库伦蒂	ku lun di	1
+库佐尼	ku zuo ni	1
+库塔格	ku ta ge	1
+库奇斯	ku qi si	1
+库奇诺塔	ku qi nuo ta	1
+库拉克	ku la ke	1
+库普菲曼	ku pu fei man	1
+库比克	ku bi ke	1
+库瓦吉耶	ku wa ji ye	1
+库莉基	ku li ji	1
+库赛尔	ku sai er	1
+庞吉耶利	pang ji ye li	1
+庞瑟尔	pang se er	1
+康代尔	kang dai er	1
+康帕纽利	kang pa niu li	1
+康弗斯	kang fu si	1
+康戈尔德	kang ge er de	1
+康斯坦丁尼德斯	kang si tan ding ni de si	1
+康普拉	kang pu la	1
+康普斯	kang pu si	1
+康普马尼	kang pu ma ni	1
+康朋伍	kang peng wu	1
+康朵夫	kang duo fu	1
+康波利	kang bo li	1
+康泰利	kang tai li	1
+康特卢布	kang te lu bu	1
+康皮翁	kang pi weng	1
+康碧尼	kang bi ni	1
+康纳毕希	kang na bi xi	1
+弗克曼	fu ke man	1
+弗列塔	fu lie ta	1
+弗列恰	fu lie qia	1
+弗利却	fu li que	1
+弗利可	fu li ke	1
+弗利德曼	fu li de man	1
+弗利德海姆	fu li de hai mu	1
+弗利斯	fu li si	1
+弗利斯金	fu li si jin	1
+弗吕贝克德布果斯	fu lv bei ke de bu guo si	1
+弗如姆	fu ru mu	1
+弗容斯基	fu rong si ji	1
+弗尔斯特	fu er si te	1
+弗尔莫连	fu er mo lian	1
+弗巴赫	fu ba he	1
+弗德瓦利	fu de wa li	1
+弗拉格斯塔	fu la ge si ta	1
+弗拉迪格洛夫	fu la di ge luo fu	1
+弗拉黑克	fu la hei ke	1
+弗朗克林	fu lang ke lin	1
+弗朗凯第	fu lang kai di	1
+弗朗切斯基尼	fu lang qie si ji ni	1
+弗朗可	fu lang ke	1
+弗朗科	fu lang ke	1
+弗朗科姆	fu lang ke mu	1
+弗朗科尔	fu lang ke er	1
+弗朗肯斯坦	fu lang ken si tan	1
+弗朗谢	fu lang xie	1
+弗格利希	fu ge li xi	1
+弗格勒	fu ge le	1
+弗格尔斯	fu ge er si	1
+弗格特	fu ge te	1
+弗洛依德	fu luo yi de	1
+弗洛妥	fu luo tuo	1
+弗洛徒伊斯	fu luo tu yi si	1
+弗洛茵特	fu luo yin te	1
+弗瑞尔斯	fu rui er si	1
+弗瑞德利克斯	fu rui de li ke si	1
+弗瑞德曼	fu rui de man	1
+弗瑞泽	fu rui ze	1
+弗瑞翠	fu rui cui	1
+弗罗贝格尔	fu luo bei ge er	1
+弗莱伊	fu lai yi	1
+弗莱茵斯贝尔格	fu lai yin si bei er ge	1
+弗莱雪	fu lai xue	1
+弗蕾妮	fu lei ni	1
+弗赛斯	fu sai si	1
+弗里德里希二世	fu li de li xi er shi	1
+弗里恩德	fu li en de	1
+弗里摩尔	fu li mo er	1
+弗隆索瓦	fu long suo wa	1
+弗雷姆丝塔德	fu lei mu si ta de	1
+弗雷斯基	fu lei si ji	1
+弗雷斯科巴第	fu lei si ke ba di	1
+弗雷明贝尔德	fu lei ming bei er de	1
+弗雷肯波尔	fu lei ken bo er	1
+弗雷莫	fu lei mo	1
+弗雷许	fu lei xu	1
+弗雷达斯	fu lei da si	1
+当诺何	dang nuo he	1
+当诺梵	dang nuo fan	1
+彭基纳	peng ji na	1
+彭德瑞兹基	peng de rui zi ji	1
+彭特兰	peng te lan	1
+彭纳里欧	peng na li ou	1
+彻尔尼	che er ni	1
+彻尔诺豪斯基	che er nuo hao si ji	1
+彻斯诺科夫	che si nuo ke fu	1
+德丝蒙德	de si meng de	1
+德克勒	de ke le	1
+德利哥	de li ge	1
+德利希纳	de li xi na	1
+德卡尼	de ka ni	1
+德尔加迪悠	de er jia di you	1
+德尔希安	de er xi an	1
+德尔拉	de er la	1
+德尔登	de er deng	1
+德尔马	de er ma	1
+德慕斯	de mu si	1
+德拉加塔基斯	de la jia ta ji si	1
+德拉律	de la lv	1
+德拉德雅斯	de la de ya si	1
+德拉惹	de la re	1
+德拉朗德	de la lang de	1
+德拉果内第	de la guo nei di	1
+德拉格尔	de la ge er	1
+德拉玛特	de la ma te	1
+德斯播西多	de si bo xi duo	1
+德斯马瑞	de si ma rui	1
+德曼加	de man jia	1
+德朗惹	de lang re	1
+德朗果许	de lang guo xu	1
+德朗诺伊	de lang nuo yi	1
+德梅秀	de mei xiu	1
+德梵库	de fan ku	1
+德沃札克	de wo zha ke	1
+德菲士	de fei shi	1
+德赖斯代尔	de lai si dai er	1
+德雍格	de yong ge	1
+德雷夏克	de lei xia ke	1
+德雷希克	de lei xi ke	1
+德鲁克曼	de lu ke man	1
+德鲁埃	de lu ai	1
+德黑达	de hei da	1
+怀德尔	huai de er	1
+怀森布格	huai sen bu ge	1
+怀森贝格	huai sen bei ge	1
+怀特后恩	huai te hou en	1
+怀特希尔	huai te xi er	1
+怀特洛克	huai te luo ke	1
+恩杰尔	en jie er	1
+恩格伦德	en ge lun de	1
+恩格费尔德	en ge fei er de	1
+恩特蒙	en te meng	1
+恩纳蒙	en na meng	1
+恩西纳	en xi na	1
+恰普洛夫斯基	qia pu luo fu si ji	1
+恰维士	qia wei shi	1
+成田为三	cheng tian wei san	1
+戴丝婷	dai si ting	1
+戴夫维斯	dai fu wei si	1
+戴姆斯特	dai mu si te	1
+戴斯图协	dai si tu xie	1
+戴索密耶	dai suo mi ye	1
+戴维安	dai wei an	1
+戴耶费尔	dai ye fei er	1
+戴莫塔	dai mo ta	1
+戴萨特	dai sa te	1
+戴里厄斯	dai li e si	1
+户岛美喜夫	hu dao mei xi fu	1
+托勒夫森	tuo le fu sen	1
+托吉许	tuo ji xu	1
+托尔克	tuo er ke	1
+托尔米斯	tuo er mi si	1
+托斯悌	tuo si ti	1
+托梅欧尼	tuo mei ou ni	1
+托比雅斯	tuo bi ya si	1
+托特里耶	tuo te li ye	1
+托玛希	tuo ma xi	1
+托玛西尼	tuo ma xi ni	1
+托玛谢克	tuo ma xie ke	1
+托瑞里	tuo rui li	1
+拉亨曼	la heng man	1
+拉伊曼	la yi man	1
+拉伊特	la yi te	1
+拉伊马可斯	la yi ma ke si	1
+拉依塔	la yi ta	1
+拉克辛	la ke xin	1
+拉华列	la hua lie	1
+拉姿洛	la zi luo	1
+拉尔弗	la er fu	1
+拉布拉凯	la bu la kai	1
+拉布洛卡	la bu luo ka	1
+拉帕拉	la pa la	1
+拉库尔	la ku er	1
+拉德米罗	la de mi luo	1
+拉撒雷诺	la sa lei nuo	1
+拉札利	la zha li	1
+拉札罗夫	la zha luo fu	1
+拉比诺夫	la bi nuo fu	1
+拉法弗	la fa fu	1
+拉特尔	la te er	1
+拉特豪斯	la te hao si	1
+拉珀迪	la po di	1
+拉瓦内罗	la wa nei luo	1
+拉甫瑞基	la fu rui ji	1
+拉田巴赫	la tian ba he	1
+拉萝佳	la luo jia	1
+拉萨达	la sa da	1
+拉蒙德	la meng de	1
+拉蒙恬内	la meng tian nei	1
+拉贝吉	la bei ji	1
+拉赛尔尼亚	la sai er ni ya	1
+拉赫特	la he te	1
+拉赫纳	la he na	1
+拉隆德	la long de	1
+拉雷多	la lei duo	1
+拉霍尔吉	la huo er ji	1
+拜耶尔	bai ye er	1
+措塔吉斯	cuo ta ji si	1
+摩尔恰诺	mo er qia nuo	1
+撒吉克	sa ji ke	1
+文贝格	wen bei ge	1
+斋藤明子	zhai teng ming zi	1
+斋藤秀雄	zhai teng xiu xiong	1
+斯义桂	si yi gui	1
+斯俊汉	si jun han	1
+斯俊费尔德	si jun fei er de	1
+斯克尔索普	si ke er suo pu	1
+斯克罗瓦切夫斯基	si ke luo wa qie fu si ji	1
+斯创克	si chuang ke	1
+斯利文斯基	si li wen si ji	1
+斯包定	si bao ding	1
+斯匹克斯	si pi ke si	1
+斯匹司	si pi si	1
+斯匹林	si pi lin	1
+斯匹瓦科夫斯基	si pi wa ke fu si ji	1
+斯匹萨克	si pi sa ke	1
+斯华桃特	si hua tao te	1
+斯坎代罗	si kan dai luo	1
+斯坦贝格	si tan bei ge	1
+斯培曼	si pei man	1
+斯基帕	si ji pa	1
+斯塔必列	si ta bi lie	1
+斯塔洛卡多姆斯基	si ta luo ka duo mu si ji	1
+斯塔海姆	si ta hai mu	1
+斯塔科夫斯基	si ta ke fu si ji	1
+斯威恩	si wei en	1
+斯威特拉诺夫	si wei te la nuo fu	1
+斯孔特利诺	si kong te li nuo	1
+斯密丝	si mi si	1
+斯帕纽雷第	si pa niu lei di	1
+斯徒伦佩尔	si tu lun pei er	1
+斯徒伦克	si tu lun ke	1
+斯悌尔	si ti er	1
+斯悌戈尔	si ti ge er	1
+斯托尔曼	si tuo er man	1
+斯托沃	si tuo wo	1
+斯托洛	si tuo luo	1
+斯托温	si tuo wen	1
+斯拉特金	si la te jin	1
+斯拉维奇	si la wei qi	1
+斯提法诺	si ti fa nuo	1
+斯普拉格	si pu la ge	1
+斯朋悌尼	si peng ti ni	1
+斯朋迪亚利安	si peng di ya li an	1
+斯柯朵	si ke duo	1
+斯柯第	si ke di	1
+斯梅塔纳	si mei ta na	1
+斯梅特林	si mei te lin	1
+斯泰奈特	si tai nai te	1
+斯泰德曼	si tai de man	1
+斯泰法尼	si tai fa ni	1
+斯泰纳	si tai na	1
+斯洛波	si luo bo	1
+斯特利特曼	si te li te man	1
+斯特恩斯	si te en si	1
+斯特拉塔丝	si te la ta si	1
+斯特拉德拉	si te la de la	1
+斯特拉特基尔	si te la te ji er	1
+斯特拉第瓦利	si te la di wa li	1
+斯特拉罕	si te la han	1
+斯特普托	si te pu tuo	1
+斯特朗斯基	si te lang si ji	1
+斯特玲	si te ling	1
+斯特罗济	si te luo ji	1
+斯甘巴悌	si gan ba ti	1
+斯维利朵夫	si wei li duo fu	1
+斯莫伦斯	si mo lun si	1
+斯莫利	si mo li	1
+斯莫曼	si mo man	1
+斯蒂尼雅尼	si di ni ya ni	1
+斯雷札克	si lei zha ke	1
+斯马雷利亚	si ma lei li ya	1
+新实德英	xin shi de ying	1
+施内沃伊特	shi nei wo yi te	1
+施内贝尔	shi nei bei er	1
+施勒辛格	shi le xin ge	1
+施奈德汉	shi nai de han	1
+施密德尔	shi mi de er	1
+施尼德	shi ni de	1
+施尼特克	shi ni te ke	1
+施德儒普	shi de ru pu	1
+施拉迪克	shi la di ke	1
+施文克	shi wen ke	1
+施梅尔哲	shi mei er zhe	1
+施梅德斯	shi mei de si	1
+施温德尔	shi wen de er	1
+施瓦兹科芙	shi wa zi ke fu	1
+施略德	shi lve de	1
+施莱尔	shi lai er	1
+施雷克	shi lei ke	1
+施雷克尔	shi lei ke er	1
+施鲁斯努斯	shi lu si nu si	1
+早坂文雄	zao ban wen xiong	1
+早川正昭	zao chuan zheng zhao	1
+昆斯特	kun si te	1
+明库斯	ming ku si	1
+明格文	ming ge wen	1
+易拉克	yi la ke	1
+易罗维克	yi luo wei ke	1
+普兰奎特	pu lan kui te	1
+普兰泰	pu lan tai	1
+普兰颂	pu lan song	1
+普列文	pu lie wen	1
+普劳特	pu lao te	1
+普拉德尔	pu la de er	1
+普拉泰拉	pu la tai la	1
+普拉第	pu la di	1
+普林洛斯	pu lin luo si	1
+普莱第	pu lai di	1
+普里乍得	pu li zha de	1
+普里斯特曼	pu li si te man	1
+普雷格	pu lei ge	1
+普雷瑟	pu lei se	1
+普雷维塔利	pu lei wei ta li	1
+普雷耶尔	pu lei ye er	1
+曼尼诺	man ni nuo	1
+曼迪切夫斯基	man di qie fu si ji	1
+替尔克	ti er ke	1
+朗帕尔	lang pa er	1
+朝比奈隆	zhao bi nai long	1
+木村俊光	mu cun jun guang	1
+木村淳	mu cun chun	1
+本海姆	ben hai mu	1
+本间雅夫	ben jian ya fu	1
+札拉斯	zha la si	1
+札玛斯提尔	zha ma si ti er	1
+札瓦利许	zha wa li xu	1
+札赫尔	zha he er	1
+札赫斯	zha he si	1
+札赫泽	zha he ze	1
+札马尼	zha ma ni	1
+朱利尼	zhu li ni	1
+朱利欧尼斯	zhu li ou ni si	1
+朵谢德	duo xie de	1
+李万芳	li wan fang	1
+李亚尔德	li ya er de	1
+李亚托辛斯基	li ya tuo xin si ji	1
+李亚斯	li ya si	1
+李亚普诺夫	li ya pu nuo fu	1
+李夫林	li fu lin	1
+李尔本	li er ben	1
+李尔汉莫	li er han mo	1
+李希纳	li xi na	1
+李帕悌	li pa ti	1
+李德尔	li de er	1
+李德布许	li de bu xu	1
+李德霍姆	li de huo mu	1
+李托夫	li tuo fu	1
+李文斯	li wen si	1
+李普哈根	li pu ha gen	1
+李普金	li pu jin	1
+李本森	li ben sen	1
+李根札	li gen zha	1
+李格尔	li ge er	1
+李沃夫	li wo fu	1
+李瓦德	li wa de	1
+李科第	li ke di	1
+李维亚贝拉	li wei ya bei la	1
+李维耶	li wei ye	1
+李耶悌	li ye ti	1
+李耶斯果	li ye si guo	1
+李肯巴赫尔	li ken ba he er	1
+李赛特	li sai te	1
+李迪克	li di ke	1
+杜内密尔	du nei mi er	1
+杜凯斯基	du kai si ji	1
+杜利纳	du li na	1
+杜尔基	du er ji	1
+杜尔斯	du er si	1
+杜尔斯基	du er si ji	1
+杜尔特	du er te	1
+杜尼耶	du ni ye	1
+杜希金	du xi jin	1
+杜朗特	du lang te	1
+杜本斯基	du ben si ji	1
+杜欧米能	du ou mi neng	1
+杜特夫	du te fu	1
+杜瑞克	du rui ke	1
+杜瑞尔	du rui er	1
+杜纳耶夫斯基	du na ye fu si ji	1
+杜诺夫斯基	du nuo fu si ji	1
+杜赛克	du sai ke	1
+杜飞德	du fei de	1
+杨纳可尼	yang na ke ni	1
+杨颂斯	yang song si	1
+杭多席金	hang duo xi jin	1
+杭特尔	hang te er	1
+杰姆罗特	jie mu luo te	1
+杰尔曼	jie er man	1
+杰尔特	jie er te	1
+杰尔马尼	jie er ma ni	1
+杰普森	jie pu sen	1
+杰欧弗雷	jie ou fu lei	1
+杰瓦尔特	jie wa er te	1
+杰瓦希欧	jie wa xi ou	1
+杰瓦索尼	jie wa suo ni	1
+杰米尼亚尼	jie mi ni ya ni	1
+杰苏阿尔多	jie su a er duo	1
+杰莱特	jie lai te	1
+杰达尔吉	jie da er ji	1
+松下功	song xia gong	1
+松下真一	song xia zhen yi	1
+松平赖则	song ping lai ze	1
+松村祯三	song cun zhen san	1
+林保特	lin bao te	1
+林布雷德	lin bu lei de	1
+林帕妮	lin pa ni	1
+林德利	lin de li	1
+林德帕因特纳	lin de pa yin te na	1
+柯伊茨	ke yi ci	1
+柯伊里斯	ke yi li si	1
+柯侯泰克	ke hou tai ke	1
+柯克能	ke ke neng	1
+柯努斯	ke nu si	1
+柯厄洛	ke e luo	1
+柯可拉斯	ke ke la si	1
+柯夏特	ke xia te	1
+柯奈流士	ke nai liu shi	1
+柯威尔	ke wei er	1
+柯娃尔	ke wa er	1
+柯宁克	ke ning ke	1
+柯密西欧纳	ke mi xi ou na	1
+柯尔婷	ke er ting	1
+柯尔川	ke er chuan	1
+柯尔布兰	ke er bu lan	1
+柯尔托	ke er tuo	1
+柯尔斯	ke er si	1
+柯尔普	ke er pu	1
+柯尔特斯	ke er te si	1
+柯尔罗伊特	ke er luo yi te	1
+柯尔贝	ke er bei	1
+柯尼希	ke ni xi	1
+柯尼斯	ke ni si	1
+柯布拉	ke bu la	1
+柯希勒	ke xi le	1
+柯希鲍姆	ke xi bao mu	1
+柯托尼	ke tuo ni	1
+柯拉尔	ke la er	1
+柯斯特拉内次	ke si te la nei ci	1
+柯斯玛	ke si ma	1
+柯普兰	ke pu lan	1
+柯杰夫尼科夫	ke jie fu ni ke fu	1
+柯格拉斯	ke ge la si	1
+柯楚巴丝	ke chu ba si	1
+柯歇尔	ke xie er	1
+柯瑞良诺	ke rui liang nuo	1
+柯瓦德	ke wa de	1
+柯瓦捷克	ke wa jie ke	1
+柯瓦采维奇	ke wa cai wei qi	1
+柯米塔斯	ke mi ta si	1
+柯素塔	ke su ta	1
+柯索多	ke suo duo	1
+柯罗尔	ke luo er	1
+柯莉尔	ke li er	1
+柯西夫斯基	ke xi fu si ji	1
+柯贝伊	ke bei yi	1
+柯贝茨基	ke bei ci ji	1
+柯赛基	ke sai ji	1
+柯里斯	ke li si	1
+柯隆纳	ke long na	1
+柯雷纳	ke lei na	1
+柴田南雄	chai tian nan xiong	1
+柴蒙特	chai meng te	1
+格利欧	ge li ou	1
+格瓦拉伊瓦斯盖斯	ge wa la yi wa si gai si	1
+桑佐纽	sang zuo niu	1
+桑内克	sang nei ke	1
+桑卓夫	sang zhuo fu	1
+桑塔克路斯	sang ta ke lu si	1
+桑多尔	sang duo er	1
+桑德然	sang de ran	1
+桑托利桂多	sang tuo li gui duo	1
+桑特利	sang te li	1
+桑纳布里雅	sang na bu li ya	1
+桑罗马	sang luo ma	1
+梅于尔	mei yu er	1
+梅凯尔	mei kai er	1
+梅利克	mei li ke	1
+梅利尔	mei li er	1
+梅利莱能	mei li lai neng	1
+梅加德	mei jia de	1
+梅勒斯	mei le si	1
+梅图斯	mei tu si	1
+梅尔库斯	mei er ku si	1
+梅尔芭	mei er ba	1
+梅尔萨	mei er sa	1
+梅居尔	mei ju er	1
+梅拉廷	mei la ting	1
+梅拉斯	mei la si	1
+梅捷尔	mei jie er	1
+梅撒杰尔	mei sa jie er	1
+梅森纳	mei sen na	1
+梅歇特	mei xie te	1
+梅特纳	mei te na	1
+梅纳斯	mei na si	1
+梅耶贝尔	mei ye bei er	1
+梅诺悌	mei nuo ti	1
+梅路罗	mei lu luo	1
+梭尔比	suo er bi	1
+梭瓦许	suo wa xu	1
+梭罗撒巴尔	suo luo sa ba er	1
+森布莉希	sen bu li xi	1
+森科夫	sen ke fu	1
+楚姆施泰格	chu mu shi tai ge	1
+楚斯考特	chu si kao te	1
+欧丝藤	ou si teng	1
+欧克该姆	ou ke gai mu	1
+欧内格	ou nei ge	1
+欧内金	ou nei jin	1
+欧利弗	ou li fu	1
+欧博林	ou bo lin	1
+欧尔梅丝	ou er mei si	1
+欧尔颂	ou er song	1
+欧布席耶	ou bu xi ye	1
+欧布拉佐娃	ou bu la zuo wa	1
+欧布雷希特	ou bu lei xi te	1
+欧布霍夫	ou bu huo fu	1
+欧德曼	ou de man	1
+欧德贝尔格	ou de bei er ge	1
+欧德隆	ou de long	1
+欧格登	ou ge deng	1
+欧沙利文	ou sha li wen	1
+欧洛斯果	ou luo si guo	1
+欧特泰尔	ou te tai er	1
+欧特马耶	ou te ma ye	1
+欧立克	ou li ke	1
+欧第斯	ou di si	1
+欧芬巴赫	ou fen ba he	1
+欧莉薇拉	ou li wei la	1
+欧莉薇洛	ou li wei luo	1
+欧莉薇洛丝	ou li wei luo si	1
+欧阳固伦	ou yang gu lun	1
+欧雷尔	ou lei er	1
+欧马拉	ou ma la	1
+比切特	bi qie te	1
+比利耶夫	bi li ye fu	1
+毕亚隆	bi ya long	1
+毕亚雷斯	bi ya lei si	1
+毕佐尼	bi zuo ni	1
+毕哈利	bi ha li	1
+毕契科夫	bi qi ke fu	1
+毕安科利	bi an ke li	1
+毕尔迪亚杰夫	bi er di ya jie fu	1
+毕思凡	bi si fan	1
+毕悠克隆	bi you ke long	1
+毕悠纳	bi you na	1
+毕林斯	bi lin si	1
+毕特内尔	bi te nei er	1
+毕肯安	bi ken an	1
+毕蜜希	bi mi xi	1
+毕诺瓦	bi nuo wa	1
+毛瑞尔	mao rui er	1
+水野修考	shui ye xiu kao	1
+汉布如斯	han bu ru si	1
+汉布格	han bu ge	1
+汉斯利克	han si li ke	1
+汉蒙德	han meng de	1
+江崎昌子	jiang qi chang zi	1
+江户京子	jiang hu jing zi	1
+池边晋一朗	chi bian jin yi lang	1
+汤山昭	tang shan zhao	1
+沃兰斯	wo lan si	1
+沃兹渥士	wo zi wo shi	1
+沃孔斯基	wo kong si ji	1
+沃密斯利	wo mi si li	1
+沃尔佩	wo er pei	1
+沃尔吉谢克	wo er ji xie ke	1
+沃尔弗	wo er fu	1
+沃尔斯登霍姆	wo er si deng huo mu	1
+沃尔普	wo er pu	1
+沃尔曼	wo er man	1
+沃恩威廉斯	wo en wei lian si	1
+沃斯列夫	wo si lie fu	1
+沃洛克	wo luo ke	1
+沃肯史坦	wo ken shi tan	1
+沃费尔德	wo fei er de	1
+沃迪克	wo di ke	1
+沃里能	wo li neng	1
+沼尻龙典	zhao kao long dian	1
+法克拉朵夫	fa ke la duo fu	1
+法利纳	fa li na	1
+法可涅里	fa ke nie li	1
+法尔炯	fa er jiong	1
+法恩康	fa en kang	1
+法拉代	fa la dai	1
+法撒诺	fa sa nuo	1
+法沃曼	fa wo man	1
+法琪莉	fa qi li	1
+法维尔	fa wei er	1
+法里内利	fa li nei li	1
+波丝特尼科娃	bo si te ni ke wa	1
+波伊希诺夫	bo yi xi nuo fu	1
+波伦贝斯库	bo lun bei si ku	1
+波尔波拉	bo er bo la	1
+波尼亚托夫斯基	bo ni ya tuo fu si ji	1
+波拉洛罗	bo la luo luo	1
+波拉科	bo la ke	1
+波特尔	bo te er	1
+波珀夫	bo po fu	1
+波珀尔	bo po er	1
+波迪尼	bo di ni	1
+波里尼	bo li ni	1
+波里诺	bo li nuo	1
+泰勒夫森	tai le fu sen	1
+泰夏克	tai xia ke	1
+泰希缪勒	tai xi miu le	1
+泰悌斯	tai ti si	1
+泰曼尼	tai man ni	1
+泰沙利尼	tai sha li ni	1
+泰舍玛赫	tai she ma he	1
+泰芭第	tai ba di	1
+泽克勒斯	ze ke le si	1
+泽姆林斯基	ze mu lin si ji	1
+泽洛西	ze luo xi	1
+泽纳泰罗	ze na tai luo	1
+泽芙莉德	ze fu li de	1
+洛克斯楚	luo ke si chu	1
+洛克斯百瑟	luo ke si bai se	1
+洛撒斯	luo sa si	1
+洛赫伯克	luo he bo ke	1
+洛达斯	luo da si	1
+派佩尔	pai pei er	1
+派瑞斯	pai rui si	1
+派西埃罗	pai xi ai luo	1
+浦尼亚尼	pu ni ya ni	1
+浦尼欧	pu ni ou	1
+浦朗克	pu lang ke	1
+浦瑟尔	pu se er	1
+浦萨尔	pu sa er	1
+海丁克	hai ding ke	1
+海华德	hai hua de	1
+海因利希	hai yin li xi	1
+海尼亨	hai ni heng	1
+海尼能	hai ni neng	1
+海斯托克	hai si tuo ke	1
+海根斯	hai gen si	1
+涅尔森	nie er sen	1
+涅特列布科	nie te lie bu ke	1
+深井史郎	shen jing shi lang	1
+清水修	qing shui xiu	1
+清濑保二	qing lai bao er	1
+渡边晓雄	du bian xiao xiong	1
+温加特纳	wen jia te na	1
+温加登	wen jia deng	1
+温德利希	wen de li xi	1
+温德加森	wen de jia sen	1
+温钦格	wen qin ge	1
+滕斯泰特	teng si tai te	1
+滕普利	teng pu li	1
+潘格伦	pan ge lun	1
+潘纳英	pan na ying	1
+潘采拉	pan cai la	1
+特伦匹	te lun pi	1
+特劳贝尔	te lao bei er	1
+特拉耶塔	te la ye ta	1
+特朗切尔	te lang qie er	1
+特朗普勒	te lang pu le	1
+特温德	te wen de	1
+特纳吉	te na ji	1
+特维特	te wei te	1
+特蕾贝莉	te lei bei li	1
+狄埃索	di ai suo	1
+狄夏谐克	di xia xie ke	1
+狄纳瑞	di na rui	1
+狄贝特	di bei te	1
+玻伊代	bo yi dai	1
+玻伊多	bo yi duo	1
+玻伊德	bo yi de	1
+玻伊斯	bo yi si	1
+玻伊登	bo yi deng	1
+玻伊蕾	bo yi lei	1
+玻伊迪欧	bo yi di ou	1
+玻克尔曼	bo ke er man	1
+玻克曼	bo ke man	1
+玻克沙	bo ke sha	1
+玻内罗	bo nei luo	1
+玻凯利尼	bo kai li ni	1
+玻列尔	bo lie er	1
+玻加悌留夫	bo jia ti liu fu	1
+玻吉欧利	bo ji ou li	1
+玻士曼	bo shi man	1
+玻宁吉	bo ning ji	1
+玻尔克	bo er ke	1
+玻尔内	bo er nei	1
+玻尔加第	bo er jia di	1
+玻尔多尼	bo er duo ni	1
+玻尔康	bo er kang	1
+玻尔德	bo er de	1
+玻尔连基	bo er lian ji	1
+玻德里耶	bo de li ye	1
+玻德雷	bo de lei	1
+玻恩克	bo en ke	1
+玻惹科维奇	bo re ke wei qi	1
+玻斯曼丝	bo si man si	1
+玻斯科维奇	bo si ke wei qi	1
+玻朵洛娃	bo duo luo wa	1
+玻格斯特隆	bo ge si te long	1
+玻格特曼	bo ge te man	1
+玻洛芙	bo luo fu	1
+玻特基耶维奇	bo te ji ye wei qi	1
+玻特尼安斯基	bo te ni an si ji	1
+玻特莱特	bo te lai te	1
+玻特西尼	bo te xi ni	1
+玻瑞克	bo rui ke	1
+玻瓦德福尔	bo wa de fu er	1
+玻登贝尔格	bo deng bei er ge	1
+玻科夫斯基	bo ke fu si ji	1
+玻维克	bo wei ke	1
+玻罗定	bo luo ding	1
+玻耶尔曼	bo ye er man	1
+玻耶洛	bo ye luo	1
+玻路普尤根森	bo lu pu you gen sen	1
+玻那维亚	bo na wei ya	1
+珀瑟尔	po se er	1
+班凯利	ban kai li	1
+班托克	ban tuo ke	1
+班舒瓦	ban shu wa	1
+班诺利尔	ban nuo li er	1
+班贝格尔	ban bei ge er	1
+班费尔德	ban fei er de	1
+班迪克斯	ban di ke si	1
+瑞丝贝克	rui si bei ke	1
+瑞妮尔	rui ni er	1
+瑞纳罗	rui na luo	1
+瑟利克	se li ke	1
+瑟尔利	se er li	1
+瑟拉斯	se la si	1
+瑟纳伊耶	se na yi ye	1
+瑟纳基斯	se na ji si	1
+瑟赫特	se he te	1
+瓜内里	gua nei li	1
+瓜斯塔维诺	gua si ta wei nuo	1
+瓜涅里	gua nie li	1
+瓦伊贝尔格	wa yi bei er ge	1
+瓦伊贝尔格尔	wa yi bei er ge er	1
+瓦佐尼	wa zuo ni	1
+瓦列西	wa lie xi	1
+瓦卡里	wa ka li	1
+瓦喀伊	wa ka yi	1
+瓦尔克	wa er ke	1
+瓦尔哈	wa er ha	1
+瓦尔托菲尔	wa er tuo fei er	1
+瓦拉蒂	wa la di	1
+瓦斯克斯	wa si ke si	1
+瓦根赛尔	wa gen sai er	1
+瓦特斯	wa te si	1
+瓦特豪斯	wa te hao si	1
+瓦特金斯	wa te jin si	1
+瓦瑟纳尔	wa se na er	1
+瓦登果	wa deng guo	1
+瓦维尔德	wa wei er de	1
+瓦维梭	wa wei suo	1
+瓦西连科	wa xi lian ke	1
+瓦赛纳	wa sai na	1
+瓦连特	wa lian te	1
+瓦雷克	wa lei ke	1
+瓦雷特	wa lei te	1
+甘地尼	gan di ni	1
+甘德里	gan de li	1
+田中利光	tian zhong li guang	1
+田雷洛	tian lei luo	1
+申卡尔	shen ka er	1
+登霍夫	deng huo fu	1
+皮亚久	pi ya jiu	1
+皮亚悌哥尔斯基	pi ya ti ge er si ji	1
+皮亚第	pi ya di	1
+皮仁德尔	pi ren de er	1
+皮克尔	pi ke er	1
+皮克肯能	pi ke ken neng	1
+皮克西斯	pi ke xi si	1
+皮卡弗	pi ka fu	1
+皮才第	pi cai di	1
+皮拉姬克	pi la ji ke	1
+皮拉悌	pi la ti	1
+皮斯克	pi si ke	1
+皮特菲尔德	pi te fei er de	1
+皮罗瓦	pi luo wa	1
+皮耶尔坦	pi ye er tan	1
+皮耶特利	pi ye te li	1
+皮隆科夫	pi long ke fu	1
+皮雷辛	pi lei xin	1
+皮鲁杰克	pi lu jie ke	1
+矢代秋雄	shi dai qiu xiong	1
+矢崎彦太郎	shi qi yan tai lang	1
+石井欢	shi jing huan	1
+石井真木	shi jing zhen mu	1
+祖伊当	zu yi dang	1
+祖坎特	zu kan te	1
+祖科夫斯基	zu ke fu si ji	1
+福克司	fu ke si	1
+福特温格勒	fu te wen ge le	1
+秋山纪夫	qiu shan ji fu	1
+秦加雷里	qin jia lei li	1
+秦巴利斯特	qin ba li si te	1
+穆拉德里	mu la de li	1
+穆拉温斯基	mu la wen si ji	1
+穆梭斯基	mu suo si ji	1
+穆纽内	mu niu nei	1
+穆达拉	mu da la	1
+穆钦斯基	mu qin si ji	1
+穆雷尔特	mu lei er te	1
+策夫斯基	ce fu si ji	1
+策尔特	ce er te	1
+策尔纳	ce er na	1
+策梅勒	ce mei le	1
+箕作秋吉	ji zuo qiu ji	1
+米凯兰杰利	mi kai lan jie li	1
+米勒可	mi le ke	1
+米哈洛维奇	mi ha luo wei qi	1
+米德梅	mi de mei	1
+米德舒特	mi de shu te	1
+米托普罗斯	mi tuo pu luo si	1
+米拉诺娃	mi la nuo wa	1
+米斯利维捷克	mi si li wei jie ke	1
+米福特	mi fu te	1
+米纽内	mi niu nei	1
+米诺托	mi nuo tuo	1
+米钦森	mi qin sen	1
+索列尔	suo lie er	1
+索利阿诺	suo li a nuo	1
+索哈尔	suo ha er	1
+索妲特	suo da te	1
+索尔葛	suo er ge	1
+索布利诺	suo bu li nuo	1
+索拉布吉	suo la bu ji	1
+索拉雷	suo la lei	1
+索果摩尼安	suo guo mo ni an	1
+索科莱	suo ke lai	1
+索罗蒙斯	suo luo meng si	1
+索贝尔格尔	suo bei er ge er	1
+约翰尼森	yue han ni sen	1
+约翰颂	yue han song	1
+纪利斯	ji li si	1
+纪奥罗夫	ji ao luo fu	1
+纪尔曼	ji er man	1
+纪尔泰	ji er tai	1
+纪尔芒	ji er mang	1
+纪尔颂	ji er song	1
+纪布斯	ji bu si	1
+纪普丝	ji pu si	1
+纪瑟金	ji se jin	1
+纪罗维次	ji luo wei ci	1
+纳内斯	na nei si	1
+纳加里	na jia li	1
+纳夫特	na fu te	1
+纳德曼	na de man	1
+纳撒雷特	na sa lei te	1
+纳普拉夫尼克	na pu la fu ni ke	1
+纳杰尔	na jie er	1
+纳波里	na bo li	1
+纳迪尼	na di ni	1
+纽威尔斯	niu wei er si	1
+纽玛琪	niu ma qi	1
+细川俊夫	xi chuan jun fu	1
+维亚努页瓦	wei ya nu ye wa	1
+维亚朵	wei ya duo	1
+维凡果	wei fan guo	1
+维尔德惠斯	wei er de hui si	1
+维欧当	wei ou dang	1
+维耶内	wei ye nei	1
+维耶尔恩	wei ye er en	1
+维耶泽尔	wei ye ze er	1
+维良欧	wei liang ou	1
+维里斯	wei li si	1
+维页拉	wei ye la	1
+维高夫	wei gao fu	1
+缪勒曼斯	miu le man si	1
+罗伊布克	luo yi bu ke	1
+罗伊斯纳	luo yi si na	1
+罗伊特尔	luo yi te er	1
+罗伊瑟	luo yi se	1
+罗保珊	luo bao shan	1
+罗克辛	luo ke xin	1
+罗兹威尔	luo zi wei er	1
+罗加迪斯	luo jia di si	1
+罗坡尔	luo po er	1
+罗塔尔	luo ta er	1
+罗布钟斯	luo bu zhong si	1
+罗布雷丝	luo bu lei si	1
+罗希纽	luo xi niu	1
+罗希耶尔	luo xi ye er	1
+罗帕尼科夫	luo pa ni ke fu	1
+罗德利哥	luo de li ge	1
+罗德金斯基	luo de jin si ji	1
+罗恩希尔特	luo en xi er te	1
+罗斯保德	luo si bao de	1
+罗斯托尔	luo si tuo er	1
+罗斯温格	luo si wen ge	1
+罗斯纳	luo si na	1
+罗梅洛	luo mei luo	1
+罗森斯托克	luo sen si tuo ke	1
+罗森缪勒	luo sen miu le	1
+罗森贝尔格	luo sen bei er ge	1
+罗特缪勒	luo te miu le	1
+罗瑟利尼	luo se li ni	1
+罗维里	luo wei li	1
+罗莉欧	luo li ou	1
+罗莲佳尔	luo lian jia er	1
+罗藤贝格尔	luo teng bei ge er	1
+罗赛悌	luo sai ti	1
+罗辛格瑞夫	luo xin ge rui fu	1
+罗连赞尼	luo lian zan ni	1
+罗金斯基	luo jin si ji	1
+翁希纳	weng xi na	1
+翁斯洛	weng si luo	1
+考佐夫	kao zuo fu	1
+耶内菲特	ye nei fei te	1
+耶培森	ye pei sen	1
+耶尔格	ye er ge	1
+耶尔维	ye er wei	1
+耶拉罗德里盖斯	ye la luo de li gai si	1
+耶罗尔德	ye luo er de	1
+耿格尔	geng ge er	1
+肥后一朗	fei hou yi lang	1
+肯特纳	ken te na	1
+胡利亚撒多拉	hu li ya sa duo la	1
+胡勒布罗克	hu le bu luo ke	1
+胡格斯特拉顿	hu ge si te la dun	1
+舒华德	shu hua de	1
+舒易特	shu yi te	1
+舒里希特	shu li xi te	1
+艾克斯培	ai ke si pei	1
+艾尔凯	ai er kai	1
+艾尔加	ai er jia	1
+艾尔布瑟	ai er bu se	1
+艾尔德	ai er de	1
+艾尔斯纳	ai er si na	1
+艾尔曼	ai er man	1
+艾尔林	ai er lin	1
+艾尔森	ai er sen	1
+艾尔门来希	ai er men lai xi	1
+艾希拜	ai xi bai	1
+艾希海姆	ai xi hai mu	1
+艾希纳	ai xi na	1
+艾希贝尔格	ai xi bei er ge	1
+艾德令	ai de ling	1
+艾德林	ai de lin	1
+艾斯哥巴尔	ai si ge ba er	1
+艾斯库德罗	ai si ku de luo	1
+艾斯普拉	ai si pu la	1
+艾斯波西托	ai si bo xi tuo	1
+艾斯特拉达	ai si te la da	1
+艾斯珀伊列	ai si po yi lie	1
+艾斯瑙拉	ai si nao la	1
+艾林森	ai lin sen	1
+艾格科	ai ge ke	1
+艾特纳	ai te na	1
+艾特肯	ai te ken	1
+艾特金	ai te jin	1
+艾琳洁	ai lin jie	1
+芥川也寸志	jie chuan ye cun zhi	1
+芬内利	fen nei li	1
+芬尼西	fen ni xi	1
+芬斯特尔	fen si te er	1
+苏姬亚	su ji ya	1
+苏斯曼	su si man	1
+苏斯林	su si lin	1
+苏斯特	su si te	1
+苏斯金德	su si jin de	1
+苏特麦斯特	su te mai si te	1
+苏贝维亚	su bei wei ya	1
+若利维	ruo li wei	1
+范帕斯	fan pa si	1
+范德诺	fan de nuo	1
+范悌尼	fan ti ni	1
+荀巴赫	xun ba he	1
+荀贝格	xun bei ge	1
+荀赫尔	xun he er	1
+莫什科夫斯基	mo shi ke fu si ji	1
+莫伊谢维奇	mo yi xie wei qi	1
+莫佐尼	mo zuo ni	1
+莫克罗	mo ke luo	1
+莫利克	mo li ke	1
+莫塔利	mo ta li	1
+莫多克	mo duo ke	1
+莫夫斯	mo fu si	1
+莫尔特	mo er te	1
+莫拉特	mo la te	1
+莫梭洛夫	mo suo luo fu	1
+莫洛斯	mo luo si	1
+莫特曼斯	mo te man si	1
+莫纳哥	mo na ge	1
+莫纳尔	mo na er	1
+莫莉森	mo li sen	1
+莫豪普特	mo hao pu te	1
+莫辛格	mo xin ge	1
+莫里那利	mo li na li	1
+莫雷第	mo lei di	1
+莱内克	lai nei ke	1
+莱因斯朵夫	lai yin si duo fu	1
+莱因贝格尔	lai yin bei ge er	1
+莱夏特	lai xia te	1
+莱岑斯坦	lai cen si tan	1
+莱希怀恩	lai xi huai en	1
+莱希曼	lai xi man	1
+莱希田特利特	lai xi tian te li te	1
+莱森奥尔	lai sen ao er	1
+莱茵肯	lai yin ken	1
+菅野真贵子	jian ye zhen gui zi	1
+菲利多尔	fei li duo er	1
+萨克拉里德斯	sa ke la li de si	1
+萨克曼	sa ke man	1
+萨克林	sa ke lin	1
+萨利尼亚克	sa li ni ya ke	1
+萨利文	sa li wen	1
+萨利能	sa li neng	1
+萨匹耶夫斯基	sa pi ye fu si ji	1
+萨培尼科夫	sa pei ni ke fu	1
+萨基尼	sa ji ni	1
+萨尔悌	sa er ti	1
+萨尔泽多	sa er ze duo	1
+萨尔特	sa er te	1
+萨尔采多	sa er cai duo	1
+萨巴列达	sa ba lie da	1
+萨巴塔	sa ba ta	1
+萨巴悌尔	sa ba ti er	1
+萨布拉	sa bu la	1
+萨弗诺夫	sa fu nuo fu	1
+萨拉沙特	sa la sha te	1
+萨敏斯基	sa min si ji	1
+萨格雷拉斯	sa ge lei la si	1
+萨梅尔	sa mei er	1
+萨洛夫斯基	sa luo fu si ji	1
+萨洛能	sa luo neng	1
+萨玛泽伊	sa ma ze yi	1
+萨玛洛芙	sa ma luo fu	1
+萨瓦斯塔	sa wa si ta	1
+萨瓦斯肯	sa wa si ken	1
+萨维列夫	sa wei lie fu	1
+萨耶尔	sa ye er	1
+萨莉丝	sa li si	1
+萨莫威尔	sa mo wei er	1
+萨莫斯	sa mo si	1
+萨蒙德	sa meng de	1
+萨蒙斯	sa meng si	1
+萨贝尔斯基	sa bei er si ji	1
+萨达伊	sa da yi	1
+萨里亚后	sa li ya hou	1
+萨里耶利	sa li ye li	1
+萨门哈拉	sa men ha la	1
+萨雷札	sa lei zha	1
+萨马可	sa ma ke	1
+萨马玛	sa ma ma	1
+萨鲁利尼	sa lu li ni	1
+萨黑尔	sa hei er	1
+萩原健太	qiu yuan jian tai	1
+葛伦贝格	ge lun bei ge	1
+葛兰叶特	ge lan ye te	1
+葛内辛	ge nei xin	1
+葛利尼	ge li ni	1
+葛利菲斯	ge li fei si	1
+葛劳巴特	ge lao ba te	1
+葛劳普纳	ge lao pu na	1
+葛吕密欧	ge lv mi ou	1
+葛吕梅	ge lv mei	1
+葛拉夫曼	ge la fu man	1
+葛拉姆	ge la mu	1
+葛拉瑟	ge la se	1
+葛拉祖诺夫	ge la zu nuo fu	1
+葛拉纳多斯	ge la na duo si	1
+葛拉芙	ge la fu	1
+葛林保姆	ge lin bao mu	1
+葛林杰	ge lin jie	1
+葛林贝尔格	ge lin bei er ge	1
+葛洛克	ge luo ke	1
+葛洛文	ge luo wen	1
+葛洛波卡	ge luo bo ka	1
+葛洛芙	ge luo fu	1
+葛瑞策	ge rui ce	1
+葛瑞纳	ge rui na	1
+葛罗夫列兹	ge luo fu lie zi	1
+葛罗夫斯	ge luo fu si	1
+葛罗斯可夫	ge luo si ke fu	1
+葛罗特	ge luo te	1
+葛罗菲	ge luo fei	1
+葛罗诺斯泰	ge luo nuo si tai	1
+葛莉丝特	ge li si te	1
+葛莱因德	ge lai yin de	1
+葛菲蕾克	ge fei lei ke	1
+葛路克	ge lu ke	1
+葛路内保	ge lu nei bao	1
+葛里耶尔	ge li ye er	1
+葛隆达	ge long da	1
+葛雷夫	ge lei fu	1
+葛雷斯尼克	ge lei si ni ke	1
+葛雷格森	ge lei ge sen	1
+葛雷特利	ge lei te li	1
+葛雷瑟	ge lei se	1
+葛雷维斯	ge lei wei si	1
+葛雷高	ge lei gao	1
+董尼才第	dong ni cai di	1
+蒂特延	di te yan	1
+蒂特延丝	di te yan si	1
+蒙东维尔	meng dong wei er	1
+蒙东维耶	meng dong wei ye	1
+蒙基尼	meng ji ni	1
+蒙多雅	meng duo ya	1
+蒙尼肯丹	meng ni ken dan	1
+蒙撒瓦却	meng sa wa que	1
+蒙特克莱尔	meng te ke lai er	1
+蒙西尼	meng xi ni	1
+蓝代杰尔	lan dai jie er	1
+蓝克尔	lan ke er	1
+蓝加德	lan jia de	1
+蓝开斯特	lan kai si te	1
+蓝德瑞	lan de rui	1
+蓝斯基	lan si ji	1
+蓝斯特隆	lan si te long	1
+蓝普亚尼	lan pu ya ni	1
+蓝札尼	lan zha ni	1
+蓝贝尔蒂妮	lan bei er di ni	1
+蓝迪尼	lan di ni	1
+蔡特林	cai te lin	1
+蔡辛斯	cai xin si	1
+薛伍德	xue wu de	1
+薛尔曼	xue er man	1
+薛巴林	xue ba lin	1
+薛拉姆	xue la mu	1
+薛格伦	xue ge lun	1
+薛立夫	xue li fu	1
+薛莉丹	xue li dan	1
+薛费尔	xue fei er	1
+藤井一兴	teng jing yi xing	1
+藤枝守	teng zhi shou	1
+藤田正典	teng tian zheng dian	1
+裴哥雷西	pei ge lei xi	1
+裴尔悌	pei er ti	1
+裴悌雷	pei ti lei	1
+裴拉加洛	pei la jia luo	1
+裴洛济	pei luo ji	1
+裴特列拉	pei te lie la	1
+裴特利	pei te li	1
+裴特利迪斯	pei te li di si	1
+裴特尔	pei te er	1
+裴特拉西	pei te la xi	1
+裴特斯	pei te si	1
+裴特洛维奇	pei te luo wei qi	1
+裴特里尼	pei te li ni	1
+裴科夫斯基	pei ke fu si ji	1
+裴西凯悌	pei xi kai ti	1
+裴西可	pei xi ke	1
+裴西纳	pei xi na	1
+裴西阿妮	pei xi a ni	1
+西村朗	xi cun lang	1
+西耶菈	xi ye la	1
+西蒙内托	xi meng nei tuo	1
+西贝拉斯	xi bei la si	1
+詹多奈	zhan duo nai	1
+詹斯东	zhan si dong	1
+许伯尔	xu bo er	1
+许佩尔	xu pei er	1
+许匹塔	xu pi ta	1
+许基廷斯基	xu ji ting si ji	1
+许塔文哈根	xu ta wen ha gen	1
+许塔策	xu ta ce	1
+许平德勒	xu ping de le	1
+许平纳	xu ping na	1
+许泰勒	xu tai le	1
+许泰纳	xu tai na	1
+许泰贝尔特	xu tai bei er te	1
+许特恩	xu te en	1
+许登布伦纳	xu deng bu lun na	1
+许雷克	xu lei ke	1
+诸井三郎	zhu jing san lang	1
+诸井诚	zhu jing cheng	1
+诸田由里子	zhu tian you li zi	1
+诹访内晶子	zou fang nei jing zi	1
+诺伊包尔	nuo yi bao er	1
+诺伊科姆	nuo yi ke mu	1
+诺布雷	nuo bu lei	1
+诺德奎斯特	nuo de kui si te	1
+诺德拉克	nuo de la ke	1
+诺德海姆	nuo de hai mu	1
+诺拉斯	nuo la si	1
+诺朵夫	nuo duo fu	1
+诺沃维吉斯基	nuo wo wei ji si ji	1
+诺特波姆	nuo te bo mu	1
+诺瓦捷克	nuo wa jie ke	1
+诺维洛	nuo wei luo	1
+谢夫罗伊	xie fu luo yi	1
+谢尔亨	xie er heng	1
+谢尔希	xie er xi	1
+谢拉尔	xie la er	1
+谢维雅尔	xie wei ya er	1
+谢里勾夫斯基	xie li gou fu si ji	1
+谢鲁尔夫	xie lu er fu	1
+贝乃迪克特	bei nai di ke te	1
+贝伦丝	bei lun si	1
+贝伦德	bei lun de	1
+贝依特	bei yi te	1
+贝克曼斯	bei ke man si	1
+贝克曼里德	bei ke man li de	1
+贝克维思	bei ke wei si	1
+贝克费德	bei ke fei de	1
+贝内利	bei nei li	1
+贝列格	bei lie ge	1
+贝勒柳	bei le liu	1
+贝娜托娃	bei na tuo wa	1
+贝娜斯科妮	bei na si ke ni	1
+贝尔卡斯特罗	bei er ka si te luo	1
+贝尔斯妥	bei er si tuo	1
+贝尔瑙拉	bei er nao la	1
+贝尔登	bei er deng	1
+贝尔穆多	bei er mu duo	1
+贝尔赫	bei er he	1
+贝尔通	bei er tong	1
+贝尼尔	bei ni er	1
+贝希拉格	bei xi la ge	1
+贝德列尔	bei de lie er	1
+贝德罗	bei de luo	1
+贝德贝克	bei de bei ke	1
+贝托吉	bei tuo ji	1
+贝托尼	bei tuo ni	1
+贝斯泰罗	bei si tai luo	1
+贝普勒	bei pu le	1
+贝林格	bei lin ge	1
+贝格拉里安	bei ge la li an	1
+贝格斯玛	bei ge si ma	1
+贝森朵夫	bei sen duo fu	1
+贝洛哈维克	bei luo ha wei ke	1
+贝洛夫	bei luo fu	1
+贝琳裘妮	bei lin qiu ni	1
+贝瑞佐夫斯基	bei rui zuo fu si ji	1
+贝纳克	bei na ke	1
+贝纳迪	bei na di	1
+贝维纳尼	bei wei na ni	1
+贝罗尼	bei luo ni	1
+贝西亚	bei xi ya	1
+贝诺夫斯基	bei nuo fu si ji	1
+贝诺瓦	bei nuo wa	1
+贝路梭	bei lu suo	1
+贝雷悌	bei lei ti	1
+贝鲁悌	bei lu ti	1
+贵华尔兹	gui hua er zi	1
+贵志康一	gui zhi kang yi	1
+费克尔	fei ke er	1
+费尔次	fei er ci	1
+费尔泽	fei er ze	1
+费尔贝克	fei er bei ke	1
+费尼豪	fei ni hao	1
+费布吕根	fei bu lv gen	1
+费布蓝	fei bu lan	1
+费弗里耶	fei fu li ye	1
+费恩史壮	fei en shi zhuang	1
+费悌斯	fei ti si	1
+费斯图拉瑞	fei si tu la rui	1
+费斯汀	fei si ting	1
+费斯特悌克斯	fei si te ti ke si	1
+费毕希	fei bi xi	1
+费洛斯	fei luo si	1
+费特坎	fei te kan	1
+费特金	fei te jin	1
+费登雷策	fei deng lei ce	1
+费耶尔斯塔	fei ye er si ta	1
+费肯雪	fei ken xue	1
+费莫特	fei mo te	1
+费莫连	fei mo lian	1
+费里尔	fei li er	1
+费隆格	fei long ge	1
+费雷洛	fei lei luo	1
+费霍格	fei huo ge	1
+贺勒布许	he le bu xu	1
+贺尼斯贝尔格	he ni si bei er ge	1
+贺福特	he fu te	1
+赖吉尔	lai ji er	1
+赖特曼	lai te man	1
+赖瑟特	lai se te	1
+赛拉芬	sai la fen	1
+赛旬思	sai xun si	1
+赛格斯坦	sai ge si tan	1
+赛歌维雅	sai ge wei ya	1
+赛特拉基安	sai te la ji an	1
+赛科拉	sai ke la	1
+赛纳内斯	sai na nei si	1
+赛维拉克	sai wei la ke	1
+赛维迪	sai wei di	1
+赛赫斯泰德	sai he si tai de	1
+赛雷布里耶尔	sai lei bu li ye er	1
+赛雷罗尔斯	sai lei luo er si	1
+赤坂达三	chi ban da san	1
+赫利斯托夫	he li si tuo fu	1
+赫贝吉	he bei ji	1
+赫连尼科夫	he lian ni ke fu	1
+路卡斯泽夫斯基	lu ka si ze fu si ji	1
+路基内第	lu ji nei di	1
+路婷丝	lu ting si	1
+路德威	lu de wei	1
+路德福特	lu de fu te	1
+路易内曼	lu yi nei man	1
+路易吉尼	lu yi ji ni	1
+路特金	lu te jin	1
+辛德密特	xin de mi te	1
+辛德麦瑟	xin de mai se	1
+边井英世	bian jing ying shi	1
+达克特	da ke te	1
+达夫纳	da fu na	1
+达尔巴维	da er ba wei	1
+达尔比	da er bi	1
+达尔蒙特	da er meng te	1
+达尼耶利斯	da ni ye li si	1
+达德洛	da de luo	1
+达拉匹可拉	da la pi ke la	1
+达斯托尔加	da si tuo er jia	1
+达果密吉斯基	da guo mi ji si ji	1
+达瓦斯	da wa si	1
+达瓦洛斯	da wa luo si	1
+达莫列斯	da mo lie si	1
+达莱拉克	da lai la ke	1
+达贝尔	da bei er	1
+达贝托	da bei tuo	1
+达贝特	da bei te	1
+达路伊西欧	da lu yi xi ou	1
+达连佐	da lian zuo	1
+达雷加	da lei jia	1
+近卫秀磨	jin wei xiu mo	1
+连蒙斯	lian meng si	1
+迪亚贝里	di ya bei li	1
+迪佩尔	di pei er	1
+迪克生	di ke sheng	1
+迪墨夫	di mo fu	1
+迪夫利	di fu li	1
+迪尔克斯	di er ke si	1
+迪尤帕	di you pa	1
+迪恩斯	di en si	1
+迪悌耶	di ti ye	1
+迪托瓦	di tuo wa	1
+迪扬巴佐夫	di yang ba zuo fu	1
+迪斯特勒	di si te le	1
+迪本布洛克	di ben bu luo ke	1
+迪特斯朵夫	di te si duo fu	1
+迪瓦利欧纳斯	di wa li ou na si	1
+迪祖贝	di zu bei	1
+迪维娜	di wei na	1
+迪考若瓦	di kao ruo wa	1
+道奇森	dao qi sen	1
+道里耶悠	dao li ye you	1
+邓希尔	deng xi er	1
+邦波尔悌	bang bo er ti	1
+邦田波	bang tian bo	1
+邦索尔	bang suo er	1
+郑明勋	zheng ming xun	1
+郑明和	zheng ming he	1
+郝丝克	hao si ke	1
+郝尔布鲁克	hao er bu lu ke	1
+郝斯曼	hao si man	1
+郝普特曼	hao pu te man	1
+郝赛格	hao sai ge	1
+郝金斯	hao jin si	1
+郭代尔	guo dai er	1
+郭多夫斯基	guo duo fu si ji	1
+郭妲尔	guo da er	1
+郭德福瑞	guo de fu rui	1
+郭德福瓦	guo de fu wa	1
+郭德隆	guo de long	1
+金克第	jin ke di	1
+金德勒	jin de le	1
+金泽尔	jin ze er	1
+铃木镇一	ling mu zhen yi	1
+长谷川敏	chang gu chuan min	1
+间宫芳生	jian gong fang sheng	1
+阿伦斯基	a lun si ji	1
+阿伯克隆比	a bo ke long bi	1
+阿伯斯	a bo si	1
+阿伯特亲王	a bo te qin wang	1
+阿兰姆	a lan mu	1
+阿兰尼	a lan ni	1
+阿卡代特	a ka dai te	1
+阿吉拉	a ji la	1
+阿吉瑞	a ji rui	1
+阿姆洛德	a mu luo de	1
+阿姆蓝	a mu lan	1
+阿尔努	a er nu	1
+阿尔巴内西	a er ba nei xi	1
+阿尔巴妮	a er ba ni	1
+阿尔康	a er kang	1
+阿尔拉	a er la	1
+阿尔波	a er bo	1
+阿尔芬	a er fen	1
+阿尔贝尼士	a er bei ni shi	1
+阿巴悌尼	a ba ti ni	1
+阿巴斯里	a ba si li	1
+阿巴科	a ba ke	1
+阿布克	a bu ke	1
+阿布兰易	a bu lan yi	1
+阿布拉姆斯基	a bu la mu si ji	1
+阿布拉斯	a bu la si	1
+阿布拉瓦内	a bu la wa nei	1
+阿布拉罕	a bu la han	1
+阿布拉韩森	a bu la han sen	1
+阿布莱特	a bu lai te	1
+阿布西	a bu xi	1
+阿布雷希特	a bu lei xi te	1
+阿布雷希茨贝格	a bu lei xi ci bei ge	1
+阿德利吉	a de li ji	1
+阿德利基	a de li ji	1
+阿德尼	a de ni	1
+阿德森	a de sen	1
+阿拉雷欧纳	a la lei ou na	1
+阿普弗尔	a pu fu er	1
+阿普曼	a pu man	1
+阿普特	a pu te	1
+阿杜安	a du an	1
+阿梅琳	a mei lin	1
+阿比卡斯特罗	a bi ka si te luo	1
+阿比诺尼	a bi nuo ni	1
+阿波斯特	a bo si te	1
+阿玛悌	a ma ti	1
+阿米罗夫	a mi luo fu	1
+阿罗利	a luo li	1
+阿贝特	a bei te	1
+阿达米斯	a da mi si	1
+阿达莫维奇	a da mo wei qi	1
+阿迪森	a di sen	1
+阿里亚加	a li ya jia	1
+阿里哥	a li ge	1
+阿里扎德	a li zha de	1
+阿里斯多克赛诺斯	a li si duo ke sai nuo si	1
+阿里札诺斯	a li zha nuo si	1
+阿里耶	a li ye	1
+阿门多拉	a men duo la	1
+陈文溪	chen wen xi	1
+隆斯甸	long si dian	1
+隆斯维尔	long si wei er	1
+隆朵夫斯基	long duo fu si ji	1
+隆格列	long ge lie	1
+隆福特	long fu te	1
+雅各森	ya ge sen	1
+雅各比	ya ge bi	1
+雅尔纳赫	ya er na he	1
+雅尼格洛	ya ni ge luo	1
+雅弗列普	ya fu lie pu	1
+雅拉斯	ya la si	1
+雅纳捷克	ya na jie ke	1
+雅诺塔	ya nuo ta	1
+雅诺夫斯基	ya nuo fu si ji	1
+雅诺薇次	ya nuo wei ci	1
+雅雷基	ya lei ji	1
+雷万多斯基	lei wan duo si ji	1
+雷丝尼克	lei si ni ke	1
+雷伊海列	lei yi hai lie	1
+雷伊耶	lei yi ye	1
+雷哈尔	lei ha er	1
+雷固纳	lei gu na	1
+雷姆尼次	lei mu ni ci	1
+雷姆巴	lei mu ba	1
+雷宝德	lei bao de	1
+雷尔曼	lei er man	1
+雷尼希	lei ni xi	1
+雷帕德	lei pa de	1
+雷弗第	lei fu di	1
+雷弗雷明	lei fu lei ming	1
+雷德克利夫	lei de ke li fu	1
+雷德福特	lei de fu te	1
+雷慕泰	lei mu tai	1
+雷文林	lei wen lin	1
+雷文第	lei wen di	1
+雷斯利	lei si li	1
+雷斯匹基	lei si pi ji	1
+雷昂哈特	lei ang ha te	1
+雷普利斯	lei pu li si	1
+雷格伦济	lei ge lun ji	1
+雷格拉夫	lei ge la fu	1
+雷梅尔	lei mei er	1
+雷梅尼	lei mei ni	1
+雷欧尼	lei ou ni	1
+雷欧纳	lei ou na	1
+雷欧纳德	lei ou na de	1
+雷比科夫	lei bi ke fu	1
+雷法奴	lei fa nu	1
+雷特贝尔格	lei te bei er ge	1
+雷瑟尔	lei se er	1
+雷福斯	lei fu si	1
+雷维达斯	lei wei da si	1
+雷翁斯基	lei weng si ji	1
+雷赫纳	lei he na	1
+雷高连	lei gao lian	1
+霍伊比	huo yi bi	1
+霍伊贝尔格	huo yi bei er ge	1
+霍伦斯坦	huo lun si tan	1
+霍兰德尔	huo lan de er	1
+霍兰德斯	huo lan de si	1
+霍利格	huo li ge	1
+霍夫兰	huo fu lan	1
+霍夫哈内斯	huo fu ha nei si	1
+霍夫海莫	huo fu hai mo	1
+霍夫能	huo fu neng	1
+霍夫许泰特	huo fu xu tai te	1
+霍夫麦斯特	huo fu mai si te	1
+霍姆博	huo mu bo	1
+霍威克	huo wei ke	1
+霍威尔斯	huo wei er si	1
+霍尔本	huo er ben	1
+霍尔特尔	huo er te er	1
+霍尔达	huo er da	1
+霍尼克	huo ni ke	1
+霍左夫斯基	huo zuo fu si ji	1
+霍斯利	huo si li	1
+霍普夫	huo pu fu	1
+霍森普德	huo sen pu de	1
+霍洛维次	huo luo wei ci	1
+霍瑙尔	huo nao er	1
+霍米流斯	huo mi liu si	1
+霍维尔	huo wei er	1
+霍荷洛夫	huo he luo fu	1
+霍莱瑟	huo lai se	1
+霍薇尔	huo wei er	1
+霍迪诺特	huo di nuo te	1
+韦克芙瑞德	wei ke fu rui de	1
+韦希涅格拉德斯基	wei xi nie ge la de si ji	1
+韦托尔	wei tuo er	1
+韦欧塔	wei ou ta	1
+韦欧第	wei ou di	1
+韦欧雷特	wei ou lei te	1
+韦瑞特	wei rui te	1
+韦瑟悌	wei se ti	1
+韦登巴赫	wei deng ba he	1
+韦维耶	wei wei ye	1
+韦薇安	wei wei an	1
+韩尼凯能	han ni kai neng	1
+韩德勒	han de le	1
+韩德福特	han de fu te	1
+韩德辛	han de xin	1
+韩德雷	han de lei	1
+须川展也	xu chuan zhan ye	1
+顾尔惠斯	gu er hui si	1
+顾尔达	gu er da	1
+顾布兰森	gu bu lan sen	1
+顾森斯	gu sen si	1
+顾达尔	gu da er	1
+马丝特森	ma si te sen	1
+马代尔纳	ma dai er na	1
+马代托雅	ma dai tuo ya	1
+马伊内里欧	ma yi nei li ou	1
+马伊纳第	ma yi na di	1
+马伦济欧	ma lun ji ou	1
+马克拉斯	ma ke la si	1
+马克维奇	ma ke wei qi	1
+马克贝丝	ma ke bei si	1
+马克隆	ma ke long	1
+马内克	ma nei ke	1
+马利纳	ma li na	1
+马加洛夫	ma jia luo fu	1
+马努利	ma nu li	1
+马千特	ma qian te	1
+马协森	ma xie sen	1
+马图斯	ma tu si	1
+马夏克	ma xia ke	1
+马夏斯	ma xia si	1
+马奴基扬	ma nu ji yang	1
+马尔可	ma er ke	1
+马尔姆斯汀	ma er mu si ting	1
+马尔替	ma er ti	1
+马尔果	ma er guo	1
+马尔腾	ma er teng	1
+马尔道尼	ma er dao ni	1
+马尔香	ma er xiang	1
+马尼亚尔	ma ni ya er	1
+马希纳	ma xi na	1
+马席克	ma xi ke	1
+马库金斯基	ma ku jin si ji	1
+马彻特	ma che te	1
+马德尔	ma de er	1
+马恰迪克	ma qia di ke	1
+马悌内里	ma ti nei li	1
+马悌农	ma ti nong	1
+马悌努	ma ti nu	1
+马悌尼	ma ti ni	1
+马悌拉诺	ma ti la nuo	1
+马悌斯	ma ti si	1
+马悌能	ma ti neng	1
+马悌诺	ma ti nuo	1
+马拉廷	ma la ting	1
+马拉纽	ma la niu	1
+马捷尔	ma jie er	1
+马撒拉尼	ma sa la ni	1
+马斯凯洛尼	ma si kai luo ni	1
+马斯卡利	ma si ka li	1
+马易雍	ma yi yong	1
+马札斯	ma zha si	1
+马杰纳	ma jie na	1
+马格尼尼	ma ge ni ni	1
+马洛内	ma luo nei	1
+马洛维奇	ma luo wei qi	1
+马济斯	ma ji si	1
+马特伊	ma te yi	1
+马特兰	ma te lan	1
+马特宗	ma te zong	1
+马玲格	ma ling ge	1
+马纳森	ma na sen	1
+马纽耶尔	ma niu ye er	1
+马莉布兰	ma li bu lan	1
+马蒂丝	ma di si	1
+马诺瓦达	ma nuo wa da	1
+马连格柔	ma lian ge rou	1
+马里奥特	ma li ao te	1
+马里欧	ma li ou	1
+马雅尼	ma ya ni	1
+马雷夏尔	ma lei xia er	1
+高丝菲尔德	gao si fei er de	1
+高桥悠治	gao qiao you zhi	1
+高桥鲇生	gao qiao nian sheng	1
+魏丝特莉斯	wei si te li si	1
+魏伊瓦诺夫斯基	wei yi wa nuo fu si ji	1
+魏伦雷斯	wei lun lei si	1
+魏克兰	wei ke lan	1
+魏克曼	wei ke man	1
+魏克汉	wei ke han	1
+魏克迈斯特	wei ke mai si te	1
+魏兰德	wei lan de	1
+魏内加斯	wei nei jia si	1
+魏多普	wei duo pu	1
+魏尔可	wei er ke	1
+魏尔希	wei er xi	1
+魏尔特	wei er te	1
+魏希特	wei xi te	1
+魏拉克	wei la ke	1
+魏斯加伯尔	wei si jia bo er	1
+魏斯托夫斯基	wei si tuo fu si ji	1
+魏斯特加德	wei si te jia de	1
+魏斯特林克	wei si te lin ke	1
+魏斯特霍夫	wei si te huo fu	1
+魏斯特鲁普	wei si te lu pu	1
+魏斯高	wei si gao	1
+魏杰尔	wei jie er	1
+魏格流士	wei ge liu shi	1
+魏瑟理	wei se li	1
+魏蒂希	wei di xi	1
+魏迪格	wei di ge	1
+鲁岱尔	lu dai er	1
+鲁德丝朵芙	lu de si duo fu	1
+鲁德哈尔	lu de ha er	1
+鲁德斯	lu de si	1
+鲁毕尼	lu bi ni	1
+鲍尔特	bao er te	1
+鲍格内特	bao ge nei te	1
+麦克拉肯	mai ke la ken	1
+麦克法伦	mai ke fa lun	1
+麦克肯	mai ke ken	1
+麦克道纳	mai ke dao na	1
+麦多纳	mai duo na	1
+麦尔斯	mai er si	1
+麦布莱德	mai bu lai de	1
+麦康琪	mai kang qi	1
+麦斯基	mai si ji	1
+麦洛斯基	mai luo si ji	1
+麦瑙特	mai nao te	1
+麦瑟德	mai se de	1
+麦盖尔	mai gai er	1
+麦西洛夫	mai xi luo fu	1
+麦贝斯	mai bei si	1
+麦金泰	mai jin tai	1
+麦雅尔	mai ya er	1
+麦马努斯	mai ma nu si	1
+麦黛拉	mai dai la	1
+黎保皮耶列	li bao pi ye lie	1
+黎恰瑞莉	li qia rui li	1
+黎诺德	li nuo de	1
+黑伦达尔	hei lun da er	1
+黑克尔	hei ke er	1
+黑利威尔	hei li wei er	1
+黑厝根贝尔格	hei cuo gen bei er ge	1
+黑吉考克	hei ji kao ke	1
+黑姆赫兹	hei mu he zi	1
+黑尔姆	hei er mu	1
+黑尔曼	hei er man	1
+黑尔次	hei er ci	1
+黑拉德	hei la de	1
+黑拉迪	hei la di	1
+黑斯波斯	hei si bo si	1
+黑普斯	hei pu si	1
+黑普纳	hei pu na	1
+黑毕希	hei bi xi	1
+黑特尔	hei te er	1
+黑纳迪	hei na di	1
+黑赫特	hei he te	1
+黛尔内施	dai er nei shi	1
+黛敏郎	dai min lang	1
+龚贝尔	gong bei er	1

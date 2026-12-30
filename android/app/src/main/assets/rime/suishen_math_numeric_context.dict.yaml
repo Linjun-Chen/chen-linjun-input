@@ -1,0 +1,11 @@
+# LibreMath (CC BY 4.0) adapted for Suishen Input
+# https://libremath.cn/license/
+# Original pages are listed by entry in licenses/suishen-dictionary/libremath-sources.json
+---
+name: suishen_math_numeric_context
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+分母不能	fen mu bu neng	3500
+为零	wei ling	14000

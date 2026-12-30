@@ -1,0 +1,16 @@
+# Sources: licenses/suishen-dictionary/SOURCES.md
+---
+name: suishen_expansion_b256_thuocl
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+猜数字游戏	cai shu zi you xi	1
+达海林	da hai lin	1
+打破沙锅问到底	da po sha guo wen dao di	1
+大数据培训	da shu ju pei xun	1
+弗朗西斯培根	fu lang xi si pei gen	1
+李祖望	li zu wang	1
+铁木耳	tie mu er	1
+西蒙玻利瓦尔	xi meng bo li wa er	1
+信世昌	xin shi chang	1

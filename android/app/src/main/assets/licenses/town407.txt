@@ -1,0 +1,6 @@
+街道、社区和乡村名称 · Chinese locality names
+© OpenStreetMap contributors, ODbL 1.0. Geofabrik China extract. https://www.openstreetmap.org/copyright
+https://download.geofabrik.de/asia/china/china-261212.osm.pbf
+https://opendatacommons.org/licenses/odbl/1-0/
+本批衍生地名数据按 ODbL 1.0 提供。取公开地名，与地图标注拼写交叉核对后生成全拼、小鹤双拼和部分末尾简写，排除已有词与冲突码。无设备定位数据。
+Derived data under ODbL 1.0. Public place names with corroborated spellings. Exact pinyin, Flypy and selected suffix shortcuts. Prior labels and occupied spellings excluded. No device locations.

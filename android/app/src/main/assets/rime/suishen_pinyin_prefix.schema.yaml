@@ -1,0 +1,17 @@
+schema:
+  schema_id: suishen_pinyin_prefix
+  name: Pinyin prefixes
+  version: "1"
+
+speller:
+  alphabet: abcdefghijklmnopqrstuvwxyz
+  delimiter: " '"
+  algebra:
+    - derive/^([bpmfdtnlgkhjqxrzcsyw][aeiouv]).+$/$1/
+    - derive/^([zcs]h[aeiouv]).+$/$1/
+    - abbrev/^([bpmfdtnlgkhjqxrzcsyw]).+$/$1/
+    - abbrev/^([zcs]h).+$/$1/
+
+translator:
+  dictionary: rime_ice
+  prism: suishen_pinyin_prefix

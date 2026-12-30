@@ -1,0 +1,4530 @@
+{
+  "baseline": "331d16903a7ada2ad330aff84abe2edd993f717824159d891c0c56aab2d0fa01",
+  "catalog": "be016d2f4f806d7abd183922cf5c1b229b5dc29782052d610380ac0995e380f2",
+  "excluded": [],
+  "fixture": "cdb8323bfe858f82c6adb8b7c67ba03cfb46e1e41861157ad68cf049468e712f",
+  "observed_fuzzy_readings": {
+    "世俗界": "shi su jie",
+    "苏州": "su zhou"
+  },
+  "ranking_rules": [
+    {
+      "aliases": [
+        "放成",
+        "方成"
+      ],
+      "full": [
+        "fang",
+        "cheng"
+      ],
+      "left": [
+        "一条",
+        "两条",
+        "三条",
+        "四条",
+        "五条",
+        "六条",
+        "七条",
+        "八条",
+        "九条",
+        "几条",
+        "每条",
+        "那条",
+        "这条",
+        "多条",
+        "数条",
+        "各条",
+        "解出",
+        "求解",
+        "原"
+      ],
+      "left_has": [],
+      "near": [
+        "解集",
+        "交集",
+        "不等式",
+        "未知数",
+        "分母",
+        "实数解",
+        "等号",
+        "无穷多组解",
+        "系数",
+        "求根"
+      ],
+      "reading": "fang cheng",
+      "right": [],
+      "word": "方程",
+      "xiaohe": [
+        "fh",
+        "ig"
+      ]
+    },
+    {
+      "aliases": [
+        "不等世界级",
+        "不等世界机",
+        "不等世界极"
+      ],
+      "full": [
+        "bu",
+        "deng",
+        "shi",
+        "jie",
+        "ji"
+      ],
+      "left": [
+        "原",
+        "个",
+        "组",
+        "条",
+        "这些",
+        "这类"
+      ],
+      "left_has": [],
+      "near": [],
+      "reading": "bu deng shi jie ji",
+      "right": [],
+      "word": "不等式解集",
+      "xiaohe": [
+        "bu",
+        "dg",
+        "ui",
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "不等世界级",
+        "不等世界机",
+        "不等世界极"
+      ],
+      "full": [
+        "bu",
+        "deng",
+        "shi",
+        "jie",
+        "ji"
+      ],
+      "left": [],
+      "left_has": [],
+      "near": [],
+      "reading": "bu deng shi jie ji",
+      "right": [
+        "的公共部分",
+        "可以用",
+        "分成",
+        "在数轴",
+        "写成"
+      ],
+      "word": "不等式解集",
+      "xiaohe": [
+        "bu",
+        "dg",
+        "ui",
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "阶级",
+        "阶极",
+        "结集",
+        "解机",
+        "解级",
+        "界级",
+        "接机",
+        "街机",
+        "借机"
+      ],
+      "full": [
+        "jie",
+        "ji"
+      ],
+      "left": [
+        "不等式的",
+        "不等式",
+        "方程的",
+        "方程组的",
+        "方程组",
+        "等式的"
+      ],
+      "left_has": [],
+      "near": [],
+      "reading": "jie ji",
+      "right": [],
+      "word": "解集",
+      "xiaohe": [
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "阶级",
+        "阶极",
+        "解级"
+      ],
+      "full": [
+        "jie",
+        "ji"
+      ],
+      "left": [
+        "条件的",
+        "限制的"
+      ],
+      "left_has": [
+        "满足"
+      ],
+      "near": [],
+      "reading": "jie ji",
+      "right": [
+        "怎么表示",
+        "怎么求",
+        "要怎么求",
+        "有多少项",
+        "只有一个数",
+        "可以为空",
+        "是空集"
+      ],
+      "word": "解集",
+      "xiaohe": [
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "阶级",
+        "阶极",
+        "解级"
+      ],
+      "full": [
+        "jie",
+        "ji"
+      ],
+      "left": [],
+      "left_has": [
+        "求得的",
+        "所得的"
+      ],
+      "near": [
+        "方程",
+        "不等式",
+        "闭区间",
+        "开区间",
+        "数轴"
+      ],
+      "reading": "jie ji",
+      "right": [],
+      "word": "解集",
+      "xiaohe": [
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "阶级",
+        "阶极",
+        "解级"
+      ],
+      "full": [
+        "jie",
+        "ji"
+      ],
+      "left": [
+        "最后的",
+        "最终",
+        "所得的",
+        "这个"
+      ],
+      "left_has": [],
+      "near": [
+        "数轴",
+        "端点",
+        "零点",
+        "开区间",
+        "闭区间",
+        "不等式",
+        "方程",
+        "集合"
+      ],
+      "reading": "jie ji",
+      "right": [
+        "包含",
+        "包括",
+        "不包含",
+        "不包括",
+        "要排除",
+        "需要排除",
+        "要标到",
+        "的上端点",
+        "的下端点",
+        "的范围",
+        "范围"
+      ],
+      "word": "解集",
+      "xiaohe": [
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "阶级",
+        "阶极",
+        "解级"
+      ],
+      "full": [
+        "jie",
+        "ji"
+      ],
+      "left": [
+        "最终",
+        "最后的",
+        "这个",
+        "所得的"
+      ],
+      "left_has": [],
+      "near": [
+        "最右边的点",
+        "最左边的点",
+        "原点",
+        "零点"
+      ],
+      "reading": "jie ji",
+      "right": [
+        "要排除",
+        "需要排除",
+        "要标到"
+      ],
+      "word": "解集",
+      "xiaohe": [
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "苏州",
+        "数周",
+        "树轴"
+      ],
+      "full": [
+        "shu",
+        "zhou"
+      ],
+      "left": [],
+      "left_has": [],
+      "near": [
+        "解集",
+        "端点",
+        "原点",
+        "零点",
+        "不等式",
+        "一个开区间",
+        "两个区间",
+        "闭区间",
+        "半开区间",
+        "方程"
+      ],
+      "reading": "shu zhou",
+      "right": [
+        "上",
+        "左边",
+        "右边",
+        "的最",
+        "的右",
+        "的左",
+        "右侧",
+        "左侧",
+        "的原点",
+        "的零点",
+        "最右边",
+        "最左边"
+      ],
+      "word": "数轴",
+      "xiaohe": [
+        "uu",
+        "vz"
+      ]
+    },
+    {
+      "aliases": [
+        "苏州",
+        "数周",
+        "树轴"
+      ],
+      "full": [
+        "shu",
+        "zhou"
+      ],
+      "left": [
+        "排除"
+      ],
+      "left_has": [
+        "最终",
+        "最后的"
+      ],
+      "near": [],
+      "reading": "shu zhou",
+      "right": [
+        "最右边的点",
+        "最左边的点"
+      ],
+      "word": "数轴",
+      "xiaohe": [
+        "uu",
+        "vz"
+      ]
+    },
+    {
+      "aliases": [
+        "苏州",
+        "数周",
+        "树轴"
+      ],
+      "full": [
+        "shu",
+        "zhou"
+      ],
+      "left": [
+        "用"
+      ],
+      "left_has": [],
+      "near": [
+        "解集",
+        "端点",
+        "不等式",
+        "开区间",
+        "闭区间"
+      ],
+      "reading": "shu zhou",
+      "right": [
+        "标出",
+        "标记",
+        "画出"
+      ],
+      "word": "数轴",
+      "xiaohe": [
+        "uu",
+        "vz"
+      ]
+    },
+    {
+      "aliases": [
+        "世俗界",
+        "十数节",
+        "事舒解",
+        "事数解",
+        "世数解",
+        "实数界"
+      ],
+      "full": [
+        "shi",
+        "shu",
+        "jie"
+      ],
+      "left": [
+        "没有",
+        "全部",
+        "所有",
+        "求得",
+        "求出",
+        "无",
+        "唯一的"
+      ],
+      "left_has": [],
+      "near": [
+        "方程",
+        "不等式",
+        "等式",
+        "求根",
+        "取值",
+        "分母"
+      ],
+      "reading": "shi shu jie",
+      "right": [],
+      "word": "实数解",
+      "xiaohe": [
+        "ui",
+        "uu",
+        "jp"
+      ]
+    },
+    {
+      "aliases": [
+        "并级",
+        "并既",
+        "丙级",
+        "病急",
+        "并及",
+        "并记"
+      ],
+      "full": [
+        "bing",
+        "ji"
+      ],
+      "left": [
+        "求",
+        "取",
+        "算",
+        "的",
+        "写出"
+      ],
+      "left_has": [],
+      "near": [
+        "两个集合",
+        "三个集合",
+        "元素",
+        "区间",
+        "交集",
+        "解集"
+      ],
+      "reading": "bing ji",
+      "right": [],
+      "word": "并集",
+      "xiaohe": [
+        "bk",
+        "ji"
+      ]
+    },
+    {
+      "aliases": [
+        "叫级",
+        "叫极",
+        "胶剂",
+        "交机",
+        "交际",
+        "交寄"
+      ],
+      "full": [
+        "jiao",
+        "ji"
+      ],
+      "left": [
+        "求",
+        "取",
+        "算",
+        "的",
+        "这个"
+      ],
+      "left_has": [],
+      "near": [
+        "区间",
+        "集合",
+        "元素",
+        "解集",
+        "不等式",
+        "公共部分"
+      ],
+      "reading": "jiao ji",
+      "right": [
+        "里",
+        "只有",
+        "包含",
+        "等于",
+        "是",
+        "为空",
+        "的元素"
+      ],
+      "word": "交集",
+      "xiaohe": [
+        "jn",
+        "ji"
+      ]
+    }
+  ],
+  "review": "3264b4d47260798edcac19243b88761180620c1f827eb2e01285b795498f9497",
+  "selected": [
+    {
+      "category": "algebra",
+      "full": [
+        "yi",
+        "yuan",
+        "er",
+        "ci",
+        "fang",
+        "cheng",
+        "ying",
+        "yong"
+      ],
+      "reading": "yi yuan er ci fang cheng ying yong",
+      "urls": [
+        "https://libremath.cn/problem/zeng-zhang-lu-mu-ti"
+      ],
+      "word": "一元二次方程应用",
+      "xiaohe": [
+        "yi",
+        "yr",
+        "er",
+        "ci",
+        "fh",
+        "ig",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "bu",
+        "deng",
+        "shi",
+        "de",
+        "xing",
+        "zhi",
+        "yu",
+        "jie",
+        "ji"
+      ],
+      "reading": "bu deng shi de xing zhi yu jie ji",
+      "urls": [
+        "https://libremath.cn/formula/bu-deng-shi-xing-zhi-yu-jie-ji"
+      ],
+      "word": "不等式的性质与解集",
+      "xiaohe": [
+        "bu",
+        "dg",
+        "ui",
+        "de",
+        "xk",
+        "vi",
+        "yu",
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "bu",
+        "deng",
+        "shi",
+        "zu",
+        "jie",
+        "ji"
+      ],
+      "reading": "bu deng shi zu jie ji",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu"
+      ],
+      "word": "不等式组解集",
+      "xiaohe": [
+        "bu",
+        "dg",
+        "ui",
+        "zu",
+        "jp",
+        "ji"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "er",
+        "ci",
+        "han",
+        "shu",
+        "ying",
+        "yong"
+      ],
+      "reading": "er ci han shu ying yong",
+      "urls": [
+        "https://libremath.cn/problem/li-run-zui-zhi-mu-ti"
+      ],
+      "word": "二次函数应用",
+      "xiaohe": [
+        "er",
+        "ci",
+        "hj",
+        "uu",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "han",
+        "shu",
+        "de",
+        "ji",
+        "ben",
+        "xing",
+        "zhi"
+      ],
+      "reading": "han shu de ji ben xing zhi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-han-shu-de-gai-nian-yu-xing-zhi"
+      ],
+      "word": "函数的基本性质",
+      "xiaohe": [
+        "hj",
+        "uu",
+        "de",
+        "ji",
+        "bf",
+        "xk",
+        "vi"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "han",
+        "shu",
+        "de",
+        "biao",
+        "shi",
+        "fa"
+      ],
+      "reading": "han shu de biao shi fa",
+      "urls": [
+        "https://libremath.cn/textbook/jijiao-baxia-han-shu",
+        "https://libremath.cn/textbook/qingdao-baxia-han-shu",
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-han-shu-de-gai-nian-yu-xing-zhi"
+      ],
+      "word": "函数的表示法",
+      "xiaohe": [
+        "hj",
+        "uu",
+        "de",
+        "bn",
+        "ui",
+        "fa"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "gong",
+        "shi",
+        "fa",
+        "yin",
+        "shi",
+        "fen",
+        "jie"
+      ],
+      "reading": "gong shi fa yin shi fen jie",
+      "urls": [
+        "https://libremath.cn/textbook/beijing-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/beishida-baxia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/jijiao-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/lujiao-bashang-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/qingdao-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/renjiao-bashang-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/suke-baxia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/xiangjiao-bashang-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/zhejiao-qixia-yin-shi-fen-jie"
+      ],
+      "word": "公式法因式分解",
+      "xiaohe": [
+        "gs",
+        "ui",
+        "fa",
+        "yb",
+        "ui",
+        "ff",
+        "jp"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "dan",
+        "xiang",
+        "shi",
+        "yu",
+        "dan",
+        "xiang",
+        "shi",
+        "xiang",
+        "cheng"
+      ],
+      "reading": "dan xiang shi yu dan xiang shi xiang cheng",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/huashida-bashang-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/lujiao-liuxia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/qingdao-qixia-zheng-shi-de-cheng-fa-yu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-bashang-zhengshi-chengfa",
+        "https://libremath.cn/textbook/suke-qixia-zheng-shi-cheng-fa",
+        "https://libremath.cn/textbook/xiangjiao-qixia-zheng-shi-de-cheng-fa",
+        "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+      ],
+      "word": "单项式与单项式相乘",
+      "xiaohe": [
+        "dj",
+        "xl",
+        "ui",
+        "yu",
+        "dj",
+        "xl",
+        "ui",
+        "xl",
+        "ig"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "dan",
+        "xiang",
+        "shi",
+        "yu",
+        "duo",
+        "xiang",
+        "shi",
+        "xiang",
+        "cheng"
+      ],
+      "reading": "dan xiang shi yu duo xiang shi xiang cheng",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/huashida-bashang-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/lujiao-liuxia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/qingdao-qixia-zheng-shi-de-cheng-fa-yu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-bashang-zhengshi-chengfa",
+        "https://libremath.cn/textbook/suke-qixia-zheng-shi-cheng-fa",
+        "https://libremath.cn/textbook/xiangjiao-qixia-zheng-shi-de-cheng-fa",
+        "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+      ],
+      "word": "单项式与多项式相乘",
+      "xiaohe": [
+        "dj",
+        "xl",
+        "ui",
+        "yu",
+        "do",
+        "xl",
+        "ui",
+        "xl",
+        "ig"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "tong",
+        "di",
+        "shu",
+        "mi",
+        "de",
+        "cheng",
+        "fa"
+      ],
+      "reading": "tong di shu mi de cheng fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/huashida-bashang-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/jijiao-qixia-zheng-shi-de-cheng-fa",
+        "https://libremath.cn/textbook/lujiao-liuxia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/qingdao-qixia-zheng-shi-de-cheng-fa-yu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-bashang-zhengshi-chengfa",
+        "https://libremath.cn/textbook/suke-qixia-mi-de-yun-suan",
+        "https://libremath.cn/textbook/xiangjiao-qixia-zheng-shi-de-cheng-fa",
+        "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+      ],
+      "word": "同底数幂的乘法",
+      "xiaohe": [
+        "ts",
+        "di",
+        "uu",
+        "mi",
+        "de",
+        "ig",
+        "fa"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "tong",
+        "di",
+        "shu",
+        "mi",
+        "de",
+        "chu",
+        "fa"
+      ],
+      "reading": "tong di shu mi de chu fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/huashida-bashang-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/jijiao-qixia-zheng-shi-de-cheng-fa",
+        "https://libremath.cn/textbook/qingdao-qixia-zheng-shi-de-cheng-fa-yu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-bashang-zhengshi-chengfa",
+        "https://libremath.cn/textbook/suke-qixia-mi-de-yun-suan",
+        "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+      ],
+      "word": "同底数幂的除法",
+      "xiaohe": [
+        "ts",
+        "di",
+        "uu",
+        "mi",
+        "de",
+        "iu",
+        "fa"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "fu",
+        "shu",
+        "de",
+        "san",
+        "jiao",
+        "biao",
+        "shi"
+      ],
+      "reading": "fu shu de san jiao biao shi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-fu-shu"
+      ],
+      "word": "复数的三角表示",
+      "xiaohe": [
+        "fu",
+        "uu",
+        "de",
+        "sj",
+        "jn",
+        "bn",
+        "ui"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "fu",
+        "shu",
+        "de",
+        "si",
+        "ze",
+        "yun",
+        "suan"
+      ],
+      "reading": "fu shu de si ze yun suan",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-fu-shu"
+      ],
+      "word": "复数的四则运算",
+      "xiaohe": [
+        "fu",
+        "uu",
+        "de",
+        "si",
+        "ze",
+        "yy",
+        "sr"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "duo",
+        "xiang",
+        "shi",
+        "yu",
+        "duo",
+        "xiang",
+        "shi",
+        "xiang",
+        "cheng"
+      ],
+      "reading": "duo xiang shi yu duo xiang shi xiang cheng",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/huashida-bashang-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/lujiao-liuxia-zheng-shi-de-cheng-chu",
+        "https://libremath.cn/textbook/qingdao-qixia-zheng-shi-de-cheng-fa-yu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-bashang-zhengshi-chengfa",
+        "https://libremath.cn/textbook/suke-qixia-zheng-shi-cheng-fa",
+        "https://libremath.cn/textbook/xiangjiao-qixia-zheng-shi-de-cheng-fa",
+        "https://libremath.cn/textbook/zhejiao-qixia-zheng-shi-de-cheng-chu"
+      ],
+      "word": "多项式与多项式相乘",
+      "xiaohe": [
+        "do",
+        "xl",
+        "ui",
+        "yu",
+        "do",
+        "xl",
+        "ui",
+        "xl",
+        "ig"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "wan",
+        "quan",
+        "ping",
+        "fang",
+        "gong",
+        "shi",
+        "yin",
+        "shi",
+        "fen",
+        "jie"
+      ],
+      "reading": "wan quan ping fang gong shi yin shi fen jie",
+      "urls": [
+        "https://libremath.cn/textbook/beijing-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/beishida-baxia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/qingdao-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/renjiao-bashang-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/suke-baxia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/zhejiao-qixia-yin-shi-fen-jie"
+      ],
+      "word": "完全平方公式因式分解",
+      "xiaohe": [
+        "wj",
+        "qr",
+        "pk",
+        "fh",
+        "gs",
+        "ui",
+        "yb",
+        "ui",
+        "ff",
+        "jp"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "shi",
+        "shu",
+        "yu",
+        "shu",
+        "zhou"
+      ],
+      "reading": "shi shu yu shu zhou",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-bashang-shi-shu",
+        "https://libremath.cn/textbook/suke-bashang-shi-shu-chu-bu-ren-shi",
+        "https://libremath.cn/textbook/zhejiao-qishang-shi-shu"
+      ],
+      "word": "实数与数轴",
+      "xiaohe": [
+        "ui",
+        "uu",
+        "yu",
+        "uu",
+        "vz"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "shi",
+        "ji",
+        "wen",
+        "ti",
+        "yu",
+        "fan",
+        "bi",
+        "li",
+        "han",
+        "shu"
+      ],
+      "reading": "shi ji wen ti yu fan bi li han shu",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-jiushang-fan-bi-li-han-shu",
+        "https://libremath.cn/textbook/qingdao-jiuxia-fan-bi-li-han-shu",
+        "https://libremath.cn/textbook/renjiao-jiushang-fan-bi-li-han-shu",
+        "https://libremath.cn/textbook/suke-jiushang-fan-bi-li-han-shu",
+        "https://libremath.cn/textbook/zhejiao-baxia-fan-bi-li-han-shu"
+      ],
+      "word": "实际问题与反比例函数",
+      "xiaohe": [
+        "ui",
+        "ji",
+        "wf",
+        "ti",
+        "yu",
+        "fj",
+        "bi",
+        "li",
+        "hj",
+        "uu"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "dao",
+        "shu",
+        "de",
+        "yun",
+        "suan"
+      ],
+      "reading": "dao shu de yun suan",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-xuanbi-er-dao-shu-ji-qi-ying-yong"
+      ],
+      "word": "导数的运算",
+      "xiaohe": [
+        "dc",
+        "uu",
+        "de",
+        "yy",
+        "sr"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "ping",
+        "fang",
+        "cha",
+        "gong",
+        "shi",
+        "yin",
+        "shi",
+        "fen",
+        "jie"
+      ],
+      "reading": "ping fang cha gong shi yin shi fen jie",
+      "urls": [
+        "https://libremath.cn/textbook/beijing-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/beishida-baxia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/qingdao-qixia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/renjiao-bashang-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/suke-baxia-yin-shi-fen-jie",
+        "https://libremath.cn/textbook/zhejiao-qixia-yin-shi-fen-jie"
+      ],
+      "word": "平方差公式因式分解",
+      "xiaohe": [
+        "pk",
+        "fh",
+        "ia",
+        "gs",
+        "ui",
+        "yb",
+        "ui",
+        "ff",
+        "jp"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "zhi",
+        "shu",
+        "han",
+        "shu",
+        "tu",
+        "xiang"
+      ],
+      "reading": "zhi shu han shu tu xiang",
+      "urls": [
+        "https://libremath.cn/def/zheng-tai-fen-bu"
+      ],
+      "word": "指数函数图象",
+      "xiaohe": [
+        "vi",
+        "uu",
+        "hj",
+        "uu",
+        "tu",
+        "xl"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "ji",
+        "zhi",
+        "dian",
+        "pian",
+        "yi",
+        "wen",
+        "ti"
+      ],
+      "reading": "ji zhi dian pian yi wen ti",
+      "urls": [
+        "https://libremath.cn/problem/ji-zhi-dian-pian-yi-mu-ti"
+      ],
+      "word": "极值点偏移问题",
+      "xiaohe": [
+        "ji",
+        "vi",
+        "dm",
+        "pm",
+        "yi",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "qiu",
+        "li",
+        "xin",
+        "lv",
+        "fan",
+        "wei"
+      ],
+      "reading": "qiu li xin lv fan wei",
+      "urls": [
+        "https://libremath.cn/problem/yuan-zhui-qu-xian-li-xin-lv-qiu-fa"
+      ],
+      "word": "求离心率范围",
+      "xiaohe": [
+        "qq",
+        "li",
+        "xb",
+        "lv",
+        "fj",
+        "ww"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "deng",
+        "shi",
+        "xing",
+        "zhi"
+      ],
+      "reading": "deng shi xing zhi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-yi-yuan-er-ci-han-shu-fang-cheng-he-bu-deng-shi"
+      ],
+      "word": "等式性质",
+      "xiaohe": [
+        "dg",
+        "ui",
+        "xk",
+        "vi"
+      ]
+    },
+    {
+      "category": "algebra",
+      "full": [
+        "jie",
+        "ji",
+        "kou",
+        "jue"
+      ],
+      "reading": "jie ji kou jue",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu"
+      ],
+      "word": "解集口诀",
+      "xiaohe": [
+        "jp",
+        "ji",
+        "kz",
+        "jt"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "yi",
+        "ge",
+        "shu",
+        "chu",
+        "yi",
+        "fen",
+        "shu"
+      ],
+      "reading": "yi ge shu chu yi fen shu",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-liushang-fen-shu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-liushang-fen-shu-chu-fa"
+      ],
+      "word": "一个数除以分数",
+      "xiaohe": [
+        "yi",
+        "ge",
+        "uu",
+        "iu",
+        "yi",
+        "ff",
+        "uu"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "yi",
+        "yi",
+        "nei",
+        "shu",
+        "de",
+        "xie",
+        "fa"
+      ],
+      "reading": "yi yi nei shu de xie fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-ren-shi-geng-da-de-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-da-shu-de-ren-shi"
+      ],
+      "word": "亿以内数的写法",
+      "xiaohe": [
+        "yi",
+        "yi",
+        "nw",
+        "uu",
+        "de",
+        "xp",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "yi",
+        "yi",
+        "nei",
+        "shu",
+        "de",
+        "da",
+        "xiao",
+        "bi",
+        "jiao"
+      ],
+      "reading": "yi yi nei shu de da xiao bi jiao",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-ren-shi-geng-da-de-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-da-shu-de-ren-shi"
+      ],
+      "word": "亿以内数的大小比较",
+      "xiaohe": [
+        "yi",
+        "yi",
+        "nw",
+        "uu",
+        "de",
+        "da",
+        "xn",
+        "bi",
+        "jn"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "yi",
+        "yi",
+        "nei",
+        "shu",
+        "de",
+        "gai",
+        "xie"
+      ],
+      "reading": "yi yi nei shu de gai xie",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-ren-shi-geng-da-de-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-da-shu-de-ren-shi"
+      ],
+      "word": "亿以内数的改写",
+      "xiaohe": [
+        "yi",
+        "yi",
+        "nw",
+        "uu",
+        "de",
+        "gd",
+        "xp"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "yi",
+        "yi",
+        "nei",
+        "shu",
+        "de",
+        "du",
+        "fa"
+      ],
+      "reading": "yi yi nei shu de du fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-ren-shi-geng-da-de-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-da-shu-de-ren-shi"
+      ],
+      "word": "亿以内数的读法",
+      "xiaohe": [
+        "yi",
+        "yi",
+        "nw",
+        "uu",
+        "de",
+        "du",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "fen",
+        "shu",
+        "de",
+        "jian",
+        "dan",
+        "ying",
+        "yong"
+      ],
+      "reading": "fen shu de jian dan ying yong",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanshang-fen-shu-de-chu-bu-ren-shi"
+      ],
+      "word": "分数的简单应用",
+      "xiaohe": [
+        "ff",
+        "uu",
+        "de",
+        "jm",
+        "dj",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "fen",
+        "shu",
+        "de",
+        "jian",
+        "dan",
+        "ji",
+        "suan"
+      ],
+      "reading": "fen shu de jian dan ji suan",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanshang-fen-shu-de-chu-bu-ren-shi"
+      ],
+      "word": "分数的简单计算",
+      "xiaohe": [
+        "ff",
+        "uu",
+        "de",
+        "jm",
+        "dj",
+        "ji",
+        "sr"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "fen",
+        "shu",
+        "chu",
+        "yi",
+        "zheng",
+        "shu"
+      ],
+      "reading": "fen shu chu yi zheng shu",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-liushang-fen-shu-chu-fa",
+        "https://libremath.cn/textbook/renjiao-liushang-fen-shu-chu-fa"
+      ],
+      "word": "分数除以整数",
+      "xiaohe": [
+        "ff",
+        "uu",
+        "iu",
+        "yi",
+        "vg",
+        "uu"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "jia",
+        "jian",
+        "fa",
+        "ge",
+        "bu",
+        "fen",
+        "jian",
+        "de",
+        "guan",
+        "xi"
+      ],
+      "reading": "jia jian fa ge bu fen jian de guan xi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-erxia-wan-yi-nei-de-jia-fa-he-jian-fa"
+      ],
+      "word": "加减法各部分间的关系",
+      "xiaohe": [
+        "jx",
+        "jm",
+        "fa",
+        "ge",
+        "bu",
+        "ff",
+        "jm",
+        "de",
+        "gr",
+        "xi"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "dan",
+        "wei",
+        "fen",
+        "shu"
+      ],
+      "reading": "dan wei fen shu",
+      "urls": [
+        "https://libremath.cn/story/fen-shu-shi-zen-me-lai-de"
+      ],
+      "word": "单位分数",
+      "xiaohe": [
+        "dj",
+        "ww",
+        "ff",
+        "uu"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "kou",
+        "suan",
+        "cheng",
+        "fa"
+      ],
+      "reading": "kou suan cheng fa",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanshang-duo-wei-shu-cheng-yi-wei-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-san-wei-shu-cheng-liang-wei-shu"
+      ],
+      "word": "口算乘法",
+      "xiaohe": [
+        "kz",
+        "sr",
+        "ig",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "kou",
+        "suan",
+        "chu",
+        "fa"
+      ],
+      "reading": "kou suan chu fa",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanxia-chu-shu-shi-yi-wei-shu-de-chu-fa",
+        "https://libremath.cn/textbook/renjiao-sishang-chu-shu-shi-liang-wei-shu-de-chu-fa"
+      ],
+      "word": "口算除法",
+      "xiaohe": [
+        "kz",
+        "sr",
+        "iu",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "shang",
+        "shi",
+        "liang",
+        "wei",
+        "shu",
+        "de",
+        "bi",
+        "suan",
+        "chu",
+        "fa"
+      ],
+      "reading": "shang shi liang wei shu de bi suan chu fa",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sishang-chu-shu-shi-liang-wei-shu-de-chu-fa"
+      ],
+      "word": "商是两位数的笔算除法",
+      "xiaohe": [
+        "uh",
+        "ui",
+        "ll",
+        "ww",
+        "uu",
+        "de",
+        "bi",
+        "sr",
+        "iu",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "shang",
+        "de",
+        "bian",
+        "hua",
+        "gui",
+        "lv"
+      ],
+      "reading": "shang de bian hua gui lv",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sishang-chu-shu-shi-liang-wei-shu-de-chu-fa"
+      ],
+      "word": "商的变化规律",
+      "xiaohe": [
+        "uh",
+        "de",
+        "bm",
+        "hx",
+        "gv",
+        "lv"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "xiao",
+        "shu",
+        "yu",
+        "dan",
+        "wei",
+        "huan",
+        "suan"
+      ],
+      "reading": "xiao shu yu dan wei huan suan",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sixia-xiao-shu-de-yi-yi-he-xing-zhi"
+      ],
+      "word": "小数与单位换算",
+      "xiaohe": [
+        "xn",
+        "uu",
+        "yu",
+        "dj",
+        "ww",
+        "hr",
+        "sr"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "xiao",
+        "shu",
+        "jia",
+        "jian",
+        "hun",
+        "he",
+        "yun",
+        "suan"
+      ],
+      "reading": "xiao shu jia jian hun he yun suan",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-wushang-xiao-shu-de-zai-ren-shi-he-jia-jian-fa",
+        "https://libremath.cn/textbook/renjiao-sixia-xiao-shu-de-jia-fa-he-jian-fa"
+      ],
+      "word": "小数加减混合运算",
+      "xiaohe": [
+        "xn",
+        "uu",
+        "jx",
+        "jm",
+        "hy",
+        "he",
+        "yy",
+        "sr"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "xiao",
+        "shu",
+        "de",
+        "jin",
+        "si",
+        "shu"
+      ],
+      "reading": "xiao shu de jin si shu",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sixia-xiao-shu-de-yi-yi-he-xing-zhi"
+      ],
+      "word": "小数的近似数",
+      "xiaohe": [
+        "xn",
+        "uu",
+        "de",
+        "jb",
+        "si",
+        "uu"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "zong",
+        "liang",
+        "yu",
+        "fen",
+        "liang"
+      ],
+      "reading": "zong liang yu fen liang",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-yun-yong-shu-liang-guan-xi-jie-jue-wen-ti"
+      ],
+      "word": "总量与分量",
+      "xiaohe": [
+        "zs",
+        "ll",
+        "yu",
+        "ff",
+        "ll"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "kuo",
+        "hao",
+        "gai",
+        "bian",
+        "you",
+        "xian",
+        "ji"
+      ],
+      "reading": "kuo hao gai bian you xian ji",
+      "urls": [
+        "https://libremath.cn/def/si-ze-yun-suan"
+      ],
+      "word": "括号改变优先级",
+      "xiaohe": [
+        "ko",
+        "hc",
+        "gd",
+        "bm",
+        "yz",
+        "xm",
+        "ji"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "zheng",
+        "shu",
+        "cheng",
+        "chu",
+        "fa"
+      ],
+      "reading": "zheng shu cheng chu fa",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sixia-si-ze-yun-suan"
+      ],
+      "word": "整数乘除法",
+      "xiaohe": [
+        "vg",
+        "uu",
+        "ig",
+        "iu",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "zheng",
+        "shu",
+        "jia",
+        "jian",
+        "fa"
+      ],
+      "reading": "zheng shu jia jian fa",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sixia-si-ze-yun-suan"
+      ],
+      "word": "整数加减法",
+      "xiaohe": [
+        "vg",
+        "uu",
+        "jx",
+        "jm",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "bi",
+        "li",
+        "de",
+        "ying",
+        "yong"
+      ],
+      "reading": "bi li de ying yong",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-liuxia-bi-li"
+      ],
+      "word": "比例的应用",
+      "xiaohe": [
+        "bi",
+        "li",
+        "de",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "bi",
+        "li",
+        "de",
+        "yi",
+        "yi",
+        "he",
+        "ji",
+        "ben",
+        "xing",
+        "zhi"
+      ],
+      "reading": "bi li de yi yi he ji ben xing zhi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-liuxia-bi-li"
+      ],
+      "word": "比例的意义和基本性质",
+      "xiaohe": [
+        "bi",
+        "li",
+        "de",
+        "yi",
+        "yi",
+        "he",
+        "ji",
+        "bf",
+        "xk",
+        "vi"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "qiu",
+        "jin",
+        "si",
+        "shu"
+      ],
+      "reading": "qiu jin si shu",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-ren-shi-geng-da-de-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-da-shu-de-ren-shi"
+      ],
+      "word": "求近似数",
+      "xiaohe": [
+        "qq",
+        "jb",
+        "si",
+        "uu"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "tian",
+        "kuo",
+        "hao",
+        "fa",
+        "ze"
+      ],
+      "reading": "tian kuo hao fa ze",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bashang-zhengshi-chengfa"
+      ],
+      "word": "添括号法则",
+      "xiaohe": [
+        "tm",
+        "ko",
+        "hc",
+        "fa",
+        "ze"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "bai",
+        "fen",
+        "shu",
+        "de",
+        "yi",
+        "yi",
+        "he",
+        "xie",
+        "fa"
+      ],
+      "reading": "bai fen shu de yi yi he xie fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-liushang-bai-fen-shu-de-ren-shi-yu-ying-yong-yi",
+        "https://libremath.cn/textbook/beishida-liushang-zong-fu-xi",
+        "https://libremath.cn/textbook/renjiao-liushang-bai-fen-shu-yi",
+        "https://libremath.cn/textbook/renjiao-liushang-fu-xi-yu-guan-lian"
+      ],
+      "word": "百分数的意义和写法",
+      "xiaohe": [
+        "bd",
+        "ff",
+        "uu",
+        "de",
+        "yi",
+        "yi",
+        "he",
+        "xp",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "ji",
+        "de",
+        "bian",
+        "hua",
+        "gui",
+        "lv"
+      ],
+      "reading": "ji de bian hua gui lv",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-sishang-zheng-shu-cheng-fa-er",
+        "https://libremath.cn/textbook/renjiao-sishang-san-wei-shu-cheng-liang-wei-shu"
+      ],
+      "word": "积的变化规律",
+      "xiaohe": [
+        "ji",
+        "de",
+        "bm",
+        "hx",
+        "gv",
+        "lv"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "bi",
+        "suan",
+        "cheng",
+        "fa"
+      ],
+      "reading": "bi suan cheng fa",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanshang-duo-wei-shu-cheng-yi-wei-shu",
+        "https://libremath.cn/textbook/renjiao-sishang-san-wei-shu-cheng-liang-wei-shu"
+      ],
+      "word": "笔算乘法",
+      "xiaohe": [
+        "bi",
+        "sr",
+        "ig",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "biao",
+        "nei",
+        "cheng",
+        "fa"
+      ],
+      "reading": "biao nei cheng fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-ershang-zong-fu-xi",
+        "https://libremath.cn/textbook/renjiao-ershang-fu-xi-yu-guan-lian"
+      ],
+      "word": "表内乘法",
+      "xiaohe": [
+        "bn",
+        "nw",
+        "ig",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "biao",
+        "nei",
+        "chu",
+        "fa"
+      ],
+      "reading": "biao nei chu fa",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-ershang-zong-fu-xi",
+        "https://libremath.cn/textbook/renjiao-ershang-biao-nei-chu-fa-yi",
+        "https://libremath.cn/textbook/renjiao-ershang-fu-xi-yu-guan-lian"
+      ],
+      "word": "表内除法",
+      "xiaohe": [
+        "bn",
+        "nw",
+        "iu",
+        "fa"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "liang",
+        "de",
+        "ji",
+        "liang"
+      ],
+      "reading": "liang de ji liang",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanshang-fu-xi-yu-guan-lian"
+      ],
+      "word": "量的计量",
+      "xiaohe": [
+        "ll",
+        "de",
+        "ji",
+        "ll"
+      ]
+    },
+    {
+      "category": "arithmetic",
+      "full": [
+        "chu",
+        "fa",
+        "shu",
+        "shi"
+      ],
+      "reading": "chu fa shu shi",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-erxia-chu-fa-de-ying-yong",
+        "https://libremath.cn/textbook/renjiao-erxia-you-yu-shu-de-chu-fa"
+      ],
+      "word": "除法竖式",
+      "xiaohe": [
+        "iu",
+        "fa",
+        "uu",
+        "ui"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "san",
+        "jiao",
+        "han",
+        "shu",
+        "de",
+        "ying",
+        "yong"
+      ],
+      "reading": "san jiao han shu de ying yong",
+      "urls": [
+        "https://libremath.cn/application/dao-hang-yun-dong",
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-san-jiao-han-shu"
+      ],
+      "word": "三角函数的应用",
+      "xiaohe": [
+        "sj",
+        "jn",
+        "hj",
+        "uu",
+        "de",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "san",
+        "jiao",
+        "han",
+        "shu",
+        "de",
+        "gai",
+        "nian"
+      ],
+      "reading": "san jiao han shu de gai nian",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-san-jiao-han-shu"
+      ],
+      "word": "三角函数的概念",
+      "xiaohe": [
+        "sj",
+        "jn",
+        "hj",
+        "uu",
+        "de",
+        "gd",
+        "nm"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "san",
+        "jiao",
+        "xing",
+        "quan",
+        "deng",
+        "de",
+        "pan",
+        "ding"
+      ],
+      "reading": "san jiao xing quan deng de pan ding",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bashang-quan-deng-san-jiao-xing"
+      ],
+      "word": "三角形全等的判定",
+      "xiaohe": [
+        "sj",
+        "jn",
+        "xk",
+        "qr",
+        "dg",
+        "de",
+        "pj",
+        "dk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "san",
+        "jiao",
+        "xing",
+        "gao",
+        "de",
+        "gai",
+        "nian",
+        "yu",
+        "hua",
+        "fa"
+      ],
+      "reading": "san jiao xing gao de gai nian yu hua fa",
+      "urls": [
+        "https://libremath.cn/formula/san-jiao-xing-mian-ji-yu-deng-ji-bian-huan"
+      ],
+      "word": "三角形高的概念与画法",
+      "xiaohe": [
+        "sj",
+        "jn",
+        "xk",
+        "gc",
+        "de",
+        "gd",
+        "nm",
+        "yu",
+        "hx",
+        "fa"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "quan",
+        "deng",
+        "san",
+        "jiao",
+        "xing",
+        "pan",
+        "ding"
+      ],
+      "reading": "quan deng san jiao xing pan ding",
+      "urls": [
+        "https://libremath.cn/theorem/san-shi-du-jiao-zhi-jiao-san-jiao-xing",
+        "https://libremath.cn/theorem/zhi-jiao-san-jiao-xing-xie-bian-zhong-xian"
+      ],
+      "word": "全等三角形判定",
+      "xiaohe": [
+        "qr",
+        "dg",
+        "sj",
+        "jn",
+        "xk",
+        "pj",
+        "dk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "quan",
+        "deng",
+        "san",
+        "jiao",
+        "xing",
+        "de",
+        "xing",
+        "zhi"
+      ],
+      "reading": "quan deng san jiao xing de xing zhi",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-san-jiao-xing",
+        "https://libremath.cn/textbook/jijiao-bashang-quan-deng-san-jiao-xing",
+        "https://libremath.cn/textbook/qingdao-bashang-quan-deng-san-jiao-xing",
+        "https://libremath.cn/textbook/renjiao-bashang-quan-deng-san-jiao-xing",
+        "https://libremath.cn/textbook/suke-bashang-san-jiao-xing",
+        "https://libremath.cn/textbook/zhejiao-bashang-san-jiao-xing-de-chu-bu-zhi-shi"
+      ],
+      "word": "全等三角形的性质",
+      "xiaohe": [
+        "qr",
+        "dg",
+        "sj",
+        "jn",
+        "xk",
+        "de",
+        "xk",
+        "vi"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "zhi",
+        "zuo",
+        "li",
+        "ti",
+        "mo",
+        "xing"
+      ],
+      "reading": "zhi zuo li ti mo xing",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-jiuxia-tou-ying-yu-shi-tu"
+      ],
+      "word": "制作立体模型",
+      "xiaohe": [
+        "vi",
+        "zo",
+        "li",
+        "ti",
+        "mo",
+        "xk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "gou",
+        "gu",
+        "ding",
+        "li",
+        "ji",
+        "qi",
+        "ying",
+        "yong"
+      ],
+      "reading": "gou gu ding li ji qi ying yong",
+      "urls": [
+        "https://libremath.cn/formula/ping-mian-zuo-biao-xi-ju-li-gong-shi"
+      ],
+      "word": "勾股定理及其应用",
+      "xiaohe": [
+        "gz",
+        "gu",
+        "dk",
+        "li",
+        "ji",
+        "qi",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "si",
+        "bian",
+        "xing",
+        "zhi",
+        "jian",
+        "de",
+        "guan",
+        "xi"
+      ],
+      "reading": "si bian xing zhi jian de guan xi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sishang-ping-xing-si-bian-xing-he-ti-xing"
+      ],
+      "word": "四边形之间的关系",
+      "xiaohe": [
+        "si",
+        "bm",
+        "xk",
+        "vi",
+        "jm",
+        "de",
+        "gr",
+        "xi"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "tu",
+        "xing",
+        "yu",
+        "ji",
+        "he"
+      ],
+      "reading": "tu xing yu ji he",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-liuxia-zheng-li-he-fu-xi"
+      ],
+      "word": "图形与几何",
+      "xiaohe": [
+        "tu",
+        "xk",
+        "yu",
+        "ji",
+        "he"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "tu",
+        "xing",
+        "de",
+        "ren",
+        "shi"
+      ],
+      "reading": "tu xing de ren shi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sanshang-fu-xi-yu-guan-lian"
+      ],
+      "word": "图形的认识",
+      "xiaohe": [
+        "tu",
+        "xk",
+        "de",
+        "rf",
+        "ui"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "tu",
+        "xing",
+        "de",
+        "yun",
+        "dong"
+      ],
+      "reading": "tu xing de yun dong",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sixia-zong-fu-xi"
+      ],
+      "word": "图形的运动",
+      "xiaohe": [
+        "tu",
+        "xk",
+        "de",
+        "yy",
+        "ds"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "yuan",
+        "nei",
+        "jie",
+        "si",
+        "bian",
+        "xing",
+        "dui",
+        "jiao",
+        "hu",
+        "bu"
+      ],
+      "reading": "yuan nei jie si bian xing dui jiao hu bu",
+      "urls": [
+        "https://libremath.cn/theorem/si-dian-gong-yuan-de-pan-ding"
+      ],
+      "word": "圆内接四边形对角互补",
+      "xiaohe": [
+        "yr",
+        "nw",
+        "jp",
+        "si",
+        "bm",
+        "xk",
+        "dv",
+        "jn",
+        "hu",
+        "bu"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "yuan",
+        "zhou",
+        "jiao",
+        "ding",
+        "li",
+        "ji",
+        "qi",
+        "tui",
+        "lun"
+      ],
+      "reading": "yuan zhou jiao ding li ji qi tui lun",
+      "urls": [
+        "https://libremath.cn/theorem/si-dian-gong-yuan-de-pan-ding",
+        "https://libremath.cn/theorem/yuan-mi-ding-li"
+      ],
+      "word": "圆周角定理及其推论",
+      "xiaohe": [
+        "yr",
+        "vz",
+        "jn",
+        "dk",
+        "li",
+        "ji",
+        "qi",
+        "tv",
+        "ly"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "yuan",
+        "de",
+        "ji",
+        "ben",
+        "gai",
+        "nian"
+      ],
+      "reading": "yuan de ji ben gai nian",
+      "urls": [
+        "https://libremath.cn/theorem/yuan-nei-jie-si-bian-xing"
+      ],
+      "word": "圆的基本概念",
+      "xiaohe": [
+        "yr",
+        "de",
+        "ji",
+        "bf",
+        "gd",
+        "nm"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "chui",
+        "xian",
+        "de",
+        "gai",
+        "nian",
+        "yu",
+        "hua",
+        "fa"
+      ],
+      "reading": "chui xian de gai nian yu hua fa",
+      "urls": [
+        "https://libremath.cn/theorem/chui-xian-duan-zui-duan"
+      ],
+      "word": "垂线的概念与画法",
+      "xiaohe": [
+        "iv",
+        "xm",
+        "de",
+        "gd",
+        "nm",
+        "yu",
+        "hx",
+        "fa"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "ji",
+        "ben",
+        "li",
+        "ti",
+        "tu",
+        "xing"
+      ],
+      "reading": "ji ben li ti tu xing",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-li-ti-ji-he-chu-bu"
+      ],
+      "word": "基本立体图形",
+      "xiaohe": [
+        "ji",
+        "bf",
+        "li",
+        "ti",
+        "tu",
+        "xk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "duo",
+        "mian",
+        "ti",
+        "ou",
+        "la",
+        "gong",
+        "shi"
+      ],
+      "reading": "duo mian ti ou la gong shi",
+      "urls": [
+        "https://libremath.cn/story/ou-la-duo-mian-ti-gong-shi"
+      ],
+      "word": "多面体欧拉公式",
+      "xiaohe": [
+        "do",
+        "mm",
+        "ti",
+        "ou",
+        "la",
+        "gs",
+        "ui"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "dui",
+        "jiao",
+        "xian",
+        "de",
+        "gai",
+        "nian"
+      ],
+      "reading": "dui jiao xian de gai nian",
+      "urls": [
+        "https://libremath.cn/theorem/duo-bian-xing-nei-jiao-he"
+      ],
+      "word": "对角线的概念",
+      "xiaohe": [
+        "dv",
+        "jn",
+        "xm",
+        "de",
+        "gd",
+        "nm"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "chi",
+        "gui",
+        "zuo",
+        "tu",
+        "zheng",
+        "duo",
+        "bian",
+        "xing"
+      ],
+      "reading": "chi gui zuo tu zheng duo bian xing",
+      "urls": [
+        "https://libremath.cn/story/gao-si-yu-zheng-shi-qi-bian-xing"
+      ],
+      "word": "尺规作图正多边形",
+      "xiaohe": [
+        "ii",
+        "gv",
+        "zo",
+        "tu",
+        "vg",
+        "do",
+        "bm",
+        "xk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "ping",
+        "xing",
+        "yu",
+        "chui",
+        "zhi",
+        "de",
+        "gai",
+        "nian"
+      ],
+      "reading": "ping xing yu chui zhi de gai nian",
+      "urls": [
+        "https://libremath.cn/def/tou-ying-yu-shi-tu"
+      ],
+      "word": "平行与垂直的概念",
+      "xiaohe": [
+        "pk",
+        "xk",
+        "yu",
+        "iv",
+        "vi",
+        "de",
+        "gd",
+        "nm"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "ping",
+        "mian",
+        "xiang",
+        "liang",
+        "ji",
+        "ben",
+        "ding",
+        "li"
+      ],
+      "reading": "ping mian xiang liang ji ben ding li",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-ping-mian-xiang-liang-ji-qi-ying-yong"
+      ],
+      "word": "平面向量基本定理",
+      "xiaohe": [
+        "pk",
+        "mm",
+        "xl",
+        "ll",
+        "ji",
+        "bf",
+        "dk",
+        "li"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "ping",
+        "mian",
+        "xiang",
+        "liang",
+        "de",
+        "zuo",
+        "biao",
+        "biao",
+        "shi"
+      ],
+      "reading": "ping mian xiang liang de zuo biao biao shi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-ping-mian-xiang-liang-ji-qi-ying-yong"
+      ],
+      "word": "平面向量的坐标表示",
+      "xiaohe": [
+        "pk",
+        "mm",
+        "xl",
+        "ll",
+        "de",
+        "zo",
+        "bn",
+        "bn",
+        "ui"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "ping",
+        "mian",
+        "xiang",
+        "liang",
+        "de",
+        "ying",
+        "yong"
+      ],
+      "reading": "ping mian xiang liang de ying yong",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-ping-mian-xiang-liang-ji-qi-ying-yong"
+      ],
+      "word": "平面向量的应用",
+      "xiaohe": [
+        "pk",
+        "mm",
+        "xl",
+        "ll",
+        "de",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "ping",
+        "mian",
+        "xiang",
+        "liang",
+        "de",
+        "yun",
+        "suan"
+      ],
+      "reading": "ping mian xiang liang de yun suan",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bixiu-er-ping-mian-xiang-liang-ji-qi-ying-yong"
+      ],
+      "word": "平面向量的运算",
+      "xiaohe": [
+        "pk",
+        "mm",
+        "xl",
+        "ll",
+        "de",
+        "yy",
+        "sr"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "xie",
+        "bian",
+        "zhi",
+        "jiao",
+        "bian"
+      ],
+      "reading": "xie bian zhi jiao bian",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bashang-quan-deng-san-jiao-xing"
+      ],
+      "word": "斜边直角边",
+      "xiaohe": [
+        "xp",
+        "bm",
+        "vi",
+        "jn",
+        "bm"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "you",
+        "xu",
+        "shu",
+        "dui"
+      ],
+      "reading": "you xu shu dui",
+      "urls": [
+        "https://libremath.cn/textbook/jijiao-baxia-ping-mian-zhi-jiao-zuo-biao-xi"
+      ],
+      "word": "有序数对",
+      "xiaohe": [
+        "yz",
+        "xu",
+        "uu",
+        "dv"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "yong",
+        "zuo",
+        "biao",
+        "biao",
+        "shi",
+        "ping",
+        "yi"
+      ],
+      "reading": "yong zuo biao biao shi ping yi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-qixia-ping-mian-zhi-jiao-zuo-biao-xi"
+      ],
+      "word": "用坐标表示平移",
+      "xiaohe": [
+        "ys",
+        "zo",
+        "bn",
+        "bn",
+        "ui",
+        "pk",
+        "yi"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "yong",
+        "zuo",
+        "biao",
+        "biao",
+        "shi",
+        "zhou",
+        "dui",
+        "chen"
+      ],
+      "reading": "yong zuo biao biao shi zhou dui chen",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-bashang-wei-zhi-yu-zuo-biao",
+        "https://libremath.cn/textbook/qingdao-bashang-tu-xing-yu-zuo-biao",
+        "https://libremath.cn/textbook/renjiao-bashang-zhou-dui-chen",
+        "https://libremath.cn/textbook/suke-bashang-ping-mian-zhi-jiao-zuo-biao-xi",
+        "https://libremath.cn/textbook/zhejiao-bashang-tu-xing-yu-zuo-biao"
+      ],
+      "word": "用坐标表示轴对称",
+      "xiaohe": [
+        "ys",
+        "zo",
+        "bn",
+        "bn",
+        "ui",
+        "vz",
+        "dv",
+        "if"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "hua",
+        "zhou",
+        "dui",
+        "chen",
+        "tu",
+        "xing"
+      ],
+      "reading": "hua zhou dui chen tu xing",
+      "urls": [
+        "https://libremath.cn/textbook/beishida-qixia-tu-xing-de-zhou-dui-chen",
+        "https://libremath.cn/textbook/renjiao-bashang-zhou-dui-chen"
+      ],
+      "word": "画轴对称图形",
+      "xiaohe": [
+        "hx",
+        "vz",
+        "dv",
+        "if",
+        "tu",
+        "xk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "hua",
+        "chang",
+        "fang",
+        "xing"
+      ],
+      "reading": "hua chang fang xing",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sishang-ping-xing-si-bian-xing-he-ti-xing"
+      ],
+      "word": "画长方形",
+      "xiaohe": [
+        "hx",
+        "ih",
+        "fh",
+        "xk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "zhi",
+        "xian",
+        "de",
+        "qing",
+        "xie",
+        "jiao",
+        "yu",
+        "xie",
+        "lv"
+      ],
+      "reading": "zhi xian de qing xie jiao yu xie lv",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-xuanbi-yi-zhi-xian-he-yuan-de-fang-cheng"
+      ],
+      "word": "直线的倾斜角与斜率",
+      "xiaohe": [
+        "vi",
+        "xm",
+        "de",
+        "qk",
+        "xp",
+        "jn",
+        "yu",
+        "xp",
+        "lv"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "kong",
+        "jian",
+        "xiang",
+        "liang",
+        "ji",
+        "qi",
+        "yun",
+        "suan"
+      ],
+      "reading": "kong jian xiang liang ji qi yun suan",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-xuanbi-yi-kong-jian-xiang-liang-yu-li-ti-ji-he"
+      ],
+      "word": "空间向量及其运算",
+      "xiaohe": [
+        "ks",
+        "jm",
+        "xl",
+        "ll",
+        "ji",
+        "qi",
+        "yy",
+        "sr"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "kong",
+        "jian",
+        "xiang",
+        "liang",
+        "ji",
+        "ben",
+        "ding",
+        "li"
+      ],
+      "reading": "kong jian xiang liang ji ben ding li",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-xuanbi-yi-kong-jian-xiang-liang-yu-li-ti-ji-he"
+      ],
+      "word": "空间向量基本定理",
+      "xiaohe": [
+        "ks",
+        "jm",
+        "xl",
+        "ll",
+        "ji",
+        "bf",
+        "dk",
+        "li"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "kong",
+        "jian",
+        "xiang",
+        "liang",
+        "de",
+        "zuo",
+        "biao",
+        "biao",
+        "shi"
+      ],
+      "reading": "kong jian xiang liang de zuo biao biao shi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-xuanbi-yi-kong-jian-xiang-liang-yu-li-ti-ji-he"
+      ],
+      "word": "空间向量的坐标表示",
+      "xiaohe": [
+        "ks",
+        "jm",
+        "xl",
+        "ll",
+        "de",
+        "zo",
+        "bn",
+        "bn",
+        "ui"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "deng",
+        "yao",
+        "san",
+        "jiao",
+        "xing",
+        "san",
+        "xian",
+        "he",
+        "yi"
+      ],
+      "reading": "deng yao san jiao xing san xian he yi",
+      "urls": [
+        "https://libremath.cn/theorem/chui-jing-ding-li"
+      ],
+      "word": "等腰三角形三线合一",
+      "xiaohe": [
+        "dg",
+        "yc",
+        "sj",
+        "jn",
+        "xk",
+        "sj",
+        "xm",
+        "he",
+        "yi"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "jiao",
+        "ping",
+        "fen",
+        "xian",
+        "de",
+        "xing",
+        "zhi",
+        "yu",
+        "pan",
+        "ding"
+      ],
+      "reading": "jiao ping fen xian de xing zhi yu pan ding",
+      "urls": [
+        "https://libremath.cn/theorem/san-jiao-xing-nei-qie-yuan"
+      ],
+      "word": "角平分线的性质与判定",
+      "xiaohe": [
+        "jn",
+        "pk",
+        "ff",
+        "xm",
+        "de",
+        "xk",
+        "vi",
+        "yu",
+        "pj",
+        "dk"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "jiao",
+        "de",
+        "ping",
+        "fen",
+        "xian",
+        "de",
+        "xing",
+        "zhi"
+      ],
+      "reading": "jiao de ping fen xian de xing zhi",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-bashang-quan-deng-san-jiao-xing"
+      ],
+      "word": "角的平分线的性质",
+      "xiaohe": [
+        "jn",
+        "de",
+        "pk",
+        "ff",
+        "xm",
+        "de",
+        "xk",
+        "vi"
+      ]
+    },
+    {
+      "category": "geometry",
+      "full": [
+        "rui",
+        "jiao",
+        "san",
+        "jiao",
+        "han",
+        "shu",
+        "de",
+        "ding",
+        "yi"
+      ],
+      "reading": "rui jiao san jiao han shu de ding yi",
+      "urls": [
+        "https://libremath.cn/formula/te-shu-jiao-de-san-jiao-han-shu-zhi"
+      ],
+      "word": "锐角三角函数的定义",
+      "xiaohe": [
+        "rv",
+        "jn",
+        "sj",
+        "jn",
+        "hj",
+        "uu",
+        "de",
+        "dk",
+        "yi"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "zhong",
+        "wei",
+        "shu",
+        "ying",
+        "yong"
+      ],
+      "reading": "zhong wei shu ying yong",
+      "urls": [
+        "https://libremath.cn/application/tong-ji-xian-jing"
+      ],
+      "word": "中位数应用",
+      "xiaohe": [
+        "vs",
+        "ww",
+        "uu",
+        "yk",
+        "ys"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "nan",
+        "ding",
+        "ge",
+        "er",
+        "tong",
+        "ji",
+        "tu"
+      ],
+      "reading": "nan ding ge er tong ji tu",
+      "urls": [
+        "https://libremath.cn/story/nan-ding-ge-er-mei-gui-tu"
+      ],
+      "word": "南丁格尔统计图",
+      "xiaohe": [
+        "nj",
+        "dk",
+        "ge",
+        "er",
+        "ts",
+        "ji",
+        "tu"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "tong",
+        "sheng",
+        "ri",
+        "gai",
+        "lv"
+      ],
+      "reading": "tong sheng ri gai lv",
+      "urls": [
+        "https://libremath.cn/story/sheng-ri-bei-lun"
+      ],
+      "word": "同生日概率",
+      "xiaohe": [
+        "ts",
+        "ug",
+        "ri",
+        "gd",
+        "lv"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "jun",
+        "zhi",
+        "yu",
+        "fang",
+        "cha"
+      ],
+      "reading": "jun zhi yu fang cha",
+      "urls": [
+        "https://libremath.cn/def/zheng-tai-fen-bu"
+      ],
+      "word": "均值与方差",
+      "xiaohe": [
+        "jy",
+        "vi",
+        "yu",
+        "fh",
+        "ia"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "ping",
+        "jun",
+        "shu",
+        "yu",
+        "tiao",
+        "xing",
+        "tong",
+        "ji",
+        "tu"
+      ],
+      "reading": "ping jun shu yu tiao xing tong ji tu",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-sixia-zong-fu-xi"
+      ],
+      "word": "平均数与条形统计图",
+      "xiaohe": [
+        "pk",
+        "jy",
+        "uu",
+        "yu",
+        "tn",
+        "xk",
+        "ts",
+        "ji",
+        "tu"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "ping",
+        "jun",
+        "shu",
+        "xian",
+        "jing"
+      ],
+      "reading": "ping jun shu xian jing",
+      "urls": [
+        "https://libremath.cn/application/tong-ji-xian-jing"
+      ],
+      "word": "平均数陷阱",
+      "xiaohe": [
+        "pk",
+        "jy",
+        "uu",
+        "xm",
+        "jk"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "fang",
+        "cha",
+        "jue",
+        "ce",
+        "wen",
+        "ti"
+      ],
+      "reading": "fang cha jue ce wen ti",
+      "urls": [
+        "https://libremath.cn/problem/fang-cha-jue-ce-mu-ti"
+      ],
+      "word": "方差决策问题",
+      "xiaohe": [
+        "fh",
+        "ia",
+        "jt",
+        "ce",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "sheng",
+        "ri",
+        "bei",
+        "lun"
+      ],
+      "reading": "sheng ri bei lun",
+      "urls": [
+        "https://libremath.cn/story/sheng-ri-bei-lun"
+      ],
+      "word": "生日悖论",
+      "xiaohe": [
+        "ug",
+        "ri",
+        "bw",
+        "ly"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "yong",
+        "sui",
+        "ji",
+        "shi",
+        "yan",
+        "qiu",
+        "yuan",
+        "zhou",
+        "lv"
+      ],
+      "reading": "yong sui ji shi yan qiu yuan zhou lv",
+      "urls": [
+        "https://libremath.cn/story/pu-feng-tou-zhen"
+      ],
+      "word": "用随机试验求圆周率",
+      "xiaohe": [
+        "ys",
+        "sv",
+        "ji",
+        "ui",
+        "yj",
+        "qq",
+        "yr",
+        "vz",
+        "lv"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "mang",
+        "he",
+        "gai",
+        "lv"
+      ],
+      "reading": "mang he gai lv",
+      "urls": [
+        "https://libremath.cn/application/chou-jiang-gai-lv"
+      ],
+      "word": "盲盒概率",
+      "xiaohe": [
+        "mh",
+        "he",
+        "gd",
+        "lv"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "tong",
+        "ji",
+        "jue",
+        "ce",
+        "wen",
+        "ti"
+      ],
+      "reading": "tong ji jue ce wen ti",
+      "urls": [
+        "https://libremath.cn/problem/fang-cha-jue-ce-mu-ti"
+      ],
+      "word": "统计决策问题",
+      "xiaohe": [
+        "ts",
+        "ji",
+        "jt",
+        "ce",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "pu",
+        "feng",
+        "tou",
+        "zhen",
+        "shi",
+        "yan"
+      ],
+      "reading": "pu feng tou zhen shi yan",
+      "urls": [
+        "https://libremath.cn/story/pu-feng-tou-zhen"
+      ],
+      "word": "蒲丰投针实验",
+      "xiaohe": [
+        "pu",
+        "fg",
+        "tz",
+        "vf",
+        "ui",
+        "yj"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "pu",
+        "feng",
+        "wen",
+        "ti"
+      ],
+      "reading": "pu feng wen ti",
+      "urls": [
+        "https://libremath.cn/story/pu-feng-tou-zhen"
+      ],
+      "word": "蒲丰问题",
+      "xiaohe": [
+        "pu",
+        "fg",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "statistics",
+      "full": [
+        "sui",
+        "ji",
+        "bian",
+        "liang",
+        "ji",
+        "qi",
+        "fen",
+        "bu",
+        "lie"
+      ],
+      "reading": "sui ji bian liang ji qi fen bu lie",
+      "urls": [
+        "https://libremath.cn/def/zheng-tai-fen-bu"
+      ],
+      "word": "随机变量及其分布列",
+      "xiaohe": [
+        "sv",
+        "ji",
+        "bm",
+        "ll",
+        "ji",
+        "qi",
+        "ff",
+        "bu",
+        "lp"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "you",
+        "hui",
+        "fang",
+        "an",
+        "bi",
+        "jiao"
+      ],
+      "reading": "you hui fang an bi jiao",
+      "urls": [
+        "https://libremath.cn/application/fang-an-xuan-ze"
+      ],
+      "word": "优惠方案比较",
+      "xiaohe": [
+        "yz",
+        "hv",
+        "fh",
+        "an",
+        "bi",
+        "jn"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "chu",
+        "zu",
+        "che",
+        "ji",
+        "fei"
+      ],
+      "reading": "chu zu che ji fei",
+      "urls": [
+        "https://libremath.cn/application/fen-duan-ji-fei"
+      ],
+      "word": "出租车计费",
+      "xiaohe": [
+        "iu",
+        "zu",
+        "ie",
+        "ji",
+        "fw"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "fen",
+        "duan",
+        "ji",
+        "fei",
+        "wen",
+        "ti"
+      ],
+      "reading": "fen duan ji fei wen ti",
+      "urls": [
+        "https://libremath.cn/problem/fen-duan-ji-fei-fang-an-mu-ti"
+      ],
+      "word": "分段计费问题",
+      "xiaohe": [
+        "ff",
+        "dr",
+        "ji",
+        "fw",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "li",
+        "run",
+        "zui",
+        "zhi",
+        "wen",
+        "ti"
+      ],
+      "reading": "li run zui zhi wen ti",
+      "urls": [
+        "https://libremath.cn/problem/li-run-zui-zhi-mu-ti"
+      ],
+      "word": "利润最值问题",
+      "xiaohe": [
+        "li",
+        "ry",
+        "zv",
+        "vi",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "dao",
+        "hang",
+        "wei",
+        "yi"
+      ],
+      "reading": "dao hang wei yi",
+      "urls": [
+        "https://libremath.cn/application/dao-hang-yun-dong"
+      ],
+      "word": "导航位移",
+      "xiaohe": [
+        "dc",
+        "hh",
+        "ww",
+        "yi"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "ying",
+        "zi",
+        "ce",
+        "gao"
+      ],
+      "reading": "ying zi ce gao",
+      "urls": [
+        "https://libremath.cn/application/ce-liang-lou-gao",
+        "https://libremath.cn/story/tai-le-si-ce-jin-zi-ta"
+      ],
+      "word": "影子测高",
+      "xiaohe": [
+        "yk",
+        "zi",
+        "ce",
+        "gc"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "ce",
+        "lou",
+        "gao"
+      ],
+      "reading": "ce lou gao",
+      "urls": [
+        "https://libremath.cn/application/ce-liang-lou-gao"
+      ],
+      "word": "测楼高",
+      "xiaohe": [
+        "ce",
+        "lz",
+        "gc"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "ce",
+        "he",
+        "kuan"
+      ],
+      "reading": "ce he kuan",
+      "urls": [
+        "https://libremath.cn/application/ce-liang-lou-gao"
+      ],
+      "word": "测河宽",
+      "xiaohe": [
+        "ce",
+        "he",
+        "kr"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "man",
+        "jian",
+        "yu",
+        "zhe",
+        "kou"
+      ],
+      "reading": "man jian yu zhe kou",
+      "urls": [
+        "https://libremath.cn/application/gou-wu-zhe-kou"
+      ],
+      "word": "满减与折扣",
+      "xiaohe": [
+        "mj",
+        "jm",
+        "yu",
+        "ve",
+        "kz"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "yan",
+        "shui",
+        "pei",
+        "bi"
+      ],
+      "reading": "yan shui pei bi",
+      "urls": [
+        "https://libremath.cn/problem/nong-du-hun-he-mu-ti"
+      ],
+      "word": "盐水配比",
+      "xiaohe": [
+        "yj",
+        "uv",
+        "pw",
+        "bi"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "zi",
+        "yuan",
+        "fen",
+        "pei",
+        "zui",
+        "you",
+        "hua"
+      ],
+      "reading": "zi yuan fen pei zui you hua",
+      "urls": [
+        "https://libremath.cn/application/zi-yuan-fen-pei-zui-you-hua"
+      ],
+      "word": "资源分配最优化",
+      "xiaohe": [
+        "zi",
+        "yr",
+        "ff",
+        "pw",
+        "zv",
+        "yz",
+        "hx"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "su",
+        "du",
+        "he",
+        "cheng"
+      ],
+      "reading": "su du he cheng",
+      "urls": [
+        "https://libremath.cn/application/dao-hang-yun-dong"
+      ],
+      "word": "速度合成",
+      "xiaohe": [
+        "su",
+        "du",
+        "he",
+        "ig"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "xiao",
+        "shou",
+        "li",
+        "run",
+        "wen",
+        "ti"
+      ],
+      "reading": "xiao shou li run wen ti",
+      "urls": [
+        "https://libremath.cn/problem/li-run-zui-zhi-mu-ti"
+      ],
+      "word": "销售利润问题",
+      "xiaohe": [
+        "xn",
+        "uz",
+        "li",
+        "ry",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "application",
+      "full": [
+        "jie",
+        "ti",
+        "ji",
+        "fei"
+      ],
+      "reading": "jie ti ji fei",
+      "urls": [
+        "https://libremath.cn/application/fen-duan-ji-fei"
+      ],
+      "word": "阶梯计费",
+      "xiaohe": [
+        "jp",
+        "ti",
+        "ji",
+        "fw"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "yi",
+        "bi",
+        "hua",
+        "wen",
+        "ti"
+      ],
+      "reading": "yi bi hua wen ti",
+      "urls": [
+        "https://libremath.cn/story/ge-ni-si-bao-qi-qiao-wen-ti"
+      ],
+      "word": "一笔画问题",
+      "xiaohe": [
+        "yi",
+        "bi",
+        "hx",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "san",
+        "xie",
+        "qiu",
+        "ji"
+      ],
+      "reading": "san xie qiu ji",
+      "urls": [
+        "https://libremath.cn/story/qin-jiu-shao-san-xie-qiu-ji"
+      ],
+      "word": "三斜求积",
+      "xiaohe": [
+        "sj",
+        "xp",
+        "qq",
+        "ji"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "jiu",
+        "zhang",
+        "suan",
+        "shu",
+        "fang",
+        "cheng",
+        "zhang"
+      ],
+      "reading": "jiu zhang suan shu fang cheng zhang",
+      "urls": [
+        "https://libremath.cn/story/jiu-zhang-suan-shu-fang-cheng-zhang"
+      ],
+      "word": "九章算术方程章",
+      "xiaohe": [
+        "jq",
+        "vh",
+        "sr",
+        "uu",
+        "fh",
+        "ig",
+        "vh"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "liu",
+        "hui",
+        "ge",
+        "yuan",
+        "shu"
+      ],
+      "reading": "liu hui ge yuan shu",
+      "urls": [
+        "https://libremath.cn/story/liu-hui-ge-yuan-shu"
+      ],
+      "word": "刘徽割圆术",
+      "xiaohe": [
+        "lq",
+        "hv",
+        "ge",
+        "yr",
+        "uu"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "hua",
+        "luo",
+        "geng",
+        "you",
+        "xuan",
+        "fa"
+      ],
+      "reading": "hua luo geng you xuan fa",
+      "urls": [
+        "https://libremath.cn/story/huang-jin-fen-ge-de-gu-shi"
+      ],
+      "word": "华罗庚优选法",
+      "xiaohe": [
+        "hx",
+        "lo",
+        "gg",
+        "yz",
+        "xr",
+        "fa"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "ke",
+        "shu",
+        "wu",
+        "qiong"
+      ],
+      "reading": "ke shu wu qiong",
+      "urls": [
+        "https://libremath.cn/story/kang-tuo-yu-wu-qiong"
+      ],
+      "word": "可数无穷",
+      "xiaohe": [
+        "ke",
+        "uu",
+        "wu",
+        "qs"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "xi",
+        "pa",
+        "suo",
+        "si"
+      ],
+      "reading": "xi pa suo si",
+      "urls": [
+        "https://libremath.cn/story/wu-li-shu-de-fa-xian"
+      ],
+      "word": "希帕索斯",
+      "xiaohe": [
+        "xi",
+        "pa",
+        "so",
+        "si"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "pa",
+        "si",
+        "ka",
+        "san",
+        "jiao"
+      ],
+      "reading": "pa si ka san jiao",
+      "urls": [
+        "https://libremath.cn/story/yang-hui-san-jiao"
+      ],
+      "word": "帕斯卡三角",
+      "xiaohe": [
+        "pa",
+        "si",
+        "ka",
+        "sj",
+        "jn"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "pa",
+        "si",
+        "ka",
+        "fei",
+        "ma",
+        "tong",
+        "xin"
+      ],
+      "reading": "pa si ka fei ma tong xin",
+      "urls": [
+        "https://libremath.cn/story/gai-lv-de-dan-sheng"
+      ],
+      "word": "帕斯卡费马通信",
+      "xiaohe": [
+        "pa",
+        "si",
+        "ka",
+        "fw",
+        "ma",
+        "ts",
+        "xb"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "mi",
+        "shi",
+        "ji",
+        "tong"
+      ],
+      "reading": "mi shi ji tong",
+      "urls": [
+        "https://libremath.cn/story/zu-geng-yuan-li-yu-qiu-ti-ji"
+      ],
+      "word": "幂势既同",
+      "xiaohe": [
+        "mi",
+        "ui",
+        "ji",
+        "ts"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "ping",
+        "xing",
+        "gong",
+        "she",
+        "zhi",
+        "zheng"
+      ],
+      "reading": "ping xing gong she zhi zheng",
+      "urls": [
+        "https://libremath.cn/story/luo-ba-qie-fu-si-ji-yu-fei-ou-ji-he"
+      ],
+      "word": "平行公设之争",
+      "xiaohe": [
+        "pk",
+        "xk",
+        "gs",
+        "ue",
+        "vi",
+        "vg"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "kai",
+        "fang",
+        "zuo",
+        "fa",
+        "ben",
+        "yuan"
+      ],
+      "reading": "kai fang zuo fa ben yuan",
+      "urls": [
+        "https://libremath.cn/story/yang-hui-san-jiao"
+      ],
+      "word": "开方作法本源",
+      "xiaohe": [
+        "kd",
+        "fh",
+        "zo",
+        "fa",
+        "bf",
+        "yr"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "huai",
+        "er",
+        "si",
+        "zheng",
+        "ming"
+      ],
+      "reading": "huai er si zheng ming",
+      "urls": [
+        "https://libremath.cn/story/fei-ma-da-ding-li-de-gu-shi"
+      ],
+      "word": "怀尔斯证明",
+      "xiaohe": [
+        "hk",
+        "er",
+        "si",
+        "vg",
+        "mk"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "tuo",
+        "le",
+        "mi",
+        "xian",
+        "biao"
+      ],
+      "reading": "tuo le mi xian biao",
+      "urls": [
+        "https://libremath.cn/story/tuo-le-mi-yu-xian-biao"
+      ],
+      "word": "托勒密弦表",
+      "xiaohe": [
+        "to",
+        "le",
+        "mi",
+        "xm",
+        "bn"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "qi",
+        "pan",
+        "mai",
+        "li"
+      ],
+      "reading": "qi pan mai li",
+      "urls": [
+        "https://libremath.cn/story/qi-pan-shang-de-mai-li"
+      ],
+      "word": "棋盘麦粒",
+      "xiaohe": [
+        "qi",
+        "pj",
+        "md",
+        "li"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "ou",
+        "la",
+        "qi",
+        "qiao"
+      ],
+      "reading": "ou la qi qiao",
+      "urls": [
+        "https://libremath.cn/story/ge-ni-si-bao-qi-qiao-wen-ti"
+      ],
+      "word": "欧拉七桥",
+      "xiaohe": [
+        "ou",
+        "la",
+        "qi",
+        "qn"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "ou",
+        "la",
+        "heng",
+        "deng",
+        "shi"
+      ],
+      "reading": "ou la heng deng shi",
+      "urls": [
+        "https://libremath.cn/story/ou-la-heng-deng-shi"
+      ],
+      "word": "欧拉恒等式",
+      "xiaohe": [
+        "ou",
+        "la",
+        "hg",
+        "dg",
+        "ui"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "bi",
+        "da",
+        "ge",
+        "la",
+        "si",
+        "yin",
+        "jie"
+      ],
+      "reading": "bi da ge la si yin jie",
+      "urls": [
+        "https://libremath.cn/story/bi-da-ge-la-si-yu-yin-jie"
+      ],
+      "word": "毕达哥拉斯音阶",
+      "xiaohe": [
+        "bi",
+        "da",
+        "ge",
+        "la",
+        "si",
+        "yb",
+        "jp"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "han",
+        "nuo",
+        "ta",
+        "wen",
+        "ti"
+      ],
+      "reading": "han nuo ta wen ti",
+      "urls": [
+        "https://libremath.cn/story/han-nuo-ta-de-chuan-shuo"
+      ],
+      "word": "汉诺塔问题",
+      "xiaohe": [
+        "hj",
+        "no",
+        "ta",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "yan",
+        "ji",
+        "tu"
+      ],
+      "reading": "yan ji tu",
+      "urls": [
+        "https://libremath.cn/story/qi-qiao-ban"
+      ],
+      "word": "燕几图",
+      "xiaohe": [
+        "yj",
+        "ji",
+        "tu"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "tian",
+        "ji",
+        "sai",
+        "ma",
+        "wen",
+        "ti"
+      ],
+      "reading": "tian ji sai ma wen ti",
+      "urls": [
+        "https://libremath.cn/story/tian-ji-sai-ma-yu-zui-you-ce-lue"
+      ],
+      "word": "田忌赛马问题",
+      "xiaohe": [
+        "tm",
+        "ji",
+        "sd",
+        "ma",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "ying",
+        "bu",
+        "zu",
+        "wen",
+        "ti"
+      ],
+      "reading": "ying bu zu wen ti",
+      "urls": [
+        "https://libremath.cn/story/jiu-zhang-suan-shu-yu-ying-bu-zu"
+      ],
+      "word": "盈不足问题",
+      "xiaohe": [
+        "yk",
+        "bu",
+        "zu",
+        "wf",
+        "ti"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "zhi",
+        "chu",
+        "fa"
+      ],
+      "reading": "zhi chu fa",
+      "urls": [
+        "https://libremath.cn/story/jiu-zhang-suan-shu-fang-cheng-zhang"
+      ],
+      "word": "直除法",
+      "xiaohe": [
+        "vi",
+        "iu",
+        "fa"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "zu",
+        "chong",
+        "zhi",
+        "yuan",
+        "zhou",
+        "lv"
+      ],
+      "reading": "zu chong zhi yuan zhou lv",
+      "urls": [
+        "https://libremath.cn/story/yuan-zhou-lv"
+      ],
+      "word": "祖冲之圆周率",
+      "xiaohe": [
+        "zu",
+        "is",
+        "vi",
+        "yr",
+        "vz",
+        "lv"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "di",
+        "yi",
+        "ci",
+        "shu",
+        "xue",
+        "wei",
+        "ji"
+      ],
+      "reading": "di yi ci shu xue wei ji",
+      "urls": [
+        "https://libremath.cn/story/wu-li-shu-de-fa-xian"
+      ],
+      "word": "第一次数学危机",
+      "xiaohe": [
+        "di",
+        "yi",
+        "ci",
+        "uu",
+        "xt",
+        "ww",
+        "ji"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "di",
+        "er",
+        "ci",
+        "shu",
+        "xue",
+        "wei",
+        "ji"
+      ],
+      "reading": "di er ci shu xue wei ji",
+      "urls": [
+        "https://libremath.cn/story/di-er-ci-shu-xue-wei-ji"
+      ],
+      "word": "第二次数学危机",
+      "xiaohe": [
+        "di",
+        "er",
+        "ci",
+        "uu",
+        "xt",
+        "ww",
+        "ji"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "zong",
+        "heng",
+        "tu"
+      ],
+      "reading": "zong heng tu",
+      "urls": [
+        "https://libremath.cn/story/huan-fang-yu-luo-shu"
+      ],
+      "word": "纵横图",
+      "xiaohe": [
+        "zs",
+        "hg",
+        "tu"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "zhi",
+        "nuo",
+        "bei",
+        "lun"
+      ],
+      "reading": "zhi nuo bei lun",
+      "urls": [
+        "https://libremath.cn/story/zhi-nuo-bei-lun"
+      ],
+      "word": "芝诺悖论",
+      "xiaohe": [
+        "vi",
+        "no",
+        "bw",
+        "ly"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "hua",
+        "la",
+        "zi",
+        "mi"
+      ],
+      "reading": "hua la zi mi",
+      "urls": [
+        "https://libremath.cn/story/yi-yuan-er-ci-fang-cheng-de-you-lai"
+      ],
+      "word": "花拉子米",
+      "xiaohe": [
+        "hx",
+        "la",
+        "zi",
+        "mi"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "bei",
+        "ke",
+        "lai",
+        "bei",
+        "lun"
+      ],
+      "reading": "bei ke lai bei lun",
+      "urls": [
+        "https://libremath.cn/story/di-er-ci-shu-xue-wei-ji"
+      ],
+      "word": "贝克莱悖论",
+      "xiaohe": [
+        "bw",
+        "ke",
+        "ld",
+        "bw",
+        "ly"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "fei",
+        "ma",
+        "zui",
+        "hou",
+        "ding",
+        "li"
+      ],
+      "reading": "fei ma zui hou ding li",
+      "urls": [
+        "https://libremath.cn/story/fei-ma-da-ding-li-de-gu-shi"
+      ],
+      "word": "费马最后定理",
+      "xiaohe": [
+        "fw",
+        "ma",
+        "zv",
+        "hz",
+        "dk",
+        "li"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "a",
+        "ka",
+        "liu",
+        "si",
+        "yu",
+        "wu",
+        "gui"
+      ],
+      "reading": "a ka liu si yu wu gui",
+      "urls": [
+        "https://libremath.cn/story/zhi-nuo-bei-lun"
+      ],
+      "word": "阿喀琉斯与乌龟",
+      "xiaohe": [
+        "aa",
+        "ka",
+        "lq",
+        "si",
+        "yu",
+        "wu",
+        "gv"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "a",
+        "ji",
+        "mi",
+        "de",
+        "ce",
+        "wang",
+        "guan"
+      ],
+      "reading": "a ji mi de ce wang guan",
+      "urls": [
+        "https://libremath.cn/story/a-ji-mi-de-yu-wang-guan"
+      ],
+      "word": "阿基米德测王冠",
+      "xiaohe": [
+        "aa",
+        "ji",
+        "mi",
+        "de",
+        "ce",
+        "wh",
+        "gr"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "zhi",
+        "tu",
+        "tong",
+        "long"
+      ],
+      "reading": "zhi tu tong long",
+      "urls": [
+        "https://libremath.cn/problem/ji-tu-tong-long",
+        "https://libremath.cn/story/ji-tu-tong-long-de-you-lai"
+      ],
+      "word": "雉兔同笼",
+      "xiaohe": [
+        "vi",
+        "tu",
+        "ts",
+        "ls"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "yin",
+        "cheng",
+        "yu",
+        "bi",
+        "li"
+      ],
+      "reading": "yin cheng yu bi li",
+      "urls": [
+        "https://libremath.cn/story/bi-da-ge-la-si-yu-yin-jie"
+      ],
+      "word": "音程与比例",
+      "xiaohe": [
+        "yb",
+        "ig",
+        "yu",
+        "bi",
+        "li"
+      ]
+    },
+    {
+      "category": "history",
+      "full": [
+        "gao",
+        "si",
+        "qiu",
+        "he"
+      ],
+      "reading": "gao si qiu he",
+      "urls": [
+        "https://libremath.cn/story/gao-si-qiu-he-de-gu-shi"
+      ],
+      "word": "高斯求和",
+      "xiaohe": [
+        "gc",
+        "si",
+        "qq",
+        "he"
+      ]
+    }
+  ],
+  "upstream": {
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "name": "LibreMath",
+    "notice": "https://libremath.cn/license/",
+    "url": "https://libremath.cn/libremath.json"
+  }
+}

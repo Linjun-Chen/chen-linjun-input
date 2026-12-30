@@ -1,39 +1,61 @@
-# 重新构建手机版
+# 从源码构建和验证
 
-[返回首页](../README.md) · [English](build.en.md) · [下载 Android 构建材料](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-android-source.zip) · [SHA-256](https://github.com/example.invalid/archived-input/releases/latest/download/SHA256SUMS.txt)
+[English](build.en.md) · [只想安装键盘](daily.md) · [授权与来源](../NOTICE.md)
 
-请在对应版本的发布附件里选 **suishen-android-source.zip**。GitHub 自动生成的 Source code 是指引仓库的快照。手机工程包内有 `SOURCE.json` 和 `android` 目录，含预编译的原生库和 AAR。下面的步骤用这些依赖重新构建应用。各上游二进制依赖的源码构建另需对应工程。
+在仓库根目录执行以下命令。推荐使用短路径。当前发布面向 Android 8 及以上的 ARM64 手机。先用独立测试包，避免改动日用键盘。
 
-## 准备
+## 1. 准备工具和源码
 
-- 对照校验值检查压缩包后解到空文件夹。Windows 建议用短路径。
-- 在指引仓库中切到配套标签，例如 `mobile-v1.0.0-beta.535`，运行 `python tools/verify_inputs.py 解压目录` 来核对清单中的文件。包内不含账号、签名密钥、个人学习数据和另行下载的增强包。
-- 使用 JDK 21、Android SDK Platform 37 和 Build Tools 36.1.0。设置 `JAVA_HOME` 和 `ANDROID_HOME`。工程自带 Gradle 9.8.1 启动脚本，首次构建可能需要联网准备依赖。目标 Android 36，最低 26，仅 ARM64。请在无签名配置的干净环境下构建。
+- Git、Python 3.11、JDK 21、Android SDK Platform 37、Build Tools 36.1.0。设置 `JAVA_HOME` 和 `ANDROID_HOME`。首次构建要下载 Gradle 和依赖。网页测试另需 Node.js 22 或更新版本。
+- 使用[对应发布](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest)的标签。要核对发布附件，请下载 `SHA256SUMS.txt`。在 PowerShell 用 `Get-FileHash 文件名 -Algorithm SHA256`，在 Linux 用 `sha256sum 文件名`，在 macOS 用 `shasum -a 256 文件名`，对照整行摘要。
 
-## 进入解压后的 android 目录
-
-下面以 PowerShell 为例。macOS 和 Linux 请用 `export 名称=值` 设置环境变量，把 `.\gradlew.bat` 换成 `./gradlew`。
-
-```powershell
-$env:CI_NAME='Suishen Input'
-$env:BUILD_VERSION_NAME='1.0.0-beta.535'
-$env:BUILD_GIT_REPO='https://github.com/example.invalid/archived-input'
-$env:BUILD_COMMIT_HASH='N/A'
-$env:BUILD_TIMESTAMP='1798574519062'
-.\gradlew.bat --max-workers=3 --no-build-cache -Pkotlin.incremental=false -PbuildABI=arm64-v8a -PisolatedPreview=true :app:testDebugUnitTest :app:assembleDebug
-.\gradlew.bat --max-workers=3 --no-build-cache -Pkotlin.incremental=false -PbuildABI=arm64-v8a :app:assembleRelease
+```sh
+git clone --branch mobile-v1.0.0-beta.536 --single-branch --depth 1 https://github.com/Linjun-Chen/chen-linjun-input.git
+cd chen-linjun-input
+python -B tools/verify_inputs.py .
+python -B tools/build.py
 ```
 
-时间戳请用当前版本 SOURCE.json 中的 buildTimestamp，确保诊断页显示相同构建日期。工具链或签名不同，APK 的校验值也会不同。
+没有 `python` 命令时，Windows 可以改成 `py -3.11`，其他系统可以用 `python3`。构建脚本先核对 [SOURCE.json](../SOURCE.json) 中的构建输入，运行单元测试，再生成独立测试 APK。它不会安装或上传。输出在 `android/app/build/outputs/apk/` 下。
 
-第一条命令做单元测试并生成 `local.rime.unified.qa`。测试包请保留 `isolatedPreview=true` 参数。第二条生成未签名日用包，产物在 `app/build/outputs/apk/`。自己签名的 APK 与原包签名不同时无法覆盖更新，保留原应用和数据。
+发布页中的 `chen-linjun-input-android-source.zip` 也可以用。校验后解压，保留仓库中的工具和目录结构，使用 `python -B tools/build.py --source ../解压目录`。解压目录下应当直接有 `SOURCE.json` 和 `android/`。
 
-## 可选的离线测试
+## 2. 选构建方式
 
-1. 用[下载助手](assistant.md)备齐 8 个 ZIP。在指引仓库运行 `python tools/verify_inputs.py 解压目录 --packs ZIP目录 --fixture 新的本地TSV路径`。请指定两个工程目录以外、尚不存在的绝对路径。TSV 含本机路径，请勿上传。
-2. 将环境变量 `SUISHEN_RELEASE_FIXTURE` 设为该 TSV 的绝对路径。还可以把 `SUISHEN_STARTER_FIXTURE` 设为新机大包的绝对路径。回到解压后的 Android 工程，运行 `.\gradlew.bat --max-workers=3 --no-build-cache -Pkotlin.incremental=false -PbuildABI=arm64-v8a -PisolatedPreview=true :app:testDebugUnitTest --rerun`。应用会用真实的导入逻辑核对 8 个包，以及大包中内置的三个 ZIP。此过程无需手机和麦克风。
-3. 构建未签名新机包时，在指引仓库运行 `python tools/bundle_starter.py 未签名日用包 ZIP目录 新输出.apk --zipalign 工具路径`。脚本核对三个基础包后原样写入，再做 APK 对齐。遵循 Android 的[先对齐再签名](https://developer.android.com/tools/zipalign)顺序。可用 `apksigner verify --verbose --print-certs 应用.apk` 查看签名。核实发布包时，证书指纹和文件 SHA-256 分别与[同版本清单](catalog-v1.json)对照。
+| 参数 | 用途 |
+| --- | --- |
+| `--target test` | 只运行本地单元测试 |
+| `--offline` | 使用已经下载好的 Gradle 依赖 |
+| `--workers 2` | 减少并行工作，适合内存紧张的电脑 |
+| `--target preview` | 编译优化后的测试版，使用本机测试签名 |
+| `--target daily` | 生成未签名的日用 APK |
 
-## 范围和许可
+本机编译的签名可能与下载的版本不同。使用独立模拟器或测试机，保留原签名和数据。发布密钥不在仓库里。
 
-应用包含 GPL-3.0-or-later 组件，请查看 `android/LICENSE`、`android/app/licenses`、`android/app/src/main/assets/licenses` 及各模型 ZIP 内的许可说明。再次分发时须逐项核对。构建时间、签名及本地工具可能改变 APK 字节。测试版使用独立存储。离线文件测试无法判断具体手机的真实收音和系统安装提示。
+编译脚本用于核对已发布的快照。修改源码后，改在 `android/` 下直接执行 `sh ./gradlew -PisolatedPreview=true -PbuildABI=arm64-v8a :app:testDebugUnitTest :app:assembleDebug`，Windows 用 `.\gradlew.bat` 替代 `sh ./gradlew`。不要为通过校验而修改发布摘要。
+
+## 3. 用真实增强包复测
+
+从[增强包列表](packs.md)下载全部八个 ZIP，按原名放到仓库外的 `../packs/`。对应的完整 APK 放到上级目录。生成的临时清单含本机路径，请保留在仓库外。每次使用新的清单文件名。
+
+```sh
+python -B tools/verify_inputs.py . --packs ../packs --fixture ../packs.tsv
+python -B tools/build.py --fixture ../packs.tsv --starter ../chen-linjun-input-starter-arm64.apk
+```
+
+若要自行制作完整包，用上一步的未签名日用包、三个核心 ZIP 和 SDK 的 `zipalign`。例子中需要把工具路径和文件名换成本机的值。
+
+```sh
+python -B tools/bundle_starter.py ../unsigned.apk ../packs ../unsigned-starter.apk --zipalign /path/to/zipalign
+```
+
+输出仍需用自己的 Android 密钥签名。语音、词典和模型有各自的授权，请先看[来源与许可](../NOTICE.md)。[原生源码清单](native-sources.json)对应发布附件 `chen-linjun-input-native-sources.tar.gz`，含固定版本的上游与子模块。一般编译使用已核对的预编译库。
+
+## 4. 测试下载页
+
+```sh
+node web/prepare.mjs --check
+node web/test.mjs
+```
+
+这些检查只在本地执行。网页源码在 [web](../web)。发布清单在 [catalog-v1.json](catalog-v1.json)，包含文件大小和 SHA-256。

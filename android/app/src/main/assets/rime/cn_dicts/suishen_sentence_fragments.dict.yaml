@@ -1,0 +1,125 @@
+# SPDX-License-Identifier: GPL-3.0-or-later
+# Reusable phrases that help the sentence model cross homophone boundaries.
+# Keep additions covered by full Pinyin, Xiaohe and independent sentence tests.
+---
+name: suishen_sentence_fragments
+version: "2026-12-01"
+sort: by_weight
+columns: [text, code, weight]
+...
+一批原料	yi pi yuan liao	200
+一批药	yi pi yao	200
+先取样	xian qu yang	250
+先留样	xian liu yang	200
+先称重	xian cheng zhong	200
+先称重再	xian cheng zhong zai	450
+先贴标签	xian tie biao qian	200
+再接上	zai jie shang	700
+再留样	zai liu yang	200
+再装箱	zai zhuang xiang	700
+再贴标签	zai tie biao qian	200
+取样之后	qu yang zhi hou	250
+取样完成	qu yang wan cheng	250
+取样登记	qu yang deng ji	250
+和扁豆	he bian dou	250
+就称重	jiu cheng zhong	800
+已贴标签	yi tie biao qian	250
+按件称重	an jian cheng zhong	450
+每一批药	mei yi pi yao	200
+每一批货	mei yi pi huo	200
+每一根线	mei yi gen xian	200
+每批药	mei pi yao	200
+每批药都	mei pi yao dou	600
+每根线	mei gen xian	200
+没一批药	mei yi pi yao	200
+留存记录	liu cun ji lu	250
+称过重量	cheng guo zhong liang	450
+称重再	cheng zhong zai	450
+称重后	cheng zhong hou	400
+线缆接上	xian lan jie shang	250
+药品取样	yao pin qu yang	250
+要取样	yao qu yang	250
+要留样	yao liu yang	200
+该批药	gai pi yao	200
+贴好标签	tie hao biao qian	200
+贴完标签	tie wan biao qian	700
+贴错标签	tie cuo biao qian	250
+这一批药	zhe yi pi yao	200
+这批药	zhe pi yao	200
+这批货	zhe pi huo	200
+逐批留样	zhu pi liu yang	200
+都取样	dou qu yang	600
+都理好	dou li hao	500
+都留样	dou liu yang	200
+都称重	dou cheng zhong	1000
+都贴标签	dou tie biao qian	200
+重新称过	chong xin cheng guo	450
+需要接上	xu yao jie shang	250
+需要称重	xu yao cheng zhong	250
+等检验员	deng jian yan yuan	2000
+请等检验员	qing deng jian yan yuan	2000
+检验员过来	jian yan yuan guo lai	2000
+寄出之前	ji chu zhi qian	2000
+多称一次	duo cheng yi ci	2000
+货一到就	huo yi dao jiu	2000
+线挑出来	xian tiao chu lai	2000
+顺便看展	shun bian kan zhan	2000
+两家药店	liang jia yao dian	2000
+几家药店	ji jia yao dian	2000
+晚一点把	wan yi dian ba	2000
+晚一点再	wan yi dian zai	2000
+把对账单	ba dui zhang dan	2000
+等对账单	deng dui zhang dan	2000
+需要再核实	xu yao zai he shi	2000
+请再核实	qing zai he shi	2000
+再核实一下	zai he shi yi xia	2000
+开启静音模式	kai qi jing yin mo shi	2000
+静音模式开启	jing yin mo shi kai qi	2000
+以后再测	yi hou zai ce	2000
+向来一针见血	xiang lai yi zhen jian xie	2000
+西安和	xi an he	9000
+西安的	xi an de	9000
+从西安	cong xi an	400
+到西安	dao xi an	400
+新安的	xin an de	9000
+到新安	dao xin an	9000
+从新安	cong xin an	400
+新安县	xin an xian	400
+名字很像	ming zi hen xiang	9000
+的名字很像	de ming zi hen xiang	550
+在试设备	zai shi she bei	450
+一直在试	yi zhi zai shi	450
+正在试	zheng zai shi	450
+再试一次	zai shi yi ci	9000
+再试一遍	zai shi yi bian	9000
+再试一下	zai shi yi xia	9000
+再确认	zai que ren	450
+再称一次	zai cheng yi ci	450
+再量一遍	zai liang yi bian	450
+先按件	xian an jian	450
+到齐以后	dao qi yi hou	450
+再按一次	zai an yi ci	450
+一捆线	yi kun xian	400
+一根线的	yi gen xian de	450
+定期留样	ding qi liu yang	400
+留样入库	liu yang ru ku	500
+留样已经	liu yang yi jing	450
+要过检	yao guo jian	450
+这一批货	zhe yi pi huo	400
+每一批原料	mei yi pi yuan liao	400
+我们再试	wo men zai shi	9000
+还能再试	hai neng zai shi	9000
+试新版本	shi xin ban ben	520
+试新设备	shi xin she bei	520
+试新键盘	shi xin jian pan	520
+正在试用	zheng zai shi yong	680
+再试一轮	zai shi yi lun	680
+合并旧表	he bing jiu biao	520
+往西岸	wang xi an	520
+沿着西岸	yan zhe xi an	520
+新安附近	xin an fu jin	520
+走到北岸	zou dao bei an	520
+向北岸	xiang bei an	520
+经过建安	jing guo jian an	520
+核对余额	he dui yu e	520
+新安	xin an	450

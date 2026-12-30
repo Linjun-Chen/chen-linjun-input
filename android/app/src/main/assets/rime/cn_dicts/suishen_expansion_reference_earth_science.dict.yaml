@@ -1,0 +1,3407 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-地球科學學術名詞 (https://data.gov.tw/dataset/15248, snapshot 2026-12-09).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_earth_science
+version: "2026-12-09"
+sort: by_weight
+columns: [text, code, weight]
+...
+一览海洋学	yi lan hai yang xue	1
+一轴矿物	yi zhou kuang wu	1
+万县动物群	wan xian dong wu qun	1
+三体虫类	san ti chong lei	1
+三体课题	san ti ke ti	1
+三像的	san xiang de	1
+三列配列	san lie pei lie	1
+三区分图	san qu fen tu	1
+三叶虫形类	san ye chong xing lei	1
+三尖齿型	san jian chi xing	1
+三尖齿类	san jian chi lei	1
+三带珊瑚	san dai shan hu	1
+三斜全面体	san xie quan mian ti	1
+三斜全面像类	san xie quan mian xiang lei	1
+三斜半面体	san xie ban mian ti	1
+三斜单面类	san xie dan mian lei	1
+三斜粒铁矾	san xie li tie fan	1
+三斜组构	san xie zu gou	1
+三斜组构对称	san xie zu gou dui chen	1
+三方五半面体	san fang wu ban mian ti	1
+三方偏三角体类	san fang pian san jiao ti lei	1
+三方偏半面像类	san fang pian ban mian xiang lei	1
+三方偏形体	san fang pian xing ti	1
+三方全面体	san fang quan mian ti	1
+三方全面像	san fang quan mian xiang	1
+三方副晶系	san fang fu jing xi	1
+三方半面全轴体	san fang ban mian quan zhou ti	1
+三方双锥体	san fang shuang zhui ti	1
+三方双锥体类	san fang shuang zhui ti lei	1
+三方反半面体	san fang fan ban mian ti	1
+三方反四方半面体	san fang fan si fang ban mian ti	1
+三方四分面体	san fang si fen mian ti	1
+三方四分面类	san fang si fen mian lei	1
+三方锥体	san fang zhui ti	1
+三方锥体类	san fang zhui ti lei	1
+三明治构造	san ming zhi gou zao	1
+三杯风速计	san bei feng su ji	1
+三柱类	san zhu lei	1
+三棱象	san leng xiang	1
+三次羽状复叶	san ci yu zhuang fu ye	1
+三次螺旋轴	san ci luo xuan zhou	1
+三氧化铝铁	san yang hua lv tie	1
+三瘤齿兽龙	san liu chi shou long	1
+三百度温标	san bai du wen biao	1
+三相状态	san xiang zhuang tai	1
+三股贝类	san gu bei lei	1
+三角三八面体	san jiao san ba mian ti	1
+三角反半面体	san jiao fan ban mian ti	1
+三角晶轴	san jiao jing zhou	1
+三角法视差	san jiao fa shi cha	1
+三角蛤类	san jiao ha lei	1
+三角高程测量	san jiao gao cheng ce liang	1
+三轴型	san zhou xing	1
+三轴应变	san zhou ying bian	1
+三轴椭圆形	san zhou tuo yuan xing	1
+三轴试验器	san zhou shi yan qi	1
+三边测量	san bian ce liang	1
+三连双晶	san lian shuang jing	1
+三重扇	san chong shan	1
+三重数积	san chong shu ji	1
+三重火山	san chong huo shan	1
+三重贝类	san chong bei lei	1
+三锥齿型	san zhui chi xing	1
+三锥齿类	san zhui chi lei	1
+三项自记器	san xiang zi ji qi	1
+上亮带	shang liang dai	1
+上凸波	shang tu bo	1
+上凹形	shang ao xing	1
+上升三角洲	shang sheng san jiao zhou	1
+上升发育	shang sheng fa yu	1
+上升地垒	shang sheng di lei	1
+上升壁	shang sheng bi	1
+上升岸	shang sheng an	1
+上升推覆体	shang sheng tui fu ti	1
+上升棚	shang sheng peng	1
+上升滩	shang sheng tan	1
+上升环礁	shang sheng huan jiao	1
+上升珊瑚礁	shang sheng shan hu jiao	1
+上升礁	shang sheng jiao	1
+上层水	shang ceng shui	1
+上投断层	shang tou duan ceng	1
+上蜃景	shang shen jing	1
+上部冲洗坡	shang bu chong xi po	1
+上部地函	shang bu di han	1
+上部地函计划	shang bu di han ji hua	1
+上部次滨海带	shang bu ci bin hai dai	1
+上风效应	shang feng xiao ying	1
+下伏层	xia fu ceng	1
+下卧块体	xia wo kuai ti	1
+下卧层	xia wo ceng	1
+下垂额	xia chui e	1
+下斜温层	xia xie wen ceng	1
+下滑面	xia hua mian	1
+下潜溪	xia qian xi	1
+下落壁	xia luo bi	1
+下落断层	xia luo duan ceng	1
+下落断距	xia luo duan ju	1
+不冻下层	bu dong xia ceng	1
+不冻层	bu dong ceng	1
+不动线	bu dong xian	1
+不受压含水层	bu shou ya han shui ceng	1
+不受压水	bu shou ya shui	1
+不受限移动	bu shou xian yi dong	1
+不变带	bu bian dai	1
+不均夷河流	bu jun yi he liu	1
+不坚结物质	bu jian jie wu zhi	1
+不定流	bu ding liu	1
+不定风带	bu ding feng dai	1
+不成对阶地	bu cheng dui jie di	1
+不成对鳍	bu cheng dui qi	1
+不成层冰碛物	bu cheng ceng bing qi wu	1
+不成层构造	bu cheng ceng gou zao	1
+不确性	bu que xing	1
+不稳地带	bu wen di dai	1
+不稳坡	bu wen po	1
+不稳振动	bu wen zhen dong	1
+不稳棚	bu wen peng	1
+不稳波	bu wen bo	1
+不等沉陷	bu deng chen xian	1
+不自由水	bu zi you shui	1
+不融合结构	bu rong he jie gou	1
+不集成泉	bu ji cheng quan	1
+不集成面	bu ji cheng mian	1
+不饱和土	bu bao he tu	1
+不饱和水流	bu bao he shui liu	1
+不饱和烃化合物	bu bao he ting hua he wu	1
+世界测候录	shi jie ce hou lu	1
+世界测候网	shi jie ce hou wang	1
+世界航空图	shi jie hang kong tu	1
+东南刚块	dong nan gang kuai	1
+东非猿人	dong fei yuan ren	1
+丝状冰	si zhuang bing	1
+丝锆石	si gao shi	1
+两辉安山岩	liang hui an shan yan	1
+中国三锥齿兽	zhong guo san zhui chi shou	1
+中国原人	zhong guo yuan ren	1
+中国正形腕	zhong guo zheng xing wan	1
+中国海林檎	zhong guo hai lin qin	1
+中国海百合	zhong guo hai bai he	1
+中国珊瑚	zhong guo shan hu	1
+中国石燕	zhong guo shi yan	1
+中国角石	zhong guo jiao shi	1
+中长碱性正长岩	zhong chang jian xing zheng zhang yan	1
+中长辉磷煌斑岩	zhong chang hui lin huang ban yan	1
+丹布恩风	dan bu en feng	1
+主客晶等嵌状结构	zhu ke jing deng qian zhuang jie gou	1
+主干季	zhu gan ji	1
+乌克曼雷诺效应	wu ke man lei nuo xiao ying	1
+乌贼类	wu zei lei	1
+乱数随机方位	luan shu sui ji fang wei	1
+乱流层	luan liu ceng	1
+乱流层顶	luan liu ceng ding	1
+乳房状层积云	ru fang zhuang ceng ji yun	1
+二体课题	er ti ke ti	1
+二层构造	er ceng gou zao	1
+二层法	er ceng fa	1
+二次发射	er ci fa she	1
+二次散射	er ci san she	1
+二次沸腾	er ci fei teng	1
+二相对流	er xiang dui liu	1
+二程回波	er cheng hui bo	1
+二等水准测量	er deng shui zhun ce liang	1
+二级双锥面	er ji shuang zhui mian	1
+二级纹层	er ji wen ceng	1
+二至潮	er zhi chao	1
+二辉石	er hui shi	1
+二重潮	er chong chao	1
+云南腕	yun nan wan	1
+云隙晖	yun xi hui	1
+互济河流	hu ji he liu	1
+五台古地块	wu tai gu di kuai	1
+五水铜铁矾	wu shui tong tie fan	1
+亚冰期	ya bing qi	1
+亚化育层	ya hua yu ceng	1
+亚变种	ya bian zhong	1
+亚无烟煤	ya wu yan mei	1
+亚洲半推鱼	ya zhou ban tui yu	1
+亚表土	ya biao tu	1
+亚表土耕松	ya biao tu geng song	1
+交代学派	jiao dai xue pai	1
+交代超覆	jiao dai chao fu	1
+交点后退	jiao dian hou tui	1
+交绞图像	jiao jiao tu xiang	1
+交绞构造	jiao jiao gou zao	1
+产卵习性	chan luan xi xing	1
+产卵鱼群	chan luan yu qun	1
+人猿类	ren yuan lei	1
+从顺地形	cong shun di xing	1
+他形矿物	ta xing kuang wu	1
+代换性盐基	dai huan xing yan ji	1
+代表流域	dai biao liu yu	1
+仰冲平移滑断层	yang chong ping yi hua duan ceng	1
+仰冲断层	yang chong duan ceng	1
+仰冲断层崖	yang chong duan ceng ya	1
+企鹅类	qi e lei	1
+伍塔海百合	wu ta hai bai he	1
+伏卧褶曲	fu wo zhe qu	1
+伏斯偏极光镜	fu si pian ji guang jing	1
+休息痕	xiu xi hen	1
+伞状效应	san zhuang xiao ying	1
+传递媒质	chuan di mei zhi	1
+传递损失	chuan di sun shi	1
+传递速率	chuan di su lv	1
+伦琴矿	lun qin kuang	1
+伸长变形	shen chang bian xing	1
+低位沼地	di wei zhao di	1
+低火山碎屑锥	di huo shan sui xie zhui	1
+低限信号	di xian xin hao	1
+低限照度	di xian zhao du	1
+体积定律	ti ji ding lv	1
+体视比长仪	ti shi bi chang yi	1
+供偿电流	gong chang dian liu	1
+侧头骨	ce tou gu	1
+侧方扫描声纳探查	ce fang sao miao sheng na tan cha	1
+侧方重叠	ce fang chong die	1
+侵蚀复活	qin shi fu huo	1
+侵陆海	qin lu hai	1
+俄罗斯地台	e luo si di tai	1
+保土作物	bao tu zuo wu	1
+保土坝	bao tu ba	1
+保土调查	bao tu diao cha	1
+信风沙漠	xin feng sha mo	1
+信风环流	xin feng huan liu	1
+信风积云	xin feng ji yun	1
+信风逆温	xin feng ni wen	1
+修切山嘴	xiu qie shan zui	1
+修尔风	xiu er feng	1
+俯冲体	fu chong ti	1
+倒反射	dao fan she	1
+倒反射器	dao fan she qi	1
+倒应变椭圆体	dao ying bian tuo yuan ti	1
+倒转分级层	dao zhuan fen ji ceng	1
+倒转层序	dao zhuan ceng xu	1
+倒转效应	dao zhuan xiao ying	1
+倒转温度计	dao zhuan wen du ji	1
+倾动地块	qing dong di kuai	1
+倾动地块山	qing dong di kuai shan	1
+倾动地块盆地	qing dong di kuai pen di	1
+倾动层	qing dong ceng	1
+倾动山	qing dong shan	1
+倾动排列	qing dong pai lie	1
+倾动滨线	qing dong bin xian	1
+倾动计	qing dong ji	1
+倾斜余角	qing xie yu jiao	1
+倾斜流	qing xie liu	1
+倾斜雨量器	qing xie yu liang qi	1
+倾斜项	qing xie xiang	1
+倾断块	qing duan kuai	1
+倾覆频率	qing fu pin lv	1
+假准平原	jia zhun ping yuan	1
+假绝湿温度	jia jue shi wen du	1
+偏三角体	pian san jiao ti	1
+偏方四半面像	pian fang si ban mian xiang	1
+停滞沙丘	ting zhi sha qiu	1
+停滞灰黏土	ting zhi hui nian tu	1
+偶发风	ou fa feng	1
+储气层	chu qi ceng	1
+储气岩	chu qi yan	1
+储油层	chu you ceng	1
+储油层性能	chu you ceng xing neng	1
+光波动说	guang bo dong shuo	1
+光谱品	guang pu pin	1
+光谱比较器	guang pu bi jiao qi	1
+光谱测湿计	guang pu ce shi ji	1
+光转偏极系数	guang zhuan pian ji xi shu	1
+全反射计	quan fan she ji	1
+全对称次对称轴	quan dui chen ci dui chen zhou	1
+全淘汰	quan tao tai	1
+全空屏蔽总量	quan kong ping bi zong liang	1
+全量分析	quan liang fen xi	1
+八代螺类	ba dai luo lei	1
+共存线	gong cun xian	1
+共振槽	gong zhen cao	1
+关节突起	guan jie tu qi	1
+兽形类	shou xing lei	1
+兽齿类	shou chi lei	1
+内部组构	nei bu zu gou	1
+再冻结	zai dong jie	1
+再冻雪壳	zai dong xue ke	1
+再排列	zai pai lie	1
+再次冷却	zai ci leng que	1
+再次大气环流	zai ci da qi huan liu	1
+再次环流	zai ci huan liu	1
+再活动作用	zai huo dong zuo yong	1
+再活动构造层	zai huo dong gou zao ceng	1
+再熔堆积	zai rong dui ji	1
+再熔盐	zai rong yan	1
+再生地壳	zai sheng di qiao	1
+再生巨火口	zai sheng ju huo kou	1
+再生抛出物	zai sheng pao chu wu	1
+再生林	zai sheng lin	1
+再生汽	zai sheng qi	1
+再生瓦斯	zai sheng wa si	1
+再生盐土	zai sheng yan tu	1
+再生矿床	zai sheng kuang chuang	1
+再生结晶	zai sheng jie jing	1
+再积黄土	zai ji huang tu	1
+再结合时间	zai jie he shi jian	1
+再结晶假说	zai jie jing jia shuo	1
+再结晶石灰岩	zai jie jing shi hui yan	1
+再褶曲	zai zhe qu	1
+再造冰河	zai zao bing he	1
+再顺向断层线崖	zai shun xiang duan ceng xian ya	1
+再顺河	zai shun he	1
+再饱和作用	zai bao he zuo yong	1
+冬天雪线	dong tian xue xian	1
+冬季停滞期	dong ji ting zhi qi	1
+冬季热收入	dong ji re shou ru	1
+冰上冰碛土	bing shang bing qi tu	1
+冰下地形	bing xia di xing	1
+冰下水	bing xia shui	1
+冰下水系	bing xia shui xi	1
+冰斗丘	bing dou qiu	1
+冰水道	bing shui dao	1
+冰河鼻	bing he bi	1
+冰碛土平原	bing qi tu ping yuan	1
+冰面水流	bing mian shui liu	1
+冲压计	chong ya ji	1
+冲洗坡	chong xi po	1
+冲洗负荷	chong xi fu he	1
+冲激电流	chong ji dian liu	1
+冶里上升	ye li shang sheng	1
+冻原穹丘口	dong yuan qiong qiu kou	1
+准片岩	zhun pian yan	1
+准苔原	zhun tai yuan	1
+凝灰岩环	ning hui yan huan	1
+凝灰残斑岩	ning hui can ban yan	1
+凝灰质熔岩	ning hui zhi rong yan	1
+凝灰集块熔岩	ning hui ji kuai rong yan	1
+凝结盐	ning jie yan	1
+凹陷池	ao xian chi	1
+分光日射强度计	fen guang ri she qiang du ji	1
+分光法视差	fen guang fa shi cha	1
+分光测定	fen guang ce ding	1
+分区轮牧法	fen qu lun mu fa	1
+分卷破浪	fen juan po lang	1
+分带石化	fen dai shi hua	1
+分散渗透	fen san shen tou	1
+分水岭移动	fen shui ling yi dong	1
+分离带	fen li dai	1
+分类学特征	fen lei xue te zheng	1
+分类记载	fen lei ji zai	1
+分类部门	fen lei bu men	1
+分节作用	fen jie zuo yong	1
+分裂藻类	fen lie zao lei	1
+分解切应力	fen jie qie ying li	1
+切断山脚	qie duan shan jiao	1
+切线应力	qie xian ying li	1
+切线畸变差	qie xian ji bian cha	1
+切线运动	qie xian yun dong	1
+切线面	qie xian mian	1
+初型冰河	chu xing bing he	1
+刮片法	gua pian fa	1
+刷西里风	shua xi li feng	1
+刺耳低限	ci er di xian	1
+剑尾类	jian wei lei	1
+剑形沙丘	jian xing sha qiu	1
+剑形脊	jian xing ji	1
+剥蚀背斜	bo shi bei xie	1
+剧烈天气	ju lie tian qi	1
+剧烈风暴	ju lie feng bao	1
+剩留重力	sheng liu zhong li	1
+剪冲断层	jian chong duan ceng	1
+剪切形	jian qie xing	1
+剪切线	jian qie xian	1
+剪力流	jian li liu	1
+剪力破裂	jian li po lie	1
+剪力试验设备	jian li shi yan she bei	1
+剪断层	jian duan ceng	1
+剪断强度	jian duan qiang du	1
+剪裂带	jian lie dai	1
+剪裂褶曲	jian lie zhe qu	1
+剪褶曲	jian zhe qu	1
+副临界流	fu lin jie liu	1
+副低压	fu di ya	1
+副光谱	fu guang pu	1
+副冷锋	fu leng feng	1
+副北极中层水	fu bei ji zhong ceng shui	1
+副北极收敛线	fu bei ji shou lian xian	1
+副北极气候	fu bei ji qi hou	1
+副北极水	fu bei ji shui	1
+副北极洋流	fu bei ji yang liu	1
+副北极辐合线	fu bei ji fu he xian	1
+副南极带	fu nan ji dai	1
+副子午线	fu zi wu xian	1
+副寒带	fu han dai	1
+副寒带收敛线	fu han dai shou lian xian	1
+副干季	fu gan ji	1
+副平流层	fu ping liu ceng	1
+副极地冰河	fu ji di bing he	1
+副极地反气旋	fu ji di fan qi xuan	1
+副极地湖	fu ji di hu	1
+副极地西风	fu ji di xi feng	1
+副极地高压	fu ji di gao ya	1
+副极小	fu ji xiao	1
+副样本	fu yang ben	1
+副气旋	fu qi xuan	1
+副热带东风	fu re dai dong feng	1
+副热带东风指数	fu re dai dong feng zhi shu	1
+副热带反气旋	fu re dai fan qi xuan	1
+副热带喷射气流	fu re dai pen she qi liu	1
+副热带气候	fu re dai qi hou	1
+副热带气团	fu re dai qi tuan	1
+副热带气旋	fu re dai qi xuan	1
+副热带红壤	fu re dai hong rang	1
+副热带脊	fu re dai ji	1
+副热带西风	fu re dai xi feng	1
+副热带辐合区	fu re dai fu he qu	1
+副热带风带	fu re dai feng dai	1
+副热带高压带	fu re dai gao ya dai	1
+副瓣状步带	fu ban zhuang bu dai	1
+副第三系	fu di san xi	1
+副第三纪	fu di san ji	1
+副绕射	fu rao she	1
+副赤道	fu chi dao	1
+副赤道带	fu chi dao dai	1
+副赤道降雨型	fu chi dao jiang yu xing	1
+副赤道风带	fu chi dao feng dai	1
+副陆地函	fu lu di han	1
+副隔壁	fu ge bi	1
+劈状光度计	pi zhuang guang du ji	1
+劈理器	pi li qi	1
+加算曲线	jia suan qu xian	1
+加算法	jia suan fa	1
+匀布斑状结构	yun bu ban zhuang jie gou	1
+北方刚块	bei fang gang kuai	1
+北越地块	bei yue di kuai	1
+区域倾斜	qu yu qing xie	1
+区域变质带	qu yu bian zhi dai	1
+区域变质矿床	qu yu bian zhi kuang chuang	1
+区域地形学	qu yu di xing xue	1
+区域湖沼学	qu yu hu zhao xue	1
+区域熔融	qu yu rong rong	1
+区域预报	qu yu yu bao	1
+十二旬风	shi er xun feng	1
+十字云片岩	shi zi yun pian yan	1
+十字蓝晶分相	shi zi lan jing fen xiang	1
+升华矿床	sheng hua kuang chuang	1
+升坡雾	sheng po wu	1
+半切性	ban qie xing	1
+半化石	ban hua shi	1
+半受压水	ban shou ya shui	1
+半四分中距	ban si fen zhong ju	1
+半定域土	ban ding yu tu	1
+半干沙漠盆地	ban gan sha mo pen di	1
+半干燥气候	ban gan zao qi hou	1
+半干燥热带	ban gan zao re dai	1
+半恒定低压	ban heng ding di ya	1
+半恒定反气流	ban heng ding fan qi liu	1
+半恒定高压	ban heng ding gao ya	1
+半成煤焦	ban cheng mei jiao	1
+半文像结构	ban wen xiang jie gou	1
+半日周型	ban ri zhou xing	1
+半晶质结构	ban jing zhi jie gou	1
+半椎鱼类	ban chui yu lei	1
+半正焦弦	ban zheng jiao xian	1
+半火山爆发	ban huo shan bao fa	1
+半烟煤	ban yan mei	1
+半硬岩	ban ying yan	1
+半续湖	ban xu hu	1
+半自形	ban zi xing	1
+半自转弧	ban zi zhuan hu	1
+半解析航照三角测量	ban jie xi hang zhao san jiao ce liang	1
+半软玉	ban ruan yu	1
+半透明暗煤	ban tou ming an mei	1
+半透明矿物	ban tou ming kuang wu	1
+半透明腐植劣化物	ban tou ming fu zhi lie hua wu	1
+半通径	ban tong jing	1
+华力西山地	hua li xi shan di	1
+华力西花冈岩	hua li xi hua gang yan	1
+华力西造山运动	hua li xi zao shan yun dong	1
+华南古地块	hua nan gu di kuai	1
+单位体积重量	dan wei ti ji zhong liang	1
+单位常态分配	dan wei chang tai fen pei	1
+单位应力	dan wei ying li	1
+单位水历线	dan wei shui li xian	1
+单体珊瑚类	dan ti shan hu lei	1
+单侧阶地	dan ce jie di	1
+单列排列	dan lie pai lie	1
+单向反射体	dan xiang fan she ti	1
+单斜构造	dan xie gou zao	1
+单斜移动	dan xie yi dong	1
+单斜辉铝锑矿	dan xie hui lv ti kuang	1
+单晶法	dan jing fa	1
+单片制造法	dan pian zhi zao fa	1
+单纯一致系数	dan chun yi zhi xi shu	1
+单纯准平原	dan chun zhun ping yuan	1
+单纯景观	dan chun jing guan	1
+单纯温泉	dan chun wen quan	1
+单纯碳酸泉	dan chun tan suan quan	1
+单线静电计	dan xian jing dian ji	1
+单轴火山	dan zhou huo shan	1
+单链构造	dan lian gou zao	1
+南大西洋流	nan da xi yang liu	1
+南太平洋流	nan tai ping yang liu	1
+卧倒背斜	wo dao bei xie	1
+卫星三角测量	wei xing san jiao ce liang	1
+卫星大地测量	wei xing da di ce liang	1
+卫星曳力	wei xing ye li	1
+卫星气象学	wei xing qi xiang xue	1
+卷型曲流	juan xing qu liu	1
+卷柏类	juan bai lei	1
+卷笔石	juan bi shi	1
+压力层	ya li ceng	1
+压碎变形结晶	ya sui bian xing jie jing	1
+厘钵土	li bo tu	1
+厚层砂岩	hou ceng sha yan	1
+厚度图	hou du tu	1
+厚度型	hou du xing	1
+厚度线	hou du xian	1
+厚皮构造	hou pi gou zao	1
+原地模式标本	yuan di mo shi biao ben	1
+原大洋	yuan da yang	1
+原子隙变	yuan zi xi bian	1
+原河谷	yuan he gu	1
+原点子午线	yuan dian zi wu xian	1
+原状标本	yuan zhuang biao ben	1
+原生堆积带	yuan sheng dui ji dai	1
+参差断层	cen ci duan ceng	1
+参差断层崖	cen ci duan ceng ya	1
+参考站	can kao zhan	1
+双晶钠长石	shuang jing na chang shi	1
+双火山	shuang huo shan	1
+双生地震	shuang sheng di zhen	1
+反光立体镜	fan guang li ti jing	1
+反光远镜	fan guang yuan jing	1
+反冲闪流	fan chong shan liu	1
+反太阳	fan tai yang	1
+反射显微镜	fan she xian wei jing	1
+反射炸测	fan she zha ce	1
+反射震测	fan she zhen ce	1
+反应关系	fan ying guan xi	1
+反应地块褶曲	fan ying di kuai zhe qu	1
+反应速度常数	fan ying su du chang shu	1
+反流河	fan liu he	1
+反转土	fan zhuan tu	1
+反转期	fan zhuan qi	1
+发芒硝	fa mang xiao	1
+发酵型微体植物	fa jiao xing wei ti zhi wu	1
+发震时间	fa zhen shi jian	1
+变位断层	bian wei duan ceng	1
+变动云幂	bian dong yun mi	1
+变动能见度	bian dong neng jian du	1
+变化性沿岸流	bian hua xing yan an liu	1
+变口苔藓虫类	bian kou tai xian chong lei	1
+变射频雷送	bian she pin lei song	1
+变异性递减	bian yi xing di jian	1
+变形空隙	bian xing kong xi	1
+变星云	bian xing yun	1
+变色柱石	bian se zhu shi	1
+变车轮矿	bian che lun kuang	1
+变量仪	bian liang yi	1
+变量计	bian liang ji	1
+叠合原则	die he yuan ze	1
+叠置峡谷	die zhi xia gu	1
+叠藻层	die zao ceng	1
+口藓虫	kou xian chong	1
+古地中海地槽	gu di zhong hai di cao	1
+可变夸萨斯	ke bian kua sa si	1
+台诺风	tai nuo feng	1
+史奈德火山分类	shi nai de huo shan fen lei	1
+史密德共轭幂定律	shi mi de gong e mi ding lv	1
+史密德望远镜	shi mi de wang yuan jing	1
+史密德网	shi mi de wang	1
+史托克函数	shi tuo ke han shu	1
+史托克波	shi tuo ke bo	1
+史莱风	shi lai feng	1
+右旋晶	you xuan jing	1
+右旋石英	you xuan shi ying	1
+右离距	you li ju	1
+司尔克分类	si er ke fen lei	1
+司徒哈数	si tu ha shu	1
+合成矿物	he cheng kuang wu	1
+合成震波图	he cheng zhen bo tu	1
+合成风	he cheng feng	1
+合理地平	he li de ping	1
+同斜副断层	tong xie fu duan ceng	1
+同时加速器发射	tong shi jia su qi fa she	1
+同时地震	tong shi di zhen	1
+同时堆积	tong shi dui ji	1
+同时岩层	tong shi yan ceng	1
+同时深成岩体	tong shi shen cheng yan ti	1
+同时混合	tong shi hun he	1
+同时混合构造	tong shi hun he gou zao	1
+同晶带面	tong jing dai mian	1
+同步加速器辐射	tong bu jia su qi fu she	1
+同步测风仪	tong bu ce feng yi	1
+同沉积褶曲	tong chen ji zhe qu	1
+同生结晶	tong sheng jie jing	1
+同生结核	tong sheng jie he	1
+同质三形	tong zhi san xing	1
+同造构地带	tong zao gou di dai	1
+同造构深成侵入	tong zao gou shen cheng qin ru	1
+同造构深成岩体	tong zao gou shen cheng yan ti	1
+同造构火成岩体	tong zao gou huo cheng yan ti	1
+同造构环境	tong zao gou huan jing	1
+后倾轨道	hou qing gui dao	1
+后成交错褶曲	hou cheng jiao cuo zhe qu	1
+后成岩浆作用	hou cheng yan jiang zuo yong	1
+后期熔化结构	hou qi rong hua jie gou	1
+后次指定	hou ci zhi ding	1
+后滨带	hou bin dai	1
+后背湿地	hou bei shi di	1
+后转地块山崩	hou zhuan di kuai shan beng	1
+后退海岸	hou tui hai an	1
+后退运动	hou tui yun dong	1
+吐凡风	tu fan feng	1
+吐集风暴	tu ji feng bao	1
+吐风暴	tu feng bao	1
+向上弓	xiang shang gong	1
+向斜中心	xiang xie zhong xin	1
+向斜底面	xiang xie di mian	1
+向流性	xiang liu xing	1
+含水地层	han shui di ceng	1
+含盐层	han yan ceng	1
+含砾泥岩	han li ni yan	1
+含锶矿床	han si kuang chuang	1
+含锶矿物	han si kuang wu	1
+含黑电气石	han hei dian qi shi	1
+吴氏坐标网	wu shi zuo biao wang	1
+吸管风速计	xi guan feng su ji	1
+吹送流	chui song liu	1
+周日变向风	zhou ri bian xiang feng	1
+周日潮	zhou ri chao	1
+周日转向风	zhou ri zhuan xiang feng	1
+呼啸风	hu xiao feng	1
+哺乳动物学	bu ru dong wu xue	1
+唐加拉风	tang jia la feng	1
+啄头类	zhuo tou lei	1
+啸声流星	xiao sheng liu xing	1
+喇嘛古猿	la ma gu yuan	1
+喷溢道	pen yi dao	1
+喷溢道角砾岩	pen yi dao jiao li yan	1
+喷溢道集块岩	pen yi dao ji kuai yan	1
+喷硫口	pen liu kou	1
+嘴口龙	zui kou long	1
+嘴螺贝类	zui luo bei lei	1
+噪音比	zao yin bi	1
+四分半面体	si fen ban mian ti	1
+四分半面体类	si fen ban mian ti lei	1
+四分半面像	si fen ban mian xiang	1
+四分锥	si fen zhui	1
+四十度哮风带	si shi du xiao feng dai	1
+四射海绵类	si she hai mian lei	1
+四射珊瑚类	si she shan hu lei	1
+四川地块	si chuan di kuai	1
+四川运动	si chuan yun dong	1
+四面五角十二面体类	si mian wu jiao shi er mian ti lei	1
+四面体共有结合半径	si mian ti gong you jie he ban jing	1
+四面体层	si mian ti ceng	1
+四鳃类	si sai lei	1
+四齿兽	si chi shou	1
+回复频率	hui fu pin lv	1
+回应法	hui ying fa	1
+回春地台	hui chun di tai	1
+回春断层崖	hui chun duan ceng ya	1
+回春造山带	hui chun zao shan dai	1
+团藻类	tuan zao lei	1
+围岩换质	wei yan huan zhi	1
+固体流动	gu ti liu dong	1
+固体负荷	gu ti fu he	1
+固态转换	gu tai zhuan huan	1
+固相反应	gu xiang fan ying	1
+固粒胶体	gu li jiao ti	1
+国际横麦开脱投影	guo ji heng mai kai tuo tou ying	1
+圆度比	yuan du bi	1
+圆形碎屑物	yuan xing sui xie wu	1
+圆礁丘	yuan jiao qiu	1
+土壤亚型	tu rang ya xing	1
+土壤化学	tu rang hua xue	1
+土壤单位	tu rang dan wei	1
+土壤垂直带	tu rang chui zhi dai	1
+土壤复域	tu rang fu yu	1
+土壤孔隙	tu rang kong xi	1
+土壤安定剂	tu rang an ding ji	1
+土壤定域性	tu rang ding yu xing	1
+土壤层位学	tu rang ceng wei xue	1
+土壤层次	tu rang ceng ci	1
+土壤工程学	tu rang gong cheng xue	1
+土壤微生物学	tu rang wei sheng wu xue	1
+土壤改良物	tu rang gai liang wu	1
+土壤有机物	tu rang you ji wu	1
+土壤柱状样本	tu rang zhu zhuang yang ben	1
+土壤植物	tu rang zhi wu	1
+土壤概测图	tu rang gai ce tu	1
+土壤流变性	tu rang liu bian xing	1
+土壤深度	tu rang shen du	1
+土壤潜动	tu rang qian dong	1
+土壤物质	tu rang wu zhi	1
+土壤矿物	tu rang kuang wu	1
+土壤碱度	tu rang jian du	1
+土壤粒径区分	tu rang li jing qu fen	1
+土壤系统	tu rang xi tong	1
+土性改良物	tu xing gai liang wu	1
+土星心坐标	tu xing xin zuo biao	1
+土温计	tu wen ji	1
+土石缓滑阶地	tu shi huan hua jie di	1
+土粒部	tu li bu	1
+圣安娜风	sheng an na feng	1
+地下不集成	di xia bu ji cheng	1
+地下切断	di xia qie duan	1
+地下地层	di xia di ceng	1
+地下地层学	di xia di ceng xue	1
+地下对比	di xia dui bi	1
+地下构造	di xia gou zao	1
+地下水界	di xia shui jie	1
+地下水面图	di xia shui mian tu	1
+地下水面学说	di xia shui mian xue shuo	1
+地下池	di xia chi	1
+地下河道	di xia he dao	1
+地下泉	di xia quan	1
+地下测定	di xia ce ding	1
+地下热	di xia re	1
+地下矿床	di xia kuang chuang	1
+地图基点测量	di tu ji dian ce liang	1
+地壳下滑动	di qiao xia hua dong	1
+地层分析	di ceng fen xi	1
+地层区分	di ceng qu fen	1
+地层横剖面	di ceng heng pou mian	1
+地层漏移	di ceng lou yi	1
+地层离距	di ceng li ju	1
+地层落差	di ceng luo cha	1
+地层超覆	di ceng chao fu	1
+地层重复	di ceng chong fu	1
+地层间隙	di ceng jian xi	1
+地形不协和	di xing bu xie he	1
+地形不集成	di xing bu ji cheng	1
+地形变动	di xing bian dong	1
+地形均衡折算	di xing jun heng zhe suan	1
+地形壮年期	di xing zhuang nian qi	1
+地形幼年期	di xing you nian qi	1
+地形时期	di xing shi qi	1
+地形老年期	di xing lao nian qi	1
+地形订正	di xing ding zheng	1
+地热探查	di re tan cha	1
+地球气圈器	di qiu qi quan qi	1
+地表下陷	di biao xia xian	1
+地表修正	di biao xiu zheng	1
+地表储留	di biao chu liu	1
+地表密度	di biao mi du	1
+地表构造	di biao gou zao	1
+地表潜移	di biao qian yi	1
+地表特征	di biao te zheng	1
+地表矿物	di biao kuang wu	1
+地貌分析	di mao fen xi	1
+地貌影响	di mao ying xiang	1
+地貌模型	di mao mo xing	1
+地震岩	di zhen yan	1
+地震强度表	di zhen qiang du biao	1
+地震水平动	di zhen shui ping dong	1
+地震活动度	di zhen huo dong du	1
+地震海浪	di zhen hai lang	1
+地震诱发力	di zhen you fa li	1
+地震造构图	di zhen zao gou tu	1
+地震造构学	di zhen zao gou xue	1
+地震造构线	di zhen zao gou xian	1
+地震频度图	di zhen pin du tu	1
+地面分水岭	di mian fen shui ling	1
+地面地质	di mian di zhi	1
+地面地质图	di mian di zhi tu	1
+地面天气观测	di mian tian qi guan ce	1
+地面泉	di mian quan	1
+地面滞水	di mian zhi shui	1
+地面界层	di mian jie ceng	1
+地面结冰指数	di mian jie bing zhi shu	1
+地面能见度	di mian neng jian du	1
+地面蓄水	di mian xu shui	1
+地面融冰指数	di mian rong bing zhi shu	1
+地面辐射温度计	di mian fu she wen du ji	1
+地面闪烁	di mian shan shuo	1
+地面预报图	di mian yu bao tu	1
+均匀砂粒	jun yun sha li	1
+均匀面	jun yun mian	1
+均等性图解	jun deng xing tu jie	1
+均等系数	jun deng xi shu	1
+坐标换算	zuo biao huan suan	1
+块状石膏	kuai zhuang shi gao	1
+坚头螈	jian tou yuan	1
+坡排水	po pai shui	1
+坡面发育	po mian fa yu	1
+坦普拉风	tan pu la feng	1
+垂四分笔石	chui si fen bi shi	1
+垂直伸张	chui zhi shen zhang	1
+垂直偏极化	chui zhi pian ji hua	1
+垂直像片转绘仪	chui zhi xiang pian zhuan hui yi	1
+垂直分力	chui zhi fen li	1
+垂直变差图	chui zhi bian cha tu	1
+垂直变异性图	chui zhi bian yi xing tu	1
+垂直喷射流	chui zhi pen she liu	1
+垂直地貌	chui zhi di mao	1
+垂直形	chui zhi xing	1
+垂直总变位	chui zhi zong bian wei	1
+垂直摆	chui zhi bai	1
+垂直放大	chui zhi fang da	1
+垂直时间截面	chui zhi shi jian jie mian	1
+垂直流	chui zhi liu	1
+垂直测录	chui zhi ce lu	1
+垂直滑动	chui zhi hua dong	1
+垂直炸测	chui zhi zha ce	1
+垂直照明器	chui zhi zhao ming qi	1
+垂直电探	chui zhi dian tan	1
+垂直电流纪录器	chui zhi dian liu ji lu qi	1
+垂直移流	chui zhi yi liu	1
+垂直稳度	chui zhi wen du	1
+垂直空照	chui zhi kong zhao	1
+垂直肢节	chui zhi zhi jie	1
+垂直背斜	chui zhi bei xie	1
+垂直褶曲	chui zhi zhe qu	1
+垂直速度曲线	chui zhi su du qu xian	1
+垂直隔距	chui zhi ge ju	1
+垂直风切	chui zhi feng qie	1
+垂直风速计	chui zhi feng su ji	1
+垂直风阵性	chui zhi feng zhen xing	1
+型发生	xing fa sheng	1
+型崩坏	xing beng huai	1
+埋尸学	mai shi xue	1
+埋没生物群	mai mo sheng wu qun	1
+埋没露头	mai mo lou tou	1
+城市雾	cheng shi wu	1
+堆积缺陷	dui ji que xian	1
+堆积量	dui ji liang	1
+堇蓝英电岩	jin lan ying dian yan	1
+塌陷块	ta xian kuai	1
+塌陷层理	ta xian ceng li	1
+塌陷崩塌	ta xian beng ta	1
+塑性上限	su xing shang xian	1
+塔古风	ta gu feng	1
+塔台能见度	ta tai neng jian du	1
+塔斯宾花冈岩	ta si bin hua gang yan	1
+塔斯曼油页岩	ta si man you ye yan	1
+塔朗他他风	ta lang ta ta feng	1
+塔状云	ta zhuang yun	1
+塔状喀斯特	ta zhuang ka si te	1
+塔状积云	ta zhuang ji yun	1
+塔里木地块	ta li mu di kuai	1
+塞拉坦风	sai la tan feng	1
+增温层顶	zeng wen ceng ding	1
+增温层顶温度	zeng wen ceng ding wen du	1
+壁面摩擦力	bi mian mo ca li	1
+声测法	sheng ce fa	1
+声温度计	sheng wen du ji	1
+声风速计	sheng feng su ji	1
+壳质层	qiao zhi ceng	1
+壶贝类	hu bei lei	1
+处女土	chu nv tu	1
+复现期	fu xian qi	1
+复生矿	fu sheng kuang	1
+复硅作用	fu gui zuo yong	1
+夏半球	xia ban qiu	1
+夏季停滞期	xia ji ting zhi qi	1
+外切弧珥	wai qie hu er	1
+外壳岩	wai ke yan	1
+外海行星	wai hai xing xing	1
+外部组构	wai bu zu gou	1
+多孔冰山	duo kong bing shan	1
+多孔孔隙率	duo kong kong xi lv	1
+多字体	duo zi ti	1
+多射珊瑚	duo she shan hu	1
+多岛海岸线	duo dao hai an xian	1
+多硒硫镍矿	duo xi liu nie kuang	1
+多转筒云滴仪	duo zhuan tong yun di yi	1
+多雨气候	duo yu qi hou	1
+大气吸收线	da qi xi shou xian	1
+大陆棚端	da lu peng duan	1
+天南极	tian nan ji	1
+天气图类型	tian qi tu lei xing	1
+天气型	tian qi xing	1
+天气大势	tian qi da shi	1
+天气巡罗船	tian qi xun luo chuan	1
+天气彦语	tian qi yan yu	1
+天气控制	tian qi kong zhi	1
+天气改造	tian qi gai zao	1
+天气电码	tian qi dian ma	1
+天气电码报告	tian qi dian ma bao gao	1
+天然水泥	tian ran shui ni	1
+天电侦测	tian dian zhen ce	1
+天电强度仪	tian dian qiang du yi	1
+天空亮度	tian kong liang du	1
+天空类型	tian kong lei xing	1
+天空辐射	tian kong fu she	1
+天象图说	tian xiang tu shuo	1
+天顶投影法	tian ding tou ying fa	1
+天顶雨	tian ding yu	1
+太平洋岸地槽	tai ping yang an di cao	1
+太空侵蚀	tai kong qin shi	1
+太空数据接收站	tai kong shu ju jie shou zhan	1
+太空观察站	tai kong guan cha zhan	1
+太阳光谱分析	tai yang guang pu fen xi	1
+太阳光谱学	tai yang guang pu xue	1
+太阳发光度	tai yang fa guang du	1
+太阳摄影机	tai yang she ying ji	1
+太阳旋涡星云	tai yang xuan wo xing yun	1
+太阳星云	tai yang xing yun	1
+太阳极性倒逆	tai yang ji xing dao ni	1
+太阳构造	tai yang gou zao	1
+太阳气候	tai yang qi hou	1
+太阳气候关系	tai yang qi hou guan xi	1
+太阳气候带	tai yang qi hou dai	1
+太阳流	tai yang liu	1
+太阳电浆	tai yang dian jiang	1
+太阳电浆通量	tai yang dian jiang tong liang	1
+太阳色球	tai yang se qiu	1
+太阳通量	tai yang tong liang	1
+太阳顶点	tai yang ding dian	1
+太阳黑子相对数	tai yang hei zi xiang dui shu	1
+太阴表	tai yin biao	1
+夫来潜水灰壤	fu lai qian shui hui rang	1
+失速马赫数	shi su ma he shu	1
+夹层游码	jia ceng you ma	1
+好热性	hao re xing	1
+好热性细菌	hao re xing xi jun	1
+始先生物界	shi xian sheng wu jie	1
+威尔逊云室	wei er xun yun shi	1
+孢相谱	bao xiang pu	1
+孢花分析	bao hua fen xi	1
+孢虫类	bao chong lei	1
+季天气	ji tian qi	1
+季节变异	ji jie bian yi	1
+季节循环	ji jie xun huan	1
+季节湖	ji jie hu	1
+季节潜移	ji jie qian yi	1
+季节隔离	ji jie ge li	1
+孤立地层内部褶曲	gu li di ceng nei bu zhe qu	1
+安全半圈	an quan ban quan	1
+宗达风	zong da feng	1
+定温带	ding wen dai	1
+定点风	ding dian feng	1
+实体投影网	shi ti tou ying wang	1
+客胸类	ke xiong lei	1
+容积散射函数	rong ji san she han shu	1
+容积数直径	rong ji shu zhi jing	1
+容积百分比	rong ji bai fen bi	1
+容积目标	rong ji mu biao	1
+容积计	rong ji ji	1
+寄生龙介	ji sheng long jie	1
+密卷云	mi juan yun	1
+富钠土	fu na tu	1
+富集比	fu ji bi	1
+寒林景观	han lin jing guan	1
+寒林气候	han lin qi hou	1
+对冲断层	dui chong duan ceng	1
+对比限值	dui bi xian zhi	1
+对流层传播	dui liu ceng chuan bo	1
+对流层落尘	dui liu ceng luo chen	1
+对流层逆温	dui liu ceng ni wen	1
+对流层顶叶	dui liu ceng ding ye	1
+对流层顶图	dui liu ceng ding tu	1
+对流层顶断线	dui liu ceng ding duan xian	1
+对称值	dui chen zhi	1
+对称向斜	dui chen xiang xie	1
+对称带状构造	dui chen dai zhuang gou zao	1
+对称方向	dui chen fang xiang	1
+对称横剖面	dui chen heng pou mian	1
+对称涟痕	dui chen lian hen	1
+对称符号	dui chen fu hao	1
+对称褶曲	dui chen zhe qu	1
+对称褶曲山脉	dui chen zhe qu shan mai	1
+对称集中	dui chen ji zhong	1
+导温系数	dao wen xi shu	1
+封闭褶曲	feng bi zhe qu	1
+射碳定年	she tan ding nian	1
+射程风	she cheng feng	1
+射纹系统	she wen xi tong	1
+射线理论	she xian li lun	1
+射频波段	she pin bo duan	1
+小嘴蜿类	xiao zui wan lei	1
+小圆环带	xiao yuan huan dai	1
+小沟冲蚀	xiao gou chong shi	1
+小渗穴	xiao shen xue	1
+小瘤鱼类	xiao liu yu lei	1
+小纹沟	xiao wen gou	1
+尖晶石式双晶	jian jing shi shi shuang jing	1
+尖晶石式构造	jian jing shi shi gou zao	1
+尖晶石类	jian jing shi lei	1
+尖沙柱	jian sha zhu	1
+尖锥稀土石	jian zhui xi tu shi	1
+尖顶褶曲	jian ding zhe qu	1
+尘埃层	chen ai ceng	1
+尤里学说	you li xue shuo	1
+尸尸体积	shi shi ti ji	1
+局限变位	ju xian bian wei	1
+层位滑程	ceng wei hua cheng	1
+层内矿床	ceng nei kuang chuang	1
+层序钻探	ceng xu zuan tan	1
+层状层积云	ceng zhuang ceng ji yun	1
+层状水	ceng zhuang shui	1
+层状漂碛	ceng zhuang piao qi	1
+层状硅酸盐	ceng zhuang gui suan yan	1
+层阶山地	ceng jie shan di	1
+屠立潘辐射计	tu li pan fu she ji	1
+山东古地块	shan dong gu di kuai	1
+山前地堑	shan qian di qian	1
+山字体	shan zi ti	1
+山崩洼	shan beng wa	1
+山巅解冻	shan dian jie dong	1
+山背风	shan bei feng	1
+山脚削断	shan jiao xiao duan	1
+山脚阶地	shan jiao jie di	1
+山西台拱	shan xi tai gong	1
+山西式铁矿床	shan xi shi tie kuang chuang	1
+山间急流	shan jian ji liu	1
+山顶喷发	shan ding pen fa	1
+山顶火口	shan ding huo kou	1
+岩层单位	yan ceng dan wei	1
+岩屑滞流	yan xie zhi liu	1
+岩床海阈	yan chuang hai yu	1
+岩床群	yan chuang qun	1
+岩沟原	yan gou yuan	1
+岩渣流	yan zha liu	1
+岩渣碛	yan zha qi	1
+岩盐冰河	yan yan bing he	1
+岩盐喀斯特	yan yan ka si te	1
+岩石侵蚀	yan shi qin shi	1
+岩石坠落	yan shi zhui luo	1
+岩石崩滑	yan shi beng hua	1
+岩石床	yan shi chuang	1
+岩石流	yan shi liu	1
+岩石潜移	yan shi qian yi	1
+岩石破裂	yan shi po lie	1
+岩石裂隙	yan shi lie xi	1
+岩石试验器	yan shi shi yan qi	1
+岩石鼓丘	yan shi gu qiu	1
+岩组套	yan zu tao	1
+岩质圆丘	yan zhi yuan qiu	1
+峰顶准平原	feng ding zhun ping yuan	1
+崎岖岸	qi qu an	1
+崖坡棚地形	ya po peng di xing	1
+崩坏坡	beng huai po	1
+崩塌倒转褶曲	beng ta dao zhuan zhe qu	1
+崩塌构造	beng ta gou zao	1
+崩塌褶曲	beng ta zhe qu	1
+崩移褶曲	beng yi zhe qu	1
+左偏褶曲	zuo pian zhe qu	1
+左偏雁行褶曲	zuo pian yan hang zhe qu	1
+巨压扁构造	ju ya bian gou zao	1
+帐幕石燕	zhang mu shi yan	1
+带熔法	dai rong fa	1
+带状云母	dai zhuang yun mu	1
+带状伟晶岩	dai zhuang wei jing yan	1
+带状图	dai zhuang tu	1
+带状排列	dai zhuang pai lie	1
+带状斜长石	dai zhuang xie chang shi	1
+带状生长	dai zhuang sheng zhang	1
+带状礁	dai zhuang jiao	1
+带状超基性杂岩体	dai zhuang chao ji xing za yan ti	1
+带窗标本法	dai chuang biao ben fa	1
+席冲断层	xi chong duan ceng	1
+席状叠覆	xi zhuang die fu	1
+席状构造	xi zhuang gou zao	1
+席状矿床	xi zhuang kuang chuang	1
+席状砂层	xi zhuang sha ceng	1
+常水层	chang shui ceng	1
+干湿球湿度表	gan shi qiu shi du biao	1
+干生植物	gan sheng zhi wu	1
+干盐沼	gan yan zhao	1
+干草原黑钙土	gan cao yuan hei gai tu	1
+干裂小砾	gan lie xiao li	1
+平冰山	ping bing shan	1
+平掩断层	ping yan duan ceng	1
+平流层耦合	ping liu ceng ou he	1
+平流层落尘	ping liu ceng luo chen	1
+平流层辐射	ping liu ceng fu she	1
+平流层风振动	ping liu ceng feng zhen dong	1
+平流层驶引	ping liu ceng shi yin	1
+平滑断口	ping hua duan kou	1
+平直岸	ping zhi an	1
+平直滨线	ping zhi bin xian	1
+平移冲断层	ping yi chong duan ceng	1
+平移逆掩断层	ping yi ni yan duan ceng	1
+平行断距	ping xing duan ju	1
+平行罅缝	ping xing xia feng	1
+平衡发育	ping heng fa yu	1
+平衡滨线	ping heng bin xian	1
+平面切割	ping mian qie ge	1
+年代地层区分	nian dai di ceng qu fen	1
+年轮分析	nian lun fen xi	1
+幼年喀斯特	you nian ka si te	1
+幼年土	you nian tu	1
+幼年地形	you nian di xing	1
+幼年海岸平原	you nian hai an ping yuan	1
+幼年滨线	you nian bin xian	1
+幼火山	you huo shan	1
+幼红壤	you hong rang	1
+床板珊瑚	chuang ban shan hu	1
+庐砂鹿	lu sha lu	1
+应力劈理	ying li pi li	1
+应力劈理褶曲	ying li pi li zhe qu	1
+应力硬化	ying li ying hua	1
+应变劈理	ying bian pi li	1
+底土冰	di tu bing	1
+底土风化	di tu feng hua	1
+底端岩流	di duan yan liu	1
+延伸矿体	yan shen kuang ti	1
+延安统	yan an tong	1
+异温矿床	yi wen kuang chuang	1
+异状突出物	yi zhuang tu chu wu	1
+弛缓时间	chi huan shi jian	1
+张力层	zhang li ceng	1
+张力试验器	zhang li shi yan qi	1
+张断层	zhang duan ceng	1
+张破裂	zhang po lie	1
+张节理	zhang jie li	1
+张裂地槽	zhang lie di cao	1
+张裂缝	zhang lie feng	1
+张裂运动	zhang lie yun dong	1
+张裂隙	zhang lie xi	1
+张褶曲	zhang zhe qu	1
+弧状云	hu zhuang yun	1
+弱构造	ruo gou zao	1
+弱线峡谷	ruo xian xia gu	1
+弱阴离子	ruo yin li zi	1
+弹性冰	tan xing bing	1
+强震仪	qiang zhen yi	1
+归并现象	gui bing xian xiang	1
+形状计	xing zhuang ji	1
+往返流	wang fan liu	1
+徐升多边形法	xu sheng duo bian xing fa	1
+微波测距计	wei bo ce ju ji	1
+微管束植物	wei guan shu zhi wu	1
+微透明矿物	wei tou ming kuang wu	1
+微量部分	wei liang bu fen	1
+微雨量计	wei yu liang ji	1
+急流交错层	ji liu jiao cuo ceng	1
+急流成层	ji liu cheng ceng	1
+性伴变异	xing ban bian yi	1
+性双型	xing shuang xing	1
+总位能	zong wei neng	1
+总发射率	zong fa she lv	1
+总变位	zong bian wei	1
+总可降水	zong ke jiang shui	1
+总孔隙率	zong kong xi lv	1
+总平错	zong ping cuo	1
+总散射截面	zong san she jie mian	1
+总梯度流	zong ti du liu	1
+总水位差	zong shui wei cha	1
+总磁力	zong ci li	1
+总移距	zong yi ju	1
+总能量方程	zong neng liang fang cheng	1
+总蒸发	zong zheng fa	1
+恐龙足印	kong long zu yin	1
+恒星光度	heng xing guang du	1
+恒星星等	heng xing xing deng	1
+恒星磁场	heng xing ci chang	1
+恒星磁性	heng xing ci xing	1
+恒星色球	heng xing se qiu	1
+恒星运动	heng xing yun dong	1
+恒星集团	heng xing ji tuan	1
+悬沙测量器	xuan sha ce liang qi	1
+悬浮搬运	xuan fu ban yun	1
+悬浮流	xuan fu liu	1
+悬浮浊流	xuan fu zhuo liu	1
+悬浮相	xuan fu xiang	1
+悬浮砂	xuan fu sha	1
+悬网式	xuan wang shi	1
+感温组件	gan wen zu jian	1
+感潮河	gan chao he	1
+成分水	cheng fen shui	1
+成土因子	cheng tu yin zi	1
+成层流体	cheng ceng liu ti	1
+成层漂碛	cheng ceng piao qi	1
+截头土壤	jie tou tu rang	1
+截头土壤剖面	jie tou tu rang pou mian	1
+截头火山	jie tou huo shan	1
+扇形背斜轴	shan xing bei xie zhou	1
+扇舌类	shan she lei	1
+托利落风	tuo li luo feng	1
+托弟蕨	tuo di jue	1
+托斯卡风	tuo si ka feng	1
+托班藻煤	tuo ban zao mei	1
+托里切利定理	tuo li qie li ding li	1
+托里切利管	tuo li qie li guan	1
+扫动力	sao dong li	1
+扫动搬运	sao dong ban yun	1
+扫流平滑相	sao liu ping hua xiang	1
+扬子海盆	yang zi hai pen	1
+扬子腕	yang zi wan	1
+扭力温度计	niu li wen du ji	1
+扭地震计	niu di zhen ji	1
+扭裂运动	niu lie yun dong	1
+扭转力偶	niu zhuan li ou	1
+扭转断层	niu zhuan duan ceng	1
+扭转项	niu zhuan xiang	1
+扰动强度	rao dong qiang du	1
+抗剪力	kang jian li	1
+抗蚀层	kang shi ceng	1
+折光远镜	zhe guang yuan jing	1
+折射模数	zhe she mo shu	1
+折射等值	zhe she deng zhi	1
+护岩阶地	hu yan jie di	1
+抵抗系数	di kang xi shu	1
+抽水规则	chou shui gui ze	1
+拂掠长度	fu lve chang du	1
+拉古特风	la gu te feng	1
+拉基斯风	la ji si feng	1
+拉张强度	la zhang qiang du	1
+拉斑玄武岩浆	la ban xuan wu yan jiang	1
+拉斑玄武岩质玄武岩	la ban xuan wu yan zhi xuan wu yan	1
+拖伸冲断层	tuo shen chong duan ceng	1
+拟三叶虫类	ni san ye chong lei	1
+指状擦痕	zhi zhuang ca hen	1
+指状海绵	zhi zhuang hai mian	1
+挠曲地震	nao qu di zhen	1
+挠曲盆地	nao qu pen di	1
+挤压丘	ji ya qiu	1
+挤压褶曲	ji ya zhe qu	1
+挥发性元素	hui fa xing yuan su	1
+振动轴	zhen dong zhou	1
+捕获晶	bu huo jing	1
+捕虏晶	bu lu jing	1
+换形断层	huan xing duan ceng	1
+换算厚度	huan suan hou du	1
+换算气压	huan suan qi ya	1
+换算渗透系数	huan suan shen tou xi shu	1
+捩断层	lie duan ceng	1
+探水器	tan shui qi	1
+探温针	tan wen zhen	1
+接力地震	jie li di zhen	1
+接峰面	jie feng mian	1
+接收功率	jie shou gong lv	1
+接近速度	jie jin su du	1
+掩盖露头	yan gai lou tou	1
+搜发音道	sou fa yin dao	1
+搬运媒质	ban yun mei zhi	1
+撒哈拉古地块	sa ha la gu di kuai	1
+撒撒风	sa sa feng	1
+撒旦旋风	sa dan xuan feng	1
+撒黑风	sa hei feng	1
+播种时期	bo zhong shi qi	1
+擦刻作用	ca ke zuo yong	1
+擦刻硬度	ca ke ying du	1
+擦刻硬度计	ca ke ying du ji	1
+擦痕地面	ca hen di mian	1
+擦痕岩面	ca hen yan mian	1
+擦痕巨铄	ca hen ju shuo	1
+擦痕铸型	ca hen zhu xing	1
+擦痕面	ca hen mian	1
+擦磨作用	ca mo zuo yong	1
+擦磨铸型	ca mo zhu xing	1
+擦磨限	ca mo xian	1
+支持层	zhi chi ceng	1
+放射动物	fang she dong wu	1
+放射性年代	fang she xing nian dai	1
+放射性异常	fang she xing yi chang	1
+放射性时计	fang she xing shi ji	1
+放射性测录	fang she xing ce lu	1
+放射性热发光	fang she xing re fa guang	1
+放射性矿泉	fang she xing kuang quan	1
+放射性碳定年法	fang she xing tan ding nian fa	1
+放射性胶质	fang she xing jiao zhi	1
+放射扇状结构	fang she shan zhuang jie gou	1
+放射条纹	fang she tiao wen	1
+放射板	fang she ban	1
+放射气	fang she qi	1
+放射气体	fang she qi ti	1
+放射状变位	fang she zhuang bian wei	1
+放射状山脊	fang she zhuang shan ji	1
+放射状断裂	fang she zhuang duan lie	1
+放射状构造	fang she zhuang gou zao	1
+放射状沟	fang she zhuang gou	1
+放射状球粒	fang she zhuang qiu li	1
+放射状裂隙	fang she zhuang lie xi	1
+放射盾	fang she dun	1
+放射能探勘	fang she neng tan kan	1
+放射落尘	fang she luo chen	1
+放射虫型	fang she chong xing	1
+放射虫板岩	fang she chong ban yan	1
+放射虫类	fang she chong lei	1
+放射虫黏土	fang she chong nian tu	1
+放射蜕变	fang she tui bian	1
+放射衰变	fang she shuai bian	1
+放射衰变系列	fang she shuai bian xi lie	1
+放射迹示法	fang she ji shi fa	1
+放射雪量计	fang she xue liang ji	1
+敏感纬度	min gan wei du	1
+散奈航空线	san nai hang kong xian	1
+散射比	san she bi	1
+散射面系数	san she mian xi shu	1
+散布图解	san bu tu jie	1
+散布注入	san bu zhu ru	1
+散流星	san liu xing	1
+散裂反应	san lie fan ying	1
+文德利管	wen de li guan	1
+文达瓦风	wen da wa feng	1
+斑杂结构	ban za jie gou	1
+斑点带	ban dian dai	1
+斑点矿	ban dian kuang	1
+斜交岩序	xie jiao yan xu	1
+斜方双楔体类	xie fang shuang xie ti lei	1
+斜方楔像	xie fang xie xiang	1
+斜方楔形半面像	xie fang xie xing ban mian xiang	1
+斜方锥体类	xie fang zhui ti lei	1
+斜横断层	xie heng duan ceng	1
+斜温图	xie wen tu	1
+斜纵断层	xie zong duan ceng	1
+断层上块	duan ceng shang kuai	1
+断层移动性质	duan ceng yi dong xing zhi	1
+断裂块	duan lie kuai	1
+断裂块山	duan lie kuai shan	1
+断裂块盆地	duan lie kuai pen di	1
+断裂山	duan lie shan	1
+断裂谷	duan lie gu	1
+断距滑动	duan ju hua dong	1
+斯剑虎	si jian hu	1
+斯坦顿数	si tan dun shu	1
+斯蒂芬生百叶箱	si di fen sheng bai ye xiang	1
+斯通波利式火山	si tong bo li shi huo shan	1
+新熔中酸凝灰岩	xin rong zhong suan ning hui yan	1
+方柱石类	fang zhu shi lei	1
+施英石	shi ying shi	1
+旋双晶	xuan shuang jing	1
+旋晶法	xuan jing fa	1
+旋流镜	xuan liu jing	1
+旋涡状银河	xuan wo zhuang yin he	1
+旋状带	xuan zhuang dai	1
+旋转不稳度	xuan zhuan bu wen du	1
+旋转倾斜计	xuan zhuan qing xie ji	1
+旋转光速云幕计	xuan zhuan guang su yun mu ji	1
+旋转变形	xuan zhuan bian xing	1
+旋转干湿计	xuan zhuan gan shi ji	1
+旋转应变	xuan zhuan ying bian	1
+旋转测云器	xuan zhuan ce yun qi	1
+旋转湿度计	xuan zhuan shi du ji	1
+旋转滑动	xuan zhuan hua dong	1
+旋转雷诺数	xuan zhuan lei nuo shu	1
+旋转风速计	xuan zhuan feng su ji	1
+无感地震	wu gan di zhen	1
+无效养分	wu xiao yang fen	1
+无效水	wu xiao shui	1
+无根喷溢道	wu gen pen yi dao	1
+无根平轴褶曲	wu gen ping zhou zhe qu	1
+无线电传应器	wu xian dian chuan ying qi	1
+无线电场强度	wu xian dian chang qiang du	1
+无线电定向仪	wu xian dian ding xiang yi	1
+无线电星	wu xian dian xing	1
+无线电杂音	wu xian dian za yin	1
+无线电气候学	wu xian dian qi hou xue	1
+无线电气象仪	wu xian dian qi xiang yi	1
+无线电气象学	wu xian dian qi xiang xue	1
+无线电波束	wu xian dian bo shu	1
+无线电波槽	wu xian dian bo cao	1
+无线电流星	wu xian dian liu xing	1
+无线电测风	wu xian dian ce feng	1
+无线电测风探空仪	wu xian dian ce feng tan kong yi	1
+无线电穴	wu xian dian xue	1
+无线电经纬仪	wu xian dian jing wei yi	1
+无线电能	wu xian dian neng	1
+无线电衰弱	wu xian dian shuai ruo	1
+无线电银河系	wu xian dian yin he xi	1
+无线电鬼波	wu xian dian gui bo	1
+无能曲流	wu neng qu liu	1
+无能河	wu neng he	1
+无节制振	wu jie zhi zhen	1
+无限制分岐	wu xian zhi fen qi	1
+日地扰动	ri di rao dong	1
+日地距	ri di ju	1
+日射温度	ri she wen du	1
+日射温度计	ri she wen du ji	1
+日焰效应	ri yan xiao ying	1
+日照仪	ri zhao yi	1
+日照时	ri zhao shi	1
+日照极光	ri zhao ji guang	1
+日照累积器	ri zhao lei ji qi	1
+日蚀限	ri shi xian	1
+早壮年期	zao zhuang nian qi	1
+早结异质矿物	zao jie yi zhi kuang wu	1
+早结异质结晶	zao jie yi zhi jie jing	1
+早释矿物	zao shi kuang wu	1
+旭来风	xu lai feng	1
+时令货	shi ling huo	1
+时刻线	shi ke xian	1
+时单位	shi dan wei	1
+时变流	shi bian liu	1
+时岩对比	shi yan dui bi	1
+时程图	shi cheng tu	1
+时距图	shi ju tu	1
+时间剖面	shi jian pou mian	1
+时间平均图	shi jian ping jun tu	1
+时间截面图	shi jian jie mian tu	1
+时间要素	shi jian yao su	1
+时间距	shi jian ju	1
+明暗界限	ming an jie xian	1
+易变型	yi bian xing	1
+星分类	xing fen lei	1
+星状晶	xing zhuang jing	1
+星球内部	xing qiu nei bu	1
+星闪烁	xing shan shuo	1
+春雪壳	chun xue ke	1
+显著波	xian zhu bo	1
+显著波高	xian zhu bo gao	1
+普用平衡假说	pu yong ping heng jia shuo	1
+普用气体常数	pu yong qi ti chang shu	1
+普用透射函数	pu yong tou she han shu	1
+晶内破裂	jing nei po lie	1
+晶子架	jing zi jia	1
+晶带方程	jing dai fang cheng	1
+晶格群	jing ge qun	1
+暂时亚种	zan shi ya zhong	1
+暂时变化	zan shi bian hua	1
+暂时基准面	zan shi ji zhun mian	1
+暂时砂	zan shi sha	1
+暂时硬质	zan shi ying zhi	1
+暖低压	nuan di ya	1
+暖反气旋	nuan fan qi xuan	1
+暖囚锢锋	nuan qiu gu feng	1
+暖型囚锢	nuan xing qiu gu	1
+暖布劳风	nuan bu lao feng	1
+暖心低压	nuan xin di ya	1
+暖心反气旋	nuan xin fan qi xuan	1
+暖心气旋	nuan xin qi xuan	1
+暖心高压	nuan xin gao ya	1
+暖气旋	nuan qi xuan	1
+暖气潭	nuan qi tan	1
+暖温带林	nuan wen dai lin	1
+暖舌驶引	nuan she shi yin	1
+暖锋型囚锢	nuan feng xing qiu gu	1
+暖锋雨	nuan feng yu	1
+暖高压	nuan gao ya	1
+暗橄辉岩	an gan hui yan	1
+暗橄霞玄岩	an gan xia xuan yan	1
+暴风歇	bao feng xie	1
+暴风浪	bao feng lang	1
+暴风滩	bao feng tan	1
+暴风潮	bao feng chao	1
+暴风警报	bao feng jing bao	1
+暴风警报信号	bao feng jing bao xin hao	1
+暴风警报塔	bao feng jing bao ta	1
+曙暮光线	shu mu guang xian	1
+曙暮光订正	shu mu guang ding zheng	1
+曙暮晖	shu mu hui	1
+曲吞标度	qu tun biao du	1
+曲折断层	qu zhe duan ceng	1
+曲折褶曲	qu zhe zhe qu	1
+曲流作用	qu liu zuo yong	1
+最后劈理	zui hou pi li	1
+最大变化带	zui da bian hua dai	1
+最大降水带	zui da jiang shui dai	1
+最终效应	zui zhong xiao ying	1
+最高日射温度	zui gao ri she wen du	1
+月理学	yue li xue	1
+月面裂纹	yue mian lie wen	1
+月面辐射纹	yue mian fu she wen	1
+有向性	you xiang xing	1
+有尾类	you wei lei	1
+有性及无性世代交替	you xing ji wu xing shi dai jiao ti	1
+有效名	you xiao ming	1
+有线电探空仪	you xian dian tan kong yi	1
+有鳞岭	you lin ling	1
+木星心坐标	mu xing xin zuo biao	1
+木星面坐标	mu xing mian zuo biao	1
+木星面文学	mu xing mian wen xue	1
+木质泥炭	mu zhi ni tan	1
+木质煤	mu zhi mei	1
+未水合层	wei shui he ceng	1
+未饱和水流	wei bao he shui liu	1
+未饱和空气	wei bao he kong qi	1
+末端山脚面	mo duan shan jiao mian	1
+札洛斯喀结芯片岩带	zha luo si ka jie xin pian yan dai	1
+杂乱变量	za luan bian liang	1
+杂铌矿	za ni kuang	1
+李开原理	li kai yuan li	1
+李开结晶律	li kai jie jing lv	1
+杜勒定律	du le ding lv	1
+条带构造	tiao dai gou zao	1
+条状煤	tiao zhuang mei	1
+来富利风	lai fu li feng	1
+杨铨虫	yang quan chong	1
+松花江鱼	song hua jiang yu	1
+松软堆积物	song ruan dui ji wu	1
+板岩劈理	ban yan pi li	1
+板状体	ban zhuang ti	1
+板状雪崩	ban zhuang xue beng	1
+极偏粗	ji pian cu	1
+极偏细	ji pian xi	1
+极微泥	ji wei ni	1
+极粗砂	ji cu sha	1
+极细砂	ji xi sha	1
+构造不协和	gou zao bu xie he	1
+构造单位	gou zao dan wei	1
+构造土	gou zao tu	1
+构造地台	gou zao di tai	1
+构造均质性	gou zao jun zhi xing	1
+构造基准	gou zao ji zhun	1
+构造封闭	gou zao feng bi	1
+构造层准	gou zao ceng zhun	1
+构造岩棚	gou zao yan peng	1
+构造崖	gou zao ya	1
+构造幅	gou zao fu	1
+构造形态	gou zao xing tai	1
+构造形成力	gou zao xing cheng li	1
+构造性天然气	gou zao xing tian ran qi	1
+构造灵敏性	gou zao ling min xing	1
+构造特性	gou zao te xing	1
+构造生长	gou zao sheng zhang	1
+构造要素	gou zao yao su	1
+构造起伏	gou zao qi fu	1
+构造钻探	gou zao zuan tan	1
+构造面	gou zao mian	1
+林治曼图	lin zhi man tu	1
+林泽腐植土	lin ze fu zhi tu	1
+枝型类	zhi xing lei	1
+柄眼螺类	bing yan luo lei	1
+柔新定律	rou xin ding lv	1
+柱状突起	zhu zhuang tu qi	1
+柴达木地块	chai da mu di kuai	1
+栅栏防风篱	zha lan fang feng li	1
+标准传播	biao zhun chuan bo	1
+标准作业温度	biao zhun zuo ye wen du	1
+标准土色图	biao zhun tu se tu	1
+标准差图	biao zhun cha tu	1
+标准平行线	biao zhun ping xing xian	1
+标准弹道大气	biao zhun dan dao da qi	1
+标准弹道层	biao zhun dan dao ceng	1
+标准折射	biao zhun zhe she	1
+标准气旋	biao zhun qi xuan	1
+标准砂	biao zhun sha	1
+标准能见度	biao zhun neng jian du	1
+标准视程	biao zhun shi cheng	1
+标准计划洪水	biao zhun ji hua hong shui	1
+标准重力	biao zhun zhong li	1
+标高点	biao gao dian	1
+栉齿型	zhi chi xing	1
+栉齿类	zhi chi lei	1
+树木气候	shu mu qi hou	1
+树鼢鼢	shu fen fen	1
+根化石	gen hua shi	1
+根溶性	gen rong xing	1
+根结核	gen jie he	1
+根足类	gen zu lei	1
+格状土	ge zhuang tu	1
+桌状火山	zhuo zhuang huo shan	1
+桑各蒙冰间期	sang ge meng bing jian qi	1
+桑多风	sang duo feng	1
+桑达风	sang da feng	1
+梭状星云	suo zhuang xing yun	1
+梯形投影	ti xing tou ying	1
+械齿鲸	xie chi jing	1
+植生分类	zhi sheng fen lei	1
+植生海岸	zhi sheng hai an	1
+植被复原	zhi bei fu yuan	1
+椒盐状砂	jiao yan zhuang sha	1
+楔叶植物类	xie ye zhi wu lei	1
+楔叶类	xie ye lei	1
+楔形丘	xie xing qiu	1
+楔形地块	xie xing di kuai	1
+楔形地垒	xie xing di lei	1
+楔形地堑	xie xing di qian	1
+楔形集成	xie xing ji cheng	1
+榍体类	xie ti lei	1
+榍形四分面像	xie xing si fen mian xiang	1
+槽头壁	cao tou bi	1
+槽沟采样机	cao gou cai yang ji	1
+槽状交错层	cao zhuang jiao cuo ceng	1
+槽状断层	cao zhuang duan ceng	1
+槽状矿脉	cao zhuang kuang mai	1
+槽生齿性	cao sheng chi xing	1
+模式剖面	mo shi pou mian	1
+模式柱状剖面图	mo shi zhu zhuang pou mian tu	1
+模式符号	mo shi fu hao	1
+横冲断层	heng chong duan ceng	1
+横卧褶曲	heng wo zhe qu	1
+横变位	heng bian wei	1
+横向河	heng xiang he	1
+横峡谷	heng xia gu	1
+横带间截	heng dai jian jie	1
+横平移断层	heng ping yi duan ceng	1
+横弯曲	heng wan qu	1
+横弯褶曲	heng wan zhe qu	1
+横抗力	heng kang li	1
+横涟痕	heng lian hen	1
+横裂缝	heng lie feng	1
+横顺向河	heng shun xiang he	1
+樱井矿	ying jing kuang	1
+樱翅类	ying chi lei	1
+橄榄钠长斑岩	gan lan na zhang ban yan	1
+次冰期	ci bing qi	1
+次准传播	ci zhun chuan bo	1
+次准折射	ci zhun zhe she	1
+次原子质点	ci yuan zi zhi dian	1
+次圆巨铄	ci yuan ju shuo	1
+次地槽	ci di cao	1
+次平线理	ci ping xian li	1
+次成瀑布	ci cheng pu bu	1
+次折射	ci zhe she	1
+次斑状结构	ci ban zhuang jie gou	1
+次梯度风	ci ti du feng	1
+次毛管间隙	ci mao guan jian xi	1
+次洋性沉积物	ci yang xing chen ji wu	1
+次海西运动	ci hai xi yun dong	1
+次湿气候	ci shi qi hou	1
+次滨海	ci bin hai	1
+次滨海带	ci bin hai dai	1
+次环流	ci huan liu	1
+次生体腔	ci sheng ti qiang	1
+次生变化	ci sheng bian hua	1
+次生喷发	ci sheng pen fa	1
+次生喷气孔	ci sheng pen qi kong	1
+次生团块	ci sheng tuan kuai	1
+次生固结	ci sheng gu jie	1
+次生土	ci sheng tu	1
+次生土粒	ci sheng tu li	1
+次生地形	ci sheng di xing	1
+次生富集带	ci sheng fu ji dai	1
+次生层	ci sheng ceng	1
+次生山崩	ci sheng shan beng	1
+次生断层	ci sheng duan ceng	1
+次生消光效应	ci sheng xiao guang xiao ying	1
+次生深度变化	ci sheng shen du bian hua	1
+次生火口	ci sheng huo kou	1
+次生热液矿床	ci sheng re ye kuang chuang	1
+次生盐土	ci sheng yan tu	1
+次生矿床	ci sheng kuang chuang	1
+次生砖红壤	ci sheng zhuan hong rang	1
+次生线理	ci sheng xian li	1
+次生节理	ci sheng jie li	1
+次生蒸气孔	ci sheng zheng qi kong	1
+次生褶曲	ci sheng zhe qu	1
+次生钠长石	ci sheng na chang shi	1
+次生间隙	ci sheng jian xi	1
+次硅质岩	ci gui zhi yan	1
+次硅酸	ci gui suan	1
+次碱性岩系	ci jian xing yan xi	1
+次缘碛	ci yuan qi	1
+次缘颜线	ci yuan yan xian	1
+次蓝闪石	ci lan shan shi	1
+次角状岩	ci jiao zhuang yan	1
+次贝壳状断口	ci bei ke zhuang duan kou	1
+次透明矿物	ci tou ming kuang wu	1
+次量要素	ci liang yao su	1
+次钙质角闪石	ci gai zhi jiao shan shi	1
+次铝质型	ci lv zhi xing	1
+次长球	ci zhang qiu	1
+次闪黑斑岩	ci shan hei ban yan	1
+正像远镜	zheng xiang yuan jing	1
+正切交错层	zheng qie jiao cuo ceng	1
+正方五半面体	zheng fang wu ban mian ti	1
+正方偏三角面体类	zheng fang pian san jiao mian ti lei	1
+正方偏方面体类	zheng fang pian fang mian ti lei	1
+正方全面体类	zheng fang quan mian ti lei	1
+正方全面异极体类	zheng fang quan mian yi ji ti lei	1
+正方双榍体	zheng fang shuang xie ti	1
+正方双锥	zheng fang shuang zhui	1
+正方双锥体	zheng fang shuang zhui ti	1
+正方双锥体类	zheng fang shuang zhui ti lei	1
+正方反半面体	zheng fang fan ban mian ti	1
+正方四分半面体	zheng fang si fen ban mian ti	1
+正方榍形反半面体	zheng fang xie xing fan ban mian ti	1
+正方榍形四半面体	zheng fang xie xing si ban mian ti	1
+正方碲铁矿	zheng fang di tie kuang	1
+正方锥体	zheng fang zhui ti	1
+正方锥形半面类	zheng fang zhui xing ban mian lei	1
+正温模式	zheng wen mo shi	1
+正符山石	zheng fu shan shi	1
+正褶曲	zheng zhe qu	1
+步进导流	bu jin dao liu	1
+歹字体	dai zi ti	1
+残丘群	can qiu qun	1
+残余岩块	can yu yan kuai	1
+残余巨砾	can yu ju li	1
+残余有机堆积物	can yu you ji dui ji wu	1
+残余浓集	can yu nong ji	1
+残余电荷法	can yu dian he fa	1
+残余矿床	can yu kuang chuang	1
+残余矿石	can yu kuang shi	1
+残余黏土	can yu nian tu	1
+残存地景	can cun di jing	1
+残存层理	can cun ceng li	1
+残存效应	can cun xiao ying	1
+残存构造	can cun gou zao	1
+残存沉积物	can cun chen ji wu	1
+残存矿物	can cun kuang wu	1
+残存组构	can cun zu gou	1
+残存结构	can cun jie gou	1
+比例模式	bi li mo shi	1
+比出水量	bi chu shui liang	1
+比反应率	bi fan ying lv	1
+比拉宋尼风	bi la song ni feng	1
+比拉风	bi la feng	1
+毛翅类	mao chi lei	1
+气压空盒	qi ya kong he	1
+气旋波动说	qi xuan bo dong shuo	1
+气泡水准仪	qi pao shui zhun yi	1
+气泡状构造	qi pao zhuang gou zao	1
+气象侦察	qi xiang zhen cha	1
+气象电码	qi xiang dian ma	1
+气象船	qi xiang chuan	1
+气速管	qi su guan	1
+氙定年学	xian ding nian xue	1
+氟硫岩盐	fu liu yan yan	1
+氯化还原电势	lv hua huan yuan dian shi	1
+氯黄长石	lv huang chang shi	1
+水下滑动	shui xia hua dong	1
+水中光	shui zhong guang	1
+水中光度计	shui zhong guang du ji	1
+水中凝灰岩	shui zhong ning hui yan	1
+水中摄影测量	shui zhong she ying ce liang	1
+水中照相机	shui zhong zhao xiang ji	1
+水中物质	shui zhong wu zhi	1
+水中音	shui zhong yin	1
+水位延时曲线	shui wei yan shi qu xian	1
+水位标	shui wei biao	1
+水位频率曲线	shui wei pin lv qu xian	1
+水刺腕	shui ci wan	1
+水化指数	shui hua zhi shu	1
+水团分析	shui tuan fen xi	1
+水底喷发	shui di pen fa	1
+水底塌陷	shui di ta xian	1
+水底沙丘	shui di sha qiu	1
+水底泥流	shui di ni liu	1
+水底滑动	shui di hua dong	1
+水底火山碎屑流	shui di huo shan sui xie liu	1
+水底火碎流	shui di huo sui liu	1
+水底熔岩流	shui di rong yan liu	1
+水收支	shui shou zhi	1
+水文平衡	shui wen ping heng	1
+水映空	shui ying kong	1
+水汽凝结尾	shui qi ning jie wei	1
+水汽压力定律	shui qi ya li ding lv	1
+水汽吸收	shui qi xi shou	1
+水流函数	shui liu han shu	1
+水流日射计	shui liu ri she ji	1
+水流记录器	shui liu ji lu qi	1
+水溶性天然气	shui rong xing tian ran qi	1
+水系结构	shui xi jie gou	1
+水蒸汽喷气孔	shui zheng qi pen qi kong	1
+水蓝宝石	shui lan bao shi	1
+水蚀砾	shui shi li	1
+水运送	shui yun song	1
+水面温度	shui mian wen du	1
+永久饱和带	yong jiu bao he dai	1
+永冻上层	yong dong shang ceng	1
+永冻层上水	yong dong ceng shang shui	1
+永冻层下水	yong dong ceng xia shui	1
+汽压平衡法	qi ya ping heng fa	1
+汽相结晶作用	qi xiang jie jing zuo yong	1
+汽相育成	qi xiang yu cheng	1
+沉水林	chen shui lin	1
+沉水泉	chen shui quan	1
+沉水滨线	chen shui bin xian	1
+沉水珊瑚礁	chen shui shan hu jiao	1
+沉水礁	chen shui jiao	1
+沉积凝灰岩	chen ji ning hui yan	1
+沉积性海准变动	chen ji xing hai zhun bian dong	1
+沉积成因	chen ji cheng yin	1
+沉降平台	chen jiang ping tai	1
+沉降逆温	chen jiang ni wen	1
+沉降面	chen jiang mian	1
+沙卷风	sha juan feng	1
+沙奥特风	sha ao te feng	1
+沙搬运	sha ban yun	1
+沙擦痕	sha ca hen	1
+沙条纹	sha tiao wen	1
+沙漏构造	sha lou gou zao	1
+沙霾风	sha mai feng	1
+沙龙卷	sha long juan	1
+沟状断层	gou zhuang duan ceng	1
+沟管土	gou guan tu	1
+河函数	he han shu	1
+河岸侵蚀	he an qin shi	1
+河川林泽	he chuan lin ze	1
+河川潮汐	he chuan chao xi	1
+河床湖	he chuang hu	1
+河水位	he shui wei	1
+河水位标	he shui wei biao	1
+河水标尺	he shui biao chi	1
+河水温度	he shui wen du	1
+河流倒流	he liu dao liu	1
+河流堆积	he liu dui ji	1
+河流积物	he liu ji wu	1
+河流调节	he liu tiao jie	1
+河流足迹	he liu zu ji	1
+河流转向	he liu zhuan xiang	1
+河流错乱	he liu cuo luan	1
+河流预报	he liu yu bao	1
+河湿地	he shi di	1
+河砂矿	he sha kuang	1
+河阶堆积	he jie dui ji	1
+沸点水准测量	fei dian shui zhun ce liang	1
+沸石复分体	fei shi fu fen ti	1
+沸石相	fei shi xiang	1
+沸石类	fei shi lei	1
+沸石软水法	fei shi ruan shui fa	1
+沸黄霞辉岩	fei huang xia hui yan	1
+油苗渗油处	you miao shen you chu	1
+沼泽堆积	zhao ze dui ji	1
+沼泽林	zhao ze lin	1
+沼泽泥炭	zhao ze ni tan	1
+沼泽环境	zhao ze huan jing	1
+沿径应力	yan jing ying li	1
+沿径运动	yan jing yun dong	1
+泄水道	xie shui dao	1
+泉华丘	quan hua qiu	1
+泉华堆积	quan hua dui ji	1
+泉华阶地	quan hua jie di	1
+泛滥斜面堆积	fan lan xie mian dui ji	1
+泡骨类	pao gu lei	1
+波型低压	bo xing di ya	1
+波域堆积物	bo yu dui ji wu	1
+波域海底	bo yu hai di	1
+波射波	bo she bo	1
+波成流	bo cheng liu	1
+波振动	bo zhen dong	1
+波斜度	bo xie du	1
+波浪尖锐度	bo lang jian rui du	1
+波浪计	bo lang ji	1
+波状地形	bo zhuang di xing	1
+波状层云	bo zhuang ceng yun	1
+波状平原	bo zhuang ping yuan	1
+波纹坡	bo wen po	1
+波蚀基准	bo shi ji zhun	1
+波蚀崖	bo shi ya	1
+波蚀隙	bo shi xi	1
+波锋法	bo feng fa	1
+泥沼灰壤	ni zhao hui rang	1
+泰勒效应	tai le xiao ying	1
+泰勒标准分级	tai le biao zhun fen ji	1
+泰洛斯气象卫星	tai luo si qi xiang wei xing	1
+泻水带	xie shui dai	1
+洋底地函	yang di di han	1
+洋底构造	yang di gou zao	1
+洋流向	yang liu xiang	1
+洗衣板状碛群	xi yi ban zhuang qi qun	1
+流变作用	liu bian zuo yong	1
+流变模式	liu bian mo shi	1
+流变褶曲	liu bian zhe qu	1
+流域基本调查	liu yu ji ben diao cha	1
+流心线	liu xin xian	1
+流水域浮游生物	liu shui yu fu you sheng wu	1
+流溅痕	liu jian hen	1
+流纹岩状凝灰岩	liu wen yan zhuang ning hui yan	1
+流纹线	liu wen xian	1
+流纹结构	liu wen jie gou	1
+流线分析	liu xian fen xi	1
+浅海堆积	qian hai dui ji	1
+浅海相	qian hai xiang	1
+浅滩礁	qian tan jiao	1
+浊流堆积物	zhuo liu dui ji wu	1
+浊粒度分析	zhuo li du fen xi	1
+测候所	ce hou suo	1
+测月学	ce yue xue	1
+测氡计	ce dong ji	1
+测波杆	ce bo gan	1
+测深绞车	ce shen jiao che	1
+测温锥	ce wen zhui	1
+测站模式	ce zhan mo shi	1
+测站气压	ce zhan qi ya	1
+测站海拔	ce zhan hai ba	1
+测距标	ce ju biao	1
+测距鉴别	ce ju jian bie	1
+测远光度计	ce yuan guang du ji	1
+测震学	ce zhen xue	1
+浪花坑	lang hua keng	1
+浮安凝灰岩	fu an ning hui yan	1
+浮沉分析	fu chen fen xi	1
+浮游食动物	fu you shi dong wu	1
+海上磁力计	hai shang ci li ji	1
+海中照明度	hai zhong zhao ming du	1
+海啸源区	hai xiao yuan qu	1
+海回风	hai hui feng	1
+海地平	hai di ping	1
+海季风	hai ji feng	1
+海峡风	hai xia feng	1
+海平面气压	hai ping mian qi ya	1
+海平面温度	hai ping mian wen du	1
+海底准平原	hai di zhun ping yuan	1
+海底剥蚀	hai di bo shi	1
+海底反射	hai di fan she	1
+海底喷气沉积矿床	hai di pen qi chen ji kuang chuang	1
+海底地层学	hai di di ceng xue	1
+海底地崩	hai di di beng	1
+海底地形学	hai di di xing xue	1
+海底地质学	hai di di zhi xue	1
+海底堆积	hai di dui ji	1
+海底塌陷	hai di ta xian	1
+海底山嘴	hai di shan zui	1
+海底崖	hai di ya	1
+海底巨火口	hai di ju huo kou	1
+海底摄影	hai di she ying	1
+海底沉积学	hai di chen ji xue	1
+海底沙洲	hai di sha zhou	1
+海底沟	hai di gou	1
+海底环沟	hai di huan gou	1
+海底穹丘	hai di qiong qiu	1
+海底腐植质	hai di fu zhi zhi	1
+海底落石堆	hai di luo shi dui	1
+海底裂隙	hai di lie xi	1
+海底起伏	hai di qi fu	1
+海底造构地质学	hai di zao gou di zhi xue	1
+海底遗痕	hai di yi hen	1
+海底锥	hai di zhui	1
+海底风化	hai di feng hua	1
+海水泥浆	hai shui ni jiang	1
+海泡石类	hai pao shi lei	1
+海洋空气	hai yang kong qi	1
+海洋静力学	hai yang jing li xue	1
+海滨冰	hai bin bing	1
+海滨沉积	hai bin chen ji	1
+海用气压计	hai yong qi ya ji	1
+海白垩	hai bai e	1
+海绵构造	hai mian gou zao	1
+海绵类	hai mian lei	1
+海绵质	hai mian zhi	1
+海蚀沟	hai shi gou	1
+海蚀洞门	hai shi dong men	1
+海进岩系	hai jin yan xi	1
+海进礁	hai jin jiao	1
+海进超覆	hai jin chao fu	1
+海退相	hai tui xiang	1
+海退超覆	hai tui chao fu	1
+海退退覆	hai tui tui fu	1
+海面回波	hai mian hui bo	1
+海面坡度	hai mian po du	1
+海面扰动	hai mian rao dong	1
+海风效应	hai feng xiao ying	1
+海风锋	hai feng feng	1
+海鳄亚目	hai e ya mu	1
+涂圣公式	tu sheng gong shi	1
+消冰带	xiao bing dai	1
+消耗带	xiao hao dai	1
+涌泉坑	yong quan keng	1
+涟痕指数	lian hen zhi shu	1
+涟痕面	lian hen mian	1
+涡旋列	wo xuan lie	1
+涡旋强度	wo xuan qiang du	1
+涡旋曲线	wo xuan qu xian	1
+涡旋温度计	wo xuan wen du ji	1
+涡旋状	wo xuan zhuang	1
+涡旋环	wo xuan huan	1
+涡旋竖沟	wo xuan shu gou	1
+涡旋管	wo xuan guan	1
+涡旋线	wo xuan xian	1
+涡旋轨	wo xuan gui	1
+涨绿泥石	zhang lv ni shi	1
+淘选因子	tao xuan yin zi	1
+淘选堆积	tao xuan dui ji	1
+淘选系数	tao xuan xi shu	1
+淡红硅钇矿	dan hong gui yi kuang	1
+淡霞斜岩	dan xia xie yan	1
+淤积土	yu ji tu	1
+深地槽	shen di cao	1
+深带黑土	shen dai hei tu	1
+深源岩	shen yuan yan	1
+混合比湿	hun he bi shi	1
+混浊因数	hun zhuo yin shu	1
+渐移带	jian yi dai	1
+渗吸水	shen xi shui	1
+渗流侵蚀	shen liu qin shi	1
+渗流方程	shen liu fang cheng	1
+渗流泉	shen liu quan	1
+渗流破坏	shen liu po huai	1
+渗穴侵蚀	shen xue qin shi	1
+渗穴平原	shen xue ping yuan	1
+渗穴池	shen xue chi	1
+渗透电位	shen tou dian wei	1
+温压曲线	wen ya qu xian	1
+温带林地	wen dai lin di	1
+温带西风	wen dai xi feng	1
+温带西风指数	wen dai xi feng zhi shu	1
+温度依存	wen du yi cun	1
+温度分层	wen du fen ceng	1
+温度型	wen du xing	1
+温度常数	wen du chang shu	1
+温度换算	wen du huan suan	1
+温度气候	wen du qi hou	1
+温度波	wen du bo	1
+温度等值线	wen du deng zhi xian	1
+温度结构	wen du jie gou	1
+温度自记图	wen du zi ji tu	1
+温度订正	wen du ding zheng	1
+温度限界	wen du xian jie	1
+温度风喷射流	wen du feng pen she liu	1
+温度风方程	wen du feng fang cheng	1
+温度风驶引	wen du feng shi yin	1
+温感应	wen gan ying	1
+温效指数	wen xiao zhi shu	1
+温效比	wen xiao bi	1
+温泉征候	wen quan zheng hou	1
+温湿计	wen shi ji	1
+温熵图	wen shang tu	1
+温特风	wen te feng	1
+温盐图解	wen yan tu jie	1
+游各风	you ge feng	1
+湖底峡谷	hu di xia gu	1
+湾流调剂效应	wan liu tiao ji xiao ying	1
+湾湾角石上科	wan wan jiao shi shang ke	1
+湿井法	shi jing fa	1
+湿向曲线	shi xiang qu xian	1
+湿性天然气	shi xing tian ran qi	1
+湿性擦蚀	shi xing ca shi	1
+湿水能	shi shui neng	1
+湿润密度	shi run mi du	1
+湿烧法	shi shao fa	1
+湿球位温	shi qiu wei wen	1
+湿球差值	shi qiu cha zhi	1
+湿球温度表	shi qiu wen du biao	1
+湿绝热线	shi jue re xian	1
+溢雨效应	yi yu xiao ying	1
+溶媒化合物	rong mei hua he wu	1
+溶蚀盘	rong shi pan	1
+溶蚀穴	rong shi xue	1
+溶解原理	rong jie yuan li	1
+溶解构造	rong jie gou zao	1
+溶解渗穴	rong jie shen xue	1
+溶解空隙	rong jie kong xi	1
+溶解采矿法	rong jie cai kuang fa	1
+滇缅结晶杂岩带	dian mian jie jing za yan dai	1
+滇越古地块	dian yue gu di kuai	1
+滑动劈理	hua dong pi li	1
+滑动层	hua dong ceng	1
+滑动带	hua dong dai	1
+滑动平面	hua dong ping mian	1
+滑动造构岩	hua dong zao gou yan	1
+滑断层	hua duan ceng	1
+滑石矿床	hua shi kuang chuang	1
+滑石磷灰石	hua shi lin hui shi	1
+滑褶曲	hua zhe qu	1
+滕加拉风	teng jia la feng	1
+滚动条云	gun dong tiao yun	1
+滚动条积云	gun dong tiao ji yun	1
+滚升砾	gun sheng li	1
+滚瓶磨粉法	gun ping mo fen fa	1
+滞冰河	zhi bing he	1
+滞压力	zhi ya li	1
+滞洪盆地	zhi hong pen di	1
+滞留气旋	zhi liu qi xuan	1
+滨前阶地	bin qian jie di	1
+滨剖面	bin pou mian	1
+滨堆积	bin dui ji	1
+滨漂流	bin piao liu	1
+滴形气球	di xing qi qiu	1
+漂浮植物堆积	piao fu zhi wu dui ji	1
+漏光层积云	lou guang ceng ji yun	1
+漓脊平原	li ji ping yuan	1
+潜丘反映构造	qian qiu fan ying gou zao	1
+潜水面	qian shui mian	1
+潜流水	qian liu shui	1
+潮候时	chao hou shi	1
+潮带相	chao dai xiang	1
+潮水历程	chao shui li cheng	1
+潮水流	chao shui liu	1
+潮汐常数	chao xi chang shu	1
+潮汐循环	chao xi xun huan	1
+潮汐效率	chao xi xiao lv	1
+潮汐时距曲线	chao xi shi ju qu xian	1
+潮汐订正	chao xi ding zheng	1
+潮汐转矩	chao xi zhuan ju	1
+潮汐重力	chao xi zhong li	1
+潮汐间隙	chao xi jian xi	1
+潮汐预报机	chao xi yu bao ji	1
+潮汐风	chao xi feng	1
+潮沙脊	chao sha ji	1
+潮流峰	chao liu feng	1
+潮流循环	chao liu xun huan	1
+潮流道	chao liu dao	1
+潮浅滩	chao qian tan	1
+潮间突礁	chao jian tu jiao	1
+激浪潮	ji lang chao	1
+激破浪	ji po lang	1
+瀑布侵蚀	pu bu qin shi	1
+火口堑	huo kou qian	1
+火山体	huo shan ti	1
+火山列	huo shan lie	1
+火山前缘	huo shan qian yuan	1
+火山升华物	huo shan sheng hua wu	1
+火山喀斯特	huo shan ka si te	1
+火山喷气现象	huo shan pen qi xian xiang	1
+火山喷物	huo shan pen wu	1
+火山喷物编年	huo shan pen wu bian nian	1
+火山地层学	huo shan di ceng xue	1
+火山塔	huo shan ta	1
+火山尘雨	huo shan chen yu	1
+火山岩屑土	huo shan yan xie tu	1
+火山岩屑流	huo shan yan xie liu	1
+火山岩系	huo shan yan xi	1
+火山并发物	huo shan bing fa wu	1
+火山性地堑	huo shan xing di qian	1
+火山性颤动	huo shan xing chan dong	1
+火山断裂带	huo shan duan lie dai	1
+火山洼地	huo shan wa di	1
+火山渣丘	huo shan zha qiu	1
+火山滨线	huo shan bin xian	1
+火山碎屑垒	huo shan sui xie lei	1
+火山脊	huo shan ji	1
+火山裂缝	huo shan lie feng	1
+火山连岛	huo shan lian dao	1
+火山造构洼地	huo shan zao gou wa di	1
+火山造构线	huo shan zao gou xian	1
+火山造构陷落	huo shan zao gou xian luo	1
+火山集块岩	huo shan ji kuai yan	1
+火山饼	huo shan bing	1
+火山骨架	huo shan gu jia	1
+火山高原	huo shan gao yuan	1
+火成活动带	huo cheng huo dong dai	1
+火箭探空仪	huo jian tan kong yi	1
+火花电爆器	huo hua dian bao qi	1
+灰状土	hui zhuang tu	1
+灰色沙漠土	hui se sha mo tu	1
+灰质体	hui zhi ti	1
+灰质带	hui zhi dai	1
+灵敏紫色	ling min zi se	1
+灵敏色板	ling min se ban	1
+炉渣绵	lu zha mian	1
+点式采样	dian shi cai yang	1
+烟石英	yan shi ying	1
+烟黄玉	yan huang yu	1
+烤热法	kao re fa	1
+热不稳度	re bu wen du	1
+热低压	re di ya	1
+热力几率	re li ji lv	1
+热力变量	re li bian liang	1
+热力学零定律	re li xue ling ding lv	1
+热力气旋生成	re li qi xuan sheng cheng	1
+热力温标	re li wen biao	1
+热力潮	re li chao	1
+热力磨蚀	re li mo shi	1
+热力能量方程	re li neng liang fang cheng	1
+热发光法	re fa guang fa	1
+热变质	re bian zhi	1
+热变质岩	re bian zhi yan	1
+热变质矿床	re bian zhi kuang chuang	1
+热带多雨气候	re dai duo yu qi hou	1
+热带大陆气候	re dai da lu qi hou	1
+热带林地	re dai lin di	1
+热带气团气候	re dai qi tuan qi hou	1
+热带气象学	re dai qi xiang xue	1
+热带湖	re dai hu	1
+热带聚钙土	re dai ju gai tu	1
+热带莽原	re dai mang yuan	1
+热带落叶林	re dai luo ye lin	1
+热带锋	re dai feng	1
+热带雨林景观	re dai yu lin jing guan	1
+热惯量	re guan liang	1
+热振动能	re zhen dong neng	1
+热核演化	re he yan hua	1
+热波动	re bo dong	1
+热环流	re huan liu	1
+热环流循环	re huan liu xun huan	1
+热电高温计	re dian gao wen ji	1
+热盐交替	re yan jiao ti	1
+热距平	re ju ping	1
+热量常数	re liang chang shu	1
+热顽留磁化	re wan liu ci hua	1
+热顽磁性	re wan ci xing	1
+热高压	re gao ya	1
+煤层分歧	mei ceng fen qi	1
+熔渣绒	rong zha rong	1
+熔结作用	rong jie zuo yong	1
+熔结火碎屑岩	rong jie huo sui xie yan	1
+熔蚀异离体	rong shi yi li ti	1
+熔蚀结晶	rong shi jie jing	1
+熔蚀边	rong shi bian	1
+燕山准地槽	yan shan zhun di cao	1
+燕山褶曲带	yan shan zhe qu dai	1
+燕风暴	yan feng bao	1
+爆发时刻	bao fa shi ke	1
+爆发波	bao fa bo	1
+片条测录	pian tiao ce lu	1
+片状片麻岩	pian zhuang pian ma yan	1
+片理褶曲	pian li zhe qu	1
+片粒状构造	pian li zhuang gou zao	1
+片裂作用	pian lie zuo yong	1
+片裂岩	pian lie yan	1
+片铁矾	pian tie fan	1
+特仑诺风	te lun nuo feng	1
+特伦诺风	te lun nuo feng	1
+特利速风	te li su feng	1
+特别摄动	te bie she dong	1
+特别观测	te bie guan ce	1
+特拉外西亚风	te la wai xi ya feng	1
+特拉外西尔风	te la wai xi er feng	1
+特拉蒙他那风	te la meng ta na feng	1
+特拉风	te la feng	1
+特殊化追加定律	te shu hua zhui jia ding lv	1
+特种创造论	te zhong chuang zao lun	1
+特种地理学	te zhong di li xue	1
+特种褶曲	te zhong zhe qu	1
+特隆巴风	te long ba feng	1
+犁底土	li di tu	1
+狭光性生物	xia guang xing sheng wu	1
+狭氧性生物	xia yang xing sheng wu	1
+狭深度性	xia shen du xing	1
+狭生性生物	xia sheng xing sheng wu	1
+狭盐度生物	xia yan du sheng wu	1
+狭窄隆起带	xia zhai long qi dai	1
+狭管苔藓类	xia guan tai xian lei	1
+狭食性生物	xia shi xing sheng wu	1
+猛烈暴风	meng lie bao feng	1
+猬团类	wei tuan lei	1
+玫瑰石英	mei gui shi ying	1
+环带构造	huan dai gou zao	1
+环状断层	huan zhuang duan ceng	1
+现代新造构运动	xian dai xin zao gou yun dong	1
+现有生物量	xian you sheng wu liang	1
+现生石灰岩	xian sheng shi hui yan	1
+现生超微体浮游生物	xian sheng chao wei ti fu you sheng wu	1
+玻化范围	bo hua fan wei	1
+玻基斑状结构	bo ji ban zhuang jie gou	1
+玻基斑状辉绿岩	bo ji ban zhuang hui lv yan	1
+玻基结构	bo ji jie gou	1
+玻屑状结构	bo xie zhuang jie gou	1
+玻璃安山岩	bo li an shan yan	1
+玻璃质固体	bo li zhi gu ti	1
+玻苏安山岩	bo su an shan yan	1
+珊撒风	shan sa feng	1
+球光菱铁矿	qiu guang ling tie kuang	1
+球形探针	qiu xing tan zhen	1
+球形枝状冰晶	qiu xing zhi zhuang bing jing	1
+球泡菱钴矿	qiu pao ling gu kuang	1
+球状巨砾	qiu zhuang ju li	1
+球状组构	qiu zhuang zu gou	1
+球状裂理	qiu zhuang lie li	1
+球粒构造	qiu li gou zao	1
+球粒状基质	qiu li zhuang ji zhi	1
+球粒状结构	qiu li zhuang jie gou	1
+球谐函数分析	qiu xie han shu fen xi	1
+球过量	qiu guo liang	1
+球面计	qiu mian ji	1
+理论地震学	li lun di zhen xue	1
+理论天文学	li lun tian wen xue	1
+理论孔隙率	li lun kong xi lv	1
+瑞立大气	rui li da qi	1
+瑞立限	rui li xian	1
+瓣角锥	ban jiao zhui	1
+瓣超覆	ban chao fu	1
+瓦休来菲风	wa xiu lai fei feng	1
+瓦尔冰间期	wa er bing jian qi	1
+瓦德风	wa de feng	1
+瓦来风	wa lai feng	1
+瓦管排水	wa guan pai shui	1
+瓦达拉克风	wa da la ke feng	1
+瓦达风	wa da feng	1
+甘油气压计	gan you qi ya ji	1
+生机温度	sheng ji wen du	1
+生殖分异	sheng zhi fen yi	1
+生潮位势	sheng chao wei shi	1
+生物发生原则	sheng wu fa sheng yuan ze	1
+生物尸体积	sheng wu shi ti ji	1
+生痕化石群	sheng hen hua shi qun	1
+生腐植质	sheng fu zhi zhi	1
+电气石化作用	dian qi shi hua zuo yong	1
+电波发光度	dian bo fa guang du	1
+电波测距仪	dian bo ce ju yi	1
+电波爆发	dian bo bao fa	1
+电生光	dian sheng guang	1
+电离层突发扰动	dian li ceng tu fa rao dong	1
+电花槽线	dian hua cao xian	1
+电阻率剖面	dian zu lv pou mian	1
+电黄英岩	dian huang ying yan	1
+界生矿物	jie sheng kuang wu	1
+疏密波	shu mi bo	1
+疏松沉积物	shu song chen ji wu	1
+疏松物质	shu song wu zhi	1
+痕迹器官	hen ji qi guan	1
+白冰带	bai bing dai	1
+白布朗风	bai bu lang feng	1
+白蒙天	bai meng tian	1
+白黏土	bai nian tu	1
+盐化栗钙土	yan hua li gai tu	1
+盐堆积物	yan dui ji wu	1
+盐度流	yan du liu	1
+盐度电桥	yan du dian qiao	1
+盐性风化	yan xing feng hua	1
+盐背斜	yan bei xie	1
+盐质洼地	yan zhi wa di	1
+盐黏土	yan nian tu	1
+目标信号	mu biao xin hao	1
+目标容积	mu biao rong ji	1
+目视星等	mu shi xing deng	1
+目视远镜	mu shi yuan jing	1
+直片状结构	zhi pian zhuang jie gou	1
+直窗腕	zhi chuang wan	1
+直立层	zhi li ceng	1
+直立褶曲	zhi li zhe qu	1
+直线均夷作用	zhi xian jun yi zuo yong	1
+直线坡	zhi xian po	1
+直线流路	zhi xian liu lu	1
+直线漂碛脊	zhi xian piao qi ji	1
+直线状水系	zhi xian zhuang shui xi	1
+直线进化	zhi xian jin hua	1
+直缘型	zhi yuan xing	1
+直辉橄榄岩	zhi hui gan lan yan	1
+相似指数	xiang si zhi shu	1
+相似褶曲	xiang si zhe qu	1
+相关河流	xiang guan he liu	1
+相对动观测	xiang dui dong guan ce	1
+相对动量	xiang dui dong liang	1
+相对变位	xiang dui bian wei	1
+相对宇宙论	xiang dui yu zhou lun	1
+相对年代	xiang dui nian dai	1
+相对成长	xiang dui cheng zhang	1
+相对散射函数	xiang dui san she han shu	1
+相对散射强度	xiang dui san she qiang du	1
+相对方位	xiang dui fang wei	1
+相对梯度流	xiang dui ti du liu	1
+相对熵函数	xiang dui shang han shu	1
+相对等高线	xiang dui deng gao xian	1
+相对能见度	xiang dui neng jian du	1
+相对蒸发	xiang dui zheng fa	1
+相对角动量	xiang dui jiao dong liang	1
+相对论电子	xiang dui lun dian zi	1
+相对辐散	xiang dui fu san	1
+相对雪线	xiang dui xue xian	1
+相对高度型	xiang dui gao du xing	1
+盾状火山玄武岩	dun zhuang huo shan xuan wu yan	1
+真兽类	zhen shou lei	1
+真凝固点	zhen ning gu dian	1
+真分点	zhen fen dian	1
+真劈理	zhen pi li	1
+真圆锥投影	zhen yuan zhui tou ying	1
+真平均温度	zhen ping jun wen du	1
+真方位	zhen fang wei	1
+真晶体	zhen jing ti	1
+真晶面	zhen jing mian	1
+真气温	zhen qi wen	1
+真水平	zhen shui ping	1
+真水母类	zhen shui mu lei	1
+真潜热	zhen qian re	1
+真相位	zhen xiang wei	1
+真空气速	zhen kong qi su	1
+真空管静电计	zhen kong guan jing dian ji	1
+真空订正	zhen kong ding zheng	1
+真粒团	zhen li tuan	1
+真苦泉	zhen ku quan	1
+真褶曲	zhen zhe qu	1
+真轨道	zhen gui dao	1
+真轴角	zhen zhou jiao	1
+真近点距	zhen jin dian ju	1
+真风向	zhen feng xiang	1
+眼镜猴类	yan jing hou lei	1
+着水作用	zhao shui zuo yong	1
+矢舌型	shi she xing	1
+矢量雨计	shi liang yu ji	1
+短冠齿	duan guan chi	1
+短周期分潮	duan zhou qi fen chao	1
+短程秩序	duan cheng zhi xu	1
+短腿犀牛	duan tui xi niu	1
+短距序	duan ju xu	1
+石灰华阶地	shi hui hua jie di	1
+石燕类	shi yan lei	1
+石珊瑚类	shi shan hu lei	1
+石花彩	shi hua cai	1
+石英脉岩	shi ying mai yan	1
+矶波涟痕	ji bo lian hen	1
+矾类泉	fan lei quan	1
+矿下斜道	kuang xia xie dao	1
+矿坑制图	kuang keng zhi tu	1
+矿物定名学	kuang wu ding ming xue	1
+矿脉走向	kuang mai zou xiang	1
+矿脉采样	kuang mai cai yang	1
+砂姜土	sha jiang tu	1
+砂岩床	sha yan chuang	1
+砂岩质复理层	sha yan zhi fu li ceng	1
+砂泥比	sha ni bi	1
+砂砾竖坑	sha li shu keng	1
+砂糖状大理岩	sha tang zhuang da li yan	1
+砂质泥	sha zhi ni	1
+砂质砾岩	sha zhi li yan	1
+砂质黏壤土	sha zhi nian rang tu	1
+砂页岩比	sha ye yan bi	1
+砷钇锰矿	shen yi meng kuang	1
+硅化带	gui hua dai	1
+硅循环	gui xun huan	1
+硅氧凝胶	gui yang ning jiao	1
+硅氧循环	gui yang xun huan	1
+硅砂矿床	gui sha kuang chuang	1
+硅硬绿泥石	gui ying lv ni shi	1
+硅质土	gui zhi tu	1
+硅质石灰石	gui zhi shi hui shi	1
+硅质矿	gui zhi kuang	1
+硅质鞭毛虫类	gui zhi bian mao chong lei	1
+硅质骨针	gui zhi gu zhen	1
+硅酸盐熔融体	gui suan yan rong rong ti	1
+硅铈钛矿	gui shi tai kuang	1
+硅铝岩	gui lv yan	1
+硅铝带	gui lv dai	1
+硅铝质层	gui lv zhi ceng	1
+硅铝镁带	gui lv mei dai	1
+硅镁岩	gui mei yan	1
+硅镁质岩石	gui mei zhi yan shi	1
+硅饱和岩	gui bao he yan	1
+硒碲镍钴矿	xi di nie gu kuang	1
+硫化带	liu hua dai	1
+硫化相	liu hua xiang	1
+硫孔黏土	liu kong nian tu	1
+硫气换质	liu qi huan zhi	1
+硫砷硒铋锑矿	liu shen xi bi ti kuang	1
+硫苦泉	liu ku quan	1
+硫酸退黏剂	liu suan tui nian ji	1
+硫酸钠法	liu suan na fa	1
+硫钨矿	liu wu kuang	1
+硫铁盐	liu tie yan	1
+硫镍钴矿	liu nie gu kuang	1
+硫黄矿床	liu huang kuang chuang	1
+硬蛋白质	ying dan bai zhi	1
+硬鲛类	ying jiao lei	1
+硼酸喷气孔	peng suan pen qi kong	1
+硼铯铍矿	peng se pi kuang	1
+碎云幂	sui yun mi	1
+碎云片麻岩	sui yun pian ma yan	1
+碎石坡	sui shi po	1
+碎矿比	sui kuang bi	1
+碎雨云	sui yu yun	1
+碧瑶风	bi yao feng	1
+碱土化作用	jian tu hua zuo yong	1
+碱土退化作用	jian tu tui hua zuo yong	1
+碱水湖	jian shui hu	1
+碱玄岩	jian xuan yan	1
+碲铋矿	di bi kuang	1
+碲铜矿	di tong kuang	1
+碳酸钠球试验	tan suan na qiu shi yan	1
+磁变计	ci bian ji	1
+磁场总强度	ci chang zong qiang du	1
+磁橄细玄岩	ci gan xi xuan yan	1
+磁通闸磁力计	ci tong zha ci li ji	1
+磷铝铁矿	lin lv tie kuang	1
+磷锰铁矿	lin meng tie kuang	1
+礁层封闭	jiao ceng feng bi	1
+礁层油阱	jiao ceng you jing	1
+礁性沉积物	jiao xing chen ji wu	1
+礁石灰岩	jiao shi hui yan	1
+示振计	shi zhen ji	1
+社会多形现象	she hui duo xing xian xiang	1
+离堆丘	li dui qiu	1
+离水滨线	li shui bin xian	1
+秒摆时钟	miao bai shi zhong	1
+移位化石	yi wei hua shi	1
+移位裂线	yi wei lie xian	1
+移动沙洲	yi dong sha zhou	1
+移动订正	yi dong ding zheng	1
+移置不对称涟痕	yi zhi bu dui chen lian hen	1
+移置土壤	yi zhi tu rang	1
+移置岩块	yi zhi yan kuai	1
+移置断层	yi zhi duan ceng	1
+移置滑动	yi zhi hua dong	1
+移置运动	yi zhi yun dong	1
+稀土类元素	xi tu lei yuan su	1
+稀气体元素	xi qi ti yuan su	1
+稀薄稀疏	xi bo xi shu	1
+稳定剖面	wen ding pou mian	1
+稳定原理	wen ding yuan li	1
+稳定图	wen ding tu	1
+稳定块	wen ding kuai	1
+稳定性淘汰	wen ding xing tao tai	1
+稳定振动	wen ding zhen dong	1
+稳定时间数列	wen ding shi jian shu lie	1
+稳定棚	wen ding peng	1
+稳定残存矿物	wen ding can cun kuang wu	1
+稳定波	wen ding bo	1
+稳定浊流	wen ding zhuo liu	1
+稳定相	wen ding xiang	1
+稳定粒度	wen ding li du	1
+稳定腐植质	wen ding fu zhi zhi	1
+稳定补注量	wen ding bu zhu liang	1
+稳定运动	wen ding yun dong	1
+空杯虫	kong bei chong	1
+空间平均图	kong jian ping jun tu	1
+空间时间图解	kong jian shi jian tu jie	1
+空间晶架	kong jian jing jia	1
+空间电荷分离	kong jian dian he fen li	1
+空间群符号	kong jian qun fu hao	1
+穿孔贝型	chuan kong bei xing	1
+窗外温度计	chuang wai wen du ji	1
+窗格构造	chuang ge gou zao	1
+立体制图	li ti zhi tu	1
+立体坐标测量仪	li ti zuo biao ce liang yi	1
+立体异性	li ti yi xing	1
+立体空中三角测量	li ti kong zhong san jiao ce liang	1
+端盆地	duan pen di	1
+竹叶石灰岩	zhu ye shi hui yan	1
+符号预兆	fu hao yu zhao	1
+第一正方底面	di yi zheng fang di mian	1
+第一菱面	di yi ling mian	1
+第三正方底面	di san zheng fang di mian	1
+第二正方底面	di er zheng fang di mian	1
+第各系	di ge xi	1
+等斑晶基质结构	deng ban jing ji zhi jie gou	1
+等色岩	deng se yan	1
+等色斑岩	deng se ban yan	1
+筛分砂	shai fen sha	1
+简单地震仪	jian dan di zhen yi	1
+简易圆锥投影	jian yi yuan zhui tou ying	1
+管孔腕类	guan kong wan lei	1
+管形类	guan xing lei	1
+管指数	guan zhi shu	1
+管树笔石类	guan shu bi shi lei	1
+管状矿床	guan zhuang kuang chuang	1
+管状钟乳石	guan zhuang zhong ru shi	1
+管藻类	guan zao lei	1
+管齿类	guan chi lei	1
+箭齿类	jian chi lei	1
+类型学概念	lei xing xue gai nian	1
+粉砂壤土	fen sha rang tu	1
+粉砂质泥	fen sha zhi ni	1
+粉砂质黏土	fen sha zhi nian tu	1
+粉砂黏壤土	fen sha nian rang tu	1
+粉碛土	fen qi tu	1
+粒径定则	li jing ding ze	1
+粒径数据	li jing shu ju	1
+粒径累加曲线	li jing lei jia qu xian	1
+粒状融合体	li zhuang rong he ti	1
+粒雪冰河	li xue bing he	1
+粒黑柱石	li hei zhu shi	1
+粗粒方解石胶结物	cu li fang jie shi jiao jie wu	1
+粗粒沉积岩类	cu li chen ji yan lei	1
+粗糙长度	cu cao chang du	1
+粗面凝灰岩	cu mian ning hui yan	1
+粗面状结构	cu mian zhuang jie gou	1
+粗面玄武岩	cu mian xuan wu yan	1
+粗面白榴等色岩	cu mian bai liu deng se yan	1
+粗骨土	cu gu tu	1
+精子动物	jing zi dong wu	1
+精子植物	jing zi zhi wu	1
+糖晶岩	tang jing yan	1
+糖晶状结构	tang jing zhuang jie gou	1
+糖粒状结构	tang li zhuang jie gou	1
+系列剖面图	xi lie pou mian tu	1
+系列样本	xi lie yang ben	1
+系统矿物学	xi tong kuang wu xue	1
+系统突变假说	xi tong tu bian jia shuo	1
+系统节理	xi tong jie li	1
+索兰诺风	suo lan nuo feng	1
+索尔吐鳄	suo er tu e	1
+索测深	suo ce shen	1
+索维风	suo wei feng	1
+索诺拉雷雨	suo nuo la lei yu	1
+紧褶曲	jin zhe qu	1
+紫杉型木	zi shan xing mu	1
+紫电气石	zi dian qi shi	1
+累积热量器	lei ji re liang qi	1
+絮状层积云	xu zhuang ceng ji yun	1
+纠正仪	jiu zheng yi	1
+纠正像片镶嵌图	jiu zheng xiang pian xiang qian tu	1
+红壤层	hong rang ceng	1
+红斑穴	hong ban xue	1
+红棕色土壤	hong zong se tu rang	1
+红河结芯片岩带	hong he jie xin pian yan dai	1
+红磷铁矿	hong lin tie kuang	1
+红移位	hong yi wei	1
+红色岩相	hong se yan xiang	1
+红色板岩	hong se ban yan	1
+红色栗钙土	hong se li gai tu	1
+级函数	ji han shu	1
+纬向动能	wei xiang dong neng	1
+纬向气压带	wei xiang qi ya dai	1
+纬向西风	wei xiang xi feng	1
+纬向风	wei xiang feng	1
+纬向风速剖面	wei xiang feng su pou mian	1
+纬流指数	wei liu zhi shu	1
+纯黝帘石	chun you lian shi	1
+纵列组织	zong lie zu zhi	1
+纵顺山地	zong shun shan di	1
+纹板岩	wen ban yan	1
+纹沟痕	wen gou hen	1
+纹状沉积物	wen zhuang chen ji wu	1
+纽齿兽	niu chi shou	1
+纽齿类	niu chi lei	1
+线化作用	xian hua zuo yong	1
+线形冰碛脊	xian xing bing qi ji	1
+线株覆盖	xian zhu fu gai	1
+线轨法	xian gui fa	1
+细碧岩化	xi bi yan hua	1
+细碧岩岩浆	xi bi yan yan jiang	1
+细碧岩质火山岩	xi bi yan zhi huo shan yan	1
+细碧岩质熔岩	xi bi yan zhi rong yan	1
+终准平原	zhong zhun ping yuan	1
+终分水岭	zhong fen shui ling	1
+终地形	zhong di xing	1
+终基准面	zhong ji zhun mian	1
+终平原	zhong ping yuan	1
+终点预报	zhong dian yu bao	1
+终穴类	zhong xue lei	1
+经纬仪测量	jing wei yi ce liang	1
+结晶作用	jie jing zuo yong	1
+结晶单位	jie jing dan wei	1
+结构剖面	jie gou pou mian	1
+绝对目视星等	jue dui mu shi xing deng	1
+统计法视差	tong ji fa shi cha	1
+统计预报	tong ji yu bao	1
+绢云片岩	juan yun pian yan	1
+绢云集晶	juan yun ji jing	1
+续造山岩浆活动	xu zao shan yan jiang huo dong	1
+维加风	wei jia feng	1
+维吉尔纪	wei ji er ji	1
+维尼撒风	wei ni sa feng	1
+维恩分配定律	wei en fen pei ding lv	1
+维恩定律	wei en ding lv	1
+维拉夫兰动物群	wei la fu lan dong wu qun	1
+维系尼风	wei xi ni feng	1
+维苏威式火山	wei su wei shi huo shan	1
+综观天气分析	zong guan tian qi fen xi	1
+综观天气图	zong guan tian qi tu	1
+综观天气学	zong guan tian qi xue	1
+综观天气幅度	zong guan tian qi fu du	1
+综观海浪图	zong guan hai lang tu	1
+缓下离子	huan xia li zi	1
+缓和法	huan he fa	1
+缩放分度器	suo fang fen du qi	1
+缩放因数	suo fang yin shu	1
+缺铝纯钠辉石	que lv chun na hui shi	1
+网状劈理	wang zhuang pi li	1
+网状构造	wang zhuang gou zao	1
+网状矿床	wang zhuang kuang chuang	1
+网状矿脉	wang zhuang kuang mai	1
+网状笔石	wang zhuang bi shi	1
+网状进化	wang zhuang jin hua	1
+网罩蒸发皿	wang zhao zheng fa min	1
+网膜侧视	wang mo ce shi	1
+罗坦登风	luo tan deng feng	1
+罗士培图	luo shi pei tu	1
+罗士培型	luo shi pei xing	1
+罗士培波	luo shi pei bo	1
+罗宾汉风	luo bin han feng	1
+罗杰盐	luo jie yan	1
+罗氏分类	luo shi fen lei	1
+罗氏定律	luo shi ding lv	1
+罗氏符号	luo shi fu hao	1
+罗西瓦原理	luo xi wa yuan li	1
+罗西瓦显微测法	luo xi wa xian wei ce fa	1
+罗西福瑞震级	luo xi fu rui zhen ji	1
+罗骚风	luo sao feng	1
+羊角厥	yang jiao jue	1
+翻覆作用	fan fu zuo yong	1
+老年土	lao nian tu	1
+耐毒限	nai du xian	1
+耐火矿石	nai huo kuang shi	1
+耐酸力	nai suan li	1
+耕作性	geng zuo xing	1
+耗土作物	hao tu zuo wu	1
+耗水比	hao shui bi	1
+聚冰带	ju bing dai	1
+聚晶结构	ju jing jie gou	1
+聚硅土	ju gui tu	1
+聚积带	ju ji dai	1
+肋间沟	lei jian gou	1
+肾状结构	shen zhuang jie gou	1
+胶膨润土	jiao peng run tu	1
+胸椎骨	xiong zhui gu	1
+能见度计	neng jian du ji	1
+脊孔道	ji kong dao	1
+脊状断层	ji zhuang duan ceng	1
+脱卸带	tuo xie dai	1
+脱水贮存量	tuo shui zhu cun liang	1
+脱碱化壤土	tuo jian hua rang tu	1
+腐木质	fu mu zhi	1
+腐植聚积作用	fu zhi ju ji zuo yong	1
+腐植软泥	fu zhi ruan ni	1
+腐生风化	fu sheng feng hua	1
+腱状丘	jian zhuang qiu	1
+腹部主动脉	fu bu zhu dong mai	1
+膨胀绿泥石	peng zhang lv ni shi	1
+自发成核	zi fa cheng he	1
+自旋速率	zi xuan su lv	1
+自然电位	zi ran dian wei	1
+自然电位图	zi ran dian wei tu	1
+自然电位曲线	zi ran dian wei qu xian	1
+自然电位法	zi ran dian wei fa	1
+自记气压计	zi ji qi ya ji	1
+自记水位标	zi ji shui wei biao	1
+自记测流计	zi ji ce liu ji	1
+自记温度仪	zi ji wen du yi	1
+自记湿度计	zi ji shi du ji	1
+自记雨量器	zi ji yu liang qi	1
+自记震波仪	zi ji zhen bo yi	1
+自转海准变化	zi zhuan hai zhun bian hua	1
+至点潮	zhi dian chao	1
+舌下弓	she xia gong	1
+舌带齿	she dai chi	1
+舌状盆地	she zhuang pen di	1
+舒曼隆吉连续带	shu man long ji lian xu dai	1
+航路分风	hang lu fen feng	1
+航路剖面图	hang lu pou mian tu	1
+航路预报	hang lu yu bao	1
+船形锥	chuan xing zhui	1
+节状负荷铸型	jie zhuang fu he zhu xing	1
+芒硝泉	mang xiao quan	1
+芦苇沼土	lu wei zhao tu	1
+花式切法	hua shi qie fa	1
+花式构造	hua shi gou zao	1
+花形图	hua xing tu	1
+苏丝他杜风	su si ta du feng	1
+苏尔风	su er feng	1
+苏拉桑风	su la sang feng	1
+苏杜娃风	su du wa feng	1
+苏格兰霭	su ge lan ai	1
+苏罗埃风	su luo ai feng	1
+若克密度	ruo ke mi du	1
+若克限	ruo ke xian	1
+英白冈岩	ying bai gang yan	1
+英闪岩	ying shan yan	1
+范艾伦带	fan ai lun dai	1
+范艾伦磁力辐射带	fan ai lun ci li fu she dai	1
+茅易光绳	mao yi guang sheng	1
+草原景观	cao yuan jing guan	1
+草缘阶地	cao yuan jie di	1
+莱因古地块	lai yin gu di kuai	1
+莽原景观	mang yuan jing guan	1
+菱体晶格	ling ti jing ge	1
+菱体晶系	ling ti jing xi	1
+菱体次晶系	ling ti ci jing xi	1
+菱体类	ling ti lei	1
+菱体轴	ling ti zhou	1
+菱孔类	ling kong lei	1
+菱形交错涟痕	ling xing jiao cuo lian hen	1
+菱形全面像类	ling xing quan mian xiang lei	1
+菱形基线	ling xing ji xian	1
+菱形对称半面像类	ling xing dui chen ban mian xiang lei	1
+菱形投影	ling xing tou ying	1
+菱形涟痕	ling xing lian hen	1
+菱状水系	ling zhuang shui xi	1
+菱铈镧矿	ling shi lan kuang	1
+菱长方沸粗面岩	ling chang fang fei cu mian yan	1
+营养构造	ying yang gou zao	1
+营养的地位	ying yang de di wei	1
+萨瓦板	sa wa ban	1
+落石坡	luo shi po	1
+落石堆积	luo shi dui ji	1
+落石堆角砾岩	luo shi dui jiao li yan	1
+落石壁	luo shi bi	1
+落石流	luo shi liu	1
+落石潜移	luo shi qian yi	1
+落石锥	luo shi zhui	1
+蒸发调节范围	zheng fa tiao jie fan wei	1
+蒸气雾	zheng qi wu	1
+蒸汽孔	zheng qi kong	1
+蒸汽爆裂	zheng qi bao lie	1
+蒸汽计	zheng qi ji	1
+蒸汽雾	zheng qi wu	1
+蓄水方程	xu shui fang cheng	1
+蓄水足迹	xu shui zu ji	1
+蓝堇青石	lan jin qing shi	1
+蓝方黑云霞橄玄岩	lan fang hei yun xia gan xuan yan	1
+蔽光层云	bi guang ceng yun	1
+蔽光层积云	bi guang ceng ji yun	1
+蕨状种子植物	jue zhuang zhong zi zhi wu	1
+薄膜模制法	bo mo mo zhi fa	1
+藁覆盖	gao fu gai	1
+虚圆面	xu yuan mian	1
+虚重力	xu zhong li	1
+虫视图	chong shi tu	1
+蛇形湖	she xing hu	1
+蛇纹岩带	she wen yan dai	1
+蛋白铝石英	dan bai lv shi ying	1
+蛭石族	zhi shi zu	1
+蜥臀类	xi tun lei	1
+融冰季	rong bing ji	1
+融冰指数	rong bing zhi shu	1
+融冰期	rong bing qi	1
+融冰湖	rong bing hu	1
+融裂作用	rong lie zuo yong	1
+融雪雾	rong xue wu	1
+融雪风	rong xue feng	1
+螺旋变位	luo xuan bian wei	1
+螺旋层	luo xuan ceng	1
+螺旋成长	luo xuan cheng zhang	1
+螺旋旋回	luo xuan xuan hui	1
+螺旋石榴石	luo xuan shi liu shi	1
+螺旋角石	luo xuan jiao shi	1
+螺旋距值	luo xuan ju zhi	1
+螺旋转位	luo xuan zhuan wei	1
+螺旋锥	luo xuan zhui	1
+螺旋锥形	luo xuan zhui xing	1
+螺笔石	luo bi shi	1
+蟠龙介	pan long jie	1
+蠕虫类	ru chong lei	1
+衡量气压仪	heng liang qi ya yi	1
+衡量气压计	heng liang qi ya ji	1
+衡量雨量器	heng liang yu liang qi	1
+补充双晶	bu chong shuang jing	1
+补注储量	bu zhu chu liang	1
+补缀礁	bu zhui jiao	1
+表层推覆体	biao ceng tui fu ti	1
+表层矿床	biao ceng kuang chuang	1
+表层褶曲	biao ceng zhe qu	1
+表岩屑土	biao yan xie tu	1
+表成型	biao cheng xing	1
+表生水	biao sheng shui	1
+表生硫化物富集	biao sheng liu hua wu fu ji	1
+表面侵蚀	biao mian qin shi	1
+表面冲断层	biao mian chong duan ceng	1
+表面凝结	biao mian ning jie	1
+表面定振	biao mian ding zhen	1
+表面断层	biao mian duan ceng	1
+表面波群	biao mian bo qun	1
+表面温度计	biao mian wen du ji	1
+表面白霜	biao mian bai shuang	1
+表面节理	biao mian jie li	1
+表面褶曲	biao mian zhe qu	1
+衰减循环	shuai jian xun huan	1
+裂断线	lie duan xian	1
+裂断运动	lie duan yun dong	1
+裂断面	lie duan mian	1
+裂滴带电	lie di dai dian	1
+裂珊瑚类	lie shan hu lei	1
+裂谷湖	lie gu hu	1
+裂镜量日计	lie jing liang ri ji	1
+裂隙角石	lie xi jiao shi	1
+裂齿目类	lie chi mu lei	1
+褐斜闪玄武岩	he xie shan xuan wu yan	1
+褐符山	he fu shan	1
+褶曲分歧	zhe qu fen qi	1
+褶曲对称	zhe qu dui chen	1
+褶曲带	zhe qu dai	1
+褶曲波	zhe qu bo	1
+褶曲轴倾	zhe qu zhou qing	1
+褶曲顶	zhe qu ding	1
+西伯利亚高压	xi bo li ya gao ya	1
+西洛哥风	xi luo ge feng	1
+西澳洋流	xi ao yang liu	1
+西瓦利克层	xi wa li ke ceng	1
+西蒙风	xi meng feng	1
+西贝鳄类	xi bei e lei	1
+西里斯巴萨特动物群	xi li si ba sa te dong wu qun	1
+西非古地块	xi fei gu di kuai	1
+西风波	xi feng bo	1
+西风漂流带	xi feng piao liu dai	1
+覆礁阶地	fu jiao jie di	1
+覆鳃类	fu sai lei	1
+观日镜	guan ri jing	1
+规则星云	gui ze xing yun	1
+规则海胆类	gui ze hai dan lei	1
+规则溶液	gui ze rong ye	1
+规律岩	gui lv yan	1
+规律沉淀	gui lv chen dian	1
+规律波动	gui lv bo dong	1
+规律顺序	gui lv shun xu	1
+视测量	shi ce liang	1
+视程公式	shi cheng gong shi	1
+视线速度	shi xian su du	1
+视角测量	shi jiao ce liang	1
+视距测量	shi ju ce liang	1
+视距测量学	shi ju ce liang xue	1
+视频摄像管	shi pin she xiang guan	1
+角质鳞板	jiao zhi lin ban	1
+解冻季	jie dong ji	1
+解压裂隙	jie ya lie xi	1
+解离时间	jie li shi jian	1
+触手动物	chu shou dong wu	1
+记录观测	ji lu guan ce	1
+记时钟	ji shi zhong	1
+记速计	ji su ji	1
+诱发作用	you fa zuo yong	1
+诱发性能	you fa xing neng	1
+谱函数	pu han shu	1
+贝他型导流	bei ta xing dao liu	1
+贝他尺度	bei ta chi du	1
+贝他平面	bei ta ping mian	1
+贝他平面近似	bei ta ping mian jin si	1
+贝他效应	bei ta xiao ying	1
+贝壳相	bei ke xiang	1
+贮存系数	zhu cun xi shu	1
+贯层侵入	guan ceng qin ru	1
+赛凯风	sai kai feng	1
+赤平投影网	chi ping tou ying wang	1
+赤底层	chi di ceng	1
+赫罗主列序图	he luo zhu lie xu tu	1
+走向割理	zou xiang ge li	1
+走向山脊	zou xiang shan ji	1
+走向杂距	zou xiang za ju	1
+走向滑断层	zou xiang hua duan ceng	1
+走向线	zou xiang xian	1
+走向线图	zou xiang xian tu	1
+走向褶曲	zou xiang zhe qu	1
+起伏状层界	qi fu zhuang ceng jie	1
+起伏量	qi fu liang	1
+起塑水	qi su shui	1
+起零级	qi ling ji	1
+超倾磁力仪	chao qing ci li yi	1
+超准折射	chao zhun zhe she	1
+超压气球	chao ya qi qiu	1
+超变质矿床	chao bian zhi kuang chuang	1
+超微体古生物学	chao wei ti gu sheng wu xue	1
+超微构造	chao wei gou zao	1
+超效水	chao xiao shui	1
+超晶格反射	chao jing ge fan she	1
+超梯度风	chao ti du feng	1
+超毛管间隙	chao mao guan jian xi	1
+超潮波	chao chao bo	1
+超火山爆发	chao huo shan bao fa	1
+超盐潟湖	chao yan xi hu	1
+超银河系	chao yin he xi	1
+超镁铁质岩	chao mei tie zhi yan	1
+超音波洗净器	chao yin bo xi jing qi	1
+超音频率	chao yin pin lv	1
+超高压相	chao gao ya xiang	1
+超黏粒	chao nian li	1
+越南地块	yue nan di kuai	1
+越洋探空仪	yue yang tan kong yi	1
+趋势方程序	qu shi fang cheng xu	1
+趋势时距	qu shi shi ju	1
+趋向图	qu xiang tu	1
+趋向法	qu xiang fa	1
+跃滚痕	yue gun hen	1
+跑道能见度	pao dao neng jian du	1
+跑道观测	pao dao guan ce	1
+跗猴类	fu hou lei	1
+距高示波器	ju gao shi bo qi	1
+跨水准	kua shui zhun	1
+路边切面	lu bian qie mian	1
+跳跃搬运	tiao yue ban yun	1
+跳跃铸型	tiao yue zhu xing	1
+转位双晶	zhuan wei shuang jing	1
+转动光带	zhuan dong guang dai	1
+转变时	zhuan bian shi	1
+转折草带	zhuan zhe cao dai	1
+转移百分比	zhuan yi bai fen bi	1
+转轴点	zhuan zhou dian	1
+轮形气压计	lun xing qi ya ji	1
+软化屈服	ruan hua qu fu	1
+软弱地盘	ruan ruo di pan	1
+轴子植物类	zhou zi zhi wu lei	1
+辐向三角测量	fu xiang san jiao ce liang	1
+辐射发射率	fu she fa she lv	1
+辐射图	fu she tu	1
+辐射律	fu she lv	1
+辐射扩散系数	fu she kuo san xi shu	1
+辐射测量术	fu she ce liang shu	1
+辐射罩	fu she zhao	1
+辐射能温度计	fu she neng wen du ji	1
+辐射蒸发计	fu she zheng fa ji	1
+辐状层积云	fu zhuang ceng ji yun	1
+辰砂银朱	chen sha yin zhu	1
+边缘向斜	bian yuan xiang xie	1
+边缘堆积	bian yuan dui ji	1
+边缘矿床	bian yuan kuang chuang	1
+过冷云	guo leng yun	1
+过冷低雾	guo leng di wu	1
+过冷却	guo leng que	1
+过渡岩	guo du yan	1
+过渡式土	guo du shi tu	1
+过渡形	guo du xing	1
+过渡沼	guo du zhao	1
+过渡波	guo du bo	1
+过渡环境	guo du huan jing	1
+过滤性病源体	guo lv xing bing yuan ti	1
+运动对称	yun dong dui chen	1
+运积物	yun ji wu	1
+运积矿床	yun ji kuang chuang	1
+运积黏土	yun ji nian tu	1
+返祖遗传	fan zu yi chuan	1
+还原岩	huan yuan yan	1
+远温矿床	yuan wen kuang chuang	1
+远镜座	yuan jing zuo	1
+连续不等粒组构	lian xu bu deng li zu gou	1
+连续平均	lian xu ping jun	1
+连续相同	lian xu xiang tong	1
+连续转滑	lian xu zhuan hua	1
+迟延发育	chi yan fa yu	1
+迳流关系	jing liu guan xi	1
+退化碱土	tui hua jian tu	1
+退夷作用	tui yi zuo yong	1
+退夷滨线	tui yi bin xian	1
+逆上冲断层	ni shang chong duan ceng	1
+逆冲断距	ni chong duan ju	1
+逆拖褶曲	ni tuo zhe qu	1
+逆正断层	ni zheng duan ceng	1
+逆蚀断层线崖	ni shi duan ceng xian ya	1
+逆行凝缩	ni xing ning suo	1
+逆行汽化	ni xing qi hua	1
+逆行现象	ni xing xian xiang	1
+逆行自转	ni xing zi zhuan	1
+逆褶断层	ni zhe duan ceng	1
+选择交代	xuan ze jiao dai	1
+选择侵蚀	xuan ze qin shi	1
+选择图解	xuan ze tu jie	1
+选择搬运	xuan ze ban yun	1
+选择散射	xuan ze san she	1
+选择磨蚀	xuan ze mo shi	1
+选择置换	xuan ze zhi huan	1
+选择风化	xuan ze feng hua	1
+透光天空屏蔽	tou guang tian kong ping bi	1
+透光层云	tou guang ceng yun	1
+透光层积云	tou guang ceng ji yun	1
+透射线	tou she xian	1
+透程计	tou cheng ji	1
+透视函数	tou shi han shu	1
+透视距离	tou shi ju li	1
+透长斑岩	tou zhang ban yan	1
+透长石岩相	tou chang shi yan xiang	1
+通风温度计	tong feng wen du ji	1
+速度不连续	su du bu lian xu	1
+速度位	su du wei	1
+速度假定	su du jia ding	1
+速度地震仪	su du di zhen yi	1
+速度增加因数	su du zeng jia yin shu	1
+速度层	su du ceng	1
+速度幅散	su du fu san	1
+速度指示器	su du zhi shi qi	1
+速度测井	su du ce jing	1
+速度测定	su du ce ding	1
+速高比	su gao bi	1
+造构下陷	zao gou xia xian	1
+造构不集成	zao gou bu ji cheng	1
+造构作用	zao gou zuo yong	1
+造构分析	zao gou fen xi	1
+造构包体	zao gou bao ti	1
+造构单元	zao gou dan yuan	1
+造构变晶结构	zao gou bian jing jie gou	1
+造构变质	zao gou bian zhi	1
+造构图	zao gou tu	1
+造构地形学	zao gou di xing xue	1
+造构地景	zao gou di jing	1
+造构地质学	zao gou di zhi xue	1
+造构地震	zao gou di zhen	1
+造构型	zao gou xing	1
+造构学	zao gou xue	1
+造构山	zao gou shan	1
+造构岩	zao gou yan	1
+造构岩相	zao gou yan xiang	1
+造构岩组构	zao gou yan zu gou	1
+造构崖	zao gou ya	1
+造构带	zao gou dai	1
+造构应力场	zao gou ying li chang	1
+造构强度	zao gou qiang du	1
+造构扁豆体	zao gou bian dou ti	1
+造构扰乱	zao gou rao luan	1
+造构接触	zao gou jie chu	1
+造构推移	zao gou tui yi	1
+造构搅乱	zao gou jiao luan	1
+造构时代图	zao gou shi dai tu	1
+造构格式	zao gou ge shi	1
+造构模型	zao gou mo xing	1
+造构比例	zao gou bi li	1
+造构沟	zao gou gou	1
+造构河阶	zao gou he jie	1
+造构活动	zao gou huo dong	1
+造构海准变动	zao gou hai zhun bian dong	1
+造构混同层	zao gou hun tong ceng	1
+造构湖	zao gou hu	1
+造构物理学	zao gou wu li xue	1
+造构相	zao gou xiang	1
+造构相图	zao gou xiang tu	1
+造构砂	zao gou sha	1
+造构碎屑结构	zao gou sui xie jie gou	1
+造构等级	zao gou deng ji	1
+造构线	zao gou xian	1
+造构节理	zao gou jie li	1
+造构要素	zao gou yao su	1
+造构角砾岩	zao gou jiao li yan	1
+造构起伏	zao gou qi fu	1
+造构轴	zao gou zhou	1
+造构运动	zao gou yun dong	1
+造构选择	zao gou xuan ze	1
+造构通量	zao gou tong liang	1
+造构阶地	zao gou jie di	1
+造构面	zao gou mian	1
+造海作用	zao hai zuo yong	1
+造海运动	zao hai yun dong	1
+遗留核子迹	yi liu he zi ji	1
+遗迹河	yi ji he	1
+遗骸群集	yi hai qun ji	1
+遥测器	yao ce qi	1
+遥测图片	yao ce tu pian	1
+遥测气象仪	yao ce qi xiang yi	1
+遥测气象仪器学	yao ce qi xiang yi qi xue	1
+遥测示温器	yao ce shi wen qi	1
+邹巴风	zou ba feng	1
+郎肯涡旋	lang ken wo xuan	1
+郎肯温标	lang ken wen biao	1
+部分组构	bu fen zu gou	1
+都市地质学	du shi di zhi xue	1
+配合准地槽	pei he zhun di cao	1
+酷热日	ku re ri	1
+采样测录	cai yang ce lu	1
+里夫尼风暴	li fu ni feng bao	1
+重力不稳定说	zhong li bu wen ding shuo	1
+重复断层	chong fu duan ceng	1
+重现动物群	chong xian dong wu qun	1
+重现层位	chong xian ceng wei	1
+重现褶曲	chong xian zhe qu	1
+重量图	zhong liang tu	1
+野支河	ye zhi he	1
+金云白榴岩	jin yun bai liu yan	1
+钇方解石	yi fang jie shi	1
+钌锇铱	liao e yi	1
+钍射氯	tu she lv	1
+钍脂铀矿	tu zhi you kuang	1
+钒赭石	fan zhe shi	1
+钒铝矿	fan lv kuang	1
+钙硬锰矿	gai ying meng kuang	1
+钙质肥大带	gai zhi fei da dai	1
+钙质骨骼	gai zhi gu ge	1
+钙钒铜	gai fan tong	1
+钛尖赤磁铁矿	tai jian chi ci tie kuang	1
+钛铁矿矿床	tai tie kuang kuang chuang	1
+钛铁磁铁矿	tai tie ci tie kuang	1
+钛铁金红石	tai tie jin hong shi	1
+钟形纤毛虫类	zhong xing xian mao chong lei	1
+钠蒸流云	na zheng liu yun	1
+钠质岩系	na zhi yan xi	1
+钩喙石燕	gou hui shi yan	1
+钴菱锌矿	gu ling xin kuang	1
+钻井测录	zuan jing ce lu	1
+铀矿物类	you kuang wu lei	1
+铀锿定年	you ai ding nian	1
+铁帽带	tie mao dai	1
+铁营养湖	tie ying yang hu	1
+铁锰闪石	tie meng shan shi	1
+铌铒矿	ni er kuang	1
+铝锰钛铁矿	lv meng tai tie kuang	1
+铲形凹陷	chan xing ao xian	1
+铲锉作用	chan cuo zuo yong	1
+铷汽磁强计	ru qi ci qiang ji	1
+铷锶定年	ru si ding nian	1
+铼锇定年	lai e ding nian	1
+锆矿物	gao kuang wu	1
+锌绿矾	xin lv fan	1
+锌铅矿床	xin qian kuang chuang	1
+锌铸品	xin zhu pin	1
+锑钠铍矿	ti na pi kuang	1
+锑铋钼矿	ti bi mu kuang	1
+锡石云英岩	xi shi yun ying yan	1
+锡矿坑	xi kuang keng	1
+锯切峡谷	ju qie xia gu	1
+锯齿状地形	ju chi zhuang di xing	1
+锯齿状山脊	ju chi zhuang shan ji	1
+锯齿状脊	ju chi zhuang ji	1
+锯齿脊	ju chi ji	1
+锰橄榄石	meng gan lan shi	1
+锰铁钨矿	meng tie wu kuang	1
+锰铝榴	meng lv liu	1
+锶同位素	si tong wei su	1
+镁硬石膏	mei ying shi gao	1
+镁磷铀云母	mei lin you yun mu	1
+镁钙钠长石	mei gai na chang shi	1
+镍滑石	nie hua shi	1
+镍铁绿泥石	nie tie lv ni shi	1
+镍镁绿泥石	nie mei lv ni shi	1
+长期加速度	chang qi jia su du	1
+长期趋向	chang qi qu xiang	1
+闪击密度	shan ji mi du	1
+间夕层积云	jian xi ceng ji yun	1
+间歇雷送	jian xie lei song	1
+间歇饱和带	jian xie bao he dai	1
+闷热度	men re du	1
+防风窖	fang feng jiao	1
+防风间截	fang feng jian jie	1
+阶地变形	jie di bian xing	1
+阶地堆积物	jie di dui ji wu	1
+阶地带	jie di dai	1
+阶地挠曲	jie di nao qu	1
+阶地构造	jie di gou zao	1
+阶地泉	jie di quan	1
+阶地盖层	jie di gai ceng	1
+阶地砾层	jie di li ceng	1
+阶地观念	jie di guan nian	1
+阶层构造	jie ceng gou zao	1
+阶晶带	jie jing dai	1
+阶段定律	jie duan ding lv	1
+阶段断层	jie duan duan ceng	1
+阶状切面	jie zhuang qie mian	1
+阶状断层崖	jie zhuang duan ceng ya	1
+阶状滩	jie zhuang tan	1
+阶状瀑布	jie zhuang pu bu	1
+阶状褶曲	jie zhuang zhe qu	1
+阻力方程	zu li fang cheng	1
+阿尔发型导流	a er fa xing dao liu	1
+阿尔法射线电离	a er fa she xian dian li	1
+阿尔法尺度	a er fa chi du	1
+阿尔法效应	a er fa xiao ying	1
+附属喷溢道	fu shu pen yi dao	1
+附属断层	fu shu duan ceng	1
+附属注入	fu shu zhu ru	1
+附属火山	fu shu huo shan	1
+陆上喷发	lu shang pen fa	1
+陆上堆积	lu shang dui ji	1
+陆上堆积物	lu shang dui ji wu	1
+陆上起伏	lu shang qi fu	1
+陆相堆积物	lu xiang dui ji wu	1
+降雨云	jiang yu yun	1
+降雨可靠率	jiang yu ke kao lv	1
+降雨型	jiang yu xing	1
+降雨强度器	jiang yu qiang du qi	1
+降雨时间	jiang yu shi jian	1
+降雨频率	jiang yu pin lv	1
+陷落巨火口	xian luo ju huo kou	1
+陷落海	xian luo hai	1
+隆起三角洲	long qi san jiao zhou	1
+隆起滨线	long qi bin xian	1
+隆起滩	long qi tan	1
+隆起环礁	long qi huan jiao	1
+随机方位	sui ji fang wei	1
+随机遗传浮动	sui ji yi chuan fu dong	1
+随机预报	sui ji yu bao	1
+隐丘反映构造	yin qiu fan ying gou zao	1
+隐鳃类	yin sai lei	1
+隔壁孔	ge bi kong	1
+隔壁线	ge bi xian	1
+雅木斯冰间期	ya mu si bing jian qi	1
+集水区观测	ji shui qu guan ce	1
+集水域面积	ji shui yu mian ji	1
+雨滴摄谱仪	yu di she pu yi	1
+雨滴溅沫	yu di jian mo	1
+雨滴谱	yu di pu	1
+雨纹沟	yu wen gou	1
+雨量分布	yu liang fen bu	1
+雨量器风档	yu liang qi feng dang	1
+雨量因数	yu liang yin shu	1
+雨量有效度	yu liang you xiao du	1
+雨量特性	yu liang te xing	1
+雨量系数	yu liang xi shu	1
+雨量逆变	yu liang ni bian	1
+雪下霜	xue xia shuang	1
+雪旋风	xue xuan feng	1
+雪洼地	xue wa di	1
+雪面白霜	xue mian bai shuang	1
+零冰期	ling bing qi	1
+零散永冻带	ling san yong dong dai	1
+零等大地测距计导线	ling deng da di ce ju ji dao xian	1
+雷啸记录	lei xiao ji lu	1
+雷夏巴风	lei xia ba feng	1
+雷夫斯达图	lei fu si da tu	1
+雷巴风	lei ba feng	1
+雷文标	lei wen biao	1
+雷文送	lei wen song	1
+雷暴日	lei bao ri	1
+雷达三角法	lei da san jiao fa	1
+雷达信号摄谱仪	lei da xin hao she pu yi	1
+雷达反射率	lei da fan she lv	1
+雷达哩	lei da li	1
+雷达天文学	lei da tian wen xue	1
+雷达常数	lei da chang shu	1
+雷达截面	lei da jie mian	1
+雷达报告	lei da bao gao	1
+雷达指示器	lei da zhi shi qi	1
+雷达探空仪	lei da tan kong yi	1
+雷达方程	lei da fang cheng	1
+雷达标索	lei da biao suo	1
+雷达气候学	lei da qi hou xue	1
+雷达气象学	lei da qi xiang xue	1
+雷达波束	lei da bo shu	1
+雷达波槽	lei da bo cao	1
+雷达波段	lei da bo duan	1
+雷达测距方程	lei da ce ju fang cheng	1
+雷达测高计	lei da ce gao ji	1
+雷达涵容	lei da han rong	1
+雷达示波器	lei da shi bo qi	1
+雷达经纬仪	lei da jing wei yi	1
+雷达送	lei da song	1
+雷达高度	lei da gao du	1
+雷送发射器	lei song fa she qi	1
+雷送变接器	lei song bian jie qi	1
+雷送气球	lei song qi qiu	1
+雷送观测	lei song guan ce	1
+雷送记录器	lei song ji lu qi	1
+雷送调制器	lei song tiao zhi qi	1
+雷雨云顶	lei yu yun ding	1
+雷雨卷云	lei yu juan yun	1
+雷雨胞	lei yu bao	1
+雾状层云	wu zhuang ceng yun	1
+震仪配置	zhen yi pei zhi	1
+震加负荷	zhen jia fu he	1
+震央震时	zhen yang zhen shi	1
+震带图	zhen dai tu	1
+震影带	zhen ying dai	1
+震波传播速度	zhen bo chuan bo su du	1
+震波折射法	zhen bo zhe she fa	1
+震波法	zhen bo fa	1
+震波高压设备	zhen bo gao ya she bei	1
+震源震时	zhen yuan zhen shi	1
+震源面	zhen yuan mian	1
+震磁效应	zhen ci xiao ying	1
+震裂带	zhen lie dai	1
+霓流纹岩	ni liu wen yan	1
+霞闪云钛辉岩	xia shan yun tai hui yan	1
+露头宽度	lou tou kuan du	1
+露头重复	lou tou chong fu	1
+青岛岩	qing dao yan	1
+静力不稳度	jing li bu wen du	1
+静力固性	jing li gu xing	1
+静力水面	jing li shui mian	1
+静力稳定	jing li wen ding	1
+静止坡	jing zhi po	1
+静止放大	jing zhi fang da	1
+静水层学说	jing shui ceng xue shuo	1
+静荷重	jing he zhong	1
+非保获温度计	fei bao huo wen du ji	1
+面积变化法	mian ji bian hua fa	1
+鞋带型	xie dai xing	1
+鞋带状油阱	xie dai zhuang you jing	1
+鞋带状砂岩	xie dai zhuang sha yan	1
+鞍裂缝	an lie feng	1
+韦伯线	wei bo xian	1
+韦伯费希纳定律	wei bo fei xi na ding lv	1
+韦斯标示	wei si biao shi	1
+韦斯派风	wei si pai feng	1
+韦格通风器	wei ge tong feng qi	1
+韧沥青	ren li qing	1
+音响探针	yin xiang tan zhen	1
+音响测距	yin xiang ce ju	1
+音响浮标	yin xiang fu biao	1
+音波探查机	yin bo tan cha ji	1
+页岩电位	ye yan dian wei	1
+页岩质复理层	ye yan zhi fu li ceng	1
+顶流熔岩	ding liu rong yan	1
+顺转风	shun zhuan feng	1
+顽磁性	wan ci xing	1
+风冽因数	feng lie yin shu	1
+风冽指数	feng lie zhi shu	1
+风切线	feng qie xian	1
+风剖面	feng pou mian	1
+风力系数	feng li xi shu	1
+风化单元	feng hua dan yuan	1
+风化坑	feng hua keng	1
+风化崖	feng hua ya	1
+风化次生物	feng hua ci sheng wu	1
+风化残余物	feng hua can yu wu	1
+风化矿石	feng hua kuang shi	1
+风化砾	feng hua li	1
+风化顺序	feng hua shun xu	1
+风变线	feng bian xian	1
+风向记录器	feng xiang ji lu qi	1
+风成沉积物	feng cheng chen ji wu	1
+风成流	feng cheng liu	1
+风摩擦	feng mo ca	1
+风暴模型	feng bao mo xing	1
+风暴滩	feng bao tan	1
+风暴移位	feng bao yi wei	1
+风暴路径	feng bao lu jing	1
+风暴转向	feng bao zhuan xiang	1
+风浪云	feng lang yun	1
+风漂流	feng piao liu	1
+风磨蚀	feng mo shi	1
+风蚀柱	feng shi zhu	1
+风蚀沟	feng shi gou	1
+风蚀湖	feng shi hu	1
+风蚀边	feng shi bian	1
+风车风速计	feng che feng su ji	1
+风速突变线	feng su tu bian xian	1
+风雪壳	feng xue ke	1
+风雪崩	feng xue beng	1
+风频图	feng pin tu	1
+飞机气象侦察	fei ji qi xiang zhen cha	1
+飞机火箭	fei ji huo jian	1
+飞沫痕	fei mo hen	1
+饱和水流	bao he shui liu	1
+饱和混合比	bao he hun he bi	1
+饱和渗透度	bao he shen tou du	1
+饱和矿物	bao he kuang wu	1
+饱和绝热线	bao he jue re xian	1
+驶引高度	shi yin gao du	1
+驼形类	tuo xing lei	1
+骆特定律	luo te ding lv	1
+骆驼类	luo tuo lei	1
+验温器	yan wen qi	1
+高前滨滩	gao qian bin tan	1
+高堑河	gao qian he	1
+高潮间隙	gao chao jian xi	1
+高空低压	gao kong di ya	1
+高空反气旋	gao kong fan qi xuan	1
+高空图	gao kong tu	1
+高空扰动	gao kong rao dong	1
+高空暖舌	gao kong nuan she	1
+高空气团	gao kong qi tuan	1
+高空气旋	gao kong qi xuan	1
+高空混合层	gao kong hun he ceng	1
+高空脊	gao kong ji	1
+高空观测	gao kong guan ce	1
+高空逆温	gao kong ni wen	1
+高空锋	gao kong feng	1
+高空风观测	gao kong feng guan ce	1
+魏尔德蒸发计	wei er de zheng fa ji	1
+鲁卑支辐射仪	lu bei zhi fu she yi	1
+鲁沙巴风	lu sha ba feng	1
+鲁滨逊风速计	lu bin xun feng su ji	1
+鲁西台拱	lu xi tai gong	1
+鲸背丘	jing bei qiu	1
+鲸背云	jing bei yun	1
+鳍龙类	qi long lei	1
+鳞晶蛇纹石	lin jing she wen shi	1
+鳞片构造	lin pian gou zao	1
+鳞片状构造	lin pian zhuang gou zao	1
+鳞状推覆层	lin zhuang tui fu ceng	1
+鳞状构造	lin zhuang gou zao	1
+鳞状结构	lin zhuang jie gou	1
+鳞英粗面岩	lin ying cu mian yan	1
+鳞英苏玄岩	lin ying su xuan yan	1
+鳞蛇纹	lin she wen	1
+鳞蛭石	lin zhi shi	1
+鸟登分级	niao deng fen ji	1
+黄棕色红壤	huang zong se hong rang	1
+黄灰壤	huang hui rang	1
+黄菱锌矿	huang ling xin kuang	1
+黄道光锥	huang dao guang zhui	1
+黄道十二客	huang dao shi er ke	1
+黄道反晖	huang dao fan hui	1
+黄铅铁矾	huang qian tie fan	1
+黄银矿	huang yin kuang	1
+黏滞流体	nian zhi liu ti	1
+黏滞消散	nian zhi xiao san	1
+黏着点	nian zhuo dian	1
+黑云细晶岩	hei yun xi jing yan	1
+黑色石灰岩土	hei se shi hui yan tu	1
+黝方霓霞白榴岩	you fang ni xia bai liu yan	1
+龙卷回波	long juan hui bo	1
+龙卷雷雨	long juan lei yu	1
+龟甲结核	gui jia jie he	1

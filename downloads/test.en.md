@@ -1,16 +1,14 @@
-# Try it on a separate phone
+# Isolated test edition
 
-[Home](../README.en.md) · [简体中文](test.md) · **[Download the isolated Test APK](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-test-arm64.apk)**
+[简体中文](test.md) · [Daily keyboard](daily.en.md)
 
-Test and [Daily](daily.en.md) have separate Android identities and data. Use Test on a dedicated device. For a 404, sign in to an authorized GitHub account in the same browser.
+**[Test APK](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-test-arm64.apk)** · [Check for test updates](https://chenlinjun.com/input/test/?lang=en)
 
-1. Open the APK. Choose Update if Test is already installed. Stop if Android reports a signature conflict or downgrade. Keep the existing app. Check for **Test build** on the home screen.
-2. Enable and select this keyboard, then open the practice field. Type `nihao` and select 你好. Switch to English, type `hello` and switch back. Under Keyboard, try Simple and Full separately.
-3. For speech, [download Speech and Mixed speech](packs.en.md) and open **On-device features → Import ZIPs**. You can reuse known-good ZIPs from the computer. The starter APK belongs to Daily.
-4. Keep this phone separate. Leave sync folders disconnected, skip personal dictionaries and use made-up text. Under Advanced, look for **Isolated test**.
+This app has a Test label and can coexist with the daily keyboard. Learning is separate and frequency sync is disabled. Please keep private backups and personal text out of testing.
 
-## Next update
+1. Install, enable and choose the keyboard marked **Test**.
+2. Open **Keyboard → Try**, type `nihao` and select 你好. [Add offline packs](packs.en.md) separately for speech and sentence ranking.
+3. To measure bundled examples, use **Advanced → Diagnostics and self-test → Run self-test**. The report stays on the device. Real microphone capture and insertion in other apps require separate testing.
+4. When finished, switch back to your usual keyboard with the system picker.
 
-Use **Advanced → Download test update**, [set up Obtainium for Test](updates.en.md) or choose **4** in the [computer assistant](assistant.en.md). Confirm that Android offers to update your existing test app. Return to the previous keyboard with the switcher on the home screen.
-
-[Test version and SHA-256](https://github.com/example.invalid/archived-input/releases/latest/download/test-version.json) · [Build and verify](build.md)
+For [automatic checks](updates.en.md), verify the Test label and a package ID ending in `.qa`. Test packages use a separate test signature. A developer build may be signed differently. Keep it installed until you have checked the source.

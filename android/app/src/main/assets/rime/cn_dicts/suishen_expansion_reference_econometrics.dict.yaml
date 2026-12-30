@@ -1,0 +1,46 @@
+# Rime dictionary
+# 经审阅的计量经济学词条
+---
+name: suishen_expansion_reference_econometrics
+version: "2026.12.09"
+sort: by_weight
+columns:
+  - text
+  - code
+  - weight
+...
+
+异方差	yi fang cha	1
+同方差	tong fang cha	1
+同方差假定	tong fang cha jia ding	1
+异方差检验	yi fang cha jian yan	1
+异方差性检验	yi fang cha xing jian yan	1
+残差的方差	can cha de fang cha	1
+多重可决系数	duo chong ke jue xi shu	1
+非自相关假定	fei zi xiang guan jia ding	1
+自相关系数估计	zi xiang guan xi shu gu ji	1
+回归系数显著性检验	hui gui xi shu xian zhu xing jian yan	1
+格兰杰因果性检验	ge lan jie yin guo xing jian yan	1
+赤池信息准则	chi chi xin xi zhun ze	1
+汉南奎因准则	han nan kui yin zhun ze	1
+单整性的检验	dan zheng xing de jian yan	1
+沃尔德统计量	wo er de tong ji liang	1
+条件同方差	tiao jian tong fang cha	1
+条件异方差	tiao jian yi fang cha	1
+条件异方差检验	tiao jian yi fang cha jian yan	1
+条件方差	tiao jian fang cha	1
+无条件方差	wu tiao jian fang cha	1
+条件均值模型	tiao jian jun zhi mo xing	1
+随机误差项	sui ji wu cha xiang	1
+帕克检验	pa ke jian yan	1
+戈里瑟检验	ge li se jian yan	1
+加权最小二乘估计	jia quan zui xiao er cheng gu ji	1
+广义自回归条件异方差模型	guang yi zi hui gui tiao jian yi fang cha mo xing	1
+条件异方差模型	tiao jian yi fang cha mo xing	1
+混频数据抽样	hun pin shu ju chou yang	1
+稳健最小二乘法	wen jian zui xiao er cheng fa	1
+有限信息极大似然估计	you xian xin xi ji da si ran gu ji	1
+协方差矩阵检验	xie fang cha ju zhen jian yan	1
+多元异方差	duo yuan yi fang cha	1
+线性随机效应模型	xian xing sui ji xiao ying mo xing	1
+方差齐性假设	fang cha qi xing jia she	1

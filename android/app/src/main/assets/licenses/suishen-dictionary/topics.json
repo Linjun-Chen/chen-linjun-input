@@ -1,0 +1,91 @@
+{
+  "version": "2026-12-01",
+  "previous_distinct_forms": 2007889,
+  "tables": [
+    {
+      "name": "suishen_expansion_topics_diming",
+      "words": 7800,
+      "sha256": "646c684ab56d558d15c29544c01a583cad608330ea0d7cba619165d86e5c1cbb",
+      "category": "places",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/diming.dict.yaml",
+      "source_sha256": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
+      "license": "CC BY 4.0",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_topics_yixue",
+      "words": 3500,
+      "sha256": "5bacb35e7994a9a4f8b5f48b4fdae56e789917bb5bf4bbe65a7667b2fb520ecb",
+      "category": "medicine",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yixue.dict.yaml",
+      "source_sha256": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
+      "license": "CC BY 4.0",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_topics_yaopin",
+      "words": 3002,
+      "sha256": "24f5d4ab41c15592a7b6de5bbe0a95cdc3a03fa4df43d683a8a46b2a7ea90ad5",
+      "category": "medicines",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/yaopin.dict.yaml",
+      "source_sha256": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
+      "license": "CC BY 4.0",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_topics_huaxue",
+      "words": 4200,
+      "sha256": "b703a3eacbfc475b192bc3dbcbd07c2ac7d55ad8c4b598dfb249ef374c9333ad",
+      "category": "chemistry",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/huaxue.dict.yaml",
+      "source_sha256": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
+      "license": "CC BY 4.0",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_topics_wuzhong",
+      "words": 5000,
+      "sha256": "8f095b4e287fb53213ac451e601a7d756aa717b49c988cbaa700290191a64c36",
+      "category": "species",
+      "source": "https://raw.githubusercontent.com/amzxyz/rime-wanxiang-data/264df876c77ebafd59949bc5aa9b516f4a66543b/dicts/wuzhong.dict.yaml",
+      "source_sha256": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552",
+      "license": "CC BY 4.0",
+      "weight": 1
+    }
+  ],
+  "chemistry_review": {
+    "excluded_name_fragments": {
+      "柠檬酸铜水": "https://store.sangon.com/productImage/SDS/A500338/A500338_ZH_S.pdf"
+    }
+  },
+  "input_sha256": {
+    "rime-ice.zip": "351281b7872de35a2dd3ad006b1ac943d788b8d961eafa0d1009143aa194e7ab",
+    "index.json": "1e5f2eb58b55f12b47a20005332d839b5d06f6a96804aeeedd2c9169512b35ae",
+    "expansion.json": "6c443222b14584c557a5a80d8b9264d2f22a1a1d02ec71b0402880f76087667c",
+    "diming.dict.yaml": "0f4a7ec6e9fd715431b0ecd8531d4ffb527e35aaf6c897fceaaeae6daf34997c",
+    "yixue.dict.yaml": "4a604c55811cd4f5adbccd6f21034f2fa194ba838e58e4eae7af0323c7d1ef79",
+    "yaopin.dict.yaml": "29cdecad239896a78287275a49e2bef9dc1ff10b6e63f93b4cf98bbea045c6e5",
+    "huaxue.dict.yaml": "f460c245698c6ab0313806d42320f46a9dee1873e53e602270ce2abf46241c25",
+    "wuzhong.dict.yaml": "80e525cf9c970c84daef888408543bf5572355f26f6f4ea153e678269f71d552"
+  },
+  "medicine_review": {
+    "rule": "Same full Pinyin and one character differs in the source medicine table",
+    "forms_held_in_source": 623,
+    "verified_spellings": {
+      "加味逍遥口服液": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1742899061887079524.pdf",
+      "加味逍遥丸": "https://www.nmpa.gov.cn/directory/web/nmpa/images/1742899061887079524.pdf",
+      "奥沙普秦分散片": "https://amr.hainan.gov.cn/himpa/ztzl/fzy/201712/t20171208_1591613.html"
+    },
+    "official_additions": {
+      "大黄䗪虫胶囊": {
+        "reading": "da huang zhe chong jiao nang",
+        "source": "https://ylbz.tj.gov.cn/xwzx/tzgg/202412/W020241217555076485828.pdf"
+      },
+      "大黄蛰虫胶囊": {
+        "reading": "da huang zhe chong jiao nang",
+        "source": "https://ylbz.tj.gov.cn/xwzx/tzgg/202509/W020250930623799595211.pdf"
+      }
+    }
+  },
+  "net_new_forms": 23502
+}

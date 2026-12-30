@@ -1,0 +1,5046 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-海洋科學名詞-兩岸海洋科學學術名詞 (https://data.gov.tw/dataset/15342, snapshot 2026-12-09).
+# 國家教育研究院-海洋科學學術名詞 (https://data.gov.tw/dataset/15341, snapshot 2026-12-09).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_reference_marine
+version: "2026-12-09"
+sort: by_weight
+columns: [text, code, weight]
+...
+一类水体	yi lei shui ti	1
+一般构件	yi ban gou jian	1
+一雄多雌制	yi xiong duo ci zhi	1
+七级浪	qi ji lang	1
+万亿分之几	wan yi fen zhi ji	1
+三丙酮胺	san bing tong an	1
+三倍体育种技术	san bei ti yu zhong ji shu	1
+三叶幼体	san ye you ti	1
+三级消费者	san ji xiao fei zhe	1
+三联点	san lian dian	1
+三角洲前积	san jiao zhou qian ji	1
+三角洲叶状体	san jiao zhou ye zhuang ti	1
+三角洲增长	san jiao zhou zeng zhang	1
+三角洲平原复合体	san jiao zhou ping yuan fu he ti	1
+三角洲朵体	san jiao zhou duo ti	1
+三酰甘油酯	san xian gan you zhi	1
+上冲波	shang chong bo	1
+上升准平原	shang sheng zhun ping yuan	1
+上升水	shang sheng shui	1
+上升流生态系统	shang sheng liu sheng tai xi tong	1
+上叠扇	shang die shan	1
+上层浮游生物	shang ceng fu you sheng wu	1
+上层鱼类	shang ceng yu lei	1
+上滨缘	shang bin yuan	1
+上潮带	shang chao dai	1
+上行效应	shang xing xiao ying	1
+上部扇	shang bu shan	1
+上部水流动态	shang bu shui liu dong tai	1
+上驳分析	shang bo fen xi	1
+下倾断块	xia qing duan kuai	1
+下切作用	xia qie zuo yong	1
+下均匀层	xia jun yun ceng	1
+下层浮游生物	xia ceng fu you sheng wu	1
+下显性	xia xian xing	1
+下水分析	xia shui fen xi	1
+下水桁架	xia shui heng jia	1
+下水污泥	xia shui wu ni	1
+下沉海岸	xia chen hai an	1
+下落断块	xia luo duan kuai	1
+下行控制	xia xing kong zhi	1
+下行效应	xia xing xiao ying	1
+下降流	xia jiang liu	1
+不加权算术平均连锁法	bu jia quan suan shu ping jun lian suo fa	1
+不可恢复的环境影响	bu ke hui fu de huan jing ying xiang	1
+不同组分	bu tong zu fen	1
+不坚实岩层	bu jian shi yan ceng	1
+不正规全日潮	bu zheng gui quan ri chao	1
+不正规半日潮	bu zheng gui ban ri chao	1
+不活泼的	bu huo po de	1
+不溶混性	bu rong hun xing	1
+不稳定爆发	bu wen ding bao fa	1
+不腐蚀材料	bu fu shi cai liao	1
+不规则波	bu gui ze bo	1
+不锈材料	bu xiu cai liao	1
+专属渔区	zhuan shu yu qu	1
+专属经济区划界	zhuan shu jing ji qu hua jie	1
+专题测图仪	zhuan ti ce tu yi	1
+专食性者	zhuan shi xing zhe	1
+世界大洋深度图	shi jie da yang shen du tu	1
+世界气候研究计划	shi jie qi hou yan jiu ji hua	1
+世界海洋图集	shi jie hai yang tu ji	1
+世界海洋数据库	shi jie hai yang shu ju ku	1
+世界海洋环流实验	shi jie hai yang huan liu shi yan	1
+东九十度脊	dong jiu shi du ji	1
+东北太平洋海盆	dong bei tai ping yang hai pen	1
+东南极克拉通	dong nan ji ke la tong	1
+东南极冰盖	dong nan ji bing gai	1
+东南极地盾	dong nan ji di dun	1
+东印度洋海脊	dong yin du yang hai ji	1
+东格陵兰海流	dong ge ling lan hai liu	1
+东海沿岸流	dong hai yan an liu	1
+东澳大利亚海流	dong ao da li ya hai liu	1
+东经九十度洋脊	dong jing jiu shi du yang ji	1
+东美拉尼西亚海沟	dong mei la ni xi ya hai gou	1
+东贸易风	dong mao yi feng	1
+东边界流	dong bian jie liu	1
+东非地堑	dong fei di qian	1
+东非裂谷	dong fei lie gu	1
+东风带	dong feng dai	1
+东风漂流	dong feng piao liu	1
+两向洄游	liang xiang hui you	1
+两极分布	liang ji fen bu	1
+两极同源	liang ji tong yuan	1
+个体论	ge ti lun	1
+中亚美利加海沟	zhong ya mei li jia hai gou	1
+中位干扰假说	zhong wei gan rao jia shuo	1
+中国北极黄河站	zhong guo bei ji huang he zhan	1
+中型底栖性	zhong xing di qi xing	1
+中型浮游生物	zhong xing fu you sheng wu	1
+中型生态池	zhong xing sheng tai chi	1
+中大洋动力试验	zhong da yang dong li shi yan	1
+中太平洋海底山群	zhong tai ping yang hai di shan qun	1
+中央差分法	zhong yang cha fen fa	1
+中央谷地	zhong yang gu di	1
+中子吸收	zhong zi xi shou	1
+中子活化产物	zhong zi huo hua chan wu	1
+中子活化法	zhong zi huo hua fa	1
+中子活化辐射	zhong zi huo hua fu she	1
+中层拖网	zhong ceng tuo wang	1
+中层鱼类	zhong ceng yu lei	1
+中心处理平台	zhong xin chu li ping tai	1
+中性作用	zhong xing zuo yong	1
+中性多态现象	zhong xing duo tai xian xiang	1
+中性河口	zhong xing he kou	1
+中性浮标	zhong xing fu biao	1
+中性理论	zhong xing li lun	1
+中性稳定度	zhong xing wen ding du	1
+中性膜电渗析	zhong xing mo dian shen xi	1
+中洋脊玄武岩	zhong yang ji xuan wu yan	1
+中潮带	zhong chao dai	1
+中生盐生植物	zhong sheng yan sheng zhi wu	1
+中美海道	zhong mei hai dao	1
+中腐性生物	zhong fu xing sheng wu	1
+中部扇	zhong bu shan	1
+临时炸测	lin shi zha ce	1
+临海地段	lin hai di duan	1
+临界最高温度	lin jie zui gao wen du	1
+临界深度	lin jie shen du	1
+临界潮线	lin jie chao xian	1
+临界潮线假说	lin jie chao xian jia shuo	1
+丹麦琼脂	dan mai qiong zhi	1
+主动传感器	zhu dong chuan gan qi	1
+主动大陆边缘	zhu dong da lu bian yuan	1
+主动式遥感器	zhu dong shi yao gan qi	1
+主动微波	zhu dong wei bo	1
+主温跃层	zhu wen yue ceng	1
+主要成份	zhu yao cheng fen	1
+主要排放	zhu yao pai fang	1
+主要污染	zhu yao wu ran	1
+主要营养物质	zhu yao ying yang wu zhi	1
+丽鱼科	li yu ke	1
+举升能力	ju sheng neng li	1
+乌贼食者	wu zei shi zhe	1
+乔丹律	qiao dan lv	1
+二分裂生殖	er fen lie sheng zhi	1
+二分鲕粒	er fen er li	1
+二次代谢物	er ci dai xie wu	1
+二流方程	er liu fang cheng	1
+二类水体	er lei shui ti	1
+二级污染物	er ji wu ran wu	1
+互涉竞争	hu she jing zheng	1
+井口平台	jing kou ping tai	1
+亚型浮游动物	ya xing fu you dong wu	1
+亚寒带气候	ya han dai qi hou	1
+亚寒带种	ya han dai zhong	1
+亚深海生物相	ya shen hai sheng wu xiang	1
+亚深海相	ya shen hai xiang	1
+亚潮带	ya chao dai	1
+亚热带种	ya re dai zhong	1
+亚热带辐合	ya re dai fu he	1
+亚种群	ya zhong qun	1
+亚胶体悬浮物	ya jiao ti xuan fu wu	1
+亚胶体物质	ya jiao ti wu zhi	1
+亚速尔高压	ya su er gao ya	1
+交互成层	jiao hu cheng ceng	1
+交会图	jiao hui tu	1
+交叠轨道	jiao die gui dao	1
+交换吸附	jiao huan xi fu	1
+交接器	jiao jie qi	1
+交错网格	jiao cuo wang ge	1
+亲代养鱼	qin dai yang yu	1
+亲水性聚合物	qin shui xing ju he wu	1
+亲水性表面	qin shui xing biao mian	1
+亲水物	qin shui wu	1
+亲生物元素	qin sheng wu yuan su	1
+人与生物圈自然保护区	ren yu sheng wu quan zi ran bao hu qu	1
+人为二氧化碳	ren wei er yang hua tan	1
+人为污染物	ren wei wu ran wu	1
+人体仑琴当量	ren ti lun qin dang liang	1
+人工放射性核素	ren gong fang she xing he su	1
+人工放射活度	ren gong fang she huo du	1
+人工栖息地	ren gong qi xi di	1
+人工海岸	ren gong hai an	1
+人工海水	ren gong hai shui	1
+人工海滩	ren gong hai tan	1
+人类共同继承遗产	ren lei gong tong ji cheng yi chan	1
+以后会有反应	yi hou hui you fan ying	1
+仰冲带	yang chong dai	1
+仰冲板块	yang chong ban kuai	1
+企鹅目	qi e mu	1
+伊斯塔霉素	yi si ta mei su	1
+伊朗板块	yi lang ban kuai	1
+伏击掠食者	fu ji lve shi zhe	1
+休斯效应	xiu si xiao ying	1
+休眠孢子	xiu mian bao zi	1
+优势种控制群落	you shi zhong kong zhi qun luo	1
+伞菌目	san jun mu	1
+传声系数	chuan sheng xi shu	1
+传染性胰脏坏死病	chuan ran xing yi zang huai si bing	1
+传统海洋产业	chuan tong hai yang chan ye	1
+传质系数	chuan zhi xi shu	1
+伦敦倾废公约	lun dun qing fei gong yue	1
+伪彩色	wei cai se	1
+估计寿命	gu ji shou ming	1
+伽马射线探伤	ga ma she xian tan shang	1
+位势密度	wei shi mi du	1
+位势高度	wei shi gao du	1
+低温多效蒸馏	di wen duo xiao zheng liu	1
+低盐水	di yan shui	1
+低盐特性	di yan te xing	1
+低盐的	di yan de	1
+低能海岸	di neng hai an	1
+体散射函数	ti san she han shu	1
+体积吸收系数	ti ji xi shou xi shu	1
+体积声散射	ti ji sheng san she	1
+体积守恒	ti ji shou heng	1
+体积摩尔	ti ji mo er	1
+体积摩尔浓度	ti ji mo er nong du	1
+体积百分率	ti ji bai fen lv	1
+体积膨胀系数	ti ji peng zhang xi shu	1
+体积莫耳浓度	ti ji mo er nong du	1
+体系域	ti xi yu	1
+体表附着生物	ti biao fu zhuo sheng wu	1
+体长频度分布	ti chang pin du fen bu	1
+余摆线波	yu bai xian bo	1
+佛罗里达洋流	fo luo li da yang liu	1
+依赖植物集团	yi lai zhi wu ji tuan	1
+侧向加积作用	ce xiang jia ji zuo yong	1
+侧向承载桩	ce xiang cheng zai zhuang	1
+侧向混合	ce xiang hun he	1
+侧向移位	ce xiang yi wei	1
+侧视声纳	ce shi sheng na	1
+侵蚀海岸	qin shi hai an	1
+侵蚀海滩	qin shi hai tan	1
+保健用盐生植物	bao jian yong yan sheng zhi wu	1
+保压取芯器	bao ya qu xin qi	1
+保守元素	bao shou yuan su	1
+保守污染物	bao shou wu ran wu	1
+保守浓度	bao shou nong du	1
+保守组分	bao shou zu fen	1
+保温保压取芯器	bao wen bao ya qu xin qi	1
+保滩建筑物	bao tan jian zhu wu	1
+信风海流	xin feng hai liu	1
+修船码头	xiu chuan ma tou	1
+俯冲作用	fu chong zuo yong	1
+俯冲复合体	fu chong fu he ti	1
+俯冲岩块	fu chong yan kuai	1
+俯冲板块	fu chong ban kuai	1
+俯冲至水里猎捕	fu chong zhi shui li lie bu	1
+倾倒厂址	qing dao chang zhi	1
+倾倒废物	qing dao fei wu	1
+假彩色	jia cai se	1
+假彩色红外	jia cai se hong wai	1
+假潮灾害	jia chao zai hai	1
+假盐生植物	jia yan sheng zhi wu	1
+偏克分子体积	pian ke fen zi ti ji	1
+偏克分子量热函	pian ke fen zi liang re han	1
+偏振化	pian zhen hua	1
+偏振程度	pian zhen cheng du	1
+停滞水	ting zhi shui	1
+停滞盆地	ting zhi pen di	1
+健康海水养殖	jian kang hai shui yang zhi	1
+健忘性贝毒	jian wang xing bei du	1
+偶然浮游生物	ou ran fu you sheng wu	1
+储蓄理论	chu xu li lun	1
+元素定性分析	yuan su ding xing fen xi	1
+元素迁移	yuan su qian yi	1
+充分成长风浪	chong fen cheng zhang feng lang	1
+先期沉淀指数	xian qi chen dian zhi shu	1
+光化学转化	guang hua xue zhuan hua	1
+光化过程	guang hua guo cheng	1
+光合主动辐射	guang he zhu dong fu she	1
+光合作用辐射能	guang he zuo yong fu she neng	1
+光合自养生物	guang he zi yang sheng wu	1
+光合色素	guang he se su	1
+光合辐射能	guang he fu she neng	1
+光学海洋学	guang xue hai yang xue	1
+光学深度	guang xue shen du	1
+光束衰减系数	guang shu shuai jian xi shu	1
+光栅资料	guang shan zi liao	1
+光氧化作用	guang yang hua zuo yong	1
+光电比色计	guang dian bi se ji	1
+光的干扰	guang de gan rao	1
+光的穿透	guang de chuan tou	1
+光罗盘定向	guang luo pan ding xiang	1
+光能自养生物	guang neng zi yang sheng wu	1
+光补偿点	guang bu chang dian	1
+光诱捕器	guang you bu qi	1
+光诱渔法	guang you yu fa	1
+光谱测定法	guang pu ce ding fa	1
+光谱辐射仪	guang pu fu she yi	1
+光饱和	guang bao he	1
+光饱和点	guang bao he dian	1
+克伦威尔海流	ke lun wei er hai liu	1
+克分子量	ke fen zi liang	1
+克努森滴定管	ke nu sen di ding guan	1
+克努森移液管	ke nu sen yi ye guan	1
+克原子量	ke yuan zi liang	1
+克希霍夫定律	ke xi huo fu ding lv	1
+克拉通内盆地	ke la tong nei pen di	1
+克拉通化	ke la tong hua	1
+克罗泽海台	ke luo ze hai tai	1
+克罗泽海盆	ke luo ze hai pen	1
+克隆鱼	ke long yu	1
+入射余角	ru she yu jiao	1
+全国研究理事会	quan guo yan jiu li shi hui	1
+全孔放射虫目	quan kong fang she chong mu	1
+全岩芯分析	quan yan xin fen xi	1
+全息雷达	quan xi lei da	1
+全植型营养	quan zhi xing ying yang	1
+全海式海上生产系统	quan hai shi hai shang sheng chan xi tong	1
+全球地理参数系统	quan qiu di li can shu xi tong	1
+全球增温	quan qiu zeng wen	1
+全球大气污染	quan qiu da qi wu ran	1
+全球大气研究计划	quan qiu da qi yan jiu ji hua	1
+全球循环	quan qiu xun huan	1
+全球性放射性沉降	quan qiu xing fang she xing chen jiang	1
+全球性放射性物质沉降	quan qiu xing fang she xing wu zhi chen jiang	1
+全球性污染物	quan qiu xing wu ran wu	1
+全球性海平面升降循环	quan qiu xing hai ping mian sheng jiang xun huan	1
+全球水系统计划	quan qiu shui xi tong ji hua	1
+全球海面升降	quan qiu hai mian sheng jiang	1
+全球环境变化	quan qiu huan jing bian hua	1
+全球监测	quan qiu jian ce	1
+全球碳计划	quan qiu tan ji hua	1
+全球联合海洋通量研究	quan qiu lian he hai yang tong liang yan jiu	1
+全球观测系统	quan qiu guan ce xi tong	1
+全球面覆盖	quan qiu mian fu gai	1
+全色影像	quan se ying xiang	1
+全色软片	quan se ruan pian	1
+全雄鱼育种	quan xiong yu yu zhong	1
+全雌鱼育种	quan ci yu yu zhong	1
+公海公约	gong hai gong yue	1
+公海渔业	gong hai yu ye	1
+六斑刺河鲀	liu ban ci he tun	1
+六方软锰矿	liu fang ruan meng kuang	1
+共聚作用	gong ju zuo yong	1
+共聚合作用	gong ju he zuo yong	1
+具足面盘幼体	ju zu mian pan you ti	1
+养分循环	yang fen xun huan	1
+养分摄取	yang fen she qu	1
+养分耗竭	yang fen hao jie	1
+内卷虫	nei juan chong	1
+内在增长率	nei zai zeng zhang lv	1
+内墙珊瑚亚科	nei qiang shan hu ya ke	1
+内温动物	nei wen dong wu	1
+内环加强结点	nei huan jia qiang jie dian	1
+内电解法	nei dian jie fa	1
+内罗斯贝尺度	nei luo si bei chi du	1
+内肛亚纲	nei gang ya gang	1
+内陆板块	nei lu ban kuai	1
+内陆架	nei lu jia	1
+内陆棚	nei lu peng	1
+再循环水	zai xun huan shui	1
+再悬浮	zai xuan fu	1
+再水化	zai shui hua	1
+再水化作用	zai shui hua zuo yong	1
+再渗碳	zai shen tan	1
+再生性氮	zai sheng xing dan	1
+再生生产	zai sheng sheng chan	1
+再矿化作用	zai kuang hua zuo yong	1
+再结晶作用	zai jie jing zuo yong	1
+军事海洋学	jun shi hai yang xue	1
+军事海洋技术	jun shi hai yang ji shu	1
+军港工程	jun gang gong cheng	1
+军港污染防治	jun gang wu ran fang zhi	1
+军港疏浚	jun gang shu jun	1
+军港航道	jun gang hang dao	1
+冬季洄游	dong ji hui you	1
+冰后期	bing hou qi	1
+冰岛低压	bing dao di ya	1
+冰川减退	bing chuan jian tui	1
+冰川消退作用	bing chuan xiao tui zuo yong	1
+冰架水	bing jia shui	1
+冰槽扇	bing cao shan	1
+冰缘线	bing yuan xian	1
+冰裂隙	bing lie xi	1
+冲刷带	chong shua dai	1
+冲换时间	chong huan shi jian	1
+冲淡水	chong dan shui	1
+冲溢三角洲	chong yi san jiao zhou	1
+冲绳海槽	chong sheng hai cao	1
+冲顶构造	chong ding gou zao	1
+冲顶构造盐体	chong ding gou zao yan ti	1
+冷冻脱盐	leng dong tuo yan	1
+冷冻过程	leng dong guo cheng	1
+冷却过度	leng que guo du	1
+冷喷口	leng pen kou	1
+冷水圈	leng shui quan	1
+冷水层	leng shui ceng	1
+冷水舌	leng shui she	1
+冷温带种	leng wen dai zhong	1
+冻结法	dong jie fa	1
+净光能作用	jing guang neng zuo yong	1
+净初级生产力	jing chu ji sheng chan li	1
+净初级生产量	jing chu ji sheng chan liang	1
+净化去污指数	jing hua qu wu zhi shu	1
+净化指数	jing hua zhi shu	1
+净化水厂	jing hua shui chang	1
+净化系数	jing hua xi shu	1
+净水结构	jing shui jie gou	1
+净浮力	jing fu li	1
+净生产量	jing sheng chan liang	1
+净辐射仪	jing fu she yi	1
+净输送	jing shu song	1
+准太阳同步轨道	zhun tai yang tong bu gui dao	1
+准残留沉积	zhun can liu chen ji	1
+减压现象	jian ya xian xiang	1
+减压速率	jian ya su lv	1
+减幅周期	jian fu zhou qi	1
+减轻污染的设备	jian qing wu ran de she bei	1
+减重力	jian zhong li	1
+减重力模式	jian zhong li mo shi	1
+凝固作用	ning gu zuo yong	1
+凝结潜热	ning jie qian re	1
+凝聚层序	ning ju ceng xu	1
+凝胶化	ning jiao hua	1
+凝胶化作用	ning jiao hua zuo yong	1
+凶猛的捕食者	xiong meng de bu shi zhe	1
+分光光度测定法	fen guang guang du ce ding fa	1
+分光光度滴定	fen guang guang du di ding	1
+分子传导	fen zi chuan dao	1
+分子气体常数	fen zi qi ti chang shu	1
+分子过滤器	fen zi guo lv qi	1
+分带的	fen dai de	1
+分星海胆科	fen xing hai dan ke	1
+分替或隔离分化假说	fen ti huo ge li fen hua jia shuo	1
+分析筛	fen xi shai	1
+分潮日	fen chao ri	1
+分潮时	fen chao shi	1
+分级沉淀	fen ji chen dian	1
+分道通航制	fen dao tong hang zhi	1
+分配定律	fen pei ding lv	1
+分馏作用	fen liu zuo yong	1
+分馏柱	fen liu zhu	1
+分馏萃取	fen liu cui qu	1
+刚性边界条件	gang xing bian jie tiao jian	1
+刚毛从	gang mao cong	1
+创始者效应	chuang shi zhe xiao ying	1
+创造者控制群落	chuang zao zhe kong zhi qun luo	1
+初垢膜	chu gou mo	1
+初期冰	chu qi bing	1
+初步环境评估	chu bu huan jing ping gu	1
+初级海岸	chu ji hai an	1
+初级生产力	chu ji sheng chan li	1
+初级生产量	chu ji sheng chan liang	1
+初级膜	chu ji mo	1
+刺冠海胆	ci guan hai dan	1
+刺参黏多糖	ci shen nian duo tang	1
+刺穿构造	ci chuan gou zao	1
+刺穿盐丘	ci chuan yan qiu	1
+刺胞动物门	ci bao dong wu men	1
+刺鳍鱼亚纲	ci qi yu ya gang	1
+刻蚀痕	ke shi hen	1
+前三角洲	qian san jiao zhou	1
+前海槽	qian hai cao	1
+前海沟	qian hai gou	1
+前滨滩台	qian bin tan tai	1
+前滨滩肩	qian bin tan jian	1
+前礁堤	qian jiao di	1
+前积三角洲	qian ji san jiao zhou	1
+前进海岸	qian jin hai an	1
+前驱波	qian qu bo	1
+前鳃类软体动物	qian sai lei ruan ti dong wu	1
+剥蚀速率	bo shi su lv	1
+剩余二氧化碳	sheng yu er yang hua tan	1
+副极地气候	fu ji di qi hou	1
+副极地环流	fu ji di huan liu	1
+副标准海水	fu biao zhun hai shui	1
+副热带模态水	fu re dai mo tai shui	1
+功能反映	gong neng fan ying	1
+功能多余	gong neng duo yu	1
+加利福尼亚海流	jia li fu ni ya hai liu	1
+加勒比板块	jia le bi ban kuai	1
+加压试验	jia ya shi yan	1
+加填矿脉	jia tian kuang mai	1
+加积地形	jia ji di xing	1
+加积层	jia ji ceng	1
+加积带	jia ji dai	1
+加积波痕	jia ji bo hen	1
+加积海岸	jia ji hai an	1
+加积海滩面	jia ji hai tan mian	1
+加积砂坝	jia ji sha ba	1
+加速器质谱仪	jia su qi zhi pu yi	1
+加速腐蚀实验	jia su fu shi shi yan	1
+动力不稳定	dong li bu wen ding	1
+动力地形	dong li di xing	1
+动力定位	dong li ding wei	1
+动力定位钻井船	dong li ding wei zuan jing chuan	1
+动力方法	dong li fang fa	1
+动力海洋学	dong li hai yang xue	1
+动力深度	dong li shen du	1
+动力潮	dong li chao	1
+动力环境	dong li huan jing	1
+动力相似	dong li xiang si	1
+动力稳定度	dong li wen ding du	1
+动力计算方法	dong li ji suan fang fa	1
+动力高度	dong li gao du	1
+动力黏滞系数	dong li nian zhi xi shu	1
+动态定位	dong tai ding wei	1
+动物群演化	dong wu qun yan hua	1
+勘探地震学	kan tan di zhen xue	1
+包申格效应	bao shen ge xiao ying	1
+化合物比活度	hua he wu bi huo du	1
+化合菌	hua he jun	1
+化学传输	hua xue chuan shu	1
+化学位能	hua xue wei neng	1
+化学位能差	hua xue wei neng cha	1
+化学形态	hua xue xing tai	1
+化学性发光	hua xue xing fa guang	1
+化学成岩作用	hua xue cheng yan zuo yong	1
+化学水文学	hua xue shui wen xue	1
+化学海洋学	hua xue hai yang xue	1
+化学海洋学者	hua xue hai yang xue zhe	1
+化学清除	hua xue qing chu	1
+化学物种	hua xue wu zhong	1
+化学物种模型	hua xue wu zhong mo xing	1
+化学生态学	hua xue sheng tai xue	1
+化学生成反应	hua xue sheng cheng fan ying	1
+化学生物合成	hua xue sheng wu he cheng	1
+化学生物带	hua xue sheng wu dai	1
+化学监测	hua xue jian ce	1
+化学礁体系	hua xue jiao ti xi	1
+化学示踪剂	hua xue shi zong ji	1
+化学荧光	hua xue ying guang	1
+化学计算当量	hua xue ji suan dang liang	1
+化学计算法	hua xue ji suan fa	1
+化学计算浓度	hua xue ji suan nong du	1
+化学计量当量	hua xue ji liang dang liang	1
+化学计量模型	hua xue ji liang mo xing	1
+化学计量气化模型	hua xue ji liang qi hua mo xing	1
+化学计量法	hua xue ji liang fa	1
+化学计量浓度	hua xue ji liang nong du	1
+化学质量平衡	hua xue zhi liang ping heng	1
+化感作用	hua gan zuo yong	1
+化成白云石	hua cheng bai yun shi	1
+化能自养菌	hua neng zi yang jun	1
+北冰洋中脊	bei bing yang zhong ji	1
+北冰洋底层水	bei bing yang di ceng shui	1
+北冰洋气团	bei bing yang qi tuan	1
+北冰洋深层水	bei bing yang shen ceng shui	1
+北冰洋烟状海雾	bei bing yang yan zhuang hai wu	1
+北冰洋表层水	bei bing yang biao ceng shui	1
+北大西洋流	bei da xi yang liu	1
+北大西洋深层水	bei da xi yang shen ceng shui	1
+北方两洋分布	bei fang liang yang fen bu	1
+北极气候	bei ji qi hou	1
+北极气旋	bei ji qi xuan	1
+北极涛动	bei ji tao dong	1
+北极群岛地区	bei ji qun dao di qu	1
+北磁极	bei ci ji	1
+北美洲板块	bei mei zhou ban kuai	1
+北美海盆	bei mei hai pen	1
+区域性行为	qu yu xing xing wei	1
+区域时间	qu yu shi jian	1
+区域构造向上挠曲	qu yu gou zao xiang shang nao qu	1
+区域海洋学	qu yu hai yang xue	1
+区间动物	qu jian dong wu	1
+十亿分之几	shi yi fen zhi ji	1
+十足目	shi zu mu	1
+十足类	shi zu lei	1
+千岛岛弧	qian dao dao hu	1
+千岛海盆	qian dao hai pen	1
+千年生态系统评估	qian nian sheng tai xi tong ping gu	1
+半地堑	ban di qian	1
+半年虫	ban nian chong	1
+半扩张速率	ban kuo zhang su lv	1
+半数效应浓度	ban shu xiao ying nong du	1
+半日潮流	ban ri chao liu	1
+半浮游生物	ban fu you sheng wu	1
+半淡盐水	ban dan yan shui	1
+半深海相	ban shen hai xiang	1
+半潜式工作船	ban qian shi gong zuo chuan	1
+半潜式钻井船	ban qian shi zuan jing chuan	1
+半潜式钻井装置	ban qian shi zuan jing zhuang zhi	1
+半盐水	ban yan shui	1
+半透体	ban tou ti	1
+半透明滤光板	ban tou ming lv guang ban	1
+半隐式法	ban yin shi fa	1
+单位捕捞强度	dan wei bu lao qiang du	1
+单体分子	dan ti fen zi	1
+单体氧	dan ti yang	1
+单体状态	dan ti zhuang tai	1
+单倍体综合征	dan bei ti zong he zheng	1
+单倍体育种技术	dan bei ti yu zhong ji shu	1
+单元型	dan yuan xing	1
+单峰假说	dan feng jia shuo	1
+单性卵	dan xing luan	1
+单性鱼养殖	dan xing yu yang zhi	1
+单性鱼育种	dan xing yu yu zhong	1
+单点系泊	dan dian ji bo	1
+单相世代	dan xiang shi dai	1
+单程时间	dan cheng shi jian	1
+南中国海海盆	nan zhong guo hai hai pen	1
+南大西洋海流	nan da xi yang hai liu	1
+南太平洋海盆	nan tai ping yang hai pen	1
+南方点墨法	nan fang dian mo fa	1
+南极中间水	nan ji zhong jian shui	1
+南极保护区	nan ji bao hu qu	1
+南极公约组织	nan ji gong yue zu zhi	1
+南极冬季残留水	nan ji dong ji can liu shui	1
+南极冬季水	nan ji dong ji shui	1
+南极底层水	nan ji di ceng shui	1
+南极条约地区	nan ji tiao yue di qu	1
+南极条约组织	nan ji tiao yue zu zhi	1
+南极横断山脉	nan ji heng duan shan mai	1
+南极气候	nan ji qi hou	1
+南极沿岸流	nan ji yan an liu	1
+南极洲板块	nan ji zhou ban kuai	1
+南极洲陨石	nan ji zhou yun shi	1
+南极涛动	nan ji tao dong	1
+南极烟状海雾	nan ji yan zhuang hai wu	1
+南极绕极流	nan ji rao ji liu	1
+南极考察科学委员会	nan ji kao cha ke xue wei yuan hui	1
+南极臭氧洞	nan ji chou yang dong	1
+南极表层水	nan ji biao ceng shui	1
+南极辐散带	nan ji fu san dai	1
+南极锋	nan ji feng	1
+南极锋面	nan ji feng mian	1
+南极陆坡锋	nan ji lu po feng	1
+南极陆架水	nan ji lu jia shui	1
+南极鱼科	nan ji yu ke	1
+南海低压	nan hai di ya	1
+南海暖流	nan hai nuan liu	1
+南海沿岸流	nan hai yan an liu	1
+南澳洲海盆	nan ao zhou hai pen	1
+南美洲板块	nan mei zhou ban kuai	1
+博尔效应	bo er xiao ying	1
+卫星海洋学	wei xing hai yang xue	1
+卫星海洋观测系统	wei xing hai yang guan ce xi tong	1
+卫星海洋遥感	wei xing hai yang yao gan	1
+印度洋中脊	yin du yang zhong ji	1
+印度洋赤道潜流	yin du yang chi dao qian liu	1
+印支运动	yin zhi yun dong	1
+印支造山运动	yin zhi zao shan yun dong	1
+印澳板块	yin ao ban kuai	1
+卵胎生的	luan tai sheng de	1
+卵黄营养的幼体	luan huang ying yang de you ti	1
+卷碎波	juan sui bo	1
+厄立特里亚古海	e li te li ya gu hai	1
+历史性水域	li shi xing shui yu	1
+历史性海湾	li shi xing hai wan	1
+历史海洋学	li shi hai yang xue	1
+压力渗析法	ya li shen xi fa	1
+压力渗析淡化法	ya li shen xi dan hua fa	1
+压缩波速度	ya suo bo su du	1
+厌氧性细菌	yan yang xing xi jun	1
+厌氧消化作用	yan yang xiao hua zuo yong	1
+厌氧生态系统	yan yang sheng tai xi tong	1
+厚壁筒结点	hou bi tong jie dian	1
+原古杯目	yuan gu bei mu	1
+原地堆积	yuan di dui ji	1
+原地密度	yuan di mi du	1
+原地岩	yuan di yan	1
+原地沉积	yuan di chen ji	1
+原始合作	yuan shi he zuo	1
+原始方程模式	yuan shi fang cheng mo shi	1
+原始标准海水	yuan shi biao zhun hai shui	1
+原始核种	yuan shi he zhong	1
+原始核素	yuan shi he su	1
+原始毛足目	yuan shi mao zu mu	1
+原始环虫纲	yuan shi huan chong gang	1
+原子荧光光度法	yuan zi ying guang guang du fa	1
+原有烃	yuan you ting	1
+原油污染	yuan you wu ran	1
+原溞状幼体	yuan sao zhuang you ti	1
+原生动物浮游生物	yuan sheng dong wu fu you sheng wu	1
+原生污染	yuan sheng wu ran	1
+原生污染物	yuan sheng wu ran wu	1
+原生演替	yuan sheng yan ti	1
+原生生物界	yuan sheng sheng wu jie	1
+原电池序列	yuan dian chi xu lie	1
+原索动物门	yuan suo dong wu men	1
+原绿球藻	yuan lv qiu zao	1
+原鳃双壳类	yuan sai shuang ke lei	1
+去垢能力	qu gou neng li	1
+去氧作用	qu yang zuo yong	1
+去水有机质	qu shui you ji zhi	1
+去污染液	qu wu ran ye	1
+去污流体	qu wu liu ti	1
+去矿质	qu kuang zhi	1
+参考元素	can kao yuan su	1
+参考层	can kao ceng	1
+参考电极	can kao dian ji	1
+叉红藻胶	cha hong zao jiao	1
+及微型浮游生物	ji wei xing fu you sheng wu	1
+双低潮	shuang di chao	1
+双口虫超科	shuang kou chong chao ke	1
+双壳类软体动物	shuang ke lei ruan ti dong wu	1
+双座海百合目	shuang zuo hai bai he mu	1
+双形叠层石	shuang xing die ceng shi	1
+双扩散	shuang kuo san	1
+双扩散不稳定	shuang kuo san bu wen ding	1
+双极化雷达	shuang ji hua lei da	1
+双沟型	shuang gou xing	1
+双流方程	shuang liu fang cheng	1
+双神经网	shuang shen jing wang	1
+双程走时	shuang cheng zou shi	1
+双面海百合属	shuang mian hai bai he shu	1
+双鞭藻纲	shuang bian zao gang	1
+双高潮	shuang gao chao	1
+反厄尔尼诺	fan e er ni nuo	1
+反向极化	fan xiang ji hua	1
+反向极性	fan xiang ji xing	1
+反向极谱法	fan xiang ji pu fa	1
+反向磁化	fan xiang ci hua	1
+反复潜水	fan fu qian shui	1
+反射式海滩	fan she shi hai tan	1
+反射震测法	fan she zhen ce fa	1
+反潜识别区	fan qian shi bie qu	1
+反磁化	fan ci hua	1
+反稳定磁力仪	fan wen ding ci li yi	1
+反絮凝作用	fan xu ning zuo yong	1
+反荫蔽效应	fan yin bi xiao ying	1
+反赤道性分布	fan chi dao xing fen bu	1
+发光生物	fa guang sheng wu	1
+发声波道	fa sheng bo dao	1
+发热的	fa re de	1
+发电器官	fa dian qi guan	1
+发送带	fa song dai	1
+取岩心	qu yan xin	1
+取岩心器	qu yan xin qi	1
+取岩芯	qu yan xin	1
+取岩芯器	qu yan xin qi	1
+取粉管	qu fen guan	1
+取芯器	qu xin qi	1
+取芯筒	qu xin tong	1
+取芯钻头	qu xin zuan tou	1
+取芯钻进	qu xin zuan jin	1
+取芯钻采	qu xin zuan cai	1
+受协物种	shou xie wu zhong	1
+变余沉积	bian yu chen ji	1
+变余组织	bian yu zu zhi	1
+变厚地层	bian hou di ceng	1
+变形虫状细胞	bian xing chong zhuang xi bao	1
+变渗压的	bian shen ya de	1
+变温的	bian wen de	1
+变色水	bian se shui	1
+叠层混合岩	die ceng hun he yan	1
+叠层面	die ceng mian	1
+叠瓦状构造	die wa zhuang gou zao	1
+叠置律	die zhi lv	1
+口咽腔	kou yan qiang	1
+古三角洲	gu san jiao zhou	1
+古分子	gu fen zi	1
+古地中海海道	gu di zhong hai hai dao	1
+古地磁极	gu di ci ji	1
+古地磁模式	gu di ci mo shi	1
+古板块	gu ban kuai	1
+古残磁	gu can ci	1
+古洋流	gu yang liu	1
+古洋脊	gu yang ji	1
+古海洋学	gu hai yang xue	1
+古海流	gu hai liu	1
+古消减带	gu xiao jian dai	1
+古深度	gu shen du	1
+古温度	gu wen du	1
+古温跃层	gu wen yue ceng	1
+古生产力	gu sheng chan li	1
+古盐度	gu yan du	1
+古鳄亚目	gu e ya mu	1
+可信限度	ke xin xian du	1
+可导电性	ke dao dian xing	1
+可恢复的海洋环境影响	ke hui fu de hai yang huan jing ying xiang	1
+可滑动条件	ke hua dong tiao jian	1
+可滴定碱	ke di ding jian	1
+台地海岸	tai di hai an	1
+台湾暖流	tai wan nuan liu	1
+台风风暴潮紧急警报	tai feng feng bao chao jin ji jing bao	1
+台风风暴潮警报	tai feng feng bao chao jing bao	1
+台风风暴潮预报	tai feng feng bao chao yu bao	1
+史蒂芬法则	shi di fen fa ze	1
+右旋位移	you xuan wei yi	1
+叶状幼体	ye zhuang you ti	1
+司徒克效应	si tu ke xiao ying	1
+叽声讯号	ji sheng xun hao	1
+吃水修正	chi shui xiu zheng	1
+各向异性体	ge xiang yi xing ti	1
+合成地震记录	he cheng di zhen ji lu	1
+合成影像	he cheng ying xiang	1
+吊装分析	diao zhuang fen xi	1
+同位素交换	tong wei su jiao huan	1
+同位素分化	tong wei su fen hua	1
+同位素分布	tong wei su fen bu	1
+同位素地质温度计	tong wei su di zhi wen du ji	1
+同位素年龄	tong wei su nian ling	1
+同位素年龄测定	tong wei su nian ling ce ding	1
+同位素异构物	tong wei su yi gou wu	1
+同位素成分	tong wei su cheng fen	1
+同位素标准	tong wei su biao zhun	1
+同位素污染	tong wei su wu ran	1
+同位素测定年龄	tong wei su ce ding nian ling	1
+同位素浓度	tong wei su nong du	1
+同位素混合物	tong wei su hun he wu	1
+同位素添加法	tong wei su tian jia fa	1
+同位素生理效应	tong wei su sheng li xiao ying	1
+同位素示踪剂	tong wei su shi zong ji	1
+同位素示踪技术	tong wei su shi zong ji shu	1
+同位素稀释分析	tong wei su xi shi fen xi	1
+同位素稀释分析法	tong wei su xi shi fen xi fa	1
+同位素稀释质谱法	tong wei su xi shi zhi pu fa	1
+同化效率	tong hua xiao lv	1
+同向断层	tong xiang duan ceng	1
+同域分布	tong yu fen bu	1
+同时雌雄同体	tong shi ci xiong tong ti	1
+同期沉积	tong qi chen ji	1
+同潮时线	tong chao shi xian	1
+同生裂谷	tong sheng lie gu	1
+同离子排斥	tong li zi pai chi	1
+同离子排斥作用	tong li zi pai chi zuo yong	1
+同质接合性	tong zhi jie he xing	1
+后向散射系数	hou xiang san she xi shu	1
+后期幼体	hou qi you ti	1
+后生成岩作用	hou sheng cheng yan zuo yong	1
+向下倾	xiang xia qing	1
+向岸流	xiang an liu	1
+向岸质量运输	xiang an zhi liang yun shu	1
+向岸风	xiang an feng	1
+吞食性	tun shi xing	1
+含养分区	han yang fen qu	1
+含天然气砂	han tian ran qi sha	1
+含氢混合物	han qing hun he wu	1
+含氢的	han qing de	1
+含油废液	han you fei ye	1
+含油废物	han you fei wu	1
+含油污染物	han you wu ran wu	1
+含油量指数	han you liang zhi shu	1
+含盐性	han yan xing	1
+含硅胶磷矿	han gui jiao lin kuang	1
+含营养物质区域	han ying yang wu zhi qu yu	1
+吸力锚	xi li mao	1
+吸吮式	xi shun shi	1
+吸声特性	xi sheng te xing	1
+吸着作用	xi zhe zuo yong	1
+吸附方程	xi fu fang cheng	1
+吸附过程	xi fu guo cheng	1
+周丛生物	zhou cong sheng wu	1
+周期谱	zhou qi pu	1
+周遭压力	zhou zao ya li	1
+周遭污染负荷	zhou zao wu ran fu he	1
+周遭浓度	zhou zao nong du	1
+周遭温度	zhou zao wen du	1
+周遭状况	zhou zao zhuang kuang	1
+周遭质量标准	zhou zao zhi liang biao zhun	1
+呼吸树	hu xi shu	1
+呼吸的	hu xi de	1
+呼吸色素	hu xi se su	1
+咀嚼面	ju jue mian	1
+咸水沼泽	xian shui zhao ze	1
+哈温定律	ha wen ding lv	1
+啃牧者	ken mu zhe	1
+喀斯特海岸	ka si te hai an	1
+喉鳔型	hou biao xing	1
+喜暗生物	xi an sheng wu	1
+喷发沉积	pen fa chen ji	1
+喷发裂隙	pen fa lie xi	1
+嗜冷生物	shi leng sheng wu	1
+嗜压细菌	shi ya xi jun	1
+嗜氧性	shi yang xing	1
+嗜氧性细菌	shi yang xing xi jun	1
+四倍体育种技术	si bei ti yu zhong ji shu	1
+四国海盆	si guo hai pen	1
+四方泡沫珊瑚属	si fang pao mo shan hu shu	1
+回声定位法	hui sheng ding wei fa	1
+回声测深	hui sheng ce shen	1
+回声测深记录仪	hui sheng ce shen ji lu yi	1
+回声测距	hui sheng ce ju	1
+回归砾石	hui gui li shi	1
+围海工程	wei hai gong cheng	1
+围隔生态系	wei ge sheng tai xi	1
+围鳃腔	wei sai qiang	1
+固体边界条件	gu ti bian jie tiao jian	1
+固定式人工岛	gu ding shi ren gong dao	1
+固定式平台	gu ding shi ping tai	1
+固定式结构	gu ding shi jie gou	1
+固定式钻井平台	gu ding shi zuan jing ping tai	1
+固氮藻类	gu dan zao lei	1
+固着生物	gu zhuo sheng wu	1
+固结作用	gu jie zuo yong	1
+国际地圈生物圈计划	guo ji di quan sheng wu quan ji hua	1
+国际地磁参考场	guo ji di ci can kao chang	1
+国际地质科学联合会	guo ji di zhi ke xue lian he hui	1
+国际水文科学协会	guo ji shui wen ke xue xie hui	1
+国际海啸警报中心	guo ji hai xiao jing bao zhong xin	1
+国际海底管理局	guo ji hai di guan li ju	1
+国际海洋全球变化研究	guo ji hai yang quan qiu bian hua yan jiu	1
+国际海洋学院	guo ji hai yang xue yuan	1
+国际海洋法	guo ji hai yang fa	1
+国际海洋物理科学协会	guo ji hai yang wu li ke xue xie hui	1
+国际环境标准	guo ji huan jing biao zhun	1
+国际生物海洋学	guo ji sheng wu hai yang xue	1
+国际科学协会理事会	guo ji ke xue xie hui li shi hui	1
+国际运河	guo ji yun he	1
+图像修正	tu xiang xiu zheng	1
+图像对准	tu xiang dui zhun	1
+图像结构	tu xiang jie gou	1
+图像退化	tu xiang tui hua	1
+图像雷达	tu xiang lei da	1
+圆形甲板	yuan xing jia ban	1
+圆皮海绵内酯	yuan pi hai mian nei zhi	1
+土耳其板块	tu er qi ban kuai	1
+圣克立托巴海沟	sheng ke li tuo ba hai gou	1
+圣婴南方振荡	sheng ying nan fang zhen dang	1
+圣巴巴拉海盆	sheng ba ba la hai pen	1
+在位分析	zai wei fen xi	1
+地下水入海	di xia shui ru hai	1
+地下等温线	di xia deng wen xian	1
+地中海环流	di zhong hai huan liu	1
+地区性污染	di qu xing wu ran	1
+地基承载能力	di ji cheng zai neng li	1
+地基整体稳定性	di ji zheng ti wen ding xing	1
+地壳下部补偿物质流	di qiao xia bu bu chang wu zhi liu	1
+地壳均衡回弹	di qiao jun heng hui tan	1
+地壳层	di qiao ceng	1
+地外沉积物	di wai chen ji wu	1
+地层柱状图	di ceng zhu zhuang tu	1
+地层标志	di ceng biao zhi	1
+地层滑距	di ceng hua ju	1
+地层缺失	di ceng que shi	1
+地幔对流	di man dui liu	1
+地幔楔体	di man xie ti	1
+地形罗斯贝波	di xing luo si bei bo	1
+地形观测实验	di xing guan ce shi yan	1
+地形起伏位移	di xing qi fu wei yi	1
+地热活动	di re huo dong	1
+地热盐水	di re yan shui	1
+地球化学剖面	di qiu hua xue pou mian	1
+地球化学异常	di qiu hua xue yi chang	1
+地球化学指标	di qiu hua xue zhi biao	1
+地球化学断面	di qiu hua xue duan mian	1
+地球化学旋回	di qiu hua xue xuan hui	1
+地球同步运转环境卫星	di qiu tong bu yun zhuan huan jing wei xing	1
+地理障碍	di li zhang ai	1
+地磁倾角	di ci qing jiao	1
+地磁偏移	di ci pian yi	1
+地磁偏角	di ci pian jiao	1
+地磁动电计	di ci dong dian ji	1
+地磁反转	di ci fan zhuan	1
+地磁平静区	di ci ping jing qu	1
+地磁极反转	di ci ji fan zhuan	1
+地磁极性超期	di ci ji xing chao qi	1
+地磁测流仪	di ci ce liu yi	1
+地磁漂移	di ci piao yi	1
+地磁电动测量仪	di ci dian dong ce liang yi	1
+地震剖面	di zhen pou mian	1
+地震勘探船	di zhen kan tan chuan	1
+地震危机	di zhen wei ji	1
+地震危险度	di zhen wei xian du	1
+地震地层学	di zhen di ceng xue	1
+地震层序	di zhen ceng xu	1
+地震层析	di zhen ceng xi	1
+地震探查	di zhen tan cha	1
+地震探测	di zhen tan ce	1
+地震构造线	di zhen gou zao xian	1
+地震检波器	di zhen jian bo qi	1
+地震波反射	di zhen bo fan she	1
+地震波反射法	di zhen bo fan she fa	1
+地震相	di zhen xiang	1
+地震系统	di zhen xi tong	1
+地震船	di zhen chuan	1
+地震记录系统	di zhen ji lu xi tong	1
+地震资料	di zhen zi liao	1
+地面上的	di mian shang de	1
+地面实况	di mian shi kuang	1
+地面控制点	di mian kong zhi dian	1
+均匀层	jun yun ceng	1
+均变论者	jun bian lun zhe	1
+均相辐射	jun xiang fu she	1
+均衡补偿	jun heng bu chang	1
+块状天然气水合物	kuai zhuang tian ran qi shui he wu	1
+块状硫化物	kuai zhuang liu hua wu	1
+块状鲕石	kuai zhuang er shi	1
+坡度流	po du liu	1
+垂向均匀河口	chui xiang jun yun he kou	1
+垂直地震剖面	chui zhi di zhen pou mian	1
+垂直拖	chui zhi tuo	1
+垂直探鱼仪	chui zhi tan yu yi	1
+垂直极化	chui zhi ji hua	1
+垂直消光系数	chui zhi xiao guang xi shu	1
+垂直混合	chui zhi hun he	1
+垂直温度梯度	chui zhi wen du ti du	1
+垂直稳定度	chui zhi wen ding du	1
+垂直管式蒸发法	chui zhi guan shi zheng fa fa	1
+垂荡补偿器	chui dang bu chang qi	1
+埃克曼层	ai ke man ceng	1
+埃克曼抽吸	ai ke man chou xi	1
+埃克曼深度	ai ke man shen du	1
+埃克曼漂流	ai ke man piao liu	1
+埃克曼螺旋	ai ke man luo xuan	1
+埃克曼输送	ai ke man shu song	1
+基准状态	ji zhun zhuang tai	1
+基因座复数	ji yin zuo fu shu	1
+基因湮没	ji yin yan mo	1
+基因演算法	ji yin yan suan fa	1
+基岩海岸	ji yan hai an	1
+基底岩石	ji di yan shi	1
+基本矿物	ji ben kuang wu	1
+基盘翘曲	ji pan qiao qu	1
+基盘隆起	ji pan long qi	1
+基盘高地	ji pan gao di	1
+基础生态区位	ji chu sheng tai qu wei	1
+基础生物生长所需元素	ji chu sheng wu sheng zhang suo xu yuan su	1
+基耶达法	ji ye da fa	1
+堆积中心	dui ji zhong xin	1
+堆积体系	dui ji ti xi	1
+堆积循环	dui ji xun huan	1
+堆积速率	dui ji su lv	1
+堰洲海岸	yan zhou hai an	1
+塔斯曼海盆	ta si man hai pen	1
+塔斯马尼亚海道	ta si ma ni ya hai dao	1
+增温的	zeng wen de	1
+增生型板块边界	zeng sheng xing ban kuai bian jie	1
+增生棱柱	zeng sheng leng zhu	1
+增生楔	zeng sheng xie	1
+增生火山泥砾	zeng sheng huo shan ni li	1
+增碳租用	zeng tan zu yong	1
+增积层	zeng ji ceng	1
+增积带	zeng ji dai	1
+增积板块边界	zeng ji ban kuai bian jie	1
+增积海岸	zeng ji hai an	1
+增积海脊	zeng ji hai ji	1
+增积熔岩球	zeng ji rong yan qiu	1
+增积盆地	zeng ji pen di	1
+增积砂坝	zeng ji sha ba	1
+增积砂岭	zeng ji sha ling	1
+增积隐没复合体	zeng ji yin mo fu he ti	1
+墨卡托地图投影	mo ka tuo di tu tou ying	1
+墨卡托方位角	mo ka tuo fang wei jiao	1
+墨角藻多糖	mo jiao zao duo tang	1
+声传播异常	sheng chuan bo yi chang	1
+声吸收系数	sheng xi shou xi shu	1
+声学多普勒海流剖面仪	sheng xue duo pu le hai liu pou mian yi	1
+声学探测	sheng xue tan ce	1
+声学海洋学	sheng xue hai yang xue	1
+声学相关海流剖面仪	sheng xue xiang guan hai liu pou mian yi	1
+声应答器	sheng ying da qi	1
+声波吸收因子	sheng bo xi shou yin zi	1
+声波吸收度	sheng bo xi shou du	1
+声波吸收系数	sheng bo xi shou xi shu	1
+声波基底	sheng bo ji di	1
+声波基盘	sheng bo ji pan	1
+声波探测	sheng bo tan ce	1
+声波条带测绘	sheng bo tiao dai ce hui	1
+声波测深仪	sheng bo ce shen yi	1
+声波测距	sheng bo ce ju	1
+声波记录	sheng bo ji lu	1
+声波记录仪	sheng bo ji lu yi	1
+声纳剖面仪	sheng na pou mian yi	1
+声纳导航	sheng na dao hang	1
+声遥感	sheng yao gan	1
+声释放器	sheng shi fang qi	1
+壶状体	hu zhuang ti	1
+壶腹器官	hu fu qi guan	1
+处理后流出物	chu li hou liu chu wu	1
+复反射	fu fan she	1
+复大孢子	fu da bao zi	1
+复活岛断裂带	fu huo dao duan lie dai	1
+复活岛破裂带	fu huo dao po lie dai	1
+夏威夷式火山	xia wei yi shi huo shan	1
+夏威夷海脊	xia wei yi hai ji	1
+外力变质	wai li bian zhi	1
+外寄生物食者	wai ji sheng wu shi zhe	1
+外寄生虫食者	wai ji sheng chong shi zhe	1
+外层空间源沉积物	wai ceng kong jian yuan chen ji wu	1
+外岛弧	wai dao hu	1
+外来堆积体	wai lai dui ji ti	1
+外来岩体	wai lai yan ti	1
+外海捕捞	wai hai bu lao	1
+外温性	wai wen xing	1
+外环加强结点	wai huan jia qiang jie dian	1
+外生的	wai sheng de	1
+外缘隆起	wai yuan long qi	1
+外罗士培尺度	wai luo shi pei chi du	1
+外肠幼体	wai chang you ti	1
+外陆架	wai lu jia	1
+多倍体育种技术	duo bei ti yu zhong ji shu	1
+多元混合物	duo yuan hun he wu	1
+多元顶级理论	duo yuan ding ji li lun	1
+多孔玄武岩	duo kong xuan wu yan	1
+多射珊瑚亚纲	duo she shan hu ya gang	1
+多度空间生态位概念	duo du kong jian sheng tai wei gai nian	1
+多循环海岸	duo xun huan hai an	1
+多效真空蒸馏法	duo xiao zhen kong zheng liu fa	1
+多效蒸馏	duo xiao zheng liu	1
+多普勒声纳	duo pu le sheng na	1
+多普勒导航系统	duo pu le dao hang xi tong	1
+多普勒海流计	duo pu le hai liu ji	1
+多普勒频宽	duo pu le pin kuan	1
+多板亚纲	duo ban ya gang	1
+多样性稳定假说	duo yang xing wen ding jia shuo	1
+多核酸	duo he suan	1
+多次生殖	duo ci sheng zhi	1
+多次线性回归分析	duo ci xian xing hui gui fen xi	1
+多毛类环节动物	duo mao lei huan jie dong wu	1
+多波束回声测深仪	duo bo shu hui sheng ce shen yi	1
+多波束声纳	duo bo shu sheng na	1
+多波束测深系统	duo bo shu ce shen xi tong	1
+多波谱扫描仪	duo bo pu sao miao yi	1
+多波道	duo bo dao	1
+多波道处理	duo bo dao chu li	1
+多源多缆海上地震采集	duo yuan duo lan hai shang di zhen cai ji	1
+多瓶采水器	duo ping cai shui qi	1
+多甲藻目	duo jia zao mu	1
+多甲藻素	duo jia zao su	1
+多相性	duo xiang xing	1
+多级闪急蒸馏法	duo ji shan ji zheng liu fa	1
+多组分反渗透膜	duo zu fen fan shen tou mo	1
+多组分混合物	duo zu fen hun he wu	1
+多肠目	duo chang mu	1
+多胜肽	duo sheng tai	1
+多色分光光度技术	duo se fen guang guang du ji shu	1
+多道分析器	duo dao fen xi qi	1
+多金属硫化物	duo jin shu liu hua wu	1
+多金属结壳	duo jin shu jie ke	1
+多金属结核	duo jin shu jie he	1
+多频探鱼仪	duo pin tan yu yi	1
+多频道处理	duo pin dao chu li	1
+多食性	duo shi xing	1
+大地构造作用力	da di gou zao zuo yong li	1
+大地构造循环	da di gou zao xun huan	1
+大地构造运动学	da di gou zao yun dong xue	1
+大地椭球体	da di tuo qiu ti	1
+大地电磁探测	da di dian ci tan ce	1
+大型底栖生物	da xing di qi sheng wu	1
+大型水生植物	da xing shui sheng zhi wu	1
+大型海藻	da xing hai zao	1
+大型漂浮植物	da xing piao fu zhi wu	1
+大型藻类	da xing zao lei	1
+大气沉降	da qi chen jiang	1
+大气输入	da qi shu ru	1
+大波痕	da bo hen	1
+大洋上升流	da yang shang sheng liu	1
+大洋上层水	da yang shang ceng shui	1
+大洋上层浮游生物	da yang shang ceng fu you sheng wu	1
+大洋上层生物	da yang shang ceng sheng wu	1
+大洋中动力实验	da yang zhong dong li shi yan	1
+大洋中央峡谷	da yang zhong yang xia gu	1
+大洋中央水	da yang zhong yang shui	1
+大洋中层水	da yang zhong ceng shui	1
+大洋中层浮游生物	da yang zhong ceng fu you sheng wu	1
+大洋中层生物	da yang zhong ceng sheng wu	1
+大洋中隆	da yang zhong long	1
+大洋冷水团	da yang leng shui tuan	1
+大洋地势图	da yang di shi tu	1
+大洋对流层	da yang dui liu ceng	1
+大洋层	da yang ceng	1
+大洋底层水	da yang di ceng shui	1
+大洋拉斑玄武岩	da yang la ban xuan wu yan	1
+大洋次表层水	da yang ci biao ceng shui	1
+大洋浮游生物	da yang fu you sheng wu	1
+大洋深层水	da yang shen ceng shui	1
+大洋深层生物	da yang shen ceng sheng wu	1
+大洋深渊水层生物	da yang shen yuan shui ceng sheng wu	1
+大洋环流	da yang huan liu	1
+大洋脱氮速率	da yang tuo dan su lv	1
+大洋表层水	da yang biao ceng shui	1
+大洋钻探计划	da yang zuan tan ji hua	1
+大海洋生态系统	da hai yang sheng tai xi tong	1
+大潮升	da chao sheng	1
+大潮潮流	da chao chao liu	1
+大环流	da huan liu	1
+大生活用海水技术	da sheng huo yong hai shui ji shu	1
+大生活用海水排海标准	da sheng huo yong hai shui pai hai biao zhun	1
+大生活用海水水质标准	da sheng huo yong hai shui shui zhi biao zhun	1
+大西洋中央裂谷	da xi yang zhong yang lie gu	1
+大西洋型大陆边缘	da xi yang xing da lu bian yuan	1
+大西洋型海岸	da xi yang xing hai an	1
+大西洋赤道潜流	da xi yang chi dao qian liu	1
+大西洋边缘	da xi yang bian yuan	1
+大陆化作用	da lu hua zuo yong	1
+大陆台地	da lu tai di	1
+大陆增生	da lu zeng sheng	1
+大陆增长	da lu zeng zhang	1
+大陆岛屿模型	da lu dao yu mo xing	1
+大陆成长	da lu cheng zhang	1
+大陆架外部界限	da lu jia wai bu jie xian	1
+大陆架界限委员会	da lu jia jie xian wei yuan hui	1
+大陆棚波	da lu peng bo	1
+大陆阶地	da lu jie di	1
+大陆隆	da lu long	1
+天文定位	tian wen ding wei	1
+天然元素	tian ran yuan su	1
+天然冲积堤	tian ran chong ji di	1
+天然卤化有机物	tian ran lu hua you ji wu	1
+天然同位素	tian ran tong wei su	1
+天然吸附剂	tian ran xi fu ji	1
+天然抗氧剂	tian ran kang yang ji	1
+天然放射性核素	tian ran fang she xing he su	1
+天然有机卤化物	tian ran you ji lu hua wu	1
+天然气处理系统	tian ran qi chu li xi tong	1
+天然气水合物丘	tian ran qi shui he wu qiu	1
+天然气水合物储层	tian ran qi shui he wu chu ceng	1
+天然气水合物相图	tian ran qi shui he wu xiang tu	1
+天然气水合物稳定带	tian ran qi shui he wu wen ding dai	1
+天然气砂层	tian ran qi sha ceng	1
+天然水污染	tian ran shui wu ran	1
+天然水资源	tian ran shui zi yuan	1
+天然污染物	tian ran wu ran wu	1
+天然盐水	tian ran yan shui	1
+天然聚合物	tian ran ju he wu	1
+天然胶体	tian ran jiao ti	1
+天然自净能力	tian ran zi jing neng li	1
+天然长度	tian ran chang du	1
+天皇海山群	tian huang hai shan qun	1
+天神霉素	tian shen mei su	1
+太平洋型大陆边缘	tai ping yang xing da lu bian yuan	1
+太平洋型海岸	tai ping yang xing hai an	1
+太平洋年代际振荡	tai ping yang nian dai ji zhen dang	1
+太平洋赤道潜流	tai ping yang chi dao qian liu	1
+太平洋边缘	tai ping yang bian yuan	1
+太平洋高压	tai ping yang gao ya	1
+太平洋鳟	tai ping yang zun	1
+太阳全日潮	tai yang quan ri chao	1
+太阳反辉	tai yang fan hui	1
+太阳能淡化	tai yang neng dan hua	1
+太阴潮间隙	tai yin chao jian xi	1
+头足类软体动物	tou zu lei ruan ti dong wu	1
+夷平海岸	yi ping hai an	1
+夹层构造	jia ceng gou zao	1
+好氧性	hao yang xing	1
+威尔逊旋回	wei er xun xuan hui	1
+威德尔海豹	wei de er hai bao	1
+嫌光浮游生物	xian guang fu you sheng wu	1
+孟加拉湾风暴	meng jia la wan feng bao	1
+孢子虫类	bao zi chong lei	1
+季节性冰带	ji jie xing bing dai	1
+季节性河口	ji jie xing he kou	1
+季节性温跃层	ji jie xing wen yue ceng	1
+孤立的	gu li de	1
+孵育场	fu yu chang	1
+孵育型	fu yu xing	1
+宇宙源放射性同位素	yu zhou yuan fang she xing tong wei su	1
+安的列斯海流	an di lie si hai liu	1
+安达曼海盆	an da man hai pen	1
+完全吸收体	wan quan xi shou ti	1
+定性性状	ding xing xing zhuang	1
+定性资料	ding xing zi liao	1
+定标因数	ding biao yin shu	1
+定点海浪观测	ding dian hai lang guan ce	1
+定点观测	ding dian guan ce	1
+定碘量分析	ding dian liang fen xi	1
+定量吸管	ding liang xi guan	1
+定量性状	ding liang xing zhuang	1
+定量效应	ding liang xiao ying	1
+定量瓶	ding liang ping	1
+定量预报	ding liang yu bao	1
+定鞭金藻毒素	ding bian jin zao du su	1
+实孔径雷达	shi kong jing lei da	1
+实用盐度	shi yong yan du	1
+实用盐度单位	shi yong yan du dan wei	1
+实用盐标	shi yong yan biao	1
+实际生态位	shi ji sheng tai wei	1
+家庭废物	jia ting fei wu	1
+容量守恒	rong liang shou heng	1
+宽沟壑	kuan gou he	1
+密度制约死亡率	mi du zhi yue si wang lv	1
+密度制约的	mi du zhi yue de	1
+密度超量	mi du chao liang	1
+密度跃层	mi du yue ceng	1
+密西西比河三角洲	mi xi xi bi he san jiao zhou	1
+密跃层	mi yue ceng	1
+密跃层强度图	mi yue ceng qiang du tu	1
+富碘产物	fu dian chan wu	1
+富营养化指数	fu ying yang hua zhi shu	1
+富营养水	fu ying yang shui	1
+富营养的	fu ying yang de	1
+寒带种	han dai zhong	1
+寡盐生物	gua yan sheng wu	1
+对分鲕粒	dui fen er li	1
+对比强化	dui bi qiang hua	1
+对比拉伸	dui bi la shen	1
+对流体	dui liu ti	1
+对流环	dui liu huan	1
+对称亚纲	dui chen ya gang	1
+导向索	dao xiang suo	1
+导向索恒张力器	dao xiang suo heng zhang li qi	1
+导电式盐度剂	dao dian shi yan du ji	1
+导管架下水驳船	dao guan jia xia shui bo chuan	1
+导管架吊耳	dao guan jia diao er	1
+导管架定位	dao guan jia ding wei	1
+导管架桩基平台	dao guan jia zhuang ji ping tai	1
+导管架片	dao guan jia pian	1
+导管架腿柱	dao guan jia tui zhu	1
+封闭式循环水养殖	feng bi shi xun huan shui yang zhi	1
+射线底片	she xian di pian	1
+小型底栖生物	xiao xing di qi sheng wu	1
+小型藻类	xiao xing zao lei	1
+小孔亚目	xiao kong ya mu	1
+小安地列斯岛弧	xiao an di lie si dao hu	1
+小振幅波	xiao zhen fu bo	1
+小潮升	xiao chao sheng	1
+小珊瑚礁	xiao shan hu jiao	1
+小生境	xiao sheng jing	1
+小砂岛	xiao sha dao	1
+小砂洲	xiao sha zhou	1
+小离鳍	xiao li qi	1
+小群落	xiao qun luo	1
+小菌落	xiao jun luo	1
+小针刺	xiao zhen ci	1
+少壮海岸	shao zhuang hai an	1
+尖喙鱼目	jian hui yu mu	1
+尖角坝	jian jiao ba	1
+尤拉极	you la ji	1
+尺度分析	chi du fen xi	1
+局地区域覆盖	ju di qu yu fu gai	1
+局部地区灭绝	ju bu di qu mie jue	1
+局部污染	ju bu wu ran	1
+层化海洋	ceng hua hai yang	1
+层孔虫类	ceng kong chong lei	1
+层序地层学	ceng xu di ceng xue	1
+层状水合物	ceng zhuang shui he wu	1
+层状硫化物	ceng zhuang liu hua wu	1
+屏气潜水	bing qi qian shui	1
+山海绵酰胺	shan hai mian xian an	1
+岛式码头	dao shi ma tou	1
+岛式防波堤	dao shi fang bo di	1
+岩屑扇	yan xie shan	1
+岩心切刀	yan xin qie dao	1
+岩心切割机	yan xin qie ge ji	1
+岩心切片机	yan xin qie pian ji	1
+岩心捕捉器	yan xin bu zhuo qi	1
+岩心柱状图	yan xin zhu zhuang tu	1
+岩心筒	yan xin tong	1
+岩心记录图	yan xin ji lu tu	1
+岩心钻	yan xin zuan	1
+岩心钻头	yan xin zuan tou	1
+岩浆热源	yan jiang re yuan	1
+岩芯切刀	yan xin qie dao	1
+岩芯切割机	yan xin qie ge ji	1
+岩芯切片	yan xin qie pian	1
+岩芯切片机	yan xin qie pian ji	1
+岩芯捕捉器	yan xin bu zhuo qi	1
+岩芯柱状图	yan xin zhu zhuang tu	1
+岩芯筒	yan xin tong	1
+岩芯记录图	yan xin ji lu tu	1
+岩芯采样器	yan xin cai yang qi	1
+岩芯钻	yan xin zuan	1
+岩芯钻头	yan xin zuan tou	1
+岬角锋	jia jiao feng	1
+岸边水道	an bian shui dao	1
+峡谷充填物	xia gu chong tian wu	1
+峡谷淤积	xia gu yu ji	1
+峰值形成	feng zhi xing cheng	1
+崩碎波	beng sui bo	1
+嵌套网格	qian tao wang ge	1
+巢珊瑚科	chao shan hu ke	1
+工厂排放水	gong chang pai fang shui	1
+巨口鱼目	ju kou yu mu	1
+巨型底栖生物	ju xing di qi sheng wu	1
+巨型浮游生物	ju xing fu you sheng wu	1
+差分分光光度法	cha fen fen guang guang du fa	1
+差分植被指数	cha fen zhi bei zhi shu	1
+差分热分析	cha fen re fen xi	1
+差异压实作用	cha yi ya shi zuo yong	1
+已处理的水	yi chu li de shui	1
+已处理的污水	yi chu li de wu shui	1
+巴西海流	ba xi hai liu	1
+巽他海沟	xun ta hai gou	1
+布干维尔海沟	bu gan wei er hai gou	1
+布拉德型热探针	bu la de xing re tan zhen	1
+布格异常	bu ge yi chang	1
+布格改正	bu ge gai zheng	1
+布莱克海台	bu lai ke hai tai	1
+帛琉海沟	bo liu hai gou	1
+带垫板结点	dai dian ban jie dian	1
+席状沙洲	xi zhuang sha zhou	1
+常压潜水	chang ya qian shui	1
+常态层序	chang tai ceng xu	1
+常有种	chang you zhong	1
+常盐生植物	chang yan sheng zhi wu	1
+常规潜水	chang gui qian shui	1
+常量分析	chang liang fen xi	1
+帽状幼体	mao zhuang you ti	1
+干有机质	gan you ji zhi	1
+干涉带	gan she dai	1
+干燥作用	gan zao zuo yong	1
+平动能	ping dong neng	1
+平原地槽	ping yuan di cao	1
+平台上部架构	ping tai shang bu jia gou	1
+平均余弦	ping jun yu xian	1
+平均压缩性	ping jun ya suo xing	1
+平均晶粒直径	ping jun jing li zhi jing	1
+平均活度系数	ping jun huo du xi shu	1
+平均海面水温	ping jun hai mian shui wen	1
+平均海面水温距平	ping jun hai mian shui wen ju ping	1
+平均盐度	ping jun yan du	1
+平均高潮间隙	ping jun gao chao jian xi	1
+平底生物群落	ping di sheng wu qun luo	1
+平积岩	ping ji yan	1
+平移位能	ping yi wei neng	1
+平衡剖面	ping heng pou mian	1
+平衡性选择	ping heng xing xuan ze	1
+平衡潮	ping heng chao	1
+平衡电势	ping heng dian shi	1
+平衡蒸汽压	ping heng zheng qi ya	1
+平面位置指示器	ping mian wei zhi zhi shi qi	1
+平顶山脊	ping ding shan ji	1
+平顶礁	ping ding jiao	1
+平顶脊	ping ding ji	1
+年代地层学	nian dai di ceng xue	1
+年平均径流量	nian ping jun jing liu liang	1
+幼体延续	you ti yan xu	1
+幼八目鳗	you ba mu man	1
+幼形遗留	you xing yi liu	1
+幼生时期	you sheng shi qi	1
+幼生生殖	you sheng sheng zhi	1
+幼生目	you sheng mu	1
+广深生物	guang shen sheng wu	1
+库什叠层石类	ku shi die ceng shi lei	1
+库拉板块	ku la ban kuai	1
+应答浮标	ying da fu biao	1
+底层密度流	di ceng mi du liu	1
+底层流	di ceng liu	1
+底栖带	di qi dai	1
+底栖性	di qi xing	1
+底栖性表下漂浮生物	di qi xing biao xia piao fu sheng wu	1
+底栖有孔虫类	di qi you kong chong lei	1
+底栖植物	di qi zhi wu	1
+底栖生物学	di qi sheng wu xue	1
+底栖生物群落	di qi sheng wu qun luo	1
+底栖群落	di qi qun luo	1
+底质颗粒度大小	di zhi ke li du da xiao	1
+废弃物分类	fei qi wu fen lei	1
+废弃物预处理	fei qi wu yu chu li	1
+废物成分	fei wu cheng fen	1
+废物排弃	fei wu pai qi	1
+延性水平地震分析	yan xing shui ping di zhen fen xi	1
+建设性板块边界	jian she xing ban kuai bian jie	1
+开发竞争	kai fa jing zheng	1
+开口钢管桩	kai kou gang guan zhuang	1
+开尔文波	kai er wen bo	1
+开放大洋	kai fang da yang	1
+开曼海沟	kai man hai gou	1
+开边界条件	kai bian jie tiao jian	1
+开阔海域	kai kuo hai yu	1
+异养的	yi yang de	1
+异地保育	yi di bao yu	1
+异型合子	yi xing he zi	1
+异域分布	yi yu fen bu	1
+异孔丽袍虫	yi kong li pao chong	1
+异性外源物质	yi xing wai yuan wu zhi	1
+异族类	yi zu lei	1
+异构化作用	yi gou hua zuo yong	1
+异生营养	yi sheng ying yang	1
+异种群	yi zhong qun	1
+异精雌核发育技术	yi jing ci he fa yu ji shu	1
+异群落	yi qun luo	1
+异藻蓝蛋白	yi zao lan dan bai	1
+异质接合性	yi zhi jie he xing	1
+异铰目	yi jiao mu	1
+引航船	yin hang chuan	1
+张力腿平台	zhang li tui ping tai	1
+弥散波	mi san bo	1
+弧内盆地	hu nei pen di	1
+弧前盆地	hu qian pen di	1
+弧后俯冲	hu hou fu chong	1
+弧后扩张	hu hou kuo zhang	1
+弧后盆地	hu hou pen di	1
+弧后隐没	hu hou yin mo	1
+弧形三角洲	hu xing san jiao zhou	1
+弧间盆地	hu jian pen di	1
+弯曲沙坝	wan qu sha ba	1
+弱光层	ruo guang ceng	1
+弱潮河口	ruo chao he kou	1
+弱蜥鱼科	ruo xi yu ke	1
+强度水平地震分析	qiang du shui ping di zhen fen xi	1
+归一化单位	gui yi hua dan wei	1
+归一化植被指数	gui yi hua zhi bei zhi shu	1
+归一化离水辐亮度	gui yi hua li shui fu liang du	1
+当量电导	dang liang dian dao	1
+形成海湾	xing cheng hai wan	1
+形成胶体	xing cheng jiao ti	1
+形阻力	xing zu li	1
+彩票理论	cai piao li lun	1
+彩色红外	cai se hong wai	1
+往复流	wang fu liu	1
+径流循环	jing liu xun huan	1
+循序雌雄同体	xun xu ci xiong tong ti	1
+循环示踪剂	xun huan shi zong ji	1
+微化石	wei hua shi	1
+微咸水沉积	wei xian shui chen ji	1
+微囊藻素	wei nang zao su	1
+微型动物相	wei xing dong wu xiang	1
+微型底栖植物	wei xing di qi zhi wu	1
+微型底栖生物	wei xing di qi sheng wu	1
+微型植物群	wei xing zhi wu qun	1
+微型水生植物	wei xing shui sheng zhi wu	1
+微型浮游动物	wei xing fu you dong wu	1
+微型浮游生物	wei xing fu you sheng wu	1
+微型生态池	wei xing sheng tai chi	1
+微孔滤器	wei kong lv qi	1
+微层化	wei ceng hua	1
+微波散射计	wei bo san she ji	1
+微波遥感器	wei bo yao gan qi	1
+微生境	wei sheng jing	1
+微生物作用	wei sheng wu zuo yong	1
+微生物成因甲烷	wei sheng wu cheng yin jia wan	1
+微生物腐蚀	wei sheng wu fu shi	1
+微盐水	wei yan shui	1
+微细结构	wei xi jie gou	1
+微进化	wei jin hua	1
+微量化学分析	wei liang hua xue fen xi	1
+微量滴定法	wei liang di ding fa	1
+微量滴管	wei liang di guan	1
+微量营养物质	wei liang ying yang wu zhi	1
+微食物环	wei shi wu huan	1
+微食物网	wei shi wu wang	1
+心搏徐缓	xin bo xu huan	1
+念珠藻素	nian zhu zao su	1
+急折点	ji zhe dian	1
+急流冲刷	ji liu chong shua	1
+性别控制技术	xing bie kong zhi ji shu	1
+性比率	xing bi lv	1
+性状替换	xing zhuang ti huan	1
+性角色逆转	xing jue se ni zhuan	1
+总体弹性模数	zong ti tan xing mo shu	1
+总体模数	zong ti mo shu	1
+总光通量	zong guang tong liang	1
+总初级生产力	zong chu ji sheng chan li	1
+总初级生产量	zong chu ji sheng chan liang	1
+总刺激生产量	zong ci ji sheng chan liang	1
+总吸收率	zong xi shou lv	1
+总散射系数	zong san she xi shu	1
+总有机氮量	zong you ji dan liang	1
+总有机物量	zong you ji wu liang	1
+总有机碳量	zong you ji tan liang	1
+总有机磷量	zong you ji lin liang	1
+总氮量	zong dan liang	1
+总生产效率	zong sheng chan xiao lv	1
+总生产量	zong sheng chan liang	1
+总磷量	zong lin liang	1
+总辐射功率	zong fu she gong lv	1
+总铁量	zong tie liang	1
+总需氧量	zong xu yang liang	1
+恒定化学成分培养器	heng ding hua xue cheng fen pei yang qi	1
+恒定生物	heng ding sheng wu	1
+恒温性	heng wen xing	1
+恒温生物	heng wen sheng wu	1
+恢复生态学	hui fu sheng tai xue	1
+悬浮体采样	xuan fu ti cai yang	1
+悬浮物搬运	xuan fu wu ban yun	1
+悬浮物摄食者	xuan fu wu she shi zhe	1
+悬浮物荷重	xuan fu wu he zhong	1
+悬浮细泥	xuan fu xi ni	1
+悬浮铁矿物	xuan fu tie kuang wu	1
+悬臂式钻井平台	xuan bi shi zuan jing ping tai	1
+悬链锚腿系泊	xuan lian mao tui ji bo	1
+惯性周期	guan xing zhou qi	1
+惯性波	guan xing bo	1
+惯性流	guan xing liu	1
+惰性气体饱和	duo xing qi ti bao he	1
+惰性溶剂	duo xing rong ji	1
+惰性组分	duo xing zu fen	1
+意外污染	yi wai wu ran	1
+感应电导示温仪	gan ying dian dao shi wen yi	1
+感应盐液密度计	gan ying yan ye mi du ji	1
+慢性污染	man xing wu ran	1
+成双变质带	cheng shuang bian zhi dai	1
+成岩型结核	cheng yan xing jie he	1
+成岩过程	cheng yan guo cheng	1
+所罗门海沟	suo luo men hai gou	1
+扇形三角洲	shan xing san jiao zhou	1
+扇形沉积	shan xing chen ji	1
+扇浊积岩	shan zhuo ji yan	1
+扇状岩屑锥	shan zhuang yan xie zhui	1
+扇贝糖胺聚糖	shan bei tang an ju tang	1
+扇阶地冲积	shan jie di chong ji	1
+扩张中心	kuo zhang zhong xin	1
+扩张脊	kuo zhang ji	1
+扩张裂谷	kuo zhang lie gu	1
+扩张轴	kuo zhang zhou	1
+扩散型产卵生物	kuo san xing chan luan sheng wu	1
+扫描多频道微波辐射仪	sao miao duo pin dao wei bo fu she yi	1
+扫描辐射计	sao miao fu she ji	1
+扶正分析	fu zheng fen xi	1
+抓斗式挖泥船	zhua dou shi wa ni chuan	1
+投弃式温深仪	tou qi shi wen shen yi	1
+投影照相测量法	tou ying zhao xiang ce liang fa	1
+抗侵蚀性	kang qin shi xing	1
+抗倾稳定性	kang qing wen ding xing	1
+抗冻蛋白基因	kang dong dan bai ji yin	1
+抗冻蛋白基因启动子	kang dong dan bai ji yin qi dong zi	1
+抗压潜水	kang ya qian shui	1
+抗污染剂	kang wu ran ji	1
+抗污染系统	kang wu ran xi tong	1
+抗污染装置	kang wu ran zhuang zhi	1
+抗滑稳定性	kang hua wen ding xing	1
+抗生物附着毒剂	kang sheng wu fu zhuo du ji	1
+抗生物附着涂层	kang sheng wu fu zhuo tu ceng	1
+抗生物附着涂料	kang sheng wu fu zhuo tu liao	1
+抗生物附着系统	kang sheng wu fu zhuo xi tong	1
+抗盐转基因作物	kang yan zhuan ji yin zuo wu	1
+抗絮凝作用	kang xu ning zuo yong	1
+折光计	zhe guang ji	1
+折叠效应	zhe die xiao ying	1
+折射作用	zhe she zuo yong	1
+折射指数	zhe she zhi shu	1
+折射理论	zhe she li lun	1
+护面块体	hu mian kuai ti	1
+抱球虫泥灰岩	bao qiu chong ni hui yan	1
+拉伸盆地	la shen pen di	1
+拉妮娜	la ni na	1
+拉姆萨尔湿地公约	la mu sa er shi di gong yue	1
+拉布拉多海	la bu la duo hai	1
+拉布拉多海流	la bu la duo hai liu	1
+拉张盆地	la zhang pen di	1
+拉斑玄武岩	la ban xuan wu yan	1
+拉科斯特海洋重力仪	la ke si te hai yang zhong li yi	1
+拍岸浪	pai an lang	1
+拒盐盐生植物	ju yan yan sheng zhi wu	1
+拒虫剂	ju chong ji	1
+拖曳式温盐深测量仪	tuo ye shi wen yan shen ce liang yi	1
+拖曳系数	tuo ye xi shu	1
+拖曳船模试验池	tuo ye chuan mo shi yan chi	1
+拖曳阵列声纳	tuo ye zhen lie sheng na	1
+拖航分析	tuo hang fen xi	1
+拖航状态	tuo hang zhuang tai	1
+拜格诺效应	bai ge nuo xiao ying	1
+拟寄生的	ni ji sheng de	1
+拟珊瑚海葵	ni shan hu hai kui	1
+拦沙堤	lan sha di	1
+拦门沙	lan men sha	1
+持续利用	chi xu li yong	1
+指状沙坝	zhi zhuang sha ba	1
+指针层	zhi zhen ceng	1
+挑战者号考察	tiao zhan zhe hao kao cha	1
+挤压盆地	ji ya pen di	1
+挤陷盆地	ji xian pen di	1
+挥发性助溶剂	hui fa xing zhu rong ji	1
+挥发性有机碳	hui fa xing you ji tan	1
+挥发组分	hui fa zu fen	1
+挥发重量分析法	hui fa zhong liang fen xi fa	1
+挪威洋流	nuo wei yang liu	1
+挪威海流	nuo wei hai liu	1
+振动取岩芯器	zhen dong qu yan xin qi	1
+振幅随偏移距变化	zhen fu sui pian yi ju bian hua	1
+捕捞强度	bu lao qiang du	1
+捕捞过度	bu lao guo du	1
+捕鱼许可制度	bu yu xu ke zhi du	1
+排入海水	pai ru hai shui	1
+排出氮气	pai chu dan qi	1
+探鱼仪	tan yu yi	1
+掩护水域	yan hu shui yu	1
+描述性化学海洋学	miao shu xing hua xue hai yang xue	1
+提纯作用	ti chun zuo yong	1
+搭接结点	da jie jie dian	1
+摄食食物链	she shi shi wu lian	1
+摩尔消光系数	mo er xiao guang xi shu	1
+摩擦应力	mo ca ying li	1
+摩擦深度	mo ca shen du	1
+撇取式	pie qu shi	1
+撇水鸟	pie shui niao	1
+撇油池	pie you chi	1
+撤销反射	che xiao fan she	1
+操考物质	cao kao wu zhi	1
+支承架构	zhi cheng jia gou	1
+支持根	zhi chi gen	1
+收敛条件	shou lian tiao jian	1
+攻击拟态	gong ji ni tai	1
+放射分析	fang she fen xi	1
+放射化学分析	fang she hua xue fen xi	1
+放射化学污染	fang she hua xue wu ran	1
+放射性勘测	fang she xing kan ce	1
+放射性同位素年代学	fang she xing tong wei su nian dai xue	1
+放射性同位素标志	fang she xing tong wei su biao zhi	1
+放射性同位素污染	fang she xing tong wei su wu ran	1
+放射性同位素海洋学	fang she xing tong wei su hai yang xue	1
+放射性同位素示踪	fang she xing tong wei su shi zong	1
+放射性同位素示踪剂	fang she xing tong wei su shi zong ji	1
+放射性地球化学	fang she xing di qiu hua xue	1
+放射性定年	fang she xing ding nian	1
+放射性定年代	fang she xing ding nian dai	1
+放射性废弃物固化	fang she xing fei qi wu gu hua	1
+放射性废水	fang she xing fei shui	1
+放射性废液	fang she xing fei ye	1
+放射性排弃物	fang she xing pai qi wu	1
+放射性标记杀虫剂	fang she xing biao ji sha chong ji	1
+放射性污染物	fang she xing wu ran wu	1
+放射性碳地层学	fang she xing tan di ceng xue	1
+放射性碳年	fang she xing tan nian	1
+放射性碳年代学	fang she xing tan nian dai xue	1
+放射性碳测年	fang she xing tan ce nian	1
+放射性碳示踪剂	fang she xing tan shi zong ji	1
+放射性示踪剂分析法	fang she xing shi zong ji fen xi fa	1
+放射性落尘	fang she xing luo chen	1
+放射性释出	fang she xing shi chu	1
+放射活化分析	fang she huo hua fen xi	1
+放射活度	fang she huo du	1
+放射活度测定	fang she huo du ce ding	1
+放射活度测量计	fang she huo du ce liang ji	1
+放射活度鉴定	fang she huo du jian ding	1
+放射活性强度	fang she huo xing qiang du	1
+放射热的产生	fang she re de chan sheng	1
+放射系列	fang she xi lie	1
+放射虫气候指数	fang she chong qi hou zhi shu	1
+放流量系数	fang liu liang xi shu	1
+政府间海洋学委员会	zheng fu jian hai yang xue wei yuan hui	1
+救生浮具	jiu sheng fu ju	1
+散发物	san fa wu	1
+散射计	san she ji	1
+数值扩散	shu zhi kuo san	1
+数值稳定度	shu zhi wen ding du	1
+数值耗散	shu zhi hao san	1
+数值频散	shu zhi pin san	1
+数字化海洋数据集	shu zi hua hai yang shu ju ji	1
+数字海洋	shu zi hai yang	1
+数据传输分系统	shu ju chuan shu fen xi tong	1
+整地块	zheng di kuai	1
+整接海岸线	zheng jie hai an xian	1
+敷管船	fu guan chuan	1
+斑块分布	ban kuai fen bu	1
+斜压不稳定	xie ya bu wen ding	1
+斜压模	xie ya mo	1
+斜压模式	xie ya mo shi	1
+斜压波	xie ya bo	1
+斜压海洋	xie ya hai yang	1
+斜压的	xie ya de	1
+斜向俯冲	xie xiang fu chong	1
+斜向海岸	xie xiang hai an	1
+斜坡式防波堤	xie po shi fang bo di	1
+斜坡扇	xie po shan	1
+斜密层	xie mi ceng	1
+断层峡谷	duan ceng xia gu	1
+断续平衡学说	duan xu ping heng xue shuo	1
+断裂作用	duan lie zuo yong	1
+断裂生殖	duan lie sheng zhi	1
+断面观测	duan mian guan ce	1
+斯托克斯波	si tuo ke si bo	1
+斯托克斯漂流	si tuo ke si piao liu	1
+斯托克斯矩阵	si tuo ke si ju zhen	1
+斯瓦罗浮子	si wa luo fu zi	1
+斯维尔德罗普关系	si wei er de luo pu guan xi	1
+斯通利波	si tong li bo	1
+新不列颠海沟	xin bu lie dian hai gou	1
+新赫布里底板块	xin he bu li di ban kuai	1
+新达尔文学说	xin da er wen xue shuo	1
+新骏河毒素	xin jun he du su	1
+方位分辨率	fang wei fen bian lv	1
+方位改正	fang wei gai zheng	1
+方位模糊	fang wei mo hu	1
+方解石溶解指数	fang jie shi rong jie zhi shu	1
+方解石补偿深度	fang jie shi bu chang shen du	1
+方辉无球粒陨石	fang hui wu qiu li yun shi	1
+旁扫声纳	pang sao sheng na	1
+旅游潜水	lv you qian shui	1
+旋回层	xuan hui ceng	1
+旋回层序	xuan hui ceng xu	1
+旋回沉积作用	xuan hui chen ji zuo yong	1
+旋转潮波系统	xuan zhuan chao bo xi tong	1
+旋转磁力仪	xuan zhuan ci li yi	1
+无光层	wu guang ceng	1
+无光海洋环境	wu guang hai yang huan jing	1
+无定向磁力仪	wu ding xiang ci li yi	1
+无害通过	wu hai tong guo	1
+无形文化遗产	wu xing wen hua yi chan	1
+无性单株	wu xing dan zhu	1
+无性繁殖动物	wu xing fan zhi dong wu	1
+无机污染源	wu ji wu ran yuan	1
+无机营养盐	wu ji ying yang yan	1
+无毒赤潮	wu du chi chao	1
+无氧水	wu yang shui	1
+无氧水体	wu yang shui ti	1
+无源遥感器	wu yuan yao gan qi	1
+无线电定位系统	wu xian dian ding wei xi tong	1
+无足迹亚纲	wu zu ji ya gang	1
+无骨材壳体	wu gu cai ke ti	1
+无齿型	wu chi xing	1
+日不等	ri bu deng	1
+日不等现象	ri bu deng xian xiang	1
+日晒法	ri shai fa	1
+日本岛弧	ri ben dao hu	1
+日本海洋科技机构	ri ben hai yang ke ji ji gou	1
+日本海洋资料中心	ri ben hai yang zi liao zhong xin	1
+日本海盆	ri ben hai pen	1
+日本鳗	ri ben man	1
+日本鳗虹彩病毒病	ri ben man hong cai bing du bing	1
+早期指示者	zao qi zhi shi zhe	1
+时域法动力分析	shi yu fa dong li fen xi	1
+时间地层学	shi jian di ceng xue	1
+明暗瓶法	ming an ping fa	1
+易逸性	yi yi xing	1
+星射放射虫类	xing she fang she chong lei	1
+星座型卫星系统	xing zuo xing wei xing xi tong	1
+星芒海绵素	xing mang hai mian su	1
+星虫纲	xing chong gang	1
+昼夜周期	zhou ye zhou qi	1
+昼活动	zhou huo dong	1
+显像密度计	xian xiang mi du ji	1
+显式算法	xian shi suan fa	1
+晚冰期	wan bing qi	1
+普拉特假说	pu la te jia shuo	1
+普拉特均衡假说	pu la te jun heng jia shuo	1
+普莱梯格勒阶	pu lai ti ge le jie	1
+普适恒量	pu shi heng liang	1
+晶体离子半径	jing ti li zi ban jing	1
+晶状的	jing zhuang de	1
+智利型俯冲带	zhi li xing fu chong dai	1
+智利海岭	zhi li hai ling	1
+智利海沟	zhi li hai gou	1
+暖水圈	nuan shui quan	1
+暖水层	nuan shui ceng	1
+暖水舌	nuan shui she	1
+暖温带种	nuan wen dai zhong	1
+曲管迹	qu guan ji	1
+曳鳃动物门	ye sai dong wu men	1
+最低天文潮位	zui di tian wen chao wei	1
+最大含氧层	zui da han yang ceng	1
+最大密度	zui da mi du	1
+最小可存活种群	zui xiao ke cun huo zhong qun	1
+最小含氧层	zui xiao han yang ceng	1
+最小风时	zui xiao feng shi	1
+最深谷底线	zui shen gu di xian	1
+最终需氧量	zui zhong xu yang liang	1
+最适产量	zui shi chan liang	1
+最适寻食理论	zui shi xun shi li lun	1
+最高天文潮位	zui gao tian wen chao wei	1
+最高持续渔获量	zui gao chi xu yu huo liang	1
+月潮间隙	yue chao jian xi	1
+月运周期	yue yun zhou qi	1
+有孔虫岩	you kong chong yan	1
+有孔虫目的	you kong chong mu di	1
+有害化合物	you hai hua he wu	1
+有害的	you hai de	1
+有害藻华	you hai zao hua	1
+有效波波高	you xiao bo bo gao	1
+有效波高遥感	you xiao bo gao yao gan	1
+有效群体大小	you xiao qun ti da xiao	1
+有明显边界水团	you ming xian bian jie shui tuan	1
+有机分析	you ji fen xi	1
+有机化学污染物	you ji hua xue wu ran wu	1
+有机化学营养	you ji hua xue ying yang	1
+有机吸收剂	you ji xi shou ji	1
+有机地球化学	you ji di qiu hua xue	1
+有机循环	you ji xun huan	1
+有机排放水	you ji pai fang shui	1
+有机氯杀虫剂	you ji lv sha chong ji	1
+有机氯污染	you ji lv wu ran	1
+有机汞转换	you ji gong zhuan huan	1
+有机污染指标	you ji wu ran zhi biao	1
+有机污染源	you ji wu ran yuan	1
+有机污染物分析	you ji wu ran wu fen xi	1
+有机污水	you ji wu shui	1
+有机涂层	you ji tu ceng	1
+有机溶质	you ji rong zhi	1
+有机物染污物	you ji wu ran wu wu	1
+有机物残渣	you ji wu can zha	1
+有机物降解	you ji wu jiang jie	1
+有机环境	you ji huan jing	1
+有机电化学	you ji dian hua xue	1
+有机碎屑	you ji sui xie	1
+有机结合态氮	you ji jie he tai dan	1
+有机缓冲溶液	you ji huan chong rong ye	1
+有机胶体	you ji jiao ti	1
+有机膜	you ji mo	1
+有机营养活性	you ji ying yang huo xing	1
+有机营养物	you ji ying yang wu	1
+有机营养的	you ji ying yang de	1
+有机质溶解成分	you ji zhi rong jie cheng fen	1
+有机质谱分析	you ji zhi pu fen xi	1
+有机阻蚀剂	you ji zu shi ji	1
+有机降解	you ji jiang jie	1
+有机颗粒	you ji ke li	1
+有机颗粒物	you ji ke li wu	1
+有毒赤潮	you du chi chao	1
+有氧呼吸作用	you yang hu xi zuo yong	1
+有氧菌	you yang jun	1
+有污染的资源	you wu ran de zi yuan	1
+有源遥感器	you yuan yao gan qi	1
+有滩陡岸	you tan dou an	1
+有营养的	you ying yang de	1
+有限振幅波	you xian zhen fu bo	1
+有骨材壳体	you gu cai ke ti	1
+有齿之掠食者	you chi zhi lve shi zhe	1
+未充分成长风浪	wei chong fen cheng zhang feng lang	1
+未净化污水	wei jing hua wu shui	1
+未固结的	wei gu jie de	1
+未处理废水	wei chu li fei shui	1
+未处理水	wei chu li shui	1
+未处理污水	wei chu li wu shui	1
+未污染	wei wu ran	1
+未污染水	wei wu ran shui	1
+未污染河流	wei wu ran he liu	1
+未补偿盆地	wei bu chang pen di	1
+未饱和卤	wei bao he lu	1
+末次出现基准面	mo ci chu xian ji zhun mian	1
+末现面	mo xian mian	1
+本土种	ben tu zhong	1
+本地烃	ben di ting	1
+本地的害虫	ben di de hai chong	1
+本格拉海流	ben ge la hai liu	1
+机会种	ji hui zhong	1
+机载侧视雷达	ji zai ce shi lei da	1
+机载投弃式温深仪	ji zai tou qi shi wen shen yi	1
+杂种地带	za zhong di dai	1
+杂种群	za zhong qun	1
+权重因子	quan zhong yin zi	1
+束丝藻叶黄素	shu si zao ye huang su	1
+束速度	shu su du	1
+条件密度	tiao jian mi du	1
+条纹鲈	tiao wen lu	1
+条鳍鱼亚纲	tiao qi yu ya gang	1
+来回走时	lai hui zou shi	1
+杯盾珊瑚科	bei dun shan hu ke	1
+杰克逊浊度计	jie ke xun zhuo du ji	1
+板内火山活动	ban nei huo shan huo dong	1
+板块构造理论	ban kuai gou zao li lun	1
+板块边界	ban kuai bian jie	1
+极光带电集流	ji guang dai dian ji liu	1
+极化作用	ji hua zuo yong	1
+极化程度	ji hua cheng du	1
+极地低压	ji di di ya	1
+极地气团	ji di qi tuan	1
+极地科学	ji di ke xue	1
+极性过渡	ji xing guo du	1
+极浅水波	ji qian shui bo	1
+极轨卫星	ji gui wei xing	1
+构造剥蚀作用	gou zao bo shi zuo yong	1
+构造断块	gou zao duan kuai	1
+构造沉降	gou zao chen jiang	1
+构造海岸	gou zao hai an	1
+构造隆升	gou zao long sheng	1
+枕状构造	zhen zhuang gou zao	1
+林德曼定律	lin de man ding lv	1
+柯尔莫哥洛夫假说	ke er mo ge luo fu jia shuo	1
+柯普法则	ke pu fa ze	1
+柳珊瑚酸	liu shan hu suan	1
+标准产地	biao zhun chan di	1
+标准地层	biao zhun di ceng	1
+标准平均大洋水	biao zhun ping jun da yang shui	1
+标准平均海水	biao zhun ping jun hai shui	1
+标准浓度	biao zhun nong du	1
+标准海水	biao zhun hai shui	1
+标准温压	biao zhun wen ya	1
+标准电极电位	biao zhun dian ji dian wei	1
+标准电极电势	biao zhun dian ji dian shi	1
+标记示踪原子	biao ji shi zong yuan zi	1
+标量辐照度	biao liang fu zhao du	1
+栖息地内多样性	qi xi di nei duo yang xing	1
+栖所间多样性	qi suo jian duo yang xing	1
+核反应器	he fan ying qi	1
+核子融合	he zi rong he	1
+核心法	he xin fa	1
+桡足幼体	rao zu you ti	1
+桩套筒	zhuang tao tong	1
+桩贯入深度	zhuang guan ru shen du	1
+梯度分析	ti du fen xi	1
+棒状颗粒	bang zhuang ke li	1
+棕榈醇	zong lv chun	1
+棘冠海星	ji guan hai xing	1
+棱柱管面包虫	leng zhu guan mian bao chong	1
+植物营养物	zhi wu ying yang wu	1
+椭圆余弦波	tuo yuan yu xian bo	1
+椭球状岩浆	tuo qiu zhuang yan jiang	1
+椭球面大地测量学	tuo qiu mian da di ce liang xue	1
+楔块装置	xie kuai zhuang zhi	1
+楔形半盘藻	xie xing ban pan zao	1
+模块支承桁架	mo kuai zhi cheng heng jia	1
+模拟潜水	mo ni qian shui	1
+模版股	mo ban gu	1
+横向海岸	heng xiang hai an	1
+横贯南极山脉	heng guan nan ji shan mai	1
+樱虾类	ying xia lei	1
+樽海绵亚目	zun hai mian ya mu	1
+橄榄中长玄武岩	gan lan zhong chang xuan wu yan	1
+橄榄拉斑玄武岩	gan lan la ban xuan wu yan	1
+橇装块	qiao zhuang kuai	1
+次成体	ci cheng ti	1
+次板块	ci ban kuai	1
+次标准海水	ci biao zhun hai shui	1
+次深海相	ci shen hai xiang	1
+次生灭绝	ci sheng mie jue	1
+次级污染物	ci ji wu ran wu	1
+次级生产力	ci ji sheng chan li	1
+次级生产量	ci ji sheng chan liang	1
+次网格尺度	ci wang ge chi du	1
+次胶体悬浮物	ci jiao ti xuan fu wu	1
+次胶体物质	ci jiao ti wu zhi	1
+次要元素	ci yao yuan su	1
+次要无机成分	ci yao wu ji cheng fen	1
+次要组分	ci yao zu fen	1
+欧亚海盆	ou ya hai pen	1
+欧洲太空署	ou zhou tai kong shu	1
+欧洲遥感卫星	ou zhou yao gan wei xing	1
+欲求行为	yu qiu xing wei	1
+歇脚地假说	xie jiao di jia shuo	1
+正压不稳定	zheng ya bu wen ding	1
+正压模	zheng ya mo	1
+正压模式	zheng ya mo shi	1
+正压波	zheng ya bo	1
+正压海洋	zheng ya hai yang	1
+正压的	zheng ya de	1
+正反射	zheng fan she	1
+正吸附	zheng xi fu	1
+正常折射	zheng chang zhe she	1
+正河口	zheng he kou	1
+正浮力	zheng fu li	1
+正电位	zheng dian wei	1
+正电势	zheng dian shi	1
+正规化雷达截面积	zheng gui hua lei da jie mian ji	1
+歧化选择	qi hua xuan ze	1
+歪形亚纲	wai xing ya gang	1
+残余地槽	can yu di cao	1
+残余层理	can yu ceng li	1
+残余岛弧	can yu dao hu	1
+残余氯腐蚀	can yu lv fu shi	1
+残余量	can yu liang	1
+残毒含量	can du han liang	1
+残毒累积	can du lei ji	1
+残留层理	can liu ceng li	1
+残留弧	can liu hu	1
+残留沉积物	can liu chen ji wu	1
+残留洋盆	can liu yang pen	1
+残留磁性	can liu ci xing	1
+残磁稳定性	can ci wen ding xing	1
+母体效应	mu ti xiao ying	1
+比吸收系数	bi xi shou xi shu	1
+比容偏差	bi rong pian cha	1
+比电离	bi dian li	1
+比目鱼类	bi mu yu lei	1
+比碱度	bi jian du	1
+毛生产量	mao sheng chan liang	1
+毫伦琴	hao lun qin	1
+气举法	qi ju fa	1
+气体容量测定仪	qi ti rong liang ce ding yi	1
+气体溶解定律	qi ti rong jie ding lv	1
+气候分析	qi hou fen xi	1
+气候反馈	qi hou fan kui	1
+气候因子	qi hou yin zi	1
+气候模拟	qi hou mo ni	1
+气候评价	qi hou ping jia	1
+气态膜法	qi tai mo fa	1
+气枪气泡脉冲	qi qiang qi pao mai chong	1
+气枪阵列	qi qiang zhen lie	1
+气象潮	qi xiang chao	1
+氟硅铌钠矿	fu gui ni na kuang	1
+氟量计	fu liang ji	1
+氢化作用	qing hua zuo yong	1
+氢离子活度	qing li zi huo du	1
+氢离子浓度记录仪	qing li zi nong du ji lu yi	1
+氢离子计	qing li zi ji	1
+氦氧潜水	hai yang qian shui	1
+氧分布	yang fen bu	1
+氧化侵蚀	yang hua qin shi	1
+氧化倾向	yang hua qing xiang	1
+氧化实验	yang hua shi yan	1
+氧化能力	yang hua neng li	1
+氧化还原作用	yang hua huan yuan zuo yong	1
+氧化还原指示剂	yang hua huan yuan zhi shi ji	1
+氧化还原滴定	yang hua huan yuan di ding	1
+氧化还原滴定剂	yang hua huan yuan di ding ji	1
+氧化还原电位不连续层	yang hua huan yuan dian wei bu lian xu ceng	1
+氧化还原电对	yang hua huan yuan dian dui	1
+氧化还原缓冲液	yang hua huan yuan huan chong ye	1
+氧同位素古温度	yang tong wei su gu wen du	1
+氧同位素地层学	yang tong wei su di ceng xue	1
+氧同位素比值	yang tong wei su bi zhi	1
+氧同位素阶段	yang tong wei su jie duan	1
+氧最大层	yang zui da ceng	1
+氧最小层	yang zui xiao ceng	1
+氨基酸地质温度计	an ji suan di zhi wen du ji	1
+氨基酸旋光法定年	an ji suan xuan guang fa ding nian	1
+氨基酸法	an ji suan fa	1
+氨基酸消旋法测年	an ji suan xiao xuan fa ce nian	1
+氮同化作用	dan tong hua zuo yong	1
+氮铬矿	dan ge kuang	1
+氮麻醉	dan ma zui	1
+氯容因子	lv rong yin zi	1
+氯离子浓度异常	lv li zi nong du yi chang	1
+水下医学	shui xia yi xue	1
+水下听觉	shui xia ting jue	1
+水下声学定位	shui xia sheng xue ding wei	1
+水下声学通信	shui xia sheng xue tong xin	1
+水下定位系统	shui xia ding wei xi tong	1
+水下工作时间	shui xia gong zuo shi jian	1
+水下沙丘	shui xia sha qiu	1
+水下热泉	shui xia re quan	1
+水下照相机	shui xia zhao xiang ji	1
+水下电视机	shui xia dian shi ji	1
+水下礁丘	shui xia jiao qiu	1
+水下设备	shui xia she bei	1
+水下通信	shui xia tong xin	1
+水中光的漫射	shui zhong guang de man she	1
+水中受波器	shui zhong shou bo qi	1
+水中对比度	shui zhong dui bi du	1
+水中拖曳感受器	shui zhong tuo ye gan shou qi	1
+水交换	shui jiao huan	1
+水再循环	shui zai xun huan	1
+水再生	shui zai sheng	1
+水再用	shui zai yong	1
+水净化工程	shui jing hua gong cheng	1
+水分子凝结作用	shui fen zi ning jie zuo yong	1
+水力提升采矿系统	shui li ti sheng cai kuang xi tong	1
+水化程度	shui hua cheng du	1
+水合淡化法	shui he dan hua fa	1
+水合物冷冻淡化法	shui he wu leng dong dan hua fa	1
+水合物法	shui he wu fa	1
+水合离子半径	shui he li zi ban jing	1
+水合系数	shui he xi shu	1
+水回收	shui hui shou	1
+水回收设备	shui hui shou she bei	1
+水域保护	shui yu bao hu	1
+水域生态系统	shui yu sheng tai xi tong	1
+水层鱼类	shui ceng yu lei	1
+水平位移补偿器	shui ping wei yi bu chang qi	1
+水平探鱼仪	shui ping tan yu yi	1
+水平涡流扩散	shui ping wo liu kuo san	1
+水库污染	shui ku wu ran	1
+水底植物	shui di zhi wu	1
+水成物质	shui cheng wu zhi	1
+水成相	shui cheng xiang	1
+水成组分	shui cheng zu fen	1
+水承载物质	shui cheng zai wu zhi	1
+水文化学	shui wen hua xue	1
+水文地球化学	shui wen di qiu hua xue	1
+水文地球化学循环	shui wen di qiu hua xue xun huan	1
+水文测量	shui wen ce liang	1
+水枪波源	shui qiang bo yuan	1
+水样储存	shui yang chu cun	1
+水样稳定	shui yang wen ding	1
+水母型	shui mu xing	1
+水母毒素	shui mu du su	1
+水气界面	shui qi jie mian	1
+水污染源	shui wu ran yuan	1
+水沟道	shui gou dao	1
+水深剖面	shui shen pou mian	1
+水深测量器	shui shen ce liang qi	1
+水溶性催化剂	shui rong xing cui hua ji	1
+水溶性分子	shui rong xing fen zi	1
+水溶性盐类	shui rong xing yan lei	1
+水漂生物	shui piao sheng wu	1
+水热活动	shui re huo dong	1
+水状的	shui zhuang de	1
+水生作用	shui sheng zuo yong	1
+水生大型植物	shui sheng da xing zhi wu	1
+水生微型植物	shui sheng wei xing zhi wu	1
+水生环境污染	shui sheng huan jing wu ran	1
+水生生物指数	shui sheng sheng wu zhi shu	1
+水生生物群落	shui sheng sheng wu qun luo	1
+水生盐生植物	shui sheng yan sheng zhi wu	1
+水生附着生物	shui sheng fu zhuo sheng wu	1
+水盐碱化	shui yan jian hua	1
+水监测网	shui jian ce wang	1
+水离解	shui li jie	1
+水色测定	shui se ce ding	1
+水色计	shui se ji	1
+水色遥感	shui se yao gan	1
+水蒸汽压强	shui zheng qi ya qiang	1
+水蒸汽含量	shui zheng qi han liang	1
+水蒸汽密度	shui zheng qi mi du	1
+水藻幼虫期	shui zao you chong qi	1
+水表下漂浮生物	shui biao xia piao fu sheng wu	1
+水质准则	shui zhi zhun ze	1
+水质准则规范	shui zhi zhun ze gui fan	1
+水质卫生控制	shui zhi wei sheng kong zhi	1
+水质指数	shui zhi zhi shu	1
+水质指示剂	shui zhi zhi shi ji	1
+水质控制	shui zhi kong zhi	1
+水质控制系统	shui zhi kong zhi xi tong	1
+水质改善条例	shui zhi gai shan tiao li	1
+水质数学模型	shui zhi shu xue mo xing	1
+水质条例	shui zhi tiao li	1
+水质检查	shui zhi jian cha	1
+水质模型	shui zhi mo xing	1
+水质模拟研究	shui zhi mo ni yan jiu	1
+水质污染指数	shui zhi wu ran zhi shu	1
+水质污染控制	shui zhi wu ran kong zhi	1
+水质污染控制法令	shui zhi wu ran kong zhi fa ling	1
+水质污染源	shui zhi wu ran yuan	1
+水质污染物	shui zhi wu ran wu	1
+水质污染监测仪	shui zhi wu ran jian ce yi	1
+水质污染研究实验室	shui zhi wu ran yan jiu shi yan shi	1
+水质污染管制法规	shui zhi wu ran guan zhi fa gui	1
+水质测量仪	shui zhi ce liang yi	1
+水质监测船	shui zhi jian ce chuan	1
+水质结构	shui zhi jie gou	1
+水质自动监测器	shui zhi zi dong jian ce qi	1
+水质自动监测系统	shui zhi zi dong jian ce xi tong	1
+水质规划	shui zhi gui hua	1
+水质计	shui zhi ji	1
+水质试验	shui zhi shi yan	1
+水质预测	shui zhi yu ce	1
+水资源计划	shui zi yuan ji hua	1
+水软化	shui ruan hua	1
+水软化工厂	shui ruan hua gong chang	1
+水软化装置	shui ruan hua zhuang zhi	1
+水边低沙丘	shui bian di sha qiu	1
+水道测量	shui dao ce liang	1
+水道测量学	shui dao ce liang xue	1
+水量收支	shui liang shou zhi	1
+水面涉猎	shui mian she lie	1
+水面跑道	shui mian pao dao	1
+水面高度	shui mian gao du	1
+水预处理	shui yu chu li	1
+永久性浮游生物	yong jiu xing fu you sheng wu	1
+永久恒定温跃层	yong jiu heng ding wen yue ceng	1
+永久温跃层	yong jiu wen yue ceng	1
+求偶场	qiu ou chang	1
+汇水盆地	hui shui pen di	1
+汇源关系	hui yuan guan xi	1
+汇种群	hui zhong qun	1
+汇聚型板块边界	hui ju xing ban kuai bian jie	1
+汇聚板块	hui ju ban kuai	1
+汇聚流	hui ju liu	1
+汇聚边界	hui ju bian jie	1
+汇聚边缘	hui ju bian yuan	1
+汉京虫	han jing chong	1
+污损生物	wu sun sheng wu	1
+污损生物群落	wu sun sheng wu qun luo	1
+污损膜	wu sun mo	1
+污染产生源	wu ran chan sheng yuan	1
+污染公害	wu ran gong hai	1
+污染分布	wu ran fen bu	1
+污染受害者	wu ran shou hai zhe	1
+污染工程技术	wu ran gong cheng ji shu	1
+污染带	wu ran dai	1
+污染应负的责任	wu ran ying fu de ze ren	1
+污染强度	wu ran qiang du	1
+污染循环	wu ran xun huan	1
+污染报警系统	wu ran bao jing xi tong	1
+污染损害赔偿责任	wu ran sun hai pei chang ze ren	1
+污染控制仪器	wu ran kong zhi yi qi	1
+污染控制功能	wu ran kong zhi gong neng	1
+污染控制设施	wu ran kong zhi she shi	1
+污染效应	wu ran xiao ying	1
+污染机制	wu ran ji zhi	1
+污染条件	wu ran tiao jian	1
+污染标准	wu ran biao zhun	1
+污染毒性	wu ran du xing	1
+污染水域	wu ran shui yu	1
+污染沉积物	wu ran chen ji wu	1
+污染测量	wu ran ce liang	1
+污染海水腐蚀	wu ran hai shui fu shi	1
+污染消除	wu ran xiao chu	1
+污染演化	wu ran yan hua	1
+污染物交互作用	wu ran wu jiao hu zuo yong	1
+污染物传播途径	wu ran wu chuan bo tu jing	1
+污染物分类	wu ran wu fen lei	1
+污染物动力学	wu ran wu dong li xue	1
+污染物弃置	wu ran wu qi zhi	1
+污染物影响	wu ran wu ying xiang	1
+污染物总量控制	wu ran wu zong liang kong zhi	1
+污染物指数	wu ran wu zhi shu	1
+污染物排出	wu ran wu pai chu	1
+污染物清除	wu ran wu qing chu	1
+污染物目标	wu ran wu mu biao	1
+污染物衰减	wu ran wu shuai jian	1
+污染物负荷	wu ran wu fu he	1
+污染物转化	wu ran wu zhuan hua	1
+污染物鉴定	wu ran wu jian ding	1
+污染特性	wu ran te xing	1
+污染生物指标	wu ran sheng wu zhi biao	1
+污染的全球影响	wu ran de quan qiu ying xiang	1
+污染的后果	wu ran de hou guo	1
+污染的水藻	wu ran de shui zao	1
+污染的水道	wu ran de shui dao	1
+污染的河口	wu ran de he kou	1
+污染的河流	wu ran de he liu	1
+污染监测网	wu ran jian ce wang	1
+污染监视	wu ran jian shi	1
+污染研究	wu ran yan jiu	1
+污染税	wu ran shui	1
+污染能力	wu ran neng li	1
+污染评价	wu ran ping jia	1
+污染评估	wu ran ping gu	1
+污染调查	wu ran diao cha	1
+污染负荷量	wu ran fu he liang	1
+污染轻度	wu ran qing du	1
+污染防治条例	wu ran fang zhi tiao li	1
+污染预测	wu ran yu ce	1
+污水产生气体	wu shui chan sheng qi ti	1
+污水再生法	wu shui zai sheng fa	1
+污水净化设备	wu shui jing hua she bei	1
+污水分析	wu shui fen xi	1
+污水初步处理	wu shui chu bu chu li	1
+污水处理构筑物	wu shui chu li gou zhu wu	1
+污水排水系统	wu shui pai shui xi tong	1
+污水排水设备	wu shui pai shui she bei	1
+污水最终沉降槽	wu shui zui zhong chen jiang cao	1
+污水最终沉降池	wu shui zui zhong chen jiang chi	1
+污水条例	wu shui tiao li	1
+污水氧化	wu shui yang hua	1
+污水氯化作用	wu shui lv hua zuo yong	1
+污水污泥气体	wu shui wu ni qi ti	1
+污水流出口	wu shui liu chu kou	1
+污水海洋处置技术	wu shui hai yang chu zhi ji shu	1
+污水消化	wu shui xiao hua	1
+污水特性	wu shui te xing	1
+污水的卫生化学分析	wu shui de wei sheng hua xue fen xi	1
+污水负荷量	wu shui fu he liang	1
+污水过滤器	wu shui guo lv qi	1
+污水颗粒	wu shui ke li	1
+污泥利用	wu ni li yong	1
+污泥处理过程	wu ni chu li guo cheng	1
+污泥氧化	wu ni yang hua	1
+污泥腐殖质	wu ni fu zhi zhi	1
+污着生物	wu zhuo sheng wu	1
+污秽空气	wu hui kong qi	1
+汤加海沟	tang jia hai gou	1
+沃顿海盆	wo dun hai pen	1
+沉水盐生植被	chen shui yan sheng zhi bei	1
+沉没海滩	chen mo hai tan	1
+沉淀速度	chen dian su du	1
+沉溺岸	chen ni an	1
+沉积停顿	chen ji ting dun	1
+沉积动力学	chen ji dong li xue	1
+沉积层序	chen ji ceng xu	1
+沉积扇顶端	chen ji shan ding duan	1
+沉积楔	chen ji xie	1
+沉积模式	chen ji mo shi	1
+沉积物中烃含量	chen ji wu zhong ting han liang	1
+沉积物捕获器	chen ji wu bu huo qi	1
+沉积生物	chen ji sheng wu	1
+沉积通量	chen ji tong liang	1
+沉积重力流	chen ji zhong li liu	1
+沉船勘测	chen chuan kan ce	1
+沉降物	chen jiang wu	1
+沉降盆地	chen jiang pen di	1
+沉降速率	chen jiang su lv	1
+沙内生物	sha nei sheng wu	1
+沙嘴滩	sha zui tan	1
+沙坝海岸	sha ba hai an	1
+沙岛群	sha dao qun	1
+沙洲链	sha zhou lian	1
+沙群海葵毒素	sha qun hai kui du su	1
+沙脑鱼	sha nao yu	1
+沙莰基隆起	sha kan ji long qi	1
+沙面生物	sha mian sheng wu	1
+沟鞭藻纲	gou bian zao gang	1
+沥青球	li qing qiu	1
+河口上升流	he kou shang sheng liu	1
+河口余流	he kou yu liu	1
+河口动力学	he kou dong li xue	1
+河口化学	he kou hua xue	1
+河口化学物质保守行为	he kou hua xue wu zhi bao shou xing wei	1
+河口学	he kou xue	1
+河口射流理论	he kou she liu li lun	1
+河口最大浊度带	he kou zui da zhuo du dai	1
+河口最大浑浊带	he kou zui da hun zhuo dai	1
+河口沉积	he kou chen ji	1
+河口沉积动力学	he kou chen ji dong li xue	1
+河口沙坝	he kou sha ba	1
+河口沙波	he kou sha bo	1
+河口治理	he kou zhi li	1
+河口泥沙运动	he kou ni sha yun dong	1
+河口淤泥堆积	he kou yu ni dui ji	1
+河口湾沉积	he kou wan chen ji	1
+河口湾相	he kou wan xiang	1
+河口环境	he kou huan jing	1
+河口环流	he kou huan liu	1
+河口生物地球化学	he kou sheng wu di qiu hua xue	1
+河口生物学	he kou sheng wu xue	1
+河口界面	he kou jie mian	1
+河口相	he kou xiang	1
+河口羽状锋	he kou yu zhuang feng	1
+河口通量	he kou tong liang	1
+河口锋	he kou feng	1
+河控三角洲	he kong san jiao zhou	1
+河流搬运物质	he liu ban yun wu zhi	1
+河流流量	he liu liu liang	1
+河流物质	he liu wu zhi	1
+河流运输	he liu yun shu	1
+河海洄游	he hai hui you	1
+油乳胶浆	you ru jiao jiang	1
+油吸收剂	you xi shou ji	1
+油气工厂废水	you qi gong chang fei shui	1
+油水界面	you shui jie mian	1
+油渗漏	you shen lou	1
+油膜扩散	you mo kuo san	1
+油膜探测	you mo tan ce	1
+沼泽草地	zhao ze cao di	1
+沿岸动物	yan an dong wu	1
+沿岸带水色扫描仪	yan an dai shui se sao miao yi	1
+沿岸底栖生物	yan an di qi sheng wu	1
+沿岸水	yan an shui	1
+沿岸水域污染	yan an shui yu wu ran	1
+沿岸沼泽	yan an zhao ze	1
+沿岸泥沙流	yan an ni sha liu	1
+沿岸资源	yan an zi yuan	1
+沿岸输送	yan an shu song	1
+沿岸运输	yan an yun shu	1
+沿海港口业	yan hai gang kou ye	1
+沿海运输业	yan hai yun shu ye	1
+沿轨扫描	yan gui sao miao	1
+沿轨扫描仪	yan gui sao miao yi	1
+泄水口	xie shui kou	1
+法拉荣板块	fa la rong ban kuai	1
+法美联合大洋水下调查	fa mei lian he da yang shui xia diao cha	1
+泛蛋白	fan dan bai	1
+波位相	bo wei xiang	1
+波剖面	bo pou mian	1
+波动方程式	bo dong fang cheng shi	1
+波吸收	bo xi shou	1
+波周期	bo zhou qi	1
+波多黎各海沟	bo duo li ge hai gou	1
+波峰线	bo feng xian	1
+波干涉	bo gan she	1
+波成台地	bo cheng tai di	1
+波成构造	bo cheng gou zao	1
+波扰动	bo rao dong	1
+波控三角洲	bo kong san jiao zhou	1
+波样式	bo yang shi	1
+波模式	bo mo shi	1
+波浪作用	bo lang zuo yong	1
+波浪冲刷	bo lang chong shua	1
+波浪力线性化	bo lang li xian xing hua	1
+波浪后报	bo lang hou bao	1
+波浪均夷作用	bo lang jun yi zuo yong	1
+波浪基面	bo lang ji mian	1
+波浪水池	bo lang shui chi	1
+波浪爬高	bo lang pa gao	1
+波浪玫瑰图	bo lang mei gui tu	1
+波浪能转换	bo lang neng zhuan huan	1
+波状层理	bo zhuang ceng li	1
+波相速度	bo xiang su du	1
+波纹熔岩	bo wen rong yan	1
+波致流	bo zhi liu	1
+波蚀基底堤	bo shi ji di di	1
+波蚀阶地	bo shi jie di	1
+波谱学	bo pu xue	1
+波长分光仪	bo chang fen guang yi	1
+波频散	bo pin san	1
+泥丘海岸	ni qiu hai an	1
+泥内生物	ni nei sheng wu	1
+泥屑岩	ni xie yan	1
+泥沙流	ni sha liu	1
+泥沼地	ni zhao di	1
+泥浆块	ni jiang kuai	1
+泥滩生物群落	ni tan sheng wu qun luo	1
+泥滩群落	ni tan qun luo	1
+泥面生物	ni mian sheng wu	1
+泻湖沉积	xie hu chen ji	1
+洄游路线	hui you lu xian	1
+洋中脊玄武岩	yang zhong ji xuan wu yan	1
+洋中脊跨学科全球实验	yang zhong ji kua xue ke quan qiu shi yan	1
+洋中裂谷	yang zhong lie gu	1
+洋内弧	yang nei hu	1
+洋岛岩浆共生组合	yang dao yan jiang gong sheng zu he	1
+洋岛拉斑玄武岩	yang dao la ban xuan wu yan	1
+洋底沉积	yang di chen ji	1
+洋底热泉	yang di re quan	1
+洋底破裂带	yang di po lie dai	1
+洋脊拉斑玄武岩	yang ji la ban xuan wu yan	1
+洋脊推动模型	yang ji tui dong mo xing	1
+洋脊硅质玄武岩	yang ji gui zhi xuan wu yan	1
+洋脊轴	yang ji zhou	1
+活动扩散系数	huo dong kuo san xi shu	1
+活动板块	huo dong ban kuai	1
+活动板块边缘	huo dong ban kuai bian yuan	1
+活动黏滞系数	huo dong nian zhi xi shu	1
+活化热	huo hua re	1
+活塞取芯器	huo sai qu xin qi	1
+活度系数	huo du xi shu	1
+活性汞	huo xing gong	1
+活性污水	huo xing wu shui	1
+活性硅酸盐	huo xing gui suan yan	1
+派热克斯玻璃	pai re ke si bo li	1
+流体波	liu ti bo	1
+流体透过性	liu ti tou guo xing	1
+流体速度	liu ti su du	1
+流体静压力	liu ti jing ya li	1
+流体静应力	liu ti jing ying li	1
+流入物	liu ru wu	1
+流出速度	liu chu su du	1
+流线谱	liu xian pu	1
+流行性产卵	liu xing xing chan luan	1
+流速切变锋	liu su qie bian feng	1
+浅层海底剖面探测	qian ceng hai di pou mian tan ce	1
+浅层热液矿床	qian ceng re ye kuang chuang	1
+浅水底栖生物	qian shui di qi sheng wu	1
+浅海分潮	qian hai fen chao	1
+浅海动物	qian hai dong wu	1
+浅海台地	qian hai tai di	1
+浅海声传播	qian hai sheng chuan bo	1
+浅海声道	qian hai sheng dao	1
+浅海带	qian hai dai	1
+浅海底栖生物	qian hai di qi sheng wu	1
+浅海沉积	qian hai chen ji	1
+浅海生物群落	qian hai sheng wu qun luo	1
+浅滩堡礁	qian tan bao jiao	1
+浅滩环礁	qian tan huan jiao	1
+浊度测定法	zhuo du ce ding fa	1
+浊度表	zhuo du biao	1
+浊积岩层序	zhuo ji yan ceng xu	1
+浊积扇	zhuo ji shan	1
+浊积物	zhuo ji wu	1
+测波仪	ce bo yi	1
+测波浮标	ce bo fu biao	1
+测海学的	ce hai xue de	1
+测深基准面	ce shen ji zhun mian	1
+测温链	ce wen lian	1
+浑浊沉积物	hun zhuo chen ji wu	1
+浓缩因子	nong suo yin zi	1
+浓缩富集因子	nong suo fu ji yin zi	1
+浪成三角洲	lang cheng san jiao zhou	1
+浪成平直海岸	lang cheng ping zhi hai an	1
+浪蚀三角洲	lang shi san jiao zhou	1
+浪蚀台	lang shi tai	1
+浪蚀台地	lang shi tai di	1
+浪蚀基岩面	lang shi ji yan mian	1
+浪蚀崖	lang shi ya	1
+浪蚀海岸	lang shi hai an	1
+浪蚀海岸线	lang shi hai an xian	1
+浪蚀阶地	lang shi jie di	1
+浪蚀面	lang shi mian	1
+浮力效应	fu li xiao ying	1
+浮力沉垫	fu li chen dian	1
+浮动式人工岛	fu dong shi ren gong dao	1
+浮式天然气液化装置	fu shi tian ran qi ye hua zhuang zhi	1
+浮式生产储油装置	fu shi sheng chan chu you zhuang zhi	1
+浮式生产平台	fu shi sheng chan ping tai	1
+浮式码头	fu shi ma tou	1
+浮式结构	fu shi jie gou	1
+浮式软管	fu shi ruan guan	1
+浮式钻井平台	fu shi zuan jing ping tai	1
+浮式防波堤	fu shi fang bo di	1
+浮浪幼体	fu lang you ti	1
+浮游动物食者	fu you dong wu shi zhe	1
+浮游带	fu you dai	1
+浮游幼体	fu you you ti	1
+浮游性底栖生物	fu you xing di qi sheng wu	1
+浮游性表下漂浮生物	fu you xing biao xia piao fu sheng wu	1
+浮游有孔虫	fu you you kong chong	1
+浮游植物水华	fu you zhi wu shui hua	1
+浮游植物藻华	fu you zhi wu zao hua	1
+浮游生物学	fu you sheng wu xue	1
+浮游生物当量	fu you sheng wu dang liang	1
+浮游生物指示器	fu you sheng wu zhi shi qi	1
+浮游生物泵	fu you sheng wu beng	1
+浮游生物消长	fu you sheng wu xiao zhang	1
+浮游生物网	fu you sheng wu wang	1
+浮游生物记录器	fu you sheng wu ji lu qi	1
+浮游生物雪花	fu you sheng wu xue hua	1
+浮游生物食性	fu you sheng wu shi xing	1
+浮游类病毒	fu you lei bing du	1
+浮鱼礁	fu yu jiao	1
+海上作业点天气预报	hai shang zuo ye dian tian qi yu bao	1
+海上吸扬式采矿船	hai shang xi yang shi cai kuang chuan	1
+海上安装	hai shang an zhuang	1
+海上工厂	hai shang gong chang	1
+海上战场	hai shang zhan chang	1
+海上拖运	hai shang tuo yun	1
+海上摆仪	hai shang bai yi	1
+海上桥梁	hai shang qiao liang	1
+海上油气勘探	hai shang you qi kan tan	1
+海上油气开发井	hai shang you qi kai fa jing	1
+海上油气水处理系统	hai shang you qi shui chu li xi tong	1
+海上油气水处理设备	hai shang you qi shui chu li she bei	1
+海上油气水平井	hai shang you qi shui ping jing	1
+海上油气田	hai shang you qi tian	1
+海上油气田开发	hai shang you qi tian kai fa	1
+海上油气田开发区块	hai shang you qi tian kai fa qu kuai	1
+海上油气田开发方案	hai shang you qi tian kai fa fang an	1
+海上油气田早期评价	hai shang you qi tian zao qi ping jia	1
+海上油气田群联合开发	hai shang you qi tian qun lian he kai fa	1
+海上油气藏	hai shang you qi cang	1
+海上油田生产设施	hai shang you tian sheng chan she shi	1
+海上港口	hai shang gang kou	1
+海上漏油	hai shang lou you	1
+海上石油泄漏	hai shang shi you xie lou	1
+海上磁力仪	hai shang ci li yi	1
+海上磁力测堪	hai shang ci li ce kan	1
+海上起重	hai shang qi zhong	1
+海上采气	hai shang cai qi	1
+海上采油平台	hai shang cai you ping tai	1
+海上采油技术	hai shang cai you ji shu	1
+海上采油系统	hai shang cai you xi tong	1
+海上钻井设施	hai shang zuan jing she shi	1
+海上预探井	hai shang yu tan jing	1
+海下浊度计	hai xia zhuo du ji	1
+海下的	hai xia de	1
+海中的	hai zhong de	1
+海人草酸	hai ren cao suan	1
+海伦海沟	hai lun hai gou	1
+海侵海岸	hai qin hai an	1
+海兔毒素	hai tu du su	1
+海兔烯	hai tu xi	1
+海兔素	hai tu su	1
+海兔醚	hai tu mi	1
+海军工程技术	hai jun gong cheng ji shu	1
+海军战略学	hai jun zhan lve xue	1
+海军系统工程技术	hai jun xi tong gong cheng ji shu	1
+海冰灾害	hai bing zai hai	1
+海冰遥感	hai bing yao gan	1
+海冰预报	hai bing yu bao	1
+海力特	hai li te	1
+海参毒素	hai shen du su	1
+海啸灾害	hai xiao zai hai	1
+海因里希事件	hai yin li xi shi jian	1
+海图基准面	hai tu ji zhun mian	1
+海图水深基准面	hai tu shui shen ji zhun mian	1
+海域使用管理	hai yu shi yong guan li	1
+海域使用证	hai yu shi yong zheng	1
+海域富营养化控制	hai yu fu ying yang hua kong zhi	1
+海山链	hai shan lian	1
+海岛景观	hai dao jing guan	1
+海岛的	hai dao de	1
+海岛观光旅游	hai dao guan guang lv you	1
+海岸三角洲	hai an san jiao zhou	1
+海岸侵蚀灾害	hai an qin shi zai hai	1
+海岸加积	hai an jia ji	1
+海岸动力学	hai an dong li xue	1
+海岸地貌学	hai an di mao xue	1
+海岸夜雾	hai an ye wu	1
+海岸屏障坝	hai an ping zhang ba	1
+海岸带开发	hai an dai kai fa	1
+海岸带气候	hai an dai qi hou	1
+海岸带污染	hai an dai wu ran	1
+海岸带管理	hai an dai guan li	1
+海岸带管理法	hai an dai guan li fa	1
+海岸带综合开发与利用	hai an dai zong he kai fa yu li yong	1
+海岸带综合管理	hai an dai zong he guan li	1
+海岸带资源	hai an dai zi yuan	1
+海岸景观	hai an jing guan	1
+海岸水利工程损毁	hai an shui li gong cheng sun hui	1
+海岸污染	hai an wu ran	1
+海岸海洋科学	hai an hai yang ke xue	1
+海岸滑坡	hai an hua po	1
+海岸环境	hai an huan jing	1
+海岸监测	hai an jian ce	1
+海岸管理	hai an guan li	1
+海岸管理计划	hai an guan li ji hua	1
+海岸观测站	hai an guan ce zhan	1
+海岸资源	hai an zi yuan	1
+海岸进侵	hai an jin qin	1
+海岸锋	hai an feng	1
+海岸防护工程	hai an fang hu gong cheng	1
+海带氨酸	hai dai an suan	1
+海平面上升灾害	hai ping mian shang sheng zai hai	1
+海平面高度遥感	hai ping mian gao du yao gan	1
+海床地基承载力	hai chuang di ji cheng zai li	1
+海床年龄	hai chuang nian ling	1
+海底丘	hai di qiu	1
+海底侵蚀	hai di qin shi	1
+海底军事基地	hai di jun shi ji di	1
+海底剖面	hai di pou mian	1
+海底剖面探测系统	hai di pou mian tan ce xi tong	1
+海底取岩芯	hai di qu yan xin	1
+海底变质作用	hai di bian zhi zuo yong	1
+海底台地	hai di tai di	1
+海底喷发	hai di pen fa	1
+海底喷气孔	hai di pen qi kong	1
+海底地层剖面仪	hai di di ceng pou mian yi	1
+海底地滑	hai di di hua	1
+海底地震仪	hai di di zhen yi	1
+海底基岩矿开采	hai di ji yan kuang kai cai	1
+海底声反射	hai di sheng fan she	1
+海底声散射	hai di sheng san she	1
+海底声纳探测系统	hai di sheng na tan ce xi tong	1
+海底复反射	hai di fu fan she	1
+海底山群	hai di shan qun	1
+海底山脊	hai di shan ji	1
+海底岩盐矿	hai di yan yan kuang	1
+海底平整	hai di ping zheng	1
+海底平顶山	hai di ping ding shan	1
+海底急流	hai di ji liu	1
+海底无氧状态	hai di wu yang zhuang tai	1
+海底暗礁	hai di an jiao	1
+海底构造学	hai di gou zao xue	1
+海底沉积物电导率	hai di chen ji wu dian dao lv	1
+海底沉积物电阻率	hai di chen ji wu dian zu lv	1
+海底沉积物磁导率	hai di chen ji wu ci dao lv	1
+海底沙波	hai di sha bo	1
+海底流出	hai di liu chu	1
+海底滑塌	hai di hua ta	1
+海底火山链	hai di huo shan lian	1
+海底烟囱群	hai di yan cong qun	1
+海底热泉喷孔	hai di re quan pen kong	1
+海底热流	hai di re liu	1
+海底热液生物群落	hai di re ye sheng wu qun luo	1
+海底热液硫化物	hai di re ye liu hua wu	1
+海底热盐水	hai di re yan shui	1
+海底煤田	hai di mei tian	1
+海底煤矿	hai di mei kuang	1
+海底电场	hai di dian chang	1
+海底电场测量	hai di dian chang ce liang	1
+海底白色烟囱	hai di bai se yan cong	1
+海底矿产资源	hai di kuang chan zi yuan	1
+海底硫矿	hai di liu kuang	1
+海底硫酸钡结核	hai di liu suan bei jie he	1
+海底磁场	hai di ci chang	1
+海底磁测	hai di ci ce	1
+海底磨蚀	hai di mo shi	1
+海底磷灰石矿	hai di lin hui shi kuang	1
+海底自然电位	hai di zi ran dian wei	1
+海底观光	hai di guan guang	1
+海底软泥	hai di ruan ni	1
+海底输油气管道	hai di shu you qi guan dao	1
+海底边界层	hai di bian jie ceng	1
+海底通量	hai di tong liang	1
+海底采矿	hai di cai kuang	1
+海底采硫	hai di cai liu	1
+海底重晶石矿	hai di zhong jing shi kuang	1
+海底铁矿	hai di tie kuang	1
+海底锡矿	hai di xi kuang	1
+海底锰结核带	hai di meng jie he dai	1
+海底震波仪	hai di zhen bo yi	1
+海底高原	hai di gao yuan	1
+海斯隆起	hai si long qi	1
+海星皂苷	hai xing zao gan	1
+海樽纲	hai zun gang	1
+海气之间的气体交换	hai qi zhi jian de qi ti jiao huan	1
+海气交换	hai qi jiao huan	1
+海气作用	hai qi zuo yong	1
+海气热交换	hai qi re jiao huan	1
+海气界面	hai qi jie mian	1
+海气相互作用	hai qi xiang hu zuo yong	1
+海气通量	hai qi tong liang	1
+海水中一氧化氮	hai shui zhong yi yang hua dan	1
+海水中保守元素	hai shui zhong bao shou yuan su	1
+海水中元素清除作用	hai shui zhong yuan su qing chu zuo yong	1
+海水中大气痕量气体	hai shui zhong da qi hen liang qi ti	1
+海水中常量元素	hai shui zhong chang liang yuan su	1
+海水中微量元素	hai shui zhong wei liang yuan su	1
+海水中总氮	hai shui zhong zong dan	1
+海水中总磷	hai shui zhong zong lin	1
+海水中悬浮物观测技术	hai shui zhong xuan fu wu guan ce ji shu	1
+海水中无机胶体	hai shui zhong wu ji jiao ti	1
+海水中有机氮	hai shui zhong you ji dan	1
+海水中有机磷	hai shui zhong you ji lin	1
+海水中有机胶体	hai shui zhong you ji jiao ti	1
+海水中氮磷比	hai shui zhong dan lin bi	1
+海水中溶解二氧化碳	hai shui zhong rong jie er yang hua tan	1
+海水中溶解态	hai shui zhong rong jie tai	1
+海水中溶解氮	hai shui zhong rong jie dan	1
+海水中溶解温室气体	hai shui zhong rong jie wen shi qi ti	1
+海水中溶解营养盐	hai shui zhong rong jie ying yang yan	1
+海水中物质形态	hai shui zhong wu zhi xing tai	1
+海水中痕量元素	hai shui zhong hen liang yuan su	1
+海水中的痕量金属	hai shui zhong de hen liang jin shu	1
+海水中硅酸盐	hai shui zhong gui suan yan	1
+海水中硝酸盐	hai shui zhong xiao suan yan	1
+海水中磷酸盐	hai shui zhong lin suan yan	1
+海水中离子对	hai shui zhong li zi dui	1
+海水中纳米粒子	hai shui zhong na mi li zi	1
+海水中络合物	hai shui zhong luo he wu	1
+海水中胶体氮	hai shui zhong jiao ti dan	1
+海水中胶体磷	hai shui zhong jiao ti lin	1
+海水中胶态	hai shui zhong jiao tai	1
+海水中配位化合物	hai shui zhong pei wei hua he wu	1
+海水中颗粒态	hai shui zhong ke li tai	1
+海水中颗粒氮	hai shui zhong ke li dan	1
+海水二氧化碳系统	hai shui er yang hua tan xi tong	1
+海水介质	hai shui jie zhi	1
+海水保守组分	hai shui bao shou zu fen	1
+海水元素	hai shui yuan su	1
+海水养殖业	hai shui yang zhi ye	1
+海水养殖技术	hai shui yang zhi ji shu	1
+海水养殖污染	hai shui yang zhi wu ran	1
+海水冷却塔	hai shui leng que ta	1
+海水冷却系统	hai shui leng que xi tong	1
+海水分析	hai shui fen xi	1
+海水分析化学	hai shui fen xi hua xue	1
+海水化学	hai shui hua xue	1
+海水化学模型	hai shui hua xue mo xing	1
+海水化学腐蚀	hai shui hua xue fu shi	1
+海水化学资源	hai shui hua xue zi yuan	1
+海水压缩性	hai shui ya suo xing	1
+海水压缩率	hai shui ya suo lv	1
+海水发光	hai shui fa guang	1
+海水发光现象	hai shui fa guang xian xiang	1
+海水取用设备	hai shui qu yong she bei	1
+海水域	hai shui yu	1
+海水处理系统	hai shui chu li xi tong	1
+海水密度计	hai shui mi du ji	1
+海水导电率	hai shui dao dian lv	1
+海水年龄	hai shui nian ling	1
+海水异味去除技术	hai shui yi wei qu chu ji shu	1
+海水循环冷却系统	hai shui xun huan leng que xi tong	1
+海水成分	hai shui cheng fen	1
+海水成分恒定性	hai shui cheng fen heng ding xing	1
+海水提取物	hai shui ti qu wu	1
+海水有机物	hai shui you ji wu	1
+海水次要元素	hai shui ci yao yuan su	1
+海水氯化	hai shui lv hua	1
+海水水色	hai shui shui se	1
+海水水质标准	hai shui shui zhi biao zhun	1
+海水水质污染	hai shui shui zhi wu ran	1
+海水污染物本底	hai shui wu ran wu ben di	1
+海水污染物背景	hai shui wu ran wu bei jing	1
+海水活度系数	hai shui huo du xi shu	1
+海水浊度仪	hai shui zhuo du yi	1
+海水淡化业	hai shui dan hua ye	1
+海水淡化器	hai shui dan hua qi	1
+海水温差发电	hai shui wen cha fa dian	1
+海水温度距平预报	hai shui wen du ju ping yu bao	1
+海水温度距平预报图	hai shui wen du ju ping yu bao tu	1
+海水温度预报	hai shui wen du yu bao	1
+海水温度预报图	hai shui wen du yu bao tu	1
+海水溶解氧测定仪	hai shui rong jie yang ce ding yi	1
+海水状态方程	hai shui zhuang tai fang cheng	1
+海水电子活度	hai shui dian zi huo du	1
+海水电导率	hai shui dian dao lv	1
+海水电池	hai shui dian chi	1
+海水电泳	hai shui dian yong	1
+海水电解质	hai shui dian jie zhi	1
+海水电阻率	hai shui dian zu lv	1
+海水痕量物质萃取器	hai shui hen liang wu zhi cui qu qi	1
+海水的熵	hai shui de shang	1
+海水的电导率	hai shui de dian dao lv	1
+海水的荧光	hai shui de ying guang	1
+海水碱度	hai shui jian du	1
+海水碳酸盐体系	hai shui tan suan yan ti xi	1
+海水碳酸盐系统	hai shui tan suan yan xi tong	1
+海水磁导率	hai shui ci dao lv	1
+海水离子缔合模型	hai shui li zi di he mo xing	1
+海水离子迁移率	hai shui li zi qian yi lv	1
+海水类型	hai shui lei xing	1
+海水组分	hai shui zu fen	1
+海水组成	hai shui zu cheng	1
+海水络合容量	hai shui luo he rong liang	1
+海水综合利用	hai shui zong he li yong	1
+海水脱盐	hai shui tuo yan	1
+海水腐殖质	hai shui fu zhi zhi	1
+海水腐蚀习性	hai shui fu shi xi xing	1
+海水腐蚀特性	hai shui fu shi te xing	1
+海水自净	hai shui zi jing	1
+海水自净作用	hai shui zi jing zuo yong	1
+海水荧光计	hai shui ying guang ji	1
+海水营养盐	hai shui ying yang yan	1
+海水蒸馏	hai shui zheng liu	1
+海水资源	hai shui zi yuan	1
+海水资源开发技术	hai shui zi yuan kai fa ji shu	1
+海水过滤	hai shui guo lv	1
+海水逆渗透系统	hai shui ni shen tou xi tong	1
+海水透射率仪	hai shui tou she lv yi	1
+海水透明度	hai shui tou ming du	1
+海水透明度盘	hai shui tou ming du pan	1
+海水透过率	hai shui tou guo lv	1
+海水酸度计	hai shui suan du ji	1
+海水雪花	hai shui xue hua	1
+海水非保守成分	hai shui fei bao shou cheng fen	1
+海汽交互作用	hai qi jiao hu zuo yong	1
+海泛面	hai fan mian	1
+海洋不可再生资源	hai yang bu ke zai sheng zi yuan	1
+海洋中元素逗留时间	hai yang zhong yuan su dou liu shi jian	1
+海洋中层动力实验	hai yang zhong ceng dong li shi yan	1
+海洋中稳定同位素	hai yang zhong wen ding tong wei su	1
+海洋中通量	hai yang zhong tong liang	1
+海洋交通运输业	hai yang jiao tong yun shu ye	1
+海洋产业布局	hai yang chan ye bu ju	1
+海洋产业总产值	hai yang chan ye zong chan zhi	1
+海洋人文地理	hai yang ren wen di li	1
+海洋仿生学	hai yang fang sheng xue	1
+海洋信息产品	hai yang xin xi chan pin	1
+海洋信息产品制作技术	hai yang xin xi chan pin zhi zuo ji shu	1
+海洋信息传输	hai yang xin xi chuan shu	1
+海洋信息共享	hai yang xin xi gong xiang	1
+海洋信息分发系统	hai yang xin xi fen fa xi tong	1
+海洋信息分类代码	hai yang xin xi fen lei dai ma	1
+海洋信息处理	hai yang xin xi chu li	1
+海洋信息处理技术	hai yang xin xi chu li ji shu	1
+海洋信息技术	hai yang xin xi ji shu	1
+海洋信息服务	hai yang xin xi fu wu	1
+海洋信息服务技术	hai yang xin xi fu wu ji shu	1
+海洋倾倒	hai yang qing dao	1
+海洋倾倒技术	hai yang qing dao ji shu	1
+海洋元素地球化学	hai yang yuan su di qiu hua xue	1
+海洋光化学	hai yang guang hua xue	1
+海洋光学浮标	hai yang guang xue fu biao	1
+海洋内波	hai yang nei bo	1
+海洋农场	hai yang nong chang	1
+海洋农药污染	hai yang nong yao wu ran	1
+海洋冷水圈	hai yang leng shui quan	1
+海洋减灾	hai yang jian zai	1
+海洋减灾工程	hai yang jian zai gong cheng	1
+海洋减灾救灾管理	hai yang jian zai jiu zai guan li	1
+海洋分析	hai yang fen xi	1
+海洋分析化学	hai yang fen xi hua xue	1
+海洋制造业	hai yang zhi zao ye	1
+海洋功能区划	hai yang gong neng qu hua	1
+海洋化学品	hai yang hua xue pin	1
+海洋化学污染物	hai yang hua xue wu ran wu	1
+海洋化学特性	hai yang hua xue te xing	1
+海洋化学的化学平衡	hai yang hua xue de hua xue ping heng	1
+海洋化学资源	hai yang hua xue zi yuan	1
+海洋化工业	hai yang hua gong ye	1
+海洋历史地理	hai yang li shi di li	1
+海洋历史文化景观	hai yang li shi wen hua jing guan	1
+海洋可再生资源	hai yang ke zai sheng zi yuan	1
+海洋叶绿素遥感	hai yang ye lv su yao gan	1
+海洋同位素化学	hai yang tong wei su hua xue	1
+海洋噪声	hai yang zao sheng	1
+海洋四足动物	hai yang si zu dong wu	1
+海洋土工试验	hai yang tu gong shi yan	1
+海洋地壳分层	hai yang di qiao fen ceng	1
+海洋地层学	hai yang di ceng xue	1
+海洋地热流调查	hai yang di re liu diao cha	1
+海洋地球化学	hai yang di qiu hua xue	1
+海洋地球化学相指标	hai yang di qiu hua xue xiang zhi biao	1
+海洋地球物理勘探	hai yang di qiu wu li kan tan	1
+海洋地球物理学	hai yang di qiu wu li xue	1
+海洋地球物理调查	hai yang di qiu wu li diao cha	1
+海洋地理信息系统	hai yang di li xin xi xi tong	1
+海洋地磁异常	hai yang di ci yi chang	1
+海洋地磁调查	hai yang di ci diao cha	1
+海洋地貌学	hai yang di mao xue	1
+海洋地质学	hai yang di zhi xue	1
+海洋地震剖面仪	hai yang di zhen pou mian yi	1
+海洋地震学	hai yang di zhen xue	1
+海洋地震漂浮电缆	hai yang di zhen piao fu dian lan	1
+海洋地震调查	hai yang di zhen diao cha	1
+海洋基本环流	hai yang ji ben huan liu	1
+海洋声学	hai yang sheng xue	1
+海洋声层析	hai yang sheng ceng xi	1
+海洋声散射体	hai yang sheng san she ti	1
+海洋大气交换	hai yang da qi jiao huan	1
+海洋大气综合数据库	hai yang da qi zong he shu ju ku	1
+海洋大气综合数据集	hai yang da qi zong he shu ju ji	1
+海洋天气图	hai yang tian qi tu	1
+海洋天然产物	hai yang tian ran chan wu	1
+海洋天然产物化学	hai yang tian ran chan wu hua xue	1
+海洋天然气水合物	hai yang tian ran qi shui he wu	1
+海洋天然烃	hai yang tian ran ting	1
+海洋学标准	hai yang xue biao zhun	1
+海洋学研究	hai yang xue yan jiu	1
+海洋学联合大会	hai yang xue lian he da hui	1
+海洋定位	hai yang ding wei	1
+海洋实时数据	hai yang shi shi shu ju	1
+海洋客观分析技术	hai yang ke guan fen xi ji shu	1
+海洋层化	hai yang ceng hua	1
+海洋工程地质	hai yang gong cheng di zhi	1
+海洋工程建筑业	hai yang gong cheng jian zhu ye	1
+海洋工程水文	hai yang gong cheng shui wen	1
+海洋工程物理模型	hai yang gong cheng wu li mo xing	1
+海洋废弃物处置	hai yang fei qi wu chu zhi	1
+海洋废物处理	hai yang fei wu chu li	1
+海洋开发规划	hai yang kai fa gui hua	1
+海洋开尔文波	hai yang kai er wen bo	1
+海洋微生物学	hai yang wei sheng wu xue	1
+海洋微生物生态学	hai yang wei sheng wu sheng tai xue	1
+海洋微表层	hai yang wei biao ceng	1
+海洋总环流	hai yang zong huan liu	1
+海洋战区	hai yang zhan qu	1
+海洋折射地震调查	hai yang zhe she di zhen diao cha	1
+海洋捕捞业	hai yang bu lao ye	1
+海洋放射性	hai yang fang she xing	1
+海洋放射性污染	hai yang fang she xing wu ran	1
+海洋放射生态学	hai yang fang she sheng tai xue	1
+海洋数字化	hai yang shu zi hua	1
+海洋断面	hai yang duan mian	1
+海洋旅游业	hai yang lv you ye	1
+海洋旅游资源	hai yang lv you zi yuan	1
+海洋无机污染	hai yang wu ji wu ran	1
+海洋无机物环境化学	hai yang wu ji wu huan jing hua xue	1
+海洋有机化学	hai yang you ji hua xue	1
+海洋有机地球化学	hai yang you ji di qiu hua xue	1
+海洋有机污染	hai yang you ji wu ran	1
+海洋有机物	hai yang you ji wu	1
+海洋有机物环境化学	hai yang you ji wu huan jing hua xue	1
+海洋有机碳	hai yang you ji tan	1
+海洋服务业	hai yang fu wu ye	1
+海洋民俗	hai yang min su	1
+海洋气候声学测温计划	hai yang qi hou sheng xue ce wen ji hua	1
+海洋气团	hai yang qi tuan	1
+海洋气溶胶	hai yang qi rong jiao	1
+海洋气象学	hai yang qi xiang xue	1
+海洋氮收支	hai yang dan shou zhi	1
+海洋水下技术	hai yang shui xia ji shu	1
+海洋水产品加工业	hai yang shui chan pin jia gong ye	1
+海洋水温遥感	hai yang shui wen yao gan	1
+海洋水色	hai yang shui se	1
+海洋水色扫描仪	hai yang shui se sao miao yi	1
+海洋水色测量	hai yang shui se ce liang	1
+海洋水质监测仪	hai yang shui zhi jian ce yi	1
+海洋污损预报	hai yang wu sun yu bao	1
+海洋污染化学	hai yang wu ran hua xue	1
+海洋污染史	hai yang wu ran shi	1
+海洋污染控制	hai yang wu ran kong zhi	1
+海洋污染源	hai yang wu ran yuan	1
+海洋污染物	hai yang wu ran wu	1
+海洋污染生态学	hai yang wu ran sheng tai xue	1
+海洋污染生态效应	hai yang wu ran sheng tai xiao ying	1
+海洋污染生物学	hai yang wu ran sheng wu xue	1
+海洋污染生物效应	hai yang wu ran sheng wu xiao ying	1
+海洋污染生物监测	hai yang wu ran sheng wu jian ce	1
+海洋污染监测	hai yang wu ran jian ce	1
+海洋污染监测技术	hai yang wu ran jian ce ji shu	1
+海洋污染科学专家组	hai yang wu ran ke xue zhuan jia zu	1
+海洋污染防治	hai yang wu ran fang zhi	1
+海洋污染防治法	hai yang wu ran fang zhi fa	1
+海洋污染预报	hai yang wu ran yu bao	1
+海洋沉积作用	hai yang chen ji zuo yong	1
+海洋沉积声学	hai yang chen ji sheng xue	1
+海洋沉积学	hai yang chen ji xue	1
+海洋沉积物	hai yang chen ji wu	1
+海洋沉积物地球化学	hai yang chen ji wu di qiu hua xue	1
+海洋油气总资源量	hai yang you qi zong zi yuan liang	1
+海洋法规	hai yang fa gui	1
+海洋波浪遥感	hai yang bo lang yao gan	1
+海洋流速计	hai yang liu su ji	1
+海洋测井	hai yang ce jing	1
+海洋浮游生物量图	hai yang fu you sheng wu liang tu	1
+海洋混响	hai yang hun xiang	1
+海洋渔情预报图	hai yang yu qing yu bao tu	1
+海洋渔钓活动	hai yang yu diao huo dong	1
+海洋温差发电系统	hai yang wen cha fa dian xi tong	1
+海洋温差能	hai yang wen cha neng	1
+海洋湿地	hai yang shi di	1
+海洋灾害基本要素	hai yang zai hai ji ben yao su	1
+海洋烃类氧化菌	hai yang ting lei yang hua jun	1
+海洋热力学	hai yang re li xue	1
+海洋热污染	hai yang re wu ran	1
+海洋热能发电系统	hai yang re neng fa dian xi tong	1
+海洋热能转换	hai yang re neng zhuan huan	1
+海洋物理化学	hai yang wu li hua xue	1
+海洋物理学	hai yang wu li xue	1
+海洋特别保护区	hai yang te bie bao hu qu	1
+海洋环境价值	hai yang huan jing jia zhi	1
+海洋环境保护技术	hai yang huan jing bao hu ji shu	1
+海洋环境分类	hai yang huan jing fen lei	1
+海洋环境化学	hai yang huan jing hua xue	1
+海洋环境品质	hai yang huan jing pin zhi	1
+海洋环境噪声	hai yang huan jing zao sheng	1
+海洋环境地球化学	hai yang huan jing di qiu hua xue	1
+海洋环境容量	hai yang huan jing rong liang	1
+海洋环境影响	hai yang huan jing ying xiang	1
+海洋环境影响报告书	hai yang huan jing ying xiang bao gao shu	1
+海洋环境影响评价	hai yang huan jing ying xiang ping jia	1
+海洋环境影响预测	hai yang huan jing ying xiang yu ce	1
+海洋环境承载能力	hai yang huan jing cheng zai neng li	1
+海洋环境数据讯息目录	hai yang huan jing shu ju xun xi mu lu	1
+海洋环境标准	hai yang huan jing biao zhun	1
+海洋环境沾污	hai yang huan jing zhan wu	1
+海洋环境法	hai yang huan jing fa	1
+海洋环境流体动力学	hai yang huan jing liu ti dong li xue	1
+海洋环境监测技术	hai yang huan jing jian ce ji shu	1
+海洋环境科学	hai yang huan jing ke xue	1
+海洋环境科学委员会	hai yang huan jing ke xue wei yuan hui	1
+海洋环境管理	hai yang huan jing guan li	1
+海洋环境背景值	hai yang huan jing bei jing zhi	1
+海洋环境荷载	hai yang huan jing he zai	1
+海洋环境要素	hai yang huan jing yao su	1
+海洋环境评价	hai yang huan jing ping jia	1
+海洋环境评价制度	hai yang huan jing ping jia zhi du	1
+海洋环境调查	hai yang huan jing diao cha	1
+海洋环境质量	hai yang huan jing zhi liang	1
+海洋环境质量评估	hai yang huan jing zhi liang ping gu	1
+海洋环境预报	hai yang huan jing yu bao	1
+海洋环境预报预测	hai yang huan jing yu bao yu ce	1
+海洋生产力	hai yang sheng chan li	1
+海洋生化工程	hai yang sheng hua gong cheng	1
+海洋生化资源	hai yang sheng hua zi yuan	1
+海洋生态学	hai yang sheng tai xue	1
+海洋生态景观	hai yang sheng tai jing guan	1
+海洋生态灾害	hai yang sheng tai zai hai	1
+海洋生态监测	hai yang sheng tai jian ce	1
+海洋生态系统动力学	hai yang sheng tai xi tong dong li xue	1
+海洋生态系统生态学	hai yang sheng tai xi tong sheng tai xue	1
+海洋生物光学	hai yang sheng wu guang xue	1
+海洋生物制药业	hai yang sheng wu zhi yao ye	1
+海洋生物噪声	hai yang sheng wu zao sheng	1
+海洋生物地球化学	hai yang sheng wu di qiu hua xue	1
+海洋生物基因工程	hai yang sheng wu ji yin gong cheng	1
+海洋生物声学	hai yang sheng wu sheng xue	1
+海洋生物工程	hai yang sheng wu gong cheng	1
+海洋生物技术	hai yang sheng wu ji shu	1
+海洋生物普查计划	hai yang sheng wu pu cha ji hua	1
+海洋生物材料	hai yang sheng wu cai liao	1
+海洋生物毒性试验	hai yang sheng wu du xing shi yan	1
+海洋生物毒素	hai yang sheng wu du su	1
+海洋生物污损	hai yang sheng wu wu sun	1
+海洋生物污染	hai yang sheng wu wu ran	1
+海洋生物活性物质	hai yang sheng wu huo xing wu zhi	1
+海洋生物资源养护	hai yang sheng wu zi yuan yang hu	1
+海洋生物遗传工程	hai yang sheng wu yi chuan gong cheng	1
+海洋电化学	hai yang dian hua xue	1
+海洋电场	hai yang dian chang	1
+海洋界面	hai yang jie mian	1
+海洋界面作用	hai yang jie mian zuo yong	1
+海洋界面化学	hai yang jie mian hua xue	1
+海洋石油污染	hai yang shi you wu ran	1
+海洋石油资源	hai yang shi you zi yuan	1
+海洋石油降解微生物	hai yang shi you jiang jie wei sheng wu	1
+海洋矿产资源开发技术	hai yang kuang chan zi yuan kai fa ji shu	1
+海洋碳酸盐系统	hai yang tan suan yan xi tong	1
+海洋磁场	hai yang ci chang	1
+海洋示踪物	hai yang shi zong wu	1
+海洋稳态	hai yang wen tai	1
+海洋空间利用	hai yang kong jian li yong	1
+海洋空间数据	hai yang kong jian shu ju	1
+海洋空间数据交换标准	hai yang kong jian shu ju jiao huan biao zhun	1
+海洋空间资源	hai yang kong jian zi yuan	1
+海洋第一产业	hai yang di yi chan ye	1
+海洋第三产业	hai yang di san chan ye	1
+海洋第二产业	hai yang di er chan ye	1
+海洋等温线图	hai yang deng wen xian tu	1
+海洋细微架构	hai yang xi wei jia gou	1
+海洋细菌	hai yang xi jun	1
+海洋细菌学	hai yang xi jun xue	1
+海洋经济学	hai yang jing ji xue	1
+海洋结构物	hai yang jie gou wu	1
+海洋罗斯贝波	hai yang luo si bei bo	1
+海洋考古	hai yang kao gu	1
+海洋能农场	hai yang neng nong chang	1
+海洋能利用	hai yang neng li yong	1
+海洋能发电业	hai yang neng fa dian ye	1
+海洋能开发技术	hai yang neng kai fa ji shu	1
+海洋能源利用	hai yang neng yuan li yong	1
+海洋能转换	hai yang neng zhuan huan	1
+海洋脂肪酸	hai yang zhi fang suan	1
+海洋腐殖质	hai yang fu zhi zhi	1
+海洋自然保护区	hai yang zi ran bao hu qu	1
+海洋自然电位法	hai yang zi ran dian wei fa	1
+海洋航空天气预报	hai yang hang kong tian qi yu bao	1
+海洋航空气象学	hai yang hang kong qi xiang xue	1
+海洋航线天气预报	hai yang hang xian tian qi yu bao	1
+海洋藻类化学	hai yang zao lei hua xue	1
+海洋表面微层	hai yang biao mian wei ceng	1
+海洋表面波	hai yang biao mian bo	1
+海洋要素反演	hai yang yao su fan yan	1
+海洋要素垂直分布图	hai yang yao su chui zhi fen bu tu	1
+海洋观测卫星	hai yang guan ce wei xing	1
+海洋观测技术	hai yang guan ce ji shu	1
+海洋调查技术	hai yang diao cha ji shu	1
+海洋负荷潮	hai yang fu he chao	1
+海洋贮藏	hai yang zhu cang	1
+海洋资料文档	hai yang zi liao wen dang	1
+海洋资源保护	hai yang zi yuan bao hu	1
+海洋资源利用	hai yang zi yuan li yong	1
+海洋资源化学	hai yang zi yuan hua xue	1
+海洋资源学	hai yang zi yuan xue	1
+海洋资源工程委员会	hai yang zi yuan gong cheng wei yuan hui	1
+海洋资源开发布局	hai yang zi yuan kai fa bu ju	1
+海洋资源开发成本	hai yang zi yuan kai fa cheng ben	1
+海洋资源开发效益	hai yang zi yuan kai fa xiao yi	1
+海洋资源持续利用	hai yang zi yuan chi xu li yong	1
+海洋资源管理	hai yang zi yuan guan li	1
+海洋资源经济评价	hai yang zi yuan jing ji ping jia	1
+海洋资源经济评价指标	hai yang zi yuan jing ji ping jia zhi biao	1
+海洋资源综合利用	hai yang zi yuan zong he li yong	1
+海洋通量	hai yang tong liang	1
+海洋遥感	hai yang yao gan	1
+海洋遥感观测	hai yang yao gan guan ce	1
+海洋采矿业	hai yang cai kuang ye	1
+海洋重力仪	hai yang zhong li yi	1
+海洋重力测量	hai yang zhong li ce liang	1
+海洋重力调查	hai yang zhong li diao cha	1
+海洋重金属污染	hai yang zhong jin shu wu ran	1
+海洋锋	hai yang feng	1
+海洋防灾	hai yang fang zai	1
+海洋附应	hai yang fu ying	1
+海洋隆起	hai yang long qi	1
+海洋霸权	hai yang ba quan	1
+海洋非实时数据	hai yang fei shi shi shu ju	1
+海洋飞沫	hai yang fei mo	1
+海流发电	hai liu fa dian	1
+海流能	hai liu neng	1
+海流计	hai liu ji	1
+海浪实况图	hai lang shi kuang tu	1
+海浪客观预报	hai lang ke guan yu bao	1
+海浪灾害	hai lang zai hai	1
+海浪的弥散	hai lang de mi san	1
+海浪统计预报	hai lang tong ji yu bao	1
+海浪要素	hai lang yao su	1
+海浪警报	hai lang jing bao	1
+海浪预报	hai lang yu bao	1
+海滨山岳景观	hai bin shan yue jing guan	1
+海滨砂矿勘探	hai bin sha kuang kan tan	1
+海滨采矿技术	hai bin cai kuang ji shu	1
+海滨金属砂矿	hai bin jin shu sha kuang	1
+海滨阶地	hai bin jie di	1
+海滨非金属砂矿	hai bin fei jin shu sha kuang	1
+海滩剖面	hai tan pou mian	1
+海滩嘴	hai tan zui	1
+海滩岩	hai tan yan	1
+海滩旋回	hai tan xuan hui	1
+海滩污染物	hai tan wu ran wu	1
+海滩沙堤	hai tan sha di	1
+海滩线	hai tan xian	1
+海滩障壁	hai tan zhang bi	1
+海牛类	hai niu lei	1
+海狮类	hai shi lei	1
+海百合屑石灰岩	hai bai he xie shi hui yan	1
+海盐粒子	hai yan li zi	1
+海绵丝	hai mian si	1
+海绵核苷	hai mian he gan	1
+海绵毒素	hai mian du su	1
+海绵胸腺嘧啶	hai mian xiong xian mi ding	1
+海胆幼体	hai dan you ti	1
+海草场	hai cao chang	1
+海萝聚糖	hai luo ju tang	1
+海葵毒素	hai kui du su	1
+海葵素	hai kui su	1
+海藻学	hai zao xue	1
+海藻床	hai zao chuang	1
+海藻腐蚀	hai zao fu shi	1
+海蚀面	hai shi mian	1
+海解作用	hai jie zuo yong	1
+海退的	hai tui de	1
+海退砾岩	hai tui li yan	1
+海道测量学	hai dao ce liang xue	1
+海量数据压缩技术	hai liang shu ju ya suo ji shu	1
+海量数据存储技术	hai liang shu ju cun chu ji shu	1
+海防工程	hai fang gong cheng	1
+海面升降	hai mian sheng jiang	1
+海面升降性	hai mian sheng jiang xing	1
+海面反照率	hai mian fan zhao lv	1
+海面变动	hai mian bian dong	1
+海面变化	hai mian bian hua	1
+海面声散射	hai mian sheng san she	1
+海面水温	hai mian shui wen	1
+海面油膜	hai mian you mo	1
+海面环流	hai mian huan liu	1
+海面的	hai mian di	1
+海面磷光	hai mian lin guang	1
+海面粗糙度	hai mian cu cao du	1
+海面粗糙度遥感	hai mian cu cao du yao gan	1
+海面起伏	hai mian qi fu	1
+海面辐射	hai mian fu she	1
+海面风遥感	hai mian feng yao gan	1
+海韭菜	hai jiu cai	1
+海鲇科	hai nian ke	1
+海龟目	hai gui mu	1
+浸染状天然气水合物	jin ran zhuang tian ran qi shui he wu	1
+浸染状硫化物	jin ran zhuang liu hua wu	1
+浸透检验	jin tou jian yan	1
+涂盖层	tu gai ceng	1
+消化道内含物	xiao hua dao nei han wu	1
+消影效应	xiao ying xiao ying	1
+消融仪	xiao rong yi	1
+消融角砾岩	xiao rong jiao li yan	1
+消融锥	xiao rong zhui	1
+涡旋解析模式	wo xuan jie xi mo shi	1
+涡流侵蚀	wo liu qin shi	1
+润滑的	run hua de	1
+液态水簇团模型	ye tai shui cu tuan mo xing	1
+淋巴囊肿病	lin ba nang zhong bing	1
+淡化技术	dan hua ji shu	1
+淡化水	dan hua shui	1
+淡化热函	dan hua re han	1
+淡化膜	dan hua mo	1
+淡化过程	dan hua guo cheng	1
+淡水径流	dan shui jing liu	1
+深地函柱	shen di han zhu	1
+深地幔柱	shen di man zhu	1
+深层带	shen ceng dai	1
+深层流	shen ceng liu	1
+深层浮游生物	shen ceng fu you sheng wu	1
+深度偏移修正	shen du pian yi xiu zheng	1
+深度转换	shen du zhuan huan	1
+深成热液矿床	shen cheng re ye kuang chuang	1
+深拖系统	shen tuo xi tong	1
+深水三角洲	shen shui san jiao zhou	1
+深水导管架	shen shui dao guan jia	1
+深水托体	shen shui tuo ti	1
+深水相	shen shui xiang	1
+深水钻探	shen shui zuan tan	1
+深海动物	shen hai dong wu	1
+深海地转流	shen hai di zhuan liu	1
+深海堆积	shen hai dui ji	1
+深海声传播	shen hai sheng chuan bo	1
+深海声散射层	shen hai sheng san she ceng	1
+深海声道	shen hai sheng dao	1
+深海工程	shen hai gong cheng	1
+深海带	shen hai dai	1
+深海床	shen hai chuang	1
+深海扇	shen hai shan	1
+深海救难载具	shen hai jiu nan zai ju	1
+深海水道	shen hai shui dao	1
+深海沉积物	shen hai chen ji wu	1
+深海测深	shen hai ce shen	1
+深海热泉蠕虫	shen hai re quan ru chong	1
+深海环流	shen hai huan liu	1
+深海球形潜水器	shen hai qiu xing qian shui qi	1
+深海生态学	shen hai sheng tai xue	1
+深海生态系统	shen hai sheng tai xi tong	1
+深海盆地	shen hai pen di	1
+深海盐度计	shen hai yan du ji	1
+深海砂	shen hai sha	1
+深海红土	shen hai hong tu	1
+深海软泥	shen hai ruan ni	1
+深海钻井	shen hai zuan jing	1
+深海钻探	shen hai zuan tan	1
+深海钻探计划	shen hai zuan tan ji hua	1
+深海锥	shen hai zhui	1
+深海静水	shen hai jing shui	1
+深海黏土	shen hai nian tu	1
+深渊动物	shen yuan dong wu	1
+深渊带	shen yuan dai	1
+深渊浮游生物	shen yuan fu you sheng wu	1
+深渊环流	shen yuan huan liu	1
+深长海沟	shen chang hai gou	1
+混交卵	hun jiao luan	1
+混凝土平台	hun ning tu ping tai	1
+混合增密	hun he zeng mi	1
+混合层声道	hun he ceng sheng dao	1
+混合层模式	hun he ceng mo shi	1
+混合式防波堤	hun he shi fang bo di	1
+混合潮	hun he chao	1
+混合营养生物	hun he ying yang sheng wu	1
+混合象素	hun he xiang su	1
+混合雾	hun he wu	1
+混杂堆积	hun za dui ji	1
+混杂岩	hun za yan	1
+混油水	hun you shui	1
+混浊度	hun zhuo du	1
+混浊沉积岩	hun zhuo chen ji yan	1
+淹没岸	yan mo an	1
+渐渗杂交	jian shen za jiao	1
+渔业保护区	yu ye bao hu qu	1
+渔业养护权	yu ye yang hu quan	1
+渔业受灾	yu ye shou zai	1
+渔业生物学	yu ye sheng wu xue	1
+渔况图	yu kuang tu	1
+渗压调度生物	shen ya diao du sheng wu	1
+渗压随变生物	shen ya sui bian sheng wu	1
+渗滤系数	shen lv xi shu	1
+渗透压梯度	shen tou ya ti du	1
+渗透压调节	shen tou ya tiao jie	1
+渗透当量	shen tou dang liang	1
+渗透滤器	shen tou lv qi	1
+渗透理论	shen tou li lun	1
+渗透量	shen tou liang	1
+渤海低压	bo hai di ya	1
+渤海沿岸流	bo hai yan an liu	1
+温带浮游动物	wen dai fu you dong wu	1
+温带种	wen dai zhong	1
+温带风暴潮紧急警报	wen dai feng bao chao jin ji jing bao	1
+温带风暴潮警报	wen dai feng bao chao jing bao	1
+温带风暴潮预报	wen dai feng bao chao yu bao	1
+温度传导率	wen du chuan dao lv	1
+温度垂直断面图	wen du chui zhi duan mian tu	1
+温度垂直梯度	wen du chui zhi ti du	1
+温度校正系数	wen du jiao zheng xi shu	1
+温度滴定法	wen du di ding fa	1
+温度盐度计	wen du yan du ji	1
+温度距平	wen du ju ping	1
+温度链	wen du lian	1
+温排水	wen pai shui	1
+温氯深记录仪	wen lv shen ji lu yi	1
+温水团	wen shui tuan	1
+温水层	wen shui ceng	1
+温深仪	wen shen yi	1
+温深导电记录仪	wen shen dao dian ji lu yi	1
+温盐关系	wen yan guan xi	1
+温盐图	wen yan tu	1
+温盐曲线	wen yan qu xian	1
+温盐深仪	wen yan shen yi	1
+温盐深系统	wen yan shen xi tong	1
+温盐深计	wen yan shen ji	1
+温盐深记录仪	wen yan shen ji lu yi	1
+温盐的	wen yan de	1
+温盐相关系数	wen yan xiang guan xi shu	1
+温跃层强度图	wen yue ceng qiang du tu	1
+温跃层浓度图	wen yue ceng nong du tu	1
+港作船	gang zuo chuan	1
+港区仓库	gang qu cang ku	1
+港区堆场	gang qu dui chang	1
+港口堆场	gang kou dui chang	1
+港口水域	gang kou shui yu	1
+港口淤积	gang kou yu ji	1
+港口腹地	gang kou fu di	1
+港湾海岸	gang wan hai an	1
+游在亚门	you zai ya men	1
+游泳底栖生物	you yong di qi sheng wu	1
+游泳水漂生物	you yong shui piao sheng wu	1
+游离气	you li qi	1
+湍流通量	tuan liu tong liang	1
+湖上的	hu shang de	1
+湖泊污染	hu po wu ran	1
+湖海等深线	hu hai deng shen xian	1
+湿地生态学	shi di sheng tai xue	1
+湿法分析	shi fa fen xi	1
+湿绝热	shi jue re	1
+湿绝热变化	shi jue re bian hua	1
+源种群	yuan zhong qun	1
+溢油化学处理技术	yi you hua xue chu li ji shu	1
+溢油去除器	yi you qu chu qi	1
+溢油探测	yi you tan ce	1
+溢油治理技术	yi you zhi li ji shu	1
+溢油灾害	yi you zai hai	1
+溢油物理处理技术	yi you wu li chu li ji shu	1
+溢油生物处理技术	yi you sheng wu chu li ji shu	1
+溢流管道系统	yi liu guan dao xi tong	1
+溯河鱼类	su he yu lei	1
+溴化作用	xiu hua zuo yong	1
+溶剂化作用	rong ji hua zuo yong	1
+溶剂萃取淡化法	rong ji cui qu dan hua fa	1
+溶氧测定器	rong yang ce ding qi	1
+溶解动力学	rong jie dong li xue	1
+溶解固体总量	rong jie gu ti zong liang	1
+溶解容量	rong jie rong liang	1
+溶解度泵	rong jie du beng	1
+溶解度积	rong jie du ji	1
+溶解态游离氨基酸	rong jie tai you li an ji suan	1
+溶解性固体	rong jie xing gu ti	1
+溶解效应	rong jie xiao ying	1
+溶解无机碳	rong jie wu ji tan	1
+溶解有机化合物	rong jie you ji hua he wu	1
+溶解有机氮	rong jie you ji dan	1
+溶解有机碳	rong jie you ji tan	1
+溶解有机磷	rong jie you ji lin	1
+溶解有机质	rong jie you ji zhi	1
+溶解氧腐蚀	rong jie yang fu shi	1
+溶解氧饱和度	rong jie yang bao he du	1
+溶解氮	rong jie dan	1
+溶解盐类	rong jie yan lei	1
+溶解相	rong jie xiang	1
+溶解营养盐类	rong jie ying yang yan lei	1
+溶解负载量	rong jie fu zai liang	1
+溶解通量	rong jie tong liang	1
+溶跃层	rong yue ceng	1
+溶跃面	rong yue mian	1
+滋养的	zi yang de	1
+滑动断块	hua dong duan kuai	1
+滑塌堆积	hua ta dui ji	1
+滑塌沉积	hua ta chen ji	1
+滑塌沉积物	hua ta chen ji wu	1
+滑行运动	hua xing yun dong	1
+滞水弯	zhi shui wan	1
+滞流盆地	zhi liu pen di	1
+滞海沉积	zhi hai chen ji	1
+滞海盆地	zhi hai pen di	1
+滞留盆地	zhi liu pen di	1
+滞留砾石	zhi liu li shi	1
+满潮阶地	man chao jie di	1
+满潮面	man chao mian	1
+满苔藓虫科	man tai xian chong ke	1
+滤过器	lv guo qi	1
+滨外坝	bin wai ba	1
+滨外水域	bin wai shui yu	1
+滨外沙埂	bin wai sha geng	1
+滨外滩	bin wai tan	1
+滨岸海湾	bin an hai wan	1
+滨海带	bin hai dai	1
+滨海气候	bin hai qi hou	1
+滨海沼泽	bin hai zhao ze	1
+滨海的	bin hai de	1
+滨海矿产资源	bin hai kuang chan zi yuan	1
+滩涂养殖	tan tu yang zhi	1
+滩肩前	tan jian qian	1
+滩肩脊	tan jian ji	1
+滴定标准液	di ding biao zhun ye	1
+滴定碱度	di ding jian du	1
+滴淋过滤法	di lin guo lv fa	1
+漂流杂草	piao liu za cao	1
+漂流浮标	piao liu fu biao	1
+漂流生物	piao liu sheng wu	1
+漏斗海湾	lou dou hai wan	1
+漏斗状海	lou dou zhuang hai	1
+漏水池	lou shui chi	1
+演替颠峰	yan ti dian feng	1
+漫游底栖生物	man you di qi sheng wu	1
+潘多拉幼体	pan duo la you ti	1
+潜势密度	qian shi mi du	1
+潜在来源	qian zai lai yuan	1
+潜在污染	qian zai wu ran	1
+潜在污染物	qian zai wu ran wu	1
+潜水事故	qian shui shi gu	1
+潜水减压	qian shui jian ya	1
+潜水减压停留站	qian shui jian ya ting liu zhan	1
+潜水减压病	qian shui jian ya bing	1
+潜水加减压程序	qian shui jia jian ya cheng xu	1
+潜水医学	qian shui yi xue	1
+潜水医学保障	qian shui yi xue bao zhang	1
+潜水员应急出水	qian shui yuan ying ji chu shui	1
+潜水猎食	qian shui lie shi	1
+潜水生理学	qian shui sheng li xue	1
+潜水疾病	qian shui ji bing	1
+潜水程序	qian shui cheng xu	1
+潜流水道	qian liu shui dao	1
+潜热释放	qian re shi fang	1
+潜随猎物者	qian sui lie wu zhe	1
+潮下的	chao xia de	1
+潮余流	chao yu liu	1
+潮共振	chao gong zhen	1
+潮坪沉积物	chao ping chen ji wu	1
+潮奏点	chao zou dian	1
+潮控三角洲	chao kong san jiao zhou	1
+潮汐基准面	chao xi ji zhun mian	1
+潮汐学	chao xi xue	1
+潮汐带	chao xi dai	1
+潮汐改正	chao xi gai zheng	1
+潮汐效应	chao xi xiao ying	1
+潮汐汊道	chao xi cha dao	1
+潮汐沙波	chao xi sha bo	1
+潮汐沙脊	chao xi sha ji	1
+潮汐调和分析	chao xi tiao he fen xi	1
+潮汐调和常数	chao xi tiao he chang shu	1
+潮汐通道	chao xi tong dao	1
+潮汐非调和常数	chao xi fei tiao he chang shu	1
+潮流发电	chao liu fa dian	1
+潮流挖蚀	chao liu wa shi	1
+潮流椭圆	chao liu tuo yuan	1
+潮流玫瑰图	chao liu mei gui tu	1
+潮混合	chao hun he	1
+潮滩沉积	chao tan chen ji	1
+潮积岩	chao ji yan	1
+潮积物	chao ji wu	1
+潮节点	chao jie dian	1
+潮间带沉积物	chao jian dai chen ji wu	1
+潮间带生态学	chao jian dai sheng tai xue	1
+澳大利亚板块	ao da li ya ban kuai	1
+澳大利亚玻陨石	ao da li ya bo yun shi	1
+激光高度计	ji guang gao du ji	1
+激碎波	ji sui bo	1
+火山喉管	huo shan hou guan	1
+火山喷口	huo shan pen kou	1
+火山喷气	huo shan pen qi	1
+火山地热区	huo shan di re qu	1
+火山地热系统	huo shan di re xi tong	1
+火山泉	huo shan quan	1
+火山灰混合材料	huo shan hui hun he cai liao	1
+火山热泉	huo shan re quan	1
+火山热溶液	huo shan re rong ye	1
+火山通道	huo shan tong dao	1
+火山链	huo shan lian	1
+火焰光度法	huo yan guang du fa	1
+灰度系数	hui du xi shu	1
+灼烧损失	zhuo shao sun shi	1
+点砂坝	dian sha ba	1
+烟囱状石柱	yan cong zhuang shi zhu	1
+热休克	re xiu ke	1
+热储存容量	re chu cun rong liang	1
+热催化作用	re cui hua zuo yong	1
+热卤水区	re lu shui qu	1
+热喷泉	re pen quan	1
+热大气层	re da qi ceng	1
+热导热	re dao re	1
+热带气团	re dai qi tuan	1
+热带气旋警报	re dai qi xuan jing bao	1
+热带水域	re dai shui yu	1
+热带浮游动物	re dai fu you dong wu	1
+热带海洋气团	re dai hai yang qi tuan	1
+热带种	re dai zhong	1
+热带风暴警报	re dai feng bao jing bao	1
+热异常	re yi chang	1
+热成作用	re cheng zuo yong	1
+热成因气	re cheng yin qi	1
+热成因甲烷	re cheng yin jia wan	1
+热成风	re cheng feng	1
+热成风方程	re cheng feng fang cheng	1
+热排水污染	re pai shui wu ran	1
+热收支	re shou zhi	1
+热柱学说	re zhu xue shuo	1
+热比容偏差	re bi rong pian cha	1
+热流异常	re liu yi chang	1
+热流探测器	re liu tan ce qi	1
+热流探针	re liu tan zhen	1
+热流测量	re liu ce liang	1
+热液交代变质	re ye jiao dai bian zhi	1
+热液变质作用	re ye bian zhi zuo yong	1
+热液成矿作用	re ye cheng kuang zuo yong	1
+热液柱	re ye zhu	1
+热液沉积物	re ye chen ji wu	1
+热液流体	re ye liu ti	1
+热液能	re ye neng	1
+热液蚀变	re ye shi bian	1
+热液过程	re ye guo cheng	1
+热点地函柱	re dian di han zhu	1
+热点地幔柱	re dian di man zhu	1
+热点应力	re dian ying li	1
+热电偶腐蚀	re dian ou fu shi	1
+热盐水	re yan shui	1
+热盐环流	re yan huan liu	1
+热磁性	re ci xing	1
+热解成因甲烷	re jie cheng yin jia wan	1
+热量传送	re liang chuan song	1
+热量守恒	re liang shou heng	1
+热量梯度	re liang ti du	1
+焦油球	jiao you qiu	1
+煤灰人工鱼礁	mei hui ren gong yu jiao	1
+熵产生	shang chan sheng	1
+爆炸震源	bao zha zhen yuan	1
+爬升波	pa sheng bo	1
+爱荷华冰期	ai he hua bing qi	1
+片害共生	pian hai gong sheng	1
+牙形目	ya xing mu	1
+牙鲆弹状病毒病	ya ping dan zhuang bing du bing	1
+牙鲆鳃细胞系	ya ping sai xi bao xi	1
+牛胆碱	niu dan jian	1
+牡蛎礁	mu li jiao	1
+物料循环	wu liao xun huan	1
+物理仑琴当量	wu li lun qin dang liang	1
+物理污染	wu li wu ran	1
+物种丰度曲线	wu zhong feng du qu xian	1
+物种冗余	wu zhong rong yu	1
+物种均匀度	wu zhong jun yun du	1
+物种多度曲线	wu zhong duo du qu xian	1
+特定年龄出生率	te ding nian ling chu sheng lv	1
+特定年龄生命表	te ding nian ling sheng ming biao	1
+特定年龄生殖力	te ding nian ling sheng zhi li	1
+特征曲线法	te zheng qu xian fa	1
+特提斯海道	te ti si hai dao	1
+特有分布	te you fen bu	1
+狭深生物	xia shen sheng wu	1
+狭温生物	xia wen sheng wu	1
+玄武岩质玻茎斑岩	xuan wu yan zhi bo jing ban yan	1
+玄武玻基斑状玻璃	xuan wu bo ji ban zhuang bo li	1
+玉符山石	yu fu shan shi	1
+玉黍螺	yu shu luo	1
+环口动物幼生	huan kou dong wu you sheng	1
+环境保护训练班	huan jing bao hu xun lian ban	1
+环境光学	huan jing guang xue	1
+环境公害	huan jing gong hai	1
+环境分析化学	huan jing fen xi hua xue	1
+环境卫星	huan jing wei xing	1
+环境卫生工程	huan jing wei sheng gong cheng	1
+环境变异	huan jing bian yi	1
+环境同化能力	huan jing tong hua neng li	1
+环境商品和服务	huan jing shang pin he fu wu	1
+环境噪声法规	huan jing zao sheng fa gui	1
+环境回顾评价	huan jing hui gu ping jia	1
+环境媒介	huan jing mei jie	1
+环境媒介介质	huan jing mei jie jie zhi	1
+环境小生境	huan jing xiao sheng jing	1
+环境影响评估声明	huan jing ying xiang ping gu sheng ming	1
+环境放射性	huan jing fang she xing	1
+环境放射性监视工作	huan jing fang she xing jian shi gong zuo	1
+环境有机地球化学	huan jing you ji di qiu hua xue	1
+环境模式	huan jing mo shi	1
+环境毒性	huan jing du xing	1
+环境汞污染	huan jing gong wu ran	1
+环境海洋学	huan jing hai yang xue	1
+环境演化	huan jing yan hua	1
+环境灾害监测	huan jing zai hai jian ce	1
+环境特性	huan jing te xing	1
+环境状态参数	huan jing zhuang tai can shu	1
+环境生物影响	huan jing sheng wu ying xiang	1
+环境痕量分析	huan jing hen liang fen xi	1
+环境监测控制中心	huan jing jian ce kong zhi zhong xin	1
+环境监测计划	huan jing jian ce ji hua	1
+环境监视	huan jing jian shi	1
+环境相互关系	huan jing xiang hu guan xi	1
+环境社会经济指标	huan jing she hui jing ji zhi biao	1
+环境统计学	huan jing tong ji xue	1
+环境耐受力	huan jing nai shou li	1
+环境衰退	huan jing shuai tui	1
+环境质量参数	huan jing zhi liang can shu	1
+环境质量指数	huan jing zhi liang zhi shu	1
+环境质量模式	huan jing zhi liang mo shi	1
+环境质量综合指数	huan jing zhi liang zong he zhi shu	1
+环境质量评估	huan jing zhi liang ping gu	1
+环境资料	huan jing zi liao	1
+环境限度	huan jing xian du	1
+环境预测	huan jing yu ce	1
+环境风险评价	huan jing feng xian ping jia	1
+环太平洋岛弧	huan tai ping yang dao hu	1
+环形泥炭沼泽	huan xing ni tan zhao ze	1
+环热带种	huan re dai zhong	1
+环状珊瑚礁	huan zhuang shan hu jiao	1
+环礁岛	huan jiao dao	1
+环礁状构造	huan jiao zhuang gou zao	1
+环礁结构	huan jiao jie gou	1
+现代沉积物	xian dai chen ji wu	1
+现场密度	xian chang mi du	1
+现场比容	xian chang bi rong	1
+现存演替顶级群落	xian cun yan ti ding ji qun luo	1
+玻基玄武岩	bo ji xuan wu yan	1
+珊瑚丘	shan hu qiu	1
+珊瑚单体	shan hu dan ti	1
+珊瑚屑锥	shan hu xie zhui	1
+珊瑚崖锥	shan hu ya zhui	1
+珊瑚洲	shan hu zhou	1
+珊瑚海盆	shan hu hai pen	1
+珊瑚环礁	shan hu huan jiao	1
+珊瑚石灰岩	shan hu shi hui yan	1
+珊瑚礁海岸线	shan hu jiao hai an xian	1
+珊瑚礁滨线	shan hu jiao bin xian	1
+珊瑚礁生物群落	shan hu jiao sheng wu qun luo	1
+珊瑚礁角砾岩	shan hu jiao jiao li yan	1
+珊瑚藻微晶石灰岩	shan hu zao wei jing shi hui yan	1
+珊瑚藻沉积物	shan hu zao chen ji wu	1
+珊瑚藻相	shan hu zao xiang	1
+珊瑚藻类	shan hu zao lei	1
+班达海沟	ban da hai gou	1
+班达海盆	ban da hai pen	1
+球房虫	qiu fang chong	1
+球极平面射影	qiu ji ping mian she ying	1
+球菌藻	qiu jun zao	1
+理化环境	li hua huan jing	1
+理想吸收体	li xiang xi shou ti	1
+琉球岛弧	liu qiu dao hu	1
+琉球海沟	liu qiu hai gou	1
+瑞德菲尔比率	rui de fei er bi lv	1
+瓣鳃动物	ban sai dong wu	1
+瓣鳃类幼体	ban sai lei you ti	1
+瓦维斯海脊	wa wei si hai ji	1
+瓦维斯湾	wa wei si wan	1
+瓶颈效应	ping jing xiao ying	1
+甘油牛磺酸	gan you niu huang suan	1
+甘糖酯	gan tang zhi	1
+甘露糖胶	gan lu tang jiao	1
+生于产物	sheng yu chan wu	1
+生产率金字塔	sheng chan lv jin zi ta	1
+生产量与现存量之比率	sheng chan liang yu xian cun liang zhi bi lv	1
+生化环境	sheng hua huan jing	1
+生境破碎	sheng jing po sui	1
+生态位宽度	sheng tai wei kuan du	1
+生态位重叠	sheng tai wei chong die	1
+生态压力	sheng tai ya li	1
+生态基因学	sheng tai ji yin xue	1
+生态梯度	sheng tai ti du	1
+生态毒理学	sheng tai du li xue	1
+生态等值	sheng tai deng zhi	1
+生态系养殖	sheng tai xi yang zhi	1
+生态能	sheng tai neng	1
+生态评估	sheng tai ping gu	1
+生态障碍	sheng tai zhang ai	1
+生态风险评价	sheng tai feng xian ping jia	1
+生殖个员	sheng zhi ge yuan	1
+生殖对策	sheng zhi dui ce	1
+生殖潜能	sheng zhi qian neng	1
+生殖群	sheng zhi qun	1
+生活动力平台	sheng huo dong li ping tai	1
+生活史策略	sheng huo shi ce lve	1
+生源物质	sheng yuan wu zhi	1
+生热作用	sheng re zuo yong	1
+生热的	sheng re de	1
+生物不可降解物质	sheng wu bu ke jiang jie wu zhi	1
+生物侵蚀	sheng wu qin shi	1
+生物光学区域	sheng wu guang xue qu yu	1
+生物光学算法	sheng wu guang xue suan fa	1
+生物分解作用	sheng wu fen jie zuo yong	1
+生物发光系统	sheng wu fa guang xi tong	1
+生物噪声	sheng wu zao sheng	1
+生物地球化学循环	sheng wu di qiu hua xue xun huan	1
+生物声呐	sheng wu sheng na	1
+生物复杂性	sheng wu fu za xing	1
+生物多样性热点	sheng wu duo yang xing re dian	1
+生物季节	sheng wu ji jie	1
+生物完整性	sheng wu wan zheng xing	1
+生物富集法	sheng wu fu ji fa	1
+生物年代学	sheng wu nian dai xue	1
+生物微亮晶石灰岩	sheng wu wei liang jing shi hui yan	1
+生物必要元素	sheng wu bi yao yuan su	1
+生物扰动作用	sheng wu rao dong zuo yong	1
+生物扰动岩	sheng wu rao dong yan	1
+生物改良	sheng wu gai liang	1
+生物放大	sheng wu fang da	1
+生物敏感性	sheng wu min gan xing	1
+生物整治	sheng wu zheng zhi	1
+生物气溶胶	sheng wu qi rong jiao	1
+生物污垢	sheng wu wu gou	1
+生物污损	sheng wu wu sun	1
+生物污染物	sheng wu wu ran wu	1
+生物泥晶灰岩	sheng wu ni jing hui yan	1
+生物泵	sheng wu beng	1
+生物海洋学	sheng wu hai yang xue	1
+生物淡化法	sheng wu dan hua fa	1
+生物清除	sheng wu qing chu	1
+生物矿化作用	sheng wu kuang hua zuo yong	1
+生物硅	sheng wu gui	1
+生物碎屑灰岩	sheng wu sui xie hui yan	1
+生物类别	sheng wu lei bie	1
+生物絮凝	sheng wu xu ning	1
+生物自净	sheng wu zi jing	1
+生物资源保护权	sheng wu zi yuan bao hu quan	1
+生物输入	sheng wu shu ru	1
+生物过滤法	sheng wu guo lv fa	1
+生物遗迹构造	sheng wu yi ji gou zao	1
+生物限制元素	sheng wu xian zhi yuan su	1
+生物需氧量	sheng wu xu yang liang	1
+生物黏着	sheng wu nian zhuo	1
+生理应激	sheng li ying ji	1
+生痕构造	sheng hen gou zao	1
+生迹化石	sheng ji hua shi	1
+生长效率	sheng zhang xiao lv	1
+用藻类处理废水	yong zao lei chu li fei shui	1
+甲板减压舱	jia ban jian ya cang	1
+甲板装置	jia ban zhuang zhi	1
+甲烷喷口	jia wan pen kou	1
+甲烷碳含量	jia wan tan han liang	1
+甲烷碳当量	jia wan tan dang liang	1
+甲藻纲	jia zao gang	1
+电位式海图记录仪	dian wei shi hai tu ji lu yi	1
+电位表	dian wei biao	1
+电偶腐蚀	dian ou fu shi	1
+电动势序列	dian dong shi xu lie	1
+电势滴定	dian shi di ding	1
+电势表	dian shi biao	1
+电化作用	dian hua zuo yong	1
+电化学保护	dian hua xue bao hu	1
+电子微探针	dian zi wei tan zhen	1
+电子接受体	dian zi jie shou ti	1
+电子束微探针	dian zi shu wei tan zhen	1
+电子液体浓度仪	dian zi ye ti nong du yi	1
+电极式盐度计	dian ji shi yan du ji	1
+电泳现象	dian yong xian xiang	1
+电流测定法	dian liu ce ding fa	1
+电流记录图	dian liu ji lu tu	1
+电测海水温度计	dian ce hai shui wen du ji	1
+电渔法	dian yu fa	1
+电渗析器	dian shen xi qi	1
+电渗析淡化法	dian shen xi dan hua fa	1
+电渗透法	dian shen tou fa	1
+电火花震源	dian huo hua zhen yuan	1
+电磁海流计	dian ci hai liu ji	1
+电离势	dian li shi	1
+电离电位	dian li dian wei	1
+电离电势	dian li dian shi	1
+电荷耦合元件	dian he ou he yuan jian	1
+电解滴定	dian jie di ding	1
+电质体	dian zhi ti	1
+界面交换过程	jie mian jiao huan guo cheng	1
+界面活性	jie mian huo xing	1
+界面现象	jie mian xian xiang	1
+界面聚合作用	jie mian ju he zuo yong	1
+界面通量	jie mian tong liang	1
+留尼汪热点	liu ni wang re dian	1
+疏水性表面	shu shui xing biao mian	1
+疏水水合作用	shu shui shui he zuo yong	1
+疏水物	shu shui wu	1
+疏水键	shu shui jian	1
+疣足幼体	you zu you ti	1
+疹状足篮虫	zhen zhuang zu lan chong	1
+病毒性上皮增生症	bing du xing shang pi zeng sheng zheng	1
+病毒性神经坏死病	bing du xing shen jing huai si bing	1
+病毒性红细胞坏死症	bing du xing hong xi bao huai si zheng	1
+痕量元素类型	hen liang yuan su lei xing	1
+痕量成分	hen liang cheng fen	1
+痕量污染	hen liang wu ran	1
+痕量污染物	hen liang wu ran wu	1
+痕量组分	hen liang zu fen	1
+痕量金属	hen liang jin shu	1
+痕量金属富集	hen liang jin shu fu ji	1
+痕量金属污染	hen liang jin shu wu ran	1
+登船平台	deng chuan ping tai	1
+白化体	bai hua ti	1
+百万分之几	bai wan fen zhi ji	1
+百万分比	bai wan fen bi	1
+百万居里	bai wan ju li	1
+百慕达海隆	bai mu da hai long	1
+皮层厚度	pi ceng hou du	1
+皮微型浮游动物	pi wei xing fu you dong wu	1
+皮微型浮游植物	pi wei xing fu you zhi wu	1
+盆底扇	pen di shan	1
+盐丘海岸	yan qiu hai an	1
+盐入侵	yan ru qin	1
+盐土植物	yan tu zhi wu	1
+盐干扰误差	yan gan rao wu cha	1
+盐平衡	yan ping heng	1
+盐度仪	yan du yi	1
+盐度梯度	yan du ti du	1
+盐度测定	yan du ce ding	1
+盐度遥测	yan du yao ce	1
+盐指法	yan zhi fa	1
+盐收缩	yan shou suo	1
+盐析效应	yan xi xiao ying	1
+盐析洗脱色谱	yan xi xi tuo se pu	1
+盐析色谱法	yan xi se pu fa	1
+盐楔效应	yan xie xiao ying	1
+盐楔河口	yan xie he kou	1
+盐水入侵	yan shui ru qin	1
+盐水入侵界	yan shui ru qin jie	1
+盐水域	yan shui yu	1
+盐水楔	yan shui xie	1
+盐水楔河口	yan shui xie he kou	1
+盐水浮游生物	yan shui fu you sheng wu	1
+盐水淡化	yan shui dan hua	1
+盐水环境	yan shui huan jing	1
+盐水的	yan shui de	1
+盐水腐蚀	yan shui fu shi	1
+盐水转化装置	yan shui zhuan hua zhuang zhi	1
+盐沉积物	yan chen ji wu	1
+盐沼植物	yan zhao zhi wu	1
+盐沼泽	yan zhao ze	1
+盐沼生物	yan zhao sheng wu	1
+盐海水	yan hai shui	1
+盐温深仪	yan wen shen yi	1
+盐生植物引种驯化	yan sheng zhi wu yin zhong xun hua	1
+盐生植物避盐性	yan sheng zhi wu bi yan xing	1
+盐生灌丛	yan sheng guan cong	1
+盐生生物	yan sheng sheng wu	1
+盐跃层	yan yue ceng	1
+盐跃层强度图	yan yue ceng qiang du tu	1
+盐输入	yan shu ru	1
+盐透过率	yan tou guo lv	1
+盐量守恒	yan liang shou heng	1
+盐量平衡	yan liang ping heng	1
+监督分类	jian du fen lei	1
+盒子模式	he zi mo shi	1
+盒式采样器	he shi cai yang qi	1
+盔有孔虫总科	kui you kong chong zong ke	1
+盛行西风带	sheng xing xi feng dai	1
+直接互涉	zhi jie hu she	1
+直接交互作用	zhi jie jiao hu zuo yong	1
+直接冷冻淡化法	zhi jie leng dong dan hua fa	1
+直接接触式脱硫	zhi jie jie chu shi tuo liu	1
+直接氯化作用	zhi jie lv hua zuo yong	1
+直接溴化作用	zhi jie xiu hua zuo yong	1
+直方图均等化扩展	zhi fang tu jun deng hua kuo zhan	1
+直方图拉伸	zhi fang tu la shen	1
+直方图等化	zhi fang tu deng hua	1
+直立式防波堤	zhi li shi fang bo di	1
+直线基线	zhi xian ji xian	1
+相关效应	xiang guan xiao ying	1
+相关散射函数	xiang guan san she han shu	1
+相函数	xiang han shu	1
+相对年龄	xiang dui nian ling	1
+相对年龄测定	xiang dui nian ling ce ding	1
+相对扩散	xiang dui kuo san	1
+相对海平面变化	xiang dui hai ping mian bian hua	1
+相干反射	xiang gan fan she	1
+相干反射系数	xiang gan fan she xi shu	1
+相斥物	xiang chi wu	1
+盾手海参目	dun shou hai shen mu	1
+真光层	zhen guang ceng	1
+真光带	zhen guang dai	1
+真实孔径雷达	zhen shi kong jing lei da	1
+真实气体	zhen shi qi ti	1
+真正寄生生物	zhen zheng ji sheng sheng wu	1
+真游泳生物	zhen you yong sheng wu	1
+真瓣鳃亚纲	zhen ban sai ya gang	1
+真盐生植物	zhen yan sheng zhi wu	1
+真空过滤作用	zhen kong guo lv zuo yong	1
+真菌浮游生物	zhen jun fu you sheng wu	1
+真鲷虹彩病毒病	zhen diao hong cai bing du bing	1
+真鲷鳍细胞系	zhen diao qi xi bao xi	1
+瞬压曲线	shun ya qu xian	1
+瞬时出生率	shun shi chu sheng lv	1
+瞬时增长率	shun shi zeng zhang lv	1
+瞬时成长率	shun shi cheng zhang lv	1
+瞬时生物量	shun shi sheng wu liang	1
+瞬间捕捞死亡系数	shun jian bu lao si wang xi shu	1
+短半衰期核种	duan ban shuai qi he zhong	1
+短寿命核素	duan shou ming he su	1
+短尾类	duan wei lei	1
+短期地壳运动	duan qi di qiao yun dong	1
+短腕幼体	duan wan you ti	1
+短裸甲藻毒素	duan luo jia zao du su	1
+石油化学污染	shi you hua xue wu ran	1
+石油污染控制	shi you wu ran kong zhi	1
+石油污染检测	shi you wu ran jian ce	1
+石油污染残留物	shi you wu ran can liu wu	1
+石油污染观测系统	shi you wu ran guan ce xi tong	1
+石油污染遥感系统	shi you wu ran yao gan xi tong	1
+石油碳氢化合物	shi you tan qing hua he wu	1
+石油衍生烃	shi you yan sheng ting	1
+石盐团块	shi yan tuan kuai	1
+石鲈鳍细胞系	shi lu qi xi bao xi	1
+矶海绵酮	ji hai mian tong	1
+矽藻土	xi zao tu	1
+矿化程度	kuang hua cheng du	1
+矿物能源	kuang wu neng yuan	1
+矿脉支脉	kuang mai zhi mai	1
+砂球粒度	sha qiu li du	1
+砂碎屑岩	sha sui xie yan	1
+砂质岩石	sha zhi yan shi	1
+砂质有孔虫	sha zhi you kong chong	1
+砂质海岸	sha zhi hai an	1
+砂质海滩	sha zhi hai tan	1
+砂质胶结物	sha zhi jiao jie wu	1
+破坏概率	po huai gai lv	1
+破碎波	po sui bo	1
+破碎波带	po sui bo dai	1
+破碎波高	po sui bo gao	1
+砷锰钙矿	shen meng gai kuang	1
+砾石海滩	li shi hai tan	1
+硅甲藻黄素	gui jia zao huang su	1
+硅藻素	gui zao su	1
+硅藻细胞	gui zao xi bao	1
+硅藻细胞膜	gui zao xi bao mo	1
+硅藻黄素	gui zao huang su	1
+硅质海绵	gui zhi hai mian	1
+硅质烟囱	gui zhi yan cong	1
+硅质软泥	gui zhi ruan ni	1
+硅酸的	gui suan de	1
+硅酸盐硅	gui suan yan gui	1
+硅镁土	gui mei tu	1
+硅鞭藻	gui bian zao	1
+硝酸盐再生作用	xiao suan yan zai sheng zuo yong	1
+硫化物堆积体	liu hua wu dui ji ti	1
+硫酸盐还原菌腐蚀	liu suan yan huan yuan jun fu shi	1
+硬水软化剂	ying shui ruan hua ji	1
+硬泥灰岩	ying ni hui yan	1
+硬洗涤剂	ying xi di ji	1
+确定性疲劳分析	que ding xing pi lao fen xi	1
+硼酸盐碱度	peng suan yan jian du	1
+碎屑有机质	sui xie you ji zhi	1
+碎屑流	sui xie liu	1
+碘定量法	dian ding liang fa	1
+碟状幼体	die zhuang you ti	1
+碰撞带	peng zhuang dai	1
+碰撞边缘	peng zhuang bian yuan	1
+碱金属蒸汽磁力仪	jian jin shu zheng qi ci li yi	1
+碳同化作用	tan tong hua zuo yong	1
+碳固存	tan gu cun	1
+碳流量	tan liu liang	1
+碳获得	tan huo de	1
+碳酸喷气孔	tan suan pen qi kong	1
+碳酸岩造体	tan suan yan zao ti	1
+碳酸盐地台	tan suan yan di tai	1
+碳酸盐岩隆	tan suan yan yan long	1
+碳酸盐建隆	tan suan yan jian long	1
+碳酸盐旋回	tan suan yan xuan hui	1
+碳酸盐溶跃面	tan suan yan rong yue mian	1
+碳酸盐系统	tan suan yan xi tong	1
+碳酸盐补偿深度	tan suan yan bu chang shen du	1
+碳酸钙补偿深度	tan suan gai bu chang shen du	1
+磁力宁静	ci li ning jing	1
+磁力探勘	ci li tan kan	1
+磁导性	ci dao xing	1
+磁平静带	ci ping jing dai	1
+磁性地层学	ci xing di ceng xue	1
+磁性基底	ci xing ji di	1
+磁极反转	ci ji fan zhuan	1
+磁蟹幼体	ci xie you ti	1
+磨蚀痕迹	mo shi hen ji	1
+磷光现象	lin guang xian xiang	1
+磷酸盐同化	lin suan yan tong hua	1
+磷酸盐同化作用	lin suan yan tong hua zuo yong	1
+磷酸盐磷	lin suan yan lin	1
+礁后区	jiao hou qu	1
+礁岛岩	jiao dao yan	1
+礁岛砂岩	jiao dao sha yan	1
+礁泻湖	jiao xie hu	1
+示性波高	shi xing bo gao	1
+示踪研究	shi zong yan jiu	1
+神经丘	shen jing qiu	1
+神经性贝毒	shen jing xing bei du	1
+禁渔线	jin yu xian	1
+福克兰洋流	fu ke lan yang liu	1
+离子交换容量	li zi jiao huan rong liang	1
+离子交换淡化法	li zi jiao huan dan hua fa	1
+离子交换渗析	li zi jiao huan shen xi	1
+离子交换能力	li zi jiao huan neng li	1
+离子交换膜淡化法	li zi jiao huan mo dan hua fa	1
+离子交换色层法	li zi jiao huan se ceng fa	1
+离子化作用	li zi hua zuo yong	1
+离子水合作用	li zi shui he zuo yong	1
+离子活度积	li zi huo du ji	1
+离子浓度电池	li zi nong du dian chi	1
+离子淡化	li zi dan hua	1
+离子清除	li zi qing chu	1
+离子聚合作用	li zi ju he zuo yong	1
+离子选择电极	li zi xuan ze dian ji	1
+离子通量	li zi tong liang	1
+离岸工程	li an gong cheng	1
+离岸礁	li an jiao	1
+离岸风	li an feng	1
+离散边界	li san bian jie	1
+离解化学吸附作用	li jie hua xue xi fu zuo yong	1
+种下群	zhong xia qun	1
+种名形容词	zhong ming xing rong ci	1
+种类组成	zhong lei zu cheng	1
+种群动态	zhong qun dong tai	1
+种群指数生长	zhong qun zhi shu sheng zhang	1
+种苗放流	zhong miao fang liu	1
+科克斯板块	ke ke si ban kuai	1
+科氏力效应	ke shi li xiao ying	1
+科迪勒拉型造山带	ke di le la xing zao shan dai	1
+移动式钻井平台	yi dong shi zuan jing ping tai	1
+移动边界	yi dong bian jie	1
+移积物	yi ji wu	1
+移置体	yi zhi ti	1
+移置地体	yi zhi di ti	1
+移置推覆体	yi zhi tui fu ti	1
+稀有种	xi you zhong	1
+稀盐盐生植物	xi yan yan sheng zhi wu	1
+稀释介质	xi shi jie zhi	1
+稀释旋回	xi shi xuan hui	1
+稀释比	xi shi bi	1
+稳定元素	wen ding yuan su	1
+稳定同位素地层学	wen ding tong wei su di ceng xue	1
+稳定周期	wen ding zhou qi	1
+稳定周期且有庇护所	wen ding zhou qi qie you bi hu suo	1
+稳定年龄分布	wen ding nian ling fen bu	1
+稳定性同位素	wen ding xing tong wei su	1
+稳定的种群	wen ding de zhong qun	1
+稳定边缘	wen ding bian yuan	1
+穴居生物	xue ju sheng wu	1
+空中猎捕	kong zhong lie bu	1
+空中电磁测勘	kong zhong dian ci ce kan	1
+空中磁力调查	kong zhong ci li diao cha	1
+空气传播物	kong qi chuan bo wu	1
+空气吹出法	kong qi chui chu fa	1
+空气污染物质	kong qi wu ran wu zhi	1
+空气潜水	kong qi qian shui	1
+空间发布	kong jian fa bu	1
+空间排序	kong jian pai xu	1
+空间资讯	kong jian zi xun	1
+穿刺构造	chuan ci gou zao	1
+穿孔贝类	chuan kong bei lei	1
+突发的性质	tu fa de xing zhi	1
+立管蒸发法	li guan zheng fa fa	1
+竞争互斥理论	jing zheng hu chi li lun	1
+竞争系数	jing zheng xi shu	1
+章鱼毒素	zhang yu du su	1
+笠贝类	li bei lei	1
+第二房室	di er fang shi	1
+等价电位	deng jia dian wei	1
+等化石年代岩石单位	deng hua shi nian dai yan shi dan wei	1
+等压曲线	deng ya qu xian	1
+等压点	deng ya dian	1
+等压的	deng ya de	1
+等厚图	deng hou tu	1
+等变温线	deng bian wen xian	1
+等基线	deng ji xian	1
+等效粒度	deng xiao li du	1
+等效风时	deng xiao feng shi	1
+等日照线	deng ri zhao xian	1
+等比容面	deng bi rong mian	1
+等水深线	deng shui shen xian	1
+等水色带	deng shui se dai	1
+等水色线	deng shui se xian	1
+等深图	deng shen tu	1
+等深流	deng shen liu	1
+等渗压的	deng shen ya de	1
+等渗性	deng shen xing	1
+等温剩余磁化	deng wen sheng yu ci hua	1
+等温层	deng wen ceng	1
+等温的	deng wen de	1
+等潮时线	deng chao shi xian	1
+等热量线	deng re liang xian	1
+等熵分析	deng shang fen xi	1
+等熵面	deng shang mian	1
+等盐线	deng yan xian	1
+等磁偏线	deng ci pian xian	1
+等节海百合目	deng jie hai bai he mu	1
+等角现象	deng jiao xian xiang	1
+等足类	deng zu lei	1
+等重力异常线	deng zhong li yi chang xian	1
+等高值	deng gao zhi	1
+筏式养殖	fa shi yang zhi	1
+简介交互作用	jian jie jiao hu zuo yong	1
+简单结点	jian dan jie dian	1
+管壁古杯纲	guan bi gu bei gang	1
+管水母类	guan shui mu lei	1
+管珊瑚科	guan shan hu ke	1
+管结点	guan jie dian	1
+管齿海胆目	guan chi hai dan mu	1
+箭石目	jian shi mu	1
+箱式取样器	xiang shi qu yang qi	1
+箱式采岩器	xiang shi cai yan qi	1
+米兰科维奇旋回	mi lan ke wei qi xuan hui	1
+米兰科维奇理论	mi lan ke wei qi li lun	1
+类型画分	lei xing hua fen	1
+类型研究	lei xing yan jiu	1
+类病毒浮游生物	lei bing du fu you sheng wu	1
+粒径分析	li jing fen xi	1
+粒间环境	li jian huan jing	1
+粗量利用	cu liang li yong	1
+粘着卵	zhan zhe luan	1
+粪球粒	fen qiu li	1
+精度地带性	jing du di dai xing	1
+系泊设施	ji bo she shi	1
+系统发育学	xi tong fa yu xue	1
+索马里板块	suo ma li ban kuai	1
+索马里海流	suo ma li hai liu	1
+紧急台风警报	jin ji tai feng jing bao	1
+紫外线光谱法	zi wai xian guang pu fa	1
+絮凝化	xu ning hua	1
+絮凝带	xu ning dai	1
+絮凝点	xu ning dian	1
+絮凝状沉淀	xu ning zhuang chen dian	1
+絮凝结构	xu ning jie gou	1
+繁殖亚族群	fan zhi ya zu qun	1
+红外干涉分光计	hong wai gan she fen guang ji	1
+红外线分析	hong wai xian fen xi	1
+红外线发射光谱	hong wai xian fa she guang pu	1
+红外线变像器	hong wai xian bian xiang qi	1
+红外线吸收分析法	hong wai xian xi shou fen xi fa	1
+红外线干涉光谱仪	hong wai xian gan she guang pu yi	1
+红外线探测仪	hong wai xian tan ce yi	1
+红外线辐射温度计	hong wai xian fu she wen du ji	1
+红外线量子放大器	hong wai xian liang zi fang da qi	1
+红外辐射计	hong wai fu she ji	1
+红外遥感器	hong wai yao gan qi	1
+红树林植被	hong shu lin zhi bei	1
+红树林生物群落	hong shu lin sheng wu qun luo	1
+红藻科	hong zao ke	1
+纤毛冠	xian mao guan	1
+纤毛动物门	xian mao dong wu men	1
+纤维用盐生植物	xian wei yong yan sheng zhi wu	1
+级联模式	ji lian mo shi	1
+纬度分布	wei du fen bu	1
+纬度梯度	wei du ti du	1
+纯海洋性洄游	chun hai yang xing hui you	1
+纯镜煤	chun jing mei	1
+纳微型浮游动物	na wei xing fu you dong wu	1
+纳微型浮游植物	na wei xing fu you zhi wu	1
+纳微型浮游生物	na wei xing fu you sheng wu	1
+纳斯卡板块	na si ka ban kuai	1
+纵式海岸	zong shi hai an	1
+纸房状构造	zhi fang zhuang gou zao	1
+组成代谢	zu cheng dai xie	1
+细粒开发	xi li kai fa	1
+细粒物	xi li wu	1
+细粒石灰岩	xi li shi hui yan	1
+细网膜	xi wang mo	1
+细胞自溶	xi bao zi rong	1
+终生在大洋表层生活	zhong sheng zai da yang biao ceng sheng huo	1
+终级生产力	zhong ji sheng chan li	1
+结晶池	jie jing chi	1
+结核状水合物	jie he zhuang shui he wu	1
+绕极深层水	rao ji shen ceng shui	1
+络合作用	luo he zuo yong	1
+络合酮	luo he tong	1
+绝热升温	jue re sheng wen	1
+绝热增温	jue re zeng wen	1
+绝热现象	jue re xian xiang	1
+统体弹性模数	tong ti tan xing mo shu	1
+维也纳标准平均海水	wei ye na biao zhun ping jun hai shui	1
+维德尔海豹	wei de er hai bao	1
+维恩法则	wei en fa ze	1
+维玛断裂带	wei ma duan lie dai	1
+维玛海沟	wei ma hai gou	1
+综合大洋钻探计划	zong he da yang zuan tan ji hua	1
+绿泥石化	lv ni shi hua	1
+缆位信号	lan wei xin hao	1
+缓步纲	huan bu gang	1
+缘膜幼虫	yuan mo you chong	1
+缝隙喷发	feng xi pen fa	1
+缺氧事件	que yang shi jian	1
+缺氧层	que yang ceng	1
+缺氧废水	que yang fei shui	1
+缺氧情况	que yang qing kuang	1
+缺氧条件	que yang tiao jian	1
+缺氧氧化	que yang yang hua	1
+缺氧水	que yang shui	1
+缺氧沉积物	que yang chen ji wu	1
+缺氧海盆	que yang hai pen	1
+缺氧腐蚀	que yang fu shi	1
+缺氧间隙水	que yang jian xi shui	1
+网围养殖	wang wei yang zhi	1
+网格参考系统	wang ge can kao xi tong	1
+网状脉硫化物	wang zhuang mai liu hua wu	1
+网采浮游动物	wang cai fu you dong wu	1
+网采浮游生物	wang cai fu you sheng wu	1
+罗德豪隆起	luo de hao long qi	1
+罗斯贝半径	luo si bei ban jing	1
+罗斯贝波	luo si bei bo	1
+罗蒙诺索夫洋流	luo meng nuo suo fu yang liu	1
+罗蒙诺索夫海岭	luo meng nuo suo fu hai ling	1
+美亚海盆	mei ya hai pen	1
+美制加仑	mei zhi jia lun	1
+美国国家海洋与大气局	mei guo guo jia hai yang yu da qi ju	1
+美国国家海洋数据中心	mei guo guo jia hai yang shu ju zhong xin	1
+美国国家科学技术中心	mei guo guo jia ke xue ji shu zhong xin	1
+美国地球物理协会	mei guo di qiu wu li xie hui	1
+美国地球物理联合会	mei guo di qiu wu li lian he hui	1
+美国地质调查所	mei guo di zhi diao cha suo	1
+美国海军研究总署	mei guo hai jun yan jiu zong shu	1
+美拉尼西亚海盆	mei la ni xi ya hai pen	1
+羟基化作用	qiang ji hua zuo yong	1
+群体大小	qun ti da xiao	1
+群体生物	qun ti sheng wu	1
+群体补充	qun ti bu chong	1
+群岛原则	qun dao yuan ze	1
+群岛基线	qun dao ji xian	1
+群岛水域	qun dao shui yu	1
+群岛海道	qun dao hai dao	1
+群桩效应	qun zhuang xiao ying	1
+群落内多样性	qun luo nei duo yang xing	1
+群落功能	qun luo gong neng	1
+羽状体	yu zhuang ti	1
+羽状烟柱	yu zhuang yan zhu	1
+羽状目	yu zhuang mu	1
+羽状硅藻	yu zhuang gui zao	1
+羽腕幼体	yu wan you ti	1
+老化海水	lao hua hai shui	1
+耳状幼体	er zhuang you ti	1
+联合国卫生组织	lian he guo wei sheng zu zhi	1
+联合国环境研究计划	lian he guo huan jing yan jiu ji hua	1
+聚合型板块边界	ju he xing ban kuai bian jie	1
+聚合板块	ju he ban kuai	1
+聚合边界	ju he bian jie	1
+聚合边缘	ju he bian yuan	1
+聚敛板块	ju lian ban kuai	1
+聚滴现象	ju di xian xiang	1
+肉珊瑚目	rou shan hu mu	1
+肉足纲	rou zu gang	1
+育幼场	yu you chang	1
+胃皮层	wei pi ceng	1
+背反射	bei fan she	1
+胎生的	tai sheng de	1
+胞泳目	bao yong mu	1
+胡安德富卡板块	hu an de fu ka ban kuai	1
+胶体微粒	jiao ti wei li	1
+胶体遮蔽作用	jiao ti zhe bi zuo yong	1
+胶凝作用	jiao ning zuo yong	1
+胶凝态悬浮	jiao ning tai xuan fu	1
+胶凝态有机质	jiao ning tai you ji zhi	1
+胶凝悬体	jiao ning xuan ti	1
+胶囊浮游生物	jiao nang fu you sheng wu	1
+胶溶作用	jiao rong zuo yong	1
+胶结态	jiao jie tai	1
+胶质浮游生物	jiao zhi fu you sheng wu	1
+能量串跌	neng liang chuan die	1
+能量通量	neng liang tong liang	1
+能量金字塔	neng liang jin zi ta	1
+脂状冰	zhi zhuang bing	1
+脉冲高度分析器	mai chong gao du fen xi qi	1
+脱乙酰壳多糖	tuo yi xian ke duo tang	1
+脱乙酰甲壳质	tuo yi xian jia qiao zhi	1
+脱水作用	tuo shui zuo yong	1
+脱水物	tuo shui wu	1
+脱矿质	tuo kuang zhi	1
+脱硝作用	tuo xiao zuo yong	1
+脱附效率	tuo fu xiao lv	1
+腐蚀微生物	fu shi wei sheng wu	1
+腐蚀性海水	fu shi xing hai shui	1
+腕足动物们	wan zu dong wu men	1
+腭口动物门	e kou dong wu men	1
+腰鞭毛藻	yao bian mao zao	1
+腹毛类	fu mao lei	1
+腹泻性贝毒	fu xie xing bei du	1
+腹足类动物	fu zu lei dong wu	1
+腹足类软体动物	fu zu lei ruan ti dong wu	1
+腺介幼体	xian jie you ti	1
+膜海鞘素	mo hai qiao su	1
+膜滤器	mo lv qi	1
+膜生物回应器	mo sheng wu hui ying qi	1
+膨胀计方法	peng zhang ji fang fa	1
+自共变	zi gong bian	1
+自养细菌	zi yang xi jun	1
+自动加药系统	zi dong jia yao xi tong	1
+自动图像传输	zi dong tu xiang chuan shu	1
+自动测波站	zi dong ce bo zhan	1
+自升式钻井船	zi sheng shi zuan jing chuan	1
+自协变量谱	zi xie bian liang pu	1
+自协方差	zi xie fang cha	1
+自协方差谱	zi xie fang cha pu	1
+自发电池	zi fa dian chi	1
+自在基因	zi zai ji yin	1
+自有面方程	zi you mian fang cheng	1
+自治式潜水器	zi zhi shi qian shui qi	1
+自然胶结	zi ran jiao jie	1
+自然资源分布	zi ran zi yuan fen bu	1
+自然通量	zi ran tong liang	1
+自生沉积物	zi sheng chen ji wu	1
+自由基反应	zi you ji fan ying	1
+自由滑动边界条件	zi you hua dong bian jie tiao jian	1
+自给式水下呼吸器	zi ji shi shui xia hu xi qi	1
+自记验潮仪	zi ji yan chao yi	1
+自足式水下呼吸器	zi zu shi shui xia hu xi qi	1
+致密海百合屑灰岩	zhi mi hai bai he xie hui yan	1
+致电离粒子	zhi dian li li zi	1
+致电离辐射	zhi dian li fu she	1
+舌形体	she xing ti	1
+舌形沙坝	she xing sha ba	1
+舌状体	she zhuang ti	1
+舌状分布	she zhuang fen bu	1
+航海年鉴	hang hai nian jian	1
+航道识别	hang dao shi bie	1
+船员体格条件	chuan yuan ti ge tiao jian	1
+船员适应性	chuan yuan shi ying xing	1
+船尾波	chuan wei bo	1
+船尾螺科	chuan wei luo ke	1
+船用分光光度计	chuan yong fen guang guang du ji	1
+船舶居住性	chuan bo ju zhu xing	1
+船舶油污水处理方法	chuan bo you wu shui chu li fang fa	1
+船舶海浪观测	chuan bo hai lang guan ce	1
+船舶观测	chuan bo guan ce	1
+船载磁力测量	chuan zai ci li ce liang	1
+船载重力仪	chuan zai zhong li yi	1
+色素分析	se su fen xi	1
+色素单位	se su dan wei	1
+色素形成作用	se su xing cheng zuo yong	1
+艾里假说	ai li jia shuo	1
+艾里均衡假说	ai li jun heng jia shuo	1
+节颈鱼目	jie jing yu mu	1
+芝加哥箭石标准	zhi jia ge jian shi biao zhun	1
+花古杯纲	hua gu bei gang	1
+花巢珊瑚亚科	hua chao shan hu ya ke	1
+芽孢生殖	ya bao sheng zhi	1
+苏拉威西海盆	su la wei xi hai pen	1
+苏禄海盆	su lu hai pen	1
+苔藓虫幼体	tai xian chong you ti	1
+苔藓虫素	tai xian chong su	1
+草苔虫素	cao tai chong su	1
+草食者	cao shi zhe	1
+荧光密度测定法	ying guang mi du ce ding fa	1
+荧光抗体技术	ying guang kang ti ji shu	1
+荧光指示剂	ying guang zhi shi ji	1
+荧光测定法	ying guang ce ding fa	1
+荧光计	ying guang ji	1
+药用盐生植物	yao yong yan sheng zhi wu	1
+莫桑比克海盆	mo sang bi ke hai pen	1
+莫霍不连续面	mo huo bu lian xu mian	1
+莫霍钻孔	mo huo zuan kong	1
+莱斯利矩阵	lai si li ju zhen	1
+莲叶冰	lian ye bing	1
+菟海葵珊瑚亚纲	tu hai kui shan hu ya gang	1
+菲尼克斯板块	fei ni ke si ban kuai	1
+菲律宾岛弧	fei lv bin dao hu	1
+菲律宾海板块	fei lv bin hai ban kuai	1
+萜烯类	tie xi lei	1
+营养不足的	ying yang bu zu de	1
+营养个体	ying yang ge ti	1
+营养丰富的	ying yang feng fu de	1
+营养佳良	ying yang jia liang	1
+营养收支	ying yang shou zhi	1
+营养物质需求	ying yang wu zhi xu qiu	1
+营养的	ying yang de	1
+营养的补给	ying yang de bu ji	1
+营养盐污染	ying yang yan wu ran	1
+营养盐现场自动分析仪	ying yang yan xian chang zi dong fen xi yi	1
+营养盐需求	ying yang yan xu qiu	1
+营养负荷	ying yang fu he	1
+营养链	ying yang lian	1
+营养需要量	ying yang xu yao liang	1
+葡萄牙战舰	pu tao ya zhan jian	1
+蒸发潜热	zheng fa qian re	1
+蒸发盐	zheng fa yan	1
+蒸气压下降定律	zheng qi ya xia jiang ding lv	1
+蒸汽压缩式蒸馏淡化法	zheng qi ya suo shi zheng liu dan hua fa	1
+蒸汽压缩蒸馏法	zheng qi ya suo zheng liu fa	1
+蓝溪藻黄素乙	lan xi zao huang su yi	1
+蓝藻叶黄素	lan zao ye huang su	1
+蓝藻纲	lan zao gang	1
+蕈状海鞘素	xun zhuang hai qiao su	1
+藻海滩	zao hai tan	1
+藻灰岩	zao hui yan	1
+藻碳酸盐	zao tan suan yan	1
+藻礁沉积	zao jiao chen ji	1
+藻类化学	zao lei hua xue	1
+藻类生物岩礁	zao lei sheng wu yan jiao	1
+藻红蓝蛋白	zao hong lan dan bai	1
+藻结砂坪	zao jie sha ping	1
+藻胆蛋白基因	zao dan dan bai ji yin	1
+藻胆蛋白荧光探针	zao dan dan bai ying guang tan zhen	1
+藻青蛋白	zao qing dan bai	1
+虹鳟鱼生殖腺细胞系	hong zun yu sheng zhi xian xi bao xi	1
+蚀刻者	shi ke zhe	1
+蚤状幼体	zao zhuang you ti	1
+蛇尾幼体	she wei you ti	1
+蛇尾纲	she wei gang	1
+蛇绿岩套	she lv yan tao	1
+蛙跳法	wa tiao fa	1
+蜘蛛亚纲	zhi zhu ya gang	1
+蜘蛛形纲	zhi zhu xing gang	1
+蝌蚪幼体	ke dou you ti	1
+行星波	xing xing bo	1
+衍射系数	yan she xi shu	1
+补偿光强度	bu chang guang qiang du	1
+补偿流	bu chang liu	1
+补偿深度	bu chang shen du	1
+补充群体	bu chong qun ti	1
+补给相	bu ji xiang	1
+表上漂浮生物	biao shang piao fu sheng wu	1
+表下漂浮生物	biao xia piao fu sheng wu	1
+表型图	biao xing tu	1
+表层洋流	biao ceng yang liu	1
+表层采泥器	biao ceng cai ni qi	1
+表生成岩作用	biao sheng cheng yan zuo yong	1
+表观光学特性	biao guan guang xue te xing	1
+表观络合容量	biao guan luo he rong liang	1
+表观耗氧量	biao guan hao yang liang	1
+表观解离常数	biao guan jie li chang shu	1
+表面双性解离	biao mian shuang xing jie li	1
+表面混合层	biao mian hun he ceng	1
+表面电位	biao mian dian wei	1
+表面离子交换	biao mian li zi jiao huan	1
+表面络合物	biao mian luo he wu	1
+表面边界条件	biao mian bian jie tiao jian	1
+衰减比	shuai jian bi	1
+衰变恒量	shuai bian heng liang	1
+袋状滩	dai zhuang tan	1
+被动传感器	bei dong chuan gan qi	1
+被动声纳	bei dong sheng na	1
+被动式遥感器	bei dong shi yao gan qi	1
+被动边缘	bei dong bian yuan	1
+裂变化学	lie bian hua xue	1
+裂变放射化学	lie bian fang she hua xue	1
+裂流水道	lie liu shui dao	1
+裂谷作用	lie gu zuo yong	1
+裂谷带	lie gu dai	1
+裂谷断层	lie gu duan ceng	1
+裂谷构造	lie gu gou zao	1
+裂谷隆起	lie gu long qi	1
+裂陷槽	lie xian cao	1
+裸鳃类	luo sai lei	1
+褐藻丹宁	he zao dan ning	1
+褐藻鞣质	he zao rou zhi	1
+褐黏土	he nian tu	1
+襟细胞	jin xi bao	1
+西加毒素	xi jia du su	1
+西北太平洋海盆	xi bei tai ping yang hai pen	1
+西向强化	xi xiang qiang hua	1
+西方强化	xi fang qiang hua	1
+西格陵兰海流	xi ge ling lan hai liu	1
+西欧海盆	xi ou hai pen	1
+西菲律宾海盆	xi fei lv bin hai pen	1
+西边界流	xi bian jie liu	1
+规则波	gui ze bo	1
+规定溶液	gui ding rong ye	1
+觅食构造	mi shi gou zao	1
+角苔类	jiao tai lei	1
+解吸附作用	jie xi fu zuo yong	1
+解析模式	jie xi mo shi	1
+解离程度	jie li cheng du	1
+触手冠	chu shou guan	1
+触角电位图	chu jiao dian wei tu	1
+计算的不稳定	ji suan de bu wen ding	1
+计算稳定度	ji suan wen ding du	1
+记忆丧失性贝毒	ji yi sang shi xing bei du	1
+诊断模式	zhen duan mo shi	1
+试剂空白	shi ji kong bai	1
+误差矩阵	wu cha ju zhen	1
+诱导反应	you dao fan ying	1
+诱导反渗透	you dao fan shen tou	1
+豹鳎毒素	bao ta du su	1
+贝介类	bei jie lei	1
+贝壳堤	bei ke di	1
+贝壳石灰岩	bei ke shi hui yan	1
+贝尼奥夫带	bei ni ao fu dai	1
+贝类传染病毒	bei lei chuan ran bing du	1
+贝类学	bei lei xue	1
+负催化剂	fu cui hua ji	1
+负性河口	fu xing he kou	1
+负性海岸线	fu xing hai an xian	1
+负浮力	fu fu li	1
+负电势	fu dian shi	1
+责任制渔业准则	ze ren zhi yu ye zhun ze	1
+质子重力梯度仪	zhi zi zhong li ti du yi	1
+质量收支	zhi liang shou zhi	1
+贫氧水	pin yang shui	1
+贫种属型海洋	pin zhong shu xing hai yang	1
+贫营养	pin ying yang	1
+贫营养水	pin ying yang shui	1
+贯入作用	guan ru zuo yong	1
+贸易东风	mao yi dong feng	1
+资源增殖	zi yuan zeng zhi	1
+赋予权力	fu yu quan li	1
+赤平投影	chi ping tou ying	1
+赤平网格图	chi ping wang ge tu	1
+赤潮毒素检测	chi chao du su jian ce	1
+赤潮治理	chi chao zhi li	1
+赤潮灾害	chi chao zai hai	1
+赤潮监测	chi chao jian ce	1
+赤潮遥感	chi chao yao gan	1
+赤道东风带	chi dao dong feng dai	1
+赤道暖流	chi dao nuan liu	1
+赤道气团	chi dao qi tuan	1
+赤道波导	chi dao bo dao	1
+赤道流	chi dao liu	1
+赤道潜流	chi dao qian liu	1
+赤道西风带	chi dao xi feng dai	1
+赫斯海隆	he si hai long	1
+起泡分离法	qi pao fen li fa	1
+起源中心	qi yuan zhong xin	1
+超出误差	chao chu wu cha	1
+超声回波图	chao sheng hui bo tu	1
+超微化石	chao wei hua shi	1
+超微化石软泥	chao wei hua shi ruan ni	1
+超微古生物学	chao wei gu sheng wu xue	1
+超微浮游生物	chao wei fu you sheng wu	1
+超深海带	chao shen hai dai	1
+超深深度	chao shen shen du	1
+超深渊动物	chao shen yuan dong wu	1
+超深渊带	chao shen yuan dai	1
+超深渊水层	chao shen yuan shui ceng	1
+超滤膜萌发法	chao lv mo meng fa fa	1
+超级地幔柱	chao ji di man zhu	1
+超绝热的	chao jue re de	1
+超雄鱼	chao xiong yu	1
+趋异进化	qu yi jin hua	1
+趋流性	qu liu xing	1
+趋温性	qu wen xing	1
+趋触性	qu chu xing	1
+足介目恩托莫介超科	zu jie mu en tuo mo jie chao ke	1
+足迹化石学	zu ji hua shi xue	1
+距离隔离模型	ju li ge li mo xing	1
+跨轨扫描仪	kua gui sao miao yi	1
+路径函数	lu jing han shu	1
+路由调查	lu you diao cha	1
+转化因子	zhuan hua yin zi	1
+转化系数	zhuan hua xi shu	1
+转基因鱼	zhuan ji yin yu	1
+转换挤压作用	zhuan huan ji ya zuo yong	1
+转换板块边缘	zhuan huan ban kuai bian yuan	1
+转换波	zhuan huan bo	1
+转换边界	zhuan huan bian jie	1
+转移常数	zhuan yi chang shu	1
+轮虫动物	lun chong dong wu	1
+轮虫动物们	lun chong dong wu men	1
+软体动物学	ruan ti dong wu xue	1
+软体动物门	ruan ti dong wu men	1
+软泥质	ruan ni zhi	1
+软洗涤剂	ruan xi di ji	1
+软海绵素	ruan hai mian su	1
+轴孔珊瑚	zhou kong shan hu	1
+轴对称海上重力仪	zhou dui chen hai shang zhong li yi	1
+轴对称海洋重力仪	zhou dui chen hai yang zhong li yi	1
+轻度污染区	qing du wu ran qu	1
+轻潜水	qing qian shui	1
+辐亮度	fu liang du	1
+辐射传感器	fu she chuan gan qi	1
+辐射传递	fu she chuan di	1
+辐射元件	fu she yuan jian	1
+辐射分辨率	fu she fen bian lv	1
+辐射差额	fu she cha e	1
+辐射常数	fu she chang shu	1
+辐射微尘	fu she wei chen	1
+辐射感应器	fu she gan ying qi	1
+辐射收支	fu she shou zhi	1
+辐射本底	fu she ben di	1
+辐射泡沫珊瑚科	fu she pao mo shan hu ke	1
+辐射监测系统	fu she jian ce xi tong	1
+辐射背景	fu she bei jing	1
+辐射能通量	fu she neng tong liang	1
+辐射边界条件	fu she bian jie tiao jian	1
+辐照反射率	fu zhao fan she lv	1
+输出生产	shu chu sheng chan	1
+输出通量	shu chu tong liang	1
+辛普森指数	xin pu sen zhi shu	1
+边界开尔文波	bian jie kai er wen bo	1
+边缘地台	bian yuan di tai	1
+边缘增积	bian yuan zeng ji	1
+边缘强化	bian yuan qiang hua	1
+边缘断陷槽	bian yuan duan xian cao	1
+边缘注水	bian yuan zhu shui	1
+边缘海盆地	bian yuan hai pen di	1
+过渡型地壳	guo du xing di qiao	1
+过渡性示踪剂	guo du xing shi zong ji	1
+过饱和安全系数	guo bao he an quan xi shu	1
+过饱和空气	guo bao he kong qi	1
+迎亲交配	ying qin jiao pei	1
+迎风法	ying feng fa	1
+运动补偿设备	yun dong bu chang she bei	1
+运河系	yun he xi	1
+运输分析	yun shu fen xi	1
+近似级数	jin si ji shu	1
+近岸水域	jin an shui yu	1
+近岸沉积	jin an chen ji	1
+近岸海洋环境	jin an hai yang huan jing	1
+近岸环流	jin an huan liu	1
+近海区	jin hai qu	1
+近海工程	jin hai gong cheng	1
+近海旅游	jin hai lv you	1
+近海海洋动力学	jin hai hai yang dong li xue	1
+近海生物	jin hai sheng wu	1
+近海钻井	jin hai zuan jing	1
+近海面层	jin hai mian ceng	1
+近滨环境	jin bin huan jing	1
+还原性脱卤	huan yuan xing tuo lu	1
+还原性脱硫	huan yuan xing tuo liu	1
+还原环境	huan yuan huan jing	1
+进化发生生物学	jin hua fa sheng sheng wu xue	1
+进积作用	jin ji zuo yong	1
+远亲繁殖	yuan qin fan zhi	1
+远岸带	yuan an dai	1
+远岸缘	yuan an yuan	1
+远洋堆积	yuan yang dui ji	1
+远洋带	yuan yang dai	1
+远洋沉积	yuan yang chen ji	1
+远洋沉积物	yuan yang chen ji wu	1
+远洋环境	yuan yang huan jing	1
+远洋黏土	yuan yang nian tu	1
+远海生物	yuan hai sheng wu	1
+远程导航	yuan cheng dao hang	1
+远距互动	yuan ju hu dong	1
+连岛坝	lian dao ba	1
+连生的	lian sheng de	1
+连续变频信号	lian xu bian pin xin hao	1
+连续方程	lian xu fang cheng	1
+连续过度松弛法	lian xu guo du song chi fa	1
+连续运转的水质监测	lian xu yun zhuan de shui zhi jian ce	1
+迭加原理	die jia yuan li	1
+迷网系统	mi wang xi tong	1
+退积作用	tui ji zuo yong	1
+退积海岸	tui ji hai an	1
+退行轨道	tui xing gui dao	1
+逆扩散通量	ni kuo san tong liang	1
+逆渗透法	ni shen tou fa	1
+逆渗透淡化法	ni shen tou dan hua fa	1
+逆温现象	ni wen xian xiang	1
+逆相渗析	ni xiang shen xi	1
+逆置层	ni zhi ceng	1
+逆行演替	ni xing yan ti	1
+选型交配	xuan xing jiao pei	1
+选择性离子电极	xuan ze xing li zi dian ji	1
+选择性通透性	xuan ze xing tong tou xing	1
+选择提取	xuan ze ti qu	1
+选择腐蚀	xuan ze fu shi	1
+选择萃取	xuan ze cui qu	1
+透光层浮游生物	tou guang ceng fu you sheng wu	1
+透明度特性	tou ming du te xing	1
+透明度盘	tou ming du pan	1
+透明系数	tou ming xi shu	1
+透水速度	tou shui su du	1
+通用常数	tong yong chang shu	1
+通用横向墨卡托投影	tong yong heng xiang mo ka tuo tou ying	1
+通用海洋水深图	tong yong hai yang shui shen tu	1
+通用海深曲线	tong yong hai shen qu xian	1
+通风温跃层	tong feng wen yue ceng	1
+造山期后	zao shan qi hou	1
+造波机	zao bo ji	1
+造礁生物	zao jiao sheng wu	1
+逻辑斯谛生长	luo ji si di sheng zhang	1
+逻辑斯谛种群省长	luo ji si di zhong qun sheng zhang	1
+遇阻堆积	yu zu dui ji	1
+道尔顿定律	dao er dun ding lv	1
+道尔顿数	dao er dun shu	1
+遗传分化系数	yi chuan fen hua xi shu	1
+遗传同类群	yi chuan tong lei qun	1
+遗传性多态现象	yi chuan xing duo tai xian xiang	1
+遗传资源的获取与共享	yi chuan zi yuan de huo qu yu gong xiang	1
+遗漏误差	yi lou wu cha	1
+遥感探鱼	yao gan tan yu	1
+遥感海洋测深	yao gan hai yang ce shen	1
+遥控操纵潜水器	yao kong cao zong qian shui qi	1
+遥控潜水器	yao kong qian shui qi	1
+遥控载具	yao kong zai ju	1
+遥相关	yao xiang guan	1
+避水的	bi shui de	1
+部分混合河口	bu fen hun he he kou	1
+部分饱和	bu fen bao he	1
+都卜勒频移效应	du bu le pin yi xiao ying	1
+鄂霍次克海高压	e huo ci ke hai gao ya	1
+配位酮	pei wei tong	1
+酸碱计	suan jian ji	1
+醋酸纤维素系列膜	cu suan xian wei su xi lie mo	1
+采岩器	cai yan qi	1
+采水样	cai shui yang	1
+采水点	cai shui dian	1
+采水装置	cai shui zhuang zhi	1
+采泥器	cai ni qi	1
+里亚海岸	li ya hai an	1
+重力位势地形	zhong li wei shi di xing	1
+重力位势距平	zhong li wei shi ju ping	1
+重力位势面	zhong li wei shi mian	1
+重力式基础	zhong li shi ji chu	1
+重力式平台	zhong li shi ping tai	1
+重复潜水	chong fu qian shui	1
+重新拓殖	chong xin tuo zhi	1
+重要构件	zhong yao gou jian	1
+重量分析	zhong liang fen xi	1
+重量分析的	zhong liang fen xi de	1
+重量百分率	zhong liang bai fen lv	1
+重金属循环	zhong jin shu xun huan	1
+量级分析	liang ji fen xi	1
+金属成矿作用	jin shu cheng kuang zuo yong	1
+金属沉积物	jin shu chen ji wu	1
+金星幼体	jin xing you ti	1
+金藻门	jin zao men	1
+钐钕定年法	shan nv ding nian fa	1
+钙性藻类	gai xing zao lei	1
+钙板藻	gai ban zao	1
+钙板藻灰泥	gai ban zao hui ni	1
+钙板藻类	gai ban zao lei	1
+钙索动物亚门	gai suo dong wu ya men	1
+钙质沉积物	gai zhi chen ji wu	1
+钙质海绵目	gai zhi hai mian mu	1
+钙质结核	gai zhi jie he	1
+钙质胶结	gai zhi jiao jie	1
+钙质胶结的	gai zhi jiao jie de	1
+钠钾帮浦	na jia bang pu	1
+钱塘江涌潮	qian tang jiang yong chao	1
+钴结壳	gu jie ke	1
+钻孔生物	zuan kong sheng wu	1
+钻孔纪录	zuan kong ji lu	1
+钻柱运动补偿器	zuan zhu yun dong bu chang qi	1
+钻蚀生物	zuan shi sheng wu	1
+钾氩法测定年龄	jia ya fa ce ding nian ling	1
+铁细菌腐蚀	tie xi jun fu shi	1
+铂电阻温度计	bo dian zu wen du ji	1
+铃状纤毛虫	ling zhuang xian mao chong	1
+铅直温度梯度	qian zhi wen du ti du	1
+铝矽酸盐	lv xi suan yan	1
+铬泥浆	ge ni jiang	1
+银大麻哈鱼疱疹病毒病	yin da ma ha yu pao zhen bing du bing	1
+铷锶计年	ru si ji nian	1
+锚泊浮标海浪观测	mao bo fu biao hai lang guan ce	1
+锚泊结构	mao bo jie gou	1
+锚泊资料浮标	mao bo zi liao fu biao	1
+锥形过渡段	zhui xing guo du duan	1
+锰凝结物	meng ning jie wu	1
+锰团块	meng tuan kuai	1
+锶钙比	si gai bi	1
+镍碳铁矿	nie tan tie kuang	1
+长尾鳕	chang wei xue	1
+长期污染	chang qi wu ran	1
+长期生态研究	chang qi sheng tai yan jiu	1
+长江冲淡水	chang jiang chong dan shui	1
+门多西诺破碎带	men duo xi nuo po sui dai	1
+闪烁计	shan shuo ji	1
+闭塞环境	bi se huan jing	1
+间接梯度分析	jian jie ti du fen xi	1
+间歇性沉降	jian xie xing chen jiang	1
+间歇性河口	jian xie xing he kou	1
+间歇性溪流	jian xie xing xi liu	1
+间隙分析	jian xi fen xi	1
+间隙动物	jian xi dong wu	1
+间隙卤水	jian xi lu shui	1
+间隙液体	jian xi ye ti	1
+间隙物质	jian xi wu zhi	1
+间隙生物	jian xi sheng wu	1
+阔叶型	kuo ye xing	1
+防护漆	fang hu qi	1
+防污染区	fang wu ran qu	1
+防沉板	fang chen ban	1
+防沙堤	fang sha di	1
+防生物附着	fang sheng wu fu zhuo	1
+阳极保护	yang ji bao hu	1
+阳极溶出伏安法	yang ji rong chu fu an fa	1
+阳电势	yang dian shi	1
+阳离子交换容量	yang li zi jiao huan rong liang	1
+阶段性沉降	jie duan xing chen jiang	1
+阶段性表下漂浮生物	jie duan xing biao xia piao fu sheng wu	1
+阿尔戈马造山运动	a er ge ma zao shan yun dong	1
+阿留申低压	a liu shen di ya	1
+阿留申岛弧	a liu shen dao hu	1
+阿留申海沟	a liu shen hai gou	1
+阿留申海盆	a liu shen hai pen	1
+阿米兰物海藻	a mi lan wu hai zao	1
+陀螺基准系统	tuo luo ji zhun xi tong	1
+附着生物	fu zhuo sheng wu	1
+陆上侵蚀	lu shang qin shi	1
+陆上污染源	lu shang wu ran yuan	1
+陆上沉积	lu shang chen ji	1
+陆上预制	lu shang yu zhi	1
+陆坡水	lu po shui	1
+陆坡水域	lu po shui yu	1
+陆架动物	lu jia dong wu	1
+陆架外缘	lu jia wai yuan	1
+陆架生态系统	lu jia sheng tai xi tong	1
+陆架相	lu jia xiang	1
+陆海交界	lu hai jiao jie	1
+陆海相互作用地带	lu hai xiang hu zuo yong di dai	1
+陆海风	lu hai feng	1
+陆源污染物	lu yuan wu ran wu	1
+陆源污染防治	lu yuan wu ran fang zhi	1
+陆生幼兽	lu sheng you shou	1
+陆相剥蚀平原	lu xiang bo shi ping yuan	1
+降解作用	jiang jie zuo yong	1
+限内适应	xian nei shi ying	1
+限制片段长度多态性	xian zhi pian duan chang du duo tai xing	1
+陡峻海岸	dou jun hai an	1
+除气作用	chu qi zuo yong	1
+除污区域	chu wu qu yu	1
+除污场	chu wu chang	1
+除污循环	chu wu xun huan	1
+除污系数	chu wu xi shu	1
+除污设施	chu wu she shi	1
+陨石矿物	yun shi kuang wu	1
+陨碳铁矿	yun tan tie kuang	1
+随机交配	sui ji jiao pei	1
+随机性疲劳分析	sui ji xing pi lao fen xi	1
+随机食者	sui ji shi zhe	1
+隐匿性动物	yin ni xing dong wu	1
+隐没侵蚀	yin mo qin shi	1
+隐没岩块	yin mo yan kuai	1
+隐没板块	yin mo ban kuai	1
+隐海百合属	yin hai bai he shu	1
+隐生藻	yin sheng zao	1
+隐索动物	yin suo dong wu	1
+隐藻层	yin zao ceng	1
+隐藻纹层岩	yin zao wen ceng yan	1
+隔水套管	ge shui tao guan	1
+隔水套管结架	ge shui tao guan jie jia	1
+障壁岛	zhang bi dao	1
+障碍海滩	zhang ai hai tan	1
+雁列山系	yan lie shan xi	1
+雅可比法	ya ke bi fa	1
+雅浦海沟	ya pu hai gou	1
+集约养殖	ji yue yang zhi	1
+雌核发育技术	ci he fa yu ji shu	1
+雷诺应力	lei nuo ying li	1
+雷诺方程	lei nuo fang cheng	1
+雷诺通量	lei nuo tong liang	1
+雷达定位	lei da ding wei	1
+雷达横截面	lei da heng jie mian	1
+雷达测距仪	lei da ce ju yi	1
+雷达浮标	lei da fu biao	1
+雾状层	wu zhuang ceng	1
+雾状带	wu zhuang dai	1
+震波反射	zhen bo fan she	1
+震波成像	zhen bo cheng xiang	1
+震波折射	zhen bo zhe she	1
+震波揭示	zhen bo jie shi	1
+震波收录	zhen bo shou lu	1
+震波能源	zhen bo neng yuan	1
+震波记录	zhen bo ji lu	1
+震波迹象	zhen bo ji xiang	1
+震测剖面	zhen ce pou mian	1
+震测勘探	zhen ce kan tan	1
+震测受波点阵列	zhen ce shou bo dian zhen lie	1
+震测基盘	zhen ce ji pan	1
+震测描线	zhen ce miao xian	1
+震测模型	zhen ce mo xing	1
+震测相	zhen ce xiang	1
+震测记录系统	zhen ce ji lu xi tong	1
+震测资料处理	zhen ce zi liao chu li	1
+静力稳定度	jing li wen ding du	1
+静力近似	jing li jin si	1
+静态不稳定	jing tai bu wen ding	1
+静水压休克	jing shui ya xiu ke	1
+静海沉积	jing hai chen ji	1
+静海的	jing hai de	1
+非保守元素	fei bao shou yuan su	1
+非保守浓度	fei bao shou nong du	1
+非保守量	fei bao shou liang	1
+非密度制约	fei mi du zhi yue	1
+非成像传感器	fei cheng xiang chuan gan qi	1
+非生殖洄游	fei sheng zhi hui you	1
+非生物资源	fei sheng wu zi yuan	1
+非生物限制元素	fei sheng wu xian zhi yuan su	1
+非离子型表面活性剂	fei li zi xing biao mian huo xing ji	1
+非絮凝结构	fei xu ning jie gou	1
+非线性不稳定	fei xian xing bu wen ding	1
+非选择性散射	fei xuan ze xing san she	1
+非造礁性	fei zao jiao xing	1
+靠船件	kao chuan jian	1
+面盘幼体	mian pan you ti	1
+音响渔法	yin xiang yu fa	1
+顶积层	ding ji ceng	1
+顶萨列海胆科	ding sa lie hai dan ke	1
+顺倾向	shun qing xiang	1
+顺变型生物	shun bian xing sheng wu	1
+顺向海岸线	shun xiang hai an xian	1
+顺岸栈桥式码头	shun an zhan qiao shi ma tou	1
+顺水风	shun shui feng	1
+顺行轨道	shun xing gui dao	1
+须腕动物	xu wan dong wu	1
+须鲸目	xu jing mu	1
+预报模式	yu bao mo shi	1
+预防性处理	yu fang xing chu li	1
+频域法动力分析	pin yu fa dong li fen xi	1
+频散关系	pin san guan xi	1
+频散波	pin san bo	1
+颗石藻片	ke shi zao pian	1
+颗石藻纲	ke shi zao gang	1
+颗石藻软泥	ke shi zao ruan ni	1
+颗粒态磷	ke li tai lin	1
+颗粒性无机碳	ke li xing wu ji tan	1
+颗粒性有机氮	ke li xing you ji dan	1
+颗粒性有机物	ke li xing you ji wu	1
+颗粒性有机碳	ke li xing you ji tan	1
+颗粒性有机磷	ke li xing you ji lin	1
+颗粒性有机质	ke li xing you ji zhi	1
+颗粒性物质	ke li xing wu zhi	1
+颗粒有机碳	ke li you ji tan	1
+颗粒状硫化物	ke li zhuang liu hua wu	1
+颗粒相	ke li xiang	1
+颗粒碳	ke li tan	1
+颠倒压力效应	dian dao ya li xiao ying	1
+颠倒式回声测深仪	dian dao shi hui sheng ce shen yi	1
+颠倒式采水器	dian dao shi cai shui qi	1
+颠倒温度表	dian dao wen du biao	1
+颠倒采水器	dian dao cai shui qi	1
+风化破碎作用	feng hua po sui zuo yong	1
+风吹流	feng chui liu	1
+风吹程	feng chui cheng	1
+风增水	feng zeng shui	1
+风应力	feng ying li	1
+风应力旋度	feng ying li xuan du	1
+风成物质	feng cheng wu zhi	1
+风承载物质	feng cheng zai wu zhi	1
+风暴堆积	feng bao dui ji	1
+风暴潮灾害	feng bao chao zai hai	1
+风暴潮警报	feng bao chao jing bao	1
+风暴潮预报	feng bao chao yu bao	1
+风海流	feng hai liu	1
+风生环流	feng sheng huan liu	1
+食指者	shi zhi zhe	1
+食欲者	shi yu zhe	1
+食用盐生植物	shi yong yan sheng zhi wu	1
+饥饿盆地	ji e pen di	1
+饮用水水质标准	yin yong shui shui zhi biao zhun	1
+饱和卤	bao he lu	1
+饱和溶氧量	bao he rong yang liang	1
+饱和潜水	bao he qian shui	1
+饱和系数	bao he xi shu	1
+饱和速率	bao he su lv	1
+饲用盐生植物	si yong yan sheng zhi wu	1
+饵料生物	er liao sheng wu	1
+马克萨斯破裂带	ma ke sa si po lie dai	1
+马尔萨斯成长	ma er sa si cheng zhang	1
+马尼希基海台	ma ni xi ji hai tai	1
+马尾草	ma wei cao	1
+马绍尔线	ma shao er xian	1
+马里亚纳海槽	ma li ya na hai cao	1
+马里亚纳海盆	ma li ya na hai pen	1
+马鞭藻烯	ma bian zao xi	1
+马默思反向事件	ma mo si fan xiang shi jian	1
+驱散系数	qu san xi shu	1
+验潮井	yan chao jing	1
+骏河毒素	jun he du su	1
+骨骼物质	gu ge wu zhi	1
+骸晶物质	hai jing wu zhi	1
+高光谱图像	gao guang pu tu xiang	1
+高压氧医学	gao ya yang yi xue	1
+高咸水	gao xian shui	1
+高地沼泽	gao di zhao ze	1
+高地海岸	gao di hai an	1
+高密度底流	gao mi du di liu	1
+高度位移	gao du wei yi	1
+高度分层河口	gao du fen ceng he kou	1
+高强度放射性废物	gao qiang du fang she xing fei wu	1
+高强度放射性废物处置	gao qiang du fang she xing fei wu chu zhi	1
+高氏法则	gao shi fa ze	1
+高气压医学	gao qi ya yi xue	1
+高气压生理学	gao qi ya sheng li xue	1
+高清晰度图像传输	gao qing xi du tu xiang chuan shu	1
+高温消化	gao wen xiao hua	1
+高温热液	gao wen re ye	1
+高潮阶地	gao chao jie di	1
+高牛磺酸	gao niu huang suan	1
+高盐水	gao yan shui	1
+高端极高分辨率辐射仪	gao duan ji gao fen bian lv fu she yi	1
+高聚合物	gao ju he wu	1
+高轨卫星	gao gui wei xing	1
+高频地波雷达	gao pin di bo lei da	1
+高高潮	gao gao chao	1
+魏格纳假说	wei ge na jia shuo	1
+魔鬼海胆	mo gui hai dan	1
+鱼怀卵量	yu huai luan liang	1
+鱼类体长组成	yu lei ti chang zu cheng	1
+鱼类免疫学	yu lei mian yi xue	1
+鱼类年龄组成	yu lei nian ling zu cheng	1
+鱼类年龄鉴定	yu lei nian ling jian ding	1
+鱼类病理学	yu lei bing li xue	1
+鱼类药理学	yu lei yao li xue	1
+鱼肉毒素	yu rou du su	1
+鱼食者	yu shi zhe	1
+鲈鱼心脏细胞系	lu yu xin zang xi bao xi	1
+鲍恩比	bao en bi	1
+鲍玛层序	bao ma ceng xu	1
+鲑疱疹病毒病	gui pao zhen bing du bing	1
+鲕粒岩	er li yan	1
+鲸目的动物	jing mu de dong wu	1
+鳍脚类	qi jiao lei	1
+鳗鲡幼体	man li you ti	1
+鳞片食者	lin pian shi zhe	1
+鸟眼构造	niao yan gou zao	1
+鸟足状三角洲	niao zu zhuang san jiao zhou	1
+鹿角珊瑚科	lu jiao shan hu ke	1
+麝香蛸素	she xiang shao su	1
+麻痹性贝毒	ma bi xing bei du	1
+黄旗鲔	huang qi wei	1
+黄海冷水团	huang hai leng shui tuan	1
+黄海底层冷水	huang hai di ceng leng shui	1
+黄海暖流	huang hai nuan liu	1
+黄海沿岸流	huang hai yan an liu	1
+黎曼不变量	li man bu bian liang	1
+黏性卵	nian xing luan	1
+黏泥膜	nian ni mo	1
+黏液膜	nian ye mo	1
+黏煳状	nian hu zhuang	1
+黏质物	nian zhi wu	1
+黏附器官	nian fu qi guan	1
+黏附物	nian fu wu	1
+黑体等效温度	hei ti deng xiao wen du	1
+黑潮延伸流	hei chao yan shen liu	1
+黑烟囱	hei yan cong	1
+黑烟囱复合体	hei yan cong fu he ti	1
+黑白瓶法	hei bai ping fa	1
+鼓室道	gu shi dao	1
+龙涎香精	long xian xiang jing	1
+龙涎香醇	long xian xiang chun	1

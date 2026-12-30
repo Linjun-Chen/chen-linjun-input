@@ -1,0 +1,883 @@
+{
+  "anchors": [
+    "不等式",
+    "方程",
+    "定义域",
+    "值域",
+    "数轴",
+    "解集",
+    "空集",
+    "取值范围",
+    "取值条件",
+    "集合的",
+    "两个集合",
+    "集合取",
+    "集合没有",
+    "两个区间",
+    "区间的交",
+    "区间的并",
+    "区间取",
+    "区间没有",
+    "区间的解",
+    "公共元素",
+    "公共部分"
+  ],
+  "apk": "86d1296c499c2d75817dd1ce00ac5548a1a85034a28ced56c5f9d77c8223c277",
+  "catalog": "be016d2f4f806d7abd183922cf5c1b229b5dc29782052d610380ac0995e380f2",
+  "collocations": "3e54693b502657c6a754d093843344544011ba449725c73a8ff5d592aa50b51a",
+  "contribution": "reviewed simplified Chinese readings, pronunciation pairs and context scoping",
+  "entries": [
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "bu deng shi de jie ji",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-ji-qi-xing-zhi",
+        "https://libremath.cn/formula/bu-deng-shi-xing-zhi-yu-jie-ji",
+        "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/beishida-baxia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/huashida-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-ji-he-yu-chang-yong-luo-ji-yong-yu",
+        "https://libremath.cn/textbook/renjiao-bixiu-yi-yi-yuan-er-ci-han-shu-fang-cheng-he-bu-deng-shi",
+        "https://libremath.cn/textbook/renjiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/xiangjiao-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+      ],
+      "word": "不等式的解集"
+    },
+    {
+      "net_new": false,
+      "origin": "source",
+      "reading": "fang cheng de jie ji",
+      "urls": [
+        "https://libremath.cn/def/fen-shi-fang-cheng",
+        "https://libremath.cn/textbook/qingdao-bashang-fen-shi"
+      ],
+      "word": "方程的解集"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "bu deng shi zu de jie ji",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu",
+        "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/beishida-baxia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/huashida-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/renjiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+      ],
+      "word": "不等式组的解集"
+    },
+    {
+      "net_new": false,
+      "origin": "source",
+      "reading": "jie ji de jiao ji",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu"
+      ],
+      "word": "解集的交集"
+    },
+    {
+      "net_new": false,
+      "origin": "source",
+      "reading": "jie ji de bing ji",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu",
+        "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+      ],
+      "word": "解集的并集"
+    },
+    {
+      "net_new": false,
+      "origin": "source",
+      "reading": "jie ji wei kong ji",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu",
+        "https://libremath.cn/def/yi-yuan-yi-ci-bu-deng-shi"
+      ],
+      "word": "解集为空集"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "ji he yuan su",
+      "urls": [
+        "https://libremath.cn/def/ji-he"
+      ],
+      "word": "集合元素"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "fang cheng zu wu jie",
+      "urls": [
+        "https://libremath.cn/def/yi-ci-han-shu-yu-fang-cheng-bu-deng-shi",
+        "https://libremath.cn/textbook/qingdao-baxia-yi-ci-han-shu"
+      ],
+      "word": "方程组无解"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "gong gong jie ji",
+      "urls": [
+        "https://libremath.cn/textbook/renjiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+      ],
+      "word": "公共解集"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "ding yi yu qu jiao ji",
+      "urls": [
+        "https://libremath.cn/def/dao-shu-yu-han-shu-de-dan-diao-xing"
+      ],
+      "word": "定义域取交集"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "jie ji de gong gong bu fen",
+      "urls": [
+        "https://libremath.cn/formula/bu-deng-shi-xing-zhi-yu-jie-ji",
+        "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+      ],
+      "word": "解集的公共部分"
+    },
+    {
+      "net_new": false,
+      "origin": "source",
+      "reading": "qu jian de bing ji",
+      "urls": [
+        "https://libremath.cn/def/dao-shu-yu-han-shu-de-dan-diao-xing"
+      ],
+      "word": "区间的并集"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "wu qiong qu jian",
+      "urls": [
+        "https://libremath.cn/model/dao-shu-ji-zhi-zui-zhi-mo-xing"
+      ],
+      "word": "无穷区间"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "jie ji xie cheng",
+      "urls": [
+        "https://libremath.cn/def/bu-deng-shi-zu",
+        "https://libremath.cn/def/yi-ci-han-shu-yu-fang-cheng-bu-deng-shi",
+        "https://libremath.cn/def/yi-yuan-er-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/renjiao-baxia-yi-ci-han-shu"
+      ],
+      "word": "解集写成"
+    },
+    {
+      "net_new": true,
+      "origin": "source",
+      "reading": "liang ge jie ji",
+      "urls": [
+        "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+        "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+        "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+      ],
+      "word": "两个解集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "ji he de jiao ji",
+      "urls": [],
+      "word": "集合的交集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "ji he de bing ji",
+      "urls": [],
+      "word": "集合的并集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "qu jian de jiao ji",
+      "urls": [],
+      "word": "区间的交集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "jiao ji wei kong ji",
+      "urls": [],
+      "word": "交集为空集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "jiao ji shi kong ji",
+      "urls": [],
+      "word": "交集是空集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "jiao ji he bing ji",
+      "urls": [],
+      "word": "交集和并集"
+    },
+    {
+      "net_new": false,
+      "origin": "original",
+      "reading": "ban kai qu jian",
+      "urls": [],
+      "word": "半开区间"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "bi qu jian de jiao ji",
+      "urls": [],
+      "word": "闭区间的交集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "kai qu jian de jiao ji",
+      "urls": [],
+      "word": "开区间的交集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "kai qu jian de bing ji",
+      "urls": [],
+      "word": "开区间的并集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "bi qu jian de bing ji",
+      "urls": [],
+      "word": "闭区间的并集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "qu jian qu bing ji",
+      "urls": [],
+      "word": "区间取并集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "qu jian qu jiao ji",
+      "urls": [],
+      "word": "区间取交集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "jie ji qu jiao ji",
+      "urls": [],
+      "word": "解集取交集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "jie ji qu bing ji",
+      "urls": [],
+      "word": "解集取并集"
+    },
+    {
+      "net_new": true,
+      "origin": "original",
+      "reading": "suo yi wu jie",
+      "urls": [],
+      "word": "所以无解"
+    }
+  ],
+  "fixture": "b1d0553cf8b4df01c2671e3251246edd15a1bf050e415976e54224e454627771",
+  "rules": "5db3bc58c1c1b229df3631675d1d1b4cc1df8253da2be1d2341dd39464bdad08",
+  "selected": {
+    "anchors": [
+      "不等式",
+      "定义域",
+      "值域",
+      "数轴",
+      "解集",
+      "空集",
+      "取值范围",
+      "取值条件",
+      "两个集合",
+      "集合取",
+      "集合没有",
+      "两个区间",
+      "区间的交",
+      "区间的并",
+      "区间取",
+      "区间没有",
+      "区间的解",
+      "公共元素",
+      "公共部分",
+      "取交集",
+      "取并集",
+      "求交集",
+      "求并集",
+      "方程的",
+      "方程组",
+      "解方程",
+      "集合的交",
+      "集合的并",
+      "闭区间",
+      "开区间"
+    ],
+    "entries": [
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "bu deng shi de jie ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-ji-qi-xing-zhi",
+          "https://libremath.cn/formula/bu-deng-shi-xing-zhi-yu-jie-ji",
+          "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/beishida-baxia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/huashida-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/renjiao-bixiu-yi-ji-he-yu-chang-yong-luo-ji-yong-yu",
+          "https://libremath.cn/textbook/renjiao-bixiu-yi-yi-yuan-er-ci-han-shu-fang-cheng-he-bu-deng-shi",
+          "https://libremath.cn/textbook/renjiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/xiangjiao-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+        ],
+        "word": "不等式的解集"
+      },
+      {
+        "net_new": false,
+        "origin": "source",
+        "reading": "fang cheng de jie ji",
+        "urls": [
+          "https://libremath.cn/def/fen-shi-fang-cheng",
+          "https://libremath.cn/textbook/qingdao-bashang-fen-shi"
+        ],
+        "word": "方程的解集"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "bu deng shi zu de jie ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu",
+          "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/beishida-baxia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/huashida-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/renjiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+        ],
+        "word": "不等式组的解集"
+      },
+      {
+        "net_new": false,
+        "origin": "source",
+        "reading": "jie ji de jiao ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu"
+        ],
+        "word": "解集的交集"
+      },
+      {
+        "net_new": false,
+        "origin": "source",
+        "reading": "jie ji de bing ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+        ],
+        "word": "解集的并集"
+      },
+      {
+        "net_new": false,
+        "origin": "source",
+        "reading": "jie ji wei kong ji",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu",
+          "https://libremath.cn/def/yi-yuan-yi-ci-bu-deng-shi"
+        ],
+        "word": "解集为空集"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "ji he yuan su",
+        "urls": [
+          "https://libremath.cn/def/ji-he"
+        ],
+        "word": "集合元素"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "fang cheng zu wu jie",
+        "urls": [
+          "https://libremath.cn/def/yi-ci-han-shu-yu-fang-cheng-bu-deng-shi",
+          "https://libremath.cn/textbook/qingdao-baxia-yi-ci-han-shu"
+        ],
+        "word": "方程组无解"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "gong gong jie ji",
+        "urls": [
+          "https://libremath.cn/textbook/renjiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+        ],
+        "word": "公共解集"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "ding yi yu qu jiao ji",
+        "urls": [
+          "https://libremath.cn/def/dao-shu-yu-han-shu-de-dan-diao-xing"
+        ],
+        "word": "定义域取交集"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "jie ji de gong gong bu fen",
+        "urls": [
+          "https://libremath.cn/formula/bu-deng-shi-xing-zhi-yu-jie-ji",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu"
+        ],
+        "word": "解集的公共部分"
+      },
+      {
+        "net_new": false,
+        "origin": "source",
+        "reading": "qu jian de bing ji",
+        "urls": [
+          "https://libremath.cn/def/dao-shu-yu-han-shu-de-dan-diao-xing"
+        ],
+        "word": "区间的并集"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "wu qiong qu jian",
+        "urls": [
+          "https://libremath.cn/model/dao-shu-ji-zhi-zui-zhi-mo-xing"
+        ],
+        "word": "无穷区间"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "jie ji xie cheng",
+        "urls": [
+          "https://libremath.cn/def/bu-deng-shi-zu",
+          "https://libremath.cn/def/yi-ci-han-shu-yu-fang-cheng-bu-deng-shi",
+          "https://libremath.cn/def/yi-yuan-er-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/jijiao-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/renjiao-baxia-yi-ci-han-shu"
+        ],
+        "word": "解集写成"
+      },
+      {
+        "net_new": true,
+        "origin": "source",
+        "reading": "liang ge jie ji",
+        "urls": [
+          "https://libremath.cn/textbook/beijing-qixia-yi-yuan-yi-ci-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/lujiao-qixia-bu-deng-shi-yu-bu-deng-shi-zu",
+          "https://libremath.cn/textbook/qingdao-bashang-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/suke-qixia-yi-yuan-yi-ci-bu-deng-shi",
+          "https://libremath.cn/textbook/zhejiao-bashang-yi-yuan-yi-ci-bu-deng-shi"
+        ],
+        "word": "两个解集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "ji he de jiao ji",
+        "urls": [],
+        "word": "集合的交集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "ji he de bing ji",
+        "urls": [],
+        "word": "集合的并集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "qu jian de jiao ji",
+        "urls": [],
+        "word": "区间的交集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jiao ji wei kong ji",
+        "urls": [],
+        "word": "交集为空集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jiao ji shi kong ji",
+        "urls": [],
+        "word": "交集是空集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jiao ji he bing ji",
+        "urls": [],
+        "word": "交集和并集"
+      },
+      {
+        "net_new": false,
+        "origin": "original",
+        "reading": "ban kai qu jian",
+        "urls": [],
+        "word": "半开区间"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "bi qu jian de jiao ji",
+        "urls": [],
+        "word": "闭区间的交集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "kai qu jian de jiao ji",
+        "urls": [],
+        "word": "开区间的交集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "kai qu jian de bing ji",
+        "urls": [],
+        "word": "开区间的并集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "bi qu jian de bing ji",
+        "urls": [],
+        "word": "闭区间的并集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "qu jian qu bing ji",
+        "urls": [],
+        "word": "区间取并集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "qu jian qu jiao ji",
+        "urls": [],
+        "word": "区间取交集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jie ji qu jiao ji",
+        "urls": [],
+        "word": "解集取交集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jie ji qu bing ji",
+        "urls": [],
+        "word": "解集取并集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "suo yi wu jie",
+        "urls": [],
+        "word": "所以无解"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "de jie ji",
+        "urls": [],
+        "word": "的解集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "qiu jie ji",
+        "urls": [],
+        "word": "求解集"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jie ji de duan dian",
+        "urls": [],
+        "word": "解集的端点"
+      },
+      {
+        "net_new": true,
+        "origin": "original",
+        "reading": "jie ji yu jiao ji",
+        "urls": [],
+        "word": "解集与交集"
+      }
+    ],
+    "excludes": [
+      "交寄",
+      "交机",
+      "交际",
+      "借机",
+      "借记",
+      "兵即",
+      "并及",
+      "并机",
+      "并级",
+      "并记",
+      "开区见",
+      "开去见",
+      "必区间",
+      "必去见",
+      "必去间",
+      "接机",
+      "控剂",
+      "比区间",
+      "病急",
+      "空寂",
+      "空急",
+      "空机",
+      "空级",
+      "结计",
+      "结集",
+      "胶剂",
+      "街机",
+      "解寄",
+      "解机",
+      "解级",
+      "误解",
+      "闭区见",
+      "闭去见",
+      "阶极",
+      "阶级"
+    ],
+    "filter_sha256": "9484e1f895a60c4266e1658ce30139f001b950168ba7c7e3057afffd45e3e97b",
+    "intentional": [
+      "交际活动",
+      "交际圈",
+      "交际能力",
+      "交际关系",
+      "交际舞",
+      "交际费",
+      "人际交际",
+      "工人阶级",
+      "不同阶级",
+      "各个阶级",
+      "阶级变化",
+      "有误解",
+      "误解了",
+      "机场接机"
+    ],
+    "name": "guarded",
+    "rules": [
+      {
+        "forms": [
+          "交际",
+          "交机",
+          "交寄",
+          "胶剂"
+        ],
+        "reading": "jiao ji",
+        "word": "交集"
+      },
+      {
+        "forms": [
+          "兵即",
+          "病急",
+          "并机",
+          "并及",
+          "并记",
+          "并级"
+        ],
+        "reading": "bing ji",
+        "word": "并集"
+      },
+      {
+        "forms": [
+          "空寂",
+          "空机",
+          "控剂",
+          "空级",
+          "空急"
+        ],
+        "reading": "kong ji",
+        "word": "空集"
+      },
+      {
+        "forms": [
+          "阶级",
+          "接机",
+          "结集",
+          "结计",
+          "阶极",
+          "解机",
+          "街机",
+          "借机",
+          "借记",
+          "解寄",
+          "解级"
+        ],
+        "reading": "jie ji",
+        "word": "解集"
+      },
+      {
+        "forms": [
+          "必去见",
+          "必去间",
+          "必区间",
+          "比区间",
+          "闭区见",
+          "闭去见"
+        ],
+        "reading": "bi qu jian",
+        "word": "闭区间"
+      },
+      {
+        "forms": [
+          "开去见",
+          "开区见"
+        ],
+        "reading": "kai qu jian",
+        "word": "开区间"
+      },
+      {
+        "forms": [
+          "误解"
+        ],
+        "reading": "wu jie",
+        "word": "无解"
+      }
+    ]
+  },
+  "substitutions": [
+    {
+      "forms": [
+        "交际",
+        "交机",
+        "交寄",
+        "胶剂"
+      ],
+      "reading": "jiao ji",
+      "word": "交集"
+    },
+    {
+      "forms": [
+        "兵即",
+        "病急",
+        "并机",
+        "并及",
+        "并记",
+        "并级"
+      ],
+      "reading": "bing ji",
+      "word": "并集"
+    },
+    {
+      "forms": [
+        "空寂",
+        "空机",
+        "控剂"
+      ],
+      "reading": "kong ji",
+      "word": "空集"
+    },
+    {
+      "forms": [
+        "阶级",
+        "接机",
+        "结集",
+        "结计",
+        "阶极",
+        "解机",
+        "街机"
+      ],
+      "reading": "jie ji",
+      "word": "解集"
+    },
+    {
+      "forms": [
+        "必去见",
+        "必去间",
+        "必区间",
+        "比区间",
+        "闭区见",
+        "闭去见"
+      ],
+      "reading": "bi qu jian",
+      "word": "闭区间"
+    },
+    {
+      "forms": [
+        "开去见",
+        "开区见"
+      ],
+      "reading": "kai qu jian",
+      "word": "开区间"
+    },
+    {
+      "forms": [
+        "在计算"
+      ],
+      "reading": "zai ji suan",
+      "word": "再计算"
+    },
+    {
+      "forms": [
+        "误解"
+      ],
+      "reading": "wu jie",
+      "word": "无解"
+    }
+  ],
+  "upstream": {
+    "license": "https://creativecommons.org/licenses/by/4.0/",
+    "notice": "https://libremath.cn/license/",
+    "project": "LibreMath",
+    "url": "https://libremath.cn/libremath.json"
+  }
+}

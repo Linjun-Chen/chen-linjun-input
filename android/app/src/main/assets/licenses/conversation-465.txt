@@ -1,0 +1,8 @@
+中文首字母组句 / Conversation suggestions from initials
+普通话语料来自 Tatoeba 贡献者。原句链接、作者与简体转写者见同目录的 conversation-credits.tsv。
+处理包括简体转写、去重、筛选、按读音分组与统计相邻字的搭配。键盘只使用统计结果。
+Mandarin sentences by the Tatoeba contributors listed with source links and transcription credits in conversation-credits.tsv.
+We normalized, filtered and deduplicated the text, grouped by Pinyin initial, then estimated and quantized character sequence weights.
+Data under CC BY 2.0 FR https://creativecommons.org/licenses/by/2.0/fr/
+https://tatoeba.org/en/downloads
+https://tatoeba.org/en/terms_of_use#section-6

@@ -1,0 +1,78 @@
+# SPDX-License-Identifier: MIT
+patch:
+  style/comment_position: top
+  style/candidate_view_height: 34
+
+  tool_bar:
+    __include: tongwenfeng.trime:/tool_bar
+    back_style: 返回
+    primary_button:
+      action: unified_tools
+      size: [58, -1]
+      foreground: {style: 工具, font_size: 15, padding: 5}
+    buttons:
+      - __include: tongwenfeng.trime:/tool_bar/hide_button
+      - action: clipboard_window
+        size: [65, -1]
+        foreground: {style: 剪贴板, font_size: 14, padding: 5}
+      - action: unified_edit
+        size: [52, -1]
+        foreground: {style: 编辑, font_size: 14, padding: 5}
+      - action: liquid_keyboard_emoji
+        size: [52, -1]
+        foreground: {style: 表情, font_size: 14, padding: 5}
+
+  preset_keys/unified_tools: {label: 工具, send: FUNCTION, command: unified_tools}
+  preset_keys/unified_language: {label: 中/英, send: FUNCTION, command: unified_language}
+  preset_keys/unified_symbols: {label: 符号, send: FUNCTION, command: unified_symbols}
+  preset_keys/unified_edit: {label: 编辑, send: FUNCTION, command: unified_edit}
+  preset_keys/liquid_keyboard_emoji: {label: 表情, send: FUNCTION, command: liquid_keyboard, option: 表情}
+  preset_keys/liquid_keyboard_tabs: {label: 分类, send: FUNCTION, command: liquid_keyboard, option: 分类}
+  liquid_keyboard/emoji/name: 表情
+  liquid_keyboard/cn/name: 中文
+  liquid_keyboard/ascii/name: 英文
+  liquid_keyboard/tabs/name: 分类
+  liquid_keyboard/keyboards: [cn, ascii, math, unit, emoji, tabs, history, symbollist, list, ids, symbol, pinyin, script_symbols, jp, grease, rusa, korea, lation, yinbiao, yanwenzi, combing, emoji_full]
+  liquid_keyboard/fixed_key_bar/keys: [liquid_keyboard_exit, space1, BackSpace, Return2, liquid_keyboard_tabs]
+
+  preset_keyboards/number/width: 20
+  preset_keyboards/number/keys:
+    - {click: '+', key_back_color: bgn, key_text_color: tgn}
+    - {click: 1}
+    - {click: 2}
+    - {click: 3}
+    - {click: BackSpace, key_back_color: bbs, key_text_color: tbs}
+    - {click: '-', key_back_color: bgn, key_text_color: tgn}
+    - {click: 4}
+    - {click: 5}
+    - {click: 6}
+    - {click: '*', key_back_color: bgn, key_text_color: tgn}
+    - {click: '/', long_click: ':', key_back_color: bgn, key_text_color: tgn}
+    - {click: 7}
+    - {click: 8}
+    - {click: 9}
+    - {click: '#', long_click: '=', key_back_color: bgn, key_text_color: tgn}
+    - {click: Keyboard_default, key_back_color: bgn, key_text_color: tgn}
+    - {click: '.', long_click: ','}
+    - {click: 0}
+    - {click: space1, long_click: unified_symbols, key_back_color: bgn, key_text_color: tgn}
+    - {click: Return, key_back_color: benter, key_text_color: tenter}
+
+  preset_keyboards/editor/width: 25
+  preset_keyboards/editor/keys:
+    - {click: select_all, label: 全选}
+    - {click: cut, label: 剪切}
+    - {click: copy, label: 复制}
+    - {click: paste, label: 粘贴}
+    - {click: Home, label: 行首}
+    - {click: Up, label: '↑'}
+    - {click: End, label: 行尾}
+    - {click: BackSpace, label: 删除}
+    - {click: Left, label: '←'}
+    - {click: Down, label: '↓'}
+    - {click: Right, label: '→'}
+    - {click: Shift_L2, label: 选择}
+    - {click: Keyboard_default, key_back_color: benter, key_text_color: tenter}
+    - {click: undo, label: 撤销}
+    - {click: redo, label: 重做}
+    - {click: space1, label: 空格}

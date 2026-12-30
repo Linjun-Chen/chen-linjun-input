@@ -1,0 +1,57 @@
+# Rime dictionary
+# Wanxiang Pinyin contributors. Adapted under CC BY 4.0.
+---
+name: suishen_expansion_wanxiang_reviewed
+version: "2026-12-01"
+sort: by_weight
+columns: [text, code, weight]
+...
+一出问题	yi chu wen ti	1
+下次回家	xia ci hui jia	1
+下班很晚	xia ban hen wan	1
+不急不徐	bu ji bu xu	1
+乐呵乐呵	le he le he	1
+事件序列	shi jian xu lie	1
+你忙你的	ni mang ni de	1
+候选函数	hou xuan han shu	1
+别忘了拿	bie wang le na	1
+别忘了看	bie wang le kan	1
+南安普顿	nan an pu dun	1
+压缩信号	ya suo xin hao	1
+压缩参数	ya suo can shu	1
+压缩成形	ya suo cheng xing	1
+唧唧歪歪	ji ji wai wai	1
+图像文本	tu xiang wen ben	1
+图像标记	tu xiang biao ji	1
+在不远处	zai bu yuan chu	1
+外贸码头	wai mao ma tou	1
+大开大阖	da kai da he	1
+好就好在	hao jiu hao zai	1
+容器外壳	rong qi wai ke	1
+平时在家	ping shi zai jia	1
+推理机	tui li ji	1
+提前半天	ti qian ban tian	1
+数据溢出	shu ju yi chu	1
+数据编排	shu ju bian pai	1
+数据表名	shu ju biao ming	1
+数据解密	shu ju jie mi	1
+施釉工艺	shi you gong yi	1
+日志更新	ri zhi geng xin	1
+比划比划	bi hua bi hua	1
+真实溶液	zhen shi rong ye	1
+神神叨叨	shen shen dao dao	1
+离线发送	li xian fa song	1
+网络入口	wang luo ru kou	1
+网络图表	wang luo tu biao	1
+西利西亚	xi li xi ya	1
+设备依赖	she bei yi lai	1
+诊断分类	zhen duan fen lei	1
+诊断日期	zhen duan ri qi	1
+语音搜寻	yu yin sou xun	1
+软弱夹层	ruan ruo jia ceng	1
+输入口令	shu ru kou ling	1
+输入平台	shu ru ping tai	1
+输入误差	shu ru wu cha	1
+采样测试	cai yang ce shi	1
+重新补给	chong xin bu ji	1
+队列长度	dui lie chang du	1

@@ -1,0 +1,51 @@
+{
+  "version": "2026-12-06",
+  "base_apk_sha256": "d4c7d5245bfac664d1b0387f7f922827bf987aedde0ed028acfafef9d9837055",
+  "net_new_forms": 3714,
+  "reviewed_math_entries": {
+    "二范数": "er fan shu",
+    "施密特正交化": "shi mi te zheng jiao hua",
+    "方差齐性": "fang cha qi xing",
+    "柯西施瓦茨不等式": "ke xi shi wa ci bu deng shi",
+    "泰勒展开": "tai le zhan kai",
+    "拉格朗日乘子": "la ge lang ri cheng zi",
+    "散度定理": "san du ding li"
+  },
+  "candidate_exclusions": [],
+  "processing": {
+    "math": {
+      "previously_installed": 957,
+      "unresolved_reading": 439,
+      "retained": 3617,
+      "eligible_word_forms": 5013
+    },
+    "physics": {
+      "previously_installed": 354,
+      "unresolved_reading": 9,
+      "retained": 97,
+      "eligible_word_forms": 460
+    }
+  },
+  "tables": [
+    {
+      "name": "suishen_expansion_science_math",
+      "words": 3617,
+      "sha256": "2922f23fa7c115b0c88bc7c8706a17ce4568f95c93a95c95c0aa124444fe9293",
+      "source": "https://data.gov.tw/dataset/15445",
+      "source_title": "國家教育研究院-數學名詞-兩岸數學學術名詞",
+      "source_sha256": "3618ae747f4e2fd071a9ca0ee825298d29eada1c347cdb8ffa5110ede3c99352",
+      "license": "Taiwan Open Government Data License 1.0",
+      "weight": 1
+    },
+    {
+      "name": "suishen_expansion_science_physics",
+      "words": 97,
+      "sha256": "5233e0222f343d1ba21b6b7fc38285a690fb8082028983a3b341d9cfc5ce7986",
+      "source": "https://data.gov.tw/dataset/15274",
+      "source_title": "國家教育研究院-兩岸對照名詞-物理學學術名詞",
+      "source_sha256": "fabe4c6b2917f2ba8a587b3c1a1e8eae907a6ed8ef477eac047a5af5a9f172f9",
+      "license": "Taiwan Open Government Data License 1.0",
+      "weight": 1
+    }
+  ]
+}

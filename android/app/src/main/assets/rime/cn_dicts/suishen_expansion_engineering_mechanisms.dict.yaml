@@ -1,0 +1,803 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-機構與機器原理學術名詞 (https://data.gov.tw/dataset/15449, snapshot 2026-12-06).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_engineering_mechanisms
+version: "2026-12-06"
+sort: by_weight
+columns: [text, code, weight]
+...
+一平面区域之极惯性矩	yi ping mian qu yu zhi ji guan xing ju	1
+一段式耦杆点曲线	yi duan shi ou gan dian qu xian	1
+三心定理	san xin ding li	1
+三接头杆	san jie tou gan	1
+三摇杆机构	san yao gan ji gou	1
+三次样条曲线	san ci yang tiao qu xian	1
+三点暂停	san dian zan ting	1
+三角凸轮	san jiao tu lun	1
+不可积分拘束	bu ke ji fen ju shu	1
+不可积分拘束系统	bu ke ji fen ju shu xi tong	1
+不完全运动对	bu wan quan yun dong dui	1
+不定构形	bu ding gou xing	1
+不平行等曲柄四连杆组	bu ping xing deng qu bing si lian gan zu	1
+不等速运动系数	bu deng su yun dong xi shu	1
+两段式耦杆点曲线	liang duan shi ou gan dian qu xian	1
+中央摆动汽缸连杆组	zhong yang bai dong qi gang lian gan zu	1
+中央摇块连杆组	zhong yang yao kuai lian gan zu	1
+中央曲柄摇杆	zhong yang qu bing yao gan	1
+中央滑件曲柄机构	zhong yang hua jian qu bing ji gou	1
+中心运动	zhong xin yun dong	1
+中间情形	zhong jian qing xing	1
+临界力	lin jie li	1
+临界负载	lin jie fu zai	1
+临界速率	lin jie su lv	1
+主从式机械臂	zhu cong shi ji xie bi	1
+主凸轮与回凸轮	zhu tu lun yu hui tu lun	1
+主动件	zhu dong jian	1
+主动杆	zhu dong gan	1
+主动系统	zhu dong xi tong	1
+主动补偿	zhu dong bu chang	1
+主动设备	zhu dong she bei	1
+主回馈	zhu hui kui	1
+主惯性矩	zhu guan xing ju	1
+二重圆点曲线	er chong yuan dian qu xian	1
+二阶合成	er jie he cheng	1
+五接头杆	wu jie tou gan	1
+五点暂停	wu dian zan ting	1
+交叉滑件	jiao cha hua jian	1
+交叉皮带	jiao cha pi dai	1
+交变负载	jiao bian fu zai	1
+交错螺旋齿轮	jiao cuo luo xuan chi lun	1
+交错齿	jiao cuo chi	1
+从动杆	cong dong gan	1
+代数包络线	dai shu bao luo xian	1
+伞齿轮差速器	san chi lun cha su qi	1
+传动函数	chuan dong han shu	1
+伸缩铁	shen suo tie	1
+位移信号转换器	wei yi xin hao zhuan huan qi	1
+位移方程序	wei yi fang cheng xu	1
+位移矩阵	wei yi ju zhen	1
+位移线图	wei yi xian tu	1
+位置准确度	wei zhi zhun que du	1
+作用周节	zuo yong zhou jie	1
+作用弧	zuo yong hu	1
+作用节圆	zuo yong jie yuan	1
+作用节径	zuo yong jie jing	1
+作用齿腹	zuo yong chi fu	1
+倒数器	dao shu qi	1
+倒置之滑件曲柄机构	dao zhi zhi hua jian qu bing ji gou	1
+倒齿链	dao chi lian	1
+偏位交叉滑件	pian wei jiao cha hua jian	1
+偏位从动件	pian wei cong dong jian	1
+偏位圆	pian wei yuan	1
+偏位摆动汽缸连杆组	pian wei bai dong qi gang lian gan zu	1
+偏位滑件曲柄机构	pian wei hua jian qu bing ji gou	1
+偏心冲击	pian xin chong ji	1
+偏心确动凸轮	pian xin que dong tu lun	1
+偏连钣	pian lian ban	1
+光滑支座	guang hua zhi zuo	1
+全棱柱对机构	quan leng zhu dui ji gou	1
+全深齿	quan shen chi	1
+六连杆机构	liu lian gan ji gou	1
+六连杆组	liu lian gan zu	1
+共轭位置	gong e wei zhi	1
+共面系统	gong mian xi tong	1
+关节空间	guan jie kong jian	1
+兼容方程序	jian rong fang cheng xu	1
+内伞齿轮	nei san chi lun	1
+内周转轮系	nei zhou zhuan lun xi	1
+内圆角	nei yuan jiao	1
+内摆线直线运动	nei bai xian zhi xian yun dong	1
+内机架位置	nei ji jia wei zhi	1
+内死点位置	nei si dian wei zhi	1
+冠齿轮	guan chi lun	1
+减振比	jian zhen bi	1
+几何拘束	ji he ju shu	1
+凸轮从动件	tu lun cong dong jian	1
+凸轮对	tu lun dui	1
+凸轮腹	tu lun fu	1
+凸轮轮廓	tu lun lun kuo	1
+凸轮连杆机构	tu lun lian gan ji gou	1
+函数同族连杆组	han shu tong zu lian gan zu	1
+函数机构	han shu ji gou	1
+刃状从动件	ren zhuang cong dong jian	1
+分度从动件	fen du cong dong jian	1
+切削行程	qie xiao xing cheng	1
+切线凸轮	qie xian tu lun	1
+切线加速度	qie xian jia su du	1
+切线反作用力	qie xian fan zuo yong li	1
+切线圆	qie xian yuan	1
+切线效力	qie xian xiao li	1
+刚体之动能	gang ti zhi dong neng	1
+刚体导引	gang ti dao yin	1
+刚性件	gang xing jian	1
+刚性模数	gang xing mo shu	1
+刨齿机	bao chi ji	1
+制椭圆用夹头	zhi tuo yuan yong jia tou	1
+剪力中心	jian li zhong xin	1
+剪力波	jian li bo	1
+力之作用线	li zhi zuo yong xian	1
+力之功率	li zhi gong lv	1
+力之大小	li zhi da xiao	1
+力作用线	li zuo yong xian	1
+力函数	li han shu	1
+力线图	li xian tu	1
+力闭式运动对	li bi shi yun dong dui	1
+加速度中心	jia su du zhong xin	1
+加速度像	jia su du xiang	1
+加速度分析	jia su du fen xi	1
+加速度多边形	jia su du duo bian xing	1
+加速度曲线	jia su du qu xian	1
+加速度矢量图	jia su du shi liang tu	1
+加速度矩阵	jia su du ju zhen	1
+加速度轴线	jia su du zhou xian	1
+动力螺杆	dong li luo gan	1
+动态刚性	dong tai gang xing	1
+动态误差带	dong tai wu cha dai	1
+动态负载	dong tai fu zai	1
+动量原理	dong liang yuan li	1
+动量守恒原理	dong liang shou heng yuan li	1
+包络线方程序	bao luo xian fang cheng xu	1
+包络线法	bao luo xian fa	1
+十字接头	shi zi jie tou	1
+单向拘束	dan xiang ju shu	1
+单回路运动炼	dan hui lu yun dong lian	1
+单式齿轮系	dan shi chi lun xi	1
+压缩件	ya suo jian	1
+双切线	shuang qie xian	1
+双动掣子	shuang dong che zi	1
+双十字接头	shuang shi zi jie tou	1
+双接头杆	shuang jie tou gan	1
+双摇杆机构	shuang yao gan ji gou	1
+双曲柄机构	shuang qu bing ji gou	1
+双曲线机构	shuang qu xian ji gou	1
+双曲面齿轮	shuang qu mian chi lun	1
+双滑件曲柄机构	shuang hua jian qu bing ji gou	1
+双滑件机构	shuang hua jian ji gou	1
+双矢量	shuang shi liang	1
+双臂曲柄杆	shuang bi qu bing gan	1
+双量之双部	shuang liang zhi shuang bu	1
+双量之实部	shuang liang zhi shi bu	1
+反凸轮	fan tu lun	1
+反曲点中心	fan qu dian zhong xin	1
+反曲点圆	fan qu dian yuan	1
+取放型机器人	qu fang xing ji qi ren	1
+受控变量	shou kong bian liang	1
+变导程圆柱凸轮	bian dao cheng yuan zhu tu lun	1
+变导程螺杆	bian dao cheng luo gan	1
+变形功	bian xing gong	1
+变构点	bian gou dian	1
+变谐器	bian xie qi	1
+变速三角皮带传动	bian su san jiao pi dai chuan dong	1
+变速圆锥	bian su yuan zhui	1
+可互换齿轮组	ke hu huan chi lun zu	1
+可变构机构	ke bian gou ji gou	1
+可变节径槽轮	ke bian jie jing cao lun	1
+可变质量系统	ke bian zhi liang xi tong	1
+可定力	ke ding li	1
+可省略坐标	ke sheng lve zuo biao	1
+可积分拘束	ke ji fen ju shu	1
+可积分拘束系统	ke ji fen ju shu xi tong	1
+可移动型机器人	ke yi dong xing ji qi ren	1
+可程序机械臂	ke cheng xu ji xie bi	1
+可调整机构	ke tiao zheng ji gou	1
+右手螺旋	you shou luo xuan	1
+右旋螺旋	you xuan luo xuan	1
+叶子轮	ye zi lun	1
+合力矩	he li ju	1
+同族机构	tong zu ji gou	1
+同族连杆组	tong zu lian gan zu	1
+同步振动	tong bu zhen dong	1
+周转值	zhou zhuan zhi	1
+四接头杆	si jie tou gan	1
+四连杆机构	si lian gan ji gou	1
+四连杆组	si lian gan zu	1
+回动弹簧	hui dong tan huang	1
+回归齿轮系	hui gui chi lun xi	1
+回路增益	hui lu zeng yi	1
+回路方程序	hui lu fang cheng xu	1
+回路比	hui lu bi	1
+回路相位	hui lu xiang wei	1
+回转块连杆组	hui zhuan kuai lian gan zu	1
+回转效应	hui zhuan xiao ying	1
+回馈控制系统	hui kui kong zhi xi tong	1
+回馈组件	hui kui zu jian	1
+固定停止点机器人	gu ding ting zhi dian ji qi ren	1
+固定枢轴	gu ding shu zhou	1
+固定负载	gu ding fu zai	1
+固定轴线面	gu ding zhou xian mian	1
+固定顺序机械臂	gu ding shun xu ji xie bi	1
+固有振动模态	gu you zhen dong mo tai	1
+固有模态	gu you mo tai	1
+图解微分	tu jie wei fen	1
+图解积分	tu jie ji fen	1
+圆周点	yuan zhou dian	1
+圆周点圆	yuan zhou dian yuan	1
+圆周点曲线	yuan zhou dian qu xian	1
+圆弧确动凸轮	yuan hu que dong tu lun	1
+圆心点	yuan xin dian	1
+圆心点圆	yuan xin dian yuan	1
+圆心点曲线	yuan xin dian qu xian	1
+圆柱凸轮	yuan zhu tu lun	1
+圆柱坐标机器人	yuan zhu zuo biao ji qi ren	1
+圆柱形摩擦轮	yuan zhu xing mo ca lun	1
+圆柱形擒纵器	yuan zhu xing qin zong qi	1
+圆桶凸轮	yuan tong tu lun	1
+圆点三次曲线	yuan dian san ci qu xian	1
+圆点四次曲线	yuan dian si ci qu xian	1
+圆点曲线	yuan dian qu xian	1
+圆盘摩擦轮	yuan pan mo ca lun	1
+圆锥曲线点曲线	yuan zhui qu xian dian qu xian	1
+圆锥距离	yuan zhui ju li	1
+圆锥轮	yuan zhui lun	1
+圆锥顶距离	yuan zhui ding ju li	1
+均布负载	jun bu fu zai	1
+均方值	jun fang zhi	1
+均质体	jun zhi ti	1
+块环链	kuai huan lian	1
+基准输入	ji zhun shu ru	1
+基准齿条	ji zhun chi tiao	1
+基圆柱面	ji yuan zhu mian	1
+基座坐标系	ji zuo zuo biao xi	1
+基曲线	ji qu xian	1
+基本振动	ji ben zhen dong	1
+基本极心	ji ben ji xin	1
+塑性应变	su xing ying bian	1
+增益交越点	zeng yi jiao yue dian	1
+增益稳定性	zeng yi wen ding xing	1
+增益边限	zeng yi bian xian	1
+复合连杆机构	fu he lian gan ji gou	1
+复式螺旋	fu shi luo xuan	1
+复式齿轮	fu shi chi lun	1
+复螺纹	fu luo wen	1
+外机架位置	wai ji jia wei zhi	1
+外死点位置	wai si dian wei zhi	1
+外齿轮	wai chi lun	1
+多余拘束	duo yu ju shu	1
+多余自由度	duo yu zi you du	1
+多回路机构	duo hui lu ji gou	1
+多排链	duo pai lian	1
+多自由度系统	duo zi you du xi tong	1
+多项式曲线	duo xiang shi qu xian	1
+大圆之极心	da yuan zhi ji xin	1
+大地坐标系统	da di zuo biao xi tong	1
+太阳齿轮	tai yang chi lun	1
+奇异构形	qi yi gou xing	1
+套环链	tao huan lian	1
+套筒链	tao tong lian	1
+守恒力场	shou heng li chang	1
+定向负载	ding xiang fu zai	1
+定宽凸轮	ding kuan tu lun	1
+定径凸轮	ding jing tu lun	1
+密切曲线	mi qie qu xian	1
+密切椭圆	mi qie tuo yuan	1
+对数蜗线	dui shu wo xian	1
+对称耦杆点曲线	dui chen ou gan dian qu xian	1
+对称轴线	dui chen zhou xian	1
+对顶极心	dui ding ji xin	1
+对顶极心四边形	dui ding ji xin si bian xing	1
+导引机构	dao yin ji gou	1
+导数曲率四次曲线	dao shu qu lv si ci qu xian	1
+导螺杆	dao luo gan	1
+尖头从动件	jian tou cong dong jian	1
+尖点圆	jian dian yuan	1
+尖端齿	jian duan chi	1
+尺度合成	chi du he cheng	1
+展开曲面	zhan kai qu mian	1
+峰间值	feng jian zhi	1
+工作包络面	gong zuo bao luo mian	1
+工作坐标系	gong zuo zuo biao xi	1
+工作齿深	gong zuo chi shen	1
+左手螺旋	zuo shou luo xuan	1
+左旋螺纹	zuo xuan luo wen	1
+差动传动	cha dong chuan dong	1
+差动机构	cha dong ji gou	1
+差动绞盘	cha dong jiao pan	1
+差动螺旋	cha dong luo xuan	1
+干涉点	gan she dian	1
+平板凸轮	ping ban tu lun	1
+平皮带传动	ping pi dai chuan dong	1
+平移凸轮	ping yi tu lun	1
+平移式从动件	ping yi shi cong dong jian	1
+平行曲柄机构	ping xing qu bing ji gou	1
+平行等曲柄四连杆组	ping xing deng qu bing si lian gan zu	1
+平行轴线定理	ping xing zhou xian ding li	1
+平行运动机构	ping xing yun dong ji gou	1
+平衡方程序组	ping heng fang cheng xu zu	1
+平面从动件	ping mian cong dong jian	1
+平面凸轮	ping mian tu lun	1
+平面指针机构	ping mian zhi zhen ji gou	1
+平面机构	ping mian ji gou	1
+平面的	ping mian di	1
+平面系统	ping mian xi tong	1
+平面运动	ping mian yun dong	1
+平面连杆组	ping mian lian gan zu	1
+开口球面曲线	kai kou qiu mian qu xian	1
+开口皮带	kai kou pi dai	1
+开回路	kai hui lu	1
+开回路控制	kai hui lu kong zhi	1
+开回路谐波响应	kai hui lu xie bo xiang ying	1
+张力槽轮	zhang li cao lun	1
+弦线作用	xian xian zuo yong	1
+弹性冲击	tan xing chong ji	1
+弹性基座	tan xing ji zuo	1
+弹性应变	tan xing ying bian	1
+弹性支座	tan xing zhi zuo	1
+弹性轴线	tan xing zhou xian	1
+弹簧常数	tan huang chang shu	1
+形闭式运动对	xing bi shi yun dong dui	1
+往复从动件	wang fu cong dong jian	1
+径向从动件	jing xiang cong dong jian	1
+径平面	jing ping mian	1
+循迹点	xun ji dian	1
+微分拘束	wei fen ju shu	1
+心央滑件曲柄机构	xin yang hua jian qu bing ji gou	1
+心形凸轮	xin xing tu lun	1
+心脏线运动	xin zang xian yun dong	1
+急回机构	ji hui ji gou	1
+总升程	zong sheng cheng	1
+总滑脱	zong hua tuo	1
+总齿深	zong chi shen	1
+惯性主轴线	guan xing zhu zhou xian	1
+惯性力偶	guan xing li ou	1
+惯性坐标系	guan xing zuo biao xi	1
+惯性椭球面	guan xing tuo qiu mian	1
+成形铣刀	cheng xing xi dao	1
+成运动对组件	cheng yun dong dui zu jian	1
+戟齿轮	ji chi lun	1
+手动机械臂	shou dong ji xie bi	1
+扭转中心	niu zhuan zhong xin	1
+折返中心	zhe fan zhong xin	1
+折返圆	zhe fan yuan	1
+拘束运动	ju shu yun dong	1
+拘束运动链	ju shu yun dong lian	1
+拟人关节型机器人	ni ren guan jie xing ji qi ren	1
+拱形件	gong xing jian	1
+挠性件	nao xing jian	1
+振动模态	zhen dong mo tai	1
+换向齿轮	huan xiang chi lun	1
+接触弧	jie chu hu	1
+接触线长度	jie chu xian chang du	1
+摆动汽缸连杆组	bai dong qi gang lian gan zu	1
+摆线运动	bai xian yun dong	1
+摆线齿轮	bai xian chi lun	1
+摇块连杆组	yao kuai lian gan zu	1
+摇摆从动件	yao bai cong dong jian	1
+摇摆运动	yao bai yun dong	1
+摇撼力	yao han li	1
+摇晃板	yao huang ban	1
+摩擦力圆锥	mo ca li yuan zhui	1
+摩擦轮传动	mo ca lun chuan dong	1
+擒纵器	qin zong qi	1
+教导器	jiao dao qi	1
+教导式控制	jiao dao shi kong zhi	1
+教导式规划	jiao dao shi gui hua	1
+教导时之速限	jiao dao shi zhi su xian	1
+散逸函数	san yi han shu	1
+散逸力	san yi li	1
+数值分析法	shu zhi fen xi fa	1
+数目合成	shu mu he cheng	1
+斜交叉滑件	xie jiao cha hua jian	1
+斜冲击	xie chong ji	1
+斜方齿轮	xie fang chi lun	1
+斜齿轮差速器	xie chi lun cha su qi	1
+旋缸式引擎	xuan gang shi yin qing	1
+旋转体之动态平衡	xuan zhuan ti zhi dong tai ping heng	1
+旋转体之静态平衡	xuan zhuan ti zhi jing tai ping heng	1
+旋转平面	xuan zhuan ping mian	1
+旋转斜板	xuan zhuan xie ban	1
+旋转轴线	xuan zhuan zhou xian	1
+无声链	wu sheng lian	1
+无拘束机构	wu ju shu ji gou	1
+无拘束运动链	wu ju shu yun dong lian	1
+无效自由度	wu xiao zi you du	1
+无穷接近位置	wu qiong jie jin wei zhi	1
+无穷远处线	wu qiong yuan chu xian	1
+无端皮带	wu duan pi dai	1
+日内瓦停止机构	ri nei wa ting zhi ji gou	1
+日内瓦擒纵器	ri nei wa qin zong qi	1
+日内瓦机构	ri nei wa ji gou	1
+日内瓦驱动机构	ri nei wa qu dong ji gou	1
+时间响应	shi jian xiang ying	1
+时间性拘束	shi jian xing ju shu	1
+时间性拘束系统	shi jian xing ju shu xi tong	1
+显现运动	xian xian yun dong	1
+普通齿轮系	pu tong chi lun xi	1
+智能型机器人	zhi neng xing ji qi ren	1
+暂停机构	zan ting ji gou	1
+暂态振动	zan tai zhen dong	1
+暂态误差	zan tai wu cha	1
+曲柄摇杆机构	qu bing yao gan ji gou	1
+曲柄端死点位置	qu bing duan si dian wei zhi	1
+曲线同族连杆组	qu xian tong zu lian gan zu	1
+曲面从动件	qu mian cong dong jian	1
+月牙形链	yue ya xing lian	1
+有效功力	you xiao gong li	1
+有效拉力	you xiao la li	1
+有限分离位置	you xian fen li wei zhi	1
+朝圣者步伐	chao sheng zhe bu fa	1
+朝圣者步伐机构	chao sheng zhe bu fa ji gou	1
+朝圣者步伐运动	chao sheng zhe bu fa yun dong	1
+机器之停车阶段	ji qi zhi ting che jie duan	1
+机器之启动阶段	ji qi zhi qi dong jie duan	1
+机器之循环效率	ji qi zhi xun huan xiao lv	1
+机器之稳态运转	ji qi zhi wen tai yun zhuan	1
+机器之起动阶段	ji qi zhi qi dong jie duan	1
+机器动力学	ji qi dong li xue	1
+机构与机器原理	ji gou yu ji qi yuan li	1
+机构之极限位置	ji gou zhi ji xian wei zhi	1
+机构之构造	ji gou zhi gou zao	1
+机构之等效质量	ji gou zhi deng xiao zhi liang	1
+机构之自由度	ji gou zhi zi you du	1
+机构组件	ji gou zu jian	1
+机构骨架图	ji gou gu jia tu	1
+机械工程设计	ji xie gong cheng she ji	1
+机械运动学	ji xie yun dong xue	1
+机械陡震	ji xie dou zhen	1
+杆之极限位置	gan zhi ji xian wei zhi	1
+松弛时间	song chi shi jian	1
+板之中分面	ban zhi zhong fen mian	1
+板之皱曲	ban zhi zhou qu	1
+极小极大理论	ji xiao ji da li lun	1
+极心三角形	ji xin san jiao xing	1
+极心切线	ji xin qie xian	1
+极心加速度	ji xin jia su du	1
+极心改换速度	ji xin gai huan su du	1
+极心法线	ji xin fa xian	1
+构造分析	gou zao fen xi	1
+构造合成	gou zao he cheng	1
+构造简图	gou zao jian tu	1
+枢转摩擦	shu zhuan mo ca	1
+柱环链	zhu huan lian	1
+柱齿轮	zhu chi lun	1
+树状运动链	shu zhuang yun dong lian	1
+桶状凸轮	tong zhuang tu lun	1
+梁之侧向屈曲	liang zhi ce xiang qu qu	1
+梁之跨距	liang zhi kua ju	1
+梭状从动件	suo zhuang cong dong jian	1
+棒之屈曲	bang zhi qu qu	1
+棒之等效屈曲长度	bang zhi deng xiao qu qu chang du	1
+棒之细长比	bang zhi xi chang bi	1
+椭圆之长短轴线	tuo yuan zhi chang duan zhou xian	1
+椭圆机构	tuo yuan ji gou	1
+楔形凸轮	xie xing tu lun	1
+横向冲击	heng xiang chong ji	1
+横周节	heng zhou jie	1
+横径节	heng jing jie	1
+次组合	ci zu he	1
+次谐波响应	ci xie bo xiang ying	1
+正交速度	zheng jiao su du	1
+正准变量	zheng zhun bian liang	1
+正应变	zheng ying bian	1
+正扭齿轮	zheng niu chi lun	1
+步阶函数	bu jie han shu	1
+歪伞齿轮	wai san chi lun	1
+死点位置	si dian wei zhi	1
+母凸轮	mu tu lun	1
+比例机构	bi li ji gou	1
+永久应变	yong jiu ying bian	1
+法周节	fa zhou jie	1
+法圆锥	fa yuan zhui	1
+法径节	fa jing jie	1
+法模数	fa mo shu	1
+法线加速度	fa xian jia su du	1
+法线反作用力	fa xian fan zuo yong li	1
+法螺旋线	fa luo xuan xian	1
+活动负载	huo dong fu zai	1
+活钩链	huo gou lian	1
+渐开线凸轮	jian kai xian tu lun	1
+渐开线函数	jian kai xian han shu	1
+渐开线的基圆	jian kai xian de ji yuan	1
+渐开线齿轮的干涉	jian kai xian chi lun de gan she	1
+渐开蜗线面	jian kai wo xian mian	1
+渐开螺旋面	jian kai luo xuan mian	1
+渐近弧	jian jin hu	1
+渐远弧	jian yuan hu	1
+滑件曲柄	hua jian qu bing	1
+滑件曲柄机构	hua jian qu bing ji gou	1
+滑动对	hua dong dui	1
+滑块连杆组	hua kuai lian gan zu	1
+滑槽连杆组	hua cao lian gan zu	1
+滚动接触	gun dong jie chu	1
+滚动负载	gun dong fu zai	1
+滚子从动件	gun zi cong dong jian	1
+滚子摩擦轮	gun zi mo ca lun	1
+滚子支座	gun zi zhi zuo	1
+滚子齿轮凸轮机构	gun zi chi lun tu lun ji gou	1
+滚齿刀	gun chi dao	1
+滴漏形蜗杆	di lou xing wo gan	1
+演生圆	yan sheng yuan	1
+演生曲线	yan sheng qu xian	1
+演生点	yan sheng dian	1
+点位置缩减法	dian wei zhi suo jian fa	1
+点运动	dian yun dong	1
+物体之极惯性矩	wu ti zhi ji guan xing ju	1
+物体之质量	wu ti zhi zhi liang	1
+物体力	wu ti li	1
+牵杆机构	qian gan ji gou	1
+独立回路	du li hui lu	1
+环齿轮	huan chi lun	1
+球面内摆线	qiu mian nei bai xian	1
+球面凸轮	qiu mian tu lun	1
+球面四连杆组	qiu mian si lian gan zu	1
+球面坐标机器人	qiu mian zuo biao ji qi ren	1
+球面外摆线	qiu mian wai bai xian	1
+球面摆线	qiu mian bai xian	1
+球面机构	qiu mian ji gou	1
+球面椭圆	qiu mian tuo yuan	1
+球面渐开线	qiu mian jian kai xian	1
+球面的	qiu mian di	1
+球面运动	qiu mian yun dong	1
+球面连杆组	qiu mian lian gan zu	1
+球面速度	qiu mian su du	1
+球面闭曲线	qiu mian bi qu xian	1
+画齿规	hua chi gui	1
+皮带接头	pi dai jie tou	1
+皮带轮面的隆起	pi dai lun mian di long qi	1
+直射轴线	zhi she zhou xian	1
+直线运动机构	zhi xian yun dong ji gou	1
+直角坐标空间	zhi jiao zuo biao kong jian	1
+直齿伞齿轮	zhi chi san chi lun	1
+相交轴线	xiang jiao zhou xian	1
+相位交越点	xiang wei jiao yue dian	1
+相位边限	xiang wei bian xian	1
+相关点	xiang guan dian	1
+相关线	xiang guan xian	1
+相对力	xiang dui li	1
+相对圆周点曲线	xiang dui yuan zhou dian qu xian	1
+相对圆心点曲线	xiang dui yuan xin dian qu xian	1
+相对极心	xiang dui ji xin	1
+相对螺旋运动	xiang dui luo xuan yun dong	1
+真应变	zhen ying bian	1
+瞬心多边形	shun xin duo bian xing	1
+瞬心法	shun xin fa	1
+瞬时不变量	shun shi bu bian liang	1
+瞬时加速度中心	shun shi jia su du zhong xin	1
+瞬时圆周点曲线	shun shi yuan zhou dian qu xian	1
+瞬时圆心点曲线	shun shi yuan xin dian qu xian	1
+瞬时旋转	shun shi xuan zhuan	1
+瞬时旋转中心	shun shi xuan zhuan zhong xin	1
+瞬时旋转轴线	shun shi xuan zhuan zhou xian	1
+瞬时暂停	shun shi zan ting	1
+瞬时螺旋轴线	shun shi luo xuan zhou xian	1
+瞬时速度中心	shun shi su du zhong xin	1
+矢量回路方程序	shi liang hui lu fang cheng xu	1
+矢量回路法	shi liang hui lu fa	1
+短次摆线	duan ci bai xian	1
+短齿冠制	duan chi guan zhi	1
+确动凸轮	que dong tu lun	1
+离心张力	li xin zhang li	1
+稳定进程	wen ding jin cheng	1
+稳态振动	wen tai zhen dong	1
+空间凸轮	kong jian tu lun	1
+空间凸轮机构	kong jian tu lun ji gou	1
+空间机构	kong jian ji gou	1
+空间连杆组	kong jian lian gan zu	1
+端凸轮	duan tu lun	1
+端接器	duan jie qi	1
+等值黏性阻尼	deng zhi nian xing zu ni	1
+等力主从式机械臂	deng li zhu cong shi ji xie bi	1
+等向性	deng xiang xing	1
+等向性体	deng xiang xing ti	1
+等塔轮组	deng ta lun zu	1
+等效力矩	deng xiao li ju	1
+等效应力	deng xiao ying li	1
+等效惯性矩	deng xiao guan xing ju	1
+等效机构	deng xiao ji gou	1
+等效瞬时四连杆组	deng xiao shun shi si lian gan zu	1
+等效矩	deng xiao ju	1
+等效连杆组	deng xiao lian gan zu	1
+等曲柄连杆组	deng qu bing lian gan zu	1
+等腰双曲柄连杆组	deng yao shuang qu bing lian gan zu	1
+等腰回转块连杆组	deng yao hui zhuan kuai lian gan zu	1
+等腰连杆组	deng yao lian gan zu	1
+筝形连杆组	zheng xing lian gan zu	1
+简支座	jian zhi zuo	1
+简谐量	jian xie liang	1
+类人形机器人	lei ren xing ji qi ren	1
+类型合成	lei xing he cheng	1
+精密时计擒纵器	jing mi shi ji qin zong qi	1
+精确点	jing que dian	1
+系统之位能	xi tong zhi wei neng	1
+系统之动能	xi tong zhi dong neng	1
+紧节链	jin jie lian	1
+紧链器	jin lian qi	1
+纵向冲击	zong xiang chong ji	1
+纵向刚度	zong xiang gang du	1
+纵向应变	zong xiang ying bian	1
+线位移	xian wei yi	1
+线接触	xian jie chu	1
+线方程序	xian fang cheng xu	1
+线运动	xian yun dong	1
+线速度矩阵	xian su du ju zhen	1
+线速率	xian su lv	1
+组合位置	zu he wei zhi	1
+结构误差	jie gou wu cha	1
+绕一点之力矩	rao yi dian zhi li ju	1
+绕一轴线之力矩	rao yi zhou xian zhi li ju	1
+绳传动	sheng chuan dong	1
+缩放与旋转	suo fang yu xuan zhuan	1
+耦杆同族连杆组	ou gan tong zu lian gan zu	1
+耦杆暂停机构	ou gan zan ting ji gou	1
+耦杆点	ou gan dian	1
+耦杆点曲线	ou gan dian qu xian	1
+联接杆	lian jie gan	1
+联接轴	lian jie zhou	1
+肘节位置	zhou jie wei zhi	1
+肘节效应	zhou jie xiao ying	1
+肘节机构	zhou jie ji gou	1
+肘节设备	zhou jie she bei	1
+背圆锥	bei yuan zhui	1
+背圆锥半径	bei yuan zhui ban jing	1
+背圆锥距离	bei yuan zhui ju li	1
+背齿轮	bei chi lun	1
+能量原理	neng liang yuan li	1
+能量守恒原理	neng liang shou heng yuan li	1
+脉冲力	mai chong li	1
+脉动负载	mai dong fu zai	1
+脱机规划	tuo ji gui hua	1
+腱驱动器	jian qu dong qi	1
+自旋运动	zi xuan yun dong	1
+自锁机构	zi suo ji gou	1
+致动信号	zhi dong xin hao	1
+致动信号比	zhi dong xin hao bi	1
+节半径	jie ban jing	1
+节圆柱面	jie yuan zhu mian	1
+节圆锥	jie yuan zhui	1
+节圆锥半径	jie yuan zhui ban jing	1
+节平面	jie ping mian	1
+节曲线	jie qu xian	1
+节曲面	jie qu mian	1
+节蜗线	jie wo xian	1
+节螺旋线	jie luo xuan xian	1
+节轮廓	jie lun kuo	1
+苏格兰轭机构	su ge lan e ji gou	1
+蕈状从动件	xun zhuang cong dong jian	1
+虚变形	xu bian xing	1
+虚齿数	xu chi shu	1
+蜗线伞齿轮	wo xian san chi lun	1
+蜗线伞齿轮传动	wo xian san chi lun chuan dong	1
+螺旋机构	luo xuan ji gou	1
+螺旋轴线	luo xuan zhou xian	1
+螺旋齿轮传动	luo xuan chi lun chuan dong	1
+螺纹直径	luo wen zhi jing	1
+行星伞齿轮系	xing xing san chi lun xi	1
+行星齿轮系	xing xing chi lun xi	1
+被动补偿	bei dong bu chang	1
+被动设备	bei dong she bei	1
+角动量原理	jiao dong liang yuan li	1
+角动量守恒原理	jiao dong liang shou heng yuan li	1
+角速度多边形	jiao su du duo bian xing	1
+角速度矢量	jiao su du shi liang	1
+误差信号	wu cha xin hao	1
+误差信号比	wu cha xin hao bi	1
+调频信号	tiao pin xin hao	1
+谐波振动	xie bo zhen dong	1
+质心惯性椭球面	zhi xin guan xing tuo qiu mian	1
+质心运动原理	zhi xin yun dong yuan li	1
+质点之位能	zhi dian zhi wei neng	1
+质点之动能	zhi dian zhi dong neng	1
+质点之质量	zhi dian zhi zhi liang	1
+赤道曲线	chi dao qu xian	1
+起伏点	qi fu dian	1
+起源机构	qi yuan ji gou	1
+起源连杆组	qi yuan lian gan zu	1
+超谐波	chao xie bo	1
+路径之演生	lu jing zhi yan sheng	1
+路径演生机构	lu jing yan sheng ji gou	1
+轭式从动件	e shi cong dong jian	1
+轭式凸轮	e shi tu lun	1
+轮入杆	lun ru gan	1
+轴交角	zhou jiao jiao	1
+轴向节距	zhou xiang jie ju	1
+轴线面	zhou xian mian	1
+输出杆	shu chu gan	1
+过度拘束运动链	guo du ju shu yun dong lian	1
+运动件	yun dong jian	1
+运动力学	yun dong li xue	1
+运动合成	yun dong he cheng	1
+运动坐标之点加速度	yun dong zuo biao zhi dian jia su du	1
+运动坐标之点速度	yun dong zuo biao zhi dian su du	1
+运动坐标之运动	yun dong zuo biao zhi yun dong	1
+运动学上之倒置	yun dong xue shang zhi dao zhi	1
+运动学的	yun dong xue de	1
+运动对	yun dong dui	1
+运动对之自由度	yun dong dui zhi zi you du	1
+运动对之闭合	yun dong dui zhi bi he	1
+运动对的倒置	yun dong dui de dao zhi	1
+运动对的置换	yun dong dui de zhi huan	1
+运动平面	yun dong ping mian	1
+运动接头	yun dong jie tou	1
+运动枢轴	yun dong shu zhou	1
+运动简图	yun dong jian tu	1
+运动表示法	yun dong biao shi fa	1
+运动轴线面	yun dong zhou xian mian	1
+运动链	yun dong lian	1
+运动链之自由度	yun dong lian zhi zi you du	1
+连杆组	lian gan zu	1
+连续系统	lian xu xi tong	1
+连续路径控制	lian xu lu jing kong zhi	1
+连身机器人	lian shen ji qi ren	1
+迷向线	mi xiang xian	1
+追逐齿	zhui zhu chi	1
+退回行程	tui hui xing cheng	1
+逐位控制	zhu wei kong zhi	1
+逐点控制	zhu dian kong zhi	1
+速度信号转换器	su du xin hao zhuan huan qi	1
+速度像	su du xiang	1
+速度分析	su du fen xi	1
+速度多边形	su du duo bian xing	1
+速度极心	su du ji xin	1
+速度矢量图	su du shi liang tu	1
+速度矩阵	su du ju zhen	1
+速度端点曲线	su du duan dian qu xian	1
+遍历性进程	bian li xing jin cheng	1
+遥控者	yao kong zhe	1
+重现准确度	chong xian zhun que du	1
+重现型机器人	chong xian xing ji qi ren	1
+钩节链	gou jie lian	1
+铬鞣制皮带	ge rou zhi pi dai	1
+链吊车	lian diao che	1
+链轮齿廓	lian lun chi kuo	1
+销子接头	xiao zi jie tou	1
+销子轮	xiao zi lun	1
+销子轮传动	xiao zi lun chuan dong	1
+锚形擒纵器	mao xing qin zong qi	1
+锥形凸轮	zhui xing tu lun	1
+锥形摩擦轮	zhui xing mo ca lun	1
+锥形皮带轮	zhui xing pi dai lun	1
+锥形齿轮	zhui xing chi lun	1
+镜像极心	jing xiang ji xin	1
+长短齿冠制	chang duan chi guan zhi	1
+闪频器	shan pin qi	1
+闭回路	bi hui lu	1
+闭回路控制	bi hui lu kong zhi	1
+闭回路控制系统	bi hui lu kong zhi xi tong	1
+间歇机构	jian xie ji gou	1
+阶式合成	jie shi he cheng	1
+阶级齿轮	jie ji chi lun	1
+陡震波	dou zhen bo	1
+隆面皮带轮	long mian pi dai lun	1
+随机力	sui ji li	1
+随机进程	sui ji jin cheng	1
+隐藏运动	yin cang yun dong	1
+隘半径	ai ban jing	1
+零线稳定性	ling xian wen ding xing	1
+静不定系统	jing bu ding xi tong	1
+静定系统	jing ding xi tong	1
+静态负载	jing tai fu zai	1
+静误差带	jing wu cha dai	1
+非圆形齿轮	fei yuan xing chi lun	1
+非均质体	fei jun zhi ti	1
+非弹性冲击	fei tan xing chong ji	1
+非时间性拘束	fei shi jian xing ju shu	1
+非时间性拘束系统	fei shi jian xing ju shu xi tong	1
+非耦合模态	fei ou he mo tai	1
+面凸轮	mian tu lun	1
+面圆锥	mian yuan zhui	1
+面接触率	mian jie chu lv	1
+面齿轮	mian chi lun	1
+顶端死点位置	ding duan si dian wei zhi	1
+顺从性	shun cong xing	1
+频率响应函数	pin lv xiang ying han shu	1
+高端合成	gao duan he cheng	1
+高端路径曲率	gao duan lu jing qu lv	1
+鸟嘴状尖点	niao zui zhuang jian dian	1
+黏性阻尼	nian xing zu ni	1
+鼓状凸轮	gu zhuang tu lun	1
+齿冠圆	chi guan yuan	1
+齿廓移位系数	chi kuo yi wei xi shu	1
+齿根圆	chi gen yuan	1
+齿根圆锥	chi gen yuan zhui	1
+齿的工作深度	chi de gong zuo shen du	1
+齿轮五连杆组	chi lun wu lian gan zu	1
+齿轮切制	chi lun qie zhi	1
+齿轮厚度	chi lun hou du	1
+齿轮啮合基本定律	chi lun nie he ji ben ding lv	1
+齿轮对	chi lun dui	1
+齿轮段	chi lun duan	1
+齿轮毛胚	chi lun mao pei	1
+齿轮连杆组	chi lun lian gan zu	1

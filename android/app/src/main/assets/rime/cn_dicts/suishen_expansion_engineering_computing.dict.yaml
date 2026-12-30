@@ -1,0 +1,286 @@
+# Rime dictionary
+# National Academy for Educational Research (國家教育研究院), 2015.
+# 國家教育研究院-資訊名詞-兩岸中小學教科書學術名詞 (https://data.gov.tw/dataset/15406, snapshot 2026-12-06).
+# 國家教育研究院-資訊名詞-高中含以下資訊學術名詞 (https://data.gov.tw/dataset/15407, snapshot 2026-12-06).
+# Data released under Taiwan Open Government Data License 1.0: https://data.gov.tw/license
+# Suishen Input derives simplified-script headwords and Pinyin from the open data.
+# Script conversion uses OpenCC 1.1.9: https://github.com/BYVoid/OpenCC
+---
+name: suishen_expansion_engineering_computing
+version: "2026-12-06"
+sort: by_weight
+columns: [text, code, weight]
+...
+一体化主板	yi ti hua zhu ban	1
+万维网第三代	wan wei wang di san dai	1
+万维网第二代	wan wei wang di er dai	1
+上网机	shang wang ji	1
+不可否认性	bu ke fou ren xing	1
+不可抵赖性	bu ke di lai xing	1
+个人计算机接口	ge ren ji suan ji jie kou	1
+中型集成电路	zhong xing ji cheng dian lu	1
+串行高级技术附件	chuan hang gao ji ji shu fu jian	1
+主从式网路	zhu cong shi wang lu	1
+二进制数字系统	er jin zhi shu zi xi tong	1
+互斥或	hu chi huo	1
+互联网协议地址	hu lian wang xie yi di zhi	1
+交换式集线器	jiao huan shi ji xian qi	1
+人人电脑	ren ren dian nao	1
+传递时间	chuan di shi jian	1
+位图映像	wei tu ying xiang	1
+位映像	wei ying xiang	1
+作业码	zuo ye ma	1
+使用者亲和性	shi yong zhe qin he xing	1
+信息伦理	xin xi lun li	1
+倍频系数	bei pin xi shu	1
+僵尸电脑	jiang shi dian nao	1
+兆位元组	zhao wei yuan zu	1
+兆比特每秒	zhao bi te mei miao	1
+先进的视频分享技术	xian jin de shi pin fen xiang ji shu	1
+光学三原色模式	guang xue san yuan se mo shi	1
+光碟烧录机	guang die shao lu ji	1
+光纤到大楼	guang xian dao da lou	1
+光纤到路边	guang xian dao lu bian	1
+全息通用光盘	quan xi tong yong guang pan	1
+全球微波互联接入	quan qiu wei bo hu lian jie ru	1
+八进位数制	ba jin wei shu zhi	1
+八进制数字系统	ba jin zhi shu zi xi tong	1
+公众交换电话网络	gong zhong jiao huan dian hua wang luo	1
+公共交换式电话系统	gong gong jiao huan shi dian hua xi tong	1
+公共授权条款	gong gong shou quan tiao kuan	1
+公共著作权	gong gong zhu zuo quan	1
+公告板服务	gong gao ban fu wu	1
+公开源代码	gong kai yuan dai ma	1
+公用软件	gong yong ruan jian	1
+内储程式	nei chu cheng shi	1
+内部总线	nei bu zong xian	1
+内钟讯	nei zhong xun	1
+冠军芯片	guan jun xin pian	1
+冯诺伊曼体系结构	feng nuo yi man ti xi jie gou	1
+冯诺依曼模式	feng nuo yi man mo shi	1
+创作共用	chuang zuo gong yong	1
+加值网络	jia zhi wang luo	1
+动态主机配置协议	dong tai zhu ji pei zhi xie yi	1
+动态图像专家组	dong tai tu xiang zhuan jia zu	1
+动态服务器页面	dong tai fu wu qi ye mian	1
+动态随机存储器	dong tai sui ji cun chu qi	1
+动态随机存取存储器	dong tai sui ji cun qu cun chu qi	1
+区块调色板	qu kuai tiao se ban	1
+十亿位元组	shi yi wei yuan zu	1
+十亿字节	shi yi zi jie	1
+十亿拜	shi yi bai	1
+十亿比	shi yi bi	1
+十亿比特	shi yi bi te	1
+十亿赫兹	shi yi he zi	1
+十六进制数系统	shi liu jin zhi shu xi tong	1
+十进制数字系统	shi jin zhi shu zi xi tong	1
+千万亿兆字节	qian wan yi zhao zi jie	1
+千万亿字节	qian wan yi zi jie	1
+千兆赫兹	qian zhao he zi	1
+单精度浮点	dan jing du fu dian	1
+卫星新闻采集	wei xing xin wen cai ji	1
+印刷三基色	yin shua san ji se	1
+印刷四原色	yin shua si yuan se	1
+友好用户	you hao yong hu	1
+双内核处理器	shuang nei he chu li qi	1
+反著作权	fan zhu zuo quan	1
+发散型思维	fa san xing si wei	1
+只读存贮型光盘	zhi du cun zhu xing guang pan	1
+可复写光碟	ke fu xie guang die	1
+可录式光盘	ke lu shi guang pan	1
+可抹除可程序唯读内存	ke mo chu ke cheng xu wei du nei cun	1
+可接入性	ke jie ru xing	1
+可携式软体	ke xie shi ruan ti	1
+可程式积木	ke cheng shi ji mu	1
+可编程只读存储器	ke bian cheng zhi du cun chu qi	1
+可视编程语言	ke shi bian cheng yu yan	1
+台湾网络信息中心	tai wan wang luo xin xi zhong xin	1
+各个击破法	ge ge ji po fa	1
+向量图像	xiang liang tu xiang	1
+呈现层	cheng xian ceng	1
+因特网信息服务器	yin te wang xin xi fu wu qi	1
+因特网内容提供者	yin te wang nei rong ti gong zhe	1
+因特网内容选择平台	yin te wang nei rong xuan ze ping tai	1
+因特网协议上的语音	yin te wang xie yi shang de yu yin	1
+因特网报文存取协议	yin te wang bao wen cun qu xie yi	1
+因特网网络信息中心	yin te wang wang luo xin xi zhong xin	1
+图像向量	tu xiang xiang liang	1
+图形交换格式	tu xing jiao huan ge shi	1
+在家上班族	zai jia shang ban zu	1
+垂直应用软件	chui zhi ying yong ruan jian	1
+垂直思考	chui zhi si kao	1
+垃圾进垃圾出	la ji jin la ji chu	1
+基本输入输出系统	ji ben shu ru shu chu xi tong	1
+增强型并行端口	zeng qiang xing bing xing duan kou	1
+复合型病毒	fu he xing bing du	1
+外部串行高级技术附件	wai bu chuan hang gao ji ji shu fu jian	1
+外部控制器接口	wai bu kong zhi qi jie kou	1
+多点传送地址	duo dian chuan song di zhi	1
+多目标广播地址	duo mu biao guang bo di zhi	1
+媒体中心电脑	mei ti zhong xin dian nao	1
+子程序调用	zi cheng xu diao yong	1
+字典式攻击	zi dian shi gong ji	1
+字母数字数据	zi mu shu zi shu ju	1
+存储交换	cun chu jiao huan	1
+存储转发交换	cun chu zhuan fa jiao huan	1
+存取桥接器	cun qu qiao jie qi	1
+存取点	cun qu dian	1
+安全套接层协议	an quan tao jie ceng xie yi	1
+客户服务器	ke hu fu wu qi	1
+家用软件	jia yong ruan jian	1
+小型集成电路	xiao xing ji cheng dian lu	1
+屏幕放大器	ping mu fang da qi	1
+巴斯卡加法器	ba si ka jia fa qi	1
+应用服务提供商	ying yong fu wu ti gong shang	1
+开放文档格式	kai fang wen dang ge shi	1
+开放源代码促进会	kai fang yuan dai ma cu jin hui	1
+开机型病毒	kai ji xing bing du	1
+微型控制器	wei xing kong zhi qi	1
+快速周边组件互连	kuai su zhou bian zu jian hu lian	1
+总线位宽	zong xian wei kuan	1
+手势识别控制	shou shi shi bie kong zhi	1
+抽样大小	chou yang da xiao	1
+指派叙述	zhi pai xu shu	1
+指派陈述	zhi pai chen shu	1
+数位典藏	shu wei dian cang	1
+数位学习	shu wei xue xi	1
+数位家庭	shu wei jia ting	1
+数字影碟	shu zi ying die	1
+数字日期	shu zi ri qi	1
+数字逻辑电路	shu zi luo ji dian lu	1
+数据传送时间	shu ju chuan song shi jian	1
+旋转时间	xuan zhuan shi jian	1
+无线个人区域网	wu xian ge ren qu yu wang	1
+无线以太网兼容联盟	wu xian yi tai wang jian rong lian meng	1
+无线城域网	wu xian cheng yu wang	1
+无线数据收集器	wu xian shu ju shou ji qi	1
+无线数据采集器	wu xian shu ju cai ji qi	1
+晶体管数字计算机	jing ti guan shu zi ji suan ji	1
+有机光导鼓	you ji guang dao gu	1
+有机发光二级管	you ji fa guang er ji guan	1
+木马代理	mu ma dai li	1
+条形码阅读器	tiao xing ma yue du qi	1
+极超大型集成电路	ji chao da xing ji cheng dian lu	1
+标记图像文件格式	biao ji tu xiang wen jian ge shi	1
+档案型病毒	dang an xing bing du	1
+每分钟可打印行数	mei fen zhong ke da yin hang shu	1
+每分钟旋转数	mei fen zhong xuan zhuan shu	1
+每分钟页数	mei fen zhong ye shu	1
+每秒传送位数	mei miao chuan song wei shu	1
+每秒千字节或比特	mei miao qian zi jie huo bi te	1
+每秒吉比特	mei miao ji bi te	1
+每秒百万个浮点操作	mei miao bai wan ge fu dian cao zuo	1
+每秒百万条指令	mei miao bai wan tiao zhi ling	1
+每秒百万比特	mei miao bai wan bi te	1
+每英寸像素	mei ying cun xiang su	1
+水平应用	shui ping ying yong	1
+水平思考	shui ping si kao	1
+汉字信息交换码	han zi xin xi jiao huan ma	1
+活动服务器网	huo dong fu wu qi wang	1
+流式网络图形	liu shi wang luo tu xing	1
+浮点单元	fu dian dan yuan	1
+消费者对企业	xiao fei zhe dui qi ye	1
+消费者对消费者	xiao fei zhe dui xiao fei zhe	1
+液晶显示投影仪	ye jing xian shi tou ying yi	1
+激光印刷机	ji guang yin shua ji	1
+火线接口	huo xian jie kou	1
+点对点网路	dian dui dian wang lu	1
+热插入	re cha ru	1
+电子不停车收费系统	dian zi bu ting che shou fei xi tong	1
+电子布告栏系统	dian zi bu gao lan xi tong	1
+电子数字积分计算机	dian zi shu zi ji fen ji suan ji	1
+电脑伦理协会	dian nao lun li xie hui	1
+百万字节	bai wan zi jie	1
+百元电脑	bai yuan dian nao	1
+直接存储器存取	zhi jie cun chu qi cun qu	1
+相同方式分享	xiang tong fang shi fen xiang	1
+磁盘存取时间	ci pan cun qu shi jian	1
+社交工程	she jiao gong cheng	1
+禁止改作	jin zhi gai zuo	1
+移动互联网设备	yi dong hu lian wang she bei	1
+移动局域网	yi dong ju yu wang	1
+窗口媒体声频	chuang kou mei ti sheng pin	1
+窗口导盲鼠系统	chuang kou dao mang shu xi tong	1
+第三代移动通信技术	di san dai yi dong tong xin ji shu	1
+等离子体显示屏	deng li zi ti xian shi ping	1
+精简指令集电脑	jing jian zhi ling ji dian nao	1
+索引信号	suo yin xin hao	1
+索引分配	suo yin fen pei	1
+索引搜索	suo yin sou suo	1
+纵向思维	zong xiang si wei	1
+线路交换	xian lu jiao huan	1
+终极符	zhong ji fu	1
+终结器	zhong jie qi	1
+统一资源定位器	tong yi zi yuan ding wei qi	1
+维基百科全书	wei ji bai ke quan shu	1
+缆线调制解调器	lan xian tiao zhi jie tiao qi	1
+网域名称服务器	wang yu ming cheng fu wu qi	1
+网络仿冒	wang luo fang mao	1
+网络小甜饼	wang luo xiao tian bing	1
+网络接口卡	wang luo jie kou ka	1
+网络通讯协议	wang luo tong xun xie yi	1
+网路位址	wang lu wei zhi	1
+网路信箱	wang lu xin xiang	1
+网路层	wang lu ceng	1
+网路成瘾症	wang lu cheng yin zheng	1
+网路谣言	wang lu yao yan	1
+网间网操作系统	wang jian wang cao zuo xi tong	1
+美国信息互换标准代码	mei guo xin xi hu huan biao zhun dai ma	1
+美国国家标准协会	mei guo guo jia biao zhun xie hui	1
+美国国家科学基金会	mei guo guo jia ke xue ji jin hui	1
+美国国际商用机器公司	mei guo guo ji shang yong ji qi gong si	1
+美国计算机协会	mei guo ji suan ji xie hui	1
+联合图像专家组	lian he tu xiang zhuan jia zu	1
+联合图像组	lian he tu xiang zu	1
+脉冲编码调制	mai chong bian ma tiao zhi	1
+范纽曼	fan niu man	1
+著作权左派	zhu zuo quan zuo pai	1
+虚拟码	xu ni ma	1
+行动条码	xing dong tiao ma	1
+计算机乱用	ji suan ji luan yong	1
+计算机辅助设备	ji suan ji fu zhu she bei	1
+计算机辅助软件工程	ji suan ji fu zhu ruan jian gong cheng	1
+计算知识引擎	ji suan zhi shi yin qing	1
+读取周期	du qu zhou qi	1
+谢尔盖布灵	xie er gai bu ling	1
+资通消费性电子产品	zi tong xiao fei xing dian zi chan pin	1
+赖利佩吉	lai li pei ji	1
+超文本置标语言	chao wen ben zhi biao yu yan	1
+超级文本预处理语言	chao ji wen ben yu chu li yu yan	1
+跨站式脚本	kua zhan shi jiao ben	1
+跨网站指令码	kua wang zhan zhi ling ma	1
+轻省桌机	qing sheng zhuo ji	1
+辅助全球卫星定位系统	fu zhu quan qiu wei xing ding wei xi tong	1
+输入规范	shu ru gui fan	1
+输出规范	shu chu gui fan	1
+过滤器软件	guo lv qi ruan jian	1
+远距学习	yuan ju xue xi	1
+远距离医学	yuan ju li yi xue	1
+连接劫持	lian jie jie chi	1
+连接端口地址	lian jie duan kou di zhi	1
+通用公共授权条款	tong yong gong gong shou quan tiao kuan	1
+通路点	tong lu dian	1
+逻辑块寻址	luo ji kuai xun zhi	1
+邮局通讯协定第三版	you ju tong xun xie ding di san ban	1
+重复结构	chong fu jie gou	1
+链接分配	lian jie fen pei	1
+防愚设计	fang yu she ji	1
+随机存取内存模块	sui ji cun qu nei cun mo kuai	1
+集成设备电子接口	ji cheng she bei dian zi jie kou	1
+零时差攻击	ling shi cha gong ji	1
+霍夫曼编码法	huo fu man bian ma fa	1
+静态随机存储器	jing tai sui ji cun chu qi	1
+静态随机访问内存	jing tai sui ji fang wen nei cun	1
+非对称数字用户环路	fei dui chen shu zi yong hu huan lu	1
+非对称数字用户线	fei dui chen shu zi yong hu xian	1
+非挥发性存储器	fei hui fa xing cun chu qi	1
+面向对象编程语言教育	mian xiang dui xiang bian cheng yu yan jiao yu	1
+面向连接服务	mian xiang lian jie fu wu	1
+音讯编码	yin xun bian ma	1
+音频磁迹	yin pin ci ji	1
+顺序检索	shun xu jian suo	1
+高密度只读光盘	gao mi du zhi du guang pan	1
+高清数字多功能光碟	gao qing shu zi duo gong neng guang die	1
+高清晰多媒体接口	gao qing xi duo mei ti jie kou	1
+高速下行分组接入	gao su xia xing fen zu jie ru	1
+麦金塔操作系统	mai jin ta cao zuo xi tong	1

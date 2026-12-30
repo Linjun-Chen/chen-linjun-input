@@ -1,34 +1,34 @@
-<img src="downloads/mark.svg" width="60" height="60" align="right" alt="">
+<img src="downloads/mark.svg" width="76" alt="">
 
-# Suishen Input
+# Chen Linjun Input
 
-[简体中文](README.md) · English　|　Android 8+ · ARM64 · 12 GB RAM recommended
+[简体中文](README.md) · [Install and update](https://chenlinjun.com/input/?lang=en) · [Offline packs](downloads/packs.en.md) · [Privacy](downloads/privacy.en.md) · [Build](downloads/build.en.md)
 
-Type in Full Pinyin, Xiaohe Double Pinyin or English. Dictation, sentence ranking and translation can run entirely on the phone.
+A Chinese and English keyboard for Android. Use full Pinyin, Xiaohe double Pinyin, English completion and on-device dictation. No account is required.
 
-**[New phone · Install with speech](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-starter-arm64.apk)**　about 789 MB<br>
-**[Existing phone · Update Daily](https://github.com/example.invalid/archived-input/releases/latest/download/suishen-input-arm64.apk)**　about 142 MB
+**[Get the full installer](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-starter-arm64.apk)** · [Update an existing install](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest/download/chen-linjun-input-arm64.apk)
 
-Pick one. The smaller APK also works for a first keyboard-only install. This is a private repository. For a 404, [open the repository](https://github.com/example.invalid/archived-input/) in the same browser and sign in with an authorized GitHub account.
+For ARM64 phones on Android 8.0 or newer. The full APK is about 789 MB and includes offline dictation, mixed Chinese and English speech and Wanxiang sentence ranking. The smaller APK is about 143 MB. Use it for updates or to start with typing alone. Both install the same daily keyboard. Pick one.
 
 ## First use
 
-1. Open the APK and confirm installation. Open Suishen Input. Follow the prompts to **enable** and **choose Suishen Input**. Type `nihao` in the practice field and select 你好.
-2. With the starter APK, tap **Set up speech and sentences**. All three packs are already in the file. Let setup finish, then apply any pending changes. Hold the space bar to dictate a quick phrase and release to finish. You can edit long dictation before inserting it.
+1. Open the downloaded APK and confirm installation. On first launch, let the full version prepare the offline packs.
+2. Follow the prompts to enable **Chen Linjun Input** in Android and select it as your current keyboard.
+3. Go to **Keyboard → Try**, type `nihao` and tap 你好. Practice here without sending a message.
 
-## Next update
-
-Open **Advanced → Download daily update** and install the update over the existing app. Keep the current app installed to preserve your dictionaries, settings and installed packs. Finish **Set up speech and sentences** before replacing the starter APK. For later updates, use the smaller APK.
-
-For periodic checks, choose **Advanced → Automatic update checks**. [Set up checks and downloads](downloads/updates.en.md) in Obtainium with separate authorization. Android may still prompt before installation. The keyboard has no Internet permission.
-
-| What you want to do | Where to start |
+| Goal | Action |
 | --- | --- |
-| Switch keyboards, save phrases or set up speech | [Daily guide](downloads/daily.en.md) |
-| Add a specific feature like translation or spoken number review | [All 8 optional packs](downloads/packs.en.md) |
-| Download on a computer with resume and verification | [Download assistant](downloads/assistant.en.md) |
-| Test on a separate phone | [Isolated test guide](downloads/test.en.md) |
+| Say a short phrase | Hold Space, wait for the listening prompt, speak and release. Grant microphone access the first time you use voice. |
+| Dictate while reading | Tap the mic. Pause to think, tap Stop when done, review your draft and insert it. |
+| Use a preferred spelling | Save an entry and a short code in **Keyboard → My phrases**. Apply the shortcuts or tap the saved entry directly. |
+| Change the layout | Pick a toolbar style, toggle Pinyin in Keyboard, or set light and dark colors under Theme. |
+| Check for updates automatically | [Add the correct edition to Obtainium](downloads/updates.en.md). Keep the keyboard installed and confirm updates if Android asks. |
 
-[Latest release and checksums](https://github.com/example.invalid/archived-input/releases/latest) · [Matching Android build inputs and instructions](downloads/build.en.md) · [Earlier desktop tool sources](desktop/)
+Upgrading from Suishen Input? Install **over the same edition**. If signatures conflict, keep the installed app to protect your learned words. [Setup and troubleshooting](downloads/daily.en.md) · [Isolated test edition](downloads/test.en.md)
 
-The older folders in this repository document earlier work. Use the links above for current Android builds. The matching build inputs are attached to the release.
+## For developers
+
+- The [current release](https://github.com/Linjun-Chen/chen-linjun-input/releases/latest) includes signed APKs, checksums, the Android project and source snapshots of native dependencies. The GitHub source archives are for development.
+- [Build and test](downloads/build.en.md) covers host unit tests, pack import checks and the download site. Please remove personal content and device details before [reporting an issue](CONTRIBUTING.md).
+- The Android client builds on [Trime](https://github.com/osfans/trime) and [Rime](https://rime.im/), under GPL-3.0. See [credits and licenses](NOTICE.md) for tools, data, models and icons.
+- Historical versions document earlier changes. Some older links are retired. Use the current release or its matching tag for downloads and builds.

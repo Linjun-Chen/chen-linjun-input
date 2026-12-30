@@ -1,0 +1,39 @@
+{
+  "basesh256": "277f4cea06ba10d55ce8b1dd7b42e5e5824b423cc0d4d8dc5b567a11998b95f8",
+  "categories": {
+    "computing": 2,
+    "general": 11183,
+    "historical_names": 6,
+    "idioms": 117,
+    "indexing": 11
+  },
+  "checksum": "6a5d51d76f86cc9f43b359fde3d8f42d1b2de5742392f4d1285c8b52c84eb29f",
+  "fixture": "ffb52f7c8f48fb03c52f60be10c31e6342066889d55d6aabbc2b43319a75f3a4",
+  "net_new": 11319,
+  "origins": {
+    "cow": 11183,
+    "editorial": 11,
+    "miaob": 116,
+    "thuocl_IT": 2,
+    "thuocl_chengyu": 1,
+    "thuocl_lishimingren": 6
+  },
+  "selection": "23036be38457be8ebb2d264026f6d4cb67e544df06630d0a404e498fcc0d714a",
+  "sentence_filter": "d51a790ced62525a73c6b38c4bf89a727da040f1931a7113eb60bb03cfd284fd",
+  "sources": {
+    "IT": "e8cd42c9f5559735fa3bfb91515cbe051f991efd4a803038a1d5c0da85af3526",
+    "caijing": "68e63d2009e59c6f388eeaa789d19b6a681657de3e8e56cc3479b21cd8548542",
+    "cedict": "aba81874375dfbb580537dc1e1f19604e90781e26baed33efd9dc5e331b1fe5a",
+    "chengyu": "c339d5d6e37d4f8ecdcb82f2a02b7fdfc66796f0a5215155f2aff8a77e89a7eb",
+    "cow": "93e9357dda50a38ce626904c2229479afa177df74d9c504aebfeba06ff2f241e",
+    "lishimingren": "d0e5094016e6db8c55d363dc022f48f7b1753cf6d07e216f63cf522ce8e53605",
+    "miaob": "92dbbad6a7741cb295e3b5cb09e4b8f588818abe4e2c51b728aaddb0709f9da6",
+    "wanxiang": "6623a4828c417d76590b203f1ecb338f8a4b88632ede897fb1da4a78e3923893"
+  },
+  "tables": {
+    "cn_dicts/suishen_expansion_b256_cow.dict.yaml": "3d50819dd40766005f553178ce861aff95207306f7bf4ea4b8980056206f70c3",
+    "cn_dicts/suishen_expansion_b256_indexing.dict.yaml": "089c636fb69528b6bf4965d92f1836dfe931f8cb91b48a01b896ddfb5ea05848",
+    "cn_dicts/suishen_expansion_b256_miaob.dict.yaml": "fedea02f65e415c70134e49e61b2babfc4cdd6000ef6060461c4ff1753c7990e",
+    "cn_dicts/suishen_expansion_b256_thuocl.dict.yaml": "0800a38a52cada932cbd3fade44af7a9f63adf2008de2cae9867e551813f555c"
+  }
+}

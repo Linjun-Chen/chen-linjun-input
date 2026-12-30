@@ -1,0 +1,16 @@
+<resources>
+    <string name="unified_app_name">Chen Linjun Input</string>
+    <string name="unified_qa_name">Chen Linjun Input (Test)</string>
+    <string name="unified_voice_button">Offline dictation</string>
+    <string name="unified_short_dictation">Start short dictation</string>
+    <string name="unified_key_switch">Switch between Chinese and English</string>
+    <string name="unified_key_backspace">Backspace</string>
+    <string name="unified_key_space">Space</string>
+    <string name="unified_key_caps">Shift</string>
+    <string name="unified_keyboard_height">Keyboard height</string>
+    <string name="unified_candidate_font">Candidate text size</string>
+    <string name="unified_feedback_managed">Change this under Appearance in Chen Linjun Input</string>
+    <string name="unified_candidate_previous_page">‹ Previous page</string>
+    <string name="unified_candidate_next_page">Next page ›</string>
+    <string name="unified_candidate_page_number">Page %1$d</string>
+</resources>

@@ -1,0 +1,110 @@
+# LibreMath (CC BY 4.0) adapted for Suishen Input
+# https://libremath.cn/license/
+# Original pages are listed by entry in licenses/suishen-dictionary/libremath-sources.json
+---
+name: suishen_math_context
+version: "2026-12-10"
+sort: by_weight
+columns: [text, code, weight]
+...
+把分母	ba fen mu	3000
+保留小数	bao liu xiao shu	3000
+必要条件	bi yao tiao jian	3000
+不能为零	bu neng wei ling	3000
+充分条件	chong fen tiao jian	3000
+充要条件	chong yao tiao jian	3000
+单调区间	dan diao qu jian	3000
+等式的性质	deng shi de xing zhi	3000
+定义域为	ding yi yu wei	3000
+对称轴	dui chen zhou	3000
+二次函数	er ci han shu	3000
+反比例函数	fan bi li han shu	3000
+分母不同	fen mu bu tong	3000
+分母不为零	fen mu bu wei ling	3000
+分母为零	fen mu wei ling	3000
+分母相同	fen mu xiang tong	3000
+分母有理化	fen mu you li hua	3000
+分母中含	fen mu zhong han	3000
+分数的分母	fen shu de fen mu	3000
+分子分母	fen zi fen mu	3000
+公分母	gong fen mu	3000
+公共点	gong gong dian	3000
+互为倒数	hu wei dao shu	3000
+互为相反数	hu wei xiang fan shu	3000
+化为最简	hua wei zui jian	3000
+解不等式	jie bu deng shi	3000
+解方程	jie fang cheng	3000
+解集为	jie ji wei	3000
+绝对值为	jue dui zhi wei	3000
+两根之和	liang gen zhi he	3000
+两根之积	liang gen zhi ji	3000
+平方差公式	ping fang cha gong shi	3000
+平分线	ping fen xian	3000
+取并集	qu bing ji	3000
+取交集	qu jiao ji	3000
+取值范围	qu zhi fan wei	3000
+算术平方根	suan shu ping fang gen	3000
+同底数幂	tong di shu mi	3000
+通分时	tong fen shi	3000
+同类项	tong lei xiang	3000
+通项公式	tong xiang gong shi	3000
+位数相同	wei shu xiang tong	3000
+小数点后	xiao shu dian hou	3000
+写成分数	xie cheng fen shu	3000
+写成小数	xie cheng xiao shu	3000
+因式分解	yin shi fen jie	3000
+正比例函数	zheng bi li han shu	3000
+# Extra collocations and attribution: licenses/suishen-dictionary/libremath-collocations.json
+先通分	xian tong fen	4800
+先约分	xian yue fen	4800
+约分后	yue fen hou	4800
+异分母分数	yi fen mu fen shu	4800
+同分母分数	tong fen mu fen shu	4800
+公分母为	gong fen mu wei	4800
+作公分母	zuo gong fen mu	4800
+取负值	qu fu zhi	4800
+取负数	qu fu shu	4800
+同除以	tong chu yi	4800
+分子和分母	fen zi he fen mu	4800
+最简分数	zui jian fen shu	4800
+约去公因式	yue qu gong yin shi	4800
+分子分母同时	fen zi fen mu tong shi	4800
+最高次项	zui gao ci xiang	4800
+同类项合并	tong lei xiang he bing	4800
+合并同类项	he bing tong lei xiang	4800
+再代入	zai dai ru	4800
+代入原方程	dai ru yuan fang cheng	4800
+根与系数	gen yu xi shu	4800
+根的和	gen de he	4800
+求出系数	qiu chu xi shu	4800
+一次项系数	yi ci xiang xi shu	4800
+二次项系数	er ci xiang xi shu	4800
+系数相同	xi shu xiang tong	4800
+互为充要条件	hu wei chong yao tiao jian	4800
+数列通项	shu lie tong xiang	4800
+分段函数	fen duan han shu	4800
+区间的并集	qu jian de bing ji	4800
+解集为空集	jie ji wei kong ji	4800
+全体实数	quan ti shi shu	4800
+解集的交集	jie ji de jiao ji	4800
+解集的并集	jie ji de bing ji	4800
+两个集合	liang ge ji he	4800
+圆相切	yuan xiang qie	4800
+圆外切	yuan wai qie	4800
+圆内切	yuan nei qie	4800
+相切时	xiang qie shi	4800
+只有一个公共点	zhi you yi ge gong gong dian	4800
+作角平分线	zuo jiao ping fen xian	4800
+角的平分线	jiao de ping fen xian	4800
+圆心连线	yuan xin lian xian	4800
+作对边	zuo dui bian	4800
+延长线	yan chang xian	4800
+垂直平分线	chui zhi ping fen xian	4800
+切点之间	qie dian zhi jian	4800
+公共弦	gong gong xian	4800
+先约分再	xian yue fen zai	4800
+求并集	qiu bing ji	4800
+方程的解集	fang cheng de jie ji	4800
+各项系数	ge xiang xi shu	4800
+最高次幂	zui gao ci mi	4800
+两圆外切	liang yuan wai qie	4800

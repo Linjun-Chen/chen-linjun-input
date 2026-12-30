@@ -1,0 +1,11 @@
+{
+  "file": "chen-linjun-input-test-arm64.apk",
+  "size": 141846936,
+  "sha256": "75ecb6ce4e9645d812aabd796ec9fc0ce0dbdb856f2d3cd9bb93d17153fcd169",
+  "package": "local.rime.unified.qa",
+  "signer": "db28900f6efe492430c88540950125bd5a3b887133118ae6f1510b1b8ebb76da",
+  "versionCode": 10536,
+  "versionName": "1.0.0-beta.536",
+  "notes": "独立测试版。学习记录与日用版分开，关闭同步。修复打开离线翻译和自检时可能闪退的问题。",
+  "notesEn": "Test edition with separate learning and sync disabled. Fixes crashes when opening offline translation or diagnostics."
+}
